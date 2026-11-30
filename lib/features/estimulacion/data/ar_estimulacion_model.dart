@@ -214,6 +214,8 @@ class ArEstimulacionPlan {
   static const asset = 'assets/content/escoita/ar_estimulacion.json';
   static ArEstimulacionPlan? _cache;
 
+  static ArEstimulacionPlan? get lido => _cache;
+
   final List<ArActividadFacial> actividadesFaciais;
   final List<ArEscenaMensual> escenas;
 

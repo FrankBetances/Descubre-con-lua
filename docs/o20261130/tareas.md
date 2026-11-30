@@ -27,8 +27,8 @@
 | T-05 | Fase 3 | `hecha` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
 | T-06 | Fase 3 | `hecha` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
 | T-07 | Fase 4 | `hecha` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
-| T-08 | Fase 4 | `en obra` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
-| T-09 | Fase 4 | `pendiente` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
+| T-08 | Fase 4 | `hecha` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
+| T-09 | Fase 4 | `en obra` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
 | T-10 | Fase 5 | `pendiente` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
 | T-11 | Fase 5 | `pendiente` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
 
@@ -194,7 +194,7 @@
   - `dart format --output=none --set-exit-if-changed .`, `flutter analyze`, `flutter test test/features/estimulacion_test.dart test/features/portales_seleccion_ux_test.dart test/features/portales_escala_test.dart` y `tools/gates.sh` en verde.
 
 ### T-08 · Modelos Dart y rediseño completo de `EstimulacionScreen`
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `steam_do_mes_model.dart` (`asombro`, `lido`), `estimulacion_ui.dart`, `ar_estimulacion_model.dart`, `xogo_simbolico_model.dart`, `seccions_asombro_model.dart`, y `estimulacion_screen.dart` rediseñada entera (tarjeta «O asombro do mes» + «Pensamos STEAM», cuadrícula 2×2 de 4 seccións en Na casa, Modo Aula e 0-2, cero `LocalizedString(...)` a mano); `dart format`, `flutter analyze` (0 issues), `flutter test estimulacion_test.dart ar_estimulacion_test.dart steam_do_mes_test.dart` (23/23 OK).
 - **Qué se hace:**
   - Actualizar `lib/data/models/steam_do_mes_model.dart` para exponer `asombro` (`LocalizedString`).
   - Actualizar `lib/features/estimulacion/data/estimulacion_ui.dart` y añadir los modelos/cargadores de `assets/content/escoita/xogo_simbolico.json` y `assets/content/escoita/seccions_asombro.json`.

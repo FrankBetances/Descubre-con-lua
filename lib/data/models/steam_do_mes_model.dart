@@ -30,6 +30,7 @@ class ExperimentoSteam {
   final List<LocalizedString> casa;
   final List<OrdeSteam> ordes;
   final LocalizedString observar;
+  final LocalizedString? asombro;
 
   const ExperimentoSteam({
     required this.id,
@@ -44,6 +45,7 @@ class ExperimentoSteam {
     required this.casa,
     required this.ordes,
     required this.observar,
+    this.asombro,
   });
 
   static const nomesFenomeno = {
@@ -92,6 +94,7 @@ class SteamDoMes {
                       gl: o['gl'] as String, es: o['es'] as String)),
           ],
           observar: t(e['observar']),
+          asombro: e['asombro'] == null ? null : t(e['asombro']),
         ),
     ]));
   }
@@ -104,10 +107,19 @@ class SteamDoMes {
   }
 
   static Future<SteamDoMes>? _enCurso;
+  static SteamDoMes? _lido;
 
-  static Future<SteamDoMes> cargar() =>
-      _enCurso ??= rootBundle.loadString(assetPath).then(SteamDoMes.fromRaw);
+  static SteamDoMes? get lido => _lido;
+
+  static Future<SteamDoMes> cargar() => _enCurso ??=
+          rootBundle.loadString(assetPath).then(SteamDoMes.fromRaw).then((s) {
+        _lido = s;
+        return s;
+      });
 
   @visibleForTesting
-  static void sembrar(SteamDoMes s) => _enCurso = SynchronousFuture(s);
+  static void sembrar(SteamDoMes s) {
+    _lido = s;
+    _enCurso = SynchronousFuture(s);
+  }
 }
