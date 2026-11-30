@@ -13,7 +13,7 @@ class FilaPortal extends StatelessWidget {
   const FilaPortal({
     super.key,
     required this.clave,
-    required this.icona,
+    this.icona,
     required this.nome,
     required this.di,
     required this.onTap,
@@ -21,7 +21,7 @@ class FilaPortal extends StatelessWidget {
   });
 
   final String clave;
-  final IconData icona;
+  final IconData? icona;
   final String nome;
   final String di;
   final VoidCallback onTap;
@@ -56,7 +56,11 @@ class FilaPortal extends StatelessWidget {
                     color: context.acentoTint,
                     borderRadius: BorderRadius.circular(14),
                   ),
-                  child: Icon(icona, color: context.acento, size: 26),
+                  child: Icon(
+                    icona ?? Icons.chevron_right_rounded,
+                    color: context.acento,
+                    size: 26,
+                  ),
                 ),
               const SizedBox(width: 14),
               Expanded(

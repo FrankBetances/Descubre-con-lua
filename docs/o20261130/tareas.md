@@ -25,9 +25,9 @@
 | T-03 | Fase 3 | `hecha` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
 | T-04 | Fase 3 | `hecha` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
 | T-05 | Fase 3 | `hecha` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
-| T-06 | Fase 3 | `en obra` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
-| T-07 | Fase 4 | `pendiente` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
-| T-08 | Fase 4 | `pendiente` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
+| T-06 | Fase 3 | `hecha` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
+| T-07 | Fase 4 | `hecha` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
+| T-08 | Fase 4 | `en obra` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
 | T-09 | Fase 4 | `pendiente` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
 | T-10 | Fase 5 | `pendiente` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
 | T-11 | Fase 5 | `pendiente` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
@@ -156,7 +156,7 @@
   - `python3 tools/check_finalidade.py`, `python3 tools/check_lexico_galicia.py`, `python3 tools/check_sin_repetir.py`, `python3 tools/check_no_emoji.py`, `tools/gates.sh` en verde.
 
 ### T-06 · Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `tools/voice_corpus.py` + `voice-corpus.json` (43.439 locuciones); `voice-assets.yml` run `46510935139` (`completed`/`success` -> `da620d118`, `b97cef4ac`) sintetizó los 200 audios (`100 gl` + `100 es`); `check_voice_coverage.py` (43.439/43.439 OK), `prune_voice_assets.py --check` (35.783 gravacións OK), picos de los 200 nuevos audios `<= -1.1 dBFS` (`bad=0`) y `generadores_al_dia.sh` (14/14 OK).
 - **Qué se hace:**
   - Actualizar `tools/voice_corpus.py` para incluir las nuevas locuciones con voz (`gl` y `es`) de `assets/content/escoita/xogo_simbolico.json` (`frase_modelo` en `gl` y `es`) y `assets/content/steam/steam_do_mes.json` (`asombro` en `gl` y `es`, si se reproduce con botón de voz).
   - Seguir **estrictamente** el protocolo «AUDIOS: TODOS SE GENERAN EN GITHUB»:
@@ -181,7 +181,7 @@
 ## Fase 4 · Pantalla, iconos en portales, gate y tests
 
 ### T-07 · Integrar los 20 iconos propios en Explorar y Recursos
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `lib/core/widgets/fila_portal.dart`, `lib/features/familias/views/explorar_familias_screen.dart` (11/11 módulos con `ico_*`) y `lib/features/docentes/views/recursos_docentes_screen.dart` (16/16 módulos con `ico_*`); `dart format`, `flutter analyze` (0 issues), `flutter test test/features/estimulacion_test.dart test/features/portales_seleccion_ux_test.dart test/features/portales_escala_test.dart test/features/ux_l6_test.dart` (158/158 OK).
 - **Qué se hace:**
   - Actualizar `lib/features/familias/views/explorar_familias_screen.dart` para que los 11 módulos usen `LaminaEscena` con su icono propio (`ico_*`, manteniendo `ico_estimulacion`), eliminando el uso de `Icons.*` como icono de módulo.
   - Actualizar `lib/features/docentes/views/recursos_docentes_screen.dart` para que los 16 módulos pasen su `laminaClave: 'ico_*'` a `FilaPortal`, eliminando el uso de `Icons.*` como icono de módulo (se mantiene la flecha de navegación `chevron_right_rounded` propia de `FilaPortal`).
