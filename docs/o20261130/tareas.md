@@ -7,11 +7,12 @@
 - **Estados posibles:** `pendiente` | `en obra` | `para revisar` | `aceptada` | `devuelta`
 
 ## Reglas operativas para el obrero
-1. Coge siempre la primera tarea en estado `pendiente`, la cambia a `en obra`, la ejecuta entera, deja su evidencia y la pasa a `para revisar`. No coge la siguiente hasta que el director la marque `aceptada` o `devuelta`.
-2. Hace commit y push `wip T-XX:` a `antigravity/estimulacion-asombro-obra` cada vez que termina un fichero o lote (máximo cada 30 minutos).
-3. Antes del commit que cambia una tarea a `para revisar`, corre en local `tools/gates.sh` y los tests de la tarea, y solo pasa a `para revisar` en verde.
-4. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all`), esperando a verde y haciendo `git pull`.
-5. **Seguridad y producto:** sin borrar ni sustituir contenido existente (R-BORRAR); sin lenguaje clínico (`check_finalidade.py`); usar `neno/nena` y `niño/niña` (`check_lexico_galicia.py`); sin emoji del sistema (`check_no_emoji.py`); sin licencias NC/ND (`check_licencias.py`); sin permisos nuevos ni `INTERNET`.
+1. Antes de coger cada tarea, hace `git fetch origin`, `git merge --no-edit origin/antigravity/estimulacion-asombro` en `antigravity/estimulacion-asombro-obra` y activa `git config core.hooksPath tools/git-hooks` (nunca `--no-verify`).
+2. Coge siempre la primera tarea en estado `pendiente`, la cambia a `en obra`, la ejecuta entera, deja su evidencia y la pasa a `para revisar`. No coge la siguiente hasta que el director la marque `aceptada` o `devuelta`.
+3. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto; solo el obrero añade filas `P12.1`–`P12.11`). Hace commit y push cada fichero o lote (máximo cada 30 minutos).
+4. Antes del commit que cambia una tarea a `para revisar`, corre en local `tools/gates.sh` y los tests de la tarea, y solo pasa a `para revisar` en verde.
+5. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all`), esperando a verde y haciendo `git pull`.
+6. **Seguridad y producto:** sin borrar ni sustituir contenido existente (R-BORRAR); sin lenguaje clínico (`check_finalidade.py`); usar `neno/nena` y `niño/niña` (`check_lexico_galicia.py`); sin emoji del sistema (`check_no_emoji.py`); sin licencias NC/ND (`check_licencias.py`); sin permisos nuevos ni `INTERNET`.
 
 ---
 
