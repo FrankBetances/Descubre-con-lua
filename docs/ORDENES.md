@@ -703,6 +703,8 @@ Estado: abierta
 > (30/11/2026) «Ayudame a estructura una mejora primero de los iconos , me encanta mucho el icono de estimulación de lenguaje y pensamiento, ademas quiero mejorar la estructura, tanto de la UX UI del modulo de estimulación de lenguaje y pensamiento, me gustaria poder agruparla en 4 secciones 1- Imitación 2- Comunicación expresiva 3- Comunicación receptiva 4- Juegos simbólicos»
 Fuente: assets/brand/laminas/ico_estimulacion.json (el icono que gusta a Frank: lámina vectorial propia de 100×100 y 9 formas), lib/features/familias/views/explorar_familias_screen.dart (los demás módulos usan Icons.* de Material), lib/features/estimulacion/views/estimulacion_screen.dart y assets/content/escoita/estimulacion_ui.json (los 5 bloques de hoy: Escucha, Palabras que crecen, Háblale así, Pensamos STEAM, Realidad aumentada; y el bloque propio de 0-2)
 Reparto: Claude Code. Fase de estructura: propuesta a Frank antes de programar.
+> (30/11/2026) «ademas necesito que sea el steam y el asombro cotidiano lo que vertebre todo, que con actividades simples pero que generan mucho asombro en los niños»
+Fuente añadida: assets/content/steam/steam_do_mes.json (50 experimentos, 10 meses × 5 edades, con material, aula, casa, observar, ordes y seguridade; ninguno tiene un campo que diga cuál es el momento de asombro)
 
 - [ ] Iconos: cada módulo de Explorar (Na casa) y de Recursos (Modo Aula) se ve con una lámina propia de la misma familia que ico_estimulacion (misma rejilla 100×100, mismo trazo y paleta), sin ningún Icons.* de Material como icono de módulo; capturas en gl y es · evidencia:
 - [ ] Inicio → Explorar → Estimulación del lenguaje y el pensamiento enseña cuatro secciones, en este orden: Imitación, Comunicación expresiva, Comunicación receptiva, Juego simbólico, cada una con su icono propio, en gl y es · evidencia:
@@ -710,3 +712,6 @@ Reparto: Claude Code. Fase de estructura: propuesta a Frank antes de programar.
 - [ ] Ningún contenido de hoy desaparece: Escucha, Palabras que crecen, Háblale así, Pensamos STEAM y Realidad aumentada siguen visibles dentro de alguna de las cuatro secciones; un test lo exige · evidencia:
 - [ ] Cada sección nombra el experimento STEAM del mes y qué parte de él trabaja (R-STEAM), en los 10 meses y en todas las edades; un gate falla si falta · evidencia:
 - [ ] Juego simbólico tiene contenido propio por mes y edad (hoy no existe: se redacta y se propone a Frank antes de entrar), en JSON gl y es, con su audio · evidencia:
+- [ ] Cada uno de los 50 experimentos STEAM tiene escrito su «momento de asombro» (qué ve u oye el niño que no esperaba), en gl y es; un gate falla si falta · evidencia:
+- [ ] Cada experimento es simple: material de casa o del aula, sin compra especial, en pocos minutos y con su seguridad; los que no lo cumplan se proponen a Frank para cambiarlos, sin cambiarlos antes de su sí · evidencia:
+- [ ] Las cuatro secciones salen de ese momento de asombro del mes: Imitación, Expresiva, Receptiva y Juego simbólico nombran el experimento y el asombro que trabajan, en las 5 edades y los 10 meses · evidencia:
