@@ -15,6 +15,7 @@ from pathlib import Path
 PROMPTS = Path(__file__).resolve().parent.parent / "docs/PROMPTS_ANTIGRAVITY.md"
 ESPERAS = ("No coge otra hasta", "hasta que el director acepte", "le pregunta a Frank",
            "espera su sí", "espera la aprobación", "Si las acepta, sigue")
+VARIOS_AXENTES = ("en dos agentes", "OBRERO EJECUTOR", "DIRECTOR JEFE")
 OBRIGATORIO = ("REGLAS", "PASO 0", "CIERRE", "De la orden falta")
 
 
@@ -37,6 +38,11 @@ def main() -> int:
         for frase in ESPERAS:
             if frase.lower() in bloque.group(1).lower():
                 fallos.append(f"«{titulo}»: «{frase}» hace esperar a un agente; no es automático")
+        # F-20261130-4: un prompt que se pega en más de un agente no es
+        # automático: alguien (Frank) tiene que arrancar el otro.
+        for frase in VARIOS_AXENTES:
+            if frase in bloque.group(1):
+                fallos.append(f"«{titulo}»: «{frase}» pide más de un agente; no es automático")
         for k in OBRIGATORIO:
             if k not in bloque.group(1):
                 fallos.append(f"«{titulo}»: al prompt le falta «{k}»; no está entero")

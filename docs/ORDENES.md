@@ -716,6 +716,9 @@ Decisión (30/11/2026): fallo de Claude Code (F-20261130-1 y F-20261130-2), arre
 Decisión (30/11/2026): fallo de Claude Code (F-20261130-3). Prompt P16: el obrero hace T-01 a T-11 seguidas sin esperar a nadie; el director revisa cuando está activo y su revisión no bloquea.
 > (30/11/2026) «Yo te ordené que fuera todo automático, no quiero volver a revisar nada más quiero que todo vaya a la primera y ya está»
 Decisión (30/11/2026): P16 se pega una sola vez en el obrero (Gemini 4 Hydrogen) y llega hasta el final sin pasar por Frank; nada se le devuelve a Frank para revisar. La revisión final la hace Claude Code, como ordenó Frank.
+> (30/11/2026) «Me has engañado»
+> (30/11/2026) «Te ordené que me entregues el prom ya que lo haga quien sea a mí no me importa que lo haga quien sea ahora da igual quien sea quiero el prom y que se haga ya deja de perder el tiempo»
+Decisión (30/11/2026): fallo de Claude Code (F-20261130-4). Prompt P17: un solo agente de Antigravity, el que sea, hace T-01 a T-11 seguidas en antigravity/estimulacion-asombro y se revisa a sí mismo; Claude Code revisa al final.
 > (30/11/2026) «ademas necesito que sea el steam y el asombro cotidiano lo que vertebre todo, que con actividades simples pero que generan mucho asombro en los niños»
 Fuente añadida: assets/content/steam/steam_do_mes.json (50 experimentos, 10 meses × 5 edades, con material, aula, casa, observar, ordes y seguridade; ninguno tiene un campo que diga cuál es el momento de asombro)
 

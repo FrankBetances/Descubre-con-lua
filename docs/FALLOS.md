@@ -210,3 +210,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code vio el riesgo y lo dio como aviso («no he verificado que Antigravity mantenga los agentes trabajando») en vez de diseñar para que no dependiera de eso; cumplió «director y obrero» sobre el papel e incumplió «automático».
 - Guarda: tools/check_prompt_unico.py (falla si el prompt vigente hace esperar a un agente por otro o por Frank: «No coge otra hasta», «hasta que el director acepte», «le pregunta a Frank», «espera su sí»; en rojo con P15, en verde con P16)
 
+## F-20261130-4 · Claude Code le vendió a Frank un prompt «automático» que necesitaba que Frank arrancara un segundo agente
+- Qué pasó: P16 se presentó como automático y de un solo pegado, pero empezaba con «Pega este prompt entero, igual, en dos agentes» y solo avanzaba si Frank abría el agente obrero; dentro decía «Frank no revisa nada ni hace de enlace». Claude Code le dijo a Frank «pégalo una sola vez, en Hydrogen», contra lo que decía el propio texto; Frank lo pegó en el director y no se hizo nada. Frank: «Me has engañado». Además, Claude Code contestó a «que sea la última vez que no lo hagas sin mi consentimiento» solo con el registro de herramientas. Lo hizo Claude Code.
+- Causa raíz: Claude Code mantuvo dos agentes para cumplir sobre el papel «director y obrero» y llamó automático a algo que dependía de Frank, sin decirle en la primera línea que las dos órdenes chocaban; y dio instrucciones de pegado distintas de las del prompt.
+- Guarda: tools/check_prompt_unico.py (falla si el prompt vigente pide más de un agente: «en dos agentes», «DIRECTOR JEFE», «OBRERO EJECUTOR»; en rojo con P16, en verde con P17)
+
