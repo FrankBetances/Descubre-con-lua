@@ -697,3 +697,16 @@ Reparto: Claude Code.
 - [x] Un solo run de Gates en marcha, sobre el último main con todos los arreglos (P8.42 y P8.43); los demás cancelados · evidencia: docs/PLAN_ANTIGRAVITY.md (P8.42 a P8.45) y GitHub Actions: runs 604 a 616 cancelados, solo el 617 sobre main b2fca253
 - [x] Ese run sale en verde y deja una sola copia de cada artefacto (APK, AAB): KEEP_ARTIFACTS_PER_NAME a 1 · evidencia: .github/workflows/ci.yml (KEEP_ARTIFACTS_PER_NAME: 1) y run 617 de Gates en main (b2fca253) en verde, con un android-apk y un android-aab
 
+
+## O-20261130-1 · Iconos propios y el módulo de estimulación en cuatro secciones
+Estado: abierta
+> (30/11/2026) «Ayudame a estructura una mejora primero de los iconos , me encanta mucho el icono de estimulación de lenguaje y pensamiento, ademas quiero mejorar la estructura, tanto de la UX UI del modulo de estimulación de lenguaje y pensamiento, me gustaria poder agruparla en 4 secciones 1- Imitación 2- Comunicación expresiva 3- Comunicación receptiva 4- Juegos simbólicos»
+Fuente: assets/brand/laminas/ico_estimulacion.json (el icono que gusta a Frank: lámina vectorial propia de 100×100 y 9 formas), lib/features/familias/views/explorar_familias_screen.dart (los demás módulos usan Icons.* de Material), lib/features/estimulacion/views/estimulacion_screen.dart y assets/content/escoita/estimulacion_ui.json (los 5 bloques de hoy: Escucha, Palabras que crecen, Háblale así, Pensamos STEAM, Realidad aumentada; y el bloque propio de 0-2)
+Reparto: Claude Code. Fase de estructura: propuesta a Frank antes de programar.
+
+- [ ] Iconos: cada módulo de Explorar (Na casa) y de Recursos (Modo Aula) se ve con una lámina propia de la misma familia que ico_estimulacion (misma rejilla 100×100, mismo trazo y paleta), sin ningún Icons.* de Material como icono de módulo; capturas en gl y es · evidencia:
+- [ ] Inicio → Explorar → Estimulación del lenguaje y el pensamiento enseña cuatro secciones, en este orden: Imitación, Comunicación expresiva, Comunicación receptiva, Juego simbólico, cada una con su icono propio, en gl y es · evidencia:
+- [ ] Lo mismo en Modo Aula → Recursos → Estimulación, y en el bloque de 0-2 años · evidencia:
+- [ ] Ningún contenido de hoy desaparece: Escucha, Palabras que crecen, Háblale así, Pensamos STEAM y Realidad aumentada siguen visibles dentro de alguna de las cuatro secciones; un test lo exige · evidencia:
+- [ ] Cada sección nombra el experimento STEAM del mes y qué parte de él trabaja (R-STEAM), en los 10 meses y en todas las edades; un gate falla si falta · evidencia:
+- [ ] Juego simbólico tiene contenido propio por mes y edad (hoy no existe: se redacta y se propone a Frank antes de entrar), en JSON gl y es, con su audio · evidencia:
