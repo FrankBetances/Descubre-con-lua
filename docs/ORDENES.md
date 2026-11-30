@@ -710,6 +710,8 @@ Reparto (30/11/2026): Antigravity con Gemini 4 Neon como director jefe y Gemini 
 Decisión (30/11/2026): prompt P13, sin paradas para Frank. Guardado con commit y push paso a paso, y bitácora docs/o20261130/estado.md para reanudar pegando el mismo prompt. Lo que solo puede decidir Frank va a docs/o20261130/dudas_frank.md con la opción más conservadora; ningún experimento existente se cambia (R-BORRAR): los alternativos quedan como propuesta.
 > (30/11/2026) «recuérdale a gemini que todos los audios de generan en GitHub»
 Decisión (30/11/2026): prompt P14. Los audios solo los genera «Generate Voice Assets» (.github/workflows/voice-assets.yml) en GitHub, lanzado a mano sobre la rama del obrero porque antigravity/** no lo dispara sola.
+> (30/11/2026) Frank pega el informe del director de Antigravity: la base claude/nice-clarke-m4m306 tiene un gate en rojo (check_prompt_vigente).
+Decisión (30/11/2026): fallo de Claude Code (F-20261130-1 y F-20261130-2), arreglado en la base; prompt P15 para que Antigravity lo traiga y haga sus commits por paso del plan (P12.0 a P12.11).
 > (30/11/2026) «ademas necesito que sea el steam y el asombro cotidiano lo que vertebre todo, que con actividades simples pero que generan mucho asombro en los niños»
 Fuente añadida: assets/content/steam/steam_do_mes.json (50 experimentos, 10 meses × 5 edades, con material, aula, casa, observar, ordes y seguridade; ninguno tiene un campo que diga cuál es el momento de asombro)
 

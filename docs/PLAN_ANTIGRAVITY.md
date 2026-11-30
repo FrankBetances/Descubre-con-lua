@@ -167,6 +167,19 @@ commit. Lo vigila `tools/check_registro_commits.py`, dentro de `tools/gates.sh`.
 | P8.45 | Claude Code: gate de evidencia honesta (F-20261126-13) | 8 | no |
 | P8.46 | Claude Code: cierre de O-20261126-3, -5, -7 y -9 con el run 617 en verde | 8 | no |
 | P8.47 | Claude Code: estado de O-20261126-1, -2 y -4 al día | 8 | no |
+| P8.48 | Claude Code: O-20261130-1 escrita, prompts P12-P15 para Antigravity y arreglo de F-20261130-1 y F-20261130-2 | 8 | no |
+| P12.0 | Antigravity (director Gemini 4 Neon): plan de tareas, bitácora, informes y dudas de O-20261130-1 | 12 | no |
+| P12.1 | Antigravity (obrero Gemini 4 Hydrogen), T-01: Auditoría de los 50 experimentos STEAM | 12 | no |
+| P12.2 | Antigravity (obrero Gemini 4 Hydrogen), T-02: Iconos propios y hoja de contactos | 12 | no |
+| P12.3 | Antigravity (obrero Gemini 4 Hydrogen), T-03: Campo asombro en los 50 experimentos | 12 | no |
+| P12.4 | Antigravity (obrero Gemini 4 Hydrogen), T-04: Juego simbólico: 50 piezas | 12 | no |
+| P12.5 | Antigravity (obrero Gemini 4 Hydrogen), T-05: Contenido de las cuatro secciones | 12 | no |
+| P12.6 | Antigravity (obrero Gemini 4 Hydrogen), T-06: Audios en GitHub (Generate Voice Assets) | 12 | no |
+| P12.7 | Antigravity (obrero Gemini 4 Hydrogen), T-07: Iconos en Explorar y Recursos | 12 | no |
+| P12.8 | Antigravity (obrero Gemini 4 Hydrogen), T-08: Rediseño de EstimulacionScreen en cuatro secciones | 12 | no |
+| P12.9 | Antigravity (obrero Gemini 4 Hydrogen), T-09: Gate check_estimulacion_asombro y tests | 12 | no |
+| P12.10 | Antigravity (obrero Gemini 4 Hydrogen), T-10: Capturas antes y después y app en escritorio Linux | 12 | no |
+| P12.11 | Antigravity (obrero Gemini 4 Hydrogen), T-11: Verificación integral y evidencias en ORDENES | 12 | no |
 | P8.21 | Claude Code: evidencia del merge del PR #64 | 8 | no |
 | P8.20 | Claude Code: «Oír despacio» sin desbordar con letra grande | 8 | no |
 | P8.19 | Claude Code: lista de pendientes al día y merge de P9 | 8 | no |
@@ -517,4 +530,11 @@ Base: `6be3d38b`
 | P8.44 | 2a4daa4d | 2026-11-26 | Un único build: una sola copia de cada artefacto (KEEP_ARTIFACTS_PER_NAME a 1) y la orden O-20261126-9 | check_ordenes, check_registro_commits | .github/workflows/ci.yml, docs/ORDENES.md, docs/PLAN_ANTIGRAVITY.md | |
 | P8.45 | 84c2f7d3 | 2026-11-26 | Gate check_evidencia_honesta y fallo F-20261126-13 (dar por listo lo que no lo estaba e intentar cerrar criterios sin hacerlos) | check_evidencia_honesta (rojo con el cierre engañoso, verde con ORDENES de hoy), check_fallos | tools/check_evidencia_honesta.py, tools/gates.sh, docs/FALLOS.md, docs/PLAN_ANTIGRAVITY.md | |
 | P8.46 | 4dfcd357 | 2026-11-26 | Cerradas O-20261126-3, -5, -7 y -9 con el run 617 de main en verde, la revisión de 15 semanas al azar y una sola copia de cada artefacto | check_ordenes, check_ordenes_mergeadas, check_evidencia_honesta, check_ordenes_abertas | docs/ORDENES.md, docs/PLAN_ANTIGRAVITY.md | |
-| P8.47 | este | 2026-11-26 | O-20261126-1, -2 y -4 pasan a cumplidas: todos sus criterios ya tenían evidencia | check_ordenes | docs/ORDENES.md, docs/PLAN_ANTIGRAVITY.md | |
+| P8.47 | be180d2f | 2026-11-26 | O-20261126-1, -2 y -4 pasan a cumplidas: todos sus criterios ya tenían evidencia | check_ordenes | docs/ORDENES.md, docs/PLAN_ANTIGRAVITY.md | |
+| P8.48 | 00eec98e | 2026-11-30 | Nada visible: orden O-20261130-1 y sus criterios en docs/ORDENES.md | check_prompt_unico, check_ordenes (sin tools/gates.sh entero: fallo F-20261130-1) | docs/ORDENES.md, docs/PROMPTS_ANTIGRAVITY.md | |
+| P8.48 | 02505ea5 | 2026-11-30 | Nada visible: el STEAM y el asombro cotidiano añadidos a O-20261130-1 | check_prompt_unico, check_ordenes (sin tools/gates.sh entero: fallo F-20261130-1) | docs/ORDENES.md, docs/PROMPTS_ANTIGRAVITY.md | |
+| P8.48 | b98a64b0 | 2026-11-30 | Nada visible: prompt P12 para Antigravity (director Gemini 4 Neon, obrero Gemini 4 Hydrogen) | check_prompt_unico, check_ordenes (sin tools/gates.sh entero: fallo F-20261130-1) | docs/ORDENES.md, docs/PROMPTS_ANTIGRAVITY.md | |
+| P8.48 | a4327de4 | 2026-11-30 | Nada visible: prompt P13 con guardado paso a paso y sin paradas | check_prompt_unico, check_ordenes (sin tools/gates.sh entero: fallo F-20261130-1) | docs/ORDENES.md, docs/PROMPTS_ANTIGRAVITY.md | |
+| P8.48 | d61dc58a | 2026-11-30 | Nada visible: P13, commits wip sin gates y tareas solo en verde | check_prompt_unico, check_ordenes (sin tools/gates.sh entero: fallo F-20261130-1) | docs/ORDENES.md, docs/PROMPTS_ANTIGRAVITY.md | |
+| P8.48 | a73c74ea | 2026-11-30 | Nada visible: prompt P14, los audios solo se generan en GitHub | check_prompt_unico, check_ordenes (sin tools/gates.sh entero: fallo F-20261130-1) | docs/ORDENES.md, docs/PROMPTS_ANTIGRAVITY.md | |
+| P8.48 | este | 2026-11-30 | Nada visible: arreglo de F-20261130-1 y F-20261130-2 (M1-M5 en el vigente, gates de documentos en el pre-push y el CI de un minuto, commits sin paso admitidos solo si están registrados) y prompt P15 | check_prompt_unico (rojo con el fichero de antes, verde ahora), check_prompt_vigente, check_registro_commits, check_ordenes, check_fallos, generadores_al_dia | docs/FALLOS.md, docs/PROMPTS_ANTIGRAVITY.md, tools/check_prompt_unico.py, tools/check_registro_commits.py, tools/generadores_al_dia.sh | |
