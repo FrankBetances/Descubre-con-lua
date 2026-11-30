@@ -24,8 +24,8 @@
 | T-02 | Fase 2 | `hecha` | Generador de 24 iconos vectoriales propios + hoja de contactos |
 | T-03 | Fase 3 | `hecha` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
 | T-04 | Fase 3 | `hecha` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
-| T-05 | Fase 3 | `en obra` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
-| T-06 | Fase 3 | `pendiente` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
+| T-05 | Fase 3 | `hecha` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
+| T-06 | Fase 3 | `en obra` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
 | T-07 | Fase 4 | `pendiente` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
 | T-08 | Fase 4 | `pendiente` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
 | T-09 | Fase 4 | `pendiente` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
@@ -136,7 +136,7 @@
   - `python3 tools/check_finalidade.py`, `python3 tools/check_lexico_galicia.py`, `python3 tools/check_sin_repetir.py`, `python3 tools/check_no_emoji.py`, `tools/gates.sh` en verde.
 
 ### T-05 · Contenido JSON de las 4 secciones (`estimulacion_ui.json` y `seccions_asombro.json`)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `assets/content/escoita/estimulacion_ui.json` ampliado sin borrar claves previas + `assets/content/escoita/seccions_asombro.json` (50 entradas × 4 secciones = 200 bloques, incluido `0-2`); `check_finalidade.py`, `check_lexico_galicia.py`, `check_sin_repetir.py`, `check_no_emoji.py`, `generadores_al_dia.sh` OK.
 - **Qué se hace:**
   - Ampliar `assets/content/escoita/estimulacion_ui.json` **sin borrar ninguna clave existente**, añadiendo:
     - textos de la tarjeta superior «O asombro do mes / El asombro del mes» (rótulo, material en una línea, pregunta de pensar tipo «Que cres que pasará? / ¿Qué crees que pasará?», seguridad);
