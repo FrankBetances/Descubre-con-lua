@@ -29,8 +29,8 @@
 | T-07 | Fase 4 | `hecha` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
 | T-08 | Fase 4 | `hecha` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
 | T-09 | Fase 4 | `hecha` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
-| T-10 | Fase 5 | `en obra` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
-| T-11 | Fase 5 | `pendiente` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
+| T-10 | Fase 5 | `hecha` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
+| T-11 | Fase 5 | `en obra` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
 
 ---
 
@@ -252,7 +252,7 @@
 ## Fase 5 · Verificación, capturas y evidencias
 
 ### T-10 · Capturas antes/después, `test/capturas_test.dart` y prueba en escritorio Linux (Regla 1d)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** 28 PNGs en `docs/capturas/o20261130/` (antes desde `cd049bed0`, después de `capturas_test.dart --update-goldens` 130/130 OK, escala 1.8 con fontes reais e recheo do círculo `1`–`4`, e proba real en escritorio Linux `Xvfb` polos 2 camiños `Na casa → Hoxe/Explorar → Estimulación` e `Modo Aula → Recursos → Estimulación` en `gl`/`es`), `docs/o20261130/comparativa_antes_despues.md`, `check_manual_pantallas.py` (38 OK), `check_manual_build.py` OK.
 - **Qué se hace:**
   - Guardar capturas de **antes** (desde las capturas actuales o renderizadas del commit base `a73c74ea` en copia temporal) y de **después** en `gl` y `es` (también con escala de texto 1.8) de Explorar, Recursos y Estimulación (Na casa, Modo Aula y 0-2).
   - Regenerar capturas con `flutter test --tags capturas --update-goldens test/capturas_test.dart`.

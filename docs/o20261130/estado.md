@@ -4,11 +4,11 @@
 | --- | --- |
 | **Fecha** | 2026-11-30 |
 | **Agente** | Agente único (`antigravity/estimulacion-asombro`) |
-| **Tarea** | `T-10` (`P12.10`) en obra |
-| **Qué quedó hecho** | `T-09` cerrada: gate `tools/check_estimulacion_asombro.py` registrado en `tools/gates.sh` (verificado en verde + fallo en copia temporal) y `test/features/estimulacion_test.dart` ampliado (`20/20` OK en `gl`/`es`, Na casa/Modo Aula/0-2 a escala 1.8 e iconos `ico_*` en Explorar 11 + Recursos 16). |
-| **Qué falta de esa tarea** | Regenerar capturas con `capturas_test.dart --update-goldens`, guardar antes/después en `docs/capturas/o20261130/`, probar la app real en escritorio Linux con `Xvfb` sobre copia temporal (Regla 1d) e inspeccionar visualmente; luego `T-11` (`gates.sh`, `flutter test` y evidencias en `ORDENES.md`). |
-| **Siguiente paso exacto** | Guardar capturas de antes (`cd049bed0`), regenerar `capturas_test.dart`, arrancar en escritorio Linux con `Xvfb`, crear `docs/o20261130/comparativa_antes_despues.md` y cerrar `P12.10`. |
-| **Último commit** | `77c4fdd99` (`P12.8`; siguiente `P12.9`) |
+| **Tarea** | `T-11` (`P12.11`) en obra |
+| **Qué quedó hecho** | `T-10` cerrada: capturas antes/después en `docs/capturas/o20261130/` (28 PNGs: antes `cd049bed0`, después `capturas_test.dart` 130/130 OK, escala 1.8 con fontes reais e corrección do círculo numerado, percorrido real en escritorio Linux `Xvfb` polos dous camiños en `gl` e `es`), `comparativa_antes_despues.md`, `check_manual_pantallas.py` (38 OK) e `check_manual_build.py` OK. |
+| **Qué falta de esa tarea** | Executar todos os gates de `tools/gates.sh` (incluído `flutter build apk --release` + `aapt2`), toda a suite `flutter test --exclude-tags capturas`, escribir as evidencias comprobables nos 9 criterios de `O-20261130-1` en `docs/ORDENES.md` (mantendo `Estado: abierta`), e pechar `informes.md`. |
+| **Siguiente paso exacto** | Verificar APK release, gates completos e tests completos en verde; cubrir evidencias en `docs/ORDENES.md`, informe final en `docs/o20261130/informes.md` e empuxar `P12.11`. |
+| **Último commit** | `5f7cafecd` (`P12.9`; siguiente `P12.10`) |
 
 ---
 
@@ -23,4 +23,5 @@
 - **2026-11-30 · `P12.6` (`8b16e2404` + run `46510935139` -> `da620d118`/`b97cef4ac` · `T-06` hecha):** Corpus 43.439 locuciones y 200 nuevos audios sintetizados en GitHub Actions (`check_voice_coverage.py` + `prune_voice_assets.py --check` + picos <= `-1.1 dBFS` OK).
 - **2026-11-30 · `P12.7` (`029b45b35` · `T-07` hecha):** Iconos propios `ico_*` integrados en Explorar Familias (11/11) y Recursos Docentes (16/16) sin `Icons.*` de módulo (`158/158` tests OK).
 - **2026-11-30 · `P12.8` (`77c4fdd99` · `T-08` hecha):** Modelos Dart + rediseño completo de `EstimulacionScreen` en 4 secciones desde «O asombro do mes» (`23/23` tests OK, `0` issues analyzer).
-- **2026-11-30 · `P12.9` (`T-09` hecha):** Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` (verde + fallo simulado) y tests `estimulacion_test.dart` (`20/20` OK).
+- **2026-11-30 · `P12.9` (`5f7cafecd` · `T-09` hecha):** Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` (verde + fallo simulado) y tests `estimulacion_test.dart` (`20/20` OK).
+- **2026-11-30 · `P12.10` (`T-10` hecha):** Capturas antes/después (`capturas_test.dart` 130/130 OK, escala 1.8) + prueba real en escritorio Linux (`Xvfb`) polos 2 camiños (`gl`/`es`) + `docs/o20261130/comparativa_antes_despues.md`.

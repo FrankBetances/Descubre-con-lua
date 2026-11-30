@@ -926,8 +926,9 @@ class _CuadriculaSeccions extends StatelessWidget {
                     ),
                     const Spacer(),
                     Container(
-                      width: 28,
-                      height: 28,
+                      constraints:
+                          const BoxConstraints(minWidth: 28, minHeight: 28),
+                      padding: const EdgeInsets.all(6),
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
                         color: context.acento,
@@ -939,6 +940,7 @@ class _CuadriculaSeccions extends StatelessWidget {
                           fontFamily: AppTheme.fontTitulos,
                           fontSize: 14,
                           fontWeight: FontWeight.w700,
+                          height: 1.0,
                           color: Colors.white,
                         ),
                       ),
