@@ -36,3 +36,24 @@ Registrados en `docs/o20261130/dudas_frank.md`:
 
 ### Qué no se ha verificado
 - Esto no lo he verificado todavía: ejecución del obrero (`antigravity/estimulacion-asombro-obra`), auditoría de los 50 experimentos, renderizado de iconos, síntesis de voz en GitHub, rediseño de pantalla y compilación del APK release (pendiente de comprobar en Fase 5 tras fallo previo de NDK en `/opt/android-sdk/.temp`).
+
+## Informe 1 · Fases 1 y 2 completadas (`T-01` y `T-02`, 2026-11-30)
+
+**De la orden falta:**
+- **Experimentos auditados y propuestos para cambiar:** 50 de 50 auditados (`docs/estimulacion_asombro_auditoria.md`); 44/50 material simple y seguro, 41/50 con asombro visible, 36/50 cumplen ambos, 14/50 con experimento alternativo propuesto para Frank.
+- **Experimentos con campo `asombro` escrito en `steam_do_mes.json`:** 0 de 50 (siguiente paso `T-03`).
+- **Juegos simbólicos (`xogo_simbolico.json` + audio GitHub):** 0 de 50 (`T-04`, `T-06`).
+- **Iconos propios nuevos generados:** 24 de 24 en `assets/brand/laminas/ico_*.json` (20 de módulos + 4 de secciones) con hoja de contactos `docs/capturas/hoja_iconos_o20261130.png` inspeccionada. Falta integrarlos en Explorar/Recursos (`T-07`) y en las 4 secciones (`T-08`).
+- **Secciones con contenido atado al STEAM y asombro:** 0 de 200 (`T-05`).
+- **Pantalla rediseñada, gate, capturas gl/es (escala 1.8), prueba escritorio Linux y evidencias en `docs/ORDENES.md`:** pendientes (`T-08` a `T-11`).
+
+### Tareas completadas hasta aquí
+- `T-01` (`P12.1`, `8e54963e7`): `hecha` — auditoría de los 50 experimentos sin tocar `steam_do_mes.json`.
+- `T-02` (`P12.2`): `hecha` — `tools/gen_iconos_o20261130.py`, 24 láminas `ico_*.json` y `docs/capturas/hoja_iconos_o20261130.png`.
+- Bloqueadas: 0.
+
+### Gates corridos y resultado
+- `gen_iconos_o20261130.py --check`, `check_laminas.py` (4096 láminas, 70878 formas), `check_licencias.py`, `check_no_emoji.py`, `check_bundled_assets.py`, `check_finalidade.py`, `check_lexico_galicia.py`, `generadores_al_dia.sh`: todos **PASS**.
+
+### Capturas
+- `docs/capturas/hoja_iconos_o20261130.png` (25 celdas: `ico_estimulacion [REF]` + 24 iconos nuevos).

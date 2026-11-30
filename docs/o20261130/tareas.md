@@ -21,8 +21,8 @@
 | Tarea | Fase | Estado | Título |
 | --- | --- | --- | --- |
 | T-01 | Fase 1 | `hecha` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
-| T-02 | Fase 2 | `en obra` | Generador de 24 iconos vectoriales propios + hoja de contactos |
-| T-03 | Fase 3 | `pendiente` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
+| T-02 | Fase 2 | `hecha` | Generador de 24 iconos vectoriales propios + hoja de contactos |
+| T-03 | Fase 3 | `en obra` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
 | T-04 | Fase 3 | `pendiente` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
 | T-05 | Fase 3 | `pendiente` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
 | T-06 | Fase 3 | `pendiente` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
@@ -61,7 +61,7 @@
 ## Fase 2 · Iconos propios
 
 ### T-02 · Generador de 24 iconos vectoriales propios + hoja de contactos
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `tools/gen_iconos_o20261130.py --check`, 24 láminas `assets/brand/laminas/ico_*.json` (100×100, mismas esquinas/trazo/paleta que `ico_estimulacion.json`), `docs/capturas/hoja_iconos_o20261130.png` inspeccionada visualmente, `check_laminas.py` (4096 láminas, 70878 formas OK), `check_licencias.py`, `check_no_emoji.py`, `check_bundled_assets.py` OK.
 - **Qué se hace:**
   - Crear el script `tools/gen_iconos_o20261130.py` (con flag `--check` para verificar determinismo) que genera **24** láminas vectoriales nuevas en `assets/brand/laminas/` con el mismo formato que `assets/brand/laminas/ico_estimulacion.json`:
     - rejilla `vb: 100`, `vh: 100`;
