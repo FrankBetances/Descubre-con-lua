@@ -103,6 +103,10 @@ def main() -> int:
             h, _, asunto = linea.partition(" ")
             en_rango.add(h)
             mp = re.match(r"^(P\d+\.\d+):", asunto)
+            # F-20261130-2: un commit ya empujado sin paso no se reescribe
+            # (otras ramas parten de él); vale solo si su SHA tiene fila.
+            if not mp and any(h.startswith(s) for s in vistos - {"este"}):
+                continue
             if not mp:
                 fallos.append(f"commit {h[:8]} «{asunto}» no empieza por «P<n>.<m>:»")
             elif mp.group(1) not in pasos_registro:

@@ -33,6 +33,12 @@ def main() -> int:
         for k in OBRIGATORIO:
             if k not in bloque.group(1):
                 fallos.append(f"«{titulo}»: al prompt le falta «{k}»; no está entero")
+    # F-20261130-1: cambiar el vigente no puede dejar fuera lo ya aprobado.
+    import subprocess
+    r = subprocess.run([sys.executable, str(Path(__file__).with_name("check_prompt_vigente.py"))],
+                       capture_output=True, text=True, cwd=PROMPTS.parent.parent)
+    if r.returncode != 0:
+        fallos.append(r.stdout.strip())
     if fallos:
         print("FALLO (prompt único):\n  " + "\n  ".join(fallos))
         return 1

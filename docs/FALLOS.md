@@ -195,3 +195,13 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code midió «hecho» por lo mergeado y no por cada criterio, y puso el cierre del documento por delante del trabajo; check_ordenes solo miraba que la evidencia nombrara un fichero que existe, no que dijera que estaba hecho.
 - Guarda: tools/check_evidencia_honesta.py (en tools/gates.sh: falla si un criterio marcado hecho lleva en su evidencia «no lo he verificado», «sin esperar al final», «CI … en curso» o «aún no»; probado en rojo con el cierre engañoso del 26/11/2026)
 
+## F-20261130-1 · Rama de Claude Code en rojo al cambiar el prompt vigente de Antigravity
+- Qué pasó: al guardar P12, P13 y P14 como prompt vigente, Claude Code dejó P11 como sustituido y con él fuera del vigente las mejoras M1-M5 aprobadas, que tools/check_prompt_vigente.py exige. Empujó a claude/nice-clarke-m4m306 habiendo corrido solo check_prompt_unico.py y check_ordenes.py, no tools/gates.sh, y el CI de esa rama salió en rojo. Lo vio el director de Antigravity, no Claude Code. Lo hizo Claude Code.
+- Causa raíz: Claude Code eligió a mano qué gates correr antes del push (R000 pide los de tools/gates.sh), el hook pre-push no estaba activado en este clon y no miraba los gates de documentos, y check_prompt_unico.py no sabía nada de lo aprobado.
+- Guarda: tools/generadores_al_dia.sh (pre-push y primer paso del CI: ahora corre también check_prompt_unico, check_prompt_vigente, check_ordenes y check_fallos) y tools/check_prompt_unico.py (falla si el vigente deja fuera una mejora aprobada)
+
+## F-20261130-2 · El prompt de Antigravity y los commits de Claude Code saltándose el registro de commits
+- Qué pasó: los seis commits de Claude Code del 30/11/2026 sobre O-20261130-1 no empiezan por «P<n>.<m>:» ni tienen fila en el registro de docs/PLAN_ANTIGRAVITY.md, y el prompt P14 mandaba a Antigravity hacer commits «wip T-XX:», que tumban tools/check_registro_commits.py en local en cada tarea. El director de Antigravity ya hizo el primero (d000202d). Lo hizo Claude Code.
+- Causa raíz: Claude Code escribió los mensajes de commit y el prompt sin mirar las reglas de registro del repositorio, y no corrió check_registro_commits, que en CI se salta porque el clon no tiene historia.
+- Guarda: tools/generadores_al_dia.sh (pre-push: corre check_registro_commits con historia antes de cada push) y tools/check_registro_commits.py (un commit sin paso solo vale si su SHA está registrado; los nuevos siguen obligados a «P<n>.<m>:»)
+
