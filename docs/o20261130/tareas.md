@@ -28,8 +28,8 @@
 | T-06 | Fase 3 | `hecha` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
 | T-07 | Fase 4 | `hecha` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
 | T-08 | Fase 4 | `hecha` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
-| T-09 | Fase 4 | `en obra` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
-| T-10 | Fase 5 | `pendiente` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
+| T-09 | Fase 4 | `hecha` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
+| T-10 | Fase 5 | `en obra` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
 | T-11 | Fase 5 | `pendiente` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
 
 ---
@@ -225,7 +225,7 @@
   - `dart format --output=none --set-exit-if-changed .`, `flutter analyze`, `flutter test test/features/estimulacion_test.dart test/features/ar_estimulacion_test.dart test/features/steam/steam_do_mes_test.dart` y `tools/gates.sh` en verde.
 
 ### T-09 · Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `tools/check_estimulacion_asombro.py` (en `tools/gates.sh`) OK en repo y exit code `1` en copia temporal con `asombro` roto; `test/features/estimulacion_test.dart` ampliado (`20/20` OK en `gl`/`es`, Na casa/Modo Aula/0-2 a escala 1.8 y 27 módulos con láminas `ico_*`); `dart format` + `flutter analyze` (0 issues).
 - **Qué se hace:**
   - Crear `tools/check_estimulacion_asombro.py` y registrarlo en `tools/gates.sh`. Debe fallar (exit != 0) si:
     1. algún experimento de los 50 en `assets/content/steam/steam_do_mes.json` no tiene `asombro` en `gl` o `es`;

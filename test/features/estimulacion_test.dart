@@ -2,14 +2,19 @@ import 'dart:io';
 
 import 'package:descubre_con_lua/core/audio/mock_offline_audio_service.dart';
 import 'package:descubre_con_lua/core/audio/voice_id.dart';
+import 'package:descubre_con_lua/core/brand/lamina_vector.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/storage/calendario_store.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
 import 'package:descubre_con_lua/data/models/plan_escoita_model.dart';
+import 'package:descubre_con_lua/data/models/steam_do_mes_model.dart';
 import 'package:descubre_con_lua/data/repositories/content_repository.dart';
 import 'package:descubre_con_lua/features/docentes/views/hoxe_docentes_screen.dart';
 import 'package:descubre_con_lua/features/docentes/views/recursos_docentes_screen.dart';
+import 'package:descubre_con_lua/features/estimulacion/data/ar_estimulacion_model.dart';
 import 'package:descubre_con_lua/features/estimulacion/data/estimulacion_ui.dart';
+import 'package:descubre_con_lua/features/estimulacion/data/seccions_asombro_model.dart';
+import 'package:descubre_con_lua/features/estimulacion/data/xogo_simbolico_model.dart';
 import 'package:descubre_con_lua/features/estimulacion/views/estimulacion_screen.dart';
 import 'package:descubre_con_lua/features/familias/views/explorar_familias_screen.dart';
 import 'package:descubre_con_lua/features/familias/views/hoxe_familias_screen.dart';
@@ -49,13 +54,33 @@ void main() {
     TestWidgetsFlutterBinding.ensureInitialized();
     await EstimulacionUi.cargar();
     await Proxectos02.cargar();
+    await ArEstimulacionPlan.cargar();
+    SteamDoMes.sembrar(
+      SteamDoMes.fromRaw(
+        File(SteamDoMes.assetPath).readAsStringSync(),
+      ),
+    );
+    PlanXogoSimbolico.sembrar(
+      PlanXogoSimbolico.fromRaw(
+        File(PlanXogoSimbolico.asset).readAsStringSync(),
+      ),
+    );
+    PlanSeccionsAsombro.sembrar(
+      PlanSeccionsAsombro.fromRaw(
+        File(PlanSeccionsAsombro.asset).readAsStringSync(),
+      ),
+    );
     PlanEscoita.sembrar(
       PlanEscoita.fromRaw(
         File('assets/content/escoita/plan_mensual.json').readAsStringSync(),
       ),
     );
   });
-  tearDownAll(() => PlanEscoita.sembrar(null));
+  tearDownAll(() {
+    PlanEscoita.sembrar(null);
+    PlanXogoSimbolico.sembrar(null);
+    PlanSeccionsAsombro.sembrar(null);
+  });
 
   test('las 40 piezas tienen pensamiento STEAM en las cuatro edades', () async {
     final plan = PlanEscoita.fromRaw(
@@ -411,5 +436,350 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('estimulacion_screen')), findsOneWidget);
     });
+  });
+
+  group('O-20261130-1 · 4 seccións dende o asombro STEAM e iconas propias', () {
+    setUp(() {
+      PlanEscoita.sembrar(
+        PlanEscoita.fromRaw(
+          File('assets/content/escoita/plan_mensual.json').readAsStringSync(),
+        ),
+      );
+    });
+
+    test(
+        '50 asombros STEAM, 50 pezas graduadas de xogo simbólico e 200 seccións',
+        () {
+      final steam = SteamDoMes.fromRaw(
+        File(SteamDoMes.assetPath).readAsStringSync(),
+      );
+      final xogo = PlanXogoSimbolico.lido!;
+      final secs = PlanSeccionsAsombro.lido!;
+
+      expect(steam.experimentos, hasLength(50));
+      for (final e in steam.experimentos) {
+        expect(e.asombro, isNotNull, reason: e.id);
+        expect(e.asombro!.gl.trim(), isNotEmpty, reason: e.id);
+        expect(e.asombro!.es.trim(), isNotEmpty, reason: e.id);
+      }
+
+      expect(xogo.piezas, hasLength(50));
+      expect(secs.entradas, hasLength(50));
+      const cursos = [
+        'curso_0_2',
+        'curso_2_3',
+        'curso_3_4',
+        'curso_4_5',
+        'curso_5_6',
+      ];
+      for (final c in cursos) {
+        for (var mes = 1; mes <= 10; mes++) {
+          final p = xogo.para(c, mes);
+          expect(p, isNotNull, reason: '$c M$mes');
+          expect(p!.fraseModelo.gl.trim(), isNotEmpty);
+          expect(p.fraseModelo.es.trim(), isNotEmpty);
+          if (c == 'curso_0_2') {
+            expect(p.graduacion.es.toLowerCase(), contains('real'));
+          } else if (c == 'curso_2_3') {
+            expect(p.graduacion.es.toLowerCase(), contains('muñec'));
+          } else if (c == 'curso_3_4') {
+            expect(p.graduacion.es.toLowerCase(), contains('otro'));
+          } else {
+            expect(p.graduacion.es.toLowerCase(), contains('papel'));
+          }
+
+          final ent = secs.para(c, mes);
+          expect(ent, isNotNull, reason: 'sec $c M$mes');
+          expect(
+            ent!.seccions.keys.toList(),
+            ['imitacion', 'expresiva', 'receptiva', 'simbolico'],
+          );
+          for (final b in ent.seccions.values) {
+            expect(b.steamId, p.steamId);
+            expect(b.esperaAdulto.gl.trim(), isNotEmpty);
+            expect(b.esperaAdulto.es.trim(), isNotEmpty);
+          }
+        }
+      }
+    });
+
+    for (final lang in AppLanguage.deInterfaz) {
+      for (final enAula in [false, true]) {
+        for (final cursoId in ['curso_3_4', 'curso_0_2']) {
+          testWidgets(
+            '${lang.code} · ${enAula ? "Aula" : "Casa"} · $cursoId: 4 seccións en orde e todo o contido á escala 1.8',
+            (tester) async {
+              tester.view.physicalSize = const Size(360, 780);
+              tester.view.devicePixelRatio = 1.0;
+              addTearDown(tester.view.reset);
+
+              final audio = MockOfflineAudioService();
+              addTearDown(audio.dispose);
+
+              await tester.pumpWidget(
+                MediaQuery(
+                  data: const MediaQueryData(
+                    size: Size(360, 780),
+                    textScaler: TextScaler.linear(1.8),
+                  ),
+                  child: MaterialApp(
+                    theme:
+                        enAula ? AppTheme.temaDocentes : AppTheme.temaFamilias,
+                    home: EstimulacionScreen(
+                      language: lang,
+                      onLanguageChanged: (_) {},
+                      audioService: audio,
+                      initialCursoId: cursoId,
+                      initialMes: 1,
+                      enAula: enAula,
+                    ),
+                  ),
+                ),
+              );
+              await tester.pumpAndSettle();
+              expect(tester.takeException(), isNull);
+
+              expect(
+                find.byKey(const Key('estimulacion_asombro_mes')),
+                findsOneWidget,
+              );
+              expect(
+                find.byKey(const Key('estimulacion_seccions_grid')),
+                findsOneWidget,
+              );
+
+              final gl = lang == AppLanguage.gl;
+              final esperados = [
+                ('imitacion', '1. Imitación', 'ico_est_imitacion'),
+                (
+                  'expresiva',
+                  '2. Comunicación expresiva',
+                  'ico_est_expresiva',
+                ),
+                (
+                  'receptiva',
+                  '3. Comunicación receptiva',
+                  'ico_est_receptiva',
+                ),
+                (
+                  'simbolico',
+                  gl ? '4. Xogo simbólico' : '4. Juego simbólico',
+                  'ico_est_simbolico',
+                ),
+              ];
+              final pos = <Offset>[];
+              for (final (clave, titulo, icono) in esperados) {
+                final card =
+                    find.byKey(ValueKey('estimulacion_seccion_card_$clave'));
+                expect(card, findsOneWidget);
+                expect(
+                  find.descendant(of: card, matching: find.text(titulo)),
+                  findsOneWidget,
+                );
+                final lamina = tester.widget<LaminaEscena>(
+                  find.descendant(
+                    of: card,
+                    matching: find.byType(LaminaEscena),
+                  ),
+                );
+                expect(lamina.clave, icono);
+                pos.add(tester.getTopLeft(card));
+                expect(
+                  find.byKey(ValueKey('seccion_estimulacion_$clave')),
+                  findsOneWidget,
+                );
+              }
+              // Orde da cuadrícula 2x2: [0] arriba-esq, [1] arriba-der, [2] abaixo-esq, [3] abaixo-der.
+              expect(pos[0].dx, lessThan(pos[1].dx));
+              expect(pos[2].dx, lessThan(pos[3].dx));
+              expect(pos[0].dy, lessThan(pos[2].dy));
+              expect(pos[1].dy, lessThan(pos[3].dy));
+
+              // Contido previo recolocado + novos bloques.
+              if (cursoId == 'curso_0_2') {
+                expect(
+                  find.byKey(const Key('bloque_estimulacion_0_2')),
+                  findsOneWidget,
+                );
+              } else {
+                expect(
+                  find.byKey(const Key('bloque_estimulacion_pensamos')),
+                  findsOneWidget,
+                );
+                expect(
+                  find.byKey(const Key('bloque_estimulacion_modelo')),
+                  findsOneWidget,
+                );
+                expect(
+                  find.byKey(const Key('bloque_estimulacion_progresion')),
+                  findsOneWidget,
+                );
+                expect(
+                  find.byKey(const Key('bloque_estimulacion_escoita')),
+                  findsOneWidget,
+                );
+              }
+              expect(
+                find.byKey(const Key('bloque_estimulacion_ra')),
+                findsOneWidget,
+              );
+              expect(
+                find.byKey(const Key('bloque_estimulacion_ordes_tpr')),
+                findsOneWidget,
+              );
+              expect(
+                find.byKey(const Key('bloque_estimulacion_simbolico')),
+                findsOneWidget,
+              );
+
+              // Abrir unha sección illa esa vista; volver mostra as 4.
+              final btnSimb = find.byKey(
+                const ValueKey('estimulacion_seccion_card_simbolico'),
+              );
+              await tester.ensureVisible(btnSimb);
+              await tester.pumpAndSettle();
+              await tester.tap(btnSimb);
+              await tester.pumpAndSettle();
+
+              expect(
+                find.byKey(const ValueKey('seccion_estimulacion_simbolico')),
+                findsOneWidget,
+              );
+              expect(
+                find.byKey(const ValueKey('seccion_estimulacion_imitacion')),
+                findsNothing,
+              );
+              final btnTodas =
+                  find.byKey(const Key('estimulacion_todas_seccions'));
+              expect(btnTodas, findsOneWidget);
+              await tester.ensureVisible(btnTodas);
+              await tester.tap(btnTodas);
+              await tester.pumpAndSettle();
+              expect(
+                find.byKey(const ValueKey('seccion_estimulacion_imitacion')),
+                findsOneWidget,
+              );
+              expect(tester.takeException(), isNull);
+            },
+          );
+        }
+      }
+    }
+
+    testWidgets(
+      'Explorar (11) e Recursos (16) pintan láminas ico_* propias sen Icons.* de módulo',
+      (tester) async {
+        final repo = ContentRepository();
+        await tester.runAsync(() async {
+          await repo.loadCuentos();
+          await repo.loadProgramaTpr();
+          await repo.loadSteamUnits();
+        });
+
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            home: ExplorarFamiliasScreen(
+              repository: repo,
+              language: AppLanguage.gl,
+              onLanguageChanged: (_) {},
+              cursoId: 'curso_3_4',
+              onCambiarCurso: (_) {},
+              audioService: MockOfflineAudioService(),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        const clavesExplorar = [
+          'explorar_contos',
+          'explorar_ingles',
+          'explorar_movemento',
+          'explorar_ler',
+          'explorar_laminas',
+          'explorar_ciencia',
+          'explorar_contos_dialogados',
+          'explorar_xogos_escoita',
+          'explorar_steam_do_ano',
+          'explorar_estimulacion',
+          'explorar_ra',
+        ];
+        for (final k in clavesExplorar) {
+          final tile = find.byKey(ValueKey(k));
+          await tester.scrollUntilVisible(
+            tile,
+            250,
+            scrollable: find.byType(Scrollable).first,
+          );
+          expect(tile, findsOneWidget);
+          final lam = tester.widget<LaminaEscena>(
+            find.descendant(of: tile, matching: find.byType(LaminaEscena)),
+          );
+          expect(lam.clave, startsWith('ico_'));
+          expect(
+            find.descendant(of: tile, matching: find.byType(Icon)),
+            findsNothing,
+          );
+        }
+
+        await tester.pumpWidget(
+          MaterialApp(
+            key: const ValueKey('app_recursos'),
+            theme: AppTheme.temaDocentes,
+            home: RecursosDocentesScreen(
+              repository: repo,
+              language: AppLanguage.es,
+              onLanguageChanged: (_) {},
+              cursoId: 'curso_3_4',
+              audioService: MockOfflineAudioService(),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('recursos_docentes')), findsOneWidget);
+
+        const clavesRecursos = [
+          'recurso_asembleas',
+          'recurso_dinamicas',
+          'recurso_cancions',
+          'recurso_ciencia',
+          'recurso_contos_dialogados',
+          'recurso_steam_do_ano',
+          'recurso_estimulacion',
+          'recurso_ra',
+          'recurso_programacion',
+          'recurso_palabras',
+          'recurso_repaso',
+          'recurso_escoita',
+          'recurso_colocacions',
+          'recurso_sons',
+          'recurso_vocabulario',
+          'recurso_estratexias',
+        ];
+        for (final k in clavesRecursos) {
+          final fila = find.byKey(ValueKey(k));
+          if (fila.evaluate().isEmpty) {
+            await tester.scrollUntilVisible(
+              fila,
+              150,
+              scrollable: find.byType(Scrollable).first,
+            );
+          }
+          expect(fila, findsOneWidget, reason: 'Falta $k');
+          final lam = tester.widget<LaminaEscena>(
+            find.descendant(of: fila, matching: find.byType(LaminaEscena)),
+          );
+          expect(lam.clave, startsWith('ico_'));
+          // O único Icon nunha FilaPortal debe ser a frecha de navegación.
+          final iconas = tester
+              .widgetList<Icon>(
+                find.descendant(of: fila, matching: find.byType(Icon)),
+              )
+              .toList();
+          expect(iconas.map((i) => i.icon).toList(),
+              [Icons.chevron_right_rounded]);
+        }
+      },
+    );
   });
 }
