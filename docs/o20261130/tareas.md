@@ -23,8 +23,8 @@
 | T-01 | Fase 1 | `hecha` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
 | T-02 | Fase 2 | `hecha` | Generador de 24 iconos vectoriales propios + hoja de contactos |
 | T-03 | Fase 3 | `hecha` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
-| T-04 | Fase 3 | `en obra` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
-| T-05 | Fase 3 | `pendiente` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
+| T-04 | Fase 3 | `hecha` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
+| T-05 | Fase 3 | `en obra` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
 | T-06 | Fase 3 | `pendiente` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
 | T-07 | Fase 4 | `pendiente` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
 | T-08 | Fase 4 | `pendiente` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
@@ -109,7 +109,7 @@
   - `bash tools/generadores_al_dia.sh`, `python3 tools/check_finalidade.py`, `python3 tools/check_lexico_galicia.py`, `python3 tools/check_sin_repetir.py`, `tools/gates.sh` en verde.
 
 ### T-04 · Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `assets/content/escoita/xogo_simbolico.json` con 50/50 piezas graduadas por edad (0-2 real, 2-3 muñeco, 3-4 objeto por otro, 4-6 secuencias/papeles) atadas a `steam_id` y `asombro`; `check_finalidade.py`, `check_lexico_galicia.py`, `check_sin_repetir.py`, `check_no_emoji.py`, `generadores_al_dia.sh` OK. (Audios de `frase_modelo` pendientes de GitHub en `T-06`).
 - **Qué se hace:**
   - Crear `assets/content/escoita/xogo_simbolico.json` con exactamente **50 piezas** (5 cursos `curso_0_2`..`curso_5_6` × 10 meses 1..10).
   - Cada pieza incluye:
