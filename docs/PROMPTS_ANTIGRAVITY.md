@@ -923,7 +923,7 @@ Gemini 4 Neon · director jefe
 Gemini 4 Hydrogen · obrero ejecutor
 - Coge la primera tarea «pendiente» de docs/o20261130/tareas.md, la pone «en obra», la hace entera, deja su evidencia y la pone «para revisar». No coge otra hasta que el director acepte o devuelva la anterior.
 - No cambia el plan ni las tareas, ni decide nada que no esté en la tarea. Si algo no se puede hacer como dice, lo escribe en la tarea y la pone «devuelta» al director, sin improvisar.
-- Antes de cada push corre en local tools/gates.sh y los tests que toca la tarea, y solo empuja en verde.
+- Antes del commit que pone una tarea «para revisar» corre en local tools/gates.sh y los tests que toca la tarea, y solo la pone «para revisar» en verde. Los commits «wip» se empujan igual para no perder trabajo; las ramas antigravity/** no lanzan CI.
 
 PASO 0 · RAMAS
 - Director: crea antigravity/estimulacion-asombro desde origin/claude/nice-clarke-m4m306, que es main con la orden escrita en docs/ORDENES.md.
@@ -1025,7 +1025,7 @@ REGLAS
 - Privacidad: ningún permiso nuevo y ningún dato nuevo guardado. Sin INTERNET en release.
 - No se tocan .claude/, .agents/, CLAUDE.md ni pantallas fuera de esta orden.
 - No se inventan datos, citas ni resultados. Una afirmación sobre desarrollo infantil lleva su fuente con enlace o va marcada «por verificar». Lo no comprobado se dice con estas palabras: «esto no lo he verificado».
-- No se dice «hecho» sin la evidencia al lado. Nada se empuja con un gate en rojo.
+- No se dice «hecho» sin la evidencia al lado. Ninguna tarea pasa a «para revisar» ni se acepta con un gate en rojo.
 
 CIERRE
 Cuando el director haya aceptado todas las tareas y la rama antigravity/estimulacion-asombro esté en verde con tools/gates.sh y flutter test, empuja esa rama y se lo dice a Frank para que Claude Code la revise. Ni el director ni el obrero mergean en main.
