@@ -703,6 +703,9 @@ Estado: abierta
 > (30/11/2026) «Ayudame a estructura una mejora primero de los iconos , me encanta mucho el icono de estimulación de lenguaje y pensamiento, ademas quiero mejorar la estructura, tanto de la UX UI del modulo de estimulación de lenguaje y pensamiento, me gustaria poder agruparla en 4 secciones 1- Imitación 2- Comunicación expresiva 3- Comunicación receptiva 4- Juegos simbólicos»
 Fuente: assets/brand/laminas/ico_estimulacion.json (el icono que gusta a Frank: lámina vectorial propia de 100×100 y 9 formas), lib/features/familias/views/explorar_familias_screen.dart (los demás módulos usan Icons.* de Material), lib/features/estimulacion/views/estimulacion_screen.dart y assets/content/escoita/estimulacion_ui.json (los 5 bloques de hoy: Escucha, Palabras que crecen, Háblale así, Pensamos STEAM, Realidad aumentada; y el bloque propio de 0-2)
 Reparto: Claude Code. Fase de estructura: propuesta a Frank antes de programar.
+> (30/11/2026) «Quiero que el proyecto lo haga gemini y luego tu lo revises, dame el prompt para que sea gemini quien haga el trabajo»
+> (30/11/2026) «ademas necesito que indique que el modelo gemini 4 neon sera el director jefe del proyecto y que el obrero ejecutor sera gemini 4 hydrogen»
+Reparto (30/11/2026): Antigravity con Gemini 4 Neon como director jefe y Gemini 4 Hydrogen como obrero ejecutor, con el prompt P12 de docs/PROMPTS_ANTIGRAVITY.md; Claude Code revisa al final.
 > (30/11/2026) «ademas necesito que sea el steam y el asombro cotidiano lo que vertebre todo, que con actividades simples pero que generan mucho asombro en los niños»
 Fuente añadida: assets/content/steam/steam_do_mes.json (50 experimentos, 10 meses × 5 edades, con material, aula, casa, observar, ordes y seguridade; ninguno tiene un campo que diga cuál es el momento de asombro)
 
