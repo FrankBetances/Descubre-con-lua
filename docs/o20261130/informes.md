@@ -14,13 +14,13 @@
 - **Evidencias escritas en `docs/ORDENES.md` (sin marcar la orden como cumplida):** pendientes (T-11).
 
 ### Tareas
-- Creadas `T-01` a `T-11` en estado `pendiente` en `docs/o20261130/tareas.md` (alineadas con `P12.1`–`P12.11` y `docs/PLAN_ANTIGRAVITY.md`).
-- Aceptadas: 0. Devueltas: 0.
+- Creadas `T-01` a `T-11` en estado `pendiente` en `docs/o20261130/tareas.md` (alineadas con `P12.1`–`P12.11`, `docs/PLAN_ANTIGRAVITY.md` y modo automático P16 sin esperas entre tareas).
+- Aceptadas: 0. Devueltas: 0. Para revisar: 0.
 
 ### Commits
-- Base actualizada: `3ceac43f` (`origin/claude/nice-clarke-m4m306`, con arreglos F-20261130-1 y F-20261130-2).
-- Rama del director: `antigravity/estimulacion-asombro` (`d000202d`, merge `0e9f65f7` y registro `P12.0`).
-- Rama del obrero (`origin/antigravity/estimulacion-asombro-obra`): todavía no creada en remoto.
+- Base actualizada: `cd049bed0` (`origin/claude/nice-clarke-m4m306`, prompt P16 automático y arreglos F-20261130-1/2/3).
+- Rama del director: `antigravity/estimulacion-asombro` (`d000202d`, `df24cc087`, `6ebded3c0` + actualización P16).
+- Rama del obrero (`origin/antigravity/estimulacion-asombro-obra`): todavía no creada en remoto; no hay tareas `para revisar` aún.
 
 ### Gates corridos en este paso
 - Se corre `bash tools/generadores_al_dia.sh` (14 checks, incluidos `check_prompt_unico.py`, `check_prompt_vigente.py`, `check_ordenes.py`, `check_fallos.py` y `check_registro_commits.py`) y gates de léxico/finalidad/emoji antes de empujar.

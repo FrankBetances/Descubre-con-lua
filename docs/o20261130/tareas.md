@@ -3,16 +3,17 @@
 - **Orden:** `O-20261130-1` (`docs/ORDENES.md`, líneas 701–725)
 - **Director jefe:** Gemini 4 Neon (rama `antigravity/estimulacion-asombro`)
 - **Obrero ejecutor:** Gemini 4 Hydrogen (rama `antigravity/estimulacion-asombro-obra`)
-- **Base:** `origin/claude/nice-clarke-m4m306` (`a73c74ea`)
-- **Estados posibles:** `pendiente` | `en obra` | `para revisar` | `aceptada` | `devuelta`
+- **Base:** `origin/claude/nice-clarke-m4m306` (`cd049bed0`)
+- **Estados posibles:** `pendiente` | `en obra` | `para revisar` | `bloqueada` | `aceptada` | `devuelta`
 
-## Reglas operativas para el obrero
+## Reglas operativas para el obrero (MODO AUTOMÁTICO · P16)
 1. Antes de coger cada tarea, hace `git fetch origin`, `git merge --no-edit origin/antigravity/estimulacion-asombro` en `antigravity/estimulacion-asombro-obra` y activa `git config core.hooksPath tools/git-hooks` (nunca `--no-verify`).
-2. Coge siempre la primera tarea en estado `pendiente`, la cambia a `en obra`, la ejecuta entera, deja su evidencia y la pasa a `para revisar`. No coge la siguiente hasta que el director la marque `aceptada` o `devuelta`.
-3. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto; solo el obrero añade filas `P12.1`–`P12.11`). Hace commit y push cada fichero o lote (máximo cada 30 minutos).
-4. Antes del commit que cambia una tarea a `para revisar`, corre en local `tools/gates.sh` y los tests de la tarea, y solo pasa a `para revisar` en verde.
-5. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all`), esperando a verde y haciendo `git pull`.
-6. **Seguridad y producto:** sin borrar ni sustituir contenido existente (R-BORRAR); sin lenguaje clínico (`check_finalidade.py`); usar `neno/nena` y `niño/niña` (`check_lexico_galicia.py`); sin emoji del sistema (`check_no_emoji.py`); sin licencias NC/ND (`check_licencias.py`); sin permisos nuevos ni `INTERNET`.
+2. **Sin esperas:** primero arregla cualquier tarea en estado `devuelta` si la hay; después coge la primera tarea `pendiente`, la pone `en obra`, la ejecuta entera, se pasa a sí mismo la revisión del director (diff, gates, tests, capturas `gl`/`es`), deja su evidencia y la pone `para revisar`. Acto seguido pasa a la siguiente tarea hasta completar `T-11`, **sin esperar al director ni a Frank**.
+3. Si algo no se puede hacer o un gate sigue en rojo tras intentar arreglarlo, marca la tarea `bloqueada`, anota el error exacto en `docs/o20261130/dudas_frank.md` y continúa con la siguiente tarea que no dependa de ella.
+4. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto; solo el obrero añade filas `P12.1`–`P12.11`). Hace commit y push cada fichero o lote (máximo cada 30 minutos).
+5. Antes del commit que cambia una tarea a `para revisar`, corre en local `tools/gates.sh` y los tests de la tarea, y solo pasa a `para revisar` en verde.
+6. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all`), esperando a verde y haciendo `git pull`.
+7. **Seguridad y producto:** sin borrar ni sustituir contenido existente (R-BORRAR); sin lenguaje clínico (`check_finalidade.py`); usar `neno/nena` y `niño/niña` (`check_lexico_galicia.py`); sin emoji del sistema (`check_no_emoji.py`); sin licencias NC/ND (`check_licencias.py`); sin permisos nuevos ni `INTERNET`.
 
 ---
 
@@ -89,7 +90,7 @@
   - `python3 tools/check_bundled_assets.py`
   - `tools/gates.sh` en verde y hoja de contactos `docs/capturas/hoja_iconos_o20261130.png` inspeccionable.
 
-*(Punto de control del director tras aceptar T-01 y T-02: informe de Fases 1 y 2 en `docs/o20261130/informes.md`; continúa Fase 3 sin esperar a Frank.)*
+*(Sin parada: al acabar `T-02`, el obrero sigue directamente con `T-03`–`T-11`. El director revisa en lote las tareas `para revisar` cuando esté activo y escribe su informe en `docs/o20261130/informes.md`.)*
 
 ---
 
