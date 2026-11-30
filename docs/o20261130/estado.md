@@ -3,17 +3,16 @@
 | Campo | Valor |
 | --- | --- |
 | **Fecha** | 2026-11-30 |
-| **Agente** | Gemini 4 Neon (Director jefe) |
-| **Tarea** | PASO 0 / Revisión de turno · Sincronización con P16 (`cd049bed0`) y revisión de pendientes |
-| **Qué quedó hecho** | Merge de `origin/claude/nice-clarke-m4m306` (`cd049bed0`, prompt P16 automático y arreglo `F-20261130-3`) en `antigravity/estimulacion-asombro`. Cerrado SHA `cd049bed0` en `docs/PLAN_ANTIGRAVITY.md`. Corregidas las reglas de `docs/o20261130/tareas.md` a modo automático P16 (el obrero hace `T-01` a `T-11` seguidas sin esperar al director). Comprobado que `origin/antigravity/estimulacion-asombro-obra` todavía no existe y no hay ninguna tarea `para revisar`. |
-| **Qué falta de esa tarea** | No hay nada que revisar aún; quedan por ejecutar `T-01` a `T-11` por el obrero (`Gemini 4 Hydrogen`). |
-| **Siguiente paso exacto** | El director termina su turno sin esperar. Cuando el obrero haya creado `antigravity/estimulacion-asombro-obra` y dejado tareas `para revisar` (o terminado `T-11`), el director hará `git fetch origin`, revisará en lote todas las tareas `para revisar`, correrá gates/tests, inspeccionará capturas y mergeará las aceptadas. |
-| **Último commit** | `cd049bed0` (base mergeada; actualizado al commitear este paso `P12.0`) |
+| **Agente** | Agente único (`antigravity/estimulacion-asombro`) |
+| **Tarea** | `T-01` (`P12.1`) hecha → iniciando `T-02` (`P12.2`) |
+| **Qué quedó hecho** | Corregido `docs/o20261130/tareas.md` al modo de agente único sin esperas. Auditados los 50 experimentos de `assets/content/steam/steam_do_mes.json` en `docs/estimulacion_asombro_auditoria.md` (50/50 filas, 44 material simple/seguro, 41 asombro visible, 36 cumplen ambos, 14 con alternativa propuesta para Frank; `steam_do_mes.json` sin modificar). |
+| **Qué falta de esa tarea** | Nada de `T-01`. Siguen `T-02` a `T-11`. |
+| **Siguiente paso exacto** | Ejecutar `T-02` (`P12.2`): crear `tools/gen_iconos_o20261130.py` para generar las 24 láminas vectoriales `assets/brand/laminas/ico_*.json` (100×100, misma familia/trazo/paleta que `ico_estimulacion.json`) y la hoja de contactos `docs/capturas/hoja_iconos_o20261130.png`, verificar `--check`, `check_laminas.py`, `check_licencias.py`, `check_no_emoji.py`, `check_bundled_assets.py` y commitear `P12.2:`. |
+| **Último commit** | `ba8ec46de` (se actualiza con `P12.1`) |
 
 ---
 
 ## Historial
 
-- **2026-11-30 · Director (Gemini 4 Neon) · PASO 0 (`d000202d`):** Rama `antigravity/estimulacion-asombro` creada desde `origin/claude/nice-clarke-m4m306`. Plan completo de 11 tareas (`T-01`–`T-11`) en `docs/o20261130/tareas.md`, supuestos en `docs/o20261130/dudas_frank.md` e informe inicial en `docs/o20261130/informes.md`.
-- **2026-11-30 · Director (Gemini 4 Neon) · `P12.0` (`df24cc087`–`6ebded3c0`):** Merge de `origin/claude/nice-clarke-m4m306` (`3ceac43f`, arreglos F-20261130-1 y F-20261130-2), `core.hooksPath` activado y registro `P12.0` en `docs/PLAN_ANTIGRAVITY.md`.
-- **2026-11-30 · Director (Gemini 4 Neon) · `P12.0`:** Merge de `origin/claude/nice-clarke-m4m306` (`cd049bed0`, P16 automático), reglas de `tareas.md` actualizadas para no esperar al director, y comprobado que no hay tareas `para revisar` todavía.
+- **2026-11-30 · `P12.0` (`d000202d`–`ba8ec46de`):** Plan, sincronización con base `cd049bed0`, `core.hooksPath` activado.
+- **2026-11-30 · `P12.1` (`T-01` hecha):** Auditoría de 50 experimentos en `docs/estimulacion_asombro_auditoria.md` (36 cumplen ambos, 14 con alternativa propuesta).

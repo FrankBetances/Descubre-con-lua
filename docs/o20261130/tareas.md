@@ -1,18 +1,17 @@
 # Plan de tareas · O-20261130-1
 
 - **Orden:** `O-20261130-1` (`docs/ORDENES.md`, líneas 701–725)
-- **Director jefe:** Gemini 4 Neon (rama `antigravity/estimulacion-asombro`)
-- **Obrero ejecutor:** Gemini 4 Hydrogen (rama `antigravity/estimulacion-asombro-obra`)
-- **Base:** `origin/claude/nice-clarke-m4m306` (`cd049bed0`)
-- **Estados posibles:** `pendiente` | `en obra` | `para revisar` | `bloqueada` | `aceptada` | `devuelta`
+- **Rama única:** `antigravity/estimulacion-asombro` (un solo agente ejecuta `T-01` a `T-11` seguidas y se revisa cada tarea antes de darla por hecha)
+- **Base:** `origin/claude/nice-clarke-m4m306` (`cd049bed0` / último merge)
+- **Estados posibles:** `pendiente` | `en obra` | `hecha` | `bloqueada`
 
-## Reglas operativas para el obrero (MODO AUTOMÁTICO · P16)
-1. Antes de coger cada tarea, hace `git fetch origin`, `git merge --no-edit origin/antigravity/estimulacion-asombro` en `antigravity/estimulacion-asombro-obra` y activa `git config core.hooksPath tools/git-hooks` (nunca `--no-verify`).
-2. **Sin esperas:** primero arregla cualquier tarea en estado `devuelta` si la hay; después coge la primera tarea `pendiente`, la pone `en obra`, la ejecuta entera, se pasa a sí mismo la revisión del director (diff, gates, tests, capturas `gl`/`es`), deja su evidencia y la pone `para revisar`. Acto seguido pasa a la siguiente tarea hasta completar `T-11`, **sin esperar al director ni a Frank**.
-3. Si algo no se puede hacer o un gate sigue en rojo tras intentar arreglarlo, marca la tarea `bloqueada`, anota el error exacto en `docs/o20261130/dudas_frank.md` y continúa con la siguiente tarea que no dependa de ella.
-4. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto; solo el obrero añade filas `P12.1`–`P12.11`). Hace commit y push cada fichero o lote (máximo cada 30 minutos).
-5. Antes del commit que cambia una tarea a `para revisar`, corre en local `tools/gates.sh` y los tests de la tarea, y solo pasa a `para revisar` en verde.
-6. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all`), esperando a verde y haciendo `git pull`.
+## Reglas operativas (AGENTE ÚNICO · SIN ESPERAS)
+1. Al empezar, y cada vez que se reanude, hace `git fetch origin`, `git checkout antigravity/estimulacion-asombro`, `git pull`, `git merge --no-edit origin/claude/nice-clarke-m4m306` y activa `git config core.hooksPath tools/git-hooks` (nunca `--no-verify`).
+2. **Sin esperas:** hace `T-01` a `T-11` seguidas, en orden, sin parar entre una y otra hasta terminar las 11.
+3. **Revisión propia antes de marcar `hecha`:** relee el diff entero, corre en local `tools/gates.sh` y los tests de la tarea, mira las capturas en `gl` y `es` si hay cambio visual, y comprueba que la evidencia cumple su criterio de `O-20261130-1` sin borrar ni sustituir nada.
+4. Si un gate sigue en rojo tras intentar arreglarlo, marca la tarea `bloqueada`, anota el error exacto en `docs/o20261130/dudas_frank.md` y continúa con la siguiente tarea que no dependa de ella.
+5. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto). Commit y push cada fichero o lote (máximo cada 30 minutos).
+6. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro -f lang=all`), esperando a verde y haciendo `git pull`.
 7. **Seguridad y producto:** sin borrar ni sustituir contenido existente (R-BORRAR); sin lenguaje clínico (`check_finalidade.py`); usar `neno/nena` y `niño/niña` (`check_lexico_galicia.py`); sin emoji del sistema (`check_no_emoji.py`); sin licencias NC/ND (`check_licencias.py`); sin permisos nuevos ni `INTERNET`.
 
 ---
@@ -21,8 +20,8 @@
 
 | Tarea | Fase | Estado | Título |
 | --- | --- | --- | --- |
-| T-01 | Fase 1 | `pendiente` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
-| T-02 | Fase 2 | `pendiente` | Generador de 24 iconos vectoriales propios + hoja de contactos |
+| T-01 | Fase 1 | `hecha` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
+| T-02 | Fase 2 | `en obra` | Generador de 24 iconos vectoriales propios + hoja de contactos |
 | T-03 | Fase 3 | `pendiente` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
 | T-04 | Fase 3 | `pendiente` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
 | T-05 | Fase 3 | `pendiente` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
@@ -38,7 +37,7 @@
 ## Fase 1 · Auditoría de los 50 experimentos
 
 ### T-01 · Auditoría de los 50 experimentos STEAM
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `docs/estimulacion_asombro_auditoria.md` (50/50 auditados: 44/50 material simple y seguro, 41/50 con asombro visible, 36 cumplen ambos, 14 con propuesta alternativa; `steam_do_mes.json` sin cambios; `check_finalidade.py`, `check_lexico_galicia.py`, `check_no_emoji.py`, `generadores_al_dia.sh` OK).
 - **Qué se hace:**
   - Leer todos los 50 experimentos de `assets/content/steam/steam_do_mes.json` (5 cursos: `curso_0_2`, `curso_2_3`, `curso_3_4`, `curso_4_5`, `curso_5_6` × 10 meses).
   - Crear `docs/estimulacion_asombro_auditoria.md` con una tabla de exactamente **50 filas** y estas 5 columnas:
