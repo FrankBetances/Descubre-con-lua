@@ -22,8 +22,8 @@
 | --- | --- | --- | --- |
 | T-01 | Fase 1 | `hecha` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
 | T-02 | Fase 2 | `hecha` | Generador de 24 iconos vectoriales propios + hoja de contactos |
-| T-03 | Fase 3 | `en obra` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
-| T-04 | Fase 3 | `pendiente` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
+| T-03 | Fase 3 | `hecha` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
+| T-04 | Fase 3 | `en obra` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
 | T-05 | Fase 3 | `pendiente` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
 | T-06 | Fase 3 | `pendiente` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
 | T-07 | Fase 4 | `pendiente` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
@@ -96,7 +96,7 @@
 ## Fase 3 · Contenido
 
 ### T-03 · Añadir campo `asombro` (`gl` y `es`) a los 50 experimentos en `steam_do_mes.json`
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `assets/content/steam/steam_do_mes.json` con 50/50 `asombro.gl` y `asombro.es` no vacíos y cero campos previos modificados; `generadores_al_dia.sh` (14/14 OK), `check_finalidade.py`, `check_lexico_galicia.py`, `check_sin_repetir.py`, `check_no_emoji.py` OK.
 - **Qué se hace:**
   - Añadir el campo `"asombro": {"gl": "...", "es": "..."}` a cada uno de los 50 experimentos de `assets/content/steam/steam_do_mes.json`, tomando los textos validados en `docs/estimulacion_asombro_auditoria.md` (T-01).
   - **Regla R-BORRAR:** no borrar, sustituir ni alterar ningún campo existente de ningún experimento. Los experimentos alternativos de T-01 permanecen solo como propuesta en la auditoría.
