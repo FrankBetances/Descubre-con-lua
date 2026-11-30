@@ -805,10 +805,13 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                     _add(_localized(peza), "tutor",
                          f"biblioteca/{cid}/significado", seen)
 
-    # STEAM del mes (F8): las órdenes en inglés y su significado gl/es.
+    # STEAM del mes (F8 + O-20261130-1): órdenes en inglés, significado y asombro gl/es.
     steam_mes = content_dir / "steam" / "steam_do_mes.json"
     if steam_mes.exists():
         for exp in json.loads(steam_mes.read_text(encoding="utf-8")).get("experimentos") or []:
+            if isinstance(exp.get("asombro"), dict):
+                _add(_localized(exp["asombro"]), "tutor",
+                     f"steam/{exp.get('id', '?')}/asombro", seen)
             for orde in exp.get("ordes") or []:
                 texto = str(orde.get("en", ""))
                 if not texto:
@@ -945,6 +948,15 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                         _one_neno(str(m["modelo_en"]), f"{fonte}/modelo", seen)
                     if isinstance(m.get("modelo_significado"), dict):
                         _add(_localized(m["modelo_significado"]), "tutor", f"{fonte}/modelo/significado", seen)
+
+    # O-20261130-1 (T-04): Xogo simbólico (50 pezas: frase modelo gl e es).
+    xogo_json = content_dir / "escoita" / "xogo_simbolico.json"
+    if xogo_json.exists():
+        x_doc = json.loads(xogo_json.read_text(encoding="utf-8"))
+        for p in x_doc.get("piezas") or []:
+            if isinstance(p.get("frase_modelo"), dict):
+                _add(_localized(p["frase_modelo"]), "tutor",
+                     f"escoita/xogo_simbolico/{p.get('curso', '?')}/{p.get('mes', '?')}", seen)
 
     # P10.4: Realidade aumentada adaptada ao inglés (cámara e espello facial L01/L07).
     ar_json = content_dir / "escoita" / "ar_estimulacion.json"

@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-11-26T18:42:54Z",
- "entries": 43239,
+ "generatedAt": "2026-11-30T20:52:50Z",
+ "entries": 43439,
  "byStyle": {
   "child": 1449,
   "slow": 7436,
-  "tutor": 34354
+  "tutor": 34554
  },
  "byLang": {
   "en": 20063,
-  "es": 11586,
-  "gl": 11590
+  "es": 11686,
+  "gl": 11690
  },
  "corpus": [
   {
@@ -180925,6 +180925,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_0077db49_65",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Junto los dos filtros y enciendo una sala entera de color nuevo!",
+   "speech": "¡Junto los dos filtros y enciendo una sala entera de color nuevo!",
+   "source": "escoita/xogo_simbolico/curso_5_6/2",
+   "pack": false
+  },
+  {
    "id": "es_tutor_007bc86a_15",
    "lang": "es",
    "style": "tutor",
@@ -182219,6 +182228,15 @@
    "speech": "Golpear la madera",
    "source": "tpr.4_5.novembro/s2/4_5.novembro.s2.tap-on-wood/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_036acd37_108",
+   "lang": "es",
+   "style": "tutor",
+   "text": "De un aro vacío salen bolas transparentes que vuelan solas y desaparecen con un pop al rozarlas con un dedo.",
+   "speech": "De un aro vacío salen bolas transparentes que vuelan solas y desaparecen con un pop al rozarlas con un dedo.",
+   "source": "steam/STEAM-0_2-03/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_036fed38_60",
@@ -183931,6 +183949,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_07654e22_113",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La toalla en la mesa casi calla, pero en cuanto pasa el cepillo suave nace un ras-ras fuerte que antes no estaba.",
+   "speech": "La toalla en la mesa casi calla, pero en cuanto pasa el cepillo suave nace un rasras fuerte que antes no estaba.",
+   "source": "steam/STEAM-0_2-04/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_0768b45a_15",
    "lang": "es",
    "style": "tutor",
@@ -184924,6 +184951,15 @@
    "speech": "Barrer",
    "source": "tpr.3_4.novembro/s1/3_4.novembro.s1.sweep/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_09a16179_113",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al juntar dos filtros de color delante de la linterna, la luz en la pared cambia de color como por arte de magia.",
+   "speech": "Al juntar dos filtros de color delante de la linterna, la luz en la pared cambia de color como por arte de magia.",
+   "source": "steam/STEAM-5_6-10/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_09a66624_4",
@@ -186186,6 +186222,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_0ca4deb1_120",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al levantar el paño sobre las dos cestas, las manzanas brillantes aparecen juntas en un lado y el pan blando en el otro.",
+   "speech": "Al levantar el paño sobre las dos cestas, las manzanas brillantes aparecen juntas en un lado y el pan blando en el otro.",
+   "source": "steam/STEAM-0_2-01/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_0ca5e318_27",
    "lang": "es",
    "style": "tutor",
@@ -186256,6 +186301,15 @@
    "speech": "Hacer cosquillas",
    "source": "tpr.3_4.abril/s3/3_4.abril.s3.tickle/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_0cd7dd2c_60",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Esta tabla hace de montaña y el bloque es el camión rápido!",
+   "speech": "¡Esta tabla hace de montaña y el bloque es el camión rápido!",
+   "source": "escoita/xogo_simbolico/curso_3_4/3",
+   "pack": false
   },
   {
    "id": "es_tutor_0ce34cf5_15",
@@ -186744,6 +186798,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_0deabecd_125",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al girar rápido la peonza de cartón, las rayas de colores se mezclan en el aire y aparece un color nuevo delante de los ojos.",
+   "speech": "Al girar rápido la peonza de cartón, las rayas de colores se mezclan en el aire y aparece un color nuevo delante de los ojos.",
+   "source": "steam/STEAM-5_6-12/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_0deec0c1_10",
    "lang": "es",
    "style": "tutor",
@@ -187137,6 +187200,15 @@
    "text": "¡Mmm! ¡Jabón! ¡Bebé bonito!",
    "speech": "¡Mmm! ¡Jabón! ¡Bebé bonito!",
    "source": "biblioteca/HIS-035/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_0f0dff35_109",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Un mismo folio doblado en alas vuela por el pasillo y, con solo doblar la cola hacia arriba, gira en el aire.",
+   "speech": "Un mismo folio doblado en alas vuela por el pasillo y, con solo doblar la cola hacia arriba, gira en el aire.",
+   "source": "steam/STEAM-5_6-02/asombro",
    "pack": false
   },
   {
@@ -188382,6 +188454,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_122f9733_103",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al frotar agua y jabón nacen de repente montañas de espuma blanca que luego desaparecen bajo el chorro.",
+   "speech": "Al frotar agua y jabón nacen de repente montañas de espuma blanca que luego desaparecen bajo el chorro.",
+   "source": "steam/STEAM-2_3-03/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_1233d73c_12",
    "lang": "es",
    "style": "tutor",
@@ -189102,6 +189183,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_13ff74b0_57",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡La cuchara hace de espejo mágico que me pone boca abajo!",
+   "speech": "¡La cuchara hace de espejo mágico que me pone boca abajo!",
+   "source": "escoita/xogo_simbolico/curso_3_4/10",
+   "pack": false
+  },
+  {
    "id": "es_tutor_1401d03b_19",
    "lang": "es",
    "style": "tutor",
@@ -189181,6 +189271,15 @@
    "speech": "¡Hola, sol!",
    "source": "tpr.3_4.abril/s1/3_4.abril.s1.hello-sun/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_141899c1_103",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Con los ojos cerrados, un solo papel hace música distinta al arrugarlo, abanicarlo o rasgarlo despacio.",
+   "speech": "Con los ojos cerrados, un solo papel hace música distinta al arrugarlo, abanicarlo o rasgarlo despacio.",
+   "source": "steam/STEAM-5_6-01/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_1420d6df_22",
@@ -190173,6 +190272,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_16a5b27b_56",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Cucú! Apareció la manzana roja en la cesta de la fruta.",
+   "speech": "¡Cucú! Apareció la manzana roja en la cesta de la fruta.",
+   "source": "escoita/xogo_simbolico/curso_0_2/5",
+   "pack": false
+  },
+  {
    "id": "es_tutor_16a8b424_32",
    "lang": "es",
    "style": "tutor",
@@ -190341,6 +190449,15 @@
    "text": "¡Abraza al bebé como Lúa!",
    "speech": "¡Abraza al bebé como Lúa!",
    "source": "biblioteca/HIS-035/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_1745dbb9_58",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mi sombra cambió de sitio mientras el sol daba la vuelta!",
+   "speech": "¡Mi sombra cambió de sitio mientras el sol daba la vuelta!",
+   "source": "escoita/xogo_simbolico/curso_4_5/9",
    "pack": false
   },
   {
@@ -190983,6 +191100,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_191831ea_57",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Ras, ras, ras hace el cepillo! La toalla calla despacio.",
+   "speech": "¡Ras, ras, ras hace el cepillo! La toalla calla despacio.",
+   "source": "escoita/xogo_simbolico/curso_0_2/8",
+   "pack": false
+  },
+  {
    "id": "es_tutor_191a6b83_33",
    "lang": "es",
    "style": "tutor",
@@ -191577,6 +191703,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_1a61887d_113",
+   "lang": "es",
+   "style": "tutor",
+   "text": "El agua entra de golpe en el embudo y sale convertida en un hilo fino que hace subir el nivel del vaso sin parar.",
+   "speech": "El agua entra de golpe en el embudo y sale convertida en un hilo fino que hace subir el nivel del vaso sin parar.",
+   "source": "steam/STEAM-3_4-04/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_1a63ba77_27",
    "lang": "es",
    "style": "tutor",
@@ -191854,6 +191989,15 @@
    "speech": "Aerogenerador",
    "source": "tpr.5_6.abril/s3/5_6.abril.s3.wind-turbine/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_1aea4496_107",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La esponja seca se bebe el agua en un instante y, al apretarla con la mano, suelta un chorro delante de ti.",
+   "speech": "La esponja seca se bebe el agua en un instante y, al apretarla con la mano, suelta un chorro delante de ti.",
+   "source": "steam/STEAM-0_2-09/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_1aecb69e_25",
@@ -192978,6 +193122,15 @@
    "text": "bebida",
    "speech": "bebida",
    "source": "escoita/curso_3_4/6/drink/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_1da498da_70",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Ajusto la cola del avión como ingeniera para que vuele aún más lejos!",
+   "speech": "¡Ajusto la cola del avión como ingeniera para que vuele aún más lejos!",
+   "source": "escoita/xogo_simbolico/curso_5_6/6",
    "pack": false
   },
   {
@@ -195785,6 +195938,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_245777d7_71",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sube al barco, muñeco! La piedra se fue abajo, pero nosotros flotamos.",
+   "speech": "¡Sube al barco, muñeco! La piedra se fue abajo, pero nosotros flotamos.",
+   "source": "escoita/xogo_simbolico/curso_2_3/1",
+   "pack": false
+  },
+  {
    "id": "es_tutor_245909aa_8",
    "lang": "es",
    "style": "tutor",
@@ -198253,6 +198415,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_2a0f1845_125",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Una caja cerrada llena de repente el techo de estrellas brillantes y, al tapar un agujero con el dedo, una estrella se apaga.",
+   "speech": "Una caja cerrada llena de repente el techo de estrellas brillantes y, al tapar un agujero con el dedo, una estrella se apaga.",
+   "source": "steam/STEAM-2_3-06/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_2a0f53d6_66",
    "lang": "es",
    "style": "tutor",
@@ -199126,6 +199297,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_2c59a932_118",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La toalla ligera sale del agua pesando como una piedra y, al retorcerla, suelta un río que vuelve a llenar el barreño.",
+   "speech": "La toalla ligera sale del agua pesando como una piedra y, al retorcerla, suelta un río que vuelve a llenar el barreño.",
+   "source": "steam/STEAM-2_3-04/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_2c600a80_43",
    "lang": "es",
    "style": "tutor",
@@ -199297,6 +199477,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_2cd17565_116",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Sin decir ni una palabra, los destellos de la linterna en la pared responden sí o no desde la otra punta de la sala.",
+   "speech": "Sin decir ni una palabra, los destellos de la linterna en la pared responden sí o no desde la otra punta de la sala.",
+   "source": "steam/STEAM-5_6-05/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_2cd3a359_45",
    "lang": "es",
    "style": "tutor",
@@ -199411,6 +199600,15 @@
    "text": "Junta las dos palmas hacia dentro como quien dobla el folio por la mitad.",
    "speech": "Junta las dos palmas hacia dentro como quien dobla el folio por la mitad.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_2d2ad16c_60",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Uy, qué fría está la manzana! Qué gusto da el pan templado.",
+   "speech": "¡Uy, qué fría está la manzana! Qué gusto da el pan templado.",
+   "source": "escoita/xogo_simbolico/curso_0_2/6",
    "pack": false
   },
   {
@@ -199729,6 +199927,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_2e3382e5_62",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡La esponja tiene sed! Bebe agua y ahora la suelta en la mano.",
+   "speech": "¡La esponja tiene sed! Bebe agua y ahora la suelta en la mano.",
+   "source": "escoita/xogo_simbolico/curso_0_2/1",
+   "pack": false
+  },
+  {
    "id": "es_tutor_2e3c7050_14",
    "lang": "es",
    "style": "tutor",
@@ -200015,6 +200222,15 @@
    "speech": "Peludo",
    "source": "tpr.4_5.outubro/s2/4_5.outubro.s2.sly/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_2f151108_55",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira cuántas estrellas para el muñeco antes de dormir!",
+   "speech": "¡Mira cuántas estrellas para el muñeco antes de dormir!",
+   "source": "escoita/xogo_simbolico/curso_2_3/10",
+   "pack": false
   },
   {
    "id": "es_tutor_2f19a380_23",
@@ -203395,6 +203611,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_36ac070a_73",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Esta piedra grande para el oso grande, y la hoja pequeña para el muñeco!",
+   "speech": "¡Esta piedra grande para el oso grande, y la hoja pequeña para el muñeco!",
+   "source": "escoita/xogo_simbolico/curso_2_3/3",
+   "pack": false
+  },
+  {
    "id": "es_tutor_36b4a84a_57",
    "lang": "es",
    "style": "tutor",
@@ -203455,6 +203680,15 @@
    "text": "hilo",
    "speech": "hilo",
    "source": "escoita/curso_3_4/4/string/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_36cd2f2c_59",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira, muñeco, una estrella escondida dentro de la manzana!",
+   "speech": "¡Mira, muñeco, una estrella escondida dentro de la manzana!",
+   "source": "escoita/xogo_simbolico/curso_2_3/6",
    "pack": false
   },
   {
@@ -204133,6 +204367,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_38785d66_62",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡El vaso hace de radio secreta cuando el hilo está bien tenso!",
+   "speech": "¡El vaso hace de radio secreta cuando el hilo está bien tenso!",
+   "source": "escoita/xogo_simbolico/curso_3_4/4",
+   "pack": false
+  },
+  {
    "id": "es_tutor_3880e8a4_43",
    "lang": "es",
    "style": "tutor",
@@ -204454,6 +204697,15 @@
    "text": "¡Sacúdete! ¡Agua por todas partes!",
    "speech": "¡Sacúdete! ¡Agua por todas partes!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_3941a82b_56",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Chist, cae la hoja calladita para que duerma el muñeco!",
+   "speech": "¡Chist, cae la hoja calladita para que duerma el muñeco!",
+   "source": "escoita/xogo_simbolico/curso_2_3/4",
    "pack": false
   },
   {
@@ -206473,6 +206725,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_3e2e80d2_71",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Toco el tubo largo para el tren pesado y el corto para el tren rápido!",
+   "speech": "¡Toco el tubo largo para el tren pesado y el corto para el tren rápido!",
+   "source": "escoita/xogo_simbolico/curso_5_6/10",
+   "pack": false
+  },
+  {
    "id": "es_tutor_3e38746f_11",
    "lang": "es",
    "style": "tutor",
@@ -207127,6 +207388,15 @@
    "text": "¿Cuántos caracoles hay? ¡Tócalos: uno, dos, tres!",
    "speech": "¿Cuántos caracoles hay? ¡Tócalos: uno, dos, tres!",
    "source": "biblioteca/HIS-080/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_3fcccbe6_118",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al acercar la mano a la luz, la sombra crece gigante en la pared y en la ventana la hoja se enciende como una lámpara.",
+   "speech": "Al acercar la mano a la luz, la sombra crece gigante en la pared y en la ventana la hoja se enciende como una lámpara.",
+   "source": "steam/STEAM-0_2-12/asombro",
    "pack": false
   },
   {
@@ -209965,6 +210235,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_46604ba6_56",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Hola, perro gigante! Buenas noches, ya se fue a dormir.",
+   "speech": "¡Hola, perro gigante! Buenas noches, ya se fue a dormir.",
+   "source": "escoita/xogo_simbolico/curso_0_2/9",
+   "pack": false
+  },
+  {
    "id": "es_tutor_46664018_22",
    "lang": "es",
    "style": "tutor",
@@ -210709,6 +210988,15 @@
    "text": "Mira, Lúa abraza a la oveja. Suave...",
    "speech": "Mira, Lúa abraza a la oveja. Suave...",
    "source": "biblioteca/HIS-037/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_47c00be1_53",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡La hoja baila por el aire y la piedra cae derechita!",
+   "speech": "¡La hoja baila por el aire y la piedra cae derechita!",
+   "source": "escoita/xogo_simbolico/curso_0_2/3",
    "pack": false
   },
   {
@@ -213790,6 +214078,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_4f3e5262_109",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al abrir la tira doblada de colores alternos aparece un puente que sigue siempre el mismo ritmo sin romperse.",
+   "speech": "Al abrir la tira doblada de colores alternos aparece un puente que sigue siempre el mismo ritmo sin romperse.",
+   "source": "steam/STEAM-3_4-10/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_4f3f9e87_36",
    "lang": "es",
    "style": "tutor",
@@ -214870,6 +215167,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_51d8d10d_72",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡La toalla mojada pesa mucho! Tapamos al muñeco con la seca y calentita.",
+   "speech": "¡La toalla mojada pesa mucho! Tapamos al muñeco con la seca y calentita.",
+   "source": "escoita/xogo_simbolico/curso_2_3/8",
+   "pack": false
+  },
+  {
    "id": "es_tutor_51dac8be_45",
    "lang": "es",
    "style": "tutor",
@@ -214966,6 +215272,15 @@
    "text": "¿El puente está firme? ¿Por qué no se caen los patitos?",
    "speech": "¿El puente está firme? ¿Por qué no se caen los patitos?",
    "source": "biblioteca/HIS-059/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_521f3e2c_112",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Sin tocarlo con los dedos, el aire del abanico hace girar las aspas quietas cada vez más rápido como una hélice.",
+   "speech": "Sin tocarlo con los dedos, el aire del abanico hace girar las aspas quietas cada vez más rápido como una hélice.",
+   "source": "steam/STEAM-4_5-03/asombro",
    "pack": false
   },
   {
@@ -215194,6 +215509,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_52c33ec0_104",
+   "lang": "es",
+   "style": "tutor",
+   "text": "En cuanto dos manos suben o bajan desiguales, el peluche resbala y busca el equilibrio como un surfista.",
+   "speech": "En cuanto dos manos suben o bajan desiguales, el peluche resbala y busca el equilibrio como un surfista.",
+   "source": "steam/STEAM-4_5-01/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_52c82d20_4",
    "lang": "es",
    "style": "tutor",
@@ -215398,6 +215722,15 @@
    "text": "Jabón en las manos.",
    "speech": "Jabón en las manos.",
    "source": "gramatica/curso_0_2/4/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_5349c371_128",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Dos hielos iguales en dos vasos iguales: en un vaso se deshace casi delante de los ojos mientras el vaso queda helado por fuera.",
+   "speech": "Dos hielos iguales en dos vasos iguales: en un vaso se deshace casi delante de los ojos mientras el vaso queda helado por fuera.",
+   "source": "steam/STEAM-3_4-02/asombro",
    "pack": false
   },
   {
@@ -217597,6 +217930,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_59769cf8_71",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Giro el mapa como exploradora y encuentro el tesoro justo en su sitio!",
+   "speech": "¡Giro el mapa como exploradora y encuentro el tesoro justo en su sitio!",
+   "source": "escoita/xogo_simbolico/curso_5_6/7",
+   "pack": false
+  },
+  {
    "id": "es_tutor_5978ac96_10",
    "lang": "es",
    "style": "tutor",
@@ -218143,6 +218485,15 @@
    "text": "¿Puedes lanzar el avión suave? Uno, dos, tres... ¡fuuu!",
    "speech": "¿Puedes lanzar el avión suave? Uno, dos, tres... ¡fuuu!",
    "source": "biblioteca/HIS-098/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_5ac6e669_68",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Toc, toc en el pan duro! El blando sí que está rico para el muñeco.",
+   "speech": "¡Toc, toc en el pan duro! El blando sí que está rico para el muñeco.",
+   "source": "escoita/xogo_simbolico/curso_2_3/5",
    "pack": false
   },
   {
@@ -220141,6 +220492,15 @@
    "text": "¡Vamos a tocar un ritmo alegre! ¡Tap, tap, tap!",
    "speech": "¡Vamos a tocar un ritmo alegre! ¡Tap, tap, tap!",
    "source": "biblioteca/HIS-020/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_5f734639_112",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Dos gotas conocidas de amarillo y azul se tocan en el plato y hacen nacer un verde brillante que no estaba allí.",
+   "speech": "Dos gotas conocidas de amarillo y azul se tocan en el plato y hacen nacer un verde brillante que no estaba allí.",
+   "source": "steam/STEAM-5_6-09/asombro",
    "pack": false
   },
   {
@@ -222678,6 +223038,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_65e6c330_117",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Soltadas a la vez, la piedra cae recta y hace pum en la cesta mientras la hoja se queda bailando despacio en el aire.",
+   "speech": "Soltadas a la vez, la piedra cae recta y hace pum en la cesta mientras la hoja se queda bailando despacio en el aire.",
+   "source": "steam/STEAM-0_2-11/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_65ee3e6a_56",
    "lang": "es",
    "style": "tutor",
@@ -222957,6 +223326,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_666a1cb0_58",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Soy el viento y hago girar el molino más rápido cada vez!",
+   "speech": "¡Soy el viento y hago girar el molino más rápido cada vez!",
+   "source": "escoita/xogo_simbolico/curso_4_5/7",
+   "pack": false
+  },
+  {
    "id": "es_tutor_666a2d63_41",
    "lang": "es",
    "style": "tutor",
@@ -223062,6 +223440,15 @@
    "text": "La máscara divertida del Carnaval",
    "speech": "La máscara divertida del Carnaval",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_669e42d5_117",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Por fuera es redonda y lisa, pero al abrirla por el medio aparece una estrella escondida en el corazón de la manzana.",
+   "speech": "Por fuera es redonda y lisa, pero al abrirla por el medio aparece una estrella escondida en el corazón de la manzana.",
+   "source": "steam/STEAM-2_3-02/asombro",
    "pack": false
   },
   {
@@ -223404,6 +223791,15 @@
    "text": "seis",
    "speech": "seis",
    "source": "escoita/curso_4_5/6/six/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_67644705_104",
+   "lang": "es",
+   "style": "tutor",
+   "text": "El barco se queda arriba bailando en el agua y, justo al lado, la piedra baja hasta el fondo de una vez.",
+   "speech": "El barco se queda arriba bailando en el agua y, justo al lado, la piedra baja hasta el fondo de una vez.",
+   "source": "steam/STEAM-2_3-09/asombro",
    "pack": false
   },
   {
@@ -229295,6 +229691,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_753085fd_65",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Hoy hay tormenta en el parte: ¡le pongo el chubasquero al muñeco!",
+   "speech": "Hoy hay tormenta en el parte: ¡le pongo el chubasquero al muñeco!",
+   "source": "escoita/xogo_simbolico/curso_4_5/10",
+   "pack": false
+  },
+  {
    "id": "es_tutor_75322859_60",
    "lang": "es",
    "style": "tutor",
@@ -229562,6 +229967,15 @@
    "text": "Sujetad una piedra grande en las manos para notar cuánto pesa antes de meterla en el agua.",
    "speech": "Sujetad una piedra grande en las manos para notar cuánto pesa antes de meterla en el agua.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_75e453ca_109",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Sin tocar el barco con las manos, un soplido invisible lo empuja y lo hace cruzar el agua de orilla a orilla.",
+   "speech": "Sin tocar el barco con las manos, un soplido invisible lo empuja y lo hace cruzar el agua de orilla a orilla.",
+   "source": "steam/STEAM-2_3-10/asombro",
    "pack": false
   },
   {
@@ -230753,6 +231167,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_78f405f5_106",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La piedra hace un PUM que retumba en la bandeja, pero la hoja seca cae justo encima sin hacer ni un ruido.",
+   "speech": "La piedra hace un PUM que retumba en la bandeja, pero la hoja seca cae justo encima sin hacer ni un ruido.",
+   "source": "steam/STEAM-2_3-12/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_78fc7852_76",
    "lang": "es",
    "style": "tutor",
@@ -231381,6 +231804,15 @@
    "speech": "Sandía",
    "source": "tpr.0_2.marzo/s4/0_2.marzo.s4.watermelon/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_7a5cad40_60",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Corre el muñeco con el tambor… ¡silencio, ahora toca dormir!",
+   "speech": "Corre el muñeco con el tambor… ¡silencio, ahora toca dormir!",
+   "source": "escoita/xogo_simbolico/curso_2_3/9",
+   "pack": false
   },
   {
    "id": "es_tutor_7a5d09e8_7",
@@ -233377,6 +233809,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_7f30ddcf_113",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al mirar dentro de la cuchara limpia, tu cara aparece de repente boca abajo; al darle la vuelta, se pone derecha.",
+   "speech": "Al mirar dentro de la cuchara limpia, tu cara aparece de repente boca abajo; al darle la vuelta, se pone derecha.",
+   "source": "steam/STEAM-3_4-06/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_7f3db6db_58",
    "lang": "es",
    "style": "tutor",
@@ -233617,6 +234058,15 @@
    "text": "¿Puedes saltar y pararte rápido? ¡Hop, hop, alto!",
    "speech": "¿Puedes saltar y pararte rápido? ¡Hop, hop, alto!",
    "source": "biblioteca/HIS-093/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_7fb578ae_66",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Un destello quiere decir sí: ¡recibí tu mensaje sin decir palabra!",
+   "speech": "Un destello quiere decir sí: ¡recibí tu mensaje sin decir palabra!",
+   "source": "escoita/xogo_simbolico/curso_5_6/9",
    "pack": false
   },
   {
@@ -234566,6 +235016,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_822a0092_59",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Un bloque pequeño hace de rascacielos gigante en la pared!",
+   "speech": "¡Un bloque pequeño hace de rascacielos gigante en la pared!",
+   "source": "escoita/xogo_simbolico/curso_3_4/5",
+   "pack": false
+  },
+  {
    "id": "es_tutor_82306882_3",
    "lang": "es",
    "style": "tutor",
@@ -234717,6 +235176,15 @@
    "speech": "Besado por el sol",
    "source": "tpr.0_2.xuno/s3/0_2.xuno.s3.sun-kissed/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_827e11ab_116",
+   "lang": "es",
+   "style": "tutor",
+   "text": "El agua cambia de voz al caer: primero hace ruido seguido y, cuando queda una gota, suena plic, plic en el silencio.",
+   "speech": "El agua cambia de voz al caer: primero hace ruido seguido y, cuando queda una gota, suena plic, plic en el silencio.",
+   "source": "steam/STEAM-0_2-10/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_828549e2_10",
@@ -235853,6 +236321,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_85862667_67",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Esta cuchara es una baqueta y los vasos son nuestro piano de agua!",
+   "speech": "¡Esta cuchara es una baqueta y los vasos son nuestro piano de agua!",
+   "source": "escoita/xogo_simbolico/curso_3_4/9",
+   "pack": false
+  },
+  {
    "id": "es_tutor_858ea302_21",
    "lang": "es",
    "style": "tutor",
@@ -236407,6 +236884,15 @@
    "text": "Mira: no hay cuchara. Shhh... el bebé duerme.",
    "speech": "Mira: no hay cuchara. Shhh... el bebé duerme.",
    "source": "biblioteca/HIS-063/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_86d105ca_122",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La gota de agua desaparece tragada por la gasa en un segundo, pero en el plástico queda redonda como una perla sin entrar.",
+   "speech": "La gota de agua desaparece tragada por la gasa en un segundo, pero en el plástico queda redonda como una perla sin entrar.",
+   "source": "steam/STEAM-4_5-09/asombro",
    "pack": false
   },
   {
@@ -238795,6 +239281,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_8d6803f3_56",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Allá va la pelota rodando! La caja se quedó quietecita.",
+   "speech": "¡Allá va la pelota rodando! La caja se quedó quietecita.",
+   "source": "escoita/xogo_simbolico/curso_0_2/10",
+   "pack": false
+  },
+  {
    "id": "es_tutor_8d6c347d_6",
    "lang": "es",
    "style": "tutor",
@@ -239297,6 +239792,15 @@
    "speech": "¡Gracias, bombero!",
    "source": "tpr.4_5.xaneiro/s4/4_5.xaneiro.s4.thank-you-firefighter/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_8e60aca9_120",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al juntar todas las hojas grandes en un lado y las pequeñas en el otro, dos montañas hermanas nacen delante de los ojos.",
+   "speech": "Al juntar todas las hojas grandes en un lado y las pequeñas en el otro, dos montañas hermanas nacen delante de los ojos.",
+   "source": "steam/STEAM-2_3-11/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_8e60b421_5",
@@ -240458,6 +240962,15 @@
    "text": "¡Mira bien! ¿Dónde está la abeja en el avión? ¡Tócala!",
    "speech": "¡Mira bien! ¿Dónde está la abeja en el avión? ¡Tócala!",
    "source": "biblioteca/HIS-098/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_9138283d_103",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La sombra dibujada con tiza por la mañana se movió sola por la tarde y ahora es mucho más larga que tú.",
+   "speech": "La sombra dibujada con tiza por la mañana se movió sola por la tarde y ahora es mucho más larga que tú.",
+   "source": "steam/STEAM-4_5-05/asombro",
    "pack": false
   },
   {
@@ -244961,6 +245474,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_9c23e119_110",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Con solo poner un libro más debajo de la tabla, el mismo tren baja mucho más rápido y llega el doble de lejos.",
+   "speech": "Con solo poner un libro más debajo de la tabla, el mismo tren baja mucho más rápido y llega el doble de lejos.",
+   "source": "steam/STEAM-3_4-11/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_9c25a498_40",
    "lang": "es",
    "style": "tutor",
@@ -245579,6 +246101,15 @@
    "text": "Escucha el corazón latir en el pecho.",
    "speech": "Escucha el corazón latir en el pecho.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_9d7cc439_62",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Los calcetines hacen de puente de colores para cruzar el río!",
+   "speech": "¡Los calcetines hacen de puente de colores para cruzar el río!",
+   "source": "escoita/xogo_simbolico/curso_3_4/2",
    "pack": false
   },
   {
@@ -246867,6 +247398,15 @@
    "speech": "Tirar de la cuerda",
    "source": "tpr.4_5.xuno/s1/4_5.xuno.s1.pull-up-the-rope/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_a05d9dbe_70",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡En el estudio de radio hago sonidos de viento y pasos solo con papel!",
+   "speech": "¡En el estudio de radio hago sonidos de viento y pasos solo con papel!",
+   "source": "escoita/xogo_simbolico/curso_5_6/5",
+   "pack": false
   },
   {
    "id": "es_tutor_a0732c6b_88",
@@ -248692,6 +249232,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_a50cc796_114",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Con un solo soplido, la torre alta de vasos baila y se derrumba en el suelo mientras la de bloques se queda firme.",
+   "speech": "Con un solo soplido, la torre alta de vasos baila y se derrumba en el suelo mientras la de bloques se queda firme.",
+   "source": "steam/STEAM-3_4-09/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_a50d7bc7_17",
    "lang": "es",
    "style": "tutor",
@@ -249601,6 +250150,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_a70d783e_119",
+   "lang": "es",
+   "style": "tutor",
+   "text": "A través de la gota o del vaso con agua, una línea de la mano o una hoja se vuelven gigantes y enseñan dibujos ocultos.",
+   "speech": "A través de la gota o del vaso con agua, una línea de la mano o una hoja se vuelven gigantes y enseñan dibujos ocultos.",
+   "source": "steam/STEAM-4_5-12/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_a70f7ac9_129",
    "lang": "es",
    "style": "tutor",
@@ -250285,6 +250843,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_a8caace5_120",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Dos cajas iguales por fuera pesan completamente distinto al levantarlas, y la más pequeña puede pesar más que la grande.",
+   "speech": "Dos cajas iguales por fuera pesan completamente distinto al levantarlas, y la más pequeña puede pesar más que la grande.",
+   "source": "steam/STEAM-5_6-04/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_a8cf8cd4_5",
    "lang": "es",
    "style": "tutor",
@@ -250363,6 +250930,15 @@
    "text": "¡Comamos como el gato! Sopla: fuu... ¡y munch, crunch, munch, crunch!",
    "speech": "¡Comamos como el gato! Sopla: fuu... ¡y munch, crunch, munch, crunch!",
    "source": "biblioteca/HIS-074/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_a8ec670f_77",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Peso cada libro en la estación y elijo solo lo necesario para viajar ligera!",
+   "speech": "¡Peso cada libro en la estación y elijo solo lo necesario para viajar ligera!",
+   "source": "escoita/xogo_simbolico/curso_5_6/8",
    "pack": false
   },
   {
@@ -251488,6 +252064,15 @@
    "text": "Hombre",
    "speech": "Hombre",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_abc995b9_54",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Primero mojamos al muñeco y ya sale la espuma blanca!",
+   "speech": "¡Primero mojamos al muñeco y ya sale la espuma blanca!",
+   "source": "escoita/xogo_simbolico/curso_2_3/7",
    "pack": false
   },
   {
@@ -253642,6 +254227,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_b0afdae5_119",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al colocar cada animal por su número de patas, aparece el misterio de quién tiene cero patas y no cabe en ningún grupo.",
+   "speech": "Al colocar cada animal por su número de patas, aparece el misterio de quién tiene cero patas y no cabe en ningún grupo.",
+   "source": "steam/STEAM-4_5-11/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_b0b1fa17_13",
    "lang": "es",
    "style": "tutor",
@@ -253766,6 +254360,15 @@
    "speech": "Nadar juntos",
    "source": "tpr.0_2.xuno/s2/0_2.xuno.s2.swim-along/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_b0f4422d_65",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡La cuchara es una barca y el hielo es un iceberg que se derrite!",
+   "speech": "¡La cuchara es una barca y el hielo es un iceberg que se derrite!",
+   "source": "escoita/xogo_simbolico/curso_3_4/6",
+   "pack": false
   },
   {
    "id": "es_tutor_b0f6199d_62",
@@ -254275,6 +254878,15 @@
    "text": "¡Hagamos subir los dedos por la torre como Lúa! Tiptoe, tiptoe... firme... ¡ya está!",
    "speech": "¡Hagamos subir los dedos por la torre como Lúa! Tiptoe, tiptoe... firme... ¡ya está!",
    "source": "biblioteca/HIS-060/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_b239a874_118",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Un susurro que no se oía por el aire llega claro hasta el otro vaso cuando el hilo se tensa, y calla en cuanto afloja.",
+   "speech": "Un susurro que no se oía por el aire llega claro hasta el otro vaso cuando el hilo se tensa, y calla en cuanto afloja.",
+   "source": "steam/STEAM-3_4-12/asombro",
    "pack": false
   },
   {
@@ -256322,6 +256934,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b6e4cd1b_68",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Soy la veterinaria! La gasa bebe la gota y cuida la pata del perro.",
+   "speech": "¡Soy la veterinaria! La gasa bebe la gota y cuida la pata del perro.",
+   "source": "escoita/xogo_simbolico/curso_4_5/1",
+   "pack": false
+  },
+  {
    "id": "es_tutor_b6e52a3f_4",
    "lang": "es",
    "style": "tutor",
@@ -256733,6 +257354,15 @@
    "text": "¿Dónde está la mamá gata? ¡Tócale las orejas puntiagudas!",
    "speech": "¿Dónde está la mamá gata? ¡Tócale las orejas puntiagudas!",
    "source": "biblioteca/HIS-072/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_b7ddca7c_102",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Parecen iguales a la vista, pero uno se hunde blando bajo el dedo y el otro suena toc-toc como madera.",
+   "speech": "Parecen iguales a la vista, pero uno se hunde blando bajo el dedo y el otro suena toctoc como madera.",
+   "source": "steam/STEAM-2_3-01/asombro",
    "pack": false
   },
   {
@@ -257816,6 +258446,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_ba3fea1c_62",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Miro con la lupa como científica y veo las líneas escondidas!",
+   "speech": "¡Miro con la lupa como científica y veo las líneas escondidas!",
+   "source": "escoita/xogo_simbolico/curso_4_5/4",
+   "pack": false
+  },
+  {
    "id": "es_tutor_ba453d94_22",
    "lang": "es",
    "style": "tutor",
@@ -258749,6 +259388,15 @@
    "text": "¡Sí, un pato! El pato tiene un billete azul.",
    "speech": "¡Sí, un pato! El pato tiene un billete azul.",
    "source": "biblioteca/HIS-093/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_bcc7ccaa_63",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Soplo fuerte y el viento lleva al muñeco hasta la otra orilla!",
+   "speech": "¡Soplo fuerte y el viento lleva al muñeco hasta la otra orilla!",
+   "source": "escoita/xogo_simbolico/curso_2_3/2",
    "pack": false
   },
   {
@@ -260705,6 +261353,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_c1e4f1ff_126",
+   "lang": "es",
+   "style": "tutor",
+   "text": "El polvo seco de la tierra se junta con el agua en un instante y se convierte en barro que guarda la huella exacta de la mano.",
+   "speech": "El polvo seco de la tierra se junta con el agua en un instante y se convierte en barro que guarda la huella exacta de la mano.",
+   "source": "steam/STEAM-4_5-02/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_c1e4f4e4_24",
    "lang": "es",
    "style": "tutor",
@@ -261137,6 +261794,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_c2e4ae71_62",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡El embudo hace de fuente mágica con un hilo de agua finísimo!",
+   "speech": "¡El embudo hace de fuente mágica con un hilo de agua finísimo!",
+   "source": "escoita/xogo_simbolico/curso_3_4/8",
+   "pack": false
+  },
+  {
    "id": "es_tutor_c2ed276f_5",
    "lang": "es",
    "style": "tutor",
@@ -261306,6 +261972,15 @@
    "speech": "Cuenco del perro",
    "source": "tpr.0_2.xaneiro/s1/0_2.xaneiro.s1.dog-bowl/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_c34e2b99_74",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Aquí atiendo la entrada: ¡tú tienes cuatro patas y el pez abre sala nueva!",
+   "speech": "Aquí atiendo la entrada: ¡tú tienes cuatro patas y el pez abre sala nueva!",
+   "source": "escoita/xogo_simbolico/curso_4_5/3",
+   "pack": false
   },
   {
    "id": "es_tutor_c350d89b_9",
@@ -262739,6 +263414,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_c703a87c_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Vuela la burbuja por el aire… ¡pop! ¡Ya se fue!",
+   "speech": "Vuela la burbuja por el aire… ¡pop! ¡Ya se fue!",
+   "source": "escoita/xogo_simbolico/curso_0_2/7",
+   "pack": false
+  },
+  {
    "id": "es_tutor_c705117d_17",
    "lang": "es",
    "style": "tutor",
@@ -263720,6 +264404,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_c931c1dc_65",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira la hoja encendida con el sol! Y ahora saludo con la sombra.",
+   "speech": "¡Mira la hoja encendida con el sol! Y ahora saludo con la sombra.",
+   "source": "escoita/xogo_simbolico/curso_0_2/4",
+   "pack": false
+  },
+  {
    "id": "es_tutor_c9369676_7",
    "lang": "es",
    "style": "tutor",
@@ -264122,6 +264815,15 @@
    "text": "¿Qué hace que la abeja pequeña se vea grande?",
    "speech": "¿Qué hace que la abeja pequeña se vea grande?",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_ca19d4e2_66",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Ahora escucho como doctora: ¡el corazón va rápido porque saltaste!",
+   "speech": "Ahora escucho como doctora: ¡el corazón va rápido porque saltaste!",
+   "source": "escoita/xogo_simbolico/curso_4_5/2",
    "pack": false
   },
   {
@@ -266491,6 +267193,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_cf8b3618_64",
+   "lang": "es",
+   "style": "tutor",
+   "text": "En mi taller hago magia con colores: ¡amarillo y azul dan verde!",
+   "speech": "En mi taller hago magia con colores: ¡amarillo y azul dan verde!",
+   "source": "escoita/xogo_simbolico/curso_5_6/1",
+   "pack": false
+  },
+  {
    "id": "es_tutor_cf8cd17a_66",
    "lang": "es",
    "style": "tutor",
@@ -266830,6 +267541,15 @@
    "text": "¡Sí, gato! ¡Un gato con sueño!",
    "speech": "¡Sí, gato! ¡Un gato con sueño!",
    "source": "biblioteca/HIS-040/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_d08d9926_58",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Esta hoja hace de mantel y falta un tenedor en esta mesa!",
+   "speech": "¡Esta hoja hace de mantel y falta un tenedor en esta mesa!",
+   "source": "escoita/xogo_simbolico/curso_3_4/7",
    "pack": false
   },
   {
@@ -267193,6 +267913,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_d1a07c08_65",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Restauro la mariposa en el museo y salen las dos alas igualitas!",
+   "speech": "¡Restauro la mariposa en el museo y salen las dos alas igualitas!",
+   "source": "escoita/xogo_simbolico/curso_5_6/3",
+   "pack": false
+  },
+  {
    "id": "es_tutor_d1a7e431_12",
    "lang": "es",
    "style": "tutor",
@@ -267235,6 +267964,15 @@
    "text": "Guardar objetos imaginarios",
    "speech": "Guardar objetos imaginarios",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_d1d4f573_68",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Cuando gira rápido mi rueda, ¡los dos colores se funden en uno solo!",
+   "speech": "Cuando gira rápido mi rueda, ¡los dos colores se funden en uno solo!",
+   "source": "escoita/xogo_simbolico/curso_5_6/4",
    "pack": false
   },
   {
@@ -267371,6 +268109,15 @@
    "speech": "Bolsa de las pinzas",
    "source": "tpr.2_3.maio/s4/2_3.maio.s4.peg-bag/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_d21b67e5_112",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al tocar la manzana de la nevera y después el pan templado, las dos manos sienten de repente frío y calor suave.",
+   "speech": "Al tocar la manzana de la nevera y después el pan templado, las dos manos sienten de repente frío y calor suave.",
+   "source": "steam/STEAM-0_2-02/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_d2227493_41",
@@ -268557,12 +269304,30 @@
    "pack": false
   },
   {
+   "id": "es_tutor_d51aee1f_109",
+   "lang": "es",
+   "style": "tutor",
+   "text": "En la misma cuesta, la pelota se lanza a rodar sola cuesta abajo mientras la caja se queda quieta en lo alto.",
+   "speech": "En la misma cuesta, la pelota se lanza a rodar sola cuesta abajo mientras la caja se queda quieta en lo alto.",
+   "source": "steam/STEAM-0_2-06/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_d520022b_73",
    "lang": "es",
    "style": "tutor",
    "text": "Haz rodar la mano en círculos cada vez más vivos según aumenta el viento.",
    "speech": "Haz rodar la mano en círculos cada vez más vivos según aumenta el viento.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_d5214239_123",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Tras saltar diez veces, el tum-tum tranquilo del pecho se convierte de golpe en un tambor rápido que se siente con la mano.",
+   "speech": "Tras saltar diez veces, el tumtum tranquilo del pecho se convierte de golpe en un tambor rápido que se siente con la mano.",
+   "source": "steam/STEAM-4_5-10/asombro",
    "pack": false
   },
   {
@@ -269787,6 +270552,15 @@
    "text": "Hacer un cuenquito con las dos manos delante del pecho.",
    "speech": "Hacer un cuenquito con las dos manos delante del pecho.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_d833a585_113",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Soplando igual, el tubo largo hace un sonido grave de tren pesado y el tubo corto suena agudo y fino al instante.",
+   "speech": "Soplando igual, el tubo largo hace un sonido grave de tren pesado y el tubo corto suena agudo y fino al instante.",
+   "source": "steam/STEAM-5_6-06/asombro",
    "pack": false
   },
   {
@@ -271050,6 +271824,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_dbc140a1_110",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Siguiendo las pistas dibujadas en el papel, la caja del tesoro aparece justo en el rincón que marcaba el mapa.",
+   "speech": "Siguiendo las pistas dibujadas en el papel, la caja del tesoro aparece justo en el rincón que marcaba el mapa.",
+   "source": "steam/STEAM-5_6-03/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_dbc162db_44",
    "lang": "es",
    "style": "tutor",
@@ -271758,6 +272541,15 @@
    "text": "Corazón.",
    "speech": "Corazón.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_ddd190a9_50",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Escucha, el agua canta: plic, plic, ¡cae una gota!",
+   "speech": "Escucha, el agua canta: plic, plic, ¡cae una gota!",
+   "source": "escoita/xogo_simbolico/curso_0_2/2",
    "pack": false
   },
   {
@@ -272949,6 +273741,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_e0d54676_107",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Sin tocar la torre, con solo bajar la linterna su sombra se estira de repente como un gigante por la pared.",
+   "speech": "Sin tocar la torre, con solo bajar la linterna su sombra se estira de repente como un gigante por la pared.",
+   "source": "steam/STEAM-3_4-01/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_e0dd94f8_29",
    "lang": "es",
    "style": "tutor",
@@ -273558,6 +274359,15 @@
    "text": "¡Toalla! ¡Mi toalla suave!",
    "speech": "¡Toalla! ¡Mi toalla suave!",
    "source": "biblioteca/HIS-032/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_e27cf20f_65",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Somos el equipo de rescate: ¡a la misma altura para que no caiga!",
+   "speech": "Somos el equipo de rescate: ¡a la misma altura para que no caiga!",
+   "source": "escoita/xogo_simbolico/curso_4_5/5",
    "pack": false
   },
   {
@@ -274674,6 +275484,15 @@
    "text": "¡Toca la burbuja de la nariz de Lúa!",
    "speech": "¡Toca la burbuja de la nariz de Lúa!",
    "source": "biblioteca/HIS-039/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_e57f6508_112",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al abrir la maleta de la tormenta para el muñeco, cada prenda encaja como un escudo contra la lluvia imaginaria.",
+   "speech": "Al abrir la maleta de la tormenta para el muñeco, cada prenda encaja como un escudo contra la lluvia imaginaria.",
+   "source": "steam/STEAM-4_5-06/asombro",
    "pack": false
   },
   {
@@ -276023,6 +276842,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_e8cf4a98_68",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Preparo el barro en la obra: ¡un poco de agua y ya guarda mi huella!",
+   "speech": "Preparo el barro en la obra: ¡un poco de agua y ya guarda mi huella!",
+   "source": "escoita/xogo_simbolico/curso_4_5/6",
+   "pack": false
+  },
+  {
    "id": "es_tutor_e8d21688_47",
    "lang": "es",
    "style": "tutor",
@@ -276155,6 +276983,15 @@
    "text": "¡Sopla el viento! ¡Fiuuu!",
    "speech": "¡Sopla el viento! ¡Fiuuu!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_e94058de_70",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Dirijo la tormenta: ¡primero llovizna despacio y ahora un gran trueno!",
+   "speech": "Dirijo la tormenta: ¡primero llovizna despacio y ahora un gran trueno!",
+   "source": "escoita/xogo_simbolico/curso_4_5/8",
    "pack": false
   },
   {
@@ -277920,6 +278757,15 @@
    "speech": "Pingüino",
    "source": "tpr.2_3.febreiro/s1/2_3.febreiro.s1.penguin/significado",
    "pack": true
+  },
+  {
+   "id": "es_tutor_edd14b83_115",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al inclinar el tubo cerrado nace lluvia de verdad en medio de la sala, y la cartulina agitada estalla en un trueno.",
+   "speech": "Al inclinar el tubo cerrado nace lluvia de verdad en medio de la sala, y la cartulina agitada estalla en un trueno.",
+   "source": "steam/STEAM-4_5-04/asombro",
+   "pack": false
   },
   {
    "id": "es_tutor_edd18920_14",
@@ -279858,6 +280704,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_f2ca1f19_110",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al encender la linterna aparece un perro gigante en la pared, corre con tu brazo y desaparece cuando se apaga.",
+   "speech": "Al encender la linterna aparece un perro gigante en la pared, corre con tu brazo y desaparece cuando se apaga.",
+   "source": "steam/STEAM-0_2-05/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_f2ceb791_13",
    "lang": "es",
    "style": "tutor",
@@ -281277,6 +282132,15 @@
    "text": "Alzar una mano por encima de la cabeza haciendo el arco protector.",
    "speech": "Alzar una mano por encima de la cabeza haciendo el arco protector.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_f65c211f_63",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Este bloque hace de muro de castillo y ningún soplido lo tira!",
+   "speech": "¡Este bloque hace de muro de castillo y ningún soplido lo tira!",
+   "source": "escoita/xogo_simbolico/curso_3_4/1",
    "pack": false
   },
   {
@@ -283098,6 +283962,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_faee73af_90",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Cinco recipientes iguales dan notas bien distintas solo por tener más o menos agua dentro.",
+   "speech": "Cinco recipientes iguales dan notas bien distintas solo por tener más o menos agua dentro.",
+   "source": "steam/STEAM-3_4-05/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_fafb1b3b_14",
    "lang": "es",
    "style": "tutor",
@@ -284601,6 +285474,15 @@
    "pack": false
   },
   {
+   "id": "es_tutor_fe658955_103",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pintas solo medio folio, lo doblas y al abrirlo aparece una mariposa entera, igualita en los dos lados.",
+   "speech": "Pintas solo medio folio, lo doblas y al abrirlo aparece una mariposa entera, igualita en los dos lados.",
+   "source": "steam/STEAM-5_6-11/asombro",
+   "pack": false
+  },
+  {
    "id": "es_tutor_fe679cb0_59",
    "lang": "es",
    "style": "tutor",
@@ -284661,6 +285543,15 @@
    "text": "¿Manos con jabón o manos limpias?",
    "speech": "¿Manos con jabón o manos limpias?",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_fe911fb3_106",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Al repartir un plato por silla, salta a la vista en un segundo que sobra una cuchara o que falta un sitio.",
+   "speech": "Al repartir un plato por silla, salta a la vista en un segundo que sobra una cuchara o que falta un sitio.",
+   "source": "steam/STEAM-3_4-03/asombro",
    "pack": false
   },
   {
@@ -285183,6 +286074,15 @@
    "text": "Lúa buscó en muchos sitios. ¿Te acuerdas de una vez que buscaste algo? ¿Dónde estaba?",
    "speech": "Lúa buscó en muchos sitios. ¿Te acuerdas de una vez que buscaste algo? ¿Dónde estaba?",
    "source": "biblioteca/HIS-061/significado",
+   "pack": false
+  },
+  {
+   "id": "es_tutor_ffbe2394_121",
+   "lang": "es",
+   "style": "tutor",
+   "text": "El tambor manda en los pies sin decir palabra: rápido hace correr y, cuando calla de golpe, todo el cuerpo queda dormido.",
+   "speech": "El tambor manda en los pies sin decir palabra: rápido hace correr y, cuando calla de golpe, todo el cuerpo queda dormido.",
+   "source": "steam/STEAM-2_3-05/asombro",
    "pack": false
   },
   {
@@ -285714,6 +286614,15 @@
    "text": "Facemos unha torre alta con bloques grandes.",
    "speech": "Facemos unha torre alta con bloques grandes.",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_00b52c06_86",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cinco recipientes iguais dan notas ben distintas só por ter máis ou menos auga dentro.",
+   "speech": "Cinco recipientes iguais dan notas ben distintas só por ter máis ou menos auga dentro.",
+   "source": "steam/STEAM-3_4-05/asombro",
    "pack": false
   },
   {
@@ -287895,6 +288804,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_0613cfc8_101",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "En canto dúas mans soben ou baixan desiguais, o peluche esvara e busca o equilibrio coma un surfista.",
+   "speech": "En canto dúas mans soben ou baixan desiguais, o peluche esvara e busca o equilibrio coma un surfista.",
+   "source": "steam/STEAM-4_5-01/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_061a31cd_19",
    "lang": "gl",
    "style": "tutor",
@@ -289898,6 +290816,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_0a90e5d9_110",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A auga cambia de voz ao caer: primeiro fai ruído seguido e, cando queda unha gota, soa plic, plic no silencio.",
+   "speech": "A auga cambia de voz ao caer: primeiro fai ruído seguido e, cando queda unha gota, soa plic, plic no silencio.",
+   "source": "steam/STEAM-0_2-10/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_0a98ced6_25",
    "lang": "gl",
    "style": "tutor",
@@ -290039,6 +290966,15 @@
    "text": "Sacúdete! Auga por todas partes!",
    "speech": "Sacúdete! Auga por todas partes!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_0afcfc21_103",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao xuntar dous filtros de cor diante da lanterna, a luz na parede cambia de cor coma por arte de maxia.",
+   "speech": "Ao xuntar dous filtros de cor diante da lanterna, a luz na parede cambia de cor coma por arte de maxia.",
+   "source": "steam/STEAM-5_6-10/asombro",
    "pack": false
   },
   {
@@ -290201,6 +291137,15 @@
    "text": "Unha campá! Campás fortes na neve!",
    "speech": "Unha campá! Campás fortes na neve!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_0b8867d0_108",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao inclinar o tubo pechado nace choiva de verdade no medio da sala, e a cartolina axitada estala nun trebón.",
+   "speech": "Ao inclinar o tubo pechado nace choiva de verdade no medio da sala, e a cartolina axitada estala nun trebón.",
+   "source": "steam/STEAM-4_5-04/asombro",
    "pack": false
   },
   {
@@ -291147,6 +292092,15 @@
    "speech": "Que cheira a limpo",
    "source": "tpr.0_2.maio/s3/0_2.maio.s3.fresh-smelling/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_0d991ef9_64",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cando xira rápido a miña roda, as dúas cores fúndense nunha soa!",
+   "speech": "Cando xira rápido a miña roda, as dúas cores fúndense nunha soa!",
+   "source": "escoita/xogo_simbolico/curso_5_6/4",
+   "pack": false
   },
   {
    "id": "gl_tutor_0d9c84e7_50",
@@ -295214,6 +296168,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_17110228_54",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Son o vento e fago xirar o muíño máis rápido cada vez!",
+   "speech": "Son o vento e fago xirar o muíño máis rápido cada vez!",
+   "source": "escoita/xogo_simbolico/curso_4_5/7",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_171eadf6_8",
    "lang": "gl",
    "style": "tutor",
@@ -295571,6 +296534,15 @@
    "text": "Si! Unha folla! Unha folla laranxa!",
    "speech": "Si! Unha folla! Unha folla laranxa!",
    "source": "biblioteca/HIS-019/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_18128f6f_108",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao mirar dentro da culler limpa, a túa cara aparece de súpeto boca abaixo; ao darlle a volta, ponse dereita.",
+   "speech": "Ao mirar dentro da culler limpa, a túa cara aparece de súpeto boca abaixo; ao darlle a volta, ponse dereita.",
+   "source": "steam/STEAM-3_4-06/asombro",
    "pack": false
   },
   {
@@ -298184,6 +299156,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_1e26639e_58",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A miña sombra cambiou de sitio mentres o sol daba a volta!",
+   "speech": "A miña sombra cambiou de sitio mentres o sol daba a volta!",
+   "source": "escoita/xogo_simbolico/curso_4_5/9",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_1e2bc3c8_6",
    "lang": "gl",
    "style": "tutor",
@@ -298244,6 +299225,15 @@
    "text": "furgoneta",
    "speech": "furgoneta",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_1e69b182_58",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Restauro a bolboreta no museo e saen as dúas ás igualiñas!",
+   "speech": "Restauro a bolboreta no museo e saen as dúas ás igualiñas!",
+   "source": "escoita/xogo_simbolico/curso_5_6/3",
    "pack": false
   },
   {
@@ -301091,6 +302081,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_2570fc23_45",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ola, can xigante! Boas noites, xa foi durmir.",
+   "speech": "Ola, can xigante! Boas noites, xa foi durmir.",
+   "source": "escoita/xogo_simbolico/curso_0_2/9",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_25710837_17",
    "lang": "gl",
    "style": "tutor",
@@ -301295,6 +302294,15 @@
    "text": "Quen vai en 2-3 anos («Pan duro, pan brando») dille «Put on your coat!» e «Box» a quen vai en 0-2 anos («Cada cousa na súa cesta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
    "speech": "Quen vai en 2-3 anos («Pan duro, pan brando») dille «Put on your coat!» e «Box» a quen vai en 0-2 anos («Cada cousa na súa cesta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
    "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s17/instrucion",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_25f0482f_61",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Hoxe hai tormenta no parte: póñolle o chuvasqueiro ao boneco!",
+   "speech": "Hoxe hai tormenta no parte: póñolle o chuvasqueiro ao boneco!",
+   "source": "escoita/xogo_simbolico/curso_4_5/10",
    "pack": false
   },
   {
@@ -303112,6 +304120,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_2a894a2c_115",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A gota de auga desaparece tragada pola gasa nun segundo, pero no plástico queda redonda coma unha perla sen entrar.",
+   "speech": "A gota de auga desaparece tragada pola gasa nun segundo, pero no plástico queda redonda coma unha perla sen entrar.",
+   "source": "steam/STEAM-4_5-09/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_2a8d635e_39",
    "lang": "gl",
    "style": "tutor",
@@ -303353,6 +304370,15 @@
    "speech": "Redondo e plano",
    "source": "tpr.2_3.marzo/s3/2_3.marzo.s3.round-and-flat/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_2af19a4e_96",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sen tocar o barco coas mans, un sopro invisible empúrrao e faino cruzar a auga de beira a beira.",
+   "speech": "Sen tocar o barco coas mans, un sopro invisible empúrrao e faino cruzar a auga de beira a beira.",
+   "source": "steam/STEAM-2_3-10/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_2b03d7da_20",
@@ -306289,12 +307315,30 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_31631db7_111",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "O tambor manda nos pés sen dicir palabra: rápido fai correr e, cando cala de golpe, todo o corpo queda durmido.",
+   "speech": "O tambor manda nos pés sen dicir palabra: rápido fai correr e, cando cala de golpe, todo o corpo queda durmido.",
+   "source": "steam/STEAM-2_3-05/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_3163208c_28",
    "lang": "gl",
    "style": "tutor",
    "text": "Si, a xoaniña sacudiu as ás!",
    "speech": "Si, a xoaniña sacudiu as ás!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_316512d3_117",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Dúas caixas iguais por fóra pesan completamente distinto ao levantalas, e a máis pequena pode pesar máis ca a grande.",
+   "speech": "Dúas caixas iguais por fóra pesan completamente distinto ao levantalas, e a máis pequena pode pesar máis ca a grande.",
+   "source": "steam/STEAM-5_6-04/asombro",
    "pack": false
   },
   {
@@ -307513,6 +308557,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_343706dd_52",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Primeiro mollamos o boneco e xa sae a escuma branca!",
+   "speech": "Primeiro mollamos o boneco e xa sae a escuma branca!",
+   "source": "escoita/xogo_simbolico/curso_2_3/7",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_34398399_43",
    "lang": "gl",
    "style": "tutor",
@@ -307808,6 +308861,15 @@
    "speech": "Bater palmiñas",
    "source": "tpr.0_2.outubro/s1/0_2.outubro.s1.pat-a-cake/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_34f69a4b_51",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ui, que fría está a mazá! Que gusto dá o pan morno.",
+   "speech": "Ui, que fría está a mazá! Que gusto dá o pan morno.",
+   "source": "escoita/xogo_simbolico/curso_0_2/6",
+   "pack": false
   },
   {
    "id": "gl_tutor_34fe85c2_87",
@@ -310159,6 +311221,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_3a6e61f3_97",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Un mesmo folio dobrado en ás voa polo corredor e, con só dobrar a cola cara arriba, xira no aire.",
+   "speech": "Un mesmo folio dobrado en ás voa polo corredor e, con só dobrar a cola cara arriba, xira no aire.",
+   "source": "steam/STEAM-5_6-02/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_3a76f7fe_43",
    "lang": "gl",
    "style": "tutor",
@@ -310463,6 +311534,15 @@
    "speech": "Dirixir a música",
    "source": "tpr.5_6.febreiro/s3/5_6.febreiro.s3.conduct/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_3b75ede9_61",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Xunto os dous filtros e acendo unha sala enteira de cor nova!",
+   "speech": "Xunto os dous filtros e acendo unha sala enteira de cor nova!",
+   "source": "escoita/xogo_simbolico/curso_5_6/2",
+   "pack": false
   },
   {
    "id": "gl_tutor_3b7c5cec_57",
@@ -311534,6 +312614,15 @@
    "speech": "Punta do dedo",
    "source": "tpr.0_2.outubro/s3/0_2.outubro.s3.fingertip/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_3e7093f9_51",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira, boneco, unha estrela agochada dentro da mazá!",
+   "speech": "Mira, boneco, unha estrela agochada dentro da mazá!",
+   "source": "escoita/xogo_simbolico/curso_2_3/6",
+   "pack": false
   },
   {
    "id": "gl_tutor_3e76cffa_29",
@@ -312666,6 +313755,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_416440d7_106",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A toalla na mesa case cala, pero en canto pasa o cepillo suave nace un ras-ras forte que antes non estaba.",
+   "speech": "A toalla na mesa case cala, pero en canto pasa o cepillo suave nace un rasras forte que antes non estaba.",
+   "source": "steam/STEAM-0_2-04/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_41645afd_170",
    "lang": "gl",
    "style": "tutor",
@@ -313428,6 +314526,15 @@
    "text": "O pincel está entre o vaso e o papel.",
    "speech": "O pincel está entre o vaso e o papel.",
    "source": "curriculo/T3.U5.1/estructuras/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_42e14b19_42",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Voa a burbulla polo aire… pop! Xa marchou!",
+   "speech": "Voa a burbulla polo aire… pop! Xa marchou!",
+   "source": "escoita/xogo_simbolico/curso_0_2/7",
    "pack": false
   },
   {
@@ -317918,6 +319025,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_4e0d0f30_110",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao xuntar todas as follas grandes nun lado e as pequenas no outro, dúas montañas irmás nacen diante dos ollos.",
+   "speech": "Ao xuntar todas as follas grandes nun lado e as pequenas no outro, dúas montañas irmás nacen diante dos ollos.",
+   "source": "steam/STEAM-2_3-11/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_4e0d15b9_24",
    "lang": "gl",
    "style": "tutor",
@@ -319257,6 +320373,15 @@
    "speech": "Papaventos",
    "source": "tpr.3_4.abril/s1/3_4.abril.s1.kite/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_513a0f36_99",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao tocar a mazá da neveira e despois o pan morno, as dúas mans senten de súpeto frío e calor suave.",
+   "speech": "Ao tocar a mazá da neveira e despois o pan morno, as dúas mans senten de súpeto frío e calor suave.",
+   "source": "steam/STEAM-0_2-02/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_51488226_23",
@@ -320699,6 +321824,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_547eab6e_97",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Dun aro baleiro saen bólas transparentes que voan soas e desaparecen cun pop ao rozalas cun dedo.",
+   "speech": "Dun aro baleiro saen bólas transparentes que voan soas e desaparecen cun pop ao rozalas cun dedo.",
+   "source": "steam/STEAM-0_2-03/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_5486db5b_58",
    "lang": "gl",
    "style": "tutor",
@@ -321167,6 +322301,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_55709aeb_107",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Con só poñer un libro máis debaixo da táboa, o mesmo tren baixa moito máis rápido e chega o dobre de lonxe.",
+   "speech": "Con só poñer un libro máis debaixo da táboa, o mesmo tren baixa moito máis rápido e chega o dobre de lonxe.",
+   "source": "steam/STEAM-3_4-11/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_55767d97_53",
    "lang": "gl",
    "style": "tutor",
@@ -321201,6 +322344,15 @@
    "speech": "Pílloche!",
    "source": "tpr.4_5.outubro/s2/4_5.outubro.s2.you-re-it/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_558f2cc0_66",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Agora escoito coma doutora: o corazón vai rápido porque saltaches!",
+   "speech": "Agora escoito coma doutora: o corazón vai rápido porque saltaches!",
+   "source": "escoita/xogo_simbolico/curso_4_5/2",
+   "pack": false
   },
   {
    "id": "gl_tutor_55934e47_47",
@@ -321263,6 +322415,15 @@
    "text": "Mira, na caixa! Vermello... unha pelota?",
    "speech": "Mira, na caixa! Vermello... unha pelota?",
    "source": "biblioteca/HIS-048/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_55be7760_102",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A auga entra de golpe no embude e sae convertida nun fío fino que fai subir o nivel do vaso sen parar.",
+   "speech": "A auga entra de golpe no embude e sae convertida nun fío fino que fai subir o nivel do vaso sen parar.",
+   "source": "steam/STEAM-3_4-04/asombro",
    "pack": false
   },
   {
@@ -322371,6 +323532,15 @@
    "text": "Presenta a primeira orde: dila e faina á vez, tres veces. A clase mira. Aínda non lle pidas que a faga.",
    "speech": "Presenta a primeira orde: dila e faina á vez, tres veces. A clase mira. Aínda non lle pidas que a faga.",
    "source": "progresion.segundo_ciclo.4/s1/d1/consigna",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_588c09a2_54",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "O embude fai de fonte máxica cun fío de auga finísimo!",
+   "speech": "O embude fai de fonte máxica cun fío de auga finísimo!",
+   "source": "escoita/xogo_simbolico/curso_3_4/8",
    "pack": false
   },
   {
@@ -326218,6 +327388,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_615e0354_65",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Dirixo a tormenta: primeiro orballo amodo e agora un gran trebón!",
+   "speech": "Dirixo a tormenta: primeiro orballo amodo e agora un gran trebón!",
+   "source": "escoita/xogo_simbolico/curso_4_5/8",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_61652956_4",
    "lang": "gl",
    "style": "tutor",
@@ -326791,6 +327970,15 @@
    "text": "Mira, Lúa toca os xeonllos. Xeonllos e pés!",
    "speech": "Mira, Lúa toca os xeonllos. Xeonllos e pés!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_62949a7a_66",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Preparo a lama na obra: un pouco de auga e xa garda a miña pegada!",
+   "speech": "Preparo a lama na obra: un pouco de auga e xa garda a miña pegada!",
+   "source": "escoita/xogo_simbolico/curso_4_5/6",
    "pack": false
   },
   {
@@ -327574,6 +328762,15 @@
    "text": "Primeiro lavamos, despois…?",
    "speech": "Primeiro lavamos, despois…?",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_64e2589b_102",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Por fóra é redonda e lisa, pero ao abrila polo medio aparece unha estrela agochada no corazón da mazá.",
+   "speech": "Por fóra é redonda e lisa, pero ao abrila polo medio aparece unha estrela agochada no corazón da mazá.",
+   "source": "steam/STEAM-2_3-02/asombro",
    "pack": false
   },
   {
@@ -330331,6 +331528,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_6bec196c_49",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Escoita, a auga canta: plic, plic, cae unha gota!",
+   "speech": "Escoita, a auga canta: plic, plic, cae unha gota!",
+   "source": "escoita/xogo_simbolico/curso_0_2/2",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_6bed3020_31",
    "lang": "gl",
    "style": "tutor",
@@ -331501,6 +332707,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6eac09ff_110",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao levantar o pano sobre as dúas cestas, as mazás brillantes aparecen xuntas nun lado e o pan brando no outro.",
+   "speech": "Ao levantar o pano sobre as dúas cestas, as mazás brillantes aparecen xuntas nun lado e o pan brando no outro.",
+   "source": "steam/STEAM-0_2-01/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_6ec0c99e_6",
    "lang": "gl",
    "style": "tutor",
@@ -332336,6 +333551,15 @@
    "speech": "Destellar",
    "source": "tpr.2_3.decembro/s2/2_3.decembro.s2.flash/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_70bfad78_103",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "O po seco da terra xúntase coa auga nun instante e convértese en lama que garda a pegada exacta da man.",
+   "speech": "O po seco da terra xúntase coa auga nun instante e convértese en lama que garda a pegada exacta da man.",
+   "source": "steam/STEAM-4_5-02/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_70cddddc_10",
@@ -333459,6 +334683,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_7332f034_113",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sen dicir nin unha palabra, os escintileos da lanterna na parede responden si ou non desde a outra punta da sala.",
+   "speech": "Sen dicir nin unha palabra, os escintileos da lanterna na parede responden si ou non desde a outra punta da sala.",
+   "source": "steam/STEAM-5_6-05/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_7335ce05_14",
    "lang": "gl",
    "style": "tutor",
@@ -334062,6 +335295,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_74f5fbed_111",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A toalla lixeira sae da auga pesando coma unha pedra e, ao retorcela, solta un río que volve encher o caldeiro.",
+   "speech": "A toalla lixeira sae da auga pesando coma unha pedra e, ao retorcela, solta un río que volve encher o caldeiro.",
+   "source": "steam/STEAM-2_3-04/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_74f7ee77_74",
    "lang": "gl",
    "style": "tutor",
@@ -334476,6 +335718,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_75fbf858_60",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Somos o equipo de rescate: á mesma altura para que non caia!",
+   "speech": "Somos o equipo de rescate: á mesma altura para que non caia!",
+   "source": "escoita/xogo_simbolico/curso_4_5/5",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_75fc5d38_29",
    "lang": "gl",
    "style": "tutor",
@@ -334762,6 +336013,15 @@
    "speech": "Logro",
    "source": "tpr.4_5.xuno/s2/4_5.xuno.s2.achievement/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_76bb941b_112",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Un murmurio que non se oía polo aire chega claro ata o outro vaso cando o fío se tensa, e cala en canto afrouxa.",
+   "speech": "Un murmurio que non se oía polo aire chega claro ata o outro vaso cando o fío se tensa, e cala en canto afrouxa.",
+   "source": "steam/STEAM-3_4-12/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_76c127a8_46",
@@ -335970,6 +337230,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_79d9ccaf_118",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Unha caixa pechada enche de súpeto o teito de estrelas brillantes e, ao tapar un burato co dedo, unha estrela apágase.",
+   "speech": "Unha caixa pechada enche de súpeto o teito de estrelas brillantes e, ao tapar un burato co dedo, unha estrela apágase.",
+   "source": "steam/STEAM-2_3-06/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_79dd9e31_54",
    "lang": "gl",
    "style": "tutor",
@@ -336138,6 +337407,15 @@
    "text": "Si, rema, rema, rema na barca!",
    "speech": "Si, rema, rema, rema na barca!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_7a2fa1f6_100",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A pedra fai un PUM que retumba na bandexa, pero a folla seca cae xusto enriba sen facer nin un chío.",
+   "speech": "A pedra fai un PUM que retumba na bandexa, pero a folla seca cae xusto enriba sen facer nin un chío.",
+   "source": "steam/STEAM-2_3-12/asombro",
    "pack": false
   },
   {
@@ -337284,6 +338562,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_7ccb95f8_57",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Este bloque fai de muro de castelo e ningún sopro o tira!",
+   "speech": "Este bloque fai de muro de castelo e ningún sopro o tira!",
+   "source": "escoita/xogo_simbolico/curso_3_4/1",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_7cccf0a9_17",
    "lang": "gl",
    "style": "tutor",
@@ -338166,6 +339453,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_7f35a22d_114",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao xirar rápido a peonza de cartón, as raias de cores mestúranse no aire e aparece unha cor nova diante dos ollos.",
+   "speech": "Ao xirar rápido a peonza de cartón, as raias de cores mestúranse no aire e aparece unha cor nova diante dos ollos.",
+   "source": "steam/STEAM-5_6-12/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_7f3e2207_40",
    "lang": "gl",
    "style": "tutor",
@@ -338173,6 +339469,15 @@
    "speech": "As abellas fan hexágonos porque encaixan",
    "source": "tpr.5_6.marzo/s3/5_6.marzo.s3.bees-build-hexagons-because-they-fit-together/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_7f50d5f2_103",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Seguindo as pistas debuxadas no papel, a caixa do tesouro aparece xusto no recuncho que marcaba o mapa.",
+   "speech": "Seguindo as pistas debuxadas no papel, a caixa do tesouro aparece xusto no recuncho que marcaba o mapa.",
+   "source": "steam/STEAM-5_6-03/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_7f54a4fd_5",
@@ -338281,6 +339586,15 @@
    "speech": "Como podemos axudar ao planeta?",
    "source": "tpr.5_6.abril/s3/5_6.abril.s3.how-can-we-help-the-planet/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_7f9b87d3_59",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "No estudo de radio fago sons de vento e pasos só con papel!",
+   "speech": "No estudo de radio fago sons de vento e pasos só con papel!",
+   "source": "escoita/xogo_simbolico/curso_5_6/5",
+   "pack": false
   },
   {
    "id": "gl_tutor_7f9d1924_46",
@@ -338634,6 +339948,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_808c451c_48",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A folla baila polo aire e a pedra cae dereitiña!",
+   "speech": "A folla baila polo aire e a pedra cae dereitiña!",
+   "source": "escoita/xogo_simbolico/curso_0_2/3",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_8092fb1a_22",
    "lang": "gl",
    "style": "tutor",
@@ -338694,6 +340017,15 @@
    "text": "Onde está a cesta? Toca o pano azul!",
    "speech": "Onde está a cesta? Toca o pano azul!",
    "source": "biblioteca/HIS-027/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_80a63a04_70",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Un escintileo quere dicir si: recibín a túa mensaxe sen dicir palabra!",
+   "speech": "Un escintileo quere dicir si: recibín a túa mensaxe sen dicir palabra!",
+   "source": "escoita/xogo_simbolico/curso_5_6/9",
    "pack": false
   },
   {
@@ -340011,6 +341343,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_8458b22d_54",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Corre o boneco co tambor… silencio, agora toca durmir!",
+   "speech": "Corre o boneco co tambor… silencio, agora toca durmir!",
+   "source": "escoita/xogo_simbolico/curso_2_3/9",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_845e69ae_35",
    "lang": "gl",
    "style": "tutor",
@@ -341130,6 +342471,15 @@
    "speech": "Sen xermes",
    "source": "tpr.4_5.setembro/s3/4_5.setembro.s3.germ-free/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_86ea6d62_51",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira cantas estrelas para o boneco antes de durmir!",
+   "speech": "Mira cantas estrelas para o boneco antes de durmir!",
+   "source": "escoita/xogo_simbolico/curso_2_3/10",
+   "pack": false
   },
   {
    "id": "gl_tutor_8709cf6d_8",
@@ -344727,6 +346077,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_8f3b9467_91",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A esponxa seca bebe a auga nun instante e, ao apertala coa man, solta un chorro diante túa.",
+   "speech": "A esponxa seca bebe a auga nun instante e, ao apertala coa man, solta un chorro diante túa.",
+   "source": "steam/STEAM-0_2-09/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_8f3f74e2_6",
    "lang": "gl",
    "style": "tutor",
@@ -345003,6 +346362,15 @@
    "text": "Mirar ben! Si, primeiro miramos ben a perna.",
    "speech": "Mirar ben! Si, primeiro miramos ben a perna.",
    "source": "biblioteca/HIS-075/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_8fcf8316_73",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Peso cada libro na estación e escollo só o necesario para viaxar lixeira!",
+   "speech": "Peso cada libro na estación e escollo só o necesario para viaxar lixeira!",
+   "source": "escoita/xogo_simbolico/curso_5_6/8",
    "pack": false
   },
   {
@@ -345960,6 +347328,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_91cbe55e_55",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "O vaso fai de radio secreta cando o fío está ben tenso!",
+   "speech": "O vaso fai de radio secreta cando o fío está ben tenso!",
+   "source": "escoita/xogo_simbolico/curso_3_4/4",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_91d6e1fa_201",
    "lang": "gl",
    "style": "tutor",
@@ -346173,6 +347550,15 @@
    "text": "Onde está a pedra pequena? Tócaa!",
    "speech": "Onde está a pedra pequena? Tócaa!",
    "source": "biblioteca/HIS-021/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_925d37db_52",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A esponxa ten sede! Bebe auga e agora sóltaa na man.",
+   "speech": "A esponxa ten sede! Bebe auga e agora sóltaa na man.",
+   "source": "escoita/xogo_simbolico/curso_0_2/1",
    "pack": false
   },
   {
@@ -348363,6 +349749,24 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_975dda13_53",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Esta folla fai de mantel e falta un garfo nesta mesa!",
+   "speech": "Esta folla fai de mantel e falta un garfo nesta mesa!",
+   "source": "escoita/xogo_simbolico/curso_3_4/7",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_975f0be4_105",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sen tocalo cos dedos, o aire do abanico fai xirar as aspas quietas cada vez máis rápido coma unha hélice.",
+   "speech": "Sen tocalo cos dedos, o aire do abanico fai xirar as aspas quietas cada vez máis rápido coma unha hélice.",
+   "source": "steam/STEAM-4_5-03/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_97609844_62",
    "lang": "gl",
    "style": "tutor",
@@ -348814,6 +350218,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_989cf958_50",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cucú! Apareceu a mazá vermella na cesta da froita.",
+   "speech": "Cucú! Apareceu a mazá vermella na cesta da froita.",
+   "source": "escoita/xogo_simbolico/curso_0_2/5",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_98a4c89b_21",
    "lang": "gl",
    "style": "tutor",
@@ -348991,6 +350404,15 @@
    "text": "Circuito de emulación corporal polo aula.",
    "speech": "Circuito de emulación corporal polo aula.",
    "source": "asamblea.primeiro_ciclo.febreiro.2_3_anos/fase/2/consigna",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_990ea426_61",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "No meu taller fago maxia con cores: amarelo e azul dan verde!",
+   "speech": "No meu taller fago maxia con cores: amarelo e azul dan verde!",
+   "source": "escoita/xogo_simbolico/curso_5_6/1",
    "pack": false
   },
   {
@@ -349491,6 +350913,15 @@
    "text": "Papel pegañento! Folla amarela, folla marrón!",
    "speech": "Papel pegañento! Folla amarela, folla marrón!",
    "source": "biblioteca/HIS-091/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_9a5d4609_63",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Esta culler é unha baqueta e os vasos son o noso piano de auga!",
+   "speech": "Esta culler é unha baqueta e os vasos son o noso piano de auga!",
+   "source": "escoita/xogo_simbolico/curso_3_4/9",
    "pack": false
   },
   {
@@ -350169,6 +351600,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_9c2eaeb4_99",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Pintas só medio folio, dóbralo e ao abrilo aparece unha bolboreta enteira, igualiña nos dous lados.",
+   "speech": "Pintas só medio folio, dóbralo e ao abrilo aparece unha bolboreta enteira, igualiña nos dous lados.",
+   "source": "steam/STEAM-5_6-11/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_9c33d7ed_48",
    "lang": "gl",
    "style": "tutor",
@@ -350391,6 +351831,15 @@
    "text": "Cada persoa crea un patrón de tres movementos e o resto o copia.",
    "speech": "Cada persoa crea un patrón de tres movementos e o resto o copia.",
    "source": "asamblea.segundo_ciclo.maio.6_infantil/microRutina/objetivoAutonomia",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_9cadd635_101",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao frotar auga e xabón nacen de súpeto montañas de escuma branca que logo desaparecen baixo o chorro.",
+   "speech": "Ao frotar auga e xabón nacen de súpeto montañas de escuma branca que logo desaparecen baixo o chorro.",
+   "source": "steam/STEAM-2_3-03/asombro",
    "pack": false
   },
   {
@@ -352318,6 +353767,15 @@
    "text": "Si, botas enlamadas! Lúa ten as botas enlamadas.",
    "speech": "Si, botas enlamadas! Lúa ten as botas enlamadas.",
    "source": "biblioteca/HIS-080/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_a16eb9af_104",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao repartir un prato por cadeira, salta á vista nun segundo que sobra unha culler ou que falta un sitio.",
+   "speech": "Ao repartir un prato por cadeira, salta á vista nun segundo que sobra unha culler ou que falta un sitio.",
+   "source": "steam/STEAM-3_4-03/asombro",
    "pack": false
   },
   {
@@ -359106,6 +360564,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_b25bc8b3_56",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Miro coa lupa coma científica e vexo as liñas agochadas!",
+   "speech": "Miro coa lupa coma científica e vexo as liñas agochadas!",
+   "source": "escoita/xogo_simbolico/curso_4_5/4",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_b262d271_41",
    "lang": "gl",
    "style": "tutor",
@@ -359772,6 +361239,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_b40ee508_66",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Xiro o mapa coma exploradora e atopo o tesouro xusto no seu sitio!",
+   "speech": "Xiro o mapa coma exploradora e atopo o tesouro xusto no seu sitio!",
+   "source": "escoita/xogo_simbolico/curso_5_6/7",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_b4141684_5",
    "lang": "gl",
    "style": "tutor",
@@ -359787,6 +361263,15 @@
    "text": "Esperta, can! Corre, can, corre! Rápido, rápido, rápido!",
    "speech": "Esperta, can! Corre, can, corre! Rápido, rápido, rápido!",
    "source": "curriculo/T2.U5/frasesAdulta/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_b417f06a_105",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Soprando igual, o tubo longo fai un son grave de tren pesado e o tubo curto soa agudo e fino ao instante.",
+   "speech": "Soprando igual, o tubo longo fai un son grave de tren pesado e o tubo curto soa agudo e fino ao instante.",
+   "source": "steam/STEAM-5_6-06/asombro",
    "pack": false
   },
   {
@@ -360894,6 +362379,15 @@
    "text": "No corredor, cunha cinta no chan para marcar a liña.",
    "speech": "No corredor, cunha cinta no chan para marcar a liña.",
    "source": "asamblea.segundo_ciclo.febreiro.6_infantil/microRutina/escenaCotidiana",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_b68f5485_107",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Dúas pingas coñecidas de amarelo e azul tócanse no prato e fan nacer un verde brillante que non estaba alí.",
+   "speech": "Dúas pingas coñecidas de amarelo e azul tócanse no prato e fan nacer un verde brillante que non estaba alí.",
+   "source": "steam/STEAM-5_6-09/asombro",
    "pack": false
   },
   {
@@ -362355,6 +363849,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_ba2ba6cf_116",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao poñer cada animal polo seu número de patas, aparece o misterio de quen ten cero patas e non cabe en ningún grupo.",
+   "speech": "Ao poñer cada animal polo seu número de patas, aparece o misterio de quen ten cero patas e non cabe en ningún grupo.",
+   "source": "steam/STEAM-4_5-11/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_ba32ae8e_41",
    "lang": "gl",
    "style": "tutor",
@@ -362601,6 +364104,15 @@
    "speech": "Bañeira de bebé",
    "source": "tpr.0_2.maio/s2/0_2.maio.s2.baby-bath/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_baf3b70a_92",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cos ollos pechados, un só papel fai música distinta ao engurralo, abanalo ou rachalos amodo.",
+   "speech": "Cos ollos pechados, un só papel fai música distinta ao engurralo, abanalo ou rachalos amodo.",
+   "source": "steam/STEAM-5_6-01/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_baf42700_30",
@@ -363242,6 +364754,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_bc8f5751_114",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Dous xeos iguais en dous vasos iguais: nun vaso esvaece case diante dos ollos mentres o vaso queda xeado por fóra.",
+   "speech": "Dous xeos iguais en dous vasos iguais: nun vaso esvaece case diante dos ollos mentres o vaso queda xeado por fóra.",
+   "source": "steam/STEAM-3_4-02/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_bc978d3d_49",
    "lang": "gl",
    "style": "tutor",
@@ -363791,6 +365312,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_bde480e3_103",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao abrir a tira dobrada de cores alternas aparece unha ponte que segue sempre o mesmo ritmo sen romper.",
+   "speech": "Ao abrir a tira dobrada de cores alternas aparece unha ponte que segue sempre o mesmo ritmo sen romper.",
+   "source": "steam/STEAM-3_4-10/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_bde69d73_7",
    "lang": "gl",
    "style": "tutor",
@@ -363825,6 +365355,15 @@
    "speech": "Ordenar",
    "source": "tpr.5_6.xaneiro/s4/5_6.xaneiro.s4.sequence/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_bdf70758_50",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Alá vai a pelota rodando! A caixa quedou quietiña.",
+   "speech": "Alá vai a pelota rodando! A caixa quedou quietiña.",
+   "source": "escoita/xogo_simbolico/curso_0_2/10",
+   "pack": false
   },
   {
    "id": "gl_tutor_bdf718c2_22",
@@ -364201,6 +365740,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_bf348f16_52",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Chist, cae a folla caladiña para que durma o boneco!",
+   "speech": "Chist, cae a folla caladiña para que durma o boneco!",
+   "source": "escoita/xogo_simbolico/curso_2_3/4",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_bf5d7fb9_51",
    "lang": "gl",
    "style": "tutor",
@@ -364307,6 +365855,15 @@
    "speech": "Colgar",
    "source": "tpr.2_3.setembro/s1/2_3.setembro.s1.hang-up/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_bfc4cac5_53",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Os calcetíns fan de ponte de cores para cruzar o río!",
+   "speech": "Os calcetíns fan de ponte de cores para cruzar o río!",
+   "source": "escoita/xogo_simbolico/curso_3_4/2",
+   "pack": false
   },
   {
    "id": "gl_tutor_bfcdbc6e_42",
@@ -367252,6 +368809,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_c72181fd_92",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "O barco queda arriba bailando na auga e, xusto ao lado, a pedra baixa ata o fondo dunha vez.",
+   "speech": "O barco queda arriba bailando na auga e, xusto ao lado, a pedra baixa ata o fondo dunha vez.",
+   "source": "steam/STEAM-2_3-09/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_c726340e_8",
    "lang": "gl",
    "style": "tutor",
@@ -367340,6 +368906,15 @@
    "speech": "Contar os días",
    "source": "tpr.5_6.decembro/s3/5_6.decembro.s3.count-the-days/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_c76dedc7_103",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao acender a lanterna aparece un can xigante na parede, corre co teu brazo e desaparece cando se apaga.",
+   "speech": "Ao acender a lanterna aparece un can xigante na parede, corre co teu brazo e desaparece cando se apaga.",
+   "source": "steam/STEAM-0_2-05/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_c76dfc7b_9",
@@ -368760,6 +370335,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_caec11cb_60",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Son a veterinaria! A gasa bebe a gota e coida a pata do can.",
+   "speech": "Son a veterinaria! A gasa bebe a gota e coida a pata do can.",
+   "source": "escoita/xogo_simbolico/curso_4_5/1",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_caef5b4a_38",
    "lang": "gl",
    "style": "tutor",
@@ -368964,6 +370548,15 @@
    "text": "lava as mans",
    "speech": "lava as mans",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_cb56b4fd_54",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A culler fai de espello máxico que me pon boca abaixo!",
+   "speech": "A culler fai de espello máxico que me pon boca abaixo!",
+   "source": "escoita/xogo_simbolico/curso_3_4/10",
    "pack": false
   },
   {
@@ -371352,6 +372945,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_d111f0e8_113",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A través da gota ou do vaso con auga, unha liña da man ou unha folla vólvense xigantes e ensinan debuxos ocultos.",
+   "speech": "A través da gota ou do vaso con auga, unha liña da man ou unha folla vólvense xigantes e ensinan debuxos ocultos.",
+   "source": "steam/STEAM-4_5-12/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_d1134e52_28",
    "lang": "gl",
    "style": "tutor",
@@ -372639,6 +374241,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_d40b6340_96",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parecen iguais á vista, pero un afúndese brando baixo o dedo e o outro soa toc-toc coma madeira.",
+   "speech": "Parecen iguais á vista, pero un afúndese brando baixo o dedo e o outro soa toctoc coma madeira.",
+   "source": "steam/STEAM-2_3-01/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_d414a08e_63",
    "lang": "gl",
    "style": "tutor",
@@ -373314,6 +374925,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_d5de9f5f_95",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cun só sopro, a torre alta de vasos baila e derrúbase no chan mentres a de bloques queda firme.",
+   "speech": "Cun só sopro, a torre alta de vasos baila e derrúbase no chan mentres a de bloques queda firme.",
+   "source": "steam/STEAM-3_4-09/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_d5e374c0_54",
    "lang": "gl",
    "style": "tutor",
@@ -373455,6 +375075,15 @@
    "text": "Sube o volume da voz de golpe e axita coa mesma forza.",
    "speech": "Sube o volume da voz de golpe e axita coa mesma forza.",
    "source": "asamblea.segundo_ciclo.xuno.5_infantil/fase/3/cmd/cmd.xuno.5i.02/modeladoDocente",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_d62a005d_62",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Toc, toc no pan duro! O brando si que está rico para o boneco.",
+   "speech": "Toc, toc no pan duro! O brando si que está rico para o boneco.",
+   "source": "escoita/xogo_simbolico/curso_2_3/5",
    "pack": false
   },
   {
@@ -374310,6 +375939,15 @@
    "text": "Yes! A big pine cone! Put the big pine cone in the box. Now the small one!",
    "speech": "Yes! A big pine cone! Put the big pine cone in the box. Now the small one!",
    "source": "asamblea.segundo_ciclo.outubro.5_infantil/microRutina/pauta/0/modeladoIndirecto",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_d8895361_104",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sen tocar a torre, con só baixar a lanterna a súa sombra estírase de súpeto coma un xigante pola parede.",
+   "speech": "Sen tocar a torre, con só baixar a lanterna a súa sombra estírase de súpeto coma un xigante pola parede.",
+   "source": "steam/STEAM-3_4-01/asombro",
    "pack": false
   },
   {
@@ -376113,6 +377751,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_dd6ba003_58",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A culler é unha barca e o xeo é un iceberg que se derrete!",
+   "speech": "A culler é unha barca e o xeo é un iceberg que se derrete!",
+   "source": "escoita/xogo_simbolico/curso_3_4/6",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_dd6f5c52_47",
    "lang": "gl",
    "style": "tutor",
@@ -376480,6 +378127,15 @@
    "speech": "Coche",
    "source": "tpr.3_4.xaneiro/s3/3_4.xaneiro.s3.car/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_de320f50_67",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Aquí atendo a entrada: ti tes catro patas e o peixe abre sala nova!",
+   "speech": "Aquí atendo a entrada: ti tes catro patas e o peixe abre sala nova!",
+   "source": "escoita/xogo_simbolico/curso_4_5/3",
+   "pack": false
   },
   {
    "id": "gl_tutor_de375611_14",
@@ -377094,6 +378750,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_dfd24b26_68",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Axusto a cola do avión coma enxeñeira para que voe aínda máis lonxe!",
+   "speech": "Axusto a cola do avión coma enxeñeira para que voe aínda máis lonxe!",
+   "source": "escoita/xogo_simbolico/curso_5_6/6",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_dfd7f3e9_14",
    "lang": "gl",
    "style": "tutor",
@@ -377505,6 +379170,15 @@
    "text": "Onde está o mapa? Toca a X vermella!",
    "speech": "Onde está o mapa? Toca a X vermella!",
    "source": "biblioteca/HIS-094/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_e0c83594_61",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sube ao barco, boneco! A pedra foi abaixo, pero nós flotamos.",
+   "speech": "Sube ao barco, boneco! A pedra foi abaixo, pero nós flotamos.",
+   "source": "escoita/xogo_simbolico/curso_2_3/1",
    "pack": false
   },
   {
@@ -377991,6 +379665,15 @@
    "text": "Mergúllate baixo as ondas e mira bailar os cabaliños de mar!",
    "speech": "Mergúllate baixo as ondas e mira bailar os cabaliños de mar!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_e267dc8a_98",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Soltadas á vez, a pedra cae recta e fai pum na cesta mentres a folla queda bailando amodo no aire.",
+   "speech": "Soltadas á vez, a pedra cae recta e fai pum na cesta mentres a folla queda bailando amodo no aire.",
+   "source": "steam/STEAM-0_2-11/asombro",
    "pack": false
   },
   {
@@ -379485,6 +381168,15 @@
    "text": "Si! A semente! Unha semente pequeniña debaixo da terra!",
    "speech": "Si! A semente! Unha semente pequeniña debaixo da terra!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_e5d736a1_66",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A toalla mollada pesa moito! Tapamos o boneco coa seca e quentiña.",
+   "speech": "A toalla mollada pesa moito! Tapamos o boneco coa seca e quentiña.",
+   "source": "escoita/xogo_simbolico/curso_2_3/8",
    "pack": false
   },
   {
@@ -381521,6 +383213,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_ea4cd236_111",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Tras saltar dez veces, o tum-tum tranquilo do peito convértese de golpe nun tambor rápido que se sente coa man.",
+   "speech": "Tras saltar dez veces, o tumtum tranquilo do peito convértese de golpe nun tambor rápido que se sente coa man.",
+   "source": "steam/STEAM-4_5-10/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_ea619009_13",
    "lang": "gl",
    "style": "tutor",
@@ -381752,6 +383453,15 @@
    "text": "Que está frío na túa casa?",
    "speech": "Que está frío na túa casa?",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_eb0acba4_52",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira a folla acesa co sol! E agora saúdo coa sombra.",
+   "speech": "Mira a folla acesa co sol! E agora saúdo coa sombra.",
+   "source": "escoita/xogo_simbolico/curso_0_2/4",
    "pack": false
   },
   {
@@ -381987,6 +383697,15 @@
    "speech": "Listo, lista",
    "source": "tpr.3_4.febreiro/s1/3_4.febreiro.s1.clever/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_eb9f99df_66",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Toco o tubo longo para o tren pesado e o curto para o tren rápido!",
+   "speech": "Toco o tubo longo para o tren pesado e o curto para o tren rápido!",
+   "source": "escoita/xogo_simbolico/curso_5_6/10",
+   "pack": false
   },
   {
    "id": "gl_tutor_eba225f8_26",
@@ -385427,6 +387146,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_f3e4eca2_91",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A sombra debuxada co xiz pola mañá moveuse soa pola tarde e agora é moito máis longa ca ti.",
+   "speech": "A sombra debuxada co xiz pola mañá moveuse soa pola tarde e agora é moito máis longa ca ti.",
+   "source": "steam/STEAM-4_5-05/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_f3eac1e7_43",
    "lang": "gl",
    "style": "tutor",
@@ -385721,6 +387449,15 @@
    "text": "A túa sombra grande!",
    "speech": "A túa sombra grande!",
    "source": "gramatica/curso_0_2/12/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_f4bcb6fe_55",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Esta táboa fai de montaña e o bloque é o camión rápido!",
+   "speech": "Esta táboa fai de montaña e o bloque é o camión rápido!",
+   "source": "escoita/xogo_simbolico/curso_3_4/3",
    "pack": false
   },
   {
@@ -386261,6 +387998,15 @@
    "text": "Si! Ondas xigantes! Ondas grandes, xigantes!",
    "speech": "Si! Ondas xigantes! Ondas grandes, xigantes!",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_f632a00a_49",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ras, ras, ras fai o cepillo! A toalla cala amodo.",
+   "speech": "Ras, ras, ras fai o cepillo! A toalla cala amodo.",
+   "source": "escoita/xogo_simbolico/curso_0_2/8",
    "pack": false
   },
   {
@@ -387092,6 +388838,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_f7f42c63_107",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao abrir a maleta da tormenta para o boneco, cada prenda encaixa coma un escudo contra a choiva imaxinaria.",
+   "speech": "Ao abrir a maleta da tormenta para o boneco, cada prenda encaixa coma un escudo contra a choiva imaxinaria.",
+   "source": "steam/STEAM-4_5-06/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_f7f6339e_73",
    "lang": "gl",
    "style": "tutor",
@@ -387504,6 +389259,15 @@
    "speech": "Guindastre",
    "source": "tpr.2_3.xaneiro/s4/2_3.xaneiro.s4.crane/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_f90a9680_103",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ao achegar a man á luz, a sombra medra xigante na parede e na ventá a folla acéndese coma unha lámpada.",
+   "speech": "Ao achegar a man á luz, a sombra medra xigante na parede e na ventá a folla acéndese coma unha lámpada.",
+   "source": "steam/STEAM-0_2-12/asombro",
+   "pack": false
   },
   {
    "id": "gl_tutor_f9113b02_62",
@@ -388118,6 +389882,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_fa6e26ad_93",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Na mesma costa, a pelota bótase a rodar soa cara abaixo mentres a caixa queda parada no alto.",
+   "speech": "Na mesma costa, a pelota bótase a rodar soa cara abaixo mentres a caixa queda parada no alto.",
+   "source": "steam/STEAM-0_2-06/asombro",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_fa73d38c_104",
    "lang": "gl",
    "style": "tutor",
@@ -388377,6 +390150,15 @@
    "speech": "Máis acedo",
    "source": "tpr.4_5.marzo/s1/4_5.marzo.s1.sourer/significado",
    "pack": true
+  },
+  {
+   "id": "gl_tutor_fb41dd1d_54",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sopro forte e o vento leva o boneco ata a outra beira!",
+   "speech": "Sopro forte e o vento leva o boneco ata a outra beira!",
+   "source": "escoita/xogo_simbolico/curso_2_3/2",
+   "pack": false
   },
   {
    "id": "gl_tutor_fb519d3f_75",
@@ -389432,6 +391214,15 @@
    "pack": false
   },
   {
+   "id": "gl_tutor_fe2711be_52",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Un bloque pequeno fai de rañaceos xigante na parede!",
+   "speech": "Un bloque pequeno fai de rañaceos xigante na parede!",
+   "source": "escoita/xogo_simbolico/curso_3_4/5",
+   "pack": false
+  },
+  {
    "id": "gl_tutor_fe32de24_51",
    "lang": "gl",
    "style": "tutor",
@@ -389807,6 +391598,15 @@
    "text": "Galopa coma un cabalo no prado",
    "speech": "Galopa coma un cabalo no prado",
    "source": "significados/significado",
+   "pack": false
+  },
+  {
+   "id": "gl_tutor_ff1e4aff_69",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Esta pedra grande para o oso grande, e a folla pequena para o boneco!",
+   "speech": "Esta pedra grande para o oso grande, e a folla pequena para o boneco!",
+   "source": "escoita/xogo_simbolico/curso_2_3/3",
    "pack": false
   },
   {
