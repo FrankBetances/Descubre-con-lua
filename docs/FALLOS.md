@@ -205,3 +205,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code escribió los mensajes de commit y el prompt sin mirar las reglas de registro del repositorio, y no corrió check_registro_commits, que en CI se salta porque el clon no tiene historia.
 - Guarda: tools/generadores_al_dia.sh (pre-push: corre check_registro_commits con historia antes de cada push) y tools/check_registro_commits.py (un commit sin paso solo vale si su SHA está registrado; los nuevos siguen obligados a «P<n>.<m>:»)
 
+## F-20261130-3 · El prompt de Antigravity no era automático: cada agente esperaba al otro
+- Qué pasó: Frank ordenó que Antigravity terminara el trabajo sin su ayuda. Claude Code escribió P13-P15 con el obrero prohibido de coger otra tarea hasta que el director aceptara la anterior, y con la pregunta a Frank si un agente no sabía su modelo. En Antigravity un agente solo trabaja con su turno abierto y ninguno despierta al otro, así que el director terminó su turno esperando al obrero y Frank tuvo que hacer de enlace. Frank: «Explícame por qué no está en modo automático, como te ordené». Lo hizo Claude Code.
+- Causa raíz: Claude Code vio el riesgo y lo dio como aviso («no he verificado que Antigravity mantenga los agentes trabajando») en vez de diseñar para que no dependiera de eso; cumplió «director y obrero» sobre el papel e incumplió «automático».
+- Guarda: tools/check_prompt_unico.py (falla si el prompt vigente hace esperar a un agente por otro o por Frank: «No coge otra hasta», «hasta que el director acepte», «le pregunta a Frank», «espera su sí»; en rojo con P15, en verde con P16)
+

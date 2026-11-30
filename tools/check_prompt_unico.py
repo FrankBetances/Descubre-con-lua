@@ -13,6 +13,8 @@ import sys
 from pathlib import Path
 
 PROMPTS = Path(__file__).resolve().parent.parent / "docs/PROMPTS_ANTIGRAVITY.md"
+ESPERAS = ("No coge otra hasta", "hasta que el director acepte", "le pregunta a Frank",
+           "espera su sí", "espera la aprobación", "Si las acepta, sigue")
 OBRIGATORIO = ("REGLAS", "PASO 0", "CIERRE", "De la orden falta")
 
 
@@ -30,6 +32,11 @@ def main() -> int:
         if not bloque:
             fallos.append(f"«{titulo}»: sin bloque de texto que copiar")
             continue
+        # F-20261130-3: el vigente no puede hacer esperar a un agente por otro
+        # ni a Frank; si no, deja de ser automático.
+        for frase in ESPERAS:
+            if frase.lower() in bloque.group(1).lower():
+                fallos.append(f"«{titulo}»: «{frase}» hace esperar a un agente; no es automático")
         for k in OBRIGATORIO:
             if k not in bloque.group(1):
                 fallos.append(f"«{titulo}»: al prompt le falta «{k}»; no está entero")

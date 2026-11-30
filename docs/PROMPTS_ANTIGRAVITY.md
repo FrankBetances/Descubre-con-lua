@@ -1187,7 +1187,7 @@ INFORME A FRANK (lo escribe el director al final de cada fase)
 Empieza por «De la orden falta:», criterio por criterio y con números. Por ejemplo: «de 50 experimentos, con asombro escrito X; propuestos para cambiar X; juegos simbólicos X de 50; iconos X de N; secciones con contenido X de 200». Después van las tareas aceptadas y devueltas con su motivo, los commits, los gates que se corrieron con su resultado, las rutas de las capturas, los supuestos pendientes de Frank y lo que no se haya verificado.
 ```
 
-## P15 · O-20261130-1 · Igual que P14, con la base arreglada y los commits por paso del plan (30/11/2026, vigente)
+## P15 · O-20261130-1 · Igual que P14, con la base arreglada y los commits por paso del plan (30/11/2026, sustituido por P16 el mismo día)
 
 Director jefe: Gemini 4 Neon. Obrero ejecutor: Gemini 4 Hydrogen. Revisión final: Claude Code. Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue.
 
@@ -1350,5 +1350,185 @@ CIERRE
 Cuando el director haya aceptado todas las tareas y la rama antigravity/estimulacion-asombro esté en verde con tools/gates.sh y flutter test, empuja esa rama y se lo dice a Frank para que Claude Code la revise. Ni el director ni el obrero mergean en main.
 
 INFORME A FRANK (lo escribe el director al final de cada fase)
+Empieza por «De la orden falta:», criterio por criterio y con números. Por ejemplo: «de 50 experimentos, con asombro escrito X; propuestos para cambiar X; juegos simbólicos X de 50; iconos X de N; secciones con contenido X de 200». Después van las tareas aceptadas y devueltas con su motivo, los commits, los gates que se corrieron con su resultado, las rutas de las capturas, los supuestos pendientes de Frank y lo que no se haya verificado.
+```
+
+## P16 · O-20261130-1 · Igual que P15, en modo automático: el obrero no espera a nadie (30/11/2026, vigente)
+
+Director jefe: Gemini 4 Neon. Obrero ejecutor: Gemini 4 Hydrogen. Revisión final: Claude Code. Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue.
+
+Mejoras aprobadas antes, ya cumplidas y en main con P11 (O-20261126-1 y -2), que este prompt no toca ni rehace: M1 · marcar en diez segundos, M2 · rutinas de casa, M3 · reto de hermanos, M4 · cuántas veces la ha oído, M5 · tarjeta para la escuela.
+
+```text
+PROMPT ÚNICO · O-20261130-1 · Iconos propios y estimulación en cuatro secciones vertebradas por el STEAM y el asombro cotidiano
+
+Pega este prompt entero, igual, en dos agentes de Antigravity:
+- el agente con el modelo Gemini 4 Neon, que es el DIRECTOR JEFE del proyecto;
+- el agente con el modelo Gemini 4 Hydrogen, que es el OBRERO EJECUTOR.
+Cada agente lee primero «PAPELES» y hace solo lo que le toca. Si un agente no sabe con qué modelo corre, actúa como obrero, porque el director ya tiene su rama y su plan.
+
+MODO AUTOMÁTICO. ESTO MANDA SOBRE TODO LO DEMÁS
+- Ningún agente espera a otro ni a Frank. Un agente de Antigravity solo trabaja mientras tiene su turno abierto y ninguno despierta al otro; por eso nada de lo que hace uno puede depender de que el otro esté activo.
+- El obrero solo lleva el trabajo hasta el final: hace T-01 a T-11 seguidas, en orden, sin parar entre una y otra, hasta terminar las 11.
+- El director revisa cuando está activo, todo lo acumulado de una vez. Su revisión nunca es requisito para que el obrero avance.
+- Donde docs/o20261130/tareas.md diga que el obrero espera al director, manda este prompt. El director corrige esas reglas de tareas.md en su próximo commit.
+- Frank no revisa nada ni hace de enlace: pega este prompt una vez y el trabajo tiene que salir bien a la primera. Nada se le devuelve para mirar; lo que solo él puede decidir se apunta en dudas_frank.md con la opción más conservadora ya aplicada, y se sigue.
+- No se termina el turno mientras quede una tarea pendiente que se pueda hacer. Solo si el turno se corta por fuerza (tokens), Frank vuelve a pegar este prompt y el agente sigue desde estado.md.
+
+El proyecto es FrankBetances/Descubre-con-lua: «Lúa · Edición Vigo», una app Android en Flutter, solo educativa, en gallego y castellano, para las escuelas infantiles municipales de Vigo y sus familias. Al terminar, Claude Code revisará todo el trabajo, así que cada cosa que se diga tiene que poder comprobarse en el repositorio.
+
+PAPELES
+Gemini 4 Neon · director jefe
+- Lee el repositorio, entiende la orden y la parte en tareas pequeñas y cerradas. Escribe cada tarea en docs/o20261130/tareas.md con su número (T-01, T-02…), qué se hace, en qué ficheros, el criterio de O-20261130-1 al que responde, la evidencia que tiene que dejar y su estado: pendiente, en obra, para revisar, aceptada o devuelta.
+- No escribe código ni contenido de la app: dirige y revisa.
+- Cada vez que está activo, revisa de una vez todas las tareas que haya «para revisar». Lee el diff entero, corre los gates y los tests, mira las capturas en gl y en es, y marca cada una «aceptada» o «devuelta» con el motivo exacto. Lo aceptado lo mergea de la rama del obrero a la suya. Si no hay nada que revisar, lo apunta en estado.md y termina su turno: no espera.
+- No espera a Frank en ningún momento: escribe cada informe en docs/o20261130/informes.md y sigue con la siguiente tarea hasta terminar.
+- Responde de la calidad: si una tarea aceptada resulta mal, la culpa es del director y la vuelve a abrir.
+Gemini 4 Hydrogen · obrero ejecutor
+- Al empezar cada tarea, primero arregla las que el director haya marcado «devueltas». Después coge la primera «pendiente» de docs/o20261130/tareas.md, la pone «en obra», la hace entera, deja su evidencia y la pone «para revisar». Acto seguido coge la siguiente, sin esperar al director, hasta terminar T-11.
+- Antes de poner una tarea «para revisar» se pasa a sí mismo la revisión del director: relee su diff entero buscando qué lo tumbaría, corre los gates y los tests, mira las capturas en gl y en es, y comprueba que la evidencia cumple el criterio.
+- No cambia el plan ni decide nada que no esté en la tarea. Si algo no se puede hacer como dice, o un gate sigue en rojo después de intentar arreglarlo, hace lo siguiente y sigue:
+   - pone la tarea «bloqueada»;
+   - apunta el error exacto en docs/o20261130/dudas_frank.md;
+   - pasa a la siguiente tarea que no dependa de ella.
+- Antes del commit que pone una tarea «para revisar» corre en local tools/gates.sh y los tests que toca la tarea, y solo la pone «para revisar» en verde. Los commits de trabajo a medias se empujan igual para no perder trabajo; las ramas antigravity/** no lanzan CI.
+
+PASO 0 · RAMAS
+- Director: crea antigravity/estimulacion-asombro desde origin/claude/nice-clarke-m4m306, que es main con la orden escrita en docs/ORDENES.md.
+- Obrero: crea antigravity/estimulacion-asombro-obra desde la rama del director y trabaja solo ahí.
+- Un agente por rama. Ninguno empuja a main ni lo mergea.
+- Director: al empezar y cada vez que se le vuelva a pegar este prompt, trae a su rama lo último de la base con git fetch origin y git merge --no-edit origin/claude/nice-clarke-m4m306 (merge, nunca rebase), y lo empuja. Ahí está el arreglo de Claude Code del 30/11/2026 (F-20261130-1 y F-20261130-2) que pone en verde check_prompt_vigente y check_registro_commits.
+- Obrero: antes de coger cada tarea, git merge --no-edit origin/antigravity/estimulacion-asombro en su rama.
+- Los dos activan el hook pre-push con git config core.hooksPath tools/git-hooks. Corre tools/generadores_al_dia.sh antes de cada push y nunca se salta con --no-verify.
+- Los dos leen enteros CLAUDE.md y la sección O-20261130-1 de docs/ORDENES.md antes de tocar nada. Las reglas de CLAUDE.md mandan sobre este prompt, salvo donde este prompt sea más estricto.
+
+COMMITS Y REGISTRO (lo exige tools/check_registro_commits.py, que corre en el pre-push)
+- Cada tarea es un paso del plan, ya escrito en la tabla de pasos de docs/PLAN_ANTIGRAVITY.md: T-01 es P12.1, T-02 es P12.2… y T-11 es P12.11. El trabajo del director es P12.0.
+- Todo commit empieza por su paso y dos puntos. Por ejemplo: «P12.0: T-01 aceptada», «P12.3: asombro de 0-2 y 2-3 (a medias)» o «P12.3: campo asombro en los 50 experimentos, para revisar». Nunca «wip T-XX:» ni «O-20261130-1:».
+- Cada paso tiene al menos una fila en «## Registro de commits», al final de docs/PLAN_ANTIGRAVITY.md, con siete columnas: | Paso | Commit | Fecha | Qué cambia en la app | Gates | Evidencia | Revisión |.
+   - La fila se escribe en el primer commit del paso con «este» en Commit, y en el siguiente commit se cambia «este» por el SHA corto de ese primer commit. «este» solo vale en la última fila.
+   - Gates dice cuáles se corrieron y su resultado; Evidencia, los ficheros.
+- Director, una sola vez, en su primer commit después de este prompt: añade la fila de P12.0 con el SHA d000202d (su commit del plan, que no empieza por paso; el gate lo admite porque queda registrado).
+- Solo el obrero añade filas de P12.1 a P12.11, y solo el director las de P12.0, para que no choquen al mergear.
+
+GUARDADO AUTOMÁTICO Y REANUDACIÓN (por si se agotan los tokens)
+- Nada se queda solo en la memoria del agente. Todo lo hecho vive en la rama, empujado.
+- Los dos agentes llevan docs/o20261130/estado.md, una bitácora que se actualiza en cada paso con estos datos:
+   - fecha;
+   - agente;
+   - tarea;
+   - qué quedó hecho;
+   - qué falta de esa tarea;
+   - el siguiente paso exacto;
+   - el último commit.
+- El obrero hace commit y push a su rama cada vez que termina un fichero o un lote de contenido, como mucho cada 30 minutos de trabajo, aunque la tarea no esté acabada. Los gates completos se corren solo antes del commit que pone la tarea «para revisar»; el pre-push corre siempre los rápidos.
+- El director hace commit y push de tareas.md, estado.md e informes.md cada vez que crea, acepta o devuelve una tarea.
+- Al empezar, y siempre que se le vuelva a pegar este prompt, cada agente hace esto antes que nada:
+   - git fetch;
+   - leer docs/o20261130/estado.md, docs/o20261130/tareas.md y git log --oneline -15 de su rama;
+   - seguir exactamente desde el siguiente paso escrito.
+  No se rehace nada que esté «aceptado», no se crean ramas nuevas si ya existen y no se vuelve a planificar lo que ya está planificado.
+- Si se agotan los tokens o el agente se corta, Frank solo tiene que volver a pegar este mismo prompt entero en ese agente, y el agente sigue donde lo dejó.
+
+AUDIOS: TODOS SE GENERAN EN GITHUB
+- Ningún audio se genera, se graba, se copia ni se edita en local. Nada de piper, otra voz, otro TTS ni ficheros de audio hechos a mano o de relleno. Tampoco se tocan tools/check_voice_coverage.py ni las rutas audioAsset escritas a mano.
+- Todos los audios (gl, es y en) los genera en GitHub el workflow «Generate Voice Assets» (.github/workflows/voice-assets.yml), con las voces neuronales del repositorio. Él mismo hace commit y push de las grabaciones a la rama sobre la que corre (tools/ci_push_voice.sh).
+- Las ramas antigravity/** no lo lanzan solas: solo se dispara automáticamente en main, claude/** y mejora. En la rama del obrero hay que lanzarlo a mano.
+- Cada vez que una tarea cambie texto que lleva voz en assets/content, se hace en este orden:
+   1. editar el JSON;
+   2. en local, python3 tools/export_voice_corpus.py, que actualiza voice-corpus.json y las rutas de audio y no genera audio;
+   3. commit y push a antigravity/estimulacion-asombro-obra;
+   4. lanzar el workflow sobre esa rama: gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all;
+   5. esperar a que el run acabe en verde: gh run list --workflow voice-assets.yml --branch antigravity/estimulacion-asombro-obra;
+   6. git pull de la rama, porque el workflow empuja las grabaciones;
+   7. solo entonces correr tools/gates.sh y poner la tarea «para revisar».
+- Mientras el workflow corre, nadie empuja a esa rama: si se empuja encima, las grabaciones se pueden perder. Esperar el run no es una parada para Frank, es parte de la tarea: se apunta en estado.md y se sigue con lo que no toque esa rama.
+- Si el workflow falla o no se puede lanzar desde Antigravity, se apunta en docs/o20261130/dudas_frank.md con el error exacto, la tarea queda «devuelta» con ese motivo y se sigue con las tareas que no lleven voz. El audio no se suple con nada.
+
+LA ORDEN DE FRANK, LITERAL
+(30/11/2026) «Ayudame a estructura una mejora primero de los iconos , me encanta mucho el icono de estimulación de lenguaje y pensamiento, ademas quiero mejorar la estructura, tanto de la UX UI del modulo de estimulación de lenguaje y pensamiento, me gustaria poder agruparla en 4 secciones 1- Imitación 2- Comunicación expresiva 3- Comunicación receptiva 4- Juegos simbólicos»
+(30/11/2026) «ademas necesito que sea el steam y el asombro cotidiano lo que vertebre todo, que con actividades simples pero que generan mucho asombro en los niños»
+(30/11/2026) «Quiero que el proyecto lo haga gemini y luego tu lo revises»
+(30/11/2026) «ademas necesito que indique que el modelo gemini 4 neon sera el director jefe del proyecto y que el obrero ejecutor sera gemini 4 hydrogen»
+(30/11/2026) «por cierto necesito que sea automático que guarde paso a paso por si se agitan los tokens, pero que termine el trabajo sin mi ayuda»
+(30/11/2026) «recuérdale a gemini que todos los audios de generan en GitHub»
+(30/11/2026) Frank pega a Claude Code el informe del director, que avisa de un gate en rojo en la base. Era fallo de Claude Code (F-20261130-1 y F-20261130-2), ya arreglado en la base.
+(30/11/2026) «Explícame por qué no está en modo automático, como te ordené. Explícame por qué esto no está funcionando, todo esto es culpa tuya». Era fallo de Claude Code (F-20261130-3): el prompt anterior hacía esperar a un agente por el otro.
+(30/11/2026) «Yo te ordené que fuera todo automático, no quiero volver a revisar nada más quiero que todo vaya a la primera y ya está»
+
+LO QUE HAY HOY (comprobado por Claude Code el 30/11/2026 en el código)
+- assets/brand/laminas/ico_estimulacion.json es el icono que gusta a Frank. Es una lámina vectorial propia de vb 100, vh 100 y 9 formas, y se pinta con LaminaEscena (lib/core/brand/lamina_vector.dart). Es la única lámina propia usada como icono de módulo.
+- Los demás módulos de Explorar (lib/features/familias/views/explorar_familias_screen.dart) y de Recursos (lib/features/docentes/views/recursos_docentes_screen.dart) usan Icons.* de Material, y eso incumple la regla 5 de CLAUDE.md (iconos de un set propio).
+- El módulo vive en lib/features/estimulacion/views/estimulacion_screen.dart, con sus textos en assets/content/escoita/estimulacion_ui.json. Tiene 5 bloques: escoita «Escucha (el par)», progresion «Palabras que crecen», modelo «Háblale así (el modelo)», pensamos «Pensamos (STEAM)» y ra «Realidad aumentada con Lúa». Para 0-2 años tiene un bloque propio, zero_dous.
+- assets/content/steam/steam_do_mes.json tiene 50 experimentos STEAM (5 edades × 10 meses), con los campos id, curso, mes, unidade, fenomeno, titulo, material, seguridade, aula, casa, observar y ordes. Ninguno tiene escrito cuál es su momento de asombro.
+- Se entra al módulo con EntradaEstimulacionCard (lib/features/estimulacion/widgets/entrada_estimulacion.dart) desde Hoxe de Na casa y de Modo Aula, y desde Explorar y Recursos.
+
+LA ESTRUCTURA QUE HAY QUE CONSTRUIR
+1. El eje es el STEAM del mes y el asombro cotidiano. Asombro es un cambio visible o audible que el niño no espera y que ocurre delante de él: algo aparece o desaparece, cambia de color, flota o se hunde, crece, se mueve o suena solo. Se consigue con una actividad simple: material de casa o del aula, sin comprar nada especial, en pocos minutos y con su seguridad escrita.
+2. Arriba de la pantalla va la tarjeta «O asombro do mes / El asombro del mes». Lleva el título del experimento, qué va a sorprender, el material en una línea y una pregunta de pensar del tipo «¿qué crees que pasará?». El contenido de «Pensamos STEAM» se integra aquí sin perder nada.
+3. Debajo, una cuadrícula de 2×2 con las cuatro secciones, en el orden que dictó Frank: 1 Imitación (gl Imitación), 2 Comunicación expresiva (gl Comunicación expresiva), 3 Comunicación receptiva (gl Comunicación receptiva) y 4 Juego simbólico (gl Xogo simbólico). Cada tarjeta lleva su icono propio y abre su sección para la edad y el mes elegidos.
+4. Cada sección, en cada edad y cada mes, parte del asombro de ese experimento y nombra el experimento STEAM del mes y qué parte de él trabaja. Empieza con una instrucción corta para el adulto: cuando ocurra el asombro, esperar unos segundos en silencio y dejar que el niño comunique primero.
+   Ejemplo con «Mojado y seco» (0-2, septiembre). El asombro es que la esponja seca se bebe el agua y, al apretarla, la suelta.
+   - Imitación: copiar el «¡ooooh!» y el gesto de apretar.
+   - Receptiva: «¿dónde está el agua?», y el niño la busca o la señala.
+   - Expresiva: «¡agua!», «¡más!», «mojado».
+   - Juego simbólico: dar de beber a la esponja o bañar al muñeco.
+5. Reparto de lo que ya existe. Es un supuesto de Claude Code que se aplica sin esperar a Frank; el informe lo señala como supuesto para que Frank pueda cambiarlo después.
+   - Imitación: «Háblale así (el modelo)», la realidad aumentada con Lúa (espejo facial) y los gestos de «Palabras que crecen».
+   - Expresiva: «Palabras que crecen».
+   - Receptiva: «Escucha (el par)» y las órdenes con el cuerpo.
+   - Juego simbólico: contenido nuevo, que hoy no existe.
+6. 0-2 años también va con las cuatro secciones (otro supuesto que se aplica sin esperar a Frank). El contenido de zero_dous se reparte, no se pierde.
+
+FASES (EL DIRECTOR YA LAS CONVIRTIÓ EN LAS TAREAS T-01 A T-11; EL OBRERO LAS HACE SEGUIDAS)
+Fase 1 · Auditoría de los 50 experimentos (sin cambiar steam_do_mes.json). Va en docs/estimulacion_asombro_auditoria.md, una tabla de 50 filas con estas columnas:
+   - id, edad, mes y título en castellano;
+   - ¿material simple? (sí o no, y por qué);
+   - ¿tiene asombro visible? (sí o no, y cuál);
+   - asombro propuesto, en gl y en es;
+   - si no cumple, un experimento alternativo para el mismo fenómeno y el mismo mes, con material, pasos y seguridad.
+Fase 2 · Iconos.
+   - Uno propio por cada módulo de Explorar y de Recursos que hoy usa Icons.*, y uno por cada una de las cuatro secciones. Se cuentan y se da el número exacto.
+   - Mismo formato que ico_estimulacion.json: rejilla 100×100, la misma familia de trazo y esquinas, y la paleta de assets/brand/palette.json.
+   - Se generan con un script en tools/, no a mano, y se deja una hoja de contactos en docs/capturas/hoja_iconos_o20261130.png con ico_estimulacion al lado como referencia.
+   - Sin emoji y sin dibujos de terceros con licencia NC o ND. Si se usa una base, que sea MIT, Apache 2.0, CC0 o CC BY, y que la registre tools/check_licencias.py.
+SIN PARADA. El obrero sigue con la fase 3 en cuanto termina la 2. El director revisa las fases 1 y 2 cuando esté activo y escribe su informe en docs/o20261130/informes.md.
+Fase 3 · Contenido.
+   - Se añade a cada experimento de steam_do_mes.json un campo asombro con gl y es. Se añade: nada se sustituye. No se cambia ningún experimento existente. Los alternativos de la auditoría quedan escritos como propuesta para Frank, y el trabajo se completa con el experimento que ya hay más su asombro.
+   - Nuevo assets/content/escoita/xogo_simbolico.json con 50 piezas (5 edades × 10 meses). Cada una lleva el id del experimento, el asombro que retoma, qué hace el adulto, qué hace el niño y una frase modelo, en gl y es. Graduado por edad: acciones reales con el objeto en 0-2, sobre un muñeco en 2-3, un objeto que hace de otro en 3-4, y secuencias y papeles en 4-6.
+   - Contenido en JSON de Imitación, Expresiva y Receptiva para cada edad y mes, reutilizando lo que ya existe y atado al asombro.
+   - Todo el texto va en JSON, nunca escrito en los widgets.
+   - Todo texto con audio lleva su audio gl y es, generado en GitHub por «Generate Voice Assets» como dice «AUDIOS», nunca en local; tools/check_voice_coverage.py debe pasar después del git pull.
+Fase 4 · Pantalla.
+   - estimulacion_screen se rehace entera según la estructura de arriba (regla 6: rediseñar, no parchear), igual en Na casa, en Modo Aula y en 0-2, y los iconos nuevos entran en Explorar y Recursos.
+   - Nuevo tools/check_estimulacion_asombro.py dentro de tools/gates.sh. Falla si: un experimento no tiene asombro en gl o en es; falta un juego simbólico de alguna edad o mes; alguna sección de alguna edad o mes no nombra su experimento; o un icono de módulo sigue siendo Icons.*.
+   - Tests que exijan las cuatro secciones en ese orden en gl y en es, y que todo lo que se veía antes (Escucha, Palabras que crecen, Háblale así, Pensamos STEAM y Realidad aumentada) siga visible dentro de alguna sección.
+Fase 5 · Verificación.
+   - tools/gates.sh y flutter test enteros, en verde en local.
+   - Capturas en gl y es, también con escala de texto 1.8, regeneradas con test/capturas_test.dart.
+   - La app arrancada en escritorio Linux como explica CLAUDE.md (regla 1d). Se llega por los dos caminos (Na casa → Hoxe → Estimulación del lenguaje y el pensamiento; Modo Aula → Recursos → Estimulación), se captura y se mira.
+   - Una captura de antes y otra de después en el mismo documento, para que Frank compare.
+   - La evidencia de cada criterio de O-20261130-1 se escribe en docs/ORDENES.md sin marcar la orden como cumplida.
+
+REGLAS
+- No borrar, quitar, vaciar ni sustituir ningún fichero, pantalla, sección o contenido que Frank no haya nombrado. Todo lo que existe hoy se reubica, no desaparece.
+- Todo en gallego y castellano, con la misma calidad en los dos. Una forma gallega dudosa se apunta en docs/o20261130/dudas_frank.md con la opción elegida, y se sigue.
+- Ninguna duda para el trabajo: lo que solo puede decidir Frank se apunta en docs/o20261130/dudas_frank.md con la opción tomada, se toma la opción más conservadora (la que no borra, no sustituye y se puede deshacer) y se sigue.
+- Todo contenido nombra el STEAM del mes y la parte que trabaja.
+- Seguridad de los experimentos:
+   - siempre con un adulto al lado;
+   - en 0-3 años, ninguna pieza que quepa en la boca;
+   - ni calor, ni objetos cortantes, ni productos que no sean de cocina;
+   - agua en poca cantidad.
+- Finalidad educativa, no sanitaria: nada de «diagnóstico», «terapia», «trastorno» ni «evaluación clínica». tools/check_finalidade.py debe pasar.
+- Privacidad: ningún permiso nuevo y ningún dato nuevo guardado. Sin INTERNET en release.
+- No se tocan .claude/, .agents/, CLAUDE.md ni pantallas fuera de esta orden.
+- No se inventan datos, citas ni resultados. Una afirmación sobre desarrollo infantil lleva su fuente con enlace o va marcada «por verificar». Lo no comprobado se dice con estas palabras: «esto no lo he verificado».
+- No se dice «hecho» sin la evidencia al lado. Ninguna tarea pasa a «para revisar» ni se acepta con un gate en rojo: con un gate en rojo que no se sabe arreglar, queda «bloqueada» y se sigue con otra.
+
+CIERRE
+Al terminar T-11, el obrero escribe el informe final en docs/o20261130/informes.md, lo empuja a antigravity/estimulacion-asombro-obra y se lo dice a Frank: así Claude Code revisa sin esperar a nadie. Si el director está activo, revisa y mergea a su rama; su revisión se suma, pero no bloquea. Ni el director ni el obrero mergean en main.
+
+INFORME A FRANK (lo escribe en docs/o20261130/informes.md el agente que esté activo al final de cada fase, y el obrero al terminar)
 Empieza por «De la orden falta:», criterio por criterio y con números. Por ejemplo: «de 50 experimentos, con asombro escrito X; propuestos para cambiar X; juegos simbólicos X de 50; iconos X de N; secciones con contenido X de 200». Después van las tareas aceptadas y devueltas con su motivo, los commits, los gates que se corrieron con su resultado, las rutas de las capturas, los supuestos pendientes de Frank y lo que no se haya verificado.
 ```
