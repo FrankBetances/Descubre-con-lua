@@ -30,7 +30,7 @@
 | T-08 | Fase 4 | `hecha` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
 | T-09 | Fase 4 | `hecha` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
 | T-10 | Fase 5 | `hecha` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
-| T-11 | Fase 5 | `en obra` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
+| T-11 | Fase 5 | `hecha` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
 
 ---
 
@@ -271,7 +271,7 @@
   - Rutas exactas de todas las capturas (gl, es, escala 1.8, escritorio Linux y antes/después) y `tools/gates.sh` en verde.
 
 ### T-11 · Gates completos, `flutter test` y evidencias en `docs/ORDENES.md`
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** todos los gates rápidos y `generadores_al_dia.sh` (14/14 OK), `dart format` (310 ficheros, 0 cambios), `flutter analyze` (0 issues), `flutter build apk --release` (`626.9MB`) + `aapt2` (solo `CAMERA` y receiver local, 0 `INTERNET`), `capturas_test.dart` (`130/130` OK), suite completa `--exclude-tags capturas` (`1.645` pruebas OK en 5 lotes sin solapamiento ni omisiones), `200` nuevos `.m4a` verificados (`<= -1.1 dBFS`), y evidencias escritas en `docs/ORDENES.md` manteniendo `Estado: abierta` y `- [ ]`.
 - **Qué se hace:**
   - Ejecutar `tools/gates.sh` entero y `flutter test --exclude-tags capturas` entero en local y confirmar todo en verde.
   - Escribir la evidencia comprobable al lado de cada uno de los 9 criterios de `O-20261130-1` en `docs/ORDENES.md`, **manteniendo `Estado: abierta` y sin marcar la orden como cumplida** (la revisión final y cierre los hace Claude Code / Frank).

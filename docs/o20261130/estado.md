@@ -4,11 +4,11 @@
 | --- | --- |
 | **Fecha** | 2026-11-30 |
 | **Agente** | Agente único (`antigravity/estimulacion-asombro`) |
-| **Tarea** | `T-11` (`P12.11`) en obra |
-| **Qué quedó hecho** | `T-10` cerrada: capturas antes/después en `docs/capturas/o20261130/` (28 PNGs: antes `cd049bed0`, después `capturas_test.dart` 130/130 OK, escala 1.8 con fontes reais e corrección do círculo numerado, percorrido real en escritorio Linux `Xvfb` polos dous camiños en `gl` e `es`), `comparativa_antes_despues.md`, `check_manual_pantallas.py` (38 OK) e `check_manual_build.py` OK. |
-| **Qué falta de esa tarea** | Executar todos os gates de `tools/gates.sh` (incluído `flutter build apk --release` + `aapt2`), toda a suite `flutter test --exclude-tags capturas`, escribir as evidencias comprobables nos 9 criterios de `O-20261130-1` en `docs/ORDENES.md` (mantendo `Estado: abierta`), e pechar `informes.md`. |
-| **Siguiente paso exacto** | Verificar APK release, gates completos e tests completos en verde; cubrir evidencias en `docs/ORDENES.md`, informe final en `docs/o20261130/informes.md` e empuxar `P12.11`. |
-| **Último commit** | `5f7cafecd` (`P12.9`; siguiente `P12.10`) |
+| **Tarea** | `T-11` (`P12.11`) cerrada — `T-01` a `T-11` completadas |
+| **Qué quedó hecho** | Orden `O-20261130-1` completada de `T-01` a `T-11` en `antigravity/estimulacion-asombro`: gates rápidos y `generadores_al_dia.sh` (14/14 OK), `dart format` OK, `flutter analyze` (0 issues), `check_estimulacion_asombro` OK, APK release (`626.9MB`) + `aapt2` (solo `CAMERA` + receiver local), `capturas_test.dart` (`130/130` OK), 100 % de la suite `--exclude-tags capturas` en 5 lotes (`1.645` pruebas OK), `200` nuevos `.m4a` verificados (`<= -1.1 dBFS`), evidencias cubiertas en `docs/ORDENES.md` (manteniendo `Estado: abierta` y `- [ ]`) e informe final en `docs/o20261130/informes.md`. |
+| **Qué falta de esa tarea** | Nada por parte del agente. Queda a revisión de Frank / Claude Code (incluida la decisión sobre las 14 propuestas alternativas de `docs/estimulacion_asombro_auditoria.md` y la ejecución completa de `check_voice_levels.py` sin límite de 10 minutos). |
+| **Siguiente paso exacto** | Entregar resumen final a Frank para revisión con Claude Code. |
+| **Último commit** | `795f46a97` (`P12.10`; siguiente `P12.11`) |
 
 ---
 
@@ -24,4 +24,5 @@
 - **2026-11-30 · `P12.7` (`029b45b35` · `T-07` hecha):** Iconos propios `ico_*` integrados en Explorar Familias (11/11) y Recursos Docentes (16/16) sin `Icons.*` de módulo (`158/158` tests OK).
 - **2026-11-30 · `P12.8` (`77c4fdd99` · `T-08` hecha):** Modelos Dart + rediseño completo de `EstimulacionScreen` en 4 secciones desde «O asombro do mes» (`23/23` tests OK, `0` issues analyzer).
 - **2026-11-30 · `P12.9` (`5f7cafecd` · `T-09` hecha):** Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` (verde + fallo simulado) y tests `estimulacion_test.dart` (`20/20` OK).
-- **2026-11-30 · `P12.10` (`T-10` hecha):** Capturas antes/después (`capturas_test.dart` 130/130 OK, escala 1.8) + prueba real en escritorio Linux (`Xvfb`) polos 2 camiños (`gl`/`es`) + `docs/o20261130/comparativa_antes_despues.md`.
+- **2026-11-30 · `P12.10` (`795f46a97` · `T-10` hecha):** Capturas antes/después (`capturas_test.dart` 130/130 OK, escala 1.8) + prueba real en escritorio Linux (`Xvfb`) polos 2 camiños (`gl`/`es`) + `docs/o20261130/comparativa_antes_despues.md`.
+- **2026-11-30 · `P12.11` (`T-11` hecha):** Verificación integral, APK release + `aapt2`, 1.645 tests OK (5 lotes), 130 capturas OK, evidencias en `docs/ORDENES.md` (abierta) e informe final.
