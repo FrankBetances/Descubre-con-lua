@@ -789,3 +789,14 @@ Reparto: Claude Code. La rejilla sale de la cabecera; los diez meses siguen a un
 - [x] El botón «Mes N · mes» abre la lista de los diez meses y elegir uno cambia el contenido; test · evidencia: test/features/estimulacion_test.dart («EstimulacionScreen en gl y es a escala de texto 1.8»: abre la lista, ve los diez meses, elige el 6 y la lista se cierra; la lista se desplaza con letra grande)
 - [x] Capturas gl y es regeneradas, manual al día, gates y flutter test en verde, mergeado en main con su run en verde · evidencia: test/capturas_test.dart (134 capturas regeneradas en verde), tools/check_manual_build.py (PDF de 39 páginas y Word desde el HTML actual) y .github/workflows/ci.yml (run 46747994571 de Gates en main 6c06171f en verde, con los gates, flutter test, el AAB, el paquete de voz y el APK)
 
+## O-20261201-6 · La ruta de Lúa siempre visible; con más de 6 palabras pendientes, el día es solo de repaso
+Estado: abierta
+> (01/12/2026) «Una duda, hoy estuve trabajando con dos niños uno de un año y medio y todo excelente y luego otro de cinco porque en el de cinco no estaba la ruta de lua ?»
+> (01/12/2026, a pregunta de Claude Code) Frank elige «Ruta siempre, día solo repaso»: la ruta y el camino de los cinco días se ven siempre; con más de 6 pendientes, la lección de ese día se abre sin palabras nuevas, solo con el repaso.
+Fuente: lib/features/familias/views/hoxe_familias_screen.dart (moitasVencidas escondía BannerUnidade y CaminoNodos, P11.2, commit 3cd315f8c) y docs/PROMPTS_ANTIGRAVITY.md (P11: «Con más de 6 vencidas, ese día no entran palabras nuevas»)
+Reparto: Claude Code.
+
+- [x] Na casa → Hoy, de 2-3 a 5-6 años, con más de 6 palabras vencidas, la unidad y el camino de los cinco días con Lúa se ven; test que falla con la pantalla anterior · evidencia: test/features/criancas_test.dart («con máis de 6 vencidas: ruta á vista e día só de repaso», en rojo con el código anterior; y «Volven hoxe en Hoxe: mostra 2-4 vencidas por neno e >6 frea palabras novas», que ahora exige la ruta)
+- [x] Ese día la lección se abre sin palabras nuevas, solo con las de repaso; test · evidencia: test/features/criancas_test.dart («con máis de 6 vencidas: ruta á vista e día só de repaso»: la lección abierta lleva solo las palabras de repaso) y lib/features/familias/widgets/learn_duolingo.dart (soRepaso)
+- [ ] Gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
+

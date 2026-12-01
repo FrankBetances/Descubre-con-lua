@@ -220,3 +220,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code comprobó el orden de los bloques (la cuadrícula antes de «Pensamos») pero no qué se ve al abrir la pantalla en un móvil de 360×780; ningún test medía qué queda en la primera pantalla.
 - Guarda: test/features/estimulacion_test.dart (grupo «O-20261201-5 · os catro camiños vense sen desprazar e logo o asombro»: a 360×780, en gl y es, Na casa y Modo Aula, los cuatro caminos empiezan dentro de la primera pantalla, el asombro va después y no hay rejilla de meses en la cabecera; en rojo con la pantalla anterior)
 
+## F-20261201-2 · La ruta de Lúa desaparecía en casa para un niño de 5 años con repaso pendiente
+- Qué pasó: Frank trabajó con un niño de 5 años y en Hoy no estaba la ruta de Lúa (la unidad y el camino de los cinco días). La regla aprobada en P11 era «con más de 6 vencidas, ese día no entran palabras nuevas», pero el código (P11.2, Antigravity, 26/11/2026) escondía la ruta entera con más de 6 palabras vencidas. Claude Code revisó e integró P11 sin ver que la implementación iba más allá de la regla.
+- Causa raíz: la regla se tradujo en «esconder la ruta» en vez de «abrir el día sin palabras nuevas»; el test de P11 exigía que la ruta desapareciera, así que fijó el error en vez de detectarlo.
+- Guarda: test/features/criancas_test.dart (grupo «O-20261201-6 · a ruta de Lúa sempre á vista»: con más de 6 vencidas la ruta se ve y la lección del día no trae palabras nuevas; en rojo con la pantalla anterior)
+

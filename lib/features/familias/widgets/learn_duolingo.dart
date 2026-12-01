@@ -551,12 +551,16 @@ List<PasoLeccion> pasosDoDia(
   int dia,
   AppLanguage lang, {
   int? cupo,
+  // O-20261201-6: con más de 6 palabras vencidas el día no trae nuevas; solo
+  // las de repaso de la lección.
+  bool soRepaso = false,
 }) {
   final isGl = lang == AppLanguage.gl;
   final d =
       l.dias.isEmpty ? null : l.dias[(dia - 1).clamp(0, l.dias.length - 1)];
-  final novas = l.novasConCupo(cupo);
-  final pezas = l.repaso ? [...novas, ...l.repasa] : novas;
+  final novas = soRepaso ? const <PezaDaLeccion>[] : l.novasConCupo(cupo);
+  final pezas =
+      soRepaso ? l.repasa : (l.repaso ? [...novas, ...l.repasa] : novas);
   // O-20261111-2: la lámina de la escena solo va en el paso del reto (el día
   // cuyo inglés es la frase del reto). Los demás días enseñan los dibujos de
   // las palabras de la semana, que son las que ese paso nombra.
@@ -1190,6 +1194,7 @@ void abrirLeccionDuolingo(
   Crianza? crianza,
   DateTime? agora,
   int? cupo,
+  bool soRepaso = false,
 }) {
   final proxecto =
       cursoId == 'curso_0_2' ? Proxectos02.lidos?.doMes(mesCalendario) : null;
@@ -1199,7 +1204,8 @@ void abrirLeccionDuolingo(
       builder: (_) => LeccionDuolingoScreen(
         pasos: proxecto != null
             ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
-            : pasosDoDia(leccion, dia, language, cupo: cupo),
+            : pasosDoDia(leccion, dia, language,
+                cupo: cupo, soRepaso: soRepaso),
         language: language,
         audioService: audioService,
         store: store,
@@ -1208,7 +1214,8 @@ void abrirLeccionDuolingo(
         palabrasDaSemana: proxecto != null
             ? [for (final w in proxecto.daSemanaConCupo(semanaN, cupo)) w.en]
             : [
-                for (final p in leccion.novasConCupo(cupo))
+                for (final p
+                    in soRepaso ? leccion.repasa : leccion.novasConCupo(cupo))
                   if (p.en.isNotEmpty) p.en,
               ],
         agora: agora,

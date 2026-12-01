@@ -793,8 +793,10 @@ void main() {
       expect(find.byKey(const Key('volven_hoxe_card')), findsOneWidget);
       expect(find.byKey(const Key('volven_hoxe_titulo')), findsOneWidget);
       expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
-      // Solo enseña un bloque de hasta 4 tarjetas a la vez, y frea learn_banner.
-      expect(find.byKey(const Key('learn_banner')), findsNothing);
+      // Solo enseña un bloque de hasta 4 tarjetas a la vez. O-20261201-6
+      // (F-20261201-2): la ruta de Lúa sigue a la vista aunque haya más de 6.
+      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
+      expect(find.byKey(const Key('learn_camino')), findsOneWidget);
       final visibles = find.byWidgetPredicate(
         (w) =>
             w.key is ValueKey<String> &&
@@ -1210,4 +1212,75 @@ void main() {
       );
     },
   );
+
+  // O-20261201-6 (F-20261201-2): con más de 6 palabras vencidas, la ruta de
+  // Lúa se ve y la lección de ese día se abre sin palabras nuevas, solo con
+  // el repaso (la regla de P11).
+  group('O-20261201-6 · a ruta de Lúa sempre á vista', () {
+    testWidgets('con máis de 6 vencidas: ruta á vista e día só de repaso',
+        (tester) async {
+      final agora = DateTime(2026, 11, 16);
+      final store = CriancasStore.enMemoria(const [
+        Crianza(id: 'c2', nome: 'Antón', idade: 5, curso: 'curso_5_6'),
+      ]);
+      await store.sembrarRepaso(
+        'c2',
+        ['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'],
+        agora: agora,
+        vencidasHoxe: true,
+      );
+      tester.view.physicalSize = const Size(412, 915);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.temaFamilias,
+          home: PortalFamiliasScreen(
+            repository: p.contenido,
+            audioService: p.audio,
+            currentLanguage: AppLanguage.gl,
+            onToggleLanguage: () {},
+            premios: p.premios,
+            calendario: p.store,
+            criancas: store,
+            agora: agora,
+          ),
+        ),
+      );
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
+      await Pasarela.asentar(tester);
+
+      expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
+      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
+      // El 16/11/2026 es lunes: el nodo de hoy es el primero.
+      final nodo = find.byKey(const ValueKey('learn_nodo_0'));
+      expect(nodo, findsOneWidget);
+
+      final l = (await tester.runAsync(Leccions.cargar))!;
+      final toca = DiaQueToca.para(agora: agora);
+      final (_, lec) =
+          l.da('curso_5_6', toca.dia.mesCalendario, toca.dia.semana)!;
+      final novas = {
+        for (final x in lec.novas) x.en.trim().toLowerCase(),
+      }..removeWhere((x) => x.isEmpty);
+      final repasa = {
+        for (final x in lec.repasa) x.en.trim().toLowerCase(),
+      }..removeWhere((x) => x.isEmpty);
+
+      await tester.ensureVisible(nodo);
+      await tester.pumpAndSettle();
+      await tester.tap(nodo);
+      await Pasarela.asentar(tester);
+      final pantalla = tester
+          .widget<LeccionDuolingoScreen>(find.byType(LeccionDuolingoScreen));
+      final daLeccion = {
+        for (final w in pantalla.palabrasDaSemana) w.trim().toLowerCase(),
+      };
+      expect(daLeccion.intersection(novas.difference(repasa)), isEmpty,
+          reason: 'ese día no entran palabras novas');
+      expect(daLeccion, equals(repasa));
+    });
+  });
 }

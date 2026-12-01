@@ -690,6 +690,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     );
                 }
 
+                // Se fija abajo, al contar las vencidas: el toque llega después.
+                var soRepaso = false;
                 void abrirLeccion(int i) => abrirLeccionDuolingo(
                       context,
                       leccion: lec,
@@ -704,6 +706,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       crianza: neno,
                       agora: widget.agora,
                       cupo: cupo,
+                      soRepaso: soRepaso,
                     );
                 void abrir(int i) => i > actual ? avisar(i) : abrirLeccion(i);
                 final excluidas = {
@@ -718,6 +721,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     : const <FSRSCard>[];
                 final volven = vencidas.take(4).toList(growable: false);
                 final moitasVencidas = vencidas.length > 6;
+                soRepaso = moitasVencidas;
                 final mapaPezas = _pezasDoCurso(snap.data, widget.cursoId);
                 final senMarcas = (neno != null && casa != null)
                     ? casa.store.semanasSenMarcas(
@@ -878,7 +882,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         audioService: widget.audioService,
                       ),
                     ],
-                    if (!moitasVencidas) ...[
+                    // O-20261201-6 (F-20261201-2): la ruta de Lúa se ve
+                    // siempre. Con más de 6 vencidas, el día se abre solo con
+                    // el repaso (la regla de P11: ese día no entran nuevas).
+                    ...[
                       const SizedBox(height: 6),
                       BannerUnidade(
                         titulo: u.titulo.resolve(lang),
