@@ -763,3 +763,15 @@ Reparto: Claude Code.
 - [x] El manual (capítulo de Modo Aula y capítulo de estimulación) describe lo mismo, con todas las capturas regeneradas y cada pantalla nueva con su captura en gl y es · evidencia: test/capturas_test.dart («estimulación · xogo simbólico», 134 capturas regeneradas en verde), docs/manual-casos-de-uso.html (capítulos 9, 11 y 13) y tools/check_manual_pantallas.py (39 pantallas en gl y es)
 - [x] PDF y Word rehechos desde el manual y mirados página a página, sin nada fuera de la hoja · evidencia: tools/check_manual_build.py (PDF de 39 páginas y Word desde el HTML actual; las 39 páginas miradas en hoja de contactos y las 36-37 de estimulación a mayor tamaño) y docs/Descubre-con-Lua-Manual-Casos-de-Uso.pdf
 
+## O-20261201-4 · Los 14 experimentos de la auditoría, revisados, actualizados y mejorados
+Estado: abierta
+> (01/12/2026) «Pues revísalos todos y actualízalos y mejóralos, cuando esté todo listo Mergea y push al main»
+Fuente: docs/estimulacion_asombro_auditoria.md (los 14 de 50 con propuesta), assets/content/steam/steam_do_mes.json y la revisión de Claude Code del 01/12/2026 (aceptar 6, corregir 1, no cambiar 5 y probar 2)
+Reparto: Claude Code. Cada experimento conserva su id, su título y su tema (de ellos cuelgan las lecciones, la guía de casa y las palabras del mes); se mejoran material, seguridad, pasos y momento de asombro, en gl y es.
+
+- [x] Los 14 experimentos tienen material de casa o del aula, sin cristal, sin cuchillo al alcance del niño, sin semillas sueltas en 0-3 y sin compra especial, con su seguridad escrita · evidencia: assets/content/steam/steam_do_mes.json (los 14 por id: sin vidro, cuchillo solo de la persona adulta y antes, semillas retiradas, embudo con tubo de cartón, balanza casera de percha, botellas con colorante en casa) y docs/estimulacion_asombro_auditoria.md
+- [x] Los 14 tienen un momento de asombro que se ve o se oye, escrito en gl y es, y sus pasos de aula y de casa llegan a él · evidencia: assets/content/steam/steam_do_mes.json (9 asombros reescritos para que coincidan con los pasos; los 5 que ya coincidían se conservan) y tools/check_estimulacion_asombro.py
+- [x] Para cada uno, las cuatro secciones (seccions_asombro.json) y el juego simbólico (xogo_simbolico.json) de su mes y edad retoman el asombro nuevo, en gl y es · evidencia: assets/content/escoita/seccions_asombro.json y assets/content/escoita/xogo_simbolico.json (las 9 entradas con asombro nuevo; ninguna otra cambia) y tools/check_estimulacion_asombro.py
+- [x] Ningún otro texto de la app sigue nombrando el material quitado (cristal, tubo de goma, balanza de juguete) para esos experimentos · evidencia: assets/content/escoita/plan_mensual.json (bote de metal y balanza casera de percha) y assets/content/leccions/leccions.json (regenerado con tools/regenerar_todo.sh)
+- [ ] Audio regenerado en GitHub, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
+
