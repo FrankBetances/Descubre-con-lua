@@ -1449,6 +1449,33 @@ void main() {
       );
     });
 
+    // O-20261201-3: una de las cuatro secciones abierta, el juego simbólico,
+    // que es contenido nuevo de O-20261130-1.
+    testWidgets('estimulación · xogo simbólico · $l', (tester) async {
+      await capturar(
+        tester,
+        'estimulacion-xogo-simbolico-$l',
+        EstimulacionScreen(
+          language: lang,
+          onLanguageChanged: (_) {},
+          audioService: MockOfflineAudioService(),
+          initialCursoId: 'curso_3_4',
+          initialMes: 1,
+          enAula: false,
+        ),
+        tamano: const Size(412, 1500),
+        tema: AppTheme.temaFamilias,
+        antesDeRetratar: (tester) async {
+          final tarxeta =
+              find.byKey(const ValueKey('estimulacion_seccion_card_simbolico'));
+          await tester.scrollUntilVisible(tarxeta, 300,
+              scrollable: find.byType(Scrollable).first);
+          await tester.tap(tarxeta);
+          await tester.pumpAndSettle();
+        },
+      );
+    });
+
     testWidgets('realidade aumentada con lúa · $l', (tester) async {
       await capturar(
         tester,

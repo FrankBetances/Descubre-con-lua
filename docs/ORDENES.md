@@ -753,3 +753,13 @@ Reparto: Claude Code. Camino: Inicio → Entrar en Modo Aula → Hoy. Por la reg
 - [x] Lote 2: Modo Aula → Hoy (todas las edades): debajo del camino, tres botones grandes «Sesión de 45 min», «Asamblea del día» y «Lección de la semana»; las unidades, la lección y sus botones de ayuda van dentro de «Lección de la semana», sin perder nada; «Más material» sigue plegado al final; test y capturas gl y es · evidencia: test/features/ux_l4_test.dart («O-20261201-2 · tres botóns grandes baixo o camiño», en 0-2 y 3-4, gl y es: orden de los botones, lección plegada y entera al abrirla), docs/capturas/hoxe-docentes-3-4-gl.png y docs/o20261201/comparativa_modo_aula.md
 - [x] La fila pequeña de días de la lección se queda como está (Frank no eligió el lote 3) · evidencia: lib/features/leccions/widgets/leccion_da_semana.dart (sin cambios en este paso)
 
+## O-20261201-3 · README y manual al día con la estimulación en cuatro secciones y el Modo Aula nuevo
+Estado: abierta
+> (01/12/2026) «Recuerda actualizar el readme y el manual»
+Fuente: README.md y docs/manual-casos-de-uso.html (con su PDF y Word), frente a lo hecho en O-20261130-1, O-20261201-1 y O-20261201-2
+Reparto: Claude Code.
+
+- [x] README.md describe la estimulación del lenguaje y el pensamiento con el asombro del mes y las cuatro secciones, los iconos propios y el Modo Aula → Hoy con el camino y los tres botones · evidencia: README.md (Estimulación del lenguaje y el pensamiento, Iconos propios, Hoy en la escuela, y las cifras de estimulación y de voz medidas en voice-corpus.json y en assets/content)
+- [x] El manual (capítulo de Modo Aula y capítulo de estimulación) describe lo mismo, con todas las capturas regeneradas y cada pantalla nueva con su captura en gl y es · evidencia: test/capturas_test.dart («estimulación · xogo simbólico», 134 capturas regeneradas en verde), docs/manual-casos-de-uso.html (capítulos 9, 11 y 13) y tools/check_manual_pantallas.py (39 pantallas en gl y es)
+- [x] PDF y Word rehechos desde el manual y mirados página a página, sin nada fuera de la hoja · evidencia: tools/check_manual_build.py (PDF de 39 páginas y Word desde el HTML actual; las 39 páginas miradas en hoja de contactos y las 36-37 de estimulación a mayor tamaño) y docs/Descubre-con-Lua-Manual-Casos-de-Uso.pdf
+

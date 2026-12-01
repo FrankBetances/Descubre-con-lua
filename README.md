@@ -27,8 +27,11 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   unidad y lo que ya salió antes. La guía —qué hacer, cómo esperar y por qué—
   va plegada. La misma lección sale en los dos calendarios, en la nota que la
   escuela da a las familias y en el código para casa.
-- **Hoy, en la escuela** — la lección de la semana y la sesión de 45 minutos;
-  debajo, como material complementario, la asamblea diaria de cuatro fases, las
+- **Hoy, en la escuela** — igual que en casa: arriba, el camino de los cinco
+  días de la semana con Lúa, en todas las edades; debajo, tres botones grandes:
+  **Sesión de 45 min**, **Asamblea del día** y **Lección de la semana** (en 0-2
+  años, **Proyecto del mes**), que se abre entera con un toque. Plegado al
+  final, como material complementario, la asamblea diaria de cuatro fases, las
   palabras del banco, el plan del mes, el cuento, la dinámica y la ciencia.
 - **Hoy, en casa** — arriba muestra en fila cada niño o niña registrada en ese
   móvil (puede haber varios de edades distintas) con su actividad del día; un
@@ -114,15 +117,25 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   registra la asamblea, la familia registra el juego de tres minutos en casa, y
   el día que coinciden las dos cosas queda enlazado.
 - **Estimulación del lenguaje y el pensamiento** — arriba de Hoy, en casa y en
-  el Modo Aula. Cada mes y cada edad, de 2-3 a 5-6 años, trae el experimento
-  STEAM del mes y cuatro partes: **Escucha** (un par de palabras inglesas que
-  cambian en un solo sonido), **Palabras que crecen** (concepto, parte, acción y
-  cualidad), **Háblale así** (tres frases que crecen para la persona adulta) y
-  **Pensamos** (predice, prueba, compara y explica sobre el mismo experimento).
-  En 0-2 años, un momento de «mira y nota» por proyecto. Cada frase inglesa
-  para el niño o la niña suena en voz de niño y, con **Oír despacio**, más lenta.
+  el Modo Aula. El eje es el STEAM del mes y el **asombro cotidiano**: cada mes y
+  cada edad, de 0-2 a 5-6 años, empieza por **El asombro del mes**, el momento
+  del experimento que el niño o la niña no espera (la esponja que se bebe el
+  agua, la torre que baila con un soplido), con su material de casa, su
+  seguridad y la pregunta «¿qué crees que pasará?». De ese momento salen
+  **cuatro secciones**: **Imitación** (el gesto, la cara y el sonido, con el
+  modelo del adulto y el espejo con Lúa), **Comunicación expresiva** (palabras
+  que crecen desde lo que acaba de pasar), **Comunicación receptiva** (escuchar
+  el par de palabras, señalar y responder con el cuerpo) y **Juego simbólico**
+  (hacer como si, graduado por edad). Cada sección empieza por esperar unos
+  segundos en silencio para que el niño o la niña hable primero. Debajo sigue
+  **Pensamos** (predice, prueba, compara y explica). Cada frase inglesa para el
+  niño o la niña suena en voz de niño y, con **Oír despacio**, más lenta.
 - **Juegos de escucha** — en Explorar (casa): los pares, progresiones y
   cápsulas de escucha en gallego y castellano, con lámina y voz.
+- **Iconos propios** — cada módulo de Explorar (casa) y de Recursos (aula) y
+  cada una de las cuatro secciones de la estimulación lleva su icono, dibujado
+  en la misma rejilla, trazo y paleta que el de la estimulación del lenguaje y
+  el pensamiento, sin iconos genéricos del sistema.
 - **Tus premios** — Lúa y sus premios: nivel, XP, racha e insignias de la
   niño o niña registrada en casa, que gana la persona adulta en su nombre al
   marcar el juego del día y lo que entiende o dice; y los contadores de la
@@ -224,8 +237,8 @@ por escrito. El texto completo está en [LICENSE.md](LICENSE.md).
 | Ponte al día | Palabras de cursos o meses anteriores que dan por sabidas las asambleas y los retos de los cuentos, revisadas a mano, cada una con su gesto y su voz |
 | Cápsulas | 12: 6 de Academy para las familias y 6 de formación docente |
 | STEAM | 5 sesiones de ciencia, una por curso de 12 meses a 6 años, y 50 experimentos del mes, uno por mes y curso, cada uno en versión de aula y de casa |
-| Voz | 41.549 locuciones catalogadas (18.693 en inglés, 11.429 en gallego y 11.427 en castellano; 735 en voz de niño y 6.761 lentas), empaquetadas sin conexión en el APK |
-| Estimulación del lenguaje y el pensamiento | 40 piezas, una por mes y edad de 2-3 a 5-6 años, cada una con su par mínimo, su progresión, el modelo del adulto y cuatro momentos de pensamiento sobre el experimento STEAM del mes; 10 proyectos de 0-2 con «mira y nota» |
+| Voz | 43.439 locuciones catalogadas (20.063 en inglés, 11.690 en gallego y 11.686 en castellano; 1.449 en voz de niño y 7.436 lentas), empaquetadas sin conexión en el APK |
+| Estimulación del lenguaje y el pensamiento | 50 asombros del mes, uno por cada experimento STEAM (5 edades × 10 meses); 200 bloques de sección, las cuatro secciones de cada mes y edad; 50 juegos simbólicos graduados por edad; y 40 piezas de 2-3 a 5-6 años con su par mínimo, su progresión, el modelo del adulto y cuatro momentos de pensamiento, más 10 proyectos de 0-2 con «mira y nota» |
 | Casa | En cada uno de los 50 meses, cuatro retos semanales, la lectura del microcuento, rutinas del hogar con STEAM, un juego, qué mirar y la palabra del mes anterior; una guía de casa y una guía por edad |
 | Premios | Los del niño o de la niña (nivel, racha e insignias de Lúa) y los de la persona adulta (contadores y medallas de calendario) |
 
