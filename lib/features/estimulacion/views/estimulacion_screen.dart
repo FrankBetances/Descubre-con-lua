@@ -260,6 +260,26 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
                 )
               else
                 corpoSeccions(),
+              if (peza?.pensamiento case final pens?) ...[
+                const SizedBox(height: 18),
+                Container(
+                  key: const Key('tarxeta_pensamos_asombro'),
+                  padding: const EdgeInsets.all(16),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+                    border:
+                        Border.all(color: const Color(0xFFE0B46B), width: 1.5),
+                  ),
+                  child: _BloquePensamosIntegrado(
+                    ui: ui,
+                    pens: pens,
+                    lang: lang,
+                    enAula: enAula,
+                    audioService: widget.audioService,
+                  ),
+                ),
+              ],
             ],
           ),
         ),
@@ -645,16 +665,9 @@ class _TarxetaAsombroMes extends StatelessWidget {
               ),
             ),
           ),
-          if (peza?.pensamiento case final pens?) ...[
-            const SizedBox(height: 16),
-            _BloquePensamosIntegrado(
-              ui: ui,
-              pens: pens,
-              lang: lang,
-              enAula: enAula,
-              audioService: audioService,
-            ),
-          ] else if (proxecto != null) ...[
+          // O-20261201-1: «Pensamos» va en su propia tarjeta, debajo de las
+          // cuatro secciones, para que la cuadrícula se vea sin bajar tanto.
+          if (peza?.pensamiento == null && proxecto != null) ...[
             const SizedBox(height: 12),
             Text(
               ui.zeroDousSenPreguntas.resolve(lang),
@@ -706,8 +719,6 @@ class _BloquePensamosIntegrado extends StatelessWidget {
       key: const Key('bloque_estimulacion_pensamos'),
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const Divider(height: 1, color: AppTheme.border),
-        const SizedBox(height: 12),
         Text(
           ui.asombroMes.pensamosTitulo.resolve(lang),
           style: const TextStyle(

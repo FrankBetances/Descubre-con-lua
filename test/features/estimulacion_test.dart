@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:descubre_con_lua/core/audio/mock_offline_audio_service.dart';
@@ -781,5 +782,106 @@ void main() {
         }
       },
     );
+  });
+
+  // O-20261201-1: la cuadrícula de las cuatro secciones va justo debajo de la
+  // tarjeta del asombro, antes de «Pensamos», y la cabecera las nombra.
+  group('O-20261201-1 · secciones arriba y cabecera que las nombra', () {
+    for (final lang in AppLanguage.deInterfaz) {
+      for (final enAula in [false, true]) {
+        testWidgets(
+            '${lang.code} · ${enAula ? "Modo Aula" : "Na casa"}: cuadrícula antes de Pensamos',
+            (tester) async {
+          tester.view.physicalSize = const Size(360, 780);
+          tester.view.devicePixelRatio = 1.0;
+          addTearDown(tester.view.reset);
+          final audio = MockOfflineAudioService();
+          addTearDown(audio.dispose);
+          await tester.pumpWidget(MaterialApp(
+            theme: AppTheme.lightTheme,
+            home: EstimulacionScreen(
+              language: lang,
+              onLanguageChanged: (_) {},
+              audioService: audio,
+              initialCursoId: 'curso_3_4',
+              initialMes: 1,
+              enAula: enAula,
+            ),
+          ));
+          await tester.pumpAndSettle();
+
+          final j = jsonDecode(
+              File('assets/content/escoita/estimulacion_ui.json')
+                  .readAsStringSync()) as Map<String, dynamic>;
+          final sub = ((j[enAula ? 'subtitulo_aula' : 'subtitulo_casa']
+                  as Map<String, dynamic>)[lang.code] as String)
+              .toLowerCase();
+          // Y es esa la que se ve en la cabecera.
+          expect(
+              find.textContaining(
+                  (j[enAula ? 'subtitulo_aula' : 'subtitulo_casa']
+                      as Map<String, dynamic>)[lang.code] as String),
+              findsWidgets);
+          final nomes = lang == AppLanguage.gl
+              ? [
+                  'imitación',
+                  'comunicación expresiva',
+                  'comunicación receptiva',
+                  'xogo simbólico',
+                  'asombro'
+                ]
+              : [
+                  'imitación',
+                  'comunicación expresiva',
+                  'comunicación receptiva',
+                  'juego simbólico',
+                  'asombro'
+                ];
+          for (final n in nomes) {
+            expect(sub.contains(n), isTrue,
+                reason: 'la cabecera no nombra «$n»');
+          }
+
+          final banner = find.byKey(const Key('estimulacion_steam_banner'));
+          final card =
+              find.byKey(const ValueKey('estimulacion_seccion_card_imitacion'));
+          final pensamos = find.byKey(const Key('tarxeta_pensamos_asombro'));
+          await tester.scrollUntilVisible(card, 300,
+              scrollable: find.byType(Scrollable).first);
+          await tester.pumpAndSettle();
+          expect(
+              find.descendant(
+                  of: banner,
+                  matching:
+                      find.byKey(const Key('bloque_estimulacion_pensamos'))),
+              findsNothing,
+              reason: 'Pensamos ya no va dentro de la tarjeta del asombro');
+          await tester.scrollUntilVisible(pensamos, 400,
+              scrollable: find.byType(Scrollable).first);
+          await tester.pumpAndSettle();
+          expect(
+              find.descendant(
+                  of: pensamos,
+                  matching:
+                      find.byKey(const Key('bloque_estimulacion_pensamos'))),
+              findsOneWidget);
+          final scroll = tester
+              .state<ScrollableState>(find.byType(Scrollable).first)
+              .position;
+          scroll.jumpTo(0);
+          await tester.pumpAndSettle();
+          await tester.scrollUntilVisible(card, 300,
+              scrollable: find.byType(Scrollable).first);
+          await tester.pumpAndSettle();
+          final offCard = scroll.pixels + tester.getTopLeft(card).dy;
+          await tester.scrollUntilVisible(pensamos, 400,
+              scrollable: find.byType(Scrollable).first);
+          await tester.pumpAndSettle();
+          final offPensamos = scroll.pixels + tester.getTopLeft(pensamos).dy;
+          expect(offCard, lessThan(offPensamos),
+              reason: 'la cuadrícula tiene que ir antes que Pensamos');
+        });
+      }
+    }
   });
 }
