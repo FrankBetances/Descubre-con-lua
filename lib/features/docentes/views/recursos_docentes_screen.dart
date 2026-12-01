@@ -79,14 +79,14 @@ class RecursosDocentesScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final grupos = <(
       LocalizedString,
-      List<(String, IconData, LocalizedString, LocalizedString, WidgetBuilder)>
+      List<(String, String, LocalizedString, LocalizedString, WidgetBuilder)>
     )>[
       (
         NomesDocentes.paraAsemblea,
         [
           (
             'recurso_asembleas',
-            Icons.groups_rounded,
+            'ico_asembleas',
             NomesDocentes.asembleas,
             NomesDocentes.asembleasDi,
             (_) => UnidadesListScreen(
@@ -101,7 +101,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_dinamicas',
-            Icons.hub_rounded,
+            'ico_dinamicas',
             NomesDocentes.dinamicas,
             NomesDocentes.dinamicasDi,
             (_) => DinamicasScreen(
@@ -113,7 +113,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_cancions',
-            Icons.music_note_rounded,
+            'ico_cancions',
             NomesDocentes.cancions,
             NomesDocentes.cancionsDi,
             (_) => CancionsConPulsoScreen(
@@ -125,7 +125,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_ciencia',
-            Icons.science_rounded,
+            'ico_ciencia',
             NomesDocentes.ciencia,
             NomesDocentes.cienciaDi,
             (_) => SteamHubScreen(
@@ -140,7 +140,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           // F10: los 100 cuentos dialogados y el STEAM de todo el curso.
           (
             'recurso_contos_dialogados',
-            Icons.forum_rounded,
+            'ico_contos_dialogados',
             const LocalizedString(gl: 'Os 100 contos', es: 'Los 100 cuentos'),
             const LocalizedString(
                 gl: 'Contos dialogados, por unidade do plan',
@@ -153,7 +153,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_steam_do_ano',
-            Icons.biotech_rounded,
+            'ico_steam_do_ano',
             const LocalizedString(gl: 'STEAM do curso', es: 'STEAM del curso'),
             const LocalizedString(
                 gl: 'Un experimento cada mes, co tema da unidade',
@@ -167,7 +167,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_estimulacion',
-            Icons.record_voice_over_rounded,
+            'ico_estimulacion',
             NomesDocentes.estimulacion,
             NomesDocentes.estimulacionDi,
             (_) => EstimulacionScreen(
@@ -182,7 +182,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_ra',
-            Icons.view_in_ar_rounded,
+            'ico_ra',
             NomesDocentes.realidadeAumentada,
             NomesDocentes.realidadeAumentadaDi,
             (_) => ArActividadScreen(
@@ -202,7 +202,7 @@ class RecursosDocentesScreen extends StatelessWidget {
         [
           (
             'recurso_programacion',
-            Icons.calendar_view_month_rounded,
+            'ico_programacion',
             NomesDocentes.programacion,
             NomesDocentes.programacionDi,
             (_) => PlanificadorScreen(
@@ -218,7 +218,7 @@ class RecursosDocentesScreen extends StatelessWidget {
         [
           (
             'recurso_palabras',
-            Icons.record_voice_over_rounded,
+            'ico_ingles',
             NomesDocentes.palabrasCurso,
             NomesDocentes.palabrasCursoDi,
             (_) => PalabrasDoTraxectoScreen(
@@ -240,7 +240,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_repaso',
-            Icons.bolt_rounded,
+            'ico_repaso',
             NomesDocentes.repaso,
             NomesDocentes.repasoDi,
             (_) => FsrsTrainerScreen(
@@ -261,7 +261,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_escoita',
-            Icons.headphones_rounded,
+            'ico_escoita',
             NomesDocentes.escoita,
             NomesDocentes.escoitaDi,
             (_) => ListeningScreen(
@@ -282,7 +282,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_colocacions',
-            Icons.menu_book_rounded,
+            'ico_colocacions',
             NomesDocentes.colocacions,
             NomesDocentes.colocacionsDi,
             (_) => CollocationsScreen(
@@ -294,7 +294,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_sons',
-            Icons.graphic_eq_rounded,
+            'ico_sons',
             NomesDocentes.sons,
             NomesDocentes.sonsDi,
             (_) => PhonixQuestScreen(
@@ -306,7 +306,7 @@ class RecursosDocentesScreen extends StatelessWidget {
           ),
           (
             'recurso_vocabulario',
-            Icons.format_list_numbered_rounded,
+            'ico_vocabulario',
             NomesDocentes.vocabulario,
             NomesDocentes.vocabularioDi,
             (_) => VocabularioInglesScreen(
@@ -323,7 +323,7 @@ class RecursosDocentesScreen extends StatelessWidget {
         [
           (
             'recurso_estratexias',
-            Icons.psychology_rounded,
+            'ico_estratexias',
             NomesDocentes.estratexias,
             NomesDocentes.estratexiasDi,
             (_) => EstrategiasScreen(
@@ -351,13 +351,10 @@ class RecursosDocentesScreen extends StatelessWidget {
             for (final (i, (rotulo, filas)) in grupos.indexed) ...[
               if (i > 0) const SizedBox(height: 14),
               RotuloGrupo(rotulo.resolve(language)),
-              for (final (clave, icona, nome, di, abrir) in filas) ...[
+              for (final (clave, laminaClave, nome, di, abrir) in filas) ...[
                 FilaPortal(
                   clave: clave,
-                  icona: icona,
-                  laminaClave: clave == 'recurso_estimulacion'
-                      ? 'ico_estimulacion'
-                      : null,
+                  laminaClave: laminaClave,
                   nome: nome.resolve(language),
                   di: di.resolve(language),
                   onTap: () => _abrir(context, abrir),

@@ -6,31 +6,30 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/brand/lamina_vector.dart';
 import '../../../core/localization/app_language.dart';
-import '../../../core/localization/localized_string.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
-import '../../../core/widgets/movimiento.dart';
 import '../../../data/models/plan_escoita_model.dart';
+import '../../../data/models/steam_do_mes_model.dart';
 import '../../docentes/nomes_docentes.dart';
 import '../../familias/nomes_familias.dart';
 import '../../familias/widgets/selector_idade.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
 import '../data/ar_estimulacion_model.dart';
 import '../data/estimulacion_ui.dart';
+import '../data/seccions_asombro_model.dart';
+import '../data/xogo_simbolico_model.dart';
 import 'ar_actividad_screen.dart';
 
-/// P9.3 · Sección propia «Estimulación da linguaxe e o pensamento».
-///
-/// Reúne por edad y por los 10 meses del curso los cinco bloques ordenados:
-///   1. Escoita (o par mínimo con láminas e son),
-///   2. Palabras que medran (progresión en catro pasos),
-///   3. Fálalle así (modelo da persoa adulta en voz child + slow),
-///   4. Pensamos (predice → proba → compara → explica no experimento STEAM),
-///   5. Realidade aumentada con Lúa (escena do mes e espello facial en inglés).
-///
-/// En Modo Aula (`enAula: true`) mostra a guía para a asemblea, onde a
-/// docente guía e o grupo responde en coro ou sinala á vez.
+/// Estimulación da linguaxe e do pensamento en catro seccións vertebradas
+/// polo experimento STEAM e o asombro cotián do mes (O-20261130-1):
+///   Arriba: tarxeta «O asombro do mes» (experimento, asombro, material,
+///   seguridade, pregunta de pensar e «Pensamos STEAM»).
+///   Debaixo: cuadrícula 2x2 coas 4 seccións na orde de Frank:
+///     1. Imitación («Fálalle así», RA con Lúa e espello facial, xestos)
+///     2. Comunicación expresiva («Palabras que medran»)
+///     3. Comunicación receptiva («Escoita (o par)» e ordes TPR do STEAM)
+///     4. Xogo simbólico (peza graduada por idade en `xogo_simbolico.json`)
 class EstimulacionScreen extends StatefulWidget {
   const EstimulacionScreen({
     super.key,
@@ -41,35 +40,43 @@ class EstimulacionScreen extends StatefulWidget {
     this.initialMes = 1,
     this.enAula = false,
     this.onCambiarCurso,
+    this.initialSeccion,
   });
 
   final AppLanguage language;
   final ValueChanged<AppLanguage> onLanguageChanged;
   final OfflineAudioService? audioService;
   final String initialCursoId;
-
-  /// Mes del curso escolar: 1 (Septiembre) a 10 (Junio).
   final int initialMes;
   final bool enAula;
   final ValueChanged<String>? onCambiarCurso;
+  final String? initialSeccion;
 
   @override
   State<EstimulacionScreen> createState() => _EstimulacionScreenState();
 }
 
 class _EstimulacionScreenState extends State<EstimulacionScreen> {
-  late AppLanguage _lang = widget.language;
-  late String _cursoId = widget.initialCursoId;
-  late int _mes = widget.initialMes.clamp(1, 10);
+  late AppLanguage _lang;
+  late String _cursoId;
+  late int _mes;
+  String? _seccionActiva;
 
   EstimulacionUi? _ui = EstimulacionUi.lido;
   PlanEscoita? _plan = PlanEscoita.lido;
   Proxectos02? _proxectos = Proxectos02.lidos;
-  ArEstimulacionPlan? _arPlan;
+  SteamDoMes? _steam = SteamDoMes.lido;
+  ArEstimulacionPlan? _arPlan = ArEstimulacionPlan.lido;
+  PlanXogoSimbolico? _xogoSimbolico = PlanXogoSimbolico.lido;
+  PlanSeccionsAsombro? _seccionsAsombro = PlanSeccionsAsombro.lido;
 
   @override
   void initState() {
     super.initState();
+    _lang = widget.language;
+    _cursoId = widget.initialCursoId;
+    _mes = widget.initialMes.clamp(1, 10);
+    _seccionActiva = widget.initialSeccion;
     _cargar();
   }
 
@@ -82,166 +89,180 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
   }
 
   Future<void> _cargar() async {
-    if (_ui == null) {
-      final ui = await EstimulacionUi.cargar();
-      if (!mounted) return;
-      setState(() => _ui = ui);
-    }
-    if (_plan == null) {
-      final plan = await PlanEscoita.cargar();
-      if (!mounted) return;
-      setState(() => _plan = plan);
-    }
-    if (_proxectos == null) {
-      final prox = await Proxectos02.cargar();
-      if (!mounted) return;
-      setState(() => _proxectos = prox);
-    }
-    if (_arPlan == null) {
-      final ar = await ArEstimulacionPlan.cargar();
-      if (!mounted) return;
-      setState(() => _arPlan = ar);
-    }
+    final uiFuture = _ui == null ? EstimulacionUi.cargar() : Future.value(_ui!);
+    final planFuture =
+        _plan == null ? PlanEscoita.cargar() : Future.value(_plan);
+    final proxFuture =
+        _proxectos == null ? Proxectos02.cargar() : Future.value(_proxectos!);
+    final steamFuture =
+        _steam == null ? SteamDoMes.cargar() : Future.value(_steam!);
+    final arFuture =
+        _arPlan == null ? ArEstimulacionPlan.cargar() : Future.value(_arPlan!);
+    final xogoFuture = _xogoSimbolico == null
+        ? PlanXogoSimbolico.cargar()
+        : Future.value(_xogoSimbolico!);
+    final secFuture = _seccionsAsombro == null
+        ? PlanSeccionsAsombro.cargar()
+        : Future.value(_seccionsAsombro!);
+
+    final ui = await uiFuture;
+    final plan = await planFuture;
+    final prox = await proxFuture;
+    final steam = await steamFuture;
+    final ar = await arFuture;
+    final xogo = await xogoFuture;
+    final sec = await secFuture;
+    if (!mounted) return;
+    setState(() {
+      _ui = ui;
+      _plan = plan;
+      _proxectos = prox;
+      _steam = steam;
+      _arPlan = ar;
+      _xogoSimbolico = xogo;
+      _seccionsAsombro = sec;
+    });
   }
 
-  void _cambiarCurso(String novoCurso) {
-    setState(() => _cursoId = novoCurso);
-    widget.onCambiarCurso?.call(novoCurso);
-  }
-
-  void _cambiarMes(int novoMes) {
-    setState(() => _mes = novoMes);
+  void _cambiarLingua(AppLanguage l) {
+    setState(() => _lang = l);
+    widget.onLanguageChanged(l);
   }
 
   @override
   Widget build(BuildContext context) {
     final lang = _lang;
     final ui = _ui;
-    final mesCalendario = EstimulacionUi.calendarioDeMes(_mes);
-    final peza = _cursoId == 'curso_0_2' ? null : _plan?.de(_cursoId, _mes);
-    final proxecto =
-        _cursoId == 'curso_0_2' ? _proxectos?.doMes(mesCalendario) : null;
-    final steamTitulo = _cursoId == 'curso_0_2'
-        ? proxecto?.steam?.resolve(lang)
-        : peza?.steamTitulo.resolve(lang);
+    final enAula = widget.enAula;
+    final portalNombre =
+        (enAula ? NomesDocentes.estimulacion : NomesFamilias.estimulacion)
+            .resolve(lang);
 
-    final tituloCabecera = widget.enAula
-        ? NomesDocentes.estimulacionCabeceira.resolve(lang)
-        : NomesFamilias.estimulacionCabeceira.resolve(lang);
+    if (ui == null) {
+      return Scaffold(
+        backgroundColor: AppTheme.pageBg,
+        appBar: Cabecera(
+          titulo: portalNombre,
+          language: lang,
+          onLanguageChanged: _cambiarLingua,
+        ),
+        body: const Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    final mesCal = EstimulacionUi.calendarioDeMes(_mes);
+    final steamExp = _steam?.para(_cursoId, mesCal);
+    final peza = _cursoId == 'curso_0_2' ? null : _plan?.de(_cursoId, _mes);
+    final proxecto = _cursoId == 'curso_0_2' ? _proxectos?.doMes(mesCal) : null;
+    final entradaAsombro = _seccionsAsombro?.para(_cursoId, _mes);
+    final pezaXogo = _xogoSimbolico?.para(_cursoId, _mes);
+    final arEscena = _arPlan?.escenaDe(_cursoId, _mes);
+    final arFacial =
+        arEscena != null ? _arPlan?.facialDe(arEscena.faceId) : null;
+
+    final steamTitulo = steamExp?.titulo.resolve(lang) ??
+        entradaAsombro?.steamTitulo.resolve(lang) ??
+        peza?.steamTitulo.resolve(lang) ??
+        proxecto?.steam?.resolve(lang);
+    final asombroTexto = steamExp?.asombro?.resolve(lang) ??
+        entradaAsombro?.asombro.resolve(lang) ??
+        '';
+
+    final seccionsMostrar = _seccionActiva == null
+        ? ui.seccions
+        : [
+            for (final s in ui.seccions)
+              if (s.clave == _seccionActiva) s,
+          ];
+
+    Widget corpoSeccions() => Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            for (final s in seccionsMostrar) ...[
+              _TarxetaSeccionCompleta(
+                key: ValueKey('seccion_estimulacion_${s.clave}'),
+                ui: ui,
+                seccion: s,
+                bloqueAsombro: entradaAsombro?.seccions[s.clave],
+                steam: steamExp,
+                peza: peza,
+                proxecto: proxecto,
+                pezaXogo: pezaXogo,
+                arPlan: _arPlan,
+                arEscena: arEscena,
+                arFacial: arFacial,
+                lang: lang,
+                enAula: enAula,
+                cursoId: _cursoId,
+                mes: _mes,
+                audioService: widget.audioService,
+                onLanguageChanged: _cambiarLingua,
+              ),
+              const SizedBox(height: 14),
+            ],
+          ],
+        );
 
     return Scaffold(
       backgroundColor: AppTheme.pageBg,
       appBar: Cabecera(
-        titulo: tituloCabecera,
+        titulo: ui.titulo.resolve(lang),
         language: lang,
-        onLanguageChanged: (nova) {
-          setState(() => _lang = nova);
-          widget.onLanguageChanged(nova);
-        },
+        onLanguageChanged: _cambiarLingua,
       ),
       body: SafeArea(
-        child: ui == null
-            ? const Center(child: CircularProgressIndicator())
-            : ListView(
-                key: const Key('estimulacion_screen'),
-                padding: const EdgeInsets.fromLTRB(16, 14, 16, 32),
-                children: [
-                  Entrada(
-                    orden: 0,
-                    child: _CabeceraSeccion(
-                      ui: ui,
-                      lang: lang,
-                      enAula: widget.enAula,
-                      cursoId: _cursoId,
-                      mes: _mes,
-                      steamTitulo: steamTitulo,
-                      onCambiarCurso: _cambiarCurso,
-                      onCambiarMes: _cambiarMes,
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-                  if (_cursoId == 'curso_0_2')
-                    if (proxecto != null)
-                      Entrada(
-                        orden: 1,
-                        child: _BloqueZeroDous(
-                          ui: ui,
-                          proxecto: proxecto,
-                          lang: lang,
-                          enAula: widget.enAula,
-                          audioService: widget.audioService,
-                        ),
-                      )
-                    else
-                      const Center(child: CircularProgressIndicator())
-                  else if (peza != null) ...[
-                    Entrada(
-                      orden: 1,
-                      child: _BloqueEscoita(
-                        ui: ui,
-                        peza: peza,
-                        lang: lang,
-                        enAula: widget.enAula,
-                        audioService: widget.audioService,
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-                    Entrada(
-                      orden: 2,
-                      child: _BloqueProgresion(
-                        ui: ui,
-                        peza: peza,
-                        lang: lang,
-                        enAula: widget.enAula,
-                        audioService: widget.audioService,
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-                    Entrada(
-                      orden: 3,
-                      child: _BloqueModelo(
-                        ui: ui,
-                        peza: peza,
-                        lang: lang,
-                        enAula: widget.enAula,
-                        audioService: widget.audioService,
-                      ),
-                    ),
-                    const SizedBox(height: 16),
-                    if (peza.pensamiento case final pens?)
-                      Entrada(
-                        orden: 4,
-                        child: _BloquePensamos(
-                          ui: ui,
-                          peza: peza,
-                          pens: pens,
-                          lang: lang,
-                          enAula: widget.enAula,
-                          audioService: widget.audioService,
-                        ),
-                      ),
-                    const SizedBox(height: 16),
-                    if (_arPlan?.escenaDe(_cursoId, _mes) case final arEscena?)
-                      Entrada(
-                        orden: 5,
-                        child: _BloqueRa(
-                          ui: ui,
-                          escena: arEscena,
-                          lang: lang,
-                          enAula: widget.enAula,
-                          cursoId: _cursoId,
-                          mes: _mes,
-                          audioService: widget.audioService,
-                          onLanguageChanged: (nova) {
-                            setState(() => _lang = nova);
-                            widget.onLanguageChanged(nova);
-                          },
-                          arPlan: _arPlan!,
-                        ),
-                      ),
-                  ],
-                ],
+        child: SingleChildScrollView(
+          key: const Key('estimulacion_screen'),
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 32),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              _CabeceraSeccion(
+                ui: ui,
+                lang: lang,
+                enAula: enAula,
+                cursoId: _cursoId,
+                mes: _mes,
+                onCambiarCurso: (c) {
+                  setState(() => _cursoId = c);
+                  widget.onCambiarCurso?.call(c);
+                },
+                onCambiarMes: (m) => setState(() => _mes = m),
               ),
+              const SizedBox(height: 16),
+              _TarxetaAsombroMes(
+                ui: ui,
+                lang: lang,
+                enAula: enAula,
+                cursoId: _cursoId,
+                steam: steamExp,
+                steamTitulo: steamTitulo,
+                asombroTexto: asombroTexto,
+                peza: peza,
+                proxecto: proxecto,
+                audioService: widget.audioService,
+              ),
+              const SizedBox(height: 18),
+              _CuadriculaSeccions(
+                ui: ui,
+                lang: lang,
+                seccionActiva: _seccionActiva,
+                onSeleccionar: (clave) => setState(() {
+                  _seccionActiva = _seccionActiva == clave ? null : clave;
+                }),
+                onMostrarTodas: () => setState(() => _seccionActiva = null),
+              ),
+              const SizedBox(height: 16),
+              if (_cursoId == 'curso_0_2')
+                KeyedSubtree(
+                  key: const Key('bloque_estimulacion_0_2'),
+                  child: corpoSeccions(),
+                )
+              else
+                corpoSeccions(),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -254,7 +275,6 @@ class _CabeceraSeccion extends StatelessWidget {
     required this.enAula,
     required this.cursoId,
     required this.mes,
-    required this.steamTitulo,
     required this.onCambiarCurso,
     required this.onCambiarMes,
   });
@@ -264,7 +284,6 @@ class _CabeceraSeccion extends StatelessWidget {
   final bool enAula;
   final String cursoId;
   final int mes;
-  final String? steamTitulo;
   final ValueChanged<String> onCambiarCurso;
   final ValueChanged<int> onCambiarMes;
 
@@ -308,9 +327,9 @@ class _CabeceraSeccion extends StatelessWidget {
                             .resolve(lang),
                         key: const Key('estimulacion_etiqueta_modo'),
                         style: TextStyle(
-                          fontSize: 12,
+                          fontSize: 12.5,
                           fontWeight: FontWeight.w800,
-                          letterSpacing: 0.6,
+                          letterSpacing: 0.5,
                           color: context.acento,
                         ),
                       ),
@@ -393,48 +412,11 @@ class _CabeceraSeccion extends StatelessWidget {
               ),
             ],
           ),
-          if (steamTitulo != null && steamTitulo!.isNotEmpty) ...[
-            const SizedBox(height: 12),
-            Container(
-              key: const Key('estimulacion_steam_banner'),
-              width: double.infinity,
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                color: const Color(0xFFFFF8EC),
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: const Color(0xFFE8C587)),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    ui.experimentoMes.resolve(lang).toUpperCase(),
-                    style: const TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: 0.6,
-                      color: Color(0xFF9A5B00),
-                    ),
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    steamTitulo!,
-                    style: const TextStyle(
-                      fontFamily: AppTheme.fontTitulos,
-                      fontSize: 17,
-                      fontWeight: FontWeight.w700,
-                      color: AppTheme.textPrimary,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ],
           const SizedBox(height: 14),
           Text(
             ui.mesesNav.resolve(lang).toUpperCase(),
             style: const TextStyle(
-              fontSize: 12,
+              fontSize: 12.5,
               fontWeight: FontWeight.w800,
               letterSpacing: 0.6,
               color: AppTheme.textSecondary,
@@ -452,6 +434,7 @@ class _CabeceraSeccion extends StatelessWidget {
                   selected: m.mes == mes,
                   selectedColor: context.acentoTint,
                   labelStyle: TextStyle(
+                    fontSize: 14,
                     fontWeight:
                         m.mes == mes ? FontWeight.w800 : FontWeight.w600,
                     color: m.mes == mes ? context.acento : AppTheme.textPrimary,
@@ -469,56 +452,664 @@ class _CabeceraSeccion extends StatelessWidget {
   }
 }
 
-class _TarxetaBloque extends StatelessWidget {
-  const _TarxetaBloque({
-    super.key,
-    required this.numero,
-    required this.titulo,
-    required this.subtitulo,
-    required this.fillo,
+class _TarxetaAsombroMes extends StatelessWidget {
+  const _TarxetaAsombroMes({
+    required this.ui,
+    required this.lang,
+    required this.enAula,
+    required this.cursoId,
+    required this.steam,
+    required this.steamTitulo,
+    required this.asombroTexto,
+    required this.peza,
+    required this.proxecto,
+    required this.audioService,
   });
 
-  final String numero;
-  final String titulo;
-  final String subtitulo;
-  final Widget fillo;
+  final EstimulacionUi ui;
+  final AppLanguage lang;
+  final bool enAula;
+  final String cursoId;
+  final ExperimentoSteam? steam;
+  final String? steamTitulo;
+  final String asombroTexto;
+  final PezaMensual? peza;
+  final Proxecto02? proxecto;
+  final OfflineAudioService? audioService;
 
   @override
   Widget build(BuildContext context) {
+    final am = ui.asombroMes;
+    final materialLinha =
+        steam?.material.map((m) => m.resolve(lang)).join(', ') ?? '';
+    final pensaPregunta = cursoId == 'curso_0_2'
+        ? am.preguntaZeroDous.resolve(lang)
+        : am.preguntaPensar.resolve(lang);
+
+    return Container(
+      key: const Key('estimulacion_steam_banner'),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        border: Border.all(color: const Color(0xFFE0B46B), width: 1.5),
+      ),
+      child: Column(
+        key: const Key('estimulacion_asombro_mes'),
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Wrap(
+            spacing: 8,
+            runSpacing: 6,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              Container(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFFF4DC),
+                  borderRadius: BorderRadius.circular(999),
+                ),
+                child: Text(
+                  am.rotulo.resolve(lang).toUpperCase(),
+                  style: const TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 0.5,
+                    color: Color(0xFF8A4F00),
+                  ),
+                ),
+              ),
+              if (steam != null)
+                Container(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                  decoration: BoxDecoration(
+                    color: context.acentoTint,
+                    borderRadius: BorderRadius.circular(999),
+                  ),
+                  child: Text(
+                    steam!.nomeFenomeno.resolve(lang),
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w800,
+                      color: context.acento,
+                    ),
+                  ),
+                ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            ui.experimentoMes.resolve(lang),
+            style: const TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          if (steamTitulo != null && steamTitulo!.isNotEmpty) ...[
+            const SizedBox(height: 2),
+            Text(
+              steamTitulo!,
+              style: const TextStyle(
+                fontFamily: AppTheme.fontTitulos,
+                fontSize: 20,
+                fontWeight: FontWeight.w700,
+                color: AppTheme.textPrimary,
+                height: 1.2,
+              ),
+            ),
+          ],
+          if (asombroTexto.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: const Color(0xFFFFF8EC),
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: const Color(0xFFE8C587)),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    asombroTexto,
+                    style: const TextStyle(
+                      fontSize: 15.5,
+                      fontWeight: FontWeight.w700,
+                      height: 1.4,
+                      color: AppTheme.textPrimary,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  BotonEscuchar(
+                    audioService: audioService,
+                    texto: asombroTexto,
+                    language: lang,
+                    interfaz: lang,
+                    style: VoiceStyle.tutor,
+                    descripcion: asombroTexto,
+                  ),
+                ],
+              ),
+            ),
+          ],
+          if (materialLinha.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              '${am.material.resolve(lang)}: $materialLinha',
+              style: const TextStyle(
+                fontSize: 14,
+                height: 1.4,
+                color: AppTheme.textPrimary,
+              ),
+            ),
+          ],
+          if (steam != null) ...[
+            const SizedBox(height: 8),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              decoration: BoxDecoration(
+                color: AppTheme.warningBg,
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: Text(
+                '${am.seguridade.resolve(lang)}: ${steam!.seguridade.resolve(lang)}',
+                style: const TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  height: 1.35,
+                  color: AppTheme.warning,
+                ),
+              ),
+            ),
+          ],
+          const SizedBox(height: 10),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: context.acentoTint,
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Text(
+              pensaPregunta,
+              style: TextStyle(
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
+                height: 1.35,
+                color: context.acento,
+              ),
+            ),
+          ),
+          if (peza?.pensamiento case final pens?) ...[
+            const SizedBox(height: 16),
+            _BloquePensamosIntegrado(
+              ui: ui,
+              pens: pens,
+              lang: lang,
+              enAula: enAula,
+              audioService: audioService,
+            ),
+          ] else if (proxecto != null) ...[
+            const SizedBox(height: 12),
+            Text(
+              ui.zeroDousSenPreguntas.resolve(lang),
+              style: const TextStyle(
+                fontSize: 14,
+                height: 1.4,
+                color: AppTheme.textSecondary,
+              ),
+            ),
+            if (enAula) ...[
+              const SizedBox(height: 6),
+              Text(
+                ui.zeroDousAulaNota.resolve(lang),
+                style: const TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  height: 1.35,
+                  color: AppTheme.textPrimary,
+                ),
+              ),
+            ],
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _BloquePensamosIntegrado extends StatelessWidget {
+  const _BloquePensamosIntegrado({
+    required this.ui,
+    required this.pens,
+    required this.lang,
+    required this.enAula,
+    required this.audioService,
+  });
+
+  final EstimulacionUi ui;
+  final PensamientoSteam pens;
+  final AppLanguage lang;
+  final bool enAula;
+  final OfflineAudioService? audioService;
+
+  @override
+  Widget build(BuildContext context) {
+    final b = ui.pensamos;
+    final idadeLabel = b.idadeModo[pens.edadModo];
+    return Column(
+      key: const Key('bloque_estimulacion_pensamos'),
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Divider(height: 1, color: AppTheme.border),
+        const SizedBox(height: 12),
+        Text(
+          ui.asombroMes.pensamosTitulo.resolve(lang),
+          style: const TextStyle(
+            fontFamily: AppTheme.fontTitulos,
+            fontSize: 18,
+            fontWeight: FontWeight.w700,
+            color: AppTheme.textPrimary,
+          ),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
+          style: const TextStyle(
+            fontSize: 14,
+            height: 1.4,
+            color: AppTheme.textSecondary,
+          ),
+        ),
+        if (idadeLabel != null) ...[
+          const SizedBox(height: 10),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+            decoration: BoxDecoration(
+              color: context.acentoTint,
+              borderRadius: BorderRadius.circular(10),
+            ),
+            child: Text(
+              idadeLabel.resolve(lang),
+              style: TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w700,
+                color: context.acento,
+              ),
+            ),
+          ),
+        ],
+        const SizedBox(height: 12),
+        for (final m in pens.momentos) _momentoCard(context, b, m),
+      ],
+    );
+  }
+
+  Widget _momentoCard(
+    BuildContext context,
+    BloquePensamosUi b,
+    MomentoPensamiento m,
+  ) {
+    final info = b.momentos[m.clave];
+    final titulo =
+        info != null ? '${info.orde}. ${info.nome.resolve(lang)}' : m.clave;
+    return Container(
+      key: ValueKey('estimulacion_momento_${m.clave}'),
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: const Color(0xFFFCFBF8),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: AppTheme.border),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            titulo,
+            style: TextStyle(
+              fontFamily: AppTheme.fontTitulos,
+              fontSize: 16.5,
+              fontWeight: FontWeight.w700,
+              color: context.acento,
+            ),
+          ),
+          const SizedBox(height: 8),
+          BotonEscuchar(
+            audioService: audioService,
+            texto: m.preguntaEn,
+            language: AppLanguage.en,
+            interfaz: lang,
+            style: estiloIngles(m.preguntaEn, paraNeno: true),
+            conVozLenta: true,
+            comoChip: true,
+            descripcion: m.preguntaEn,
+            significado: m.significado,
+          ),
+          const SizedBox(height: 6),
+          Text(
+            '${b.significado.resolve(lang)}: ${m.significado.resolve(lang)}',
+            style: const TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w600,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            '${b.guia.resolve(lang)}: ${m.guia.resolve(lang)}',
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            '${b.observar.resolve(lang)}: ${m.observar.resolve(lang)}',
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.35,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          if (m.modeloEn != null && m.modeloEn!.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              '${b.modeloAdulto.resolve(lang)}:',
+              style: const TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w800,
+                color: AppTheme.textPrimary,
+              ),
+            ),
+            const SizedBox(height: 4),
+            BotonEscuchar(
+              audioService: audioService,
+              texto: m.modeloEn!,
+              language: AppLanguage.en,
+              interfaz: lang,
+              style: estiloIngles(m.modeloEn!, paraNeno: true),
+              conVozLenta: true,
+              comoChip: true,
+              descripcion: m.modeloEn!,
+              significado: m.modeloSignificado,
+            ),
+            if (m.modeloSignificado != null) ...[
+              const SizedBox(height: 2),
+              Text(
+                m.modeloSignificado!.resolve(lang),
+                style: const TextStyle(
+                  fontSize: 14,
+                  color: AppTheme.textSecondary,
+                ),
+              ),
+            ],
+          ],
+          if (enAula && info != null) ...[
+            const SizedBox(height: 8),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                color: context.acentoTint,
+                borderRadius: BorderRadius.circular(8),
+              ),
+              child: Text(
+                info.aula.resolve(lang),
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  color: context.acento,
+                ),
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _CuadriculaSeccions extends StatelessWidget {
+  const _CuadriculaSeccions({
+    required this.ui,
+    required this.lang,
+    required this.seccionActiva,
+    required this.onSeleccionar,
+    required this.onMostrarTodas,
+  });
+
+  final EstimulacionUi ui;
+  final AppLanguage lang;
+  final String? seccionActiva;
+  final ValueChanged<String> onSeleccionar;
+  final VoidCallback onMostrarTodas;
+
+  Widget _celda(BuildContext context, SeccionUi s) {
+    final seleccionada = seccionActiva == s.clave;
+    final tituloTexto = '${s.numero}. ${s.titulo.resolve(lang)}';
+    return Semantics(
+      button: true,
+      selected: seleccionada,
+      label: '$tituloTexto. ${ui.etiquetasSeccion.tocaAbrir.resolve(lang)}',
+      child: Material(
+        color: seleccionada ? context.acentoTint : Colors.white,
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        child: InkWell(
+          key: ValueKey('estimulacion_seccion_card_${s.clave}'),
+          borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+          onTap: () => onSeleccionar(s.clave),
+          child: Container(
+            constraints: const BoxConstraints(minHeight: 48),
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+              border: Border.all(
+                color: seleccionada ? context.acento : AppTheme.border,
+                width: seleccionada ? 2 : 1,
+              ),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(12),
+                      child: LaminaEscena(clave: s.icono, ancho: 48),
+                    ),
+                    const Spacer(),
+                    Container(
+                      constraints:
+                          const BoxConstraints(minWidth: 28, minHeight: 28),
+                      padding: const EdgeInsets.all(6),
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        color: context.acento,
+                        shape: BoxShape.circle,
+                      ),
+                      child: Text(
+                        s.numero,
+                        style: const TextStyle(
+                          fontFamily: AppTheme.fontTitulos,
+                          fontSize: 14,
+                          fontWeight: FontWeight.w700,
+                          height: 1.0,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  tituloTexto,
+                  style: const TextStyle(
+                    fontFamily: AppTheme.fontTitulos,
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                    color: AppTheme.textPrimary,
+                    height: 1.2,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  s.resumo.resolve(lang),
+                  style: const TextStyle(
+                    fontSize: 14,
+                    height: 1.35,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final secs = ui.seccions;
+    return Column(
+      key: const Key('estimulacion_seccions_grid'),
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          ui.seccionsTitulo.resolve(lang),
+          style: const TextStyle(
+            fontFamily: AppTheme.fontTitulos,
+            fontSize: 19,
+            fontWeight: FontWeight.w700,
+            color: AppTheme.textPrimary,
+          ),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          ui.seccionsSubtitulo.resolve(lang),
+          style: const TextStyle(
+            fontSize: 14,
+            height: 1.4,
+            color: AppTheme.textSecondary,
+          ),
+        ),
+        if (seccionActiva != null) ...[
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            key: const Key('estimulacion_todas_seccions'),
+            onPressed: onMostrarTodas,
+            icon: const Icon(Icons.grid_view_rounded, size: 18),
+            label: Text(ui.etiquetasSeccion.volverSeccions.resolve(lang)),
+          ),
+        ],
+        const SizedBox(height: 12),
+        if (secs.length >= 4) ...[
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: _celda(context, secs[0])),
+                const SizedBox(width: 10),
+                Expanded(child: _celda(context, secs[1])),
+              ],
+            ),
+          ),
+          const SizedBox(height: 10),
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: _celda(context, secs[2])),
+                const SizedBox(width: 10),
+                Expanded(child: _celda(context, secs[3])),
+              ],
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+class _TarxetaSeccionCompleta extends StatelessWidget {
+  const _TarxetaSeccionCompleta({
+    super.key,
+    required this.ui,
+    required this.seccion,
+    required this.bloqueAsombro,
+    required this.steam,
+    required this.peza,
+    required this.proxecto,
+    required this.pezaXogo,
+    required this.arPlan,
+    required this.arEscena,
+    required this.arFacial,
+    required this.lang,
+    required this.enAula,
+    required this.cursoId,
+    required this.mes,
+    required this.audioService,
+    required this.onLanguageChanged,
+  });
+
+  final EstimulacionUi ui;
+  final SeccionUi seccion;
+  final BloqueSeccionAsombro? bloqueAsombro;
+  final ExperimentoSteam? steam;
+  final PezaMensual? peza;
+  final Proxecto02? proxecto;
+  final PezaXogoSimbolico? pezaXogo;
+  final ArEstimulacionPlan? arPlan;
+  final ArEscenaMensual? arEscena;
+  final ArActividadFacial? arFacial;
+  final AppLanguage lang;
+  final bool enAula;
+  final String cursoId;
+  final int mes;
+  final OfflineAudioService? audioService;
+  final ValueChanged<AppLanguage> onLanguageChanged;
+
+  @override
+  Widget build(BuildContext context) {
+    final et = ui.etiquetasSeccion;
+    final expNombre = bloqueAsombro?.steamTitulo.resolve(lang) ??
+        steam?.titulo.resolve(lang) ??
+        '';
+    final parteSteam = bloqueAsombro?.parteSteam.resolve(lang) ?? '';
+    final asombro = bloqueAsombro?.asombro.resolve(lang) ??
+        steam?.asombro?.resolve(lang) ??
+        '';
+    final esperaAdulto = bloqueAsombro?.esperaAdulto.resolve(lang) ??
+        seccion.esperaAdulto.resolve(lang);
+    final accion = bloqueAsombro?.accion.resolve(lang) ?? '';
+
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-        border: Border.all(color: AppTheme.border),
+        border: Border.all(color: context.acento.withAlpha(80), width: 1.5),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
             children: [
-              Container(
-                width: 30,
-                height: 30,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  color: context.acento,
-                  shape: BoxShape.circle,
-                ),
-                child: Text(
-                  numero,
-                  style: const TextStyle(
-                    fontFamily: AppTheme.fontTitulos,
-                    fontSize: 15,
-                    fontWeight: FontWeight.w700,
-                    color: Colors.white,
-                  ),
-                ),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(12),
+                child: LaminaEscena(clave: seccion.icono, ancho: 44),
               ),
               const SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  titulo,
+                  '${seccion.numero}. ${seccion.titulo.resolve(lang)}',
                   style: const TextStyle(
                     fontFamily: AppTheme.fontTitulos,
                     fontSize: 19,
@@ -531,14 +1122,461 @@ class _TarxetaBloque extends StatelessWidget {
           ),
           const SizedBox(height: 6),
           Text(
-            subtitulo,
+            (enAula ? seccion.subtituloAula : seccion.subtituloCasa)
+                .resolve(lang),
             style: const TextStyle(
               fontSize: 14,
               height: 1.4,
               color: AppTheme.textSecondary,
             ),
           ),
+          const SizedBox(height: 10),
+          // 1. Instrucción corta de silencio do adulto antes de falar.
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: const Color(0xFFFFF8EC),
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: const Color(0xFFE8C587)),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  et.esperaTitulo.resolve(lang).toUpperCase(),
+                  style: const TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 0.5,
+                    color: Color(0xFF8A4F00),
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  esperaAdulto,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                    height: 1.4,
+                    color: AppTheme.textPrimary,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 10),
+          // 2. Vínculo co experimento STEAM do mes, parte que traballa e asombro.
+          if (expNombre.isNotEmpty || parteSteam.isNotEmpty)
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: context.acentoTint,
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (expNombre.isNotEmpty)
+                    Text(
+                      '${et.experimento.resolve(lang)}: $expNombre',
+                      style: TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w800,
+                        color: context.acento,
+                      ),
+                    ),
+                  if (parteSteam.isNotEmpty) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      '${et.parteSteam.resolve(lang)}: $parteSteam',
+                      style: const TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w600,
+                        height: 1.35,
+                        color: AppTheme.textPrimary,
+                      ),
+                    ),
+                  ],
+                  if (asombro.isNotEmpty) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      '${et.asombroClave.resolve(lang)}: $asombro',
+                      style: const TextStyle(
+                        fontSize: 14,
+                        height: 1.35,
+                        color: AppTheme.textSecondary,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          if (accion.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            Text(
+              '${et.queFacer.resolve(lang)}: $accion',
+              style: const TextStyle(
+                fontSize: 14.5,
+                height: 1.4,
+                color: AppTheme.textPrimary,
+              ),
+            ),
+          ],
           const SizedBox(height: 14),
+          ..._contidoSeccion(context),
+        ],
+      ),
+    );
+  }
+
+  List<Widget> _contidoSeccion(BuildContext context) {
+    switch (seccion.clave) {
+      case 'imitacion':
+        return _contidoImitacion(context);
+      case 'expresiva':
+        return _contidoExpresiva(context);
+      case 'receptiva':
+        return _contidoReceptiva(context);
+      case 'simbolico':
+        return _contidoSimbolico(context);
+      default:
+        return const [];
+    }
+  }
+
+  List<Widget> _contidoImitacion(BuildContext context) {
+    final et = ui.etiquetasSeccion;
+    return [
+      if (proxecto != null) ...[
+        if (proxecto!.miraENota case final mira?) ...[
+          _Subtarxeta(
+            titulo:
+                '${et.miraNotaTitulo.resolve(lang)} · ${mira.titulo.resolve(lang)}',
+            fillo: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                BotonEscuchar(
+                  audioService: audioService,
+                  texto: mira.fraseEn,
+                  language: AppLanguage.en,
+                  interfaz: lang,
+                  style: estiloIngles(mira.fraseEn, paraNeno: true),
+                  conVozLenta: true,
+                  comoChip: true,
+                  descripcion: mira.fraseEn,
+                  significado: mira.significado,
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  '${ui.pensamos.significado.resolve(lang)}: ${mira.significado.resolve(lang)}',
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                    color: AppTheme.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  '${ui.pensamos.guia.resolve(lang)}: ${mira.guia.resolve(lang)}',
+                  style: const TextStyle(
+                    fontSize: 14,
+                    height: 1.4,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  '${ui.pensamos.observar.resolve(lang)}: ${mira.observar.resolve(lang)}',
+                  style: const TextStyle(
+                    fontSize: 14,
+                    height: 1.35,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 12),
+        ],
+        _Subtarxeta(
+          titulo: et.xestosTitulo.resolve(lang),
+          fillo: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final pal in proxecto!.palabras.take(3))
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Text(
+                    '${pal.en} (${pal.significado.resolve(lang)}): ${pal.xesto.resolve(lang)}',
+                    style: const TextStyle(
+                      fontSize: 14,
+                      height: 1.35,
+                      color: AppTheme.textPrimary,
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+      ],
+      if (peza != null) ...[
+        _BloqueModelo(
+          ui: ui,
+          peza: peza!,
+          lang: lang,
+          enAula: enAula,
+          audioService: audioService,
+        ),
+        const SizedBox(height: 12),
+        _Subtarxeta(
+          titulo: et.xestosTitulo.resolve(lang),
+          fillo: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final f in peza!.fases)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Text(
+                    '${f.en}: ${f.accion.resolve(lang)}',
+                    style: const TextStyle(
+                      fontSize: 14,
+                      height: 1.35,
+                      color: AppTheme.textPrimary,
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+      ],
+      if (arPlan != null && arEscena != null)
+        _BloqueRa(
+          ui: ui,
+          escena: arEscena!,
+          facial: arFacial,
+          lang: lang,
+          enAula: enAula,
+          cursoId: cursoId,
+          mes: mes,
+          audioService: audioService,
+          onLanguageChanged: onLanguageChanged,
+          arPlan: arPlan!,
+        ),
+    ];
+  }
+
+  List<Widget> _contidoExpresiva(BuildContext context) {
+    final et = ui.etiquetasSeccion;
+    return [
+      if (peza != null)
+        _BloqueProgresion(
+          ui: ui,
+          peza: peza!,
+          lang: lang,
+          enAula: enAula,
+          audioService: audioService,
+        ),
+      if (proxecto != null) ...[
+        Text(
+          ui.zeroDousPalabras.resolve(lang),
+          style: const TextStyle(
+            fontSize: 15,
+            fontWeight: FontWeight.w800,
+            color: AppTheme.textPrimary,
+          ),
+        ),
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 8,
+          runSpacing: 8,
+          children: [
+            for (final pal in proxecto!.palabras.take(6))
+              Container(
+                width: 146,
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: AppTheme.pageBg,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: AppTheme.border),
+                ),
+                child: Column(
+                  children: [
+                    if (pal.lamina case final c?)
+                      LaminaPalabra(
+                        clave: c,
+                        significado: pal.significado.resolve(lang),
+                        lang: lang,
+                        ancho: 68,
+                      ),
+                    const SizedBox(height: 4),
+                    BotonEscuchar(
+                      audioService: audioService,
+                      texto: pal.en,
+                      language: AppLanguage.en,
+                      interfaz: lang,
+                      style: estiloIngles(pal.en, paraNeno: true),
+                      conVozLenta: true,
+                      comoChip: true,
+                      descripcion: pal.en,
+                      significado: pal.significado,
+                    ),
+                  ],
+                ),
+              ),
+          ],
+        ),
+        const SizedBox(height: 12),
+        _Subtarxeta(
+          titulo: et.cancionTitulo.resolve(lang),
+          fillo: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              BotonEscuchar(
+                audioService: audioService,
+                texto: proxecto!.rimaEn,
+                language: AppLanguage.en,
+                interfaz: lang,
+                style: estiloIngles(proxecto!.rimaEn, paraNeno: true),
+                conVozLenta: true,
+                comoChip: true,
+                descripcion: proxecto!.rimaEn,
+                significado: proxecto!.rima,
+              ),
+              const SizedBox(height: 6),
+              Text(
+                proxecto!.rima.resolve(lang),
+                style: const TextStyle(
+                  fontSize: 14,
+                  height: 1.4,
+                  color: AppTheme.textSecondary,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
+    ];
+  }
+
+  List<Widget> _contidoReceptiva(BuildContext context) {
+    final et = ui.etiquetasSeccion;
+    return [
+      if (peza != null) ...[
+        _BloqueEscoita(
+          ui: ui,
+          peza: peza!,
+          lang: lang,
+          enAula: enAula,
+          audioService: audioService,
+        ),
+        const SizedBox(height: 12),
+      ],
+      if (proxecto != null) ...[
+        _Subtarxeta(
+          titulo: et.cancionTitulo.resolve(lang),
+          fillo: Text(
+            proxecto!.cancion.resolve(lang),
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+        ),
+        const SizedBox(height: 12),
+      ],
+      if (steam != null && steam!.ordes.isNotEmpty)
+        _Subtarxeta(
+          key: const Key('bloque_estimulacion_ordes_tpr'),
+          titulo: et.ordesTitulo.resolve(lang),
+          fillo: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final o in steam!.ordes)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      BotonEscuchar(
+                        audioService: audioService,
+                        texto: o.en,
+                        language: AppLanguage.en,
+                        interfaz: lang,
+                        style: estiloIngles(o.en, paraNeno: true),
+                        conVozLenta: true,
+                        comoChip: true,
+                        descripcion: o.en,
+                        significado: o.significado,
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        o.significado.resolve(lang),
+                        style: const TextStyle(
+                          fontSize: 14,
+                          color: AppTheme.textSecondary,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+            ],
+          ),
+        ),
+    ];
+  }
+
+  List<Widget> _contidoSimbolico(BuildContext context) {
+    final p = pezaXogo;
+    if (p == null) return const [];
+    return [
+      _BloqueXogoSimbolico(
+        ui: ui,
+        peza: p,
+        lang: lang,
+        audioService: audioService,
+      ),
+    ];
+  }
+}
+
+class _Subtarxeta extends StatelessWidget {
+  const _Subtarxeta({
+    super.key,
+    required this.titulo,
+    required this.fillo,
+  });
+
+  final String titulo;
+  final Widget fillo;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: const Color(0xFFFCFBF8),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: AppTheme.border),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            titulo,
+            style: const TextStyle(
+              fontFamily: AppTheme.fontTitulos,
+              fontSize: 16.5,
+              fontWeight: FontWeight.w700,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 10),
           fillo,
         ],
       ),
@@ -598,14 +1636,21 @@ class _BloqueEscoita extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final b = ui.escoita;
-    return _TarxetaBloque(
+    return _Subtarxeta(
       key: const Key('bloque_estimulacion_escoita'),
-      numero: b.numero,
       titulo: b.titulo.resolve(lang),
-      subtitulo: (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
       fillo: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          Text(
+            (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 12),
           Wrap(
             spacing: 12,
             runSpacing: 12,
@@ -664,14 +1709,21 @@ class _BloqueProgresion extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final b = ui.progresion;
-    return _TarxetaBloque(
+    return _Subtarxeta(
       key: const Key('bloque_estimulacion_progresion'),
-      numero: b.numero,
       titulo: b.titulo.resolve(lang),
-      subtitulo: (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
       fillo: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          Text(
+            (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 10),
           Text(
             peza.tema.resolve(lang),
             style: const TextStyle(
@@ -702,11 +1754,9 @@ class _BloqueProgresion extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          (b.fases[f.tipo] ??
-                                  LocalizedString(gl: f.tipo, es: f.tipo))
-                              .resolve(lang),
+                          b.fases[f.tipo]?.resolve(lang) ?? f.tipo,
                           style: TextStyle(
-                            fontSize: 12,
+                            fontSize: 12.5,
                             fontWeight: FontWeight.w900,
                             letterSpacing: 0.6,
                             color: context.acento,
@@ -782,19 +1832,27 @@ class _BloqueModelo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final b = ui.modelo;
-    return _TarxetaBloque(
+    return _Subtarxeta(
       key: const Key('bloque_estimulacion_modelo'),
-      numero: b.numero,
       titulo: b.titulo.resolve(lang),
-      subtitulo: (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
       fillo: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          Text(
+            (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 10),
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             decoration: BoxDecoration(
-              color: AppTheme.pageBg,
+              color: Colors.white,
               borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: AppTheme.border),
             ),
             child: Text(
               '${b.seDi.resolve(lang)} «${peza.neno}»',
@@ -853,355 +1911,11 @@ class _BloqueModelo extends StatelessWidget {
   }
 }
 
-class _BloquePensamos extends StatelessWidget {
-  const _BloquePensamos({
-    required this.ui,
-    required this.peza,
-    required this.pens,
-    required this.lang,
-    required this.enAula,
-    required this.audioService,
-  });
-
-  final EstimulacionUi ui;
-  final PezaMensual peza;
-  final PensamientoSteam pens;
-  final AppLanguage lang;
-  final bool enAula;
-  final OfflineAudioService? audioService;
-
-  @override
-  Widget build(BuildContext context) {
-    final b = ui.pensamos;
-    final idadeLabel = b.idadeModo[pens.edadModo];
-    return _TarxetaBloque(
-      key: const Key('bloque_estimulacion_pensamos'),
-      numero: b.numero,
-      titulo: b.titulo.resolve(lang),
-      subtitulo: (enAula ? b.subtituloAula : b.subtituloCasa).resolve(lang),
-      fillo: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          if (idadeLabel != null)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 12),
-              child: Container(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                decoration: BoxDecoration(
-                  color: context.acentoTint,
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: Text(
-                  idadeLabel.resolve(lang),
-                  style: TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w700,
-                    color: context.acento,
-                  ),
-                ),
-              ),
-            ),
-          for (final m in pens.momentos) _momentoCard(context, b, m),
-        ],
-      ),
-    );
-  }
-
-  Widget _momentoCard(
-    BuildContext context,
-    BloquePensamosUi b,
-    MomentoPensamiento m,
-  ) {
-    final info = b.momentos[m.clave];
-    final titulo =
-        info != null ? '${info.orde}. ${info.nome.resolve(lang)}' : m.clave;
-    return Container(
-      key: ValueKey('estimulacion_momento_${m.clave}'),
-      margin: const EdgeInsets.only(bottom: 12),
-      padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(
-        color: const Color(0xFFFCFBF8),
-        borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: AppTheme.border),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            titulo,
-            style: TextStyle(
-              fontFamily: AppTheme.fontTitulos,
-              fontSize: 16.5,
-              fontWeight: FontWeight.w700,
-              color: context.acento,
-            ),
-          ),
-          const SizedBox(height: 8),
-          BotonEscuchar(
-            audioService: audioService,
-            texto: m.preguntaEn,
-            language: AppLanguage.en,
-            interfaz: lang,
-            style: estiloIngles(m.preguntaEn, paraNeno: true),
-            conVozLenta: true,
-            comoChip: true,
-            descripcion: m.preguntaEn,
-            significado: m.significado,
-          ),
-          const SizedBox(height: 6),
-          Text(
-            '${b.significado.resolve(lang)}: ${m.significado.resolve(lang)}',
-            style: const TextStyle(
-              fontSize: 14,
-              fontWeight: FontWeight.w600,
-              color: AppTheme.textPrimary,
-            ),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            '${b.guia.resolve(lang)}: ${m.guia.resolve(lang)}',
-            style: const TextStyle(
-              fontSize: 14,
-              height: 1.4,
-              color: AppTheme.textSecondary,
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            '${b.observar.resolve(lang)}: ${m.observar.resolve(lang)}',
-            style: const TextStyle(
-              fontSize: 14,
-              height: 1.35,
-              color: AppTheme.textSecondary,
-            ),
-          ),
-          if (m.modeloEn != null && m.modeloEn!.isNotEmpty) ...[
-            const SizedBox(height: 10),
-            Text(
-              '${b.modeloAdulto.resolve(lang)}:',
-              style: const TextStyle(
-                fontSize: 12.5,
-                fontWeight: FontWeight.w800,
-                color: AppTheme.textPrimary,
-              ),
-            ),
-            const SizedBox(height: 4),
-            BotonEscuchar(
-              audioService: audioService,
-              texto: m.modeloEn!,
-              language: AppLanguage.en,
-              interfaz: lang,
-              style: estiloIngles(m.modeloEn!, paraNeno: true),
-              conVozLenta: true,
-              comoChip: true,
-              descripcion: m.modeloEn!,
-              significado: m.modeloSignificado,
-            ),
-            if (m.modeloSignificado != null) ...[
-              const SizedBox(height: 2),
-              Text(
-                m.modeloSignificado!.resolve(lang),
-                style: const TextStyle(
-                  fontSize: 14,
-                  color: AppTheme.textSecondary,
-                ),
-              ),
-            ],
-          ],
-          if (enAula && info != null) ...[
-            const SizedBox(height: 8),
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.all(8),
-              decoration: BoxDecoration(
-                color: context.acentoTint,
-                borderRadius: BorderRadius.circular(8),
-              ),
-              child: Text(
-                info.aula.resolve(lang),
-                style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w600,
-                  color: context.acento,
-                ),
-              ),
-            ),
-          ],
-        ],
-      ),
-    );
-  }
-}
-
-class _BloqueZeroDous extends StatelessWidget {
-  const _BloqueZeroDous({
-    required this.ui,
-    required this.proxecto,
-    required this.lang,
-    required this.enAula,
-    required this.audioService,
-  });
-
-  final EstimulacionUi ui;
-  final Proxecto02 proxecto;
-  final AppLanguage lang;
-  final bool enAula;
-  final OfflineAudioService? audioService;
-
-  @override
-  Widget build(BuildContext context) {
-    final mira = proxecto.miraENota;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        _TarxetaBloque(
-          key: const Key('bloque_estimulacion_0_2'),
-          numero: '1',
-          titulo: proxecto.titulo.resolve(lang),
-          subtitulo: ui.zeroDousSenPreguntas.resolve(lang),
-          fillo: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Container(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                decoration: BoxDecoration(
-                  color: context.acentoTint,
-                  borderRadius: BorderRadius.circular(999),
-                ),
-                child: Text(
-                  ui.zeroDousEtiqueta.resolve(lang),
-                  style: TextStyle(
-                    fontSize: 12,
-                    fontWeight: FontWeight.w800,
-                    color: context.acento,
-                  ),
-                ),
-              ),
-              if (enAula) ...[
-                const SizedBox(height: 8),
-                Text(
-                  ui.zeroDousAulaNota.resolve(lang),
-                  style: const TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w600,
-                    color: AppTheme.textPrimary,
-                  ),
-                ),
-              ],
-              if (mira != null) ...[
-                const SizedBox(height: 12),
-                Text(
-                  mira.titulo.resolve(lang),
-                  style: const TextStyle(
-                    fontFamily: AppTheme.fontTitulos,
-                    fontSize: 17,
-                    fontWeight: FontWeight.w700,
-                    color: AppTheme.textPrimary,
-                  ),
-                ),
-                const SizedBox(height: 8),
-                BotonEscuchar(
-                  audioService: audioService,
-                  texto: mira.fraseEn,
-                  language: AppLanguage.en,
-                  interfaz: lang,
-                  style: estiloIngles(mira.fraseEn, paraNeno: true),
-                  conVozLenta: true,
-                  comoChip: true,
-                  descripcion: mira.fraseEn,
-                  significado: mira.significado,
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  '${ui.pensamos.significado.resolve(lang)}: ${mira.significado.resolve(lang)}',
-                  style: const TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w600,
-                    color: AppTheme.textPrimary,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  '${ui.pensamos.guia.resolve(lang)}: ${mira.guia.resolve(lang)}',
-                  style: const TextStyle(
-                    fontSize: 14,
-                    height: 1.4,
-                    color: AppTheme.textSecondary,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  '${ui.pensamos.observar.resolve(lang)}: ${mira.observar.resolve(lang)}',
-                  style: const TextStyle(
-                    fontSize: 14,
-                    height: 1.35,
-                    color: AppTheme.textSecondary,
-                  ),
-                ),
-              ],
-              const SizedBox(height: 14),
-              Text(
-                ui.zeroDousPalabras.resolve(lang),
-                style: const TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w800,
-                  color: AppTheme.textPrimary,
-                ),
-              ),
-              const SizedBox(height: 8),
-              Wrap(
-                spacing: 8,
-                runSpacing: 8,
-                children: [
-                  for (final pal in proxecto.palabras.take(6))
-                    Container(
-                      width: 146,
-                      padding: const EdgeInsets.all(8),
-                      decoration: BoxDecoration(
-                        color: AppTheme.pageBg,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: AppTheme.border),
-                      ),
-                      child: Column(
-                        children: [
-                          if (pal.lamina case final c?)
-                            LaminaPalabra(
-                              clave: c,
-                              significado: pal.significado.resolve(lang),
-                              lang: lang,
-                              ancho: 68,
-                            ),
-                          const SizedBox(height: 4),
-                          BotonEscuchar(
-                            audioService: audioService,
-                            texto: pal.en,
-                            language: AppLanguage.en,
-                            interfaz: lang,
-                            style: estiloIngles(pal.en, paraNeno: true),
-                            conVozLenta: true,
-                            comoChip: true,
-                            descripcion: pal.en,
-                            significado: pal.significado,
-                          ),
-                        ],
-                      ),
-                    ),
-                ],
-              ),
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-}
-
 class _BloqueRa extends StatelessWidget {
   const _BloqueRa({
     required this.ui,
     required this.escena,
+    required this.facial,
     required this.lang,
     required this.enAula,
     required this.cursoId,
@@ -1213,6 +1927,7 @@ class _BloqueRa extends StatelessWidget {
 
   final EstimulacionUi ui;
   final ArEscenaMensual escena;
+  final ArActividadFacial? facial;
   final AppLanguage lang;
   final bool enAula;
   final String cursoId;
@@ -1223,20 +1938,27 @@ class _BloqueRa extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return _TarxetaBloque(
+    return _Subtarxeta(
       key: const Key('bloque_estimulacion_ra'),
-      numero: ui.ra.numero,
-      titulo: ui.ra.titulo.resolve(lang),
-      subtitulo:
-          (enAula ? ui.ra.subtituloAula : ui.ra.subtituloCasa).resolve(lang),
+      titulo:
+          '${ui.ra.titulo.resolve(lang)} · ${ui.etiquetasSeccion.espejoTitulo.resolve(lang)}',
       fillo: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
+            (enAula ? ui.ra.subtituloAula : ui.ra.subtituloCasa).resolve(lang),
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
             escena.titulo.resolve(lang),
             style: const TextStyle(
               fontFamily: AppTheme.fontTitulos,
-              fontSize: 17,
+              fontSize: 16.5,
               fontWeight: FontWeight.w700,
               color: AppTheme.textPrimary,
             ),
@@ -1250,6 +1972,17 @@ class _BloqueRa extends StatelessWidget {
               color: AppTheme.textSecondary,
             ),
           ),
+          if (facial != null) ...[
+            const SizedBox(height: 8),
+            Text(
+              '${facial!.titulo.resolve(lang)}: ${facial!.guia.resolve(lang)}',
+              style: const TextStyle(
+                fontSize: 14,
+                height: 1.35,
+                color: AppTheme.textPrimary,
+              ),
+            ),
+          ],
           const SizedBox(height: 10),
           BotonEscuchar(
             audioService: audioService,
@@ -1282,6 +2015,96 @@ class _BloqueRa extends StatelessWidget {
             ),
             icon: const Icon(Icons.view_in_ar_rounded),
             label: Text(ui.ra.abrirMesa.resolve(lang)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _BloqueXogoSimbolico extends StatelessWidget {
+  const _BloqueXogoSimbolico({
+    required this.ui,
+    required this.peza,
+    required this.lang,
+    required this.audioService,
+  });
+
+  final EstimulacionUi ui;
+  final PezaXogoSimbolico peza;
+  final AppLanguage lang;
+  final OfflineAudioService? audioService;
+
+  @override
+  Widget build(BuildContext context) {
+    final et = ui.etiquetasSeccion;
+    final frase = peza.fraseModelo.resolve(lang);
+    return _Subtarxeta(
+      key: const Key('bloque_estimulacion_simbolico'),
+      titulo:
+          '${et.graduacion.resolve(lang)}: ${peza.graduacion.resolve(lang)}',
+      fillo: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            '${et.adultoFai.resolve(lang)}: ${peza.queFaiAdulto.resolve(lang)}',
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            '${et.nenoFai.resolve(lang)}: ${peza.queFaiNeno.resolve(lang)}',
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.4,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: context.acento.withAlpha(70)),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  et.fraseModelo.resolve(lang).toUpperCase(),
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 0.5,
+                    color: context.acento,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  frase,
+                  style: const TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                    height: 1.35,
+                    color: AppTheme.textPrimary,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                BotonEscuchar(
+                  audioService: audioService,
+                  texto: frase,
+                  language: lang,
+                  interfaz: lang,
+                  style: VoiceStyle.tutor,
+                  descripcion: frase,
+                ),
+              ],
+            ),
           ),
         ],
       ),

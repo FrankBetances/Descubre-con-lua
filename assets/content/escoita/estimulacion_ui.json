@@ -338,5 +338,207 @@
       "curto_gl": "Xuñ",
       "curto_es": "Jun"
     }
-  ]
+  ],
+  "asombro_mes": {
+    "rotulo": {
+      "gl": "O asombro do mes",
+      "es": "El asombro del mes"
+    },
+    "material": {
+      "gl": "Material",
+      "es": "Material"
+    },
+    "seguridade": {
+      "gl": "Seguridade",
+      "es": "Seguridad"
+    },
+    "pregunta_pensar": {
+      "gl": "Antes de probalo: que cres que pasará?",
+      "es": "Antes de probarlo: ¿qué crees que pasará?"
+    },
+    "pregunta_0_2": {
+      "gl": "Mira e nota a súa reacción cando ocorra diante súa.",
+      "es": "Mira y nota su reacción cuando ocurra delante."
+    },
+    "pensamos_titulo": {
+      "gl": "Pensamos sobre o asombro (STEAM)",
+      "es": "Pensamos sobre el asombro (STEAM)"
+    }
+  },
+  "seccions_titulo": {
+    "gl": "Catro camiños dende o asombro",
+    "es": "Cuatro caminos desde el asombro"
+  },
+  "seccions_subtitulo": {
+    "gl": "Escolle unha sección: todas parten do mesmo experimento STEAM e dan tempo ao silencio antes de falar.",
+    "es": "Elige una sección: todas parten del mismo experimento STEAM y dan tiempo al silencio antes de hablar."
+  },
+  "seccions": [
+    {
+      "clave": "imitacion",
+      "numero": "1",
+      "icono": "ico_est_imitacion",
+      "titulo": {
+        "gl": "Imitación",
+        "es": "Imitación"
+      },
+      "resumo": {
+        "gl": "Xestos, espello facial con Lúa e modelo adulto",
+        "es": "Gestos, espejo facial con Lúa y modelo adulto"
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e imita primeiro o seu asombro ou xesto.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio e imita primero su asombro o gesto."
+      },
+      "subtitulo_casa": {
+        "gl": "Copia a súa expresión e devolve a frase un chisco máis longa co espello de Lúa e os xestos.",
+        "es": "Copia su expresión y devuelve la frase un poco más larga con el espejo de Lúa y los gestos."
+      },
+      "subtitulo_aula": {
+        "gl": "Na asemblea: acolle a sorpresa do grupo, fai o xesto xunto a Lúa e amplía en coro.",
+        "es": "En la asamblea: acoge la sorpresa del grupo, haz el gesto junto a Lúa y amplía en coro."
+      }
+    },
+    {
+      "clave": "expresiva",
+      "numero": "2",
+      "icono": "ico_est_expresiva",
+      "titulo": {
+        "gl": "Comunicación expresiva",
+        "es": "Comunicación expresiva"
+      },
+      "resumo": {
+        "gl": "Palabras que medran dende o que acaba de pasar",
+        "es": "Palabras que crecen desde lo que acaba de pasar"
+      },
+      "espera_adulto": {
+        "gl": "Tras o asombro, agarda en silencio a que o neno ou a nena sinale, faga un son ou diga a súa palabra.",
+        "es": "Tras el asombro, espera en silencio a que el niño o la niña señale, haga un sonido o diga su palabra."
+      },
+      "subtitulo_casa": {
+        "gl": "Pon nome ao que vén de sorprender: do que é ao que fai co experimento.",
+        "es": "Pon nombre a lo que acaba de sorprender: de qué es a qué hace con el experimento."
+      },
+      "subtitulo_aula": {
+        "gl": "Na asemblea: cada paso acompaña o asombro da mesa coas mans e sen presión.",
+        "es": "En la asamblea: cada paso acompaña el asombro de la mesa con las manos y sin presión."
+      }
+    },
+    {
+      "clave": "receptiva",
+      "numero": "3",
+      "icono": "ico_est_receptiva",
+      "titulo": {
+        "gl": "Comunicación receptiva",
+        "es": "Comunicación receptiva"
+      },
+      "resumo": {
+        "gl": "Escoitar, sinalar o par e responder co corpo",
+        "es": "Escuchar, señalar el par y responder con el cuerpo"
+      },
+      "espera_adulto": {
+        "gl": "Despois do asombro, dá a orde ou pregunta con calma e agarda tres segundos a que busque ou sinale.",
+        "es": "Después del asombro, da la orden o pregunta con calma y espera tres segundos a que busque o señale."
+      },
+      "subtitulo_casa": {
+        "gl": "Dúas palabras parecidas e ordes do experimento para sinalar e mover o corpo.",
+        "es": "Dos palabras parecidas y órdenes del experimento para señalar y mover el cuerpo."
+      },
+      "subtitulo_aula": {
+        "gl": "Na asemblea: o grupo escoita sen pistas, sinala a lámina ou fai a orde á vez.",
+        "es": "En la asamblea: el grupo escucha sin pistas, señala la lámina o hace la orden a la vez."
+      }
+    },
+    {
+      "clave": "simbolico",
+      "numero": "4",
+      "icono": "ico_est_simbolico",
+      "titulo": {
+        "gl": "Xogo simbólico",
+        "es": "Juego simbólico"
+      },
+      "resumo": {
+        "gl": "Facer de conta a partir do asombro do mes",
+        "es": "Hacer de cuenta a partir del asombro del mes"
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena empece o xogo.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña empiece el juego."
+      },
+      "subtitulo_casa": {
+        "gl": "Un xogo de «facer de conta» co mesmo material e sorpresa do experimento.",
+        "es": "Un juego de «hacer de cuenta» con el mismo material y sorpresa del experimento."
+      },
+      "subtitulo_aula": {
+        "gl": "Na asemblea ou recuncho: trasladade o asombro da mesa a un xogo compartido por papeis.",
+        "es": "En la asamblea o rincón: trasladad el asombro de la mesa a un juego compartido por papeles."
+      }
+    }
+  ],
+  "etiquetas_seccion": {
+    "experimento": {
+      "gl": "Experimento STEAM",
+      "es": "Experimento STEAM"
+    },
+    "parte_steam": {
+      "gl": "Parte que traballa",
+      "es": "Parte que trabaja"
+    },
+    "asombro_clave": {
+      "gl": "Momento de asombro",
+      "es": "Momento de asombro"
+    },
+    "espera_titulo": {
+      "gl": "Agarda antes de falar",
+      "es": "Espera antes de hablar"
+    },
+    "que_facer": {
+      "gl": "Proposta dende o asombro",
+      "es": "Propuesta desde el asombro"
+    },
+    "xestos_titulo": {
+      "gl": "Xestos para imitar",
+      "es": "Gestos para imitar"
+    },
+    "ordes_titulo": {
+      "gl": "Ordes co corpo (TPR)",
+      "es": "Órdenes con el cuerpo (TPR)"
+    },
+    "adulto_fai": {
+      "gl": "Que fai a persoa adulta",
+      "es": "Qué hace la persona adulta"
+    },
+    "neno_fai": {
+      "gl": "Que fai o neno ou a nena",
+      "es": "Qué hace el niño o la niña"
+    },
+    "frase_modelo": {
+      "gl": "Frase modelo",
+      "es": "Frase modelo"
+    },
+    "graduacion": {
+      "gl": "Nivel de xogo",
+      "es": "Nivel de juego"
+    },
+    "toca_abrir": {
+      "gl": "Abrir sección",
+      "es": "Abrir sección"
+    },
+    "volver_seccions": {
+      "gl": "Todas as seccións",
+      "es": "Todas las secciones"
+    },
+    "cancion_titulo": {
+      "gl": "Canción e rima do mes",
+      "es": "Canción y rima del mes"
+    },
+    "espejo_titulo": {
+      "gl": "Espello e RA con Lúa",
+      "es": "Espejo y RA con Lúa"
+    },
+    "mira_nota_titulo": {
+      "gl": "Mira e nota (0-2 anos)",
+      "es": "Mira y nota (0-2 años)"
+    }
+  }
 }

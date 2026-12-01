@@ -223,6 +223,7 @@ run_gate "one listening piece per month and age, none repeated (O-20261119-8)" p
 run_gate "every English phrase for the child has a slow version (O-20261120-1)" python3 tools/check_voz_lenta.py
 run_gate "Galician and Spanish use neno/nena and niño/niña (O-20261122-1)" python3 tools/check_lexico_galicia.py
 run_gate "Frank's brakes work with real sentences (F-20261119-5)" python3 tools/check_hooks.py
+run_gate "O-20261130-1 icons, STEAM wonders, symbolic play and 4 sections" python3 tools/check_estimulacion_asombro.py
 
 # --------------------------------------------------------------- binary gates
 if [[ $FAST -eq 0 ]]; then

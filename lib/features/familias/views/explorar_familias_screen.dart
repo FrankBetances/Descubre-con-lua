@@ -61,7 +61,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
     final modulos = <_Modulo>[
       _Modulo(
         clave: 'explorar_contos',
-        icona: Icons.auto_stories_rounded,
+        laminaClave: 'ico_contos',
         nome: NomesFamilias.contos,
         di: NomesFamilias.contosDi,
         abrir: (_) => CuentosListScreen(
@@ -76,7 +76,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_ingles',
-        icona: Icons.record_voice_over_rounded,
+        laminaClave: 'ico_ingles',
         nome: NomesFamilias.ingles,
         di: NomesFamilias.inglesDi,
         abrir: (_) => PalabrasDoTraxectoScreen(
@@ -98,7 +98,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_movemento',
-        icona: Icons.directions_run_rounded,
+        laminaClave: 'ico_movemento',
         nome: NomesFamilias.movemento,
         di: NomesFamilias.movementoDi,
         abrir: (_) => XogosFogarScreen(
@@ -109,7 +109,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_ler',
-        icona: Icons.abc_rounded,
+        laminaClave: 'ico_ler',
         nome: NomesFamilias.ler,
         di: NomesFamilias.lerDi,
         abrir: (_) => AprenderALerScreen(
@@ -121,7 +121,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_laminas',
-        icona: Icons.photo_library_rounded,
+        laminaClave: 'ico_laminas',
         nome: NomesFamilias.laminas,
         di: NomesFamilias.laminasDi,
         abrir: (_) => LaminasGalleryScreen(
@@ -133,7 +133,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_ciencia',
-        icona: Icons.science_rounded,
+        laminaClave: 'ico_ciencia',
         nome: NomesFamilias.ciencia,
         di: NomesFamilias.cienciaDi,
         abrir: (_) => SteamHubScreen(
@@ -148,7 +148,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       // F10: los 100 cuentos dialogados y el STEAM de todo el curso.
       _Modulo(
         clave: 'explorar_contos_dialogados',
-        icona: Icons.forum_rounded,
+        laminaClave: 'ico_contos_dialogados',
         nome: const LocalizedString(gl: 'Os 100 contos', es: 'Los 100 cuentos'),
         di: const LocalizedString(
           gl: 'Para contar lámina a lámina',
@@ -163,7 +163,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       // O-20261119-8: los juegos de escucha y palabras de Valeria.
       _Modulo(
         clave: 'explorar_xogos_escoita',
-        icona: Icons.hearing_rounded,
+        laminaClave: 'ico_xogos_escoita',
         nome: XogosEscoitaScreen.titulo,
         di: const LocalizedString(
           gl: 'Escoitar, sinalar e xogar',
@@ -177,7 +177,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_steam_do_ano',
-        icona: Icons.biotech_rounded,
+        laminaClave: 'ico_steam_do_ano',
         nome: const LocalizedString(
           gl: 'STEAM do curso',
           es: 'STEAM del curso',
@@ -196,7 +196,6 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_estimulacion',
-        icona: Icons.record_voice_over_rounded,
         laminaClave: 'ico_estimulacion',
         nome: NomesFamilias.estimulacion,
         di: NomesFamilias.estimulacionDi,
@@ -212,7 +211,7 @@ class ExplorarFamiliasScreen extends StatelessWidget {
       ),
       _Modulo(
         clave: 'explorar_ra',
-        icona: Icons.view_in_ar_rounded,
+        laminaClave: 'ico_ra',
         nome: NomesFamilias.realidadeAumentada,
         di: NomesFamilias.realidadeAumentadaDi,
         abrir: (_) => ArActividadScreen(
@@ -290,19 +289,17 @@ class ExplorarFamiliasScreen extends StatelessWidget {
 class _Modulo {
   const _Modulo({
     required this.clave,
-    required this.icona,
+    required this.laminaClave,
     required this.nome,
     required this.di,
     required this.abrir,
-    this.laminaClave,
   });
 
   final String clave;
-  final IconData icona;
+  final String laminaClave;
   final LocalizedString nome;
   final LocalizedString di;
   final WidgetBuilder abrir;
-  final String? laminaClave;
 }
 
 class _Tesela extends StatelessWidget {
@@ -333,21 +330,10 @@ class _Tesela extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              if (modulo.laminaClave case final lc?)
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(14),
-                  child: LaminaEscena(clave: lc, ancho: 46),
-                )
-              else
-                Container(
-                  width: 46,
-                  height: 46,
-                  decoration: BoxDecoration(
-                    color: context.acentoTint,
-                    borderRadius: BorderRadius.circular(14),
-                  ),
-                  child: Icon(modulo.icona, color: context.acento, size: 26),
-                ),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: LaminaEscena(clave: modulo.laminaClave, ancho: 46),
+              ),
               const SizedBox(height: 12),
               Text(
                 modulo.nome.resolve(language),

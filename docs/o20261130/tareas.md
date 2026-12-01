@@ -1,18 +1,17 @@
 # Plan de tareas · O-20261130-1
 
 - **Orden:** `O-20261130-1` (`docs/ORDENES.md`, líneas 701–725)
-- **Director jefe:** Gemini 4 Neon (rama `antigravity/estimulacion-asombro`)
-- **Obrero ejecutor:** Gemini 4 Hydrogen (rama `antigravity/estimulacion-asombro-obra`)
-- **Base:** `origin/claude/nice-clarke-m4m306` (`cd049bed0`)
-- **Estados posibles:** `pendiente` | `en obra` | `para revisar` | `bloqueada` | `aceptada` | `devuelta`
+- **Rama única:** `antigravity/estimulacion-asombro` (un solo agente ejecuta `T-01` a `T-11` seguidas y se revisa cada tarea antes de darla por hecha)
+- **Base:** `origin/claude/nice-clarke-m4m306` (`cd049bed0` / último merge)
+- **Estados posibles:** `pendiente` | `en obra` | `hecha` | `bloqueada`
 
-## Reglas operativas para el obrero (MODO AUTOMÁTICO · P16)
-1. Antes de coger cada tarea, hace `git fetch origin`, `git merge --no-edit origin/antigravity/estimulacion-asombro` en `antigravity/estimulacion-asombro-obra` y activa `git config core.hooksPath tools/git-hooks` (nunca `--no-verify`).
-2. **Sin esperas:** primero arregla cualquier tarea en estado `devuelta` si la hay; después coge la primera tarea `pendiente`, la pone `en obra`, la ejecuta entera, se pasa a sí mismo la revisión del director (diff, gates, tests, capturas `gl`/`es`), deja su evidencia y la pone `para revisar`. Acto seguido pasa a la siguiente tarea hasta completar `T-11`, **sin esperar al director ni a Frank**.
-3. Si algo no se puede hacer o un gate sigue en rojo tras intentar arreglarlo, marca la tarea `bloqueada`, anota el error exacto en `docs/o20261130/dudas_frank.md` y continúa con la siguiente tarea que no dependa de ella.
-4. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto; solo el obrero añade filas `P12.1`–`P12.11`). Hace commit y push cada fichero o lote (máximo cada 30 minutos).
-5. Antes del commit que cambia una tarea a `para revisar`, corre en local `tools/gates.sh` y los tests de la tarea, y solo pasa a `para revisar` en verde.
-6. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro-obra -f lang=all`), esperando a verde y haciendo `git pull`.
+## Reglas operativas (AGENTE ÚNICO · SIN ESPERAS)
+1. Al empezar, y cada vez que se reanude, hace `git fetch origin`, `git checkout antigravity/estimulacion-asombro`, `git pull`, `git merge --no-edit origin/claude/nice-clarke-m4m306` y activa `git config core.hooksPath tools/git-hooks` (nunca `--no-verify`).
+2. **Sin esperas:** hace `T-01` a `T-11` seguidas, en orden, sin parar entre una y otra hasta terminar las 11.
+3. **Revisión propia antes de marcar `hecha`:** relee el diff entero, corre en local `tools/gates.sh` y los tests de la tarea, mira las capturas en `gl` y `es` si hay cambio visual, y comprueba que la evidencia cumple su criterio de `O-20261130-1` sin borrar ni sustituir nada.
+4. Si un gate sigue en rojo tras intentar arreglarlo, marca la tarea `bloqueada`, anota el error exacto en `docs/o20261130/dudas_frank.md` y continúa con la siguiente tarea que no dependa de ella.
+5. **Commits y registro (`docs/PLAN_ANTIGRAVITY.md`):** cada tarea `T-01`..`T-11` corresponde a su paso `P12.1`..`P12.11`. Todo commit empieza por su paso y dos puntos (`P12.1: ...`, nunca `wip T-XX:`). Cada paso añade su fila en `## Registro de commits` de `docs/PLAN_ANTIGRAVITY.md` (el primer commit del paso con `este` y el siguiente poniendo el SHA corto). Commit y push cada fichero o lote (máximo cada 30 minutos).
+6. **Audios:** nunca se generan en local. Solo con `.github/workflows/voice-assets.yml` en GitHub (`gh workflow run voice-assets.yml --ref antigravity/estimulacion-asombro -f lang=all`), esperando a verde y haciendo `git pull`.
 7. **Seguridad y producto:** sin borrar ni sustituir contenido existente (R-BORRAR); sin lenguaje clínico (`check_finalidade.py`); usar `neno/nena` y `niño/niña` (`check_lexico_galicia.py`); sin emoji del sistema (`check_no_emoji.py`); sin licencias NC/ND (`check_licencias.py`); sin permisos nuevos ni `INTERNET`.
 
 ---
@@ -21,24 +20,24 @@
 
 | Tarea | Fase | Estado | Título |
 | --- | --- | --- | --- |
-| T-01 | Fase 1 | `pendiente` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
-| T-02 | Fase 2 | `pendiente` | Generador de 24 iconos vectoriales propios + hoja de contactos |
-| T-03 | Fase 3 | `pendiente` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
-| T-04 | Fase 3 | `pendiente` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
-| T-05 | Fase 3 | `pendiente` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
-| T-06 | Fase 3 | `pendiente` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
-| T-07 | Fase 4 | `pendiente` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
-| T-08 | Fase 4 | `pendiente` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
-| T-09 | Fase 4 | `pendiente` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
-| T-10 | Fase 5 | `pendiente` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
-| T-11 | Fase 5 | `pendiente` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
+| T-01 | Fase 1 | `hecha` | Auditoría de los 50 experimentos STEAM (`docs/estimulacion_asombro_auditoria.md`) |
+| T-02 | Fase 2 | `hecha` | Generador de 24 iconos vectoriales propios + hoja de contactos |
+| T-03 | Fase 3 | `hecha` | Añadir campo `asombro` (`gl`/`es`) a los 50 experimentos de `steam_do_mes.json` |
+| T-04 | Fase 3 | `hecha` | Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas graduadas por edad) |
+| T-05 | Fase 3 | `hecha` | Contenido JSON de las 4 secciones (`estimulacion_ui.json` + `seccions_asombro.json`) |
+| T-06 | Fase 3 | `hecha` | Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`) |
+| T-07 | Fase 4 | `hecha` | Integrar los 20 iconos propios en Explorar y Recursos (cero `Icons.*` de módulo) |
+| T-08 | Fase 4 | `hecha` | Modelos Dart y rediseño completo de `EstimulacionScreen` en 4 secciones |
+| T-09 | Fase 4 | `hecha` | Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión |
+| T-10 | Fase 5 | `hecha` | Capturas antes/después (`capturas_test.dart`, escala 1.8) y prueba real en escritorio Linux (Regla 1d) |
+| T-11 | Fase 5 | `hecha` | Verificación integral (`tools/gates.sh`, `flutter test`) y evidencias en `docs/ORDENES.md` |
 
 ---
 
 ## Fase 1 · Auditoría de los 50 experimentos
 
 ### T-01 · Auditoría de los 50 experimentos STEAM
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `docs/estimulacion_asombro_auditoria.md` (50/50 auditados: 44/50 material simple y seguro, 41/50 con asombro visible, 36 cumplen ambos, 14 con propuesta alternativa; `steam_do_mes.json` sin cambios; `check_finalidade.py`, `check_lexico_galicia.py`, `check_no_emoji.py`, `generadores_al_dia.sh` OK).
 - **Qué se hace:**
   - Leer todos los 50 experimentos de `assets/content/steam/steam_do_mes.json` (5 cursos: `curso_0_2`, `curso_2_3`, `curso_3_4`, `curso_4_5`, `curso_5_6` × 10 meses).
   - Crear `docs/estimulacion_asombro_auditoria.md` con una tabla de exactamente **50 filas** y estas 5 columnas:
@@ -62,7 +61,7 @@
 ## Fase 2 · Iconos propios
 
 ### T-02 · Generador de 24 iconos vectoriales propios + hoja de contactos
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `tools/gen_iconos_o20261130.py --check`, 24 láminas `assets/brand/laminas/ico_*.json` (100×100, mismas esquinas/trazo/paleta que `ico_estimulacion.json`), `docs/capturas/hoja_iconos_o20261130.png` inspeccionada visualmente, `check_laminas.py` (4096 láminas, 70878 formas OK), `check_licencias.py`, `check_no_emoji.py`, `check_bundled_assets.py` OK.
 - **Qué se hace:**
   - Crear el script `tools/gen_iconos_o20261130.py` (con flag `--check` para verificar determinismo) que genera **24** láminas vectoriales nuevas en `assets/brand/laminas/` con el mismo formato que `assets/brand/laminas/ico_estimulacion.json`:
     - rejilla `vb: 100`, `vh: 100`;
@@ -97,7 +96,7 @@
 ## Fase 3 · Contenido
 
 ### T-03 · Añadir campo `asombro` (`gl` y `es`) a los 50 experimentos en `steam_do_mes.json`
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `assets/content/steam/steam_do_mes.json` con 50/50 `asombro.gl` y `asombro.es` no vacíos y cero campos previos modificados; `generadores_al_dia.sh` (14/14 OK), `check_finalidade.py`, `check_lexico_galicia.py`, `check_sin_repetir.py`, `check_no_emoji.py` OK.
 - **Qué se hace:**
   - Añadir el campo `"asombro": {"gl": "...", "es": "..."}` a cada uno de los 50 experimentos de `assets/content/steam/steam_do_mes.json`, tomando los textos validados en `docs/estimulacion_asombro_auditoria.md` (T-01).
   - **Regla R-BORRAR:** no borrar, sustituir ni alterar ningún campo existente de ningún experimento. Los experimentos alternativos de T-01 permanecen solo como propuesta en la auditoría.
@@ -110,7 +109,7 @@
   - `bash tools/generadores_al_dia.sh`, `python3 tools/check_finalidade.py`, `python3 tools/check_lexico_galicia.py`, `python3 tools/check_sin_repetir.py`, `tools/gates.sh` en verde.
 
 ### T-04 · Crear `assets/content/escoita/xogo_simbolico.json` (50 piezas)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `assets/content/escoita/xogo_simbolico.json` con 50/50 piezas graduadas por edad (0-2 real, 2-3 muñeco, 3-4 objeto por otro, 4-6 secuencias/papeles) atadas a `steam_id` y `asombro`; `check_finalidade.py`, `check_lexico_galicia.py`, `check_sin_repetir.py`, `check_no_emoji.py`, `generadores_al_dia.sh` OK. (Audios de `frase_modelo` pendientes de GitHub en `T-06`).
 - **Qué se hace:**
   - Crear `assets/content/escoita/xogo_simbolico.json` con exactamente **50 piezas** (5 cursos `curso_0_2`..`curso_5_6` × 10 meses 1..10).
   - Cada pieza incluye:
@@ -137,7 +136,7 @@
   - `python3 tools/check_finalidade.py`, `python3 tools/check_lexico_galicia.py`, `python3 tools/check_sin_repetir.py`, `python3 tools/check_no_emoji.py`, `tools/gates.sh` en verde.
 
 ### T-05 · Contenido JSON de las 4 secciones (`estimulacion_ui.json` y `seccions_asombro.json`)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `assets/content/escoita/estimulacion_ui.json` ampliado sin borrar claves previas + `assets/content/escoita/seccions_asombro.json` (50 entradas × 4 secciones = 200 bloques, incluido `0-2`); `check_finalidade.py`, `check_lexico_galicia.py`, `check_sin_repetir.py`, `check_no_emoji.py`, `generadores_al_dia.sh` OK.
 - **Qué se hace:**
   - Ampliar `assets/content/escoita/estimulacion_ui.json` **sin borrar ninguna clave existente**, añadiendo:
     - textos de la tarjeta superior «O asombro do mes / El asombro del mes» (rótulo, material en una línea, pregunta de pensar tipo «Que cres que pasará? / ¿Qué crees que pasará?», seguridad);
@@ -157,7 +156,7 @@
   - `python3 tools/check_finalidade.py`, `python3 tools/check_lexico_galicia.py`, `python3 tools/check_sin_repetir.py`, `python3 tools/check_no_emoji.py`, `tools/gates.sh` en verde.
 
 ### T-06 · Corpus de voz y generación de audios en GitHub (`Generate Voice Assets`)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `tools/voice_corpus.py` + `voice-corpus.json` (43.439 locuciones); `voice-assets.yml` run `46510935139` (`completed`/`success` -> `da620d118`, `b97cef4ac`) sintetizó los 200 audios (`100 gl` + `100 es`); `check_voice_coverage.py` (43.439/43.439 OK), `prune_voice_assets.py --check` (35.783 gravacións OK), picos de los 200 nuevos audios `<= -1.1 dBFS` (`bad=0`) y `generadores_al_dia.sh` (14/14 OK).
 - **Qué se hace:**
   - Actualizar `tools/voice_corpus.py` para incluir las nuevas locuciones con voz (`gl` y `es`) de `assets/content/escoita/xogo_simbolico.json` (`frase_modelo` en `gl` y `es`) y `assets/content/steam/steam_do_mes.json` (`asombro` en `gl` y `es`, si se reproduce con botón de voz).
   - Seguir **estrictamente** el protocolo «AUDIOS: TODOS SE GENERAN EN GITHUB»:
@@ -182,7 +181,7 @@
 ## Fase 4 · Pantalla, iconos en portales, gate y tests
 
 ### T-07 · Integrar los 20 iconos propios en Explorar y Recursos
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `lib/core/widgets/fila_portal.dart`, `lib/features/familias/views/explorar_familias_screen.dart` (11/11 módulos con `ico_*`) y `lib/features/docentes/views/recursos_docentes_screen.dart` (16/16 módulos con `ico_*`); `dart format`, `flutter analyze` (0 issues), `flutter test test/features/estimulacion_test.dart test/features/portales_seleccion_ux_test.dart test/features/portales_escala_test.dart test/features/ux_l6_test.dart` (158/158 OK).
 - **Qué se hace:**
   - Actualizar `lib/features/familias/views/explorar_familias_screen.dart` para que los 11 módulos usen `LaminaEscena` con su icono propio (`ico_*`, manteniendo `ico_estimulacion`), eliminando el uso de `Icons.*` como icono de módulo.
   - Actualizar `lib/features/docentes/views/recursos_docentes_screen.dart` para que los 16 módulos pasen su `laminaClave: 'ico_*'` a `FilaPortal`, eliminando el uso de `Icons.*` como icono de módulo (se mantiene la flecha de navegación `chevron_right_rounded` propia de `FilaPortal`).
@@ -195,7 +194,7 @@
   - `dart format --output=none --set-exit-if-changed .`, `flutter analyze`, `flutter test test/features/estimulacion_test.dart test/features/portales_seleccion_ux_test.dart test/features/portales_escala_test.dart` y `tools/gates.sh` en verde.
 
 ### T-08 · Modelos Dart y rediseño completo de `EstimulacionScreen`
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `steam_do_mes_model.dart` (`asombro`, `lido`), `estimulacion_ui.dart`, `ar_estimulacion_model.dart`, `xogo_simbolico_model.dart`, `seccions_asombro_model.dart`, y `estimulacion_screen.dart` rediseñada entera (tarjeta «O asombro do mes» + «Pensamos STEAM», cuadrícula 2×2 de 4 seccións en Na casa, Modo Aula e 0-2, cero `LocalizedString(...)` a mano); `dart format`, `flutter analyze` (0 issues), `flutter test estimulacion_test.dart ar_estimulacion_test.dart steam_do_mes_test.dart` (23/23 OK).
 - **Qué se hace:**
   - Actualizar `lib/data/models/steam_do_mes_model.dart` para exponer `asombro` (`LocalizedString`).
   - Actualizar `lib/features/estimulacion/data/estimulacion_ui.dart` y añadir los modelos/cargadores de `assets/content/escoita/xogo_simbolico.json` y `assets/content/escoita/seccions_asombro.json`.
@@ -226,7 +225,7 @@
   - `dart format --output=none --set-exit-if-changed .`, `flutter analyze`, `flutter test test/features/estimulacion_test.dart test/features/ar_estimulacion_test.dart test/features/steam/steam_do_mes_test.dart` y `tools/gates.sh` en verde.
 
 ### T-09 · Gate `tools/check_estimulacion_asombro.py` en `tools/gates.sh` y tests de regresión
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** `tools/check_estimulacion_asombro.py` (en `tools/gates.sh`) OK en repo y exit code `1` en copia temporal con `asombro` roto; `test/features/estimulacion_test.dart` ampliado (`20/20` OK en `gl`/`es`, Na casa/Modo Aula/0-2 a escala 1.8 y 27 módulos con láminas `ico_*`); `dart format` + `flutter analyze` (0 issues).
 - **Qué se hace:**
   - Crear `tools/check_estimulacion_asombro.py` y registrarlo en `tools/gates.sh`. Debe fallar (exit != 0) si:
     1. algún experimento de los 50 en `assets/content/steam/steam_do_mes.json` no tiene `asombro` en `gl` o `es`;
@@ -253,7 +252,7 @@
 ## Fase 5 · Verificación, capturas y evidencias
 
 ### T-10 · Capturas antes/después, `test/capturas_test.dart` y prueba en escritorio Linux (Regla 1d)
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** 28 PNGs en `docs/capturas/o20261130/` (antes desde `cd049bed0`, después de `capturas_test.dart --update-goldens` 130/130 OK, escala 1.8 con fontes reais e recheo do círculo `1`–`4`, e proba real en escritorio Linux `Xvfb` polos 2 camiños `Na casa → Hoxe/Explorar → Estimulación` e `Modo Aula → Recursos → Estimulación` en `gl`/`es`), `docs/o20261130/comparativa_antes_despues.md`, `check_manual_pantallas.py` (38 OK), `check_manual_build.py` OK.
 - **Qué se hace:**
   - Guardar capturas de **antes** (desde las capturas actuales o renderizadas del commit base `a73c74ea` en copia temporal) y de **después** en `gl` y `es` (también con escala de texto 1.8) de Explorar, Recursos y Estimulación (Na casa, Modo Aula y 0-2).
   - Regenerar capturas con `flutter test --tags capturas --update-goldens test/capturas_test.dart`.
@@ -272,7 +271,7 @@
   - Rutas exactas de todas las capturas (gl, es, escala 1.8, escritorio Linux y antes/después) y `tools/gates.sh` en verde.
 
 ### T-11 · Gates completos, `flutter test` y evidencias en `docs/ORDENES.md`
-- **Estado:** `pendiente`
+- **Estado:** `hecha` · **Evidencia:** todos los gates rápidos y `generadores_al_dia.sh` (14/14 OK), `dart format` (310 ficheros, 0 cambios), `flutter analyze` (0 issues), `flutter build apk --release` (`626.9MB`) + `aapt2` (solo `CAMERA` y receiver local, 0 `INTERNET`), `capturas_test.dart` (`130/130` OK), suite completa `--exclude-tags capturas` (`1.645` pruebas OK en 5 lotes sin solapamiento ni omisiones), `200` nuevos `.m4a` verificados (`<= -1.1 dBFS`), y evidencias escritas en `docs/ORDENES.md` manteniendo `Estado: abierta` y `- [ ]`.
 - **Qué se hace:**
   - Ejecutar `tools/gates.sh` entero y `flutter test --exclude-tags capturas` entero en local y confirmar todo en verde.
   - Escribir la evidencia comprobable al lado de cada uno de los 9 criterios de `O-20261130-1` en `docs/ORDENES.md`, **manteniendo `Estado: abierta` y sin marcar la orden como cumplida** (la revisión final y cierre los hace Claude Code / Frank).

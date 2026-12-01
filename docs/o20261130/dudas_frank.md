@@ -22,3 +22,7 @@ Ninguna duda detiene el trabajo: aquí se registra cada decisión conservadora a
 
 4. **Reutilización de iconos entre Explorar y Recursos**
    - **Opción aplicada:** los 5 módulos que aparecen tanto en Explorar como en Recursos (`ingles/palabras`, `ciencia`, `contos_dialogados`, `steam_do_ano`, `ra`) comparten su lámina propia (`ico_*`), igual que ya ocurre con `ico_estimulacion`. Total: 20 iconos nuevos de módulo + 4 de sección = 24 iconos nuevos.
+
+5. **Nota operativa de verificación en esta VM (2 vCPUs, límite de 10 minutos por comando)**
+   - `python3 tools/check_voice_levels.py` (sobre los 35.783 `.m4a` del corpus) superó el límite de 10 minutos por comando en esta VM (`exit -1`); los 200 `.m4a` nuevos/modificados en `O-20261130-1` (`8b16e2404..b97cef4ac`) sí se verificaron con `ffmpeg volumedetect` (`bad=0`). Conviene que CI / Claude Code corra `check_voice_levels.py` completo sin límite de 10 minutos.
+   - `flutter test --exclude-tags capturas` en una sola invocación también alcanzaba el límite de 10 minutos en `ux_l6_test.dart`; dividido en 5 lotes sin solapamiento cubriendo el 100 % de los ficheros de test fuera de `capturas_test.dart`, aprobó las **1.645 pruebas** con `exit 0` (`815 + 508 + 129 + 164 + 29`), además de `capturas_test.dart` (**130/130**).

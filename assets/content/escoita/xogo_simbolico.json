@@ -1,0 +1,1906 @@
+{
+  "version": 1,
+  "_doc": "O-20261130-1 · Fase 3 (T-04): 50 pezas de Xogo simbólico (5 cursos x 10 meses), graduadas por idade e atadas ao experimento STEAM e ao asombro do mes.",
+  "piezas": [
+    {
+      "curso": "curso_0_2",
+      "mes": 1,
+      "mes_calendario": 9,
+      "steam_id": "STEAM-0_2-09",
+      "steam_titulo": {
+        "gl": "Mollado e seco",
+        "es": "Mojado y seco"
+      },
+      "parte_steam": {
+        "gl": "a esponxa que bebe e solta a auga",
+        "es": "el agua y la esponja que bebe y suelta"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "A esponxa seca bebe a auga nun instante e, ao apertala coa man, solta un chorro diante túa.",
+        "es": "La esponja seca se bebe el agua en un instante y, al apretarla con la mano, suelta un chorro delante de ti."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Deixa que a esponxa solte a auga sobre a súa propia man e ofrece outra esponxa seca ao lado.",
+        "es": "Deja que la esponja suelte el agua sobre su propia mano y ofrece otra esponja seca al lado."
+      },
+      "que_fai_neno": {
+        "gl": "Aperta a esponxa real para darlle de beber á bandexa e volve mollala unha e outra vez.",
+        "es": "Aprieta la esponja real para darle de beber a la bandeja y vuelve a mojarla una y otra vez."
+      },
+      "frase_modelo": {
+        "gl": "A esponxa ten sede! Bebe auga e agora sóltaa na man.",
+        "es": "¡La esponja tiene sed! Bebe agua y ahora la suelta en la mano."
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 2,
+      "mes_calendario": 10,
+      "steam_id": "STEAM-0_2-10",
+      "steam_titulo": {
+        "gl": "A música da auga",
+        "es": "La música del agua"
+      },
+      "parte_steam": {
+        "gl": "as gotas e o son da auga na xerra",
+        "es": "las gotas y el sonido del agua en la jarra"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "A auga cambia de voz ao caer: primeiro fai ruído seguido e, cando queda unha gota, soa plic, plic no silencio.",
+        "es": "El agua cambia de voz al caer: primero hace ruido seguido y, cuando queda una gota, suena plic, plic en el silencio."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Serve auga amodo coa xerra real ata deixar caer só pingas no silencio.",
+        "es": "Sirve agua despacio con la jarra real hasta dejar caer solo gotas en el silencio."
+      },
+      "que_fai_neno": {
+        "gl": "Colle a botella pechada ou o vaso e fai soar a choiva coas mans.",
+        "es": "Coge la botella cerrada o el vaso y hace sonar la lluvia con las manos."
+      },
+      "frase_modelo": {
+        "gl": "Escoita, a auga canta: plic, plic, cae unha gota!",
+        "es": "Escucha, el agua canta: plic, plic, ¡cae una gota!"
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 3,
+      "mes_calendario": 11,
+      "steam_id": "STEAM-0_2-11",
+      "steam_titulo": {
+        "gl": "A folla baila, a pedra cae",
+        "es": "La hoja baila, la piedra cae"
+      },
+      "parte_steam": {
+        "gl": "a folla que baila e a pedra que cae recta",
+        "es": "la hoja que baila y la piedra que cae recta"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Soltadas á vez, a pedra cae recta e fai pum na cesta mentres a folla queda bailando amodo no aire.",
+        "es": "Soltadas a la vez, la piedra cae recta y hace pum en la cesta mientras la hoja se queda bailando despacio en el aire."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Solta unha folla grande desde o alto para que baile diante do seu corpo.",
+        "es": "Suelta una hoja grande desde arriba para que baile delante de su cuerpo."
+      },
+      "que_fai_neno": {
+        "gl": "Colle follas reais da cesta e báilaas no aire coma a que caeu.",
+        "es": "Coge hojas reales de la cesta y las baila en el aire como la que cayó."
+      },
+      "frase_modelo": {
+        "gl": "A folla baila polo aire e a pedra cae dereitiña!",
+        "es": "¡La hoja baila por el aire y la piedra cae derechita!"
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 4,
+      "mes_calendario": 12,
+      "steam_id": "STEAM-0_2-12",
+      "steam_titulo": {
+        "gl": "Follas ao trasluz",
+        "es": "Hojas a contraluz"
+      },
+      "parte_steam": {
+        "gl": "a luz que atravesa a folla e a sombra da man",
+        "es": "la luz que atraviesa la hoja y la sombra de la mano"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Ao achegar a man á luz, a sombra medra xigante na parede e na ventá a folla acéndese coma unha lámpada.",
+        "es": "Al acercar la mano a la luz, la sombra crece gigante en la pared y en la ventana la hoja se enciende como una lámpara."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Achega a folla real á ventá iluminada e move a túa man facendo unha sombra grande.",
+        "es": "Acerca la hoja real a la ventana iluminada y mueve tu mano haciendo una sombra grande."
+      },
+      "que_fai_neno": {
+        "gl": "Toca a folla iluminada coa palma e abre os dedos para ver a sombra.",
+        "es": "Toca la hoja iluminada con la palma y abre los dedos para ver la sombra."
+      },
+      "frase_modelo": {
+        "gl": "Mira a folla acesa co sol! E agora saúdo coa sombra.",
+        "es": "¡Mira la hoja encendida con el sol! Y ahora saludo con la sombra."
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 5,
+      "mes_calendario": 1,
+      "steam_id": "STEAM-0_2-01",
+      "steam_titulo": {
+        "gl": "Cada cousa na súa cesta",
+        "es": "Cada cosa en su cesta"
+      },
+      "parte_steam": {
+        "gl": "as mazás e os pans reais en cada cesta",
+        "es": "las manzanas y los panes reales en cada cesta"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Ao levantar o pano sobre as dúas cestas, as mazás brillantes aparecen xuntas nun lado e o pan brando no outro.",
+        "es": "Al levantar el paño sobre las dos cestas, las manzanas brillantes aparecen juntas en un lado y el pan blando en el otro."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Tapa un momento a cesta co pano e destápaa amodo coma quen fai maxia.",
+        "es": "Tapa un momento la cesta con el paño y destápala despacio como quien hace magia."
+      },
+      "que_fai_neno": {
+        "gl": "Colle a mazá enteira ou o pan real e méteo na súa cesta mentres cheira e toca.",
+        "es": "Coge la manzana entera o el pan real y lo mete en su cesta mientras huele y toca."
+      },
+      "frase_modelo": {
+        "gl": "Cucú! Apareceu a mazá vermella na cesta da froita.",
+        "es": "¡Cucú! Apareció la manzana roja en la cesta de la fruta."
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 6,
+      "mes_calendario": 2,
+      "steam_id": "STEAM-0_2-02",
+      "steam_titulo": {
+        "gl": "Morno e frío",
+        "es": "Templado y frío"
+      },
+      "parte_steam": {
+        "gl": "o contraste morno e frío nas mans",
+        "es": "el contraste templado y frío en las manos"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Ao tocar a mazá da neveira e despois o pan morno, as dúas mans senten de súpeto frío e calor suave.",
+        "es": "Al tocar la manzana de la nevera y después el pan templado, las dos manos sienten de repente frío y calor suave."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Pasa primeiro a mazá fría pola súa man e despois o pan morno pola mesma palma.",
+        "es": "Pasa primero la manzana fría por su mano y después el pan templado por la misma palma."
+      },
+      "que_fai_neno": {
+        "gl": "Toca o alimento real, garda as mans no pano morno e busca o que lle gusta.",
+        "es": "Toca el alimento real, guarda las manos en el paño templado y busca lo que le gusta."
+      },
+      "frase_modelo": {
+        "gl": "Ui, que fría está a mazá! Que gusto dá o pan morno.",
+        "es": "¡Uy, qué fría está la manzana! Qué gusto da el pan templado."
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 7,
+      "mes_calendario": 3,
+      "steam_id": "STEAM-0_2-03",
+      "steam_titulo": {
+        "gl": "Burbullas que voan",
+        "es": "Burbujas que vuelan"
+      },
+      "parte_steam": {
+        "gl": "as burbullas de xabón que voan e estalan",
+        "es": "las burbujas de jabón que vuelan y estallan"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Dun aro baleiro saen bólas transparentes que voan soas e desaparecen cun pop ao rozalas cun dedo.",
+        "es": "De un aro vacío salen bolas transparentes que vuelan solas y desaparecen con un pop al rozarlas con un dedo."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Sopra dúas burbullas por riba da súa cabeza e deixa que baixen amodo.",
+        "es": "Sopla dos burbujas por encima de su cabeza y deja que bajen despacio."
+      },
+      "que_fai_neno": {
+        "gl": "Estira o dedo para tocar a burbulla real e rí cando desaparece cun pop.",
+        "es": "Estira el dedo para tocar la burbuja real y ríe cuando desaparece con un pop."
+      },
+      "frase_modelo": {
+        "gl": "Voa a burbulla polo aire… pop! Xa marchou!",
+        "es": "Vuela la burbuja por el aire… ¡pop! ¡Ya se fue!"
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 8,
+      "mes_calendario": 4,
+      "steam_id": "STEAM-0_2-04",
+      "steam_titulo": {
+        "gl": "Fregar fai son",
+        "es": "Frotar hace sonido"
+      },
+      "parte_steam": {
+        "gl": "o son suave da toalla fronte ao cepillo",
+        "es": "el sonido suave de la toalla frente al cepillo"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "A toalla na mesa case cala, pero en canto pasa o cepillo suave nace un ras-ras forte que antes non estaba.",
+        "es": "La toalla en la mesa casi calla, pero en cuanto pasa el cepillo suave nace un ras-ras fuerte que antes no estaba."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Frega primeiro a toalla na mesa e logo o cepillo suave para espertar a sorpresa.",
+        "es": "Frota primero la toalla en la mesa y luego el cepillo suave para despertar la sorpresa."
+      },
+      "que_fai_neno": {
+        "gl": "Frega co cepillo real na mesa ou nas mans e agarda para escoitar.",
+        "es": "Frota con el cepillo real en la mesa o en las manos y espera para escuchar."
+      },
+      "frase_modelo": {
+        "gl": "Ras, ras, ras fai o cepillo! A toalla cala amodo.",
+        "es": "¡Ras, ras, ras hace el cepillo! La toalla calla despacio."
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 9,
+      "mes_calendario": 5,
+      "steam_id": "STEAM-0_2-05",
+      "steam_titulo": {
+        "gl": "Sombras de animais",
+        "es": "Sombras de animales"
+      },
+      "parte_steam": {
+        "gl": "a sombra do animal que aparece na parede",
+        "es": "la sombra del animal que aparece en la pared"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Ao acender a lanterna aparece un can xigante na parede, corre co teu brazo e desaparece cando se apaga.",
+        "es": "Al encender la linterna aparece un perro gigante en la pared, corre con tu brazo y desaparece cuando se apaga."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Acende a lanterna sobre o peluche para facer aparecer o can na parede.",
+        "es": "Enciende la linterna sobre el peluche para hacer aparecer el perro en la pared."
+      },
+      "que_fai_neno": {
+        "gl": "Acariña o animal real e acena coa man cara á sombra da parede.",
+        "es": "Acaricia el animal real y saluda con la mano hacia la sombra de la pared."
+      },
+      "frase_modelo": {
+        "gl": "Ola, can xigante! Boas noites, xa foi durmir.",
+        "es": "¡Hola, perro gigante! Buenas noches, ya se fue a dormir."
+      }
+    },
+    {
+      "curso": "curso_0_2",
+      "mes": 10,
+      "mes_calendario": 6,
+      "steam_id": "STEAM-0_2-06",
+      "steam_titulo": {
+        "gl": "Rodar ou non rodar",
+        "es": "Rodar o no rodar"
+      },
+      "parte_steam": {
+        "gl": "a pelota que roda soa pola costa abaixo",
+        "es": "la pelota que rueda sola cuesta abajo"
+      },
+      "graduacion": {
+        "gl": "Acción real co obxecto",
+        "es": "Acción real con el objeto"
+      },
+      "asombro": {
+        "gl": "Na mesma costa, a pelota bótase a rodar soa cara abaixo mentres a caixa queda parada no alto.",
+        "es": "En la misma cuesta, la pelota se lanza a rodar sola cuesta abajo mientras la caja se queda quieta en lo alto."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Pon a pelota real arriba da costa e agarda coas mans abertas abaixo.",
+        "es": "Pon la pelota real arriba de la cuesta y espera con las manos abiertas abajo."
+      },
+      "que_fai_neno": {
+        "gl": "Recolle a pelota que baixou e vólvea poñer no alto do coxín.",
+        "es": "Recoge la pelota que bajó y la vuelve a poner en lo alto del cojín."
+      },
+      "frase_modelo": {
+        "gl": "Alá vai a pelota rodando! A caixa quedou quietiña.",
+        "es": "¡Allá va la pelota rodando! La caja se quedó quietecita."
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 1,
+      "mes_calendario": 9,
+      "steam_id": "STEAM-2_3-09",
+      "steam_titulo": {
+        "gl": "Flota ou afúndese?",
+        "es": "¿Flota o se hunde?"
+      },
+      "parte_steam": {
+        "gl": "o barco que flota e a pedra que afunde",
+        "es": "el barco que flota y la piedra que se hunde"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "O barco queda arriba bailando na auga e, xusto ao lado, a pedra baixa ata o fondo dunha vez.",
+        "es": "El barco se queda arriba bailando en el agua y, justo al lado, la piedra baja hasta el fondo de una vez."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Senta un boneco pequeno á beira da auga e pregunta se quere subir ao barco.",
+        "es": "Sienta un muñeco pequeño al borde del agua y pregunta si quiere subir al barco."
+      },
+      "que_fai_neno": {
+        "gl": "Monta o boneco no barquiño que flota e lévao de paseo sen que afunda.",
+        "es": "Monta al muñeco en el barquito que flota y lo lleva de paseo sin que se hunda."
+      },
+      "frase_modelo": {
+        "gl": "Sube ao barco, boneco! A pedra foi abaixo, pero nós flotamos.",
+        "es": "¡Sube al barco, muñeco! La piedra se fue abajo, pero nosotros flotamos."
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 2,
+      "mes_calendario": 10,
+      "steam_id": "STEAM-2_3-10",
+      "steam_titulo": {
+        "gl": "O vento empurra o barco",
+        "es": "El viento empuja el barco"
+      },
+      "parte_steam": {
+        "gl": "o vento invisible que empurra a vela",
+        "es": "el viento invisible que empuja la vela"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "Sen tocar o barco coas mans, un sopro invisible empúrrao e faino cruzar a auga de beira a beira.",
+        "es": "Sin tocar el barco con las manos, un soplido invisible lo empuja y lo hace cruzar el agua de orilla a orilla."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Pon o peluche capitán mirando cara ao barquiño parado no medio da auga.",
+        "es": "Pon al peluche capitán mirando hacia el barquito parado en medio del agua."
+      },
+      "que_fai_neno": {
+        "gl": "Sopra ou abanea o aire para levarlle o barco ata o boneco na outra beira.",
+        "es": "Sopla o abanica el aire para llevarle el barco hasta el muñeco en la otra orilla."
+      },
+      "frase_modelo": {
+        "gl": "Sopro forte e o vento leva o boneco ata a outra beira!",
+        "es": "¡Soplo fuerte y el viento lleva al muñeco hasta la otra orilla!"
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 3,
+      "mes_calendario": 11,
+      "steam_id": "STEAM-2_3-11",
+      "steam_titulo": {
+        "gl": "Grande aquí, pequeno alí",
+        "es": "Grande aquí, pequeño allí"
+      },
+      "parte_steam": {
+        "gl": "as montañas grandes e pequenas",
+        "es": "las montañas grandes y pequeñas"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "Ao xuntar todas as follas grandes nun lado e as pequenas no outro, dúas montañas irmás nacen diante dos ollos.",
+        "es": "Al juntar todas las hojas grandes en un lado y las pequeñas en el otro, dos montañas hermanas nacen delante de los ojos."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Senta dous bonecos (un grande e un pequeno) diante das dúas pilas de follas.",
+        "es": "Sienta dos muñecos (uno grande y uno pequeño) delante de los dos montones de hojas."
+      },
+      "que_fai_neno": {
+        "gl": "Dálle as follas grandes ao boneco grande e as pequenas ao boneco pequeno.",
+        "es": "Da las hojas grandes al muñeco grande y las pequeñas al muñeco pequeño."
+      },
+      "frase_modelo": {
+        "gl": "Esta pedra grande para o oso grande, e a folla pequena para o boneco!",
+        "es": "¡Esta piedra grande para el oso grande, y la hoja pequeña para el muñeco!"
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 4,
+      "mes_calendario": 12,
+      "steam_id": "STEAM-2_3-12",
+      "steam_titulo": {
+        "gl": "Pum grande, pum pequeno",
+        "es": "Pum grande, pum pequeño"
+      },
+      "parte_steam": {
+        "gl": "o pum forte da pedra fronte ao silencio da folla",
+        "es": "el pum fuerte de la piedra frente al silencio de la hoja"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "A pedra fai un PUM que retumba na bandexa, pero a folla seca cae xusto enriba sen facer nin un chío.",
+        "es": "La piedra hace un PUM que retumba en la bandeja, pero la hoja seca cae justo encima sin hacer ni un ruido."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai que un boneco estea durmindo nunha esquina mentres soltas a folla en silencio.",
+        "es": "Haz que un muñeco esté durmiendo en una esquina mientras sueltas la hoja en silencio."
+      },
+      "que_fai_neno": {
+        "gl": "Solta a folla sobre a bandexa para non espertar o boneco e dá o golpe coa pedra ao espertalo.",
+        "es": "Suelta la hoja sobre la bandeja para no despertar al muñeco y da el golpe con la piedra al despertarlo."
+      },
+      "frase_modelo": {
+        "gl": "Chist, cae a folla caladiña para que durma o boneco!",
+        "es": "¡Chist, cae la hoja calladita para que duerma el muñeco!"
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 5,
+      "mes_calendario": 1,
+      "steam_id": "STEAM-2_3-01",
+      "steam_titulo": {
+        "gl": "Pan duro, pan brando",
+        "es": "Pan duro, pan blando"
+      },
+      "parte_steam": {
+        "gl": "a diferenza entre o pan brando e o duro",
+        "es": "la diferencia entre el pan blando y el duro"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "Parecen iguais á vista, pero un afúndese brando baixo o dedo e o outro soa toc-toc coma madeira.",
+        "es": "Parecen iguales a la vista, pero uno se hunde blando bajo el dedo y el otro suena toc-toc como madera."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Achega un boneco con fame que primeiro proba petar no pan duro coma se fose unha porta.",
+        "es": "Acerca un muñeco con hambre que primero prueba llamar al pan duro como si fuera una puerta."
+      },
+      "que_fai_neno": {
+        "gl": "Dálle de comer ao boneco só do pan brando e usa o duro coma tambor.",
+        "es": "Dale de comer al muñeco solo del pan blando y usa el duro como tambor."
+      },
+      "frase_modelo": {
+        "gl": "Toc, toc no pan duro! O brando si que está rico para o boneco.",
+        "es": "¡Toc, toc en el pan duro! El blando sí que está rico para el muñeco."
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 6,
+      "mes_calendario": 2,
+      "steam_id": "STEAM-2_3-02",
+      "steam_titulo": {
+        "gl": "A estrela da mazá",
+        "es": "La estrella de la manzana"
+      },
+      "parte_steam": {
+        "gl": "a estrela agochada no corazón da mazá",
+        "es": "la estrella escondida en el corazón de la manzana"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "Por fóra é redonda e lisa, pero ao abrila polo medio aparece unha estrela agochada no corazón da mazá.",
+        "es": "Por fuera es redonda y lisa, pero al abrirla por el medio aparece una estrella escondida en el corazón de la manzana."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Ensínalle ao boneco a mazá aberta coa estrela que apareceu dentro.",
+        "es": "Enséñale al muñeco la manzana abierta con la estrella que apareció dentro."
+      },
+      "que_fai_neno": {
+        "gl": "Sinala a estrela diante do boneco e dálle anacos de mazá de merenda simbólica.",
+        "es": "Señala la estrella delante del muñeco y dale trozos de manzana de merienda simbólica."
+      },
+      "frase_modelo": {
+        "gl": "Mira, boneco, unha estrela agochada dentro da mazá!",
+        "es": "¡Mira, muñeco, una estrella escondida dentro de la manzana!"
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 7,
+      "mes_calendario": 3,
+      "steam_id": "STEAM-2_3-03",
+      "steam_titulo": {
+        "gl": "Primeiro mollo, despois xabón",
+        "es": "Primero mojo, después jabón"
+      },
+      "parte_steam": {
+        "gl": "a escuma que nace ao frotar auga e xabón",
+        "es": "la espuma que nace al frotar agua y jabón"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "Ao frotar auga e xabón nacen de súpeto montañas de escuma branca que logo desaparecen baixo o chorro.",
+        "es": "Al frotar agua y jabón nacen de repente montañas de espuma blanca que luego desaparecen bajo el chorro."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Coloca o boneco xunto ao lavabo coas mans cheas de lama imaxinaria.",
+        "es": "Coloca al muñeco junto al lavabo con las manos llenas de barro imaginario."
+      },
+      "que_fai_neno": {
+        "gl": "Lávalle e sécalle as mans ao boneco na mesma orde: mollar, xabón e toalla.",
+        "es": "Le lava y seca las manos al muñeco en el mismo orden: mojar, jabón y toalla."
+      },
+      "frase_modelo": {
+        "gl": "Primeiro mollamos o boneco e xa sae a escuma branca!",
+        "es": "¡Primero mojamos al muñeco y ya sale la espuma blanca!"
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 8,
+      "mes_calendario": 4,
+      "steam_id": "STEAM-2_3-04",
+      "steam_titulo": {
+        "gl": "A toalla mollada pesa",
+        "es": "La toalla mojada pesa"
+      },
+      "parte_steam": {
+        "gl": "a toalla que pesa moito cando bebe auga",
+        "es": "la toalla que pesa mucho cuando bebe agua"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "A toalla lixeira sae da auga pesando coma unha pedra e, ao retorcela, solta un río que volve encher o caldeiro.",
+        "es": "La toalla ligera sale del agua pesando como una piedra y, al retorcerla, suelta un río que vuelve a llenar el barreño."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Baixa un boneco do baño imaxinario e ofrécelle a toalla seca para tapalo.",
+        "es": "Baja un muñeco del baño imaginario y ofrécele la toalla seca para taparlo."
+      },
+      "que_fai_neno": {
+        "gl": "Envolve o boneco na toalla seca porque a mollada pesa coma unha pedra.",
+        "es": "Envuelve al muñeco en la toalla seca porque la mojada pesa como una piedra."
+      },
+      "frase_modelo": {
+        "gl": "A toalla mollada pesa moito! Tapamos o boneco coa seca e quentiña.",
+        "es": "¡La toalla mojada pesa mucho! Tapamos al muñeco con la seca y calentita."
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 9,
+      "mes_calendario": 5,
+      "steam_id": "STEAM-2_3-05",
+      "steam_titulo": {
+        "gl": "Pasos que corren, pasos que dormen",
+        "es": "Pasos que corren, pasos que duermen"
+      },
+      "parte_steam": {
+        "gl": "o corpo que corre e para ao ritmo do tambor",
+        "es": "el cuerpo que corre y para al ritmo del tambor"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "O tambor manda nos pés sen dicir palabra: rápido fai correr e, cando cala de golpe, todo o corpo queda durmido.",
+        "es": "El tambor manda en los pies sin decir palabra: rápido hace correr y, cuando calla de golpe, todo el cuerpo queda dormido."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Pon un peluche a saltar cando tocas rápido e a taparse coa manta cando calas.",
+        "es": "Pon un peluche a saltar cuando tocas rápido y a taparse con la manta cuando callas."
+      },
+      "que_fai_neno": {
+        "gl": "Fai correr o boneco polo chan ao ritmo do tambor e déitao a durmir no silencio.",
+        "es": "Hace correr al muñeco por el suelo al ritmo del tambor y lo acuesta a dormir en el silencio."
+      },
+      "frase_modelo": {
+        "gl": "Corre o boneco co tambor… silencio, agora toca durmir!",
+        "es": "Corre el muñeco con el tambor… ¡silencio, ahora toca dormir!"
+      }
+    },
+    {
+      "curso": "curso_2_3",
+      "mes": 10,
+      "mes_calendario": 6,
+      "steam_id": "STEAM-2_3-06",
+      "steam_titulo": {
+        "gl": "A caixa das estrelas",
+        "es": "La caja de las estrellas"
+      },
+      "parte_steam": {
+        "gl": "a caixa que enche o teito de estrelas brillantes",
+        "es": "la caja que llena el techo de estrellas brillantes"
+      },
+      "graduacion": {
+        "gl": "Acción sobre un boneco",
+        "es": "Acción sobre un muñeco"
+      },
+      "asombro": {
+        "gl": "Unha caixa pechada enche de súpeto o teito de estrelas brillantes e, ao tapar un burato co dedo, unha estrela apágase.",
+        "es": "Una caja cerrada llena de repente el techo de estrellas brillantes y, al tapar un agujero con el dedo, una estrella se apaga."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Deita un boneco mirando ao teito cando acendes as estrelas da caixa.",
+        "es": "Acuesta un muñeco mirando al techo cuando enciendes las estrellas de la caja."
+      },
+      "que_fai_neno": {
+        "gl": "Arrola o boneco debaixo das estrelas e tapa un burato para despedir unha luz.",
+        "es": "Acuna al muñeco debajo de las estrellas y tapa un agujero para despedir una luz."
+      },
+      "frase_modelo": {
+        "gl": "Mira cantas estrelas para o boneco antes de durmir!",
+        "es": "¡Mira cuántas estrellas para el muñeco antes de dormir!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 1,
+      "mes_calendario": 9,
+      "steam_id": "STEAM-3_4-09",
+      "steam_titulo": {
+        "gl": "Que torre aguanta?",
+        "es": "¿Qué torre aguanta?"
+      },
+      "parte_steam": {
+        "gl": "a torre de vasos que baila co sopro",
+        "es": "la torre de vasos que baila con el soplo"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Cun só sopro, a torre alta de vasos baila e derrúbase no chan mentres a de bloques queda firme.",
+        "es": "Con un solo soplido, la torre alta de vasos baila y se derrumba en el suelo mientras la de bloques se queda firme."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Tras ver caer os vasos co sopro, propón usar os bloques de madeira coma muralla.",
+        "es": "Tras ver caer los vasos con el soplo, propone usar los bloques de madera como muralla."
+      },
+      "que_fai_neno": {
+        "gl": "Constrúe cos bloques unha casa forte que fai de castelo para resistir o vento.",
+        "es": "Construye con los bloques una casa fuerte que hace de castillo para resistir el viento."
+      },
+      "frase_modelo": {
+        "gl": "Este bloque fai de muro de castelo e ningún sopro o tira!",
+        "es": "¡Este bloque hace de muro de castillo y ningún soplido lo tira!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 2,
+      "mes_calendario": 10,
+      "steam_id": "STEAM-3_4-10",
+      "steam_titulo": {
+        "gl": "Vermello, azul, vermello…",
+        "es": "Rojo, azul, rojo…"
+      },
+      "parte_steam": {
+        "gl": "a ponte de cores que segue o mesmo ritmo",
+        "es": "el puente de colores que sigue el mismo ritmo"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Ao abrir a tira dobrada de cores alternas aparece unha ponte que segue sempre o mesmo ritmo sen romper.",
+        "es": "Al abrir la tira doblada de colores alternos aparece un puente que sigue siempre el mismo ritmo sin romperse."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Usa a tira de bloques vermello-azul coma se fose o camiño máxico dun tren.",
+        "es": "Usa la tira de bloques rojo-azul como si fuera el camino mágico de un tren."
+      },
+      "que_fai_neno": {
+        "gl": "Unha culler ou un bloque fai de tren que só pode pasar polas pedras da serie.",
+        "es": "Una cuchara o un bloque hace de tren que solo puede pasar por las piedras de la serie."
+      },
+      "frase_modelo": {
+        "gl": "Os calcetíns fan de ponte de cores para cruzar o río!",
+        "es": "¡Los calcetines hacen de puente de colores para cruzar el río!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 3,
+      "mes_calendario": 11,
+      "steam_id": "STEAM-3_4-11",
+      "steam_titulo": {
+        "gl": "O tren baixa a costa",
+        "es": "El tren baja la cuesta"
+      },
+      "parte_steam": {
+        "gl": "o coche que baixa o dobre de rápido pola costa alta",
+        "es": "el coche que baja el doble de rápido por la cuesta alta"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Con só poñer un libro máis debaixo da táboa, o mesmo tren baixa moito máis rápido e chega o dobre de lonxe.",
+        "es": "Con solo poner un libro más debajo de la tabla, el mismo tren baja mucho más rápido y llega el doble de lejos."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "A táboa inclinada nos libros convértese nunha estrada de montaña.",
+        "es": "La tabla inclinada en los libros se convierte en una carretera de montaña."
+      },
+      "que_fai_neno": {
+        "gl": "Unha laranxa ou un bloque fai de camión que baixa pola costa empinada sen freos.",
+        "es": "Una naranja o un bloque hace de camión que baja por la cuesta empinada sin frenos."
+      },
+      "frase_modelo": {
+        "gl": "Esta táboa fai de montaña e o bloque é o camión rápido!",
+        "es": "¡Esta tabla hace de montaña y el bloque es el camión rápido!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 4,
+      "mes_calendario": 12,
+      "steam_id": "STEAM-3_4-12",
+      "steam_titulo": {
+        "gl": "O teléfono de vasos",
+        "es": "El teléfono de vasos"
+      },
+      "parte_steam": {
+        "gl": "a voz que viaxa polo fío tenso entre dous vasos",
+        "es": "la voz que viaja por el hilo tenso entre dos vasos"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Un murmurio que non se oía polo aire chega claro ata o outro vaso cando o fío se tensa, e cala en canto afrouxa.",
+        "es": "Un susurro que no se oía por el aire llega claro hasta el otro vaso cuando el hilo se tensa, y calla en cuanto afloja."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Os dous vasos unidos polo fío fan de radio secreta entre dous barcos.",
+        "es": "Los dos vasos unidos por el hilo hacen de radio secreta entre dos barcos."
+      },
+      "que_fai_neno": {
+        "gl": "Tensa o fío e manda unha mensaxe polo vaso coma se fose o teléfono dun capitán.",
+        "es": "Tensa el hilo y manda un mensaje por el vaso como si fuera el teléfono de un capitán."
+      },
+      "frase_modelo": {
+        "gl": "O vaso fai de radio secreta cando o fío está ben tenso!",
+        "es": "¡El vaso hace de radio secreta cuando el hilo está bien tenso!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 5,
+      "mes_calendario": 1,
+      "steam_id": "STEAM-3_4-01",
+      "steam_titulo": {
+        "gl": "A sombra da torre",
+        "es": "La sombra de la torre"
+      },
+      "parte_steam": {
+        "gl": "a sombra da torre que medra coma un xigante",
+        "es": "la sombra de la torre que crece como un gigante"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Sen tocar a torre, con só baixar a lanterna a súa sombra estírase de súpeto coma un xigante pola parede.",
+        "es": "Sin tocar la torre, con solo bajar la linterna su sombra se estira de repente como un gigante por la pared."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Baixa a lanterna diante dos bloques para converter a súa sombra nun edificio enorme.",
+        "es": "Baja la linterna delante de los bloques para convertir su sombra en un edificio enorme."
+      },
+      "que_fai_neno": {
+        "gl": "Un bloque pequeno fai de xigante na parede cando move a luz.",
+        "es": "Un bloque pequeño hace de gigante en la pared cuando mueve la luz."
+      },
+      "frase_modelo": {
+        "gl": "Un bloque pequeno fai de rañaceos xigante na parede!",
+        "es": "¡Un bloque pequeño hace de rascacielos gigante en la pared!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 6,
+      "mes_calendario": 2,
+      "steam_id": "STEAM-3_4-02",
+      "steam_titulo": {
+        "gl": "O xeo no zume",
+        "es": "El hielo en el zumo"
+      },
+      "parte_steam": {
+        "gl": "o xeo que desaparece diante dos ollos no vaso",
+        "es": "el hielo que desaparece delante de los ojos en el vaso"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Dous xeos iguais en dous vasos iguais: nun vaso esvaece case diante dos ollos mentres o vaso queda xeado por fóra.",
+        "es": "Dos hielos iguales en dos vasos iguales: en un vaso se deshace casi delante de los ojos mientras el vaso queda helado por fuera."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Imaxinade que o cubo de xeo é un iceberg que viaxa por un mar morno.",
+        "es": "Imaginad que el cubito de hielo es un iceberg que viaja por un mar templado."
+      },
+      "que_fai_neno": {
+        "gl": "A culler fai de barca que busca o iceberg antes de que se converta en auga.",
+        "es": "La cuchara hace de barca que busca el iceberg antes de que se convierta en agua."
+      },
+      "frase_modelo": {
+        "gl": "A culler é unha barca e o xeo é un iceberg que se derrete!",
+        "es": "¡La cuchara es una barca y el hielo es un iceberg que se derrite!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 7,
+      "mes_calendario": 3,
+      "steam_id": "STEAM-3_4-03",
+      "steam_titulo": {
+        "gl": "Un prato para cada un",
+        "es": "Un plato para cada uno"
+      },
+      "parte_steam": {
+        "gl": "o que falta ou sobra ao repartir na mesa",
+        "es": "lo que falta o sobra al repartir en la mesa"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Ao repartir un prato por cadeira, salta á vista nun segundo que sobra unha culler ou que falta un sitio.",
+        "es": "Al repartir un plato por silla, salta a la vista en un segundo que sobra una cuchara o que falta un sitio."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Unhas follas ou panos fan de manteis nun restaurante onde falta unha culler.",
+        "es": "Unas hojas o paños hacen de manteles en un restaurante donde falta una cuchara."
+      },
+      "que_fai_neno": {
+        "gl": "Reparte un prato e un pauciño que fai de garfo para cada invitado imaxinario.",
+        "es": "Reparte un plato y un palito que hace de tenedor para cada invitado imaginario."
+      },
+      "frase_modelo": {
+        "gl": "Esta folla fai de mantel e falta un garfo nesta mesa!",
+        "es": "¡Esta hoja hace de mantel y falta un tenedor en esta mesa!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 8,
+      "mes_calendario": 4,
+      "steam_id": "STEAM-3_4-04",
+      "steam_titulo": {
+        "gl": "Verter amodo",
+        "es": "Verter despacio"
+      },
+      "parte_steam": {
+        "gl": "o chorro groso que sae convertido nun fío fino",
+        "es": "el chorro grueso que sale convertido en un hilo fino"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "A auga entra de golpe no embude e sae convertida nun fío fino que fai subir o nivel do vaso sen parar.",
+        "es": "El agua entra de golpe en el embudo y sale convertida en un hilo fino que hace subir el nivel del vaso sin parar."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "O embude convértese nunha fervenza máxica que enche o pozo dunha aldea.",
+        "es": "El embudo se convierte en una cascada mágica que llena el pozo de una aldea."
+      },
+      "que_fai_neno": {
+        "gl": "Un vaso fai de río e o embude fai de fonte que bota un fío fino sen parar.",
+        "es": "Un vaso hace de río y el embudo hace de fuente que echa un hilo fino sin parar."
+      },
+      "frase_modelo": {
+        "gl": "O embude fai de fonte máxica cun fío de auga finísimo!",
+        "es": "¡El embudo hace de fuente mágica con un hilo de agua finísimo!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 9,
+      "mes_calendario": 5,
+      "steam_id": "STEAM-3_4-05",
+      "steam_titulo": {
+        "gl": "A música dos vasos",
+        "es": "La música de los vasos"
+      },
+      "parte_steam": {
+        "gl": "cada recipiente con distinta auga soa coma un instrumento",
+        "es": "cada recipiente con distinta agua suena como un instrumento"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Cinco recipientes iguais dan notas ben distintas só por ter máis ou menos auga dentro.",
+        "es": "Cinco recipientes iguales dan notas bien distintas solo por tener más o menos agua dentro."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Os recipientes aliñados fan de piano de auga nun concerto de rúa.",
+        "es": "Los recipientes alineados hacen de piano de agua en un concierto callejero."
+      },
+      "que_fai_neno": {
+        "gl": "A culler de madeira fai de baqueta para tocar a nota aguda ou grave.",
+        "es": "La cuchara de madera hace de baqueta para tocar la nota aguda o grave."
+      },
+      "frase_modelo": {
+        "gl": "Esta culler é unha baqueta e os vasos son o noso piano de auga!",
+        "es": "¡Esta cuchara es una baqueta y los vasos son nuestro piano de agua!"
+      }
+    },
+    {
+      "curso": "curso_3_4",
+      "mes": 10,
+      "mes_calendario": 6,
+      "steam_id": "STEAM-3_4-06",
+      "steam_titulo": {
+        "gl": "A cara na culler",
+        "es": "La cara en la cuchara"
+      },
+      "parte_steam": {
+        "gl": "a cara que sae boca abaixo dentro da culler",
+        "es": "la cara que sale boca abajo dentro de la cuchara"
+      },
+      "graduacion": {
+        "gl": "Un obxecto que fai de outro",
+        "es": "Un objeto que hace de otro"
+      },
+      "asombro": {
+        "gl": "Ao mirar dentro da culler limpa, a túa cara aparece de súpeto boca abaixo; ao darlle a volta, ponse dereita.",
+        "es": "Al mirar dentro de la cuchara limpia, tu cara aparece de repente boca abajo; al darle la vuelta, se pone derecha."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "A culler de metal convértese nun espello máxico que pon o mundo do revés.",
+        "es": "La cuchara de metal se convierte en un espejo mágico que pone el mundo del revés."
+      },
+      "que_fai_neno": {
+        "gl": "Xira a culler coma quen abre unha porta secreta para volver poñer a cara dereita.",
+        "es": "Gira la cuchara como quien abre una puerta secreta para volver a poner la cara derecha."
+      },
+      "frase_modelo": {
+        "gl": "A culler fai de espello máxico que me pon boca abaixo!",
+        "es": "¡La cuchara hace de espejo mágico que me pone boca abajo!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 1,
+      "mes_calendario": 9,
+      "steam_id": "STEAM-4_5-09",
+      "steam_titulo": {
+        "gl": "Que venda absorbe?",
+        "es": "¿Qué venda absorbe?"
+      },
+      "parte_steam": {
+        "gl": "a gota que desaparece na gasa e queda redonda no plástico",
+        "es": "la gota que desaparece en la gasa y queda redonda en el plástico"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "A gota de auga desaparece tragada pola gasa nun segundo, pero no plástico queda redonda coma unha perla sen entrar.",
+        "es": "La gota de agua desaparece tragada por la gasa en un segundo, pero en el plástico queda redonda como una perla sin entrar."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Monta unha consulta de veterinaria onde ti es a persoa axudante que trae o can ferido.",
+        "es": "Monta una consulta de veterinaria donde tú eres la persona ayudante que trae al perro herido."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de veterinaria: proba que tea absorbe a gota, elixe a gasa e venda a pata.",
+        "es": "Hace de veterinaria: prueba qué tela absorbe la gota, elige la gasa y venda la pata."
+      },
+      "frase_modelo": {
+        "gl": "Son a veterinaria! A gasa bebe a gota e coida a pata do can.",
+        "es": "¡Soy la veterinaria! La gasa bebe la gota y cuida la pata del perro."
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 2,
+      "mes_calendario": 10,
+      "steam_id": "STEAM-4_5-10",
+      "steam_titulo": {
+        "gl": "Escoitar o corazón",
+        "es": "Escuchar el corazón"
+      },
+      "parte_steam": {
+        "gl": "o corazón tranquilo que se converte nun tambor tras saltar",
+        "es": "el corazón tranquilo que se convierte en un tambor tras saltar"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Tras saltar dez veces, o tum-tum tranquilo do peito convértese de golpe nun tambor rápido que se sente coa man.",
+        "es": "Tras saltar diez veces, el tum-tum tranquilo del pecho se convierte de golpe en un tambor rápido que se siente con la mano."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de paciente que chega canso de correr para que escoite o seu peito.",
+        "es": "Hace de paciente que llega cansado de correr para que escuche su pecho."
+      },
+      "que_fai_neno": {
+        "gl": "Asume o papel de médica: escoita primeiro devagar, fai saltar e escoita o tambor rápido.",
+        "es": "Asume el papel de médica: escucha primero despacio, hace saltar y escucha el tambor rápido."
+      },
+      "frase_modelo": {
+        "gl": "Agora escoito coma doutora: o corazón vai rápido porque saltaches!",
+        "es": "Ahora escucho como doctora: ¡el corazón va rápido porque saltaste!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 3,
+      "mes_calendario": 11,
+      "steam_id": "STEAM-4_5-11",
+      "steam_titulo": {
+        "gl": "Dúas patas, catro patas",
+        "es": "Dos patas, cuatro patas"
+      },
+      "parte_steam": {
+        "gl": "o animal de cero patas que non encaixa nos dous aros",
+        "es": "el animal de cero patas que no encaja en los dos aros"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Ao poñer cada animal polo seu número de patas, aparece o misterio de quen ten cero patas e non cabe en ningún grupo.",
+        "es": "Al colocar cada animal por su número de patas, aparece el misterio de quién tiene cero patas y no cabe en ningún grupo."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Na sala de espera da clínica chegan animais mesturados que buscan a súa consulta.",
+        "es": "En la sala de espera de la clínica llegan animales mezclados que buscan su consulta."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de recepcionista: conta as patas, envía ao cuarto do dous ou do catro e abre un novo para o peixe.",
+        "es": "Hace de recepcionista: cuenta las patas, envía a la sala del dos o del cuatro y abre una nueva para el pez."
+      },
+      "frase_modelo": {
+        "gl": "Aquí atendo a entrada: ti tes catro patas e o peixe abre sala nova!",
+        "es": "Aquí atiendo la entrada: ¡tú tienes cuatro patas y el pez abre sala nueva!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 4,
+      "mes_calendario": 12,
+      "steam_id": "STEAM-4_5-12",
+      "steam_titulo": {
+        "gl": "Coa lupa, máis grande",
+        "es": "Con la lupa, más grande"
+      },
+      "parte_steam": {
+        "gl": "os trazos ocultos que se fan xigantes baixo a lupa",
+        "es": "los trazos ocultos que se hacen gigantes bajo la lupa"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "A través da gota ou do vaso con auga, unha liña da man ou unha folla vólvense xigantes e ensinan debuxos ocultos.",
+        "es": "A través de la gota o del vaso con agua, una línea de la mano o una hoja se vuelven gigantes y enseñan dibujos ocultos."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de axudante de laboratorio que entrega unha folla misteriosa para examinar.",
+        "es": "Hace de ayudante de laboratorio que entrega una hoja misteriosa para examinar."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de investigadora: mira polo vaso ou lupa, describe o detalle oculto e debuxa o informe.",
+        "es": "Hace de investigadora: mira por el vaso o lupa, describe el detalle oculto y dibuja el informe."
+      },
+      "frase_modelo": {
+        "gl": "Miro coa lupa coma científica e vexo as liñas agochadas!",
+        "es": "¡Miro con la lupa como científica y veo las líneas escondidas!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 5,
+      "mes_calendario": 1,
+      "steam_id": "STEAM-4_5-01",
+      "steam_titulo": {
+        "gl": "A padiola",
+        "es": "La camilla"
+      },
+      "parte_steam": {
+        "gl": "o peluche que esvara en canto dúas mans van desiguais",
+        "es": "el peluche que resbala en cuanto dos manos van desiguales"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "En canto dúas mans soben ou baixan desiguais, o peluche esvara e busca o equilibrio coma un surfista.",
+        "es": "En cuanto dos manos suben o bajan desiguales, el peluche resbala y busca el equilibrio como un surfista."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de xefa de rescate indicando o camiño sen obstáculos entre os bloques.",
+        "es": "Hace de jefa de rescate indicando el camino sin obstáculos entre los bloques."
+      },
+      "que_fai_neno": {
+        "gl": "Suxeita un extremo da padiola en parella, coordina a altura e salva o paciente sen que caia.",
+        "es": "Sujeta un extremo de la camilla en pareja, coordina la altura y salva al paciente sin que caiga."
+      },
+      "frase_modelo": {
+        "gl": "Somos o equipo de rescate: á mesma altura para que non caia!",
+        "es": "Somos el equipo de rescate: ¡a la misma altura para que no caiga!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 6,
+      "mes_calendario": 2,
+      "steam_id": "STEAM-4_5-02",
+      "steam_titulo": {
+        "gl": "Facemos lama",
+        "es": "Hacemos barro"
+      },
+      "parte_steam": {
+        "gl": "o po seco que se converte en lama coa auga",
+        "es": "el polvo seco que se convierte en barro con el agua"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "O po seco da terra xúntase coa auga nun instante e convértese en lama que garda a pegada exacta da man.",
+        "es": "El polvo seco de la tierra se junta con el agua en un instante y se convierte en barro que guarda la huella exacta de la mano."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Propón unha obra de albanelería onde hai que preparar argamasa xusta sen que quede aguada.",
+        "es": "Propón una obra de albañilería donde hay que preparar argamasa justa sin que quede aguada."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de mestra construtora: engade auga aos poucos, amasa e estampa a pegada da man.",
+        "es": "Hace de maestra constructora: añade agua poco a poco, amasa y estampa la huella de la mano."
+      },
+      "frase_modelo": {
+        "gl": "Preparo a lama na obra: un pouco de auga e xa garda a miña pegada!",
+        "es": "Preparo el barro en la obra: ¡un poco de agua y ya guarda mi huella!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 7,
+      "mes_calendario": 3,
+      "steam_id": "STEAM-4_5-03",
+      "steam_titulo": {
+        "gl": "O muíño de vento",
+        "es": "El molinillo de viento"
+      },
+      "parte_steam": {
+        "gl": "o muíño quieto que xira coma unha hélice só co aire",
+        "es": "el molinillo quieto que gira como una hélice solo con el aire"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Sen tocalo cos dedos, o aire do abanico fai xirar as aspas quietas cada vez máis rápido coma unha hélice.",
+        "es": "Sin tocarlo con los dedos, el aire del abanico hace girar las aspas quietas cada vez más rápido como una hélice."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de veciña da aldea que leva o trigo ao muíño esperando a que chegue o vento.",
+        "es": "Hace de vecina de la aldea que lleva el trigo al molino esperando a que llegue el viento."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de muiñeira: abanea forte para acender as aspas e regula a velocidade do muíño.",
+        "es": "Hace de molinera: abanica fuerte para encender las aspas y regula la velocidad del molino."
+      },
+      "frase_modelo": {
+        "gl": "Son o vento e fago xirar o muíño máis rápido cada vez!",
+        "es": "¡Soy el viento y hago girar el molino más rápido cada vez!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 8,
+      "mes_calendario": 4,
+      "steam_id": "STEAM-4_5-04",
+      "steam_titulo": {
+        "gl": "A orquestra da tormenta",
+        "es": "La orquesta de la tormenta"
+      },
+      "parte_steam": {
+        "gl": "a choiva e o trebón que nacen na sala co tubo e a cartolina",
+        "es": "la lluvia y el trueno que nacen en la sala con el tubo y la cartulina"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Ao inclinar o tubo pechado nace choiva de verdade no medio da sala, e a cartolina axitada estala nun trebón.",
+        "es": "Al inclinar el tubo cerrado nace lluvia de verdad en medio de la sala, y la cartulina agitada estalla en un trueno."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de público que pecha os ollos nun teatro esperando o tempo de tormenta.",
+        "es": "Hace de público que cierra los ojos en un teatro esperando el tiempo de tormenta."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de directora de orquestra: dá entrada ás pingas, á choiva forte e ao trebón final.",
+        "es": "Hace de directora de orquesta: da entrada a las gotas, a la lluvia fuerte y al trueno final."
+      },
+      "frase_modelo": {
+        "gl": "Dirixo a tormenta: primeiro orballo amodo e agora un gran trebón!",
+        "es": "Dirijo la tormenta: ¡primero llovizna despacio y ahora un gran trueno!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 9,
+      "mes_calendario": 5,
+      "steam_id": "STEAM-4_5-05",
+      "steam_titulo": {
+        "gl": "A sombra e o sol",
+        "es": "La sombra y el sol"
+      },
+      "parte_steam": {
+        "gl": "a sombra debuxada pola mañá que se moveu soa pola tarde",
+        "es": "la sombra dibujada por la mañana que se movió sola por la tarde"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "A sombra debuxada co xiz pola mañá moveuse soa pola tarde e agora é moito máis longa ca ti.",
+        "es": "La sombra dibujada con tiza por la mañana se movió sola por la tarde y ahora es mucho más larga que tú."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de viaxeira que deixou marcada a súa pegada de xiz no chan ao saír o sol.",
+        "es": "Hace de viajera que dejó marcada su huella de tiza en el suelo al salir el sol."
+      },
+      "que_fai_neno": {
+        "gl": "Asume o papel de astrónoma: mide co xiz o cambio da sombra e explica cara a onde foi o sol.",
+        "es": "Asume el papel de astrónoma: mide con tiza el cambio de la sombra y explica hacia dónde fue el sol."
+      },
+      "frase_modelo": {
+        "gl": "A miña sombra cambiou de sitio mentres o sol daba a volta!",
+        "es": "¡Mi sombra cambió de sitio mientras el sol daba la vuelta!"
+      }
+    },
+    {
+      "curso": "curso_4_5",
+      "mes": 10,
+      "mes_calendario": 6,
+      "steam_id": "STEAM-4_5-06",
+      "steam_titulo": {
+        "gl": "Que roupa pide o tempo?",
+        "es": "¿Qué ropa pide el tiempo?"
+      },
+      "parte_steam": {
+        "gl": "cada prenda da maleta que protexe dun tempo distinto",
+        "es": "cada prenda de la maleta que protege de un tiempo distinto"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Ao abrir a maleta da tormenta para o boneco, cada prenda encaixa coma un escudo contra a choiva imaxinaria.",
+        "es": "Al abrir la maleta de la tormenta para el muñeco, cada prenda encaja como un escudo contra la lluvia imaginaria."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Anuncia o parte do tempo na radio para o boneco que vai saír de viaxe.",
+        "es": "Anuncia el parte del tiempo en la radio para el muñeco que va a salir de viaje."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de presentadora do tempo: le o ceo, elixe a roupa que non cala e equipa ao boneco.",
+        "es": "Hace de presentadora del tiempo: lee el cielo, elige la ropa que no cala y equipa al muñeco."
+      },
+      "frase_modelo": {
+        "gl": "Hoxe hai tormenta no parte: póñolle o chuvasqueiro ao boneco!",
+        "es": "Hoy hay tormenta en el parte: ¡le pongo el chubasquero al muñeco!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 1,
+      "mes_calendario": 9,
+      "steam_id": "STEAM-5_6-09",
+      "steam_titulo": {
+        "gl": "Cores que nacen",
+        "es": "Colores que nacen"
+      },
+      "parte_steam": {
+        "gl": "dúas pingas coñecidas que fan nacer unha cor nova",
+        "es": "dos gotas conocidas que hacen nacer un color nuevo"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Dúas pingas coñecidas de amarelo e azul tócanse no prato e fan nacer un verde brillante que non estaba alí.",
+        "es": "Dos gotas conocidas de amarillo y azul se tocan en el plato y hacen nacer un verde brillante que no estaba allí."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de aprendiz de taller que só ten tres botes e precisa cor verde para pintar un bosque.",
+        "es": "Hace de aprendiz de taller que solo tiene tres botes y necesita color verde para pintar un bosque."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de pintora mestra: predí a mestura, xunta amarelo e azul e crea a cor nova.",
+        "es": "Hace de pintora maestra: predice la mezcla, junta amarillo y azul y crea el color nuevo."
+      },
+      "frase_modelo": {
+        "gl": "No meu taller fago maxia con cores: amarelo e azul dan verde!",
+        "es": "En mi taller hago magia con colores: ¡amarillo y azul dan verde!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 2,
+      "mes_calendario": 10,
+      "steam_id": "STEAM-5_6-10",
+      "steam_titulo": {
+        "gl": "O mundo de cores",
+        "es": "El mundo de colores"
+      },
+      "parte_steam": {
+        "gl": "a luz da parede que muda de cor ao xuntar dous filtros",
+        "es": "la luz de la pared que cambia de color al juntar dos filtros"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Ao xuntar dous filtros de cor diante da lanterna, a luz na parede cambia de cor coma por arte de maxia.",
+        "es": "Al juntar dos filtros de color delante de la linterna, la luz en la pared cambia de color como por arte de magia."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de técnica de cine pedindo iluminación azul e amarela para cambiar a escena.",
+        "es": "Hace de técnica de cine pidiendo iluminación azul y amarilla para cambiar la escena."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de iluminadora: superpón os dous filtros diante da lanterna e proxecta o novo escenario.",
+        "es": "Hace de iluminadora: superpone los dos filtros delante de la linterna y proyecta el nuevo escenario."
+      },
+      "frase_modelo": {
+        "gl": "Xunto os dous filtros e acendo unha sala enteira de cor nova!",
+        "es": "¡Junto los dos filtros y enciendo una sala entera de color nuevo!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 3,
+      "mes_calendario": 11,
+      "steam_id": "STEAM-5_6-11",
+      "steam_titulo": {
+        "gl": "A bolboreta igual",
+        "es": "La mariposa igual"
+      },
+      "parte_steam": {
+        "gl": "a metade pintada que ao abrir se volve bolboreta enteira",
+        "es": "la mitad pintada que al abrir se vuelve mariposa entera"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Pintas só medio folio, dóbralo e ao abrilo aparece unha bolboreta enteira, igualiña nos dous lados.",
+        "es": "Pintas solo medio folio, lo doblas y al abrirlo aparece una mariposa entera, igualita en los dos lados."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de visitante dun museo que só ve metade dun cadro antigo sen rematar.",
+        "es": "Hace de visitante de un museo que solo ve mitad de un cuadro antiguo sin terminar."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de restauradora: pinta un lado, dobra o papel e revela a obra simétrica completa.",
+        "es": "Hace de restauradora: pinta un lado, dobla el papel y revela la obra simétrica completa."
+      },
+      "frase_modelo": {
+        "gl": "Restauro a bolboreta no museo e saen as dúas ás igualiñas!",
+        "es": "¡Restauro la mariposa en el museo y salen las dos alas igualitas!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 4,
+      "mes_calendario": 12,
+      "steam_id": "STEAM-5_6-12",
+      "steam_titulo": {
+        "gl": "O círculo que xira",
+        "es": "El círculo que gira"
+      },
+      "parte_steam": {
+        "gl": "as raias separadas que se funden nunha cor única ao xirar",
+        "es": "las rayas separadas que se funden en un color único al girar"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Ao xirar rápido a peonza de cartón, as raias de cores mestúranse no aire e aparece unha cor nova diante dos ollos.",
+        "es": "Al girar rápido la peonza de cartón, las rayas de colores se mezclan en el aire y aparece un color nuevo delante de los ojos."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de inventor que quere demostrar diante da clase un truco de ilusión óptica.",
+        "es": "Hace de inventor que quiere demostrar delante de la clase un truco de ilusión óptica."
+      },
+      "que_fai_neno": {
+        "gl": "Fai girar o disco rápido coma unha maga da luz e explica que cor nova xurdiu.",
+        "es": "Hace girar el disco rápido como una maga de la luz y explica qué color nuevo surgió."
+      },
+      "frase_modelo": {
+        "gl": "Cando xira rápido a miña roda, as dúas cores fúndense nunha soa!",
+        "es": "Cuando gira rápido mi rueda, ¡los dos colores se funden en uno solo!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 5,
+      "mes_calendario": 1,
+      "steam_id": "STEAM-5_6-01",
+      "steam_titulo": {
+        "gl": "Cantos sons ten o papel?",
+        "es": "¿Cuántos sonidos tiene el papel?"
+      },
+      "parte_steam": {
+        "gl": "un mesmo papel que fai música distinta segundo como se move",
+        "es": "un mismo papel que hace música distinta según cómo se mueve"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Cos ollos pechados, un só papel fai música distinta ao engurralo, abanalo ou rachalos amodo.",
+        "es": "Con los ojos cerrados, un solo papel hace música distinta al arrugarlo, abanicarlo o rasgarlo despacio."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de oínte cos ollos pechados nun estudo de efectos sonoros de radio.",
+        "es": "Hace de oyente con los ojos cerrados en un estudio de efectos sonoros de radio."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de artista de son: escolle cada papel, produce vento, pasos ou choiva e conta a escena.",
+        "es": "Hace de artista de sonido: elige cada papel, produce viento, pasos o lluvia y cuenta la escena."
+      },
+      "frase_modelo": {
+        "gl": "No estudo de radio fago sons de vento e pasos só con papel!",
+        "es": "¡En el estudio de radio hago sonidos de viento y pasos solo con papel!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 6,
+      "mes_calendario": 2,
+      "steam_id": "STEAM-5_6-02",
+      "steam_titulo": {
+        "gl": "Avións de papel",
+        "es": "Aviones de papel"
+      },
+      "parte_steam": {
+        "gl": "o folio dobrado en ás que voa e xira ao dobrar a cola",
+        "es": "el folio doblado en alas que vuela y gira al doblar la cola"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Un mesmo folio dobrado en ás voa polo corredor e, con só dobrar a cola cara arriba, xira no aire.",
+        "es": "Un mismo folio doblado en alas vuela por el pasillo y, con solo doblar la cola hacia arriba, gira en el aire."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de controladora de voo marcando a pista de saída e anotando onde aterra.",
+        "es": "Hace de controladora de vuelo marcando la pista de salida y anotando dónde aterriza."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de piloto e enxeñeira: proba un voo, axusta un prego das ás e mellora a marca.",
+        "es": "Hace de piloto e ingeniera: prueba un vuelo, ajusta un pliegue de las alas y mejora la marca."
+      },
+      "frase_modelo": {
+        "gl": "Axusto a cola do avión coma enxeñeira para que voe aínda máis lonxe!",
+        "es": "¡Ajusto la cola del avión como ingeniera para que vuele aún más lejos!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 7,
+      "mes_calendario": 3,
+      "steam_id": "STEAM-5_6-03",
+      "steam_titulo": {
+        "gl": "O mapa do tesouro",
+        "es": "El mapa del tesoro"
+      },
+      "parte_steam": {
+        "gl": "o tesouro que aparece xusto no recuncho do mapa",
+        "es": "el tesoro que aparece justo en el rincón del mapa"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Seguindo as pistas debuxadas no papel, a caixa do tesouro aparece xusto no recuncho que marcaba o mapa.",
+        "es": "Siguiendo las pistas dibujadas en el papel, la caja del tesoro aparece justo en el rincón que marcaba el mapa."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de gardiá da illa que escondeu a caixa e entrega o mapa coa primeira pista.",
+        "es": "Hace de guardiana de la isla que escondió la caja y entrega el mapa con la primera pista."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de exploradora: xira o mapa para orientarse na sala, segue a ruta e atopa o tesouro.",
+        "es": "Hace de exploradora: gira el mapa para orientarse en la sala, sigue la ruta y encuentra el tesoro."
+      },
+      "frase_modelo": {
+        "gl": "Xiro o mapa coma exploradora e atopo o tesouro xusto no seu sitio!",
+        "es": "¡Giro el mapa como exploradora y encuentro el tesoro justo en su sitio!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 8,
+      "mes_calendario": 4,
+      "steam_id": "STEAM-5_6-04",
+      "steam_titulo": {
+        "gl": "A maleta que pesa",
+        "es": "La maleta que pesa"
+      },
+      "parte_steam": {
+        "gl": "a diferenza de peso entre cousas do mesmo tamaño",
+        "es": "la diferencia de peso entre cosas del mismo tamaño"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Dúas caixas iguais por fóra pesan completamente distinto ao levantalas, e a máis pequena pode pesar máis ca a grande.",
+        "es": "Dos cajas iguales por fuera pesan completamente distinto al levantarlas, y la más pequeña puede pesar más que la grande."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de axente de equipaxes que só deixa subir ao avión a mochila máis lixeira.",
+        "es": "Hace de agente de equipajes que solo deja subir al avión la mochila más ligera."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de viaxeira: compara pesos na balanza, descarta o que sobra e xustifica que leva.",
+        "es": "Hace de viajera: compara pesos en la balanza, descarta lo que sobra y justifica qué lleva."
+      },
+      "frase_modelo": {
+        "gl": "Peso cada libro na estación e escollo só o necesario para viaxar lixeira!",
+        "es": "¡Peso cada libro en la estación y elijo solo lo necesario para viajar ligera!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 9,
+      "mes_calendario": 5,
+      "steam_id": "STEAM-5_6-05",
+      "steam_titulo": {
+        "gl": "Mensaxes de luz",
+        "es": "Mensajes de luz"
+      },
+      "parte_steam": {
+        "gl": "os escintileos da lanterna que responden sen voz",
+        "es": "los destellos de la linterna que responden sin voz"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Sen dicir nin unha palabra, os escintileos da lanterna na parede responden si ou non desde a outra punta da sala.",
+        "es": "Sin decir ni una palabra, los destellos de la linterna en la pared responden sí o no desde la otra punta de la sala."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de faro na outra punta da sala enviando un ou dous escintileos secretos.",
+        "es": "Hace de faro en la otra punta de la sala enviando uno o dos destellos secretos."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de capitá de barco: descifra o código na parede e responde cun sinal de luz.",
+        "es": "Hace de capitana de barco: descifra el código en la pared y responde con una señal de luz."
+      },
+      "frase_modelo": {
+        "gl": "Un escintileo quere dicir si: recibín a túa mensaxe sen dicir palabra!",
+        "es": "Un destello quiere decir sí: ¡recibí tu mensaje sin decir palabra!"
+      }
+    },
+    {
+      "curso": "curso_5_6",
+      "mes": 10,
+      "mes_calendario": 6,
+      "steam_id": "STEAM-5_6-06",
+      "steam_titulo": {
+        "gl": "A frauta do tren",
+        "es": "La flauta del tren"
+      },
+      "parte_steam": {
+        "gl": "o tubo longo que soa grave e o curto que soa agudo",
+        "es": "el tubo largo que suena grave y el corto que suena agudo"
+      },
+      "graduacion": {
+        "gl": "Secuencias e papeis",
+        "es": "Secuencias y papeles"
+      },
+      "asombro": {
+        "gl": "Soprando igual, o tubo longo fai un son grave de tren pesado e o tubo curto soa agudo e fino ao instante.",
+        "es": "Soplando igual, el tubo largo hace un sonido grave de tren pesado y el tubo corto suena agudo y fino al instante."
+      },
+      "espera_adulto": {
+        "gl": "Cando ocorra o asombro, agarda tres segundos en silencio e deixa que o neno ou a nena comunique primeiro.",
+        "es": "Cuando ocurra el asombro, espera tres segundos en silencio y deja que el niño o la niña comunique primero."
+      },
+      "que_fai_adulto": {
+        "gl": "Fai de pasaxeira na estación esperando o asubío do tren que sae e do que chega.",
+        "es": "Hace de pasajera en la estación esperando el silbato del tren que sale y del que llega."
+      },
+      "que_fai_neno": {
+        "gl": "Fai de maquinista musical: ordena os tubos de grave a agudo e toca a saída do tren.",
+        "es": "Hace de maquinista musical: ordena los tubos de grave a agudo y toca la salida del tren."
+      },
+      "frase_modelo": {
+        "gl": "Toco o tubo longo para o tren pesado e o curto para o tren rápido!",
+        "es": "¡Toco el tubo largo para el tren pesado y el corto para el tren rápido!"
+      }
+    }
+  ]
+}
