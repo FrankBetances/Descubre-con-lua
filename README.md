@@ -117,18 +117,18 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   registra la asamblea, la familia registra el juego de tres minutos en casa, y
   el día que coinciden las dos cosas queda enlazado.
 - **Estimulación del lenguaje y el pensamiento** — arriba de Hoy, en casa y en
-  el Modo Aula. El eje es el STEAM del mes y el **asombro cotidiano**: cada mes y
-  cada edad, de 0-2 a 5-6 años, empieza por **El asombro del mes**, el momento
-  del experimento que el niño o la niña no espera (la esponja que se bebe el
-  agua, la torre que baila con un soplido), con su material de casa, su
-  seguridad y la pregunta «¿qué crees que pasará?». De ese momento salen
-  **cuatro secciones**: **Imitación** (el gesto, la cara y el sonido, con el
+  el Modo Aula. El eje es el STEAM del mes y el **asombro cotidiano**. Cada mes y
+  cada edad, de 0-2 a 5-6 años, empieza por **cuatro caminos**, que salen del
+  mismo momento de asombro: **Imitación** (el gesto, la cara y el sonido, con el
   modelo del adulto y el espejo con Lúa), **Comunicación expresiva** (palabras
   que crecen desde lo que acaba de pasar), **Comunicación receptiva** (escuchar
   el par de palabras, señalar y responder con el cuerpo) y **Juego simbólico**
-  (hacer como si, graduado por edad). Cada sección empieza por esperar unos
-  segundos en silencio para que el niño o la niña hable primero. Debajo sigue
-  **Pensamos** (predice, prueba, compara y explica). Cada frase inglesa para el
+  (hacer como si, graduado por edad). Después va **El asombro del mes**: el
+  momento del experimento que el niño o la niña no espera (la esponja que se
+  bebe el agua, la torre que baila con un soplido), con su material de casa, su
+  seguridad y la pregunta «¿qué crees que pasará?». Cada sección empieza por
+  esperar unos segundos en silencio para que el niño o la niña hable primero.
+  Al final va **Pensamos** (predice, prueba, compara y explica). Cada frase inglesa para el
   niño o la niña suena en voz de niño y, con **Oír despacio**, más lenta.
 - **Juegos de escucha** — en Explorar (casa): los pares, progresiones y
   cápsulas de escucha en gallego y castellano, con lámina y voz.

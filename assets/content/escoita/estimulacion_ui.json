@@ -378,6 +378,8 @@
       "clave": "imitacion",
       "numero": "1",
       "icono": "ico_est_imitacion",
+      "cor_fondo": "#FFF4DF",
+      "cor_acento": "#D97706",
       "titulo": {
         "gl": "Imitación",
         "es": "Imitación"
@@ -403,6 +405,8 @@
       "clave": "expresiva",
       "numero": "2",
       "icono": "ico_est_expresiva",
+      "cor_fondo": "#FFF0F3",
+      "cor_acento": "#BE185D",
       "titulo": {
         "gl": "Comunicación expresiva",
         "es": "Comunicación expresiva"
@@ -428,6 +432,8 @@
       "clave": "receptiva",
       "numero": "3",
       "icono": "ico_est_receptiva",
+      "cor_fondo": "#E6FAF6",
+      "cor_acento": "#0F766E",
       "titulo": {
         "gl": "Comunicación receptiva",
         "es": "Comunicación receptiva"
@@ -453,6 +459,8 @@
       "clave": "simbolico",
       "numero": "4",
       "icono": "ico_est_simbolico",
+      "cor_fondo": "#F3EEFF",
+      "cor_acento": "#6D28D9",
       "titulo": {
         "gl": "Xogo simbólico",
         "es": "Juego simbólico"

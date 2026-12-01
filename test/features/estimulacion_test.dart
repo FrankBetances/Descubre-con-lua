@@ -25,6 +25,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import '../helpers/pasarela.dart';
+
 class _TestAssetBundle extends AssetBundle {
   final Set<String> audioPaths;
   _TestAssetBundle(this.audioPaths);
@@ -168,6 +170,15 @@ void main() {
                 findsOneWidget,
               );
             }
+            // O-20261201-5: los diez meses, en la lista que abre el botón
+            // del mes, no en la cabecera.
+            expect(
+                find.byKey(const ValueKey('estimulacion_mes_1')), findsNothing);
+            final botonMes = find.byKey(const Key('estimulacion_mes_actual'));
+            await tester.ensureVisible(botonMes);
+            await tester.pumpAndSettle();
+            await tester.tap(botonMes);
+            await tester.pumpAndSettle();
             for (var m = 1; m <= 10; m++) {
               expect(
                 find.byKey(ValueKey('estimulacion_mes_$m')),
@@ -177,15 +188,12 @@ void main() {
 
             // Cambiar al mes 6 antes de desplazarse abajo y comprobar que actualiza.
             final mes6 = find.byKey(const Key('estimulacion_mes_6'));
-            await tester.scrollUntilVisible(
-              mes6,
-              150,
-              scrollable: find.byType(Scrollable).first,
-            );
             await tester.ensureVisible(mes6);
             await tester.pumpAndSettle();
             await tester.tap(mes6);
             await tester.pumpAndSettle();
+            expect(find.byKey(const Key('estimulacion_meses_folla')),
+                findsNothing);
             tester
                 .state<ScrollableState>(find.byType(Scrollable).first)
                 .position
@@ -880,6 +888,54 @@ void main() {
           final offPensamos = scroll.pixels + tester.getTopLeft(pensamos).dy;
           expect(offCard, lessThan(offPensamos),
               reason: 'la cuadrícula tiene que ir antes que Pensamos');
+        });
+      }
+    }
+  });
+
+  // F-20261201-1 (O-20261201-5): al abrir la pantalla en un móvil de 360×780
+  // se ve ya la tarjeta del asombro del mes; nada la empuja fuera.
+  group('O-20261201-5 · os catro camiños vense sen desprazar e logo o asombro',
+      () {
+    // Con las fuentes reales (regla 1c): con la de relleno, más ancha, el
+    // test mediría otra app.
+    setUpAll(Pasarela.cargarFontes);
+    for (final lang in AppLanguage.deInterfaz) {
+      for (final enAula in [false, true]) {
+        testWidgets(
+            '${lang.code} · ${enAula ? "Modo Aula" : "Na casa"}: os catro camiños na primeira pantalla',
+            (tester) async {
+          tester.view.physicalSize = const Size(360, 780);
+          tester.view.devicePixelRatio = 1.0;
+          addTearDown(tester.view.reset);
+          final audio = MockOfflineAudioService();
+          addTearDown(audio.dispose);
+          await tester.pumpWidget(MaterialApp(
+            theme: AppTheme.lightTheme,
+            home: EstimulacionScreen(
+              language: lang,
+              onLanguageChanged: (_) {},
+              audioService: audio,
+              initialCursoId: 'curso_3_4',
+              initialMes: 1,
+              enAula: enAula,
+            ),
+          ));
+          await tester.pumpAndSettle();
+          expect(find.byKey(const ValueKey('estimulacion_mes_1')), findsNothing,
+              reason: 'sin rejilla de meses na cabeceira');
+          // Frank: «tiene que empezar con los cuatro caminos y luego el
+          // asombro del mes».
+          final camino =
+              find.byKey(const ValueKey('estimulacion_seccion_card_imitacion'));
+          final banner = find.byKey(const Key('estimulacion_steam_banner'));
+          expect(camino, findsOneWidget);
+          expect(banner, findsOneWidget);
+          expect(tester.getTopLeft(camino).dy, lessThan(780 - 120),
+              reason: 'os catro camiños teñen que verse sen desprazar');
+          expect(tester.getTopLeft(banner).dy,
+              greaterThan(tester.getTopLeft(camino).dy),
+              reason: 'o asombro do mes vai despois dos catro camiños');
         });
       }
     }

@@ -776,3 +776,16 @@ Reparto: Claude Code. Cada experimento conserva su id, su título y su tema (de 
 > (01/12/2026, a pregunta de Claude Code) «Sí, borra las 30»: las 30 grabaciones sobrantes de los textos antiguos de estos experimentos (0,8 MB), con tools/prune_voice_assets.py --borrar.
 - [x] Audio regenerado en GitHub, gates y flutter test en verde, mergeado en main con su run en verde · evidencia: .github/workflows/voice-assets.yml (run 46607756398, 184 grabaciones nuevas) y .github/workflows/ci.yml (run 46621134988 de Gates en main 88dd3365 en verde, con flutter test, el APK y el paquete de voz del AAB)
 
+## O-20261201-5 · Fuera el calendario de diez meses que tapa el asombro y los cuatro caminos
+Estado: abierta
+> (01/12/2026) «Hay un error en el diseño has puesto al principio del módulo un calendario horrible que bloquea la vista del asombro del mes y los cuatro caminos es absurdo total, además yo no te pedí eso»
+Fuente: lib/features/estimulacion/views/estimulacion_screen.dart (_CabeceraSeccion: la rejilla «Os 10 meses do curso», puesta en P9.3, commit 0dd5f1dc, el 20/11/2026) y docs/capturas/estimulacion-es.png
+Reparto: Claude Code. La rejilla sale de la cabecera; los diez meses siguen a un toque desde el botón «Mes N · mes», que abre la lista.
+
+> (01/12/2026) «Vamos a ver esto tiene que empezar con los cuatro caminos y luego el asombro del mes , si no es demasiado ruido»
+> (01/12/2026) «O mejórala para que sea más atractiva»
+- [x] La pantalla se rehace más atractiva (regla 6: rediseñar, no parchear): cabecera más ligera, los cuatro caminos como tarjetas grandes con su color e icono, y la tarjeta del asombro destacada; captura gl y es para Frank · evidencia: lib/features/estimulacion/views/estimulacion_screen.dart (tarjetas con el color de su icono, tomado de assets/content/escoita/estimulacion_ui.json), docs/capturas/estimulacion-gl.png y docs/capturas/estimulacion-es.png
+- [x] En Estimulación (Na casa y Modo Aula, gl y es, a 360×780), justo debajo de la cabecera van los cuatro caminos, que se ven sin desplazar, y después la tarjeta «El asombro del mes»; no hay rejilla de meses en la cabecera; test que falla con la pantalla anterior · evidencia: test/features/estimulacion_test.dart («O-20261201-5 · os catro camiños vense sen desprazar e logo o asombro», con las fuentes reales; 4 de 4 en rojo con la pantalla anterior) y docs/capturas/estimulacion-es.png
+- [x] El botón «Mes N · mes» abre la lista de los diez meses y elegir uno cambia el contenido; test · evidencia: test/features/estimulacion_test.dart («EstimulacionScreen en gl y es a escala de texto 1.8»: abre la lista, ve los diez meses, elige el 6 y la lista se cierra; la lista se desplaza con letra grande)
+- [ ] Capturas gl y es regeneradas, manual al día, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
+

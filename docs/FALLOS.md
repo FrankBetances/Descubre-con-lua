@@ -215,3 +215,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code mantuvo dos agentes para cumplir sobre el papel «director y obrero» y llamó automático a algo que dependía de Frank, sin decirle en la primera línea que las dos órdenes chocaban; y dio instrucciones de pegado distintas de las del prompt.
 - Guarda: tools/check_prompt_unico.py (falla si el prompt vigente pide más de un agente: «en dos agentes», «DIRECTOR JEFE», «OBRERO EJECUTOR»; en rojo con P16, en verde con P17)
 
+## F-20261201-1 · Un calendario de diez meses tapaba el asombro del mes y los cuatro caminos
+- Qué pasó: la cabecera de Estimulación llevaba una rejilla de diez botones de mes (puesta en P9.3 el 20/11/2026) que empujaba fuera de la pantalla la tarjeta «El asombro del mes» y la cuadrícula de las cuatro secciones. Claude Code subió las secciones (O-20261201-1) y revisó el trabajo de Gemini mirando esa pantalla, y no señaló que la rejilla seguía tapando lo que Frank pidió ver primero. Frank: «un calendario horrible que bloquea la vista del asombro del mes y los cuatro caminos». Lo hizo Claude Code, al no verlo.
+- Causa raíz: Claude Code comprobó el orden de los bloques (la cuadrícula antes de «Pensamos») pero no qué se ve al abrir la pantalla en un móvil de 360×780; ningún test medía qué queda en la primera pantalla.
+- Guarda: test/features/estimulacion_test.dart (grupo «O-20261201-5 · os catro camiños vense sen desprazar e logo o asombro»: a 360×780, en gl y es, Na casa y Modo Aula, los cuatro caminos empiezan dentro de la primera pantalla, el asombro va después y no hay rejilla de meses en la cabecera; en rojo con la pantalla anterior)
+

@@ -230,6 +230,17 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
                 onCambiarMes: (m) => setState(() => _mes = m),
               ),
               const SizedBox(height: 16),
+              // O-20261201-5: primero los cuatro caminos, después el asombro.
+              _CuadriculaSeccions(
+                ui: ui,
+                lang: lang,
+                seccionActiva: _seccionActiva,
+                onSeleccionar: (clave) => setState(() {
+                  _seccionActiva = _seccionActiva == clave ? null : clave;
+                }),
+                onMostrarTodas: () => setState(() => _seccionActiva = null),
+              ),
+              const SizedBox(height: 18),
               _TarxetaAsombroMes(
                 ui: ui,
                 lang: lang,
@@ -241,16 +252,6 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
                 peza: peza,
                 proxecto: proxecto,
                 audioService: widget.audioService,
-              ),
-              const SizedBox(height: 18),
-              _CuadriculaSeccions(
-                ui: ui,
-                lang: lang,
-                seccionActiva: _seccionActiva,
-                onSeleccionar: (clave) => setState(() {
-                  _seccionActiva = _seccionActiva == clave ? null : clave;
-                }),
-                onMostrarTodas: () => setState(() => _seccionActiva = null),
               ),
               const SizedBox(height: 16),
               if (_cursoId == 'curso_0_2')
@@ -412,61 +413,105 @@ class _CabeceraSeccion extends StatelessWidget {
                 paraAula: enAula,
                 onCambiar: onCambiarCurso,
               ),
-              Container(
-                key: const Key('estimulacion_mes_actual'),
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-                decoration: BoxDecoration(
-                  color: AppTheme.pageBg,
-                  borderRadius: BorderRadius.circular(999),
-                  border: Border.all(color: AppTheme.border),
-                ),
-                child: Text(
-                  '${ui.mesActual.resolve(lang)} $mes · ${mesInfo.nome.resolve(lang)}',
-                  style: const TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w800,
-                    color: AppTheme.textPrimary,
+              // O-20261201-5: el mes se cambia desde aquí. Antes había debajo
+              // una rejilla de diez botones (P9.3) que tapaba el asombro del
+              // mes y los cuatro caminos; ahora la lista se abre con un toque.
+              Material(
+                color: AppTheme.pageBg,
+                shape: const StadiumBorder(
+                    side: BorderSide(color: AppTheme.border)),
+                clipBehavior: Clip.antiAlias,
+                child: InkWell(
+                  key: const Key('estimulacion_mes_actual'),
+                  onTap: () => _abrirMeses(context),
+                  child: Padding(
+                    padding:
+                        const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Flexible(
+                          child: Text(
+                            '${ui.mesActual.resolve(lang)} $mes · ${mesInfo.nome.resolve(lang)}',
+                            style: const TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w800,
+                              color: AppTheme.textPrimary,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 4),
+                        Icon(Icons.expand_more_rounded,
+                            size: 20, color: context.acento),
+                      ],
+                    ),
                   ),
                 ),
               ),
             ],
           ),
-          const SizedBox(height: 14),
-          Text(
-            ui.mesesNav.resolve(lang).toUpperCase(),
-            style: const TextStyle(
-              fontSize: 12.5,
-              fontWeight: FontWeight.w800,
-              letterSpacing: 0.6,
-              color: AppTheme.textSecondary,
+        ],
+      ),
+    );
+  }
+
+  /// Los diez meses del curso, en una hoja que sube desde abajo.
+  void _abrirMeses(BuildContext context) {
+    showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      // Con letra grande los diez meses no caben: la hoja se desplaza.
+      isScrollControlled: true,
+      builder: (hoja) => SafeArea(
+        child: SingleChildScrollView(
+          child: Padding(
+            key: const Key('estimulacion_meses_folla'),
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  ui.mesesNav.resolve(lang).toUpperCase(),
+                  style: const TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 0.6,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: 10),
+                Wrap(
+                  spacing: 6,
+                  runSpacing: 6,
+                  children: [
+                    for (final m in ui.meses)
+                      ChoiceChip(
+                        key: ValueKey('estimulacion_mes_${m.mes}'),
+                        label: Text('${m.mes} · ${m.curto.resolve(lang)}'),
+                        selected: m.mes == mes,
+                        selectedColor: hoja.acentoTint,
+                        labelStyle: TextStyle(
+                          fontSize: 14,
+                          fontWeight:
+                              m.mes == mes ? FontWeight.w800 : FontWeight.w600,
+                          color:
+                              m.mes == mes ? hoja.acento : AppTheme.textPrimary,
+                        ),
+                        side: BorderSide(
+                          color: m.mes == mes ? hoja.acento : AppTheme.border,
+                        ),
+                        onSelected: (_) {
+                          Navigator.of(hoja).pop();
+                          onCambiarMes(m.mes);
+                        },
+                      ),
+                  ],
+                ),
+              ],
             ),
           ),
-          const SizedBox(height: 8),
-          Wrap(
-            spacing: 6,
-            runSpacing: 6,
-            children: [
-              for (final m in ui.meses)
-                ChoiceChip(
-                  key: ValueKey('estimulacion_mes_${m.mes}'),
-                  label: Text('${m.mes} · ${m.curto.resolve(lang)}'),
-                  selected: m.mes == mes,
-                  selectedColor: context.acentoTint,
-                  labelStyle: TextStyle(
-                    fontSize: 14,
-                    fontWeight:
-                        m.mes == mes ? FontWeight.w800 : FontWeight.w600,
-                    color: m.mes == mes ? context.acento : AppTheme.textPrimary,
-                  ),
-                  side: BorderSide(
-                    color: m.mes == mes ? context.acento : AppTheme.border,
-                  ),
-                  onSelected: (_) => onCambiarMes(m.mes),
-                ),
-            ],
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -902,54 +947,62 @@ class _CuadriculaSeccions extends StatelessWidget {
   final ValueChanged<String> onSeleccionar;
   final VoidCallback onMostrarTodas;
 
+  static Color _cor(String hex) =>
+      Color(int.parse('FF${hex.replaceFirst('#', '')}', radix: 16));
+
   Widget _celda(BuildContext context, SeccionUi s) {
     final seleccionada = seccionActiva == s.clave;
     final tituloTexto = '${s.numero}. ${s.titulo.resolve(lang)}';
+    final fondo = _cor(s.corFondo);
+    final acento = _cor(s.corAcento);
     return Semantics(
       button: true,
       selected: seleccionada,
       label: '$tituloTexto. ${ui.etiquetasSeccion.tocaAbrir.resolve(lang)}',
       child: Material(
-        color: seleccionada ? context.acentoTint : Colors.white,
+        color: fondo,
         borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        elevation: seleccionada ? 3 : 0,
+        shadowColor: acento.withAlpha(90),
         child: InkWell(
           key: ValueKey('estimulacion_seccion_card_${s.clave}'),
           borderRadius: BorderRadius.circular(AppTheme.radiusCard),
           onTap: () => onSeleccionar(s.clave),
           child: Container(
             constraints: const BoxConstraints(minHeight: 48),
-            padding: const EdgeInsets.all(12),
+            padding: const EdgeInsets.fromLTRB(14, 14, 14, 16),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(AppTheme.radiusCard),
               border: Border.all(
-                color: seleccionada ? context.acento : AppTheme.border,
-                width: seleccionada ? 2 : 1,
+                color: seleccionada ? acento : acento.withAlpha(70),
+                width: seleccionada ? 2.5 : 1.5,
               ),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     ClipRRect(
-                      borderRadius: BorderRadius.circular(12),
-                      child: LaminaEscena(clave: s.icono, ancho: 48),
+                      borderRadius: BorderRadius.circular(14),
+                      child: LaminaEscena(clave: s.icono, ancho: 58),
                     ),
                     const Spacer(),
                     Container(
                       constraints:
-                          const BoxConstraints(minWidth: 28, minHeight: 28),
+                          const BoxConstraints(minWidth: 30, minHeight: 30),
                       padding: const EdgeInsets.all(6),
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
-                        color: context.acento,
+                        color: acento,
                         shape: BoxShape.circle,
                       ),
                       child: Text(
                         s.numero,
                         style: const TextStyle(
                           fontFamily: AppTheme.fontTitulos,
-                          fontSize: 14,
+                          fontSize: 15,
                           fontWeight: FontWeight.w700,
                           height: 1.0,
                           color: Colors.white,
@@ -958,24 +1011,24 @@ class _CuadriculaSeccions extends StatelessWidget {
                     ),
                   ],
                 ),
-                const SizedBox(height: 10),
+                const SizedBox(height: 12),
                 Text(
                   tituloTexto,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontFamily: AppTheme.fontTitulos,
-                    fontSize: 15,
+                    fontSize: 16.5,
                     fontWeight: FontWeight.w700,
-                    color: AppTheme.textPrimary,
+                    color: acento,
                     height: 1.2,
                   ),
                 ),
-                const SizedBox(height: 4),
+                const SizedBox(height: 5),
                 Text(
                   s.resumo.resolve(lang),
                   style: const TextStyle(
                     fontSize: 14,
                     height: 1.35,
-                    color: AppTheme.textSecondary,
+                    color: AppTheme.textPrimary,
                   ),
                 ),
               ],

@@ -177,10 +177,17 @@ class SeccionUi {
   final LocalizedString subtituloCasa;
   final LocalizedString subtituloAula;
 
+  /// O-20261201-5: los colores de la tarjeta, los mismos del marco de su
+  /// icono, en «#RRGGBB».
+  final String corFondo;
+  final String corAcento;
+
   const SeccionUi({
     required this.clave,
     required this.numero,
     required this.icono,
+    this.corFondo = '#FFFFFF',
+    this.corAcento = '#B45309',
     required this.titulo,
     required this.resumo,
     required this.esperaAdulto,
@@ -192,6 +199,8 @@ class SeccionUi {
         clave: j['clave'] as String,
         numero: j['numero'] as String,
         icono: j['icono'] as String,
+        corFondo: (j['cor_fondo'] as String?) ?? '#FFFFFF',
+        corAcento: (j['cor_acento'] as String?) ?? '#B45309',
         titulo: LocalizedString.fromJson(j['titulo']),
         resumo: LocalizedString.fromJson(j['resumo']),
         esperaAdulto: LocalizedString.fromJson(j['espera_adulto']),
