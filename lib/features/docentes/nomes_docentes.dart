@@ -70,6 +70,28 @@ class NomesDocentes {
   static const estimulacionDi = LocalizedString(
       gl: 'Para a asemblea: a docente guía e o grupo responde.',
       es: 'Para la asamblea: la docente guía y el grupo responde.');
+
+  /// O-20261201-2: los tres botones grandes de Modo Aula → Hoy.
+  static const botonSesion45 =
+      LocalizedString(gl: 'Sesión de 45 min', es: 'Sesión de 45 min');
+  static const botonSesion45Di = LocalizedString(
+      gl: 'Cando hai tempo: acollida, conto, obradoiro e despedida.',
+      es: 'Cuando hay tiempo: acogida, cuento, taller y despedida.');
+  static const botonAsemblea =
+      LocalizedString(gl: 'Asemblea do día', es: 'Asamblea del día');
+  static const botonAsembleaDi = LocalizedString(
+      gl: 'Comezar a asemblea co grupo.',
+      es: 'Comenzar la asamblea con el grupo.');
+  static const botonLeccion =
+      LocalizedString(gl: 'Lección da semana', es: 'Lección de la semana');
+  static const botonLeccionDi = LocalizedString(
+      gl: 'As unidades, a lección e como falar.',
+      es: 'Las unidades, la lección y cómo hablar.');
+  static const botonProxecto =
+      LocalizedString(gl: 'Proxecto do mes', es: 'Proyecto del mes');
+  static const botonProxectoDi = LocalizedString(
+      gl: 'A canción, a rima, como falar e as palabras.',
+      es: 'La canción, la rima, cómo hablar y las palabras.');
   static const realidadeAumentada = LocalizedString(
       gl: 'Realidade aumentada con Lúa', es: 'Realidad aumentada con Lúa');
 

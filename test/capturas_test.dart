@@ -857,6 +857,31 @@ void main() {
       );
     });
 
+    // O-20261201-2: el Modo Aula en 3-4 años, entero, para comparar con
+    // Na casa (la captura de arriba es de 0-2).
+    testWidgets('na escola · hoxe 3-4 · $l', (tester) async {
+      await contidoDeHoxe(tester);
+      await tester.runAsync(() async {
+        await contenido.loadCalendarioDias(cursoId: 'curso_3_4');
+        await contenido.loadUnidadeDoMes('curso_3_4', 10);
+      });
+      await capturar(
+        tester,
+        'hoxe-docentes-3-4-$l',
+        HoxeDocentesScreen(
+          repository: contenido,
+          language: lang,
+          onLanguageChanged: (_) {},
+          cursoId: 'curso_3_4',
+          onCambiarCurso: (_) {},
+          audioService: MockOfflineAudioService(),
+          calendario: CalendarioStore(overrideDirectory: tmp.path),
+          agora: venres,
+        ),
+        tamano: const Size(412, 2600),
+      );
+    });
+
     testWidgets('na escola · recursos · $l', (tester) async {
       await contidoDeHoxe(tester);
       await capturar(

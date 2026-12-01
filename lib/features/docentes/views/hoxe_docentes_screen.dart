@@ -29,6 +29,7 @@ import '../../familias/widgets/selector_idade.dart';
 import '../../juega/widgets/aula_ciclo_panel.dart' show nomeDoMes;
 import '../../premios/premios_repository.dart';
 import '../../leccions/widgets/leccion_da_semana.dart';
+import '../../../core/brand/lamina_vector.dart';
 import '../../../core/brand/lua_valeria.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../criancas/xogo_lua.dart';
@@ -79,6 +80,10 @@ class HoxeDocentesScreen extends StatefulWidget {
 
 class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
   late DiaQueToca _toca = DiaQueToca.para(agora: widget.agora);
+
+  /// O-20261201-2: la lección de la semana (en 0-2, el proyecto del mes),
+  /// plegada dentro del tercer botón grande.
+  bool _leccionAberta = false;
   Cuento? _conto;
   DinamicaPedagogica? _dinamica;
   SteamUnit? _steam;
@@ -377,67 +382,26 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
               onCambiarCurso: widget.onCambiarCurso,
               compacta: true,
             ),
-            // O-20261119-7: el camino de los cinco días con el banner de la
-            // unidad, igual que en casa. Debajo sigue todo lo del aula. En
-            // 0-2 (ACOPROS) el proyecto del mes va primero y el camino debajo.
-            if (widget.cursoId != 'curso_0_2') ...[
-              const SizedBox(height: 10),
-              _CaminoDoAula(
-                cursoId: widget.cursoId,
-                toca: _toca,
-                language: lang,
-                audioService: widget.audioService,
-                agora: widget.agora,
-              ),
-            ],
-            // P11: lo primero, la lección de la semana del plan curricular,
-            // la misma que ven las familias.
-            const SizedBox(height: 12),
-            LeccionDaSemanaCargada(
+            // O-20261201-2 (lotes 1 y 2 elegidos por Frank): como en casa, el
+            // camino de los cinco días con Lúa arriba, en todas las edades
+            // (también en 0-2). Debajo, solo tres botones grandes; la lección
+            // de la semana (en 0-2, el proyecto del mes) va plegada dentro del
+            // tercero, entera. Antes (O-20261119-7) en 0-2 iba el proyecto
+            // primero y el camino debajo.
+            const SizedBox(height: 10),
+            _CaminoDoAula(
               cursoId: widget.cursoId,
-              mesCalendario: _toca.dia.mesCalendario,
-              semana: _toca.dia.semana,
-              dia: _toca.dia.dia,
+              toca: _toca,
               language: lang,
               audioService: widget.audioService,
-              enAula: true,
+              agora: widget.agora,
             ),
-            if (widget.cursoId == 'curso_0_2') ...[
-              const SizedBox(height: 10),
-              _CaminoDoAula(
-                cursoId: widget.cursoId,
-                toca: _toca,
-                language: lang,
-                audioService: widget.audioService,
-                agora: widget.agora,
-              ),
-            ],
-            // Sin número: los pasos 1-3 de la lección antigua ya no están.
-            Padding(
-              padding: const EdgeInsets.only(top: 22, bottom: 10),
-              child: Semantics(
-                header: true,
-                child: Text(
-                  isGl
-                      ? 'A sesión de 45 minutos, cando hai tempo: catro fases.'
-                      : 'La sesión de 45 minutos, cuando hay tiempo: cuatro fases.',
-                  style: const TextStyle(
-                    fontSize: 15.5,
-                    fontWeight: FontWeight.w700,
-                    color: AppTheme.textPrimary,
-                  ),
-                ),
-              ),
-            ),
-            FilaPaso(
+            const SizedBox(height: 16),
+            _BotonGrande(
               claveFila: const Key('paso_sesion45'),
-              icona: Icons.timer_rounded,
-              rotulo: isGl
-                  ? 'ACOLLIDA · CONTO · OBRADOIRO · DESPEDIDA'
-                  : 'ACOGIDA · CUENTO · TALLER · DESPEDIDA',
-              titulo: isGl
-                  ? 'Abrir a sesión deste mes'
-                  : 'Abrir la sesión de este mes',
+              lamina: 'ico_programacion',
+              titulo: NomesDocentes.botonSesion45.resolve(lang),
+              di: NomesDocentes.botonSesion45Di.resolve(lang),
               onTap: () => Navigator.of(context).push(RutaLua(
                 de: context,
                 builder: (_) => Sesion45Screen(
@@ -452,17 +416,44 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                 ),
               )),
             ),
-            // O-20261101-1 (aprobado por Frank): debajo de la lección, solo la
-            // sesión de 45 minutos y la asamblea del día; el resto del
-            // material, plegado al final.
-            if (grupo != null)
-              FilaPaso(
+            if (grupo != null) ...[
+              const SizedBox(height: 10),
+              _BotonGrande(
                 claveFila: const Key('paso_asemblea_do_dia'),
-                icona: Icons.groups_rounded,
-                rotulo: isGl ? 'ASEMBLEA DO DÍA' : 'ASAMBLEA DEL DÍA',
-                titulo: isGl ? 'Comezar a asemblea' : 'Comenzar la asamblea',
+                lamina: 'ico_asembleas',
+                titulo: NomesDocentes.botonAsemblea.resolve(lang),
+                di: NomesDocentes.botonAsembleaDi.resolve(lang),
                 onTap: () => _comezar(grupo),
               ),
+            ],
+            const SizedBox(height: 10),
+            _BotonGrande(
+              claveFila: const Key('paso_leccion_semana'),
+              lamina: 'ico_contos',
+              titulo: (widget.cursoId == 'curso_0_2'
+                      ? NomesDocentes.botonProxecto
+                      : NomesDocentes.botonLeccion)
+                  .resolve(lang),
+              di: (widget.cursoId == 'curso_0_2'
+                      ? NomesDocentes.botonProxectoDi
+                      : NomesDocentes.botonLeccionDi)
+                  .resolve(lang),
+              aberto: _leccionAberta,
+              onTap: () => setState(() => _leccionAberta = !_leccionAberta),
+            ),
+            if (_leccionAberta) ...[
+              const SizedBox(height: 10),
+              LeccionDaSemanaCargada(
+                key: const Key('hoxe_aula_leccion_aberta'),
+                cursoId: widget.cursoId,
+                mesCalendario: _toca.dia.mesCalendario,
+                semana: _toca.dia.semana,
+                dia: _toca.dia.dia,
+                language: lang,
+                audioService: widget.audioService,
+                enAula: true,
+              ),
+            ],
             const SizedBox(height: 18),
             Material(
               color: Colors.white,
@@ -1018,4 +1009,92 @@ class _CaminoDoAula extends StatelessWidget {
           );
         },
       );
+}
+
+/// O-20261201-2: un botón grande de Modo Aula → Hoy, con su lámina propia
+/// (la familia de ico_estimulacion), el nombre y una línea de qué hay dentro.
+/// Con [aberto] no es null, se pliega y despliega en vez de abrir otra pantalla.
+class _BotonGrande extends StatelessWidget {
+  const _BotonGrande({
+    required this.claveFila,
+    required this.lamina,
+    required this.titulo,
+    required this.di,
+    required this.onTap,
+    this.aberto,
+  });
+
+  final Key claveFila;
+  final String lamina;
+  final String titulo;
+  final String di;
+  final VoidCallback onTap;
+  final bool? aberto;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      key: claveFila,
+      color: AppTheme.card,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        side: BorderSide(
+          color: aberto == true ? context.acento : AppTheme.border,
+          width: aberto == true ? 1.5 : 1,
+        ),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+          child: Row(
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: LaminaEscena(clave: lamina, ancho: 56),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      titulo,
+                      style: const TextStyle(
+                        fontFamily: AppTheme.fontTitulos,
+                        fontSize: 19,
+                        fontWeight: FontWeight.w700,
+                        color: AppTheme.textPrimary,
+                        height: 1.2,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      di,
+                      style: const TextStyle(
+                        fontSize: 14.5,
+                        color: AppTheme.textSecondary,
+                        height: 1.35,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 8),
+              Icon(
+                aberto == null
+                    ? Icons.chevron_right_rounded
+                    : (aberto!
+                        ? Icons.expand_less_rounded
+                        : Icons.expand_more_rounded),
+                color: context.acento,
+                size: 28,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
 }

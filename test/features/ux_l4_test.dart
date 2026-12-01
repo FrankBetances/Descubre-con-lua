@@ -82,14 +82,27 @@ void main() {
       expect(texto(tester, 'hoxe_aula_data'),
           gl ? 'VENRES, 2 DE OUTUBRO' : 'VIERNES, 2 DE OCTUBRE');
 
-      // O-20261109-4 (ACOPROS): en 0-2 no hay gramática; arriba, el
-      // proyecto del mes, que empieza antes de la barra de pestañas.
+      // O-20261201-2 (lote 1, elegido por Frank): en 0-2, como en casa, el
+      // camino de los cinco días va arriba, antes de la barra de pestañas, y
+      // el proyecto del mes (O-20261109-4, sin gramática) va plegado en
+      // «Proxecto do mes», entero a un toque.
       expect(find.byKey(const Key('leccion_ruta_gramatica')), findsNothing);
-      final cabeceira = find.byKey(const Key('proxecto_0_2'));
-      expect(cabeceira, findsOneWidget);
       final barra = tester.getRect(find.byType(NavigationBar));
-      expect(tester.getRect(cabeceira).top, lessThan(barra.top),
-          reason: 'O proxecto queda baixo a barra de pestanas');
+      final camino = find.byKey(const Key('aula_camino'));
+      expect(camino, findsOneWidget);
+      expect(tester.getRect(camino).top, lessThan(barra.top),
+          reason: 'O camiño queda baixo a barra de pestanas');
+      final cabeceira = find.byKey(const Key('proxecto_0_2'));
+      expect(cabeceira, findsNothing, reason: 'o proxecto vai pregado');
+      final botonProxecto = find.byKey(const Key('paso_leccion_semana'));
+      await tester.scrollUntilVisible(botonProxecto, 300,
+          scrollable: find.byType(Scrollable).first);
+      await tester.tap(botonProxecto);
+      await Pasarela.asentar(tester);
+      expect(cabeceira, findsOneWidget);
+      expect(tester.getTopLeft(cabeceira).dy,
+          greaterThan(tester.getTopLeft(botonProxecto).dy),
+          reason: 'o proxecto ábrese debaixo do seu botón');
 
       // La asamblea sigue, en el material complementario.
       // O-20261101-1: el material del día va plegado al final.
@@ -179,11 +192,68 @@ void main() {
       expect(sesion.audiencia, SteamAudiencia.aula);
     });
 
+    // O-20261201-2 (lote 2, elegido por Frank): debajo del camino, tres
+    // botones grandes en este orden; la lección va plegada en el tercero.
+    testWidgets(
+        'O-20261201-2 · tres botóns grandes baixo o camiño (${lang.code})',
+        (tester) async {
+      await abrir(tester, portal(lang, venres));
+      for (final curso in ['curso_0_2', 'curso_3_4']) {
+        if (curso != 'curso_0_2') {
+          await tester.tap(find.byKey(const ValueKey('selector_idade')));
+          await tester.pumpAndSettle();
+          await tester.tap(find.byKey(ValueKey('idade_$curso')));
+          await Pasarela.asentar(tester);
+        }
+        final camino = find.byKey(const Key('aula_camino'));
+        final sesion = find.byKey(const Key('paso_sesion45'));
+        final asemblea = find.byKey(const Key('paso_asemblea_do_dia'));
+        final leccion = find.byKey(const Key('paso_leccion_semana'));
+        final mais = find.byKey(const Key('hoxe_aula_complementario'));
+        await tester.scrollUntilVisible(mais, 300,
+            scrollable: find.byType(Scrollable).first);
+        await tester.pumpAndSettle();
+        double y(Finder f) => tester.getTopLeft(f).dy;
+        expect(camino, findsOneWidget, reason: curso);
+        expect(y(camino), lessThan(y(sesion)), reason: curso);
+        expect(y(sesion), lessThan(y(asemblea)), reason: curso);
+        expect(y(asemblea), lessThan(y(leccion)), reason: curso);
+        expect(y(leccion), lessThan(y(mais)), reason: curso);
+        expect(find.byKey(const Key('hoxe_aula_leccion_aberta')), findsNothing,
+            reason: '$curso: a lección vai pregada');
+        await tester.tap(leccion);
+        await Pasarela.asentar(tester);
+        final aberta = find.byKey(const Key('hoxe_aula_leccion_aberta'));
+        expect(aberta, findsOneWidget, reason: curso);
+        expect(
+            find.descendant(
+                of: aberta,
+                matching: find.byKey(Key(curso == 'curso_0_2'
+                    ? 'proxecto_0_2'
+                    : 'leccion_ruta_gramatica'))),
+            findsOneWidget,
+            reason: '$curso: dentro está a lección enteira');
+        await tester.tap(leccion);
+        await Pasarela.asentar(tester);
+        tester
+            .state<ScrollableState>(find.byType(Scrollable).first)
+            .position
+            .jumpTo(0);
+        await tester.pumpAndSettle();
+      }
+    });
+
     testWidgets('fin de semana: a lección da semana (${lang.code})',
         (tester) async {
       await abrir(tester, portal(lang, domingo));
       expect(texto(tester, 'hoxe_aula_titulo'),
           gl ? 'A lección desta semana' : 'La lección de esta semana');
+      // O-20261201-2: el proyecto, plegado en su botón grande.
+      final botonProxecto = find.byKey(const Key('paso_leccion_semana'));
+      await tester.scrollUntilVisible(botonProxecto, 300,
+          scrollable: find.byType(Scrollable).first);
+      await tester.tap(botonProxecto);
+      await Pasarela.asentar(tester);
       expect(find.byKey(const Key('proxecto_0_2')), findsOneWidget);
     });
 
