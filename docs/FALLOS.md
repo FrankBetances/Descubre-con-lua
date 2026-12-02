@@ -235,3 +235,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code verificó la disposición (qué va antes de qué) y no el recorrido de Frank (tocar y ver el contenido), contra la regla 1d.
 - Guarda: test/features/estimulacion_test.dart (grupo «O-20261202-2 · cada camiño entra no seu contido»: en gl y es, Na casa y Modo Aula, tocar cada una de las cuatro tarjetas abre su pantalla y el contenido de la sección empieza dentro de la pantalla; en rojo con la pantalla anterior), tools/check_toques_probados.py (pre-push y tools/gates.sh: falla si un elemento tocable añadido o cambiado no tiene un test que lo pulse; en rojo sin el test de las tarjetas) y CLAUDE.md (regla 1d: «Lo que se toca se prueba tocándolo»)
 
+## F-20261202-3 · Lo terminado y en verde se quedó en la rama esperando a Frank
+- Qué pasó: el arreglo de las cuatro tarjetas pasó el CI en verde en la rama, pero el entorno bloqueó el push a main porque en ese mensaje Frank no había escrito «mergea y push al main». Claude Code se paró y le pidió la frase, en lugar de dejar resuelta la autorización para siempre, y ya le había pasado una vez el mismo día. Frank volvió esperando todo hecho. Lo hizo Claude Code.
+- Causa raíz: la autorización de Frank para subir a main se daba orden a orden en el chat; no estaba escrita como regla permanente, ni había un paso único que llevara lo terminado hasta main con su CI en verde.
+- Guarda: tools/subir_a_main.sh (un solo comando: comprueba el CI en verde del commit en la rama, sube a main sin reescribir nada y espera el CI de main, relanzándolo una vez si se cancela por tiempo) y CLAUDE.md (R-MAIN: lo terminado y en verde se sube a main sin preguntar; si el entorno lo bloquea, Frank recibe la regla de permiso exacta en la primera línea)
+

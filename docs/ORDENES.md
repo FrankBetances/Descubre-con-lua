@@ -823,3 +823,15 @@ Reparto: Claude Code.
 - [x] Una regla y una guarda automática para que no vuelva a pasar · evidencia: CLAUDE.md (regla 1d: «Lo que se toca se prueba tocándolo») y tools/check_toques_probados.py (en el pre-push y en tools/gates.sh; en rojo sin el test de las tarjetas)
 - [ ] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
 
+## O-20261202-3 · Lo terminado y en verde llega a main solo, sin que Frank tenga que pedirlo
+Estado: cumplida
+> (02/12/2026) «Me cago en tus muertos joder, me fui esperando que cuando volviera ya estaría todo hecho y me encuentro con esta mierda joder, desde el maldito principio te dije que sería en automático y que lo quería todo hecho desde el principio y me estás dando un dolor de cabeza»
+> (02/12/2026) «Pero cómo es posible que no estuviera antes esto es un error muy grave de tu parte, tienes que arreglarlo en las reglas y en todo esto no puede volver a pasar nunca más, llevo desde ayer diciendo lo mismo con todos los malditos errores»
+> (02/12/2026) «mergea todo a la fuerza ahora con todos los malditos cambios no quiero nunca mas este maldito problema»
+Fuente: CLAUDE.md (regla 1d: «no está cumplida mientras viva en una rama») y el push a main bloqueado el 02/12/2026 tras el CI en verde del commit 61623b9d
+Reparto: Claude Code.
+
+- [x] CLAUDE.md lleva la regla, con las palabras de Frank: lo terminado con su CI en verde en la rama se sube a main sin preguntar · evidencia: CLAUDE.md (R-FRANK, regla 8: R-MAIN, con las palabras de Frank del 02/12/2026)
+- [x] Un solo comando lo hace entero: comprueba el CI en verde de la rama para ese commit, sube a main sin reescribir nada y espera el CI de main · evidencia: tools/subir_a_main.sh (se para si el run de la rama no está en verde o si main tiene commits que la rama no tiene; relanza una vez un run de main cancelado por tiempo)
+- [x] El fallo, en docs/FALLOS.md con su guarda · evidencia: docs/FALLOS.md (F-20261202-3) y tools/check_fallos.py
+
