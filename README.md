@@ -119,7 +119,8 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
 - **Estimulación del lenguaje y el pensamiento** — arriba de Hoy, en casa y en
   el Modo Aula. El eje es el STEAM del mes y el **asombro cotidiano**. Cada mes y
   cada edad, de 0-2 a 5-6 años, empieza por **cuatro caminos**, que salen del
-  mismo momento de asombro: **Imitación** (el gesto, la cara y el sonido, con el
+  mismo momento de asombro y se abren con un toque, cada uno en su pantalla:
+  **Imitación** (el gesto, la cara y el sonido, con el
   modelo del adulto y el espejo con Lúa), **Comunicación expresiva** (palabras
   que crecen desde lo que acaba de pasar), **Comunicación receptiva** (escuchar
   el par de palabras, señalar y responder con el cuerpo) y **Juego simbólico**

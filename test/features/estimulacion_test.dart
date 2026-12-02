@@ -641,7 +641,8 @@ void main() {
                 findsOneWidget,
               );
 
-              // Abrir unha sección illa esa vista; volver mostra as 4.
+              // O-20261202-2: tocar un camino entra en su contenido, en su
+              // pantalla; al volver siguen las cuatro.
               final btnSimb = find.byKey(
                 const ValueKey('estimulacion_seccion_card_simbolico'),
               );
@@ -649,20 +650,17 @@ void main() {
               await tester.pumpAndSettle();
               await tester.tap(btnSimb);
               await tester.pumpAndSettle();
-
+              final pantalla = find.byKey(
+                  const ValueKey('estimulacion_seccion_pantalla_simbolico'));
+              expect(pantalla, findsOneWidget);
               expect(
-                find.byKey(const ValueKey('seccion_estimulacion_simbolico')),
+                find.descendant(
+                    of: pantalla,
+                    matching: find.byKey(
+                        const ValueKey('seccion_estimulacion_simbolico'))),
                 findsOneWidget,
               );
-              expect(
-                find.byKey(const ValueKey('seccion_estimulacion_imitacion')),
-                findsNothing,
-              );
-              final btnTodas =
-                  find.byKey(const Key('estimulacion_todas_seccions'));
-              expect(btnTodas, findsOneWidget);
-              await tester.ensureVisible(btnTodas);
-              await tester.tap(btnTodas);
+              tester.state<NavigatorState>(find.byType(Navigator).first).pop();
               await tester.pumpAndSettle();
               expect(
                 find.byKey(const ValueKey('seccion_estimulacion_imitacion')),
@@ -936,6 +934,97 @@ void main() {
           expect(tester.getTopLeft(banner).dy,
               greaterThan(tester.getTopLeft(camino).dy),
               reason: 'o asombro do mes vai despois dos catro camiños');
+        });
+      }
+    }
+  });
+
+  // F-20261202-2 (O-20261202-2): cada tarjeta de los cuatro caminos entra en
+  // su contenido; tocarla no puede quedarse en marcarla.
+  group('O-20261202-2 · cada camiño entra no seu contido', () {
+    setUpAll(Pasarela.cargarFontes);
+    // Si la pantalla se abre con una sección elegida (initialSeccion), el
+    // botón «Todas las secciones» vuelve a mostrar las cuatro.
+    testWidgets('initialSeccion e «todas as seccións» volve ás catro',
+        (tester) async {
+      final audio = MockOfflineAudioService();
+      addTearDown(audio.dispose);
+      await tester.pumpWidget(MaterialApp(
+        theme: AppTheme.lightTheme,
+        home: EstimulacionScreen(
+          language: AppLanguage.es,
+          onLanguageChanged: (_) {},
+          audioService: audio,
+          initialCursoId: 'curso_3_4',
+          initialMes: 1,
+          initialSeccion: 'simbolico',
+        ),
+      ));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('seccion_estimulacion_imitacion')),
+          findsNothing);
+      final todas = find.byKey(const Key('estimulacion_todas_seccions'));
+      await tester.ensureVisible(todas);
+      await tester.pumpAndSettle();
+      await tester.tap(todas);
+      await tester.pumpAndSettle();
+      for (final clave in [
+        'imitacion',
+        'expresiva',
+        'receptiva',
+        'simbolico'
+      ]) {
+        expect(
+            find.byKey(ValueKey('seccion_estimulacion_$clave')), findsOneWidget,
+            reason: clave);
+      }
+    });
+    for (final lang in AppLanguage.deInterfaz) {
+      for (final enAula in [false, true]) {
+        testWidgets(
+            '${lang.code} · ${enAula ? "Modo Aula" : "Na casa"}: as catro tarxetas abren a súa sección',
+            (tester) async {
+          tester.view.physicalSize = const Size(360, 780);
+          tester.view.devicePixelRatio = 1.0;
+          addTearDown(tester.view.reset);
+          final audio = MockOfflineAudioService();
+          addTearDown(audio.dispose);
+          await tester.pumpWidget(MaterialApp(
+            theme: AppTheme.lightTheme,
+            home: EstimulacionScreen(
+              language: lang,
+              onLanguageChanged: (_) {},
+              audioService: audio,
+              initialCursoId: 'curso_3_4',
+              initialMes: 1,
+              enAula: enAula,
+            ),
+          ));
+          await tester.pumpAndSettle();
+          for (final clave in [
+            'imitacion',
+            'expresiva',
+            'receptiva',
+            'simbolico'
+          ]) {
+            final tarxeta =
+                find.byKey(ValueKey('estimulacion_seccion_card_$clave'));
+            await tester.ensureVisible(tarxeta);
+            await tester.pumpAndSettle();
+            await tester.tap(tarxeta);
+            await tester.pumpAndSettle();
+            final pantalla =
+                find.byKey(ValueKey('estimulacion_seccion_pantalla_$clave'));
+            expect(pantalla, findsOneWidget, reason: '$clave non abre nada');
+            final contido = find.descendant(
+                of: pantalla,
+                matching: find.byKey(ValueKey('seccion_estimulacion_$clave')));
+            expect(contido, findsOneWidget, reason: clave);
+            expect(tester.getTopLeft(contido).dy, lessThan(780 - 200),
+                reason: '$clave: o contido vese ao entrar');
+            tester.state<NavigatorState>(find.byType(Navigator).first).pop();
+            await tester.pumpAndSettle();
+          }
         });
       }
     }

@@ -200,6 +200,8 @@ run_gate "what each order takes as known comes from the course" \
 run_gate "voice corpus in sync" python3 tools/export_voice_corpus.py --check
 # F-20261202-1: ningún paso del CI puede colgarse sin límite de tiempo.
 run_gate "every CI job and network step has a time limit" python3 tools/check_ci_timeouts.py
+# F-20261202-2: lo que se toca se prueba tocándolo (CLAUDE.md, regla 1d).
+run_gate "every changed tappable has a test that taps it" python3 tools/check_toques_probados.py
 run_gate "declared tempo matches the pulse track" python3 tools/check_pulse_bpm.py
 run_gate "one steady pulse per bar, in both languages" python3 tools/check_pulse_markers.py
 run_gate "every locution has a recording" python3 tools/check_voice_coverage.py

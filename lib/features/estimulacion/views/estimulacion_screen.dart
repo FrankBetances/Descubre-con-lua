@@ -175,29 +175,53 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
               if (s.clave == _seccionActiva) s,
           ];
 
+    Widget tarxetaSeccion(SeccionUi s) => _TarxetaSeccionCompleta(
+          key: ValueKey('seccion_estimulacion_${s.clave}'),
+          ui: ui,
+          seccion: s,
+          bloqueAsombro: entradaAsombro?.seccions[s.clave],
+          steam: steamExp,
+          peza: peza,
+          proxecto: proxecto,
+          pezaXogo: pezaXogo,
+          arPlan: _arPlan,
+          arEscena: arEscena,
+          arFacial: arFacial,
+          lang: lang,
+          enAula: enAula,
+          cursoId: _cursoId,
+          mes: _mes,
+          audioService: widget.audioService,
+          onLanguageChanged: _cambiarLingua,
+        );
+
+    // O-20261202-2 (F-20261202-2): tocar un camino ENTRA en su contenido, en
+    // una pantalla propia. Antes solo lo marcaba y el contenido aparecía muy
+    // abajo, fuera de la vista: parecía que la tarjeta no hacía nada.
+    void abrirSeccion(SeccionUi s) => Navigator.of(context).push(RutaLua(
+          de: context,
+          builder: (_) => Scaffold(
+            backgroundColor: AppTheme.pageBg,
+            appBar: Cabecera(
+              titulo: '${s.numero}. ${s.titulo.resolve(lang)}',
+              language: lang,
+              onLanguageChanged: _cambiarLingua,
+            ),
+            body: SafeArea(
+              child: SingleChildScrollView(
+                key: ValueKey('estimulacion_seccion_pantalla_${s.clave}'),
+                padding: const EdgeInsets.fromLTRB(16, 14, 16, 32),
+                child: tarxetaSeccion(s),
+              ),
+            ),
+          ),
+        ));
+
     Widget corpoSeccions() => Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             for (final s in seccionsMostrar) ...[
-              _TarxetaSeccionCompleta(
-                key: ValueKey('seccion_estimulacion_${s.clave}'),
-                ui: ui,
-                seccion: s,
-                bloqueAsombro: entradaAsombro?.seccions[s.clave],
-                steam: steamExp,
-                peza: peza,
-                proxecto: proxecto,
-                pezaXogo: pezaXogo,
-                arPlan: _arPlan,
-                arEscena: arEscena,
-                arFacial: arFacial,
-                lang: lang,
-                enAula: enAula,
-                cursoId: _cursoId,
-                mes: _mes,
-                audioService: widget.audioService,
-                onLanguageChanged: _cambiarLingua,
-              ),
+              tarxetaSeccion(s),
               const SizedBox(height: 14),
             ],
           ],
@@ -235,9 +259,8 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
                 ui: ui,
                 lang: lang,
                 seccionActiva: _seccionActiva,
-                onSeleccionar: (clave) => setState(() {
-                  _seccionActiva = _seccionActiva == clave ? null : clave;
-                }),
+                onSeleccionar: (clave) => abrirSeccion(
+                    ui.seccions.firstWhere((s) => s.clave == clave)),
                 onMostrarTodas: () => setState(() => _seccionActiva = null),
               ),
               const SizedBox(height: 18),

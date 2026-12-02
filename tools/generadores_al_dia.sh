@@ -14,7 +14,8 @@ for c in "tools/gen_gramatica.py --check" "tools/gen_acopros_0_2.py --check" \
          "tools/export_voice_corpus.py --check" \
          "tools/check_prompt_unico.py" "tools/check_prompt_vigente.py" \
          "tools/check_ordenes.py" "tools/check_fallos.py" \
-         "tools/check_registro_commits.py" "tools/check_ci_timeouts.py"; do
+         "tools/check_registro_commits.py" "tools/check_ci_timeouts.py" \
+         "tools/check_toques_probados.py"; do
   if python3 $c >/dev/null 2>&1; then echo "OK    $c"
   else echo "ROJO  $c"; fallos=$((fallos+1)); fi
 done

@@ -812,3 +812,14 @@ Reparto: Claude Code, sin preguntar a Frank.
 - [x] El paquete de voz se comprueba entero (grabaciones del repositorio = grabaciones del AAB) y el tamaño de descarga se mide · evidencia: .github/workflows/ci.yml (paso «Comprobar el paquete de voz y el tamaño de descarga», que sale con error si las grabaciones de assets/voice_pack no son las del AAB y después mide la descarga con bundletool: en verde en el run 46821131792 de la rama, 3 minutos con el AAB, y en el 46826218595 de main, 1 minuto)
 - [x] Mergeado en main con su run de Gates en verde a la primera, sin relanzar a mano · evidencia: .github/workflows/ci.yml (run 46826218595 de Gates en main e1df5ed8, intento 1, en verde: gates, AAB firmado, paquete de voz, APK de pruebas y APK de release)
 
+## O-20261202-2 · Cada uno de los cuatro caminos entra en su contenido
+Estado: abierta
+> (02/12/2026) «Vamos a ver, acabo de revisar la actualización, y efectivamente quitaste lo que te pedí, pero cómo es posible que hay cuatro tarjetas que no sirven para nada, porque cuando las selecciono no hacen nada, debería entrar al contenido, no? Una selección por seleccionar es una tontería, como es posible que hayas hecho eso, si te pido la maldita tarjetas es para que se pueda acceder a través de esas malditas tarjetas. joder, me has hecho perder tiempo y dinero y eso es inconcebible y está totalmente prohibido y lo sabes, me acabas de llevar la contraria a propósito y romper todos los límites que tenemos con las reglas de trabajo»
+Fuente: lib/features/estimulacion/views/estimulacion_screen.dart (onSeleccionar de _CuadriculaSeccions: solo marcaba la tarjeta y filtraba el contenido, que tras O-20261201-5 quedaba debajo de la tarjeta del asombro, fuera de la vista)
+Reparto: Claude Code.
+
+> (02/12/2026) «En qué corrección vas a hacer tú en las reglas o en el Hook para que esto no vuelva a pasar nunca más?»
+- [x] En Estimulación (Na casa y Modo Aula, gl y es), tocar cada uno de los cuatro caminos abre una pantalla con el contenido completo de esa sección, visible sin desplazar; test que falla con la pantalla anterior · evidencia: test/features/estimulacion_test.dart («O-20261202-2 · cada camiño entra no seu contido»: las cuatro tarjetas en gl y es, Na casa y Modo Aula; 4 de 4 en rojo con la pantalla anterior) y docs/capturas/estimulacion-xogo-simbolico-es.png
+- [x] Una regla y una guarda automática para que no vuelva a pasar · evidencia: CLAUDE.md (regla 1d: «Lo que se toca se prueba tocándolo») y tools/check_toques_probados.py (en el pre-push y en tools/gates.sh; en rojo sin el test de las tarjetas)
+- [ ] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
+

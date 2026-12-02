@@ -345,6 +345,8 @@ Dos avisos de lo que ahí NO es real: el arrastre con ratón no mueve un `PageVi
 
 **Si la orden nombra un elemento, va en TODOS los modos donde ese elemento pinta.** Enumera los modos —aula de 1.º ciclo, aula de 2.º ciclo, Academy— y di en cuál está y en cuál no.
 
+**Lo que se toca se prueba tocándolo.** Todo elemento nuevo o cambiado que responde a un toque —tarjeta, botón, chip— lleva un test que lo toca y exige que su destino aparezca en pantalla: la pantalla que abre o el contenido que enseña, dentro de la vista. Que se marque, cambie de color o filtre algo fuera de la vista no cuenta. Lo comprueba `tools/check_toques_probados.py` en el pre-push. Coste propio (F-20261202-2): las cuatro tarjetas de los caminos de Estimulación solo se marcaban al tocarlas y su contenido quedaba fuera de la pantalla; Frank: «una selección por seleccionar es una tontería».
+
 **Un botón que lleva a una pantalla no es esa pantalla.** «Pon el calendario aquí» no se cumple poniendo un enlace al calendario.
 
 **Y no está cumplida mientras viva en una rama.** Frank compila `main`. Si el cambio es de disposición y no se ha visto en aparato, se mergea igual y se dice con esas palabras que no se ha visto; retenerlo es incumplir la orden, no protegerla.
