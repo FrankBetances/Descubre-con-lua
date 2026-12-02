@@ -813,7 +813,7 @@ Reparto: Claude Code, sin preguntar a Frank.
 - [x] Mergeado en main con su run de Gates en verde a la primera, sin relanzar a mano · evidencia: .github/workflows/ci.yml (run 46826218595 de Gates en main e1df5ed8, intento 1, en verde: gates, AAB firmado, paquete de voz, APK de pruebas y APK de release)
 
 ## O-20261202-2 · Cada uno de los cuatro caminos entra en su contenido
-Estado: abierta
+Estado: cumplida
 > (02/12/2026) «Vamos a ver, acabo de revisar la actualización, y efectivamente quitaste lo que te pedí, pero cómo es posible que hay cuatro tarjetas que no sirven para nada, porque cuando las selecciono no hacen nada, debería entrar al contenido, no? Una selección por seleccionar es una tontería, como es posible que hayas hecho eso, si te pido la maldita tarjetas es para que se pueda acceder a través de esas malditas tarjetas. joder, me has hecho perder tiempo y dinero y eso es inconcebible y está totalmente prohibido y lo sabes, me acabas de llevar la contraria a propósito y romper todos los límites que tenemos con las reglas de trabajo»
 Fuente: lib/features/estimulacion/views/estimulacion_screen.dart (onSeleccionar de _CuadriculaSeccions: solo marcaba la tarjeta y filtraba el contenido, que tras O-20261201-5 quedaba debajo de la tarjeta del asombro, fuera de la vista)
 Reparto: Claude Code.
@@ -824,7 +824,7 @@ Reparto: Claude Code.
 > (02/12/2026) «Manda la orden ahora si se reinicia ceniza me da igual quiero que todo se arregle. Ahora mándalo ahora lo ordeno yo»
 > (02/12/2026) «Yo no quiero dos yo quiero uno solo se manda todo ya se manda todo ya no quiero nada se acabó todo quiero todo arreglado ya»
 Decisión (02/12/2026): un solo run en main; el de 61623b9d, cancelado. El de 8d4d14aa cayó por una descarga corrupta del NDK (F-20261202-4), arreglada en el CI.
-- [ ] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
+- [x] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia: test/capturas_test.dart (134 capturas en verde) y .github/workflows/ci.yml (run 46907324977 de Gates en main ee8a6d1b, intento 1, en verde, con el APK y el AAB firmados)
 
 ## O-20261202-3 · Lo terminado y en verde llega a main solo, sin que Frank tenga que pedirlo
 Estado: cumplida
