@@ -240,3 +240,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: la autorización de Frank para subir a main se daba orden a orden en el chat; no estaba escrita como regla permanente, ni había un paso único que llevara lo terminado hasta main con su CI en verde.
 - Guarda: tools/subir_a_main.sh (un solo comando: comprueba el CI en verde del commit en la rama, sube a main sin reescribir nada y espera el CI de main, relanzándolo una vez si se cancela por tiempo) y CLAUDE.md (R-MAIN: lo terminado y en verde se sube a main sin preguntar; si el entorno lo bloquea, Frank recibe la regla de permiso exacta en la primera línea)
 
+## F-20261202-4 · Los gates de main cayeron por una descarga corrupta del NDK de Android
+- Qué pasó: en el run 46897372284 de main (commit 8d4d14aa), al compilar el APK de release, Gradle descargó el NDK 28.2.13676358 y la descarga llegó corrupta («Error reading Zip content from a SeekableByteChannel»); fallaron «release APK builds» y, por arrastre, el de los permisos. El código no tenía nada mal. Es la misma familia que F-20261202-1: una descarga de red dentro del CI sin reintento. Claude Code blindó la descarga de bundletool y no miró las demás descargas del CI.
+- Causa raíz: el NDK lo descargaba Gradle en mitad de la compilación, sin reintento ni límite; check_ci_timeouts solo vigilaba curl, wget, apt-get y java -jar, no sdkmanager.
+- Guarda: .github/workflows/ci.yml (paso «Instalar el NDK (con reintentos)», antes de los gates: tres intentos con límite y la copia a medias quitada entre intentos) y tools/check_ci_timeouts.py (ahora también falla si un paso con sdkmanager no tiene límite de tiempo)
+

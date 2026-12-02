@@ -22,7 +22,8 @@ from pathlib import Path
 import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
-RED = re.compile(r"\b(curl|wget|apt-get|java\s+-jar)\b")
+# F-20261202-4: sdkmanager también descarga (el NDK llegó corrupto).
+RED = re.compile(r"\b(curl|wget|apt-get|java\s+-jar|sdkmanager)\b")
 
 
 def main() -> int:

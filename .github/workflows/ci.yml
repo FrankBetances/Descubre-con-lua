@@ -164,6 +164,29 @@ jobs:
           sudo apt-get -o Acquire::Retries=3 update -qq
           sudo apt-get -o Acquire::Retries=3 install -y -qq ffmpeg
 
+      # F-20261202-4: Gradle descargaba el NDK en mitad de la compilación del
+      # APK, sin reintento, y una descarga corrupta («Error reading Zip
+      # content») tumbó los gates de main. Se instala aquí, antes, con tres
+      # intentos; si una copia queda a medias, se quita y se vuelve a bajar.
+      # La versión es la que pide `flutter.ndkVersion` en Flutter 3.47.9.
+      - name: Instalar el NDK (con reintentos)
+        timeout-minutes: 20
+        run: |
+          ndk=28.2.13676358
+          dir="$ANDROID_HOME/ndk/$ndk"
+          for intento in 1 2 3; do
+            if yes | timeout 600 sdkmanager --install "ndk;$ndk" > /dev/null \
+                && [ -f "$dir/source.properties" ]; then
+              echo "NDK $ndk instalado (intento $intento)."
+              exit 0
+            fi
+            echo "Intento $intento fallido; se quita la copia a medias y se reintenta."
+            rm -rf "$dir"
+            timeout 15 tail -f /dev/null || true
+          done
+          echo "::error::No se pudo instalar el NDK $ndk en tres intentos."
+          exit 1
+
       - name: flutter pub get
         run: flutter pub get
 

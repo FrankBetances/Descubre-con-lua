@@ -821,6 +821,9 @@ Reparto: Claude Code.
 > (02/12/2026) «En qué corrección vas a hacer tú en las reglas o en el Hook para que esto no vuelva a pasar nunca más?»
 - [x] En Estimulación (Na casa y Modo Aula, gl y es), tocar cada uno de los cuatro caminos abre una pantalla con el contenido completo de esa sección, visible sin desplazar; test que falla con la pantalla anterior · evidencia: test/features/estimulacion_test.dart («O-20261202-2 · cada camiño entra no seu contido»: las cuatro tarjetas en gl y es, Na casa y Modo Aula; 4 de 4 en rojo con la pantalla anterior) y docs/capturas/estimulacion-xogo-simbolico-es.png
 - [x] Una regla y una guarda automática para que no vuelva a pasar · evidencia: CLAUDE.md (regla 1d: «Lo que se toca se prueba tocándolo») y tools/check_toques_probados.py (en el pre-push y en tools/gates.sh; en rojo sin el test de las tarjetas)
+> (02/12/2026) «Manda la orden ahora si se reinicia ceniza me da igual quiero que todo se arregle. Ahora mándalo ahora lo ordeno yo»
+> (02/12/2026) «Yo no quiero dos yo quiero uno solo se manda todo ya se manda todo ya no quiero nada se acabó todo quiero todo arreglado ya»
+Decisión (02/12/2026): un solo run en main; el de 61623b9d, cancelado. El de 8d4d14aa cayó por una descarga corrupta del NDK (F-20261202-4), arreglada en el CI.
 - [ ] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
 
 ## O-20261202-3 · Lo terminado y en verde llega a main solo, sin que Frank tenga que pedirlo
