@@ -28,6 +28,7 @@ concurrency:
 jobs:
   comprobar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15  # F-20261202-1: ningún job sin techo.
     steps:
       - uses: actions/checkout@v4
 

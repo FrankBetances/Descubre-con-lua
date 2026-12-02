@@ -198,6 +198,8 @@ run_gate "every weekly story carries its week's 20 English words" \
 run_gate "what each order takes as known comes from the course" \
   python3 tools/xera_ponte_ao_dia.py --check
 run_gate "voice corpus in sync" python3 tools/export_voice_corpus.py --check
+# F-20261202-1: ningún paso del CI puede colgarse sin límite de tiempo.
+run_gate "every CI job and network step has a time limit" python3 tools/check_ci_timeouts.py
 run_gate "declared tempo matches the pulse track" python3 tools/check_pulse_bpm.py
 run_gate "one steady pulse per bar, in both languages" python3 tools/check_pulse_markers.py
 run_gate "every locution has a recording" python3 tools/check_voice_coverage.py

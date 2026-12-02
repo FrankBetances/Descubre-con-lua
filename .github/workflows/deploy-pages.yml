@@ -24,6 +24,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15  # F-20261202-1: ningún job sin techo.
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4

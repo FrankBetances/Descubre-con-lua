@@ -801,3 +801,14 @@ Reparto: Claude Code.
 - [x] Ese día la lección se abre sin palabras nuevas, solo con las de repaso; test · evidencia: test/features/criancas_test.dart («con máis de 6 vencidas: ruta á vista e día só de repaso»: la lección abierta lleva solo las palabras de repaso) y lib/features/familias/widgets/learn_duolingo.dart (soRepaso)
 - [x] Gates y flutter test en verde, mergeado en main con su run en verde · evidencia: .github/workflows/ci.yml (run 46777954372 de Gates en main 30653868, segundo intento, en verde con los gates, flutter test, el AAB, el paquete de voz y el APK; el primero se colgó en el paso del paquete de voz) y test/features/criancas_test.dart (1.656 tests en verde en local)
 
+## O-20261202-1 · El CI de main en verde solo, sin colgarse en el paquete de voz, y que cada fallo deje su arreglo
+Estado: abierta
+> (02/12/2026) «Yo no tengo que estar pidiéndote. Qué soluciones algo que se ha caído ya tres veces, tu obligación es arreglarlo porque el fin último es que funcione todo perfectamente para poder hacer merge y push al main primero que nada arregla este problema de que no funciona de forma automática y que tampoco mejoras cada vez que hay un error de tu parte. Después que lo soluciones trabaja con el paquete de voz, cuando esté solucionado mergea y push al main todo esto hay que hacerlo de forma autónoma y automática, no quiero que me preguntes nada más. Solo quiero que esté listo ya»
+Fuente: .github/workflows/ci.yml (paso «Comprobar el paquete de voz y el tamaño de descarga», colgado en los runs 46613427423, 46747809450 y 46777954372) y sus registros en GitHub Actions
+Reparto: Claude Code, sin preguntar a Frank.
+
+- [x] La causa del cuelgue, encontrada en los registros del CI y escrita en docs/FALLOS.md con su guarda · evidencia: docs/FALLOS.md (F-20261202-1: los registros de los jobs cancelados no se conservan; los tiempos de seis runs muestran el paso parado más de 15 minutos cuando en uno bueno tarda 1, con la descarga de bundletool sin tiempo máximo ni reintento y el job a 35 de sus 40 minutos)
+- [x] El paso del paquete de voz no puede colgar el job: límite de tiempo propio y descarga con tiempo máximo y reintento; un gate falla si un paso de red del CI no tiene límite · evidencia: .github/workflows/ci.yml (job a 60 minutos, el paso a 15, curl con --max-time y --retry, bundletool con timeout) y tools/check_ci_timeouts.py (en rojo con el ci.yml anterior; en tools/gates.sh y en tools/generadores_al_dia.sh)
+- [ ] El paquete de voz se comprueba entero (grabaciones del repositorio = grabaciones del AAB) y el tamaño de descarga se mide · evidencia:
+- [ ] Mergeado en main con su run de Gates en verde a la primera, sin relanzar a mano · evidencia:
+
