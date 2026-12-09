@@ -90,6 +90,7 @@ run_gate "no non-commercial licence in a for-profit app (F-20261118-2)" python3 
 # rima, y las cuatro semanas empiezan por el vocabulario y la canción.
 run_gate "0-2 by projects, as ACOPROS asked" python3 tools/gen_acopros_0_2.py --check
 run_gate "contact address" python3 tools/check_contact_email.py
+run_gate "iOS: bundle, sin red, sin segundo plano, icono sin alfa" python3 tools/check_ios_plist.py
 # Nace del Calendario, que llegó al aparato como un disco girando para siempre
 # porque `assets/content/calendario/` no estaba en pubspec.yaml. Un asset que
 # falta no rompe la compilación: rompe una pantalla, en silencio.

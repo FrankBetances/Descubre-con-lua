@@ -2,6 +2,7 @@
 """Renders the launcher icon, the adaptive icon and the splash from one grid.
 
   python3 tools/build_launcher_icons.py
+  python3 tools/build_launcher_icons.py --solo-ios   # solo ios/, sin tocar android/
 
 The manifest referenced @mipmap/ic_launcher while android/app/src/main/res held
 nothing but values/styles.xml, so the resource did not exist at all.
@@ -26,6 +27,8 @@ except ImportError:  # pragma: no cover - the message is the whole point
 ROOT = Path(__file__).resolve().parent.parent
 BRAND = ROOT / "assets" / "brand"
 RES = ROOT / "android" / "app" / "src" / "main" / "res"
+# iOS (O-20261209-1): el icono y la imagen de arranque salen de la misma rejilla.
+IOS_ASSETS = ROOT / "ios" / "Runner" / "Assets.xcassets"
 
 # The sober maritime blue the app already uses for its primary colour.
 # Turquesa de marca, el mismo `primary` del tema (lib/core/theme/app_theme.dart).
@@ -107,11 +110,48 @@ def centred(sprite: Image.Image, size: int, background: str | None) -> Image.Ima
     return canvas
 
 
+def build_ios(head: list[str], palette: dict[str, str]) -> list[str]:
+    """Icono de iOS y la imagen de arranque, desde la misma rejilla.
+
+    App Store rechaza un icono con canal alfa: se guardan en RGB, sobre el
+    mismo fondo que el icono de Android. Los nombres y tamaños salen del
+    Contents.json que generó `flutter create`, no de una lista escrita aquí.
+    """
+    written: list[str] = []
+    icon_dir = IOS_ASSETS / "AppIcon.appiconset"
+    images = json.loads((icon_dir / "Contents.json").read_text(encoding="utf-8"))["images"]
+    done: set[str] = set()
+    for item in images:
+        name = item["filename"]
+        if name in done:
+            continue
+        done.add(name)
+        points = float(item["size"].split("x")[0])
+        px = round(points * int(item["scale"].rstrip("x")))
+        sprite = fit(render(head, palette, cell=1), int(px * 0.82))
+        centred(sprite, px, BACKGROUND).convert("RGB").save(icon_dir / name)
+        written.append(f"ios/AppIcon.appiconset/{name}")
+
+    launch_dir = IOS_ASSETS / "LaunchImage.imageset"
+    for scale, name in ((1, "LaunchImage.png"), (2, "LaunchImage@2x.png"), (3, "LaunchImage@3x.png")):
+        size = 168 * scale
+        sprite = fit(render(head, palette, cell=1), int(size * 0.66))
+        centred(sprite, size, BACKGROUND).convert("RGB").save(launch_dir / name)
+        written.append(f"ios/LaunchImage.imageset/{name}")
+    return written
+
+
 def main() -> int:
     palette = json.loads((BRAND / "palette.json").read_text(encoding="utf-8"))
     head = load_grid("lua_head.txt")
 
     written: list[str] = []
+
+    if IOS_ASSETS.is_dir():
+        written += build_ios(head, palette)
+    if "--solo-ios" in sys.argv:
+        print(f"OK: {len(written)} recursos de iOS desde assets/brand/lua_head.txt")
+        return 0
 
     for folder, size in LAUNCHER_SIZES.items():
         target_dir = RES / folder

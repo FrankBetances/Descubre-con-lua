@@ -95,8 +95,8 @@ Plan detallado en [`docs/PLAN-IOS.md`](./PLAN-IOS.md).
 | Id | Tarea | Lado | Estado | Dónde corre | Última nota |
 | --- | --- | --- | --- | --- | --- |
 | T0 | Rama `ios/comun`, este documento, plan y orden en `ORDENES.md` | A | HECHA | Local | 9/12/2026 |
-| T1 | `ios/` con `flutter create --platforms=ios`, bundle (D1), `Info.plist` (D2) | A | RECLAMADA | Local + `macos-15` (T4) | — |
-| T2 | Puente Swift del canal de audio y `filesDir` | A | LIBRE | Local + `macos-15` (T4) | Depende de T1 |
+| T1 | `ios/` con `flutter create --platforms=ios`, bundle (D1), `Info.plist` (D2) | A | EN REVISIÓN | GitHub (`macos-15`, T4) | `ios/` generado con Flutter 3.47.9; gate `tools/check_ios_plist.py` (rojo con otro bundle, verde ahora); icono y arranque desde `lua_head.txt`. Falta compilarlo en el job de T4 (no visto en iOS) |
+| T2 | Puente Swift del canal de audio y `filesDir` | A | RECLAMADA | Local + `macos-15` (T4) | Depende de T1 |
 | T3 | iOS sin RA: lanzadores ocultos y auditoría de plataforma en `lib/` | B | LIBRE | Local | Ficheros disjuntos de T1/T2 |
 | T4 | `.github/workflows/ios.yml`: gates + simulador Release + capturas AXe | B | LIBRE | `ubuntu-latest` + `macos-15` | Disjunto de T1/T2/T3 |
 | T5 | Revisión de capturas iPhone e iPad y arreglos de disposición | B | BLOQUEADA | `macos-15` + Local | Espera el primer run verde de T4 |
@@ -110,6 +110,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 
 - 2026-12-09 · [A] T0 · Rama `ios/comun` desde `main` (`ee8a6d1b`), este documento, `docs/PLAN-IOS.md`, O-20261209-1 en `docs/ORDENES.md` y línea de plataforma de `CLAUDE.md` cambiada. Lado A sin obrero: `Agent` denegado por R00.
 - 2026-12-09 · [A] D1 decidida por Frank: bundle `com.earlify.descubreconlua`. T1 reclamada por A.
+- 2026-12-09 · [A] T1 · `ios/` (bundle `com.earlify.descubreconlua`, «Descubre con Lúa», gl/es, `ITSAppUsesNonExemptEncryption=false`, sin red ni segundo plano), icono y arranque desde la rejilla de Lúa (`tools/build_launcher_icons.py --solo-ios`) y gate `tools/check_ios_plist.py` en `tools/gates.sh`. `android/` sin tocar. T1 `EN REVISIÓN` hasta compilar en T4; T2 reclamada por A.
 
 ## 7. Plan de trabajo
 
