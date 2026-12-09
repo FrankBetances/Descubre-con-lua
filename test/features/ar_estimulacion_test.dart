@@ -250,35 +250,28 @@ void main() {
 
       final scrollable = find.byType(Scrollable).first;
       expect(find.byKey(const Key('ar_actividad_screen')), findsOneWidget);
-      if (esperaAvisoFallback) {
-        await tester.scrollUntilVisible(
-            find.byKey(const Key('ar_aviso_sen_camara')), 200,
-            scrollable: scrollable);
-        expect(find.byKey(const Key('ar_aviso_sen_camara')), findsOneWidget);
-      }
-
-      await tester.scrollUntilVisible(
-          find.byKey(const Key('ar_btn_abrir_mesa')), 200,
-          scrollable: scrollable);
-      expect(find.byKey(const Key('ar_btn_abrir_mesa')), findsOneWidget);
       if (!esperaAvisoFallback) {
+        await tester.scrollUntilVisible(
+            find.byKey(const Key('ar_btn_abrir_mesa')), 200,
+            scrollable: scrollable);
+        expect(find.byKey(const Key('ar_btn_abrir_mesa')), findsOneWidget);
         await tester.ensureVisible(find.byKey(const Key('ar_btn_abrir_mesa')));
         await tester.pumpAndSettle();
         await tester.tap(find.byKey(const Key('ar_btn_abrir_mesa')));
         await tester.pumpAndSettle();
-      }
 
-      await tester.scrollUntilVisible(
-          find.byKey(const Key('ar_btn_abrir_espello')), 200,
-          scrollable: scrollable);
-      expect(find.byKey(const Key('ar_btn_abrir_espello')), findsOneWidget);
-      if (!esperaAvisoFallback) {
+        await tester.scrollUntilVisible(
+            find.byKey(const Key('ar_btn_abrir_espello')), 200,
+            scrollable: scrollable);
+        expect(find.byKey(const Key('ar_btn_abrir_espello')), findsOneWidget);
         await tester
             .ensureVisible(find.byKey(const Key('ar_btn_abrir_espello')));
         await tester.pumpAndSettle();
         await tester.tap(find.byKey(const Key('ar_btn_abrir_espello')));
         await tester.pumpAndSettle();
       } else {
+        expect(find.byKey(const Key('ar_btn_abrir_mesa')), findsNothing);
+        expect(find.byKey(const Key('ar_btn_abrir_espello')), findsNothing);
         await tester.scrollUntilVisible(
             find.byKey(const Key('ar_version_sen_camara')), 200,
             scrollable: scrollable);
@@ -352,6 +345,21 @@ void main() {
       await tester.binding.setSurfaceSize(const Size(412, 915));
       addTearDown(() => tester.binding.setSurfaceSize(null));
 
+      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+          .setMockMethodCallHandler(channel, (call) async {
+        if (call.method == 'checkAvailability') {
+          return <String, Object?>{
+            'available': true,
+            'hasCamera': true,
+            'hasFrontCamera': true,
+            'arCoreSupported': true,
+            'modelShaOk': true,
+            'reason': 'OK',
+          };
+        }
+        return jsonEncode({'outcome': 'completed'});
+      });
+
       final repo = ContentRepository();
       final audio = MockOfflineAudioService();
 
@@ -377,6 +385,12 @@ void main() {
         );
         expect(find.byKey(const Key('bloque_estimulacion_ra')), findsOneWidget);
         expect(find.byKey(const Key('estimulacion_abrir_ra')), findsOneWidget);
+        await tester
+            .ensureVisible(find.byKey(const Key('estimulacion_abrir_ra')));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(const Key('estimulacion_abrir_ra')));
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('ar_actividad_screen')), findsOneWidget);
 
         await tester.pumpWidget(
           MaterialApp(

@@ -97,7 +97,7 @@ Plan detallado en [`docs/PLAN-IOS.md`](./PLAN-IOS.md).
 | T0 | Rama `ios/comun`, este documento, plan y orden en `ORDENES.md` | A | HECHA | Local | 9/12/2026 |
 | T1 | `ios/` con `flutter create --platforms=ios`, bundle (D1), `Info.plist` (D2) | A | EN REVISIÓN | GitHub (`macos-15`, T4) | `ios/` generado con Flutter 3.47.9; gate `tools/check_ios_plist.py` (rojo con otro bundle, verde ahora); icono y arranque desde `lua_head.txt`. Falta compilarlo en el job de T4 (no visto en iOS) |
 | T2 | Puente Swift del canal de audio y `filesDir` | A | RECLAMADA | Local + `macos-15` (T4) | Depende de T1 |
-| T3 | iOS sin RA: lanzadores ocultos y auditoría de plataforma en `lib/` | B | RECLAMADA | Local | Reclamada por B |
+| T3 | iOS sin RA: lanzadores ocultos y auditoría de plataforma en `lib/` | B | EN REVISIÓN | GitHub (`ubuntu-latest`, T4) | Lanzadores de RA/espejo ocultos y textos ARCore filtrados cuando `available == false`; `ios_sin_ra_test.dart` (rojo antes del cambio) + `docs/auditoria-plataforma-ios.md`. Falta run verde de `gates` en GitHub (T4) |
 | T4 | `.github/workflows/ios.yml`: gates + simulador Release + capturas AXe | B | LIBRE | `ubuntu-latest` + `macos-15` | Disjunto de T1/T2/T3 |
 | T5 | Revisión de capturas iPhone e iPad y arreglos de disposición | B | BLOQUEADA | `macos-15` + Local | Espera el primer run verde de T4 |
 | T6 | Firma y subida a TestFlight sin EAS | A (+ Frank) | BLOQUEADA | `macos-15` | Espera D3 y la cuenta Apple de Frank |
@@ -115,6 +115,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [B] T7 · T7 reclamada por B.
 - 2026-12-09 · [B] T7 · `docs/app-store-privacidad.md` (respuestas campo a campo App Store Connect, dictamen D2 con `grep` en `lib/`, sin red, ficheros locales, correo fijo); corregido falso positivo `@1x/@2x/@3x.png` de `ios/Runner/Assets.xcassets` en `tools/check_contact_email.py`. Verificado con `check_legal_urls.py --offline`, `check_contact_email.py` y `check_ios_plist.py` en verde. T7 `HECHA`.
 - 2026-12-09 · [B] T3 · T3 reclamada por B.
+- 2026-12-09 · [B] T3 · iOS sin RA en `ar_actividad_screen.dart` y `estimulacion_screen.dart` (oculta `ar_btn_abrir_mesa`, `ar_btn_abrir_espello` y `estimulacion_abrir_ra` y filtra menciones a ARCore cuando `!available`, mostrando modo sin cámara con contenido STEAM íntegro); `test/features/ios_sin_ra_test.dart` (rojo antes del cambio), `test/features/ar_estimulacion_test.dart` y `docs/auditoria-plataforma-ios.md`. Nota D5/P18: antes de llegar P18 se había cambiado Flutter a 3.47.9 y deps en la VM remota; desde P18 no se usa nada en local, se verifica todo en GitHub (T4). T3 `EN REVISIÓN` (run sin ver hasta T4).
 
 ## 7. Plan de trabajo
 

@@ -15,6 +15,7 @@ import '../../docentes/nomes_docentes.dart';
 import '../../familias/nomes_familias.dart';
 import '../../familias/widgets/selector_idade.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
+import '../ar/ar_bridge.dart';
 import '../data/ar_estimulacion_model.dart';
 import '../data/estimulacion_ui.dart';
 import '../data/seccions_asombro_model.dart';
@@ -41,6 +42,7 @@ class EstimulacionScreen extends StatefulWidget {
     this.enAula = false,
     this.onCambiarCurso,
     this.initialSeccion,
+    this.arBridge = const MethodChannelArBridge(),
   });
 
   final AppLanguage language;
@@ -51,6 +53,7 @@ class EstimulacionScreen extends StatefulWidget {
   final bool enAula;
   final ValueChanged<String>? onCambiarCurso;
   final String? initialSeccion;
+  final ArBridge arBridge;
 
   @override
   State<EstimulacionScreen> createState() => _EstimulacionScreenState();
@@ -67,6 +70,7 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
   Proxectos02? _proxectos = Proxectos02.lidos;
   SteamDoMes? _steam = SteamDoMes.lido;
   ArEstimulacionPlan? _arPlan = ArEstimulacionPlan.lido;
+  ArAvailability? _arAvailability;
   PlanXogoSimbolico? _xogoSimbolico = PlanXogoSimbolico.lido;
   PlanSeccionsAsombro? _seccionsAsombro = PlanSeccionsAsombro.lido;
 
@@ -98,6 +102,7 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
         _steam == null ? SteamDoMes.cargar() : Future.value(_steam!);
     final arFuture =
         _arPlan == null ? ArEstimulacionPlan.cargar() : Future.value(_arPlan!);
+    final arAvailFuture = widget.arBridge.checkAvailability();
     final xogoFuture = _xogoSimbolico == null
         ? PlanXogoSimbolico.cargar()
         : Future.value(_xogoSimbolico!);
@@ -110,6 +115,7 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
     final prox = await proxFuture;
     final steam = await steamFuture;
     final ar = await arFuture;
+    final arAvail = await arAvailFuture;
     final xogo = await xogoFuture;
     final sec = await secFuture;
     if (!mounted) return;
@@ -119,6 +125,7 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
       _proxectos = prox;
       _steam = steam;
       _arPlan = ar;
+      _arAvailability = arAvail;
       _xogoSimbolico = xogo;
       _seccionsAsombro = sec;
     });
@@ -187,6 +194,8 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
           arPlan: _arPlan,
           arEscena: arEscena,
           arFacial: arFacial,
+          arDisponible: _arAvailability?.available == true,
+          arBridge: widget.arBridge,
           lang: lang,
           enAula: enAula,
           cursoId: _cursoId,
@@ -1138,6 +1147,8 @@ class _TarxetaSeccionCompleta extends StatelessWidget {
     required this.arPlan,
     required this.arEscena,
     required this.arFacial,
+    required this.arDisponible,
+    required this.arBridge,
     required this.lang,
     required this.enAula,
     required this.cursoId,
@@ -1156,6 +1167,8 @@ class _TarxetaSeccionCompleta extends StatelessWidget {
   final ArEstimulacionPlan? arPlan;
   final ArEscenaMensual? arEscena;
   final ArActividadFacial? arFacial;
+  final bool arDisponible;
+  final ArBridge arBridge;
   final AppLanguage lang;
   final bool enAula;
   final String cursoId;
@@ -1445,6 +1458,8 @@ class _TarxetaSeccionCompleta extends StatelessWidget {
           ui: ui,
           escena: arEscena!,
           facial: arFacial,
+          arDisponible: arDisponible,
+          arBridge: arBridge,
           lang: lang,
           enAula: enAula,
           cursoId: cursoId,
@@ -2003,6 +2018,8 @@ class _BloqueRa extends StatelessWidget {
     required this.ui,
     required this.escena,
     required this.facial,
+    required this.arDisponible,
+    required this.arBridge,
     required this.lang,
     required this.enAula,
     required this.cursoId,
@@ -2015,6 +2032,8 @@ class _BloqueRa extends StatelessWidget {
   final EstimulacionUi ui;
   final ArEscenaMensual escena;
   final ArActividadFacial? facial;
+  final bool arDisponible;
+  final ArBridge arBridge;
   final AppLanguage lang;
   final bool enAula;
   final String cursoId;
@@ -2083,26 +2102,128 @@ class _BloqueRa extends StatelessWidget {
             significado: escena.fraseCenaSig,
           ),
           const SizedBox(height: 12),
-          FilledButton.icon(
-            key: const Key('estimulacion_abrir_ra'),
-            onPressed: () => Navigator.of(context).push(
-              RutaLua(
-                de: context,
-                builder: (_) => ArActividadScreen(
-                  language: lang,
-                  onLanguageChanged: onLanguageChanged,
-                  audioService: audioService,
-                  initialCursoId: cursoId,
-                  initialMes: mes,
-                  enAula: enAula,
-                  plan: arPlan,
-                  ui: ui,
+          if (arDisponible)
+            FilledButton.icon(
+              key: const Key('estimulacion_abrir_ra'),
+              onPressed: () => Navigator.of(context).push(
+                RutaLua(
+                  de: context,
+                  builder: (_) => ArActividadScreen(
+                    language: lang,
+                    onLanguageChanged: onLanguageChanged,
+                    audioService: audioService,
+                    initialCursoId: cursoId,
+                    initialMes: mes,
+                    enAula: enAula,
+                    arBridge: arBridge,
+                    plan: arPlan,
+                    ui: ui,
+                  ),
                 ),
               ),
+              icon: const Icon(Icons.view_in_ar_rounded),
+              label: Text(ui.ra.abrirMesa.resolve(lang)),
+            )
+          else
+            Container(
+              key: const Key('estimulacion_ra_sen_camara'),
+              width: double.infinity,
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: AppTheme.pageBg,
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: AppTheme.border),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    ui.ra.modoSenCamara.resolve(lang),
+                    style: const TextStyle(
+                      fontFamily: AppTheme.fontTitulos,
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.textPrimary,
+                    ),
+                  ),
+                  if (escena.laminasSuporte.isNotEmpty) ...[
+                    const SizedBox(height: 10),
+                    Wrap(
+                      spacing: 10,
+                      runSpacing: 10,
+                      children: [
+                        for (var i = 0; i < escena.laminasSuporte.length; i++)
+                          Container(
+                            padding: const EdgeInsets.all(8),
+                            decoration: BoxDecoration(
+                              color: Colors.white,
+                              borderRadius: BorderRadius.circular(10),
+                              border: Border.all(color: AppTheme.border),
+                            ),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                LaminaEscena(
+                                  clave: escena.laminasSuporte[i],
+                                  ancho: 64,
+                                ),
+                                if (i < escena.palabrasEn.length) ...[
+                                  const SizedBox(height: 6),
+                                  BotonEscuchar(
+                                    audioService: audioService,
+                                    texto: escena.palabrasEn[i],
+                                    language: AppLanguage.en,
+                                    interfaz: lang,
+                                    style: estiloIngles(
+                                      escena.palabrasEn[i],
+                                      paraNeno: true,
+                                    ),
+                                    comoChip: true,
+                                  ),
+                                ],
+                              ],
+                            ),
+                          ),
+                      ],
+                    ),
+                  ],
+                  if (escena.eventos.isNotEmpty) ...[
+                    const SizedBox(height: 10),
+                    for (final ev in escena.eventos)
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 8),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '${ev.label.resolve(lang)}: ${ev.prompt.resolve(lang)}',
+                              style: const TextStyle(
+                                fontSize: 13.5,
+                                height: 1.35,
+                                color: AppTheme.textPrimary,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            BotonEscuchar(
+                              audioService: audioService,
+                              texto: ev.englishPhrase,
+                              language: AppLanguage.en,
+                              interfaz: lang,
+                              style: estiloIngles(
+                                ev.englishPhrase,
+                                paraNeno: true,
+                              ),
+                              conVozLenta: true,
+                              comoChip: true,
+                              descripcion: ev.englishPhrase,
+                            ),
+                          ],
+                        ),
+                      ),
+                  ],
+                ],
+              ),
             ),
-            icon: const Icon(Icons.view_in_ar_rounded),
-            label: Text(ui.ra.abrirMesa.resolve(lang)),
-          ),
         ],
       ),
     );

@@ -148,6 +148,9 @@ class _ArActividadScreenState extends State<ArActividadScreen> {
 
     final escena = plan?.escenaDe(_cursoId, _mes);
     final facial = escena != null ? plan?.facialDe(escena.faceId) : null;
+    final arDisponible = _availability?.available == true;
+    final espelloDisponible =
+        arDisponible && (_availability?.hasFrontCamera == true);
 
     return Scaffold(
       backgroundColor: AppTheme.pageBg,
@@ -179,8 +182,7 @@ class _ArActividadScreenState extends State<ArActividadScreen> {
                     onCambiarMes: (m) => setState(() => _mes = m),
                   ),
                   const SizedBox(height: 14),
-                  if (_statusMessage != null ||
-                      (_availability != null && !_availability!.available))
+                  if (_statusMessage != null && arDisponible)
                     Container(
                       key: const Key('ar_aviso_sen_camara'),
                       margin: const EdgeInsets.only(bottom: 14),
@@ -200,8 +202,7 @@ class _ArActividadScreenState extends State<ArActividadScreen> {
                           const SizedBox(width: 10),
                           Expanded(
                             child: Text(
-                              _statusMessage ??
-                                  ui.ra.avisoSenArcore.resolve(lang),
+                              _statusMessage!,
                               style: const TextStyle(
                                 fontSize: 14,
                                 height: 1.35,
@@ -217,6 +218,7 @@ class _ArActividadScreenState extends State<ArActividadScreen> {
                     lang: lang,
                     escena: escena,
                     audioService: widget.audioService,
+                    arDisponible: arDisponible,
                     onAbrirMesa: () => _abrirMesa(escena, ui),
                     onAlternarSenCamara: () =>
                         setState(() => _senCamaraAberto = !_senCamaraAberto),
@@ -229,10 +231,11 @@ class _ArActividadScreenState extends State<ArActividadScreen> {
                       lang: lang,
                       facial: facial,
                       audioService: widget.audioService,
+                      espelloDisponible: espelloDisponible,
                       onAbrirEspello: () => _abrirEspello(facial, ui),
                     ),
                   ],
-                  if (_senCamaraAberto) ...[
+                  if (_senCamaraAberto || !arDisponible) ...[
                     const SizedBox(height: 14),
                     _VersionSenCamaraCard(
                       key: const Key('ar_version_sen_camara'),
@@ -240,6 +243,7 @@ class _ArActividadScreenState extends State<ArActividadScreen> {
                       lang: lang,
                       escena: escena,
                       audioService: widget.audioService,
+                      arDisponible: arDisponible,
                     ),
                   ],
                   const SizedBox(height: 14),
@@ -359,12 +363,26 @@ class _CabeceraRa extends StatelessWidget {
   }
 }
 
+String _textoSenArcore(String texto) {
+  if (!RegExp(r'arcore|android', caseSensitive: false).hasMatch(texto)) {
+    return texto;
+  }
+  final frases = texto
+      .split(RegExp(r'(?<=[.!?])\s+'))
+      .where(
+        (f) => !RegExp(r'arcore|android', caseSensitive: false).hasMatch(f),
+      )
+      .toList();
+  return frases.isEmpty ? '' : frases.join(' ');
+}
+
 class _TarxetaEscenaRa extends StatelessWidget {
   const _TarxetaEscenaRa({
     required this.ui,
     required this.lang,
     required this.escena,
     required this.audioService,
+    required this.arDisponible,
     required this.onAbrirMesa,
     required this.onAlternarSenCamara,
     required this.senCamaraAberto,
@@ -374,6 +392,7 @@ class _TarxetaEscenaRa extends StatelessWidget {
   final AppLanguage lang;
   final ArEscenaMensual escena;
   final OfflineAudioService? audioService;
+  final bool arDisponible;
   final VoidCallback onAbrirMesa;
   final VoidCallback onAlternarSenCamara;
   final bool senCamaraAberto;
@@ -420,25 +439,27 @@ class _TarxetaEscenaRa extends StatelessWidget {
             descripcion: escena.fraseCenaEn,
             significado: escena.fraseCenaSig,
           ),
-          const SizedBox(height: 12),
-          Wrap(
-            spacing: 10,
-            runSpacing: 8,
-            children: [
-              FilledButton.icon(
-                key: const Key('ar_btn_abrir_mesa'),
-                onPressed: onAbrirMesa,
-                icon: const Icon(Icons.view_in_ar_rounded),
-                label: Text(ui.ra.abrirMesa.resolve(lang)),
-              ),
-              OutlinedButton.icon(
-                key: const Key('ar_btn_sen_camara'),
-                onPressed: onAlternarSenCamara,
-                icon: const Icon(Icons.photo_library_rounded),
-                label: Text(ui.ra.modoSenCamara.resolve(lang)),
-              ),
-            ],
-          ),
+          if (arDisponible) ...[
+            const SizedBox(height: 12),
+            Wrap(
+              spacing: 10,
+              runSpacing: 8,
+              children: [
+                FilledButton.icon(
+                  key: const Key('ar_btn_abrir_mesa'),
+                  onPressed: onAbrirMesa,
+                  icon: const Icon(Icons.view_in_ar_rounded),
+                  label: Text(ui.ra.abrirMesa.resolve(lang)),
+                ),
+                OutlinedButton.icon(
+                  key: const Key('ar_btn_sen_camara'),
+                  onPressed: onAlternarSenCamara,
+                  icon: const Icon(Icons.photo_library_rounded),
+                  label: Text(ui.ra.modoSenCamara.resolve(lang)),
+                ),
+              ],
+            ),
+          ],
         ],
       ),
     );
@@ -451,6 +472,7 @@ class _TarxetaEspelloFacial extends StatelessWidget {
     required this.lang,
     required this.facial,
     required this.audioService,
+    required this.espelloDisponible,
     required this.onAbrirEspello,
   });
 
@@ -458,6 +480,7 @@ class _TarxetaEspelloFacial extends StatelessWidget {
   final AppLanguage lang;
   final ArActividadFacial facial;
   final OfflineAudioService? audioService;
+  final bool espelloDisponible;
   final VoidCallback onAbrirEspello;
 
   @override
@@ -502,13 +525,15 @@ class _TarxetaEspelloFacial extends StatelessWidget {
             descripcion: facial.fraseEn,
             significado: facial.sig,
           ),
-          const SizedBox(height: 12),
-          FilledButton.icon(
-            key: const Key('ar_btn_abrir_espello'),
-            onPressed: onAbrirEspello,
-            icon: const Icon(Icons.face_retouching_natural_rounded),
-            label: Text(ui.ra.abrirEspello.resolve(lang)),
-          ),
+          if (espelloDisponible) ...[
+            const SizedBox(height: 12),
+            FilledButton.icon(
+              key: const Key('ar_btn_abrir_espello'),
+              onPressed: onAbrirEspello,
+              icon: const Icon(Icons.face_retouching_natural_rounded),
+              label: Text(ui.ra.abrirEspello.resolve(lang)),
+            ),
+          ],
         ],
       ),
     );
@@ -522,15 +547,20 @@ class _VersionSenCamaraCard extends StatelessWidget {
     required this.lang,
     required this.escena,
     required this.audioService,
+    required this.arDisponible,
   });
 
   final EstimulacionUi ui;
   final AppLanguage lang;
   final ArEscenaMensual escena;
   final OfflineAudioService? audioService;
+  final bool arDisponible;
 
   @override
   Widget build(BuildContext context) {
+    final instrucionRaw = escena.fallbackInstrucion.resolve(lang);
+    final instrucion =
+        arDisponible ? instrucionRaw : _textoSenArcore(instrucionRaw);
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
@@ -550,15 +580,17 @@ class _VersionSenCamaraCard extends StatelessWidget {
               color: AppTheme.textPrimary,
             ),
           ),
-          const SizedBox(height: 8),
-          Text(
-            escena.fallbackInstrucion.resolve(lang),
-            style: const TextStyle(
-              fontSize: 14,
-              height: 1.4,
-              color: AppTheme.textSecondary,
+          if (instrucion.isNotEmpty) ...[
+            const SizedBox(height: 8),
+            Text(
+              instrucion,
+              style: const TextStyle(
+                fontSize: 14,
+                height: 1.4,
+                color: AppTheme.textSecondary,
+              ),
             ),
-          ),
+          ],
           if (escena.laminasSuporte.isNotEmpty) ...[
             const SizedBox(height: 12),
             Wrap(
