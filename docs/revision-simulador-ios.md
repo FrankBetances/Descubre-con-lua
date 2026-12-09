@@ -27,6 +27,21 @@ Revisión una a una de las 12 capturas generadas en el run **`48327027171`** (ar
 4. **`tools/ios-sim-tour.sh`**: selector de idioma `--label "ES"` con coordenadas de respaldo calibradas para iPhone (`86%, 12%`) e iPad (`75%, 6%`), y coordenadas de respaldo de «Na casa» (`79%`) y «Na escola» (`86%`) en iPad.
 5. **Widget test en Linux (`test/features/ios_layout_iphone_ipad_test.dart`)**: prueba `WelcomeScreen`, `RexistroCrianzaScreen` y `HoxeDocentesScreen` a **390×844** (iPhone con SafeArea superior 59 / inferior 34) y **820×1180** (iPad) en `gl` y `es`, exigiendo cero desbordes `RenderFlex` y ancho `<= 600` / `<= 640` pt.
 
-## 3. Verificación tras los arreglos
+## 3. Verificación tras los arreglos (run `48377982405`)
 
-- Pendiente de ver el nuevo run automático de `ios.yml` (`gates` en Linux + `simulador` en `macos-15`) con las 12 capturas actualizadas en `gl` y `es` en iPhone e iPad.
+- **Run `48377982405`** (commit `5837ab5f`, `ios.yml`): `Gates` en VERDE (20m20s, incluidos los tests a 390×844 y 820×1180 en `test/features/ios_layout_iphone_ipad_test.dart`) y `Simulador` en VERDE (25m57s). Artefacto `ios-simulator-screenshots` descargado y revisado captura por captura (**todo en simulador, no visto en iOS real**):
+
+| Captura (run `48377982405`) | Qué se vio tras los arreglos | Estado |
+| --- | --- | --- |
+| `iphone-gl-01-bienvenida.png` | Bienvenida en gallego («Onde vas usala?», «Na casa», «Na escola»). SafeArea e isla dinámica limpias, cero `RenderFlex`. | **OK (en simulador)** |
+| `iphone-gl-02-na-escola.png` | Portal Docentes («Hoxe») en gallego (`0-2 anos`, «Estimulación da linguaxe e o pensamento», banner STEAM, camino y barra inferior). Cero `RenderFlex`. | **OK (en simulador)** |
+| `iphone-gl-03-na-casa.png` | Portal Familias («Quen vai aprender?») en gallego. SafeArea y formulario íntegros. | **OK (en simulador)** |
+| `iphone-es-01-bienvenida.png` | Bienvenida en castellano (`ES` activo, «¿Dónde la vas a usar?», «En casa», «En la escuela»). Sin cortes ni `RenderFlex`. | **OK (en simulador)** |
+| `iphone-es-02-na-escola.png` | Portal Docentes («Hoy») en castellano (`0-2 años`, «Estimulación del lenguaje y el pensamiento», barra `Hoy / Calendario / Recursos / Yo`). Sin cortes ni `RenderFlex`. | **OK (en simulador)** |
+| `iphone-es-03-na-casa.png` | Portal Familias («¿Quién va a aprender?») en castellano (`Nombre`, `Edad`, `Curso`, `Rutinas de casa`). Sin cortes ni `RenderFlex`. | **OK (en simulador)** |
+| `ipad-gl-01-bienvenida.png` | Bienvenida en gallego en iPad: tarjetas centradas en ancho máximo `<= 600 pt`, márgenes equilibrados, cero estiramiento. | **OK (en simulador)** |
+| `ipad-gl-02-na-escola.png` | Portal Docentes («Hoxe») en gallego en iPad: cabecera, banner STEAM, camino, Lúa y tarjetas («Sesión de 45 min», «Asemblea do día», «Proxecto do mes», «Máis material do día») centradas en `<= 640 pt`. | **OK (en simulador)** |
+| `ipad-gl-03-na-casa.png` | Portal Familias («Quen vai aprender?») en gallego en iPad: formulario, chips, botón «Gardar» y aviso de privacidad centrados en `<= 640 pt`, nada estirado. | **OK (en simulador)** |
+| `ipad-es-01-bienvenida.png` | Bienvenida en castellano (`ES` activo) en iPad: tarjetas centradas en `<= 600 pt`, SafeArea limpia. | **OK (en simulador)** |
+| `ipad-es-02-na-escola.png` | Portal Docentes («Hoy») en castellano en iPad: todo el contenido centrado en `<= 640 pt`, sin estiramiento ni cortes. | **OK (en simulador)** |
+| `ipad-es-03-na-casa.png` | Portal Familias («¿Quién va a aprender?») en castellano en iPad: formulario y aviso de privacidad centrados en `<= 640 pt`. | **OK (en simulador)** |
