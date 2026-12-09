@@ -857,6 +857,7 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 > (09/12/2026) «ya esta , ademas ahora el repo de descubre con lua es publico, dame el prompt para antigravity»
 > (09/12/2026) «Yo necesito que todo se haga en GitHub , necesito ahorrar lo máximo posible de Xcode»
 > (09/12/2026) «Yo no quiero nada en mi ordenador, no quiero nada mano todo tiene que automatizarse»
+> (09/12/2026) «Si tú no puedes dar seguimiento, pásaselo a Antigravity y que lo hagan neón»
 > (09/12/2026) «Vamos a ver, joder ya Antigravity está trabajando con el prom que me diste y si es equivocado es tu culpa»
 - [ ] Nada se instala ni se compila en el ordenador de Frank y nada se lanza a mano: ios.yml corre los gates en Linux y, si salen en verde, el build de simulador en macos-15 solo, con cada push de código a ios/comun · evidencia:
 - [ ] El Mac se gasta lo mínimo: un solo build por run, iPhone e iPad en el mismo job, sin CocoaPods, con caché de Flutter, y cancelado si llega otro push · evidencia:

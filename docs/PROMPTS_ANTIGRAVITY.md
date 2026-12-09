@@ -1698,7 +1698,7 @@ INFORME FINAL (en docs/o20261130/informes.md)
 Empieza por «De la orden falta:», criterio por criterio y con números. Por ejemplo: «de 50 experimentos, con asombro escrito X; propuestos para cambiar X; juegos simbólicos X de 50; iconos X de N; secciones con contenido X de 200». Después van las tareas hechas y bloqueadas con su motivo, los commits, los gates que se corrieron con su resultado, las rutas de las capturas, los supuestos pendientes de Frank y lo que no se haya verificado.
 ```
 
-## P18 · O-20261209-1 · Descubre con Lúa en iOS, lado B, todo en GitHub y automático (9/12/2026, vigente)
+## P18 · O-20261209-1 · Descubre con Lúa en iOS, lado B, todo en GitHub y automático (9/12/2026, sustituido por P19 el mismo día)
 
 Se pega en Antigravity: Gemini Neon dirige y Gemini Hydrogen ejecuta. Sustituye al prompt de iOS que Claude Code dio en el chat el 9/12/2026 (F-20261209-1). Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue desde docs/COORDINACION-IOS.md §5.
 
@@ -1768,4 +1768,86 @@ GUARDADO Y RELEVO (docs/COORDINACION-IOS.md §2 y §3)
 CIERRE
 - Al acabar T4, T3, T7 y T5, o al quedarte sin créditos, el último push deja §5 y §6 al día.
 - Informe final a Frank, que empieza así, con números: «De la orden falta: …» (por ejemplo: «de T3, T4, T5 y T7, hechas 2, en curso 1, bloqueadas 1, por esto»). Después, una línea por tarea con su evidencia: el commit, el número de run y las capturas. Nada de «visto en iOS».
+```
+
+## P19 · O-20261209-1 · iOS, lado B: igual que P18, y Neon sigue los runs de Mac y TestFlight hasta que salgan en verde (9/12/2026, vigente)
+
+Se pega en Antigravity: Gemini Neon dirige y Gemini Hydrogen ejecuta. Sustituye a P18 (y al prompt de iOS que Claude Code dio en el chat el 9/12/2026, F-20261209-1). Si se agotan los tokens, se vuelve a pegar este mismo prompt y sigue desde docs/COORDINACION-IOS.md §5.
+
+Mejoras aprobadas antes, ya cumplidas y en main con P11 (O-20261126-1 y -2), que este prompt no toca ni rehace: M1 · marcar en diez segundos, M2 · rutinas de casa, M3 · reto de hermanos, M4 · cuántas veces la ha oído, M5 · tarjeta para la escuela.
+
+```text
+PROMPT ÚNICO · P19 · O-20261209-1 · «Descubre con Lúa» en iOS · LADO B (Antigravity)
+
+Este prompt sustituye entero al prompt de iOS anterior. Donde el anterior decía otra cosa, manda este.
+
+QUIÉN ES QUIÉN
+- Lado B: Gemini Neon dirige y revisa; Gemini Hydrogen ejecuta. Lado A: Claude Code (Opus dirige, Sonnet ejecuta).
+- Los dos lados trabajan en la MISMA rama, ios/comun, del repositorio público FrankBetances/Descubre-con-lua. Si un lado se queda sin créditos, el otro sigue desde el último push, sin preguntar a Frank.
+
+ORDEN LITERAL DE FRANK (9/12/2026)
+«He conseguido compilar una versión para iOS de Valeria. Quiero hacer lo mismo con Descubre con Lúa, compilando igual en la nube. Opus es director y Sonnet obrero; Antigravity Neon dirige su lado y Hydrogen es obrero. Cuando en un lado se agoten los créditos se trabaja desde el otro, y cada tarea se guarda inmediatamente para que el otro pueda verla. Todo se compila en la nube y todo el proceso se automatiza igual que en Valeria.»
+«Yo necesito que todo se haga en GitHub, necesito ahorrar lo máximo posible de Xcode.»
+«Yo no quiero nada en mi ordenador, no quiero nada mano todo tiene que automatizarse.»
+«Si tú no puedes dar seguimiento, pásaselo a Antigravity y que lo hagan neón.»
+
+REGLAS DE FRANK QUE MANDAN SOBRE TODO LO DEMÁS (docs/COORDINACION-IOS.md §8, D5)
+1. Nada se instala ni se compila en el ordenador de Frank: ni Flutter, ni Xcode, ni Android Studio, ni ningún SDK. Tú solo editas ficheros y usas git. Si ya instalaste algo por el prompt anterior, déjalo como está, no lo uses y apúntalo en §6.
+2. Los gates, flutter analyze y flutter test los corre GitHub, en ubuntu-latest, con cada push a ios/comun (job gates de .github/workflows/ios.yml). Un push que deja ese job en rojo se arregla con el push siguiente, antes de empezar otra tarea. Cuando no puedas ver el resultado de un run, escribe en §6 «run sin ver» y el commit; nunca «verde» sin haberlo visto.
+3. El Mac (macos-15) arranca solo, con cada push a ios/comun que toque ios/**, lib/**, assets/**, pubspec.yaml o .github/workflows/ios.yml, y solo si el job de gates salió en verde (needs: gates). workflow_dispatch se queda únicamente de reserva. Frank no pulsa nada.
+4. Lo mínimo de Mac: un solo build por run; con esa misma app, capturas de iPhone y de iPad, en gl y es, en el mismo job; sin CocoaPods (la app no tiene paquetes); caché de Flutter (subosito/flutter-action con cache: true); concurrency con cancel-in-progress: true; timeout-minutes en cada job.
+5. Las reglas de CLAUDE.md te obligan igual que al lado A: R∞, R1-R7, R000, R-BORRAR y regla 1d. No tocas android/, .claude/ ni .agents/. No borras, vacías ni sustituyes nada que Frank no haya nombrado. Nada de «hecho» ni «visto en iOS» de algo que no se haya visto en un iPhone o iPad real: se escribe «en simulador» o «no visto en iOS».
+6. R-STEAM: el contenido no cambia. Cada actividad sigue nombrando el STEAM del mes y la parte que trabaja; en iOS solo cambia si se enseña o no el botón de cámara.
+7. Licencias: nada NC ni ND (tools/check_licencias.py). Nada en Info.plist que pida red, segundo plano, cámara o micrófono (tools/check_ios_plist.py).
+
+PASO 0 · RAMA Y LECTURA (al empezar y cada vez que se vuelva a pegar este prompt)
+- git fetch origin; git checkout ios/comun; git pull origin ios/comun.
+- Lee entero CLAUDE.md, docs/COORDINACION-IOS.md (§2 guardado, §3 relevo, §4 inventario, §5 tareas, las 10 últimas líneas de §6, §8 decisiones, §9 reglas) y docs/PLAN-IOS.md.
+- La referencia del MÉTODO es el repositorio público FrankBetances/Valeria, rama ios/comun: .github/workflows/ios.yml, scripts/ios-sim-smoke.sh y scripts/ios-sim-tour.sh. Léelos con git. Se copia el método, no se pega a ciegas: Valeria es Expo y esta app es Flutter puro.
+- Estado a 9/12/2026: T1, T2 y T6 del lado A están empujadas y EN REVISIÓN hasta que compilen en el Mac (T1 ios/, T2 ios/Runner/AppDelegate.swift, T6 .github/workflows/ios-testflight.yml). T3, T4 y T7 del lado B están empujadas. Frank ya registró el bundle com.earlify.descubreconlua, creó la app en App Store Connect y guardó los secretos APPLE_ASC_KEY_ID, APPLE_ASC_ISSUER_ID, APPLE_TEAM_ID y APPLE_ASC_API_KEY_P8. Los runs de Mac 48327027171 (simulador) y 48343279376 (TestFlight) se cancelaron porque GitHub no tenía Mac libre («The job was not acquired by Runner of type hosted even after multiple attempts»); Claude Code los relanzó.
+
+SEGUIMIENTO DE LOS RUNS DE MAC (Neon, PRIMERO, antes que cualquier otra tarea, y otra vez al acabar cada tarea)
+- Mira en GitHub Actions los últimos runs de «iOS» (ios.yml, job simulador) y de «iOS · TestFlight» (ios-testflight.yml) en ios/comun.
+- En cola o en curso: sigue con tus tareas y vuelve a mirarlos al terminar la siguiente.
+- Cancelado sin empezar por falta de Mac («not acquired by Runner» o «capacity»): relánzalo con «Re-run failed jobs». Si pasa dos veces seguidas con el mismo run, añade en el workflow afectado un plan B de capacidad: el job prueba primero macos-15 y, si no hay Mac, otro job igual con runs-on: macos-15-intel y if: failure() o una matriz con fail-fast: false; y empuja el cambio.
+- Fallo de verdad (rojo con un error en un paso): lee el registro, arregla la causa en el fichero que toque y empuja. Puedes arreglar también ios/Runner/AppDelegate.swift y .github/workflows/ios-testflight.yml (T2 y T6 del lado A) si el error está ahí: el lado A te pasa el seguimiento por orden de Frank. Cada arreglo, en un commit «[B] T<n>: …» con la causa exacta y el número de run en §6.
+- TestFlight en verde: escribe en §6 el número de build (el número del run) y pon T6 en «EN REVISIÓN · subido a App Store Connect, falta que Frank lo instale (T8)». Nunca «visto en iOS».
+- Simulador en verde: descarga el artefacto, empieza T5 con esas capturas y escribe el run en §6.
+- No pares hasta que el simulador y TestFlight tengan cada uno un run en verde, o hasta quedarte sin créditos (entonces WIP y PAUSADA, como dice GUARDADO).
+
+TUS TAREAS, EN ESTE ORDEN. Reclama cada una en §5 con un push antes de empezarla.
+
+T4 · .github/workflows/ios.yml (PRIMERA: sin ella ningún push se comprueba)
+- on: push a ios/comun y workflow_dispatch (de reserva). paths-ignore para el job de gates: docs/**.md, docs/**.html, docs/capturas/**, README.md, CLAUDE.md.
+- concurrency: ios-${{ github.ref }} con cancel-in-progress: true.
+- Job gates en ubuntu-latest, con timeout-minutes: Flutter 3.47.9 con caché, python3 con Pillow, bash tools/gates.sh, flutter analyze, flutter test.
+- Job simulador en macos-15, con needs: gates, timeout-minutes y la condición de la regla 3 (dorny/paths-filter, o git diff --name-only entre github.event.before y github.sha): Xcode 26.x seleccionado como en el ios.yml de Valeria; Flutter 3.47.9 con caché; flutter build ios --simulator --release (si Flutter lo rechaza: xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release -sdk iphonesimulator CODE_SIGNING_ALLOWED=NO); elige un iPhone y un iPad con el script de Python de Valeria; en cada uno pon la lengua con xcrun simctl spawn <udid> defaults write -g AppleLanguages '("gl")' y después '("es")', instala, arranca, la app sigue viva más de 15 s sin crash, y con AXe captura la bienvenida, Na escola y Na casa; mínimo 12 capturas (2 aparatos × 2 lenguas × 3 pantallas); súbelas con actions/upload-artifact junto a los registros.
+- Cada paso de red lleva --max-time y --retry, o timeout (lo exige tools/check_ci_timeouts.py).
+- Ficheros: .github/workflows/ios.yml, tools/ios-sim-smoke.sh, tools/ios-sim-tour.sh.
+- Terminada cuando: un run lanzado por push en ios/comun sale en verde con las 12 capturas en el artefacto, y su número de run está en §6.
+
+T3 · iOS sin RA
+- Audita en lib/ cada lanzador de RA y de espejo facial, y cada texto que nombre Android, ARCore o Play Store. Con la disponibilidad unsupported (la que da ar_bridge.dart en iOS), ningún lanzador de RA se pinta y la actividad se ofrece en su modo sin cámara. Ningún botón muerto.
+- Ficheros: lib/features/estimulacion/**, test/features/**, docs/auditoria-plataforma-ios.md (nuevo).
+- Terminada cuando: un test, con la disponibilidad unsupported, recorre Estimulación en gl y es (Na casa y Modo Aula) y falla si aparece un lanzador de RA o un texto de Android; el informe lista cada punto con su decisión; el job de gates de GitHub en verde con ese commit.
+
+T7 · Ficha de privacidad de App Store
+- docs/app-store-privacidad.md, coherente con docs/privacy.html y docs/play-seguridad-datos.md: «No se recopilan datos», sin red, solo los tres ficheros de la carpeta privada (premios.json, user_progress.json, criancas.json), que no salen del aparato; el correo de contacto, copiado tal cual de docs/privacy.html; dictamen de ITSAppUsesNonExemptEncryption=false (D2, lo confirma Frank) con lo que encuentres buscando crypt, cipher, aes, tls y https en lib/.
+- El repositorio es público: ni estado de claves de firma, ni números de cuenta, ni datos de otros productos (R5).
+- Terminada cuando: el job de gates (que incluye tools/check_legal_urls.py --offline y el gate del correo de contacto) en verde con ese commit, y cada respuesta se puede copiar campo a campo.
+
+T5 · Revisión de capturas iPhone e iPad (cuando T4 esté en verde)
+- Mira una a una las capturas: SafeArea (muesca, isla, barra de gestos), texto cortado en gallego, iPad sin nada estirado. Arregla sin cambiar la disposición en Android. Antes de empujar un arreglo, añade un widget test a 390×844 y a 820×1180 que lo compruebe en el job de Linux; el Mac solo vuelve a correr con ese push.
+- Ficheros: según lo hallado, en lib/ y test/; docs/revision-simulador-ios.md.
+- Terminada cuando: el informe nombra cada captura con lo visto, y el run del push de los arreglos sale en verde con las capturas nuevas.
+
+GUARDADO Y RELEVO (docs/COORDINACION-IOS.md §2 y §3)
+- Al terminar CADA tarea: commit y push a ios/comun en ese momento. Formato: [B] T<n>: <qué cambia>. Cada push actualiza la fila de la tarea en §5 y añade una línea al final de §6, en el mismo commit.
+- git pull origin ios/comun antes de empezar y antes de empujar. Si hay conflicto, se integra lo de los dos lados; nunca se descarta trabajo del lado A. Nada de --force ni rebase de la rama común. Nada se empuja a main: eso lo hace el lado A con tools/subir_a_main.sh.
+- Si se acaban los créditos o el contexto: push con prefijo WIP:, la tarea PAUSADA y una línea en §5 con «dónde lo dejo».
+- Si el lado A se para, coges la primera tarea PAUSADA o LIBRE de §5, sea de A o de B, la reclamas con un push y sigues.
+
+CIERRE
+- Al acabar el SEGUIMIENTO (simulador y TestFlight en verde) y T4, T3, T7 y T5, o al quedarte sin créditos, el último push deja §5 y §6 al día.
+- Informe final a Frank, que empieza así, con números: «De la orden falta: …» (por ejemplo: «simulador en verde sí/no, TestFlight en verde sí/no; de T3, T4, T5 y T7, hechas 3, en curso 1»). Después, una línea por tarea con su evidencia: el commit, el número de run y las capturas. Nada de «visto en iOS».
 ```
