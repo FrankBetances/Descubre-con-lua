@@ -166,36 +166,24 @@ jobs:
           sys.stderr.write(f"iPhone: {ph[1]} ({ph[2]})\niPad: {pd[1]} ({pd[2]})\n")
           PY
 
-      - name: Build iOS Simulator Release (un solo build, sin CocoaPods)
+      - name: Build iOS Simulator (un solo build, sin CocoaPods)
         id: build_ios
         timeout-minutes: 30
         run: |
           set -euo pipefail
           mkdir -p ios-sim-artifacts
-          if flutter build ios --simulator --release > ios-sim-artifacts/flutter-build.log 2>&1; then
-            APP=$(find build/ios/iphonesimulator -maxdepth 1 -name '*.app' | head -n 1)
-          else
-            echo "flutter build ios --simulator --release no soportado; usando xcodebuild Release para iphonesimulator."
-            flutter build ios --config-only --release --no-codesign >> ios-sim-artifacts/flutter-build.log 2>&1
-            if ! xcodebuild \
-              -workspace ios/Runner.xcworkspace \
-              -scheme Runner \
-              -configuration Release \
-              -sdk iphonesimulator \
-              -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.iphone_udid }}" \
-              -derivedDataPath ios/build \
-              ARCHS=arm64 \
-              ONLY_ACTIVE_ARCH=YES \
-              CODE_SIGNING_ALLOWED=NO \
-              build > ios-sim-artifacts/xcodebuild.log 2>&1; then
-              echo "=== XCODEBUILD ERRORS ==="
-              grep -n -E "error:|fatal error:|Multiple commands produce|Undefined symbol|Command .* failed" ios-sim-artifacts/xcodebuild.log | head -n 80 || true
-              echo "=== LAST 60 LINES ==="
-              tail -n 60 ios-sim-artifacts/xcodebuild.log
-              exit 1
-            fi
-            APP=$(find ios/build/Build/Products/Release-iphonesimulator -maxdepth 1 -name '*.app' | head -n 1)
+          # Flutter no soporta AOT release/profile para iphonesimulator
+          # («release/profile builds are only supported for physical devices», visto en run 48321074227).
+          # `flutter build ios --simulator --debug` compila AppDelegate.swift + kernel Dart + assets
+          # en un único build autocontenido para iPhone e iPad simulator (y hace visibles los RenderFlex).
+          if ! flutter build ios --simulator --debug > ios-sim-artifacts/flutter-build.log 2>&1; then
+            echo "=== FLUTTER BUILD ERRORS ==="
+            grep -n -E "error:|fatal error:|Undefined symbol|Command .* failed|Exception:" ios-sim-artifacts/flutter-build.log | head -n 80 || true
+            echo "=== LAST 80 LINES ==="
+            tail -n 80 ios-sim-artifacts/flutter-build.log
+            exit 1
           fi
+          APP=$(find build/ios/iphonesimulator -maxdepth 1 -name '*.app' | head -n 1)
           test -d "${APP:-}" || { echo "ERROR: No se encontró el .app compilado"; exit 1; }
           echo "APP compilada: $APP"
           echo "app_path=$APP" >> "$GITHUB_OUTPUT"
