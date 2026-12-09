@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:descubre_con_lua/core/audio/offline_audio_service.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/storage/calendario_store.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
@@ -137,8 +136,7 @@ void main() {
                 onLanguageChanged: (_) {},
                 cursoId: 'curso_0_2',
                 onCambiarCurso: (_) {},
-                audioService: MockOfflineAudioService(),
-                onIrACalendario: () {},
+                agora: DateTime(2026, 10, 5),
               ),
               extraChecks: () {
                 final titRect = tester.getRect(
