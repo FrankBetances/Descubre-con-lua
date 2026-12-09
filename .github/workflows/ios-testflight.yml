@@ -1,0 +1,161 @@
+name: iOS · TestFlight
+
+# T6 (O-20261209-1, D5): firma y subida a TestFlight sin EAS y sin Mac propio.
+# Arranca solo con cada push de código a main o a ios/comun; nadie lo lanza a
+# mano (workflow_dispatch queda de reserva). Firma automática de Xcode con la
+# clave de API de App Store Connect: Xcode crea o reutiliza el certificado de
+# distribución y el perfil del bundle com.earlify.descubreconlua.
+# Los secretos los guarda Frank en Settings → Secrets and variables → Actions.
+
+on:
+  push:
+    branches:
+      - main
+      - ios/comun
+    paths:
+      - 'ios/**'
+      - 'lib/**'
+      - 'assets/**'
+      - 'pubspec.yaml'
+      - '.github/workflows/ios-testflight.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: ios-testflight-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testflight:
+    name: Firmar y subir a TestFlight
+    runs-on: macos-15
+    timeout-minutes: 75
+    env:
+      APPLE_ASC_KEY_ID: ${{ secrets.APPLE_ASC_KEY_ID }}
+      APPLE_ASC_ISSUER_ID: ${{ secrets.APPLE_ASC_ISSUER_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      APPLE_ASC_API_KEY_P8: ${{ secrets.APPLE_ASC_API_KEY_P8 }}
+    steps:
+      - name: Comprobar los secretos de Apple
+        timeout-minutes: 1
+        run: |
+          set -euo pipefail
+          for v in APPLE_ASC_KEY_ID APPLE_ASC_ISSUER_ID APPLE_TEAM_ID APPLE_ASC_API_KEY_P8; do
+            if [ -z "${!v:-}" ]; then echo "ERROR: falta el secreto $v en GitHub Actions"; exit 1; fi
+          done
+          echo "OK: los cuatro secretos de Apple están puestos"
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Gates de iOS (bundle, sin red, canal de audio)
+        timeout-minutes: 2
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet Pillow
+          python3 tools/check_ios_plist.py
+          python3 tools/check_canal_ios.py
+
+      - name: Elegir Xcode 26.x
+        timeout-minutes: 2
+        run: |
+          set -euo pipefail
+          BEST=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -n 1)
+          test -n "$BEST" || BEST=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
+          echo "Xcode: $BEST"
+          sudo xcode-select -s "$BEST/Contents/Developer"
+          xcodebuild -version
+
+      - name: Flutter 3.47.9
+        uses: subosito/flutter-action@v2
+        timeout-minutes: 10
+        with:
+          channel: stable
+          flutter-version: 3.47.9
+          cache: true
+
+      - name: Preparar Flutter para el archivo de Xcode
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          flutter pub get
+          # Número de build único y creciente: el número de este run.
+          flutter build ios --release --no-codesign --build-number=${{ github.run_number }}
+
+      - name: Clave de API de App Store Connect
+        timeout-minutes: 1
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/asc"
+          printf '%s\n' "$APPLE_ASC_API_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey_${APPLE_ASC_KEY_ID}.p8"
+          echo "ASC_KEY_PATH=$RUNNER_TEMP/asc/AuthKey_${APPLE_ASC_KEY_ID}.p8" >> "$GITHUB_ENV"
+
+      - name: Archivar con firma automática
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          mkdir -p ios-testflight
+          if ! xcodebuild archive \
+            -workspace ios/Runner.xcworkspace \
+            -scheme Runner \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/Runner.xcarchive" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" \
+            -authenticationKeyID "$APPLE_ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$APPLE_ASC_ISSUER_ID" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGN_STYLE=Automatic \
+            > ios-testflight/archive.log 2>&1; then
+            grep -n -E "error:|fatal error:|No profiles|No signing certificate|Command .* failed" ios-testflight/archive.log | head -n 60 || true
+            tail -n 60 ios-testflight/archive.log
+            exit 1
+          fi
+
+      - name: Exportar y subir a TestFlight
+        timeout-minutes: 20
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>${APPLE_TEAM_ID}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+            <key>uploadSymbols</key><true/>
+          </dict>
+          </plist>
+          PLIST
+          if ! xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/Runner.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" \
+            -authenticationKeyID "$APPLE_ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$APPLE_ASC_ISSUER_ID" \
+            > ios-testflight/export.log 2>&1; then
+            grep -n -E "error|Error|ITMS-" ios-testflight/export.log | head -n 60 || true
+            tail -n 60 ios-testflight/export.log
+            exit 1
+          fi
+          grep -n -E "Upload succeeded|Uploaded|EXPORT SUCCEEDED" ios-testflight/export.log || true
+          echo "Build ${{ github.run_number }} subido a App Store Connect; Apple lo procesa en unos minutos."
+
+      - name: Borrar la clave
+        if: always()
+        timeout-minutes: 1
+        run: rm -rf "$RUNNER_TEMP/asc"
+
+      - name: Registros
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-testflight-logs
+          path: ios-testflight/
+          retention-days: 7
