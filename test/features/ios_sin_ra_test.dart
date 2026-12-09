@@ -127,7 +127,10 @@ void main() {
             await tester.pump();
             await tester.pumpAndSettle();
 
-            expect(find.byKey(const Key('ar_actividad_screen')), findsOneWidget);
+            expect(
+              find.byKey(const Key('ar_actividad_screen')),
+              findsOneWidget,
+            );
 
             // Ningún lanzador de RA ni de espejo facial.
             expect(find.byKey(const Key('ar_btn_abrir_mesa')), findsNothing);

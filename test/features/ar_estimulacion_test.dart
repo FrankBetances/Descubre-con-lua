@@ -261,6 +261,15 @@ void main() {
         await tester.pumpAndSettle();
 
         await tester.scrollUntilVisible(
+            find.byKey(const Key('ar_btn_sen_camara')), 200,
+            scrollable: scrollable);
+        expect(find.byKey(const Key('ar_btn_sen_camara')), findsOneWidget);
+        await tester.ensureVisible(find.byKey(const Key('ar_btn_sen_camara')));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(const Key('ar_btn_sen_camara')));
+        await tester.pumpAndSettle();
+
+        await tester.scrollUntilVisible(
             find.byKey(const Key('ar_btn_abrir_espello')), 200,
             scrollable: scrollable);
         expect(find.byKey(const Key('ar_btn_abrir_espello')), findsOneWidget);
@@ -269,6 +278,11 @@ void main() {
         await tester.pumpAndSettle();
         await tester.tap(find.byKey(const Key('ar_btn_abrir_espello')));
         await tester.pumpAndSettle();
+
+        await tester.scrollUntilVisible(
+            find.byKey(const Key('ar_version_sen_camara')), 200,
+            scrollable: scrollable);
+        expect(find.byKey(const Key('ar_version_sen_camara')), findsOneWidget);
       } else {
         expect(find.byKey(const Key('ar_btn_abrir_mesa')), findsNothing);
         expect(find.byKey(const Key('ar_btn_abrir_espello')), findsNothing);
@@ -366,6 +380,7 @@ void main() {
       for (final lang in [AppLanguage.gl, AppLanguage.es]) {
         await tester.pumpWidget(
           MaterialApp(
+            key: ValueKey('est_$lang'),
             theme: AppTheme.temaFamilias,
             home: EstimulacionScreen(
               language: lang,
@@ -394,6 +409,7 @@ void main() {
 
         await tester.pumpWidget(
           MaterialApp(
+            key: ValueKey('exp_$lang'),
             theme: AppTheme.temaFamilias,
             home: ExplorarFamiliasScreen(
               repository: repo,

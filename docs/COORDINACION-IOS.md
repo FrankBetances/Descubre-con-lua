@@ -119,6 +119,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [B] T3 · iOS sin RA en `ar_actividad_screen.dart` y `estimulacion_screen.dart` (oculta `ar_btn_abrir_mesa`, `ar_btn_abrir_espello` y `estimulacion_abrir_ra` y filtra menciones a ARCore cuando `!available`, mostrando modo sin cámara con contenido STEAM íntegro); `test/features/ios_sin_ra_test.dart` (rojo antes del cambio), `test/features/ar_estimulacion_test.dart` y `docs/auditoria-plataforma-ios.md`. Nota D5/P18: antes de llegar P18 se había cambiado Flutter a 3.47.9 y deps en la VM remota; desde P18 no se usa nada en local, se verifica todo en GitHub (T4). T3 `EN REVISIÓN` (run sin ver hasta T4).
 - 2026-12-09 · [B] T4 · T4 reclamada por B.
 - 2026-12-09 · [B] T4 · `.github/workflows/ios.yml` (gates `ubuntu-latest` + `simulador` `macos-15` automático en push según D5, Xcode 26.x, Flutter 3.47.9 con caché, un solo build Release sin CocoaPods, AXe 12 capturas iPhone/iPad gl/es), `tools/ios-sim-smoke.sh` y `tools/ios-sim-tour.sh`. T4 `EN REVISIÓN` (lanzando primer run en GitHub).
+- 2026-12-09 · [B] T4 · Run `48316677365` rojo en 4 gates (38+ en verde, incluidos `flutter analyze`, `check_ios_plist`, `check_canal_ios`, `check_ci_timeouts`, `ios_sin_ra_test`). Corregidos: `dart format` en `ios_sin_ra_test.dart`, toque a `ar_btn_sen_camara` y reset de `MaterialApp` en `ar_estimulacion_test.dart`, y `fetch-depth: 2` en `ios.yml` (como `ci.yml` para `check_registro_commits`). Relanzando automático en GitHub.
 
 ## 7. Plan de trabajo
 
