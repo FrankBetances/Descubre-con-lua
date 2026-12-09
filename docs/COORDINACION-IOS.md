@@ -101,7 +101,7 @@ Plan detallado en [`docs/PLAN-IOS.md`](./PLAN-IOS.md).
 | T4 | `.github/workflows/ios.yml`: gates + simulador Release + capturas AXe | B | LIBRE | `ubuntu-latest` + `macos-15` | Disjunto de T1/T2/T3 |
 | T5 | Revisión de capturas iPhone e iPad y arreglos de disposición | B | BLOQUEADA | `macos-15` + Local | Espera el primer run verde de T4 |
 | T6 | Firma y subida a TestFlight sin EAS | A (+ Frank) | BLOQUEADA | `macos-15` | Espera D3 y la cuenta Apple de Frank |
-| T7 | Ficha de privacidad de App Store | B | LIBRE | Local | Disjunto del resto |
+| T7 | Ficha de privacidad de App Store | B | RECLAMADA | Local | Reclamada por B |
 | T8 | Validación en iPhone e iPad reales | Frank | BLOQUEADA | TestFlight | Único punto para «visto en iOS» |
 
 Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · `HECHA` · `BLOQUEADA`.
@@ -112,6 +112,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [A] D1 decidida por Frank: bundle `com.earlify.descubreconlua`. T1 reclamada por A.
 - 2026-12-09 · [A] T1 · `ios/` (bundle `com.earlify.descubreconlua`, «Descubre con Lúa», gl/es, `ITSAppUsesNonExemptEncryption=false`, sin red ni segundo plano), icono y arranque desde la rejilla de Lúa (`tools/build_launcher_icons.py --solo-ios`) y gate `tools/check_ios_plist.py` en `tools/gates.sh`. `android/` sin tocar. T1 `EN REVISIÓN` hasta compilar en T4; T2 reclamada por A.
 - 2026-12-09 · [A] D5 (Frank): todo en GitHub y automático, nada en su ordenador, lo mínimo de Mac. Corrige el prompt del lado B (pedía instalar Flutter en local y dejaba el Mac a mano): manda §8 D5 y el prompt P18 vigente. Repo público. F-20261209-1.
+- 2026-12-09 · [B] T7 · T7 reclamada por B.
 
 ## 7. Plan de trabajo
 
