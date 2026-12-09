@@ -1,8 +1,11 @@
+import AVFoundation
 import Flutter
 import UIKit
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
+  private var luaAudio: LuaAudioChannel?
+
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
@@ -12,5 +15,137 @@ import UIKit
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    // T2 (O-20261209-1): el mismo canal que MainActivity.kt en Android. Sin él,
+    // en iOS la app sale muda y no guarda premios, progreso ni crianzas.
+    luaAudio = LuaAudioChannel(messenger: engineBridge.applicationRegistrar.messenger())
+  }
+}
+
+/// Canal `com.earlify.descubreconlua/audio`, con el mismo contrato que
+/// `android/app/src/main/kotlin/com/earlify/descubreconlua/MainActivity.kt`:
+///
+/// | Método     | Android (MediaPlayer)                        | iOS (AVAudioPlayer)                          |
+/// |------------|----------------------------------------------|----------------------------------------------|
+/// | play       | mismo asset → reanuda; si no, suelta y carga | igual                                        |
+/// |            | asset vacío → EMPTY_ASSET                    | igual                                        |
+/// |            | grabación que no está → ASSET_UNAVAILABLE    | igual                                        |
+/// |            | speed ≠ 1 → playbackParams.setSpeed          | enableRate + rate                            |
+/// | onCompleted| al acabar, nativo → Dart                     | audioPlayerDidFinishPlaying → Dart           |
+/// | pause      | pausa si suena → null                        | igual                                        |
+/// | stop       | suelta el reproductor → null                 | igual                                        |
+/// | release    | suelta el reproductor → null                 | igual                                        |
+/// | filesDir   | getFilesDir() (privada, se borra al desinst.) | Application Support, fuera de la copia de iCloud |
+///
+/// Ningún dato sale del aparato: no hay red, y la carpeta queda excluida de la
+/// copia de seguridad para que tampoco viaje a iCloud.
+final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
+  private static let name = "com.earlify.descubreconlua/audio"
+
+  private let channel: FlutterMethodChannel
+  private var player: AVAudioPlayer?
+  private var currentAsset: String?
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: LuaAudioChannel.name, binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      self?.handle(call, result: result) ?? result(FlutterMethodNotImplemented)
+    }
+  }
+
+  private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+    switch call.method {
+    case "play":
+      let args = call.arguments as? [String: Any]
+      let asset = (args?["asset"] as? String) ?? ""
+      if asset.trimmingCharacters(in: .whitespaces).isEmpty {
+        result(FlutterError(code: "EMPTY_ASSET", message: "Asset path cannot be empty", details: nil))
+        return
+      }
+      let speed = (args?["speed"] as? NSNumber)?.floatValue ?? 1.0
+      play(asset, speed: speed, result: result)
+    case "pause":
+      if let p = player, p.isPlaying { p.pause() }
+      result(nil)
+    case "stop", "release":
+      releasePlayer()
+      result(nil)
+    case "filesDir":
+      filesDir(result)
+    default:
+      result(FlutterMethodNotImplemented)
+    }
+  }
+
+  private func play(_ assetPath: String, speed: Float, result: FlutterResult) {
+    // Reanudar la misma grabación no la vuelve a empezar: la docente que pausa
+    // a mitad de un verso espera que el pulso siga.
+    if let current = player, currentAsset == assetPath {
+      current.play()
+      result(nil)
+      return
+    }
+
+    releasePlayer()
+
+    let key = FlutterDartProject.lookupKey(forAsset: assetPath)
+    guard let path = Bundle.main.path(forResource: key, ofType: nil) else {
+      // Una grabación que no está en el paquete es un defecto de compilación,
+      // no un silencio: Dart lo convierte en un mensaje visible.
+      result(FlutterError(code: "ASSET_UNAVAILABLE", message: "Cannot play \(assetPath)", details: nil))
+      return
+    }
+
+    do {
+      let session = AVAudioSession.sharedInstance()
+      // .playback: suena aunque el interruptor de silencio esté puesto (la voz
+      // es el contenido). Sin UIBackgroundModes: al salir de la app, se calla.
+      try session.setCategory(.playback, mode: .spokenAudio, options: [])
+      try session.setActive(true)
+
+      let newPlayer = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
+      newPlayer.delegate = self
+      // O-20261109-4 (ACOPROS): en 0-2 años la voz va más lenta.
+      if speed != 1.0 {
+        newPlayer.enableRate = true
+        newPlayer.rate = speed
+      }
+      newPlayer.prepareToPlay()
+      newPlayer.play()
+      player = newPlayer
+      currentAsset = assetPath
+      result(nil)
+    } catch {
+      releasePlayer()
+      result(FlutterError(code: "ASSET_UNAVAILABLE", message: error.localizedDescription, details: nil))
+    }
+  }
+
+  func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+    channel.invokeMethod("onCompleted", arguments: nil)
+  }
+
+  private func releasePlayer() {
+    if let p = player {
+      if p.isPlaying { p.stop() }
+      p.delegate = nil
+    }
+    player = nil
+    currentAsset = nil
+  }
+
+  private func filesDir(_ result: FlutterResult) {
+    do {
+      var dir = try FileManager.default.url(
+        for: .applicationSupportDirectory, in: .userDomainMask,
+        appropriateFor: nil, create: true)
+      try FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+      var values = URLResourceValues()
+      values.isExcludedFromBackup = true
+      try dir.setResourceValues(values)
+      result(dir.path)
+    } catch {
+      result(FlutterError(code: "NO_FILES_DIR", message: error.localizedDescription, details: nil))
+    }
   }
 }
