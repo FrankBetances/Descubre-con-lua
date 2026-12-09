@@ -95,7 +95,7 @@ Plan detallado en [`docs/PLAN-IOS.md`](./PLAN-IOS.md).
 | Id | Tarea | Lado | Estado | Dónde corre | Última nota |
 | --- | --- | --- | --- | --- | --- |
 | T0 | Rama `ios/comun`, este documento, plan y orden en `ORDENES.md` | A | HECHA | Local | 9/12/2026 |
-| T1 | `ios/` con `flutter create --platforms=ios`, bundle (D1), `Info.plist` (D2) | A | LIBRE | Local + `macos-15` (T4) | — |
+| T1 | `ios/` con `flutter create --platforms=ios`, bundle (D1), `Info.plist` (D2) | A | RECLAMADA | Local + `macos-15` (T4) | — |
 | T2 | Puente Swift del canal de audio y `filesDir` | A | LIBRE | Local + `macos-15` (T4) | Depende de T1 |
 | T3 | iOS sin RA: lanzadores ocultos y auditoría de plataforma en `lib/` | B | LIBRE | Local | Ficheros disjuntos de T1/T2 |
 | T4 | `.github/workflows/ios.yml`: gates + simulador Release + capturas AXe | B | LIBRE | `ubuntu-latest` + `macos-15` | Disjunto de T1/T2/T3 |
@@ -109,6 +109,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 ## 6. Bitácora (una línea por push, la más reciente abajo)
 
 - 2026-12-09 · [A] T0 · Rama `ios/comun` desde `main` (`ee8a6d1b`), este documento, `docs/PLAN-IOS.md`, O-20261209-1 en `docs/ORDENES.md` y línea de plataforma de `CLAUDE.md` cambiada. Lado A sin obrero: `Agent` denegado por R00.
+- 2026-12-09 · [A] D1 decidida por Frank: bundle `com.earlify.descubreconlua`. T1 reclamada por A.
 
 ## 7. Plan de trabajo
 
@@ -121,9 +122,9 @@ en cada una. Builds y procesos pesados, solo en CI.
 - **D0. DECIDIDA (Frank, 9/12/2026):** portar a iOS compilando en la nube;
   Opus dirige y Sonnet ejecuta en A, Neon dirige y Hydrogen ejecuta en B;
   relevo automático entre lados.
-- **D1. Provisional:** bundle `com.earlify.descubreconlua` (el mismo que el
-  `applicationId` de Android). Frank lo confirma o lo cambia antes de T6,
-  porque una vez creada la app en App Store Connect no se cambia.
+- **D1. DECIDIDA (Frank, 9/12/2026):** bundle `com.earlify.descubreconlua`
+  (el mismo que el `applicationId` de Android). Palabras de Frank: «ok mantengo
+  com.earlify.descubreconlua».
 - **D2. A confirmar por Frank:** `ITSAppUsesNonExemptEncryption=false`. La app
   no tiene red ni cifrado propio en `lib/` (por verificar en T7 con `grep`).
 - **D3. Abierta:** cómo se firma y se sube sin EAS. Recomendación en

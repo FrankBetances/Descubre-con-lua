@@ -27,8 +27,8 @@ Fuera del hito:    ARKit (solo con el «sí» de Frank, D4)
 
 ### T1 · Generar `ios/` (lado A)
 - **Qué:** `flutter create --platforms=ios --org com.earlify --project-name descubre_con_lua .`
-  sobre la rama, sin tocar `android/` ni `lib/`. Bundle provisional
-  `com.earlify.descubreconlua` (D1) en `Runner.xcodeproj` (las tres
+  sobre la rama, sin tocar `android/` ni `lib/`. Bundle
+  `com.earlify.descubreconlua` (D1, decidido por Frank el 9/12/2026) en `Runner.xcodeproj` (las tres
   configuraciones). `ITSAppUsesNonExemptEncryption=false` en `Info.plist` (D2,
   a confirmar por Frank). Nombre visible «Descubre con Lúa». Sin
   `UIBackgroundModes`, sin `NSAppTransportSecurity` relajado, sin ninguna clave
@@ -120,7 +120,7 @@ Fuera del hito:    ARKit (solo con el «sí» de Frank, D4)
   secretos, con `flutter build ipa --export-options-plist`. La primera es más
   simple de mantener; que la clave tenga permiso para crear el certificado de
   distribución **no lo he verificado**.
-- **Lo que solo puede hacer Frank:** confirmar D1 y D2, crear la app en App
+- **Lo que solo puede hacer Frank:** confirmar D2, crear la app en App
   Store Connect con ese bundle, crear la clave de API y guardar los secretos en
   GitHub.
 - **Ficheros:** `.github/workflows/ios.yml` (job `testflight`, solo

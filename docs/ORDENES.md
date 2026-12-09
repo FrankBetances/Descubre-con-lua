@@ -844,6 +844,7 @@ Estado: abierta
 > (09/12/2026) «He conseguido compilar una versión para iOS de Valeria. Quiero hacer lo mismo con Descubre con Lúa, compilando igual en la nube. Opus es director y Sonnet obrero; Antigravity Neon dirige su lado y Hydrogen es obrero. Cuando en un lado se agoten los créditos se trabaja desde el otro, y cada tarea se guarda inmediatamente para que el otro pueda verla. Todo se compila en la nube y todo el proceso se automatiza igual que en Valeria.»
 Fuente: FrankBetances/Valeria:ios/comun (docs/COORDINACION-IOS.md, docs/PLAN-IOS.md y .github/workflows/ios.yml, leídos en 293056e); se copia el método, no el contenido. De este repositorio: android/app/src/main/kotlin/com/earlify/descubreconlua/MainActivity.kt (contrato del canal de audio) y lib/features/estimulacion/ar/ar_bridge.dart.
 Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-IOS.md §5.
+> (09/12/2026, a pregunta de Claude Code sobre D1) «ok mantengo com.earlify.descubreconlua»
 
 - [x] Rama ios/comun y un documento de coordinación con guardado por tarea, relevo entre lados, inventario comprobado, tabla de tareas, bitácora, decisiones de Frank y reglas para el lado B · evidencia: docs/COORDINACION-IOS.md
 - [x] Plan con tareas cerradas, ficheros disjuntos por ola y criterio de terminada en cada una · evidencia: docs/PLAN-IOS.md
