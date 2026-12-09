@@ -53,10 +53,16 @@ tap_label_or_xy() {
 
 select_es_if_needed() {
   if [ "$LANG_CODE" = "es" ]; then
-    # La app arranca en gl por defecto; pulsar el selector de idioma ES arriba a la derecha.
-    local es_x=$((SCR_W * 88 / 100))
-    local es_y=$((SCR_H * 9 / 100))
-    tap_label_or_xy "Castellano" "$es_x" "$es_y"
+    # La app arranca en gl por defecto; pulsar el botón ES del selector arriba a la derecha.
+    local es_x es_y
+    if [ "$PREFIX" = "ipad" ]; then
+      es_x=$((SCR_W * 75 / 100))
+      es_y=$((SCR_H * 6 / 100))
+    else
+      es_x=$((SCR_W * 86 / 100))
+      es_y=$((SCR_H * 12 / 100))
+    fi
+    tap_label_or_xy "ES" "$es_x" "$es_y"
     sleep 1.5
   fi
 }
@@ -87,9 +93,14 @@ else
 fi
 
 CASA_X=$((SCR_W * 50 / 100))
-CASA_Y=$((SCR_H * 62 / 100))
 ESCOLA_X=$((SCR_W * 50 / 100))
-ESCOLA_Y=$((SCR_H * 77 / 100))
+if [ "$PREFIX" = "ipad" ]; then
+  CASA_Y=$((SCR_H * 79 / 100))
+  ESCOLA_Y=$((SCR_H * 86 / 100))
+else
+  CASA_Y=$((SCR_H * 65 / 100))
+  ESCOLA_Y=$((SCR_H * 77 / 100))
+fi
 
 # 2) Na escola (Portal Docentes)
 echo "=== [$PREFIX/$LANG_CODE] Entrando en $LABEL_ESCOLA ==="

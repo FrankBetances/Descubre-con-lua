@@ -315,7 +315,16 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
       body: SafeArea(
         child: ListView(
           key: const Key('hoxe_docentes'),
-          padding: const EdgeInsets.fromLTRB(16, 14, 16, 28),
+          padding: EdgeInsets.fromLTRB(
+            16 +
+                ((MediaQuery.sizeOf(context).width - 640) / 2)
+                    .clamp(0.0, double.infinity),
+            14,
+            16 +
+                ((MediaQuery.sizeOf(context).width - 640) / 2)
+                    .clamp(0.0, double.infinity),
+            28,
+          ),
           children: [
             // O-20261101-1: la edad, la fecha y el título en una fila.
             // Con letra normal, en una fila; con letra grande, el título

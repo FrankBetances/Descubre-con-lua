@@ -78,8 +78,10 @@ class WelcomeScreen extends StatelessWidget {
             // vuelve a quedar acotada y el desborde regresa.
             child: LayoutBuilder(
               builder: (context, constraints) => PaxinaSenScroll(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: AppTheme.spaceXl,
+                padding: EdgeInsets.symmetric(
+                  horizontal: AppTheme.spaceXl +
+                      ((constraints.maxWidth - 600) / 2)
+                          .clamp(0.0, double.infinity),
                   vertical: AppTheme.spaceLg,
                 ),
                 child: ConstrainedBox(

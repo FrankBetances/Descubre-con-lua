@@ -455,7 +455,16 @@ class _RexistroCrianzaScreenState extends State<RexistroCrianzaScreen> {
       body: SafeArea(
         child: ListView(
           key: const Key('rexistro_crianza'),
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
+          padding: EdgeInsets.fromLTRB(
+            20 +
+                ((MediaQuery.sizeOf(context).width - 640) / 2)
+                    .clamp(0.0, double.infinity),
+            8,
+            20 +
+                ((MediaQuery.sizeOf(context).width - 640) / 2)
+                    .clamp(0.0, double.infinity),
+            28,
+          ),
           children: [
             Row(
               crossAxisAlignment: CrossAxisAlignment.center,
