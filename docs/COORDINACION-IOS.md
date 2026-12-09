@@ -97,11 +97,11 @@ Plan detallado en [`docs/PLAN-IOS.md`](./PLAN-IOS.md).
 | T0 | Rama `ios/comun`, este documento, plan y orden en `ORDENES.md` | A | HECHA | Local | 9/12/2026 |
 | T1 | `ios/` con `flutter create --platforms=ios`, bundle (D1), `Info.plist` (D2) | A | EN REVISIÓN | GitHub (`macos-15`, T4) | `ios/` generado con Flutter 3.47.9; gate `tools/check_ios_plist.py` (rojo con otro bundle, verde ahora); icono y arranque desde `lua_head.txt`. Falta compilarlo en el job de T4 (no visto en iOS) |
 | T2 | Puente Swift del canal de audio y `filesDir` | A | RECLAMADA | Local + `macos-15` (T4) | Depende de T1 |
-| T3 | iOS sin RA: lanzadores ocultos y auditoría de plataforma en `lib/` | B | LIBRE | Local | Ficheros disjuntos de T1/T2 |
+| T3 | iOS sin RA: lanzadores ocultos y auditoría de plataforma en `lib/` | B | RECLAMADA | Local | Reclamada por B |
 | T4 | `.github/workflows/ios.yml`: gates + simulador Release + capturas AXe | B | LIBRE | `ubuntu-latest` + `macos-15` | Disjunto de T1/T2/T3 |
 | T5 | Revisión de capturas iPhone e iPad y arreglos de disposición | B | BLOQUEADA | `macos-15` + Local | Espera el primer run verde de T4 |
 | T6 | Firma y subida a TestFlight sin EAS | A (+ Frank) | BLOQUEADA | `macos-15` | Espera D3 y la cuenta Apple de Frank |
-| T7 | Ficha de privacidad de App Store | B | LIBRE | Local | Disjunto del resto |
+| T7 | Ficha de privacidad de App Store | B | HECHA | Local | `docs/app-store-privacidad.md` listo para App Store Connect; D2 (`ITSAppUsesNonExemptEncryption=false`) verificado con `grep` en `lib/`; `check_legal_urls --offline`, `check_contact_email` (arreglado falso positivo `@2x.png` de `ios/` Assets.xcassets) y `check_ios_plist` en verde |
 | T8 | Validación en iPhone e iPad reales | Frank | BLOQUEADA | TestFlight | Único punto para «visto en iOS» |
 
 Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · `HECHA` · `BLOQUEADA`.
@@ -112,6 +112,9 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [A] D1 decidida por Frank: bundle `com.earlify.descubreconlua`. T1 reclamada por A.
 - 2026-12-09 · [A] T1 · `ios/` (bundle `com.earlify.descubreconlua`, «Descubre con Lúa», gl/es, `ITSAppUsesNonExemptEncryption=false`, sin red ni segundo plano), icono y arranque desde la rejilla de Lúa (`tools/build_launcher_icons.py --solo-ios`) y gate `tools/check_ios_plist.py` en `tools/gates.sh`. `android/` sin tocar. T1 `EN REVISIÓN` hasta compilar en T4; T2 reclamada por A.
 - 2026-12-09 · [A] D5 (Frank): todo en GitHub y automático, nada en su ordenador, lo mínimo de Mac. Corrige el prompt del lado B (pedía instalar Flutter en local y dejaba el Mac a mano): manda §8 D5 y el prompt P18 vigente. Repo público. F-20261209-1.
+- 2026-12-09 · [B] T7 · T7 reclamada por B.
+- 2026-12-09 · [B] T7 · `docs/app-store-privacidad.md` (respuestas campo a campo App Store Connect, dictamen D2 con `grep` en `lib/`, sin red, ficheros locales, correo fijo); corregido falso positivo `@1x/@2x/@3x.png` de `ios/Runner/Assets.xcassets` en `tools/check_contact_email.py`. Verificado con `check_legal_urls.py --offline`, `check_contact_email.py` y `check_ios_plist.py` en verde. T7 `HECHA`.
+- 2026-12-09 · [B] T3 · T3 reclamada por B.
 
 ## 7. Plan de trabajo
 

@@ -31,6 +31,9 @@ SKIP_DIRS = {
 }
 
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+# iOS asset catalogs (Assets.xcassets/**/Contents.json) name Retina files like
+# Icon-App-20x20@2x.png or LaunchImage@3x.png, which match EMAIL_RE syntactically.
+ASSET_SCALE_RE = re.compile(r"@[123]x\.(png|jpg|jpeg|webp|pdf)$", re.IGNORECASE)
 
 # Addresses that are examples inside documentation about this very rule, not
 # contact points offered to anyone.
@@ -53,7 +56,7 @@ def main() -> int:
 
         for lineno, line in enumerate(text.splitlines(), start=1):
             for found in EMAIL_RE.findall(line):
-                if found not in ALLOWED:
+                if found not in ALLOWED and not ASSET_SCALE_RE.search(found):
                     rel = path.relative_to(ROOT)
                     offenders.append(f"{rel}:{lineno}: {found}")
 
