@@ -1,0 +1,243 @@
+name: iOS CI (Gates & Simulador)
+
+# Workflow de iOS para la rama ios/comun (T4, D5/P18).
+# Método adaptado de FrankBetances/Valeria:ios/comun/.github/workflows/ios.yml a Flutter puro.
+# No toca ci.yml ni la rama main.
+# - Job `gates` (ubuntu-latest): gates.sh --fast (incluye dart format, flutter analyze,
+#   flutter test, check_ios_plist, check_canal_ios, check_ci_timeouts y todos los gates de contenido).
+# - Job `simulador` (macos-15, needs: gates): arranca automáticamente en push a ios/comun
+#   cuando cambian ios/**, lib/**, assets/**, pubspec.yaml, .github/workflows/ios.yml
+#   o tools/ios-sim-*.sh (y con workflow_dispatch de reserva). Un solo build por run,
+#   sin CocoaPods, con capturas en iPhone e iPad en gl y es (12 capturas mínimo).
+
+on:
+  push:
+    branches:
+      - ios/comun
+    paths-ignore:
+      - 'docs/**.md'
+      - 'docs/**.html'
+      - 'docs/capturas/**'
+      - 'README.md'
+      - 'CLAUDE.md'
+  workflow_dispatch:
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gates:
+    name: Gates (Flutter 3.47.9 + contenido + iOS plist/canal)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      run_sim: ${{ steps.cambios.outputs.run_sim }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detectar si el push requiere simulador macOS (D5)
+        id: cambios
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run_sim=true" >> "$GITHUB_OUTPUT"
+            echo "workflow_dispatch: simulador activado."
+            exit 0
+          fi
+          BEFORE="${{ github.event.before }}"
+          SHA="${{ github.sha }}"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "run_sim=true" >> "$GITHUB_OUTPUT"
+            echo "Sin commit base anterior; simulador activado."
+            exit 0
+          fi
+          CHANGED=$(git diff --name-only "$BEFORE" "$SHA" || true)
+          echo "=== Ficheros cambiados ==="
+          echo "$CHANGED"
+          if printf '%s\n' "$CHANGED" | grep -qE '^(ios/|lib/|assets/|pubspec\.yaml$|\.github/workflows/ios\.yml$|tools/ios-sim-)'; then
+            echo "run_sim=true" >> "$GITHUB_OUTPUT"
+            echo "Cambios de app/iOS/workflow detectados: simulador activado."
+          else
+            echo "run_sim=false" >> "$GITHUB_OUTPUT"
+            echo "Solo cambios fuera de app/iOS: se ahorra el job macOS."
+          fi
+
+      - name: Set up Flutter 3.47.9
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.9
+          cache: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install content gate Python dependencies
+        timeout-minutes: 10
+        run: pip install numpy Pillow pyyaml
+
+      - name: Install ffmpeg for voice level gate
+        timeout-minutes: 15
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y -qq ffmpeg
+
+      - name: Run gates (format, analyze, test, content & iOS gates)
+        run: bash tools/gates.sh --fast
+
+  simulador:
+    name: Simulador iOS Release (iPhone e iPad · gl y es)
+    needs: gates
+    if: needs.gates.outputs.run_sim == 'true'
+    runs-on: macos-15
+    timeout-minutes: 55
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 26.x
+        run: |
+          set -euo pipefail
+          ls -d /Applications/Xcode*.app
+          if [ -d /Applications/Xcode_26.2.app ]; then
+            BEST="/Applications/Xcode_26.2.app"
+          else
+            BEST=$(ls -d /Applications/Xcode_26.2*.app /Applications/Xcode_26.1*.app /Applications/Xcode_26.0*.app /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -n 1)
+          fi
+          if [ -z "${BEST:-}" ]; then
+            BEST=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
+          fi
+          echo "Selecting Xcode: $BEST"
+          sudo xcode-select -s "$BEST/Contents/Developer"
+          xcodebuild -version
+          swift --version
+
+      - name: Set up Flutter 3.47.9
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.9
+          cache: true
+
+      - name: flutter pub get
+        timeout-minutes: 10
+        run: flutter pub get
+
+      - name: Select available iPhone and iPad simulators
+        id: sim
+        run: |
+          set -euo pipefail
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, subprocess, sys
+          raw = subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"])
+          d = json.loads(raw)["devices"]
+          iphones, ipads = [], []
+          for rt, devs in sorted(d.items(), reverse=True):
+              if "iOS" not in rt:
+                  continue
+              for dev in devs:
+                  if not dev.get("isAvailable"):
+                      continue
+                  name = dev.get("name", "")
+                  if "iPhone" in name:
+                      iphones.append((rt, name, dev["udid"]))
+                  elif "iPad" in name:
+                      ipads.append((rt, name, dev["udid"]))
+          def pick(cands, prefs):
+              for p in prefs:
+                  for c in cands:
+                      if p in c[1]:
+                          return c
+              return cands[0] if cands else None
+          ph = pick(iphones, ("iPhone 16 Pro", "iPhone 16", "iPhone 15", "iPhone 14"))
+          pd = pick(ipads, ("iPad Air", "iPad Pro", "iPad ("))
+          assert ph, "No hay simulador iPhone disponible"
+          assert pd, "No hay simulador iPad disponible"
+          print(f"iphone_udid={ph[2]}")
+          print(f"iphone_name={ph[1]}")
+          print(f"ipad_udid={pd[2]}")
+          print(f"ipad_name={pd[1]}")
+          sys.stderr.write(f"iPhone: {ph[1]} ({ph[2]})\niPad: {pd[1]} ({pd[2]})\n")
+          PY
+
+      - name: Build iOS Simulator Release (un solo build, sin CocoaPods)
+        id: build_ios
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          mkdir -p ios-sim-artifacts
+          if flutter build ios --simulator --release > ios-sim-artifacts/flutter-build.log 2>&1; then
+            APP=$(find build/ios/iphonesimulator -maxdepth 1 -name '*.app' | head -n 1)
+          else
+            echo "flutter build ios --simulator --release no soportado; usando xcodebuild Release para iphonesimulator."
+            flutter build ios --config-only --release --no-codesign >> ios-sim-artifacts/flutter-build.log 2>&1
+            if ! xcodebuild \
+              -workspace ios/Runner.xcworkspace \
+              -scheme Runner \
+              -configuration Release \
+              -sdk iphonesimulator \
+              -destination "platform=iOS Simulator,id=${{ steps.sim.outputs.iphone_udid }}" \
+              -derivedDataPath ios/build \
+              ARCHS=arm64 \
+              ONLY_ACTIVE_ARCH=YES \
+              CODE_SIGNING_ALLOWED=NO \
+              build > ios-sim-artifacts/xcodebuild.log 2>&1; then
+              echo "=== XCODEBUILD ERRORS ==="
+              grep -n -E "error:|fatal error:|Multiple commands produce|Undefined symbol|Command .* failed" ios-sim-artifacts/xcodebuild.log | head -n 80 || true
+              echo "=== LAST 60 LINES ==="
+              tail -n 60 ios-sim-artifacts/xcodebuild.log
+              exit 1
+            fi
+            APP=$(find ios/build/Build/Products/Release-iphonesimulator -maxdepth 1 -name '*.app' | head -n 1)
+          fi
+          test -d "${APP:-}" || { echo "ERROR: No se encontró el .app compilado"; exit 1; }
+          echo "APP compilada: $APP"
+          echo "app_path=$APP" >> "$GITHUB_OUTPUT"
+
+      - name: Install AXe (iOS Simulator UI tap CLI)
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          brew install cameroncooke/axe/axe
+          axe --version || true
+
+      - name: Smoke + 3-screen tour on iPhone (gl y es)
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          chmod +x tools/ios-sim-smoke.sh tools/ios-sim-tour.sh
+          APP="${{ steps.build_ios.outputs.app_path }}"
+          for lang in gl es; do
+            tools/ios-sim-smoke.sh "${{ steps.sim.outputs.iphone_udid }}" "com.earlify.descubreconlua" "$APP" "ios-sim-artifacts" "iphone" "$lang"
+            tools/ios-sim-tour.sh  "${{ steps.sim.outputs.iphone_udid }}" "com.earlify.descubreconlua" "ios-sim-artifacts" "iphone" "$lang"
+          done
+          xcrun simctl shutdown "${{ steps.sim.outputs.iphone_udid }}" || true
+
+      - name: Smoke + 3-screen tour on iPad (gl y es)
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          APP="${{ steps.build_ios.outputs.app_path }}"
+          for lang in gl es; do
+            tools/ios-sim-smoke.sh "${{ steps.sim.outputs.ipad_udid }}" "com.earlify.descubreconlua" "$APP" "ios-sim-artifacts" "ipad" "$lang"
+            tools/ios-sim-tour.sh  "${{ steps.sim.outputs.ipad_udid }}" "com.earlify.descubreconlua" "ios-sim-artifacts" "ipad" "$lang"
+          done
+          xcrun simctl shutdown "${{ steps.sim.outputs.ipad_udid }}" || true
+          ls -lh ios-sim-artifacts/
+          COUNT=$(ls -1 ios-sim-artifacts/*-0*.png | wc -l)
+          echo "Capturas de recorrido generadas: $COUNT"
+          test "$COUNT" -ge 12 || { echo "ERROR: Se esperaban al menos 12 capturas, hay $COUNT"; exit 1; }
+
+      - name: Upload iOS simulator screenshots and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-simulator-screenshots
+          path: ios-sim-artifacts/
+          retention-days: 7
