@@ -245,3 +245,8 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: el NDK lo descargaba Gradle en mitad de la compilación, sin reintento ni límite; check_ci_timeouts solo vigilaba curl, wget, apt-get y java -jar, no sdkmanager.
 - Guarda: .github/workflows/ci.yml (paso «Instalar el NDK (con reintentos)», antes de los gates: tres intentos con límite y la copia a medias quitada entre intentos) y tools/check_ci_timeouts.py (ahora también falla si un paso con sdkmanager no tiene límite de tiempo)
 
+## F-20261209-1 · El prompt de iOS para Antigravity pedía instalar Flutter en el ordenador de Frank y dejaba el Mac a mano
+- Qué pasó: el 9/12/2026 Claude Code dio a Frank el prompt del lado B de iOS con dos órdenes que chocaban con lo que Frank quería: instalar Flutter 3.47.9 y correr los gates en local, y lanzar el build de macOS solo a mano (`workflow_dispatch`). Antigravity empezó a trabajar con él. Frank: «Yo no quiero nada en mi ordenador, no quiero nada mano todo tiene que automatizarse». Lo hizo Claude Code.
+- Causa raíz: Claude Code escribió el prompt pensando en dónde corre él (un contenedor en la nube) y no en dónde corre Antigravity (el ordenador de Frank), y no preguntó dónde se ejecutaba cada lado antes de mandar instalar nada.
+- Guarda: tools/check_prompt_local.py (en tools/gates.sh: falla si el prompt vigente de docs/PROMPTS_ANTIGRAVITY.md pide instalar algo, correr gates o tests «en local», o lanzar algo a mano con workflow_dispatch; en rojo con el texto del prompt del 9/12/2026) y docs/COORDINACION-IOS.md (§8, D5)
+

@@ -854,3 +854,10 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [ ] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia:
 - [ ] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia:
 - [ ] Firma y subida a TestFlight desde la nube sin EAS, con la subida aceptada por App Store Connect · evidencia:
+> (09/12/2026) «ya esta , ademas ahora el repo de descubre con lua es publico, dame el prompt para antigravity»
+> (09/12/2026) «Yo necesito que todo se haga en GitHub , necesito ahorrar lo máximo posible de Xcode»
+> (09/12/2026) «Yo no quiero nada en mi ordenador, no quiero nada mano todo tiene que automatizarse»
+> (09/12/2026) «Vamos a ver, joder ya Antigravity está trabajando con el prom que me diste y si es equivocado es tu culpa»
+- [ ] Nada se instala ni se compila en el ordenador de Frank y nada se lanza a mano: ios.yml corre los gates en Linux y, si salen en verde, el build de simulador en macos-15 solo, con cada push de código a ios/comun · evidencia:
+- [ ] El Mac se gasta lo mínimo: un solo build por run, iPhone e iPad en el mismo job, sin CocoaPods, con caché de Flutter, y cancelado si llega otro push · evidencia:
+- [x] El prompt vigente para Antigravity no pide instalar nada ni correr nada en el ordenador de Frank · evidencia: tools/check_prompt_local.py (en tools/gates.sh; en rojo con el prompt del 9/12/2026 que pedía instalar Flutter 3.47.9)

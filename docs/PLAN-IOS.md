@@ -6,10 +6,10 @@
 
 Reglas para todas las tareas:
 
-- Ningún lado tiene Mac: lo que necesita Xcode corre en `macos-15` de GitHub
-  Actions, solo con `workflow_dispatch` (repo privado, minutos ×10).
-- Antes de cada push que toque `lib/`, `ios/`, `test/` o `.github/`: en local
-  `bash tools/gates.sh`, `flutter analyze` y `flutter test` en verde (R000).
+- Todo en GitHub y automático (D5 de `docs/COORDINACION-IOS.md` §8, que manda
+  sobre este plan): nada se instala ni se compila en el ordenador de Frank; los
+  gates los corre `ios.yml` en Linux con cada push a `ios/comun`, y el Mac
+  (`macos-15`) arranca solo cuando cambia código y los gates salen en verde.
 - `android/` no se toca. Si una tarea lo necesitara, se para y se pregunta.
 - Ninguna tarea puede decir «visto en iOS»: como mucho «en simulador».
 

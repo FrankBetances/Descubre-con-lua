@@ -80,9 +80,9 @@ Cada línea dice con qué se comprobó.
 - `grep -rn "Platform.isAndroid|Platform.isIOS|AndroidView|defaultTargetPlatform" lib`
   no da ninguna coincidencia: hoy no hay bifurcación de plataforma en `lib/`.
 - `assets/voice` pesa **532 MB** (`du -sh`).
-- El repositorio es **privado** (API de GitHub, `visibility: private`): cada
-  minuto de `macos-*` en Actions cuenta ×10 de la cuota. Por eso los jobs
-  macOS corren **solo con `workflow_dispatch`**, nunca en cada push.
+- El repositorio es **público** desde el 9/12/2026 (lo dijo Frank; antes la
+  API daba `private`). Los minutos de `macos-*` de un repo público no gastan
+  cuota, pero cada build tarda: se gastan lo mínimo (§8, D5).
 - Android: `applicationId "com.earlify.descubreconlua"` en
   `android/app/build.gradle`.
 - En Valeria la firma y la subida a TestFlight las hacía EAS. **Aquí hay que
@@ -111,6 +111,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [A] T0 · Rama `ios/comun` desde `main` (`ee8a6d1b`), este documento, `docs/PLAN-IOS.md`, O-20261209-1 en `docs/ORDENES.md` y línea de plataforma de `CLAUDE.md` cambiada. Lado A sin obrero: `Agent` denegado por R00.
 - 2026-12-09 · [A] D1 decidida por Frank: bundle `com.earlify.descubreconlua`. T1 reclamada por A.
 - 2026-12-09 · [A] T1 · `ios/` (bundle `com.earlify.descubreconlua`, «Descubre con Lúa», gl/es, `ITSAppUsesNonExemptEncryption=false`, sin red ni segundo plano), icono y arranque desde la rejilla de Lúa (`tools/build_launcher_icons.py --solo-ios`) y gate `tools/check_ios_plist.py` en `tools/gates.sh`. `android/` sin tocar. T1 `EN REVISIÓN` hasta compilar en T4; T2 reclamada por A.
+- 2026-12-09 · [A] D5 (Frank): todo en GitHub y automático, nada en su ordenador, lo mínimo de Mac. Corrige el prompt del lado B (pedía instalar Flutter en local y dejaba el Mac a mano): manda §8 D5 y el prompt P18 vigente. Repo público. F-20261209-1.
 
 ## 7. Plan de trabajo
 
@@ -130,6 +131,34 @@ en cada una. Builds y procesos pesados, solo en CI.
   no tiene red ni cifrado propio en `lib/` (por verificar en T7 con `grep`).
 - **D3. Abierta:** cómo se firma y se sube sin EAS. Recomendación en
   `docs/PLAN-IOS.md` (T6).
+- **D5. DECIDIDA (Frank, 9/12/2026): todo en GitHub, todo automático, lo
+  mínimo de Xcode.** Palabras de Frank: «Yo necesito que todo se haga en GitHub,
+  necesito ahorrar lo máximo posible de Xcode» y «Yo no quiero nada en mi
+  ordenador, no quiero nada mano todo tiene que automatizarse». Obliga a los dos
+  lados, por encima de cualquier prompt anterior:
+  1. **Nada se instala ni se compila en el ordenador de Frank.** Ni Flutter, ni
+     Xcode, ni gates. Antigravity solo edita ficheros y usa git.
+  2. **Los gates los corre GitHub.** `ios.yml` lanza en `ubuntu-latest`, con
+     cada push a `ios/comun`, `tools/gates.sh`, `flutter analyze` y
+     `flutter test`. Un push que deja ese job en rojo se arregla en el
+     siguiente push, antes de empezar otra tarea.
+  3. **El Mac arranca solo, nunca a mano**: el job `simulador` (`macos-15`)
+     corre con cada push a `ios/comun` que toque `ios/**`, `lib/**`,
+     `assets/**`, `pubspec.yaml` o `.github/workflows/ios.yml`, y solo si el
+     job de gates salió en verde (`needs: gates`). `workflow_dispatch` se
+     queda solo de reserva.
+  4. **Un solo build por run**: se compila una vez y con esa app se sacan las
+     capturas de iPhone y de iPad, en gl y es, en el mismo job.
+  5. **Sin CocoaPods** (la app no tiene paquetes) y con caché de Flutter
+     (`subosito/flutter-action` con `cache: true`).
+  6. `concurrency` con `cancel-in-progress: true`: si llega otro push, el run
+     viejo se cancela.
+  7. Los arreglos de disposición (T5) se prueban antes con widget tests a
+     tamaño de iPhone (390×844) y de iPad (820×1180) en el job de Linux.
+  8. Lo único que no se automatiza lo exige Apple a Frank, una sola vez: crear
+     la app en App Store Connect, crear la clave de API y guardarla como
+     secretos de GitHub, e instalar TestFlight en su iPhone. Después, la subida
+     a TestFlight también es automática (T6).
 - **D4. Abierta:** primer TestFlight sin RA (recomendado, como en Valeria);
   ARKit, aparte y solo con el «sí» de Frank.
 
