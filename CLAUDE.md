@@ -196,7 +196,7 @@ Este archivo importaba `.agents/rules/01-producto.md`, `02-flutter-android.md` y
 
 No edites `.agents/` sin autorización: es la configuración de Antigravity.
 
-Plataforma de esta fase: **solo Android**. No crees ni borres `ios/`.
+Plataformas: **Android y, desde la orden de Frank del 9/12/2026 (O-20261209-1), iOS**. Se puede crear `ios/` en la rama `ios/comun` según `docs/COORDINACION-IOS.md`. Android no se toca y no se rompe: `android/` sigue igual y los gates de `ci.yml` siguen en verde.
 
 ## Reglas de trabajo (obligatorias, no negociables)
 

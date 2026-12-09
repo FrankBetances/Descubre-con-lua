@@ -838,3 +838,18 @@ Reparto: Claude Code.
 - [x] Un solo comando lo hace entero: comprueba el CI en verde de la rama para ese commit, sube a main sin reescribir nada y espera el CI de main · evidencia: tools/subir_a_main.sh (se para si el run de la rama no está en verde o si main tiene commits que la rama no tiene; relanza una vez un run de main cancelado por tiempo)
 - [x] El fallo, en docs/FALLOS.md con su guarda · evidencia: docs/FALLOS.md (F-20261202-3) y tools/check_fallos.py
 
+
+## O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan
+Estado: abierta
+> (09/12/2026) «He conseguido compilar una versión para iOS de Valeria. Quiero hacer lo mismo con Descubre con Lúa, compilando igual en la nube. Opus es director y Sonnet obrero; Antigravity Neon dirige su lado y Hydrogen es obrero. Cuando en un lado se agoten los créditos se trabaja desde el otro, y cada tarea se guarda inmediatamente para que el otro pueda verla. Todo se compila en la nube y todo el proceso se automatiza igual que en Valeria.»
+Fuente: FrankBetances/Valeria:ios/comun (docs/COORDINACION-IOS.md, docs/PLAN-IOS.md y .github/workflows/ios.yml, leídos en 293056e); se copia el método, no el contenido. De este repositorio: android/app/src/main/kotlin/com/earlify/descubreconlua/MainActivity.kt (contrato del canal de audio) y lib/features/estimulacion/ar/ar_bridge.dart.
+Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-IOS.md §5.
+
+- [x] Rama ios/comun y un documento de coordinación con guardado por tarea, relevo entre lados, inventario comprobado, tabla de tareas, bitácora, decisiones de Frank y reglas para el lado B · evidencia: docs/COORDINACION-IOS.md
+- [x] Plan con tareas cerradas, ficheros disjuntos por ola y criterio de terminada en cada una · evidencia: docs/PLAN-IOS.md
+- [ ] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia:
+- [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia:
+- [ ] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia:
+- [ ] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia:
+- [ ] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia:
+- [ ] Firma y subida a TestFlight desde la nube sin EAS, con la subida aceptada por App Store Connect · evidencia:
