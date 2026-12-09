@@ -20,6 +20,7 @@ on:
       - 'docs/capturas/**'
       - 'README.md'
       - 'CLAUDE.md'
+      - '.github/workflows/ios-testflight.yml'
   workflow_dispatch:
 
 concurrency:

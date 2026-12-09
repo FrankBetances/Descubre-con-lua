@@ -91,23 +91,25 @@ jobs:
           printf '%s\n' "$APPLE_ASC_API_KEY_P8" > "$RUNNER_TEMP/asc/AuthKey_${APPLE_ASC_KEY_ID}.p8"
           echo "ASC_KEY_PATH=$RUNNER_TEMP/asc/AuthKey_${APPLE_ASC_KEY_ID}.p8" >> "$GITHUB_ENV"
 
-      - name: Archivar con firma automática
+      - name: Archivar sin firma de desarrollo (firma de distribución al exportar)
         timeout-minutes: 30
         run: |
           set -euo pipefail
           mkdir -p ios-testflight
+          # Run 48362394470: archive pedía un perfil «iOS App Development» y fallaba
+          # porque el equipo no tiene dispositivos registrados. Archivando sin firma de
+          # desarrollo, `-exportArchive` con `method=app-store-connect` y
+          # `signingStyle=automatic` firma con Apple Distribution sin exigir UDIDs.
           if ! xcodebuild archive \
             -workspace ios/Runner.xcworkspace \
             -scheme Runner \
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -archivePath "$RUNNER_TEMP/Runner.xcarchive" \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$ASC_KEY_PATH" \
-            -authenticationKeyID "$APPLE_ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$APPLE_ASC_ISSUER_ID" \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
-            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
             > ios-testflight/archive.log 2>&1; then
             grep -n -E "error:|fatal error:|No profiles|No signing certificate|Command .* failed" ios-testflight/archive.log | head -n 60 || true
             tail -n 60 ios-testflight/archive.log
