@@ -56,11 +56,15 @@ jobs:
           "$RUNNER_TEMP/py/bin/python" tools/check_ios_plist.py
           "$RUNNER_TEMP/py/bin/python" tools/check_canal_ios.py
 
-      - name: Elegir Xcode 26.x
+      - name: Elegir el Xcode estable más nuevo (ITMS-90725)
         timeout-minutes: 2
         run: |
           set -euo pipefail
-          BEST=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -n 1)
+          # Apple (ITMS-90725, build 4): desde abril de 2027 solo acepta apps
+          # compiladas con el SDK de iOS 27 o posterior. Se usa el Xcode estable
+          # más nuevo del runner (27 en cuanto GitHub lo instale), nunca una beta.
+          ls -d /Applications/Xcode*.app
+          BEST=$(ls -d /Applications/Xcode_[0-9]*.app 2>/dev/null | grep -viE 'beta|_rc|release_candidate' | sort -V | tail -n 1)
           test -n "$BEST" || BEST=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
           echo "Xcode: $BEST"
           sudo xcode-select -s "$BEST/Contents/Developer"

@@ -130,6 +130,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [B] T5 · Run `48364703236`: gates de contenido e iOS en verde; `flutter analyze` y `flutter test` fallaron en `test/features/ios_layout_iphone_ipad_test.dart` (`MockOfflineAudioService` y `onIrACalendario` inexistentes en `HoxeDocentesScreen`). Corregidos parámetros del constructor (`agora: DateTime(2026, 10, 5)` sin `audioService`/`onIrACalendario`) y relanzando gates en GitHub.
 - 2026-12-09 · [B] T6 · Run TestFlight `48364703130` (`0e5f647d`) en VERDE (21m29s): build `4` firmado con Apple Distribution y subido a App Store Connect / TestFlight. T6 pasa a `EN REVISIÓN · subido a App Store Connect, falta que Frank lo instale (T8)` (no visto en iOS real).
 - 2026-12-09 · [B] T5 · Run `48372632285` (`037d5700`) `gates` en VERDE (25m53s) y run `48377982405` (`5837ab5f`, `gates` 20m20s + `simulador` 25m57s) en VERDE con las 12 capturas actualizadas verificadas una a una en `docs/revision-simulador-ios.md` (iPhone e iPad en `gl` y `es`, iPad centrado a 600/640 pt, cero `RenderFlex`, en simulador). T5 `HECHA`.
+- 2026-12-09 · [A] T6 · Apple aceptó el build 4 (App Apple ID 6845088069, versión 1.0.0) con el aviso ITMS-90725: compilado con el SDK de iOS 26.2; desde abril de 2027 hará falta el SDK de iOS 27 (Xcode 27). `ios-testflight.yml` usa ahora el Xcode estable más nuevo del runner en vez de forzar 26.x. Que el runner tenga ya Xcode 27 no está verificado: lo dirá el registro del paso «Elegir el Xcode».
 
 ## 7. Plan de trabajo
 
