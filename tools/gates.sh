@@ -93,6 +93,7 @@ run_gate "contact address" python3 tools/check_contact_email.py
 run_gate "prompt de Antigravity sin nada en el ordenador de Frank" python3 tools/check_prompt_local.py
 run_gate "iOS: bundle, sin red, sin segundo plano, icono sin alfa" python3 tools/check_ios_plist.py
 run_gate "iOS: canal de audio igual que en Android" python3 tools/check_canal_ios.py
+run_gate "iOS: tocar solo el flujo de TestFlight no sube un build (F-20261210-1)" python3 tools/check_ios_testflight.py
 # Nace del Calendario, que llegó al aparato como un disco girando para siempre
 # porque `assets/content/calendario/` no estaba en pubspec.yaml. Un asset que
 # falta no rompe la compilación: rompe una pantalla, en silencio.

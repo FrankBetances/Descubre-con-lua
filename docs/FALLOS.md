@@ -250,3 +250,7 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: Claude Code escribió el prompt pensando en dónde corre él (un contenedor en la nube) y no en dónde corre Antigravity (el ordenador de Frank), y no preguntó dónde se ejecutaba cada lado antes de mandar instalar nada.
 - Guarda: tools/check_prompt_local.py (en tools/gates.sh: falla si el prompt vigente de docs/PROMPTS_ANTIGRAVITY.md pide instalar algo, correr gates o tests «en local», o lanzar algo a mano con workflow_dispatch; en rojo con el texto del prompt del 9/12/2026) y docs/COORDINACION-IOS.md (§8, D5)
 
+## F-20261210-1 · Un cambio del flujo de TestFlight subió un build que Frank no pidió
+- Qué pasó: el 10/12/2026, para resolver el aviso ITMS-90725, Claude Code cambió .github/workflows/ios-testflight.yml para compilar en macos-26. Como el flujo se disparaba con cualquier cambio de su propio fichero, ese push compiló y subió el build 7 a TestFlight. Frank: «yo no te mandé hacer un nuevo build, yo te mandé a corregir el mecanismo que es muy distinto». Lo hizo Claude Code.
+- Causa raíz: Claude Code no miró qué dispara el flujo antes de empujar un cambio en él; el propio fichero estaba en las rutas del push.
+- Guarda: tools/check_ios_testflight.py (en tools/gates.sh: falla si cambiar solo el flujo de TestFlight sube un build)

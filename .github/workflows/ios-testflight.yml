@@ -18,6 +18,9 @@ on:
       - 'assets/**'
       - 'pubspec.yaml'
       - '.github/workflows/ios-testflight.yml'
+      # F-20261210-1: cambiar solo este fichero no sube un build a TestFlight.
+      # La negación va después y manda: un build sale solo con código de la app.
+      - '!.github/workflows/ios-testflight.yml'
   workflow_dispatch:
 
 concurrency:

@@ -862,3 +862,8 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [ ] Nada se instala ni se compila en el ordenador de Frank y nada se lanza a mano: ios.yml corre los gates en Linux y, si salen en verde, el build de simulador en macos-15 solo, con cada push de código a ios/comun · evidencia:
 - [ ] El Mac se gasta lo mínimo: un solo build por run, iPhone e iPad en el mismo job, sin CocoaPods, con caché de Flutter, y cancelado si llega otro push · evidencia:
 - [x] El prompt vigente para Antigravity no pide instalar nada ni correr nada en el ordenador de Frank · evidencia: tools/check_prompt_local.py (en tools/gates.sh; en rojo con el prompt del 9/12/2026 que pedía instalar Flutter 3.47.9)
+> (10/12/2026, sobre el aviso ITMS-90725 del build 6) «Y entonces, con respecto a esto, qué solución tenemos»
+> (10/12/2026) «Pero yo no te mandé hacer un nuevo build , yo te mandé a corregir el mecanismo que es muy distinto»
+Fuente: ninguna: no se copia nada de otro producto; datos del run 48514692278 (log del paso «Elegir el Xcode estable más nuevo»: el Mac macos-26 tiene de Xcode 26.0 a 26.6, ningún 27) y la tabla publicada de la imagen (actions/runner-images, images/macos/macos-26-arm64-Readme.md, leída el 10/12/2026: Xcode 26.6 como máximo).
+- [x] Cambiar solo el flujo de TestFlight no sube un build a TestFlight · evidencia: tools/check_ios_testflight.py (en tools/gates.sh; en rojo sin la negación) y .github/workflows/ios-testflight.yml (negación de su propia ruta)
+- [ ] Cuando GitHub tenga Xcode 27 estable, el build siguiente sale con el SDK de iOS 27 y Apple deja de mandar ITMS-90725 · evidencia:
