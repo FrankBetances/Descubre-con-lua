@@ -132,6 +132,7 @@ Estados: `LIBRE` · `RECLAMADA` · `EN CURSO` · `PAUSADA` · `EN REVISIÓN` · 
 - 2026-12-09 · [B] T5 · Run `48372632285` (`037d5700`) `gates` en VERDE (25m53s) y run `48377982405` (`5837ab5f`, `gates` 20m20s + `simulador` 25m57s) en VERDE con las 12 capturas actualizadas verificadas una a una en `docs/revision-simulador-ios.md` (iPhone e iPad en `gl` y `es`, iPad centrado a 600/640 pt, cero `RenderFlex`, en simulador). T5 `HECHA`.
 - 2026-12-09 · [A] T6 · Apple aceptó el build 4 (App Apple ID 6845088069, versión 1.0.0) con el aviso ITMS-90725: compilado con el SDK de iOS 26.2; desde abril de 2027 hará falta el SDK de iOS 27 (Xcode 27). `ios-testflight.yml` usa ahora el Xcode estable más nuevo del runner en vez de forzar 26.x. Que el runner tenga ya Xcode 27 no está verificado: lo dirá el registro del paso «Elegir el Xcode».
 - 2026-12-10 · [A] T6 · Build 6 (run 48403246890) aceptado otra vez con ITMS-90725: el registro muestra que `macos-15` tiene como mucho Xcode 26.3 (SDK de iOS 26.2). `ios-testflight.yml` pasa a `runs-on: macos-26` y avisa en el run si tampoco hay Xcode 27. Que `macos-26` tenga Xcode 27 no está verificado: lo dirá el registro del siguiente run.
+- 2026-12-10 · [A] T6 · Run 48514692278 en verde: build 7 subido desde `macos-26-arm64` con Xcode 26.6 (17F113), el más nuevo que GitHub tiene hoy. Tampoco hay Xcode 27 en `macos-26`: el aviso ITMS-90725 seguirá hasta que GitHub lo instale; el flujo lo cogerá solo. Plazo de Apple: abril de 2027.
 
 ## 7. Plan de trabajo
 
