@@ -9,8 +9,10 @@ import 'offline_audio_service.dart';
 class MockOfflineAudioService implements OfflineAudioService {
   bool _isPlaying = false;
   String? _currentAssetPath;
+  double _currentSpeed = 1.0;
   final StreamController<bool> _controller = StreamController<bool>.broadcast();
   final List<String> _callLog = [];
+  final List<double> _speedLog = [];
   bool _isDisposed = false;
 
   @override
@@ -20,20 +22,29 @@ class MockOfflineAudioService implements OfflineAudioService {
   String? get currentAssetPath => _currentAssetPath;
 
   @override
+  double get currentSpeed => _currentSpeed;
+
+  @override
   Stream<bool> get isPlayingStream => _controller.stream;
 
   /// Unmodifiable list of method calls recorded for testing verification.
   List<String> get callLog => List.unmodifiable(_callLog);
 
+  /// Unmodifiable list of playback speeds recorded for testing verification.
+  List<double> get speedLog => List.unmodifiable(_speedLog);
+
   @override
-  Future<void> playAsset(String assetPath) async {
+  Future<void> playAsset(String assetPath, {double? speed}) async {
     _checkDisposed();
     if (assetPath.trim().isEmpty) {
       throw ArgumentError('Asset path cannot be empty');
     }
+    final effectiveSpeed = (speed ?? 1.0).clamp(0.5, 2.0);
     _currentAssetPath = assetPath;
+    _currentSpeed = effectiveSpeed;
     _isPlaying = true;
     _callLog.add('playAsset:$assetPath');
+    _speedLog.add(effectiveSpeed);
     _controller.add(true);
   }
 
@@ -57,7 +68,9 @@ class MockOfflineAudioService implements OfflineAudioService {
   void reset() {
     _isPlaying = false;
     _currentAssetPath = null;
+    _currentSpeed = 1.0;
     _callLog.clear();
+    _speedLog.clear();
     if (!_isDisposed) {
       _controller.add(false);
     }

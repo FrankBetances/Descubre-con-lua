@@ -7,6 +7,7 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 
 /// Las palabras inglesas de UN día del curso: las nuevas y las que se repasan.
@@ -313,6 +314,8 @@ class PalabraConXesto extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final xesto = palabra.tprAction.resolve(language).trim();
+    final item = palabra.toWordItem();
+    final phonetic = item.phoneticFor(language);
     return Padding(
       padding: const EdgeInsets.only(bottom: AppTheme.spaceSm),
       child: Column(
@@ -363,7 +366,32 @@ class PalabraConXesto extends StatelessWidget {
                 ),
               ],
             ),
-          const SizedBox(height: 3),
+          if (phonetic.isNotEmpty || audioService != null) ...[
+            const SizedBox(height: 6),
+            Wrap(
+              spacing: 8,
+              runSpacing: 6,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                if (phonetic.isNotEmpty)
+                  Text(
+                    '[$phonetic]',
+                    style: TextStyle(
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w700,
+                      color: context.acento,
+                    ),
+                  ),
+                if (audioService case final svc?)
+                  SlowSpeedWordButton(
+                    audioService: svc,
+                    wordItem: item,
+                    language: language,
+                  ),
+              ],
+            ),
+          ],
+          const SizedBox(height: 4),
           Text.rich(
             TextSpan(
               children: [

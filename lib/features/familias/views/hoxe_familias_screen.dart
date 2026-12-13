@@ -14,8 +14,10 @@ import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
+import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/storage/calendario_store.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../rutinas/widgets/daily_micro_capsules_planner.dart';
 import '../../../data/models/fsrs_card_model.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../data/models/calendario_model.dart';
@@ -67,6 +69,7 @@ class HoxeFamiliasScreen extends StatefulWidget {
     required this.cursoId,
     required this.onCambiarCurso,
     this.audioService,
+    this.abilityStore,
     this.agora,
   });
 
@@ -77,6 +80,7 @@ class HoxeFamiliasScreen extends StatefulWidget {
   final String cursoId;
   final ValueChanged<String> onCambiarCurso;
   final OfflineAudioService? audioService;
+  final AbilityRatingStore? abilityStore;
 
   /// Para los tests: el día que se quiere ver. Por defecto, hoy.
   final DateTime? agora;
@@ -91,13 +95,27 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
   SteamUnit? _steam;
   Leccions? _leccions;
   bool _cargando = true;
+  late final AbilityRatingStore _abilityStore =
+      widget.abilityStore ?? AbilityRatingStore.crear();
+  late final bool _ownsAbilityStore = widget.abilityStore == null;
 
   late DiaQueToca _toca = DiaQueToca.para(agora: widget.agora);
 
   @override
   void initState() {
     super.initState();
+    if (!_abilityStore.loaded) {
+      _abilityStore.cargar();
+    }
     _cargar();
+  }
+
+  @override
+  void dispose() {
+    if (_ownsAbilityStore) {
+      _abilityStore.dispose();
+    }
+    super.dispose();
   }
 
   @override
@@ -1001,6 +1019,35 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     ],
                     const SizedBox(height: 16),
                   ],
+                );
+              },
+            ),
+            // Planificador intradía de 3 micro-cápsulas de 5 min usando as mesmas
+            // palabras activas do día (TPR/opostos, rutina cotiá, conto de Lúa).
+            const SizedBox(height: 12),
+            ListenableBuilder(
+              listenable: _abilityStore,
+              builder: (context, _) {
+                final lessonWords = [
+                  for (final w in plan?.newWords ?? const <TprWord>[])
+                    w.toWordItem(),
+                ];
+                final activeWords =
+                    DailyMicroCapsulesPlanner.resolveActiveDailyWords(
+                  cursoId: widget.cursoId,
+                  ageMonths: nenoActivo?.mesesEn(agora),
+                  wordScores: _abilityStore.wordScores,
+                  lessonWords: lessonWords,
+                );
+                return DailyMicroCapsulesPlanner(
+                  cursoId: widget.cursoId,
+                  ageMonths: nenoActivo?.mesesEn(agora),
+                  language: lang,
+                  onLanguageChanged: widget.onLanguageChanged,
+                  audioService: widget.audioService,
+                  abilityStore: _abilityStore,
+                  activeDailyWords: activeWords,
+                  agora: agora,
                 );
               },
             ),

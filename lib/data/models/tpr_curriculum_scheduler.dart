@@ -4,7 +4,9 @@ import 'package:flutter/services.dart' show rootBundle;
 
 import '../../core/localization/app_language.dart';
 import '../../core/localization/localized_string.dart';
+import 'phonetic_viseme_lexicon.dart';
 import 'progresion_model.dart';
+import 'word_item_model.dart';
 
 /// Una palabra (o frase) inglesa del curso, con su significado y su gesto.
 ///
@@ -31,6 +33,10 @@ class TprWord {
   /// del que vuelve (aquí es repaso, no nueva). Lo escribe tools/vocab_idade.py.
   final String? volve;
 
+  final String? _phoneticEs;
+  final String? _phoneticGl;
+  final List<VisemeFrame>? _visemeSequence;
+
   const TprWord({
     required this.id,
     required this.en,
@@ -40,10 +46,16 @@ class TprWord {
     required this.category,
     this.lamina,
     this.volve,
-  });
+    String? phoneticEs,
+    String? phoneticGl,
+    List<VisemeFrame>? visemeSequence,
+  })  : _phoneticEs = phoneticEs,
+        _phoneticGl = phoneticGl,
+        _visemeSequence = visemeSequence;
 
   factory TprWord.fromJson(Map<String, dynamic> json) {
     final accion = json['tprAction'];
+    final rawVisemes = json['visemeSequence'];
     return TprWord(
       id: json['id'] as String,
       en: json['en'] as String,
@@ -55,11 +67,41 @@ class TprWord {
       category: json['category'] as String? ?? 'noun',
       lamina: json['lamina'] as String?,
       volve: json['volve'] as String?,
+      phoneticEs: json['phoneticEs'] as String?,
+      phoneticGl: json['phoneticGl'] as String?,
+      visemeSequence: rawVisemes is List
+          ? List.unmodifiable([
+              for (final v in rawVisemes)
+                if (v is Map)
+                  VisemeFrame.fromJson(Map<String, dynamic>.from(v)),
+            ])
+          : null,
     );
   }
 
   /// Lo que la palabra significa, en la lengua en que se lee la app.
   String significado(AppLanguage lang) => lang == AppLanguage.gl ? gl : es;
+
+  WordItem toWordItem() => PhoneticVisemeLexicon.resolve(
+        en,
+        meaning: LocalizedString(gl: gl, es: es),
+        laminaKey: lamina,
+        tprGesture: tprAction,
+      ).copyWith(
+        phoneticEs: _phoneticEs,
+        phoneticGl: _phoneticGl,
+        visemeSequence: _visemeSequence,
+      );
+
+  String get phoneticEs => _phoneticEs ?? toWordItem().phoneticEs;
+
+  String get phoneticGl => _phoneticGl ?? toWordItem().phoneticGl;
+
+  String phoneticFor(AppLanguage lang) =>
+      lang == AppLanguage.gl ? phoneticGl : phoneticEs;
+
+  List<VisemeFrame> get visemeSequence =>
+      _visemeSequence ?? toWordItem().visemeSequence;
 }
 
 /// Lo que toca un día: las palabras nuevas y las que se repasan.

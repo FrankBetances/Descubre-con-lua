@@ -44,6 +44,8 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
   private let channel: FlutterMethodChannel
   private var player: AVAudioPlayer?
   private var currentAsset: String?
+  private var currentSpeed: Float = 1.0
+  private var isCompleted: Bool = false
 
   init(messenger: FlutterBinaryMessenger) {
     channel = FlutterMethodChannel(name: LuaAudioChannel.name, binaryMessenger: messenger)
@@ -80,7 +82,7 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
   private func play(_ assetPath: String, speed: Float, result: FlutterResult) {
     // Reanudar la misma grabación no la vuelve a empezar: la docente que pausa
     // a mitad de un verso espera que el pulso siga.
-    if let current = player, currentAsset == assetPath {
+    if let current = player, currentAsset == assetPath, currentSpeed == speed, !isCompleted {
       current.play()
       result(nil)
       return
@@ -114,6 +116,8 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
       newPlayer.play()
       player = newPlayer
       currentAsset = assetPath
+      currentSpeed = speed
+      isCompleted = false
       result(nil)
     } catch {
       releasePlayer()
@@ -122,6 +126,7 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
   }
 
   func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+    isCompleted = true
     channel.invokeMethod("onCompleted", arguments: nil)
   }
 
@@ -132,6 +137,8 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
     }
     player = nil
     currentAsset = nil
+    currentSpeed = 1.0
+    isCompleted = false
   }
 
   private func filesDir(_ result: FlutterResult) {

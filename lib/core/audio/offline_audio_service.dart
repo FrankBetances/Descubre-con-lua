@@ -6,7 +6,7 @@ import 'dart:async';
 /// with zero network interaction and complete testability.
 abstract class OfflineAudioService {
   /// Plays or resumes playback of a local offline asset file.
-  Future<void> playAsset(String assetPath);
+  Future<void> playAsset(String assetPath, {double? speed});
 
   /// Pauses current playback.
   Future<void> pause();
@@ -22,6 +22,9 @@ abstract class OfflineAudioService {
 
   /// Currently loaded asset path, if any.
   String? get currentAssetPath;
+
+  /// Effective playback rate for the current or last played track (e.g. 1.0 or 0.7).
+  double get currentSpeed;
 
   /// Releases audio resources.
   void dispose();

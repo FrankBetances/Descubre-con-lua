@@ -6,6 +6,8 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../../core/localization/app_language.dart';
 import '../../core/localization/localized_string.dart';
 import 'hogar_model.dart';
+import 'phonetic_viseme_lexicon.dart';
+import 'word_item_model.dart';
 
 LocalizedString _t(Object? v) => LocalizedString.fromJson(
     Map<String, dynamic>.from(v is Map ? v : const {}));
@@ -24,6 +26,10 @@ class PezaDaLeccion {
   /// O-20261111-2: la lámina que dibuja ESTA palabra y su gesto.
   final String? lamina;
 
+  final String? _phoneticEs;
+  final String? _phoneticGl;
+  final List<VisemeFrame>? _visemeSequence;
+
   const PezaDaLeccion({
     required this.tipo,
     required this.en,
@@ -31,10 +37,16 @@ class PezaDaLeccion {
     this.xesto,
     this.que,
     this.lamina,
-  });
+    String? phoneticEs,
+    String? phoneticGl,
+    List<VisemeFrame>? visemeSequence,
+  })  : _phoneticEs = phoneticEs,
+        _phoneticGl = phoneticGl,
+        _visemeSequence = visemeSequence;
 
   factory PezaDaLeccion.fromJson(Map<String, dynamic> j) {
     final s = _t(j);
+    final rawVisemes = j['visemeSequence'];
     return PezaDaLeccion(
       tipo: j['tipo']?.toString() ?? 'palabra',
       en: j['en']?.toString() ?? '',
@@ -42,8 +54,38 @@ class PezaDaLeccion {
       xesto: j['xesto'] is Map ? _t(j['xesto']) : null,
       que: j['que'] is Map ? _t(j['que']) : null,
       lamina: j['lamina'] as String?,
+      phoneticEs: j['phoneticEs']?.toString(),
+      phoneticGl: j['phoneticGl']?.toString(),
+      visemeSequence: rawVisemes is List
+          ? List.unmodifiable([
+              for (final v in rawVisemes)
+                if (v is Map)
+                  VisemeFrame.fromJson(Map<String, dynamic>.from(v)),
+            ])
+          : null,
     );
   }
+
+  WordItem toWordItem() => PhoneticVisemeLexicon.resolve(
+        en,
+        meaning: significado,
+        laminaKey: lamina,
+        tprGesture: xesto,
+      ).copyWith(
+        phoneticEs: _phoneticEs,
+        phoneticGl: _phoneticGl,
+        visemeSequence: _visemeSequence,
+      );
+
+  String get phoneticEs => _phoneticEs ?? toWordItem().phoneticEs;
+
+  String get phoneticGl => _phoneticGl ?? toWordItem().phoneticGl;
+
+  String phoneticFor(AppLanguage lang) =>
+      lang == AppLanguage.gl ? phoneticGl : phoneticEs;
+
+  List<VisemeFrame> get visemeSequence =>
+      _visemeSequence ?? toWordItem().visemeSequence;
 }
 
 /// Lo que toca un día de la semana.

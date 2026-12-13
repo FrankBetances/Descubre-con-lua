@@ -3,6 +3,7 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:descubre_con_lua/core/brand/lua_valeria.dart';
+import 'package:descubre_con_lua/core/storage/ability_rating_store.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/proba_entrada.dart';
 import 'package:descubre_con_lua/features/criancas/reto_irmans.dart';
@@ -26,6 +27,7 @@ Future<void> testExecutable(FutureOr<void> Function() testMain) async {
       File(CatalogoProbaEntrada.assetPath).readAsStringSync()));
   CatalogoRetoIrmans.sembrar(CatalogoRetoIrmans.fromRaw(
       File(CatalogoRetoIrmans.assetPath).readAsStringSync()));
+  AbilityRatingStore.crear = AbilityRatingStore.enMemoria;
   CriancasStore.crear = () => CriancasStore.enMemoria(const [
         Crianza(id: 'c1', nome: 'Uxía', idade: 1, curso: 'curso_0_2'),
       ]);

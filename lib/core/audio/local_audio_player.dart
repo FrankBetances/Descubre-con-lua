@@ -31,6 +31,7 @@ class LocalAudioPlayer implements OfflineAudioService {
 
   bool _isPlaying = false;
   String? _currentAssetPath;
+  double _currentSpeed = 1.0;
   bool _isDisposed = false;
 
   LocalAudioPlayer({MethodChannel? channel}) : _platform = channel ?? _channel {
@@ -42,6 +43,9 @@ class LocalAudioPlayer implements OfflineAudioService {
 
   @override
   String? get currentAssetPath => _currentAssetPath;
+
+  @override
+  double get currentSpeed => _currentSpeed;
 
   @override
   Stream<bool> get isPlayingStream => _playing.stream;
@@ -62,16 +66,19 @@ class LocalAudioPlayer implements OfflineAudioService {
   }
 
   @override
-  Future<void> playAsset(String assetPath) async {
+  Future<void> playAsset(String assetPath, {double? speed}) async {
     _checkDisposed();
     if (assetPath.trim().isEmpty) {
       throw ArgumentError('Asset path cannot be empty');
     }
+    final effectiveSpeed = (speed ?? velocidadeVoz).clamp(0.5, 2.0);
     _currentAssetPath = assetPath;
+    _currentSpeed = effectiveSpeed;
     try {
       await _platform.invokeMethod<void>('play', {
         'asset': assetPath,
-        if (velocidadeVoz != 1.0) 'speed': velocidadeVoz,
+        'speed': effectiveSpeed,
+        'pitch': 1.0,
       });
       _emit(true);
     } on PlatformException catch (e) {

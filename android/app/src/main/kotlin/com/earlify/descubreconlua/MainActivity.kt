@@ -40,7 +40,9 @@ class MainActivity : FlutterActivity() {
                     if (asset.isNullOrBlank()) {
                         result.error("EMPTY_ASSET", "Asset path cannot be empty", null)
                     } else {
-                        play(asset, call.argument<Double>("speed") ?: 1.0, result)
+                        val speed = call.argument<Double>("speed") ?: 1.0
+                        val pitch = call.argument<Double>("pitch") ?: 1.0
+                        play(asset, speed, pitch, result)
                     }
                 }
                 "pause" -> {
@@ -66,11 +68,20 @@ class MainActivity : FlutterActivity() {
         }
     }
 
-    private fun play(assetPath: String, speed: Double, result: MethodChannel.Result) {
+    private fun play(
+        assetPath: String,
+        speed: Double,
+        pitch: Double,
+        result: MethodChannel.Result,
+    ) {
         // Resuming the same recording must not restart it from the beginning:
         // a teacher pausing mid-verse expects the pulse to continue.
         val current = player
-        if (current != null && currentAsset == assetPath) {
+        if (current != null &&
+            currentAsset == assetPath &&
+            currentSpeed == speed &&
+            !isCompleted
+        ) {
             runCatching { current.start() }
                 .onSuccess { result.success(null) }
                 .onFailure { result.error("PLAY_FAILED", it.message, null) }
@@ -96,19 +107,24 @@ class MainActivity : FlutterActivity() {
                     descriptor.startOffset,
                     descriptor.length,
                 )
-                setOnCompletionListener { channel?.invokeMethod("onCompleted", null) }
+                setOnCompletionListener {
+                    isCompleted = true
+                    channel?.invokeMethod("onCompleted", null)
+                }
                 prepare()
-                // O-20261109-4 (ACOPROS): en 0-2 años la voz va más lenta.
-                // setSpeed existe desde Android 6; antes, a velocidad normal.
-                if (speed != 1.0 && android.os.Build.VERSION.SDK_INT >= 23) {
+                if ((speed != 1.0 || pitch != 1.0) && android.os.Build.VERSION.SDK_INT >= 23) {
                     runCatching {
-                        playbackParams = playbackParams.setSpeed(speed.toFloat())
+                        playbackParams = playbackParams
+                            .setSpeed(speed.toFloat())
+                            .setPitch(pitch.toFloat())
                     }
                 }
                 start()
             }
             player = mediaPlayer
             currentAsset = assetPath
+            currentSpeed = speed
+            isCompleted = false
             result.success(null)
         } catch (e: Exception) {
             releasePlayer()
@@ -129,6 +145,8 @@ class MainActivity : FlutterActivity() {
         }
         player = null
         currentAsset = null
+        currentSpeed = 1.0
+        isCompleted = false
     }
 
     private fun flutterLoader() =
@@ -153,6 +171,8 @@ class MainActivity : FlutterActivity() {
     }
 
     private var currentAsset: String? = null
+    private var currentSpeed: Double = 1.0
+    private var isCompleted: Boolean = false
 
     private companion object {
         const val CHANNEL = "com.earlify.descubreconlua/audio"

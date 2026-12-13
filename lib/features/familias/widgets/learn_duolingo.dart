@@ -10,8 +10,11 @@ import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/mouth_viseme_widget.dart';
 import '../../../core/widgets/movimiento.dart';
+import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/leccion_model.dart';
+import '../../../data/models/word_item_model.dart';
 import '../../criancas/criancas_store.dart';
 import '../../criancas/marcar_palabras_screen.dart';
 import '../../criancas/xogo_lua.dart';
@@ -937,6 +940,40 @@ class _PasoVista extends StatelessWidget {
                 onEscoitar: onEscoitar == null ? null : () => onEscoitar!(p.en),
               ),
             ),
+            if (p.en.isNotEmpty) ...[
+              const SizedBox(height: 8),
+              Center(
+                child: Text(
+                  '[${p.phoneticFor(lang)}]',
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w800,
+                    color: DuoCores.textoVerde,
+                    letterSpacing: 0.3,
+                  ),
+                ),
+              ),
+              if (audioService case final svc?) ...[
+                const SizedBox(height: 8),
+                Center(
+                  child: SlowSpeedWordButton(
+                    audioService: svc,
+                    wordItem: p.toWordItem(),
+                    language: lang,
+                    onPressedExtra:
+                        onEscoitar == null ? null : () => onEscoitar!(p.en),
+                  ),
+                ),
+              ],
+              const SizedBox(height: 12),
+              Center(
+                child: _BocaPasoSincronizada(
+                  wordItem: p.toWordItem(),
+                  audioService: audioService,
+                  language: lang,
+                ),
+              ),
+            ],
             if (p.significado case final s?) ...[
               const SizedBox(height: 12),
               Center(
@@ -982,6 +1019,46 @@ class _PasoVista extends StatelessWidget {
             ),
         ],
       );
+}
+
+class _BocaPasoSincronizada extends StatelessWidget {
+  final WordItem wordItem;
+  final OfflineAudioService? audioService;
+  final AppLanguage language;
+
+  const _BocaPasoSincronizada({
+    required this.wordItem,
+    required this.audioService,
+    required this.language,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final svc = audioService;
+    if (svc == null) {
+      return MouthVisemeWidget(
+        sequence: wordItem.visemeSequence,
+        isPlaying: false,
+        language: language,
+        size: 100,
+      );
+    }
+    return StreamBuilder<bool>(
+      stream: svc.isPlayingStream,
+      initialData: svc.isPlaying,
+      builder: (context, snap) {
+        final playing = (snap.data ?? false) &&
+            svc.currentAssetPath == wordItem.audioAssetPath;
+        return MouthVisemeWidget(
+          sequence: wordItem.visemeSequence,
+          isPlaying: playing,
+          playbackSpeed: svc.currentSpeed,
+          language: language,
+          size: 100,
+        );
+      },
+    );
+  }
 }
 
 class _Fin extends StatelessWidget {
