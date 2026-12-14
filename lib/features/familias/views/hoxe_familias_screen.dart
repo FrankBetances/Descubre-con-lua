@@ -27,6 +27,7 @@ import '../../../data/models/ponte_ao_dia_model.dart';
 import '../../../data/models/rexistro_frases_model.dart';
 import '../../../data/models/steam_model.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
+import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../../data/repositories/content_repository.dart';
 import '../../calendario/widgets/nucleo_de_hoxe.dart';
 import '../../calendario/widgets/palabras_do_dia.dart';
@@ -369,6 +370,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
       body: SafeArea(
         child: ListView(
           key: const Key('hoxe_familias'),
+          cacheExtent: 1200,
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
           children: [
             // O-20261028-4: la edad, la fecha y el título en una fila, para
@@ -1017,14 +1019,14 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         },
                       ),
                     ],
-                    const SizedBox(height: 16),
+                    const SizedBox(height: 8),
                   ],
                 );
               },
             ),
             // Planificador intradía de 3 micro-cápsulas de 5 min usando as mesmas
             // palabras activas do día (TPR/opostos, rutina cotiá, conto de Lúa).
-            const SizedBox(height: 12),
+            const SizedBox(height: 8),
             ListenableBuilder(
               listenable: _abilityStore,
               builder: (context, _) {
@@ -1056,7 +1058,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
             if (CrianzaDaCasa.maybeOf(context) case final casaAtiva?)
               if (casaAtiva.store.activa case final nenoAtivo?) ...[
                 if (!_haiMoitasVencidas(context, _leccions)) ...[
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 8),
                   LeccionDaSemanaCargada(
                     cursoId: widget.cursoId,
                     mesCalendario: _toca.dia.mesCalendario,
@@ -2043,11 +2045,51 @@ class _FilaVolvenHoxe extends StatelessWidget {
                     texto: en,
                     language: AppLanguage.en,
                     interfaz: language,
+                    style: estiloIngles(en, paraNeno: true),
                     comoChip: true,
                     colorChip: context.acento,
                     descripcion: en,
                     significado: significado,
                     onEscoitar: () => store.rexistrarEscoita(nenoId, en),
+                  ),
+                  Builder(
+                    builder: (context) {
+                      final phonetic = PhoneticVisemeLexicon.resolve(en)
+                          .phoneticFor(language);
+                      final meaning = (significado ?? Significados.de(en))
+                              ?.resolve(language) ??
+                          '';
+                      if (phonetic.isEmpty && meaning.isEmpty) {
+                        return const SizedBox.shrink();
+                      }
+                      return Padding(
+                        padding: const EdgeInsets.only(top: 4),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            if (phonetic.isNotEmpty)
+                              Text(
+                                '[$phonetic]',
+                                style: TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
+                                  color: context.acento,
+                                ),
+                              ),
+                            if (meaning.isNotEmpty)
+                              Text(
+                                meaning,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w600,
+                                  color: AppTheme.textPrimary,
+                                  height: 1.3,
+                                ),
+                              ),
+                          ],
+                        ),
+                      );
+                    },
                   ),
                   const SizedBox(height: 4),
                   Text(
@@ -2314,6 +2356,27 @@ class _CapaSemanalCard extends StatelessWidget {
                                 colorChip: acento,
                                 descripcion: p.en,
                                 significado: sig,
+                              ),
+                              Builder(
+                                builder: (context) {
+                                  final phonetic =
+                                      PhoneticVisemeLexicon.resolve(p.en)
+                                          .phoneticFor(language);
+                                  if (phonetic.isEmpty) {
+                                    return const SizedBox.shrink();
+                                  }
+                                  return Padding(
+                                    padding: const EdgeInsets.only(top: 4),
+                                    child: Text(
+                                      '[$phonetic]',
+                                      style: TextStyle(
+                                        fontSize: 14,
+                                        fontWeight: FontWeight.w700,
+                                        color: acento,
+                                      ),
+                                    ),
+                                  );
+                                },
                               ),
                               if (sigTxt.isNotEmpty) ...[
                                 const SizedBox(height: 4),

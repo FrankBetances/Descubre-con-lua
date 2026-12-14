@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/curriculum/progression_engine.dart';
 import '../../../core/localization/app_language.dart';
+import '../../../core/localization/significados.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
@@ -549,24 +550,51 @@ class _ActiveWordsBanner extends StatelessWidget {
             runSpacing: 6,
             children: [
               for (final w in words)
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 6,
-                  ),
-                  decoration: BoxDecoration(
-                    color: Color.alphaBlend(acento.withAlpha(14), Colors.white),
-                    borderRadius: BorderRadius.circular(AppTheme.radiusField),
-                    border: Border.all(color: acento.withAlpha(65)),
-                  ),
-                  child: Text(
-                    '${w.word} [${w.phoneticFor(language)}]',
-                    style: const TextStyle(
-                      fontSize: 13.5,
-                      fontWeight: FontWeight.w700,
-                      color: AppTheme.textPrimary,
-                    ),
-                  ),
+                Builder(
+                  builder: (context) {
+                    final rawMeaning = w.meaning.resolve(language).trim();
+                    final meaning = rawMeaning.isNotEmpty
+                        ? rawMeaning
+                        : (Significados.de(w.word)?.resolve(language) ?? '');
+                    return Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 6,
+                      ),
+                      decoration: BoxDecoration(
+                        color: Color.alphaBlend(
+                          acento.withAlpha(14),
+                          Colors.white,
+                        ),
+                        borderRadius:
+                            BorderRadius.circular(AppTheme.radiusField),
+                        border: Border.all(color: acento.withAlpha(65)),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            '${w.word} [${w.phoneticFor(language)}]',
+                            style: const TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w700,
+                              color: AppTheme.textPrimary,
+                            ),
+                          ),
+                          if (meaning.isNotEmpty)
+                            Text(
+                              meaning,
+                              style: const TextStyle(
+                                fontSize: 14,
+                                color: AppTheme.textSecondary,
+                                height: 1.25,
+                              ),
+                            ),
+                        ],
+                      ),
+                    );
+                  },
                 ),
             ],
           ),

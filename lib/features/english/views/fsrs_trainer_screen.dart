@@ -3,14 +3,20 @@ import 'package:flutter/material.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
+import '../../../core/brand/lua_valeria.dart';
+import '../../../core/brand/pixel_award.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/progress_service.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/cabecera.dart';
+import '../../../core/widgets/movimiento.dart';
+import '../../../core/widgets/session_countdown_timer.dart';
+import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/fsrs_card_model.dart';
+import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../calendario/widgets/palabras_do_dia.dart';
 import '../../docentes/widgets/hoxe_na_aula.dart';
-import '../../../core/widgets/cabecera.dart';
 import '../../juega/widgets/aula_ciclo_panel.dart' show nomeDoMes;
 import '../../docentes/nomes_docentes.dart';
 
@@ -45,6 +51,7 @@ class FsrsTrainerScreen extends StatefulWidget {
 
   /// Para los tests: el día que se quiere ver. Por defecto, hoy.
   final DateTime? agora;
+  final SessionCountdownController? timerController;
 
   const FsrsTrainerScreen({
     super.key,
@@ -56,6 +63,7 @@ class FsrsTrainerScreen extends StatefulWidget {
     this.onLanguageChanged,
     this.audioService,
     this.agora,
+    this.timerController,
   });
 
   /// Cuántas tarjetas trae una ronda. Las cinco de hoy entran siempre.
@@ -105,12 +113,22 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
   int _repasosFeitos = 0;
   int _introducidas = 0;
   int _xaVistas = 0;
+  bool _celebradoPorTempo = false;
+  late final SessionCountdownController _timer;
+  late final bool _ownsTimer;
 
   DateTime get _agora => widget.agora ?? DateTime.now();
 
   @override
   void initState() {
     super.initState();
+    _ownsTimer = widget.timerController == null;
+    _timer = widget.timerController ??
+        SessionCountdownController(
+          initialDuration: const Duration(minutes: 5),
+          extensionDuration: const Duration(minutes: 2),
+          autoStart: true,
+        );
     if (_progreso.isInitialized) {
       _armarRolda();
       _listo = true;
@@ -125,6 +143,14 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
     }
   }
 
+  @override
+  void dispose() {
+    if (_ownsTimer) {
+      _timer.dispose();
+    }
+    super.dispose();
+  }
+
   CursoTpr? get _cursoTpr => widget.programa?.curso(_curso);
 
   /// La ronda de hoy: primero las cinco nuevas de hoy, después las que ya
@@ -133,9 +159,11 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
     final curso = _cursoTpr;
     _indice = 0;
     _revelada = false;
+    _celebradoPorTempo = false;
     _repetidas.clear();
     if (curso == null) {
       _rolda = const [];
+      _timer.pause();
       return;
     }
     final hoxe = diaDoCursoParaHoxe(agora: _agora).dia;
@@ -170,6 +198,9 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
     ].take(FsrsTrainerScreen.tarxetasPorRolda).toList();
     _introducidas = introducidas.length;
     _xaVistas = vistas;
+    if (_rolda.isEmpty) {
+      _timer.pause();
+    }
   }
 
   FSRSCard? _gardadaDe(TprWord palabra) {
@@ -213,6 +244,9 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
       }
       _indice++;
       _revelada = false;
+      if (_indice >= _rolda.length) {
+        _timer.pause();
+      }
     });
   }
 
@@ -238,25 +272,52 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
       body: SafeArea(
         child: programa == null || !_listo
             ? const Center(child: CircularProgressIndicator())
-            : ListView(
-                key: const Key('fsrs_lista'),
-                padding: const EdgeInsets.all(16),
+            : Column(
                 children: [
-                  if (widget.nucleoDo case final n?) n(_curso),
-                  SelectorDeCursoTpr(
-                    programa: programa,
-                    seleccionado: _curso,
-                    language: lang,
-                    prefixoClave: 'fsrs_curso',
-                    onCambiar: _cambiarCurso,
-                  ),
-                  const SizedBox(height: 12),
-                  _resumo(isGl),
-                  const SizedBox(height: 16),
                   if (_indice < _rolda.length)
-                    ..._tarxeta(lang)
-                  else
-                    _fin(isGl),
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 10, 16, 4),
+                      child: SessionCountdownTimer(
+                        language: lang,
+                        audioService: widget.audioService,
+                        controller: _timer,
+                        compact: true,
+                        finishLabel: isGl
+                            ? 'Pechar repaso e celebrar'
+                            : 'Cerrar repaso y celebrar',
+                        onFinishAndRate: () {
+                          _timer.pause();
+                          setState(() {
+                            _indice = _rolda.length;
+                            _celebradoPorTempo = true;
+                          });
+                        },
+                      ),
+                    ),
+                  Expanded(
+                    child: ListView(
+                      key: const Key('fsrs_lista'),
+                      cacheExtent: 1200,
+                      padding: const EdgeInsets.all(16),
+                      children: [
+                        if (widget.nucleoDo case final n?) n(_curso),
+                        SelectorDeCursoTpr(
+                          programa: programa,
+                          seleccionado: _curso,
+                          language: lang,
+                          prefixoClave: 'fsrs_curso',
+                          onCambiar: _cambiarCurso,
+                        ),
+                        const SizedBox(height: 12),
+                        _resumo(isGl),
+                        const SizedBox(height: 16),
+                        if (_indice < _rolda.length)
+                          ..._tarxeta(lang)
+                        else
+                          _fin(isGl),
+                      ],
+                    ),
+                  ),
                 ],
               ),
       ),
@@ -362,16 +423,40 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
                     color: AppTheme.textPrimary,
                   ),
                 ),
+                const SizedBox(height: 4),
+                Text(
+                  '[${PhoneticVisemeLexicon.resolve(p.en).phoneticFor(lang)}]',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                    color: context.acento,
+                  ),
+                ),
                 const SizedBox(height: 10),
                 // Un repaso en el que la palabra no suena obliga a la persona
                 // adulta a adivinar la pronunciación justo antes de modelarla
                 // delante de la criatura.
-                BotonEscuchar(
-                  audioService: widget.audioService,
-                  texto: p.en,
-                  language: AppLanguage.en,
-                  interfaz: lang,
-                  style: estiloIngles(p.en),
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    BotonEscuchar(
+                      audioService: widget.audioService,
+                      texto: p.en,
+                      language: AppLanguage.en,
+                      interfaz: lang,
+                      style: estiloIngles(p.en, paraNeno: true),
+                    ),
+                    if (widget.audioService case final svc?)
+                      SlowSpeedWordButton(
+                        audioService: svc,
+                        wordItem: p.toWordItem(),
+                        language: lang,
+                      ),
+                  ],
                 ),
                 const SizedBox(height: 8),
                 Text(
@@ -479,6 +564,7 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
 
   Widget _fin(bool isGl) {
     final baleira = _rolda.isEmpty;
+    final celebrado = !baleira && (_repasosFeitos > 0 || _celebradoPorTempo);
     return Container(
       key: const Key('fsrs_fin'),
       padding: const EdgeInsets.all(20),
@@ -489,8 +575,25 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
       ),
       child: Column(
         children: [
-          const Icon(Icons.check_circle_rounded,
-              color: AppTheme.success, size: 40),
+          if (celebrado) ...[
+            Estrelas(
+              estrela: (t) => PixelAward(
+                glyph: AwardGlyph.star,
+                tier: AwardTier.gold,
+                size: t,
+              ),
+            ),
+            const SizedBox(height: 4),
+            const SaltoLua(
+              alEntrar: true,
+              child: LuaValeria(ancho: 84, cara: CaraLua.love),
+            ),
+          ] else
+            const Icon(
+              Icons.check_circle_rounded,
+              color: AppTheme.success,
+              size: 40,
+            ),
           const SizedBox(height: 10),
           Text(
             baleira
@@ -512,7 +615,7 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
                 : 'Cada palabra vuelve cuando el repaso dice que toca: mañana, en unos días o dentro de semanas.',
             textAlign: TextAlign.center,
             style: const TextStyle(
-              fontSize: 13,
+              fontSize: 14,
               color: AppTheme.textSecondary,
               height: 1.35,
             ),

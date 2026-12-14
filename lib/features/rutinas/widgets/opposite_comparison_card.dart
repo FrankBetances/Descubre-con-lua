@@ -6,6 +6,7 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/mouth_viseme_widget.dart';
+import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/opposite_pair_model.dart';
 import '../../../data/models/word_item_model.dart';
 
@@ -39,12 +40,12 @@ class _OppositeComparisonCardState extends State<OppositeComparisonCard> {
     _visemeTimer?.cancel();
     final svc = widget.audioService;
     if (svc != null) {
-      if (svc.isPlaying) {
-        await svc.stop();
-      }
-      try {
-        await svc.playAsset(word.audioAssetPath, speed: speed);
-      } catch (_) {}
+      await playWordItemAudio(
+        audioService: svc,
+        wordItem: word,
+        speed: speed,
+        bundle: DefaultAssetBundle.of(context),
+      );
     }
     if (!mounted) return;
     setState(() {

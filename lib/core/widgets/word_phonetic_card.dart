@@ -1,13 +1,60 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 
 import '../../data/models/word_item_model.dart';
 import '../audio/offline_audio_service.dart';
 import '../brand/imaxe_escena.dart';
 import '../localization/app_language.dart';
+import '../localization/significados.dart';
 import '../theme/app_theme.dart';
 import 'mouth_viseme_widget.dart';
+
+final Map<String, bool> _wordAssetAvailabilityCache = {};
+
+/// Reproduce [wordItem] buscando en [bundle] la primera variante de voz
+/// disponible (`audioAssetCandidates`: `slow`, `child`, `tutor`, respaldo), para
+/// que ninguna palabra o frase quede muda por estilo de locución.
+Future<String?> playWordItemAudio({
+  required OfflineAudioService audioService,
+  required WordItem wordItem,
+  required double speed,
+  AssetBundle? bundle,
+}) async {
+  if (audioService.isPlaying) {
+    await audioService.stop();
+  }
+  final effectiveBundle = bundle ?? rootBundle;
+  final useCache = identical(effectiveBundle, rootBundle);
+  final candidates = wordItem.audioAssetCandidates;
+  final verified = <String>[];
+
+  for (final path in candidates) {
+    var exists = useCache ? _wordAssetAvailabilityCache[path] : null;
+    if (exists == null) {
+      try {
+        await effectiveBundle.load(path);
+        exists = true;
+      } catch (_) {
+        exists = false;
+      }
+      if (useCache) _wordAssetAvailabilityCache[path] = exists;
+    }
+    if (exists) {
+      verified.add(path);
+    }
+  }
+
+  final tryOrder = verified.isNotEmpty ? verified : candidates;
+  for (final path in tryOrder) {
+    try {
+      await audioService.playAsset(path, speed: speed);
+      return path;
+    } catch (_) {}
+  }
+  return null;
+}
 
 /// Tarjeta de palabra enriquecida con:
 /// - Transcripción fonética figurada adaptada al idioma activo (`GL` / `ES`).
@@ -65,8 +112,9 @@ class _WordPhoneticCardState extends State<WordPhoneticCard> {
     if (service == null) return;
     _sub = service.isPlayingStream.listen((playing) {
       if (!mounted) return;
-      final mine =
-          playing && service.currentAssetPath == widget.wordItem.audioAssetPath;
+      final mine = playing &&
+          widget.wordItem.audioAssetCandidates
+              .contains(service.currentAssetPath);
       if (!mine && _isPlaying) {
         setState(() => _isPlaying = false);
       }
@@ -76,16 +124,13 @@ class _WordPhoneticCardState extends State<WordPhoneticCard> {
   Future<void> _play({required double speed}) async {
     _visemeFallbackTimer?.cancel();
     final service = widget.audioService;
-    final asset = widget.wordItem.audioAssetPath;
     if (service != null) {
-      if (service.isPlaying) {
-        await service.stop();
-      }
-      try {
-        await service.playAsset(asset, speed: speed);
-      } catch (_) {
-        // Si el asset concreto falta en un test sintético, el apoyo visual sigue.
-      }
+      await playWordItemAudio(
+        audioService: service,
+        wordItem: widget.wordItem,
+        speed: speed,
+        bundle: DefaultAssetBundle.of(context),
+      );
     }
     widget.onPlayed?.call();
     if (!mounted) return;
@@ -117,7 +162,10 @@ class _WordPhoneticCardState extends State<WordPhoneticCard> {
     final isGl = lang == AppLanguage.gl;
     final w = widget.wordItem;
     final phonetic = w.phoneticFor(lang);
-    final meaning = w.meaning.resolve(lang);
+    final rawMeaning = w.meaning.resolve(lang).trim();
+    final meaning = rawMeaning.isNotEmpty
+        ? rawMeaning
+        : (Significados.de(w.word)?.resolve(lang).trim() ?? '');
     final gesture = w.tprGesture?.resolve(lang) ?? '';
     final acento = context.acento;
     final slowLabel = isGl ? 'Máis amodo (0.7x)' : 'Más lento (0.7x)';
@@ -310,14 +358,12 @@ class SlowSpeedWordButton extends StatelessWidget {
         key: ValueKey('slow_word_btn_${wordItem.id}'),
         onPressed: () async {
           onPressedExtra?.call();
-          if (audioService.isPlaying) {
-            await audioService.stop();
-          }
-          try {
-            await audioService.playAsset(wordItem.audioAssetPath, speed: 0.7);
-          } catch (_) {
-            // El widget ya mantiene la guía fonética visible.
-          }
+          await playWordItemAudio(
+            audioService: audioService,
+            wordItem: wordItem,
+            speed: 0.7,
+            bundle: DefaultAssetBundle.of(context),
+          );
         },
         style: OutlinedButton.styleFrom(
           foregroundColor: color,

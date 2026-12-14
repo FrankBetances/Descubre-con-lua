@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/curriculum/progression_engine.dart';
 import '../../../core/localization/app_language.dart';
+import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/theme/app_theme.dart';
@@ -180,36 +181,62 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
             ),
           ),
           if (activeDailyWords.isNotEmpty) ...[
-            const SizedBox(height: 8),
+            const SizedBox(height: 6),
             Wrap(
               spacing: 6,
-              runSpacing: 6,
+              runSpacing: 4,
               children: [
                 for (final w in activeDailyWords)
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 9,
-                      vertical: 4,
-                    ),
-                    decoration: BoxDecoration(
-                      color:
-                          Color.alphaBlend(acento.withAlpha(14), Colors.white),
-                      borderRadius: BorderRadius.circular(8),
-                      border: Border.all(color: acento.withAlpha(50)),
-                    ),
-                    child: Text(
-                      '${w.word} [${w.phoneticFor(language)}]',
-                      style: const TextStyle(
-                        fontSize: 13.5,
-                        fontWeight: FontWeight.w700,
-                        color: AppTheme.textPrimary,
-                      ),
-                    ),
+                  Builder(
+                    builder: (context) {
+                      final rawMeaning = w.meaning.resolve(language).trim();
+                      final meaning = rawMeaning.isNotEmpty
+                          ? rawMeaning
+                          : (Significados.de(w.word)?.resolve(language) ?? '');
+                      return Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 3,
+                        ),
+                        decoration: BoxDecoration(
+                          color: Color.alphaBlend(
+                            acento.withAlpha(14),
+                            Colors.white,
+                          ),
+                          borderRadius: BorderRadius.circular(8),
+                          border: Border.all(color: acento.withAlpha(50)),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              '${w.word} [${w.phoneticFor(language)}]',
+                              style: const TextStyle(
+                                fontSize: 14,
+                                fontWeight: FontWeight.w700,
+                                color: AppTheme.textPrimary,
+                                height: 1.15,
+                              ),
+                            ),
+                            if (meaning.isNotEmpty)
+                              Text(
+                                meaning,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  color: AppTheme.textSecondary,
+                                  height: 1.15,
+                                ),
+                              ),
+                          ],
+                        ),
+                      );
+                    },
                   ),
               ],
             ),
           ],
-          const SizedBox(height: 12),
+          const SizedBox(height: 8),
           for (final item in capsules) ...[
             _CapsuleLauncherTile(
               tileKey: item.key,

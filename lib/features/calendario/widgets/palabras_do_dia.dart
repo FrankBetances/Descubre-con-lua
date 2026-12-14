@@ -138,9 +138,11 @@ class PalabrasDoDia extends StatelessWidget {
               children: [
                 for (final p in plan.newWords)
                   _Pastilla(
-                      palabra: p,
-                      audioService: audioService,
-                      language: language),
+                    palabra: p,
+                    audioService: audioService,
+                    language: language,
+                    mostrarDetalle: true,
+                  ),
               ],
             ),
         ],
@@ -149,10 +151,8 @@ class PalabrasDoDia extends StatelessWidget {
           _Repaso(
             plan: plan,
             language: language,
-            // En casa, el viernes, las veinte del reto también suenan: antes
-            // salían como texto y había que saber pronunciarlas de oído.
-            audioService: !detalle ? audioService : null,
-            conVoz: !detalle,
+            audioService: audioService,
+            conVoz: true,
           ),
         ],
       ],
@@ -266,27 +266,58 @@ class _Pastilla extends StatelessWidget {
   final TprWord palabra;
   final OfflineAudioService? audioService;
   final AppLanguage language;
+  final bool mostrarDetalle;
 
   const _Pastilla({
     required this.palabra,
     required this.audioService,
     required this.language,
+    this.mostrarDetalle = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    return BotonEscuchar(
+    final boton = BotonEscuchar(
       audioService: audioService,
       texto: palabra.en,
       language: AppLanguage.en,
       interfaz: language,
-      // La misma regla que el corpus de voz: si aquí se pidiera otro estilo,
-      // el botón buscaría una grabación que no existe y no se pintaría.
-      style: estiloIngles(palabra.en),
+      style: estiloIngles(palabra.en, paraNeno: true),
       comoChip: true,
       colorChip: context.acento,
       descripcion: palabra.en,
       significado: LocalizedString(gl: palabra.gl, es: palabra.es),
+    );
+    if (!mostrarDetalle) return boton;
+    final phonetic = palabra.toWordItem().phoneticFor(language);
+    final meaning = palabra.significado(language);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        boton,
+        if (phonetic.isNotEmpty) ...[
+          const SizedBox(height: 3),
+          Text(
+            '[$phonetic]',
+            style: TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+              color: context.acento,
+            ),
+          ),
+        ],
+        if (meaning.isNotEmpty)
+          Text(
+            meaning,
+            style: const TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w600,
+              color: AppTheme.textSecondary,
+              height: 1.25,
+            ),
+          ),
+      ],
     );
   }
 }
@@ -441,10 +472,28 @@ class _Repaso extends StatelessWidget {
       height: 1.4,
     );
     if (!plan.eReto) {
-      return Text(
-        '${isGl ? 'Repaso' : 'Repaso'} (${plan.reviewWords.length}): '
-        '${plan.reviewWords.map((p) => p.en).join(' · ')}',
-        style: estilo,
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            '${isGl ? 'Repaso' : 'Repaso'} (${plan.reviewWords.length}):',
+            style: estilo,
+          ),
+          const SizedBox(height: 6),
+          Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            children: [
+              for (final p in plan.reviewWords)
+                _Pastilla(
+                  palabra: p,
+                  audioService: audioService,
+                  language: language,
+                  mostrarDetalle: true,
+                ),
+            ],
+          ),
+        ],
       );
     }
     const n = WeeklyTprScheduler.palabrasPorDia;
@@ -477,6 +526,7 @@ class _Repaso extends StatelessWidget {
                     palabra: p,
                     audioService: audioService,
                     language: language,
+                    mostrarDetalle: true,
                   ),
               ],
             ),

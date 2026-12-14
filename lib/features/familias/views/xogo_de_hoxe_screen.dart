@@ -7,13 +7,18 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/lua_pixel.dart';
+import '../../../core/brand/lua_valeria.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
+import '../../../core/localization/significados.dart';
 import '../../../core/storage/calendario_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
+import '../../../core/widgets/movimiento.dart';
+import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../data/models/calendario_model.dart';
 import '../../../data/models/dia_calendario_dual_model.dart';
+import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../calendario/widgets/palabras_do_dia.dart';
 
@@ -36,6 +41,7 @@ class XogoDeHoxeScreen extends StatefulWidget {
     this.audioService,
     this.plan,
     this.agora,
+    this.timerController,
   });
 
   final DiaCalendarioDual dia;
@@ -52,6 +58,7 @@ class XogoDeHoxeScreen extends StatefulWidget {
   /// Las palabras inglesas de ese día, si el curso está cargado.
   final DailyTprPlan? plan;
   final DateTime? agora;
+  final SessionCountdownController? timerController;
 
   @override
   State<XogoDeHoxeScreen> createState() => _XogoDeHoxeScreenState();
@@ -60,6 +67,29 @@ class XogoDeHoxeScreen extends StatefulWidget {
 class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
   late AppLanguage _language = widget.language;
   bool _porque = false;
+  bool _celebrado = false;
+  late final SessionCountdownController _timer;
+  late final bool _ownsTimer;
+
+  @override
+  void initState() {
+    super.initState();
+    _ownsTimer = widget.timerController == null;
+    _timer = widget.timerController ??
+        SessionCountdownController(
+          initialDuration: const Duration(minutes: 3),
+          extensionDuration: const Duration(minutes: 2),
+          autoStart: !(widget.eHoxe && _feito),
+        );
+  }
+
+  @override
+  void dispose() {
+    if (_ownsTimer) {
+      _timer.dispose();
+    }
+    super.dispose();
+  }
 
   @override
   void didUpdateWidget(covariant XogoDeHoxeScreen oldWidget) {
@@ -82,6 +112,7 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
   /// y el disco se escribe por detrás. Esperar a la escritura dejaba el botón
   /// sin respuesta un instante, justo cuando se acaba de hacer el juego.
   void _xaOFixemos() {
+    _timer.pause();
     unawaited(widget.store.registrarHogar(widget.agora ?? DateTime.now()));
     setState(() {});
   }
@@ -123,6 +154,62 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       color: context.acento,
                     ),
                   ),
+                  if (!feito) ...[
+                    const SizedBox(height: 10),
+                    SessionCountdownTimer(
+                      language: lang,
+                      audioService: widget.audioService,
+                      controller: _timer,
+                      compact: true,
+                      finishLabel: isGl
+                          ? 'Xa o fixemos! Celebrar'
+                          : '¡Ya lo hicimos! Celebrar',
+                      onFinishAndRate: () {
+                        if (widget.eHoxe) _xaOFixemos();
+                        setState(() => _celebrado = true);
+                      },
+                    ),
+                  ],
+                  if (_celebrado) ...[
+                    const SizedBox(height: 12),
+                    Container(
+                      key: const Key('xogo_celebracion'),
+                      padding: const EdgeInsets.all(14),
+                      decoration: BoxDecoration(
+                        color: Color.alphaBlend(
+                          AppTheme.successInk.withAlpha(14),
+                          Colors.white,
+                        ),
+                        borderRadius:
+                            BorderRadius.circular(AppTheme.radiusCard),
+                        border: Border.all(
+                          color: AppTheme.successInk.withAlpha(80),
+                        ),
+                      ),
+                      child: Row(
+                        children: [
+                          const SaltoLua(
+                            alEntrar: true,
+                            child: LuaValeria(ancho: 56, cara: CaraLua.love),
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Text(
+                              isGl
+                                  ? 'Bravo! Rematastes os 3 minutos de xogo xuntos.'
+                                  : '¡Bravo! Habéis completado los 3 minutos de juego juntos.',
+                              style: const TextStyle(
+                                fontSize: 15,
+                                fontWeight: FontWeight.w700,
+                                color: AppTheme.successInk,
+                                height: 1.35,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
                   const SizedBox(height: 14),
                   Text(
                     isGl ? 'O momento' : 'El momento',
@@ -209,6 +296,9 @@ class _Ingles extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isGl = language == AppLanguage.gl;
+    final resolvedFrase = PhoneticVisemeLexicon.resolve(frase);
+    final phoneticFrase = resolvedFrase.phoneticFor(language);
+    final meaningFrase = Significados.de(frase)?.resolve(language) ?? '';
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
@@ -232,15 +322,41 @@ class _Ingles extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: Text(
-                  '«$frase»',
-                  key: const Key('xogo_ingles'),
-                  style: const TextStyle(
-                    fontSize: 19,
-                    fontWeight: FontWeight.w800,
-                    color: AppTheme.textPrimary,
-                    height: 1.3,
-                  ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '«$frase»',
+                      key: const Key('xogo_ingles'),
+                      style: const TextStyle(
+                        fontSize: 19,
+                        fontWeight: FontWeight.w800,
+                        color: AppTheme.textPrimary,
+                        height: 1.3,
+                      ),
+                    ),
+                    if (phoneticFrase.isNotEmpty) ...[
+                      const SizedBox(height: 3),
+                      Text(
+                        '[$phoneticFrase]',
+                        style: TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w700,
+                          color: context.acento,
+                        ),
+                      ),
+                    ],
+                    if (meaningFrase.isNotEmpty)
+                      Text(
+                        meaningFrase,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                          color: AppTheme.textSecondary,
+                          height: 1.3,
+                        ),
+                      ),
+                  ],
                 ),
               ),
               const SizedBox(width: 8),
@@ -249,7 +365,7 @@ class _Ingles extends StatelessWidget {
                 texto: frase,
                 language: AppLanguage.en,
                 interfaz: language,
-                style: estiloIngles(frase),
+                style: estiloIngles(frase, paraNeno: true),
                 compacto: true,
                 descripcion: frase,
               ),

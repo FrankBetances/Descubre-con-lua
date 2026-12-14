@@ -8,10 +8,12 @@ import '../../../core/brand/lua_valeria.dart';
 import '../../../core/brand/pixel_award.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
+import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/mouth_viseme_widget.dart';
 import '../../../core/widgets/movimiento.dart';
+import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../../data/models/word_item_model.dart';
@@ -656,6 +658,7 @@ class LeccionDuolingoScreen extends StatefulWidget {
   final String semana;
   final List<String> palabrasDaSemana;
   final DateTime? agora;
+  final SessionCountdownController? timerController;
 
   const LeccionDuolingoScreen({
     super.key,
@@ -667,6 +670,7 @@ class LeccionDuolingoScreen extends StatefulWidget {
     this.store,
     this.crianza,
     this.agora,
+    this.timerController,
   });
 
   @override
@@ -677,12 +681,32 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
   int _i = 0;
   RecompensaLua? _r;
   bool _fin = false;
+  late final SessionCountdownController _timer;
+  late final bool _ownsTimer;
 
-  Future<void> _continuar() async {
-    if (_i < widget.pasos.length - 1) {
-      setState(() => _i++);
-      return;
+  @override
+  void initState() {
+    super.initState();
+    _ownsTimer = widget.timerController == null;
+    _timer = widget.timerController ??
+        SessionCountdownController(
+          initialDuration: const Duration(minutes: 5),
+          extensionDuration: const Duration(minutes: 2),
+          autoStart: true,
+        );
+  }
+
+  @override
+  void dispose() {
+    if (_ownsTimer) {
+      _timer.dispose();
     }
+    super.dispose();
+  }
+
+  Future<void> _concluirLeccion() async {
+    if (_fin) return;
+    _timer.pause();
     final c = CatalogoLua.lido ?? await CatalogoLua.cargar();
     RecompensaLua? r;
     if (widget.store case final s?) {
@@ -702,6 +726,14 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
         _fin = true;
       });
     }
+  }
+
+  Future<void> _continuar() async {
+    if (_i < widget.pasos.length - 1) {
+      setState(() => _i++);
+      return;
+    }
+    await _concluirLeccion();
   }
 
   List<PezaDaLeccion> _pezasDeHoxe() {
@@ -793,6 +825,18 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                 ],
               ),
             ),
+            if (!_fin)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+                child: SessionCountdownTimer(
+                  language: lang,
+                  audioService: widget.audioService,
+                  controller: _timer,
+                  compact: true,
+                  finishLabel: isGl ? 'Celebrar e pechar' : 'Celebrar y cerrar',
+                  onFinishAndRate: _concluirLeccion,
+                ),
+              ),
             Expanded(
               child: _Transicion(
                 clave: _fin ? -1 : _i,
@@ -932,7 +976,7 @@ class _PasoVista extends StatelessWidget {
                 texto: p.en,
                 language: AppLanguage.en,
                 interfaz: lang,
-                style: estiloIngles(p.en),
+                style: estiloIngles(p.en, paraNeno: true),
                 comoChip: true,
                 colorChip: DuoCores.verde,
                 descripcion: p.en,
@@ -953,6 +997,23 @@ class _PasoVista extends StatelessWidget {
                   ),
                 ),
               ),
+              if (((p.significado ?? Significados.de(p.en))?.resolve(lang) ??
+                      '')
+                  .isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Center(
+                  child: Text(
+                    (p.significado ?? Significados.de(p.en))!.resolve(lang),
+                    key: const Key('leccion_paso_significado'),
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.textSecondary,
+                    ),
+                  ),
+                ),
+              ],
               if (audioService case final svc?) ...[
                 const SizedBox(height: 8),
                 Center(
@@ -973,14 +1034,19 @@ class _PasoVista extends StatelessWidget {
                   language: lang,
                 ),
               ),
-            ],
-            if (p.significado case final s?) ...[
-              const SizedBox(height: 12),
+            ] else if (((p.significado ?? Significados.de(p.en))
+                        ?.resolve(lang) ??
+                    '')
+                .isNotEmpty) ...[
+              const SizedBox(height: 8),
               Center(
                 child: Text(
-                  s.resolve(lang),
+                  (p.significado ?? Significados.de(p.en))!.resolve(lang),
+                  key: const Key('leccion_paso_significado'),
+                  textAlign: TextAlign.center,
                   style: const TextStyle(
                     fontSize: 18,
+                    fontWeight: FontWeight.w700,
                     color: AppTheme.textSecondary,
                   ),
                 ),
@@ -1047,8 +1113,10 @@ class _BocaPasoSincronizada extends StatelessWidget {
       stream: svc.isPlayingStream,
       initialData: svc.isPlaying,
       builder: (context, snap) {
+        final currentPath = svc.currentAssetPath;
         final playing = (snap.data ?? false) &&
-            svc.currentAssetPath == wordItem.audioAssetPath;
+            currentPath != null &&
+            wordItem.audioAssetCandidates.contains(currentPath);
         return MouthVisemeWidget(
           sequence: wordItem.visemeSequence,
           isPlaying: playing,

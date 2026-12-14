@@ -80,9 +80,17 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
   }
 
   private func play(_ assetPath: String, speed: Float, result: FlutterResult) {
+    let clampedSpeed = max(0.5, min(2.0, speed))
+
     // Reanudar la misma grabación no la vuelve a empezar: la docente que pausa
     // a mitad de un verso espera que el pulso siga.
-    if let current = player, currentAsset == assetPath, currentSpeed == speed, !isCompleted {
+    if let current = player,
+       currentAsset == assetPath,
+       abs(currentSpeed - clampedSpeed) < 0.01,
+       !isCompleted,
+       !current.isPlaying,
+       current.currentTime > 0,
+       current.currentTime < current.duration - 0.05 {
       current.play()
       result(nil)
       return
@@ -107,16 +115,30 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
 
       let newPlayer = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
       newPlayer.delegate = self
+      let hasCustomRate = abs(clampedSpeed - 1.0) >= 0.01
       // O-20261109-4 (ACOPROS): en 0-2 años la voz va más lenta.
-      if speed != 1.0 {
+      if hasCustomRate {
         newPlayer.enableRate = true
-        newPlayer.rate = speed
       }
       newPlayer.prepareToPlay()
-      newPlayer.play()
-      player = newPlayer
+      if hasCustomRate {
+        newPlayer.rate = clampedSpeed
+      }
+
+      var activePlayer = newPlayer
+      var effectiveSpeed = clampedSpeed
+      if !activePlayer.play() {
+        let fallbackPlayer = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
+        fallbackPlayer.delegate = self
+        fallbackPlayer.prepareToPlay()
+        fallbackPlayer.play()
+        activePlayer = fallbackPlayer
+        effectiveSpeed = 1.0
+      }
+
+      player = activePlayer
       currentAsset = assetPath
-      currentSpeed = speed
+      currentSpeed = effectiveSpeed
       isCompleted = false
       result(nil)
     } catch {

@@ -65,6 +65,36 @@ VoiceStyle estiloIngles(String texto, {bool paraNeno = false}) =>
         ? (paraNeno ? VoiceStyle.child : VoiceStyle.tutor)
         : VoiceStyle.slow;
 
+/// Rutas candidatas ordenadas por preferencia para una locución local.
+///
+/// Para inglés, intenta primero [preferred] y después las variantes reales del
+/// paquete (`child`, `slow`, `tutor`), evitando que una tarjeta quede muda si
+/// el corpus generó esa frase o palabra únicamente en otro estilo.
+List<String> voiceAssetCandidates(
+  VoiceStyle preferred,
+  String text,
+  AppLanguage lang,
+) {
+  final seen = <String>{};
+  final out = <String>[];
+  void addStyle(VoiceStyle style) {
+    final path = voiceAssetPath(style, text, lang);
+    if (seen.add(path)) {
+      out.add(path);
+    }
+  }
+
+  addStyle(preferred);
+  if (lang == AppLanguage.en) {
+    addStyle(estiloIngles(text, paraNeno: true));
+    addStyle(estiloIngles(text, paraNeno: false));
+    addStyle(VoiceStyle.slow);
+    addStyle(VoiceStyle.child);
+    addStyle(VoiceStyle.tutor);
+  }
+  return List.unmodifiable(out);
+}
+
 /// Identifier of the English recording for [text] (synthesised with LJSpeech · piper).
 String englishVoiceAssetId(VoiceStyle style, String text) =>
     voiceAssetId(style, text, AppLanguage.en);

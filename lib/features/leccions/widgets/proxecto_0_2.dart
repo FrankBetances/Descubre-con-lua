@@ -9,8 +9,10 @@ import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
+import '../../../core/localization/significados.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../data/models/leccion_model.dart';
+import '../../../data/models/phonetic_viseme_lexicon.dart';
 
 /// 0-2 años por proyectos (O-20261109-4, ACOPROS): un proyecto por mes con
 /// unas 20 palabras, su canción, una rima tradicional y cuatro semanas que
@@ -273,16 +275,19 @@ class _LeccionProxecto02State extends State<LeccionProxecto02> {
     }
   }
 
-  Widget _escoitar(String en, LocalizedString? significado) => BotonEscuchar(
+  Widget _escoitar(
+    String en,
+    LocalizedString? significado, {
+    bool mostrarSignificado = true,
+    bool mostrarFonetica = true,
+  }) =>
+      _PalabraProxectoChip(
+        en: en,
+        language: widget.language,
         audioService: widget.audioService,
-        texto: en,
-        language: AppLanguage.en,
-        interfaz: widget.language,
-        style: estiloIngles(en),
-        comoChip: true,
-        colorChip: context.acento,
-        descripcion: en,
         significado: significado,
+        mostrarSignificado: mostrarSignificado,
+        mostrarFonetica: mostrarFonetica,
       );
 
   @override
@@ -365,7 +370,12 @@ class _LeccionProxecto02State extends State<LeccionProxecto02> {
             ]),
             seccion(const Key('proxecto_rima'),
                 isGl ? 'Rima tradicional' : 'Rima tradicional', [
-              _escoitar(pr.rimaEn, pr.rima),
+              _escoitar(
+                pr.rimaEn,
+                pr.rima,
+                mostrarSignificado: false,
+                mostrarFonetica: false,
+              ),
               const SizedBox(height: 4),
               Text(pr.rima.resolve(lang),
                   style: const TextStyle(
@@ -379,13 +389,17 @@ class _LeccionProxecto02State extends State<LeccionProxecto02> {
                 [
                   for (final f in pr.comoFalar)
                     Padding(
-                      padding: const EdgeInsets.only(bottom: 6),
+                      padding: const EdgeInsets.only(bottom: 8),
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          _escoitar(f, pr.palabra(f)?.significado),
+                          Flexible(
+                            flex: 3,
+                            child: _escoitar(f, pr.palabra(f)?.significado),
+                          ),
                           const SizedBox(width: 8),
                           Expanded(
+                            flex: 4,
                             child: Text(
                                 pr.palabra(f)?.xesto.resolve(lang) ?? '',
                                 style: const TextStyle(
@@ -474,18 +488,86 @@ class PalabrasProxecto02 extends StatelessWidget {
         const SizedBox(height: 8),
         Wrap(spacing: 8, runSpacing: 8, children: [
           for (final p in pr.daSemanaConCupo(semana, cupo))
-            BotonEscuchar(
+            _PalabraProxectoChip(
+              en: p.en,
+              language: language,
               audioService: audioService,
-              texto: p.en,
-              language: AppLanguage.en,
-              interfaz: language,
-              style: estiloIngles(p.en),
-              comoChip: true,
-              colorChip: context.acento,
-              descripcion: p.en,
               significado: p.significado,
             ),
         ]),
+      ],
+    );
+  }
+}
+
+class _PalabraProxectoChip extends StatelessWidget {
+  final String en;
+  final AppLanguage language;
+  final OfflineAudioService? audioService;
+  final LocalizedString? significado;
+  final bool mostrarSignificado;
+  final bool mostrarFonetica;
+
+  const _PalabraProxectoChip({
+    required this.en,
+    required this.language,
+    required this.audioService,
+    required this.significado,
+    this.mostrarSignificado = true,
+    this.mostrarFonetica = true,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final acento = context.acento;
+    final sig = significado ?? Significados.de(en);
+    final boton = BotonEscuchar(
+      audioService: audioService,
+      texto: en,
+      language: AppLanguage.en,
+      interfaz: language,
+      style: estiloIngles(en, paraNeno: true),
+      comoChip: true,
+      colorChip: acento,
+      descripcion: en,
+      significado: sig,
+    );
+    final mostrarTexto = !en.contains('\n');
+    final phonetic = mostrarTexto && mostrarFonetica
+        ? PhoneticVisemeLexicon.resolve(en).phoneticFor(language)
+        : '';
+    final meaning = mostrarTexto && mostrarSignificado
+        ? (sig?.resolve(language) ?? '')
+        : '';
+    if (phonetic.isEmpty && meaning.isEmpty) {
+      return boton;
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        boton,
+        if (phonetic.isNotEmpty) ...[
+          const SizedBox(height: 3),
+          Text(
+            '[$phonetic]',
+            style: TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+              color: acento,
+            ),
+          ),
+        ],
+        if (meaning.isNotEmpty)
+          Text(
+            meaning,
+            style: const TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w600,
+              color: AppTheme.textSecondary,
+              height: 1.25,
+            ),
+          ),
       ],
     );
   }

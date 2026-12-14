@@ -74,14 +74,22 @@ class MainActivity : FlutterActivity() {
         pitch: Double,
         result: MethodChannel.Result,
     ) {
+        val clampedSpeed = speed.coerceIn(0.5, 2.0)
+        val clampedPitch = pitch.coerceIn(0.5, 2.0)
+
         // Resuming the same recording must not restart it from the beginning:
         // a teacher pausing mid-verse expects the pulse to continue.
         val current = player
-        if (current != null &&
+        val canResume = current != null &&
             currentAsset == assetPath &&
-            currentSpeed == speed &&
-            !isCompleted
-        ) {
+            kotlin.math.abs(currentSpeed - clampedSpeed) < 0.01 &&
+            !isCompleted &&
+            runCatching {
+                !current.isPlaying &&
+                    current.currentPosition > 0 &&
+                    current.currentPosition < current.duration - 50
+            }.getOrDefault(false)
+        if (canResume && current != null) {
             runCatching { current.start() }
                 .onSuccess { result.success(null) }
                 .onFailure { result.error("PLAY_FAILED", it.message, null) }
@@ -112,18 +120,23 @@ class MainActivity : FlutterActivity() {
                     channel?.invokeMethod("onCompleted", null)
                 }
                 prepare()
-                if ((speed != 1.0 || pitch != 1.0) && android.os.Build.VERSION.SDK_INT >= 23) {
+                start()
+                if ((kotlin.math.abs(clampedSpeed - 1.0) >= 0.01 ||
+                        kotlin.math.abs(clampedPitch - 1.0) >= 0.01) &&
+                    android.os.Build.VERSION.SDK_INT >= 23
+                ) {
                     runCatching {
-                        playbackParams = playbackParams
-                            .setSpeed(speed.toFloat())
-                            .setPitch(pitch.toFloat())
+                        val params = playbackParams
+                        params.speed = clampedSpeed.toFloat()
+                        params.pitch = clampedPitch.toFloat()
+                        playbackParams = params
+                        if (!isPlaying) start()
                     }
                 }
-                start()
             }
             player = mediaPlayer
             currentAsset = assetPath
-            currentSpeed = speed
+            currentSpeed = clampedSpeed
             isCompleted = false
             result.success(null)
         } catch (e: Exception) {

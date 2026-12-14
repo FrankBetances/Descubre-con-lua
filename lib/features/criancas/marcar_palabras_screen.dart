@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 
 import '../../core/audio/offline_audio_service.dart';
+import '../../core/audio/voice_id.dart';
 import '../../core/audio/widgets/boton_escuchar.dart';
 import '../../core/brand/imaxe_escena.dart';
 import '../../core/localization/app_language.dart';
+import '../../core/localization/significados.dart';
 import '../../core/theme/app_theme.dart';
 import '../../data/models/leccion_model.dart';
+import '../../data/models/phonetic_viseme_lexicon.dart';
 import 'criancas_store.dart';
 
 /// M1 + M4: pantalla de diez segundos al acabar el juego del día (y base para
@@ -54,54 +57,69 @@ class MarcarEnDezSegundosScreen extends StatelessWidget {
           ),
         ),
       ),
-      body: ListenableBuilder(
-        listenable: store,
-        builder: (context, _) => ListView(
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-          children: [
-            if (eDomingo)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 12),
-                child: Text(
-                  isGl
-                      ? 'Tres palabras desta semana para ${crianza.nome}.'
-                      : 'Tres palabras de esta semana para ${crianza.nome}.',
-                  style: const TextStyle(
-                    fontSize: 15,
-                    color: AppTheme.textSecondary,
+      body: SafeArea(
+        child: ListenableBuilder(
+          listenable: store,
+          builder: (context, _) => Column(
+            children: [
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+                  children: [
+                    if (eDomingo)
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 12),
+                        child: Text(
+                          isGl
+                              ? 'Tres palabras desta semana para ${crianza.nome}.'
+                              : 'Tres palabras de esta semana para ${crianza.nome}.',
+                          style: const TextStyle(
+                            fontSize: 15,
+                            color: AppTheme.textSecondary,
+                          ),
+                        ),
+                      ),
+                    for (final p in vistas) ...[
+                      TarxetaMarcarPalabra(
+                        key: ValueKey('marcar10_card_${p.en}'),
+                        peza: p,
+                        store: store,
+                        crianzaId: crianza.id,
+                        semana: semana,
+                        language: language,
+                        audioService: audioService,
+                        agora: agora,
+                        prefixoBoton: 'marcar10',
+                      ),
+                      const SizedBox(height: 12),
+                    ],
+                  ],
+                ),
+              ),
+              Container(
+                width: double.infinity,
+                decoration: const BoxDecoration(
+                  color: AppTheme.pageBg,
+                  border: Border(top: BorderSide(color: AppTheme.border)),
+                ),
+                padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
+                child: SizedBox(
+                  height: 52,
+                  child: FilledButton(
+                    key: const Key('marcar10_listo'),
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: Text(
+                      isGl ? 'Listo' : 'Listo',
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
                   ),
                 ),
               ),
-            for (final p in vistas) ...[
-              TarxetaMarcarPalabra(
-                key: ValueKey('marcar10_card_${p.en}'),
-                peza: p,
-                store: store,
-                crianzaId: crianza.id,
-                semana: semana,
-                language: language,
-                audioService: audioService,
-                agora: agora,
-                prefixoBoton: 'marcar10',
-              ),
-              const SizedBox(height: 12),
             ],
-            const SizedBox(height: 8),
-            SizedBox(
-              height: 52,
-              child: FilledButton(
-                key: const Key('marcar10_listo'),
-                onPressed: () => Navigator.of(context).pop(),
-                child: Text(
-                  isGl ? 'Listo' : 'Listo',
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-              ),
-            ),
-          ],
+          ),
         ),
       ),
     );
@@ -231,6 +249,7 @@ class TarxetaMarcarPalabra extends StatelessWidget {
                       texto: peza.en,
                       language: AppLanguage.en,
                       interfaz: language,
+                      style: estiloIngles(peza.en, paraNeno: true),
                       comoChip: true,
                       colorChip: acento,
                       descripcion: peza.en,
@@ -239,6 +258,46 @@ class TarxetaMarcarPalabra extends StatelessWidget {
                         crianzaId,
                         peza.en,
                       ),
+                    ),
+                    Builder(
+                      builder: (context) {
+                        final phonetic = PhoneticVisemeLexicon.resolve(peza.en)
+                            .phoneticFor(language);
+                        final meaning =
+                            (peza.significado ?? Significados.de(peza.en))
+                                    ?.resolve(language) ??
+                                '';
+                        if (phonetic.isEmpty && meaning.isEmpty) {
+                          return const SizedBox.shrink();
+                        }
+                        return Padding(
+                          padding: const EdgeInsets.only(top: 4),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              if (phonetic.isNotEmpty)
+                                Text(
+                                  '[$phonetic]',
+                                  style: TextStyle(
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w700,
+                                    color: acento,
+                                  ),
+                                ),
+                              if (meaning.isNotEmpty)
+                                Text(
+                                  meaning,
+                                  style: const TextStyle(
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w600,
+                                    color: AppTheme.textPrimary,
+                                    height: 1.3,
+                                  ),
+                                ),
+                            ],
+                          ),
+                        );
+                      },
                     ),
                     const SizedBox(height: 6),
                     Text(

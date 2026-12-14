@@ -109,10 +109,13 @@ class _BotonEscucharState extends State<BotonEscuchar> {
   bool _sonandoLenta = false;
   bool? _disponible;
   bool? _disponibleLenta;
+  String? _rutaActiva;
   AssetBundle? _bundle;
 
   String get _ruta =>
       voiceAssetPath(widget.style, widget.texto, widget.language);
+
+  String get _rutaEfectiva => _rutaActiva ?? _ruta;
 
   bool get _esFraseEn =>
       widget.conVozLenta &&
@@ -145,6 +148,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
         oldWidget.language != widget.language ||
         oldWidget.style != widget.style ||
         oldWidget.conVozLenta != widget.conVozLenta) {
+      _rutaActiva = null;
       _comprobar(_bundle ?? DefaultAssetBundle.of(context));
     }
     if (oldWidget.audioService != widget.audioService) _escuchar();
@@ -154,14 +158,14 @@ class _BotonEscucharState extends State<BotonEscuchar> {
     _sub?.cancel();
     final servicio = widget.audioService;
     if (servicio == null) return;
-    _sonando = servicio.isPlaying && servicio.currentAssetPath == _ruta;
+    _sonando = servicio.isPlaying && servicio.currentAssetPath == _rutaEfectiva;
     _sonandoLenta = _esFraseEn &&
         servicio.isPlaying &&
         servicio.currentAssetPath == _rutaLenta;
     _sub = servicio.isPlayingStream.listen((playing) {
       if (!mounted) return;
       setState(() {
-        _sonando = playing && servicio.currentAssetPath == _ruta;
+        _sonando = playing && servicio.currentAssetPath == _rutaEfectiva;
         _sonandoLenta =
             _esFraseEn && playing && servicio.currentAssetPath == _rutaLenta;
       });
@@ -186,15 +190,28 @@ class _BotonEscucharState extends State<BotonEscuchar> {
   }
 
   Future<void> _comprobar(AssetBundle bundle) async {
-    final ruta = _ruta;
+    final candidatos =
+        voiceAssetCandidates(widget.style, widget.texto, widget.language);
+    String? activa;
+    for (final c in candidatos) {
+      if (await _cargarAsset(bundle, c)) {
+        activa = c;
+        break;
+      }
+    }
     final esLenta = _esFraseEn;
     final rutaLenta = _rutaLenta;
-    final hay = await _cargarAsset(bundle, ruta);
     final hayLenta = esLenta ? await _cargarAsset(bundle, rutaLenta) : false;
     if (mounted) {
+      final servicio = widget.audioService;
+      final playing = servicio?.isPlaying ?? false;
+      final current = servicio?.currentAssetPath;
       setState(() {
-        _disponible = hay;
+        _rutaActiva = activa;
+        _disponible = activa != null;
         _disponibleLenta = hayLenta;
+        _sonando = playing && current == (activa ?? _ruta);
+        _sonandoLenta = esLenta && playing && current == rutaLenta;
       });
     }
   }
@@ -219,7 +236,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
       // dos voces hablando encima.
       if (servicio.isPlaying) await servicio.stop();
       widget.onEscoitar?.call();
-      await servicio.playAsset(_ruta);
+      await servicio.playAsset(_rutaEfectiva);
     }
   }
 

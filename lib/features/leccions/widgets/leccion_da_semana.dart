@@ -6,6 +6,7 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
+import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/movimiento.dart';
@@ -407,7 +408,7 @@ class _LeccionDaSemanaState extends State<LeccionDaSemana> {
                           texto: en,
                           language: AppLanguage.en,
                           interfaz: lang,
-                          style: estiloIngles(en),
+                          style: estiloIngles(en, paraNeno: true),
                           comoChip: true,
                           colorChip: context.acento,
                           descripcion: en,
@@ -473,7 +474,7 @@ class _LeccionDaSemanaState extends State<LeccionDaSemana> {
                       runSpacing: 4,
                       crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
-                        _chip(p, lang),
+                        _chip(p, lang, mostrarSignificado: false),
                         Text(
                           [
                             if (p.que case final q?) q.resolve(lang),
@@ -515,7 +516,7 @@ class _LeccionDaSemanaState extends State<LeccionDaSemana> {
               texto: reto.frase.en,
               language: AppLanguage.en,
               interfaz: lang,
-              style: estiloIngles(reto.frase.en),
+              style: estiloIngles(reto.frase.en, paraNeno: true),
               comoChip: true,
               colorChip: context.acento,
               descripcion: reto.frase.en,
@@ -690,17 +691,90 @@ class _LeccionDaSemanaState extends State<LeccionDaSemana> {
     );
   }
 
-  Widget _chip(PezaDaLeccion p, AppLanguage lang) => BotonEscuchar(
+  Widget _chip(
+    PezaDaLeccion p,
+    AppLanguage lang, {
+    bool mostrarSignificado = true,
+  }) =>
+      _ChipPalabraLeccion(
+        peza: p,
+        language: lang,
         audioService: widget.audioService,
-        texto: p.en,
-        language: AppLanguage.en,
-        interfaz: lang,
-        style: estiloIngles(p.en),
-        comoChip: true,
-        colorChip: context.acento,
-        descripcion: p.en,
-        significado: p.significado,
+        mostrarSignificado: mostrarSignificado,
       );
+}
+
+class _ChipPalabraLeccion extends StatelessWidget {
+  final PezaDaLeccion peza;
+  final AppLanguage language;
+  final OfflineAudioService? audioService;
+  final bool mostrarSignificado;
+
+  const _ChipPalabraLeccion({
+    required this.peza,
+    required this.language,
+    required this.audioService,
+    this.mostrarSignificado = true,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final acento = context.acento;
+    final sig = peza.significado ?? Significados.de(peza.en);
+    final boton = BotonEscuchar(
+      audioService: audioService,
+      texto: peza.en,
+      language: AppLanguage.en,
+      interfaz: language,
+      style: estiloIngles(peza.en, paraNeno: true),
+      comoChip: true,
+      colorChip: acento,
+      descripcion: peza.en,
+      significado: sig,
+    );
+    final phonetic = peza.phoneticFor(language);
+    final meaning = mostrarSignificado ? (sig?.resolve(language) ?? '') : '';
+    if (phonetic.isEmpty && meaning.isEmpty) return boton;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        boton,
+        const SizedBox(height: 2),
+        Text.rich(
+          TextSpan(
+            children: [
+              if (phonetic.isNotEmpty)
+                TextSpan(
+                  text: '[$phonetic]',
+                  style: TextStyle(
+                    fontWeight: FontWeight.w700,
+                    color: acento,
+                  ),
+                ),
+              if (phonetic.isNotEmpty && meaning.isNotEmpty)
+                const TextSpan(
+                  text: ' · ',
+                  style: TextStyle(color: AppTheme.textSecondary),
+                ),
+              if (meaning.isNotEmpty)
+                TextSpan(
+                  text: meaning,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+            ],
+          ),
+          style: const TextStyle(
+            fontSize: 14,
+            height: 1.2,
+          ),
+        ),
+      ],
+    );
+  }
 }
 
 /// Un bloque de la lección: icono, título y lo que lleva dentro.
@@ -1051,16 +1125,10 @@ class LeccionNoCalendario extends StatelessWidget {
             runSpacing: 8,
             children: [
               for (final p in pezas)
-                BotonEscuchar(
+                _ChipPalabraLeccion(
+                  peza: p,
+                  language: language,
                   audioService: audioService,
-                  texto: p.en,
-                  language: AppLanguage.en,
-                  interfaz: language,
-                  style: estiloIngles(p.en),
-                  comoChip: true,
-                  colorChip: context.acento,
-                  descripcion: p.en,
-                  significado: p.significado,
                 ),
             ],
           ),
@@ -1126,16 +1194,10 @@ class _LeccionFamiliaState extends State<LeccionFamilia> {
     }
   }
 
-  Widget _chip(PezaDaLeccion p) => BotonEscuchar(
+  Widget _chip(PezaDaLeccion p) => _ChipPalabraLeccion(
+        peza: p,
+        language: widget.language,
         audioService: widget.audioService,
-        texto: p.en,
-        language: AppLanguage.en,
-        interfaz: widget.language,
-        style: estiloIngles(p.en),
-        comoChip: true,
-        colorChip: context.acento,
-        descripcion: p.en,
-        significado: p.significado,
       );
 
   static const _iconas = [
@@ -1780,7 +1842,7 @@ class UnidadeGramaticalDaSemana extends StatelessWidget {
               texto: f.en,
               language: AppLanguage.en,
               interfaz: language,
-              style: estiloIngles(f.en),
+              style: estiloIngles(f.en, paraNeno: true),
               comoChip: true,
               colorChip: acento,
               descripcion: f.en,

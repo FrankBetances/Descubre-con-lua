@@ -10,6 +10,7 @@ import '../../../core/localization/app_language.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/color_noun_vector_graphic.dart';
 import '../../../core/widgets/mouth_viseme_widget.dart';
+import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/semantic_topic_model.dart';
 import '../../../data/models/word_item_model.dart';
 
@@ -93,6 +94,7 @@ class _SemanticThreeChoiceChallengeState
   Future<void> _playPrompt({required double speed}) async {
     _visemeTimer?.cancel();
     final target = _currentTarget;
+    final bundle = DefaultAssetBundle.of(context);
     final svc = widget.audioService;
     if (svc != null) {
       if (svc.isPlaying) {
@@ -106,9 +108,12 @@ class _SemanticThreeChoiceChallengeState
       try {
         await svc.playAsset(promptAsset, speed: speed);
       } catch (_) {
-        try {
-          await svc.playAsset(target.audioAssetPath, speed: speed);
-        } catch (_) {}
+        await playWordItemAudio(
+          audioService: svc,
+          wordItem: target,
+          speed: speed,
+          bundle: bundle,
+        );
       }
     }
     if (!mounted) return;
@@ -128,12 +133,12 @@ class _SemanticThreeChoiceChallengeState
     final target = _currentTarget;
     final svc = widget.audioService;
     if (svc != null) {
-      if (svc.isPlaying) {
-        await svc.stop();
-      }
-      try {
-        await svc.playAsset(target.audioAssetPath, speed: speed);
-      } catch (_) {}
+      await playWordItemAudio(
+        audioService: svc,
+        wordItem: target,
+        speed: speed,
+        bundle: DefaultAssetBundle.of(context),
+      );
     }
     if (!mounted) return;
     setState(() {
@@ -502,35 +507,42 @@ class _OptionButton extends StatelessWidget {
             child: Row(
               children: [
                 Expanded(
-                  child: Wrap(
-                    spacing: 8,
-                    runSpacing: 4,
-                    crossAxisAlignment: WrapCrossAlignment.center,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
                     children: [
-                      Text(
-                        option.word,
-                        style: TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w800,
-                          color: fgColor,
-                        ),
+                      Wrap(
+                        spacing: 8,
+                        runSpacing: 4,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          Text(
+                            option.word,
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.w800,
+                              color: fgColor,
+                            ),
+                          ),
+                          Text(
+                            '[${option.phoneticFor(language)}]',
+                            style: TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w600,
+                              color: subColor,
+                            ),
+                          ),
+                        ],
                       ),
+                      const SizedBox(height: 2),
                       Text(
-                        '[${option.phoneticFor(language)}]',
+                        option.meaning.resolve(language),
                         style: TextStyle(
                           fontSize: 14,
-                          fontWeight: FontWeight.w600,
                           color: subColor,
                         ),
                       ),
                     ],
-                  ),
-                ),
-                Text(
-                  option.meaning.resolve(language),
-                  style: TextStyle(
-                    fontSize: 14,
-                    color: subColor,
                   ),
                 ),
               ],

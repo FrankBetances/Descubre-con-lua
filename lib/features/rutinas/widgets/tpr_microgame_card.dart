@@ -52,12 +52,12 @@ class _TprMicrogameCardState extends State<TprMicrogameCard> {
     _visemeTimer?.cancel();
     final svc = widget.audioService;
     if (svc != null) {
-      if (svc.isPlaying) {
-        await svc.stop();
-      }
-      try {
-        await svc.playAsset(word.audioAssetPath, speed: speed);
-      } catch (_) {}
+      await playWordItemAudio(
+        audioService: svc,
+        wordItem: word,
+        speed: speed,
+        bundle: DefaultAssetBundle.of(context),
+      );
     }
     if (!mounted) return;
     setState(() {

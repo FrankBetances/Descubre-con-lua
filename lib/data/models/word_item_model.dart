@@ -181,6 +181,37 @@ class WordItem {
   String get audioAssetPath =>
       voiceAssetPath(estiloIngles(voiceText), voiceText, AppLanguage.en);
 
+  /// Candidatos de audio ordenados por preferencia (incluyendo variantes
+  /// `child` / `slow` / `tutor` y respaldo de la palabra aislada).
+  List<String> get audioAssetCandidates {
+    final seen = <String>{};
+    final out = <String>[];
+    void addFor(String raw) {
+      if (raw.trim().isEmpty) return;
+      for (final p in voiceAssetCandidates(
+        estiloIngles(raw, paraNeno: true),
+        raw,
+        AppLanguage.en,
+      )) {
+        if (seen.add(p)) out.add(p);
+      }
+    }
+
+    final primary = audioAssetPath;
+    if (seen.add(primary)) out.add(primary);
+    addFor(voiceText);
+    if (word.trim() != voiceText.trim()) {
+      addFor(word);
+    }
+    if (nounKey != null && nounKey!.trim().isNotEmpty) {
+      addFor(nounKey!);
+    }
+    if (colorKey != null && colorKey!.trim().isNotEmpty) {
+      addFor(colorKey!);
+    }
+    return List.unmodifiable(out);
+  }
+
   /// Duración total de la secuencia de visemas a una velocidad dada.
   int totalVisemeDurationMs({double speed = 1.0}) => visemeSequence.fold<int>(
         0,

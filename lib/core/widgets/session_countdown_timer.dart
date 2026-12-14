@@ -4,8 +4,11 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../audio/offline_audio_service.dart';
+import '../brand/lua_valeria.dart';
+import '../brand/pixel_award.dart';
 import '../localization/app_language.dart';
 import '../theme/app_theme.dart';
+import 'movimiento.dart';
 
 /// Controlador do temporizador de peche de sesión (5 minutos / 300 segundos)
 /// con extensión única opcional (+2 min / 120 segundos) e pausa automática.
@@ -126,6 +129,8 @@ class SessionCountdownTimer extends StatefulWidget {
   final OfflineAudioService? audioService;
   final VoidCallback onFinishAndRate;
   final SessionCountdownController? controller;
+  final bool compact;
+  final String? finishLabel;
 
   const SessionCountdownTimer({
     super.key,
@@ -133,6 +138,8 @@ class SessionCountdownTimer extends StatefulWidget {
     required this.onFinishAndRate,
     this.audioService,
     this.controller,
+    this.compact = false,
+    this.finishLabel,
   });
 
   @override
@@ -194,67 +201,133 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
       builder: (ctx) {
         final isGl = widget.language == AppLanguage.gl;
         final acento = Theme.of(ctx).colorScheme.primary;
-        return AlertDialog(
+        return Dialog(
           key: const Key('session_timeout_modal'),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(AppTheme.radiusCard),
           ),
-          title: Text(
-            isGl ? 'Tempo da micro-cápsula' : 'Tiempo de la micro-cápsula',
-            style: const TextStyle(
-              fontFamily: AppTheme.fontTitulos,
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: AppTheme.textPrimary,
-            ),
-          ),
-          content: Text(
-            isGl
-                ? 'Pasaron os minutos desta cápsula. É un bo momento para pechar con calma e valorar como foi.'
-                : 'Han pasado los minutos de esta cápsula. Es buen momento para cerrar con calma y valorar cómo fue.',
-            style: const TextStyle(
-              fontSize: 15,
-              color: AppTheme.textSecondary,
-              height: 1.4,
-            ),
-          ),
-          actions: [
-            if (!_controller.hasUsedExtension)
-              OutlinedButton(
-                key: const Key('session_modal_extend'),
-                onPressed: () {
-                  _controller.extendOnce();
-                  _modalVisible = false;
-                  Navigator.of(ctx).pop();
-                },
-                style: OutlinedButton.styleFrom(
-                  foregroundColor: acento,
-                  side: BorderSide(color: acento),
-                  minimumSize: const Size(AppTheme.touchMin, AppTheme.touchMin),
+          clipBehavior: Clip.antiAlias,
+          child: Stack(
+            children: [
+              const Positioned.fill(
+                child: Confeti(cores: coresCelebracion),
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 20, 20, 18),
+                child: SingleChildScrollView(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Estrelas(
+                        estrela: (t) => PixelAward(
+                          glyph: AwardGlyph.star,
+                          tier: AwardTier.gold,
+                          size: t,
+                        ),
+                      ),
+                      const SizedBox(height: 6),
+                      const SaltoLua(
+                        alEntrar: true,
+                        child: LuaValeria(ancho: 84, cara: CaraLua.love),
+                      ),
+                      const SizedBox(height: 12),
+                      Text(
+                        isGl
+                            ? 'Parabéns! Tempo cumprido'
+                            : '¡Bravo! Tiempo cumplido',
+                        textAlign: TextAlign.center,
+                        style: const TextStyle(
+                          fontFamily: AppTheme.fontTitulos,
+                          fontSize: 21,
+                          fontWeight: FontWeight.w900,
+                          color: AppTheme.textPrimary,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        isGl
+                            ? 'Completastes a sesión con Lúa. Celebrádeo xuntos e pechade con calma!'
+                            : '¡Habéis completado la sesión con Lúa! Celebradlo juntos y cerrad con calma.',
+                        textAlign: TextAlign.center,
+                        style: const TextStyle(
+                          fontSize: 15,
+                          color: AppTheme.textSecondary,
+                          height: 1.4,
+                        ),
+                      ),
+                      const SizedBox(height: 18),
+                      SizedBox(
+                        width: double.infinity,
+                        child: FilledButton.icon(
+                          key: const Key('session_modal_finish'),
+                          onPressed: () {
+                            _modalVisible = false;
+                            Navigator.of(ctx).pop();
+                            widget.onFinishAndRate();
+                          },
+                          icon: const Icon(Icons.celebration_rounded, size: 20),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: acento,
+                            foregroundColor: Colors.white,
+                            minimumSize: const Size(
+                                AppTheme.touchMin, AppTheme.touchMin),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 16,
+                              vertical: 12,
+                            ),
+                          ),
+                          label: Text(
+                            widget.finishLabel ??
+                                (isGl
+                                    ? 'Rematar sesión e valorar'
+                                    : 'Terminar sesión y valorar'),
+                            textAlign: TextAlign.center,
+                            style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                        ),
+                      ),
+                      if (!_controller.hasUsedExtension) ...[
+                        const SizedBox(height: 10),
+                        SizedBox(
+                          width: double.infinity,
+                          child: OutlinedButton(
+                            key: const Key('session_modal_extend'),
+                            onPressed: () {
+                              _controller.extendOnce();
+                              _modalVisible = false;
+                              Navigator.of(ctx).pop();
+                            },
+                            style: OutlinedButton.styleFrom(
+                              foregroundColor: acento,
+                              side: BorderSide(color: acento),
+                              minimumSize: const Size(
+                                  AppTheme.touchMin, AppTheme.touchMin),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 16,
+                                vertical: 12,
+                              ),
+                            ),
+                            child: Text(
+                              isGl
+                                  ? '+2 min para rematar'
+                                  : '+2 min para acabar',
+                              style: const TextStyle(
+                                fontSize: 14,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
+                    ],
+                  ),
                 ),
-                child: Text(
-                  isGl ? '+2 min para rematar' : '+2 min para acabar',
-                  style: const TextStyle(fontWeight: FontWeight.w700),
-                ),
               ),
-            FilledButton(
-              key: const Key('session_modal_finish'),
-              onPressed: () {
-                _modalVisible = false;
-                Navigator.of(ctx).pop();
-                widget.onFinishAndRate();
-              },
-              style: FilledButton.styleFrom(
-                backgroundColor: acento,
-                foregroundColor: Colors.white,
-                minimumSize: const Size(AppTheme.touchMin, AppTheme.touchMin),
-              ),
-              child: Text(
-                isGl ? 'Rematar sesión e valorar' : 'Terminar sesión y valorar',
-                style: const TextStyle(fontWeight: FontWeight.w800),
-              ),
-            ),
-          ],
+            ],
+          ),
         );
       },
     );
@@ -276,92 +349,231 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
     final isGl = widget.language == AppLanguage.gl;
     final acento = context.acento;
     final progress = _controller.progress;
+    final quieto = movimientoQuieto(context);
+    final phaseColor = _controller.isExpired
+        ? AppTheme.successInk
+        : (progress <= 0.30 ? AppTheme.warning : acento);
+    final minsTotal = math.max(1, (_controller.totalSeconds / 60).round());
+    final String statusLabel;
+    if (_controller.isExpired) {
+      statusLabel = isGl
+          ? 'Tempo cumprido · A celebrar!'
+          : 'Tiempo cumplido · ¡A celebrar!';
+    } else if (_controller.isRunning && progress <= 0.30) {
+      statusLabel =
+          isGl ? 'Recta final · Xogo activo' : 'Recta final · Juego activo';
+    } else if (_controller.isRunning) {
+      statusLabel = widget.compact
+          ? (isGl ? 'En xogo · $minsTotal min' : 'En juego · $minsTotal min')
+          : (isGl
+              ? 'Cápsula de $minsTotal min en curso'
+              : 'Cápsula de $minsTotal min en curso');
+    } else {
+      statusLabel = widget.compact
+          ? (isGl ? 'En pausa' : 'En pausa')
+          : (isGl ? 'Temporizador en pausa' : 'Temporizador en pausa');
+    }
+
+    final animDuration =
+        quieto ? Duration.zero : const Duration(milliseconds: 550);
 
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-      decoration: BoxDecoration(
-        color: Color.alphaBlend(acento.withAlpha(14), Colors.white),
-        borderRadius: BorderRadius.circular(AppTheme.radiusField),
-        border: Border.all(color: acento.withAlpha(70)),
+      padding: EdgeInsets.symmetric(
+        horizontal: widget.compact ? 10 : 12,
+        vertical: widget.compact ? 4 : 8,
       ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Row(
+      decoration: BoxDecoration(
+        color: Color.alphaBlend(phaseColor.withAlpha(14), Colors.white),
+        borderRadius: BorderRadius.circular(AppTheme.radiusField),
+        border: Border.all(color: phaseColor.withAlpha(75)),
+      ),
+      child: TweenAnimationBuilder<double>(
+        tween: Tween<double>(end: progress),
+        duration: animDuration,
+        curve: Curves.easeOutCubic,
+        builder: (context, animProgress, _) {
+          if (widget.compact) {
+            return Row(
+              children: [
+                SizedBox(
+                  width: 26,
+                  height: 26,
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      CustomPaint(
+                        size: const Size(26, 26),
+                        painter: _CountdownRingPainter(
+                          progress: animProgress,
+                          color: phaseColor,
+                        ),
+                      ),
+                      if (_controller.isExpired)
+                        Icon(
+                          Icons.celebration_rounded,
+                          size: 13,
+                          color: phaseColor,
+                        ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Row(
+                        children: [
+                          Text(
+                            _controller.formattedTime,
+                            key: const Key('session_timer_text'),
+                            style: TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w900,
+                              color: phaseColor,
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Flexible(
+                            child: Text(
+                              statusLabel,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w700,
+                                color: AppTheme.textSecondary,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 5),
+                      SizedBox(
+                        width: double.infinity,
+                        height: 7,
+                        child: CustomPaint(
+                          painter: _DynamicTimelinePainter(
+                            progress: animProgress,
+                            color: phaseColor,
+                            milestones: minsTotal,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                IconButton(
+                  key: const Key('session_timer_toggle'),
+                  tooltip: _controller.isRunning
+                      ? (isGl ? 'Pausar temporizador' : 'Pausar temporizador')
+                      : (isGl
+                          ? 'Continuar temporizador'
+                          : 'Reanudar temporizador'),
+                  onPressed: _controller.togglePause,
+                  constraints: const BoxConstraints(
+                    minWidth: AppTheme.touchMin,
+                    minHeight: AppTheme.touchMin,
+                  ),
+                  icon: Icon(
+                    _controller.isRunning
+                        ? Icons.pause_rounded
+                        : Icons.play_arrow_rounded,
+                    color: phaseColor,
+                  ),
+                ),
+              ],
+            );
+          }
+          return Column(
+            mainAxisSize: MainAxisSize.min,
             children: [
+              Row(
+                children: [
+                  SizedBox(
+                    width: 28,
+                    height: 28,
+                    child: Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        CustomPaint(
+                          size: const Size(28, 28),
+                          painter: _CountdownRingPainter(
+                            progress: animProgress,
+                            color: phaseColor,
+                          ),
+                        ),
+                        if (_controller.isExpired)
+                          Icon(
+                            Icons.celebration_rounded,
+                            size: 14,
+                            color: phaseColor,
+                          ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          _controller.formattedTime,
+                          key: const Key('session_timer_text'),
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w800,
+                            color: phaseColor,
+                          ),
+                        ),
+                        Text(
+                          statusLabel,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            color: AppTheme.textSecondary,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  IconButton(
+                    key: const Key('session_timer_toggle'),
+                    tooltip: _controller.isRunning
+                        ? (isGl ? 'Pausar temporizador' : 'Pausar temporizador')
+                        : (isGl
+                            ? 'Continuar temporizador'
+                            : 'Reanudar temporizador'),
+                    onPressed: _controller.togglePause,
+                    constraints: const BoxConstraints(
+                      minWidth: AppTheme.touchMin,
+                      minHeight: AppTheme.touchMin,
+                    ),
+                    icon: Icon(
+                      _controller.isRunning
+                          ? Icons.pause_rounded
+                          : Icons.play_arrow_rounded,
+                      color: phaseColor,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 6),
               SizedBox(
-                width: 28,
-                height: 28,
+                width: double.infinity,
+                height: 8,
                 child: CustomPaint(
-                  painter: _CountdownRingPainter(
-                    progress: progress,
-                    color: acento,
+                  painter: _DynamicTimelinePainter(
+                    progress: animProgress,
+                    color: phaseColor,
+                    milestones: minsTotal,
                   ),
                 ),
               ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      _controller.formattedTime,
-                      key: const Key('session_timer_text'),
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w800,
-                        color: acento,
-                      ),
-                    ),
-                    Text(
-                      _controller.isRunning
-                          ? (isGl
-                              ? 'Cápsula de 5 min en curso'
-                              : 'Cápsula de 5 min en curso')
-                          : (isGl
-                              ? 'Temporizador en pausa'
-                              : 'Temporizador en pausa'),
-                      style: const TextStyle(
-                        fontSize: 12.5,
-                        fontWeight: FontWeight.w600,
-                        color: AppTheme.textSecondary,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              IconButton(
-                key: const Key('session_timer_toggle'),
-                tooltip: _controller.isRunning
-                    ? (isGl ? 'Pausar temporizador' : 'Pausar temporizador')
-                    : (isGl
-                        ? 'Continuar temporizador'
-                        : 'Reanudar temporizador'),
-                onPressed: _controller.togglePause,
-                constraints: const BoxConstraints(
-                  minWidth: AppTheme.touchMin,
-                  minHeight: AppTheme.touchMin,
-                ),
-                icon: Icon(
-                  _controller.isRunning
-                      ? Icons.pause_rounded
-                      : Icons.play_arrow_rounded,
-                  color: acento,
-                ),
-              ),
             ],
-          ),
-          const SizedBox(height: 6),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(4),
-            child: LinearProgressIndicator(
-              value: progress,
-              minHeight: 5,
-              backgroundColor: Colors.white,
-              color: acento,
-            ),
-          ),
-        ],
+          );
+        },
       ),
     );
   }
@@ -404,4 +616,73 @@ class _CountdownRingPainter extends CustomPainter {
   @override
   bool shouldRepaint(_CountdownRingPainter oldDelegate) =>
       oldDelegate.progress != progress || oldDelegate.color != color;
+}
+
+class _DynamicTimelinePainter extends CustomPainter {
+  final double progress;
+  final Color color;
+  final int milestones;
+
+  const _DynamicTimelinePainter({
+    required this.progress,
+    required this.color,
+    required this.milestones,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = progress.clamp(0.0, 1.0);
+    final barHeight = math.min(size.height * 0.68, 5.5);
+    final top = (size.height - barHeight) / 2;
+    final radius = Radius.circular(barHeight / 2);
+    final trackRect = RRect.fromRectAndRadius(
+      Rect.fromLTWH(0, top, size.width, barHeight),
+      radius,
+    );
+    canvas.drawRRect(
+      trackRect,
+      Paint()..color = color.withValues(alpha: 0.16),
+    );
+    if (p > 0) {
+      final fillWidth = math.max(barHeight, size.width * p);
+      final fillRect = RRect.fromRectAndRadius(
+        Rect.fromLTWH(0, top, math.min(size.width, fillWidth), barHeight),
+        radius,
+      );
+      canvas.drawRRect(
+        fillRect,
+        Paint()..color = color,
+      );
+      final headX = math.min(
+        size.width - barHeight / 2,
+        math.max(barHeight / 2, size.width * p),
+      );
+      canvas.drawCircle(
+        Offset(headX, size.height / 2),
+        size.height * 0.45,
+        Paint()..color = Colors.white,
+      );
+      canvas.drawCircle(
+        Offset(headX, size.height / 2),
+        size.height * 0.34,
+        Paint()..color = color,
+      );
+    }
+    if (milestones > 1 && milestones <= 7) {
+      for (var i = 1; i < milestones; i++) {
+        final tickX = size.width * (i / milestones);
+        canvas.drawCircle(
+          Offset(tickX, size.height / 2),
+          1.4,
+          Paint()..color = Colors.white.withValues(alpha: 0.75),
+        );
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_DynamicTimelinePainter oldDelegate) =>
+      oldDelegate.progress != progress ||
+      oldDelegate.color != color ||
+      oldDelegate.milestones != milestones;
 }

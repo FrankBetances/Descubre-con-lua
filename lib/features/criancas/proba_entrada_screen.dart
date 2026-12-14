@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../core/audio/offline_audio_service.dart';
+import '../../core/audio/voice_id.dart';
 import '../../core/audio/widgets/boton_escuchar.dart';
 import '../../core/brand/imaxe_escena.dart';
 import '../../core/brand/lua_pixel.dart';
@@ -364,6 +365,7 @@ class _ProbaEntradaScreenState extends State<ProbaEntradaScreen> {
                         texto: item.en,
                         language: AppLanguage.en,
                         interfaz: lang,
+                        style: estiloIngles(item.en, paraNeno: true),
                         comoChip: true,
                         colorChip: acento,
                         descripcion: item.en,
