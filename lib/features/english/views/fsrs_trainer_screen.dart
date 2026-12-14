@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show ScrollCacheExtent;
 
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
