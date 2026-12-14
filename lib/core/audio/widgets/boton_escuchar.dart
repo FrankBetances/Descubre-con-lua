@@ -7,6 +7,7 @@ import '../../localization/app_language.dart';
 import '../../localization/localized_string.dart';
 import '../../localization/significados.dart';
 import '../../theme/app_theme.dart';
+import '../local_audio_player.dart' show AudioAssetException;
 import '../offline_audio_service.dart';
 import '../voice_id.dart';
 
@@ -111,6 +112,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
   bool? _disponibleLenta;
   String? _rutaActiva;
   AssetBundle? _bundle;
+  int _checkToken = 0;
 
   String get _ruta =>
       voiceAssetPath(widget.style, widget.texto, widget.language);
@@ -158,17 +160,21 @@ class _BotonEscucharState extends State<BotonEscuchar> {
     _sub?.cancel();
     final servicio = widget.audioService;
     if (servicio == null) return;
-    _sonando = servicio.isPlaying && servicio.currentAssetPath == _rutaEfectiva;
-    _sonandoLenta = _esFraseEn &&
-        servicio.isPlaying &&
-        servicio.currentAssetPath == _rutaLenta;
+    void syncFromService(bool playing) {
+      final current = servicio.currentAssetPath;
+      final efectiva = _rutaEfectiva;
+      final lenta = _esFraseEn &&
+          playing &&
+          (current == _rutaLenta ||
+              (current == efectiva && servicio.currentSpeed < 0.95));
+      _sonandoLenta = lenta;
+      _sonando = playing && current == efectiva && !lenta;
+    }
+
+    syncFromService(servicio.isPlaying);
     _sub = servicio.isPlayingStream.listen((playing) {
       if (!mounted) return;
-      setState(() {
-        _sonando = playing && servicio.currentAssetPath == _rutaEfectiva;
-        _sonandoLenta =
-            _esFraseEn && playing && servicio.currentAssetPath == _rutaLenta;
-      });
+      setState(() => syncFromService(playing));
     });
   }
 
@@ -190,6 +196,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
   }
 
   Future<void> _comprobar(AssetBundle bundle) async {
+    final token = ++_checkToken;
     final candidatos =
         voiceAssetCandidates(widget.style, widget.texto, widget.language);
     String? activa;
@@ -202,18 +209,22 @@ class _BotonEscucharState extends State<BotonEscuchar> {
     final esLenta = _esFraseEn;
     final rutaLenta = _rutaLenta;
     final hayLenta = esLenta ? await _cargarAsset(bundle, rutaLenta) : false;
-    if (mounted) {
-      final servicio = widget.audioService;
-      final playing = servicio?.isPlaying ?? false;
-      final current = servicio?.currentAssetPath;
-      setState(() {
-        _rutaActiva = activa;
-        _disponible = activa != null;
-        _disponibleLenta = hayLenta;
-        _sonando = playing && current == (activa ?? _ruta);
-        _sonandoLenta = esLenta && playing && current == rutaLenta;
-      });
-    }
+    if (!mounted || _checkToken != token) return;
+    final servicio = widget.audioService;
+    final playing = servicio?.isPlaying ?? false;
+    final current = servicio?.currentAssetPath;
+    final efectiva = activa ?? _ruta;
+    final lentaSonando = esLenta &&
+        playing &&
+        (current == rutaLenta ||
+            (current == efectiva && (servicio?.currentSpeed ?? 1.0) < 0.95));
+    setState(() {
+      _rutaActiva = activa;
+      _disponible = activa != null;
+      _disponibleLenta = hayLenta;
+      _sonandoLenta = lentaSonando;
+      _sonando = playing && current == efectiva && !lentaSonando;
+    });
   }
 
   @override
@@ -231,12 +242,28 @@ class _BotonEscucharState extends State<BotonEscuchar> {
     if (servicio == null) return;
     if (_sonando) {
       await servicio.stop();
-    } else {
-      // Parar lo anterior antes de empezar: si no, dos tarjetas seguidas dejan
-      // dos voces hablando encima.
-      if (servicio.isPlaying) await servicio.stop();
-      widget.onEscoitar?.call();
-      await servicio.playAsset(_rutaEfectiva);
+      return;
+    }
+    // Parar lo anterior antes de empezar: si no, dos tarjetas seguidas dejan
+    // dos voces hablando encima.
+    if (servicio.isPlaying) await servicio.stop();
+    widget.onEscoitar?.call();
+    final primary = _rutaEfectiva;
+    final candidates = <String>[
+      primary,
+      ...voiceAssetCandidates(widget.style, widget.texto, widget.language)
+          .where((c) => c != primary),
+    ];
+    for (final path in candidates) {
+      try {
+        await servicio.playAsset(path);
+        if (mounted && path != primary) {
+          setState(() => _rutaActiva = path);
+        }
+        return;
+      } on AudioAssetException {
+        // Probar siguiente ruta alternativa offline si la principal falló.
+      }
     }
   }
 
@@ -245,10 +272,18 @@ class _BotonEscucharState extends State<BotonEscuchar> {
     if (servicio == null) return;
     if (_sonandoLenta) {
       await servicio.stop();
-    } else {
-      if (servicio.isPlaying) await servicio.stop();
-      widget.onEscoitar?.call();
+      return;
+    }
+    if (servicio.isPlaying) await servicio.stop();
+    widget.onEscoitar?.call();
+    try {
       await servicio.playAsset(_rutaLenta);
+    } on AudioAssetException {
+      try {
+        await servicio.playAsset(_rutaEfectiva, speed: 0.7);
+      } on AudioAssetException {
+        // Evitar fallo sin capturar si ninguna ruta lenta está disponible.
+      }
     }
   }
 

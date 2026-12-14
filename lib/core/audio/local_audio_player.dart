@@ -33,6 +33,7 @@ class LocalAudioPlayer implements OfflineAudioService {
   String? _currentAssetPath;
   double _currentSpeed = 1.0;
   bool _isDisposed = false;
+  int _playSeq = 0;
 
   LocalAudioPlayer({MethodChannel? channel}) : _platform = channel ?? _channel {
     _platform.setMethodCallHandler(_onPlatformCall);
@@ -71,6 +72,7 @@ class LocalAudioPlayer implements OfflineAudioService {
     if (assetPath.trim().isEmpty) {
       throw ArgumentError('Asset path cannot be empty');
     }
+    final seq = ++_playSeq;
     final effectiveSpeed = (speed ?? velocidadeVoz).clamp(0.5, 2.0);
     _currentAssetPath = assetPath;
     _currentSpeed = effectiveSpeed;
@@ -80,11 +82,15 @@ class LocalAudioPlayer implements OfflineAudioService {
         'speed': effectiveSpeed,
         'pitch': 1.0,
       });
-      _emit(true);
+      if (_playSeq == seq && !_isDisposed) {
+        _emit(true);
+      }
     } on PlatformException catch (e) {
       // A missing recording must not look like a recording that played. The
       // caller decides what the teacher sees; the state stays honest.
-      _emit(false);
+      if (_playSeq == seq && !_isDisposed) {
+        _emit(false);
+      }
       throw AudioAssetException(assetPath, e.message ?? e.code);
     }
   }
@@ -92,21 +98,28 @@ class LocalAudioPlayer implements OfflineAudioService {
   @override
   Future<void> pause() async {
     _checkDisposed();
+    final seq = ++_playSeq;
     await _platform.invokeMethod<void>('pause');
-    _emit(false);
+    if (_playSeq == seq && !_isDisposed) {
+      _emit(false);
+    }
   }
 
   @override
   Future<void> stop() async {
     _checkDisposed();
+    final seq = ++_playSeq;
     await _platform.invokeMethod<void>('stop');
-    _emit(false);
+    if (_playSeq == seq && !_isDisposed) {
+      _emit(false);
+    }
   }
 
   @override
   void dispose() {
     if (_isDisposed) return;
     _isDisposed = true;
+    ++_playSeq;
     _platform.invokeMethod<void>('release').catchError((_) {});
     _playing.close();
   }

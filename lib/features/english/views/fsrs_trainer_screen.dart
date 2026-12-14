@@ -297,7 +297,7 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
                   Expanded(
                     child: ListView(
                       key: const Key('fsrs_lista'),
-                      cacheExtent: 1200,
+                      scrollCacheExtent: const ScrollCacheExtent.pixels(1200),
                       padding: const EdgeInsets.all(16),
                       children: [
                         if (widget.nucleoDo case final n?) n(_curso),

@@ -28,7 +28,7 @@ Future<String?> playWordItemAudio({
   final effectiveBundle = bundle ?? rootBundle;
   final useCache = identical(effectiveBundle, rootBundle);
   final candidates = wordItem.audioAssetCandidates;
-  final verified = <String>[];
+  final tried = <String>{};
 
   for (final path in candidates) {
     var exists = useCache ? _wordAssetAvailabilityCache[path] : null;
@@ -41,13 +41,18 @@ Future<String?> playWordItemAudio({
       }
       if (useCache) _wordAssetAvailabilityCache[path] = exists;
     }
-    if (exists) {
-      verified.add(path);
+    if (!exists) continue;
+    tried.add(path);
+    try {
+      await audioService.playAsset(path, speed: speed);
+      return path;
+    } catch (_) {
+      // Seguir co seguinte candidato se a reprodución falla.
     }
   }
 
-  final tryOrder = verified.isNotEmpty ? verified : candidates;
-  for (final path in tryOrder) {
+  for (final path in candidates) {
+    if (tried.contains(path)) continue;
     try {
       await audioService.playAsset(path, speed: speed);
       return path;
@@ -123,13 +128,14 @@ class _WordPhoneticCardState extends State<WordPhoneticCard> {
 
   Future<void> _play({required double speed}) async {
     _visemeFallbackTimer?.cancel();
+    final bundle = DefaultAssetBundle.of(context);
     final service = widget.audioService;
     if (service != null) {
       await playWordItemAudio(
         audioService: service,
         wordItem: widget.wordItem,
         speed: speed,
-        bundle: DefaultAssetBundle.of(context),
+        bundle: bundle,
       );
     }
     widget.onPlayed?.call();

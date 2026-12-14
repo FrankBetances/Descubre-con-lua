@@ -7,6 +7,7 @@ import '../../core/brand/imaxe_escena.dart';
 import '../../core/brand/lua_pixel.dart';
 import '../../core/localization/app_language.dart';
 import '../../core/theme/app_theme.dart';
+import '../../data/models/phonetic_viseme_lexicon.dart';
 import 'criancas_store.dart';
 import 'proba_entrada.dart';
 
@@ -371,6 +372,44 @@ class _ProbaEntradaScreenState extends State<ProbaEntradaScreen> {
                         descripcion: item.en,
                         significado: item.enSignificado,
                       ),
+                    ),
+                    Builder(
+                      builder: (_) {
+                        final phonetic = PhoneticVisemeLexicon.resolve(item.en)
+                            .phoneticFor(lang);
+                        final meaning = item.enSignificado.resolve(lang);
+                        return Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            if (phonetic.isNotEmpty) ...[
+                              const SizedBox(height: 8),
+                              Text(
+                                '[$phonetic]',
+                                key: const Key('proba_fonetica'),
+                                textAlign: TextAlign.center,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
+                                  color: AppTheme.textSecondary,
+                                ),
+                              ),
+                            ],
+                            if (meaning.isNotEmpty) ...[
+                              const SizedBox(height: 4),
+                              Text(
+                                meaning,
+                                key: const Key('proba_significado'),
+                                textAlign: TextAlign.center,
+                                style: const TextStyle(
+                                  fontSize: 15,
+                                  fontWeight: FontWeight.w700,
+                                  color: AppTheme.textPrimary,
+                                ),
+                              ),
+                            ],
+                          ],
+                        );
+                      },
                     ),
                     const SizedBox(height: 10),
                     Text(

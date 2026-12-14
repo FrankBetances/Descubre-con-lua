@@ -115,9 +115,20 @@ class MainActivity : FlutterActivity() {
                     descriptor.startOffset,
                     descriptor.length,
                 )
-                setOnCompletionListener {
-                    isCompleted = true
-                    channel?.invokeMethod("onCompleted", null)
+                setOnCompletionListener { mp ->
+                    if (mp === player) {
+                        isCompleted = true
+                        channel?.invokeMethod("onCompleted", null)
+                    }
+                }
+                setOnErrorListener { mp, _, _ ->
+                    if (mp === player) {
+                        player = null
+                        isCompleted = true
+                        channel?.invokeMethod("onCompleted", null)
+                    }
+                    runCatching { mp.release() }
+                    true
                 }
                 prepare()
                 start()
@@ -136,7 +147,22 @@ class MainActivity : FlutterActivity() {
             }
             player = mediaPlayer
             currentAsset = assetPath
-            currentSpeed = clampedSpeed
+            currentSpeed = if (
+                android.os.Build.VERSION.SDK_INT >= 23 &&
+                    (kotlin.math.abs(clampedSpeed - 1.0) >= 0.01 ||
+                        kotlin.math.abs(clampedPitch - 1.0) >= 0.01)
+            ) {
+                runCatching {
+                    val actual = mediaPlayer.playbackParams.speed.toDouble()
+                    if (kotlin.math.abs(actual - clampedSpeed) < 0.02) {
+                        clampedSpeed
+                    } else {
+                        1.0
+                    }
+                }.getOrDefault(1.0)
+            } else {
+                1.0
+            }
             isCompleted = false
             result.success(null)
         } catch (e: Exception) {

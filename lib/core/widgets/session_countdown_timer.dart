@@ -105,7 +105,7 @@ class SessionCountdownController extends ChangeNotifier {
     final extra = extensionDuration.inSeconds;
     _hasUsedExtension = true;
     _remainingSeconds += extra;
-    _totalSeconds = math.max(_totalSeconds, _remainingSeconds);
+    _totalSeconds = math.max(1, _remainingSeconds);
     _isExpired = false;
     start();
     return true;
@@ -148,9 +148,10 @@ class SessionCountdownTimer extends StatefulWidget {
 
 class _SessionCountdownTimerState extends State<SessionCountdownTimer>
     with WidgetsBindingObserver {
-  late final SessionCountdownController _controller;
-  late final bool _ownsController;
+  late SessionCountdownController _controller;
+  late bool _ownsController;
   bool _modalVisible = false;
+  bool _pausedByLifecycle = false;
 
   @override
   void initState() {
@@ -167,12 +168,45 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
   }
 
   @override
+  void didUpdateWidget(SessionCountdownTimer oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (!identical(oldWidget.controller, widget.controller)) {
+      _controller.removeListener(_onControllerChanged);
+      if (_ownsController) {
+        _controller.dispose();
+      }
+      _ownsController = widget.controller == null;
+      _controller = widget.controller ??
+          SessionCountdownController(
+            initialDuration: const Duration(seconds: 300),
+            extensionDuration: const Duration(seconds: 120),
+            autoStart: true,
+          );
+      _pausedByLifecycle = false;
+      _controller.addListener(_onControllerChanged);
+    }
+  }
+
+  @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused ||
         state == AppLifecycleState.inactive ||
         state == AppLifecycleState.hidden) {
-      _controller.pause();
+      if (_controller.isRunning) {
+        _pausedByLifecycle = true;
+        _controller.pause();
+      }
+    } else if (state == AppLifecycleState.resumed) {
+      if (_pausedByLifecycle) {
+        _pausedByLifecycle = false;
+        _controller.resume();
+      }
     }
+  }
+
+  void _togglePause() {
+    _pausedByLifecycle = false;
+    _controller.togglePause();
   }
 
   void _onControllerChanged() {
@@ -359,6 +393,9 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
       statusLabel = isGl
           ? 'Tempo cumprido · A celebrar!'
           : 'Tiempo cumplido · ¡A celebrar!';
+    } else if (_controller.isRunning && _controller.hasUsedExtension) {
+      statusLabel =
+          isGl ? 'Tempo extra · $minsTotal min' : 'Prórroga · $minsTotal min';
     } else if (_controller.isRunning && progress <= 0.30) {
       statusLabel =
           isGl ? 'Recta final · Xogo activo' : 'Recta final · Juego activo';
@@ -471,7 +508,7 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
                       : (isGl
                           ? 'Continuar temporizador'
                           : 'Reanudar temporizador'),
-                  onPressed: _controller.togglePause,
+                  onPressed: _togglePause,
                   constraints: const BoxConstraints(
                     minWidth: AppTheme.touchMin,
                     minHeight: AppTheme.touchMin,
@@ -545,7 +582,7 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
                         : (isGl
                             ? 'Continuar temporizador'
                             : 'Reanudar temporizador'),
-                    onPressed: _controller.togglePause,
+                    onPressed: _togglePause,
                     constraints: const BoxConstraints(
                       minWidth: AppTheme.touchMin,
                       minHeight: AppTheme.touchMin,

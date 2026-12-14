@@ -10,6 +10,8 @@ import '../../calendario/widgets/palabras_do_dia.dart';
 import '../../docentes/widgets/hoxe_na_aula.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/pasos_navegacion.dart';
+import '../../../core/widgets/word_phonetic_card.dart';
+import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../juega/widgets/aula_ciclo_panel.dart' show nomeDoMes;
 import '../../docentes/nomes_docentes.dart';
 
@@ -188,6 +190,8 @@ class _ListeningScreenState extends State<ListeningScreen> {
     final p = f.palabra;
     final cando =
         '${PalabrasDoDia.nomesDosDias[f.dia - 1].resolve(lang)}, semana ${f.semana}';
+    final wordItem = PhoneticVisemeLexicon.resolve(p.en);
+    final phonetic = wordItem.phoneticFor(lang);
     return Card(
       key: const Key('escoita_tarxeta'),
       child: Padding(
@@ -210,12 +214,26 @@ class _ListeningScreenState extends State<ListeningScreen> {
             // Una pantalla de escucha sin nada que escuchar era la promesa
             // más grande que se rompía en esta app. La frase suena con la voz
             // del propio paquete, a ritmo de tutor si es frase.
-            BotonEscuchar(
-              audioService: widget.audioService,
-              texto: p.en,
-              language: AppLanguage.en,
-              interfaz: lang,
-              style: estiloIngles(p.en),
+            Wrap(
+              alignment: WrapAlignment.center,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: 10,
+              runSpacing: 8,
+              children: [
+                BotonEscuchar(
+                  audioService: widget.audioService,
+                  texto: p.en,
+                  language: AppLanguage.en,
+                  interfaz: lang,
+                  style: estiloIngles(p.en, paraNeno: true),
+                ),
+                if (widget.audioService case final audio?)
+                  SlowSpeedWordButton(
+                    audioService: audio,
+                    wordItem: wordItem,
+                    language: lang,
+                  ),
+              ],
             ),
             const SizedBox(height: 16),
             if (_revelada) ...[
@@ -230,6 +248,19 @@ class _ListeningScreenState extends State<ListeningScreen> {
                   color: AppTheme.textPrimary,
                 ),
               ),
+              if (phonetic.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Text(
+                  '[$phonetic]',
+                  key: const Key('escoita_fonetica'),
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+              ],
               const SizedBox(height: 8),
               Text(
                 p.significado(lang),

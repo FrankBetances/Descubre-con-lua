@@ -110,7 +110,11 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
       let session = AVAudioSession.sharedInstance()
       // .playback: suena aunque el interruptor de silencio esté puesto (la voz
       // es el contenido). Sin UIBackgroundModes: al salir de la app, se calla.
-      try session.setCategory(.playback, mode: .spokenAudio, options: [])
+      do {
+        try session.setCategory(.playback, mode: .spokenAudio, options: [])
+      } catch {
+        try? session.setCategory(.playback)
+      }
       try session.setActive(true)
 
       let newPlayer = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
@@ -147,7 +151,15 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
     }
   }
 
-  func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+  func audioPlayerDidFinishPlaying(_ finishedPlayer: AVAudioPlayer, successfully flag: Bool) {
+    guard finishedPlayer === self.player else { return }
+    isCompleted = true
+    channel.invokeMethod("onCompleted", arguments: nil)
+  }
+
+  func audioPlayerDecodeErrorDidOccur(_ failedPlayer: AVAudioPlayer, error: Error?) {
+    guard failedPlayer === self.player else { return }
+    self.player = nil
     isCompleted = true
     channel.invokeMethod("onCompleted", arguments: nil)
   }

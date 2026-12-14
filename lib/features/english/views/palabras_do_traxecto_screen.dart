@@ -6,6 +6,7 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../calendario/widgets/palabras_do_dia.dart';
 import '../../docentes/widgets/hoxe_na_aula.dart';
@@ -308,6 +309,8 @@ class _Fila extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final phonetic =
+        PhoneticVisemeLexicon.resolve(palabra.en).phoneticFor(language);
     return Container(
       key: ValueKey('traxecto_palabra_${palabra.id}'),
       margin: const EdgeInsets.only(bottom: 8),
@@ -323,15 +326,27 @@ class _Fila extends StatelessWidget {
           BotonEscuchar(
             audioService: audioService,
             texto: palabra.en,
-            language: AppLanguage.en, interfaz: language,
+            language: AppLanguage.en,
+            interfaz: language,
             // La misma regla que el corpus de voz: con otro estilo el botón
             // buscaría una grabación que no existe.
-            style: estiloIngles(palabra.en),
+            style: estiloIngles(palabra.en, paraNeno: true),
             comoChip: true,
             colorChip: context.acento,
             descripcion: palabra.en,
             significado: LocalizedString(gl: palabra.gl, es: palabra.es),
           ),
+          if (phonetic.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text(
+              '[$phonetic]',
+              style: const TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w600,
+                color: AppTheme.textSecondary,
+              ),
+            ),
+          ],
           const SizedBox(height: 4),
           Text.rich(
             TextSpan(children: [

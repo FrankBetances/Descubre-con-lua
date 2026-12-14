@@ -370,7 +370,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
       body: SafeArea(
         child: ListView(
           key: const Key('hoxe_familias'),
-          cacheExtent: 1200,
+          scrollCacheExtent: const ScrollCacheExtent.pixels(1200),
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
           children: [
             // O-20261028-4: la edad, la fecha y el título en una fila, para

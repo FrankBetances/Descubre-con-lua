@@ -1,6 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:descubre_con_lua/core/audio/local_audio_player.dart';
 import 'package:descubre_con_lua/core/audio/mock_offline_audio_service.dart';
 import 'package:descubre_con_lua/core/audio/widgets/boton_escuchar.dart';
 import 'package:descubre_con_lua/core/brand/lua_valeria.dart';
@@ -17,8 +21,12 @@ import 'package:descubre_con_lua/data/models/word_item_model.dart';
 import 'package:descubre_con_lua/features/calendario/widgets/palabras_do_dia.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/marcar_palabras_screen.dart';
+import 'package:descubre_con_lua/features/criancas/proba_entrada.dart';
+import 'package:descubre_con_lua/features/criancas/proba_entrada_screen.dart';
 import 'package:descubre_con_lua/features/criancas/xogo_lua.dart';
 import 'package:descubre_con_lua/features/english/views/fsrs_trainer_screen.dart';
+import 'package:descubre_con_lua/features/english/views/listening_screen.dart';
+import 'package:descubre_con_lua/features/english/views/palabras_do_traxecto_screen.dart';
 import 'package:descubre_con_lua/features/familias/views/xogo_de_hoxe_screen.dart';
 import 'package:descubre_con_lua/features/familias/widgets/learn_duolingo.dart';
 import 'package:descubre_con_lua/features/leccions/widgets/proxecto_0_2.dart';
@@ -630,6 +638,254 @@ void main() {
         await tester.tap(listoBtn);
         await Pasarela.asentar(tester);
         expect(find.byKey(const Key('abrir_marcar_test')), findsOneWidget);
+      },
+    );
+  });
+
+  group('Auditoría integral: audio, temporizador y pantallas de palabras', () {
+    test(
+      'LocalAudioPlayer ignora errores tardíos de playAsset si ya comenzó otra pista',
+      () async {
+        const channel = MethodChannel('descubre_con_lua/audio_seq_test');
+        final messenger =
+            TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+        final firstGate = Completer<void>();
+        var callCount = 0;
+
+        messenger.setMockMethodCallHandler(channel, (call) async {
+          if (call.method == 'play') {
+            callCount++;
+            if (callCount == 1) {
+              await firstGate.future;
+            }
+            return null;
+          }
+          return null;
+        });
+        addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
+
+        final player = LocalAudioPlayer(channel: channel);
+        addTearDown(player.dispose);
+
+        final firstFuture = player.playAsset('assets/voice/a.mp3');
+        await player.playAsset('assets/voice/b.mp3', speed: 0.7);
+        expect(player.isPlaying, isTrue);
+        expect(player.currentAssetPath, 'assets/voice/b.mp3');
+        expect(player.currentSpeed, 0.7);
+
+        firstGate.completeError(
+          PlatformException(code: 'MISSING', message: 'missing a'),
+        );
+        await expectLater(firstFuture, throwsA(isA<AudioAssetException>()));
+
+        // El fallo tardío de 'a.mp3' no debe pisar el estado de 'b.mp3'.
+        expect(player.isPlaying, isTrue);
+        expect(player.currentAssetPath, 'assets/voice/b.mp3');
+
+        await messenger.handlePlatformMessage(
+          channel.name,
+          channel.codec.encodeMethodCall(const MethodCall('onCompleted')),
+          (_) {},
+        );
+        expect(player.isPlaying, isFalse);
+
+        await player.playAsset('assets/voice/c.mp3');
+        expect(player.isPlaying, isTrue);
+        await player.pause();
+        expect(player.isPlaying, isFalse);
+      },
+    );
+
+    testWidgets(
+      'SessionCountdownTimer reinicia progress en prórroga, reanuda por lifecycle y soporta cambio de controller',
+      (tester) async {
+        final c1 = SessionCountdownController(
+          initialDuration: const Duration(seconds: 4),
+          extensionDuration: const Duration(seconds: 120),
+          autoStart: false,
+        );
+        final c2 = SessionCountdownController(
+          initialDuration: const Duration(seconds: 90),
+          autoStart: false,
+        );
+        addTearDown(c1.dispose);
+        addTearDown(c2.dispose);
+
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            home: Scaffold(
+              body: SessionCountdownTimer(
+                language: AppLanguage.es,
+                onFinishAndRate: () {},
+                controller: c1,
+              ),
+            ),
+          ),
+        );
+
+        c1.start();
+        await tester.pump();
+        for (var i = 0; i < 4; i++) {
+          c1.tick();
+        }
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 50));
+        expect(c1.isExpired, isTrue);
+        expect(find.byKey(const Key('session_modal_extend')), findsOneWidget);
+
+        await tester.tap(find.byKey(const Key('session_modal_extend')));
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 50));
+        expect(c1.hasUsedExtension, isTrue);
+        expect(c1.remainingSeconds, 120);
+        expect(c1.totalSeconds, 120);
+        expect(c1.progress, 1.0);
+        expect(find.textContaining('Prórroga · 2 min'), findsOneWidget);
+
+        // Pausa y reanudación automática por ciclo de vida de app.
+        tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+        await tester.pump();
+        expect(c1.isRunning, isFalse);
+
+        tester.binding
+            .handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+        await tester.pump();
+        expect(c1.isRunning, isTrue);
+
+        // Si el adulto pausa manualmente, volver a primer plano no reanuda.
+        await tester.tap(find.byKey(const Key('session_timer_toggle')));
+        await tester.pump();
+        expect(c1.isRunning, isFalse);
+
+        tester.binding.handleAppLifecycleStateChanged(AppLifecycleState.paused);
+        await tester.pump();
+        tester.binding
+            .handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+        await tester.pump();
+        expect(c1.isRunning, isFalse);
+
+        // Cambio de controlador en didUpdateWidget.
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            home: Scaffold(
+              body: SessionCountdownTimer(
+                language: AppLanguage.gl,
+                onFinishAndRate: () {},
+                controller: c2,
+              ),
+            ),
+          ),
+        );
+        await tester.pump();
+        expect(find.text('01:30'), findsOneWidget);
+      },
+    );
+
+    testWidgets(
+      'ProbaEntradaScreen muestra fonética figurada y significado bajo BotonEscuchar',
+      (tester) async {
+        final audio = MockOfflineAudioService();
+        addTearDown(audio.dispose);
+        final store = CriancasStore.enMemoria(const [
+          Crianza(
+            id: 'c_audit',
+            nome: 'Noa',
+            idade: 4,
+            curso: 'curso_3_4',
+            probaCompletada: false,
+          ),
+        ]);
+        final firstItem =
+            CatalogoProbaEntrada.lido!.itemsDoCurso('curso_3_4').first;
+        final expectedPhonetic = PhoneticVisemeLexicon.resolve(firstItem.en)
+            .phoneticFor(AppLanguage.es);
+
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            home: ProbaEntradaScreen(
+              store: store,
+              crianza: store.criancas.single,
+              language: AppLanguage.es,
+              audioService: audio,
+            ),
+          ),
+        );
+        await Pasarela.asentar(tester);
+
+        expect(find.byKey(const Key('proba_fonetica')), findsOneWidget);
+        expect(find.text('[$expectedPhonetic]'), findsOneWidget);
+        expect(find.byKey(const Key('proba_significado')), findsOneWidget);
+        expect(
+          find.text(firstItem.enSignificado.resolve(AppLanguage.es)),
+          findsOneWidget,
+        );
+
+        await tester.tap(find.byType(BotonEscuchar).first);
+        await Pasarela.asentar(tester);
+        expect(audio.callLog, isNotEmpty);
+      },
+    );
+
+    testWidgets(
+      'PalabrasDoTraxectoScreen y ListeningScreen muestran fonética y modo lento sin overflow',
+      (tester) async {
+        final audio = MockOfflineAudioService();
+        addTearDown(audio.dispose);
+
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            home: PalabrasDoTraxectoScreen(
+              programa: p.programa,
+              cursoInicial: 'curso_3_4',
+              language: AppLanguage.es,
+              audioService: audio,
+            ),
+          ),
+        );
+        await Pasarela.asentar(tester);
+
+        expect(find.textContaining('['), findsWidgets);
+
+        tester.view.physicalSize = const Size(360, 640);
+        tester.view.devicePixelRatio = 1.0;
+        addTearDown(tester.view.reset);
+
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            builder: (context, child) => MediaQuery(
+              data: MediaQuery.of(context).copyWith(
+                textScaler: const TextScaler.linear(1.8),
+              ),
+              child: child!,
+            ),
+            home: ListeningScreen(
+              programa: p.programa,
+              cursoInicial: 'curso_3_4',
+              language: AppLanguage.es,
+              audioService: audio,
+            ),
+          ),
+        );
+        await Pasarela.asentar(tester);
+        expect(tester.takeException(), isNull);
+
+        expect(find.byType(SlowSpeedWordButton), findsOneWidget);
+        await tester.ensureVisible(find.byType(SlowSpeedWordButton));
+        await Pasarela.asentar(tester);
+        await tester.tap(find.byType(SlowSpeedWordButton));
+        await Pasarela.asentar(tester);
+        expect(audio.speedLog, contains(0.7));
+
+        await tester.ensureVisible(find.byKey(const Key('escoita_amosar')));
+        await Pasarela.asentar(tester);
+        await tester.tap(find.byKey(const Key('escoita_amosar')));
+        await Pasarela.asentar(tester);
+        expect(find.byKey(const Key('escoita_fonetica')), findsOneWidget);
       },
     );
   });
