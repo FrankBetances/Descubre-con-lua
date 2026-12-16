@@ -13,40 +13,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.outubro.s1.small",
-          "en": "Small",
-          "gl": "Pequeno, pequena",
-          "es": "Pequeño, pequeña",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Encollerse coma unha formiguiña",
-            "es": "Encogerse como una hormiguita"
-          },
-          "lamina": "pal_small",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 71.42,
-          "nivel": "prioritaria",
-          "curriculum_order": 50
-        },
-        {
-          "id": "3_4.novembro.s1.leaf",
-          "en": "Leaf",
-          "gl": "Folla",
-          "es": "Hoja",
+          "id": "3_4.xaneiro.s1.hat",
+          "en": "Hat",
+          "gl": "Gorro",
+          "es": "Gorro",
           "category": "noun",
           "tprAction": {
-            "gl": "Baixar as mans abaneando coma unha folla",
-            "es": "Bajar las manos balanceándolas como una hoja"
+            "gl": "Poñer un gorro imaxinario ata as orellas",
+            "es": "Ponerse un gorro imaginario hasta las orejas"
           },
-          "lamina": "pal_leaf",
-          "steam_pillar": "science",
+          "lamina": "pal_hat",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 51.14,
+          "semantic_field": "daily_routines",
+          "importancia": 57.56,
           "nivel": "frecuente",
-          "curriculum_order": 51
+          "curriculum_order": 71
+        },
+        {
+          "id": "3_4.xaneiro.s1.coat",
+          "en": "Coat",
+          "gl": "Abrigo",
+          "es": "Abrigo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Meter os brazos nun abrigo imaxinario",
+            "es": "Meter los brazos en un abrigo imaginario"
+          },
+          "lamina": "pal_coat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 56.37,
+          "nivel": "frecuente",
+          "curriculum_order": 72
         }
       ]
     },
@@ -72,26 +72,26 @@
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
           "importancia": 62.64,
-          "nivel": "prioritaria",
-          "curriculum_order": 52
+          "nivel": "frecuente",
+          "curriculum_order": 73
         },
         {
-          "id": "3_4.outubro.s4.heart",
-          "en": "Heart",
-          "gl": "Corazón",
-          "es": "Corazón",
-          "category": "noun",
+          "id": "0_2.setembro.s1.cot",
+          "en": "Cot",
+          "gl": "Berce",
+          "es": "Cuna",
           "tprAction": {
-            "gl": "Pousar a man no corazón e sentir o latexo",
-            "es": "Poner la mano en el corazón y sentir el latido"
+            "gl": "Pousar o bebé no berce con coidado",
+            "es": "Dejar al bebé en la cuna con cuidado"
           },
-          "lamina": "pal_heart",
-          "steam_pillar": "science",
+          "category": "noun",
+          "lamina": "vocab_60",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 59.69,
-          "nivel": "prioritaria",
-          "curriculum_order": 53
+          "semantic_field": "daily_routines",
+          "importancia": 21.32,
+          "nivel": "complementaria",
+          "curriculum_order": 74
         }
       ]
     },
@@ -118,43 +118,43 @@
           "semantic_field": "daily_routines",
           "importancia": 76.91,
           "nivel": "prioritaria",
-          "curriculum_order": 54
+          "curriculum_order": 75
         },
         {
-          "id": "3_4.novembro.s1.tree",
-          "en": "Tree",
-          "gl": "Árbore",
-          "es": "Árbol",
-          "category": "noun",
+          "id": "2_3.marzo.s3.sphere",
+          "en": "Star",
+          "gl": "Estrela",
+          "es": "Estrella",
           "tprAction": {
-            "gl": "Poñerse de pé cos brazos abertos coma pólas",
-            "es": "Ponerse de pie con los brazos abiertos como ramas"
+            "gl": "Sinala ou colle o que nomeas: estrela.",
+            "es": "Señala o coge lo que nombras: estrella."
           },
-          "lamina": "pal_tree",
+          "category": "noun",
+          "lamina": "pal_star",
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 55.55,
-          "nivel": "frecuente",
-          "curriculum_order": 55
+          "semantic_field": "daily_routines",
+          "importancia": 74.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 76
         },
         {
-          "id": "3_4.abril.s1.rain",
-          "en": "Rain",
-          "gl": "Chuvia",
-          "es": "Lluvia",
+          "id": "3_4.decembro.s3.moon",
+          "en": "Moon",
+          "gl": "Lúa",
+          "es": "Luna",
           "category": "noun",
           "tprAction": {
-            "gl": "Mover os dedos por riba da cabeza coma chuvia miúda",
-            "es": "Mover los dedos por encima de la cabeza como lluvia fina"
+            "gl": "Debuxar unha lúa redonda no aire",
+            "es": "Dibujar una luna redonda en el aire"
           },
-          "lamina": "pal_rain",
+          "lamina": "pal_moon",
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 54.57,
+          "semantic_field": "daily_routines",
+          "importancia": 56.37,
           "nivel": "frecuente",
-          "curriculum_order": 56
+          "curriculum_order": 77
         },
         {
           "id": "3_4.outubro.s4.shadow",
@@ -172,7 +172,7 @@
           "semantic_field": "nature_matter",
           "importancia": 54.4,
           "nivel": "frecuente",
-          "curriculum_order": 57
+          "curriculum_order": 78
         },
         {
           "id": "3_4.febreiro.s3.snap",
@@ -190,7 +190,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 22.74,
           "nivel": "complementaria",
-          "curriculum_order": 58
+          "curriculum_order": 79
         }
       ]
     },
@@ -202,22 +202,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.decembro.s3.moon",
-          "en": "Moon",
-          "gl": "Lúa",
-          "es": "Luna",
+          "id": "3_4.decembro.s2.bell",
+          "en": "Bell",
+          "gl": "Campá",
+          "es": "Campana",
           "category": "noun",
           "tprAction": {
-            "gl": "Debuxar unha lúa redonda no aire",
-            "es": "Dibujar una luna redonda en el aire"
+            "gl": "Mover o puño dun lado a outro coma unha campá",
+            "es": "Mover el puño de un lado a otro como una campana"
           },
-          "lamina": "pal_moon",
-          "steam_pillar": "science",
+          "lamina": "pal_bell",
+          "steam_pillar": "technology",
           "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 56.37,
+          "semantic_field": "tools_tech",
+          "importancia": 49.45,
+          "nivel": "prioritaria",
+          "curriculum_order": 80
+        },
+        {
+          "id": "3_4.decembro.s4.music",
+          "en": "Music",
+          "gl": "Música",
+          "es": "Música",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover a cabeza ao pulso da música",
+            "es": "Mover la cabeza al pulso de la música"
+          },
+          "lamina": "pal_music",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 52.11,
           "nivel": "frecuente",
-          "curriculum_order": 59
+          "curriculum_order": 81
         },
         {
           "id": "3_4.febreiro.s4.frog",
@@ -234,26 +252,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
           "importancia": 44.23,
-          "nivel": "frecuente",
-          "curriculum_order": 60
-        },
-        {
-          "id": "3_4.novembro.s2.hot",
-          "en": "Hot",
-          "gl": "Quente",
-          "es": "Caliente",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Soprar os dedos coma se queimasen un pouco",
-            "es": "Soplarse los dedos como si quemaran un poco"
-          },
-          "lamina": "pal_hot",
-          "steam_pillar": "science",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 57.01,
-          "nivel": "frecuente",
-          "curriculum_order": 61
+          "nivel": "complementaria",
+          "curriculum_order": 82
         }
       ]
     }

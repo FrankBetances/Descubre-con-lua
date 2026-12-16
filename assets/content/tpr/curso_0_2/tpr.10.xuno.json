@@ -13,40 +13,94 @@
       },
       "palabras": [
         {
-          "id": "3_4.xaneiro.s1.hat",
-          "en": "Hat",
-          "gl": "Gorro",
-          "es": "Gorro",
+          "id": "3_4.xuno.s1.sea",
+          "en": "Sea",
+          "gl": "Mar",
+          "es": "Mar",
           "category": "noun",
           "tprAction": {
-            "gl": "Poñer un gorro imaxinario ata as orellas",
-            "es": "Ponerse un gorro imaginario hasta las orejas"
+            "gl": "Mover os brazos en ondas longas diante do corpo",
+            "es": "Mover los brazos en ondas largas delante del cuerpo"
           },
-          "lamina": "pal_hat",
-          "steam_pillar": "core_language",
+          "lamina": "pal_sea",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 57.56,
-          "nivel": "frecuente",
-          "curriculum_order": 132
+          "semantic_field": "nature_matter",
+          "importancia": 57.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 160
         },
         {
-          "id": "3_4.decembro.s3.blanket",
-          "en": "Blanket",
-          "gl": "Manta",
-          "es": "Manta",
+          "id": "3_4.xuno.s1.boat",
+          "en": "Boat",
+          "gl": "Barco",
+          "es": "Barco",
           "category": "noun",
           "tprAction": {
-            "gl": "Taparse cunha manta imaxinaria ata o queixo",
-            "es": "Taparse con una manta imaginaria hasta la barbilla"
+            "gl": "Balancearse sentados coma nun barco",
+            "es": "Balancearse sentados como en un barco"
           },
-          "lamina": "pal_blanket",
-          "steam_pillar": "core_language",
+          "lamina": "barco",
+          "steam_pillar": "technology",
           "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 50.16,
+          "semantic_field": "tools_tech",
+          "importancia": 54.57,
           "nivel": "frecuente",
-          "curriculum_order": 133
+          "curriculum_order": 161
+        },
+        {
+          "id": "3_4.xuno.s2.sand",
+          "en": "Sand",
+          "gl": "Area",
+          "es": "Arena",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pisar amodo coma sobre area quente",
+            "es": "Pisar despacio como sobre arena caliente"
+          },
+          "lamina": "pal_sand",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 50.76,
+          "nivel": "frecuente",
+          "curriculum_order": 162
+        },
+        {
+          "id": "3_4.setembro.s1.wave",
+          "en": "Wave",
+          "gl": "Acenar",
+          "es": "Saludar con la mano",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Mover a man dun lado a outro para saudar",
+            "es": "Mover la mano de un lado a otro para saludar"
+          },
+          "lamina": "pal_wave",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 54.3,
+          "nivel": "frecuente",
+          "curriculum_order": 163
+        },
+        {
+          "id": "3_4.outubro.s3.back",
+          "en": "Back",
+          "gl": "Costas",
+          "es": "Espalda",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar as costas coas dúas mans por detrás",
+            "es": "Tocarse la espalda con las dos manos por detrás"
+          },
+          "lamina": "pal_back",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 64.71,
+          "nivel": "frecuente",
+          "curriculum_order": 164
         },
         {
           "id": "0_2.setembro.s2.sister",
@@ -63,26 +117,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
           "importancia": 39.17,
-          "nivel": "frecuente",
-          "curriculum_order": 134
-        },
-        {
-          "id": "3_4.outubro.s2.tummy",
-          "en": "Tummy",
-          "gl": "Barriga",
-          "es": "Barriga",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar a barriga cun dedo e rir",
-            "es": "Tocarse la barriga con un dedo y reír"
-          },
-          "lamina": "barriga",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 36.32,
-          "nivel": "frecuente",
-          "curriculum_order": 135
+          "nivel": "complementaria",
+          "curriculum_order": 165
         },
         {
           "id": "3_4.outubro.s2.chin",
@@ -99,26 +135,26 @@
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
           "importancia": 32.52,
-          "nivel": "frecuente",
-          "curriculum_order": 136
+          "nivel": "complementaria",
+          "curriculum_order": 166
         },
         {
-          "id": "3_4.setembro.s3.kiss",
-          "en": "Kiss",
-          "gl": "Bicar",
-          "es": "Besar",
-          "category": "verb",
+          "id": "0_2.xuno.s3.nap",
+          "en": "Nap",
+          "gl": "Botar a sesta",
+          "es": "Echar la siesta",
           "tprAction": {
-            "gl": "Levar os dedos aos beizos e soltar un bico",
-            "es": "Llevarse los dedos a los labios y soltar un beso"
+            "gl": "Pousar a cabeza nas mans",
+            "es": "Apoyar la cabeza en las manos"
           },
-          "lamina": "pal_kiss",
+          "category": "verb",
+          "lamina": "pal_nap",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
-          "semantic_field": "family_home",
-          "importancia": 45.25,
-          "nivel": "frecuente",
-          "curriculum_order": 137
+          "semantic_field": "daily_routines",
+          "importancia": 23.42,
+          "nivel": "complementaria",
+          "curriculum_order": 167
         }
       ]
     },
@@ -129,6 +165,24 @@
         "es": "Pececitos y olas"
       },
       "palabras": [
+        {
+          "id": "3_4.xuno.s1.fish",
+          "en": "Fish",
+          "gl": "Peixe",
+          "es": "Pez",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir e pechar a boca coma un peixe",
+            "es": "Abrir y cerrar la boca como un pez"
+          },
+          "lamina": "pal_fish",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 55.9,
+          "nivel": "prioritaria",
+          "curriculum_order": 168
+        },
         {
           "id": "3_4.marzo.s4.bottle",
           "en": "Bottle",
@@ -144,8 +198,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 51.79,
-          "nivel": "frecuente",
-          "curriculum_order": 138
+          "nivel": "complementaria",
+          "curriculum_order": 169
         },
         {
           "id": "3_4.xaneiro.s1.socks",
@@ -162,8 +216,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "importancia": 27.3,
-          "nivel": "frecuente",
-          "curriculum_order": 139
+          "nivel": "complementaria",
+          "curriculum_order": 170
         }
       ]
     },
@@ -190,7 +244,7 @@
           "semantic_field": "body_care",
           "importancia": 55.13,
           "nivel": "frecuente",
-          "curriculum_order": 140
+          "curriculum_order": 171
         },
         {
           "id": "3_4.maio.s3.rice",
@@ -207,8 +261,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 43.75,
-          "nivel": "frecuente",
-          "curriculum_order": 141
+          "nivel": "complementaria",
+          "curriculum_order": 172
         },
         {
           "id": "3_4.outubro.s1.toes",
@@ -225,8 +279,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
           "importancia": 41.25,
-          "nivel": "frecuente",
-          "curriculum_order": 142
+          "nivel": "complementaria",
+          "curriculum_order": 173
         }
       ]
     },
@@ -238,22 +292,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s2.duck",
-          "en": "Duck",
-          "gl": "Pato",
-          "es": "Pato",
-          "category": "noun",
+          "id": "2_3.maio.s2.swish",
+          "en": "Swish",
+          "gl": "Enxaugar",
+          "es": "Enjuagar",
           "tprAction": {
-            "gl": "Xuntar as mans diante da boca coma un pico",
-            "es": "Juntar las manos delante de la boca como un pico"
+            "gl": "Mover a auga na boca",
+            "es": "Mover el agua en la boca"
           },
-          "lamina": "pal_duck",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 36.99,
-          "nivel": "prioritaria",
-          "curriculum_order": 143
+          "category": "verb",
+          "lamina": "pal_swish",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 16.51,
+          "nivel": "complementaria",
+          "curriculum_order": 174
         },
         {
           "id": "3_4.maio.s3.bowl",
@@ -270,8 +324,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 45.6,
-          "nivel": "frecuente",
-          "curriculum_order": 144
+          "nivel": "complementaria",
+          "curriculum_order": 175
         }
       ]
     }

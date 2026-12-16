@@ -180,6 +180,24 @@
       },
       "palabras": [
         {
+          "id": "0_2.setembro.s4.soft-toy",
+          "en": "Soft toy",
+          "gl": "Peluche",
+          "es": "Peluche",
+          "tprAction": {
+            "gl": "Dar o peluche ao bebé",
+            "es": "Dar el peluche al bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_soft_toy",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 49.89,
+          "nivel": "frecuente",
+          "curriculum_order": 10
+        },
+        {
           "id": "0_2.marzo.s3.sit-up",
           "en": "Sit up",
           "gl": "Sentarse",
@@ -195,24 +213,6 @@
           "semantic_field": "spatial_logic",
           "importancia": 53.5,
           "nivel": "frecuente",
-          "curriculum_order": 10
-        },
-        {
-          "id": "0_2.setembro.s4.soft-toy",
-          "en": "Soft toy",
-          "gl": "Peluche",
-          "es": "Peluche",
-          "tprAction": {
-            "gl": "Dar o peluche ao bebé",
-            "es": "Dar el peluche al bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_soft_toy",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 49.89,
-          "nivel": "complementaria",
           "curriculum_order": 11
         },
         {

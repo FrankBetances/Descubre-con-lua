@@ -53,10 +53,14 @@ class ListeningScreen extends StatefulWidget {
   /// Las frases del mes (o, en 0-2 y 2-3 donde no hay frases/estructuras
   /// complejas por edad, las palabras concretas del mes en orden curricular).
   static List<PalabraNoCurso> frasesDoMes(CursoTpr curso, int mes) {
+    // En 0-2 y 2-3 un saludo suelto («Hello») puede venir marcado como
+    // frase; no hace una lista de frases, así que van las palabras del mes.
+    final sinFrases = curso.id == 'curso_0_2' || curso.id == 'curso_2_3';
     final frases = [
-      for (final p in curso.palabrasEnOrde)
-        if (p.mesCalendario == mes && categorias.contains(p.palabra.category))
-          p,
+      if (!sinFrases)
+        for (final p in curso.palabrasEnOrde)
+          if (p.mesCalendario == mes && categorias.contains(p.palabra.category))
+            p,
     ];
     if (frases.isNotEmpty) return frases;
     return [

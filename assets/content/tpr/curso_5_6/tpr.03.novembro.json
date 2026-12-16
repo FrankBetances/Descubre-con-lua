@@ -731,24 +731,6 @@
       },
       "palabras": [
         {
-          "id": "3_4.novembro.s2.chestnut",
-          "en": "Chestnut",
-          "gl": "Castaña",
-          "es": "Castaña",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Facer unha castaña coas mans pechadas",
-            "es": "Hacer una castaña con las manos cerradas"
-          },
-          "lamina": "pal_pal_chestnut",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.94,
-          "nivel": "prioritaria",
-          "curriculum_order": 311
-        },
-        {
           "id": "3_4.setembro.s2.tidy-up",
           "en": "Tidy up!",
           "gl": "A recoller!",
@@ -764,7 +746,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 67.62,
           "nivel": "prioritaria",
-          "curriculum_order": 312,
+          "curriculum_order": 311,
           "volve": "curso_2_3"
         },
         {
@@ -783,7 +765,7 @@
           "semantic_field": "body_care",
           "importancia": 56.17,
           "nivel": "prioritaria",
-          "curriculum_order": 313
+          "curriculum_order": 312
         },
         {
           "id": "0_2.setembro.s4.nappy-time",
@@ -801,7 +783,7 @@
           "semantic_field": "daily_routines",
           "importancia": 55.12,
           "nivel": "prioritaria",
-          "curriculum_order": 314
+          "curriculum_order": 313
         },
         {
           "id": "0_2.marzo.s2.one-more-bite",
@@ -819,7 +801,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 52.74,
           "nivel": "prioritaria",
-          "curriculum_order": 315
+          "curriculum_order": 314
         },
         {
           "id": "2_3.decembro.s1.in-the-puddle",
@@ -837,7 +819,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 48.78,
           "nivel": "prioritaria",
-          "curriculum_order": 316
+          "curriculum_order": 315
         },
         {
           "id": "2_3.marzo.s3.round-and-flat",
@@ -855,7 +837,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 46.93,
           "nivel": "frecuente",
-          "curriculum_order": 317
+          "curriculum_order": 316
         },
         {
           "id": "0_2.decembro.s3.on-and-off",
@@ -873,7 +855,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 46.89,
           "nivel": "frecuente",
-          "curriculum_order": 318
+          "curriculum_order": 317
         },
         {
           "id": "2_3.outubro.s3.stop-right-there",
@@ -890,7 +872,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.82,
           "nivel": "frecuente",
-          "curriculum_order": 319
+          "curriculum_order": 318
         },
         {
           "id": "5_6.xaneiro.s1.first-then-finally",
@@ -907,7 +889,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 42.73,
           "nivel": "frecuente",
-          "curriculum_order": 320
+          "curriculum_order": 319
         },
         {
           "id": "3_4.outubro.s3.up-and-down",
@@ -925,7 +907,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 41.78,
           "nivel": "frecuente",
-          "curriculum_order": 321
+          "curriculum_order": 320
         },
         {
           "id": "3_4.febreiro.s3.crocodile",
@@ -943,7 +925,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 322
+          "curriculum_order": 321
         },
         {
           "id": "3_4.novembro.s2.pinecone",
@@ -961,7 +943,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 323
+          "curriculum_order": 322
         },
         {
           "id": "0_2.xuno.s2.jellyfish",
@@ -979,7 +961,7 @@
           "semantic_field": "everyday_world",
           "importancia": 10.07,
           "nivel": "complementaria",
-          "curriculum_order": 324
+          "curriculum_order": 323
         },
         {
           "id": "2_3.outubro.s4.disco",
@@ -997,7 +979,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 325
+          "curriculum_order": 324
         },
         {
           "id": "2_3.xuno.s3.cockle",
@@ -1015,7 +997,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 326
+          "curriculum_order": 325
         },
         {
           "id": "3_4.decembro.s1.sledge",
@@ -1033,7 +1015,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 327
+          "curriculum_order": 326
         },
         {
           "id": "4_5.xuno.s1.buoy",
@@ -1050,6 +1032,24 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 8.67,
+          "nivel": "complementaria",
+          "curriculum_order": 327
+        },
+        {
+          "id": "5_6.xaneiro.s2.sail-across-the-ocean",
+          "en": "Sail across the ocean",
+          "gl": "Cruzar o océano",
+          "es": "Cruzar el océano",
+          "tprAction": {
+            "gl": "Remar e mirar lonxe",
+            "es": "Remar y mirar lejos"
+          },
+          "category": "verb",
+          "lamina": "pal_sail_across_the_ocean",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 15.28,
           "nivel": "complementaria",
           "curriculum_order": 328
         },
@@ -1319,6 +1319,24 @@
           "curriculum_order": 343
         },
         {
+          "id": "0_2.novembro.s1.out-of-the-basket",
+          "en": "Out of the basket",
+          "gl": "Fóra da cesta",
+          "es": "Fuera de la cesta",
+          "tprAction": {
+            "gl": "Sacar un obxecto da cesta",
+            "es": "Sacar un objeto de la cesta"
+          },
+          "category": "complex",
+          "lamina": "pal_out_of_the_basket",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.1,
+          "nivel": "complementaria",
+          "curriculum_order": 344
+        },
+        {
           "id": "5_6.abril.s1.every-piece-counts",
           "en": "Every piece counts",
           "gl": "Cada anaco conta",
@@ -1332,24 +1350,6 @@
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
           "importancia": 24.4,
-          "nivel": "complementaria",
-          "curriculum_order": 344
-        },
-        {
-          "id": "0_2.novembro.s1.treasure-basket",
-          "en": "Treasure basket",
-          "gl": "Cesta dos tesouros",
-          "es": "Cesta de los tesoros",
-          "tprAction": {
-            "gl": "Abrir a cesta e sacar un obxecto",
-            "es": "Abrir la cesta y sacar un objeto"
-          },
-          "category": "complex",
-          "lamina": "pal_treasure_basket",
-          "steam_pillar": "engineering",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 23.5,
           "nivel": "complementaria",
           "curriculum_order": 345
         },
@@ -2842,20 +2842,20 @@
           "curriculum_order": 428
         },
         {
-          "id": "0_2.novembro.s1.out-of-the-basket",
-          "en": "Out of the basket",
-          "gl": "Fóra da cesta",
-          "es": "Fuera de la cesta",
+          "id": "0_2.novembro.s1.treasure-basket",
+          "en": "Treasure basket",
+          "gl": "Cesta dos tesouros",
+          "es": "Cesta de los tesoros",
           "tprAction": {
-            "gl": "Sacar un obxecto da cesta",
-            "es": "Sacar un objeto de la cesta"
+            "gl": "Abrir a cesta e sacar un obxecto",
+            "es": "Abrir la cesta y sacar un objeto"
           },
           "category": "complex",
-          "lamina": "pal_out_of_the_basket",
+          "lamina": "pal_treasure_basket",
           "steam_pillar": "engineering",
           "curriculum_block": "functional_phrase",
-          "semantic_field": "spatial_logic",
-          "importancia": 26.1,
+          "semantic_field": "communication_chunks",
+          "importancia": 23.5,
           "nivel": "complementaria",
           "curriculum_order": 429
         },

@@ -13,6 +13,42 @@
       },
       "palabras": [
         {
+          "id": "3_4.marzo.s1.red",
+          "en": "Red",
+          "gl": "Vermello, vermella",
+          "es": "Rojo, roja",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo vermello na aula",
+            "es": "Señalar algo rojo en el aula"
+          },
+          "lamina": "vermello",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 70.09,
+          "nivel": "prioritaria",
+          "curriculum_order": 109
+        },
+        {
+          "id": "3_4.febreiro.s4.mask",
+          "en": "Mask",
+          "gl": "Máscara",
+          "es": "Máscara",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñer unha máscara imaxinaria diante dos ollos",
+            "es": "Ponerse una máscara imaginaria delante de los ojos"
+          },
+          "lamina": "pal_mask",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 49.02,
+          "nivel": "frecuente",
+          "curriculum_order": 110
+        },
+        {
           "id": "3_4.decembro.s3.night",
           "en": "Night",
           "gl": "Noite",
@@ -27,8 +63,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "importancia": 71.17,
-          "nivel": "prioritaria",
-          "curriculum_order": 82
+          "nivel": "frecuente",
+          "curriculum_order": 111
         },
         {
           "id": "3_4.setembro.s2.table",
@@ -45,62 +81,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 59.82,
-          "nivel": "prioritaria",
-          "curriculum_order": 83
-        },
-        {
-          "id": "3_4.marzo.s3.apple",
-          "en": "Apple",
-          "gl": "Mazá",
-          "es": "Manzana",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Coller unha mazá imaxinaria dunha póla alta",
-            "es": "Coger una manzana imaginaria de una rama alta"
-          },
-          "lamina": "pal_apple",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 59.17,
-          "nivel": "prioritaria",
-          "curriculum_order": 84
-        },
-        {
-          "id": "3_4.outubro.s1.nose",
-          "en": "Nose",
-          "gl": "Nariz",
-          "es": "Nariz",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar a punta do nariz",
-            "es": "Tocar la punta de la nariz"
-          },
-          "lamina": "pal_nose",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 53.24,
-          "nivel": "prioritaria",
-          "curriculum_order": 85
-        },
-        {
-          "id": "3_4.abril.s1.sun",
-          "en": "Sun",
-          "gl": "Sol",
-          "es": "Sol",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir os dedos das mans coma raios de sol",
-            "es": "Abrir los dedos de las manos como rayos de sol"
-          },
-          "lamina": "pal_sun",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 56.39,
           "nivel": "frecuente",
-          "curriculum_order": 86
+          "curriculum_order": 112
         }
       ]
     },
@@ -112,94 +94,76 @@
       },
       "palabras": [
         {
-          "id": "3_4.maio.s2.bath",
-          "en": "Bath",
-          "gl": "Baño",
-          "es": "Baño",
-          "category": "noun",
+          "id": "3_4.setembro.s3.rock",
+          "en": "Rock",
+          "gl": "Arrolar",
+          "es": "Mecer",
+          "category": "verb",
           "tprAction": {
-            "gl": "Sentar no chan e mover as mans coma na auga",
-            "es": "Sentarse en el suelo y mover las manos como en el agua"
+            "gl": "Balancearse amodo dun lado a outro",
+            "es": "Balancearse despacio de un lado a otro"
           },
-          "lamina": "pal_bath",
+          "lamina": "pal_rock",
           "steam_pillar": "science",
-          "curriculum_block": "core_noun",
+          "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 53.77,
-          "nivel": "frecuente",
-          "curriculum_order": 87
+          "importancia": 61.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 113
         },
         {
-          "id": "3_4.febreiro.s1.bird",
-          "en": "Bird",
-          "gl": "Paxaro",
-          "es": "Pájaro",
+          "id": "3_4.setembro.s4.song",
+          "en": "Song",
+          "gl": "Canción",
+          "es": "Canción",
           "category": "noun",
           "tprAction": {
-            "gl": "Abrir e pechar os brazos amodo coma ás",
-            "es": "Abrir y cerrar los brazos despacio como alas"
+            "gl": "Mover as mans coma se dirixise unha canción",
+            "es": "Mover las manos como si dirigiera una canción"
           },
-          "lamina": "pal_bird",
-          "steam_pillar": "science",
+          "lamina": "pal_song",
+          "steam_pillar": "arts",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 50.59,
+          "semantic_field": "music_art",
+          "importancia": 51.34,
           "nivel": "frecuente",
-          "curriculum_order": 88
+          "curriculum_order": 114
         },
         {
-          "id": "3_4.outubro.s1.mouth",
-          "en": "Mouth",
-          "gl": "Boca",
-          "es": "Boca",
-          "category": "noun",
+          "id": "3_4.febreiro.s3.swing",
+          "en": "Swing",
+          "gl": "Randearse",
+          "es": "Columpiarse",
+          "category": "verb",
           "tprAction": {
-            "gl": "Abrir e pechar a boca amodo",
-            "es": "Abrir y cerrar la boca despacio"
+            "gl": "Balancear os brazos coma colgados dunha póla",
+            "es": "Balancear los brazos como colgados de una rama"
           },
-          "lamina": "pal_mouth",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 49.54,
-          "nivel": "frecuente",
-          "curriculum_order": 89
-        },
-        {
-          "id": "3_4.abril.s2.flower",
-          "en": "Flower",
-          "gl": "Flor",
-          "es": "Flor",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Xuntar os pulsos e abrir os dedos coma pétalos",
-            "es": "Juntar las muñecas y abrir los dedos como pétalos"
-          },
-          "lamina": "pal_flower",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 48.84,
-          "nivel": "frecuente",
-          "curriculum_order": 90
-        },
-        {
-          "id": "3_4.outubro.s1.ears",
-          "en": "Ears",
-          "gl": "Orellas",
-          "es": "Orejas",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar as orellas e escoitar",
-            "es": "Tocar las orejas y escuchar"
-          },
-          "lamina": "pal_ears",
+          "lamina": "pal_swing",
           "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 29.99,
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 39.86,
           "nivel": "frecuente",
-          "curriculum_order": 91
+          "curriculum_order": 115
+        },
+        {
+          "id": "3_4.outubro.s3.slow",
+          "en": "Slow",
+          "gl": "Lento, lenta",
+          "es": "Lento, lenta",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mover as mans moi amodo",
+            "es": "Mover las manos muy despacio"
+          },
+          "lamina": "pal_slow",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 58.91,
+          "nivel": "frecuente",
+          "curriculum_order": 116
         }
       ]
     },
@@ -211,40 +175,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.xuno.s1.blue",
-          "en": "Blue",
-          "gl": "Azul",
-          "es": "Azul",
-          "category": "adjective",
+          "id": "0_2.xaneiro.s2.chomp",
+          "en": "Chomp",
+          "gl": "Mastigar",
+          "es": "Masticar",
           "tprAction": {
-            "gl": "Sinalar algo azul na aula",
-            "es": "Señalar algo azul en el aula"
+            "gl": "Mover a boca coma unha vaca comendo herba",
+            "es": "Mover la boca como una vaca comiendo hierba"
           },
-          "lamina": "pal_blue",
+          "category": "verb",
+          "lamina": "pal_chomp",
           "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 68.76,
-          "nivel": "prioritaria",
-          "curriculum_order": 92
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 8.67,
+          "nivel": "complementaria",
+          "curriculum_order": 117
         },
         {
-          "id": "3_4.outubro.s2.hair",
-          "en": "Hair",
-          "gl": "Pelo",
-          "es": "Pelo",
-          "category": "noun",
+          "id": "0_2.setembro.s1.nursery",
+          "en": "Nursery",
+          "gl": "Escola infantil",
+          "es": "Escuela infantil",
           "tprAction": {
-            "gl": "Pasar as mans polo pelo coma se o peiteasemos",
-            "es": "Pasarse las manos por el pelo como si nos peináramos"
+            "gl": "Sinalar a porta da escola ao chegar",
+            "es": "Señalar la puerta de la escuela al llegar"
           },
-          "lamina": "pal_hair",
-          "steam_pillar": "core_language",
+          "category": "noun",
+          "lamina": "pal_nursery",
+          "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 48.35,
-          "nivel": "frecuente",
-          "curriculum_order": 93
+          "semantic_field": "building_objects",
+          "importancia": 33.51,
+          "nivel": "complementaria",
+          "curriculum_order": 118
         }
       ]
     },
@@ -256,40 +220,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.outubro.s4.face",
-          "en": "Face",
-          "gl": "Cara",
-          "es": "Cara",
-          "category": "noun",
+          "id": "3_4.marzo.s4.shake",
+          "en": "Shake",
+          "gl": "Axitar",
+          "es": "Agitar",
+          "category": "verb",
           "tprAction": {
-            "gl": "Rodear a cara coas mans",
-            "es": "Rodearse la cara con las manos"
+            "gl": "Axitar todo o corpo coma unha maraca",
+            "es": "Agitar todo el cuerpo como una maraca"
           },
-          "lamina": "pal_face",
+          "lamina": "pal_shake",
           "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 61.25,
-          "nivel": "prioritaria",
-          "curriculum_order": 94
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 56.16,
+          "nivel": "frecuente",
+          "curriculum_order": 119
         },
         {
-          "id": "3_4.febreiro.s1.dog",
-          "en": "Dog",
-          "gl": "Can",
-          "es": "Perro",
+          "id": "3_4.outubro.s1.head",
+          "en": "Head",
+          "gl": "Cabeza",
+          "es": "Cabeza",
           "category": "noun",
           "tprAction": {
-            "gl": "Poñer as mans coma orellas caídas",
-            "es": "Poner las manos como orejas caídas"
+            "gl": "Tocar a cabeza coas dúas mans",
+            "es": "Tocar la cabeza con las dos manos"
           },
-          "lamina": "pal_dog",
-          "steam_pillar": "science",
+          "lamina": "cabeza",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 57.3,
-          "nivel": "prioritaria",
-          "curriculum_order": 95
+          "semantic_field": "body_care",
+          "importancia": 63.41,
+          "nivel": "frecuente",
+          "curriculum_order": 120
         },
         {
           "id": "3_4.maio.s3.bread",
@@ -307,61 +271,7 @@
           "semantic_field": "food_table",
           "importancia": 57.35,
           "nivel": "frecuente",
-          "curriculum_order": 96
-        },
-        {
-          "id": "3_4.outubro.s1.hands",
-          "en": "Hands",
-          "gl": "Mans",
-          "es": "Manos",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir e xirar as dúas mans",
-            "es": "Abrir y girar las dos manos"
-          },
-          "lamina": "pal_hands",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 41.25,
-          "nivel": "frecuente",
-          "curriculum_order": 97
-        },
-        {
-          "id": "3_4.outubro.s3.fingers",
-          "en": "Fingers",
-          "gl": "Dedos",
-          "es": "Dedos",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir e pechar os dedos das dúas mans",
-            "es": "Abrir y cerrar los dedos de las dos manos"
-          },
-          "lamina": "pal_fingers",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 36.76,
-          "nivel": "frecuente",
-          "curriculum_order": 98
-        },
-        {
-          "id": "3_4.decembro.s1.cold",
-          "en": "Cold",
-          "gl": "Frío, fría",
-          "es": "Frío, fría",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Fregar os brazos coas mans cruzadas",
-            "es": "Frotarse los brazos con las manos cruzadas"
-          },
-          "lamina": "pal_cold",
-          "steam_pillar": "science",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 56.74,
-          "nivel": "frecuente",
-          "curriculum_order": 99
+          "curriculum_order": 121
         }
       ]
     }

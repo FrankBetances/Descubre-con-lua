@@ -28,25 +28,7 @@
           "semantic_field": "everyday_world",
           "importancia": 44.86,
           "nivel": "prioritaria",
-          "curriculum_order": 270
-        },
-        {
-          "id": "3_4.abril.s3.bee",
-          "en": "Bee",
-          "gl": "Abella",
-          "es": "Abeja",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover os brazos pegados ao corpo moi rápido",
-            "es": "Mover los brazos pegados al cuerpo muy rápido"
-          },
-          "lamina": "pal_bee",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 46.9,
-          "nivel": "frecuente",
-          "curriculum_order": 271
+          "curriculum_order": 253
         },
         {
           "id": "3_4.abril.s3.butterfly",
@@ -64,7 +46,7 @@
           "semantic_field": "nature_matter",
           "importancia": 40.59,
           "nivel": "frecuente",
-          "curriculum_order": 272
+          "curriculum_order": 254
         },
         {
           "id": "3_4.xaneiro.s2.drop",
@@ -82,7 +64,7 @@
           "semantic_field": "everyday_world",
           "importancia": 49.53,
           "nivel": "complementaria",
-          "curriculum_order": 273
+          "curriculum_order": 255
         },
         {
           "id": "5_6.setembro.s2.role",
@@ -99,7 +81,7 @@
           "semantic_field": "building_objects",
           "importancia": 30.79,
           "nivel": "complementaria",
-          "curriculum_order": 274
+          "curriculum_order": 256
         },
         {
           "id": "0_2.setembro.s2.grandad",
@@ -117,7 +99,7 @@
           "semantic_field": "family_home",
           "importancia": 27.76,
           "nivel": "complementaria",
-          "curriculum_order": 275
+          "curriculum_order": 257
         },
         {
           "id": "4_5.outubro.s1.target",
@@ -135,25 +117,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.01,
           "nivel": "complementaria",
-          "curriculum_order": 276
-        },
-        {
-          "id": "3_4.marzo.s2.roll",
-          "en": "Roll",
-          "gl": "Rodar",
-          "es": "Rodar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Rodar polo chan coma unha croqueta",
-            "es": "Rodar por el suelo como una croqueta"
-          },
-          "lamina": "pal_roll",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 59.1,
-          "nivel": "complementaria",
-          "curriculum_order": 277
+          "curriculum_order": 258
         },
         {
           "id": "3_4.maio.s3.pass",
@@ -171,7 +135,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.16,
           "nivel": "complementaria",
-          "curriculum_order": 278
+          "curriculum_order": 259
         },
         {
           "id": "3_4.outubro.s3.kick",
@@ -189,7 +153,25 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.11,
           "nivel": "complementaria",
-          "curriculum_order": 279
+          "curriculum_order": 260
+        },
+        {
+          "id": "2_3.setembro.s1.bring",
+          "en": "Bring",
+          "gl": "Traer",
+          "es": "Traer",
+          "tprAction": {
+            "gl": "Traer un xoguete á alfombra",
+            "es": "Traer un juguete a la alfombra"
+          },
+          "category": "verb",
+          "lamina": "pal_bring",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 35.23,
+          "nivel": "complementaria",
+          "curriculum_order": 261
         },
         {
           "id": "3_4.xuno.s4.pack",
@@ -207,7 +189,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.94,
           "nivel": "complementaria",
-          "curriculum_order": 280
+          "curriculum_order": 262
         },
         {
           "id": "5_6.novembro.s4.store",
@@ -225,7 +207,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.81,
           "nivel": "complementaria",
-          "curriculum_order": 281
+          "curriculum_order": 263
         }
       ]
     },
@@ -251,8 +233,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 46.41,
-          "nivel": "frecuente",
-          "curriculum_order": 282
+          "nivel": "prioritaria",
+          "curriculum_order": 264
         },
         {
           "id": "3_4.abril.s4.nest",
@@ -270,7 +252,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 40.68,
           "nivel": "frecuente",
-          "curriculum_order": 283
+          "curriculum_order": 265
         },
         {
           "id": "3_4.febreiro.s4.wings",
@@ -288,25 +270,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.59,
           "nivel": "frecuente",
-          "curriculum_order": 284
-        },
-        {
-          "id": "3_4.febreiro.s4.fly",
-          "en": "Fly",
-          "gl": "Voar",
-          "es": "Volar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Voar pola aula cos brazos abertos, amodo",
-            "es": "Volar por el aula con los brazos abiertos, despacio"
-          },
-          "lamina": "pal_fly_action",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 45.02,
-          "nivel": "frecuente",
-          "curriculum_order": 285
+          "curriculum_order": 266
         },
         {
           "id": "5_6.febreiro.s2.scene",
@@ -323,25 +287,7 @@
           "semantic_field": "everyday_world",
           "importancia": 28.06,
           "nivel": "complementaria",
-          "curriculum_order": 286
-        },
-        {
-          "id": "3_4.marzo.s4.shake",
-          "en": "Shake",
-          "gl": "Axitar",
-          "es": "Agitar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Axitar todo o corpo coma unha maraca",
-            "es": "Agitar todo el cuerpo como una maraca"
-          },
-          "lamina": "pal_shake",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 56.16,
-          "nivel": "complementaria",
-          "curriculum_order": 287
+          "curriculum_order": 267
         },
         {
           "id": "4_5.maio.s1.test",
@@ -359,7 +305,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.97,
           "nivel": "complementaria",
-          "curriculum_order": 288
+          "curriculum_order": 268
         },
         {
           "id": "3_4.novembro.s4.fill",
@@ -377,7 +323,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.16,
           "nivel": "complementaria",
-          "curriculum_order": 289
+          "curriculum_order": 269
         },
         {
           "id": "3_4.xuno.s4.travel",
@@ -395,7 +341,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.11,
           "nivel": "complementaria",
-          "curriculum_order": 290
+          "curriculum_order": 270
         }
       ]
     },
@@ -407,22 +353,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s1.quiet",
-          "en": "Quiet",
-          "gl": "Calado, calada",
-          "es": "Callado, callada",
+          "id": "3_4.setembro.s1.loud",
+          "en": "Loud",
+          "gl": "Forte (son)",
+          "es": "Fuerte (sonido)",
           "category": "adjective",
           "tprAction": {
-            "gl": "Levar o dedo aos beizos e baixar a voz",
-            "es": "Llevarse el dedo a los labios y bajar la voz"
+            "gl": "Bater as palmas con forza e logo parar",
+            "es": "Dar palmadas con fuerza y luego parar"
           },
-          "lamina": "pal_quiet",
+          "lamina": "pal_loud",
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 65.4,
+          "semantic_field": "sensory_contrast",
+          "importancia": 51.03,
           "nivel": "prioritaria",
-          "curriculum_order": 291
+          "curriculum_order": 271
         },
         {
           "id": "3_4.maio.s4.whisper",
@@ -440,25 +386,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.59,
           "nivel": "frecuente",
-          "curriculum_order": 292
-        },
-        {
-          "id": "3_4.setembro.s1.loud",
-          "en": "Loud",
-          "gl": "Forte (son)",
-          "es": "Fuerte (sonido)",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Bater as palmas con forza e logo parar",
-            "es": "Dar palmadas con fuerza y luego parar"
-          },
-          "lamina": "pal_loud",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 51.03,
-          "nivel": "frecuente",
-          "curriculum_order": 293
+          "curriculum_order": 272
         },
         {
           "id": "4_5.setembro.s2.plan",
@@ -475,7 +403,7 @@
           "semantic_field": "building_objects",
           "importancia": 43.03,
           "nivel": "complementaria",
-          "curriculum_order": 294
+          "curriculum_order": 273
         },
         {
           "id": "4_5.outubro.s3.centre",
@@ -493,7 +421,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.32,
           "nivel": "complementaria",
-          "curriculum_order": 295
+          "curriculum_order": 274
         },
         {
           "id": "4_5.setembro.s1.rule",
@@ -510,7 +438,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.85,
           "nivel": "complementaria",
-          "curriculum_order": 296
+          "curriculum_order": 275
         },
         {
           "id": "3_4.outubro.s3.stretch",
@@ -528,7 +456,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 53.55,
           "nivel": "complementaria",
-          "curriculum_order": 297
+          "curriculum_order": 276
         },
         {
           "id": "3_4.novembro.s2.carry",
@@ -546,7 +474,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 38.44,
           "nivel": "complementaria",
-          "curriculum_order": 298
+          "curriculum_order": 277
         }
       ]
     },
@@ -573,25 +501,7 @@
           "semantic_field": "everyday_world",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 299
-        },
-        {
-          "id": "3_4.febreiro.s2.hen",
-          "en": "Hen",
-          "gl": "Galiña",
-          "es": "Gallina",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Dobrar os brazos coma ás e movelos",
-            "es": "Doblar los brazos como alas y moverlos"
-          },
-          "lamina": "pal_hen",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 13.74,
-          "nivel": "frecuente",
-          "curriculum_order": 300
+          "curriculum_order": 278
         },
         {
           "id": "3_4.xaneiro.s3.plane",
@@ -609,7 +519,7 @@
           "semantic_field": "tools_tech",
           "importancia": 48.02,
           "nivel": "complementaria",
-          "curriculum_order": 301
+          "curriculum_order": 279
         },
         {
           "id": "3_4.decembro.s4.king",
@@ -627,7 +537,7 @@
           "semantic_field": "everyday_world",
           "importancia": 43.51,
           "nivel": "complementaria",
-          "curriculum_order": 302
+          "curriculum_order": 280
         },
         {
           "id": "0_2.maio.s1.jug",
@@ -645,7 +555,7 @@
           "semantic_field": "food_table",
           "importancia": 35.29,
           "nivel": "complementaria",
-          "curriculum_order": 303
+          "curriculum_order": 281
         },
         {
           "id": "3_4.xuno.s1.island",
@@ -663,7 +573,7 @@
           "semantic_field": "everyday_world",
           "importancia": 28.34,
           "nivel": "complementaria",
-          "curriculum_order": 304
+          "curriculum_order": 282
         },
         {
           "id": "3_4.setembro.s4.build",
@@ -681,7 +591,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 51.23,
           "nivel": "complementaria",
-          "curriculum_order": 305
+          "curriculum_order": 283
         },
         {
           "id": "3_4.novembro.s2.shiny",
@@ -699,7 +609,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.06,
           "nivel": "complementaria",
-          "curriculum_order": 306
+          "curriculum_order": 284
         }
       ]
     }

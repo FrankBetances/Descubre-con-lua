@@ -12,7 +12,9 @@ Falla si, en una edad con escenas:
   - la cadena no repasa ninguna palabra que no sea de la propia escena;
   - una pregunta enseña la lámina de una palabra que su frase inglesa no dice,
     o una pregunta de tocar no nombra su respuesta;
-  - el JSON no está al día con tools/escenas/ (tools/gen_escenas.py --check).
+  - el JSON no está al día con tools/escenas/ (tools/gen_escenas.py --check);
+  - una palabra centro o satélite no está en la lista de su semana entre las
+    primeras, ni en una semana anterior (assets/content/tpr/).
 Dice además qué edades no tienen escenas todavía."""
 from __future__ import annotations
 
@@ -32,8 +34,27 @@ TIPOS = {"accion", "color", "con", "contiene", "contrario", "estacion", "lugar",
 CURSOS = ["curso_0_2", "curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
 
 
+MES_ID = {9: "setembro", 10: "outubro", 11: "novembro", 12: "decembro", 1: "xaneiro",
+          2: "febreiro", 3: "marzo", 4: "abril", 5: "maio", 6: "xuno"}
+MESES = [9, 10, 11, 12, 1, 2, 3, 4, 5, 6]
+
+
+def primera_vez() -> dict[str, tuple[int, int, int, int]]:
+    """Palabra inglesa -> (edad, mes, semana, puesto) donde entra por primera vez."""
+    pos: dict[str, tuple[int, int, int, int]] = {}
+    for ci, c in enumerate(CURSOS):
+        for mi, m in enumerate(MESES):
+            for f in (RAIZ / "assets" / "content" / "tpr" / c).glob(f"tpr.*.{MES_ID[m]}.json"):
+                for si, s in enumerate(json.loads(f.read_text(encoding="utf-8"))["semanas"]):
+                    for i, x in enumerate(s["palabras"]):
+                        k = (x.get("en") if isinstance(x, dict) else x).lower()
+                        pos.setdefault(k, (ci, mi, si, i))
+    return pos
+
+
 def main() -> int:
     fallos: list[str] = []
+    pos = primera_vez()
     r = subprocess.run([sys.executable, str(RAIZ / "tools" / "gen_escenas.py"), "--check"],
                        capture_output=True, text=True)
     if r.returncode:
@@ -55,6 +76,15 @@ def main() -> int:
         for e in datos["escenas"]:
             n = e["id"]
             pals = e["palabras"]
+            aqui = (CURSOS.index(curso), MESES.index(e["mes"]), e["semana"] - 1)
+            foco = [e["centro"]] + list(e["satelites"])
+            for w in foco:
+                k = (w.get("en") if isinstance(w, dict) else w).lower()
+                p = pos.get(k)
+                if p is None or p[:3] > aqui:
+                    fallos.append(f"{n}: {k} no está en la lista de su semana ni antes")
+                elif p[:3] == aqui and p[3] >= len(foco) + 2:
+                    fallos.append(f"{n}: {k} está en su semana en el puesto {p[3] + 1}, no al principio")
             if not (e.get("steam") or {}).get("titulo"):
                 fallos.append(f"{n}: no nombra el STEAM de su mes")
             if len(e["satelites"]) < 4:

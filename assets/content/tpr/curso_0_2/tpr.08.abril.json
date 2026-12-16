@@ -13,6 +13,24 @@
       },
       "palabras": [
         {
+          "id": "3_4.outubro.s2.smell",
+          "en": "Smell",
+          "gl": "Cheirar",
+          "es": "Oler",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Cheirar unha flor imaxinaria preto do nariz",
+            "es": "Oler una flor imaginaria cerca de la nariz"
+          },
+          "lamina": "pal_smell",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 42.64,
+          "nivel": "frecuente",
+          "curriculum_order": 131
+        },
+        {
           "id": "0_2.xaneiro.s2.baa",
           "en": "Baa",
           "gl": "Balar",
@@ -27,8 +45,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 26.61,
-          "nivel": "frecuente",
-          "curriculum_order": 108
+          "nivel": "complementaria",
+          "curriculum_order": 132
         },
         {
           "id": "3_4.xaneiro.s3.beep",
@@ -45,26 +63,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 26.34,
-          "nivel": "frecuente",
-          "curriculum_order": 109
-        },
-        {
-          "id": "3_4.maio.s1.towel",
-          "en": "Towel",
-          "gl": "Toalla",
-          "es": "Toalla",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Secar as mans cunha toalla imaxinaria",
-            "es": "Secarse las manos con una toalla imaginaria"
-          },
-          "lamina": "toalla",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 53.43,
-          "nivel": "frecuente",
-          "curriculum_order": 110
+          "nivel": "complementaria",
+          "curriculum_order": 133
         },
         {
           "id": "3_4.marzo.s4.rattle",
@@ -82,7 +82,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 20.22,
           "nivel": "complementaria",
-          "curriculum_order": 111
+          "curriculum_order": 134
         },
         {
           "id": "3_4.febreiro.s1.purr",
@@ -100,7 +100,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 17.72,
           "nivel": "complementaria",
-          "curriculum_order": 112
+          "curriculum_order": 135
         },
         {
           "id": "2_3.outubro.s3.zoom",
@@ -118,7 +118,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 113
+          "curriculum_order": 136
         }
       ]
     },
@@ -129,6 +129,42 @@
         "es": "Llovizna"
       },
       "palabras": [
+        {
+          "id": "3_4.maio.s1.splash",
+          "en": "Splash",
+          "gl": "Salpicar",
+          "es": "Salpicar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Salpicar auga imaxinaria coas mans",
+            "es": "Salpicar agua imaginaria con las manos"
+          },
+          "lamina": "charco",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 59.8,
+          "nivel": "prioritaria",
+          "curriculum_order": 137
+        },
+        {
+          "id": "3_4.abril.s1.rain",
+          "en": "Rain",
+          "gl": "Chuvia",
+          "es": "Lluvia",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover os dedos por riba da cabeza coma chuvia miúda",
+            "es": "Mover los dedos por encima de la cabeza como lluvia fina"
+          },
+          "lamina": "pal_rain",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 54.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 138
+        },
         {
           "id": "3_4.xaneiro.s2.stomp",
           "en": "Stomp",
@@ -144,8 +180,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 39.4,
-          "nivel": "frecuente",
-          "curriculum_order": 114
+          "nivel": "complementaria",
+          "curriculum_order": 139
         },
         {
           "id": "3_4.abril.s3.buzz",
@@ -162,8 +198,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 35.49,
-          "nivel": "frecuente",
-          "curriculum_order": 115
+          "nivel": "complementaria",
+          "curriculum_order": 140
         },
         {
           "id": "3_4.novembro.s1.crunch",
@@ -180,8 +216,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 27.33,
-          "nivel": "frecuente",
-          "curriculum_order": 116
+          "nivel": "complementaria",
+          "curriculum_order": 141
         },
         {
           "id": "3_4.novembro.s3.sniff",
@@ -199,7 +235,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 20.14,
           "nivel": "complementaria",
-          "curriculum_order": 117
+          "curriculum_order": 142
         },
         {
           "id": "0_2.xaneiro.s2.cluck",
@@ -217,7 +253,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 118
+          "curriculum_order": 143
         }
       ]
     },
@@ -228,6 +264,42 @@
         "es": "Semillas que crecen"
       },
       "palabras": [
+        {
+          "id": "3_4.abril.s2.seed",
+          "en": "Seed",
+          "gl": "Semente",
+          "es": "Semilla",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pechar o puño coma unha semente pechada",
+            "es": "Cerrar el puño como una semilla cerrada"
+          },
+          "lamina": "pal_seed",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 50.41,
+          "nivel": "prioritaria",
+          "curriculum_order": 144
+        },
+        {
+          "id": "3_4.abril.s2.grow",
+          "en": "Grow",
+          "gl": "Medrar",
+          "es": "Crecer",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pasar de agachados a estirados moi amodo",
+            "es": "Pasar de agachados a estirados muy despacio"
+          },
+          "lamina": "pal_grow",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 51.08,
+          "nivel": "frecuente",
+          "curriculum_order": 145
+        },
         {
           "id": "3_4.marzo.s4.hum",
           "en": "Hum",
@@ -243,8 +315,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 25.74,
-          "nivel": "frecuente",
-          "curriculum_order": 119
+          "nivel": "complementaria",
+          "curriculum_order": 146
         },
         {
           "id": "0_2.decembro.s4.jingle",
@@ -262,7 +334,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 19.04,
           "nivel": "complementaria",
-          "curriculum_order": 120
+          "curriculum_order": 147
         },
         {
           "id": "0_2.xaneiro.s1.slurp",
@@ -280,7 +352,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 121
+          "curriculum_order": 148
         }
       ]
     },
@@ -291,6 +363,24 @@
         "es": "Dedos que bailan"
       },
       "palabras": [
+        {
+          "id": "3_4.marzo.s1.brush",
+          "en": "Brush",
+          "gl": "Pincel",
+          "es": "Pincel",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover un pincel imaxinario de arriba abaixo",
+            "es": "Mover un pincel imaginario de arriba abajo"
+          },
+          "lamina": "pal_brush",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 58.67,
+          "nivel": "frecuente",
+          "curriculum_order": 149
+        },
         {
           "id": "0_2.abril.s2.pitter-patter",
           "en": "Pitter-patter",
@@ -306,8 +396,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 33.22,
-          "nivel": "frecuente",
-          "curriculum_order": 122
+          "nivel": "complementaria",
+          "curriculum_order": 150
         },
         {
           "id": "0_2.novembro.s2.rustle",
@@ -325,7 +415,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 123
+          "curriculum_order": 151
         }
       ]
     }

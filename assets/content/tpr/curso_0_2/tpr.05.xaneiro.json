@@ -27,43 +27,43 @@
           "semantic_field": "onomatopoeia",
           "importancia": 26.34,
           "nivel": "prioritaria",
-          "curriculum_order": 62
+          "curriculum_order": 83
         },
         {
-          "id": "3_4.setembro.s2.ball",
-          "en": "Ball",
-          "gl": "Pelota",
-          "es": "Pelota",
+          "id": "3_4.febreiro.s1.dog",
+          "en": "Dog",
+          "gl": "Can",
+          "es": "Perro",
           "category": "noun",
           "tprAction": {
-            "gl": "Facer unha bóla grande coas mans e rodala",
-            "es": "Hacer una pelota grande con las manos y hacerla rodar"
+            "gl": "Poñer as mans coma orellas caídas",
+            "es": "Poner las manos como orejas caídas"
           },
-          "lamina": "vocab_45",
-          "steam_pillar": "maths",
+          "lamina": "pal_dog",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 61.13,
+          "semantic_field": "nature_matter",
+          "importancia": 57.3,
           "nivel": "prioritaria",
-          "curriculum_order": 63
+          "curriculum_order": 84
         },
         {
-          "id": "3_4.outubro.s1.big",
-          "en": "Big",
-          "gl": "Grande",
-          "es": "Grande",
-          "category": "adjective",
+          "id": "3_4.febreiro.s1.cat",
+          "en": "Cat",
+          "gl": "Gato",
+          "es": "Gato",
+          "category": "noun",
           "tprAction": {
-            "gl": "Abrir os brazos facéndose xigantes",
-            "es": "Abrir los brazos haciéndose gigantes"
+            "gl": "Andar a catro patas arqueando as costas",
+            "es": "Andar a cuatro patas arqueando la espalda"
           },
-          "lamina": "pal_big",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 72.54,
+          "lamina": "pal_cat",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 55.06,
           "nivel": "prioritaria",
-          "curriculum_order": 64
+          "curriculum_order": 85
         },
         {
           "id": "0_2.setembro.s1.dummy",
@@ -81,7 +81,25 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 65
+          "curriculum_order": 86
+        },
+        {
+          "id": "0_2.setembro.s1.snuggle",
+          "en": "Snuggle",
+          "gl": "Aconchegarse",
+          "es": "Acurrucarse",
+          "tprAction": {
+            "gl": "Aconchegar o bebé contra o peito",
+            "es": "Acurrucar al bebé contra el pecho"
+          },
+          "category": "verb",
+          "lamina": "pal_snuggle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 19.92,
+          "nivel": "complementaria",
+          "curriculum_order": 87
         },
         {
           "id": "3_4.decembro.s3.cuddle",
@@ -99,7 +117,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 66
+          "curriculum_order": 88
         }
       ]
     },
@@ -111,94 +129,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s3.daddy",
-          "en": "Daddy",
-          "gl": "Papá",
-          "es": "Papá",
+          "id": "3_4.febreiro.s2.cow",
+          "en": "Cow",
+          "gl": "Vaca",
+          "es": "Vaca",
           "category": "noun",
           "tprAction": {
-            "gl": "Dar dúas palmadiñas suaves no peito ao dicir papá",
-            "es": "Darse dos palmaditas suaves en el pecho al decir papá"
+            "gl": "Facer cornos pequenos cos índices e camiñar amodo",
+            "es": "Hacer cuernos pequeños con los índices y caminar despacio"
           },
-          "lamina": "pal_daddy",
-          "steam_pillar": "maths",
+          "lamina": "pal_pal_cow",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 19.92,
+          "semantic_field": "nature_matter",
+          "importancia": 40.42,
           "nivel": "prioritaria",
-          "curriculum_order": 67
+          "curriculum_order": 89
         },
         {
-          "id": "3_4.xaneiro.s1.coat",
-          "en": "Coat",
-          "gl": "Abrigo",
-          "es": "Abrigo",
+          "id": "3_4.febreiro.s2.duck",
+          "en": "Duck",
+          "gl": "Pato",
+          "es": "Pato",
           "category": "noun",
           "tprAction": {
-            "gl": "Meter os brazos nun abrigo imaxinario",
-            "es": "Meter los brazos en un abrigo imaginario"
+            "gl": "Xuntar as mans diante da boca coma un pico",
+            "es": "Juntar las manos delante de la boca como un pico"
           },
-          "lamina": "pal_coat",
-          "steam_pillar": "core_language",
+          "lamina": "pal_duck",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 56.37,
-          "nivel": "frecuente",
-          "curriculum_order": 68
-        },
-        {
-          "id": "3_4.decembro.s3.bed",
-          "en": "Bed",
-          "gl": "Cama",
-          "es": "Cama",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Xuntar as mans baixo a meixela coma unha cama",
-            "es": "Juntar las manos bajo la mejilla como una cama"
-          },
-          "lamina": "pal_bed",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 55.29,
-          "nivel": "frecuente",
-          "curriculum_order": 69
-        },
-        {
-          "id": "3_4.decembro.s3.dream",
-          "en": "Dream",
-          "gl": "Soño",
-          "es": "Sueño",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Pousar a cabeza nas mans e sorrir cos ollos pechados",
-            "es": "Apoyar la cabeza en las manos y sonreír con los ojos cerrados"
-          },
-          "lamina": "pal_dream",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 46.27,
-          "nivel": "frecuente",
-          "curriculum_order": 70
-        },
-        {
-          "id": "0_2.outubro.s2.belly",
-          "en": "Belly",
-          "gl": "Barriga",
-          "es": "Barriga",
-          "tprAction": {
-            "gl": "Facer círculos na barriga",
-            "es": "Hacer círculos en la barriga"
-          },
-          "category": "noun",
-          "lamina": "pal_belly",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 43.89,
-          "nivel": "frecuente",
-          "curriculum_order": 71
+          "semantic_field": "nature_matter",
+          "importancia": 36.99,
+          "nivel": "prioritaria",
+          "curriculum_order": 90
         },
         {
           "id": "3_4.febreiro.s2.sheep",
@@ -216,7 +180,97 @@
           "semantic_field": "everyday_world",
           "importancia": 41.02,
           "nivel": "frecuente",
-          "curriculum_order": 72
+          "curriculum_order": 91
+        },
+        {
+          "id": "3_4.febreiro.s2.pig",
+          "en": "Pig",
+          "gl": "Porco",
+          "es": "Cerdo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Empurrar a punta do nariz cara arriba cun dedo",
+            "es": "Empujar la punta de la nariz hacia arriba con un dedo"
+          },
+          "lamina": "pal_pig",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 29.63,
+          "nivel": "frecuente",
+          "curriculum_order": 92
+        },
+        {
+          "id": "3_4.febreiro.s2.hen",
+          "en": "Hen",
+          "gl": "Galiña",
+          "es": "Gallina",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Dobrar os brazos coma ás e movelos",
+            "es": "Doblar los brazos como alas y moverlos"
+          },
+          "lamina": "pal_hen",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.74,
+          "nivel": "frecuente",
+          "curriculum_order": 93
+        },
+        {
+          "id": "3_4.decembro.s3.dream",
+          "en": "Dream",
+          "gl": "Soño",
+          "es": "Sueño",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pousar a cabeza nas mans e sorrir cos ollos pechados",
+            "es": "Apoyar la cabeza en las manos y sonreír con los ojos cerrados"
+          },
+          "lamina": "pal_dream",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 46.27,
+          "nivel": "complementaria",
+          "curriculum_order": 94
+        },
+        {
+          "id": "0_2.outubro.s2.belly",
+          "en": "Belly",
+          "gl": "Barriga",
+          "es": "Barriga",
+          "tprAction": {
+            "gl": "Facer círculos na barriga",
+            "es": "Hacer círculos en la barriga"
+          },
+          "category": "noun",
+          "lamina": "pal_belly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 43.89,
+          "nivel": "complementaria",
+          "curriculum_order": 95
+        },
+        {
+          "id": "0_2.setembro.s1.lap",
+          "en": "Lap",
+          "gl": "Colo",
+          "es": "Regazo",
+          "tprAction": {
+            "gl": "Sentar o bebé no colo",
+            "es": "Sentar al bebé en el regazo"
+          },
+          "category": "noun",
+          "lamina": "pal_lap",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 41.62,
+          "nivel": "complementaria",
+          "curriculum_order": 96
         }
       ]
     },
@@ -228,40 +282,94 @@
       },
       "palabras": [
         {
-          "id": "3_4.maio.s3.milk",
-          "en": "Milk",
-          "gl": "Leite",
-          "es": "Leche",
+          "id": "3_4.febreiro.s1.bird",
+          "en": "Bird",
+          "gl": "Paxaro",
+          "es": "Pájaro",
           "category": "noun",
           "tprAction": {
-            "gl": "Beber un vaso de leite imaxinario e limpar o bigote",
-            "es": "Beber un vaso de leche imaginario y limpiarse el bigote"
+            "gl": "Abrir e pechar os brazos amodo coma ás",
+            "es": "Abrir y cerrar los brazos despacio como alas"
           },
-          "lamina": "pal_milk",
-          "steam_pillar": "core_language",
+          "lamina": "pal_bird",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 48.85,
+          "semantic_field": "nature_matter",
+          "importancia": 50.59,
           "nivel": "prioritaria",
-          "curriculum_order": 73
+          "curriculum_order": 97
         },
         {
-          "id": "3_4.decembro.s3.sleep",
-          "en": "Sleep",
-          "gl": "Durmir",
-          "es": "Dormir",
+          "id": "3_4.abril.s1.sun",
+          "en": "Sun",
+          "gl": "Sol",
+          "es": "Sol",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir os dedos das mans coma raios de sol",
+            "es": "Abrir los dedos de las manos como rayos de sol"
+          },
+          "lamina": "pal_sun",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 56.39,
+          "nivel": "frecuente",
+          "curriculum_order": 98
+        },
+        {
+          "id": "3_4.abril.s2.flower",
+          "en": "Flower",
+          "gl": "Flor",
+          "es": "Flor",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Xuntar os pulsos e abrir os dedos coma pétalos",
+            "es": "Juntar las muñecas y abrir los dedos como pétalos"
+          },
+          "lamina": "pal_flower",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 48.84,
+          "nivel": "frecuente",
+          "curriculum_order": 99
+        },
+        {
+          "id": "3_4.abril.s3.bee",
+          "en": "Bee",
+          "gl": "Abella",
+          "es": "Abeja",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover os brazos pegados ao corpo moi rápido",
+            "es": "Mover los brazos pegados al cuerpo muy rápido"
+          },
+          "lamina": "pal_bee",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 46.9,
+          "nivel": "frecuente",
+          "curriculum_order": 100
+        },
+        {
+          "id": "3_4.febreiro.s4.fly",
+          "en": "Fly",
+          "gl": "Voar",
+          "es": "Volar",
           "category": "verb",
           "tprAction": {
-            "gl": "Tombar no chan e pechar os ollos",
-            "es": "Tumbarse en el suelo y cerrar los ojos"
+            "gl": "Voar pola aula cos brazos abertos, amodo",
+            "es": "Volar por el aula con los brazos abiertos, despacio"
           },
-          "lamina": "pal_sleep",
+          "lamina": "pal_fly_action",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 61.2,
-          "nivel": "prioritaria",
-          "curriculum_order": 74
+          "semantic_field": "movement_tpr",
+          "importancia": 45.02,
+          "nivel": "frecuente",
+          "curriculum_order": 101
         },
         {
           "id": "3_4.setembro.s3.family",
@@ -279,7 +387,7 @@
           "semantic_field": "family_home",
           "importancia": 55.85,
           "nivel": "frecuente",
-          "curriculum_order": 75
+          "curriculum_order": 102
         },
         {
           "id": "0_2.outubro.s2.knee",
@@ -296,8 +404,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
           "importancia": 51.54,
-          "nivel": "frecuente",
-          "curriculum_order": 76
+          "nivel": "complementaria",
+          "curriculum_order": 103
         },
         {
           "id": "0_2.setembro.s2.brother",
@@ -314,8 +422,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
           "importancia": 41.69,
-          "nivel": "frecuente",
-          "curriculum_order": 77
+          "nivel": "complementaria",
+          "curriculum_order": 104
         }
       ]
     },
@@ -327,58 +435,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.outubro.s1.eyes",
-          "en": "Eyes",
-          "gl": "Ollos",
-          "es": "Ojos",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Sinalar os ollos con suavidade",
-            "es": "Señalar los ojos con suavidad"
-          },
-          "lamina": "pal_eyes",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 33.84,
-          "nivel": "prioritaria",
-          "curriculum_order": 78
-        },
-        {
-          "id": "3_4.outubro.s1.feet",
-          "en": "Feet",
-          "gl": "Pés",
-          "es": "Pies",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Pisar suave marcando o pulso",
-            "es": "Pisar suave marcando el pulso"
-          },
-          "lamina": "pal_feet",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 38.42,
-          "nivel": "frecuente",
-          "curriculum_order": 79
-        },
-        {
-          "id": "3_4.setembro.s1.smile",
-          "en": "Smile",
-          "gl": "Sorrir",
-          "es": "Sonreír",
+          "id": "3_4.decembro.s3.sleep",
+          "en": "Sleep",
+          "gl": "Durmir",
+          "es": "Dormir",
           "category": "verb",
           "tprAction": {
-            "gl": "Sorrir amplamente mirando ao grupo",
-            "es": "Sonreír ampliamente mirando al grupo"
+            "gl": "Tombar no chan e pechar os ollos",
+            "es": "Tumbarse en el suelo y cerrar los ojos"
           },
-          "lamina": "pal_smile",
+          "lamina": "pal_sleep",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 50.57,
+          "semantic_field": "daily_routines",
+          "importancia": 61.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 105
+        },
+        {
+          "id": "3_4.setembro.s1.quiet",
+          "en": "Quiet",
+          "gl": "Calado, calada",
+          "es": "Callado, callada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Levar o dedo aos beizos e baixar a voz",
+            "es": "Llevarse el dedo a los labios y bajar la voz"
+          },
+          "lamina": "pal_quiet",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 65.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 106
+        },
+        {
+          "id": "3_4.decembro.s3.bed",
+          "en": "Bed",
+          "gl": "Cama",
+          "es": "Cama",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Xuntar as mans baixo a meixela coma unha cama",
+            "es": "Juntar las manos bajo la mejilla como una cama"
+          },
+          "lamina": "pal_bed",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 55.29,
           "nivel": "frecuente",
-          "curriculum_order": 80
+          "curriculum_order": 107
         },
         {
           "id": "0_2.setembro.s1.bib",
@@ -396,7 +504,7 @@
           "semantic_field": "food_table",
           "importancia": 19.92,
           "nivel": "complementaria",
-          "curriculum_order": 81
+          "curriculum_order": 108
         }
       ]
     }

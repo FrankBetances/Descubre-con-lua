@@ -289,7 +289,12 @@ void main() {
       // 2) Volver a Hoxe y tocar Leo (3-4): Hoxe, Calendario y Explorar pasan a curso_3_4.
       await tester.tap(find.byKey(const Key('pestana_hoxe')));
       await Pasarela.asentar(tester);
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, 3000));
+      // Hoy crece con la escena de la semana: se sube hasta ver al niño.
+      await tester.scrollUntilVisible(
+        find.byKey(const ValueKey('hoxe_neno_c2')),
+        -300,
+        scrollable: find.byType(Scrollable).first,
+      );
       await Pasarela.asentar(tester);
       await tester.ensureVisible(find.byKey(const ValueKey('hoxe_neno_c2')));
       await tester.tap(find.byKey(const ValueKey('hoxe_neno_c2')));
@@ -326,7 +331,12 @@ void main() {
       // 3) Volver a Hoxe y tocar Aldara (5-6): Hoxe, Calendario y Explorar pasan a curso_5_6.
       await tester.tap(find.byKey(const Key('pestana_hoxe')));
       await Pasarela.asentar(tester);
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, 3000));
+      // Hoy crece con la escena de la semana: se sube hasta ver al niño.
+      await tester.scrollUntilVisible(
+        find.byKey(const ValueKey('hoxe_neno_c3')),
+        -300,
+        scrollable: find.byType(Scrollable).first,
+      );
       await Pasarela.asentar(tester);
       await tester.ensureVisible(find.byKey(const ValueKey('hoxe_neno_c3')));
       await tester.tap(find.byKey(const ValueKey('hoxe_neno_c3')));

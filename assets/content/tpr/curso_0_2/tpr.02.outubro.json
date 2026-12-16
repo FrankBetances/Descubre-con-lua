@@ -13,6 +13,78 @@
       },
       "palabras": [
         {
+          "id": "3_4.outubro.s1.nose",
+          "en": "Nose",
+          "gl": "Nariz",
+          "es": "Nariz",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar a punta do nariz",
+            "es": "Tocar la punta de la nariz"
+          },
+          "lamina": "pal_nose",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 53.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 25
+        },
+        {
+          "id": "3_4.outubro.s2.hair",
+          "en": "Hair",
+          "gl": "Pelo",
+          "es": "Pelo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pasar as mans polo pelo coma se o peiteasemos",
+            "es": "Pasarse las manos por el pelo como si nos peináramos"
+          },
+          "lamina": "pal_hair",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 48.35,
+          "nivel": "frecuente",
+          "curriculum_order": 26
+        },
+        {
+          "id": "3_4.outubro.s2.tummy",
+          "en": "Tummy",
+          "gl": "Barriga",
+          "es": "Barriga",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar a barriga cun dedo e rir",
+            "es": "Tocarse la barriga con un dedo y reír"
+          },
+          "lamina": "barriga",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 36.32,
+          "nivel": "frecuente",
+          "curriculum_order": 27
+        },
+        {
+          "id": "3_4.outubro.s1.ears",
+          "en": "Ears",
+          "gl": "Orellas",
+          "es": "Orejas",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar as orellas e escoitar",
+            "es": "Tocar las orejas y escuchar"
+          },
+          "lamina": "pal_ears",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 29.99,
+          "nivel": "frecuente",
+          "curriculum_order": 28
+        },
+        {
           "id": "2_3.abril.s3.library",
           "en": "Book",
           "gl": "Libro",
@@ -27,26 +99,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "importancia": 68.28,
-          "nivel": "prioritaria",
-          "curriculum_order": 18
-        },
-        {
-          "id": "3_4.outubro.s1.clap",
-          "en": "Clap",
-          "gl": "Bater palmas",
-          "es": "Aplaudir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Bater as palmas ao pulso da asemblea",
-            "es": "Dar palmadas al pulso de la asamblea"
-          },
-          "lamina": "pal_clap",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 48.25,
           "nivel": "frecuente",
-          "curriculum_order": 19
+          "curriculum_order": 29
         },
         {
           "id": "3_4.febreiro.s3.roar",
@@ -63,8 +117,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 39.92,
-          "nivel": "frecuente",
-          "curriculum_order": 20
+          "nivel": "complementaria",
+          "curriculum_order": 30
         },
         {
           "id": "3_4.decembro.s3.yawn",
@@ -81,44 +135,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 31.87,
-          "nivel": "frecuente",
-          "curriculum_order": 21
-        },
-        {
-          "id": "2_3.maio.s2.swish",
-          "en": "Swish",
-          "gl": "Enxaugar",
-          "es": "Enjuagar",
-          "tprAction": {
-            "gl": "Mover a auga na boca",
-            "es": "Mover el agua en la boca"
-          },
-          "category": "verb",
-          "lamina": "pal_swish",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 16.51,
           "nivel": "complementaria",
-          "curriculum_order": 22
-        },
-        {
-          "id": "0_2.xaneiro.s2.chomp",
-          "en": "Chomp",
-          "gl": "Mastigar",
-          "es": "Masticar",
-          "tprAction": {
-            "gl": "Mover a boca coma unha vaca comendo herba",
-            "es": "Mover la boca como una vaca comiendo hierba"
-          },
-          "category": "verb",
-          "lamina": "pal_chomp",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 8.67,
-          "nivel": "complementaria",
-          "curriculum_order": 23
+          "curriculum_order": 31
         }
       ]
     },
@@ -130,22 +148,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.marzo.s4.drum",
-          "en": "Drum",
-          "gl": "Tambor",
-          "es": "Tambor",
+          "id": "3_4.setembro.s3.soft",
+          "en": "Soft",
+          "gl": "Suave",
+          "es": "Suave",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Acariñar o propio brazo moi amodo",
+            "es": "Acariciarse el brazo muy despacio"
+          },
+          "lamina": "pal_soft",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 72.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 32
+        },
+        {
+          "id": "3_4.decembro.s3.blanket",
+          "en": "Blanket",
+          "gl": "Manta",
+          "es": "Manta",
           "category": "noun",
           "tprAction": {
-            "gl": "Tocar un tambor imaxinario nas pernas",
-            "es": "Tocar un tambor imaginario en las piernas"
+            "gl": "Taparse cunha manta imaxinaria ata o queixo",
+            "es": "Taparse con una manta imaginaria hasta la barbilla"
           },
-          "lamina": "pal_drum",
-          "steam_pillar": "arts",
+          "lamina": "pal_blanket",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 59.03,
-          "nivel": "prioritaria",
-          "curriculum_order": 24
+          "semantic_field": "daily_routines",
+          "importancia": 50.16,
+          "nivel": "frecuente",
+          "curriculum_order": 33
+        },
+        {
+          "id": "3_4.setembro.s4.teddy",
+          "en": "Teddy",
+          "gl": "Osiño de peluche",
+          "es": "Osito de peluche",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrazar un osiño imaxinario contra o peito",
+            "es": "Abrazar un osito imaginario contra el pecho"
+          },
+          "lamina": "pal_teddy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.68,
+          "nivel": "frecuente",
+          "curriculum_order": 34
         },
         {
           "id": "3_4.decembro.s4.pop",
@@ -162,26 +216,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 51.61,
-          "nivel": "frecuente",
-          "curriculum_order": 25
-        },
-        {
-          "id": "3_4.xaneiro.s2.drip",
-          "en": "Drip",
-          "gl": "Pingar",
-          "es": "Gotear",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Tocar o chan cos dedos: pin, pin, pin",
-            "es": "Tocar el suelo con los dedos: plin, plin, plin"
-          },
-          "lamina": "pal_drip",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 32.89,
-          "nivel": "frecuente",
-          "curriculum_order": 26
+          "nivel": "complementaria",
+          "curriculum_order": 35
         },
         {
           "id": "0_2.setembro.s3.giggle",
@@ -199,7 +235,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 10.07,
           "nivel": "complementaria",
-          "curriculum_order": 27
+          "curriculum_order": 36
         }
       ]
     },
@@ -210,6 +246,24 @@
         "es": "Espejo, espejito"
       },
       "palabras": [
+        {
+          "id": "3_4.maio.s2.mirror",
+          "en": "Mirror",
+          "gl": "Espello",
+          "es": "Espejo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mirarse nun espello imaxinario e sorrir",
+            "es": "Mirarse en un espejo imaginario y sonreír"
+          },
+          "lamina": "pal_mirror",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 41.93,
+          "nivel": "prioritaria",
+          "curriculum_order": 37
+        },
         {
           "id": "3_4.marzo.s4.bang",
           "en": "Bang",
@@ -225,8 +279,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 27.01,
-          "nivel": "frecuente",
-          "curriculum_order": 28
+          "nivel": "complementaria",
+          "curriculum_order": 38
         },
         {
           "id": "0_2.xaneiro.s3.tweet",
@@ -243,26 +297,8 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 26.67,
-          "nivel": "frecuente",
-          "curriculum_order": 29
-        },
-        {
-          "id": "3_4.setembro.s4.song",
-          "en": "Song",
-          "gl": "Canción",
-          "es": "Canción",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover as mans coma se dirixise unha canción",
-            "es": "Mover las manos como si dirigiera una canción"
-          },
-          "lamina": "pal_song",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 51.34,
-          "nivel": "frecuente",
-          "curriculum_order": 30
+          "nivel": "complementaria",
+          "curriculum_order": 39
         },
         {
           "id": "0_2.xaneiro.s2.neigh",
@@ -280,7 +316,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 31
+          "curriculum_order": 40
         }
       ]
     },
@@ -292,40 +328,76 @@
       },
       "palabras": [
         {
-          "id": "3_4.maio.s3.plate",
-          "en": "Plate",
-          "gl": "Prato",
-          "es": "Plato",
-          "category": "noun",
+          "id": "3_4.outubro.s1.clap",
+          "en": "Clap",
+          "gl": "Bater palmas",
+          "es": "Aplaudir",
+          "category": "verb",
           "tprAction": {
-            "gl": "Debuxar un prato redondo no aire",
-            "es": "Dibujar un plato redondo en el aire"
+            "gl": "Bater as palmas ao pulso da asemblea",
+            "es": "Dar palmadas al pulso de la asamblea"
           },
-          "lamina": "pal_plate",
+          "lamina": "pal_clap",
           "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 57.7,
-          "nivel": "prioritaria",
-          "curriculum_order": 32
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 48.25,
+          "nivel": "frecuente",
+          "curriculum_order": 41
         },
         {
-          "id": "3_4.marzo.s1.yellow",
-          "en": "Yellow",
-          "gl": "Amarelo, amarela",
-          "es": "Amarillo, amarilla",
-          "category": "adjective",
+          "id": "3_4.marzo.s4.drum",
+          "en": "Drum",
+          "gl": "Tambor",
+          "es": "Tambor",
+          "category": "noun",
           "tprAction": {
-            "gl": "Sinalar algo amarelo na aula",
-            "es": "Señalar algo amarillo en el aula"
+            "gl": "Tocar un tambor imaxinario nas pernas",
+            "es": "Tocar un tambor imaginario en las piernas"
           },
-          "lamina": "pal_yellow",
+          "lamina": "pal_drum",
           "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 65.68,
-          "nivel": "prioritaria",
-          "curriculum_order": 33
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 59.03,
+          "nivel": "frecuente",
+          "curriculum_order": 42
+        },
+        {
+          "id": "3_4.outubro.s1.feet",
+          "en": "Feet",
+          "gl": "Pés",
+          "es": "Pies",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pisar suave marcando o pulso",
+            "es": "Pisar suave marcando el pulso"
+          },
+          "lamina": "pal_feet",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 38.42,
+          "nivel": "frecuente",
+          "curriculum_order": 43
+        },
+        {
+          "id": "3_4.outubro.s3.fingers",
+          "en": "Fingers",
+          "gl": "Dedos",
+          "es": "Dedos",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir e pechar os dedos das dúas mans",
+            "es": "Abrir y cerrar los dedos de las dos manos"
+          },
+          "lamina": "pal_fingers",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 36.76,
+          "nivel": "frecuente",
+          "curriculum_order": 44
         },
         {
           "id": "3_4.maio.s1.tap",
@@ -343,25 +415,25 @@
           "semantic_field": "onomatopoeia",
           "importancia": 55.81,
           "nivel": "frecuente",
-          "curriculum_order": 34
+          "curriculum_order": 45
         },
         {
-          "id": "0_2.xaneiro.s4.hush",
-          "en": "Hush",
-          "gl": "Silencio",
-          "es": "Silencio",
-          "tprAction": {
-            "gl": "Poñer o dedo nos beizos",
-            "es": "Poner el dedo en los labios"
-          },
+          "id": "3_4.maio.s3.plate",
+          "en": "Plate",
+          "gl": "Prato",
+          "es": "Plato",
           "category": "noun",
-          "lamina": "pal_hush",
+          "tprAction": {
+            "gl": "Debuxar un prato redondo no aire",
+            "es": "Dibujar un plato redondo en el aire"
+          },
+          "lamina": "pal_plate",
           "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 32.09,
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 57.7,
           "nivel": "frecuente",
-          "curriculum_order": 35
+          "curriculum_order": 46
         },
         {
           "id": "0_2.outubro.s4.leg",
@@ -379,7 +451,7 @@
           "semantic_field": "body_care",
           "importancia": 54.29,
           "nivel": "frecuente",
-          "curriculum_order": 36
+          "curriculum_order": 47
         },
         {
           "id": "3_4.decembro.s4.cake",
@@ -396,8 +468,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 44.5,
-          "nivel": "frecuente",
-          "curriculum_order": 37
+          "nivel": "complementaria",
+          "curriculum_order": 48
         }
       ]
     }

@@ -28,7 +28,25 @@
           "semantic_field": "daily_routines",
           "importancia": 57.07,
           "nivel": "prioritaria",
-          "curriculum_order": 307
+          "curriculum_order": 285
+        },
+        {
+          "id": "3_4.marzo.s1.black",
+          "en": "Black",
+          "gl": "Negro, negra",
+          "es": "Negro, negra",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo negro na aula",
+            "es": "Señalar algo negro en el aula"
+          },
+          "lamina": "pal_black",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 58.01,
+          "nivel": "frecuente",
+          "curriculum_order": 286
         },
         {
           "id": "5_6.abril.s1.ocean",
@@ -46,25 +64,7 @@
           "semantic_field": "everyday_world",
           "importancia": 31.9,
           "nivel": "complementaria",
-          "curriculum_order": 308
-        },
-        {
-          "id": "3_4.marzo.s1.black",
-          "en": "Black",
-          "gl": "Negro, negra",
-          "es": "Negro, negra",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo negro na aula",
-            "es": "Señalar algo negro en el aula"
-          },
-          "lamina": "pal_black",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 58.01,
-          "nivel": "complementaria",
-          "curriculum_order": 309
+          "curriculum_order": 287
         },
         {
           "id": "3_4.marzo.s1.purple",
@@ -82,7 +82,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 49.6,
           "nivel": "complementaria",
-          "curriculum_order": 310
+          "curriculum_order": 288
         },
         {
           "id": "3_4.decembro.s1.slippery",
@@ -100,7 +100,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 18.74,
           "nivel": "complementaria",
-          "curriculum_order": 311
+          "curriculum_order": 289
         }
       ]
     },
@@ -111,24 +111,6 @@
         "es": "Los dientes"
       },
       "palabras": [
-        {
-          "id": "3_4.marzo.s1.brush",
-          "en": "Brush",
-          "gl": "Pincel",
-          "es": "Pincel",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover un pincel imaxinario de arriba abaixo",
-            "es": "Mover un pincel imaginario de arriba abajo"
-          },
-          "lamina": "pal_brush",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 58.67,
-          "nivel": "prioritaria",
-          "curriculum_order": 312
-        },
         {
           "id": "3_4.outubro.s2.teeth",
           "en": "Teeth",
@@ -145,7 +127,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 19.61,
           "nivel": "prioritaria",
-          "curriculum_order": 313
+          "curriculum_order": 290
         },
         {
           "id": "3_4.maio.s2.toothbrush",
@@ -163,7 +145,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 314
+          "curriculum_order": 291
         },
         {
           "id": "5_6.setembro.s2.challenge",
@@ -180,7 +162,7 @@
           "semantic_field": "everyday_world",
           "importancia": 41.18,
           "nivel": "complementaria",
-          "curriculum_order": 315
+          "curriculum_order": 292
         },
         {
           "id": "5_6.novembro.s2.total",
@@ -197,7 +179,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.74,
           "nivel": "complementaria",
-          "curriculum_order": 316
+          "curriculum_order": 293
         },
         {
           "id": "3_4.abril.s3.land",
@@ -215,7 +197,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.62,
           "nivel": "complementaria",
-          "curriculum_order": 317
+          "curriculum_order": 294
         },
         {
           "id": "3_4.xuno.s1.swim",
@@ -233,7 +215,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.49,
           "nivel": "complementaria",
-          "curriculum_order": 318
+          "curriculum_order": 295
         },
         {
           "id": "5_6.febreiro.s2.direct",
@@ -250,7 +232,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.72,
           "nivel": "complementaria",
-          "curriculum_order": 319
+          "curriculum_order": 296
         },
         {
           "id": "3_4.maio.s4.imagine",
@@ -267,7 +249,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 40.44,
           "nivel": "complementaria",
-          "curriculum_order": 320
+          "curriculum_order": 297
         },
         {
           "id": "4_5.febreiro.s3.win",
@@ -285,7 +267,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.5,
           "nivel": "complementaria",
-          "curriculum_order": 321
+          "curriculum_order": 298
         }
       ]
     },
@@ -296,24 +278,6 @@
         "es": "Juegos con agua"
       },
       "palabras": [
-        {
-          "id": "2_3.maio.s1.soap-pump",
-          "en": "Bubbles",
-          "gl": "Burbullas",
-          "es": "Burbujas",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: burbullas.",
-            "es": "Señala o coge lo que nombras: burbujas."
-          },
-          "category": "noun",
-          "lamina": "pal_bubbles",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 30.82,
-          "nivel": "frecuente",
-          "curriculum_order": 322
-        },
         {
           "id": "2_3.outubro.s4.beat",
           "en": "Beat",
@@ -330,7 +294,7 @@
           "semantic_field": "music_art",
           "importancia": 54.16,
           "nivel": "complementaria",
-          "curriculum_order": 323
+          "curriculum_order": 299
         },
         {
           "id": "4_5.febreiro.s4.voice",
@@ -347,7 +311,7 @@
           "semantic_field": "music_art",
           "importancia": 50.32,
           "nivel": "complementaria",
-          "curriculum_order": 324
+          "curriculum_order": 300
         },
         {
           "id": "3_4.febreiro.s2.farm",
@@ -365,7 +329,7 @@
           "semantic_field": "music_art",
           "importancia": 39.33,
           "nivel": "complementaria",
-          "curriculum_order": 325
+          "curriculum_order": 301
         },
         {
           "id": "5_6.decembro.s2.space",
@@ -383,7 +347,7 @@
           "semantic_field": "everyday_world",
           "importancia": 38.15,
           "nivel": "complementaria",
-          "curriculum_order": 326
+          "curriculum_order": 302
         },
         {
           "id": "4_5.maio.s1.result",
@@ -400,7 +364,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.53,
           "nivel": "complementaria",
-          "curriculum_order": 327
+          "curriculum_order": 303
         },
         {
           "id": "3_4.decembro.s1.mountain",
@@ -418,7 +382,7 @@
           "semantic_field": "music_art",
           "importancia": 26.38,
           "nivel": "complementaria",
-          "curriculum_order": 328
+          "curriculum_order": 304
         },
         {
           "id": "4_5.febreiro.s1.act",
@@ -436,7 +400,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.87,
           "nivel": "complementaria",
-          "curriculum_order": 329
+          "curriculum_order": 305
         }
       ]
     },
@@ -462,7 +426,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.53,
           "nivel": "complementaria",
-          "curriculum_order": 330
+          "curriculum_order": 306
         },
         {
           "id": "3_4.maio.s3.serve",
@@ -480,7 +444,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.76,
           "nivel": "complementaria",
-          "curriculum_order": 331
+          "curriculum_order": 307
         },
         {
           "id": "4_5.maio.s2.flow",
@@ -498,7 +462,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.43,
           "nivel": "complementaria",
-          "curriculum_order": 332
+          "curriculum_order": 308
         },
         {
           "id": "3_4.febreiro.s2.pink",
@@ -516,7 +480,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 54.1,
           "nivel": "complementaria",
-          "curriculum_order": 333
+          "curriculum_order": 309
         }
       ]
     }

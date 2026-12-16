@@ -13,24 +13,6 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s4.mask",
-          "en": "Mask",
-          "gl": "Máscara",
-          "es": "Máscara",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Poñer unha máscara imaxinaria diante dos ollos",
-            "es": "Ponerse una máscara imaginaria delante de los ojos"
-          },
-          "lamina": "pal_mask",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 49.02,
-          "nivel": "prioritaria",
-          "curriculum_order": 183
-        },
-        {
           "id": "3_4.febreiro.s4.costume",
           "en": "Costume",
           "gl": "Disfrace",
@@ -46,7 +28,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.48,
           "nivel": "frecuente",
-          "curriculum_order": 184
+          "curriculum_order": 169
         },
         {
           "id": "3_4.febreiro.s3.lion",
@@ -64,7 +46,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.36,
           "nivel": "frecuente",
-          "curriculum_order": 185
+          "curriculum_order": 170
         },
         {
           "id": "3_4.novembro.s4.soup",
@@ -82,25 +64,25 @@
           "semantic_field": "food_table",
           "importancia": 47.14,
           "nivel": "complementaria",
-          "curriculum_order": 186
+          "curriculum_order": 171
         },
         {
-          "id": "3_4.abril.s2.grow",
-          "en": "Grow",
-          "gl": "Medrar",
-          "es": "Crecer",
-          "category": "verb",
+          "id": "3_4.abril.s2.thin",
+          "en": "Thin",
+          "gl": "Delgado, delgada",
+          "es": "Delgado, delgada",
+          "category": "adjective",
           "tprAction": {
-            "gl": "Pasar de agachados a estirados moi amodo",
-            "es": "Pasar de agachados a estirados muy despacio"
+            "gl": "Xuntar as palmas moi estiradas cara arriba",
+            "es": "Juntar las palmas muy estiradas hacia arriba"
           },
-          "lamina": "pal_grow",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 51.08,
+          "lamina": "pal_thin",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.56,
           "nivel": "complementaria",
-          "curriculum_order": 187
+          "curriculum_order": 172
         }
       ]
     },
@@ -127,7 +109,7 @@
           "semantic_field": "everyday_world",
           "importancia": 25.26,
           "nivel": "prioritaria",
-          "curriculum_order": 188
+          "curriculum_order": 173
         },
         {
           "id": "3_4.febreiro.s3.snake",
@@ -145,25 +127,7 @@
           "semantic_field": "everyday_world",
           "importancia": 37.59,
           "nivel": "frecuente",
-          "curriculum_order": 189
-        },
-        {
-          "id": "3_4.marzo.s3.banana",
-          "en": "Banana",
-          "gl": "Plátano",
-          "es": "Plátano",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Pelar un plátano imaxinario de arriba abaixo",
-            "es": "Pelar un plátano imaginario de arriba abajo"
-          },
-          "lamina": "pal_pal_banana",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 36.86,
-          "nivel": "frecuente",
-          "curriculum_order": 190
+          "curriculum_order": 174
         },
         {
           "id": "3_4.febreiro.s3.elephant",
@@ -181,7 +145,25 @@
           "semantic_field": "everyday_world",
           "importancia": 28.16,
           "nivel": "frecuente",
-          "curriculum_order": 191
+          "curriculum_order": 175
+        },
+        {
+          "id": "3_4.setembro.s1.listen",
+          "en": "Listen",
+          "gl": "Escoitar",
+          "es": "Escuchar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Levar a man á orella e quedar en silencio",
+            "es": "Llevarse la mano a la oreja y quedarse en silencio"
+          },
+          "lamina": "pal_listen",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 60.14,
+          "nivel": "frecuente",
+          "curriculum_order": 176
         },
         {
           "id": "3_4.marzo.s4.high",
@@ -199,7 +181,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 66.1,
           "nivel": "frecuente",
-          "curriculum_order": 192
+          "curriculum_order": 177
         },
         {
           "id": "0_2.maio.s4.air",
@@ -217,7 +199,7 @@
           "semantic_field": "nature_matter",
           "importancia": 49.33,
           "nivel": "complementaria",
-          "curriculum_order": 193
+          "curriculum_order": 178
         },
         {
           "id": "4_5.marzo.s2.order",
@@ -235,7 +217,7 @@
           "semantic_field": "tools_tech",
           "importancia": 46.54,
           "nivel": "complementaria",
-          "curriculum_order": 194
+          "curriculum_order": 179
         },
         {
           "id": "3_4.setembro.s1.name",
@@ -252,7 +234,7 @@
           "semantic_field": "everyday_world",
           "importancia": 44.01,
           "nivel": "complementaria",
-          "curriculum_order": 195
+          "curriculum_order": 180
         },
         {
           "id": "3_4.decembro.s3.pillow",
@@ -270,7 +252,7 @@
           "semantic_field": "daily_routines",
           "importancia": 32.24,
           "nivel": "complementaria",
-          "curriculum_order": 196
+          "curriculum_order": 181
         },
         {
           "id": "3_4.xaneiro.s4.key",
@@ -288,7 +270,7 @@
           "semantic_field": "tools_tech",
           "importancia": 29.11,
           "nivel": "complementaria",
-          "curriculum_order": 197
+          "curriculum_order": 182
         },
         {
           "id": "5_6.setembro.s1.opinion",
@@ -305,25 +287,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.85,
           "nivel": "complementaria",
-          "curriculum_order": 198
-        },
-        {
-          "id": "3_4.setembro.s1.listen",
-          "en": "Listen",
-          "gl": "Escoitar",
-          "es": "Escuchar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Levar a man á orella e quedar en silencio",
-            "es": "Llevarse la mano a la oreja y quedarse en silencio"
-          },
-          "lamina": "pal_listen",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 60.14,
-          "nivel": "complementaria",
-          "curriculum_order": 199
+          "curriculum_order": 183
         },
         {
           "id": "3_4.xaneiro.s4.rest",
@@ -341,7 +305,7 @@
           "semantic_field": "daily_routines",
           "importancia": 53.74,
           "nivel": "complementaria",
-          "curriculum_order": 200
+          "curriculum_order": 184
         },
         {
           "id": "3_4.marzo.s1.mix",
@@ -359,7 +323,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.81,
           "nivel": "complementaria",
-          "curriculum_order": 201
+          "curriculum_order": 185
         },
         {
           "id": "3_4.marzo.s3.smooth",
@@ -377,7 +341,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 42.89,
           "nivel": "complementaria",
-          "curriculum_order": 202
+          "curriculum_order": 186
         }
       ]
     },
@@ -388,6 +352,24 @@
         "es": "Animales del frío"
       },
       "palabras": [
+        {
+          "id": "3_4.decembro.s1.ice",
+          "en": "Ice",
+          "gl": "Xeo",
+          "es": "Hielo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Quedar ríxidos coma o xeo",
+            "es": "Quedarse rígidos como el hielo"
+          },
+          "lamina": "pal_ice",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 49.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 187
+        },
         {
           "id": "3_4.decembro.s1.snow",
           "en": "Snow",
@@ -404,7 +386,7 @@
           "semantic_field": "nature_matter",
           "importancia": 46.64,
           "nivel": "prioritaria",
-          "curriculum_order": 203
+          "curriculum_order": 188
         },
         {
           "id": "3_4.decembro.s1.white",
@@ -422,25 +404,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 67.82,
           "nivel": "prioritaria",
-          "curriculum_order": 204
-        },
-        {
-          "id": "3_4.decembro.s1.ice",
-          "en": "Ice",
-          "gl": "Xeo",
-          "es": "Hielo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Quedar ríxidos coma o xeo",
-            "es": "Quedarse rígidos como el hielo"
-          },
-          "lamina": "pal_ice",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 49.68,
-          "nivel": "frecuente",
-          "curriculum_order": 205
+          "curriculum_order": 189
         },
         {
           "id": "3_4.decembro.s1.winter",
@@ -458,7 +422,7 @@
           "semantic_field": "nature_matter",
           "importancia": 47.89,
           "nivel": "complementaria",
-          "curriculum_order": 206
+          "curriculum_order": 190
         },
         {
           "id": "0_2.outubro.s2.skin",
@@ -476,7 +440,7 @@
           "semantic_field": "nature_matter",
           "importancia": 31.14,
           "nivel": "complementaria",
-          "curriculum_order": 207
+          "curriculum_order": 191
         },
         {
           "id": "4_5.setembro.s1.captain",
@@ -494,7 +458,7 @@
           "semantic_field": "everyday_world",
           "importancia": 31.0,
           "nivel": "complementaria",
-          "curriculum_order": 208
+          "curriculum_order": 192
         },
         {
           "id": "3_4.decembro.s2.hang",
@@ -512,7 +476,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 43.01,
           "nivel": "complementaria",
-          "curriculum_order": 209
+          "curriculum_order": 193
         }
       ]
     },
@@ -539,7 +503,7 @@
           "semantic_field": "everyday_world",
           "importancia": 32.46,
           "nivel": "prioritaria",
-          "curriculum_order": 210
+          "curriculum_order": 194
         },
         {
           "id": "2_3.novembro.s1.stroll",
@@ -556,8 +520,26 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "importancia": 48.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 195
+        },
+        {
+          "id": "3_4.marzo.s2.shape",
+          "en": "Shape",
+          "gl": "Forma",
+          "es": "Forma",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer unha forma co corpo e quedar quietos",
+            "es": "Hacer una forma con el cuerpo y quedarse quietos"
+          },
+          "lamina": "pal_shape",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 60.84,
           "nivel": "frecuente",
-          "curriculum_order": 211
+          "curriculum_order": 196
         },
         {
           "id": "3_4.setembro.s4.pull",
@@ -575,25 +557,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 66.05,
           "nivel": "frecuente",
-          "curriculum_order": 212
-        },
-        {
-          "id": "3_4.marzo.s2.shape",
-          "en": "Shape",
-          "gl": "Forma",
-          "es": "Forma",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Facer unha forma co corpo e quedar quietos",
-            "es": "Hacer una forma con el cuerpo y quedarse quietos"
-          },
-          "lamina": "pal_shape",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 60.84,
-          "nivel": "complementaria",
-          "curriculum_order": 213
+          "curriculum_order": 197
         },
         {
           "id": "4_5.maio.s2.current",
@@ -611,7 +575,7 @@
           "semantic_field": "nature_matter",
           "importancia": 33.66,
           "nivel": "complementaria",
-          "curriculum_order": 214
+          "curriculum_order": 198
         },
         {
           "id": "3_4.xaneiro.s3.ride",
@@ -629,7 +593,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 32.95,
           "nivel": "complementaria",
-          "curriculum_order": 215
+          "curriculum_order": 199
         },
         {
           "id": "5_6.marzo.s1.continue",
@@ -646,7 +610,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.83,
           "nivel": "complementaria",
-          "curriculum_order": 216
+          "curriculum_order": 200
         }
       ]
     }

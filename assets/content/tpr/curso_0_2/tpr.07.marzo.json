@@ -13,40 +13,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s3.baby",
-          "en": "Baby",
-          "gl": "Bebé",
-          "es": "Bebé",
+          "id": "3_4.marzo.s3.apple",
+          "en": "Apple",
+          "gl": "Mazá",
+          "es": "Manzana",
           "category": "noun",
           "tprAction": {
-            "gl": "Arrolar un bebé imaxinario nos brazos",
-            "es": "Acunar un bebé imaginario en los brazos"
+            "gl": "Coller unha mazá imaxinaria dunha póla alta",
+            "es": "Coger una manzana imaginaria de una rama alta"
           },
-          "lamina": "pal_baby",
+          "lamina": "pal_apple",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 61.66,
+          "semantic_field": "food_table",
+          "importancia": 59.17,
           "nivel": "prioritaria",
-          "curriculum_order": 100
+          "curriculum_order": 122
         },
         {
-          "id": "3_4.decembro.s1.warm",
-          "en": "Warm",
-          "gl": "Quentiño, quentiña",
-          "es": "Calentito, calentita",
+          "id": "3_4.xuno.s1.blue",
+          "en": "Blue",
+          "gl": "Azul",
+          "es": "Azul",
           "category": "adjective",
           "tprAction": {
-            "gl": "Soprar nas mans e pousalas nas meixelas",
-            "es": "Soplarse en las manos y ponerlas en las mejillas"
+            "gl": "Sinalar algo azul na aula",
+            "es": "Señalar algo azul en el aula"
           },
-          "lamina": "quente",
-          "steam_pillar": "science",
+          "lamina": "pal_blue",
+          "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 65.82,
+          "semantic_field": "colors_shapes",
+          "importancia": 68.76,
           "nivel": "prioritaria",
-          "curriculum_order": 101
+          "curriculum_order": 123
+        },
+        {
+          "id": "3_4.marzo.s1.yellow",
+          "en": "Yellow",
+          "gl": "Amarelo, amarela",
+          "es": "Amarillo, amarilla",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo amarelo na aula",
+            "es": "Señalar algo amarillo en el aula"
+          },
+          "lamina": "pal_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 65.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 124
         }
       ]
     },
@@ -58,23 +76,95 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s1.cat",
-          "en": "Cat",
-          "gl": "Gato",
-          "es": "Gato",
+          "id": "3_4.marzo.s3.banana",
+          "en": "Banana",
+          "gl": "Plátano",
+          "es": "Plátano",
           "category": "noun",
           "tprAction": {
-            "gl": "Andar a catro patas arqueando as costas",
-            "es": "Andar a cuatro patas arqueando la espalda"
+            "gl": "Pelar un plátano imaxinario de arriba abaixo",
+            "es": "Pelar un plátano imaginario de arriba abajo"
           },
-          "lamina": "pal_cat",
-          "steam_pillar": "science",
+          "lamina": "pal_pal_banana",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 55.06,
-          "nivel": "prioritaria",
-          "curriculum_order": 102
+          "semantic_field": "food_table",
+          "importancia": 36.86,
+          "nivel": "frecuente",
+          "curriculum_order": 125
         },
+        {
+          "id": "3_4.marzo.s3.sweet",
+          "en": "Sweet",
+          "gl": "Doce",
+          "es": "Dulce",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sorrir e pasar a lingua polos beizos",
+            "es": "Sonreír y pasar la lengua por los labios"
+          },
+          "lamina": "pal_sweet",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 41.03,
+          "nivel": "frecuente",
+          "curriculum_order": 126
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Pelotas que rodan",
+        "es": "Pelotas que ruedan"
+      },
+      "palabras": [
+        {
+          "id": "0_2.xaneiro.s4.hush",
+          "en": "Hush",
+          "gl": "Silencio",
+          "es": "Silencio",
+          "tprAction": {
+            "gl": "Poñer o dedo nos beizos",
+            "es": "Poner el dedo en los labios"
+          },
+          "category": "noun",
+          "lamina": "pal_hush",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 32.09,
+          "nivel": "complementaria",
+          "curriculum_order": 127
+        },
+        {
+          "id": "3_4.setembro.s1.chair",
+          "en": "Chair",
+          "gl": "Cadeira",
+          "es": "Silla",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar a cadeira e sentar nela amodo",
+            "es": "Tocar la silla y sentarse en ella despacio"
+          },
+          "lamina": "pal_chair",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 49.06,
+          "nivel": "complementaria",
+          "curriculum_order": 128
+        }
+      ]
+    },
+    {
+      "semana": 4,
+      "tema": {
+        "gl": "Froitas de cores",
+        "es": "Frutas de colores"
+      },
+      "palabras": [
         {
           "id": "3_4.febreiro.s3.green",
           "en": "Green",
@@ -91,62 +181,8 @@
           "semantic_field": "colors_shapes",
           "importancia": 68.76,
           "nivel": "prioritaria",
-          "curriculum_order": 103
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Pelotas que rodan",
-        "es": "Pelotas que ruedan"
-      },
-      "palabras": [
-        {
-          "id": "3_4.setembro.s3.soft",
-          "en": "Soft",
-          "gl": "Suave",
-          "es": "Suave",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Acariñar o propio brazo moi amodo",
-            "es": "Acariciarse el brazo muy despacio"
-          },
-          "lamina": "pal_soft",
-          "steam_pillar": "engineering",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 72.36,
-          "nivel": "prioritaria",
-          "curriculum_order": 104
+          "curriculum_order": 129
         },
-        {
-          "id": "3_4.setembro.s1.hello",
-          "en": "Hello",
-          "gl": "Ola",
-          "es": "Hola",
-          "category": "phrase",
-          "tprAction": {
-            "gl": "Saudar coa man aberta ao entrar no círculo",
-            "es": "Saludar con la mano abierta al entrar en el círculo"
-          },
-          "lamina": "pal_hello",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 58.57,
-          "nivel": "prioritaria",
-          "curriculum_order": 105
-        }
-      ]
-    },
-    {
-      "semana": 4,
-      "tema": {
-        "gl": "Froitas de cores",
-        "es": "Frutas de colores"
-      },
-      "palabras": [
         {
           "id": "3_4.maio.s3.cheese",
           "en": "Cheese",
@@ -162,26 +198,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 42.24,
-          "nivel": "frecuente",
-          "curriculum_order": 106
-        },
-        {
-          "id": "3_4.febreiro.s2.pig",
-          "en": "Pig",
-          "gl": "Porco",
-          "es": "Cerdo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Empurrar a punta do nariz cara arriba cun dedo",
-            "es": "Empujar la punta de la nariz hacia arriba con un dedo"
-          },
-          "lamina": "pal_pig",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 29.63,
-          "nivel": "frecuente",
-          "curriculum_order": 107
+          "nivel": "complementaria",
+          "curriculum_order": 130
         }
       ]
     }

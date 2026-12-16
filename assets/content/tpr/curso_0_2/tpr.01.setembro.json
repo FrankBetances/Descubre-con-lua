@@ -13,58 +13,112 @@
       },
       "palabras": [
         {
-          "id": "2_3.marzo.s3.sphere",
-          "en": "Star",
-          "gl": "Estrela",
-          "es": "Estrella",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: estrela.",
-            "es": "Señala o coge lo que nombras: estrella."
-          },
+          "id": "3_4.setembro.s3.baby",
+          "en": "Baby",
+          "gl": "Bebé",
+          "es": "Bebé",
           "category": "noun",
-          "lamina": "pal_star",
-          "steam_pillar": "science",
+          "tprAction": {
+            "gl": "Arrolar un bebé imaxinario nos brazos",
+            "es": "Acunar un bebé imaginario en los brazos"
+          },
+          "lamina": "pal_baby",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 74.6,
+          "semantic_field": "family_home",
+          "importancia": 61.66,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
         {
-          "id": "0_2.setembro.s1.lap",
-          "en": "Lap",
-          "gl": "Colo",
-          "es": "Regazo",
+          "id": "3_4.setembro.s1.hello",
+          "en": "Hello",
+          "gl": "Ola",
+          "es": "Hola",
+          "category": "phrase",
           "tprAction": {
-            "gl": "Sentar o bebé no colo",
-            "es": "Sentar al bebé en el regazo"
+            "gl": "Saudar coa man aberta ao entrar no círculo",
+            "es": "Saludar con la mano abierta al entrar en el círculo"
           },
-          "category": "noun",
-          "lamina": "pal_lap",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 41.62,
-          "nivel": "frecuente",
+          "lamina": "pal_hello",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 58.57,
+          "nivel": "prioritaria",
           "curriculum_order": 2
         },
         {
-          "id": "0_2.setembro.s1.cradle",
-          "en": "Cradle",
-          "gl": "Arrolar",
-          "es": "Acunar",
+          "id": "3_4.outubro.s1.hands",
+          "en": "Hands",
+          "gl": "Mans",
+          "es": "Manos",
+          "category": "noun",
           "tprAction": {
-            "gl": "Arrolar o bebé nos brazos",
-            "es": "Acunar al bebé en los brazos"
+            "gl": "Abrir e xirar as dúas mans",
+            "es": "Abrir y girar las dos manos"
           },
-          "category": "verb",
-          "lamina": "pal_cradle",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 24.26,
+          "lamina": "pal_hands",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 41.25,
           "nivel": "frecuente",
           "curriculum_order": 3
+        },
+        {
+          "id": "3_4.maio.s2.sponge",
+          "en": "Sponge",
+          "gl": "Esponxa",
+          "es": "Esponja",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Apertar unha esponxa imaxinaria sobre o brazo",
+            "es": "Apretar una esponja imaginaria sobre el brazo"
+          },
+          "lamina": "pal_sponge",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 21.48,
+          "nivel": "frecuente",
+          "curriculum_order": 4
+        },
+        {
+          "id": "3_4.setembro.s1.smile",
+          "en": "Smile",
+          "gl": "Sorrir",
+          "es": "Sonreír",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Sorrir amplamente mirando ao grupo",
+            "es": "Sonreír ampliamente mirando al grupo"
+          },
+          "lamina": "pal_smile",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 50.57,
+          "nivel": "frecuente",
+          "curriculum_order": 5
+        },
+        {
+          "id": "3_4.setembro.s3.kiss",
+          "en": "Kiss",
+          "gl": "Bicar",
+          "es": "Besar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Levar os dedos aos beizos e soltar un bico",
+            "es": "Llevarse los dedos a los labios y soltar un beso"
+          },
+          "lamina": "pal_kiss",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 45.25,
+          "nivel": "frecuente",
+          "curriculum_order": 6
         },
         {
           "id": "0_2.setembro.s1.nappy",
@@ -82,25 +136,7 @@
           "semantic_field": "daily_routines",
           "importancia": 24.26,
           "nivel": "complementaria",
-          "curriculum_order": 4
-        },
-        {
-          "id": "0_2.setembro.s1.snuggle",
-          "en": "Snuggle",
-          "gl": "Aconchegarse",
-          "es": "Acurrucarse",
-          "tprAction": {
-            "gl": "Aconchegar o bebé contra o peito",
-            "es": "Acurrucar al bebé contra el pecho"
-          },
-          "category": "verb",
-          "lamina": "pal_snuggle",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 19.92,
-          "nivel": "complementaria",
-          "curriculum_order": 5
+          "curriculum_order": 7
         }
       ]
     },
@@ -112,149 +148,23 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s4.cup",
-          "en": "Cup",
-          "gl": "Vaso",
-          "es": "Vaso",
+          "id": "3_4.maio.s3.milk",
+          "en": "Milk",
+          "gl": "Leite",
+          "es": "Leche",
           "category": "noun",
           "tprAction": {
-            "gl": "Beber dun vaso imaxinario a pequenos grolos",
-            "es": "Beber de un vaso imaginario a pequeños sorbos"
+            "gl": "Beber un vaso de leite imaxinario e limpar o bigote",
+            "es": "Beber un vaso de leche imaginario y limpiarse el bigote"
           },
-          "lamina": "pal_cup",
-          "steam_pillar": "engineering",
+          "lamina": "pal_milk",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 68.62,
+          "importancia": 48.85,
           "nivel": "prioritaria",
-          "curriculum_order": 6
-        },
-        {
-          "id": "3_4.febreiro.s3.bear",
-          "en": "Bear",
-          "gl": "Oso",
-          "es": "Oso",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Camiñar pesado a catro patas",
-            "es": "Caminar pesado a cuatro patas"
-          },
-          "lamina": "pal_bear",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 47.57,
-          "nivel": "frecuente",
-          "curriculum_order": 7
-        },
-        {
-          "id": "3_4.maio.s2.sponge",
-          "en": "Sponge",
-          "gl": "Esponxa",
-          "es": "Esponja",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Apertar unha esponxa imaxinaria sobre o brazo",
-            "es": "Apretar una esponja imaginaria sobre el brazo"
-          },
-          "lamina": "pal_sponge",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 21.48,
-          "nivel": "complementaria",
           "curriculum_order": 8
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Os primeiros sorrisos",
-        "es": "Las primeras sonrisas"
-      },
-      "palabras": [
-        {
-          "id": "3_4.maio.s1.splash",
-          "en": "Splash",
-          "gl": "Salpicar",
-          "es": "Salpicar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Salpicar auga imaxinaria coas mans",
-            "es": "Salpicar agua imaginaria con las manos"
-          },
-          "lamina": "charco",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 59.8,
-          "nivel": "prioritaria",
-          "curriculum_order": 9
         },
-        {
-          "id": "3_4.maio.s1.water",
-          "en": "Water",
-          "gl": "Auga",
-          "es": "Agua",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover as mans coma se tocasen auga",
-            "es": "Mover las manos como si tocaran agua"
-          },
-          "lamina": "auga",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 71.49,
-          "nivel": "prioritaria",
-          "curriculum_order": 10
-        },
-        {
-          "id": "3_4.novembro.s1.dry",
-          "en": "Dry",
-          "gl": "Seco, seca",
-          "es": "Seco, seca",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Esfarelar unha folla seca imaxinaria entre as mans",
-            "es": "Desmenuzar una hoja seca imaginaria entre las manos"
-          },
-          "lamina": "pal_dry",
-          "steam_pillar": "science",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 65.26,
-          "nivel": "prioritaria",
-          "curriculum_order": 11
-        },
-        {
-          "id": "3_4.xaneiro.s2.wet",
-          "en": "Wet",
-          "gl": "Mollado, mollada",
-          "es": "Mojado, mojada",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sacudir as mans coma se estivesen molladas",
-            "es": "Sacudir las manos como si estuvieran mojadas"
-          },
-          "lamina": "pal_wet",
-          "steam_pillar": "science",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 64.63,
-          "nivel": "prioritaria",
-          "curriculum_order": 12
-        }
-      ]
-    },
-    {
-      "semana": 4,
-      "tema": {
-        "gl": "Día a día na escola",
-        "es": "Día a día en la escuela"
-      },
-      "palabras": [
         {
           "id": "3_4.setembro.s3.mummy",
           "en": "Mummy",
@@ -271,61 +181,25 @@
           "semantic_field": "family_home",
           "importancia": 23.42,
           "nivel": "prioritaria",
-          "curriculum_order": 13
+          "curriculum_order": 9
         },
         {
-          "id": "3_4.xuno.s1.fish",
-          "en": "Fish",
-          "gl": "Peixe",
-          "es": "Pez",
+          "id": "3_4.setembro.s3.daddy",
+          "en": "Daddy",
+          "gl": "Papá",
+          "es": "Papá",
           "category": "noun",
           "tprAction": {
-            "gl": "Abrir e pechar a boca coma un peixe",
-            "es": "Abrir y cerrar la boca como un pez"
+            "gl": "Dar dúas palmadiñas suaves no peito ao dicir papá",
+            "es": "Darse dos palmaditas suaves en el pecho al decir papá"
           },
-          "lamina": "pal_fish",
-          "steam_pillar": "science",
+          "lamina": "pal_daddy",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 55.9,
-          "nivel": "frecuente",
-          "curriculum_order": 14
-        },
-        {
-          "id": "0_2.outubro.s4.foot",
-          "en": "Foot",
-          "gl": "Pé",
-          "es": "Pie",
-          "tprAction": {
-            "gl": "Coller un pé coa man",
-            "es": "Coger un pie con la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_foot",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 51.81,
-          "nivel": "frecuente",
-          "curriculum_order": 15
-        },
-        {
-          "id": "0_2.setembro.s1.nursery",
-          "en": "Nursery",
-          "gl": "Escola infantil",
-          "es": "Escuela infantil",
-          "tprAction": {
-            "gl": "Sinalar a porta da escola ao chegar",
-            "es": "Señalar la puerta de la escuela al llegar"
-          },
-          "category": "noun",
-          "lamina": "pal_nursery",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 33.51,
-          "nivel": "frecuente",
-          "curriculum_order": 16
+          "semantic_field": "family_home",
+          "importancia": 19.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 10
         },
         {
           "id": "3_4.setembro.s3.hug",
@@ -343,7 +217,259 @@
           "semantic_field": "movement_tpr",
           "importancia": 54.48,
           "nivel": "frecuente",
+          "curriculum_order": 11
+        },
+        {
+          "id": "3_4.febreiro.s3.bear",
+          "en": "Bear",
+          "gl": "Oso",
+          "es": "Oso",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Camiñar pesado a catro patas",
+            "es": "Caminar pesado a cuatro patas"
+          },
+          "lamina": "pal_bear",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 47.57,
+          "nivel": "complementaria",
+          "curriculum_order": 12
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Os primeiros sorrisos",
+        "es": "Las primeras sonrisas"
+      },
+      "palabras": [
+        {
+          "id": "3_4.outubro.s4.face",
+          "en": "Face",
+          "gl": "Cara",
+          "es": "Cara",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Rodear a cara coas mans",
+            "es": "Rodearse la cara con las manos"
+          },
+          "lamina": "pal_face",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 61.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 13
+        },
+        {
+          "id": "3_4.outubro.s1.eyes",
+          "en": "Eyes",
+          "gl": "Ollos",
+          "es": "Ojos",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Sinalar os ollos con suavidade",
+            "es": "Señalar los ojos con suavidad"
+          },
+          "lamina": "pal_eyes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 33.84,
+          "nivel": "prioritaria",
+          "curriculum_order": 14
+        },
+        {
+          "id": "3_4.outubro.s1.mouth",
+          "en": "Mouth",
+          "gl": "Boca",
+          "es": "Boca",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir e pechar a boca amodo",
+            "es": "Abrir y cerrar la boca despacio"
+          },
+          "lamina": "pal_mouth",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 49.54,
+          "nivel": "frecuente",
+          "curriculum_order": 15
+        },
+        {
+          "id": "3_4.abril.s3.tickle",
+          "en": "Tickle",
+          "gl": "Facer cóxegas",
+          "es": "Hacer cosquillas",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Camiñar cos dedos polo brazo facendo cóxegas",
+            "es": "Caminar con los dedos por el brazo haciendo cosquillas"
+          },
+          "lamina": "pal_tickle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 16.51,
+          "nivel": "frecuente",
+          "curriculum_order": 16
+        },
+        {
+          "id": "3_4.setembro.s1.happy",
+          "en": "Happy",
+          "gl": "Contento, contenta",
+          "es": "Contento, contenta",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Abrir os brazos cun sorriso grande",
+            "es": "Abrir los brazos con una sonrisa grande"
+          },
+          "lamina": "pal_happy",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 49.14,
+          "nivel": "frecuente",
           "curriculum_order": 17
+        }
+      ]
+    },
+    {
+      "semana": 4,
+      "tema": {
+        "gl": "Día a día na escola",
+        "es": "Día a día en la escuela"
+      },
+      "palabras": [
+        {
+          "id": "3_4.maio.s1.water",
+          "en": "Water",
+          "gl": "Auga",
+          "es": "Agua",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover as mans coma se tocasen auga",
+            "es": "Mover las manos como si tocaran agua"
+          },
+          "lamina": "auga",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 71.49,
+          "nivel": "prioritaria",
+          "curriculum_order": 18
+        },
+        {
+          "id": "3_4.setembro.s4.cup",
+          "en": "Cup",
+          "gl": "Vaso",
+          "es": "Vaso",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Beber dun vaso imaxinario a pequenos grolos",
+            "es": "Beber de un vaso imaginario a pequeños sorbos"
+          },
+          "lamina": "pal_cup",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 68.62,
+          "nivel": "prioritaria",
+          "curriculum_order": 19
+        },
+        {
+          "id": "3_4.novembro.s1.dry",
+          "en": "Dry",
+          "gl": "Seco, seca",
+          "es": "Seco, seca",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Esfarelar unha folla seca imaxinaria entre as mans",
+            "es": "Desmenuzar una hoja seca imaginaria entre las manos"
+          },
+          "lamina": "pal_dry",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 65.26,
+          "nivel": "prioritaria",
+          "curriculum_order": 20
+        },
+        {
+          "id": "3_4.xaneiro.s2.wet",
+          "en": "Wet",
+          "gl": "Mollado, mollada",
+          "es": "Mojado, mojada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sacudir as mans coma se estivesen molladas",
+            "es": "Sacudir las manos como si estuvieran mojadas"
+          },
+          "lamina": "pal_wet",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 64.63,
+          "nivel": "prioritaria",
+          "curriculum_order": 21
+        },
+        {
+          "id": "3_4.xaneiro.s2.drip",
+          "en": "Drip",
+          "gl": "Pingar",
+          "es": "Gotear",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Tocar o chan cos dedos: pin, pin, pin",
+            "es": "Tocar el suelo con los dedos: plin, plin, plin"
+          },
+          "lamina": "pal_drip",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 32.89,
+          "nivel": "frecuente",
+          "curriculum_order": 22
+        },
+        {
+          "id": "3_4.maio.s1.towel",
+          "en": "Towel",
+          "gl": "Toalla",
+          "es": "Toalla",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Secar as mans cunha toalla imaxinaria",
+            "es": "Secarse las manos con una toalla imaginaria"
+          },
+          "lamina": "toalla",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 53.43,
+          "nivel": "frecuente",
+          "curriculum_order": 23
+        },
+        {
+          "id": "0_2.outubro.s4.foot",
+          "en": "Foot",
+          "gl": "Pé",
+          "es": "Pie",
+          "tprAction": {
+            "gl": "Coller un pé coa man",
+            "es": "Coger un pie con la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_foot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 51.81,
+          "nivel": "frecuente",
+          "curriculum_order": 24
         }
       ]
     }

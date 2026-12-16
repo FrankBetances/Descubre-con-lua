@@ -958,24 +958,6 @@
           "curriculum_order": 620
         },
         {
-          "id": "5_6.xaneiro.s2.sail-across-the-ocean",
-          "en": "Sail across the ocean",
-          "gl": "Cruzar o océano",
-          "es": "Cruzar el océano",
-          "tprAction": {
-            "gl": "Remar e mirar lonxe",
-            "es": "Remar y mirar lejos"
-          },
-          "category": "verb",
-          "lamina": "pal_sail_across_the_ocean",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 15.28,
-          "nivel": "complementaria",
-          "curriculum_order": 621
-        },
-        {
           "id": "3_4.febreiro.s2.plough",
           "en": "Plough",
           "gl": "Arar",
@@ -991,7 +973,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 622
+          "curriculum_order": 621
         },
         {
           "id": "0_2.febreiro.s2.whirl",
@@ -1009,7 +991,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 623
+          "curriculum_order": 622
         },
         {
           "id": "2_3.outubro.s2.swirl",
@@ -1027,7 +1009,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 624
+          "curriculum_order": 623
         },
         {
           "id": "4_5.xaneiro.s4.knead",
@@ -1045,7 +1027,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 625
+          "curriculum_order": 624
         },
         {
           "id": "5_6.decembro.s4.traditional",
@@ -1062,7 +1044,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 13.74,
           "nivel": "complementaria",
-          "curriculum_order": 626
+          "curriculum_order": 625
         },
         {
           "id": "0_2.marzo.s2.sugary",
@@ -1080,7 +1062,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 627
+          "curriculum_order": 626
         },
         {
           "id": "3_4.outubro.s4.floppy",
@@ -1098,7 +1080,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 628
+          "curriculum_order": 627
         },
         {
           "id": "4_5.abril.s2.soaring",
@@ -1116,7 +1098,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 629
+          "curriculum_order": 628
         },
         {
           "id": "5_6.setembro.s2.determined",
@@ -1133,7 +1115,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 630
+          "curriculum_order": 629
         },
         {
           "id": "2_3.xuno.s1.boats-on-the-water",
@@ -1151,7 +1133,7 @@
           "semantic_field": "food_table",
           "importancia": 35.91,
           "nivel": "complementaria",
-          "curriculum_order": 631
+          "curriculum_order": 630
         },
         {
           "id": "2_3.xaneiro.s4.bye-bye-boat",
@@ -1169,7 +1151,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 35.88,
           "nivel": "complementaria",
-          "curriculum_order": 632
+          "curriculum_order": 631
         },
         {
           "id": "3_4.febreiro.s4.who-am-i",
@@ -1186,7 +1168,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 30.95,
           "nivel": "complementaria",
-          "curriculum_order": 633
+          "curriculum_order": 632
         },
         {
           "id": "4_5.outubro.s1.when-the-drum-stops-freeze",
@@ -1204,7 +1186,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 25.4,
           "nivel": "complementaria",
-          "curriculum_order": 634
+          "curriculum_order": 633
         },
         {
           "id": "5_6.xaneiro.s2.was-vigo-always-big",
@@ -1221,7 +1203,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.17,
           "nivel": "complementaria",
-          "curriculum_order": 635
+          "curriculum_order": 634
         },
         {
           "id": "5_6.xaneiro.s2.before-people-travelled-by-boat",
@@ -1238,7 +1220,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.15,
           "nivel": "complementaria",
-          "curriculum_order": 636
+          "curriculum_order": 635
         },
         {
           "id": "4_5.maio.s2.which-boat-is-faster",
@@ -1255,7 +1237,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 22.18,
           "nivel": "complementaria",
-          "curriculum_order": 637
+          "curriculum_order": 636
         },
         {
           "id": "5_6.xaneiro.s2.vigo-was-small-but-now-it-is-big",
@@ -1272,7 +1254,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.79,
           "nivel": "complementaria",
-          "curriculum_order": 638
+          "curriculum_order": 637
         },
         {
           "id": "2_3.xuno.s1.all-aboard-the-boat",
@@ -1290,7 +1272,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 19.87,
           "nivel": "complementaria",
-          "curriculum_order": 639
+          "curriculum_order": 638
         },
         {
           "id": "2_3.xuno.s1.row-row-row-your-boat",
@@ -1307,7 +1289,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "complementaria",
-          "curriculum_order": 640
+          "curriculum_order": 639
         },
         {
           "id": "4_5.maio.s1.does-it-float-or-sink",
@@ -1324,7 +1306,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "complementaria",
-          "curriculum_order": 641
+          "curriculum_order": 640
         },
         {
           "id": "3_4.abril.s2.slowly-slowly",
@@ -1341,7 +1323,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "complementaria",
-          "curriculum_order": 642
+          "curriculum_order": 641
         },
         {
           "id": "4_5.xaneiro.s4.what-do-you-want-to-be",
@@ -1358,7 +1340,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "complementaria",
-          "curriculum_order": 643
+          "curriculum_order": 642
         }
       ]
     },
@@ -1385,7 +1367,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 644
+          "curriculum_order": 643
         },
         {
           "id": "0_2.marzo.s3.ball-to-baby",
@@ -1403,7 +1385,7 @@
           "semantic_field": "family_home",
           "importancia": 40.6,
           "nivel": "frecuente",
-          "curriculum_order": 645
+          "curriculum_order": 644
         },
         {
           "id": "4_5.febreiro.s1.stage",
@@ -1421,7 +1403,7 @@
           "semantic_field": "music_art",
           "importancia": 34.92,
           "nivel": "complementaria",
-          "curriculum_order": 646,
+          "curriculum_order": 645,
           "volve": "curso_4_5"
         },
         {
@@ -1440,7 +1422,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.48,
           "nivel": "complementaria",
-          "curriculum_order": 647,
+          "curriculum_order": 646,
           "volve": "curso_4_5"
         },
         {
@@ -1459,7 +1441,7 @@
           "semantic_field": "everyday_world",
           "importancia": 19.34,
           "nivel": "complementaria",
-          "curriculum_order": 648
+          "curriculum_order": 647
         },
         {
           "id": "2_3.setembro.s4.classmate",
@@ -1477,7 +1459,7 @@
           "semantic_field": "everyday_world",
           "importancia": 15.0,
           "nivel": "complementaria",
-          "curriculum_order": 649
+          "curriculum_order": 648
         },
         {
           "id": "2_3.febreiro.s1.kangaroo",
@@ -1495,7 +1477,7 @@
           "semantic_field": "everyday_world",
           "importancia": 13.01,
           "nivel": "complementaria",
-          "curriculum_order": 650
+          "curriculum_order": 649
         },
         {
           "id": "5_6.xaneiro.s3.birthday",
@@ -1513,7 +1495,7 @@
           "semantic_field": "everyday_world",
           "importancia": 13.01,
           "nivel": "complementaria",
-          "curriculum_order": 651
+          "curriculum_order": 650
         },
         {
           "id": "3_4.maio.s1.nails",
@@ -1531,7 +1513,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 652
+          "curriculum_order": 651
         },
         {
           "id": "4_5.marzo.s1.blindfold",
@@ -1549,7 +1531,7 @@
           "semantic_field": "everyday_world",
           "importancia": 10.07,
           "nivel": "complementaria",
-          "curriculum_order": 653
+          "curriculum_order": 652
         },
         {
           "id": "0_2.marzo.s4.watermelon",
@@ -1567,7 +1549,7 @@
           "semantic_field": "music_art",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 654
+          "curriculum_order": 653
         },
         {
           "id": "5_6.abril.s2.diver",
@@ -1585,7 +1567,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 655
+          "curriculum_order": 654
         },
         {
           "id": "5_6.xaneiro.s3.childhood",
@@ -1602,7 +1584,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 656
+          "curriculum_order": 655
         },
         {
           "id": "3_4.decembro.s2.unwrap",
@@ -1620,7 +1602,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 657
+          "curriculum_order": 656
         },
         {
           "id": "3_4.xuno.s2.sunbathe",
@@ -1638,7 +1620,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 658
+          "curriculum_order": 657
         },
         {
           "id": "4_5.marzo.s1.savour",
@@ -1656,7 +1638,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 659
+          "curriculum_order": 658
         },
         {
           "id": "4_5.xuno.s2.browse",
@@ -1674,7 +1656,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 660
+          "curriculum_order": 659
         },
         {
           "id": "4_5.decembro.s1.frozen-solid",
@@ -1692,7 +1674,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.72,
           "nivel": "complementaria",
-          "curriculum_order": 661,
+          "curriculum_order": 660,
           "volve": "curso_4_5"
         },
         {
@@ -1711,7 +1693,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.72,
           "nivel": "complementaria",
-          "curriculum_order": 662,
+          "curriculum_order": 661,
           "volve": "curso_4_5"
         },
         {
@@ -1730,7 +1712,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 16.05,
           "nivel": "complementaria",
-          "curriculum_order": 663
+          "curriculum_order": 662
         },
         {
           "id": "5_6.xaneiro.s3.oldest",
@@ -1747,7 +1729,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 664
+          "curriculum_order": 663
         },
         {
           "id": "0_2.febreiro.s3.surprising",
@@ -1764,7 +1746,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 665
+          "curriculum_order": 664
         },
         {
           "id": "0_2.novembro.s3.nutty",
@@ -1782,7 +1764,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 666
+          "curriculum_order": 665
         },
         {
           "id": "2_3.abril.s3.restful",
@@ -1799,7 +1781,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 667
+          "curriculum_order": 666
         },
         {
           "id": "2_3.outubro.s3.sporty",
@@ -1816,7 +1798,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 668
+          "curriculum_order": 667
         },
         {
           "id": "4_5.decembro.s1.melty",
@@ -1833,7 +1815,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 669
+          "curriculum_order": 668
         },
         {
           "id": "5_6.xaneiro.s3.younger",
@@ -1850,7 +1832,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 670
+          "curriculum_order": 669
         },
         {
           "id": "0_2.outubro.s4.how-big-is-baby",
@@ -1867,7 +1849,7 @@
           "semantic_field": "family_home",
           "importancia": 34.86,
           "nivel": "complementaria",
-          "curriculum_order": 671
+          "curriculum_order": 670
         },
         {
           "id": "3_4.marzo.s1.what-colour-is-it",
@@ -1884,7 +1866,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 27.81,
           "nivel": "complementaria",
-          "curriculum_order": 672
+          "curriculum_order": 671
         },
         {
           "id": "0_2.setembro.s2.with-grandma",
@@ -1901,7 +1883,7 @@
           "semantic_field": "family_home",
           "importancia": 25.65,
           "nivel": "complementaria",
-          "curriculum_order": 673
+          "curriculum_order": 672
         },
         {
           "id": "4_5.marzo.s2.which-is-the-biggest",
@@ -1918,7 +1900,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.58,
           "nivel": "complementaria",
-          "curriculum_order": 674
+          "curriculum_order": 673
         },
         {
           "id": "5_6.xaneiro.s3.when-i-was-a-baby-i-couldn-t-walk",
@@ -1936,7 +1918,7 @@
           "semantic_field": "family_home",
           "importancia": 22.28,
           "nivel": "complementaria",
-          "curriculum_order": 675
+          "curriculum_order": 674
         },
         {
           "id": "4_5.decembro.s1.what-will-happen-if-it-gets-warm",
@@ -1953,7 +1935,7 @@
           "semantic_field": "daily_routines",
           "importancia": 20.79,
           "nivel": "complementaria",
-          "curriculum_order": 676
+          "curriculum_order": 675
         },
         {
           "id": "5_6.decembro.s4.this-card-is-for-my-grandma",
@@ -1971,7 +1953,7 @@
           "semantic_field": "family_home",
           "importancia": 18.34,
           "nivel": "complementaria",
-          "curriculum_order": 677
+          "curriculum_order": 676
         },
         {
           "id": "5_6.xaneiro.s3.my-grandma-is-older-than-my-mum",
@@ -1988,7 +1970,7 @@
           "semantic_field": "family_home",
           "importancia": 18.34,
           "nivel": "complementaria",
-          "curriculum_order": 678
+          "curriculum_order": 677
         },
         {
           "id": "2_3.abril.s3.quietly-quietly",
@@ -2005,7 +1987,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "complementaria",
-          "curriculum_order": 679
+          "curriculum_order": 678
         }
       ]
     },
@@ -2032,7 +2014,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.04,
           "nivel": "complementaria",
-          "curriculum_order": 680,
+          "curriculum_order": 679,
           "volve": "curso_4_5"
         },
         {
@@ -2051,7 +2033,7 @@
           "semantic_field": "everyday_world",
           "importancia": 18.42,
           "nivel": "complementaria",
-          "curriculum_order": 681
+          "curriculum_order": 680
         },
         {
           "id": "5_6.xaneiro.s4.ending",
@@ -2068,7 +2050,7 @@
           "semantic_field": "everyday_world",
           "importancia": 16.51,
           "nivel": "complementaria",
-          "curriculum_order": 682
+          "curriculum_order": 681
         },
         {
           "id": "2_3.marzo.s1.rectangle",
@@ -2086,7 +2068,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 15.67,
           "nivel": "complementaria",
-          "curriculum_order": 683
+          "curriculum_order": 682
         },
         {
           "id": "5_6.xaneiro.s4.beginning",
@@ -2104,7 +2086,7 @@
           "semantic_field": "everyday_world",
           "importancia": 15.54,
           "nivel": "complementaria",
-          "curriculum_order": 684
+          "curriculum_order": 683
         },
         {
           "id": "4_5.marzo.s3.peas",
@@ -2122,7 +2104,7 @@
           "semantic_field": "everyday_world",
           "importancia": 13.01,
           "nivel": "complementaria",
-          "curriculum_order": 685
+          "curriculum_order": 684
         },
         {
           "id": "0_2.abril.s4.knuckles",
@@ -2140,7 +2122,7 @@
           "semantic_field": "everyday_world",
           "importancia": 11.21,
           "nivel": "complementaria",
-          "curriculum_order": 686
+          "curriculum_order": 685
         },
         {
           "id": "0_2.novembro.s1.moss",
@@ -2158,7 +2140,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 687
+          "curriculum_order": 686
         },
         {
           "id": "0_2.outubro.s4.gums",
@@ -2176,7 +2158,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 688
+          "curriculum_order": 687
         },
         {
           "id": "4_5.novembro.s3.centipede",
@@ -2194,7 +2176,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 689
+          "curriculum_order": 688
         },
         {
           "id": "5_6.xaneiro.s4.storyboard",
@@ -2212,7 +2194,7 @@
           "semantic_field": "music_art",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 690
+          "curriculum_order": 689
         },
         {
           "id": "3_4.febreiro.s2.peck",
@@ -2230,7 +2212,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 691
+          "curriculum_order": 690
         },
         {
           "id": "0_2.marzo.s2.mash",
@@ -2248,7 +2230,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 692
+          "curriculum_order": 691
         },
         {
           "id": "2_3.febreiro.s1.prowl",
@@ -2266,7 +2248,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 693
+          "curriculum_order": 692
         },
         {
           "id": "3_4.decembro.s3.snore",
@@ -2284,7 +2266,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 694
+          "curriculum_order": 693
         },
         {
           "id": "4_5.abril.s2.hover",
@@ -2302,7 +2284,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 695
+          "curriculum_order": 694
         },
         {
           "id": "4_5.abril.s3.deep-blue",
@@ -2320,7 +2302,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 25.62,
           "nivel": "complementaria",
-          "curriculum_order": 696,
+          "curriculum_order": 695,
           "volve": "curso_4_5"
         },
         {
@@ -2339,7 +2321,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.72,
           "nivel": "complementaria",
-          "curriculum_order": 697,
+          "curriculum_order": 696,
           "volve": "curso_4_5"
         },
         {
@@ -2357,7 +2339,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 15.0,
           "nivel": "complementaria",
-          "curriculum_order": 698
+          "curriculum_order": 697
         },
         {
           "id": "3_4.decembro.s2.golden",
@@ -2375,7 +2357,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 699
+          "curriculum_order": 698
         },
         {
           "id": "3_4.maio.s2.ticklish",
@@ -2393,7 +2375,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 700
+          "curriculum_order": 699
         },
         {
           "id": "0_2.decembro.s4.jolly",
@@ -2411,7 +2393,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 701
+          "curriculum_order": 700
         },
         {
           "id": "2_3.outubro.s4.groovy",
@@ -2428,7 +2410,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 702
+          "curriculum_order": 701
         },
         {
           "id": "4_5.decembro.s3.dazzling",
@@ -2446,7 +2428,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 703
+          "curriculum_order": 702
         },
         {
           "id": "4_5.xuno.s2.memorable",
@@ -2463,7 +2445,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 704
+          "curriculum_order": 703
         },
         {
           "id": "5_6.febreiro.s3.loudest",
@@ -2480,7 +2462,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 705
+          "curriculum_order": 704
         },
         {
           "id": "5_6.xaneiro.s4.exciting",
@@ -2497,7 +2479,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 706
+          "curriculum_order": 705
         },
         {
           "id": "3_4.marzo.s4.with-the-drum",
@@ -2515,7 +2497,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 32.85,
           "nivel": "complementaria",
-          "curriculum_order": 707
+          "curriculum_order": 706
         },
         {
           "id": "2_3.decembro.s4.blanket-and-a-book",
@@ -2533,7 +2515,7 @@
           "semantic_field": "daily_routines",
           "importancia": 30.02,
           "nivel": "complementaria",
-          "curriculum_order": 708
+          "curriculum_order": 707
         },
         {
           "id": "2_3.novembro.s2.with-the-wind",
@@ -2551,7 +2533,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.43,
           "nivel": "complementaria",
-          "curriculum_order": 709
+          "curriculum_order": 708
         },
         {
           "id": "2_3.febreiro.s1.hop-like-a-kangaroo",
@@ -2569,7 +2551,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.39,
           "nivel": "complementaria",
-          "curriculum_order": 710
+          "curriculum_order": 709
         },
         {
           "id": "5_6.outubro.s4.first-pyjamas-then-teeth-then-a-story",
@@ -2586,7 +2568,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.15,
           "nivel": "complementaria",
-          "curriculum_order": 711
+          "curriculum_order": 710
         },
         {
           "id": "4_5.decembro.s1.it-melts-because-it-s-warm",
@@ -2603,7 +2585,7 @@
           "semantic_field": "daily_routines",
           "importancia": 20.79,
           "nivel": "complementaria",
-          "curriculum_order": 712
+          "curriculum_order": 711
         },
         {
           "id": "5_6.xaneiro.s4.they-lived-happily-ever-after",
@@ -2620,7 +2602,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 19.51,
           "nivel": "complementaria",
-          "curriculum_order": 713
+          "curriculum_order": 712
         },
         {
           "id": "4_5.febreiro.s1.if-you-are-the-king-walk-slowly",
@@ -2637,7 +2619,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.34,
           "nivel": "complementaria",
-          "curriculum_order": 714
+          "curriculum_order": 713
         },
         {
           "id": "5_6.xaneiro.s4.how-does-the-story-begin",
@@ -2654,7 +2636,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "complementaria",
-          "curriculum_order": 715
+          "curriculum_order": 714
         }
       ]
     }

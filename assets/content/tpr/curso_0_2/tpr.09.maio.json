@@ -13,22 +13,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s2.cow",
-          "en": "Cow",
-          "gl": "Vaca",
-          "es": "Vaca",
+          "id": "3_4.maio.s2.bath",
+          "en": "Bath",
+          "gl": "Baño",
+          "es": "Baño",
           "category": "noun",
           "tprAction": {
-            "gl": "Facer cornos pequenos cos índices e camiñar amodo",
-            "es": "Hacer cuernos pequeños con los índices y caminar despacio"
+            "gl": "Sentar no chan e mover as mans coma na auga",
+            "es": "Sentarse en el suelo y mover las manos como en el agua"
           },
-          "lamina": "pal_pal_cow",
+          "lamina": "pal_bath",
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 40.42,
+          "semantic_field": "daily_routines",
+          "importancia": 53.77,
           "nivel": "frecuente",
-          "curriculum_order": 124
+          "curriculum_order": 152
         },
         {
           "id": "0_2.setembro.s1.coo",
@@ -45,7 +45,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 14.4,
           "nivel": "complementaria",
-          "curriculum_order": 125
+          "curriculum_order": 153
         }
       ]
     },
@@ -54,51 +54,6 @@
       "tema": {
         "gl": "O baño agarimoso",
         "es": "El baño cariñoso"
-      },
-      "palabras": [
-        {
-          "id": "3_4.outubro.s1.head",
-          "en": "Head",
-          "gl": "Cabeza",
-          "es": "Cabeza",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar a cabeza coas dúas mans",
-            "es": "Tocar la cabeza con las dos manos"
-          },
-          "lamina": "cabeza",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 63.41,
-          "nivel": "prioritaria",
-          "curriculum_order": 126
-        },
-        {
-          "id": "3_4.decembro.s2.bell",
-          "en": "Bell",
-          "gl": "Campá",
-          "es": "Campana",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover o puño dun lado a outro coma unha campá",
-            "es": "Mover el puño de un lado a otro como una campana"
-          },
-          "lamina": "pal_bell",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 49.45,
-          "nivel": "frecuente",
-          "curriculum_order": 127
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Mans limpas",
-        "es": "Manos limpias"
       },
       "palabras": [
         {
@@ -117,7 +72,52 @@
           "semantic_field": "daily_routines",
           "importancia": 55.11,
           "nivel": "frecuente",
-          "curriculum_order": 128
+          "curriculum_order": 154
+        },
+        {
+          "id": "0_2.setembro.s1.cradle",
+          "en": "Cradle",
+          "gl": "Arrolar",
+          "es": "Acunar",
+          "tprAction": {
+            "gl": "Arrolar o bebé nos brazos",
+            "es": "Acunar al bebé en los brazos"
+          },
+          "category": "verb",
+          "lamina": "pal_cradle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 24.26,
+          "nivel": "complementaria",
+          "curriculum_order": 155
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Mans limpas",
+        "es": "Manos limpias"
+      },
+      "palabras": [
+        {
+          "id": "2_3.maio.s1.soap-pump",
+          "en": "Bubbles",
+          "gl": "Burbullas",
+          "es": "Burbujas",
+          "tprAction": {
+            "gl": "Sinala ou colle o que nomeas: burbullas.",
+            "es": "Señala o coge lo que nombras: burbujas."
+          },
+          "category": "noun",
+          "lamina": "pal_bubbles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.82,
+          "nivel": "frecuente",
+          "curriculum_order": 156
         },
         {
           "id": "2_3.xaneiro.s2.honk",
@@ -135,7 +135,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 129
+          "curriculum_order": 157
         }
       ]
     },
@@ -146,6 +146,24 @@
         "es": "Burbujas"
       },
       "palabras": [
+        {
+          "id": "3_4.outubro.s4.heart",
+          "en": "Heart",
+          "gl": "Corazón",
+          "es": "Corazón",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pousar a man no corazón e sentir o latexo",
+            "es": "Poner la mano en el corazón y sentir el latido"
+          },
+          "lamina": "pal_heart",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 59.69,
+          "nivel": "frecuente",
+          "curriculum_order": 158
+        },
         {
           "id": "2_3.abril.s4.chirp",
           "en": "Chirp",
@@ -162,25 +180,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 15.67,
           "nivel": "complementaria",
-          "curriculum_order": 130
-        },
-        {
-          "id": "0_2.xuno.s3.nap",
-          "en": "Nap",
-          "gl": "Botar a sesta",
-          "es": "Echar la siesta",
-          "tprAction": {
-            "gl": "Pousar a cabeza nas mans",
-            "es": "Apoyar la cabeza en las manos"
-          },
-          "category": "verb",
-          "lamina": "pal_nap",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 23.42,
-          "nivel": "complementaria",
-          "curriculum_order": 131
+          "curriculum_order": 159
         }
       ]
     }

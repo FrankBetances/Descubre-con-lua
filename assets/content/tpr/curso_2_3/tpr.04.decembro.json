@@ -28,7 +28,7 @@
           "semantic_field": "nature_matter",
           "importancia": 27.94,
           "nivel": "prioritaria",
-          "curriculum_order": 136
+          "curriculum_order": 125
         },
         {
           "id": "3_4.decembro.s2.silver",
@@ -46,7 +46,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 40.73,
           "nivel": "complementaria",
-          "curriculum_order": 137
+          "curriculum_order": 126
         },
         {
           "id": "3_4.xuno.s3.bumpy",
@@ -64,7 +64,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.48,
           "nivel": "complementaria",
-          "curriculum_order": 138
+          "curriculum_order": 127
         },
         {
           "id": "3_4.febreiro.s1.fluffy",
@@ -82,7 +82,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 19.61,
           "nivel": "complementaria",
-          "curriculum_order": 139
+          "curriculum_order": 128
         }
       ]
     },
@@ -93,6 +93,24 @@
         "es": "Nubes y lluvia"
       },
       "palabras": [
+        {
+          "id": "3_4.xaneiro.s2.grey",
+          "en": "Grey",
+          "gl": "Gris",
+          "es": "Gris",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo gris na aula",
+            "es": "Señalar algo gris en el aula"
+          },
+          "lamina": "pal_grey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 42.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 129
+        },
         {
           "id": "3_4.xaneiro.s2.umbrella",
           "en": "Umbrella",
@@ -109,25 +127,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 27.41,
           "nivel": "frecuente",
-          "curriculum_order": 140
-        },
-        {
-          "id": "3_4.xaneiro.s2.grey",
-          "en": "Grey",
-          "gl": "Gris",
-          "es": "Gris",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo gris na aula",
-            "es": "Señalar algo gris en el aula"
-          },
-          "lamina": "pal_grey",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 42.75,
-          "nivel": "frecuente",
-          "curriculum_order": 141
+          "curriculum_order": 130
         },
         {
           "id": "2_3.decembro.s2.pour-down",
@@ -146,7 +146,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 33.22,
           "nivel": "complementaria",
-          "curriculum_order": 142
+          "curriculum_order": 131
         },
         {
           "id": "3_4.maio.s4.story",
@@ -164,7 +164,7 @@
           "semantic_field": "music_art",
           "importancia": 53.13,
           "nivel": "complementaria",
-          "curriculum_order": 143
+          "curriculum_order": 132
         },
         {
           "id": "3_4.setembro.s4.sing",
@@ -182,7 +182,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 44.44,
           "nivel": "complementaria",
-          "curriculum_order": 144
+          "curriculum_order": 133
         }
       ]
     },
@@ -209,7 +209,7 @@
           "semantic_field": "daily_routines",
           "importancia": 28.97,
           "nivel": "frecuente",
-          "curriculum_order": 145
+          "curriculum_order": 134
         },
         {
           "id": "3_4.xaneiro.s1.scarf",
@@ -227,7 +227,7 @@
           "semantic_field": "daily_routines",
           "importancia": 26.25,
           "nivel": "frecuente",
-          "curriculum_order": 146
+          "curriculum_order": 135
         },
         {
           "id": "2_3.decembro.s3.pull-on",
@@ -245,7 +245,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 39.66,
           "nivel": "complementaria",
-          "curriculum_order": 147
+          "curriculum_order": 136
         },
         {
           "id": "4_5.xaneiro.s3.transfer",
@@ -262,7 +262,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.71,
           "nivel": "complementaria",
-          "curriculum_order": 148
+          "curriculum_order": 137
         },
         {
           "id": "3_4.setembro.s4.thirsty",
@@ -280,7 +280,7 @@
           "semantic_field": "food_table",
           "importancia": 23.42,
           "nivel": "complementaria",
-          "curriculum_order": 149
+          "curriculum_order": 138
         }
       ]
     },
@@ -306,25 +306,25 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.74,
           "nivel": "complementaria",
-          "curriculum_order": 150
+          "curriculum_order": 139
         },
         {
-          "id": "4_5.xuno.s3.receive",
-          "en": "Receive",
-          "gl": "Recibir",
-          "es": "Recibir",
+          "id": "0_2.febreiro.s3.seek",
+          "en": "Seek",
+          "gl": "Buscar",
+          "es": "Buscar",
           "tprAction": {
-            "gl": "Estender as mans e coller",
-            "es": "Extender las manos y coger"
+            "gl": "Mirar arredor buscando",
+            "es": "Mirar alrededor buscando"
           },
           "category": "verb",
-          "lamina": "pal_receive",
+          "lamina": "pal_seek",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 27.22,
+          "importancia": 26.94,
           "nivel": "complementaria",
-          "curriculum_order": 151
+          "curriculum_order": 140
         },
         {
           "id": "3_4.novembro.s4.cook",
@@ -342,7 +342,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.82,
           "nivel": "complementaria",
-          "curriculum_order": 152
+          "curriculum_order": 141
         },
         {
           "id": "0_2.febreiro.s2.bouncy",
@@ -359,7 +359,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 153
+          "curriculum_order": 142
         }
       ]
     }

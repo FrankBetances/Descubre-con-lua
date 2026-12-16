@@ -174,24 +174,6 @@
           "curriculum_order": 9
         },
         {
-          "id": "2_3.setembro.s1.bring",
-          "en": "Bring",
-          "gl": "Traer",
-          "es": "Traer",
-          "tprAction": {
-            "gl": "Traer un xoguete á alfombra",
-            "es": "Traer un juguete a la alfombra"
-          },
-          "category": "verb",
-          "lamina": "pal_bring",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 35.23,
-          "nivel": "complementaria",
-          "curriculum_order": 10
-        },
-        {
           "id": "5_6.abril.s2.surface",
           "en": "Surface",
           "gl": "Saír á superficie",
@@ -207,7 +189,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.08,
           "nivel": "complementaria",
-          "curriculum_order": 11
+          "curriculum_order": 10
         }
       ]
     },
@@ -219,22 +201,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.xuno.s1.boat",
-          "en": "Boat",
-          "gl": "Barco",
-          "es": "Barco",
-          "category": "noun",
+          "id": "3_4.setembro.s2.share",
+          "en": "Share",
+          "gl": "Compartir",
+          "es": "Compartir",
+          "category": "verb",
           "tprAction": {
-            "gl": "Balancearse sentados coma nun barco",
-            "es": "Balancearse sentados como en un barco"
+            "gl": "Partir un obxecto imaxinario e dar a metade",
+            "es": "Partir un objeto imaginario y dar la mitad"
           },
-          "lamina": "barco",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 54.57,
+          "lamina": "pal_share",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 46.29,
           "nivel": "prioritaria",
-          "curriculum_order": 12
+          "curriculum_order": 11
         },
         {
           "id": "3_4.setembro.s4.blocks",
@@ -252,25 +234,7 @@
           "semantic_field": "building_objects",
           "importancia": 38.39,
           "nivel": "frecuente",
-          "curriculum_order": 13
-        },
-        {
-          "id": "3_4.setembro.s2.share",
-          "en": "Share",
-          "gl": "Compartir",
-          "es": "Compartir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Partir un obxecto imaxinario e dar a metade",
-            "es": "Partir un objeto imaginario y dar la mitad"
-          },
-          "lamina": "pal_share",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 46.29,
-          "nivel": "frecuente",
-          "curriculum_order": 14
+          "curriculum_order": 12
         },
         {
           "id": "3_4.novembro.s1.sky",
@@ -288,7 +252,7 @@
           "semantic_field": "nature_matter",
           "importancia": 43.06,
           "nivel": "complementaria",
-          "curriculum_order": 15
+          "curriculum_order": 13
         },
         {
           "id": "4_5.abril.s4.nature",
@@ -306,7 +270,7 @@
           "semantic_field": "nature_matter",
           "importancia": 40.86,
           "nivel": "complementaria",
-          "curriculum_order": 16
+          "curriculum_order": 14
         },
         {
           "id": "2_3.setembro.s2.puzzle",
@@ -324,7 +288,7 @@
           "semantic_field": "everyday_world",
           "importancia": 36.58,
           "nivel": "complementaria",
-          "curriculum_order": 17
+          "curriculum_order": 15
         },
         {
           "id": "3_4.maio.s3.drink",
@@ -342,7 +306,7 @@
           "semantic_field": "food_table",
           "importancia": 50.77,
           "nivel": "complementaria",
-          "curriculum_order": 18
+          "curriculum_order": 16
         }
       ]
     },
@@ -369,25 +333,7 @@
           "semantic_field": "daily_routines",
           "importancia": 59.13,
           "nivel": "prioritaria",
-          "curriculum_order": 19
-        },
-        {
-          "id": "3_4.setembro.s4.teddy",
-          "en": "Teddy",
-          "gl": "Osiño de peluche",
-          "es": "Osito de peluche",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrazar un osiño imaxinario contra o peito",
-            "es": "Abrazar un osito imaginario contra el pecho"
-          },
-          "lamina": "pal_teddy",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 21.68,
-          "nivel": "frecuente",
-          "curriculum_order": 20
+          "curriculum_order": 17
         },
         {
           "id": "3_4.setembro.s2.book",
@@ -406,7 +352,7 @@
           "semantic_field": "music_art",
           "importancia": 68.28,
           "nivel": "frecuente",
-          "curriculum_order": 21
+          "curriculum_order": 18
         },
         {
           "id": "5_6.novembro.s1.weight",
@@ -424,7 +370,7 @@
           "semantic_field": "everyday_world",
           "importancia": 35.28,
           "nivel": "complementaria",
-          "curriculum_order": 22
+          "curriculum_order": 19
         },
         {
           "id": "4_5.marzo.s4.price",
@@ -441,7 +387,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.88,
           "nivel": "complementaria",
-          "curriculum_order": 23
+          "curriculum_order": 20
         },
         {
           "id": "3_4.novembro.s1.blow",
@@ -459,7 +405,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.73,
           "nivel": "complementaria",
-          "curriculum_order": 24
+          "curriculum_order": 21
         }
       ]
     },
@@ -470,24 +416,6 @@
         "es": "Amigos de la clase"
       },
       "palabras": [
-        {
-          "id": "3_4.setembro.s1.happy",
-          "en": "Happy",
-          "gl": "Contento, contenta",
-          "es": "Contento, contenta",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Abrir os brazos cun sorriso grande",
-            "es": "Abrir los brazos con una sonrisa grande"
-          },
-          "lamina": "pal_happy",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 49.14,
-          "nivel": "frecuente",
-          "curriculum_order": 25
-        },
         {
           "id": "3_4.abril.s2.plant",
           "en": "Plant",
@@ -504,7 +432,7 @@
           "semantic_field": "nature_matter",
           "importancia": 51.01,
           "nivel": "complementaria",
-          "curriculum_order": 26
+          "curriculum_order": 22
         },
         {
           "id": "3_4.maio.s4.word",
@@ -521,7 +449,7 @@
           "semantic_field": "everyday_world",
           "importancia": 39.84,
           "nivel": "complementaria",
-          "curriculum_order": 27
+          "curriculum_order": 23
         },
         {
           "id": "0_2.setembro.s3.mobile",
@@ -539,7 +467,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.22,
           "nivel": "complementaria",
-          "curriculum_order": 28
+          "curriculum_order": 24
         },
         {
           "id": "3_4.setembro.s2.give",
@@ -557,7 +485,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 51.49,
           "nivel": "complementaria",
-          "curriculum_order": 29
+          "curriculum_order": 25
         },
         {
           "id": "3_4.abril.s4.balance",
@@ -575,7 +503,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 50.64,
           "nivel": "complementaria",
-          "curriculum_order": 30
+          "curriculum_order": 26
         },
         {
           "id": "3_4.novembro.s2.hide",
@@ -593,7 +521,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 45.73,
           "nivel": "complementaria",
-          "curriculum_order": 31
+          "curriculum_order": 27
         },
         {
           "id": "3_4.abril.s4.race",
@@ -611,7 +539,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.56,
           "nivel": "complementaria",
-          "curriculum_order": 32
+          "curriculum_order": 28
         },
         {
           "id": "3_4.maio.s1.cool",
@@ -629,7 +557,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 45.37,
           "nivel": "complementaria",
-          "curriculum_order": 33
+          "curriculum_order": 29
         }
       ]
     }

@@ -13,76 +13,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s2.box",
-          "en": "Box",
-          "gl": "Caixa",
-          "es": "Caja",
+          "id": "3_4.novembro.s2.chestnut",
+          "en": "Chestnut",
+          "gl": "Castaña",
+          "es": "Castaña",
           "category": "noun",
           "tprAction": {
-            "gl": "Debuxar unha caixa no aire e abrir a tapa",
-            "es": "Dibujar una caja en el aire y abrir la tapa"
+            "gl": "Facer unha castaña coas mans pechadas",
+            "es": "Hacer una castaña con las manos cerradas"
           },
-          "lamina": "pal_box",
-          "steam_pillar": "engineering",
+          "lamina": "pal_pal_chestnut",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 68.13,
+          "semantic_field": "everyday_world",
+          "importancia": 27.94,
           "nivel": "prioritaria",
-          "curriculum_order": 38
-        },
-        {
-          "id": "3_4.setembro.s2.window",
-          "en": "Window",
-          "gl": "Fiestra",
-          "es": "Ventana",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Debuxar un cadrado no aire e mirar a través",
-            "es": "Dibujar un cuadrado en el aire y mirar a través"
-          },
-          "lamina": "pal_window",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 60.67,
-          "nivel": "prioritaria",
-          "curriculum_order": 39
-        },
-        {
-          "id": "3_4.setembro.s1.door",
-          "en": "Door",
-          "gl": "Porta",
-          "es": "Puerta",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir e pechar unha porta imaxinaria",
-            "es": "Abrir y cerrar una puerta imaginaria"
-          },
-          "lamina": "pal_door",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 58.79,
-          "nivel": "prioritaria",
-          "curriculum_order": 40
-        },
-        {
-          "id": "3_4.maio.s3.spoon",
-          "en": "Spoon",
-          "gl": "Culler",
-          "es": "Cuchara",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Suxeitar unha culler imaxinaria e amosala",
-            "es": "Sostener una cuchara imaginaria y enseñarla"
-          },
-          "lamina": "pal_pal_spoon",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 58.3,
-          "nivel": "prioritaria",
-          "curriculum_order": 41
+          "curriculum_order": 49
         },
         {
           "id": "3_4.abril.s4.stone",
@@ -100,35 +46,8 @@
           "semantic_field": "nature_matter",
           "importancia": 55.2,
           "nivel": "frecuente",
-          "curriculum_order": 42
+          "curriculum_order": 50
         },
-        {
-          "id": "3_4.setembro.s1.chair",
-          "en": "Chair",
-          "gl": "Cadeira",
-          "es": "Silla",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar a cadeira e sentar nela amodo",
-            "es": "Tocar la silla y sentarse en ella despacio"
-          },
-          "lamina": "pal_chair",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 49.06,
-          "nivel": "frecuente",
-          "curriculum_order": 43
-        }
-      ]
-    },
-    {
-      "semana": 2,
-      "tema": {
-        "gl": "As follas caen",
-        "es": "Las hojas caen"
-      },
-      "palabras": [
         {
           "id": "3_4.novembro.s2.basket",
           "en": "Basket",
@@ -145,25 +64,178 @@
           "semantic_field": "building_objects",
           "importancia": 42.26,
           "nivel": "frecuente",
-          "curriculum_order": 44
+          "curriculum_order": 51
         },
         {
-          "id": "0_2.setembro.s1.cot",
-          "en": "Cot",
-          "gl": "Berce",
-          "es": "Cuna",
+          "id": "3_4.novembro.s1.brown",
+          "en": "Brown",
+          "gl": "Marrón",
+          "es": "Marrón",
+          "category": "adjective",
           "tprAction": {
-            "gl": "Pousar o bebé no berce con coidado",
-            "es": "Dejar al bebé en la cuna con cuidado"
+            "gl": "Sinalar algo marrón na aula",
+            "es": "Señalar algo marrón en el aula"
           },
+          "lamina": "pal_brown",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 55.76,
+          "nivel": "frecuente",
+          "curriculum_order": 52
+        },
+        {
+          "id": "3_4.novembro.s2.hard",
+          "en": "Hard",
+          "gl": "Duro, dura",
+          "es": "Duro, dura",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Apertar unha castaña imaxinaria que non se esmaga",
+            "es": "Apretar una castaña imaginaria que no se aplasta"
+          },
+          "lamina": "pal_hard",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 54.53,
+          "nivel": "frecuente",
+          "curriculum_order": 53
+        },
+        {
+          "id": "3_4.setembro.s2.window",
+          "en": "Window",
+          "gl": "Fiestra",
+          "es": "Ventana",
           "category": "noun",
-          "lamina": "vocab_60",
-          "steam_pillar": "core_language",
+          "tprAction": {
+            "gl": "Debuxar un cadrado no aire e mirar a través",
+            "es": "Dibujar un cuadrado en el aire y mirar a través"
+          },
+          "lamina": "pal_window",
+          "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 21.32,
-          "nivel": "complementaria",
-          "curriculum_order": 45
+          "semantic_field": "family_home",
+          "importancia": 60.67,
+          "nivel": "frecuente",
+          "curriculum_order": 54
+        },
+        {
+          "id": "3_4.setembro.s1.door",
+          "en": "Door",
+          "gl": "Porta",
+          "es": "Puerta",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir e pechar unha porta imaxinaria",
+            "es": "Abrir y cerrar una puerta imaginaria"
+          },
+          "lamina": "pal_door",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 58.79,
+          "nivel": "frecuente",
+          "curriculum_order": 55
+        },
+        {
+          "id": "3_4.maio.s3.spoon",
+          "en": "Spoon",
+          "gl": "Culler",
+          "es": "Cuchara",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Suxeitar unha culler imaxinaria e amosala",
+            "es": "Sostener una cuchara imaginaria y enseñarla"
+          },
+          "lamina": "pal_pal_spoon",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 58.3,
+          "nivel": "frecuente",
+          "curriculum_order": 56
+        }
+      ]
+    },
+    {
+      "semana": 2,
+      "tema": {
+        "gl": "As follas caen",
+        "es": "Las hojas caen"
+      },
+      "palabras": [
+        {
+          "id": "3_4.novembro.s1.leaf",
+          "en": "Leaf",
+          "gl": "Folla",
+          "es": "Hoja",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Baixar as mans abaneando coma unha folla",
+            "es": "Bajar las manos balanceándolas como una hoja"
+          },
+          "lamina": "pal_leaf",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 51.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 57
+        },
+        {
+          "id": "3_4.outubro.s1.down",
+          "en": "Down",
+          "gl": "Abaixo",
+          "es": "Abajo",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Agacharse ata tocar o chan",
+            "es": "Agacharse hasta tocar el suelo"
+          },
+          "lamina": "pal_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 74.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 58
+        },
+        {
+          "id": "3_4.novembro.s1.tree",
+          "en": "Tree",
+          "gl": "Árbore",
+          "es": "Árbol",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñerse de pé cos brazos abertos coma pólas",
+            "es": "Ponerse de pie con los brazos abiertos como ramas"
+          },
+          "lamina": "pal_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 55.55,
+          "nivel": "frecuente",
+          "curriculum_order": 59
+        },
+        {
+          "id": "3_4.novembro.s1.wind",
+          "en": "Wind",
+          "gl": "Vento",
+          "es": "Viento",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Soprar e mover os brazos dun lado a outro",
+            "es": "Soplar y mover los brazos de un lado a otro"
+          },
+          "lamina": "pal_wind",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 54.59,
+          "nivel": "frecuente",
+          "curriculum_order": 60
         }
       ]
     },
@@ -175,40 +247,76 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s3.rock",
-          "en": "Rock",
-          "gl": "Arrolar",
-          "es": "Mecer",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Balancearse amodo dun lado a outro",
-            "es": "Balancearse despacio de un lado a otro"
-          },
-          "lamina": "pal_rock",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 61.59,
-          "nivel": "prioritaria",
-          "curriculum_order": 46
-        },
-        {
-          "id": "3_4.marzo.s1.red",
-          "en": "Red",
-          "gl": "Vermello, vermella",
-          "es": "Rojo, roja",
+          "id": "3_4.decembro.s1.warm",
+          "en": "Warm",
+          "gl": "Quentiño, quentiña",
+          "es": "Calentito, calentita",
           "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar algo vermello na aula",
-            "es": "Señalar algo rojo en el aula"
+            "gl": "Soprar nas mans e pousalas nas meixelas",
+            "es": "Soplarse en las manos y ponerlas en las mejillas"
           },
-          "lamina": "vermello",
-          "steam_pillar": "arts",
+          "lamina": "quente",
+          "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 70.09,
+          "semantic_field": "daily_routines",
+          "importancia": 65.82,
           "nivel": "prioritaria",
-          "curriculum_order": 47
+          "curriculum_order": 61
+        },
+        {
+          "id": "3_4.novembro.s2.hot",
+          "en": "Hot",
+          "gl": "Quente",
+          "es": "Caliente",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Soprar os dedos coma se queimasen un pouco",
+            "es": "Soplarse los dedos como si quemaran un poco"
+          },
+          "lamina": "pal_hot",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 57.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 62
+        },
+        {
+          "id": "0_2.novembro.s3.fire",
+          "en": "Fire",
+          "gl": "Lume",
+          "es": "Fuego",
+          "tprAction": {
+            "gl": "Sinalar o lume de lonxe",
+            "es": "Señalar el fuego de lejos"
+          },
+          "category": "noun",
+          "lamina": "pal_fire",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 50.18,
+          "nivel": "frecuente",
+          "curriculum_order": 63
+        },
+        {
+          "id": "3_4.decembro.s1.cold",
+          "en": "Cold",
+          "gl": "Frío, fría",
+          "es": "Frío, fría",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Fregar os brazos coas mans cruzadas",
+            "es": "Frotarse los brazos con las manos cruzadas"
+          },
+          "lamina": "pal_cold",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 56.74,
+          "nivel": "frecuente",
+          "curriculum_order": 64
         }
       ]
     },
@@ -219,6 +327,96 @@
         "es": "Manos que exploran"
       },
       "palabras": [
+        {
+          "id": "3_4.setembro.s2.box",
+          "en": "Box",
+          "gl": "Caixa",
+          "es": "Caja",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar unha caixa no aire e abrir a tapa",
+            "es": "Dibujar una caja en el aire y abrir la tapa"
+          },
+          "lamina": "pal_box",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 68.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 65
+        },
+        {
+          "id": "3_4.setembro.s2.ball",
+          "en": "Ball",
+          "gl": "Pelota",
+          "es": "Pelota",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer unha bóla grande coas mans e rodala",
+            "es": "Hacer una pelota grande con las manos y hacerla rodar"
+          },
+          "lamina": "vocab_45",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 61.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 66
+        },
+        {
+          "id": "3_4.outubro.s1.big",
+          "en": "Big",
+          "gl": "Grande",
+          "es": "Grande",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Abrir os brazos facéndose xigantes",
+            "es": "Abrir los brazos haciéndose gigantes"
+          },
+          "lamina": "pal_big",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 72.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 67
+        },
+        {
+          "id": "3_4.outubro.s1.small",
+          "en": "Small",
+          "gl": "Pequeno, pequena",
+          "es": "Pequeño, pequeña",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Encollerse coma unha formiguiña",
+            "es": "Encogerse como una hormiguita"
+          },
+          "lamina": "pal_small",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 71.42,
+          "nivel": "prioritaria",
+          "curriculum_order": 68
+        },
+        {
+          "id": "3_4.marzo.s2.roll",
+          "en": "Roll",
+          "gl": "Rodar",
+          "es": "Rodar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Rodar polo chan coma unha croqueta",
+            "es": "Rodar por el suelo como una croqueta"
+          },
+          "lamina": "pal_roll",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 59.1,
+          "nivel": "frecuente",
+          "curriculum_order": 69
+        },
         {
           "id": "3_4.setembro.s3.home",
           "en": "Home",
@@ -234,26 +432,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
           "importancia": 66.52,
-          "nivel": "prioritaria",
-          "curriculum_order": 48
-        },
-        {
-          "id": "3_4.outubro.s3.back",
-          "en": "Back",
-          "gl": "Costas",
-          "es": "Espalda",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar as costas coas dúas mans por detrás",
-            "es": "Tocarse la espalda con las dos manos por detrás"
-          },
-          "lamina": "pal_back",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 64.71,
-          "nivel": "prioritaria",
-          "curriculum_order": 49
+          "nivel": "frecuente",
+          "curriculum_order": 70
         }
       ]
     }
