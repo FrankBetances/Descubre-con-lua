@@ -151,9 +151,12 @@ jobs:
       - name: Install coqui-tts (Celtia)
         if: steps.plan.outputs.do_gl == 'yes'
         run: |
-          pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          # Versiones fijas: torch 2.16 quitó torch.jit.script, que coqui usa al
+          # importar, y Celtia no arrancaba (16/12/2026). Son las de la última
+          # tanda gallega que salió bien (run 46510935139).
+          pip install torch==2.15.0 torchaudio==2.11.1 --index-url https://download.pytorch.org/whl/cpu
           # transformers 5.x removed isin_mps_friendly, which coqui still imports.
-          pip install coqui-tts "transformers<4.50"
+          pip install coqui-tts==0.26.2 "transformers<4.50"
 
       # HF_TOKEN: the proxectonos models are gated on Hugging Face. Accept the
       # model's conditions with an account, create a read token and add it as
