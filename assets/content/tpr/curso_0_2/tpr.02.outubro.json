@@ -28,7 +28,7 @@
           "semantic_field": "music_art",
           "importancia": 68.28,
           "nivel": "prioritaria",
-          "curriculum_order": 23
+          "curriculum_order": 18
         },
         {
           "id": "3_4.outubro.s1.clap",
@@ -46,7 +46,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 48.25,
           "nivel": "frecuente",
-          "curriculum_order": 24
+          "curriculum_order": 19
         },
         {
           "id": "3_4.febreiro.s3.roar",
@@ -64,7 +64,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 39.92,
           "nivel": "frecuente",
-          "curriculum_order": 25
+          "curriculum_order": 20
         },
         {
           "id": "3_4.decembro.s3.yawn",
@@ -82,7 +82,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 31.87,
           "nivel": "frecuente",
-          "curriculum_order": 26
+          "curriculum_order": 21
         },
         {
           "id": "2_3.maio.s2.swish",
@@ -100,7 +100,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 16.51,
           "nivel": "complementaria",
-          "curriculum_order": 27
+          "curriculum_order": 22
         },
         {
           "id": "0_2.xaneiro.s2.chomp",
@@ -118,7 +118,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 28
+          "curriculum_order": 23
         }
       ]
     },
@@ -145,7 +145,7 @@
           "semantic_field": "music_art",
           "importancia": 59.03,
           "nivel": "prioritaria",
-          "curriculum_order": 29
+          "curriculum_order": 24
         },
         {
           "id": "3_4.decembro.s4.pop",
@@ -163,7 +163,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 51.61,
           "nivel": "frecuente",
-          "curriculum_order": 30
+          "curriculum_order": 25
         },
         {
           "id": "3_4.xaneiro.s2.drip",
@@ -181,7 +181,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 32.89,
           "nivel": "frecuente",
-          "curriculum_order": 31
+          "curriculum_order": 26
         },
         {
           "id": "0_2.setembro.s3.giggle",
@@ -199,7 +199,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 10.07,
           "nivel": "complementaria",
-          "curriculum_order": 32
+          "curriculum_order": 27
         }
       ]
     },
@@ -226,7 +226,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 27.01,
           "nivel": "frecuente",
-          "curriculum_order": 33
+          "curriculum_order": 28
         },
         {
           "id": "0_2.xaneiro.s3.tweet",
@@ -244,7 +244,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 26.67,
           "nivel": "frecuente",
-          "curriculum_order": 34
+          "curriculum_order": 29
         },
         {
           "id": "3_4.setembro.s4.song",
@@ -262,7 +262,7 @@
           "semantic_field": "music_art",
           "importancia": 51.34,
           "nivel": "frecuente",
-          "curriculum_order": 35
+          "curriculum_order": 30
         },
         {
           "id": "0_2.xaneiro.s2.neigh",
@@ -280,7 +280,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 36
+          "curriculum_order": 31
         }
       ]
     },
@@ -307,61 +307,7 @@
           "semantic_field": "food_table",
           "importancia": 57.7,
           "nivel": "prioritaria",
-          "curriculum_order": 37
-        },
-        {
-          "id": "3_4.marzo.s1.red",
-          "en": "Red",
-          "gl": "Vermello, vermella",
-          "es": "Rojo, roja",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo vermello na aula",
-            "es": "Señalar algo rojo en el aula"
-          },
-          "lamina": "vermello",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 70.09,
-          "nivel": "prioritaria",
-          "curriculum_order": 38
-        },
-        {
-          "id": "3_4.febreiro.s3.green",
-          "en": "Green",
-          "gl": "Verde",
-          "es": "Verde",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo verde na aula",
-            "es": "Señalar algo verde en el aula"
-          },
-          "lamina": "pal_green",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 68.76,
-          "nivel": "prioritaria",
-          "curriculum_order": 39
-        },
-        {
-          "id": "3_4.xuno.s1.blue",
-          "en": "Blue",
-          "gl": "Azul",
-          "es": "Azul",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo azul na aula",
-            "es": "Señalar algo azul en el aula"
-          },
-          "lamina": "pal_blue",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 68.76,
-          "nivel": "prioritaria",
-          "curriculum_order": 40
+          "curriculum_order": 32
         },
         {
           "id": "3_4.marzo.s1.yellow",
@@ -379,7 +325,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 65.68,
           "nivel": "prioritaria",
-          "curriculum_order": 41
+          "curriculum_order": 33
         },
         {
           "id": "3_4.maio.s1.tap",
@@ -397,7 +343,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 55.81,
           "nivel": "frecuente",
-          "curriculum_order": 42
+          "curriculum_order": 34
         },
         {
           "id": "0_2.xaneiro.s4.hush",
@@ -415,7 +361,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 32.09,
           "nivel": "frecuente",
-          "curriculum_order": 43
+          "curriculum_order": 35
         },
         {
           "id": "0_2.outubro.s4.leg",
@@ -433,7 +379,7 @@
           "semantic_field": "body_care",
           "importancia": 54.29,
           "nivel": "frecuente",
-          "curriculum_order": 44
+          "curriculum_order": 36
         },
         {
           "id": "3_4.decembro.s4.cake",
@@ -451,7 +397,7 @@
           "semantic_field": "food_table",
           "importancia": 44.5,
           "nivel": "frecuente",
-          "curriculum_order": 45
+          "curriculum_order": 37
         }
       ]
     }

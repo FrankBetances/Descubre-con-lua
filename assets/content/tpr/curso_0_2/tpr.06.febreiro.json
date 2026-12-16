@@ -28,7 +28,7 @@
           "semantic_field": "daily_routines",
           "importancia": 71.17,
           "nivel": "prioritaria",
-          "curriculum_order": 88
+          "curriculum_order": 82
         },
         {
           "id": "3_4.setembro.s2.table",
@@ -46,7 +46,7 @@
           "semantic_field": "food_table",
           "importancia": 59.82,
           "nivel": "prioritaria",
-          "curriculum_order": 89
+          "curriculum_order": 83
         },
         {
           "id": "3_4.marzo.s3.apple",
@@ -64,7 +64,7 @@
           "semantic_field": "food_table",
           "importancia": 59.17,
           "nivel": "prioritaria",
-          "curriculum_order": 90
+          "curriculum_order": 84
         },
         {
           "id": "3_4.outubro.s1.nose",
@@ -82,7 +82,7 @@
           "semantic_field": "body_care",
           "importancia": 53.24,
           "nivel": "prioritaria",
-          "curriculum_order": 91
+          "curriculum_order": 85
         },
         {
           "id": "3_4.abril.s1.sun",
@@ -100,7 +100,7 @@
           "semantic_field": "nature_matter",
           "importancia": 56.39,
           "nivel": "frecuente",
-          "curriculum_order": 92
+          "curriculum_order": 86
         }
       ]
     },
@@ -127,7 +127,7 @@
           "semantic_field": "daily_routines",
           "importancia": 53.77,
           "nivel": "frecuente",
-          "curriculum_order": 93
+          "curriculum_order": 87
         },
         {
           "id": "3_4.febreiro.s1.bird",
@@ -145,7 +145,7 @@
           "semantic_field": "nature_matter",
           "importancia": 50.59,
           "nivel": "frecuente",
-          "curriculum_order": 94
+          "curriculum_order": 88
         },
         {
           "id": "3_4.outubro.s1.mouth",
@@ -163,7 +163,7 @@
           "semantic_field": "body_care",
           "importancia": 49.54,
           "nivel": "frecuente",
-          "curriculum_order": 95
+          "curriculum_order": 89
         },
         {
           "id": "3_4.abril.s2.flower",
@@ -181,7 +181,7 @@
           "semantic_field": "nature_matter",
           "importancia": 48.84,
           "nivel": "frecuente",
-          "curriculum_order": 96
+          "curriculum_order": 90
         },
         {
           "id": "3_4.outubro.s1.ears",
@@ -199,7 +199,7 @@
           "semantic_field": "body_care",
           "importancia": 29.99,
           "nivel": "frecuente",
-          "curriculum_order": 97
+          "curriculum_order": 91
         }
       ]
     },
@@ -210,6 +210,24 @@
         "es": "¡Cucú, tras!"
       },
       "palabras": [
+        {
+          "id": "3_4.xuno.s1.blue",
+          "en": "Blue",
+          "gl": "Azul",
+          "es": "Azul",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo azul na aula",
+            "es": "Señalar algo azul en el aula"
+          },
+          "lamina": "pal_blue",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 68.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 92
+        },
         {
           "id": "3_4.outubro.s2.hair",
           "en": "Hair",
@@ -226,7 +244,7 @@
           "semantic_field": "body_care",
           "importancia": 48.35,
           "nivel": "frecuente",
-          "curriculum_order": 98
+          "curriculum_order": 93
         }
       ]
     },
@@ -237,42 +255,6 @@
         "es": "Música y manos"
       },
       "palabras": [
-        {
-          "id": "3_4.setembro.s3.home",
-          "en": "Home",
-          "gl": "Casa",
-          "es": "Casa",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Xuntar as mans por riba da cabeza como un tellado",
-            "es": "Juntar las manos por encima de la cabeza como un tejado"
-          },
-          "lamina": "pal_home",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 66.52,
-          "nivel": "prioritaria",
-          "curriculum_order": 99
-        },
-        {
-          "id": "3_4.outubro.s1.head",
-          "en": "Head",
-          "gl": "Cabeza",
-          "es": "Cabeza",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar a cabeza coas dúas mans",
-            "es": "Tocar la cabeza con las dos manos"
-          },
-          "lamina": "cabeza",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 63.41,
-          "nivel": "prioritaria",
-          "curriculum_order": 100
-        },
         {
           "id": "3_4.outubro.s4.face",
           "en": "Face",
@@ -289,7 +271,7 @@
           "semantic_field": "body_care",
           "importancia": 61.25,
           "nivel": "prioritaria",
-          "curriculum_order": 101
+          "curriculum_order": 94
         },
         {
           "id": "3_4.febreiro.s1.dog",
@@ -307,25 +289,7 @@
           "semantic_field": "nature_matter",
           "importancia": 57.3,
           "nivel": "prioritaria",
-          "curriculum_order": 102
-        },
-        {
-          "id": "3_4.decembro.s1.warm",
-          "en": "Warm",
-          "gl": "Quentiño, quentiña",
-          "es": "Calentito, calentita",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Soprar nas mans e pousalas nas meixelas",
-            "es": "Soplarse en las manos y ponerlas en las mejillas"
-          },
-          "lamina": "quente",
-          "steam_pillar": "science",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 65.82,
-          "nivel": "prioritaria",
-          "curriculum_order": 103
+          "curriculum_order": 95
         },
         {
           "id": "3_4.maio.s3.bread",
@@ -343,7 +307,7 @@
           "semantic_field": "food_table",
           "importancia": 57.35,
           "nivel": "frecuente",
-          "curriculum_order": 104
+          "curriculum_order": 96
         },
         {
           "id": "3_4.outubro.s1.hands",
@@ -361,7 +325,7 @@
           "semantic_field": "body_care",
           "importancia": 41.25,
           "nivel": "frecuente",
-          "curriculum_order": 105
+          "curriculum_order": 97
         },
         {
           "id": "3_4.outubro.s3.fingers",
@@ -379,7 +343,7 @@
           "semantic_field": "body_care",
           "importancia": 36.76,
           "nivel": "frecuente",
-          "curriculum_order": 106
+          "curriculum_order": 98
         },
         {
           "id": "3_4.decembro.s1.cold",
@@ -397,7 +361,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 56.74,
           "nivel": "frecuente",
-          "curriculum_order": 107
+          "curriculum_order": 99
         }
       ]
     }

@@ -28,7 +28,7 @@
           "semantic_field": "nature_matter",
           "importancia": 40.42,
           "nivel": "frecuente",
-          "curriculum_order": 127
+          "curriculum_order": 124
         },
         {
           "id": "0_2.setembro.s1.coo",
@@ -45,7 +45,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 14.4,
           "nivel": "complementaria",
-          "curriculum_order": 128
+          "curriculum_order": 125
         }
       ]
     },
@@ -56,6 +56,24 @@
         "es": "El baño cariñoso"
       },
       "palabras": [
+        {
+          "id": "3_4.outubro.s1.head",
+          "en": "Head",
+          "gl": "Cabeza",
+          "es": "Cabeza",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar a cabeza coas dúas mans",
+            "es": "Tocar la cabeza con las dos manos"
+          },
+          "lamina": "cabeza",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 63.41,
+          "nivel": "prioritaria",
+          "curriculum_order": 126
+        },
         {
           "id": "3_4.decembro.s2.bell",
           "en": "Bell",
@@ -72,7 +90,7 @@
           "semantic_field": "tools_tech",
           "importancia": 49.45,
           "nivel": "frecuente",
-          "curriculum_order": 129
+          "curriculum_order": 127
         }
       ]
     },
@@ -99,7 +117,25 @@
           "semantic_field": "daily_routines",
           "importancia": 55.11,
           "nivel": "frecuente",
-          "curriculum_order": 130
+          "curriculum_order": 128
+        },
+        {
+          "id": "2_3.xaneiro.s2.honk",
+          "en": "Honk",
+          "gl": "Tocar a bucina",
+          "es": "Pitar",
+          "tprAction": {
+            "gl": "Facer «mec mec»",
+            "es": "Hacer «mec mec»"
+          },
+          "category": "verb",
+          "lamina": "pal_honk",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 8.67,
+          "nivel": "complementaria",
+          "curriculum_order": 129
         }
       ]
     },
@@ -125,6 +161,24 @@
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
           "importancia": 15.67,
+          "nivel": "complementaria",
+          "curriculum_order": 130
+        },
+        {
+          "id": "0_2.xuno.s3.nap",
+          "en": "Nap",
+          "gl": "Botar a sesta",
+          "es": "Echar la siesta",
+          "tprAction": {
+            "gl": "Pousar a cabeza nas mans",
+            "es": "Apoyar la cabeza en las manos"
+          },
+          "category": "verb",
+          "lamina": "pal_nap",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 23.42,
           "nivel": "complementaria",
           "curriculum_order": 131
         }

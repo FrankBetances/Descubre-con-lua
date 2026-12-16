@@ -28,7 +28,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 26.61,
           "nivel": "frecuente",
-          "curriculum_order": 110
+          "curriculum_order": 108
         },
         {
           "id": "3_4.xaneiro.s3.beep",
@@ -46,7 +46,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 26.34,
           "nivel": "frecuente",
-          "curriculum_order": 111
+          "curriculum_order": 109
         },
         {
           "id": "3_4.maio.s1.towel",
@@ -64,7 +64,7 @@
           "semantic_field": "daily_routines",
           "importancia": 53.43,
           "nivel": "frecuente",
-          "curriculum_order": 112
+          "curriculum_order": 110
         },
         {
           "id": "3_4.marzo.s4.rattle",
@@ -82,7 +82,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 20.22,
           "nivel": "complementaria",
-          "curriculum_order": 113
+          "curriculum_order": 111
         },
         {
           "id": "3_4.febreiro.s1.purr",
@@ -100,7 +100,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 17.72,
           "nivel": "complementaria",
-          "curriculum_order": 114
+          "curriculum_order": 112
         },
         {
           "id": "2_3.outubro.s3.zoom",
@@ -118,25 +118,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 115
-        },
-        {
-          "id": "2_3.xaneiro.s2.honk",
-          "en": "Honk",
-          "gl": "Tocar a bucina",
-          "es": "Pitar",
-          "tprAction": {
-            "gl": "Facer «mec mec»",
-            "es": "Hacer «mec mec»"
-          },
-          "category": "verb",
-          "lamina": "pal_honk",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 8.67,
-          "nivel": "complementaria",
-          "curriculum_order": 116
+          "curriculum_order": 113
         }
       ]
     },
@@ -163,7 +145,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 39.4,
           "nivel": "frecuente",
-          "curriculum_order": 117
+          "curriculum_order": 114
         },
         {
           "id": "3_4.abril.s3.buzz",
@@ -181,7 +163,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 35.49,
           "nivel": "frecuente",
-          "curriculum_order": 118
+          "curriculum_order": 115
         },
         {
           "id": "3_4.novembro.s1.crunch",
@@ -199,7 +181,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 27.33,
           "nivel": "frecuente",
-          "curriculum_order": 119
+          "curriculum_order": 116
         },
         {
           "id": "3_4.novembro.s3.sniff",
@@ -217,7 +199,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 20.14,
           "nivel": "complementaria",
-          "curriculum_order": 120
+          "curriculum_order": 117
         },
         {
           "id": "0_2.xaneiro.s2.cluck",
@@ -235,7 +217,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 121
+          "curriculum_order": 118
         }
       ]
     },
@@ -262,7 +244,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 25.74,
           "nivel": "frecuente",
-          "curriculum_order": 122
+          "curriculum_order": 119
         },
         {
           "id": "0_2.decembro.s4.jingle",
@@ -280,7 +262,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 19.04,
           "nivel": "complementaria",
-          "curriculum_order": 123
+          "curriculum_order": 120
         },
         {
           "id": "0_2.xaneiro.s1.slurp",
@@ -298,7 +280,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 124
+          "curriculum_order": 121
         }
       ]
     },
@@ -325,7 +307,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 33.22,
           "nivel": "frecuente",
-          "curriculum_order": 125
+          "curriculum_order": 122
         },
         {
           "id": "0_2.novembro.s2.rustle",
@@ -343,7 +325,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 126
+          "curriculum_order": 123
         }
       ]
     }

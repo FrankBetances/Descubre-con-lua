@@ -865,7 +865,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                     Text(
                       isGl ? 'STEAM DO MES' : 'STEAM DEL MES',
                       style: TextStyle(
-                        fontSize: 11.5,
+                        fontSize: 12,
                         fontWeight: FontWeight.w800,
                         letterSpacing: 0.7,
                         color: acento,
@@ -989,7 +989,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                           ? 'GESTO CO CORPO (TPR)'
                           : 'GESTO CON EL CUERPO (TPR)',
                       style: TextStyle(
-                        fontSize: 11.5,
+                        fontSize: 12,
                         fontWeight: FontWeight.w800,
                         letterSpacing: 0.6,
                         color: acento,
@@ -1414,7 +1414,7 @@ class _ActiveWordsBanner extends StatelessWidget {
                 ? 'PALABRAS ACTIVAS DE HOXE (${words.length})'
                 : 'PALABRAS ACTIVAS DE HOY (${words.length})',
             style: TextStyle(
-              fontSize: 11.5,
+              fontSize: 12,
               fontWeight: FontWeight.w800,
               letterSpacing: 0.7,
               color: acento,

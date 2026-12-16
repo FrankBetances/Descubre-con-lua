@@ -276,17 +276,6 @@
         "es": "Mover las manos como si tocaran agua"
       }
     },
-    "3_4.febreiro.s1.cat": {
-      "curso": "curso_0_2",
-      "mes": 9,
-      "en": "Cat",
-      "gl": "Gato",
-      "es": "Gato",
-      "xesto": {
-        "gl": "Andar a catro patas arqueando as costas",
-        "es": "Andar a cuatro patas arqueando la espalda"
-      }
-    },
     "3_4.xuno.s1.fish": {
       "curso": "curso_0_2",
       "mes": 9,
@@ -307,17 +296,6 @@
       "xesto": {
         "gl": "Coller un pé coa man",
         "es": "Coger un pie con la mano"
-      }
-    },
-    "3_4.outubro.s4.heart": {
-      "curso": "curso_0_2",
-      "mes": 9,
-      "en": "Heart",
-      "gl": "Corazón",
-      "es": "Corazón",
-      "xesto": {
-        "gl": "Pousar a man no corazón e sentir o latexo",
-        "es": "Poner la mano en el corazón y sentir el latido"
       }
     },
     "3_4.setembro.s3.hug": {
@@ -375,39 +353,6 @@
         "es": "Juntar las manos de golpe: ¡pum!"
       }
     },
-    "3_4.xuno.s1.blue": {
-      "curso": "curso_0_2",
-      "mes": 10,
-      "en": "Blue",
-      "gl": "Azul",
-      "es": "Azul",
-      "xesto": {
-        "gl": "Sinalar algo azul na aula",
-        "es": "Señalar algo azul en el aula"
-      }
-    },
-    "3_4.febreiro.s3.green": {
-      "curso": "curso_0_2",
-      "mes": 10,
-      "en": "Green",
-      "gl": "Verde",
-      "es": "Verde",
-      "xesto": {
-        "gl": "Sinalar algo verde na aula",
-        "es": "Señalar algo verde en el aula"
-      }
-    },
-    "3_4.marzo.s1.red": {
-      "curso": "curso_0_2",
-      "mes": 10,
-      "en": "Red",
-      "gl": "Vermello, vermella",
-      "es": "Rojo, roja",
-      "xesto": {
-        "gl": "Sinalar algo vermello na aula",
-        "es": "Señalar algo rojo en el aula"
-      }
-    },
     "3_4.maio.s1.tap": {
       "curso": "curso_0_2",
       "mes": 10,
@@ -441,17 +386,6 @@
         "es": "Dibujar una caja en el aire y abrir la tapa"
       }
     },
-    "3_4.setembro.s3.soft": {
-      "curso": "curso_0_2",
-      "mes": 11,
-      "en": "Soft",
-      "gl": "Suave",
-      "es": "Suave",
-      "xesto": {
-        "gl": "Acariñar o propio brazo moi amodo",
-        "es": "Acariciarse el brazo muy despacio"
-      }
-    },
     "3_4.abril.s4.stone": {
       "curso": "curso_0_2",
       "mes": 11,
@@ -474,6 +408,28 @@
         "es": "Hacer una cesta con los brazos delante del cuerpo"
       }
     },
+    "3_4.marzo.s1.red": {
+      "curso": "curso_0_2",
+      "mes": 11,
+      "en": "Red",
+      "gl": "Vermello, vermella",
+      "es": "Rojo, roja",
+      "xesto": {
+        "gl": "Sinalar algo vermello na aula",
+        "es": "Señalar algo rojo en el aula"
+      }
+    },
+    "3_4.setembro.s3.home": {
+      "curso": "curso_0_2",
+      "mes": 11,
+      "en": "Home",
+      "gl": "Casa",
+      "es": "Casa",
+      "xesto": {
+        "gl": "Xuntar as mans por riba da cabeza como un tellado",
+        "es": "Juntar las manos por encima de la cabeza como un tejado"
+      }
+    },
     "3_4.novembro.s1.leaf": {
       "curso": "curso_0_2",
       "mes": 12,
@@ -494,6 +450,17 @@
       "xesto": {
         "gl": "Encollerse coma unha formiguiña",
         "es": "Encogerse como una hormiguita"
+      }
+    },
+    "3_4.outubro.s4.heart": {
+      "curso": "curso_0_2",
+      "mes": 12,
+      "en": "Heart",
+      "gl": "Corazón",
+      "es": "Corazón",
+      "xesto": {
+        "gl": "Pousar a man no corazón e sentir o latexo",
+        "es": "Poner la mano en el corazón y sentir el latido"
       }
     },
     "3_4.decembro.s2.light": {
@@ -573,17 +540,6 @@
         "es": "Meter los brazos en un abrigo imaginario"
       }
     },
-    "3_4.setembro.s1.hello": {
-      "curso": "curso_0_2",
-      "mes": 1,
-      "en": "Hello",
-      "gl": "Ola",
-      "es": "Hola",
-      "xesto": {
-        "gl": "Saudar coa man aberta ao entrar no círculo",
-        "es": "Saludar con la mano abierta al entrar en el círculo"
-      }
-    },
     "3_4.febreiro.s2.sheep": {
       "curso": "curso_0_2",
       "mes": 1,
@@ -661,6 +617,17 @@
         "es": "Juntar las muñecas y abrir los dedos como pétalos"
       }
     },
+    "3_4.xuno.s1.blue": {
+      "curso": "curso_0_2",
+      "mes": 2,
+      "en": "Blue",
+      "gl": "Azul",
+      "es": "Azul",
+      "xesto": {
+        "gl": "Sinalar algo azul na aula",
+        "es": "Señalar algo azul en el aula"
+      }
+    },
     "3_4.maio.s3.bread": {
       "curso": "curso_0_2",
       "mes": 2,
@@ -705,37 +672,48 @@
         "es": "Abrir y girar las dos manos"
       }
     },
-    "3_4.outubro.s1.head": {
-      "curso": "curso_0_2",
-      "mes": 2,
-      "en": "Head",
-      "gl": "Cabeza",
-      "es": "Cabeza",
-      "xesto": {
-        "gl": "Tocar a cabeza coas dúas mans",
-        "es": "Tocar la cabeza con las dos manos"
-      }
-    },
-    "3_4.setembro.s3.home": {
-      "curso": "curso_0_2",
-      "mes": 2,
-      "en": "Home",
-      "gl": "Casa",
-      "es": "Casa",
-      "xesto": {
-        "gl": "Xuntar as mans por riba da cabeza como un tellado",
-        "es": "Juntar las manos por encima de la cabeza como un tejado"
-      }
-    },
     "3_4.decembro.s1.warm": {
       "curso": "curso_0_2",
-      "mes": 2,
+      "mes": 3,
       "en": "Warm",
       "gl": "Quentiño, quentiña",
       "es": "Calentito, calentita",
       "xesto": {
         "gl": "Soprar nas mans e pousalas nas meixelas",
         "es": "Soplarse en las manos y ponerlas en las mejillas"
+      }
+    },
+    "3_4.febreiro.s3.green": {
+      "curso": "curso_0_2",
+      "mes": 3,
+      "en": "Green",
+      "gl": "Verde",
+      "es": "Verde",
+      "xesto": {
+        "gl": "Sinalar algo verde na aula",
+        "es": "Señalar algo verde en el aula"
+      }
+    },
+    "3_4.setembro.s1.hello": {
+      "curso": "curso_0_2",
+      "mes": 3,
+      "en": "Hello",
+      "gl": "Ola",
+      "es": "Hola",
+      "xesto": {
+        "gl": "Saudar coa man aberta ao entrar no círculo",
+        "es": "Saludar con la mano abierta al entrar en el círculo"
+      }
+    },
+    "3_4.setembro.s3.soft": {
+      "curso": "curso_0_2",
+      "mes": 3,
+      "en": "Soft",
+      "gl": "Suave",
+      "es": "Suave",
+      "xesto": {
+        "gl": "Acariñar o propio brazo moi amodo",
+        "es": "Acariciarse el brazo muy despacio"
       }
     },
     "3_4.abril.s3.buzz": {
@@ -791,6 +769,17 @@
       "xesto": {
         "gl": "Mover o puño dun lado a outro coma unha campá",
         "es": "Mover el puño de un lado a otro como una campana"
+      }
+    },
+    "3_4.outubro.s1.head": {
+      "curso": "curso_0_2",
+      "mes": 5,
+      "en": "Head",
+      "gl": "Cabeza",
+      "es": "Cabeza",
+      "xesto": {
+        "gl": "Tocar a cabeza coas dúas mans",
+        "es": "Tocar la cabeza con las dos manos"
       }
     },
     "3_4.outubro.s1.toes": {
@@ -3160,11 +3149,7 @@
     }
   },
   "ordes": {
-    "cmd.decembro.0_2.02": [
-      "3_4.setembro.s3.soft"
-    ],
     "cmd.febreiro.0_2.01": [
-      "3_4.febreiro.s3.green",
       "3_4.febreiro.s4.frog"
     ],
     "cmd.marzo.0_2.01": [
@@ -3660,13 +3645,6 @@
     ]
   },
   "contos": {
-    "conto_009_as_pegadas_do_can_no": [
-      "3_4.setembro.s3.soft"
-    ],
-    "conto_010_o_gati_o_que_ronrone": [
-      "3_4.setembro.s3.soft",
-      "3_4.febreiro.s1.cat"
-    ],
     "conto_011_o_tambor_do_entroido": [
       "3_4.marzo.s4.drum"
     ],
@@ -4109,15 +4087,7 @@
   },
   "meses": {
     "curso_0_2": {
-      "12": [
-        "3_4.setembro.s3.soft"
-      ],
-      "1": [
-        "3_4.setembro.s3.soft",
-        "3_4.febreiro.s1.cat"
-      ],
       "2": [
-        "3_4.febreiro.s3.green",
         "3_4.febreiro.s4.frog",
         "3_4.marzo.s4.drum"
       ],

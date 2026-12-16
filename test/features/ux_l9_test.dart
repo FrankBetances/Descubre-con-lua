@@ -26,14 +26,23 @@ void main() {
       return null;
     }
 
-    final curso = buscar(jsonDecode(
-        File('assets/content/tpr/curso_3_4/tpr.09.maio.json')
-            .readAsStringSync()))!;
+    Map? curso;
+    for (final entity in Directory('assets/content/tpr')
+        .listSync(recursive: true)
+        .whereType<File>()
+        .where((f) => f.path.endsWith('.json') && f.path.contains('tpr.'))) {
+      final found = buscar(jsonDecode(entity.readAsStringSync()));
+      if (found != null) {
+        curso = found;
+        break;
+      }
+    }
+    expect(curso, isNotNull, reason: '3_4.maio.s4.whisper existe no catálogo');
     final ponte =
         jsonDecode(File('assets/content/ponte_ao_dia.json').readAsStringSync())
             as Map;
     for (final xesto in [
-      curso['tprAction'] as Map,
+      curso!['tprAction'] as Map,
       (ponte['palabras'] as Map)['3_4.maio.s4.whisper']['xesto'] as Map,
     ]) {
       for (final (lingua, vista) in [

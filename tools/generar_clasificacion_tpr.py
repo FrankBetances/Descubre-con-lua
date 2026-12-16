@@ -482,6 +482,11 @@ def main() -> int:
         group.sort(key=lambda x: (CURSOS.index(x["curso_destino"]), x["id"]))
         primary = group[0]
         primary_idx = CURSOS.index(primary["curso_destino"])
+        if primary_idx + len(group) - 1 >= len(CURSOS):
+            primary_idx = max(0, len(CURSOS) - len(group))
+            if primary["category"] in ("phrase", "complex") and primary_idx < 2:
+                primary_idx = 2
+            primary["curso_destino"] = CURSOS[primary_idx]
         for dup_i, dup in enumerate(group[1:], start=1):
             next_idx = min(len(CURSOS) - 1, primary_idx + dup_i)
             # No bajar nunca una phrase/complex a 0-2 o 2-3
@@ -559,24 +564,34 @@ def main() -> int:
             f"nivel {e['nivel']} (imp={e['importancia']:.2f})"
         )
 
-    # 6. Garantizar que ninguna de las 200 semanas quede vacía (>= 4 palabras)
+    # 6. Garantizar que ninguna de las 200 semanas quede vacía (>= 2 palabras en
+    # cursos pequeños como 0-2, >= 4 en el resto).
     for cid in CURSOS:
+        min_sem = 2 if len(by_curso[cid]) < 200 else 4
         for mes in MESES_ORDEN:
             for sem in (1, 2, 3, 4):
-                if carga_semana[(cid, mes, sem)] >= 4:
-                    continue
-                # Tomar complementarias de la semana más cargada del mismo curso
-                while carga_semana[(cid, mes, sem)] < 4:
+                while carga_semana[(cid, mes, sem)] < min_sem:
                     donor_key = max(
                         ((cid, m2, s2) for m2 in MESES_ORDEN for s2 in (1, 2, 3, 4)),
                         key=lambda k2: carga_semana[k2],
                     )
+                    if carga_semana[donor_key] <= min_sem:
+                        break
                     donors = [
                         e
                         for e in enriched
                         if (e["curso_destino"], e["mes_destino"], e["semana_destino"]) == donor_key
                         and e["nivel"] == "complementaria"
                     ]
+                    if not donors:
+                        donors = sorted(
+                            [
+                                e
+                                for e in enriched
+                                if (e["curso_destino"], e["mes_destino"], e["semana_destino"]) == donor_key
+                            ],
+                            key=lambda x: (-nivel_rank[x["nivel"]], x["importancia"]),
+                        )
                     if not donors:
                         break
                     moved = donors[-1]

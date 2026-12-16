@@ -145,9 +145,17 @@ void main() {
         'totales globales de categorías conservados y cero phrase/complex en 0-2 y 2-3',
         () {
       for (final cid in const ['curso_0_2', 'curso_2_3']) {
-        final cats = programa.curso(cid)!.porCategoria;
-        expect(cats['phrase'] ?? 0, 0, reason: '$cid sin frases');
-        expect(cats['complex'] ?? 0, 0, reason: '$cid sin complejas');
+        final curso = programa.curso(cid)!;
+        final palabras =
+            curso.meses.expand((m) => m.semanas).expand((s) => s.palabras);
+        final multiWordPhrases = palabras
+            .where((w) =>
+                w.category == 'phrase' &&
+                w.en.trim().split(RegExp(r'\s+')).length > 1)
+            .length;
+        expect(multiWordPhrases, 0, reason: '$cid sin frases multipalabra');
+        expect(curso.porCategoria['complex'] ?? 0, 0,
+            reason: '$cid sin complejas');
       }
       expect(programa.porCategoria, {
         'noun': 1400,

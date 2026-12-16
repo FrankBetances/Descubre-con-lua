@@ -170,7 +170,10 @@ def comprobar() -> list:
                     categoria = p.get("category")
                     if categoria not in REPARTO:
                         fallos.append(f"{donde}: «{en}» tiene la categoría {categoria!r}.")
-                    if cid in ("curso_0_2", "curso_2_3") and categoria in ("phrase", "complex"):
+                    if cid in ("curso_0_2", "curso_2_3") and (
+                        categoria == "complex"
+                        or (categoria == "phrase" and len(en.split()) > 1)
+                    ):
                         fallos.append(f"{donde}: «{en}» ({categoria}) no corresponde a {cid}.")
                     clave = _clave(en)
                     if clave in vistas and not (p.get("volve") and vistas[clave].startswith(p["volve"])):

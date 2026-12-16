@@ -28,7 +28,7 @@
           "semantic_field": "building_objects",
           "importancia": 68.13,
           "nivel": "prioritaria",
-          "curriculum_order": 46
+          "curriculum_order": 38
         },
         {
           "id": "3_4.setembro.s2.window",
@@ -46,7 +46,7 @@
           "semantic_field": "family_home",
           "importancia": 60.67,
           "nivel": "prioritaria",
-          "curriculum_order": 47
+          "curriculum_order": 39
         },
         {
           "id": "3_4.setembro.s1.door",
@@ -64,7 +64,7 @@
           "semantic_field": "family_home",
           "importancia": 58.79,
           "nivel": "prioritaria",
-          "curriculum_order": 48
+          "curriculum_order": 40
         },
         {
           "id": "3_4.maio.s3.spoon",
@@ -82,25 +82,7 @@
           "semantic_field": "food_table",
           "importancia": 58.3,
           "nivel": "prioritaria",
-          "curriculum_order": 49
-        },
-        {
-          "id": "3_4.setembro.s3.soft",
-          "en": "Soft",
-          "gl": "Suave",
-          "es": "Suave",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Acariñar o propio brazo moi amodo",
-            "es": "Acariciarse el brazo muy despacio"
-          },
-          "lamina": "pal_soft",
-          "steam_pillar": "engineering",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 72.36,
-          "nivel": "prioritaria",
-          "curriculum_order": 50
+          "curriculum_order": 41
         },
         {
           "id": "3_4.abril.s4.stone",
@@ -118,7 +100,7 @@
           "semantic_field": "nature_matter",
           "importancia": 55.2,
           "nivel": "frecuente",
-          "curriculum_order": 51
+          "curriculum_order": 42
         },
         {
           "id": "3_4.setembro.s1.chair",
@@ -136,7 +118,7 @@
           "semantic_field": "food_table",
           "importancia": 49.06,
           "nivel": "frecuente",
-          "curriculum_order": 52
+          "curriculum_order": 43
         }
       ]
     },
@@ -163,7 +145,25 @@
           "semantic_field": "building_objects",
           "importancia": 42.26,
           "nivel": "frecuente",
-          "curriculum_order": 53
+          "curriculum_order": 44
+        },
+        {
+          "id": "0_2.setembro.s1.cot",
+          "en": "Cot",
+          "gl": "Berce",
+          "es": "Cuna",
+          "tprAction": {
+            "gl": "Pousar o bebé no berce con coidado",
+            "es": "Dejar al bebé en la cuna con cuidado"
+          },
+          "category": "noun",
+          "lamina": "vocab_60",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 21.32,
+          "nivel": "complementaria",
+          "curriculum_order": 45
         }
       ]
     },
@@ -173,7 +173,44 @@
         "gl": "Magosto pequeno",
         "es": "Magosto pequeño"
       },
-      "palabras": []
+      "palabras": [
+        {
+          "id": "3_4.setembro.s3.rock",
+          "en": "Rock",
+          "gl": "Arrolar",
+          "es": "Mecer",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Balancearse amodo dun lado a outro",
+            "es": "Balancearse despacio de un lado a otro"
+          },
+          "lamina": "pal_rock",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 61.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 46
+        },
+        {
+          "id": "3_4.marzo.s1.red",
+          "en": "Red",
+          "gl": "Vermello, vermella",
+          "es": "Rojo, roja",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo vermello na aula",
+            "es": "Señalar algo rojo en el aula"
+          },
+          "lamina": "vermello",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 70.09,
+          "nivel": "prioritaria",
+          "curriculum_order": 47
+        }
+      ]
     },
     {
       "semana": 4,
@@ -181,7 +218,44 @@
         "gl": "Mans que exploran",
         "es": "Manos que exploran"
       },
-      "palabras": []
+      "palabras": [
+        {
+          "id": "3_4.setembro.s3.home",
+          "en": "Home",
+          "gl": "Casa",
+          "es": "Casa",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Xuntar as mans por riba da cabeza como un tellado",
+            "es": "Juntar las manos por encima de la cabeza como un tejado"
+          },
+          "lamina": "pal_home",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 66.52,
+          "nivel": "prioritaria",
+          "curriculum_order": 48
+        },
+        {
+          "id": "3_4.outubro.s3.back",
+          "en": "Back",
+          "gl": "Costas",
+          "es": "Espalda",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar as costas coas dúas mans por detrás",
+            "es": "Tocarse la espalda con las dos manos por detrás"
+          },
+          "lamina": "pal_back",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 64.71,
+          "nivel": "prioritaria",
+          "curriculum_order": 49
+        }
+      ]
     }
   ]
 }

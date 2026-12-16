@@ -27,7 +27,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 26.34,
           "nivel": "prioritaria",
-          "curriculum_order": 65
+          "curriculum_order": 62
         },
         {
           "id": "3_4.setembro.s2.ball",
@@ -45,7 +45,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 61.13,
           "nivel": "prioritaria",
-          "curriculum_order": 66
+          "curriculum_order": 63
         },
         {
           "id": "3_4.outubro.s1.big",
@@ -63,7 +63,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 72.54,
           "nivel": "prioritaria",
-          "curriculum_order": 67
+          "curriculum_order": 64
         },
         {
           "id": "0_2.setembro.s1.dummy",
@@ -81,7 +81,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 68
+          "curriculum_order": 65
         },
         {
           "id": "3_4.decembro.s3.cuddle",
@@ -99,7 +99,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 69
+          "curriculum_order": 66
         }
       ]
     },
@@ -110,42 +110,6 @@
         "es": "En la granja"
       },
       "palabras": [
-        {
-          "id": "3_4.outubro.s3.back",
-          "en": "Back",
-          "gl": "Costas",
-          "es": "Espalda",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar as costas coas dúas mans por detrás",
-            "es": "Tocarse la espalda con las dos manos por detrás"
-          },
-          "lamina": "pal_back",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 64.71,
-          "nivel": "prioritaria",
-          "curriculum_order": 70
-        },
-        {
-          "id": "3_4.setembro.s3.baby",
-          "en": "Baby",
-          "gl": "Bebé",
-          "es": "Bebé",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Arrolar un bebé imaxinario nos brazos",
-            "es": "Acunar un bebé imaginario en los brazos"
-          },
-          "lamina": "pal_baby",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 61.66,
-          "nivel": "prioritaria",
-          "curriculum_order": 71
-        },
         {
           "id": "3_4.setembro.s3.daddy",
           "en": "Daddy",
@@ -162,25 +126,7 @@
           "semantic_field": "family_home",
           "importancia": 19.92,
           "nivel": "prioritaria",
-          "curriculum_order": 72
-        },
-        {
-          "id": "3_4.setembro.s1.hello",
-          "en": "Hello",
-          "gl": "Ola",
-          "es": "Hola",
-          "category": "phrase",
-          "tprAction": {
-            "gl": "Saudar coa man aberta ao entrar no círculo",
-            "es": "Saludar con la mano abierta al entrar en el círculo"
-          },
-          "lamina": "pal_hello",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 58.57,
-          "nivel": "prioritaria",
-          "curriculum_order": 73
+          "curriculum_order": 67
         },
         {
           "id": "3_4.xaneiro.s1.coat",
@@ -198,7 +144,7 @@
           "semantic_field": "daily_routines",
           "importancia": 56.37,
           "nivel": "frecuente",
-          "curriculum_order": 74
+          "curriculum_order": 68
         },
         {
           "id": "3_4.decembro.s3.bed",
@@ -216,7 +162,7 @@
           "semantic_field": "daily_routines",
           "importancia": 55.29,
           "nivel": "frecuente",
-          "curriculum_order": 75
+          "curriculum_order": 69
         },
         {
           "id": "3_4.decembro.s3.dream",
@@ -234,7 +180,7 @@
           "semantic_field": "daily_routines",
           "importancia": 46.27,
           "nivel": "frecuente",
-          "curriculum_order": 76
+          "curriculum_order": 70
         },
         {
           "id": "0_2.outubro.s2.belly",
@@ -252,7 +198,7 @@
           "semantic_field": "body_care",
           "importancia": 43.89,
           "nivel": "frecuente",
-          "curriculum_order": 77
+          "curriculum_order": 71
         },
         {
           "id": "3_4.febreiro.s2.sheep",
@@ -270,7 +216,7 @@
           "semantic_field": "everyday_world",
           "importancia": 41.02,
           "nivel": "frecuente",
-          "curriculum_order": 78
+          "curriculum_order": 72
         }
       ]
     },
@@ -297,7 +243,7 @@
           "semantic_field": "food_table",
           "importancia": 48.85,
           "nivel": "prioritaria",
-          "curriculum_order": 79
+          "curriculum_order": 73
         },
         {
           "id": "3_4.decembro.s3.sleep",
@@ -315,7 +261,7 @@
           "semantic_field": "daily_routines",
           "importancia": 61.2,
           "nivel": "prioritaria",
-          "curriculum_order": 80
+          "curriculum_order": 74
         },
         {
           "id": "3_4.setembro.s3.family",
@@ -333,7 +279,7 @@
           "semantic_field": "family_home",
           "importancia": 55.85,
           "nivel": "frecuente",
-          "curriculum_order": 81
+          "curriculum_order": 75
         },
         {
           "id": "0_2.outubro.s2.knee",
@@ -351,7 +297,7 @@
           "semantic_field": "body_care",
           "importancia": 51.54,
           "nivel": "frecuente",
-          "curriculum_order": 82
+          "curriculum_order": 76
         },
         {
           "id": "0_2.setembro.s2.brother",
@@ -369,7 +315,7 @@
           "semantic_field": "family_home",
           "importancia": 41.69,
           "nivel": "frecuente",
-          "curriculum_order": 83
+          "curriculum_order": 77
         }
       ]
     },
@@ -396,7 +342,7 @@
           "semantic_field": "body_care",
           "importancia": 33.84,
           "nivel": "prioritaria",
-          "curriculum_order": 84
+          "curriculum_order": 78
         },
         {
           "id": "3_4.outubro.s1.feet",
@@ -414,7 +360,7 @@
           "semantic_field": "body_care",
           "importancia": 38.42,
           "nivel": "frecuente",
-          "curriculum_order": 85
+          "curriculum_order": 79
         },
         {
           "id": "3_4.setembro.s1.smile",
@@ -432,7 +378,7 @@
           "semantic_field": "body_care",
           "importancia": 50.57,
           "nivel": "frecuente",
-          "curriculum_order": 86
+          "curriculum_order": 80
         },
         {
           "id": "0_2.setembro.s1.bib",
@@ -450,7 +396,7 @@
           "semantic_field": "food_table",
           "importancia": 19.92,
           "nivel": "complementaria",
-          "curriculum_order": 87
+          "curriculum_order": 81
         }
       ]
     }

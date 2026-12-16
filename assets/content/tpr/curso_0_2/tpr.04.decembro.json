@@ -28,7 +28,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 71.42,
           "nivel": "prioritaria",
-          "curriculum_order": 54
+          "curriculum_order": 50
         },
         {
           "id": "3_4.novembro.s1.leaf",
@@ -46,7 +46,7 @@
           "semantic_field": "nature_matter",
           "importancia": 51.14,
           "nivel": "frecuente",
-          "curriculum_order": 55
+          "curriculum_order": 51
         }
       ]
     },
@@ -73,7 +73,25 @@
           "semantic_field": "numbers_measure",
           "importancia": 62.64,
           "nivel": "prioritaria",
-          "curriculum_order": 56
+          "curriculum_order": 52
+        },
+        {
+          "id": "3_4.outubro.s4.heart",
+          "en": "Heart",
+          "gl": "Corazón",
+          "es": "Corazón",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pousar a man no corazón e sentir o latexo",
+            "es": "Poner la mano en el corazón y sentir el latido"
+          },
+          "lamina": "pal_heart",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 59.69,
+          "nivel": "prioritaria",
+          "curriculum_order": 53
         }
       ]
     },
@@ -100,7 +118,7 @@
           "semantic_field": "daily_routines",
           "importancia": 76.91,
           "nivel": "prioritaria",
-          "curriculum_order": 57
+          "curriculum_order": 54
         },
         {
           "id": "3_4.novembro.s1.tree",
@@ -118,7 +136,7 @@
           "semantic_field": "nature_matter",
           "importancia": 55.55,
           "nivel": "frecuente",
-          "curriculum_order": 58
+          "curriculum_order": 55
         },
         {
           "id": "3_4.abril.s1.rain",
@@ -136,7 +154,7 @@
           "semantic_field": "nature_matter",
           "importancia": 54.57,
           "nivel": "frecuente",
-          "curriculum_order": 59
+          "curriculum_order": 56
         },
         {
           "id": "3_4.outubro.s4.shadow",
@@ -154,7 +172,7 @@
           "semantic_field": "nature_matter",
           "importancia": 54.4,
           "nivel": "frecuente",
-          "curriculum_order": 60
+          "curriculum_order": 57
         },
         {
           "id": "3_4.febreiro.s3.snap",
@@ -172,7 +190,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 22.74,
           "nivel": "complementaria",
-          "curriculum_order": 61
+          "curriculum_order": 58
         }
       ]
     },
@@ -199,7 +217,7 @@
           "semantic_field": "daily_routines",
           "importancia": 56.37,
           "nivel": "frecuente",
-          "curriculum_order": 62
+          "curriculum_order": 59
         },
         {
           "id": "3_4.febreiro.s4.frog",
@@ -217,7 +235,7 @@
           "semantic_field": "nature_matter",
           "importancia": 44.23,
           "nivel": "frecuente",
-          "curriculum_order": 63
+          "curriculum_order": 60
         },
         {
           "id": "3_4.novembro.s2.hot",
@@ -235,7 +253,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 57.01,
           "nivel": "frecuente",
-          "curriculum_order": 64
+          "curriculum_order": 61
         }
       ]
     }

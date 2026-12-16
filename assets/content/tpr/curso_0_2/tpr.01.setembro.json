@@ -164,24 +164,6 @@
           "importancia": 21.48,
           "nivel": "complementaria",
           "curriculum_order": 8
-        },
-        {
-          "id": "0_2.setembro.s1.cot",
-          "en": "Cot",
-          "gl": "Berce",
-          "es": "Cuna",
-          "tprAction": {
-            "gl": "Pousar o bebé no berce con coidado",
-            "es": "Dejar al bebé en la cuna con cuidado"
-          },
-          "category": "noun",
-          "lamina": "vocab_60",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 21.32,
-          "nivel": "complementaria",
-          "curriculum_order": 9
         }
       ]
     },
@@ -208,7 +190,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 59.8,
           "nivel": "prioritaria",
-          "curriculum_order": 10
+          "curriculum_order": 9
         },
         {
           "id": "3_4.maio.s1.water",
@@ -226,7 +208,7 @@
           "semantic_field": "food_table",
           "importancia": 71.49,
           "nivel": "prioritaria",
-          "curriculum_order": 11
+          "curriculum_order": 10
         },
         {
           "id": "3_4.novembro.s1.dry",
@@ -244,7 +226,7 @@
           "semantic_field": "daily_routines",
           "importancia": 65.26,
           "nivel": "prioritaria",
-          "curriculum_order": 12
+          "curriculum_order": 11
         },
         {
           "id": "3_4.xaneiro.s2.wet",
@@ -262,7 +244,7 @@
           "semantic_field": "daily_routines",
           "importancia": 64.63,
           "nivel": "prioritaria",
-          "curriculum_order": 13
+          "curriculum_order": 12
         }
       ]
     },
@@ -273,60 +255,6 @@
         "es": "Día a día en la escuela"
       },
       "palabras": [
-        {
-          "id": "3_4.outubro.s4.heart",
-          "en": "Heart",
-          "gl": "Corazón",
-          "es": "Corazón",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Pousar a man no corazón e sentir o latexo",
-            "es": "Poner la mano en el corazón y sentir el latido"
-          },
-          "lamina": "pal_heart",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 59.69,
-          "nivel": "prioritaria",
-          "curriculum_order": 14
-        },
-        {
-          "id": "3_4.febreiro.s1.cat",
-          "en": "Cat",
-          "gl": "Gato",
-          "es": "Gato",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Andar a catro patas arqueando as costas",
-            "es": "Andar a cuatro patas arqueando la espalda"
-          },
-          "lamina": "pal_cat",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 55.06,
-          "nivel": "prioritaria",
-          "curriculum_order": 15
-        },
-        {
-          "id": "3_4.febreiro.s2.duck",
-          "en": "Duck",
-          "gl": "Pato",
-          "es": "Pato",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Xuntar as mans diante da boca coma un pico",
-            "es": "Juntar las manos delante de la boca como un pico"
-          },
-          "lamina": "pal_duck",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 36.99,
-          "nivel": "prioritaria",
-          "curriculum_order": 16
-        },
         {
           "id": "3_4.setembro.s3.mummy",
           "en": "Mummy",
@@ -343,25 +271,7 @@
           "semantic_field": "family_home",
           "importancia": 23.42,
           "nivel": "prioritaria",
-          "curriculum_order": 17
-        },
-        {
-          "id": "3_4.setembro.s3.rock",
-          "en": "Rock",
-          "gl": "Arrolar",
-          "es": "Mecer",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Balancearse amodo dun lado a outro",
-            "es": "Balancearse despacio de un lado a otro"
-          },
-          "lamina": "pal_rock",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 61.59,
-          "nivel": "prioritaria",
-          "curriculum_order": 18
+          "curriculum_order": 13
         },
         {
           "id": "3_4.xuno.s1.fish",
@@ -379,7 +289,7 @@
           "semantic_field": "nature_matter",
           "importancia": 55.9,
           "nivel": "frecuente",
-          "curriculum_order": 19
+          "curriculum_order": 14
         },
         {
           "id": "0_2.outubro.s4.foot",
@@ -397,7 +307,7 @@
           "semantic_field": "body_care",
           "importancia": 51.81,
           "nivel": "frecuente",
-          "curriculum_order": 20
+          "curriculum_order": 15
         },
         {
           "id": "0_2.setembro.s1.nursery",
@@ -415,7 +325,7 @@
           "semantic_field": "building_objects",
           "importancia": 33.51,
           "nivel": "frecuente",
-          "curriculum_order": 21
+          "curriculum_order": 16
         },
         {
           "id": "3_4.setembro.s3.hug",
@@ -433,7 +343,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 54.48,
           "nivel": "frecuente",
-          "curriculum_order": 22
+          "curriculum_order": 17
         }
       ]
     }
