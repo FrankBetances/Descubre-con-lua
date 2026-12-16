@@ -13,6 +13,60 @@
       },
       "palabras": [
         {
+          "id": "2_3.abril.s1.meadow",
+          "en": "Grass",
+          "gl": "Herba",
+          "es": "Hierba",
+          "tprAction": {
+            "gl": "Sinala ou colle o que nomeas: herba.",
+            "es": "Señala o coge lo que nombras: hierba."
+          },
+          "category": "noun",
+          "lamina": "pal_grass",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 44.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 270
+        },
+        {
+          "id": "3_4.abril.s3.bee",
+          "en": "Bee",
+          "gl": "Abella",
+          "es": "Abeja",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover os brazos pegados ao corpo moi rápido",
+            "es": "Mover los brazos pegados al cuerpo muy rápido"
+          },
+          "lamina": "pal_bee",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 46.9,
+          "nivel": "frecuente",
+          "curriculum_order": 271
+        },
+        {
+          "id": "3_4.abril.s3.butterfly",
+          "en": "Butterfly",
+          "gl": "Bolboreta",
+          "es": "Mariposa",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Enganchar os polgares e mover as mans coma ás",
+            "es": "Enganchar los pulgares y mover las manos como alas"
+          },
+          "lamina": "pal_butterfly",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 40.59,
+          "nivel": "frecuente",
+          "curriculum_order": 272
+        },
+        {
           "id": "3_4.xaneiro.s2.drop",
           "en": "Drop",
           "gl": "Pinga",
@@ -27,44 +81,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 49.53,
-          "nivel": "frecuente",
-          "curriculum_order": 237
-        },
-        {
-          "id": "3_4.marzo.s2.roll",
-          "en": "Roll",
-          "gl": "Rodar",
-          "es": "Rodar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Rodar polo chan coma unha croqueta",
-            "es": "Rodar por el suelo como una croqueta"
-          },
-          "lamina": "pal_roll",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 59.1,
-          "nivel": "frecuente",
-          "curriculum_order": 238
-        },
-        {
-          "id": "3_4.setembro.s4.blocks",
-          "en": "Blocks",
-          "gl": "Bloques",
-          "es": "Bloques",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Poñer unha man enriba da outra como bloques",
-            "es": "Poner una mano encima de la otra como bloques"
-          },
-          "lamina": "pal_blocks",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 38.39,
           "nivel": "complementaria",
-          "curriculum_order": 239
+          "curriculum_order": 273
         },
         {
           "id": "5_6.setembro.s2.role",
@@ -81,7 +99,7 @@
           "semantic_field": "building_objects",
           "importancia": 30.79,
           "nivel": "complementaria",
-          "curriculum_order": 240
+          "curriculum_order": 274
         },
         {
           "id": "0_2.setembro.s2.grandad",
@@ -99,7 +117,7 @@
           "semantic_field": "family_home",
           "importancia": 27.76,
           "nivel": "complementaria",
-          "curriculum_order": 241
+          "curriculum_order": 275
         },
         {
           "id": "4_5.outubro.s1.target",
@@ -117,25 +135,25 @@
           "semantic_field": "everyday_world",
           "importancia": 27.01,
           "nivel": "complementaria",
-          "curriculum_order": 242
+          "curriculum_order": 276
         },
         {
-          "id": "3_4.setembro.s2.share",
-          "en": "Share",
-          "gl": "Compartir",
-          "es": "Compartir",
+          "id": "3_4.marzo.s2.roll",
+          "en": "Roll",
+          "gl": "Rodar",
+          "es": "Rodar",
           "category": "verb",
           "tprAction": {
-            "gl": "Partir un obxecto imaxinario e dar a metade",
-            "es": "Partir un objeto imaginario y dar la mitad"
+            "gl": "Rodar polo chan coma unha croqueta",
+            "es": "Rodar por el suelo como una croqueta"
           },
-          "lamina": "pal_share",
-          "steam_pillar": "core_language",
+          "lamina": "pal_roll",
+          "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 46.29,
+          "importancia": 59.1,
           "nivel": "complementaria",
-          "curriculum_order": 243
+          "curriculum_order": 277
         },
         {
           "id": "3_4.maio.s3.pass",
@@ -153,7 +171,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.16,
           "nivel": "complementaria",
-          "curriculum_order": 244
+          "curriculum_order": 278
         },
         {
           "id": "3_4.outubro.s3.kick",
@@ -171,7 +189,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.11,
           "nivel": "complementaria",
-          "curriculum_order": 245
+          "curriculum_order": 279
         },
         {
           "id": "3_4.xuno.s4.pack",
@@ -189,7 +207,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.94,
           "nivel": "complementaria",
-          "curriculum_order": 246
+          "curriculum_order": 280
         },
         {
           "id": "5_6.novembro.s4.store",
@@ -207,7 +225,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.81,
           "nivel": "complementaria",
-          "curriculum_order": 247
+          "curriculum_order": 281
         }
       ]
     },
@@ -219,40 +237,76 @@
       },
       "palabras": [
         {
-          "id": "3_4.marzo.s4.shake",
-          "en": "Shake",
-          "gl": "Axitar",
-          "es": "Agitar",
+          "id": "3_4.abril.s4.egg",
+          "en": "Egg",
+          "gl": "Ovo",
+          "es": "Huevo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Suxeitar un ovo imaxinario con moito coidado",
+            "es": "Sostener un huevo imaginario con mucho cuidado"
+          },
+          "lamina": "pal_egg",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 46.41,
+          "nivel": "frecuente",
+          "curriculum_order": 282
+        },
+        {
+          "id": "3_4.abril.s4.nest",
+          "en": "Nest",
+          "gl": "Niño",
+          "es": "Nido",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer un niño coas mans en forma de cunca",
+            "es": "Hacer un nido con las manos en forma de cuenco"
+          },
+          "lamina": "pal_nest",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 40.68,
+          "nivel": "frecuente",
+          "curriculum_order": 283
+        },
+        {
+          "id": "3_4.febreiro.s4.wings",
+          "en": "Wings",
+          "gl": "Ás",
+          "es": "Alas",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir os brazos amplos coma ás grandes",
+            "es": "Abrir los brazos amplios como alas grandes"
+          },
+          "lamina": "pal_wings",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.59,
+          "nivel": "frecuente",
+          "curriculum_order": 284
+        },
+        {
+          "id": "3_4.febreiro.s4.fly",
+          "en": "Fly",
+          "gl": "Voar",
+          "es": "Volar",
           "category": "verb",
           "tprAction": {
-            "gl": "Axitar todo o corpo coma unha maraca",
-            "es": "Agitar todo el cuerpo como una maraca"
+            "gl": "Voar pola aula cos brazos abertos, amodo",
+            "es": "Volar por el aula con los brazos abiertos, despacio"
           },
-          "lamina": "pal_shake",
+          "lamina": "pal_fly_action",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 56.16,
+          "importancia": 45.02,
           "nivel": "frecuente",
-          "curriculum_order": 248
-        },
-        {
-          "id": "4_5.maio.s1.test",
-          "en": "Test",
-          "gl": "Probar",
-          "es": "Probar",
-          "tprAction": {
-            "gl": "Probar un obxecto na auga",
-            "es": "Probar un objeto en el agua"
-          },
-          "category": "verb",
-          "lamina": "pal_test",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 46.97,
-          "nivel": "frecuente",
-          "curriculum_order": 249
+          "curriculum_order": 285
         },
         {
           "id": "5_6.febreiro.s2.scene",
@@ -269,7 +323,43 @@
           "semantic_field": "everyday_world",
           "importancia": 28.06,
           "nivel": "complementaria",
-          "curriculum_order": 250
+          "curriculum_order": 286
+        },
+        {
+          "id": "3_4.marzo.s4.shake",
+          "en": "Shake",
+          "gl": "Axitar",
+          "es": "Agitar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Axitar todo o corpo coma unha maraca",
+            "es": "Agitar todo el cuerpo como una maraca"
+          },
+          "lamina": "pal_shake",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 56.16,
+          "nivel": "complementaria",
+          "curriculum_order": 287
+        },
+        {
+          "id": "4_5.maio.s1.test",
+          "en": "Test",
+          "gl": "Probar",
+          "es": "Probar",
+          "tprAction": {
+            "gl": "Probar un obxecto na auga",
+            "es": "Probar un objeto en el agua"
+          },
+          "category": "verb",
+          "lamina": "pal_test",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 46.97,
+          "nivel": "complementaria",
+          "curriculum_order": 288
         },
         {
           "id": "3_4.novembro.s4.fill",
@@ -287,7 +377,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.16,
           "nivel": "complementaria",
-          "curriculum_order": 251
+          "curriculum_order": 289
         },
         {
           "id": "3_4.xuno.s4.travel",
@@ -305,7 +395,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.11,
           "nivel": "complementaria",
-          "curriculum_order": 252
+          "curriculum_order": 290
         }
       ]
     },
@@ -317,22 +407,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.outubro.s3.stretch",
-          "en": "Stretch",
-          "gl": "Estirar",
-          "es": "Estirar",
+          "id": "3_4.setembro.s1.quiet",
+          "en": "Quiet",
+          "gl": "Calado, calada",
+          "es": "Callado, callada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Levar o dedo aos beizos e baixar a voz",
+            "es": "Llevarse el dedo a los labios y bajar la voz"
+          },
+          "lamina": "pal_quiet",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 65.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 291
+        },
+        {
+          "id": "3_4.maio.s4.whisper",
+          "en": "Whisper",
+          "gl": "Musitar",
+          "es": "Susurrar",
           "category": "verb",
           "tprAction": {
-            "gl": "Estirar todo o corpo cara ao teito",
-            "es": "Estirar todo el cuerpo hacia el techo"
+            "gl": "Achegarse á orella de quen está ao lado e falar moi baixiño, coa boca á vista",
+            "es": "Acercarse a la oreja de quien está al lado y hablar muy bajito, con la boca a la vista"
           },
-          "lamina": "pal_stretch",
-          "steam_pillar": "engineering",
+          "lamina": "pal_whisper",
+          "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 53.55,
+          "importancia": 34.59,
           "nivel": "frecuente",
-          "curriculum_order": 253
+          "curriculum_order": 292
+        },
+        {
+          "id": "3_4.setembro.s1.loud",
+          "en": "Loud",
+          "gl": "Forte (son)",
+          "es": "Fuerte (sonido)",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Bater as palmas con forza e logo parar",
+            "es": "Dar palmadas con fuerza y luego parar"
+          },
+          "lamina": "pal_loud",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 51.03,
+          "nivel": "frecuente",
+          "curriculum_order": 293
         },
         {
           "id": "4_5.setembro.s2.plan",
@@ -349,7 +475,7 @@
           "semantic_field": "building_objects",
           "importancia": 43.03,
           "nivel": "complementaria",
-          "curriculum_order": 254
+          "curriculum_order": 294
         },
         {
           "id": "4_5.outubro.s3.centre",
@@ -367,7 +493,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.32,
           "nivel": "complementaria",
-          "curriculum_order": 255
+          "curriculum_order": 295
         },
         {
           "id": "4_5.setembro.s1.rule",
@@ -384,7 +510,25 @@
           "semantic_field": "everyday_world",
           "importancia": 27.85,
           "nivel": "complementaria",
-          "curriculum_order": 256
+          "curriculum_order": 296
+        },
+        {
+          "id": "3_4.outubro.s3.stretch",
+          "en": "Stretch",
+          "gl": "Estirar",
+          "es": "Estirar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Estirar todo o corpo cara ao teito",
+            "es": "Estirar todo el cuerpo hacia el techo"
+          },
+          "lamina": "pal_stretch",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 53.55,
+          "nivel": "complementaria",
+          "curriculum_order": 297
         },
         {
           "id": "3_4.novembro.s2.carry",
@@ -402,7 +546,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 38.44,
           "nivel": "complementaria",
-          "curriculum_order": 257
+          "curriculum_order": 298
         }
       ]
     },
@@ -413,6 +557,42 @@
         "es": "Nidos y huevos"
       },
       "palabras": [
+        {
+          "id": "0_2.xaneiro.s2.chick",
+          "en": "Chick",
+          "gl": "Pitiño",
+          "es": "Pollito",
+          "tprAction": {
+            "gl": "Facer «pío pío» cos dedos",
+            "es": "Hacer «pío pío» con los dedos"
+          },
+          "category": "noun",
+          "lamina": "pal_chick",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 299
+        },
+        {
+          "id": "3_4.febreiro.s2.hen",
+          "en": "Hen",
+          "gl": "Galiña",
+          "es": "Gallina",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Dobrar os brazos coma ás e movelos",
+            "es": "Doblar los brazos como alas y moverlos"
+          },
+          "lamina": "pal_hen",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.74,
+          "nivel": "frecuente",
+          "curriculum_order": 300
+        },
         {
           "id": "3_4.xaneiro.s3.plane",
           "en": "Plane",
@@ -428,26 +608,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
           "importancia": 48.02,
-          "nivel": "frecuente",
-          "curriculum_order": 258
-        },
-        {
-          "id": "3_4.setembro.s4.build",
-          "en": "Build",
-          "gl": "Construír",
-          "es": "Construir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Amorear bloques imaxinarios cada vez máis altos",
-            "es": "Apilar bloques imaginarios cada vez más altos"
-          },
-          "lamina": "pal_build",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 51.23,
-          "nivel": "frecuente",
-          "curriculum_order": 259
+          "nivel": "complementaria",
+          "curriculum_order": 301
         },
         {
           "id": "3_4.decembro.s4.king",
@@ -465,7 +627,7 @@
           "semantic_field": "everyday_world",
           "importancia": 43.51,
           "nivel": "complementaria",
-          "curriculum_order": 260
+          "curriculum_order": 302
         },
         {
           "id": "0_2.maio.s1.jug",
@@ -483,7 +645,7 @@
           "semantic_field": "food_table",
           "importancia": 35.29,
           "nivel": "complementaria",
-          "curriculum_order": 261
+          "curriculum_order": 303
         },
         {
           "id": "3_4.xuno.s1.island",
@@ -501,7 +663,25 @@
           "semantic_field": "everyday_world",
           "importancia": 28.34,
           "nivel": "complementaria",
-          "curriculum_order": 262
+          "curriculum_order": 304
+        },
+        {
+          "id": "3_4.setembro.s4.build",
+          "en": "Build",
+          "gl": "Construír",
+          "es": "Construir",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Amorear bloques imaxinarios cada vez máis altos",
+            "es": "Apilar bloques imaginarios cada vez más altos"
+          },
+          "lamina": "pal_build",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 51.23,
+          "nivel": "complementaria",
+          "curriculum_order": 305
         },
         {
           "id": "3_4.novembro.s2.shiny",
@@ -519,7 +699,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.06,
           "nivel": "complementaria",
-          "curriculum_order": 263
+          "curriculum_order": 306
         }
       ]
     }

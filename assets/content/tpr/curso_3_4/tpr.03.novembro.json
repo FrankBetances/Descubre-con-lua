@@ -28,7 +28,7 @@
           "semantic_field": "nature_matter",
           "importancia": 44.34,
           "nivel": "prioritaria",
-          "curriculum_order": 147
+          "curriculum_order": 143
         },
         {
           "id": "2_3.xaneiro.s1.get-on",
@@ -46,7 +46,25 @@
           "semantic_field": "spatial_logic",
           "importancia": 61.81,
           "nivel": "frecuente",
-          "curriculum_order": 148
+          "curriculum_order": 144
+        },
+        {
+          "id": "0_2.marzo.s1.sunny-yellow",
+          "en": "Sunny yellow",
+          "gl": "Amarelo sol",
+          "es": "Amarillo sol",
+          "tprAction": {
+            "gl": "Abrir as mans coma o sol",
+            "es": "Abrir las manos como el sol"
+          },
+          "category": "adjective",
+          "lamina": "pal_sunny_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 52.56,
+          "nivel": "frecuente",
+          "curriculum_order": 145
         },
         {
           "id": "0_2.marzo.s1.yellow-duck",
@@ -64,7 +82,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 44.24,
           "nivel": "complementaria",
-          "curriculum_order": 149
+          "curriculum_order": 146
         },
         {
           "id": "3_4.novembro.s4.pot",
@@ -82,7 +100,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 43.55,
           "nivel": "complementaria",
-          "curriculum_order": 150
+          "curriculum_order": 147
         },
         {
           "id": "5_6.xaneiro.s4.hero",
@@ -100,7 +118,7 @@
           "semantic_field": "everyday_world",
           "importancia": 32.36,
           "nivel": "complementaria",
-          "curriculum_order": 151
+          "curriculum_order": 148
         },
         {
           "id": "5_6.decembro.s3.calendar",
@@ -118,7 +136,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.71,
           "nivel": "complementaria",
-          "curriculum_order": 152
+          "curriculum_order": 149
         },
         {
           "id": "3_4.novembro.s1.branch",
@@ -136,7 +154,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.73,
           "nivel": "complementaria",
-          "curriculum_order": 153
+          "curriculum_order": 150
         },
         {
           "id": "0_2.xaneiro.s2.barn",
@@ -154,7 +172,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.7,
           "nivel": "complementaria",
-          "curriculum_order": 154
+          "curriculum_order": 151
         },
         {
           "id": "5_6.xuno.s3.certificate",
@@ -172,7 +190,7 @@
           "semantic_field": "building_objects",
           "importancia": 24.7,
           "nivel": "complementaria",
-          "curriculum_order": 155
+          "curriculum_order": 152
         },
         {
           "id": "4_5.maio.s2.dam",
@@ -190,7 +208,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.46,
           "nivel": "complementaria",
-          "curriculum_order": 156
+          "curriculum_order": 153
         },
         {
           "id": "2_3.maio.s4.fold-up",
@@ -208,7 +226,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 48.56,
           "nivel": "complementaria",
-          "curriculum_order": 157
+          "curriculum_order": 154
         },
         {
           "id": "2_3.febreiro.s2.peer",
@@ -226,7 +244,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.0,
           "nivel": "complementaria",
-          "curriculum_order": 158
+          "curriculum_order": 155
         },
         {
           "id": "0_2.novembro.s2.gather",
@@ -244,7 +262,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.28,
           "nivel": "complementaria",
-          "curriculum_order": 159
+          "curriculum_order": 156
         },
         {
           "id": "3_4.novembro.s2.peel",
@@ -262,7 +280,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.6,
           "nivel": "complementaria",
-          "curriculum_order": 160
+          "curriculum_order": 157
         },
         {
           "id": "3_4.novembro.s1.sweep",
@@ -280,25 +298,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 21.06,
           "nivel": "complementaria",
-          "curriculum_order": 161
-        },
-        {
-          "id": "0_2.marzo.s1.sunny-yellow",
-          "en": "Sunny yellow",
-          "gl": "Amarelo sol",
-          "es": "Amarillo sol",
-          "tprAction": {
-            "gl": "Abrir as mans coma o sol",
-            "es": "Abrir las manos como el sol"
-          },
-          "category": "adjective",
-          "lamina": "pal_sunny_yellow",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 52.56,
-          "nivel": "complementaria",
-          "curriculum_order": 162
+          "curriculum_order": 158
         },
         {
           "id": "0_2.novembro.s2.golden-brown",
@@ -316,7 +316,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 40.41,
           "nivel": "complementaria",
-          "curriculum_order": 163
+          "curriculum_order": 159
         },
         {
           "id": "3_4.novembro.s3.brave",
@@ -333,7 +333,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 34.25,
           "nivel": "complementaria",
-          "curriculum_order": 164
+          "curriculum_order": 160
         }
       ]
     },
@@ -344,42 +344,6 @@
         "es": "El Magosto"
       },
       "palabras": [
-        {
-          "id": "0_2.novembro.s3.smoke",
-          "en": "Smoke",
-          "gl": "Fume",
-          "es": "Humo",
-          "tprAction": {
-            "gl": "Subir as mans coma o fume",
-            "es": "Subir las manos como el humo"
-          },
-          "category": "noun",
-          "lamina": "pal_smoke",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 36.63,
-          "nivel": "prioritaria",
-          "curriculum_order": 165
-        },
-        {
-          "id": "3_4.novembro.s4.potato",
-          "en": "Potato",
-          "gl": "Pataca",
-          "es": "Patata",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Sacar unha pataca da terra tirando con forza",
-            "es": "Sacar una patata de la tierra tirando con fuerza"
-          },
-          "lamina": "pal_potato",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 25.54,
-          "nivel": "prioritaria",
-          "curriculum_order": 166
-        },
         {
           "id": "2_3.xuno.s2.turn-out",
           "en": "Turn out",
@@ -395,7 +359,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 56.03,
           "nivel": "frecuente",
-          "curriculum_order": 167
+          "curriculum_order": 161
         },
         {
           "id": "4_5.xaneiro.s3.buckle-up",
@@ -413,7 +377,25 @@
           "semantic_field": "spatial_logic",
           "importancia": 55.72,
           "nivel": "frecuente",
-          "curriculum_order": 168
+          "curriculum_order": 162
+        },
+        {
+          "id": "0_2.decembro.s3.switch-on",
+          "en": "Switch on",
+          "gl": "Acender",
+          "es": "Encender",
+          "tprAction": {
+            "gl": "Premer o interruptor e ver a luz",
+            "es": "Pulsar el interruptor y ver la luz"
+          },
+          "category": "verb",
+          "lamina": "pal_switch_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 51.69,
+          "nivel": "frecuente",
+          "curriculum_order": 163
         },
         {
           "id": "5_6.marzo.s1.repeat",
@@ -430,7 +412,7 @@
           "semantic_field": "tools_tech",
           "importancia": 47.87,
           "nivel": "complementaria",
-          "curriculum_order": 169
+          "curriculum_order": 164
         },
         {
           "id": "0_2.maio.s4.ceiling",
@@ -448,7 +430,7 @@
           "semantic_field": "building_objects",
           "importancia": 27.6,
           "nivel": "complementaria",
-          "curriculum_order": 170
+          "curriculum_order": 165
         },
         {
           "id": "0_2.setembro.s4.routine",
@@ -465,7 +447,7 @@
           "semantic_field": "tools_tech",
           "importancia": 27.36,
           "nivel": "complementaria",
-          "curriculum_order": 171
+          "curriculum_order": 166
         },
         {
           "id": "4_5.xaneiro.s1.route",
@@ -483,7 +465,7 @@
           "semantic_field": "everyday_world",
           "importancia": 25.96,
           "nivel": "complementaria",
-          "curriculum_order": 172
+          "curriculum_order": 167
         },
         {
           "id": "0_2.outubro.s4.tooth",
@@ -501,7 +483,7 @@
           "semantic_field": "everyday_world",
           "importancia": 25.33,
           "nivel": "complementaria",
-          "curriculum_order": 173
+          "curriculum_order": 168
         },
         {
           "id": "0_2.outubro.s2.heel",
@@ -519,25 +501,7 @@
           "semantic_field": "everyday_world",
           "importancia": 20.15,
           "nivel": "complementaria",
-          "curriculum_order": 174
-        },
-        {
-          "id": "0_2.decembro.s3.switch-on",
-          "en": "Switch on",
-          "gl": "Acender",
-          "es": "Encender",
-          "tprAction": {
-            "gl": "Premer o interruptor e ver a luz",
-            "es": "Pulsar el interruptor y ver la luz"
-          },
-          "category": "verb",
-          "lamina": "pal_switch_on",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 51.69,
-          "nivel": "complementaria",
-          "curriculum_order": 175
+          "curriculum_order": 169
         },
         {
           "id": "0_2.novembro.s4.chew-on",
@@ -555,7 +519,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 46.03,
           "nivel": "complementaria",
-          "curriculum_order": 176
+          "curriculum_order": 170
         },
         {
           "id": "3_4.xaneiro.s2.hurry",
@@ -573,7 +537,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 35.06,
           "nivel": "complementaria",
-          "curriculum_order": 177
+          "curriculum_order": 171
         },
         {
           "id": "3_4.marzo.s4.whistle",
@@ -591,7 +555,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.5,
           "nivel": "complementaria",
-          "curriculum_order": 178
+          "curriculum_order": 172
         },
         {
           "id": "0_2.maio.s4.burst",
@@ -609,7 +573,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.32,
           "nivel": "complementaria",
-          "curriculum_order": 179
+          "curriculum_order": 173
         },
         {
           "id": "0_2.decembro.s4.shiny-paper",
@@ -627,7 +591,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 43.52,
           "nivel": "complementaria",
-          "curriculum_order": 180
+          "curriculum_order": 174
         },
         {
           "id": "4_5.novembro.s2.ancient",
@@ -644,7 +608,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 29.53,
           "nivel": "complementaria",
-          "curriculum_order": 181
+          "curriculum_order": 175
         },
         {
           "id": "2_3.abril.s4.fragile",
@@ -661,7 +625,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 20.29,
           "nivel": "complementaria",
-          "curriculum_order": 182
+          "curriculum_order": 176
         }
       ]
     },
@@ -688,7 +652,7 @@
           "semantic_field": "everyday_world",
           "importancia": 44.63,
           "nivel": "prioritaria",
-          "curriculum_order": 183
+          "curriculum_order": 177
         },
         {
           "id": "3_4.novembro.s3.mouse",
@@ -706,7 +670,7 @@
           "semantic_field": "everyday_world",
           "importancia": 33.51,
           "nivel": "prioritaria",
-          "curriculum_order": 184
+          "curriculum_order": 178
         },
         {
           "id": "3_4.novembro.s2.squirrel",
@@ -724,7 +688,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.4,
           "nivel": "prioritaria",
-          "curriculum_order": 185
+          "curriculum_order": 179
         },
         {
           "id": "3_4.novembro.s3.owl",
@@ -742,7 +706,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.7,
           "nivel": "prioritaria",
-          "curriculum_order": 186
+          "curriculum_order": 180
         },
         {
           "id": "3_4.novembro.s3.deer",
@@ -759,26 +723,26 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 22.11,
-          "nivel": "frecuente",
-          "curriculum_order": 187
+          "nivel": "prioritaria",
+          "curriculum_order": 181
         },
         {
-          "id": "2_3.maio.s4.peg-up",
-          "en": "Peg up",
-          "gl": "Suxeitar coa pinza",
-          "es": "Sujetar con la pinza",
+          "id": "5_6.outubro.s4.night-light",
+          "en": "Night light",
+          "gl": "Luz de noite",
+          "es": "Luz de noche",
           "tprAction": {
-            "gl": "Pór unha pinza na roupa",
-            "es": "Poner una pinza en la ropa"
+            "gl": "Facer unha luz pequena coas mans",
+            "es": "Hacer una luz pequeña con las manos"
           },
-          "category": "verb",
-          "lamina": "pal_peg_up",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 55.72,
-          "nivel": "frecuente",
-          "curriculum_order": 188
+          "category": "noun",
+          "lamina": "pal_night_light",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 64.77,
+          "nivel": "prioritaria",
+          "curriculum_order": 182
         },
         {
           "id": "3_4.marzo.s1.glue",
@@ -796,7 +760,7 @@
           "semantic_field": "building_objects",
           "importancia": 28.27,
           "nivel": "complementaria",
-          "curriculum_order": 189
+          "curriculum_order": 183
         },
         {
           "id": "4_5.novembro.s1.slope",
@@ -814,7 +778,7 @@
           "semantic_field": "building_objects",
           "importancia": 21.97,
           "nivel": "complementaria",
-          "curriculum_order": 190
+          "curriculum_order": 184
         },
         {
           "id": "0_2.novembro.s1.hold-up",
@@ -832,7 +796,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 48.49,
           "nivel": "complementaria",
-          "curriculum_order": 191
+          "curriculum_order": 185
         },
         {
           "id": "3_4.marzo.s2.fold",
@@ -850,7 +814,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 40.78,
           "nivel": "complementaria",
-          "curriculum_order": 192
+          "curriculum_order": 186
         },
         {
           "id": "0_2.novembro.s1.discover",
@@ -868,7 +832,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.38,
           "nivel": "complementaria",
-          "curriculum_order": 193
+          "curriculum_order": 187
         },
         {
           "id": "3_4.decembro.s2.wrap",
@@ -886,7 +850,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.94,
           "nivel": "complementaria",
-          "curriculum_order": 194
+          "curriculum_order": 188
         },
         {
           "id": "3_4.novembro.s3.creep",
@@ -904,7 +868,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 23.65,
           "nivel": "complementaria",
-          "curriculum_order": 195
+          "curriculum_order": 189
         },
         {
           "id": "3_4.novembro.s3.wild",
@@ -921,7 +885,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 41.12,
           "nivel": "complementaria",
-          "curriculum_order": 196
+          "curriculum_order": 190
         },
         {
           "id": "5_6.decembro.s2.distant",
@@ -939,7 +903,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.6,
           "nivel": "complementaria",
-          "curriculum_order": 197
+          "curriculum_order": 191
         }
       ]
     },
@@ -965,8 +929,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 22.6,
-          "nivel": "frecuente",
-          "curriculum_order": 198
+          "nivel": "prioritaria",
+          "curriculum_order": 192
         },
         {
           "id": "3_4.novembro.s2.mushroom",
@@ -983,8 +947,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
           "importancia": 20.08,
-          "nivel": "frecuente",
-          "curriculum_order": 199
+          "nivel": "prioritaria",
+          "curriculum_order": 193
         },
         {
           "id": "5_6.marzo.s2.cut-out",
@@ -1002,7 +966,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 55.54,
           "nivel": "frecuente",
-          "curriculum_order": 200
+          "curriculum_order": 194
         },
         {
           "id": "4_5.febreiro.s2.robot",
@@ -1020,7 +984,7 @@
           "semantic_field": "tools_tech",
           "importancia": 35.68,
           "nivel": "complementaria",
-          "curriculum_order": 201
+          "curriculum_order": 195
         },
         {
           "id": "0_2.maio.s3.tissue",
@@ -1038,7 +1002,7 @@
           "semantic_field": "building_objects",
           "importancia": 29.84,
           "nivel": "complementaria",
-          "curriculum_order": 202
+          "curriculum_order": 196
         },
         {
           "id": "5_6.febreiro.s3.solo",
@@ -1056,7 +1020,7 @@
           "semantic_field": "tools_tech",
           "importancia": 29.04,
           "nivel": "complementaria",
-          "curriculum_order": 203
+          "curriculum_order": 197
         },
         {
           "id": "0_2.novembro.s3.sweet-potato",
@@ -1074,7 +1038,7 @@
           "semantic_field": "everyday_world",
           "importancia": 23.74,
           "nivel": "complementaria",
-          "curriculum_order": 204
+          "curriculum_order": 198
         },
         {
           "id": "0_2.decembro.s1.hood",
@@ -1092,7 +1056,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.74,
           "nivel": "complementaria",
-          "curriculum_order": 205
+          "curriculum_order": 199
         },
         {
           "id": "3_4.novembro.s4.knock",
@@ -1110,7 +1074,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 45.05,
           "nivel": "complementaria",
-          "curriculum_order": 206
+          "curriculum_order": 200
         },
         {
           "id": "0_2.marzo.s1.stack",
@@ -1128,7 +1092,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 32.12,
           "nivel": "complementaria",
-          "curriculum_order": 207
+          "curriculum_order": 201
         },
         {
           "id": "2_3.outubro.s3.dash",
@@ -1146,7 +1110,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 21.27,
           "nivel": "complementaria",
-          "curriculum_order": 208
+          "curriculum_order": 202
         },
         {
           "id": "3_4.outubro.s3.strong",
@@ -1163,7 +1127,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 46.88,
           "nivel": "complementaria",
-          "curriculum_order": 209
+          "curriculum_order": 203
         },
         {
           "id": "4_5.abril.s1.remote",
@@ -1180,7 +1144,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.14,
           "nivel": "complementaria",
-          "curriculum_order": 210
+          "curriculum_order": 204
         }
       ]
     }

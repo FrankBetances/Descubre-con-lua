@@ -1,0 +1,9491 @@
+{
+ "version": 1,
+ "curso": "curso_2_3",
+ "escenas": [
+  {
+   "id": "2_3.setembro.s1",
+   "mes": 9,
+   "semana": 1,
+   "tema": {
+    "gl": "Volvemos á escola",
+    "es": "Volvemos a la escuela"
+   },
+   "steam": {
+    "id": "STEAM-2_3-09",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Flota ou afúndese?",
+     "es": "¿Flota o se hunde?"
+    }
+   },
+   "centro": "school",
+   "satelites": [
+    "hello",
+    "friend",
+    "door",
+    "toy",
+    "teacher"
+   ],
+   "conexiones": [
+    {
+     "de": "hello",
+     "tipo": "accion",
+     "a": "friend"
+    },
+    {
+     "de": "door",
+     "tipo": "partes",
+     "a": "school"
+    },
+    {
+     "de": "toy",
+     "tipo": "lugar",
+     "a": "school"
+    },
+    {
+     "de": "teacher",
+     "tipo": "lugar",
+     "a": "school"
+    }
+   ],
+   "repasa": [
+    "red"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Our school! Touch the school.",
+     "es": "¡Nuestra escuela! Toca la escuela.",
+     "gl": "A nosa escola! Toca a escola.",
+     "palabras": [
+      "school"
+     ],
+     "respuesta": "school",
+     "opciones": [
+      "school",
+      "hello",
+      "friend"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Wave hello. Hello!",
+     "es": "Saluda con la mano. ¡Hola!",
+     "gl": "Saúda coa man. Ola!",
+     "palabras": [
+      "hello"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Open the door. Touch the door.",
+     "es": "Abre la puerta. Toca la puerta.",
+     "gl": "Abre a porta. Toca a porta.",
+     "palabras": [
+      "door"
+     ],
+     "respuesta": "door",
+     "opciones": [
+      "toy",
+      "door",
+      "friend"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hello, teacher! Where is the teacher?",
+     "es": "¡Hola, maestra! ¿Dónde está la maestra?",
+     "gl": "Ola, mestra! Onde está a mestra?",
+     "palabras": [
+      "teacher"
+     ],
+     "respuesta": "teacher",
+     "opciones": [
+      "teacher",
+      "door",
+      "toy"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A red toy. Touch the toy.",
+     "es": "Un juguete rojo. Toca el juguete.",
+     "gl": "Un xoguete vermello. Toca o xoguete.",
+     "palabras": [
+      "toy",
+      "red"
+     ],
+     "respuesta": "toy",
+     "opciones": [
+      "teacher",
+      "red",
+      "toy"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Here is a friend. Touch the friend.",
+     "es": "Aquí hay un amigo. Toca al amigo.",
+     "gl": "Aquí hai un amigo. Toca o amigo.",
+     "palabras": [
+      "friend"
+     ],
+     "respuesta": "friend",
+     "opciones": [
+      "school",
+      "friend",
+      "red"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Hello, friend! Give a high five.",
+     "es": "¡Hola, amigo! Choca esos cinco.",
+     "gl": "Ola, amigo! Choca eses cinco.",
+     "palabras": [
+      "friend",
+      "hello"
+     ]
+    }
+   ],
+   "palabras": {
+    "door": {
+     "clave": "door",
+     "id": "3_4.setembro.s1.door",
+     "en": "Door",
+     "lamina": "pal_door",
+     "significado": {
+      "gl": "Porta",
+      "es": "Puerta"
+     }
+    },
+    "friend": {
+     "clave": "friend",
+     "id": "3_4.setembro.s1.friend",
+     "en": "Friend",
+     "lamina": "pal_friend",
+     "significado": {
+      "gl": "Amigo, amiga",
+      "es": "Amigo, amiga"
+     }
+    },
+    "hello": {
+     "clave": "hello",
+     "id": "3_4.setembro.s1.hello",
+     "en": "Hello",
+     "lamina": "pal_hello",
+     "significado": {
+      "gl": "Ola",
+      "es": "Hola"
+     }
+    },
+    "red": {
+     "clave": "red",
+     "id": "3_4.marzo.s1.red",
+     "en": "Red",
+     "lamina": "vermello",
+     "significado": {
+      "gl": "Vermello, vermella",
+      "es": "Rojo, roja"
+     }
+    },
+    "school": {
+     "clave": "school",
+     "id": "3_4.setembro.s1.school",
+     "en": "School",
+     "lamina": "pal_school",
+     "significado": {
+      "gl": "Escola",
+      "es": "Escuela"
+     }
+    },
+    "teacher": {
+     "clave": "teacher",
+     "id": "3_4.setembro.s1.teacher",
+     "en": "Teacher",
+     "lamina": "pal_teacher",
+     "significado": {
+      "gl": "Mestra, mestre",
+      "es": "Maestra, maestro"
+     }
+    },
+    "toy": {
+     "clave": "toy",
+     "id": "3_4.setembro.s4.toy",
+     "en": "Toy",
+     "lamina": "pal_toy",
+     "significado": {
+      "gl": "Xoguete",
+      "es": "Juguete"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.setembro.s2",
+   "mes": 9,
+   "semana": 2,
+   "tema": {
+    "gl": "Xogamos xuntos",
+    "es": "Jugamos juntos"
+   },
+   "steam": {
+    "id": "STEAM-2_3-09",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Flota ou afúndese?",
+     "es": "¿Flota o se hunde?"
+    }
+   },
+   "centro": "ball",
+   "satelites": [
+    "blocks",
+    "share",
+    "big",
+    "small",
+    "boat"
+   ],
+   "conexiones": [
+    {
+     "de": "ball",
+     "tipo": "tamano",
+     "a": "big"
+    },
+    {
+     "de": "big",
+     "tipo": "contrario",
+     "a": "small"
+    },
+    {
+     "de": "share",
+     "tipo": "accion",
+     "a": "ball"
+    },
+    {
+     "de": "boat",
+     "tipo": "steam",
+     "a": "ball"
+    }
+   ],
+   "repasa": [
+    "toy",
+    "water"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look, a ball! Touch the ball.",
+     "es": "¡Mira, una pelota! Toca la pelota.",
+     "gl": "Mira, unha pelota! Toca a pelota.",
+     "palabras": [
+      "ball"
+     ],
+     "respuesta": "ball",
+     "opciones": [
+      "ball",
+      "blocks",
+      "share"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Roll the ball to me.",
+     "es": "Rueda la pelota hacia mí.",
+     "gl": "Rola a pelota cara a min.",
+     "palabras": [
+      "ball"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big ball. Touch big.",
+     "es": "Una pelota grande. Toca grande.",
+     "gl": "Unha pelota grande. Toca grande.",
+     "palabras": [
+      "big",
+      "ball"
+     ],
+     "respuesta": "big",
+     "opciones": [
+      "small",
+      "big",
+      "share"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A small ball. Touch small.",
+     "es": "Una pelota pequeña. Toca pequeño.",
+     "gl": "Unha pelota pequena. Toca pequeno.",
+     "palabras": [
+      "small",
+      "ball"
+     ],
+     "respuesta": "small",
+     "opciones": [
+      "small",
+      "big",
+      "boat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Toy blocks. Where are the blocks?",
+     "es": "Bloques de juguete. ¿Dónde están los bloques?",
+     "gl": "Bloques de xoguete. Onde están os bloques?",
+     "palabras": [
+      "blocks",
+      "toy"
+     ],
+     "respuesta": "blocks",
+     "opciones": [
+      "boat",
+      "toy",
+      "blocks"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "In the water the ball floats like a boat. Touch the boat.",
+     "es": "En el agua la pelota flota como un barco. Toca el barco.",
+     "gl": "Na auga a pelota flota coma un barco. Toca o barco.",
+     "palabras": [
+      "boat",
+      "water"
+     ],
+     "respuesta": "boat",
+     "opciones": [
+      "water",
+      "boat",
+      "toy"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Share the ball: you, then me.",
+     "es": "Comparte la pelota: tú y luego yo.",
+     "gl": "Comparte a pelota: ti e logo eu.",
+     "palabras": [
+      "share",
+      "ball"
+     ]
+    }
+   ],
+   "palabras": {
+    "ball": {
+     "clave": "ball",
+     "id": "3_4.setembro.s2.ball",
+     "en": "Ball",
+     "lamina": "vocab_45",
+     "significado": {
+      "gl": "Pelota",
+      "es": "Pelota"
+     }
+    },
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "blocks": {
+     "clave": "blocks",
+     "id": "3_4.setembro.s4.blocks",
+     "en": "Blocks",
+     "lamina": "pal_blocks",
+     "significado": {
+      "gl": "Bloques",
+      "es": "Bloques"
+     }
+    },
+    "boat": {
+     "clave": "boat",
+     "id": "3_4.xuno.s1.boat",
+     "en": "Boat",
+     "lamina": "barco",
+     "significado": {
+      "gl": "Barco",
+      "es": "Barco"
+     }
+    },
+    "share": {
+     "clave": "share",
+     "id": "3_4.setembro.s2.share",
+     "en": "Share",
+     "lamina": "pal_share",
+     "significado": {
+      "gl": "Compartir",
+      "es": "Compartir"
+     }
+    },
+    "small": {
+     "clave": "small",
+     "id": "3_4.outubro.s1.small",
+     "en": "Small",
+     "lamina": "pal_small",
+     "significado": {
+      "gl": "Pequeno, pequena",
+      "es": "Pequeño, pequeña"
+     }
+    },
+    "toy": {
+     "clave": "toy",
+     "id": "3_4.setembro.s4.toy",
+     "en": "Toy",
+     "lamina": "pal_toy",
+     "significado": {
+      "gl": "Xoguete",
+      "es": "Juguete"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.setembro.s3",
+   "mes": 9,
+   "semana": 3,
+   "tema": {
+    "gl": "Recollemos",
+    "es": "Recogemos"
+   },
+   "steam": {
+    "id": "STEAM-2_3-09",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Flota ou afúndese?",
+     "es": "¿Flota o se hunde?"
+    }
+   },
+   "centro": "box",
+   "satelites": [
+    "toy",
+    "book",
+    "clean",
+    "blocks",
+    "teddy"
+   ],
+   "conexiones": [
+    {
+     "de": "toy",
+     "tipo": "lugar",
+     "a": "box"
+    },
+    {
+     "de": "blocks",
+     "tipo": "lugar",
+     "a": "box"
+    },
+    {
+     "de": "teddy",
+     "tipo": "lugar",
+     "a": "box"
+    },
+    {
+     "de": "box",
+     "tipo": "steam",
+     "a": "clean"
+    }
+   ],
+   "repasa": [
+    "ball",
+    "school"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Tidy up time! Touch the box.",
+     "es": "¡A recoger! Toca la caja.",
+     "gl": "A recoller! Toca a caixa.",
+     "palabras": [
+      "box"
+     ],
+     "respuesta": "box",
+     "opciones": [
+      "box",
+      "toy",
+      "book"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Toy in the box. Where is the toy?",
+     "es": "El juguete a la caja. ¿Dónde está el juguete?",
+     "gl": "O xoguete á caixa. Onde está o xoguete?",
+     "palabras": [
+      "toy",
+      "box"
+     ],
+     "respuesta": "toy",
+     "opciones": [
+      "book",
+      "clean",
+      "toy"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Ball in the box. Touch the ball.",
+     "es": "La pelota a la caja. Toca la pelota.",
+     "gl": "A pelota á caixa. Toca a pelota.",
+     "palabras": [
+      "ball",
+      "box"
+     ],
+     "respuesta": "ball",
+     "opciones": [
+      "clean",
+      "ball",
+      "book"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Night night, teddy. Touch the teddy.",
+     "es": "Adiós, osito. Toca el osito.",
+     "gl": "Adeus, osiño. Toca o osiño.",
+     "palabras": [
+      "teddy"
+     ],
+     "respuesta": "teddy",
+     "opciones": [
+      "teddy",
+      "clean",
+      "blocks"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Books on the shelf. Where is the book?",
+     "es": "Los libros a la estantería. ¿Dónde está el libro?",
+     "gl": "Os libros ao andel. Onde está o libro?",
+     "palabras": [
+      "book"
+     ],
+     "respuesta": "book",
+     "opciones": [
+      "teddy",
+      "ball",
+      "book"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Put the blocks in the box: one, two, three.",
+     "es": "Mete los bloques en la caja: uno, dos, tres.",
+     "gl": "Mete os bloques na caixa: un, dous, tres.",
+     "palabras": [
+      "blocks",
+      "box"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The school is clean! Touch clean.",
+     "es": "¡La escuela está limpia! Toca limpio.",
+     "gl": "A escola está limpa! Toca limpo.",
+     "palabras": [
+      "clean",
+      "school"
+     ],
+     "respuesta": "clean",
+     "opciones": [
+      "clean",
+      "school",
+      "box"
+     ]
+    }
+   ],
+   "palabras": {
+    "ball": {
+     "clave": "ball",
+     "id": "3_4.setembro.s2.ball",
+     "en": "Ball",
+     "lamina": "vocab_45",
+     "significado": {
+      "gl": "Pelota",
+      "es": "Pelota"
+     }
+    },
+    "blocks": {
+     "clave": "blocks",
+     "id": "3_4.setembro.s4.blocks",
+     "en": "Blocks",
+     "lamina": "pal_blocks",
+     "significado": {
+      "gl": "Bloques",
+      "es": "Bloques"
+     }
+    },
+    "book": {
+     "clave": "book",
+     "id": "2_3.abril.s3.library",
+     "en": "Book",
+     "lamina": "pal_book",
+     "significado": {
+      "gl": "Libro",
+      "es": "Libro"
+     }
+    },
+    "box": {
+     "clave": "box",
+     "id": "3_4.setembro.s2.box",
+     "en": "Box",
+     "lamina": "pal_box",
+     "significado": {
+      "gl": "Caixa",
+      "es": "Caja"
+     }
+    },
+    "clean": {
+     "clave": "clean",
+     "id": "3_4.maio.s1.clean",
+     "en": "Clean",
+     "lamina": "pal_clean",
+     "significado": {
+      "gl": "Limpo, limpa",
+      "es": "Limpio, limpia"
+     }
+    },
+    "school": {
+     "clave": "school",
+     "id": "3_4.setembro.s1.school",
+     "en": "School",
+     "lamina": "pal_school",
+     "significado": {
+      "gl": "Escola",
+      "es": "Escuela"
+     }
+    },
+    "teddy": {
+     "clave": "teddy",
+     "id": "3_4.setembro.s4.teddy",
+     "en": "Teddy",
+     "lamina": "pal_teddy",
+     "significado": {
+      "gl": "Osiño de peluche",
+      "es": "Osito de peluche"
+     }
+    },
+    "toy": {
+     "clave": "toy",
+     "id": "3_4.setembro.s4.toy",
+     "en": "Toy",
+     "lamina": "pal_toy",
+     "significado": {
+      "gl": "Xoguete",
+      "es": "Juguete"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.setembro.s4",
+   "mes": 9,
+   "semana": 4,
+   "tema": {
+    "gl": "Amigos da clase",
+    "es": "Amigos de la clase"
+   },
+   "steam": {
+    "id": "STEAM-2_3-09",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Flota ou afúndese?",
+     "es": "¿Flota o se hunde?"
+    }
+   },
+   "centro": "friend",
+   "satelites": [
+    "hug",
+    "happy",
+    "smile",
+    "hands",
+    "hello"
+   ],
+   "conexiones": [
+    {
+     "de": "hug",
+     "tipo": "accion",
+     "a": "friend"
+    },
+    {
+     "de": "smile",
+     "tipo": "partes",
+     "a": "happy"
+    },
+    {
+     "de": "hands",
+     "tipo": "accion",
+     "a": "hello"
+    },
+    {
+     "de": "friend",
+     "tipo": "sensacion",
+     "a": "happy"
+    }
+   ],
+   "repasa": [
+    "school",
+    "ball"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A friend at school. Touch the friend.",
+     "es": "Un amigo en la escuela. Toca al amigo.",
+     "gl": "Un amigo na escola. Toca o amigo.",
+     "palabras": [
+      "friend",
+      "school"
+     ],
+     "respuesta": "friend",
+     "opciones": [
+      "friend",
+      "hug",
+      "happy"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Give your friend a hug.",
+     "es": "Dale un abrazo a tu amigo.",
+     "gl": "Dálle unha aperta ao teu amigo.",
+     "palabras": [
+      "hug",
+      "friend"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "I am happy! Touch happy.",
+     "es": "¡Estoy contento! Toca contento.",
+     "gl": "Estou contento! Toca contento.",
+     "palabras": [
+      "happy"
+     ],
+     "respuesta": "happy",
+     "opciones": [
+      "hands",
+      "happy",
+      "smile"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A happy smile. Where is the smile?",
+     "es": "Una sonrisa contenta. ¿Dónde está la sonrisa?",
+     "gl": "Un sorriso contento. Onde está o sorriso?",
+     "palabras": [
+      "smile",
+      "happy"
+     ],
+     "respuesta": "smile",
+     "opciones": [
+      "smile",
+      "hands",
+      "hello"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hold hands. Touch the hands.",
+     "es": "Daos la mano. Toca las manos.",
+     "gl": "Dádevos a man. Toca as mans.",
+     "palabras": [
+      "hands"
+     ],
+     "respuesta": "hands",
+     "opciones": [
+      "hello",
+      "school",
+      "hands"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hello, friend! Touch hello.",
+     "es": "¡Hola, amigo! Toca hola.",
+     "gl": "Ola, amigo! Toca ola.",
+     "palabras": [
+      "hello",
+      "friend"
+     ],
+     "respuesta": "hello",
+     "opciones": [
+      "ball",
+      "hello",
+      "school"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Throw the ball to a friend.",
+     "es": "Lanza la pelota a un amigo.",
+     "gl": "Lanza a pelota a un amigo.",
+     "palabras": [
+      "ball",
+      "friend"
+     ]
+    }
+   ],
+   "palabras": {
+    "ball": {
+     "clave": "ball",
+     "id": "3_4.setembro.s2.ball",
+     "en": "Ball",
+     "lamina": "vocab_45",
+     "significado": {
+      "gl": "Pelota",
+      "es": "Pelota"
+     }
+    },
+    "friend": {
+     "clave": "friend",
+     "id": "3_4.setembro.s1.friend",
+     "en": "Friend",
+     "lamina": "pal_friend",
+     "significado": {
+      "gl": "Amigo, amiga",
+      "es": "Amigo, amiga"
+     }
+    },
+    "hands": {
+     "clave": "hands",
+     "id": "3_4.outubro.s1.hands",
+     "en": "Hands",
+     "lamina": "pal_hands",
+     "significado": {
+      "gl": "Mans",
+      "es": "Manos"
+     }
+    },
+    "happy": {
+     "clave": "happy",
+     "id": "3_4.setembro.s1.happy",
+     "en": "Happy",
+     "lamina": "pal_happy",
+     "significado": {
+      "gl": "Contento, contenta",
+      "es": "Contento, contenta"
+     }
+    },
+    "hello": {
+     "clave": "hello",
+     "id": "3_4.setembro.s1.hello",
+     "en": "Hello",
+     "lamina": "pal_hello",
+     "significado": {
+      "gl": "Ola",
+      "es": "Hola"
+     }
+    },
+    "hug": {
+     "clave": "hug",
+     "id": "3_4.setembro.s3.hug",
+     "en": "Hug",
+     "lamina": "pal_hug",
+     "significado": {
+      "gl": "Abrazar",
+      "es": "Abrazar"
+     }
+    },
+    "school": {
+     "clave": "school",
+     "id": "3_4.setembro.s1.school",
+     "en": "School",
+     "lamina": "pal_school",
+     "significado": {
+      "gl": "Escola",
+      "es": "Escuela"
+     }
+    },
+    "smile": {
+     "clave": "smile",
+     "id": "3_4.setembro.s1.smile",
+     "en": "Smile",
+     "lamina": "pal_smile",
+     "significado": {
+      "gl": "Sorrir",
+      "es": "Sonreír"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.outubro.s1",
+   "mes": 10,
+   "semana": 1,
+   "tema": {
+    "gl": "Xeonllos e saltos",
+    "es": "Rodillas y saltos"
+   },
+   "steam": {
+    "id": "STEAM-2_3-10",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "O vento empurra o barco",
+     "es": "El viento empuja el barco"
+    }
+   },
+   "centro": "jump",
+   "satelites": [
+    "knees",
+    "legs",
+    "up",
+    "down",
+    "feet"
+   ],
+   "conexiones": [
+    {
+     "de": "jump",
+     "tipo": "accion",
+     "a": "legs"
+    },
+    {
+     "de": "knees",
+     "tipo": "partes",
+     "a": "legs"
+    },
+    {
+     "de": "up",
+     "tipo": "contrario",
+     "a": "down"
+    },
+    {
+     "de": "feet",
+     "tipo": "partes",
+     "a": "legs"
+    }
+   ],
+   "repasa": [
+    "happy"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Jump, jump! Touch jump.",
+     "es": "¡Salta, salta! Toca saltar.",
+     "gl": "Salta, salta! Toca saltar.",
+     "palabras": [
+      "jump"
+     ],
+     "respuesta": "jump",
+     "opciones": [
+      "jump",
+      "knees",
+      "legs"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Bend your knees. Where are the knees?",
+     "es": "Dobla las rodillas. ¿Dónde están las rodillas?",
+     "gl": "Dobra os xeonllos. Onde están os xeonllos?",
+     "palabras": [
+      "knees"
+     ],
+     "respuesta": "knees",
+     "opciones": [
+      "legs",
+      "up",
+      "knees"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Jump up high! Touch up.",
+     "es": "¡Salta bien alto! Toca arriba.",
+     "gl": "Salta ben alto! Toca arriba.",
+     "palabras": [
+      "up",
+      "jump"
+     ],
+     "respuesta": "up",
+     "opciones": [
+      "down",
+      "up",
+      "legs"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Now sit down. Touch down.",
+     "es": "Ahora siéntate abajo. Toca abajo.",
+     "gl": "Agora senta abaixo. Toca abaixo.",
+     "palabras": [
+      "down"
+     ],
+     "respuesta": "down",
+     "opciones": [
+      "down",
+      "up",
+      "feet"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Strong legs. Touch the legs.",
+     "es": "Piernas fuertes. Toca las piernas.",
+     "gl": "Pernas fortes. Toca as pernas.",
+     "palabras": [
+      "legs"
+     ],
+     "respuesta": "legs",
+     "opciones": [
+      "feet",
+      "happy",
+      "legs"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Jump with two feet. Where are the feet?",
+     "es": "Salta con los dos pies. ¿Dónde están los pies?",
+     "gl": "Salta cos dous pés. Onde están os pés?",
+     "palabras": [
+      "feet",
+      "jump"
+     ],
+     "respuesta": "feet",
+     "opciones": [
+      "jump",
+      "feet",
+      "happy"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Up, down, up, down! Happy jumping!",
+     "es": "¡Arriba, abajo, arriba, abajo! ¡Qué contentos saltamos!",
+     "gl": "Arriba, abaixo, arriba, abaixo! Que contentos saltamos!",
+     "palabras": [
+      "up",
+      "down",
+      "happy"
+     ]
+    }
+   ],
+   "palabras": {
+    "down": {
+     "clave": "down",
+     "id": "3_4.outubro.s1.down",
+     "en": "Down",
+     "lamina": "pal_down",
+     "significado": {
+      "gl": "Abaixo",
+      "es": "Abajo"
+     }
+    },
+    "feet": {
+     "clave": "feet",
+     "id": "3_4.outubro.s1.feet",
+     "en": "Feet",
+     "lamina": "pal_feet",
+     "significado": {
+      "gl": "Pés",
+      "es": "Pies"
+     }
+    },
+    "happy": {
+     "clave": "happy",
+     "id": "3_4.setembro.s1.happy",
+     "en": "Happy",
+     "lamina": "pal_happy",
+     "significado": {
+      "gl": "Contento, contenta",
+      "es": "Contento, contenta"
+     }
+    },
+    "jump": {
+     "clave": "jump",
+     "id": "3_4.outubro.s1.jump",
+     "en": "Jump",
+     "lamina": "pal_jump",
+     "significado": {
+      "gl": "Chimpar",
+      "es": "Saltar"
+     }
+    },
+    "knees": {
+     "clave": "knees",
+     "id": "3_4.outubro.s1.knees",
+     "en": "Knees",
+     "lamina": "pal_knees",
+     "significado": {
+      "gl": "Xeonllos",
+      "es": "Rodillas"
+     }
+    },
+    "legs": {
+     "clave": "legs",
+     "id": "3_4.outubro.s3.legs",
+     "en": "Legs",
+     "lamina": "pal_legs",
+     "significado": {
+      "gl": "Pernas",
+      "es": "Piernas"
+     }
+    },
+    "up": {
+     "clave": "up",
+     "id": "3_4.outubro.s1.up",
+     "en": "Up",
+     "lamina": "pal_up",
+     "significado": {
+      "gl": "Arriba",
+      "es": "Arriba"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.outubro.s2",
+   "mes": 10,
+   "semana": 2,
+   "tema": {
+    "gl": "Xiramos",
+    "es": "Giramos"
+   },
+   "steam": {
+    "id": "STEAM-2_3-10",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "O vento empurra o barco",
+     "es": "El viento empuja el barco"
+    }
+   },
+   "centro": "turn",
+   "satelites": [
+    "round",
+    "spin",
+    "wind",
+    "boat",
+    "arms"
+   ],
+   "conexiones": [
+    {
+     "de": "turn",
+     "tipo": "accion",
+     "a": "round"
+    },
+    {
+     "de": "spin",
+     "tipo": "tipo",
+     "a": "turn"
+    },
+    {
+     "de": "wind",
+     "tipo": "accion",
+     "a": "boat"
+    },
+    {
+     "de": "arms",
+     "tipo": "accion",
+     "a": "spin"
+    }
+   ],
+   "repasa": [
+    "jump",
+    "ball"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Turn around! Touch turn.",
+     "es": "¡Date la vuelta! Toca girar.",
+     "gl": "Dá a volta! Toca xirar.",
+     "palabras": [
+      "turn"
+     ],
+     "respuesta": "turn",
+     "opciones": [
+      "turn",
+      "round",
+      "spin"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Spin with your arms out, slowly.",
+     "es": "Gira con los brazos abiertos, despacio.",
+     "gl": "Xira cos brazos abertos, amodo.",
+     "palabras": [
+      "spin",
+      "arms"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The ball is round. Touch round.",
+     "es": "La pelota es redonda. Toca redondo.",
+     "gl": "A pelota é redonda. Toca redondo.",
+     "palabras": [
+      "round",
+      "ball"
+     ],
+     "respuesta": "round",
+     "opciones": [
+      "boat",
+      "round",
+      "wind"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Whoosh! The wind. Where is the wind?",
+     "es": "¡Fuuu! El viento. ¿Dónde está el viento?",
+     "gl": "Fuuu! O vento. Onde está o vento?",
+     "palabras": [
+      "wind"
+     ],
+     "respuesta": "wind",
+     "opciones": [
+      "wind",
+      "boat",
+      "arms"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The wind pushes the boat. Touch the boat.",
+     "es": "El viento empuja el barco. Toca el barco.",
+     "gl": "O vento empurra o barco. Toca o barco.",
+     "palabras": [
+      "boat",
+      "wind"
+     ],
+     "respuesta": "boat",
+     "opciones": [
+      "arms",
+      "jump",
+      "boat"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Blow like the wind: push the paper boat!",
+     "es": "Sopla como el viento: ¡empuja el barco de papel!",
+     "gl": "Sopra coma o vento: empurra o barco de papel!",
+     "palabras": [
+      "wind",
+      "boat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Turn and jump! Touch jump.",
+     "es": "¡Gira y salta! Toca saltar.",
+     "gl": "Xira e salta! Toca saltar.",
+     "palabras": [
+      "jump",
+      "turn"
+     ],
+     "respuesta": "jump",
+     "opciones": [
+      "jump",
+      "ball",
+      "turn"
+     ]
+    }
+   ],
+   "palabras": {
+    "arms": {
+     "clave": "arms",
+     "id": "3_4.outubro.s3.arms",
+     "en": "Arms",
+     "lamina": "pal_arms",
+     "significado": {
+      "gl": "Brazos",
+      "es": "Brazos"
+     }
+    },
+    "ball": {
+     "clave": "ball",
+     "id": "3_4.setembro.s2.ball",
+     "en": "Ball",
+     "lamina": "vocab_45",
+     "significado": {
+      "gl": "Pelota",
+      "es": "Pelota"
+     }
+    },
+    "boat": {
+     "clave": "boat",
+     "id": "3_4.xuno.s1.boat",
+     "en": "Boat",
+     "lamina": "barco",
+     "significado": {
+      "gl": "Barco",
+      "es": "Barco"
+     }
+    },
+    "jump": {
+     "clave": "jump",
+     "id": "3_4.outubro.s1.jump",
+     "en": "Jump",
+     "lamina": "pal_jump",
+     "significado": {
+      "gl": "Chimpar",
+      "es": "Saltar"
+     }
+    },
+    "round": {
+     "clave": "round",
+     "id": "3_4.marzo.s2.round",
+     "en": "Round",
+     "lamina": "pal_round",
+     "significado": {
+      "gl": "Redondo, redonda",
+      "es": "Redondo, redonda"
+     }
+    },
+    "spin": {
+     "clave": "spin",
+     "id": "2_3.novembro.s2.blow-away",
+     "en": "Spin",
+     "lamina": "pal_spin",
+     "significado": {
+      "gl": "Xirar",
+      "es": "Girar"
+     }
+    },
+    "turn": {
+     "clave": "turn",
+     "id": "3_4.outubro.s1.turn",
+     "en": "Turn",
+     "lamina": "pal_turn",
+     "significado": {
+      "gl": "Xirar",
+      "es": "Girar"
+     }
+    },
+    "wind": {
+     "clave": "wind",
+     "id": "3_4.novembro.s1.wind",
+     "en": "Wind",
+     "lamina": "pal_wind",
+     "significado": {
+      "gl": "Vento",
+      "es": "Viento"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.outubro.s3",
+   "mes": 10,
+   "semana": 3,
+   "tema": {
+    "gl": "Correr e parar",
+    "es": "Correr y parar"
+   },
+   "steam": {
+    "id": "STEAM-2_3-10",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "O vento empurra o barco",
+     "es": "El viento empuja el barco"
+    }
+   },
+   "centro": "run",
+   "satelites": [
+    "stop",
+    "go",
+    "fast",
+    "slow",
+    "walk"
+   ],
+   "conexiones": [
+    {
+     "de": "stop",
+     "tipo": "contrario",
+     "a": "go"
+    },
+    {
+     "de": "fast",
+     "tipo": "contrario",
+     "a": "slow"
+    },
+    {
+     "de": "run",
+     "tipo": "tipo",
+     "a": "fast"
+    },
+    {
+     "de": "walk",
+     "tipo": "tipo",
+     "a": "slow"
+    }
+   ],
+   "repasa": [
+    "jump",
+    "feet"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Run, run, run! Touch run.",
+     "es": "¡Corre, corre, corre! Toca correr.",
+     "gl": "Corre, corre, corre! Toca correr.",
+     "palabras": [
+      "run"
+     ],
+     "respuesta": "run",
+     "opciones": [
+      "run",
+      "stop",
+      "go"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Stop! Touch stop.",
+     "es": "¡Para! Toca parar.",
+     "gl": "Para! Toca parar.",
+     "palabras": [
+      "stop"
+     ],
+     "respuesta": "stop",
+     "opciones": [
+      "go",
+      "fast",
+      "stop"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Go! Run. Stop! Freeze.",
+     "es": "¡Ya! Corre. ¡Para! Quieto.",
+     "gl": "Xa! Corre. Para! Quedo.",
+     "palabras": [
+      "go",
+      "stop"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Run fast! Touch fast.",
+     "es": "¡Corre rápido! Toca rápido.",
+     "gl": "Corre rápido! Toca rápido.",
+     "palabras": [
+      "fast",
+      "run"
+     ],
+     "respuesta": "fast",
+     "opciones": [
+      "fast",
+      "slow",
+      "walk"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Walk slow, slow. Touch slow.",
+     "es": "Anda despacio, despacio. Toca despacio.",
+     "gl": "Anda amodo, amodo. Toca amodo.",
+     "palabras": [
+      "slow",
+      "walk"
+     ],
+     "respuesta": "slow",
+     "opciones": [
+      "walk",
+      "jump",
+      "slow"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Walk on your feet. Where is walk?",
+     "es": "Anda con los pies. ¿Dónde está andar?",
+     "gl": "Anda cos pés. Onde está andar?",
+     "palabras": [
+      "walk",
+      "feet"
+     ],
+     "respuesta": "walk",
+     "opciones": [
+      "feet",
+      "walk",
+      "jump"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Ready, go! Jump! Touch go.",
+     "es": "Preparados, ¡ya! ¡Salta! Toca ya.",
+     "gl": "Preparados, xa! Salta! Toca xa.",
+     "palabras": [
+      "go",
+      "jump"
+     ],
+     "respuesta": "go",
+     "opciones": [
+      "go",
+      "feet",
+      "run"
+     ]
+    }
+   ],
+   "palabras": {
+    "fast": {
+     "clave": "fast",
+     "id": "3_4.outubro.s3.fast",
+     "en": "Fast",
+     "lamina": "pal_fast",
+     "significado": {
+      "gl": "Rápido, rápida",
+      "es": "Rápido, rápida"
+     }
+    },
+    "feet": {
+     "clave": "feet",
+     "id": "3_4.outubro.s1.feet",
+     "en": "Feet",
+     "lamina": "pal_feet",
+     "significado": {
+      "gl": "Pés",
+      "es": "Pies"
+     }
+    },
+    "go": {
+     "clave": "go",
+     "id": "3_4.xaneiro.s3.go",
+     "en": "Go",
+     "lamina": "pal_go",
+     "significado": {
+      "gl": "Ir",
+      "es": "Ir"
+     }
+    },
+    "jump": {
+     "clave": "jump",
+     "id": "3_4.outubro.s1.jump",
+     "en": "Jump",
+     "lamina": "pal_jump",
+     "significado": {
+      "gl": "Chimpar",
+      "es": "Saltar"
+     }
+    },
+    "run": {
+     "clave": "run",
+     "id": "3_4.novembro.s3.run",
+     "en": "Run",
+     "lamina": "pal_run",
+     "significado": {
+      "gl": "Correr",
+      "es": "Correr"
+     }
+    },
+    "slow": {
+     "clave": "slow",
+     "id": "3_4.outubro.s3.slow",
+     "en": "Slow",
+     "lamina": "pal_slow",
+     "significado": {
+      "gl": "Lento, lenta",
+      "es": "Lento, lenta"
+     }
+    },
+    "stop": {
+     "clave": "stop",
+     "id": "3_4.outubro.s1.stop",
+     "en": "Stop",
+     "lamina": "pal_stop",
+     "significado": {
+      "gl": "Parar",
+      "es": "Parar"
+     }
+    },
+    "walk": {
+     "clave": "walk",
+     "id": "3_4.outubro.s1.walk",
+     "en": "Walk",
+     "lamina": "pal_walk",
+     "significado": {
+      "gl": "Camiñar",
+      "es": "Caminar"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.outubro.s4",
+   "mes": 10,
+   "semana": 4,
+   "tema": {
+    "gl": "Pés que bailan",
+    "es": "Pies que bailan"
+   },
+   "steam": {
+    "id": "STEAM-2_3-10",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "O vento empurra o barco",
+     "es": "El viento empuja el barco"
+    }
+   },
+   "centro": "feet",
+   "satelites": [
+    "dance",
+    "toes",
+    "music",
+    "shoe",
+    "stamp"
+   ],
+   "conexiones": [
+    {
+     "de": "toes",
+     "tipo": "partes",
+     "a": "feet"
+    },
+    {
+     "de": "shoe",
+     "tipo": "lugar",
+     "a": "feet"
+    },
+    {
+     "de": "music",
+     "tipo": "accion",
+     "a": "dance"
+    },
+    {
+     "de": "stamp",
+     "tipo": "accion",
+     "a": "feet"
+    }
+   ],
+   "repasa": [
+    "run",
+    "stop"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Happy feet! Touch the feet.",
+     "es": "¡Pies contentos! Toca los pies.",
+     "gl": "Pés contentos! Toca os pés.",
+     "palabras": [
+      "feet"
+     ],
+     "respuesta": "feet",
+     "opciones": [
+      "feet",
+      "dance",
+      "toes"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Wiggle the toes on your feet. Where are the toes?",
+     "es": "Mueve los dedos de los pies. ¿Dónde están los dedos?",
+     "gl": "Move os dedos dos pés. Onde están os dedos?",
+     "palabras": [
+      "toes",
+      "feet"
+     ],
+     "respuesta": "toes",
+     "opciones": [
+      "dance",
+      "music",
+      "toes"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A shoe for my foot. Touch the shoe.",
+     "es": "Un zapato para mi pie. Toca el zapato.",
+     "gl": "Un zapato para o meu pé. Toca o zapato.",
+     "palabras": [
+      "shoe"
+     ],
+     "respuesta": "shoe",
+     "opciones": [
+      "music",
+      "shoe",
+      "toes"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Stamp your feet: boom, boom!",
+     "es": "Pisa fuerte con los pies: ¡pum, pum!",
+     "gl": "Pisa forte cos pés: pum, pum!",
+     "palabras": [
+      "stamp",
+      "feet"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "La, la, la! Music. Touch the music.",
+     "es": "¡La, la, la! Música. Toca la música.",
+     "gl": "La, la, la! Música. Toca a música.",
+     "palabras": [
+      "music"
+     ],
+     "respuesta": "music",
+     "opciones": [
+      "stamp",
+      "run",
+      "music"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Music on: dance! Touch dance.",
+     "es": "Con música: ¡a bailar! Toca bailar.",
+     "gl": "Con música: a bailar! Toca bailar.",
+     "palabras": [
+      "dance",
+      "music"
+     ],
+     "respuesta": "dance",
+     "opciones": [
+      "stop",
+      "dance",
+      "run"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Dance, stop! Run, stop!",
+     "es": "¡Baila, para! ¡Corre, para!",
+     "gl": "Baila, para! Corre, para!",
+     "palabras": [
+      "dance",
+      "stop",
+      "run"
+     ]
+    }
+   ],
+   "palabras": {
+    "dance": {
+     "clave": "dance",
+     "id": "3_4.outubro.s4.dance",
+     "en": "Dance",
+     "lamina": "pal_dance",
+     "significado": {
+      "gl": "Bailar",
+      "es": "Bailar"
+     }
+    },
+    "feet": {
+     "clave": "feet",
+     "id": "3_4.outubro.s1.feet",
+     "en": "Feet",
+     "lamina": "pal_feet",
+     "significado": {
+      "gl": "Pés",
+      "es": "Pies"
+     }
+    },
+    "music": {
+     "clave": "music",
+     "id": "3_4.decembro.s4.music",
+     "en": "Music",
+     "lamina": "pal_music",
+     "significado": {
+      "gl": "Música",
+      "es": "Música"
+     }
+    },
+    "run": {
+     "clave": "run",
+     "id": "3_4.novembro.s3.run",
+     "en": "Run",
+     "lamina": "pal_run",
+     "significado": {
+      "gl": "Correr",
+      "es": "Correr"
+     }
+    },
+    "shoe": {
+     "clave": "shoe",
+     "id": "3_4.xaneiro.s1.shoe",
+     "en": "Shoe",
+     "lamina": "pal_shoe",
+     "significado": {
+      "gl": "Zapato",
+      "es": "Zapato"
+     }
+    },
+    "stamp": {
+     "clave": "stamp",
+     "id": "0_2.febreiro.s4.stamp",
+     "en": "Stamp",
+     "lamina": "pal_stamp",
+     "significado": {
+      "gl": "Pisar forte",
+      "es": "Pisotear"
+     }
+    },
+    "stop": {
+     "clave": "stop",
+     "id": "3_4.outubro.s1.stop",
+     "en": "Stop",
+     "lamina": "pal_stop",
+     "significado": {
+      "gl": "Parar",
+      "es": "Parar"
+     }
+    },
+    "toes": {
+     "clave": "toes",
+     "id": "3_4.outubro.s1.toes",
+     "en": "Toes",
+     "lamina": "pes",
+     "significado": {
+      "gl": "Dedos dos pés",
+      "es": "Dedos de los pies"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.novembro.s1",
+   "mes": 11,
+   "semana": 1,
+   "tema": {
+    "gl": "O parque no outono",
+    "es": "El parque en otoño"
+   },
+   "steam": {
+    "id": "STEAM-2_3-11",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Grande aquí, pequeno alí",
+     "es": "Grande aquí, pequeño allí"
+    }
+   },
+   "centro": "park",
+   "satelites": [
+    "leaf",
+    "tree",
+    "swing",
+    "slide",
+    "brown"
+   ],
+   "conexiones": [
+    {
+     "de": "leaf",
+     "tipo": "partes",
+     "a": "tree"
+    },
+    {
+     "de": "leaf",
+     "tipo": "color",
+     "a": "brown"
+    },
+    {
+     "de": "swing",
+     "tipo": "lugar",
+     "a": "park"
+    },
+    {
+     "de": "slide",
+     "tipo": "lugar",
+     "a": "park"
+    }
+   ],
+   "repasa": [
+    "run",
+    "big"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "We go to the park. Touch the park.",
+     "es": "Vamos al parque. Toca el parque.",
+     "gl": "Imos ao parque. Toca o parque.",
+     "palabras": [
+      "park"
+     ],
+     "respuesta": "park",
+     "opciones": [
+      "park",
+      "leaf",
+      "tree"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big tree. Where is the tree?",
+     "es": "Un árbol grande. ¿Dónde está el árbol?",
+     "gl": "Unha árbore grande. Onde está a árbore?",
+     "palabras": [
+      "tree",
+      "big"
+     ],
+     "respuesta": "tree",
+     "opciones": [
+      "leaf",
+      "swing",
+      "tree"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A leaf falls from the tree. Touch the leaf.",
+     "es": "Una hoja cae del árbol. Toca la hoja.",
+     "gl": "Unha folla cae da árbore. Toca a folla.",
+     "palabras": [
+      "leaf",
+      "tree"
+     ],
+     "respuesta": "leaf",
+     "opciones": [
+      "slide",
+      "leaf",
+      "swing"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A brown leaf. Touch brown.",
+     "es": "Una hoja marrón. Toca el marrón.",
+     "gl": "Unha folla marrón. Toca o marrón.",
+     "palabras": [
+      "brown",
+      "leaf"
+     ],
+     "respuesta": "brown",
+     "opciones": [
+      "brown",
+      "swing",
+      "slide"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Wheee, the swing! Touch the swing.",
+     "es": "¡Yuju, el columpio! Toca el columpio.",
+     "gl": "Yuju, o randeeiro! Toca o randeeiro.",
+     "palabras": [
+      "swing"
+     ],
+     "respuesta": "swing",
+     "opciones": [
+      "brown",
+      "run",
+      "swing"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Down the slide! Where is the slide?",
+     "es": "¡Tobogán abajo! ¿Dónde está el tobogán?",
+     "gl": "Esvaradoiro abaixo! Onde está o esvaradoiro?",
+     "palabras": [
+      "slide"
+     ],
+     "respuesta": "slide",
+     "opciones": [
+      "big",
+      "slide",
+      "run"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Run to a tree and touch it.",
+     "es": "Corre hasta un árbol y tócalo.",
+     "gl": "Corre ata unha árbore e tócaa.",
+     "palabras": [
+      "run",
+      "tree"
+     ]
+    }
+   ],
+   "palabras": {
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "brown": {
+     "clave": "brown",
+     "id": "3_4.novembro.s1.brown",
+     "en": "Brown",
+     "lamina": "pal_brown",
+     "significado": {
+      "gl": "Marrón",
+      "es": "Marrón"
+     }
+    },
+    "leaf": {
+     "clave": "leaf",
+     "id": "3_4.novembro.s1.leaf",
+     "en": "Leaf",
+     "lamina": "pal_leaf",
+     "significado": {
+      "gl": "Folla",
+      "es": "Hoja"
+     }
+    },
+    "park": {
+     "clave": "park",
+     "id": "2_3.outubro.s3.race-track",
+     "en": "Park",
+     "lamina": "pal_park",
+     "significado": {
+      "gl": "Parque",
+      "es": "Parque"
+     }
+    },
+    "run": {
+     "clave": "run",
+     "id": "3_4.novembro.s3.run",
+     "en": "Run",
+     "lamina": "pal_run",
+     "significado": {
+      "gl": "Correr",
+      "es": "Correr"
+     }
+    },
+    "slide": {
+     "clave": "slide",
+     "id": "3_4.decembro.s1.slide",
+     "en": "Slide",
+     "lamina": "pal_slide",
+     "significado": {
+      "gl": "Esvarar",
+      "es": "Deslizarse"
+     }
+    },
+    "swing": {
+     "clave": "swing",
+     "id": "3_4.febreiro.s3.swing",
+     "en": "Swing",
+     "lamina": "pal_swing",
+     "significado": {
+      "gl": "Randearse",
+      "es": "Columpiarse"
+     }
+    },
+    "tree": {
+     "clave": "tree",
+     "id": "3_4.novembro.s1.tree",
+     "en": "Tree",
+     "lamina": "pal_tree",
+     "significado": {
+      "gl": "Árbore",
+      "es": "Árbol"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.novembro.s2",
+   "mes": 11,
+   "semana": 2,
+   "tema": {
+    "gl": "Vento de outono",
+    "es": "Viento de otoño"
+   },
+   "steam": {
+    "id": "STEAM-2_3-11",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Grande aquí, pequeno alí",
+     "es": "Grande aquí, pequeño allí"
+    }
+   },
+   "centro": "wind",
+   "satelites": [
+    "leaf",
+    "hat",
+    "kite",
+    "cold",
+    "cloud"
+   ],
+   "conexiones": [
+    {
+     "de": "wind",
+     "tipo": "accion",
+     "a": "leaf"
+    },
+    {
+     "de": "wind",
+     "tipo": "accion",
+     "a": "kite"
+    },
+    {
+     "de": "wind",
+     "tipo": "accion",
+     "a": "hat"
+    },
+    {
+     "de": "wind",
+     "tipo": "sensacion",
+     "a": "cold"
+    }
+   ],
+   "repasa": [
+    "tree",
+    "brown"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Whoosh! Autumn wind. Touch the wind.",
+     "es": "¡Fuuu! Viento de otoño. Toca el viento.",
+     "gl": "Fuuu! Vento de outono. Toca o vento.",
+     "palabras": [
+      "wind"
+     ],
+     "respuesta": "wind",
+     "opciones": [
+      "wind",
+      "leaf",
+      "hat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The wind blows the brown leaf. Where is the leaf?",
+     "es": "El viento sopla la hoja marrón. ¿Dónde está la hoja?",
+     "gl": "O vento sopra a folla marrón. Onde está a folla?",
+     "palabras": [
+      "leaf",
+      "wind",
+      "brown"
+     ],
+     "respuesta": "leaf",
+     "opciones": [
+      "hat",
+      "kite",
+      "leaf"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Fly like a leaf in the wind.",
+     "es": "Vuela como una hoja con el viento.",
+     "gl": "Voa coma unha folla co vento.",
+     "palabras": [
+      "leaf",
+      "wind"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Oh no, the wind takes my hat! Touch the hat.",
+     "es": "¡Oh, no, el viento se lleva mi gorro! Toca el gorro.",
+     "gl": "Oh, non, o vento leva o meu gorro! Toca o gorro.",
+     "palabras": [
+      "hat",
+      "wind"
+     ],
+     "respuesta": "hat",
+     "opciones": [
+      "hat",
+      "cold",
+      "cloud"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A kite up in the sky. Where is the kite?",
+     "es": "Una cometa en el cielo. ¿Dónde está la cometa?",
+     "gl": "Unha papaventos no ceo. Onde está a papaventos?",
+     "palabras": [
+      "kite"
+     ],
+     "respuesta": "kite",
+     "opciones": [
+      "cloud",
+      "tree",
+      "kite"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The wind moves the cloud. Touch the cloud.",
+     "es": "El viento mueve la nube. Toca la nube.",
+     "gl": "O vento move a nube. Toca a nube.",
+     "palabras": [
+      "cloud",
+      "wind"
+     ],
+     "respuesta": "cloud",
+     "opciones": [
+      "brown",
+      "cloud",
+      "tree"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Brrr, cold wind in the tree. Touch cold.",
+     "es": "Brrr, viento frío en el árbol. Toca frío.",
+     "gl": "Brrr, vento frío na árbore. Toca frío.",
+     "palabras": [
+      "cold",
+      "tree"
+     ],
+     "respuesta": "cold",
+     "opciones": [
+      "cold",
+      "brown",
+      "wind"
+     ]
+    }
+   ],
+   "palabras": {
+    "brown": {
+     "clave": "brown",
+     "id": "3_4.novembro.s1.brown",
+     "en": "Brown",
+     "lamina": "pal_brown",
+     "significado": {
+      "gl": "Marrón",
+      "es": "Marrón"
+     }
+    },
+    "cloud": {
+     "clave": "cloud",
+     "id": "3_4.xaneiro.s2.cloud",
+     "en": "Cloud",
+     "lamina": "pal_cloud",
+     "significado": {
+      "gl": "Nube",
+      "es": "Nube"
+     }
+    },
+    "cold": {
+     "clave": "cold",
+     "id": "3_4.decembro.s1.cold",
+     "en": "Cold",
+     "lamina": "pal_cold",
+     "significado": {
+      "gl": "Frío, fría",
+      "es": "Frío, fría"
+     }
+    },
+    "hat": {
+     "clave": "hat",
+     "id": "3_4.xaneiro.s1.hat",
+     "en": "Hat",
+     "lamina": "pal_hat",
+     "significado": {
+      "gl": "Gorro",
+      "es": "Gorro"
+     }
+    },
+    "kite": {
+     "clave": "kite",
+     "id": "3_4.abril.s1.kite",
+     "en": "Kite",
+     "lamina": "pal_kite",
+     "significado": {
+      "gl": "Papaventos",
+      "es": "Cometa"
+     }
+    },
+    "leaf": {
+     "clave": "leaf",
+     "id": "3_4.novembro.s1.leaf",
+     "en": "Leaf",
+     "lamina": "pal_leaf",
+     "significado": {
+      "gl": "Folla",
+      "es": "Hoja"
+     }
+    },
+    "tree": {
+     "clave": "tree",
+     "id": "3_4.novembro.s1.tree",
+     "en": "Tree",
+     "lamina": "pal_tree",
+     "significado": {
+      "gl": "Árbore",
+      "es": "Árbol"
+     }
+    },
+    "wind": {
+     "clave": "wind",
+     "id": "3_4.novembro.s1.wind",
+     "en": "Wind",
+     "lamina": "pal_wind",
+     "significado": {
+      "gl": "Vento",
+      "es": "Viento"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.novembro.s3",
+   "mes": 11,
+   "semana": 3,
+   "tema": {
+    "gl": "Pisamos forte",
+    "es": "Pisamos fuerte"
+   },
+   "steam": {
+    "id": "STEAM-2_3-11",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Grande aquí, pequeno alí",
+     "es": "Grande aquí, pequeño allí"
+    }
+   },
+   "centro": "boots",
+   "satelites": [
+    "big",
+    "small",
+    "stamp",
+    "leaf",
+    "mud"
+   ],
+   "conexiones": [
+    {
+     "de": "boots",
+     "tipo": "tamano",
+     "a": "big"
+    },
+    {
+     "de": "big",
+     "tipo": "contrario",
+     "a": "small"
+    },
+    {
+     "de": "stamp",
+     "tipo": "accion",
+     "a": "leaf"
+    },
+    {
+     "de": "boots",
+     "tipo": "lugar",
+     "a": "mud"
+    }
+   ],
+   "repasa": [
+    "feet",
+    "brown"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Boots on! Touch the boots.",
+     "es": "¡Botas puestas! Toca las botas.",
+     "gl": "Botas postas! Toca as botas.",
+     "palabras": [
+      "boots"
+     ],
+     "respuesta": "boots",
+     "opciones": [
+      "boots",
+      "big",
+      "small"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Daddy's boots are big. Touch big.",
+     "es": "Las botas de papá son grandes. Toca grande.",
+     "gl": "As botas de papá son grandes. Toca grande.",
+     "palabras": [
+      "big",
+      "boots"
+     ],
+     "respuesta": "big",
+     "opciones": [
+      "small",
+      "stamp",
+      "big"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "My boots are small. Touch small.",
+     "es": "Mis botas son pequeñas. Toca pequeño.",
+     "gl": "As miñas botas son pequenas. Toca pequeno.",
+     "palabras": [
+      "small",
+      "boots"
+     ],
+     "respuesta": "small",
+     "opciones": [
+      "leaf",
+      "small",
+      "stamp"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Stamp on the leaf: crunch, crunch!",
+     "es": "Pisa la hoja: ¡cric, cric!",
+     "gl": "Pisa a folla: cric, cric!",
+     "palabras": [
+      "stamp",
+      "leaf"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Brown mud. Splat! Where is the mud?",
+     "es": "Barro marrón. ¡Chof! ¿Dónde está el barro?",
+     "gl": "Lama marrón. Chof! Onde está a lama?",
+     "palabras": [
+      "mud",
+      "brown"
+     ],
+     "respuesta": "mud",
+     "opciones": [
+      "leaf",
+      "feet",
+      "mud"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A crunchy leaf. Touch the leaf.",
+     "es": "Una hoja crujiente. Toca la hoja.",
+     "gl": "Unha folla que renxe. Toca a folla.",
+     "palabras": [
+      "leaf"
+     ],
+     "respuesta": "leaf",
+     "opciones": [
+      "brown",
+      "leaf",
+      "feet"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Big steps with your feet, now small steps.",
+     "es": "Pasos grandes con los pies y ahora pasos pequeños.",
+     "gl": "Pasos grandes cos pés e agora pasos pequenos.",
+     "palabras": [
+      "big",
+      "small",
+      "feet"
+     ]
+    }
+   ],
+   "palabras": {
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "boots": {
+     "clave": "boots",
+     "id": "3_4.xaneiro.s1.boots",
+     "en": "Boots",
+     "lamina": "pal_boots",
+     "significado": {
+      "gl": "Botas",
+      "es": "Botas"
+     }
+    },
+    "brown": {
+     "clave": "brown",
+     "id": "3_4.novembro.s1.brown",
+     "en": "Brown",
+     "lamina": "pal_brown",
+     "significado": {
+      "gl": "Marrón",
+      "es": "Marrón"
+     }
+    },
+    "feet": {
+     "clave": "feet",
+     "id": "3_4.outubro.s1.feet",
+     "en": "Feet",
+     "lamina": "pal_feet",
+     "significado": {
+      "gl": "Pés",
+      "es": "Pies"
+     }
+    },
+    "leaf": {
+     "clave": "leaf",
+     "id": "3_4.novembro.s1.leaf",
+     "en": "Leaf",
+     "lamina": "pal_leaf",
+     "significado": {
+      "gl": "Folla",
+      "es": "Hoja"
+     }
+    },
+    "mud": {
+     "clave": "mud",
+     "id": "3_4.xaneiro.s2.mud",
+     "en": "Mud",
+     "lamina": "pal_mud",
+     "significado": {
+      "gl": "Lama",
+      "es": "Barro"
+     }
+    },
+    "small": {
+     "clave": "small",
+     "id": "3_4.outubro.s1.small",
+     "en": "Small",
+     "lamina": "pal_small",
+     "significado": {
+      "gl": "Pequeno, pequena",
+      "es": "Pequeño, pequeña"
+     }
+    },
+    "stamp": {
+     "clave": "stamp",
+     "id": "0_2.febreiro.s4.stamp",
+     "en": "Stamp",
+     "lamina": "pal_stamp",
+     "significado": {
+      "gl": "Pisar forte",
+      "es": "Pisotear"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.novembro.s4",
+   "mes": 11,
+   "semana": 4,
+   "tema": {
+    "gl": "Magosto no parque",
+    "es": "Magosto en el parque"
+   },
+   "steam": {
+    "id": "STEAM-2_3-11",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Grande aquí, pequeno alí",
+     "es": "Grande aquí, pequeño allí"
+    }
+   },
+   "centro": "fire",
+   "satelites": [
+    "hot",
+    "potato",
+    "smoke",
+    "warm",
+    "hands"
+   ],
+   "conexiones": [
+    {
+     "de": "fire",
+     "tipo": "sensacion",
+     "a": "hot"
+    },
+    {
+     "de": "potato",
+     "tipo": "lugar",
+     "a": "fire"
+    },
+    {
+     "de": "fire",
+     "tipo": "partes",
+     "a": "smoke"
+    },
+    {
+     "de": "hands",
+     "tipo": "sensacion",
+     "a": "warm"
+    }
+   ],
+   "repasa": [
+    "park",
+    "cold"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Magosto in the park: a fire! Touch the fire.",
+     "es": "Magosto en el parque: ¡una hoguera! Toca el fuego.",
+     "gl": "Magosto no parque: unha fogueira! Toca o lume.",
+     "palabras": [
+      "fire",
+      "park"
+     ],
+     "respuesta": "fire",
+     "opciones": [
+      "fire",
+      "hot",
+      "potato"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Fire is hot. Don't touch! Touch hot on the card.",
+     "es": "El fuego quema. ¡No se toca! Toca caliente en la imagen.",
+     "gl": "O lume queima. Non se toca! Toca quente na imaxe.",
+     "palabras": [
+      "hot",
+      "fire"
+     ],
+     "respuesta": "hot",
+     "opciones": [
+      "potato",
+      "smoke",
+      "hot"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Grey smoke goes up. Where is the smoke?",
+     "es": "Sube humo gris. ¿Dónde está el humo?",
+     "gl": "Sobe fume gris. Onde está o fume?",
+     "palabras": [
+      "smoke"
+     ],
+     "respuesta": "smoke",
+     "opciones": [
+      "warm",
+      "smoke",
+      "potato"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A hot potato. Touch the potato.",
+     "es": "Una patata caliente. Toca la patata.",
+     "gl": "Unha pataca quente. Toca a pataca.",
+     "palabras": [
+      "potato",
+      "hot"
+     ],
+     "respuesta": "potato",
+     "opciones": [
+      "potato",
+      "warm",
+      "hands"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Rub your hands: warm hands!",
+     "es": "Frota las manos: ¡manos calentitas!",
+     "gl": "Frega as mans: mans quentiñas!",
+     "palabras": [
+      "hands",
+      "warm"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Cold outside, warm by the fire. Touch warm.",
+     "es": "Frío fuera, calentito junto al fuego. Toca calentito.",
+     "gl": "Frío fóra, quentiño xunto ao lume. Toca quentiño.",
+     "palabras": [
+      "warm",
+      "cold"
+     ],
+     "respuesta": "warm",
+     "opciones": [
+      "cold",
+      "warm",
+      "park"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Warm hands. Where are the hands?",
+     "es": "Manos calentitas. ¿Dónde están las manos?",
+     "gl": "Mans quentiñas. Onde están as mans?",
+     "palabras": [
+      "hands",
+      "warm"
+     ],
+     "respuesta": "hands",
+     "opciones": [
+      "hands",
+      "cold",
+      "fire"
+     ]
+    }
+   ],
+   "palabras": {
+    "cold": {
+     "clave": "cold",
+     "id": "3_4.decembro.s1.cold",
+     "en": "Cold",
+     "lamina": "pal_cold",
+     "significado": {
+      "gl": "Frío, fría",
+      "es": "Frío, fría"
+     }
+    },
+    "fire": {
+     "clave": "fire",
+     "id": "0_2.novembro.s3.fire",
+     "en": "Fire",
+     "lamina": "pal_fire",
+     "significado": {
+      "gl": "Lume",
+      "es": "Fuego"
+     }
+    },
+    "hands": {
+     "clave": "hands",
+     "id": "3_4.outubro.s1.hands",
+     "en": "Hands",
+     "lamina": "pal_hands",
+     "significado": {
+      "gl": "Mans",
+      "es": "Manos"
+     }
+    },
+    "hot": {
+     "clave": "hot",
+     "id": "3_4.novembro.s2.hot",
+     "en": "Hot",
+     "lamina": "pal_hot",
+     "significado": {
+      "gl": "Quente",
+      "es": "Caliente"
+     }
+    },
+    "park": {
+     "clave": "park",
+     "id": "2_3.outubro.s3.race-track",
+     "en": "Park",
+     "lamina": "pal_park",
+     "significado": {
+      "gl": "Parque",
+      "es": "Parque"
+     }
+    },
+    "potato": {
+     "clave": "potato",
+     "id": "3_4.novembro.s4.potato",
+     "en": "Potato",
+     "lamina": "pal_potato",
+     "significado": {
+      "gl": "Pataca",
+      "es": "Patata"
+     }
+    },
+    "smoke": {
+     "clave": "smoke",
+     "id": "0_2.novembro.s3.smoke",
+     "en": "Smoke",
+     "lamina": "pal_smoke",
+     "significado": {
+      "gl": "Fume",
+      "es": "Humo"
+     }
+    },
+    "warm": {
+     "clave": "warm",
+     "id": "3_4.decembro.s1.warm",
+     "en": "Warm",
+     "lamina": "quente",
+     "significado": {
+      "gl": "Quentiño, quentiña",
+      "es": "Calentito, calentita"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.decembro.s1",
+   "mes": 12,
+   "semana": 1,
+   "tema": {
+    "gl": "Charcos!",
+    "es": "¡Charcos!"
+   },
+   "steam": {
+    "id": "STEAM-2_3-12",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pum grande, pum pequeno",
+     "es": "Pum grande, pum pequeño"
+    }
+   },
+   "centro": "puddle",
+   "satelites": [
+    "wet",
+    "boots",
+    "splash",
+    "rain",
+    "jump"
+   ],
+   "conexiones": [
+    {
+     "de": "rain",
+     "tipo": "lugar",
+     "a": "puddle"
+    },
+    {
+     "de": "jump",
+     "tipo": "accion",
+     "a": "puddle"
+    },
+    {
+     "de": "splash",
+     "tipo": "accion",
+     "a": "puddle"
+    },
+    {
+     "de": "puddle",
+     "tipo": "sensacion",
+     "a": "wet"
+    }
+   ],
+   "repasa": [
+    "big",
+    "small"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A puddle! Touch the puddle.",
+     "es": "¡Un charco! Toca el charco.",
+     "gl": "Unha poza! Toca a poza.",
+     "palabras": [
+      "puddle"
+     ],
+     "respuesta": "puddle",
+     "opciones": [
+      "puddle",
+      "wet",
+      "boots"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Rain makes a puddle. Where is the rain?",
+     "es": "La lluvia hace un charco. ¿Dónde está la lluvia?",
+     "gl": "A chuvia fai unha poza. Onde está a chuvia?",
+     "palabras": [
+      "rain",
+      "puddle"
+     ],
+     "respuesta": "rain",
+     "opciones": [
+      "wet",
+      "boots",
+      "rain"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Boots on. Touch the boots.",
+     "es": "Botas puestas. Toca las botas.",
+     "gl": "Botas postas. Toca as botas.",
+     "palabras": [
+      "boots"
+     ],
+     "respuesta": "boots",
+     "opciones": [
+      "rain",
+      "boots",
+      "splash"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Jump in: big splash!",
+     "es": "Salta dentro: ¡chof grande!",
+     "gl": "Salta dentro: chof grande!",
+     "palabras": [
+      "jump",
+      "splash",
+      "big"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Now a small splash: tiny jump.",
+     "es": "Ahora un chof pequeño: saltito.",
+     "gl": "Agora un chof pequeno: saltiño.",
+     "palabras": [
+      "small",
+      "splash"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Splash, splash! Touch splash.",
+     "es": "¡Chof, chof! Toca chof.",
+     "gl": "Chof, chof! Toca chof.",
+     "palabras": [
+      "splash"
+     ],
+     "respuesta": "splash",
+     "opciones": [
+      "small",
+      "splash",
+      "big"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The puddle makes me wet. Touch wet.",
+     "es": "El charco me moja. Toca mojado.",
+     "gl": "A poza mólleme. Toca mollado.",
+     "palabras": [
+      "wet",
+      "puddle"
+     ],
+     "respuesta": "wet",
+     "opciones": [
+      "wet",
+      "small",
+      "puddle"
+     ]
+    }
+   ],
+   "palabras": {
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "boots": {
+     "clave": "boots",
+     "id": "3_4.xaneiro.s1.boots",
+     "en": "Boots",
+     "lamina": "pal_boots",
+     "significado": {
+      "gl": "Botas",
+      "es": "Botas"
+     }
+    },
+    "jump": {
+     "clave": "jump",
+     "id": "3_4.outubro.s1.jump",
+     "en": "Jump",
+     "lamina": "pal_jump",
+     "significado": {
+      "gl": "Chimpar",
+      "es": "Saltar"
+     }
+    },
+    "puddle": {
+     "clave": "puddle",
+     "id": "3_4.xaneiro.s2.puddle",
+     "en": "Puddle",
+     "lamina": "pal_puddle",
+     "significado": {
+      "gl": "Poza",
+      "es": "Charco"
+     }
+    },
+    "rain": {
+     "clave": "rain",
+     "id": "3_4.abril.s1.rain",
+     "en": "Rain",
+     "lamina": "pal_rain",
+     "significado": {
+      "gl": "Chuvia",
+      "es": "Lluvia"
+     }
+    },
+    "small": {
+     "clave": "small",
+     "id": "3_4.outubro.s1.small",
+     "en": "Small",
+     "lamina": "pal_small",
+     "significado": {
+      "gl": "Pequeno, pequena",
+      "es": "Pequeño, pequeña"
+     }
+    },
+    "splash": {
+     "clave": "splash",
+     "id": "3_4.maio.s1.splash",
+     "en": "Splash",
+     "lamina": "charco",
+     "significado": {
+      "gl": "Salpicar",
+      "es": "Salpicar"
+     }
+    },
+    "wet": {
+     "clave": "wet",
+     "id": "3_4.xaneiro.s2.wet",
+     "en": "Wet",
+     "lamina": "pal_wet",
+     "significado": {
+      "gl": "Mollado, mollada",
+      "es": "Mojado, mojada"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.decembro.s2",
+   "mes": 12,
+   "semana": 2,
+   "tema": {
+    "gl": "Nubes e choiva",
+    "es": "Nubes y lluvia"
+   },
+   "steam": {
+    "id": "STEAM-2_3-12",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pum grande, pum pequeno",
+     "es": "Pum grande, pum pequeño"
+    }
+   },
+   "centro": "cloud",
+   "satelites": [
+    "rain",
+    "umbrella",
+    "grey",
+    "sun",
+    "wet"
+   ],
+   "conexiones": [
+    {
+     "de": "rain",
+     "tipo": "lugar",
+     "a": "cloud"
+    },
+    {
+     "de": "cloud",
+     "tipo": "color",
+     "a": "grey"
+    },
+    {
+     "de": "umbrella",
+     "tipo": "protege",
+     "a": "rain"
+    },
+    {
+     "de": "sun",
+     "tipo": "contrario",
+     "a": "rain"
+    }
+   ],
+   "repasa": [
+    "puddle",
+    "boots"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A big cloud. Touch the cloud.",
+     "es": "Una nube grande. Toca la nube.",
+     "gl": "Unha nube grande. Toca a nube.",
+     "palabras": [
+      "cloud"
+     ],
+     "respuesta": "cloud",
+     "opciones": [
+      "cloud",
+      "rain",
+      "umbrella"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A grey cloud. Touch grey.",
+     "es": "Una nube gris. Toca el gris.",
+     "gl": "Unha nube gris. Toca o gris.",
+     "palabras": [
+      "grey",
+      "cloud"
+     ],
+     "respuesta": "grey",
+     "opciones": [
+      "rain",
+      "umbrella",
+      "grey"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Rain from the cloud: drip, drop. Where is the rain?",
+     "es": "Lluvia de la nube: plic, ploc. ¿Dónde está la lluvia?",
+     "gl": "Chuvia da nube: plic, ploc. Onde está a chuvia?",
+     "palabras": [
+      "rain",
+      "cloud"
+     ],
+     "respuesta": "rain",
+     "opciones": [
+      "sun",
+      "rain",
+      "grey"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Tap the rain on the table: tap, tap, tap.",
+     "es": "Haz la lluvia en la mesa: tac, tac, tac.",
+     "gl": "Fai a chuvia na mesa: tac, tac, tac.",
+     "palabras": [
+      "rain"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Open the umbrella! Touch the umbrella.",
+     "es": "¡Abre el paraguas! Toca el paraguas.",
+     "gl": "Abre o paraugas! Toca o paraugas.",
+     "palabras": [
+      "umbrella"
+     ],
+     "respuesta": "umbrella",
+     "opciones": [
+      "wet",
+      "puddle",
+      "umbrella"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Bye, cloud! Hello, sun! Touch the sun.",
+     "es": "¡Adiós, nube! ¡Hola, sol! Toca el sol.",
+     "gl": "Adeus, nube! Ola, sol! Toca o sol.",
+     "palabras": [
+      "sun",
+      "cloud"
+     ],
+     "respuesta": "sun",
+     "opciones": [
+      "boots",
+      "sun",
+      "puddle"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Boots for the puddle. Where is the puddle?",
+     "es": "Botas para el charco. ¿Dónde está el charco?",
+     "gl": "Botas para a poza. Onde está a poza?",
+     "palabras": [
+      "puddle",
+      "boots"
+     ],
+     "respuesta": "puddle",
+     "opciones": [
+      "puddle",
+      "boots",
+      "cloud"
+     ]
+    }
+   ],
+   "palabras": {
+    "boots": {
+     "clave": "boots",
+     "id": "3_4.xaneiro.s1.boots",
+     "en": "Boots",
+     "lamina": "pal_boots",
+     "significado": {
+      "gl": "Botas",
+      "es": "Botas"
+     }
+    },
+    "cloud": {
+     "clave": "cloud",
+     "id": "3_4.xaneiro.s2.cloud",
+     "en": "Cloud",
+     "lamina": "pal_cloud",
+     "significado": {
+      "gl": "Nube",
+      "es": "Nube"
+     }
+    },
+    "grey": {
+     "clave": "grey",
+     "id": "3_4.xaneiro.s2.grey",
+     "en": "Grey",
+     "lamina": "pal_grey",
+     "significado": {
+      "gl": "Gris",
+      "es": "Gris"
+     }
+    },
+    "puddle": {
+     "clave": "puddle",
+     "id": "3_4.xaneiro.s2.puddle",
+     "en": "Puddle",
+     "lamina": "pal_puddle",
+     "significado": {
+      "gl": "Poza",
+      "es": "Charco"
+     }
+    },
+    "rain": {
+     "clave": "rain",
+     "id": "3_4.abril.s1.rain",
+     "en": "Rain",
+     "lamina": "pal_rain",
+     "significado": {
+      "gl": "Chuvia",
+      "es": "Lluvia"
+     }
+    },
+    "sun": {
+     "clave": "sun",
+     "id": "3_4.abril.s1.sun",
+     "en": "Sun",
+     "lamina": "pal_sun",
+     "significado": {
+      "gl": "Sol",
+      "es": "Sol"
+     }
+    },
+    "umbrella": {
+     "clave": "umbrella",
+     "id": "3_4.xaneiro.s2.umbrella",
+     "en": "Umbrella",
+     "lamina": "pal_pal_umbrella",
+     "significado": {
+      "gl": "Paraugas",
+      "es": "Paraguas"
+     }
+    },
+    "wet": {
+     "clave": "wet",
+     "id": "3_4.xaneiro.s2.wet",
+     "en": "Wet",
+     "lamina": "pal_wet",
+     "significado": {
+      "gl": "Mollado, mollada",
+      "es": "Mojado, mojada"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.decembro.s3",
+   "mes": 12,
+   "semana": 3,
+   "tema": {
+    "gl": "Roupa de inverno",
+    "es": "Ropa de invierno"
+   },
+   "steam": {
+    "id": "STEAM-2_3-12",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pum grande, pum pequeno",
+     "es": "Pum grande, pum pequeño"
+    }
+   },
+   "centro": "coat",
+   "satelites": [
+    "hat",
+    "gloves",
+    "scarf",
+    "socks",
+    "cold"
+   ],
+   "conexiones": [
+    {
+     "de": "coat",
+     "tipo": "protege",
+     "a": "cold"
+    },
+    {
+     "de": "gloves",
+     "tipo": "protege",
+     "a": "cold"
+    },
+    {
+     "de": "hat",
+     "tipo": "protege",
+     "a": "cold"
+    },
+    {
+     "de": "scarf",
+     "tipo": "protege",
+     "a": "cold"
+    }
+   ],
+   "repasa": [
+    "rain",
+    "red"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Cold day: coat on! Touch the coat.",
+     "es": "Día frío: ¡abrigo puesto! Toca el abrigo.",
+     "gl": "Día frío: abrigo posto! Toca o abrigo.",
+     "palabras": [
+      "coat"
+     ],
+     "respuesta": "coat",
+     "opciones": [
+      "coat",
+      "hat",
+      "gloves"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Brrr, cold! Touch cold.",
+     "es": "¡Brrr, frío! Toca frío.",
+     "gl": "Brrr, frío! Toca frío.",
+     "palabras": [
+      "cold"
+     ],
+     "respuesta": "cold",
+     "opciones": [
+      "hat",
+      "gloves",
+      "cold"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A red hat. Where is the hat?",
+     "es": "Un gorro rojo. ¿Dónde está el gorro?",
+     "gl": "Un gorro vermello. Onde está o gorro?",
+     "palabras": [
+      "hat",
+      "red"
+     ],
+     "respuesta": "hat",
+     "opciones": [
+      "socks",
+      "hat",
+      "scarf"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Gloves on my hands. Touch the gloves.",
+     "es": "Guantes en las manos. Toca los guantes.",
+     "gl": "Luvas nas mans. Toca as luvas.",
+     "palabras": [
+      "gloves"
+     ],
+     "respuesta": "gloves",
+     "opciones": [
+      "gloves",
+      "socks",
+      "cold"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A long scarf. Where is the scarf?",
+     "es": "Una bufanda larga. ¿Dónde está la bufanda?",
+     "gl": "Unha bufanda longa. Onde está a bufanda?",
+     "palabras": [
+      "scarf"
+     ],
+     "respuesta": "scarf",
+     "opciones": [
+      "cold",
+      "rain",
+      "scarf"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Warm socks. Touch the socks.",
+     "es": "Calcetines calentitos. Toca los calcetines.",
+     "gl": "Calcetíns quentiños. Toca os calcetíns.",
+     "palabras": [
+      "socks"
+     ],
+     "respuesta": "socks",
+     "opciones": [
+      "red",
+      "socks",
+      "rain"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Rain! Pretend to zip up your coat.",
+     "es": "¡Lluvia! Haz como que subes la cremallera del abrigo.",
+     "gl": "Chuvia! Fai como que subes a cremalleira do abrigo.",
+     "palabras": [
+      "coat",
+      "rain"
+     ]
+    }
+   ],
+   "palabras": {
+    "coat": {
+     "clave": "coat",
+     "id": "3_4.xaneiro.s1.coat",
+     "en": "Coat",
+     "lamina": "pal_coat",
+     "significado": {
+      "gl": "Abrigo",
+      "es": "Abrigo"
+     }
+    },
+    "cold": {
+     "clave": "cold",
+     "id": "3_4.decembro.s1.cold",
+     "en": "Cold",
+     "lamina": "pal_cold",
+     "significado": {
+      "gl": "Frío, fría",
+      "es": "Frío, fría"
+     }
+    },
+    "gloves": {
+     "clave": "gloves",
+     "id": "3_4.xaneiro.s1.gloves",
+     "en": "Gloves",
+     "lamina": "pal_gloves",
+     "significado": {
+      "gl": "Luvas",
+      "es": "Guantes"
+     }
+    },
+    "hat": {
+     "clave": "hat",
+     "id": "3_4.xaneiro.s1.hat",
+     "en": "Hat",
+     "lamina": "pal_hat",
+     "significado": {
+      "gl": "Gorro",
+      "es": "Gorro"
+     }
+    },
+    "rain": {
+     "clave": "rain",
+     "id": "3_4.abril.s1.rain",
+     "en": "Rain",
+     "lamina": "pal_rain",
+     "significado": {
+      "gl": "Chuvia",
+      "es": "Lluvia"
+     }
+    },
+    "red": {
+     "clave": "red",
+     "id": "3_4.marzo.s1.red",
+     "en": "Red",
+     "lamina": "vermello",
+     "significado": {
+      "gl": "Vermello, vermella",
+      "es": "Rojo, roja"
+     }
+    },
+    "scarf": {
+     "clave": "scarf",
+     "id": "3_4.xaneiro.s1.scarf",
+     "en": "Scarf",
+     "lamina": "pal_scarf",
+     "significado": {
+      "gl": "Bufanda",
+      "es": "Bufanda"
+     }
+    },
+    "socks": {
+     "clave": "socks",
+     "id": "3_4.xaneiro.s1.socks",
+     "en": "Socks",
+     "lamina": "pal_socks",
+     "significado": {
+      "gl": "Calcetíns",
+      "es": "Calcetines"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.decembro.s4",
+   "mes": 12,
+   "semana": 4,
+   "tema": {
+    "gl": "Quentiño na casa",
+    "es": "Calentito en casa"
+   },
+   "steam": {
+    "id": "STEAM-2_3-12",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pum grande, pum pequeno",
+     "es": "Pum grande, pum pequeño"
+    }
+   },
+   "centro": "home",
+   "satelites": [
+    "warm",
+    "blanket",
+    "bed",
+    "milk",
+    "hot"
+   ],
+   "conexiones": [
+    {
+     "de": "blanket",
+     "tipo": "sensacion",
+     "a": "warm"
+    },
+    {
+     "de": "blanket",
+     "tipo": "lugar",
+     "a": "bed"
+    },
+    {
+     "de": "milk",
+     "tipo": "sensacion",
+     "a": "hot"
+    },
+    {
+     "de": "bed",
+     "tipo": "lugar",
+     "a": "home"
+    }
+   ],
+   "repasa": [
+    "coat",
+    "cold"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Cosy at home. Touch home.",
+     "es": "Calentitos en casa. Toca la casa.",
+     "gl": "Quentiños na casa. Toca a casa.",
+     "palabras": [
+      "home"
+     ],
+     "respuesta": "home",
+     "opciones": [
+      "home",
+      "warm",
+      "blanket"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "At home, coat off. Where is the coat?",
+     "es": "En casa, fuera el abrigo. ¿Dónde está el abrigo?",
+     "gl": "Na casa, fóra o abrigo. Onde está o abrigo?",
+     "palabras": [
+      "coat",
+      "home"
+     ],
+     "respuesta": "coat",
+     "opciones": [
+      "warm",
+      "blanket",
+      "coat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A soft blanket. Touch the blanket.",
+     "es": "Una manta suave. Toca la manta.",
+     "gl": "Unha manta suave. Toca a manta.",
+     "palabras": [
+      "blanket"
+     ],
+     "respuesta": "blanket",
+     "opciones": [
+      "milk",
+      "blanket",
+      "bed"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Under the blanket I am warm. Touch warm.",
+     "es": "Debajo de la manta estoy calentito. Toca calentito.",
+     "gl": "Debaixo da manta estou quentiño. Toca quentiño.",
+     "palabras": [
+      "warm",
+      "blanket"
+     ],
+     "respuesta": "warm",
+     "opciones": [
+      "warm",
+      "milk",
+      "hot"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A cup of hot milk. Where is the milk?",
+     "es": "Una taza de leche caliente. ¿Dónde está la leche?",
+     "gl": "Unha cunca de leite quente. Onde está o leite?",
+     "palabras": [
+      "milk",
+      "hot"
+     ],
+     "respuesta": "milk",
+     "opciones": [
+      "hot",
+      "coat",
+      "milk"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Time for bed. Touch the bed.",
+     "es": "A la cama. Toca la cama.",
+     "gl": "Á cama. Toca a cama.",
+     "palabras": [
+      "bed"
+     ],
+     "respuesta": "bed",
+     "opciones": [
+      "cold",
+      "bed",
+      "coat"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Cold: shiver! Warm: hug yourself.",
+     "es": "Frío: ¡tiembla! Calentito: abrázate.",
+     "gl": "Frío: treme! Quentiño: abrázate.",
+     "palabras": [
+      "cold",
+      "warm"
+     ]
+    }
+   ],
+   "palabras": {
+    "bed": {
+     "clave": "bed",
+     "id": "3_4.decembro.s3.bed",
+     "en": "Bed",
+     "lamina": "pal_bed",
+     "significado": {
+      "gl": "Cama",
+      "es": "Cama"
+     }
+    },
+    "blanket": {
+     "clave": "blanket",
+     "id": "3_4.decembro.s3.blanket",
+     "en": "Blanket",
+     "lamina": "pal_blanket",
+     "significado": {
+      "gl": "Manta",
+      "es": "Manta"
+     }
+    },
+    "coat": {
+     "clave": "coat",
+     "id": "3_4.xaneiro.s1.coat",
+     "en": "Coat",
+     "lamina": "pal_coat",
+     "significado": {
+      "gl": "Abrigo",
+      "es": "Abrigo"
+     }
+    },
+    "cold": {
+     "clave": "cold",
+     "id": "3_4.decembro.s1.cold",
+     "en": "Cold",
+     "lamina": "pal_cold",
+     "significado": {
+      "gl": "Frío, fría",
+      "es": "Frío, fría"
+     }
+    },
+    "home": {
+     "clave": "home",
+     "id": "3_4.setembro.s3.home",
+     "en": "Home",
+     "lamina": "pal_home",
+     "significado": {
+      "gl": "Casa",
+      "es": "Casa"
+     }
+    },
+    "hot": {
+     "clave": "hot",
+     "id": "3_4.novembro.s2.hot",
+     "en": "Hot",
+     "lamina": "pal_hot",
+     "significado": {
+      "gl": "Quente",
+      "es": "Caliente"
+     }
+    },
+    "milk": {
+     "clave": "milk",
+     "id": "3_4.maio.s3.milk",
+     "en": "Milk",
+     "lamina": "pal_milk",
+     "significado": {
+      "gl": "Leite",
+      "es": "Leche"
+     }
+    },
+    "warm": {
+     "clave": "warm",
+     "id": "3_4.decembro.s1.warm",
+     "en": "Warm",
+     "lamina": "quente",
+     "significado": {
+      "gl": "Quentiño, quentiña",
+      "es": "Calentito, calentita"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xaneiro.s1",
+   "mes": 1,
+   "semana": 1,
+   "tema": {
+    "gl": "Imos no autobús",
+    "es": "Vamos en autobús"
+   },
+   "steam": {
+    "id": "STEAM-2_3-01",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Pan duro, pan brando",
+     "es": "Pan duro, pan blando"
+    }
+   },
+   "centro": "bus",
+   "satelites": [
+    "wheels",
+    "stop",
+    "go",
+    "driver",
+    "street"
+   ],
+   "conexiones": [
+    {
+     "de": "wheels",
+     "tipo": "partes",
+     "a": "bus"
+    },
+    {
+     "de": "driver",
+     "tipo": "lugar",
+     "a": "bus"
+    },
+    {
+     "de": "stop",
+     "tipo": "contrario",
+     "a": "go"
+    },
+    {
+     "de": "bus",
+     "tipo": "lugar",
+     "a": "street"
+    }
+   ],
+   "repasa": [
+    "home",
+    "big"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A big bus! Touch the bus.",
+     "es": "¡Un autobús grande! Toca el autobús.",
+     "gl": "Un autobús grande! Toca o autobús.",
+     "palabras": [
+      "bus",
+      "big"
+     ],
+     "respuesta": "bus",
+     "opciones": [
+      "bus",
+      "wheels",
+      "stop"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The wheels on the bus go round. Where are the wheels?",
+     "es": "Las ruedas del autobús dan vueltas. ¿Dónde están las ruedas?",
+     "gl": "As rodas do autobús dan voltas. Onde están as rodas?",
+     "palabras": [
+      "wheels",
+      "bus"
+     ],
+     "respuesta": "wheels",
+     "opciones": [
+      "stop",
+      "go",
+      "wheels"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Roll your arms like wheels.",
+     "es": "Gira los brazos como ruedas.",
+     "gl": "Xira os brazos coma rodas.",
+     "palabras": [
+      "wheels"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The driver drives the bus. Touch the driver.",
+     "es": "El conductor conduce el autobús. Toca el conductor.",
+     "gl": "O condutor conduce o autobús. Toca o condutor.",
+     "palabras": [
+      "driver",
+      "bus"
+     ],
+     "respuesta": "driver",
+     "opciones": [
+      "driver",
+      "go",
+      "street"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bus goes down the street. Where is the street?",
+     "es": "El autobús va por la calle. ¿Dónde está la calle?",
+     "gl": "O autobús vai pola rúa. Onde está a rúa?",
+     "palabras": [
+      "street"
+     ],
+     "respuesta": "street",
+     "opciones": [
+      "driver",
+      "home",
+      "street"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Bus stop! Stop! Touch stop.",
+     "es": "¡Parada! ¡Para! Toca parar.",
+     "gl": "Parada! Para! Toca parar.",
+     "palabras": [
+      "stop",
+      "bus"
+     ],
+     "respuesta": "stop",
+     "opciones": [
+      "big",
+      "stop",
+      "home"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Go, bus, go! We go home. Touch go.",
+     "es": "¡Vamos, autobús! Volvemos a casa. Toca ir.",
+     "gl": "Vamos, autobús! Volvemos á casa. Toca ir.",
+     "palabras": [
+      "go",
+      "home"
+     ],
+     "respuesta": "go",
+     "opciones": [
+      "go",
+      "big",
+      "bus"
+     ]
+    }
+   ],
+   "palabras": {
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "bus": {
+     "clave": "bus",
+     "id": "3_4.xaneiro.s3.bus",
+     "en": "Bus",
+     "lamina": "pal_bus",
+     "significado": {
+      "gl": "Autobús",
+      "es": "Autobús"
+     }
+    },
+    "driver": {
+     "clave": "driver",
+     "id": "2_3.xaneiro.s1.driver",
+     "en": "Driver",
+     "lamina": "pal_driver",
+     "significado": {
+      "gl": "Condutor",
+      "es": "Conductor"
+     }
+    },
+    "go": {
+     "clave": "go",
+     "id": "3_4.xaneiro.s3.go",
+     "en": "Go",
+     "lamina": "pal_go",
+     "significado": {
+      "gl": "Ir",
+      "es": "Ir"
+     }
+    },
+    "home": {
+     "clave": "home",
+     "id": "3_4.setembro.s3.home",
+     "en": "Home",
+     "lamina": "pal_home",
+     "significado": {
+      "gl": "Casa",
+      "es": "Casa"
+     }
+    },
+    "stop": {
+     "clave": "stop",
+     "id": "3_4.outubro.s1.stop",
+     "en": "Stop",
+     "lamina": "pal_stop",
+     "significado": {
+      "gl": "Parar",
+      "es": "Parar"
+     }
+    },
+    "street": {
+     "clave": "street",
+     "id": "2_3.xaneiro.s3.pavement",
+     "en": "Street",
+     "lamina": "pal_street",
+     "significado": {
+      "gl": "Rúa",
+      "es": "Calle"
+     }
+    },
+    "wheels": {
+     "clave": "wheels",
+     "id": "0_2.marzo.s3.wheels",
+     "en": "Wheels",
+     "lamina": "pal_wheels",
+     "significado": {
+      "gl": "Rodas",
+      "es": "Ruedas"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xaneiro.s2",
+   "mes": 1,
+   "semana": 2,
+   "tema": {
+    "gl": "Rápido e amodo",
+    "es": "Rápido y despacio"
+   },
+   "steam": {
+    "id": "STEAM-2_3-01",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Pan duro, pan brando",
+     "es": "Pan duro, pan blando"
+    }
+   },
+   "centro": "fast",
+   "satelites": [
+    "slow",
+    "car",
+    "snail",
+    "run",
+    "walk"
+   ],
+   "conexiones": [
+    {
+     "de": "fast",
+     "tipo": "contrario",
+     "a": "slow"
+    },
+    {
+     "de": "car",
+     "tipo": "tipo",
+     "a": "fast"
+    },
+    {
+     "de": "snail",
+     "tipo": "tipo",
+     "a": "slow"
+    },
+    {
+     "de": "run",
+     "tipo": "tipo",
+     "a": "fast"
+    }
+   ],
+   "repasa": [
+    "bus",
+    "stop"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Zoom, fast! Touch fast.",
+     "es": "¡Brum, rápido! Toca rápido.",
+     "gl": "Brum, rápido! Toca rápido.",
+     "palabras": [
+      "fast"
+     ],
+     "respuesta": "fast",
+     "opciones": [
+      "fast",
+      "slow",
+      "car"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A fast car. Where is the car?",
+     "es": "Un coche rápido. ¿Dónde está el coche?",
+     "gl": "Un coche rápido. Onde está o coche?",
+     "palabras": [
+      "car",
+      "fast"
+     ],
+     "respuesta": "car",
+     "opciones": [
+      "slow",
+      "snail",
+      "car"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Slow, slow... Touch slow.",
+     "es": "Despacio, despacio... Toca despacio.",
+     "gl": "Amodo, amodo... Toca amodo.",
+     "palabras": [
+      "slow"
+     ],
+     "respuesta": "slow",
+     "opciones": [
+      "run",
+      "slow",
+      "snail"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The snail is slow. Touch the snail.",
+     "es": "El caracol va despacio. Toca el caracol.",
+     "gl": "O caracol vai amodo. Toca o caracol.",
+     "palabras": [
+      "snail",
+      "slow"
+     ],
+     "respuesta": "snail",
+     "opciones": [
+      "snail",
+      "run",
+      "walk"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Run fast! Walk slow.",
+     "es": "¡Corre rápido! Anda despacio.",
+     "gl": "Corre rápido! Anda amodo.",
+     "palabras": [
+      "run",
+      "fast",
+      "walk",
+      "slow"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bus goes, the bus stops. Touch the bus.",
+     "es": "El autobús va, el autobús para. Toca el autobús.",
+     "gl": "O autobús vai, o autobús para. Toca o autobús.",
+     "palabras": [
+      "bus",
+      "stop"
+     ],
+     "respuesta": "bus",
+     "opciones": [
+      "stop",
+      "bus",
+      "walk"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Let's walk. Where is walk?",
+     "es": "Vamos a andar. ¿Dónde está andar?",
+     "gl": "Imos andar. Onde está andar?",
+     "palabras": [
+      "walk"
+     ],
+     "respuesta": "walk",
+     "opciones": [
+      "walk",
+      "stop",
+      "fast"
+     ]
+    }
+   ],
+   "palabras": {
+    "bus": {
+     "clave": "bus",
+     "id": "3_4.xaneiro.s3.bus",
+     "en": "Bus",
+     "lamina": "pal_bus",
+     "significado": {
+      "gl": "Autobús",
+      "es": "Autobús"
+     }
+    },
+    "car": {
+     "clave": "car",
+     "id": "3_4.xaneiro.s3.car",
+     "en": "Car",
+     "lamina": "pal_car",
+     "significado": {
+      "gl": "Coche",
+      "es": "Coche"
+     }
+    },
+    "fast": {
+     "clave": "fast",
+     "id": "3_4.outubro.s3.fast",
+     "en": "Fast",
+     "lamina": "pal_fast",
+     "significado": {
+      "gl": "Rápido, rápida",
+      "es": "Rápido, rápida"
+     }
+    },
+    "run": {
+     "clave": "run",
+     "id": "3_4.novembro.s3.run",
+     "en": "Run",
+     "lamina": "pal_run",
+     "significado": {
+      "gl": "Correr",
+      "es": "Correr"
+     }
+    },
+    "slow": {
+     "clave": "slow",
+     "id": "3_4.outubro.s3.slow",
+     "en": "Slow",
+     "lamina": "pal_slow",
+     "significado": {
+      "gl": "Lento, lenta",
+      "es": "Lento, lenta"
+     }
+    },
+    "snail": {
+     "clave": "snail",
+     "id": "3_4.abril.s3.snail",
+     "en": "Snail",
+     "lamina": "pal_snail",
+     "significado": {
+      "gl": "Caracol",
+      "es": "Caracol"
+     }
+    },
+    "stop": {
+     "clave": "stop",
+     "id": "3_4.outubro.s1.stop",
+     "en": "Stop",
+     "lamina": "pal_stop",
+     "significado": {
+      "gl": "Parar",
+      "es": "Parar"
+     }
+    },
+    "walk": {
+     "clave": "walk",
+     "id": "3_4.outubro.s1.walk",
+     "en": "Walk",
+     "lamina": "pal_walk",
+     "significado": {
+      "gl": "Camiñar",
+      "es": "Caminar"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xaneiro.s3",
+   "mes": 1,
+   "semana": 3,
+   "tema": {
+    "gl": "Pola cidade",
+    "es": "Por la ciudad"
+   },
+   "steam": {
+    "id": "STEAM-2_3-01",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Pan duro, pan brando",
+     "es": "Pan duro, pan blando"
+    }
+   },
+   "centro": "street",
+   "satelites": [
+    "car",
+    "bike",
+    "shop",
+    "dog",
+    "bread"
+   ],
+   "conexiones": [
+    {
+     "de": "car",
+     "tipo": "lugar",
+     "a": "street"
+    },
+    {
+     "de": "bike",
+     "tipo": "lugar",
+     "a": "street"
+    },
+    {
+     "de": "bread",
+     "tipo": "lugar",
+     "a": "shop"
+    },
+    {
+     "de": "dog",
+     "tipo": "accion",
+     "a": "walk"
+    }
+   ],
+   "repasa": [
+    "bus",
+    "fast"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "In the city: the street. Touch the street.",
+     "es": "En la ciudad: la calle. Toca la calle.",
+     "gl": "Na cidade: a rúa. Toca a rúa.",
+     "palabras": [
+      "street"
+     ],
+     "respuesta": "street",
+     "opciones": [
+      "street",
+      "car",
+      "bike"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Beep, beep! A car in the street. Where is the car?",
+     "es": "¡Pi, pi! Un coche en la calle. ¿Dónde está el coche?",
+     "gl": "Pi, pi! Un coche na rúa. Onde está o coche?",
+     "palabras": [
+      "car",
+      "street"
+     ],
+     "respuesta": "car",
+     "opciones": [
+      "bike",
+      "shop",
+      "car"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Ring, ring! A bike. Touch the bike.",
+     "es": "¡Rin, rin! Una bici. Toca la bici.",
+     "gl": "Rin, rin! Unha bici. Toca a bici.",
+     "palabras": [
+      "bike"
+     ],
+     "respuesta": "bike",
+     "opciones": [
+      "dog",
+      "bike",
+      "shop"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "We go to the shop. Where is the shop?",
+     "es": "Vamos a la tienda. ¿Dónde está la tienda?",
+     "gl": "Imos á tenda. Onde está a tenda?",
+     "palabras": [
+      "shop"
+     ],
+     "respuesta": "shop",
+     "opciones": [
+      "shop",
+      "dog",
+      "bread"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Bread from the shop. Touch the bread.",
+     "es": "Pan de la tienda. Toca el pan.",
+     "gl": "Pan da tenda. Toca o pan.",
+     "palabras": [
+      "bread",
+      "shop"
+     ],
+     "respuesta": "bread",
+     "opciones": [
+      "dog",
+      "bus",
+      "bread"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Squeeze the soft bread. Is it soft? Is it hard?",
+     "es": "Aprieta el pan. ¿Está blando? ¿Está duro?",
+     "gl": "Aperta o pan. Está brando? Está duro?",
+     "palabras": [
+      "bread"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A dog runs fast. Touch the dog.",
+     "es": "Un perro corre rápido. Toca el perro.",
+     "gl": "Un can corre rápido. Toca o can.",
+     "palabras": [
+      "dog",
+      "fast"
+     ],
+     "respuesta": "dog",
+     "opciones": [
+      "dog",
+      "fast",
+      "street"
+     ]
+    }
+   ],
+   "palabras": {
+    "bike": {
+     "clave": "bike",
+     "id": "3_4.xaneiro.s3.bike",
+     "en": "Bike",
+     "lamina": "pal_bike",
+     "significado": {
+      "gl": "Bicicleta",
+      "es": "Bici"
+     }
+    },
+    "bread": {
+     "clave": "bread",
+     "id": "3_4.maio.s3.bread",
+     "en": "Bread",
+     "lamina": "pal_bread",
+     "significado": {
+      "gl": "Pan",
+      "es": "Pan"
+     }
+    },
+    "bus": {
+     "clave": "bus",
+     "id": "3_4.xaneiro.s3.bus",
+     "en": "Bus",
+     "lamina": "pal_bus",
+     "significado": {
+      "gl": "Autobús",
+      "es": "Autobús"
+     }
+    },
+    "car": {
+     "clave": "car",
+     "id": "3_4.xaneiro.s3.car",
+     "en": "Car",
+     "lamina": "pal_car",
+     "significado": {
+      "gl": "Coche",
+      "es": "Coche"
+     }
+    },
+    "dog": {
+     "clave": "dog",
+     "id": "3_4.febreiro.s1.dog",
+     "en": "Dog",
+     "lamina": "pal_dog",
+     "significado": {
+      "gl": "Can",
+      "es": "Perro"
+     }
+    },
+    "fast": {
+     "clave": "fast",
+     "id": "3_4.outubro.s3.fast",
+     "en": "Fast",
+     "lamina": "pal_fast",
+     "significado": {
+      "gl": "Rápido, rápida",
+      "es": "Rápido, rápida"
+     }
+    },
+    "shop": {
+     "clave": "shop",
+     "id": "2_3.xaneiro.s3.shop",
+     "en": "Shop",
+     "lamina": "pal_shop",
+     "significado": {
+      "gl": "Tenda",
+      "es": "Tienda"
+     }
+    },
+    "street": {
+     "clave": "street",
+     "id": "2_3.xaneiro.s3.pavement",
+     "en": "Street",
+     "lamina": "pal_street",
+     "significado": {
+      "gl": "Rúa",
+      "es": "Calle"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xaneiro.s4",
+   "mes": 1,
+   "semana": 4,
+   "tema": {
+    "gl": "No porto",
+    "es": "En el puerto"
+   },
+   "steam": {
+    "id": "STEAM-2_3-01",
+    "fenomeno": "materia",
+    "titulo": {
+     "gl": "Pan duro, pan brando",
+     "es": "Pan duro, pan blando"
+    }
+   },
+   "centro": "boat",
+   "satelites": [
+    "fish",
+    "sea",
+    "water",
+    "big",
+    "small"
+   ],
+   "conexiones": [
+    {
+     "de": "boat",
+     "tipo": "lugar",
+     "a": "sea"
+    },
+    {
+     "de": "fish",
+     "tipo": "lugar",
+     "a": "water"
+    },
+    {
+     "de": "big",
+     "tipo": "contrario",
+     "a": "small"
+    },
+    {
+     "de": "boat",
+     "tipo": "steam",
+     "a": "water"
+    }
+   ],
+   "repasa": [
+    "street",
+    "car"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "At the port: a boat! Touch the boat.",
+     "es": "En el puerto: ¡un barco! Toca el barco.",
+     "gl": "No porto: un barco! Toca o barco.",
+     "palabras": [
+      "boat"
+     ],
+     "respuesta": "boat",
+     "opciones": [
+      "boat",
+      "fish",
+      "sea"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The boat goes on the sea. Where is the sea?",
+     "es": "El barco va por el mar. ¿Dónde está el mar?",
+     "gl": "O barco vai polo mar. Onde está o mar?",
+     "palabras": [
+      "sea",
+      "boat"
+     ],
+     "respuesta": "sea",
+     "opciones": [
+      "fish",
+      "water",
+      "sea"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Splash, water! Touch the water.",
+     "es": "¡Chof, agua! Toca el agua.",
+     "gl": "Chof, auga! Toca a auga.",
+     "palabras": [
+      "water"
+     ],
+     "respuesta": "water",
+     "opciones": [
+      "big",
+      "water",
+      "sea"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A fish in the water. Where is the fish?",
+     "es": "Un pez en el agua. ¿Dónde está el pez?",
+     "gl": "Un peixe na auga. Onde está o peixe?",
+     "palabras": [
+      "fish",
+      "water"
+     ],
+     "respuesta": "fish",
+     "opciones": [
+      "fish",
+      "big",
+      "small"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big boat. Touch big.",
+     "es": "Un barco grande. Toca grande.",
+     "gl": "Un barco grande. Toca grande.",
+     "palabras": [
+      "big",
+      "boat"
+     ],
+     "respuesta": "big",
+     "opciones": [
+      "small",
+      "street",
+      "big"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A small boat. Touch small.",
+     "es": "Un barco pequeño. Toca pequeño.",
+     "gl": "Un barco pequeno. Toca pequeno.",
+     "palabras": [
+      "small",
+      "boat"
+     ],
+     "respuesta": "small",
+     "opciones": [
+      "car",
+      "small",
+      "street"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Drive a car, now row a boat!",
+     "es": "Conduce un coche y ahora rema en un barco.",
+     "gl": "Conduce un coche e agora rema nun barco.",
+     "palabras": [
+      "car",
+      "boat"
+     ]
+    }
+   ],
+   "palabras": {
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "boat": {
+     "clave": "boat",
+     "id": "3_4.xuno.s1.boat",
+     "en": "Boat",
+     "lamina": "barco",
+     "significado": {
+      "gl": "Barco",
+      "es": "Barco"
+     }
+    },
+    "car": {
+     "clave": "car",
+     "id": "3_4.xaneiro.s3.car",
+     "en": "Car",
+     "lamina": "pal_car",
+     "significado": {
+      "gl": "Coche",
+      "es": "Coche"
+     }
+    },
+    "fish": {
+     "clave": "fish",
+     "id": "3_4.xuno.s1.fish",
+     "en": "Fish",
+     "lamina": "pal_fish",
+     "significado": {
+      "gl": "Peixe",
+      "es": "Pez"
+     }
+    },
+    "sea": {
+     "clave": "sea",
+     "id": "3_4.xuno.s1.sea",
+     "en": "Sea",
+     "lamina": "pal_sea",
+     "significado": {
+      "gl": "Mar",
+      "es": "Mar"
+     }
+    },
+    "small": {
+     "clave": "small",
+     "id": "3_4.outubro.s1.small",
+     "en": "Small",
+     "lamina": "pal_small",
+     "significado": {
+      "gl": "Pequeno, pequena",
+      "es": "Pequeño, pequeña"
+     }
+    },
+    "street": {
+     "clave": "street",
+     "id": "2_3.xaneiro.s3.pavement",
+     "en": "Street",
+     "lamina": "pal_street",
+     "significado": {
+      "gl": "Rúa",
+      "es": "Calle"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.febreiro.s1",
+   "mes": 2,
+   "semana": 1,
+   "tema": {
+    "gl": "Disfraces de animais",
+    "es": "Disfraces de animales"
+   },
+   "steam": {
+    "id": "STEAM-2_3-02",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A estrela da mazá",
+     "es": "La estrella de la manzana"
+    }
+   },
+   "centro": "mask",
+   "satelites": [
+    "cat",
+    "dog",
+    "lion",
+    "costume",
+    "hat"
+   ],
+   "conexiones": [
+    {
+     "de": "mask",
+     "tipo": "partes",
+     "a": "costume"
+    },
+    {
+     "de": "cat",
+     "tipo": "tipo",
+     "a": "mask"
+    },
+    {
+     "de": "lion",
+     "tipo": "tipo",
+     "a": "mask"
+    },
+    {
+     "de": "hat",
+     "tipo": "partes",
+     "a": "costume"
+    }
+   ],
+   "repasa": [
+    "fish",
+    "happy"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A mask for carnival! Touch the mask.",
+     "es": "¡Una máscara de carnaval! Toca la máscara.",
+     "gl": "Unha máscara de entroido! Toca a máscara.",
+     "palabras": [
+      "mask"
+     ],
+     "respuesta": "mask",
+     "opciones": [
+      "mask",
+      "cat",
+      "dog"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A cat mask. Meow! Where is the cat?",
+     "es": "Una máscara de gato. ¡Miau! ¿Dónde está el gato?",
+     "gl": "Unha máscara de gato. Miau! Onde está o gato?",
+     "palabras": [
+      "cat",
+      "mask"
+     ],
+     "respuesta": "cat",
+     "opciones": [
+      "dog",
+      "lion",
+      "cat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Woof, woof! Touch the dog.",
+     "es": "¡Guau, guau! Toca el perro.",
+     "gl": "Guau, guau! Toca o can.",
+     "palabras": [
+      "dog"
+     ],
+     "respuesta": "dog",
+     "opciones": [
+      "costume",
+      "dog",
+      "lion"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Roar! I am a lion. Touch the lion.",
+     "es": "¡Grrr! Soy un león. Toca el león.",
+     "gl": "Grrr! Son un león. Toca o león.",
+     "palabras": [
+      "lion"
+     ],
+     "respuesta": "lion",
+     "opciones": [
+      "lion",
+      "costume",
+      "hat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A happy costume. Where is the costume?",
+     "es": "Un disfraz alegre. ¿Dónde está el disfraz?",
+     "gl": "Un disfrace alegre. Onde está o disfrace?",
+     "palabras": [
+      "costume",
+      "happy"
+     ],
+     "respuesta": "costume",
+     "opciones": [
+      "hat",
+      "fish",
+      "costume"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A funny hat. Touch the hat.",
+     "es": "Un gorro divertido. Toca el gorro.",
+     "gl": "Un gorro divertido. Toca o gorro.",
+     "palabras": [
+      "hat"
+     ],
+     "respuesta": "hat",
+     "opciones": [
+      "happy",
+      "hat",
+      "fish"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Be a fish: swim! Be a cat: meow!",
+     "es": "Sé un pez: ¡nada! Sé un gato: ¡miau!",
+     "gl": "Se un peixe: nada! Se un gato: miau!",
+     "palabras": [
+      "fish",
+      "cat"
+     ]
+    }
+   ],
+   "palabras": {
+    "cat": {
+     "clave": "cat",
+     "id": "3_4.febreiro.s1.cat",
+     "en": "Cat",
+     "lamina": "pal_cat",
+     "significado": {
+      "gl": "Gato",
+      "es": "Gato"
+     }
+    },
+    "costume": {
+     "clave": "costume",
+     "id": "3_4.febreiro.s4.costume",
+     "en": "Costume",
+     "lamina": "pal_costume",
+     "significado": {
+      "gl": "Disfrace",
+      "es": "Disfraz"
+     }
+    },
+    "dog": {
+     "clave": "dog",
+     "id": "3_4.febreiro.s1.dog",
+     "en": "Dog",
+     "lamina": "pal_dog",
+     "significado": {
+      "gl": "Can",
+      "es": "Perro"
+     }
+    },
+    "fish": {
+     "clave": "fish",
+     "id": "3_4.xuno.s1.fish",
+     "en": "Fish",
+     "lamina": "pal_fish",
+     "significado": {
+      "gl": "Peixe",
+      "es": "Pez"
+     }
+    },
+    "happy": {
+     "clave": "happy",
+     "id": "3_4.setembro.s1.happy",
+     "en": "Happy",
+     "lamina": "pal_happy",
+     "significado": {
+      "gl": "Contento, contenta",
+      "es": "Contento, contenta"
+     }
+    },
+    "hat": {
+     "clave": "hat",
+     "id": "3_4.xaneiro.s1.hat",
+     "en": "Hat",
+     "lamina": "pal_hat",
+     "significado": {
+      "gl": "Gorro",
+      "es": "Gorro"
+     }
+    },
+    "lion": {
+     "clave": "lion",
+     "id": "3_4.febreiro.s3.lion",
+     "en": "Lion",
+     "lamina": "pal_lion",
+     "significado": {
+      "gl": "León",
+      "es": "León"
+     }
+    },
+    "mask": {
+     "clave": "mask",
+     "id": "3_4.febreiro.s4.mask",
+     "en": "Mask",
+     "lamina": "pal_mask",
+     "significado": {
+      "gl": "Máscara",
+      "es": "Máscara"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.febreiro.s2",
+   "mes": 2,
+   "semana": 2,
+   "tema": {
+    "gl": "Na selva",
+    "es": "En la selva"
+   },
+   "steam": {
+    "id": "STEAM-2_3-02",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A estrela da mazá",
+     "es": "La estrella de la manzana"
+    }
+   },
+   "centro": "monkey",
+   "satelites": [
+    "lion",
+    "elephant",
+    "snake",
+    "tree",
+    "banana"
+   ],
+   "conexiones": [
+    {
+     "de": "monkey",
+     "tipo": "lugar",
+     "a": "tree"
+    },
+    {
+     "de": "monkey",
+     "tipo": "sabor",
+     "a": "banana"
+    },
+    {
+     "de": "elephant",
+     "tipo": "tamano",
+     "a": "big"
+    },
+    {
+     "de": "snake",
+     "tipo": "tipo",
+     "a": "lion"
+    }
+   ],
+   "repasa": [
+    "big",
+    "mask"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "In the jungle: a monkey! Touch the monkey.",
+     "es": "En la selva: ¡un mono! Toca el mono.",
+     "gl": "Na selva: un mono! Toca o mono.",
+     "palabras": [
+      "monkey"
+     ],
+     "respuesta": "monkey",
+     "opciones": [
+      "monkey",
+      "lion",
+      "elephant"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The monkey climbs the tree. Where is the tree?",
+     "es": "El mono trepa al árbol. ¿Dónde está el árbol?",
+     "gl": "O mono rube á árbore. Onde está a árbore?",
+     "palabras": [
+      "tree",
+      "monkey"
+     ],
+     "respuesta": "tree",
+     "opciones": [
+      "lion",
+      "elephant",
+      "tree"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The monkey eats a banana. Touch the banana.",
+     "es": "El mono come un plátano. Toca el plátano.",
+     "gl": "O mono come un plátano. Toca o plátano.",
+     "palabras": [
+      "banana",
+      "monkey"
+     ],
+     "respuesta": "banana",
+     "opciones": [
+      "snake",
+      "banana",
+      "elephant"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big elephant. Where is the elephant?",
+     "es": "Un elefante grande. ¿Dónde está el elefante?",
+     "gl": "Un elefante grande. Onde está o elefante?",
+     "palabras": [
+      "elephant",
+      "big"
+     ],
+     "respuesta": "elephant",
+     "opciones": [
+      "elephant",
+      "tree",
+      "banana"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Sss! A snake. Touch the snake.",
+     "es": "¡Sss! Una serpiente. Toca la serpiente.",
+     "gl": "Sss! Unha serpe. Toca a serpe.",
+     "palabras": [
+      "snake"
+     ],
+     "respuesta": "snake",
+     "opciones": [
+      "banana",
+      "big",
+      "snake"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A lion mask. Roar! Touch the lion.",
+     "es": "Una máscara de león. ¡Grrr! Toca el león.",
+     "gl": "Unha máscara de león. Grrr! Toca o león.",
+     "palabras": [
+      "lion",
+      "mask"
+     ],
+     "respuesta": "lion",
+     "opciones": [
+      "mask",
+      "lion",
+      "big"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Jump like a monkey, walk like an elephant.",
+     "es": "Salta como un mono y anda como un elefante.",
+     "gl": "Salta coma un mono e anda coma un elefante.",
+     "palabras": [
+      "monkey",
+      "elephant"
+     ]
+    }
+   ],
+   "palabras": {
+    "banana": {
+     "clave": "banana",
+     "id": "3_4.marzo.s3.banana",
+     "en": "Banana",
+     "lamina": "pal_pal_banana",
+     "significado": {
+      "gl": "Plátano",
+      "es": "Plátano"
+     }
+    },
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "elephant": {
+     "clave": "elephant",
+     "id": "3_4.febreiro.s3.elephant",
+     "en": "Elephant",
+     "lamina": "pal_elephant",
+     "significado": {
+      "gl": "Elefante",
+      "es": "Elefante"
+     }
+    },
+    "lion": {
+     "clave": "lion",
+     "id": "3_4.febreiro.s3.lion",
+     "en": "Lion",
+     "lamina": "pal_lion",
+     "significado": {
+      "gl": "León",
+      "es": "León"
+     }
+    },
+    "mask": {
+     "clave": "mask",
+     "id": "3_4.febreiro.s4.mask",
+     "en": "Mask",
+     "lamina": "pal_mask",
+     "significado": {
+      "gl": "Máscara",
+      "es": "Máscara"
+     }
+    },
+    "monkey": {
+     "clave": "monkey",
+     "id": "3_4.febreiro.s3.monkey",
+     "en": "Monkey",
+     "lamina": "pal_monkey",
+     "significado": {
+      "gl": "Mono",
+      "es": "Mono"
+     }
+    },
+    "snake": {
+     "clave": "snake",
+     "id": "3_4.febreiro.s3.snake",
+     "en": "Snake",
+     "lamina": "pal_pal_snake",
+     "significado": {
+      "gl": "Serpe",
+      "es": "Serpiente"
+     }
+    },
+    "tree": {
+     "clave": "tree",
+     "id": "3_4.novembro.s1.tree",
+     "en": "Tree",
+     "lamina": "pal_tree",
+     "significado": {
+      "gl": "Árbore",
+      "es": "Árbol"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.febreiro.s3",
+   "mes": 2,
+   "semana": 3,
+   "tema": {
+    "gl": "Animais do frío",
+    "es": "Animales del frío"
+   },
+   "steam": {
+    "id": "STEAM-2_3-02",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A estrela da mazá",
+     "es": "La estrella de la manzana"
+    }
+   },
+   "centro": "snow",
+   "satelites": [
+    "ice",
+    "cold",
+    "bear",
+    "fish",
+    "white"
+   ],
+   "conexiones": [
+    {
+     "de": "snow",
+     "tipo": "sensacion",
+     "a": "cold"
+    },
+    {
+     "de": "ice",
+     "tipo": "sensacion",
+     "a": "cold"
+    },
+    {
+     "de": "snow",
+     "tipo": "color",
+     "a": "white"
+    },
+    {
+     "de": "bear",
+     "tipo": "accion",
+     "a": "fish"
+    }
+   ],
+   "repasa": [
+    "coat",
+    "hat"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Animals of the snow. Touch the snow.",
+     "es": "Animales de la nieve. Toca la nieve.",
+     "gl": "Animais da neve. Toca a neve.",
+     "palabras": [
+      "snow"
+     ],
+     "respuesta": "snow",
+     "opciones": [
+      "snow",
+      "ice",
+      "cold"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The snow is white. Touch white.",
+     "es": "La nieve es blanca. Toca el blanco.",
+     "gl": "A neve é branca. Toca o branco.",
+     "palabras": [
+      "white",
+      "snow"
+     ],
+     "respuesta": "white",
+     "opciones": [
+      "ice",
+      "cold",
+      "white"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Slippery ice! Where is the ice?",
+     "es": "¡Hielo que resbala! ¿Dónde está el hielo?",
+     "gl": "Xeo que esvara! Onde está o xeo?",
+     "palabras": [
+      "ice"
+     ],
+     "respuesta": "ice",
+     "opciones": [
+      "fish",
+      "ice",
+      "bear"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Ice is cold. Touch cold.",
+     "es": "El hielo está frío. Toca frío.",
+     "gl": "O xeo está frío. Toca frío.",
+     "palabras": [
+      "cold",
+      "ice"
+     ],
+     "respuesta": "cold",
+     "opciones": [
+      "cold",
+      "fish",
+      "white"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big white bear. Touch the bear.",
+     "es": "Un oso grande y blanco. Toca el oso.",
+     "gl": "Un oso grande e branco. Toca o oso.",
+     "palabras": [
+      "bear",
+      "white"
+     ],
+     "respuesta": "bear",
+     "opciones": [
+      "white",
+      "coat",
+      "bear"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bear catches a fish. Where is the fish?",
+     "es": "El oso pesca un pez. ¿Dónde está el pez?",
+     "gl": "O oso pesca un peixe. Onde está o peixe?",
+     "palabras": [
+      "fish",
+      "bear"
+     ],
+     "respuesta": "fish",
+     "opciones": [
+      "hat",
+      "fish",
+      "coat"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "So cold! Put on your coat and hat.",
+     "es": "¡Qué frío! Ponte el abrigo y el gorro.",
+     "gl": "Que frío! Pon o abrigo e o gorro.",
+     "palabras": [
+      "coat",
+      "hat",
+      "cold"
+     ]
+    }
+   ],
+   "palabras": {
+    "bear": {
+     "clave": "bear",
+     "id": "3_4.febreiro.s3.bear",
+     "en": "Bear",
+     "lamina": "pal_bear",
+     "significado": {
+      "gl": "Oso",
+      "es": "Oso"
+     }
+    },
+    "coat": {
+     "clave": "coat",
+     "id": "3_4.xaneiro.s1.coat",
+     "en": "Coat",
+     "lamina": "pal_coat",
+     "significado": {
+      "gl": "Abrigo",
+      "es": "Abrigo"
+     }
+    },
+    "cold": {
+     "clave": "cold",
+     "id": "3_4.decembro.s1.cold",
+     "en": "Cold",
+     "lamina": "pal_cold",
+     "significado": {
+      "gl": "Frío, fría",
+      "es": "Frío, fría"
+     }
+    },
+    "fish": {
+     "clave": "fish",
+     "id": "3_4.xuno.s1.fish",
+     "en": "Fish",
+     "lamina": "pal_fish",
+     "significado": {
+      "gl": "Peixe",
+      "es": "Pez"
+     }
+    },
+    "hat": {
+     "clave": "hat",
+     "id": "3_4.xaneiro.s1.hat",
+     "en": "Hat",
+     "lamina": "pal_hat",
+     "significado": {
+      "gl": "Gorro",
+      "es": "Gorro"
+     }
+    },
+    "ice": {
+     "clave": "ice",
+     "id": "3_4.decembro.s1.ice",
+     "en": "Ice",
+     "lamina": "pal_ice",
+     "significado": {
+      "gl": "Xeo",
+      "es": "Hielo"
+     }
+    },
+    "snow": {
+     "clave": "snow",
+     "id": "3_4.decembro.s1.snow",
+     "en": "Snow",
+     "lamina": "pal_pal_snow",
+     "significado": {
+      "gl": "Neve",
+      "es": "Nieve"
+     }
+    },
+    "white": {
+     "clave": "white",
+     "id": "3_4.decembro.s1.white",
+     "en": "White",
+     "lamina": "pal_white",
+     "significado": {
+      "gl": "Branco, branca",
+      "es": "Blanco, blanca"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.febreiro.s4",
+   "mes": 2,
+   "semana": 4,
+   "tema": {
+    "gl": "O desfile de animais",
+    "es": "El desfile de animales"
+   },
+   "steam": {
+    "id": "STEAM-2_3-02",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A estrela da mazá",
+     "es": "La estrella de la manzana"
+    }
+   },
+   "centro": "parade",
+   "satelites": [
+    "drum",
+    "duck",
+    "march",
+    "costume",
+    "music"
+   ],
+   "conexiones": [
+    {
+     "de": "drum",
+     "tipo": "partes",
+     "a": "music"
+    },
+    {
+     "de": "march",
+     "tipo": "accion",
+     "a": "parade"
+    },
+    {
+     "de": "costume",
+     "tipo": "partes",
+     "a": "parade"
+    },
+    {
+     "de": "duck",
+     "tipo": "accion",
+     "a": "march"
+    }
+   ],
+   "repasa": [
+    "lion",
+    "monkey"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "The animal parade! Touch the parade.",
+     "es": "¡El desfile de animales! Toca el desfile.",
+     "gl": "O desfile de animais! Toca o desfile.",
+     "palabras": [
+      "parade"
+     ],
+     "respuesta": "parade",
+     "opciones": [
+      "parade",
+      "drum",
+      "duck"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Boom, boom, the drum. Where is the drum?",
+     "es": "Bum, bum, el tambor. ¿Dónde está el tambor?",
+     "gl": "Bum, bum, o tambor. Onde está o tambor?",
+     "palabras": [
+      "drum"
+     ],
+     "respuesta": "drum",
+     "opciones": [
+      "duck",
+      "march",
+      "drum"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "March to the drum: left, right, left, right!",
+     "es": "Marcha con el tambor: ¡izquierda, derecha, izquierda, derecha!",
+     "gl": "Marcha co tambor: esquerda, dereita, esquerda, dereita!",
+     "palabras": [
+      "march",
+      "drum"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Quack! The duck marches too. Touch the duck.",
+     "es": "¡Cuac! El pato también marcha. Toca el pato.",
+     "gl": "Cuac! O pato tamén marcha. Toca o pato.",
+     "palabras": [
+      "duck",
+      "march"
+     ],
+     "respuesta": "duck",
+     "opciones": [
+      "duck",
+      "costume",
+      "music"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Roar! A lion in the parade. Where is the lion?",
+     "es": "¡Grrr! Un león en el desfile. ¿Dónde está el león?",
+     "gl": "Grrr! Un león no desfile. Onde está o león?",
+     "palabras": [
+      "lion"
+     ],
+     "respuesta": "lion",
+     "opciones": [
+      "costume",
+      "music",
+      "lion"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A monkey costume. Touch the monkey.",
+     "es": "Un disfraz de mono. Toca el mono.",
+     "gl": "Un disfrace de mono. Toca o mono.",
+     "palabras": [
+      "monkey",
+      "costume"
+     ],
+     "respuesta": "monkey",
+     "opciones": [
+      "lion",
+      "monkey",
+      "music"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Parade music! Touch the music.",
+     "es": "¡Música de desfile! Toca la música.",
+     "gl": "Música de desfile! Toca a música.",
+     "palabras": [
+      "music",
+      "parade"
+     ],
+     "respuesta": "music",
+     "opciones": [
+      "music",
+      "monkey",
+      "parade"
+     ]
+    }
+   ],
+   "palabras": {
+    "costume": {
+     "clave": "costume",
+     "id": "3_4.febreiro.s4.costume",
+     "en": "Costume",
+     "lamina": "pal_costume",
+     "significado": {
+      "gl": "Disfrace",
+      "es": "Disfraz"
+     }
+    },
+    "drum": {
+     "clave": "drum",
+     "id": "3_4.marzo.s4.drum",
+     "en": "Drum",
+     "lamina": "pal_drum",
+     "significado": {
+      "gl": "Tambor",
+      "es": "Tambor"
+     }
+    },
+    "duck": {
+     "clave": "duck",
+     "id": "3_4.febreiro.s2.duck",
+     "en": "Duck",
+     "lamina": "pal_duck",
+     "significado": {
+      "gl": "Pato",
+      "es": "Pato"
+     }
+    },
+    "lion": {
+     "clave": "lion",
+     "id": "3_4.febreiro.s3.lion",
+     "en": "Lion",
+     "lamina": "pal_lion",
+     "significado": {
+      "gl": "León",
+      "es": "León"
+     }
+    },
+    "march": {
+     "clave": "march",
+     "id": "2_3.novembro.s1.stroll",
+     "en": "March",
+     "lamina": "pal_march",
+     "significado": {
+      "gl": "Marchar",
+      "es": "Marchar"
+     }
+    },
+    "monkey": {
+     "clave": "monkey",
+     "id": "3_4.febreiro.s3.monkey",
+     "en": "Monkey",
+     "lamina": "pal_monkey",
+     "significado": {
+      "gl": "Mono",
+      "es": "Mono"
+     }
+    },
+    "music": {
+     "clave": "music",
+     "id": "3_4.decembro.s4.music",
+     "en": "Music",
+     "lamina": "pal_music",
+     "significado": {
+      "gl": "Música",
+      "es": "Música"
+     }
+    },
+    "parade": {
+     "clave": "parade",
+     "id": "3_4.febreiro.s4.parade",
+     "en": "Parade",
+     "lamina": "pal_parade",
+     "significado": {
+      "gl": "Desfile",
+      "es": "Desfile"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.marzo.s1",
+   "mes": 3,
+   "semana": 1,
+   "tema": {
+    "gl": "Formas arredor",
+    "es": "Formas alrededor"
+   },
+   "steam": {
+    "id": "STEAM-2_3-03",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Primeiro mollo, despois xabón",
+     "es": "Primero mojo, después jabón"
+    }
+   },
+   "centro": "circle",
+   "satelites": [
+    "square",
+    "ball",
+    "box",
+    "star",
+    "triangle"
+   ],
+   "conexiones": [
+    {
+     "de": "ball",
+     "tipo": "tipo",
+     "a": "circle"
+    },
+    {
+     "de": "box",
+     "tipo": "tipo",
+     "a": "square"
+    },
+    {
+     "de": "star",
+     "tipo": "tipo",
+     "a": "triangle"
+    },
+    {
+     "de": "circle",
+     "tipo": "contrario",
+     "a": "square"
+    }
+   ],
+   "repasa": [
+    "drum",
+    "red"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Shapes around us. A circle! Touch the circle.",
+     "es": "Formas a nuestro alrededor. ¡Un círculo! Toca el círculo.",
+     "gl": "Formas ao noso redor. Un círculo! Toca o círculo.",
+     "palabras": [
+      "circle"
+     ],
+     "respuesta": "circle",
+     "opciones": [
+      "circle",
+      "square",
+      "ball"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A ball is a circle. Where is the ball?",
+     "es": "Una pelota es un círculo. ¿Dónde está la pelota?",
+     "gl": "Unha pelota é un círculo. Onde está a pelota?",
+     "palabras": [
+      "ball",
+      "circle"
+     ],
+     "respuesta": "ball",
+     "opciones": [
+      "square",
+      "box",
+      "ball"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The drum is a circle too. Touch the drum.",
+     "es": "El tambor también es un círculo. Toca el tambor.",
+     "gl": "O tambor tamén é un círculo. Toca o tambor.",
+     "palabras": [
+      "drum",
+      "circle"
+     ],
+     "respuesta": "drum",
+     "opciones": [
+      "box",
+      "drum",
+      "ball"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A square. Touch the square.",
+     "es": "Un cuadrado. Toca el cuadrado.",
+     "gl": "Un cadrado. Toca o cadrado.",
+     "palabras": [
+      "square"
+     ],
+     "respuesta": "square",
+     "opciones": [
+      "square",
+      "star",
+      "triangle"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The box is a square. Where is the box?",
+     "es": "La caja es un cuadrado. ¿Dónde está la caja?",
+     "gl": "A caixa é un cadrado. Onde está a caixa?",
+     "palabras": [
+      "box",
+      "square"
+     ],
+     "respuesta": "box",
+     "opciones": [
+      "triangle",
+      "drum",
+      "box"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A red star. Touch the star.",
+     "es": "Una estrella roja. Toca la estrella.",
+     "gl": "Unha estrela vermella. Toca a estrela.",
+     "palabras": [
+      "star",
+      "red"
+     ],
+     "respuesta": "star",
+     "opciones": [
+      "red",
+      "star",
+      "drum"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A triangle. Where is the triangle?",
+     "es": "Un triángulo. ¿Dónde está el triángulo?",
+     "gl": "Un triángulo. Onde está o triángulo?",
+     "palabras": [
+      "triangle"
+     ],
+     "respuesta": "triangle",
+     "opciones": [
+      "triangle",
+      "red",
+      "circle"
+     ]
+    }
+   ],
+   "palabras": {
+    "ball": {
+     "clave": "ball",
+     "id": "3_4.setembro.s2.ball",
+     "en": "Ball",
+     "lamina": "vocab_45",
+     "significado": {
+      "gl": "Pelota",
+      "es": "Pelota"
+     }
+    },
+    "box": {
+     "clave": "box",
+     "id": "3_4.setembro.s2.box",
+     "en": "Box",
+     "lamina": "pal_box",
+     "significado": {
+      "gl": "Caixa",
+      "es": "Caja"
+     }
+    },
+    "circle": {
+     "clave": "circle",
+     "id": "3_4.marzo.s2.circle",
+     "en": "Circle",
+     "lamina": "pal_circle",
+     "significado": {
+      "gl": "Círculo",
+      "es": "Círculo"
+     }
+    },
+    "drum": {
+     "clave": "drum",
+     "id": "3_4.marzo.s4.drum",
+     "en": "Drum",
+     "lamina": "pal_drum",
+     "significado": {
+      "gl": "Tambor",
+      "es": "Tambor"
+     }
+    },
+    "red": {
+     "clave": "red",
+     "id": "3_4.marzo.s1.red",
+     "en": "Red",
+     "lamina": "vermello",
+     "significado": {
+      "gl": "Vermello, vermella",
+      "es": "Rojo, roja"
+     }
+    },
+    "square": {
+     "clave": "square",
+     "id": "2_3.marzo.s1.oval",
+     "en": "Square",
+     "lamina": "pal_square",
+     "significado": {
+      "gl": "Cadrado",
+      "es": "Cuadrado"
+     }
+    },
+    "star": {
+     "clave": "star",
+     "id": "2_3.marzo.s3.sphere",
+     "en": "Star",
+     "lamina": "pal_star",
+     "significado": {
+      "gl": "Estrela",
+      "es": "Estrella"
+     }
+    },
+    "triangle": {
+     "clave": "triangle",
+     "id": "2_3.marzo.s3.cube",
+     "en": "Triangle",
+     "lamina": "pal_triangle",
+     "significado": {
+      "gl": "Triángulo",
+      "es": "Triángulo"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.marzo.s2",
+   "mes": 3,
+   "semana": 2,
+   "tema": {
+    "gl": "Froitas da primavera",
+    "es": "Frutas de primavera"
+   },
+   "steam": {
+    "id": "STEAM-2_3-03",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Primeiro mollo, despois xabón",
+     "es": "Primero mojo, después jabón"
+    }
+   },
+   "centro": "apple",
+   "satelites": [
+    "banana",
+    "orange",
+    "strawberry",
+    "red",
+    "yellow"
+   ],
+   "conexiones": [
+    {
+     "de": "apple",
+     "tipo": "color",
+     "a": "red"
+    },
+    {
+     "de": "strawberry",
+     "tipo": "color",
+     "a": "red"
+    },
+    {
+     "de": "banana",
+     "tipo": "color",
+     "a": "yellow"
+    },
+    {
+     "de": "orange",
+     "tipo": "tipo",
+     "a": "apple"
+    }
+   ],
+   "repasa": [
+    "circle",
+    "green"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Spring fruit! An apple. Touch the apple.",
+     "es": "¡Fruta de primavera! Una manzana. Toca la manzana.",
+     "gl": "Froita de primavera! Unha mazá. Toca a mazá.",
+     "palabras": [
+      "apple"
+     ],
+     "respuesta": "apple",
+     "opciones": [
+      "apple",
+      "banana",
+      "orange"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A red apple. Touch red.",
+     "es": "Una manzana roja. Toca el rojo.",
+     "gl": "Unha mazá vermella. Toca o vermello.",
+     "palabras": [
+      "red",
+      "apple"
+     ],
+     "respuesta": "red",
+     "opciones": [
+      "banana",
+      "orange",
+      "red"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A red strawberry. Where is the strawberry?",
+     "es": "Una fresa roja. ¿Dónde está la fresa?",
+     "gl": "Un amorodo vermello. Onde está o amorodo?",
+     "palabras": [
+      "strawberry",
+      "red"
+     ],
+     "respuesta": "strawberry",
+     "opciones": [
+      "red",
+      "strawberry",
+      "orange"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A yellow banana. Touch the banana.",
+     "es": "Un plátano amarillo. Toca el plátano.",
+     "gl": "Un plátano amarelo. Toca o plátano.",
+     "palabras": [
+      "banana",
+      "yellow"
+     ],
+     "respuesta": "banana",
+     "opciones": [
+      "banana",
+      "red",
+      "yellow"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "An orange, round like a circle. Where is the orange?",
+     "es": "Una naranja, redonda como un círculo. ¿Dónde está la naranja?",
+     "gl": "Unha laranxa, redonda coma un círculo. Onde está a laranxa?",
+     "palabras": [
+      "orange",
+      "circle"
+     ],
+     "respuesta": "orange",
+     "opciones": [
+      "yellow",
+      "circle",
+      "orange"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The banana is yellow. Touch yellow.",
+     "es": "El plátano es amarillo. Toca el amarillo.",
+     "gl": "O plátano é amarelo. Toca o amarelo.",
+     "palabras": [
+      "yellow",
+      "banana"
+     ],
+     "respuesta": "yellow",
+     "opciones": [
+      "green",
+      "yellow",
+      "circle"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Find something green. A green apple?",
+     "es": "Busca algo verde. ¿Una manzana verde?",
+     "gl": "Busca algo verde. Unha mazá verde?",
+     "palabras": [
+      "green",
+      "apple"
+     ]
+    }
+   ],
+   "palabras": {
+    "apple": {
+     "clave": "apple",
+     "id": "3_4.marzo.s3.apple",
+     "en": "Apple",
+     "lamina": "pal_apple",
+     "significado": {
+      "gl": "Mazá",
+      "es": "Manzana"
+     }
+    },
+    "banana": {
+     "clave": "banana",
+     "id": "3_4.marzo.s3.banana",
+     "en": "Banana",
+     "lamina": "pal_pal_banana",
+     "significado": {
+      "gl": "Plátano",
+      "es": "Plátano"
+     }
+    },
+    "circle": {
+     "clave": "circle",
+     "id": "3_4.marzo.s2.circle",
+     "en": "Circle",
+     "lamina": "pal_circle",
+     "significado": {
+      "gl": "Círculo",
+      "es": "Círculo"
+     }
+    },
+    "green": {
+     "clave": "green",
+     "id": "3_4.febreiro.s3.green",
+     "en": "Green",
+     "lamina": "pal_green",
+     "significado": {
+      "gl": "Verde",
+      "es": "Verde"
+     }
+    },
+    "orange": {
+     "clave": "orange",
+     "id": "3_4.novembro.s1.orange",
+     "en": "Orange",
+     "lamina": "pal_orange",
+     "significado": {
+      "gl": "Laranxa",
+      "es": "Naranja"
+     }
+    },
+    "red": {
+     "clave": "red",
+     "id": "3_4.marzo.s1.red",
+     "en": "Red",
+     "lamina": "vermello",
+     "significado": {
+      "gl": "Vermello, vermella",
+      "es": "Rojo, roja"
+     }
+    },
+    "strawberry": {
+     "clave": "strawberry",
+     "id": "3_4.marzo.s3.strawberry",
+     "en": "Strawberry",
+     "lamina": "pal_strawberry",
+     "significado": {
+      "gl": "Amorodo",
+      "es": "Fresa"
+     }
+    },
+    "yellow": {
+     "clave": "yellow",
+     "id": "3_4.marzo.s1.yellow",
+     "en": "Yellow",
+     "lamina": "pal_yellow",
+     "significado": {
+      "gl": "Amarelo, amarela",
+      "es": "Amarillo, amarilla"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.marzo.s3",
+   "mes": 3,
+   "semana": 3,
+   "tema": {
+    "gl": "Cubos e bólas",
+    "es": "Cubos y bolas"
+   },
+   "steam": {
+    "id": "STEAM-2_3-03",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Primeiro mollo, despois xabón",
+     "es": "Primero mojo, después jabón"
+    }
+   },
+   "centro": "box",
+   "satelites": [
+    "ball",
+    "big",
+    "small",
+    "blocks",
+    "teddy"
+   ],
+   "conexiones": [
+    {
+     "de": "ball",
+     "tipo": "lugar",
+     "a": "box"
+    },
+    {
+     "de": "big",
+     "tipo": "contrario",
+     "a": "small"
+    },
+    {
+     "de": "blocks",
+     "tipo": "lugar",
+     "a": "box"
+    },
+    {
+     "de": "teddy",
+     "tipo": "lugar",
+     "a": "box"
+    }
+   ],
+   "repasa": [
+    "apple",
+    "circle"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Boxes and balls. Touch the box.",
+     "es": "Cajas y pelotas. Toca la caja.",
+     "gl": "Caixas e pelotas. Toca a caixa.",
+     "palabras": [
+      "box"
+     ],
+     "respuesta": "box",
+     "opciones": [
+      "box",
+      "ball",
+      "big"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The ball goes in the box. Where is the ball?",
+     "es": "La pelota entra en la caja. ¿Dónde está la pelota?",
+     "gl": "A pelota entra na caixa. Onde está a pelota?",
+     "palabras": [
+      "ball",
+      "box"
+     ],
+     "respuesta": "ball",
+     "opciones": [
+      "big",
+      "small",
+      "ball"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big box. Touch big.",
+     "es": "Una caja grande. Toca grande.",
+     "gl": "Unha caixa grande. Toca grande.",
+     "palabras": [
+      "big",
+      "box"
+     ],
+     "respuesta": "big",
+     "opciones": [
+      "blocks",
+      "big",
+      "small"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A small ball. Touch small.",
+     "es": "Una pelota pequeña. Toca pequeño.",
+     "gl": "Unha pelota pequena. Toca pequeno.",
+     "palabras": [
+      "small",
+      "ball"
+     ],
+     "respuesta": "small",
+     "opciones": [
+      "small",
+      "blocks",
+      "teddy"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Build with blocks. Where are the blocks?",
+     "es": "Construye con bloques. ¿Dónde están los bloques?",
+     "gl": "Constrúe con bloques. Onde están os bloques?",
+     "palabras": [
+      "blocks"
+     ],
+     "respuesta": "blocks",
+     "opciones": [
+      "teddy",
+      "apple",
+      "blocks"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Teddy hides in the box! Touch the teddy.",
+     "es": "¡El osito se esconde en la caja! Toca el osito.",
+     "gl": "O osiño agóchase na caixa! Toca o osiño.",
+     "palabras": [
+      "teddy",
+      "box"
+     ],
+     "respuesta": "teddy",
+     "opciones": [
+      "circle",
+      "teddy",
+      "apple"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Put an apple in the box. Is it big or small?",
+     "es": "Mete una manzana en la caja. ¿Es grande o pequeña?",
+     "gl": "Mete unha mazá na caixa. É grande ou pequena?",
+     "palabras": [
+      "apple",
+      "box"
+     ]
+    }
+   ],
+   "palabras": {
+    "apple": {
+     "clave": "apple",
+     "id": "3_4.marzo.s3.apple",
+     "en": "Apple",
+     "lamina": "pal_apple",
+     "significado": {
+      "gl": "Mazá",
+      "es": "Manzana"
+     }
+    },
+    "ball": {
+     "clave": "ball",
+     "id": "3_4.setembro.s2.ball",
+     "en": "Ball",
+     "lamina": "vocab_45",
+     "significado": {
+      "gl": "Pelota",
+      "es": "Pelota"
+     }
+    },
+    "big": {
+     "clave": "big",
+     "id": "3_4.outubro.s1.big",
+     "en": "Big",
+     "lamina": "pal_big",
+     "significado": {
+      "gl": "Grande",
+      "es": "Grande"
+     }
+    },
+    "blocks": {
+     "clave": "blocks",
+     "id": "3_4.setembro.s4.blocks",
+     "en": "Blocks",
+     "lamina": "pal_blocks",
+     "significado": {
+      "gl": "Bloques",
+      "es": "Bloques"
+     }
+    },
+    "box": {
+     "clave": "box",
+     "id": "3_4.setembro.s2.box",
+     "en": "Box",
+     "lamina": "pal_box",
+     "significado": {
+      "gl": "Caixa",
+      "es": "Caja"
+     }
+    },
+    "circle": {
+     "clave": "circle",
+     "id": "3_4.marzo.s2.circle",
+     "en": "Circle",
+     "lamina": "pal_circle",
+     "significado": {
+      "gl": "Círculo",
+      "es": "Círculo"
+     }
+    },
+    "small": {
+     "clave": "small",
+     "id": "3_4.outubro.s1.small",
+     "en": "Small",
+     "lamina": "pal_small",
+     "significado": {
+      "gl": "Pequeno, pequena",
+      "es": "Pequeño, pequeña"
+     }
+    },
+    "teddy": {
+     "clave": "teddy",
+     "id": "3_4.setembro.s4.teddy",
+     "en": "Teddy",
+     "lamina": "pal_teddy",
+     "significado": {
+      "gl": "Osiño de peluche",
+      "es": "Osito de peluche"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.marzo.s4",
+   "mes": 3,
+   "semana": 4,
+   "tema": {
+    "gl": "Merenda de cores",
+    "es": "Merienda de colores"
+   },
+   "steam": {
+    "id": "STEAM-2_3-03",
+    "fenomeno": "logica",
+    "titulo": {
+     "gl": "Primeiro mollo, despois xabón",
+     "es": "Primero mojo, después jabón"
+    }
+   },
+   "centro": "cake",
+   "satelites": [
+    "red",
+    "yellow",
+    "green",
+    "milk",
+    "plate"
+   ],
+   "conexiones": [
+    {
+     "de": "cake",
+     "tipo": "lugar",
+     "a": "plate"
+    },
+    {
+     "de": "cake",
+     "tipo": "color",
+     "a": "red"
+    },
+    {
+     "de": "milk",
+     "tipo": "tipo",
+     "a": "cake"
+    },
+    {
+     "de": "green",
+     "tipo": "tipo",
+     "a": "yellow"
+    }
+   ],
+   "repasa": [
+    "apple",
+    "banana"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A colourful snack: cake! Touch the cake.",
+     "es": "Merienda de colores: ¡tarta! Toca la tarta.",
+     "gl": "Merenda de cores: torta! Toca a torta.",
+     "palabras": [
+      "cake"
+     ],
+     "respuesta": "cake",
+     "opciones": [
+      "cake",
+      "red",
+      "yellow"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Cake on the plate. Where is the plate?",
+     "es": "Tarta en el plato. ¿Dónde está el plato?",
+     "gl": "Torta no prato. Onde está o prato?",
+     "palabras": [
+      "plate",
+      "cake"
+     ],
+     "respuesta": "plate",
+     "opciones": [
+      "red",
+      "yellow",
+      "plate"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A red apple. Touch red.",
+     "es": "Una manzana roja. Toca el rojo.",
+     "gl": "Unha mazá vermella. Toca o vermello.",
+     "palabras": [
+      "red",
+      "apple"
+     ],
+     "respuesta": "red",
+     "opciones": [
+      "milk",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A yellow banana. Touch yellow.",
+     "es": "Un plátano amarillo. Toca el amarillo.",
+     "gl": "Un plátano amarelo. Toca o amarelo.",
+     "palabras": [
+      "yellow",
+      "banana"
+     ],
+     "respuesta": "yellow",
+     "opciones": [
+      "yellow",
+      "milk",
+      "plate"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Something green. Where is green?",
+     "es": "Algo verde. ¿Dónde está el verde?",
+     "gl": "Algo verde. Onde está o verde?",
+     "palabras": [
+      "green"
+     ],
+     "respuesta": "green",
+     "opciones": [
+      "plate",
+      "apple",
+      "green"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A glass of milk. Touch the milk.",
+     "es": "Un vaso de leche. Toca la leche.",
+     "gl": "Un vaso de leite. Toca o leite.",
+     "palabras": [
+      "milk"
+     ],
+     "respuesta": "milk",
+     "opciones": [
+      "banana",
+      "milk",
+      "apple"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Give a piece of cake to a friend, on a plate.",
+     "es": "Dale un trozo de tarta a un amigo, en un plato.",
+     "gl": "Dálle un anaco de torta a un amigo, nun prato.",
+     "palabras": [
+      "cake",
+      "plate"
+     ]
+    }
+   ],
+   "palabras": {
+    "apple": {
+     "clave": "apple",
+     "id": "3_4.marzo.s3.apple",
+     "en": "Apple",
+     "lamina": "pal_apple",
+     "significado": {
+      "gl": "Mazá",
+      "es": "Manzana"
+     }
+    },
+    "banana": {
+     "clave": "banana",
+     "id": "3_4.marzo.s3.banana",
+     "en": "Banana",
+     "lamina": "pal_pal_banana",
+     "significado": {
+      "gl": "Plátano",
+      "es": "Plátano"
+     }
+    },
+    "cake": {
+     "clave": "cake",
+     "id": "3_4.decembro.s4.cake",
+     "en": "Cake",
+     "lamina": "pal_cake",
+     "significado": {
+      "gl": "Bolo",
+      "es": "Tarta"
+     }
+    },
+    "green": {
+     "clave": "green",
+     "id": "3_4.febreiro.s3.green",
+     "en": "Green",
+     "lamina": "pal_green",
+     "significado": {
+      "gl": "Verde",
+      "es": "Verde"
+     }
+    },
+    "milk": {
+     "clave": "milk",
+     "id": "3_4.maio.s3.milk",
+     "en": "Milk",
+     "lamina": "pal_milk",
+     "significado": {
+      "gl": "Leite",
+      "es": "Leche"
+     }
+    },
+    "plate": {
+     "clave": "plate",
+     "id": "3_4.maio.s3.plate",
+     "en": "Plate",
+     "lamina": "pal_plate",
+     "significado": {
+      "gl": "Prato",
+      "es": "Plato"
+     }
+    },
+    "red": {
+     "clave": "red",
+     "id": "3_4.marzo.s1.red",
+     "en": "Red",
+     "lamina": "vermello",
+     "significado": {
+      "gl": "Vermello, vermella",
+      "es": "Rojo, roja"
+     }
+    },
+    "yellow": {
+     "clave": "yellow",
+     "id": "3_4.marzo.s1.yellow",
+     "en": "Yellow",
+     "lamina": "pal_yellow",
+     "significado": {
+      "gl": "Amarelo, amarela",
+      "es": "Amarillo, amarilla"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.abril.s1",
+   "mes": 4,
+   "semana": 1,
+   "tema": {
+    "gl": "A herba esperta",
+    "es": "La hierba despierta"
+   },
+   "steam": {
+    "id": "STEAM-2_3-04",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "A toalla mollada pesa",
+     "es": "La toalla mojada pesa"
+    }
+   },
+   "centro": "grass",
+   "satelites": [
+    "flower",
+    "green",
+    "sun",
+    "bee",
+    "butterfly"
+   ],
+   "conexiones": [
+    {
+     "de": "grass",
+     "tipo": "color",
+     "a": "green"
+    },
+    {
+     "de": "flower",
+     "tipo": "lugar",
+     "a": "grass"
+    },
+    {
+     "de": "bee",
+     "tipo": "lugar",
+     "a": "flower"
+    },
+    {
+     "de": "sun",
+     "tipo": "necesita",
+     "a": "grass"
+    }
+   ],
+   "repasa": [
+    "yellow",
+    "cake"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "The grass wakes up. Touch the grass.",
+     "es": "La hierba se despierta. Toca la hierba.",
+     "gl": "A herba esperta. Toca a herba.",
+     "palabras": [
+      "grass"
+     ],
+     "respuesta": "grass",
+     "opciones": [
+      "grass",
+      "flower",
+      "green"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The grass is green. Touch green.",
+     "es": "La hierba es verde. Toca el verde.",
+     "gl": "A herba é verde. Toca o verde.",
+     "palabras": [
+      "green",
+      "grass"
+     ],
+     "respuesta": "green",
+     "opciones": [
+      "flower",
+      "sun",
+      "green"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A yellow flower. Where is the flower?",
+     "es": "Una flor amarilla. ¿Dónde está la flor?",
+     "gl": "Unha flor amarela. Onde está a flor?",
+     "palabras": [
+      "flower",
+      "yellow"
+     ],
+     "respuesta": "flower",
+     "opciones": [
+      "bee",
+      "flower",
+      "sun"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hello, sun! Touch the sun.",
+     "es": "¡Hola, sol! Toca el sol.",
+     "gl": "Ola, sol! Toca o sol.",
+     "palabras": [
+      "sun"
+     ],
+     "respuesta": "sun",
+     "opciones": [
+      "sun",
+      "bee",
+      "butterfly"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Bzzz! A bee on the flower. Touch the bee.",
+     "es": "¡Bzzz! Una abeja en la flor. Toca la abeja.",
+     "gl": "Bzzz! Unha abella na flor. Toca a abella.",
+     "palabras": [
+      "bee",
+      "flower"
+     ],
+     "respuesta": "bee",
+     "opciones": [
+      "butterfly",
+      "yellow",
+      "bee"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A pretty butterfly. Where is the butterfly?",
+     "es": "Una mariposa bonita. ¿Dónde está la mariposa?",
+     "gl": "Unha bolboreta bonita. Onde está a bolboreta?",
+     "palabras": [
+      "butterfly"
+     ],
+     "respuesta": "butterfly",
+     "opciones": [
+      "cake",
+      "butterfly",
+      "yellow"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Fly like a butterfly over the grass.",
+     "es": "Vuela como una mariposa sobre la hierba.",
+     "gl": "Voa coma unha bolboreta sobre a herba.",
+     "palabras": [
+      "butterfly",
+      "grass"
+     ]
+    }
+   ],
+   "palabras": {
+    "bee": {
+     "clave": "bee",
+     "id": "3_4.abril.s3.bee",
+     "en": "Bee",
+     "lamina": "pal_bee",
+     "significado": {
+      "gl": "Abella",
+      "es": "Abeja"
+     }
+    },
+    "butterfly": {
+     "clave": "butterfly",
+     "id": "3_4.abril.s3.butterfly",
+     "en": "Butterfly",
+     "lamina": "pal_butterfly",
+     "significado": {
+      "gl": "Bolboreta",
+      "es": "Mariposa"
+     }
+    },
+    "cake": {
+     "clave": "cake",
+     "id": "3_4.decembro.s4.cake",
+     "en": "Cake",
+     "lamina": "pal_cake",
+     "significado": {
+      "gl": "Bolo",
+      "es": "Tarta"
+     }
+    },
+    "flower": {
+     "clave": "flower",
+     "id": "3_4.abril.s2.flower",
+     "en": "Flower",
+     "lamina": "pal_flower",
+     "significado": {
+      "gl": "Flor",
+      "es": "Flor"
+     }
+    },
+    "grass": {
+     "clave": "grass",
+     "id": "2_3.abril.s1.meadow",
+     "en": "Grass",
+     "lamina": "pal_grass",
+     "significado": {
+      "gl": "Herba",
+      "es": "Hierba"
+     }
+    },
+    "green": {
+     "clave": "green",
+     "id": "3_4.febreiro.s3.green",
+     "en": "Green",
+     "lamina": "pal_green",
+     "significado": {
+      "gl": "Verde",
+      "es": "Verde"
+     }
+    },
+    "sun": {
+     "clave": "sun",
+     "id": "3_4.abril.s1.sun",
+     "en": "Sun",
+     "lamina": "pal_sun",
+     "significado": {
+      "gl": "Sol",
+      "es": "Sol"
+     }
+    },
+    "yellow": {
+     "clave": "yellow",
+     "id": "3_4.marzo.s1.yellow",
+     "en": "Yellow",
+     "lamina": "pal_yellow",
+     "significado": {
+      "gl": "Amarelo, amarela",
+      "es": "Amarillo, amarilla"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.abril.s2",
+   "mes": 4,
+   "semana": 2,
+   "tema": {
+    "gl": "Paxariños",
+    "es": "Pajaritos"
+   },
+   "steam": {
+    "id": "STEAM-2_3-04",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "A toalla mollada pesa",
+     "es": "La toalla mojada pesa"
+    }
+   },
+   "centro": "bird",
+   "satelites": [
+    "tree",
+    "fly",
+    "nest",
+    "egg",
+    "wings"
+   ],
+   "conexiones": [
+    {
+     "de": "bird",
+     "tipo": "lugar",
+     "a": "tree"
+    },
+    {
+     "de": "bird",
+     "tipo": "accion",
+     "a": "fly"
+    },
+    {
+     "de": "wings",
+     "tipo": "partes",
+     "a": "bird"
+    },
+    {
+     "de": "egg",
+     "tipo": "lugar",
+     "a": "nest"
+    }
+   ],
+   "repasa": [
+    "grass",
+    "sun"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Tweet, tweet! A little bird. Touch the bird.",
+     "es": "¡Pío, pío! Un pajarito. Toca el pájaro.",
+     "gl": "Pío, pío! Un paxariño. Toca o paxaro.",
+     "palabras": [
+      "bird"
+     ],
+     "respuesta": "bird",
+     "opciones": [
+      "bird",
+      "tree",
+      "fly"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bird has two wings. Where are the wings?",
+     "es": "El pájaro tiene dos alas. ¿Dónde están las alas?",
+     "gl": "O paxaro ten dúas ás. Onde están as ás?",
+     "palabras": [
+      "wings",
+      "bird"
+     ],
+     "respuesta": "wings",
+     "opciones": [
+      "tree",
+      "fly",
+      "wings"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Open your wings and fly!",
+     "es": "¡Abre las alas y vuela!",
+     "gl": "Abre as ás e voa!",
+     "palabras": [
+      "fly",
+      "wings"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bird sits in the tree. Touch the tree.",
+     "es": "El pájaro se posa en el árbol. Toca el árbol.",
+     "gl": "O paxaro pousa na árbore. Toca a árbore.",
+     "palabras": [
+      "tree",
+      "bird"
+     ],
+     "respuesta": "tree",
+     "opciones": [
+      "tree",
+      "egg",
+      "wings"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A nest in the tree. Where is the nest?",
+     "es": "Un nido en el árbol. ¿Dónde está el nido?",
+     "gl": "Un niño na árbore. Onde está o niño?",
+     "palabras": [
+      "nest",
+      "tree"
+     ],
+     "respuesta": "nest",
+     "opciones": [
+      "wings",
+      "grass",
+      "nest"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "An egg in the nest. Touch the egg.",
+     "es": "Un huevo en el nido. Toca el huevo.",
+     "gl": "Un ovo no niño. Toca o ovo.",
+     "palabras": [
+      "egg",
+      "nest"
+     ],
+     "respuesta": "egg",
+     "opciones": [
+      "sun",
+      "egg",
+      "grass"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bird sings to the sun. Touch the sun.",
+     "es": "El pájaro le canta al sol. Toca el sol.",
+     "gl": "O paxaro cántalle ao sol. Toca o sol.",
+     "palabras": [
+      "sun",
+      "bird"
+     ],
+     "respuesta": "sun",
+     "opciones": [
+      "sun",
+      "grass",
+      "bird"
+     ]
+    }
+   ],
+   "palabras": {
+    "bird": {
+     "clave": "bird",
+     "id": "3_4.febreiro.s1.bird",
+     "en": "Bird",
+     "lamina": "pal_bird",
+     "significado": {
+      "gl": "Paxaro",
+      "es": "Pájaro"
+     }
+    },
+    "egg": {
+     "clave": "egg",
+     "id": "3_4.abril.s4.egg",
+     "en": "Egg",
+     "lamina": "pal_egg",
+     "significado": {
+      "gl": "Ovo",
+      "es": "Huevo"
+     }
+    },
+    "fly": {
+     "clave": "fly",
+     "id": "3_4.febreiro.s4.fly",
+     "en": "Fly",
+     "lamina": "pal_fly_action",
+     "significado": {
+      "gl": "Voar",
+      "es": "Volar"
+     }
+    },
+    "grass": {
+     "clave": "grass",
+     "id": "2_3.abril.s1.meadow",
+     "en": "Grass",
+     "lamina": "pal_grass",
+     "significado": {
+      "gl": "Herba",
+      "es": "Hierba"
+     }
+    },
+    "nest": {
+     "clave": "nest",
+     "id": "3_4.abril.s4.nest",
+     "en": "Nest",
+     "lamina": "pal_nest",
+     "significado": {
+      "gl": "Niño",
+      "es": "Nido"
+     }
+    },
+    "sun": {
+     "clave": "sun",
+     "id": "3_4.abril.s1.sun",
+     "en": "Sun",
+     "lamina": "pal_sun",
+     "significado": {
+      "gl": "Sol",
+      "es": "Sol"
+     }
+    },
+    "tree": {
+     "clave": "tree",
+     "id": "3_4.novembro.s1.tree",
+     "en": "Tree",
+     "lamina": "pal_tree",
+     "significado": {
+      "gl": "Árbore",
+      "es": "Árbol"
+     }
+    },
+    "wings": {
+     "clave": "wings",
+     "id": "3_4.febreiro.s4.wings",
+     "en": "Wings",
+     "lamina": "pal_wings",
+     "significado": {
+      "gl": "Ás",
+      "es": "Alas"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.abril.s3",
+   "mes": 4,
+   "semana": 3,
+   "tema": {
+    "gl": "Falamos baixiño",
+    "es": "Hablamos bajito"
+   },
+   "steam": {
+    "id": "STEAM-2_3-04",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "A toalla mollada pesa",
+     "es": "La toalla mojada pesa"
+    }
+   },
+   "centro": "quiet",
+   "satelites": [
+    "loud",
+    "baby",
+    "sleep",
+    "whisper",
+    "bed"
+   ],
+   "conexiones": [
+    {
+     "de": "quiet",
+     "tipo": "contrario",
+     "a": "loud"
+    },
+    {
+     "de": "baby",
+     "tipo": "accion",
+     "a": "sleep"
+    },
+    {
+     "de": "whisper",
+     "tipo": "tipo",
+     "a": "quiet"
+    },
+    {
+     "de": "sleep",
+     "tipo": "lugar",
+     "a": "bed"
+    }
+   ],
+   "repasa": [
+    "bird",
+    "drum"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Shh, quiet. Touch quiet.",
+     "es": "Chis, en silencio. Toca silencio.",
+     "gl": "Chis, en silencio. Toca silencio.",
+     "palabras": [
+      "quiet"
+     ],
+     "respuesta": "quiet",
+     "opciones": [
+      "quiet",
+      "loud",
+      "baby"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The baby is sleeping. Where is the baby?",
+     "es": "El bebé está durmiendo. ¿Dónde está el bebé?",
+     "gl": "O bebé está durmindo. Onde está o bebé?",
+     "palabras": [
+      "baby"
+     ],
+     "respuesta": "baby",
+     "opciones": [
+      "loud",
+      "sleep",
+      "baby"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Sleep, baby, sleep. Touch sleep.",
+     "es": "Duerme, bebé, duerme. Toca dormir.",
+     "gl": "Durme, bebé, durme. Toca durmir.",
+     "palabras": [
+      "sleep",
+      "baby"
+     ],
+     "respuesta": "sleep",
+     "opciones": [
+      "whisper",
+      "sleep",
+      "baby"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Whisper, very quiet. Touch whisper.",
+     "es": "Susurra, muy bajito. Toca susurrar.",
+     "gl": "Susurra, moi baixiño. Toca susurrar.",
+     "palabras": [
+      "whisper",
+      "quiet"
+     ],
+     "respuesta": "whisper",
+     "opciones": [
+      "whisper",
+      "sleep",
+      "bed"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The drum is loud! Touch loud.",
+     "es": "¡El tambor suena fuerte! Toca fuerte.",
+     "gl": "O tambor soa forte! Toca forte.",
+     "palabras": [
+      "loud",
+      "drum"
+     ],
+     "respuesta": "loud",
+     "opciones": [
+      "bed",
+      "bird",
+      "loud"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Clap loud. Now clap quiet.",
+     "es": "Da palmas fuertes. Ahora palmas flojitas.",
+     "gl": "Bate palmas fortes. Agora palmas baixiñas.",
+     "palabras": [
+      "loud",
+      "quiet"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The little bird goes to bed. Touch the bed.",
+     "es": "El pajarito se va a la cama. Toca la cama.",
+     "gl": "O paxariño vai para a cama. Toca a cama.",
+     "palabras": [
+      "bed",
+      "bird"
+     ],
+     "respuesta": "bed",
+     "opciones": [
+      "bed",
+      "drum",
+      "quiet"
+     ]
+    }
+   ],
+   "palabras": {
+    "baby": {
+     "clave": "baby",
+     "id": "3_4.setembro.s3.baby",
+     "en": "Baby",
+     "lamina": "pal_baby",
+     "significado": {
+      "gl": "Bebé",
+      "es": "Bebé"
+     }
+    },
+    "bed": {
+     "clave": "bed",
+     "id": "3_4.decembro.s3.bed",
+     "en": "Bed",
+     "lamina": "pal_bed",
+     "significado": {
+      "gl": "Cama",
+      "es": "Cama"
+     }
+    },
+    "bird": {
+     "clave": "bird",
+     "id": "3_4.febreiro.s1.bird",
+     "en": "Bird",
+     "lamina": "pal_bird",
+     "significado": {
+      "gl": "Paxaro",
+      "es": "Pájaro"
+     }
+    },
+    "drum": {
+     "clave": "drum",
+     "id": "3_4.marzo.s4.drum",
+     "en": "Drum",
+     "lamina": "pal_drum",
+     "significado": {
+      "gl": "Tambor",
+      "es": "Tambor"
+     }
+    },
+    "loud": {
+     "clave": "loud",
+     "id": "3_4.setembro.s1.loud",
+     "en": "Loud",
+     "lamina": "pal_loud",
+     "significado": {
+      "gl": "Forte (son)",
+      "es": "Fuerte (sonido)"
+     }
+    },
+    "quiet": {
+     "clave": "quiet",
+     "id": "3_4.setembro.s1.quiet",
+     "en": "Quiet",
+     "lamina": "pal_quiet",
+     "significado": {
+      "gl": "Calado, calada",
+      "es": "Callado, callada"
+     }
+    },
+    "sleep": {
+     "clave": "sleep",
+     "id": "3_4.decembro.s3.sleep",
+     "en": "Sleep",
+     "lamina": "pal_sleep",
+     "significado": {
+      "gl": "Durmir",
+      "es": "Dormir"
+     }
+    },
+    "whisper": {
+     "clave": "whisper",
+     "id": "3_4.maio.s4.whisper",
+     "en": "Whisper",
+     "lamina": "pal_whisper",
+     "significado": {
+      "gl": "Musitar",
+      "es": "Susurrar"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.abril.s4",
+   "mes": 4,
+   "semana": 4,
+   "tema": {
+    "gl": "Niños e ovos",
+    "es": "Nidos y huevos"
+   },
+   "steam": {
+    "id": "STEAM-2_3-04",
+    "fenomeno": "cinematica",
+    "titulo": {
+     "gl": "A toalla mollada pesa",
+     "es": "La toalla mojada pesa"
+    }
+   },
+   "centro": "nest",
+   "satelites": [
+    "egg",
+    "bird",
+    "hen",
+    "tree",
+    "chick"
+   ],
+   "conexiones": [
+    {
+     "de": "egg",
+     "tipo": "lugar",
+     "a": "nest"
+    },
+    {
+     "de": "nest",
+     "tipo": "lugar",
+     "a": "tree"
+    },
+    {
+     "de": "hen",
+     "tipo": "partes",
+     "a": "egg"
+    },
+    {
+     "de": "chick",
+     "tipo": "lugar",
+     "a": "egg"
+    }
+   ],
+   "repasa": [
+    "baby",
+    "quiet"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "A soft nest. Touch the nest.",
+     "es": "Un nido blandito. Toca el nido.",
+     "gl": "Un niño brandiño. Toca o niño.",
+     "palabras": [
+      "nest"
+     ],
+     "respuesta": "nest",
+     "opciones": [
+      "nest",
+      "egg",
+      "bird"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Eggs in the nest. Where is the egg?",
+     "es": "Huevos en el nido. ¿Dónde está el huevo?",
+     "gl": "Ovos no niño. Onde está o ovo?",
+     "palabras": [
+      "egg",
+      "nest"
+     ],
+     "respuesta": "egg",
+     "opciones": [
+      "bird",
+      "hen",
+      "egg"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The hen sits on the egg. Touch the hen.",
+     "es": "La gallina se sienta sobre el huevo. Toca la gallina.",
+     "gl": "A galiña senta sobre o ovo. Toca a galiña.",
+     "palabras": [
+      "hen",
+      "egg"
+     ],
+     "respuesta": "hen",
+     "opciones": [
+      "tree",
+      "hen",
+      "bird"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Shh, quiet... crack! The egg opens.",
+     "es": "Chis, silencio... ¡crac! El huevo se abre.",
+     "gl": "Chis, silencio... crac! O ovo ábrese.",
+     "palabras": [
+      "quiet",
+      "egg"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A baby chick! Peep, peep! Where is the chick?",
+     "es": "¡Un pollito bebé! ¡Pío, pío! ¿Dónde está el pollito?",
+     "gl": "Un pitiño bebé! Pío, pío! Onde está o pitiño?",
+     "palabras": [
+      "chick",
+      "baby"
+     ],
+     "respuesta": "chick",
+     "opciones": [
+      "tree",
+      "baby",
+      "chick"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The bird makes a nest. Touch the bird.",
+     "es": "El pájaro hace un nido. Toca el pájaro.",
+     "gl": "O paxaro fai un niño. Toca o paxaro.",
+     "palabras": [
+      "bird",
+      "nest"
+     ],
+     "respuesta": "bird",
+     "opciones": [
+      "quiet",
+      "bird",
+      "baby"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The nest is in the tree. Where is the tree?",
+     "es": "El nido está en el árbol. ¿Dónde está el árbol?",
+     "gl": "O niño está na árbore. Onde está a árbore?",
+     "palabras": [
+      "tree",
+      "nest"
+     ],
+     "respuesta": "tree",
+     "opciones": [
+      "tree",
+      "quiet",
+      "nest"
+     ]
+    }
+   ],
+   "palabras": {
+    "baby": {
+     "clave": "baby",
+     "id": "3_4.setembro.s3.baby",
+     "en": "Baby",
+     "lamina": "pal_baby",
+     "significado": {
+      "gl": "Bebé",
+      "es": "Bebé"
+     }
+    },
+    "bird": {
+     "clave": "bird",
+     "id": "3_4.febreiro.s1.bird",
+     "en": "Bird",
+     "lamina": "pal_bird",
+     "significado": {
+      "gl": "Paxaro",
+      "es": "Pájaro"
+     }
+    },
+    "chick": {
+     "clave": "chick",
+     "id": "0_2.xaneiro.s2.chick",
+     "en": "Chick",
+     "lamina": "pal_chick",
+     "significado": {
+      "gl": "Pitiño",
+      "es": "Pollito"
+     }
+    },
+    "egg": {
+     "clave": "egg",
+     "id": "3_4.abril.s4.egg",
+     "en": "Egg",
+     "lamina": "pal_egg",
+     "significado": {
+      "gl": "Ovo",
+      "es": "Huevo"
+     }
+    },
+    "hen": {
+     "clave": "hen",
+     "id": "3_4.febreiro.s2.hen",
+     "en": "Hen",
+     "lamina": "pal_hen",
+     "significado": {
+      "gl": "Galiña",
+      "es": "Gallina"
+     }
+    },
+    "nest": {
+     "clave": "nest",
+     "id": "3_4.abril.s4.nest",
+     "en": "Nest",
+     "lamina": "pal_nest",
+     "significado": {
+      "gl": "Niño",
+      "es": "Nido"
+     }
+    },
+    "quiet": {
+     "clave": "quiet",
+     "id": "3_4.setembro.s1.quiet",
+     "en": "Quiet",
+     "lamina": "pal_quiet",
+     "significado": {
+      "gl": "Calado, calada",
+      "es": "Callado, callada"
+     }
+    },
+    "tree": {
+     "clave": "tree",
+     "id": "3_4.novembro.s1.tree",
+     "en": "Tree",
+     "lamina": "pal_tree",
+     "significado": {
+      "gl": "Árbore",
+      "es": "Árbol"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.maio.s1",
+   "mes": 5,
+   "semana": 1,
+   "tema": {
+    "gl": "Lavo eu só",
+    "es": "Me lavo solo"
+   },
+   "steam": {
+    "id": "STEAM-2_3-05",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pasos que corren, pasos que dormen",
+     "es": "Pasos que corren, pasos que duermen"
+    }
+   },
+   "centro": "wash",
+   "satelites": [
+    "soap",
+    "water",
+    "hands",
+    "towel",
+    "face"
+   ],
+   "conexiones": [
+    {
+     "de": "soap",
+     "tipo": "accion",
+     "a": "wash"
+    },
+    {
+     "de": "hands",
+     "tipo": "accion",
+     "a": "wash"
+    },
+    {
+     "de": "face",
+     "tipo": "accion",
+     "a": "wash"
+    },
+    {
+     "de": "towel",
+     "tipo": "accion",
+     "a": "dry"
+    }
+   ],
+   "repasa": [
+    "egg",
+    "clean"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "I wash all by myself! Touch wash.",
+     "es": "¡Me lavo yo solo! Toca lavar.",
+     "gl": "Lávome eu só! Toca lavar.",
+     "palabras": [
+      "wash"
+     ],
+     "respuesta": "wash",
+     "opciones": [
+      "wash",
+      "soap",
+      "water"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Turn on the water. Where is the water?",
+     "es": "Abre el agua. ¿Dónde está el agua?",
+     "gl": "Abre a auga. Onde está a auga?",
+     "palabras": [
+      "water"
+     ],
+     "respuesta": "water",
+     "opciones": [
+      "soap",
+      "hands",
+      "water"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Soap on my hands. Touch the soap.",
+     "es": "Jabón en las manos. Toca el jabón.",
+     "gl": "Xabón nas mans. Toca o xabón.",
+     "palabras": [
+      "soap",
+      "hands"
+     ],
+     "respuesta": "soap",
+     "opciones": [
+      "towel",
+      "soap",
+      "hands"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Wash your hands: rub, rub, rub!",
+     "es": "Lávate las manos: ¡frota, frota, frota!",
+     "gl": "Lava as mans: frega, frega, frega!",
+     "palabras": [
+      "wash",
+      "hands"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Now wash your face. Where is the face?",
+     "es": "Ahora lávate la cara. ¿Dónde está la cara?",
+     "gl": "Agora lava a cara. Onde está a cara?",
+     "palabras": [
+      "face",
+      "wash"
+     ],
+     "respuesta": "face",
+     "opciones": [
+      "towel",
+      "egg",
+      "face"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Dry with the towel. Touch the towel.",
+     "es": "Sécate con la toalla. Toca la toalla.",
+     "gl": "Sécate coa toalla. Toca a toalla.",
+     "palabras": [
+      "towel"
+     ],
+     "respuesta": "towel",
+     "opciones": [
+      "clean",
+      "towel",
+      "egg"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Clean hands! Touch clean.",
+     "es": "¡Manos limpias! Toca limpio.",
+     "gl": "Mans limpas! Toca limpo.",
+     "palabras": [
+      "clean",
+      "hands"
+     ],
+     "respuesta": "clean",
+     "opciones": [
+      "clean",
+      "egg",
+      "wash"
+     ]
+    }
+   ],
+   "palabras": {
+    "clean": {
+     "clave": "clean",
+     "id": "3_4.maio.s1.clean",
+     "en": "Clean",
+     "lamina": "pal_clean",
+     "significado": {
+      "gl": "Limpo, limpa",
+      "es": "Limpio, limpia"
+     }
+    },
+    "egg": {
+     "clave": "egg",
+     "id": "3_4.abril.s4.egg",
+     "en": "Egg",
+     "lamina": "pal_egg",
+     "significado": {
+      "gl": "Ovo",
+      "es": "Huevo"
+     }
+    },
+    "face": {
+     "clave": "face",
+     "id": "3_4.outubro.s4.face",
+     "en": "Face",
+     "lamina": "pal_face",
+     "significado": {
+      "gl": "Cara",
+      "es": "Cara"
+     }
+    },
+    "hands": {
+     "clave": "hands",
+     "id": "3_4.outubro.s1.hands",
+     "en": "Hands",
+     "lamina": "pal_hands",
+     "significado": {
+      "gl": "Mans",
+      "es": "Manos"
+     }
+    },
+    "soap": {
+     "clave": "soap",
+     "id": "3_4.maio.s1.soap",
+     "en": "Soap",
+     "lamina": "pal_soap",
+     "significado": {
+      "gl": "Xabón",
+      "es": "Jabón"
+     }
+    },
+    "towel": {
+     "clave": "towel",
+     "id": "3_4.maio.s1.towel",
+     "en": "Towel",
+     "lamina": "toalla",
+     "significado": {
+      "gl": "Toalla",
+      "es": "Toalla"
+     }
+    },
+    "wash": {
+     "clave": "wash",
+     "id": "3_4.maio.s1.wash",
+     "en": "Wash",
+     "lamina": "pal_wash",
+     "significado": {
+      "gl": "Lavar",
+      "es": "Lavar"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.maio.s2",
+   "mes": 5,
+   "semana": 2,
+   "tema": {
+    "gl": "Os dentes",
+    "es": "Los dientes"
+   },
+   "steam": {
+    "id": "STEAM-2_3-05",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pasos que corren, pasos que dormen",
+     "es": "Pasos que corren, pasos que duermen"
+    }
+   },
+   "centro": "teeth",
+   "satelites": [
+    "toothbrush",
+    "mouth",
+    "smile",
+    "brush",
+    "water"
+   ],
+   "conexiones": [
+    {
+     "de": "teeth",
+     "tipo": "partes",
+     "a": "mouth"
+    },
+    {
+     "de": "toothbrush",
+     "tipo": "accion",
+     "a": "brush"
+    },
+    {
+     "de": "brush",
+     "tipo": "accion",
+     "a": "teeth"
+    },
+    {
+     "de": "smile",
+     "tipo": "partes",
+     "a": "teeth"
+    }
+   ],
+   "repasa": [
+    "clean",
+    "wash"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look at my teeth! Touch the teeth.",
+     "es": "¡Mira mis dientes! Toca los dientes.",
+     "gl": "Mira os meus dentes! Toca os dentes.",
+     "palabras": [
+      "teeth"
+     ],
+     "respuesta": "teeth",
+     "opciones": [
+      "teeth",
+      "toothbrush",
+      "mouth"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The teeth are in the mouth. Where is the mouth?",
+     "es": "Los dientes están en la boca. ¿Dónde está la boca?",
+     "gl": "Os dentes están na boca. Onde está a boca?",
+     "palabras": [
+      "mouth",
+      "teeth"
+     ],
+     "respuesta": "mouth",
+     "opciones": [
+      "toothbrush",
+      "smile",
+      "mouth"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "My toothbrush. Touch the toothbrush.",
+     "es": "Mi cepillo de dientes. Toca el cepillo.",
+     "gl": "O meu cepillo de dentes. Toca o cepillo.",
+     "palabras": [
+      "toothbrush"
+     ],
+     "respuesta": "toothbrush",
+     "opciones": [
+      "brush",
+      "toothbrush",
+      "smile"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Brush your teeth: up and down, up and down.",
+     "es": "Cepíllate los dientes: arriba y abajo, arriba y abajo.",
+     "gl": "Cepilla os dentes: arriba e abaixo, arriba e abaixo.",
+     "palabras": [
+      "brush",
+      "teeth"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A little water. Where is the water?",
+     "es": "Un poco de agua. ¿Dónde está el agua?",
+     "gl": "Un pouco de auga. Onde está a auga?",
+     "palabras": [
+      "water"
+     ],
+     "respuesta": "water",
+     "opciones": [
+      "brush",
+      "clean",
+      "water"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Clean teeth! Touch clean.",
+     "es": "¡Dientes limpios! Toca limpio.",
+     "gl": "Dentes limpos! Toca limpo.",
+     "palabras": [
+      "clean",
+      "teeth"
+     ],
+     "respuesta": "clean",
+     "opciones": [
+      "wash",
+      "clean",
+      "water"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A big smile! Touch the smile.",
+     "es": "¡Una sonrisa grande! Toca la sonrisa.",
+     "gl": "Un sorriso grande! Toca o sorriso.",
+     "palabras": [
+      "smile"
+     ],
+     "respuesta": "smile",
+     "opciones": [
+      "smile",
+      "wash",
+      "teeth"
+     ]
+    }
+   ],
+   "palabras": {
+    "brush": {
+     "clave": "brush",
+     "id": "3_4.marzo.s1.brush",
+     "en": "Brush",
+     "lamina": "pal_brush",
+     "significado": {
+      "gl": "Pincel",
+      "es": "Pincel"
+     }
+    },
+    "clean": {
+     "clave": "clean",
+     "id": "3_4.maio.s1.clean",
+     "en": "Clean",
+     "lamina": "pal_clean",
+     "significado": {
+      "gl": "Limpo, limpa",
+      "es": "Limpio, limpia"
+     }
+    },
+    "mouth": {
+     "clave": "mouth",
+     "id": "3_4.outubro.s1.mouth",
+     "en": "Mouth",
+     "lamina": "pal_mouth",
+     "significado": {
+      "gl": "Boca",
+      "es": "Boca"
+     }
+    },
+    "smile": {
+     "clave": "smile",
+     "id": "3_4.setembro.s1.smile",
+     "en": "Smile",
+     "lamina": "pal_smile",
+     "significado": {
+      "gl": "Sorrir",
+      "es": "Sonreír"
+     }
+    },
+    "teeth": {
+     "clave": "teeth",
+     "id": "3_4.outubro.s2.teeth",
+     "en": "Teeth",
+     "lamina": "pal_teeth",
+     "significado": {
+      "gl": "Dentes",
+      "es": "Dientes"
+     }
+    },
+    "toothbrush": {
+     "clave": "toothbrush",
+     "id": "3_4.maio.s2.toothbrush",
+     "en": "Toothbrush",
+     "lamina": "pal_toothbrush",
+     "significado": {
+      "gl": "Cepillo de dentes",
+      "es": "Cepillo de dientes"
+     }
+    },
+    "wash": {
+     "clave": "wash",
+     "id": "3_4.maio.s1.wash",
+     "en": "Wash",
+     "lamina": "pal_wash",
+     "significado": {
+      "gl": "Lavar",
+      "es": "Lavar"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.maio.s3",
+   "mes": 5,
+   "semana": 3,
+   "tema": {
+    "gl": "Xogos con auga",
+    "es": "Juegos con agua"
+   },
+   "steam": {
+    "id": "STEAM-2_3-05",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pasos que corren, pasos que dormen",
+     "es": "Pasos que corren, pasos que duermen"
+    }
+   },
+   "centro": "water",
+   "satelites": [
+    "splash",
+    "cup",
+    "wet",
+    "duck",
+    "bubbles"
+   ],
+   "conexiones": [
+    {
+     "de": "splash",
+     "tipo": "accion",
+     "a": "water"
+    },
+    {
+     "de": "water",
+     "tipo": "lugar",
+     "a": "cup"
+    },
+    {
+     "de": "water",
+     "tipo": "sensacion",
+     "a": "wet"
+    },
+    {
+     "de": "duck",
+     "tipo": "lugar",
+     "a": "water"
+    }
+   ],
+   "repasa": [
+    "teeth",
+    "small"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Water games! Touch the water.",
+     "es": "¡Juegos con agua! Toca el agua.",
+     "gl": "Xogos con auga! Toca a auga.",
+     "palabras": [
+      "water"
+     ],
+     "respuesta": "water",
+     "opciones": [
+      "water",
+      "splash",
+      "cup"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Fill the cup with water. Where is the cup?",
+     "es": "Llena el vaso de agua. ¿Dónde está el vaso?",
+     "gl": "Enche o vaso de auga. Onde está o vaso?",
+     "palabras": [
+      "cup",
+      "water"
+     ],
+     "respuesta": "cup",
+     "opciones": [
+      "splash",
+      "wet",
+      "cup"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Pour the water slowly from the cup.",
+     "es": "Echa el agua del vaso despacio.",
+     "gl": "Bota a auga do vaso amodo.",
+     "palabras": [
+      "water",
+      "cup"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Splash! Touch splash.",
+     "es": "¡Chof! Toca chof.",
+     "gl": "Chof! Toca chof.",
+     "palabras": [
+      "splash"
+     ],
+     "respuesta": "splash",
+     "opciones": [
+      "splash",
+      "duck",
+      "bubbles"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "I am all wet! Touch wet.",
+     "es": "¡Estoy todo mojado! Toca mojado.",
+     "gl": "Estou todo mollado! Toca mollado.",
+     "palabras": [
+      "wet"
+     ],
+     "respuesta": "wet",
+     "opciones": [
+      "bubbles",
+      "teeth",
+      "wet"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A small duck in the water. Where is the duck?",
+     "es": "Un pato pequeño en el agua. ¿Dónde está el pato?",
+     "gl": "Un pato pequeno na auga. Onde está o pato?",
+     "palabras": [
+      "duck",
+      "small",
+      "water"
+     ],
+     "respuesta": "duck",
+     "opciones": [
+      "small",
+      "duck",
+      "teeth"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Blow bubbles! Touch the bubbles.",
+     "es": "¡Haz burbujas! Toca las burbujas.",
+     "gl": "Fai burbullas! Toca as burbullas.",
+     "palabras": [
+      "bubbles"
+     ],
+     "respuesta": "bubbles",
+     "opciones": [
+      "bubbles",
+      "small",
+      "water"
+     ]
+    }
+   ],
+   "palabras": {
+    "bubbles": {
+     "clave": "bubbles",
+     "id": "2_3.maio.s1.soap-pump",
+     "en": "Bubbles",
+     "lamina": "pal_bubbles",
+     "significado": {
+      "gl": "Burbullas",
+      "es": "Burbujas"
+     }
+    },
+    "cup": {
+     "clave": "cup",
+     "id": "3_4.setembro.s4.cup",
+     "en": "Cup",
+     "lamina": "pal_cup",
+     "significado": {
+      "gl": "Vaso",
+      "es": "Vaso"
+     }
+    },
+    "duck": {
+     "clave": "duck",
+     "id": "3_4.febreiro.s2.duck",
+     "en": "Duck",
+     "lamina": "pal_duck",
+     "significado": {
+      "gl": "Pato",
+      "es": "Pato"
+     }
+    },
+    "small": {
+     "clave": "small",
+     "id": "3_4.outubro.s1.small",
+     "en": "Small",
+     "lamina": "pal_small",
+     "significado": {
+      "gl": "Pequeno, pequena",
+      "es": "Pequeño, pequeña"
+     }
+    },
+    "splash": {
+     "clave": "splash",
+     "id": "3_4.maio.s1.splash",
+     "en": "Splash",
+     "lamina": "charco",
+     "significado": {
+      "gl": "Salpicar",
+      "es": "Salpicar"
+     }
+    },
+    "teeth": {
+     "clave": "teeth",
+     "id": "3_4.outubro.s2.teeth",
+     "en": "Teeth",
+     "lamina": "pal_teeth",
+     "significado": {
+      "gl": "Dentes",
+      "es": "Dientes"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    },
+    "wet": {
+     "clave": "wet",
+     "id": "3_4.xaneiro.s2.wet",
+     "en": "Wet",
+     "lamina": "pal_wet",
+     "significado": {
+      "gl": "Mollado, mollada",
+      "es": "Mojado, mojada"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.maio.s4",
+   "mes": 5,
+   "semana": 4,
+   "tema": {
+    "gl": "Lavamos a roupa",
+    "es": "Lavamos la ropa"
+   },
+   "steam": {
+    "id": "STEAM-2_3-05",
+    "fenomeno": "acustica",
+    "titulo": {
+     "gl": "Pasos que corren, pasos que dormen",
+     "es": "Pasos que corren, pasos que duermen"
+    }
+   },
+   "centro": "socks",
+   "satelites": [
+    "wet",
+    "dry",
+    "wash",
+    "sun",
+    "towel"
+   ],
+   "conexiones": [
+    {
+     "de": "wash",
+     "tipo": "accion",
+     "a": "socks"
+    },
+    {
+     "de": "wet",
+     "tipo": "contrario",
+     "a": "dry"
+    },
+    {
+     "de": "sun",
+     "tipo": "accion",
+     "a": "dry"
+    },
+    {
+     "de": "towel",
+     "tipo": "tipo",
+     "a": "socks"
+    }
+   ],
+   "repasa": [
+    "water",
+    "soap"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Let's wash the clothes. Socks! Touch the socks.",
+     "es": "Lavamos la ropa. ¡Calcetines! Toca los calcetines.",
+     "gl": "Lavamos a roupa. Calcetíns! Toca os calcetíns.",
+     "palabras": [
+      "socks"
+     ],
+     "respuesta": "socks",
+     "opciones": [
+      "socks",
+      "wet",
+      "dry"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Wash with water and soap. Touch wash.",
+     "es": "Lava con agua y jabón. Toca lavar.",
+     "gl": "Lava con auga e xabón. Toca lavar.",
+     "palabras": [
+      "wash",
+      "water",
+      "soap"
+     ],
+     "respuesta": "wash",
+     "opciones": [
+      "wet",
+      "dry",
+      "wash"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Wet socks. Drip, drip! Touch wet.",
+     "es": "Calcetines mojados. ¡Plic, plic! Toca mojado.",
+     "gl": "Calcetíns mollados. Plic, plic! Toca mollado.",
+     "palabras": [
+      "wet",
+      "socks"
+     ],
+     "respuesta": "wet",
+     "opciones": [
+      "sun",
+      "wet",
+      "wash"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Squeeze the wet towel. Is it heavy?",
+     "es": "Escurre la toalla mojada. ¿Pesa?",
+     "gl": "Escorre a toalla mollada. Pesa?",
+     "palabras": [
+      "towel",
+      "wet"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The sun makes it dry. Where is the sun?",
+     "es": "El sol lo seca. ¿Dónde está el sol?",
+     "gl": "O sol sécao. Onde está o sol?",
+     "palabras": [
+      "sun",
+      "dry"
+     ],
+     "respuesta": "sun",
+     "opciones": [
+      "towel",
+      "water",
+      "sun"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Dry socks! Touch dry.",
+     "es": "¡Calcetines secos! Toca seco.",
+     "gl": "Calcetíns secos! Toca seco.",
+     "palabras": [
+      "dry",
+      "socks"
+     ],
+     "respuesta": "dry",
+     "opciones": [
+      "soap",
+      "dry",
+      "water"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A clean towel. Touch the towel.",
+     "es": "Una toalla limpia. Toca la toalla.",
+     "gl": "Unha toalla limpa. Toca a toalla.",
+     "palabras": [
+      "towel"
+     ],
+     "respuesta": "towel",
+     "opciones": [
+      "towel",
+      "soap",
+      "socks"
+     ]
+    }
+   ],
+   "palabras": {
+    "dry": {
+     "clave": "dry",
+     "id": "3_4.novembro.s1.dry",
+     "en": "Dry",
+     "lamina": "pal_dry",
+     "significado": {
+      "gl": "Seco, seca",
+      "es": "Seco, seca"
+     }
+    },
+    "soap": {
+     "clave": "soap",
+     "id": "3_4.maio.s1.soap",
+     "en": "Soap",
+     "lamina": "pal_soap",
+     "significado": {
+      "gl": "Xabón",
+      "es": "Jabón"
+     }
+    },
+    "socks": {
+     "clave": "socks",
+     "id": "3_4.xaneiro.s1.socks",
+     "en": "Socks",
+     "lamina": "pal_socks",
+     "significado": {
+      "gl": "Calcetíns",
+      "es": "Calcetines"
+     }
+    },
+    "sun": {
+     "clave": "sun",
+     "id": "3_4.abril.s1.sun",
+     "en": "Sun",
+     "lamina": "pal_sun",
+     "significado": {
+      "gl": "Sol",
+      "es": "Sol"
+     }
+    },
+    "towel": {
+     "clave": "towel",
+     "id": "3_4.maio.s1.towel",
+     "en": "Towel",
+     "lamina": "toalla",
+     "significado": {
+      "gl": "Toalla",
+      "es": "Toalla"
+     }
+    },
+    "wash": {
+     "clave": "wash",
+     "id": "3_4.maio.s1.wash",
+     "en": "Wash",
+     "lamina": "pal_wash",
+     "significado": {
+      "gl": "Lavar",
+      "es": "Lavar"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    },
+    "wet": {
+     "clave": "wet",
+     "id": "3_4.xaneiro.s2.wet",
+     "en": "Wet",
+     "lamina": "pal_wet",
+     "significado": {
+      "gl": "Mollado, mollada",
+      "es": "Mojado, mojada"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xuno.s1",
+   "mes": 6,
+   "semana": 1,
+   "tema": {
+    "gl": "Barcos na ría",
+    "es": "Barcos en la ría"
+   },
+   "steam": {
+    "id": "STEAM-2_3-06",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A caixa das estrelas",
+     "es": "La caja de las estrellas"
+    }
+   },
+   "centro": "boat",
+   "satelites": [
+    "sea",
+    "float",
+    "sink",
+    "fish",
+    "water"
+   ],
+   "conexiones": [
+    {
+     "de": "boat",
+     "tipo": "lugar",
+     "a": "sea"
+    },
+    {
+     "de": "float",
+     "tipo": "contrario",
+     "a": "sink"
+    },
+    {
+     "de": "boat",
+     "tipo": "accion",
+     "a": "float"
+    },
+    {
+     "de": "fish",
+     "tipo": "lugar",
+     "a": "water"
+    }
+   ],
+   "repasa": [
+    "socks",
+    "wet"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Boats in the ría! Touch the boat.",
+     "es": "¡Barcos en la ría! Toca el barco.",
+     "gl": "Barcos na ría! Toca o barco.",
+     "palabras": [
+      "boat"
+     ],
+     "respuesta": "boat",
+     "opciones": [
+      "boat",
+      "sea",
+      "float"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The boat is on the sea. Where is the sea?",
+     "es": "El barco está en el mar. ¿Dónde está el mar?",
+     "gl": "O barco está no mar. Onde está o mar?",
+     "palabras": [
+      "sea",
+      "boat"
+     ],
+     "respuesta": "sea",
+     "opciones": [
+      "float",
+      "sink",
+      "sea"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The boat floats. Touch float.",
+     "es": "El barco flota. Toca flotar.",
+     "gl": "O barco flota. Toca flotar.",
+     "palabras": [
+      "float",
+      "boat"
+     ],
+     "respuesta": "float",
+     "opciones": [
+      "fish",
+      "float",
+      "sink"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A stone sinks. Plop! Touch sink.",
+     "es": "Una piedra se hunde. ¡Plof! Toca hundirse.",
+     "gl": "Unha pedra afúndese. Plof! Toca afundirse.",
+     "palabras": [
+      "sink"
+     ],
+     "respuesta": "sink",
+     "opciones": [
+      "sink",
+      "fish",
+      "water"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Put a sock in the water. Does it float or sink?",
+     "es": "Mete un calcetín en el agua. ¿Flota o se hunde?",
+     "gl": "Mete un calcetín na auga. Flota ou afúndese?",
+     "palabras": [
+      "water",
+      "float",
+      "sink"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A fish in the water. Touch the fish.",
+     "es": "Un pez en el agua. Toca el pez.",
+     "gl": "Un peixe na auga. Toca o peixe.",
+     "palabras": [
+      "fish",
+      "water"
+     ],
+     "respuesta": "fish",
+     "opciones": [
+      "wet",
+      "fish",
+      "socks"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Water makes us wet. Where is the water?",
+     "es": "El agua nos moja. ¿Dónde está el agua?",
+     "gl": "A auga mólanos. Onde está a auga?",
+     "palabras": [
+      "water",
+      "wet"
+     ],
+     "respuesta": "water",
+     "opciones": [
+      "water",
+      "wet",
+      "boat"
+     ]
+    }
+   ],
+   "palabras": {
+    "boat": {
+     "clave": "boat",
+     "id": "3_4.xuno.s1.boat",
+     "en": "Boat",
+     "lamina": "barco",
+     "significado": {
+      "gl": "Barco",
+      "es": "Barco"
+     }
+    },
+    "fish": {
+     "clave": "fish",
+     "id": "3_4.xuno.s1.fish",
+     "en": "Fish",
+     "lamina": "pal_fish",
+     "significado": {
+      "gl": "Peixe",
+      "es": "Pez"
+     }
+    },
+    "float": {
+     "clave": "float",
+     "id": "3_4.maio.s2.float",
+     "en": "Float",
+     "lamina": "pal_float",
+     "significado": {
+      "gl": "Flotar",
+      "es": "Flotar"
+     }
+    },
+    "sea": {
+     "clave": "sea",
+     "id": "3_4.xuno.s1.sea",
+     "en": "Sea",
+     "lamina": "pal_sea",
+     "significado": {
+      "gl": "Mar",
+      "es": "Mar"
+     }
+    },
+    "sink": {
+     "clave": "sink",
+     "id": "3_4.maio.s1.sink",
+     "en": "Sink",
+     "lamina": "pal_sink",
+     "significado": {
+      "gl": "Lavabo",
+      "es": "Lavabo"
+     }
+    },
+    "socks": {
+     "clave": "socks",
+     "id": "3_4.xaneiro.s1.socks",
+     "en": "Socks",
+     "lamina": "pal_socks",
+     "significado": {
+      "gl": "Calcetíns",
+      "es": "Calcetines"
+     }
+    },
+    "water": {
+     "clave": "water",
+     "id": "3_4.maio.s1.water",
+     "en": "Water",
+     "lamina": "auga",
+     "significado": {
+      "gl": "Auga",
+      "es": "Agua"
+     }
+    },
+    "wet": {
+     "clave": "wet",
+     "id": "3_4.xaneiro.s2.wet",
+     "en": "Wet",
+     "lamina": "pal_wet",
+     "significado": {
+      "gl": "Mollado, mollada",
+      "es": "Mojado, mojada"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xuno.s2",
+   "mes": 6,
+   "semana": 2,
+   "tema": {
+    "gl": "A area da praia",
+    "es": "La arena de la playa"
+   },
+   "steam": {
+    "id": "STEAM-2_3-06",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A caixa das estrelas",
+     "es": "La caja de las estrellas"
+    }
+   },
+   "centro": "sand",
+   "satelites": [
+    "bucket",
+    "spade",
+    "shell",
+    "sea",
+    "sun"
+   ],
+   "conexiones": [
+    {
+     "de": "bucket",
+     "tipo": "contiene",
+     "a": "sand"
+    },
+    {
+     "de": "spade",
+     "tipo": "accion",
+     "a": "sand"
+    },
+    {
+     "de": "shell",
+     "tipo": "lugar",
+     "a": "sand"
+    },
+    {
+     "de": "sand",
+     "tipo": "lugar",
+     "a": "sea"
+    }
+   ],
+   "repasa": [
+    "boat",
+    "hat"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "At the beach: sand! Touch the sand.",
+     "es": "En la playa: ¡arena! Toca la arena.",
+     "gl": "Na praia: area! Toca a area.",
+     "palabras": [
+      "sand"
+     ],
+     "respuesta": "sand",
+     "opciones": [
+      "sand",
+      "bucket",
+      "spade"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Sand in the bucket. Where is the bucket?",
+     "es": "Arena en el cubo. ¿Dónde está el cubo?",
+     "gl": "Area no caldeiro. Onde está o caldeiro?",
+     "palabras": [
+      "bucket",
+      "sand"
+     ],
+     "respuesta": "bucket",
+     "opciones": [
+      "spade",
+      "shell",
+      "bucket"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Dig with the spade. Touch the spade.",
+     "es": "Cava con la pala. Toca la pala.",
+     "gl": "Cava coa pa. Toca a pa.",
+     "palabras": [
+      "spade"
+     ],
+     "respuesta": "spade",
+     "opciones": [
+      "sea",
+      "spade",
+      "shell"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Make a sand cake: pat, pat, pat!",
+     "es": "Haz una tarta de arena: ¡pa, pa, pa!",
+     "gl": "Fai unha torta de area: pa, pa, pa!",
+     "palabras": [
+      "sand"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A shell in the sand. Where is the shell?",
+     "es": "Una concha en la arena. ¿Dónde está la concha?",
+     "gl": "Unha cuncha na area. Onde está a cuncha?",
+     "palabras": [
+      "shell",
+      "sand"
+     ],
+     "respuesta": "shell",
+     "opciones": [
+      "sun",
+      "boat",
+      "shell"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hot sun: hat on! Touch the sun.",
+     "es": "Sol fuerte: ¡gorro puesto! Toca el sol.",
+     "gl": "Sol forte: gorro posto! Toca o sol.",
+     "palabras": [
+      "sun",
+      "hat"
+     ],
+     "respuesta": "sun",
+     "opciones": [
+      "hat",
+      "sun",
+      "boat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A boat on the sea. Touch the sea.",
+     "es": "Un barco en el mar. Toca el mar.",
+     "gl": "Un barco no mar. Toca o mar.",
+     "palabras": [
+      "sea",
+      "boat"
+     ],
+     "respuesta": "sea",
+     "opciones": [
+      "sea",
+      "hat",
+      "sand"
+     ]
+    }
+   ],
+   "palabras": {
+    "boat": {
+     "clave": "boat",
+     "id": "3_4.xuno.s1.boat",
+     "en": "Boat",
+     "lamina": "barco",
+     "significado": {
+      "gl": "Barco",
+      "es": "Barco"
+     }
+    },
+    "bucket": {
+     "clave": "bucket",
+     "id": "2_3.maio.s3.water-table",
+     "en": "Bucket",
+     "lamina": "pal_bucket",
+     "significado": {
+      "gl": "Balde",
+      "es": "Cubo"
+     }
+    },
+    "hat": {
+     "clave": "hat",
+     "id": "3_4.xaneiro.s1.hat",
+     "en": "Hat",
+     "lamina": "pal_hat",
+     "significado": {
+      "gl": "Gorro",
+      "es": "Gorro"
+     }
+    },
+    "sand": {
+     "clave": "sand",
+     "id": "3_4.xuno.s2.sand",
+     "en": "Sand",
+     "lamina": "pal_sand",
+     "significado": {
+      "gl": "Area",
+      "es": "Arena"
+     }
+    },
+    "sea": {
+     "clave": "sea",
+     "id": "3_4.xuno.s1.sea",
+     "en": "Sea",
+     "lamina": "pal_sea",
+     "significado": {
+      "gl": "Mar",
+      "es": "Mar"
+     }
+    },
+    "shell": {
+     "clave": "shell",
+     "id": "3_4.xuno.s3.shell",
+     "en": "Shell",
+     "lamina": "pal_pal_shell",
+     "significado": {
+      "gl": "Cuncha",
+      "es": "Concha"
+     }
+    },
+    "spade": {
+     "clave": "spade",
+     "id": "3_4.xuno.s2.spade",
+     "en": "Spade",
+     "lamina": "pal_spade",
+     "significado": {
+      "gl": "Pa",
+      "es": "Pala"
+     }
+    },
+    "sun": {
+     "clave": "sun",
+     "id": "3_4.abril.s1.sun",
+     "en": "Sun",
+     "lamina": "pal_sun",
+     "significado": {
+      "gl": "Sol",
+      "es": "Sol"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xuno.s3",
+   "mes": 6,
+   "semana": 3,
+   "tema": {
+    "gl": "Tesouros da praia",
+    "es": "Tesoros de la playa"
+   },
+   "steam": {
+    "id": "STEAM-2_3-06",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A caixa das estrelas",
+     "es": "La caja de las estrellas"
+    }
+   },
+   "centro": "shell",
+   "satelites": [
+    "crab",
+    "starfish",
+    "box",
+    "stone",
+    "star"
+   ],
+   "conexiones": [
+    {
+     "de": "crab",
+     "tipo": "lugar",
+     "a": "shell"
+    },
+    {
+     "de": "starfish",
+     "tipo": "tipo",
+     "a": "star"
+    },
+    {
+     "de": "shell",
+     "tipo": "lugar",
+     "a": "box"
+    },
+    {
+     "de": "stone",
+     "tipo": "tipo",
+     "a": "shell"
+    }
+   ],
+   "repasa": [
+    "sand",
+    "sea"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Beach treasures! A shell. Touch the shell.",
+     "es": "¡Tesoros de la playa! Una concha. Toca la concha.",
+     "gl": "Tesouros da praia! Unha cuncha. Toca a cuncha.",
+     "palabras": [
+      "shell"
+     ],
+     "respuesta": "shell",
+     "opciones": [
+      "shell",
+      "crab",
+      "starfish"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A crab on the sand. Where is the crab?",
+     "es": "Un cangrejo en la arena. ¿Dónde está el cangrejo?",
+     "gl": "Un cangrexo na area. Onde está o cangrexo?",
+     "palabras": [
+      "crab",
+      "sand"
+     ],
+     "respuesta": "crab",
+     "opciones": [
+      "starfish",
+      "box",
+      "crab"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Walk sideways like a crab.",
+     "es": "Anda de lado como un cangrejo.",
+     "gl": "Anda de lado coma un cangrexo.",
+     "palabras": [
+      "crab"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A starfish, like a star. Touch the starfish.",
+     "es": "Una estrella de mar, como una estrella. Toca la estrella de mar.",
+     "gl": "Unha estrela de mar, coma unha estrela. Toca a estrela de mar.",
+     "palabras": [
+      "starfish",
+      "star"
+     ],
+     "respuesta": "starfish",
+     "opciones": [
+      "starfish",
+      "stone",
+      "star"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A smooth stone. Where is the stone?",
+     "es": "Una piedra lisa. ¿Dónde está la piedra?",
+     "gl": "Unha pedra lisa. Onde está a pedra?",
+     "palabras": [
+      "stone"
+     ],
+     "respuesta": "stone",
+     "opciones": [
+      "star",
+      "sand",
+      "stone"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Shells and stones in the treasure box. Touch the box.",
+     "es": "Conchas y piedras en la caja del tesoro. Toca la caja.",
+     "gl": "Cunchas e pedras na caixa do tesouro. Toca a caixa.",
+     "palabras": [
+      "box",
+      "shell",
+      "stone"
+     ],
+     "respuesta": "box",
+     "opciones": [
+      "sea",
+      "box",
+      "sand"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "The sea brings shells. Touch the sea.",
+     "es": "El mar trae conchas. Toca el mar.",
+     "gl": "O mar trae cunchas. Toca o mar.",
+     "palabras": [
+      "sea",
+      "shell"
+     ],
+     "respuesta": "sea",
+     "opciones": [
+      "sea",
+      "sand",
+      "shell"
+     ]
+    }
+   ],
+   "palabras": {
+    "box": {
+     "clave": "box",
+     "id": "3_4.setembro.s2.box",
+     "en": "Box",
+     "lamina": "pal_box",
+     "significado": {
+      "gl": "Caixa",
+      "es": "Caja"
+     }
+    },
+    "crab": {
+     "clave": "crab",
+     "id": "3_4.xuno.s3.crab",
+     "en": "Crab",
+     "lamina": "pal_crab",
+     "significado": {
+      "gl": "Cangrexo",
+      "es": "Cangrejo"
+     }
+    },
+    "sand": {
+     "clave": "sand",
+     "id": "3_4.xuno.s2.sand",
+     "en": "Sand",
+     "lamina": "pal_sand",
+     "significado": {
+      "gl": "Area",
+      "es": "Arena"
+     }
+    },
+    "sea": {
+     "clave": "sea",
+     "id": "3_4.xuno.s1.sea",
+     "en": "Sea",
+     "lamina": "pal_sea",
+     "significado": {
+      "gl": "Mar",
+      "es": "Mar"
+     }
+    },
+    "shell": {
+     "clave": "shell",
+     "id": "3_4.xuno.s3.shell",
+     "en": "Shell",
+     "lamina": "pal_pal_shell",
+     "significado": {
+      "gl": "Cuncha",
+      "es": "Concha"
+     }
+    },
+    "star": {
+     "clave": "star",
+     "id": "2_3.marzo.s3.sphere",
+     "en": "Star",
+     "lamina": "pal_star",
+     "significado": {
+      "gl": "Estrela",
+      "es": "Estrella"
+     }
+    },
+    "starfish": {
+     "clave": "starfish",
+     "id": "2_3.xuno.s3.sea-glass",
+     "en": "Starfish",
+     "lamina": "pal_starfish",
+     "significado": {
+      "gl": "Estrela de mar",
+      "es": "Estrella de mar"
+     }
+    },
+    "stone": {
+     "clave": "stone",
+     "id": "3_4.abril.s4.stone",
+     "en": "Stone",
+     "lamina": "vigo_nat_118",
+     "significado": {
+      "gl": "Pedra",
+      "es": "Piedra"
+     }
+    }
+   }
+  },
+  {
+   "id": "2_3.xuno.s4",
+   "mes": 6,
+   "semana": 4,
+   "tema": {
+    "gl": "Ata logo, verán",
+    "es": "Hasta luego, verano"
+   },
+   "steam": {
+    "id": "STEAM-2_3-06",
+    "fenomeno": "optica",
+    "titulo": {
+     "gl": "A caixa das estrelas",
+     "es": "La caja de las estrellas"
+    }
+   },
+   "centro": "summer",
+   "satelites": [
+    "sun",
+    "hat",
+    "friend",
+    "goodbye",
+    "ice cream"
+   ],
+   "conexiones": [
+    {
+     "de": "sun",
+     "tipo": "estacion",
+     "a": "summer"
+    },
+    {
+     "de": "hat",
+     "tipo": "protege",
+     "a": "sun"
+    },
+    {
+     "de": "ice cream",
+     "tipo": "estacion",
+     "a": "summer"
+    },
+    {
+     "de": "goodbye",
+     "tipo": "accion",
+     "a": "friend"
+    }
+   ],
+   "repasa": [
+    "sea",
+    "shell"
+   ],
+   "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Hello, summer! Touch summer.",
+     "es": "¡Hola, verano! Toca el verano.",
+     "gl": "Ola, verán! Toca o verán.",
+     "palabras": [
+      "summer"
+     ],
+     "respuesta": "summer",
+     "opciones": [
+      "summer",
+      "sun",
+      "hat"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hot sun! Where is the sun?",
+     "es": "¡Sol caliente! ¿Dónde está el sol?",
+     "gl": "Sol quente! Onde está o sol?",
+     "palabras": [
+      "sun"
+     ],
+     "respuesta": "sun",
+     "opciones": [
+      "hat",
+      "friend",
+      "sun"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A hat for the sun. Touch the hat.",
+     "es": "Un gorro para el sol. Toca el gorro.",
+     "gl": "Un gorro para o sol. Toca o gorro.",
+     "palabras": [
+      "hat",
+      "sun"
+     ],
+     "respuesta": "hat",
+     "opciones": [
+      "goodbye",
+      "hat",
+      "friend"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Yummy ice cream! Touch the ice cream.",
+     "es": "¡Un helado rico! Toca el helado.",
+     "gl": "Un xeado rico! Toca o xeado.",
+     "palabras": [
+      "ice cream"
+     ],
+     "respuesta": "ice cream",
+     "opciones": [
+      "ice cream",
+      "friend",
+      "goodbye"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A shell from the sea. Where is the shell?",
+     "es": "Una concha del mar. ¿Dónde está la concha?",
+     "gl": "Unha cuncha do mar. Onde está a cuncha?",
+     "palabras": [
+      "shell",
+      "sea"
+     ],
+     "respuesta": "shell",
+     "opciones": [
+      "goodbye",
+      "ice cream",
+      "shell"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "Hug your friend. Touch the friend.",
+     "es": "Abraza a tu amigo. Toca al amigo.",
+     "gl": "Aperta o teu amigo. Toca o amigo.",
+     "palabras": [
+      "friend"
+     ],
+     "respuesta": "friend",
+     "opciones": [
+      "shell",
+      "friend",
+      "sea"
+     ]
+    },
+    {
+     "tipo": "cuerpo",
+     "en": "Wave goodbye! See you soon!",
+     "es": "¡Di adiós con la mano! ¡Hasta pronto!",
+     "gl": "Di adeus coa man! Ata pronto!",
+     "palabras": [
+      "goodbye"
+     ]
+    }
+   ],
+   "palabras": {
+    "friend": {
+     "clave": "friend",
+     "id": "3_4.setembro.s1.friend",
+     "en": "Friend",
+     "lamina": "pal_friend",
+     "significado": {
+      "gl": "Amigo, amiga",
+      "es": "Amigo, amiga"
+     }
+    },
+    "goodbye": {
+     "clave": "goodbye",
+     "id": "3_4.xuno.s4.goodbye",
+     "en": "Goodbye",
+     "lamina": "pal_goodbye",
+     "significado": {
+      "gl": "Adeus",
+      "es": "Adiós"
+     }
+    },
+    "hat": {
+     "clave": "hat",
+     "id": "3_4.xaneiro.s1.hat",
+     "en": "Hat",
+     "lamina": "pal_hat",
+     "significado": {
+      "gl": "Gorro",
+      "es": "Gorro"
+     }
+    },
+    "ice cream": {
+     "clave": "ice cream",
+     "id": "3_4.xuno.s4.ice-cream",
+     "en": "Ice cream",
+     "lamina": "pal_ice_cream",
+     "significado": {
+      "gl": "Xeado",
+      "es": "Helado"
+     }
+    },
+    "sea": {
+     "clave": "sea",
+     "id": "3_4.xuno.s1.sea",
+     "en": "Sea",
+     "lamina": "pal_sea",
+     "significado": {
+      "gl": "Mar",
+      "es": "Mar"
+     }
+    },
+    "shell": {
+     "clave": "shell",
+     "id": "3_4.xuno.s3.shell",
+     "en": "Shell",
+     "lamina": "pal_pal_shell",
+     "significado": {
+      "gl": "Cuncha",
+      "es": "Concha"
+     }
+    },
+    "summer": {
+     "clave": "summer",
+     "id": "3_4.xuno.s4.summer",
+     "en": "Summer",
+     "lamina": "pal_summer",
+     "significado": {
+      "gl": "Verán",
+      "es": "Verano"
+     }
+    },
+    "sun": {
+     "clave": "sun",
+     "id": "3_4.abril.s1.sun",
+     "en": "Sun",
+     "lamina": "pal_sun",
+     "significado": {
+      "gl": "Sol",
+      "es": "Sol"
+     }
+    }
+   }
+  }
+ ]
+}

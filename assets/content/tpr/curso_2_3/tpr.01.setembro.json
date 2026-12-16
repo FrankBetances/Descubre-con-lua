@@ -31,6 +31,60 @@
           "curriculum_order": 1
         },
         {
+          "id": "3_4.setembro.s4.toy",
+          "en": "Toy",
+          "gl": "Xoguete",
+          "es": "Juguete",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Coller un xoguete imaxinario e amosalo ao grupo",
+            "es": "Coger un juguete imaginario y enseñarlo al grupo"
+          },
+          "lamina": "pal_toy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 53.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 2
+        },
+        {
+          "id": "3_4.setembro.s1.school",
+          "en": "School",
+          "gl": "Escola",
+          "es": "Escuela",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar no aire o tellado da escola coas mans",
+            "es": "Dibujar en el aire el tejado de la escuela con las manos"
+          },
+          "lamina": "pal_school",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 51.82,
+          "nivel": "prioritaria",
+          "curriculum_order": 3
+        },
+        {
+          "id": "3_4.setembro.s1.teacher",
+          "en": "Teacher",
+          "gl": "Mestra, mestre",
+          "es": "Maestra, maestro",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Sinalar con suavidade á persoa docente",
+            "es": "Señalar con suavidad a la persona docente"
+          },
+          "lamina": "pal_teacher",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.76,
+          "nivel": "frecuente",
+          "curriculum_order": 4
+        },
+        {
           "id": "0_2.novembro.s2.garden",
           "en": "Garden",
           "gl": "Xardín",
@@ -46,7 +100,7 @@
           "semantic_field": "nature_matter",
           "importancia": 46.27,
           "nivel": "complementaria",
-          "curriculum_order": 2
+          "curriculum_order": 5
         },
         {
           "id": "4_5.xuno.s2.memory",
@@ -63,7 +117,7 @@
           "semantic_field": "everyday_world",
           "importancia": 40.51,
           "nivel": "complementaria",
-          "curriculum_order": 3
+          "curriculum_order": 6
         },
         {
           "id": "5_6.setembro.s4.deal",
@@ -81,7 +135,7 @@
           "semantic_field": "everyday_world",
           "importancia": 39.56,
           "nivel": "complementaria",
-          "curriculum_order": 4
+          "curriculum_order": 7
         },
         {
           "id": "3_4.outubro.s2.taste",
@@ -99,7 +153,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.95,
           "nivel": "complementaria",
-          "curriculum_order": 5
+          "curriculum_order": 8
         },
         {
           "id": "2_3.setembro.s2.fit",
@@ -117,7 +171,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.79,
           "nivel": "complementaria",
-          "curriculum_order": 6
+          "curriculum_order": 9
         },
         {
           "id": "2_3.setembro.s1.bring",
@@ -135,7 +189,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 35.23,
           "nivel": "complementaria",
-          "curriculum_order": 7
+          "curriculum_order": 10
         },
         {
           "id": "5_6.abril.s2.surface",
@@ -153,7 +207,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.08,
           "nivel": "complementaria",
-          "curriculum_order": 8
+          "curriculum_order": 11
         }
       ]
     },
@@ -165,22 +219,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.maio.s3.drink",
-          "en": "Drink",
-          "gl": "Beber",
-          "es": "Beber",
+          "id": "3_4.xuno.s1.boat",
+          "en": "Boat",
+          "gl": "Barco",
+          "es": "Barco",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Balancearse sentados coma nun barco",
+            "es": "Balancearse sentados como en un barco"
+          },
+          "lamina": "barco",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 54.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 12
+        },
+        {
+          "id": "3_4.setembro.s4.blocks",
+          "en": "Blocks",
+          "gl": "Bloques",
+          "es": "Bloques",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñer unha man enriba da outra como bloques",
+            "es": "Poner una mano encima de la otra como bloques"
+          },
+          "lamina": "pal_blocks",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 38.39,
+          "nivel": "frecuente",
+          "curriculum_order": 13
+        },
+        {
+          "id": "3_4.setembro.s2.share",
+          "en": "Share",
+          "gl": "Compartir",
+          "es": "Compartir",
           "category": "verb",
           "tprAction": {
-            "gl": "Beber auga imaxinaria e dicir «aaah»",
-            "es": "Beber agua imaginaria y decir «aaah»"
+            "gl": "Partir un obxecto imaxinario e dar a metade",
+            "es": "Partir un objeto imaginario y dar la mitad"
           },
-          "lamina": "pal_drink",
-          "steam_pillar": "science",
+          "lamina": "pal_share",
+          "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
-          "semantic_field": "food_table",
-          "importancia": 50.77,
+          "semantic_field": "movement_tpr",
+          "importancia": 46.29,
           "nivel": "frecuente",
-          "curriculum_order": 9
+          "curriculum_order": 14
         },
         {
           "id": "3_4.novembro.s1.sky",
@@ -198,7 +288,7 @@
           "semantic_field": "nature_matter",
           "importancia": 43.06,
           "nivel": "complementaria",
-          "curriculum_order": 10
+          "curriculum_order": 15
         },
         {
           "id": "4_5.abril.s4.nature",
@@ -216,7 +306,7 @@
           "semantic_field": "nature_matter",
           "importancia": 40.86,
           "nivel": "complementaria",
-          "curriculum_order": 11
+          "curriculum_order": 16
         },
         {
           "id": "2_3.setembro.s2.puzzle",
@@ -234,7 +324,25 @@
           "semantic_field": "everyday_world",
           "importancia": 36.58,
           "nivel": "complementaria",
-          "curriculum_order": 12
+          "curriculum_order": 17
+        },
+        {
+          "id": "3_4.maio.s3.drink",
+          "en": "Drink",
+          "gl": "Beber",
+          "es": "Beber",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Beber auga imaxinaria e dicir «aaah»",
+            "es": "Beber agua imaginaria y decir «aaah»"
+          },
+          "lamina": "pal_drink",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 50.77,
+          "nivel": "complementaria",
+          "curriculum_order": 18
         }
       ]
     },
@@ -246,22 +354,59 @@
       },
       "palabras": [
         {
-          "id": "2_3.setembro.s3.place",
-          "en": "Place",
-          "gl": "Sitio",
-          "es": "Sitio",
+          "id": "3_4.maio.s1.clean",
+          "en": "Clean",
+          "gl": "Limpo, limpa",
+          "es": "Limpio, limpia",
+          "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar o sitio de cada cousa",
-            "es": "Señalar el sitio de cada cosa"
+            "gl": "Amosar as mans limpas e sorrir",
+            "es": "Enseñar las manos limpias y sonreír"
           },
+          "lamina": "pal_clean",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 59.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 19
+        },
+        {
+          "id": "3_4.setembro.s4.teddy",
+          "en": "Teddy",
+          "gl": "Osiño de peluche",
+          "es": "Osito de peluche",
           "category": "noun",
-          "lamina": "pal_place",
+          "tprAction": {
+            "gl": "Abrazar un osiño imaxinario contra o peito",
+            "es": "Abrazar un osito imaginario contra el pecho"
+          },
+          "lamina": "pal_teddy",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 42.29,
-          "nivel": "complementaria",
-          "curriculum_order": 13
+          "importancia": 21.68,
+          "nivel": "frecuente",
+          "curriculum_order": 20
+        },
+        {
+          "id": "3_4.setembro.s2.book",
+          "en": "Book",
+          "gl": "Libro",
+          "es": "Libro",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Xuntar as palmas e abrilas como un libro",
+            "es": "Juntar las palmas y abrirlas como un libro"
+          },
+          "lamina": "pal_book",
+          "volve": "curso_0_2",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 68.28,
+          "nivel": "frecuente",
+          "curriculum_order": 21
         },
         {
           "id": "5_6.novembro.s1.weight",
@@ -279,7 +424,7 @@
           "semantic_field": "everyday_world",
           "importancia": 35.28,
           "nivel": "complementaria",
-          "curriculum_order": 14
+          "curriculum_order": 22
         },
         {
           "id": "4_5.marzo.s4.price",
@@ -296,7 +441,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.88,
           "nivel": "complementaria",
-          "curriculum_order": 15
+          "curriculum_order": 23
         },
         {
           "id": "3_4.novembro.s1.blow",
@@ -314,7 +459,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.73,
           "nivel": "complementaria",
-          "curriculum_order": 16
+          "curriculum_order": 24
         }
       ]
     },
@@ -325,6 +470,24 @@
         "es": "Amigos de la clase"
       },
       "palabras": [
+        {
+          "id": "3_4.setembro.s1.happy",
+          "en": "Happy",
+          "gl": "Contento, contenta",
+          "es": "Contento, contenta",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Abrir os brazos cun sorriso grande",
+            "es": "Abrir los brazos con una sonrisa grande"
+          },
+          "lamina": "pal_happy",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 49.14,
+          "nivel": "frecuente",
+          "curriculum_order": 25
+        },
         {
           "id": "3_4.abril.s2.plant",
           "en": "Plant",
@@ -340,44 +503,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
           "importancia": 51.01,
-          "nivel": "frecuente",
-          "curriculum_order": 17
-        },
-        {
-          "id": "3_4.setembro.s2.give",
-          "en": "Give",
-          "gl": "Dar",
-          "es": "Dar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Estender a man aberta cara a outra persoa",
-            "es": "Extender la mano abierta hacia otra persona"
-          },
-          "lamina": "pal_give",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 51.49,
-          "nivel": "frecuente",
-          "curriculum_order": 18
-        },
-        {
-          "id": "3_4.abril.s4.balance",
-          "en": "Balance",
-          "gl": "Manter o equilibrio",
-          "es": "Mantener el equilibrio",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Manterse nun pé cos brazos abertos e a man dunha persoa adulta preto",
-            "es": "Mantenerse en un pie con los brazos abiertos y la mano de una persona adulta cerca"
-          },
-          "lamina": "pal_balance",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 50.64,
-          "nivel": "frecuente",
-          "curriculum_order": 19
+          "nivel": "complementaria",
+          "curriculum_order": 26
         },
         {
           "id": "3_4.maio.s4.word",
@@ -394,7 +521,7 @@
           "semantic_field": "everyday_world",
           "importancia": 39.84,
           "nivel": "complementaria",
-          "curriculum_order": 20
+          "curriculum_order": 27
         },
         {
           "id": "0_2.setembro.s3.mobile",
@@ -412,7 +539,43 @@
           "semantic_field": "everyday_world",
           "importancia": 27.22,
           "nivel": "complementaria",
-          "curriculum_order": 21
+          "curriculum_order": 28
+        },
+        {
+          "id": "3_4.setembro.s2.give",
+          "en": "Give",
+          "gl": "Dar",
+          "es": "Dar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Estender a man aberta cara a outra persoa",
+            "es": "Extender la mano abierta hacia otra persona"
+          },
+          "lamina": "pal_give",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 51.49,
+          "nivel": "complementaria",
+          "curriculum_order": 29
+        },
+        {
+          "id": "3_4.abril.s4.balance",
+          "en": "Balance",
+          "gl": "Manter o equilibrio",
+          "es": "Mantener el equilibrio",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Manterse nun pé cos brazos abertos e a man dunha persoa adulta preto",
+            "es": "Mantenerse en un pie con los brazos abiertos y la mano de una persona adulta cerca"
+          },
+          "lamina": "pal_balance",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 50.64,
+          "nivel": "complementaria",
+          "curriculum_order": 30
         },
         {
           "id": "3_4.novembro.s2.hide",
@@ -430,7 +593,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 45.73,
           "nivel": "complementaria",
-          "curriculum_order": 22
+          "curriculum_order": 31
         },
         {
           "id": "3_4.abril.s4.race",
@@ -448,7 +611,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.56,
           "nivel": "complementaria",
-          "curriculum_order": 23
+          "curriculum_order": 32
         },
         {
           "id": "3_4.maio.s1.cool",
@@ -466,7 +629,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 45.37,
           "nivel": "complementaria",
-          "curriculum_order": 24
+          "curriculum_order": 33
         }
       ]
     }

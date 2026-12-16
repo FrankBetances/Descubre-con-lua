@@ -13,40 +13,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.marzo.s1.black",
-          "en": "Black",
-          "gl": "Negro, negra",
-          "es": "Negro, negra",
-          "category": "adjective",
+          "id": "3_4.maio.s1.wash",
+          "en": "Wash",
+          "gl": "Lavar",
+          "es": "Lavar",
+          "category": "verb",
           "tprAction": {
-            "gl": "Sinalar algo negro na aula",
-            "es": "Señalar algo negro en el aula"
+            "gl": "Lavar unha boneca imaxinaria con coidado",
+            "es": "Lavar una muñeca imaginaria con cuidado"
           },
-          "lamina": "pal_black",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 58.01,
-          "nivel": "frecuente",
-          "curriculum_order": 264
-        },
-        {
-          "id": "3_4.marzo.s1.purple",
-          "en": "Purple",
-          "gl": "Morado, morada",
-          "es": "Morado, morada",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo morado na aula",
-            "es": "Señalar algo morado en el aula"
-          },
-          "lamina": "pal_purple",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 49.6,
-          "nivel": "frecuente",
-          "curriculum_order": 265
+          "lamina": "pal_wash",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 57.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 307
         },
         {
           "id": "5_6.abril.s1.ocean",
@@ -64,7 +46,43 @@
           "semantic_field": "everyday_world",
           "importancia": 31.9,
           "nivel": "complementaria",
-          "curriculum_order": 266
+          "curriculum_order": 308
+        },
+        {
+          "id": "3_4.marzo.s1.black",
+          "en": "Black",
+          "gl": "Negro, negra",
+          "es": "Negro, negra",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo negro na aula",
+            "es": "Señalar algo negro en el aula"
+          },
+          "lamina": "pal_black",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 58.01,
+          "nivel": "complementaria",
+          "curriculum_order": 309
+        },
+        {
+          "id": "3_4.marzo.s1.purple",
+          "en": "Purple",
+          "gl": "Morado, morada",
+          "es": "Morado, morada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo morado na aula",
+            "es": "Señalar algo morado en el aula"
+          },
+          "lamina": "pal_purple",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 49.6,
+          "nivel": "complementaria",
+          "curriculum_order": 310
         },
         {
           "id": "3_4.decembro.s1.slippery",
@@ -82,7 +100,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 18.74,
           "nivel": "complementaria",
-          "curriculum_order": 267
+          "curriculum_order": 311
         }
       ]
     },
@@ -94,40 +112,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.xuno.s1.sea",
-          "en": "Sea",
-          "gl": "Mar",
-          "es": "Mar",
+          "id": "3_4.marzo.s1.brush",
+          "en": "Brush",
+          "gl": "Pincel",
+          "es": "Pincel",
           "category": "noun",
           "tprAction": {
-            "gl": "Mover os brazos en ondas longas diante do corpo",
-            "es": "Mover los brazos en ondas largas delante del cuerpo"
+            "gl": "Mover un pincel imaxinario de arriba abaixo",
+            "es": "Mover un pincel imaginario de arriba abajo"
           },
-          "lamina": "pal_sea",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 57.02,
-          "nivel": "frecuente",
-          "curriculum_order": 268
-        },
-        {
-          "id": "3_4.xaneiro.s1.boots",
-          "en": "Boots",
-          "gl": "Botas",
-          "es": "Botas",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Meter os pés en botas imaxinarias e pisar forte",
-            "es": "Meter los pies en botas imaginarias y pisar fuerte"
-          },
-          "lamina": "pal_boots",
-          "steam_pillar": "core_language",
+          "lamina": "pal_brush",
+          "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 41.25,
-          "nivel": "complementaria",
-          "curriculum_order": 269
+          "importancia": 58.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 312
+        },
+        {
+          "id": "3_4.outubro.s2.teeth",
+          "en": "Teeth",
+          "gl": "Dentes",
+          "es": "Dientes",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Amosar os dentes cun sorriso grande",
+            "es": "Enseñar los dientes con una sonrisa grande"
+          },
+          "lamina": "pal_teeth",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 19.61,
+          "nivel": "prioritaria",
+          "curriculum_order": 313
+        },
+        {
+          "id": "3_4.maio.s2.toothbrush",
+          "en": "Toothbrush",
+          "gl": "Cepillo de dentes",
+          "es": "Cepillo de dientes",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Suxeitar un cepillo de dentes imaxinario",
+            "es": "Sujetar un cepillo de dientes imaginario"
+          },
+          "lamina": "pal_toothbrush",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 314
         },
         {
           "id": "5_6.setembro.s2.challenge",
@@ -144,7 +180,7 @@
           "semantic_field": "everyday_world",
           "importancia": 41.18,
           "nivel": "complementaria",
-          "curriculum_order": 270
+          "curriculum_order": 315
         },
         {
           "id": "5_6.novembro.s2.total",
@@ -161,7 +197,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.74,
           "nivel": "complementaria",
-          "curriculum_order": 271
+          "curriculum_order": 316
         },
         {
           "id": "3_4.abril.s3.land",
@@ -179,7 +215,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.62,
           "nivel": "complementaria",
-          "curriculum_order": 272
+          "curriculum_order": 317
         },
         {
           "id": "3_4.xuno.s1.swim",
@@ -197,25 +233,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.49,
           "nivel": "complementaria",
-          "curriculum_order": 273
-        },
-        {
-          "id": "3_4.decembro.s1.slide",
-          "en": "Slide",
-          "gl": "Esvarar",
-          "es": "Deslizarse",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Esvarar amodo polo chan sen levantar os pés",
-            "es": "Deslizarse despacio por el suelo sin levantar los pies"
-          },
-          "lamina": "pal_slide",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 41.76,
-          "nivel": "complementaria",
-          "curriculum_order": 274
+          "curriculum_order": 318
         },
         {
           "id": "5_6.febreiro.s2.direct",
@@ -232,7 +250,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.72,
           "nivel": "complementaria",
-          "curriculum_order": 275
+          "curriculum_order": 319
         },
         {
           "id": "3_4.maio.s4.imagine",
@@ -249,7 +267,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 40.44,
           "nivel": "complementaria",
-          "curriculum_order": 276
+          "curriculum_order": 320
         },
         {
           "id": "4_5.febreiro.s3.win",
@@ -267,7 +285,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.5,
           "nivel": "complementaria",
-          "curriculum_order": 277
+          "curriculum_order": 321
         }
       ]
     },
@@ -278,6 +296,24 @@
         "es": "Juegos con agua"
       },
       "palabras": [
+        {
+          "id": "2_3.maio.s1.soap-pump",
+          "en": "Bubbles",
+          "gl": "Burbullas",
+          "es": "Burbujas",
+          "tprAction": {
+            "gl": "Sinala ou colle o que nomeas: burbullas.",
+            "es": "Señala o coge lo que nombras: burbujas."
+          },
+          "category": "noun",
+          "lamina": "pal_bubbles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.82,
+          "nivel": "frecuente",
+          "curriculum_order": 322
+        },
         {
           "id": "2_3.outubro.s4.beat",
           "en": "Beat",
@@ -293,8 +329,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "importancia": 54.16,
-          "nivel": "frecuente",
-          "curriculum_order": 278
+          "nivel": "complementaria",
+          "curriculum_order": 323
         },
         {
           "id": "4_5.febreiro.s4.voice",
@@ -310,44 +346,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "importancia": 50.32,
-          "nivel": "frecuente",
-          "curriculum_order": 279
-        },
-        {
-          "id": "3_4.novembro.s1.brown",
-          "en": "Brown",
-          "gl": "Marrón",
-          "es": "Marrón",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo marrón na aula",
-            "es": "Señalar algo marrón en el aula"
-          },
-          "lamina": "pal_brown",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 55.76,
-          "nivel": "frecuente",
-          "curriculum_order": 280
-        },
-        {
-          "id": "3_4.setembro.s1.loud",
-          "en": "Loud",
-          "gl": "Forte (son)",
-          "es": "Fuerte (sonido)",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Bater as palmas con forza e logo parar",
-            "es": "Dar palmadas con fuerza y luego parar"
-          },
-          "lamina": "pal_loud",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 51.03,
-          "nivel": "frecuente",
-          "curriculum_order": 281
+          "nivel": "complementaria",
+          "curriculum_order": 324
         },
         {
           "id": "3_4.febreiro.s2.farm",
@@ -365,7 +365,7 @@
           "semantic_field": "music_art",
           "importancia": 39.33,
           "nivel": "complementaria",
-          "curriculum_order": 282
+          "curriculum_order": 325
         },
         {
           "id": "5_6.decembro.s2.space",
@@ -383,7 +383,7 @@
           "semantic_field": "everyday_world",
           "importancia": 38.15,
           "nivel": "complementaria",
-          "curriculum_order": 283
+          "curriculum_order": 326
         },
         {
           "id": "4_5.maio.s1.result",
@@ -400,7 +400,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.53,
           "nivel": "complementaria",
-          "curriculum_order": 284
+          "curriculum_order": 327
         },
         {
           "id": "3_4.decembro.s1.mountain",
@@ -418,7 +418,7 @@
           "semantic_field": "music_art",
           "importancia": 26.38,
           "nivel": "complementaria",
-          "curriculum_order": 285
+          "curriculum_order": 328
         },
         {
           "id": "4_5.febreiro.s1.act",
@@ -436,7 +436,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.87,
           "nivel": "complementaria",
-          "curriculum_order": 286
+          "curriculum_order": 329
         }
       ]
     },
@@ -447,24 +447,6 @@
         "es": "Lavamos la ropa"
       },
       "palabras": [
-        {
-          "id": "3_4.febreiro.s2.pink",
-          "en": "Pink",
-          "gl": "Rosa",
-          "es": "Rosa",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo rosa na aula",
-            "es": "Señalar algo rosa en el aula"
-          },
-          "lamina": "pal_pink",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 54.1,
-          "nivel": "frecuente",
-          "curriculum_order": 287
-        },
         {
           "id": "5_6.setembro.s3.solution",
           "en": "Solution",
@@ -480,25 +462,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.53,
           "nivel": "complementaria",
-          "curriculum_order": 288
-        },
-        {
-          "id": "3_4.novembro.s4.stir",
-          "en": "Stir",
-          "gl": "Remexer",
-          "es": "Remover",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Remexer o caldo cunha culler grande imaxinaria",
-            "es": "Remover el caldo con una cuchara grande imaginaria"
-          },
-          "lamina": "pal_stir",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 31.06,
-          "nivel": "complementaria",
-          "curriculum_order": 289
+          "curriculum_order": 330
         },
         {
           "id": "3_4.maio.s3.serve",
@@ -516,7 +480,43 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.76,
           "nivel": "complementaria",
-          "curriculum_order": 290
+          "curriculum_order": 331
+        },
+        {
+          "id": "4_5.maio.s2.flow",
+          "en": "Flow",
+          "gl": "Fluír",
+          "es": "Fluir",
+          "tprAction": {
+            "gl": "Mover as mans suaves",
+            "es": "Mover las manos suaves"
+          },
+          "category": "verb",
+          "lamina": "pal_flow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.43,
+          "nivel": "complementaria",
+          "curriculum_order": 332
+        },
+        {
+          "id": "3_4.febreiro.s2.pink",
+          "en": "Pink",
+          "gl": "Rosa",
+          "es": "Rosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo rosa na aula",
+            "es": "Señalar algo rosa en el aula"
+          },
+          "lamina": "pal_pink",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 54.1,
+          "nivel": "complementaria",
+          "curriculum_order": 333
         }
       ]
     }

@@ -13,22 +13,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.outubro.s1.turn",
-          "en": "Turn",
-          "gl": "Xirar",
-          "es": "Girar",
-          "category": "verb",
+          "id": "3_4.febreiro.s4.mask",
+          "en": "Mask",
+          "gl": "Máscara",
+          "es": "Máscara",
+          "category": "noun",
           "tprAction": {
-            "gl": "Dar unha volta sobre un mesmo",
-            "es": "Dar una vuelta sobre uno mismo"
+            "gl": "Poñer unha máscara imaxinaria diante dos ollos",
+            "es": "Ponerse una máscara imaginaria delante de los ojos"
           },
-          "lamina": "pal_turn",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 70.09,
+          "lamina": "pal_mask",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 49.02,
           "nivel": "prioritaria",
-          "curriculum_order": 153
+          "curriculum_order": 183
+        },
+        {
+          "id": "3_4.febreiro.s4.costume",
+          "en": "Costume",
+          "gl": "Disfrace",
+          "es": "Disfraz",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Vestir un disfrace imaxinario e dar unha volta",
+            "es": "Ponerse un disfraz imaginario y dar una vuelta"
+          },
+          "lamina": "pal_costume",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 34.48,
+          "nivel": "frecuente",
+          "curriculum_order": 184
+        },
+        {
+          "id": "3_4.febreiro.s3.lion",
+          "en": "Lion",
+          "gl": "León",
+          "es": "León",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir as mans arredor da cara coma unha melena",
+            "es": "Abrir las manos alrededor de la cara como una melena"
+          },
+          "lamina": "pal_lion",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.36,
+          "nivel": "frecuente",
+          "curriculum_order": 185
         },
         {
           "id": "3_4.novembro.s4.soup",
@@ -45,8 +81,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
           "importancia": 47.14,
-          "nivel": "frecuente",
-          "curriculum_order": 154
+          "nivel": "complementaria",
+          "curriculum_order": 186
         },
         {
           "id": "3_4.abril.s2.grow",
@@ -63,27 +99,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "importancia": 51.08,
-          "nivel": "frecuente",
-          "curriculum_order": 155
-        },
-        {
-          "id": "3_4.decembro.s2.star",
-          "en": "Star",
-          "gl": "Estrela",
-          "es": "Estrella",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir brazos e pernas en forma de estrela",
-            "es": "Abrir brazos y piernas en forma de estrella"
-          },
-          "lamina": "pal_star",
-          "volve": "curso_0_2",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 74.6,
           "nivel": "complementaria",
-          "curriculum_order": 156
+          "curriculum_order": 187
         }
       ]
     },
@@ -95,40 +112,76 @@
       },
       "palabras": [
         {
-          "id": "3_4.abril.s1.look-up",
-          "en": "Look up",
-          "gl": "Mirar arriba",
-          "es": "Mirar arriba",
-          "category": "verb",
+          "id": "3_4.febreiro.s3.monkey",
+          "en": "Monkey",
+          "gl": "Mono",
+          "es": "Mono",
+          "category": "noun",
           "tprAction": {
-            "gl": "Levantar a cabeza e mirar ao ceo",
-            "es": "Levantar la cabeza y mirar al cielo"
+            "gl": "Dar pequenos brincos coas mans nas axilas",
+            "es": "Dar saltitos con las manos en las axilas"
           },
-          "lamina": "pal_look_up",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 72.66,
+          "lamina": "pal_monkey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.26,
           "nivel": "prioritaria",
-          "curriculum_order": 157
+          "curriculum_order": 188
         },
         {
-          "id": "3_4.xaneiro.s3.go",
-          "en": "Go",
-          "gl": "Ir",
-          "es": "Ir",
-          "category": "verb",
+          "id": "3_4.febreiro.s3.snake",
+          "en": "Snake",
+          "gl": "Serpe",
+          "es": "Serpiente",
+          "category": "noun",
           "tprAction": {
-            "gl": "Dar un paso adiante ao escoitar a palabra",
-            "es": "Dar un paso adelante al oír la palabra"
+            "gl": "Mover un brazo en zigzag coma unha serpe",
+            "es": "Mover un brazo en zigzag como una serpiente"
           },
-          "lamina": "pal_go",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 68.06,
-          "nivel": "prioritaria",
-          "curriculum_order": 158
+          "lamina": "pal_pal_snake",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 37.59,
+          "nivel": "frecuente",
+          "curriculum_order": 189
+        },
+        {
+          "id": "3_4.marzo.s3.banana",
+          "en": "Banana",
+          "gl": "Plátano",
+          "es": "Plátano",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pelar un plátano imaxinario de arriba abaixo",
+            "es": "Pelar un plátano imaginario de arriba abajo"
+          },
+          "lamina": "pal_pal_banana",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 36.86,
+          "nivel": "frecuente",
+          "curriculum_order": 190
+        },
+        {
+          "id": "3_4.febreiro.s3.elephant",
+          "en": "Elephant",
+          "gl": "Elefante",
+          "es": "Elefante",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Estender un brazo diante do nariz coma unha tromba",
+            "es": "Extender un brazo delante de la nariz como una trompa"
+          },
+          "lamina": "pal_elephant",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 28.16,
+          "nivel": "frecuente",
+          "curriculum_order": 191
         },
         {
           "id": "3_4.marzo.s4.high",
@@ -145,8 +198,8 @@
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
           "importancia": 66.1,
-          "nivel": "prioritaria",
-          "curriculum_order": 159
+          "nivel": "frecuente",
+          "curriculum_order": 192
         },
         {
           "id": "0_2.maio.s4.air",
@@ -163,44 +216,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
           "importancia": 49.33,
-          "nivel": "frecuente",
-          "curriculum_order": 160
-        },
-        {
-          "id": "3_4.setembro.s1.listen",
-          "en": "Listen",
-          "gl": "Escoitar",
-          "es": "Escuchar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Levar a man á orella e quedar en silencio",
-            "es": "Llevarse la mano a la oreja y quedarse en silencio"
-          },
-          "lamina": "pal_listen",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 60.14,
-          "nivel": "frecuente",
-          "curriculum_order": 161
-        },
-        {
-          "id": "3_4.xaneiro.s4.rest",
-          "en": "Rest",
-          "gl": "Descansar",
-          "es": "Descansar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pousar a cabeza nos brazos e respirar amodo",
-            "es": "Apoyar la cabeza en los brazos y respirar despacio"
-          },
-          "lamina": "pal_rest",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 53.74,
-          "nivel": "frecuente",
-          "curriculum_order": 162
+          "nivel": "complementaria",
+          "curriculum_order": 193
         },
         {
           "id": "4_5.marzo.s2.order",
@@ -218,7 +235,7 @@
           "semantic_field": "tools_tech",
           "importancia": 46.54,
           "nivel": "complementaria",
-          "curriculum_order": 163
+          "curriculum_order": 194
         },
         {
           "id": "3_4.setembro.s1.name",
@@ -235,7 +252,7 @@
           "semantic_field": "everyday_world",
           "importancia": 44.01,
           "nivel": "complementaria",
-          "curriculum_order": 164
+          "curriculum_order": 195
         },
         {
           "id": "3_4.decembro.s3.pillow",
@@ -253,7 +270,7 @@
           "semantic_field": "daily_routines",
           "importancia": 32.24,
           "nivel": "complementaria",
-          "curriculum_order": 165
+          "curriculum_order": 196
         },
         {
           "id": "3_4.xaneiro.s4.key",
@@ -271,7 +288,7 @@
           "semantic_field": "tools_tech",
           "importancia": 29.11,
           "nivel": "complementaria",
-          "curriculum_order": 166
+          "curriculum_order": 197
         },
         {
           "id": "5_6.setembro.s1.opinion",
@@ -288,7 +305,43 @@
           "semantic_field": "everyday_world",
           "importancia": 27.85,
           "nivel": "complementaria",
-          "curriculum_order": 167
+          "curriculum_order": 198
+        },
+        {
+          "id": "3_4.setembro.s1.listen",
+          "en": "Listen",
+          "gl": "Escoitar",
+          "es": "Escuchar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Levar a man á orella e quedar en silencio",
+            "es": "Llevarse la mano a la oreja y quedarse en silencio"
+          },
+          "lamina": "pal_listen",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 60.14,
+          "nivel": "complementaria",
+          "curriculum_order": 199
+        },
+        {
+          "id": "3_4.xaneiro.s4.rest",
+          "en": "Rest",
+          "gl": "Descansar",
+          "es": "Descansar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pousar a cabeza nos brazos e respirar amodo",
+            "es": "Apoyar la cabeza en los brazos y respirar despacio"
+          },
+          "lamina": "pal_rest",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 53.74,
+          "nivel": "complementaria",
+          "curriculum_order": 200
         },
         {
           "id": "3_4.marzo.s1.mix",
@@ -306,7 +359,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.81,
           "nivel": "complementaria",
-          "curriculum_order": 168
+          "curriculum_order": 201
         },
         {
           "id": "3_4.marzo.s3.smooth",
@@ -324,7 +377,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 42.89,
           "nivel": "complementaria",
-          "curriculum_order": 169
+          "curriculum_order": 202
         }
       ]
     },
@@ -336,22 +389,58 @@
       },
       "palabras": [
         {
-          "id": "3_4.xaneiro.s3.bus",
-          "en": "Bus",
-          "gl": "Autobús",
-          "es": "Autobús",
+          "id": "3_4.decembro.s1.snow",
+          "en": "Snow",
+          "gl": "Neve",
+          "es": "Nieve",
           "category": "noun",
           "tprAction": {
-            "gl": "Sentar en fila coma nos asentos do autobús",
-            "es": "Sentarse en fila como en los asientos del autobús"
+            "gl": "Baixar os dedos amodo coma neve que cae",
+            "es": "Bajar los dedos despacio como nieve que cae"
           },
-          "lamina": "pal_bus",
-          "steam_pillar": "technology",
+          "lamina": "pal_pal_snow",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 49.08,
+          "semantic_field": "nature_matter",
+          "importancia": 46.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 203
+        },
+        {
+          "id": "3_4.decembro.s1.white",
+          "en": "White",
+          "gl": "Branco, branca",
+          "es": "Blanco, blanca",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo branco na aula",
+            "es": "Señalar algo blanco en el aula"
+          },
+          "lamina": "pal_white",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 67.82,
+          "nivel": "prioritaria",
+          "curriculum_order": 204
+        },
+        {
+          "id": "3_4.decembro.s1.ice",
+          "en": "Ice",
+          "gl": "Xeo",
+          "es": "Hielo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Quedar ríxidos coma o xeo",
+            "es": "Quedarse rígidos como el hielo"
+          },
+          "lamina": "pal_ice",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 49.68,
           "nivel": "frecuente",
-          "curriculum_order": 170
+          "curriculum_order": 205
         },
         {
           "id": "3_4.decembro.s1.winter",
@@ -368,8 +457,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
           "importancia": 47.89,
-          "nivel": "frecuente",
-          "curriculum_order": 171
+          "nivel": "complementaria",
+          "curriculum_order": 206
         },
         {
           "id": "0_2.outubro.s2.skin",
@@ -387,7 +476,7 @@
           "semantic_field": "nature_matter",
           "importancia": 31.14,
           "nivel": "complementaria",
-          "curriculum_order": 172
+          "curriculum_order": 207
         },
         {
           "id": "4_5.setembro.s1.captain",
@@ -405,7 +494,7 @@
           "semantic_field": "everyday_world",
           "importancia": 31.0,
           "nivel": "complementaria",
-          "curriculum_order": 173
+          "curriculum_order": 208
         },
         {
           "id": "3_4.decembro.s2.hang",
@@ -423,7 +512,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 43.01,
           "nivel": "complementaria",
-          "curriculum_order": 174
+          "curriculum_order": 209
         }
       ]
     },
@@ -435,40 +524,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.marzo.s2.shape",
-          "en": "Shape",
-          "gl": "Forma",
-          "es": "Forma",
+          "id": "3_4.febreiro.s4.parade",
+          "en": "Parade",
+          "gl": "Desfile",
+          "es": "Desfile",
           "category": "noun",
           "tprAction": {
-            "gl": "Facer unha forma co corpo e quedar quietos",
-            "es": "Hacer una forma con el cuerpo y quedarse quietos"
+            "gl": "Desfilar en fila levantando os xeonllos",
+            "es": "Desfilar en fila levantando las rodillas"
           },
-          "lamina": "pal_shape",
-          "steam_pillar": "arts",
+          "lamina": "pal_parade",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 60.84,
+          "semantic_field": "everyday_world",
+          "importancia": 32.46,
           "nivel": "prioritaria",
-          "curriculum_order": 175
+          "curriculum_order": 210
         },
         {
-          "id": "3_4.xaneiro.s3.car",
-          "en": "Car",
-          "gl": "Coche",
-          "es": "Coche",
-          "category": "noun",
+          "id": "2_3.novembro.s1.stroll",
+          "en": "March",
+          "gl": "Marchar",
+          "es": "Marchar",
           "tprAction": {
-            "gl": "Facer o ruído dun motor: brrrum",
-            "es": "Hacer el ruido de un motor: brrrum"
+            "gl": "Sinala ou colle o que nomeas: marchar.",
+            "es": "Señala o coge lo que nombras: marchar."
           },
-          "lamina": "pal_car",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 54.35,
-          "nivel": "prioritaria",
-          "curriculum_order": 176
+          "category": "verb",
+          "lamina": "pal_march",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 48.1,
+          "nivel": "frecuente",
+          "curriculum_order": 211
         },
         {
           "id": "3_4.setembro.s4.pull",
@@ -485,44 +574,26 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "importancia": 66.05,
-          "nivel": "prioritaria",
-          "curriculum_order": 177
-        },
-        {
-          "id": "3_4.setembro.s1.quiet",
-          "en": "Quiet",
-          "gl": "Calado, calada",
-          "es": "Callado, callada",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Levar o dedo aos beizos e baixar a voz",
-            "es": "Llevarse el dedo a los labios y bajar la voz"
-          },
-          "lamina": "pal_quiet",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 65.4,
-          "nivel": "prioritaria",
-          "curriculum_order": 178
-        },
-        {
-          "id": "0_2.novembro.s3.fire",
-          "en": "Fire",
-          "gl": "Lume",
-          "es": "Fuego",
-          "tprAction": {
-            "gl": "Sinalar o lume de lonxe",
-            "es": "Señalar el fuego de lejos"
-          },
-          "category": "noun",
-          "lamina": "pal_fire",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 50.18,
           "nivel": "frecuente",
-          "curriculum_order": 179
+          "curriculum_order": 212
+        },
+        {
+          "id": "3_4.marzo.s2.shape",
+          "en": "Shape",
+          "gl": "Forma",
+          "es": "Forma",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer unha forma co corpo e quedar quietos",
+            "es": "Hacer una forma con el cuerpo y quedarse quietos"
+          },
+          "lamina": "pal_shape",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 60.84,
+          "nivel": "complementaria",
+          "curriculum_order": 213
         },
         {
           "id": "4_5.maio.s2.current",
@@ -540,25 +611,7 @@
           "semantic_field": "nature_matter",
           "importancia": 33.66,
           "nivel": "complementaria",
-          "curriculum_order": 180
-        },
-        {
-          "id": "3_4.xaneiro.s1.scarf",
-          "en": "Scarf",
-          "gl": "Bufanda",
-          "es": "Bufanda",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Enrolar unha bufanda imaxinaria no pescozo",
-            "es": "Enrollarse una bufanda imaginaria en el cuello"
-          },
-          "lamina": "pal_scarf",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 26.25,
-          "nivel": "complementaria",
-          "curriculum_order": 181
+          "curriculum_order": 214
         },
         {
           "id": "3_4.xaneiro.s3.ride",
@@ -576,7 +629,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 32.95,
           "nivel": "complementaria",
-          "curriculum_order": 182
+          "curriculum_order": 215
         },
         {
           "id": "5_6.marzo.s1.continue",
@@ -593,7 +646,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.83,
           "nivel": "complementaria",
-          "curriculum_order": 183
+          "curriculum_order": 216
         }
       ]
     }

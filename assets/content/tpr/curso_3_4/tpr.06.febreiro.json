@@ -28,7 +28,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 29.89,
           "nivel": "prioritaria",
-          "curriculum_order": 310
+          "curriculum_order": 295
         },
         {
           "id": "0_2.decembro.s2.warm-milk",
@@ -46,7 +46,7 @@
           "semantic_field": "food_table",
           "importancia": 54.99,
           "nivel": "frecuente",
-          "curriculum_order": 311
+          "curriculum_order": 296
         },
         {
           "id": "5_6.decembro.s1.planet",
@@ -64,7 +64,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.3,
           "nivel": "complementaria",
-          "curriculum_order": 312
+          "curriculum_order": 297
         },
         {
           "id": "2_3.maio.s2.front-teeth",
@@ -82,7 +82,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 30.79,
           "nivel": "complementaria",
-          "curriculum_order": 313
+          "curriculum_order": 298
         },
         {
           "id": "5_6.outubro.s1.sight",
@@ -100,7 +100,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.39,
           "nivel": "complementaria",
-          "curriculum_order": 314
+          "curriculum_order": 299
         },
         {
           "id": "4_5.maio.s1.tank",
@@ -118,7 +118,7 @@
           "semantic_field": "nature_matter",
           "importancia": 25.26,
           "nivel": "complementaria",
-          "curriculum_order": 315
+          "curriculum_order": 300
         },
         {
           "id": "2_3.outubro.s4.ballet",
@@ -136,7 +136,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.32,
           "nivel": "complementaria",
-          "curriculum_order": 316
+          "curriculum_order": 301
         },
         {
           "id": "5_6.maio.s4.hobby",
@@ -153,7 +153,7 @@
           "semantic_field": "everyday_world",
           "importancia": 20.85,
           "nivel": "complementaria",
-          "curriculum_order": 317
+          "curriculum_order": 302
         },
         {
           "id": "3_4.abril.s2.bloom",
@@ -171,7 +171,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.62,
           "nivel": "complementaria",
-          "curriculum_order": 318
+          "curriculum_order": 303
         },
         {
           "id": "3_4.febreiro.s4.same",
@@ -189,7 +189,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 71.53,
           "nivel": "complementaria",
-          "curriculum_order": 319,
+          "curriculum_order": 304,
           "volve": "curso_2_3"
         },
         {
@@ -207,7 +207,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 31.28,
           "nivel": "complementaria",
-          "curriculum_order": 320
+          "curriculum_order": 305
         }
       ]
     },
@@ -219,22 +219,22 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s2.hen",
-          "en": "Hen",
-          "gl": "Galiña",
-          "es": "Gallina",
-          "category": "noun",
+          "id": "3_4.abril.s1.warm-up",
+          "en": "Warm up",
+          "gl": "Quentarse",
+          "es": "Calentarse",
+          "category": "verb",
           "tprAction": {
-            "gl": "Dobrar os brazos coma ás e movelos",
-            "es": "Doblar los brazos como alas y moverlos"
+            "gl": "Fregar as mans e o corpo para quentarse",
+            "es": "Frotarse las manos y el cuerpo para entrar en calor"
           },
-          "lamina": "pal_hen",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 13.74,
+          "lamina": "pal_warm_up",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 52.35,
           "nivel": "frecuente",
-          "curriculum_order": 321
+          "curriculum_order": 306
         },
         {
           "id": "4_5.xaneiro.s2.between",
@@ -252,7 +252,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 54.74,
           "nivel": "frecuente",
-          "curriculum_order": 322
+          "curriculum_order": 307
         },
         {
           "id": "0_2.decembro.s1.breath",
@@ -270,7 +270,7 @@
           "semantic_field": "everyday_world",
           "importancia": 40.19,
           "nivel": "complementaria",
-          "curriculum_order": 323
+          "curriculum_order": 308
         },
         {
           "id": "5_6.outubro.s2.chest",
@@ -288,7 +288,7 @@
           "semantic_field": "everyday_world",
           "importancia": 36.38,
           "nivel": "complementaria",
-          "curriculum_order": 324
+          "curriculum_order": 309
         },
         {
           "id": "4_5.maio.s1.chart",
@@ -306,7 +306,7 @@
           "semantic_field": "everyday_world",
           "importancia": 33.61,
           "nivel": "complementaria",
-          "curriculum_order": 325
+          "curriculum_order": 310
         },
         {
           "id": "4_5.maio.s2.stream",
@@ -324,7 +324,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.11,
           "nivel": "complementaria",
-          "curriculum_order": 326
+          "curriculum_order": 311
         },
         {
           "id": "5_6.maio.s1.emotion",
@@ -341,7 +341,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.94,
           "nivel": "complementaria",
-          "curriculum_order": 327
+          "curriculum_order": 312
         },
         {
           "id": "2_3.abril.s2.swallow",
@@ -359,7 +359,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.69,
           "nivel": "complementaria",
-          "curriculum_order": 328
+          "curriculum_order": 313
         },
         {
           "id": "2_3.marzo.s4.sandwich",
@@ -377,7 +377,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 22.18,
           "nivel": "complementaria",
-          "curriculum_order": 329
+          "curriculum_order": 314
         },
         {
           "id": "5_6.outubro.s2.pulse",
@@ -395,25 +395,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 21.69,
           "nivel": "complementaria",
-          "curriculum_order": 330
-        },
-        {
-          "id": "3_4.abril.s1.warm-up",
-          "en": "Warm up",
-          "gl": "Quentarse",
-          "es": "Calentarse",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Fregar as mans e o corpo para quentarse",
-            "es": "Frotarse las manos y el cuerpo para entrar en calor"
-          },
-          "lamina": "pal_warm_up",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 52.35,
-          "nivel": "complementaria",
-          "curriculum_order": 331
+          "curriculum_order": 315
         },
         {
           "id": "2_3.maio.s4.hang-out",
@@ -431,25 +413,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.94,
           "nivel": "complementaria",
-          "curriculum_order": 332
-        },
-        {
-          "id": "3_4.maio.s2.float",
-          "en": "Float",
-          "gl": "Flotar",
-          "es": "Flotar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Tombar de costas cos brazos abertos coma na auga",
-            "es": "Tumbarse boca arriba con los brazos abiertos como en el agua"
-          },
-          "lamina": "pal_float",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 42.56,
-          "nivel": "complementaria",
-          "curriculum_order": 333
+          "curriculum_order": 316
         },
         {
           "id": "0_2.setembro.s2.settle",
@@ -466,7 +430,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 37.61,
           "nivel": "complementaria",
-          "curriculum_order": 334
+          "curriculum_order": 317
         },
         {
           "id": "0_2.maio.s1.dip",
@@ -484,7 +448,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.16,
           "nivel": "complementaria",
-          "curriculum_order": 335
+          "curriculum_order": 318
         },
         {
           "id": "3_4.febreiro.s2.lazy",
@@ -501,7 +465,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.95,
           "nivel": "complementaria",
-          "curriculum_order": 336
+          "curriculum_order": 319
         }
       ]
     },
@@ -512,24 +476,6 @@
         "es": "Animales de la selva"
       },
       "palabras": [
-        {
-          "id": "3_4.febreiro.s3.snake",
-          "en": "Snake",
-          "gl": "Serpe",
-          "es": "Serpiente",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover un brazo en zigzag coma unha serpe",
-            "es": "Mover un brazo en zigzag como una serpiente"
-          },
-          "lamina": "pal_pal_snake",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 37.59,
-          "nivel": "prioritaria",
-          "curriculum_order": 337
-        },
         {
           "id": "2_3.febreiro.s2.jungle",
           "en": "Jungle",
@@ -546,7 +492,7 @@
           "semantic_field": "everyday_world",
           "importancia": 35.86,
           "nivel": "prioritaria",
-          "curriculum_order": 338
+          "curriculum_order": 320
         },
         {
           "id": "2_3.febreiro.s1.tiger",
@@ -564,61 +510,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.84,
           "nivel": "prioritaria",
-          "curriculum_order": 339
-        },
-        {
-          "id": "3_4.febreiro.s3.elephant",
-          "en": "Elephant",
-          "gl": "Elefante",
-          "es": "Elefante",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Estender un brazo diante do nariz coma unha tromba",
-            "es": "Extender un brazo delante de la nariz como una trompa"
-          },
-          "lamina": "pal_elephant",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 28.16,
-          "nivel": "prioritaria",
-          "curriculum_order": 340
-        },
-        {
-          "id": "3_4.febreiro.s3.lion",
-          "en": "Lion",
-          "gl": "León",
-          "es": "León",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir as mans arredor da cara coma unha melena",
-            "es": "Abrir las manos alrededor de la cara como una melena"
-          },
-          "lamina": "pal_lion",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.36,
-          "nivel": "prioritaria",
-          "curriculum_order": 341
-        },
-        {
-          "id": "3_4.febreiro.s3.monkey",
-          "en": "Monkey",
-          "gl": "Mono",
-          "es": "Mono",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Dar pequenos brincos coas mans nas axilas",
-            "es": "Dar saltitos con las manos en las axilas"
-          },
-          "lamina": "pal_monkey",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 25.26,
-          "nivel": "prioritaria",
-          "curriculum_order": 342
+          "curriculum_order": 321
         },
         {
           "id": "4_5.decembro.s4.warm-clothes",
@@ -636,7 +528,7 @@
           "semantic_field": "daily_routines",
           "importancia": 45.6,
           "nivel": "complementaria",
-          "curriculum_order": 343
+          "curriculum_order": 322
         },
         {
           "id": "0_2.febreiro.s3.tunnel",
@@ -654,7 +546,7 @@
           "semantic_field": "building_objects",
           "importancia": 45.32,
           "nivel": "complementaria",
-          "curriculum_order": 344
+          "curriculum_order": 323
         },
         {
           "id": "0_2.outubro.s1.palm",
@@ -672,7 +564,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.75,
           "nivel": "complementaria",
-          "curriculum_order": 345
+          "curriculum_order": 324
         },
         {
           "id": "4_5.setembro.s4.comfort",
@@ -690,7 +582,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.14,
           "nivel": "complementaria",
-          "curriculum_order": 346
+          "curriculum_order": 325
         },
         {
           "id": "3_4.febreiro.s1.bark",
@@ -708,7 +600,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 23.72,
           "nivel": "complementaria",
-          "curriculum_order": 347
+          "curriculum_order": 326
         },
         {
           "id": "3_4.febreiro.s3.scratch",
@@ -726,7 +618,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.39,
           "nivel": "complementaria",
-          "curriculum_order": 348
+          "curriculum_order": 327
         },
         {
           "id": "3_4.febreiro.s3.proud",
@@ -743,7 +635,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 42.01,
           "nivel": "complementaria",
-          "curriculum_order": 349
+          "curriculum_order": 328
         },
         {
           "id": "3_4.febreiro.s2.fresh",
@@ -760,7 +652,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 38.79,
           "nivel": "complementaria",
-          "curriculum_order": 350
+          "curriculum_order": 329
         },
         {
           "id": "4_5.xaneiro.s2.above",
@@ -778,7 +670,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 34.01,
           "nivel": "complementaria",
-          "curriculum_order": 351
+          "curriculum_order": 330
         }
       ]
     },
@@ -789,24 +681,6 @@
         "es": "Carnaval: nos disfrazamos"
       },
       "palabras": [
-        {
-          "id": "3_4.febreiro.s4.mask",
-          "en": "Mask",
-          "gl": "Máscara",
-          "es": "Máscara",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Poñer unha máscara imaxinaria diante dos ollos",
-            "es": "Ponerse una máscara imaginaria delante de los ojos"
-          },
-          "lamina": "pal_mask",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 49.02,
-          "nivel": "prioritaria",
-          "curriculum_order": 352
-        },
         {
           "id": "3_4.decembro.s4.crown",
           "en": "Crown",
@@ -823,43 +697,7 @@
           "semantic_field": "everyday_world",
           "importancia": 38.46,
           "nivel": "prioritaria",
-          "curriculum_order": 353
-        },
-        {
-          "id": "3_4.febreiro.s4.costume",
-          "en": "Costume",
-          "gl": "Disfrace",
-          "es": "Disfraz",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Vestir un disfrace imaxinario e dar unha volta",
-            "es": "Ponerse un disfraz imaginario y dar una vuelta"
-          },
-          "lamina": "pal_costume",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 34.48,
-          "nivel": "prioritaria",
-          "curriculum_order": 354
-        },
-        {
-          "id": "3_4.febreiro.s4.parade",
-          "en": "Parade",
-          "gl": "Desfile",
-          "es": "Desfile",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Desfilar en fila levantando os xeonllos",
-            "es": "Desfilar en fila levantando las rodillas"
-          },
-          "lamina": "pal_parade",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 32.46,
-          "nivel": "prioritaria",
-          "curriculum_order": 355
+          "curriculum_order": 331
         },
         {
           "id": "3_4.febreiro.s4.tail",
@@ -877,7 +715,7 @@
           "semantic_field": "everyday_world",
           "importancia": 38.79,
           "nivel": "complementaria",
-          "curriculum_order": 356
+          "curriculum_order": 332
         },
         {
           "id": "4_5.xaneiro.s2.gap",
@@ -895,7 +733,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 25.96,
           "nivel": "complementaria",
-          "curriculum_order": 357
+          "curriculum_order": 333
         },
         {
           "id": "3_4.febreiro.s4.leap",
@@ -913,7 +751,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.9,
           "nivel": "complementaria",
-          "curriculum_order": 358
+          "curriculum_order": 334
         },
         {
           "id": "2_3.febreiro.s4.parade-around",
@@ -931,7 +769,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 24.04,
           "nivel": "complementaria",
-          "curriculum_order": 359
+          "curriculum_order": 335
         },
         {
           "id": "2_3.maio.s3.strain",
@@ -949,7 +787,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.32,
           "nivel": "complementaria",
-          "curriculum_order": 360
+          "curriculum_order": 336
         },
         {
           "id": "0_2.maio.s3.drip-dry",
@@ -967,7 +805,7 @@
           "semantic_field": "daily_routines",
           "importancia": 45.78,
           "nivel": "complementaria",
-          "curriculum_order": 361
+          "curriculum_order": 337
         },
         {
           "id": "3_4.abril.s4.free",
@@ -984,7 +822,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 41.35,
           "nivel": "complementaria",
-          "curriculum_order": 362
+          "curriculum_order": 338
         },
         {
           "id": "3_4.febreiro.s4.magic",
@@ -1001,7 +839,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 32.92,
           "nivel": "complementaria",
-          "curriculum_order": 363
+          "curriculum_order": 339
         }
       ]
     }

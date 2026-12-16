@@ -13,6 +13,24 @@
       },
       "palabras": [
         {
+          "id": "3_4.xaneiro.s2.puddle",
+          "en": "Puddle",
+          "gl": "Poza",
+          "es": "Charco",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar unha poza redonda no chan co pé",
+            "es": "Dibujar un charco redondo en el suelo con el pie"
+          },
+          "lamina": "pal_puddle",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 27.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 136
+        },
+        {
           "id": "3_4.decembro.s2.silver",
           "en": "Silver",
           "gl": "Prateado, prateada",
@@ -28,7 +46,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 40.73,
           "nivel": "complementaria",
-          "curriculum_order": 109
+          "curriculum_order": 137
         },
         {
           "id": "3_4.xuno.s3.bumpy",
@@ -46,7 +64,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.48,
           "nivel": "complementaria",
-          "curriculum_order": 110
+          "curriculum_order": 138
         },
         {
           "id": "3_4.febreiro.s1.fluffy",
@@ -64,24 +82,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 19.61,
           "nivel": "complementaria",
-          "curriculum_order": 111
-        },
-        {
-          "id": "0_2.febreiro.s2.bouncy",
-          "en": "Bouncy",
-          "gl": "Saltarico",
-          "es": "Saltarín",
-          "tprAction": {
-            "gl": "Brincar no pufe",
-            "es": "Botar en el puf"
-          },
-          "category": "adjective",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
-          "nivel": "complementaria",
-          "curriculum_order": 112
+          "curriculum_order": 139
         }
       ]
     },
@@ -93,41 +94,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s2.book",
-          "en": "Book",
-          "gl": "Libro",
-          "es": "Libro",
+          "id": "3_4.xaneiro.s2.umbrella",
+          "en": "Umbrella",
+          "gl": "Paraugas",
+          "es": "Paraguas",
           "category": "noun",
           "tprAction": {
-            "gl": "Xuntar as palmas e abrilas como un libro",
-            "es": "Juntar las palmas y abrirlas como un libro"
+            "gl": "Suxeitar un paraugas imaxinario por riba da cabeza",
+            "es": "Sostener un paraguas imaginario por encima de la cabeza"
           },
-          "lamina": "pal_book",
-          "volve": "curso_0_2",
-          "steam_pillar": "arts",
+          "lamina": "pal_pal_umbrella",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 68.28,
-          "nivel": "prioritaria",
-          "curriculum_order": 113
+          "semantic_field": "numbers_measure",
+          "importancia": 27.41,
+          "nivel": "frecuente",
+          "curriculum_order": 140
         },
         {
-          "id": "3_4.maio.s4.story",
-          "en": "Story",
-          "gl": "Conto",
-          "es": "Cuento",
-          "category": "noun",
+          "id": "3_4.xaneiro.s2.grey",
+          "en": "Grey",
+          "gl": "Gris",
+          "es": "Gris",
+          "category": "adjective",
           "tprAction": {
-            "gl": "Abrir un libro imaxinario e mirar o grupo",
-            "es": "Abrir un libro imaginario y mirar al grupo"
+            "gl": "Sinalar algo gris na aula",
+            "es": "Señalar algo gris en el aula"
           },
-          "lamina": "pal_story",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 53.13,
+          "lamina": "pal_grey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 42.75,
           "nivel": "frecuente",
-          "curriculum_order": 114
+          "curriculum_order": 141
         },
         {
           "id": "2_3.decembro.s2.pour-down",
@@ -146,7 +146,25 @@
           "semantic_field": "onomatopoeia",
           "importancia": 33.22,
           "nivel": "complementaria",
-          "curriculum_order": 115
+          "curriculum_order": 142
+        },
+        {
+          "id": "3_4.maio.s4.story",
+          "en": "Story",
+          "gl": "Conto",
+          "es": "Cuento",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir un libro imaxinario e mirar o grupo",
+            "es": "Abrir un libro imaginario y mirar al grupo"
+          },
+          "lamina": "pal_story",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 53.13,
+          "nivel": "complementaria",
+          "curriculum_order": 143
         },
         {
           "id": "3_4.setembro.s4.sing",
@@ -164,7 +182,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 44.44,
           "nivel": "complementaria",
-          "curriculum_order": 116
+          "curriculum_order": 144
         }
       ]
     },
@@ -176,22 +194,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.marzo.s1.brush",
-          "en": "Brush",
-          "gl": "Pincel",
-          "es": "Pincel",
+          "id": "3_4.xaneiro.s1.gloves",
+          "en": "Gloves",
+          "gl": "Luvas",
+          "es": "Guantes",
           "category": "noun",
           "tprAction": {
-            "gl": "Mover un pincel imaxinario de arriba abaixo",
-            "es": "Mover un pincel imaginario de arriba abajo"
+            "gl": "Meter os dedos un a un nunhas luvas imaxinarias",
+            "es": "Meter los dedos uno a uno en unos guantes imaginarios"
           },
-          "lamina": "pal_brush",
-          "steam_pillar": "arts",
+          "lamina": "pal_gloves",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 58.67,
+          "importancia": 28.97,
           "nivel": "frecuente",
-          "curriculum_order": 117
+          "curriculum_order": 145
+        },
+        {
+          "id": "3_4.xaneiro.s1.scarf",
+          "en": "Scarf",
+          "gl": "Bufanda",
+          "es": "Bufanda",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Enrolar unha bufanda imaxinaria no pescozo",
+            "es": "Enrollarse una bufanda imaginaria en el cuello"
+          },
+          "lamina": "pal_scarf",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 26.25,
+          "nivel": "frecuente",
+          "curriculum_order": 146
         },
         {
           "id": "2_3.decembro.s3.pull-on",
@@ -209,7 +245,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 39.66,
           "nivel": "complementaria",
-          "curriculum_order": 118
+          "curriculum_order": 147
         },
         {
           "id": "4_5.xaneiro.s3.transfer",
@@ -226,7 +262,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.71,
           "nivel": "complementaria",
-          "curriculum_order": 119
+          "curriculum_order": 148
         },
         {
           "id": "3_4.setembro.s4.thirsty",
@@ -244,7 +280,7 @@
           "semantic_field": "food_table",
           "importancia": 23.42,
           "nivel": "complementaria",
-          "curriculum_order": 120
+          "curriculum_order": 149
         }
       ]
     },
@@ -255,78 +291,6 @@
         "es": "Calentito en casa"
       },
       "palabras": [
-        {
-          "id": "3_4.outubro.s4.dance",
-          "en": "Dance",
-          "gl": "Bailar",
-          "es": "Bailar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Bailar libremente no sitio",
-            "es": "Bailar libremente en el sitio"
-          },
-          "lamina": "pal_dance",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 66.29,
-          "nivel": "prioritaria",
-          "curriculum_order": 121
-        },
-        {
-          "id": "2_3.novembro.s2.blow-away",
-          "en": "Spin",
-          "gl": "Xirar",
-          "es": "Girar",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: xirar.",
-            "es": "Señala o coge lo que nombras: girar."
-          },
-          "category": "verb",
-          "lamina": "pal_spin",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 60.5,
-          "nivel": "prioritaria",
-          "curriculum_order": 122
-        },
-        {
-          "id": "3_4.decembro.s1.white",
-          "en": "White",
-          "gl": "Branco, branca",
-          "es": "Blanco, blanca",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo branco na aula",
-            "es": "Señalar algo blanco en el aula"
-          },
-          "lamina": "pal_white",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 67.82,
-          "nivel": "prioritaria",
-          "curriculum_order": 123
-        },
-        {
-          "id": "3_4.novembro.s1.orange",
-          "en": "Orange",
-          "gl": "Laranxa",
-          "es": "Naranja",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Sinalar algo laranxa na aula",
-            "es": "Señalar algo naranja en el aula"
-          },
-          "lamina": "pal_orange",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 64.0,
-          "nivel": "prioritaria",
-          "curriculum_order": 124
-        },
         {
           "id": "4_5.maio.s1.record",
           "en": "Record",
@@ -342,7 +306,25 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.74,
           "nivel": "complementaria",
-          "curriculum_order": 125
+          "curriculum_order": 150
+        },
+        {
+          "id": "4_5.xuno.s3.receive",
+          "en": "Receive",
+          "gl": "Recibir",
+          "es": "Recibir",
+          "tprAction": {
+            "gl": "Estender as mans e coller",
+            "es": "Extender las manos y coger"
+          },
+          "category": "verb",
+          "lamina": "pal_receive",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.22,
+          "nivel": "complementaria",
+          "curriculum_order": 151
         },
         {
           "id": "3_4.novembro.s4.cook",
@@ -360,7 +342,24 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.82,
           "nivel": "complementaria",
-          "curriculum_order": 126
+          "curriculum_order": 152
+        },
+        {
+          "id": "0_2.febreiro.s2.bouncy",
+          "en": "Bouncy",
+          "gl": "Saltarico",
+          "es": "Saltarín",
+          "tprAction": {
+            "gl": "Brincar no pufe",
+            "es": "Botar en el puf"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "complementaria",
+          "curriculum_order": 153
         }
       ]
     }
