@@ -2542,28 +2542,6 @@
         "es": "Mover todo el cuerpo fuerte"
       }
     },
-    "5_6.novembro.s4.chestnut-tree": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Chestnut tree",
-      "gl": "Castiñeiro",
-      "es": "Castaño",
-      "xesto": {
-        "gl": "Estirar os brazos coma pólas",
-        "es": "Estirar los brazos como ramas"
-      }
-    },
-    "2_3.novembro.s1.oak-tree": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Oak tree",
-      "gl": "Carballo",
-      "es": "Roble",
-      "xesto": {
-        "gl": "Estirar os brazos coma un carballo",
-        "es": "Estirar los brazos como un roble"
-      }
-    },
     "5_6.abril.s2.take-only-photos": {
       "curso": "curso_4_5",
       "mes": 9,
@@ -2597,15 +2575,37 @@
         "es": "Tumbarse sin moverse"
       }
     },
-    "0_2.xaneiro.s1.gentle-hands": {
+    "4_5.xuno.s3.stand-tall": {
       "curso": "curso_4_5",
       "mes": 9,
-      "en": "Gentle hands",
-      "gl": "Mans suaves",
-      "es": "Manos suaves",
+      "en": "Stand tall",
+      "gl": "Estar erguido",
+      "es": "Estar erguido",
       "xesto": {
-        "gl": "Acariñar moi amodo",
-        "es": "Acariciar muy despacio"
+        "gl": "Estirarse dereito",
+        "es": "Estirarse recto"
+      }
+    },
+    "3_4.maio.s1.wash-your-hands": {
+      "curso": "curso_4_5",
+      "mes": 9,
+      "en": "Wash your hands",
+      "gl": "Lava as mans",
+      "es": "Lávate las manos",
+      "xesto": {
+        "gl": "Facer o xesto de lavar as mans ao escoitar a orde",
+        "es": "Hacer el gesto de lavarse las manos al oír la orden"
+      }
+    },
+    "5_6.decembro.s4.happy-holidays": {
+      "curso": "curso_4_5",
+      "mes": 9,
+      "en": "Happy holidays!",
+      "gl": "Boas festas!",
+      "es": "¡Felices fiestas!",
+      "xesto": {
+        "gl": "Acenar a todos",
+        "es": "Saludar a todos"
       }
     },
     "4_5.setembro.s4.kind-words": {
@@ -2619,6 +2619,39 @@
         "es": "Sonreír y hablar suave"
       }
     },
+    "3_4.maio.s2.wash-your-face": {
+      "curso": "curso_4_5",
+      "mes": 9,
+      "en": "Wash your face",
+      "gl": "Lava a cara",
+      "es": "Lávate la cara",
+      "xesto": {
+        "gl": "Lavar a cara con auga imaxinaria",
+        "es": "Lavarse la cara con agua imaginaria"
+      }
+    },
+    "4_5.xuno.s4.catch-the-frisbee": {
+      "curso": "curso_4_5",
+      "mes": 10,
+      "en": "Catch the frisbee!",
+      "gl": "Colle o disco!",
+      "es": "¡Coge el disco!",
+      "xesto": {
+        "gl": "Estender as mans",
+        "es": "Extender las manos"
+      }
+    },
+    "4_5.abril.s2.dive-catch-fly": {
+      "curso": "curso_4_5",
+      "mes": 10,
+      "en": "Dive, catch, fly!",
+      "gl": "Mergúllate, colle, voa!",
+      "es": "¡Zambúllete, coge, vuela!",
+      "xesto": {
+        "gl": "Baixar, coller e subir",
+        "es": "Bajar, coger y subir"
+      }
+    },
     "5_6.xaneiro.s2.imagine-the-old-ships": {
       "curso": "curso_4_5",
       "mes": 10,
@@ -2630,15 +2663,15 @@
         "es": "Cerrar los ojos"
       }
     },
-    "5_6.outubro.s3.stand-like-a-tree": {
+    "4_5.xaneiro.s3.next-stop-please": {
       "curso": "curso_4_5",
       "mes": 10,
-      "en": "Stand like a tree",
-      "gl": "Ponte coma unha árbore",
-      "es": "Ponte como un árbol",
+      "en": "Next stop, please",
+      "gl": "Na seguinte, por favor",
+      "es": "En la siguiente, por favor",
       "xesto": {
-        "gl": "Facer a postura da árbore",
-        "es": "Hacer la postura del árbol"
+        "gl": "Premer o botón",
+        "es": "Pulsar el botón"
       }
     },
     "0_2.maio.s4.reach-for": {
@@ -2661,28 +2694,6 @@
       "xesto": {
         "gl": "Pousar a man no peito e inclinar a cabeza",
         "es": "Poner la mano en el pecho e inclinar la cabeza"
-      }
-    },
-    "3_4.outubro.s1.down": {
-      "curso": "curso_4_5",
-      "mes": 11,
-      "en": "Down",
-      "gl": "Abaixo",
-      "es": "Abajo",
-      "xesto": {
-        "gl": "Agacharse ata tocar o chan",
-        "es": "Agacharse hasta tocar el suelo"
-      }
-    },
-    "2_3.setembro.s2.here-you-go": {
-      "curso": "curso_4_5",
-      "mes": 11,
-      "en": "Here you go",
-      "gl": "Toma",
-      "es": "Toma",
-      "xesto": {
-        "gl": "Dar o xoguete a un amigo",
-        "es": "Dar el juguete a un amigo"
       }
     },
     "2_3.setembro.s3.tray": {
@@ -2729,6 +2740,17 @@
         "es": "Dibujar la espiral"
       }
     },
+    "4_5.maio.s2.ready-set-blow": {
+      "curso": "curso_4_5",
+      "mes": 12,
+      "en": "Ready, set, blow!",
+      "gl": "Preparados, listos, sopra!",
+      "es": "¡Preparados, listos, sopla!",
+      "xesto": {
+        "gl": "Soprar ao sinal",
+        "es": "Soplar a la señal"
+      }
+    },
     "5_6.febreiro.s2.action": {
       "curso": "curso_4_5",
       "mes": 1,
@@ -2738,6 +2760,17 @@
       "xesto": {
         "gl": "Pechar a claqueta",
         "es": "Cerrar la claqueta"
+      }
+    },
+    "3_4.outubro.s1.down": {
+      "curso": "curso_4_5",
+      "mes": 1,
+      "en": "Down",
+      "gl": "Abaixo",
+      "es": "Abajo",
+      "xesto": {
+        "gl": "Agacharse ata tocar o chan",
+        "es": "Agacharse hasta tocar el suelo"
       }
     },
     "5_6.setembro.s3.we-solved-it-together": {
@@ -2751,6 +2784,17 @@
         "es": "Chocar las manos"
       }
     },
+    "2_3.setembro.s2.here-you-go": {
+      "curso": "curso_4_5",
+      "mes": 1,
+      "en": "Here you go",
+      "gl": "Toma",
+      "es": "Toma",
+      "xesto": {
+        "gl": "Dar o xoguete a un amigo",
+        "es": "Dar el juguete a un amigo"
+      }
+    },
     "5_6.setembro.s1.let-s-vote": {
       "curso": "curso_4_5",
       "mes": 1,
@@ -2762,37 +2806,48 @@
         "es": "Meter un papel en la urna"
       }
     },
-    "4_5.xuno.s3.stand-tall": {
+    "3_4.abril.s4.ready-steady-go": {
       "curso": "curso_4_5",
       "mes": 1,
-      "en": "Stand tall",
-      "gl": "Estar erguido",
-      "es": "Estar erguido",
+      "en": "Ready, steady, go!",
+      "gl": "Preparados, listos, xa!",
+      "es": "¡Preparados, listos, ya!",
       "xesto": {
-        "gl": "Estirarse dereito",
-        "es": "Estirarse recto"
+        "gl": "Agacharse, prepararse e saír ao dicir «go»",
+        "es": "Agacharse, prepararse y salir al decir «go»"
       }
     },
-    "0_2.abril.s3.water-it": {
+    "5_6.febreiro.s1.cat-and-hat-rhyme": {
       "curso": "curso_4_5",
       "mes": 2,
-      "en": "Water it",
-      "gl": "Regala",
-      "es": "Regarla",
+      "en": "Cat and hat rhyme!",
+      "gl": "Cat e hat riman!",
+      "es": "¡Cat y hat riman!",
       "xesto": {
-        "gl": "Botar auga co regador",
-        "es": "Echar agua con la regadera"
+        "gl": "Sinalar a cabeza e facer un gato",
+        "es": "Señalar la cabeza y hacer un gato"
       }
     },
-    "3_4.maio.s1.wash-your-hands": {
+    "5_6.xuno.s4.see-you-in-primary": {
       "curso": "curso_4_5",
-      "mes": 4,
-      "en": "Wash your hands",
-      "gl": "Lava as mans",
-      "es": "Lávate las manos",
+      "mes": 2,
+      "en": "See you in Primary!",
+      "gl": "Vémonos en Primaria!",
+      "es": "¡Nos vemos en Primaria!",
       "xesto": {
-        "gl": "Facer o xesto de lavar as mans ao escoitar a orde",
-        "es": "Hacer el gesto de lavarse las manos al oír la orden"
+        "gl": "Acenar a todos",
+        "es": "Saludar a todos"
+      }
+    },
+    "0_2.xaneiro.s1.gentle-hands": {
+      "curso": "curso_4_5",
+      "mes": 2,
+      "en": "Gentle hands",
+      "gl": "Mans suaves",
+      "es": "Manos suaves",
+      "xesto": {
+        "gl": "Acariñar moi amodo",
+        "es": "Acariciar muy despacio"
       }
     },
     "5_6.febreiro.s2.clear-voice": {
@@ -2850,48 +2905,15 @@
         "es": "Estirarse hacia arriba"
       }
     },
-    "5_6.xuno.s4.see-you-in-primary": {
+    "0_2.abril.s3.water-it": {
       "curso": "curso_4_5",
       "mes": 5,
-      "en": "See you in Primary!",
-      "gl": "Vémonos en Primaria!",
-      "es": "¡Nos vemos en Primaria!",
+      "en": "Water it",
+      "gl": "Regala",
+      "es": "Regarla",
       "xesto": {
-        "gl": "Acenar a todos",
-        "es": "Saludar a todos"
-      }
-    },
-    "3_4.maio.s2.wash-your-face": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Wash your face",
-      "gl": "Lava a cara",
-      "es": "Lávate la cara",
-      "xesto": {
-        "gl": "Lavar a cara con auga imaxinaria",
-        "es": "Lavarse la cara con agua imaginaria"
-      }
-    },
-    "5_6.decembro.s1.good-morning-sun": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Good morning, Sun!",
-      "gl": "Bos días, Sol!",
-      "es": "¡Buenos días, Sol!",
-      "xesto": {
-        "gl": "Abrir os brazos",
-        "es": "Abrir los brazos"
-      }
-    },
-    "5_6.febreiro.s1.cat-and-hat-rhyme": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Cat and hat rhyme!",
-      "gl": "Cat e hat riman!",
-      "es": "¡Cat y hat riman!",
-      "xesto": {
-        "gl": "Sinalar a cabeza e facer un gato",
-        "es": "Señalar la cabeza y hacer un gato"
+        "gl": "Botar auga co regador",
+        "es": "Echar agua con la regadera"
       }
     },
     "5_6.marzo.s2.copy-my-movements": {
@@ -2916,6 +2938,28 @@
         "es": "Señalar el mar"
       }
     },
+    "5_6.novembro.s4.chestnut-tree": {
+      "curso": "curso_4_5",
+      "mes": 6,
+      "en": "Chestnut tree",
+      "gl": "Castiñeiro",
+      "es": "Castaño",
+      "xesto": {
+        "gl": "Estirar os brazos coma pólas",
+        "es": "Estirar los brazos como ramas"
+      }
+    },
+    "5_6.outubro.s3.stand-like-a-tree": {
+      "curso": "curso_4_5",
+      "mes": 6,
+      "en": "Stand like a tree",
+      "gl": "Ponte coma unha árbore",
+      "es": "Ponte como un árbol",
+      "xesto": {
+        "gl": "Facer a postura da árbore",
+        "es": "Hacer la postura del árbol"
+      }
+    },
     "5_6.setembro.s2.you-can-do-it": {
       "curso": "curso_4_5",
       "mes": 6,
@@ -2927,26 +2971,15 @@
         "es": "Levantar el pulgar"
       }
     },
-    "5_6.decembro.s4.happy-holidays": {
+    "5_6.decembro.s1.good-morning-sun": {
       "curso": "curso_4_5",
       "mes": 6,
-      "en": "Happy holidays!",
-      "gl": "Boas festas!",
-      "es": "¡Felices fiestas!",
+      "en": "Good morning, Sun!",
+      "gl": "Bos días, Sol!",
+      "es": "¡Buenos días, Sol!",
       "xesto": {
-        "gl": "Acenar a todos",
-        "es": "Saludar a todos"
-      }
-    },
-    "3_4.abril.s4.ready-steady-go": {
-      "curso": "curso_4_5",
-      "mes": 6,
-      "en": "Ready, steady, go!",
-      "gl": "Preparados, listos, xa!",
-      "es": "¡Preparados, listos, ya!",
-      "xesto": {
-        "gl": "Agacharse, prepararse e saír ao dicir «go»",
-        "es": "Agacharse, prepararse y salir al decir «go»"
+        "gl": "Abrir os brazos",
+        "es": "Abrir los brazos"
       }
     },
     "5_6.xaneiro.s4.and-then-what-happened": {
@@ -3359,7 +3392,6 @@
     ],
     "cmd.outubro.5i.03": [
       "3_4.novembro.s2.climb",
-      "2_3.novembro.s1.oak-tree",
       "3_4.novembro.s2.hide"
     ],
     "cmd.novembro.5i.01": [
@@ -3851,6 +3883,9 @@
       "4_5.setembro.s4.kind-words",
       "3_4.setembro.s1.friend"
     ],
+    "conto_139_s3": [
+      "4_5.xaneiro.s3.next-stop-please"
+    ],
     "conto_071_o_entroido_dos_cabez": [
       "2_3.novembro.s1.stroll",
       "3_4.outubro.s1.big",
@@ -3879,6 +3914,9 @@
       "3_4.outubro.s2.see",
       "3_4.novembro.s1.sky"
     ],
+    "conto_150_s2": [
+      "4_5.abril.s2.dive-catch-fly"
+    ],
     "conto_077_o_barco_mari_eiro_qu": [
       "3_4.outubro.s3.slow",
       "3_4.outubro.s1.jump"
@@ -3887,6 +3925,9 @@
       "2_3.novembro.s2.blow-away",
       "4_5.xuno.s4.skip",
       "2_3.xaneiro.s4.rope"
+    ],
+    "conto_154_s2": [
+      "4_5.maio.s2.ready-set-blow"
     ],
     "historia_auga_hixiene": [
       "3_4.maio.s1.wash-your-hands"
@@ -3901,6 +3942,9 @@
     "conto_080_a_gran_fogueira_de_s": [
       "3_4.maio.s2.wash-your-face",
       "0_2.abril.s1.sweet-smelling"
+    ],
+    "conto_160_s4": [
+      "4_5.xuno.s4.catch-the-frisbee"
     ],
     "conto_081_o_caderno_de_bit_cor": [
       "3_4.xuno.s2.write",
@@ -4328,7 +4372,6 @@
         "3_4.setembro.s1.come",
         "3_4.outubro.s1.freeze",
         "3_4.novembro.s2.climb",
-        "2_3.novembro.s1.oak-tree",
         "3_4.novembro.s2.hide",
         "3_4.outubro.s2.touch",
         "4_5.novembro.s2.ancient",
@@ -4387,7 +4430,8 @@
         "3_4.abril.s4.free",
         "3_4.decembro.s1.mountain",
         "4_5.setembro.s4.kind-words",
-        "3_4.setembro.s1.friend"
+        "3_4.setembro.s1.friend",
+        "4_5.xaneiro.s3.next-stop-please"
       ],
       "2": [
         "3_4.novembro.s3.wild",
@@ -4433,7 +4477,8 @@
         "3_4.xuno.s1.sea",
         "3_4.setembro.s2.look",
         "3_4.maio.s1.water",
-        "3_4.outubro.s2.see"
+        "3_4.outubro.s2.see",
+        "4_5.abril.s2.dive-catch-fly"
       ],
       "5": [
         "3_4.setembro.s4.pull",
@@ -4449,6 +4494,7 @@
         "3_4.outubro.s1.jump",
         "2_3.novembro.s2.blow-away",
         "4_5.xuno.s4.skip",
+        "4_5.maio.s2.ready-set-blow",
         "3_4.maio.s1.wash-your-hands"
       ],
       "6": [
@@ -4466,7 +4512,8 @@
         "3_4.febreiro.s3.green",
         "3_4.maio.s1.water",
         "3_4.maio.s2.wash-your-face",
-        "0_2.abril.s1.sweet-smelling"
+        "0_2.abril.s1.sweet-smelling",
+        "4_5.xuno.s4.catch-the-frisbee"
       ]
     },
     "curso_5_6": {
