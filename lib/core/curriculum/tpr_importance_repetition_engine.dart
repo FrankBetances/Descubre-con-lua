@@ -298,10 +298,20 @@ class TprImportanceRepetitionEngine {
     required CursoTpr curso,
     required ChildRepetitionProfile profile,
     int? sessionIndex,
+    List<TprWord> foco = const [],
   }) {
     final currentSession = sessionIndex ?? profile.nextSessionIndex;
-    final eligible = orderedHomeEligibleWords(curso);
-    final newCeiling = maxNewWordsForCurso(curso.id);
+    // O-20261216-2: las palabras de la escena de la semana van delante, aunque
+    // vengan de una edad anterior; el resto del curso sigue detrás.
+    final focoIds = {for (final w in foco) w.id};
+    final eligible = [
+      ...foco,
+      for (final w in orderedHomeEligibleWords(curso))
+        if (!focoIds.contains(w.id)) w,
+    ];
+    final newCeiling = foco.isEmpty
+        ? maxNewWordsForCurso(curso.id)
+        : math.max(maxNewWordsForCurso(curso.id), foco.length);
 
     final dueActive = <({TprWord word, WordImportanceProgress state})>[];
     final dueMaintenance = <({TprWord word, WordImportanceProgress state})>[];

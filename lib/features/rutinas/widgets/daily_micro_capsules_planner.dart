@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
+import '../../../core/curriculum/escenas.dart';
 import '../../../core/curriculum/progression_engine.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
@@ -31,6 +32,10 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
   final List<WordItem> activeDailyWords;
   final DateTime? agora;
 
+  /// O-20261216-2: la escena de esta semana y las anteriores, para repasar.
+  final EscenaSemana? escena;
+  final List<EscenaSemana> escenasPrevias;
+
   const DailyMicroCapsulesPlanner({
     super.key,
     required this.cursoId,
@@ -45,6 +50,8 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
     this.cursoTpr,
     this.homeSessionPlan,
     this.agora,
+    this.escena,
+    this.escenasPrevias = const [],
   });
 
   /// Constrúe a lista compartida de palabras activas do día a partir do motor
@@ -119,6 +126,8 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
           cursoTpr: cursoTpr,
           homeSessionPlan: homeSessionPlan,
           now: agora,
+          escena: escena,
+          escenasPrevias: escenasPrevias,
         ),
       ),
     );

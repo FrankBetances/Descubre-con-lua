@@ -158,6 +158,9 @@ def construir_nuevo_estado(
                 lista.sort(
                     key=lambda w: (
                         NIVEL_ORDEN[w["nivel"]],
+                        # O-20261216-2: dentro de cada nivel, primero las
+                        # palabras de la escena de la semana.
+                        0 if filas_csv[w["id"]].get("motivo", "").startswith("escena") else 1,
                         BLOQUE_ORDEN[w["curriculum_block"]],
                         -float(w["importancia"]),
                         w["id"],

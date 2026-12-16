@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""Escenas conectadas (O-20261216-2): de tools/escenas/curso_*.py al JSON que
+lee la app, assets/content/escenas/escenas_<curso>.json.
+
+  python3 tools/gen_escenas.py          # escribe los JSON
+  python3 tools/gen_escenas.py --check  # falla si un JSON no está al día
+
+Cada palabra de una escena se resuelve contra el catálogo de
+assets/content/tpr/ (id, lámina y significado gl/es). Las tres láminas de
+cada pregunta de tocar salen de la propia escena: la respuesta y dos
+palabras vecinas, siempre las mismas para que el JSON sea estable.
+Las palabras centro y satélite de cada escena colocan su palabra en esa
+edad y esa semana (lo aplica tools/generar_clasificacion_tpr.py)."""
+from __future__ import annotations
+
+import importlib
+import json
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / "tools"))
+TPR_DIR = RAIZ / "assets" / "content" / "tpr"
+SAIDA = RAIZ / "assets" / "content" / "escenas"
+LAMINAS = RAIZ / "assets" / "brand" / "laminas"
+CURSOS = ["curso_0_2", "curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
+MES_ID = {9: "setembro", 10: "outubro", 11: "novembro", 12: "decembro", 1: "xaneiro",
+          2: "febreiro", 3: "marzo", 4: "abril", 5: "maio", 6: "xuno"}
+MESES_ORDEN = [9, 10, 11, 12, 1, 2, 3, 4, 5, 6]
+
+
+def clave(en: str) -> str:
+    return en.lower().strip(" !?.,")
+
+
+def catalogo():
+    """clave -> lista de entradas (curso, id, lámina, gl, es), y temas por semana."""
+    laminas = {p.stem for p in LAMINAS.glob("*")}
+    modelo = json.loads((TPR_DIR / "modelo.json").read_text(encoding="utf-8"))
+    entradas: dict[str, list[dict]] = {}
+    temas: dict[tuple[str, int, int], dict] = {}
+    for c in modelo["cursos"]:
+        for ruta in c["meses"]:
+            mes = json.loads((RAIZ / ruta).read_text(encoding="utf-8"))
+            for s in mes["semanas"]:
+                temas[(c["id"], mes["mesCalendario"], s["semana"])] = s["tema"]
+                for w in s["palabras"]:
+                    entradas.setdefault(clave(w["en"]), []).append({
+                        "curso": c["id"], "id": w["id"], "en": w["en"],
+                        "lamina": w.get("lamina") if w.get("lamina") in laminas else None,
+                        "gl": w["gl"], "es": w["es"],
+                    })
+    return entradas, temas
+
+
+def principal(entradas: list[dict]) -> dict:
+    """La entrada que representa a la palabra: con lámina y de la edad menor;
+    a igualdad, el id menor. Es la que una escena coloca."""
+    return sorted(entradas, key=lambda e: (e["lamina"] is None, CURSOS.index(e["curso"]), e["id"]))[0]
+
+
+def cargar_escenas() -> dict[str, list[dict]]:
+    out = {}
+    for curso in CURSOS:
+        try:
+            mod = importlib.import_module(f"escenas.{curso}")
+        except ModuleNotFoundError:
+            continue
+        out[curso] = mod.ESCENAS
+    return out
+
+
+IRREGULARES = {"foot": ["feet"], "leaf": ["leaves"], "mouse": ["mice"],
+               "child": ["children"], "tooth": ["teeth"], "fish": ["fish"],
+               "sheep": ["sheep"], "knife": ["knives"], "wolf": ["wolves"],
+               "catch": ["caught"], "eat": ["ate"], "swim": ["swam", "swims"],
+               "go": ["goes", "went"], "fall": ["falls", "fell"]}
+
+
+def nombra(k: str, en: str) -> bool:
+    """La frase inglesa dice la palabra `k` (también en plural o conjugada).
+    Una lámina que la frase no nombra no se enseña (O-20261216-2)."""
+    texto = " " + " ".join(re.findall(r"[a-z]+", en.lower().replace("'s", ""))) + " "
+    k = k.lower().strip(" !?.,")
+    formas = {k, k + "s", k + "es", k + "ing", k + "ed", k + "d"}
+    if k.endswith("y"):
+        formas |= {k[:-1] + "ies", k[:-1] + "ied"}
+    if k.endswith("e"):
+        formas |= {k[:-1] + "ing"}
+    formas |= set(IRREGULARES.get(k, []))
+    return any(f" {f} " in texto for f in formas)
+
+
+def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
+    def palabra(k: str) -> dict:
+        e = principal(entradas[k])
+        return {"clave": k, "id": e["id"], "en": e["en"], "lamina": e["lamina"],
+                "significado": {"gl": e["gl"], "es": e["es"]}}
+
+    steam_mes = {
+        (x["curso"], x["mes"]): {"id": x["id"], "fenomeno": x["fenomeno"], "titulo": x["titulo"]}
+        for x in json.loads((RAIZ / "assets" / "content" / "steam" / "steam_do_mes.json")
+                            .read_text(encoding="utf-8"))["experimentos"]
+    }
+    out = []
+    for esc in sorted(escenas, key=lambda e: (MESES_ORDEN.index(e["mes"]), e["semana"])):
+        propias = [esc["centro"], *[s for s in esc["satelites"] if s != esc["centro"]]]
+        cadena = []
+        for n, (tipo, resp, extra, en, es, gl) in enumerate(esc["cadena"]):
+            pals = []
+            for k in ([resp] if resp else []) + list(extra):
+                if k not in pals and nombra(k, en):
+                    pals.append(k)
+            preg = {"tipo": tipo, "en": en, "es": es, "gl": gl, "palabras": pals}
+            if tipo == "toca":
+                vecinas = [k for k in propias + esc["repasa"] if k != resp and palabra(k)["lamina"]]
+                rot = n % max(1, len(vecinas))
+                vecinas = vecinas[rot:] + vecinas[:rot]
+                opciones = [resp] + vecinas[:2]
+                giro = n % 3
+                preg["respuesta"] = resp
+                preg["opciones"] = opciones[giro:] + opciones[:giro]
+            cadena.append(preg)
+        usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"]))
+        out.append({
+            "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",
+            "mes": esc["mes"], "semana": esc["semana"],
+            "tema": temas[(curso, esc["mes"], esc["semana"])],
+            # R-STEAM: cada escena nombra el STEAM de su mes.
+            "steam": steam_mes[(curso, esc["mes"])],
+            "centro": esc["centro"], "satelites": [s for s in esc["satelites"] if s != esc["centro"]],
+            "conexiones": [dict(zip(("de", "tipo", "a"), c.split(">"))) for c in esc["conexiones"]],
+            "repasa": esc["repasa"],
+            "cadena": cadena,
+            "palabras": {k: palabra(k) for k in usadas},
+        })
+    return {"version": 1, "curso": curso, "escenas": out}
+
+
+def ubicaciones() -> dict[str, tuple[str, int, int, str]]:
+    """clave -> (curso, mes, semana, papel) de la primera escena que la usa como
+    centro o satélite, en la edad menor. La usa generar_clasificacion_tpr.py."""
+    res: dict[str, tuple[str, int, int, str]] = {}
+    for curso, escenas in cargar_escenas().items():
+        for esc in sorted(escenas, key=lambda e: (MESES_ORDEN.index(e["mes"]), e["semana"])):
+            for k, papel in [(esc["centro"], "centro")] + [(s, "satelite") for s in esc["satelites"]]:
+                actual = res.get(k)
+                if actual is None or CURSOS.index(curso) < CURSOS.index(actual[0]):
+                    res[k] = (curso, esc["mes"], esc["semana"], papel)
+    return res
+
+
+def main() -> int:
+    check = "--check" in sys.argv
+    entradas, temas = catalogo()
+    fallos = []
+    for curso, escenas in cargar_escenas().items():
+        faltan = sorted({k for e in escenas for k in
+                         [e["centro"], *e["satelites"], *e["repasa"]]
+                         + [x for p in e["cadena"] for x in ([p[1]] if p[1] else []) + list(p[2])]
+                         if k not in entradas})
+        if faltan:
+            fallos.append(f"{curso}: palabras que no están en el catálogo: {faltan}")
+            continue
+        texto = json.dumps(construir(curso, escenas, entradas, temas), ensure_ascii=False, indent=1) + "\n"
+        ruta = SAIDA / f"escenas_{curso}.json"
+        if check:
+            if not ruta.exists() or ruta.read_text(encoding="utf-8") != texto:
+                fallos.append(f"{ruta.relative_to(RAIZ)} no está al día: corre python3 tools/gen_escenas.py")
+        else:
+            SAIDA.mkdir(parents=True, exist_ok=True)
+            ruta.write_text(texto, encoding="utf-8")
+            print(f"Escrito {ruta.relative_to(RAIZ)}: {len(escenas)} escenas")
+    # El significado de cada pregunta, en el diccionario de la app: con él,
+    # dos toques en cualquier botón que diga la frase la dicen en gallego o
+    # castellano (lo exige test/core/significados_test.dart).
+    sig_ruta = RAIZ / "assets" / "content" / "significados" / "significados.json"
+    sig = json.loads(sig_ruta.read_text(encoding="utf-8"))
+    nuevo = dict(sig["significados"])
+    for curso, escenas in cargar_escenas().items():
+        for e in escenas:
+            for (_t, _r, _x, en, es, gl) in e["cadena"]:
+                nuevo.setdefault(en, {"gl": gl, "es": es})
+    if nuevo != sig["significados"]:
+        if check:
+            fallos.append("significados.json no tiene el significado de todas las preguntas: corre python3 tools/gen_escenas.py")
+        else:
+            sig["significados"] = nuevo
+            sig_ruta.write_text(json.dumps(sig, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            print("Escrito significados.json con las preguntas de las escenas")
+    for f in fallos:
+        print("FALLO:", f)
+    if check and not fallos:
+        print("OK: escenas al día")
+    return 1 if fallos else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

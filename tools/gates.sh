@@ -192,6 +192,10 @@ run_gate "TPR word importance scores match tools/tpr_clasificacion.csv (O-202612
   python3 tools/importancia_tpr.py --check
 run_gate "TPR JSONs match tools/tpr_clasificacion.csv in-place with STEAM and zero loss (O-20261215-1)" \
   python3 tools/reordenar_tpr_inplace.py --check
+# O-20261216-2 (F-20261216-1): cada semana es una escena conectada, con
+# preguntas encadenadas que repasan lo anterior y sin vocabulario futuro.
+run_gate "every week is a connected scene with chained questions (O-20261216-2)" \
+  python3 tools/check_escenas.py
 # Nace de un encargo de Frank: «no tiene sentido un cuento que no tenga las
 # palabras del día». El cuento de cada semana se lee los mismos días que sus
 # palabras, y no traía ninguna. Ahora trae las veinte, entre “…” y declaradas

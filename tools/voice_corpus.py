@@ -1044,6 +1044,16 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                             if pz.get("gl") and pz.get("es"):
                                 _add(_localized(pz), "tutor", f"leccions/{cid}/{lid}/capa/{cname}/sig", seen)
 
+    # O-20261216-2: las preguntas encadenadas de cada escena. Lúa las dice en
+    # inglés al niño (con su versión lenta) y la persona adulta puede oír lo
+    # que significan en gallego o castellano.
+    for path in sorted((content_dir / "escenas").glob("escenas_*.json")):
+        for escena in json.loads(path.read_text(encoding="utf-8"))["escenas"]:
+            for n, pregunta in enumerate(escena["cadena"], 1):
+                fonte = f"{escena['id']}/p{n}"
+                _one_neno(pregunta["en"], fonte, seen)
+                _add({"gl": pregunta["gl"], "es": pregunta["es"]}, "tutor", f"{fonte}/significado", seen)
+
     return sorted(seen.values(), key=lambda e: (e.lang, e.style, e.id))
 
 

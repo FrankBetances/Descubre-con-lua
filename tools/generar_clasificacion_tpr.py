@@ -496,6 +496,25 @@ def main() -> int:
             dup["es_repaso_curso"] = True
             dup["motivo_edad"] = f"repaso entre cursos desde {CURSOS[primary_idx]}"
 
+    # 2b. O-20261216-2: cada palabra centro o satélite de una escena va a la
+    # edad y la semana de su escena (tools/gen_escenas.py). Solo baja de edad,
+    # nunca sube: si ya está en una edad menor, en la escena es repaso.
+    import gen_escenas  # noqa: E402
+
+    for k, (curso_esc, mes_esc, sem_esc, papel) in gen_escenas.ubicaciones().items():
+        group = by_clave.get(k)
+        if not group:
+            continue
+        primary = min(group, key=lambda x: (CURSOS.index(x["curso_destino"]), x["id"]))
+        if CURSOS.index(primary["curso_destino"]) < CURSOS.index(curso_esc):
+            continue
+        if primary["curso_destino"] != curso_esc:
+            primary["motivo_edad"] = f"escena {curso_esc} ({papel}); antes {primary['curso_destino']}"
+            primary["curso_destino"] = curso_esc
+        else:
+            primary["motivo_edad"] = f"escena {curso_esc} ({papel}); {primary['motivo_edad']}"
+        primary["escena"] = (mes_esc, sem_esc, papel)
+
     # 3. Asegurar los 5 pilares STEAM en cada curso (verificación + ajuste mínimo si hiciera falta)
     required_pillars = ("science", "technology", "engineering", "arts", "maths")
     for cid in CURSOS:
@@ -517,6 +536,8 @@ def main() -> int:
         # nunca entran expresiones de >2 palabras en prioritaria/frecuente.
         lista.sort(
             key=lambda x: (
+                0 if x.get("escena") and x["escena"][2] == "centro" else 1,
+                0 if x.get("escena") else 1,
                 0 if (cid in ("curso_0_2", "curso_2_3") and x["clave"] in oblig_set) else 1,
                 1 if x.get("es_repaso_curso") else 0,
                 1 if (cid in ("curso_0_2", "curso_2_3") and len(imp.tokens_en(x["en"])) > 2) else 0,
@@ -546,7 +567,46 @@ def main() -> int:
         )
     )
     carga_semana: Counter[tuple[str, int, int]] = Counter()
+    # O-20261216-2: una palabra que no es de ninguna escena va a la escena de su
+    # edad con la que comparte palabra (Leaf pile, a la semana de las hojas);
+    # si comparte con varias, a la que pesa más (el centro pesa el triple) y, a
+    # igualdad, a la menos cargada. Si no comparte ninguna, se reparte como antes.
+    escenas_por_curso: dict[str, list[tuple[int, int, str, set[str]]]] = defaultdict(list)
+    for cid_esc, lista_esc in gen_escenas.cargar_escenas().items():
+        for esc in lista_esc:
+            escenas_por_curso[cid_esc].append(
+                (esc["mes"], esc["semana"], esc["centro"], set(esc["satelites"]))
+            )
+
+    def escena_afin(e: dict):
+        toks = set(imp.tokens_en(e["en"]))
+        toks |= {t[:-1] for t in toks if t.endswith("s")}
+        mejor, mejor_clave = None, None
+        for mes_e, sem_e, centro, sats in escenas_por_curso.get(e["curso_destino"], []):
+            puntos = (3 if centro in toks else 0) + len(sats & toks)
+            if puntos == 0:
+                continue
+            clave_orden = (puntos, -carga_semana[(e["curso_destino"], mes_e, sem_e)])
+            if mejor_clave is None or clave_orden > mejor_clave:
+                mejor, mejor_clave = (mes_e, sem_e), clave_orden
+        return mejor
+
     for e in enriched:
+        if not e.get("escena"):
+            afin = escena_afin(e)
+            if afin:
+                e["escena_afin"] = afin
+                e["motivo_edad"] = f"{e['motivo_edad']}; afín a la escena {afin[0]}/{afin[1]}"
+        if e.get("escena") or e.get("escena_afin"):
+            mes_d, sem_d = e["escena"][:2] if e.get("escena") else e["escena_afin"]
+            carga_semana[(e["curso_destino"], mes_d, sem_d)] += 1
+            e["mes_destino"], e["semana_destino"] = mes_d, sem_d
+            exp = steam_by_cm[(e["curso_destino"], mes_d)]
+            e["motivo"] = (
+                f"{e['motivo_edad']}; STEAM {exp['fenomeno']} ({exp['titulo']['es']}); "
+                f"nivel {e['nivel']} (imp={e['importancia']:.2f})"
+            )
+            continue
         mes_d, sem_d = elegir_mes_y_semana(
             e,
             e["curso_destino"],
@@ -582,6 +642,8 @@ def main() -> int:
                         for e in enriched
                         if (e["curso_destino"], e["mes_destino"], e["semana_destino"]) == donor_key
                         and e["nivel"] == "complementaria"
+                        and not e.get("escena")
+                        and not e.get("escena_afin")
                     ]
                     if not donors:
                         donors = sorted(
@@ -589,6 +651,7 @@ def main() -> int:
                                 e
                                 for e in enriched
                                 if (e["curso_destino"], e["mes_destino"], e["semana_destino"]) == donor_key
+                                and not e.get("escena")
                             ],
                             key=lambda x: (-nivel_rank[x["nivel"]], x["importancia"]),
                         )
@@ -601,7 +664,8 @@ def main() -> int:
                     carga_semana[(cid, mes, sem)] += 1
 
     # 7. Escribir CSV determinista ordenado por id
-    enriched.sort(key=lambda x: (CURSOS.index(x["curso_destino"]), MESES_ORDEN.index(x["mes_destino"]), x["semana_destino"], nivel_rank[x["nivel"]], -x["importancia"], x["id"]))
+    papel_rank = {"centro": 0, "satelite": 1}
+    enriched.sort(key=lambda x: (CURSOS.index(x["curso_destino"]), MESES_ORDEN.index(x["mes_destino"]), x["semana_destino"], papel_rank[x["escena"][2]] if x.get("escena") else 2, nivel_rank[x["nivel"]], -x["importancia"], x["id"]))
     fieldnames = [
         "id",
         "en",

@@ -4,7 +4,11 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
+import '../../../core/audio/voice_id.dart';
+import '../../../core/audio/widgets/boton_escuchar.dart';
+import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/brand/lua_pixel.dart';
+import '../../../core/curriculum/escenas.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/significados.dart';
@@ -56,6 +60,10 @@ class DailySessionTimings {
   /// Segunda microinteracción de repaso: pausa de espera (>= 5 s) + reconocimiento.
   static const int reviewRecognitionSeconds = 10;
 
+  /// Cada pregunta de la cadena de la escena (O-20261216-2): se oye en
+  /// inglés, se espera y el niño toca la lámina o lo hace con el cuerpo.
+  static const int sceneQuestionSeconds = 10;
+
   /// Cada página del mini cuento / canción con las palabras del día (3 × 20 = 60 s).
   static const int storyPageSeconds = 20;
 
@@ -78,6 +86,9 @@ enum DailySessionStepKind {
   newWordRecognition,
   reviewTpr,
   reviewRecognition,
+
+  /// Pregunta encadenada de la escena de la semana (O-20261216-2).
+  sceneQuestion,
   storyOrSongPage,
   farewellAward,
 }
@@ -92,6 +103,13 @@ class DailySessionStep {
   final int pageIndex;
   final bool isReview;
 
+  /// Solo en [DailySessionStepKind.sceneQuestion]: la escena y su pregunta.
+  final EscenaSemana? escena;
+  final PreguntaEscena? pregunta;
+
+  /// Número de la pregunta dentro de la cadena (1, 2, 3…).
+  final int numeroPregunta;
+
   const DailySessionStep({
     required this.kind,
     required this.minSeconds,
@@ -100,12 +118,17 @@ class DailySessionStep {
     this.options = const [],
     this.pageIndex = 0,
     this.isReview = false,
+    this.escena,
+    this.pregunta,
+    this.numeroPregunta = 0,
   });
 
   bool get requiresChoice =>
-      (kind == DailySessionStepKind.newWordRecognition ||
-          kind == DailySessionStepKind.reviewRecognition) &&
-      options.isNotEmpty;
+      ((kind == DailySessionStepKind.newWordRecognition ||
+              kind == DailySessionStepKind.reviewRecognition) &&
+          options.isNotEmpty) ||
+      (kind == DailySessionStepKind.sceneQuestion &&
+          (pregunta?.esToca ?? false));
 }
 
 /// Construye la secuencia completa de pasos de una sesión diaria real de
@@ -120,6 +143,8 @@ class DailySessionBuilder {
     required List<WordItem> activeDailyWords,
     CursoTpr? cursoTpr,
     HomeDailySessionPlan? homePlan,
+    EscenaSemana? escena,
+    List<EscenaSemana> escenasPrevias = const [],
   }) {
     final steps = <DailySessionStep>[];
     var totalSeconds = 0;
@@ -141,8 +166,36 @@ class DailySessionBuilder {
     final reviewEntries = <({WordItem item, TprWord? tpr})>[];
     final usedIds = <String>{};
 
+    TprWord? tprDe(String id) {
+      for (final e in homePlan?.allEntries ?? const <HomeSessionWordEntry>[]) {
+        if (e.word.id == id) return e.word;
+      }
+      for (final m in cursoTpr?.meses ?? const <MesTpr>[]) {
+        for (final s in m.semanas) {
+          for (final w in s.palabras) {
+            if (w.id == id) return w;
+          }
+        }
+      }
+      return null;
+    }
+
+    // O-20261216-2: con escena, la palabra nueva del día es su centro y todo
+    // lo demás cuelga de ella en la cadena de preguntas.
+    final centroEscena = escena?.palabras[escena.centro];
+    if (centroEscena != null) {
+      usedIds.add(centroEscena.id);
+      final tpr = tprDe(centroEscena.id);
+      newEntries.add(
+          (item: tpr?.toWordItem() ?? centroEscena.toWordItem(), tpr: tpr));
+      for (final p in escena!.palabras.values) {
+        usedIds.add(p.id);
+      }
+    }
+
     if (homePlan != null) {
       for (final e in homePlan.newWords) {
+        if (centroEscena != null) break;
         if (usedIds.add(e.word.id)) {
           newEntries.add((item: e.word.toWordItem(), tpr: e.word));
         }
@@ -154,7 +207,7 @@ class DailySessionBuilder {
       }
     }
 
-    if (newEntries.isEmpty && activeDailyWords.isNotEmpty) {
+    if (newEntries.isEmpty && activeDailyWords.isNotEmpty && escena == null) {
       final capNew = (cursoId == 'curso_0_2' || cursoId == 'curso_2_3') ? 2 : 3;
       for (final w in activeDailyWords.take(capNew)) {
         if (usedIds.add(w.id)) {
@@ -252,6 +305,40 @@ class DailySessionBuilder {
       ));
     }
 
+    // 2b. O-20261216-2: la cadena de preguntas de la escena, entera y en orden,
+    //     y después dos preguntas de cada una de las dos escenas anteriores.
+    if (escena != null) {
+      var n = 0;
+      for (final p in escena.cadena) {
+        n++;
+        addStep(DailySessionStep(
+          kind: DailySessionStepKind.sceneQuestion,
+          minSeconds: DailySessionTimings.sceneQuestionSeconds,
+          escena: escena,
+          pregunta: p,
+          numeroPregunta: n,
+        ));
+      }
+      for (final previa in escenasPrevias.take(2)) {
+        final tocas = [
+          for (final p in previa.cadena)
+            if (p.esToca) p,
+        ];
+        var k = 0;
+        for (final p in tocas.take(2)) {
+          k++;
+          addStep(DailySessionStep(
+            kind: DailySessionStepKind.sceneQuestion,
+            minSeconds: DailySessionTimings.sceneQuestionSeconds,
+            escena: previa,
+            pregunta: p,
+            numeroPregunta: k,
+            isReview: true,
+          ));
+        }
+      }
+    }
+
     // 3. Repasos: cada palabra con al menos 2 microinteracciones distintas
     //    (escucha + gesto TPR, y pausa de espera >=5s + reconocimiento activo).
     const reservedClosing = DailySessionTimings.storyPageSeconds * 3 +
@@ -325,6 +412,9 @@ class DailySessionBuilder {
     // 5. Mini cuento o canción del día con las palabras activas (3 páginas = 60 s)
     final storyFocusList = <WordItem>[
       for (final e in newEntries) e.item,
+      if (escena != null)
+        for (final k in escena.satelites)
+          if (escena.palabras[k] case final p?) p.toWordItem(),
       for (final e in reviewEntries) e.item,
       for (final w in activeDailyWords) w,
     ];
@@ -398,6 +488,10 @@ class MicroCapsuleSessionScreen extends StatefulWidget {
   final DateTime? now;
   final String? steamTitle;
 
+  /// O-20261216-2: la escena de esta semana y las anteriores (para repasar).
+  final EscenaSemana? escena;
+  final List<EscenaSemana> escenasPrevias;
+
   const MicroCapsuleSessionScreen({
     super.key,
     required this.type,
@@ -415,6 +509,8 @@ class MicroCapsuleSessionScreen extends StatefulWidget {
     this.timerController,
     this.now,
     this.steamTitle,
+    this.escena,
+    this.escenasPrevias = const [],
   });
 
   @override
@@ -456,6 +552,8 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
       activeDailyWords: widget.activeDailyWords,
       cursoTpr: widget.cursoTpr,
       homePlan: widget.homeSessionPlan,
+      escena: widget.escena,
+      escenasPrevias: widget.escenasPrevias,
     );
     _startStep(0);
   }
@@ -567,6 +665,13 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
   String _steamSubtitle(AppLanguage lang) {
     final custom = widget.steamTitle?.trim();
     if (custom != null && custom.isNotEmpty) return custom;
+    final temaEscena = widget.escena?.tema.resolve(lang);
+    final steamEscena = widget.escena?.steam?.resolve(lang);
+    if (temaEscena != null && temaEscena.isNotEmpty) {
+      return steamEscena == null || steamEscena.isEmpty
+          ? temaEscena
+          : '$steamEscena · ${lang == AppLanguage.gl ? 'escena' : 'escena'}: $temaEscena';
+    }
     final now = widget.now ?? DateTime.now();
     final meses = widget.cursoTpr?.meses;
     final mes = meses == null || meses.isEmpty
@@ -787,6 +892,168 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
             ],
           ],
         ),
+      ),
+    );
+  }
+
+  /// O-20261216-2: una pregunta de la cadena. Se oye en inglés, la persona
+  /// adulta lee lo que significa, espera y el niño toca una de las tres
+  /// láminas o lo hace con el cuerpo.
+  Widget _buildSceneQuestion(DailySessionStep step, AppLanguage lang) {
+    final isGl = lang == AppLanguage.gl;
+    final acento = context.acento;
+    final escena = step.escena!;
+    final p = step.pregunta!;
+    final tema = escena.tema.resolve(lang);
+    final etiqueta = step.isReview
+        ? (isGl ? 'REPASO · $tema' : 'REPASO · $tema')
+        : (isGl
+            ? 'ESCENA · $tema · ${step.numeroPregunta} de ${escena.cadena.length}'
+            : 'ESCENA · $tema · ${step.numeroPregunta} de ${escena.cadena.length}');
+
+    Widget lamina(String clave, double ancho) {
+      final pal = escena.palabras[clave];
+      final c = pal?.lamina;
+      if (pal == null || c == null) {
+        return SizedBox(width: ancho, height: ancho);
+      }
+      return LaminaPalabra(
+        clave: c,
+        significado: pal.significado.resolve(lang),
+        lang: lang,
+        ancho: ancho,
+      );
+    }
+
+    return _SessionCard(
+      key: Key('step_sceneQuestion_${escena.id}_p${step.numeroPregunta}'
+          '${step.isReview ? '_repaso' : ''}'),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            etiqueta,
+            style: TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w800,
+              letterSpacing: 0.7,
+              color: acento,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            p.en,
+            key: const Key('escena_pregunta_en'),
+            style: const TextStyle(
+              fontFamily: AppTheme.fontTitulos,
+              fontSize: 21,
+              fontWeight: FontWeight.w800,
+              color: AppTheme.textPrimary,
+              height: 1.25,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            p.significado.resolve(lang),
+            style: const TextStyle(
+              fontSize: 14.5,
+              fontStyle: FontStyle.italic,
+              color: AppTheme.textSecondary,
+              height: 1.35,
+            ),
+          ),
+          const SizedBox(height: 10),
+          BotonEscuchar(
+            audioService: widget.audioService,
+            texto: p.en,
+            language: AppLanguage.en,
+            interfaz: lang,
+            style: estiloIngles(p.en, paraNeno: true),
+            significado: p.significado,
+            conVozLenta: true,
+          ),
+          const SizedBox(height: 12),
+          if (p.esToca)
+            LayoutBuilder(
+              builder: (context, box) {
+                final ancho = ((box.maxWidth - 16) / 3).clamp(60.0, 130.0);
+                return Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    for (final clave in p.opciones)
+                      Builder(builder: (context) {
+                        final elegida = _selectedChoiceId == clave;
+                        final buena = clave == p.respuesta;
+                        final borde = !elegida
+                            ? AppTheme.border
+                            : (buena
+                                ? const Color(0xFF2E7D32)
+                                : const Color(0xFFE65100));
+                        final pal = escena.palabras[clave];
+                        return Semantics(
+                          button: true,
+                          label: pal?.significado.resolve(lang) ?? clave,
+                          child: InkWell(
+                            key: Key('escena_opcion_$clave'),
+                            borderRadius: BorderRadius.circular(16),
+                            onTap: () => setState(() {
+                              _selectedChoiceId = clave;
+                              _choiceAnsweredCorrectly = buena;
+                            }),
+                            child: Container(
+                              padding: const EdgeInsets.all(3),
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(16),
+                                border: Border.all(
+                                  color: borde,
+                                  width: elegida ? 3 : 1.5,
+                                ),
+                              ),
+                              child: lamina(clave, ancho - 10),
+                            ),
+                          ),
+                        );
+                      }),
+                  ],
+                );
+              },
+            )
+          else
+            Wrap(
+              alignment: WrapAlignment.center,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final clave in p.palabras) lamina(clave, 84),
+              ],
+            ),
+          const SizedBox(height: 10),
+          Text(
+            p.esToca
+                ? (_selectedChoiceId == null
+                    ? (isGl
+                        ? 'Le a pregunta en inglés, espera 5 segundos e deixa que o neno toque a imaxe.'
+                        : 'Lee la pregunta en inglés, espera 5 segundos y deja que el niño toque la imagen.')
+                    : (_choiceAnsweredCorrectly
+                        ? (isGl ? 'Moi ben! Esa é.' : '¡Muy bien! Esa es.')
+                        : (isGl
+                            ? 'Case! Escoitade outra vez e probade outra imaxe.'
+                            : '¡Casi! Escuchad otra vez y probad otra imagen.')))
+                : (isGl
+                    ? 'Facédeo xuntos co corpo ou buscádeo pola casa. Espera 5 segundos sen axudar.'
+                    : 'Hacedlo juntos con el cuerpo o buscadlo por la casa. Espera 5 segundos sin ayudar.'),
+            key: const Key('escena_guia_adulto'),
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 13.5,
+              fontWeight: FontWeight.w700,
+              color: _selectedChoiceId != null && !_choiceAnsweredCorrectly
+                  ? const Color(0xFFBF360C)
+                  : acento,
+              height: 1.35,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -1175,6 +1442,9 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
             ],
           ),
         );
+
+      case DailySessionStepKind.sceneQuestion:
+        return _buildSceneQuestion(step, lang);
 
       case DailySessionStepKind.storyOrSongPage:
         final words = widget.activeDailyWords;

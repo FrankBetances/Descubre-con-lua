@@ -11,6 +11,7 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/brand/lua_pixel.dart';
 import '../../criancas/xogo_lua.dart' show CatalogoLua;
+import '../../../core/curriculum/escenas.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
@@ -29,6 +30,7 @@ import '../../../data/models/ponte_ao_dia_model.dart';
 import '../../../data/models/rexistro_frases_model.dart';
 import '../../../data/models/steam_model.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
+import '../../../data/models/word_item_model.dart';
 import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../../data/repositories/content_repository.dart';
 import '../../calendario/widgets/nucleo_de_hoxe.dart';
@@ -52,6 +54,7 @@ import '../../../core/brand/lua_valeria.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../steam/widgets/steam_no_calendario.dart';
 import '../nomes_familias.dart';
+import '../widgets/escena_da_semana_card.dart';
 import '../widgets/reto_da_semana.dart';
 import '../widgets/selector_idade.dart';
 import '../../estimulacion/widgets/entrada_estimulacion.dart';
@@ -141,6 +144,13 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
     final mes = _toca.mesDoCurso;
     final repo = widget.repository;
     bool vixente() => mounted && curso == widget.cursoId;
+
+    // O-20261216-2: la escena de la semana manda en la sesión diaria.
+    if (EscenasRepositorio.sync(curso) == null) {
+      EscenasRepositorio.cargar(curso).then((e) {
+        if (vixente() && e != null) setState(() {});
+      });
+    }
 
     repo.loadCalendarioDias(cursoId: curso, mes: mes).then((dias) {
       if (!vixente()) return;
@@ -941,6 +951,20 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                               ),
                       ),
                     ],
+                    // O-20261216-2: la escena de la semana, lo primero de la
+                    // lección: de ella cuelgan las palabras y la sesión diaria.
+                    if (EscenasRepositorio.sync(widget.cursoId)?.da(
+                      _toca.dia.mesCalendario,
+                      _toca.dia.semana,
+                    )
+                        case final escena?) ...[
+                      const SizedBox(height: 8),
+                      EscenaDaSemanaCard(
+                        escena: escena,
+                        language: lang,
+                        audioService: widget.audioService,
+                      ),
+                    ],
                     if (neno != null && casa != null && ax != null) ...[
                       Builder(
                         builder: (context) {
@@ -1044,22 +1068,44 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 final childProfile = (cStore != null && cId != null)
                     ? cStore.repeticionDe(cId)
                     : const ChildRepetitionProfile();
+                // O-20261216-2: la escena de la semana elige las palabras
+                // del día: su centro y sus satélites, conectadas.
+                final escenas = EscenasRepositorio.sync(widget.cursoId);
+                final escena = escenas?.da(
+                  _toca.dia.mesCalendario,
+                  _toca.dia.semana,
+                );
+                final programaTpr = widget.repository.programaTprSync;
+                final foco = <TprWord>[
+                  if (escena != null && programaTpr != null)
+                    for (final k in [escena.centro, ...escena.satelites])
+                      if (escena.palabras[k] case final pe?)
+                        if (programaTpr.palabra(pe.id) case final w?) w,
+                ];
                 final homePlan = cursoTpr != null
                     ? TprImportanceRepetitionEngine.buildDailySession(
                         curso: cursoTpr,
                         profile: childProfile,
+                        foco: foco,
                       )
                     : null;
-                final activeWords =
-                    DailyMicroCapsulesPlanner.resolveActiveDailyWords(
-                  cursoId: widget.cursoId,
-                  ageMonths: nenoActivo?.mesesEn(agora),
-                  wordScores: _abilityStore.wordScores,
-                  lessonWords: lessonWords,
-                  cursoTpr: cursoTpr,
-                  childProfile: childProfile,
-                );
+                final activeWords = escena != null && homePlan != null
+                    ? List<WordItem>.unmodifiable([
+                        for (final e in homePlan.allEntries)
+                          e.word.toWordItem(),
+                      ])
+                    : DailyMicroCapsulesPlanner.resolveActiveDailyWords(
+                        cursoId: widget.cursoId,
+                        ageMonths: nenoActivo?.mesesEn(agora),
+                        wordScores: _abilityStore.wordScores,
+                        lessonWords: lessonWords,
+                        cursoTpr: cursoTpr,
+                        childProfile: childProfile,
+                      );
                 return DailyMicroCapsulesPlanner(
+                  escena: escena,
+                  escenasPrevias:
+                      escena == null ? const [] : escenas!.anterioresA(escena),
                   cursoId: widget.cursoId,
                   ageMonths: nenoActivo?.mesesEn(agora),
                   language: lang,

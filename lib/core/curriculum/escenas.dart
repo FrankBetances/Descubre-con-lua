@@ -1,0 +1,224 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+
+import '../../data/models/phonetic_viseme_lexicon.dart';
+import '../../data/models/word_item_model.dart';
+import '../localization/localized_string.dart';
+
+/// Una palabra de la escena con su lámina y lo que significa (O-20261216-2).
+class PalabraEscena {
+  final String clave;
+  final String id;
+  final String en;
+  final String? lamina;
+  final LocalizedString significado;
+
+  const PalabraEscena({
+    required this.clave,
+    required this.id,
+    required this.en,
+    required this.lamina,
+    required this.significado,
+  });
+
+  /// La palabra como ítem de la sesión: misma voz, lámina y significado.
+  WordItem toWordItem() => PhoneticVisemeLexicon.resolve(
+        en,
+        meaning: significado,
+        laminaKey: lamina,
+      ).copyWith(id: id);
+
+  factory PalabraEscena.fromJson(Map<String, dynamic> j) => PalabraEscena(
+        clave: j['clave'] as String,
+        id: j['id'] as String,
+        en: j['en'] as String,
+        lamina: j['lamina'] as String?,
+        significado:
+            LocalizedString.fromJson(j['significado'] as Map<String, dynamic>),
+      );
+}
+
+/// Una pregunta de la cadena: «toca» (el niño señala una de tres láminas) o
+/// «cuerpo» (lo hace con el cuerpo o lo busca en la habitación).
+class PreguntaEscena {
+  final String tipo;
+  final String en;
+  final LocalizedString significado;
+  final List<String> palabras;
+  final String? respuesta;
+  final List<String> opciones;
+
+  const PreguntaEscena({
+    required this.tipo,
+    required this.en,
+    required this.significado,
+    required this.palabras,
+    this.respuesta,
+    this.opciones = const [],
+  });
+
+  bool get esToca => tipo == 'toca' && respuesta != null && opciones.isNotEmpty;
+
+  factory PreguntaEscena.fromJson(Map<String, dynamic> j) => PreguntaEscena(
+        tipo: j['tipo'] as String,
+        en: j['en'] as String,
+        significado: LocalizedString(
+          gl: j['gl'] as String,
+          es: j['es'] as String,
+        ),
+        palabras: [for (final p in j['palabras'] as List) p as String],
+        respuesta: j['respuesta'] as String?,
+        opciones: [for (final p in (j['opciones'] as List?) ?? []) p as String],
+      );
+}
+
+/// Cómo se conectan dos palabras de la escena: `star` está en `night`.
+class ConexionEscena {
+  final String de;
+  final String tipo;
+  final String a;
+
+  const ConexionEscena({required this.de, required this.tipo, required this.a});
+
+  factory ConexionEscena.fromJson(Map<String, dynamic> j) => ConexionEscena(
+        de: j['de'] as String,
+        tipo: j['tipo'] as String,
+        a: j['a'] as String,
+      );
+}
+
+/// La escena de una semana: una palabra centro, sus satélites, cómo se
+/// conectan y la cadena de preguntas que las recorre.
+class EscenaSemana {
+  final String id;
+  final int mes;
+  final int semana;
+  final LocalizedString tema;
+
+  /// R-STEAM: el STEAM del mes de esta escena y su fenómeno.
+  final LocalizedString? steam;
+  final String? fenomeno;
+  final String centro;
+  final List<String> satelites;
+  final List<ConexionEscena> conexiones;
+  final List<String> repasa;
+  final List<PreguntaEscena> cadena;
+  final Map<String, PalabraEscena> palabras;
+
+  const EscenaSemana({
+    required this.id,
+    required this.mes,
+    required this.semana,
+    required this.tema,
+    this.steam,
+    this.fenomeno,
+    required this.centro,
+    required this.satelites,
+    this.conexiones = const [],
+    required this.repasa,
+    required this.cadena,
+    required this.palabras,
+  });
+
+  factory EscenaSemana.fromJson(Map<String, dynamic> j) => EscenaSemana(
+        id: j['id'] as String,
+        mes: (j['mes'] as num).toInt(),
+        semana: (j['semana'] as num).toInt(),
+        tema: LocalizedString.fromJson(j['tema'] as Map<String, dynamic>),
+        steam: switch (j['steam']) {
+          {'titulo': final Map<String, dynamic> t} =>
+            LocalizedString.fromJson(t),
+          _ => null,
+        },
+        fenomeno: (j['steam'] as Map<String, dynamic>?)?['fenomeno'] as String?,
+        centro: j['centro'] as String,
+        satelites: [for (final p in j['satelites'] as List) p as String],
+        conexiones: [
+          for (final c in (j['conexiones'] as List?) ?? [])
+            ConexionEscena.fromJson(c as Map<String, dynamic>),
+        ],
+        repasa: [for (final p in j['repasa'] as List) p as String],
+        cadena: [
+          for (final p in j['cadena'] as List)
+            PreguntaEscena.fromJson(p as Map<String, dynamic>),
+        ],
+        palabras: {
+          for (final e in (j['palabras'] as Map<String, dynamic>).entries)
+            e.key: PalabraEscena.fromJson(e.value as Map<String, dynamic>),
+        },
+      );
+}
+
+/// Las 40 escenas de un curso, en el orden del curso (septiembre a junio).
+class EscenasCurso {
+  final String curso;
+  final List<EscenaSemana> escenas;
+
+  const EscenasCurso({required this.curso, required this.escenas});
+
+  factory EscenasCurso.fromJson(Map<String, dynamic> j) => EscenasCurso(
+        curso: j['curso'] as String,
+        escenas: [
+          for (final e in j['escenas'] as List)
+            EscenaSemana.fromJson(e as Map<String, dynamic>),
+        ],
+      );
+
+  int _indice(int mes, int semana) =>
+      escenas.indexWhere((e) => e.mes == mes && e.semana == semana);
+
+  /// La escena de la semana que toca. Si el mes no es lectivo (julio,
+  /// agosto) o la semana no existe, la primera semana de ese mes, y si no,
+  /// ninguna: nunca se enseña otra en su lugar.
+  EscenaSemana? da(int mes, int semana) {
+    final i = _indice(mes, semana);
+    if (i >= 0) return escenas[i];
+    for (final e in escenas) {
+      if (e.mes == mes) return e;
+    }
+    return null;
+  }
+
+  /// Las escenas anteriores a la de esta semana, de la más cercana a la más
+  /// lejana: de ellas salen los repasos encadenados.
+  List<EscenaSemana> anterioresA(EscenaSemana escena) {
+    final i = escenas.indexWhere((e) => e.id == escena.id);
+    if (i <= 0) return const [];
+    return escenas.sublist(0, i).reversed.toList();
+  }
+}
+
+/// Carga `assets/content/escenas/escenas_<curso>.json` una vez por curso.
+class EscenasRepositorio {
+  EscenasRepositorio._();
+
+  static final Map<String, EscenasCurso?> _cache = {};
+
+  static EscenasCurso? sync(String cursoId) => _cache[cursoId];
+
+  static Future<EscenasCurso?> cargar(
+    String cursoId, {
+    AssetBundle? bundle,
+  }) async {
+    if (_cache.containsKey(cursoId)) return _cache[cursoId];
+    try {
+      final raw = await (bundle ?? rootBundle)
+          .loadString('assets/content/escenas/escenas_$cursoId.json');
+      final escenas = EscenasCurso.fromJson(
+        json.decode(raw) as Map<String, dynamic>,
+      );
+      _cache[cursoId] = escenas;
+      return escenas;
+    } on FlutterError {
+      // Edad sin escenas todavía: la sesión sigue con su recorrido de siempre.
+      _cache[cursoId] = null;
+      return null;
+    }
+  }
+
+  /// Solo para tests.
+  static void poner(String cursoId, EscenasCurso? escenas) =>
+      _cache[cursoId] = escenas;
+}
