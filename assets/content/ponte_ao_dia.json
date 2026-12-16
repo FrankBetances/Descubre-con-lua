@@ -3125,6 +3125,17 @@
         "es": "Señalar adelante"
       }
     },
+    "4_5.novembro.s3.earthworm": {
+      "curso": "curso_5_6",
+      "mes": 9,
+      "en": "Earthworm",
+      "gl": "Miñoca",
+      "es": "Lombriz",
+      "xesto": {
+        "gl": "Estirar e encoller o corpo",
+        "es": "Estirar y encoger el cuerpo"
+      }
+    },
     "5_6.marzo.s4.blue-and-yellow-make-green": {
       "curso": "curso_5_6",
       "mes": 9,
@@ -3136,15 +3147,26 @@
         "es": "Juntar dos manos"
       }
     },
-    "4_5.novembro.s3.earthworm": {
+    "5_6.abril.s3.every-little-thing-helps": {
       "curso": "curso_5_6",
       "mes": 9,
-      "en": "Earthworm",
-      "gl": "Miñoca",
-      "es": "Lombriz",
+      "en": "Every little thing helps",
+      "gl": "Cada pouquiño axuda",
+      "es": "Cada poquito ayuda",
       "xesto": {
-        "gl": "Estirar e encoller o corpo",
-        "es": "Estirar y encoger el cuerpo"
+        "gl": "Xuntar os dedos",
+        "es": "Juntar los dedos"
+      }
+    },
+    "3_4.outubro.s3.arms-up": {
+      "curso": "curso_5_6",
+      "mes": 10,
+      "en": "Arms up!",
+      "gl": "Brazos arriba!",
+      "es": "¡Brazos arriba!",
+      "xesto": {
+        "gl": "Subir os dous brazos de golpe",
+        "es": "Subir los dos brazos de golpe"
       }
     },
     "3_4.febreiro.s3.slither": {
@@ -3158,15 +3180,26 @@
         "es": "Arrastrarse por el suelo como una serpiente"
       }
     },
-    "5_6.xaneiro.s1.first-then-finally": {
+    "5_6.decembro.s3.one-more-sleep": {
       "curso": "curso_5_6",
-      "mes": 11,
-      "en": "First, then, finally",
-      "gl": "Primeiro, despois, por último",
-      "es": "Primero, luego, por último",
+      "mes": 10,
+      "en": "One more sleep!",
+      "gl": "Só unha noite máis!",
+      "es": "¡Solo una noche más!",
       "xesto": {
-        "gl": "Levantar un, dous e tres dedos",
-        "es": "Levantar uno, dos y tres dedos"
+        "gl": "Amosar un dedo",
+        "es": "Enseñar un dedo"
+      }
+    },
+    "5_6.maio.s4.thank-you-for-helping-me": {
+      "curso": "curso_5_6",
+      "mes": 10,
+      "en": "Thank you for helping me",
+      "gl": "Grazas por axudarme",
+      "es": "Gracias por ayudarme",
+      "xesto": {
+        "gl": "Xuntar as mans",
+        "es": "Juntar las manos"
       }
     },
     "5_6.xaneiro.s3.i-m-five-and-a-half": {
@@ -3180,6 +3213,17 @@
         "es": "Enseñar cinco dedos y medio"
       }
     },
+    "5_6.xaneiro.s1.first-then-finally": {
+      "curso": "curso_5_6",
+      "mes": 11,
+      "en": "First, then, finally",
+      "gl": "Primeiro, despois, por último",
+      "es": "Primero, luego, por último",
+      "xesto": {
+        "gl": "Levantar un, dous e tres dedos",
+        "es": "Levantar uno, dos y tres dedos"
+      }
+    },
     "5_6.xuno.s3.hip-hip-hooray": {
       "curso": "curso_5_6",
       "mes": 11,
@@ -3189,17 +3233,6 @@
       "xesto": {
         "gl": "Levantar os brazos tres veces",
         "es": "Levantar los brazos tres veces"
-      }
-    },
-    "5_6.decembro.s3.one-more-sleep": {
-      "curso": "curso_5_6",
-      "mes": 11,
-      "en": "One more sleep!",
-      "gl": "Só unha noite máis!",
-      "es": "¡Solo una noche más!",
-      "xesto": {
-        "gl": "Amosar un dedo",
-        "es": "Enseñar un dedo"
       }
     },
     "3_4.maio.s4.rhyme": {
@@ -3213,28 +3246,6 @@
         "es": "Dar palmas en dos palabras que suenan igual"
       }
     },
-    "3_4.outubro.s3.arms-up": {
-      "curso": "curso_5_6",
-      "mes": 11,
-      "en": "Arms up!",
-      "gl": "Brazos arriba!",
-      "es": "¡Brazos arriba!",
-      "xesto": {
-        "gl": "Subir os dous brazos de golpe",
-        "es": "Subir los dos brazos de golpe"
-      }
-    },
-    "3_4.xuno.s1.waves": {
-      "curso": "curso_5_6",
-      "mes": 12,
-      "en": "Waves",
-      "gl": "Ondas",
-      "es": "Olas",
-      "xesto": {
-        "gl": "Subir e baixar as mans coma ondas",
-        "es": "Subir y bajar las manos como olas"
-      }
-    },
     "4_5.maio.s4.otter": {
       "curso": "curso_5_6",
       "mes": 12,
@@ -3244,17 +3255,6 @@
       "xesto": {
         "gl": "Nadar de costas coas mans na barriga",
         "es": "Nadar de espaldas con las manos en la barriga"
-      }
-    },
-    "4_5.abril.s4.turn-off-the-tap": {
-      "curso": "curso_5_6",
-      "mes": 12,
-      "en": "Turn off the tap!",
-      "gl": "Pecha a billa!",
-      "es": "¡Cierra el grifo!",
-      "xesto": {
-        "gl": "Xirar a billa",
-        "es": "Girar el grifo"
       }
     },
     "5_6.febreiro.s1.recite": {
@@ -3277,6 +3277,17 @@
       "xesto": {
         "gl": "Facer un S co dedo",
         "es": "Hacer una S con el dedo"
+      }
+    },
+    "4_5.abril.s4.turn-off-the-tap": {
+      "curso": "curso_5_6",
+      "mes": 2,
+      "en": "Turn off the tap!",
+      "gl": "Pecha a billa!",
+      "es": "¡Cierra el grifo!",
+      "xesto": {
+        "gl": "Xirar a billa",
+        "es": "Girar el grifo"
       }
     },
     "3_4.setembro.s2.your-turn": {
@@ -3310,6 +3321,17 @@
       "xesto": {
         "gl": "Abrir o círculo",
         "es": "Abrir el círculo"
+      }
+    },
+    "3_4.xuno.s1.waves": {
+      "curso": "curso_5_6",
+      "mes": 4,
+      "en": "Waves",
+      "gl": "Ondas",
+      "es": "Olas",
+      "xesto": {
+        "gl": "Subir e baixar as mans coma ondas",
+        "es": "Subir y bajar las manos como olas"
       }
     }
   },
@@ -4253,6 +4275,9 @@
     "conto_190_s2": [
       "5_6.abril.s2.take-only-photos"
     ],
+    "conto_191_s3": [
+      "5_6.abril.s3.every-little-thing-helps"
+    ],
     "conto_192_s4": [
       "5_6.abril.s4.look-dolphins"
     ],
@@ -4275,6 +4300,9 @@
     ],
     "conto_195_s3": [
       "5_6.maio.s3.do-you-want-to-play-with-us"
+    ],
+    "conto_196_s4": [
+      "5_6.maio.s4.thank-you-for-helping-me"
     ],
     "conto_099_a_despedida_da_escol": [
       "0_2.xuno.s4.look-back",
@@ -4859,6 +4887,7 @@
         "4_5.abril.s4.turn-off-the-tap",
         "3_4.xaneiro.s2.drop",
         "5_6.abril.s2.take-only-photos",
+        "5_6.abril.s3.every-little-thing-helps",
         "5_6.abril.s4.look-dolphins"
       ],
       "5": [
@@ -4880,7 +4909,8 @@
         "3_4.maio.s3.favourite",
         "3_4.maio.s4.word",
         "5_6.maio.s1.let-s-breathe-together",
-        "5_6.maio.s3.do-you-want-to-play-with-us"
+        "5_6.maio.s3.do-you-want-to-play-with-us",
+        "5_6.maio.s4.thank-you-for-helping-me"
       ],
       "6": [
         "3_4.outubro.s1.walk",
