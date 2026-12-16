@@ -27,16 +27,17 @@ void main() {
           reason: 'Ninguna pantalla se lee en inglés: el inglés se escucha.');
     });
 
-    test('fromCode resolves properly with fallback to gl', () {
+    test('fromCode resolves properly with fallback to es', () {
       expect(AppLanguage.fromCode('es'), equals(AppLanguage.es));
       expect(AppLanguage.fromCode('es-ES'), equals(AppLanguage.es));
-      // Un aparato en inglés abre la app en galego: no hay interfaz inglesa.
-      expect(AppLanguage.fromCode('en'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('en-US'), equals(AppLanguage.gl));
+      expect(AppLanguage.fromCode('es-DO'), equals(AppLanguage.es));
+      // Un aparato en inglés abre la app en español: no hay interfaz inglesa.
+      expect(AppLanguage.fromCode('en'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('en-US'), equals(AppLanguage.es));
       expect(AppLanguage.fromCode('gl'), equals(AppLanguage.gl));
       expect(AppLanguage.fromCode('gl-ES'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode(null), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('unknown'), equals(AppLanguage.gl));
+      expect(AppLanguage.fromCode(null), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('unknown'), equals(AppLanguage.es));
     });
 
     test('toggle alternates between gl and es', () {

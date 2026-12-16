@@ -136,11 +136,11 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
         id: 'capsula_1_tpr',
         type: MicroCapsuleType.activeTpr,
         title: isGl
-            ? 'Cápsula 1 · Xogo activo / TPR (5 min)'
-            : 'Cápsula 1 · Juego activo / TPR (5 min)',
+            ? 'Cápsula 1 · Sesión guiada con Lúa (5 min)'
+            : 'Cápsula 1 · Sesión guiada con Lúa (5 min)',
         subtitle: isGl
-            ? 'Tiptoe, light on/off e pares de opostos en movemento'
-            : 'Tiptoe, light on/off y pares de opuestos en movimiento',
+            ? 'STEAM do mes, palabras novas, repasos TPR e mini conto'
+            : 'STEAM del mes, palabras nuevas, repasos TPR y mini cuento',
         iconKind: _CapsuleIconKind.tpr,
       ),
       (
@@ -148,11 +148,11 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
         id: 'capsula_2_rutina',
         type: MicroCapsuleType.dailyRoutine,
         title: isGl
-            ? 'Cápsula 2 · Rutina cotiá (5 min)'
-            : 'Cápsula 2 · Rutina cotidiana (5 min)',
+            ? 'Cápsula 2 · Rutina cotiá con Lúa (5 min)'
+            : 'Cápsula 2 · Rutina cotidiana con Lúa (5 min)',
         subtitle: isGl
-            ? 'Reto de 3 opcións na mesa e progresión en espiral'
-            : 'Reto de 3 opciones en la mesa y progresión en espiral',
+            ? 'Repaso guiado das palabras activas con xesto e xogo'
+            : 'Repaso guiado de las palabras activas con gesto y juego',
         iconKind: _CapsuleIconKind.routine,
       ),
       (
@@ -160,11 +160,11 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
         id: 'capsula_3_conto',
         type: MicroCapsuleType.bedtimeStory,
         title: isGl
-            ? 'Cápsula 3 · Conto antes de durmir (5 min)'
-            : 'Cápsula 3 · Cuento antes de dormir (5 min)',
+            ? 'Cápsula 3 · Conto do día con Lúa (5 min)'
+            : 'Cápsula 3 · Cuento del día con Lúa (5 min)',
         subtitle: isGl
-            ? 'Micro-conto ilustrado con Lúa coas palabras do día'
-            : 'Micro-cuento ilustrado con Lúa con las palabras del día',
+            ? 'Mini conto ilustrado con Lúa coas palabras do día'
+            : 'Mini cuento ilustrado con Lúa con las palabras del día',
         iconKind: _CapsuleIconKind.bedtime,
       ),
     ];

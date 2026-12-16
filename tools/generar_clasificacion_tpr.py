@@ -211,52 +211,140 @@ def clasificar_campo_semantico(item: dict, block: str, pillar: str) -> str:
     }[pillar]
 
 
-def decidir_curso_destino(item: dict, block: str, pillar: str) -> tuple[str, str]:
-    """Devuelve (curso_destino, motivo_edad)."""
-    origen = item["curso_origen"]
+NUCLEO_0_2 = {
+    "mummy", "daddy", "baby", "milk", "water", "ball", "dog", "cat",
+    "duck", "nose", "eyes", "hello", "sleep", "woof", "book",
+}
+
+NUCLEO_2_3 = {
+    "car", "shoe", "eat",
+}
+
+RUTINAS_DOS_PALABRAS_0_3 = {
+    "bye bye", "all gone", "night night", "peek a boo", "tick tock",
+    "ding dong", "choo choo", "pitter patter", "wake up", "sit down",
+    "stand up", "clean up", "tidy up", "good morning", "good night",
+    "thank you", "big hug", "wash hands", "come here", "look up",
+}
+
+TPR_VERBS_2_3 = {
+    "clap", "jump", "run", "walk", "sit", "stand", "drink", "wash", "hug",
+    "wave", "open", "close", "push", "pull", "throw", "catch", "dance",
+    "spin", "hop", "tap", "look", "listen", "touch", "stop", "go", "come",
+    "play", "sing", "kick", "roll", "shake", "blow", "pour", "stir", "dig",
+    "swim", "fly", "climb", "crawl", "hide", "find", "give", "take", "hold",
+    "drop", "lift", "turn", "press", "point", "smile", "laugh", "cry",
+    "kiss", "cuddle", "rest", "nap", "wake", "brush", "dry", "splash",
+    "stomp", "tiptoe", "stretch", "bend", "march", "swing", "slide",
+}
+
+
+def decidir_curso_destino(
+    item: dict,
+    block: str,
+    pillar: str,
+    score_info: dict,
+) -> tuple[str, str]:
+    """Decide la edad POR PALABRA (nunca por el curso donde estaba) según
+    O-20261216-1 Paso 2.3-2.5."""
     cat = item["category"]
-    toks = imp.tokens_en(item["en"])
-    toks_set = set(toks)
     en_low = item["en"].strip().lower()
+    en_plain = imp._clave_sin_puntuacion(en_low)
+    toks = imp.tokens_en(en_low)
+    n_toks = len(toks)
+    toks_set = set(toks)
+    zipf = float(score_info.get("zipf", 0.0))
 
-    # Regla estricta Paso 2.2: CERO phrase y CERO complex en curso_0_2 y curso_2_3
-    if cat in ("phrase", "complex"):
-        if origen in ("curso_0_2", "curso_2_3"):
-            if len(toks) <= 3 and cat == "phrase" and (toks_set & (SPATIAL_WORDS | SENSORY_CONTRAST_2_3)):
-                return "curso_3_4", "reubicada desde primer ciclo: sintagma corto apto para 3-4"
-            if len(toks) <= 3 and cat == "phrase":
-                return "curso_4_5", "reubicada desde primer ciclo: estructura breve apta para 4-5"
-            return "curso_5_6", "reubicada desde primer ciclo: frase/estructura comunicativa para 5-6"
-        return origen, f"mantiene {origen}: frase/estructura acorde a segundo ciclo"
+    # 1. Núcleo obligatorio de 0-3 (Paso 2.5)
+    if en_low in NUCLEO_0_2:
+        return "curso_0_2", "núcleo obligatorio 0-2: palabra base concreta de alta frecuencia"
+    if en_low in NUCLEO_2_3:
+        return "curso_2_3", "núcleo obligatorio 2-3: palabra base concreta de alta frecuencia"
 
-    # En curso_0_2: prohibido cualquier adjetivo abstracto; solo sensoriales concretos
-    if origen == "curso_0_2":
-        if cat == "adjective":
-            if en_low in SENSORY_CONCRETE_0_2 or (toks_set & SENSORY_CONCRETE_0_2):
-                return "curso_0_2", "mantiene curso_0_2: cualidad sensorial concreta STEAM"
-            if en_low in SENSORY_CONTRAST_2_3 or (toks_set & SENSORY_CONTRAST_2_3):
-                return "curso_2_3", "reubicada a curso_2_3: contraste sensorial básico"
-            return "curso_3_4", "reubicada desde curso_0_2: adjetivo abstracto/descriptivo para 3-4"
-        if cat == "verb":
-            # En 0-2 solo onomatopeyas o rutinas de apego/cuidado muy directas; resto a 2-3
-            if block == "onomatopoeia" or (toks_set & CARE_BODY_0_2):
-                return "curso_0_2", "mantiene curso_0_2: acción/sonido de apego o rutina inmediata"
-            return "curso_2_3", "reubicada a curso_2_3: verbo TPR de 1 paso para 2-3"
-        return "curso_0_2", "mantiene curso_0_2: sustantivo concreto o sonido inmediato"
+    # 2. Onomatopeyas puras o dobles (nunca phrase/complex) -> curso_0_2
+    if block == "onomatopoeia" and n_toks <= 2 and cat not in ("phrase", "complex"):
+        return "curso_0_2", "onomatopeya/sonido inicial para 0-2"
 
-    # En curso_2_3: sustantivos concretos, verbos TPR de 1 paso y contrastes sensoriales básicos
-    if origen == "curso_2_3":
-        if cat == "adjective":
-            if en_low in SENSORY_CONTRAST_2_3 or (toks_set & SENSORY_CONTRAST_2_3):
-                return "curso_2_3", "mantiene curso_2_3: contraste sensorial básico"
-            return "curso_3_4", "reubicada a curso_3_4: adjetivo ampliado para 3-4"
-        return "curso_2_3", "mantiene curso_2_3: sustantivo concreto o verbo TPR de 1 paso"
+    # 3. Rutinas de 2 palabras muy frecuentes permitidas en 0-3
+    if n_toks == 2 and en_plain in RUTINAS_DOS_PALABRAS_0_3 and cat not in ("phrase", "complex"):
+        if en_plain in {"bye bye", "all gone", "night night", "big hug", "peek a boo", "tick tock", "ding dong", "choo choo"}:
+            return "curso_0_2", "rutina/onomatopeya doble muy frecuente para 0-2"
+        return "curso_2_3", "rutina TPR de 2 palabras muy frecuente para 2-3"
 
-    # En segundo ciclo (3-4, 4-5, 5-6): si una onomatopeya pura estaba en curso alto, bajarla a 0-2
-    if block == "onomatopoeia" and origen in ("curso_3_4", "curso_4_5", "curso_5_6"):
-        return "curso_0_2", "reubicada a curso_0_2: onomatopeya/sonido inicial"
+    # 4. Frases, estructuras complejas o expresiones de >2 palabras ->
+    #    repartidas entre curso_4_5 y curso_5_6 (nunca 0-2 ni 2-3, sin
+    #    concentrarlas en curso_3_4).
+    if cat in ("phrase", "complex") or n_toks > 2:
+        if cat == "complex" or n_toks >= 5:
+            return "curso_5_6", "estructura comunicativa/STEAM compleja para 5-6"
+        if n_toks == 4 or "?" in en_low or "!" in en_low:
+            # Reparto equilibrado entre 4-5 y 5-6 según complejidad y pilar
+            if "?" in en_low or pillar in ("maths", "technology"):
+                return "curso_5_6", "pregunta o estructura STEAM avanzada para 5-6"
+            return "curso_4_5", "estructura funcional de 3-4 palabras para 4-5"
+        # Expresiones de 2-3 palabras (sintagma nominal / acción encadenada)
+        if n_toks == 2 and cat == "phrase" and (toks_set & (SENSORY_CONCRETE_0_2 | SPATIAL_WORDS)):
+            return "curso_3_4", "sintagma breve espacial o de cualidad para 3-4"
+        return "curso_4_5", "expresión multipalabra / acción encadenada para 4-5"
 
-    return origen, f"mantiene {origen}: acorde al bloque STEAM y edad"
+    # 5. Expresiones de exactamente 2 palabras (no phrase/complex ni rutina 0-3)
+    if n_toks == 2:
+        if toks_set & (SPATIAL_WORDS | SENSORY_CONCRETE_0_2 | imp.RUTINAS_AULA_CASA["colores"]):
+            return "curso_3_4", "sintagma de 2 palabras con color/cualidad/espacio para 3-4"
+        if pillar in ("science", "engineering", "technology", "maths"):
+            return "curso_4_5", "expresión STEAM de 2 palabras para 4-5"
+        return "curso_4_5", "expresión de 2 palabras para 4-5"
+
+    # 6. A partir de aquí: palabras sueltas (n_toks == 1)
+    tok = toks[0] if toks else en_low
+
+    if cat == "noun":
+        if tok in CARE_BODY_0_2:
+            return "curso_0_2", "sustantivo concreto inmediato de cuerpo/apego/entorno para 0-2"
+        if tok in (
+            imp.RUTINAS_AULA_CASA["comer"]
+            | imp.RUTINAS_AULA_CASA["familia"]
+            | imp.RUTINAS_AULA_CASA["cuerpo"]
+            | imp.RUTINAS_AULA_CASA["lavarse_vestirse"]
+            | imp.RUTINAS_AULA_CASA["dormir"]
+            | imp.RUTINAS_AULA_CASA["jugar_movimiento"]
+        ):
+            if zipf >= 4.5:
+                return "curso_0_2", "sustantivo cotidiano de alta frecuencia para 0-2"
+            return "curso_2_3", "sustantivo concreto de rutina cotidiana para 2-3"
+        if zipf >= 4.7:
+            return "curso_2_3", "sustantivo concreto frecuente para 2-3"
+        if zipf >= 3.8:
+            return "curso_3_4", "sustantivo de bloque STEAM inicial para 3-4"
+        if zipf >= 3.0:
+            return "curso_4_5", "sustantivo STEAM estructurado para 4-5"
+        return "curso_5_6", "sustantivo específico puente a Primaria para 5-6"
+
+    if cat == "verb":
+        if tok in CARE_BODY_0_2:
+            return "curso_0_2", "acción inmediata de apego/rutina para 0-2"
+        if tok in TPR_VERBS_2_3 or zipf >= 4.6:
+            return "curso_2_3", "verbo TPR directo de 1 paso para 2-3"
+        if zipf >= 3.8:
+            return "curso_3_4", "verbo TPR/STEAM de 3-4"
+        if zipf >= 3.0:
+            return "curso_4_5", "verbo de acción estructurada para 4-5"
+        return "curso_5_6", "verbo avanzado STEAM/comunicativo para 5-6"
+
+    if cat == "adjective":
+        if tok in SENSORY_CONCRETE_0_2:
+            if tok in {"red", "blue", "yellow", "green", "big", "small", "hot", "cold", "wet", "dry", "soft", "warm"}:
+                return "curso_0_2", "cualidad sensorial o color básico para 0-2"
+            return "curso_2_3", "contraste sensorial básico para 2-3"
+        if tok in SENSORY_CONTRAST_2_3:
+            return "curso_2_3", "contraste sensorial básico para 2-3"
+        if tok in SPATIAL_WORDS or zipf >= 3.8:
+            return "curso_3_4", "adjetivo/opuesto o ubicación espacial para 3-4"
+        if zipf >= 3.0:
+            return "curso_4_5", "adjetivo descriptivo STEAM para 4-5"
+        return "curso_5_6", "adjetivo avanzado para 5-6"
+
+    return "curso_3_4", "vocabulario general 3-4"
 
 
 def cargar_estructura_destinos():
@@ -368,7 +456,7 @@ def main() -> int:
         block = clasificar_bloque(item)
         pillar = clasificar_pilar_steam(item, block)
         field = clasificar_campo_semantico(item, block, pillar)
-        curso_dest, motivo_edad = decidir_curso_destino(item, block, pillar)
+        curso_dest, motivo_edad = decidir_curso_destino(item, block, pillar, sc)
         enriched.append(
             {
                 **item,
@@ -417,12 +505,16 @@ def main() -> int:
     for e in enriched:
         by_curso[e["curso_destino"]].append(e)
 
+    oblig_set = set(imp.NUCLEO_OBLIGATORIO_0_3)
     for cid in CURSOS:
         lista = by_curso[cid]
-        # Orden determinista por importancia descendente, priorizando palabras no-duplicadas
+        # En 0-2 y 2-3, el núcleo obligatorio nunca queda en complementaria y
+        # nunca entran expresiones de >2 palabras en prioritaria/frecuente.
         lista.sort(
             key=lambda x: (
+                0 if (cid in ("curso_0_2", "curso_2_3") and x["clave"] in oblig_set) else 1,
                 1 if x.get("es_repaso_curso") else 0,
+                1 if (cid in ("curso_0_2", "curso_2_3") and len(imp.tokens_en(x["en"])) > 2) else 0,
                 -x["importancia"],
                 x["id"],
             )

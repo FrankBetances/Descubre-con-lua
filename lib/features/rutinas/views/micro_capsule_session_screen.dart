@@ -1,7 +1,10 @@
+import 'dart:async';
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
-import '../../../core/curriculum/progression_engine.dart';
+import '../../../core/brand/lua_pixel.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/significados.dart';
@@ -10,14 +13,9 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
-import '../../../data/models/opposite_pair_model.dart';
-import '../../../data/models/semantic_topic_model.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/word_item_model.dart';
 import '../../criancas/criancas_store.dart';
-import '../widgets/opposite_comparison_card.dart';
-import '../widgets/semantic_three_choice_challenge.dart';
-import '../widgets/tpr_microgame_card.dart';
 import '../widgets/visual_ability_rating_scale.dart';
 
 /// As tres micro-cápsulas intradía de 5 minutos en contextos distintos usando
@@ -28,11 +26,361 @@ enum MicroCapsuleType {
   bedtimeStory,
 }
 
-/// Pantalla de sesión dunha micro-cápsula de 5 minutos (`300s`) con:
-/// - Temporizador discreto na cabeceira (`SessionCountdownTimer`).
-/// - Contido específico (Xogo activo / TPR, Rutina cotidiana ou Conto antes
-///   de durmir) traballando as `activeDailyWords`.
-/// - Peche directo coa escala visual `VisualAbilityRatingScale`.
+/// Tiempos mínimos por microinteracción de la sesión diaria de 5 minutos
+/// (O-20261216-1, Paso 1.4). Cada constante fija el tiempo pedagógico mínimo
+/// antes de habilitar el avance manual; la pausa de espera nunca avanza sola.
+class DailySessionTimings {
+  DailySessionTimings._();
+
+  /// Saludo de Lúa y presentación del fenómeno STEAM del mes (calma y foco).
+  static const int greetingSteamSeconds = 20;
+
+  /// Escucha del modelo de voz en inglés de una palabra nueva.
+  static const int newWordAudioSeconds = 6;
+
+  /// Observación del visema articulatorio y apoyo fonético.
+  static const int newWordPhoneticSeconds = 7;
+
+  /// Ejecución del gesto físico TPR con el niño.
+  static const int newWordTprSeconds = 8;
+
+  /// Pausa obligatoria de espera tras pregunta de Lúa (>= 5 s, sin avance automático).
+  static const int luaWaitPauseSeconds = 5;
+
+  /// Juego activo de reconocimiento de 3 opciones con Lúa.
+  static const int newWordRecognitionSeconds = 8;
+
+  /// Primera microinteracción de repaso: escucha + gesto TPR.
+  static const int reviewTprSeconds = 8;
+
+  /// Segunda microinteracción de repaso: pausa de espera (>= 5 s) + reconocimiento.
+  static const int reviewRecognitionSeconds = 10;
+
+  /// Cada página del mini cuento / canción con las palabras del día (3 × 20 = 60 s).
+  static const int storyPageSeconds = 20;
+
+  /// Despedida de Lúa celebrando el premio ganado por el niño.
+  static const int farewellAwardSeconds = 15;
+
+  /// Duración mínima real de actividad (4 min) y tope estricto (5 min).
+  static const int minSessionSeconds = 240;
+  static const int targetFillSeconds = 255;
+  static const int maxSessionSeconds = 300;
+}
+
+/// Tipos de paso dentro de la sesión guiada de 5 minutos.
+enum DailySessionStepKind {
+  greetingSteam,
+  newWordAudio,
+  newWordPhonetic,
+  newWordTpr,
+  newWordWaitPause,
+  newWordRecognition,
+  reviewTpr,
+  reviewRecognition,
+  storyOrSongPage,
+  farewellAward,
+}
+
+/// Un paso concreto de la sesión diaria guiada con Lúa.
+class DailySessionStep {
+  final DailySessionStepKind kind;
+  final int minSeconds;
+  final WordItem? word;
+  final TprWord? tprWord;
+  final List<WordItem> options;
+  final int pageIndex;
+  final bool isReview;
+
+  const DailySessionStep({
+    required this.kind,
+    required this.minSeconds,
+    this.word,
+    this.tprWord,
+    this.options = const [],
+    this.pageIndex = 0,
+    this.isReview = false,
+  });
+
+  bool get requiresChoice =>
+      (kind == DailySessionStepKind.newWordRecognition ||
+          kind == DailySessionStepKind.reviewRecognition) &&
+      options.isNotEmpty;
+}
+
+/// Construye la secuencia completa de pasos de una sesión diaria real de
+/// entre 4 y 5 minutos (240–300 s), completando con repasos de prioritarias y
+/// frecuentes o con el mini cuento/canción si las palabras previstas no llenan
+/// los 4 minutos mínimos.
+class DailySessionBuilder {
+  DailySessionBuilder._();
+
+  static List<DailySessionStep> build({
+    required String cursoId,
+    required List<WordItem> activeDailyWords,
+    CursoTpr? cursoTpr,
+    HomeDailySessionPlan? homePlan,
+  }) {
+    final steps = <DailySessionStep>[];
+    var totalSeconds = 0;
+
+    void addStep(DailySessionStep step) {
+      steps.add(step);
+      totalSeconds += step.minSeconds;
+    }
+
+    // 1. Saludo de Lúa + STEAM del mes (20 s)
+    addStep(
+      const DailySessionStep(
+        kind: DailySessionStepKind.greetingSteam,
+        minSeconds: DailySessionTimings.greetingSteamSeconds,
+      ),
+    );
+
+    final newEntries = <({WordItem item, TprWord? tpr})>[];
+    final reviewEntries = <({WordItem item, TprWord? tpr})>[];
+    final usedIds = <String>{};
+
+    if (homePlan != null) {
+      for (final e in homePlan.newWords) {
+        if (usedIds.add(e.word.id)) {
+          newEntries.add((item: e.word.toWordItem(), tpr: e.word));
+        }
+      }
+      for (final e in homePlan.reviewWords) {
+        if (usedIds.add(e.word.id)) {
+          reviewEntries.add((item: e.word.toWordItem(), tpr: e.word));
+        }
+      }
+    }
+
+    if (newEntries.isEmpty && activeDailyWords.isNotEmpty) {
+      final capNew = (cursoId == 'curso_0_2' || cursoId == 'curso_2_3') ? 2 : 3;
+      for (final w in activeDailyWords.take(capNew)) {
+        if (usedIds.add(w.id)) {
+          newEntries.add((item: w, tpr: null));
+        }
+      }
+      for (final w in activeDailyWords.skip(capNew)) {
+        if (usedIds.add(w.id)) {
+          reviewEntries.add((item: w, tpr: null));
+        }
+      }
+    }
+
+    // Banco de distractores para el juego de reconocimiento (3 opciones)
+    final pool = <WordItem>[
+      for (final e in newEntries) e.item,
+      for (final e in reviewEntries) e.item,
+      for (final w in activeDailyWords) w,
+    ];
+    if (cursoTpr != null) {
+      for (final m in cursoTpr.meses) {
+        for (final s in m.semanas) {
+          for (final w in s.palabras) {
+            if (pool.length >= 24) break;
+            if (!pool.any((p) => p.id == w.id)) {
+              pool.add(w.toWordItem());
+            }
+          }
+          if (pool.length >= 24) break;
+        }
+        if (pool.length >= 24) break;
+      }
+    }
+
+    List<WordItem> buildOptions(WordItem target, int seed) {
+      final distractors = <WordItem>[
+        for (final w in pool)
+          if (w.id != target.id &&
+              w.word.toLowerCase() != target.word.toLowerCase())
+            w,
+      ];
+      final picked = <WordItem>[target];
+      for (var i = 0; i < distractors.length && picked.length < 3; i++) {
+        final idx = (seed + i * 3) % distractors.length;
+        final cand = distractors[idx];
+        if (!picked.any((p) => p.id == cand.id)) {
+          picked.add(cand);
+        }
+      }
+      // Rotación determinista para que la correcta no esté siempre en posición 0
+      if (picked.length == 3) {
+        final shift = seed % 3;
+        return [
+          picked[(0 + shift) % 3],
+          picked[(1 + shift) % 3],
+          picked[(2 + shift) % 3],
+        ];
+      }
+      return picked;
+    }
+
+    // 2. Palabras nuevas: audio + visema/fonética + gesto TPR + pausa >=5s + reconocimiento
+    for (var i = 0; i < newEntries.length; i++) {
+      final e = newEntries[i];
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.newWordAudio,
+        minSeconds: DailySessionTimings.newWordAudioSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+      ));
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.newWordPhonetic,
+        minSeconds: DailySessionTimings.newWordPhoneticSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+      ));
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.newWordTpr,
+        minSeconds: DailySessionTimings.newWordTprSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+      ));
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.newWordWaitPause,
+        minSeconds: DailySessionTimings.luaWaitPauseSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+      ));
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.newWordRecognition,
+        minSeconds: DailySessionTimings.newWordRecognitionSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+        options: buildOptions(e.item, i + 1),
+      ));
+    }
+
+    // 3. Repasos: cada palabra con al menos 2 microinteracciones distintas
+    //    (escucha + gesto TPR, y pausa de espera >=5s + reconocimiento activo).
+    const reservedClosing = DailySessionTimings.storyPageSeconds * 3 +
+        DailySessionTimings.farewellAwardSeconds; // 60 + 15 = 75 s
+
+    void addReviewPair(({WordItem item, TprWord? tpr}) e, int seed) {
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.reviewTpr,
+        minSeconds: DailySessionTimings.reviewTprSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+        isReview: true,
+      ));
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.reviewRecognition,
+        minSeconds: DailySessionTimings.reviewRecognitionSeconds,
+        word: e.item,
+        tprWord: e.tpr,
+        options: buildOptions(e.item, seed),
+        isReview: true,
+      ));
+    }
+
+    var reviewSeed = 11;
+    for (final e in reviewEntries) {
+      if (totalSeconds +
+              DailySessionTimings.reviewTprSeconds +
+              DailySessionTimings.reviewRecognitionSeconds +
+              reservedClosing >
+          DailySessionTimings.maxSessionSeconds - 10) {
+        break;
+      }
+      addReviewPair(e, reviewSeed++);
+    }
+
+    // 4. Paso 1.5: si con las palabras previstas no se llega a 4 minutos,
+    //    completamos con más repasos de prioritarias y frecuentes del curso.
+    if (totalSeconds + reservedClosing <
+            DailySessionTimings.targetFillSeconds &&
+        cursoTpr != null) {
+      final extras = <TprWord>[
+        for (final m in cursoTpr.meses)
+          for (final s in m.semanas)
+            for (final w in s.palabras)
+              if ((w.nivel == 'prioritaria' || w.nivel == 'frecuente') &&
+                  !usedIds.contains(w.id))
+                w,
+      ]..sort((a, b) {
+          final na = a.nivel == 'prioritaria' ? 0 : 1;
+          final nb = b.nivel == 'prioritaria' ? 0 : 1;
+          if (na != nb) return na.compareTo(nb);
+          return a.curriculumOrder.compareTo(b.curriculumOrder);
+        });
+      for (final w in extras) {
+        if (totalSeconds + reservedClosing >=
+            DailySessionTimings.targetFillSeconds) {
+          break;
+        }
+        if (totalSeconds +
+                DailySessionTimings.reviewTprSeconds +
+                DailySessionTimings.reviewRecognitionSeconds +
+                reservedClosing >
+            DailySessionTimings.maxSessionSeconds - 10) {
+          break;
+        }
+        usedIds.add(w.id);
+        addReviewPair((item: w.toWordItem(), tpr: w), reviewSeed++);
+      }
+    }
+
+    // 5. Mini cuento o canción del día con las palabras activas (3 páginas = 60 s)
+    final storyFocusList = <WordItem>[
+      for (final e in newEntries) e.item,
+      for (final e in reviewEntries) e.item,
+      for (final w in activeDailyWords) w,
+    ];
+    for (var p = 0; p < 3; p++) {
+      final focus = storyFocusList.isNotEmpty
+          ? storyFocusList[p % storyFocusList.length]
+          : null;
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.storyOrSongPage,
+        minSeconds: DailySessionTimings.storyPageSeconds,
+        word: focus,
+        pageIndex: p,
+      ));
+    }
+
+    // Si aún faltara tiempo (p. ej. sin cursoTpr cargado), añade rondas extra del
+    // mini cuento/canción del día hasta superar los 240 s mínimos sin pasar de 300 s.
+    var extraPage = 3;
+    while (totalSeconds + DailySessionTimings.farewellAwardSeconds <
+            DailySessionTimings.targetFillSeconds &&
+        totalSeconds +
+                DailySessionTimings.storyPageSeconds +
+                DailySessionTimings.farewellAwardSeconds <=
+            DailySessionTimings.maxSessionSeconds - 5) {
+      final focus = storyFocusList.isNotEmpty
+          ? storyFocusList[extraPage % storyFocusList.length]
+          : null;
+      addStep(DailySessionStep(
+        kind: DailySessionStepKind.storyOrSongPage,
+        minSeconds: DailySessionTimings.storyPageSeconds,
+        word: focus,
+        pageIndex: extraPage % 3,
+      ));
+      extraPage++;
+    }
+
+    // 6. Despedida de Lúa con el premio del niño (15 s)
+    addStep(
+      const DailySessionStep(
+        kind: DailySessionStepKind.farewellAward,
+        minSeconds: DailySessionTimings.farewellAwardSeconds,
+      ),
+    );
+
+    return List.unmodifiable(steps);
+  }
+}
+
+/// Pantalla de sesión diaria guiada de 5 minutos (`300s`) con Lúa:
+/// - Temporizador global de 5 minutos que manda: al llegar a `00:00` Lúa cierra
+///   automáticamente la sesión y lo pendiente pasa a la sesión siguiente.
+/// - Secuencia estructurada: saludo + STEAM del mes, palabras nuevas (audio,
+///   visema/fonética, gesto TPR, pausa de espera >= 5 s sin avance automático y
+///   reconocimiento), repasos (>= 2 microinteracciones c/u), mini cuento/canción
+///   y despedida con el premio del niño.
+/// - Cierre con `VisualAbilityRatingScale` que registra el progreso en `criancas.json`.
 class MicroCapsuleSessionScreen extends StatefulWidget {
   final MicroCapsuleType type;
   final String cursoId;
@@ -48,6 +396,7 @@ class MicroCapsuleSessionScreen extends StatefulWidget {
   final HomeDailySessionPlan? homeSessionPlan;
   final SessionCountdownController? timerController;
   final DateTime? now;
+  final String? steamTitle;
 
   const MicroCapsuleSessionScreen({
     super.key,
@@ -65,6 +414,7 @@ class MicroCapsuleSessionScreen extends StatefulWidget {
     this.homeSessionPlan,
     this.timerController,
     this.now,
+    this.steamTitle,
   });
 
   @override
@@ -76,10 +426,17 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
   late AppLanguage _language = widget.language;
   late final SessionCountdownController _timerController;
   late final bool _ownsTimerController;
+  late final List<DailySessionStep> _steps;
+
+  Timer? _stepTimer;
+  int _stepIndex = 0;
+  int _stepRemainingSeconds = 0;
+  String? _selectedChoiceId;
+  bool _choiceAnsweredCorrectly = false;
   bool _showRating = false;
+  bool _timedOut = false;
   bool _ratingSubmitted = false;
-  int _tprTab = 0; // 0: tiptoe, 1: light on/off, 2: opposites
-  int _bedtimePage = 0;
+  final Set<String> _completedWordIds = <String>{};
 
   @override
   void initState() {
@@ -87,10 +444,57 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
     _ownsTimerController = widget.timerController == null;
     _timerController = widget.timerController ??
         SessionCountdownController(
-          initialDuration: const Duration(seconds: 300),
+          initialDuration:
+              const Duration(seconds: DailySessionTimings.maxSessionSeconds),
           extensionDuration: const Duration(seconds: 120),
           autoStart: true,
         );
+    _timerController.addListener(_onGlobalTimerChanged);
+
+    _steps = DailySessionBuilder.build(
+      cursoId: widget.cursoId,
+      activeDailyWords: widget.activeDailyWords,
+      cursoTpr: widget.cursoTpr,
+      homePlan: widget.homeSessionPlan,
+    );
+    _startStep(0);
+  }
+
+  void _onGlobalTimerChanged() {
+    if (!mounted) return;
+    // El temporizador manda (Paso 1.6): al llegar a 5 minutos (00:00), Lúa
+    // cierra la sesión aunque queden actividades; lo que falta pasa a la siguiente.
+    if (_timerController.isExpired && !_showRating) {
+      _stepTimer?.cancel();
+      setState(() {
+        _timedOut = true;
+        _showRating = true;
+      });
+    }
+  }
+
+  void _startStep(int index) {
+    _stepTimer?.cancel();
+    _stepIndex = index;
+    _selectedChoiceId = null;
+    _choiceAnsweredCorrectly = false;
+    _stepRemainingSeconds =
+        index < _steps.length ? _steps[index].minSeconds : 0;
+
+    if (_stepRemainingSeconds > 0) {
+      _stepTimer = Timer.periodic(const Duration(seconds: 1), (_) {
+        if (!mounted || _showRating) return;
+        if (!_timerController.isRunning) return;
+        if (_stepRemainingSeconds > 0) {
+          setState(() {
+            _stepRemainingSeconds--;
+          });
+        }
+        if (_stepRemainingSeconds <= 0) {
+          _stepTimer?.cancel();
+        }
+      });
+    }
   }
 
   @override
@@ -106,22 +510,51 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
     widget.onLanguageChanged?.call(lang);
   }
 
-  void _openRating() {
+  void _openRating({bool timedOut = false}) {
+    _stepTimer?.cancel();
     _timerController.pause();
-    setState(() => _showRating = true);
+    setState(() {
+      _timedOut = timedOut;
+      _showRating = true;
+    });
+  }
+
+  void _advanceStep() {
+    final current = _steps[_stepIndex];
+    if (current.word != null &&
+        (current.kind == DailySessionStepKind.newWordRecognition ||
+            current.kind == DailySessionStepKind.reviewRecognition)) {
+      _completedWordIds.add(current.word!.id);
+    }
+    if (_stepIndex + 1 < _steps.length) {
+      setState(() {
+        _startStep(_stepIndex + 1);
+      });
+    } else {
+      _openRating();
+    }
+  }
+
+  bool get _canAdvanceCurrentStep {
+    if (_stepIndex >= _steps.length) return true;
+    final step = _steps[_stepIndex];
+    if (_stepRemainingSeconds > 0) return false;
+    if (step.requiresChoice && !_choiceAnsweredCorrectly) return false;
+    return true;
   }
 
   String _titleFor(AppLanguage lang) {
     final isGl = lang == AppLanguage.gl;
     return switch (widget.type) {
       MicroCapsuleType.activeTpr => isGl
-          ? 'Cápsula 1 · Xogo activo / TPR'
-          : 'Cápsula 1 · Juego activo / TPR',
-      MicroCapsuleType.dailyRoutine =>
-        isGl ? 'Cápsula 2 · Rutina cotiá' : 'Cápsula 2 · Rutina cotidiana',
+          ? 'Sesión con Lúa · Xogo TPR (5 min)'
+          : 'Sesión con Lúa · Juego TPR (5 min)',
+      MicroCapsuleType.dailyRoutine => isGl
+          ? 'Sesión con Lúa · Rutina cotiá (5 min)'
+          : 'Sesión con Lúa · Rutina cotidiana (5 min)',
       MicroCapsuleType.bedtimeStory => isGl
-          ? 'Cápsula 3 · Conto antes de durmir'
-          : 'Cápsula 3 · Cuento antes de dormir',
+          ? 'Sesión con Lúa · Conto do día (5 min)'
+          : 'Sesión con Lúa · Cuento del día (5 min)',
     };
   }
 
@@ -131,8 +564,28 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
         MicroCapsuleType.bedtimeStory => 'capsula_3_conto',
       };
 
+  String _steamSubtitle(AppLanguage lang) {
+    final custom = widget.steamTitle?.trim();
+    if (custom != null && custom.isNotEmpty) return custom;
+    final now = widget.now ?? DateTime.now();
+    final meses = widget.cursoTpr?.meses;
+    final mes = meses == null || meses.isEmpty
+        ? null
+        : meses.firstWhere(
+            (m) => m.mesCalendario == now.month,
+            orElse: () => meses.first,
+          );
+    final tema = mes?.semanas.firstOrNull?.tema.resolve(lang);
+    if (tema != null && tema.isNotEmpty) return tema;
+    return lang == AppLanguage.gl
+        ? 'Exploración STEAM e linguaxe en movemento'
+        : 'Exploración STEAM y lenguaje en movimiento';
+  }
+
   @override
   void dispose() {
+    _stepTimer?.cancel();
+    _timerController.removeListener(_onGlobalTimerChanged);
     if (_ownsTimerController) {
       _timerController.dispose();
     }
@@ -145,6 +598,8 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
     final isGl = lang == AppLanguage.gl;
     final acento = context.acento;
     final words = widget.activeDailyWords;
+    final currentStep =
+        _stepIndex < _steps.length ? _steps[_stepIndex] : _steps.last;
 
     return Scaffold(
       backgroundColor: AppTheme.pageBg,
@@ -163,31 +618,56 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                 language: lang,
                 audioService: widget.audioService,
                 controller: _timerController,
-                onFinishAndRate: _openRating,
+                onFinishAndRate: () => _openRating(timedOut: true),
               ),
-              const SizedBox(height: 12),
-              _ActiveWordsBanner(
-                words: words,
+              const SizedBox(height: 10),
+              _StepProgressHeader(
+                stepIndex: _stepIndex,
+                totalSteps: _steps.length,
+                step: currentStep,
+                remainingSeconds: _stepRemainingSeconds,
                 language: lang,
               ),
+              const SizedBox(height: 12),
+              _buildStepBody(currentStep, lang),
               const SizedBox(height: 14),
-              switch (widget.type) {
-                MicroCapsuleType.activeTpr => _buildCapsule1(lang),
-                MicroCapsuleType.dailyRoutine => _buildCapsule2(lang),
-                MicroCapsuleType.bedtimeStory => _buildCapsule3(lang),
-              },
-              const SizedBox(height: 16),
+              Semantics(
+                button: true,
+                label: _nextButtonLabel(currentStep, lang),
+                child: FilledButton.icon(
+                  key: const Key('session_step_next'),
+                  onPressed: _canAdvanceCurrentStep ? _advanceStep : null,
+                  style: FilledButton.styleFrom(
+                    backgroundColor: acento,
+                    foregroundColor: Colors.white,
+                    minimumSize: const Size(double.infinity, AppTheme.touchMin),
+                  ),
+                  icon: Icon(
+                    _stepIndex + 1 == _steps.length
+                        ? Icons.emoji_events_rounded
+                        : Icons.arrow_forward_rounded,
+                  ),
+                  label: Text(
+                    _nextButtonLabel(currentStep, lang),
+                    style: const TextStyle(
+                      fontSize: 15.5,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 10),
               Semantics(
                 button: true,
                 label: isGl
                     ? 'Rematar sesión e valorar'
                     : 'Terminar sesión y valorar',
-                child: FilledButton.icon(
+                child: OutlinedButton.icon(
                   key: const Key('capsule_finish_now'),
-                  onPressed: _openRating,
-                  style: FilledButton.styleFrom(
-                    backgroundColor: acento,
-                    foregroundColor: Colors.white,
+                  onPressed: () => _openRating(),
+                  style: OutlinedButton.styleFrom(
+                    foregroundColor: acento,
+                    side: BorderSide(color: acento.withAlpha(140)),
                     minimumSize: const Size(double.infinity, AppTheme.touchMin),
                   ),
                   icon: const Icon(Icons.check_circle_outline_rounded),
@@ -196,17 +676,44 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                         ? 'Rematar sesión e valorar'
                         : 'Terminar sesión y valorar',
                     style: const TextStyle(
-                      fontSize: 15.5,
-                      fontWeight: FontWeight.w800,
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                 ),
               ),
             ] else ...[
+              if (_timedOut)
+                Container(
+                  key: const Key('session_timeout_banner'),
+                  margin: const EdgeInsets.only(bottom: 12),
+                  padding: const EdgeInsets.all(14),
+                  decoration: BoxDecoration(
+                    color: context.acentoTint,
+                    borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+                    border: Border.all(color: acento.withAlpha(90)),
+                  ),
+                  child: Text(
+                    isGl
+                        ? 'Chegamos aos 5 minutos con Lúa. O que faltaba queda gardado para a próxima sesión.'
+                        : 'Llegamos a los 5 minutos con Lúa. Lo que faltaba queda guardado para la próxima sesión.',
+                    style: const TextStyle(
+                      fontSize: 14.5,
+                      fontWeight: FontWeight.w700,
+                      color: AppTheme.textPrimary,
+                      height: 1.35,
+                    ),
+                  ),
+                ),
               VisualAbilityRatingScale(
                 language: lang,
                 capsuleId: _capsuleId,
-                words: [for (final w in words) w.id],
+                words: [
+                  for (final w in words)
+                    if (_completedWordIds.isEmpty ||
+                        _completedWordIds.contains(w.id))
+                      w.id,
+                ],
                 store: widget.abilityStore,
                 now: widget.now,
                 onSubmitted: (comp, rep) {
@@ -215,17 +722,36 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   final cId = widget.crianzaId;
                   final curso = widget.cursoTpr;
                   if (cStore != null && cId != null && curso != null) {
-                    final plan = widget.homeSessionPlan ??
+                    final fullPlan = widget.homeSessionPlan ??
                         TprImportanceRepetitionEngine.buildDailySession(
                           curso: curso,
                           profile: cStore.repeticionDe(cId),
                         );
+                    // Si expiró el temporizador, solo se registran las palabras
+                    // completadas; las demás pasan a la siguiente sesión.
+                    final effectivePlan = _timedOut &&
+                            _completedWordIds.isNotEmpty
+                        ? HomeDailySessionPlan(
+                            sessionIndex: fullPlan.sessionIndex,
+                            cursoId: fullPlan.cursoId,
+                            newWords: [
+                              for (final e in fullPlan.newWords)
+                                if (_completedWordIds.contains(e.word.id)) e,
+                            ],
+                            reviewWords: [
+                              for (final e in fullPlan.reviewWords)
+                                if (_completedWordIds.contains(e.word.id)) e,
+                            ],
+                            totalDueReviewsCount: fullPlan.totalDueReviewsCount,
+                          )
+                        : fullPlan;
                     final needsHelp = comp <= 2;
                     cStore.rexistrarSesionRepeticion(
                       cId,
-                      plan,
+                      effectivePlan,
                       needsHelpByWordId: {
-                        for (final e in plan.allEntries) e.word.id: needsHelp,
+                        for (final e in effectivePlan.allEntries)
+                          e.word.id: needsHelp,
                       },
                     );
                   }
@@ -265,195 +791,586 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
     );
   }
 
-  Widget _buildCapsule1(AppLanguage lang) {
+  String _nextButtonLabel(DailySessionStep step, AppLanguage lang) {
     final isGl = lang == AppLanguage.gl;
-    final acento = context.acento;
-    final tabs = [
-      (
-        'tpr_tab_tiptoe',
-        isGl ? 'Tiptoe' : 'Tiptoe',
-      ),
-      (
-        'tpr_tab_light',
-        isGl ? 'Light on / off' : 'Light on / off',
-      ),
-      (
-        'tpr_tab_opposites',
-        isGl ? 'Opostos' : 'Opuestos',
-      ),
-    ];
-
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: [
-            for (var i = 0; i < tabs.length; i++)
-              ChoiceChip(
-                key: Key(tabs[i].$1),
-                label: Text(
-                  tabs[i].$2,
-                  style: TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w700,
-                    color: _tprTab == i ? Colors.white : AppTheme.textPrimary,
-                  ),
-                ),
-                selected: _tprTab == i,
-                selectedColor: acento,
-                backgroundColor: Colors.white,
-                showCheckmark: false,
-                materialTapTargetSize: MaterialTapTargetSize.padded,
-                onSelected: (_) => setState(() => _tprTab = i),
-              ),
-          ],
-        ),
-        const SizedBox(height: 12),
-        if (_tprTab == 0)
-          TprMicrogameCard(
-            microgame: TprMicrogamesCatalog.tiptoe,
-            language: lang,
-            audioService: widget.audioService,
-          )
-        else if (_tprTab == 1)
-          TprMicrogameCard(
-            microgame: TprMicrogamesCatalog.lightOnOff,
-            language: lang,
-            audioService: widget.audioService,
-          )
-        else
-          for (final pair in OppositePairsCatalog.all) ...[
-            OppositeComparisonCard(
-              pair: pair,
-              language: lang,
-              audioService: widget.audioService,
-            ),
-            const SizedBox(height: 12),
-          ],
-      ],
-    );
+    if (_stepRemainingSeconds > 0) {
+      if (step.kind == DailySessionStepKind.newWordWaitPause) {
+        return isGl
+            ? 'Espera ao neno (${_stepRemainingSeconds}s)...'
+            : 'Espera al niño (${_stepRemainingSeconds}s)...';
+      }
+      return isGl
+          ? 'Continúa en ${_stepRemainingSeconds}s'
+          : 'Continúa en ${_stepRemainingSeconds}s';
+    }
+    if (step.requiresChoice && !_choiceAnsweredCorrectly) {
+      return isGl
+          ? 'Toca a resposta correcta para seguir'
+          : 'Toca la respuesta correcta para seguir';
+    }
+    if (_stepIndex + 1 == _steps.length) {
+      return isGl ? 'Completar e valorar' : 'Completar y valorar';
+    }
+    return isGl ? 'Seguinte paso' : 'Siguiente paso';
   }
 
-  Widget _buildCapsule2(AppLanguage lang) {
+  Widget _buildStepBody(DailySessionStep step, AppLanguage lang) {
     final isGl = lang == AppLanguage.gl;
-    final scores = widget.abilityStore?.wordScores ?? const {};
-    final level = ProgressionEngine.resolveLevel(
-      cursoId: widget.cursoId,
-      ageMonths: widget.ageMonths,
-      wordScores: scores,
-    );
-    final combinatorial = level == ProgressionLevel.combinatorialColorNoun;
-    final challenges = ProgressionEngine.buildCombinatorialChallenges();
+    final acento = context.acento;
+    final word = step.word;
+    final tprAction = step.tprWord?.tprAction.resolve(lang) ?? '';
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        SemanticThreeChoiceChallenge(
-          topic: SemanticRoutineCatalog.tableware,
-          language: lang,
-          audioService: widget.audioService,
-        ),
-        const SizedBox(height: 14),
-        Container(
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: Colors.white,
-            borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-            border: Border.all(color: AppTheme.border),
-          ),
+    switch (step.kind) {
+      case DailySessionStepKind.greetingSteam:
+        return _SessionCard(
+          key: const Key('step_greeting_steam'),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              const Center(child: LuaPixel(pose: LuaPose.sit, size: 84)),
+              const SizedBox(height: 10),
               Text(
-                combinatorial
-                    ? (isGl
-                        ? 'PROGRESIÓN EN ESPIRAL · NIVEL COMBINATORIO (3-4+)'
-                        : 'PROGRESIÓN EN ESPIRAL · NIVEL COMBINATORIO (3-4+)')
-                    : (isGl
-                        ? 'PROGRESIÓN EN ESPIRAL · CORES BASE (2-3 ANOS)'
-                        : 'PROGRESIÓN EN ESPIRAL · COLORES BASE (2-3 AÑOS)'),
+                isGl ? 'OLA! SON LÚA' : '¡HOLA! SOY LÚA',
+                textAlign: TextAlign.center,
                 style: TextStyle(
-                  fontSize: 12,
+                  fontSize: 12.5,
                   fontWeight: FontWeight.w800,
-                  letterSpacing: 0.6,
-                  color: context.acento,
+                  letterSpacing: 0.8,
+                  color: acento,
                 ),
               ),
               const SizedBox(height: 6),
               Text(
-                combinatorial
-                    ? (isGl
-                        ? 'As cores illadas xa están superadas: combinamos Cor + Substantivo.'
-                        : 'Los colores aislados ya están superados: combinamos Color + Sustantivo.')
-                    : (isGl
-                        ? 'Priorizamos cores básicas illadas antes de combinalas con obxectos.'
-                        : 'Priorizamos colores básicos aislados antes de combinarlos con objetos.'),
+                isGl
+                    ? 'Hoxe xogamos 5 minutos con inglés e pensamento STEAM.'
+                    : 'Hoy jugamos 5 minutos con inglés y pensamiento STEAM.',
+                textAlign: TextAlign.center,
                 style: const TextStyle(
-                  fontSize: 14,
+                  fontFamily: AppTheme.fontTitulos,
+                  fontSize: 19,
+                  fontWeight: FontWeight.w800,
+                  color: AppTheme.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 10),
+              Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: context.acentoTint,
+                  borderRadius: BorderRadius.circular(AppTheme.radiusField),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      isGl ? 'STEAM DO MES' : 'STEAM DEL MES',
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: 0.7,
+                        color: acento,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      _steamSubtitle(lang),
+                      style: const TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                        color: AppTheme.textPrimary,
+                        height: 1.35,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 10),
+              _ActiveWordsBanner(
+                words: widget.activeDailyWords,
+                language: lang,
+              ),
+            ],
+          ),
+        );
+
+      case DailySessionStepKind.newWordAudio:
+      case DailySessionStepKind.newWordPhonetic:
+        return _SessionCard(
+          key: Key('step_${step.kind.name}_${word?.id ?? _stepIndex}'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                step.kind == DailySessionStepKind.newWordAudio
+                    ? (isGl
+                        ? 'PALABRA NOVA · 1. ESCOITAR'
+                        : 'PALABRA NUEVA · 1. ESCUCHAR')
+                    : (isGl
+                        ? 'PALABRA NOVA · 2. VISEMA E FONÉTICA'
+                        : 'PALABRA NUEVA · 2. VISEMA Y FONÉTICA'),
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.7,
+                  color: acento,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                step.kind == DailySessionStepKind.newWordAudio
+                    ? (isGl
+                        ? 'Preme para escoitar a palabra clara dúas veces co teu neno.'
+                        : 'Pulsa para escuchar la palabra clara dos veces con tu niño.')
+                    : (isGl
+                        ? 'Observa a boca e as sílabas mentres a pronunciades despacio.'
+                        : 'Observa la boca y las sílabas mientras la pronunciáis despacio.'),
+                style: const TextStyle(
+                  fontSize: 14.5,
                   color: AppTheme.textSecondary,
                   height: 1.35,
                 ),
               ),
               const SizedBox(height: 12),
-              if (combinatorial)
-                SemanticThreeChoiceChallenge(
-                  topic: SemanticRoutineCatalog.colorNounPhrases,
+              if (word != null)
+                WordPhoneticCard(
+                  wordItem: word,
                   language: lang,
                   audioService: widget.audioService,
-                  combinatorialChallenges: challenges,
-                )
-              else
-                SemanticThreeChoiceChallenge(
-                  topic: SemanticRoutineCatalog.baseColors,
-                  language: lang,
-                  audioService: widget.audioService,
+                  showIllustration:
+                      step.kind == DailySessionStepKind.newWordPhonetic,
                 ),
             ],
+          ),
+        );
+
+      case DailySessionStepKind.newWordTpr:
+      case DailySessionStepKind.reviewTpr:
+        final label = step.isReview
+            ? (isGl
+                ? 'REPASO · 1. ESCOITA E XESTO TPR'
+                : 'REPASO · 1. ESCUCHA Y GESTO TPR')
+            : (isGl
+                ? 'PALABRA NOVA · 3. XESTO TPR'
+                : 'PALABRA NUEVA · 3. GESTO TPR');
+        return _SessionCard(
+          key: Key('step_${step.kind.name}_${word?.id ?? _stepIndex}'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                label,
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.7,
+                  color: acento,
+                ),
+              ),
+              const SizedBox(height: 8),
+              if (word != null)
+                WordPhoneticCard(
+                  wordItem: word,
+                  language: lang,
+                  audioService: widget.audioService,
+                  showIllustration: false,
+                ),
+              const SizedBox(height: 10),
+              Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: context.acentoTint,
+                  borderRadius: BorderRadius.circular(AppTheme.radiusField),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      isGl
+                          ? 'GESTO CO CORPO (TPR)'
+                          : 'GESTO CON EL CUERPO (TPR)',
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: 0.6,
+                        color: acento,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      tprAction.isNotEmpty
+                          ? tprAction
+                          : (isGl
+                              ? 'Fai o xesto da palabra mirando ao neno e repite «${word?.word ?? ''}».'
+                              : 'Haz el gesto de la palabra mirando al niño y repite «${word?.word ?? ''}».'),
+                      style: const TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w600,
+                        color: AppTheme.textPrimary,
+                        height: 1.4,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        );
+
+      case DailySessionStepKind.newWordWaitPause:
+        return _SessionCard(
+          key: Key('step_wait_pause_${word?.id ?? _stepIndex}'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Center(child: LuaPixel(pose: LuaPose.sit, size: 72)),
+              const SizedBox(height: 8),
+              Text(
+                isGl
+                    ? 'PAUSA DE ESPERA DE LÚA (MÍN. ${DailySessionTimings.luaWaitPauseSeconds} S)'
+                    : 'PAUSA DE ESPERA DE LÚA (MÍN. ${DailySessionTimings.luaWaitPauseSeconds} S)',
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.7,
+                  color: acento,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                isGl
+                    ? 'Pregunta ao neno: «Onde está ${word?.word ?? ''}?» ou «Podes facer ${word?.word ?? ''}?». Espera en silencio polo menos ${DailySessionTimings.luaWaitPauseSeconds} segundos antes de tocar Seguinte.'
+                    : 'Pregunta al niño: «¿Dónde está ${word?.word ?? ''}?» o «¿Puedes hacer ${word?.word ?? ''}?». Espera en silencio al menos ${DailySessionTimings.luaWaitPauseSeconds} segundos antes de tocar Siguiente.',
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 15.5,
+                  color: AppTheme.textPrimary,
+                  height: 1.45,
+                ),
+              ),
+              const SizedBox(height: 10),
+              Text(
+                _stepRemainingSeconds > 0
+                    ? (isGl
+                        ? 'Tempo de espera: ${_stepRemainingSeconds}s (non avanza só)'
+                        : 'Tiempo de espera: ${_stepRemainingSeconds}s (no avanza solo)')
+                    : (isGl
+                        ? 'Pausa completada. Toca Seguinte cando o neno responda.'
+                        : 'Pausa completada. Toca Siguiente cuando el niño responda.'),
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 13.5,
+                  fontWeight: FontWeight.w800,
+                  color: _stepRemainingSeconds > 0
+                      ? AppTheme.textSecondary
+                      : acento,
+                ),
+              ),
+            ],
+          ),
+        );
+
+      case DailySessionStepKind.newWordRecognition:
+      case DailySessionStepKind.reviewRecognition:
+        final target = word;
+        return _SessionCard(
+          key: Key('step_${step.kind.name}_${target?.id ?? _stepIndex}'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                step.isReview
+                    ? (isGl
+                        ? 'REPASO · 2. PAUSA E RECOÑECEMENTO'
+                        : 'REPASO · 2. PAUSA Y RECONOCIMIENTO')
+                    : (isGl
+                        ? 'PALABRA NOVA · 5. XOGO CON LÚA'
+                        : 'PALABRA NUEVA · 5. JUEGO CON LÚA'),
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.7,
+                  color: acento,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                isGl
+                    ? 'Di «${target?.word ?? ''}» e deixa 5 segundos de espera para que o neno sinale a resposta:'
+                    : 'Di «${target?.word ?? ''}» y deja 5 segundos de espera para que el niño señale la respuesta:',
+                style: const TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.w700,
+                  color: AppTheme.textPrimary,
+                  height: 1.35,
+                ),
+              ),
+              const SizedBox(height: 12),
+              for (final opt in step.options) ...[
+                Builder(
+                  builder: (context) {
+                    final selected = _selectedChoiceId == opt.id;
+                    final isCorrect = target != null && opt.id == target.id;
+                    final meaning = opt.meaning.resolve(lang).trim().isNotEmpty
+                        ? opt.meaning.resolve(lang).trim()
+                        : (Significados.de(opt.word)?.resolve(lang) ?? '');
+                    return Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: OutlinedButton(
+                        key: Key('session_choice_${opt.id}'),
+                        onPressed: () {
+                          setState(() {
+                            _selectedChoiceId = opt.id;
+                            _choiceAnsweredCorrectly = isCorrect;
+                          });
+                        },
+                        style: OutlinedButton.styleFrom(
+                          minimumSize:
+                              const Size(double.infinity, AppTheme.touchMin),
+                          backgroundColor: selected
+                              ? (isCorrect
+                                  ? const Color(0xFFE8F5E9)
+                                  : const Color(0xFFFFEBEE))
+                              : Colors.white,
+                          side: BorderSide(
+                            color: selected
+                                ? (isCorrect
+                                    ? const Color(0xFF2E7D32)
+                                    : const Color(0xFFC62828))
+                                : AppTheme.border,
+                            width: selected ? 2 : 1,
+                          ),
+                        ),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Expanded(
+                              child: Text(
+                                meaning.isNotEmpty
+                                    ? '${opt.word} · $meaning'
+                                    : opt.word,
+                                style: const TextStyle(
+                                  fontSize: 15.5,
+                                  fontWeight: FontWeight.w700,
+                                  color: AppTheme.textPrimary,
+                                ),
+                              ),
+                            ),
+                            if (selected)
+                              Icon(
+                                isCorrect
+                                    ? Icons.check_circle_rounded
+                                    : Icons.refresh_rounded,
+                                color: isCorrect
+                                    ? const Color(0xFF2E7D32)
+                                    : const Color(0xFFC62828),
+                              ),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ],
+            ],
+          ),
+        );
+
+      case DailySessionStepKind.storyOrSongPage:
+        final words = widget.activeDailyWords;
+        final w0 = words.isNotEmpty ? words[0].word : 'hello';
+        final w1 = words.length > 1 ? words[1].word : w0;
+        final w2 = words.length > 2 ? words[2].word : w1;
+        final pageIdx = step.pageIndex.clamp(0, 2);
+        final titles = [
+          isGl ? 'Mini conto · Páxina 1 de 3' : 'Mini cuento · Página 1 de 3',
+          isGl ? 'Mini conto · Páxina 2 de 3' : 'Mini cuento · Página 2 de 3',
+          isGl ? 'Mini conto · Páxina 3 de 3' : 'Mini cuento · Página 3 de 3',
+        ];
+        final texts = [
+          isGl
+              ? 'Lúa esperta curiosa e mira ao seu arredor: «$w0»! Fai o xesto co neno e repite amodo.'
+              : 'Lúa despierta curiosa y mira a su alrededor: «$w0»! Haz el gesto con el niño y repite despacio.',
+          isGl
+              ? 'No xogo STEAM de hoxe (${_steamSubtitle(lang)}), Lúa atopa «$w1» e convida o neno a descubrilo xuntos.'
+              : 'En el juego STEAM de hoy (${_steamSubtitle(lang)}), Lúa encuentra «$w1» e invita al niño a descubrirlo juntos.',
+          isGl
+              ? 'Ao rematar a aventura, Lúa canta con ritmo suave: «$w0», «$w1» e «$w2». Moi ben feito!'
+              : 'Al terminar la aventura, Lúa canta con ritmo suave: «$w0», «$w1» y «$w2». ¡Muy bien hecho!',
+        ];
+        return _SessionCard(
+          key: Key('step_story_page_$pageIdx'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(AppTheme.radiusField),
+                child: SizedBox(
+                  height: 110,
+                  child: CustomPaint(
+                    painter: _BedtimeLuaScenePainter(pageIndex: pageIdx),
+                  ),
+                ),
+              ),
+              const SizedBox(height: 10),
+              Text(
+                titles[pageIdx],
+                style: TextStyle(
+                  fontSize: 12.5,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.6,
+                  color: acento,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                texts[pageIdx],
+                key: const Key('bedtime_story_text'),
+                style: const TextStyle(
+                  fontSize: 16,
+                  color: AppTheme.textPrimary,
+                  height: 1.45,
+                ),
+              ),
+              if (word != null) ...[
+                const SizedBox(height: 10),
+                WordPhoneticCard(
+                  wordItem: word,
+                  language: lang,
+                  audioService: widget.audioService,
+                  showIllustration: false,
+                ),
+              ],
+            ],
+          ),
+        );
+
+      case DailySessionStepKind.farewellAward:
+        return _SessionCard(
+          key: const Key('step_farewell_award'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Center(child: LuaPixel(pose: LuaPose.sit, size: 92)),
+              const SizedBox(height: 10),
+              Text(
+                isGl
+                    ? 'PREMIO DE LÚA PARA O NENO'
+                    : 'PREMIO DE LÚA PARA EL NIÑO',
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.8,
+                  color: acento,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                isGl
+                    ? 'Fantástico! Completastes os 5 minutos con Lúa.'
+                    : '¡Fantástico! Completasteis los 5 minutos con Lúa.',
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontFamily: AppTheme.fontTitulos,
+                  fontSize: 19,
+                  fontWeight: FontWeight.w800,
+                  color: AppTheme.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                isGl
+                    ? 'Celebra o esforzo cun abrazo e garda a valoración da sesión para axustar os repasos de mañá.'
+                    : 'Celebra el esfuerzo con un abrazo y guarda la valoración de la sesión para ajustar los repasos de mañana.',
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 14.5,
+                  color: AppTheme.textSecondary,
+                  height: 1.4,
+                ),
+              ),
+            ],
+          ),
+        );
+    }
+  }
+}
+
+class _StepProgressHeader extends StatelessWidget {
+  final int stepIndex;
+  final int totalSteps;
+  final DailySessionStep step;
+  final int remainingSeconds;
+  final AppLanguage language;
+
+  const _StepProgressHeader({
+    required this.stepIndex,
+    required this.totalSteps,
+    required this.step,
+    required this.remainingSeconds,
+    required this.language,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final isGl = language == AppLanguage.gl;
+    final acento = context.acento;
+    final progress = (stepIndex + 1) / math.max(1, totalSteps);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Wrap(
+          alignment: WrapAlignment.spaceBetween,
+          runSpacing: 4,
+          spacing: 8,
+          children: [
+            Text(
+              isGl
+                  ? 'Paso ${stepIndex + 1} de $totalSteps'
+                  : 'Paso ${stepIndex + 1} de $totalSteps',
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w800,
+                color: acento,
+              ),
+            ),
+            Text(
+              remainingSeconds > 0
+                  ? (isGl
+                      ? 'Mínimo do paso: ${remainingSeconds}s'
+                      : 'Mínimo del paso: ${remainingSeconds}s')
+                  : (isGl ? 'Listo para seguir' : 'Listo para seguir'),
+              style: const TextStyle(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w700,
+                color: AppTheme.textSecondary,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 6),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(6),
+          child: LinearProgressIndicator(
+            value: progress,
+            minHeight: 7,
+            backgroundColor: AppTheme.border,
+            valueColor: AlwaysStoppedAnimation<Color>(acento),
           ),
         ),
       ],
     );
   }
+}
 
-  Widget _buildCapsule3(AppLanguage lang) {
-    final isGl = lang == AppLanguage.gl;
-    final acento = context.acento;
-    final words = widget.activeDailyWords;
-    final w0 = words.isNotEmpty ? words[0] : null;
-    final w1 = words.length > 1 ? words[1] : w0;
-    final w2 = words.length > 2 ? words[2] : w1;
+class _SessionCard extends StatelessWidget {
+  final Widget child;
 
-    final pages = [
-      (
-        title:
-            isGl ? 'Páxina 1 · Camiño á cama' : 'Página 1 · Camino a la cama',
-        text: isGl
-            ? 'Chega a noite e Lúa camiña moi suave polas alfombras: «${w0?.word ?? 'tiptoe'}»! Antes de deitarse mira os seus xoguetes favoritos.'
-            : 'Llega la noche y Lúa camina muy suave por la alfombra: «${w0?.word ?? 'tiptoe'}»! Antes de acostarse mira sus juguetes favoritos.',
-        focus: w0,
-      ),
-      (
-        title: isGl
-            ? 'Páxina 2 · A mesa tranquila'
-            : 'Página 2 · La mesa tranquila',
-        text: isGl
-            ? 'Na cociña todo quedou recollido despois da cea: «${w1?.word ?? 'spoon'}» e «${w2?.word ?? 'cup'}». Lúa bocexa con calma.'
-            : 'En la cocina todo ha quedado recogido después de la cena: «${w1?.word ?? 'spoon'}» y «${w2?.word ?? 'cup'}». Lúa bosteza con calma.',
-        focus: w1,
-      ),
-      (
-        title: isGl ? 'Páxina 3 · Apagar a luz' : 'Página 3 · Apagar la luz',
-        text: isGl
-            ? 'Xunto á lámpada do cuarto, Lúa despide o día cun sorriso: «light off» e lembra con cariño «${w2?.word ?? 'tall'}». Boas noites!'
-            : 'Junto a la lámpara de la habitación, Lúa despide el día con una sonrisa: «light off» y recuerda con cariño «${w2?.word ?? 'tall'}». ¡Buenas noches!',
-        focus: w2,
-      ),
-    ];
+  const _SessionCard({super.key, required this.child});
 
-    final page = pages[_bedtimePage];
-
+  @override
+  Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
@@ -461,80 +1378,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
         borderRadius: BorderRadius.circular(AppTheme.radiusCard),
         border: Border.all(color: AppTheme.border),
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          ClipRRect(
-            borderRadius: BorderRadius.circular(AppTheme.radiusField),
-            child: SizedBox(
-              height: 120,
-              child: CustomPaint(
-                painter: _BedtimeLuaScenePainter(pageIndex: _bedtimePage),
-              ),
-            ),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            page.title,
-            style: TextStyle(
-              fontSize: 12.5,
-              fontWeight: FontWeight.w800,
-              letterSpacing: 0.6,
-              color: acento,
-            ),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            page.text,
-            key: const Key('bedtime_story_text'),
-            style: const TextStyle(
-              fontSize: 16.5,
-              color: AppTheme.textPrimary,
-              height: 1.45,
-            ),
-          ),
-          const SizedBox(height: 12),
-          if (page.focus case final focusWord?)
-            WordPhoneticCard(
-              wordItem: focusWord,
-              language: lang,
-              audioService: widget.audioService,
-              showIllustration: false,
-            ),
-          const SizedBox(height: 12),
-          Row(
-            children: [
-              Expanded(
-                child: OutlinedButton(
-                  key: const Key('bedtime_prev'),
-                  onPressed: _bedtimePage > 0
-                      ? () => setState(() => _bedtimePage--)
-                      : null,
-                  style: OutlinedButton.styleFrom(
-                    minimumSize: const Size(0, AppTheme.touchMin),
-                  ),
-                  child: Text(isGl ? 'Anterior' : 'Anterior'),
-                ),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: FilledButton(
-                  key: const Key('bedtime_next'),
-                  onPressed: _bedtimePage < pages.length - 1
-                      ? () => setState(() => _bedtimePage++)
-                      : null,
-                  style: FilledButton.styleFrom(
-                    backgroundColor: acento,
-                    foregroundColor: Colors.white,
-                    minimumSize: const Size(0, AppTheme.touchMin),
-                  ),
-                  child: Text(isGl ? 'Seguinte' : 'Siguiente'),
-                ),
-              ),
-            ],
-          ),
-        ],
-      ),
+      child: child,
     );
   }
 }
@@ -550,32 +1394,35 @@ class _ActiveWordsBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (words.isEmpty) return const SizedBox.shrink();
     final isGl = language == AppLanguage.gl;
     final acento = context.acento;
+
     return Container(
+      key: const Key('capsule_active_words_banner'),
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
         color: Colors.white,
-        borderRadius: BorderRadius.circular(AppTheme.radiusField),
-        border: Border.all(color: AppTheme.border),
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        border: Border.all(color: acento.withAlpha(65)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             isGl
-                ? 'PALABRAS ACTIVAS DO DÍA (COMPÁRTENSE NAS 3 CÁPSULAS)'
-                : 'PALABRAS ACTIVAS DEL DÍA (COMPARTIDAS EN LAS 3 CÁPSULAS)',
+                ? 'PALABRAS ACTIVAS DE HOXE (${words.length})'
+                : 'PALABRAS ACTIVAS DE HOY (${words.length})',
             style: TextStyle(
-              fontSize: 12,
+              fontSize: 11.5,
               fontWeight: FontWeight.w800,
-              letterSpacing: 0.5,
+              letterSpacing: 0.7,
               color: acento,
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 6),
           Wrap(
-            spacing: 8,
+            spacing: 6,
             runSpacing: 6,
             children: [
               for (final w in words)
@@ -588,16 +1435,15 @@ class _ActiveWordsBanner extends StatelessWidget {
                     return Container(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 10,
-                        vertical: 6,
+                        vertical: 5,
                       ),
                       decoration: BoxDecoration(
                         color: Color.alphaBlend(
-                          acento.withAlpha(14),
+                          acento.withAlpha(18),
                           Colors.white,
                         ),
-                        borderRadius:
-                            BorderRadius.circular(AppTheme.radiusField),
-                        border: Border.all(color: acento.withAlpha(65)),
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: acento.withAlpha(55)),
                       ),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -609,15 +1455,16 @@ class _ActiveWordsBanner extends StatelessWidget {
                               fontSize: 14,
                               fontWeight: FontWeight.w700,
                               color: AppTheme.textPrimary,
+                              height: 1.15,
                             ),
                           ),
                           if (meaning.isNotEmpty)
                             Text(
                               meaning,
                               style: const TextStyle(
-                                fontSize: 14,
+                                fontSize: 13.5,
                                 color: AppTheme.textSecondary,
-                                height: 1.25,
+                                height: 1.15,
                               ),
                             ),
                         ],
@@ -642,57 +1489,68 @@ class _BedtimeLuaScenePainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final w = size.width;
     final h = size.height;
-    canvas.drawRect(
-      Offset.zero & size,
-      Paint()..color = const Color(0xFF0F172A),
-    );
 
-    // Lúa crecente nocturna no ceo
-    final moonCenter = Offset(w * (0.20 + 0.15 * pageIndex), h * 0.30);
-    canvas.drawCircle(moonCenter, 18, Paint()..color = const Color(0xFFFDE68A));
-    canvas.drawCircle(
-      Offset(moonCenter.dx + 7, moonCenter.dy - 4),
-      15,
-      Paint()..color = const Color(0xFF0F172A),
-    );
+    final sky = Paint()
+      ..color = pageIndex == 2
+          ? const Color(0xFF1F2B47)
+          : (pageIndex == 1
+              ? const Color(0xFF2B4162)
+              : const Color(0xFF385A7C));
+    canvas.drawRect(Rect.fromLTWH(0, 0, w, h), sky);
 
-    // Estreliñas
-    final starPaint = Paint()..color = const Color(0xFFFEF08A);
+    final moon = Paint()..color = const Color(0xFFFFF4C2);
+    canvas.drawCircle(Offset(w * 0.18, h * 0.28), 16, moon);
+
+    final star = Paint()..color = const Color(0xFFFFF9DF);
     for (final pt in [
-      Offset(w * 0.45, h * 0.22),
-      Offset(w * 0.72, h * 0.18),
-      Offset(w * 0.85, h * 0.36),
+      Offset(w * 0.42, h * 0.22),
+      Offset(w * 0.65, h * 0.18),
+      Offset(w * 0.82, h * 0.30),
     ]) {
-      canvas.drawCircle(pt, 2.5, starPaint);
+      canvas.drawCircle(pt, 2.5, star);
     }
 
-    // Manta acolledora
-    canvas.drawRRect(
-      RRect.fromRectAndCorners(
-        Rect.fromLTWH(0, h * 0.68, w, h * 0.32),
-        topLeft: const Radius.circular(18),
-        topRight: const Radius.circular(18),
-      ),
-      Paint()..color = const Color(0xFF1E3A8A),
-    );
+    final floor = Paint()..color = const Color(0xFF5D7896);
+    canvas.drawRect(Rect.fromLTWH(0, h * 0.72, w, h * 0.28), floor);
 
-    // Silueta tranquila da gata Lúa durmindo
-    final catCenter = Offset(w * 0.56, h * 0.62);
-    final fur = Paint()..color = const Color(0xFF334155);
-    canvas.drawOval(
-      Rect.fromCenter(center: catCenter, width: 52, height: 34),
-      fur,
-    );
-    canvas.drawCircle(Offset(catCenter.dx - 20, catCenter.dy - 8), 14, fur);
+    final lua = Paint()..color = const Color(0xFFF3B34C);
+    final cx = w * (0.34 + pageIndex * 0.16);
+    final cy = h * 0.64;
+    canvas.drawCircle(Offset(cx, cy), 14, lua);
     final ear = Path()
-      ..moveTo(catCenter.dx - 28, catCenter.dy - 18)
-      ..lineTo(catCenter.dx - 24, catCenter.dy - 30)
-      ..lineTo(catCenter.dx - 14, catCenter.dy - 20)
+      ..moveTo(cx - 11, cy - 8)
+      ..lineTo(cx - 5, cy - 20)
+      ..lineTo(cx, cy - 11)
       ..close();
-    canvas.drawPath(ear, fur);
+    final earR = Path()
+      ..moveTo(cx + 11, cy - 8)
+      ..lineTo(cx + 5, cy - 20)
+      ..lineTo(cx, cy - 11)
+      ..close();
+    canvas.drawPath(ear, lua);
+    canvas.drawPath(earR, lua);
+
+    final eye = Paint()
+      ..color = const Color(0xFF1D2433)
+      ..strokeWidth = 2
+      ..style = PaintingStyle.stroke;
+    canvas.drawArc(
+      Rect.fromCenter(center: Offset(cx - 5, cy - 1), width: 6, height: 4),
+      0.1,
+      2.9,
+      false,
+      eye,
+    );
+    canvas.drawArc(
+      Rect.fromCenter(center: Offset(cx + 5, cy - 1), width: 6, height: 4),
+      0.1,
+      2.9,
+      false,
+      eye,
+    );
   }
 
   @override
-  bool shouldRepaint(_BedtimeLuaScenePainter oldDelegate) =>
+  bool shouldRepaint(covariant _BedtimeLuaScenePainter oldDelegate) =>
       oldDelegate.pageIndex != pageIndex;
 }

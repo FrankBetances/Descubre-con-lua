@@ -46,7 +46,7 @@ class DescubreConLuaApp extends StatefulWidget {
     this.premiosRepository,
     this.calendarioStore,
     this.audioService,
-    this.initialLanguage = AppLanguage.gl,
+    this.initialLanguage = AppLanguage.es,
   });
 
   @override

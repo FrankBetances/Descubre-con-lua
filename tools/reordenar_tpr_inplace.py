@@ -17,6 +17,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import importancia_tpr as imp
+
 RAIZ = Path(__file__).resolve().parent.parent
 TPR_DIR = RAIZ / "assets" / "content" / "tpr"
 MODELO_PATH = TPR_DIR / "modelo.json"
@@ -253,12 +255,21 @@ def comprobar() -> int:
                     if w["en"] != meta["en"]:
                         errores.append(f"{wid}: texto en cambió ({w['en']} != {meta['en']})")
 
-                    # Sin frases ni estructuras complejas en 0-2 ni 2-3
+                    # Sin frases multipalabra ni estructuras complejas en 0-2 ni 2-3, ni
+                    # expresiones de >2 palabras en prioritaria/frecuente de 0-3 (Paso 2.5)
                     if cid in ("curso_0_2", "curso_2_3"):
-                        if w.get("category") in ("phrase", "complex"):
-                            errores.append(f"{wid}: category={w.get('category')} prohibida en {cid}")
-                        if w.get("curriculum_block") == "functional_phrase":
-                            errores.append(f"{wid}: curriculum_block=functional_phrase prohibido en {cid}")
+                        n_toks_w = len(imp.tokens_en(w["en"]))
+                        if w.get("category") == "complex":
+                            errores.append(f"{wid}: category=complex prohibida en {cid}")
+                        if w.get("category") == "phrase" and n_toks_w > 1:
+                            errores.append(f"{wid}: frase multipalabra '{w['en']}' prohibida en {cid}")
+                        if w.get("curriculum_block") == "functional_phrase" and n_toks_w > 1:
+                            errores.append(f"{wid}: curriculum_block=functional_phrase multipalabra prohibido en {cid}")
+                        if n_toks_w > 2 and w.get("nivel") in ("prioritaria", "frecuente"):
+                            errores.append(
+                                f"{wid}: expresión de {n_toks_w} palabras '{w['en']}' "
+                                f"prohibida en {w.get('nivel')} de {cid}"
+                            )
 
                     # Campos añadidos obligatorios
                     nivel = w.get("nivel")
@@ -301,6 +312,24 @@ def comprobar() -> int:
         if faltan_pilares:
             errores.append(f"{cid}: faltan pilares STEAM {sorted(faltan_pilares)}")
 
+    # Gate Paso 2.5 (O-20261216-1): toda palabra del núcleo obligatorio 0-3
+    # que exista en el catálogo debe estar en curso_0_2 o curso_2_3 y nunca
+    # como complementaria.
+    por_en: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
+    for wid, meta in filas_csv.items():
+        por_en[meta["en"].strip().lower()].append(
+            (wid, meta["curso_destino"], meta["nivel"])
+        )
+    for palabra in imp.NUCLEO_OBLIGATORIO_0_3:
+        entradas = por_en.get(palabra)
+        if not entradas:
+            continue
+        for wid, c, n in entradas:
+            if c not in ("curso_0_2", "curso_2_3") or n == "complementaria":
+                errores.append(
+                    f"Paso 2.5: entrada {wid} ('{palabra}') en {c}/{n} (debe estar en curso_0_2/curso_2_3 y no complementaria)"
+                )
+
     if errores:
         for e in errores[:30]:
             print(f"FAIL: {e}", file=sys.stderr)
@@ -309,7 +338,8 @@ def comprobar() -> int:
 
     print(
         "OK: reordenar_tpr_inplace verificado (4000 huecos, 3945 distintas, "
-        "0 frases/complejas en 0-2 y 2-3, 5 pilares STEAM por curso, temas/STEAM/audios/láminas intactos)."
+        "0 frases/complejas ni >2 palabras en 0-2/2-3, núcleo 0-3 verificado, "
+        "5 pilares STEAM por curso, temas/STEAM/audios/láminas intactos)."
     )
     return 0
 

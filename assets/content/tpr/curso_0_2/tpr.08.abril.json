@@ -13,78 +13,6 @@
       },
       "palabras": [
         {
-          "id": "0_2.febreiro.s1.face-paint",
-          "en": "Face paint",
-          "gl": "Pintura de cara",
-          "es": "Pintura de cara",
-          "tprAction": {
-            "gl": "Pintar un punto na meixela",
-            "es": "Pintar un punto en la mejilla"
-          },
-          "category": "noun",
-          "lamina": "pal_face_paint",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 51.19,
-          "nivel": "frecuente",
-          "curriculum_order": 268
-        },
-        {
-          "id": "0_2.abril.s1.green-shoot",
-          "en": "Green shoot",
-          "gl": "Gromo",
-          "es": "Brote",
-          "tprAction": {
-            "gl": "Subir un dedo dende o puño",
-            "es": "Subir un dedo desde el puño"
-          },
-          "category": "noun",
-          "lamina": "semente",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 39.2,
-          "nivel": "frecuente",
-          "curriculum_order": 269
-        },
-        {
-          "id": "0_2.abril.s4.drum-fingers",
-          "en": "Drum fingers",
-          "gl": "Tamborilar",
-          "es": "Tamborilear",
-          "tprAction": {
-            "gl": "Tamborilar na mesa",
-            "es": "Tamborilear en la mesa"
-          },
-          "category": "verb",
-          "lamina": "pal_drum_fingers",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 50.1,
-          "nivel": "frecuente",
-          "curriculum_order": 270
-        },
-        {
-          "id": "0_2.abril.s2.watch-the-rain",
-          "en": "Watch the rain",
-          "gl": "Mirar a choiva",
-          "es": "Mirar la lluvia",
-          "tprAction": {
-            "gl": "Mirar pola fiestra co bebé",
-            "es": "Mirar por la ventana con el bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_watch_the_rain",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 41.19,
-          "nivel": "frecuente",
-          "curriculum_order": 271
-        },
-        {
           "id": "0_2.xaneiro.s2.baa",
           "en": "Baa",
           "gl": "Balar",
@@ -98,9 +26,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 27.42,
-          "nivel": "complementaria",
-          "curriculum_order": 272
+          "importancia": 26.61,
+          "nivel": "frecuente",
+          "curriculum_order": 110
         },
         {
           "id": "3_4.xaneiro.s3.beep",
@@ -116,27 +44,27 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 24.69,
-          "nivel": "complementaria",
-          "curriculum_order": 273
+          "importancia": 26.34,
+          "nivel": "frecuente",
+          "curriculum_order": 111
         },
         {
-          "id": "3_4.febreiro.s1.purr",
-          "en": "Purr",
-          "gl": "Ronronar",
-          "es": "Ronronear",
-          "category": "verb",
+          "id": "3_4.maio.s1.towel",
+          "en": "Towel",
+          "gl": "Toalla",
+          "es": "Toalla",
+          "category": "noun",
           "tprAction": {
-            "gl": "Fregar a meixela na man coma un gato contento",
-            "es": "Frotar la mejilla en la mano como un gato contento"
+            "gl": "Secar as mans cunha toalla imaxinaria",
+            "es": "Secarse las manos con una toalla imaginaria"
           },
-          "lamina": "pal_purr",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 22.14,
-          "nivel": "complementaria",
-          "curriculum_order": 274
+          "lamina": "toalla",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 53.43,
+          "nivel": "frecuente",
+          "curriculum_order": 112
         },
         {
           "id": "3_4.marzo.s4.rattle",
@@ -152,63 +80,63 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 18.62,
+          "importancia": 20.22,
           "nivel": "complementaria",
-          "curriculum_order": 275
+          "curriculum_order": 113
         },
         {
-          "id": "0_2.abril.s1.tulip",
-          "en": "Tulip",
-          "gl": "Tulipán",
-          "es": "Tulipán",
+          "id": "3_4.febreiro.s1.purr",
+          "en": "Purr",
+          "gl": "Ronronar",
+          "es": "Ronronear",
+          "category": "verb",
           "tprAction": {
-            "gl": "Abrir as mans coma un tulipán",
-            "es": "Abrir las manos como un tulipán"
+            "gl": "Fregar a meixela na man coma un gato contento",
+            "es": "Frotar la mejilla en la mano como un gato contento"
           },
-          "category": "noun",
-          "lamina": "pal_tulip",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 19.15,
-          "nivel": "complementaria",
-          "curriculum_order": 276
-        },
-        {
-          "id": "0_2.abril.s1.petal",
-          "en": "Petal",
-          "gl": "Pétalo",
-          "es": "Pétalo",
-          "tprAction": {
-            "gl": "Pasar un pétalo pola meixela",
-            "es": "Pasar un pétalo por la mejilla"
-          },
-          "category": "noun",
-          "lamina": "pal_petal",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 13.49,
-          "nivel": "complementaria",
-          "curriculum_order": 277
-        },
-        {
-          "id": "0_2.xaneiro.s1.whiskers",
-          "en": "Whiskers",
-          "gl": "Bigotes",
-          "es": "Bigotes",
-          "tprAction": {
-            "gl": "Debuxar bigotes na cara co dedo",
-            "es": "Dibujar bigotes en la cara con el dedo"
-          },
-          "category": "noun",
-          "lamina": "pal_whiskers",
+          "lamina": "pal_purr",
           "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 7.53,
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 17.72,
           "nivel": "complementaria",
-          "curriculum_order": 278
+          "curriculum_order": 114
+        },
+        {
+          "id": "2_3.outubro.s3.zoom",
+          "en": "Zoom",
+          "gl": "Ir a toda velocidade",
+          "es": "Ir a toda velocidad",
+          "tprAction": {
+            "gl": "Mover os brazos coma un coche rápido",
+            "es": "Mover los brazos como un coche rápido"
+          },
+          "category": "verb",
+          "lamina": "pal_zoom",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 12.17,
+          "nivel": "complementaria",
+          "curriculum_order": 115
+        },
+        {
+          "id": "2_3.xaneiro.s2.honk",
+          "en": "Honk",
+          "gl": "Tocar a bucina",
+          "es": "Pitar",
+          "tprAction": {
+            "gl": "Facer «mec mec»",
+            "es": "Hacer «mec mec»"
+          },
+          "category": "verb",
+          "lamina": "pal_honk",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 8.67,
+          "nivel": "complementaria",
+          "curriculum_order": 116
         }
       ]
     },
@@ -233,9 +161,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 39.59,
+          "importancia": 39.4,
           "nivel": "frecuente",
-          "curriculum_order": 279
+          "curriculum_order": 117
         },
         {
           "id": "3_4.abril.s3.buzz",
@@ -251,9 +179,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 34.65,
-          "nivel": "complementaria",
-          "curriculum_order": 280
+          "importancia": 35.49,
+          "nivel": "frecuente",
+          "curriculum_order": 118
         },
         {
           "id": "3_4.novembro.s1.crunch",
@@ -269,9 +197,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 28.31,
-          "nivel": "complementaria",
-          "curriculum_order": 281
+          "importancia": 27.33,
+          "nivel": "frecuente",
+          "curriculum_order": 119
         },
         {
           "id": "3_4.novembro.s3.sniff",
@@ -287,9 +215,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 20.03,
+          "importancia": 20.14,
           "nivel": "complementaria",
-          "curriculum_order": 282
+          "curriculum_order": 120
         },
         {
           "id": "0_2.xaneiro.s2.cluck",
@@ -305,63 +233,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 7.53,
+          "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 283
-        },
-        {
-          "id": "0_2.xaneiro.s3.robin",
-          "en": "Robin",
-          "gl": "Paporroibo",
-          "es": "Petirrojo",
-          "tprAction": {
-            "gl": "Sinalar o peito vermello",
-            "es": "Señalar el pecho rojo"
-          },
-          "category": "noun",
-          "lamina": "pal_robin",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 30.99,
-          "nivel": "complementaria",
-          "curriculum_order": 284
-        },
-        {
-          "id": "0_2.abril.s2.drizzle",
-          "en": "Drizzle",
-          "gl": "Orballo",
-          "es": "Llovizna",
-          "tprAction": {
-            "gl": "Mover os dedos coma pingas finas",
-            "es": "Mover los dedos como gotas finas"
-          },
-          "category": "noun",
-          "lamina": "choiva",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 19.46,
-          "nivel": "complementaria",
-          "curriculum_order": 285
-        },
-        {
-          "id": "0_2.abril.s2.dewdrop",
-          "en": "Dewdrop",
-          "gl": "Pinga de orballo",
-          "es": "Gota de rocío",
-          "tprAction": {
-            "gl": "Tocar a herba mollada",
-            "es": "Tocar la hierba mojada"
-          },
-          "category": "noun",
-          "lamina": "pal_dewdrop",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 286
+          "curriculum_order": 121
         }
       ]
     },
@@ -372,42 +246,6 @@
         "es": "Semillas que crecen"
       },
       "palabras": [
-        {
-          "id": "0_2.abril.s3.plant-pot",
-          "en": "Plant pot",
-          "gl": "Testo",
-          "es": "Maceta",
-          "tprAction": {
-            "gl": "Encher o vaso con terra",
-            "es": "Llenar la maceta con tierra"
-          },
-          "category": "noun",
-          "lamina": "pal_plant_pot",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 42.45,
-          "nivel": "frecuente",
-          "curriculum_order": 287
-        },
-        {
-          "id": "0_2.abril.s3.sprout-bag",
-          "en": "Seed bag",
-          "gl": "Bolsa de sementes",
-          "es": "Bolsa de semillas",
-          "tprAction": {
-            "gl": "Mirar a semente dentro da bolsa",
-            "es": "Mirar la semilla dentro de la bolsa"
-          },
-          "category": "noun",
-          "lamina": "pal_seed_bag",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 39.57,
-          "nivel": "frecuente",
-          "curriculum_order": 288
-        },
         {
           "id": "3_4.marzo.s4.hum",
           "en": "Hum",
@@ -422,9 +260,27 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 27.55,
+          "importancia": 25.74,
+          "nivel": "frecuente",
+          "curriculum_order": 122
+        },
+        {
+          "id": "0_2.decembro.s4.jingle",
+          "en": "Jingle",
+          "gl": "Tintinar",
+          "es": "Tintinear",
+          "tprAction": {
+            "gl": "Facer soar o cascabel",
+            "es": "Hacer sonar el cascabel"
+          },
+          "category": "verb",
+          "lamina": "pal_jingle",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 19.04,
           "nivel": "complementaria",
-          "curriculum_order": 289
+          "curriculum_order": 123
         },
         {
           "id": "0_2.xaneiro.s1.slurp",
@@ -440,63 +296,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 10.57,
+          "importancia": 12.17,
           "nivel": "complementaria",
-          "curriculum_order": 290
-        },
-        {
-          "id": "0_2.abril.s3.sunflower",
-          "en": "Sunflower",
-          "gl": "Xirasol",
-          "es": "Girasol",
-          "tprAction": {
-            "gl": "Xirar a cara coma un xirasol",
-            "es": "Girar la cara como un girasol"
-          },
-          "category": "noun",
-          "lamina": "pal_sunflower",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 22.58,
-          "nivel": "complementaria",
-          "curriculum_order": 291
-        },
-        {
-          "id": "0_2.decembro.s4.carol",
-          "en": "Carol",
-          "gl": "Panxoliña",
-          "es": "Villancico",
-          "tprAction": {
-            "gl": "Cantar unha panxoliña baixiño",
-            "es": "Cantar un villancico bajito"
-          },
-          "category": "noun",
-          "lamina": "pal_carol",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 10.57,
-          "nivel": "complementaria",
-          "curriculum_order": 292
-        },
-        {
-          "id": "0_2.maio.s2.squeaky-clean",
-          "en": "Squeaky clean",
-          "gl": "Limpísimo",
-          "es": "Limpísimo",
-          "tprAction": {
-            "gl": "Fregar a man ata que «chía»",
-            "es": "Frotar la mano hasta que «chirría»"
-          },
-          "category": "adjective",
-          "lamina": "pal_squeaky_clean",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 33.41,
-          "nivel": "complementaria",
-          "curriculum_order": 293
+          "curriculum_order": 124
         }
       ]
     },
@@ -507,60 +309,6 @@
         "es": "Dedos que bailan"
       },
       "palabras": [
-        {
-          "id": "0_2.abril.s4.finger-puppet",
-          "en": "Finger puppet",
-          "gl": "Monicreque de dedo",
-          "es": "Títere de dedo",
-          "tprAction": {
-            "gl": "Mover un monicreque no dedo",
-            "es": "Mover un títere en el dedo"
-          },
-          "category": "noun",
-          "lamina": "pal_finger_puppet",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 48.96,
-          "nivel": "frecuente",
-          "curriculum_order": 294
-        },
-        {
-          "id": "0_2.abril.s3.root",
-          "en": "Root",
-          "gl": "Raíz",
-          "es": "Raíz",
-          "tprAction": {
-            "gl": "Baixar os dedos coma raíces",
-            "es": "Bajar los dedos como raíces"
-          },
-          "category": "noun",
-          "lamina": "pal_root",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 40.16,
-          "nivel": "frecuente",
-          "curriculum_order": 295
-        },
-        {
-          "id": "0_2.abril.s4.wave-fingers",
-          "en": "Wave fingers",
-          "gl": "Mover os dedos",
-          "es": "Mover los dedos",
-          "tprAction": {
-            "gl": "Mover os dedos coma herba",
-            "es": "Mover los dedos como hierba"
-          },
-          "category": "verb",
-          "lamina": "pal_wave_fingers",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 50.45,
-          "nivel": "frecuente",
-          "curriculum_order": 296
-        },
         {
           "id": "0_2.abril.s2.pitter-patter",
           "en": "Pitter-patter",
@@ -575,9 +323,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 30.27,
-          "nivel": "complementaria",
-          "curriculum_order": 297
+          "importancia": 33.22,
+          "nivel": "frecuente",
+          "curriculum_order": 125
         },
         {
           "id": "0_2.novembro.s2.rustle",
@@ -593,45 +341,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 7.53,
+          "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 298
-        },
-        {
-          "id": "0_2.abril.s4.glove-puppet",
-          "en": "Glove puppet",
-          "gl": "Monicreque de luva",
-          "es": "Títere de guante",
-          "tprAction": {
-            "gl": "Facer falar ao monicreque",
-            "es": "Hacer hablar al títere"
-          },
-          "category": "noun",
-          "lamina": "pal_glove_puppet",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 21.23,
-          "nivel": "complementaria",
-          "curriculum_order": 299
-        },
-        {
-          "id": "0_2.abril.s4.knuckles",
-          "en": "Knuckles",
-          "gl": "Artellos",
-          "es": "Nudillos",
-          "tprAction": {
-            "gl": "Bater amodo cos artellos",
-            "es": "Golpear despacio con los nudillos"
-          },
-          "category": "noun",
-          "lamina": "pal_knuckles",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.93,
-          "nivel": "complementaria",
-          "curriculum_order": 300
+          "curriculum_order": 126
         }
       ]
     }

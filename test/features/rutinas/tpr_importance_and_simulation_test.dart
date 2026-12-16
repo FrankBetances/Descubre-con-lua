@@ -99,16 +99,29 @@ void main() {
             var lastRank = -1;
             for (final w in s.palabras) {
               if (c.id == 'curso_0_2' || c.id == 'curso_2_3') {
+                final wordTokens =
+                    RegExp(r'[a-z]+').allMatches(w.en.toLowerCase()).length;
                 expect(
                   w.category,
-                  isNot(anyOf('phrase', 'complex')),
-                  reason: '${w.id} (${w.category}) prohibida en ${c.id}',
+                  isNot('complex'),
+                  reason: '${w.id} (complex) prohibida en ${c.id}',
                 );
-                expect(
-                  w.curriculumBlock,
-                  isNot('functional_phrase'),
-                  reason: '${w.id} functional_phrase prohibido en ${c.id}',
-                );
+                if (w.category == 'phrase') {
+                  expect(
+                    wordTokens,
+                    lessThanOrEqualTo(1),
+                    reason:
+                        '${w.id} (${w.en}) frase multipalabra prohibida en ${c.id}',
+                  );
+                }
+                if (w.nivel == 'prioritaria' || w.nivel == 'frecuente') {
+                  expect(
+                    wordTokens,
+                    lessThanOrEqualTo(2),
+                    reason:
+                        '${w.id} (${w.en}) >2 palabras prohibida en ${w.nivel} de ${c.id}',
+                  );
+                }
               }
 
               expect(

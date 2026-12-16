@@ -242,13 +242,27 @@ def reto(curso, uid, fase, frase, prev, sig, mans):
 
 def banco():
     """id → pieza, del banco de los cinco cursos y del registro de frases."""
-    b = {}
+    mes_nomes = {
+        "setembro": 1, "outubro": 2, "novembro": 3, "decembro": 4,
+        "xaneiro": 5, "febreiro": 6, "marzo": 7, "abril": 8,
+        "maio": 9, "xuno": 10,
+    }
+    tpr_items = []
     for f in sorted((C / "tpr").glob("curso_*/tpr.*.json")):
         for sem in json.loads(f.read_text())["semanas"]:
             for p in sem["palabras"]:
-                b[p["id"]] = {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
-                              "que": p.get("category") or "palabra",
-                              "xesto": p.get("tprAction")}
+                parts = p["id"].split(".")
+                if len(parts) >= 3 and parts[1] in mes_nomes and parts[2].startswith("s"):
+                    key = (parts[0], mes_nomes[parts[1]], int(parts[2][1:]), p["id"])
+                else:
+                    key = (f.parent.name, int(f.name.split(".")[1]), sem["semana"], p["id"])
+                tpr_items.append((key, p))
+    tpr_items.sort(key=lambda item: item[0])
+    b = {}
+    for _, p in tpr_items:
+        b[p["id"]] = {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
+                      "que": p.get("category") or "palabra",
+                      "xesto": p.get("tprAction")}
     for fr in json.loads((C / "registro" / "frases.json").read_text())["frases"]:
         b[fr["id"]] = {"en": fr["en"], "que": "orde" if fr.get("tipo") == "orde"
                        else ("estructura" if fr.get("tipo") == "estructura" else "formula"),
@@ -259,26 +273,15 @@ def banco():
 def banco_por_semana():
     """curso → (n.º de mes, semana) → palabras del banco del curso, en su
     orden: lo que la edad trae para esa semana, con significado y gesto."""
-    import csv as _csv
-    # Si existe la clasificación TPR (O-20261215-1), indexamos por su origen para
-    # mantener sincronizadas las lecciones con los cuentos semanales y sus voces.
-    origen_por_id = {}
-    csv_path = C.parent.parent / "tools" / "tpr_clasificacion.csv"
-    if csv_path.exists():
-        mes_nomes = {
-            "setembro": 1, "outubro": 2, "novembro": 3, "decembro": 4,
-            "xaneiro": 5, "febreiro": 6, "marzo": 7, "abril": 8,
-            "maio": 9, "xuno": 10,
-        }
-        with csv_path.open(encoding="utf-8", newline="") as cf:
-            for row in _csv.DictReader(cf):
-                parts = row["id"].split(".")
-                if len(parts) >= 3 and parts[1] in mes_nomes and parts[2].startswith("s"):
-                    origen_por_id[row["id"]] = (
-                        row["curso_origen"],
-                        mes_nomes[parts[1]],
-                        int(parts[2][1:]),
-                    )
+    # Indexamos por el prefijo inmutable del id (<curso>.<mes>.s<n>.*) para
+    # mantener sincronizadas las lecciones con los cuentos semanales y sus voces
+    # independientemente de la reordenación por edad de assets/content/tpr/.
+    mes_nomes = {
+        "setembro": 1, "outubro": 2, "novembro": 3, "decembro": 4,
+        "xaneiro": 5, "febreiro": 6, "marzo": 7, "abril": 8,
+        "maio": 9, "xuno": 10,
+    }
+    cursos_validos = {"0_2", "2_3", "3_4", "4_5", "5_6"}
     # Orden estable de piezas ya publicadas en leccions.json (para no regenerar
     # locuciones ni romper voice-corpus.json tras reordenar assets/content/tpr/).
     orden_publicado = {}
@@ -303,9 +306,20 @@ def banco_por_semana():
         n_mes = int(f.name.split(".")[1])
         for sem in j["semanas"]:
             for p in sem["palabras"]:
-                curso_k, mes_k, sem_k = origen_por_id.get(
-                    p["id"], (f.parent.name, n_mes, sem["semana"])
-                )
+                parts = p["id"].split(".")
+                if (
+                    len(parts) >= 3
+                    and parts[0] in cursos_validos
+                    and parts[1] in mes_nomes
+                    and parts[2].startswith("s")
+                ):
+                    curso_k, mes_k, sem_k = (
+                        f"curso_{parts[0]}",
+                        mes_nomes[parts[1]],
+                        int(parts[2][1:]),
+                    )
+                else:
+                    curso_k, mes_k, sem_k = (f.parent.name, n_mes, sem["semana"])
                 saida.setdefault(curso_k, {}).setdefault((mes_k, sem_k), []).append(
                     {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
                      "que": p.get("category") or "palabra", "xesto": p.get("tprAction")}

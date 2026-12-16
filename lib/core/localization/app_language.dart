@@ -56,19 +56,18 @@ enum AppLanguage {
     }
   }
 
-  /// La lengua de interfaz que corresponde a un código ISO. Por defecto, galego.
+  /// La lengua de interfaz que corresponde a un código ISO. Por defecto, español
+  /// (O-20261216-1, piloto en República Dominicana); el gallego sigue disponible
+  /// siempre que se elija `gl` o desde el selector de idioma.
   ///
-  /// **Nunca devuelve `en`**, ni para un aparato en inglés. Esto elige lo que se
-  /// LEE, y no hay pantallas en inglés: un móvil configurado en inglés abre la
-  /// app en galego, como cualquier otro que no esté en castellano. El inglés se
-  /// pide siempre a mano, y solo para sonar.
+  /// **Nunca devuelve `en`**, ni para un aparato en inglés.
   static AppLanguage fromCode(String? code) {
-    if (code == null) return AppLanguage.gl;
+    if (code == null) return AppLanguage.es;
     final normalized = code.trim().toLowerCase();
-    if (normalized.startsWith('es')) {
-      return AppLanguage.es;
+    if (normalized.startsWith('gl')) {
+      return AppLanguage.gl;
     }
-    return AppLanguage.gl;
+    return AppLanguage.es;
   }
 
   /// Alterna entre las dos lenguas de la escuela. Desde `en` —que nunca es la

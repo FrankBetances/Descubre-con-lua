@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/brand/app_build_info.dart';
 import '../../core/brand/logo_institucional.dart';
 import '../../core/brand/lua_pixel.dart';
 import '../../core/localization/app_language.dart';
@@ -218,6 +219,16 @@ class _CreditsScreenState extends State<CreditsScreen> {
                     'Descubre con Lúa',
                     textAlign: TextAlign.center,
                     style: text.headlineSmall?.copyWith(color: AppTheme.dark),
+                  ),
+                  const SizedBox(height: AppTheme.spaceXs),
+                  Text(
+                    AppBuildInfo.summary(currentLanguage),
+                    key: const Key('app_build_info_line'),
+                    textAlign: TextAlign.center,
+                    style: text.bodySmall?.copyWith(
+                      color: AppTheme.dark,
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
                   const SizedBox(height: AppTheme.spaceXl),
                   _Kicker(_madeBy.resolve(currentLanguage)),

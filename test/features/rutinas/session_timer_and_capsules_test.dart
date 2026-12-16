@@ -9,9 +9,6 @@ import 'package:descubre_con_lua/core/widgets/boton_atras.dart';
 import 'package:descubre_con_lua/core/widgets/session_countdown_timer.dart';
 import 'package:descubre_con_lua/data/models/phonetic_viseme_lexicon.dart';
 import 'package:descubre_con_lua/features/rutinas/widgets/daily_micro_capsules_planner.dart';
-import 'package:descubre_con_lua/features/rutinas/widgets/opposite_comparison_card.dart';
-import 'package:descubre_con_lua/features/rutinas/widgets/semantic_three_choice_challenge.dart';
-import 'package:descubre_con_lua/features/rutinas/widgets/tpr_microgame_card.dart';
 import 'package:descubre_con_lua/features/rutinas/widgets/visual_ability_rating_scale.dart';
 
 void main() {
@@ -155,22 +152,14 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      // Cápsula 1: TPR / Opuestos
+      // Cápsula 1: Sesión guiada de 5 min (Saludo + STEAM del mes + pasos)
       await tester.tap(find.byKey(const Key('hoxe_capsula_1_tpr')));
       await tester.pumpAndSettle();
-      expect(find.byType(TprMicrogameCard), findsOneWidget);
-
-      await tester.tap(find.byKey(const Key('tpr_tab_light')));
-      await tester.pumpAndSettle();
-      expect(find.byKey(const Key('tpr_light_toggle')), findsOneWidget);
-
-      await tester.tap(find.byKey(const Key('tpr_tab_opposites')));
-      await tester.pumpAndSettle();
-      expect(find.byType(OppositeComparisonCard), findsWidgets);
-
-      await tester.tap(find.byKey(const Key('tpr_tab_tiptoe')));
-      await tester.pumpAndSettle();
-      expect(find.textContaining('tiptoe, tiptoe...'), findsWidgets);
+      expect(find.byKey(const Key('step_greeting_steam')), findsOneWidget);
+      expect(
+        find.byKey(const Key('session_step_next'), skipOffstage: false),
+        findsOneWidget,
+      );
 
       // Pechar sesión e valorar desde o botón inferior
       Finder sessionScroll() => find.descendant(
@@ -207,27 +196,18 @@ void main() {
       await tester.tap(find.byKey(const Key('capsule_rating_done')));
       await tester.pumpAndSettle();
 
-      // Cápsula 2: Rutina cotidiana
+      // Cápsula 2: Rutina cotidiana guiada
       await tester.tap(find.byKey(const Key('hoxe_capsula_2_rutina')));
       await tester.pumpAndSettle();
-      expect(find.byType(SemanticThreeChoiceChallenge), findsWidgets);
+      expect(find.byKey(const Key('step_greeting_steam')), findsOneWidget);
       await tester.tap(find.byType(BotonAtras));
       await tester.pumpAndSettle();
 
-      // Cápsula 3: Cuento antes de dormir coas palabras do día
+      // Cápsula 3: Conto do día guiado coas palabras activas
       await tester.tap(find.byKey(const Key('hoxe_capsula_3_conto')));
       await tester.pumpAndSettle();
-      expect(find.byKey(const Key('bedtime_story_text')), findsOneWidget);
+      expect(find.byKey(const Key('step_greeting_steam')), findsOneWidget);
       expect(find.textContaining('tiptoe'), findsWidgets);
-
-      await scrollIntoView(find.byKey(const Key('bedtime_next')));
-      await tester.tap(find.byKey(const Key('bedtime_next')));
-      await tester.pumpAndSettle();
-      expect(find.textContaining('spoon'), findsWidgets);
-
-      await scrollIntoView(find.byKey(const Key('bedtime_prev')));
-      await tester.tap(find.byKey(const Key('bedtime_prev')));
-      await tester.pumpAndSettle();
     });
   });
 }

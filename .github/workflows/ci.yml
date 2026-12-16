@@ -288,7 +288,7 @@ jobs:
       # puede subir a ningún sitio, así que solo sería un fichero que engaña.
       - name: Compilar el AAB firmado
         if: env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')
-        run: flutter build appbundle --release --build-number=${{ github.run_number }}
+        run: flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
 
       # `retention-days` recorta la retención del repositorio SOLO hacia abajo.
       # El AAB se sube a Play Console el mismo día que se compila.
@@ -344,7 +344,7 @@ jobs:
           set -euo pipefail
           aab=build/app/outputs/bundle/release/app-release.aab
           if [ ! -f "$aab" ]; then
-            flutter build appbundle --release --build-number=${{ github.run_number }}
+            flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
           fi
           curl -fsSL --connect-timeout 20 --max-time 180 \
             --retry 5 --retry-delay 5 --retry-all-errors \

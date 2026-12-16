@@ -13,111 +13,130 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s2.baby-spoon",
-          "en": "Baby spoon",
-          "gl": "Culleriña",
-          "es": "Cucharita",
-          "tprAction": {
-            "gl": "Achegar a culleriña á boca",
-            "es": "Acercar la cucharita a la boca"
-          },
+          "id": "3_4.setembro.s2.box",
+          "en": "Box",
+          "gl": "Caixa",
+          "es": "Caja",
           "category": "noun",
-          "lamina": "pal_baby_spoon",
+          "tprAction": {
+            "gl": "Debuxar unha caixa no aire e abrir a tapa",
+            "es": "Dibujar una caja en el aire y abrir la tapa"
+          },
+          "lamina": "pal_box",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 68.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 46
+        },
+        {
+          "id": "3_4.setembro.s2.window",
+          "en": "Window",
+          "gl": "Fiestra",
+          "es": "Ventana",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar un cadrado no aire e mirar a través",
+            "es": "Dibujar un cuadrado en el aire y mirar a través"
+          },
+          "lamina": "pal_window",
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 56.85,
+          "importancia": 60.67,
           "nivel": "prioritaria",
-          "curriculum_order": 94
+          "curriculum_order": 47
         },
         {
-          "id": "0_2.marzo.s2.soft-and-sweet",
-          "en": "Soft and sweet",
-          "gl": "Brando e doce",
-          "es": "Blando y dulce",
+          "id": "3_4.setembro.s1.door",
+          "en": "Door",
+          "gl": "Porta",
+          "es": "Puerta",
+          "category": "noun",
           "tprAction": {
-            "gl": "Esmagar un anaco de pera",
-            "es": "Chafar un trozo de pera"
+            "gl": "Abrir e pechar unha porta imaxinaria",
+            "es": "Abrir y cerrar una puerta imaginaria"
           },
+          "lamina": "pal_door",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 58.79,
+          "nivel": "prioritaria",
+          "curriculum_order": 48
+        },
+        {
+          "id": "3_4.maio.s3.spoon",
+          "en": "Spoon",
+          "gl": "Culler",
+          "es": "Cuchara",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Suxeitar unha culler imaxinaria e amosala",
+            "es": "Sostener una cuchara imaginaria y enseñarla"
+          },
+          "lamina": "pal_pal_spoon",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 58.3,
+          "nivel": "prioritaria",
+          "curriculum_order": 49
+        },
+        {
+          "id": "3_4.setembro.s3.soft",
+          "en": "Soft",
+          "gl": "Suave",
+          "es": "Suave",
           "category": "adjective",
+          "tprAction": {
+            "gl": "Acariñar o propio brazo moi amodo",
+            "es": "Acariciarse el brazo muy despacio"
+          },
+          "lamina": "pal_soft",
           "steam_pillar": "engineering",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 52.44,
+          "importancia": 72.36,
           "nivel": "prioritaria",
-          "curriculum_order": 95
+          "curriculum_order": 50
         },
         {
-          "id": "0_2.novembro.s1.cotton",
-          "en": "Cotton",
-          "gl": "Algodón",
-          "es": "Algodón",
-          "tprAction": {
-            "gl": "Pasar un algodón pola meixela",
-            "es": "Pasar un algodón por la mejilla"
-          },
+          "id": "3_4.abril.s4.stone",
+          "en": "Stone",
+          "gl": "Pedra",
+          "es": "Piedra",
           "category": "noun",
-          "lamina": "pal_cotton",
-          "steam_pillar": "core_language",
+          "tprAction": {
+            "gl": "Coller unha pedra imaxinaria e pousala amodo",
+            "es": "Coger una piedra imaginaria y dejarla despacio"
+          },
+          "lamina": "vigo_nat_118",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 28.54,
-          "nivel": "complementaria",
-          "curriculum_order": 96
+          "semantic_field": "nature_matter",
+          "importancia": 55.2,
+          "nivel": "frecuente",
+          "curriculum_order": 51
         },
         {
-          "id": "0_2.novembro.s1.chestnut-shell",
-          "en": "Chestnut husk",
-          "gl": "Ourizo",
-          "es": "Erizo de castaña",
-          "tprAction": {
-            "gl": "Amosar o ourizo sen tocalo",
-            "es": "Enseñar el erizo sin tocarlo"
-          },
+          "id": "3_4.setembro.s1.chair",
+          "en": "Chair",
+          "gl": "Cadeira",
+          "es": "Silla",
           "category": "noun",
-          "lamina": "pal_chestnut_husk",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 8.74,
-          "nivel": "complementaria",
-          "curriculum_order": 97
-        },
-        {
-          "id": "0_2.novembro.s1.moss",
-          "en": "Moss",
-          "gl": "Musgo",
-          "es": "Musgo",
           "tprAction": {
-            "gl": "Acariñar o musgo co bebé",
-            "es": "Acariciar el musgo con el bebé"
+            "gl": "Tocar a cadeira e sentar nela amodo",
+            "es": "Tocar la silla y sentarse en ella despacio"
           },
-          "category": "noun",
-          "lamina": "pal_moss",
-          "steam_pillar": "core_language",
+          "lamina": "pal_chair",
+          "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 98
-        },
-        {
-          "id": "0_2.novembro.s1.twig",
-          "en": "Twig",
-          "gl": "Ramiña",
-          "es": "Ramita",
-          "tprAction": {
-            "gl": "Dar unha ramiña pequena",
-            "es": "Dar una ramita pequeña"
-          },
-          "category": "noun",
-          "lamina": "pal_twig",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 99
+          "semantic_field": "food_table",
+          "importancia": 49.06,
+          "nivel": "frecuente",
+          "curriculum_order": 52
         }
       ]
     },
@@ -129,130 +148,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.novembro.s2.autumn-walk",
-          "en": "Autumn walk",
-          "gl": "Paseo de outono",
-          "es": "Paseo de otoño",
-          "tprAction": {
-            "gl": "Pasear co bebé entre follas",
-            "es": "Pasear con el bebé entre hojas"
-          },
+          "id": "3_4.novembro.s2.basket",
+          "en": "Basket",
+          "gl": "Cesto",
+          "es": "Cesta",
           "category": "noun",
-          "lamina": "pal_autumn_walk",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 46.89,
-          "nivel": "frecuente",
-          "curriculum_order": 100
-        },
-        {
-          "id": "0_2.abril.s2.window-pane",
-          "en": "Window pane",
-          "gl": "Cristal",
-          "es": "Cristal",
           "tprAction": {
-            "gl": "Seguir unha pinga no cristal",
-            "es": "Seguir una gota en el cristal"
+            "gl": "Facer un cesto cos brazos diante do corpo",
+            "es": "Hacer una cesta con los brazos delante del cuerpo"
           },
-          "category": "noun",
-          "lamina": "vocab_51",
+          "lamina": "pal_pal_basket",
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 41.66,
+          "semantic_field": "building_objects",
+          "importancia": 42.26,
           "nivel": "frecuente",
-          "curriculum_order": 101
-        },
-        {
-          "id": "0_2.novembro.s2.leaf-pile",
-          "en": "Leaf pile",
-          "gl": "Morea de follas",
-          "es": "Montón de hojas",
-          "tprAction": {
-            "gl": "Facer unha morea de follas",
-            "es": "Hacer un montón de hojas"
-          },
-          "category": "noun",
-          "lamina": "pal_leaf_pile",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 40.53,
-          "nivel": "frecuente",
-          "curriculum_order": 102
-        },
-        {
-          "id": "0_2.outubro.s1.eyebrows",
-          "en": "Eyebrows",
-          "gl": "Cellas",
-          "es": "Cejas",
-          "tprAction": {
-            "gl": "Pasar o dedo polas cellas",
-            "es": "Pasar el dedo por las cejas"
-          },
-          "category": "noun",
-          "lamina": "pal_eyebrows",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 103
-        },
-        {
-          "id": "0_2.novembro.s2.rake",
-          "en": "Rake",
-          "gl": "Angazo",
-          "es": "Rastrillo",
-          "tprAction": {
-            "gl": "Pasar un angazo de xoguete",
-            "es": "Pasar un rastrillo de juguete"
-          },
-          "category": "noun",
-          "lamina": "pal_rake",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 104
-        },
-        {
-          "id": "0_2.novembro.s2.wheelbarrow",
-          "en": "Wheelbarrow",
-          "gl": "Carretilla",
-          "es": "Carretilla",
-          "tprAction": {
-            "gl": "Empurrar a carretilla con follas",
-            "es": "Empujar la carretilla con hojas"
-          },
-          "category": "noun",
-          "lamina": "pal_wheelbarrow",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 105
-        },
-        {
-          "id": "0_2.novembro.s1.bumpy-walnut",
-          "en": "Bumpy walnut",
-          "gl": "Noz rugosa",
-          "es": "Nuez rugosa",
-          "tprAction": {
-            "gl": "Rodar unha noz entre as mans",
-            "es": "Rodar una nuez entre las manos"
-          },
-          "category": "adjective",
-          "lamina": "pal_bumpy_walnut",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 9.73,
-          "nivel": "complementaria",
-          "curriculum_order": 106
+          "curriculum_order": 53
         }
       ]
     },
@@ -262,98 +173,7 @@
         "gl": "Magosto pequeno",
         "es": "Magosto pequeño"
       },
-      "palabras": [
-        {
-          "id": "0_2.decembro.s4.shiny-paper",
-          "en": "Shiny paper",
-          "gl": "Papel brillante",
-          "es": "Papel brillante",
-          "tprAction": {
-            "gl": "Facer soar o papel brillante",
-            "es": "Hacer sonar el papel brillante"
-          },
-          "category": "adjective",
-          "lamina": "pal_shiny_paper",
-          "steam_pillar": "engineering",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 43.26,
-          "nivel": "frecuente",
-          "curriculum_order": 107
-        },
-        {
-          "id": "0_2.maio.s4.ceiling",
-          "en": "Ceiling",
-          "gl": "Teito",
-          "es": "Techo",
-          "tprAction": {
-            "gl": "Sinalar o teito",
-            "es": "Señalar el techo"
-          },
-          "category": "noun",
-          "lamina": "pal_ceiling",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 29.55,
-          "nivel": "complementaria",
-          "curriculum_order": 108
-        },
-        {
-          "id": "0_2.novembro.s3.sweet-potato",
-          "en": "Sweet potato",
-          "gl": "Pataca doce",
-          "es": "Boniato",
-          "tprAction": {
-            "gl": "Tocar a pataca doce morna",
-            "es": "Tocar el boniato templado"
-          },
-          "category": "noun",
-          "lamina": "pal_sweet_potato",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 19.59,
-          "nivel": "complementaria",
-          "curriculum_order": 109
-        },
-        {
-          "id": "0_2.novembro.s3.crumbs",
-          "en": "Crumbs",
-          "gl": "Migallas",
-          "es": "Migas",
-          "tprAction": {
-            "gl": "Recoller as migas cos dedos",
-            "es": "Recoger las migas con los dedos"
-          },
-          "category": "noun",
-          "lamina": "pal_crumbs",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 110
-        },
-        {
-          "id": "0_2.novembro.s3.songbird",
-          "en": "Songbird",
-          "gl": "Paxaro cantor",
-          "es": "Pájaro cantor",
-          "tprAction": {
-            "gl": "Asubiar coma un paxaro",
-            "es": "Silbar como un pájaro"
-          },
-          "category": "noun",
-          "lamina": "pal_songbird",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 111
-        }
-      ]
+      "palabras": []
     },
     {
       "semana": 4,
@@ -361,98 +181,7 @@
         "gl": "Mans que exploran",
         "es": "Manos que exploran"
       },
-      "palabras": [
-        {
-          "id": "0_2.novembro.s4.wooden-spoon",
-          "en": "Wooden spoon",
-          "gl": "Culler de madeira",
-          "es": "Cuchara de madera",
-          "tprAction": {
-            "gl": "Bater a culler de madeira nunha pota",
-            "es": "Golpear la cuchara de madera en una olla"
-          },
-          "category": "noun",
-          "lamina": "pal_wooden_spoon",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 40.85,
-          "nivel": "frecuente",
-          "curriculum_order": 112
-        },
-        {
-          "id": "0_2.xuno.s4.press-hands",
-          "en": "Press hands",
-          "gl": "Premer as mans",
-          "es": "Presionar las manos",
-          "tprAction": {
-            "gl": "Premer a man no papel",
-            "es": "Presionar la mano en el papel"
-          },
-          "category": "verb",
-          "lamina": "pal_press_hands",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 43.04,
-          "nivel": "frecuente",
-          "curriculum_order": 113
-        },
-        {
-          "id": "0_2.novembro.s4.silk-scarf",
-          "en": "Silk scarf",
-          "gl": "Pano de seda",
-          "es": "Pañuelo de seda",
-          "tprAction": {
-            "gl": "Deixar caer o pano sobre a man",
-            "es": "Dejar caer el pañuelo sobre la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_silk_scarf",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 27.61,
-          "nivel": "complementaria",
-          "curriculum_order": 114
-        },
-        {
-          "id": "0_2.novembro.s4.sensory-bag",
-          "en": "Sensory bag",
-          "gl": "Bolsa sensorial",
-          "es": "Bolsa sensorial",
-          "tprAction": {
-            "gl": "Premer a bolsa sensorial",
-            "es": "Apretar la bolsa sensorial"
-          },
-          "category": "noun",
-          "lamina": "pal_sensory_bag",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 23.92,
-          "nivel": "complementaria",
-          "curriculum_order": 115
-        },
-        {
-          "id": "0_2.novembro.s4.jelly",
-          "en": "Jelly",
-          "gl": "Xelatina",
-          "es": "Gelatina",
-          "tprAction": {
-            "gl": "Tocar a xelatina que treme",
-            "es": "Tocar la gelatina que tiembla"
-          },
-          "category": "noun",
-          "lamina": "pal_jelly",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 10.57,
-          "nivel": "complementaria",
-          "curriculum_order": 116
-        }
-      ]
+      "palabras": []
     }
   ]
 }

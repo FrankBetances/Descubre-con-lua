@@ -13,22 +13,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s1.red-ball",
-          "en": "Red ball",
-          "gl": "Pelota vermella",
-          "es": "Pelota roja",
+          "id": "2_3.abril.s3.library",
+          "en": "Book",
+          "gl": "Libro",
+          "es": "Libro",
           "tprAction": {
-            "gl": "Rodar a pelota vermella",
-            "es": "Rodar la pelota roja"
+            "gl": "Sinala ou colle o que nomeas: libro.",
+            "es": "Señala o coge lo que nombras: libro."
           },
           "category": "noun",
-          "lamina": "pal_red_ball",
+          "lamina": "pal_book",
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 66.68,
+          "semantic_field": "music_art",
+          "importancia": 68.28,
           "nivel": "prioritaria",
-          "curriculum_order": 47
+          "curriculum_order": 23
         },
         {
           "id": "3_4.outubro.s1.clap",
@@ -46,7 +46,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 48.25,
           "nivel": "frecuente",
-          "curriculum_order": 48
+          "curriculum_order": 24
         },
         {
           "id": "3_4.febreiro.s3.roar",
@@ -62,9 +62,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 41.15,
+          "importancia": 39.92,
           "nivel": "frecuente",
-          "curriculum_order": 49
+          "curriculum_order": 25
         },
         {
           "id": "3_4.decembro.s3.yawn",
@@ -80,9 +80,27 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 32.91,
+          "importancia": 31.87,
+          "nivel": "frecuente",
+          "curriculum_order": 26
+        },
+        {
+          "id": "2_3.maio.s2.swish",
+          "en": "Swish",
+          "gl": "Enxaugar",
+          "es": "Enjuagar",
+          "tprAction": {
+            "gl": "Mover a auga na boca",
+            "es": "Mover el agua en la boca"
+          },
+          "category": "verb",
+          "lamina": "pal_swish",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 16.51,
           "nivel": "complementaria",
-          "curriculum_order": 50
+          "curriculum_order": 27
         },
         {
           "id": "0_2.xaneiro.s2.chomp",
@@ -98,153 +116,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 7.53,
+          "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 51
-        },
-        {
-          "id": "0_2.xuno.s1.salty-air",
-          "en": "Salty air",
-          "gl": "Aire do mar",
-          "es": "Aire del mar",
-          "tprAction": {
-            "gl": "Inspirar polo nariz",
-            "es": "Inspirar por la nariz"
-          },
-          "category": "noun",
-          "lamina": "pal_salty_air",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 35.16,
-          "nivel": "complementaria",
-          "curriculum_order": 52
-        },
-        {
-          "id": "0_2.febreiro.s4.egg-shaker",
-          "en": "Egg shaker",
-          "gl": "Ovo sonoro",
-          "es": "Huevo sonoro",
-          "tprAction": {
-            "gl": "Axitar o ovo sonoro preto da orella",
-            "es": "Agitar el huevo sonoro cerca de la oreja"
-          },
-          "category": "noun",
-          "lamina": "pal_egg_shaker",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 33.85,
-          "nivel": "complementaria",
-          "curriculum_order": 53
-        },
-        {
-          "id": "0_2.outubro.s1.palm",
-          "en": "Palm",
-          "gl": "Palma",
-          "es": "Palma",
-          "tprAction": {
-            "gl": "Facer cóxegas na palma da man",
-            "es": "Hacer cosquillas en la palma de la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_palm",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.7,
-          "nivel": "complementaria",
-          "curriculum_order": 54
-        },
-        {
-          "id": "0_2.novembro.s4.rattle-toy",
-          "en": "Rattle toy",
-          "gl": "Xoguete sonoro",
-          "es": "Juguete sonoro",
-          "tprAction": {
-            "gl": "Axitar o xoguete preto da orella",
-            "es": "Agitar el juguete cerca de la oreja"
-          },
-          "category": "noun",
-          "lamina": "pal_rattle_toy",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 27.0,
-          "nivel": "complementaria",
-          "curriculum_order": 55
-        },
-        {
-          "id": "0_2.outubro.s1.forehead",
-          "en": "Forehead",
-          "gl": "Fronte",
-          "es": "Frente",
-          "tprAction": {
-            "gl": "Bicar a fronte do bebé",
-            "es": "Besar la frente del bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_forehead",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.19,
-          "nivel": "complementaria",
-          "curriculum_order": 56
-        },
-        {
-          "id": "0_2.outubro.s1.wrist",
-          "en": "Wrist",
-          "gl": "Boneca",
-          "es": "Muñeca",
-          "tprAction": {
-            "gl": "Rodear a boneca cos dedos",
-            "es": "Rodear la muñeca con los dedos"
-          },
-          "category": "noun",
-          "lamina": "pal_wrist",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 21.41,
-          "nivel": "complementaria",
-          "curriculum_order": 57
-        },
-        {
-          "id": "0_2.novembro.s4.dough",
-          "en": "Dough",
-          "gl": "Masa",
-          "es": "Masa",
-          "tprAction": {
-            "gl": "Esmagar a masa coa palma",
-            "es": "Aplastar la masa con la palma"
-          },
-          "category": "noun",
-          "lamina": "pal_dough",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 12.5,
-          "nivel": "complementaria",
-          "curriculum_order": 58
-        },
-        {
-          "id": "0_2.outubro.s3.fingertip",
-          "en": "Fingertip",
-          "gl": "Punta do dedo",
-          "es": "Punta del dedo",
-          "tprAction": {
-            "gl": "Tocar a punta do dedo do bebé",
-            "es": "Tocar la punta del dedo del bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_fingertip",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 59
+          "curriculum_order": 28
         }
       ]
     },
@@ -255,6 +129,24 @@
         "es": "Caricias"
       },
       "palabras": [
+        {
+          "id": "3_4.marzo.s4.drum",
+          "en": "Drum",
+          "gl": "Tambor",
+          "es": "Tambor",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar un tambor imaxinario nas pernas",
+            "es": "Tocar un tambor imaginario en las piernas"
+          },
+          "lamina": "pal_drum",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 59.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 29
+        },
         {
           "id": "3_4.decembro.s4.pop",
           "en": "Pop",
@@ -269,27 +161,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 52.71,
-          "nivel": "prioritaria",
-          "curriculum_order": 60
-        },
-        {
-          "id": "0_2.febreiro.s4.rhythm",
-          "en": "Rhythm",
-          "gl": "Ritmo",
-          "es": "Ritmo",
-          "tprAction": {
-            "gl": "Bater nas pernas ao ritmo",
-            "es": "Golpear en las piernas al ritmo"
-          },
-          "category": "noun",
-          "lamina": "pal_rhythm",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 45.76,
+          "importancia": 51.61,
           "nivel": "frecuente",
-          "curriculum_order": 61
+          "curriculum_order": 30
         },
         {
           "id": "3_4.xaneiro.s2.drip",
@@ -305,9 +179,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 35.47,
-          "nivel": "complementaria",
-          "curriculum_order": 62
+          "importancia": 32.89,
+          "nivel": "frecuente",
+          "curriculum_order": 31
         },
         {
           "id": "0_2.setembro.s3.giggle",
@@ -323,117 +197,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 11.29,
+          "importancia": 10.07,
           "nivel": "complementaria",
-          "curriculum_order": 63
-        },
-        {
-          "id": "0_2.outubro.s2.skin",
-          "en": "Skin",
-          "gl": "Pel",
-          "es": "Piel",
-          "tprAction": {
-            "gl": "Acariñar a pel do brazo",
-            "es": "Acariciar la piel del brazo"
-          },
-          "category": "noun",
-          "lamina": "pal_skin",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 29.54,
-          "nivel": "complementaria",
-          "curriculum_order": 64
-        },
-        {
-          "id": "0_2.outubro.s2.shoulder-blade",
-          "en": "Shoulder blade",
-          "gl": "Omoplata",
-          "es": "Omóplato",
-          "tprAction": {
-            "gl": "Pasar a man polo ombro",
-            "es": "Pasar la mano por el hombro"
-          },
-          "category": "noun",
-          "lamina": "pal_shoulder_blade",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 28.92,
-          "nivel": "complementaria",
-          "curriculum_order": 65
-        },
-        {
-          "id": "0_2.outubro.s2.heel",
-          "en": "Heel",
-          "gl": "Talón",
-          "es": "Talón",
-          "tprAction": {
-            "gl": "Coller o talón coa man",
-            "es": "Coger el talón con la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_heel",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 19.01,
-          "nivel": "complementaria",
-          "curriculum_order": 66
-        },
-        {
-          "id": "0_2.outubro.s2.massage",
-          "en": "Massage",
-          "gl": "Masaxe",
-          "es": "Masaje",
-          "tprAction": {
-            "gl": "Facer masaxe suave nas pernas",
-            "es": "Dar un masaje suave en las piernas"
-          },
-          "category": "noun",
-          "lamina": "pal_massage",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 13.02,
-          "nivel": "complementaria",
-          "curriculum_order": 67
-        },
-        {
-          "id": "0_2.xaneiro.s4.lullaby",
-          "en": "Lullaby",
-          "gl": "Canción de berce",
-          "es": "Nana",
-          "tprAction": {
-            "gl": "Cantar unha nana baixiño",
-            "es": "Cantar una nana bajito"
-          },
-          "category": "noun",
-          "lamina": "pal_lullaby",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 68
-        },
-        {
-          "id": "0_2.outubro.s2.massage-feet",
-          "en": "Massage feet",
-          "gl": "Dar masaxe nos pés",
-          "es": "Masajear los pies",
-          "tprAction": {
-            "gl": "Premer suave a planta dos pés",
-            "es": "Presionar suave la planta de los pies"
-          },
-          "category": "verb",
-          "lamina": "pal_massage_feet",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 21.82,
-          "nivel": "complementaria",
-          "curriculum_order": 69
+          "curriculum_order": 32
         }
       ]
     },
@@ -445,40 +211,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s1.colour-card",
-          "en": "Colour card",
-          "gl": "Tarxeta de cor",
-          "es": "Tarjeta de color",
+          "id": "3_4.marzo.s4.bang",
+          "en": "Bang",
+          "gl": "Bater",
+          "es": "Golpear",
+          "category": "verb",
           "tprAction": {
-            "gl": "Amosar unha tarxeta de cor",
-            "es": "Enseñar una tarjeta de color"
+            "gl": "Bater nas pernas coas palmas: pum, pum",
+            "es": "Golpear las piernas con las palmas: pum, pum"
           },
-          "category": "noun",
-          "lamina": "pal_colour_card",
+          "lamina": "pal_bang",
           "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 46.06,
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 27.01,
           "nivel": "frecuente",
-          "curriculum_order": 70
-        },
-        {
-          "id": "0_2.setembro.s3.smile-face",
-          "en": "Smiley face",
-          "gl": "Cara sorrinte",
-          "es": "Cara sonriente",
-          "tprAction": {
-            "gl": "Debuxar un sorriso no aire",
-            "es": "Dibujar una sonrisa en el aire"
-          },
-          "category": "noun",
-          "lamina": "pal_smiley_face",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 45.35,
-          "nivel": "frecuente",
-          "curriculum_order": 71
+          "curriculum_order": 33
         },
         {
           "id": "0_2.xaneiro.s3.tweet",
@@ -494,323 +242,27 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 28.66,
-          "nivel": "complementaria",
-          "curriculum_order": 72
+          "importancia": 26.67,
+          "nivel": "frecuente",
+          "curriculum_order": 34
         },
         {
-          "id": "3_4.marzo.s4.bang",
-          "en": "Bang",
-          "gl": "Bater",
-          "es": "Golpear",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Bater nas pernas coas palmas: pum, pum",
-            "es": "Golpear las piernas con las palmas: pum, pum"
-          },
-          "lamina": "pal_bang",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 25.41,
-          "nivel": "complementaria",
-          "curriculum_order": 73
-        },
-        {
-          "id": "0_2.xuno.s4.farewell-song",
-          "en": "Farewell song",
-          "gl": "Canción de despedida",
-          "es": "Canción de despedida",
-          "tprAction": {
-            "gl": "Cantar e acenar a todos",
-            "es": "Cantar y saludar a todos"
-          },
+          "id": "3_4.setembro.s4.song",
+          "en": "Song",
+          "gl": "Canción",
+          "es": "Canción",
           "category": "noun",
+          "tprAction": {
+            "gl": "Mover as mans coma se dirixise unha canción",
+            "es": "Mover las manos como si dirigiera una canción"
+          },
+          "lamina": "pal_song",
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 35.39,
-          "nivel": "complementaria",
-          "curriculum_order": 74
-        },
-        {
-          "id": "0_2.febreiro.s4.nursery-rhyme",
-          "en": "Nursery rhyme",
-          "gl": "Cantiga infantil",
-          "es": "Canción infantil",
-          "tprAction": {
-            "gl": "Cantar unha cantiga infantil",
-            "es": "Cantar una canción infantil"
-          },
-          "category": "noun",
-          "lamina": "pal_nursery_rhyme",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 18.88,
-          "nivel": "complementaria",
-          "curriculum_order": 75
-        },
-        {
-          "id": "0_2.outubro.s3.muslin-cloth",
-          "en": "Muslin cloth",
-          "gl": "Muselina",
-          "es": "Muselina",
-          "tprAction": {
-            "gl": "Tapar a cara cunha muselina e descubrila",
-            "es": "Tapar la cara con una muselina y descubrirla"
-          },
-          "category": "noun",
-          "lamina": "pal_muslin_cloth",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 16.9,
-          "nivel": "complementaria",
-          "curriculum_order": 76
-        },
-        {
-          "id": "0_2.outubro.s3.reflection",
-          "en": "Reflection",
-          "gl": "Reflexo",
-          "es": "Reflejo",
-          "tprAction": {
-            "gl": "Sinalar o bebé no espello",
-            "es": "Señalar al bebé en el espejo"
-          },
-          "category": "noun",
-          "lamina": "pal_reflection",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 13.49,
-          "nivel": "complementaria",
-          "curriculum_order": 77
-        },
-        {
-          "id": "0_2.outubro.s3.hairbrush",
-          "en": "Hairbrush",
-          "gl": "Cepillo do pelo",
-          "es": "Cepillo del pelo",
-          "tprAction": {
-            "gl": "Pasar o cepillo amodo polo pelo",
-            "es": "Pasar el cepillo despacio por el pelo"
-          },
-          "category": "noun",
-          "lamina": "pal_hairbrush",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 78
-        },
-        {
-          "id": "0_2.outubro.s3.bonnet",
-          "en": "Bonnet",
-          "gl": "Gorriño",
-          "es": "Gorrito",
-          "tprAction": {
-            "gl": "Poñer e quitar un gorriño ante o espello",
-            "es": "Poner y quitar un gorrito ante el espejo"
-          },
-          "category": "noun",
-          "lamina": "pal_bonnet",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 79
-        }
-      ]
-    },
-    {
-      "semana": 4,
-      "tema": {
-        "gl": "O meu corpo e o teu",
-        "es": "Mi cuerpo y el tuyo"
-      },
-      "palabras": [
-        {
-          "id": "3_4.maio.s1.tap",
-          "en": "Tap",
-          "gl": "Billa",
-          "es": "Grifo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir e pechar unha billa imaxinaria",
-            "es": "Abrir y cerrar un grifo imaginario"
-          },
-          "lamina": "pal_tap",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 55.81,
-          "nivel": "prioritaria",
-          "curriculum_order": 80
-        },
-        {
-          "id": "0_2.marzo.s1.blue-cup",
-          "en": "Blue cup",
-          "gl": "Vaso azul",
-          "es": "Vaso azul",
-          "tprAction": {
-            "gl": "Amosar o vaso azul",
-            "es": "Enseñar el vaso azul"
-          },
-          "category": "noun",
-          "lamina": "pal_blue_cup",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 64.44,
-          "nivel": "prioritaria",
-          "curriculum_order": 81
-        },
-        {
-          "id": "0_2.febreiro.s3.pop-up-toy",
-          "en": "Pop-up toy",
-          "gl": "Xoguete sorpresa",
-          "es": "Juguete sorpresa",
-          "tprAction": {
-            "gl": "Premer o botón e ver saír o xoguete",
-            "es": "Pulsar el botón y ver salir el juguete"
-          },
-          "category": "noun",
-          "lamina": "pal_pop_up_toy",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "spatial_logic",
-          "importancia": 60.41,
-          "nivel": "prioritaria",
-          "curriculum_order": 82
-        },
-        {
-          "id": "0_2.outubro.s4.leg",
-          "en": "Leg",
-          "gl": "Perna",
-          "es": "Pierna",
-          "tprAction": {
-            "gl": "Estirar unha perna e despois a outra",
-            "es": "Estirar una pierna y luego la otra"
-          },
-          "category": "noun",
-          "lamina": "pal_leg",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 53.14,
-          "nivel": "prioritaria",
-          "curriculum_order": 83
-        },
-        {
-          "id": "0_2.abril.s3.tall-and-green",
-          "en": "Tall and green",
-          "gl": "Alto e verde",
-          "es": "Alto y verde",
-          "tprAction": {
-            "gl": "Estirar o brazo coma un talo",
-            "es": "Estirar el brazo como un tallo"
-          },
-          "category": "adjective",
-          "lamina": "pal_tall_and_green",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 59.28,
-          "nivel": "prioritaria",
-          "curriculum_order": 84
-        },
-        {
-          "id": "0_2.marzo.s1.sky-blue",
-          "en": "Sky blue",
-          "gl": "Azul ceo",
-          "es": "Azul cielo",
-          "tprAction": {
-            "gl": "Sinalar o ceo azul",
-            "es": "Señalar el cielo azul"
-          },
-          "category": "adjective",
-          "lamina": "pal_sky_blue",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 52.23,
-          "nivel": "prioritaria",
-          "curriculum_order": 85
-        },
-        {
-          "id": "0_2.marzo.s1.sunny-yellow",
-          "en": "Sunny yellow",
-          "gl": "Amarelo sol",
-          "es": "Amarillo sol",
-          "tprAction": {
-            "gl": "Abrir as mans coma o sol",
-            "es": "Abrir las manos como el sol"
-          },
-          "category": "adjective",
-          "lamina": "pal_sunny_yellow",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 52.1,
-          "nivel": "prioritaria",
-          "curriculum_order": 86
-        },
-        {
-          "id": "0_2.outubro.s4.big-toe",
-          "en": "Big toe",
-          "gl": "Dedo gordo",
-          "es": "Dedo gordo",
-          "tprAction": {
-            "gl": "Menear o dedo gordo do pé",
-            "es": "Mover el dedo gordo del pie"
-          },
-          "category": "noun",
-          "lamina": "pal_big_toe",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "body_care",
-          "importancia": 46.6,
+          "importancia": 51.34,
           "nivel": "frecuente",
-          "curriculum_order": 87
-        },
-        {
-          "id": "0_2.decembro.s4.rock-and-sing",
-          "en": "Rock and sing",
-          "gl": "Randear e cantar",
-          "es": "Mecer y cantar",
-          "tprAction": {
-            "gl": "Randear o bebé cantando",
-            "es": "Mecer al bebé cantando"
-          },
-          "category": "verb",
-          "lamina": "pal_rock_and_sing",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 51.1,
-          "nivel": "frecuente",
-          "curriculum_order": 88
-        },
-        {
-          "id": "0_2.xaneiro.s4.hush",
-          "en": "Hush",
-          "gl": "Silencio",
-          "es": "Silencio",
-          "tprAction": {
-            "gl": "Poñer o dedo nos beizos",
-            "es": "Poner el dedo en los labios"
-          },
-          "category": "noun",
-          "lamina": "pal_hush",
-          "steam_pillar": "arts",
-          "curriculum_block": "onomatopoeia",
-          "semantic_field": "onomatopoeia",
-          "importancia": 33.83,
-          "nivel": "complementaria",
-          "curriculum_order": 89
+          "curriculum_order": 35
         },
         {
           "id": "0_2.xaneiro.s2.neigh",
@@ -826,63 +278,180 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 7.53,
+          "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 90
+          "curriculum_order": 36
+        }
+      ]
+    },
+    {
+      "semana": 4,
+      "tema": {
+        "gl": "O meu corpo e o teu",
+        "es": "Mi cuerpo y el tuyo"
+      },
+      "palabras": [
+        {
+          "id": "3_4.maio.s3.plate",
+          "en": "Plate",
+          "gl": "Prato",
+          "es": "Plato",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar un prato redondo no aire",
+            "es": "Dibujar un plato redondo en el aire"
+          },
+          "lamina": "pal_plate",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 57.7,
+          "nivel": "prioritaria",
+          "curriculum_order": 37
         },
         {
-          "id": "0_2.outubro.s4.tooth",
-          "en": "Tooth",
-          "gl": "Dente",
-          "es": "Diente",
+          "id": "3_4.marzo.s1.red",
+          "en": "Red",
+          "gl": "Vermello, vermella",
+          "es": "Rojo, roja",
+          "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar o primeiro dente",
-            "es": "Señalar el primer diente"
+            "gl": "Sinalar algo vermello na aula",
+            "es": "Señalar algo rojo en el aula"
+          },
+          "lamina": "vermello",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 70.09,
+          "nivel": "prioritaria",
+          "curriculum_order": 38
+        },
+        {
+          "id": "3_4.febreiro.s3.green",
+          "en": "Green",
+          "gl": "Verde",
+          "es": "Verde",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo verde na aula",
+            "es": "Señalar algo verde en el aula"
+          },
+          "lamina": "pal_green",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 68.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 39
+        },
+        {
+          "id": "3_4.xuno.s1.blue",
+          "en": "Blue",
+          "gl": "Azul",
+          "es": "Azul",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo azul na aula",
+            "es": "Señalar algo azul en el aula"
+          },
+          "lamina": "pal_blue",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 68.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 40
+        },
+        {
+          "id": "3_4.marzo.s1.yellow",
+          "en": "Yellow",
+          "gl": "Amarelo, amarela",
+          "es": "Amarillo, amarilla",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo amarelo na aula",
+            "es": "Señalar algo amarillo en el aula"
+          },
+          "lamina": "pal_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 65.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 41
+        },
+        {
+          "id": "3_4.maio.s1.tap",
+          "en": "Tap",
+          "gl": "Billa",
+          "es": "Grifo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir e pechar unha billa imaxinaria",
+            "es": "Abrir y cerrar un grifo imaginario"
+          },
+          "lamina": "pal_tap",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 55.81,
+          "nivel": "frecuente",
+          "curriculum_order": 42
+        },
+        {
+          "id": "0_2.xaneiro.s4.hush",
+          "en": "Hush",
+          "gl": "Silencio",
+          "es": "Silencio",
+          "tprAction": {
+            "gl": "Poñer o dedo nos beizos",
+            "es": "Poner el dedo en los labios"
           },
           "category": "noun",
-          "lamina": "pal_tooth",
+          "lamina": "pal_hush",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 32.09,
+          "nivel": "frecuente",
+          "curriculum_order": 43
+        },
+        {
+          "id": "0_2.outubro.s4.leg",
+          "en": "Leg",
+          "gl": "Perna",
+          "es": "Pierna",
+          "tprAction": {
+            "gl": "Estirar unha perna e despois a outra",
+            "es": "Estirar una pierna y luego la otra"
+          },
+          "category": "noun",
+          "lamina": "pal_leg",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 25.09,
-          "nivel": "complementaria",
-          "curriculum_order": 91
+          "semantic_field": "body_care",
+          "importancia": 54.29,
+          "nivel": "frecuente",
+          "curriculum_order": 44
         },
         {
-          "id": "0_2.febreiro.s4.shaker",
-          "en": "Shaker",
-          "gl": "Axóuxere",
-          "es": "Sonajero",
-          "tprAction": {
-            "gl": "Axitar o axóuxere ao ritmo",
-            "es": "Agitar el sonajero al ritmo"
-          },
+          "id": "3_4.decembro.s4.cake",
+          "en": "Cake",
+          "gl": "Bolo",
+          "es": "Tarta",
           "category": "noun",
-          "lamina": "pal_shaker",
+          "tprAction": {
+            "gl": "Debuxar un bolo redondo e soprar as velas",
+            "es": "Dibujar una tarta redonda y soplar las velas"
+          },
+          "lamina": "pal_cake",
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 18.64,
-          "nivel": "complementaria",
-          "curriculum_order": 92
-        },
-        {
-          "id": "0_2.xaneiro.s2.rooster",
-          "en": "Rooster",
-          "gl": "Galo",
-          "es": "Gallo",
-          "tprAction": {
-            "gl": "Estirar o pescozo e cantar",
-            "es": "Estirar el cuello y cantar"
-          },
-          "category": "noun",
-          "lamina": "pal_rooster",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 93
+          "semantic_field": "food_table",
+          "importancia": 44.5,
+          "nivel": "frecuente",
+          "curriculum_order": 45
         }
       ]
     }

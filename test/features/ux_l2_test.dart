@@ -155,13 +155,13 @@ void main() {
     expect(cabecera(), AppTheme.familias);
     await tester.tap(find.byKey(const ValueKey('explorar_contos')));
     await Pasarela.asentar(tester);
-    expect(find.text('Contos'), findsWidgets);
+    expect(find.text('Cuentos'), findsWidgets);
     expect(cabecera(), AppTheme.familias);
 
     // Contos → un cuento: dos pantallas por debajo del portal, aún naranja.
     await tester.tap(find.byIcon(Icons.chevron_right_rounded).first);
     await Pasarela.asentar(tester);
-    expect(find.text('Conto'), findsOneWidget);
+    expect(find.text('Cuento'), findsOneWidget);
     expect(cabecera(), AppTheme.familias);
 
     // Y de vuelta al inicio, el Portal Docentes es turquesa oscuro.

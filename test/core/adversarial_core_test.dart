@@ -128,20 +128,21 @@ void main() {
     });
 
     test('Invalid code parsing fallback resilience', () {
-      expect(AppLanguage.fromCode(null), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode(''), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('   \n\t'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('unknown_dialect'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('en'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('en-US'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('fr'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('pt-PT'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('12345'), equals(AppLanguage.gl));
-      expect(AppLanguage.fromCode('!@#\$%^&*()'), equals(AppLanguage.gl));
+      expect(AppLanguage.fromCode(null), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode(''), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('   \n\t'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('unknown_dialect'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('en'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('en-US'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('fr'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('pt-PT'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('12345'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('!@#\$%^&*()'), equals(AppLanguage.es));
 
       // Valid codes and regional variants
       expect(AppLanguage.fromCode('es'), equals(AppLanguage.es));
       expect(AppLanguage.fromCode('es-ES'), equals(AppLanguage.es));
+      expect(AppLanguage.fromCode('es-DO'), equals(AppLanguage.es));
       expect(AppLanguage.fromCode('es-MX'), equals(AppLanguage.es));
       expect(AppLanguage.fromCode('  ES  '), equals(AppLanguage.es));
       expect(AppLanguage.fromCode('gl'), equals(AppLanguage.gl));

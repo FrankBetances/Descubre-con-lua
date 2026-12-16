@@ -11,98 +11,7 @@
         "gl": "Vermello, azul, amarelo",
         "es": "Rojo, azul, amarillo"
       },
-      "palabras": [
-        {
-          "id": "0_2.marzo.s1.yellow-duck",
-          "en": "Yellow duck",
-          "gl": "Pato amarelo",
-          "es": "Pato amarillo",
-          "tprAction": {
-            "gl": "Flotar o pato amarelo",
-            "es": "Flotar el pato amarillo"
-          },
-          "category": "noun",
-          "lamina": "pal_yellow_duck",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 44.04,
-          "nivel": "frecuente",
-          "curriculum_order": 244
-        },
-        {
-          "id": "0_2.marzo.s1.bright-red",
-          "en": "Bright red",
-          "gl": "Vermello vivo",
-          "es": "Rojo vivo",
-          "tprAction": {
-            "gl": "Sinalar algo vermello vivo",
-            "es": "Señalar algo rojo vivo"
-          },
-          "category": "adjective",
-          "lamina": "pal_bright_red",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 50.81,
-          "nivel": "frecuente",
-          "curriculum_order": 245
-        },
-        {
-          "id": "0_2.decembro.s3.glitter",
-          "en": "Glitter",
-          "gl": "Purpurina",
-          "es": "Purpurina",
-          "tprAction": {
-            "gl": "Axitar un bote con purpurina",
-            "es": "Agitar un bote con purpurina"
-          },
-          "category": "noun",
-          "lamina": "pal_glitter",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.95,
-          "nivel": "complementaria",
-          "curriculum_order": 246
-        },
-        {
-          "id": "0_2.marzo.s4.blueberry",
-          "en": "Blueberry",
-          "gl": "Arando",
-          "es": "Arándano",
-          "tprAction": {
-            "gl": "Esmagar un arando e amosalo",
-            "es": "Aplastar un arándano y mostrarlo"
-          },
-          "category": "noun",
-          "lamina": "pal_blueberry",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 247
-        },
-        {
-          "id": "0_2.febreiro.s1.confetti",
-          "en": "Confetti",
-          "gl": "Confeti",
-          "es": "Confeti",
-          "tprAction": {
-            "gl": "Axitar un bote pechado con confeti",
-            "es": "Agitar un bote cerrado con confeti"
-          },
-          "category": "noun",
-          "lamina": "pal_confetti",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 10.57,
-          "nivel": "complementaria",
-          "curriculum_order": 248
-        }
-      ]
+      "palabras": []
     },
     {
       "semana": 2,
@@ -110,80 +19,7 @@
         "gl": "Doce, doce",
         "es": "Dulce, dulce"
       },
-      "palabras": [
-        {
-          "id": "0_2.marzo.s2.honey",
-          "en": "Honey",
-          "gl": "Mel",
-          "es": "Miel",
-          "tprAction": {
-            "gl": "Amosar o bote de mel e cheiralo",
-            "es": "Mostrar el bote de miel y olerlo"
-          },
-          "category": "noun",
-          "lamina": "pal_honey",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 34.49,
-          "nivel": "complementaria",
-          "curriculum_order": 249
-        },
-        {
-          "id": "0_2.marzo.s2.mashed-banana",
-          "en": "Mashed banana",
-          "gl": "Plátano esmagado",
-          "es": "Plátano chafado",
-          "tprAction": {
-            "gl": "Esmagar o plátano cun garfo",
-            "es": "Chafar el plátano con un tenedor"
-          },
-          "category": "noun",
-          "lamina": "pal_mashed_banana",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 26.99,
-          "nivel": "complementaria",
-          "curriculum_order": 250
-        },
-        {
-          "id": "0_2.outubro.s1.lips",
-          "en": "Lips",
-          "gl": "Beizos",
-          "es": "Labios",
-          "tprAction": {
-            "gl": "Tocar os beizos cun dedo",
-            "es": "Tocar los labios con un dedo"
-          },
-          "category": "noun",
-          "lamina": "pal_lips",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 17.48,
-          "nivel": "complementaria",
-          "curriculum_order": 251
-        },
-        {
-          "id": "0_2.marzo.s2.yoghurt",
-          "en": "Yoghurt",
-          "gl": "Iogur",
-          "es": "Yogur",
-          "tprAction": {
-            "gl": "Dar unha culleriña de iogur",
-            "es": "Dar una cucharadita de yogur"
-          },
-          "category": "noun",
-          "lamina": "pal_yoghurt",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 252
-        }
-      ]
+      "palabras": []
     },
     {
       "semana": 3,
@@ -191,80 +27,7 @@
         "gl": "Pelotas que rodan",
         "es": "Pelotas que ruedan"
       },
-      "palabras": [
-        {
-          "id": "0_2.maio.s3.soap-bar",
-          "en": "Soap bar",
-          "gl": "Pastilla de xabón",
-          "es": "Pastilla de jabón",
-          "tprAction": {
-            "gl": "Coller o xabón que esvara",
-            "es": "Coger el jabón que resbala"
-          },
-          "category": "noun",
-          "lamina": "pal_soap_bar",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 33.32,
-          "nivel": "complementaria",
-          "curriculum_order": 253
-        },
-        {
-          "id": "0_2.decembro.s3.fairy-lights",
-          "en": "Fairy lights",
-          "gl": "Luciñas",
-          "es": "Lucecitas",
-          "tprAction": {
-            "gl": "Sinalar as luciñas que brillan",
-            "es": "Señalar las lucecitas que brillan"
-          },
-          "category": "noun",
-          "lamina": "pal_fairy_lights",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.34,
-          "nivel": "complementaria",
-          "curriculum_order": 254
-        },
-        {
-          "id": "0_2.marzo.s3.ramp",
-          "en": "Ramp",
-          "gl": "Rampla",
-          "es": "Rampa",
-          "tprAction": {
-            "gl": "Deixar baixar a pelota pola rampla",
-            "es": "Dejar bajar la pelota por la rampa"
-          },
-          "category": "noun",
-          "lamina": "pal_ramp",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 17.57,
-          "nivel": "complementaria",
-          "curriculum_order": 255
-        },
-        {
-          "id": "0_2.marzo.s3.wheels",
-          "en": "Wheels",
-          "gl": "Rodas",
-          "es": "Ruedas",
-          "tprAction": {
-            "gl": "Xirar as rodas dun coche de xoguete",
-            "es": "Girar las ruedas de un coche de juguete"
-          },
-          "category": "noun",
-          "lamina": "pal_wheels",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 13.49,
-          "nivel": "complementaria",
-          "curriculum_order": 256
-        }
-      ]
+      "palabras": []
     },
     {
       "semana": 4,
@@ -274,202 +37,40 @@
       },
       "palabras": [
         {
-          "id": "0_2.febreiro.s3.cardboard-box",
-          "en": "Cardboard box",
-          "gl": "Caixa de cartón",
-          "es": "Caja de cartón",
-          "tprAction": {
-            "gl": "Meter e sacar un xoguete da caixa",
-            "es": "Meter y sacar un juguete de la caja"
-          },
+          "id": "3_4.maio.s3.cheese",
+          "en": "Cheese",
+          "gl": "Queixo",
+          "es": "Queso",
           "category": "noun",
-          "lamina": "pal_cardboard_box",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 50.68,
-          "nivel": "frecuente",
-          "curriculum_order": 257
-        },
-        {
-          "id": "0_2.marzo.s4.orange-slice",
-          "en": "Orange slice",
-          "gl": "Gallo de laranxa",
-          "es": "Gajo de naranja",
           "tprAction": {
-            "gl": "Amosar un gallo de laranxa",
-            "es": "Enseñar un gajo de naranja"
+            "gl": "Facer un triángulo cos dedos coma un anaco de queixo",
+            "es": "Hacer un triángulo con los dedos como un trozo de queso"
           },
-          "category": "noun",
-          "lamina": "pal_orange_slice",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 40.01,
-          "nivel": "frecuente",
-          "curriculum_order": 258
-        },
-        {
-          "id": "0_2.novembro.s3.paper-cone",
-          "en": "Paper cone",
-          "gl": "Cucurucho",
-          "es": "Cucurucho",
-          "tprAction": {
-            "gl": "Facer un cucurucho de papel",
-            "es": "Hacer un cucurucho de papel"
-          },
-          "category": "noun",
-          "lamina": "pal_paper_cone",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 38.92,
-          "nivel": "frecuente",
-          "curriculum_order": 259
-        },
-        {
-          "id": "0_2.decembro.s4.wrapping-paper",
-          "en": "Wrapping paper",
-          "gl": "Papel de agasallo",
-          "es": "Papel de regalo",
-          "tprAction": {
-            "gl": "Engurrar papel de agasallo",
-            "es": "Arrugar papel de regalo"
-          },
-          "category": "noun",
-          "lamina": "pal_wrapping_paper",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 35.73,
-          "nivel": "complementaria",
-          "curriculum_order": 260
-        },
-        {
-          "id": "0_2.marzo.s4.fruit-bowl",
-          "en": "Fruit bowl",
-          "gl": "Froiteiro",
-          "es": "Frutero",
-          "tprAction": {
-            "gl": "Sacar froitas do froiteiro",
-            "es": "Sacar frutas del frutero"
-          },
-          "category": "noun",
-          "lamina": "pal_fruit_bowl",
-          "steam_pillar": "core_language",
+          "lamina": "pal_cheese",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 33.54,
-          "nivel": "complementaria",
-          "curriculum_order": 261
+          "importancia": 42.24,
+          "nivel": "frecuente",
+          "curriculum_order": 108
         },
         {
-          "id": "0_2.maio.s3.tissue",
-          "en": "Tissue",
-          "gl": "Pano de papel",
-          "es": "Pañuelo de papel",
-          "tprAction": {
-            "gl": "Limpar o nariz cun pano",
-            "es": "Limpiar la nariz con un pañuelo"
-          },
+          "id": "3_4.febreiro.s2.pig",
+          "en": "Pig",
+          "gl": "Porco",
+          "es": "Cerdo",
           "category": "noun",
-          "lamina": "pal_tissue",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 30.53,
-          "nivel": "complementaria",
-          "curriculum_order": 262
-        },
-        {
-          "id": "0_2.marzo.s1.rainbow-ribbon",
-          "en": "Rainbow ribbon",
-          "gl": "Cinta de cores",
-          "es": "Cinta de colores",
           "tprAction": {
-            "gl": "Mover a cinta en ondas",
-            "es": "Mover la cinta en ondas"
+            "gl": "Empurrar a punta do nariz cara arriba cun dedo",
+            "es": "Empujar la punta de la nariz hacia arriba con un dedo"
           },
-          "category": "noun",
-          "lamina": "pal_rainbow_ribbon",
-          "steam_pillar": "science",
+          "lamina": "pal_pig",
+          "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 29.54,
-          "nivel": "complementaria",
-          "curriculum_order": 263
-        },
-        {
-          "id": "0_2.febreiro.s1.pom-pom",
-          "en": "Pom-pom",
-          "gl": "Pompón",
-          "es": "Pompón",
-          "tprAction": {
-            "gl": "Axitar un pompón de cores",
-            "es": "Agitar un pompón de colores"
-          },
-          "category": "noun",
-          "lamina": "pal_pom_pom",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 13.02,
-          "nivel": "complementaria",
-          "curriculum_order": 264
-        },
-        {
-          "id": "0_2.decembro.s3.lantern",
-          "en": "Lantern",
-          "gl": "Farol",
-          "es": "Farol",
-          "tprAction": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
-          },
-          "category": "noun",
-          "lamina": "pal_lantern",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 265
-        },
-        {
-          "id": "0_2.marzo.s1.scarves",
-          "en": "Scarves",
-          "gl": "Panos de cores",
-          "es": "Pañuelos de colores",
-          "tprAction": {
-            "gl": "Lanzar os panos ao aire",
-            "es": "Lanzar los pañuelos al aire"
-          },
-          "category": "noun",
-          "lamina": "pal_scarves",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 9.73,
-          "nivel": "complementaria",
-          "curriculum_order": 266
-        },
-        {
-          "id": "0_2.marzo.s1.stacking-cups",
-          "en": "Stacking cups",
-          "gl": "Vasos para empillar",
-          "es": "Vasos apilables",
-          "tprAction": {
-            "gl": "Empillar os vasos de cores",
-            "es": "Apilar los vasos de colores"
-          },
-          "category": "noun",
-          "lamina": "pal_stacking_cups",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 8.74,
-          "nivel": "complementaria",
-          "curriculum_order": 267
+          "semantic_field": "numbers_measure",
+          "importancia": 29.63,
+          "nivel": "frecuente",
+          "curriculum_order": 109
         }
       ]
     }

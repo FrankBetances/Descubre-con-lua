@@ -13,130 +13,40 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s3.marble-run",
-          "en": "Ball run",
-          "gl": "Circuíto de bólas",
-          "es": "Circuito de bolas",
-          "tprAction": {
-            "gl": "Seguir a bóla co dedo",
-            "es": "Seguir la bola con el dedo"
-          },
+          "id": "3_4.xaneiro.s1.hat",
+          "en": "Hat",
+          "gl": "Gorro",
+          "es": "Gorro",
           "category": "noun",
-          "lamina": "pal_ball_run",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 50.75,
-          "nivel": "frecuente",
-          "curriculum_order": 329
-        },
-        {
-          "id": "0_2.marzo.s3.beach-ball",
-          "en": "Beach ball",
-          "gl": "Pelota de praia",
-          "es": "Pelota de playa",
           "tprAction": {
-            "gl": "Rodar a pelota grande",
-            "es": "Rodar la pelota grande"
+            "gl": "Poñer un gorro imaxinario ata as orellas",
+            "es": "Ponerse un gorro imaginario hasta las orejas"
           },
-          "category": "noun",
-          "lamina": "pal_beach_ball",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 46.06,
-          "nivel": "frecuente",
-          "curriculum_order": 330
-        },
-        {
-          "id": "0_2.xuno.s1.beach-towel",
-          "en": "Beach towel",
-          "gl": "Toalla de praia",
-          "es": "Toalla de playa",
-          "tprAction": {
-            "gl": "Tender a toalla na area",
-            "es": "Extender la toalla en la arena"
-          },
-          "category": "noun",
-          "lamina": "pal_beach_towel",
+          "lamina": "pal_hat",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 40.69,
+          "importancia": 57.56,
           "nivel": "frecuente",
-          "curriculum_order": 331
+          "curriculum_order": 132
         },
         {
-          "id": "0_2.novembro.s4.hand-over",
-          "en": "Hand over",
-          "gl": "Entregar",
-          "es": "Entregar",
+          "id": "3_4.decembro.s3.blanket",
+          "en": "Blanket",
+          "gl": "Manta",
+          "es": "Manta",
+          "category": "noun",
           "tprAction": {
-            "gl": "Dar o obxecto á outra man",
-            "es": "Dar el objeto a la otra mano"
+            "gl": "Taparse cunha manta imaxinaria ata o queixo",
+            "es": "Taparse con una manta imaginaria hasta la barbilla"
           },
-          "category": "verb",
-          "lamina": "pal_hand_over",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 51.39,
-          "nivel": "frecuente",
-          "curriculum_order": 332
-        },
-        {
-          "id": "0_2.maio.s2.wash-hair",
-          "en": "Wash hair",
-          "gl": "Lavar o pelo",
-          "es": "Lavar el pelo",
-          "tprAction": {
-            "gl": "Mollar o pelo coa man",
-            "es": "Mojar el pelo con la mano"
-          },
-          "category": "verb",
-          "lamina": "pal_wash_hair",
+          "lamina": "pal_blanket",
           "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 46.31,
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 50.16,
           "nivel": "frecuente",
-          "curriculum_order": 333
-        },
-        {
-          "id": "0_2.marzo.s3.pat-the-ball",
-          "en": "Pat the ball",
-          "gl": "Palmear a pelota",
-          "es": "Palmear la pelota",
-          "tprAction": {
-            "gl": "Palmear a pelota coa man aberta",
-            "es": "Palmear la pelota con la mano abierta"
-          },
-          "category": "verb",
-          "lamina": "pal_pat_the_ball",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 41.44,
-          "nivel": "frecuente",
-          "curriculum_order": 334
-        },
-        {
-          "id": "0_2.outubro.s3.lift-head",
-          "en": "Lift head",
-          "gl": "Levantar a cabeza",
-          "es": "Levantar la cabeza",
-          "tprAction": {
-            "gl": "Animar o bebé a erguer a cabeza boca abaixo",
-            "es": "Animar al bebé a levantar la cabeza boca abajo"
-          },
-          "category": "verb",
-          "lamina": "pal_lift_head",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 39.57,
-          "nivel": "frecuente",
-          "curriculum_order": 335
+          "curriculum_order": 133
         },
         {
           "id": "0_2.setembro.s2.sister",
@@ -152,99 +62,63 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 38.03,
-          "nivel": "complementaria",
-          "curriculum_order": 336
+          "importancia": 39.17,
+          "nivel": "frecuente",
+          "curriculum_order": 134
         },
         {
-          "id": "0_2.xuno.s1.samil-beach",
-          "en": "Sunny beach",
-          "gl": "A praia",
-          "es": "La playa",
-          "tprAction": {
-            "gl": "Sinalar o mar dende a area",
-            "es": "Señalar el mar desde la arena"
-          },
+          "id": "3_4.outubro.s2.tummy",
+          "en": "Tummy",
+          "gl": "Barriga",
+          "es": "Barriga",
           "category": "noun",
-          "lamina": "vigo_nat_99",
+          "tprAction": {
+            "gl": "Tocar a barriga cun dedo e rir",
+            "es": "Tocarse la barriga con un dedo y reír"
+          },
+          "lamina": "barriga",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 32.57,
-          "nivel": "complementaria",
-          "curriculum_order": 337
+          "semantic_field": "body_care",
+          "importancia": 36.32,
+          "nivel": "frecuente",
+          "curriculum_order": 135
         },
         {
-          "id": "0_2.xuno.s1.tide",
-          "en": "Tide",
-          "gl": "Marea",
-          "es": "Marea",
-          "tprAction": {
-            "gl": "Mover a man adiante e atrás",
-            "es": "Mover la mano adelante y atrás"
-          },
+          "id": "3_4.outubro.s2.chin",
+          "en": "Chin",
+          "gl": "Queixo",
+          "es": "Barbilla",
           "category": "noun",
-          "lamina": "pal_tide",
+          "tprAction": {
+            "gl": "Tocar o queixo co dedo índice",
+            "es": "Tocarse la barbilla con el dedo índice"
+          },
+          "lamina": "pal_chin",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 25.97,
-          "nivel": "complementaria",
-          "curriculum_order": 338
+          "semantic_field": "body_care",
+          "importancia": 32.52,
+          "nivel": "frecuente",
+          "curriculum_order": 136
         },
         {
-          "id": "0_2.setembro.s2.nanny",
-          "en": "Nanny",
-          "gl": "Coidadora",
-          "es": "Cuidadora",
+          "id": "3_4.setembro.s3.kiss",
+          "en": "Kiss",
+          "gl": "Bicar",
+          "es": "Besar",
+          "category": "verb",
           "tprAction": {
-            "gl": "Sinalar á persoa que coida",
-            "es": "Señalar a la persona que cuida"
+            "gl": "Levar os dedos aos beizos e soltar un bico",
+            "es": "Llevarse los dedos a los labios y soltar un beso"
           },
-          "category": "noun",
-          "lamina": "pal_nanny",
+          "lamina": "pal_kiss",
           "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 21.02,
-          "nivel": "complementaria",
-          "curriculum_order": 339
-        },
-        {
-          "id": "0_2.marzo.s3.rolling-pin",
-          "en": "Rolling pin",
-          "gl": "Rolo de amasar",
-          "es": "Rodillo",
-          "tprAction": {
-            "gl": "Rodar o rolo pola mesa",
-            "es": "Rodar el rodillo por la mesa"
-          },
-          "category": "noun",
-          "lamina": "pal_rolling_pin",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 18.3,
-          "nivel": "complementaria",
-          "curriculum_order": 340
-        },
-        {
-          "id": "0_2.xuno.s1.seaside",
-          "en": "Seaside",
-          "gl": "Beira do mar",
-          "es": "Orilla del mar",
-          "tprAction": {
-            "gl": "Achegarse á beira co bebé",
-            "es": "Acercarse a la orilla con el bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_seaside",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 341
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 45.25,
+          "nivel": "frecuente",
+          "curriculum_order": 137
         },
         {
           "id": "0_2.xuno.s3.nap",
@@ -260,27 +134,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 21.82,
+          "importancia": 23.42,
           "nivel": "complementaria",
-          "curriculum_order": 342
-        },
-        {
-          "id": "0_2.xuno.s1.wriggle-toes",
-          "en": "Wriggle toes",
-          "gl": "Menear os dedos dos pés",
-          "es": "Mover los deditos",
-          "tprAction": {
-            "gl": "Menear os dedos dos pés na area",
-            "es": "Mover los deditos en la arena"
-          },
-          "category": "verb",
-          "lamina": "pal_wriggle_toes",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "body_care",
-          "importancia": 20.98,
-          "nivel": "complementaria",
-          "curriculum_order": 343
+          "curriculum_order": 138
         }
       ]
     },
@@ -292,148 +148,40 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s3.sensory-ball",
-          "en": "Sensory ball",
-          "gl": "Pelota sensorial",
-          "es": "Pelota sensorial",
-          "tprAction": {
-            "gl": "Apertar a pelota con pinchos suaves",
-            "es": "Apretar la pelota con pinchos suaves"
-          },
+          "id": "3_4.marzo.s4.bottle",
+          "en": "Bottle",
+          "gl": "Botella",
+          "es": "Botella",
           "category": "noun",
-          "lamina": "pal_sensory_ball",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 38.0,
-          "nivel": "complementaria",
-          "curriculum_order": 344
-        },
-        {
-          "id": "0_2.febreiro.s2.spinning-top",
-          "en": "Spinning top",
-          "gl": "Buxaina",
-          "es": "Peonza",
           "tprAction": {
-            "gl": "Facer xirar unha buxaina",
-            "es": "Hacer girar una peonza"
+            "gl": "Suxeitar unha botella imaxinaria coas dúas mans",
+            "es": "Sujetar una botella imaginaria con las dos manos"
           },
-          "category": "noun",
-          "lamina": "pal_spinning_top",
+          "lamina": "pal_bottle",
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "spatial_logic",
-          "importancia": 34.08,
-          "nivel": "complementaria",
-          "curriculum_order": 345
+          "semantic_field": "food_table",
+          "importancia": 51.79,
+          "nivel": "frecuente",
+          "curriculum_order": 139
         },
         {
-          "id": "0_2.xuno.s2.fin",
-          "en": "Fin",
-          "gl": "Aleta",
-          "es": "Aleta",
-          "tprAction": {
-            "gl": "Poñer a man no lombo coma aleta",
-            "es": "Poner la mano en la espalda como aleta"
-          },
+          "id": "3_4.xaneiro.s1.socks",
+          "en": "Socks",
+          "gl": "Calcetíns",
+          "es": "Calcetines",
           "category": "noun",
-          "lamina": "pal_fin",
+          "tprAction": {
+            "gl": "Tirar dos calcetíns imaxinarios cara arriba",
+            "es": "Subirse los calcetines imaginarios"
+          },
+          "lamina": "pal_socks",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 23.22,
-          "nivel": "complementaria",
-          "curriculum_order": 346
-        },
-        {
-          "id": "0_2.xuno.s2.fishing-net",
-          "en": "Fishing net",
-          "gl": "Rede de pesca",
-          "es": "Red de pesca",
-          "tprAction": {
-            "gl": "Entrecruzar os dedos coma unha rede",
-            "es": "Entrecruzar los dedos como una red"
-          },
-          "category": "noun",
-          "lamina": "pal_fishing_net",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 20.99,
-          "nivel": "complementaria",
-          "curriculum_order": 347
-        },
-        {
-          "id": "0_2.xuno.s2.coral",
-          "en": "Coral",
-          "gl": "Coral",
-          "es": "Coral",
-          "tprAction": {
-            "gl": "Abrir os dedos coma coral",
-            "es": "Abrir los dedos como coral"
-          },
-          "category": "noun",
-          "lamina": "pal_coral",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 19.61,
-          "nivel": "complementaria",
-          "curriculum_order": 348
-        },
-        {
-          "id": "0_2.xuno.s2.seahorse",
-          "en": "Seahorse",
-          "gl": "Cabaliño de mar",
-          "es": "Caballito de mar",
-          "tprAction": {
-            "gl": "Facer un S co dedo",
-            "es": "Hacer una S con el dedo"
-          },
-          "category": "noun",
-          "lamina": "pal_seahorse",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 17.02,
-          "nivel": "complementaria",
-          "curriculum_order": 349
-        },
-        {
-          "id": "0_2.xuno.s2.jellyfish",
-          "en": "Jellyfish",
-          "gl": "Augamar",
-          "es": "Medusa",
-          "tprAction": {
-            "gl": "Abrir e pechar a man coma unha augamar",
-            "es": "Abrir y cerrar la mano como una medusa"
-          },
-          "category": "noun",
-          "lamina": "pal_jellyfish",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 350
-        },
-        {
-          "id": "0_2.marzo.s4.plum",
-          "en": "Plum",
-          "gl": "Ameixa",
-          "es": "Ciruela",
-          "tprAction": {
-            "gl": "Amosar a ameixa morada",
-            "es": "Enseñar la ciruela morada"
-          },
-          "category": "noun",
-          "lamina": "pal_plum",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 351
+          "semantic_field": "daily_routines",
+          "importancia": 27.3,
+          "nivel": "frecuente",
+          "curriculum_order": 140
         }
       ]
     },
@@ -445,201 +193,58 @@
       },
       "palabras": [
         {
-          "id": "0_2.xuno.s4.group-hug",
-          "en": "Group hug",
-          "gl": "Aperta de grupo",
-          "es": "Abrazo de grupo",
-          "tprAction": {
-            "gl": "Abrazarse todos xuntos",
-            "es": "Abrazarse todos juntos"
-          },
+          "id": "3_4.outubro.s4.body",
+          "en": "Body",
+          "gl": "Corpo",
+          "es": "Cuerpo",
           "category": "noun",
-          "lamina": "pal_group_hug",
+          "tprAction": {
+            "gl": "Tocar todo o corpo de arriba abaixo",
+            "es": "Tocar todo el cuerpo de arriba abajo"
+          },
+          "lamina": "pal_body",
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 47.15,
+          "semantic_field": "body_care",
+          "importancia": 55.13,
           "nivel": "frecuente",
-          "curriculum_order": 352
+          "curriculum_order": 141
         },
         {
-          "id": "0_2.xuno.s3.fan",
-          "en": "Fan",
-          "gl": "Abano",
-          "es": "Abanico",
-          "tprAction": {
-            "gl": "Abanar o bebé suavemente",
-            "es": "Abanicar al bebé suavemente"
-          },
+          "id": "3_4.maio.s3.rice",
+          "en": "Rice",
+          "gl": "Arroz",
+          "es": "Arroz",
           "category": "noun",
-          "lamina": "pal_fan",
+          "tprAction": {
+            "gl": "Deixar caer grans de arroz imaxinarios entre os dedos",
+            "es": "Dejar caer granos de arroz imaginarios entre los dedos"
+          },
+          "lamina": "pal_rice",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 44.31,
+          "semantic_field": "food_table",
+          "importancia": 43.75,
           "nivel": "frecuente",
-          "curriculum_order": 353
+          "curriculum_order": 142
         },
         {
-          "id": "0_2.abril.s4.tapping-game",
-          "en": "Tapping game",
-          "gl": "Xogo de golpiños",
-          "es": "Juego de golpecitos",
-          "tprAction": {
-            "gl": "Dar golpiños por turnos",
-            "es": "Dar golpecitos por turnos"
-          },
+          "id": "3_4.outubro.s1.toes",
+          "en": "Toes",
+          "gl": "Dedos dos pés",
+          "es": "Dedos de los pies",
           "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 37.61,
-          "nivel": "complementaria",
-          "curriculum_order": 354
-        },
-        {
-          "id": "0_2.xuno.s3.straw-hat",
-          "en": "Straw hat",
-          "gl": "Chapeu de palla",
-          "es": "Sombrero de paja",
           "tprAction": {
-            "gl": "Poñer o chapeu de palla",
-            "es": "Poner el sombrero de paja"
+            "gl": "Tocar os dedos dos pés",
+            "es": "Tocar los dedos de los pies"
           },
-          "category": "noun",
-          "lamina": "pal_straw_hat",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 36.24,
-          "nivel": "complementaria",
-          "curriculum_order": 355
-        },
-        {
-          "id": "0_2.marzo.s3.ball-pit",
-          "en": "Ball pit",
-          "gl": "Piscina de bólas",
-          "es": "Piscina de bolas",
-          "tprAction": {
-            "gl": "Meter as mans nas bólas",
-            "es": "Meter las manos en las bolas"
-          },
-          "category": "noun",
-          "lamina": "pal_ball_pit",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 33.85,
-          "nivel": "complementaria",
-          "curriculum_order": 356
-        },
-        {
-          "id": "0_2.novembro.s1.wool",
-          "en": "Wool",
-          "gl": "La",
-          "es": "Lana",
-          "tprAction": {
-            "gl": "Acariñar a la dunha manta",
-            "es": "Acariciar la lana de una manta"
-          },
-          "category": "noun",
-          "lamina": "pal_wool",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.47,
-          "nivel": "complementaria",
-          "curriculum_order": 357
-        },
-        {
-          "id": "0_2.febreiro.s4.pot-lid",
-          "en": "Pot lid",
-          "gl": "Tapa de pota",
-          "es": "Tapa de olla",
-          "tprAction": {
-            "gl": "Bater dúas tapas amodo",
-            "es": "Golpear dos tapas despacio"
-          },
-          "category": "noun",
-          "lamina": "pal_pot_lid",
+          "lamina": "pes",
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 18.88,
-          "nivel": "complementaria",
-          "curriculum_order": 358
-        },
-        {
-          "id": "0_2.xuno.s3.sunshade",
-          "en": "Sunshade",
-          "gl": "Parasol do carriño",
-          "es": "Parasol del cochecito",
-          "tprAction": {
-            "gl": "Poñer o parasol no carriño",
-            "es": "Poner el parasol en el cochecito"
-          },
-          "category": "noun",
-          "lamina": "pal_sunshade",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 359
-        },
-        {
-          "id": "0_2.decembro.s1.fireplace",
-          "en": "Fireplace",
-          "gl": "Lareira",
-          "es": "Chimenea",
-          "tprAction": {
-            "gl": "Sinalar a lareira de lonxe",
-            "es": "Señalar la chimenea de lejos"
-          },
-          "category": "noun",
-          "lamina": "pal_fireplace",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 360
-        },
-        {
-          "id": "0_2.decembro.s2.cardigan",
-          "en": "Cardigan",
-          "gl": "Chaqueta de punto",
-          "es": "Rebeca",
-          "tprAction": {
-            "gl": "Abotoar a chaqueta de punto",
-            "es": "Abotonar la rebeca"
-          },
-          "category": "noun",
-          "lamina": "pal_cardigan",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 361
-        },
-        {
-          "id": "0_2.outubro.s1.toenails",
-          "en": "Toenails",
-          "gl": "Unllas dos pés",
-          "es": "Uñas de los pies",
-          "tprAction": {
-            "gl": "Contar as unllas dos pés",
-            "es": "Contar las uñas de los pies"
-          },
-          "category": "noun",
-          "lamina": "pal_toenails",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 362
+          "semantic_field": "body_care",
+          "importancia": 41.25,
+          "nivel": "frecuente",
+          "curriculum_order": 143
         }
       ]
     },
@@ -651,165 +256,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.decembro.s4.present",
-          "en": "Present",
-          "gl": "Agasallo",
-          "es": "Regalo",
-          "tprAction": {
-            "gl": "Dar un paquete pequeno",
-            "es": "Dar un paquete pequeño"
-          },
+          "id": "3_4.maio.s3.bowl",
+          "en": "Bowl",
+          "gl": "Cunca",
+          "es": "Cuenco",
           "category": "noun",
-          "lamina": "pal_present",
+          "tprAction": {
+            "gl": "Suxeitar unha cunca imaxinaria coas dúas mans",
+            "es": "Sostener un cuenco imaginario con las dos manos"
+          },
+          "lamina": "pal_bowl",
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 28.39,
-          "nivel": "complementaria",
-          "curriculum_order": 363
-        },
-        {
-          "id": "0_2.abril.s1.daisy",
-          "en": "Daisy",
-          "gl": "Margarida",
-          "es": "Margarita",
-          "tprAction": {
-            "gl": "Amosar unha margarida",
-            "es": "Enseñar una margarita"
-          },
-          "category": "noun",
-          "lamina": "pal_daisy",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 18.28,
-          "nivel": "complementaria",
-          "curriculum_order": 364
-        },
-        {
-          "id": "0_2.marzo.s2.biscuit",
-          "en": "Biscuit",
-          "gl": "Galleta",
-          "es": "Galleta",
-          "tprAction": {
-            "gl": "Partir unha galleta en dous",
-            "es": "Partir una galleta en dos"
-          },
-          "category": "noun",
-          "lamina": "pal_biscuit",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 16.28,
-          "nivel": "complementaria",
-          "curriculum_order": 365
-        },
-        {
-          "id": "0_2.xuno.s4.footprint",
-          "en": "Footprint",
-          "gl": "Pegada",
-          "es": "Huella",
-          "tprAction": {
-            "gl": "Pisar pintura e deixar a pegada",
-            "es": "Pisar pintura y dejar la huella"
-          },
-          "category": "noun",
-          "lamina": "pal_footprint",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 11.29,
-          "nivel": "complementaria",
-          "curriculum_order": 366
-        },
-        {
-          "id": "0_2.marzo.s4.peach",
-          "en": "Peach",
-          "gl": "Pexego",
-          "es": "Melocotón",
-          "tprAction": {
-            "gl": "Acariñar a pel do pexego",
-            "es": "Acariciar la piel del melocotón"
-          },
-          "category": "noun",
-          "lamina": "pal_peach",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 10.57,
-          "nivel": "complementaria",
-          "curriculum_order": 367
-        },
-        {
-          "id": "0_2.marzo.s4.melon",
-          "en": "Melon",
-          "gl": "Melón",
-          "es": "Melón",
-          "tprAction": {
-            "gl": "Tocar a cortiza do melón",
-            "es": "Tocar la corteza del melón"
-          },
-          "category": "noun",
-          "lamina": "pal_melon",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 368
-        },
-        {
-          "id": "0_2.xuno.s1.seaweed",
-          "en": "Seaweed",
-          "gl": "Algas",
-          "es": "Algas",
-          "tprAction": {
-            "gl": "Tocar unha alga mollada",
-            "es": "Tocar un alga mojada"
-          },
-          "category": "noun",
-          "lamina": "pal_seaweed",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 369
-        },
-        {
-          "id": "0_2.xuno.s4.keepsake",
-          "en": "Keepsake",
-          "gl": "Recordo",
-          "es": "Recuerdo",
-          "tprAction": {
-            "gl": "Amosar un recordo pequeno",
-            "es": "Enseñar un recuerdo pequeño"
-          },
-          "category": "noun",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 7.53,
-          "nivel": "complementaria",
-          "curriculum_order": 370
-        },
-        {
-          "id": "0_2.maio.s2.sweet-smelling-baby",
-          "en": "Sweet-smelling baby",
-          "gl": "Bebé recendente",
-          "es": "Bebé oloroso",
-          "tprAction": {
-            "gl": "Cheirar a cabeza do bebé",
-            "es": "Oler la cabeza del bebé"
-          },
-          "category": "adjective",
-          "lamina": "pal_sweet_smelling_baby",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "family_home",
-          "importancia": 35.62,
-          "nivel": "complementaria",
-          "curriculum_order": 371
+          "semantic_field": "food_table",
+          "importancia": 45.6,
+          "nivel": "frecuente",
+          "curriculum_order": 144
         }
       ]
     }

@@ -343,7 +343,10 @@ void main() {
   testWidgets('Repaso: a tarxeta de 3-4 gardada co id vello non se perde',
       (tester) async {
     final curso = programa.curso('curso_3_4')!;
-    final palabra = curso.planDoDia(9, 4, 3)!.newWords.first;
+    final palabra = curso.meses
+        .expand((m) => m.semanas)
+        .expand((s) => s.palabras)
+        .firstWhere((w) => idAntigoDaPalabra(w.id) != null);
     final vello = idAntigoDaPalabra(palabra.id)!;
     final tarxeta = FSRSCard.initial(
       id: idDaTarxetaDeRepaso(vello),

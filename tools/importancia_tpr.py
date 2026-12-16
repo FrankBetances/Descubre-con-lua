@@ -221,29 +221,69 @@ def cargar_corpus_zipf() -> dict[str, tuple[float, str, int]]:
     return out
 
 
-def _extraer_textos_json(obj, claves_objetivo: set[str] | None = None) -> list[str]:
+# Penalización progresiva por longitud para expresiones de varias palabras
+# (O-20261216-1, Paso 2.1): evita que frases largas hereden la frecuencia alta
+# de palabras sueltas y desplacen a sustantivos/verbos básicos de 1 palabra.
+PENALIZACION_LONGITUD_STEP = 0.14
+PENALIZACION_LONGITUD_MIN = 0.35
+
+# Núcleo obligatorio que, si existe en el catálogo, debe vivir en curso_0_2 o
+# curso_2_3 y nunca como complementaria (O-20261216-1, Paso 2.5).
+NUCLEO_OBLIGATORIO_0_3: tuple[str, ...] = (
+    "mummy", "daddy", "baby", "milk", "water", "ball", "dog", "cat",
+    "duck", "car", "nose", "eyes", "shoe", "book", "hello", "eat",
+    "sleep", "woof",
+)
+
+# Claves JSON que contienen texto real en inglés (nunca gl/es ni tprAction).
+CLAVES_TEXTO_INGLES = {
+    "en", "palabras", "frase_en", "ingles", "texto_en", "titulo_en",
+    "word", "words", "prompt_en", "enunciado_en", "audio_en",
+}
+
+COMILLAS_EN_RE = re.compile(r"“([^”]+)”")
+
+
+def _extraer_textos_en_json(obj) -> list[str]:
+    """Extrae exclusivamente textos en inglés de los JSON de la app.
+    En cuentos/asambleas, los campos en gl/es solo aportan citas explícitas en
+    inglés entre comillas tipográficas “...”."""
     textos: list[str] = []
-    if isinstance(obj, str):
-        if claves_objetivo is None:
-            textos.append(obj)
-    elif isinstance(obj, list):
+    if isinstance(obj, list):
         for el in obj:
-            textos.extend(_extraer_textos_json(el, claves_objetivo))
+            textos.extend(_extraer_textos_en_json(el))
     elif isinstance(obj, dict):
-        for k, v in obj.items():
-            if claves_objetivo is None or k in claves_objetivo:
-                if isinstance(v, str):
+        if obj.get("lang") == "en":
+            for k in ("text", "speech"):
+                v = obj.get(k)
+                if isinstance(v, str) and v.strip():
                     textos.append(v)
-                else:
-                    textos.extend(_extraer_textos_json(v, None))
-            else:
-                textos.extend(_extraer_textos_json(v, claves_objetivo))
+        for k, v in obj.items():
+            if k in CLAVES_TEXTO_INGLES:
+                if isinstance(v, str) and v.strip():
+                    textos.append(v)
+                elif isinstance(v, list):
+                    for item in v:
+                        if isinstance(item, str) and item.strip():
+                            textos.append(item)
+                        else:
+                            textos.extend(_extraer_textos_en_json(item))
+                elif isinstance(v, dict):
+                    textos.extend(_extraer_textos_en_json(v))
+            elif k in ("texto", "texto_gl", "texto_es", "gl", "es"):
+                if isinstance(v, str) and "“" in v:
+                    textos.extend(COMILLAS_EN_RE.findall(v))
+                elif isinstance(v, (dict, list)):
+                    textos.extend(_extraer_textos_en_json(v))
+            elif isinstance(v, (dict, list)):
+                textos.extend(_extraer_textos_en_json(v))
     return textos
 
 
 def contar_apariciones_app(tpr_items: list[dict]) -> tuple[Counter[str], Counter[str]]:
-    """Cuenta apariciones de frases exactas y tokens en los contenidos de la app:
-    biblioteca, cuentos, lecciones, asambleas, canciones y tprAction."""
+    """Cuenta apariciones de frases exactas y tokens SOLO en textos en inglés
+    de la app (biblioteca, cuentos, lecciones, asambleas, progresión, canciones
+    y órdenes en inglés de steam_do_mes.json). No trocea gl, es ni tprAction."""
     exact_counts: Counter[str] = Counter()
     token_counts: Counter[str] = Counter()
 
@@ -271,14 +311,8 @@ def contar_apariciones_app(tpr_items: list[dict]) -> tuple[Counter[str], Counter
                 data = json.loads(Path(ruta).read_text(encoding="utf-8"))
             except (OSError, json.JSONDecodeError):
                 continue
-            for txt in _extraer_textos_json(data):
+            for txt in _extraer_textos_en_json(data):
                 registrar_texto(txt)
-
-    for item in tpr_items:
-        act = item.get("tprAction") or {}
-        if isinstance(act, dict):
-            registrar_texto(str(act.get("es", "")))
-            registrar_texto(str(act.get("gl", "")))
 
     return exact_counts, token_counts
 
@@ -336,29 +370,40 @@ def calcular_importancias(tpr_items: list[dict] | None = None) -> dict[str, dict
         toks = tokens_en(en_text)
         content_toks = [t for t in toks if t not in STOPWORDS_EN] or toks
         k_plain = _clave_sin_puntuacion(en_text)
+        n_toks = max(1, len(toks))
+        len_factor = (
+            1.0
+            if n_toks == 1
+            else max(
+                PENALIZACION_LONGITUD_MIN,
+                1.0 - PENALIZACION_LONGITUD_STEP * (n_toks - 1),
+            )
+        )
 
-        # Señal (a): frecuencia en ingles_4000_uso_habitual.json
+        # Señal (a): frecuencia propia en ingles_4000_uso_habitual.json o la
+        # más baja de sus palabras de contenido, con penalización por longitud.
         zipf_vals = [corpus_zipf[t][0] for t in content_toks if t in corpus_zipf]
         if k_plain in corpus_zipf:
-            zipf_val = corpus_zipf[k_plain][0]
+            zipf_val = corpus_zipf[k_plain][0] * len_factor
             banda = corpus_zipf[k_plain][1]
         elif zipf_vals:
-            zipf_val = (sum(zipf_vals) / len(zipf_vals)) * (0.80 if len(toks) > 1 else 1.0)
-            banda = min((corpus_zipf[t][1] for t in content_toks if t in corpus_zipf), default="4k")
+            zipf_val = min(zipf_vals) * len_factor
+            banda = max(
+                (corpus_zipf[t][1] for t in content_toks if t in corpus_zipf),
+                default="4k",
+            )
         else:
             zipf_val = 0.0
             banda = "fuera"
         norm_corpus = max(0.0, min(1.0, (zipf_val - 2.2) / 5.0)) if zipf_val > 0 else 0.0
         pts_corpus = round(norm_corpus * PESO_FRECUENCIA_CORPUS, 2)
 
-        # Señal (b): repetición dentro de la app
-        if len(toks) == 1:
+        # Señal (b): repetición dentro de la app (solo textos en inglés)
+        if n_toks == 1:
             app_hits = token_counts.get(toks[0], 0)
         else:
-            app_hits = exact_counts.get(k_plain, 0) * 3 + (
-                min((token_counts.get(t, 0) for t in content_toks), default=0) // 3
-            )
-        norm_app = min(1.0, math.log1p(app_hits) / math.log1p(250))
+            app_hits = exact_counts.get(k_plain, 0) * 3
+        norm_app = min(1.0, math.log1p(app_hits) / math.log1p(120))
         pts_app = round(norm_app * PESO_REPETICION_APP, 2)
 
         # Señal (c): repetición entre cursos (1..5 cursos hoy)
@@ -373,7 +418,8 @@ def calcular_importancias(tpr_items: list[dict] | None = None) -> dict[str, dict
         steam_hit = sum(
             1 for vocab in STEAM_TRANSVERSAL.values() if any(t in vocab for t in content_toks)
         )
-        norm_transversal = min(1.0, (rutinas_hit * 0.45 + steam_hit * 0.28))
+        raw_transv = min(1.0, (rutinas_hit * 0.45 + steam_hit * 0.28))
+        norm_transversal = raw_transv * (1.0 if n_toks <= 2 else len_factor)
         pts_transversal = round(norm_transversal * PESO_UTILIDAD_TRANSVERSAL, 2)
 
         total = round(pts_corpus + pts_app + pts_cursos + pts_transversal, 2)
