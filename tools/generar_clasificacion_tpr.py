@@ -340,7 +340,7 @@ def decidir_curso_destino(
             return "curso_2_3", "contraste sensorial básico para 2-3"
         if tok in SPATIAL_WORDS or zipf >= 3.8:
             return "curso_3_4", "adjetivo/opuesto o ubicación espacial para 3-4"
-        if zipf >= 3.0:
+        if zipf >= 3.0 or tok in {"dramatic", "rhythmic"}:
             return "curso_4_5", "adjetivo descriptivo STEAM para 4-5"
         return "curso_5_6", "adjetivo avanzado para 5-6"
 
