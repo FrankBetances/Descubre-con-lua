@@ -22,93 +22,114 @@ import 'package:descubre_con_lua/features/rutinas/widgets/visual_ability_rating_
 void main() {
   late ProgramaTpr programa;
   late EscenasCurso escenas;
+  // Las edades que ya tienen escenas: el test las cubre todas.
+  final cursos = [
+    for (final c in [
+      'curso_0_2',
+      'curso_2_3',
+      'curso_3_4',
+      'curso_4_5',
+      'curso_5_6',
+    ])
+      if (File('assets/content/escenas/escenas_$c.json').existsSync()) c,
+  ];
+  EscenasCurso escenasDe(String c) => EscenasCurso.fromJson(
+        json.decode(
+          File('assets/content/escenas/escenas_$c.json').readAsStringSync(),
+        ) as Map<String, dynamic>,
+      );
 
   setUpAll(() async {
     programa = await ProgramaTpr.cargar(
       stringLoader: (path) => File(path).readAsString(),
     );
-    escenas = EscenasCurso.fromJson(
-      json.decode(
-        File('assets/content/escenas/escenas_curso_4_5.json')
-            .readAsStringSync(),
-      ) as Map<String, dynamic>,
-    );
+    escenas = escenasDe('curso_4_5');
   });
 
-  List<DailySessionStep> pasosDe(EscenaSemana escena) {
-    final curso = programa.curso('curso_4_5')!;
+  List<DailySessionStep> pasosDe(
+    EscenaSemana escena, {
+    String cursoId = 'curso_4_5',
+    EscenasCurso? delCurso,
+  }) {
+    final curso = programa.curso(cursoId)!;
     final plan = TprImportanceRepetitionEngine.buildDailySession(
       curso: curso,
       profile: const ChildRepetitionProfile(),
     );
     return DailySessionBuilder.build(
-      cursoId: 'curso_4_5',
+      cursoId: cursoId,
       activeDailyWords: [for (final e in plan.allEntries) e.word.toWordItem()],
       cursoTpr: curso,
       homePlan: plan,
       escena: escena,
-      escenasPrevias: escenas.anterioresA(escena),
+      escenasPrevias: (delCurso ?? escenas).anterioresA(escena),
     );
   }
 
-  test('las 40 semanas de 4 a 5 años tienen escena y la sesión la sigue', () {
-    expect(escenas.escenas, hasLength(40));
-    for (final escena in escenas.escenas) {
-      final pasos = pasosDe(escena);
-      final propias = [
-        for (final p in pasos)
-          if (p.kind == DailySessionStepKind.sceneQuestion && !p.isReview) p,
-      ];
-      // La cadena entera, en su orden.
-      expect(
-        [for (final p in propias) p.pregunta!.en],
-        [for (final p in escena.cadena) p.en],
-        reason: escena.id,
-      );
-      expect(propias.length, greaterThanOrEqualTo(6), reason: escena.id);
-      // La palabra nueva del día es el centro de la escena.
-      final nueva = pasos.firstWhere(
-        (p) => p.kind == DailySessionStepKind.newWordAudio,
-      );
-      expect(
-        nueva.word!.id,
-        escena.palabras[escena.centro]!.id,
-        reason: escena.id,
-      );
-      // Desde la segunda semana se repasan preguntas de escenas anteriores.
-      final repasos = [
-        for (final p in pasos)
-          if (p.kind == DailySessionStepKind.sceneQuestion && p.isReview) p,
-      ];
-      if (escena != escenas.escenas.first) {
-        expect(repasos, isNotEmpty, reason: escena.id);
-        for (final r in repasos) {
-          expect(r.escena!.id, isNot(escena.id));
+  test('cada edad con escenas: 40 semanas y la sesión sigue su escena', () {
+    expect(cursos, contains('curso_4_5'));
+    for (final c in cursos) {
+      final escenas = escenasDe(c);
+      expect(escenas.escenas, hasLength(40), reason: c);
+      for (final escena in escenas.escenas) {
+        final pasos = pasosDe(escena, cursoId: c, delCurso: escenas);
+        final propias = [
+          for (final p in pasos)
+            if (p.kind == DailySessionStepKind.sceneQuestion && !p.isReview) p,
+        ];
+        // La cadena entera, en su orden.
+        expect(
+          [for (final p in propias) p.pregunta!.en],
+          [for (final p in escena.cadena) p.en],
+          reason: escena.id,
+        );
+        expect(propias.length, greaterThanOrEqualTo(6), reason: escena.id);
+        // La palabra nueva del día es el centro de la escena.
+        final nueva = pasos.firstWhere(
+          (p) => p.kind == DailySessionStepKind.newWordAudio,
+        );
+        expect(
+          nueva.word!.id,
+          escena.palabras[escena.centro]!.id,
+          reason: escena.id,
+        );
+        // Desde la segunda semana se repasan preguntas de escenas anteriores.
+        final repasos = [
+          for (final p in pasos)
+            if (p.kind == DailySessionStepKind.sceneQuestion && p.isReview) p,
+        ];
+        if (escena != escenas.escenas.first) {
+          expect(repasos, isNotEmpty, reason: escena.id);
+          for (final r in repasos) {
+            expect(r.escena!.id, isNot(escena.id));
+          }
         }
+        final total = pasos.fold<int>(0, (s, p) => s + p.minSeconds);
+        expect(total, inInclusiveRange(240, 300), reason: escena.id);
       }
-      final total = pasos.fold<int>(0, (s, p) => s + p.minSeconds);
-      expect(total, inInclusiveRange(240, 300), reason: escena.id);
     }
   });
 
   test('las palabras nuevas del día son las de la escena, en todas las semanas',
       () {
-    final curso = programa.curso('curso_4_5')!;
-    for (final escena in escenas.escenas) {
-      final foco = [
-        for (final k in [escena.centro, ...escena.satelites])
-          programa.palabra(escena.palabras[k]!.id)!,
-      ];
-      final plan = TprImportanceRepetitionEngine.buildDailySession(
-        curso: curso,
-        profile: const ChildRepetitionProfile(),
-        foco: foco,
-      );
-      expect(
-        [for (final e in plan.newWords) e.word.id],
-        [for (final w in foco) w.id],
-        reason: escena.id,
-      );
+    for (final c in cursos) {
+      final curso = programa.curso(c)!;
+      for (final escena in escenasDe(c).escenas) {
+        final foco = [
+          for (final k in [escena.centro, ...escena.satelites])
+            programa.palabra(escena.palabras[k]!.id)!,
+        ];
+        final plan = TprImportanceRepetitionEngine.buildDailySession(
+          curso: curso,
+          profile: const ChildRepetitionProfile(),
+          foco: foco,
+        );
+        expect(
+          [for (final e in plan.newWords) e.word.id],
+          [for (final w in foco) w.id],
+          reason: escena.id,
+        );
+      }
     }
   });
 

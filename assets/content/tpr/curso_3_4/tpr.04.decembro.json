@@ -13,58 +13,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s1.red-ball",
-          "en": "Red ball",
-          "gl": "Pelota vermella",
-          "es": "Pelota roja",
-          "tprAction": {
-            "gl": "Rodar a pelota vermella",
-            "es": "Rodar la pelota roja"
-          },
+          "id": "3_4.decembro.s1.snow",
+          "en": "Snow",
+          "gl": "Neve",
+          "es": "Nieve",
           "category": "noun",
-          "lamina": "pal_red_ball",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 61.42,
-          "nivel": "prioritaria",
-          "curriculum_order": 205
-        },
-        {
-          "id": "0_2.marzo.s1.blue-cup",
-          "en": "Blue cup",
-          "gl": "Vaso azul",
-          "es": "Vaso azul",
           "tprAction": {
-            "gl": "Amosar o vaso azul",
-            "es": "Enseñar el vaso azul"
+            "gl": "Baixar os dedos amodo coma neve que cae",
+            "es": "Bajar los dedos despacio como nieve que cae"
           },
-          "category": "noun",
-          "lamina": "pal_blue_cup",
-          "steam_pillar": "arts",
+          "lamina": "pal_pal_snow",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 56.41,
+          "semantic_field": "nature_matter",
+          "importancia": 46.64,
           "nivel": "prioritaria",
-          "curriculum_order": 206
-        },
-        {
-          "id": "0_2.marzo.s1.sky-blue",
-          "en": "Sky blue",
-          "gl": "Azul ceo",
-          "es": "Azul cielo",
-          "tprAction": {
-            "gl": "Sinalar o ceo azul",
-            "es": "Señalar el cielo azul"
-          },
-          "category": "adjective",
-          "lamina": "pal_sky_blue",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 52.41,
-          "nivel": "frecuente",
-          "curriculum_order": 207
+          "curriculum_order": 211
         },
         {
           "id": "5_6.xuno.s1.memory-lane",
@@ -83,25 +47,25 @@
           "semantic_field": "music_art",
           "importancia": 52.12,
           "nivel": "complementaria",
-          "curriculum_order": 208
+          "curriculum_order": 212
         },
         {
-          "id": "3_4.decembro.s1.snow",
-          "en": "Snow",
-          "gl": "Neve",
-          "es": "Nieve",
-          "category": "noun",
+          "id": "2_3.xuno.s1.boat-sail",
+          "en": "White sail",
+          "gl": "Vela branca",
+          "es": "Vela blanca",
           "tprAction": {
-            "gl": "Baixar os dedos amodo coma neve que cae",
-            "es": "Bajar los dedos despacio como nieve que cae"
+            "gl": "Abrir os brazos coma unha vela",
+            "es": "Abrir los brazos como una vela"
           },
-          "lamina": "pal_pal_snow",
-          "steam_pillar": "science",
+          "category": "noun",
+          "lamina": "pal_white_sail",
+          "steam_pillar": "arts",
           "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 46.64,
+          "semantic_field": "colors_shapes",
+          "importancia": 41.39,
           "nivel": "complementaria",
-          "curriculum_order": 209
+          "curriculum_order": 213
         },
         {
           "id": "2_3.decembro.s1.drain",
@@ -119,7 +83,7 @@
           "semantic_field": "nature_matter",
           "importancia": 25.26,
           "nivel": "complementaria",
-          "curriculum_order": 210
+          "curriculum_order": 214
         },
         {
           "id": "4_5.outubro.s4.echo",
@@ -137,7 +101,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.05,
           "nivel": "complementaria",
-          "curriculum_order": 211
+          "curriculum_order": 215
         },
         {
           "id": "4_5.febreiro.s4.talk-back",
@@ -154,7 +118,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.77,
           "nivel": "complementaria",
-          "curriculum_order": 212
+          "curriculum_order": 216
         },
         {
           "id": "0_2.outubro.s4.grasp",
@@ -172,25 +136,25 @@
           "semantic_field": "movement_tpr",
           "importancia": 21.06,
           "nivel": "complementaria",
-          "curriculum_order": 213
+          "curriculum_order": 217
         },
         {
-          "id": "0_2.maio.s2.squeaky-clean",
-          "en": "Squeaky clean",
-          "gl": "Limpísimo",
-          "es": "Limpísimo",
+          "id": "2_3.febreiro.s3.snowy-white",
+          "en": "Snowy white",
+          "gl": "Branco coma a neve",
+          "es": "Blanco como la nieve",
           "tprAction": {
-            "gl": "Fregar a man ata que «chía»",
-            "es": "Frotar la mano hasta que «chirría»"
+            "gl": "Sinalar algo branco",
+            "es": "Señalar algo blanco"
           },
           "category": "adjective",
-          "lamina": "pal_squeaky_clean",
-          "steam_pillar": "core_language",
+          "lamina": "pal_snowy_white",
+          "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 40.17,
+          "semantic_field": "colors_shapes",
+          "importancia": 50.42,
           "nivel": "complementaria",
-          "curriculum_order": 214
+          "curriculum_order": 218
         },
         {
           "id": "4_5.decembro.s3.brightest",
@@ -209,7 +173,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.06,
           "nivel": "complementaria",
-          "curriculum_order": 215
+          "curriculum_order": 219
         },
         {
           "id": "4_5.novembro.s1.downhill",
@@ -228,7 +192,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.48,
           "nivel": "complementaria",
-          "curriculum_order": 216
+          "curriculum_order": 220
         }
       ]
     },
@@ -240,22 +204,76 @@
       },
       "palabras": [
         {
-          "id": "2_3.abril.s3.quiet-corner",
-          "en": "Quiet corner",
-          "gl": "Recuncho tranquilo",
-          "es": "Rincón tranquilo",
+          "id": "3_4.decembro.s2.candle",
+          "en": "Candle",
+          "gl": "Vela",
+          "es": "Vela",
+          "category": "noun",
           "tprAction": {
-            "gl": "Sentarse no recuncho",
-            "es": "Sentarse en el rincón"
+            "gl": "Soprar amodo unha vela imaxinaria",
+            "es": "Soplar despacio una vela imaginaria"
+          },
+          "lamina": "pal_pal_candle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.9,
+          "nivel": "prioritaria",
+          "curriculum_order": 221
+        },
+        {
+          "id": "4_5.decembro.s3.light-show",
+          "en": "Light show",
+          "gl": "Espectáculo de luces",
+          "es": "Espectáculo de luces",
+          "tprAction": {
+            "gl": "Mover as mans cambiando de cor",
+            "es": "Mover las manos cambiando de color"
           },
           "category": "noun",
-          "lamina": "pal_quiet_corner",
-          "steam_pillar": "arts",
+          "lamina": "pal_light_show",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 59.07,
-          "nivel": "prioritaria",
-          "curriculum_order": 217
+          "importancia": 56.09,
+          "nivel": "frecuente",
+          "curriculum_order": 222
+        },
+        {
+          "id": "5_6.xaneiro.s2.lantern-light",
+          "en": "Lantern light",
+          "gl": "Luz de candil",
+          "es": "Luz de candil",
+          "tprAction": {
+            "gl": "Suxeitar unha luz pequena",
+            "es": "Sostener una luz pequeña"
+          },
+          "category": "noun",
+          "lamina": "pal_lantern_light",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 56.09,
+          "nivel": "frecuente",
+          "curriculum_order": 223
+        },
+        {
+          "id": "4_5.decembro.s3.light-up",
+          "en": "Light up",
+          "gl": "Iluminar",
+          "es": "Iluminar",
+          "tprAction": {
+            "gl": "Abrir as mans de súpeto",
+            "es": "Abrir las manos de golpe"
+          },
+          "category": "verb",
+          "lamina": "pal_light_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 56.09,
+          "nivel": "frecuente",
+          "curriculum_order": 224
         },
         {
           "id": "0_2.marzo.s4.slurp-up",
@@ -272,8 +290,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
           "importancia": 55.72,
-          "nivel": "prioritaria",
-          "curriculum_order": 218
+          "nivel": "frecuente",
+          "curriculum_order": 225
         },
         {
           "id": "5_6.outubro.s1.sniff-out",
@@ -291,43 +309,61 @@
           "semantic_field": "spatial_logic",
           "importancia": 55.66,
           "nivel": "frecuente",
-          "curriculum_order": 219
+          "curriculum_order": 226
         },
         {
-          "id": "0_2.marzo.s1.yellow-duck",
-          "en": "Yellow duck",
-          "gl": "Pato amarelo",
-          "es": "Pato amarillo",
+          "id": "2_3.novembro.s3.light-steps",
+          "en": "Light steps",
+          "gl": "Pasos lixeiros",
+          "es": "Pasos ligeros",
           "tprAction": {
-            "gl": "Flotar o pato amarelo",
-            "es": "Flotar el pato amarillo"
+            "gl": "Pisar moi suave",
+            "es": "Pisar muy suave"
           },
-          "category": "noun",
-          "lamina": "pal_yellow_duck",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 44.24,
-          "nivel": "complementaria",
-          "curriculum_order": 220
+          "category": "adjective",
+          "lamina": "pal_light_steps",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 56.09,
+          "nivel": "frecuente",
+          "curriculum_order": 227
         },
         {
-          "id": "3_4.decembro.s2.candle",
-          "en": "Candle",
-          "gl": "Vela",
-          "es": "Vela",
+          "id": "3_4.xaneiro.s3.traffic-light",
+          "en": "Traffic light",
+          "gl": "Semáforo",
+          "es": "Semáforo",
           "category": "noun",
           "tprAction": {
-            "gl": "Soprar amodo unha vela imaxinaria",
-            "es": "Soplar despacio una vela imaginaria"
+            "gl": "Levantar a man para parar e baixala para seguir",
+            "es": "Levantar la mano para parar y bajarla para seguir"
           },
-          "lamina": "pal_pal_candle",
-          "steam_pillar": "core_language",
+          "lamina": "pal_traffic_light",
+          "steam_pillar": "science",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 31.9,
+          "semantic_field": "daily_routines",
+          "importancia": 53.2,
           "nivel": "complementaria",
-          "curriculum_order": 221
+          "curriculum_order": 228
+        },
+        {
+          "id": "4_5.decembro.s3.light-bulb",
+          "en": "Light bulb",
+          "gl": "Bombilla",
+          "es": "Bombilla",
+          "tprAction": {
+            "gl": "Facer unha bóla coas mans",
+            "es": "Hacer una bola con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_light_bulb",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 46.03,
+          "nivel": "complementaria",
+          "curriculum_order": 229
         },
         {
           "id": "5_6.xaneiro.s1.symbol",
@@ -344,7 +380,7 @@
           "semantic_field": "music_art",
           "importancia": 23.44,
           "nivel": "complementaria",
-          "curriculum_order": 222
+          "curriculum_order": 230
         },
         {
           "id": "5_6.abril.s1.rubbish",
@@ -362,7 +398,7 @@
           "semantic_field": "everyday_world",
           "importancia": 20.36,
           "nivel": "complementaria",
-          "curriculum_order": 223
+          "curriculum_order": 231
         },
         {
           "id": "2_3.decembro.s1.splash-around",
@@ -380,7 +416,7 @@
           "semantic_field": "daily_routines",
           "importancia": 40.43,
           "nivel": "complementaria",
-          "curriculum_order": 224
+          "curriculum_order": 232
         },
         {
           "id": "3_4.xuno.s4.celebrate",
@@ -398,7 +434,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.57,
           "nivel": "complementaria",
-          "curriculum_order": 225
+          "curriculum_order": 233
         },
         {
           "id": "3_4.decembro.s4.cheer",
@@ -415,7 +451,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.19,
           "nivel": "complementaria",
-          "curriculum_order": 226
+          "curriculum_order": 234
         },
         {
           "id": "5_6.abril.s4.communicate",
@@ -432,7 +468,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.67,
           "nivel": "complementaria",
-          "curriculum_order": 227
+          "curriculum_order": 235
         },
         {
           "id": "3_4.decembro.s3.awake",
@@ -450,7 +486,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 37.32,
           "nivel": "complementaria",
-          "curriculum_order": 228
+          "curriculum_order": 236
         }
       ]
     },
@@ -461,6 +497,60 @@
         "es": "Buenas noches"
       },
       "palabras": [
+        {
+          "id": "3_4.setembro.s4.teddy",
+          "en": "Teddy",
+          "gl": "Osiño de peluche",
+          "es": "Osito de peluche",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrazar un osiño imaxinario contra o peito",
+            "es": "Abrazar un osito imaginario contra el pecho"
+          },
+          "lamina": "pal_teddy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.68,
+          "nivel": "frecuente",
+          "curriculum_order": 237
+        },
+        {
+          "id": "3_4.decembro.s3.pyjamas",
+          "en": "Pyjamas",
+          "gl": "Pixama",
+          "es": "Pijama",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Meter un brazo e logo o outro nun pixama imaxinario",
+            "es": "Meter un brazo y luego el otro en un pijama imaginario"
+          },
+          "lamina": "pal_pyjamas",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 238
+        },
+        {
+          "id": "5_6.outubro.s4.night-light",
+          "en": "Night light",
+          "gl": "Luz de noite",
+          "es": "Luz de noche",
+          "tprAction": {
+            "gl": "Facer unha luz pequena coas mans",
+            "es": "Hacer una luz pequeña con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_night_light",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 64.77,
+          "nivel": "frecuente",
+          "curriculum_order": 239
+        },
         {
           "id": "2_3.setembro.s3.in-order",
           "en": "In order",
@@ -476,44 +566,8 @@
           "curriculum_block": "adjective_opposite",
           "semantic_field": "spatial_logic",
           "importancia": 57.05,
-          "nivel": "prioritaria",
-          "curriculum_order": 229
-        },
-        {
-          "id": "5_6.maio.s4.quiet-time",
-          "en": "Quiet time",
-          "gl": "Tempo tranquilo",
-          "es": "Tiempo tranquilo",
-          "tprAction": {
-            "gl": "Sentarse en silencio",
-            "es": "Sentarse en silencio"
-          },
-          "category": "noun",
-          "lamina": "pal_quiet_time",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 53.64,
           "nivel": "frecuente",
-          "curriculum_order": 230
-        },
-        {
-          "id": "2_3.febreiro.s4.big-drum",
-          "en": "Big drum",
-          "gl": "Bombo",
-          "es": "Bombo",
-          "tprAction": {
-            "gl": "Bater no bombo ao marchar",
-            "es": "Golpear el bombo al marchar"
-          },
-          "category": "noun",
-          "lamina": "pal_big_drum",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 48.74,
-          "nivel": "frecuente",
-          "curriculum_order": 231
+          "curriculum_order": 240
         },
         {
           "id": "0_2.febreiro.s4.rhythm",
@@ -531,7 +585,7 @@
           "semantic_field": "music_art",
           "importancia": 42.01,
           "nivel": "complementaria",
-          "curriculum_order": 232
+          "curriculum_order": 241
         },
         {
           "id": "3_4.marzo.s1.pencil",
@@ -549,7 +603,7 @@
           "semantic_field": "music_art",
           "importancia": 34.79,
           "nivel": "complementaria",
-          "curriculum_order": 233
+          "curriculum_order": 242
         },
         {
           "id": "2_3.marzo.s4.tomato",
@@ -567,7 +621,7 @@
           "semantic_field": "music_art",
           "importancia": 29.63,
           "nivel": "complementaria",
-          "curriculum_order": 234
+          "curriculum_order": 243
         },
         {
           "id": "5_6.febreiro.s3.choir",
@@ -585,7 +639,7 @@
           "semantic_field": "music_art",
           "importancia": 24.77,
           "nivel": "complementaria",
-          "curriculum_order": 235
+          "curriculum_order": 244
         },
         {
           "id": "5_6.setembro.s4.signature",
@@ -602,7 +656,7 @@
           "semantic_field": "everyday_world",
           "importancia": 23.02,
           "nivel": "complementaria",
-          "curriculum_order": 236
+          "curriculum_order": 245
         },
         {
           "id": "0_2.marzo.s1.toss",
@@ -620,7 +674,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 20.64,
           "nivel": "complementaria",
-          "curriculum_order": 237
+          "curriculum_order": 246
         },
         {
           "id": "0_2.decembro.s4.merry",
@@ -637,7 +691,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.46,
           "nivel": "complementaria",
-          "curriculum_order": 238
+          "curriculum_order": 247
         },
         {
           "id": "2_3.outubro.s4.lively",
@@ -654,7 +708,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 20.29,
           "nivel": "complementaria",
-          "curriculum_order": 239
+          "curriculum_order": 248
         },
         {
           "id": "3_4.decembro.s3.sweet-dreams",
@@ -672,7 +726,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.56,
           "nivel": "complementaria",
-          "curriculum_order": 240
+          "curriculum_order": 249
         }
       ]
     },
@@ -683,6 +737,24 @@
         "es": "Fiesta de invierno"
       },
       "palabras": [
+        {
+          "id": "3_4.decembro.s4.balloon",
+          "en": "Balloon",
+          "gl": "Globo",
+          "es": "Globo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Inflar un globo imaxinario coas meixelas",
+            "es": "Inflar un globo imaginario con los mofletes"
+          },
+          "lamina": "pal_balloon",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.07,
+          "nivel": "frecuente",
+          "curriculum_order": 250
+        },
         {
           "id": "3_4.marzo.s1.colour",
           "en": "Colour",
@@ -698,8 +770,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "colors_shapes",
           "importancia": 57.51,
-          "nivel": "prioritaria",
-          "curriculum_order": 241
+          "nivel": "frecuente",
+          "curriculum_order": 251
         },
         {
           "id": "0_2.febreiro.s1.peep-out",
@@ -716,26 +788,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
           "importancia": 55.66,
-          "nivel": "prioritaria",
-          "curriculum_order": 242
-        },
-        {
-          "id": "0_2.abril.s1.green-shoot",
-          "en": "Green shoot",
-          "gl": "Gromo",
-          "es": "Brote",
-          "tprAction": {
-            "gl": "Subir un dedo dende o puño",
-            "es": "Subir un dedo desde el puño"
-          },
-          "category": "noun",
-          "lamina": "semente",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 45.72,
-          "nivel": "complementaria",
-          "curriculum_order": 243
+          "nivel": "frecuente",
+          "curriculum_order": 252
         },
         {
           "id": "0_2.marzo.s1.colour-card",
@@ -753,7 +807,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 44.28,
           "nivel": "complementaria",
-          "curriculum_order": 244
+          "curriculum_order": 253
         },
         {
           "id": "4_5.novembro.s4.colour-hunt",
@@ -771,43 +825,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 44.28,
           "nivel": "complementaria",
-          "curriculum_order": 245
-        },
-        {
-          "id": "0_2.marzo.s4.orange-slice",
-          "en": "Orange slice",
-          "gl": "Gallo de laranxa",
-          "es": "Gajo de naranja",
-          "tprAction": {
-            "gl": "Amosar un gallo de laranxa",
-            "es": "Enseñar un gajo de naranja"
-          },
-          "category": "noun",
-          "lamina": "pal_orange_slice",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "colors_shapes",
-          "importancia": 42.98,
-          "nivel": "complementaria",
-          "curriculum_order": 246
-        },
-        {
-          "id": "3_4.decembro.s4.balloon",
-          "en": "Balloon",
-          "gl": "Globo",
-          "es": "Globo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Inflar un globo imaxinario coas meixelas",
-            "es": "Inflar un globo imaginario con los mofletes"
-          },
-          "lamina": "pal_balloon",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.07,
-          "nivel": "complementaria",
-          "curriculum_order": 247
+          "curriculum_order": 254
         },
         {
           "id": "5_6.febreiro.s1.verse",
@@ -824,7 +842,7 @@
           "semantic_field": "music_art",
           "importancia": 22.53,
           "nivel": "complementaria",
-          "curriculum_order": 248
+          "curriculum_order": 255
         },
         {
           "id": "3_4.decembro.s4.bow",
@@ -842,7 +860,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.64,
           "nivel": "complementaria",
-          "curriculum_order": 249
+          "curriculum_order": 256
         },
         {
           "id": "0_2.marzo.s4.suck",
@@ -860,7 +878,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.21,
           "nivel": "complementaria",
-          "curriculum_order": 250
+          "curriculum_order": 257
         },
         {
           "id": "3_4.decembro.s4.delicious",
@@ -878,25 +896,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 39.58,
           "nivel": "complementaria",
-          "curriculum_order": 251
-        },
-        {
-          "id": "4_5.maio.s3.colour-striped",
-          "en": "Rainbow-striped",
-          "gl": "De raias de cores",
-          "es": "De rayas de colores",
-          "tprAction": {
-            "gl": "Debuxar un arco de cores",
-            "es": "Dibujar un arco de colores"
-          },
-          "category": "adjective",
-          "lamina": "pal_rainbow_striped",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 32.65,
-          "nivel": "complementaria",
-          "curriculum_order": 252
+          "curriculum_order": 258
         },
         {
           "id": "4_5.xaneiro.s1.opposite",
@@ -914,7 +914,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 25.61,
           "nivel": "complementaria",
-          "curriculum_order": 253
+          "curriculum_order": 259
         }
       ]
     }

@@ -25,6 +25,10 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "tools"))
 from gen_escenas import nombra  # noqa: E402
+# Los tipos que la tarjeta de Hoy sabe decir (escena_da_semana_card.dart).
+TIPOS = {"accion", "color", "con", "contiene", "contrario", "estacion", "lugar",
+         "necesita", "partes", "peso", "protege", "sabor", "sensacion", "sonido",
+         "steam", "tamano", "tipo"}
 CURSOS = ["curso_0_2", "curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
 
 
@@ -57,6 +61,9 @@ def main() -> int:
                 fallos.append(f"{n}: {len(e['satelites'])} satélites, al menos 4")
             if len(e["conexiones"]) < 3:
                 fallos.append(f"{n}: {len(e['conexiones'])} conexiones, al menos 3")
+            for c in e["conexiones"]:
+                if c["tipo"] not in TIPOS:
+                    fallos.append(f"{n}: conexión de tipo desconocido {c['tipo']}")
             if len(e["cadena"]) < 6:
                 fallos.append(f"{n}: {len(e['cadena'])} preguntas, al menos 6")
             propias = {e["centro"], *e["satelites"]}

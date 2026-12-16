@@ -37,6 +37,14 @@ class EscenaDaSemanaCard extends StatelessWidget {
     'estacion': LocalizedString(gl: 'vai con', es: 'va con'),
     'necesita': LocalizedString(gl: 'necesita', es: 'necesita'),
     'protege': LocalizedString(gl: 'protexe con', es: 'protege con'),
+    'con': LocalizedString(gl: 'vai con', es: 'va con'),
+    'contiene': LocalizedString(gl: 'leva dentro', es: 'lleva dentro'),
+    'peso': LocalizedString(gl: 'pesa', es: 'pesa'),
+    'sabor': LocalizedString(gl: 'sabe', es: 'sabe'),
+    'sensacion': LocalizedString(gl: 'é', es: 'es'),
+    'sonido': LocalizedString(gl: 'soa', es: 'suena'),
+    'steam': LocalizedString(
+        gl: 'no experimento, con', es: 'en el experimento, con'),
   };
 
   @override
