@@ -925,3 +925,13 @@ Reparto: Claude Code. Orden de trabajo: 4-5, 3-4, 2-3, 5-6 y 0-2, sin parar entr
 - [x] La lista de palabras de cada semana empieza por las palabras de su escena y encaja con su tema
   Evidencia: tools/check_escenas.py comprueba las 1202 palabras centro y satélite de las 200 escenas: cada una está entre las primeras de la lista de su semana o, si ya salió en una escena anterior, en una semana anterior (el catálogo no repite palabra). 0 fallos.
 - [ ] Capturas en castellano de la sesión de una escena por edad, mirada la app arrancada; gates, flutter test y CI de main en verde
+
+## O-20261216-3 · Generar las voces, arreglar lo que falle y compilar
+Estado: abierta
+> (16/12/2026) «Generar las voces primero, arregla lo que hace falta arreglar y después genera el build»
+Fuente: .github/workflows/voice-assets.yml (voces), .github/workflows/ci.yml (gates y APK) e .github/workflows/ios-testflight.yml (compilación iOS); rama claude/upbeat-pasteur-z5zxfb.
+Reparto: Claude Code.
+
+- [ ] El flujo Generate Voice Assets termina en verde en la rama y tools/check_voice_coverage.py da 0 locuciones sin grabación
+- [ ] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
+- [ ] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
