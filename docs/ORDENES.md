@@ -925,7 +925,8 @@ Reparto: Claude Code. Orden de trabajo: 4-5, 3-4, 2-3, 5-6 y 0-2, sin parar entr
   Evidencia: test/features/rutinas/escena_sesion_test.dart (6 tests: cadena en orden en las cinco edades, centro como palabra nueva, repasos de las escenas anteriores, 240-300 s, y un widget test que toca cada paso de la escena del árbol). App arrancada el 16/12/2026 por Inicio, En casa, Hoy, Cápsula 1 · Sesión guiada con Lúa: docs/capturas/escena-pregunta-0_2-gl.png (Luces de invierno), escena-pregunta-2_3-es.png (Ropa de invierno), escena-pregunta-3_4-es.png (Buenas noches), escena-pregunta-es.png (4-5, Luces de la villa) y escena-pregunta-5_6-es.png (El paso de los meses); tarjeta de Hoy en escena-hoy-0_2-gl.png, escena-hoy-2_3-es.png, escena-hoy-3_4-es.png, escena-hoy-es.png y escena-hoy-5_6-es.png.
 - [x] La lista de palabras de cada semana empieza por las palabras de su escena y encaja con su tema
   Evidencia: tools/check_escenas.py comprueba las 1202 palabras centro y satélite de las 200 escenas: cada una está entre las primeras de la lista de su semana o, si ya salió en una escena anterior, en una semana anterior (el catálogo no repite palabra). 0 fallos.
-- [ ] Capturas en castellano de la sesión de una escena por edad, mirada la app arrancada; gates, flutter test y CI de main en verde
+- [x] Capturas en castellano de la sesión de una escena por edad, mirada la app arrancada; gates, flutter test y CI de main en verde
+  Evidencia: docs/capturas/escena-hoy-*.png y escena-pregunta-*.png de las cinco edades, sacadas de la app arrancada en escritorio Linux; flutter test --exclude-tags capturas: 1730 en verde; Gates de la rama run 49906934973 y de main run 49913872440 en verde sobre el commit e75d14f8e.
 
 ## O-20261216-3 · Generar las voces, arreglar lo que falle y compilar
 Estado: abierta
@@ -935,5 +936,7 @@ Reparto: Claude Code.
 
 - [x] El flujo Generate Voice Assets termina en verde en la rama y tools/check_voice_coverage.py da 0 locuciones sin grabación
   Evidencia: run 49899069043 en verde; check_voice_coverage.py: 48893 locuciones, todas con grabación. Arreglo previo: versiones fijas de torch 2.15.0, torchaudio 2.11.1 y coqui-tts 0.26.2 en voice-assets.yml (commit df443c2be), porque torch 2.16 rompía la voz gallega.
-- [ ] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
+- [x] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
+  Evidencia: Gates run 49906934973 en verde sobre e75d14f8e, tras arreglar en la rama el gesto de pisar fuerte, las frases sueltas de 0 a 2 y 2 a 3 y el desplazamiento de criancas_test.
 - [ ] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
+  Hecho en parte: main en e75d14f8e con subir_a_main.sh; Gates de main run 49913872440 en verde con los artefactos android-apk y android-aab. Falta iOS: el run 49913872646 se quedó dos veces sin máquina macos-26 por capacidad de GitHub, sin llegar a ejecutar ningún paso; relanzado.
