@@ -919,7 +919,8 @@ Reparto: Claude Code. Orden de trabajo: 4-5, 3-4, 2-3, 5-6 y 0-2, sin parar entr
   Evidencia: tools/check_escenas.py (siete preguntas por escena, tres lenguas, cada palabra enseñada la dice la frase, cada pregunta de tocar nombra su respuesta) y tools/check_sin_repetir.py («ninguno pide repetir, traducir ni cómo se dice»).
 - [x] Ninguna escena usa vocabulario de una edad mayor; cada cadena repasa al menos una palabra de una escena anterior; todas las palabras de las escenas existen en assets/content/tpr/ con lámina; lo comprueba tools/check_escenas.py en tools/gates.sh
   Evidencia: tools/check_escenas.py en verde para las cinco edades (edad, repaso de fuera de la escena, catálogo y lámina de las tres opciones).
-- [ ] Las frases nuevas de Lúa tienen su audio en inglés, castellano y gallego (voice-corpus.json y check_voice_coverage.py)
+- [x] Las frases nuevas de Lúa tienen su audio en inglés, castellano y gallego (voice-corpus.json y check_voice_coverage.py)
+  Evidencia: tools/check_voice_coverage.py da «OK: 48893 locutions, every recording present» tras el commit 9b2ee51c7 del flujo Generate Voice Assets (run 49899069043, «Quedan 0 locucións galegas sen gravar»).
 - [x] Camino Inicio, Hoy en casa, sesión diaria con Lúa: la sesión sigue la cadena de la escena de la semana (toca el árbol, dónde están las hojas, de qué color son, cuéntalas) con las láminas para elegir, y los repasos van dentro de las cadenas; un test toca cada paso y ve aparecer el siguiente
   Evidencia: test/features/rutinas/escena_sesion_test.dart (6 tests: cadena en orden en las cinco edades, centro como palabra nueva, repasos de las escenas anteriores, 240-300 s, y un widget test que toca cada paso de la escena del árbol). App arrancada el 16/12/2026 por Inicio, En casa, Hoy, Cápsula 1 · Sesión guiada con Lúa: docs/capturas/escena-pregunta-0_2-gl.png (Luces de invierno), escena-pregunta-2_3-es.png (Ropa de invierno), escena-pregunta-3_4-es.png (Buenas noches), escena-pregunta-es.png (4-5, Luces de la villa) y escena-pregunta-5_6-es.png (El paso de los meses); tarjeta de Hoy en escena-hoy-0_2-gl.png, escena-hoy-2_3-es.png, escena-hoy-3_4-es.png, escena-hoy-es.png y escena-hoy-5_6-es.png.
 - [x] La lista de palabras de cada semana empieza por las palabras de su escena y encaja con su tema
@@ -932,6 +933,7 @@ Estado: abierta
 Fuente: .github/workflows/voice-assets.yml (voces), .github/workflows/ci.yml (gates y APK) e .github/workflows/ios-testflight.yml (compilación iOS); rama claude/upbeat-pasteur-z5zxfb.
 Reparto: Claude Code.
 
-- [ ] El flujo Generate Voice Assets termina en verde en la rama y tools/check_voice_coverage.py da 0 locuciones sin grabación
+- [x] El flujo Generate Voice Assets termina en verde en la rama y tools/check_voice_coverage.py da 0 locuciones sin grabación
+  Evidencia: run 49899069043 en verde; check_voice_coverage.py: 48893 locuciones, todas con grabación. Arreglo previo: versiones fijas de torch 2.15.0, torchaudio 2.11.1 y coqui-tts 0.26.2 en voice-assets.yml (commit df443c2be), porque torch 2.16 rompía la voz gallega.
 - [ ] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
 - [ ] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
