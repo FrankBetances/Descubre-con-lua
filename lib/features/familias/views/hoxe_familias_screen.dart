@@ -15,6 +15,7 @@ import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
+import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/storage/calendario_store.dart';
 import '../../../core/theme/app_theme.dart';
@@ -1035,12 +1036,28 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                   for (final w in plan?.newWords ?? const <TprWord>[])
                     w.toWordItem(),
                 ];
+                final casa = CrianzaDaCasa.maybeOf(context);
+                final cStore = casa?.store;
+                final cId = nenoActivo?.id;
+                final cursoTpr =
+                    widget.repository.programaTprSync?.curso(widget.cursoId);
+                final childProfile = (cStore != null && cId != null)
+                    ? cStore.repeticionDe(cId)
+                    : const ChildRepetitionProfile();
+                final homePlan = cursoTpr != null
+                    ? TprImportanceRepetitionEngine.buildDailySession(
+                        curso: cursoTpr,
+                        profile: childProfile,
+                      )
+                    : null;
                 final activeWords =
                     DailyMicroCapsulesPlanner.resolveActiveDailyWords(
                   cursoId: widget.cursoId,
                   ageMonths: nenoActivo?.mesesEn(agora),
                   wordScores: _abilityStore.wordScores,
                   lessonWords: lessonWords,
+                  cursoTpr: cursoTpr,
+                  childProfile: childProfile,
                 );
                 return DailyMicroCapsulesPlanner(
                   cursoId: widget.cursoId,
@@ -1049,6 +1066,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                   onLanguageChanged: widget.onLanguageChanged,
                   audioService: widget.audioService,
                   abilityStore: _abilityStore,
+                  criancasStore: cStore,
+                  crianzaId: cId,
+                  cursoTpr: cursoTpr,
+                  homeSessionPlan: homePlan,
                   activeDailyWords: activeWords,
                   agora: agora,
                 );

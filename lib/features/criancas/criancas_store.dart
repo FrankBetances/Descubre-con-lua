@@ -1,8 +1,10 @@
 import 'package:flutter/foundation.dart';
 
+import '../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../core/fsrs_service.dart';
 import '../../core/storage/local_store.dart';
 import '../../data/models/fsrs_card_model.dart';
+import '../../data/models/tpr_curriculum_scheduler.dart';
 import 'axuste_semanal.dart';
 import 'xogo_lua.dart';
 
@@ -307,6 +309,10 @@ class CriancasStore extends ChangeNotifier {
   /// Claves (`cursoMenor__cursoMaior/mes/semana`) de retos de hermanos completados (M3).
   final Set<String> _retosIrmans = {};
 
+  /// niño → estado de repetición espaciada por importancia (O-20261215-1):
+  /// solo contadores enteros y estado de dominio, sin fechas ni horas.
+  final Map<String, ChildRepetitionProfile> _repeticion = {};
+
   bool _cargado = false;
   bool get cargado => _cargado;
 
@@ -339,6 +345,7 @@ class CriancasStore extends ChangeNotifier {
     _escoitas.clear();
     _axustes.clear();
     _retosIrmans.clear();
+    _repeticion.clear();
     if (j != null) {
       if (j['xogo'] case final Map x) {
         for (final e in x.entries) {
@@ -414,6 +421,15 @@ class CriancasStore extends ChangeNotifier {
           if (x is String && x.isNotEmpty) _retosIrmans.add(x);
         }
       }
+      final rep = j['repeticion'];
+      if (rep is Map) {
+        for (final porNeno in rep.entries) {
+          final parsed = ChildRepetitionProfile.fromJson(porNeno.value);
+          if (parsed.sesion > 0 || parsed.palabras.isNotEmpty) {
+            _repeticion[porNeno.key.toString()] = parsed;
+          }
+        }
+      }
     }
     _cargado = true;
     notifyListeners();
@@ -456,7 +472,102 @@ class CriancasStore extends ChangeNotifier {
           },
         if (_retosIrmans.isNotEmpty && _criancas.length >= 2)
           'retosIrmans': (_retosIrmans.toList()..sort()),
+        if (_repeticion.entries.any(
+          (e) =>
+              _criancas.any((c) => c.id == e.key) &&
+              (e.value.sesion > 0 || e.value.palabras.isNotEmpty),
+        ))
+          'repeticion': {
+            for (final e in _repeticion.entries)
+              if (_criancas.any((c) => c.id == e.key) &&
+                  (e.value.sesion > 0 || e.value.palabras.isNotEmpty))
+                e.key: e.value.toJson(),
+          },
       };
+
+  /// Perfil de repetición espaciada por importancia de un niño (O-20261215-1).
+  ChildRepetitionProfile repeticionDe(String id) =>
+      _repeticion[id] ?? const ChildRepetitionProfile();
+
+  /// Registra el cierre de una sesión diaria en casa y actualiza los contadores
+  /// de repetición del niño en `criancas.json` (sin crear otro fichero).
+  Future<ChildRepetitionProfile> rexistrarSesionRepeticion(
+    String id,
+    HomeDailySessionPlan plan, {
+    Map<String, bool> needsHelpByWordId = const {},
+  }) async {
+    final prev = repeticionDe(id);
+    final updated = TprImportanceRepetitionEngine.applySession(
+      plan: plan,
+      profile: prev,
+      needsHelpByWordId: needsHelpByWordId,
+    );
+    _repeticion[id] = updated;
+    // Mantiene sincronizado el contador de escuchas sin duplicar lógica.
+    final esc = _escoitas.putIfAbsent(id, () => {});
+    for (final entry in plan.allEntries) {
+      final k = claveRepaso(entry.word.en);
+      if (k.isNotEmpty) {
+        esc[k] = (esc[k] ?? 0) + entry.plannedExposures;
+      }
+    }
+    await _gardar();
+    return updated;
+  }
+
+  /// Paso 2.7 (O-20261215-1): migra las marcas de «la entiende» / «la dice»
+  /// guardadas por `curso/mes/semana` cuando una palabra se reubicó en otro
+  /// curso, mes o semana en `assets/content/tpr/`. Ninguna marca se pierde.
+  Future<int> migrarObservacionsConPrograma(ProgramaTpr programa) async {
+    final porCursoYEn = <String, Map<String, String>>{};
+    final globalPorEn = <String, String>{};
+    for (final c in programa.cursos) {
+      final mapa = porCursoYEn.putIfAbsent(c.id, () => {});
+      for (final m in c.meses) {
+        for (final s in m.semanas) {
+          final destKey = semana(c.id, m.mesCalendario, s.semana);
+          for (final w in s.palabras) {
+            final k = claveRepaso(w.en);
+            mapa.putIfAbsent(k, () => destKey);
+            globalPorEn.putIfAbsent(k, () => destKey);
+          }
+        }
+      }
+    }
+
+    var migradas = 0;
+    for (final nenoId in _obs.keys.toList()) {
+      final origSemanas = _obs[nenoId];
+      if (origSemanas == null || origSemanas.isEmpty) continue;
+      final novasSemanas = <String, Map<String, int>>{};
+      var mudouNeno = false;
+      for (final semEntry in origSemanas.entries) {
+        final oldKey = semEntry.key;
+        final cursoPrefix = oldKey.split('/').first;
+        for (final wordEntry in semEntry.value.entries) {
+          final wKey = wordEntry.key;
+          final val = wordEntry.value;
+          final norm = claveRepaso(wKey);
+          final targetKey =
+              porCursoYEn[cursoPrefix]?[norm] ?? globalPorEn[norm] ?? oldKey;
+          final destMap = novasSemanas.putIfAbsent(targetKey, () => {});
+          final prevVal = destMap[wKey] ?? 0;
+          destMap[wKey] = val > prevVal ? val : prevVal;
+          if (targetKey != oldKey) {
+            migradas++;
+            mudouNeno = true;
+          }
+        }
+      }
+      if (mudouNeno) {
+        _obs[nenoId] = novasSemanas;
+      }
+    }
+    if (migradas > 0) {
+      await _gardar();
+    }
+    return migradas;
+  }
 
   Future<void> _gardar() async {
     notifyListeners();

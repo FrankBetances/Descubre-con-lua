@@ -3,7 +3,10 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:descubre_con_lua/core/curriculum/tpr_importance_repetition_engine.dart';
+import 'package:descubre_con_lua/core/localization/localized_string.dart';
 import 'package:descubre_con_lua/core/storage/local_store.dart';
+import 'package:descubre_con_lua/data/models/tpr_curriculum_scheduler.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/xogo_lua.dart';
 
@@ -106,6 +109,34 @@ void main() {
       agora: DateTime(2026, 10, 12, 9),
     );
 
+    const sampleWord = TprWord(
+      id: '2_3.setembro.s1.water',
+      en: 'Water',
+      gl: 'Auga',
+      es: 'Agua',
+      tprAction: LocalizedString(gl: 'Tocar a auga', es: 'Tocar el agua'),
+      category: 'noun',
+      nivel: 'prioritaria',
+      curriculumOrder: 1,
+    );
+    await s.rexistrarSesionRepeticion(
+      a.id,
+      const HomeDailySessionPlan(
+        sessionIndex: 1,
+        cursoId: 'curso_2_3',
+        newWords: [
+          HomeSessionWordEntry(
+            word: sampleWord,
+            isNew: true,
+            interactions: TprImportanceRepetitionEngine.fourInteractions,
+            previousState: WordImportanceProgress(),
+          ),
+        ],
+        reviewWords: [],
+        totalDueReviewsCount: 0,
+      ),
+    );
+
     final raw =
         File('${dir.path}/${CriancasStore.nomeFicheiro}').readAsStringSync();
     final j = json.decode(raw) as Map<String, dynamic>;
@@ -119,7 +150,31 @@ void main() {
       'escoitas',
       'axustes',
       'retosIrmans',
+      'repeticion',
     });
+    final repeticion = j['repeticion'] as Map;
+    expect(repeticion[a.id], isA<Map>());
+    for (final porNeno in repeticion.values) {
+      final m = porNeno as Map;
+      expect(m.keys.toSet().difference(ChildRepetitionProfile.clavesJson),
+          isEmpty);
+      expect(m['sesion'], isA<int>());
+      for (final w in (m['palabras'] as Map).values) {
+        final wm = w as Map;
+        expect(
+          wm.keys.toSet().difference(WordImportanceProgress.clavesJson),
+          isEmpty,
+        );
+        expect(wm['exposure_count'], isA<int>());
+        expect(wm['sessions_seen'], isA<int>());
+        expect(wm['next_review_session'], isA<int>());
+        expect(wm['needs_help_count'], isA<int>());
+        expect(
+          wm['mastery_stage'],
+          anyOf('new', 'learning', 'consolidating', 'mastered'),
+        );
+      }
+    }
     final rm = RegExp(r'^curso_\d_\d__curso_\d_\d/\d{1,2}/[1-5]$');
     for (final k in (j['retosIrmans'] as List)) {
       expect(rm.hasMatch(k.toString()), isTrue);

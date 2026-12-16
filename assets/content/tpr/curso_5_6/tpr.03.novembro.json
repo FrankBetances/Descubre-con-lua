@@ -13,16 +13,161 @@
       },
       "palabras": [
         {
-          "id": "5_6.novembro.s1.balance-scale",
-          "en": "Balance scale",
-          "gl": "Balanza de pratos",
-          "es": "Balanza de platos",
+          "id": "5_6.marzo.s1.pattern",
+          "en": "Pattern",
+          "gl": "Patrón",
+          "es": "Patrón",
           "tprAction": {
-            "gl": "Poñer os brazos coma pratos",
-            "es": "Poner los brazos como platos"
+            "gl": "Bater palma, pé, palma, pé",
+            "es": "Dar palma, pie, palma, pie"
           },
           "category": "noun",
-          "lamina": "pal_balance_scale"
+          "lamina": "pal_pattern",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 60.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 190
+        },
+        {
+          "id": "5_6.decembro.s1.round-like-a-ball",
+          "en": "Round like a ball",
+          "gl": "Redondo coma unha bóla",
+          "es": "Redondo como una bola",
+          "tprAction": {
+            "gl": "Facer unha bóla coas mans",
+            "es": "Hacer una bola con las manos"
+          },
+          "category": "adjective",
+          "lamina": "pal_round_like_a_ball",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 64.56,
+          "nivel": "prioritaria",
+          "curriculum_order": 191
+        },
+        {
+          "id": "0_2.setembro.s1.in-my-arms",
+          "en": "In my arms",
+          "gl": "Nos meus brazos",
+          "es": "En mis brazos",
+          "tprAction": {
+            "gl": "Coller o bebé en brazos",
+            "es": "Coger al bebé en brazos"
+          },
+          "category": "complex",
+          "lamina": "pal_in_my_arms",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 71.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 192
+        },
+        {
+          "id": "2_3.novembro.s4.can-i-have-one",
+          "en": "Can I have one?",
+          "gl": "Podo coller unha?",
+          "es": "¿Puedo coger una?",
+          "tprAction": {
+            "gl": "Estender a man pedindo",
+            "es": "Extender la mano pidiendo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 63.26,
+          "nivel": "prioritaria",
+          "curriculum_order": 193
+        },
+        {
+          "id": "5_6.novembro.s1.heavy-side",
+          "en": "Heavy side",
+          "gl": "Lado pesado",
+          "es": "Lado pesado",
+          "tprAction": {
+            "gl": "Baixar un brazo",
+            "es": "Bajar un brazo"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 59.91,
+          "nivel": "frecuente",
+          "curriculum_order": 194
+        },
+        {
+          "id": "5_6.marzo.s2.is-it-the-same-on-both-sides",
+          "en": "Is it the same on both sides?",
+          "gl": "É igual nos dous lados?",
+          "es": "¿Es igual en los dos lados?",
+          "tprAction": {
+            "gl": "Comparar as mans",
+            "es": "Comparar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 57.62,
+          "nivel": "frecuente",
+          "curriculum_order": 195
+        },
+        {
+          "id": "5_6.novembro.s1.show-me-the-heavy-side",
+          "en": "Show me the heavy side",
+          "gl": "Amósame o lado pesado",
+          "es": "Enséñame el lado pesado",
+          "tprAction": {
+            "gl": "Baixar un brazo",
+            "es": "Bajar un brazo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 55.11,
+          "nivel": "frecuente",
+          "curriculum_order": 196
+        },
+        {
+          "id": "5_6.marzo.s2.the-left-side-is-the-same-as-the-right-side",
+          "en": "The left side is the same as the right side",
+          "gl": "O lado esquerdo é igual ca o dereito",
+          "es": "El lado izquierdo es igual que el derecho",
+          "tprAction": {
+            "gl": "Sinalar os dous lados",
+            "es": "Señalar los dos lados"
+          },
+          "category": "complex",
+          "lamina": "pal_the_left_side_is_the_same_as_the_right_side",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 54.64,
+          "nivel": "frecuente",
+          "curriculum_order": 197
+        },
+        {
+          "id": "5_6.novembro.s2.total",
+          "en": "Total",
+          "gl": "Total",
+          "es": "Total",
+          "tprAction": {
+            "gl": "Xuntar todos os dedos",
+            "es": "Juntar todos los dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 39.89,
+          "nivel": "complementaria",
+          "curriculum_order": 198
         },
         {
           "id": "5_6.novembro.s1.weight",
@@ -34,18 +179,13 @@
             "es": "Bajar una mano pesada"
           },
           "category": "noun",
-          "lamina": "pal_weight"
-        },
-        {
-          "id": "5_6.novembro.s1.gram",
-          "en": "Gram",
-          "gl": "Gramo",
-          "es": "Gramo",
-          "tprAction": {
-            "gl": "Xuntar dous dedos moi pouco",
-            "es": "Juntar dos dedos muy poco"
-          },
-          "category": "noun"
+          "lamina": "pal_weight",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 34.44,
+          "nivel": "complementaria",
+          "curriculum_order": 199
         },
         {
           "id": "5_6.novembro.s1.pan",
@@ -57,7 +197,48 @@
             "es": "Abrir la mano plana"
           },
           "category": "noun",
-          "lamina": "pal_scale_pan"
+          "lamina": "pal_scale_pan",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 22.92,
+          "nivel": "complementaria",
+          "curriculum_order": 200
+        },
+        {
+          "id": "5_6.abril.s1.microplastic",
+          "en": "Microplastic",
+          "gl": "Microplástico",
+          "es": "Microplástico",
+          "tprAction": {
+            "gl": "Xuntar dous dedos moi pouco",
+            "es": "Juntar dos dedos muy poco"
+          },
+          "category": "noun",
+          "lamina": "pal_microplastic",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 201
+        },
+        {
+          "id": "5_6.novembro.s1.gram",
+          "en": "Gram",
+          "gl": "Gramo",
+          "es": "Gramo",
+          "tprAction": {
+            "gl": "Xuntar dous dedos moi pouco",
+            "es": "Juntar dos dedos muy poco"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 202
         },
         {
           "id": "5_6.novembro.s1.pointer",
@@ -69,66 +250,13 @@
             "es": "Mover un dedo como una aguja"
           },
           "category": "noun",
-          "lamina": "pal_pointer"
-        },
-        {
-          "id": "5_6.novembro.s1.weights-set",
-          "en": "Set of weights",
-          "gl": "Xogo de pesas",
-          "es": "Juego de pesas",
-          "tprAction": {
-            "gl": "Poñer pesas imaxinarias",
-            "es": "Poner pesas imaginarias"
-          },
-          "category": "noun",
-          "lamina": "pal_set_of_weights"
-        },
-        {
-          "id": "5_6.novembro.s1.heavy-side",
-          "en": "Heavy side",
-          "gl": "Lado pesado",
-          "es": "Lado pesado",
-          "tprAction": {
-            "gl": "Baixar un brazo",
-            "es": "Bajar un brazo"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.novembro.s1.balance-arms",
-          "en": "Balance arms",
-          "gl": "Equilibrar os brazos",
-          "es": "Equilibrar los brazos",
-          "tprAction": {
-            "gl": "Poñer os brazos á mesma altura",
-            "es": "Poner los brazos a la misma altura"
-          },
-          "category": "verb",
-          "lamina": "pal_balance_arms"
-        },
-        {
-          "id": "5_6.novembro.s1.tip-the-scale",
-          "en": "Tip the scale",
-          "gl": "Inclinar a balanza",
-          "es": "Inclinar la balanza",
-          "tprAction": {
-            "gl": "Baixar un brazo",
-            "es": "Bajar un brazo"
-          },
-          "category": "verb",
-          "lamina": "pal_tip_the_scale"
-        },
-        {
-          "id": "5_6.novembro.s1.weigh-up",
-          "en": "Weigh up",
-          "gl": "Pesar e comparar",
-          "es": "Pesar y comparar",
-          "tprAction": {
-            "gl": "Suxeitar dúas cousas e comparar",
-            "es": "Sostener dos cosas y comparar"
-          },
-          "category": "verb",
-          "lamina": "pal_weigh_up"
+          "lamina": "pal_pointer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 203
         },
         {
           "id": "5_6.novembro.s1.even-out",
@@ -139,223 +267,13 @@
             "gl": "Axustar os brazos ata igualalos",
             "es": "Ajustar los brazos hasta igualarlos"
           },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.novembro.s1.estimate",
-          "en": "Estimate",
-          "gl": "Estimar",
-          "es": "Estimar",
-          "tprAction": {
-            "gl": "Mover a man dubidando",
-            "es": "Mover la mano dudando"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.novembro.s1.balanced-scale",
-          "en": "Balanced scale",
-          "gl": "Balanza equilibrada",
-          "es": "Balanza equilibrada",
-          "tprAction": {
-            "gl": "Quedar cos brazos iguais",
-            "es": "Quedarse con los brazos iguales"
-          },
-          "category": "adjective",
-          "lamina": "pal_balanced_scale"
-        },
-        {
-          "id": "5_6.novembro.s1.heaviest",
-          "en": "Heaviest",
-          "gl": "O máis pesado",
-          "es": "El más pesado",
-          "tprAction": {
-            "gl": "Baixar o brazo ao máximo",
-            "es": "Bajar el brazo al máximo"
-          },
-          "category": "adjective",
-          "lamina": "pal_heaviest"
-        },
-        {
-          "id": "5_6.novembro.s1.lightest",
-          "en": "Lightest",
-          "gl": "O máis lixeiro",
-          "es": "El más ligero",
-          "tprAction": {
-            "gl": "Subir o brazo ao máximo",
-            "es": "Subir el brazo al máximo"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s1.equal-weight",
-          "en": "Equal weight",
-          "gl": "Mesmo peso",
-          "es": "Mismo peso",
-          "tprAction": {
-            "gl": "Poñer as mans iguais",
-            "es": "Poner las manos iguales"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s1.which-side-goes-down",
-          "en": "Which side goes down?",
-          "gl": "Que lado baixa?",
-          "es": "¿Qué lado baja?",
-          "tprAction": {
-            "gl": "Sinalar un lado",
-            "es": "Señalar un lado"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "5_6.novembro.s1.show-me-the-heavy-side",
-          "en": "Show me the heavy side",
-          "gl": "Amósame o lado pesado",
-          "es": "Enséñame el lado pesado",
-          "tprAction": {
-            "gl": "Baixar un brazo",
-            "es": "Bajar un brazo"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "5_6.novembro.s1.the-chestnut-is-heavier-than-the-leaf",
-          "en": "The chestnut is heavier than the leaf",
-          "gl": "A castaña pesa máis ca a folla",
-          "es": "La castaña pesa más que la hoja",
-          "tprAction": {
-            "gl": "Baixar unha man e subir a outra",
-            "es": "Bajar una mano y subir la otra"
-          },
-          "category": "complex"
-        },
-        {
-          "id": "5_6.novembro.s1.drop-a-light-feather",
-          "en": "Drop a light feather",
-          "gl": "Deixa caer unha pluma lixeira",
-          "es": "Deja caer una pluma ligera",
-          "tprAction": {
-            "gl": "Deixar caer a man amodo",
-            "es": "Dejar caer la mano despacio"
-          },
-          "category": "phrase",
-          "lamina": "pal_drop_a_light_feather"
-        }
-      ]
-    },
-    {
-      "semana": 2,
-      "tema": {
-        "gl": "Contamos e pesamos",
-        "es": "Contamos y pesamos"
-      },
-      "palabras": [
-        {
-          "id": "5_6.novembro.s2.tally",
-          "en": "Tally",
-          "gl": "Conta de pauciños",
-          "es": "Recuento de palitos",
-          "tprAction": {
-            "gl": "Facer pauciños no aire",
-            "es": "Hacer palitos en el aire"
-          },
-          "category": "noun",
-          "lamina": "pal_tally"
-        },
-        {
-          "id": "5_6.novembro.s2.number-line",
-          "en": "Number line",
-          "gl": "Recta numérica",
-          "es": "Recta numérica",
-          "tprAction": {
-            "gl": "Camiñar por unha liña contando",
-            "es": "Caminar por una línea contando"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.novembro.s2.dozen",
-          "en": "Dozen",
-          "gl": "Ducia",
-          "es": "Docena",
-          "tprAction": {
-            "gl": "Amosar dez dedos e dous máis",
-            "es": "Enseñar diez dedos y dos más"
-          },
-          "category": "noun",
-          "lamina": "pal_dozen"
-        },
-        {
-          "id": "5_6.novembro.s2.pair",
-          "en": "Pair",
-          "gl": "Parella",
-          "es": "Pareja",
-          "tprAction": {
-            "gl": "Xuntar dous dedos",
-            "es": "Juntar dos dedos"
-          },
-          "category": "noun",
-          "lamina": "pal_pair"
-        },
-        {
-          "id": "5_6.novembro.s2.group-of-five",
-          "en": "Group of five",
-          "gl": "Grupo de cinco",
-          "es": "Grupo de cinco",
-          "tprAction": {
-            "gl": "Amosar unha man aberta",
-            "es": "Enseñar una mano abierta"
-          },
-          "category": "noun",
-          "lamina": "pal_group_of_five"
-        },
-        {
-          "id": "5_6.novembro.s2.total",
-          "en": "Total",
-          "gl": "Total",
-          "es": "Total",
-          "tprAction": {
-            "gl": "Xuntar todos os dedos",
-            "es": "Juntar todos los dedos"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.novembro.s2.difference",
-          "en": "Difference",
-          "gl": "Diferenza",
-          "es": "Diferencia",
-          "tprAction": {
-            "gl": "Separar as mans",
-            "es": "Separar las manos"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.novembro.s2.count-in-twos",
-          "en": "Count in twos",
-          "gl": "Contar de dous en dous",
-          "es": "Contar de dos en dos",
-          "tprAction": {
-            "gl": "Saltar dous pasos cada vez",
-            "es": "Saltar dos pasos cada vez"
-          },
           "category": "verb",
-          "lamina": "pal_count_in_twos"
-        },
-        {
-          "id": "5_6.novembro.s2.add-up",
-          "en": "Add up",
-          "gl": "Sumar",
-          "es": "Sumar",
-          "tprAction": {
-            "gl": "Xuntar dous grupos",
-            "es": "Juntar dos grupos"
-          },
-          "category": "verb",
-          "lamina": "pal_add_up"
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.06,
+          "nivel": "complementaria",
+          "curriculum_order": 204
         },
         {
           "id": "5_6.novembro.s2.take-away",
@@ -367,7 +285,640 @@
             "es": "Quitar un dedo"
           },
           "category": "verb",
-          "lamina": "pal_take_away"
+          "lamina": "pal_take_away",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 36.06,
+          "nivel": "complementaria",
+          "curriculum_order": 205
+        },
+        {
+          "id": "5_6.setembro.s2.solve",
+          "en": "Solve",
+          "gl": "Resolver",
+          "es": "Resolver",
+          "tprAction": {
+            "gl": "Xuntar dúas pezas",
+            "es": "Juntar dos piezas"
+          },
+          "category": "verb",
+          "lamina": "pal_solve",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.07,
+          "nivel": "complementaria",
+          "curriculum_order": 206
+        },
+        {
+          "id": "5_6.novembro.s1.estimate",
+          "en": "Estimate",
+          "gl": "Estimar",
+          "es": "Estimar",
+          "tprAction": {
+            "gl": "Mover a man dubidando",
+            "es": "Mover la mano dudando"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.16,
+          "nivel": "complementaria",
+          "curriculum_order": 207
+        },
+        {
+          "id": "5_6.novembro.s1.tip-the-scale",
+          "en": "Tip the scale",
+          "gl": "Inclinar a balanza",
+          "es": "Inclinar la balanza",
+          "tprAction": {
+            "gl": "Baixar un brazo",
+            "es": "Bajar un brazo"
+          },
+          "category": "verb",
+          "lamina": "pal_tip_the_scale",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.59,
+          "nivel": "complementaria",
+          "curriculum_order": 208
+        },
+        {
+          "id": "5_6.decembro.s4.countdown-to-midnight",
+          "en": "Countdown to midnight",
+          "gl": "Contar ata a medianoite",
+          "es": "Contar hasta la medianoche",
+          "tprAction": {
+            "gl": "Baixar os dedos",
+            "es": "Bajar los dedos"
+          },
+          "category": "verb",
+          "lamina": "pal_countdown_to_midnight",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 209
+        },
+        {
+          "id": "5_6.febreiro.s3.out-of-tune",
+          "en": "Out of tune",
+          "gl": "Desafinado",
+          "es": "Desafinado",
+          "tprAction": {
+            "gl": "Facer unha careta graciosa",
+            "es": "Hacer una mueca graciosa"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "spatial_logic",
+          "importancia": 45.17,
+          "nivel": "complementaria",
+          "curriculum_order": 210
+        },
+        {
+          "id": "5_6.maio.s2.different-opinions",
+          "en": "Different opinions",
+          "gl": "Opinións distintas",
+          "es": "Opiniones distintas",
+          "tprAction": {
+            "gl": "Sinalar dous lados",
+            "es": "Señalar dos lados"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 42.89,
+          "nivel": "complementaria",
+          "curriculum_order": 211
+        },
+        {
+          "id": "5_6.novembro.s1.equal-weight",
+          "en": "Equal weight",
+          "gl": "Mesmo peso",
+          "es": "Mismo peso",
+          "tprAction": {
+            "gl": "Poñer as mans iguais",
+            "es": "Poner las manos iguales"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 28.41,
+          "nivel": "complementaria",
+          "curriculum_order": 212
+        },
+        {
+          "id": "5_6.novembro.s1.balanced-scale",
+          "en": "Balanced scale",
+          "gl": "Balanza equilibrada",
+          "es": "Balanza equilibrada",
+          "tprAction": {
+            "gl": "Quedar cos brazos iguais",
+            "es": "Quedarse con los brazos iguales"
+          },
+          "category": "adjective",
+          "lamina": "pal_balanced_scale",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 21.38,
+          "nivel": "complementaria",
+          "curriculum_order": 213
+        },
+        {
+          "id": "5_6.novembro.s1.heaviest",
+          "en": "Heaviest",
+          "gl": "O máis pesado",
+          "es": "El más pesado",
+          "tprAction": {
+            "gl": "Baixar o brazo ao máximo",
+            "es": "Bajar el brazo al máximo"
+          },
+          "category": "adjective",
+          "lamina": "pal_heaviest",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 214
+        },
+        {
+          "id": "5_6.novembro.s1.lightest",
+          "en": "Lightest",
+          "gl": "O máis lixeiro",
+          "es": "El más ligero",
+          "tprAction": {
+            "gl": "Subir o brazo ao máximo",
+            "es": "Subir el brazo al máximo"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 215
+        },
+        {
+          "id": "5_6.novembro.s1.which-side-goes-down",
+          "en": "Which side goes down?",
+          "gl": "Que lado baixa?",
+          "es": "¿Qué lado baja?",
+          "tprAction": {
+            "gl": "Sinalar un lado",
+            "es": "Señalar un lado"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 52.63,
+          "nivel": "complementaria",
+          "curriculum_order": 216
+        },
+        {
+          "id": "2_3.marzo.s3.cube-on-the-cylinder",
+          "en": "Cube on the cylinder",
+          "gl": "Cubo no cilindro",
+          "es": "Cubo en el cilindro",
+          "tprAction": {
+            "gl": "Pousar o cubo enriba",
+            "es": "Poner el cubo encima"
+          },
+          "category": "complex",
+          "lamina": "pal_cube_on_the_cylinder",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 49.37,
+          "nivel": "complementaria",
+          "curriculum_order": 217
+        },
+        {
+          "id": "5_6.setembro.s2.team-huddle-up",
+          "en": "Team, huddle up!",
+          "gl": "Equipo, en corro!",
+          "es": "¡Equipo, en corro!",
+          "tprAction": {
+            "gl": "Xuntarse en círculo",
+            "es": "Juntarse en círculo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 47.19,
+          "nivel": "complementaria",
+          "curriculum_order": 218
+        },
+        {
+          "id": "5_6.abril.s2.take-only-photos",
+          "en": "Take only photos",
+          "gl": "Leva só fotos",
+          "es": "Llévate solo fotos",
+          "tprAction": {
+            "gl": "Facer unha foto",
+            "es": "Hacer una foto"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.33,
+          "nivel": "complementaria",
+          "curriculum_order": 219
+        },
+        {
+          "id": "5_6.setembro.s3.we-solved-it-together",
+          "en": "We solved it together!",
+          "gl": "Resolvémolo xuntos!",
+          "es": "¡Lo resolvimos juntos!",
+          "tprAction": {
+            "gl": "Chocar as mans",
+            "es": "Chocar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.11,
+          "nivel": "complementaria",
+          "curriculum_order": 220
+        },
+        {
+          "id": "2_3.marzo.s2.a-slice-for-each",
+          "en": "A slice for each",
+          "gl": "Unha roda para cada un",
+          "es": "Una rodaja para cada uno",
+          "tprAction": {
+            "gl": "Repartir rodas",
+            "es": "Repartir rodajas"
+          },
+          "category": "complex",
+          "lamina": "pal_a_slice_for_each",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.02,
+          "nivel": "complementaria",
+          "curriculum_order": 221
+        }
+      ]
+    },
+    {
+      "semana": 2,
+      "tema": {
+        "gl": "Contamos e pesamos",
+        "es": "Contamos y pesamos"
+      },
+      "palabras": [
+        {
+          "id": "0_2.decembro.s3.on-and-off",
+          "en": "On and off",
+          "gl": "Aceso e apagado",
+          "es": "Encendido y apagado",
+          "tprAction": {
+            "gl": "Acender e apagar dúas veces",
+            "es": "Encender y apagar dos veces"
+          },
+          "category": "complex",
+          "lamina": "pal_on_and_off",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 69.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 222
+        },
+        {
+          "id": "0_2.marzo.s2.one-more-bite",
+          "en": "One more bite",
+          "gl": "Un bocado máis",
+          "es": "Un bocado más",
+          "tprAction": {
+            "gl": "Amosar un dedo e dar outro bocado",
+            "es": "Enseñar un dedo y dar otro bocado"
+          },
+          "category": "complex",
+          "lamina": "pal_one_more_bite",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 69.11,
+          "nivel": "prioritaria",
+          "curriculum_order": 223
+        },
+        {
+          "id": "0_2.febreiro.s3.in-and-out",
+          "en": "In and out",
+          "gl": "Dentro e fóra",
+          "es": "Dentro y fuera",
+          "tprAction": {
+            "gl": "Meter e sacar o xoguete da caixa",
+            "es": "Meter y sacar el juguete de la caja"
+          },
+          "category": "complex",
+          "lamina": "pal_in_and_out",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 65.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 224
+        },
+        {
+          "id": "0_2.novembro.s2.one-leaf-two-leaves",
+          "en": "One leaf, two leaves",
+          "gl": "Unha folla, dúas follas",
+          "es": "Una hoja, dos hojas",
+          "tprAction": {
+            "gl": "Amosar unha folla e logo dúas",
+            "es": "Enseñar una hoja y luego dos"
+          },
+          "category": "complex",
+          "lamina": "pal_one_leaf_two_leaves",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 65.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 225
+        },
+        {
+          "id": "2_3.decembro.s1.in-the-puddle",
+          "en": "In the puddle",
+          "gl": "Na poza",
+          "es": "En el charco",
+          "tprAction": {
+            "gl": "Saltar e quedar dentro",
+            "es": "Saltar y quedarse dentro"
+          },
+          "category": "complex",
+          "lamina": "pal_in_the_puddle",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 65.42,
+          "nivel": "prioritaria",
+          "curriculum_order": 226
+        },
+        {
+          "id": "0_2.xuno.s2.one-fish-two-fish",
+          "en": "One fish, two fish",
+          "gl": "Un peixe, dous peixes",
+          "es": "Un pez, dos peces",
+          "tprAction": {
+            "gl": "Amosar unha man e despois as dúas",
+            "es": "Enseñar una mano y luego las dos"
+          },
+          "category": "complex",
+          "lamina": "pal_one_fish_two_fish",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 65.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 227
+        },
+        {
+          "id": "2_3.outubro.s4.one-step-two-steps",
+          "en": "One step, two steps",
+          "gl": "Un paso, dous pasos",
+          "es": "Un paso, dos pasos",
+          "tprAction": {
+            "gl": "Dar un paso e logo dous",
+            "es": "Dar un paso y luego dos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 63.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 228
+        },
+        {
+          "id": "2_3.setembro.s3.clean-up-clean-up",
+          "en": "Clean up, clean up",
+          "gl": "A recoller, a recoller",
+          "es": "A recoger, a recoger",
+          "tprAction": {
+            "gl": "Cantar e recoller",
+            "es": "Cantar y recoger"
+          },
+          "category": "phrase",
+          "lamina": "pal_clean_up_clean_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 63.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 229
+        },
+        {
+          "id": "2_3.outubro.s1.knees-up-knees-down",
+          "en": "Knees up, knees down",
+          "gl": "Xeonllos arriba, xeonllos abaixo",
+          "es": "Rodillas arriba, rodillas abajo",
+          "tprAction": {
+            "gl": "Levantar e baixar os xeonllos",
+            "es": "Subir y bajar las rodillas"
+          },
+          "category": "complex",
+          "lamina": "pal_knees_up_knees_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 62.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 230
+        },
+        {
+          "id": "2_3.decembro.s1.out-of-the-puddle",
+          "en": "Out of the puddle",
+          "gl": "Fóra da poza",
+          "es": "Fuera del charco",
+          "tprAction": {
+            "gl": "Saltar e saír",
+            "es": "Saltar y salir"
+          },
+          "category": "complex",
+          "lamina": "pal_out_of_the_puddle",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 60.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 231
+        },
+        {
+          "id": "2_3.setembro.s1.where-does-it-go",
+          "en": "Where does it go?",
+          "gl": "Onde vai?",
+          "es": "¿Dónde va?",
+          "tprAction": {
+            "gl": "Coller un xoguete e mirar arredor",
+            "es": "Coger un juguete y mirar alrededor"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 57.84,
+          "nivel": "frecuente",
+          "curriculum_order": 232
+        },
+        {
+          "id": "2_3.abril.s2.wings-up-wings-down",
+          "en": "Wings up, wings down",
+          "gl": "Ás arriba, ás abaixo",
+          "es": "Alas arriba, alas abajo",
+          "tprAction": {
+            "gl": "Subir e baixar os brazos",
+            "es": "Subir y bajar los brazos"
+          },
+          "category": "complex",
+          "lamina": "pal_wings_up_wings_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 53.99,
+          "nivel": "frecuente",
+          "curriculum_order": 233
+        },
+        {
+          "id": "2_3.marzo.s3.round-and-flat",
+          "en": "Round and flat",
+          "gl": "Redondo e plano",
+          "es": "Redondo y plano",
+          "tprAction": {
+            "gl": "Amosar unha bóla e unha táboa",
+            "es": "Enseñar una bola y una tabla"
+          },
+          "category": "complex",
+          "lamina": "pal_round_and_flat",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 53.68,
+          "nivel": "frecuente",
+          "curriculum_order": 234
+        },
+        {
+          "id": "5_6.novembro.s2.number-line",
+          "en": "Number line",
+          "gl": "Recta numérica",
+          "es": "Recta numérica",
+          "tprAction": {
+            "gl": "Camiñar por unha liña contando",
+            "es": "Caminar por una línea contando"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 45.25,
+          "nivel": "complementaria",
+          "curriculum_order": 235
+        },
+        {
+          "id": "5_6.maio.s2.both-sides",
+          "en": "Both sides",
+          "gl": "As dúas partes",
+          "es": "Las dos partes",
+          "tprAction": {
+            "gl": "Sinalar a un e a outro",
+            "es": "Señalar a uno y a otro"
+          },
+          "category": "noun",
+          "lamina": "pal_both_sides",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 31.72,
+          "nivel": "complementaria",
+          "curriculum_order": 236
+        },
+        {
+          "id": "5_6.novembro.s2.dozen",
+          "en": "Dozen",
+          "gl": "Ducia",
+          "es": "Docena",
+          "tprAction": {
+            "gl": "Amosar dez dedos e dous máis",
+            "es": "Enseñar diez dedos y dos más"
+          },
+          "category": "noun",
+          "lamina": "pal_dozen",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 26.34,
+          "nivel": "complementaria",
+          "curriculum_order": 237
+        },
+        {
+          "id": "5_6.xuno.s4.read-in-the-shade",
+          "en": "Read in the shade",
+          "gl": "Ler á sombra",
+          "es": "Leer a la sombra",
+          "tprAction": {
+            "gl": "Sentarse e abrir un libro",
+            "es": "Sentarse y abrir un libro"
+          },
+          "category": "verb",
+          "lamina": "pal_read_in_the_shade",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 47.55,
+          "nivel": "complementaria",
+          "curriculum_order": 238
+        },
+        {
+          "id": "5_6.novembro.s2.add-up",
+          "en": "Add up",
+          "gl": "Sumar",
+          "es": "Sumar",
+          "tprAction": {
+            "gl": "Xuntar dous grupos",
+            "es": "Juntar dos grupos"
+          },
+          "category": "verb",
+          "lamina": "pal_add_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 45.56,
+          "nivel": "complementaria",
+          "curriculum_order": 239
+        },
+        {
+          "id": "5_6.novembro.s1.weigh-up",
+          "en": "Weigh up",
+          "gl": "Pesar e comparar",
+          "es": "Pesar y comparar",
+          "tprAction": {
+            "gl": "Suxeitar dúas cousas e comparar",
+            "es": "Sostener dos cosas y comparar"
+          },
+          "category": "verb",
+          "lamina": "pal_weigh_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 41.64,
+          "nivel": "complementaria",
+          "curriculum_order": 240
         },
         {
           "id": "5_6.novembro.s2.share-equally",
@@ -378,19 +929,31 @@
             "gl": "Dar o mesmo a cada un",
             "es": "Dar lo mismo a cada uno"
           },
-          "category": "verb"
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.46,
+          "nivel": "complementaria",
+          "curriculum_order": 241
         },
         {
-          "id": "5_6.novembro.s2.group",
-          "en": "Group",
-          "gl": "Agrupar",
-          "es": "Agrupar",
+          "id": "5_6.outubro.s3.lunge",
+          "en": "Lunge",
+          "gl": "Dar unha zancada",
+          "es": "Dar una zancada",
           "tprAction": {
-            "gl": "Xuntar de cinco en cinco",
-            "es": "Juntar de cinco en cinco"
+            "gl": "Avanzar unha perna e dobrala",
+            "es": "Avanzar una pierna y doblarla"
           },
           "category": "verb",
-          "lamina": "pal_group"
+          "lamina": "pal_lunge",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 242
         },
         {
           "id": "5_6.novembro.s2.odd",
@@ -401,30 +964,13 @@
             "gl": "Amosar tres dedos",
             "es": "Enseñar tres dedos"
           },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s2.even-number",
-          "en": "Even number",
-          "gl": "Par",
-          "es": "Par",
-          "tprAction": {
-            "gl": "Amosar dous dedos",
-            "es": "Enseñar dos dedos"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s2.most",
-          "en": "Most",
-          "gl": "O que máis",
-          "es": "El que más",
-          "tprAction": {
-            "gl": "Sinalar o grupo grande",
-            "es": "Señalar el grupo grande"
-          },
           "category": "adjective",
-          "lamina": "pal_most"
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 23.07,
+          "nivel": "complementaria",
+          "curriculum_order": 243
         },
         {
           "id": "5_6.novembro.s2.fewest",
@@ -436,18 +982,48 @@
             "es": "Señalar el grupo pequeño"
           },
           "category": "adjective",
-          "lamina": "pal_fewest"
+          "lamina": "pal_fewest",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 244
         },
         {
-          "id": "5_6.novembro.s2.how-many-chestnuts",
-          "en": "How many chestnuts?",
-          "gl": "Cantas castañas?",
-          "es": "¿Cuántas castañas?",
+          "id": "5_6.outubro.s2.strong-muscled",
+          "en": "Muscular",
+          "gl": "Musculado",
+          "es": "Musculoso",
           "tprAction": {
-            "gl": "Contar cos dedos",
-            "es": "Contar con los dedos"
+            "gl": "Amosar os dous brazos fortes",
+            "es": "Enseñar los dos brazos fuertes"
           },
-          "category": "phrase"
+          "category": "adjective",
+          "lamina": "pal_muscular",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 245
+        },
+        {
+          "id": "5_6.xaneiro.s3.i-m-five-and-a-half",
+          "en": "I'm five and a half!",
+          "gl": "Teño cinco anos e medio!",
+          "es": "¡Tengo cinco años y medio!",
+          "tprAction": {
+            "gl": "Amosar cinco dedos e medio",
+            "es": "Enseñar cinco dedos y medio"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 46.28,
+          "nivel": "complementaria",
+          "curriculum_order": 246
         },
         {
           "id": "5_6.novembro.s2.two-four-six-eight",
@@ -458,7 +1034,30 @@
             "gl": "Saltar contando",
             "es": "Saltar contando"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 46.07,
+          "nivel": "complementaria",
+          "curriculum_order": 247
+        },
+        {
+          "id": "5_6.novembro.s2.how-many-chestnuts",
+          "en": "How many chestnuts?",
+          "gl": "Cantas castañas?",
+          "es": "¿Cuántas castañas?",
+          "tprAction": {
+            "gl": "Contar cos dedos",
+            "es": "Contar con los dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 42.89,
+          "nivel": "complementaria",
+          "curriculum_order": 248
         },
         {
           "id": "5_6.novembro.s2.three-plus-two-makes-five",
@@ -469,18 +1068,66 @@
             "gl": "Amosar tres e dous dedos",
             "es": "Enseñar tres y dos dedos"
           },
-          "category": "complex"
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 42.78,
+          "nivel": "complementaria",
+          "curriculum_order": 249
         },
         {
-          "id": "5_6.novembro.s2.if-i-take-one-away-there-are-four",
-          "en": "If I take one away, there are four",
-          "gl": "Se quito un, quedan catro",
-          "es": "Si quito uno, quedan cuatro",
+          "id": "5_6.xuno.s3.we-did-it-together",
+          "en": "We did it together",
+          "gl": "Fixémolo xuntos",
+          "es": "Lo hicimos juntos",
           "tprAction": {
-            "gl": "Baixar un dedo",
-            "es": "Bajar un dedo"
+            "gl": "Xuntar as mans e levantalas",
+            "es": "Juntar las manos y levantarlas"
           },
-          "category": "complex"
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.96,
+          "nivel": "complementaria",
+          "curriculum_order": 250
+        },
+        {
+          "id": "5_6.febreiro.s4.he-huffed-and-he-puffed",
+          "en": "He huffed and he puffed",
+          "gl": "Soprou e soprou",
+          "es": "Sopló y sopló",
+          "tprAction": {
+            "gl": "Soprar dúas veces",
+            "es": "Soplar dos veces"
+          },
+          "category": "complex",
+          "lamina": "pal_he_huffed_and_he_puffed",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.8,
+          "nivel": "complementaria",
+          "curriculum_order": 251
+        },
+        {
+          "id": "2_3.febreiro.s3.seals-and-bears",
+          "en": "Seals and bears",
+          "gl": "Focas e osos",
+          "es": "Focas y osos",
+          "tprAction": {
+            "gl": "Bater palmas e camiñar pesado",
+            "es": "Dar palmas y caminar pesado"
+          },
+          "category": "complex",
+          "lamina": "pal_seals_and_bears",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 252
         }
       ]
     },
@@ -492,28 +1139,142 @@
       },
       "palabras": [
         {
-          "id": "5_6.novembro.s3.scientist",
-          "en": "Scientist",
-          "gl": "Científica",
-          "es": "Científica",
+          "id": "5_6.maio.s2.make-up",
+          "en": "Make up",
+          "gl": "Facer as paces",
+          "es": "Hacer las paces",
           "tprAction": {
-            "gl": "Poñer unhas lentes imaxinarias",
-            "es": "Ponerse unas gafas imaginarias"
+            "gl": "Darse a man",
+            "es": "Darse la mano"
           },
-          "category": "noun",
-          "lamina": "pal_scientist"
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 64.16,
+          "nivel": "prioritaria",
+          "curriculum_order": 253
         },
         {
-          "id": "5_6.novembro.s3.lab-coat",
-          "en": "Lab coat",
-          "gl": "Bata de laboratorio",
-          "es": "Bata de laboratorio",
+          "id": "5_6.decembro.s3.one-more-sleep",
+          "en": "One more sleep!",
+          "gl": "Só unha noite máis!",
+          "es": "¡Solo una noche más!",
           "tprAction": {
-            "gl": "Abotoar unha bata",
-            "es": "Abotonar una bata"
+            "gl": "Amosar un dedo",
+            "es": "Enseñar un dedo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 67.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 254
+        },
+        {
+          "id": "2_3.setembro.s1.back-in-the-box",
+          "en": "Back in the box",
+          "gl": "Outra vez na caixa",
+          "es": "Otra vez en la caja",
+          "tprAction": {
+            "gl": "Meter o xoguete na caixa",
+            "es": "Meter el juguete en la caja"
+          },
+          "category": "complex",
+          "lamina": "pal_back_in_the_box",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 62.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 255
+        },
+        {
+          "id": "5_6.xaneiro.s1.tell-in-order",
+          "en": "Tell in order",
+          "gl": "Contar en orde",
+          "es": "Contar en orden",
+          "tprAction": {
+            "gl": "Levantar un, dous, tres dedos",
+            "es": "Levantar uno, dos, tres dedos"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.03,
+          "nivel": "frecuente",
+          "curriculum_order": 256
+        },
+        {
+          "id": "5_6.novembro.s3.let-s-find-out",
+          "en": "Let's find out!",
+          "gl": "Imos descubrilo!",
+          "es": "¡Vamos a descubrirlo!",
+          "tprAction": {
+            "gl": "Refregar as mans",
+            "es": "Frotarse las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 60.42,
+          "nivel": "frecuente",
+          "curriculum_order": 257
+        },
+        {
+          "id": "2_3.decembro.s3.hands-in-pockets",
+          "en": "Hands in pockets",
+          "gl": "Mans nos petos",
+          "es": "Manos en los bolsillos",
+          "tprAction": {
+            "gl": "Meter as mans nos petos",
+            "es": "Meter las manos en los bolsillos"
+          },
+          "category": "complex",
+          "lamina": "pal_hands_in_pockets",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 59.05,
+          "nivel": "frecuente",
+          "curriculum_order": 258
+        },
+        {
+          "id": "5_6.novembro.s2.if-i-take-one-away-there-are-four",
+          "en": "If I take one away, there are four",
+          "gl": "Se quito un, quedan catro",
+          "es": "Si quito uno, quedan cuatro",
+          "tprAction": {
+            "gl": "Baixar un dedo",
+            "es": "Bajar un dedo"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 57.43,
+          "nivel": "frecuente",
+          "curriculum_order": 259
+        },
+        {
+          "id": "5_6.novembro.s2.difference",
+          "en": "Difference",
+          "gl": "Diferenza",
+          "es": "Diferencia",
+          "tprAction": {
+            "gl": "Separar as mans",
+            "es": "Separar las manos"
           },
           "category": "noun",
-          "lamina": "pal_lab_coat"
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 28.41,
+          "nivel": "complementaria",
+          "curriculum_order": 260
         },
         {
           "id": "5_6.novembro.s3.hypothesis",
@@ -524,19 +1285,31 @@
             "gl": "Tocar a cabeza e dicir «creo que»",
             "es": "Tocar la cabeza y decir «creo que»"
           },
-          "category": "noun"
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 19.22,
+          "nivel": "complementaria",
+          "curriculum_order": 261
         },
         {
-          "id": "5_6.novembro.s3.observation",
-          "en": "Observation",
-          "gl": "Observación",
-          "es": "Observación",
+          "id": "5_6.novembro.s3.scientist",
+          "en": "Scientist",
+          "gl": "Científica",
+          "es": "Científica",
           "tprAction": {
-            "gl": "Mirar cunha lupa",
-            "es": "Mirar con una lupa"
+            "gl": "Poñer unhas lentes imaxinarias",
+            "es": "Ponerse unas gafas imaginarias"
           },
           "category": "noun",
-          "lamina": "pal_observation"
+          "lamina": "pal_scientist",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 262
         },
         {
           "id": "5_6.novembro.s3.notebook",
@@ -548,54 +1321,31 @@
             "es": "Anotar en el aire"
           },
           "category": "noun",
-          "lamina": "pal_notebook"
+          "lamina": "pal_notebook",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 263
         },
         {
-          "id": "5_6.novembro.s3.roasting-time",
-          "en": "Roasting time",
-          "gl": "Tempo de asado",
-          "es": "Tiempo de asado",
+          "id": "5_6.novembro.s3.observation",
+          "en": "Observation",
+          "gl": "Observación",
+          "es": "Observación",
           "tprAction": {
-            "gl": "Sinalar o reloxo",
-            "es": "Señalar el reloj"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.novembro.s3.steam-puff",
-          "en": "Puff of steam",
-          "gl": "Bafarada de vapor",
-          "es": "Bocanada de vapor",
-          "tprAction": {
-            "gl": "Abrir as mans cara arriba",
-            "es": "Abrir las manos hacia arriba"
+            "gl": "Mirar cunha lupa",
+            "es": "Mirar con una lupa"
           },
           "category": "noun",
-          "lamina": "pal_puff_of_steam"
-        },
-        {
-          "id": "5_6.novembro.s3.investigate",
-          "en": "Search",
-          "gl": "Buscar",
-          "es": "Buscar",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: buscar.",
-            "es": "Señala o coge lo que nombras: buscar."
-          },
-          "category": "verb",
-          "lamina": "pal_search",
-          "volve": "curso_3_4"
-        },
-        {
-          "id": "5_6.novembro.s3.write-down",
-          "en": "Write down",
-          "gl": "Anotar",
-          "es": "Anotar",
-          "tprAction": {
-            "gl": "Escribir no aire",
-            "es": "Escribir en el aire"
-          },
-          "category": "verb"
+          "lamina": "pal_observation",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 264
         },
         {
           "id": "5_6.novembro.s3.time-it",
@@ -607,7 +1357,84 @@
             "es": "Pulsar un cronómetro"
           },
           "category": "verb",
-          "lamina": "pal_time_it"
+          "lamina": "pal_time_it",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 49.23,
+          "nivel": "complementaria",
+          "curriculum_order": 265
+        },
+        {
+          "id": "5_6.novembro.s3.write-down",
+          "en": "Write down",
+          "gl": "Anotar",
+          "es": "Anotar",
+          "tprAction": {
+            "gl": "Escribir no aire",
+            "es": "Escribir en el aire"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 46.89,
+          "nivel": "complementaria",
+          "curriculum_order": 266
+        },
+        {
+          "id": "5_6.marzo.s2.match-both-sides",
+          "en": "Match both sides",
+          "gl": "Igualar os dous lados",
+          "es": "Igualar los dos lados",
+          "tprAction": {
+            "gl": "Mover as dúas mans iguais",
+            "es": "Mover las dos manos iguales"
+          },
+          "category": "verb",
+          "lamina": "pal_match_both_sides",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 37.72,
+          "nivel": "complementaria",
+          "curriculum_order": 267
+        },
+        {
+          "id": "5_6.setembro.s2.lead-the-way",
+          "en": "Lead the way",
+          "gl": "Guiar",
+          "es": "Guiar",
+          "tprAction": {
+            "gl": "Camiñar diante sinalando",
+            "es": "Caminar delante señalando"
+          },
+          "category": "verb",
+          "lamina": "pal_lead_the_way",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.49,
+          "nivel": "complementaria",
+          "curriculum_order": 268
+        },
+        {
+          "id": "5_6.abril.s1.separate-waste",
+          "en": "Separate waste",
+          "gl": "Separar residuos",
+          "es": "Separar residuos",
+          "tprAction": {
+            "gl": "Botar cada cousa no seu sitio",
+            "es": "Echar cada cosa en su sitio"
+          },
+          "category": "verb",
+          "lamina": "pal_separate_waste",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.33,
+          "nivel": "complementaria",
+          "curriculum_order": 269
         },
         {
           "id": "5_6.novembro.s3.compare-results",
@@ -618,53 +1445,13 @@
             "gl": "Poñer as mans lado a lado",
             "es": "Poner las manos lado a lado"
           },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.novembro.s3.cut-a-cross",
-          "en": "Cut a cross",
-          "gl": "Facer unha cruz",
-          "es": "Hacer una cruz",
-          "tprAction": {
-            "gl": "Debuxar unha cruz no aire",
-            "es": "Dibujar una cruz en el aire"
-          },
           "category": "verb",
-          "lamina": "pal_cut_a_cross"
-        },
-        {
-          "id": "5_6.novembro.s3.scientific",
-          "en": "Scientific",
-          "gl": "Científico",
-          "es": "Científico",
-          "tprAction": {
-            "gl": "Axustar as lentes",
-            "es": "Ajustar las gafas"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s3.curious-mind",
-          "en": "Curious mind",
-          "gl": "Mente curiosa",
-          "es": "Mente curiosa",
-          "tprAction": {
-            "gl": "Mirar arredor preguntando",
-            "es": "Mirar alrededor preguntando"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s3.roasted",
-          "en": "Roasted",
-          "gl": "Asado",
-          "es": "Asado",
-          "tprAction": {
-            "gl": "Sinalar a castaña quente",
-            "es": "Señalar la castaña caliente"
-          },
-          "category": "adjective",
-          "lamina": "pal_roasted"
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 18.26,
+          "nivel": "complementaria",
+          "curriculum_order": 270
         },
         {
           "id": "5_6.novembro.s3.split-open",
@@ -676,7 +1463,150 @@
             "es": "Abrir las manos"
           },
           "category": "adjective",
-          "lamina": "pal_split_open"
+          "lamina": "pal_split_open",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 50.16,
+          "nivel": "complementaria",
+          "curriculum_order": 271
+        },
+        {
+          "id": "5_6.novembro.s2.even-number",
+          "en": "Even number",
+          "gl": "Par",
+          "es": "Par",
+          "tprAction": {
+            "gl": "Amosar dous dedos",
+            "es": "Enseñar dos dedos"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 34.68,
+          "nivel": "complementaria",
+          "curriculum_order": 272
+        },
+        {
+          "id": "5_6.xuno.s2.bigger-school",
+          "en": "Bigger school",
+          "gl": "Escola máis grande",
+          "es": "Colegio más grande",
+          "tprAction": {
+            "gl": "Abrir os brazos",
+            "es": "Abrir los brazos"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 32.57,
+          "nivel": "complementaria",
+          "curriculum_order": 273
+        },
+        {
+          "id": "5_6.novembro.s3.curious-mind",
+          "en": "Curious mind",
+          "gl": "Mente curiosa",
+          "es": "Mente curiosa",
+          "tprAction": {
+            "gl": "Mirar arredor preguntando",
+            "es": "Mirar alrededor preguntando"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 21.94,
+          "nivel": "complementaria",
+          "curriculum_order": 274
+        },
+        {
+          "id": "5_6.novembro.s3.scientific",
+          "en": "Scientific",
+          "gl": "Científico",
+          "es": "Científico",
+          "tprAction": {
+            "gl": "Axustar as lentes",
+            "es": "Ajustar las gafas"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 275
+        },
+        {
+          "id": "2_3.setembro.s3.first-the-blocks-then-the-cars",
+          "en": "First the blocks, then the cars",
+          "gl": "Primeiro os bloques, logo os coches",
+          "es": "Primero los bloques, luego los coches",
+          "tprAction": {
+            "gl": "Recoller en dúas quendas",
+            "es": "Recoger en dos turnos"
+          },
+          "category": "complex",
+          "lamina": "pal_first_the_blocks_then_the_cars",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 52.44,
+          "nivel": "complementaria",
+          "curriculum_order": 276
+        },
+        {
+          "id": "2_3.maio.s1.i-can-do-it",
+          "en": "I can do it!",
+          "gl": "Podo eu!",
+          "es": "¡Puedo yo!",
+          "tprAction": {
+            "gl": "Levantar os brazos orgulloso",
+            "es": "Levantar los brazos orgulloso"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 51.9,
+          "nivel": "complementaria",
+          "curriculum_order": 277
+        },
+        {
+          "id": "0_2.decembro.s4.all-the-family",
+          "en": "All the family",
+          "gl": "Toda a familia",
+          "es": "Toda la familia",
+          "tprAction": {
+            "gl": "Abrir os brazos a todos",
+            "es": "Abrir los brazos a todos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 44.28,
+          "nivel": "complementaria",
+          "curriculum_order": 278
+        },
+        {
+          "id": "5_6.marzo.s2.if-you-fold-it-both-halves-match",
+          "en": "If you fold it, both halves match",
+          "gl": "Se o dobras, as dúas metades coinciden",
+          "es": "Si lo doblas, las dos mitades coinciden",
+          "tprAction": {
+            "gl": "Dobrar e xuntar as mans",
+            "es": "Doblar y juntar las manos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 41.65,
+          "nivel": "complementaria",
+          "curriculum_order": 279
         },
         {
           "id": "5_6.novembro.s3.what-do-you-think-will-happen",
@@ -687,41 +1617,30 @@
             "gl": "Tocar a cabeza",
             "es": "Tocar la cabeza"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 28.07,
+          "nivel": "complementaria",
+          "curriculum_order": 280
         },
         {
-          "id": "5_6.novembro.s3.let-s-find-out",
-          "en": "Let's find out!",
-          "gl": "Imos descubrilo!",
-          "es": "¡Vamos a descubrirlo!",
+          "id": "5_6.xuno.s3.hip-hip-hooray",
+          "en": "Hip, hip, hooray!",
+          "gl": "Hip, hip, hurra!",
+          "es": "¡Hip, hip, hurra!",
           "tprAction": {
-            "gl": "Refregar as mans",
-            "es": "Frotarse las manos"
+            "gl": "Levantar os brazos tres veces",
+            "es": "Levantar los brazos tres veces"
           },
-          "category": "phrase"
-        },
-        {
-          "id": "5_6.novembro.s3.we-cut-a-cross-so-it-doesn-t-pop",
-          "en": "We cut a cross so it doesn't pop",
-          "gl": "Facemos unha cruz para que non estoupe",
-          "es": "Hacemos una cruz para que no explote",
-          "tprAction": {
-            "gl": "Debuxar a cruz",
-            "es": "Dibujar la cruz"
-          },
-          "category": "complex",
-          "lamina": "pal_we_cut_a_cross_so_it_doesn_t_pop"
-        },
-        {
-          "id": "5_6.novembro.s3.the-warmer-it-gets-the-faster-it-cooks",
-          "en": "The warmer it gets, the faster it cooks",
-          "gl": "Canto máis quente, máis rápido se fai",
-          "es": "Cuanto más caliente, más rápido se hace",
-          "tprAction": {
-            "gl": "Fregar as mans rápido",
-            "es": "Frotar las manos rápido"
-          },
-          "category": "complex"
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.07,
+          "nivel": "complementaria",
+          "curriculum_order": 281
         }
       ]
     },
@@ -733,28 +1652,232 @@
       },
       "palabras": [
         {
-          "id": "5_6.novembro.s4.harvest",
-          "en": "Harvest",
-          "gl": "Colleita",
-          "es": "Cosecha",
+          "id": "5_6.xuno.s1.look-back-on",
+          "en": "Look back on",
+          "gl": "Lembrar",
+          "es": "Recordar",
           "tprAction": {
-            "gl": "Coller e meter nun cesto",
-            "es": "Coger y meter en una cesta"
+            "gl": "Mirar atrás sorrindo",
+            "es": "Mirar atrás sonriendo"
           },
-          "category": "noun",
-          "lamina": "pal_harvest"
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 63.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 282
         },
         {
-          "id": "5_6.novembro.s4.orchard",
-          "en": "Orchard",
-          "gl": "Horta de froiteiras",
-          "es": "Huerto de frutales",
+          "id": "2_3.setembro.s2.one-for-you-one-for-me",
+          "en": "One for you, one for me",
+          "gl": "Un para ti, un para min",
+          "es": "Uno para ti, uno para mí",
           "tprAction": {
-            "gl": "Estirarse a coller froita",
-            "es": "Estirarse a coger fruta"
+            "gl": "Repartir dous bloques",
+            "es": "Repartir dos bloques"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 67.45,
+          "nivel": "prioritaria",
+          "curriculum_order": 283
+        },
+        {
+          "id": "2_3.decembro.s2.under-the-table",
+          "en": "Under the table",
+          "gl": "Debaixo da mesa",
+          "es": "Debajo de la mesa",
+          "tprAction": {
+            "gl": "Meterse debaixo da mesa",
+            "es": "Meterse debajo de la mesa"
+          },
+          "category": "complex",
+          "lamina": "pal_under_the_table",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 63.15,
+          "nivel": "prioritaria",
+          "curriculum_order": 284
+        },
+        {
+          "id": "5_6.xuno.s2.line-up-at-the-bell",
+          "en": "Line up at the bell",
+          "gl": "Poñerse en fila ao timbre",
+          "es": "Ponerse en fila al timbre",
+          "tprAction": {
+            "gl": "Poñerse en fila",
+            "es": "Ponerse en fila"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 59.64,
+          "nivel": "frecuente",
+          "curriculum_order": 285
+        },
+        {
+          "id": "5_6.novembro.s2.count-in-twos",
+          "en": "Count in twos",
+          "gl": "Contar de dous en dous",
+          "es": "Contar de dos en dos",
+          "tprAction": {
+            "gl": "Saltar dous pasos cada vez",
+            "es": "Saltar dos pasos cada vez"
+          },
+          "category": "verb",
+          "lamina": "pal_count_in_twos",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.88,
+          "nivel": "frecuente",
+          "curriculum_order": 286
+        },
+        {
+          "id": "2_3.outubro.s1.how-high-can-you-jump",
+          "en": "How high can you jump?",
+          "gl": "Canto saltas?",
+          "es": "¿Cuánto saltas?",
+          "tprAction": {
+            "gl": "Saltar o máis alto posible",
+            "es": "Saltar lo más alto posible"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 58.79,
+          "nivel": "frecuente",
+          "curriculum_order": 287
+        },
+        {
+          "id": "0_2.abril.s4.ten-little-fingers",
+          "en": "Ten little fingers",
+          "gl": "Dez dedos pequenos",
+          "es": "Diez deditos",
+          "tprAction": {
+            "gl": "Amosar os dez dedos",
+            "es": "Enseñar los diez dedos"
+          },
+          "category": "complex",
+          "lamina": "pal_ten_little_fingers",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 57.32,
+          "nivel": "frecuente",
+          "curriculum_order": 288
+        },
+        {
+          "id": "5_6.novembro.s2.group-of-five",
+          "en": "Group of five",
+          "gl": "Grupo de cinco",
+          "es": "Grupo de cinco",
+          "tprAction": {
+            "gl": "Amosar unha man aberta",
+            "es": "Enseñar una mano abierta"
           },
           "category": "noun",
-          "lamina": "pal_orchard"
+          "lamina": "pal_group_of_five",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 50.96,
+          "nivel": "complementaria",
+          "curriculum_order": 289
+        },
+        {
+          "id": "5_6.novembro.s2.pair",
+          "en": "Pair",
+          "gl": "Parella",
+          "es": "Pareja",
+          "tprAction": {
+            "gl": "Xuntar dous dedos",
+            "es": "Juntar dos dedos"
+          },
+          "category": "noun",
+          "lamina": "pal_pair",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 40.91,
+          "nivel": "complementaria",
+          "curriculum_order": 290
+        },
+        {
+          "id": "5_6.novembro.s3.roasting-time",
+          "en": "Roasting time",
+          "gl": "Tempo de asado",
+          "es": "Tiempo de asado",
+          "tprAction": {
+            "gl": "Sinalar o reloxo",
+            "es": "Señalar el reloj"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 40.31,
+          "nivel": "complementaria",
+          "curriculum_order": 291
+        },
+        {
+          "id": "5_6.novembro.s3.lab-coat",
+          "en": "Lab coat",
+          "gl": "Bata de laboratorio",
+          "es": "Bata de laboratorio",
+          "tprAction": {
+            "gl": "Abotoar unha bata",
+            "es": "Abotonar una bata"
+          },
+          "category": "noun",
+          "lamina": "pal_lab_coat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 32.2,
+          "nivel": "complementaria",
+          "curriculum_order": 292
+        },
+        {
+          "id": "5_6.setembro.s2.team-leader",
+          "en": "Team leader",
+          "gl": "Xefe de equipo",
+          "es": "Jefe de equipo",
+          "tprAction": {
+            "gl": "Poñer unha banda imaxinaria",
+            "es": "Ponerse una banda imaginaria"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.92,
+          "nivel": "complementaria",
+          "curriculum_order": 293
+        },
+        {
+          "id": "5_6.novembro.s1.weights-set",
+          "en": "Set of weights",
+          "gl": "Xogo de pesas",
+          "es": "Juego de pesas",
+          "tprAction": {
+            "gl": "Poñer pesas imaxinarias",
+            "es": "Poner pesas imaginarias"
+          },
+          "category": "noun",
+          "lamina": "pal_set_of_weights",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.64,
+          "nivel": "complementaria",
+          "curriculum_order": 294
         },
         {
           "id": "5_6.novembro.s4.ladder",
@@ -766,19 +1889,67 @@
             "es": "Subir peldaños en el sitio"
           },
           "category": "noun",
-          "lamina": "pal_ladder"
+          "lamina": "pal_ladder",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 23.38,
+          "nivel": "complementaria",
+          "curriculum_order": 295
         },
         {
-          "id": "5_6.novembro.s4.crate",
-          "en": "Crate",
-          "gl": "Caixa de froita",
-          "es": "Caja de fruta",
+          "id": "5_6.maio.s3.buddy-bench",
+          "en": "Buddy bench",
+          "gl": "Banco dos amigos",
+          "es": "Banco de los amigos",
           "tprAction": {
-            "gl": "Levar unha caixa",
-            "es": "Llevar una caja"
+            "gl": "Sentarse e facer sitio",
+            "es": "Sentarse y hacer sitio"
           },
           "category": "noun",
-          "lamina": "pal_crate"
+          "lamina": "pal_buddy_bench",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 22.2,
+          "nivel": "complementaria",
+          "curriculum_order": 296
+        },
+        {
+          "id": "5_6.febreiro.s4.pumpkin-coach",
+          "en": "Pumpkin coach",
+          "gl": "Carroza de cabaza",
+          "es": "Carroza de calabaza",
+          "tprAction": {
+            "gl": "Facer unha bóla grande",
+            "es": "Hacer una bola grande"
+          },
+          "category": "noun",
+          "lamina": "pal_pumpkin_coach",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 21.12,
+          "nivel": "complementaria",
+          "curriculum_order": 297
+        },
+        {
+          "id": "5_6.novembro.s4.orchard",
+          "en": "Orchard",
+          "gl": "Horta de froiteiras",
+          "es": "Huerto de frutales",
+          "tprAction": {
+            "gl": "Estirarse a coller froita",
+            "es": "Estirarse a coger fruta"
+          },
+          "category": "noun",
+          "lamina": "pal_orchard",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 298
         },
         {
           "id": "5_6.novembro.s4.quince",
@@ -790,30 +1961,31 @@
             "es": "Coger un membrillo"
           },
           "category": "noun",
-          "lamina": "pal_quince"
+          "lamina": "pal_quince",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 299
         },
         {
-          "id": "5_6.novembro.s4.chestnut-tree",
-          "en": "Chestnut tree",
-          "gl": "Castiñeiro",
-          "es": "Castaño",
+          "id": "5_6.novembro.s2.group",
+          "en": "Group",
+          "gl": "Agrupar",
+          "es": "Agrupar",
           "tprAction": {
-            "gl": "Estirar os brazos coma pólas",
-            "es": "Estirar los brazos como ramas"
+            "gl": "Xuntar de cinco en cinco",
+            "es": "Juntar de cinco en cinco"
           },
-          "category": "noun",
-          "lamina": "pal_chestnut_tree"
-        },
-        {
-          "id": "5_6.novembro.s4.season",
-          "en": "Season",
-          "gl": "Estación",
-          "es": "Estación",
-          "tprAction": {
-            "gl": "Facer un círculo coa man",
-            "es": "Hacer un círculo con la mano"
-          },
-          "category": "noun"
+          "category": "verb",
+          "lamina": "pal_group",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 53.08,
+          "nivel": "complementaria",
+          "curriculum_order": 300
         },
         {
           "id": "5_6.novembro.s4.harvest-fruit",
@@ -825,7 +1997,13 @@
             "es": "Coger fruta imaginaria"
           },
           "category": "verb",
-          "lamina": "pal_harvest_fruit"
+          "lamina": "pal_harvest_fruit",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 31.22,
+          "nivel": "complementaria",
+          "curriculum_order": 301
         },
         {
           "id": "5_6.novembro.s4.climb-a-ladder",
@@ -837,65 +2015,13 @@
             "es": "Subir alternando manos y pies"
           },
           "category": "verb",
-          "lamina": "pal_climb_a_ladder"
-        },
-        {
-          "id": "5_6.novembro.s4.fill-a-crate",
-          "en": "Fill a crate",
-          "gl": "Encher unha caixa",
-          "es": "Llenar una caja",
-          "tprAction": {
-            "gl": "Meter froita na caixa",
-            "es": "Meter fruta en la caja"
-          },
-          "category": "verb",
-          "lamina": "pal_fill_a_crate"
-        },
-        {
-          "id": "5_6.novembro.s4.store",
-          "en": "Store",
-          "gl": "Almacenar",
-          "es": "Almacenar",
-          "tprAction": {
-            "gl": "Gardar a caixa",
-            "es": "Guardar la caja"
-          },
-          "category": "verb",
-          "lamina": "pal_store"
-        },
-        {
-          "id": "5_6.novembro.s4.shake-the-tree",
-          "en": "Shake the tree",
-          "gl": "Abanear a árbore",
-          "es": "Sacudir el árbol",
-          "tprAction": {
-            "gl": "Sacudir os brazos",
-            "es": "Sacudir los brazos"
-          },
-          "category": "verb",
-          "lamina": "pal_shake_the_tree"
-        },
-        {
-          "id": "5_6.novembro.s4.plentiful",
-          "en": "Plentiful",
-          "gl": "Abundante",
-          "es": "Abundante",
-          "tprAction": {
-            "gl": "Abrir os brazos moito",
-            "es": "Abrir los brazos mucho"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.novembro.s4.seasonal",
-          "en": "Seasonal",
-          "gl": "De tempada",
-          "es": "De temporada",
-          "tprAction": {
-            "gl": "Sinalar o calendario",
-            "es": "Señalar el calendario"
-          },
-          "category": "adjective"
+          "lamina": "pal_climb_a_ladder",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.68,
+          "nivel": "complementaria",
+          "curriculum_order": 302
         },
         {
           "id": "5_6.novembro.s4.freshly-picked",
@@ -907,40 +2033,83 @@
             "es": "Oler la fruta"
           },
           "category": "adjective",
-          "lamina": "pal_freshly_picked"
+          "lamina": "pal_freshly_picked",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 303
         },
         {
-          "id": "5_6.novembro.s4.ripest",
-          "en": "Ripest",
-          "gl": "O máis maduro",
-          "es": "El más maduro",
+          "id": "5_6.novembro.s4.plentiful",
+          "en": "Plentiful",
+          "gl": "Abundante",
+          "es": "Abundante",
           "tprAction": {
-            "gl": "Escoller a mellor",
-            "es": "Escoger la mejor"
+            "gl": "Abrir os brazos moito",
+            "es": "Abrir los brazos mucho"
           },
-          "category": "adjective"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 304
         },
         {
-          "id": "5_6.novembro.s4.how-many-crates-did-we-fill",
-          "en": "How many crates did we fill?",
-          "gl": "Cantas caixas enchemos?",
-          "es": "¿Cuántas cajas llenamos?",
+          "id": "5_6.novembro.s4.seasonal",
+          "en": "Seasonal",
+          "gl": "De tempada",
+          "es": "De temporada",
           "tprAction": {
-            "gl": "Contar cos dedos",
-            "es": "Contar con los dedos"
+            "gl": "Sinalar o calendario",
+            "es": "Señalar el calendario"
           },
-          "category": "phrase"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 305
         },
         {
-          "id": "5_6.novembro.s4.harvest-time",
-          "en": "Harvest time!",
-          "gl": "Hora da colleita!",
-          "es": "¡Hora de la cosecha!",
+          "id": "2_3.xaneiro.s1.the-wheels-go-round",
+          "en": "The wheels go round",
+          "gl": "As rodas xiran",
+          "es": "Las ruedas giran",
           "tprAction": {
-            "gl": "Coller co cesto",
-            "es": "Coger con la cesta"
+            "gl": "Xirar os brazos coma rodas",
+            "es": "Girar los brazos como ruedas"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "lamina": "pal_the_wheels_go_round",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 51.45,
+          "nivel": "complementaria",
+          "curriculum_order": 306
+        },
+        {
+          "id": "0_2.xuno.s3.in-the-shade",
+          "en": "In the shade",
+          "gl": "Á sombra",
+          "es": "A la sombra",
+          "tprAction": {
+            "gl": "Levar o bebé á sombra",
+            "es": "Llevar al bebé a la sombra"
+          },
+          "category": "complex",
+          "lamina": "pal_in_the_shade",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 47.87,
+          "nivel": "complementaria",
+          "curriculum_order": 307
         },
         {
           "id": "5_6.novembro.s4.first-we-pick-then-we-sort-then-we-share",
@@ -951,18 +2120,64 @@
             "gl": "Facer os tres xestos",
             "es": "Hacer los tres gestos"
           },
-          "category": "complex"
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 45.43,
+          "nivel": "complementaria",
+          "curriculum_order": 308
         },
         {
-          "id": "5_6.novembro.s4.shake-the-tree-gently",
-          "en": "Shake the tree gently!",
-          "gl": "Abanea a árbore amodo!",
-          "es": "¡Sacude el árbol despacio!",
+          "id": "2_3.setembro.s3.crayons-in-the-pot",
+          "en": "Crayons in the pot",
+          "gl": "Ceras no bote",
+          "es": "Ceras en el bote",
           "tprAction": {
-            "gl": "Sacudir suave",
-            "es": "Sacudir suave"
+            "gl": "Meter as ceras no bote",
+            "es": "Meter las ceras en el bote"
           },
-          "category": "phrase"
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 44.27,
+          "nivel": "complementaria",
+          "curriculum_order": 309
+        },
+        {
+          "id": "5_6.novembro.s4.how-many-crates-did-we-fill",
+          "en": "How many crates did we fill?",
+          "gl": "Cantas caixas enchemos?",
+          "es": "¿Cuántas cajas llenamos?",
+          "tprAction": {
+            "gl": "Contar cos dedos",
+            "es": "Contar con los dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 35.93,
+          "nivel": "complementaria",
+          "curriculum_order": 310
+        },
+        {
+          "id": "5_6.novembro.s4.harvest-time",
+          "en": "Harvest time!",
+          "gl": "Hora da colleita!",
+          "es": "¡Hora de la cosecha!",
+          "tprAction": {
+            "gl": "Coller co cesto",
+            "es": "Coger con la cesta"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.52,
+          "nivel": "complementaria",
+          "curriculum_order": 311
         }
       ]
     }

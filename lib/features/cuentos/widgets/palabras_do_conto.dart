@@ -112,20 +112,37 @@ class PalabrasNoConto {
   }
 
   /// Las palabras que se buscan en el cuento, cada una con la página (1..n)
-  /// en que sale por primera vez: las de hoy si hay día, las veinte de la
-  /// semana si no. En el orden del curso, que es el de los días.
+  /// en que sale por primera vez: las de hoy si hay día, o las del cuento
+  /// enriquecidas con el curso TPR si se abre desde la biblioteca.
   List<({TprWord palabra, int paxina})> conPaxina() {
     final p = plan;
     final buscadas = p == null
         ? (semana?.palabras ?? const <TprWord>[])
         : (p.eReto ? p.reviewWords : p.newWords);
     final saida = <({TprWord palabra, int paxina})>[];
+    final vistas = <String>{};
     for (final w in buscadas) {
       final c = clave(w.en);
+      if (!vistas.add(c)) continue;
       for (var i = 0; i < cuento.paginas.length; i++) {
         if (cuento.paginas[i].palabras.any((e) => clave(e) == c)) {
           saida.add((palabra: w, paxina: i + 1));
           break;
+        }
+      }
+    }
+    if (p == null || saida.isEmpty) {
+      // Desde la biblioteca (o si el día actual no coincide con las palabras
+      // originales del texto del cuento tras reordenar por edad), completamos
+      // con las palabras inglesas reales del cuento para que la cabecera siga
+      // llevando a su página.
+      for (var i = 0; i < cuento.paginas.length; i++) {
+        final pag = cuento.paginas[i];
+        for (final en in pag.palabras) {
+          final c = clave(en);
+          if (vistas.add(c)) {
+            saida.add((palabra: palabraDaPaxina(pag, en), paxina: i + 1));
+          }
         }
       }
     }

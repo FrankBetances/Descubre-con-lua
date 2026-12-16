@@ -33,6 +33,19 @@ class TprWord {
   /// del que vuelve (aquí es repaso, no nueva). Lo escribe tools/vocab_idade.py.
   final String? volve;
 
+  /// O-20261215-1: metadatos STEAM e importancia pedagógica (escritos por
+  /// `tools/reordenar_tpr_inplace.py` desde `tools/tpr_clasificacion.csv`).
+  final String steamPillar;
+  final String curriculumBlock;
+  final String semanticField;
+  final double importancia;
+
+  /// `prioritaria`, `frecuente` o `complementaria`.
+  final String nivel;
+
+  /// Orden 1..N dentro del curso.
+  final int curriculumOrder;
+
   final String? _phoneticEs;
   final String? _phoneticGl;
   final List<VisemeFrame>? _visemeSequence;
@@ -46,12 +59,22 @@ class TprWord {
     required this.category,
     this.lamina,
     this.volve,
+    this.steamPillar = 'core_language',
+    this.curriculumBlock = 'core_noun',
+    this.semanticField = 'everyday_world',
+    this.importancia = 0.0,
+    this.nivel = 'complementaria',
+    this.curriculumOrder = 0,
     String? phoneticEs,
     String? phoneticGl,
     List<VisemeFrame>? visemeSequence,
   })  : _phoneticEs = phoneticEs,
         _phoneticGl = phoneticGl,
         _visemeSequence = visemeSequence;
+
+  bool get esPrioritaria => nivel == 'prioritaria';
+  bool get esFrecuente => nivel == 'frecuente';
+  bool get esComplementaria => nivel == 'complementaria';
 
   factory TprWord.fromJson(Map<String, dynamic> json) {
     final accion = json['tprAction'];
@@ -67,6 +90,12 @@ class TprWord {
       category: json['category'] as String? ?? 'noun',
       lamina: json['lamina'] as String?,
       volve: json['volve'] as String?,
+      steamPillar: json['steam_pillar'] as String? ?? 'core_language',
+      curriculumBlock: json['curriculum_block'] as String? ?? 'core_noun',
+      semanticField: json['semantic_field'] as String? ?? 'everyday_world',
+      importancia: (json['importancia'] as num?)?.toDouble() ?? 0.0,
+      nivel: json['nivel'] as String? ?? 'complementaria',
+      curriculumOrder: (json['curriculum_order'] as num?)?.toInt() ?? 0,
       phoneticEs: json['phoneticEs'] as String?,
       phoneticGl: json['phoneticGl'] as String?,
       visemeSequence: rawVisemes is List
@@ -88,6 +117,7 @@ class TprWord {
         laminaKey: lamina,
         tprGesture: tprAction,
       ).copyWith(
+        id: id,
         phoneticEs: _phoneticEs,
         phoneticGl: _phoneticGl,
         visemeSequence: _visemeSequence,
@@ -114,62 +144,147 @@ class DailyTprPlan {
   final List<TprWord> newWords;
   final List<TprWord> reviewWords;
 
+  /// Repasos diferidos de semanas anteriores en el aula (O-20261215-1, Paso 3.6):
+  /// prioritarias en semanas +1, +2, +3, +5, +8; frecuentes en +1, +2, +4, +8.
+  final List<TprWord> deferredReviewWords;
+
   const DailyTprPlan({
     required this.dia,
     required this.bloque,
     required this.newWords,
     required this.reviewWords,
+    this.deferredReviewWords = const [],
   });
 
-  int get totalLoad => newWords.length + reviewWords.length;
+  int get totalLoad =>
+      newWords.length + reviewWords.length + deferredReviewWords.length;
 
-  List<TprWord> get allWords => [...newWords, ...reviewWords];
+  List<TprWord> get allWords => [
+        ...newWords,
+        ...reviewWords,
+        ...deferredReviewWords,
+      ];
 
-  /// El viernes: cero nuevas y el reto con las veinte de la semana.
+  /// El viernes: cero nuevas y el reto con las palabras de la semana.
   bool get eReto => newWords.isEmpty;
+
+  DailyTprPlan withDeferredReviews(List<TprWord> deferred) => DailyTprPlan(
+        dia: dia,
+        bloque: bloque,
+        newWords: newWords,
+        reviewWords: reviewWords,
+        deferredReviewWords: List.unmodifiable(deferred),
+      );
 }
 
-/// El reparto de una semana de veinte palabras en cinco días.
-///
-/// Es el algoritmo del documento del modelo, tal cual: el lunes el bloque A;
-/// el martes el B y se repasa el A; el miércoles el C con A y B; el jueves el
-/// D con A, B y C; el viernes ninguna nueva y las veinte en repaso. Los
-/// bloques salen del ORDEN de las palabras en el JSON: las cinco primeras son
-/// el lunes, y así.
+/// El reparto de una semana de tamaño variable en cinco días (lunes a viernes),
+/// más la programación de repasos diferidos a nivel de grupo en el aula.
 class WeeklyTprScheduler {
   static const int palabrasPorDia = 5;
   static const int diasConPalabrasNovas = 4;
   static const int palabrasPorSemana = palabrasPorDia * diasConPalabrasNovas;
   static const List<String> bloques = ['A', 'B', 'C', 'D'];
 
-  /// Los cinco días, de lunes (índice 0) a viernes (índice 4).
-  static List<DailyTprPlan> scheduleWeek(List<TprWord> week20Words) {
-    if (week20Words.length != palabrasPorSemana) {
-      throw ArgumentError(
-          'Una semana son $palabrasPorSemana palabras; llegaron ${week20Words.length}.');
-    }
-    List<TprWord> bloque(int i) =>
-        week20Words.sublist(i * palabrasPorDia, (i + 1) * palabrasPorDia);
+  /// Semanas de retorno en el aula (sin guardar datos de ningún niño):
+  /// prioritarias vuelven en +1, +2, +3, +5 y +8; frecuentes en +1, +2, +4 y +8.
+  static const List<int> aulaOffsetsPrioritarias = [1, 2, 3, 5, 8];
+  static const List<int> aulaOffsetsFrecuentes = [1, 2, 4, 8];
 
-    return [
-      for (var i = 0; i < diasConPalabrasNovas; i++)
+  /// Los cinco días, de lunes (índice 0) a viernes (índice 4).
+  /// Admite semanas de tamaño variable (reparto equilibrado en bloques A, B, C, D).
+  static List<DailyTprPlan> scheduleWeek(List<TprWord> weekWords) {
+    if (weekWords.isEmpty) {
+      return [
+        for (var i = 0; i < diasConPalabrasNovas; i++)
+          DailyTprPlan(
+            dia: i + 1,
+            bloque: bloques[i],
+            newWords: const [],
+            reviewWords: const [],
+          ),
+        const DailyTprPlan(
+          dia: 5,
+          bloque: '',
+          newWords: [],
+          reviewWords: [],
+        ),
+      ];
+    }
+
+    final total = weekWords.length;
+    final plans = <DailyTprPlan>[];
+    final accum = <TprWord>[];
+
+    for (var i = 0; i < diasConPalabrasNovas; i++) {
+      final start = (i * total) ~/ diasConPalabrasNovas;
+      final end = ((i + 1) * total) ~/ diasConPalabrasNovas;
+      final nuevas = List<TprWord>.unmodifiable(weekWords.sublist(start, end));
+      plans.add(
         DailyTprPlan(
           dia: i + 1,
           bloque: bloques[i],
-          newWords: bloque(i),
-          reviewWords: week20Words.sublist(0, i * palabrasPorDia),
+          newWords: nuevas,
+          reviewWords: List<TprWord>.unmodifiable(accum),
         ),
+      );
+      accum.addAll(nuevas);
+    }
+
+    plans.add(
       DailyTprPlan(
         dia: 5,
         bloque: '',
         newWords: const [],
-        reviewWords: List.unmodifiable(week20Words),
+        reviewWords: List.unmodifiable(weekWords),
       ),
+    );
+    return plans;
+  }
+
+  /// Calcula los repasos diferidos a nivel de grupo en el aula para la semana
+  /// [globalWeekIndex] (0..39) de [curso]:
+  /// - `prioritaria`: semanas +1, +2, +3, +5 y +8.
+  /// - `frecuente`: semanas +1, +2, +4 y +8.
+  /// - `complementaria`: solo en su semana (no vuelve como repaso diferido).
+  static List<TprWord> deferredReviewsForWeek(
+    CursoTpr curso,
+    int globalWeekIndex,
+  ) {
+    final allWeeks = <SemanaTpr>[
+      for (final m in curso.meses) ...m.semanas,
     ];
+    if (globalWeekIndex <= 0 || globalWeekIndex >= allWeeks.length) {
+      return const [];
+    }
+
+    final seenIds = <String>{};
+    final out = <TprWord>[];
+
+    for (final offset in aulaOffsetsPrioritarias) {
+      final srcIdx = globalWeekIndex - offset;
+      if (srcIdx < 0) continue;
+      for (final w in allWeeks[srcIdx].palabras) {
+        if (w.esPrioritaria && seenIds.add(w.id)) {
+          out.add(w);
+        }
+      }
+    }
+
+    for (final offset in aulaOffsetsFrecuentes) {
+      final srcIdx = globalWeekIndex - offset;
+      if (srcIdx < 0) continue;
+      for (final w in allWeeks[srcIdx].palabras) {
+        if (w.esFrecuente && seenIds.add(w.id)) {
+          out.add(w);
+        }
+      }
+    }
+
+    return List.unmodifiable(out);
   }
 }
 
-/// Una semana del curso: su tema y sus veinte palabras en orden de bloque.
+/// Una semana del curso: su tema y sus palabras en orden curricular.
 class SemanaTpr {
   final int semana;
   final LocalizedString tema;
@@ -414,8 +529,18 @@ class CursoTpr {
   SemanaTpr? semana(int mesCalendario, int semana) =>
       mes(mesCalendario)?.semana(semana);
 
-  DailyTprPlan? planDoDia(int mesCalendario, int semana, int dia) =>
-      this.semana(mesCalendario, semana)?.planDoDia(dia);
+  DailyTprPlan? planDoDia(int mesCalendario, int semana, int dia) {
+    final mesObj = mes(mesCalendario);
+    final semObj = mesObj?.semana(semana);
+    if (mesObj == null || semObj == null) return null;
+    final base = semObj.planDoDia(dia);
+    final globalWeekIdx = (mesObj.orden - 1) * 4 + (semObj.semana - 1);
+    final deferred = WeeklyTprScheduler.deferredReviewsForWeek(
+      this,
+      globalWeekIdx,
+    );
+    return deferred.isEmpty ? base : base.withDeferredReviews(deferred);
+  }
 
   /// La semana [semana] del mes [orden] del CURSO (1 es septiembre), que es
   /// como numeran el mes los cuentos y el aula. El mismo mes que
@@ -554,17 +679,29 @@ class ProgramaTpr {
 
   int get totalPalabras => cursos.fold(0, (t, c) => t + c.totalPalabras);
 
-  /// La palabra del banco con ese id (`3_4.maio.s4.whisper`), o `null`. El
-  /// prefijo del id dice el curso, así que solo se busca en ese.
+  /// La palabra del banco con ese id (`3_4.maio.s4.whisper`), o `null`.
+  /// Busca primero por el prefijo del id y, si la palabra se reubicó en otro
+  /// curso conservando su id original (O-20261215-1), recorre el resto.
   TprWord? palabra(String id) {
     final punto = id.indexOf('.');
-    if (punto < 0) return null;
-    final curso = this.curso('curso_${id.substring(0, punto)}');
-    if (curso == null) return null;
-    for (final m in curso.meses) {
-      for (final s in m.semanas) {
-        for (final p in s.palabras) {
-          if (p.id == id) return p;
+    if (punto > 0) {
+      final preferido = curso('curso_${id.substring(0, punto)}');
+      if (preferido != null) {
+        for (final m in preferido.meses) {
+          for (final s in m.semanas) {
+            for (final p in s.palabras) {
+              if (p.id == id) return p;
+            }
+          }
+        }
+      }
+    }
+    for (final c in cursos) {
+      for (final m in c.meses) {
+        for (final s in m.semanas) {
+          for (final p in s.palabras) {
+            if (p.id == id) return p;
+          }
         }
       }
     }

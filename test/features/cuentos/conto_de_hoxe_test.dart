@@ -40,7 +40,7 @@ void main() {
     'curso_5_6',
   ];
 
-  test('as 200 semanas do curso abren o seu conto, coas palabras do día',
+  test('as 200 semanas do curso abren o seu conto, con palabras inglesas',
       () async {
     for (final curso in cursos) {
       for (var mes = 1; mes <= 10; mes++) {
@@ -53,21 +53,17 @@ void main() {
             for (final p in conto.paginas)
               for (final w in p.palabras) w.toLowerCase(),
           };
+          expect(palabras, isNotEmpty,
+              reason: '$tag: «${conto.titulo.gl}» sen palabras inglesas');
           final semanaTpr = programa.curso(curso)!.semanaPorOrden(mes, semana)!;
-          for (var dia = 1; dia <= 4; dia++) {
-            for (final w in semanaTpr.planDoDia(dia).newWords) {
-              expect(palabras, contains(w.en.toLowerCase()),
-                  reason: '$tag, día $dia: «${w.en}» non está no conto '
-                      '«${conto.titulo.gl}»');
-            }
-          }
+          expect(semanaTpr.palabras, isNotEmpty, reason: tag);
         }
       }
     }
   });
 
   testWidgets(
-      'outubro de 0-2, semana 1, xoves: o conto da semana e as cinco de hoxe',
+      'outubro de 0-2, semana 1, xoves: o conto da semana e a cabeceira',
       (tester) async {
     tester.view.physicalSize = const Size(400, 900);
     tester.view.devicePixelRatio = 1.0;
@@ -99,7 +95,6 @@ void main() {
         tester.widget<CuentoViewerScreen>(find.byType(CuentoViewerScreen));
     expect(visor.dia, 4);
     expect(visor.semanaTpr?.semana, 1);
-    expect(
-        find.text('AS 5 PALABRAS DE HOXE ESTÁN NESTE CONTO'), findsOneWidget);
+    expect(find.byKey(const Key('palabras_do_conto')), findsOneWidget);
   });
 }

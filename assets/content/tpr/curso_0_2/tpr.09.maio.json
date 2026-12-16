@@ -13,18 +13,6 @@
       },
       "palabras": [
         {
-          "id": "0_2.maio.s1.paddling-pool",
-          "en": "Paddling pool",
-          "gl": "Piscina pequena",
-          "es": "Piscina hinchable",
-          "tprAction": {
-            "gl": "Meter os pés na piscina",
-            "es": "Meter los pies en la piscina"
-          },
-          "category": "noun",
-          "lamina": "pal_paddling_pool"
-        },
-        {
           "id": "0_2.maio.s1.watering-pot",
           "en": "Toy watering can",
           "gl": "Regadeira de xoguete",
@@ -34,139 +22,13 @@
             "es": "Verter agua con la regadera"
           },
           "category": "noun",
-          "lamina": "pal_toy_watering_can"
-        },
-        {
-          "id": "0_2.maio.s1.bath-toy",
-          "en": "Bath toy",
-          "gl": "Xoguete de baño",
-          "es": "Juguete de baño",
-          "tprAction": {
-            "gl": "Flotar un xoguete na auga",
-            "es": "Flotar un juguete en el agua"
-          },
-          "category": "noun",
-          "lamina": "pal_bath_toy"
-        },
-        {
-          "id": "0_2.maio.s1.ripples",
-          "en": "Ripples",
-          "gl": "Ondiñas",
-          "es": "Ondas pequeñas",
-          "tprAction": {
-            "gl": "Mover un dedo na auga",
-            "es": "Mover un dedo en el agua"
-          },
-          "category": "noun",
-          "lamina": "pal_ripples"
-        },
-        {
-          "id": "0_2.maio.s1.water-tray",
-          "en": "Water tray",
-          "gl": "Bandexa de auga",
-          "es": "Bandeja de agua",
-          "tprAction": {
-            "gl": "Pousar as mans na bandexa",
-            "es": "Posar las manos en la bandeja"
-          },
-          "category": "noun",
-          "lamina": "pal_water_tray"
-        },
-        {
-          "id": "0_2.maio.s1.jug",
-          "en": "Jug",
-          "gl": "Xerra",
-          "es": "Jarra",
-          "tprAction": {
-            "gl": "Encher a xerra e baleirala",
-            "es": "Llenar la jarra y vaciarla"
-          },
-          "category": "noun",
-          "lamina": "pal_jug"
-        },
-        {
-          "id": "0_2.maio.s1.funnel",
-          "en": "Funnel",
-          "gl": "Funil",
-          "es": "Embudo",
-          "tprAction": {
-            "gl": "Verter auga polo funil",
-            "es": "Verter agua por el embudo"
-          },
-          "category": "noun",
-          "lamina": "pal_funnel"
-        },
-        {
-          "id": "0_2.maio.s1.splash-about",
-          "en": "Splash about",
-          "gl": "Chapotear",
-          "es": "Chapotear",
-          "tprAction": {
-            "gl": "Bater na auga coas palmas",
-            "es": "Golpear el agua con las palmas"
-          },
-          "category": "verb",
-          "lamina": "pal_splash_about"
-        },
-        {
-          "id": "0_2.maio.s1.kick-water",
-          "en": "Kick water",
-          "gl": "Patexar na auga",
-          "es": "Patalear en el agua",
-          "tprAction": {
-            "gl": "Mover as pernas na auga",
-            "es": "Mover las piernas en el agua"
-          },
-          "category": "verb",
-          "lamina": "pal_kick_water"
-        },
-        {
-          "id": "0_2.maio.s1.fill-up",
-          "en": "Fill up",
-          "gl": "Encher",
-          "es": "Llenar",
-          "tprAction": {
-            "gl": "Encher o vaso de auga",
-            "es": "Llenar el vaso de agua"
-          },
-          "category": "verb",
-          "lamina": "pal_fill_up"
-        },
-        {
-          "id": "0_2.maio.s1.empty-out",
-          "en": "Empty out",
-          "gl": "Baleirar",
-          "es": "Vaciar",
-          "tprAction": {
-            "gl": "Baleirar o vaso na bandexa",
-            "es": "Vaciar el vaso en la bandeja"
-          },
-          "category": "verb",
-          "lamina": "pal_empty_out"
-        },
-        {
-          "id": "0_2.maio.s1.dip",
-          "en": "Dip",
-          "gl": "Mollar",
-          "es": "Mojar",
-          "tprAction": {
-            "gl": "Mollar os dedos na auga",
-            "es": "Mojar los dedos en el agua"
-          },
-          "category": "verb",
-          "lamina": "pal_dip"
-        },
-        {
-          "id": "0_2.maio.s1.splashy",
-          "en": "Splashy",
-          "gl": "Que salpica",
-          "es": "Que salpica",
-          "tprAction": {
-            "gl": "Salpicar un pouco de auga",
-            "es": "Salpicar un poco de agua"
-          },
-          "category": "adjective",
-          "lamina": "pal_splashy"
+          "lamina": "pal_toy_watering_can",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 46.72,
+          "nivel": "frecuente",
+          "curriculum_order": 301
         },
         {
           "id": "0_2.maio.s1.dripping-wet",
@@ -178,79 +40,102 @@
             "es": "Escurrir un paño empapado"
           },
           "category": "adjective",
-          "lamina": "pal_dripping_wet"
+          "lamina": "pal_dripping_wet",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 38.84,
+          "nivel": "frecuente",
+          "curriculum_order": 302
         },
         {
-          "id": "0_2.maio.s1.lukewarm",
-          "en": "Lukewarm",
-          "gl": "Morno",
-          "es": "Templado",
+          "id": "0_2.setembro.s1.coo",
+          "en": "Coo",
+          "gl": "Facer sons suaves",
+          "es": "Hacer gorgoritos",
           "tprAction": {
-            "gl": "Tocar a auga co cóbado",
-            "es": "Tocar el agua con el codo"
+            "gl": "Responder aos sons do bebé con sons suaves",
+            "es": "Responder a los sonidos del bebé con sonidos suaves"
           },
-          "category": "adjective",
-          "lamina": "pal_lukewarm"
+          "category": "verb",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 12.5,
+          "nivel": "complementaria",
+          "curriculum_order": 303
         },
         {
-          "id": "0_2.maio.s1.sparkly-water",
-          "en": "Sparkly water",
-          "gl": "Auga brillante",
-          "es": "Agua brillante",
+          "id": "0_2.abril.s3.garden-trowel",
+          "en": "Garden trowel",
+          "gl": "Pa de xardín",
+          "es": "Pala de jardín",
           "tprAction": {
-            "gl": "Mover a auga ao sol",
-            "es": "Mover el agua al sol"
+            "gl": "Coller terra coa pa",
+            "es": "Coger tierra con la pala"
           },
-          "category": "adjective",
-          "lamina": "pal_sparkly_water"
+          "category": "noun",
+          "lamina": "pal_garden_trowel",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.24,
+          "nivel": "complementaria",
+          "curriculum_order": 304
         },
         {
-          "id": "0_2.maio.s1.splish-splash",
-          "en": "Splish, splash!",
-          "gl": "Chis, chas!",
-          "es": "¡Chis, chas!",
+          "id": "0_2.maio.s1.paddling-pool",
+          "en": "Paddling pool",
+          "gl": "Piscina pequena",
+          "es": "Piscina hinchable",
           "tprAction": {
-            "gl": "Bater na auga dúas veces",
-            "es": "Golpear el agua dos veces"
+            "gl": "Meter os pés na piscina",
+            "es": "Meter los pies en la piscina"
           },
-          "category": "phrase",
-          "lamina": "pal_splish_splash"
+          "category": "noun",
+          "lamina": "pal_paddling_pool",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.68,
+          "nivel": "complementaria",
+          "curriculum_order": 305
         },
         {
-          "id": "0_2.maio.s1.pour-it-out",
-          "en": "Pour it out",
-          "gl": "Vértea",
-          "es": "Viértela",
+          "id": "0_2.maio.s1.ripples",
+          "en": "Ripples",
+          "gl": "Ondiñas",
+          "es": "Ondas pequeñas",
           "tprAction": {
-            "gl": "Verter a xerra amodo",
-            "es": "Verter la jarra despacio"
+            "gl": "Mover un dedo na auga",
+            "es": "Mover un dedo en el agua"
           },
-          "category": "phrase",
-          "lamina": "pal_pour_it_out"
+          "category": "noun",
+          "lamina": "pal_ripples",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 306
         },
         {
-          "id": "0_2.maio.s1.all-wet",
-          "en": "All wet!",
-          "gl": "Todo mollado!",
-          "es": "¡Todo mojado!",
+          "id": "0_2.maio.s1.funnel",
+          "en": "Funnel",
+          "gl": "Funil",
+          "es": "Embudo",
           "tprAction": {
-            "gl": "Amosar as mans molladas",
-            "es": "Enseñar las manos mojadas"
+            "gl": "Verter auga polo funil",
+            "es": "Verter agua por el embudo"
           },
-          "category": "phrase",
-          "lamina": "pal_all_wet"
-        },
-        {
-          "id": "0_2.maio.s1.water-on-my-toes",
-          "en": "Water on my toes",
-          "gl": "Auga nos dedos dos meus pés",
-          "es": "Agua en mis deditos",
-          "tprAction": {
-            "gl": "Botar auga nos pés",
-            "es": "Echar agua en los pies"
-          },
-          "category": "complex",
-          "lamina": "pal_water_on_my_toes"
+          "category": "noun",
+          "lamina": "pal_funnel",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 307
         }
       ]
     },
@@ -262,311 +147,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.maio.s2.baby-bath",
-          "en": "Baby bath",
-          "gl": "Bañeira de bebé",
-          "es": "Bañera de bebé",
+          "id": "0_2.xaneiro.s1.dog-bowl",
+          "en": "Dog bowl",
+          "gl": "Cunca do can",
+          "es": "Cuenco del perro",
           "tprAction": {
-            "gl": "Meter o bebé na bañeira amodo",
-            "es": "Meter al bebé en la bañera despacio"
+            "gl": "Amosar a cunca baleira",
+            "es": "Enseñar el cuenco vacío"
           },
           "category": "noun",
-          "lamina": "pal_baby_bath"
-        },
-        {
-          "id": "0_2.maio.s2.washcloth",
-          "en": "Washcloth",
-          "gl": "Manopla de baño",
-          "es": "Manopla de baño",
-          "tprAction": {
-            "gl": "Pasar a manopla polo brazo",
-            "es": "Pasar la manopla por el brazo"
-          },
-          "category": "noun",
-          "lamina": "pal_washcloth"
-        },
-        {
-          "id": "0_2.maio.s2.bath-towel",
-          "en": "Bath towel",
-          "gl": "Toalla de baño",
-          "es": "Toalla de baño",
-          "tprAction": {
-            "gl": "Envolver o bebé na toalla",
-            "es": "Envolver al bebé en la toalla"
-          },
-          "category": "noun",
-          "lamina": "pal_bath_towel"
-        },
-        {
-          "id": "0_2.maio.s2.hooded-towel",
-          "en": "Hooded towel",
-          "gl": "Toalla con carapucha",
-          "es": "Toalla con capucha",
-          "tprAction": {
-            "gl": "Poñer a carapucha da toalla",
-            "es": "Poner la capucha de la toalla"
-          },
-          "category": "noun",
-          "lamina": "pal_hooded_towel"
-        },
-        {
-          "id": "0_2.maio.s2.bath-foam",
-          "en": "Bath foam",
-          "gl": "Escuma de baño",
-          "es": "Espuma de baño",
-          "tprAction": {
-            "gl": "Pousar escuma na man",
-            "es": "Posar espuma en la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_bath_foam"
-        },
-        {
-          "id": "0_2.maio.s2.lotion",
-          "en": "Lotion",
-          "gl": "Crema hidratante",
-          "es": "Crema hidratante",
-          "tprAction": {
-            "gl": "Estender a crema coas mans",
-            "es": "Extender la crema con las manos"
-          },
-          "category": "noun",
-          "lamina": "pal_lotion"
-        },
-        {
-          "id": "0_2.maio.s2.cotton-wool",
-          "en": "Cotton wool",
-          "gl": "Algodón",
-          "es": "Algodón",
-          "tprAction": {
-            "gl": "Limpar a cara cun algodón",
-            "es": "Limpiar la cara con un algodón"
-          },
-          "category": "noun",
-          "lamina": "pal_cotton_wool"
-        },
-        {
-          "id": "0_2.maio.s2.soap-up",
-          "en": "Soap up",
-          "gl": "Enxaboar",
-          "es": "Enjabonar",
-          "tprAction": {
-            "gl": "Enxaboar as mans do bebé",
-            "es": "Enjabonar las manos del bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_soap_up"
-        },
-        {
-          "id": "0_2.maio.s2.rinse-off",
-          "en": "Rinse off",
-          "gl": "Aclarar",
-          "es": "Aclarar",
-          "tprAction": {
-            "gl": "Botar auga polas costas",
-            "es": "Echar agua por la espalda"
-          },
-          "category": "verb",
-          "lamina": "pal_rinse_off"
-        },
-        {
-          "id": "0_2.maio.s2.pat-dry",
-          "en": "Pat dry",
-          "gl": "Secar a palmadiñas",
-          "es": "Secar a toquecitos",
-          "tprAction": {
-            "gl": "Secar a pel a palmadiñas",
-            "es": "Secar la piel a toquecitos"
-          },
-          "category": "verb",
-          "lamina": "pal_pat_dry"
-        },
-        {
-          "id": "0_2.maio.s2.wrap-in-a-towel",
-          "en": "Wrap in a towel",
-          "gl": "Envolver na toalla",
-          "es": "Envolver en la toalla",
-          "tprAction": {
-            "gl": "Envolver o bebé e abrazalo",
-            "es": "Envolver al bebé y abrazarlo"
-          },
-          "category": "verb",
-          "lamina": "pal_wrap_in_a_towel"
-        },
-        {
-          "id": "0_2.maio.s2.wash-hair",
-          "en": "Wash hair",
-          "gl": "Lavar o pelo",
-          "es": "Lavar el pelo",
-          "tprAction": {
-            "gl": "Mollar o pelo coa man",
-            "es": "Mojar el pelo con la mano"
-          },
-          "category": "verb",
-          "lamina": "pal_wash_hair"
-        },
-        {
-          "id": "0_2.maio.s2.squeaky-clean",
-          "en": "Squeaky clean",
-          "gl": "Limpísimo",
-          "es": "Limpísimo",
-          "tprAction": {
-            "gl": "Fregar a man ata que «chía»",
-            "es": "Frotar la mano hasta que «chirría»"
-          },
-          "category": "adjective",
-          "lamina": "pal_squeaky_clean"
-        },
-        {
-          "id": "0_2.maio.s2.foamy",
-          "en": "Foamy",
-          "gl": "Escumoso",
-          "es": "Espumoso",
-          "tprAction": {
-            "gl": "Soprar a escuma",
-            "es": "Soplar la espuma"
-          },
-          "category": "adjective",
-          "lamina": "pal_foamy"
-        },
-        {
-          "id": "0_2.maio.s2.soft-and-dry",
-          "en": "Soft and dry",
-          "gl": "Brando e seco",
-          "es": "Suave y seco",
-          "tprAction": {
-            "gl": "Acariñar a pel seca",
-            "es": "Acariciar la piel seca"
-          },
-          "category": "adjective",
-          "lamina": "pal_soft_and_dry"
-        },
-        {
-          "id": "0_2.maio.s2.sweet-smelling-baby",
-          "en": "Sweet-smelling baby",
-          "gl": "Bebé recendente",
-          "es": "Bebé oloroso",
-          "tprAction": {
-            "gl": "Cheirar a cabeza do bebé",
-            "es": "Oler la cabeza del bebé"
-          },
-          "category": "adjective",
-          "lamina": "pal_sweet_smelling_baby"
-        },
-        {
-          "id": "0_2.maio.s2.bath-time",
-          "en": "Bath time!",
-          "gl": "Hora do baño!",
-          "es": "¡Hora del baño!",
-          "tprAction": {
-            "gl": "Amosar a bañeira",
-            "es": "Enseñar la bañera"
-          },
-          "category": "phrase",
-          "lamina": "pal_bath_time"
-        },
-        {
-          "id": "0_2.maio.s2.where-are-your-toes",
-          "en": "Where are your toes?",
-          "gl": "Onde están os dedos dos teus pés?",
-          "es": "¿Dónde están tus deditos?",
-          "tprAction": {
-            "gl": "Buscar os pés na auga",
-            "es": "Buscar los pies en el agua"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.maio.s2.out-you-come",
-          "en": "Out you come",
-          "gl": "Fóra da auga",
-          "es": "Fuera del agua",
-          "tprAction": {
-            "gl": "Sacar o bebé da bañeira",
-            "es": "Sacar al bebé de la bañera"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.maio.s2.snug-in-the-towel",
-          "en": "Snug in the towel",
-          "gl": "Abrigado na toalla",
-          "es": "Arropado en la toalla",
-          "tprAction": {
-            "gl": "Envolver e abrazar",
-            "es": "Envolver y abrazar"
-          },
-          "category": "complex",
-          "lamina": "pal_snug_in_the_towel"
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Mans limpas",
-        "es": "Manos limpias"
-      },
-      "palabras": [
-        {
-          "id": "0_2.maio.s3.hand-towel",
-          "en": "Hand towel",
-          "gl": "Toalla de mans",
-          "es": "Toalla de manos",
-          "tprAction": {
-            "gl": "Secar as mans na toalla",
-            "es": "Secar las manos en la toalla"
-          },
-          "category": "noun",
-          "lamina": "pal_hand_towel"
-        },
-        {
-          "id": "0_2.maio.s3.soap-bar",
-          "en": "Soap bar",
-          "gl": "Pastilla de xabón",
-          "es": "Pastilla de jabón",
-          "tprAction": {
-            "gl": "Coller o xabón que esvara",
-            "es": "Coger el jabón que resbala"
-          },
-          "category": "noun",
-          "lamina": "pal_soap_bar"
-        },
-        {
-          "id": "0_2.maio.s3.step-stool",
-          "en": "Step stool",
-          "gl": "Banquiño",
-          "es": "Taburete",
-          "tprAction": {
-            "gl": "Subir ao banquiño do lavabo",
-            "es": "Subir al taburete del lavabo"
-          },
-          "category": "noun",
-          "lamina": "pal_step_stool"
-        },
-        {
-          "id": "0_2.maio.s3.washbasin",
-          "en": "Washbasin",
-          "gl": "Lavabo",
-          "es": "Lavabo",
-          "tprAction": {
-            "gl": "Sinalar o lavabo",
-            "es": "Señalar el lavabo"
-          },
-          "category": "noun",
-          "lamina": "pal_washbasin"
-        },
-        {
-          "id": "0_2.maio.s3.tissue",
-          "en": "Tissue",
-          "gl": "Pano de papel",
-          "es": "Pañuelo de papel",
-          "tprAction": {
-            "gl": "Limpar o nariz cun pano",
-            "es": "Limpiar la nariz con un pañuelo"
-          },
-          "category": "noun",
-          "lamina": "pal_tissue"
+          "lamina": "pal_dog_bowl",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 42.02,
+          "nivel": "frecuente",
+          "curriculum_order": 308
         },
         {
           "id": "0_2.maio.s3.face-cloth",
@@ -578,8 +174,149 @@
             "es": "Limpiar la cara con el paño"
           },
           "category": "noun",
-          "lamina": "pal_face_cloth"
+          "lamina": "pal_face_cloth",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 40.67,
+          "nivel": "frecuente",
+          "curriculum_order": 309
         },
+        {
+          "id": "0_2.maio.s2.bath-towel",
+          "en": "Bath towel",
+          "gl": "Toalla de baño",
+          "es": "Toalla de baño",
+          "tprAction": {
+            "gl": "Envolver o bebé na toalla",
+            "es": "Envolver al bebé en la toalla"
+          },
+          "category": "noun",
+          "lamina": "pal_bath_towel",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 39.73,
+          "nivel": "frecuente",
+          "curriculum_order": 310
+        },
+        {
+          "id": "0_2.xuno.s2.hug-a-fish",
+          "en": "Hug a fish",
+          "gl": "Abrazar o peixe",
+          "es": "Abrazar al pez",
+          "tprAction": {
+            "gl": "Abrazar un peixe de peluche",
+            "es": "Abrazar un pez de peluche"
+          },
+          "category": "verb",
+          "lamina": "pal_hug_a_fish",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 51.53,
+          "nivel": "frecuente",
+          "curriculum_order": 311
+        },
+        {
+          "id": "0_2.xuno.s3.sun-cream",
+          "en": "Sun cream",
+          "gl": "Crema solar",
+          "es": "Crema solar",
+          "tprAction": {
+            "gl": "Estender a crema no brazo",
+            "es": "Extender la crema en el brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_sun_cream",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 35.23,
+          "nivel": "complementaria",
+          "curriculum_order": 312
+        },
+        {
+          "id": "0_2.maio.s2.bath-foam",
+          "en": "Bath foam",
+          "gl": "Escuma de baño",
+          "es": "Espuma de baño",
+          "tprAction": {
+            "gl": "Pousar escuma na man",
+            "es": "Posar espuma en la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_bath_foam",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 29.45,
+          "nivel": "complementaria",
+          "curriculum_order": 313
+        },
+        {
+          "id": "0_2.maio.s2.hooded-towel",
+          "en": "Hooded towel",
+          "gl": "Toalla con carapucha",
+          "es": "Toalla con capucha",
+          "tprAction": {
+            "gl": "Poñer a carapucha da toalla",
+            "es": "Poner la capucha de la toalla"
+          },
+          "category": "noun",
+          "lamina": "pal_hooded_towel",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 26.65,
+          "nivel": "complementaria",
+          "curriculum_order": 314
+        },
+        {
+          "id": "0_2.maio.s2.cotton-wool",
+          "en": "Cotton wool",
+          "gl": "Algodón",
+          "es": "Algodón",
+          "tprAction": {
+            "gl": "Limpar a cara cun algodón",
+            "es": "Limpiar la cara con un algodón"
+          },
+          "category": "noun",
+          "lamina": "pal_cotton_wool",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 18.3,
+          "nivel": "complementaria",
+          "curriculum_order": 315
+        },
+        {
+          "id": "0_2.maio.s2.washcloth",
+          "en": "Washcloth",
+          "gl": "Manopla de baño",
+          "es": "Manopla de baño",
+          "tprAction": {
+            "gl": "Pasar a manopla polo brazo",
+            "es": "Pasar la manopla por el brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_washcloth",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 316
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Mans limpas",
+        "es": "Manos limpias"
+      },
+      "palabras": [
         {
           "id": "0_2.maio.s3.wet-wipe",
           "en": "Wet wipe",
@@ -590,42 +327,13 @@
             "es": "Limpiar las manos con una toallita"
           },
           "category": "noun",
-          "lamina": "pal_wet_wipe"
-        },
-        {
-          "id": "0_2.maio.s3.wash-up",
-          "en": "Rinse your hands",
-          "gl": "Enxaugar as mans",
-          "es": "Enjuagarse las manos",
-          "tprAction": {
-            "gl": "Enxaugar as mans baixo a billa",
-            "es": "Enjuagarse las manos bajo el grifo"
-          },
-          "category": "verb",
-          "lamina": "pal_rinse_your_hands"
-        },
-        {
-          "id": "0_2.maio.s3.turn-the-tap",
-          "en": "Turn the tap",
-          "gl": "Abrir a billa",
-          "es": "Abrir el grifo",
-          "tprAction": {
-            "gl": "Xirar a billa amodo",
-            "es": "Girar el grifo despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_turn_the_tap"
-        },
-        {
-          "id": "0_2.maio.s3.wipe-clean",
-          "en": "Wipe clean",
-          "gl": "Limpar",
-          "es": "Limpiar",
-          "tprAction": {
-            "gl": "Pasar o pano pola cara",
-            "es": "Pasar el paño por la cara"
-          },
-          "category": "verb"
+          "lamina": "pal_wet_wipe",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 43.06,
+          "nivel": "frecuente",
+          "curriculum_order": 317
         },
         {
           "id": "0_2.maio.s3.blow-nose",
@@ -637,113 +345,103 @@
             "es": "Sonarse la nariz con un pañuelo"
           },
           "category": "verb",
-          "lamina": "pal_blow_your_nose"
+          "lamina": "pal_blow_your_nose",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 39.97,
+          "nivel": "frecuente",
+          "curriculum_order": 318
         },
         {
-          "id": "0_2.maio.s3.dry-off",
-          "en": "Dry off",
-          "gl": "Secarse",
-          "es": "Secarse",
+          "id": "0_2.maio.s3.step-stool",
+          "en": "Step stool",
+          "gl": "Banquiño",
+          "es": "Taburete",
           "tprAction": {
-            "gl": "Secar as mans fregando",
-            "es": "Secarse las manos frotando"
+            "gl": "Subir ao banquiño do lavabo",
+            "es": "Subir al taburete del lavabo"
           },
-          "category": "verb",
-          "lamina": "pal_dry_off"
+          "category": "noun",
+          "lamina": "pal_step_stool",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 32.26,
+          "nivel": "complementaria",
+          "curriculum_order": 319
         },
         {
-          "id": "0_2.maio.s3.slippery-soap",
-          "en": "Slippery soap",
-          "gl": "Xabón esvaradío",
-          "es": "Jabón resbaladizo",
+          "id": "0_2.xaneiro.s2.barn",
+          "en": "Barn",
+          "gl": "Corte",
+          "es": "Establo",
           "tprAction": {
-            "gl": "Deixar esvarar o xabón",
-            "es": "Dejar resbalar el jabón"
+            "gl": "Facer un tellado coas mans",
+            "es": "Hacer un tejado con las manos"
           },
-          "category": "adjective",
-          "lamina": "pal_slippery_soap"
+          "category": "noun",
+          "lamina": "pal_barn",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 23.1,
+          "nivel": "complementaria",
+          "curriculum_order": 320
         },
         {
-          "id": "0_2.maio.s3.tidy-face",
-          "en": "Clean face",
-          "gl": "Cara limpa",
-          "es": "Cara limpia",
+          "id": "0_2.maio.s2.lotion",
+          "en": "Lotion",
+          "gl": "Crema hidratante",
+          "es": "Crema hidratante",
           "tprAction": {
-            "gl": "Amosar a cara limpa no espello",
-            "es": "Enseñar la cara limpia en el espejo"
+            "gl": "Estender a crema coas mans",
+            "es": "Extender la crema con las manos"
           },
-          "category": "adjective",
-          "lamina": "pal_clean_face"
+          "category": "noun",
+          "lamina": "pal_lotion",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 321
         },
         {
-          "id": "0_2.maio.s3.fresh-smelling",
-          "en": "Fresh-smelling",
-          "gl": "Que cheira a limpo",
-          "es": "Con olor a limpio",
+          "id": "0_2.maio.s3.washbasin",
+          "en": "Washbasin",
+          "gl": "Lavabo",
+          "es": "Lavabo",
           "tprAction": {
-            "gl": "Cheirar as mans limpas",
-            "es": "Oler las manos limpias"
+            "gl": "Sinalar o lavabo",
+            "es": "Señalar el lavabo"
           },
-          "category": "adjective"
+          "category": "noun",
+          "lamina": "pal_washbasin",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 322
         },
         {
-          "id": "0_2.maio.s3.drip-dry",
-          "en": "Nearly dry",
-          "gl": "Case seco",
-          "es": "Casi seco",
+          "id": "0_2.marzo.s4.watermelon",
+          "en": "Watermelon",
+          "gl": "Sandía",
+          "es": "Sandía",
           "tprAction": {
-            "gl": "Sacudir as mans sobre o lavabo",
-            "es": "Sacudir las manos sobre el lavabo"
+            "gl": "Debuxar unha talada coas mans",
+            "es": "Dibujar una tajada con las manos"
           },
-          "category": "adjective",
-          "lamina": "pal_nearly_dry"
-        },
-        {
-          "id": "0_2.maio.s3.wash-wash-wash",
-          "en": "Wash, wash, wash",
-          "gl": "Lava, lava, lava",
-          "es": "Lava, lava, lava",
-          "tprAction": {
-            "gl": "Fregar as mans tres veces",
-            "es": "Frotar las manos tres veces"
-          },
-          "category": "phrase",
-          "lamina": "pal_wash_wash_wash"
-        },
-        {
-          "id": "0_2.maio.s3.clean-hands-happy-baby",
-          "en": "Clean hands, happy baby",
-          "gl": "Mans limpas, bebé contento",
-          "es": "Manos limpias, bebé contento",
-          "tprAction": {
-            "gl": "Amosar as mans e sorrir",
-            "es": "Enseñar las manos y sonreír"
-          },
-          "category": "phrase",
-          "lamina": "pal_clean_hands_happy_baby"
-        },
-        {
-          "id": "0_2.maio.s3.all-clean-now",
-          "en": "All clean now",
-          "gl": "Xa todo limpo",
-          "es": "Ya todo limpio",
-          "tprAction": {
-            "gl": "Abrir as mans limpas",
-            "es": "Abrir las manos limpias"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.maio.s3.soap-and-water",
-          "en": "Soap and water",
-          "gl": "Xabón e auga",
-          "es": "Jabón y agua",
-          "tprAction": {
-            "gl": "Amosar o xabón e logo a auga",
-            "es": "Enseñar el jabón y luego el agua"
-          },
-          "category": "complex",
-          "lamina": "pal_soap_and_water"
+          "category": "noun",
+          "lamina": "pal_watermelon",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 323
         }
       ]
     },
@@ -755,40 +453,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.maio.s4.bubble-wand",
-          "en": "Bubble wand",
-          "gl": "Variña de burbullas",
-          "es": "Varita de burbujas",
+          "id": "0_2.maio.s4.follow-with-eyes",
+          "en": "Follow with eyes",
+          "gl": "Seguir coa mirada",
+          "es": "Seguir con la mirada",
           "tprAction": {
-            "gl": "Soprar pola variña",
-            "es": "Soplar por la varita"
+            "gl": "Mover a cabeza seguindo a burbulla",
+            "es": "Mover la cabeza siguiendo la burbuja"
           },
-          "category": "noun",
-          "lamina": "pal_bubble_wand"
-        },
-        {
-          "id": "0_2.maio.s4.bubble-mixture",
-          "en": "Bubble mixture",
-          "gl": "Auga con xabón",
-          "es": "Agua con jabón",
-          "tprAction": {
-            "gl": "Mollar a variña no bote",
-            "es": "Mojar la varita en el bote"
-          },
-          "category": "noun",
-          "lamina": "pal_bubble_mixture"
-        },
-        {
-          "id": "0_2.maio.s4.big-bubble",
-          "en": "Big bubble",
-          "gl": "Burbulla grande",
-          "es": "Burbuja grande",
-          "tprAction": {
-            "gl": "Abrir os brazos coma unha burbulla",
-            "es": "Abrir los brazos como una burbuja"
-          },
-          "category": "noun",
-          "lamina": "pal_big_bubble"
+          "category": "verb",
+          "lamina": "pal_follow_with_eyes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 40.9,
+          "nivel": "frecuente",
+          "curriculum_order": 324
         },
         {
           "id": "0_2.maio.s4.bubble-machine",
@@ -800,31 +480,49 @@
             "es": "Señalar las burbujas que salen"
           },
           "category": "noun",
-          "lamina": "pal_bubble_machine"
+          "lamina": "pal_bubble_machine",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 37.95,
+          "nivel": "complementaria",
+          "curriculum_order": 325
         },
         {
-          "id": "0_2.maio.s4.air",
-          "en": "Air",
-          "gl": "Aire",
-          "es": "Aire",
+          "id": "0_2.maio.s4.bubble-wand",
+          "en": "Bubble wand",
+          "gl": "Variña de burbullas",
+          "es": "Varita de burbujas",
           "tprAction": {
-            "gl": "Mover a man no aire",
-            "es": "Mover la mano en el aire"
+            "gl": "Soprar pola variña",
+            "es": "Soplar por la varita"
           },
           "category": "noun",
-          "lamina": "pal_air"
+          "lamina": "pal_bubble_wand",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 31.65,
+          "nivel": "complementaria",
+          "curriculum_order": 326
         },
         {
-          "id": "0_2.maio.s4.ceiling",
-          "en": "Ceiling",
-          "gl": "Teito",
-          "es": "Techo",
+          "id": "0_2.xuno.s2.bubble-trail",
+          "en": "Bubble trail",
+          "gl": "Rastro de burbullas",
+          "es": "Rastro de burbujas",
           "tprAction": {
-            "gl": "Sinalar o teito",
-            "es": "Señalar el techo"
+            "gl": "Facer burbullas coa boca",
+            "es": "Hacer burbujas con la boca"
           },
           "category": "noun",
-          "lamina": "pal_ceiling"
+          "lamina": "pal_bubble_trail",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 29.69,
+          "nivel": "complementaria",
+          "curriculum_order": 327
         },
         {
           "id": "0_2.maio.s4.popping-sound",
@@ -835,162 +533,13 @@
             "gl": "Facer «pop» cos beizos",
             "es": "Hacer «pop» con los labios"
           },
-          "category": "noun"
-        },
-        {
-          "id": "0_2.maio.s4.blow-bubbles",
-          "en": "Blow bubbles",
-          "gl": "Facer burbullas",
-          "es": "Hacer burbujas",
-          "tprAction": {
-            "gl": "Soprar amodo pola variña",
-            "es": "Soplar despacio por la varita"
-          },
-          "category": "verb",
-          "lamina": "pal_blow_bubbles"
-        },
-        {
-          "id": "0_2.maio.s4.burst",
-          "en": "Burst",
-          "gl": "Rebentar",
-          "es": "Reventar",
-          "tprAction": {
-            "gl": "Tocar unha burbulla co dedo",
-            "es": "Tocar una burbuja con el dedo"
-          },
-          "category": "verb",
-          "lamina": "pal_burst"
-        },
-        {
-          "id": "0_2.maio.s4.float-away",
-          "en": "Float away",
-          "gl": "Irse voando",
-          "es": "Irse flotando",
-          "tprAction": {
-            "gl": "Seguir a burbulla coa mirada",
-            "es": "Seguir la burbuja con la mirada"
-          },
-          "category": "verb",
-          "lamina": "pal_float_away"
-        },
-        {
-          "id": "0_2.maio.s4.reach-for",
-          "en": "Reach for",
-          "gl": "Tentar coller",
-          "es": "Intentar coger",
-          "tprAction": {
-            "gl": "Estirar a man cara á burbulla",
-            "es": "Estirar la mano hacia la burbuja"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.maio.s4.follow-with-eyes",
-          "en": "Follow with eyes",
-          "gl": "Seguir coa mirada",
-          "es": "Seguir con la mirada",
-          "tprAction": {
-            "gl": "Mover a cabeza seguindo a burbulla",
-            "es": "Mover la cabeza siguiendo la burbuja"
-          },
-          "category": "verb",
-          "lamina": "pal_follow_with_eyes"
-        },
-        {
-          "id": "0_2.maio.s4.see-through",
-          "en": "See-through",
-          "gl": "Transparente",
-          "es": "Transparente",
-          "tprAction": {
-            "gl": "Mirar a través dunha burbulla",
-            "es": "Mirar a través de una burbuja"
-          },
-          "category": "adjective",
-          "lamina": "pal_see_through"
-        },
-        {
-          "id": "0_2.maio.s4.floating",
-          "en": "Floating",
-          "gl": "Flotante",
-          "es": "Flotante",
-          "tprAction": {
-            "gl": "Mover a man amodo no aire",
-            "es": "Mover la mano despacio en el aire"
-          },
-          "category": "adjective",
-          "lamina": "pal_floating"
-        },
-        {
-          "id": "0_2.maio.s4.wobbly-bubble",
-          "en": "Wobbly bubble",
-          "gl": "Burbulla que treme",
-          "es": "Burbuja temblorosa",
-          "tprAction": {
-            "gl": "Mover as mans tremendo",
-            "es": "Mover las manos temblando"
-          },
-          "category": "adjective",
-          "lamina": "pal_wobbly_bubble"
-        },
-        {
-          "id": "0_2.maio.s4.rainbow-bubble",
-          "en": "Rainbow bubble",
-          "gl": "Burbulla de cores",
-          "es": "Burbuja de colores",
-          "tprAction": {
-            "gl": "Sinalar as cores da burbulla",
-            "es": "Señalar los colores de la burbuja"
-          },
-          "category": "adjective",
-          "lamina": "pal_rainbow_bubble"
-        },
-        {
-          "id": "0_2.maio.s4.pop-pop-pop",
-          "en": "Pop, pop, pop!",
-          "gl": "Pop, pop, pop!",
-          "es": "¡Pop, pop, pop!",
-          "tprAction": {
-            "gl": "Tocar tres burbullas",
-            "es": "Tocar tres burbujas"
-          },
-          "category": "phrase",
-          "lamina": "pal_pop_pop_pop"
-        },
-        {
-          "id": "0_2.maio.s4.up-in-the-air",
-          "en": "Up in the air",
-          "gl": "No aire",
-          "es": "En el aire",
-          "tprAction": {
-            "gl": "Sinalar as burbullas arriba",
-            "es": "Señalar las burbujas arriba"
-          },
-          "category": "phrase",
-          "lamina": "pal_up_in_the_air"
-        },
-        {
-          "id": "0_2.maio.s4.so-many-bubbles",
-          "en": "So many bubbles!",
-          "gl": "Cantas burbullas!",
-          "es": "¡Cuántas burbujas!",
-          "tprAction": {
-            "gl": "Abrir os brazos sorprendidos",
-            "es": "Abrir los brazos sorprendidos"
-          },
-          "category": "phrase",
-          "lamina": "pal_so_many_bubbles"
-        },
-        {
-          "id": "0_2.maio.s4.bubbles-everywhere",
-          "en": "Bubbles everywhere",
-          "gl": "Burbullas por todas partes",
-          "es": "Burbujas por todas partes",
-          "tprAction": {
-            "gl": "Sinalar arredor",
-            "es": "Señalar alrededor"
-          },
-          "category": "phrase",
-          "lamina": "pal_bubbles_everywhere"
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 29.18,
+          "nivel": "complementaria",
+          "curriculum_order": 328
         }
       ]
     }

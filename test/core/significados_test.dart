@@ -22,6 +22,29 @@ void main() {
         if ((e['source'] as String).endsWith('/significado'))
           (e['source'] as String).replaceFirst(RegExp(r'/significado$'), ''),
     };
+    final tprConTraduccion = <String>{};
+    final tprDir = Directory('assets/content/tpr');
+    for (final entity in tprDir.listSync(recursive: true)) {
+      if (entity is! File || !entity.path.endsWith('.json')) continue;
+      if (entity.path.endsWith('modelo.json')) continue;
+      final data =
+          jsonDecode(entity.readAsStringSync()) as Map<String, dynamic>;
+      final semanas = data['semanas'] as List<dynamic>? ?? const [];
+      for (final s in semanas) {
+        final palabras =
+            (s as Map<String, dynamic>)['palabras'] as List<dynamic>? ??
+                const [];
+        for (final p in palabras) {
+          final m = p as Map<String, dynamic>;
+          final en = (m['en'] as String? ?? '').trim();
+          final gl = (m['gl'] as String? ?? '').trim();
+          final es = (m['es'] as String? ?? '').trim();
+          if (en.isNotEmpty && gl.isNotEmpty && es.isNotEmpty) {
+            tprConTraduccion.add(en);
+          }
+        }
+      }
+    }
     final sinNada = <String>{
       for (final e in corpus)
         if (e['lang'] == 'en' &&
@@ -29,6 +52,8 @@ void main() {
             !(e['source'] as String).startsWith('corpus') &&
             !(e['source'] as String).startsWith('curriculo') &&
             !(e['source'] as String).startsWith('biblioteca') &&
+            !((e['source'] as String).startsWith('tpr.') &&
+                tprConTraduccion.contains(e['text'])) &&
             !dic.containsKey(e['text']))
           e['text'] as String,
     };

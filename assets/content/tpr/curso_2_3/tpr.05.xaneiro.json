@@ -13,28 +13,22 @@
       },
       "palabras": [
         {
-          "id": "2_3.xaneiro.s1.bus-stop",
-          "en": "Bus stop",
-          "gl": "Parada do autobús",
-          "es": "Parada del autobús",
+          "id": "2_3.xaneiro.s1.wait-in-line",
+          "en": "Wait in line",
+          "gl": "Agardar na fila",
+          "es": "Esperar en la fila",
           "tprAction": {
-            "gl": "Esperar de pé na parada",
-            "es": "Esperar de pie en la parada"
+            "gl": "Agardar un detrás doutro",
+            "es": "Esperar uno detrás de otro"
           },
-          "category": "noun",
-          "lamina": "pal_bus_stop"
-        },
-        {
-          "id": "2_3.xaneiro.s1.driver",
-          "en": "Driver",
-          "gl": "Condutor",
-          "es": "Conductor",
-          "tprAction": {
-            "gl": "Xirar o volante imaxinario",
-            "es": "Girar el volante imaginario"
-          },
-          "category": "noun",
-          "lamina": "pal_driver"
+          "category": "verb",
+          "lamina": "pal_wait_in_line",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 62.71,
+          "nivel": "prioritaria",
+          "curriculum_order": 249
         },
         {
           "id": "2_3.xaneiro.s1.ticket",
@@ -46,7 +40,31 @@
             "es": "Dar el billete al conductor"
           },
           "category": "noun",
-          "lamina": "pal_pal_ticket"
+          "lamina": "pal_pal_ticket",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 40.38,
+          "nivel": "complementaria",
+          "curriculum_order": 250
+        },
+        {
+          "id": "2_3.novembro.s1.oak-tree",
+          "en": "Oak tree",
+          "gl": "Carballo",
+          "es": "Roble",
+          "tprAction": {
+            "gl": "Estirar os brazos coma un carballo",
+            "es": "Estirar los brazos como un roble"
+          },
+          "category": "noun",
+          "lamina": "pal_oak_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.81,
+          "nivel": "complementaria",
+          "curriculum_order": 251
         },
         {
           "id": "2_3.xaneiro.s1.handle",
@@ -58,737 +76,13 @@
             "es": "Agarrarse al asidero"
           },
           "category": "noun",
-          "lamina": "pal_handle"
-        },
-        {
-          "id": "2_3.xaneiro.s1.window-seat",
-          "en": "Window seat",
-          "gl": "Asento da xanela",
-          "es": "Asiento de la ventanilla",
-          "tprAction": {
-            "gl": "Sentarse e mirar pola xanela",
-            "es": "Sentarse y mirar por la ventanilla"
-          },
-          "category": "noun",
-          "lamina": "pal_window_seat"
-        },
-        {
-          "id": "2_3.xaneiro.s1.bell-button",
-          "en": "Bell button",
-          "gl": "Botón de parada",
-          "es": "Botón de parada",
-          "tprAction": {
-            "gl": "Premer o botón de parada",
-            "es": "Pulsar el botón de parada"
-          },
-          "category": "noun",
-          "lamina": "pal_bell_button"
-        },
-        {
-          "id": "2_3.xaneiro.s1.wipers",
-          "en": "Wipers",
-          "gl": "Limpaparabrisas",
-          "es": "Limpiaparabrisas",
-          "tprAction": {
-            "gl": "Mover os brazos coma limpaparabrisas",
-            "es": "Mover los brazos como limpiaparabrisas"
-          },
-          "category": "noun",
-          "lamina": "pal_wipers"
-        },
-        {
-          "id": "2_3.xaneiro.s1.get-on",
-          "en": "Get on",
-          "gl": "Subir",
-          "es": "Subir",
-          "tprAction": {
-            "gl": "Dar un paso cara arriba",
-            "es": "Dar un paso hacia arriba"
-          },
-          "category": "verb",
-          "lamina": "pal_get_on"
-        },
-        {
-          "id": "2_3.xaneiro.s1.get-off",
-          "en": "Get off",
-          "gl": "Baixar",
-          "es": "Bajar",
-          "tprAction": {
-            "gl": "Dar un paso cara abaixo",
-            "es": "Dar un paso hacia abajo"
-          },
-          "category": "verb",
-          "lamina": "pal_get_off"
-        },
-        {
-          "id": "2_3.xaneiro.s1.wait-in-line",
-          "en": "Wait in line",
-          "gl": "Agardar na fila",
-          "es": "Esperar en la fila",
-          "tprAction": {
-            "gl": "Agardar un detrás doutro",
-            "es": "Esperar uno detrás de otro"
-          },
-          "category": "verb",
-          "lamina": "pal_wait_in_line"
-        },
-        {
-          "id": "2_3.xaneiro.s1.press-the-bell",
-          "en": "Press the bell",
-          "gl": "Premer o timbre",
-          "es": "Pulsar el timbre",
-          "tprAction": {
-            "gl": "Premer un botón no aire",
-            "es": "Pulsar un botón en el aire"
-          },
-          "category": "verb",
-          "lamina": "pal_press_the_bell"
-        },
-        {
-          "id": "2_3.xaneiro.s1.look-out",
-          "en": "Look out of the window",
-          "gl": "Mirar pola xanela",
-          "es": "Mirar por la ventanilla",
-          "tprAction": {
-            "gl": "Mirar pola xanela co dedo",
-            "es": "Mirar por la ventanilla con el dedo"
-          },
-          "category": "verb",
-          "lamina": "pal_look_out_of_the_window"
-        },
-        {
-          "id": "2_3.xaneiro.s1.bumpy-ride",
-          "en": "Bumpy ride",
-          "gl": "Viaxe con saltos",
-          "es": "Viaje con baches",
-          "tprAction": {
-            "gl": "Brincar na cadeira",
-            "es": "Botar en la silla"
-          },
-          "category": "adjective",
-          "lamina": "pal_bumpy_ride"
-        },
-        {
-          "id": "2_3.xaneiro.s1.crowded",
-          "en": "Crowded",
-          "gl": "Cheo de xente",
-          "es": "Lleno de gente",
-          "tprAction": {
-            "gl": "Apertarse todos xuntos",
-            "es": "Apretarse todos juntos"
-          },
-          "category": "adjective",
-          "lamina": "pal_crowded"
-        },
-        {
-          "id": "2_3.xaneiro.s1.next-stop",
-          "en": "Next stop",
-          "gl": "Seguinte parada",
-          "es": "Siguiente parada",
-          "tprAction": {
-            "gl": "Sinalar adiante",
-            "es": "Señalar adelante"
-          },
-          "category": "adjective",
-          "lamina": "pal_next_stop"
-        },
-        {
-          "id": "2_3.xaneiro.s1.rumbly-bus",
-          "en": "Rumbly bus",
-          "gl": "Autobús que retumba",
-          "es": "Autobús que retumba",
-          "tprAction": {
-            "gl": "Facer «brrrr» coa boca",
-            "es": "Hacer «brrrr» con la boca"
-          },
-          "category": "adjective",
-          "lamina": "pal_rumbly_bus"
-        },
-        {
-          "id": "2_3.xaneiro.s1.the-wheels-go-round",
-          "en": "The wheels go round",
-          "gl": "As rodas xiran",
-          "es": "Las ruedas giran",
-          "tprAction": {
-            "gl": "Xirar os brazos coma rodas",
-            "es": "Girar los brazos como ruedas"
-          },
-          "category": "phrase",
-          "lamina": "pal_the_wheels_go_round"
-        },
-        {
-          "id": "2_3.xaneiro.s1.beep-beep-bus",
-          "en": "Beep, beep, bus!",
-          "gl": "Pi, pi, autobús!",
-          "es": "¡Pi, pi, autobús!",
-          "tprAction": {
-            "gl": "Premer unha bucina imaxinaria",
-            "es": "Pulsar una bocina imaginaria"
-          },
-          "category": "phrase",
-          "lamina": "pal_beep_beep_bus"
-        },
-        {
-          "id": "2_3.xaneiro.s1.on-the-bus",
-          "en": "On the bus",
-          "gl": "No autobús",
-          "es": "En el autobús",
-          "tprAction": {
-            "gl": "Sentarse coma no autobús",
-            "es": "Sentarse como en el autobús"
-          },
-          "category": "complex",
-          "lamina": "pal_on_the_bus"
-        },
-        {
-          "id": "2_3.xaneiro.s1.up-and-down-the-city",
-          "en": "Up and down the city",
-          "gl": "Arriba e abaixo pola cidade",
-          "es": "Arriba y abajo por la ciudad",
-          "tprAction": {
-            "gl": "Mover o volante e inclinarse",
-            "es": "Mover el volante e inclinarse"
-          },
-          "category": "complex",
-          "lamina": "pal_up_and_down_the_city"
-        }
-      ]
-    },
-    {
-      "semana": 2,
-      "tema": {
-        "gl": "Rápido e amodo",
-        "es": "Rápido y despacio"
-      },
-      "palabras": [
-        {
-          "id": "2_3.xaneiro.s2.motorbike",
-          "en": "Motorbike",
-          "gl": "Moto",
-          "es": "Moto",
-          "tprAction": {
-            "gl": "Xirar o puño coma unha moto",
-            "es": "Girar el puño como una moto"
-          },
-          "category": "noun",
-          "lamina": "pal_motorbike"
-        },
-        {
-          "id": "2_3.xaneiro.s2.fire-engine",
-          "en": "Fire engine",
-          "gl": "Camión de bombeiros",
-          "es": "Camión de bomberos",
-          "tprAction": {
-            "gl": "Facer «nii-noo» coa voz",
-            "es": "Hacer «nii-noo» con la voz"
-          },
-          "category": "noun",
-          "lamina": "pal_fire_engine"
-        },
-        {
-          "id": "2_3.xaneiro.s2.scooter",
-          "en": "Scooter",
-          "gl": "Patinete",
-          "es": "Patinete",
-          "tprAction": {
-            "gl": "Empurrar co pé coma nun patinete",
-            "es": "Empujar con el pie como en un patinete"
-          },
-          "category": "noun",
-          "lamina": "pal_scooter"
-        },
-        {
-          "id": "2_3.xaneiro.s2.tricycle",
-          "en": "Tricycle",
-          "gl": "Triciclo",
-          "es": "Triciclo",
-          "tprAction": {
-            "gl": "Pedalear no aire",
-            "es": "Pedalear en el aire"
-          },
-          "category": "noun",
-          "lamina": "pal_tricycle"
-        },
-        {
-          "id": "2_3.xaneiro.s2.horn",
-          "en": "Horn",
-          "gl": "Bucina",
-          "es": "Bocina",
-          "tprAction": {
-            "gl": "Premer a bucina",
-            "es": "Tocar la bocina"
-          },
-          "category": "noun",
-          "lamina": "pal_horn"
-        },
-        {
-          "id": "2_3.xaneiro.s2.speed-bump",
-          "en": "Speed bump",
-          "gl": "Resalte",
-          "es": "Resalto",
-          "tprAction": {
-            "gl": "Saltar un pouco no sitio",
-            "es": "Saltar un poco en el sitio"
-          },
-          "category": "noun",
-          "lamina": "pal_speed_bump"
-        },
-        {
-          "id": "2_3.xaneiro.s2.crossing",
-          "en": "Crossing",
-          "gl": "Paso de peóns",
-          "es": "Paso de peatones",
-          "tprAction": {
-            "gl": "Camiñar polas raias",
-            "es": "Caminar por las rayas"
-          },
-          "category": "noun",
-          "lamina": "pal_crossing"
-        },
-        {
-          "id": "2_3.xaneiro.s2.speed-up",
-          "en": "Speed up",
-          "gl": "Acelerar",
-          "es": "Acelerar",
-          "tprAction": {
-            "gl": "Mover os brazos cada vez máis rápido",
-            "es": "Mover los brazos cada vez más rápido"
-          },
-          "category": "verb",
-          "lamina": "pal_speed_up"
-        },
-        {
-          "id": "2_3.xaneiro.s2.slow-down",
-          "en": "Slow down",
-          "gl": "Ir máis amodo",
-          "es": "Ir más despacio",
-          "tprAction": {
-            "gl": "Mover os brazos cada vez máis amodo",
-            "es": "Mover los brazos cada vez más despacio"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "2_3.xaneiro.s2.brake",
-          "en": "Brake",
-          "gl": "Frear",
-          "es": "Frenar",
-          "tprAction": {
-            "gl": "Parar e botar o corpo atrás",
-            "es": "Parar y echar el cuerpo atrás"
-          },
-          "category": "verb",
-          "lamina": "pal_brake"
-        },
-        {
-          "id": "2_3.xaneiro.s2.steer",
-          "en": "Steer",
-          "gl": "Xirar o volante",
-          "es": "Girar el volante",
-          "tprAction": {
-            "gl": "Xirar o volante á dereita e á esquerda",
-            "es": "Girar el volante a derecha e izquierda"
-          },
-          "category": "verb",
-          "lamina": "pal_steer"
-        },
-        {
-          "id": "2_3.xaneiro.s2.honk",
-          "en": "Honk",
-          "gl": "Tocar a bucina",
-          "es": "Pitar",
-          "tprAction": {
-            "gl": "Facer «mec mec»",
-            "es": "Hacer «mec mec»"
-          },
-          "category": "verb",
-          "lamina": "pal_honk"
-        },
-        {
-          "id": "2_3.xaneiro.s2.zippy",
-          "en": "Zippy",
-          "gl": "Rapidísimo",
-          "es": "Rapidísimo",
-          "tprAction": {
-            "gl": "Pasar a man moi rápido",
-            "es": "Pasar la mano muy rápido"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.xaneiro.s2.sluggish",
-          "en": "Sluggish",
-          "gl": "Lentísimo",
-          "es": "Lentísimo",
-          "tprAction": {
-            "gl": "Mover a man moi amodo",
-            "es": "Mover la mano muy despacio"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.xaneiro.s2.noisy-engine",
-          "en": "Noisy engine",
-          "gl": "Motor ruidoso",
-          "es": "Motor ruidoso",
-          "tprAction": {
-            "gl": "Facer «brum» moi alto",
-            "es": "Hacer «brum» muy alto"
-          },
-          "category": "adjective",
-          "lamina": "pal_noisy_engine"
-        },
-        {
-          "id": "2_3.xaneiro.s2.quiet-car",
-          "en": "Quiet car",
-          "gl": "Coche silencioso",
-          "es": "Coche silencioso",
-          "tprAction": {
-            "gl": "Mover a man sen facer ruído",
-            "es": "Mover la mano sin hacer ruido"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.xaneiro.s2.go-fast",
-          "en": "Go fast!",
-          "gl": "Vai rápido!",
-          "es": "¡Ve rápido!",
-          "tprAction": {
-            "gl": "Correr no sitio",
-            "es": "Correr en el sitio"
-          },
-          "category": "phrase",
-          "lamina": "pal_go_fast"
-        },
-        {
-          "id": "2_3.xaneiro.s2.go-slow",
-          "en": "Go slow",
-          "gl": "Vai amodo",
-          "es": "Ve despacio",
-          "tprAction": {
-            "gl": "Camiñar moi amodo",
-            "es": "Caminar muy despacio"
-          },
-          "category": "phrase",
-          "lamina": "pal_go_slow"
-        },
-        {
-          "id": "2_3.xaneiro.s2.nee-naw-nee-naw",
-          "en": "Nee-naw, nee-naw!",
-          "gl": "Ni-no, ni-no!",
-          "es": "¡Ni-no, ni-no!",
-          "tprAction": {
-            "gl": "Facer a sirena e correr",
-            "es": "Hacer la sirena y correr"
-          },
-          "category": "phrase",
-          "lamina": "pal_nee_naw_nee_naw"
-        },
-        {
-          "id": "2_3.xaneiro.s2.faster-and-faster",
-          "en": "Faster and faster",
-          "gl": "Cada vez máis rápido",
-          "es": "Cada vez más rápido",
-          "tprAction": {
-            "gl": "Acelerar os pasos",
-            "es": "Acelerar los pasos"
-          },
-          "category": "complex",
-          "lamina": "pal_faster_and_faster"
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Pola cidade",
-        "es": "Por la ciudad"
-      },
-      "palabras": [
-        {
-          "id": "2_3.xaneiro.s3.pavement",
-          "en": "Street",
-          "gl": "Rúa",
-          "es": "Calle",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: rúa.",
-            "es": "Señala o coge lo que nombras: calle."
-          },
-          "category": "noun",
-          "lamina": "pal_street"
-        },
-        {
-          "id": "2_3.xaneiro.s3.shop",
-          "en": "Shop",
-          "gl": "Tenda",
-          "es": "Tienda",
-          "tprAction": {
-            "gl": "Facer que se abre a porta da tenda",
-            "es": "Hacer que se abre la puerta de la tienda"
-          },
-          "category": "noun",
-          "lamina": "pal_shop"
-        },
-        {
-          "id": "2_3.xaneiro.s3.market",
-          "en": "Market",
-          "gl": "Mercado",
-          "es": "Mercado",
-          "tprAction": {
-            "gl": "Coller froita imaxinaria",
-            "es": "Coger fruta imaginaria"
-          },
-          "category": "noun",
-          "lamina": "pal_market"
-        },
-        {
-          "id": "2_3.xaneiro.s3.bakery",
-          "en": "Bakery",
-          "gl": "Panadaría",
-          "es": "Panadería",
-          "tprAction": {
-            "gl": "Cheirar o pan quente",
-            "es": "Oler el pan caliente"
-          },
-          "category": "noun",
-          "lamina": "pal_bakery"
-        },
-        {
-          "id": "2_3.xaneiro.s3.postbox",
-          "en": "Postbox",
-          "gl": "Caixa do correo",
-          "es": "Buzón",
-          "tprAction": {
-            "gl": "Meter unha carta no buzón",
-            "es": "Meter una carta en el buzón"
-          },
-          "category": "noun",
-          "lamina": "pal_postbox"
-        },
-        {
-          "id": "2_3.xaneiro.s3.lamp-post",
-          "en": "Lamp post",
-          "gl": "Farol",
-          "es": "Farola",
-          "tprAction": {
-            "gl": "Estirarse alto coma un farol",
-            "es": "Estirarse alto como una farola"
-          },
-          "category": "noun",
-          "lamina": "pal_lamp_post"
-        },
-        {
-          "id": "2_3.xaneiro.s3.roundabout",
-          "en": "Roundabout",
-          "gl": "Rotonda",
-          "es": "Rotonda",
-          "tprAction": {
-            "gl": "Camiñar en círculo",
-            "es": "Caminar en círculo"
-          },
-          "category": "noun",
-          "lamina": "pal_roundabout"
-        },
-        {
-          "id": "2_3.xaneiro.s3.cross-the-road",
-          "en": "Cross the road",
-          "gl": "Cruzar a rúa",
-          "es": "Cruzar la calle",
-          "tprAction": {
-            "gl": "Mirar aos lados e camiñar",
-            "es": "Mirar a los lados y caminar"
-          },
-          "category": "verb",
-          "lamina": "pal_cross_the_road"
-        },
-        {
-          "id": "2_3.xaneiro.s3.hold-my-hand",
-          "en": "Hold my hand",
-          "gl": "Dáme a man",
-          "es": "Dame la mano",
-          "tprAction": {
-            "gl": "Coller a man da persoa adulta",
-            "es": "Coger la mano de la persona adulta"
-          },
-          "category": "verb",
-          "lamina": "pal_hold_my_hand"
-        },
-        {
-          "id": "2_3.xaneiro.s3.post-a-letter",
-          "en": "Post a letter",
-          "gl": "Botar unha carta",
-          "es": "Echar una carta",
-          "tprAction": {
-            "gl": "Meter unha folla por unha raña",
-            "es": "Meter una hoja por una ranura"
-          },
-          "category": "verb",
-          "lamina": "pal_post_a_letter"
-        },
-        {
-          "id": "2_3.xaneiro.s3.buy-bread",
-          "en": "Buy bread",
-          "gl": "Mercar pan",
-          "es": "Comprar pan",
-          "tprAction": {
-            "gl": "Dar unha moeda imaxinaria",
-            "es": "Dar una moneda imaginaria"
-          },
-          "category": "verb",
-          "lamina": "pal_buy_bread"
-        },
-        {
-          "id": "2_3.xaneiro.s3.walk-along",
-          "en": "Walk along",
-          "gl": "Camiñar ao longo",
-          "es": "Caminar a lo largo",
-          "tprAction": {
-            "gl": "Camiñar en fila",
-            "es": "Caminar en fila"
-          },
-          "category": "verb",
-          "lamina": "pal_walk_along"
-        },
-        {
-          "id": "2_3.xaneiro.s3.busy-street",
-          "en": "Busy street",
-          "gl": "Rúa con xente",
-          "es": "Calle con gente",
-          "tprAction": {
-            "gl": "Mirar a un lado e a outro",
-            "es": "Mirar a un lado y a otro"
-          },
-          "category": "adjective",
-          "lamina": "pal_busy_street"
-        },
-        {
-          "id": "2_3.xaneiro.s3.tall-buildings",
-          "en": "Tall buildings",
-          "gl": "Edificios altos",
-          "es": "Edificios altos",
-          "tprAction": {
-            "gl": "Mirar cara arriba moi alto",
-            "es": "Mirar hacia arriba muy alto"
-          },
-          "category": "adjective",
-          "lamina": "pal_tall_buildings"
-        },
-        {
-          "id": "2_3.xaneiro.s3.narrow-street",
-          "en": "Narrow street",
-          "gl": "Rúa estreita",
-          "es": "Calle estrecha",
-          "tprAction": {
-            "gl": "Xuntar as mans preto",
-            "es": "Juntar las manos cerca"
-          },
-          "category": "adjective",
-          "lamina": "pal_narrow_street"
-        },
-        {
-          "id": "2_3.xaneiro.s3.nearby-shop",
-          "en": "Nearby shop",
-          "gl": "Tenda próxima",
-          "es": "Tienda cercana",
-          "tprAction": {
-            "gl": "Sinalar preto",
-            "es": "Señalar cerca"
-          },
-          "category": "adjective",
-          "lamina": "pal_nearby_shop"
-        },
-        {
-          "id": "2_3.xaneiro.s3.look-left-look-right",
-          "en": "Look left, look right",
-          "gl": "Mira á esquerda, mira á dereita",
-          "es": "Mira a la izquierda, mira a la derecha",
-          "tprAction": {
-            "gl": "Mirar aos dous lados",
-            "es": "Mirar a los dos lados"
-          },
-          "category": "phrase",
-          "lamina": "pal_look_left_look_right"
-        },
-        {
-          "id": "2_3.xaneiro.s3.wait-for-green",
-          "en": "Wait for green",
-          "gl": "Agarda polo verde",
-          "es": "Espera al verde",
-          "tprAction": {
-            "gl": "Parar e agardar",
-            "es": "Parar y esperar"
-          },
-          "category": "phrase",
-          "lamina": "pal_wait_for_green"
-        },
-        {
-          "id": "2_3.xaneiro.s3.here-s-the-shop",
-          "en": "Here's the shop",
-          "gl": "Aquí está a tenda",
-          "es": "Aquí está la tienda",
-          "tprAction": {
-            "gl": "Sinalar a tenda",
-            "es": "Señalar la tienda"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.xaneiro.s3.across-the-road",
-          "en": "Across the road",
-          "gl": "Ao outro lado da rúa",
-          "es": "Al otro lado de la calle",
-          "tprAction": {
-            "gl": "Camiñar dun lado ao outro",
-            "es": "Caminar de un lado al otro"
-          },
-          "category": "complex",
-          "lamina": "pal_across_the_road"
-        }
-      ]
-    },
-    {
-      "semana": 4,
-      "tema": {
-        "gl": "No porto",
-        "es": "En el puerto"
-      },
-      "palabras": [
-        {
-          "id": "2_3.xaneiro.s4.harbour",
-          "en": "Harbour",
-          "gl": "Porto",
-          "es": "Puerto",
-          "tprAction": {
-            "gl": "Sinalar os barcos do porto",
-            "es": "Señalar los barcos del puerto"
-          },
-          "category": "noun",
-          "lamina": "pal_harbour"
-        },
-        {
-          "id": "2_3.xaneiro.s4.ferry",
-          "en": "Ferry",
-          "gl": "Barco de pasaxe",
-          "es": "Ferry",
-          "tprAction": {
-            "gl": "Balancearse coma no barco",
-            "es": "Balancearse como en el barco"
-          },
-          "category": "noun",
-          "lamina": "pal_ferry"
-        },
-        {
-          "id": "2_3.xaneiro.s4.crane",
-          "en": "Crane",
-          "gl": "Guindastre",
-          "es": "Grúa",
-          "tprAction": {
-            "gl": "Levantar o brazo coma unha grúa",
-            "es": "Levantar el brazo como una grúa"
-          },
-          "category": "noun",
-          "lamina": "pal_crane"
+          "lamina": "pal_handle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.66,
+          "nivel": "complementaria",
+          "curriculum_order": 252
         },
         {
           "id": "2_3.xaneiro.s4.anchor",
@@ -800,19 +94,881 @@
             "es": "Bajar los brazos como un ancla"
           },
           "category": "noun",
-          "lamina": "pal_anchor"
+          "lamina": "pal_anchor",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.27,
+          "nivel": "complementaria",
+          "curriculum_order": 253
         },
         {
-          "id": "2_3.xaneiro.s4.rope",
-          "en": "Rope",
-          "gl": "Corda",
-          "es": "Cuerda",
+          "id": "2_3.xaneiro.s1.driver",
+          "en": "Driver",
+          "gl": "Condutor",
+          "es": "Conductor",
           "tprAction": {
-            "gl": "Tirar dunha corda imaxinaria",
-            "es": "Tirar de una cuerda imaginaria"
+            "gl": "Xirar o volante imaxinario",
+            "es": "Girar el volante imaginario"
           },
           "category": "noun",
-          "lamina": "pal_rope"
+          "lamina": "pal_driver",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 254
+        },
+        {
+          "id": "2_3.xaneiro.s3.bakery",
+          "en": "Bakery",
+          "gl": "Panadaría",
+          "es": "Panadería",
+          "tprAction": {
+            "gl": "Cheirar o pan quente",
+            "es": "Oler el pan caliente"
+          },
+          "category": "noun",
+          "lamina": "pal_bakery",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 255
+        },
+        {
+          "id": "2_3.xaneiro.s1.wipers",
+          "en": "Wipers",
+          "gl": "Limpaparabrisas",
+          "es": "Limpiaparabrisas",
+          "tprAction": {
+            "gl": "Mover os brazos coma limpaparabrisas",
+            "es": "Mover los brazos como limpiaparabrisas"
+          },
+          "category": "noun",
+          "lamina": "pal_wipers",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 256
+        },
+        {
+          "id": "2_3.xaneiro.s2.tricycle",
+          "en": "Tricycle",
+          "gl": "Triciclo",
+          "es": "Triciclo",
+          "tprAction": {
+            "gl": "Pedalear no aire",
+            "es": "Pedalear en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_tricycle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 257
+        },
+        {
+          "id": "2_3.xaneiro.s3.walk-along",
+          "en": "Walk along",
+          "gl": "Camiñar ao longo",
+          "es": "Caminar a lo largo",
+          "tprAction": {
+            "gl": "Camiñar en fila",
+            "es": "Caminar en fila"
+          },
+          "category": "verb",
+          "lamina": "pal_walk_along",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 47.46,
+          "nivel": "complementaria",
+          "curriculum_order": 258
+        },
+        {
+          "id": "0_2.abril.s3.plant-a-seed",
+          "en": "Plant a seed",
+          "gl": "Plantar",
+          "es": "Plantar",
+          "tprAction": {
+            "gl": "Afundir un dedo na terra",
+            "es": "Hundir un dedo en la tierra"
+          },
+          "category": "verb",
+          "lamina": "pal_plant_a_seed",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 38.66,
+          "nivel": "complementaria",
+          "curriculum_order": 259
+        },
+        {
+          "id": "2_3.xaneiro.s1.bumpy-ride",
+          "en": "Bumpy ride",
+          "gl": "Viaxe con saltos",
+          "es": "Viaje con baches",
+          "tprAction": {
+            "gl": "Brincar na cadeira",
+            "es": "Botar en la silla"
+          },
+          "category": "adjective",
+          "lamina": "pal_bumpy_ride",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 22.33,
+          "nivel": "complementaria",
+          "curriculum_order": 260
+        }
+      ]
+    },
+    {
+      "semana": 2,
+      "tema": {
+        "gl": "Rápido e amodo",
+        "es": "Rápido y despacio"
+      },
+      "palabras": [
+        {
+          "id": "2_3.xaneiro.s2.slow-down",
+          "en": "Slow down",
+          "gl": "Ir máis amodo",
+          "es": "Ir más despacio",
+          "tprAction": {
+            "gl": "Mover os brazos cada vez máis amodo",
+            "es": "Mover los brazos cada vez más despacio"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.38,
+          "nivel": "frecuente",
+          "curriculum_order": 261
+        },
+        {
+          "id": "2_3.febreiro.s3.polar-bear",
+          "en": "Polar bear",
+          "gl": "Oso polar",
+          "es": "Oso polar",
+          "tprAction": {
+            "gl": "Camiñar pesado e amodo",
+            "es": "Caminar pesado y despacio"
+          },
+          "category": "noun",
+          "lamina": "pal_polar_bear",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 32.94,
+          "nivel": "complementaria",
+          "curriculum_order": 262
+        },
+        {
+          "id": "2_3.xaneiro.s2.motorbike",
+          "en": "Motorbike",
+          "gl": "Moto",
+          "es": "Moto",
+          "tprAction": {
+            "gl": "Xirar o puño coma unha moto",
+            "es": "Girar el puño como una moto"
+          },
+          "category": "noun",
+          "lamina": "pal_motorbike",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.18,
+          "nivel": "complementaria",
+          "curriculum_order": 263
+        },
+        {
+          "id": "2_3.xaneiro.s2.horn",
+          "en": "Horn",
+          "gl": "Bucina",
+          "es": "Bocina",
+          "tprAction": {
+            "gl": "Premer a bucina",
+            "es": "Tocar la bocina"
+          },
+          "category": "noun",
+          "lamina": "pal_horn",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.15,
+          "nivel": "complementaria",
+          "curriculum_order": 264
+        },
+        {
+          "id": "2_3.xaneiro.s2.speed-up",
+          "en": "Speed up",
+          "gl": "Acelerar",
+          "es": "Acelerar",
+          "tprAction": {
+            "gl": "Mover os brazos cada vez máis rápido",
+            "es": "Mover los brazos cada vez más rápido"
+          },
+          "category": "verb",
+          "lamina": "pal_speed_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 45.31,
+          "nivel": "complementaria",
+          "curriculum_order": 265
+        },
+        {
+          "id": "0_2.abril.s3.watch-it-grow",
+          "en": "Watch it grow",
+          "gl": "Velo medrar",
+          "es": "Verlo crecer",
+          "tprAction": {
+            "gl": "Subir a man amodo",
+            "es": "Subir la mano despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_watch_it_grow",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 40.16,
+          "nivel": "complementaria",
+          "curriculum_order": 266
+        },
+        {
+          "id": "0_2.novembro.s1.rub-gently",
+          "en": "Rub gently",
+          "gl": "Fregar amodo",
+          "es": "Frotar despacio",
+          "tprAction": {
+            "gl": "Fregar a cortiza e escoitar",
+            "es": "Frotar la corteza y escuchar"
+          },
+          "category": "verb",
+          "lamina": "pal_rub_gently",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.86,
+          "nivel": "complementaria",
+          "curriculum_order": 267
+        },
+        {
+          "id": "0_2.xaneiro.s4.breathe-slowly",
+          "en": "Breathe slowly",
+          "gl": "Respirar amodo",
+          "es": "Respirar despacio",
+          "tprAction": {
+            "gl": "Inchar a barriga e soltala amodo",
+            "es": "Inflar la barriga y soltarla despacio"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.16,
+          "nivel": "complementaria",
+          "curriculum_order": 268
+        },
+        {
+          "id": "0_2.xuno.s2.rise-and-fall",
+          "en": "Rise and fall",
+          "gl": "Subir e baixar",
+          "es": "Subir y bajar",
+          "tprAction": {
+            "gl": "Subir e baixar coma as ondas",
+            "es": "Subir y bajar como las olas"
+          },
+          "category": "verb",
+          "lamina": "pal_rise_and_fall",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.0,
+          "nivel": "complementaria",
+          "curriculum_order": 269
+        },
+        {
+          "id": "2_3.xaneiro.s2.steer",
+          "en": "Steer",
+          "gl": "Xirar o volante",
+          "es": "Girar el volante",
+          "tprAction": {
+            "gl": "Xirar o volante á dereita e á esquerda",
+            "es": "Girar el volante a derecha e izquierda"
+          },
+          "category": "verb",
+          "lamina": "pal_steer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 21.21,
+          "nivel": "complementaria",
+          "curriculum_order": 270
+        },
+        {
+          "id": "2_3.xaneiro.s2.brake",
+          "en": "Brake",
+          "gl": "Frear",
+          "es": "Frenar",
+          "tprAction": {
+            "gl": "Parar e botar o corpo atrás",
+            "es": "Parar y echar el cuerpo atrás"
+          },
+          "category": "verb",
+          "lamina": "pal_brake",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.78,
+          "nivel": "complementaria",
+          "curriculum_order": 271
+        },
+        {
+          "id": "2_3.decembro.s4.sip-slowly",
+          "en": "Sip slowly",
+          "gl": "Beber amodo",
+          "es": "Beber despacio",
+          "tprAction": {
+            "gl": "Beber a grolos pequenos",
+            "es": "Beber a sorbos pequeños"
+          },
+          "category": "verb",
+          "lamina": "pal_sip_slowly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 15.72,
+          "nivel": "complementaria",
+          "curriculum_order": 272
+        },
+        {
+          "id": "0_2.abril.s1.unfold",
+          "en": "Unfold",
+          "gl": "Despregar",
+          "es": "Desplegar",
+          "tprAction": {
+            "gl": "Abrir os dedos amodo coma unha flor",
+            "es": "Abrir los dedos despacio como una flor"
+          },
+          "category": "verb",
+          "lamina": "pal_unfold",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 273
+        },
+        {
+          "id": "2_3.febreiro.s2.hot-and-sticky",
+          "en": "Hot and sticky",
+          "gl": "Quente e húmido",
+          "es": "Caluroso y húmedo",
+          "tprAction": {
+            "gl": "Abanarse coa man",
+            "es": "Abanicarse con la mano"
+          },
+          "category": "adjective",
+          "lamina": "pal_hot_and_sticky",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 36.49,
+          "nivel": "complementaria",
+          "curriculum_order": 274
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Pola cidade",
+        "es": "Por la ciudad"
+      },
+      "palabras": [
+        {
+          "id": "0_2.novembro.s1.feel",
+          "en": "Feel",
+          "gl": "Palpar",
+          "es": "Palpar",
+          "tprAction": {
+            "gl": "Palpar a textura coa man aberta",
+            "es": "Palpar la textura con la mano abierta"
+          },
+          "category": "verb",
+          "lamina": "pal_feel",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 61.29,
+          "nivel": "prioritaria",
+          "curriculum_order": 275
+        },
+        {
+          "id": "0_2.novembro.s1.hold-up",
+          "en": "Hold up",
+          "gl": "Amosar",
+          "es": "Mostrar",
+          "tprAction": {
+            "gl": "Levantar a castaña para vela",
+            "es": "Levantar la castaña para verla"
+          },
+          "category": "verb",
+          "lamina": "pal_hold_up",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 59.52,
+          "nivel": "prioritaria",
+          "curriculum_order": 276
+        },
+        {
+          "id": "2_3.xaneiro.s1.look-out",
+          "en": "Look out of the window",
+          "gl": "Mirar pola xanela",
+          "es": "Mirar por la ventanilla",
+          "tprAction": {
+            "gl": "Mirar pola xanela co dedo",
+            "es": "Mirar por la ventanilla con el dedo"
+          },
+          "category": "verb",
+          "lamina": "pal_look_out_of_the_window",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 57.58,
+          "nivel": "frecuente",
+          "curriculum_order": 277
+        },
+        {
+          "id": "2_3.xaneiro.s3.market",
+          "en": "Market",
+          "gl": "Mercado",
+          "es": "Mercado",
+          "tprAction": {
+            "gl": "Coller froita imaxinaria",
+            "es": "Coger fruta imaginaria"
+          },
+          "category": "noun",
+          "lamina": "pal_market",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 41.09,
+          "nivel": "complementaria",
+          "curriculum_order": 278
+        },
+        {
+          "id": "2_3.xaneiro.s3.shop",
+          "en": "Shop",
+          "gl": "Tenda",
+          "es": "Tienda",
+          "tprAction": {
+            "gl": "Facer que se abre a porta da tenda",
+            "es": "Hacer que se abre la puerta de la tienda"
+          },
+          "category": "noun",
+          "lamina": "pal_shop",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 38.06,
+          "nivel": "complementaria",
+          "curriculum_order": 279
+        },
+        {
+          "id": "2_3.novembro.s2.weather-vane",
+          "en": "Weather vane",
+          "gl": "Catavento",
+          "es": "Veleta",
+          "tprAction": {
+            "gl": "Xirar un brazo coma o catavento",
+            "es": "Girar un brazo como la veleta"
+          },
+          "category": "noun",
+          "lamina": "pal_weather_vane",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 27.61,
+          "nivel": "complementaria",
+          "curriculum_order": 280
+        },
+        {
+          "id": "2_3.marzo.s2.smoothie",
+          "en": "Smoothie",
+          "gl": "Batido",
+          "es": "Batido",
+          "tprAction": {
+            "gl": "Soprar pola palla",
+            "es": "Soplar por la pajita"
+          },
+          "category": "noun",
+          "lamina": "pal_smoothie",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 281
+        },
+        {
+          "id": "2_3.xaneiro.s3.hold-my-hand",
+          "en": "Hold my hand",
+          "gl": "Dáme a man",
+          "es": "Dame la mano",
+          "tprAction": {
+            "gl": "Coller a man da persoa adulta",
+            "es": "Coger la mano de la persona adulta"
+          },
+          "category": "verb",
+          "lamina": "pal_hold_my_hand",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 49.78,
+          "nivel": "complementaria",
+          "curriculum_order": 282
+        },
+        {
+          "id": "2_3.xaneiro.s3.buy-bread",
+          "en": "Buy bread",
+          "gl": "Mercar pan",
+          "es": "Comprar pan",
+          "tprAction": {
+            "gl": "Dar unha moeda imaxinaria",
+            "es": "Dar una moneda imaginaria"
+          },
+          "category": "verb",
+          "lamina": "pal_buy_bread",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 49.25,
+          "nivel": "complementaria",
+          "curriculum_order": 283
+        },
+        {
+          "id": "0_2.abril.s2.catch-drops",
+          "en": "Catch drops",
+          "gl": "Coller pingas",
+          "es": "Coger gotas",
+          "tprAction": {
+            "gl": "Abrir a man baixo a choiva fina",
+            "es": "Abrir la mano bajo la lluvia fina"
+          },
+          "category": "verb",
+          "lamina": "pal_catch_drops",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 37.82,
+          "nivel": "complementaria",
+          "curriculum_order": 284
+        },
+        {
+          "id": "0_2.maio.s3.wipe-clean",
+          "en": "Wipe clean",
+          "gl": "Limpar",
+          "es": "Limpiar",
+          "tprAction": {
+            "gl": "Pasar o pano pola cara",
+            "es": "Pasar el paño por la cara"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 37.26,
+          "nivel": "complementaria",
+          "curriculum_order": 285
+        },
+        {
+          "id": "0_2.marzo.s4.smell-it",
+          "en": "Smell it",
+          "gl": "Cheirar",
+          "es": "Oler",
+          "tprAction": {
+            "gl": "Achegar a froita ao nariz",
+            "es": "Acercar la fruta a la nariz"
+          },
+          "category": "verb",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 30.23,
+          "nivel": "complementaria",
+          "curriculum_order": 286
+        },
+        {
+          "id": "0_2.novembro.s3.taste-a-bit",
+          "en": "Taste a bit",
+          "gl": "Probar un pouco",
+          "es": "Probar un poco",
+          "tprAction": {
+            "gl": "Achegar un anaquiño á boca",
+            "es": "Acercar un trocito a la boca"
+          },
+          "category": "verb",
+          "lamina": "pal_taste_a_bit",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 29.61,
+          "nivel": "complementaria",
+          "curriculum_order": 287
+        },
+        {
+          "id": "2_3.xaneiro.s3.cross-the-road",
+          "en": "Cross the road",
+          "gl": "Cruzar a rúa",
+          "es": "Cruzar la calle",
+          "tprAction": {
+            "gl": "Mirar aos lados e camiñar",
+            "es": "Mirar a los lados y caminar"
+          },
+          "category": "verb",
+          "lamina": "pal_cross_the_road",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.0,
+          "nivel": "complementaria",
+          "curriculum_order": 288
+        },
+        {
+          "id": "2_3.xaneiro.s3.post-a-letter",
+          "en": "Post a letter",
+          "gl": "Botar unha carta",
+          "es": "Echar una carta",
+          "tprAction": {
+            "gl": "Meter unha folla por unha raña",
+            "es": "Meter una hoja por una ranura"
+          },
+          "category": "verb",
+          "lamina": "pal_post_a_letter",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.4,
+          "nivel": "complementaria",
+          "curriculum_order": 289
+        },
+        {
+          "id": "0_2.xuno.s2.glide",
+          "en": "Glide",
+          "gl": "Esvarar",
+          "es": "Deslizarse",
+          "tprAction": {
+            "gl": "Pasar a man plana polo aire",
+            "es": "Pasar la mano plana por el aire"
+          },
+          "category": "verb",
+          "lamina": "pal_glide",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 18.48,
+          "nivel": "complementaria",
+          "curriculum_order": 290
+        },
+        {
+          "id": "2_3.decembro.s1.wade",
+          "en": "Wade",
+          "gl": "Camiñar pola auga",
+          "es": "Caminar por el agua",
+          "tprAction": {
+            "gl": "Levantar moito as pernas",
+            "es": "Levantar mucho las piernas"
+          },
+          "category": "verb",
+          "lamina": "pal_wade",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 291
+        }
+      ]
+    },
+    {
+      "semana": 4,
+      "tema": {
+        "gl": "No porto",
+        "es": "En el puerto"
+      },
+      "palabras": [
+        {
+          "id": "2_3.febreiro.s3.slide-on-ice",
+          "en": "Slide on ice",
+          "gl": "Esvarar no xeo",
+          "es": "Deslizarse en el hielo",
+          "tprAction": {
+            "gl": "Esvarar cos calcetíns",
+            "es": "Deslizarse con los calcetines"
+          },
+          "category": "verb",
+          "lamina": "pal_slide_on_ice",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.85,
+          "nivel": "frecuente",
+          "curriculum_order": 292
+        },
+        {
+          "id": "2_3.decembro.s2.storm",
+          "en": "Storm",
+          "gl": "Treboada",
+          "es": "Tormenta",
+          "tprAction": {
+            "gl": "Mover todo o corpo forte",
+            "es": "Mover todo el cuerpo fuerte"
+          },
+          "category": "noun",
+          "lamina": "pal_storm",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 42.69,
+          "nivel": "complementaria",
+          "curriculum_order": 293
+        },
+        {
+          "id": "2_3.novembro.s1.castrelos-park",
+          "en": "Autumn park",
+          "gl": "O parque",
+          "es": "El parque",
+          "tprAction": {
+            "gl": "Sinalar o parque no mapa",
+            "es": "Señalar el parque en el mapa"
+          },
+          "category": "noun",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 35.87,
+          "nivel": "complementaria",
+          "curriculum_order": 294
+        },
+        {
+          "id": "2_3.xaneiro.s4.harbour",
+          "en": "Harbour",
+          "gl": "Porto",
+          "es": "Puerto",
+          "tprAction": {
+            "gl": "Sinalar os barcos do porto",
+            "es": "Señalar los barcos del puerto"
+          },
+          "category": "noun",
+          "lamina": "pal_harbour",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.42,
+          "nivel": "complementaria",
+          "curriculum_order": 295
+        },
+        {
+          "id": "2_3.xaneiro.s4.ferry",
+          "en": "Ferry",
+          "gl": "Barco de pasaxe",
+          "es": "Ferry",
+          "tprAction": {
+            "gl": "Balancearse coma no barco",
+            "es": "Balancearse como en el barco"
+          },
+          "category": "noun",
+          "lamina": "pal_ferry",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 25.24,
+          "nivel": "complementaria",
+          "curriculum_order": 296
+        },
+        {
+          "id": "2_3.decembro.s1.drain",
+          "en": "Drain",
+          "gl": "Sumidoiro",
+          "es": "Alcantarilla",
+          "tprAction": {
+            "gl": "Sinalar a auga que marcha",
+            "es": "Señalar el agua que se va"
+          },
+          "category": "noun",
+          "lamina": "pal_drain",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 23.66,
+          "nivel": "complementaria",
+          "curriculum_order": 297
+        },
+        {
+          "id": "2_3.febreiro.s3.fishing-hole",
+          "en": "Fishing hole",
+          "gl": "Burato no xeo",
+          "es": "Agujero en el hielo",
+          "tprAction": {
+            "gl": "Facer un círculo no chan",
+            "es": "Hacer un círculo en el suelo"
+          },
+          "category": "noun",
+          "lamina": "pal_fishing_hole",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 20.43,
+          "nivel": "complementaria",
+          "curriculum_order": 298
+        },
+        {
+          "id": "2_3.xaneiro.s2.speed-bump",
+          "en": "Speed bump",
+          "gl": "Resalte",
+          "es": "Resalto",
+          "tprAction": {
+            "gl": "Saltar un pouco no sitio",
+            "es": "Saltar un poco en el sitio"
+          },
+          "category": "noun",
+          "lamina": "pal_speed_bump",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 18.48,
+          "nivel": "complementaria",
+          "curriculum_order": 299
+        },
+        {
+          "id": "2_3.xaneiro.s4.crane",
+          "en": "Crane",
+          "gl": "Guindastre",
+          "es": "Grúa",
+          "tprAction": {
+            "gl": "Levantar o brazo coma unha grúa",
+            "es": "Levantar el brazo como una grúa"
+          },
+          "category": "noun",
+          "lamina": "pal_crane",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.93,
+          "nivel": "complementaria",
+          "curriculum_order": 300
         },
         {
           "id": "2_3.xaneiro.s4.sailor",
@@ -824,7 +980,13 @@
             "es": "Hacer el saludo de marinero"
           },
           "category": "noun",
-          "lamina": "pal_sailor"
+          "lamina": "pal_sailor",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 301
         },
         {
           "id": "2_3.xaneiro.s4.pier",
@@ -836,7 +998,49 @@
             "es": "Caminar hasta el final del muelle"
           },
           "category": "noun",
-          "lamina": "pal_pier"
+          "lamina": "pal_pier",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 302
+        },
+        {
+          "id": "2_3.xaneiro.s3.postbox",
+          "en": "Postbox",
+          "gl": "Caixa do correo",
+          "es": "Buzón",
+          "tprAction": {
+            "gl": "Meter unha carta no buzón",
+            "es": "Meter una carta en el buzón"
+          },
+          "category": "noun",
+          "lamina": "pal_postbox",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 303
+        },
+        {
+          "id": "0_2.xuno.s4.keep",
+          "en": "Keep",
+          "gl": "Gardar",
+          "es": "Guardar",
+          "tprAction": {
+            "gl": "Gardar o recordo na caixa",
+            "es": "Guardar el recuerdo en la caja"
+          },
+          "category": "verb",
+          "lamina": "pal_keep",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 48.53,
+          "nivel": "complementaria",
+          "curriculum_order": 304
         },
         {
           "id": "2_3.xaneiro.s4.tie-up",
@@ -848,43 +1052,49 @@
             "es": "Hacer un nudo en el aire"
           },
           "category": "verb",
-          "lamina": "pal_tie_up"
+          "lamina": "pal_tie_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 43.94,
+          "nivel": "complementaria",
+          "curriculum_order": 305
         },
         {
-          "id": "2_3.xaneiro.s4.lift-up",
-          "en": "Lift up",
-          "gl": "Levantar",
-          "es": "Levantar",
+          "id": "0_2.xuno.s1.watch-the-waves",
+          "en": "Watch the waves",
+          "gl": "Mirar as ondas",
+          "es": "Mirar las olas",
           "tprAction": {
-            "gl": "Levantar unha caixa coma a grúa",
-            "es": "Levantar una caja como la grúa"
+            "gl": "Mirar o mar en silencio",
+            "es": "Mirar el mar en silencio"
           },
           "category": "verb",
-          "lamina": "pal_lift_up"
+          "lamina": "pal_watch_the_waves",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 35.95,
+          "nivel": "complementaria",
+          "curriculum_order": 306
         },
         {
-          "id": "2_3.xaneiro.s4.wave-to-the-boat",
-          "en": "Wave to the boat",
-          "gl": "Acenar ao barco",
-          "es": "Saludar al barco",
+          "id": "0_2.xaneiro.s1.stroke-gently",
+          "en": "Stroke gently",
+          "gl": "Acariñar suave",
+          "es": "Acariciar suave",
           "tprAction": {
-            "gl": "Acenar cara ao mar",
-            "es": "Saludar hacia el mar"
+            "gl": "Acariñar o peluche dunha soa dirección",
+            "es": "Acariciar el peluche en una sola dirección"
           },
           "category": "verb",
-          "lamina": "pal_wave_to_the_boat"
-        },
-        {
-          "id": "2_3.xaneiro.s4.toot-the-horn",
-          "en": "Toot the horn",
-          "gl": "Tocar a serea",
-          "es": "Tocar la sirena",
-          "tprAction": {
-            "gl": "Facer «tuuu» coma o barco",
-            "es": "Hacer «tuuu» como el barco"
-          },
-          "category": "verb",
-          "lamina": "pal_toot_the_horn"
+          "lamina": "pal_stroke_gently",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.81,
+          "nivel": "complementaria",
+          "curriculum_order": 307
         },
         {
           "id": "2_3.xaneiro.s4.load",
@@ -896,101 +1106,49 @@
             "es": "Meter cajas imaginarias"
           },
           "category": "verb",
-          "lamina": "pal_load"
+          "lamina": "pal_load",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.19,
+          "nivel": "complementaria",
+          "curriculum_order": 308
         },
         {
-          "id": "2_3.xaneiro.s4.salty-wind",
-          "en": "Salty wind",
-          "gl": "Vento salgado",
-          "es": "Viento salado",
+          "id": "0_2.maio.s1.dip",
+          "en": "Dip",
+          "gl": "Mollar",
+          "es": "Mojar",
           "tprAction": {
-            "gl": "Respirar o aire do mar",
-            "es": "Respirar el aire del mar"
+            "gl": "Mollar os dedos na auga",
+            "es": "Mojar los dedos en el agua"
           },
-          "category": "adjective"
+          "category": "verb",
+          "lamina": "pal_dip",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.68,
+          "nivel": "complementaria",
+          "curriculum_order": 309
         },
         {
-          "id": "2_3.xaneiro.s4.floating-boat",
-          "en": "Floating boat",
-          "gl": "Barco flotante",
-          "es": "Barco flotante",
+          "id": "2_3.novembro.s2.flap-arms",
+          "en": "Flap arms",
+          "gl": "Bater os brazos",
+          "es": "Batir los brazos",
           "tprAction": {
-            "gl": "Mover a man coma un barco",
-            "es": "Mover la mano como un barco"
+            "gl": "Bater os brazos coma o vento",
+            "es": "Batir los brazos como el viento"
           },
-          "category": "adjective",
-          "lamina": "pal_floating_boat"
-        },
-        {
-          "id": "2_3.xaneiro.s4.rusty",
-          "en": "Rusty",
-          "gl": "Ferruxento",
-          "es": "Oxidado",
-          "tprAction": {
-            "gl": "Tocar unha cadea vella",
-            "es": "Tocar una cadena vieja"
-          },
-          "category": "adjective",
-          "lamina": "pal_rusty"
-        },
-        {
-          "id": "2_3.xaneiro.s4.busy-port",
-          "en": "Busy port",
-          "gl": "Porto con traballo",
-          "es": "Puerto con trabajo",
-          "tprAction": {
-            "gl": "Mover os brazos traballando",
-            "es": "Mover los brazos trabajando"
-          },
-          "category": "adjective",
-          "lamina": "pal_busy_port"
-        },
-        {
-          "id": "2_3.xaneiro.s4.toot-toot",
-          "en": "Toot, toot!",
-          "gl": "Tuu, tuu!",
-          "es": "¡Tuu, tuu!",
-          "tprAction": {
-            "gl": "Facer a serea do barco",
-            "es": "Hacer la sirena del barco"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.xaneiro.s4.bye-bye-boat",
-          "en": "Bye-bye, boat!",
-          "gl": "Adeus, barco!",
-          "es": "¡Adiós, barco!",
-          "tprAction": {
-            "gl": "Acenar ao barco",
-            "es": "Saludar al barco"
-          },
-          "category": "phrase",
-          "lamina": "pal_bye_bye_boat"
-        },
-        {
-          "id": "2_3.xaneiro.s4.hello-sailor",
-          "en": "Hello, sailor!",
-          "gl": "Ola, mariñeiro!",
-          "es": "¡Hola, marinero!",
-          "tprAction": {
-            "gl": "Facer o saúdo de mariñeiro",
-            "es": "Hacer el saludo de marinero"
-          },
-          "category": "phrase",
-          "lamina": "pal_hello_sailor"
-        },
-        {
-          "id": "2_3.xaneiro.s4.up-with-the-crane",
-          "en": "Up with the crane",
-          "gl": "Arriba coa grúa",
-          "es": "Arriba con la grúa",
-          "tprAction": {
-            "gl": "Levantar o brazo amodo",
-            "es": "Levantar el brazo despacio"
-          },
-          "category": "complex",
-          "lamina": "pal_up_with_the_crane"
+          "category": "verb",
+          "lamina": "pal_flap_arms",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.83,
+          "nivel": "complementaria",
+          "curriculum_order": 310
         }
       ]
     }

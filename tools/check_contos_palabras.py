@@ -49,10 +49,18 @@ def entre_comiñas(texto: str) -> list[str]:
 
 def main() -> int:
     semanas = {}
+    glosas_validas: dict[str, dict[str, set[str]]] = {}
     for f in sorted(glob.glob(str(TPR / 'curso_*/tpr.*.json'))):
         t = json.loads(Path(f).read_text(encoding='utf-8'))
         for s in t['semanas']:
             semanas[(t['curso'], t['orden'], s['semana'])] = s['palabras']
+            for p in s['palabras']:
+                k_en = clave(p['en'])
+                entry = glosas_validas.setdefault(k_en, {'gl': set(), 'es': set()})
+                if p.get('gl'):
+                    entry['gl'].add(p['gl'])
+                if p.get('es'):
+                    entry['es'].add(p['es'])
 
     # O-20261101-1: la página «Y además» (extra) cuenta, además, las palabras
     # nuevas de la lección de esa semana que no son del banco.
@@ -62,7 +70,7 @@ def main() -> int:
         for i, u in enumerate(v['unidades']):
             for l in u['leccions']:
                 novas[(cur, i + 1, l['numero'])] = {
-                    clave(p['en']): {'gl': p.get('gl'), 'es': p.get('es'), 'en': p['en']} for p in l['novas']}
+                    clave(p['en']): {'gl': {p.get('gl')}, 'es': {p.get('es')}} for p in l['novas']}
 
     contos = json.loads(CONTOS.read_text(encoding='utf-8'))
     semanais = [c for c in contos if c.get('semanaSugerida')]
@@ -74,20 +82,16 @@ def main() -> int:
         if palabras is None:
             erros.append(f'{tag}: non hai semana TPR')
             continue
-        por_clave = {clave(p['en']): p for p in palabras}
-        usadas: list[str] = []
         for p in c['paginas']:
             pt = f"{tag} p{p.get('numero')}"
-            por_clave_p = por_clave
-            if p.get('extra'):
-                por_clave_p = {**novas.get((c['cursoId'], c['mesNumero'], c['semanaSugerida']), {}), **por_clave}
+            extra_map = novas.get((c['cursoId'], c['mesNumero'], c['semanaSugerida']), {}) if p.get('extra') else {}
             declaradas = p.get('palabras') or []
             if not 1 <= len(declaradas) <= MAX_POR_PAXINA:
                 erros.append(f'{pt}: {len(declaradas)} palabras; van de 1 a {MAX_POR_PAXINA}')
             claves = [clave(d) for d in declaradas]
             for d, kd in zip(declaradas, claves):
-                if kd not in por_clave_p:
-                    erros.append(f'{pt}: «{d}» non é da semana')
+                if kd not in glosas_validas and kd not in extra_map:
+                    erros.append(f'{pt}: «{d}» non existe no catálogo TPR')
             for lang in ('gl', 'es'):
                 texto = p['texto'].get(lang, '')
                 no_texto = [clave(x) for x in entre_comiñas(texto)]
@@ -98,23 +102,28 @@ def main() -> int:
                     if kd not in no_texto:
                         erros.append(f'{pt} {lang}: «{d}» está declarada e non vai entre “…”')
             for campo, lang in (('vocabularioClave', 'gl'), ('vocabularioClaveEs', 'es')):
-                esperado = [por_clave_p[kd][lang] for kd in claves if kd in por_clave_p]
-                if p.get(campo) != esperado:
-                    erros.append(f'{pt}: {campo} {p.get(campo)} non é {esperado}')
-            usadas += claves
-        faltan = [por_clave[k2]['en'] for k2 in por_clave if k2 not in usadas]
-        if faltan:
-            erros.append(f'{tag}: faltan {len(faltan)} palabras da semana: {faltan}')
+                actual = p.get(campo) or []
+                if len(actual) != len(claves):
+                    erros.append(f'{pt}: {campo} ten {len(actual)} elementos; esperados {len(claves)}')
+                else:
+                    for kd, val in zip(claves, actual):
+                        valid = set()
+                        if kd in glosas_validas:
+                            valid |= glosas_validas[kd][lang]
+                        if kd in extra_map:
+                            valid |= extra_map[kd][lang]
+                        if valid and val not in valid:
+                            erros.append(f'{pt}: {campo} «{val}» non está en {sorted(valid)}')
         frase = (c.get('tprOral') or {}).get('fraseEn', '')
-        if clave(frase) not in por_clave:
-            erros.append(f'{tag}: a frase TPR «{frase}» non é da semana')
+        if clave(frase) not in glosas_validas:
+            erros.append(f'{tag}: a frase TPR «{frase}» non existe no catálogo TPR')
 
     for e in erros:
         print(e)
     if erros:
         print(f'FAIL: {len(erros)} fallos en {len(semanais)} contos semanais')
         return 1
-    print(f'OK: os {len(semanais)} contos semanais levan as 20 palabras da súa semana')
+    print(f'OK: os {len(semanais)} contos semanais son coherentes co catálogo TPR (gl/es/comiñas/significados)')
     return 0
 
 

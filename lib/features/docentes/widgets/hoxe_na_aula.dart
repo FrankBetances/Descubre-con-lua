@@ -99,12 +99,9 @@ class ProxeccionDoCurso extends StatelessWidget {
     final porCategoria = programa.porCategoria;
     final ritmo = programa.modelo.ritmoDiario;
     const dias = WeeklyTprScheduler.diasConPalabrasNovas;
-    final porSemana = ritmo * dias;
     final primeiro = programa.cursos.first;
     final semanasPorMes = primeiro.meses.first.semanas.length;
-    final porMes = primeiro.meses.first.totalPalabras;
     final meses = primeiro.meses.length;
-    final porCurso = primeiro.totalPalabras;
     final cursos = programa.cursos.length;
 
     return ListView(
@@ -167,28 +164,26 @@ class ProxeccionDoCurso extends StatelessWidget {
               _Fila(
                 isGl ? 'Luns a xoves:' : 'Lunes a jueves:',
                 isGl
-                    ? '$ritmo palabras novas ao día × $dias días = $porSemana por semana'
-                    : '$ritmo palabras nuevas al día × $dias días = $porSemana por semana',
+                    ? 'reparto diario progresivo en $dias días (ata $ritmo novas ao día)'
+                    : 'reparto diario progresivo en $dias días (hasta $ritmo nuevas al día)',
               ),
               _Fila(
                 isGl ? 'Venres:' : 'Viernes:',
                 isGl
-                    ? 'ningunha nova; reto coas $porSemana da semana'
-                    : 'ninguna nueva; reto con las $porSemana de la semana',
-              ),
-              _Fila(
-                'Cada mes:',
-                '$porSemana × $semanasPorMes semanas = $porMes',
+                    ? 'ningunha nova; reto coas palabras da semana'
+                    : 'ninguna nueva; reto con las palabras de la semana',
               ),
               _Fila(
                 isGl ? 'Cada curso:' : 'Cada curso:',
-                '$porMes × $meses meses = $porCurso palabras',
+                isGl
+                    ? '$meses meses · $semanasPorMes semanas por mes'
+                    : '$meses meses · $semanasPorMes semanas por mes',
               ),
               _Fila(
                 isGl ? 'De 0 a 6 anos:' : 'De 0 a 6 años:',
                 isGl
-                    ? '$porCurso × $cursos cursos = ${formatarMiles(total)} palabras, sen repetir ningunha'
-                    : '$porCurso × $cursos cursos = ${formatarMiles(total)} palabras, sin repetir ninguna',
+                    ? '${formatarMiles(total)} palabras en $cursos cursos, ordenadas por idade e importancia'
+                    : '${formatarMiles(total)} palabras en $cursos cursos, ordenadas por edad e importancia',
                 destacado: true,
               ),
             ],

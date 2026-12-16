@@ -13,64 +13,130 @@
       },
       "palabras": [
         {
-          "id": "0_2.outubro.s1.forehead",
-          "en": "Forehead",
-          "gl": "Fronte",
-          "es": "Frente",
+          "id": "0_2.marzo.s1.red-ball",
+          "en": "Red ball",
+          "gl": "Pelota vermella",
+          "es": "Pelota roja",
           "tprAction": {
-            "gl": "Bicar a fronte do bebé",
-            "es": "Besar la frente del bebé"
+            "gl": "Rodar a pelota vermella",
+            "es": "Rodar la pelota roja"
           },
           "category": "noun",
-          "lamina": "pal_forehead"
+          "lamina": "pal_red_ball",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 66.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 47
         },
         {
-          "id": "0_2.outubro.s1.eyebrows",
-          "en": "Eyebrows",
-          "gl": "Cellas",
-          "es": "Cejas",
+          "id": "3_4.outubro.s1.clap",
+          "en": "Clap",
+          "gl": "Bater palmas",
+          "es": "Aplaudir",
+          "category": "verb",
           "tprAction": {
-            "gl": "Pasar o dedo polas cellas",
-            "es": "Pasar el dedo por las cejas"
+            "gl": "Bater as palmas ao pulso da asemblea",
+            "es": "Dar palmadas al pulso de la asamblea"
           },
-          "category": "noun",
-          "lamina": "pal_eyebrows"
+          "lamina": "pal_clap",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 48.25,
+          "nivel": "frecuente",
+          "curriculum_order": 48
         },
         {
-          "id": "0_2.outubro.s1.lips",
-          "en": "Lips",
-          "gl": "Beizos",
-          "es": "Labios",
+          "id": "3_4.febreiro.s3.roar",
+          "en": "Roar",
+          "gl": "Ruxir",
+          "es": "Rugir",
+          "category": "verb",
           "tprAction": {
-            "gl": "Tocar os beizos cun dedo",
-            "es": "Tocar los labios con un dedo"
+            "gl": "Abrir moito a boca e rugir suave: grrr",
+            "es": "Abrir mucho la boca y rugir suave: grrr"
           },
-          "category": "noun",
-          "lamina": "pal_lips"
+          "lamina": "pal_roar",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 41.15,
+          "nivel": "frecuente",
+          "curriculum_order": 49
         },
         {
-          "id": "0_2.outubro.s1.ears-and-nose",
-          "en": "Ears and nose",
-          "gl": "Orellas e nariz",
-          "es": "Orejas y nariz",
+          "id": "3_4.decembro.s3.yawn",
+          "en": "Yawn",
+          "gl": "Bocexar",
+          "es": "Bostezar",
+          "category": "verb",
           "tprAction": {
-            "gl": "Tocar as orellas e despois o nariz",
-            "es": "Tocar las orejas y luego la nariz"
+            "gl": "Abrir moito a boca e estirar os brazos",
+            "es": "Abrir mucho la boca y estirar los brazos"
           },
-          "category": "noun",
-          "lamina": "pal_ears_and_nose"
+          "lamina": "pal_yawn",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 32.91,
+          "nivel": "complementaria",
+          "curriculum_order": 50
         },
         {
-          "id": "0_2.outubro.s1.toenails",
-          "en": "Toenails",
-          "gl": "Unllas dos pés",
-          "es": "Uñas de los pies",
+          "id": "0_2.xaneiro.s2.chomp",
+          "en": "Chomp",
+          "gl": "Mastigar",
+          "es": "Masticar",
           "tprAction": {
-            "gl": "Contar as unllas dos pés",
-            "es": "Contar las uñas de los pies"
+            "gl": "Mover a boca coma unha vaca comendo herba",
+            "es": "Mover la boca como una vaca comiendo hierba"
+          },
+          "category": "verb",
+          "lamina": "pal_chomp",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 51
+        },
+        {
+          "id": "0_2.xuno.s1.salty-air",
+          "en": "Salty air",
+          "gl": "Aire do mar",
+          "es": "Aire del mar",
+          "tprAction": {
+            "gl": "Inspirar polo nariz",
+            "es": "Inspirar por la nariz"
           },
           "category": "noun",
-          "lamina": "pal_toenails"
+          "lamina": "pal_salty_air",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 35.16,
+          "nivel": "complementaria",
+          "curriculum_order": 52
+        },
+        {
+          "id": "0_2.febreiro.s4.egg-shaker",
+          "en": "Egg shaker",
+          "gl": "Ovo sonoro",
+          "es": "Huevo sonoro",
+          "tprAction": {
+            "gl": "Axitar o ovo sonoro preto da orella",
+            "es": "Agitar el huevo sonoro cerca de la oreja"
+          },
+          "category": "noun",
+          "lamina": "pal_egg_shaker",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 33.85,
+          "nivel": "complementaria",
+          "curriculum_order": 53
         },
         {
           "id": "0_2.outubro.s1.palm",
@@ -82,7 +148,49 @@
             "es": "Hacer cosquillas en la palma de la mano"
           },
           "category": "noun",
-          "lamina": "pal_palm"
+          "lamina": "pal_palm",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.7,
+          "nivel": "complementaria",
+          "curriculum_order": 54
+        },
+        {
+          "id": "0_2.novembro.s4.rattle-toy",
+          "en": "Rattle toy",
+          "gl": "Xoguete sonoro",
+          "es": "Juguete sonoro",
+          "tprAction": {
+            "gl": "Axitar o xoguete preto da orella",
+            "es": "Agitar el juguete cerca de la oreja"
+          },
+          "category": "noun",
+          "lamina": "pal_rattle_toy",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 27.0,
+          "nivel": "complementaria",
+          "curriculum_order": 55
+        },
+        {
+          "id": "0_2.outubro.s1.forehead",
+          "en": "Forehead",
+          "gl": "Fronte",
+          "es": "Frente",
+          "tprAction": {
+            "gl": "Bicar a fronte do bebé",
+            "es": "Besar la frente del bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_forehead",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.19,
+          "nivel": "complementaria",
+          "curriculum_order": 56
         },
         {
           "id": "0_2.outubro.s1.wrist",
@@ -94,474 +202,31 @@
             "es": "Rodear la muñeca con los dedos"
           },
           "category": "noun",
-          "lamina": "pal_wrist"
+          "lamina": "pal_wrist",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.41,
+          "nivel": "complementaria",
+          "curriculum_order": 57
         },
         {
-          "id": "0_2.outubro.s1.pat-a-cake",
-          "en": "Pat-a-cake",
-          "gl": "Bater palmiñas",
-          "es": "Palmitas",
+          "id": "0_2.novembro.s4.dough",
+          "en": "Dough",
+          "gl": "Masa",
+          "es": "Masa",
           "tprAction": {
-            "gl": "Bater palmiñas co bebé",
-            "es": "Hacer palmitas con el bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_pat_a_cake"
-        },
-        {
-          "id": "0_2.outubro.s1.pinch-softly",
-          "en": "Pinch softly",
-          "gl": "Beliscar amodo",
-          "es": "Pellizcar suave",
-          "tprAction": {
-            "gl": "Beliscar suave a meixela",
-            "es": "Pellizcar suave la mejilla"
-          },
-          "category": "verb",
-          "lamina": "pal_pinch_softly"
-        },
-        {
-          "id": "0_2.outubro.s1.point-to",
-          "en": "Point to",
-          "gl": "Sinalar",
-          "es": "Señalar",
-          "tprAction": {
-            "gl": "Sinalar o nariz do bebé",
-            "es": "Señalar la nariz del bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_point_to"
-        },
-        {
-          "id": "0_2.outubro.s1.tap-lightly",
-          "en": "Tap lightly",
-          "gl": "Tocar lixeiro",
-          "es": "Tocar suave",
-          "tprAction": {
-            "gl": "Tocar lixeiro o xeonllo",
-            "es": "Tocar suave la rodilla"
-          },
-          "category": "verb",
-          "lamina": "pal_tap_lightly"
-        },
-        {
-          "id": "0_2.outubro.s1.kick-legs",
-          "en": "Kick legs",
-          "gl": "Patexar",
-          "es": "Patalear",
-          "tprAction": {
-            "gl": "Mover as pernas do bebé coma en bici",
-            "es": "Mover las piernas del bebé como en bici"
-          },
-          "category": "verb",
-          "lamina": "pal_kick_legs"
-        },
-        {
-          "id": "0_2.outubro.s1.rosy",
-          "en": "Rosy",
-          "gl": "Rosado",
-          "es": "Sonrosado",
-          "tprAction": {
-            "gl": "Tocar as meixelas rosadas",
-            "es": "Tocar las mejillas sonrosadas"
-          },
-          "category": "adjective",
-          "lamina": "pal_rosy"
-        },
-        {
-          "id": "0_2.outubro.s1.tiny-toes",
-          "en": "Tiny toes",
-          "gl": "Dedos pequenos dos pés",
-          "es": "Deditos pequeños",
-          "tprAction": {
-            "gl": "Contar os dedos dos pés",
-            "es": "Contar los deditos de los pies"
-          },
-          "category": "adjective",
-          "lamina": "pal_tiny_toes"
-        },
-        {
-          "id": "0_2.outubro.s1.button-nose",
-          "en": "Button nose",
-          "gl": "Nariz de botón",
-          "es": "Nariz de botón",
-          "tprAction": {
-            "gl": "Premer o nariz coma un botón",
-            "es": "Apretar la nariz como un botón"
-          },
-          "category": "adjective",
-          "lamina": "pal_button_nose"
-        },
-        {
-          "id": "0_2.outubro.s1.chubby-cheeks",
-          "en": "Chubby cheeks",
-          "gl": "Meixelas gordiñas",
-          "es": "Mofletes",
-          "tprAction": {
-            "gl": "Inchar as meixelas e soltar o aire",
-            "es": "Inflar los mofletes y soltar el aire"
-          },
-          "category": "adjective",
-          "lamina": "pal_chubby_cheeks"
-        },
-        {
-          "id": "0_2.outubro.s1.where-s-your-nose",
-          "en": "Where's your nose?",
-          "gl": "Onde está o teu nariz?",
-          "es": "¿Dónde está tu nariz?",
-          "tprAction": {
-            "gl": "Buscar o nariz co dedo",
-            "es": "Buscar la nariz con el dedo"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s1.beep-beep-nose",
-          "en": "Beep beep, nose!",
-          "gl": "Pi pi, nariz!",
-          "es": "¡Pi pi, nariz!",
-          "tprAction": {
-            "gl": "Premer o nariz facendo «pi pi»",
-            "es": "Apretar la nariz haciendo «pi pi»"
-          },
-          "category": "phrase",
-          "lamina": "pal_beep_beep_nose"
-        },
-        {
-          "id": "0_2.outubro.s1.one-two-toes",
-          "en": "One, two, toes",
-          "gl": "Un, dous, dedos dos pés",
-          "es": "Uno, dos, deditos",
-          "tprAction": {
-            "gl": "Contar dous dedos dos pés",
-            "es": "Contar dos deditos de los pies"
-          },
-          "category": "complex",
-          "lamina": "pal_one_two_toes"
-        },
-        {
-          "id": "0_2.outubro.s1.nose-to-nose",
-          "en": "Nose to nose",
-          "gl": "Nariz con nariz",
-          "es": "Nariz con nariz",
-          "tprAction": {
-            "gl": "Tocar nariz con nariz",
-            "es": "Tocar nariz con nariz"
-          },
-          "category": "complex",
-          "lamina": "pal_nose_to_nose"
-        }
-      ]
-    },
-    {
-      "semana": 2,
-      "tema": {
-        "gl": "Caricias",
-        "es": "Caricias"
-      },
-      "palabras": [
-        {
-          "id": "0_2.outubro.s2.massage",
-          "en": "Massage",
-          "gl": "Masaxe",
-          "es": "Masaje",
-          "tprAction": {
-            "gl": "Facer masaxe suave nas pernas",
-            "es": "Dar un masaje suave en las piernas"
+            "gl": "Esmagar a masa coa palma",
+            "es": "Aplastar la masa con la palma"
           },
           "category": "noun",
-          "lamina": "pal_massage"
-        },
-        {
-          "id": "0_2.outubro.s2.baby-oil",
-          "en": "Baby oil",
-          "gl": "Aceite de bebé",
-          "es": "Aceite de bebé",
-          "tprAction": {
-            "gl": "Fregar as mans con aceite",
-            "es": "Frotar las manos con aceite"
-          },
-          "category": "noun",
-          "lamina": "pal_baby_oil"
-        },
-        {
-          "id": "0_2.outubro.s2.belly",
-          "en": "Belly",
-          "gl": "Barriga",
-          "es": "Barriga",
-          "tprAction": {
-            "gl": "Facer círculos na barriga",
-            "es": "Hacer círculos en la barriga"
-          },
-          "category": "noun",
-          "lamina": "pal_belly"
-        },
-        {
-          "id": "0_2.outubro.s2.knee",
-          "en": "Knee",
-          "gl": "Xeonllo",
-          "es": "Rodilla",
-          "tprAction": {
-            "gl": "Tocar o xeonllo e dicir «pum»",
-            "es": "Tocar la rodilla y decir «pum»"
-          },
-          "category": "noun",
-          "lamina": "pal_knee"
-        },
-        {
-          "id": "0_2.outubro.s2.heel",
-          "en": "Heel",
-          "gl": "Talón",
-          "es": "Talón",
-          "tprAction": {
-            "gl": "Coller o talón coa man",
-            "es": "Coger el talón con la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_heel"
-        },
-        {
-          "id": "0_2.outubro.s2.shoulder-blade",
-          "en": "Shoulder blade",
-          "gl": "Omoplata",
-          "es": "Omóplato",
-          "tprAction": {
-            "gl": "Pasar a man polo ombro",
-            "es": "Pasar la mano por el hombro"
-          },
-          "category": "noun",
-          "lamina": "pal_shoulder_blade"
-        },
-        {
-          "id": "0_2.outubro.s2.skin",
-          "en": "Skin",
-          "gl": "Pel",
-          "es": "Piel",
-          "tprAction": {
-            "gl": "Acariñar a pel do brazo",
-            "es": "Acariciar la piel del brazo"
-          },
-          "category": "noun",
-          "lamina": "pal_skin"
-        },
-        {
-          "id": "0_2.outubro.s2.caress",
-          "en": "Caress",
-          "gl": "Acariñar",
-          "es": "Acariciar",
-          "tprAction": {
-            "gl": "Pasar a man moi amodo polo brazo",
-            "es": "Pasar la mano muy despacio por el brazo"
-          },
-          "category": "verb",
-          "lamina": "pal_caress"
-        },
-        {
-          "id": "0_2.outubro.s2.pat-softly",
-          "en": "Pat softly",
-          "gl": "Palmear suave",
-          "es": "Dar palmaditas suaves",
-          "tprAction": {
-            "gl": "Palmear as costas suavemente",
-            "es": "Dar palmaditas en la espalda suavemente"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.outubro.s2.blow-a-raspberry",
-          "en": "Blow a raspberry",
-          "gl": "Facer pedorretas",
-          "es": "Hacer pedorretas",
-          "tprAction": {
-            "gl": "Facer unha pedorreta na barriga",
-            "es": "Hacer una pedorreta en la barriga"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.outubro.s2.massage-feet",
-          "en": "Massage feet",
-          "gl": "Dar masaxe nos pés",
-          "es": "Masajear los pies",
-          "tprAction": {
-            "gl": "Premer suave a planta dos pés",
-            "es": "Presionar suave la planta de los pies"
-          },
-          "category": "verb",
-          "lamina": "pal_massage_feet"
-        },
-        {
-          "id": "0_2.outubro.s2.draw-circles",
-          "en": "Draw circles",
-          "gl": "Debuxar círculos",
-          "es": "Dibujar círculos",
-          "tprAction": {
-            "gl": "Debuxar círculos co dedo nas costas",
-            "es": "Dibujar círculos con el dedo en la espalda"
-          },
-          "category": "verb",
-          "lamina": "pal_draw_circles"
-        },
-        {
-          "id": "0_2.outubro.s2.silky",
-          "en": "Silky",
-          "gl": "Sedoso",
-          "es": "Sedoso",
-          "tprAction": {
-            "gl": "Pasar un pano de seda pola man",
-            "es": "Pasar un pañuelo de seda por la mano"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.outubro.s2.tender",
-          "en": "Tender",
-          "gl": "Tenro",
-          "es": "Tierno",
-          "tprAction": {
-            "gl": "Bicar a man con tenrura",
-            "es": "Besar la mano con ternura"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.outubro.s2.smooth-skin",
-          "en": "Smooth skin",
-          "gl": "Pel suave",
-          "es": "Piel suave",
-          "tprAction": {
-            "gl": "Acariñar a meixela co dorso da man",
-            "es": "Acariciar la mejilla con el dorso de la mano"
-          },
-          "category": "adjective",
-          "lamina": "pal_smooth_skin"
-        },
-        {
-          "id": "0_2.outubro.s2.warm-hands",
-          "en": "Warm hands",
-          "gl": "Mans quentes",
-          "es": "Manos calientes",
-          "tprAction": {
-            "gl": "Fregar as mans e pousalas na barriga",
-            "es": "Frotar las manos y posarlas en la barriga"
-          },
-          "category": "adjective",
-          "lamina": "pal_warm_hands"
-        },
-        {
-          "id": "0_2.outubro.s2.does-that-tickle",
-          "en": "Does that tickle?",
-          "gl": "Fai cóxegas?",
-          "es": "¿Hace cosquillas?",
-          "tprAction": {
-            "gl": "Facer cóxegas amodo e parar",
-            "es": "Hacer cosquillas despacio y parar"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s2.round-and-round-the-garden",
-          "en": "Round and round the garden",
-          "gl": "Arredor do xardín",
-          "es": "Alrededor del jardín",
-          "tprAction": {
-            "gl": "Debuxar círculos na palma",
-            "es": "Dibujar círculos en la palma"
-          },
-          "category": "phrase",
-          "lamina": "pal_round_and_round_the_garden"
-        },
-        {
-          "id": "0_2.outubro.s2.this-little-piggy",
-          "en": "This little piggy",
-          "gl": "Este porquiño",
-          "es": "Este cerdito",
-          "tprAction": {
-            "gl": "Coller un dedo do pé tras outro",
-            "es": "Coger un dedo del pie tras otro"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s2.head-to-toes",
-          "en": "Head to toes",
-          "gl": "Da cabeza aos pés",
-          "es": "De la cabeza a los pies",
-          "tprAction": {
-            "gl": "Acariñar dende a cabeza ata os pés",
-            "es": "Acariciar desde la cabeza hasta los pies"
-          },
-          "category": "complex",
-          "lamina": "pal_head_to_toes"
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Espello, espelliño",
-        "es": "Espejo, espejito"
-      },
-      "palabras": [
-        {
-          "id": "0_2.outubro.s3.reflection",
-          "en": "Reflection",
-          "gl": "Reflexo",
-          "es": "Reflejo",
-          "tprAction": {
-            "gl": "Sinalar o bebé no espello",
-            "es": "Señalar al bebé en el espejo"
-          },
-          "category": "noun",
-          "lamina": "pal_reflection"
-        },
-        {
-          "id": "0_2.outubro.s3.hairbrush",
-          "en": "Hairbrush",
-          "gl": "Cepillo do pelo",
-          "es": "Cepillo del pelo",
-          "tprAction": {
-            "gl": "Pasar o cepillo amodo polo pelo",
-            "es": "Pasar el cepillo despacio por el pelo"
-          },
-          "category": "noun",
-          "lamina": "pal_hairbrush"
-        },
-        {
-          "id": "0_2.outubro.s3.bonnet",
-          "en": "Bonnet",
-          "gl": "Gorriño",
-          "es": "Gorrito",
-          "tprAction": {
-            "gl": "Poñer e quitar un gorriño ante o espello",
-            "es": "Poner y quitar un gorrito ante el espejo"
-          },
-          "category": "noun",
-          "lamina": "pal_bonnet"
-        },
-        {
-          "id": "0_2.outubro.s3.muslin-cloth",
-          "en": "Muslin cloth",
-          "gl": "Muselina",
-          "es": "Muselina",
-          "tprAction": {
-            "gl": "Tapar a cara cunha muselina e descubrila",
-            "es": "Tapar la cara con una muselina y descubrirla"
-          },
-          "category": "noun",
-          "lamina": "pal_muslin_cloth"
-        },
-        {
-          "id": "0_2.outubro.s3.hands-and-feet",
-          "en": "Hands and feet",
-          "gl": "Mans e pés",
-          "es": "Manos y pies",
-          "tprAction": {
-            "gl": "Amosar as mans e despois os pés",
-            "es": "Enseñar las manos y luego los pies"
-          },
-          "category": "noun",
-          "lamina": "pal_hands_and_feet"
+          "lamina": "pal_dough",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 12.5,
+          "nivel": "complementaria",
+          "curriculum_order": 58
         },
         {
           "id": "0_2.outubro.s3.fingertip",
@@ -573,173 +238,390 @@
             "es": "Tocar la punta del dedo del bebé"
           },
           "category": "noun",
-          "lamina": "pal_fingertip"
+          "lamina": "pal_fingertip",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 59
+        }
+      ]
+    },
+    {
+      "semana": 2,
+      "tema": {
+        "gl": "Caricias",
+        "es": "Caricias"
+      },
+      "palabras": [
+        {
+          "id": "3_4.decembro.s4.pop",
+          "en": "Pop",
+          "gl": "Estourar",
+          "es": "Explotar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Xuntar as mans de golpe: pum!",
+            "es": "Juntar las manos de golpe: ¡pum!"
+          },
+          "lamina": "pal_pop",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 52.71,
+          "nivel": "prioritaria",
+          "curriculum_order": 60
         },
         {
-          "id": "0_2.outubro.s3.tummy-time",
-          "en": "Tummy time",
-          "gl": "Tempo boca abaixo",
-          "es": "Tiempo boca abajo",
+          "id": "0_2.febreiro.s4.rhythm",
+          "en": "Rhythm",
+          "gl": "Ritmo",
+          "es": "Ritmo",
           "tprAction": {
-            "gl": "Poñer o bebé boca abaixo na alfombra",
-            "es": "Poner al bebé boca abajo en la alfombra"
+            "gl": "Bater nas pernas ao ritmo",
+            "es": "Golpear en las piernas al ritmo"
           },
           "category": "noun",
-          "lamina": "pal_tummy_time"
+          "lamina": "pal_rhythm",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 45.76,
+          "nivel": "frecuente",
+          "curriculum_order": 61
         },
         {
-          "id": "0_2.outubro.s3.make-faces",
-          "en": "Make faces",
-          "gl": "Facer carantoñas",
-          "es": "Hacer muecas",
+          "id": "3_4.xaneiro.s2.drip",
+          "en": "Drip",
+          "gl": "Pingar",
+          "es": "Gotear",
+          "category": "verb",
           "tprAction": {
-            "gl": "Facer caras divertidas no espello",
-            "es": "Hacer caras divertidas en el espejo"
+            "gl": "Tocar o chan cos dedos: pin, pin, pin",
+            "es": "Tocar el suelo con los dedos: plin, plin, plin"
+          },
+          "lamina": "pal_drip",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 35.47,
+          "nivel": "complementaria",
+          "curriculum_order": 62
+        },
+        {
+          "id": "0_2.setembro.s3.giggle",
+          "en": "Giggle",
+          "gl": "Risiña",
+          "es": "Risita",
+          "tprAction": {
+            "gl": "Facer unha risiña ao bebé",
+            "es": "Hacer una risita al bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_giggle",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 63
+        },
+        {
+          "id": "0_2.outubro.s2.skin",
+          "en": "Skin",
+          "gl": "Pel",
+          "es": "Piel",
+          "tprAction": {
+            "gl": "Acariñar a pel do brazo",
+            "es": "Acariciar la piel del brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_skin",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 29.54,
+          "nivel": "complementaria",
+          "curriculum_order": 64
+        },
+        {
+          "id": "0_2.outubro.s2.shoulder-blade",
+          "en": "Shoulder blade",
+          "gl": "Omoplata",
+          "es": "Omóplato",
+          "tprAction": {
+            "gl": "Pasar a man polo ombro",
+            "es": "Pasar la mano por el hombro"
+          },
+          "category": "noun",
+          "lamina": "pal_shoulder_blade",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 28.92,
+          "nivel": "complementaria",
+          "curriculum_order": 65
+        },
+        {
+          "id": "0_2.outubro.s2.heel",
+          "en": "Heel",
+          "gl": "Talón",
+          "es": "Talón",
+          "tprAction": {
+            "gl": "Coller o talón coa man",
+            "es": "Coger el talón con la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_heel",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 19.01,
+          "nivel": "complementaria",
+          "curriculum_order": 66
+        },
+        {
+          "id": "0_2.outubro.s2.massage",
+          "en": "Massage",
+          "gl": "Masaxe",
+          "es": "Masaje",
+          "tprAction": {
+            "gl": "Facer masaxe suave nas pernas",
+            "es": "Dar un masaje suave en las piernas"
+          },
+          "category": "noun",
+          "lamina": "pal_massage",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.02,
+          "nivel": "complementaria",
+          "curriculum_order": 67
+        },
+        {
+          "id": "0_2.xaneiro.s4.lullaby",
+          "en": "Lullaby",
+          "gl": "Canción de berce",
+          "es": "Nana",
+          "tprAction": {
+            "gl": "Cantar unha nana baixiño",
+            "es": "Cantar una nana bajito"
+          },
+          "category": "noun",
+          "lamina": "pal_lullaby",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 68
+        },
+        {
+          "id": "0_2.outubro.s2.massage-feet",
+          "en": "Massage feet",
+          "gl": "Dar masaxe nos pés",
+          "es": "Masajear los pies",
+          "tprAction": {
+            "gl": "Premer suave a planta dos pés",
+            "es": "Presionar suave la planta de los pies"
           },
           "category": "verb",
-          "lamina": "pal_make_faces"
+          "lamina": "pal_massage_feet",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 21.82,
+          "nivel": "complementaria",
+          "curriculum_order": 69
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Espello, espelliño",
+        "es": "Espejo, espejito"
+      },
+      "palabras": [
+        {
+          "id": "0_2.marzo.s1.colour-card",
+          "en": "Colour card",
+          "gl": "Tarxeta de cor",
+          "es": "Tarjeta de color",
+          "tprAction": {
+            "gl": "Amosar unha tarxeta de cor",
+            "es": "Enseñar una tarjeta de color"
+          },
+          "category": "noun",
+          "lamina": "pal_colour_card",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 46.06,
+          "nivel": "frecuente",
+          "curriculum_order": 70
         },
         {
-          "id": "0_2.outubro.s3.copy",
-          "en": "Copy",
-          "gl": "Imitar",
-          "es": "Imitar",
+          "id": "0_2.setembro.s3.smile-face",
+          "en": "Smiley face",
+          "gl": "Cara sorrinte",
+          "es": "Cara sonriente",
           "tprAction": {
-            "gl": "Repetir o xesto que fai o bebé",
-            "es": "Repetir el gesto que hace el bebé"
+            "gl": "Debuxar un sorriso no aire",
+            "es": "Dibujar una sonrisa en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_smiley_face",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 45.35,
+          "nivel": "frecuente",
+          "curriculum_order": 71
+        },
+        {
+          "id": "0_2.xaneiro.s3.tweet",
+          "en": "Tweet",
+          "gl": "Chiar",
+          "es": "Piar",
+          "tprAction": {
+            "gl": "Facer «pío pío» baixiño",
+            "es": "Hacer «pío pío» bajito"
           },
           "category": "verb",
-          "lamina": "pal_copy"
+          "lamina": "pal_tweet",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 28.66,
+          "nivel": "complementaria",
+          "curriculum_order": 72
         },
         {
-          "id": "0_2.outubro.s3.stick-out",
-          "en": "Stick out your tongue",
-          "gl": "Sacar a lingua",
-          "es": "Sacar la lengua",
-          "tprAction": {
-            "gl": "Sacar a lingua e agardar a copia",
-            "es": "Sacar la lengua y esperar la copia"
-          },
+          "id": "3_4.marzo.s4.bang",
+          "en": "Bang",
+          "gl": "Bater",
+          "es": "Golpear",
           "category": "verb",
-          "lamina": "pal_stick_out_your_tongue"
+          "tprAction": {
+            "gl": "Bater nas pernas coas palmas: pum, pum",
+            "es": "Golpear las piernas con las palmas: pum, pum"
+          },
+          "lamina": "pal_bang",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 25.41,
+          "nivel": "complementaria",
+          "curriculum_order": 73
         },
         {
-          "id": "0_2.outubro.s3.pull-faces",
-          "en": "Pull faces",
-          "gl": "Poñer caretas",
-          "es": "Poner caras",
+          "id": "0_2.xuno.s4.farewell-song",
+          "en": "Farewell song",
+          "gl": "Canción de despedida",
+          "es": "Canción de despedida",
           "tprAction": {
-            "gl": "Abrir moito a boca e os ollos",
-            "es": "Abrir mucho la boca y los ojos"
+            "gl": "Cantar e acenar a todos",
+            "es": "Cantar y saludar a todos"
           },
-          "category": "verb",
-          "lamina": "pal_pull_faces"
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 35.39,
+          "nivel": "complementaria",
+          "curriculum_order": 74
         },
         {
-          "id": "0_2.outubro.s3.lift-head",
-          "en": "Lift head",
-          "gl": "Levantar a cabeza",
-          "es": "Levantar la cabeza",
+          "id": "0_2.febreiro.s4.nursery-rhyme",
+          "en": "Nursery rhyme",
+          "gl": "Cantiga infantil",
+          "es": "Canción infantil",
           "tprAction": {
-            "gl": "Animar o bebé a erguer a cabeza boca abaixo",
-            "es": "Animar al bebé a levantar la cabeza boca abajo"
+            "gl": "Cantar unha cantiga infantil",
+            "es": "Cantar una canción infantil"
           },
-          "category": "verb",
-          "lamina": "pal_lift_head"
+          "category": "noun",
+          "lamina": "pal_nursery_rhyme",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 18.88,
+          "nivel": "complementaria",
+          "curriculum_order": 75
         },
         {
-          "id": "0_2.outubro.s3.silly-face",
-          "en": "Silly face",
-          "gl": "Cara divertida",
-          "es": "Cara graciosa",
+          "id": "0_2.outubro.s3.muslin-cloth",
+          "en": "Muslin cloth",
+          "gl": "Muselina",
+          "es": "Muselina",
           "tprAction": {
-            "gl": "Poñer unha cara graciosa",
-            "es": "Poner una cara graciosa"
+            "gl": "Tapar a cara cunha muselina e descubrila",
+            "es": "Tapar la cara con una muselina y descubrirla"
           },
-          "category": "adjective",
-          "lamina": "pal_silly_face"
+          "category": "noun",
+          "lamina": "pal_muslin_cloth",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 16.9,
+          "nivel": "complementaria",
+          "curriculum_order": 76
         },
         {
-          "id": "0_2.outubro.s3.wide-eyed",
-          "en": "Wide-eyed",
-          "gl": "Cos ollos abertos",
-          "es": "Con los ojos abiertos",
+          "id": "0_2.outubro.s3.reflection",
+          "en": "Reflection",
+          "gl": "Reflexo",
+          "es": "Reflejo",
           "tprAction": {
-            "gl": "Abrir moito os ollos sorprendidos",
-            "es": "Abrir mucho los ojos sorprendidos"
+            "gl": "Sinalar o bebé no espello",
+            "es": "Señalar al bebé en el espejo"
           },
-          "category": "adjective",
-          "lamina": "pal_wide_eyed"
+          "category": "noun",
+          "lamina": "pal_reflection",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 13.49,
+          "nivel": "complementaria",
+          "curriculum_order": 77
         },
         {
-          "id": "0_2.outubro.s3.mirror-bright",
-          "en": "Clean and shiny",
-          "gl": "Limpo e brillante",
-          "es": "Limpio y brillante",
+          "id": "0_2.outubro.s3.hairbrush",
+          "en": "Hairbrush",
+          "gl": "Cepillo do pelo",
+          "es": "Cepillo del pelo",
           "tprAction": {
-            "gl": "Facer brillar o espello co pano",
-            "es": "Hacer brillar el espejo con el paño"
+            "gl": "Pasar o cepillo amodo polo pelo",
+            "es": "Pasar el cepillo despacio por el pelo"
           },
-          "category": "adjective",
-          "lamina": "pal_clean_and_shiny"
+          "category": "noun",
+          "lamina": "pal_hairbrush",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 78
         },
         {
-          "id": "0_2.outubro.s3.upright",
-          "en": "Upright",
-          "gl": "Dereito",
-          "es": "Derecho",
+          "id": "0_2.outubro.s3.bonnet",
+          "en": "Bonnet",
+          "gl": "Gorriño",
+          "es": "Gorrito",
           "tprAction": {
-            "gl": "Sentar o bebé dereito",
-            "es": "Sentar al bebé derecho"
+            "gl": "Poñer e quitar un gorriño ante o espello",
+            "es": "Poner y quitar un gorrito ante el espejo"
           },
-          "category": "adjective",
-          "lamina": "pal_upright"
-        },
-        {
-          "id": "0_2.outubro.s3.who-s-in-the-mirror",
-          "en": "Who's in the mirror?",
-          "gl": "Quen está no espello?",
-          "es": "¿Quién está en el espejo?",
-          "tprAction": {
-            "gl": "Sinalar o espello e agardar",
-            "es": "Señalar el espejo y esperar"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s3.it-s-you",
-          "en": "It's you!",
-          "gl": "Es ti!",
-          "es": "¡Eres tú!",
-          "tprAction": {
-            "gl": "Tocar o peito do bebé",
-            "es": "Tocar el pecho del bebé"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s3.peekaboo-i-see-you",
-          "en": "Peekaboo, I see you!",
-          "gl": "Cucú, xa te vexo!",
-          "es": "¡Cucú, ya te veo!",
-          "tprAction": {
-            "gl": "Tapar a cara e descubrila",
-            "es": "Tapar la cara y descubrirla"
-          },
-          "category": "phrase",
-          "lamina": "pal_peekaboo_i_see_you"
-        },
-        {
-          "id": "0_2.outubro.s3.behind-my-hands",
-          "en": "Behind my hands",
-          "gl": "Detrás das miñas mans",
-          "es": "Detrás de mis manos",
-          "tprAction": {
-            "gl": "Esconderse detrás das mans",
-            "es": "Esconderse detrás de las manos"
-          },
-          "category": "complex",
-          "lamina": "pal_behind_my_hands"
+          "category": "noun",
+          "lamina": "pal_bonnet",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 79
         }
       ]
     },
@@ -751,15 +633,58 @@
       },
       "palabras": [
         {
-          "id": "0_2.outubro.s4.bottom",
-          "en": "Bottom",
-          "gl": "Cu",
-          "es": "Culito",
+          "id": "3_4.maio.s1.tap",
+          "en": "Tap",
+          "gl": "Billa",
+          "es": "Grifo",
+          "category": "noun",
           "tprAction": {
-            "gl": "Palmear suave o culiño",
-            "es": "Dar palmaditas suaves en el culito"
+            "gl": "Abrir e pechar unha billa imaxinaria",
+            "es": "Abrir y cerrar un grifo imaginario"
           },
-          "category": "noun"
+          "lamina": "pal_tap",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 55.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 80
+        },
+        {
+          "id": "0_2.marzo.s1.blue-cup",
+          "en": "Blue cup",
+          "gl": "Vaso azul",
+          "es": "Vaso azul",
+          "tprAction": {
+            "gl": "Amosar o vaso azul",
+            "es": "Enseñar el vaso azul"
+          },
+          "category": "noun",
+          "lamina": "pal_blue_cup",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 64.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 81
+        },
+        {
+          "id": "0_2.febreiro.s3.pop-up-toy",
+          "en": "Pop-up toy",
+          "gl": "Xoguete sorpresa",
+          "es": "Juguete sorpresa",
+          "tprAction": {
+            "gl": "Premer o botón e ver saír o xoguete",
+            "es": "Pulsar el botón y ver salir el juguete"
+          },
+          "category": "noun",
+          "lamina": "pal_pop_up_toy",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "spatial_logic",
+          "importancia": 60.41,
+          "nivel": "prioritaria",
+          "curriculum_order": 82
         },
         {
           "id": "0_2.outubro.s4.leg",
@@ -771,19 +696,67 @@
             "es": "Estirar una pierna y luego la otra"
           },
           "category": "noun",
-          "lamina": "pal_leg"
+          "lamina": "pal_leg",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 53.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 83
         },
         {
-          "id": "0_2.outubro.s4.foot",
-          "en": "Foot",
-          "gl": "Pé",
-          "es": "Pie",
+          "id": "0_2.abril.s3.tall-and-green",
+          "en": "Tall and green",
+          "gl": "Alto e verde",
+          "es": "Alto y verde",
           "tprAction": {
-            "gl": "Coller un pé coa man",
-            "es": "Coger un pie con la mano"
+            "gl": "Estirar o brazo coma un talo",
+            "es": "Estirar el brazo como un tallo"
           },
-          "category": "noun",
-          "lamina": "pal_foot"
+          "category": "adjective",
+          "lamina": "pal_tall_and_green",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 59.28,
+          "nivel": "prioritaria",
+          "curriculum_order": 84
+        },
+        {
+          "id": "0_2.marzo.s1.sky-blue",
+          "en": "Sky blue",
+          "gl": "Azul ceo",
+          "es": "Azul cielo",
+          "tprAction": {
+            "gl": "Sinalar o ceo azul",
+            "es": "Señalar el cielo azul"
+          },
+          "category": "adjective",
+          "lamina": "pal_sky_blue",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 52.23,
+          "nivel": "prioritaria",
+          "curriculum_order": 85
+        },
+        {
+          "id": "0_2.marzo.s1.sunny-yellow",
+          "en": "Sunny yellow",
+          "gl": "Amarelo sol",
+          "es": "Amarillo sol",
+          "tprAction": {
+            "gl": "Abrir as mans coma o sol",
+            "es": "Abrir las manos como el sol"
+          },
+          "category": "adjective",
+          "lamina": "pal_sunny_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 52.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 86
         },
         {
           "id": "0_2.outubro.s4.big-toe",
@@ -795,19 +768,67 @@
             "es": "Mover el dedo gordo del pie"
           },
           "category": "noun",
-          "lamina": "pal_big_toe"
+          "lamina": "pal_big_toe",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 46.6,
+          "nivel": "frecuente",
+          "curriculum_order": 87
         },
         {
-          "id": "0_2.outubro.s4.little-finger",
-          "en": "Little finger",
-          "gl": "Dedo meniñeiro",
-          "es": "Meñique",
+          "id": "0_2.decembro.s4.rock-and-sing",
+          "en": "Rock and sing",
+          "gl": "Randear e cantar",
+          "es": "Mecer y cantar",
           "tprAction": {
-            "gl": "Enganchar o dedo meniñeiro",
-            "es": "Enganchar el meñique"
+            "gl": "Randear o bebé cantando",
+            "es": "Mecer al bebé cantando"
+          },
+          "category": "verb",
+          "lamina": "pal_rock_and_sing",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 51.1,
+          "nivel": "frecuente",
+          "curriculum_order": 88
+        },
+        {
+          "id": "0_2.xaneiro.s4.hush",
+          "en": "Hush",
+          "gl": "Silencio",
+          "es": "Silencio",
+          "tprAction": {
+            "gl": "Poñer o dedo nos beizos",
+            "es": "Poner el dedo en los labios"
           },
           "category": "noun",
-          "lamina": "pal_little_finger"
+          "lamina": "pal_hush",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 33.83,
+          "nivel": "complementaria",
+          "curriculum_order": 89
+        },
+        {
+          "id": "0_2.xaneiro.s2.neigh",
+          "en": "Neigh",
+          "gl": "Rinchar",
+          "es": "Relinchar",
+          "tprAction": {
+            "gl": "Facer «hiii» e galopar sentados",
+            "es": "Hacer «hiii» y galopar sentados"
+          },
+          "category": "verb",
+          "lamina": "pal_neigh",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 90
         },
         {
           "id": "0_2.outubro.s4.tooth",
@@ -819,170 +840,49 @@
             "es": "Señalar el primer diente"
           },
           "category": "noun",
-          "lamina": "pal_tooth"
+          "lamina": "pal_tooth",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.09,
+          "nivel": "complementaria",
+          "curriculum_order": 91
         },
         {
-          "id": "0_2.outubro.s4.gums",
-          "en": "Gums",
-          "gl": "Enxivas",
-          "es": "Encías",
+          "id": "0_2.febreiro.s4.shaker",
+          "en": "Shaker",
+          "gl": "Axóuxere",
+          "es": "Sonajero",
           "tprAction": {
-            "gl": "Masaxear as enxivas cun mordedor",
-            "es": "Masajear las encías con un mordedor"
+            "gl": "Axitar o axóuxere ao ritmo",
+            "es": "Agitar el sonajero al ritmo"
           },
           "category": "noun",
-          "lamina": "pal_gums"
+          "lamina": "pal_shaker",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 18.64,
+          "nivel": "complementaria",
+          "curriculum_order": 92
         },
         {
-          "id": "0_2.outubro.s4.grasp",
-          "en": "Grasp",
-          "gl": "Agarrar",
-          "es": "Agarrar",
+          "id": "0_2.xaneiro.s2.rooster",
+          "en": "Rooster",
+          "gl": "Galo",
+          "es": "Gallo",
           "tprAction": {
-            "gl": "Deixar que o bebé agarre o dedo",
-            "es": "Dejar que el bebé agarre el dedo"
+            "gl": "Estirar o pescozo e cantar",
+            "es": "Estirar el cuello y cantar"
           },
-          "category": "verb",
-          "lamina": "pal_grasp"
-        },
-        {
-          "id": "0_2.outubro.s4.let-go",
-          "en": "Let go",
-          "gl": "Soltar",
-          "es": "Soltar",
-          "tprAction": {
-            "gl": "Abrir a man e soltar o xoguete",
-            "es": "Abrir la mano y soltar el juguete"
-          },
-          "category": "verb",
-          "lamina": "pal_let_go"
-        },
-        {
-          "id": "0_2.outubro.s4.bounce-on-knee",
-          "en": "Bounce on knee",
-          "gl": "Brincar no xeonllo",
-          "es": "Saltar en la rodilla",
-          "tprAction": {
-            "gl": "Brincar o bebé no xeonllo",
-            "es": "Hacer botar al bebé en la rodilla"
-          },
-          "category": "verb",
-          "lamina": "pal_bounce_on_knee"
-        },
-        {
-          "id": "0_2.outubro.s4.roll-over",
-          "en": "Roll over",
-          "gl": "Dar a volta",
-          "es": "Darse la vuelta",
-          "tprAction": {
-            "gl": "Axudar a xirar de costas a barriga",
-            "es": "Ayudar a girar de espaldas a barriga"
-          },
-          "category": "verb",
-          "lamina": "pal_roll_over"
-        },
-        {
-          "id": "0_2.outubro.s4.teethe",
-          "en": "Teethe",
-          "gl": "Botar os dentes",
-          "es": "Echar los dientes",
-          "tprAction": {
-            "gl": "Dar o mordedor ao bebé",
-            "es": "Dar el mordedor al bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_teethe"
-        },
-        {
-          "id": "0_2.outubro.s4.wiggly",
-          "en": "Wiggly",
-          "gl": "Inquedo",
-          "es": "Inquieto",
-          "tprAction": {
-            "gl": "Menear todo o corpo",
-            "es": "Mover todo el cuerpo"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.outubro.s4.ticklish-feet",
-          "en": "Ticklish feet",
-          "gl": "Pés con cóxegas",
-          "es": "Pies cosquillosos",
-          "tprAction": {
-            "gl": "Facer cóxegas nos pés",
-            "es": "Hacer cosquillas en los pies"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.outubro.s4.growing",
-          "en": "Growing",
-          "gl": "Medrando",
-          "es": "Creciendo",
-          "tprAction": {
-            "gl": "Estirar os brazos cara arriba",
-            "es": "Estirar los brazos hacia arriba"
-          },
-          "category": "adjective",
-          "lamina": "pal_growing"
-        },
-        {
-          "id": "0_2.outubro.s4.strong-legs",
-          "en": "Strong legs",
-          "gl": "Pernas fortes",
-          "es": "Piernas fuertes",
-          "tprAction": {
-            "gl": "Empurrar as mans co pé",
-            "es": "Empujar las manos con el pie"
-          },
-          "category": "adjective",
-          "lamina": "pal_strong_legs"
-        },
-        {
-          "id": "0_2.outubro.s4.my-turn-your-turn",
-          "en": "My turn, your turn",
-          "gl": "A miña vez, a túa vez",
-          "es": "Mi turno, tu turno",
-          "tprAction": {
-            "gl": "Tocar o propio nariz e o do bebé",
-            "es": "Tocar la propia nariz y la del bebé"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s4.how-big-is-baby",
-          "en": "How big is baby?",
-          "gl": "Canto medra o bebé?",
-          "es": "¿Cuánto crece el bebé?",
-          "tprAction": {
-            "gl": "Abrir os brazos moi grandes",
-            "es": "Abrir los brazos muy grandes"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.outubro.s4.so-big",
-          "en": "So big!",
-          "gl": "Moi grande!",
-          "es": "¡Muy grande!",
-          "tprAction": {
-            "gl": "Levantar os brazos ben alto",
-            "es": "Levantar los brazos bien alto"
-          },
-          "category": "phrase",
-          "lamina": "pal_so_big"
-        },
-        {
-          "id": "0_2.outubro.s4.your-hand-in-mine",
-          "en": "Your hand in mine",
-          "gl": "A túa man na miña",
-          "es": "Tu mano en la mía",
-          "tprAction": {
-            "gl": "Coller a man do bebé",
-            "es": "Coger la mano del bebé"
-          },
-          "category": "complex"
+          "category": "noun",
+          "lamina": "pal_rooster",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 93
         }
       ]
     }

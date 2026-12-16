@@ -13,6 +13,58 @@
       },
       "palabras": [
         {
+          "id": "5_6.setembro.s1.shake-on-it",
+          "en": "Shake on it",
+          "gl": "Darse a man",
+          "es": "Estrecharse la mano",
+          "tprAction": {
+            "gl": "Darse a man co compañeiro",
+            "es": "Estrecharse la mano con el compañero"
+          },
+          "category": "verb",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 69.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 421
+        },
+        {
+          "id": "0_2.novembro.s4.hands-in-the-dough",
+          "en": "Hands in the dough",
+          "gl": "As mans na masa",
+          "es": "Las manos en la masa",
+          "tprAction": {
+            "gl": "Meter as mans na masa",
+            "es": "Meter las manos en la masa"
+          },
+          "category": "complex",
+          "lamina": "pal_hands_in_the_dough",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 60.88,
+          "nivel": "prioritaria",
+          "curriculum_order": 422
+        },
+        {
+          "id": "5_6.xaneiro.s4.first-the-hero-was-lost-then-she-found-the-way-home",
+          "en": "First the hero was lost, then she found her way home",
+          "gl": "Primeiro a heroína perdeuse, despois atopou o camiño a casa",
+          "es": "Primero la heroína se perdió, luego encontró el camino a casa",
+          "tprAction": {
+            "gl": "Mirar arredor e logo camiñar",
+            "es": "Mirar alrededor y luego caminar"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 53.5,
+          "nivel": "frecuente",
+          "curriculum_order": 423
+        },
+        {
           "id": "5_6.xaneiro.s1.olive-tree",
           "en": "Olive tree",
           "gl": "Oliveira",
@@ -22,29 +74,13 @@
             "es": "Estirar los brazos como ramas viejas"
           },
           "category": "noun",
-          "lamina": "pal_olive_tree"
-        },
-        {
-          "id": "5_6.xaneiro.s1.symbol",
-          "en": "Symbol",
-          "gl": "Símbolo",
-          "es": "Símbolo",
-          "tprAction": {
-            "gl": "Debuxar un círculo e sinalalo",
-            "es": "Dibujar un círculo y señalarlo"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.xaneiro.s1.history",
-          "en": "History",
-          "gl": "Historia",
-          "es": "Historia",
-          "tprAction": {
-            "gl": "Sinalar cara atrás",
-            "es": "Señalar hacia atrás"
-          },
-          "category": "noun"
+          "lamina": "pal_olive_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 35.78,
+          "nivel": "complementaria",
+          "curriculum_order": 424
         },
         {
           "id": "5_6.xaneiro.s1.old-town",
@@ -56,31 +92,13 @@
             "es": "Caminar por calles estrechas"
           },
           "category": "noun",
-          "lamina": "pal_old_town"
-        },
-        {
-          "id": "5_6.xaneiro.s1.stone-wall",
-          "en": "Stone wall",
-          "gl": "Muro de pedra",
-          "es": "Muro de piedra",
-          "tprAction": {
-            "gl": "Poñer as mans coma un muro",
-            "es": "Poner las manos como un muro"
-          },
-          "category": "noun",
-          "lamina": "pal_stone_wall"
-        },
-        {
-          "id": "5_6.xaneiro.s1.stone-statue",
-          "en": "Stone statue",
-          "gl": "Estatua de pedra",
-          "es": "Estatua de piedra",
-          "tprAction": {
-            "gl": "Quedar quieto coma unha estatua",
-            "es": "Quedarse quieto como una estatua"
-          },
-          "category": "noun",
-          "lamina": "pal_stone_statue"
+          "lamina": "pal_old_town",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.7,
+          "nivel": "complementaria",
+          "curriculum_order": 425
         },
         {
           "id": "5_6.xaneiro.s1.museum",
@@ -92,51 +110,47 @@
             "es": "Caminar despacio mirando"
           },
           "category": "noun",
-          "lamina": "pal_museum"
+          "lamina": "pal_museum",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.1,
+          "nivel": "complementaria",
+          "curriculum_order": 426
         },
         {
-          "id": "5_6.xaneiro.s1.hold-up-one-finger-for-first",
-          "en": "Hold up one finger for first",
-          "gl": "Levantar un dedo para «primeiro»",
-          "es": "Levantar un dedo para «primero»",
+          "id": "5_6.xaneiro.s1.symbol",
+          "en": "Symbol",
+          "gl": "Símbolo",
+          "es": "Símbolo",
           "tprAction": {
-            "gl": "Levantar un dedo",
-            "es": "Levantar un dedo"
+            "gl": "Debuxar un círculo e sinalalo",
+            "es": "Dibujar un círculo y señalarlo"
           },
-          "category": "verb"
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 22.3,
+          "nivel": "complementaria",
+          "curriculum_order": 427
         },
         {
-          "id": "5_6.xaneiro.s1.visit",
-          "en": "Visit",
-          "gl": "Visitar",
-          "es": "Visitar",
+          "id": "5_6.febreiro.s3.chorus",
+          "en": "Chorus",
+          "gl": "Retrouso",
+          "es": "Estribillo",
           "tprAction": {
-            "gl": "Camiñar e mirar arredor",
-            "es": "Caminar y mirar alrededor"
+            "gl": "Cantar todos á vez",
+            "es": "Cantar todos a la vez"
           },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.xaneiro.s1.remember-the-past",
-          "en": "Remember the past",
-          "gl": "Lembrar o pasado",
-          "es": "Recordar el pasado",
-          "tprAction": {
-            "gl": "Sinalar atrás",
-            "es": "Señalar atrás"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.xaneiro.s1.tell-in-order",
-          "en": "Tell in order",
-          "gl": "Contar en orde",
-          "es": "Contar en orden",
-          "tprAction": {
-            "gl": "Levantar un, dous, tres dedos",
-            "es": "Levantar uno, dos, tres dedos"
-          },
-          "category": "verb"
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 428
         },
         {
           "id": "5_6.xaneiro.s1.imagine-long-ago",
@@ -147,18 +161,82 @@
             "gl": "Pechar os ollos e pensar",
             "es": "Cerrar los ojos y pensar"
           },
-          "category": "verb"
+          "category": "verb",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 49.48,
+          "nivel": "complementaria",
+          "curriculum_order": 429
         },
         {
-          "id": "5_6.xaneiro.s1.historic",
-          "en": "Historic",
-          "gl": "Histórico",
-          "es": "Histórico",
+          "id": "5_6.xaneiro.s1.visit",
+          "en": "Visit",
+          "gl": "Visitar",
+          "es": "Visitar",
           "tprAction": {
-            "gl": "Tocar unha pedra vella",
-            "es": "Tocar una piedra vieja"
+            "gl": "Camiñar e mirar arredor",
+            "es": "Caminar y mirar alrededor"
           },
-          "category": "adjective"
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 30.45,
+          "nivel": "complementaria",
+          "curriculum_order": 430
+        },
+        {
+          "id": "5_6.xaneiro.s1.remember-the-past",
+          "en": "Remember the past",
+          "gl": "Lembrar o pasado",
+          "es": "Recordar el pasado",
+          "tprAction": {
+            "gl": "Sinalar atrás",
+            "es": "Señalar atrás"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.24,
+          "nivel": "complementaria",
+          "curriculum_order": 431
+        },
+        {
+          "id": "5_6.febreiro.s3.conduct",
+          "en": "Conduct",
+          "gl": "Dirixir a música",
+          "es": "Dirigir la música",
+          "tprAction": {
+            "gl": "Mover a batuta ao ritmo",
+            "es": "Mover la batuta al ritmo"
+          },
+          "category": "verb",
+          "lamina": "pal_conduct",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.77,
+          "nivel": "complementaria",
+          "curriculum_order": 432
+        },
+        {
+          "id": "5_6.xaneiro.s4.retell",
+          "en": "Retell",
+          "gl": "Volver contar",
+          "es": "Volver a contar",
+          "tprAction": {
+            "gl": "Contar cos dedos",
+            "es": "Contar con los dedos"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 433
         },
         {
           "id": "5_6.xaneiro.s1.very-old",
@@ -170,7 +248,13 @@
             "es": "Caminar despacio y encorvado"
           },
           "category": "adjective",
-          "lamina": "pal_very_old"
+          "lamina": "pal_very_old",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 32.2,
+          "nivel": "complementaria",
+          "curriculum_order": 434
         },
         {
           "id": "5_6.xaneiro.s1.famous",
@@ -181,19 +265,31 @@
             "gl": "Sinalar orgullosos",
             "es": "Señalar orgullosos"
           },
-          "category": "adjective"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 26.01,
+          "nivel": "complementaria",
+          "curriculum_order": 435
         },
         {
-          "id": "5_6.xaneiro.s1.stony",
-          "en": "Stony",
-          "gl": "De pedra",
-          "es": "De piedra",
+          "id": "2_3.novembro.s3.listen-to-the-crunch",
+          "en": "Listen to the crunch",
+          "gl": "Escoita como renxe",
+          "es": "Escucha cómo cruje",
           "tprAction": {
-            "gl": "Bater nunha pedra",
-            "es": "Golpear una piedra"
+            "gl": "Pisar e levar a man á orella",
+            "es": "Pisar y llevar la mano a la oreja"
           },
-          "category": "adjective",
-          "lamina": "pal_stony"
+          "category": "phrase",
+          "lamina": "pal_listen_to_the_crunch",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 46.6,
+          "nivel": "complementaria",
+          "curriculum_order": 436
         },
         {
           "id": "5_6.xaneiro.s1.long-long-ago",
@@ -204,29 +300,30 @@
             "gl": "Sinalar moi atrás",
             "es": "Señalar muy atrás"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 44.39,
+          "nivel": "complementaria",
+          "curriculum_order": 437
         },
         {
-          "id": "5_6.xaneiro.s1.this-tree-is-older-than-our-grandparents",
-          "en": "This tree is older than our grandparents",
-          "gl": "Esta árbore é máis vella ca os nosos avós",
-          "es": "Este árbol es más viejo que nuestros abuelos",
+          "id": "2_3.xuno.s3.look-what-i-found",
+          "en": "Look what I found!",
+          "gl": "Mira o que atopei!",
+          "es": "¡Mira lo que encontré!",
           "tprAction": {
-            "gl": "Sinalar e comparar",
-            "es": "Señalar y comparar"
+            "gl": "Abrir a man co tesouro",
+            "es": "Abrir la mano con el tesoro"
           },
-          "category": "complex"
-        },
-        {
-          "id": "5_6.xaneiro.s1.first-then-finally",
-          "en": "First, then, finally",
-          "gl": "Primeiro, despois, por último",
-          "es": "Primero, luego, por último",
-          "tprAction": {
-            "gl": "Levantar un, dous e tres dedos",
-            "es": "Levantar uno, dos y tres dedos"
-          },
-          "category": "complex"
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 43.91,
+          "nivel": "complementaria",
+          "curriculum_order": 438
         },
         {
           "id": "5_6.xaneiro.s1.what-happened-next",
@@ -237,7 +334,65 @@
             "gl": "Sinalar adiante",
             "es": "Señalar adelante"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 40.24,
+          "nivel": "complementaria",
+          "curriculum_order": 439
+        },
+        {
+          "id": "5_6.decembro.s3.how-many-days-until-the-party",
+          "en": "How many days until the party?",
+          "gl": "Cantos días faltan para a festa?",
+          "es": "¿Cuántos días faltan para la fiesta?",
+          "tprAction": {
+            "gl": "Contar cos dedos",
+            "es": "Contar con los dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 39.69,
+          "nivel": "complementaria",
+          "curriculum_order": 440
+        },
+        {
+          "id": "5_6.xaneiro.s4.how-does-the-story-begin",
+          "en": "How does the story begin?",
+          "gl": "Como comeza a historia?",
+          "es": "¿Cómo empieza la historia?",
+          "tprAction": {
+            "gl": "Levantar un dedo",
+            "es": "Levantar un dedo"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.2,
+          "nivel": "complementaria",
+          "curriculum_order": 441
+        },
+        {
+          "id": "2_3.febreiro.s4.i-m-a-lion",
+          "en": "I'm a lion!",
+          "gl": "Son un león!",
+          "es": "¡Soy un león!",
+          "tprAction": {
+            "gl": "Ruxir e sacudir a melena",
+            "es": "Rugir y sacudir la melena"
+          },
+          "category": "phrase",
+          "lamina": "pal_i_m_a_lion",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 18.97,
+          "nivel": "complementaria",
+          "curriculum_order": 442
         }
       ]
     },
@@ -249,41 +404,39 @@
       },
       "palabras": [
         {
-          "id": "5_6.xaneiro.s2.fishing-village",
-          "en": "Harbour",
-          "gl": "Porto",
-          "es": "Puerto",
+          "id": "5_6.maio.s4.quiet-time",
+          "en": "Quiet time",
+          "gl": "Tempo tranquilo",
+          "es": "Tiempo tranquilo",
           "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: porto.",
-            "es": "Señala o coge lo que nombras: puerto."
+            "gl": "Sentarse en silencio",
+            "es": "Sentarse en silencio"
           },
           "category": "noun",
-          "lamina": "pal_harbour",
-          "volve": "curso_2_3"
+          "lamina": "pal_quiet_time",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 62.89,
+          "nivel": "prioritaria",
+          "curriculum_order": 443
         },
         {
-          "id": "5_6.xaneiro.s2.fortress",
-          "en": "Fortress",
-          "gl": "Fortaleza",
-          "es": "Fortaleza",
+          "id": "5_6.marzo.s1.clap-stamp-clap-stamp-what-comes-next",
+          "en": "Clap, stamp, clap, stamp, what comes next?",
+          "gl": "Palma, pé, palma, pé, que vén agora?",
+          "es": "Palma, pie, palma, pie, ¿qué viene ahora?",
           "tprAction": {
-            "gl": "Poñer os brazos coma murallas",
-            "es": "Poner los brazos como murallas"
+            "gl": "Facer o patrón e parar",
+            "es": "Hacer el patrón y parar"
           },
-          "category": "noun",
-          "lamina": "pal_fortress"
-        },
-        {
-          "id": "5_6.xaneiro.s2.castle-wall",
-          "en": "Castle wall",
-          "gl": "Muralla",
-          "es": "Muralla",
-          "tprAction": {
-            "gl": "Camiñar rozando unha parede",
-            "es": "Caminar rozando una pared"
-          },
-          "category": "noun",
-          "lamina": "pal_castle_wall"
+          "category": "complex",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.91,
+          "nivel": "frecuente",
+          "curriculum_order": 444
         },
         {
           "id": "5_6.xaneiro.s2.sailing-ship",
@@ -295,7 +448,31 @@
             "es": "Balancearse como un barco grande"
           },
           "category": "noun",
-          "lamina": "pal_sailing_ship"
+          "lamina": "pal_sailing_ship",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 24.14,
+          "nivel": "complementaria",
+          "curriculum_order": 445
+        },
+        {
+          "id": "5_6.xaneiro.s2.fortress",
+          "en": "Fortress",
+          "gl": "Fortaleza",
+          "es": "Fortaleza",
+          "tprAction": {
+            "gl": "Poñer os brazos coma murallas",
+            "es": "Poner los brazos como murallas"
+          },
+          "category": "noun",
+          "lamina": "pal_fortress",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 17.69,
+          "nivel": "complementaria",
+          "curriculum_order": 446
         },
         {
           "id": "5_6.xaneiro.s2.canon",
@@ -307,7 +484,13 @@
             "es": "Hacer un tubo con los brazos"
           },
           "category": "noun",
-          "lamina": "pal_cannon"
+          "lamina": "pal_cannon",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 447
         },
         {
           "id": "5_6.xaneiro.s2.cobbles",
@@ -319,43 +502,13 @@
             "es": "Pisar con cuidado"
           },
           "category": "noun",
-          "lamina": "pal_cobbles"
-        },
-        {
-          "id": "5_6.xaneiro.s2.lantern-light",
-          "en": "Lantern light",
-          "gl": "Luz de candil",
-          "es": "Luz de candil",
-          "tprAction": {
-            "gl": "Suxeitar unha luz pequena",
-            "es": "Sostener una luz pequeña"
-          },
-          "category": "noun",
-          "lamina": "pal_lantern_light"
-        },
-        {
-          "id": "5_6.xaneiro.s2.sail-across-the-ocean",
-          "en": "Sail across the ocean",
-          "gl": "Cruzar o océano",
-          "es": "Cruzar el océano",
-          "tprAction": {
-            "gl": "Remar e mirar lonxe",
-            "es": "Remar y mirar lejos"
-          },
-          "category": "verb",
-          "lamina": "pal_sail_across_the_ocean"
-        },
-        {
-          "id": "5_6.xaneiro.s2.defend",
-          "en": "Defend",
-          "gl": "Defender",
-          "es": "Defender",
-          "tprAction": {
-            "gl": "Poñer un escudo imaxinario",
-            "es": "Ponerse un escudo imaginario"
-          },
-          "category": "verb",
-          "lamina": "pal_defend"
+          "lamina": "pal_cobbles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 448
         },
         {
           "id": "5_6.xaneiro.s2.grow-bigger",
@@ -367,55 +520,83 @@
             "es": "Abrir los brazos despacio"
           },
           "category": "verb",
-          "lamina": "pal_grow_bigger"
+          "lamina": "pal_grow_bigger",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 35.03,
+          "nivel": "complementaria",
+          "curriculum_order": 449
         },
         {
-          "id": "5_6.xaneiro.s2.fish-for-a-living",
-          "en": "Fish for a living",
-          "gl": "Vivir da pesca",
-          "es": "Vivir de la pesca",
+          "id": "5_6.maio.s1.talk-it-through",
+          "en": "Talk it through",
+          "gl": "Falalo",
+          "es": "Hablarlo",
           "tprAction": {
-            "gl": "Lanzar a rede",
-            "es": "Lanzar la red"
+            "gl": "Falar cun amigo",
+            "es": "Hablar con un amigo"
           },
           "category": "verb",
-          "lamina": "pal_fish_for_a_living"
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 29.23,
+          "nivel": "complementaria",
+          "curriculum_order": 450
         },
         {
-          "id": "5_6.xaneiro.s2.travel-by-boat",
-          "en": "Travel by boat",
-          "gl": "Viaxar en barco",
-          "es": "Viajar en barco",
+          "id": "5_6.xaneiro.s2.defend",
+          "en": "Defend",
+          "gl": "Defender",
+          "es": "Defender",
           "tprAction": {
-            "gl": "Balancearse sentados",
-            "es": "Balancearse sentados"
+            "gl": "Poñer un escudo imaxinario",
+            "es": "Ponerse un escudo imaginario"
           },
           "category": "verb",
-          "lamina": "pal_travel_by_boat"
+          "lamina": "pal_defend",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.42,
+          "nivel": "complementaria",
+          "curriculum_order": 451
         },
         {
-          "id": "5_6.xaneiro.s2.ancient-town",
-          "en": "Ancient town",
-          "gl": "Vila antiga",
-          "es": "Villa antigua",
+          "id": "5_6.xaneiro.s2.sail-across-the-ocean",
+          "en": "Sail across the ocean",
+          "gl": "Cruzar o océano",
+          "es": "Cruzar el océano",
           "tprAction": {
-            "gl": "Camiñar amodo",
-            "es": "Caminar despacio"
+            "gl": "Remar e mirar lonxe",
+            "es": "Remar y mirar lejos"
           },
-          "category": "adjective",
-          "lamina": "pal_ancient_town"
+          "category": "verb",
+          "lamina": "pal_sail_across_the_ocean",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 21.95,
+          "nivel": "complementaria",
+          "curriculum_order": 452
         },
         {
-          "id": "5_6.xaneiro.s2.tiny-village",
-          "en": "Tiny village",
-          "gl": "Aldea pequena",
-          "es": "Aldea pequeña",
+          "id": "5_6.xaneiro.s2.modern",
+          "en": "Modern",
+          "gl": "Moderno",
+          "es": "Moderno",
           "tprAction": {
-            "gl": "Xuntar as mans",
-            "es": "Juntar las manos"
+            "gl": "Estirarse alto coma un edificio",
+            "es": "Estirarse alto como un edificio"
           },
           "category": "adjective",
-          "lamina": "pal_tiny_village"
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.62,
+          "nivel": "complementaria",
+          "curriculum_order": 453
         },
         {
           "id": "5_6.xaneiro.s2.busy-city",
@@ -427,40 +608,83 @@
             "es": "Moverse rápido"
           },
           "category": "adjective",
-          "lamina": "pal_busy_city"
+          "lamina": "pal_busy_city",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.18,
+          "nivel": "complementaria",
+          "curriculum_order": 454
         },
         {
-          "id": "5_6.xaneiro.s2.modern",
-          "en": "Modern",
-          "gl": "Moderno",
-          "es": "Moderno",
+          "id": "5_6.xaneiro.s2.ancient-town",
+          "en": "Ancient town",
+          "gl": "Vila antiga",
+          "es": "Villa antigua",
           "tprAction": {
-            "gl": "Estirarse alto coma un edificio",
-            "es": "Estirarse alto como un edificio"
+            "gl": "Camiñar amodo",
+            "es": "Caminar despacio"
           },
-          "category": "adjective"
+          "category": "adjective",
+          "lamina": "pal_ancient_town",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 22.95,
+          "nivel": "complementaria",
+          "curriculum_order": 455
         },
         {
-          "id": "5_6.xaneiro.s2.was-vigo-always-big",
-          "en": "Was the town always big?",
-          "gl": "A vila sempre foi grande?",
-          "es": "¿El pueblo siempre fue grande?",
+          "id": "5_6.xaneiro.s2.tiny-village",
+          "en": "Tiny village",
+          "gl": "Aldea pequena",
+          "es": "Aldea pequeña",
           "tprAction": {
-            "gl": "Abrir e pechar as mans",
-            "es": "Abrir y cerrar las manos"
+            "gl": "Xuntar as mans",
+            "es": "Juntar las manos"
           },
-          "category": "phrase"
+          "category": "adjective",
+          "lamina": "pal_tiny_village",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 19.77,
+          "nivel": "complementaria",
+          "curriculum_order": 456
         },
         {
-          "id": "5_6.xaneiro.s2.vigo-was-small-but-now-it-is-big",
-          "en": "The town was small, but now it is big",
-          "gl": "A vila era pequena, pero agora é grande",
-          "es": "El pueblo era pequeño, pero ahora es grande",
+          "id": "5_6.decembro.s4.traditional",
+          "en": "Traditional",
+          "gl": "Tradicional",
+          "es": "Tradicional",
           "tprAction": {
-            "gl": "Xuntar as mans e abrilas",
-            "es": "Juntar las manos y abrirlas"
+            "gl": "Bailar coma antes",
+            "es": "Bailar como antes"
           },
-          "category": "complex"
+          "category": "adjective",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 11.93,
+          "nivel": "complementaria",
+          "curriculum_order": 457
+        },
+        {
+          "id": "5_6.outubro.s4.first-pyjamas-then-teeth-then-a-story",
+          "en": "First pyjamas, then teeth, then a story",
+          "gl": "Primeiro o pixama, despois os dentes, despois un conto",
+          "es": "Primero el pijama, luego los dientes, luego un cuento",
+          "tprAction": {
+            "gl": "Facer os tres xestos en orde",
+            "es": "Hacer los tres gestos en orden"
+          },
+          "category": "complex",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 52.51,
+          "nivel": "complementaria",
+          "curriculum_order": 458
         },
         {
           "id": "5_6.xaneiro.s2.before-people-travelled-by-boat",
@@ -471,7 +695,81 @@
             "gl": "Remar sentados",
             "es": "Remar sentados"
           },
-          "category": "complex"
+          "category": "complex",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 51.37,
+          "nivel": "complementaria",
+          "curriculum_order": 459
+        },
+        {
+          "id": "5_6.xaneiro.s2.vigo-was-small-but-now-it-is-big",
+          "en": "The town was small, but now it is big",
+          "gl": "A vila era pequena, pero agora é grande",
+          "es": "El pueblo era pequeño, pero ahora es grande",
+          "tprAction": {
+            "gl": "Xuntar as mans e abrilas",
+            "es": "Juntar las manos y abrirlas"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 48.61,
+          "nivel": "complementaria",
+          "curriculum_order": 460
+        },
+        {
+          "id": "5_6.xaneiro.s2.was-vigo-always-big",
+          "en": "Was the town always big?",
+          "gl": "A vila sempre foi grande?",
+          "es": "¿El pueblo siempre fue grande?",
+          "tprAction": {
+            "gl": "Abrir e pechar as mans",
+            "es": "Abrir y cerrar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 46.99,
+          "nivel": "complementaria",
+          "curriculum_order": 461
+        },
+        {
+          "id": "0_2.febreiro.s4.let-s-make-music",
+          "en": "Let's make music",
+          "gl": "Imos facer música",
+          "es": "Vamos a hacer música",
+          "tprAction": {
+            "gl": "Repartir instrumentos",
+            "es": "Repartir instrumentos"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 41.77,
+          "nivel": "complementaria",
+          "curriculum_order": 462
+        },
+        {
+          "id": "5_6.xuno.s2.next-year-i-will-learn-to-read-books-by-myself",
+          "en": "Next year I will learn to read books by myself",
+          "gl": "O ano que vén aprenderei a ler libros eu só",
+          "es": "El año que viene aprenderé a leer libros yo solo",
+          "tprAction": {
+            "gl": "Abrir un libro imaxinario",
+            "es": "Abrir un libro imaginario"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 37.86,
+          "nivel": "complementaria",
+          "curriculum_order": 463
         },
         {
           "id": "5_6.xaneiro.s2.imagine-the-old-ships",
@@ -483,7 +781,31 @@
             "es": "Cerrar los ojos"
           },
           "category": "phrase",
-          "lamina": "pal_imagine_the_old_ships"
+          "lamina": "pal_imagine_the_old_ships",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 32.77,
+          "nivel": "complementaria",
+          "curriculum_order": 464
+        },
+        {
+          "id": "2_3.febreiro.s1.i-m-a-tiger",
+          "en": "I'm a tiger!",
+          "gl": "Son un tigre!",
+          "es": "¡Soy un tigre!",
+          "tprAction": {
+            "gl": "Poñer as poutas e rir",
+            "es": "Poner las garras y reír"
+          },
+          "category": "phrase",
+          "lamina": "pal_i_m_a_tiger",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 25.93,
+          "nivel": "complementaria",
+          "curriculum_order": 465
         }
       ]
     },
@@ -495,6 +817,41 @@
       },
       "palabras": [
         {
+          "id": "5_6.xaneiro.s3.grow-up",
+          "en": "Grow up",
+          "gl": "Medrar",
+          "es": "Crecer",
+          "tprAction": {
+            "gl": "Erguerse amodo",
+            "es": "Levantarse despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_grow_up",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 61.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 466
+        },
+        {
+          "id": "5_6.xaneiro.s4.act-it-out",
+          "en": "Act it out",
+          "gl": "Representalo",
+          "es": "Representarlo",
+          "tprAction": {
+            "gl": "Facer a historia co corpo",
+            "es": "Hacer la historia con el cuerpo"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 57.96,
+          "nivel": "frecuente",
+          "curriculum_order": 467
+        },
+        {
           "id": "5_6.xaneiro.s3.baby-photo",
           "en": "Baby photo",
           "gl": "Foto de bebé",
@@ -504,19 +861,64 @@
             "es": "Acunar un bebé imaginario"
           },
           "category": "noun",
-          "lamina": "pal_baby_photo"
+          "lamina": "pal_baby_photo",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 45.98,
+          "nivel": "complementaria",
+          "curriculum_order": 468
         },
         {
-          "id": "5_6.xaneiro.s3.family-tree",
-          "en": "Family tree",
-          "gl": "Árbore xenealóxica",
-          "es": "Árbol genealógico",
+          "id": "5_6.xaneiro.s3.life-story",
+          "en": "Life story",
+          "gl": "Historia de vida",
+          "es": "Historia de vida",
           "tprAction": {
-            "gl": "Debuxar pólas no aire",
-            "es": "Dibujar ramas en el aire"
+            "gl": "Mover a man de atrás a adiante",
+            "es": "Mover la mano de atrás a adelante"
           },
           "category": "noun",
-          "lamina": "pal_family_tree"
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 33.92,
+          "nivel": "complementaria",
+          "curriculum_order": 469
+        },
+        {
+          "id": "5_6.xaneiro.s1.history",
+          "en": "History",
+          "gl": "Historia",
+          "es": "Historia",
+          "tprAction": {
+            "gl": "Sinalar cara atrás",
+            "es": "Señalar hacia atrás"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.86,
+          "nivel": "complementaria",
+          "curriculum_order": 470
+        },
+        {
+          "id": "5_6.xaneiro.s3.age",
+          "en": "Age",
+          "gl": "Idade",
+          "es": "Edad",
+          "tprAction": {
+            "gl": "Amosar os anos cos dedos",
+            "es": "Enseñar los años con los dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.37,
+          "nivel": "complementaria",
+          "curriculum_order": 471
         },
         {
           "id": "5_6.xaneiro.s3.great-grandparents",
@@ -527,7 +929,13 @@
             "gl": "Sinalar moi atrás",
             "es": "Señalar muy atrás"
           },
-          "category": "noun"
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.26,
+          "nivel": "complementaria",
+          "curriculum_order": 472
         },
         {
           "id": "5_6.xaneiro.s3.birthday",
@@ -539,18 +947,31 @@
             "es": "Soplar velas imaginarias"
           },
           "category": "noun",
-          "lamina": "pal_birthday"
+          "lamina": "pal_birthday",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.02,
+          "nivel": "complementaria",
+          "curriculum_order": 473
         },
         {
-          "id": "5_6.xaneiro.s3.age",
-          "en": "Age",
-          "gl": "Idade",
-          "es": "Edad",
+          "id": "5_6.abril.s2.diver",
+          "en": "Diver",
+          "gl": "Mergullador",
+          "es": "Buceador",
           "tprAction": {
-            "gl": "Amosar os anos cos dedos",
-            "es": "Enseñar los años con los dedos"
+            "gl": "Nadar amodo con burbullas",
+            "es": "Nadar despacio con burbujas"
           },
-          "category": "noun"
+          "category": "noun",
+          "lamina": "pal_diver",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 474
         },
         {
           "id": "5_6.xaneiro.s3.childhood",
@@ -561,42 +982,13 @@
             "gl": "Encollerse pequeno",
             "es": "Encogerse pequeño"
           },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.xaneiro.s3.life-story",
-          "en": "Life story",
-          "gl": "Historia de vida",
-          "es": "Historia de vida",
-          "tprAction": {
-            "gl": "Mover a man de atrás a adiante",
-            "es": "Mover la mano de atrás a adelante"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.xaneiro.s3.grow-up",
-          "en": "Grow up",
-          "gl": "Medrar",
-          "es": "Crecer",
-          "tprAction": {
-            "gl": "Erguerse amodo",
-            "es": "Levantarse despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_grow_up"
-        },
-        {
-          "id": "5_6.xaneiro.s3.learn-to-walk",
-          "en": "Learn to walk",
-          "gl": "Aprender a camiñar",
-          "es": "Aprender a caminar",
-          "tprAction": {
-            "gl": "Dar pasiños inseguros",
-            "es": "Dar pasitos inseguros"
-          },
-          "category": "verb",
-          "lamina": "pal_learn_to_walk"
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 475
         },
         {
           "id": "5_6.xaneiro.s3.look-at-old-photos",
@@ -608,7 +1000,13 @@
             "es": "Pasar hojas de un álbum"
           },
           "category": "verb",
-          "lamina": "pal_look_at_old_photos"
+          "lamina": "pal_look_at_old_photos",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 40.15,
+          "nivel": "complementaria",
+          "curriculum_order": 476
         },
         {
           "id": "5_6.xaneiro.s3.change-over-time",
@@ -620,7 +1018,31 @@
             "es": "Pasar de un gesto pequeño a uno grande"
           },
           "category": "verb",
-          "lamina": "pal_change_over_time"
+          "lamina": "pal_change_over_time",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 36.96,
+          "nivel": "complementaria",
+          "curriculum_order": 477
+        },
+        {
+          "id": "5_6.xaneiro.s3.learn-to-walk",
+          "en": "Learn to walk",
+          "gl": "Aprender a camiñar",
+          "es": "Aprender a caminar",
+          "tprAction": {
+            "gl": "Dar pasiños inseguros",
+            "es": "Dar pasitos inseguros"
+          },
+          "category": "verb",
+          "lamina": "pal_learn_to_walk",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.28,
+          "nivel": "complementaria",
+          "curriculum_order": 478
         },
         {
           "id": "5_6.xaneiro.s3.share-memories",
@@ -631,29 +1053,13 @@
             "gl": "Falar mirando a un amigo",
             "es": "Hablar mirando a un amigo"
           },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.xaneiro.s3.younger",
-          "en": "Younger",
-          "gl": "Máis novo",
-          "es": "Más joven",
-          "tprAction": {
-            "gl": "Encollerse",
-            "es": "Encogerse"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.xaneiro.s3.oldest",
-          "en": "Oldest",
-          "gl": "O máis vello",
-          "es": "El más viejo",
-          "tprAction": {
-            "gl": "Sinalar arriba no álbum",
-            "es": "Señalar arriba en el álbum"
-          },
-          "category": "adjective"
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.46,
+          "nivel": "complementaria",
+          "curriculum_order": 479
         },
         {
           "id": "5_6.xaneiro.s3.first-ever",
@@ -664,7 +1070,13 @@
             "gl": "Levantar un dedo",
             "es": "Levantar un dedo"
           },
-          "category": "adjective"
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 47.1,
+          "nivel": "complementaria",
+          "curriculum_order": 480
         },
         {
           "id": "5_6.xaneiro.s3.newborn-baby",
@@ -676,41 +1088,81 @@
             "es": "Acunar en los brazos"
           },
           "category": "adjective",
-          "lamina": "pal_newborn_baby"
+          "lamina": "pal_newborn_baby",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "family_home",
+          "importancia": 35.04,
+          "nivel": "complementaria",
+          "curriculum_order": 481
         },
         {
-          "id": "5_6.xaneiro.s3.how-old-are-you",
-          "en": "How old are you?",
-          "gl": "Cantos anos tes?",
-          "es": "¿Cuántos años tienes?",
+          "id": "5_6.xaneiro.s3.oldest",
+          "en": "Oldest",
+          "gl": "O máis vello",
+          "es": "El más viejo",
           "tprAction": {
-            "gl": "Amosar os dedos",
-            "es": "Enseñar los dedos"
+            "gl": "Sinalar arriba no álbum",
+            "es": "Señalar arriba en el álbum"
           },
-          "category": "phrase"
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 482
         },
         {
-          "id": "5_6.xaneiro.s3.when-i-was-a-baby-i-couldn-t-walk",
-          "en": "When I was a baby, I couldn't walk",
-          "gl": "Cando era bebé, non sabía camiñar",
-          "es": "Cuando era bebé, no sabía caminar",
+          "id": "5_6.xaneiro.s3.younger",
+          "en": "Younger",
+          "gl": "Máis novo",
+          "es": "Más joven",
           "tprAction": {
-            "gl": "Gatear e logo camiñar",
-            "es": "Gatear y luego caminar"
+            "gl": "Encollerse",
+            "es": "Encogerse"
           },
-          "category": "complex",
-          "lamina": "pal_when_i_was_a_baby_i_couldn_t_walk"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 483
         },
         {
-          "id": "5_6.xaneiro.s3.i-m-five-and-a-half",
-          "en": "I'm five and a half!",
-          "gl": "Teño cinco anos e medio!",
-          "es": "¡Tengo cinco años y medio!",
+          "id": "5_6.setembro.s2.you-can-do-it",
+          "en": "You can do it!",
+          "gl": "Ti podes!",
+          "es": "¡Tú puedes!",
           "tprAction": {
-            "gl": "Amosar cinco dedos e medio",
-            "es": "Enseñar cinco dedos y medio"
+            "gl": "Levantar o polgar",
+            "es": "Levantar el pulgar"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 52.04,
+          "nivel": "complementaria",
+          "curriculum_order": 484
+        },
+        {
+          "id": "5_6.novembro.s4.shake-the-tree-gently",
+          "en": "Shake the tree gently!",
+          "gl": "Abanea a árbore amodo!",
+          "es": "¡Sacude el árbol despacio!",
+          "tprAction": {
+            "gl": "Sacudir suave",
+            "es": "Sacudir suave"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 48.58,
+          "nivel": "complementaria",
+          "curriculum_order": 485
         },
         {
           "id": "5_6.xaneiro.s3.my-grandma-is-older-than-my-mum",
@@ -721,7 +1173,47 @@
             "gl": "Sinalar alto e menos alto",
             "es": "Señalar alto y menos alto"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 35.93,
+          "nivel": "complementaria",
+          "curriculum_order": 486
+        },
+        {
+          "id": "5_6.xaneiro.s3.how-old-are-you",
+          "en": "How old are you?",
+          "gl": "Cantos anos tes?",
+          "es": "¿Cuántos años tienes?",
+          "tprAction": {
+            "gl": "Amosar os dedos",
+            "es": "Enseñar los dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 32.87,
+          "nivel": "complementaria",
+          "curriculum_order": 487
+        },
+        {
+          "id": "2_3.abril.s3.quietly-quietly",
+          "en": "Quietly, quietly",
+          "gl": "Baixiño, baixiño",
+          "es": "Bajito, bajito",
+          "tprAction": {
+            "gl": "Camiñar moi amodo",
+            "es": "Caminar muy despacio"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.7,
+          "nivel": "complementaria",
+          "curriculum_order": 488
         }
       ]
     },
@@ -733,16 +1225,39 @@
       },
       "palabras": [
         {
-          "id": "5_6.xaneiro.s4.beginning",
-          "en": "Beginning",
-          "gl": "Comezo",
-          "es": "Comienzo",
+          "id": "5_6.marzo.s1.red-blue-red-blue",
+          "en": "Red, blue, red, blue",
+          "gl": "Vermello, azul, vermello, azul",
+          "es": "Rojo, azul, rojo, azul",
           "tprAction": {
-            "gl": "Levantar un dedo",
-            "es": "Levantar un dedo"
+            "gl": "Alternar mans",
+            "es": "Alternar manos"
+          },
+          "category": "phrase",
+          "lamina": "pal_red_blue_red_blue",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 58.9,
+          "nivel": "frecuente",
+          "curriculum_order": 489
+        },
+        {
+          "id": "5_6.maio.s2.calm-voice",
+          "en": "Calm voice",
+          "gl": "Voz tranquila",
+          "es": "Voz tranquila",
+          "tprAction": {
+            "gl": "Falar amodo",
+            "es": "Hablar despacio"
           },
           "category": "noun",
-          "lamina": "pal_beginning"
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 47.85,
+          "nivel": "complementaria",
+          "curriculum_order": 490
         },
         {
           "id": "5_6.xaneiro.s4.middle",
@@ -754,7 +1269,31 @@
             "es": "Señalar el centro"
           },
           "category": "noun",
-          "lamina": "pal_middle"
+          "lamina": "pal_middle",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "spatial_logic",
+          "importancia": 39.79,
+          "nivel": "complementaria",
+          "curriculum_order": 491
+        },
+        {
+          "id": "5_6.xaneiro.s4.beginning",
+          "en": "Beginning",
+          "gl": "Comezo",
+          "es": "Comienzo",
+          "tprAction": {
+            "gl": "Levantar un dedo",
+            "es": "Levantar un dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_beginning",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 17.89,
+          "nivel": "complementaria",
+          "curriculum_order": 492
         },
         {
           "id": "5_6.xaneiro.s4.ending",
@@ -765,41 +1304,13 @@
             "gl": "Pechar un libro",
             "es": "Cerrar un libro"
           },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.xaneiro.s4.hero",
-          "en": "Hero",
-          "gl": "Protagonista",
-          "es": "Protagonista",
-          "tprAction": {
-            "gl": "Poñer as mans na cadeira",
-            "es": "Poner las manos en la cadera"
-          },
           "category": "noun",
-          "lamina": "pal_hero"
-        },
-        {
-          "id": "5_6.xaneiro.s4.plot-twist",
-          "en": "Plot twist",
-          "gl": "Sorpresa na historia",
-          "es": "Giro en la historia",
-          "tprAction": {
-            "gl": "Xirar e abrir a boca",
-            "es": "Girar y abrir la boca"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "5_6.xaneiro.s4.setting",
-          "en": "Setting",
-          "gl": "Lugar da historia",
-          "es": "Lugar de la historia",
-          "tprAction": {
-            "gl": "Abrir os brazos coma un escenario",
-            "es": "Abrir los brazos como un escenario"
-          },
-          "category": "noun"
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.33,
+          "nivel": "complementaria",
+          "curriculum_order": 493
         },
         {
           "id": "5_6.xaneiro.s4.storyboard",
@@ -811,41 +1322,48 @@
             "es": "Dibujar tres cuadros en el aire"
           },
           "category": "noun",
-          "lamina": "pal_storyboard"
+          "lamina": "pal_storyboard",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 494
         },
         {
-          "id": "5_6.xaneiro.s4.retell",
-          "en": "Retell",
-          "gl": "Volver contar",
-          "es": "Volver a contar",
+          "id": "5_6.outubro.s1.feel-without-looking",
+          "en": "Feel without looking",
+          "gl": "Tocar sen mirar",
+          "es": "Tocar sin mirar",
           "tprAction": {
-            "gl": "Contar cos dedos",
-            "es": "Contar con los dedos"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.xaneiro.s4.sequence",
-          "en": "Sequence",
-          "gl": "Ordenar",
-          "es": "Ordenar",
-          "tprAction": {
-            "gl": "Poñer tarxetas en fila",
-            "es": "Poner tarjetas en fila"
+            "gl": "Tocar cos ollos pechados",
+            "es": "Tocar con los ojos cerrados"
           },
           "category": "verb",
-          "lamina": "pal_sequence"
+          "lamina": "pal_feel_without_looking",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 43.02,
+          "nivel": "complementaria",
+          "curriculum_order": 495
         },
         {
-          "id": "5_6.xaneiro.s4.invent",
-          "en": "Invent",
-          "gl": "Inventar",
-          "es": "Inventar",
+          "id": "5_6.xuno.s2.try-your-best",
+          "en": "Try your best",
+          "gl": "Facelo o mellor posible",
+          "es": "Hacerlo lo mejor posible",
           "tprAction": {
-            "gl": "Tocar a cabeza e abrir a man",
-            "es": "Tocar la cabeza y abrir la mano"
+            "gl": "Apertar os puños con ánimo",
+            "es": "Apretar los puños con ánimo"
           },
-          "category": "verb"
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.08,
+          "nivel": "complementaria",
+          "curriculum_order": 496
         },
         {
           "id": "5_6.xaneiro.s4.illustrate",
@@ -857,40 +1375,13 @@
             "es": "Dibujar en el aire"
           },
           "category": "verb",
-          "lamina": "pal_illustrate"
-        },
-        {
-          "id": "5_6.xaneiro.s4.act-it-out",
-          "en": "Act it out",
-          "gl": "Representalo",
-          "es": "Representarlo",
-          "tprAction": {
-            "gl": "Facer a historia co corpo",
-            "es": "Hacer la historia con el cuerpo"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "5_6.xaneiro.s4.exciting",
-          "en": "Exciting",
-          "gl": "Emocionante",
-          "es": "Emocionante",
-          "tprAction": {
-            "gl": "Abrir moito os ollos",
-            "es": "Abrir mucho los ojos"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "5_6.xaneiro.s4.surprising-end",
-          "en": "Surprise ending",
-          "gl": "Final sorprendente",
-          "es": "Final sorprendente",
-          "tprAction": {
-            "gl": "Abrir a boca",
-            "es": "Abrir la boca"
-          },
-          "category": "adjective"
+          "lamina": "pal_illustrate",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 18.1,
+          "nivel": "complementaria",
+          "curriculum_order": 497
         },
         {
           "id": "5_6.xaneiro.s4.happy-ending",
@@ -901,7 +1392,30 @@
             "gl": "Sorrir e abrazar",
             "es": "Sonreír y abrazar"
           },
-          "category": "adjective"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 25.85,
+          "nivel": "complementaria",
+          "curriculum_order": 498
+        },
+        {
+          "id": "5_6.xaneiro.s4.surprising-end",
+          "en": "Surprise ending",
+          "gl": "Final sorprendente",
+          "es": "Final sorprendente",
+          "tprAction": {
+            "gl": "Abrir a boca",
+            "es": "Abrir la boca"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 20.93,
+          "nivel": "complementaria",
+          "curriculum_order": 499
         },
         {
           "id": "5_6.xaneiro.s4.imaginary",
@@ -912,29 +1426,117 @@
             "gl": "Mover os dedos máxicos",
             "es": "Mover los dedos mágicos"
           },
-          "category": "adjective"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 13.02,
+          "nivel": "complementaria",
+          "curriculum_order": 500
         },
         {
-          "id": "5_6.xaneiro.s4.how-does-the-story-begin",
-          "en": "How does the story begin?",
-          "gl": "Como comeza a historia?",
-          "es": "¿Cómo empieza la historia?",
+          "id": "5_6.febreiro.s3.loudest",
+          "en": "Loudest",
+          "gl": "O máis forte",
+          "es": "El más fuerte",
           "tprAction": {
-            "gl": "Levantar un dedo",
-            "es": "Levantar un dedo"
+            "gl": "Cantar moi forte",
+            "es": "Cantar muy fuerte"
           },
-          "category": "phrase"
+          "category": "adjective",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 501
         },
         {
-          "id": "5_6.xaneiro.s4.and-then-what-happened",
-          "en": "And then what happened?",
-          "gl": "E que pasou despois?",
-          "es": "¿Y qué pasó después?",
+          "id": "5_6.xaneiro.s4.exciting",
+          "en": "Exciting",
+          "gl": "Emocionante",
+          "es": "Emocionante",
           "tprAction": {
-            "gl": "Sinalar adiante",
-            "es": "Señalar adelante"
+            "gl": "Abrir moito os ollos",
+            "es": "Abrir mucho los ojos"
           },
-          "category": "phrase"
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 502
+        },
+        {
+          "id": "2_3.marzo.s1.what-shape-is-this",
+          "en": "What shape is this?",
+          "gl": "Que forma é?",
+          "es": "¿Qué forma es?",
+          "tprAction": {
+            "gl": "Amosar unha forma e agardar",
+            "es": "Enseñar una forma y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 53.23,
+          "nivel": "complementaria",
+          "curriculum_order": 503
+        },
+        {
+          "id": "2_3.novembro.s2.with-the-wind",
+          "en": "With the wind",
+          "gl": "Co vento",
+          "es": "Con el viento",
+          "tprAction": {
+            "gl": "Correr cos brazos abertos",
+            "es": "Correr con los brazos abiertos"
+          },
+          "category": "complex",
+          "lamina": "pal_with_the_wind",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 42.69,
+          "nivel": "complementaria",
+          "curriculum_order": 504
+        },
+        {
+          "id": "5_6.marzo.s3.how-many-petals-does-it-have",
+          "en": "How many petals does it have?",
+          "gl": "Cantos pétalos ten?",
+          "es": "¿Cuántos pétalos tiene?",
+          "tprAction": {
+            "gl": "Contar cos dedos",
+            "es": "Contar con los dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 41.63,
+          "nivel": "complementaria",
+          "curriculum_order": 505
+        },
+        {
+          "id": "2_3.febreiro.s1.hop-like-a-kangaroo",
+          "en": "Hop like a kangaroo",
+          "gl": "Salta coma un canguro",
+          "es": "Salta como un canguro",
+          "tprAction": {
+            "gl": "Saltar cos pés xuntos",
+            "es": "Saltar con los pies juntos"
+          },
+          "category": "complex",
+          "lamina": "pal_hop_like_a_kangaroo",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.69,
+          "nivel": "complementaria",
+          "curriculum_order": 506
         },
         {
           "id": "5_6.xaneiro.s4.they-lived-happily-ever-after",
@@ -945,18 +1547,84 @@
             "gl": "Abrazarse",
             "es": "Abrazarse"
           },
-          "category": "phrase"
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.3,
+          "nivel": "complementaria",
+          "curriculum_order": 507
         },
         {
-          "id": "5_6.xaneiro.s4.first-the-hero-was-lost-then-she-found-the-way-home",
-          "en": "First the hero was lost, then she found her way home",
-          "gl": "Primeiro a heroína perdeuse, despois atopou o camiño a casa",
-          "es": "Primero la heroína se perdió, luego encontró el camino a casa",
+          "id": "2_3.decembro.s2.boom-goes-the-thunder",
+          "en": "Boom goes the thunder",
+          "gl": "Pum, fai o trono",
+          "es": "Bum, hace el trueno",
           "tprAction": {
-            "gl": "Mirar arredor e logo camiñar",
-            "es": "Mirar alrededor y luego caminar"
+            "gl": "Bater nas pernas unha vez forte",
+            "es": "Golpear en las piernas una vez fuerte"
           },
-          "category": "complex"
+          "category": "phrase",
+          "lamina": "pal_boom_goes_the_thunder",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.01,
+          "nivel": "complementaria",
+          "curriculum_order": 508
+        },
+        {
+          "id": "5_6.febreiro.s3.everybody-sing-the-chorus",
+          "en": "Everybody, sing the chorus!",
+          "gl": "Todos, cantade o retrouso!",
+          "es": "¡Todos, cantad el estribillo!",
+          "tprAction": {
+            "gl": "Abrir os brazos",
+            "es": "Abrir los brazos"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 28.95,
+          "nivel": "complementaria",
+          "curriculum_order": 509
+        },
+        {
+          "id": "2_3.febreiro.s3.slide-like-a-penguin",
+          "en": "Slide like a penguin",
+          "gl": "Esvara coma un pingüín",
+          "es": "Deslízate como un pingüino",
+          "tprAction": {
+            "gl": "Esvarar cos brazos pegados",
+            "es": "Deslizarse con los brazos pegados"
+          },
+          "category": "phrase",
+          "lamina": "pal_slide_like_a_penguin",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 25.88,
+          "nivel": "complementaria",
+          "curriculum_order": 510
+        },
+        {
+          "id": "0_2.xaneiro.s2.old-macdonald-had-a-farm",
+          "en": "Old MacDonald had a farm",
+          "gl": "O vello MacDonald tiña unha granxa",
+          "es": "El viejo MacDonald tenía una granja",
+          "tprAction": {
+            "gl": "Cantar e facer os animais",
+            "es": "Cantar y hacer los animales"
+          },
+          "category": "phrase",
+          "lamina": "pal_old_macdonald_had_a_farm",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.74,
+          "nivel": "complementaria",
+          "curriculum_order": 511
         }
       ]
     }

@@ -13,64 +13,40 @@
       },
       "palabras": [
         {
-          "id": "0_2.setembro.s1.nursery",
-          "en": "Nursery",
-          "gl": "Escola infantil",
-          "es": "Escuela infantil",
+          "id": "0_2.maio.s1.bath-toy",
+          "en": "Bath toy",
+          "gl": "Xoguete de baño",
+          "es": "Juguete de baño",
           "tprAction": {
-            "gl": "Sinalar a porta da escola ao chegar",
-            "es": "Señalar la puerta de la escuela al llegar"
+            "gl": "Flotar un xoguete na auga",
+            "es": "Flotar un juguete en el agua"
           },
           "category": "noun",
-          "lamina": "pal_nursery"
+          "lamina": "pal_bath_toy",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 52.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 1
         },
         {
-          "id": "0_2.setembro.s1.cot",
-          "en": "Cot",
-          "gl": "Berce",
-          "es": "Cuna",
+          "id": "0_2.xuno.s3.water-bottle",
+          "en": "Water bottle",
+          "gl": "Botella de auga",
+          "es": "Botella de agua",
           "tprAction": {
-            "gl": "Pousar o bebé no berce con coidado",
-            "es": "Dejar al bebé en la cuna con cuidado"
+            "gl": "Dar un grolo de auga",
+            "es": "Dar un sorbo de agua"
           },
           "category": "noun",
-          "lamina": "vocab_60"
-        },
-        {
-          "id": "0_2.setembro.s1.nappy",
-          "en": "Nappy",
-          "gl": "Cueiro",
-          "es": "Pañal",
-          "tprAction": {
-            "gl": "Palmear suave o cueiro ao cambialo",
-            "es": "Dar palmaditas suaves al pañal al cambiarlo"
-          },
-          "category": "noun",
-          "lamina": "vocab_61"
-        },
-        {
-          "id": "0_2.setembro.s1.bib",
-          "en": "Bib",
-          "gl": "Babeiro",
-          "es": "Babero",
-          "tprAction": {
-            "gl": "Atar o babeiro ao pescozo amodo",
-            "es": "Atar el babero al cuello despacio"
-          },
-          "category": "noun",
-          "lamina": "pal_bib"
-        },
-        {
-          "id": "0_2.setembro.s1.dummy",
-          "en": "Dummy",
-          "gl": "Chupete",
-          "es": "Chupete",
-          "tprAction": {
-            "gl": "Achegar o chupete e retiralo xogando",
-            "es": "Acercar el chupete y retirarlo jugando"
-          },
-          "category": "noun",
-          "lamina": "pal_dummy"
+          "lamina": "pal_water_bottle",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 49.19,
+          "nivel": "frecuente",
+          "curriculum_order": 2
         },
         {
           "id": "0_2.setembro.s1.lap",
@@ -82,31 +58,67 @@
             "es": "Sentar al bebé en el regazo"
           },
           "category": "noun",
-          "lamina": "pal_lap"
+          "lamina": "pal_lap",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 44.09,
+          "nivel": "frecuente",
+          "curriculum_order": 3
         },
         {
-          "id": "0_2.setembro.s1.coat-hook",
-          "en": "Coat hook",
-          "gl": "Colgadoiro",
-          "es": "Perchero",
+          "id": "0_2.abril.s2.rain-cover",
+          "en": "Rain cover",
+          "gl": "Plástico do carriño",
+          "es": "Plástico del cochecito",
           "tprAction": {
-            "gl": "Colgar a chaqueta no colgadoiro xuntos",
-            "es": "Colgar la chaqueta en el perchero juntos"
+            "gl": "Tapar o carriño co plástico",
+            "es": "Tapar el cochecito con el plástico"
           },
           "category": "noun",
-          "lamina": "pal_coat_hook"
+          "lamina": "pal_rain_cover",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.3,
+          "nivel": "complementaria",
+          "curriculum_order": 4
         },
         {
-          "id": "0_2.setembro.s1.greet",
-          "en": "Greet",
-          "gl": "Saudar",
-          "es": "Saludar",
+          "id": "0_2.novembro.s2.tree-trunk",
+          "en": "Tree trunk",
+          "gl": "Tronco",
+          "es": "Tronco",
           "tprAction": {
-            "gl": "Inclinar a cabeza e sorrir ao bebé",
-            "es": "Inclinar la cabeza y sonreír al bebé"
+            "gl": "Abrazar un tronco co bebé",
+            "es": "Abrazar un tronco con el bebé"
           },
-          "category": "verb",
-          "lamina": "pal_greet"
+          "category": "noun",
+          "lamina": "pal_tree_trunk",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 26.19,
+          "nivel": "complementaria",
+          "curriculum_order": 5
+        },
+        {
+          "id": "0_2.setembro.s1.nappy",
+          "en": "Nappy",
+          "gl": "Cueiro",
+          "es": "Pañal",
+          "tprAction": {
+            "gl": "Palmear suave o cueiro ao cambialo",
+            "es": "Dar palmaditas suaves al pañal al cambiarlo"
+          },
+          "category": "noun",
+          "lamina": "vocab_61",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 23.75,
+          "nivel": "complementaria",
+          "curriculum_order": 6
         },
         {
           "id": "0_2.setembro.s1.cradle",
@@ -118,19 +130,13 @@
             "es": "Acunar al bebé en los brazos"
           },
           "category": "verb",
-          "lamina": "pal_cradle"
-        },
-        {
-          "id": "0_2.setembro.s1.nod",
-          "en": "Nod",
-          "gl": "Asentir",
-          "es": "Asentir",
-          "tprAction": {
-            "gl": "Mover a cabeza arriba e abaixo amodo",
-            "es": "Mover la cabeza arriba y abajo despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_nod"
+          "lamina": "pal_cradle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 24.27,
+          "nivel": "complementaria",
+          "curriculum_order": 7
         },
         {
           "id": "0_2.setembro.s1.snuggle",
@@ -142,18 +148,13 @@
             "es": "Acurrucar al bebé contra el pecho"
           },
           "category": "verb",
-          "lamina": "pal_snuggle"
-        },
-        {
-          "id": "0_2.setembro.s1.coo",
-          "en": "Coo",
-          "gl": "Facer sons suaves",
-          "es": "Hacer gorgoritos",
-          "tprAction": {
-            "gl": "Responder aos sons do bebé con sons suaves",
-            "es": "Responder a los sonidos del bebé con sonidos suaves"
-          },
-          "category": "verb"
+          "lamina": "pal_snuggle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 18.78,
+          "nivel": "complementaria",
+          "curriculum_order": 8
         },
         {
           "id": "0_2.setembro.s1.snug",
@@ -164,89 +165,13 @@
             "gl": "Arroupar o bebé coa manta",
             "es": "Arropar al bebé con la manta"
           },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s1.cheerful",
-          "en": "Cheerful",
-          "gl": "Alegre",
-          "es": "Alegre",
-          "tprAction": {
-            "gl": "Abrir os ollos e sorrir moito",
-            "es": "Abrir los ojos y sonreír mucho"
-          },
           "category": "adjective",
-          "lamina": "pal_cheerful"
-        },
-        {
-          "id": "0_2.setembro.s1.peaceful",
-          "en": "Peaceful",
-          "gl": "Tranquilo",
-          "es": "Sereno",
-          "tprAction": {
-            "gl": "Respirar amodo co bebé no peito",
-            "es": "Respirar despacio con el bebé en el pecho"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s1.precious",
-          "en": "Precious",
-          "gl": "Precioso",
-          "es": "Precioso",
-          "tprAction": {
-            "gl": "Acariñar a man do bebé",
-            "es": "Acariciar la mano del bebé"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s1.hello-little-one",
-          "en": "Hello, little one!",
-          "gl": "Ola, pequeno!",
-          "es": "¡Hola, pequeño!",
-          "tprAction": {
-            "gl": "Acenar preto da cara do bebé",
-            "es": "Saludar cerca de la cara del bebé"
-          },
-          "category": "phrase",
-          "lamina": "pal_hello_little_one"
-        },
-        {
-          "id": "0_2.setembro.s1.welcome",
-          "en": "Welcome!",
-          "gl": "Benvido!",
-          "es": "¡Bienvenido!",
-          "tprAction": {
-            "gl": "Abrir os brazos ao recibilo",
-            "es": "Abrir los brazos al recibirlo"
-          },
-          "category": "phrase",
-          "lamina": "pal_welcome"
-        },
-        {
-          "id": "0_2.setembro.s1.mummy-and-me",
-          "en": "Mummy and me",
-          "gl": "A mamá e mais eu",
-          "es": "Mamá y yo",
-          "tprAction": {
-            "gl": "Sinalar a mamá e despois o bebé",
-            "es": "Señalar a mamá y luego al bebé"
-          },
-          "category": "complex",
-          "lamina": "pal_mummy_and_me"
-        },
-        {
-          "id": "0_2.setembro.s1.in-my-arms",
-          "en": "In my arms",
-          "gl": "Nos meus brazos",
-          "es": "En mis brazos",
-          "tprAction": {
-            "gl": "Coller o bebé en brazos",
-            "es": "Coger al bebé en brazos"
-          },
-          "category": "complex",
-          "lamina": "pal_in_my_arms"
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.5,
+          "nivel": "complementaria",
+          "curriculum_order": 9
         }
       ]
     },
@@ -258,524 +183,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.setembro.s2.grandad",
-          "en": "Grandad",
-          "gl": "Avó",
-          "es": "Abuelo",
+          "id": "0_2.decembro.s4.family-table",
+          "en": "Family table",
+          "gl": "Mesa familiar",
+          "es": "Mesa familiar",
           "tprAction": {
-            "gl": "Sinalar a foto do avó",
-            "es": "Señalar la foto del abuelo"
+            "gl": "Sentar o bebé á mesa con todos",
+            "es": "Sentar al bebé a la mesa con todos"
           },
           "category": "noun",
-          "lamina": "pal_grandad"
-        },
-        {
-          "id": "0_2.setembro.s2.nanny",
-          "en": "Nanny",
-          "gl": "Coidadora",
-          "es": "Cuidadora",
-          "tprAction": {
-            "gl": "Sinalar á persoa que coida",
-            "es": "Señalar a la persona que cuida"
-          },
-          "category": "noun",
-          "lamina": "pal_nanny"
-        },
-        {
-          "id": "0_2.setembro.s2.brother",
-          "en": "Brother",
-          "gl": "Irmán",
-          "es": "Hermano",
-          "tprAction": {
-            "gl": "Sinalar ao irmán e sorrir",
-            "es": "Señalar al hermano y sonreír"
-          },
-          "category": "noun",
-          "lamina": "pal_brother"
-        },
-        {
-          "id": "0_2.setembro.s2.sister",
-          "en": "Sister",
-          "gl": "Irmá",
-          "es": "Hermana",
-          "tprAction": {
-            "gl": "Sinalar á irmá e sorrir",
-            "es": "Señalar a la hermana y sonreír"
-          },
-          "category": "noun",
-          "lamina": "pal_sister"
-        },
-        {
-          "id": "0_2.setembro.s2.aunt",
-          "en": "Aunt",
-          "gl": "Tía",
-          "es": "Tía",
-          "tprAction": {
-            "gl": "Sinalar a foto da tía",
-            "es": "Señalar la foto de la tía"
-          },
-          "category": "noun",
-          "lamina": "pal_aunt"
-        },
-        {
-          "id": "0_2.setembro.s2.uncle",
-          "en": "Uncle",
-          "gl": "Tío",
-          "es": "Tío",
-          "tprAction": {
-            "gl": "Sinalar a foto do tío",
-            "es": "Señalar la foto del tío"
-          },
-          "category": "noun",
-          "lamina": "pal_uncle"
-        },
-        {
-          "id": "0_2.setembro.s2.photo-album",
-          "en": "Photo album",
-          "gl": "Álbum de fotos",
-          "es": "Álbum de fotos",
-          "tprAction": {
-            "gl": "Pasar as follas do álbum xuntos",
-            "es": "Pasar las hojas del álbum juntos"
-          },
-          "category": "noun",
-          "lamina": "pal_photo_album"
-        },
-        {
-          "id": "0_2.setembro.s2.kiss-goodbye",
-          "en": "Kiss goodbye",
-          "gl": "Bicar ao despedirse",
-          "es": "Besar al despedirse",
-          "tprAction": {
-            "gl": "Mandar un bico coa man",
-            "es": "Mandar un beso con la mano"
-          },
-          "category": "verb",
-          "lamina": "pal_kiss_goodbye"
-        },
-        {
-          "id": "0_2.setembro.s2.pick-up-baby",
-          "en": "Pick up baby",
-          "gl": "Coller o bebé",
-          "es": "Coger al bebé",
-          "tprAction": {
-            "gl": "Levantar o bebé do chan amodo",
-            "es": "Levantar al bebé del suelo despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_pick_up_baby"
-        },
-        {
-          "id": "0_2.setembro.s2.settle",
-          "en": "Settle",
-          "gl": "Acougar",
-          "es": "Calmarse",
-          "tprAction": {
-            "gl": "Pasar a man polas costas en círculos",
-            "es": "Pasar la mano por la espalda en círculos"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.setembro.s2.stroke",
-          "en": "Stroke",
-          "gl": "Acariñar",
-          "es": "Acariciar",
-          "tprAction": {
-            "gl": "Acariñar o pelo do bebé",
-            "es": "Acariciar el pelo del bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_stroke"
-        },
-        {
-          "id": "0_2.setembro.s2.babble",
-          "en": "Babble",
-          "gl": "Balbucir",
-          "es": "Balbucear",
-          "tprAction": {
-            "gl": "Repetir «ba-ba» co bebé",
-            "es": "Repetir «ba-ba» con el bebé"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.setembro.s2.loving",
-          "en": "Loving",
-          "gl": "Agarimoso",
-          "es": "Cariñoso",
-          "tprAction": {
-            "gl": "Apertar suave o bebé contra o peito",
-            "es": "Apretar suave al bebé contra el pecho"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s2.familiar",
-          "en": "Familiar",
-          "gl": "Coñecido",
-          "es": "Conocido",
-          "tprAction": {
-            "gl": "Sinalar unha cara coñecida",
-            "es": "Señalar una cara conocida"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s2.glad",
-          "en": "Glad",
-          "gl": "Contento",
-          "es": "Contento",
-          "tprAction": {
-            "gl": "Bater as palmas amodo",
-            "es": "Dar palmas despacio"
-          },
-          "category": "adjective",
-          "lamina": "pal_glad"
-        },
-        {
-          "id": "0_2.setembro.s2.safe-and-sound",
-          "en": "Safe and sound",
-          "gl": "San e salvo",
-          "es": "Sano y salvo",
-          "tprAction": {
-            "gl": "Abrazar o bebé ao volver",
-            "es": "Abrazar al bebé al volver"
-          },
-          "category": "adjective",
-          "lamina": "pal_safe_and_sound"
-        },
-        {
-          "id": "0_2.setembro.s2.who-s-this",
-          "en": "Who's this?",
-          "gl": "Quen é este?",
-          "es": "¿Quién es este?",
-          "tprAction": {
-            "gl": "Sinalar unha foto e agardar",
-            "es": "Señalar una foto y esperar"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.setembro.s2.here-s-grandad",
-          "en": "Here's Grandad!",
-          "gl": "Aquí está o avó!",
-          "es": "¡Aquí está el abuelo!",
-          "tprAction": {
-            "gl": "Descubrir a foto do avó",
-            "es": "Descubrir la foto del abuelo"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.setembro.s2.bye-for-now",
-          "en": "Bye for now!",
-          "gl": "Ata logo!",
-          "es": "¡Hasta luego!",
-          "tprAction": {
-            "gl": "Acenar dende a porta",
-            "es": "Saludar desde la puerta"
-          },
-          "category": "phrase",
-          "lamina": "pal_bye_for_now"
-        },
-        {
-          "id": "0_2.setembro.s2.with-grandma",
-          "en": "With Grandma",
-          "gl": "Coa avoa",
-          "es": "Con la abuela",
-          "tprAction": {
-            "gl": "Coller a man da avoa",
-            "es": "Coger la mano de la abuela"
-          },
-          "category": "complex"
-        }
-      ]
-    },
-    {
-      "semana": 3,
-      "tema": {
-        "gl": "Os primeiros sorrisos",
-        "es": "Las primeras sonrisas"
-      },
-      "palabras": [
-        {
-          "id": "0_2.setembro.s3.smile-face",
-          "en": "Smiley face",
-          "gl": "Cara sorrinte",
-          "es": "Cara sonriente",
-          "tprAction": {
-            "gl": "Debuxar un sorriso no aire",
-            "es": "Dibujar una sonrisa en el aire"
-          },
-          "category": "noun",
-          "lamina": "pal_smiley_face"
-        },
-        {
-          "id": "0_2.setembro.s3.giggle",
-          "en": "Giggle",
-          "gl": "Risiña",
-          "es": "Risita",
-          "tprAction": {
-            "gl": "Facer unha risiña ao bebé",
-            "es": "Hacer una risita al bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_giggle"
-        },
-        {
-          "id": "0_2.setembro.s3.eyelashes",
-          "en": "Eyelashes",
-          "gl": "Pestanas",
-          "es": "Pestañas",
-          "tprAction": {
-            "gl": "Pestanexar amodo preto do bebé",
-            "es": "Parpadear despacio cerca del bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_eyelashes"
-        },
-        {
-          "id": "0_2.setembro.s3.dimple",
-          "en": "Dimple",
-          "gl": "Coviña",
-          "es": "Hoyuelo",
-          "tprAction": {
-            "gl": "Tocar a coviña da meixela",
-            "es": "Tocar el hoyuelo de la mejilla"
-          },
-          "category": "noun",
-          "lamina": "pal_dimple"
-        },
-        {
-          "id": "0_2.setembro.s3.coo-coo",
-          "en": "Coo coo",
-          "gl": "Arrulo",
-          "es": "Arrullo",
-          "tprAction": {
-            "gl": "Arrular coma unha pomba",
-            "es": "Arrullar como una paloma"
-          },
-          "category": "noun",
-          "lamina": "pal_coo_coo"
-        },
-        {
-          "id": "0_2.setembro.s3.mobile",
-          "en": "Mobile",
-          "gl": "Móbil de berce",
-          "es": "Móvil de cuna",
-          "tprAction": {
-            "gl": "Facer xirar o móbil do berce",
-            "es": "Hacer girar el móvil de la cuna"
-          },
-          "category": "noun",
-          "lamina": "pal_mobile"
-        },
-        {
-          "id": "0_2.setembro.s3.rocking-chair",
-          "en": "Rocking chair",
-          "gl": "Cadeira de balance",
-          "es": "Mecedora",
-          "tprAction": {
-            "gl": "Randear na cadeira co bebé",
-            "es": "Mecerse en la silla con el bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_rocking_chair"
-        },
-        {
-          "id": "0_2.setembro.s3.beam",
-          "en": "Beam",
-          "gl": "Sorrir de orella a orella",
-          "es": "Sonreír de oreja a oreja",
-          "tprAction": {
-            "gl": "Sorrir moi grande ao bebé",
-            "es": "Sonreír muy grande al bebé"
-          },
-          "category": "verb",
-          "lamina": "vocab_66"
-        },
-        {
-          "id": "0_2.setembro.s3.gaze",
-          "en": "Gaze",
-          "gl": "Mirar fixamente",
-          "es": "Mirar fijamente",
-          "tprAction": {
-            "gl": "Mirar aos ollos do bebé en silencio",
-            "es": "Mirar a los ojos del bebé en silencio"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.setembro.s3.chuckle",
-          "en": "Chuckle",
-          "gl": "Rir baixiño",
-          "es": "Reír bajito",
-          "tprAction": {
-            "gl": "Rir baixiño preto da orella",
-            "es": "Reír bajito cerca de la oreja"
-          },
-          "category": "verb",
-          "lamina": "pal_chuckle"
-        },
-        {
-          "id": "0_2.setembro.s3.nuzzle",
-          "en": "Nuzzle",
-          "gl": "Aloumiñar co nariz",
-          "es": "Acariciar con la nariz",
-          "tprAction": {
-            "gl": "Tocar o nariz do bebé co nariz",
-            "es": "Tocar la nariz del bebé con la nariz"
-          },
-          "category": "verb",
-          "lamina": "pal_nuzzle"
-        },
-        {
-          "id": "0_2.setembro.s3.coax",
-          "en": "Coax",
-          "gl": "Animar con agarimo",
-          "es": "Animar con cariño",
-          "tprAction": {
-            "gl": "Chamar ao bebé con voz doce",
-            "es": "Llamar al bebé con voz dulce"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "0_2.setembro.s3.joyful",
-          "en": "Joyful",
-          "gl": "Ledo",
-          "es": "Gozoso",
-          "tprAction": {
-            "gl": "Levantar os brazos contentos",
-            "es": "Levantar los brazos contentos"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s3.bubbly-baby",
-          "en": "Bubbly baby",
-          "gl": "Bebé risoño",
-          "es": "Bebé risueño",
-          "tprAction": {
-            "gl": "Facer cóxegas e sorrir",
-            "es": "Hacer cosquillas y sonreír"
-          },
-          "category": "adjective",
-          "lamina": "pal_bubbly_baby"
-        },
-        {
-          "id": "0_2.setembro.s3.content",
-          "en": "Content",
-          "gl": "Satisfeito",
-          "es": "Satisfecho",
-          "tprAction": {
-            "gl": "Deixar o bebé tranquilo no colo",
-            "es": "Dejar al bebé tranquilo en el regazo"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s3.chubby",
-          "en": "Chubby",
-          "gl": "Gordiño",
-          "es": "Regordete",
-          "tprAction": {
-            "gl": "Apertar suave as pernas gordiñas",
-            "es": "Apretar suave las piernas regordetas"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s3.where-s-the-smile",
-          "en": "Where's the smile?",
-          "gl": "Onde está o sorriso?",
-          "es": "¿Dónde está la sonrisa?",
-          "tprAction": {
-            "gl": "Tapar e destapar a boca sorrindo",
-            "es": "Tapar y destapar la boca sonriendo"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.setembro.s3.there-it-is",
-          "en": "There it is!",
-          "gl": "Aí está!",
-          "es": "¡Ahí está!",
-          "tprAction": {
-            "gl": "Sinalar o sorriso do bebé",
-            "es": "Señalar la sonrisa del bebé"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.setembro.s3.smile-at-me",
-          "en": "Smile at me",
-          "gl": "Sorrí para min",
-          "es": "Sonríeme",
-          "tprAction": {
-            "gl": "Achegar a cara e sorrir",
-            "es": "Acercar la cara y sonreír"
-          },
-          "category": "complex",
-          "lamina": "pal_smile_at_me"
-        },
-        {
-          "id": "0_2.setembro.s3.eye-to-eye",
-          "en": "Eye to eye",
-          "gl": "Ollo con ollo",
-          "es": "Ojo con ojo",
-          "tprAction": {
-            "gl": "Poñerse á altura dos ollos do bebé",
-            "es": "Ponerse a la altura de los ojos del bebé"
-          },
-          "category": "complex",
-          "lamina": "pal_eye_to_eye"
-        }
-      ]
-    },
-    {
-      "semana": 4,
-      "tema": {
-        "gl": "Día a día na escola",
-        "es": "Día a día en la escuela"
-      },
-      "palabras": [
-        {
-          "id": "0_2.setembro.s4.changing-mat",
-          "en": "Changing mat",
-          "gl": "Cambiador",
-          "es": "Cambiador",
-          "tprAction": {
-            "gl": "Tender o bebé no cambiador",
-            "es": "Tumbar al bebé en el cambiador"
-          },
-          "category": "noun",
-          "lamina": "pal_changing_mat"
-        },
-        {
-          "id": "0_2.setembro.s4.high-chair",
-          "en": "High chair",
-          "gl": "Trona",
-          "es": "Trona",
-          "tprAction": {
-            "gl": "Sentar o bebé na trona",
-            "es": "Sentar al bebé en la trona"
-          },
-          "category": "noun",
-          "lamina": "pal_high_chair"
-        },
-        {
-          "id": "0_2.setembro.s4.pram",
-          "en": "Pram",
-          "gl": "Carriño",
-          "es": "Cochecito",
-          "tprAction": {
-            "gl": "Empurrar o carriño amodo",
-            "es": "Empujar el cochecito despacio"
-          },
-          "category": "noun",
-          "lamina": "pal_pram"
+          "lamina": "pal_family_table",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 51.42,
+          "nivel": "frecuente",
+          "curriculum_order": 10
         },
         {
           "id": "0_2.setembro.s4.sippy-cup",
@@ -787,137 +210,103 @@
             "es": "Acercar el vaso a los labios"
           },
           "category": "noun",
-          "lamina": "pal_sippy_cup"
+          "lamina": "pal_sippy_cup",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 40.21,
+          "nivel": "frecuente",
+          "curriculum_order": 11
         },
         {
-          "id": "0_2.setembro.s4.soft-toy",
-          "en": "Soft toy",
-          "gl": "Peluche",
-          "es": "Peluche",
+          "id": "0_2.setembro.s2.kiss-goodbye",
+          "en": "Kiss goodbye",
+          "gl": "Bicar ao despedirse",
+          "es": "Besar al despedirse",
           "tprAction": {
-            "gl": "Dar o peluche ao bebé",
-            "es": "Dar el peluche al bebé"
+            "gl": "Mandar un bico coa man",
+            "es": "Mandar un beso con la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_kiss_goodbye",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 51.11,
+          "nivel": "frecuente",
+          "curriculum_order": 12
+        },
+        {
+          "id": "0_2.setembro.s2.grandad",
+          "en": "Grandad",
+          "gl": "Avó",
+          "es": "Abuelo",
+          "tprAction": {
+            "gl": "Sinalar a foto do avó",
+            "es": "Señalar la foto del abuelo"
           },
           "category": "noun",
-          "lamina": "pal_soft_toy"
+          "lamina": "pal_grandad",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 29.53,
+          "nivel": "complementaria",
+          "curriculum_order": 13
         },
         {
-          "id": "0_2.setembro.s4.playmat",
-          "en": "Playmat",
-          "gl": "Alfombra de xogo",
-          "es": "Alfombra de juego",
+          "id": "0_2.setembro.s2.uncle",
+          "en": "Uncle",
+          "gl": "Tío",
+          "es": "Tío",
           "tprAction": {
-            "gl": "Tender o bebé na alfombra de xogo",
-            "es": "Tumbar al bebé en la alfombra de juego"
+            "gl": "Sinalar a foto do tío",
+            "es": "Señalar la foto del tío"
           },
           "category": "noun",
-          "lamina": "pal_playmat"
+          "lamina": "pal_uncle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 23.28,
+          "nivel": "complementaria",
+          "curriculum_order": 14
         },
         {
-          "id": "0_2.setembro.s4.routine",
-          "en": "Routine",
-          "gl": "Rutina",
-          "es": "Rutina",
+          "id": "0_2.setembro.s2.aunt",
+          "en": "Aunt",
+          "gl": "Tía",
+          "es": "Tía",
           "tprAction": {
-            "gl": "Tocar o reloxo e facer o mesmo cada día",
-            "es": "Tocar el reloj y hacer lo mismo cada día"
+            "gl": "Sinalar a foto da tía",
+            "es": "Señalar la foto de la tía"
           },
-          "category": "noun"
+          "category": "noun",
+          "lamina": "pal_aunt",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.25,
+          "nivel": "complementaria",
+          "curriculum_order": 15
         },
         {
-          "id": "0_2.setembro.s4.change",
-          "en": "Change",
-          "gl": "Cambiar",
-          "es": "Cambiar",
+          "id": "0_2.outubro.s2.smooth-skin",
+          "en": "Smooth skin",
+          "gl": "Pel suave",
+          "es": "Piel suave",
           "tprAction": {
-            "gl": "Cambiar o cueiro contando «un, dous»",
-            "es": "Cambiar el pañal contando «uno, dos»"
-          },
-          "category": "verb",
-          "lamina": "pal_change"
-        },
-        {
-          "id": "0_2.setembro.s4.lift",
-          "en": "Lift",
-          "gl": "Erguer",
-          "es": "Alzar",
-          "tprAction": {
-            "gl": "Erguer o bebé por riba da cabeza",
-            "es": "Alzar al bebé por encima de la cabeza"
-          },
-          "category": "verb",
-          "lamina": "pal_lift"
-        },
-        {
-          "id": "0_2.setembro.s4.lay-down",
-          "en": "Lay down",
-          "gl": "Deitar",
-          "es": "Acostar",
-          "tprAction": {
-            "gl": "Deitar o bebé de costas amodo",
-            "es": "Acostar al bebé boca arriba despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_lay_down"
-        },
-        {
-          "id": "0_2.setembro.s4.sip",
-          "en": "Sip",
-          "gl": "Beber a grolos",
-          "es": "Beber a sorbos",
-          "tprAction": {
-            "gl": "Facer un grolo pequeno do vaso",
-            "es": "Dar un sorbo pequeño del vaso"
-          },
-          "category": "verb",
-          "lamina": "pal_sip"
-        },
-        {
-          "id": "0_2.setembro.s4.burp",
-          "en": "Burp",
-          "gl": "Arrotar",
-          "es": "Eructar",
-          "tprAction": {
-            "gl": "Palmear as costas despois de comer",
-            "es": "Dar palmaditas en la espalda después de comer"
-          },
-          "category": "verb",
-          "lamina": "pal_burp"
-        },
-        {
-          "id": "0_2.setembro.s4.fresh-and-clean",
-          "en": "Fresh and clean",
-          "gl": "Limpo e fresco",
-          "es": "Limpio y fresco",
-          "tprAction": {
-            "gl": "Cheirar o bebé despois do cambio",
-            "es": "Oler al bebé después del cambio"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.setembro.s4.comfortable",
-          "en": "Comfortable",
-          "gl": "Cómodo",
-          "es": "Cómodo",
-          "tprAction": {
-            "gl": "Colocar un coxín detrás das costas",
-            "es": "Colocar un cojín detrás de la espalda"
+            "gl": "Acariñar a meixela co dorso da man",
+            "es": "Acariciar la mejilla con el dorso de la mano"
           },
           "category": "adjective",
-          "lamina": "pal_comfortable"
-        },
-        {
-          "id": "0_2.setembro.s4.full-up",
-          "en": "Full up",
-          "gl": "Farto",
-          "es": "Lleno",
-          "tprAction": {
-            "gl": "Tocar a barriga despois de comer",
-            "es": "Tocar la barriga después de comer"
-          },
-          "category": "adjective",
-          "lamina": "pal_full_up"
+          "lamina": "pal_smooth_skin",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 20.4,
+          "nivel": "complementaria",
+          "curriculum_order": 16
         },
         {
           "id": "0_2.setembro.s4.cuddly",
@@ -929,54 +318,553 @@
             "es": "Apretar el peluche contra el pecho"
           },
           "category": "adjective",
-          "lamina": "pal_cuddly"
+          "lamina": "pal_cuddly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 17
+        }
+      ]
+    },
+    {
+      "semana": 3,
+      "tema": {
+        "gl": "Os primeiros sorrisos",
+        "es": "Las primeras sonrisas"
+      },
+      "palabras": [
+        {
+          "id": "3_4.maio.s1.splash",
+          "en": "Splash",
+          "gl": "Salpicar",
+          "es": "Salpicar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Salpicar auga imaxinaria coas mans",
+            "es": "Salpicar agua imaginaria con las manos"
+          },
+          "lamina": "charco",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 59.8,
+          "nivel": "prioritaria",
+          "curriculum_order": 18
         },
         {
-          "id": "0_2.setembro.s4.nappy-time",
-          "en": "Nappy time!",
-          "gl": "Hora do cueiro!",
-          "es": "¡Hora del pañal!",
+          "id": "0_2.maio.s1.water-tray",
+          "en": "Water tray",
+          "gl": "Bandexa de auga",
+          "es": "Bandeja de agua",
           "tprAction": {
-            "gl": "Coller o cueiro e amosalo",
-            "es": "Coger el pañal y enseñarlo"
+            "gl": "Pousar as mans na bandexa",
+            "es": "Posar las manos en la bandeja"
           },
-          "category": "phrase",
-          "lamina": "pal_nappy_time"
+          "category": "noun",
+          "lamina": "pal_water_tray",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 44.5,
+          "nivel": "frecuente",
+          "curriculum_order": 19
         },
         {
-          "id": "0_2.setembro.s4.up-you-come",
-          "en": "Up you come!",
-          "gl": "Arriba!",
-          "es": "¡Arriba!",
+          "id": "0_2.novembro.s4.sponge-ball",
+          "en": "Sponge ball",
+          "gl": "Pelota de esponxa",
+          "es": "Pelota de esponja",
           "tprAction": {
-            "gl": "Levantar o bebé do chan",
-            "es": "Levantar al bebé del suelo"
+            "gl": "Apertar a pelota de esponxa",
+            "es": "Apretar la pelota de esponja"
           },
-          "category": "phrase"
+          "category": "noun",
+          "lamina": "pal_sponge_ball",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 38.77,
+          "nivel": "frecuente",
+          "curriculum_order": 20
         },
         {
-          "id": "0_2.setembro.s4.all-done",
-          "en": "All done!",
-          "gl": "Xa está!",
-          "es": "¡Ya está!",
+          "id": "0_2.xaneiro.s4.wind-chime",
+          "en": "Wind chime",
+          "gl": "Campaíñas de vento",
+          "es": "Campanillas de viento",
           "tprAction": {
-            "gl": "Abrir as mans ao rematar",
-            "es": "Abrir las manos al terminar"
+            "gl": "Mover as campaíñas amodo",
+            "es": "Mover las campanitas despacio"
           },
-          "category": "phrase",
-          "lamina": "pal_02_all_done"
+          "category": "noun",
+          "lamina": "pal_wind_chime",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 27.44,
+          "nivel": "complementaria",
+          "curriculum_order": 21
         },
         {
-          "id": "0_2.setembro.s4.before-and-after",
-          "en": "Before and after",
-          "gl": "Antes e despois",
-          "es": "Antes y después",
+          "id": "0_2.setembro.s3.mobile",
+          "en": "Mobile",
+          "gl": "Móbil de berce",
+          "es": "Móvil de cuna",
           "tprAction": {
-            "gl": "Sinalar o cueiro sucio e despois o limpo",
-            "es": "Señalar el pañal sucio y luego el limpio"
+            "gl": "Facer xirar o móbil do berce",
+            "es": "Hacer girar el móvil de la cuna"
           },
-          "category": "complex",
-          "lamina": "pal_before_and_after"
+          "category": "noun",
+          "lamina": "pal_mobile",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.08,
+          "nivel": "complementaria",
+          "curriculum_order": 22
+        },
+        {
+          "id": "0_2.setembro.s2.photo-album",
+          "en": "Photo album",
+          "gl": "Álbum de fotos",
+          "es": "Álbum de fotos",
+          "tprAction": {
+            "gl": "Pasar as follas do álbum xuntos",
+            "es": "Pasar las hojas del álbum juntos"
+          },
+          "category": "noun",
+          "lamina": "pal_photo_album",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.45,
+          "nivel": "complementaria",
+          "curriculum_order": 23
+        },
+        {
+          "id": "0_2.setembro.s3.eyelashes",
+          "en": "Eyelashes",
+          "gl": "Pestanas",
+          "es": "Pestañas",
+          "tprAction": {
+            "gl": "Pestanexar amodo preto do bebé",
+            "es": "Parpadear despacio cerca del bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_eyelashes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 24
+        },
+        {
+          "id": "0_2.abril.s2.wellies",
+          "en": "Wellies",
+          "gl": "Botas de auga",
+          "es": "Botas de agua",
+          "tprAction": {
+            "gl": "Poñer as botiñas ao bebé",
+            "es": "Poner las botitas al bebé"
+          },
+          "category": "noun",
+          "lamina": "botas",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 25
+        },
+        {
+          "id": "0_2.decembro.s1.snowsuit",
+          "en": "Snowsuit",
+          "gl": "Buzo de neve",
+          "es": "Buzo de nieve",
+          "tprAction": {
+            "gl": "Meter as pernas no buzo",
+            "es": "Meter las piernas en el buzo"
+          },
+          "category": "noun",
+          "lamina": "pal_snowsuit",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 26
+        },
+        {
+          "id": "0_2.outubro.s4.gums",
+          "en": "Gums",
+          "gl": "Enxivas",
+          "es": "Encías",
+          "tprAction": {
+            "gl": "Masaxear as enxivas cun mordedor",
+            "es": "Masajear las encías con un mordedor"
+          },
+          "category": "noun",
+          "lamina": "pal_gums",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 27
+        },
+        {
+          "id": "0_2.setembro.s3.dimple",
+          "en": "Dimple",
+          "gl": "Coviña",
+          "es": "Hoyuelo",
+          "tprAction": {
+            "gl": "Tocar a coviña da meixela",
+            "es": "Tocar el hoyuelo de la mejilla"
+          },
+          "category": "noun",
+          "lamina": "pal_dimple",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 28
+        }
+      ]
+    },
+    {
+      "semana": 4,
+      "tema": {
+        "gl": "Día a día na escola",
+        "es": "Día a día en la escuela"
+      },
+      "palabras": [
+        {
+          "id": "0_2.xuno.s2.little-fish",
+          "en": "Little fish",
+          "gl": "Peixiño",
+          "es": "Pececito",
+          "tprAction": {
+            "gl": "Mover a man coma un peixiño",
+            "es": "Mover la mano como un pececito"
+          },
+          "category": "noun",
+          "lamina": "pal_little_fish",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 59.3,
+          "nivel": "prioritaria",
+          "curriculum_order": 29
+        },
+        {
+          "id": "0_2.setembro.s4.soft-toy",
+          "en": "Soft toy",
+          "gl": "Peluche",
+          "es": "Peluche",
+          "tprAction": {
+            "gl": "Dar o peluche ao bebé",
+            "es": "Dar el peluche al bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_soft_toy",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 56.5,
+          "nivel": "prioritaria",
+          "curriculum_order": 30
+        },
+        {
+          "id": "0_2.xuno.s4.memory-box",
+          "en": "Memory box",
+          "gl": "Caixa dos recordos",
+          "es": "Caja de los recuerdos",
+          "tprAction": {
+            "gl": "Gardar un debuxo na caixa",
+            "es": "Guardar un dibujo en la caja"
+          },
+          "category": "noun",
+          "lamina": "vocab_56",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 56.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 31
+        },
+        {
+          "id": "0_2.outubro.s4.foot",
+          "en": "Foot",
+          "gl": "Pé",
+          "es": "Pie",
+          "tprAction": {
+            "gl": "Coller un pé coa man",
+            "es": "Coger un pie con la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_foot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 54.37,
+          "nivel": "prioritaria",
+          "curriculum_order": 32
+        },
+        {
+          "id": "0_2.setembro.s4.high-chair",
+          "en": "High chair",
+          "gl": "Trona",
+          "es": "Trona",
+          "tprAction": {
+            "gl": "Sentar o bebé na trona",
+            "es": "Sentar al bebé en la trona"
+          },
+          "category": "noun",
+          "lamina": "pal_high_chair",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 52.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 33
+        },
+        {
+          "id": "0_2.abril.s3.water-it",
+          "en": "Water it",
+          "gl": "Regala",
+          "es": "Regarla",
+          "tprAction": {
+            "gl": "Botar auga co regador",
+            "es": "Echar agua con la regadera"
+          },
+          "category": "verb",
+          "lamina": "pal_water_it",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 63.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 34
+        },
+        {
+          "id": "0_2.xuno.s2.blow-bubbles-in-water",
+          "en": "Blow bubbles in water",
+          "gl": "Facer burbullas na auga",
+          "es": "Hacer burbujas en el agua",
+          "tprAction": {
+            "gl": "Soprar na auga cos beizos",
+            "es": "Soplar en el agua con los labios"
+          },
+          "category": "verb",
+          "lamina": "pal_blow_bubbles_in_water",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 62.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 35
+        },
+        {
+          "id": "0_2.maio.s1.kick-water",
+          "en": "Kick water",
+          "gl": "Patexar na auga",
+          "es": "Patalear en el agua",
+          "tprAction": {
+            "gl": "Mover as pernas na auga",
+            "es": "Mover las piernas en el agua"
+          },
+          "category": "verb",
+          "lamina": "pal_kick_water",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 52.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 36
+        },
+        {
+          "id": "0_2.decembro.s1.hot-water-bottle",
+          "en": "Hot water bottle",
+          "gl": "Bolsa de auga quente",
+          "es": "Bolsa de agua caliente",
+          "tprAction": {
+            "gl": "Poñer a bolsa morna na barriga",
+            "es": "Poner la bolsa templada en la barriga"
+          },
+          "category": "noun",
+          "lamina": "pal_hot_water_bottle",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 48.8,
+          "nivel": "frecuente",
+          "curriculum_order": 37
+        },
+        {
+          "id": "0_2.maio.s4.air",
+          "en": "Air",
+          "gl": "Aire",
+          "es": "Aire",
+          "tprAction": {
+            "gl": "Mover a man no aire",
+            "es": "Mover la mano en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_air",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 46.67,
+          "nivel": "frecuente",
+          "curriculum_order": 38
+        },
+        {
+          "id": "0_2.setembro.s3.rocking-chair",
+          "en": "Rocking chair",
+          "gl": "Cadeira de balance",
+          "es": "Mecedora",
+          "tprAction": {
+            "gl": "Randear na cadeira co bebé",
+            "es": "Mecerse en la silla con el bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_rocking_chair",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 36.04,
+          "nivel": "complementaria",
+          "curriculum_order": 39
+        },
+        {
+          "id": "0_2.setembro.s1.nursery",
+          "en": "Nursery",
+          "gl": "Escola infantil",
+          "es": "Escuela infantil",
+          "tprAction": {
+            "gl": "Sinalar a porta da escola ao chegar",
+            "es": "Señalar la puerta de la escuela al llegar"
+          },
+          "category": "noun",
+          "lamina": "pal_nursery",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 35.76,
+          "nivel": "complementaria",
+          "curriculum_order": 40
+        },
+        {
+          "id": "0_2.maio.s4.bubble-mixture",
+          "en": "Bubble mixture",
+          "gl": "Auga con xabón",
+          "es": "Agua con jabón",
+          "tprAction": {
+            "gl": "Mollar a variña no bote",
+            "es": "Mojar la varita en el bote"
+          },
+          "category": "noun",
+          "lamina": "pal_bubble_mixture",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 31.7,
+          "nivel": "complementaria",
+          "curriculum_order": 41
+        },
+        {
+          "id": "0_2.setembro.s4.changing-mat",
+          "en": "Changing mat",
+          "gl": "Cambiador",
+          "es": "Cambiador",
+          "tprAction": {
+            "gl": "Tender o bebé no cambiador",
+            "es": "Tumbar al bebé en el cambiador"
+          },
+          "category": "noun",
+          "lamina": "pal_changing_mat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.08,
+          "nivel": "complementaria",
+          "curriculum_order": 42
+        },
+        {
+          "id": "0_2.setembro.s1.cot",
+          "en": "Cot",
+          "gl": "Berce",
+          "es": "Cuna",
+          "tprAction": {
+            "gl": "Pousar o bebé no berce con coidado",
+            "es": "Dejar al bebé en la cuna con cuidado"
+          },
+          "category": "noun",
+          "lamina": "vocab_60",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 21.82,
+          "nivel": "complementaria",
+          "curriculum_order": 43
+        },
+        {
+          "id": "0_2.xuno.s4.handprint",
+          "en": "Handprint",
+          "gl": "Pegada da man",
+          "es": "Huella de la mano",
+          "tprAction": {
+            "gl": "Pousar a man con pintura no papel",
+            "es": "Posar la mano con pintura en el papel"
+          },
+          "category": "noun",
+          "lamina": "pal_handprint",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 44
+        },
+        {
+          "id": "0_2.abril.s1.sunbeam",
+          "en": "Sunbeam",
+          "gl": "Raio de sol",
+          "es": "Rayo de sol",
+          "tprAction": {
+            "gl": "Pousar a man no raio de sol",
+            "es": "Posar la mano en el rayo de sol"
+          },
+          "category": "noun",
+          "lamina": "pal_sunbeam",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 45
+        },
+        {
+          "id": "0_2.setembro.s4.playmat",
+          "en": "Playmat",
+          "gl": "Alfombra de xogo",
+          "es": "Alfombra de juego",
+          "tprAction": {
+            "gl": "Tender o bebé na alfombra de xogo",
+            "es": "Tumbar al bebé en la alfombra de juego"
+          },
+          "category": "noun",
+          "lamina": "pal_playmat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 46
         }
       ]
     }

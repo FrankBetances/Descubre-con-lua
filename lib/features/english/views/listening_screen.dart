@@ -50,6 +50,21 @@ class ListeningScreen extends StatefulWidget {
   /// Las categorías que se escuchan: frases y órdenes encadenadas.
   static const Set<String> categorias = {'phrase', 'complex'};
 
+  /// Las frases del mes (o, en 0-2 y 2-3 donde no hay frases/estructuras
+  /// complejas por edad, las palabras concretas del mes en orden curricular).
+  static List<PalabraNoCurso> frasesDoMes(CursoTpr curso, int mes) {
+    final frases = [
+      for (final p in curso.palabrasEnOrde)
+        if (p.mesCalendario == mes && categorias.contains(p.palabra.category))
+          p,
+    ];
+    if (frases.isNotEmpty) return frases;
+    return [
+      for (final p in curso.palabrasEnOrde)
+        if (p.mesCalendario == mes) p,
+    ];
+  }
+
   @override
   State<ListeningScreen> createState() => _ListeningScreenState();
 }
@@ -78,12 +93,7 @@ class _ListeningScreenState extends State<ListeningScreen> {
   List<PalabraNoCurso> get _frases {
     final curso = widget.programa?.curso(_curso);
     if (curso == null) return const [];
-    return [
-      for (final p in curso.palabrasEnOrde)
-        if (p.mesCalendario == _mes &&
-            ListeningScreen.categorias.contains(p.palabra.category))
-          p,
-    ];
+    return ListeningScreen.frasesDoMes(curso, _mes);
   }
 
   void _ir(void Function() cambio) {

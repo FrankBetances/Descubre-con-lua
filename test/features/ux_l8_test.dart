@@ -418,10 +418,10 @@ void main() {
         expect(find.byKey(ValueKey('ponte_palabra_${outubro.first.id}')),
             findsOneWidget);
 
-        await tester.tap(find.byKey(const ValueKey('ponte_mes_4')));
+        await tester.tap(find.byKey(const ValueKey('ponte_mes_3')));
         await tester.pumpAndSettle();
-        final abril = ponte.doMes('curso_5_6', 4);
-        expect(find.byKey(ValueKey('ponte_palabra_${abril.first.id}')),
+        final marzo = ponte.doMes('curso_5_6', 3);
+        expect(find.byKey(ValueKey('ponte_palabra_${marzo.first.id}')),
             findsOneWidget);
 
         await tester.tap(find.byKey(const ValueKey('selector_idade')));
@@ -432,8 +432,8 @@ void main() {
             find.byKey(const ValueKey('ponte_ao_dia_baleiro')), findsOneWidget);
         expect(
             find.textContaining(gl
-                ? 'En abril, nin as asembleas nin os contos de 0-2 anos'
-                : 'En abril, ni las asambleas ni los cuentos de 0-2 años'),
+                ? 'En marzo, nin as asembleas nin os contos de 0-2 anos'
+                : 'En marzo, ni las asambleas ni los cuentos de 0-2 años'),
             findsOneWidget);
       });
     }

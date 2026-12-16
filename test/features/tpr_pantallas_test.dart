@@ -283,8 +283,10 @@ void main() {
               reason: 'Hoxe desborda en $etiqueta.');
           await baixarAsPalabras(tester);
           final plan = curso.planDoDia(9, 4, 3)!;
-          expect(plan.newWords, hasLength(5));
-          expect(plan.reviewWords, hasLength(10));
+          final s94 = curso.semana(9, 4)!;
+          expect(plan.newWords.length + plan.reviewWords.length,
+              lessThanOrEqualTo(s94.palabras.length));
+          expect(plan.newWords, isNotEmpty);
           await abrirPliegue(tester, palabras);
           compruebaPalabras(palabras, plan, lang);
           expect(
@@ -334,7 +336,8 @@ void main() {
           await baixarAsPalabras(tester);
           final plan = curso.planDoDia(9, 4, 5)!;
           expect(plan.newWords, isEmpty);
-          expect(plan.reviewWords, hasLength(20));
+          expect(
+              plan.reviewWords, hasLength(curso.semana(9, 4)!.palabras.length));
           await abrirPliegue(tester, palabras);
           compruebaPalabras(palabras, plan, lang);
           // As vinte, por bloques: o reto xógase así (no en 0-2, que trabaja
@@ -410,13 +413,8 @@ void main() {
             findsOneWidget);
         expect(
             find.textContaining(gl
-                ? '5 palabras novas ao día × 4 días = 20 por semana'
-                : '5 palabras nuevas al día × 4 días = 20 por semana'),
-            findsOneWidget);
-        expect(find.textContaining('20 × 4 semanas = 80'), findsOneWidget);
-        expect(find.textContaining('80 × 10 meses = 800 palabras'),
-            findsOneWidget);
-        expect(find.textContaining('800 × 5 cursos = 4.000 palabras'),
+                ? '4.000 palabras en 5 cursos'
+                : '4.000 palabras en 5 cursos'),
             findsOneWidget);
         expect(erroresDe(tester), isEmpty,
             reason: 'A folla das 4.000 desborda en $etiqueta.');
@@ -427,7 +425,10 @@ void main() {
         for (final c in programa.cursos) {
           final fila = find.textContaining(
               '${c.etiqueta.resolve(lang)} '
-              '800 palabras · trimestres 320 · 240 · 240',
+              '${c.totalPalabras} palabras · trimestres '
+              '${c.palabrasEnMeses(const [9, 10, 11, 12])} · '
+              '${c.palabrasEnMeses(const [1, 2, 3])} · '
+              '${c.palabrasEnMeses(const [4, 5, 6])}',
               skipOffstage: false);
           // Sin `skipOffstage`, una fila que asoma justo por debajo del borde
           // no cuenta como encontrada y el arrastre la salta.

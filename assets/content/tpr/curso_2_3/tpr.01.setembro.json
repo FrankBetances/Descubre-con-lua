@@ -13,112 +13,76 @@
       },
       "palabras": [
         {
-          "id": "2_3.setembro.s1.classroom",
-          "en": "Classroom",
-          "gl": "Aula",
-          "es": "Aula",
+          "id": "2_3.decembro.s3.zip-up",
+          "en": "Zip up",
+          "gl": "Subir a cremalleira",
+          "es": "Subir la cremallera",
           "tprAction": {
-            "gl": "Abrir os brazos dentro da aula",
-            "es": "Abrir los brazos dentro del aula"
-          },
-          "category": "noun",
-          "lamina": "pal_classroom"
-        },
-        {
-          "id": "2_3.setembro.s1.peg",
-          "en": "Peg",
-          "gl": "Percha co nome",
-          "es": "Percha con el nombre",
-          "tprAction": {
-            "gl": "Colgar a mochila na súa percha",
-            "es": "Colgar la mochila en su percha"
-          },
-          "category": "noun",
-          "lamina": "pal_peg"
-        },
-        {
-          "id": "2_3.setembro.s1.lunchbox",
-          "en": "Lunchbox",
-          "gl": "Fiambreira",
-          "es": "Fiambrera",
-          "tprAction": {
-            "gl": "Abrir e pechar a fiambreira",
-            "es": "Abrir y cerrar la fiambrera"
-          },
-          "category": "noun",
-          "lamina": "pal_lunchbox"
-        },
-        {
-          "id": "2_3.setembro.s1.water-cup",
-          "en": "Water cup",
-          "gl": "Vaso de auga",
-          "es": "Vaso de agua",
-          "tprAction": {
-            "gl": "Beber do propio vaso",
-            "es": "Beber del propio vaso"
-          },
-          "category": "noun",
-          "lamina": "pal_water_cup"
-        },
-        {
-          "id": "2_3.setembro.s1.name-tag",
-          "en": "Name tag",
-          "gl": "Etiqueta do nome",
-          "es": "Etiqueta del nombre",
-          "tprAction": {
-            "gl": "Sinalar a etiqueta co nome",
-            "es": "Señalar la etiqueta con el nombre"
-          },
-          "category": "noun",
-          "lamina": "pal_name_tag"
-        },
-        {
-          "id": "2_3.setembro.s1.toy-box",
-          "en": "Toy box",
-          "gl": "Caixa dos xoguetes",
-          "es": "Caja de los juguetes",
-          "tprAction": {
-            "gl": "Meter un xoguete na caixa",
-            "es": "Meter un juguete en la caja"
-          },
-          "category": "noun",
-          "lamina": "pal_toy_box"
-        },
-        {
-          "id": "2_3.setembro.s1.shelf",
-          "en": "Shelf",
-          "gl": "Estante",
-          "es": "Estante",
-          "tprAction": {
-            "gl": "Pousar un libro no estante",
-            "es": "Dejar un libro en el estante"
-          },
-          "category": "noun",
-          "lamina": "pal_shelf"
-        },
-        {
-          "id": "2_3.setembro.s1.put-away",
-          "en": "Put away",
-          "gl": "Gardar",
-          "es": "Guardar",
-          "tprAction": {
-            "gl": "Gardar un bloque no seu sitio",
-            "es": "Guardar un bloque en su sitio"
+            "gl": "Subir a cremalleira ata arriba",
+            "es": "Subir la cremallera hasta arriba"
           },
           "category": "verb",
-          "lamina": "pal_put_away"
+          "lamina": "pal_zip_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 68.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 1
         },
         {
-          "id": "2_3.setembro.s1.line-up",
-          "en": "Line up",
-          "gl": "Poñerse en fila",
-          "es": "Ponerse en fila",
+          "id": "2_3.xuno.s3.turn-over-a-stone",
+          "en": "Turn over a stone",
+          "gl": "Darlle a volta a unha pedra",
+          "es": "Dar la vuelta a una piedra",
           "tprAction": {
-            "gl": "Poñerse un detrás doutro",
-            "es": "Ponerse uno detrás de otro"
+            "gl": "Virar unha pedra con coidado",
+            "es": "Voltear una piedra con cuidado"
           },
           "category": "verb",
-          "lamina": "pal_line_up"
+          "lamina": "pal_turn_over_a_stone",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 63.21,
+          "nivel": "prioritaria",
+          "curriculum_order": 2
+        },
+        {
+          "id": "2_3.maio.s4.take-down",
+          "en": "Take down",
+          "gl": "Recoller a roupa",
+          "es": "Descolgar",
+          "tprAction": {
+            "gl": "Quitar a roupa da corda",
+            "es": "Quitar la ropa de la cuerda"
+          },
+          "category": "verb",
+          "lamina": "pal_take_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 59.88,
+          "nivel": "prioritaria",
+          "curriculum_order": 3
+        },
+        {
+          "id": "0_2.novembro.s2.float-down",
+          "en": "Float down",
+          "gl": "Baixar flotando",
+          "es": "Bajar flotando",
+          "tprAction": {
+            "gl": "Baixar a man amodo coma unha folla",
+            "es": "Bajar la mano despacio como una hoja"
+          },
+          "category": "verb",
+          "lamina": "pal_float_down",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 56.4,
+          "nivel": "frecuente",
+          "curriculum_order": 4
         },
         {
           "id": "2_3.setembro.s1.hang-up",
@@ -130,7 +94,85 @@
             "es": "Colgar el abrigo en la percha"
           },
           "category": "verb",
-          "lamina": "pal_hang_up"
+          "lamina": "pal_hang_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.94,
+          "nivel": "frecuente",
+          "curriculum_order": 5
+        },
+        {
+          "id": "0_2.xuno.s3.cool-down",
+          "en": "Cool down",
+          "gl": "Refrescarse",
+          "es": "Refrescarse",
+          "tprAction": {
+            "gl": "Mollar a caluga con auga",
+            "es": "Mojar la nuca con agua"
+          },
+          "category": "verb",
+          "lamina": "pal_cool_down",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 52.41,
+          "nivel": "frecuente",
+          "curriculum_order": 6
+        },
+        {
+          "id": "2_3.setembro.s1.name-tag",
+          "en": "Name tag",
+          "gl": "Etiqueta do nome",
+          "es": "Etiqueta del nombre",
+          "tprAction": {
+            "gl": "Sinalar a etiqueta co nome",
+            "es": "Señalar la etiqueta con el nombre"
+          },
+          "category": "noun",
+          "lamina": "pal_name_tag",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 23.31,
+          "nivel": "complementaria",
+          "curriculum_order": 7
+        },
+        {
+          "id": "2_3.setembro.s1.lunchbox",
+          "en": "Lunchbox",
+          "gl": "Fiambreira",
+          "es": "Fiambrera",
+          "tprAction": {
+            "gl": "Abrir e pechar a fiambreira",
+            "es": "Abrir y cerrar la fiambrera"
+          },
+          "category": "noun",
+          "lamina": "pal_lunchbox",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 8
+        },
+        {
+          "id": "0_2.maio.s2.pat-dry",
+          "en": "Pat dry",
+          "gl": "Secar a palmadiñas",
+          "es": "Secar a toquecitos",
+          "tprAction": {
+            "gl": "Secar a pel a palmadiñas",
+            "es": "Secar la piel a toquecitos"
+          },
+          "category": "verb",
+          "lamina": "pal_pat_dry",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 47.6,
+          "nivel": "complementaria",
+          "curriculum_order": 9
         },
         {
           "id": "2_3.setembro.s1.say-hello",
@@ -142,7 +184,31 @@
             "es": "Saludar a un compañero"
           },
           "category": "verb",
-          "lamina": "pal_say_hello"
+          "lamina": "pal_say_hello",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 40.26,
+          "nivel": "complementaria",
+          "curriculum_order": 10
+        },
+        {
+          "id": "0_2.maio.s4.float-away",
+          "en": "Float away",
+          "gl": "Irse voando",
+          "es": "Irse flotando",
+          "tprAction": {
+            "gl": "Seguir a burbulla coa mirada",
+            "es": "Seguir la burbuja con la mirada"
+          },
+          "category": "verb",
+          "lamina": "pal_float_away",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 35.39,
+          "nivel": "complementaria",
+          "curriculum_order": 11
         },
         {
           "id": "2_3.setembro.s1.bring",
@@ -154,100 +220,67 @@
             "es": "Traer un juguete a la alfombra"
           },
           "category": "verb",
-          "lamina": "pal_bring"
+          "lamina": "pal_bring",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.42,
+          "nivel": "complementaria",
+          "curriculum_order": 12
         },
         {
-          "id": "2_3.setembro.s1.neat",
-          "en": "Neat",
-          "gl": "Ordenado",
-          "es": "Ordenado",
+          "id": "2_3.setembro.s4.invite",
+          "en": "Invite",
+          "gl": "Convidar",
+          "es": "Invitar",
           "tprAction": {
-            "gl": "Aliñar os zapatos xuntos",
-            "es": "Alinear los zapatos juntos"
+            "gl": "Chamar a un amigo coa man",
+            "es": "Llamar a un amigo con la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_invite",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.23,
+          "nivel": "complementaria",
+          "curriculum_order": 13
+        },
+        {
+          "id": "0_2.novembro.s4.cool-to-touch",
+          "en": "Cool to touch",
+          "gl": "Fresco ao tacto",
+          "es": "Fresco al tacto",
+          "tprAction": {
+            "gl": "Pousar a man nunha pedra fresca",
+            "es": "Posar la mano en una piedra fresca"
           },
           "category": "adjective",
-          "lamina": "pal_neat"
+          "lamina": "pal_cool_to_touch",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 42.95,
+          "nivel": "complementaria",
+          "curriculum_order": 14
         },
         {
-          "id": "2_3.setembro.s1.nearby",
-          "en": "Nearby",
-          "gl": "Preto",
-          "es": "Cerca",
+          "id": "0_2.xuno.s3.cool-shade",
+          "en": "Cool shade",
+          "gl": "Sombra fresca",
+          "es": "Sombra fresca",
           "tprAction": {
-            "gl": "Sentarse preto dun amigo",
-            "es": "Sentarse cerca de un amigo"
+            "gl": "Sentarse á sombra",
+            "es": "Sentarse a la sombra"
           },
           "category": "adjective",
-          "lamina": "pal_nearby"
-        },
-        {
-          "id": "2_3.setembro.s1.welcome-back",
-          "en": "Welcome back",
-          "gl": "De volta",
-          "es": "De vuelta",
-          "tprAction": {
-            "gl": "Abrir os brazos contentos",
-            "es": "Abrir los brazos contentos"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.setembro.s1.grown-up",
-          "en": "Grown-up",
-          "gl": "Maior",
-          "es": "Mayor",
-          "tprAction": {
-            "gl": "Estirarse moi alto",
-            "es": "Estirarse muy alto"
-          },
-          "category": "adjective",
-          "lamina": "pal_grown_up"
-        },
-        {
-          "id": "2_3.setembro.s1.where-does-it-go",
-          "en": "Where does it go?",
-          "gl": "Onde vai?",
-          "es": "¿Dónde va?",
-          "tprAction": {
-            "gl": "Coller un xoguete e mirar arredor",
-            "es": "Coger un juguete y mirar alrededor"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.setembro.s1.it-goes-here",
-          "en": "It goes here",
-          "gl": "Vai aquí",
-          "es": "Va aquí",
-          "tprAction": {
-            "gl": "Pousar o xoguete no seu sitio",
-            "es": "Dejar el juguete en su sitio"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.setembro.s1.coat-on-the-peg",
-          "en": "Coat on the peg",
-          "gl": "Abrigo na percha",
-          "es": "Abrigo en la percha",
-          "tprAction": {
-            "gl": "Colgar o abrigo",
-            "es": "Colgar el abrigo"
-          },
-          "category": "complex",
-          "lamina": "pal_coat_on_the_peg"
-        },
-        {
-          "id": "2_3.setembro.s1.back-in-the-box",
-          "en": "Back in the box",
-          "gl": "Outra vez na caixa",
-          "es": "Otra vez en la caja",
-          "tprAction": {
-            "gl": "Meter o xoguete na caixa",
-            "es": "Meter el juguete en la caja"
-          },
-          "category": "complex",
-          "lamina": "pal_back_in_the_box"
+          "lamina": "pal_cool_shade",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 29.6,
+          "nivel": "complementaria",
+          "curriculum_order": 15
         }
       ]
     },
@@ -259,157 +292,40 @@
       },
       "palabras": [
         {
-          "id": "2_3.setembro.s2.building-blocks",
-          "en": "Building blocks",
-          "gl": "Bloques de construír",
-          "es": "Bloques de construcción",
+          "id": "2_3.maio.s2.brush-up-and-down",
+          "en": "Brush up and down",
+          "gl": "Cepillar arriba e abaixo",
+          "es": "Cepillar arriba y abajo",
           "tprAction": {
-            "gl": "Poñer un bloque sobre outro",
-            "es": "Poner un bloque sobre otro"
-          },
-          "category": "noun"
-        },
-        {
-          "id": "2_3.setembro.s2.tower",
-          "en": "Tower",
-          "gl": "Torre",
-          "es": "Torre",
-          "tprAction": {
-            "gl": "Facer unha torre alta",
-            "es": "Hacer una torre alta"
-          },
-          "category": "noun",
-          "lamina": "pal_tower"
-        },
-        {
-          "id": "2_3.setembro.s2.train-set",
-          "en": "Train set",
-          "gl": "Tren de xoguete",
-          "es": "Tren de juguete",
-          "tprAction": {
-            "gl": "Empurrar o tren pola vía",
-            "es": "Empujar el tren por la vía"
-          },
-          "category": "noun",
-          "lamina": "pal_train_set"
-        },
-        {
-          "id": "2_3.setembro.s2.toy-car",
-          "en": "Toy car",
-          "gl": "Coche de xoguete",
-          "es": "Cochecito",
-          "tprAction": {
-            "gl": "Rodar o coche pola mesa",
-            "es": "Rodar el cochecito por la mesa"
-          },
-          "category": "noun",
-          "lamina": "pal_toy_car"
-        },
-        {
-          "id": "2_3.setembro.s2.play-dough",
-          "en": "Play dough",
-          "gl": "Plastilina",
-          "es": "Plastilina",
-          "tprAction": {
-            "gl": "Facer unha bóla de plastilina",
-            "es": "Hacer una bola de plastilina"
-          },
-          "category": "noun",
-          "lamina": "pal_play_dough"
-        },
-        {
-          "id": "2_3.setembro.s2.puzzle",
-          "en": "Puzzle",
-          "gl": "Crebacabezas",
-          "es": "Puzle",
-          "tprAction": {
-            "gl": "Encaixar unha peza",
-            "es": "Encajar una pieza"
-          },
-          "category": "noun",
-          "lamina": "pal_puzzle"
-        },
-        {
-          "id": "2_3.setembro.s2.tea-set",
-          "en": "Tea set",
-          "gl": "Xogo de té",
-          "es": "Juego de té",
-          "tprAction": {
-            "gl": "Servir té de xoguete",
-            "es": "Servir té de juguete"
-          },
-          "category": "noun",
-          "lamina": "pal_tea_set"
-        },
-        {
-          "id": "2_3.setembro.s2.take-turns",
-          "en": "Take turns",
-          "gl": "Facer quendas",
-          "es": "Turnarse",
-          "tprAction": {
-            "gl": "Pasar o xoguete ao seguinte",
-            "es": "Pasar el juguete al siguiente"
+            "gl": "Mover o cepillo arriba e abaixo",
+            "es": "Mover el cepillo arriba y abajo"
           },
           "category": "verb",
-          "lamina": "pal_take_turns"
+          "lamina": "pal_brush_up_and_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 59.55,
+          "nivel": "prioritaria",
+          "curriculum_order": 16
         },
         {
-          "id": "2_3.setembro.s2.stack-up",
-          "en": "Stack up",
-          "gl": "Amorear",
-          "es": "Amontonar",
+          "id": "2_3.novembro.s3.light-steps",
+          "en": "Light steps",
+          "gl": "Pasos lixeiros",
+          "es": "Pasos ligeros",
           "tprAction": {
-            "gl": "Amorear bloques ben alto",
-            "es": "Amontonar bloques bien alto"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "2_3.setembro.s2.fit",
-          "en": "Fit",
-          "gl": "Encaixar",
-          "es": "Encajar",
-          "tprAction": {
-            "gl": "Meter a peza no seu oco",
-            "es": "Meter la pieza en su hueco"
-          },
-          "category": "verb",
-          "lamina": "pal_fit"
-        },
-        {
-          "id": "2_3.setembro.s2.pour-tea",
-          "en": "Pour tea",
-          "gl": "Servir o té",
-          "es": "Servir el té",
-          "tprAction": {
-            "gl": "Inclinar a teteira de xoguete",
-            "es": "Inclinar la tetera de juguete"
-          },
-          "category": "verb",
-          "lamina": "pal_pour_tea"
-        },
-        {
-          "id": "2_3.setembro.s2.hand-it-over",
-          "en": "Hand it over",
-          "gl": "Dalo",
-          "es": "Darlo",
-          "tprAction": {
-            "gl": "Estender a man co xoguete",
-            "es": "Extender la mano con el juguete"
-          },
-          "category": "verb"
-        },
-        {
-          "id": "2_3.setembro.s2.wobbly-tower",
-          "en": "Wobbly tower",
-          "gl": "Torre que bambea",
-          "es": "Torre que se tambalea",
-          "tprAction": {
-            "gl": "Mover a torre con coidado",
-            "es": "Mover la torre con cuidado"
+            "gl": "Pisar moi suave",
+            "es": "Pisar muy suave"
           },
           "category": "adjective",
-          "lamina": "pal_wobbly_tower"
+          "lamina": "pal_light_steps",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 60.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 17
         },
         {
           "id": "2_3.setembro.s2.tall-tower",
@@ -421,75 +337,156 @@
             "es": "Estirar el brazo hasta la punta"
           },
           "category": "adjective",
-          "lamina": "pal_tall_tower"
+          "lamina": "pal_tall_tower",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 54.75,
+          "nivel": "frecuente",
+          "curriculum_order": 18
         },
         {
-          "id": "2_3.setembro.s2.sharing",
-          "en": "Sharing",
-          "gl": "Que comparte",
-          "es": "Que comparte",
+          "id": "2_3.setembro.s2.tower",
+          "en": "Tower",
+          "gl": "Torre",
+          "es": "Torre",
           "tprAction": {
-            "gl": "Partir a plastilina en dous",
-            "es": "Partir la plastilina en dos"
+            "gl": "Facer unha torre alta",
+            "es": "Hacer una torre alta"
           },
-          "category": "adjective"
+          "category": "noun",
+          "lamina": "pal_tower",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 48.42,
+          "nivel": "complementaria",
+          "curriculum_order": 19
         },
         {
-          "id": "2_3.setembro.s2.considerate",
-          "en": "Considerate",
-          "gl": "Considerado",
-          "es": "Considerado",
+          "id": "2_3.setembro.s2.puzzle",
+          "en": "Puzzle",
+          "gl": "Crebacabezas",
+          "es": "Puzle",
           "tprAction": {
-            "gl": "Esperar coas mans no colo",
-            "es": "Esperar con las manos en el regazo"
+            "gl": "Encaixar unha peza",
+            "es": "Encajar una pieza"
           },
-          "category": "adjective"
+          "category": "noun",
+          "lamina": "pal_puzzle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 36.59,
+          "nivel": "complementaria",
+          "curriculum_order": 20
         },
         {
-          "id": "2_3.setembro.s2.my-turn",
-          "en": "My turn!",
-          "gl": "A miña vez!",
-          "es": "¡Mi turno!",
+          "id": "2_3.setembro.s2.building-blocks",
+          "en": "Building blocks",
+          "gl": "Bloques de construír",
+          "es": "Bloques de construcción",
           "tprAction": {
-            "gl": "Tocar o peito e sorrir",
-            "es": "Tocar el pecho y sonreír"
+            "gl": "Poñer un bloque sobre outro",
+            "es": "Poner un bloque sobre otro"
           },
-          "category": "phrase",
-          "lamina": "pal_my_turn"
+          "category": "noun",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 26.99,
+          "nivel": "complementaria",
+          "curriculum_order": 21
         },
         {
-          "id": "2_3.setembro.s2.can-i-play",
-          "en": "Can I play?",
-          "gl": "Podo xogar?",
-          "es": "¿Puedo jugar?",
+          "id": "2_3.setembro.s2.tea-set",
+          "en": "Tea set",
+          "gl": "Xogo de té",
+          "es": "Juego de té",
           "tprAction": {
-            "gl": "Achegarse e abrir a man",
-            "es": "Acercarse y abrir la mano"
+            "gl": "Servir té de xoguete",
+            "es": "Servir té de juguete"
           },
-          "category": "phrase"
+          "category": "noun",
+          "lamina": "pal_tea_set",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.99,
+          "nivel": "complementaria",
+          "curriculum_order": 22
         },
         {
-          "id": "2_3.setembro.s2.here-you-go",
-          "en": "Here you go",
-          "gl": "Toma",
-          "es": "Toma",
+          "id": "2_3.decembro.s1.gutter",
+          "en": "Gutter",
+          "gl": "Canlón",
+          "es": "Canalón",
           "tprAction": {
-            "gl": "Dar o xoguete a un amigo",
-            "es": "Dar el juguete a un amigo"
+            "gl": "Seguir a auga que baixa",
+            "es": "Seguir el agua que baja"
           },
-          "category": "phrase",
-          "lamina": "pal_here_you_go"
+          "category": "noun",
+          "lamina": "pal_gutter",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 23
         },
         {
-          "id": "2_3.setembro.s2.one-for-you-one-for-me",
-          "en": "One for you, one for me",
-          "gl": "Un para ti, un para min",
-          "es": "Uno para ti, uno para mí",
+          "id": "2_3.setembro.s2.fit",
+          "en": "Fit",
+          "gl": "Encaixar",
+          "es": "Encajar",
           "tprAction": {
-            "gl": "Repartir dous bloques",
-            "es": "Repartir dos bloques"
+            "gl": "Meter a peza no seu oco",
+            "es": "Meter la pieza en su hueco"
           },
-          "category": "complex"
+          "category": "verb",
+          "lamina": "pal_fit",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.94,
+          "nivel": "complementaria",
+          "curriculum_order": 24
+        },
+        {
+          "id": "2_3.setembro.s2.take-turns",
+          "en": "Take turns",
+          "gl": "Facer quendas",
+          "es": "Turnarse",
+          "tprAction": {
+            "gl": "Pasar o xoguete ao seguinte",
+            "es": "Pasar el juguete al siguiente"
+          },
+          "category": "verb",
+          "lamina": "pal_take_turns",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 39.7,
+          "nivel": "complementaria",
+          "curriculum_order": 25
+        },
+        {
+          "id": "0_2.novembro.s2.drift",
+          "en": "Drift",
+          "gl": "Planear",
+          "es": "Planear",
+          "tprAction": {
+            "gl": "Deixar caer unha folla dende arriba",
+            "es": "Dejar caer una hoja desde arriba"
+          },
+          "category": "verb",
+          "lamina": "pal_drift",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.84,
+          "nivel": "complementaria",
+          "curriculum_order": 26
         }
       ]
     },
@@ -510,67 +507,13 @@
             "es": "Cantar mientras se recoge"
           },
           "category": "noun",
-          "lamina": "pal_tidy_up_song"
-        },
-        {
-          "id": "2_3.setembro.s3.box-lid",
-          "en": "Box lid",
-          "gl": "Tapa da caixa",
-          "es": "Tapa de la caja",
-          "tprAction": {
-            "gl": "Pechar a tapa da caixa",
-            "es": "Cerrar la tapa de la caja"
-          },
-          "category": "noun",
-          "lamina": "pal_box_lid"
-        },
-        {
-          "id": "2_3.setembro.s3.drawer",
-          "en": "Drawer",
-          "gl": "Caixón",
-          "es": "Cajón",
-          "tprAction": {
-            "gl": "Abrir e pechar o caixón",
-            "es": "Abrir y cerrar el cajón"
-          },
-          "category": "noun",
-          "lamina": "pal_drawer"
-        },
-        {
-          "id": "2_3.setembro.s3.crayon-pot",
-          "en": "Crayon pot",
-          "gl": "Bote de ceras",
-          "es": "Bote de ceras",
-          "tprAction": {
-            "gl": "Meter as ceras no bote",
-            "es": "Meter las ceras en el bote"
-          },
-          "category": "noun",
-          "lamina": "pal_crayon_pot"
-        },
-        {
-          "id": "2_3.setembro.s3.tray",
-          "en": "Tray",
-          "gl": "Bandexa",
-          "es": "Bandeja",
-          "tprAction": {
-            "gl": "Levar a bandexa coas dúas mans",
-            "es": "Llevar la bandeja con las dos manos"
-          },
-          "category": "noun",
-          "lamina": "pal_tray"
-        },
-        {
-          "id": "2_3.setembro.s3.mat",
-          "en": "Mat",
-          "gl": "Esteira",
-          "es": "Esterilla",
-          "tprAction": {
-            "gl": "Enrolar a esteira",
-            "es": "Enrollar la esterilla"
-          },
-          "category": "noun",
-          "lamina": "pal_mat"
+          "lamina": "pal_tidy_up_song",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "spatial_logic",
+          "importancia": 62.77,
+          "nivel": "prioritaria",
+          "curriculum_order": 27
         },
         {
           "id": "2_3.setembro.s3.place",
@@ -582,43 +525,121 @@
             "es": "Señalar el sitio de cada cosa"
           },
           "category": "noun",
-          "lamina": "pal_place"
+          "lamina": "pal_place",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 39.95,
+          "nivel": "complementaria",
+          "curriculum_order": 28
         },
         {
-          "id": "2_3.setembro.s3.pick-up-toys",
-          "en": "Pick up toys",
-          "gl": "Recoller xoguetes",
-          "es": "Recoger juguetes",
+          "id": "2_3.setembro.s3.mat",
+          "en": "Mat",
+          "gl": "Esteira",
+          "es": "Esterilla",
           "tprAction": {
-            "gl": "Agacharse e coller un xoguete",
-            "es": "Agacharse y coger un juguete"
+            "gl": "Enrolar a esteira",
+            "es": "Enrollar la esterilla"
           },
-          "category": "verb",
-          "lamina": "pal_pick_up_toys"
+          "category": "noun",
+          "lamina": "pal_mat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 37.05,
+          "nivel": "complementaria",
+          "curriculum_order": 29
         },
         {
-          "id": "2_3.setembro.s3.roll-up",
-          "en": "Tidy up",
-          "gl": "Recoller",
-          "es": "Recoger",
+          "id": "2_3.setembro.s1.shelf",
+          "en": "Shelf",
+          "gl": "Estante",
+          "es": "Estante",
           "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: recoller.",
-            "es": "Señala o coge lo que nombras: recoger."
+            "gl": "Pousar un libro no estante",
+            "es": "Dejar un libro en el estante"
           },
-          "category": "verb",
-          "lamina": "pal_tidy_up"
+          "category": "noun",
+          "lamina": "pal_shelf",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 31.03,
+          "nivel": "complementaria",
+          "curriculum_order": 30
         },
         {
-          "id": "2_3.setembro.s3.wipe-the-table",
-          "en": "Wipe the table",
-          "gl": "Limpar a mesa",
-          "es": "Limpiar la mesa",
+          "id": "2_3.setembro.s3.drawer",
+          "en": "Drawer",
+          "gl": "Caixón",
+          "es": "Cajón",
           "tprAction": {
-            "gl": "Pasar o pano pola mesa",
-            "es": "Pasar el paño por la mesa"
+            "gl": "Abrir e pechar o caixón",
+            "es": "Abrir y cerrar el cajón"
+          },
+          "category": "noun",
+          "lamina": "pal_drawer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.99,
+          "nivel": "complementaria",
+          "curriculum_order": 31
+        },
+        {
+          "id": "0_2.setembro.s4.lay-down",
+          "en": "Lay down",
+          "gl": "Deitar",
+          "es": "Acostar",
+          "tprAction": {
+            "gl": "Deitar o bebé de costas amodo",
+            "es": "Acostar al bebé boca arriba despacio"
           },
           "category": "verb",
-          "lamina": "pal_wipe_the_table"
+          "lamina": "pal_lay_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 42.04,
+          "nivel": "complementaria",
+          "curriculum_order": 32
+        },
+        {
+          "id": "2_3.setembro.s1.put-away",
+          "en": "Put away",
+          "gl": "Gardar",
+          "es": "Guardar",
+          "tprAction": {
+            "gl": "Gardar un bloque no seu sitio",
+            "es": "Guardar un bloque en su sitio"
+          },
+          "category": "verb",
+          "lamina": "pal_put_away",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 37.94,
+          "nivel": "complementaria",
+          "curriculum_order": 33
+        },
+        {
+          "id": "2_3.maio.s3.float-or-sink",
+          "en": "Float or sink",
+          "gl": "Flotar ou afundir",
+          "es": "Flotar o hundirse",
+          "tprAction": {
+            "gl": "Botar un obxecto e mirar",
+            "es": "Echar un objeto y mirar"
+          },
+          "category": "verb",
+          "lamina": "pal_float_or_sink",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.91,
+          "nivel": "complementaria",
+          "curriculum_order": 34
         },
         {
           "id": "2_3.setembro.s3.carry-carefully",
@@ -630,7 +651,13 @@
             "es": "Llevar la bandeja despacio"
           },
           "category": "verb",
-          "lamina": "pal_carry_carefully"
+          "lamina": "pal_carry_carefully",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.48,
+          "nivel": "complementaria",
+          "curriculum_order": 35
         },
         {
           "id": "2_3.setembro.s3.shut-the-drawer",
@@ -642,99 +669,13 @@
             "es": "Empujar el cajón"
           },
           "category": "verb",
-          "lamina": "pal_shut_the_drawer"
-        },
-        {
-          "id": "2_3.setembro.s3.sorted",
-          "en": "Sorted",
-          "gl": "Clasificado",
-          "es": "Clasificado",
-          "tprAction": {
-            "gl": "Xuntar ceras da mesma cor",
-            "es": "Juntar ceras del mismo color"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.setembro.s3.clear-table",
-          "en": "Clear table",
-          "gl": "Mesa baleira",
-          "es": "Mesa despejada",
-          "tprAction": {
-            "gl": "Pasar a man pola mesa baleira",
-            "es": "Pasar la mano por la mesa despejada"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.setembro.s3.helpful",
-          "en": "Helpful",
-          "gl": "Servizal",
-          "es": "Servicial",
-          "tprAction": {
-            "gl": "Axudar a un amigo a recoller",
-            "es": "Ayudar a un amigo a recoger"
-          },
-          "category": "adjective",
-          "lamina": "pal_helpful"
-        },
-        {
-          "id": "2_3.setembro.s3.in-order",
-          "en": "In order",
-          "gl": "En orde",
-          "es": "En orden",
-          "tprAction": {
-            "gl": "Pousar tres cousas en fila",
-            "es": "Poner tres cosas en fila"
-          },
-          "category": "adjective",
-          "lamina": "pal_in_order"
-        },
-        {
-          "id": "2_3.setembro.s3.clean-up-clean-up",
-          "en": "Clean up, clean up",
-          "gl": "A recoller, a recoller",
-          "es": "A recoger, a recoger",
-          "tprAction": {
-            "gl": "Cantar e recoller",
-            "es": "Cantar y recoger"
-          },
-          "category": "phrase",
-          "lamina": "pal_clean_up_clean_up"
-        },
-        {
-          "id": "2_3.setembro.s3.good-job",
-          "en": "Good job!",
-          "gl": "Moi ben!",
-          "es": "¡Muy bien!",
-          "tprAction": {
-            "gl": "Levantar o polgar",
-            "es": "Levantar el pulgar"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.setembro.s3.crayons-in-the-pot",
-          "en": "Crayons in the pot",
-          "gl": "Ceras no bote",
-          "es": "Ceras en el bote",
-          "tprAction": {
-            "gl": "Meter as ceras no bote",
-            "es": "Meter las ceras en el bote"
-          },
-          "category": "complex"
-        },
-        {
-          "id": "2_3.setembro.s3.first-the-blocks-then-the-cars",
-          "en": "First the blocks, then the cars",
-          "gl": "Primeiro os bloques, logo os coches",
-          "es": "Primero los bloques, luego los coches",
-          "tprAction": {
-            "gl": "Recoller en dúas quendas",
-            "es": "Recoger en dos turnos"
-          },
-          "category": "complex",
-          "lamina": "pal_first_the_blocks_then_the_cars"
+          "lamina": "pal_shut_the_drawer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.86,
+          "nivel": "complementaria",
+          "curriculum_order": 36
         }
       ]
     },
@@ -746,64 +687,184 @@
       },
       "palabras": [
         {
-          "id": "2_3.setembro.s4.classmate",
-          "en": "Classmate",
-          "gl": "Compañeiro",
-          "es": "Compañero",
+          "id": "2_3.maio.s1.tap-water",
+          "en": "Tap water",
+          "gl": "Auga da billa",
+          "es": "Agua del grifo",
           "tprAction": {
-            "gl": "Sinalar a un compañeiro",
-            "es": "Señalar a un compañero"
+            "gl": "Pór as mans baixo a auga",
+            "es": "Poner las manos bajo el agua"
           },
           "category": "noun",
-          "lamina": "pal_classmate"
+          "lamina": "pal_tap_water",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 67.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 37
         },
         {
-          "id": "2_3.setembro.s4.circle-time",
-          "en": "Circle time",
-          "gl": "Asemblea",
-          "es": "Asamblea",
+          "id": "2_3.setembro.s1.water-cup",
+          "en": "Water cup",
+          "gl": "Vaso de auga",
+          "es": "Vaso de agua",
           "tprAction": {
-            "gl": "Sentarse en círculo",
-            "es": "Sentarse en círculo"
+            "gl": "Beber do propio vaso",
+            "es": "Beber del propio vaso"
           },
           "category": "noun",
-          "lamina": "pal_circle_time"
+          "lamina": "pal_water_cup",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 65.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 38
         },
         {
-          "id": "2_3.setembro.s4.helper",
-          "en": "Helper",
-          "gl": "Axudante",
-          "es": "Ayudante",
+          "id": "2_3.abril.s1.roll-down",
+          "en": "Roll down",
+          "gl": "Rodar cara abaixo",
+          "es": "Rodar hacia abajo",
           "tprAction": {
-            "gl": "Poñer unha medalla de axudante",
-            "es": "Ponerse una medalla de ayudante"
+            "gl": "Rodar de lado",
+            "es": "Rodar de lado"
           },
-          "category": "noun",
-          "lamina": "pal_helper"
+          "category": "verb",
+          "lamina": "pal_roll_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 66.98,
+          "nivel": "prioritaria",
+          "curriculum_order": 39
         },
         {
-          "id": "2_3.setembro.s4.sticker-chart",
-          "en": "Sticker chart",
-          "gl": "Táboa de adhesivos",
-          "es": "Tabla de pegatinas",
+          "id": "2_3.maio.s3.water-wheel",
+          "en": "Water wheel",
+          "gl": "Roda de auga",
+          "es": "Rueda de agua",
           "tprAction": {
-            "gl": "Pegar un adhesivo na táboa",
-            "es": "Pegar una pegatina en la tabla"
+            "gl": "Botar auga na roda",
+            "es": "Echar agua en la rueda"
           },
           "category": "noun",
-          "lamina": "pal_sticker_chart"
+          "lamina": "pal_water_wheel",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 58.08,
+          "nivel": "frecuente",
+          "curriculum_order": 40
         },
         {
-          "id": "2_3.setembro.s4.hand-wave",
-          "en": "Hand wave",
-          "gl": "Saúdo coa man",
-          "es": "Saludo con la mano",
+          "id": "0_2.marzo.s3.roll-back",
+          "en": "Roll back",
+          "gl": "Devolver rodando",
+          "es": "Devolver rodando",
           "tprAction": {
-            "gl": "Acenar a todos",
-            "es": "Saludar a todos"
+            "gl": "Rodar a pelota de volta ao bebé",
+            "es": "Rodar la pelota de vuelta al bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_roll_back",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 56.13,
+          "nivel": "frecuente",
+          "curriculum_order": 41
+        },
+        {
+          "id": "2_3.setembro.s1.toy-box",
+          "en": "Toy box",
+          "gl": "Caixa dos xoguetes",
+          "es": "Caja de los juguetes",
+          "tprAction": {
+            "gl": "Meter un xoguete na caixa",
+            "es": "Meter un juguete en la caja"
           },
           "category": "noun",
-          "lamina": "pal_hand_wave"
+          "lamina": "pal_toy_box",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 50.76,
+          "nivel": "complementaria",
+          "curriculum_order": 42
+        },
+        {
+          "id": "2_3.novembro.s2.paper-bag",
+          "en": "Paper bag",
+          "gl": "Bolsa de papel",
+          "es": "Bolsa de papel",
+          "tprAction": {
+            "gl": "Encher a bolsa de follas",
+            "es": "Llenar la bolsa de hojas"
+          },
+          "category": "noun",
+          "lamina": "pal_paper_bag",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 48.53,
+          "nivel": "complementaria",
+          "curriculum_order": 43
+        },
+        {
+          "id": "2_3.xaneiro.s1.window-seat",
+          "en": "Window seat",
+          "gl": "Asento da xanela",
+          "es": "Asiento de la ventanilla",
+          "tprAction": {
+            "gl": "Sentarse e mirar pola xanela",
+            "es": "Sentarse y mirar por la ventanilla"
+          },
+          "category": "noun",
+          "lamina": "pal_window_seat",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 41.08,
+          "nivel": "complementaria",
+          "curriculum_order": 44
+        },
+        {
+          "id": "2_3.setembro.s3.box-lid",
+          "en": "Box lid",
+          "gl": "Tapa da caixa",
+          "es": "Tapa de la caja",
+          "tprAction": {
+            "gl": "Pechar a tapa da caixa",
+            "es": "Cerrar la tapa de la caja"
+          },
+          "category": "noun",
+          "lamina": "pal_box_lid",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 40.65,
+          "nivel": "complementaria",
+          "curriculum_order": 45
+        },
+        {
+          "id": "2_3.abril.s4.feather-bed",
+          "en": "Feather bed",
+          "gl": "Cama de plumas",
+          "es": "Cama de plumas",
+          "tprAction": {
+            "gl": "Pousar a cabeza nunha almofada",
+            "es": "Apoyar la cabeza en una almohada"
+          },
+          "category": "noun",
+          "lamina": "pal_feather_bed",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 33.4,
+          "nivel": "complementaria",
+          "curriculum_order": 46
         },
         {
           "id": "2_3.setembro.s4.photo-wall",
@@ -815,19 +876,85 @@
             "es": "Buscar la propia foto en el mural"
           },
           "category": "noun",
-          "lamina": "pal_photo_wall"
+          "lamina": "pal_photo_wall",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 33.31,
+          "nivel": "complementaria",
+          "curriculum_order": 47
         },
         {
-          "id": "2_3.setembro.s4.cushion-circle",
-          "en": "Cushion circle",
-          "gl": "Círculo de coxíns",
-          "es": "Círculo de cojines",
+          "id": "2_3.novembro.s4.bonfire-smoke",
+          "en": "Bonfire smoke",
+          "gl": "Fume da fogueira",
+          "es": "Humo de la hoguera",
           "tprAction": {
-            "gl": "Sentarse cada un no seu coxín",
-            "es": "Sentarse cada uno en su cojín"
+            "gl": "Subir as mans en espiral",
+            "es": "Subir las manos en espiral"
           },
           "category": "noun",
-          "lamina": "pal_cushion_circle"
+          "lamina": "pal_bonfire_smoke",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.48,
+          "nivel": "complementaria",
+          "curriculum_order": 48
+        },
+        {
+          "id": "2_3.setembro.s4.sticker-chart",
+          "en": "Sticker chart",
+          "gl": "Táboa de adhesivos",
+          "es": "Tabla de pegatinas",
+          "tprAction": {
+            "gl": "Pegar un adhesivo na táboa",
+            "es": "Pegar una pegatina en la tabla"
+          },
+          "category": "noun",
+          "lamina": "pal_sticker_chart",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 19.36,
+          "nivel": "complementaria",
+          "curriculum_order": 49
+        },
+        {
+          "id": "2_3.setembro.s4.helper",
+          "en": "Helper",
+          "gl": "Axudante",
+          "es": "Ayudante",
+          "tprAction": {
+            "gl": "Poñer unha medalla de axudante",
+            "es": "Ponerse una medalla de ayudante"
+          },
+          "category": "noun",
+          "lamina": "pal_helper",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.02,
+          "nivel": "complementaria",
+          "curriculum_order": 50
+        },
+        {
+          "id": "2_3.novembro.s1.fountain",
+          "en": "Fountain",
+          "gl": "Fonte",
+          "es": "Fuente",
+          "tprAction": {
+            "gl": "Subir as mans coma a auga da fonte",
+            "es": "Subir las manos como el agua de la fuente"
+          },
+          "category": "noun",
+          "lamina": "pal_fountain",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 51
         },
         {
           "id": "2_3.setembro.s4.hold-hands",
@@ -839,7 +966,13 @@
             "es": "Cogerse de las manos en círculo"
           },
           "category": "verb",
-          "lamina": "pal_hold_hands"
+          "lamina": "pal_hold_hands",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 49.16,
+          "nivel": "complementaria",
+          "curriculum_order": 52
         },
         {
           "id": "2_3.setembro.s4.pass-the-ball",
@@ -851,134 +984,49 @@
             "es": "Pasar la pelota al de al lado"
           },
           "category": "verb",
-          "lamina": "pal_pass_the_ball"
+          "lamina": "pal_pass_the_ball",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 44.13,
+          "nivel": "complementaria",
+          "curriculum_order": 53
         },
         {
-          "id": "2_3.setembro.s4.invite",
-          "en": "Invite",
-          "gl": "Convidar",
-          "es": "Invitar",
+          "id": "2_3.setembro.s2.pour-tea",
+          "en": "Pour tea",
+          "gl": "Servir o té",
+          "es": "Servir el té",
           "tprAction": {
-            "gl": "Chamar a un amigo coa man",
-            "es": "Llamar a un amigo con la mano"
+            "gl": "Inclinar a teteira de xoguete",
+            "es": "Inclinar la tetera de juguete"
           },
           "category": "verb",
-          "lamina": "pal_invite"
+          "lamina": "pal_pour_tea",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.21,
+          "nivel": "complementaria",
+          "curriculum_order": 54
         },
         {
-          "id": "2_3.setembro.s4.help-a-friend",
-          "en": "Help a friend",
-          "gl": "Axudar a un amigo",
-          "es": "Ayudar a un amigo",
+          "id": "0_2.setembro.s4.burp",
+          "en": "Burp",
+          "gl": "Arrotar",
+          "es": "Eructar",
           "tprAction": {
-            "gl": "Dar a man a un amigo para erguerse",
-            "es": "Dar la mano a un amigo para levantarse"
+            "gl": "Palmear as costas despois de comer",
+            "es": "Dar palmaditas en la espalda después de comer"
           },
           "category": "verb",
-          "lamina": "pal_help_a_friend"
-        },
-        {
-          "id": "2_3.setembro.s4.hug-a-friend",
-          "en": "Hug a friend",
-          "gl": "Abrazar a un amigo",
-          "es": "Abrazar a un amigo",
-          "tprAction": {
-            "gl": "Dar unha aperta suave",
-            "es": "Dar un abrazo suave"
-          },
-          "category": "verb",
-          "lamina": "pal_hug_a_friend"
-        },
-        {
-          "id": "2_3.setembro.s4.kind-hearted",
-          "en": "Kind-hearted",
-          "gl": "De bo corazón",
-          "es": "De buen corazón",
-          "tprAction": {
-            "gl": "Acariñar o brazo dun amigo",
-            "es": "Acariciar el brazo de un amigo"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.setembro.s4.polite",
-          "en": "Polite",
-          "gl": "Educado",
-          "es": "Educado",
-          "tprAction": {
-            "gl": "Dicir «grazas» coa man no peito",
-            "es": "Decir «gracias» con la mano en el pecho"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.setembro.s4.caring",
-          "en": "Caring",
-          "gl": "Atento",
-          "es": "Atento",
-          "tprAction": {
-            "gl": "Preguntar «estás ben?» coa man",
-            "es": "Preguntar «¿estás bien?» con la mano"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.setembro.s4.together",
-          "en": "Together",
-          "gl": "Xuntos",
-          "es": "Juntos",
-          "tprAction": {
-            "gl": "Xuntar as mans de todos",
-            "es": "Juntar las manos de todos"
-          },
-          "category": "adjective",
-          "lamina": "pal_together"
-        },
-        {
-          "id": "2_3.setembro.s4.hello-friend",
-          "en": "Hello, friend!",
-          "gl": "Ola, amigo!",
-          "es": "¡Hola, amigo!",
-          "tprAction": {
-            "gl": "Acenar a un compañeiro",
-            "es": "Saludar a un compañero"
-          },
-          "category": "phrase",
-          "lamina": "pal_hello_friend"
-        },
-        {
-          "id": "2_3.setembro.s4.sit-with-me",
-          "en": "Sit with me",
-          "gl": "Senta comigo",
-          "es": "Siéntate conmigo",
-          "tprAction": {
-            "gl": "Palmear o chan á beira",
-            "es": "Dar palmaditas en el suelo al lado"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.setembro.s4.are-you-ok",
-          "en": "Are you OK?",
-          "gl": "Estás ben?",
-          "es": "¿Estás bien?",
-          "tprAction": {
-            "gl": "Inclinar a cabeza preguntando",
-            "es": "Inclinar la cabeza preguntando"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.setembro.s4.friends-in-a-circle",
-          "en": "Friends in a circle",
-          "gl": "Amigos en círculo",
-          "es": "Amigos en círculo",
-          "tprAction": {
-            "gl": "Facer un círculo coas mans",
-            "es": "Hacer un círculo con las manos"
-          },
-          "category": "complex",
-          "lamina": "pal_friends_in_a_circle"
+          "lamina": "pal_burp",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 55
         }
       ]
     }

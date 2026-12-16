@@ -13,160 +13,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.decembro.s1.mittens",
-          "en": "Mittens",
-          "gl": "Manoplas",
-          "es": "Manoplas",
+          "id": "0_2.maio.s4.big-bubble",
+          "en": "Big bubble",
+          "gl": "Burbulla grande",
+          "es": "Burbuja grande",
           "tprAction": {
-            "gl": "Poñer as luvas ao bebé",
-            "es": "Poner las manoplas al bebé"
+            "gl": "Abrir os brazos coma unha burbulla",
+            "es": "Abrir los brazos como una burbuja"
           },
           "category": "noun",
-          "lamina": "pal_mittens"
-        },
-        {
-          "id": "0_2.decembro.s1.snowsuit",
-          "en": "Snowsuit",
-          "gl": "Buzo de neve",
-          "es": "Buzo de nieve",
-          "tprAction": {
-            "gl": "Meter as pernas no buzo",
-            "es": "Meter las piernas en el buzo"
-          },
-          "category": "noun",
-          "lamina": "pal_snowsuit"
-        },
-        {
-          "id": "0_2.decembro.s1.hood",
-          "en": "Hood",
-          "gl": "Carapucha",
-          "es": "Capucha",
-          "tprAction": {
-            "gl": "Poñer a carapucha e sorrir",
-            "es": "Poner la capucha y sonreír"
-          },
-          "category": "noun",
-          "lamina": "pal_hood"
-        },
-        {
-          "id": "0_2.decembro.s1.hot-water-bottle",
-          "en": "Hot water bottle",
-          "gl": "Bolsa de auga quente",
-          "es": "Bolsa de agua caliente",
-          "tprAction": {
-            "gl": "Poñer a bolsa morna na barriga",
-            "es": "Poner la bolsa templada en la barriga"
-          },
-          "category": "noun",
-          "lamina": "pal_hot_water_bottle"
-        },
-        {
-          "id": "0_2.decembro.s1.frost",
-          "en": "Frost",
-          "gl": "Xeada",
-          "es": "Escarcha",
-          "tprAction": {
-            "gl": "Sinalar a xeada na fiestra",
-            "es": "Señalar la escarcha en la ventana"
-          },
-          "category": "noun",
-          "lamina": "pal_frost"
-        },
-        {
-          "id": "0_2.decembro.s1.fireplace",
-          "en": "Fireplace",
-          "gl": "Lareira",
-          "es": "Chimenea",
-          "tprAction": {
-            "gl": "Sinalar a lareira de lonxe",
-            "es": "Señalar la chimenea de lejos"
-          },
-          "category": "noun",
-          "lamina": "pal_fireplace"
-        },
-        {
-          "id": "0_2.decembro.s1.breath",
-          "en": "Breath",
-          "gl": "Alento",
-          "es": "Aliento",
-          "tprAction": {
-            "gl": "Botar o alento no cristal",
-            "es": "Echar el aliento en el cristal"
-          },
-          "category": "noun",
-          "lamina": "pal_breath"
-        },
-        {
-          "id": "0_2.decembro.s1.wrap-up",
-          "en": "Wrap up",
-          "gl": "Abrigar",
-          "es": "Abrigar",
-          "tprAction": {
-            "gl": "Envolver o bebé na manta",
-            "es": "Envolver al bebé en la manta"
-          },
-          "category": "verb",
-          "lamina": "pal_wrap_up"
-        },
-        {
-          "id": "0_2.decembro.s1.rub-hands",
-          "en": "Rub hands",
-          "gl": "Fregar as mans",
-          "es": "Frotar las manos",
-          "tprAction": {
-            "gl": "Fregar as mans para quentalas",
-            "es": "Frotar las manos para calentarlas"
-          },
-          "category": "verb",
-          "lamina": "pal_rub_hands"
-        },
-        {
-          "id": "0_2.decembro.s1.warm-up-hands",
-          "en": "Warm up hands",
-          "gl": "Quentar as mans",
-          "es": "Calentar las manos",
-          "tprAction": {
-            "gl": "Soprar nas mans do bebé",
-            "es": "Soplar en las manos del bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_warm_up_hands"
-        },
-        {
-          "id": "0_2.decembro.s1.tuck-in",
-          "en": "Tuck in",
-          "gl": "Aconchegar",
-          "es": "Arropar",
-          "tprAction": {
-            "gl": "Meter a manta baixo o bebé",
-            "es": "Meter la manta bajo el bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_tuck_in"
-        },
-        {
-          "id": "0_2.decembro.s1.huddle",
-          "en": "Huddle",
-          "gl": "Xuntarse",
-          "es": "Acurrucarse juntos",
-          "tprAction": {
-            "gl": "Xuntarse todos baixo unha manta",
-            "es": "Juntarse todos bajo una manta"
-          },
-          "category": "verb",
-          "lamina": "pal_huddle"
-        },
-        {
-          "id": "0_2.decembro.s1.freezing",
-          "en": "Freezing",
-          "gl": "Xeado",
-          "es": "Helado",
-          "tprAction": {
-            "gl": "Tremer coma de frío",
-            "es": "Temblar como de frío"
-          },
-          "category": "adjective",
-          "lamina": "pal_freezing"
+          "lamina": "pal_big_bubble",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 55.21,
+          "nivel": "prioritaria",
+          "curriculum_order": 117
         },
         {
           "id": "0_2.decembro.s1.toasty-warm",
@@ -178,79 +40,84 @@
             "es": "Abrazar al bebé bien apretado"
           },
           "category": "adjective",
-          "lamina": "pal_toasty_warm"
+          "lamina": "pal_toasty_warm",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 43.56,
+          "nivel": "frecuente",
+          "curriculum_order": 118
         },
         {
-          "id": "0_2.decembro.s1.fleecy",
-          "en": "Fleecy",
-          "gl": "De forro polar",
-          "es": "Afelpado",
+          "id": "0_2.decembro.s1.mittens",
+          "en": "Mittens",
+          "gl": "Manoplas",
+          "es": "Manoplas",
           "tprAction": {
-            "gl": "Acariñar a chaqueta de forro",
-            "es": "Acariciar la chaqueta afelpada"
+            "gl": "Poñer as luvas ao bebé",
+            "es": "Poner las manoplas al bebé"
           },
-          "category": "adjective",
-          "lamina": "pal_fleecy"
+          "category": "noun",
+          "lamina": "pal_mittens",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.61,
+          "nivel": "complementaria",
+          "curriculum_order": 119
         },
         {
-          "id": "0_2.decembro.s1.frosty",
-          "en": "Frosty",
-          "gl": "Con xeada",
-          "es": "Escarchado",
+          "id": "0_2.decembro.s1.hood",
+          "en": "Hood",
+          "gl": "Carapucha",
+          "es": "Capucha",
           "tprAction": {
-            "gl": "Pasar o dedo polo cristal frío",
-            "es": "Pasar el dedo por el cristal frío"
+            "gl": "Poñer a carapucha e sorrir",
+            "es": "Poner la capucha y sonreír"
           },
-          "category": "adjective",
-          "lamina": "pal_frosty"
+          "category": "noun",
+          "lamina": "pal_hood",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.6,
+          "nivel": "complementaria",
+          "curriculum_order": 120
         },
         {
-          "id": "0_2.decembro.s1.brr-so-cold",
-          "en": "Brr, so cold!",
-          "gl": "Brr, que frío!",
-          "es": "¡Brr, qué frío!",
+          "id": "0_2.setembro.s3.coo-coo",
+          "en": "Coo coo",
+          "gl": "Arrulo",
+          "es": "Arrullo",
           "tprAction": {
-            "gl": "Tremer e fregar os brazos",
-            "es": "Temblar y frotar los brazos"
+            "gl": "Arrular coma unha pomba",
+            "es": "Arrullar como una paloma"
           },
-          "category": "phrase",
-          "lamina": "pal_brr_so_cold"
+          "category": "noun",
+          "lamina": "pal_coo_coo",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 121
         },
         {
-          "id": "0_2.decembro.s1.let-s-get-cosy",
-          "en": "Let's get cosy",
-          "gl": "Imos quentarnos",
-          "es": "Vamos a calentarnos",
+          "id": "0_2.abril.s1.sniff-a-flower",
+          "en": "Sniff a flower",
+          "gl": "Cheirar unha flor",
+          "es": "Oler una flor",
           "tprAction": {
-            "gl": "Abrazarse baixo a manta",
-            "es": "Abrazarse bajo la manta"
+            "gl": "Achegar a flor ao nariz",
+            "es": "Acercar la flor a la nariz"
           },
-          "category": "phrase",
-          "lamina": "pal_let_s_get_cosy"
-        },
-        {
-          "id": "0_2.decembro.s1.hat-and-mittens",
-          "en": "Hat and mittens",
-          "gl": "Gorro e manoplas",
-          "es": "Gorro y manoplas",
-          "tprAction": {
-            "gl": "Tocar o gorro e despois as luvas",
-            "es": "Tocar el gorro y luego las manoplas"
-          },
-          "category": "complex",
-          "lamina": "pal_hat_and_mittens"
-        },
-        {
-          "id": "0_2.decembro.s1.close-to-me",
-          "en": "Close to me",
-          "gl": "Preto de min",
-          "es": "Cerca de mí",
-          "tprAction": {
-            "gl": "Achegar o bebé ao peito",
-            "es": "Acercar al bebé al pecho"
-          },
-          "category": "complex",
-          "lamina": "pal_close_to_me"
+          "category": "verb",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.73,
+          "nivel": "complementaria",
+          "curriculum_order": 122
         }
       ]
     },
@@ -271,115 +138,13 @@
             "es": "Dar un abrazo grande"
           },
           "category": "noun",
-          "lamina": "aperta"
-        },
-        {
-          "id": "0_2.decembro.s2.quilt",
-          "en": "Quilt",
-          "gl": "Edredón",
-          "es": "Edredón",
-          "tprAction": {
-            "gl": "Tapar o bebé co edredón",
-            "es": "Tapar al bebé con el edredón"
-          },
-          "category": "noun",
-          "lamina": "pal_quilt"
-        },
-        {
-          "id": "0_2.decembro.s2.cushion",
-          "en": "Cushion",
-          "gl": "Coxín",
-          "es": "Cojín",
-          "tprAction": {
-            "gl": "Apoiar a cabeza nun coxín",
-            "es": "Apoyar la cabeza en un cojín"
-          },
-          "category": "noun",
-          "lamina": "pal_cushion"
-        },
-        {
-          "id": "0_2.decembro.s2.slippers",
-          "en": "Slippers",
-          "gl": "Zapatillas",
-          "es": "Zapatillas",
-          "tprAction": {
-            "gl": "Poñer as zapatillas ao bebé",
-            "es": "Poner las zapatillas al bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_slippers"
-        },
-        {
-          "id": "0_2.decembro.s2.cardigan",
-          "en": "Cardigan",
-          "gl": "Chaqueta de punto",
-          "es": "Rebeca",
-          "tprAction": {
-            "gl": "Abotoar a chaqueta de punto",
-            "es": "Abotonar la rebeca"
-          },
-          "category": "noun",
-          "lamina": "pal_cardigan"
-        },
-        {
-          "id": "0_2.decembro.s2.warm-milk",
-          "en": "Warm milk",
-          "gl": "Leite morno",
-          "es": "Leche templada",
-          "tprAction": {
-            "gl": "Achegar o biberón morno",
-            "es": "Acercar el biberón templado"
-          },
-          "category": "noun",
-          "lamina": "vocab_62"
-        },
-        {
-          "id": "0_2.decembro.s2.heater",
-          "en": "Heater",
-          "gl": "Radiador",
-          "es": "Radiador",
-          "tprAction": {
-            "gl": "Sinalar o radiador quente",
-            "es": "Señalar el radiador caliente"
-          },
-          "category": "noun",
-          "lamina": "pal_heater"
-        },
-        {
-          "id": "0_2.decembro.s2.squeeze-tight",
-          "en": "Squeeze tight",
-          "gl": "Apertar forte",
-          "es": "Apretar fuerte",
-          "tprAction": {
-            "gl": "Dar unha aperta forte e soltar",
-            "es": "Dar un abrazo fuerte y soltar"
-          },
-          "category": "verb",
-          "lamina": "pal_squeeze_tight"
-        },
-        {
-          "id": "0_2.decembro.s2.rock-gently",
-          "en": "Rock gently",
-          "gl": "Randear amodo",
-          "es": "Mecer despacio",
-          "tprAction": {
-            "gl": "Randear o bebé moi amodo",
-            "es": "Mecer al bebé muy despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_rock_gently"
-        },
-        {
-          "id": "0_2.decembro.s2.cover-up",
-          "en": "Cover up",
-          "gl": "Tapar",
-          "es": "Tapar",
-          "tprAction": {
-            "gl": "Tapar os pés coa manta",
-            "es": "Tapar los pies con la manta"
-          },
-          "category": "verb",
-          "lamina": "pal_cover_up"
+          "lamina": "aperta",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 64.28,
+          "nivel": "prioritaria",
+          "curriculum_order": 123
         },
         {
           "id": "0_2.decembro.s2.warm-feet",
@@ -391,115 +156,121 @@
             "es": "Frotar los pies del bebé"
           },
           "category": "verb",
-          "lamina": "pal_warm_feet"
+          "lamina": "pal_warm_feet",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 57.93,
+          "nivel": "prioritaria",
+          "curriculum_order": 124
         },
         {
-          "id": "0_2.decembro.s2.lean-on",
-          "en": "Lean on",
-          "gl": "Apoiarse",
-          "es": "Apoyarse",
+          "id": "0_2.decembro.s2.rock-gently",
+          "en": "Rock gently",
+          "gl": "Randear amodo",
+          "es": "Mecer despacio",
           "tprAction": {
-            "gl": "Apoiar o bebé no ombro",
-            "es": "Apoyar al bebé en el hombro"
+            "gl": "Randear o bebé moi amodo",
+            "es": "Mecer al bebé muy despacio"
           },
           "category": "verb",
-          "lamina": "pal_lean_on"
+          "lamina": "pal_rock_gently",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 46.71,
+          "nivel": "frecuente",
+          "curriculum_order": 125
         },
         {
-          "id": "0_2.decembro.s2.snuggly",
-          "en": "Snuggly",
-          "gl": "Mimoso",
-          "es": "Mimoso",
+          "id": "0_2.abril.s2.raindrop",
+          "en": "Raindrop",
+          "gl": "Pinga",
+          "es": "Gota",
           "tprAction": {
-            "gl": "Aconchegar o bebé coa meixela",
-            "es": "Acurrucar al bebé con la mejilla"
+            "gl": "Tocar a man cun dedo coma unha pinga",
+            "es": "Tocar la mano con un dedo como una gota"
           },
-          "category": "adjective",
-          "lamina": "pal_snuggly"
+          "category": "noun",
+          "lamina": "pal_raindrop",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 17.69,
+          "nivel": "complementaria",
+          "curriculum_order": 126
         },
         {
-          "id": "0_2.decembro.s2.woolly-hat",
-          "en": "Woolly hat",
-          "gl": "Gorro de la",
-          "es": "Gorro de lana",
+          "id": "0_2.xuno.s1.parasol",
+          "en": "Parasol",
+          "gl": "Parasol",
+          "es": "Sombrilla",
           "tprAction": {
-            "gl": "Tocar o gorro de la",
-            "es": "Tocar el gorro de lana"
+            "gl": "Facer sombra coa man",
+            "es": "Hacer sombra con la mano"
           },
-          "category": "adjective",
-          "lamina": "pal_woolly_hat"
+          "category": "noun",
+          "lamina": "pal_parasol",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 15.05,
+          "nivel": "complementaria",
+          "curriculum_order": 127
         },
         {
-          "id": "0_2.decembro.s2.heavy-blanket",
-          "en": "Heavy blanket",
-          "gl": "Manta pesada",
-          "es": "Manta pesada",
+          "id": "0_2.decembro.s2.quilt",
+          "en": "Quilt",
+          "gl": "Edredón",
+          "es": "Edredón",
           "tprAction": {
-            "gl": "Pousar a manta amodo",
-            "es": "Posar la manta despacio"
+            "gl": "Tapar o bebé co edredón",
+            "es": "Tapar al bebé con el edredón"
           },
-          "category": "adjective",
-          "lamina": "pal_heavy_blanket"
+          "category": "noun",
+          "lamina": "pal_quilt",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 128
         },
         {
-          "id": "0_2.decembro.s2.sleepy-eyed",
-          "en": "Sleepy-eyed",
-          "gl": "Con ollos de sono",
-          "es": "Con ojitos de sueño",
+          "id": "0_2.decembro.s2.heater",
+          "en": "Heater",
+          "gl": "Radiador",
+          "es": "Radiador",
           "tprAction": {
-            "gl": "Pechar os ollos amodo",
-            "es": "Cerrar los ojos despacio"
+            "gl": "Sinalar o radiador quente",
+            "es": "Señalar el radiador caliente"
           },
-          "category": "adjective",
-          "lamina": "pal_sleepy_eyed"
+          "category": "noun",
+          "lamina": "pal_heater",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 129
         },
         {
-          "id": "0_2.decembro.s2.come-here-for-a-hug",
-          "en": "Come here for a hug",
-          "gl": "Ven que te aperte",
-          "es": "Ven que te abrazo",
+          "id": "0_2.decembro.s2.slippers",
+          "en": "Slippers",
+          "gl": "Zapatillas",
+          "es": "Zapatillas",
           "tprAction": {
-            "gl": "Abrir os brazos e agardar",
-            "es": "Abrir los brazos y esperar"
+            "gl": "Poñer as zapatillas ao bebé",
+            "es": "Poner las zapatillas al bebé"
           },
-          "category": "phrase",
-          "lamina": "pal_come_here_for_a_hug"
-        },
-        {
-          "id": "0_2.decembro.s2.warm-as-toast",
-          "en": "Warm as toast",
-          "gl": "Quente coma un pan",
-          "es": "Calentito como el pan",
-          "tprAction": {
-            "gl": "Fregar a barriga do bebé",
-            "es": "Frotar la barriga del bebé"
-          },
-          "category": "phrase",
-          "lamina": "pal_warm_as_toast"
-        },
-        {
-          "id": "0_2.decembro.s2.under-the-quilt",
-          "en": "Under the quilt",
-          "gl": "Debaixo do edredón",
-          "es": "Debajo del edredón",
-          "tprAction": {
-            "gl": "Meterse baixo o edredón",
-            "es": "Meterse bajo el edredón"
-          },
-          "category": "complex",
-          "lamina": "pal_under_the_quilt"
-        },
-        {
-          "id": "0_2.decembro.s2.cheek-to-cheek",
-          "en": "Cheek to cheek",
-          "gl": "Meixela con meixela",
-          "es": "Mejilla con mejilla",
-          "tprAction": {
-            "gl": "Xuntar meixela con meixela",
-            "es": "Juntar mejilla con mejilla"
-          },
-          "category": "complex",
-          "lamina": "pal_cheek_to_cheek"
+          "category": "noun",
+          "lamina": "pal_slippers",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 130
         }
       ]
     },
@@ -511,40 +282,58 @@
       },
       "palabras": [
         {
-          "id": "0_2.decembro.s3.fairy-lights",
-          "en": "Fairy lights",
-          "gl": "Luciñas",
-          "es": "Lucecitas",
+          "id": "0_2.decembro.s3.follow-the-light",
+          "en": "Follow the light",
+          "gl": "Seguir a luz",
+          "es": "Seguir la luz",
           "tprAction": {
-            "gl": "Sinalar as luciñas que brillan",
-            "es": "Señalar las lucecitas que brillan"
+            "gl": "Mover a lanterna amodo",
+            "es": "Mover la linterna despacio"
           },
-          "category": "noun",
-          "lamina": "pal_fairy_lights"
+          "category": "verb",
+          "lamina": "pal_follow_the_light",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 59.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 131
         },
         {
-          "id": "0_2.decembro.s3.torch",
-          "en": "Torch",
-          "gl": "Lanterna",
-          "es": "Linterna",
+          "id": "3_4.febreiro.s3.snap",
+          "en": "Snap",
+          "gl": "Pechar de golpe",
+          "es": "Cerrar de golpe",
+          "category": "verb",
           "tprAction": {
-            "gl": "Acender e apagar a lanterna",
-            "es": "Encender y apagar la linterna"
+            "gl": "Xuntar as palmas de golpe coma unha boca que se pecha",
+            "es": "Juntar las palmas de golpe como una boca que se cierra"
           },
-          "category": "noun",
-          "lamina": "pal_torch"
+          "lamina": "pal_snap",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 21.6,
+          "nivel": "complementaria",
+          "curriculum_order": 132
         },
         {
-          "id": "0_2.decembro.s3.glitter",
-          "en": "Glitter",
-          "gl": "Purpurina",
-          "es": "Purpurina",
+          "id": "0_2.xuno.s3.shade",
+          "en": "Shade",
+          "gl": "Sombra",
+          "es": "Sombra",
           "tprAction": {
-            "gl": "Axitar un bote con purpurina",
-            "es": "Agitar un bote con purpurina"
+            "gl": "Poñerse á sombra",
+            "es": "Ponerse a la sombra"
           },
           "category": "noun",
-          "lamina": "pal_glitter"
+          "lamina": "pal_shade",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.5,
+          "nivel": "complementaria",
+          "curriculum_order": 133
         },
         {
           "id": "0_2.decembro.s3.snow-globe",
@@ -556,19 +345,13 @@
             "es": "Agitar la bola de nieve"
           },
           "category": "noun",
-          "lamina": "pal_snow_globe"
-        },
-        {
-          "id": "0_2.decembro.s3.lantern",
-          "en": "Lantern",
-          "gl": "Farol",
-          "es": "Farol",
-          "tprAction": {
-            "gl": "Levar un farol de papel",
-            "es": "Llevar un farol de papel"
-          },
-          "category": "noun",
-          "lamina": "pal_lantern"
+          "lamina": "pal_snow_globe",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 27.43,
+          "nivel": "complementaria",
+          "curriculum_order": 134
         },
         {
           "id": "0_2.decembro.s3.pine-tree",
@@ -580,7 +363,49 @@
             "es": "Señalar el árbol de Navidad"
           },
           "category": "noun",
-          "lamina": "pal_pine_tree"
+          "lamina": "pal_pine_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 27.23,
+          "nivel": "complementaria",
+          "curriculum_order": 135
+        },
+        {
+          "id": "0_2.decembro.s3.torch",
+          "en": "Torch",
+          "gl": "Lanterna",
+          "es": "Linterna",
+          "tprAction": {
+            "gl": "Acender e apagar a lanterna",
+            "es": "Encender y apagar la linterna"
+          },
+          "category": "noun",
+          "lamina": "pal_torch",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 23.86,
+          "nivel": "complementaria",
+          "curriculum_order": 136
+        },
+        {
+          "id": "0_2.abril.s1.bud",
+          "en": "Bud",
+          "gl": "Botón de flor",
+          "es": "Capullo",
+          "tprAction": {
+            "gl": "Pechar a man coma un botón",
+            "es": "Cerrar la mano como un capullo"
+          },
+          "category": "noun",
+          "lamina": "pal_bud",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 137
         },
         {
           "id": "0_2.decembro.s3.star-light",
@@ -592,163 +417,49 @@
             "es": "Abrir y cerrar las manos como estrellas"
           },
           "category": "noun",
-          "lamina": "pal_starlight"
+          "lamina": "pal_starlight",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 138
         },
         {
-          "id": "0_2.decembro.s3.switch-on",
-          "en": "Switch on",
-          "gl": "Acender",
-          "es": "Encender",
+          "id": "0_2.marzo.s2.raisin",
+          "en": "Raisin",
+          "gl": "Pasa",
+          "es": "Pasa",
           "tprAction": {
-            "gl": "Premer o interruptor e ver a luz",
-            "es": "Pulsar el interruptor y ver la luz"
+            "gl": "Amosar unha pasa na palma da man",
+            "es": "Mostrar una pasa en la palma de la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_raisin",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 139
+        },
+        {
+          "id": "0_2.xuno.s3.shade-your-eyes",
+          "en": "Shade your eyes",
+          "gl": "Taparse do sol",
+          "es": "Taparse del sol",
+          "tprAction": {
+            "gl": "Poñer a man sobre os ollos",
+            "es": "Poner la mano sobre los ojos"
           },
           "category": "verb",
-          "lamina": "pal_switch_on"
-        },
-        {
-          "id": "0_2.decembro.s3.switch-off",
-          "en": "Switch off",
-          "gl": "Apagar",
-          "es": "Apagar",
-          "tprAction": {
-            "gl": "Apagar a luz e dicir «ooh»",
-            "es": "Apagar la luz y decir «ooh»"
-          },
-          "category": "verb",
-          "lamina": "pal_switch_off"
-        },
-        {
-          "id": "0_2.decembro.s3.glitter-and-shake",
-          "en": "Shake the glitter",
-          "gl": "Axitar a purpurina",
-          "es": "Agitar la purpurina",
-          "tprAction": {
-            "gl": "Axitar a botella de purpurina",
-            "es": "Agitar la botella de purpurina"
-          },
-          "category": "verb",
-          "lamina": "pal_shake_the_glitter"
-        },
-        {
-          "id": "0_2.decembro.s3.follow-the-light",
-          "en": "Follow the light",
-          "gl": "Seguir a luz",
-          "es": "Seguir la luz",
-          "tprAction": {
-            "gl": "Mover a lanterna amodo",
-            "es": "Mover la linterna despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_follow_the_light"
-        },
-        {
-          "id": "0_2.decembro.s3.sparkle",
-          "en": "Sparkle",
-          "gl": "Escintilar",
-          "es": "Destellar",
-          "tprAction": {
-            "gl": "Abrir e pechar os dedos rápido",
-            "es": "Abrir y cerrar los dedos rápido"
-          },
-          "category": "verb",
-          "lamina": "pal_sparkle"
-        },
-        {
-          "id": "0_2.decembro.s3.glowing",
-          "en": "Glowing",
-          "gl": "Luminoso",
-          "es": "Luminoso",
-          "tprAction": {
-            "gl": "Amosar unha lámpada acesa",
-            "es": "Enseñar una lámpara encendida"
-          },
-          "category": "adjective",
-          "lamina": "pal_glowing"
-        },
-        {
-          "id": "0_2.decembro.s3.twinkly",
-          "en": "Twinkly",
-          "gl": "Escintilante",
-          "es": "Centelleante",
-          "tprAction": {
-            "gl": "Mover os dedos coma luces",
-            "es": "Mover los dedos como luces"
-          },
-          "category": "adjective",
-          "lamina": "pal_twinkly"
-        },
-        {
-          "id": "0_2.decembro.s3.glittery",
-          "en": "Glittery",
-          "gl": "Con purpurina",
-          "es": "Con purpurina",
-          "tprAction": {
-            "gl": "Tocar un papel con purpurina",
-            "es": "Tocar un papel con purpurina"
-          },
-          "category": "adjective",
-          "lamina": "pal_glittery"
-        },
-        {
-          "id": "0_2.decembro.s3.dim",
-          "en": "Dim",
-          "gl": "Tenue",
-          "es": "Tenue",
-          "tprAction": {
-            "gl": "Baixar a luz amodo",
-            "es": "Bajar la luz despacio"
-          },
-          "category": "adjective",
-          "lamina": "pal_dim"
-        },
-        {
-          "id": "0_2.decembro.s3.lights-on",
-          "en": "Lights on!",
-          "gl": "Luz acesa!",
-          "es": "¡Luz encendida!",
-          "tprAction": {
-            "gl": "Acender a luz e sorrir",
-            "es": "Encender la luz y sonreír"
-          },
-          "category": "phrase",
-          "lamina": "pal_lights_on"
-        },
-        {
-          "id": "0_2.decembro.s3.lights-off",
-          "en": "Lights off!",
-          "gl": "Luz apagada!",
-          "es": "¡Luz apagada!",
-          "tprAction": {
-            "gl": "Apagar a luz e tapar a boca",
-            "es": "Apagar la luz y tapar la boca"
-          },
-          "category": "phrase",
-          "lamina": "pal_lights_off"
-        },
-        {
-          "id": "0_2.decembro.s3.look-at-the-lights",
-          "en": "Look at the lights",
-          "gl": "Mira as luces",
-          "es": "Mira las luces",
-          "tprAction": {
-            "gl": "Sinalar as luces ao bebé",
-            "es": "Señalar las luces al bebé"
-          },
-          "category": "phrase",
-          "lamina": "pal_look_at_the_lights"
-        },
-        {
-          "id": "0_2.decembro.s3.on-and-off",
-          "en": "On and off",
-          "gl": "Aceso e apagado",
-          "es": "Encendido y apagado",
-          "tprAction": {
-            "gl": "Acender e apagar dúas veces",
-            "es": "Encender y apagar dos veces"
-          },
-          "category": "complex",
-          "lamina": "pal_on_and_off"
+          "lamina": "pal_shade_your_eyes",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 32.17,
+          "nivel": "complementaria",
+          "curriculum_order": 140
         }
       ]
     },
@@ -760,99 +471,22 @@
       },
       "palabras": [
         {
-          "id": "0_2.decembro.s4.present",
-          "en": "Present",
-          "gl": "Agasallo",
-          "es": "Regalo",
+          "id": "0_2.xuno.s1.warm-sand",
+          "en": "Warm sand",
+          "gl": "Area morna",
+          "es": "Arena templada",
           "tprAction": {
-            "gl": "Dar un paquete pequeno",
-            "es": "Dar un paquete pequeño"
+            "gl": "Pousar a man na area morna",
+            "es": "Posar la mano en la arena templada"
           },
-          "category": "noun",
-          "lamina": "pal_present"
-        },
-        {
-          "id": "0_2.decembro.s4.wrapping-paper",
-          "en": "Wrapping paper",
-          "gl": "Papel de agasallo",
-          "es": "Papel de regalo",
-          "tprAction": {
-            "gl": "Engurrar papel de agasallo",
-            "es": "Arrugar papel de regalo"
-          },
-          "category": "noun",
-          "lamina": "pal_wrapping_paper"
-        },
-        {
-          "id": "0_2.decembro.s4.stocking",
-          "en": "Stocking",
-          "gl": "Calcetín de Nadal",
-          "es": "Calcetín de Navidad",
-          "tprAction": {
-            "gl": "Meter a man no calcetín",
-            "es": "Meter la mano en el calcetín"
-          },
-          "category": "noun",
-          "lamina": "pal_stocking"
-        },
-        {
-          "id": "0_2.decembro.s4.reindeer",
-          "en": "Reindeer",
-          "gl": "Reno",
-          "es": "Reno",
-          "tprAction": {
-            "gl": "Poñer as mans coma cornos",
-            "es": "Poner las manos como cuernos"
-          },
-          "category": "noun",
-          "lamina": "pal_reindeer"
-        },
-        {
-          "id": "0_2.decembro.s4.carol",
-          "en": "Carol",
-          "gl": "Panxoliña",
-          "es": "Villancico",
-          "tprAction": {
-            "gl": "Cantar unha panxoliña baixiño",
-            "es": "Cantar un villancico bajito"
-          },
-          "category": "noun",
-          "lamina": "pal_carol"
-        },
-        {
-          "id": "0_2.decembro.s4.jingle-bell",
-          "en": "Jingle bell",
-          "gl": "Cascabel",
-          "es": "Cascabel",
-          "tprAction": {
-            "gl": "Axitar un cascabel",
-            "es": "Agitar un cascabel"
-          },
-          "category": "noun",
-          "lamina": "cascabel"
-        },
-        {
-          "id": "0_2.decembro.s4.family-table",
-          "en": "Family table",
-          "gl": "Mesa familiar",
-          "es": "Mesa familiar",
-          "tprAction": {
-            "gl": "Sentar o bebé á mesa con todos",
-            "es": "Sentar al bebé a la mesa con todos"
-          },
-          "category": "noun",
-          "lamina": "pal_family_table"
-        },
-        {
-          "id": "0_2.decembro.s4.open-up",
-          "en": "Open up",
-          "gl": "Abrir",
-          "es": "Abrir",
-          "tprAction": {
-            "gl": "Rachar o papel xuntos",
-            "es": "Romper el papel juntos"
-          },
-          "category": "verb"
+          "category": "adjective",
+          "lamina": "pal_warm_sand",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 50.42,
+          "nivel": "frecuente",
+          "curriculum_order": 141
         },
         {
           "id": "0_2.decembro.s4.jingle",
@@ -864,133 +498,157 @@
             "es": "Hacer sonar el cascabel"
           },
           "category": "verb",
-          "lamina": "pal_jingle"
+          "lamina": "pal_jingle",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 18.28,
+          "nivel": "complementaria",
+          "curriculum_order": 142
         },
         {
-          "id": "0_2.decembro.s4.rock-and-sing",
-          "en": "Rock and sing",
-          "gl": "Randear e cantar",
-          "es": "Mecer y cantar",
+          "id": "0_2.decembro.s4.jingle-bell",
+          "en": "Jingle bell",
+          "gl": "Cascabel",
+          "es": "Cascabel",
           "tprAction": {
-            "gl": "Randear o bebé cantando",
-            "es": "Mecer al bebé cantando"
+            "gl": "Axitar un cascabel",
+            "es": "Agitar un cascabel"
           },
-          "category": "verb",
-          "lamina": "pal_rock_and_sing"
+          "category": "noun",
+          "lamina": "cascabel",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 37.33,
+          "nivel": "complementaria",
+          "curriculum_order": 143
         },
         {
-          "id": "0_2.decembro.s4.pass-around",
-          "en": "Pass around",
-          "gl": "Pasar de man en man",
-          "es": "Pasar de mano en mano",
+          "id": "0_2.novembro.s1.tree-bark",
+          "en": "Tree bark",
+          "gl": "Cortiza",
+          "es": "Corteza",
           "tprAction": {
-            "gl": "Pasar o bebé con coidado ao avó",
-            "es": "Pasar al bebé con cuidado al abuelo"
+            "gl": "Pasar a man pola cortiza",
+            "es": "Pasar la mano por la corteza"
           },
-          "category": "verb"
+          "category": "noun",
+          "lamina": "pal_tree_bark",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 26.53,
+          "nivel": "complementaria",
+          "curriculum_order": 144
         },
         {
-          "id": "0_2.decembro.s4.blow-kisses",
-          "en": "Blow kisses",
-          "gl": "Mandar bicos",
-          "es": "Mandar besos",
+          "id": "0_2.febreiro.s2.hammock",
+          "en": "Hammock",
+          "gl": "Hamaca",
+          "es": "Hamaca",
           "tprAction": {
-            "gl": "Mandar bicos coa man",
-            "es": "Mandar besos con la mano"
+            "gl": "Randear o bebé nunha manta coma hamaca",
+            "es": "Mecer al bebé en una manta como hamaca"
           },
-          "category": "verb",
-          "lamina": "pal_blow_kisses"
+          "category": "noun",
+          "lamina": "pal_hammock",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.29,
+          "nivel": "complementaria",
+          "curriculum_order": 145
         },
         {
-          "id": "0_2.decembro.s4.merry",
-          "en": "Merry",
-          "gl": "Festivo",
-          "es": "Festivo",
+          "id": "0_2.decembro.s1.frost",
+          "en": "Frost",
+          "gl": "Xeada",
+          "es": "Escarcha",
           "tprAction": {
-            "gl": "Bailar co bebé no colo",
-            "es": "Bailar con el bebé en el regazo"
+            "gl": "Sinalar a xeada na fiestra",
+            "es": "Señalar la escarcha en la ventana"
           },
-          "category": "adjective"
+          "category": "noun",
+          "lamina": "pal_frost",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 19.78,
+          "nivel": "complementaria",
+          "curriculum_order": 146
         },
         {
-          "id": "0_2.decembro.s4.sparkly",
-          "en": "Sparkly",
-          "gl": "Brillante",
-          "es": "Brillante",
+          "id": "0_2.decembro.s2.cushion",
+          "en": "Cushion",
+          "gl": "Coxín",
+          "es": "Cojín",
           "tprAction": {
-            "gl": "Amosar un papel brillante",
-            "es": "Enseñar un papel brillante"
+            "gl": "Apoiar a cabeza nun coxín",
+            "es": "Apoyar la cabeza en un cojín"
           },
-          "category": "adjective",
-          "lamina": "pal_sparkly"
+          "category": "noun",
+          "lamina": "pal_cushion",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.33,
+          "nivel": "complementaria",
+          "curriculum_order": 147
         },
         {
-          "id": "0_2.decembro.s4.jolly",
-          "en": "Jolly",
-          "gl": "Divertido",
-          "es": "Alegre",
+          "id": "0_2.novembro.s1.pebble",
+          "en": "Pebble",
+          "gl": "Pedriña",
+          "es": "Piedrecita",
           "tprAction": {
-            "gl": "Rir moito co bebé",
-            "es": "Reír mucho con el bebé"
+            "gl": "Poñer unha pedriña na man",
+            "es": "Poner una piedrecita en la mano"
           },
-          "category": "adjective",
-          "lamina": "pal_jolly"
+          "category": "noun",
+          "lamina": "pal_pebble",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.5,
+          "nivel": "complementaria",
+          "curriculum_order": 148
         },
         {
-          "id": "0_2.decembro.s4.shiny-paper",
-          "en": "Shiny paper",
-          "gl": "Papel brillante",
-          "es": "Papel brillante",
+          "id": "0_2.decembro.s4.reindeer",
+          "en": "Reindeer",
+          "gl": "Reno",
+          "es": "Reno",
           "tprAction": {
-            "gl": "Facer soar o papel brillante",
-            "es": "Hacer sonar el papel brillante"
+            "gl": "Poñer as mans coma cornos",
+            "es": "Poner las manos como cuernos"
           },
-          "category": "adjective",
-          "lamina": "pal_shiny_paper"
+          "category": "noun",
+          "lamina": "pal_reindeer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 149
         },
         {
-          "id": "0_2.decembro.s4.what-s-inside",
-          "en": "What's inside?",
-          "gl": "Que hai dentro?",
-          "es": "¿Qué hay dentro?",
+          "id": "0_2.decembro.s4.stocking",
+          "en": "Stocking",
+          "gl": "Calcetín de Nadal",
+          "es": "Calcetín de Navidad",
           "tprAction": {
-            "gl": "Axitar a caixa e escoitar",
-            "es": "Agitar la caja y escuchar"
+            "gl": "Meter a man no calcetín",
+            "es": "Meter la mano en el calcetín"
           },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.decembro.s4.ho-ho-ho",
-          "en": "Ho, ho, ho!",
-          "gl": "Ho, ho, ho!",
-          "es": "¡Jo, jo, jo!",
-          "tprAction": {
-            "gl": "Palmear a barriga rindo",
-            "es": "Dar palmadas en la barriga riendo"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.decembro.s4.merry-and-bright",
-          "en": "Merry and bright",
-          "gl": "Alegre e brillante",
-          "es": "Alegre y brillante",
-          "tprAction": {
-            "gl": "Bater palmas e abrir as mans",
-            "es": "Dar palmas y abrir las manos"
-          },
-          "category": "complex"
-        },
-        {
-          "id": "0_2.decembro.s4.all-the-family",
-          "en": "All the family",
-          "gl": "Toda a familia",
-          "es": "Toda la familia",
-          "tprAction": {
-            "gl": "Abrir os brazos a todos",
-            "es": "Abrir los brazos a todos"
-          },
-          "category": "complex"
+          "category": "noun",
+          "lamina": "pal_stocking",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 150
         }
       ]
     }

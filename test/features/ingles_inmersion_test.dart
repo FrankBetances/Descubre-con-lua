@@ -133,16 +133,19 @@ void main() {
   }
 
   group('Os datos do repaso', () {
-    // M1.3: 3-4 pasa ao esquema de id dos outros catro cursos.
-    test('as 800 de 3-4 levan o esquema dos outros cursos e o seu id vello',
+    // M1.3 + O-20261215-1: todas las 800 palabras con id 3_4.* conservan su id
+    // original y su id viejo aunque cambien de curso/semana.
+    test(
+        'as 800 con id 3_4.* conservan o esquema dos outros cursos e o seu id vello',
         () {
-      final curso = programa.curso('curso_3_4')!;
       final vellos = <String>{};
-      for (final p in curso.palabrasEnOrde) {
-        expect(p.palabra.id, startsWith('3_4.'), reason: p.palabra.id);
-        final vello = idAntigoDaPalabra(p.palabra.id);
-        expect(vello, isNotNull, reason: p.palabra.id);
-        expect(vellos.add(vello!), isTrue, reason: vello);
+      for (final c in programa.cursos) {
+        for (final p in c.palabrasEnOrde) {
+          if (!p.palabra.id.startsWith('3_4.')) continue;
+          final vello = idAntigoDaPalabra(p.palabra.id);
+          expect(vello, isNotNull, reason: p.palabra.id);
+          expect(vellos.add(vello!), isTrue, reason: vello);
+        }
       }
       expect(vellos, hasLength(800));
       expect(idAntigoDaPalabra('2_3.setembro.s1.say-hello'), isNull);
@@ -166,28 +169,34 @@ void main() {
       expect(numeros, hasLength(4000));
     });
 
-    test('palabrasEnOrde: as 800 de cada curso, de luns a xoves', () {
+    test('palabrasEnOrde: todas as de cada curso, de luns a xoves', () {
+      var suma = 0;
       for (final c in programa.cursos) {
         final todas = c.palabrasEnOrde;
-        expect(todas, hasLength(800), reason: c.id);
+        expect(todas, hasLength(c.totalPalabras), reason: c.id);
+        suma += todas.length;
         expect(todas.map((p) => p.dia).toSet(), {1, 2, 3, 4}, reason: c.id);
         expect(todas.first.mesCalendario, 9);
         expect(todas.last.mesCalendario, 6);
       }
+      expect(suma, 4000);
     });
 
     test('introducidasAta: só as que xa saíron, nunca as do futuro', () {
       final c = programa.curso('curso_4_5')!;
+      final s1d1 = c.planDoDia(9, 1, 1)!.newWords.length;
+      final s1Total = c.semana(9, 1)!.palabras.length;
+      final mes9Total = c.mes(9)!.totalPalabras;
+      final m10s1d1 = c.planDoDia(10, 1, 1)!.newWords.length;
       expect(c.introducidasAta((mesCalendario: 9, semana: 1, dia: 1)),
-          hasLength(5));
+          hasLength(s1d1));
       expect(c.introducidasAta((mesCalendario: 9, semana: 1, dia: 5)),
-          hasLength(20));
+          hasLength(s1Total));
       expect(c.introducidasAta((mesCalendario: 10, semana: 1, dia: 1)),
-          hasLength(85));
+          hasLength(mes9Total + m10s1d1));
       expect(c.introducidasAta((mesCalendario: 6, semana: 4, dia: 5)),
-          hasLength(800));
+          hasLength(c.totalPalabras));
       final mercores = c.introducidasAta((mesCalendario: 9, semana: 4, dia: 3));
-      expect(mercores, hasLength(75));
       expect(mercores.last.palabra.id, c.planDoDia(9, 4, 3)!.newWords.last.id);
     });
   });
@@ -309,7 +318,9 @@ void main() {
         // Cinco de hoxe + cinco das que saíron antes: dez na rolda.
         for (var i = 0; i < 10; i++) {
           final palabra = texto(tester, 'fsrs_palabra');
-          if (i < 5) expect(palabra.data, deHoxe[i].en, reason: 'posto $i');
+          if (i < deHoxe.length) {
+            expect(palabra.data, deHoxe[i].en, reason: 'posto $i');
+          }
           await tocar(tester, find.byKey(const Key('fsrs_amosar')));
           expect(erroresDe(tester), isEmpty, reason: 'revelada, $etiqueta');
           await tocar(tester, find.byKey(const ValueKey('fsrs_nota_3')));
@@ -463,11 +474,14 @@ void main() {
       ),
       tamano: const Size(400, 1400),
     );
-    final deXoves = programa.curso('curso_0_2')!.planDoDia(9, 4, 4)!.newWords;
+    final curso02 = programa.curso('curso_0_2')!;
+    final deXoves = curso02.planDoDia(9, 4, 4)!.newWords;
+    final introducidasXoves =
+        curso02.introducidasAta((mesCalendario: 9, semana: 4, dia: 4)).length;
     expect(texto(tester, 'fsrs_palabra').data, deXoves.first.en);
     expect(
-        find.textContaining(
-            RegExp('^80 palabras xa saíron neste curso · 10 xa repasadas')),
+        find.textContaining(RegExp(
+            '^$introducidasXoves palabras xa saíron neste curso · 10 xa repasadas')),
         findsOneWidget);
   });
 
@@ -495,8 +509,7 @@ void main() {
     for (final escala in [1.0, 1.8]) {
       final etiqueta = '${lang.code} a escala $escala';
 
-      testWidgets(
-          'Escoita: as 16 frases do mes, e cambia co curso, en $etiqueta',
+      testWidgets('Escoita: as pezas do mes, e cambia co curso, en $etiqueta',
           (tester) async {
         await pintar(
           tester,
@@ -510,14 +523,12 @@ void main() {
         expect(erroresDe(tester), isEmpty, reason: etiqueta);
         final curso = programa.curso('curso_0_2')!;
         final frases = [
-          for (final p in curso.palabrasEnOrde)
-            if (p.mesCalendario == 9 &&
-                ListeningScreen.categorias.contains(p.palabra.category))
-              p.palabra,
+          for (final p in ListeningScreen.frasesDoMes(curso, 9)) p.palabra,
         ];
-        expect(frases, hasLength(16));
+        expect(frases, isNotEmpty);
+        final total = frases.length;
         final contador = texto(tester, 'escoita_contador').data!;
-        expect(contador, startsWith('Frase 1 de 16'));
+        expect(contador, startsWith('Frase 1 de $total'));
 
         await tocar(tester, find.byKey(const Key('escoita_amosar')));
         expect(texto(tester, 'escoita_texto').data, '"${frases.first.en}"');
@@ -525,7 +536,7 @@ void main() {
 
         await tocar(tester, find.byKey(const Key('escoita_seguinte')));
         expect(texto(tester, 'escoita_contador').data,
-            startsWith('Frase 2 de 16'));
+            startsWith('Frase 2 de $total'));
         expect(erroresDe(tester), isEmpty);
       });
     }

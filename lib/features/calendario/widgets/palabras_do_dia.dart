@@ -71,14 +71,14 @@ class PalabrasDoDia extends StatelessWidget {
         ? '$dia · Bloque ${plan.bloque}: $novas novas'
         : '$dia · Bloque ${plan.bloque}: $novas nuevas';
     if (plan.reviewWords.isEmpty) return cabeza;
-    final repasados = WeeklyTprScheduler.bloques
-        .take(plan.reviewWords.length ~/ WeeklyTprScheduler.palabrasPorDia)
-        .toList();
+    final bloquesPrevios =
+        (plan.dia - 1).clamp(1, WeeklyTprScheduler.bloques.length);
+    final repasados = WeeklyTprScheduler.bloques.take(bloquesPrevios).toList();
     final unidos = repasados.length == 1
         ? repasados.first
         : '${repasados.sublist(0, repasados.length - 1).join(', ')}'
             ' ${isGl ? 'e' : 'y'} ${repasados.last}';
-    return '$cabeza + repaso de $unidos (${plan.totalLoad} palabras)';
+    return '$cabeza + repaso de $unidos (${plan.newWords.length + plan.reviewWords.length} palabras)';
   }
 
   @override
@@ -496,69 +496,71 @@ class _Repaso extends StatelessWidget {
         ],
       );
     }
-    const n = WeeklyTprScheduler.palabrasPorDia;
+    final total = plan.reviewWords.length;
+    const numBloques = WeeklyTprScheduler.diasConPalabrasNovas;
+    List<TprWord> bloqueSlice(int i) {
+      final start = (i * total) ~/ numBloques;
+      final end = ((i + 1) * total) ~/ numBloques;
+      return plan.reviewWords.sublist(start, end);
+    }
+
     if (conVoz) {
       return Column(
         key: const Key('reto_con_voz'),
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          for (var i = 0; i * n < plan.reviewWords.length; i++) ...[
-            if (i > 0) const SizedBox(height: AppTheme.spaceSm),
-            Text(
-              '${isGl ? 'Bloque' : 'Bloque'} ${WeeklyTprScheduler.bloques[i]}',
-              style: TextStyle(
-                fontSize: 12.5,
-                fontWeight: FontWeight.w800,
-                color: context.acento,
+          for (var i = 0; i < numBloques; i++)
+            if (bloqueSlice(i).isNotEmpty) ...[
+              if (i > 0) const SizedBox(height: AppTheme.spaceSm),
+              Text(
+                '${isGl ? 'Bloque' : 'Bloque'} ${WeeklyTprScheduler.bloques[i]}',
+                style: TextStyle(
+                  fontSize: 12.5,
+                  fontWeight: FontWeight.w800,
+                  color: context.acento,
+                ),
               ),
-            ),
-            const SizedBox(height: 4),
-            Wrap(
-              spacing: 6,
-              runSpacing: 6,
-              children: [
-                for (final p in plan.reviewWords.sublist(
-                    i * n,
-                    (i + 1) * n > plan.reviewWords.length
-                        ? plan.reviewWords.length
-                        : (i + 1) * n))
-                  _Pastilla(
-                    palabra: p,
-                    audioService: audioService,
-                    language: language,
-                    mostrarDetalle: true,
-                  ),
-              ],
-            ),
-          ],
+              const SizedBox(height: 4),
+              Wrap(
+                spacing: 6,
+                runSpacing: 6,
+                children: [
+                  for (final p in bloqueSlice(i))
+                    _Pastilla(
+                      palabra: p,
+                      audioService: audioService,
+                      language: language,
+                      mostrarDetalle: true,
+                    ),
+                ],
+              ),
+            ],
         ],
       );
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        for (var i = 0; i * n < plan.reviewWords.length; i++)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 2),
-            child: Text.rich(
-              TextSpan(children: [
-                TextSpan(
-                  text: '${WeeklyTprScheduler.bloques[i]} · ',
-                  style: TextStyle(
-                    fontWeight: FontWeight.w800,
-                    color: context.acento,
+        for (var i = 0; i < numBloques; i++)
+          if (bloqueSlice(i).isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 2),
+              child: Text.rich(
+                TextSpan(children: [
+                  TextSpan(
+                    text: '${WeeklyTprScheduler.bloques[i]} · ',
+                    style: TextStyle(
+                      fontWeight: FontWeight.w800,
+                      color: context.acento,
+                    ),
                   ),
-                ),
-                TextSpan(
-                  text: plan.reviewWords
-                      .sublist(i * n, (i + 1) * n)
-                      .map((p) => p.en)
-                      .join(' · '),
-                ),
-              ]),
-              style: estilo,
+                  TextSpan(
+                    text: bloqueSlice(i).map((p) => p.en).join(' · '),
+                  ),
+                ]),
+                style: estilo,
+              ),
             ),
-          ),
       ],
     );
   }

@@ -4,13 +4,15 @@ import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/curriculum/progression_engine.dart';
+import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/theme/app_theme.dart';
-import '../../../data/models/phonetic_viseme_lexicon.dart';
+import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/word_item_model.dart';
+import '../../criancas/criancas_store.dart';
 import '../views/micro_capsule_session_screen.dart';
 
 /// Planificador intradía de 3 micro-cápsulas de 5 minutos na pestana `Hoxe`,
@@ -22,6 +24,10 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
   final ValueChanged<AppLanguage>? onLanguageChanged;
   final OfflineAudioService? audioService;
   final AbilityRatingStore? abilityStore;
+  final CriancasStore? criancasStore;
+  final String? crianzaId;
+  final CursoTpr? cursoTpr;
+  final HomeDailySessionPlan? homeSessionPlan;
   final List<WordItem> activeDailyWords;
   final DateTime? agora;
 
@@ -34,17 +40,36 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
     this.onLanguageChanged,
     this.audioService,
     this.abilityStore,
+    this.criancasStore,
+    this.crianzaId,
+    this.cursoTpr,
+    this.homeSessionPlan,
     this.agora,
   });
 
-  /// Constrúe a lista compartida de palabras activas do día combinando o
-  /// nivel curricular (`ProgressionEngine`) co vocabulario clave das rutinas.
+  /// Constrúe a lista compartida de palabras activas do día a partir do motor
+  /// de repetición por importancia (`TprImportanceRepetitionEngine`) sobre
+  /// `assets/content/tpr/`. Non usa palabras fixas codificadas (O-20261215-1).
   static List<WordItem> resolveActiveDailyWords({
     required String cursoId,
     int? ageMonths,
     Map<String, AbilityScore> wordScores = const {},
     List<WordItem> lessonWords = const [],
+    CursoTpr? cursoTpr,
+    ChildRepetitionProfile? childProfile,
   }) {
+    if (cursoTpr != null) {
+      final plan = TprImportanceRepetitionEngine.buildDailySession(
+        curso: cursoTpr,
+        profile: childProfile ?? const ChildRepetitionProfile(),
+      );
+      if (plan.allEntries.isNotEmpty) {
+        return List.unmodifiable([
+          for (final entry in plan.allEntries) entry.word.toWordItem(),
+        ]);
+      }
+    }
+
     final seen = <String>{};
     final out = <WordItem>[];
 
@@ -52,30 +77,24 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
       if (seen.add(w.id)) out.add(w);
     }
 
-    // 1. Palabras curriculares segundo espiral (cores illadas en 2-3, Color+Substantivo en 3-4+)
-    final spiral = ProgressionEngine.buildActiveWords(
-      cursoId: cursoId,
-      ageMonths: ageMonths,
-      wordScores: wordScores,
-    );
-    for (final w in spiral.take(2)) {
-      addWord(w);
-    }
-
-    // 2. Palabras activas de TPR/rutina do día
-    for (final key in ['tiptoe', 'spoon', 'fork', 'tall', 'short']) {
-      final w = PhoneticVisemeLexicon.findCurated(key);
-      if (w != null) addWord(w);
-    }
-
-    // 3. Palabras da lección do día filtradas polo motor de progresión
+    // Mentres carga `assets/content/tpr/`, só usa palabras da lección filtradas
+    // e o motor de progresión en espiral (cero palabras fixas alleas ao curso).
     final filtered = ProgressionEngine.filterQuestions(
       lessonWords,
       cursoId: cursoId,
       ageMonths: ageMonths,
       wordScores: wordScores,
     );
-    for (final w in filtered.take(2)) {
+    for (final w in filtered.take(4)) {
+      addWord(w);
+    }
+
+    final spiral = ProgressionEngine.buildActiveWords(
+      cursoId: cursoId,
+      ageMonths: ageMonths,
+      wordScores: wordScores,
+    );
+    for (final w in spiral.take(2)) {
       addWord(w);
     }
 
@@ -95,6 +114,10 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
           onLanguageChanged: onLanguageChanged,
           audioService: audioService,
           abilityStore: abilityStore,
+          criancasStore: criancasStore,
+          crianzaId: crianzaId,
+          cursoTpr: cursoTpr,
+          homeSessionPlan: homeSessionPlan,
           now: agora,
         ),
       ),

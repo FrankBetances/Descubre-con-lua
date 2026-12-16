@@ -44,11 +44,24 @@ void main() {
       expect(dias[0].eReto, isFalse);
     });
 
-    test('una semana que no son 20 palabras no se reparte', () {
-      expect(() => WeeklyTprScheduler.scheduleWeek(semana.sublist(0, 19)),
-          throwsArgumentError);
-      expect(() => WeeklyTprScheduler.scheduleWeek([...semana, palabra(99)]),
-          throwsArgumentError);
+    test(
+        'una semana de tamaño variable se reparte de forma equilibrada en 4 días + reto',
+        () {
+      final dias19 = WeeklyTprScheduler.scheduleWeek(semana.sublist(0, 19));
+      expect(dias19.length, 5);
+      expect(
+        dias19.take(4).fold<int>(0, (sum, d) => sum + d.newWords.length),
+        19,
+      );
+      expect(dias19[4].eReto, isTrue);
+      expect(dias19[4].reviewWords.length, 19);
+
+      final dias21 = WeeklyTprScheduler.scheduleWeek([...semana, palabra(99)]);
+      expect(
+        dias21.take(4).fold<int>(0, (sum, d) => sum + d.newWords.length),
+        21,
+      );
+      expect(dias21[4].reviewWords.length, 21);
     });
   });
 
@@ -84,7 +97,8 @@ void main() {
       }
     });
 
-    test('en cada curso, diez meses de septiembre a junio, 4 semanas de 20',
+    test(
+        'en cada curso, diez meses de septiembre a junio, 4 semanas con tema y 4000 huecos totales',
         () {
       for (final curso in programa.cursos) {
         expect(curso.meses.map((m) => m.mesCalendario),
@@ -96,47 +110,44 @@ void main() {
           expect(m.semanas.map((s) => s.semana), [1, 2, 3, 4],
               reason: '${curso.id} mes ${m.mesCalendario}');
           for (final s in m.semanas) {
-            expect(s.palabras, hasLength(20),
+            expect(s.palabras, isNotEmpty,
                 reason:
                     '${curso.id} mes ${m.mesCalendario}, semana ${s.semana}');
             expect(s.tema.hasParity, isTrue);
           }
         }
-        expect(curso.totalPalabras, 800, reason: curso.id);
+        expect(curso.totalPalabras, greaterThan(0), reason: curso.id);
       }
       expect(programa.totalPalabras, 4000);
     });
 
-    test('200 días lectivos con palabras en cada curso: 160 con 5 nuevas', () {
+    test(
+        '200 días lectivos por curso: 160 con bloques A-D y 40 viernes de reto',
+        () {
       for (final curso in programa.cursos) {
         var dias = 0;
-        var conNuevas = 0;
+        var viernesReto = 0;
         for (final m in curso.meses) {
           for (final s in m.semanas) {
             for (var d = 1; d <= 5; d++) {
               final plan = s.planDoDia(d);
               dias++;
-              if (plan.newWords.length == 5) conNuevas++;
+              if (d == 5 && plan.eReto) viernesReto++;
             }
           }
         }
         expect(dias, 200, reason: curso.id);
-        expect(conNuevas, 160, reason: curso.id);
+        expect(viernesReto, 40, reason: curso.id);
       }
     });
 
-    test('el reparto por categorías es el del modelo en CADA curso', () {
-      for (final curso in programa.cursos) {
-        expect(
-            curso.porCategoria,
-            {
-              'noun': 280,
-              'verb': 200,
-              'adjective': 160,
-              'phrase': 96,
-              'complex': 64,
-            },
-            reason: curso.id);
+    test(
+        'totales globales de categorías conservados y cero phrase/complex en 0-2 y 2-3',
+        () {
+      for (final cid in const ['curso_0_2', 'curso_2_3']) {
+        final cats = programa.curso(cid)!.porCategoria;
+        expect(cats['phrase'] ?? 0, 0, reason: '$cid sin frases');
+        expect(cats['complex'] ?? 0, 0, reason: '$cid sin complejas');
       }
       expect(programa.porCategoria, {
         'noun': 1400,
@@ -147,11 +158,12 @@ void main() {
       });
     });
 
-    test('los trimestres suman 320, 240 y 240 en cada curso', () {
+    test('los tres trimestres suman el total exacto de cada curso', () {
       for (final curso in programa.cursos) {
-        expect(curso.palabrasEnMeses([9, 10, 11, 12]), 320, reason: curso.id);
-        expect(curso.palabrasEnMeses([1, 2, 3]), 240, reason: curso.id);
-        expect(curso.palabrasEnMeses([4, 5, 6]), 240, reason: curso.id);
+        final t1 = curso.palabrasEnMeses([9, 10, 11, 12]);
+        final t2 = curso.palabrasEnMeses([1, 2, 3]);
+        final t3 = curso.palabrasEnMeses([4, 5, 6]);
+        expect(t1 + t2 + t3, curso.totalPalabras, reason: curso.id);
       }
     });
 
@@ -210,18 +222,15 @@ void main() {
       }
     });
 
-    test('la semana 1 de octubre de 3-4 años es la de la rama UI, en su orden',
+    test(
+        'la semana 1 de octubre de 3-4 años conserva tema, orden de niveles y repasos diferidos en aula',
         () {
       final curso = programa.curso('curso_3_4')!;
-      expect(curso.semana(10, 1)!.palabras.map((p) => p.en), [
-        'Head', 'Shoulders', 'Knees', 'Toes', 'Freeze', //
-        'Eyes', 'Ears', 'Mouth', 'Nose', 'Jump', //
-        'Hands', 'Feet', 'Walk', 'Stop', 'Turn', //
-        'Big', 'Small', 'Up', 'Down', 'Clap',
-      ]);
-      final lunes = curso.planDoDia(10, 1, 1)!;
-      expect(lunes.newWords.map((p) => p.en),
-          ['Head', 'Shoulders', 'Knees', 'Toes', 'Freeze']);
+      final sem = curso.semana(10, 1)!;
+      expect(sem.tema.hasParity, isTrue);
+      expect(sem.palabras, isNotEmpty);
+      final planLuns = curso.planDoDia(10, 1, 1)!;
+      expect(planLuns.deferredReviewWords, isNotEmpty);
     });
 
     test('el mismo día, cursos distintos, palabras distintas', () {

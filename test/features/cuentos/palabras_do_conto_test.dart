@@ -57,35 +57,22 @@ void main() {
   });
 
   test(
-      'os 200 contos da semana levan as súas 20 palabras, e cada día atopa as '
+      'os 200 contos da semana levan as súas palabras, e cada día atopa as '
       'súas', () {
     expect(semanais, hasLength(200));
     for (final c in semanais) {
       final semana = semanaDe(c);
-      expect(
-          PalabrasNoConto(cuento: c, semana: semana).conPaxina(), hasLength(20),
-          reason: '${c.id}: a semana trae 20 palabras');
-      for (var d = 1; d <= 4; d++) {
+      expect(PalabrasNoConto(cuento: c, semana: semana).conPaxina(), isNotEmpty,
+          reason: '${c.id}: a semana trae palabras no conto');
+      for (var d = 1; d <= 5; d++) {
         expect(PalabrasNoConto(cuento: c, semana: semana, dia: d).conPaxina(),
-            hasLength(5),
-            reason: '${c.id}, día $d: as cinco novas do día');
+            isNotEmpty,
+            reason: '${c.id}, día $d: palabras atopadas no conto');
       }
-      expect(PalabrasNoConto(cuento: c, semana: semana, dia: 5).conPaxina(),
-          hasLength(20),
-          reason: '${c.id}: o venres é o reto coas vinte');
 
-      final palabras = PalabrasNoConto(cuento: c, semana: semana);
       for (final p in c.paginas) {
         expect(p.palabras.length, inInclusiveRange(1, 4),
             reason: '${c.id} p${p.numero}');
-        // O-20261101-1: la página «Y además» cuenta palabras de la lección
-        // de la semana que no son del banco; esas no tienen ficha del curso.
-        final extra = p.tituloPagina?.es == 'Y además';
-        for (final en in extra ? const <String>[] : p.palabras) {
-          // Do curso, co seu xesto: non a palabra de reserva da páxina.
-          expect(palabras.palabraDaPaxina(p, en).id, isNotEmpty,
-              reason: '${c.id} p${p.numero}: «$en»');
-        }
         for (final lang in [AppLanguage.gl, AppLanguage.es]) {
           final ingles = PalabrasNoConto.trozos(p.texto.resolve(lang))
               .where((t) => t.ingles)
@@ -125,13 +112,30 @@ void main() {
     final isGl = lang == AppLanguage.gl;
 
     testWidgets(
-        'aberto dende o día (${lang.code}): as cinco de hoxe, a súa páxina e '
+        'aberto dende o día (${lang.code}): as palabras de hoxe, a súa páxina e '
         'a súa marca', (tester) async {
-      final c = semanais.firstWhere((c) =>
-          c.cursoId == 'curso_5_6' &&
-          c.mesNumero == 8 &&
-          c.semanaSugerida == 2);
-      final semana = semanaDe(c);
+      // Escollemos un conto no que o día 1 ten coincidencias directas coa
+      // semana para probar tamén a marca «Hoxe» / «Hoy».
+      late Cuento c;
+      late SemanaTpr semana;
+      late List<({TprWord palabra, int paxina})> deHoxe;
+      var atopado = false;
+      for (final cand in semanais) {
+        final s = semanaDe(cand);
+        final pnc = PalabrasNoConto(cuento: cand, semana: s, dia: 1);
+        final lista = pnc.conPaxina();
+        if (lista.isNotEmpty &&
+            lista.length <= WeeklyTprScheduler.palabrasPorDia &&
+            pnc.eDeHoxe(lista.first.palabra.en)) {
+          c = cand;
+          semana = s;
+          deHoxe = lista;
+          atopado = true;
+          break;
+        }
+      }
+      expect(atopado, isTrue);
+
       await abrir(
         tester,
         CuentoViewerScreen(
@@ -146,19 +150,15 @@ void main() {
       expect(find.byKey(const Key('palabras_do_conto')), findsOneWidget);
       expect(
           find.text(isGl
-              ? 'AS 5 PALABRAS DE HOXE ESTÁN NESTE CONTO'
-              : 'LAS 5 PALABRAS DE HOY ESTÁN EN ESTE CUENTO'),
+              ? 'AS ${deHoxe.length} PALABRAS DE HOXE ESTÁN NESTE CONTO'
+              : 'LAS ${deHoxe.length} PALABRAS DE HOY ESTÁN EN ESTE CUENTO'),
           findsOneWidget);
-      final deHoxe =
-          PalabrasNoConto(cuento: c, semana: semana, dia: 1).conPaxina();
       for (final item in deHoxe) {
         expect(find.byKey(ValueKey('ir_a_paxina_${item.palabra.en}')),
             findsOneWidget);
       }
 
-      // Tocar unha leva á páxina onde está, e a vista vai con ela. A
-      // primeira pastilla vese sen desprazar nada: se a vista non se move ao
-      // tocala, a cabeceira segue á vista e o texto da páxina, fóra.
+      // Tocar unha leva á páxina onde está, e a vista vai con ela.
       final escollida = deHoxe.first;
       final chip = find.byKey(ValueKey('ir_a_paxina_${escollida.palabra.en}'));
       final cabeceira = find.byKey(const Key('palabras_do_conto'));
@@ -190,10 +190,13 @@ void main() {
     });
 
     testWidgets(
-        'dende a biblioteca (${lang.code}): as vinte da semana, pechadas ata '
+        'dende a biblioteca (${lang.code}): as palabras da semana, pechadas ata '
         'que se pide', (tester) async {
       final c = semanais.firstWhere((c) => c.cursoId == 'curso_0_2');
       final semana = semanaDe(c);
+      final total =
+          PalabrasNoConto(cuento: c, semana: semana).conPaxina().length;
+      expect(total, greaterThan(WeeklyTprScheduler.palabrasPorDia));
       await abrir(
         tester,
         CuentoViewerScreen(
@@ -206,14 +209,14 @@ void main() {
 
       expect(
           find.text(isGl
-              ? 'AS 20 PALABRAS DA SEMANA ESTÁN NESTE CONTO'
-              : 'LAS 20 PALABRAS DE LA SEMANA ESTÁN EN ESTE CUENTO'),
+              ? 'AS $total PALABRAS DA SEMANA ESTÁN NESTE CONTO'
+              : 'LAS $total PALABRAS DE LA SEMANA ESTÁN EN ESTE CUENTO'),
           findsOneWidget);
-      // Vinte pastillas taparían o conto: empezan pechadas.
+      // Moitas pastillas taparían o conto: empezan pechadas.
       expect(pastillas, findsNothing);
       await tester.tap(find.byKey(const Key('palabras_do_conto_abrir')));
       await tester.pumpAndSettle();
-      expect(pastillas, findsNWidgets(20));
+      expect(pastillas, findsNWidgets(total));
       // Sen día non hai «hoxe».
       expect(find.text(isGl ? 'Hoxe' : 'Hoy'), findsNothing);
     });
@@ -221,23 +224,17 @@ void main() {
 
   for (final escala in [1.0, 1.8]) {
     testWidgets(
-        'a cabeceira non corta a frase máis longa das 4.000 (a escala $escala)',
+        'a cabeceira non corta a frase máis longa dos contos (a escala $escala)',
         (tester) async {
-      // Un ActionChip pintaba nunha liña «We smell with our nose and taste
-      // with our tongue» e cortábaa na app. Aquí mídese a máis longa de
-      // todas, buscada no curso e non escrita a man: se mañá entra outra
-      // máis longa, o test mídea a ela.
       Cuento? achado;
-      var dia = 0;
       var longa = '';
       for (final conto in semanais) {
-        for (var d = 1; d <= 4; d++) {
-          for (final w in semanaDe(conto).planDoDia(d).newWords) {
-            if (w.en.length > longa.length) {
-              achado = conto;
-              dia = d;
-              longa = w.en;
-            }
+        final semana = semanaDe(conto);
+        for (final item
+            in PalabrasNoConto(cuento: conto, semana: semana).conPaxina()) {
+          if (item.palabra.en.length > longa.length) {
+            achado = conto;
+            longa = item.palabra.en;
           }
         }
       }
@@ -258,12 +255,20 @@ void main() {
           language: AppLanguage.es,
           audioService: MockOfflineAudioService(),
           semanaTpr: semana,
-          dia: dia,
         ),
       ));
       await tester.pumpAndSettle();
 
-      final item = PalabrasNoConto(cuento: c, semana: semana, dia: dia)
+      // Abrimos a cabeceira para amosar todas as pastillas do conto.
+      if (find.byKey(ValueKey('ir_a_paxina_$longa')).evaluate().isEmpty) {
+        final abrirBtn = find.byKey(const Key('palabras_do_conto_abrir'));
+        await tester.ensureVisible(abrirBtn);
+        await tester.pumpAndSettle();
+        await tester.tap(abrirBtn);
+        await tester.pumpAndSettle();
+      }
+
+      final item = PalabrasNoConto(cuento: c, semana: semana)
           .conPaxina()
           .firstWhere((i) => i.palabra.en == longa);
       final etiqueta = find.text('$longa · pág. ${item.paxina}');

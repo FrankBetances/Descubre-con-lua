@@ -2,11 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
+import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../data/models/conto_dialogado_model.dart';
+import '../../../data/models/tpr_curriculum_scheduler.dart';
 
 /// Los cuentos dialogados de una unidad del plan curricular (F12).
 class ContosDialogadosScreen extends StatefulWidget {
@@ -15,6 +17,8 @@ class ContosDialogadosScreen extends StatefulWidget {
   final List<ContoDialogado> contos;
   final AppLanguage language;
   final OfflineAudioService? audioService;
+  final ChildRepetitionProfile? repetitionProfile;
+  final CursoTpr? cursoTpr;
 
   const ContosDialogadosScreen({
     super.key,
@@ -23,6 +27,8 @@ class ContosDialogadosScreen extends StatefulWidget {
     required this.contos,
     required this.language,
     this.audioService,
+    this.repetitionProfile,
+    this.cursoTpr,
   });
 
   @override
@@ -35,7 +41,15 @@ class _ContosDialogadosScreenState extends State<ContosDialogadosScreen> {
   @override
   Widget build(BuildContext context) {
     final language = _lang;
-    final contos = widget.contos;
+    final profile = widget.repetitionProfile;
+    final curso = widget.cursoTpr;
+    final contos = (profile != null && curso != null)
+        ? TprImportanceRepetitionEngine.prioritizeDialogicStories(
+            stories: widget.contos,
+            profile: profile,
+            curso: curso,
+          )
+        : widget.contos;
     final isGl = language == AppLanguage.gl;
     return Scaffold(
       backgroundColor: AppTheme.pageBg,

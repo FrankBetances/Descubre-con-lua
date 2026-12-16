@@ -186,8 +186,12 @@ run_gate "portal names come from their JSON" python3 tools/xera_nomes.py --check
 # enseñaba «800» con veinte palabras de muestra escritas en él: el número salía
 # bueno aunque el curso no lo tuviera. Ahora se CUENTA en assets/content/tpr/,
 # curso a curso, y ninguna palabra puede ser nueva dos veces en los cinco.
-run_gate "English: 5 new words a day, 800 per course, 4,000 from 0 to 6" \
+run_gate "English: 4,000 slots, 3,945 distinct words, age-appropriate TPR" \
   python3 tools/planificador_5_palabras.py --check
+run_gate "TPR word importance scores match tools/tpr_clasificacion.csv (O-20261215-1)" \
+  python3 tools/importancia_tpr.py --check
+run_gate "TPR JSONs match tools/tpr_clasificacion.csv in-place with STEAM and zero loss (O-20261215-1)" \
+  python3 tools/reordenar_tpr_inplace.py --check
 # Nace de un encargo de Frank: «no tiene sentido un cuento que no tenga las
 # palabras del día». El cuento de cada semana se lee los mismos días que sus
 # palabras, y no traía ninguna. Ahora trae las veinte, entre “…” y declaradas

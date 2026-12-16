@@ -13,6 +13,23 @@
       },
       "palabras": [
         {
+          "id": "2_3.abril.s3.soft-voice",
+          "en": "Soft voice",
+          "gl": "Voz suave",
+          "es": "Voz suave",
+          "tprAction": {
+            "gl": "Falar moi suave",
+            "es": "Hablar muy suave"
+          },
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 54.99,
+          "nivel": "frecuente",
+          "curriculum_order": 528
+        },
+        {
           "id": "2_3.maio.s1.soap-pump",
           "en": "Bubbles",
           "gl": "Burbullas",
@@ -22,43 +39,13 @@
             "es": "Señala o coge lo que nombras: burbujas."
           },
           "category": "noun",
-          "lamina": "pal_bubbles"
-        },
-        {
-          "id": "2_3.maio.s1.tap-water",
-          "en": "Tap water",
-          "gl": "Auga da billa",
-          "es": "Agua del grifo",
-          "tprAction": {
-            "gl": "Pór as mans baixo a auga",
-            "es": "Poner las manos bajo el agua"
-          },
-          "category": "noun",
-          "lamina": "pal_tap_water"
-        },
-        {
-          "id": "2_3.maio.s1.paper-towel",
-          "en": "Paper towel",
-          "gl": "Papel de secar",
-          "es": "Papel de secar",
-          "tprAction": {
-            "gl": "Coller un papel e secar",
-            "es": "Coger un papel y secar"
-          },
-          "category": "noun",
-          "lamina": "pal_paper_towel"
-        },
-        {
-          "id": "2_3.maio.s1.bin",
-          "en": "Bin",
-          "gl": "Papeleira",
-          "es": "Papelera",
-          "tprAction": {
-            "gl": "Botar o papel na papeleira",
-            "es": "Tirar el papel a la papelera"
-          },
-          "category": "noun",
-          "lamina": "pal_bin"
+          "lamina": "pal_bubbles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.47,
+          "nivel": "complementaria",
+          "curriculum_order": 529
         },
         {
           "id": "2_3.maio.s1.mirror-check",
@@ -70,43 +57,103 @@
             "es": "Mirarse en el espejo"
           },
           "category": "noun",
-          "lamina": "pal_mirror_check"
+          "lamina": "pal_mirror_check",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 28.71,
+          "nivel": "complementaria",
+          "curriculum_order": 530
         },
         {
-          "id": "2_3.maio.s1.toothpaste",
-          "en": "Toothpaste",
-          "gl": "Pasta de dentes",
-          "es": "Pasta de dientes",
+          "id": "2_3.setembro.s3.crayon-pot",
+          "en": "Crayon pot",
+          "gl": "Bote de ceras",
+          "es": "Bote de ceras",
           "tprAction": {
-            "gl": "Poñer un pouco de pasta",
-            "es": "Poner un poco de pasta"
+            "gl": "Meter as ceras no bote",
+            "es": "Meter las ceras en el bote"
           },
           "category": "noun",
-          "lamina": "pal_toothpaste"
+          "lamina": "pal_crayon_pot",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 25.97,
+          "nivel": "complementaria",
+          "curriculum_order": 531
         },
         {
-          "id": "2_3.maio.s1.hairband",
-          "en": "Hair tie",
-          "gl": "Goma do pelo",
-          "es": "Goma del pelo",
+          "id": "2_3.febreiro.s2.beat-chest",
+          "en": "Beat your chest",
+          "gl": "Bater no peito",
+          "es": "Golpear el pecho",
           "tprAction": {
-            "gl": "Recoller o pelo cunha goma",
-            "es": "Recoger el pelo con una goma"
-          },
-          "category": "noun",
-          "lamina": "pal_hair_tie"
-        },
-        {
-          "id": "2_3.maio.s1.pump-the-soap",
-          "en": "Pump the soap",
-          "gl": "Premer o xabón",
-          "es": "Apretar el jabón",
-          "tprAction": {
-            "gl": "Premer unha vez o dosificador",
-            "es": "Apretar una vez el dosificador"
+            "gl": "Bater no peito coma un gorila",
+            "es": "Golpear el pecho como un gorila"
           },
           "category": "verb",
-          "lamina": "pal_pump_the_soap"
+          "lamina": "pal_beat_your_chest",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.27,
+          "nivel": "complementaria",
+          "curriculum_order": 532
+        },
+        {
+          "id": "0_2.decembro.s3.sparkle",
+          "en": "Sparkle",
+          "gl": "Escintilar",
+          "es": "Destellar",
+          "tprAction": {
+            "gl": "Abrir e pechar os dedos rápido",
+            "es": "Abrir y cerrar los dedos rápido"
+          },
+          "category": "verb",
+          "lamina": "pal_sparkle",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.79,
+          "nivel": "complementaria",
+          "curriculum_order": 533
+        },
+        {
+          "id": "0_2.marzo.s2.feed-yourself",
+          "en": "Feed yourself",
+          "gl": "Comer só",
+          "es": "Comer solo",
+          "tprAction": {
+            "gl": "Deixar que colla a culler",
+            "es": "Dejar que coja la cuchara"
+          },
+          "category": "verb",
+          "lamina": "pal_feed_yourself",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.04,
+          "nivel": "complementaria",
+          "curriculum_order": 534
+        },
+        {
+          "id": "2_3.outubro.s3.dash",
+          "en": "Dash",
+          "gl": "Correr rápido",
+          "es": "Correr rápido",
+          "tprAction": {
+            "gl": "Correr uns pasos rápidos",
+            "es": "Correr unos pasos rápidos"
+          },
+          "category": "verb",
+          "lamina": "pal_dash",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.13,
+          "nivel": "complementaria",
+          "curriculum_order": 535
         },
         {
           "id": "2_3.maio.s1.rub-palms",
@@ -118,7 +165,13 @@
             "es": "Frotar palma con palma"
           },
           "category": "verb",
-          "lamina": "pal_rub_palms"
+          "lamina": "pal_rub_palms",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 16.56,
+          "nivel": "complementaria",
+          "curriculum_order": 536
         },
         {
           "id": "2_3.maio.s1.scrub-nails",
@@ -130,124 +183,31 @@
             "es": "Frotar las puntas de los dedos"
           },
           "category": "verb",
-          "lamina": "pal_scrub_nails"
+          "lamina": "pal_scrub_nails",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 9.73,
+          "nivel": "complementaria",
+          "curriculum_order": 537
         },
         {
-          "id": "2_3.maio.s1.shake-dry",
-          "en": "Shake dry",
-          "gl": "Sacudir para secar",
-          "es": "Sacudir para secar",
+          "id": "2_3.abril.s2.swoop",
+          "en": "Swoop",
+          "gl": "Baixar en picado",
+          "es": "Bajar en picado",
           "tprAction": {
-            "gl": "Sacudir as mans tres veces",
-            "es": "Sacudir las manos tres veces"
+            "gl": "Baixar os brazos voando",
+            "es": "Bajar los brazos volando"
           },
           "category": "verb",
-          "lamina": "pal_shake_dry"
-        },
-        {
-          "id": "2_3.maio.s1.throw-away",
-          "en": "Throw away",
-          "gl": "Tirar",
-          "es": "Tirar",
-          "tprAction": {
-            "gl": "Botar o papel á papeleira",
-            "es": "Tirar el papel a la papelera"
-          },
-          "category": "verb",
-          "lamina": "pal_throw_away"
-        },
-        {
-          "id": "2_3.maio.s1.all-by-myself",
-          "en": "All by myself",
-          "gl": "Eu só",
-          "es": "Yo solo",
-          "tprAction": {
-            "gl": "Tocar o peito orgulloso",
-            "es": "Tocar el pecho orgulloso"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.maio.s1.spotless",
-          "en": "Spotless",
-          "gl": "Impecable",
-          "es": "Impecable",
-          "tprAction": {
-            "gl": "Amosar as mans limpas",
-            "es": "Enseñar las manos limpias"
-          },
-          "category": "adjective",
-          "lamina": "pal_spotless"
-        },
-        {
-          "id": "2_3.maio.s1.minty",
-          "en": "Minty",
-          "gl": "De menta",
-          "es": "De menta",
-          "tprAction": {
-            "gl": "Soprar alento fresco",
-            "es": "Soplar aliento fresco"
-          },
-          "category": "adjective",
-          "lamina": "pal_minty"
-        },
-        {
-          "id": "2_3.maio.s1.independent",
-          "en": "Independent",
-          "gl": "Autónomo",
-          "es": "Autónomo",
-          "tprAction": {
-            "gl": "Facer o xesto de «podo eu»",
-            "es": "Hacer el gesto de «puedo yo»"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.maio.s1.i-can-do-it",
-          "en": "I can do it!",
-          "gl": "Podo eu!",
-          "es": "¡Puedo yo!",
-          "tprAction": {
-            "gl": "Levantar os brazos orgulloso",
-            "es": "Levantar los brazos orgulloso"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.maio.s1.soap-rub-rinse",
-          "en": "Soap, rub, rinse",
-          "gl": "Xabón, fregar, aclarar",
-          "es": "Jabón, frotar, aclarar",
-          "tprAction": {
-            "gl": "Facer os tres xestos",
-            "es": "Hacer los tres gestos"
-          },
-          "category": "phrase",
-          "lamina": "pal_soap_rub_rinse"
-        },
-        {
-          "id": "2_3.maio.s1.paper-in-the-bin",
-          "en": "Paper in the bin",
-          "gl": "Papel na papeleira",
-          "es": "Papel en la papelera",
-          "tprAction": {
-            "gl": "Botar o papel",
-            "es": "Tirar el papel"
-          },
-          "category": "complex",
-          "lamina": "pal_paper_in_the_bin"
-        },
-        {
-          "id": "2_3.maio.s1.front-and-back",
-          "en": "Front and back",
-          "gl": "Por diante e por detrás",
-          "es": "Por delante y por detrás",
-          "tprAction": {
-            "gl": "Fregar a palma e o dorso",
-            "es": "Frotar la palma y el dorso"
-          },
-          "category": "complex",
-          "lamina": "pal_front_and_back"
+          "lamina": "pal_swoop",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 538
         }
       ]
     },
@@ -259,30 +219,6 @@
       },
       "palabras": [
         {
-          "id": "2_3.maio.s2.brush-head",
-          "en": "Comb",
-          "gl": "Peite",
-          "es": "Peine",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: peite.",
-            "es": "Señala o coge lo que nombras: peine."
-          },
-          "category": "noun",
-          "lamina": "pal_comb"
-        },
-        {
-          "id": "2_3.maio.s2.rinse-cup",
-          "en": "Rinse cup",
-          "gl": "Vaso de enxaugar",
-          "es": "Vaso de enjuagar",
-          "tprAction": {
-            "gl": "Encher o vaso de auga",
-            "es": "Llenar el vaso de agua"
-          },
-          "category": "noun",
-          "lamina": "pal_rinse_cup"
-        },
-        {
           "id": "2_3.maio.s2.smile-teeth",
           "en": "Big smile",
           "gl": "Sorriso grande",
@@ -292,43 +228,49 @@
             "es": "Sonreír enseñando los dientes"
           },
           "category": "noun",
-          "lamina": "pal_big_smile"
+          "lamina": "pal_big_smile",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 55.49,
+          "nivel": "frecuente",
+          "curriculum_order": 539
         },
         {
-          "id": "2_3.maio.s2.back-teeth",
-          "en": "Back teeth",
-          "gl": "Moas",
-          "es": "Muelas",
+          "id": "0_2.xuno.s1.paddle-in",
+          "en": "Paddle in",
+          "gl": "Mollar os pés",
+          "es": "Mojar los pies",
           "tprAction": {
-            "gl": "Sinalar as moas",
-            "es": "Señalar las muelas"
+            "gl": "Mollar os pés na beira",
+            "es": "Mojar los pies en la orilla"
           },
-          "category": "noun",
-          "lamina": "pal_back_teeth"
+          "category": "verb",
+          "lamina": "pal_paddle_in",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.49,
+          "nivel": "frecuente",
+          "curriculum_order": 540
         },
         {
-          "id": "2_3.maio.s2.front-teeth",
-          "en": "Front teeth",
-          "gl": "Dentes de diante",
-          "es": "Dientes de delante",
+          "id": "2_3.xuno.s1.boat-sail",
+          "en": "White sail",
+          "gl": "Vela branca",
+          "es": "Vela blanca",
           "tprAction": {
-            "gl": "Sinalar os dentes de diante",
-            "es": "Señalar los dientes de delante"
+            "gl": "Abrir os brazos coma unha vela",
+            "es": "Abrir los brazos como una vela"
           },
           "category": "noun",
-          "lamina": "pal_front_teeth"
-        },
-        {
-          "id": "2_3.maio.s2.sink-plug",
-          "en": "Sink plug",
-          "gl": "Tapón do lavabo",
-          "es": "Tapón del lavabo",
-          "tprAction": {
-            "gl": "Poñer e quitar o tapón",
-            "es": "Poner y quitar el tapón"
-          },
-          "category": "noun",
-          "lamina": "pal_sink_plug"
+          "lamina": "pal_white_sail",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 41.44,
+          "nivel": "complementaria",
+          "curriculum_order": 541
         },
         {
           "id": "2_3.maio.s2.timer-song",
@@ -340,19 +282,103 @@
             "es": "Cantar mientras se cepilla"
           },
           "category": "noun",
-          "lamina": "pal_timer_song"
+          "lamina": "pal_timer_song",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 32.35,
+          "nivel": "complementaria",
+          "curriculum_order": 542
         },
         {
-          "id": "2_3.maio.s2.brush-up-and-down",
-          "en": "Brush up and down",
-          "gl": "Cepillar arriba e abaixo",
-          "es": "Cepillar arriba y abajo",
+          "id": "2_3.maio.s2.brush-head",
+          "en": "Comb",
+          "gl": "Peite",
+          "es": "Peine",
           "tprAction": {
-            "gl": "Mover o cepillo arriba e abaixo",
-            "es": "Mover el cepillo arriba y abajo"
+            "gl": "Sinala ou colle o que nomeas: peite.",
+            "es": "Señala o coge lo que nombras: peine."
+          },
+          "category": "noun",
+          "lamina": "pal_comb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.37,
+          "nivel": "complementaria",
+          "curriculum_order": 543
+        },
+        {
+          "id": "2_3.maio.s2.front-teeth",
+          "en": "Front teeth",
+          "gl": "Dentes de diante",
+          "es": "Dientes de delante",
+          "tprAction": {
+            "gl": "Sinalar os dentes de diante",
+            "es": "Señalar los dientes de delante"
+          },
+          "category": "noun",
+          "lamina": "pal_front_teeth",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "spatial_logic",
+          "importancia": 27.66,
+          "nivel": "complementaria",
+          "curriculum_order": 544
+        },
+        {
+          "id": "2_3.febreiro.s4.horns",
+          "en": "Horns",
+          "gl": "Cornos",
+          "es": "Cuernos",
+          "tprAction": {
+            "gl": "Poñer os dedos coma cornos",
+            "es": "Poner los dedos como cuernos"
+          },
+          "category": "noun",
+          "lamina": "pal_horns",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 545
+        },
+        {
+          "id": "2_3.maio.s1.toothpaste",
+          "en": "Toothpaste",
+          "gl": "Pasta de dentes",
+          "es": "Pasta de dientes",
+          "tprAction": {
+            "gl": "Poñer un pouco de pasta",
+            "es": "Poner un poco de pasta"
+          },
+          "category": "noun",
+          "lamina": "pal_toothpaste",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 546
+        },
+        {
+          "id": "0_2.febreiro.s4.stamp",
+          "en": "Stamp",
+          "gl": "Pisar forte",
+          "es": "Pisotear",
+          "tprAction": {
+            "gl": "Mover os pés do bebé coma pisando",
+            "es": "Mover los pies del bebé como pisando"
           },
           "category": "verb",
-          "lamina": "pal_brush_up_and_down"
+          "lamina": "pal_stamp",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.44,
+          "nivel": "complementaria",
+          "curriculum_order": 547
         },
         {
           "id": "2_3.maio.s2.spit-out",
@@ -363,138 +389,157 @@
             "gl": "Cuspir no lavabo",
             "es": "Escupir en el lavabo"
           },
-          "category": "verb"
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 41.22,
+          "nivel": "complementaria",
+          "curriculum_order": 548
         },
         {
-          "id": "2_3.maio.s2.gargle",
-          "en": "Gargle",
-          "gl": "Facer gárgaras",
-          "es": "Hacer gárgaras",
+          "id": "2_3.novembro.s3.stamp-feet",
+          "en": "Stamp feet",
+          "gl": "Bater os pés",
+          "es": "Patalear",
           "tprAction": {
-            "gl": "Facer gárgaras con auga",
-            "es": "Hacer gárgaras con agua"
+            "gl": "Bater os pés no chan",
+            "es": "Patalear en el suelo"
           },
           "category": "verb",
-          "lamina": "pal_gargle"
+          "lamina": "pal_stamp_feet",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 36.76,
+          "nivel": "complementaria",
+          "curriculum_order": 549
         },
         {
-          "id": "2_3.maio.s2.swish",
-          "en": "Swish",
-          "gl": "Enxaugar",
-          "es": "Enjuagar",
+          "id": "0_2.novembro.s2.kick-leaves",
+          "en": "Kick leaves",
+          "gl": "Patear follas",
+          "es": "Patear hojas",
           "tprAction": {
-            "gl": "Mover a auga na boca",
-            "es": "Mover el agua en la boca"
+            "gl": "Mover os pés entre as follas",
+            "es": "Mover los pies entre las hojas"
           },
           "category": "verb",
-          "lamina": "pal_swish"
+          "lamina": "pal_kick_leaves",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.58,
+          "nivel": "complementaria",
+          "curriculum_order": 550
         },
         {
-          "id": "2_3.maio.s2.open-the-mouth-wide",
-          "en": "Open your mouth wide",
-          "gl": "Abrir moito a boca",
-          "es": "Abrir mucho la boca",
+          "id": "2_3.febreiro.s4.flap-wings",
+          "en": "Flap wings",
+          "gl": "Bater as ás",
+          "es": "Batir las alas",
           "tprAction": {
-            "gl": "Abrir a boca coma un león",
-            "es": "Abrir la boca como un león"
+            "gl": "Bater os brazos coma ás",
+            "es": "Batir los brazos como alas"
           },
           "category": "verb",
-          "lamina": "pal_open_your_mouth_wide"
+          "lamina": "pal_flap_wings",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.81,
+          "nivel": "complementaria",
+          "curriculum_order": 551
         },
         {
-          "id": "2_3.maio.s2.sparkly-teeth",
-          "en": "Sparkly teeth",
-          "gl": "Dentes brillantes",
-          "es": "Dientes brillantes",
+          "id": "2_3.abril.s1.tickle-toes",
+          "en": "Tickle toes",
+          "gl": "Facer cóxegas nos pés",
+          "es": "Hacer cosquillas en los pies",
           "tprAction": {
-            "gl": "Sorrir con todos os dentes",
-            "es": "Sonreír con todos los dientes"
+            "gl": "Pasar herba polos pés",
+            "es": "Pasar hierba por los pies"
+          },
+          "category": "verb",
+          "lamina": "pal_tickle_toes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 23.18,
+          "nivel": "complementaria",
+          "curriculum_order": 552
+        },
+        {
+          "id": "0_2.abril.s4.hide-thumbs",
+          "en": "Hide thumbs",
+          "gl": "Esconder os polgares",
+          "es": "Esconder los pulgares",
+          "tprAction": {
+            "gl": "Esconder os polgares no puño",
+            "es": "Esconder los pulgares en el puño"
+          },
+          "category": "verb",
+          "lamina": "pal_hide_thumbs",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.04,
+          "nivel": "complementaria",
+          "curriculum_order": 553
+        },
+        {
+          "id": "0_2.xaneiro.s3.flutter",
+          "en": "Flutter",
+          "gl": "Revoar",
+          "es": "Revolotear",
+          "tprAction": {
+            "gl": "Mover os dedos coma ás",
+            "es": "Mover los dedos como alas"
+          },
+          "category": "verb",
+          "lamina": "pal_flutter",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 17.89,
+          "nivel": "complementaria",
+          "curriculum_order": 554
+        },
+        {
+          "id": "0_2.outubro.s4.teethe",
+          "en": "Teethe",
+          "gl": "Botar os dentes",
+          "es": "Echar los dientes",
+          "tprAction": {
+            "gl": "Dar o mordedor ao bebé",
+            "es": "Dar el mordedor al bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_teethe",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 9.73,
+          "nivel": "complementaria",
+          "curriculum_order": 555
+        },
+        {
+          "id": "0_2.decembro.s2.sleepy-eyed",
+          "en": "Sleepy-eyed",
+          "gl": "Con ollos de sono",
+          "es": "Con ojitos de sueño",
+          "tprAction": {
+            "gl": "Pechar os ollos amodo",
+            "es": "Cerrar los ojos despacio"
           },
           "category": "adjective",
-          "lamina": "pal_sparkly_teeth"
-        },
-        {
-          "id": "2_3.maio.s2.foamy-mouth",
-          "en": "Foamy mouth",
-          "gl": "Boca con escuma",
-          "es": "Boca con espuma",
-          "tprAction": {
-            "gl": "Sinalar a escuma",
-            "es": "Señalar la espuma"
-          },
-          "category": "adjective",
-          "lamina": "pal_foamy_mouth"
-        },
-        {
-          "id": "2_3.maio.s2.fresh-breath",
-          "en": "Fresh breath",
-          "gl": "Alento fresco",
-          "es": "Aliento fresco",
-          "tprAction": {
-            "gl": "Soprar na man e cheirar",
-            "es": "Soplar en la mano y oler"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "2_3.maio.s2.wobbly-tooth",
-          "en": "Wobbly tooth",
-          "gl": "Dente que se move",
-          "es": "Diente que se mueve",
-          "tprAction": {
-            "gl": "Tocar un dente coa lingua",
-            "es": "Tocar un diente con la lengua"
-          },
-          "category": "adjective",
-          "lamina": "pal_wobbly_tooth"
-        },
-        {
-          "id": "2_3.maio.s2.brush-brush-brush",
-          "en": "Brush, brush, brush",
-          "gl": "Cepilla, cepilla, cepilla",
-          "es": "Cepilla, cepilla, cepilla",
-          "tprAction": {
-            "gl": "Mover o cepillo no aire",
-            "es": "Mover el cepillo en el aire"
-          },
-          "category": "phrase",
-          "lamina": "pal_brush_brush_brush"
-        },
-        {
-          "id": "2_3.maio.s2.show-me-your-teeth",
-          "en": "Show me your teeth",
-          "gl": "Amósame os dentes",
-          "es": "Enséñame los dientes",
-          "tprAction": {
-            "gl": "Sorrir moito",
-            "es": "Sonreír mucho"
-          },
-          "category": "phrase",
-          "lamina": "pal_show_me_your_teeth"
-        },
-        {
-          "id": "2_3.maio.s2.top-and-bottom",
-          "en": "Top and bottom",
-          "gl": "Arriba e abaixo",
-          "es": "Arriba y abajo",
-          "tprAction": {
-            "gl": "Sinalar os dentes de arriba e abaixo",
-            "es": "Señalar los dientes de arriba y abajo"
-          },
-          "category": "complex",
-          "lamina": "pal_top_and_bottom"
-        },
-        {
-          "id": "2_3.maio.s2.spit-in-the-sink",
-          "en": "Spit in the sink",
-          "gl": "Cospe no lavabo",
-          "es": "Escupe en el lavabo",
-          "tprAction": {
-            "gl": "Cuspir no lavabo",
-            "es": "Escupir en el lavabo"
-          },
-          "category": "complex",
-          "lamina": "pal_spit_in_the_sink"
+          "lamina": "pal_sleepy_eyed",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 556
         }
       ]
     },
@@ -506,16 +551,93 @@
       },
       "palabras": [
         {
-          "id": "2_3.maio.s3.water-table",
-          "en": "Bucket",
-          "gl": "Balde",
-          "es": "Cubo",
+          "id": "2_3.outubro.s4.beat",
+          "en": "Beat",
+          "gl": "Compás",
+          "es": "Compás",
           "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: balde.",
-            "es": "Señala o coge lo que nombras: cubo."
+            "gl": "Bater palmas ao compás",
+            "es": "Dar palmas al compás"
           },
           "category": "noun",
-          "lamina": "pal_bucket"
+          "lamina": "pal_beat",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 52.93,
+          "nivel": "frecuente",
+          "curriculum_order": 557
+        },
+        {
+          "id": "2_3.marzo.s1.make-a-shape",
+          "en": "Make a shape",
+          "gl": "Facer unha forma",
+          "es": "Hacer una forma",
+          "tprAction": {
+            "gl": "Facer unha forma co corpo",
+            "es": "Hacer una forma con el cuerpo"
+          },
+          "category": "verb",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 52.39,
+          "nivel": "frecuente",
+          "curriculum_order": 558
+        },
+        {
+          "id": "2_3.abril.s4.chirp",
+          "en": "Chirp",
+          "gl": "Piar",
+          "es": "Piar",
+          "tprAction": {
+            "gl": "Facer «pío» cos beizos",
+            "es": "Hacer «pío» con los labios"
+          },
+          "category": "verb",
+          "lamina": "pal_chirp",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 14.53,
+          "nivel": "complementaria",
+          "curriculum_order": 559
+        },
+        {
+          "id": "2_3.maio.s4.bucket-of-water",
+          "en": "Bucket of water",
+          "gl": "Balde de auga",
+          "es": "Cubo de agua",
+          "tprAction": {
+            "gl": "Levar o balde con coidado",
+            "es": "Llevar el cubo con cuidado"
+          },
+          "category": "noun",
+          "lamina": "pal_bucket_of_water",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 47.18,
+          "nivel": "complementaria",
+          "curriculum_order": 560
+        },
+        {
+          "id": "2_3.maio.s3.squirter",
+          "en": "Water pistol",
+          "gl": "Pistola de auga",
+          "es": "Pistola de agua",
+          "tprAction": {
+            "gl": "Premer e botar auga",
+            "es": "Apretar y echar agua"
+          },
+          "category": "noun",
+          "lamina": "pal_water_pistol",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 42.5,
+          "nivel": "complementaria",
+          "curriculum_order": 561
         },
         {
           "id": "2_3.maio.s3.sieve",
@@ -528,31 +650,49 @@
           },
           "category": "noun",
           "lamina": "pal_jug",
-          "volve": "curso_0_2"
+          "volve": "curso_0_2",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 36.8,
+          "nivel": "complementaria",
+          "curriculum_order": 562
         },
         {
-          "id": "2_3.maio.s3.measuring-cup",
-          "en": "Measuring cup",
-          "gl": "Vaso medidor",
-          "es": "Vaso medidor",
+          "id": "2_3.abril.s2.swallow",
+          "en": "Swallow",
+          "gl": "Andoriña",
+          "es": "Golondrina",
           "tprAction": {
-            "gl": "Encher ata a raia",
-            "es": "Llenar hasta la raya"
+            "gl": "Voar cos brazos en V",
+            "es": "Volar con los brazos en V"
           },
           "category": "noun",
-          "lamina": "pal_measuring_cup"
+          "lamina": "pal_swallow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.38,
+          "nivel": "complementaria",
+          "curriculum_order": 563
         },
         {
-          "id": "2_3.maio.s3.water-wheel",
-          "en": "Water wheel",
-          "gl": "Roda de auga",
-          "es": "Rueda de agua",
+          "id": "2_3.febreiro.s1.kangaroo",
+          "en": "Kangaroo",
+          "gl": "Canguro",
+          "es": "Canguro",
           "tprAction": {
-            "gl": "Botar auga na roda",
-            "es": "Echar agua en la rueda"
+            "gl": "Saltar cos pés xuntos",
+            "es": "Saltar con los pies juntos"
           },
           "category": "noun",
-          "lamina": "pal_water_wheel"
+          "lamina": "pal_kangaroo",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.02,
+          "nivel": "complementaria",
+          "curriculum_order": 564
         },
         {
           "id": "2_3.maio.s3.pipette",
@@ -564,55 +704,85 @@
             "es": "Coger agua con la pipeta"
           },
           "category": "noun",
-          "lamina": "pal_pipette"
+          "lamina": "pal_pipette",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 565
         },
         {
-          "id": "2_3.maio.s3.squirter",
-          "en": "Water pistol",
-          "gl": "Pistola de auga",
-          "es": "Pistola de agua",
+          "id": "0_2.marzo.s4.slurp-up",
+          "en": "Slurp up",
+          "gl": "Sorber",
+          "es": "Sorber",
           "tprAction": {
-            "gl": "Premer e botar auga",
-            "es": "Apretar y echar agua"
-          },
-          "category": "noun",
-          "lamina": "pal_water_pistol"
-        },
-        {
-          "id": "2_3.maio.s3.sponge-squeeze",
-          "en": "Wet sponge",
-          "gl": "Esponxa mollada",
-          "es": "Esponja mojada",
-          "tprAction": {
-            "gl": "Espremer a esponxa",
-            "es": "Escurrir la esponja"
-          },
-          "category": "noun",
-          "lamina": "pal_wet_sponge"
-        },
-        {
-          "id": "2_3.maio.s3.pour-carefully",
-          "en": "Pour carefully",
-          "gl": "Verter con coidado",
-          "es": "Verter con cuidado",
-          "tprAction": {
-            "gl": "Verter amodo dun vaso a outro",
-            "es": "Verter despacio de un vaso a otro"
+            "gl": "Sorber zume cunha palla",
+            "es": "Sorber zumo con una pajita"
           },
           "category": "verb",
-          "lamina": "pal_pour_carefully"
+          "lamina": "pal_slurp_up",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.36,
+          "nivel": "complementaria",
+          "curriculum_order": 566
         },
         {
-          "id": "2_3.maio.s3.squirt",
-          "en": "Squirt",
-          "gl": "Botar un chorro",
-          "es": "Echar un chorro",
+          "id": "0_2.maio.s1.splash-about",
+          "en": "Splash about",
+          "gl": "Chapotear",
+          "es": "Chapotear",
           "tprAction": {
-            "gl": "Premer e botar un chorro",
-            "es": "Apretar y echar un chorro"
+            "gl": "Bater na auga coas palmas",
+            "es": "Golpear el agua con las palmas"
           },
           "category": "verb",
-          "lamina": "pal_squirt"
+          "lamina": "pal_splash_about",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 42.12,
+          "nivel": "complementaria",
+          "curriculum_order": 567
+        },
+        {
+          "id": "0_2.xaneiro.s4.hum-a-tune",
+          "en": "Hum a tune",
+          "gl": "Cantaruxar",
+          "es": "Tararear",
+          "tprAction": {
+            "gl": "Cantaruxar cos beizos pechados",
+            "es": "Tararear con los labios cerrados"
+          },
+          "category": "verb",
+          "lamina": "pal_hum_a_tune",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.01,
+          "nivel": "complementaria",
+          "curriculum_order": 568
+        },
+        {
+          "id": "2_3.febreiro.s4.roar-loudly",
+          "en": "Roar loudly",
+          "gl": "Ruxir forte",
+          "es": "Rugir fuerte",
+          "tprAction": {
+            "gl": "Ruxir coas mans abertas",
+            "es": "Rugir con las manos abiertas"
+          },
+          "category": "verb",
+          "lamina": "pal_roar_loudly",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.25,
+          "nivel": "complementaria",
+          "curriculum_order": 569
         },
         {
           "id": "2_3.maio.s3.strain",
@@ -624,126 +794,49 @@
             "es": "Pasar agua por el colador"
           },
           "category": "verb",
-          "lamina": "pal_strain"
+          "lamina": "pal_strain",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 21.18,
+          "nivel": "complementaria",
+          "curriculum_order": 570
         },
         {
-          "id": "2_3.maio.s3.float-or-sink",
-          "en": "Float or sink",
-          "gl": "Flotar ou afundir",
-          "es": "Flotar o hundirse",
+          "id": "2_3.maio.s3.pour-carefully",
+          "en": "Pour carefully",
+          "gl": "Verter con coidado",
+          "es": "Verter con cuidado",
           "tprAction": {
-            "gl": "Botar un obxecto e mirar",
-            "es": "Echar un objeto y mirar"
+            "gl": "Verter amodo dun vaso a outro",
+            "es": "Verter despacio de un vaso a otro"
           },
           "category": "verb",
-          "lamina": "pal_float_or_sink"
+          "lamina": "pal_pour_carefully",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.06,
+          "nivel": "complementaria",
+          "curriculum_order": 571
         },
         {
-          "id": "2_3.maio.s3.wring-out",
-          "en": "Wring out",
-          "gl": "Espremer",
-          "es": "Escurrir",
+          "id": "2_3.maio.s2.gargle",
+          "en": "Gargle",
+          "gl": "Facer gárgaras",
+          "es": "Hacer gárgaras",
           "tprAction": {
-            "gl": "Retorcer un pano mollado",
-            "es": "Retorcer un paño mojado"
+            "gl": "Facer gárgaras con auga",
+            "es": "Hacer gárgaras con agua"
           },
           "category": "verb",
-          "lamina": "pal_wring_out"
-        },
-        {
-          "id": "2_3.maio.s3.sploshy",
-          "en": "Splashing",
-          "gl": "Salpicando",
-          "es": "Chapoteando",
-          "tprAction": {
-            "gl": "Chapotear coas mans",
-            "es": "Chapotear con las manos"
-          },
-          "category": "adjective",
-          "lamina": "pal_splashing"
-        },
-        {
-          "id": "2_3.maio.s3.overflowing",
-          "en": "Overflowing",
-          "gl": "Desbordando",
-          "es": "Rebosando",
-          "tprAction": {
-            "gl": "Encher o vaso ata que rebose",
-            "es": "Llenar el vaso hasta que rebose"
-          },
-          "category": "adjective",
-          "lamina": "pal_overflowing"
-        },
-        {
-          "id": "2_3.maio.s3.leaky",
-          "en": "Leaky",
-          "gl": "Que perde auga",
-          "es": "Que gotea",
-          "tprAction": {
-            "gl": "Botar auga nun vaso con burato",
-            "es": "Echar agua en un vaso con agujero"
-          },
-          "category": "adjective",
-          "lamina": "pal_leaky"
-        },
-        {
-          "id": "2_3.maio.s3.bubbly-water",
-          "en": "Bubbly water",
-          "gl": "Auga con burbullas",
-          "es": "Agua con burbujas",
-          "tprAction": {
-            "gl": "Soprar na auga cunha palla",
-            "es": "Soplar en el agua con una pajita"
-          },
-          "category": "adjective",
-          "lamina": "pal_bubbly_water"
-        },
-        {
-          "id": "2_3.maio.s3.will-it-float",
-          "en": "Will it float?",
-          "gl": "Flotará?",
-          "es": "¿Flotará?",
-          "tprAction": {
-            "gl": "Botar un obxecto e agardar",
-            "es": "Echar un objeto y esperar"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.maio.s3.oops-it-spilled",
-          "en": "Oops, it spilled!",
-          "gl": "Ai, verteuse!",
-          "es": "¡Uy, se ha derramado!",
-          "tprAction": {
-            "gl": "Sinalar a auga e rir",
-            "es": "Señalar el agua y reír"
-          },
-          "category": "phrase",
-          "lamina": "pal_oops_it_spilled"
-        },
-        {
-          "id": "2_3.maio.s3.from-cup-to-cup",
-          "en": "From cup to cup",
-          "gl": "De vaso en vaso",
-          "es": "De vaso en vaso",
-          "tprAction": {
-            "gl": "Verter dun vaso a outro",
-            "es": "Verter de un vaso a otro"
-          },
-          "category": "complex",
-          "lamina": "pal_from_cup_to_cup"
-        },
-        {
-          "id": "2_3.maio.s3.full-to-the-top",
-          "en": "Full to the top",
-          "gl": "Cheo ata arriba",
-          "es": "Lleno hasta arriba",
-          "tprAction": {
-            "gl": "Encher ata o bordo",
-            "es": "Llenar hasta el borde"
-          },
-          "category": "complex",
-          "lamina": "pal_full_to_the_top"
+          "lamina": "pal_gargle",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 572
         }
       ]
     },
@@ -755,88 +848,22 @@
       },
       "palabras": [
         {
-          "id": "2_3.maio.s4.washing-line",
-          "en": "Washing line",
-          "gl": "Tendal",
-          "es": "Tendedero",
+          "id": "2_3.outubro.s3.green-card",
+          "en": "Green card",
+          "gl": "Tarxeta verde",
+          "es": "Tarjeta verde",
           "tprAction": {
-            "gl": "Estirar unha corda imaxinaria",
-            "es": "Estirar una cuerda imaginaria"
+            "gl": "Correr ao ver a tarxeta verde",
+            "es": "Correr al ver la tarjeta verde"
           },
           "category": "noun",
-          "lamina": "pal_washing_line"
-        },
-        {
-          "id": "2_3.maio.s4.peg-bag",
-          "en": "Peg bag",
-          "gl": "Bolsa das pinzas",
-          "es": "Bolsa de las pinzas",
-          "tprAction": {
-            "gl": "Coller unha pinza",
-            "es": "Coger una pinza"
-          },
-          "category": "noun",
-          "lamina": "pal_peg_bag"
-        },
-        {
-          "id": "2_3.maio.s4.clothes-peg",
-          "en": "Clothes peg",
-          "gl": "Pinza",
-          "es": "Pinza",
-          "tprAction": {
-            "gl": "Abrir e pechar a pinza",
-            "es": "Abrir y cerrar la pinza"
-          },
-          "category": "noun",
-          "lamina": "pal_clothes_peg"
-        },
-        {
-          "id": "2_3.maio.s4.laundry-basket",
-          "en": "Laundry basket",
-          "gl": "Cesto da roupa",
-          "es": "Cesto de la ropa",
-          "tprAction": {
-            "gl": "Levar o cesto coas dúas mans",
-            "es": "Llevar el cesto con las dos manos"
-          },
-          "category": "noun",
-          "lamina": "pal_laundry_basket"
-        },
-        {
-          "id": "2_3.maio.s4.washing-machine",
-          "en": "Washing machine",
-          "gl": "Lavadora",
-          "es": "Lavadora",
-          "tprAction": {
-            "gl": "Xirar as mans coma a lavadora",
-            "es": "Girar las manos como la lavadora"
-          },
-          "category": "noun",
-          "lamina": "pal_washing_machine"
-        },
-        {
-          "id": "2_3.maio.s4.doll-clothes",
-          "en": "Doll clothes",
-          "gl": "Roupa de boneca",
-          "es": "Ropa de muñeca",
-          "tprAction": {
-            "gl": "Lavar a roupa da boneca",
-            "es": "Lavar la ropa de la muñeca"
-          },
-          "category": "noun",
-          "lamina": "pal_doll_clothes"
-        },
-        {
-          "id": "2_3.maio.s4.bucket-of-water",
-          "en": "Bucket of water",
-          "gl": "Balde de auga",
-          "es": "Cubo de agua",
-          "tprAction": {
-            "gl": "Levar o balde con coidado",
-            "es": "Llevar el cubo con cuidado"
-          },
-          "category": "noun",
-          "lamina": "pal_bucket_of_water"
+          "lamina": "pal_green_card",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 55.88,
+          "nivel": "frecuente",
+          "curriculum_order": 573
         },
         {
           "id": "2_3.maio.s4.hang-out",
@@ -848,19 +875,174 @@
             "es": "Colgar la ropa en la cuerda"
           },
           "category": "verb",
-          "lamina": "pal_hang_out"
+          "lamina": "pal_hang_out",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.91,
+          "nivel": "frecuente",
+          "curriculum_order": 574
         },
         {
-          "id": "2_3.maio.s4.peg-up",
-          "en": "Peg up",
-          "gl": "Suxeitar coa pinza",
-          "es": "Sujetar con la pinza",
+          "id": "2_3.maio.s2.swish",
+          "en": "Swish",
+          "gl": "Enxaugar",
+          "es": "Enjuagar",
           "tprAction": {
-            "gl": "Pór unha pinza na roupa",
-            "es": "Poner una pinza en la ropa"
+            "gl": "Mover a auga na boca",
+            "es": "Mover el agua en la boca"
           },
           "category": "verb",
-          "lamina": "pal_peg_up"
+          "lamina": "pal_swish",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 16.78,
+          "nivel": "complementaria",
+          "curriculum_order": 575
+        },
+        {
+          "id": "2_3.outubro.s3.zoom",
+          "en": "Zoom",
+          "gl": "Ir a toda velocidade",
+          "es": "Ir a toda velocidad",
+          "tprAction": {
+            "gl": "Mover os brazos coma un coche rápido",
+            "es": "Mover los brazos como un coche rápido"
+          },
+          "category": "verb",
+          "lamina": "pal_zoom",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 576
+        },
+        {
+          "id": "2_3.xaneiro.s2.honk",
+          "en": "Honk",
+          "gl": "Tocar a bucina",
+          "es": "Pitar",
+          "tprAction": {
+            "gl": "Facer «mec mec»",
+            "es": "Hacer «mec mec»"
+          },
+          "category": "verb",
+          "lamina": "pal_honk",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 7.53,
+          "nivel": "complementaria",
+          "curriculum_order": 577
+        },
+        {
+          "id": "2_3.maio.s4.doll-clothes",
+          "en": "Doll clothes",
+          "gl": "Roupa de boneca",
+          "es": "Ropa de muñeca",
+          "tprAction": {
+            "gl": "Lavar a roupa da boneca",
+            "es": "Lavar la ropa de la muñeca"
+          },
+          "category": "noun",
+          "lamina": "pal_doll_clothes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.72,
+          "nivel": "complementaria",
+          "curriculum_order": 578
+        },
+        {
+          "id": "2_3.maio.s4.clothes-peg",
+          "en": "Clothes peg",
+          "gl": "Pinza",
+          "es": "Pinza",
+          "tprAction": {
+            "gl": "Abrir e pechar a pinza",
+            "es": "Abrir y cerrar la pinza"
+          },
+          "category": "noun",
+          "lamina": "pal_clothes_peg",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 25.73,
+          "nivel": "complementaria",
+          "curriculum_order": 579
+        },
+        {
+          "id": "2_3.novembro.s3.boot-print",
+          "en": "Boot print",
+          "gl": "Pegada da bota",
+          "es": "Huella de la bota",
+          "tprAction": {
+            "gl": "Pisar na terra e mirar a pegada",
+            "es": "Pisar en la tierra y mirar la huella"
+          },
+          "category": "noun",
+          "lamina": "pal_boot_print",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 18.77,
+          "nivel": "complementaria",
+          "curriculum_order": 580
+        },
+        {
+          "id": "2_3.outubro.s2.spin-around",
+          "en": "Spin around",
+          "gl": "Dar a volta",
+          "es": "Darse la vuelta",
+          "tprAction": {
+            "gl": "Xirar sobre un pé",
+            "es": "Girar sobre un pie"
+          },
+          "category": "verb",
+          "lamina": "pal_spin_around",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 47.71,
+          "nivel": "complementaria",
+          "curriculum_order": 581
+        },
+        {
+          "id": "2_3.marzo.s2.sniff-the-fruit",
+          "en": "Sniff the fruit",
+          "gl": "Cheirar a froita",
+          "es": "Oler la fruta",
+          "tprAction": {
+            "gl": "Achegar a froita ao nariz",
+            "es": "Acercar la fruta a la nariz"
+          },
+          "category": "verb",
+          "lamina": "pal_sniff_the_fruit",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 35.77,
+          "nivel": "complementaria",
+          "curriculum_order": 582
+        },
+        {
+          "id": "0_2.setembro.s3.gaze",
+          "en": "Gaze",
+          "gl": "Mirar fixamente",
+          "es": "Mirar fijamente",
+          "tprAction": {
+            "gl": "Mirar aos ollos do bebé en silencio",
+            "es": "Mirar a los ojos del bebé en silencio"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 18.03,
+          "nivel": "complementaria",
+          "curriculum_order": 583
         },
         {
           "id": "2_3.maio.s4.soak",
@@ -872,126 +1054,31 @@
             "es": "Meter la ropa en el agua"
           },
           "category": "verb",
-          "lamina": "pal_soak"
+          "lamina": "pal_soak",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 17.4,
+          "nivel": "complementaria",
+          "curriculum_order": 584
         },
         {
-          "id": "2_3.maio.s4.take-down",
-          "en": "Take down",
-          "gl": "Recoller a roupa",
-          "es": "Descolgar",
+          "id": "0_2.novembro.s2.golden-brown",
+          "en": "Golden brown",
+          "gl": "Dourado",
+          "es": "Dorado",
           "tprAction": {
-            "gl": "Quitar a roupa da corda",
-            "es": "Quitar la ropa de la cuerda"
-          },
-          "category": "verb",
-          "lamina": "pal_take_down"
-        },
-        {
-          "id": "2_3.maio.s4.fold-up",
-          "en": "Fold up",
-          "gl": "Dobrar",
-          "es": "Doblar",
-          "tprAction": {
-            "gl": "Dobrar un pano pola metade",
-            "es": "Doblar un pañuelo por la mitad"
-          },
-          "category": "verb",
-          "lamina": "pal_fold_up"
-        },
-        {
-          "id": "2_3.maio.s4.dripping-clothes",
-          "en": "Dripping clothes",
-          "gl": "Roupa pingando",
-          "es": "Ropa goteando",
-          "tprAction": {
-            "gl": "Sacudir a roupa mollada",
-            "es": "Sacudir la ropa mojada"
+            "gl": "Amosar unha folla dourada á luz",
+            "es": "Enseñar una hoja dorada a la luz"
           },
           "category": "adjective",
-          "lamina": "pal_dripping_clothes"
-        },
-        {
-          "id": "2_3.maio.s4.sun-dried",
-          "en": "Sun-dried",
-          "gl": "Seco ao sol",
-          "es": "Secado al sol",
-          "tprAction": {
-            "gl": "Cheirar a roupa seca",
-            "es": "Oler la ropa seca"
-          },
-          "category": "adjective",
-          "lamina": "pal_sun_dried"
-        },
-        {
-          "id": "2_3.maio.s4.crumpled",
-          "en": "Crumpled",
-          "gl": "Engurrado",
-          "es": "Arrugado",
-          "tprAction": {
-            "gl": "Engurrar un pano",
-            "es": "Arrugar un pañuelo"
-          },
-          "category": "adjective",
-          "lamina": "pal_crumpled"
-        },
-        {
-          "id": "2_3.maio.s4.neatly-folded",
-          "en": "Neatly folded",
-          "gl": "Ben dobrado",
-          "es": "Bien doblado",
-          "tprAction": {
-            "gl": "Amosar o pano dobrado",
-            "es": "Enseñar el pañuelo doblado"
-          },
-          "category": "adjective",
-          "lamina": "pal_neatly_folded"
-        },
-        {
-          "id": "2_3.maio.s4.wash-wash-the-socks",
-          "en": "Wash, wash the socks",
-          "gl": "Lava, lava os calcetíns",
-          "es": "Lava, lava los calcetines",
-          "tprAction": {
-            "gl": "Fregar un calcetín",
-            "es": "Frotar un calcetín"
-          },
-          "category": "phrase",
-          "lamina": "pal_wash_wash_the_socks"
-        },
-        {
-          "id": "2_3.maio.s4.pass-me-a-peg",
-          "en": "Pass me a peg",
-          "gl": "Pásame unha pinza",
-          "es": "Pásame una pinza",
-          "tprAction": {
-            "gl": "Estender a man",
-            "es": "Extender la mano"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "2_3.maio.s4.socks-on-the-line",
-          "en": "Socks on the line",
-          "gl": "Calcetíns na corda",
-          "es": "Calcetines en la cuerda",
-          "tprAction": {
-            "gl": "Colgar dous calcetíns",
-            "es": "Colgar dos calcetines"
-          },
-          "category": "phrase",
-          "lamina": "pal_socks_on_the_line"
-        },
-        {
-          "id": "2_3.maio.s4.one-peg-two-pegs",
-          "en": "One peg, two pegs",
-          "gl": "Unha pinza, dúas pinzas",
-          "es": "Una pinza, dos pinzas",
-          "tprAction": {
-            "gl": "Poñer unha pinza e logo outra",
-            "es": "Poner una pinza y luego otra"
-          },
-          "category": "complex",
-          "lamina": "pal_one_peg_two_pegs"
+          "lamina": "pal_golden_brown",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 34.48,
+          "nivel": "complementaria",
+          "curriculum_order": 585
         }
       ]
     }

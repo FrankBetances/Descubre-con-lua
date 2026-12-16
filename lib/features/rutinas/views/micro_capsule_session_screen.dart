@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/curriculum/progression_engine.dart';
+import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/significados.dart';
 import '../../../core/storage/ability_rating_store.dart';
@@ -11,7 +12,9 @@ import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/opposite_pair_model.dart';
 import '../../../data/models/semantic_topic_model.dart';
+import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/word_item_model.dart';
+import '../../criancas/criancas_store.dart';
 import '../widgets/opposite_comparison_card.dart';
 import '../widgets/semantic_three_choice_challenge.dart';
 import '../widgets/tpr_microgame_card.dart';
@@ -39,6 +42,10 @@ class MicroCapsuleSessionScreen extends StatefulWidget {
   final ValueChanged<AppLanguage>? onLanguageChanged;
   final OfflineAudioService? audioService;
   final AbilityRatingStore? abilityStore;
+  final CriancasStore? criancasStore;
+  final String? crianzaId;
+  final CursoTpr? cursoTpr;
+  final HomeDailySessionPlan? homeSessionPlan;
   final SessionCountdownController? timerController;
   final DateTime? now;
 
@@ -52,6 +59,10 @@ class MicroCapsuleSessionScreen extends StatefulWidget {
     this.onLanguageChanged,
     this.audioService,
     this.abilityStore,
+    this.criancasStore,
+    this.crianzaId,
+    this.cursoTpr,
+    this.homeSessionPlan,
     this.timerController,
     this.now,
   });
@@ -200,6 +211,24 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                 now: widget.now,
                 onSubmitted: (comp, rep) {
                   setState(() => _ratingSubmitted = true);
+                  final cStore = widget.criancasStore;
+                  final cId = widget.crianzaId;
+                  final curso = widget.cursoTpr;
+                  if (cStore != null && cId != null && curso != null) {
+                    final plan = widget.homeSessionPlan ??
+                        TprImportanceRepetitionEngine.buildDailySession(
+                          curso: curso,
+                          profile: cStore.repeticionDe(cId),
+                        );
+                    final needsHelp = comp <= 2;
+                    cStore.rexistrarSesionRepeticion(
+                      cId,
+                      plan,
+                      needsHelpByWordId: {
+                        for (final e in plan.allEntries) e.word.id: needsHelp,
+                      },
+                    );
+                  }
                 },
               ),
               if (_ratingSubmitted) ...[

@@ -13,30 +13,6 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s1.red-ball",
-          "en": "Red ball",
-          "gl": "Pelota vermella",
-          "es": "Pelota roja",
-          "tprAction": {
-            "gl": "Rodar a pelota vermella",
-            "es": "Rodar la pelota roja"
-          },
-          "category": "noun",
-          "lamina": "pal_red_ball"
-        },
-        {
-          "id": "0_2.marzo.s1.blue-cup",
-          "en": "Blue cup",
-          "gl": "Vaso azul",
-          "es": "Vaso azul",
-          "tprAction": {
-            "gl": "Amosar o vaso azul",
-            "es": "Enseñar el vaso azul"
-          },
-          "category": "noun",
-          "lamina": "pal_blue_cup"
-        },
-        {
           "id": "0_2.marzo.s1.yellow-duck",
           "en": "Yellow duck",
           "gl": "Pato amarelo",
@@ -46,115 +22,13 @@
             "es": "Flotar el pato amarillo"
           },
           "category": "noun",
-          "lamina": "pal_yellow_duck"
-        },
-        {
-          "id": "0_2.marzo.s1.colour-card",
-          "en": "Colour card",
-          "gl": "Tarxeta de cor",
-          "es": "Tarjeta de color",
-          "tprAction": {
-            "gl": "Amosar unha tarxeta de cor",
-            "es": "Enseñar una tarjeta de color"
-          },
-          "category": "noun",
-          "lamina": "pal_colour_card"
-        },
-        {
-          "id": "0_2.marzo.s1.scarves",
-          "en": "Scarves",
-          "gl": "Panos de cores",
-          "es": "Pañuelos de colores",
-          "tprAction": {
-            "gl": "Lanzar os panos ao aire",
-            "es": "Lanzar los pañuelos al aire"
-          },
-          "category": "noun",
-          "lamina": "pal_scarves"
-        },
-        {
-          "id": "0_2.marzo.s1.rainbow-ribbon",
-          "en": "Rainbow ribbon",
-          "gl": "Cinta de cores",
-          "es": "Cinta de colores",
-          "tprAction": {
-            "gl": "Mover a cinta en ondas",
-            "es": "Mover la cinta en ondas"
-          },
-          "category": "noun",
-          "lamina": "pal_rainbow_ribbon"
-        },
-        {
-          "id": "0_2.marzo.s1.stacking-cups",
-          "en": "Stacking cups",
-          "gl": "Vasos para empillar",
-          "es": "Vasos apilables",
-          "tprAction": {
-            "gl": "Empillar os vasos de cores",
-            "es": "Apilar los vasos de colores"
-          },
-          "category": "noun",
-          "lamina": "pal_stacking_cups"
-        },
-        {
-          "id": "0_2.marzo.s1.stack",
-          "en": "Stack",
-          "gl": "Empillar",
-          "es": "Apilar",
-          "tprAction": {
-            "gl": "Poñer un vaso enriba doutro",
-            "es": "Poner un vaso encima de otro"
-          },
-          "category": "verb",
-          "lamina": "pal_stack"
-        },
-        {
-          "id": "0_2.marzo.s1.knock-over",
-          "en": "Knock over",
-          "gl": "Tirar abaixo",
-          "es": "Derribar",
-          "tprAction": {
-            "gl": "Tirar a torre e rir",
-            "es": "Derribar la torre y reír"
-          },
-          "category": "verb",
-          "lamina": "pal_knock_over"
-        },
-        {
-          "id": "0_2.marzo.s1.sort",
-          "en": "Sort",
-          "gl": "Clasificar",
-          "es": "Clasificar",
-          "tprAction": {
-            "gl": "Xuntar os obxectos da mesma cor",
-            "es": "Juntar los objetos del mismo color"
-          },
-          "category": "verb",
-          "lamina": "pal_sort"
-        },
-        {
-          "id": "0_2.marzo.s1.match",
-          "en": "Match",
-          "gl": "Emparellar",
-          "es": "Emparejar",
-          "tprAction": {
-            "gl": "Xuntar dous panos iguais",
-            "es": "Juntar dos pañuelos iguales"
-          },
-          "category": "verb",
-          "lamina": "pal_match"
-        },
-        {
-          "id": "0_2.marzo.s1.toss",
-          "en": "Toss",
-          "gl": "Lanzar",
-          "es": "Lanzar",
-          "tprAction": {
-            "gl": "Lanzar un pano ao aire",
-            "es": "Lanzar un pañuelo al aire"
-          },
-          "category": "verb",
-          "lamina": "pal_toss"
+          "lamina": "pal_yellow_duck",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 44.04,
+          "nivel": "frecuente",
+          "curriculum_order": 244
         },
         {
           "id": "0_2.marzo.s1.bright-red",
@@ -166,90 +40,67 @@
             "es": "Señalar algo rojo vivo"
           },
           "category": "adjective",
-          "lamina": "pal_bright_red"
+          "lamina": "pal_bright_red",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 50.81,
+          "nivel": "frecuente",
+          "curriculum_order": 245
         },
         {
-          "id": "0_2.marzo.s1.sky-blue",
-          "en": "Sky blue",
-          "gl": "Azul ceo",
-          "es": "Azul cielo",
+          "id": "0_2.decembro.s3.glitter",
+          "en": "Glitter",
+          "gl": "Purpurina",
+          "es": "Purpurina",
           "tprAction": {
-            "gl": "Sinalar o ceo azul",
-            "es": "Señalar el cielo azul"
+            "gl": "Axitar un bote con purpurina",
+            "es": "Agitar un bote con purpurina"
           },
-          "category": "adjective",
-          "lamina": "pal_sky_blue"
+          "category": "noun",
+          "lamina": "pal_glitter",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.95,
+          "nivel": "complementaria",
+          "curriculum_order": 246
         },
         {
-          "id": "0_2.marzo.s1.sunny-yellow",
-          "en": "Sunny yellow",
-          "gl": "Amarelo sol",
-          "es": "Amarillo sol",
+          "id": "0_2.marzo.s4.blueberry",
+          "en": "Blueberry",
+          "gl": "Arando",
+          "es": "Arándano",
           "tprAction": {
-            "gl": "Abrir as mans coma o sol",
-            "es": "Abrir las manos como el sol"
+            "gl": "Esmagar un arando e amosalo",
+            "es": "Aplastar un arándano y mostrarlo"
           },
-          "category": "adjective",
-          "lamina": "pal_sunny_yellow"
+          "category": "noun",
+          "lamina": "pal_blueberry",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 247
         },
         {
-          "id": "0_2.marzo.s1.rainbow-coloured",
-          "en": "Rainbow-coloured",
-          "gl": "De mil cores",
-          "es": "Multicolor",
+          "id": "0_2.febreiro.s1.confetti",
+          "en": "Confetti",
+          "gl": "Confeti",
+          "es": "Confeti",
           "tprAction": {
-            "gl": "Mover a cinta de cores",
-            "es": "Mover la cinta de colores"
+            "gl": "Axitar un bote pechado con confeti",
+            "es": "Agitar un bote cerrado con confeti"
           },
-          "category": "adjective",
-          "lamina": "pal_rainbow_coloured"
-        },
-        {
-          "id": "0_2.marzo.s1.red-red-red",
-          "en": "Red, red, red!",
-          "gl": "Vermello, vermello, vermello!",
-          "es": "¡Rojo, rojo, rojo!",
-          "tprAction": {
-            "gl": "Tocar tres cousas vermellas",
-            "es": "Tocar tres cosas rojas"
-          },
-          "category": "phrase",
-          "lamina": "pal_red_red_red"
-        },
-        {
-          "id": "0_2.marzo.s1.which-one-is-blue",
-          "en": "Which one is blue?",
-          "gl": "Cal é o azul?",
-          "es": "¿Cuál es el azul?",
-          "tprAction": {
-            "gl": "Amosar dous obxectos e agardar",
-            "es": "Enseñar dos objetos y esperar"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.marzo.s1.up-it-goes",
-          "en": "Up it goes!",
-          "gl": "Arriba vai!",
-          "es": "¡Arriba va!",
-          "tprAction": {
-            "gl": "Lanzar o pano arriba",
-            "es": "Lanzar el pañuelo arriba"
-          },
-          "category": "phrase",
-          "lamina": "pal_up_it_goes"
-        },
-        {
-          "id": "0_2.marzo.s1.blue-and-yellow",
-          "en": "Blue and yellow",
-          "gl": "Azul e amarelo",
-          "es": "Azul y amarillo",
-          "tprAction": {
-            "gl": "Amosar un obxecto azul e outro amarelo",
-            "es": "Enseñar un objeto azul y otro amarillo"
-          },
-          "category": "complex",
-          "lamina": "pal_blue_and_yellow"
+          "category": "noun",
+          "lamina": "pal_confetti",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.57,
+          "nivel": "complementaria",
+          "curriculum_order": 248
         }
       ]
     },
@@ -270,31 +121,13 @@
             "es": "Mostrar el bote de miel y olerlo"
           },
           "category": "noun",
-          "lamina": "pal_honey"
-        },
-        {
-          "id": "0_2.marzo.s2.yoghurt",
-          "en": "Yoghurt",
-          "gl": "Iogur",
-          "es": "Yogur",
-          "tprAction": {
-            "gl": "Dar unha culleriña de iogur",
-            "es": "Dar una cucharadita de yogur"
-          },
-          "category": "noun",
-          "lamina": "pal_yoghurt"
-        },
-        {
-          "id": "0_2.marzo.s2.custard",
-          "en": "Custard",
-          "gl": "Crema",
-          "es": "Natillas",
-          "tprAction": {
-            "gl": "Mover a culler na crema",
-            "es": "Mover la cuchara en las natillas"
-          },
-          "category": "noun",
-          "lamina": "pal_custard"
+          "lamina": "pal_honey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 34.49,
+          "nivel": "complementaria",
+          "curriculum_order": 249
         },
         {
           "id": "0_2.marzo.s2.mashed-banana",
@@ -306,197 +139,49 @@
             "es": "Chafar el plátano con un tenedor"
           },
           "category": "noun",
-          "lamina": "pal_mashed_banana"
+          "lamina": "pal_mashed_banana",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 26.99,
+          "nivel": "complementaria",
+          "curriculum_order": 250
         },
         {
-          "id": "0_2.marzo.s2.biscuit",
-          "en": "Biscuit",
-          "gl": "Galleta",
-          "es": "Galleta",
-          "tprAction": {
-            "gl": "Partir unha galleta en dous",
-            "es": "Partir una galleta en dos"
-          },
-          "category": "noun",
-          "lamina": "pal_biscuit"
-        },
-        {
-          "id": "0_2.marzo.s2.raisin",
-          "en": "Raisin",
-          "gl": "Pasa",
-          "es": "Pasa",
-          "tprAction": {
-            "gl": "Amosar unha pasa na palma da man",
-            "es": "Mostrar una pasa en la palma de la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_raisin"
-        },
-        {
-          "id": "0_2.marzo.s2.baby-spoon",
-          "en": "Baby spoon",
-          "gl": "Culleriña",
-          "es": "Cucharita",
-          "tprAction": {
-            "gl": "Achegar a culleriña á boca",
-            "es": "Acercar la cucharita a la boca"
-          },
-          "category": "noun",
-          "lamina": "pal_baby_spoon"
-        },
-        {
-          "id": "0_2.marzo.s2.open-wide",
-          "en": "Open wide",
-          "gl": "Abrir ben",
-          "es": "Abrir bien",
-          "tprAction": {
-            "gl": "Abrir moito a boca co bebé",
-            "es": "Abrir mucho la boca con el bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_open_wide"
-        },
-        {
-          "id": "0_2.marzo.s2.feed-yourself",
-          "en": "Feed yourself",
-          "gl": "Comer só",
-          "es": "Comer solo",
-          "tprAction": {
-            "gl": "Deixar que colla a culler",
-            "es": "Dejar que coja la cuchara"
-          },
-          "category": "verb",
-          "lamina": "pal_feed_yourself"
-        },
-        {
-          "id": "0_2.marzo.s2.scoop",
-          "en": "Scoop",
-          "gl": "Coller coa culler",
-          "es": "Coger con la cuchara",
-          "tprAction": {
-            "gl": "Coller iogur coa culler",
-            "es": "Coger yogur con la cuchara"
-          },
-          "category": "verb",
-          "lamina": "pal_scoop"
-        },
-        {
-          "id": "0_2.marzo.s2.smack-lips",
-          "en": "Smack lips",
-          "gl": "Estalar os beizos",
-          "es": "Relamerse",
-          "tprAction": {
-            "gl": "Estalar os beizos contentos",
-            "es": "Relamerse contentos"
-          },
-          "category": "verb",
-          "lamina": "pal_smack_lips"
-        },
-        {
-          "id": "0_2.marzo.s2.mash",
-          "en": "Mash",
-          "gl": "Esmagar",
-          "es": "Chafar",
-          "tprAction": {
-            "gl": "Esmagar froita co garfo",
-            "es": "Chafar fruta con el tenedor"
-          },
-          "category": "verb",
-          "lamina": "pal_mash"
-        },
-        {
-          "id": "0_2.marzo.s2.sugary",
-          "en": "Sugary",
-          "gl": "Azucrado",
-          "es": "Azucarado",
+          "id": "0_2.outubro.s1.lips",
+          "en": "Lips",
+          "gl": "Beizos",
+          "es": "Labios",
           "tprAction": {
             "gl": "Tocar os beizos cun dedo",
             "es": "Tocar los labios con un dedo"
           },
-          "category": "adjective",
-          "lamina": "pal_sugary"
+          "category": "noun",
+          "lamina": "pal_lips",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 17.48,
+          "nivel": "complementaria",
+          "curriculum_order": 251
         },
         {
-          "id": "0_2.marzo.s2.soft-and-sweet",
-          "en": "Soft and sweet",
-          "gl": "Brando e doce",
-          "es": "Blando y dulce",
+          "id": "0_2.marzo.s2.yoghurt",
+          "en": "Yoghurt",
+          "gl": "Iogur",
+          "es": "Yogur",
           "tprAction": {
-            "gl": "Esmagar un anaco de pera",
-            "es": "Chafar un trozo de pera"
+            "gl": "Dar unha culleriña de iogur",
+            "es": "Dar una cucharadita de yogur"
           },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.marzo.s2.sticky-fingers",
-          "en": "Sticky fingers",
-          "gl": "Dedos pegañentos",
-          "es": "Dedos pegajosos",
-          "tprAction": {
-            "gl": "Abrir e pechar os dedos pegañentos",
-            "es": "Abrir y cerrar los dedos pegajosos"
-          },
-          "category": "adjective",
-          "lamina": "pal_sticky_fingers"
-        },
-        {
-          "id": "0_2.marzo.s2.scrumptious",
-          "en": "Scrumptious",
-          "gl": "Riquísimo",
-          "es": "Riquísimo",
-          "tprAction": {
-            "gl": "Tocar a barriga e sorrir",
-            "es": "Tocar la barriga y sonreír"
-          },
-          "category": "adjective",
-          "lamina": "pal_scrumptious"
-        },
-        {
-          "id": "0_2.marzo.s2.yum-yum",
-          "en": "Yum yum!",
-          "gl": "Ñam ñam!",
-          "es": "¡Ñam ñam!",
-          "tprAction": {
-            "gl": "Facer «ñam ñam» abrindo a boca",
-            "es": "Hacer «ñam ñam» abriendo la boca"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.marzo.s2.here-comes-the-aeroplane",
-          "en": "Here comes the aeroplane!",
-          "gl": "Aí vén o avión!",
-          "es": "¡Ahí viene el avión!",
-          "tprAction": {
-            "gl": "Achegar a culler voando",
-            "es": "Acercar la cuchara volando"
-          },
-          "category": "phrase",
-          "lamina": "pal_here_comes_the_aeroplane"
-        },
-        {
-          "id": "0_2.marzo.s2.a-spoon-for-you",
-          "en": "A spoon for you",
-          "gl": "Unha culler para ti",
-          "es": "Una cuchara para ti",
-          "tprAction": {
-            "gl": "Dar a culler ao bebé",
-            "es": "Dar la cuchara al bebé"
-          },
-          "category": "complex",
-          "lamina": "pal_a_spoon_for_you"
-        },
-        {
-          "id": "0_2.marzo.s2.one-more-bite",
-          "en": "One more bite",
-          "gl": "Un bocado máis",
-          "es": "Un bocado más",
-          "tprAction": {
-            "gl": "Amosar un dedo e dar outro bocado",
-            "es": "Enseñar un dedo y dar otro bocado"
-          },
-          "category": "complex",
-          "lamina": "pal_one_more_bite"
+          "category": "noun",
+          "lamina": "pal_yoghurt",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 252
         }
       ]
     },
@@ -508,40 +193,40 @@
       },
       "palabras": [
         {
-          "id": "0_2.marzo.s3.beach-ball",
-          "en": "Beach ball",
-          "gl": "Pelota de praia",
-          "es": "Pelota de playa",
+          "id": "0_2.maio.s3.soap-bar",
+          "en": "Soap bar",
+          "gl": "Pastilla de xabón",
+          "es": "Pastilla de jabón",
           "tprAction": {
-            "gl": "Rodar a pelota grande",
-            "es": "Rodar la pelota grande"
+            "gl": "Coller o xabón que esvara",
+            "es": "Coger el jabón que resbala"
           },
           "category": "noun",
-          "lamina": "pal_beach_ball"
+          "lamina": "pal_soap_bar",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 33.32,
+          "nivel": "complementaria",
+          "curriculum_order": 253
         },
         {
-          "id": "0_2.marzo.s3.sensory-ball",
-          "en": "Sensory ball",
-          "gl": "Pelota sensorial",
-          "es": "Pelota sensorial",
+          "id": "0_2.decembro.s3.fairy-lights",
+          "en": "Fairy lights",
+          "gl": "Luciñas",
+          "es": "Lucecitas",
           "tprAction": {
-            "gl": "Apertar a pelota con pinchos suaves",
-            "es": "Apretar la pelota con pinchos suaves"
+            "gl": "Sinalar as luciñas que brillan",
+            "es": "Señalar las lucecitas que brillan"
           },
           "category": "noun",
-          "lamina": "pal_sensory_ball"
-        },
-        {
-          "id": "0_2.marzo.s3.ball-pit",
-          "en": "Ball pit",
-          "gl": "Piscina de bólas",
-          "es": "Piscina de bolas",
-          "tprAction": {
-            "gl": "Meter as mans nas bólas",
-            "es": "Meter las manos en las bolas"
-          },
-          "category": "noun",
-          "lamina": "pal_ball_pit"
+          "lamina": "pal_fairy_lights",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.34,
+          "nivel": "complementaria",
+          "curriculum_order": 254
         },
         {
           "id": "0_2.marzo.s3.ramp",
@@ -553,19 +238,13 @@
             "es": "Dejar bajar la pelota por la rampa"
           },
           "category": "noun",
-          "lamina": "pal_ramp"
-        },
-        {
-          "id": "0_2.marzo.s3.rolling-pin",
-          "en": "Rolling pin",
-          "gl": "Rolo de amasar",
-          "es": "Rodillo",
-          "tprAction": {
-            "gl": "Rodar o rolo pola mesa",
-            "es": "Rodar el rodillo por la mesa"
-          },
-          "category": "noun",
-          "lamina": "pal_rolling_pin"
+          "lamina": "pal_ramp",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 17.57,
+          "nivel": "complementaria",
+          "curriculum_order": 255
         },
         {
           "id": "0_2.marzo.s3.wheels",
@@ -577,173 +256,13 @@
             "es": "Girar las ruedas de un coche de juguete"
           },
           "category": "noun",
-          "lamina": "pal_wheels"
-        },
-        {
-          "id": "0_2.marzo.s3.marble-run",
-          "en": "Ball run",
-          "gl": "Circuíto de bólas",
-          "es": "Circuito de bolas",
-          "tprAction": {
-            "gl": "Seguir a bóla co dedo",
-            "es": "Seguir la bola con el dedo"
-          },
-          "category": "noun",
-          "lamina": "pal_ball_run"
-        },
-        {
-          "id": "0_2.marzo.s3.roll-back",
-          "en": "Roll back",
-          "gl": "Devolver rodando",
-          "es": "Devolver rodando",
-          "tprAction": {
-            "gl": "Rodar a pelota de volta ao bebé",
-            "es": "Rodar la pelota de vuelta al bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_roll_back"
-        },
-        {
-          "id": "0_2.marzo.s3.chase-after",
-          "en": "Chase after",
-          "gl": "Ir detrás",
-          "es": "Ir detrás",
-          "tprAction": {
-            "gl": "Gatear detrás da pelota",
-            "es": "Gatear detrás de la pelota"
-          },
-          "category": "verb",
-          "lamina": "pal_chase_after"
-        },
-        {
-          "id": "0_2.marzo.s3.sit-up",
-          "en": "Sit up",
-          "gl": "Sentarse",
-          "es": "Incorporarse",
-          "tprAction": {
-            "gl": "Axudar ao bebé a sentarse",
-            "es": "Ayudar al bebé a sentarse"
-          },
-          "category": "verb",
-          "lamina": "pal_sit_up"
-        },
-        {
-          "id": "0_2.marzo.s3.pat-the-ball",
-          "en": "Pat the ball",
-          "gl": "Palmear a pelota",
-          "es": "Palmear la pelota",
-          "tprAction": {
-            "gl": "Palmear a pelota coa man aberta",
-            "es": "Palmear la pelota con la mano abierta"
-          },
-          "category": "verb",
-          "lamina": "pal_pat_the_ball"
-        },
-        {
-          "id": "0_2.marzo.s3.nudge",
-          "en": "Nudge",
-          "gl": "Empurrar suave",
-          "es": "Empujar suave",
-          "tprAction": {
-            "gl": "Empurrar a pelota cun dedo",
-            "es": "Empujar la pelota con un dedo"
-          },
-          "category": "verb",
-          "lamina": "pal_nudge"
-        },
-        {
-          "id": "0_2.marzo.s3.rolling",
-          "en": "Rolling",
-          "gl": "Rodante",
-          "es": "Rodante",
-          "tprAction": {
-            "gl": "Rodar as mans unha sobre outra",
-            "es": "Rodar las manos una sobre otra"
-          },
-          "category": "adjective",
-          "lamina": "pal_rolling"
-        },
-        {
-          "id": "0_2.marzo.s3.squeezy",
-          "en": "Squeezy",
-          "gl": "Apertable",
-          "es": "Estrujable",
-          "tprAction": {
-            "gl": "Apertar a pelota branda",
-            "es": "Apretar la pelota blanda"
-          },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.marzo.s3.spinny",
-          "en": "Spinning",
-          "gl": "Xiratorio",
-          "es": "Giratorio",
-          "tprAction": {
-            "gl": "Facer xirar unha pelota",
-            "es": "Hacer girar una pelota"
-          },
-          "category": "adjective",
-          "lamina": "pal_spinning"
-        },
-        {
-          "id": "0_2.marzo.s3.lightweight",
-          "en": "Lightweight",
-          "gl": "Leviño",
-          "es": "Ligerito",
-          "tprAction": {
-            "gl": "Levantar a pelota cun dedo",
-            "es": "Levantar la pelota con un dedo"
-          },
-          "category": "adjective",
-          "lamina": "pal_lightweight"
-        },
-        {
-          "id": "0_2.marzo.s3.roll-it-to-me",
-          "en": "Roll it to me",
-          "gl": "Ródaa cara a min",
-          "es": "Ruédala hacia mí",
-          "tprAction": {
-            "gl": "Abrir as mans para recibila",
-            "es": "Abrir las manos para recibirla"
-          },
-          "category": "phrase",
-          "lamina": "pal_roll_it_to_me"
-        },
-        {
-          "id": "0_2.marzo.s3.here-it-comes",
-          "en": "Here it comes!",
-          "gl": "Aí vai!",
-          "es": "¡Ahí va!",
-          "tprAction": {
-            "gl": "Rodar a pelota cara ao bebé",
-            "es": "Rodar la pelota hacia el bebé"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.marzo.s3.ball-to-baby",
-          "en": "Ball to baby",
-          "gl": "Pelota para o bebé",
-          "es": "Pelota para el bebé",
-          "tprAction": {
-            "gl": "Rodar a pelota ata o bebé",
-            "es": "Rodar la pelota hasta el bebé"
-          },
-          "category": "complex",
-          "lamina": "pal_ball_to_baby"
-        },
-        {
-          "id": "0_2.marzo.s3.down-the-ramp",
-          "en": "Down the ramp",
-          "gl": "Pola rampla abaixo",
-          "es": "Por la rampa abajo",
-          "tprAction": {
-            "gl": "Soltar a pelota arriba da rampla",
-            "es": "Soltar la pelota arriba de la rampa"
-          },
-          "category": "complex",
-          "lamina": "pal_down_the_ramp"
+          "lamina": "pal_wheels",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 13.49,
+          "nivel": "complementaria",
+          "curriculum_order": 256
         }
       ]
     },
@@ -755,6 +274,24 @@
       },
       "palabras": [
         {
+          "id": "0_2.febreiro.s3.cardboard-box",
+          "en": "Cardboard box",
+          "gl": "Caixa de cartón",
+          "es": "Caja de cartón",
+          "tprAction": {
+            "gl": "Meter e sacar un xoguete da caixa",
+            "es": "Meter y sacar un juguete de la caja"
+          },
+          "category": "noun",
+          "lamina": "pal_cardboard_box",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 50.68,
+          "nivel": "frecuente",
+          "curriculum_order": 257
+        },
+        {
           "id": "0_2.marzo.s4.orange-slice",
           "en": "Orange slice",
           "gl": "Gallo de laranxa",
@@ -764,67 +301,49 @@
             "es": "Enseñar un gajo de naranja"
           },
           "category": "noun",
-          "lamina": "pal_orange_slice"
+          "lamina": "pal_orange_slice",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 40.01,
+          "nivel": "frecuente",
+          "curriculum_order": 258
         },
         {
-          "id": "0_2.marzo.s4.blueberry",
-          "en": "Blueberry",
-          "gl": "Arando",
-          "es": "Arándano",
+          "id": "0_2.novembro.s3.paper-cone",
+          "en": "Paper cone",
+          "gl": "Cucurucho",
+          "es": "Cucurucho",
           "tprAction": {
-            "gl": "Esmagar un arando e amosalo",
-            "es": "Aplastar un arándano y mostrarlo"
+            "gl": "Facer un cucurucho de papel",
+            "es": "Hacer un cucurucho de papel"
           },
           "category": "noun",
-          "lamina": "pal_blueberry"
+          "lamina": "pal_paper_cone",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 38.92,
+          "nivel": "frecuente",
+          "curriculum_order": 259
         },
         {
-          "id": "0_2.marzo.s4.watermelon",
-          "en": "Watermelon",
-          "gl": "Sandía",
-          "es": "Sandía",
+          "id": "0_2.decembro.s4.wrapping-paper",
+          "en": "Wrapping paper",
+          "gl": "Papel de agasallo",
+          "es": "Papel de regalo",
           "tprAction": {
-            "gl": "Debuxar unha talada coas mans",
-            "es": "Dibujar una tajada con las manos"
+            "gl": "Engurrar papel de agasallo",
+            "es": "Arrugar papel de regalo"
           },
           "category": "noun",
-          "lamina": "pal_watermelon"
-        },
-        {
-          "id": "0_2.marzo.s4.peach",
-          "en": "Peach",
-          "gl": "Pexego",
-          "es": "Melocotón",
-          "tprAction": {
-            "gl": "Acariñar a pel do pexego",
-            "es": "Acariciar la piel del melocotón"
-          },
-          "category": "noun",
-          "lamina": "pal_peach"
-        },
-        {
-          "id": "0_2.marzo.s4.plum",
-          "en": "Plum",
-          "gl": "Ameixa",
-          "es": "Ciruela",
-          "tprAction": {
-            "gl": "Amosar a ameixa morada",
-            "es": "Enseñar la ciruela morada"
-          },
-          "category": "noun",
-          "lamina": "pal_plum"
-        },
-        {
-          "id": "0_2.marzo.s4.melon",
-          "en": "Melon",
-          "gl": "Melón",
-          "es": "Melón",
-          "tprAction": {
-            "gl": "Tocar a cortiza do melón",
-            "es": "Tocar la corteza del melón"
-          },
-          "category": "noun",
-          "lamina": "pal_melon"
+          "lamina": "pal_wrapping_paper",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 35.73,
+          "nivel": "complementaria",
+          "curriculum_order": 260
         },
         {
           "id": "0_2.marzo.s4.fruit-bowl",
@@ -836,157 +355,121 @@
             "es": "Sacar frutas del frutero"
           },
           "category": "noun",
-          "lamina": "pal_fruit_bowl"
+          "lamina": "pal_fruit_bowl",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 33.54,
+          "nivel": "complementaria",
+          "curriculum_order": 261
         },
         {
-          "id": "0_2.marzo.s4.hold-it",
-          "en": "Hold it",
-          "gl": "Suxeitar",
-          "es": "Sujetar",
+          "id": "0_2.maio.s3.tissue",
+          "en": "Tissue",
+          "gl": "Pano de papel",
+          "es": "Pañuelo de papel",
           "tprAction": {
-            "gl": "Poñer a froita na man do bebé",
-            "es": "Poner la fruta en la mano del bebé"
+            "gl": "Limpar o nariz cun pano",
+            "es": "Limpiar la nariz con un pañuelo"
           },
-          "category": "verb"
+          "category": "noun",
+          "lamina": "pal_tissue",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 30.53,
+          "nivel": "complementaria",
+          "curriculum_order": 262
         },
         {
-          "id": "0_2.marzo.s4.smell-it",
-          "en": "Smell it",
-          "gl": "Cheirar",
-          "es": "Oler",
+          "id": "0_2.marzo.s1.rainbow-ribbon",
+          "en": "Rainbow ribbon",
+          "gl": "Cinta de cores",
+          "es": "Cinta de colores",
           "tprAction": {
-            "gl": "Achegar a froita ao nariz",
-            "es": "Acercar la fruta a la nariz"
+            "gl": "Mover a cinta en ondas",
+            "es": "Mover la cinta en ondas"
           },
-          "category": "verb"
+          "category": "noun",
+          "lamina": "pal_rainbow_ribbon",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 29.54,
+          "nivel": "complementaria",
+          "curriculum_order": 263
         },
         {
-          "id": "0_2.marzo.s4.suck",
-          "en": "Suck",
-          "gl": "Chupar",
-          "es": "Chupar",
+          "id": "0_2.febreiro.s1.pom-pom",
+          "en": "Pom-pom",
+          "gl": "Pompón",
+          "es": "Pompón",
           "tprAction": {
-            "gl": "Chupar un anaco de laranxa",
-            "es": "Chupar un trozo de naranja"
+            "gl": "Axitar un pompón de cores",
+            "es": "Agitar un pompón de colores"
           },
-          "category": "verb",
-          "lamina": "pal_suck"
+          "category": "noun",
+          "lamina": "pal_pom_pom",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.02,
+          "nivel": "complementaria",
+          "curriculum_order": 264
         },
         {
-          "id": "0_2.marzo.s4.slurp-up",
-          "en": "Slurp up",
-          "gl": "Sorber",
-          "es": "Sorber",
+          "id": "0_2.decembro.s3.lantern",
+          "en": "Lantern",
+          "gl": "Farol",
+          "es": "Farol",
           "tprAction": {
-            "gl": "Sorber zume cunha palla",
-            "es": "Sorber zumo con una pajita"
+            "gl": "Levar un farol de papel",
+            "es": "Llevar un farol de papel"
           },
-          "category": "verb",
-          "lamina": "pal_slurp_up"
+          "category": "noun",
+          "lamina": "pal_lantern",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 11.29,
+          "nivel": "complementaria",
+          "curriculum_order": 265
         },
         {
-          "id": "0_2.marzo.s4.try-it",
-          "en": "Try it",
-          "gl": "Probar",
-          "es": "Probar",
+          "id": "0_2.marzo.s1.scarves",
+          "en": "Scarves",
+          "gl": "Panos de cores",
+          "es": "Pañuelos de colores",
           "tprAction": {
-            "gl": "Achegar un anaquiño á boca",
-            "es": "Acercar un trocito a la boca"
+            "gl": "Lanzar os panos ao aire",
+            "es": "Lanzar los pañuelos al aire"
           },
-          "category": "verb"
+          "category": "noun",
+          "lamina": "pal_scarves",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 9.73,
+          "nivel": "complementaria",
+          "curriculum_order": 266
         },
         {
-          "id": "0_2.marzo.s4.tangy",
-          "en": "Tangy",
-          "gl": "Acedo",
-          "es": "Ácido",
+          "id": "0_2.marzo.s1.stacking-cups",
+          "en": "Stacking cups",
+          "gl": "Vasos para empillar",
+          "es": "Vasos apilables",
           "tprAction": {
-            "gl": "Facer unha careta de acedo",
-            "es": "Poner cara de ácido"
+            "gl": "Empillar os vasos de cores",
+            "es": "Apilar los vasos de colores"
           },
-          "category": "adjective"
-        },
-        {
-          "id": "0_2.marzo.s4.mushy-peach",
-          "en": "Mushy peach",
-          "gl": "Pexego brando",
-          "es": "Melocotón blando",
-          "tprAction": {
-            "gl": "Esmagar un pexego maduro",
-            "es": "Chafar un melocotón maduro"
-          },
-          "category": "adjective",
-          "lamina": "pal_mushy_peach"
-        },
-        {
-          "id": "0_2.marzo.s4.pippy",
-          "en": "Full of pips",
-          "gl": "Con pebidas",
-          "es": "Con pepitas",
-          "tprAction": {
-            "gl": "Sinalar as pebidas da sandía",
-            "es": "Señalar las pepitas de la sandía"
-          },
-          "category": "adjective",
-          "lamina": "pal_full_of_pips"
-        },
-        {
-          "id": "0_2.marzo.s4.cold-and-fresh",
-          "en": "Cold and fresh",
-          "gl": "Frío e fresco",
-          "es": "Frío y fresco",
-          "tprAction": {
-            "gl": "Tocar unha froita da neveira",
-            "es": "Tocar una fruta de la nevera"
-          },
-          "category": "adjective",
-          "lamina": "pal_cold_and_fresh"
-        },
-        {
-          "id": "0_2.marzo.s4.what-a-colour",
-          "en": "What a colour!",
-          "gl": "Que cor!",
-          "es": "¡Qué color!",
-          "tprAction": {
-            "gl": "Amosar a froita á luz",
-            "es": "Enseñar la fruta a la luz"
-          },
-          "category": "phrase"
-        },
-        {
-          "id": "0_2.marzo.s4.mmm-orange",
-          "en": "Mmm, orange!",
-          "gl": "Mmm, laranxa!",
-          "es": "¡Mmm, naranja!",
-          "tprAction": {
-            "gl": "Cheirar a laranxa e sorrir",
-            "es": "Oler la naranja y sonreír"
-          },
-          "category": "phrase",
-          "lamina": "pal_mmm_orange"
-        },
-        {
-          "id": "0_2.marzo.s4.juice-in-a-cup",
-          "en": "Juice in a cup",
-          "gl": "Zume no vaso",
-          "es": "Zumo en el vaso",
-          "tprAction": {
-            "gl": "Verter zume no vaso",
-            "es": "Verter zumo en el vaso"
-          },
-          "category": "complex",
-          "lamina": "pal_juice_in_a_cup"
-        },
-        {
-          "id": "0_2.marzo.s4.piece-by-piece",
-          "en": "Piece by piece",
-          "gl": "Anaco a anaco",
-          "es": "Trozo a trozo",
-          "tprAction": {
-            "gl": "Dar a froita anaco a anaco",
-            "es": "Dar la fruta trozo a trozo"
-          },
-          "category": "complex"
+          "category": "noun",
+          "lamina": "pal_stacking_cups",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 8.74,
+          "nivel": "complementaria",
+          "curriculum_order": 267
         }
       ]
     }

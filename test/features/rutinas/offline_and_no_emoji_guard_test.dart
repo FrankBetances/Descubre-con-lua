@@ -20,6 +20,7 @@ void main() {
       'lib/core/widgets/session_countdown_timer.dart',
       'lib/core/storage/ability_rating_store.dart',
       'lib/core/curriculum/progression_engine.dart',
+      'lib/core/curriculum/tpr_importance_repetition_engine.dart',
       'lib/features/rutinas/widgets/semantic_three_choice_challenge.dart',
       'lib/features/rutinas/widgets/opposite_comparison_card.dart',
       'lib/features/rutinas/widgets/tpr_microgame_card.dart',

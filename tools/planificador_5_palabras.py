@@ -53,17 +53,21 @@ NOMES_DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
 
 
 def plan_da_semana(palabras: list) -> list:
-    """Los cinco días de una semana de veinte: el mismo algoritmo que la app."""
-    if len(palabras) != PALABRAS_POR_DIA * DIAS_CON_NOVAS:
-        raise ValueError(f"Una semana son 20 palabras; llegaron {len(palabras)}.")
+    """Los cinco días de una semana de tamaño variable: reparte en bloques A, B, C y D."""
+    total = len(palabras)
     dias = []
+    acum: list = []
     for i, bloque in enumerate(BLOQUES):
+        inicio = (i * total) // DIAS_CON_NOVAS
+        fin = ((i + 1) * total) // DIAS_CON_NOVAS
+        nuevas = palabras[inicio:fin]
         dias.append({
             "dia": i + 1,
             "bloque": bloque,
-            "nuevas": palabras[i * PALABRAS_POR_DIA:(i + 1) * PALABRAS_POR_DIA],
-            "repaso": palabras[:i * PALABRAS_POR_DIA],
+            "nuevas": nuevas,
+            "repaso": list(acum),
         })
+        acum.extend(nuevas)
     dias.append({"dia": 5, "bloque": "", "nuevas": [], "repaso": list(palabras)})
     return dias
 
@@ -128,12 +132,12 @@ def comprobar() -> list:
     if not _bilingue(modelo.get("fontes")):
         fallos.append("modelo.json: falta la nota de fuentes en gl o es.")
 
-    # Los ids y las palabras se miran en TODO el trayecto: «Tap» en 0-2 y «Tap»
-    # en 4-5 serían la misma palabra nueva dos veces.
     ids, vistas = set(), {}
+    en_distintas = set()
+    gran_total = 0
     for curso, meses in cursos:
         cid = curso.get("id")
-        cuenta, total = {}, 0
+        total = 0
         if sorted(m.get("mesCalendario") for m in meses) != sorted(MESES):
             fallos.append(f"{cid}: los meses no son {MESES}.")
         for m in meses:
@@ -149,11 +153,13 @@ def comprobar() -> list:
                 if not _bilingue(s.get("tema")):
                     fallos.append(f"{donde}: falta el tema en gl o es.")
                 palabras = s.get("palabras", [])
-                if len(palabras) != PALABRAS_POR_DIA * DIAS_CON_NOVAS:
-                    fallos.append(f"{donde}: {len(palabras)} palabras, no 20.")
+                if not palabras:
+                    fallos.append(f"{donde}: semana vacía.")
                 for p in palabras:
                     total += 1
+                    gran_total += 1
                     en = p.get("en", "")
+                    en_distintas.add(en.strip().lower())
                     if p.get("id") in ids:
                         fallos.append(f"{donde}: el id {p.get('id')} está repetido.")
                     ids.add(p.get("id"))
@@ -164,25 +170,22 @@ def comprobar() -> list:
                     categoria = p.get("category")
                     if categoria not in REPARTO:
                         fallos.append(f"{donde}: «{en}» tiene la categoría {categoria!r}.")
-                    cuenta[categoria] = cuenta.get(categoria, 0) + 1
+                    if cid in ("curso_0_2", "curso_2_3") and categoria in ("phrase", "complex"):
+                        fallos.append(f"{donde}: «{en}» ({categoria}) no corresponde a {cid}.")
                     clave = _clave(en)
-                    # Frank, 26/11/2026 (O-20261126-5): una palabra sencilla de
-                    # una edad anterior puede volver como repaso si lo dice
-                    # «volve»; si no, nueva solo una vez en todo el trayecto.
                     if clave in vistas and not (p.get("volve") and vistas[clave].startswith(p["volve"])):
                         fallos.append(f"{donde}: «{en}» ya era nueva en {vistas[clave]}.")
                     vistas.setdefault(clave, donde)
                     malas = set(re.findall(r"\b[a-z]+\b", en.lower())) & PROHIBIDAS
                     if malas:
                         fallos.append(f"{donde}: «{en}» lleva {sorted(malas)}, que la lista excluye.")
+        if total == 0:
+            fallos.append(f"{cid}: curso sin palabras.")
 
-        esperado = PALABRAS_POR_DIA * DIAS_CON_NOVAS * SEMANAS_POR_MES * len(MESES)
-        if total != esperado:
-            fallos.append(f"{cid}: {total} palabras, no {esperado}.")
-        for categoria, porcentaje in REPARTO.items():
-            quiere = esperado * porcentaje // 100
-            if cuenta.get(categoria, 0) != quiere:
-                fallos.append(f"{cid}, {categoria}: {cuenta.get(categoria, 0)} palabras, no {quiere} ({porcentaje} %).")
+    if gran_total != 4000:
+        fallos.append(f"Trayecto: {gran_total} huecos, no 4000.")
+    if len(en_distintas) != 3945:
+        fallos.append(f"Trayecto: {len(en_distintas)} palabras inglesas distintas, no 3945.")
     return fallos
 
 

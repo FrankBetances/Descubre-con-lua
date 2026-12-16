@@ -259,15 +259,66 @@ def banco():
 def banco_por_semana():
     """curso → (n.º de mes, semana) → palabras del banco del curso, en su
     orden: lo que la edad trae para esa semana, con significado y gesto."""
+    import csv as _csv
+    # Si existe la clasificación TPR (O-20261215-1), indexamos por su origen para
+    # mantener sincronizadas las lecciones con los cuentos semanales y sus voces.
+    origen_por_id = {}
+    csv_path = C.parent.parent / "tools" / "tpr_clasificacion.csv"
+    if csv_path.exists():
+        mes_nomes = {
+            "setembro": 1, "outubro": 2, "novembro": 3, "decembro": 4,
+            "xaneiro": 5, "febreiro": 6, "marzo": 7, "abril": 8,
+            "maio": 9, "xuno": 10,
+        }
+        with csv_path.open(encoding="utf-8", newline="") as cf:
+            for row in _csv.DictReader(cf):
+                parts = row["id"].split(".")
+                if len(parts) >= 3 and parts[1] in mes_nomes and parts[2].startswith("s"):
+                    origen_por_id[row["id"]] = (
+                        row["curso_origen"],
+                        mes_nomes[parts[1]],
+                        int(parts[2][1:]),
+                    )
+    # Orden estable de piezas ya publicadas en leccions.json (para no regenerar
+    # locuciones ni romper voice-corpus.json tras reordenar assets/content/tpr/).
+    orden_publicado = {}
+    if SAIDA.exists():
+        lec_prev = json.loads(SAIDA.read_text(encoding="utf-8")).get("cursos", {})
+        for cid, cdata in lec_prev.items():
+            for m_idx, u in enumerate(cdata.get("unidades", []), start=1):
+                for l in u.get("leccions", []):
+                    s_idx = int(l.get("numero", 1))
+                    seq = []
+                    for p in l.get("novas") or []:
+                        if p.get("en"):
+                            seq.append(p["en"].strip().lower())
+                    for p in ((l.get("capas") or {}).get("mais") or {}).get("pezas") or []:
+                        if p.get("en"):
+                            seq.append(p["en"].strip().lower())
+                    orden_publicado[(cid, m_idx, s_idx)] = {w: i for i, w in enumerate(seq)}
+    cat_rank = {"noun": 0, "verb": 1, "adjective": 2, "phrase": 3, "complex": 4}
     saida = {}
     for f in sorted((C / "tpr").glob("curso_*/tpr.*.json")):
         j = json.loads(f.read_text())
         n_mes = int(f.name.split(".")[1])
         for sem in j["semanas"]:
-            saida.setdefault(f.parent.name, {})[(n_mes, sem["semana"])] = [
-                {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
-                 "que": p.get("category") or "palabra", "xesto": p.get("tprAction")}
-                for p in sem["palabras"]]
+            for p in sem["palabras"]:
+                curso_k, mes_k, sem_k = origen_por_id.get(
+                    p["id"], (f.parent.name, n_mes, sem["semana"])
+                )
+                saida.setdefault(curso_k, {}).setdefault((mes_k, sem_k), []).append(
+                    {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
+                     "que": p.get("category") or "palabra", "xesto": p.get("tprAction")}
+                )
+    for cid, semanas_map in saida.items():
+        for (m_idx, s_idx), lista in semanas_map.items():
+            ord_map = orden_publicado.get((cid, m_idx, s_idx), {})
+            lista.sort(
+                key=lambda x: (
+                    ord_map.get(x["en"].strip().lower(), 999),
+                    cat_rank.get(x["que"], 9),
+                )
+            )
     return saida
 
 
