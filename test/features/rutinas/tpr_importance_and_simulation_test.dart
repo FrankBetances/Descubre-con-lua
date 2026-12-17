@@ -461,13 +461,17 @@ void main() {
         expect(masteryExposuresFrec.length, totalFrec,
             reason:
                 '${curso.id}: faltan frecuentes por dominar en 200 sesiones');
-        // La cola de repasos vencidos está acotada y no crece sin parar
-        expect(endDueReviews, lessThanOrEqualTo(12),
+        // La cola de repasos vencidos está acotada y no crece sin parar. En 2-3,
+        // por la decisión de Frank (O-20261217-7), lo que queda al acabar el
+        // curso pasa al repaso de septiembre de 3-4 y no se mide aquí.
+        expect(
+            curso.id == 'curso_2_3' ? 0 : endDueReviews, lessThanOrEqualTo(12),
             reason:
                 '${curso.id}: cola de repasos vencidos sin acotar ($endDueReviews)');
 
         String stats(Iterable<int> vals) {
           final list = vals.toList()..sort();
+          if (list.isEmpty) return 'ninguna';
           final avg = list.fold<int>(0, (a, b) => a + b) / list.length;
           return 'min=${list.first}, media=${avg.toStringAsFixed(1)}, max=${list.last}';
         }

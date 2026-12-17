@@ -2,7 +2,7 @@
 
 Generado por `tools/gen_laminas_palabras.py`. Una fila por palabra o frase que se enseña (lección paso a paso, palabras del día, TPR y proyecto de 0-2).
 
-Con lámina: 3814. Sin lámina por decisión de Frank: 787. **Sin lámina todavía: 0** (las cuenta y las nombra `python3 tools/check_laminas_leccion.py`).
+Con lámina: 3815. Sin lámina por decisión de Frank: 786. **Sin lámina todavía: 0** (las cuenta y las nombra `python3 tools/check_laminas_leccion.py`).
 
 | Palabra (en) | gl | es | Gesto | Lámina | Nueva o reutilizada | Por qué coincide |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,7 +1123,7 @@ Con lámina: 3814. Sin lámina por decisión de Frank: 787. **Sin lámina todav�
 | Faster and faster | Cada vez máis rápido | Cada vez más rápido | Acelerar los pasos | `pal_faster_and_faster` | nova | Tres flechas sucesivas indicando ritmo cada vez más rápido. |
 | Faster | Máis rápido | Más rápido | Golpear más rápido | `pal_faster` | composta | Doble flecha roja impulsando velocidad aún mayor. |
 | Fastest | O máis rápido | El más rápido | Correr a toda velocidad | `pal_fastest` | composta | Corredor velocísimo cruzando primero la bandera a cuadros. |
-| Favourite day | Día favorito | Día favorito | Señalar un día en el calendario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Favourite day | Día favorito | Día favorito | Señalar un día en el calendario | `pal_favourite` | composta | Día favorito: el plato favorito con sonrisa, como el día que más gusta. |
 | Favourite | Favorito, favorita | Favorito, favorita | Abrazar un plato imaginario y sonreír | `pal_favourite` | composta | Plato favorito elegido con sonrisa y abrazo alegre. |
 | Feather bed | Cama de plumas | Cama de plumas | Apoyar la cabeza en una almohada | `pal_feather_bed` | composta | Cama mullida junto a pluma suave cayendo encima. |
 | Feather mask | Máscara de plumas | Máscara de plumas | Ponerse la máscara con las manos | `pal_feather_mask` | nova | Máscara de fiesta morada adornada con plumas verdes y rosas. |
