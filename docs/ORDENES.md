@@ -938,8 +938,8 @@ Reparto: Claude Code.
   Evidencia: run 49899069043 en verde; check_voice_coverage.py: 48893 locuciones, todas con grabación. Arreglo previo: versiones fijas de torch 2.15.0, torchaudio 2.11.1 y coqui-tts 0.26.2 en voice-assets.yml (commit df443c2be), porque torch 2.16 rompía la voz gallega.
 - [x] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
   Evidencia: Gates run 49906934973 en verde sobre e75d14f8e, tras arreglar en la rama el gesto de pisar fuerte, las frases sueltas de 0 a 2 y 2 a 3 y el desplazamiento de criancas_test.
-- [ ] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
-  Hecho en parte: main en e75d14f8e con subir_a_main.sh; Gates de main run 49913872440 en verde con los artefactos android-apk y android-aab. Falta iOS: el run 49913872646 se quedó dos veces sin máquina macos-26 por capacidad de GitHub, sin llegar a ejecutar ningún paso; relanzado.
+- [x] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
+  Evidencia: main en 3104eb9fe con subir_a_main.sh; Gates de main run 49986100359 en verde con los artefactos android-apk y android-aab; iOS · TestFlight run 49986100163 en verde, job Firmar y subir a TestFlight success. El run anterior 49913872646 se quedó sin máquina macos-26 y lo cancelé.
 
 ## O-20261217-1 · EMPEZAR abre la escena de la semana; después, los builds de Android e iOS
 Estado: abierta
@@ -949,4 +949,5 @@ Fuente: lib/features/familias/widgets/learn_duolingo.dart (abrirLeccionDuolingo,
   Evidencia: app arrancada en escritorio Linux el 17/12/2026 por Inicio, En casa, registrar niño, Hoy, EMPEZAR, en las cinco edades: docs/capturas/empezar-escena-0_2-gl.png (Luces de invierno), empezar-escena-2_3-es.png, empezar-escena-3_4-es.png, empezar-escena-4_5-es.png (Luces de la villa) y empezar-escena-5_6-es.png (El paso de los meses); preguntas en empezar-pregunta-0_2-gl.png, empezar-pregunta-4_5-es.png y empezar-pregunta-5_6-es.png. Código: pasosDaEscena y palabrasDaEscena en lib/features/familias/widgets/learn_duolingo.dart; las palabras marcadas son las de la escena, recortadas al cupo del niño.
 - [x] Un test toca EMPEZAR y ve en pantalla la primera palabra de la escena y después su primera pregunta
   Evidencia: test/features/empezar_escena_test.dart (6 tests: los pasos de las 200 escenas y un widget test por edad que toca EMPEZAR en Hoy y ve la escena, la palabra centro y la pregunta 1); criancas_test ajustado a las palabras de la escena con cupo 2. flutter test --exclude-tags capturas: 1736 en verde.
-- [ ] Gates y CI de la rama en verde; sube a main con subir_a_main.sh y, solo entonces, salen el APK de Android y la compilación de iOS de main
+- [x] Gates y CI de la rama en verde; sube a main con subir_a_main.sh y, solo entonces, salen el APK de Android y la compilación de iOS de main
+  Evidencia: Gates de la rama run 49980786168 en verde sobre 3104eb9fe; subido a main con subir_a_main.sh; Gates de main run 49986100359 en verde con android-apk y android-aab; iOS · TestFlight run 49986100163 en verde, subido a TestFlight.
