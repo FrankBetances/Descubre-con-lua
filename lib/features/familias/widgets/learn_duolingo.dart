@@ -4,6 +4,7 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
+import '../../../core/curriculum/escenas.dart';
 import '../../../core/brand/lua_valeria.dart';
 import '../../../core/brand/pixel_award.dart';
 import '../../../core/localization/app_language.dart';
@@ -601,6 +602,107 @@ List<PasoLeccion> pasosDoDia(
       ),
     if (PasoEscoita.para(l.id, PlanEscoita.lido) case final e?)
       PasoLeccion(titulo: e.titulo(lang), texto: '', escoita: e),
+  ];
+}
+
+/// O-20261217-1: las palabras nuevas de la escena para este niño: el centro y
+/// sus satélites, recortadas al cupo de su ajuste (nunca menos que el centro).
+List<String> palabrasDaEscena(EscenaSemana e, {int? cupo}) {
+  final todas = [e.centro, ...e.satelites];
+  if (cupo == null || cupo >= todas.length) return todas;
+  return todas.take(cupo < 1 ? 1 : cupo).toList(growable: false);
+}
+
+/// O-20261217-1: los pasos de EMPEZAR salen de la escena de la semana: su
+/// tema y STEAM, cada palabra centro y satélite con su lámina y su voz, la
+/// cadena de preguntas en orden y, al final, los repasos dentro de la escena.
+/// El gesto de cada palabra se toma de la lección, si la trae. La pregunta
+/// no enseña la respuesta en grande: solo las láminas para elegir.
+List<PasoLeccion> pasosDaEscena(
+  EscenaSemana e,
+  AppLanguage lang, {
+  Leccion? leccion,
+  int? cupo,
+}) {
+  final isGl = lang == AppLanguage.gl;
+  final xestos = <String, LocalizedString>{
+    for (final p in [
+      ...?leccion?.xaSabe,
+      ...?leccion?.novas,
+      ...?leccion?.repasa,
+    ])
+      if (p.xesto case final x?) p.en.trim().toLowerCase(): x,
+  };
+  PezaDaLeccion peza(PalabraEscena w) => PezaDaLeccion(
+        tipo: 'palabra',
+        en: w.en,
+        significado: w.significado,
+        lamina: w.lamina,
+        xesto: xestos[w.en.trim().toLowerCase()],
+      );
+  ({String clave, String significado})? lamina(String k) {
+    final w = e.palabras[k];
+    final c = w?.lamina;
+    if (w == null || c == null) return null;
+    return (clave: c, significado: w.significado.resolve(lang));
+  }
+
+  final foco = palabrasDaEscena(e, cupo: cupo);
+  final steam = e.steam?.resolve(lang);
+  return [
+    PasoLeccion(
+      titulo: isGl ? 'A escena da semana' : 'La escena de la semana',
+      texto: [
+        e.tema.resolve(lang),
+        if (steam != null && steam.isNotEmpty) 'STEAM: $steam',
+      ].join(' · '),
+      laminas: [
+        for (final k in foco)
+          if (lamina(k) case final l?) l
+      ],
+    ),
+    for (final k in foco)
+      if (e.palabras[k] case final w?)
+        PasoLeccion(
+          titulo: isGl
+              ? 'Escoita e repite con xesto'
+              : 'Escucha y repite con gesto',
+          texto: xestos[w.en.trim().toLowerCase()]?.resolve(lang) ?? '',
+          peza: peza(w),
+        ),
+    for (final (i, q) in e.cadena.indexed)
+      PasoLeccion(
+        titulo: isGl
+            ? 'Pregunta ${i + 1} de ${e.cadena.length}'
+            : 'Pregunta ${i + 1} de ${e.cadena.length}',
+        texto: q.esToca
+            ? (isGl
+                ? 'Que toque a lámina que responde.'
+                : 'Que toque la lámina que responde.')
+            : (isGl
+                ? 'Que o faga co corpo ou o busque na casa.'
+                : 'Que lo haga con el cuerpo o lo busque en casa.'),
+        peza: PezaDaLeccion(
+          tipo: 'frase',
+          en: q.en,
+          significado: q.significado,
+        ),
+        laminas: [
+          for (final k in q.esToca ? q.opciones : q.palabras)
+            if (lamina(k) case final l?) l,
+        ],
+      ),
+    if (e.repasa.isNotEmpty)
+      PasoLeccion(
+        titulo: isGl ? 'Repasamos na escena' : 'Repasamos en la escena',
+        texto: [
+          for (final k in e.repasa) e.palabras[k]?.en ?? k,
+        ].join(' · '),
+        laminas: [
+          for (final k in e.repasa)
+            if (lamina(k) case final l?) l
+        ],
+      ),
   ];
 }
 
@@ -1340,29 +1442,45 @@ void abrirLeccionDuolingo(
   DateTime? agora,
   int? cupo,
   bool soRepaso = false,
+  // O-20261217-1: con escena, EMPEZAR enseña la escena de la semana. Solo un
+  // día de solo repaso (más de 6 vencidas) sigue con el repaso de la lección.
+  EscenaSemana? escena,
 }) {
-  final proxecto =
-      cursoId == 'curso_0_2' ? Proxectos02.lidos?.doMes(mesCalendario) : null;
+  final deEscena = soRepaso ? null : escena;
+  final proxecto = deEscena == null && cursoId == 'curso_0_2'
+      ? Proxectos02.lidos?.doMes(mesCalendario)
+      : null;
   Navigator.of(context).push(
     RutaLua(
       de: context,
       builder: (_) => LeccionDuolingoScreen(
-        pasos: proxecto != null
-            ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
-            : pasosDoDia(leccion, dia, language,
-                cupo: cupo, soRepaso: soRepaso),
+        pasos: deEscena != null
+            ? pasosDaEscena(deEscena, language, leccion: leccion, cupo: cupo)
+            : proxecto != null
+                ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
+                : pasosDoDia(leccion, dia, language,
+                    cupo: cupo, soRepaso: soRepaso),
         language: language,
         audioService: audioService,
         store: store,
         crianza: crianza,
         semana: semana,
-        palabrasDaSemana: proxecto != null
-            ? [for (final w in proxecto.daSemanaConCupo(semanaN, cupo)) w.en]
-            : [
-                for (final p
-                    in soRepaso ? leccion.repasa : leccion.novasConCupo(cupo))
-                  if (p.en.isNotEmpty) p.en,
-              ],
+        palabrasDaSemana: deEscena != null
+            ? [
+                for (final k in palabrasDaEscena(deEscena, cupo: cupo))
+                  if (deEscena.palabras[k] case final w?) w.en,
+              ]
+            : proxecto != null
+                ? [
+                    for (final w in proxecto.daSemanaConCupo(semanaN, cupo))
+                      w.en
+                  ]
+                : [
+                    for (final p in soRepaso
+                        ? leccion.repasa
+                        : leccion.novasConCupo(cupo))
+                      if (p.en.isNotEmpty) p.en,
+                  ],
         agora: agora,
       ),
     ),

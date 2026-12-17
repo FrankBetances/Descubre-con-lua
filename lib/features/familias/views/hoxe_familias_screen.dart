@@ -739,6 +739,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       agora: widget.agora,
                       cupo: cupo,
                       soRepaso: soRepaso,
+                      escena: EscenasRepositorio.sync(widget.cursoId)?.da(
+                        _toca.dia.mesCalendario,
+                        _toca.dia.semana,
+                      ),
                     );
                 void abrir(int i) => i > actual ? avisar(i) : abrirLeccion(i);
                 final excluidas = {

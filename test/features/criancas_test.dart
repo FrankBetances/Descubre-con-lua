@@ -1,8 +1,10 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:descubre_con_lua/core/audio/widgets/boton_escuchar.dart';
+import 'package:descubre_con_lua/core/curriculum/escenas.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/localization/localized_string.dart';
 import 'package:descubre_con_lua/core/storage/local_store.dart';
@@ -1180,7 +1182,8 @@ void main() {
       await Pasarela.asentar(tester);
       await tester.tap(find.byKey(const Key('learn_empezar')));
       await Pasarela.asentar(tester);
-      // Paso 0 = resumo do día; logo 2 palabras antes da frase de gramática.
+      // O-20261217-1: EMPEZAR abre a escena da semana. Paso 0 = a escena;
+      // logo as 2 palabras do cupo, centro primeiro.
       final vistas2 = <String>[];
       await tester.tap(find.byKey(const Key('leccion_continuar')));
       await Pasarela.asentar(tester);
@@ -1198,7 +1201,16 @@ void main() {
             matching: find.byType(BotonEscuchar),
           ))
           .texto);
-      expect(vistas2, [for (final x in esperadas2) x.en]);
+      final escena = EscenasCurso.fromJson(
+        json.decode(
+          File('assets/content/escenas/escenas_curso_3_4.json')
+              .readAsStringSync(),
+        ) as Map<String, dynamic>,
+      ).da(toca.dia.mesCalendario, toca.dia.semana)!;
+      expect(vistas2, [
+        for (final k in palabrasDaEscena(escena, cupo: 2))
+          escena.palabras[k]!.en,
+      ]);
       await tester.tap(find.byKey(const Key('leccion_pechar')));
       await Pasarela.asentar(tester);
 

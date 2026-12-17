@@ -940,3 +940,13 @@ Reparto: Claude Code.
   Evidencia: Gates run 49906934973 en verde sobre e75d14f8e, tras arreglar en la rama el gesto de pisar fuerte, las frases sueltas de 0 a 2 y 2 a 3 y el desplazamiento de criancas_test.
 - [ ] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
   Hecho en parte: main en e75d14f8e con subir_a_main.sh; Gates de main run 49913872440 en verde con los artefactos android-apk y android-aab. Falta iOS: el run 49913872646 se quedó dos veces sin máquina macos-26 por capacidad de GitHub, sin llegar a ejecutar ningún paso; relanzado.
+
+## O-20261217-1 · EMPEZAR abre la escena de la semana; después, los builds de Android e iOS
+Estado: abierta
+> (17/12/2026) «sí, relanza iOS y une EMPEZAR a la escena» · «Yo te ordené completar la maldita escena lanzar el build tanto de android como iOS» · «Yo te ordeñen terminar la fucking escena primero y después lanzar»
+Fuente: lib/features/familias/widgets/learn_duolingo.dart (abrirLeccionDuolingo, pasosDoDia), lib/features/familias/views/hoxe_familias_screen.dart (camino de cinco días con EMPEZAR) y assets/content/escenas/escenas_<curso>.json (centro, satélites, repasos y cadena de cada escena).
+- [x] Camino Inicio, En casa, Hoy, botón EMPEZAR: la lección enseña la escena de la semana (su tema y STEAM), cada palabra centro y satélite con su lámina y su voz, la cadena de preguntas de la escena en orden y los repasos; las palabras que se marcan son las de la escena; en las cinco edades
+  Evidencia: app arrancada en escritorio Linux el 17/12/2026 por Inicio, En casa, registrar niño, Hoy, EMPEZAR, en las cinco edades: docs/capturas/empezar-escena-0_2-gl.png (Luces de invierno), empezar-escena-2_3-es.png, empezar-escena-3_4-es.png, empezar-escena-4_5-es.png (Luces de la villa) y empezar-escena-5_6-es.png (El paso de los meses); preguntas en empezar-pregunta-0_2-gl.png, empezar-pregunta-4_5-es.png y empezar-pregunta-5_6-es.png. Código: pasosDaEscena y palabrasDaEscena en lib/features/familias/widgets/learn_duolingo.dart; las palabras marcadas son las de la escena, recortadas al cupo del niño.
+- [x] Un test toca EMPEZAR y ve en pantalla la primera palabra de la escena y después su primera pregunta
+  Evidencia: test/features/empezar_escena_test.dart (6 tests: los pasos de las 200 escenas y un widget test por edad que toca EMPEZAR en Hoy y ve la escena, la palabra centro y la pregunta 1); criancas_test ajustado a las palabras de la escena con cupo 2. flutter test --exclude-tags capturas: 1736 en verde.
+- [ ] Gates y CI de la rama en verde; sube a main con subir_a_main.sh y, solo entonces, salen el APK de Android y la compilación de iOS de main
