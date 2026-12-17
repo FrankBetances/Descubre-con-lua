@@ -13,22 +13,75 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s1.rabbit",
-          "en": "Rabbit",
-          "gl": "Coello",
-          "es": "Conejo",
-          "category": "noun",
+          "id": "3_4.febreiro.s1.pet",
+          "en": "Pet",
+          "gl": "Mascota",
+          "es": "Mascota",
           "tprAction": {
-            "gl": "Poñer dous dedos na cabeza coma orellas longas",
-            "es": "Poner dos dedos en la cabeza como orejas largas"
+            "gl": "Acariñar",
+            "es": "Acariciar"
           },
-          "lamina": "pal_rabbit",
-          "steam_pillar": "maths",
+          "category": "noun",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 29.89,
+          "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "curriculum_order": 294
+          "importancia": 25.82,
+          "curriculum_order": 320
+        },
+        {
+          "id": "0_2.xaneiro.s1.kitten",
+          "en": "Kitten",
+          "gl": "Gatiño",
+          "es": "Gatito",
+          "tprAction": {
+            "gl": "Acariñar un gatiño de peluche",
+            "es": "Acariciar un gatito de peluche"
+          },
+          "category": "noun",
+          "lamina": "pal_kitten",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 18.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 321
+        },
+        {
+          "id": "0_2.xaneiro.s1.puppy",
+          "en": "Puppy",
+          "gl": "Canciño",
+          "es": "Cachorro",
+          "tprAction": {
+            "gl": "Acariñar un canciño de peluche",
+            "es": "Acariciar un cachorro de peluche"
+          },
+          "category": "noun",
+          "lamina": "pal_puppy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 322
+        },
+        {
+          "id": "3_4.febreiro.s1.feed",
+          "en": "Feed",
+          "gl": "Dar de comer",
+          "es": "Dar de comer",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Estender a man aberta cunha comida imaxinaria",
+            "es": "Extender la mano abierta con comida imaginaria"
+          },
+          "lamina": "pal_feed",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.69,
+          "nivel": "prioritaria",
+          "curriculum_order": 323
         },
         {
           "id": "0_2.decembro.s2.warm-milk",
@@ -46,25 +99,7 @@
           "semantic_field": "food_table",
           "importancia": 54.99,
           "nivel": "frecuente",
-          "curriculum_order": 295
-        },
-        {
-          "id": "5_6.decembro.s1.planet",
-          "en": "Planet",
-          "gl": "Planeta",
-          "es": "Planeta",
-          "tprAction": {
-            "gl": "Xirar arredor dun amigo",
-            "es": "Girar alrededor de un amigo"
-          },
-          "category": "noun",
-          "lamina": "pal_planet",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 34.3,
-          "nivel": "complementaria",
-          "curriculum_order": 296
+          "curriculum_order": 324
         },
         {
           "id": "2_3.maio.s2.front-teeth",
@@ -82,7 +117,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 30.79,
           "nivel": "complementaria",
-          "curriculum_order": 297
+          "curriculum_order": 325
         },
         {
           "id": "5_6.outubro.s1.sight",
@@ -100,7 +135,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.39,
           "nivel": "complementaria",
-          "curriculum_order": 298
+          "curriculum_order": 326
         },
         {
           "id": "4_5.maio.s1.tank",
@@ -118,7 +153,7 @@
           "semantic_field": "nature_matter",
           "importancia": 25.26,
           "nivel": "complementaria",
-          "curriculum_order": 299
+          "curriculum_order": 327
         },
         {
           "id": "2_3.outubro.s4.ballet",
@@ -136,7 +171,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.32,
           "nivel": "complementaria",
-          "curriculum_order": 300
+          "curriculum_order": 328
         },
         {
           "id": "5_6.maio.s4.hobby",
@@ -153,7 +188,7 @@
           "semantic_field": "everyday_world",
           "importancia": 20.85,
           "nivel": "complementaria",
-          "curriculum_order": 301
+          "curriculum_order": 329
         },
         {
           "id": "3_4.abril.s2.bloom",
@@ -171,26 +206,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.62,
           "nivel": "complementaria",
-          "curriculum_order": 302
-        },
-        {
-          "id": "3_4.febreiro.s4.same",
-          "en": "Same",
-          "gl": "Igual",
-          "es": "Igual",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Copiar o xesto dunha compañeira coma nun espello",
-            "es": "Copiar el gesto de una compañera como en un espejo"
-          },
-          "lamina": "pal_same",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 71.53,
-          "nivel": "complementaria",
-          "curriculum_order": 303,
-          "volve": "curso_2_3"
+          "curriculum_order": 330
         },
         {
           "id": "2_3.maio.s1.independent",
@@ -207,7 +223,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 31.28,
           "nivel": "complementaria",
-          "curriculum_order": 304
+          "curriculum_order": 331
         }
       ]
     },
@@ -218,6 +234,78 @@
         "es": "En la granja"
       },
       "palabras": [
+        {
+          "id": "3_4.febreiro.s2.farm",
+          "en": "Farm",
+          "gl": "Granxa",
+          "es": "Granja",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar un valado no aire cos brazos",
+            "es": "Dibujar una valla en el aire con los brazos"
+          },
+          "lamina": "pal_farm",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 39.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 332
+        },
+        {
+          "id": "0_2.novembro.s1.wool",
+          "en": "Wool",
+          "gl": "La",
+          "es": "Lana",
+          "tprAction": {
+            "gl": "Acariñar a la dunha manta",
+            "es": "Acariciar la lana de una manta"
+          },
+          "category": "noun",
+          "lamina": "pal_wool",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.37,
+          "nivel": "prioritaria",
+          "curriculum_order": 333
+        },
+        {
+          "id": "0_2.xaneiro.s2.goat",
+          "en": "Goat",
+          "gl": "Cabra",
+          "es": "Cabra",
+          "tprAction": {
+            "gl": "Poñer os dedos coma cornos",
+            "es": "Poner los dedos como cuernos"
+          },
+          "category": "noun",
+          "lamina": "pal_goat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 34.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 334
+        },
+        {
+          "id": "0_2.xaneiro.s2.donkey",
+          "en": "Donkey",
+          "gl": "Burro",
+          "es": "Burro",
+          "tprAction": {
+            "gl": "Mover as mans coma orellas longas",
+            "es": "Mover las manos como orejas largas"
+          },
+          "category": "noun",
+          "lamina": "pal_donkey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 16.05,
+          "nivel": "prioritaria",
+          "curriculum_order": 335
+        },
         {
           "id": "3_4.abril.s1.warm-up",
           "en": "Warm up",
@@ -234,25 +322,7 @@
           "semantic_field": "daily_routines",
           "importancia": 52.35,
           "nivel": "frecuente",
-          "curriculum_order": 305
-        },
-        {
-          "id": "4_5.xaneiro.s2.between",
-          "en": "Between",
-          "gl": "Entre medias",
-          "es": "En medio",
-          "tprAction": {
-            "gl": "Poñerse entre dous amigos",
-            "es": "Ponerse entre dos amigos"
-          },
-          "category": "adjective",
-          "lamina": "pal_between",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "spatial_logic",
-          "importancia": 54.74,
-          "nivel": "frecuente",
-          "curriculum_order": 306
+          "curriculum_order": 336
         },
         {
           "id": "0_2.decembro.s1.breath",
@@ -270,7 +340,7 @@
           "semantic_field": "everyday_world",
           "importancia": 40.19,
           "nivel": "complementaria",
-          "curriculum_order": 307
+          "curriculum_order": 337
         },
         {
           "id": "5_6.outubro.s2.chest",
@@ -288,7 +358,7 @@
           "semantic_field": "everyday_world",
           "importancia": 36.38,
           "nivel": "complementaria",
-          "curriculum_order": 308
+          "curriculum_order": 338
         },
         {
           "id": "4_5.maio.s1.chart",
@@ -306,25 +376,7 @@
           "semantic_field": "everyday_world",
           "importancia": 33.61,
           "nivel": "complementaria",
-          "curriculum_order": 309
-        },
-        {
-          "id": "4_5.maio.s2.stream",
-          "en": "Stream",
-          "gl": "Regato",
-          "es": "Arroyo",
-          "tprAction": {
-            "gl": "Mover a man en ondas pequenas",
-            "es": "Mover la mano en olas pequeñas"
-          },
-          "category": "noun",
-          "lamina": "pal_stream",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.11,
-          "nivel": "complementaria",
-          "curriculum_order": 310
+          "curriculum_order": 339
         },
         {
           "id": "5_6.maio.s1.emotion",
@@ -339,9 +391,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 26.94,
+          "importancia": 26.1,
           "nivel": "complementaria",
-          "curriculum_order": 311
+          "curriculum_order": 340
         },
         {
           "id": "2_3.abril.s2.swallow",
@@ -359,7 +411,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.69,
           "nivel": "complementaria",
-          "curriculum_order": 312
+          "curriculum_order": 341
         },
         {
           "id": "2_3.marzo.s4.sandwich",
@@ -377,7 +429,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 22.18,
           "nivel": "complementaria",
-          "curriculum_order": 313
+          "curriculum_order": 342
         },
         {
           "id": "5_6.outubro.s2.pulse",
@@ -395,7 +447,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 21.69,
           "nivel": "complementaria",
-          "curriculum_order": 314
+          "curriculum_order": 343
         },
         {
           "id": "2_3.maio.s4.hang-out",
@@ -413,7 +465,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.94,
           "nivel": "complementaria",
-          "curriculum_order": 315
+          "curriculum_order": 344
         },
         {
           "id": "0_2.setembro.s2.settle",
@@ -428,9 +480,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 37.61,
+          "importancia": 35.07,
           "nivel": "complementaria",
-          "curriculum_order": 316
+          "curriculum_order": 345
         },
         {
           "id": "0_2.maio.s1.dip",
@@ -448,7 +500,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.16,
           "nivel": "complementaria",
-          "curriculum_order": 317
+          "curriculum_order": 346
         },
         {
           "id": "3_4.febreiro.s2.lazy",
@@ -465,7 +517,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.95,
           "nivel": "complementaria",
-          "curriculum_order": 318
+          "curriculum_order": 347
         }
       ]
     },
@@ -492,7 +544,43 @@
           "semantic_field": "everyday_world",
           "importancia": 35.86,
           "nivel": "prioritaria",
-          "curriculum_order": 319
+          "curriculum_order": 348
+        },
+        {
+          "id": "3_4.febreiro.s3.crocodile",
+          "en": "Crocodile",
+          "gl": "Crocodilo",
+          "es": "Cocodrilo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir e pechar os brazos estirados coma unha boca grande",
+            "es": "Abrir y cerrar los brazos estirados como una boca grande"
+          },
+          "lamina": "pal_crocodile",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 12.17,
+          "nivel": "prioritaria",
+          "curriculum_order": 349
+        },
+        {
+          "id": "3_4.febreiro.s1.parrot",
+          "en": "Parrot",
+          "gl": "Papagaio",
+          "es": "Loro",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Repetir cun xesto o que di a persoa adulta",
+            "es": "Repetir con un gesto lo que dice la persona adulta"
+          },
+          "lamina": "pal_parrot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 350
         },
         {
           "id": "2_3.febreiro.s1.tiger",
@@ -510,7 +598,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.84,
           "nivel": "prioritaria",
-          "curriculum_order": 320
+          "curriculum_order": 351
         },
         {
           "id": "4_5.decembro.s4.warm-clothes",
@@ -528,7 +616,7 @@
           "semantic_field": "daily_routines",
           "importancia": 45.6,
           "nivel": "complementaria",
-          "curriculum_order": 321
+          "curriculum_order": 352
         },
         {
           "id": "0_2.febreiro.s3.tunnel",
@@ -546,7 +634,7 @@
           "semantic_field": "building_objects",
           "importancia": 45.32,
           "nivel": "complementaria",
-          "curriculum_order": 322
+          "curriculum_order": 353
         },
         {
           "id": "0_2.outubro.s1.palm",
@@ -564,7 +652,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.75,
           "nivel": "complementaria",
-          "curriculum_order": 323
+          "curriculum_order": 354
         },
         {
           "id": "4_5.setembro.s4.comfort",
@@ -582,7 +670,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.14,
           "nivel": "complementaria",
-          "curriculum_order": 324
+          "curriculum_order": 355
         },
         {
           "id": "3_4.febreiro.s1.bark",
@@ -600,7 +688,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 23.72,
           "nivel": "complementaria",
-          "curriculum_order": 325
+          "curriculum_order": 356
         },
         {
           "id": "3_4.febreiro.s3.scratch",
@@ -618,24 +706,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.39,
           "nivel": "complementaria",
-          "curriculum_order": 326
-        },
-        {
-          "id": "3_4.febreiro.s3.proud",
-          "en": "Proud",
-          "gl": "Orgulloso, orgullosa",
-          "es": "Orgulloso, orgullosa",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Levantar o queixo e camiñar coma un león",
-            "es": "Levantar la barbilla y caminar como un león"
-          },
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 42.01,
-          "nivel": "complementaria",
-          "curriculum_order": 327
+          "curriculum_order": 357
         },
         {
           "id": "3_4.febreiro.s2.fresh",
@@ -652,25 +723,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 38.79,
           "nivel": "complementaria",
-          "curriculum_order": 328
-        },
-        {
-          "id": "4_5.xaneiro.s2.above",
-          "en": "Above",
-          "gl": "Por riba",
-          "es": "Por encima",
-          "tprAction": {
-            "gl": "Sinalar por riba da cabeza",
-            "es": "Señalar por encima de la cabeza"
-          },
-          "category": "adjective",
-          "lamina": "pal_above",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "spatial_logic",
-          "importancia": 34.01,
-          "nivel": "complementaria",
-          "curriculum_order": 329
+          "curriculum_order": 358
         }
       ]
     },
@@ -681,6 +734,76 @@
         "es": "Carnaval: nos disfrazamos"
       },
       "palabras": [
+        {
+          "id": "0_2.febreiro.s1.dress-up",
+          "en": "Dress up",
+          "gl": "Disfrazarse",
+          "es": "Disfrazarse",
+          "tprAction": {
+            "gl": "Poñer unha capa ao bebé",
+            "es": "Poner una capa al bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_dress_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 52.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 359
+        },
+        {
+          "id": "3_4.febreiro.s4.monster",
+          "en": "Monster",
+          "gl": "Monstro",
+          "es": "Monstruo",
+          "tprAction": {
+            "gl": "Mans coma poutas",
+            "es": "Manos como garras"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 29.04,
+          "curriculum_order": 360
+        },
+        {
+          "id": "3_4.febreiro.s4.alien",
+          "en": "Alien",
+          "gl": "Extraterrestre",
+          "es": "Extraterrestre",
+          "tprAction": {
+            "gl": "Antenas cos dedos",
+            "es": "Antenas con los dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 14.63,
+          "curriculum_order": 361
+        },
+        {
+          "id": "4_5.febreiro.s2.robot",
+          "en": "Robot",
+          "gl": "Robot",
+          "es": "Robot",
+          "tprAction": {
+            "gl": "Moverse con movementos ríxidos",
+            "es": "Moverse con movimientos rígidos"
+          },
+          "category": "noun",
+          "lamina": "pal_robot",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 36.28,
+          "nivel": "prioritaria",
+          "curriculum_order": 362
+        },
         {
           "id": "3_4.decembro.s4.crown",
           "en": "Crown",
@@ -697,25 +820,7 @@
           "semantic_field": "everyday_world",
           "importancia": 38.46,
           "nivel": "prioritaria",
-          "curriculum_order": 330
-        },
-        {
-          "id": "3_4.febreiro.s4.tail",
-          "en": "Tail",
-          "gl": "Rabo",
-          "es": "Cola",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mover un rabo imaxinario coas mans detrás",
-            "es": "Mover una cola imaginaria con las manos detrás"
-          },
-          "lamina": "pal_tail",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 38.79,
-          "nivel": "complementaria",
-          "curriculum_order": 331
+          "curriculum_order": 363
         },
         {
           "id": "4_5.xaneiro.s2.gap",
@@ -733,7 +838,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 25.96,
           "nivel": "complementaria",
-          "curriculum_order": 332
+          "curriculum_order": 364
         },
         {
           "id": "3_4.febreiro.s4.leap",
@@ -751,7 +856,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.9,
           "nivel": "complementaria",
-          "curriculum_order": 333
+          "curriculum_order": 365
         },
         {
           "id": "2_3.febreiro.s4.parade-around",
@@ -769,7 +874,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 24.04,
           "nivel": "complementaria",
-          "curriculum_order": 334
+          "curriculum_order": 366
         },
         {
           "id": "2_3.maio.s3.strain",
@@ -787,7 +892,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.32,
           "nivel": "complementaria",
-          "curriculum_order": 335
+          "curriculum_order": 367
         },
         {
           "id": "0_2.maio.s3.drip-dry",
@@ -805,7 +910,7 @@
           "semantic_field": "daily_routines",
           "importancia": 45.78,
           "nivel": "complementaria",
-          "curriculum_order": 336
+          "curriculum_order": 368
         },
         {
           "id": "3_4.abril.s4.free",
@@ -822,7 +927,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 41.35,
           "nivel": "complementaria",
-          "curriculum_order": 337
+          "curriculum_order": 369
         },
         {
           "id": "3_4.febreiro.s4.magic",
@@ -839,7 +944,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 32.92,
           "nivel": "complementaria",
-          "curriculum_order": 338
+          "curriculum_order": 370
         }
       ]
     }

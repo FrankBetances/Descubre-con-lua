@@ -13,6 +13,77 @@
       },
       "palabras": [
         {
+          "id": "3_4.marzo.s1.rainbow",
+          "en": "Rainbow",
+          "gl": "Arco da vella",
+          "es": "Arcoíris",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Debuxar un arco grande no aire cos dous brazos",
+            "es": "Dibujar un arco grande en el aire con los dos brazos"
+          },
+          "lamina": "pal_rainbow",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 41.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 463
+        },
+        {
+          "id": "3_4.novembro.s1.windy",
+          "en": "Windy",
+          "gl": "Con vento",
+          "es": "Con viento",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Abanear o corpo coma se empurrase o vento",
+            "es": "Balancear el cuerpo como si lo empujara el viento"
+          },
+          "lamina": "pal_windy",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 25.61,
+          "nivel": "prioritaria",
+          "curriculum_order": 464
+        },
+        {
+          "id": "3_4.decembro.s4.colourful",
+          "en": "Colourful",
+          "gl": "De cores",
+          "es": "De colores",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar cousas de moitas cores na aula",
+            "es": "Señalar cosas de muchos colores en el aula"
+          },
+          "lamina": "pal_colourful",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 18.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 465
+        },
+        {
+          "id": "3_4.abril.s1.glasses",
+          "en": "Glasses",
+          "gl": "Lentes",
+          "es": "Gafas",
+          "tprAction": {
+            "gl": "Facer lentes cos dedos",
+            "es": "Hacer gafas con los dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "nivel": "prioritaria",
+          "importancia": 8.67,
+          "curriculum_order": 466
+        },
+        {
           "id": "2_3.xaneiro.s4.rope",
           "en": "Rope",
           "gl": "Corda",
@@ -26,9 +97,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 52.11,
+          "importancia": 52.59,
           "nivel": "frecuente",
-          "curriculum_order": 432
+          "curriculum_order": 467
         },
         {
           "id": "3_4.xaneiro.s4.turn-on",
@@ -46,7 +117,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 56.03,
           "nivel": "frecuente",
-          "curriculum_order": 433
+          "curriculum_order": 468
         },
         {
           "id": "2_3.decembro.s4.hot-chocolate",
@@ -64,7 +135,7 @@
           "semantic_field": "nature_matter",
           "importancia": 40.11,
           "nivel": "complementaria",
-          "curriculum_order": 434
+          "curriculum_order": 469
         },
         {
           "id": "0_2.marzo.s1.rainbow-ribbon",
@@ -82,7 +153,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 32.65,
           "nivel": "complementaria",
-          "curriculum_order": 435
+          "curriculum_order": 470
         },
         {
           "id": "5_6.novembro.s4.harvest",
@@ -100,7 +171,7 @@
           "semantic_field": "building_objects",
           "importancia": 27.81,
           "nivel": "complementaria",
-          "curriculum_order": 436
+          "curriculum_order": 471
         },
         {
           "id": "4_5.xuno.s3.ceremony",
@@ -117,25 +188,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.21,
           "nivel": "complementaria",
-          "curriculum_order": 437
-        },
-        {
-          "id": "5_6.decembro.s2.rocket",
-          "en": "Rocket",
-          "gl": "Foguete",
-          "es": "Cohete",
-          "tprAction": {
-            "gl": "Xuntar as mans en punta e saltar",
-            "es": "Juntar las manos en punta y saltar"
-          },
-          "category": "noun",
-          "lamina": "pal_rocket",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 23.44,
-          "nivel": "complementaria",
-          "curriculum_order": 438
+          "curriculum_order": 472
         },
         {
           "id": "0_2.decembro.s1.frost",
@@ -153,7 +206,7 @@
           "semantic_field": "building_objects",
           "importancia": 20.92,
           "nivel": "complementaria",
-          "curriculum_order": 439
+          "curriculum_order": 473
         },
         {
           "id": "4_5.xaneiro.s3.arrive",
@@ -171,7 +224,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.54,
           "nivel": "complementaria",
-          "curriculum_order": 440
+          "curriculum_order": 474
         },
         {
           "id": "3_4.abril.s1.shine",
@@ -189,7 +242,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.13,
           "nivel": "complementaria",
-          "curriculum_order": 441
+          "curriculum_order": 475
         },
         {
           "id": "2_3.xaneiro.s2.brake",
@@ -207,7 +260,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 20.92,
           "nivel": "complementaria",
-          "curriculum_order": 442
+          "curriculum_order": 476
         },
         {
           "id": "0_2.maio.s4.rainbow-bubble",
@@ -225,7 +278,7 @@
           "semantic_field": "daily_routines",
           "importancia": 49.04,
           "nivel": "complementaria",
-          "curriculum_order": 443
+          "curriculum_order": 477
         },
         {
           "id": "3_4.abril.s1.clear",
@@ -243,7 +296,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 40.09,
           "nivel": "complementaria",
-          "curriculum_order": 444
+          "curriculum_order": 478
         },
         {
           "id": "0_2.marzo.s1.rainbow-coloured",
@@ -261,7 +314,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 32.65,
           "nivel": "complementaria",
-          "curriculum_order": 445
+          "curriculum_order": 479
         },
         {
           "id": "4_5.maio.s3.colour-striped",
@@ -279,7 +332,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 32.65,
           "nivel": "complementaria",
-          "curriculum_order": 446
+          "curriculum_order": 480
         },
         {
           "id": "0_2.abril.s1.sweet-smelling",
@@ -297,7 +350,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 28.56,
           "nivel": "complementaria",
-          "curriculum_order": 447
+          "curriculum_order": 481
         }
       ]
     },
@@ -308,6 +361,76 @@
         "es": "Semillas y flores"
       },
       "palabras": [
+        {
+          "id": "3_4.abril.s2.plant",
+          "en": "Plant",
+          "gl": "Planta",
+          "es": "Planta",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñerse de pé amodo cos brazos arriba coma unha planta",
+            "es": "Ponerse de pie despacio con los brazos arriba como una planta"
+          },
+          "lamina": "pal_plant",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 51.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 482
+        },
+        {
+          "id": "0_2.novembro.s2.garden",
+          "en": "Garden",
+          "gl": "Xardín",
+          "es": "Jardín",
+          "tprAction": {
+            "gl": "Saír ao xardín da escola",
+            "es": "Salir al jardín de la escuela"
+          },
+          "category": "noun",
+          "lamina": "pal_garden",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 46.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 483
+        },
+        {
+          "id": "3_4.decembro.s2.beautiful",
+          "en": "Beautiful",
+          "gl": "Bonito, bonita",
+          "es": "Bonito, bonita",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mirar algo con cara de admiración: oooh!",
+            "es": "Mirar algo con cara de admiración: ¡oooh!"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 484
+        },
+        {
+          "id": "3_4.novembro.s3.wild",
+          "en": "Wild",
+          "gl": "Salvaxe",
+          "es": "Salvaje",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Moverse con forza coma un animal do monte",
+            "es": "Moverse con fuerza como un animal del monte"
+          },
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 41.12,
+          "nivel": "prioritaria",
+          "curriculum_order": 485
+        },
         {
           "id": "3_4.abril.s2.soil",
           "en": "Soil",
@@ -324,7 +447,7 @@
           "semantic_field": "nature_matter",
           "importancia": 47.26,
           "nivel": "prioritaria",
-          "curriculum_order": 448
+          "curriculum_order": 486
         },
         {
           "id": "3_4.abril.s2.stem",
@@ -342,25 +465,7 @@
           "semantic_field": "nature_matter",
           "importancia": 23.37,
           "nivel": "prioritaria",
-          "curriculum_order": 449
-        },
-        {
-          "id": "5_6.xaneiro.s3.grow-up",
-          "en": "Grow up",
-          "gl": "Medrar",
-          "es": "Crecer",
-          "tprAction": {
-            "gl": "Erguerse amodo",
-            "es": "Levantarse despacio"
-          },
-          "category": "verb",
-          "lamina": "pal_grow_up",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 53.5,
-          "nivel": "frecuente",
-          "curriculum_order": 450
+          "curriculum_order": 487
         },
         {
           "id": "0_2.marzo.s2.honey",
@@ -378,7 +483,7 @@
           "semantic_field": "everyday_world",
           "importancia": 32.13,
           "nivel": "complementaria",
-          "curriculum_order": 451
+          "curriculum_order": 488
         },
         {
           "id": "4_5.febreiro.s1.script",
@@ -395,7 +500,7 @@
           "semantic_field": "building_objects",
           "importancia": 23.79,
           "nivel": "complementaria",
-          "curriculum_order": 452
+          "curriculum_order": 489
         },
         {
           "id": "2_3.outubro.s4.step-back",
@@ -413,7 +518,7 @@
           "semantic_field": "body_care",
           "importancia": 48.13,
           "nivel": "complementaria",
-          "curriculum_order": 453
+          "curriculum_order": 490
         },
         {
           "id": "3_4.abril.s4.chase",
@@ -431,7 +536,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.85,
           "nivel": "complementaria",
-          "curriculum_order": 454
+          "curriculum_order": 491
         },
         {
           "id": "5_6.xaneiro.s2.defend",
@@ -449,7 +554,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.56,
           "nivel": "complementaria",
-          "curriculum_order": 455
+          "curriculum_order": 492
         },
         {
           "id": "3_4.abril.s2.pretty",
@@ -466,7 +571,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 30.93,
           "nivel": "complementaria",
-          "curriculum_order": 456
+          "curriculum_order": 493
         },
         {
           "id": "2_3.abril.s1.fluffy-seeds",
@@ -484,7 +589,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 23.53,
           "nivel": "complementaria",
-          "curriculum_order": 457
+          "curriculum_order": 494
         }
       ]
     },
@@ -495,6 +600,77 @@
         "es": "Bichitos del jardín"
       },
       "palabras": [
+        {
+          "id": "3_4.abril.s3.creature",
+          "en": "Creature",
+          "gl": "Bicho",
+          "es": "Bicho",
+          "tprAction": {
+            "gl": "Dedos que camiñan",
+            "es": "Dedos que caminan"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "nivel": "prioritaria",
+          "importancia": 13.72,
+          "curriculum_order": 495
+        },
+        {
+          "id": "3_4.abril.s3.spider",
+          "en": "Spider",
+          "gl": "Araña",
+          "es": "Araña",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover os dedos coma patas de araña",
+            "es": "Mover los dedos como patas de araña"
+          },
+          "lamina": "pal_spider",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 496
+        },
+        {
+          "id": "3_4.abril.s3.snail",
+          "en": "Snail",
+          "gl": "Caracol",
+          "es": "Caracol",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer unha espiral no aire co dedo",
+            "es": "Hacer una espiral en el aire con el dedo"
+          },
+          "lamina": "pal_snail",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 497
+        },
+        {
+          "id": "3_4.abril.s3.butterfly",
+          "en": "Butterfly",
+          "gl": "Bolboreta",
+          "es": "Mariposa",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Enganchar os polgares e mover as mans coma ás",
+            "es": "Enganchar los pulgares y mover las manos como alas"
+          },
+          "lamina": "pal_butterfly",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 40.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 498
+        },
         {
           "id": "3_4.abril.s3.worm",
           "en": "Worm",
@@ -511,7 +687,7 @@
           "semantic_field": "nature_matter",
           "importancia": 26.66,
           "nivel": "prioritaria",
-          "curriculum_order": 458
+          "curriculum_order": 499
         },
         {
           "id": "3_4.abril.s3.ant",
@@ -529,7 +705,7 @@
           "semantic_field": "everyday_world",
           "importancia": 20.38,
           "nivel": "prioritaria",
-          "curriculum_order": 459
+          "curriculum_order": 500
         },
         {
           "id": "3_4.abril.s3.ladybird",
@@ -547,7 +723,7 @@
           "semantic_field": "everyday_world",
           "importancia": 18.08,
           "nivel": "prioritaria",
-          "curriculum_order": 460
+          "curriculum_order": 501
         },
         {
           "id": "0_2.xaneiro.s1.soft-furred",
@@ -564,7 +740,7 @@
           "semantic_field": "daily_routines",
           "importancia": 52.17,
           "nivel": "frecuente",
-          "curriculum_order": 461
+          "curriculum_order": 502
         },
         {
           "id": "2_3.novembro.s1.gate",
@@ -582,7 +758,7 @@
           "semantic_field": "building_objects",
           "importancia": 35.06,
           "nivel": "complementaria",
-          "curriculum_order": 462
+          "curriculum_order": 503
         },
         {
           "id": "2_3.outubro.s1.ankle",
@@ -600,7 +776,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.39,
           "nivel": "complementaria",
-          "curriculum_order": 463
+          "curriculum_order": 504
         },
         {
           "id": "0_2.xaneiro.s1.collar",
@@ -618,7 +794,7 @@
           "semantic_field": "everyday_world",
           "importancia": 21.55,
           "nivel": "complementaria",
-          "curriculum_order": 464
+          "curriculum_order": 505
         },
         {
           "id": "2_3.decembro.s4.get-warm",
@@ -636,7 +812,7 @@
           "semantic_field": "daily_routines",
           "importancia": 45.6,
           "nivel": "complementaria",
-          "curriculum_order": 465
+          "curriculum_order": 506
         },
         {
           "id": "0_2.setembro.s2.stroke",
@@ -654,7 +830,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.83,
           "nivel": "complementaria",
-          "curriculum_order": 466
+          "curriculum_order": 507
         },
         {
           "id": "3_4.abril.s4.explore",
@@ -672,7 +848,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.51,
           "nivel": "complementaria",
-          "curriculum_order": 467
+          "curriculum_order": 508
         },
         {
           "id": "4_5.decembro.s4.donate",
@@ -690,7 +866,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 21.55,
           "nivel": "complementaria",
-          "curriculum_order": 468
+          "curriculum_order": 509
         },
         {
           "id": "3_4.abril.s4.hatch",
@@ -708,7 +884,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 20.01,
           "nivel": "complementaria",
-          "curriculum_order": 469
+          "curriculum_order": 510
         },
         {
           "id": "4_5.outubro.s1.sudden",
@@ -725,7 +901,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.07,
           "nivel": "complementaria",
-          "curriculum_order": 470
+          "curriculum_order": 511
         }
       ]
     },
@@ -736,6 +912,77 @@
         "es": "En el parque"
       },
       "palabras": [
+        {
+          "id": "2_3.outubro.s3.playground",
+          "en": "Playground",
+          "gl": "Patio",
+          "es": "Patio",
+          "tprAction": {
+            "gl": "Saír correndo ao patio",
+            "es": "Salir corriendo al patio"
+          },
+          "category": "noun",
+          "lamina": "pal_playground",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 512
+        },
+        {
+          "id": "3_4.novembro.s2.climb",
+          "en": "Climb",
+          "gl": "Rubir",
+          "es": "Trepar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Mover brazos e pernas coma se rubísemos a unha árbore",
+            "es": "Mover brazos y piernas como si trepáramos a un árbol"
+          },
+          "lamina": "pal_climb",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 47.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 513
+        },
+        {
+          "id": "3_4.abril.s4.skateboard",
+          "en": "Skateboard",
+          "gl": "Monopatín",
+          "es": "Monopatín",
+          "tprAction": {
+            "gl": "Esvarar cun pé",
+            "es": "Deslizarse con un pie"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "nivel": "prioritaria",
+          "importancia": 0.0,
+          "curriculum_order": 514
+        },
+        {
+          "id": "3_4.xaneiro.s3.ride",
+          "en": "Ride",
+          "gl": "Montar",
+          "es": "Montar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Montar nunha bici imaxinaria no sitio",
+            "es": "Montar en una bici imaginaria en el sitio"
+          },
+          "lamina": "pal_ride",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.95,
+          "nivel": "prioritaria",
+          "curriculum_order": 515
+        },
         {
           "id": "3_4.abril.s4.bench",
           "en": "Bench",
@@ -750,9 +997,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.28,
+          "importancia": 39.14,
           "nivel": "prioritaria",
-          "curriculum_order": 471
+          "curriculum_order": 516
         },
         {
           "id": "3_4.xaneiro.s1.button",
@@ -770,25 +1017,7 @@
           "semantic_field": "daily_routines",
           "importancia": 50.82,
           "nivel": "frecuente",
-          "curriculum_order": 472
-        },
-        {
-          "id": "3_4.xaneiro.s3.wheel",
-          "en": "Wheel",
-          "gl": "Roda",
-          "es": "Rueda",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Debuxar unha roda grande no aire",
-            "es": "Dibujar una rueda grande en el aire"
-          },
-          "lamina": "pal_wheel",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 47.05,
-          "nivel": "complementaria",
-          "curriculum_order": 473
+          "curriculum_order": 517
         },
         {
           "id": "2_3.outubro.s3.finish-line",
@@ -806,7 +1035,7 @@
           "semantic_field": "everyday_world",
           "importancia": 41.76,
           "nivel": "complementaria",
-          "curriculum_order": 474,
+          "curriculum_order": 518,
           "volve": "curso_2_3"
         },
         {
@@ -825,7 +1054,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 39.86,
           "nivel": "complementaria",
-          "curriculum_order": 475,
+          "curriculum_order": 519,
           "volve": "curso_0_2"
         },
         {
@@ -844,7 +1073,7 @@
           "semantic_field": "building_objects",
           "importancia": 32.75,
           "nivel": "complementaria",
-          "curriculum_order": 476
+          "curriculum_order": 520
         },
         {
           "id": "4_5.outubro.s2.trail",
@@ -862,7 +1091,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.92,
           "nivel": "complementaria",
-          "curriculum_order": 477
+          "curriculum_order": 521
         },
         {
           "id": "5_6.novembro.s4.ladder",
@@ -880,7 +1109,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.98,
           "nivel": "complementaria",
-          "curriculum_order": 478
+          "curriculum_order": 522
         },
         {
           "id": "5_6.setembro.s4.compromise",
@@ -898,7 +1127,7 @@
           "semantic_field": "everyday_world",
           "importancia": 23.72,
           "nivel": "complementaria",
-          "curriculum_order": 479
+          "curriculum_order": 523
         },
         {
           "id": "2_3.xaneiro.s4.ferry",
@@ -916,26 +1145,7 @@
           "semantic_field": "tools_tech",
           "importancia": 22.81,
           "nivel": "complementaria",
-          "curriculum_order": 480
-        },
-        {
-          "id": "3_4.marzo.s1.stick",
-          "en": "Stick",
-          "gl": "Pegar",
-          "es": "Pegar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pegar un papel imaxinario na parede dándolle palmadiñas",
-            "es": "Pegar un papel imaginario en la pared dándole palmaditas"
-          },
-          "lamina": "pal_stick",
-          "volve": "curso_2_3",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 53.59,
-          "nivel": "complementaria",
-          "curriculum_order": 481
+          "curriculum_order": 524
         },
         {
           "id": "0_2.decembro.s2.lean-on",
@@ -953,7 +1163,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 48.92,
           "nivel": "complementaria",
-          "curriculum_order": 482
+          "curriculum_order": 525
         },
         {
           "id": "5_6.novembro.s3.write-down",
@@ -970,7 +1180,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 47.53,
           "nivel": "complementaria",
-          "curriculum_order": 483
+          "curriculum_order": 526
         },
         {
           "id": "0_2.maio.s1.fill-up",
@@ -988,7 +1198,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 45.18,
           "nivel": "complementaria",
-          "curriculum_order": 484
+          "curriculum_order": 527
         },
         {
           "id": "2_3.xaneiro.s4.tie-up",
@@ -1006,7 +1216,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.4,
           "nivel": "complementaria",
-          "curriculum_order": 485
+          "curriculum_order": 528
         },
         {
           "id": "2_3.maio.s2.spit-out",
@@ -1023,7 +1233,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 40.43,
           "nivel": "complementaria",
-          "curriculum_order": 486
+          "curriculum_order": 529
         },
         {
           "id": "3_4.xuno.s1.dive",
@@ -1041,7 +1251,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 32.48,
           "nivel": "complementaria",
-          "curriculum_order": 487
+          "curriculum_order": 530
         },
         {
           "id": "3_4.xuno.s2.lovely",
@@ -1058,7 +1268,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.85,
           "nivel": "complementaria",
-          "curriculum_order": 488
+          "curriculum_order": 531
         }
       ]
     }

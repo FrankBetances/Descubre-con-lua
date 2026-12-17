@@ -13,24 +13,6 @@
       },
       "palabras": [
         {
-          "id": "2_3.xaneiro.s3.pavement",
-          "en": "Street",
-          "gl": "Rúa",
-          "es": "Calle",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: rúa.",
-            "es": "Señala o coge lo que nombras: calle."
-          },
-          "category": "noun",
-          "lamina": "pal_street",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 49.48,
-          "nivel": "prioritaria",
-          "curriculum_order": 143
-        },
-        {
           "id": "3_4.xaneiro.s3.bus",
           "en": "Bus",
           "gl": "Autobús",
@@ -46,7 +28,61 @@
           "semantic_field": "tools_tech",
           "importancia": 49.08,
           "nivel": "prioritaria",
-          "curriculum_order": 144
+          "curriculum_order": 116
+        },
+        {
+          "id": "3_4.setembro.s1.sit",
+          "en": "Sit",
+          "gl": "Sentar",
+          "es": "Sentarse",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Baixar amodo ata sentar no chan",
+            "es": "Bajar despacio hasta sentarse en el suelo"
+          },
+          "lamina": "pal_sit",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 60.15,
+          "nivel": "prioritaria",
+          "curriculum_order": 117
+        },
+        {
+          "id": "2_3.xaneiro.s1.ticket",
+          "en": "Ticket",
+          "gl": "Billete",
+          "es": "Billete",
+          "tprAction": {
+            "gl": "Dar o billete ao condutor",
+            "es": "Dar el billete al conductor"
+          },
+          "category": "noun",
+          "lamina": "pal_pal_ticket",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 40.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 118
+        },
+        {
+          "id": "2_3.xaneiro.s1.driver",
+          "en": "Driver",
+          "gl": "Condutor",
+          "es": "Conductor",
+          "tprAction": {
+            "gl": "Xirar o volante imaxinario",
+            "es": "Girar el volante imaginario"
+          },
+          "category": "noun",
+          "lamina": "pal_driver",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 119
         },
         {
           "id": "0_2.marzo.s3.wheels",
@@ -64,25 +100,7 @@
           "semantic_field": "tools_tech",
           "importancia": 15.54,
           "nivel": "frecuente",
-          "curriculum_order": 145
-        },
-        {
-          "id": "2_3.xaneiro.s1.driver",
-          "en": "Driver",
-          "gl": "Condutor",
-          "es": "Conductor",
-          "tprAction": {
-            "gl": "Xirar o volante imaxinario",
-            "es": "Girar el volante imaginario"
-          },
-          "category": "noun",
-          "lamina": "pal_driver",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 10.07,
-          "nivel": "frecuente",
-          "curriculum_order": 146
+          "curriculum_order": 120
         },
         {
           "id": "2_3.xaneiro.s1.handle",
@@ -100,7 +118,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.8,
           "nivel": "complementaria",
-          "curriculum_order": 147
+          "curriculum_order": 121
         }
       ]
     },
@@ -111,6 +129,42 @@
         "es": "Rápido y despacio"
       },
       "palabras": [
+        {
+          "id": "3_4.outubro.s3.fast",
+          "en": "Fast",
+          "gl": "Rápido, rápida",
+          "es": "Rápido, rápida",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mover as mans moi rápido",
+            "es": "Mover las manos muy rápido"
+          },
+          "lamina": "pal_fast",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 61.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 122
+        },
+        {
+          "id": "2_3.xaneiro.s2.motorbike",
+          "en": "Motorbike",
+          "gl": "Moto",
+          "es": "Moto",
+          "tprAction": {
+            "gl": "Xirar o puño coma unha moto",
+            "es": "Girar el puño como una moto"
+          },
+          "category": "noun",
+          "lamina": "pal_motorbike",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.28,
+          "nivel": "prioritaria",
+          "curriculum_order": 123
+        },
         {
           "id": "3_4.xaneiro.s3.car",
           "en": "Car",
@@ -127,60 +181,25 @@
           "semantic_field": "tools_tech",
           "importancia": 54.35,
           "nivel": "prioritaria",
-          "curriculum_order": 148
+          "curriculum_order": 124
         },
         {
-          "id": "3_4.abril.s3.snail",
-          "en": "Snail",
-          "gl": "Caracol",
-          "es": "Caracol",
+          "id": "3_4.xaneiro.s3.bike",
+          "en": "Bike",
+          "gl": "Bicicleta",
+          "es": "Bici",
           "category": "noun",
           "tprAction": {
-            "gl": "Facer unha espiral no aire co dedo",
-            "es": "Hacer una espiral en el aire con el dedo"
+            "gl": "Suxeitar un guiador imaxinario e tocar o timbre",
+            "es": "Sujetar un manillar imaginario y tocar el timbre"
           },
-          "lamina": "pal_snail",
-          "steam_pillar": "core_language",
+          "lamina": "pal_bike",
+          "steam_pillar": "technology",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 20.38,
-          "nivel": "frecuente",
-          "curriculum_order": 149
-        },
-        {
-          "id": "3_4.abril.s1.open",
-          "en": "Open",
-          "gl": "Abrir",
-          "es": "Abrir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Abrir as mans amodo coma unha flor",
-            "es": "Abrir las manos despacio como una flor"
-          },
-          "lamina": "pal_open",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 64.21,
-          "nivel": "frecuente",
-          "curriculum_order": 150
-        },
-        {
-          "id": "5_6.setembro.s3.answer",
-          "en": "Answer",
-          "gl": "Resposta",
-          "es": "Respuesta",
-          "tprAction": {
-            "gl": "Levantar a man e responder",
-            "es": "Levantar la mano y responder"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 34.53,
-          "nivel": "complementaria",
-          "curriculum_order": 151
+          "semantic_field": "tools_tech",
+          "importancia": 36.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 125
         },
         {
           "id": "5_6.xaneiro.s1.museum",
@@ -198,42 +217,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.24,
           "nivel": "complementaria",
-          "curriculum_order": 152
-        },
-        {
-          "id": "3_4.novembro.s2.climb",
-          "en": "Climb",
-          "gl": "Rubir",
-          "es": "Trepar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Mover brazos e pernas coma se rubísemos a unha árbore",
-            "es": "Mover brazos y piernas como si trepáramos a un árbol"
-          },
-          "lamina": "pal_climb",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 47.81,
-          "nivel": "complementaria",
-          "curriculum_order": 153
-        },
-        {
-          "id": "3_4.maio.s4.guess",
-          "en": "Guess",
-          "gl": "Adiviñar",
-          "es": "Adivinar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Tocar o queixo pensativos e sinalar",
-            "es": "Tocarse la barbilla pensativos y señalar"
-          },
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 37.73,
-          "nivel": "complementaria",
-          "curriculum_order": 154
+          "curriculum_order": 126
         },
         {
           "id": "0_2.novembro.s4.squishy",
@@ -251,7 +235,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 155
+          "curriculum_order": 127
         }
       ]
     },
@@ -262,6 +246,42 @@
         "es": "Por la ciudad"
       },
       "palabras": [
+        {
+          "id": "2_3.xaneiro.s3.pavement",
+          "en": "Street",
+          "gl": "Rúa",
+          "es": "Calle",
+          "tprAction": {
+            "gl": "Sinala ou colle o que nomeas: rúa.",
+            "es": "Señala o coge lo que nombras: calle."
+          },
+          "category": "noun",
+          "lamina": "pal_street",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 44.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 128
+        },
+        {
+          "id": "2_3.xaneiro.s3.house",
+          "en": "House",
+          "gl": "Casa",
+          "es": "Casa",
+          "tprAction": {
+            "gl": "Tellado coas mans",
+            "es": "Tejado con las manos"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 67.42,
+          "curriculum_order": 129,
+          "lamina": "pal_house"
+        },
         {
           "id": "2_3.xaneiro.s3.shop",
           "en": "Shop",
@@ -277,98 +297,25 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "importancia": 37.8,
-          "nivel": "frecuente",
-          "curriculum_order": 156
+          "nivel": "prioritaria",
+          "curriculum_order": 130
         },
         {
-          "id": "3_4.xaneiro.s3.bike",
-          "en": "Bike",
-          "gl": "Bicicleta",
-          "es": "Bici",
+          "id": "2_3.xaneiro.s3.road",
+          "en": "Road",
+          "gl": "Estrada",
+          "es": "Carretera",
+          "tprAction": {
+            "gl": "Debuxar unha liña longa",
+            "es": "Dibujar una línea larga"
+          },
           "category": "noun",
-          "tprAction": {
-            "gl": "Suxeitar un guiador imaxinario e tocar o timbre",
-            "es": "Sujetar un manillar imaginario y tocar el timbre"
-          },
-          "lamina": "pal_bike",
-          "steam_pillar": "technology",
+          "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 36.32,
-          "nivel": "frecuente",
-          "curriculum_order": 157
-        },
-        {
-          "id": "0_2.novembro.s1.feel",
-          "en": "Feel",
-          "gl": "Palpar",
-          "es": "Palpar",
-          "tprAction": {
-            "gl": "Palpar a textura coa man aberta",
-            "es": "Palpar la textura con la mano abierta"
-          },
-          "category": "verb",
-          "lamina": "pal_feel",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 60.86,
-          "nivel": "frecuente",
-          "curriculum_order": 158
-        },
-        {
-          "id": "3_4.abril.s1.weather",
-          "en": "Weather",
-          "gl": "Tempo",
-          "es": "Tiempo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Mirar pola fiestra e sinalar o ceo",
-            "es": "Mirar por la ventana y señalar el cielo"
-          },
-          "lamina": "pal_weather",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 43.41,
-          "nivel": "complementaria",
-          "curriculum_order": 159
-        },
-        {
-          "id": "2_3.xaneiro.s3.market",
-          "en": "Market",
-          "gl": "Mercado",
-          "es": "Mercado",
-          "tprAction": {
-            "gl": "Coller froita imaxinaria",
-            "es": "Coger fruta imaginaria"
-          },
-          "category": "noun",
-          "lamina": "pal_market",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 39.71,
-          "nivel": "complementaria",
-          "curriculum_order": 160
-        },
-        {
-          "id": "3_4.maio.s2.dress",
-          "en": "Dress",
-          "gl": "Vestirse",
-          "es": "Vestirse",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Meter a cabeza por unha camiseta imaxinaria",
-            "es": "Meter la cabeza por una camiseta imaginaria"
-          },
-          "lamina": "pal_dress",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 41.34,
-          "nivel": "complementaria",
-          "curriculum_order": 161
+          "nivel": "prioritaria",
+          "importancia": 33.45,
+          "curriculum_order": 131
         },
         {
           "id": "5_6.setembro.s1.suggest",
@@ -385,7 +332,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 26.52,
           "nivel": "complementaria",
-          "curriculum_order": 162
+          "curriculum_order": 132
         }
       ]
     },
@@ -397,40 +344,73 @@
       },
       "palabras": [
         {
-          "id": "3_4.setembro.s1.sit",
-          "en": "Sit",
-          "gl": "Sentar",
-          "es": "Sentarse",
-          "category": "verb",
+          "id": "2_3.xaneiro.s4.sailing",
+          "en": "Sailing",
+          "gl": "Navegar",
+          "es": "Navegar",
           "tprAction": {
-            "gl": "Baixar amodo ata sentar no chan",
-            "es": "Bajar despacio hasta sentarse en el suelo"
+            "gl": "Vela coa man",
+            "es": "Vela con la mano"
           },
-          "lamina": "pal_sit",
+          "category": "verb",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 60.15,
-          "nivel": "frecuente",
-          "curriculum_order": 163
+          "nivel": "prioritaria",
+          "importancia": 17.72,
+          "curriculum_order": 133
         },
         {
-          "id": "3_4.decembro.s4.party",
-          "en": "Party",
-          "gl": "Festa",
-          "es": "Fiesta",
-          "category": "noun",
+          "id": "2_3.xaneiro.s4.ship",
+          "en": "Ship",
+          "gl": "Barco",
+          "es": "Barco",
           "tprAction": {
-            "gl": "Dar voltas no sitio movendo as mans",
-            "es": "Dar vueltas en el sitio moviendo las manos"
+            "gl": "Mans en forma de barco",
+            "es": "Manos en forma de barco"
           },
-          "lamina": "pal_party",
+          "category": "noun",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 40.37,
-          "nivel": "complementaria",
-          "curriculum_order": 164
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 29.18,
+          "curriculum_order": 134,
+          "lamina": "pal_ship"
+        },
+        {
+          "id": "2_3.xaneiro.s4.passenger",
+          "en": "Passenger",
+          "gl": "Pasaxeiro",
+          "es": "Pasajero",
+          "tprAction": {
+            "gl": "Sentar e agarrarse",
+            "es": "Sentarse y agarrarse"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 15.26,
+          "curriculum_order": 135
+        },
+        {
+          "id": "2_3.xaneiro.s4.engine",
+          "en": "Engine",
+          "gl": "Motor",
+          "es": "Motor",
+          "tprAction": {
+            "gl": "Facer brrrum",
+            "es": "Hacer brrrum"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 32.22,
+          "curriculum_order": 136
         },
         {
           "id": "5_6.outubro.s3.joint",
@@ -448,25 +428,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.24,
           "nivel": "complementaria",
-          "curriculum_order": 165
-        },
-        {
-          "id": "3_4.decembro.s1.catch",
-          "en": "Catch",
-          "gl": "Atrapar",
-          "es": "Atrapar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pechar as mans no aire coma se atrapásemos algo",
-            "es": "Cerrar las manos en el aire como si atrapáramos algo"
-          },
-          "lamina": "pal_catch",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 51.81,
-          "nivel": "complementaria",
-          "curriculum_order": 166
+          "curriculum_order": 137
         },
         {
           "id": "0_2.xuno.s4.keep",
@@ -484,7 +446,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 49.29,
           "nivel": "complementaria",
-          "curriculum_order": 167
+          "curriculum_order": 138
         },
         {
           "id": "5_6.setembro.s4.sign",
@@ -501,7 +463,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.17,
           "nivel": "complementaria",
-          "curriculum_order": 168
+          "curriculum_order": 139
         }
       ]
     }

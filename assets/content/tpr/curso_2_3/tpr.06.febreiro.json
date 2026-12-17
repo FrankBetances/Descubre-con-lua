@@ -13,58 +13,76 @@
       },
       "palabras": [
         {
-          "id": "3_4.febreiro.s4.costume",
-          "en": "Costume",
-          "gl": "Disfrace",
-          "es": "Disfraz",
-          "category": "noun",
+          "id": "3_4.novembro.s3.furry",
+          "en": "Furry",
+          "gl": "Peludo, peluda",
+          "es": "Peludo, peluda",
+          "category": "adjective",
           "tprAction": {
-            "gl": "Vestir un disfrace imaxinario e dar unha volta",
-            "es": "Ponerse un disfraz imaginario y dar una vuelta"
+            "gl": "Acariñar un pelo moi mol imaxinario",
+            "es": "Acariciar un pelo muy suave imaginario"
           },
-          "lamina": "pal_costume",
+          "lamina": "pal_furry",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 140
+        },
+        {
+          "id": "2_3.febreiro.s1.animal",
+          "en": "Animal",
+          "gl": "Animal",
+          "es": "Animal",
+          "tprAction": {
+            "gl": "Andar a catro patas",
+            "es": "Andar a cuatro patas"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "sensory_contrast",
+          "nivel": "prioritaria",
+          "importancia": 48.5,
+          "curriculum_order": 141,
+          "lamina": "pal_animal"
+        },
+        {
+          "id": "0_2.febreiro.s1.spotted",
+          "en": "Spotted",
+          "gl": "De lunares",
+          "es": "De lunares",
+          "tprAction": {
+            "gl": "Tocar os lunares dun pano",
+            "es": "Tocar los lunares de un pañuelo"
+          },
+          "category": "adjective",
+          "lamina": "pal_spotted",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 142
+        },
+        {
+          "id": "0_2.xaneiro.s1.paw",
+          "en": "Paw",
+          "gl": "Pata",
+          "es": "Pata",
+          "tprAction": {
+            "gl": "Amosar a man coma unha pata",
+            "es": "Enseñar la mano como una pata"
+          },
+          "category": "noun",
+          "lamina": "pal_paw",
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 34.48,
-          "nivel": "frecuente",
-          "curriculum_order": 169
-        },
-        {
-          "id": "3_4.febreiro.s3.lion",
-          "en": "Lion",
-          "gl": "León",
-          "es": "León",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir as mans arredor da cara coma unha melena",
-            "es": "Abrir las manos alrededor de la cara como una melena"
-          },
-          "lamina": "pal_lion",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.36,
-          "nivel": "frecuente",
-          "curriculum_order": 170
-        },
-        {
-          "id": "3_4.novembro.s4.soup",
-          "en": "Soup",
-          "gl": "Caldo",
-          "es": "Caldo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Soprar unha culler de caldo quente",
-            "es": "Soplar una cuchara de caldo caliente"
-          },
-          "lamina": "pal_soup",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 47.14,
-          "nivel": "complementaria",
-          "curriculum_order": 171
+          "importancia": 13.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 143
         },
         {
           "id": "3_4.abril.s2.thin",
@@ -82,7 +100,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.56,
           "nivel": "complementaria",
-          "curriculum_order": 172
+          "curriculum_order": 144
         }
       ]
     },
@@ -109,7 +127,25 @@
           "semantic_field": "everyday_world",
           "importancia": 25.26,
           "nivel": "prioritaria",
-          "curriculum_order": 173
+          "curriculum_order": 145
+        },
+        {
+          "id": "3_4.febreiro.s3.lion",
+          "en": "Lion",
+          "gl": "León",
+          "es": "León",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Abrir as mans arredor da cara coma unha melena",
+            "es": "Abrir las manos alrededor de la cara como una melena"
+          },
+          "lamina": "pal_lion",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 146
         },
         {
           "id": "3_4.febreiro.s3.snake",
@@ -126,8 +162,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 37.59,
-          "nivel": "frecuente",
-          "curriculum_order": 174
+          "nivel": "prioritaria",
+          "curriculum_order": 147
         },
         {
           "id": "3_4.febreiro.s3.elephant",
@@ -143,63 +179,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 28.16,
-          "nivel": "frecuente",
-          "curriculum_order": 175
-        },
-        {
-          "id": "3_4.setembro.s1.listen",
-          "en": "Listen",
-          "gl": "Escoitar",
-          "es": "Escuchar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Levar a man á orella e quedar en silencio",
-            "es": "Llevarse la mano a la oreja y quedarse en silencio"
-          },
-          "lamina": "pal_listen",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 60.14,
-          "nivel": "frecuente",
-          "curriculum_order": 176
-        },
-        {
-          "id": "3_4.marzo.s4.high",
-          "en": "High",
-          "gl": "Agudo, aguda",
-          "es": "Agudo, aguda",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Subir a man ao cantar unha nota aguda",
-            "es": "Subir la mano al cantar una nota aguda"
-          },
-          "lamina": "pal_high",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 66.1,
-          "nivel": "frecuente",
-          "curriculum_order": 177
-        },
-        {
-          "id": "0_2.maio.s4.air",
-          "en": "Air",
-          "gl": "Aire",
-          "es": "Aire",
-          "tprAction": {
-            "gl": "Mover a man no aire",
-            "es": "Mover la mano en el aire"
-          },
-          "category": "noun",
-          "lamina": "pal_air",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 49.33,
-          "nivel": "complementaria",
-          "curriculum_order": 178
+          "importancia": 31.58,
+          "nivel": "prioritaria",
+          "curriculum_order": 148
         },
         {
           "id": "4_5.marzo.s2.order",
@@ -217,24 +199,7 @@
           "semantic_field": "tools_tech",
           "importancia": 46.54,
           "nivel": "complementaria",
-          "curriculum_order": 179
-        },
-        {
-          "id": "3_4.setembro.s1.name",
-          "en": "Name",
-          "gl": "Nome",
-          "es": "Nombre",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Pousar a man no peito ao dicir o propio nome",
-            "es": "Poner la mano en el pecho al decir el propio nombre"
-          },
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 44.01,
-          "nivel": "complementaria",
-          "curriculum_order": 180
+          "curriculum_order": 149
         },
         {
           "id": "3_4.decembro.s3.pillow",
@@ -252,7 +217,7 @@
           "semantic_field": "daily_routines",
           "importancia": 32.24,
           "nivel": "complementaria",
-          "curriculum_order": 181
+          "curriculum_order": 150
         },
         {
           "id": "3_4.xaneiro.s4.key",
@@ -270,24 +235,7 @@
           "semantic_field": "tools_tech",
           "importancia": 29.11,
           "nivel": "complementaria",
-          "curriculum_order": 182
-        },
-        {
-          "id": "5_6.setembro.s1.opinion",
-          "en": "Opinion",
-          "gl": "Opinión",
-          "es": "Opinión",
-          "tprAction": {
-            "gl": "Pousar a man no peito e falar",
-            "es": "Poner la mano en el pecho y hablar"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.85,
-          "nivel": "complementaria",
-          "curriculum_order": 183
+          "curriculum_order": 151
         },
         {
           "id": "3_4.xaneiro.s4.rest",
@@ -305,25 +253,7 @@
           "semantic_field": "daily_routines",
           "importancia": 53.74,
           "nivel": "complementaria",
-          "curriculum_order": 184
-        },
-        {
-          "id": "3_4.marzo.s1.mix",
-          "en": "Mix",
-          "gl": "Mesturar",
-          "es": "Mezclar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Mesturar pinturas imaxinarias movendo a man en círculos",
-            "es": "Mezclar pinturas imaginarias moviendo la mano en círculos"
-          },
-          "lamina": "pal_mix",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 46.81,
-          "nivel": "complementaria",
-          "curriculum_order": 185
+          "curriculum_order": 152
         },
         {
           "id": "3_4.marzo.s3.smooth",
@@ -341,7 +271,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 42.89,
           "nivel": "complementaria",
-          "curriculum_order": 186
+          "curriculum_order": 153
         }
       ]
     },
@@ -353,22 +283,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.decembro.s1.ice",
-          "en": "Ice",
-          "gl": "Xeo",
-          "es": "Hielo",
-          "category": "noun",
+          "id": "2_3.febreiro.s3.polar-bear",
+          "en": "Polar bear",
+          "gl": "Oso polar",
+          "es": "Oso polar",
           "tprAction": {
-            "gl": "Quedar ríxidos coma o xeo",
-            "es": "Quedarse rígidos como el hielo"
+            "gl": "Camiñar pesado e amodo",
+            "es": "Caminar pesado y despacio"
           },
-          "lamina": "pal_ice",
+          "category": "noun",
+          "lamina": "pal_polar_bear",
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 49.68,
+          "importancia": 34.16,
           "nivel": "prioritaria",
-          "curriculum_order": 187
+          "curriculum_order": 154
+        },
+        {
+          "id": "2_3.febreiro.s1.penguin",
+          "en": "Penguin",
+          "gl": "Pingüín",
+          "es": "Pingüino",
+          "tprAction": {
+            "gl": "Camiñar con pasiños de pingüín",
+            "es": "Caminar con pasitos de pingüino"
+          },
+          "category": "noun",
+          "lamina": "pal_penguin",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 15.0,
+          "nivel": "prioritaria",
+          "curriculum_order": 155
         },
         {
           "id": "3_4.decembro.s1.snow",
@@ -386,61 +334,25 @@
           "semantic_field": "nature_matter",
           "importancia": 46.64,
           "nivel": "prioritaria",
-          "curriculum_order": 188
+          "curriculum_order": 156
         },
         {
-          "id": "3_4.decembro.s1.white",
-          "en": "White",
-          "gl": "Branco, branca",
-          "es": "Blanco, blanca",
-          "category": "adjective",
+          "id": "3_4.decembro.s1.ice",
+          "en": "Ice",
+          "gl": "Xeo",
+          "es": "Hielo",
+          "category": "noun",
           "tprAction": {
-            "gl": "Sinalar algo branco na aula",
-            "es": "Señalar algo blanco en el aula"
+            "gl": "Quedar ríxidos coma o xeo",
+            "es": "Quedarse rígidos como el hielo"
           },
-          "lamina": "pal_white",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 67.82,
+          "lamina": "pal_ice",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 49.68,
           "nivel": "prioritaria",
-          "curriculum_order": 189
-        },
-        {
-          "id": "3_4.decembro.s1.winter",
-          "en": "Winter",
-          "gl": "Inverno",
-          "es": "Invierno",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrazarse a un mesmo con frío",
-            "es": "Abrazarse a uno mismo con frío"
-          },
-          "lamina": "pal_winter",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 47.89,
-          "nivel": "complementaria",
-          "curriculum_order": 190
-        },
-        {
-          "id": "0_2.outubro.s2.skin",
-          "en": "Skin",
-          "gl": "Pel",
-          "es": "Piel",
-          "tprAction": {
-            "gl": "Acariñar a pel do brazo",
-            "es": "Acariciar la piel del brazo"
-          },
-          "category": "noun",
-          "lamina": "pal_skin",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 31.14,
-          "nivel": "complementaria",
-          "curriculum_order": 191
+          "curriculum_order": 157
         },
         {
           "id": "4_5.setembro.s1.captain",
@@ -458,7 +370,7 @@
           "semantic_field": "everyday_world",
           "importancia": 31.0,
           "nivel": "complementaria",
-          "curriculum_order": 192
+          "curriculum_order": 158
         },
         {
           "id": "3_4.decembro.s2.hang",
@@ -476,7 +388,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 43.01,
           "nivel": "complementaria",
-          "curriculum_order": 193
+          "curriculum_order": 159
         }
       ]
     },
@@ -487,6 +399,78 @@
         "es": "El desfile de animales"
       },
       "palabras": [
+        {
+          "id": "3_4.febreiro.s2.horse",
+          "en": "Horse",
+          "gl": "Cabalo",
+          "es": "Caballo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Trotar no sitio suxeitando unhas rendas imaxinarias",
+            "es": "Trotar en el sitio sujetando unas riendas imaginarias"
+          },
+          "lamina": "pal_pal_horse",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 45.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 160
+        },
+        {
+          "id": "2_3.febreiro.s1.zebra",
+          "en": "Zebra",
+          "gl": "Cebra",
+          "es": "Cebra",
+          "tprAction": {
+            "gl": "Debuxar raias no brazo",
+            "es": "Dibujar rayas en el brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_zebra",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 15.0,
+          "nivel": "prioritaria",
+          "curriculum_order": 161
+        },
+        {
+          "id": "3_4.febreiro.s3.giraffe",
+          "en": "Giraffe",
+          "gl": "Xirafa",
+          "es": "Jirafa",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Estirar moito o pescozo cara arriba",
+            "es": "Estirar mucho el cuello hacia arriba"
+          },
+          "lamina": "pal_giraffe",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 12.17,
+          "nivel": "prioritaria",
+          "curriculum_order": 162
+        },
+        {
+          "id": "2_3.febreiro.s2.hippo",
+          "en": "Hippo",
+          "gl": "Hipopótamo",
+          "es": "Hipopótamo",
+          "tprAction": {
+            "gl": "Abrir moito a boca",
+            "es": "Abrir mucho la boca"
+          },
+          "category": "noun",
+          "lamina": "pal_hippo",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 16.51,
+          "nivel": "prioritaria",
+          "curriculum_order": 163
+        },
         {
           "id": "3_4.febreiro.s4.parade",
           "en": "Parade",
@@ -503,7 +487,7 @@
           "semantic_field": "everyday_world",
           "importancia": 32.46,
           "nivel": "prioritaria",
-          "curriculum_order": 194
+          "curriculum_order": 164
         },
         {
           "id": "2_3.novembro.s1.stroll",
@@ -521,43 +505,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 48.1,
           "nivel": "prioritaria",
-          "curriculum_order": 195
-        },
-        {
-          "id": "3_4.marzo.s2.shape",
-          "en": "Shape",
-          "gl": "Forma",
-          "es": "Forma",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Facer unha forma co corpo e quedar quietos",
-            "es": "Hacer una forma con el cuerpo y quedarse quietos"
-          },
-          "lamina": "pal_shape",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 60.84,
-          "nivel": "frecuente",
-          "curriculum_order": 196
-        },
-        {
-          "id": "3_4.setembro.s4.pull",
-          "en": "Pull",
-          "gl": "Tirar de",
-          "es": "Tirar de",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Tirar dunha corda imaxinaria cara a un mesmo",
-            "es": "Tirar de una cuerda imaginaria hacia uno mismo"
-          },
-          "lamina": "pal_pull",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 66.05,
-          "nivel": "frecuente",
-          "curriculum_order": 197
+          "curriculum_order": 165
         },
         {
           "id": "4_5.maio.s2.current",
@@ -575,25 +523,7 @@
           "semantic_field": "nature_matter",
           "importancia": 33.66,
           "nivel": "complementaria",
-          "curriculum_order": 198
-        },
-        {
-          "id": "3_4.xaneiro.s3.ride",
-          "en": "Ride",
-          "gl": "Montar",
-          "es": "Montar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Montar nunha bici imaxinaria no sitio",
-            "es": "Montar en una bici imaginaria en el sitio"
-          },
-          "lamina": "pal_ride",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 32.95,
-          "nivel": "complementaria",
-          "curriculum_order": 199
+          "curriculum_order": 166
         },
         {
           "id": "5_6.marzo.s1.continue",
@@ -610,7 +540,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.83,
           "nivel": "complementaria",
-          "curriculum_order": 200
+          "curriculum_order": 167
         }
       ]
     }

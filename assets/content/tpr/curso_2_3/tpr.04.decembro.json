@@ -28,25 +28,61 @@
           "semantic_field": "nature_matter",
           "importancia": 27.94,
           "nivel": "prioritaria",
-          "curriculum_order": 125
+          "curriculum_order": 91
         },
         {
-          "id": "3_4.decembro.s2.silver",
-          "en": "Silver",
-          "gl": "Prateado, prateada",
-          "es": "Plateado, plateada",
-          "category": "adjective",
+          "id": "0_2.abril.s2.rain-boots",
+          "en": "Rain boots",
+          "gl": "Botas de choiva",
+          "es": "Botas de lluvia",
           "tprAction": {
-            "gl": "Sinalar algo prateado que reluza",
-            "es": "Señalar algo plateado que reluzca"
+            "gl": "Bater as botas no chan",
+            "es": "Golpear las botas en el suelo"
           },
-          "lamina": "pal_silver",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 40.73,
-          "nivel": "complementaria",
-          "curriculum_order": 126
+          "category": "noun",
+          "lamina": "pal_rain_boots",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 45.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 92
+        },
+        {
+          "id": "3_4.abril.s4.pond",
+          "en": "Pond",
+          "gl": "Charca",
+          "es": "Estanque",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mirar ao chan coma se nos vísemos reflectidos",
+            "es": "Mirar al suelo como si nos viéramos reflejados"
+          },
+          "lamina": "pal_pond",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 93
+        },
+        {
+          "id": "2_3.decembro.s1.jump-in-c",
+          "en": "Jump in",
+          "gl": "Saltar dentro",
+          "es": "Saltar dentro",
+          "tprAction": {
+            "gl": "Saltar cara adiante",
+            "es": "Saltar hacia delante"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "sensory_contrast",
+          "nivel": "prioritaria",
+          "importancia": 37.83,
+          "curriculum_order": 94,
+          "lamina": "pal_jump_in"
         },
         {
           "id": "3_4.xuno.s3.bumpy",
@@ -64,7 +100,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.48,
           "nivel": "complementaria",
-          "curriculum_order": 127
+          "curriculum_order": 95
         },
         {
           "id": "3_4.febreiro.s1.fluffy",
@@ -82,7 +118,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 19.61,
           "nivel": "complementaria",
-          "curriculum_order": 128
+          "curriculum_order": 96
         }
       ]
     },
@@ -94,22 +130,40 @@
       },
       "palabras": [
         {
-          "id": "3_4.xaneiro.s2.grey",
-          "en": "Grey",
-          "gl": "Gris",
-          "es": "Gris",
-          "category": "adjective",
+          "id": "3_4.xaneiro.s2.cloud",
+          "en": "Cloud",
+          "gl": "Nube",
+          "es": "Nube",
+          "category": "noun",
           "tprAction": {
-            "gl": "Sinalar algo gris na aula",
-            "es": "Señalar algo gris en el aula"
+            "gl": "Facer unha nube grande e mol cos brazos",
+            "es": "Hacer una nube grande y blandita con los brazos"
           },
-          "lamina": "pal_grey",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 42.75,
+          "lamina": "pal_cloud",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 49.4,
           "nivel": "prioritaria",
-          "curriculum_order": 129
+          "curriculum_order": 97
+        },
+        {
+          "id": "3_4.novembro.s1.sky",
+          "en": "Sky",
+          "gl": "Ceo",
+          "es": "Cielo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Sinalar o ceo e mirar cara arriba",
+            "es": "Señalar el cielo y mirar hacia arriba"
+          },
+          "lamina": "pal_sky",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 43.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 98
         },
         {
           "id": "3_4.xaneiro.s2.umbrella",
@@ -126,8 +180,26 @@
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
           "importancia": 27.41,
-          "nivel": "frecuente",
-          "curriculum_order": 130
+          "nivel": "prioritaria",
+          "curriculum_order": 99
+        },
+        {
+          "id": "3_4.xaneiro.s2.grey",
+          "en": "Grey",
+          "gl": "Gris",
+          "es": "Gris",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Sinalar algo gris na aula",
+            "es": "Señalar algo gris en el aula"
+          },
+          "lamina": "pal_grey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 42.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 100
         },
         {
           "id": "2_3.decembro.s2.pour-down",
@@ -146,43 +218,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 33.22,
           "nivel": "complementaria",
-          "curriculum_order": 131
-        },
-        {
-          "id": "3_4.maio.s4.story",
-          "en": "Story",
-          "gl": "Conto",
-          "es": "Cuento",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir un libro imaxinario e mirar o grupo",
-            "es": "Abrir un libro imaginario y mirar al grupo"
-          },
-          "lamina": "pal_story",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 53.13,
-          "nivel": "complementaria",
-          "curriculum_order": 132
-        },
-        {
-          "id": "3_4.setembro.s4.sing",
-          "en": "Sing",
-          "gl": "Cantar",
-          "es": "Cantar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Abrir a boca e cantar un «la, la, la» suave",
-            "es": "Abrir la boca y cantar un «la, la, la» suave"
-          },
-          "lamina": "pal_sing",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 44.44,
-          "nivel": "complementaria",
-          "curriculum_order": 133
+          "curriculum_order": 101
         }
       ]
     },
@@ -194,22 +230,39 @@
       },
       "palabras": [
         {
-          "id": "3_4.xaneiro.s1.gloves",
-          "en": "Gloves",
-          "gl": "Luvas",
-          "es": "Guantes",
-          "category": "noun",
+          "id": "2_3.decembro.s3.cap",
+          "en": "Cap",
+          "gl": "Gorra",
+          "es": "Gorra",
           "tprAction": {
-            "gl": "Meter os dedos un a un nunhas luvas imaxinarias",
-            "es": "Meter los dedos uno a uno en unos guantes imaginarios"
+            "gl": "Poñer a visera",
+            "es": "Ponerse la visera"
           },
-          "lamina": "pal_gloves",
+          "category": "noun",
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 28.97,
-          "nivel": "frecuente",
-          "curriculum_order": 134
+          "nivel": "prioritaria",
+          "importancia": 31.71,
+          "curriculum_order": 102,
+          "lamina": "pal_cap"
+        },
+        {
+          "id": "2_3.decembro.s3.jeans",
+          "en": "Jeans",
+          "gl": "Vaqueiros",
+          "es": "Vaqueros",
+          "tprAction": {
+            "gl": "Tocar as pernas",
+            "es": "Tocarse las piernas"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "nivel": "prioritaria",
+          "importancia": 13.23,
+          "curriculum_order": 103
         },
         {
           "id": "3_4.xaneiro.s1.scarf",
@@ -226,26 +279,44 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "importancia": 26.25,
-          "nivel": "frecuente",
-          "curriculum_order": 135
+          "nivel": "prioritaria",
+          "curriculum_order": 104
         },
         {
-          "id": "2_3.decembro.s3.pull-on",
-          "en": "Wear",
-          "gl": "Levar posto",
-          "es": "Llevar puesto",
+          "id": "2_3.decembro.s3.on",
+          "en": "On",
+          "gl": "Posto",
+          "es": "Puesto",
           "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: levar posto.",
-            "es": "Señala o coge lo que nombras: llevar puesto."
+            "gl": "Poñer algo enriba",
+            "es": "Poner algo encima"
           },
-          "category": "verb",
-          "lamina": "pal_wear",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 39.66,
-          "nivel": "complementaria",
-          "curriculum_order": 136
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "nivel": "prioritaria",
+          "importancia": 87.97,
+          "curriculum_order": 105,
+          "lamina": "pal_on"
+        },
+        {
+          "id": "3_4.xaneiro.s1.gloves",
+          "en": "Gloves",
+          "gl": "Luvas",
+          "es": "Guantes",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Meter os dedos un a un nunhas luvas imaxinarias",
+            "es": "Meter los dedos uno a uno en unos guantes imaginarios"
+          },
+          "lamina": "pal_gloves",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 28.97,
+          "nivel": "frecuente",
+          "curriculum_order": 106
         },
         {
           "id": "4_5.xaneiro.s3.transfer",
@@ -262,7 +333,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.71,
           "nivel": "complementaria",
-          "curriculum_order": 137
+          "curriculum_order": 107
         },
         {
           "id": "3_4.setembro.s4.thirsty",
@@ -280,7 +351,7 @@
           "semantic_field": "food_table",
           "importancia": 23.42,
           "nivel": "complementaria",
-          "curriculum_order": 138
+          "curriculum_order": 108
         }
       ]
     },
@@ -291,6 +362,77 @@
         "es": "Calentito en casa"
       },
       "palabras": [
+        {
+          "id": "2_3.decembro.s4.room",
+          "en": "Room",
+          "gl": "Cuarto",
+          "es": "Habitación",
+          "tprAction": {
+            "gl": "Abrir os brazos",
+            "es": "Abrir los brazos"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 58.65,
+          "curriculum_order": 109
+        },
+        {
+          "id": "3_4.setembro.s1.rug",
+          "en": "Rug",
+          "gl": "Alfombra",
+          "es": "Alfombra",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pousar as dúas mans na alfombra do círculo",
+            "es": "Apoyar las dos manos en la alfombra del círculo"
+          },
+          "lamina": "pal_rug",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 31.26,
+          "nivel": "prioritaria",
+          "curriculum_order": 110
+        },
+        {
+          "id": "2_3.decembro.s4.pajamas",
+          "en": "Pajamas",
+          "gl": "Pixama",
+          "es": "Pijama",
+          "tprAction": {
+            "gl": "Poñer o pixama",
+            "es": "Ponerse el pijama"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 0.0,
+          "curriculum_order": 111,
+          "lamina": "pal_pajamas"
+        },
+        {
+          "id": "2_3.decembro.s4.stay",
+          "en": "Stay",
+          "gl": "Quedar",
+          "es": "Quedarse",
+          "tprAction": {
+            "gl": "Mans abaixo, quietos",
+            "es": "Manos abajo, quietos"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "nivel": "prioritaria",
+          "importancia": 43.97,
+          "curriculum_order": 112,
+          "lamina": "pal_stay"
+        },
         {
           "id": "4_5.maio.s1.record",
           "en": "Record",
@@ -306,7 +448,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.74,
           "nivel": "complementaria",
-          "curriculum_order": 139
+          "curriculum_order": 113
         },
         {
           "id": "0_2.febreiro.s3.seek",
@@ -324,25 +466,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 26.94,
           "nivel": "complementaria",
-          "curriculum_order": 140
-        },
-        {
-          "id": "3_4.novembro.s4.cook",
-          "en": "Cook",
-          "gl": "Cociñar",
-          "es": "Cocinar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Botar ingredientes imaxinarios na pota",
-            "es": "Echar ingredientes imaginarios en la olla"
-          },
-          "lamina": "pal_cook",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 25.82,
-          "nivel": "complementaria",
-          "curriculum_order": 141
+          "curriculum_order": 114
         },
         {
           "id": "0_2.febreiro.s2.bouncy",
@@ -359,7 +483,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 142
+          "curriculum_order": 115
         }
       ]
     }

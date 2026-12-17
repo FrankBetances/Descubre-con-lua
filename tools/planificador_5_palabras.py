@@ -185,10 +185,15 @@ def comprobar() -> list:
         if total == 0:
             fallos.append(f"{cid}: curso sin palabras.")
 
-    if gran_total != 4000:
-        fallos.append(f"Trayecto: {gran_total} huecos, no 4000.")
-    if len(en_distintas) != 3945:
-        fallos.append(f"Trayecto: {len(en_distintas)} palabras inglesas distintas, no 3945.")
+    # O-20261217-7: el currículo 2-6 añade palabras de Cambridge/Oxford y quita
+    # repeticiones; ninguna de las 3945 palabras de antes se puede perder.
+    base = {l.strip() for l in (RAIZ / "tools/curriculo/palabras_base_3945.txt").read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.startswith("#")}
+    perdidas = base - en_distintas
+    if gran_total < 4000:
+        fallos.append(f"Trayecto: {gran_total} huecos, menos de 4000.")
+    if perdidas:
+        fallos.append(f"Trayecto: se han perdido {len(perdidas)} palabras: {sorted(perdidas)[:10]}.")
     return fallos
 
 

@@ -204,14 +204,17 @@ def comprobar() -> int:
         return 1
 
     # 1. Total exacto de huecos (4000) y palabras distintas (3945)
-    if len(palabras_por_id) != 4000:
-        errores.append(f"Total de huecos en JSON = {len(palabras_por_id)}, esperado = 4000")
-    if len(filas_csv) != 4000:
-        errores.append(f"Total de filas en CSV = {len(filas_csv)}, esperado = 4000")
+    # O-20261217-7: el currículo 2-6 añade palabras y quita repeticiones; la regla
+    # de cero pérdida sigue: ninguna de las 3945 palabras de antes puede faltar.
+    if len(palabras_por_id) != len(filas_csv):
+        errores.append(f"Huecos en JSON = {len(palabras_por_id)} != filas en CSV = {len(filas_csv)}")
 
     en_set = {w["en"].strip().lower() for w in palabras_por_id.values()}
-    if len(en_set) != 3945:
-        errores.append(f"Palabras inglesas distintas = {len(en_set)}, esperado = 3945")
+    base = {l.strip() for l in (RAIZ / "tools/curriculo/palabras_base_3945.txt").read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.startswith("#")}
+    perdidas = base - en_set
+    if perdidas:
+        errores.append(f"Se han perdido {len(perdidas)} palabras del banco: {sorted(perdidas)[:10]}")
 
     if set(palabras_por_id.keys()) != set(filas_csv.keys()):
         faltan = set(filas_csv.keys()) - set(palabras_por_id.keys())
@@ -340,7 +343,7 @@ def comprobar() -> int:
         return 1
 
     print(
-        "OK: reordenar_tpr_inplace verificado (4000 huecos, 3945 distintas, "
+        f"OK: reordenar_tpr_inplace verificado ({len(palabras_por_id)} huecos, {len(en_set)} distintas, ninguna de las 3945 perdida, "
         "0 frases/complejas ni >2 palabras en 0-2/2-3, núcleo 0-3 verificado, "
         "5 pilares STEAM por curso, temas/STEAM/audios/láminas intactos)."
     )

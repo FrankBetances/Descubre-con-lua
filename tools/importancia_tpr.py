@@ -446,11 +446,8 @@ def calcular_importancias(tpr_items: list[dict] | None = None) -> dict[str, dict
 def comprobar_contra_csv() -> int:
     tpr_items = cargar_tpr_completo()
     scores = calcular_importancias(tpr_items)
-    if len(tpr_items) != 4000:
-        print(f"FAIL: se esperaban 4000 huecos en TPR y hay {len(tpr_items)}", file=sys.stderr)
-        return 1
-    if len(scores) != 3945:
-        print(f"FAIL: se esperaban 3945 palabras distintas y hay {len(scores)}", file=sys.stderr)
+    if len(scores) < 3945:
+        print(f"FAIL: se esperaban al menos 3945 palabras distintas y hay {len(scores)}", file=sys.stderr)
         return 1
 
     if not CSV_PATH.exists():
@@ -475,8 +472,8 @@ def comprobar_contra_csv() -> int:
             if row["nivel"] not in ("prioritaria", "frecuente", "complementaria"):
                 errores.append(f"{row['id']}: nivel inválido '{row['nivel']}'")
 
-    if vistas != 4000:
-        errores.append(f"CSV tiene {vistas} filas; se esperaban 4000")
+    if vistas != len(tpr_items):
+        errores.append(f"CSV tiene {vistas} filas; las listas tienen {len(tpr_items)} huecos")
 
     if errores:
         for e in errores[:20]:
@@ -485,7 +482,7 @@ def comprobar_contra_csv() -> int:
         return 1
 
     print(
-        f"OK: importancia_tpr verificada en 4000 huecos / 3945 palabras distintas "
+        f"OK: importancia_tpr verificada en {len(tpr_items)} huecos / {len(scores)} palabras distintas "
         f"(coincidencia exacta con {CSV_PATH.name})."
     )
     return 0

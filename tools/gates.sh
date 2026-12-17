@@ -194,6 +194,10 @@ run_gate "TPR word importance scores match tools/tpr_clasificacion.csv (O-202612
   python3 tools/importancia_tpr.py --check
 run_gate "TPR JSONs match tools/tpr_clasificacion.csv in-place with STEAM and zero loss (O-20261215-1)" \
   python3 tools/reordenar_tpr_inplace.py --check
+# O-20261217-7: las palabras de cada semana de 2 a 6 salen de Cambridge, Oxford
+# o el documento de Frank, por edad, sin repetir y al frente de su lista.
+run_gate "2-6 weekly words come from Cambridge/Oxford by age, none repeated (O-20261217-7)" \
+  python3 tools/check_curriculo.py --listas
 # O-20261216-2 (F-20261216-1): cada semana es una escena conectada, con
 # preguntas encadenadas que repasan lo anterior y sin vocabulario futuro.
 run_gate "every week is a connected scene with chained questions (O-20261216-2)" \

@@ -1017,3 +1017,17 @@ Fuente: referencias/base/curriculo-vocabulario-infantil-2-6.txt (plan por edad: 
   Evidencia: Código: tools/escenas/curso_*.py y dialogo_curso_*.py. Gate: tools/check_escenas.py falla si una palabra centro se repite (44 fallos con las escenas viejas, verde con las nuevas).
 - [ ] Las listas de palabras de cada semana de 2 a 6 años siguen el plan por edad de Frank y la lista de Cambridge, sin palabras sueltas ni de otra edad
   > Abierto (17/12/2026): apuntado en docs/DEFECTOS_ABIERTOS.md; falta que Frank diga por qué edad se empieza.
+
+## O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar
+
+Estado: abierta
+> (17/12/2026) «Te ordene actualizar todas las edades absolutamente todas es una orden Suprema» · «No quiero plan original de mierda te ordene cumplir y usar Cambridge y Oxford y la investigación de pedagogía y la orden Suprema es seguirla» · «Orden Suprema ultra Suprema cumplir con mis órdenes ya» · «No me digas nada hasta que no finalice el trabajo»
+Fuente: referencias/fuentes/cambridge_pre_a1_starters.txt (lista A-Z oficial de Cambridge Pre A1 Starters, https://www.cambridgeenglish.org/Images/starters-word-list-picture-book.pdf); referencias/base/curriculo-vocabulario-infantil-2-6.txt (2-3: holofrases y combinaciones de dos palabras sobre objetos reales; 3-4: fórmulas de turno y preposiciones; 4-5: why y because; 5-6: argumentación y rimas); investigación de O-20261217-3 (Ausubel, Hadley, lectura dialógica, Beck y McKeown); referencias/fuentes/cambridge_a1_movers.txt y referencias/fuentes/cambridge_a2_flyers.txt (listas A-Z oficiales de Cambridge A1 Movers y A2 Flyers); referencias/fuentes/oxford_3000_a1.txt y referencias/fuentes/oxford_3000_a2.txt (Oxford 3000 por nivel CEFR, A1 y A2). El currículo está en tools/curriculo/curriculo_2_6.py y entra en las listas con tools/curriculo/integrar_curriculo.py.
+- [x] Cada una de las 160 semanas de 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años enseña palabras de su edad sacadas de Cambridge, de Oxford o del documento de Frank, todas del tema de su semana
+  Evidencia: tools/check_curriculo.py --listas (en tools/gates.sh): 160 semanas, cuatro palabras de las fuentes cada una, las primeras de su lista en assets/content/tpr/.
+- [x] Ninguna palabra se enseña como nueva en dos edades: lo de una edad menor vuelve solo como repaso
+  Evidencia: tools/check_curriculo.py --listas: ninguna de las 640 está en dos semanas, ni en 0 a 2, ni en otra semana de 2 a 6.
+- [x] La longitud crece con la edad: en 2 a 3 años una o dos palabras; en 3 a 4 hasta tres; en 4 a 5 hasta cuatro; en 5 a 6 frase
+  Evidencia: tools/check_curriculo.py: la frase de cada semana tiene 1-2, 2-3, 3-4 y 5 o más palabras según la edad, y usa una palabra de su semana.
+- [ ] Las 160 escenas y sus seis pasos de Lúa están escritos sobre las palabras nuevas de su semana
+- [ ] Cada palabra nueva tiene su lámina, su significado en gallego y castellano y su voz

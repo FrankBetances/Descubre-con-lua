@@ -32077,8 +32077,8 @@
          }
         },
         "mais": {
-         "gl": "«Grande aquí, pequeno alí», semana 9, para quen xa as di: engade «Kick a leaf», «Leaf-covered» e «Pile of leaves», do mesmo experimento, e proba a frase do paso seguinte, «We walk together.».",
-         "es": "«Grande aquí, pequeño allí», semana 9, para quien ya las dice: añade «Kick a leaf», «Leaf-covered» y «Pile of leaves», del mismo experimento, y prueba la frase del paso siguiente, «We walk together.».",
+         "gl": "«Grande aquí, pequeno alí», semana 9, para quen xa as di: engade «Kick a leaf», «Leaf-covered» e «Walk like an elephant», do mesmo experimento, e proba a frase do paso seguinte, «We walk together.».",
+         "es": "«Grande aquí, pequeño allí», semana 9, para quien ya las dice: añade «Kick a leaf», «Leaf-covered» y «Walk like an elephant», del mismo experimento, y prueba la frase del paso siguiente, «We walk together.».",
          "en": "We walk together.",
          "pezas": [
           {
@@ -32102,14 +32102,14 @@
            "lamina": "pal_leaf_covered"
           },
           {
-           "en": "Pile of leaves",
-           "gl": "Monte de follas",
-           "es": "Pila de hojas",
+           "en": "Walk like an elephant",
+           "gl": "Camiñar coma un elefante",
+           "es": "Caminar como un elefante",
            "xesto": {
-            "gl": "Saltar enriba do monte de follas",
-            "es": "Saltar encima de la pila de hojas"
+            "gl": "Camiñar coma un elefante",
+            "es": "Caminar como un elefante"
            },
-           "lamina": "pal_pile_of_leaves"
+           "lamina": "pal_walk_like_an_elephant"
           }
          ],
          "rutinas": {
@@ -32694,8 +32694,8 @@
          }
         },
         "mais": {
-         "gl": "«Grande aquí, pequeno alí», semana 10, para quen xa as di: engade «Kick a leaf», «Leaf-covered» e «Pile of leaves», do mesmo experimento, e proba a frase do paso seguinte, «The leaf is small.».",
-         "es": "«Grande aquí, pequeño allí», semana 10, para quien ya las dice: añade «Kick a leaf», «Leaf-covered» y «Pile of leaves», del mismo experimento, y prueba la frase del paso siguiente, «The leaf is small.».",
+         "gl": "«Grande aquí, pequeno alí», semana 10, para quen xa as di: engade «Kick a leaf», «Leaf-covered» e «Walk like an elephant», do mesmo experimento, e proba a frase do paso seguinte, «The leaf is small.».",
+         "es": "«Grande aquí, pequeño allí», semana 10, para quien ya las dice: añade «Kick a leaf», «Leaf-covered» y «Walk like an elephant», del mismo experimento, y prueba la frase del paso siguiente, «The leaf is small.».",
          "en": "The leaf is small.",
          "pezas": [
           {
@@ -32719,14 +32719,14 @@
            "lamina": "pal_leaf_covered"
           },
           {
-           "en": "Pile of leaves",
-           "gl": "Monte de follas",
-           "es": "Pila de hojas",
+           "en": "Walk like an elephant",
+           "gl": "Camiñar coma un elefante",
+           "es": "Caminar como un elefante",
            "xesto": {
-            "gl": "Saltar enriba do monte de follas",
-            "es": "Saltar encima de la pila de hojas"
+            "gl": "Camiñar coma un elefante",
+            "es": "Caminar como un elefante"
            },
-           "lamina": "pal_pile_of_leaves"
+           "lamina": "pal_walk_like_an_elephant"
           }
          ],
          "rutinas": {
@@ -33118,18 +33118,18 @@
         },
         {
          "tipo": "verb",
-         "en": "Stamp",
+         "en": "Walk like an elephant",
          "que": {
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Pisar forte",
-         "es": "Pisar fuerte",
+         "gl": "Camiñar coma un elefante",
+         "es": "Caminar como un elefante",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: pisar forte.",
-          "es": "Señala o coge lo que nombras: pisar fuerte."
+          "gl": "Camiñar coma un elefante",
+          "es": "Caminar como un elefante"
          },
-         "lamina": "pal_stamp"
+         "lamina": "pal_walk_like_an_elephant"
         }
        ],
        "repasa": [],
@@ -33207,8 +33207,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Kick a leaf», «Stomp around», «Stamp», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Kick a leaf», «Stomp around», «Stamp», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Kick a leaf», «Stomp around», «Walk like an elephant», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Kick a leaf», «Stomp around», «Walk like an elephant», y dilas con su gesto."
          }
         },
         {
@@ -33256,15 +33256,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Rosa e o ourizo que durmía»: nel saen «Kick a leaf», «Stomp around», «Stamp».",
-          "es": "Leed el cuento de la semana, «Rosa y el erizo que dormía»: en él salen «Kick a leaf», «Stomp around», «Stamp»."
+          "gl": "Lede o conto da semana, «Rosa e o ourizo que durmía»: nel saen «Kick a leaf», «Stomp around», «Walk like an elephant».",
+          "es": "Leed el cuento de la semana, «Rosa y el erizo que dormía»: en él salen «Kick a leaf», «Stomp around», «Walk like an elephant»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 11 · «Grande aquí, pequeno alí»: practica o núcleo (Kick a leaf, Stomp around, Stamp) coa frase «The leaf is small.».",
-         "es": "Semana 11 · «Grande aquí, pequeño allí»: practica el núcleo (Kick a leaf, Stomp around, Stamp) con la frase «The leaf is small.».",
+         "gl": "Semana 11 · «Grande aquí, pequeno alí»: practica o núcleo (Kick a leaf, Stomp around, Walk like an elephant) coa frase «The leaf is small.».",
+         "es": "Semana 11 · «Grande aquí, pequeño allí»: practica el núcleo (Kick a leaf, Stomp around, Walk like an elephant) con la frase «The leaf is small.».",
          "en": "The leaf is small.",
          "pezas": [
           {
@@ -33288,14 +33288,14 @@
            "lamina": "pal_stomp_around"
           },
           {
-           "en": "Stamp",
-           "gl": "Pisar forte",
-           "es": "Pisar fuerte",
+           "en": "Walk like an elephant",
+           "gl": "Camiñar coma un elefante",
+           "es": "Caminar como un elefante",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: pisar forte.",
-            "es": "Señala o coge lo que nombras: pisar fuerte."
+            "gl": "Camiñar coma un elefante",
+            "es": "Caminar como un elefante"
            },
-           "lamina": "pal_stamp"
+           "lamina": "pal_walk_like_an_elephant"
           }
          ],
          "rutinas": {
@@ -33356,8 +33356,8 @@
          }
         },
         "mais": {
-         "gl": "«Grande aquí, pequeno alí», semana 11, para quen xa as di: engade «Pile of leaves», «Walk like an elephant» e «Walk lightly», do mesmo experimento, e proba a frase do paso seguinte, «Make a big pile!».",
-         "es": "«Grande aquí, pequeño allí», semana 11, para quien ya las dice: añade «Pile of leaves», «Walk like an elephant» y «Walk lightly», del mismo experimento, y prueba la frase del paso siguiente, «Make a big pile!».",
+         "gl": "«Grande aquí, pequeno alí», semana 11, para quen xa as di: engade «Pile of leaves», «Walk lightly» e «Big steps and little steps», do mesmo experimento, e proba a frase do paso seguinte, «Make a big pile!».",
+         "es": "«Grande aquí, pequeño allí», semana 11, para quien ya las dice: añade «Pile of leaves», «Walk lightly» y «Big steps and little steps», del mismo experimento, y prueba la frase del paso siguiente, «Make a big pile!».",
          "en": "Make a big pile!",
          "pezas": [
           {
@@ -33371,16 +33371,6 @@
            "lamina": "pal_pile_of_leaves"
           },
           {
-           "en": "Walk like an elephant",
-           "gl": "Camiñar coma un elefante",
-           "es": "Caminar como un elefante",
-           "xesto": {
-            "gl": "Camiñar coma un elefante",
-            "es": "Caminar como un elefante"
-           },
-           "lamina": "pal_walk_like_an_elephant"
-          },
-          {
            "en": "Walk lightly",
            "gl": "Camiñar lixeiro",
            "es": "Caminar ligero",
@@ -33389,6 +33379,16 @@
             "es": "Caminar de puntillas"
            },
            "lamina": "pal_walk_lightly"
+          },
+          {
+           "en": "Big steps and little steps",
+           "gl": "Pasos grandes e pequenos",
+           "es": "Pasos grandes y pequeños",
+           "xesto": {
+            "gl": "Alternar pasos longos e curtos",
+            "es": "Alternar pasos largos y cortos"
+           },
+           "lamina": "pal_big_steps_and_little_steps"
           }
          ],
          "rutinas": {
@@ -33449,19 +33449,19 @@
          }
         },
         "apoio": {
-         "gl": "«Grande aquí, pequeno alí», semana 11, con calma: só «Stamp», co seu xesto, xunto a «Friends in a circle», que xa coñece.",
-         "es": "«Grande aquí, pequeño allí», semana 11, con calma: solo «Stamp», con su gesto, junto a «Friends in a circle», que ya conoce.",
-         "en": "Stamp",
+         "gl": "«Grande aquí, pequeno alí», semana 11, con calma: só «Stomp around», co seu xesto, xunto a «Friends in a circle», que xa coñece.",
+         "es": "«Grande aquí, pequeño allí», semana 11, con calma: solo «Stomp around», con su gesto, junto a «Friends in a circle», que ya conoce.",
+         "en": "Stomp around",
          "pezas": [
           {
-           "en": "Stamp",
-           "gl": "Pisar forte",
-           "es": "Pisar fuerte",
+           "en": "Stomp around",
+           "gl": "Pisar forte arredor",
+           "es": "Pisar fuerte alrededor",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: pisar forte.",
-            "es": "Señala o coge lo que nombras: pisar fuerte."
+            "gl": "Pisar forte dando unha volta",
+            "es": "Pisar fuerte dando una vuelta"
            },
-           "lamina": "pal_stamp"
+           "lamina": "pal_stomp_around"
           },
           {
            "en": "Friends in a circle",
@@ -33476,54 +33476,54 @@
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stamp\", mentres botas a auga.",
-           "es": "En el baño (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stamp\", mientras echas el agua.",
-           "en": "Stamp",
+           "gl": "No baño (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stomp around\", mentres botas a auga.",
+           "es": "En el baño (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stomp around\", mientras echas el agua.",
+           "en": "Stomp around",
            "xesto": {
             "gl": "Chutar unha folla seca",
             "es": "Chutar una hoja seca"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stamp\", ao sentar á mesa.",
-           "es": "En la comida (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stamp\", al sentar a la mesa.",
-           "en": "Stamp",
+           "gl": "Na comida (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stomp around\", ao sentar á mesa.",
+           "es": "En la comida (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stomp around\", al sentar a la mesa.",
+           "en": "Stomp around",
            "xesto": {
             "gl": "Chutar unha folla seca",
             "es": "Chutar una hoja seca"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stamp\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stamp\", mirando por la ventana en la silla.",
-           "en": "Stamp",
+           "gl": "No coche (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stomp around\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stomp around\", mirando por la ventana en la silla.",
+           "en": "Stomp around",
            "xesto": {
             "gl": "Chutar unha folla seca",
             "es": "Chutar una hoja seca"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stamp\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stamp\", mientras ponemos la ropa.",
-           "en": "Stamp",
+           "gl": "Ao vestirse (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stomp around\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stomp around\", mientras ponemos la ropa.",
+           "en": "Stomp around",
            "xesto": {
             "gl": "Chutar unha folla seca",
             "es": "Chutar una hoja seca"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stamp\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stamp\", con voz suave antes del cuento.",
-           "en": "Stamp",
+           "gl": "Antes de durmir (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stomp around\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stomp around\", con voz suave antes del cuento.",
+           "en": "Stomp around",
            "xesto": {
             "gl": "Chutar unha folla seca",
             "es": "Chutar una hoja seca"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stamp\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stamp\", al aire libre con su gesto.",
-           "en": "Stamp",
+           "gl": "No parque (sem. 11 · «Grande aquí, pequeno alí» · apoio): \"Stomp around\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 11 · «Grande aquí, pequeño allí» · apoyo): \"Stomp around\", al aire libre con su gesto.",
+           "en": "Stomp around",
            "xesto": {
             "gl": "Chutar unha folla seca",
             "es": "Chutar una hoja seca"
@@ -33645,18 +33645,18 @@
         },
         {
          "tipo": "verb",
-         "en": "Stamp",
+         "en": "Walk like an elephant",
          "que": {
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Pisar forte",
-         "es": "Pisar fuerte",
+         "gl": "Camiñar coma un elefante",
+         "es": "Caminar como un elefante",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: pisar forte.",
-          "es": "Señala o coge lo que nombras: pisar fuerte."
+          "gl": "Camiñar coma un elefante",
+          "es": "Caminar como un elefante"
          },
-         "lamina": "pal_stamp"
+         "lamina": "pal_walk_like_an_elephant"
         }
        ],
        "reto": {
@@ -33844,14 +33844,14 @@
            "lamina": "pal_stomp_around"
           },
           {
-           "en": "Stamp",
-           "gl": "Pisar forte",
-           "es": "Pisar fuerte",
+           "en": "Walk like an elephant",
+           "gl": "Camiñar coma un elefante",
+           "es": "Caminar como un elefante",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: pisar forte.",
-            "es": "Señala o coge lo que nombras: pisar fuerte."
+            "gl": "Camiñar coma un elefante",
+            "es": "Caminar como un elefante"
            },
-           "lamina": "pal_stamp"
+           "lamina": "pal_walk_like_an_elephant"
           }
          ],
          "rutinas": {
@@ -33912,8 +33912,8 @@
          }
         },
         "mais": {
-         "gl": "«Grande aquí, pequeno alí», semana 12, para quen xa as di: engade «Leaf-covered», «Pile of leaves» e «Walk like an elephant», do mesmo experimento, e proba a frase do paso seguinte, «Drop the nut!».",
-         "es": "«Grande aquí, pequeño allí», semana 12, para quien ya las dice: añade «Leaf-covered», «Pile of leaves» y «Walk like an elephant», del mismo experimento, y prueba la frase del paso siguiente, «Drop the nut!».",
+         "gl": "«Grande aquí, pequeno alí», semana 12, para quen xa as di: engade «Leaf-covered», «Pile of leaves» e «Walk lightly», do mesmo experimento, e proba a frase do paso seguinte, «Drop the nut!».",
+         "es": "«Grande aquí, pequeño allí», semana 12, para quien ya las dice: añade «Leaf-covered», «Pile of leaves» y «Walk lightly», del mismo experimento, y prueba la frase del paso siguiente, «Drop the nut!».",
          "en": "Drop the nut!",
          "pezas": [
           {
@@ -33937,14 +33937,14 @@
            "lamina": "pal_pile_of_leaves"
           },
           {
-           "en": "Walk like an elephant",
-           "gl": "Camiñar coma un elefante",
-           "es": "Caminar como un elefante",
+           "en": "Walk lightly",
+           "gl": "Camiñar lixeiro",
+           "es": "Caminar ligero",
            "xesto": {
-            "gl": "Camiñar coma un elefante",
-            "es": "Caminar como un elefante"
+            "gl": "Camiñar de puntas",
+            "es": "Caminar de puntillas"
            },
-           "lamina": "pal_walk_like_an_elephant"
+           "lamina": "pal_walk_lightly"
           }
          ],
          "rutinas": {
@@ -34303,18 +34303,18 @@
         },
         {
          "tipo": "verb",
-         "en": "Stamp",
+         "en": "Walk like an elephant",
          "que": {
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Pisar forte",
-         "es": "Pisar fuerte",
+         "gl": "Camiñar coma un elefante",
+         "es": "Caminar como un elefante",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: pisar forte.",
-          "es": "Señala o coge lo que nombras: pisar fuerte."
+          "gl": "Camiñar coma un elefante",
+          "es": "Caminar como un elefante"
          },
-         "lamina": "pal_stamp"
+         "lamina": "pal_walk_like_an_elephant"
         }
        ],
        "novas": [
@@ -35492,18 +35492,18 @@
         },
         {
          "tipo": "verb",
-         "en": "Stamp",
+         "en": "Walk like an elephant",
          "que": {
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Pisar forte",
-         "es": "Pisar fuerte",
+         "gl": "Camiñar coma un elefante",
+         "es": "Caminar como un elefante",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: pisar forte.",
-          "es": "Señala o coge lo que nombras: pisar fuerte."
+          "gl": "Camiñar coma un elefante",
+          "es": "Caminar como un elefante"
          },
-         "lamina": "pal_stamp"
+         "lamina": "pal_walk_like_an_elephant"
         },
         {
          "tipo": "orde",
@@ -38093,18 +38093,18 @@
         },
         {
          "tipo": "verb",
-         "en": "Stamp",
+         "en": "Walk like an elephant",
          "que": {
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Pisar forte",
-         "es": "Pisar fuerte",
+         "gl": "Camiñar coma un elefante",
+         "es": "Caminar como un elefante",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: pisar forte.",
-          "es": "Señala o coge lo que nombras: pisar fuerte."
+          "gl": "Camiñar coma un elefante",
+          "es": "Caminar como un elefante"
          },
-         "lamina": "pal_stamp"
+         "lamina": "pal_walk_like_an_elephant"
         },
         {
          "tipo": "phrase",
@@ -43340,18 +43340,18 @@
         },
         {
          "tipo": "verb",
-         "en": "Stamp",
+         "en": "Walk like an elephant",
          "que": {
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Pisar forte",
-         "es": "Pisar fuerte",
+         "gl": "Camiñar coma un elefante",
+         "es": "Caminar como un elefante",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: pisar forte.",
-          "es": "Señala o coge lo que nombras: pisar fuerte."
+          "gl": "Camiñar coma un elefante",
+          "es": "Caminar como un elefante"
          },
-         "lamina": "pal_stamp"
+         "lamina": "pal_walk_like_an_elephant"
         },
         {
          "tipo": "complex",
@@ -53383,11 +53383,11 @@
          "lamina": "pal_sit"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "block",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "bloque",
          "es": "bloque",
@@ -53855,11 +53855,11 @@
          "lamina": "pal_sit"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "block",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "bloque",
          "es": "bloque",
@@ -54370,11 +54370,11 @@
          "lamina": "pal_sit"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "block",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "bloque",
          "es": "bloque",
@@ -55527,11 +55527,11 @@
          "lamina": "pal_sit"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "block",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "bloque",
          "es": "bloque",
@@ -55652,11 +55652,11 @@
          "lamina": "pal_turn_around"
         },
         {
-         "tipo": "palabra",
+         "tipo": "verb",
          "en": "fall",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
          "gl": "caer",
          "es": "caer",
@@ -56176,11 +56176,11 @@
          "lamina": "pal_turn_around"
         },
         {
-         "tipo": "palabra",
+         "tipo": "verb",
          "en": "fall",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
          "gl": "caer",
          "es": "caer",
@@ -56772,11 +56772,11 @@
          "lamina": "pal_turn_around"
         },
         {
-         "tipo": "palabra",
+         "tipo": "verb",
          "en": "fall",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
          "gl": "caer",
          "es": "caer",
@@ -58020,11 +58020,11 @@
          "lamina": "pal_sit"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "block",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "bloque",
          "es": "bloque",
@@ -58076,11 +58076,11 @@
          "lamina": "pal_turn_around"
         },
         {
-         "tipo": "palabra",
+         "tipo": "verb",
          "en": "fall",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
          "gl": "caer",
          "es": "caer",
@@ -60681,11 +60681,11 @@
          "lamina": "pal_turn_around"
         },
         {
-         "tipo": "palabra",
+         "tipo": "verb",
          "en": "fall",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
          "gl": "caer",
          "es": "caer",
@@ -63396,11 +63396,11 @@
          "lamina": "pal_sit"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "block",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "bloque",
          "es": "bloque",
@@ -66317,11 +66317,11 @@
          "lamina": "pal_turn_around"
         },
         {
-         "tipo": "palabra",
+         "tipo": "verb",
          "en": "fall",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
          "gl": "caer",
          "es": "caer",
@@ -68468,11 +68468,11 @@
        ],
        "novas": [
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "fork",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "garfo",
          "es": "tenedor",
@@ -68603,8 +68603,8 @@
          "es": "Di el comienzo, «f…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
         },
         "mans": {
-         "gl": "Sinala ou colle o que nomeas: garfo.",
-         "es": "Señala o coge lo que nombras: tenedor."
+         "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
+         "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
         },
         "esperaSegundos": 5,
         "nonPedir": {
@@ -69273,11 +69273,11 @@
          "lamina": "pal_what_do_you_want"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "fork",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "garfo",
          "es": "tenedor",
@@ -69301,11 +69301,11 @@
          "lamina": "pal_seed"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "juice",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "zume",
          "es": "zumo",
@@ -69900,11 +69900,11 @@
          "lamina": "pal_pal_spoon"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "fork",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "garfo",
          "es": "tenedor",
@@ -69926,11 +69926,11 @@
          "lamina": "pal_seed"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "juice",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "zume",
          "es": "zumo",
@@ -70223,8 +70223,8 @@
          }
         },
         "mais": {
-         "gl": "«Un prato para cada un», semana 26, para quen xa as di: engade «Circle», «Square» e «Triangle», deste mes, e proba a frase do paso seguinte, «The spoons sit on table.».",
-         "es": "«Un plato para cada uno», semana 26, para quien ya las dice: añade «Circle», «Square» y «Triangle», de este mes, y prueba la frase del paso siguiente, «The spoons sit on table.».",
+         "gl": "«Un prato para cada un», semana 26, para quen xa as di: engade «Circle», «Triangle» e «Shape», deste mes, e proba a frase do paso seguinte, «The spoons sit on table.».",
+         "es": "«Un plato para cada uno», semana 26, para quien ya las dice: añade «Circle», «Triangle» y «Shape», de este mes, y prueba la frase del paso siguiente, «The spoons sit on table.».",
          "en": "The spoons sit on table.",
          "pezas": [
           {
@@ -70238,16 +70238,6 @@
            "lamina": "pal_circle"
           },
           {
-           "en": "Square",
-           "gl": "Cadrado",
-           "es": "Cuadrado",
-           "xesto": {
-            "gl": "Debuxar catro lados iguais no aire",
-            "es": "Dibujar cuatro lados iguales en el aire"
-           },
-           "lamina": "pal_square"
-          },
-          {
            "en": "Triangle",
            "gl": "Triángulo",
            "es": "Triángulo",
@@ -70256,6 +70246,16 @@
             "es": "Juntar pulgares e índices en forma de triángulo"
            },
            "lamina": "pal_triangle"
+          },
+          {
+           "en": "Shape",
+           "gl": "Forma",
+           "es": "Forma",
+           "xesto": {
+            "gl": "Facer unha forma co corpo e quedar quietos",
+            "es": "Hacer una forma con el cuerpo y quedarse quietos"
+           },
+           "lamina": "pal_shape"
           }
          ],
          "rutinas": {
@@ -70617,11 +70617,11 @@
          "lamina": "pal_seed"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "juice",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "zume",
          "es": "zumo",
@@ -71225,11 +71225,11 @@
          "lamina": "pal_here_you_go"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "fork",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "garfo",
          "es": "tenedor",
@@ -71947,11 +71947,11 @@
          "lamina": "pal_seed"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "juice",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "zume",
          "es": "zumo",
@@ -73977,11 +73977,11 @@
          "lamina": "pal_put_it_under_the_bridge"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "fork",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "garfo",
          "es": "tenedor",
@@ -74310,8 +74310,8 @@
          }
         },
         "mais": {
-         "gl": "«Verter amodo», semana 32, para quen xa as di: engade «Watering can», «Grass» e «Nest», deste mes, e proba a frase do paso seguinte, «Tap the glass gently now!».",
-         "es": "«Verter despacio», semana 32, para quien ya las dice: añade «Watering can», «Grass» y «Nest», de este mes, y prueba la frase del paso siguiente, «Tap the glass gently now!».",
+         "gl": "«Verter amodo», semana 32, para quen xa as di: engade «Watering can», «Stone» e «Pond», deste mes, e proba a frase do paso seguinte, «Tap the glass gently now!».",
+         "es": "«Verter despacio», semana 32, para quien ya las dice: añade «Watering can», «Stone» y «Pond», de este mes, y prueba la frase del paso siguiente, «Tap the glass gently now!».",
          "en": "Tap the glass gently now!",
          "pezas": [
           {
@@ -74325,24 +74325,24 @@
            "lamina": "pal_watering_can"
           },
           {
-           "en": "Grass",
-           "gl": "Herba",
-           "es": "Hierba",
+           "en": "Stone",
+           "gl": "Pedra",
+           "es": "Piedra",
            "xesto": {
-            "gl": "Pasar as mans polo chan coma se acariñasemos herba",
-            "es": "Pasar las manos por el suelo como si acariciáramos hierba"
+            "gl": "Coller unha pedra imaxinaria e pousala amodo",
+            "es": "Coger una piedra imaginaria y dejarla despacio"
            },
-           "lamina": "pal_grass"
+           "lamina": "vigo_nat_118"
           },
           {
-           "en": "Nest",
-           "gl": "Niño",
-           "es": "Nido",
+           "en": "Pond",
+           "gl": "Charca",
+           "es": "Estanque",
            "xesto": {
-            "gl": "Facer un niño coas mans en forma de cunca",
-            "es": "Hacer un nido con las manos en forma de cuenco"
+            "gl": "Mirar ao chan coma se nos vísemos reflectidos",
+            "es": "Mirar al suelo como si nos viéramos reflejados"
            },
-           "lamina": "pal_nest"
+           "lamina": "pal_pond"
           }
          ],
          "rutinas": {
@@ -74683,11 +74683,11 @@
          "lamina": "pal_seed"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "juice",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "zume",
          "es": "zumo",
@@ -79395,11 +79395,11 @@
        },
        "xaSabe": [
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "fork",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "garfo",
          "es": "tenedor",
@@ -80284,11 +80284,11 @@
          "lamina": "pal_seed"
         },
         {
-         "tipo": "palabra",
+         "tipo": "noun",
          "en": "juice",
          "que": {
-          "gl": "Palabra nova",
-          "es": "Palabra nueva"
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
          },
          "gl": "zume",
          "es": "zumo",
@@ -81546,21 +81546,6 @@
           "es": "Dejar caer la cabeza despacio hacia un lado"
          },
          "lamina": "pal_sleepy"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Tired",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Canso",
-         "es": "Cansado",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: canso.",
-          "es": "Señala o coge lo que nombras: cansado."
-         },
-         "lamina": "pal_tired"
         }
        ],
        "repasa": [],
@@ -81638,8 +81623,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «School», «Heavy bag», «Sleepy», «Tired», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «School», «Heavy bag», «Sleepy», «Tired», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «School», «Heavy bag», «Sleepy», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «School», «Heavy bag», «Sleepy», y dilas con su gesto."
          }
         },
         {
@@ -81727,16 +81712,6 @@
             "es": "Dejar caer la cabeza despacio hacia un lado"
            },
            "lamina": "pal_sleepy"
-          },
-          {
-           "en": "Tired",
-           "gl": "Canso",
-           "es": "Cansado",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: canso.",
-            "es": "Señala o coge lo que nombras: cansado."
-           },
-           "lamina": "pal_tired"
           }
          ],
          "rutinas": {
@@ -82133,21 +82108,6 @@
           "es": "Dejar caer la cabeza despacio hacia un lado"
          },
          "lamina": "pal_sleepy"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Tired",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Canso",
-         "es": "Cansado",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: canso.",
-          "es": "Señala o coge lo que nombras: cansado."
-         },
-         "lamina": "pal_tired"
         }
        ],
        "novas": [
@@ -82241,8 +82201,8 @@
          "es": "Camina como un oso con sueño"
         },
         "queFacer": {
-         "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Walk like a sleepy bear» e, despois, «Tired».",
-         "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Walk like a sleepy bear» y, después, «Tired»."
+         "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Walk like a sleepy bear» e, despois, «Sleepy».",
+         "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Walk like a sleepy bear» y, después, «Sleepy»."
         },
         "mans": {
          "gl": "Camiñar con pasos lentos e balanceo de ombros imitando levar unha mochila moi pesada.",
@@ -82725,21 +82685,6 @@
          "lamina": "pal_sleepy"
         },
         {
-         "tipo": "adjective",
-         "en": "Tired",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Canso",
-         "es": "Cansado",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: canso.",
-          "es": "Señala o coge lo que nombras: cansado."
-         },
-         "lamina": "pal_tired"
-        },
-        {
          "tipo": "orde",
          "en": "Walk like a sleepy bear",
          "que": {
@@ -82881,8 +82826,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti a palabra nova, «Put your feet into the boots.», e repasa «School», «Heavy bag», «Sleepy», «Tired» co seu xesto.",
-          "es": "Escucha tú la palabra nueva, «Put your feet into the boots.», y repasa «School», «Heavy bag», «Sleepy», «Tired» con su gesto."
+          "gl": "Escoita ti a palabra nova, «Put your feet into the boots.», e repasa «School», «Heavy bag», «Sleepy», «Walk like a sleepy bear» co seu xesto.",
+          "es": "Escucha tú la palabra nueva, «Put your feet into the boots.», y repasa «School», «Heavy bag», «Sleepy», «Walk like a sleepy bear» con su gesto."
          }
         },
         {
@@ -83975,21 +83920,6 @@
          "lamina": "pal_sleepy"
         },
         {
-         "tipo": "adjective",
-         "en": "Tired",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Canso",
-         "es": "Cansado",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: canso.",
-          "es": "Señala o coge lo que nombras: cansado."
-         },
-         "lamina": "pal_tired"
-        },
-        {
          "tipo": "estructura",
          "en": "Put your feet into the boots.",
          "que": {
@@ -84068,21 +83998,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Furry",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Peludo",
-         "es": "Peludo",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: peludo.",
-          "es": "Señala o coge lo que nombras: peludo."
-         },
-         "lamina": "pal_furry"
-        },
-        {
-         "tipo": "adjective",
          "en": "Quick",
          "que": {
           "gl": "Adxectivo: como é",
@@ -84095,21 +84010,6 @@
           "es": "Señala o coge lo que nombras: rápido."
          },
          "lamina": "pal_quick"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Awake",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Esperto",
-         "es": "Despierto",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: esperto.",
-          "es": "Señala o coge lo que nombras: despierto."
-         },
-         "lamina": "pal_awake"
         },
         {
          "tipo": "palabra",
@@ -84209,8 +84109,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Hide», «Furry», «Quick», «Awake», «hurt», «Where does it hurt?», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Hide», «Furry», «Quick», «Awake», «hurt», «Where does it hurt?», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Hide», «Quick», «hurt», «Where does it hurt?», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Hide», «Quick», «hurt», «Where does it hurt?», y dilas con su gesto."
          }
         },
         {
@@ -84258,15 +84158,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Martín, o raposiño astuto»: nel saen «Hide», «Furry», «Quick».",
-          "es": "Leed el cuento de la semana, «Martín, el zorrito astuto»: en él salen «Hide», «Furry», «Quick»."
+          "gl": "Lede o conto da semana, «Martín, o raposiño astuto»: nel saen «Hide», «Quick», «Where does it hurt?».",
+          "es": "Leed el cuento de la semana, «Martín, el zorrito astuto»: en él salen «Hide», «Quick», «Where does it hurt?»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 6 · «Escoitar o corazón»: practica o núcleo (Hide, Furry, Quick) coa frase «Listen to my chest quietly.».",
-         "es": "Semana 6 · «Escuchar el corazón»: practica el núcleo (Hide, Furry, Quick) con la frase «Listen to my chest quietly.».",
+         "gl": "Semana 6 · «Escoitar o corazón»: practica o núcleo (Hide, Quick, hurt) coa frase «Listen to my chest quietly.».",
+         "es": "Semana 6 · «Escuchar el corazón»: practica el núcleo (Hide, Quick, hurt) con la frase «Listen to my chest quietly.».",
          "en": "Listen to my chest quietly.",
          "pezas": [
           {
@@ -84280,16 +84180,6 @@
            "lamina": "pal_hide"
           },
           {
-           "en": "Furry",
-           "gl": "Peludo",
-           "es": "Peludo",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: peludo.",
-            "es": "Señala o coge lo que nombras: peludo."
-           },
-           "lamina": "pal_furry"
-          },
-          {
            "en": "Quick",
            "gl": "Rápido",
            "es": "Rápido",
@@ -84298,16 +84188,6 @@
             "es": "Señala o coge lo que nombras: rápido."
            },
            "lamina": "pal_quick"
-          },
-          {
-           "en": "Awake",
-           "gl": "Esperto",
-           "es": "Despierto",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: esperto.",
-            "es": "Señala o coge lo que nombras: despierto."
-           },
-           "lamina": "pal_awake"
           },
           {
            "en": "hurt",
@@ -84719,21 +84599,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Furry",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Peludo",
-         "es": "Peludo",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: peludo.",
-          "es": "Señala o coge lo que nombras: peludo."
-         },
-         "lamina": "pal_furry"
-        },
-        {
-         "tipo": "adjective",
          "en": "Quick",
          "que": {
           "gl": "Adxectivo: como é",
@@ -84746,21 +84611,6 @@
           "es": "Señala o coge lo que nombras: rápido."
          },
          "lamina": "pal_quick"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Awake",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Esperto",
-         "es": "Despierto",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: esperto.",
-          "es": "Señala o coge lo que nombras: despierto."
-         },
-         "lamina": "pal_awake"
         },
         {
          "tipo": "palabra",
@@ -85330,21 +85180,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Furry",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Peludo",
-         "es": "Peludo",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: peludo.",
-          "es": "Señala o coge lo que nombras: peludo."
-         },
-         "lamina": "pal_furry"
-        },
-        {
-         "tipo": "adjective",
          "en": "Quick",
          "que": {
           "gl": "Adxectivo: como é",
@@ -85357,21 +85192,6 @@
           "es": "Señala o coge lo que nombras: rápido."
          },
          "lamina": "pal_quick"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Awake",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Esperto",
-         "es": "Despierto",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: esperto.",
-          "es": "Señala o coge lo que nombras: despierto."
-         },
-         "lamina": "pal_awake"
         },
         {
          "tipo": "palabra",
@@ -85526,8 +85346,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti a palabra nova, «The dog is behind the tree.», e repasa «Hide», «Furry», «Quick», «Awake» co seu xesto.",
-          "es": "Escucha tú la palabra nueva, «The dog is behind the tree.», y repasa «Hide», «Furry», «Quick», «Awake» con su gesto."
+          "gl": "Escoita ti a palabra nova, «The dog is behind the tree.», e repasa «Hide», «Quick», «hurt», «Where does it hurt?» co seu xesto.",
+          "es": "Escucha tú la palabra nueva, «The dog is behind the tree.», y repasa «Hide», «Quick», «hurt», «Where does it hurt?» con su gesto."
          }
         },
         {
@@ -86656,21 +86476,6 @@
          "lamina": "pal_sleepy"
         },
         {
-         "tipo": "adjective",
-         "en": "Tired",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Canso",
-         "es": "Cansado",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: canso.",
-          "es": "Señala o coge lo que nombras: cansado."
-         },
-         "lamina": "pal_tired"
-        },
-        {
          "tipo": "verb",
          "en": "Hide",
          "que": {
@@ -86687,21 +86492,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Furry",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Peludo",
-         "es": "Peludo",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: peludo.",
-          "es": "Señala o coge lo que nombras: peludo."
-         },
-         "lamina": "pal_furry"
-        },
-        {
-         "tipo": "adjective",
          "en": "Quick",
          "que": {
           "gl": "Adxectivo: como é",
@@ -86714,21 +86504,6 @@
           "es": "Señala o coge lo que nombras: rápido."
          },
          "lamina": "pal_quick"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Awake",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Esperto",
-         "es": "Despierto",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: esperto.",
-          "es": "Señala o coge lo que nombras: despierto."
-         },
-         "lamina": "pal_awake"
         },
         {
          "tipo": "palabra",
@@ -89504,21 +89279,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Furry",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Peludo",
-         "es": "Peludo",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: peludo.",
-          "es": "Señala o coge lo que nombras: peludo."
-         },
-         "lamina": "pal_furry"
-        },
-        {
-         "tipo": "adjective",
          "en": "Quick",
          "que": {
           "gl": "Adxectivo: como é",
@@ -89531,21 +89291,6 @@
           "es": "Señala o coge lo que nombras: rápido."
          },
          "lamina": "pal_quick"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Awake",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Esperto",
-         "es": "Despierto",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: esperto.",
-          "es": "Señala o coge lo que nombras: despierto."
-         },
-         "lamina": "pal_awake"
         },
         {
          "tipo": "palabra",
@@ -92491,21 +92236,6 @@
          "lamina": "pal_sleepy"
         },
         {
-         "tipo": "adjective",
-         "en": "Tired",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Canso",
-         "es": "Cansado",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: canso.",
-          "es": "Señala o coge lo que nombras: cansado."
-         },
-         "lamina": "pal_tired"
-        },
-        {
          "tipo": "verb",
          "en": "Curl into a ball",
          "que": {
@@ -95346,21 +95076,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Furry",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Peludo",
-         "es": "Peludo",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: peludo.",
-          "es": "Señala o coge lo que nombras: peludo."
-         },
-         "lamina": "pal_furry"
-        },
-        {
-         "tipo": "adjective",
          "en": "Quick",
          "que": {
           "gl": "Adxectivo: como é",
@@ -95373,21 +95088,6 @@
           "es": "Señala o coge lo que nombras: rápido."
          },
          "lamina": "pal_quick"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Awake",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Esperto",
-         "es": "Despierto",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: esperto.",
-          "es": "Señala o coge lo que nombras: despierto."
-         },
-         "lamina": "pal_awake"
         },
         {
          "tipo": "palabra",
@@ -95575,34 +95275,34 @@
          "lamina": "pal_peek"
         },
         {
-         "tipo": "adjective",
-         "en": "Dark",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Escuro",
-         "es": "Oscuro",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escuro.",
-          "es": "Señala o coge lo que nombras: oscuro."
-         },
-         "lamina": "pal_dark"
-        },
-        {
          "tipo": "noun",
-         "en": "King",
+         "en": "Princess",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Rei",
-         "es": "Rey",
+         "gl": "Princesa",
+         "es": "Princesa",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rei.",
-          "es": "Señala o coge lo que nombras: rey."
+          "gl": "Facer unha reverencia elegante",
+          "es": "Hacer una reverencia elegante"
          },
-         "lamina": "pal_king"
+         "lamina": "pal_princess"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pirate",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pirata",
+         "es": "Pirata",
+         "xesto": {
+          "gl": "Tapar un ollo coa man",
+          "es": "Taparse un ojo con la mano"
+         },
+         "lamina": "pal_pirate"
         }
        ],
        "repasa": [],
@@ -95680,8 +95380,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Peek», «Dark», «King», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Peek», «Dark», «King», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Peek», «Princess», «Pirate», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Peek», «Princess», «Pirate», y dilas con su gesto."
          }
         },
         {
@@ -95729,15 +95429,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Martiño, a fada valente»: nel saen «Peek», «Dark», «King».",
-          "es": "Leed el cuento de la semana, «Martiño, el hada valiente»: en él salen «Peek», «Dark», «King»."
+          "gl": "Lede o conto da semana, «Martiño, a fada valente»: nel saen «Peek», «Princess», «Pirate».",
+          "es": "Leed el cuento de la semana, «Martiño, el hada valiente»: en él salen «Peek», «Princess», «Pirate»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 22 · «Facemos lama»: practica o núcleo (Peek, Dark, King) coa frase «Wear boots, keep them clean.».",
-         "es": "Semana 22 · «Hacemos barro»: practica el núcleo (Peek, Dark, King) con la frase «Wear boots, keep them clean.».",
+         "gl": "Semana 22 · «Facemos lama»: practica o núcleo (Peek, Princess, Pirate) coa frase «Wear boots, keep them clean.».",
+         "es": "Semana 22 · «Hacemos barro»: practica el núcleo (Peek, Princess, Pirate) con la frase «Wear boots, keep them clean.».",
          "en": "Wear boots, keep them clean.",
          "pezas": [
           {
@@ -95751,24 +95451,24 @@
            "lamina": "pal_peek"
           },
           {
-           "en": "Dark",
-           "gl": "Escuro",
-           "es": "Oscuro",
+           "en": "Princess",
+           "gl": "Princesa",
+           "es": "Princesa",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: escuro.",
-            "es": "Señala o coge lo que nombras: oscuro."
+            "gl": "Facer unha reverencia elegante",
+            "es": "Hacer una reverencia elegante"
            },
-           "lamina": "pal_dark"
+           "lamina": "pal_princess"
           },
           {
-           "en": "King",
-           "gl": "Rei",
-           "es": "Rey",
+           "en": "Pirate",
+           "gl": "Pirata",
+           "es": "Pirata",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rei.",
-            "es": "Señala o coge lo que nombras: rey."
+            "gl": "Tapar un ollo coa man",
+            "es": "Taparse un ojo con la mano"
            },
-           "lamina": "pal_king"
+           "lamina": "pal_pirate"
           }
          ],
          "rutinas": {
@@ -95829,8 +95529,8 @@
          }
         },
         "mais": {
-         "gl": "«Facemos lama», semana 22, para quen xa as di: engade «Look behind you!», «Princess» e «Pirate», deste mes, e proba a frase do paso seguinte, «Wash muddy boots with me.».",
-         "es": "«Hacemos barro», semana 22, para quien ya las dice: añade «Look behind you!», «Princess» y «Pirate», de este mes, y prueba la frase del paso siguiente, «Wash muddy boots with me.».",
+         "gl": "«Facemos lama», semana 22, para quen xa as di: engade «Look behind you!», «Robot» e «Fairy», deste mes, e proba a frase do paso seguinte, «Wash muddy boots with me.».",
+         "es": "«Hacemos barro», semana 22, para quien ya las dice: añade «Look behind you!», «Robot» y «Fairy», de este mes, y prueba la frase del paso siguiente, «Wash muddy boots with me.».",
          "en": "Wash muddy boots with me.",
          "pezas": [
           {
@@ -95844,24 +95544,24 @@
            "lamina": "pal_look_behind_you"
           },
           {
-           "en": "Princess",
-           "gl": "Princesa",
-           "es": "Princesa",
+           "en": "Robot",
+           "gl": "Robot",
+           "es": "Robot",
            "xesto": {
-            "gl": "Facer unha reverencia elegante",
-            "es": "Hacer una reverencia elegante"
+            "gl": "Moverse con movementos ríxidos",
+            "es": "Moverse con movimientos rígidos"
            },
-           "lamina": "pal_princess"
+           "lamina": "pal_robot"
           },
           {
-           "en": "Pirate",
-           "gl": "Pirata",
-           "es": "Pirata",
+           "en": "Fairy",
+           "gl": "Fada",
+           "es": "Hada",
            "xesto": {
-            "gl": "Tapar un ollo coa man",
-            "es": "Taparse un ojo con la mano"
+            "gl": "Bater as mans coma ás pequenas",
+            "es": "Batir las manos como alas pequeñas"
            },
-           "lamina": "pal_pirate"
+           "lamina": "pal_fairy"
           }
          ],
          "rutinas": {
@@ -96283,34 +95983,34 @@
          "lamina": "pal_peek"
         },
         {
-         "tipo": "adjective",
-         "en": "Dark",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Escuro",
-         "es": "Oscuro",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escuro.",
-          "es": "Señala o coge lo que nombras: oscuro."
-         },
-         "lamina": "pal_dark"
-        },
-        {
          "tipo": "noun",
-         "en": "King",
+         "en": "Princess",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Rei",
-         "es": "Rey",
+         "gl": "Princesa",
+         "es": "Princesa",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rei.",
-          "es": "Señala o coge lo que nombras: rey."
+          "gl": "Facer unha reverencia elegante",
+          "es": "Hacer una reverencia elegante"
          },
-         "lamina": "pal_king"
+         "lamina": "pal_princess"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pirate",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pirata",
+         "es": "Pirata",
+         "xesto": {
+          "gl": "Tapar un ollo coa man",
+          "es": "Taparse un ojo con la mano"
+         },
+         "lamina": "pal_pirate"
         }
        ],
        "novas": [
@@ -96360,6 +96060,21 @@
          "lamina": "pal_sneak_fox_woods"
         },
         {
+         "tipo": "phrase",
+         "en": "Whose turn is it?",
+         "que": {
+          "gl": "Frase para relacionarse",
+          "es": "Frase para relacionarse"
+         },
+         "gl": "De quen é a quenda?",
+         "es": "¿De quién es el turno?",
+         "xesto": {
+          "gl": "Mirar arredor",
+          "es": "Mirar alrededor"
+         },
+         "lamina": "pal_whose_turn"
+        },
+        {
          "tipo": "formula",
          "en": "Look outside!",
          "que": {
@@ -96380,21 +96095,6 @@
          "gl": "abrigo",
          "es": "abrigo",
          "lamina": "pal_coat"
-        },
-        {
-         "tipo": "phrase",
-         "en": "Whose turn is it?",
-         "que": {
-          "gl": "Frase para relacionarse",
-          "es": "Frase para relacionarse"
-         },
-         "gl": "De quen é a quenda?",
-         "es": "¿De quién es el turno?",
-         "xesto": {
-          "gl": "Mirar arredor",
-          "es": "Mirar alrededor"
-         },
-         "lamina": "pal_whose_turn"
         }
        ],
        "repasa": [],
@@ -96419,8 +96119,8 @@
          "es": "Galopa como un caballo salvaje"
         },
         "queFacer": {
-         "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Gallop like a wild horse» e, despois, «King».",
-         "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Gallop like a wild horse» y, después, «King»."
+         "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Gallop like a wild horse» e, despois, «Pirate».",
+         "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Gallop like a wild horse» y, después, «Pirate»."
         },
         "mans": {
          "gl": "Galope rítmico con cambio de apoio e brazos recollidos.",
@@ -96472,8 +96172,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Quiet like a fox!», «Look outside!», «coat», «Whose turn is it?», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Quiet like a fox!», «Look outside!», «coat», «Whose turn is it?», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Quiet like a fox!», «Whose turn is it?», «Look outside!», «coat», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Quiet like a fox!», «Whose turn is it?», «Look outside!», «coat», y dilas con su gesto."
          }
         },
         {
@@ -96521,8 +96221,8 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Nela non quere perder»: nel saen «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Look outside!».",
-          "es": "Leed el cuento de la semana, «Nela no quiere perder»: en él salen «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Look outside!»."
+          "gl": "Lede o conto da semana, «Nela non quere perder»: nel saen «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Whose turn is it?».",
+          "es": "Leed el cuento de la semana, «Nela no quiere perder»: en él salen «Gallop like a wild horse», «The wolf is watching: FREEZE!», «Whose turn is it?»."
          }
         }
        ],
@@ -96563,6 +96263,16 @@
            "lamina": "pal_sneak_fox_woods"
           },
           {
+           "en": "Whose turn is it?",
+           "gl": "De quen é a quenda?",
+           "es": "¿De quién es el turno?",
+           "xesto": {
+            "gl": "Mirar arredor",
+            "es": "Mirar alrededor"
+           },
+           "lamina": "pal_whose_turn"
+          },
+          {
            "en": "Look outside!",
            "gl": "Mira fóra!",
            "es": "¡Mira fuera!",
@@ -96573,16 +96283,6 @@
            "gl": "abrigo",
            "es": "abrigo",
            "lamina": "pal_coat"
-          },
-          {
-           "en": "Whose turn is it?",
-           "gl": "De quen é a quenda?",
-           "es": "¿De quién es el turno?",
-           "xesto": {
-            "gl": "Mirar arredor",
-            "es": "Mirar alrededor"
-           },
-           "lamina": "pal_whose_turn"
           }
          ],
          "rutinas": {
@@ -96914,34 +96614,34 @@
          "lamina": "pal_peek"
         },
         {
-         "tipo": "adjective",
-         "en": "Dark",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Escuro",
-         "es": "Oscuro",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escuro.",
-          "es": "Señala o coge lo que nombras: oscuro."
-         },
-         "lamina": "pal_dark"
-        },
-        {
          "tipo": "noun",
-         "en": "King",
+         "en": "Princess",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Rei",
-         "es": "Rey",
+         "gl": "Princesa",
+         "es": "Princesa",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rei.",
-          "es": "Señala o coge lo que nombras: rey."
+          "gl": "Facer unha reverencia elegante",
+          "es": "Hacer una reverencia elegante"
          },
-         "lamina": "pal_king"
+         "lamina": "pal_princess"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pirate",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pirata",
+         "es": "Pirata",
+         "xesto": {
+          "gl": "Tapar un ollo coa man",
+          "es": "Taparse un ojo con la mano"
+         },
+         "lamina": "pal_pirate"
         },
         {
          "tipo": "orde",
@@ -96989,6 +96689,21 @@
          "lamina": "pal_sneak_fox_woods"
         },
         {
+         "tipo": "phrase",
+         "en": "Whose turn is it?",
+         "que": {
+          "gl": "Frase para relacionarse",
+          "es": "Frase para relacionarse"
+         },
+         "gl": "De quen é a quenda?",
+         "es": "¿De quién es el turno?",
+         "xesto": {
+          "gl": "Mirar arredor",
+          "es": "Mirar alrededor"
+         },
+         "lamina": "pal_whose_turn"
+        },
+        {
          "tipo": "formula",
          "en": "Look outside!",
          "que": {
@@ -97009,21 +96724,6 @@
          "gl": "abrigo",
          "es": "abrigo",
          "lamina": "pal_coat"
-        },
-        {
-         "tipo": "phrase",
-         "en": "Whose turn is it?",
-         "que": {
-          "gl": "Frase para relacionarse",
-          "es": "Frase para relacionarse"
-         },
-         "gl": "De quen é a quenda?",
-         "es": "¿De quién es el turno?",
-         "xesto": {
-          "gl": "Mirar arredor",
-          "es": "Mirar alrededor"
-         },
-         "lamina": "pal_whose_turn"
         }
        ],
        "reto": {
@@ -97100,8 +96800,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti a palabra nova, «We walk across the bridge.», e repasa «Peek», «Dark», «King», «Gallop like a wild horse» co seu xesto.",
-          "es": "Escucha tú la palabra nueva, «We walk across the bridge.», y repasa «Peek», «Dark», «King», «Gallop like a wild horse» con su gesto."
+          "gl": "Escoita ti a palabra nova, «We walk across the bridge.», e repasa «Peek», «Princess», «Pirate», «Gallop like a wild horse» co seu xesto.",
+          "es": "Escucha tú la palabra nueva, «We walk across the bridge.», y repasa «Peek», «Princess», «Pirate», «Gallop like a wild horse» con su gesto."
          }
         },
         {
@@ -97689,6 +97389,21 @@
          "lamina": "pal_sneak_fox_woods"
         },
         {
+         "tipo": "phrase",
+         "en": "Whose turn is it?",
+         "que": {
+          "gl": "Frase para relacionarse",
+          "es": "Frase para relacionarse"
+         },
+         "gl": "De quen é a quenda?",
+         "es": "¿De quién es el turno?",
+         "xesto": {
+          "gl": "Mirar arredor",
+          "es": "Mirar alrededor"
+         },
+         "lamina": "pal_whose_turn"
+        },
+        {
          "tipo": "formula",
          "en": "Look outside!",
          "que": {
@@ -97709,21 +97424,6 @@
          "gl": "abrigo",
          "es": "abrigo",
          "lamina": "pal_coat"
-        },
-        {
-         "tipo": "phrase",
-         "en": "Whose turn is it?",
-         "que": {
-          "gl": "Frase para relacionarse",
-          "es": "Frase para relacionarse"
-         },
-         "gl": "De quen é a quenda?",
-         "es": "¿De quién es el turno?",
-         "xesto": {
-          "gl": "Mirar arredor",
-          "es": "Mirar alrededor"
-         },
-         "lamina": "pal_whose_turn"
         },
         {
          "tipo": "estructura",
@@ -98379,34 +98079,34 @@
          "lamina": "pal_peek"
         },
         {
-         "tipo": "adjective",
-         "en": "Dark",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Escuro",
-         "es": "Oscuro",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escuro.",
-          "es": "Señala o coge lo que nombras: oscuro."
-         },
-         "lamina": "pal_dark"
-        },
-        {
          "tipo": "noun",
-         "en": "King",
+         "en": "Princess",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Rei",
-         "es": "Rey",
+         "gl": "Princesa",
+         "es": "Princesa",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rei.",
-          "es": "Señala o coge lo que nombras: rey."
+          "gl": "Facer unha reverencia elegante",
+          "es": "Hacer una reverencia elegante"
          },
-         "lamina": "pal_king"
+         "lamina": "pal_princess"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pirate",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pirata",
+         "es": "Pirata",
+         "xesto": {
+          "gl": "Tapar un ollo coa man",
+          "es": "Taparse un ojo con la mano"
+         },
+         "lamina": "pal_pirate"
         },
         {
          "tipo": "estructura",
@@ -99130,6 +98830,21 @@
          "lamina": "pal_sneak_fox_woods"
         },
         {
+         "tipo": "phrase",
+         "en": "Whose turn is it?",
+         "que": {
+          "gl": "Frase para relacionarse",
+          "es": "Frase para relacionarse"
+         },
+         "gl": "De quen é a quenda?",
+         "es": "¿De quién es el turno?",
+         "xesto": {
+          "gl": "Mirar arredor",
+          "es": "Mirar alrededor"
+         },
+         "lamina": "pal_whose_turn"
+        },
+        {
          "tipo": "formula",
          "en": "Look outside!",
          "que": {
@@ -99150,21 +98865,6 @@
          "gl": "abrigo",
          "es": "abrigo",
          "lamina": "pal_coat"
-        },
-        {
-         "tipo": "phrase",
-         "en": "Whose turn is it?",
-         "que": {
-          "gl": "Frase para relacionarse",
-          "es": "Frase para relacionarse"
-         },
-         "gl": "De quen é a quenda?",
-         "es": "¿De quién es el turno?",
-         "xesto": {
-          "gl": "Mirar arredor",
-          "es": "Mirar alrededor"
-         },
-         "lamina": "pal_whose_turn"
         },
         {
          "tipo": "noun",
@@ -101161,34 +100861,34 @@
          "lamina": "pal_peek"
         },
         {
-         "tipo": "adjective",
-         "en": "Dark",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Escuro",
-         "es": "Oscuro",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escuro.",
-          "es": "Señala o coge lo que nombras: oscuro."
-         },
-         "lamina": "pal_dark"
-        },
-        {
          "tipo": "noun",
-         "en": "King",
+         "en": "Princess",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Rei",
-         "es": "Rey",
+         "gl": "Princesa",
+         "es": "Princesa",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rei.",
-          "es": "Señala o coge lo que nombras: rey."
+          "gl": "Facer unha reverencia elegante",
+          "es": "Hacer una reverencia elegante"
          },
-         "lamina": "pal_king"
+         "lamina": "pal_princess"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pirate",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pirata",
+         "es": "Pirata",
+         "xesto": {
+          "gl": "Tapar un ollo coa man",
+          "es": "Taparse un ojo con la mano"
+         },
+         "lamina": "pal_pirate"
         },
         {
          "tipo": "adjective",
@@ -101885,6 +101585,21 @@
          "lamina": "pal_sneak_fox_woods"
         },
         {
+         "tipo": "phrase",
+         "en": "Whose turn is it?",
+         "que": {
+          "gl": "Frase para relacionarse",
+          "es": "Frase para relacionarse"
+         },
+         "gl": "De quen é a quenda?",
+         "es": "¿De quién es el turno?",
+         "xesto": {
+          "gl": "Mirar arredor",
+          "es": "Mirar alrededor"
+         },
+         "lamina": "pal_whose_turn"
+        },
+        {
          "tipo": "formula",
          "en": "Look outside!",
          "que": {
@@ -101905,21 +101620,6 @@
          "gl": "abrigo",
          "es": "abrigo",
          "lamina": "pal_coat"
-        },
-        {
-         "tipo": "phrase",
-         "en": "Whose turn is it?",
-         "que": {
-          "gl": "Frase para relacionarse",
-          "es": "Frase para relacionarse"
-         },
-         "gl": "De quen é a quenda?",
-         "es": "¿De quién es el turno?",
-         "xesto": {
-          "gl": "Mirar arredor",
-          "es": "Mirar alrededor"
-         },
-         "lamina": "pal_whose_turn"
         },
         {
          "tipo": "orde",
@@ -104151,21 +103851,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Kind",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Amable",
-         "es": "Amable",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: amable.",
-          "es": "Señala o coge lo que nombras: amable."
-         },
-         "lamina": "pal_kind"
-        },
-        {
-         "tipo": "adjective",
          "en": "Solid",
          "que": {
           "gl": "Adxectivo: como é",
@@ -104281,8 +103966,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «All together», «Kind», «Solid», «Brave and kind», «Share», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «All together», «Kind», «Solid», «Brave and kind», «Share», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «All together», «Solid», «Brave and kind», «Share», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «All together», «Solid», «Brave and kind», «Share», y dilas con su gesto."
          }
         },
         {
@@ -104330,15 +104015,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Sabela e a carreira de barcos»: nel saen «All together», «Kind», «Solid».",
-          "es": "Leed el cuento de la semana, «Sabela y la carrera de barcos»: en él salen «All together», «Kind», «Solid»."
+          "gl": "Lede o conto da semana, «Sabela e a carreira de barcos»: nel saen «All together», «Solid», «Brave and kind».",
+          "es": "Leed el cuento de la semana, «Sabela y la carrera de barcos»: en él salen «All together», «Solid», «Brave and kind»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 34 · «A sombra e o sol»: practica o núcleo (All together, Kind, Solid) coa frase «Our shadow will grow long.».",
-         "es": "Semana 34 · «La sombra y el sol»: practica el núcleo (All together, Kind, Solid) con la frase «Our shadow will grow long.».",
+         "gl": "Semana 34 · «A sombra e o sol»: practica o núcleo (All together, Solid, Brave and kind) coa frase «Our shadow will grow long.».",
+         "es": "Semana 34 · «La sombra y el sol»: practica el núcleo (All together, Solid, Brave and kind) con la frase «Our shadow will grow long.».",
          "en": "Our shadow will grow long.",
          "pezas": [
           {
@@ -104350,16 +104035,6 @@
             "es": "Darse las manos en círculo y subirlas a la vez"
            },
            "lamina": "pal_all_together"
-          },
-          {
-           "en": "Kind",
-           "gl": "Amable",
-           "es": "Amable",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: amable.",
-            "es": "Señala o coge lo que nombras: amable."
-           },
-           "lamina": "pal_kind"
           },
           {
            "en": "Solid",
@@ -104539,19 +104214,19 @@
          }
         },
         "apoio": {
-         "gl": "«A sombra e o sol», semana 34, con calma: só «Kind», co seu xesto, xunto a «Rainy», que xa coñece.",
-         "es": "«La sombra y el sol», semana 34, con calma: solo «Kind», con su gesto, junto a «Rainy», que ya conoce.",
-         "en": "Kind",
+         "gl": "«A sombra e o sol», semana 34, con calma: só «Solid», co seu xesto, xunto a «Rainy», que xa coñece.",
+         "es": "«La sombra y el sol», semana 34, con calma: solo «Solid», con su gesto, junto a «Rainy», que ya conoce.",
+         "en": "Solid",
          "pezas": [
           {
-           "en": "Kind",
-           "gl": "Amable",
-           "es": "Amable",
+           "en": "Solid",
+           "gl": "Sólido",
+           "es": "Sólido",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: amable.",
-            "es": "Señala o coge lo que nombras: amable."
+            "gl": "Sinala ou colle o que nomeas: sólido.",
+            "es": "Señala o coge lo que nombras: sólido."
            },
-           "lamina": "pal_kind"
+           "lamina": "pal_solid"
           },
           {
            "en": "Rainy",
@@ -104566,54 +104241,54 @@
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 34 · «A sombra e o sol» · apoio): \"Kind\", mentres botas a auga.",
-           "es": "En el baño (sem. 34 · «La sombra y el sol» · apoyo): \"Kind\", mientras echas el agua.",
-           "en": "Kind",
+           "gl": "No baño (sem. 34 · «A sombra e o sol» · apoio): \"Solid\", mentres botas a auga.",
+           "es": "En el baño (sem. 34 · «La sombra y el sol» · apoyo): \"Solid\", mientras echas el agua.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 34 · «A sombra e o sol» · apoio): \"Kind\", ao sentar á mesa.",
-           "es": "En la comida (sem. 34 · «La sombra y el sol» · apoyo): \"Kind\", al sentar a la mesa.",
-           "en": "Kind",
+           "gl": "Na comida (sem. 34 · «A sombra e o sol» · apoio): \"Solid\", ao sentar á mesa.",
+           "es": "En la comida (sem. 34 · «La sombra y el sol» · apoyo): \"Solid\", al sentar a la mesa.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 34 · «A sombra e o sol» · apoio): \"Kind\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 34 · «La sombra y el sol» · apoyo): \"Kind\", mirando por la ventana en la silla.",
-           "en": "Kind",
+           "gl": "No coche (sem. 34 · «A sombra e o sol» · apoio): \"Solid\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 34 · «La sombra y el sol» · apoyo): \"Solid\", mirando por la ventana en la silla.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 34 · «A sombra e o sol» · apoio): \"Kind\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 34 · «La sombra y el sol» · apoyo): \"Kind\", mientras ponemos la ropa.",
-           "en": "Kind",
+           "gl": "Ao vestirse (sem. 34 · «A sombra e o sol» · apoio): \"Solid\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 34 · «La sombra y el sol» · apoyo): \"Solid\", mientras ponemos la ropa.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 34 · «A sombra e o sol» · apoio): \"Kind\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 34 · «La sombra y el sol» · apoyo): \"Kind\", con voz suave antes del cuento.",
-           "en": "Kind",
+           "gl": "Antes de durmir (sem. 34 · «A sombra e o sol» · apoio): \"Solid\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 34 · «La sombra y el sol» · apoyo): \"Solid\", con voz suave antes del cuento.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 34 · «A sombra e o sol» · apoio): \"Kind\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 34 · «La sombra y el sol» · apoyo): \"Kind\", al aire libre con su gesto.",
-           "en": "Kind",
+           "gl": "No parque (sem. 34 · «A sombra e o sol» · apoio): \"Solid\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 34 · «La sombra y el sol» · apoyo): \"Solid\", al aire libre con su gesto.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
@@ -104898,21 +104573,6 @@
           "es": "Darse las manos en círculo y subirlas a la vez"
          },
          "lamina": "pal_all_together"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Kind",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Amable",
-         "es": "Amable",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: amable.",
-          "es": "Señala o coge lo que nombras: amable."
-         },
-         "lamina": "pal_kind"
         },
         {
          "tipo": "adjective",
@@ -105521,21 +105181,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Kind",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Amable",
-         "es": "Amable",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: amable.",
-          "es": "Señala o coge lo que nombras: amable."
-         },
-         "lamina": "pal_kind"
-        },
-        {
-         "tipo": "adjective",
          "en": "Solid",
          "que": {
           "gl": "Adxectivo: como é",
@@ -105721,8 +105366,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras que volven, «All together», «Kind», «Solid», «Brave and kind», e dias co seu xesto.",
-          "es": "Escucha tú las palabras que vuelven, «All together», «Kind», «Solid», «Brave and kind», y dilas con su gesto."
+          "gl": "Escoita ti as palabras que volven, «All together», «Solid», «Brave and kind», «Share», e dias co seu xesto.",
+          "es": "Escucha tú las palabras que vuelven, «All together», «Solid», «Brave and kind», «Share», y dilas con su gesto."
          }
         },
         {
@@ -105790,16 +105435,6 @@
             "es": "Darse las manos en círculo y subirlas a la vez"
            },
            "lamina": "pal_all_together"
-          },
-          {
-           "en": "Kind",
-           "gl": "Amable",
-           "es": "Amable",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: amable.",
-            "es": "Señala o coge lo que nombras: amable."
-           },
-           "lamina": "pal_kind"
           },
           {
            "en": "Solid",
@@ -106025,19 +105660,19 @@
          }
         },
         "apoio": {
-         "gl": "«A sombra e o sol», semana 36, con calma: só «Kind», co seu xesto, xunto a «windy», que xa coñece.",
-         "es": "«La sombra y el sol», semana 36, con calma: solo «Kind», con su gesto, junto a «windy», que ya conoce.",
-         "en": "Kind",
+         "gl": "«A sombra e o sol», semana 36, con calma: só «Solid», co seu xesto, xunto a «windy», que xa coñece.",
+         "es": "«La sombra y el sol», semana 36, con calma: solo «Solid», con su gesto, junto a «windy», que ya conoce.",
+         "en": "Solid",
          "pezas": [
           {
-           "en": "Kind",
-           "gl": "Amable",
-           "es": "Amable",
+           "en": "Solid",
+           "gl": "Sólido",
+           "es": "Sólido",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: amable.",
-            "es": "Señala o coge lo que nombras: amable."
+            "gl": "Sinala ou colle o que nomeas: sólido.",
+            "es": "Señala o coge lo que nombras: sólido."
            },
-           "lamina": "pal_kind"
+           "lamina": "pal_solid"
           },
           {
            "en": "windy",
@@ -106048,54 +105683,54 @@
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 36 · «A sombra e o sol» · apoio): \"Kind\", mentres botas a auga.",
-           "es": "En el baño (sem. 36 · «La sombra y el sol» · apoyo): \"Kind\", mientras echas el agua.",
-           "en": "Kind",
+           "gl": "No baño (sem. 36 · «A sombra e o sol» · apoio): \"Solid\", mentres botas a auga.",
+           "es": "En el baño (sem. 36 · «La sombra y el sol» · apoyo): \"Solid\", mientras echas el agua.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 36 · «A sombra e o sol» · apoio): \"Kind\", ao sentar á mesa.",
-           "es": "En la comida (sem. 36 · «La sombra y el sol» · apoyo): \"Kind\", al sentar a la mesa.",
-           "en": "Kind",
+           "gl": "Na comida (sem. 36 · «A sombra e o sol» · apoio): \"Solid\", ao sentar á mesa.",
+           "es": "En la comida (sem. 36 · «La sombra y el sol» · apoyo): \"Solid\", al sentar a la mesa.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 36 · «A sombra e o sol» · apoio): \"Kind\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 36 · «La sombra y el sol» · apoyo): \"Kind\", mirando por la ventana en la silla.",
-           "en": "Kind",
+           "gl": "No coche (sem. 36 · «A sombra e o sol» · apoio): \"Solid\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 36 · «La sombra y el sol» · apoyo): \"Solid\", mirando por la ventana en la silla.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 36 · «A sombra e o sol» · apoio): \"Kind\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 36 · «La sombra y el sol» · apoyo): \"Kind\", mientras ponemos la ropa.",
-           "en": "Kind",
+           "gl": "Ao vestirse (sem. 36 · «A sombra e o sol» · apoio): \"Solid\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 36 · «La sombra y el sol» · apoyo): \"Solid\", mientras ponemos la ropa.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 36 · «A sombra e o sol» · apoio): \"Kind\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 36 · «La sombra y el sol» · apoyo): \"Kind\", con voz suave antes del cuento.",
-           "en": "Kind",
+           "gl": "Antes de durmir (sem. 36 · «A sombra e o sol» · apoio): \"Solid\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 36 · «La sombra y el sol» · apoyo): \"Solid\", con voz suave antes del cuento.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 36 · «A sombra e o sol» · apoio): \"Kind\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 36 · «La sombra y el sol» · apoyo): \"Kind\", al aire libre con su gesto.",
-           "en": "Kind",
+           "gl": "No parque (sem. 36 · «A sombra e o sol» · apoio): \"Solid\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 36 · «La sombra y el sol» · apoyo): \"Solid\", al aire libre con su gesto.",
+           "en": "Solid",
            "xesto": {
             "gl": "Dar as mans en círculo e subilas á vez",
             "es": "Darse las manos en círculo y subirlas a la vez"
@@ -106937,34 +106572,34 @@
          "lamina": "pal_peek"
         },
         {
-         "tipo": "adjective",
-         "en": "Dark",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Escuro",
-         "es": "Oscuro",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escuro.",
-          "es": "Señala o coge lo que nombras: oscuro."
-         },
-         "lamina": "pal_dark"
-        },
-        {
          "tipo": "noun",
-         "en": "King",
+         "en": "Princess",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Rei",
-         "es": "Rey",
+         "gl": "Princesa",
+         "es": "Princesa",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rei.",
-          "es": "Señala o coge lo que nombras: rey."
+          "gl": "Facer unha reverencia elegante",
+          "es": "Hacer una reverencia elegante"
          },
-         "lamina": "pal_king"
+         "lamina": "pal_princess"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pirate",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pirata",
+         "es": "Pirata",
+         "xesto": {
+          "gl": "Tapar un ollo coa man",
+          "es": "Taparse un ojo con la mano"
+         },
+         "lamina": "pal_pirate"
         },
         {
          "tipo": "adjective",
@@ -107021,21 +106656,6 @@
           "es": "Darse las manos en círculo y subirlas a la vez"
          },
          "lamina": "pal_all_together"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Kind",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Amable",
-         "es": "Amable",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: amable.",
-          "es": "Señala o coge lo que nombras: amable."
-         },
-         "lamina": "pal_kind"
         },
         {
          "tipo": "adjective",
@@ -107127,21 +106747,6 @@
        "novas": [
         {
          "tipo": "adjective",
-         "en": "Fast",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Rápido",
-         "es": "Rápido",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rápido.",
-          "es": "Señala o coge lo que nombras: rápido."
-         },
-         "lamina": "pal_fast"
-        },
-        {
-         "tipo": "adjective",
          "en": "Salty",
          "que": {
           "gl": "Adxectivo: como é",
@@ -107156,19 +106761,33 @@
          "lamina": "pal_salty"
         },
         {
+         "tipo": "adjective",
+         "en": "Grown-up now",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "Maior agora",
+         "es": "Mayor ahora",
+         "xesto": {
+          "gl": "Poñerse de puntas",
+          "es": "Ponerse de puntillas"
+         },
+         "lamina": "pal_grown_up_now"
+        },
+        {
          "tipo": "noun",
-         "en": "Photo",
+         "en": "Favourite day",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Foto",
-         "es": "Foto",
+         "gl": "Día favorito",
+         "es": "Día favorito",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: foto.",
-          "es": "Señala o coge lo que nombras: foto."
-         },
-         "lamina": "pal_photo"
+          "gl": "Sinalar un día no calendario",
+          "es": "Señalar un día en el calendario"
+         }
         }
        ],
        "repasa": [],
@@ -107188,17 +106807,17 @@
          "es": "Practicar"
         },
         "frase": {
-         "en": "Fast",
-         "gl": "Rápido",
-         "es": "Rápido"
+         "en": "Salty",
+         "gl": "Salgado",
+         "es": "Salado"
         },
         "queFacer": {
-         "gl": "Di «Fast» e fai o xesto á vez. Agarda e, se o fai, facédeo xuntos outra vez.",
-         "es": "Di «Fast» y haz el gesto a la vez. Espera y, si lo hace, hacedlo juntos otra vez."
+         "gl": "Di «Salty» e fai o xesto á vez. Agarda e, se o fai, facédeo xuntos outra vez.",
+         "es": "Di «Salty» y haz el gesto a la vez. Espera y, si lo hace, hacedlo juntos otra vez."
         },
         "mans": {
-         "gl": "Sinala ou colle o que nomeas: rápido.",
-         "es": "Señala o coge lo que nombras: rápido."
+         "gl": "Sinala ou colle o que nomeas: salgado.",
+         "es": "Señala o coge lo que nombras: salado."
         },
         "esperaSegundos": 5,
         "nonPedir": {
@@ -107207,16 +106826,16 @@
         },
         "recast": {
          "silencio": {
-          "gl": "Fai ti o xesto e volve dicir «Fast» amodo, sorrindo, e segue co xogo.",
-          "es": "Haz tú el gesto y vuelve a decir «Fast» despacio, sonriendo, y sigue con el juego."
+          "gl": "Fai ti o xesto e volve dicir «Salty» amodo, sorrindo, e segue co xogo.",
+          "es": "Haz tú el gesto y vuelve a decir «Salty» despacio, sonriendo, y sigue con el juego."
          },
          "linguaCasa": {
-          "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Fast».",
-          "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Fast»."
+          "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Salty».",
+          "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Salty»."
          },
          "unhaPalabra": {
-          "gl": "Celébrao e engade o que falta: «Yes! Fast».",
-          "es": "Celébralo y añade lo que falta: «Yes! Fast»."
+          "gl": "Celébrao e engade o que falta: «Yes! Salty».",
+          "es": "Celébralo y añade lo que falta: «Yes! Salty»."
          }
         },
         "id": "reto.curso_4_5.06.2"
@@ -107246,8 +106865,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Fast», «Salty», «Photo», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Fast», «Salty», «Photo», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Salty», «Grown-up now», «Favourite day», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Salty», «Grown-up now», «Favourite day», y dilas con su gesto."
          }
         },
         {
@@ -107256,12 +106875,12 @@
           "es": "Martes"
          },
          "texto": {
-          "gl": "Fai o reto: ao vestirse para saír, mirando pola fiestra, con «Fast».",
-          "es": "Haz el reto: al vestirse para salir, mirando por la ventana, con «Fast»."
+          "gl": "Fai o reto: ao vestirse para saír, mirando pola fiestra, con «Salty».",
+          "es": "Haz el reto: al vestirse para salir, mirando por la ventana, con «Salty»."
          },
-         "en": "Fast",
-         "gl": "Rápido, rápida",
-         "es": "Rápido, rápida"
+         "en": "Salty",
+         "gl": "Salgado, salgada",
+         "es": "Salado, salada"
         },
         {
          "dia": {
@@ -107295,27 +106914,17 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Martiño lembra o curso»: nel saen «Fast», «Salty», «Photo».",
-          "es": "Leed el cuento de la semana, «Martiño recuerda el curso»: en él salen «Fast», «Salty», «Photo»."
+          "gl": "Lede o conto da semana, «Martiño lembra o curso»: nel saen «Salty», «Grown-up now», «Favourite day».",
+          "es": "Leed el cuento de la semana, «Martiño recuerda el curso»: en él salen «Salty», «Grown-up now», «Favourite day»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 38 · «Que roupa pide o tempo?»: practica o núcleo (Fast, Salty, Photo) coa frase «Put the hat onto head.».",
-         "es": "Semana 38 · «¿Qué ropa pide el tiempo?»: practica el núcleo (Fast, Salty, Photo) con la frase «Put the hat onto head.».",
+         "gl": "Semana 38 · «Que roupa pide o tempo?»: practica o núcleo (Salty, Grown-up now, Favourite day) coa frase «Put the hat onto head.».",
+         "es": "Semana 38 · «¿Qué ropa pide el tiempo?»: practica el núcleo (Salty, Grown-up now, Favourite day) con la frase «Put the hat onto head.».",
          "en": "Put the hat onto head.",
          "pezas": [
-          {
-           "en": "Fast",
-           "gl": "Rápido",
-           "es": "Rápido",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           },
-           "lamina": "pal_fast"
-          },
           {
            "en": "Salty",
            "gl": "Salgado",
@@ -107327,79 +106936,6 @@
            "lamina": "pal_salty"
           },
           {
-           "en": "Photo",
-           "gl": "Foto",
-           "es": "Foto",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: foto.",
-            "es": "Señala o coge lo que nombras: foto."
-           },
-           "lamina": "pal_photo"
-          }
-         ],
-         "rutinas": {
-          "bano": {
-           "gl": "No baño (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Fast\", mentres botas a auga.",
-           "es": "En el baño (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Fast\", mientras echas el agua.",
-           "en": "Fast",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           }
-          },
-          "comida": {
-           "gl": "Na comida (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Fast\", ao sentar á mesa.",
-           "es": "En la comida (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Fast\", al sentar a la mesa.",
-           "en": "Fast",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           }
-          },
-          "coche": {
-           "gl": "No coche (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Fast\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Fast\", mirando por la ventana en la silla.",
-           "en": "Fast",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           }
-          },
-          "vestirse": {
-           "gl": "Ao vestirse (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Fast\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Fast\", mientras ponemos la ropa.",
-           "en": "Fast",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           }
-          },
-          "durmir": {
-           "gl": "Antes de durmir (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Fast\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Fast\", con voz suave antes del cuento.",
-           "en": "Fast",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           }
-          },
-          "parque": {
-           "gl": "No parque (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Fast\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Fast\", al aire libre con su gesto.",
-           "en": "Fast",
-           "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
-           }
-          }
-         }
-        },
-        "mais": {
-         "gl": "«Que roupa pide o tempo?», semana 38, para quen xa as di: engade «Grown-up now», «Pull up the rope» e «Look through binoculars», do mesmo experimento, e proba a frase do paso seguinte, «Walk out into sunny weather.».",
-         "es": "«¿Qué ropa pide el tiempo?», semana 38, para quien ya las dice: añade «Grown-up now», «Pull up the rope» y «Look through binoculars», del mismo experimento, y prueba la frase del paso siguiente, «Walk out into sunny weather.».",
-         "en": "Walk out into sunny weather.",
-         "pezas": [
-          {
            "en": "Grown-up now",
            "gl": "Maior agora",
            "es": "Mayor ahora",
@@ -107409,6 +106945,78 @@
            },
            "lamina": "pal_grown_up_now"
           },
+          {
+           "en": "Favourite day",
+           "gl": "Día favorito",
+           "es": "Día favorito",
+           "xesto": {
+            "gl": "Sinalar un día no calendario",
+            "es": "Señalar un día en el calendario"
+           }
+          }
+         ],
+         "rutinas": {
+          "bano": {
+           "gl": "No baño (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Salty\", mentres botas a auga.",
+           "es": "En el baño (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Salty\", mientras echas el agua.",
+           "en": "Salty",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
+           }
+          },
+          "comida": {
+           "gl": "Na comida (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Salty\", ao sentar á mesa.",
+           "es": "En la comida (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Salty\", al sentar a la mesa.",
+           "en": "Salty",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
+           }
+          },
+          "coche": {
+           "gl": "No coche (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Salty\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Salty\", mirando por la ventana en la silla.",
+           "en": "Salty",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
+           }
+          },
+          "vestirse": {
+           "gl": "Ao vestirse (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Salty\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Salty\", mientras ponemos la ropa.",
+           "en": "Salty",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
+           }
+          },
+          "durmir": {
+           "gl": "Antes de durmir (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Salty\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Salty\", con voz suave antes del cuento.",
+           "en": "Salty",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
+           }
+          },
+          "parque": {
+           "gl": "No parque (sem. 38 · «Que roupa pide o tempo?» · núcleo): \"Salty\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 38 · «¿Qué ropa pide el tiempo?» · núcleo): \"Salty\", al aire libre con su gesto.",
+           "en": "Salty",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
+           }
+          }
+         }
+        },
+        "mais": {
+         "gl": "«Que roupa pide o tempo?», semana 38, para quen xa as di: engade «Pull up the rope», «Look through binoculars» e «If it's hot, we play with water», do mesmo experimento, e proba a frase do paso seguinte, «Walk out into sunny weather.».",
+         "es": "«¿Qué ropa pide el tiempo?», semana 38, para quien ya las dice: añade «Pull up the rope», «Look through binoculars» y «If it's hot, we play with water», del mismo experimento, y prueba la frase del paso siguiente, «Walk out into sunny weather.».",
+         "en": "Walk out into sunny weather.",
+         "pezas": [
           {
            "en": "Pull up the rope",
            "gl": "Tirar da corda",
@@ -107428,79 +107036,89 @@
             "es": "Hacer prismáticos con las manos"
            },
            "lamina": "pal_look_through_binoculars"
+          },
+          {
+           "en": "If it's hot, we play with water",
+           "gl": "Se vai calor, xogamos con auga",
+           "es": "Si hace calor, jugamos con agua",
+           "xesto": {
+            "gl": "Abanarse e salpicar",
+            "es": "Abanicarse y salpicar"
+           },
+           "lamina": "pal_hot_play_with_water"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 38 · «Que roupa pide o tempo?» · máis): \"Grown-up now\", mentres botas a auga.",
-           "es": "En el baño (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Grown-up now\", mientras echas el agua.",
-           "en": "Grown-up now",
+           "gl": "No baño (sem. 38 · «Que roupa pide o tempo?» · máis): \"Pull up the rope\", mentres botas a auga.",
+           "es": "En el baño (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Pull up the rope\", mientras echas el agua.",
+           "en": "Pull up the rope",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 38 · «Que roupa pide o tempo?» · máis): \"Grown-up now\", ao sentar á mesa.",
-           "es": "En la comida (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Grown-up now\", al sentar a la mesa.",
-           "en": "Grown-up now",
+           "gl": "Na comida (sem. 38 · «Que roupa pide o tempo?» · máis): \"Pull up the rope\", ao sentar á mesa.",
+           "es": "En la comida (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Pull up the rope\", al sentar a la mesa.",
+           "en": "Pull up the rope",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "coche": {
-           "gl": "No coche (sem. 38 · «Que roupa pide o tempo?» · máis): \"Grown-up now\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Grown-up now\", mirando por la ventana en la silla.",
-           "en": "Grown-up now",
+           "gl": "No coche (sem. 38 · «Que roupa pide o tempo?» · máis): \"Pull up the rope\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Pull up the rope\", mirando por la ventana en la silla.",
+           "en": "Pull up the rope",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 38 · «Que roupa pide o tempo?» · máis): \"Grown-up now\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Grown-up now\", mientras ponemos la ropa.",
-           "en": "Grown-up now",
+           "gl": "Ao vestirse (sem. 38 · «Que roupa pide o tempo?» · máis): \"Pull up the rope\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Pull up the rope\", mientras ponemos la ropa.",
+           "en": "Pull up the rope",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 38 · «Que roupa pide o tempo?» · máis): \"Grown-up now\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Grown-up now\", con voz suave antes del cuento.",
-           "en": "Grown-up now",
+           "gl": "Antes de durmir (sem. 38 · «Que roupa pide o tempo?» · máis): \"Pull up the rope\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Pull up the rope\", con voz suave antes del cuento.",
+           "en": "Pull up the rope",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "parque": {
-           "gl": "No parque (sem. 38 · «Que roupa pide o tempo?» · máis): \"Grown-up now\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Grown-up now\", al aire libre con su gesto.",
-           "en": "Grown-up now",
+           "gl": "No parque (sem. 38 · «Que roupa pide o tempo?» · máis): \"Pull up the rope\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 38 · «¿Qué ropa pide el tiempo?» · más): \"Pull up the rope\", al aire libre con su gesto.",
+           "en": "Pull up the rope",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           }
          }
         },
         "apoio": {
-         "gl": "«Que roupa pide o tempo?», semana 38, con calma: só «Fast», co seu xesto, xunto a «Peek», que xa coñece.",
-         "es": "«¿Qué ropa pide el tiempo?», semana 38, con calma: solo «Fast», con su gesto, junto a «Peek», que ya conoce.",
-         "en": "Fast",
+         "gl": "«Que roupa pide o tempo?», semana 38, con calma: só «Salty», co seu xesto, xunto a «Peek», que xa coñece.",
+         "es": "«¿Qué ropa pide el tiempo?», semana 38, con calma: solo «Salty», con su gesto, junto a «Peek», que ya conoce.",
+         "en": "Salty",
          "pezas": [
           {
-           "en": "Fast",
-           "gl": "Rápido",
-           "es": "Rápido",
+           "en": "Salty",
+           "gl": "Salgado",
+           "es": "Salado",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            },
-           "lamina": "pal_fast"
+           "lamina": "pal_salty"
           },
           {
            "en": "Peek",
@@ -107515,57 +107133,57 @@
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Fast\", mentres botas a auga.",
-           "es": "En el baño (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Fast\", mientras echas el agua.",
-           "en": "Fast",
+           "gl": "No baño (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Salty\", mentres botas a auga.",
+           "es": "En el baño (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Salty\", mientras echas el agua.",
+           "en": "Salty",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Fast\", ao sentar á mesa.",
-           "es": "En la comida (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Fast\", al sentar a la mesa.",
-           "en": "Fast",
+           "gl": "Na comida (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Salty\", ao sentar á mesa.",
+           "es": "En la comida (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Salty\", al sentar a la mesa.",
+           "en": "Salty",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "coche": {
-           "gl": "No coche (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Fast\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Fast\", mirando por la ventana en la silla.",
-           "en": "Fast",
+           "gl": "No coche (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Salty\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Salty\", mirando por la ventana en la silla.",
+           "en": "Salty",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Fast\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Fast\", mientras ponemos la ropa.",
-           "en": "Fast",
+           "gl": "Ao vestirse (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Salty\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Salty\", mientras ponemos la ropa.",
+           "en": "Salty",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Fast\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Fast\", con voz suave antes del cuento.",
-           "en": "Fast",
+           "gl": "Antes de durmir (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Salty\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Salty\", con voz suave antes del cuento.",
+           "en": "Salty",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           },
           "parque": {
-           "gl": "No parque (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Fast\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Fast\", al aire libre con su gesto.",
-           "en": "Fast",
+           "gl": "No parque (sem. 38 · «Que roupa pide o tempo?» · apoio): \"Salty\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 38 · «¿Qué ropa pide el tiempo?» · apoyo): \"Salty\", al aire libre con su gesto.",
+           "en": "Salty",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: rápido.",
-            "es": "Señala o coge lo que nombras: rápido."
+            "gl": "Sinala ou colle o que nomeas: salgado.",
+            "es": "Señala o coge lo que nombras: salado."
            }
           }
          }
@@ -107651,6 +107269,21 @@
          "lamina": "pal_sneak_fox_woods"
         },
         {
+         "tipo": "phrase",
+         "en": "Whose turn is it?",
+         "que": {
+          "gl": "Frase para relacionarse",
+          "es": "Frase para relacionarse"
+         },
+         "gl": "De quen é a quenda?",
+         "es": "¿De quién es el turno?",
+         "xesto": {
+          "gl": "Mirar arredor",
+          "es": "Mirar alrededor"
+         },
+         "lamina": "pal_whose_turn"
+        },
+        {
          "tipo": "formula",
          "en": "Look outside!",
          "que": {
@@ -107671,21 +107304,6 @@
          "gl": "abrigo",
          "es": "abrigo",
          "lamina": "pal_coat"
-        },
-        {
-         "tipo": "phrase",
-         "en": "Whose turn is it?",
-         "que": {
-          "gl": "Frase para relacionarse",
-          "es": "Frase para relacionarse"
-         },
-         "gl": "De quen é a quenda?",
-         "es": "¿De quién es el turno?",
-         "xesto": {
-          "gl": "Mirar arredor",
-          "es": "Mirar alrededor"
-         },
-         "lamina": "pal_whose_turn"
         },
         {
          "tipo": "orde",
@@ -107861,21 +107479,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Fast",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Rápido",
-         "es": "Rápido",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rápido.",
-          "es": "Señala o coge lo que nombras: rápido."
-         },
-         "lamina": "pal_fast"
-        },
-        {
-         "tipo": "adjective",
          "en": "Salty",
          "que": {
           "gl": "Adxectivo: como é",
@@ -107890,19 +107493,33 @@
          "lamina": "pal_salty"
         },
         {
+         "tipo": "adjective",
+         "en": "Grown-up now",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "Maior agora",
+         "es": "Mayor ahora",
+         "xesto": {
+          "gl": "Poñerse de puntas",
+          "es": "Ponerse de puntillas"
+         },
+         "lamina": "pal_grown_up_now"
+        },
+        {
          "tipo": "noun",
-         "en": "Photo",
+         "en": "Favourite day",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Foto",
-         "es": "Foto",
+         "gl": "Día favorito",
+         "es": "Día favorito",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: foto.",
-          "es": "Señala o coge lo que nombras: foto."
-         },
-         "lamina": "pal_photo"
+          "gl": "Sinalar un día no calendario",
+          "es": "Señalar un día en el calendario"
+         }
         }
        ],
        "novas": [
@@ -107974,8 +107591,8 @@
          "es": "Mar en calma: mueve la tela muy despacio"
         },
         "queFacer": {
-         "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Calm sea: move the cloth very slowly» e, despois, «Photo».",
-         "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Calm sea: move the cloth very slowly» y, después, «Photo»."
+         "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Calm sea: move the cloth very slowly» e, despois, «Favourite day».",
+         "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Calm sea: move the cloth very slowly» y, después, «Favourite day»."
         },
         "mans": {
          "gl": "Ondulación lenta e sostida da tea azul con ambas as mans.",
@@ -108176,8 +107793,8 @@
          }
         },
         "mais": {
-         "gl": "«Que roupa pide o tempo?», semana 39, para quen xa as di: engade «Pull up the rope», «Look through binoculars» e «Grown-up now», do mesmo experimento, e proba a frase do paso seguinte, «Zip coat up against rain!».",
-         "es": "«¿Qué ropa pide el tiempo?», semana 39, para quien ya las dice: añade «Pull up the rope», «Look through binoculars» y «Grown-up now», del mismo experimento, y prueba la frase del paso siguiente, «Zip coat up against rain!».",
+         "gl": "«Que roupa pide o tempo?», semana 39, para quen xa as di: engade «Pull up the rope», «Look through binoculars» e «If it's hot, we play with water», do mesmo experimento, e proba a frase do paso seguinte, «Zip coat up against rain!».",
+         "es": "«¿Qué ropa pide el tiempo?», semana 39, para quien ya las dice: añade «Pull up the rope», «Look through binoculars» y «If it's hot, we play with water», del mismo experimento, y prueba la frase del paso siguiente, «Zip coat up against rain!».",
          "en": "Zip coat up against rain!",
          "pezas": [
           {
@@ -108201,14 +107818,14 @@
            "lamina": "pal_look_through_binoculars"
           },
           {
-           "en": "Grown-up now",
-           "gl": "Maior agora",
-           "es": "Mayor ahora",
+           "en": "If it's hot, we play with water",
+           "gl": "Se vai calor, xogamos con auga",
+           "es": "Si hace calor, jugamos con agua",
            "xesto": {
-            "gl": "Poñerse de puntas",
-            "es": "Ponerse de puntillas"
+            "gl": "Abanarse e salpicar",
+            "es": "Abanicarse y salpicar"
            },
-           "lamina": "pal_grown_up_now"
+           "lamina": "pal_hot_play_with_water"
           }
          ],
          "rutinas": {
@@ -108545,21 +108162,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Kind",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Amable",
-         "es": "Amable",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: amable.",
-          "es": "Señala o coge lo que nombras: amable."
-         },
-         "lamina": "pal_kind"
-        },
-        {
-         "tipo": "adjective",
          "en": "Solid",
          "que": {
           "gl": "Adxectivo: como é",
@@ -108691,21 +108293,6 @@
        "repasa": [
         {
          "tipo": "adjective",
-         "en": "Fast",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Rápido",
-         "es": "Rápido",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rápido.",
-          "es": "Señala o coge lo que nombras: rápido."
-         },
-         "lamina": "pal_fast"
-        },
-        {
-         "tipo": "adjective",
          "en": "Salty",
          "que": {
           "gl": "Adxectivo: como é",
@@ -108720,19 +108307,33 @@
          "lamina": "pal_salty"
         },
         {
+         "tipo": "adjective",
+         "en": "Grown-up now",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "Maior agora",
+         "es": "Mayor ahora",
+         "xesto": {
+          "gl": "Poñerse de puntas",
+          "es": "Ponerse de puntillas"
+         },
+         "lamina": "pal_grown_up_now"
+        },
+        {
          "tipo": "noun",
-         "en": "Photo",
+         "en": "Favourite day",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Foto",
-         "es": "Foto",
+         "gl": "Día favorito",
+         "es": "Día favorito",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: foto.",
-          "es": "Señala o coge lo que nombras: foto."
-         },
-         "lamina": "pal_photo"
+          "gl": "Sinalar un día no calendario",
+          "es": "Señalar un día en el calendario"
+         }
         },
         {
          "tipo": "orde",
@@ -108854,8 +108455,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti a palabra nova, «Thank you for everything», e repasa «Fast», «Salty», «Photo», «Calm sea: move the cloth very slowly» co seu xesto.",
-          "es": "Escucha tú la palabra nueva, «Thank you for everything», y repasa «Fast», «Salty», «Photo», «Calm sea: move the cloth very slowly» con su gesto."
+          "gl": "Escoita ti a palabra nova, «Thank you for everything», e repasa «Salty», «Grown-up now», «Favourite day», «Calm sea: move the cloth very slowly» co seu xesto.",
+          "es": "Escucha tú la palabra nueva, «Thank you for everything», y repasa «Salty», «Grown-up now», «Favourite day», «Calm sea: move the cloth very slowly» con su gesto."
          }
         },
         {
@@ -109737,21 +109338,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Kind",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Amable",
-         "es": "Amable",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: amable.",
-          "es": "Señala o coge lo que nombras: amable."
-         },
-         "lamina": "pal_kind"
-        },
-        {
-         "tipo": "adjective",
          "en": "Solid",
          "que": {
           "gl": "Adxectivo: como é",
@@ -109909,21 +109495,6 @@
         },
         {
          "tipo": "adjective",
-         "en": "Fast",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "Rápido",
-         "es": "Rápido",
-         "xesto": {
-          "gl": "Sinala ou colle o que nomeas: rápido.",
-          "es": "Señala o coge lo que nombras: rápido."
-         },
-         "lamina": "pal_fast"
-        },
-        {
-         "tipo": "adjective",
          "en": "Salty",
          "que": {
           "gl": "Adxectivo: como é",
@@ -109938,19 +109509,33 @@
          "lamina": "pal_salty"
         },
         {
+         "tipo": "adjective",
+         "en": "Grown-up now",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "Maior agora",
+         "es": "Mayor ahora",
+         "xesto": {
+          "gl": "Poñerse de puntas",
+          "es": "Ponerse de puntillas"
+         },
+         "lamina": "pal_grown_up_now"
+        },
+        {
          "tipo": "noun",
-         "en": "Photo",
+         "en": "Favourite day",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Foto",
-         "es": "Foto",
+         "gl": "Día favorito",
+         "es": "Día favorito",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: foto.",
-          "es": "Señala o coge lo que nombras: foto."
-         },
-         "lamina": "pal_photo"
+          "gl": "Sinalar un día no calendario",
+          "es": "Señalar un día en el calendario"
+         }
         },
         {
          "tipo": "orde",
@@ -110042,18 +109627,18 @@
         },
         {
          "tipo": "noun",
-         "en": "Pick",
+         "en": "Ballot box",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Escoller",
-         "es": "Elegir",
+         "gl": "Urna",
+         "es": "Urna",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escoller.",
-          "es": "Señala o coge lo que nombras: elegir."
+          "gl": "Meter un papel na urna",
+          "es": "Meter un papel en la urna"
          },
-         "lamina": "pal_pick"
+         "lamina": "pal_ballot_box"
         }
        ],
        "repasa": [],
@@ -110131,8 +109716,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Hang», «paint», «Pick», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Hang», «paint», «Pick», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Hang», «paint», «Ballot box», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Hang», «paint», «Ballot box», y dilas con su gesto."
          }
         },
         {
@@ -110180,15 +109765,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Sabela e a gran votación»: nel saen «Hang», «paint», «Pick».",
-          "es": "Leed el cuento de la semana, «Sabela y la gran votación»: en él salen «Hang», «paint», «Pick»."
+          "gl": "Lede o conto da semana, «Sabela e a gran votación»: nel saen «Hang», «paint», «Ballot box».",
+          "es": "Leed el cuento de la semana, «Sabela y la gran votación»: en él salen «Hang», «paint», «Ballot box»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 1 · «Cores que nacen»: practica o núcleo (Hang, paint, Pick) coa frase «In autumn we mix warm colours.».",
-         "es": "Semana 1 · «Colores que nacen»: practica el núcleo (Hang, paint, Pick) con la frase «In autumn we mix warm colours.».",
+         "gl": "Semana 1 · «Cores que nacen»: practica o núcleo (Hang, paint, Ballot box) coa frase «In autumn we mix warm colours.».",
+         "es": "Semana 1 · «Colores que nacen»: practica el núcleo (Hang, paint, Ballot box) con la frase «In autumn we mix warm colours.».",
          "en": "In autumn we mix warm colours.",
          "pezas": [
           {
@@ -110208,14 +109793,14 @@
            "lamina": "pal_pal_paint"
           },
           {
-           "en": "Pick",
-           "gl": "Escoller",
-           "es": "Elegir",
+           "en": "Ballot box",
+           "gl": "Urna",
+           "es": "Urna",
            "xesto": {
-            "gl": "Sinala ou colle o que nomeas: escoller.",
-            "es": "Señala o coge lo que nombras: elegir."
+            "gl": "Meter un papel na urna",
+            "es": "Meter un papel en la urna"
            },
-           "lamina": "pal_pick"
+           "lamina": "pal_ballot_box"
           }
          ],
          "rutinas": {
@@ -110276,20 +109861,10 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 1, para quen xa as di: engade «Ballot box», «Leader» e «Idea», deste mes, e proba a frase do paso seguinte, «Mix red and yellow paint now!».",
-         "es": "«Colores que nacen», semana 1, para quien ya las dice: añade «Ballot box», «Leader» y «Idea», de este mes, y prueba la frase del paso siguiente, «Mix red and yellow paint now!».",
+         "gl": "«Cores que nacen», semana 1, para quen xa as di: engade «Leader», «Idea» e «Speaking turn», deste mes, e proba a frase do paso seguinte, «Mix red and yellow paint now!».",
+         "es": "«Colores que nacen», semana 1, para quien ya las dice: añade «Leader», «Idea» y «Speaking turn», de este mes, y prueba la frase del paso siguiente, «Mix red and yellow paint now!».",
          "en": "Mix red and yellow paint now!",
          "pezas": [
-          {
-           "en": "Ballot box",
-           "gl": "Urna",
-           "es": "Urna",
-           "xesto": {
-            "gl": "Meter un papel na urna",
-            "es": "Meter un papel en la urna"
-           },
-           "lamina": "pal_ballot_box"
-          },
           {
            "en": "Leader",
            "gl": "Líder",
@@ -110309,58 +109884,68 @@
             "es": "Tocar la cabeza y abrir la mano"
            },
            "lamina": "pal_idea"
+          },
+          {
+           "en": "Speaking turn",
+           "gl": "Quenda de palabra",
+           "es": "Turno de palabra",
+           "xesto": {
+            "gl": "Pasar o micrófono imaxinario",
+            "es": "Pasar el micrófono imaginario"
+           },
+           "lamina": "pal_speaking_turn"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 1 · «Cores que nacen» · máis): \"Ballot box\", mentres botas a auga.",
-           "es": "En el baño (sem. 1 · «Colores que nacen» · más): \"Ballot box\", mientras echas el agua.",
-           "en": "Ballot box",
+           "gl": "No baño (sem. 1 · «Cores que nacen» · máis): \"Leader\", mentres botas a auga.",
+           "es": "En el baño (sem. 1 · «Colores que nacen» · más): \"Leader\", mientras echas el agua.",
+           "en": "Leader",
            "xesto": {
             "gl": "Pendurar unha estrela imaxinaria no alto",
             "es": "Colgar una estrella imaginaria en lo alto"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 1 · «Cores que nacen» · máis): \"Ballot box\", ao sentar á mesa.",
-           "es": "En la comida (sem. 1 · «Colores que nacen» · más): \"Ballot box\", al sentar a la mesa.",
-           "en": "Ballot box",
+           "gl": "Na comida (sem. 1 · «Cores que nacen» · máis): \"Leader\", ao sentar á mesa.",
+           "es": "En la comida (sem. 1 · «Colores que nacen» · más): \"Leader\", al sentar a la mesa.",
+           "en": "Leader",
            "xesto": {
             "gl": "Pendurar unha estrela imaxinaria no alto",
             "es": "Colgar una estrella imaginaria en lo alto"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 1 · «Cores que nacen» · máis): \"Ballot box\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 1 · «Colores que nacen» · más): \"Ballot box\", mirando por la ventana en la silla.",
-           "en": "Ballot box",
+           "gl": "No coche (sem. 1 · «Cores que nacen» · máis): \"Leader\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 1 · «Colores que nacen» · más): \"Leader\", mirando por la ventana en la silla.",
+           "en": "Leader",
            "xesto": {
             "gl": "Pendurar unha estrela imaxinaria no alto",
             "es": "Colgar una estrella imaginaria en lo alto"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 1 · «Cores que nacen» · máis): \"Ballot box\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 1 · «Colores que nacen» · más): \"Ballot box\", mientras ponemos la ropa.",
-           "en": "Ballot box",
+           "gl": "Ao vestirse (sem. 1 · «Cores que nacen» · máis): \"Leader\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 1 · «Colores que nacen» · más): \"Leader\", mientras ponemos la ropa.",
+           "en": "Leader",
            "xesto": {
             "gl": "Pendurar unha estrela imaxinaria no alto",
             "es": "Colgar una estrella imaginaria en lo alto"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 1 · «Cores que nacen» · máis): \"Ballot box\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 1 · «Colores que nacen» · más): \"Ballot box\", con voz suave antes del cuento.",
-           "en": "Ballot box",
+           "gl": "Antes de durmir (sem. 1 · «Cores que nacen» · máis): \"Leader\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 1 · «Colores que nacen» · más): \"Leader\", con voz suave antes del cuento.",
+           "en": "Leader",
            "xesto": {
             "gl": "Pendurar unha estrela imaxinaria no alto",
             "es": "Colgar una estrella imaginaria en lo alto"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 1 · «Cores que nacen» · máis): \"Ballot box\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 1 · «Colores que nacen» · más): \"Ballot box\", al aire libre con su gesto.",
-           "en": "Ballot box",
+           "gl": "No parque (sem. 1 · «Cores que nacen» · máis): \"Leader\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 1 · «Colores que nacen» · más): \"Leader\", al aire libre con su gesto.",
+           "en": "Leader",
            "xesto": {
             "gl": "Pendurar unha estrela imaxinaria no alto",
             "es": "Colgar una estrella imaginaria en lo alto"
@@ -110514,18 +110099,18 @@
         },
         {
          "tipo": "noun",
-         "en": "Pick",
+         "en": "Ballot box",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Escoller",
-         "es": "Elegir",
+         "gl": "Urna",
+         "es": "Urna",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escoller.",
-          "es": "Señala o coge lo que nombras: elegir."
+          "gl": "Meter un papel na urna",
+          "es": "Meter un papel en la urna"
          },
-         "lamina": "pal_pick"
+         "lamina": "pal_ballot_box"
         }
        ],
        "novas": [
@@ -111054,18 +110639,18 @@
         },
         {
          "tipo": "noun",
-         "en": "Pick",
+         "en": "Ballot box",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Escoller",
-         "es": "Elegir",
+         "gl": "Urna",
+         "es": "Urna",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escoller.",
-          "es": "Señala o coge lo que nombras: elegir."
+          "gl": "Meter un papel na urna",
+          "es": "Meter un papel en la urna"
          },
-         "lamina": "pal_pick"
+         "lamina": "pal_ballot_box"
         },
         {
          "tipo": "noun",
@@ -112241,18 +111826,18 @@
         },
         {
          "tipo": "noun",
-         "en": "Pick",
+         "en": "Ballot box",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Escoller",
-         "es": "Elegir",
+         "gl": "Urna",
+         "es": "Urna",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escoller.",
-          "es": "Señala o coge lo que nombras: elegir."
+          "gl": "Meter un papel na urna",
+          "es": "Meter un papel en la urna"
          },
-         "lamina": "pal_pick"
+         "lamina": "pal_ballot_box"
         },
         {
          "tipo": "orde",
@@ -114814,18 +114399,18 @@
         },
         {
          "tipo": "noun",
-         "en": "Pick",
+         "en": "Ballot box",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Escoller",
-         "es": "Elegir",
+         "gl": "Urna",
+         "es": "Urna",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escoller.",
-          "es": "Señala o coge lo que nombras: elegir."
+          "gl": "Meter un papel na urna",
+          "es": "Meter un papel en la urna"
          },
-         "lamina": "pal_pick"
+         "lamina": "pal_ballot_box"
         },
         {
          "tipo": "noun",
@@ -120282,18 +119867,18 @@
         },
         {
          "tipo": "noun",
-         "en": "Pick",
+         "en": "Ballot box",
          "que": {
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Escoller",
-         "es": "Elegir",
+         "gl": "Urna",
+         "es": "Urna",
          "xesto": {
-          "gl": "Sinala ou colle o que nomeas: escoller.",
-          "es": "Señala o coge lo que nombras: elegir."
+          "gl": "Meter un papel na urna",
+          "es": "Meter un papel en la urna"
          },
-         "lamina": "pal_pick"
+         "lamina": "pal_ballot_box"
         },
         {
          "tipo": "verb",
@@ -132000,8 +131585,8 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 33, para quen xa as di: engade «Watch the glitter settle», «Mood meter» e «Emotion card», deste mes, e proba a frase do paso seguinte, «It is dark, so use torch!».",
-         "es": "«Mensajes de luz», semana 33, para quien ya las dice: añade «Watch the glitter settle», «Mood meter» y «Emotion card», de este mes, y prueba la frase del paso siguiente, «It is dark, so use torch!».",
+         "gl": "«Mensaxes de luz», semana 33, para quen xa as di: engade «Watch the glitter settle», «Understand» e «Mood meter», deste mes, e proba a frase do paso seguinte, «It is dark, so use torch!».",
+         "es": "«Mensajes de luz», semana 33, para quien ya las dice: añade «Watch the glitter settle», «Understand» y «Mood meter», de este mes, y prueba la frase del paso siguiente, «It is dark, so use torch!».",
          "en": "It is dark, so use torch!",
          "pezas": [
           {
@@ -132015,6 +131600,16 @@
            "lamina": "pal_watch_the_glitter_settle"
           },
           {
+           "en": "Understand",
+           "gl": "Entender",
+           "es": "Entender",
+           "xesto": {
+            "gl": "Asentir e sinalar a cabeza",
+            "es": "Asentir y señalar la cabeza"
+           },
+           "lamina": "pal_understand"
+          },
+          {
            "en": "Mood meter",
            "gl": "Termómetro das emocións",
            "es": "Termómetro de las emociones",
@@ -132023,16 +131618,6 @@
             "es": "Subir y bajar el brazo"
            },
            "lamina": "pal_mood_meter"
-          },
-          {
-           "en": "Emotion card",
-           "gl": "Tarxeta de emocións",
-           "es": "Tarjeta de emociones",
-           "xesto": {
-            "gl": "Amosar unha cara",
-            "es": "Enseñar una cara"
-           },
-           "lamina": "pal_emotion_card"
           }
          ],
          "rutinas": {
@@ -132703,10 +132288,20 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 34, para quen xa as di: engade «Watch the glitter settle», «Peace table» e «Both sides», deste mes, e proba a frase do paso seguinte, «We watch and answer every question.».",
-         "es": "«Mensajes de luz», semana 34, para quien ya las dice: añade «Watch the glitter settle», «Peace table» y «Both sides», de este mes, y prueba la frase del paso siguiente, «We watch and answer every question.».",
+         "gl": "«Mensaxes de luz», semana 34, para quen xa as di: engade «Understand», «Watch the glitter settle» e «Peace table», deste mes, e proba a frase do paso seguinte, «We watch and answer every question.».",
+         "es": "«Mensajes de luz», semana 34, para quien ya las dice: añade «Understand», «Watch the glitter settle» y «Peace table», de este mes, y prueba la frase del paso siguiente, «We watch and answer every question.».",
          "en": "We watch and answer every question.",
          "pezas": [
+          {
+           "en": "Understand",
+           "gl": "Entender",
+           "es": "Entender",
+           "xesto": {
+            "gl": "Asentir e sinalar a cabeza",
+            "es": "Asentir y señalar la cabeza"
+           },
+           "lamina": "pal_understand"
+          },
           {
            "en": "Watch the glitter settle",
            "gl": "Ver baixar a purpurina",
@@ -132726,68 +132321,58 @@
             "es": "Sentarse frente a frente"
            },
            "lamina": "pal_peace_table"
-          },
-          {
-           "en": "Both sides",
-           "gl": "As dúas partes",
-           "es": "Las dos partes",
-           "xesto": {
-            "gl": "Sinalar a un e a outro",
-            "es": "Señalar a uno y a otro"
-           },
-           "lamina": "pal_both_sides"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 34 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", mentres botas a auga.",
-           "es": "En el baño (sem. 34 · «Mensajes de luz» · más): \"Watch the glitter settle\", mientras echas el agua.",
-           "en": "Watch the glitter settle",
+           "gl": "No baño (sem. 34 · «Mensaxes de luz» · máis): \"Understand\", mentres botas a auga.",
+           "es": "En el baño (sem. 34 · «Mensajes de luz» · más): \"Understand\", mientras echas el agua.",
+           "en": "Understand",
            "xesto": {
             "gl": "Debuxar un círculo grande co dedo",
             "es": "Dibujar un círculo grande con el dedo"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 34 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", ao sentar á mesa.",
-           "es": "En la comida (sem. 34 · «Mensajes de luz» · más): \"Watch the glitter settle\", al sentar a la mesa.",
-           "en": "Watch the glitter settle",
+           "gl": "Na comida (sem. 34 · «Mensaxes de luz» · máis): \"Understand\", ao sentar á mesa.",
+           "es": "En la comida (sem. 34 · «Mensajes de luz» · más): \"Understand\", al sentar a la mesa.",
+           "en": "Understand",
            "xesto": {
             "gl": "Debuxar un círculo grande co dedo",
             "es": "Dibujar un círculo grande con el dedo"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 34 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 34 · «Mensajes de luz» · más): \"Watch the glitter settle\", mirando por la ventana en la silla.",
-           "en": "Watch the glitter settle",
+           "gl": "No coche (sem. 34 · «Mensaxes de luz» · máis): \"Understand\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 34 · «Mensajes de luz» · más): \"Understand\", mirando por la ventana en la silla.",
+           "en": "Understand",
            "xesto": {
             "gl": "Debuxar un círculo grande co dedo",
             "es": "Dibujar un círculo grande con el dedo"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 34 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 34 · «Mensajes de luz» · más): \"Watch the glitter settle\", mientras ponemos la ropa.",
-           "en": "Watch the glitter settle",
+           "gl": "Ao vestirse (sem. 34 · «Mensaxes de luz» · máis): \"Understand\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 34 · «Mensajes de luz» · más): \"Understand\", mientras ponemos la ropa.",
+           "en": "Understand",
            "xesto": {
             "gl": "Debuxar un círculo grande co dedo",
             "es": "Dibujar un círculo grande con el dedo"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 34 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 34 · «Mensajes de luz» · más): \"Watch the glitter settle\", con voz suave antes del cuento.",
-           "en": "Watch the glitter settle",
+           "gl": "Antes de durmir (sem. 34 · «Mensaxes de luz» · máis): \"Understand\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 34 · «Mensajes de luz» · más): \"Understand\", con voz suave antes del cuento.",
+           "en": "Understand",
            "xesto": {
             "gl": "Debuxar un círculo grande co dedo",
             "es": "Dibujar un círculo grande con el dedo"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 34 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 34 · «Mensajes de luz» · más): \"Watch the glitter settle\", al aire libre con su gesto.",
-           "en": "Watch the glitter settle",
+           "gl": "No parque (sem. 34 · «Mensaxes de luz» · máis): \"Understand\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 34 · «Mensajes de luz» · más): \"Understand\", al aire libre con su gesto.",
+           "en": "Understand",
            "xesto": {
             "gl": "Debuxar un círculo grande co dedo",
             "es": "Dibujar un círculo grande con el dedo"
@@ -133471,10 +133056,20 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 35, para quen xa as di: engade «Watch the glitter settle», «Kindness jar» e «Buddy bench», deste mes, e proba a frase do paso seguinte, «We understand the message because it glows.».",
-         "es": "«Mensajes de luz», semana 35, para quien ya las dice: añade «Watch the glitter settle», «Kindness jar» y «Buddy bench», de este mes, y prueba la frase del paso siguiente, «We understand the message because it glows.».",
+         "gl": "«Mensaxes de luz», semana 35, para quen xa as di: engade «Understand», «Watch the glitter settle» e «Kindness jar», deste mes, e proba a frase do paso seguinte, «We understand the message because it glows.».",
+         "es": "«Mensajes de luz», semana 35, para quien ya las dice: añade «Understand», «Watch the glitter settle» y «Kindness jar», de este mes, y prueba la frase del paso siguiente, «We understand the message because it glows.».",
          "en": "We understand the message because it glows.",
          "pezas": [
+          {
+           "en": "Understand",
+           "gl": "Entender",
+           "es": "Entender",
+           "xesto": {
+            "gl": "Asentir e sinalar a cabeza",
+            "es": "Asentir y señalar la cabeza"
+           },
+           "lamina": "pal_understand"
+          },
           {
            "en": "Watch the glitter settle",
            "gl": "Ver baixar a purpurina",
@@ -133494,68 +133089,58 @@
             "es": "Meter un papel en el bote"
            },
            "lamina": "pal_kindness_jar"
-          },
-          {
-           "en": "Buddy bench",
-           "gl": "Banco dos amigos",
-           "es": "Banco de los amigos",
-           "xesto": {
-            "gl": "Sentarse e facer sitio",
-            "es": "Sentarse y hacer sitio"
-           },
-           "lamina": "pal_buddy_bench"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 35 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", mentres botas a auga.",
-           "es": "En el baño (sem. 35 · «Mensajes de luz» · más): \"Watch the glitter settle\", mientras echas el agua.",
-           "en": "Watch the glitter settle",
+           "gl": "No baño (sem. 35 · «Mensaxes de luz» · máis): \"Understand\", mentres botas a auga.",
+           "es": "En el baño (sem. 35 · «Mensajes de luz» · más): \"Understand\", mientras echas el agua.",
+           "en": "Understand",
            "xesto": {
             "gl": "Creación e execución dunha secuencia propia de tres movementos.",
             "es": "Creación y ejecución de una secuencia propia de tres movimientos."
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 35 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", ao sentar á mesa.",
-           "es": "En la comida (sem. 35 · «Mensajes de luz» · más): \"Watch the glitter settle\", al sentar a la mesa.",
-           "en": "Watch the glitter settle",
+           "gl": "Na comida (sem. 35 · «Mensaxes de luz» · máis): \"Understand\", ao sentar á mesa.",
+           "es": "En la comida (sem. 35 · «Mensajes de luz» · más): \"Understand\", al sentar a la mesa.",
+           "en": "Understand",
            "xesto": {
             "gl": "Creación e execución dunha secuencia propia de tres movementos.",
             "es": "Creación y ejecución de una secuencia propia de tres movimientos."
            }
           },
           "coche": {
-           "gl": "No coche (sem. 35 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 35 · «Mensajes de luz» · más): \"Watch the glitter settle\", mirando por la ventana en la silla.",
-           "en": "Watch the glitter settle",
+           "gl": "No coche (sem. 35 · «Mensaxes de luz» · máis): \"Understand\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 35 · «Mensajes de luz» · más): \"Understand\", mirando por la ventana en la silla.",
+           "en": "Understand",
            "xesto": {
             "gl": "Creación e execución dunha secuencia propia de tres movementos.",
             "es": "Creación y ejecución de una secuencia propia de tres movimientos."
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 35 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 35 · «Mensajes de luz» · más): \"Watch the glitter settle\", mientras ponemos la ropa.",
-           "en": "Watch the glitter settle",
+           "gl": "Ao vestirse (sem. 35 · «Mensaxes de luz» · máis): \"Understand\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 35 · «Mensajes de luz» · más): \"Understand\", mientras ponemos la ropa.",
+           "en": "Understand",
            "xesto": {
             "gl": "Creación e execución dunha secuencia propia de tres movementos.",
             "es": "Creación y ejecución de una secuencia propia de tres movimientos."
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 35 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 35 · «Mensajes de luz» · más): \"Watch the glitter settle\", con voz suave antes del cuento.",
-           "en": "Watch the glitter settle",
+           "gl": "Antes de durmir (sem. 35 · «Mensaxes de luz» · máis): \"Understand\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 35 · «Mensajes de luz» · más): \"Understand\", con voz suave antes del cuento.",
+           "en": "Understand",
            "xesto": {
             "gl": "Creación e execución dunha secuencia propia de tres movementos.",
             "es": "Creación y ejecución de una secuencia propia de tres movimientos."
            }
           },
           "parque": {
-           "gl": "No parque (sem. 35 · «Mensaxes de luz» · máis): \"Watch the glitter settle\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 35 · «Mensajes de luz» · más): \"Watch the glitter settle\", al aire libre con su gesto.",
-           "en": "Watch the glitter settle",
+           "gl": "No parque (sem. 35 · «Mensaxes de luz» · máis): \"Understand\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 35 · «Mensajes de luz» · más): \"Understand\", al aire libre con su gesto.",
+           "en": "Understand",
            "xesto": {
             "gl": "Creación e execución dunha secuencia propia de tres movementos.",
             "es": "Creación y ejecución de una secuencia propia de tres movimientos."
@@ -134056,8 +133641,8 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 36, para quen xa as di: engade «Watch the glitter settle», «Self-care» e «Quiet time», deste mes, e proba a frase do paso seguinte, «Blow the straw and listen close!».",
-         "es": "«Mensajes de luz», semana 36, para quien ya las dice: añade «Watch the glitter settle», «Self-care» y «Quiet time», de este mes, y prueba la frase del paso siguiente, «Blow the straw and listen close!».",
+         "gl": "«Mensaxes de luz», semana 36, para quen xa as di: engade «Watch the glitter settle», «Understand» e «Self-care», deste mes, e proba a frase do paso seguinte, «Blow the straw and listen close!».",
+         "es": "«Mensajes de luz», semana 36, para quien ya las dice: añade «Watch the glitter settle», «Understand» y «Self-care», de este mes, y prueba la frase del paso siguiente, «Blow the straw and listen close!».",
          "en": "Blow the straw and listen close!",
          "pezas": [
           {
@@ -134071,6 +133656,16 @@
            "lamina": "pal_watch_the_glitter_settle"
           },
           {
+           "en": "Understand",
+           "gl": "Entender",
+           "es": "Entender",
+           "xesto": {
+            "gl": "Asentir e sinalar a cabeza",
+            "es": "Asentir y señalar la cabeza"
+           },
+           "lamina": "pal_understand"
+          },
+          {
            "en": "Self-care",
            "gl": "Autocoidado",
            "es": "Autocuidado",
@@ -134079,16 +133674,6 @@
             "es": "Abrazarse a sí mismo"
            },
            "lamina": "pal_self_care"
-          },
-          {
-           "en": "Quiet time",
-           "gl": "Tempo tranquilo",
-           "es": "Tiempo tranquilo",
-           "xesto": {
-            "gl": "Sentarse en silencio",
-            "es": "Sentarse en silencio"
-           },
-           "lamina": "pal_quiet_time"
           }
          ],
          "rutinas": {

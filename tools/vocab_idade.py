@@ -264,6 +264,16 @@ PENDENTES_FRANK = {
 # Frank, 26/11/2026: «Todo está aprobado y se debe hacer». Se aplican todas;
 # la palabra que ya era nueva en otra edad vuelve aquí como repaso («volve»).
 SUBST = PROPOSTAS
+
+# O-20261217-7: las palabras del currículo de Cambridge/Oxford de cada edad son
+# las que esa edad tiene que aprender; ninguna se sustituye por otra.
+sys.path.insert(0, str(Path(__file__).resolve().parent / "curriculo"))
+from curriculo_2_6 import CURRICULO  # noqa: E402
+
+for _curso, _semanas in CURRICULO.items():
+    _nucleo = {w.strip() for _, ws, *_r in _semanas for w in ws.split(",")}
+    SUBST[_curso] = {v: n for v, n in SUBST.get(_curso, {}).items()
+                     if v.strip("!.?¡¿ ").lower() not in _nucleo}
 ORDE_CURSOS = ["curso_0_2", "curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
 
 # Palabras o expresiones que el gate considera ajenas a la edad (las viejas).
