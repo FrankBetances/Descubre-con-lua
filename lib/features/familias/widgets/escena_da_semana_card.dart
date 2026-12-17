@@ -186,7 +186,84 @@ class EscenaDaSemanaCard extends StatelessWidget {
                 ),
               ),
             ),
-          if (conPreguntas && escena.cadena.isNotEmpty) ...[
+          // O-20261217-3: el diálogo de Lúa, paso a paso, como el proyecto
+          // de 0-2: de lo que ya sabe a llevarlo a casa.
+          if (conPreguntas && escena.dialogo.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Text(
+              isGl
+                  ? 'O PROXECTO DA SEMANA, PASO A PASO'
+                  : 'EL PROYECTO DE LA SEMANA, PASO A PASO',
+              key: const Key('escena_semana_preguntas'),
+              style: kicker,
+            ),
+            const SizedBox(height: 6),
+            for (final (i, d) in escena.dialogo.indexed)
+              Padding(
+                key: Key('escena_semana_paso_${i + 1}'),
+                padding: const EdgeInsets.only(bottom: 12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Paso ${i + 1} · ${d.nomeFase.resolve(lang)}',
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w800,
+                        color: AppTheme.textSecondary,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    BotonEscuchar(
+                      audioService: audioService,
+                      texto: d.en,
+                      language: AppLanguage.en,
+                      interfaz: lang,
+                      style: estiloIngles(d.en, paraNeno: true),
+                      significado: d.significado,
+                      comoChip: true,
+                      descripcion: d.en,
+                    ),
+                    Text(
+                      d.significado.resolve(lang),
+                      style: const TextStyle(
+                          fontSize: 14,
+                          color: AppTheme.textPrimary,
+                          height: 1.3),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      isGl ? 'Lúa amplía:' : 'Lúa amplía:',
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w800,
+                        color: AppTheme.textSecondary,
+                      ),
+                    ),
+                    BotonEscuchar(
+                      audioService: audioService,
+                      texto: d.respuesta,
+                      language: AppLanguage.en,
+                      interfaz: lang,
+                      style: estiloIngles(d.respuesta, paraNeno: true),
+                      significado: d.respuestaSignificado,
+                      comoChip: true,
+                      descripcion: d.respuesta,
+                    ),
+                    Text(
+                      d.respuestaSignificado.resolve(lang),
+                      style: const TextStyle(
+                          fontSize: 14,
+                          color: AppTheme.textPrimary,
+                          height: 1.3),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+          if (conPreguntas &&
+              escena.dialogo.isEmpty &&
+              escena.cadena.isNotEmpty) ...[
             const SizedBox(height: 12),
             Text(
               isGl

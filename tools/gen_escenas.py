@@ -160,6 +160,17 @@ def capas_da_escena(tema: dict, propias: list[str], repasa: list[str], cadena: l
     }
 
 
+# O-20261217-3: las seis fases del diálogo de Lúa, en orden.
+FASES = ("ancla", "nombre", "cualidad", "accion", "porque", "casa")
+
+
+def dialogo_de(curso: str) -> dict:
+    try:
+        return importlib.import_module(f"escenas.dialogo_{curso}").DIALOGO
+    except ModuleNotFoundError:
+        return {}
+
+
 def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
     def palabra(k: str) -> dict:
         e = principal(entradas[k])
@@ -190,7 +201,12 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
                 preg["respuesta"] = resp
                 preg["opciones"] = opciones[giro:] + opciones[:giro]
             cadena.append(preg)
-        usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"]))
+        dialogo = [
+            dict(zip(("fase", "palabra", "en", "r_en", "es", "r_es", "gl", "r_gl"), (FASES[n], *paso)))
+            for n, paso in enumerate(dialogo_de(curso).get((esc["mes"], esc["semana"]), []))
+        ]
+        usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"])
+                        | {d["palabra"] for d in dialogo})
         tema = temas[(curso, esc["mes"], esc["semana"])]
         out.append({
             "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",
@@ -202,6 +218,8 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             "conexiones": [dict(zip(("de", "tipo", "a"), c.split(">"))) for c in esc["conexiones"]],
             "repasa": esc["repasa"],
             "cadena": cadena,
+            # O-20261217-3: el diálogo escalonado de Lúa (2 a 6 años).
+            **({"dialogo": dialogo} if dialogo else {}),
             "palabras": {k: palabra(k) for k in usadas},
             # O-20261217-2: el núcleo, la capa de más y la de apoyo de la
             # semana, con sus rutinas de casa, salen de la propia escena, como
@@ -232,6 +250,7 @@ def main() -> int:
         faltan = sorted({k for e in escenas for k in
                          [e["centro"], *e["satelites"], *e["repasa"]]
                          + [x for p in e["cadena"] for x in ([p[1]] if p[1] else []) + list(p[2])]
+                         + [d[0] for d in dialogo_de(curso).get((e["mes"], e["semana"]), [])]
                          if k not in entradas})
         if faltan:
             fallos.append(f"{curso}: palabras que no están en el catálogo: {faltan}")
@@ -255,6 +274,9 @@ def main() -> int:
         for e in escenas:
             for (_t, _r, _x, en, es, gl) in e["cadena"]:
                 nuevo.setdefault(en, {"gl": gl, "es": es})
+            for (_l, en, r_en, es, r_es, gl, r_gl) in dialogo_de(curso).get((e["mes"], e["semana"]), []):
+                nuevo.setdefault(en, {"gl": gl, "es": es})
+                nuevo.setdefault(r_en, {"gl": r_gl, "es": r_es})
     if nuevo != sig["significados"]:
         if check:
             fallos.append("significados.json no tiene el significado de todas las preguntas: corre python3 tools/gen_escenas.py")

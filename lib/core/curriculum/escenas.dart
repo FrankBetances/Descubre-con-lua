@@ -75,6 +75,50 @@ class PreguntaEscena {
       );
 }
 
+/// O-20261217-3: un paso del diálogo escalonado de Lúa. Lúa pregunta, el
+/// niño contesta y Lúa amplía su respuesta (lectura dialógica). Las seis
+/// fases, en orden: ancla (lo que ya sabe), nombre, cualidad, accion,
+/// porque y casa.
+class PasoDialogo {
+  final String fase;
+  final String lamina;
+  final String en;
+  final LocalizedString significado;
+  final String respuesta;
+  final LocalizedString respuestaSignificado;
+
+  const PasoDialogo({
+    required this.fase,
+    required this.lamina,
+    required this.en,
+    required this.significado,
+    required this.respuesta,
+    required this.respuestaSignificado,
+  });
+
+  /// El nombre de la fase para la persona adulta.
+  LocalizedString get nomeFase => switch (fase) {
+        'ancla' =>
+          const LocalizedString(gl: 'O que xa sabe', es: 'Lo que ya sabe'),
+        'casa' => const LocalizedString(gl: 'Na casa', es: 'En casa'),
+        'porque' => const LocalizedString(
+            gl: 'Que pasa e por que', es: 'Qué pasa y por qué'),
+        _ => const LocalizedString(
+            gl: 'Unha pregunta leva a outra', es: 'Una pregunta lleva a otra'),
+      };
+
+  factory PasoDialogo.fromJson(Map<String, dynamic> j) => PasoDialogo(
+        fase: j['fase'] as String,
+        lamina: j['palabra'] as String,
+        en: j['en'] as String,
+        significado:
+            LocalizedString(gl: j['gl'] as String, es: j['es'] as String),
+        respuesta: j['r_en'] as String,
+        respuestaSignificado:
+            LocalizedString(gl: j['r_gl'] as String, es: j['r_es'] as String),
+      );
+}
+
 /// Cómo se conectan dos palabras de la escena: `star` está en `night`.
 class ConexionEscena {
   final String de;
@@ -106,6 +150,9 @@ class EscenaSemana {
   final List<ConexionEscena> conexiones;
   final List<String> repasa;
   final List<PreguntaEscena> cadena;
+
+  /// O-20261217-3: el diálogo escalonado de Lúa (vacío en 0-2).
+  final List<PasoDialogo> dialogo;
   final Map<String, PalabraEscena> palabras;
 
   /// O-20261217-2: núcleo, más y apoyo de la semana, con sus rutinas de
@@ -124,6 +171,7 @@ class EscenaSemana {
     this.conexiones = const [],
     required this.repasa,
     required this.cadena,
+    this.dialogo = const [],
     required this.palabras,
     this.capas = const {},
   });
@@ -163,6 +211,10 @@ class EscenaSemana {
         cadena: [
           for (final p in j['cadena'] as List)
             PreguntaEscena.fromJson(p as Map<String, dynamic>),
+        ],
+        dialogo: [
+          for (final p in (j['dialogo'] as List?) ?? [])
+            PasoDialogo.fromJson(p as Map<String, dynamic>),
         ],
         palabras: {
           for (final e in (j['palabras'] as Map<String, dynamic>).entries)

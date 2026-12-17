@@ -1182,6 +1182,12 @@ void main() {
       );
 
       // Abrir a lección do día dende Hoxe e verificar os 2 pasos de palabra.
+      // O proxecto da semana (O-20261217-3) alonga Hoxe: hai que volver subir.
+      await tester.scrollUntilVisible(
+        find.byKey(const Key('learn_empezar')),
+        -300,
+        scrollable: find.byType(Scrollable).first,
+      );
       await tester.ensureVisible(find.byKey(const Key('learn_empezar')));
       await Pasarela.asentar(tester);
       await tester.tap(find.byKey(const Key('learn_empezar')));

@@ -116,6 +116,19 @@ def main() -> int:
                     for k in ops:
                         if not pals[k]["lamina"]:
                             fallos.append(f"{n} pregunta {i}: {k} no tiene lámina")
+            # O-20261217-3: de 2 a 6 años, la actividad con Lúa es un diálogo
+            # escalonado de seis pasos (ancla, nombre, cualidad, acción, qué pasa,
+            # casa), con pregunta y respuesta ampliada en las tres lenguas.
+            if curso != "curso_0_2":
+                dia = e.get("dialogo", [])
+                fases = [d["fase"] for d in dia]
+                if fases != ["ancla", "nombre", "cualidad", "accion", "porque", "casa"]:
+                    fallos.append(f"{n}: el diálogo de Lúa no tiene los seis pasos ({fases})")
+                for i, d in enumerate(dia, 1):
+                    if not all(d.get(x) for x in ("en", "es", "gl", "r_en", "r_es", "r_gl")):
+                        fallos.append(f"{n} paso {i}: le falta pregunta o respuesta en una lengua")
+                    if d.get("palabra") not in pals or not pals[d["palabra"]]["lamina"]:
+                        fallos.append(f"{n} paso {i}: {d.get('palabra')} no tiene lámina en la escena")
             for k, w in pals.items():
                 c = curso_de.get(w["id"])
                 if c is None:

@@ -156,6 +156,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "yellow",
+     "en": "Remember yellow? What yellow thing do we pass around?",
+     "r_en": "A yellow ball! We pass it around the circle.",
+     "es": "¿Te acuerdas del amarillo? ¿Qué cosa amarilla pasamos?",
+     "r_es": "¡Una pelota amarilla! La pasamos por el círculo.",
+     "gl": "Lémbraste do amarelo? Que cousa amarela pasamos?",
+     "r_gl": "Unha pelota amarela! Pasámola polo círculo."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "circle",
+     "en": "How do we sit in our assembly?",
+     "r_en": "We sit in a circle, all together.",
+     "es": "¿Cómo nos sentamos en la asamblea?",
+     "r_es": "Nos sentamos en círculo, todos juntos.",
+     "gl": "Como sentamos na asemblea?",
+     "r_gl": "Sentamos en círculo, todos xuntos."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "friend",
+     "en": "Who is next to you in the circle?",
+     "r_en": "My friend is next to me. A good friend!",
+     "es": "¿Quién está a tu lado en el círculo?",
+     "r_es": "Mi amigo está a mi lado. ¡Un buen amigo!",
+     "gl": "Quen está ao teu lado no círculo?",
+     "r_gl": "O meu amigo está ao meu lado. Un bo amigo!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "ears",
+     "en": "What do we do with our ears when a friend talks?",
+     "r_en": "We listen with our ears.",
+     "es": "¿Qué hacemos con las orejas cuando habla un amigo?",
+     "r_es": "Escuchamos con las orejas.",
+     "gl": "Que facemos coas orellas cando fala un amigo?",
+     "r_gl": "Escoitamos coas orellas."
+    },
+    {
+     "fase": "porque",
+     "palabra": "turn",
+     "en": "Why do we wait for our turn?",
+     "r_en": "We wait because everybody wants to talk.",
+     "es": "¿Por qué esperamos nuestro turno?",
+     "r_es": "Esperamos porque todos quieren hablar.",
+     "gl": "Por que agardamos a nosa quenda?",
+     "r_gl": "Agardamos porque todos queren falar."
+    },
+    {
+     "fase": "casa",
+     "palabra": "quiet",
+     "en": "At dinner, who talks first? Can you be quiet and listen?",
+     "r_en": "Mum talks first. I am quiet and I listen.",
+     "es": "En la cena, ¿quién habla primero? ¿Puedes estar en silencio y escuchar?",
+     "r_es": "Mamá habla primero. Yo estoy en silencio y escucho.",
+     "gl": "Na cea, quen fala primeiro? Podes estar en silencio e escoitar?",
+     "r_gl": "Mamá fala primeiro. Eu estou en silencio e escoito."
+    }
+   ],
    "palabras": {
     "circle": {
      "clave": "circle",
@@ -641,6 +703,68 @@
       "circle",
       "team"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "circle",
+     "en": "Remember our circle? Today we make two teams in the circle.",
+     "r_en": "Two teams in the circle!",
+     "es": "¿Te acuerdas del círculo? Hoy hacemos dos equipos en el círculo.",
+     "r_es": "¡Dos equipos en el círculo!",
+     "gl": "Lémbraste do círculo? Hoxe facemos dous equipos no círculo.",
+     "r_gl": "Dous equipos no círculo!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "team",
+     "en": "What is this group of friends called?",
+     "r_en": "It is a team. We play together.",
+     "es": "¿Cómo se llama este grupo de amigos?",
+     "r_es": "Es un equipo. Jugamos juntos.",
+     "gl": "Como se chama este grupo de amigos?",
+     "r_gl": "É un equipo. Xogamos xuntos."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "blue",
+     "en": "What colours are the two teams?",
+     "r_en": "One team is yellow and one team is blue.",
+     "es": "¿De qué colores son los dos equipos?",
+     "r_es": "Un equipo es amarillo y el otro es azul.",
+     "gl": "De que cores son os dous equipos?",
+     "r_gl": "Un equipo é amarelo e o outro é azul."
+    },
+    {
+     "fase": "accion",
+     "palabra": "leader",
+     "en": "What does the leader do?",
+     "r_en": "The leader helps the team and shows the way.",
+     "es": "¿Qué hace el líder?",
+     "r_es": "El líder ayuda al equipo y enseña el camino.",
+     "gl": "Que fai o líder?",
+     "r_gl": "O líder axuda ao equipo e ensina o camiño."
+    },
+    {
+     "fase": "porque",
+     "palabra": "together",
+     "en": "Why is a team strong?",
+     "r_en": "A team is strong because we help each other.",
+     "es": "¿Por qué es fuerte un equipo?",
+     "r_es": "Un equipo es fuerte porque nos ayudamos.",
+     "gl": "Por que é forte un equipo?",
+     "r_gl": "Un equipo é forte porque nos axudamos."
+    },
+    {
+     "fase": "casa",
+     "palabra": "help",
+     "en": "At home, who is in your team? How do you help?",
+     "r_en": "My family is my team. I help to set the table.",
+     "es": "En casa, ¿quién está en tu equipo? ¿Cómo ayudas?",
+     "r_es": "Mi familia es mi equipo. Ayudo a poner la mesa.",
+     "gl": "Na casa, quen está no teu equipo? Como axudas?",
+     "r_gl": "A miña familia é o meu equipo. Axudo a poñer a mesa."
     }
    ],
    "palabras": {
@@ -1146,6 +1270,68 @@
       "friend",
       "problem"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "team",
+     "en": "Remember the yellow team and the blue team? They need green paint.",
+     "r_en": "They need green, but they have yellow and blue!",
+     "es": "¿Te acuerdas del equipo amarillo y del azul? Necesitan pintura verde.",
+     "r_es": "¡Necesitan verde, pero tienen amarillo y azul!",
+     "gl": "Lémbraste do equipo amarelo e do azul? Necesitan pintura verde.",
+     "r_gl": "Necesitan verde, pero teñen amarelo e azul!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "problem",
+     "en": "We have no green paint. What do we have?",
+     "r_en": "We have a problem!",
+     "es": "No tenemos pintura verde. ¿Qué tenemos?",
+     "r_es": "¡Tenemos un problema!",
+     "gl": "Non temos pintura verde. Que temos?",
+     "r_gl": "Temos un problema!"
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "idea",
+     "en": "Think, think... what do you have now?",
+     "r_en": "I have a good idea!",
+     "es": "Piensa, piensa... ¿qué tienes ahora?",
+     "r_es": "¡Tengo una buena idea!",
+     "gl": "Pensa, pensa... que tes agora?",
+     "r_gl": "Teño unha boa idea!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "mix",
+     "en": "What do we do with yellow and blue?",
+     "r_en": "We mix yellow and blue with a brush.",
+     "es": "¿Qué hacemos con el amarillo y el azul?",
+     "r_es": "Mezclamos amarillo y azul con un pincel.",
+     "gl": "Que facemos co amarelo e o azul?",
+     "r_gl": "Mesturamos amarelo e azul cun pincel."
+    },
+    {
+     "fase": "porque",
+     "palabra": "green",
+     "en": "What happened when we mixed them?",
+     "r_en": "We mixed yellow and blue, and we made green!",
+     "es": "¿Qué pasó cuando los mezclamos?",
+     "r_es": "Mezclamos amarillo y azul, ¡y salió verde!",
+     "gl": "Que pasou cando os mesturamos?",
+     "r_gl": "Mesturamos amarelo e azul, e saíu verde!"
+    },
+    {
+     "fase": "casa",
+     "palabra": "solve",
+     "en": "At home, when something is difficult, what can you do?",
+     "r_en": "I can ask for help and solve the problem.",
+     "es": "En casa, cuando algo es difícil, ¿qué puedes hacer?",
+     "r_es": "Puedo pedir ayuda y resolver el problema.",
+     "gl": "Na casa, cando algo é difícil, que podes facer?",
+     "r_gl": "Podo pedir axuda e resolver o problema."
     }
    ],
    "palabras": {
@@ -1668,6 +1854,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "green",
+     "en": "Remember the green we made? Today we paint with it.",
+     "r_en": "Green paint! We paint together.",
+     "es": "¿Te acuerdas del verde que hicimos? Hoy pintamos con él.",
+     "r_es": "¡Pintura verde! Pintamos juntos.",
+     "gl": "Lémbraste do verde que fixemos? Hoxe pintamos con el.",
+     "r_gl": "Pintura verde! Pintamos xuntos."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "plate",
+     "en": "Where is the paint?",
+     "r_en": "The paint is on the plate.",
+     "es": "¿Dónde está la pintura?",
+     "r_es": "La pintura está en el plato.",
+     "gl": "Onde está a pintura?",
+     "r_gl": "A pintura está no prato."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "drop",
+     "en": "How much paint do you take? A big drop or a small drop?",
+     "r_en": "A small drop, so there is paint for everybody.",
+     "es": "¿Cuánta pintura coges? ¿Una gota grande o una gota pequeña?",
+     "r_es": "Una gota pequeña, para que haya pintura para todos.",
+     "gl": "Canta pintura colles? Unha pinga grande ou unha pinga pequena?",
+     "r_gl": "Unha pinga pequena, para que haxa pintura para todos."
+    },
+    {
+     "fase": "accion",
+     "palabra": "share",
+     "en": "There is one plate for two friends. What do we do?",
+     "r_en": "We share the plate.",
+     "es": "Hay un plato para dos amigos. ¿Qué hacemos?",
+     "r_es": "Compartimos el plato.",
+     "gl": "Hai un prato para dous amigos. Que facemos?",
+     "r_gl": "Compartimos o prato."
+    },
+    {
+     "fase": "porque",
+     "palabra": "wait",
+     "en": "Why do you wait for your friend?",
+     "r_en": "I wait because we agree to take turns.",
+     "es": "¿Por qué esperas a tu amigo?",
+     "r_es": "Espero porque estamos de acuerdo en hacer turnos.",
+     "gl": "Por que agardas polo teu amigo?",
+     "r_gl": "Agardo porque estamos de acordo en facer quendas."
+    },
+    {
+     "fase": "casa",
+     "palabra": "agree",
+     "en": "At home, what do you agree with your family?",
+     "r_en": "We agree to tidy up together after playing.",
+     "es": "En casa, ¿en qué te pones de acuerdo con tu familia?",
+     "r_es": "Nos ponemos de acuerdo en recoger juntos después de jugar.",
+     "gl": "Na casa, en que te pos de acordo coa túa familia?",
+     "r_gl": "Poñémonos de acordo en recoller xuntos despois de xogar."
+    }
+   ],
    "palabras": {
     "agree": {
      "clave": "agree",
@@ -2169,6 +2417,68 @@
       "eyes",
       "light"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "orange",
+     "en": "Remember orange? Look at this orange fruit. How do we know it is an orange?",
+     "r_en": "We can see it, smell it and taste it!",
+     "es": "¿Te acuerdas del naranja? Mira esta fruta. ¿Cómo sabemos que es una naranja?",
+     "r_es": "¡Podemos verla, olerla y probarla!",
+     "gl": "Lémbraste do laranxa? Mira esta froita. Como sabemos que é unha laranxa?",
+     "r_gl": "Podemos vela, cheirala e probala!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "eyes",
+     "en": "What do we see with?",
+     "r_en": "We see with our eyes.",
+     "es": "¿Con qué vemos?",
+     "r_es": "Vemos con los ojos.",
+     "gl": "Con que vemos?",
+     "r_gl": "Vemos cos ollos."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "torch",
+     "en": "It is dark. Can you see? What do we need?",
+     "r_en": "I cannot see in the dark. We need a torch.",
+     "es": "Está oscuro. ¿Puedes ver? ¿Qué necesitamos?",
+     "r_es": "No veo en la oscuridad. Necesitamos una linterna.",
+     "gl": "Está escuro. Podes ver? Que necesitamos?",
+     "r_gl": "Non vexo na escuridade. Necesitamos unha lanterna."
+    },
+    {
+     "fase": "accion",
+     "palabra": "smell",
+     "en": "What does your nose do?",
+     "r_en": "My nose smells the orange.",
+     "es": "¿Qué hace tu nariz?",
+     "r_es": "Mi nariz huele la naranja.",
+     "gl": "Que fai o teu nariz?",
+     "r_gl": "O meu nariz cheira a laranxa."
+    },
+    {
+     "fase": "porque",
+     "palabra": "taste",
+     "en": "Close your eyes and taste. How did you know it was an orange?",
+     "r_en": "I tasted it with my mouth, and it was sweet!",
+     "es": "Cierra los ojos y prueba. ¿Cómo supiste que era una naranja?",
+     "r_es": "La probé con la boca, ¡y era dulce!",
+     "gl": "Pecha os ollos e proba. Como soubeches que era unha laranxa?",
+     "r_gl": "Probeina coa boca, e era doce!"
+    },
+    {
+     "fase": "casa",
+     "palabra": "nose",
+     "en": "At home, in the kitchen, what can you smell?",
+     "r_en": "I can smell bread with my nose.",
+     "es": "En casa, en la cocina, ¿qué puedes oler?",
+     "r_es": "Con la nariz huelo el pan.",
+     "gl": "Na casa, na cociña, que podes cheirar?",
+     "r_gl": "Co nariz cheiro o pan."
     }
    ],
    "palabras": {
@@ -2682,6 +2992,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "run",
+     "en": "Remember run? Run on the spot! Now put your hand on your chest.",
+     "r_en": "Run, run! My hand is on my chest.",
+     "es": "¿Te acuerdas de correr? ¡Corre en el sitio! Ahora pon la mano en el pecho.",
+     "r_es": "¡Corre, corre! Mi mano está en el pecho.",
+     "gl": "Lémbraste de correr? Corre no sitio! Agora pon a man no peito.",
+     "r_gl": "Corre, corre! A miña man está no peito."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "heart",
+     "en": "What is inside your chest?",
+     "r_en": "My heart is inside my chest.",
+     "es": "¿Qué hay dentro de tu pecho?",
+     "r_es": "Mi corazón está dentro del pecho.",
+     "gl": "Que hai dentro do teu peito?",
+     "r_gl": "O meu corazón está dentro do peito."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "fast",
+     "en": "Is your heart fast or slow now?",
+     "r_en": "It is fast, because I ran.",
+     "es": "¿Tu corazón va rápido o lento ahora?",
+     "r_es": "Va rápido, porque corrí.",
+     "gl": "O teu corazón vai rápido ou lento agora?",
+     "r_gl": "Vai rápido, porque corrín."
+    },
+    {
+     "fase": "accion",
+     "palabra": "beat",
+     "en": "What does the heart do? Listen: boom, boom.",
+     "r_en": "The heart beats: boom, boom.",
+     "es": "¿Qué hace el corazón? Escucha: bum, bum.",
+     "r_es": "El corazón late: bum, bum.",
+     "gl": "Que fai o corazón? Escoita: bum, bum.",
+     "r_gl": "O corazón late: bum, bum."
+    },
+    {
+     "fase": "porque",
+     "palabra": "slow",
+     "en": "Sit down and breathe slowly. What happened to your heart?",
+     "r_en": "I breathed slowly, and my heart got slow.",
+     "es": "Siéntate y respira despacio. ¿Qué le pasó a tu corazón?",
+     "r_es": "Respiré despacio, y mi corazón fue más lento.",
+     "gl": "Senta e respira amodo. Que lle pasou ao teu corazón?",
+     "r_gl": "Respirei amodo, e o meu corazón foi máis lento."
+    },
+    {
+     "fase": "casa",
+     "palabra": "breathe",
+     "en": "At bedtime, how is your heart?",
+     "r_en": "At bedtime I breathe slowly and my heart is slow.",
+     "es": "A la hora de dormir, ¿cómo va tu corazón?",
+     "r_es": "Al dormir respiro despacio y mi corazón va lento.",
+     "gl": "Á hora de durmir, como vai o teu corazón?",
+     "r_gl": "Ao durmir respiro amodo e o meu corazón vai lento."
+    }
+   ],
    "palabras": {
     "beat": {
      "clave": "beat",
@@ -3180,6 +3552,68 @@
       "dance",
       "heart"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "heart",
+     "en": "Remember your heart? Dance and feel it!",
+     "r_en": "I dance and my heart beats fast!",
+     "es": "¿Te acuerdas de tu corazón? ¡Baila y siéntelo!",
+     "r_es": "¡Bailo y mi corazón late rápido!",
+     "gl": "Lémbraste do teu corazón? Baila e sénteo!",
+     "r_gl": "Bailo e o meu corazón late rápido!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "dance",
+     "en": "What do we do when the music plays?",
+     "r_en": "We dance to the music.",
+     "es": "¿Qué hacemos cuando suena la música?",
+     "r_es": "Bailamos con la música.",
+     "gl": "Que facemos cando soa a música?",
+     "r_gl": "Bailamos coa música."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "arms",
+     "en": "What do you move? Show me.",
+     "r_en": "I move my arms up and my legs fast.",
+     "es": "¿Qué mueves? Enséñamelo.",
+     "r_es": "Muevo los brazos arriba y las piernas rápido.",
+     "gl": "Que moves? Ensínamo.",
+     "r_gl": "Movo os brazos arriba e as pernas rápido."
+    },
+    {
+     "fase": "accion",
+     "palabra": "spin",
+     "en": "Can you spin around?",
+     "r_en": "Yes! I spin around and around.",
+     "es": "¿Puedes dar vueltas?",
+     "r_es": "¡Sí! Doy vueltas y vueltas.",
+     "gl": "Podes dar voltas?",
+     "r_gl": "Si! Dou voltas e voltas."
+    },
+    {
+     "fase": "porque",
+     "palabra": "shadow",
+     "en": "Dance in front of the torch. What did your shadow do?",
+     "r_en": "My shadow danced with me, because the light was behind me.",
+     "es": "Baila delante de la linterna. ¿Qué hizo tu sombra?",
+     "r_es": "Mi sombra bailó conmigo, porque la luz estaba detrás.",
+     "gl": "Baila diante da lanterna. Que fixo a túa sombra?",
+     "r_gl": "A miña sombra bailou comigo, porque a luz estaba detrás."
+    },
+    {
+     "fase": "casa",
+     "palabra": "music",
+     "en": "At home, what music do you dance to?",
+     "r_en": "I dance to my favourite song with my family.",
+     "es": "En casa, ¿con qué música bailas?",
+     "r_es": "Bailo mi canción favorita con mi familia.",
+     "gl": "Na casa, con que música bailas?",
+     "r_gl": "Bailo a miña canción favorita coa miña familia."
     }
    ],
    "palabras": {
@@ -3682,6 +4116,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "eyes",
+     "en": "Remember your eyes? Close your eyes. Is it day or night?",
+     "r_en": "My eyes are closed. It is night!",
+     "es": "¿Te acuerdas de tus ojos? Ciérralos. ¿Es de día o de noche?",
+     "r_es": "Tengo los ojos cerrados. ¡Es de noche!",
+     "gl": "Lémbraste dos teus ollos? Pechaos. É de día ou de noite?",
+     "r_gl": "Teño os ollos pechados. É de noite!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "sleep",
+     "en": "What do we do at night?",
+     "r_en": "At night we sleep.",
+     "es": "¿Qué hacemos por la noche?",
+     "r_es": "Por la noche dormimos.",
+     "gl": "Que facemos pola noite?",
+     "r_gl": "Pola noite durmimos."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "pillow",
+     "en": "Where do you put your head? Is it soft?",
+     "r_en": "On my pillow. It is soft.",
+     "es": "¿Dónde pones la cabeza? ¿Es blandita?",
+     "r_es": "En mi almohada. Es blandita.",
+     "gl": "Onde pos a cabeza? É brandiña?",
+     "r_gl": "Na miña almofada. É brandiña."
+    },
+    {
+     "fase": "accion",
+     "palabra": "moon",
+     "en": "What is in the sky at night?",
+     "r_en": "The moon is in the sky at night.",
+     "es": "¿Qué hay en el cielo por la noche?",
+     "r_es": "La luna está en el cielo por la noche.",
+     "gl": "Que hai no ceo pola noite?",
+     "r_gl": "A lúa está no ceo pola noite."
+    },
+    {
+     "fase": "porque",
+     "palabra": "dream",
+     "en": "Why do we need to sleep?",
+     "r_en": "We sleep because our body needs to rest. And we dream!",
+     "es": "¿Por qué necesitamos dormir?",
+     "r_es": "Dormimos porque el cuerpo necesita descansar. ¡Y soñamos!",
+     "gl": "Por que necesitamos durmir?",
+     "r_gl": "Durmimos porque o corpo precisa descansar. E soñamos!"
+    },
+    {
+     "fase": "casa",
+     "palabra": "bed",
+     "en": "Last night, what did you dream in your bed?",
+     "r_en": "I dreamed about a big cat in my bed!",
+     "es": "Anoche, ¿qué soñaste en tu cama?",
+     "r_es": "¡Soñé con un gato grande en mi cama!",
+     "gl": "Onte á noite, que soñaches na túa cama?",
+     "r_gl": "Soñei cun gato grande na miña cama!"
+    }
+   ],
    "palabras": {
     "bed": {
      "clave": "bed",
@@ -4181,6 +4677,68 @@
      "palabras": [
       "balance"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "apple",
+     "en": "Remember the apple? One apple here, one apple there. Which is heavy?",
+     "r_en": "Let's find out with a scale!",
+     "es": "¿Te acuerdas de la manzana? Una manzana aquí y otra allí. ¿Cuál pesa?",
+     "r_es": "¡Vamos a averiguarlo con una balanza!",
+     "gl": "Lémbraste da mazá? Unha mazá aquí e outra alí. Cal pesa?",
+     "r_gl": "Imos descubrilo cunha balanza!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "scale",
+     "en": "What do we use to compare weights?",
+     "r_en": "We use a scale.",
+     "es": "¿Qué usamos para comparar pesos?",
+     "r_es": "Usamos una balanza.",
+     "gl": "Que usamos para comparar pesos?",
+     "r_gl": "Usamos unha balanza."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "heavy",
+     "en": "One side goes down. Is it heavy or light?",
+     "r_en": "That side is heavy, so it goes down.",
+     "es": "Un lado baja. ¿Pesa mucho o poco?",
+     "r_es": "Ese lado pesa, por eso baja.",
+     "gl": "Un lado baixa. Pesa moito ou pouco?",
+     "r_gl": "Ese lado pesa, por iso baixa."
+    },
+    {
+     "fase": "accion",
+     "palabra": "balance",
+     "en": "Now both sides are the same. What does the scale do?",
+     "r_en": "The scale balances. It stays flat.",
+     "es": "Ahora los dos lados son iguales. ¿Qué hace la balanza?",
+     "r_es": "La balanza se equilibra. Se queda plana.",
+     "gl": "Agora os dous lados son iguais. Que fai a balanza?",
+     "r_gl": "A balanza equilíbrase. Queda plana."
+    },
+    {
+     "fase": "porque",
+     "palabra": "seesaw",
+     "en": "On the seesaw, why did you go up?",
+     "r_en": "I went up because my friend was heavier.",
+     "es": "En el balancín, ¿por qué subiste?",
+     "r_es": "Subí porque mi amigo pesaba más.",
+     "gl": "No bambán, por que subiches?",
+     "r_gl": "Subín porque o meu amigo pesaba máis."
+    },
+    {
+     "fase": "casa",
+     "palabra": "half",
+     "en": "At home, can you cut a sandwich in half? Are the halves the same?",
+     "r_en": "Yes! Two halves, the same size.",
+     "es": "En casa, ¿puedes partir un bocadillo por la mitad? ¿Son iguales las mitades?",
+     "r_es": "¡Sí! Dos mitades del mismo tamaño.",
+     "gl": "Na casa, podes partir un bocadillo pola metade? Son iguais as metades?",
+     "r_gl": "Si! Dúas metades do mesmo tamaño."
     }
    ],
    "palabras": {
@@ -4685,6 +5243,68 @@
       "count",
       "acorn"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "scale",
+     "en": "Remember the scale? Today we weigh autumn things.",
+     "r_en": "We weigh with the scale!",
+     "es": "¿Te acuerdas de la balanza? Hoy pesamos cosas del otoño.",
+     "r_es": "¡Pesamos con la balanza!",
+     "gl": "Lémbraste da balanza? Hoxe pesamos cousas do outono.",
+     "r_gl": "Pesamos coa balanza!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "chestnut",
+     "en": "What is this brown thing from the tree?",
+     "r_en": "It is a chestnut. It is brown.",
+     "es": "¿Qué es esta cosa marrón del árbol?",
+     "r_es": "Es una castaña. Es marrón.",
+     "gl": "Que é esta cousa marrón da árbore?",
+     "r_gl": "É unha castaña. É marrón."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "acorn",
+     "en": "How many acorns are there? Let's count.",
+     "r_en": "One, two, three, four, five acorns!",
+     "es": "¿Cuántas bellotas hay? Vamos a contar.",
+     "r_es": "¡Una, dos, tres, cuatro, cinco bellotas!",
+     "gl": "Cantas landras hai? Imos contar.",
+     "r_gl": "Unha, dúas, tres, catro, cinco landras!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "basket",
+     "en": "Where do we put the chestnuts?",
+     "r_en": "We put the chestnuts in the basket.",
+     "es": "¿Dónde ponemos las castañas?",
+     "r_es": "Ponemos las castañas en la cesta.",
+     "gl": "Onde poñemos as castañas?",
+     "r_gl": "Poñemos as castañas na cesta."
+    },
+    {
+     "fase": "porque",
+     "palabra": "weigh",
+     "en": "We weighed the two baskets. Which basket went down?",
+     "r_en": "The chestnut basket went down, because it was heavier.",
+     "es": "Pesamos las dos cestas. ¿Cuál bajó?",
+     "r_es": "Bajó la cesta de castañas, porque pesaba más.",
+     "gl": "Pesamos as dúas cestas. Cal baixou?",
+     "r_gl": "Baixou a cesta das castañas, porque pesaba máis."
+    },
+    {
+     "fase": "casa",
+     "palabra": "count",
+     "en": "At home, what can you count?",
+     "r_en": "I can count the spoons on the table.",
+     "es": "En casa, ¿qué puedes contar?",
+     "r_es": "Puedo contar las cucharas de la mesa.",
+     "gl": "Na casa, que podes contar?",
+     "r_gl": "Podo contar as culleres da mesa."
     }
    ],
    "palabras": {
@@ -5194,6 +5814,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "count",
+     "en": "Remember counting chestnuts? Today we roast them!",
+     "r_en": "We count and then we roast them!",
+     "es": "¿Te acuerdas de contar castañas? ¡Hoy las asamos!",
+     "r_es": "¡Las contamos y luego las asamos!",
+     "gl": "Lémbraste de contar castañas? Hoxe asámolas!",
+     "r_gl": "Contámolas e despois asámolas!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "fire",
+     "en": "What do we need to roast chestnuts?",
+     "r_en": "We need fire.",
+     "es": "¿Qué necesitamos para asar castañas?",
+     "r_es": "Necesitamos fuego.",
+     "gl": "Que necesitamos para asar castañas?",
+     "r_gl": "Necesitamos lume."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "hot",
+     "en": "Is the fire hot or cold?",
+     "r_en": "The fire is very hot!",
+     "es": "¿El fuego está caliente o frío?",
+     "r_es": "¡El fuego está muy caliente!",
+     "gl": "O lume está quente ou frío?",
+     "r_gl": "O lume está moi quente!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "smoke",
+     "en": "What goes up from the fire? What colour is it?",
+     "r_en": "Grey smoke goes up.",
+     "es": "¿Qué sube del fuego? ¿De qué color es?",
+     "r_es": "Sube humo gris.",
+     "gl": "Que sobe do lume? De que cor é?",
+     "r_gl": "Sobe fume gris."
+    },
+    {
+     "fase": "porque",
+     "palabra": "gloves",
+     "en": "Why did the adult use gloves?",
+     "r_en": "The adult used gloves because the fire was hot.",
+     "es": "¿Por qué el adulto usó guantes?",
+     "r_es": "El adulto usó guantes porque el fuego quemaba.",
+     "gl": "Por que o adulto usou luvas?",
+     "r_gl": "O adulto usou luvas porque o lume queimaba."
+    },
+    {
+     "fase": "casa",
+     "palabra": "cold",
+     "en": "At home, the chestnuts are on the table. Are they hot or cold now?",
+     "r_en": "They are cold now. The fire is far away.",
+     "es": "En casa, las castañas están en la mesa. ¿Están calientes o frías?",
+     "r_es": "Ahora están frías. El fuego está lejos.",
+     "gl": "Na casa, as castañas están na mesa. Están quentes ou frías?",
+     "r_gl": "Agora están frías. O lume está lonxe."
+    }
+   ],
    "palabras": {
     "chestnut": {
      "clave": "chestnut",
@@ -5695,6 +6377,68 @@
       "apple",
       "corn"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "same",
+     "en": "Remember same? Are these two grapes the same?",
+     "r_en": "Yes, they are the same: small and round.",
+     "es": "¿Te acuerdas de igual? ¿Son iguales estas dos uvas?",
+     "r_es": "Sí, son iguales: pequeñas y redondas.",
+     "gl": "Lémbraste de igual? Son iguais estas dúas uvas?",
+     "r_gl": "Si, son iguais: pequenas e redondas."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "harvest",
+     "en": "In autumn we pick fruit. What is it called?",
+     "r_en": "It is the harvest.",
+     "es": "En otoño recogemos frutos. ¿Cómo se llama?",
+     "r_es": "Es la cosecha.",
+     "gl": "No outono collemos froitos. Como se chama?",
+     "r_gl": "É a colleita."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "pumpkin",
+     "en": "What is this big orange thing?",
+     "r_en": "It is a big orange pumpkin.",
+     "es": "¿Qué es esta cosa grande y naranja?",
+     "r_es": "Es una calabaza grande y naranja.",
+     "gl": "Que é esta cousa grande e laranxa?",
+     "r_gl": "É unha cabaza grande e laranxa."
+    },
+    {
+     "fase": "accion",
+     "palabra": "basket",
+     "en": "What do we put in the basket?",
+     "r_en": "We put grapes and corn in the basket.",
+     "es": "¿Qué ponemos en la cesta?",
+     "r_es": "Ponemos uvas y maíz en la cesta.",
+     "gl": "Que poñemos na cesta?",
+     "r_gl": "Poñemos uvas e millo na cesta."
+    },
+    {
+     "fase": "porque",
+     "palabra": "leaf",
+     "en": "Why did the leaves fall from the tree?",
+     "r_en": "The leaves fell because it is autumn.",
+     "es": "¿Por qué cayeron las hojas del árbol?",
+     "r_es": "Las hojas cayeron porque es otoño.",
+     "gl": "Por que caeron as follas da árbore?",
+     "r_gl": "As follas caeron porque é outono."
+    },
+    {
+     "fase": "casa",
+     "palabra": "corn",
+     "en": "At home, which harvest food do you eat?",
+     "r_en": "I eat corn and grapes at home.",
+     "es": "En casa, ¿qué comida de la cosecha comes?",
+     "r_es": "En casa como maíz y uvas.",
+     "gl": "Na casa, que comida da colleita comes?",
+     "r_gl": "Na casa como millo e uvas."
     }
    ],
    "palabras": {
@@ -6233,6 +6977,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "round",
+     "en": "Remember round? What round thing gives us light in the day?",
+     "r_en": "The sun! It is round and bright.",
+     "es": "¿Te acuerdas de redondo? ¿Qué cosa redonda nos da luz de día?",
+     "r_es": "¡El sol! Es redondo y brilla.",
+     "gl": "Lémbraste de redondo? Que cousa redonda nos dá luz de día?",
+     "r_gl": "O sol! É redondo e brilla."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "earth",
+     "en": "Where do we live?",
+     "r_en": "We live on the Earth.",
+     "es": "¿Dónde vivimos?",
+     "r_es": "Vivimos en la Tierra.",
+     "gl": "Onde vivimos?",
+     "r_gl": "Vivimos na Terra."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "planet",
+     "en": "What is the Earth?",
+     "r_en": "The Earth is a planet. It is round, like a ball.",
+     "es": "¿Qué es la Tierra?",
+     "r_es": "La Tierra es un planeta. Es redonda, como una pelota.",
+     "gl": "Que é a Terra?",
+     "r_gl": "A Terra é un planeta. É redonda, coma unha pelota."
+    },
+    {
+     "fase": "accion",
+     "palabra": "spin",
+     "en": "What does the Earth do?",
+     "r_en": "The Earth spins, like a top.",
+     "es": "¿Qué hace la Tierra?",
+     "r_es": "La Tierra gira, como una peonza.",
+     "gl": "Que fai a Terra?",
+     "r_gl": "A Terra xira, coma unha buxaina."
+    },
+    {
+     "fase": "porque",
+     "palabra": "orbit",
+     "en": "Why do we have day and night?",
+     "r_en": "Because the Earth spins: our side looks at the sun, then away.",
+     "es": "¿Por qué hay día y noche?",
+     "r_es": "Porque la Tierra gira: nuestro lado mira al sol y luego no.",
+     "gl": "Por que hai día e noite?",
+     "r_gl": "Porque a Terra xira: o noso lado mira ao sol e despois non."
+    },
+    {
+     "fase": "casa",
+     "palabra": "moon",
+     "en": "Tonight, look out of the window. What can you see?",
+     "r_en": "I can see the moon. It goes around the Earth.",
+     "es": "Esta noche, mira por la ventana. ¿Qué ves?",
+     "r_es": "Veo la luna. Da vueltas alrededor de la Tierra.",
+     "gl": "Esta noite, mira pola xanela. Que ves?",
+     "r_gl": "Vexo a lúa. Dá voltas arredor da Terra."
+    }
+   ],
    "palabras": {
     "earth": {
      "clave": "earth",
@@ -6750,6 +7556,68 @@
       "spin",
       "star"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "moon",
+     "en": "Remember the moon? What else shines at night?",
+     "r_en": "The stars shine at night too!",
+     "es": "¿Te acuerdas de la luna? ¿Qué más brilla por la noche?",
+     "r_es": "¡Las estrellas también brillan por la noche!",
+     "gl": "Lémbraste da lúa? Que máis brilla pola noite?",
+     "r_gl": "As estrelas tamén brillan pola noite!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "star",
+     "en": "What is this little light in the sky?",
+     "r_en": "It is a star.",
+     "es": "¿Qué es esta lucecita del cielo?",
+     "r_es": "Es una estrella.",
+     "gl": "Que é esta luciña do ceo?",
+     "r_gl": "É unha estrela."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "sky",
+     "en": "Where are the stars? Are there many?",
+     "r_en": "There are many stars in the sky.",
+     "es": "¿Dónde están las estrellas? ¿Hay muchas?",
+     "r_es": "Hay muchas estrellas en el cielo.",
+     "gl": "Onde están as estrelas? Hai moitas?",
+     "r_gl": "Hai moitas estrelas no ceo."
+    },
+    {
+     "fase": "accion",
+     "palabra": "telescope",
+     "en": "What do we use to look at the stars?",
+     "r_en": "We look at the stars with a telescope.",
+     "es": "¿Con qué miramos las estrellas?",
+     "r_es": "Miramos las estrellas con un telescopio.",
+     "gl": "Con que miramos as estrelas?",
+     "r_gl": "Miramos as estrelas cun telescopio."
+    },
+    {
+     "fase": "porque",
+     "palabra": "constellation",
+     "en": "We joined the stars with lines. What did we make?",
+     "r_en": "We made a constellation, a picture with stars!",
+     "es": "Unimos las estrellas con líneas. ¿Qué hicimos?",
+     "r_es": "¡Hicimos una constelación, un dibujo de estrellas!",
+     "gl": "Unimos as estrelas con liñas. Que fixemos?",
+     "r_gl": "Fixemos unha constelación, un debuxo de estrelas!"
+    },
+    {
+     "fase": "casa",
+     "palabra": "night",
+     "en": "Tonight at home, why can you see stars?",
+     "r_en": "I can see stars because it is dark at night.",
+     "es": "Esta noche en casa, ¿por qué puedes ver estrellas?",
+     "r_es": "Veo estrellas porque por la noche está oscuro.",
+     "gl": "Esta noite na casa, por que podes ver estrelas?",
+     "r_gl": "Vexo estrelas porque pola noite está escuro."
     }
    ],
    "palabras": {
@@ -7284,6 +8152,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "spin",
+     "en": "Remember the Earth spins? It goes around the sun, month after month.",
+     "r_en": "The Earth goes around the sun, month after month!",
+     "es": "¿Te acuerdas de que la Tierra gira? Da vueltas al sol, mes a mes.",
+     "r_es": "¡La Tierra da vueltas al sol, mes a mes!",
+     "gl": "Lémbraste de que a Terra xira? Dá voltas ao sol, mes a mes.",
+     "r_gl": "A Terra dá voltas ao sol, mes a mes!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "calendar",
+     "en": "What do we use to count the days and the months?",
+     "r_en": "We use a calendar.",
+     "es": "¿Qué usamos para contar los días y los meses?",
+     "r_es": "Usamos un calendario.",
+     "gl": "Que usamos para contar os días e os meses?",
+     "r_gl": "Usamos un calendario."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "month",
+     "en": "What month is it now?",
+     "r_en": "It is December, a new month.",
+     "es": "¿Qué mes es ahora?",
+     "r_es": "Es diciembre, un mes nuevo.",
+     "gl": "Que mes é agora?",
+     "r_gl": "É decembro, un mes novo."
+    },
+    {
+     "fase": "accion",
+     "palabra": "winter",
+     "en": "In December, what season starts?",
+     "r_en": "Winter starts. It is cold.",
+     "es": "En diciembre, ¿qué estación empieza?",
+     "r_es": "Empieza el invierno. Hace frío.",
+     "gl": "En decembro, que estación comeza?",
+     "r_gl": "Comeza o inverno. Vai frío."
+    },
+    {
+     "fase": "porque",
+     "palabra": "snow",
+     "en": "In winter, what falls from the sky in the mountains? Why?",
+     "r_en": "Snow falls, because it is very cold.",
+     "es": "En invierno, ¿qué cae del cielo en la montaña? ¿Por qué?",
+     "r_es": "Cae nieve, porque hace mucho frío.",
+     "gl": "No inverno, que cae do ceo no monte? Por que?",
+     "r_gl": "Cae neve, porque vai moito frío."
+    },
+    {
+     "fase": "casa",
+     "palabra": "snowflake",
+     "en": "At home, fold paper and cut. What did you make? Are two the same?",
+     "r_en": "I made a snowflake! No two snowflakes are the same.",
+     "es": "En casa, dobla papel y recorta. ¿Qué hiciste? ¿Hay dos iguales?",
+     "r_es": "¡Hice un copo de nieve! No hay dos copos iguales.",
+     "gl": "Na casa, dobra papel e recorta. Que fixeches? Hai dous iguais?",
+     "r_gl": "Fixen unha folerpa de neve! Non hai dúas folerpas iguais."
+    }
+   ],
    "palabras": {
     "calendar": {
      "clave": "calendar",
@@ -7782,6 +8712,68 @@
      "palabras": [
       "spin"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "winter",
+     "en": "Remember winter? It is cold and dark early. Let's light it up!",
+     "r_en": "It is winter. We need light!",
+     "es": "¿Te acuerdas del invierno? Hace frío y oscurece pronto. ¡Vamos a iluminarlo!",
+     "r_es": "Es invierno. ¡Necesitamos luz!",
+     "gl": "Lémbraste do inverno? Vai frío e escurece cedo. Imos iluminalo!",
+     "r_gl": "É inverno. Necesitamos luz!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "party",
+     "en": "In winter we celebrate. What is it?",
+     "r_en": "It is a winter party!",
+     "es": "En invierno celebramos. ¿Qué es?",
+     "r_es": "¡Es una fiesta de invierno!",
+     "gl": "No inverno celebramos. Que é?",
+     "r_gl": "É unha festa de inverno!"
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "lantern",
+     "en": "What is inside the lantern?",
+     "r_en": "A candle is inside the lantern.",
+     "es": "¿Qué hay dentro del farolillo?",
+     "r_es": "Dentro del farolillo hay una vela.",
+     "gl": "Que hai dentro do farol?",
+     "r_gl": "Dentro do farol hai unha vela."
+    },
+    {
+     "fase": "accion",
+     "palabra": "bell",
+     "en": "What does the bell do?",
+     "r_en": "The bell rings: ding, dong!",
+     "es": "¿Qué hace la campana?",
+     "r_es": "La campana suena: ¡din, don!",
+     "gl": "Que fai a campá?",
+     "r_gl": "A campá soa: din, don!"
+    },
+    {
+     "fase": "porque",
+     "palabra": "reindeer",
+     "en": "In the story, what did the reindeer bring?",
+     "r_en": "The reindeer brought a gift.",
+     "es": "En el cuento, ¿qué trajo el reno?",
+     "r_es": "El reno trajo un regalo.",
+     "gl": "No conto, que trouxo o reno?",
+     "r_gl": "O reno trouxo un agasallo."
+    },
+    {
+     "fase": "casa",
+     "palabra": "gift",
+     "en": "At home, what gift can you make for your family?",
+     "r_en": "I can make a drawing as a gift.",
+     "es": "En casa, ¿qué regalo puedes hacer para tu familia?",
+     "r_es": "Puedo hacer un dibujo de regalo.",
+     "gl": "Na casa, que agasallo podes facer para a túa familia?",
+     "r_gl": "Podo facer un debuxo de agasallo."
     }
    ],
    "palabras": {
@@ -8297,6 +9289,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "green",
+     "en": "Remember green? What is green in the square of Vigo?",
+     "r_en": "A big green tree!",
+     "es": "¿Te acuerdas del verde? ¿Qué es verde en la plaza de Vigo?",
+     "r_es": "¡Un árbol grande y verde!",
+     "gl": "Lémbraste do verde? Que é verde na praza de Vigo?",
+     "r_gl": "Unha árbore grande e verde!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "olive",
+     "en": "This tree is very special. What tree is it?",
+     "r_en": "It is an olive tree.",
+     "es": "Este árbol es muy especial. ¿Qué árbol es?",
+     "r_es": "Es un olivo.",
+     "gl": "Esta árbore é moi especial. Que árbore é?",
+     "r_gl": "É unha oliveira."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "old",
+     "en": "Is the olive tree young or old?",
+     "r_en": "It is very, very old.",
+     "es": "¿El olivo es joven o viejo?",
+     "r_es": "Es muy, muy viejo.",
+     "gl": "A oliveira é nova ou vella?",
+     "r_gl": "É moi, moi vella."
+    },
+    {
+     "fase": "accion",
+     "palabra": "leaf",
+     "en": "What moves on the tree when the wind blows?",
+     "r_en": "The leaves move in the wind.",
+     "es": "¿Qué se mueve en el árbol cuando sopla el viento?",
+     "r_es": "Las hojas se mueven con el viento.",
+     "gl": "Que se move na árbore cando sopra o vento?",
+     "r_gl": "As follas móvense co vento."
+    },
+    {
+     "fase": "porque",
+     "palabra": "square",
+     "en": "Why is the olive tree in the square?",
+     "r_en": "People planted it a long time ago, and it grew there.",
+     "es": "¿Por qué el olivo está en la plaza?",
+     "r_es": "La gente lo plantó hace mucho tiempo, y creció allí.",
+     "gl": "Por que a oliveira está na praza?",
+     "r_gl": "A xente plantouna hai moito tempo, e medrou alí."
+    },
+    {
+     "fase": "casa",
+     "palabra": "tree",
+     "en": "Near your home, which tree do you see?",
+     "r_en": "I see a tree in my street.",
+     "es": "Cerca de tu casa, ¿qué árbol ves?",
+     "r_es": "Veo un árbol en mi calle.",
+     "gl": "Preto da túa casa, que árbore ves?",
+     "r_gl": "Vexo unha árbore na miña rúa."
+    }
+   ],
    "palabras": {
     "green": {
      "clave": "green",
@@ -8801,6 +9855,68 @@
      "palabras": [
       "heavy"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "old",
+     "en": "Remember the old olive tree? Long ago, Vigo was a small fishing town.",
+     "r_en": "Long ago, Vigo was small and old!",
+     "es": "¿Te acuerdas del olivo viejo? Hace mucho, Vigo era un pueblo pequeño de pescadores.",
+     "r_es": "¡Hace mucho, Vigo era pequeño y antiguo!",
+     "gl": "Lémbraste da oliveira vella? Hai moito, Vigo era unha vila pequena de pescadores.",
+     "r_gl": "Hai moito, Vigo era pequeno e antigo!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "boat",
+     "en": "What floats on the sea?",
+     "r_en": "A boat floats on the sea.",
+     "es": "¿Qué flota en el mar?",
+     "r_es": "Un barco flota en el mar.",
+     "gl": "Que flota no mar?",
+     "r_gl": "Un barco flota no mar."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "fisherman",
+     "en": "Who goes in the boat?",
+     "r_en": "The fisherman goes in the boat.",
+     "es": "¿Quién va en el barco?",
+     "r_es": "El pescador va en el barco.",
+     "gl": "Quen vai no barco?",
+     "r_gl": "O pescador vai no barco."
+    },
+    {
+     "fase": "accion",
+     "palabra": "fishing net",
+     "en": "What does the fisherman use to catch fish?",
+     "r_en": "He catches fish with a fishing net.",
+     "es": "¿Qué usa el pescador para coger peces?",
+     "r_es": "Coge peces con una red.",
+     "gl": "Que usa o pescador para coller peixes?",
+     "r_gl": "Colle peixes cunha rede."
+    },
+    {
+     "fase": "porque",
+     "palabra": "lighthouse",
+     "en": "Why did the boats need the lighthouse at night?",
+     "r_en": "Because the light showed them the way home.",
+     "es": "¿Por qué los barcos necesitaban el faro por la noche?",
+     "r_es": "Porque la luz les enseñaba el camino a casa.",
+     "gl": "Por que os barcos precisaban o faro pola noite?",
+     "r_gl": "Porque a luz lles ensinaba o camiño á casa."
+    },
+    {
+     "fase": "casa",
+     "palabra": "busy port",
+     "en": "With your family, have you seen the port of Vigo?",
+     "r_en": "Yes, the port is busy with many boats.",
+     "es": "Con tu familia, ¿has visto el puerto de Vigo?",
+     "r_es": "Sí, el puerto está lleno de barcos.",
+     "gl": "Coa túa familia, viches o porto de Vigo?",
+     "r_gl": "Si, o porto está cheo de barcos."
     }
    ],
    "palabras": {
@@ -9334,6 +10450,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "boat",
+     "en": "Remember the boats long ago? Grandpa knows the stories.",
+     "r_en": "Grandpa remembers the old boats!",
+     "es": "¿Te acuerdas de los barcos de antes? El abuelo sabe las historias.",
+     "r_es": "¡El abuelo se acuerda de los barcos antiguos!",
+     "gl": "Lémbraste dos barcos de antes? O avó sabe as historias.",
+     "r_gl": "O avó lémbrase dos barcos antigos!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "photo",
+     "en": "What is this? Who is in it?",
+     "r_en": "It is an old photo of my family.",
+     "es": "¿Qué es esto? ¿Quién sale?",
+     "r_es": "Es una foto antigua de mi familia.",
+     "gl": "Que é isto? Quen sae?",
+     "r_gl": "É unha foto antiga da miña familia."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "baby",
+     "en": "Who is this little one in the photo?",
+     "r_en": "It is a baby. It is me when I was a baby!",
+     "es": "¿Quién es este pequeñito de la foto?",
+     "r_es": "Es un bebé. ¡Soy yo cuando era bebé!",
+     "gl": "Quen é este pequeniño da foto?",
+     "r_gl": "É un bebé. Son eu cando era bebé!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "grandma",
+     "en": "Who is holding the baby?",
+     "r_en": "Grandma is holding the baby.",
+     "es": "¿Quién sostiene al bebé?",
+     "r_es": "La abuela sostiene al bebé.",
+     "gl": "Quen ten o bebé no colo?",
+     "r_gl": "A avoa ten o bebé no colo."
+    },
+    {
+     "fase": "porque",
+     "palabra": "castle",
+     "en": "Long ago, what did people build with stones?",
+     "r_en": "They built a castle with a stone wall.",
+     "es": "Hace mucho, ¿qué construyó la gente con piedras?",
+     "r_es": "Construyeron un castillo con una muralla de piedra.",
+     "gl": "Hai moito, que construíu a xente con pedras?",
+     "r_gl": "Construíron un castelo cunha muralla de pedra."
+    },
+    {
+     "fase": "casa",
+     "palabra": "grandpa",
+     "en": "At home, ask grandpa or grandma: what did they play when they were small?",
+     "r_en": "Grandpa played with a ball made of rags.",
+     "es": "En casa, pregunta al abuelo o a la abuela: ¿a qué jugaban de pequeños?",
+     "r_es": "El abuelo jugaba con una pelota de trapo.",
+     "gl": "Na casa, pregúntalle ao avó ou á avoa: a que xogaban de pequenos?",
+     "r_gl": "O avó xogaba cunha pelota de trapo."
+    }
+   ],
    "palabras": {
     "baby": {
      "clave": "baby",
@@ -9838,6 +11016,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "fire",
+     "en": "Remember fire? In some stories, a big animal breathes fire!",
+     "r_en": "A dragon breathes fire!",
+     "es": "¿Te acuerdas del fuego? En algunos cuentos, un animal grande echa fuego.",
+     "r_es": "¡Un dragón echa fuego!",
+     "gl": "Lémbraste do lume? Nalgúns contos, un animal grande bota lume.",
+     "r_gl": "Un dragón bota lume!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "story",
+     "en": "What are we going to tell today?",
+     "r_en": "We are going to tell a story.",
+     "es": "¿Qué vamos a contar hoy?",
+     "r_es": "Vamos a contar un cuento.",
+     "gl": "Que imos contar hoxe?",
+     "r_gl": "Imos contar un conto."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "book",
+     "en": "Where do we find stories?",
+     "r_en": "We find stories in a book.",
+     "es": "¿Dónde encontramos los cuentos?",
+     "r_es": "Encontramos los cuentos en un libro.",
+     "gl": "Onde atopamos os contos?",
+     "r_gl": "Atopamos os contos nun libro."
+    },
+    {
+     "fase": "accion",
+     "palabra": "dragon",
+     "en": "Who is in the story? What is he like?",
+     "r_en": "A big green dragon. He is grumpy.",
+     "es": "¿Quién sale en el cuento? ¿Cómo es?",
+     "r_es": "Un dragón grande y verde. Está gruñón.",
+     "gl": "Quen sae no conto? Como é?",
+     "r_gl": "Un dragón grande e verde. Está rosmón."
+    },
+    {
+     "fase": "porque",
+     "palabra": "princess",
+     "en": "What did the princess do?",
+     "r_en": "The princess talked to the dragon, and they became friends.",
+     "es": "¿Qué hizo la princesa?",
+     "r_es": "La princesa habló con el dragón, y se hicieron amigos.",
+     "gl": "Que fixo a princesa?",
+     "r_gl": "A princesa falou co dragón, e fixéronse amigos."
+    },
+    {
+     "fase": "casa",
+     "palabra": "king",
+     "en": "At home, tell a story: once upon a time there was a king...",
+     "r_en": "Once upon a time there was a king and a wolf...",
+     "es": "En casa, cuenta un cuento: había una vez un rey...",
+     "r_es": "Había una vez un rey y un lobo...",
+     "gl": "Na casa, conta un conto: había unha vez un rei...",
+     "r_gl": "Había unha vez un rei e un lobo..."
+    }
+   ],
    "palabras": {
     "book": {
      "clave": "book",
@@ -10336,6 +11576,68 @@
       "plane",
       "arms"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "arms",
+     "en": "Remember your arms? Open your arms like wings and fly!",
+     "r_en": "I open my arms and I fly like a plane!",
+     "es": "¿Te acuerdas de tus brazos? ¡Ábrelos como alas y vuela!",
+     "r_es": "¡Abro los brazos y vuelo como un avión!",
+     "gl": "Lémbraste dos teus brazos? Ábreos coma ás e voa!",
+     "r_gl": "Abro os brazos e voo coma un avión!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "costume",
+     "en": "At Carnival, what do we wear?",
+     "r_en": "We wear a costume.",
+     "es": "En Carnaval, ¿qué nos ponemos?",
+     "r_es": "Nos ponemos un disfraz.",
+     "gl": "No Entroido, que nos poñemos?",
+     "r_gl": "Poñémonos un disfrace."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "mask",
+     "en": "What goes on your face?",
+     "r_en": "A mask goes on my face.",
+     "es": "¿Qué va en tu cara?",
+     "r_es": "Una máscara va en mi cara.",
+     "gl": "Que vai na túa cara?",
+     "r_gl": "Unha máscara vai na miña cara."
+    },
+    {
+     "fase": "accion",
+     "palabra": "cape",
+     "en": "What does the cape do when you run?",
+     "r_en": "My cape flies behind me.",
+     "es": "¿Qué hace la capa cuando corres?",
+     "r_es": "Mi capa vuela detrás de mí.",
+     "gl": "Que fai a capa cando corres?",
+     "r_gl": "A miña capa voa detrás de min."
+    },
+    {
+     "fase": "porque",
+     "palabra": "captain",
+     "en": "Who flew the plane in the rhyme?",
+     "r_en": "The captain flew the plane.",
+     "es": "¿Quién pilotaba el avión en la rima?",
+     "r_es": "La capitana pilotaba el avión.",
+     "gl": "Quen pilotaba o avión na rima?",
+     "r_gl": "A capitá pilotaba o avión."
+    },
+    {
+     "fase": "casa",
+     "palabra": "hat",
+     "en": "At home, which costume would you like? Tell me.",
+     "r_en": "I want a captain costume with a hat.",
+     "es": "En casa, ¿qué disfraz te gustaría? Cuéntamelo.",
+     "r_es": "Quiero un disfraz de capitana con sombrero.",
+     "gl": "Na casa, que disfrace che gustaría? Cóntamo.",
+     "r_gl": "Quero un disfrace de capitá con sombreiro."
     }
    ],
    "palabras": {
@@ -10837,6 +12139,68 @@
       "plane",
       "leader"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "friend",
+     "en": "Remember your friends? Today a friend leads the class.",
+     "r_en": "My friend is the leader today!",
+     "es": "¿Te acuerdas de tus amigos? Hoy un amigo dirige la clase.",
+     "r_es": "¡Hoy mi amigo es el líder!",
+     "gl": "Lémbraste dos teus amigos? Hoxe un amigo dirixe a clase.",
+     "r_gl": "Hoxe o meu amigo é o líder!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "leader",
+     "en": "Who shows the team what to do?",
+     "r_en": "The leader shows the team.",
+     "es": "¿Quién enseña al equipo qué hacer?",
+     "r_es": "El líder enseña al equipo.",
+     "gl": "Quen ensina ao equipo que facer?",
+     "r_gl": "O líder ensina ao equipo."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "conductor",
+     "en": "Who leads the music with his hands?",
+     "r_en": "The conductor leads the music.",
+     "es": "¿Quién dirige la música con las manos?",
+     "r_es": "El director de orquesta dirige la música.",
+     "gl": "Quen dirixe a música coas mans?",
+     "r_gl": "O director de orquestra dirixe a música."
+    },
+    {
+     "fase": "accion",
+     "palabra": "clap",
+     "en": "What do we do with our hands? Fast or slow?",
+     "r_en": "We clap: slow, slow, fast, fast!",
+     "es": "¿Qué hacemos con las manos? ¿Rápido o lento?",
+     "r_es": "Damos palmas: ¡lento, lento, rápido, rápido!",
+     "gl": "Que facemos coas mans? Rápido ou lento?",
+     "r_gl": "Damos palmas: lento, lento, rápido, rápido!"
+    },
+    {
+     "fase": "porque",
+     "palabra": "rhythm",
+     "en": "Why did we all clap together?",
+     "r_en": "Because we followed the same rhythm.",
+     "es": "¿Por qué dimos palmas todos a la vez?",
+     "r_es": "Porque seguimos el mismo ritmo.",
+     "gl": "Por que demos palmas todos á vez?",
+     "r_gl": "Porque seguimos o mesmo ritmo."
+    },
+    {
+     "fase": "casa",
+     "palabra": "turn",
+     "en": "At home, take turns: you lead, then mum leads.",
+     "r_en": "First I lead, then it is mum's turn.",
+     "es": "En casa, por turnos: primero diriges tú, luego mamá.",
+     "r_es": "Primero dirijo yo, luego le toca a mamá.",
+     "gl": "Na casa, por quendas: primeiro diriges ti, despois mamá.",
+     "r_gl": "Primeiro dirixo eu, despois tócalle a mamá."
     }
    ],
    "palabras": {
@@ -11345,6 +12709,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "loud",
+     "en": "Remember loud and soft? Sing loud... now sing soft.",
+     "r_en": "Loud! And now soft.",
+     "es": "¿Te acuerdas de fuerte y suave? Canta fuerte... ahora suave.",
+     "r_es": "¡Fuerte! Y ahora suave.",
+     "gl": "Lémbraste de forte e suave? Canta forte... agora suave.",
+     "r_gl": "Forte! E agora suave."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "song",
+     "en": "What are we going to sing?",
+     "r_en": "We are going to sing a song.",
+     "es": "¿Qué vamos a cantar?",
+     "r_es": "Vamos a cantar una canción.",
+     "gl": "Que imos cantar?",
+     "r_gl": "Imos cantar unha canción."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "choir",
+     "en": "Many children sing together. What is it?",
+     "r_en": "It is a choir.",
+     "es": "Muchos niños cantan juntos. ¿Qué es?",
+     "r_es": "Es un coro.",
+     "gl": "Moitos nenos cantan xuntos. Que é?",
+     "r_gl": "É un coro."
+    },
+    {
+     "fase": "accion",
+     "palabra": "tambourine",
+     "en": "What instrument goes shake, shake?",
+     "r_en": "The tambourine goes shake, shake.",
+     "es": "¿Qué instrumento suena chas, chas?",
+     "r_es": "La pandereta suena chas, chas.",
+     "gl": "Que instrumento soa chas, chas?",
+     "r_gl": "A pandeireta soa chas, chas."
+    },
+    {
+     "fase": "porque",
+     "palabra": "microphone",
+     "en": "Why did you sing into the microphone?",
+     "r_en": "Because the microphone made my voice loud.",
+     "es": "¿Por qué cantaste al micrófono?",
+     "r_es": "Porque el micrófono hizo mi voz más fuerte.",
+     "gl": "Por que cantaches ao micrófono?",
+     "r_gl": "Porque o micrófono fixo a miña voz máis forte."
+    },
+    {
+     "fase": "casa",
+     "palabra": "sing",
+     "en": "At home, which song do you sing with your family?",
+     "r_en": "I sing a Galician song with my family.",
+     "es": "En casa, ¿qué canción cantas con tu familia?",
+     "r_es": "Canto una canción gallega con mi familia.",
+     "gl": "Na casa, que canción cantas coa túa familia?",
+     "r_gl": "Canto unha canción galega coa miña familia."
+    }
+   ],
    "palabras": {
     "choir": {
      "clave": "choir",
@@ -11844,6 +13270,68 @@
       "plane",
       "backwards"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "princess",
+     "en": "Remember the princess and the dragon? Today the story goes backwards!",
+     "r_en": "The story goes backwards!",
+     "es": "¿Te acuerdas de la princesa y el dragón? ¡Hoy el cuento va al revés!",
+     "r_es": "¡El cuento va al revés!",
+     "gl": "Lémbraste da princesa e o dragón? Hoxe o conto vai ao revés!",
+     "r_gl": "O conto vai ao revés!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "wolf",
+     "en": "Who is in this story?",
+     "r_en": "A wolf is in the story.",
+     "es": "¿Quién sale en este cuento?",
+     "r_es": "En el cuento sale un lobo.",
+     "gl": "Quen sae neste conto?",
+     "r_gl": "No conto sae un lobo."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "kind",
+     "en": "Is this wolf bad or kind?",
+     "r_en": "This wolf is kind! It is backwards.",
+     "es": "¿Este lobo es malo o bueno?",
+     "r_es": "¡Este lobo es bueno! Está al revés.",
+     "gl": "Este lobo é malo ou bo?",
+     "r_gl": "Este lobo é bo! Está ao revés."
+    },
+    {
+     "fase": "accion",
+     "palabra": "mirror",
+     "en": "What does the mirror do with your face?",
+     "r_en": "The mirror shows my face backwards.",
+     "es": "¿Qué hace el espejo con tu cara?",
+     "r_es": "El espejo enseña mi cara al revés.",
+     "gl": "Que fai o espello coa túa cara?",
+     "r_gl": "O espello amosa a miña cara ao revés."
+    },
+    {
+     "fase": "porque",
+     "palabra": "dragon",
+     "en": "In the backwards story, what did the dragon do in the castle?",
+     "r_en": "The dragon was scared, and the princess helped him.",
+     "es": "En el cuento al revés, ¿qué hizo el dragón en el castillo?",
+     "r_es": "El dragón tenía miedo, y la princesa lo ayudó.",
+     "gl": "No conto ao revés, que fixo o dragón no castelo?",
+     "r_gl": "O dragón tiña medo, e a princesa axudouno."
+    },
+    {
+     "fase": "casa",
+     "palabra": "backwards",
+     "en": "At home, can you walk backwards?",
+     "r_en": "Yes, I can walk backwards slowly.",
+     "es": "En casa, ¿puedes andar hacia atrás?",
+     "r_es": "Sí, puedo andar hacia atrás despacio.",
+     "gl": "Na casa, podes andar cara atrás?",
+     "r_gl": "Si, podo andar cara atrás amodo."
     }
    ],
    "palabras": {
@@ -12348,6 +13836,68 @@
       "rhythm",
       "pattern"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "rhythm",
+     "en": "Remember the rhythm? Clap, stamp, clap, stamp. It repeats!",
+     "r_en": "Clap, stamp, clap, stamp: it repeats!",
+     "es": "¿Te acuerdas del ritmo? Palma, pie, palma, pie. ¡Se repite!",
+     "r_es": "Palma, pie, palma, pie: ¡se repite!",
+     "gl": "Lémbraste do ritmo? Palma, pé, palma, pé. Repítese!",
+     "r_gl": "Palma, pé, palma, pé: repítese!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "pattern",
+     "en": "When something repeats, what is it?",
+     "r_en": "It is a pattern.",
+     "es": "Cuando algo se repite, ¿qué es?",
+     "r_es": "Es un patrón.",
+     "gl": "Cando algo se repite, que é?",
+     "r_gl": "É un patrón."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "stripes",
+     "en": "Look at the stripes. What colours are they?",
+     "r_en": "Red, blue, red, blue. Red and blue stripes!",
+     "es": "Mira las rayas. ¿De qué colores son?",
+     "r_es": "Rojo, azul, rojo, azul. ¡Rayas rojas y azules!",
+     "gl": "Mira as raias. De que cores son?",
+     "r_gl": "Vermello, azul, vermello, azul. Raias vermellas e azuis!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "red",
+     "en": "What comes after blue?",
+     "r_en": "After blue comes red.",
+     "es": "¿Qué viene después del azul?",
+     "r_es": "Después del azul viene el rojo.",
+     "gl": "Que vén despois do azul?",
+     "r_gl": "Despois do azul vén o vermello."
+    },
+    {
+     "fase": "porque",
+     "palabra": "snail",
+     "en": "Look at the snail's shell. What pattern did nature make?",
+     "r_en": "Nature made a spiral, going round and round.",
+     "es": "Mira la concha del caracol. ¿Qué patrón hizo la naturaleza?",
+     "r_es": "La naturaleza hizo una espiral, que da vueltas y vueltas.",
+     "gl": "Mira a cuncha do caracol. Que patrón fixo a natureza?",
+     "r_gl": "A natureza fixo unha espiral, que dá voltas e voltas."
+    },
+    {
+     "fase": "casa",
+     "palabra": "spiral",
+     "en": "At home, find a pattern. What did you find?",
+     "r_en": "I found stripes on my T-shirt.",
+     "es": "En casa, busca un patrón. ¿Qué encontraste?",
+     "r_es": "Encontré rayas en mi camiseta.",
+     "gl": "Na casa, busca un patrón. Que atopaches?",
+     "r_gl": "Atopei raias na miña camiseta."
     }
    ],
    "palabras": {
@@ -12855,6 +14405,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "face",
+     "en": "Remember your face? Two eyes, two ears. One on each side!",
+     "r_en": "Two eyes and two ears, one on each side!",
+     "es": "¿Te acuerdas de tu cara? Dos ojos, dos orejas. ¡Uno a cada lado!",
+     "r_es": "¡Dos ojos y dos orejas, uno a cada lado!",
+     "gl": "Lémbraste da túa cara? Dous ollos, dúas orellas. Un a cada lado!",
+     "r_gl": "Dous ollos e dúas orellas, un a cada lado!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "butterfly",
+     "en": "What insect has beautiful wings?",
+     "r_en": "A butterfly has beautiful wings.",
+     "es": "¿Qué insecto tiene alas preciosas?",
+     "r_es": "Una mariposa tiene alas preciosas.",
+     "gl": "Que insecto ten ás preciosas?",
+     "r_gl": "Unha bolboreta ten ás preciosas."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "wings",
+     "en": "Are the two wings the same?",
+     "r_en": "Yes, the two wings are the same.",
+     "es": "¿Las dos alas son iguales?",
+     "r_es": "Sí, las dos alas son iguales.",
+     "gl": "As dúas ás son iguais?",
+     "r_gl": "Si, as dúas ás son iguais."
+    },
+    {
+     "fase": "accion",
+     "palabra": "fold",
+     "en": "What do we do with the paper?",
+     "r_en": "We fold the paper in half.",
+     "es": "¿Qué hacemos con el papel?",
+     "r_es": "Doblamos el papel por la mitad.",
+     "gl": "Que facemos co papel?",
+     "r_gl": "Dobramos o papel pola metade."
+    },
+    {
+     "fase": "porque",
+     "palabra": "mirror",
+     "en": "We put paint on one half and folded it. What happened?",
+     "r_en": "Both halves were the same, like in a mirror!",
+     "es": "Pusimos pintura en una mitad y doblamos. ¿Qué pasó?",
+     "r_es": "¡Las dos mitades quedaron iguales, como en un espejo!",
+     "gl": "Puxemos pintura nunha metade e dobramos. Que pasou?",
+     "r_gl": "As dúas metades quedaron iguais, coma nun espello!"
+    },
+    {
+     "fase": "casa",
+     "palabra": "same",
+     "en": "At home, look in the mirror. Is your face the same on both sides?",
+     "r_en": "Almost the same! Two eyes, two cheeks.",
+     "es": "En casa, mírate al espejo. ¿Tu cara es igual por los dos lados?",
+     "r_es": "¡Casi igual! Dos ojos, dos mejillas.",
+     "gl": "Na casa, mírate no espello. A túa cara é igual polos dous lados?",
+     "r_gl": "Case igual! Dous ollos, dúas meixelas."
+    }
+   ],
    "palabras": {
     "arms": {
      "clave": "arms",
@@ -13354,6 +14966,68 @@
      "palabras": [
       "starfish"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "legs",
+     "en": "Remember your legs? How many legs do you have? Count!",
+     "r_en": "One, two. I have two legs.",
+     "es": "¿Te acuerdas de tus piernas? ¿Cuántas tienes? ¡Cuenta!",
+     "r_es": "Una, dos. Tengo dos piernas.",
+     "gl": "Lémbraste das túas pernas? Cantas tes? Conta!",
+     "r_gl": "Unha, dúas. Teño dúas pernas."
+    },
+    {
+     "fase": "nombre",
+     "palabra": "flower",
+     "en": "What is this? It smells nice.",
+     "r_en": "It is a flower.",
+     "es": "¿Qué es esto? Huele bien.",
+     "r_es": "Es una flor.",
+     "gl": "Que é isto? Cheira ben.",
+     "r_gl": "É unha flor."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "petal",
+     "en": "How many petals does the flower have?",
+     "r_en": "One, two, three, four, five petals!",
+     "es": "¿Cuántos pétalos tiene la flor?",
+     "r_es": "¡Uno, dos, tres, cuatro, cinco pétalos!",
+     "gl": "Cantos pétalos ten a flor?",
+     "r_gl": "Un, dous, tres, catro, cinco pétalos!"
+    },
+    {
+     "fase": "accion",
+     "palabra": "count",
+     "en": "What do we do with the arms of the starfish?",
+     "r_en": "We count them: five arms!",
+     "es": "¿Qué hacemos con los brazos de la estrella de mar?",
+     "r_es": "Los contamos: ¡cinco brazos!",
+     "gl": "Que facemos cos brazos da estrela de mar?",
+     "r_gl": "Contámolos: cinco brazos!"
+    },
+    {
+     "fase": "porque",
+     "palabra": "octopus",
+     "en": "The octopus has more arms than the starfish. How many?",
+     "r_en": "The octopus has eight arms, because eight is more than five.",
+     "es": "El pulpo tiene más brazos que la estrella de mar. ¿Cuántos?",
+     "r_es": "El pulpo tiene ocho brazos, porque ocho es más que cinco.",
+     "gl": "O polbo ten máis brazos ca a estrela de mar. Cantos?",
+     "r_gl": "O polbo ten oito brazos, porque oito é máis ca cinco."
+    },
+    {
+     "fase": "casa",
+     "palabra": "starfish",
+     "en": "At home, count the legs of the table. How many?",
+     "r_en": "The table has four legs.",
+     "es": "En casa, cuenta las patas de la mesa. ¿Cuántas?",
+     "r_es": "La mesa tiene cuatro patas.",
+     "gl": "Na casa, conta as patas da mesa. Cantas?",
+     "r_gl": "A mesa ten catro patas."
     }
    ],
    "palabras": {
@@ -13858,6 +15532,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "boat",
+     "en": "Remember the boat? What shape is its sail?",
+     "r_en": "The sail is a triangle!",
+     "es": "¿Te acuerdas del barco? ¿Qué forma tiene la vela?",
+     "r_es": "¡La vela es un triángulo!",
+     "gl": "Lémbraste do barco? Que forma ten a vela?",
+     "r_gl": "A vela é un triángulo!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "shape",
+     "en": "Triangle, square, circle... what are they?",
+     "r_en": "They are shapes.",
+     "es": "Triángulo, cuadrado, círculo... ¿qué son?",
+     "r_es": "Son formas.",
+     "gl": "Triángulo, cadrado, círculo... que son?",
+     "r_gl": "Son formas."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "square",
+     "en": "How many sides does a square have?",
+     "r_en": "A square has four sides, all the same.",
+     "es": "¿Cuántos lados tiene un cuadrado?",
+     "r_es": "Un cuadrado tiene cuatro lados iguales.",
+     "gl": "Cantos lados ten un cadrado?",
+     "r_gl": "Un cadrado ten catro lados iguais."
+    },
+    {
+     "fase": "accion",
+     "palabra": "circle",
+     "en": "Does a circle have corners?",
+     "r_en": "No, a circle is round. It has no corners.",
+     "es": "¿Un círculo tiene esquinas?",
+     "r_es": "No, un círculo es redondo. No tiene esquinas.",
+     "gl": "Un círculo ten esquinas?",
+     "r_gl": "Non, un círculo é redondo. Non ten esquinas."
+    },
+    {
+     "fase": "porque",
+     "palabra": "map",
+     "en": "We drew a map. What did we put in the sea?",
+     "r_en": "We drew an island with shapes in the sea.",
+     "es": "Dibujamos un mapa. ¿Qué pusimos en el mar?",
+     "r_es": "Dibujamos una isla con formas en el mar.",
+     "gl": "Debuxamos un mapa. Que puxemos no mar?",
+     "r_gl": "Debuxamos unha illa con formas no mar."
+    },
+    {
+     "fase": "casa",
+     "palabra": "island",
+     "en": "At home, find a circle and a square. What did you find?",
+     "r_en": "The clock is a circle and the window is a square.",
+     "es": "En casa, busca un círculo y un cuadrado. ¿Qué encontraste?",
+     "r_es": "El reloj es un círculo y la ventana es un cuadrado.",
+     "gl": "Na casa, busca un círculo e un cadrado. Que atopaches?",
+     "r_gl": "O reloxo é un círculo e a xanela é un cadrado."
+    }
+   ],
    "palabras": {
     "boat": {
      "clave": "boat",
@@ -14357,6 +16093,68 @@
       "heavy",
       "rubbish"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "sea",
+     "en": "Remember the sea? The ría of Vigo is our sea. Is it clean?",
+     "r_en": "The ría is our sea. We want it clean!",
+     "es": "¿Te acuerdas del mar? La ría de Vigo es nuestro mar. ¿Está limpia?",
+     "r_es": "La ría es nuestro mar. ¡La queremos limpia!",
+     "gl": "Lémbraste do mar? A ría de Vigo é o noso mar. Está limpa?",
+     "r_gl": "A ría é o noso mar. Querémola limpa!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "beach",
+     "en": "Where do we play next to the sea?",
+     "r_en": "We play on the beach.",
+     "es": "¿Dónde jugamos al lado del mar?",
+     "r_es": "Jugamos en la playa.",
+     "gl": "Onde xogamos ao lado do mar?",
+     "r_gl": "Xogamos na praia."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "dirty",
+     "en": "There is rubbish on the sand. Is the beach clean or dirty?",
+     "r_en": "The beach is dirty.",
+     "es": "Hay basura en la arena. ¿La playa está limpia o sucia?",
+     "r_es": "La playa está sucia.",
+     "gl": "Hai lixo na area. A praia está limpa ou sucia?",
+     "r_gl": "A praia está sucia."
+    },
+    {
+     "fase": "accion",
+     "palabra": "rubbish",
+     "en": "What do we do with the rubbish?",
+     "r_en": "We pick up the rubbish and put it in the bin.",
+     "es": "¿Qué hacemos con la basura?",
+     "r_es": "Recogemos la basura y la echamos a la papelera.",
+     "gl": "Que facemos co lixo?",
+     "r_gl": "Recollemos o lixo e botámolo á papeleira."
+    },
+    {
+     "fase": "porque",
+     "palabra": "gloves",
+     "en": "Why did we wear gloves?",
+     "r_en": "We wore gloves to protect our hands.",
+     "es": "¿Por qué nos pusimos guantes?",
+     "r_es": "Nos pusimos guantes para proteger las manos.",
+     "gl": "Por que puxemos luvas?",
+     "r_gl": "Puxemos luvas para protexer as mans."
+    },
+    {
+     "fase": "casa",
+     "palabra": "clean",
+     "en": "At home, what can you keep clean?",
+     "r_en": "I keep my room clean.",
+     "es": "En casa, ¿qué puedes mantener limpio?",
+     "r_es": "Mantengo mi habitación limpia.",
+     "gl": "Na casa, que podes manter limpo?",
+     "r_gl": "Manteño o meu cuarto limpo."
     }
    ],
    "palabras": {
@@ -14860,6 +16658,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "water",
+     "en": "Remember water? Under the water of the ría, there is a world!",
+     "r_en": "There is a world under the water!",
+     "es": "¿Te acuerdas del agua? ¡Bajo el agua de la ría hay un mundo!",
+     "r_es": "¡Hay un mundo bajo el agua!",
+     "gl": "Lémbraste da auga? Baixo a auga da ría hai un mundo!",
+     "r_gl": "Hai un mundo baixo a auga!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "sea",
+     "en": "Where do fish and octopus live?",
+     "r_en": "They live in the sea.",
+     "es": "¿Dónde viven los peces y el pulpo?",
+     "r_es": "Viven en el mar.",
+     "gl": "Onde viven os peixes e o polbo?",
+     "r_gl": "Viven no mar."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "seaweed",
+     "en": "What green plant moves in the sea?",
+     "r_en": "Green seaweed moves in the sea.",
+     "es": "¿Qué planta verde se mueve en el mar?",
+     "r_es": "Las algas verdes se mueven en el mar.",
+     "gl": "Que planta verde se move no mar?",
+     "r_gl": "As algas verdes móvense no mar."
+    },
+    {
+     "fase": "accion",
+     "palabra": "crab",
+     "en": "How does the crab walk?",
+     "r_en": "The crab walks sideways.",
+     "es": "¿Cómo camina el cangrejo?",
+     "r_es": "El cangrejo camina de lado.",
+     "gl": "Como camiña o cangrexo?",
+     "r_gl": "O cangrexo camiña de lado."
+    },
+    {
+     "fase": "porque",
+     "palabra": "mussel",
+     "en": "Why do mussels live on the rocks?",
+     "r_en": "Because they hold on to the rocks, and the sea brings them food.",
+     "es": "¿Por qué los mejillones viven en las rocas?",
+     "r_es": "Porque se agarran a las rocas, y el mar les trae comida.",
+     "gl": "Por que os mexillóns viven nas rochas?",
+     "r_gl": "Porque se agarran ás rochas, e o mar tráelles comida."
+    },
+    {
+     "fase": "casa",
+     "palabra": "octopus",
+     "en": "At home, have you eaten octopus or mussels from the ría?",
+     "r_en": "Yes, I ate octopus with my family.",
+     "es": "En casa, ¿has comido pulpo o mejillones de la ría?",
+     "r_es": "Sí, comí pulpo con mi familia.",
+     "gl": "Na casa, comiches polbo ou mexillóns da ría?",
+     "r_gl": "Si, comín polbo coa miña familia."
+    }
+   ],
    "palabras": {
     "crab": {
      "clave": "crab",
@@ -15358,6 +17218,68 @@
       "heavy",
       "plastic"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "bin",
+     "en": "Remember the bin? Today we use different bins for different rubbish.",
+     "r_en": "Different bins for different rubbish!",
+     "es": "¿Te acuerdas de la papelera? Hoy usamos cubos distintos para cada basura.",
+     "r_es": "¡Cubos distintos para cada basura!",
+     "gl": "Lémbraste da papeleira? Hoxe usamos colectores distintos para cada lixo.",
+     "r_gl": "Colectores distintos para cada lixo!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "planet earth",
+     "en": "Where do we all live?",
+     "r_en": "We live on planet Earth.",
+     "es": "¿Dónde vivimos todos?",
+     "r_es": "Vivimos en el planeta Tierra.",
+     "gl": "Onde vivimos todos?",
+     "r_gl": "Vivimos no planeta Terra."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "plastic",
+     "en": "This bottle is light and you can squeeze it. What is it made of?",
+     "r_en": "It is made of plastic.",
+     "es": "Esta botella es ligera y se puede apretar. ¿De qué es?",
+     "r_es": "Es de plástico.",
+     "gl": "Esta botella é lixeira e pódese apertar. De que é?",
+     "r_gl": "É de plástico."
+    },
+    {
+     "fase": "accion",
+     "palabra": "recycle",
+     "en": "What do we do with plastic bottles?",
+     "r_en": "We recycle them in the yellow bin.",
+     "es": "¿Qué hacemos con las botellas de plástico?",
+     "r_es": "Las reciclamos en el contenedor amarillo.",
+     "gl": "Que facemos coas botellas de plástico?",
+     "r_gl": "Reciclámolas no colector amarelo."
+    },
+    {
+     "fase": "porque",
+     "palabra": "reusable bag",
+     "en": "Why did we take a reusable bag to the shop?",
+     "r_en": "Because we use it again and again, and it helps the planet.",
+     "es": "¿Por qué llevamos una bolsa reutilizable a la tienda?",
+     "r_es": "Porque la usamos una y otra vez, y ayuda al planeta.",
+     "gl": "Por que levamos unha bolsa reutilizable á tenda?",
+     "r_gl": "Porque a usamos unha e outra vez, e axuda ao planeta."
+    },
+    {
+     "fase": "casa",
+     "palabra": "bottle",
+     "en": "At home, where does the bottle go?",
+     "r_en": "The bottle goes in the yellow bin.",
+     "es": "En casa, ¿dónde va la botella?",
+     "r_es": "La botella va al contenedor amarillo.",
+     "gl": "Na casa, onde vai a botella?",
+     "r_gl": "A botella vai ao colector amarelo."
     }
    ],
    "palabras": {
@@ -15868,6 +17790,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "clean",
+     "en": "Remember the clean ría? Who lives happily in clean water?",
+     "r_en": "Dolphins live in the clean ría!",
+     "es": "¿Te acuerdas de la ría limpia? ¿Quién vive feliz en el agua limpia?",
+     "r_es": "¡Los delfines viven en la ría limpia!",
+     "gl": "Lémbraste da ría limpa? Quen vive feliz na auga limpa?",
+     "r_gl": "Os golfiños viven na ría limpa!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "dolphin",
+     "en": "What is this animal?",
+     "r_en": "It is a dolphin.",
+     "es": "¿Qué animal es este?",
+     "r_es": "Es un delfín.",
+     "gl": "Que animal é este?",
+     "r_gl": "É un golfiño."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "fin",
+     "en": "What does the dolphin have on its back?",
+     "r_en": "It has a fin on its back and a tail.",
+     "es": "¿Qué tiene el delfín en la espalda?",
+     "r_es": "Tiene una aleta en la espalda y una cola.",
+     "gl": "Que ten o golfiño no lombo?",
+     "r_gl": "Ten unha aleta no lombo e unha cola."
+    },
+    {
+     "fase": "accion",
+     "palabra": "jump",
+     "en": "What does the dolphin do over the waves?",
+     "r_en": "The dolphin jumps over the waves.",
+     "es": "¿Qué hace el delfín sobre las olas?",
+     "r_es": "El delfín salta sobre las olas.",
+     "gl": "Que fai o golfiño sobre as ondas?",
+     "r_gl": "O golfiño salta sobre as ondas."
+    },
+    {
+     "fase": "porque",
+     "palabra": "tail",
+     "en": "How did the dolphin swim so fast?",
+     "r_en": "It moved its tail up and down, so it swam fast.",
+     "es": "¿Cómo nadó tan rápido el delfín?",
+     "r_es": "Movió la cola arriba y abajo, y así nadó rápido.",
+     "gl": "Como nadou tan rápido o golfiño?",
+     "r_gl": "Moveu a cola arriba e abaixo, e así nadou rápido."
+    },
+    {
+     "fase": "casa",
+     "palabra": "swim",
+     "en": "At home or at the pool, can you swim like a dolphin?",
+     "r_en": "I can swim and kick my legs like a tail.",
+     "es": "En casa o en la piscina, ¿puedes nadar como un delfín?",
+     "r_es": "Puedo nadar y mover las piernas como una cola.",
+     "gl": "Na casa ou na piscina, podes nadar coma un golfiño?",
+     "r_gl": "Podo nadar e mover as pernas coma unha cola."
+    }
+   ],
    "palabras": {
     "clean": {
      "clave": "clean",
@@ -16373,6 +18357,68 @@
       "happy",
       "grumpy"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "smile",
+     "en": "Remember smile? Smile! How do you feel?",
+     "r_en": "I smile because I feel happy!",
+     "es": "¿Te acuerdas de sonreír? ¡Sonríe! ¿Cómo te sientes?",
+     "r_es": "¡Sonrío porque estoy contento!",
+     "gl": "Lémbraste de sorrir? Sorrí! Como te sentes?",
+     "r_gl": "Sorrío porque estou contento!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "feelings chart",
+     "en": "Where do we show how we feel?",
+     "r_en": "On the feelings chart.",
+     "es": "¿Dónde enseñamos cómo nos sentimos?",
+     "r_es": "En el panel de los sentimientos.",
+     "gl": "Onde amosamos como nos sentimos?",
+     "r_gl": "No panel dos sentimentos."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "happy",
+     "en": "Is this face happy or grumpy?",
+     "r_en": "This face is happy. The other one is grumpy.",
+     "es": "¿Esta cara está contenta o gruñona?",
+     "r_es": "Esta cara está contenta. La otra está gruñona.",
+     "gl": "Esta cara está contenta ou rosmona?",
+     "r_gl": "Esta cara está contenta. A outra está rosmona."
+    },
+    {
+     "fase": "accion",
+     "palabra": "surprised",
+     "en": "Open your mouth and your eyes: oh! How do you feel?",
+     "r_en": "I feel surprised!",
+     "es": "Abre la boca y los ojos: ¡oh! ¿Cómo te sientes?",
+     "r_es": "¡Me siento sorprendido!",
+     "gl": "Abre a boca e os ollos: oh! Como te sentes?",
+     "r_gl": "Síntome sorprendido!"
+    },
+    {
+     "fase": "porque",
+     "palabra": "calm",
+     "en": "You were grumpy. You breathed slowly. How do you feel now?",
+     "r_en": "I breathed slowly, and now I feel calm.",
+     "es": "Estabas gruñón. Respiraste despacio. ¿Cómo te sientes ahora?",
+     "r_es": "Respiré despacio, y ahora estoy tranquilo.",
+     "gl": "Estabas rosmón. Respiraches amodo. Como te sentes agora?",
+     "r_gl": "Respirei amodo, e agora estou tranquilo."
+    },
+    {
+     "fase": "casa",
+     "palabra": "shy",
+     "en": "At home, when do you feel shy?",
+     "r_en": "I feel shy when I meet new people.",
+     "es": "En casa, ¿cuándo te sientes tímido?",
+     "r_es": "Me siento tímido cuando conozco gente nueva.",
+     "gl": "Na casa, cando te sentes tímido?",
+     "r_gl": "Síntome tímido cando coñezo xente nova."
     }
    ],
    "palabras": {
@@ -16896,6 +18942,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "ball",
+     "en": "Remember the ball? Two friends want the same ball!",
+     "r_en": "Two friends, one ball. A problem!",
+     "es": "¿Te acuerdas de la pelota? ¡Dos amigos quieren la misma pelota!",
+     "r_es": "Dos amigos, una pelota. ¡Un problema!",
+     "gl": "Lémbraste da pelota? Dous amigos queren a mesma pelota!",
+     "r_gl": "Dous amigos, unha pelota. Un problema!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "share",
+     "en": "What can we do with the ball?",
+     "r_en": "We can share the ball.",
+     "es": "¿Qué podemos hacer con la pelota?",
+     "r_es": "Podemos compartir la pelota.",
+     "gl": "Que podemos facer coa pelota?",
+     "r_gl": "Podemos compartir a pelota."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "turn",
+     "en": "Who plays first? And then?",
+     "r_en": "First me, then it is your turn.",
+     "es": "¿Quién juega primero? ¿Y luego?",
+     "r_es": "Primero yo, luego es tu turno.",
+     "gl": "Quen xoga primeiro? E despois?",
+     "r_gl": "Primeiro eu, despois é a túa quenda."
+    },
+    {
+     "fase": "accion",
+     "palabra": "wait",
+     "en": "What do you do while your friend plays?",
+     "r_en": "I wait for my turn.",
+     "es": "¿Qué haces mientras juega tu amigo?",
+     "r_es": "Espero mi turno.",
+     "gl": "Que fas mentres xoga o teu amigo?",
+     "r_gl": "Agardo a miña quenda."
+    },
+    {
+     "fase": "porque",
+     "palabra": "idea",
+     "en": "You had an idea and you agreed. What did you decide?",
+     "r_en": "We decided to play together, so we were both happy.",
+     "es": "Tuviste una idea y os pusisteis de acuerdo. ¿Qué decidisteis?",
+     "r_es": "Decidimos jugar juntos, y así los dos estábamos contentos.",
+     "gl": "Tiveches unha idea e puxéstesvos de acordo. Que decidistes?",
+     "r_gl": "Decidimos xogar xuntos, e así os dous estabamos contentos."
+    },
+    {
+     "fase": "casa",
+     "palabra": "agree",
+     "en": "At home, you and your brother want the same toy. What do you do?",
+     "r_en": "We agree to take turns with the toy.",
+     "es": "En casa, tu hermano y tú queréis el mismo juguete. ¿Qué hacéis?",
+     "r_es": "Nos ponemos de acuerdo para hacer turnos con el juguete.",
+     "gl": "Na casa, o teu irmán e ti queredes o mesmo xoguete. Que facedes?",
+     "r_gl": "Poñémonos de acordo para facer quendas co xoguete."
+    }
+   ],
    "palabras": {
     "agree": {
      "clave": "agree",
@@ -17402,6 +19510,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "grumpy",
+     "en": "Remember grumpy? Your friend is grumpy and sad. What can you do?",
+     "r_en": "My friend is grumpy. I can help!",
+     "es": "¿Te acuerdas de gruñón? Tu amigo está gruñón y triste. ¿Qué puedes hacer?",
+     "r_es": "Mi amigo está gruñón. ¡Puedo ayudar!",
+     "gl": "Lémbraste de rosmón? O teu amigo está rosmón e triste. Que podes facer?",
+     "r_gl": "O meu amigo está rosmón. Podo axudar!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "friend",
+     "en": "Who needs you now?",
+     "r_en": "My friend needs me.",
+     "es": "¿Quién te necesita ahora?",
+     "r_es": "Mi amigo me necesita.",
+     "gl": "Quen te precisa agora?",
+     "r_gl": "O meu amigo precísame."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "listen",
+     "en": "What do you do when your friend talks?",
+     "r_en": "I listen to my friend.",
+     "es": "¿Qué haces cuando tu amigo habla?",
+     "r_es": "Escucho a mi amigo.",
+     "gl": "Que fas cando o teu amigo fala?",
+     "r_gl": "Escoito o meu amigo."
+    },
+    {
+     "fase": "accion",
+     "palabra": "hug",
+     "en": "What can you give your friend?",
+     "r_en": "I can give my friend a hug.",
+     "es": "¿Qué le puedes dar a tu amigo?",
+     "r_es": "Le puedo dar un abrazo a mi amigo.",
+     "gl": "Que lle podes dar ao teu amigo?",
+     "r_gl": "Podo darlle unha aperta ao meu amigo."
+    },
+    {
+     "fase": "porque",
+     "palabra": "kind",
+     "en": "You helped your friend. How did your friend feel?",
+     "r_en": "My friend felt better, because I was kind.",
+     "es": "Ayudaste a tu amigo. ¿Cómo se sintió?",
+     "r_es": "Mi amigo se sintió mejor, porque fui amable.",
+     "gl": "Axudaches o teu amigo. Como se sentiu?",
+     "r_gl": "O meu amigo sentiuse mellor, porque fun amable."
+    },
+    {
+     "fase": "casa",
+     "palabra": "smile",
+     "en": "At home, how can you help someone to smile?",
+     "r_en": "I can help mum and make her smile.",
+     "es": "En casa, ¿cómo puedes ayudar a alguien a sonreír?",
+     "r_es": "Puedo ayudar a mamá y hacerla sonreír.",
+     "gl": "Na casa, como podes axudar a alguén a sorrir?",
+     "r_gl": "Podo axudar a mamá e facela sorrir."
+    }
+   ],
    "palabras": {
     "calm": {
      "clave": "calm",
@@ -17899,6 +20069,68 @@
      "palabras": [
       "teeth"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "hands",
+     "en": "Remember your hands? Before we eat, what do we do?",
+     "r_en": "We wash our hands!",
+     "es": "¿Te acuerdas de tus manos? Antes de comer, ¿qué hacemos?",
+     "r_es": "¡Nos lavamos las manos!",
+     "gl": "Lémbraste das túas mans? Antes de comer, que facemos?",
+     "r_gl": "Lavamos as mans!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "healthy",
+     "en": "What do we want our body to be?",
+     "r_en": "We want a healthy body.",
+     "es": "¿Cómo queremos que esté nuestro cuerpo?",
+     "r_es": "Queremos un cuerpo sano.",
+     "gl": "Como queremos que estea o noso corpo?",
+     "r_gl": "Queremos un corpo san."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "vegetables",
+     "en": "What green food makes us strong?",
+     "r_en": "Vegetables make us strong.",
+     "es": "¿Qué comida verde nos hace fuertes?",
+     "r_es": "Las verduras nos hacen fuertes.",
+     "gl": "Que comida verde nos fai fortes?",
+     "r_gl": "As verduras fannos fortes."
+    },
+    {
+     "fase": "accion",
+     "palabra": "teeth",
+     "en": "What do we brush every night?",
+     "r_en": "We brush our teeth every night.",
+     "es": "¿Qué nos cepillamos cada noche?",
+     "r_es": "Nos cepillamos los dientes cada noche.",
+     "gl": "Que cepillamos cada noite?",
+     "r_gl": "Cepillamos os dentes cada noite."
+    },
+    {
+     "fase": "porque",
+     "palabra": "water",
+     "en": "Why do we drink water after running?",
+     "r_en": "Because our body needs water to be healthy.",
+     "es": "¿Por qué bebemos agua después de correr?",
+     "r_es": "Porque el cuerpo necesita agua para estar sano.",
+     "gl": "Por que bebemos auga despois de correr?",
+     "r_gl": "Porque o corpo precisa auga para estar san."
+    },
+    {
+     "fase": "casa",
+     "palabra": "sleep",
+     "en": "Yesterday, what did you do to be healthy?",
+     "r_en": "I ate vegetables, I brushed my teeth and I slept well.",
+     "es": "Ayer, ¿qué hiciste para estar sano?",
+     "r_es": "Comí verduras, me cepillé los dientes y dormí bien.",
+     "gl": "Onte, que fixeches para estar san?",
+     "r_gl": "Comín verduras, cepillei os dentes e durmín ben."
     }
    ],
    "palabras": {
@@ -18411,6 +20643,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "train",
+     "en": "Remember the train? The train whistle is high: wheee!",
+     "r_en": "The whistle is high: wheee!",
+     "es": "¿Te acuerdas del tren? El silbato del tren es agudo: ¡uiii!",
+     "r_es": "El silbato es agudo: ¡uiii!",
+     "gl": "Lémbraste do tren? O asubío do tren é agudo: uiii!",
+     "r_gl": "O asubío é agudo: uiii!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "cat",
+     "en": "Who is five years old with you? Who is our friend?",
+     "r_en": "Lúa the cat! She is our friend.",
+     "es": "¿Quién cumple cinco años contigo? ¿Quién es nuestra amiga?",
+     "r_es": "¡Lúa, la gata! Es nuestra amiga.",
+     "gl": "Quen fai cinco anos contigo? Quen é a nosa amiga?",
+     "r_gl": "Lúa, a gata! É a nosa amiga."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "tube",
+     "en": "Look at these two tubes. Are they long or short?",
+     "r_en": "This tube is long and this tube is short.",
+     "es": "Mira estos dos tubos. ¿Son largos o cortos?",
+     "r_es": "Este tubo es largo y este es corto.",
+     "gl": "Mira estes dous tubos. Son longos ou curtos?",
+     "r_gl": "Este tubo é longo e este é curto."
+    },
+    {
+     "fase": "accion",
+     "palabra": "high",
+     "en": "Blow into the short tube. What sound does it make?",
+     "r_en": "The short tube makes a high sound.",
+     "es": "Sopla en el tubo corto. ¿Qué sonido hace?",
+     "r_es": "El tubo corto hace un sonido agudo.",
+     "gl": "Sopra no tubo curto. Que son fai?",
+     "r_gl": "O tubo curto fai un son agudo."
+    },
+    {
+     "fase": "porque",
+     "palabra": "low",
+     "en": "Why did the long tube sound low?",
+     "r_en": "Because the long tube is long, so the sound is low.",
+     "es": "¿Por qué el tubo largo sonó grave?",
+     "r_es": "Porque el tubo es largo, y por eso el sonido es grave.",
+     "gl": "Por que o tubo longo soou grave?",
+     "r_gl": "Porque o tubo é longo, e por iso o son é grave."
+    },
+    {
+     "fase": "casa",
+     "palabra": "long",
+     "en": "At home, find a long thing and a short thing.",
+     "r_en": "The broom is long and the spoon is short.",
+     "es": "En casa, busca una cosa larga y una cosa corta.",
+     "r_es": "La escoba es larga y la cuchara es corta.",
+     "gl": "Na casa, busca unha cousa longa e unha cousa curta.",
+     "r_gl": "A vasoira é longa e a culler é curta."
+    }
+   ],
    "palabras": {
     "cat": {
      "clave": "cat",
@@ -18911,6 +21205,68 @@
       "backpack",
       "school"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "book",
+     "en": "Remember our books? Soon you will read them by yourself!",
+     "r_en": "Soon I will read books by myself!",
+     "es": "¿Te acuerdas de nuestros libros? ¡Pronto los leerás tú solo!",
+     "r_es": "¡Pronto leeré libros yo solo!",
+     "gl": "Lémbraste dos nosos libros? Pronto os lerás ti só!",
+     "r_gl": "Pronto lerei libros eu só!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "school",
+     "en": "Where will you go in September?",
+     "r_en": "I will go to the big school.",
+     "es": "¿A dónde irás en septiembre?",
+     "r_es": "Iré al cole de mayores.",
+     "gl": "Onde irás en setembro?",
+     "r_gl": "Irei ao cole de maiores."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "backpack",
+     "en": "What do you carry on your back?",
+     "r_en": "I carry my backpack.",
+     "es": "¿Qué llevas en la espalda?",
+     "r_es": "Llevo mi mochila.",
+     "gl": "Que levas ás costas?",
+     "r_gl": "Levo a miña mochila."
+    },
+    {
+     "fase": "accion",
+     "palabra": "pencil",
+     "en": "What is in your backpack?",
+     "r_en": "A pencil and a book are in my backpack.",
+     "es": "¿Qué hay en tu mochila?",
+     "r_es": "En mi mochila hay un lápiz y un libro.",
+     "gl": "Que hai na túa mochila?",
+     "r_gl": "Na miña mochila hai un lapis e un libro."
+    },
+    {
+     "fase": "porque",
+     "palabra": "write",
+     "en": "What did you write with your pencil today?",
+     "r_en": "I wrote my name with my pencil.",
+     "es": "¿Qué escribiste hoy con el lápiz?",
+     "r_es": "Escribí mi nombre con el lápiz.",
+     "gl": "Que escribiches hoxe co lapis?",
+     "r_gl": "Escribín o meu nome co lapis."
+    },
+    {
+     "fase": "casa",
+     "palabra": "teacher",
+     "en": "At home, what will you tell your new teacher about you?",
+     "r_en": "I will tell my teacher that I love Lúa and stories.",
+     "es": "En casa, ¿qué le contarás de ti a tu nueva maestra?",
+     "r_es": "Le contaré a mi maestra que me encantan Lúa y los cuentos.",
+     "gl": "Na casa, que lle contarás de ti á túa nova mestra?",
+     "r_gl": "Contareille á miña mestra que me encantan Lúa e os contos."
     }
    ],
    "palabras": {
@@ -19417,6 +21773,68 @@
      ]
     }
    ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "smile",
+     "en": "Remember smile? Today is a happy day. Smile for the photo!",
+     "r_en": "I smile for the photo!",
+     "es": "¿Te acuerdas de sonreír? Hoy es un día feliz. ¡Sonríe para la foto!",
+     "r_es": "¡Sonrío para la foto!",
+     "gl": "Lémbraste de sorrir? Hoxe é un día feliz. Sorrí para a foto!",
+     "r_gl": "Sorrío para a foto!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "graduation",
+     "en": "What party do we have at the end of the year?",
+     "r_en": "We have a graduation.",
+     "es": "¿Qué fiesta hacemos al final del curso?",
+     "r_es": "Hacemos una graduación.",
+     "gl": "Que festa facemos ao final do curso?",
+     "r_gl": "Facemos unha graduación."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "graduation cap",
+     "en": "What goes on your head? What shape is it?",
+     "r_en": "A graduation cap. It is a square on top.",
+     "es": "¿Qué va en tu cabeza? ¿Qué forma tiene?",
+     "r_es": "Un birrete. Arriba es un cuadrado.",
+     "gl": "Que vai na túa cabeza? Que forma ten?",
+     "r_gl": "Un birrete. Enriba é un cadrado."
+    },
+    {
+     "fase": "accion",
+     "palabra": "diploma",
+     "en": "What does the teacher give you?",
+     "r_en": "The teacher gives me a diploma.",
+     "es": "¿Qué te da la maestra?",
+     "r_es": "La maestra me da un diploma.",
+     "gl": "Que che dá a mestra?",
+     "r_gl": "A mestra dáme un diploma."
+    },
+    {
+     "fase": "porque",
+     "palabra": "clap",
+     "en": "When you got your diploma, what did everybody do?",
+     "r_en": "Everybody clapped, because I am big now!",
+     "es": "Cuando te dieron el diploma, ¿qué hicieron todos?",
+     "r_es": "Todos aplaudieron, ¡porque ya soy mayor!",
+     "gl": "Cando che deron o diploma, que fixeron todos?",
+     "r_gl": "Todos aplaudiron, porque xa son maior!"
+    },
+    {
+     "fase": "casa",
+     "palabra": "music",
+     "en": "At home, put on music and dance with your family. Why?",
+     "r_en": "We dance because we are happy!",
+     "es": "En casa, pon música y baila con tu familia. ¿Por qué?",
+     "r_es": "¡Bailamos porque estamos contentos!",
+     "gl": "Na casa, pon música e baila coa túa familia. Por que?",
+     "r_gl": "Bailamos porque estamos contentos!"
+    }
+   ],
    "palabras": {
     "air": {
      "clave": "air",
@@ -19920,6 +22338,68 @@
      "palabras": [
       "goodbye"
      ]
+    }
+   ],
+   "dialogo": [
+    {
+     "fase": "ancla",
+     "palabra": "goodbye",
+     "en": "Remember goodbye? We say goodbye to the school year. Hello, summer!",
+     "r_en": "Goodbye, school! Hello, summer!",
+     "es": "¿Te acuerdas de adiós? Decimos adiós al curso. ¡Hola, verano!",
+     "r_es": "¡Adiós, cole! ¡Hola, verano!",
+     "gl": "Lémbraste de adeus? Dicimos adeus ao curso. Ola, verán!",
+     "r_gl": "Adeus, cole! Ola, verán!"
+    },
+    {
+     "fase": "nombre",
+     "palabra": "summer",
+     "en": "What season is it now?",
+     "r_en": "It is summer.",
+     "es": "¿Qué estación es ahora?",
+     "r_es": "Es verano.",
+     "gl": "Que estación é agora?",
+     "r_gl": "É verán."
+    },
+    {
+     "fase": "cualidad",
+     "palabra": "sun",
+     "en": "How is the sun in summer?",
+     "r_en": "The sun is hot and bright.",
+     "es": "¿Cómo está el sol en verano?",
+     "r_es": "El sol calienta y brilla.",
+     "gl": "Como está o sol no verán?",
+     "r_gl": "O sol quenta e brilla."
+    },
+    {
+     "fase": "accion",
+     "palabra": "suitcase",
+     "en": "What do we pack for the holiday?",
+     "r_en": "We pack a suitcase. It is heavy!",
+     "es": "¿Qué preparamos para las vacaciones?",
+     "r_es": "Preparamos una maleta. ¡Pesa mucho!",
+     "gl": "Que preparamos para as vacacións?",
+     "r_gl": "Preparamos unha maleta. Pesa moito!"
+    },
+    {
+     "fase": "porque",
+     "palabra": "train",
+     "en": "How did you travel on holiday?",
+     "r_en": "We travelled by train to the beach.",
+     "es": "¿Cómo viajaste en vacaciones?",
+     "r_es": "Viajamos en tren a la playa.",
+     "gl": "Como viaxaches nas vacacións?",
+     "r_gl": "Viaxamos en tren á praia."
+    },
+    {
+     "fase": "casa",
+     "palabra": "beach",
+     "en": "This summer, what will you do at the beach?",
+     "r_en": "I will play in the sand and swim in the sea.",
+     "es": "Este verano, ¿qué harás en la playa?",
+     "r_es": "Jugaré en la arena y nadaré en el mar.",
+     "gl": "Este verán, que farás na praia?",
+     "r_gl": "Xogarei na area e nadarei no mar."
     }
    ],
    "palabras": {

@@ -24,6 +24,7 @@ import '../../criancas/xogo_lua.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import 'paso_escoita.dart';
+import '../../leccions/widgets/lua_pregunta.dart';
 
 /// La pantalla «Learn» de duolingo-clone, copiada (O-20261109-5).
 ///
@@ -302,6 +303,11 @@ class CaminoNodos extends StatelessWidget {
   final ValueChanged<int> onNodo;
   final Widget? lua;
 
+  /// O-20261217-3: las preguntas de la escena que Lúa hace en las ruedas.
+  final List<PreguntaEscena> preguntas;
+  final AppLanguage language;
+  final OfflineAudioService? audioService;
+
   const CaminoNodos({
     super.key,
     required this.etiquetas,
@@ -310,6 +316,9 @@ class CaminoNodos extends StatelessWidget {
     required this.empezar,
     required this.onNodo,
     this.lua,
+    this.preguntas = const [],
+    this.language = AppLanguage.es,
+    this.audioService,
   });
 
   static double sangria(int i) {
@@ -336,7 +345,25 @@ class CaminoNodos extends StatelessWidget {
         child: Stack(
           alignment: Alignment.topCenter,
           children: [
-            if (lua != null)
+            if (lua != null && preguntas.isNotEmpty)
+              Positioned(
+                key: const Key('learn_lua'),
+                left: c.maxWidth / 2 + 6,
+                right: 0,
+                top: 70,
+                // O-20261217-3: Lúa, animada en las ruedas, hace las
+                // preguntas de la escena de la semana.
+                child: Entrada(
+                  orden: 6,
+                  child: LuaPregunta(
+                    lua: lua!,
+                    preguntas: preguntas,
+                    language: language,
+                    audioService: audioService,
+                  ),
+                ),
+              )
+            else if (lua != null)
               Positioned(
                 key: const Key('learn_lua'),
                 left: c.maxWidth / 2 + 28,
@@ -541,6 +568,9 @@ class PasoLeccion {
 
   /// O-20261119-8: la actividad de escucha de la semana.
   final PasoEscoita? escoita;
+
+  /// O-20261217-3: un paso del diálogo escalonado de Lúa, con su lámina.
+  final PasoDialogo? dialogo;
   const PasoLeccion({
     required this.titulo,
     required this.texto,
@@ -548,6 +578,7 @@ class PasoLeccion {
     this.escena,
     this.laminas = const [],
     this.escoita,
+    this.dialogo,
   });
 }
 
@@ -670,28 +701,43 @@ List<PasoLeccion> pasosDaEscena(
           texto: xestos[w.en.trim().toLowerCase()]?.resolve(lang) ?? '',
           peza: peza(w),
         ),
-    for (final (i, q) in e.cadena.indexed)
+    // O-20261217-3: de 2 a 6 años, el diálogo escalonado de Lúa en lugar de
+    // las frases de toca tal cosa: ancla en lo que ya sabe, qué es, cómo
+    // es, qué hace, qué pasa y por qué, y en casa.
+    for (final (i, d) in e.dialogo.indexed)
       PasoLeccion(
         titulo: isGl
-            ? 'Pregunta ${i + 1} de ${e.cadena.length}'
-            : 'Pregunta ${i + 1} de ${e.cadena.length}',
-        texto: q.esToca
-            ? (isGl
-                ? 'Que toque a lámina que responde.'
-                : 'Que toque la lámina que responde.')
-            : (isGl
-                ? 'Que o faga co corpo ou o busque na casa.'
-                : 'Que lo haga con el cuerpo o lo busque en casa.'),
-        peza: PezaDaLeccion(
-          tipo: 'frase',
-          en: q.en,
-          significado: q.significado,
-        ),
+            ? 'Paso ${i + 1} de ${e.dialogo.length} · ${d.nomeFase.resolve(lang)}'
+            : 'Paso ${i + 1} de ${e.dialogo.length} · ${d.nomeFase.resolve(lang)}',
+        texto: '',
+        dialogo: d,
         laminas: [
-          for (final k in q.esToca ? q.opciones : q.palabras)
-            if (lamina(k) case final l?) l,
+          if (lamina(d.lamina) case final l?) l,
         ],
       ),
+    if (e.dialogo.isEmpty)
+      for (final (i, q) in e.cadena.indexed)
+        PasoLeccion(
+          titulo: isGl
+              ? 'Pregunta ${i + 1} de ${e.cadena.length}'
+              : 'Pregunta ${i + 1} de ${e.cadena.length}',
+          texto: q.esToca
+              ? (isGl
+                  ? 'Que toque a lámina que responde.'
+                  : 'Que toque la lámina que responde.')
+              : (isGl
+                  ? 'Que o faga co corpo ou o busque na casa.'
+                  : 'Que lo haga con el cuerpo o lo busque en casa.'),
+          peza: PezaDaLeccion(
+            tipo: 'frase',
+            en: q.en,
+            significado: q.significado,
+          ),
+          laminas: [
+            for (final k in q.esToca ? q.opciones : q.palabras)
+              if (lamina(k) case final l?) l,
+          ],
+        ),
     if (e.repasa.isNotEmpty)
       PasoLeccion(
         titulo: isGl ? 'Repasamos na escena' : 'Repasamos en la escena',
@@ -1176,6 +1222,13 @@ class _PasoVista extends StatelessWidget {
           ],
           if (paso.escoita case final e?)
             VistaPasoEscoita(paso: e, lang: lang, audioService: audioService),
+          if (paso.dialogo case final d?)
+            _VistaDialogo(
+              key: ValueKey('dialogo_${d.en}'),
+              paso: d,
+              lang: lang,
+              audioService: audioService,
+            ),
           if (paso.texto.isNotEmpty)
             Text(
               paso.texto,
@@ -1485,4 +1538,151 @@ void abrirLeccionDuolingo(
       ),
     ),
   );
+}
+
+/// O-20261217-3: Lúa pregunta, el niño contesta y Lúa amplía su respuesta
+/// (lectura dialógica: preguntar, esperar, ampliar y repetir). La respuesta
+/// no se enseña hasta que la persona adulta la pide: primero se espera.
+class _VistaDialogo extends StatefulWidget {
+  final PasoDialogo paso;
+  final AppLanguage lang;
+  final OfflineAudioService? audioService;
+  const _VistaDialogo({
+    super.key,
+    required this.paso,
+    required this.lang,
+    required this.audioService,
+  });
+
+  @override
+  State<_VistaDialogo> createState() => _VistaDialogoState();
+}
+
+class _VistaDialogoState extends State<_VistaDialogo> {
+  bool _amplia = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final d = widget.paso;
+    final lang = widget.lang;
+    final isGl = lang == AppLanguage.gl;
+    Widget frase(String en, LocalizedString sig, Key clave) => Column(
+          key: clave,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            BotonEscuchar(
+              audioService: widget.audioService,
+              texto: en,
+              language: AppLanguage.en,
+              interfaz: lang,
+              style: estiloIngles(en, paraNeno: true),
+              comoChip: true,
+              colorChip: DuoCores.verde,
+              descripcion: en,
+              significado: sig,
+            ),
+            const SizedBox(height: 4),
+            Text(
+              sig.resolve(lang),
+              style: const TextStyle(
+                fontSize: 16,
+                height: 1.3,
+                color: AppTheme.textPrimary,
+              ),
+            ),
+          ],
+        );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const SaltoLua(alEntrar: true, child: LuaValeria(ancho: 64)),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Container(
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(16),
+                  border: Border.all(color: DuoCores.verde, width: 2),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      isGl ? 'Lúa pregunta' : 'Lúa pregunta',
+                      style: const TextStyle(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w800,
+                        color: DuoCores.textoVerde,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    frase(d.en, d.significado, const Key('dialogo_pregunta')),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 16),
+        if (!_amplia) ...[
+          Text(
+            isGl
+                ? 'Agarda a súa resposta: conta ata cinco en silencio. Calquera resposta vale.'
+                : 'Espera su respuesta: cuenta hasta cinco en silencio. Cualquier respuesta vale.',
+            style: const TextStyle(
+              fontSize: 15,
+              height: 1.35,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            key: const Key('dialogo_ver_respuesta'),
+            onPressed: () => setState(() => _amplia = true),
+            icon: const Icon(Icons.record_voice_over_rounded),
+            label: Text(
+                isGl ? 'Lúa amplía a resposta' : 'Lúa amplía la respuesta'),
+          ),
+        ] else ...[
+          Container(
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: const Color(0xFFEFF8F1),
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  isGl ? 'Lúa amplía' : 'Lúa amplía',
+                  style: const TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w800,
+                    color: DuoCores.textoVerde,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                frase(d.respuesta, d.respuestaSignificado,
+                    const Key('dialogo_respuesta')),
+                const SizedBox(height: 6),
+                Text(
+                  isGl
+                      ? 'Dio con el a frase enteira e que a repita contigo.'
+                      : 'Dila con él la frase entera y que la repita contigo.',
+                  style: const TextStyle(
+                    fontSize: 14,
+                    color: AppTheme.textSecondary,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ],
+    );
+  }
 }

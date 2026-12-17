@@ -79,11 +79,19 @@ void main() {
       findsOneWidget,
       reason: e.id,
     );
-    for (var i = 1; i <= e.cadena.length; i++) {
+    // O-20261217-3: de 2 a 6, el Proyecto de la semana con los seis pasos
+    // del diálogo de Lúa, cada uno con su pregunta y su respuesta ampliada.
+    expect(
+      dentro(find.byKey(const Key('escena_semana_preguntas'))),
+      findsOneWidget,
+      reason: e.id,
+    );
+    expect(e.dialogo.length, 6, reason: e.id);
+    for (var i = 1; i <= e.dialogo.length; i++) {
       expect(
-        dentro(find.byKey(Key('escena_semana_pregunta_$i'))),
+        dentro(find.byKey(Key('escena_semana_paso_$i'))),
         findsOneWidget,
-        reason: '${e.id} pregunta $i',
+        reason: '${e.id} paso $i',
       );
     }
   }
@@ -199,9 +207,9 @@ void main() {
         await esperar(tester);
         final tarxetas = find.byKey(const Key('leccion_escena_semana'));
         expect(tarxetas, findsNWidgets(2), reason: e.id);
-        for (var i = 1; i <= e.cadena.length; i++) {
-          expect(find.byKey(Key('escena_semana_pregunta_$i')), findsNWidgets(2),
-              reason: '${e.id} pregunta $i');
+        for (var i = 1; i <= e.dialogo.length; i++) {
+          expect(find.byKey(Key('escena_semana_paso_$i')), findsNWidgets(2),
+              reason: '${e.id} paso $i');
         }
       });
 

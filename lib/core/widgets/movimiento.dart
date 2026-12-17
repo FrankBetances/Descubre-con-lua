@@ -191,7 +191,14 @@ class _PulsableState extends State<Pulsable> {
 class SaltoLua extends StatefulWidget {
   final Widget child;
   final bool alEntrar;
-  const SaltoLua({super.key, required this.child, this.alEntrar = false});
+
+  /// O-20261217-3: cada vez que cambia, Lúa da un bote (una pregunta nueva).
+  final int disparo;
+  const SaltoLua(
+      {super.key,
+      required this.child,
+      this.alEntrar = false,
+      this.disparo = 0});
 
   @override
   State<SaltoLua> createState() => _SaltoLuaState();
@@ -220,6 +227,12 @@ class _SaltoLuaState extends State<SaltoLua>
     if (widget.alEntrar && _botes == 0 && !movimientoQuieto(context)) {
       _saltar(2);
     }
+  }
+
+  @override
+  void didUpdateWidget(SaltoLua oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.disparo != widget.disparo) _saltar(1);
   }
 
   void _saltar(int n) {
