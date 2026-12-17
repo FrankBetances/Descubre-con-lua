@@ -98,6 +98,8 @@ run_gate "iOS: tocar solo el flujo de TestFlight no sube un build (F-20261210-1)
 # porque `assets/content/calendario/` no estaba en pubspec.yaml. Un asset que
 # falta no rompe la compilación: rompe una pantalla, en silencio.
 run_gate "every asset asked for exists and is packaged" python3 tools/check_bundled_assets.py
+# F-20261217-3: Play rechazó el AAB porque el módulo base pasaba de 500 MB.
+run_gate "the Android base module stays under the Play download limit" python3 tools/check_tamano_base.py
 # Nace de la barra de la toalla, que no se pintaba porque el formato usaba `w`
 # para el ancho del rectángulo Y para el grosor del contorno: clave repetida,
 # JSON se queda con la última y el fichero se lee perfectamente bien.

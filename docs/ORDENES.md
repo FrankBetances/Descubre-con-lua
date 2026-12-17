@@ -986,3 +986,12 @@ Fuente: lib/features/leccions/widgets/proxecto_0_2.dart y assets/content/acopros
 - [x] Un gate tumba CI si una escena de 2 a 6 no tiene sus seis pasos, si un paso no nombra una palabra de la escena o si falta una lengua; tests por edad que pulsan EMPEZAR y recorren los pasos; capturas
   Evidencia: Gate: tools/check_escenas.py, dentro de tools/gates.sh. Tests: dialogo_lua_test.dart y empezar_escena_test.dart. Capturas arriba.
 - [ ] Voces de las frases nuevas, gates y CI en verde, main con subir_a_main.sh, APK y build nueva de iOS
+
+## O-20261217-4 · El AAB de Android no pasa de los 500 MB del módulo base que admite Google Play
+Estado: abierta
+> (17/12/2026) «Además, ahora hay un problema grave, me dice Google: Algunos módulos de funciones de tu app bundle superan el tamaño comprimido máximo de descarga (500 MB). Reduce el tamaño de estos módulos: base.»
+Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete de recursos de instalación voice_pack que ya existía para los significados); pubspec.yaml (assets/voice/, 632 MB, todo en el módulo base); tools/voice_corpus.py (qué grabación va al paquete). Se mantiene la calidad del audio: no se recomprime, porque parte de los niños lleva audífono o implante.
+- [ ] Las grabaciones en gallego y castellano van al paquete de instalación android/voice_pack, fuera del módulo base; en iOS siguen dentro de la app (pubspec.yaml con platforms)
+- [ ] Un gate en tools/gates.sh falla si los assets del módulo base de Android pasan de 420 MB, y ci.yml mide el módulo base dentro del AAB y falla por encima de 450 MB
+- [ ] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete
+- [ ] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB

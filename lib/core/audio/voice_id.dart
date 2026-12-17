@@ -48,8 +48,16 @@ String voiceAssetId(VoiceStyle style, String text, AppLanguage lang) {
 }
 
 /// Bundled path of the recording for [text].
+///
+/// El gallego y el castellano van en `assets/voice_pack/`: en Android es un
+/// paquete de recursos de Play de instalación (android/voice_pack), que no
+/// cuenta para los 500 MB del módulo base; en iOS y en escritorio entran en la
+/// app como cualquier otro asset (pubspec.yaml). El inglés, en `assets/voice/`.
+/// La misma regla está en `tools/voice_corpus.py` (PACK_LANGS).
 String voiceAssetPath(VoiceStyle style, String text, AppLanguage lang) =>
-    'assets/voice/${voiceAssetId(style, text, lang)}.m4a';
+    lang == AppLanguage.en
+        ? 'assets/voice/${voiceAssetId(style, text, lang)}.m4a'
+        : 'assets/voice_pack/${voiceAssetId(style, text, lang)}.m4a';
 
 /// El estilo que le toca a una cadena en inglés.
 ///

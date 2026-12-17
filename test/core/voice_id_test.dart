@@ -68,9 +68,18 @@ void main() {
     test('paths stay inside the bundle, never on the network', () {
       final path = voiceAssetPath(VoiceStyle.slow, 'Cuncha', AppLanguage.gl);
 
-      expect(path, startsWith('assets/voice/'));
+      // F-20261217-3: el gallego y el castellano, en el paquete de voz.
+      expect(path, startsWith('assets/voice_pack/gl_'));
       expect(path, endsWith('.m4a'));
       expect(path, isNot(contains('://')));
+      expect(
+        voiceAssetPath(VoiceStyle.tutor, 'Hola', AppLanguage.es),
+        startsWith('assets/voice_pack/es_'),
+      );
+      expect(
+        voiceAssetPath(VoiceStyle.slow, 'Shell', AppLanguage.en),
+        startsWith('assets/voice/en_'),
+      );
     });
 
     test('English voice identifiers and paths support LJSpeech offline assets',

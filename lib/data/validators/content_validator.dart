@@ -425,7 +425,11 @@ class ContentValidator {
     // Bundled paths only. This is what keeps a remote URL from ever reaching
     // the player: assets/voice/ holds the synthesised neural recordings and
     // assets/audio/ the instrumental tracks.
-    const bundledPrefixes = ['assets/voice/', 'assets/audio/'];
+    const bundledPrefixes = [
+      'assets/voice/',
+      'assets/voice_pack/',
+      'assets/audio/',
+    ];
     if (!bundledPrefixes.any(pathStr.startsWith)) {
       errors.add(
         '$prefix$path: Audio asset path must begin with one of $bundledPrefixes (got: "$pathStr")',

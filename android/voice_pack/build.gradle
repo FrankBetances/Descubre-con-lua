@@ -1,7 +1,7 @@
-// Paquete de recursos de Play, de instalación: los significados gl/es de las
-// palabras inglesas del curso (dos toques en la pastilla). Van aquí y no en el
-// módulo base porque la voz ya ocupa casi todo lo que Play deja descargar al
-// módulo base. Se instala junto con la app, sin red y sin esperar: para el
+// Paquete de recursos de Play, de instalación: todas las grabaciones en gallego
+// y castellano (F-20261217-3), significados de las palabras incluidos. Van aquí
+// y no en el módulo base porque Play no deja que el módulo base pase de 500 MB
+// de descarga, y con ellas dentro pasaba. Se instala junto con la app, sin red y sin esperar: para el
 // AssetManager de Android es como si estuvieran en el APK.
 //
 // Los ficheros viven en assets/voice_pack/ en la raíz del repositorio (los

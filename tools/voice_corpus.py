@@ -25,6 +25,11 @@ VOICE_DIR = ROOT / "assets" / "voice"
 # pastilla). Van en un paquete de recursos de Play aparte, `voice_pack`, para
 # que no carguen el módulo base: ver android/voice_pack/.
 PACK_DIR = ROOT / "assets" / "voice_pack"
+# F-20261217-3: el gallego y el castellano van enteros al paquete de recursos
+# de instalación. Con ellos en el módulo base, el AAB pasaba de los 500 MB que
+# Play deja descargar al módulo base. La misma regla está en voiceAssetPath de
+# lib/core/audio/voice_id.dart.
+PACK_LANGS = ("gl", "es")
 CORPUS_JSON = ROOT / "voice-corpus.json"
 
 # Las dos lenguas en las que se LEE la app. Toda la prosa bilingüe va en estas.
@@ -170,7 +175,7 @@ def _one(text: str, lang: str, style: str, source: str,
         speech=speech_text(value.replace("“", "").replace("”", ""), lang),
         source=source,
         segments=speech_segments(value, lang),
-        pack=pack,
+        pack=pack or lang in PACK_LANGS,
     )
     # Si el mismo texto ya está en el módulo base, se queda allí: la app busca
     # primero en el paquete y luego en la base.

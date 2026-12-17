@@ -120,6 +120,11 @@ flutter:
     # es lo que decide el tamaño del paquete. El número medido está en
     # STATUS.md; aquí no, porque aquí se quedaría viejo.
     - assets/voice/
+    # El gallego y el castellano (F-20261217-3). En Android van en el paquete
+    # de recursos de instalación android/voice_pack, fuera del módulo base, que
+    # Play limita a 500 MB; en iOS y en escritorio entran aquí, en la app.
+    - path: assets/voice_pack/
+      platforms: [ios, linux, macos, windows]
     # Nunito, en los cuatro pesos del sistema de diseño de la casa
     # (regular/semibold/bold/extrabold). Se empaquetan en
     # la app, no se piden por red: el APK no tiene permiso de INTERNET.

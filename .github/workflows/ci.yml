@@ -358,6 +358,13 @@ jobs:
             echo "::error::El AAB lleva $enaab grabaciones del paquete de voz y el repositorio tiene $enrepo."
             exit 1
           fi
+          # F-20261217-3: Play rechaza el AAB si el módulo base pasa de 500 MB.
+          base=$(python3 -c "import sys,zipfile; print(sum(i.compress_size for i in zipfile.ZipFile(sys.argv[1]).infolist() if i.filename.startswith('base/')))" "$aab")
+          echo "Módulo base en el AAB: $((base / 1048576)) MB (tope de Play: 500 MB)" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$base" -gt 471859200 ]; then
+            echo "::error::El módulo base del AAB pesa $((base / 1048576)) MB; Play no deja pasar de 500 MB."
+            exit 1
+          fi
           timeout 600 java -jar build/bundletool.jar build-apks --bundle="$aab" \
             --output=build/dispositivos.apks --overwrite
           {
