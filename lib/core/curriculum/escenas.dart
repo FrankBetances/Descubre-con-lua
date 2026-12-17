@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import '../../data/models/leccion_model.dart';
 import '../../data/models/phonetic_viseme_lexicon.dart';
 import '../../data/models/word_item_model.dart';
 import '../localization/localized_string.dart';
@@ -107,6 +108,10 @@ class EscenaSemana {
   final List<PreguntaEscena> cadena;
   final Map<String, PalabraEscena> palabras;
 
+  /// O-20261217-2: núcleo, más y apoyo de la semana, con sus rutinas de
+  /// casa, sacados de la propia escena (en 0-2 salen del proyecto).
+  final Map<String, CapaSemanal> capas;
+
   const EscenaSemana({
     required this.id,
     required this.mes,
@@ -120,7 +125,22 @@ class EscenaSemana {
     required this.repasa,
     required this.cadena,
     required this.palabras,
+    this.capas = const {},
   });
+
+  /// La palabra centro y sus satélites, en ese orden.
+  List<PalabraEscena> get foco => [
+        for (final k in [centro, ...satelites])
+          if (palabras[k] case final p?) p,
+      ];
+
+  /// Las palabras de la escena ajustadas al cupo del niño: el centro
+  /// siempre, y detrás los satélites hasta el cupo.
+  List<PalabraEscena> focoConCupo(int? cupo) {
+    final f = foco;
+    if (cupo == null || cupo >= f.length) return f;
+    return f.take(cupo < 1 ? 1 : cupo).toList(growable: false);
+  }
 
   factory EscenaSemana.fromJson(Map<String, dynamic> j) => EscenaSemana(
         id: j['id'] as String,
@@ -147,6 +167,11 @@ class EscenaSemana {
         palabras: {
           for (final e in (j['palabras'] as Map<String, dynamic>).entries)
             e.key: PalabraEscena.fromJson(e.value as Map<String, dynamic>),
+        },
+        capas: {
+          for (final e
+              in ((j['capas'] as Map<String, dynamic>?) ?? const {}).entries)
+            e.key: CapaSemanal.fromJson(e.value as Map<String, dynamic>),
         },
       );
 }

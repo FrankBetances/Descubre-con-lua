@@ -4,6 +4,7 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
+import '../../../core/curriculum/escenas.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
@@ -19,6 +20,7 @@ import '../views/camino_do_curso_screen.dart';
 import '../views/gramatica_screen.dart';
 import '../../../data/models/steam_do_mes_model.dart';
 import '../../../data/models/xogos_fogar_model.dart';
+import '../../familias/widgets/escena_da_semana_card.dart';
 import '../../familias/widgets/reto_da_semana.dart';
 import '../../juega/widgets/pasos_do_dia.dart';
 import 'proxecto_0_2.dart';
@@ -153,6 +155,22 @@ class _LeccionDaSemanaState extends State<LeccionDaSemana> {
       key: ValueKey('leccion_${leccion.id}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        // O-20261217-2: de 2 a 6 la lección empieza por la escena de la
+        // semana, con sus conexiones y su cadena de preguntas, como en 0-2
+        // empieza por el proyecto.
+        if (widget.cursoId != 'curso_0_2')
+          if (EscenasRepositorio.sync(widget.cursoId)
+                  ?.da(widget.mesCalendario, widget.semana)
+              case final escena?) ...[
+            EscenaDaSemanaCard(
+              key: const Key('leccion_escena_semana'),
+              escena: escena,
+              language: lang,
+              audioService: widget.audioService,
+              conPreguntas: true,
+            ),
+            const SizedBox(height: 12),
+          ],
         // La unidad de gramática de la semana, arriba y en grande.
         if (unidade.gramatica case final gr?) ...[
           UnidadeGramaticalDaSemana(
@@ -1017,7 +1035,12 @@ class LeccionDaSemanaCargada extends StatefulWidget {
     required this.language,
     this.audioService,
     this.enAula = false,
+    this.conEscena = true,
   });
+
+  /// O-20261217-2: sin la escena arriba cuando la pantalla ya la enseña
+  /// (Hoy de casa la lleva en su sitio, encima del camino).
+  final bool conEscena;
 
   @override
   State<LeccionDaSemanaCargada> createState() => _LeccionDaSemanaCargadaState();
@@ -1056,6 +1079,7 @@ class _LeccionDaSemanaCargadaState extends State<LeccionDaSemanaCargada> {
             cupo: widget.cupo,
             language: widget.language,
             audioService: widget.audioService,
+            conEscena: widget.conEscena,
           );
         },
       );
@@ -1174,7 +1198,11 @@ class LeccionFamilia extends StatefulWidget {
     this.dia,
     this.cupo,
     this.audioService,
+    this.conEscena = true,
   });
+
+  /// O-20261217-2: la escena de la semana arriba, de 2 a 6.
+  final bool conEscena;
 
   @override
   State<LeccionFamilia> createState() => _LeccionFamiliaState();
@@ -1355,6 +1383,22 @@ class _LeccionFamiliaState extends State<LeccionFamilia> {
       key: ValueKey('leccion_${leccion.id}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        // O-20261217-2: de 2 a 6 la lección empieza por la escena de la
+        // semana, con sus conexiones y su cadena de preguntas, como en 0-2
+        // empieza por el proyecto.
+        if (widget.conEscena && widget.cursoId != 'curso_0_2')
+          if (EscenasRepositorio.sync(widget.cursoId)
+                  ?.da(widget.mesCalendario, widget.semana)
+              case final escena?) ...[
+            EscenaDaSemanaCard(
+              key: const Key('leccion_escena_semana'),
+              escena: escena,
+              language: lang,
+              audioService: widget.audioService,
+              conPreguntas: true,
+            ),
+            const SizedBox(height: 12),
+          ],
         // 1 · La franja: de dónde viene, dónde está y a dónde va.
         Container(
           key: const Key('leccion_cabeceira'),

@@ -8,6 +8,7 @@ import 'core/localization/significados.dart';
 import 'core/theme/app_theme.dart';
 import 'data/repositories/content_repository.dart';
 import 'core/storage/calendario_store.dart';
+import 'core/curriculum/escenas.dart';
 import 'features/bienvenida/welcome_screen.dart';
 import 'features/creditos/credits_screen.dart';
 import 'features/premios/premios_repository.dart';
@@ -26,6 +27,18 @@ void main() async {
   await Significados.cargar();
   // O-20261119-8: la pieza de escucha del mes, para el paso de la lección.
   await PlanEscoita.cargar();
+  // O-20261217-2: la escena de la semana manda en Hoy, la lección, el Modo
+  // Aula, Estimulación y los resultados del niño: se lee una vez aquí.
+  await Future.wait([
+    for (final c in const [
+      'curso_0_2',
+      'curso_2_3',
+      'curso_3_4',
+      'curso_4_5',
+      'curso_5_6',
+    ])
+      EscenasRepositorio.cargar(c),
+  ]);
   runApp(DescubreConLuaApp(contentRepository: repository));
 }
 

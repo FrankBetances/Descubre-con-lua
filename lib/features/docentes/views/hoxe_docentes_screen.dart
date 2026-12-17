@@ -37,6 +37,9 @@ import '../../familias/widgets/learn_duolingo.dart';
 import '../../planificador/views/dinamicas_screen.dart';
 import '../../steam/widgets/steam_no_calendario.dart';
 import '../../estimulacion/widgets/entrada_estimulacion.dart';
+import '../../../core/curriculum/escenas.dart';
+import '../../familias/widgets/escena_da_semana_card.dart';
+import '../../leccions/widgets/escena_leccion.dart';
 import '../nomes_docentes.dart';
 import '../widgets/hoxe_na_aula.dart'
     show DiaQueToca, ProxeccionDoCurso, formatarMiles;
@@ -295,6 +298,10 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
     final isGl = lang == AppLanguage.gl;
     final programa = widget.repository.programaTprSync;
     final curso = programa?.curso(widget.cursoId);
+    final escenaAula = widget.cursoId == 'curso_0_2'
+        ? null
+        : EscenasRepositorio.sync(widget.cursoId)
+            ?.da(_toca.dia.mesCalendario, _toca.dia.semana);
     final plan = curso?.planDoDia(
         _toca.dia.mesCalendario, _toca.dia.semana, _toca.dia.dia);
     final grupo = _grupo;
@@ -405,6 +412,18 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
               audioService: widget.audioService,
               agora: widget.agora,
             ),
+            // O-20261217-2: de 2 a 6, la escena de la semana a la vista, para
+            // la asamblea: sus palabras, cómo se conectan y sus preguntas.
+            if (escenaAula case final escena?) ...[
+              const SizedBox(height: 14),
+              EscenaDaSemanaCard(
+                key: const Key('hoxe_aula_escena'),
+                escena: escena,
+                language: lang,
+                audioService: widget.audioService,
+                conPreguntas: true,
+              ),
+            ],
             const SizedBox(height: 16),
             _BotonGrande(
               claveFila: const Key('paso_sesion45'),
@@ -454,6 +473,8 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
               const SizedBox(height: 10),
               LeccionDaSemanaCargada(
                 key: const Key('hoxe_aula_leccion_aberta'),
+                // La escena ya va a la vista, encima (O-20261217-2).
+                conEscena: false,
                 cursoId: widget.cursoId,
                 mesCalendario: _toca.dia.mesCalendario,
                 semana: _toca.dia.semana,
@@ -549,17 +570,23 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                                         language: lang,
                                         audioService: widget.audioService,
                                       )
-                                    : PalabrasDoDia(
-                                        plan: plan,
-                                        modeloDoDia:
-                                            curso.modelo.dia(_toca.dia.dia),
-                                        semana: curso.semana(
-                                            _toca.dia.mesCalendario,
-                                            _toca.dia.semana),
-                                        language: lang,
-                                        audioService: widget.audioService,
-                                        detalle: false,
-                                      ),
+                                    : escenaAula != null
+                                        ? PalabrasEscenaSemana(
+                                            escena: escenaAula,
+                                            language: lang,
+                                            audioService: widget.audioService,
+                                          )
+                                        : PalabrasDoDia(
+                                            plan: plan,
+                                            modeloDoDia:
+                                                curso.modelo.dia(_toca.dia.dia),
+                                            semana: curso.semana(
+                                                _toca.dia.mesCalendario,
+                                                _toca.dia.semana),
+                                            language: lang,
+                                            audioService: widget.audioService,
+                                            detalle: false,
+                                          ),
                               ),
                             ] else ...[
                               Text(
@@ -576,6 +603,12 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
                                 PalabrasProxecto02(
                                   mesCalendario: _toca.dia.mesCalendario,
                                   semana: _toca.dia.semana,
+                                  language: lang,
+                                  audioService: widget.audioService,
+                                )
+                              else if (escenaAula != null)
+                                PalabrasEscenaSemana(
+                                  escena: escenaAula,
                                   language: lang,
                                   audioService: widget.audioService,
                                 )
@@ -956,6 +989,11 @@ class _CaminoDoAula extends StatelessWidget {
           if (da == null) return const SizedBox.shrink();
           final (u, lec) = da;
           final lang = language;
+          // O-20261217-2: el camino del aula abre la escena de la semana,
+          // como el de casa (O-20261217-1).
+          final escena = EscenasRepositorio.sync(cursoId)
+              ?.da(toca.dia.mesCalendario, toca.dia.semana);
+          final escenaBanner = cursoId == 'curso_0_2' ? null : escena;
           final actual = toca.prevista
               ? 0
               : toca.finDeSemana
@@ -982,6 +1020,7 @@ class _CaminoDoAula extends StatelessWidget {
                 mesCalendario: toca.dia.mesCalendario,
                 semanaN: toca.dia.semana,
                 audioService: audioService,
+                escena: escena,
                 agora: agora);
           }
 
@@ -990,8 +1029,11 @@ class _CaminoDoAula extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               BannerUnidade(
-                titulo: u.titulo.resolve(lang),
-                descricion: u.steam?.resolve(lang) ?? '',
+                titulo:
+                    escenaBanner?.tema.resolve(lang) ?? u.titulo.resolve(lang),
+                descricion: escenaBanner?.steam?.resolve(lang) ??
+                    u.steam?.resolve(lang) ??
+                    '',
                 continuar: 'Continuar',
                 onContinuar: () => abrir(actual),
               ),

@@ -14,6 +14,9 @@ import '../../../data/models/steam_do_mes_model.dart';
 import '../../docentes/nomes_docentes.dart';
 import '../../familias/nomes_familias.dart';
 import '../../familias/widgets/selector_idade.dart';
+import '../../../core/curriculum/escenas.dart';
+import '../../docentes/widgets/hoxe_na_aula.dart';
+import '../../familias/widgets/escena_da_semana_card.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
 import '../ar/ar_bridge.dart';
 import '../data/ar_estimulacion_model.dart';
@@ -285,6 +288,27 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
                 proxecto: proxecto,
                 audioService: widget.audioService,
               ),
+              // O-20261217-2: de 2 a 6, la escena de la semana del mes que se
+              // mira, como en 0-2 manda el proyecto: sus palabras, cómo se
+              // conectan y sus preguntas en cadena.
+              if (_cursoId != 'curso_0_2')
+                if (EscenasRepositorio.sync(_cursoId)?.da(
+                  mesCal,
+                  switch (DiaQueToca.para()) {
+                    final h when h.dia.mesCalendario == mesCal => h.dia.semana,
+                    _ => 1,
+                  },
+                )
+                    case final escena?) ...[
+                  const SizedBox(height: 16),
+                  EscenaDaSemanaCard(
+                    key: const Key('estimulacion_escena_semana'),
+                    escena: escena,
+                    language: lang,
+                    audioService: widget.audioService,
+                    conPreguntas: true,
+                  ),
+                ],
               const SizedBox(height: 16),
               if (_cursoId == 'curso_0_2')
                 KeyedSubtree(

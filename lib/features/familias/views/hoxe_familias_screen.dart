@@ -49,6 +49,7 @@ import '../../criancas/proba_entrada_screen.dart';
 import '../../criancas/reto_irmans.dart';
 import '../../criancas/tarxeta_lua.dart';
 import '../widgets/learn_duolingo.dart';
+import '../../leccions/widgets/escena_leccion.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../core/brand/lua_valeria.dart';
 import '../../../data/models/leccion_model.dart';
@@ -357,7 +358,12 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 .resolve(lang) ??
             '';
       } else {
-        tema = _leccions
+        // O-20261217-2: de 2 a 6, el tema de la escena de la semana.
+        tema = EscenasRepositorio.sync(c.curso)
+                ?.da(_toca.dia.mesCalendario, _toca.dia.semana)
+                ?.tema
+                .resolve(lang) ??
+            _leccions
                 ?.da(c.curso, _toca.dia.mesCalendario, _toca.dia.semana)
                 ?.$1
                 .titulo
@@ -676,6 +682,12 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 );
                 if (da == null) return const SizedBox.shrink();
                 final (u, lec) = da;
+                final escenaHoxe = widget.cursoId == 'curso_0_2'
+                    ? null
+                    : EscenasRepositorio.sync(widget.cursoId)?.da(
+                        _toca.dia.mesCalendario,
+                        _toca.dia.semana,
+                      );
                 final neno = casa?.store.activa;
                 final xogo = neno == null ? null : casa!.store.xogo(neno.id);
                 final ax = (neno != null && casa != null)
@@ -924,8 +936,12 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     ...[
                       const SizedBox(height: 6),
                       BannerUnidade(
-                        titulo: u.titulo.resolve(lang),
-                        descricion: u.steam?.resolve(lang) ?? '',
+                        // O-20261217-2: de 2 a 6, la escena y su STEAM.
+                        titulo: escenaHoxe?.tema.resolve(lang) ??
+                            u.titulo.resolve(lang),
+                        descricion: escenaHoxe?.steam?.resolve(lang) ??
+                            u.steam?.resolve(lang) ??
+                            '',
                         continuar:
                             lang == AppLanguage.gl ? 'Continuar' : 'Continuar',
                         onContinuar: () => abrir(actual),
@@ -965,6 +981,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       const SizedBox(height: 8),
                       EscenaDaSemanaCard(
                         escena: escena,
+                        conPreguntas: widget.cursoId != 'curso_0_2',
                         language: lang,
                         audioService: widget.audioService,
                       ),
@@ -979,7 +996,9 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                           ?.doMes(_toca.dia.mesCalendario)
                                           ?.capasDaSemana(_toca.dia.semana) ??
                                       lec.capas)
-                                  : lec.capas;
+                                  : (escenaHoxe?.capas.isNotEmpty ?? false)
+                                      ? escenaHoxe!.capas
+                                      : lec.capas;
                           final capaObj =
                               capasSem[capaKey] ?? capasSem['nucleo'];
                           final capaUsada = capasSem.containsKey(capaKey)
@@ -1132,6 +1151,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 if (!_haiMoitasVencidas(context, _leccions)) ...[
                   const SizedBox(height: 8),
                   LeccionDaSemanaCargada(
+                    conEscena: false,
                     cursoId: widget.cursoId,
                     mesCalendario: _toca.dia.mesCalendario,
                     semana: _toca.dia.semana,
@@ -1186,24 +1206,34 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                   const <PalabraProxecto>[])
                                 w.en,
                             ]
-                          : [
-                              for (final p in snap.data
-                                      ?.da(
-                                        nenoAtivo.curso,
-                                        _toca.dia.mesCalendario,
-                                        _toca.dia.semana,
-                                      )
-                                      ?.$2
-                                      .novasConCupo(cupoLua) ??
-                                  const <PezaDaLeccion>[])
-                                if (p.en.isNotEmpty) p.en,
-                            ],
+                          // O-20261217-2: de 2 a 6, las de la escena.
+                          : switch (EscenasRepositorio.sync(nenoAtivo.curso)
+                              ?.da(_toca.dia.mesCalendario, _toca.dia.semana)) {
+                              final escenaNeno? => [
+                                  for (final w
+                                      in escenaNeno.focoConCupo(cupoLua))
+                                    w.en,
+                                ],
+                              _ => [
+                                  for (final p in snap.data
+                                          ?.da(
+                                            nenoAtivo.curso,
+                                            _toca.dia.mesCalendario,
+                                            _toca.dia.semana,
+                                          )
+                                          ?.$2
+                                          .novasConCupo(cupoLua) ??
+                                      const <PezaDaLeccion>[])
+                                    if (p.en.isNotEmpty) p.en,
+                                ],
+                            },
                     );
                   },
                 ),
               ] else if (!_haiMoitasVencidas(context, _leccions)) ...[
                 const SizedBox(height: 10),
                 LeccionDaSemanaCargada(
+                  conEscena: false,
                   cursoId: widget.cursoId,
                   mesCalendario: _toca.dia.mesCalendario,
                   semana: _toca.dia.semana,
@@ -1348,6 +1378,12 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         proxecto02: widget.cursoId == 'curso_0_2'
                             ? (_toca.dia.mesCalendario, _toca.dia.semana)
                             : null,
+                        escena: widget.cursoId == 'curso_0_2'
+                            ? null
+                            : EscenasRepositorio.sync(widget.cursoId)?.da(
+                                _toca.dia.mesCalendario,
+                                _toca.dia.semana,
+                              ),
                         plan: plan,
                         modeloDoDia: curso.modelo.dia(_toca.dia.dia),
                         nucleo: switch (widget.repository.unidadeDoMesSync(
@@ -1659,7 +1695,11 @@ class _TarxetaPalabras extends StatelessWidget {
     required this.language,
     required this.audioService,
     this.proxecto02,
+    this.escena,
   });
+
+  /// O-20261217-2: de 2 a 6, la escena de la semana; `null` en 0-2.
+  final EscenaSemana? escena;
 
   /// Mes y semana del proyecto de 0-2; `null` en el resto de edades.
   final (int, int)? proxecto02;
@@ -1685,14 +1725,20 @@ class _TarxetaPalabras extends StatelessWidget {
             language: language,
             audioService: audioService,
           )
-        : PalabrasDoDia(
-            plan: plan,
-            modeloDoDia: modeloDoDia,
-            language: language,
-            audioService: audioService,
-            paraFogar: true,
-            detalle: false,
-          );
+        : escena != null
+            ? PalabrasEscenaSemana(
+                escena: escena!,
+                language: language,
+                audioService: audioService,
+              )
+            : PalabrasDoDia(
+                plan: plan,
+                modeloDoDia: modeloDoDia,
+                language: language,
+                audioService: audioService,
+                paraFogar: true,
+                detalle: false,
+              );
     return Card(
       key: const Key('tarxeta_ingles_de_hoxe_fogar'),
       margin: EdgeInsets.zero,
@@ -1726,7 +1772,17 @@ class _TarxetaPalabras extends StatelessWidget {
             // (ACOPROS), las palabras del proyecto, a la vista.
             if (nucleo.isEmpty || proxecto02 != null)
               palabras
-            else ...[
+            // O-20261217-2: de 2 a 6, las de la escena a la vista y, debajo,
+            // el núcleo del mes, como estaba.
+            else if (escena != null) ...[
+              palabras,
+              const SizedBox(height: 12),
+              NucleoDeHoxe(
+                nucleo: nucleo,
+                language: language,
+                audioService: audioService,
+              ),
+            ] else ...[
               const SizedBox(height: 4),
               NucleoDeHoxe(
                 nucleo: nucleo,

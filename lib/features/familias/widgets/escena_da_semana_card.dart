@@ -18,11 +18,16 @@ class EscenaDaSemanaCard extends StatelessWidget {
   final AppLanguage language;
   final OfflineAudioService? audioService;
 
+  /// O-20261217-2: de 2 a 6 años la tarjeta trae también la cadena de
+  /// preguntas de la escena, en orden, con su voz y lo que significa.
+  final bool conPreguntas;
+
   const EscenaDaSemanaCard({
     super.key,
     required this.escena,
     required this.language,
     this.audioService,
+    this.conPreguntas = false,
   });
 
   static const _tipos = <String, LocalizedString>{
@@ -181,6 +186,57 @@ class EscenaDaSemanaCard extends StatelessWidget {
                 ),
               ),
             ),
+          if (conPreguntas && escena.cadena.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Text(
+              isGl
+                  ? 'AS PREGUNTAS, UNHA TRAS OUTRA'
+                  : 'LAS PREGUNTAS, UNA TRAS OTRA',
+              key: const Key('escena_semana_preguntas'),
+              style: kicker,
+            ),
+            const SizedBox(height: 6),
+            for (final (i, q) in escena.cadena.indexed)
+              Padding(
+                key: Key('escena_semana_pregunta_${i + 1}'),
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      isGl
+                          ? 'Pregunta ${i + 1} de ${escena.cadena.length}'
+                          : 'Pregunta ${i + 1} de ${escena.cadena.length}',
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w800,
+                        color: AppTheme.textSecondary,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    BotonEscuchar(
+                      audioService: audioService,
+                      texto: q.en,
+                      language: AppLanguage.en,
+                      interfaz: lang,
+                      style: estiloIngles(q.en, paraNeno: true),
+                      significado: q.significado,
+                      comoChip: true,
+                      descripcion: q.en,
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      q.significado.resolve(lang),
+                      style: const TextStyle(
+                        fontSize: 14,
+                        color: AppTheme.textPrimary,
+                        height: 1.3,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+          ],
           if (escena.repasa.isNotEmpty) ...[
             const SizedBox(height: 10),
             Text(

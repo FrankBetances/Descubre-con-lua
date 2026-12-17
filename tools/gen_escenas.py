@@ -92,6 +92,74 @@ def nombra(k: str, en: str) -> bool:
     return any(f" {f} " in texto for f in formas)
 
 
+RUTINAS = (
+    ("bano", "No baño", "En el baño", "mentres botas a auga", "mientras echas el agua"),
+    ("comida", "Na comida", "En la comida", "ao sentar á mesa", "al sentar a la mesa"),
+    ("coche", "No coche", "En el coche", "mirando pola fiestra na cadeira", "mirando por la ventana en la silla"),
+    ("vestirse", "Ao vestirse", "Al vestirse", "mentres pomos a roupa", "mientras ponemos la ropa"),
+    ("durmir", "Antes de durmir", "Antes de dormir", "con voz suave antes do conto", "con voz suave antes del cuento"),
+    ("parque", "No parque", "En el parque", "ao aire libre co seu xesto", "al aire libre con su gesto"),
+)
+
+
+def capas_da_escena(tema: dict, propias: list[str], repasa: list[str], cadena: list[dict], palabra) -> dict:
+    """Núcleo, más y apoyo de la semana desde la escena (O-20261217-2). Cada
+    rutina de casa dice una pregunta distinta de la cadena, así que todo lo que
+    la familia hace en el día vuelve a las mismas palabras conectadas."""
+    def pz(k: str) -> dict:
+        w = palabra(k)
+        q = {"en": w["en"], "gl": w["significado"]["gl"], "es": w["significado"]["es"]}
+        if w["lamina"]:
+            q["lamina"] = w["lamina"]
+        return q
+
+    def lista(ks: list[str], y: str) -> str:
+        n = [palabra(k)["en"] for k in ks]
+        return n[0] if len(n) == 1 else ", ".join(n[:-1]) + y + n[-1]
+
+    def rutinas(frases: list[dict], tag_gl: str, tag_es: str) -> dict:
+        out = {}
+        for i, (rk, lgl, les, agl, aes) in enumerate(RUTINAS):
+            f = frases[i % len(frases)]
+            out[rk] = {
+                "gl": f"{lgl} (escena «{tema['gl']}» · {tag_gl}): \"{f['en']}\", {agl}.",
+                "es": f"{les} (escena «{tema['es']}» · {tag_es}): \"{f['en']}\", {aes}.",
+                "en": f["en"],
+                "xesto": {"gl": f["gl"], "es": f["es"]},
+            }
+        return out
+
+    centro, sat = propias[0], propias[1:]
+    cuerpo = [p for p in cadena if p["tipo"] != "toca"] + [p for p in cadena if p["tipo"] == "toca"]
+    primeira = cadena[0]
+    ultima = cadena[-1]
+    c = palabra(centro)
+    dito_centro = {"en": c["en"], "gl": c["significado"]["gl"], "es": c["significado"]["es"]}
+    return {
+        "nucleo": {
+            "gl": f"Escena «{tema['gl']}»: todo xira arredor de «{c['en']}» ({lista(sat, ' e ')}). Pregúntalle: «{primeira['en']}»",
+            "es": f"Escena «{tema['es']}»: todo gira alrededor de «{c['en']}» ({lista(sat, ' y ')}). Pregúntale: «{primeira['en']}»",
+            "en": primeira["en"],
+            "pezas": [pz(k) for k in propias],
+            "rutinas": rutinas(cuerpo, "núcleo", "núcleo"),
+        },
+        "mais": {
+            "gl": f"Escena «{tema['gl']}», para quen xa as di: une as de hoxe coas que volven ({lista(repasa, ' e ')}). Pregúntalle: «{ultima['en']}»",
+            "es": f"Escena «{tema['es']}», para quien ya las dice: une las de hoy con las que vuelven ({lista(repasa, ' y ')}). Pregúntale: «{ultima['en']}»",
+            "en": ultima["en"],
+            "pezas": [pz(k) for k in [*repasa, *sat[-2:]]],
+            "rutinas": rutinas(list(reversed(cadena)), "máis", "más"),
+        },
+        "apoio": {
+            "gl": f"Escena «{tema['gl']}», para quen empeza: só «{c['en']}», coa lámina, tocándoa xuntos.",
+            "es": f"Escena «{tema['es']}», para quien empieza: solo «{c['en']}», con la lámina, tocándola juntos.",
+            "en": c["en"],
+            "pezas": [pz(centro), *([pz(sat[0])] if sat else [])],
+            "rutinas": rutinas([dito_centro], "apoio", "apoyo"),
+        },
+    }
+
+
 def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
     def palabra(k: str) -> dict:
         e = principal(entradas[k])
@@ -123,10 +191,11 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
                 preg["opciones"] = opciones[giro:] + opciones[:giro]
             cadena.append(preg)
         usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"]))
+        tema = temas[(curso, esc["mes"], esc["semana"])]
         out.append({
             "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",
             "mes": esc["mes"], "semana": esc["semana"],
-            "tema": temas[(curso, esc["mes"], esc["semana"])],
+            "tema": tema,
             # R-STEAM: cada escena nombra el STEAM de su mes.
             "steam": steam_mes[(curso, esc["mes"])],
             "centro": esc["centro"], "satelites": [s for s in esc["satelites"] if s != esc["centro"]],
@@ -134,6 +203,10 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             "repasa": esc["repasa"],
             "cadena": cadena,
             "palabras": {k: palabra(k) for k in usadas},
+            # O-20261217-2: el núcleo, la capa de más y la de apoyo de la
+            # semana, con sus rutinas de casa, salen de la propia escena, como
+            # en 0-2 salen del proyecto: sus palabras y sus preguntas.
+            "capas": capas_da_escena(tema, propias, esc["repasa"], cadena, palabra),
         })
     return {"version": 1, "curso": curso, "escenas": out}
 

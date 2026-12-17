@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/curriculum/escenas.dart';
 import '../../core/localization/app_language.dart';
 import '../../core/storage/calendario_store.dart';
 import '../../core/theme/app_theme.dart';
@@ -139,11 +140,24 @@ class _ResultadosCrianzaScreenState extends State<ResultadosCrianzaScreen> {
                 significado: w.significado,
               ),
           ]
-        : [
-            for (final p
-                in lec?.novasConCupo(ax.cupoNovas) ?? const <PezaDaLeccion>[])
-              if (p.en.isNotEmpty) p,
-          ];
+        // O-20261217-2: de 2 a 6, las palabras de la escena de la semana.
+        : switch (EscenasRepositorio.sync(c.curso)
+            ?.da(toca.dia.mesCalendario, toca.dia.semana)) {
+            final escena? => [
+                for (final w in escena.focoConCupo(ax.cupoNovas))
+                  PezaDaLeccion(
+                    tipo: 'palabra',
+                    en: w.en,
+                    significado: w.significado,
+                    lamina: w.lamina,
+                  ),
+              ],
+            _ => [
+                for (final p in lec?.novasConCupo(ax.cupoNovas) ??
+                    const <PezaDaLeccion>[])
+                  if (p.en.isNotEmpty) p,
+              ],
+          };
     final totais = store.totais(c.id);
     final evolucion = store.evolucion(c.id);
     final contadores = widget.calendario?.contadores;

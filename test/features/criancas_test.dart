@@ -1020,10 +1020,14 @@ void main() {
   testWidgets(
     'Paso 1: o mesmo neno con capa mais e con capa apoio ve pezas distintas en Hoxe',
     (tester) async {
-      final leccions = await Leccions.cargar();
       final toca = DiaQueToca.para(agora: martes);
-      final lec =
-          leccions.da('curso_3_4', toca.dia.mesCalendario, toca.dia.semana)!.$2;
+      // O-20261217-2: de 2 a 6 las capas de Hoy salen de la escena.
+      final lec = EscenasCurso.fromJson(
+        json.decode(
+          File('assets/content/escenas/escenas_curso_3_4.json')
+              .readAsStringSync(),
+        ) as Map<String, dynamic>,
+      ).da(toca.dia.mesCalendario, toca.dia.semana)!;
       final prev = CriancasStore.semanaAnterior(
         'curso_3_4',
         toca.dia.mesCalendario,
