@@ -357,9 +357,9 @@ ESCENAS = [
              ("toca", "yellow", ["banana"], "The banana is yellow. Touch yellow.", "El plátano es amarillo. Toca el amarillo.", "O plátano é amarelo. Toca o amarelo."),
              ("cuerpo", None, ["green", "apple"], "Find something green. A green apple?", "Busca algo verde. ¿Una manzana verde?", "Busca algo verde. Unha mazá verde?"),
          ]),
-    dict(mes=3, semana=3, centro="box",
-         satelites=["ball", "big", "small", "blocks", "teddy"],
-         conexiones=["ball>lugar>box", "big>contrario>small", "blocks>lugar>box", "teddy>lugar>box"],
+    dict(mes=3, semana=3, centro="blocks",
+         satelites=["ball", "big", "small", "box", "teddy"],
+         conexiones=["ball>lugar>box", "big>contrario>small", "blocks>lugar>box", "teddy>lugar>box", "blocks>con>box"],
          repasa=["apple", "circle"],
          cadena=[
              ("toca", "box", [], "Boxes and balls. Touch the box.", "Cajas y pelotas. Toca la caja.", "Caixas e pelotas. Toca a caixa."),
@@ -490,9 +490,9 @@ ESCENAS = [
              ("toca", "towel", [], "A clean towel. Touch the towel.", "Una toalla limpia. Toca la toalla.", "Unha toalla limpa. Toca a toalla."),
          ]),
     # ── Junio · óptica: la caja de las estrellas ──────────────────────────
-    dict(mes=6, semana=1, centro="boat",
-         satelites=["sea", "float", "sink", "fish", "water"],
-         conexiones=["boat>lugar>sea", "float>contrario>sink", "boat>accion>float", "fish>lugar>water"],
+    dict(mes=6, semana=1, centro="float",
+         satelites=["sea", "boat", "sink", "fish", "water"],
+         conexiones=["boat>lugar>sea", "float>contrario>sink", "boat>accion>float", "fish>lugar>water", "float>con>boat"],
          repasa=["socks", "wet"],
          cadena=[
              ("toca", "boat", [], "Boats in the ría! Touch the boat.", "¡Barcos en la ría! Toca el barco.", "Barcos na ría! Toca o barco."),

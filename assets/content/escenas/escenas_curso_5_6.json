@@ -18,13 +18,14 @@
      "es": "Colores que nacen"
     }
    },
-   "centro": "circle",
+   "centro": "friends in a circle",
    "satelites": [
     "listen",
     "turn",
     "quiet",
     "friend",
-    "ears"
+    "ears",
+    "circle"
    ],
    "conexiones": [
     {
@@ -46,12 +47,32 @@
      "de": "quiet",
      "tipo": "necesita",
      "a": "listen"
+    },
+    {
+     "de": "friends in a circle",
+     "tipo": "con",
+     "a": "circle"
     }
    ],
    "repasa": [
     "yellow"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the friends in a circle.",
+     "es": "¡Mira! Toca: amigos en círculo.",
+     "gl": "Mira! Toca: amigos en círculo.",
+     "palabras": [
+      "friends in a circle"
+     ],
+     "respuesta": "friends in a circle",
+     "opciones": [
+      "friends in a circle",
+      "listen",
+      "turn"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Our assembly: we sit in a circle. Touch the circle.",
@@ -62,9 +83,9 @@
      ],
      "respuesta": "circle",
      "opciones": [
-      "circle",
       "listen",
-      "turn"
+      "turn",
+      "circle"
      ]
     },
     {
@@ -78,9 +99,9 @@
      ],
      "respuesta": "friend",
      "opciones": [
-      "listen",
-      "turn",
-      "friend"
+      "quiet",
+      "friend",
+      "turn"
      ]
     },
     {
@@ -94,9 +115,9 @@
      ],
      "respuesta": "ears",
      "opciones": [
-      "quiet",
       "ears",
-      "turn"
+      "quiet",
+      "friend"
      ]
     },
     {
@@ -110,9 +131,9 @@
      ],
      "respuesta": "listen",
      "opciones": [
-      "listen",
-      "friend",
-      "ears"
+      "ears",
+      "circle",
+      "listen"
      ]
     },
     {
@@ -125,9 +146,9 @@
      ],
      "respuesta": "turn",
      "opciones": [
-      "ears",
       "yellow",
-      "turn"
+      "turn",
+      "circle"
      ]
     },
     {
@@ -140,9 +161,9 @@
      ],
      "respuesta": "quiet",
      "opciones": [
-      "circle",
       "quiet",
-      "yellow"
+      "yellow",
+      "friends in a circle"
      ]
     },
     {
@@ -169,13 +190,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "circle",
-     "en": "How do we sit in our assembly?",
-     "r_en": "We sit in a circle, all together.",
-     "es": "¿Cómo nos sentamos en la asamblea?",
-     "r_es": "Nos sentamos en círculo, todos juntos.",
-     "gl": "Como sentamos na asemblea?",
-     "r_gl": "Sentamos en círculo, todos xuntos."
+     "palabra": "friends in a circle",
+     "en": "Who sits around you at the assembly?",
+     "r_en": "Friends in a circle sit around me.",
+     "es": "¿Quién se sienta a tu alrededor en la asamblea?",
+     "r_es": "Amigos en círculo se sientan a mi alrededor.",
+     "gl": "Quen senta ao teu redor na asemblea?",
+     "r_gl": "Amigos en círculo sentan ao meu redor."
     },
     {
      "fase": "cualidad",
@@ -249,6 +270,16 @@
       "es": "Amigo, amiga"
      }
     },
+    "friends in a circle": {
+     "clave": "friends in a circle",
+     "id": "2_3.setembro.s4.friends-in-a-circle",
+     "en": "Friends in a circle",
+     "lamina": "pal_friends_in_a_circle",
+     "significado": {
+      "gl": "Amigos en círculo",
+      "es": "Amigos en círculo"
+     }
+    },
     "listen": {
      "clave": "listen",
      "id": "3_4.setembro.s1.listen",
@@ -292,15 +323,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «A nosa asemblea»: todo xira arredor de «Circle» (Listen, Turn, Quiet, Friend e Ears). Pregúntalle: «Our assembly: we sit in a circle. Touch the circle.»",
-     "es": "Escena «Nuestra asamblea»: todo gira alrededor de «Circle» (Listen, Turn, Quiet, Friend y Ears). Pregúntale: «Our assembly: we sit in a circle. Touch the circle.»",
-     "en": "Our assembly: we sit in a circle. Touch the circle.",
+     "gl": "Escena «A nosa asemblea»: todo xira arredor de «Friends in a circle» (Listen, Turn, Quiet, Friend, Ears e Circle). Pregúntalle: «Look! Touch the friends in a circle.»",
+     "es": "Escena «Nuestra asamblea»: todo gira alrededor de «Friends in a circle» (Listen, Turn, Quiet, Friend, Ears y Circle). Pregúntale: «Look! Touch the friends in a circle.»",
+     "en": "Look! Touch the friends in a circle.",
      "pezas": [
       {
-       "en": "Circle",
-       "gl": "Círculo",
-       "es": "Círculo",
-       "lamina": "pal_circle"
+       "en": "Friends in a circle",
+       "gl": "Amigos en círculo",
+       "es": "Amigos en círculo",
+       "lamina": "pal_friends_in_a_circle"
       },
       {
        "en": "Listen",
@@ -331,6 +362,12 @@
        "gl": "Orellas",
        "es": "Orejas",
        "lamina": "pal_ears"
+      },
+      {
+       "en": "Circle",
+       "gl": "Círculo",
+       "es": "Círculo",
+       "lamina": "pal_circle"
       }
      ],
      "rutinas": {
@@ -344,48 +381,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «A nosa asemblea» · núcleo): \"Our assembly: we sit in a circle. Touch the circle.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Nuestra asamblea» · núcleo): \"Our assembly: we sit in a circle. Touch the circle.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «A nosa asemblea» · núcleo): \"Look! Touch the friends in a circle.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Nuestra asamblea» · núcleo): \"Look! Touch the friends in a circle.\", al sentar a la mesa.",
+       "en": "Look! Touch the friends in a circle.",
+       "xesto": {
+        "gl": "Mira! Toca: amigos en círculo.",
+        "es": "¡Mira! Toca: amigos en círculo."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «A nosa asemblea» · núcleo): \"Our assembly: we sit in a circle. Touch the circle.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Nuestra asamblea» · núcleo): \"Our assembly: we sit in a circle. Touch the circle.\", mirando por la ventana en la silla.",
        "en": "Our assembly: we sit in a circle. Touch the circle.",
        "xesto": {
         "gl": "A nosa asemblea: sentamos en círculo. Toca o círculo.",
         "es": "Nuestra asamblea: nos sentamos en círculo. Toca el círculo."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «A nosa asemblea» · núcleo): \"Who is next to you in the circle? Touch the friend.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Nuestra asamblea» · núcleo): \"Who is next to you in the circle? Touch the friend.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «A nosa asemblea» · núcleo): \"Who is next to you in the circle? Touch the friend.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Nuestra asamblea» · núcleo): \"Who is next to you in the circle? Touch the friend.\", mientras ponemos la ropa.",
        "en": "Who is next to you in the circle? Touch the friend.",
        "xesto": {
         "gl": "Quen está ao teu lado no círculo? Toca o amigo.",
         "es": "¿Quién está a tu lado en el círculo? Toca al amigo."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «A nosa asemblea» · núcleo): \"Ears ready: we listen. Touch the ears.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Nuestra asamblea» · núcleo): \"Ears ready: we listen. Touch the ears.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «A nosa asemblea» · núcleo): \"Ears ready: we listen. Touch the ears.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Nuestra asamblea» · núcleo): \"Ears ready: we listen. Touch the ears.\", con voz suave antes del cuento.",
        "en": "Ears ready: we listen. Touch the ears.",
        "xesto": {
         "gl": "Orellas preparadas: escoitamos. Toca as orellas.",
         "es": "Orejas preparadas: escuchamos. Toca las orejas."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «A nosa asemblea» · núcleo): \"When a friend talks, we listen. Touch listen.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Nuestra asamblea» · núcleo): \"When a friend talks, we listen. Touch listen.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «A nosa asemblea» · núcleo): \"When a friend talks, we listen. Touch listen.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Nuestra asamblea» · núcleo): \"When a friend talks, we listen. Touch listen.\", al aire libre con su gesto.",
        "en": "When a friend talks, we listen. Touch listen.",
        "xesto": {
         "gl": "Cando fala un amigo, escoitamos. Toca escoitar.",
         "es": "Cuando habla un amigo, escuchamos. Toca escuchar."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «A nosa asemblea» · núcleo): \"Wait for your turn to talk. Touch turn.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Nuestra asamblea» · núcleo): \"Wait for your turn to talk. Touch turn.\", al aire libre con su gesto.",
-       "en": "Wait for your turn to talk. Touch turn.",
-       "xesto": {
-        "gl": "Agarda a túa quenda para falar. Toca quenda.",
-        "es": "Espera tu turno para hablar. Toca turno."
        }
       }
      }
@@ -402,16 +439,16 @@
        "lamina": "pal_yellow"
       },
       {
-       "en": "Friend",
-       "gl": "Amigo, amiga",
-       "es": "Amigo, amiga",
-       "lamina": "pal_friend"
-      },
-      {
        "en": "Ears",
        "gl": "Orellas",
        "es": "Orejas",
        "lamina": "pal_ears"
+      },
+      {
+       "en": "Circle",
+       "gl": "Círculo",
+       "es": "Círculo",
+       "lamina": "pal_circle"
       }
      ],
      "rutinas": {
@@ -472,15 +509,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «A nosa asemblea», para quen empeza: só «Circle», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Nuestra asamblea», para quien empieza: solo «Circle», con la lámina, tocándola juntos.",
-     "en": "Circle",
+     "gl": "Escena «A nosa asemblea», para quen empeza: só «Friends in a circle», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Nuestra asamblea», para quien empieza: solo «Friends in a circle», con la lámina, tocándola juntos.",
+     "en": "Friends in a circle",
      "pezas": [
       {
-       "en": "Circle",
-       "gl": "Círculo",
-       "es": "Círculo",
-       "lamina": "pal_circle"
+       "en": "Friends in a circle",
+       "gl": "Amigos en círculo",
+       "es": "Amigos en círculo",
+       "lamina": "pal_friends_in_a_circle"
       },
       {
        "en": "Listen",
@@ -491,57 +528,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «A nosa asemblea» · apoio): \"Circle\", mentres botas a auga.",
-       "es": "En el baño (escena «Nuestra asamblea» · apoyo): \"Circle\", mientras echas el agua.",
-       "en": "Circle",
+       "gl": "No baño (escena «A nosa asemblea» · apoio): \"Friends in a circle\", mentres botas a auga.",
+       "es": "En el baño (escena «Nuestra asamblea» · apoyo): \"Friends in a circle\", mientras echas el agua.",
+       "en": "Friends in a circle",
        "xesto": {
-        "gl": "Círculo",
-        "es": "Círculo"
+        "gl": "Amigos en círculo",
+        "es": "Amigos en círculo"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «A nosa asemblea» · apoio): \"Circle\", ao sentar á mesa.",
-       "es": "En la comida (escena «Nuestra asamblea» · apoyo): \"Circle\", al sentar a la mesa.",
-       "en": "Circle",
+       "gl": "Na comida (escena «A nosa asemblea» · apoio): \"Friends in a circle\", ao sentar á mesa.",
+       "es": "En la comida (escena «Nuestra asamblea» · apoyo): \"Friends in a circle\", al sentar a la mesa.",
+       "en": "Friends in a circle",
        "xesto": {
-        "gl": "Círculo",
-        "es": "Círculo"
+        "gl": "Amigos en círculo",
+        "es": "Amigos en círculo"
        }
       },
       "coche": {
-       "gl": "No coche (escena «A nosa asemblea» · apoio): \"Circle\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Nuestra asamblea» · apoyo): \"Circle\", mirando por la ventana en la silla.",
-       "en": "Circle",
+       "gl": "No coche (escena «A nosa asemblea» · apoio): \"Friends in a circle\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Nuestra asamblea» · apoyo): \"Friends in a circle\", mirando por la ventana en la silla.",
+       "en": "Friends in a circle",
        "xesto": {
-        "gl": "Círculo",
-        "es": "Círculo"
+        "gl": "Amigos en círculo",
+        "es": "Amigos en círculo"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «A nosa asemblea» · apoio): \"Circle\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Nuestra asamblea» · apoyo): \"Circle\", mientras ponemos la ropa.",
-       "en": "Circle",
+       "gl": "Ao vestirse (escena «A nosa asemblea» · apoio): \"Friends in a circle\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Nuestra asamblea» · apoyo): \"Friends in a circle\", mientras ponemos la ropa.",
+       "en": "Friends in a circle",
        "xesto": {
-        "gl": "Círculo",
-        "es": "Círculo"
+        "gl": "Amigos en círculo",
+        "es": "Amigos en círculo"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «A nosa asemblea» · apoio): \"Circle\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Nuestra asamblea» · apoyo): \"Circle\", con voz suave antes del cuento.",
-       "en": "Circle",
+       "gl": "Antes de durmir (escena «A nosa asemblea» · apoio): \"Friends in a circle\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Nuestra asamblea» · apoyo): \"Friends in a circle\", con voz suave antes del cuento.",
+       "en": "Friends in a circle",
        "xesto": {
-        "gl": "Círculo",
-        "es": "Círculo"
+        "gl": "Amigos en círculo",
+        "es": "Amigos en círculo"
        }
       },
       "parque": {
-       "gl": "No parque (escena «A nosa asemblea» · apoio): \"Circle\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Nuestra asamblea» · apoyo): \"Circle\", al aire libre con su gesto.",
-       "en": "Circle",
+       "gl": "No parque (escena «A nosa asemblea» · apoio): \"Friends in a circle\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Nuestra asamblea» · apoyo): \"Friends in a circle\", al aire libre con su gesto.",
+       "en": "Friends in a circle",
        "xesto": {
-        "gl": "Círculo",
-        "es": "Círculo"
+        "gl": "Amigos en círculo",
+        "es": "Amigos en círculo"
        }
       }
      }
@@ -2278,13 +2315,13 @@
      "es": "El mundo de colores"
     }
    },
-   "centro": "eyes",
+   "centro": "torch",
    "satelites": [
     "nose",
     "smell",
     "mouth",
     "taste",
-    "torch"
+    "eyes"
    ],
    "conexiones": [
     {
@@ -2306,6 +2343,11 @@
      "de": "nose",
      "tipo": "tipo",
      "a": "eyes"
+    },
+    {
+     "de": "torch",
+     "tipo": "con",
+     "a": "eyes"
     }
    ],
    "repasa": [
@@ -2324,8 +2366,8 @@
      "respuesta": "eyes",
      "opciones": [
       "eyes",
-      "nose",
-      "smell"
+      "torch",
+      "nose"
      ]
     },
     {
@@ -2340,8 +2382,8 @@
      ],
      "respuesta": "torch",
      "opciones": [
-      "nose",
       "smell",
+      "mouth",
       "torch"
      ]
     },
@@ -2374,7 +2416,7 @@
      "opciones": [
       "smell",
       "taste",
-      "torch"
+      "eyes"
      ]
     },
     {
@@ -2387,7 +2429,7 @@
      ],
      "respuesta": "mouth",
      "opciones": [
-      "torch",
+      "eyes",
       "orange",
       "mouth"
      ]
@@ -2432,13 +2474,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "eyes",
-     "en": "What do we see with?",
-     "r_en": "We see with our eyes.",
-     "es": "¿Con qué vemos?",
-     "r_es": "Vemos con los ojos.",
-     "gl": "Con que vemos?",
-     "r_gl": "Vemos cos ollos."
+     "palabra": "torch",
+     "en": "When it is dark, what helps our eyes to see?",
+     "r_en": "A torch helps our eyes to see in the dark.",
+     "es": "Cuando está oscuro, ¿qué ayuda a nuestros ojos a ver?",
+     "r_es": "Una linterna ayuda a nuestros ojos a ver en la oscuridad.",
+     "gl": "Cando está escuro, que axuda aos nosos ollos a ver?",
+     "r_gl": "Unha lanterna axuda aos nosos ollos a ver na escuridade."
     },
     {
      "fase": "cualidad",
@@ -2575,15 +2617,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Os cinco sentidos»: todo xira arredor de «Eyes» (Nose, Smell, Mouth, Taste e Torch). Pregúntalle: «Five senses! Our eyes can see. Touch the eyes.»",
-     "es": "Escena «Los cinco sentidos»: todo gira alrededor de «Eyes» (Nose, Smell, Mouth, Taste y Torch). Pregúntale: «Five senses! Our eyes can see. Touch the eyes.»",
+     "gl": "Escena «Os cinco sentidos»: todo xira arredor de «Torch» (Nose, Smell, Mouth, Taste e Eyes). Pregúntalle: «Five senses! Our eyes can see. Touch the eyes.»",
+     "es": "Escena «Los cinco sentidos»: todo gira alrededor de «Torch» (Nose, Smell, Mouth, Taste y Eyes). Pregúntale: «Five senses! Our eyes can see. Touch the eyes.»",
      "en": "Five senses! Our eyes can see. Touch the eyes.",
      "pezas": [
       {
-       "en": "Eyes",
-       "gl": "Ollos",
-       "es": "Ojos",
-       "lamina": "pal_eyes"
+       "en": "Torch",
+       "gl": "Lanterna",
+       "es": "Linterna",
+       "lamina": "pal_torch"
       },
       {
        "en": "Nose",
@@ -2610,10 +2652,10 @@
        "lamina": "pal_taste"
       },
       {
-       "en": "Torch",
-       "gl": "Lanterna",
-       "es": "Linterna",
-       "lamina": "pal_torch"
+       "en": "Eyes",
+       "gl": "Ollos",
+       "es": "Ojos",
+       "lamina": "pal_eyes"
       }
      ],
      "rutinas": {
@@ -2697,10 +2739,10 @@
        "lamina": "pal_taste"
       },
       {
-       "en": "Torch",
-       "gl": "Lanterna",
-       "es": "Linterna",
-       "lamina": "pal_torch"
+       "en": "Eyes",
+       "gl": "Ollos",
+       "es": "Ojos",
+       "lamina": "pal_eyes"
       }
      ],
      "rutinas": {
@@ -2761,15 +2803,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Os cinco sentidos», para quen empeza: só «Eyes», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Los cinco sentidos», para quien empieza: solo «Eyes», con la lámina, tocándola juntos.",
-     "en": "Eyes",
+     "gl": "Escena «Os cinco sentidos», para quen empeza: só «Torch», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Los cinco sentidos», para quien empieza: solo «Torch», con la lámina, tocándola juntos.",
+     "en": "Torch",
      "pezas": [
       {
-       "en": "Eyes",
-       "gl": "Ollos",
-       "es": "Ojos",
-       "lamina": "pal_eyes"
+       "en": "Torch",
+       "gl": "Lanterna",
+       "es": "Linterna",
+       "lamina": "pal_torch"
       },
       {
        "en": "Nose",
@@ -2780,57 +2822,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Os cinco sentidos» · apoio): \"Eyes\", mentres botas a auga.",
-       "es": "En el baño (escena «Los cinco sentidos» · apoyo): \"Eyes\", mientras echas el agua.",
-       "en": "Eyes",
+       "gl": "No baño (escena «Os cinco sentidos» · apoio): \"Torch\", mentres botas a auga.",
+       "es": "En el baño (escena «Los cinco sentidos» · apoyo): \"Torch\", mientras echas el agua.",
+       "en": "Torch",
        "xesto": {
-        "gl": "Ollos",
-        "es": "Ojos"
+        "gl": "Lanterna",
+        "es": "Linterna"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Os cinco sentidos» · apoio): \"Eyes\", ao sentar á mesa.",
-       "es": "En la comida (escena «Los cinco sentidos» · apoyo): \"Eyes\", al sentar a la mesa.",
-       "en": "Eyes",
+       "gl": "Na comida (escena «Os cinco sentidos» · apoio): \"Torch\", ao sentar á mesa.",
+       "es": "En la comida (escena «Los cinco sentidos» · apoyo): \"Torch\", al sentar a la mesa.",
+       "en": "Torch",
        "xesto": {
-        "gl": "Ollos",
-        "es": "Ojos"
+        "gl": "Lanterna",
+        "es": "Linterna"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Os cinco sentidos» · apoio): \"Eyes\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Los cinco sentidos» · apoyo): \"Eyes\", mirando por la ventana en la silla.",
-       "en": "Eyes",
+       "gl": "No coche (escena «Os cinco sentidos» · apoio): \"Torch\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Los cinco sentidos» · apoyo): \"Torch\", mirando por la ventana en la silla.",
+       "en": "Torch",
        "xesto": {
-        "gl": "Ollos",
-        "es": "Ojos"
+        "gl": "Lanterna",
+        "es": "Linterna"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Os cinco sentidos» · apoio): \"Eyes\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Los cinco sentidos» · apoyo): \"Eyes\", mientras ponemos la ropa.",
-       "en": "Eyes",
+       "gl": "Ao vestirse (escena «Os cinco sentidos» · apoio): \"Torch\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Los cinco sentidos» · apoyo): \"Torch\", mientras ponemos la ropa.",
+       "en": "Torch",
        "xesto": {
-        "gl": "Ollos",
-        "es": "Ojos"
+        "gl": "Lanterna",
+        "es": "Linterna"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Os cinco sentidos» · apoio): \"Eyes\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Los cinco sentidos» · apoyo): \"Eyes\", con voz suave antes del cuento.",
-       "en": "Eyes",
+       "gl": "Antes de durmir (escena «Os cinco sentidos» · apoio): \"Torch\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Los cinco sentidos» · apoyo): \"Torch\", con voz suave antes del cuento.",
+       "en": "Torch",
        "xesto": {
-        "gl": "Ollos",
-        "es": "Ojos"
+        "gl": "Lanterna",
+        "es": "Linterna"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Os cinco sentidos» · apoio): \"Eyes\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Los cinco sentidos» · apoyo): \"Eyes\", al aire libre con su gesto.",
-       "en": "Eyes",
+       "gl": "No parque (escena «Os cinco sentidos» · apoio): \"Torch\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Los cinco sentidos» · apoyo): \"Torch\", al aire libre con su gesto.",
+       "en": "Torch",
        "xesto": {
-        "gl": "Ollos",
-        "es": "Ojos"
+        "gl": "Lanterna",
+        "es": "Linterna"
        }
       }
      }
@@ -3416,13 +3458,14 @@
      "es": "El mundo de colores"
     }
    },
-   "centro": "dance",
+   "centro": "muscles",
    "satelites": [
     "arms",
     "legs",
     "spin",
     "shadow",
-    "music"
+    "music",
+    "dance"
    ],
    "conexiones": [
     {
@@ -3444,6 +3487,11 @@
      "de": "shadow",
      "tipo": "steam",
      "a": "dance"
+    },
+    {
+     "de": "muscles",
+     "tipo": "con",
+     "a": "dance"
     }
    ],
    "repasa": [
@@ -3451,6 +3499,21 @@
     "heart"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the muscles.",
+     "es": "¡Mira! Toca: músculos.",
+     "gl": "Mira! Toca: músculos.",
+     "palabras": [
+      "muscles"
+     ],
+     "respuesta": "muscles",
+     "opciones": [
+      "muscles",
+      "arms",
+      "legs"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Music on: dance! Touch dance.",
@@ -3462,9 +3525,9 @@
      ],
      "respuesta": "dance",
      "opciones": [
-      "dance",
       "arms",
-      "legs"
+      "legs",
+      "dance"
      ]
     },
     {
@@ -3477,9 +3540,9 @@
      ],
      "respuesta": "arms",
      "opciones": [
-      "legs",
-      "spin",
-      "arms"
+      "shadow",
+      "arms",
+      "spin"
      ]
     },
     {
@@ -3492,9 +3555,9 @@
      ],
      "respuesta": "legs",
      "opciones": [
-      "shadow",
       "legs",
-      "spin"
+      "shadow",
+      "music"
      ]
     },
     {
@@ -3507,9 +3570,9 @@
      ],
      "respuesta": "spin",
      "opciones": [
-      "spin",
-      "shadow",
-      "music"
+      "music",
+      "dance",
+      "spin"
      ]
     },
     {
@@ -3523,9 +3586,9 @@
      ],
      "respuesta": "shadow",
      "opciones": [
-      "music",
       "torch",
-      "shadow"
+      "shadow",
+      "dance"
      ]
     },
     {
@@ -3538,9 +3601,9 @@
      ],
      "respuesta": "music",
      "opciones": [
-      "heart",
       "music",
-      "torch"
+      "torch",
+      "heart"
      ]
     },
     {
@@ -3567,13 +3630,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "dance",
-     "en": "What do we do when the music plays?",
-     "r_en": "We dance to the music.",
-     "es": "¿Qué hacemos cuando suena la música?",
-     "r_es": "Bailamos con la música.",
-     "gl": "Que facemos cando soa a música?",
-     "r_gl": "Bailamos coa música."
+     "palabra": "muscles",
+     "en": "When we dance, what makes our arms and legs move?",
+     "r_en": "Our muscles make our arms and legs move.",
+     "es": "Cuando bailamos, ¿qué mueve los brazos y las piernas?",
+     "r_es": "Los músculos mueven los brazos y las piernas.",
+     "gl": "Cando bailamos, que move os brazos e as pernas?",
+     "r_gl": "Os músculos moven os brazos e as pernas."
     },
     {
      "fase": "cualidad",
@@ -3657,6 +3720,16 @@
       "es": "Piernas"
      }
     },
+    "muscles": {
+     "clave": "muscles",
+     "id": "5_6.outubro.s2.muscles",
+     "en": "Muscles",
+     "lamina": "pal_muscles",
+     "significado": {
+      "gl": "Músculos",
+      "es": "Músculos"
+     }
+    },
     "music": {
      "clave": "music",
      "id": "3_4.decembro.s4.music",
@@ -3700,15 +3773,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Mover o corpo»: todo xira arredor de «Dance» (Arms, Legs, Spin, Shadow e Music). Pregúntalle: «Music on: dance! Touch dance.»",
-     "es": "Escena «Mover el cuerpo»: todo gira alrededor de «Dance» (Arms, Legs, Spin, Shadow y Music). Pregúntale: «Music on: dance! Touch dance.»",
-     "en": "Music on: dance! Touch dance.",
+     "gl": "Escena «Mover o corpo»: todo xira arredor de «Muscles» (Arms, Legs, Spin, Shadow, Music e Dance). Pregúntalle: «Look! Touch the muscles.»",
+     "es": "Escena «Mover el cuerpo»: todo gira alrededor de «Muscles» (Arms, Legs, Spin, Shadow, Music y Dance). Pregúntale: «Look! Touch the muscles.»",
+     "en": "Look! Touch the muscles.",
      "pezas": [
       {
-       "en": "Dance",
-       "gl": "Bailar",
-       "es": "Bailar",
-       "lamina": "pal_dance"
+       "en": "Muscles",
+       "gl": "Músculos",
+       "es": "Músculos",
+       "lamina": "pal_muscles"
       },
       {
        "en": "Arms",
@@ -3739,6 +3812,12 @@
        "gl": "Música",
        "es": "Música",
        "lamina": "pal_music"
+      },
+      {
+       "en": "Dance",
+       "gl": "Bailar",
+       "es": "Bailar",
+       "lamina": "pal_dance"
       }
      ],
      "rutinas": {
@@ -3752,48 +3831,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Mover o corpo» · núcleo): \"Music on: dance! Touch dance.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Mover el cuerpo» · núcleo): \"Music on: dance! Touch dance.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «Mover o corpo» · núcleo): \"Look! Touch the muscles.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Mover el cuerpo» · núcleo): \"Look! Touch the muscles.\", al sentar a la mesa.",
+       "en": "Look! Touch the muscles.",
+       "xesto": {
+        "gl": "Mira! Toca: músculos.",
+        "es": "¡Mira! Toca: músculos."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Mover o corpo» · núcleo): \"Music on: dance! Touch dance.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Mover el cuerpo» · núcleo): \"Music on: dance! Touch dance.\", mirando por la ventana en la silla.",
        "en": "Music on: dance! Touch dance.",
        "xesto": {
         "gl": "Con música: a bailar! Toca bailar.",
         "es": "Con música: ¡a bailar! Toca bailar."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Mover o corpo» · núcleo): \"Wave your arms up high. Touch the arms.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Mover el cuerpo» · núcleo): \"Wave your arms up high. Touch the arms.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Mover o corpo» · núcleo): \"Wave your arms up high. Touch the arms.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Mover el cuerpo» · núcleo): \"Wave your arms up high. Touch the arms.\", mientras ponemos la ropa.",
        "en": "Wave your arms up high. Touch the arms.",
        "xesto": {
         "gl": "Move os brazos ben alto. Toca os brazos.",
         "es": "Mueve los brazos bien alto. Toca los brazos."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Mover o corpo» · núcleo): \"Strong legs for jumping. Touch the legs.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Mover el cuerpo» · núcleo): \"Strong legs for jumping. Touch the legs.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Mover o corpo» · núcleo): \"Strong legs for jumping. Touch the legs.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Mover el cuerpo» · núcleo): \"Strong legs for jumping. Touch the legs.\", con voz suave antes del cuento.",
        "en": "Strong legs for jumping. Touch the legs.",
        "xesto": {
         "gl": "Pernas fortes para saltar. Toca as pernas.",
         "es": "Piernas fuertes para saltar. Toca las piernas."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Mover o corpo» · núcleo): \"Spin around, then stop. Touch spin.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Mover el cuerpo» · núcleo): \"Spin around, then stop. Touch spin.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Mover o corpo» · núcleo): \"Spin around, then stop. Touch spin.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Mover el cuerpo» · núcleo): \"Spin around, then stop. Touch spin.\", al aire libre con su gesto.",
        "en": "Spin around, then stop. Touch spin.",
        "xesto": {
         "gl": "Xira e logo para. Toca xirar.",
         "es": "Gira y luego para. Toca girar."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Mover o corpo» · núcleo): \"Shine the torch on the wall: your shadow dances too! Touch the shadow.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Mover el cuerpo» · núcleo): \"Shine the torch on the wall: your shadow dances too! Touch the shadow.\", al aire libre con su gesto.",
-       "en": "Shine the torch on the wall: your shadow dances too! Touch the shadow.",
-       "xesto": {
-        "gl": "Acende a lanterna cara á parede: a túa sombra tamén baila! Toca a sombra.",
-        "es": "Enciende la linterna hacia la pared: ¡tu sombra también baila! Toca la sombra."
        }
       }
      }
@@ -3816,16 +3895,16 @@
        "lamina": "pal_heart"
       },
       {
-       "en": "Shadow",
-       "gl": "Sombra",
-       "es": "Sombra",
-       "lamina": "pal_shadow"
-      },
-      {
        "en": "Music",
        "gl": "Música",
        "es": "Música",
        "lamina": "pal_music"
+      },
+      {
+       "en": "Dance",
+       "gl": "Bailar",
+       "es": "Bailar",
+       "lamina": "pal_dance"
       }
      ],
      "rutinas": {
@@ -3886,15 +3965,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Mover o corpo», para quen empeza: só «Dance», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Mover el cuerpo», para quien empieza: solo «Dance», con la lámina, tocándola juntos.",
-     "en": "Dance",
+     "gl": "Escena «Mover o corpo», para quen empeza: só «Muscles», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Mover el cuerpo», para quien empieza: solo «Muscles», con la lámina, tocándola juntos.",
+     "en": "Muscles",
      "pezas": [
       {
-       "en": "Dance",
-       "gl": "Bailar",
-       "es": "Bailar",
-       "lamina": "pal_dance"
+       "en": "Muscles",
+       "gl": "Músculos",
+       "es": "Músculos",
+       "lamina": "pal_muscles"
       },
       {
        "en": "Arms",
@@ -3905,57 +3984,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Mover o corpo» · apoio): \"Dance\", mentres botas a auga.",
-       "es": "En el baño (escena «Mover el cuerpo» · apoyo): \"Dance\", mientras echas el agua.",
-       "en": "Dance",
+       "gl": "No baño (escena «Mover o corpo» · apoio): \"Muscles\", mentres botas a auga.",
+       "es": "En el baño (escena «Mover el cuerpo» · apoyo): \"Muscles\", mientras echas el agua.",
+       "en": "Muscles",
        "xesto": {
-        "gl": "Bailar",
-        "es": "Bailar"
+        "gl": "Músculos",
+        "es": "Músculos"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Mover o corpo» · apoio): \"Dance\", ao sentar á mesa.",
-       "es": "En la comida (escena «Mover el cuerpo» · apoyo): \"Dance\", al sentar a la mesa.",
-       "en": "Dance",
+       "gl": "Na comida (escena «Mover o corpo» · apoio): \"Muscles\", ao sentar á mesa.",
+       "es": "En la comida (escena «Mover el cuerpo» · apoyo): \"Muscles\", al sentar a la mesa.",
+       "en": "Muscles",
        "xesto": {
-        "gl": "Bailar",
-        "es": "Bailar"
+        "gl": "Músculos",
+        "es": "Músculos"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Mover o corpo» · apoio): \"Dance\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Mover el cuerpo» · apoyo): \"Dance\", mirando por la ventana en la silla.",
-       "en": "Dance",
+       "gl": "No coche (escena «Mover o corpo» · apoio): \"Muscles\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Mover el cuerpo» · apoyo): \"Muscles\", mirando por la ventana en la silla.",
+       "en": "Muscles",
        "xesto": {
-        "gl": "Bailar",
-        "es": "Bailar"
+        "gl": "Músculos",
+        "es": "Músculos"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Mover o corpo» · apoio): \"Dance\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Mover el cuerpo» · apoyo): \"Dance\", mientras ponemos la ropa.",
-       "en": "Dance",
+       "gl": "Ao vestirse (escena «Mover o corpo» · apoio): \"Muscles\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Mover el cuerpo» · apoyo): \"Muscles\", mientras ponemos la ropa.",
+       "en": "Muscles",
        "xesto": {
-        "gl": "Bailar",
-        "es": "Bailar"
+        "gl": "Músculos",
+        "es": "Músculos"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Mover o corpo» · apoio): \"Dance\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Mover el cuerpo» · apoyo): \"Dance\", con voz suave antes del cuento.",
-       "en": "Dance",
+       "gl": "Antes de durmir (escena «Mover o corpo» · apoio): \"Muscles\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Mover el cuerpo» · apoyo): \"Muscles\", con voz suave antes del cuento.",
+       "en": "Muscles",
        "xesto": {
-        "gl": "Bailar",
-        "es": "Bailar"
+        "gl": "Músculos",
+        "es": "Músculos"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Mover o corpo» · apoio): \"Dance\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Mover el cuerpo» · apoyo): \"Dance\", al aire libre con su gesto.",
-       "en": "Dance",
+       "gl": "No parque (escena «Mover o corpo» · apoio): \"Muscles\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Mover el cuerpo» · apoyo): \"Muscles\", al aire libre con su gesto.",
+       "en": "Muscles",
        "xesto": {
-        "gl": "Bailar",
-        "es": "Bailar"
+        "gl": "Músculos",
+        "es": "Músculos"
        }
       }
      }
@@ -5669,13 +5748,14 @@
      "es": "La mariposa igual"
     }
    },
-   "centro": "fire",
+   "centro": "pinecone",
    "satelites": [
     "hot",
     "smoke",
     "chestnut",
     "gloves",
-    "cold"
+    "cold",
+    "fire"
    ],
    "conexiones": [
     {
@@ -5702,6 +5782,11 @@
      "de": "hot",
      "tipo": "contrario",
      "a": "cold"
+    },
+    {
+     "de": "pinecone",
+     "tipo": "con",
+     "a": "fire"
     }
    ],
    "repasa": [
@@ -5709,6 +5794,21 @@
     "count"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the pinecone.",
+     "es": "¡Mira! Toca: piña.",
+     "gl": "Mira! Toca: piña.",
+     "palabras": [
+      "pinecone"
+     ],
+     "respuesta": "pinecone",
+     "opciones": [
+      "pinecone",
+      "hot",
+      "smoke"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Magosto: a fire to roast every chestnut. Touch the fire.",
@@ -5720,9 +5820,9 @@
      ],
      "respuesta": "fire",
      "opciones": [
-      "fire",
       "hot",
-      "smoke"
+      "smoke",
+      "fire"
      ]
     },
     {
@@ -5736,9 +5836,9 @@
      ],
      "respuesta": "hot",
      "opciones": [
-      "smoke",
-      "chestnut",
-      "hot"
+      "gloves",
+      "hot",
+      "chestnut"
      ]
     },
     {
@@ -5752,9 +5852,9 @@
      ],
      "respuesta": "smoke",
      "opciones": [
-      "gloves",
       "smoke",
-      "chestnut"
+      "gloves",
+      "cold"
      ]
     },
     {
@@ -5767,9 +5867,9 @@
      ],
      "respuesta": "chestnut",
      "opciones": [
-      "chestnut",
-      "gloves",
-      "cold"
+      "cold",
+      "fire",
+      "chestnut"
      ]
     },
     {
@@ -5783,9 +5883,9 @@
      ],
      "respuesta": "gloves",
      "opciones": [
-      "cold",
       "grey",
-      "gloves"
+      "gloves",
+      "fire"
      ]
     },
     {
@@ -5798,9 +5898,9 @@
      ],
      "respuesta": "cold",
      "opciones": [
-      "count",
       "cold",
-      "grey"
+      "grey",
+      "count"
      ]
     },
     {
@@ -5827,13 +5927,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "fire",
-     "en": "What do we need to roast chestnuts?",
-     "r_en": "We need fire.",
-     "es": "¿Qué necesitamos para asar castañas?",
-     "r_es": "Necesitamos fuego.",
-     "gl": "Que necesitamos para asar castañas?",
-     "r_gl": "Necesitamos lume."
+     "palabra": "pinecone",
+     "en": "What do we put in the fire to make it start?",
+     "r_en": "We put a dry pinecone in the fire.",
+     "es": "¿Qué ponemos en el fuego para que prenda?",
+     "r_es": "Ponemos una piña seca en el fuego.",
+     "gl": "Que poñemos no lume para que prenda?",
+     "r_gl": "Poñemos unha piña seca no lume."
     },
     {
      "fase": "cualidad",
@@ -5947,6 +6047,16 @@
       "es": "Caliente"
      }
     },
+    "pinecone": {
+     "clave": "pinecone",
+     "id": "3_4.novembro.s2.pinecone",
+     "en": "Pinecone",
+     "lamina": "pal_pinecone",
+     "significado": {
+      "gl": "Piña",
+      "es": "Piña"
+     }
+    },
     "smoke": {
      "clave": "smoke",
      "id": "0_2.novembro.s3.smoke",
@@ -5960,15 +6070,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Magosto científico»: todo xira arredor de «Fire» (Hot, Smoke, Chestnut, Gloves e Cold). Pregúntalle: «Magosto: a fire to roast every chestnut. Touch the fire.»",
-     "es": "Escena «Magosto científico»: todo gira alrededor de «Fire» (Hot, Smoke, Chestnut, Gloves y Cold). Pregúntale: «Magosto: a fire to roast every chestnut. Touch the fire.»",
-     "en": "Magosto: a fire to roast every chestnut. Touch the fire.",
+     "gl": "Escena «Magosto científico»: todo xira arredor de «Pinecone» (Hot, Smoke, Chestnut, Gloves, Cold e Fire). Pregúntalle: «Look! Touch the pinecone.»",
+     "es": "Escena «Magosto científico»: todo gira alrededor de «Pinecone» (Hot, Smoke, Chestnut, Gloves, Cold y Fire). Pregúntale: «Look! Touch the pinecone.»",
+     "en": "Look! Touch the pinecone.",
      "pezas": [
       {
-       "en": "Fire",
-       "gl": "Lume",
-       "es": "Fuego",
-       "lamina": "pal_fire"
+       "en": "Pinecone",
+       "gl": "Piña",
+       "es": "Piña",
+       "lamina": "pal_pinecone"
       },
       {
        "en": "Hot",
@@ -5999,6 +6109,12 @@
        "gl": "Frío, fría",
        "es": "Frío, fría",
        "lamina": "pal_cold"
+      },
+      {
+       "en": "Fire",
+       "gl": "Lume",
+       "es": "Fuego",
+       "lamina": "pal_fire"
       }
      ],
      "rutinas": {
@@ -6012,48 +6128,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Magosto científico» · núcleo): \"Magosto: a fire to roast every chestnut. Touch the fire.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Magosto científico» · núcleo): \"Magosto: a fire to roast every chestnut. Touch the fire.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «Magosto científico» · núcleo): \"Look! Touch the pinecone.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Magosto científico» · núcleo): \"Look! Touch the pinecone.\", al sentar a la mesa.",
+       "en": "Look! Touch the pinecone.",
+       "xesto": {
+        "gl": "Mira! Toca: piña.",
+        "es": "¡Mira! Toca: piña."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Magosto científico» · núcleo): \"Magosto: a fire to roast every chestnut. Touch the fire.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Magosto científico» · núcleo): \"Magosto: a fire to roast every chestnut. Touch the fire.\", mirando por la ventana en la silla.",
        "en": "Magosto: a fire to roast every chestnut. Touch the fire.",
        "xesto": {
         "gl": "Magosto: un lume para asar cada castaña. Toca o lume.",
         "es": "Magosto: un fuego para asar cada castaña. Toca el fuego."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Magosto científico» · núcleo): \"Fire is hot: stay back! Touch hot.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Magosto científico» · núcleo): \"Fire is hot: stay back! Touch hot.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Magosto científico» · núcleo): \"Fire is hot: stay back! Touch hot.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Magosto científico» · núcleo): \"Fire is hot: stay back! Touch hot.\", mientras ponemos la ropa.",
        "en": "Fire is hot: stay back! Touch hot.",
        "xesto": {
         "gl": "O lume queima: atrás! Toca quente.",
         "es": "El fuego quema: ¡atrás! Toca caliente."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Magosto científico» · núcleo): \"Grey smoke goes up. Touch the smoke.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Magosto científico» · núcleo): \"Grey smoke goes up. Touch the smoke.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Magosto científico» · núcleo): \"Grey smoke goes up. Touch the smoke.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Magosto científico» · núcleo): \"Grey smoke goes up. Touch the smoke.\", con voz suave antes del cuento.",
        "en": "Grey smoke goes up. Touch the smoke.",
        "xesto": {
         "gl": "Sobe fume gris. Toca o fume.",
         "es": "Sube humo gris. Toca el humo."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Magosto científico» · núcleo): \"The chestnut cracks: pop! Touch the chestnut.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Magosto científico» · núcleo): \"The chestnut cracks: pop! Touch the chestnut.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Magosto científico» · núcleo): \"The chestnut cracks: pop! Touch the chestnut.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Magosto científico» · núcleo): \"The chestnut cracks: pop! Touch the chestnut.\", al aire libre con su gesto.",
        "en": "The chestnut cracks: pop! Touch the chestnut.",
        "xesto": {
         "gl": "A castaña estoupa: pop! Toca a castaña.",
         "es": "La castaña estalla: ¡pop! Toca la castaña."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Magosto científico» · núcleo): \"Gloves to hold hot things. Touch the gloves.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Magosto científico» · núcleo): \"Gloves to hold hot things. Touch the gloves.\", al aire libre con su gesto.",
-       "en": "Gloves to hold hot things. Touch the gloves.",
-       "xesto": {
-        "gl": "Luvas para coller cousas quentes. Toca as luvas.",
-        "es": "Guantes para coger cosas calientes. Toca los guantes."
        }
       }
      }
@@ -6076,16 +6192,16 @@
        "lamina": "pal_count"
       },
       {
-       "en": "Gloves",
-       "gl": "Luvas",
-       "es": "Guantes",
-       "lamina": "pal_gloves"
-      },
-      {
        "en": "Cold",
        "gl": "Frío, fría",
        "es": "Frío, fría",
        "lamina": "pal_cold"
+      },
+      {
+       "en": "Fire",
+       "gl": "Lume",
+       "es": "Fuego",
+       "lamina": "pal_fire"
       }
      ],
      "rutinas": {
@@ -6146,15 +6262,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Magosto científico», para quen empeza: só «Fire», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Magosto científico», para quien empieza: solo «Fire», con la lámina, tocándola juntos.",
-     "en": "Fire",
+     "gl": "Escena «Magosto científico», para quen empeza: só «Pinecone», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Magosto científico», para quien empieza: solo «Pinecone», con la lámina, tocándola juntos.",
+     "en": "Pinecone",
      "pezas": [
       {
-       "en": "Fire",
-       "gl": "Lume",
-       "es": "Fuego",
-       "lamina": "pal_fire"
+       "en": "Pinecone",
+       "gl": "Piña",
+       "es": "Piña",
+       "lamina": "pal_pinecone"
       },
       {
        "en": "Hot",
@@ -6165,57 +6281,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Magosto científico» · apoio): \"Fire\", mentres botas a auga.",
-       "es": "En el baño (escena «Magosto científico» · apoyo): \"Fire\", mientras echas el agua.",
-       "en": "Fire",
+       "gl": "No baño (escena «Magosto científico» · apoio): \"Pinecone\", mentres botas a auga.",
+       "es": "En el baño (escena «Magosto científico» · apoyo): \"Pinecone\", mientras echas el agua.",
+       "en": "Pinecone",
        "xesto": {
-        "gl": "Lume",
-        "es": "Fuego"
+        "gl": "Piña",
+        "es": "Piña"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Magosto científico» · apoio): \"Fire\", ao sentar á mesa.",
-       "es": "En la comida (escena «Magosto científico» · apoyo): \"Fire\", al sentar a la mesa.",
-       "en": "Fire",
+       "gl": "Na comida (escena «Magosto científico» · apoio): \"Pinecone\", ao sentar á mesa.",
+       "es": "En la comida (escena «Magosto científico» · apoyo): \"Pinecone\", al sentar a la mesa.",
+       "en": "Pinecone",
        "xesto": {
-        "gl": "Lume",
-        "es": "Fuego"
+        "gl": "Piña",
+        "es": "Piña"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Magosto científico» · apoio): \"Fire\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Magosto científico» · apoyo): \"Fire\", mirando por la ventana en la silla.",
-       "en": "Fire",
+       "gl": "No coche (escena «Magosto científico» · apoio): \"Pinecone\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Magosto científico» · apoyo): \"Pinecone\", mirando por la ventana en la silla.",
+       "en": "Pinecone",
        "xesto": {
-        "gl": "Lume",
-        "es": "Fuego"
+        "gl": "Piña",
+        "es": "Piña"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Magosto científico» · apoio): \"Fire\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Magosto científico» · apoyo): \"Fire\", mientras ponemos la ropa.",
-       "en": "Fire",
+       "gl": "Ao vestirse (escena «Magosto científico» · apoio): \"Pinecone\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Magosto científico» · apoyo): \"Pinecone\", mientras ponemos la ropa.",
+       "en": "Pinecone",
        "xesto": {
-        "gl": "Lume",
-        "es": "Fuego"
+        "gl": "Piña",
+        "es": "Piña"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Magosto científico» · apoio): \"Fire\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Magosto científico» · apoyo): \"Fire\", con voz suave antes del cuento.",
-       "en": "Fire",
+       "gl": "Antes de durmir (escena «Magosto científico» · apoio): \"Pinecone\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Magosto científico» · apoyo): \"Pinecone\", con voz suave antes del cuento.",
+       "en": "Pinecone",
        "xesto": {
-        "gl": "Lume",
-        "es": "Fuego"
+        "gl": "Piña",
+        "es": "Piña"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Magosto científico» · apoio): \"Fire\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Magosto científico» · apoyo): \"Fire\", al aire libre con su gesto.",
-       "en": "Fire",
+       "gl": "No parque (escena «Magosto científico» · apoio): \"Pinecone\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Magosto científico» · apoyo): \"Pinecone\", al aire libre con su gesto.",
+       "en": "Pinecone",
        "xesto": {
-        "gl": "Lume",
-        "es": "Fuego"
+        "gl": "Piña",
+        "es": "Piña"
        }
       }
      }
@@ -7411,11 +7527,11 @@
      "es": "El círculo que gira"
     }
    },
-   "centro": "star",
+   "centro": "constellation",
    "satelites": [
     "sky",
     "night",
-    "constellation",
+    "star",
     "telescope",
     "comet"
    ],
@@ -7444,6 +7560,11 @@
      "de": "telescope",
      "tipo": "accion",
      "a": "star"
+    },
+    {
+     "de": "constellation",
+     "tipo": "con",
+     "a": "star"
     }
    ],
    "repasa": [
@@ -7463,8 +7584,8 @@
      "respuesta": "star",
      "opciones": [
       "star",
-      "sky",
-      "night"
+      "constellation",
+      "sky"
      ]
     },
     {
@@ -7479,7 +7600,7 @@
      "respuesta": "sky",
      "opciones": [
       "night",
-      "constellation",
+      "star",
       "sky"
      ]
     },
@@ -7496,7 +7617,7 @@
      "opciones": [
       "telescope",
       "night",
-      "constellation"
+      "star"
      ]
     },
     {
@@ -7571,13 +7692,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "star",
-     "en": "What is this little light in the sky?",
-     "r_en": "It is a star.",
-     "es": "¿Qué es esta lucecita del cielo?",
-     "r_es": "Es una estrella.",
-     "gl": "Que é esta luciña do ceo?",
-     "r_gl": "É unha estrela."
+     "palabra": "constellation",
+     "en": "Stars joined together make a picture. What is it called?",
+     "r_en": "It is called a constellation.",
+     "es": "Las estrellas unidas forman un dibujo. ¿Cómo se llama?",
+     "r_es": "Se llama constelación.",
+     "gl": "As estrelas unidas forman un debuxo. Como se chama?",
+     "r_gl": "Chámase constelación."
     },
     {
      "fase": "cualidad",
@@ -7734,15 +7855,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Estrelas e constelacións»: todo xira arredor de «Star» (Sky, Night, Constellation, Telescope e Comet). Pregúntalle: «A bright star in the sky. Touch the star.»",
-     "es": "Escena «Estrellas y constelaciones»: todo gira alrededor de «Star» (Sky, Night, Constellation, Telescope y Comet). Pregúntale: «A bright star in the sky. Touch the star.»",
+     "gl": "Escena «Estrelas e constelacións»: todo xira arredor de «Constellation» (Sky, Night, Star, Telescope e Comet). Pregúntalle: «A bright star in the sky. Touch the star.»",
+     "es": "Escena «Estrellas y constelaciones»: todo gira alrededor de «Constellation» (Sky, Night, Star, Telescope y Comet). Pregúntale: «A bright star in the sky. Touch the star.»",
      "en": "A bright star in the sky. Touch the star.",
      "pezas": [
       {
-       "en": "Star",
-       "gl": "Estrela",
-       "es": "Estrella",
-       "lamina": "pal_star"
+       "en": "Constellation",
+       "gl": "Constelación",
+       "es": "Constelación",
+       "lamina": "pal_constellation"
       },
       {
        "en": "Sky",
@@ -7757,10 +7878,10 @@
        "lamina": "pal_night"
       },
       {
-       "en": "Constellation",
-       "gl": "Constelación",
-       "es": "Constelación",
-       "lamina": "pal_constellation"
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella",
+       "lamina": "pal_star"
       },
       {
        "en": "Telescope",
@@ -7920,15 +8041,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Estrelas e constelacións», para quen empeza: só «Star», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Estrellas y constelaciones», para quien empieza: solo «Star», con la lámina, tocándola juntos.",
-     "en": "Star",
+     "gl": "Escena «Estrelas e constelacións», para quen empeza: só «Constellation», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Estrellas y constelaciones», para quien empieza: solo «Constellation», con la lámina, tocándola juntos.",
+     "en": "Constellation",
      "pezas": [
       {
-       "en": "Star",
-       "gl": "Estrela",
-       "es": "Estrella",
-       "lamina": "pal_star"
+       "en": "Constellation",
+       "gl": "Constelación",
+       "es": "Constelación",
+       "lamina": "pal_constellation"
       },
       {
        "en": "Sky",
@@ -7939,57 +8060,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Estrelas e constelacións» · apoio): \"Star\", mentres botas a auga.",
-       "es": "En el baño (escena «Estrellas y constelaciones» · apoyo): \"Star\", mientras echas el agua.",
-       "en": "Star",
+       "gl": "No baño (escena «Estrelas e constelacións» · apoio): \"Constellation\", mentres botas a auga.",
+       "es": "En el baño (escena «Estrellas y constelaciones» · apoyo): \"Constellation\", mientras echas el agua.",
+       "en": "Constellation",
        "xesto": {
-        "gl": "Estrela",
-        "es": "Estrella"
+        "gl": "Constelación",
+        "es": "Constelación"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Estrelas e constelacións» · apoio): \"Star\", ao sentar á mesa.",
-       "es": "En la comida (escena «Estrellas y constelaciones» · apoyo): \"Star\", al sentar a la mesa.",
-       "en": "Star",
+       "gl": "Na comida (escena «Estrelas e constelacións» · apoio): \"Constellation\", ao sentar á mesa.",
+       "es": "En la comida (escena «Estrellas y constelaciones» · apoyo): \"Constellation\", al sentar a la mesa.",
+       "en": "Constellation",
        "xesto": {
-        "gl": "Estrela",
-        "es": "Estrella"
+        "gl": "Constelación",
+        "es": "Constelación"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Estrelas e constelacións» · apoio): \"Star\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Estrellas y constelaciones» · apoyo): \"Star\", mirando por la ventana en la silla.",
-       "en": "Star",
+       "gl": "No coche (escena «Estrelas e constelacións» · apoio): \"Constellation\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Estrellas y constelaciones» · apoyo): \"Constellation\", mirando por la ventana en la silla.",
+       "en": "Constellation",
        "xesto": {
-        "gl": "Estrela",
-        "es": "Estrella"
+        "gl": "Constelación",
+        "es": "Constelación"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Estrelas e constelacións» · apoio): \"Star\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Estrellas y constelaciones» · apoyo): \"Star\", mientras ponemos la ropa.",
-       "en": "Star",
+       "gl": "Ao vestirse (escena «Estrelas e constelacións» · apoio): \"Constellation\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Estrellas y constelaciones» · apoyo): \"Constellation\", mientras ponemos la ropa.",
+       "en": "Constellation",
        "xesto": {
-        "gl": "Estrela",
-        "es": "Estrella"
+        "gl": "Constelación",
+        "es": "Constelación"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Estrelas e constelacións» · apoio): \"Star\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Estrellas y constelaciones» · apoyo): \"Star\", con voz suave antes del cuento.",
-       "en": "Star",
+       "gl": "Antes de durmir (escena «Estrelas e constelacións» · apoio): \"Constellation\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Estrellas y constelaciones» · apoyo): \"Constellation\", con voz suave antes del cuento.",
+       "en": "Constellation",
        "xesto": {
-        "gl": "Estrela",
-        "es": "Estrella"
+        "gl": "Constelación",
+        "es": "Constelación"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Estrelas e constelacións» · apoio): \"Star\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Estrellas y constelaciones» · apoyo): \"Star\", al aire libre con su gesto.",
-       "en": "Star",
+       "gl": "No parque (escena «Estrelas e constelacións» · apoio): \"Constellation\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Estrellas y constelaciones» · apoyo): \"Constellation\", al aire libre con su gesto.",
+       "en": "Constellation",
        "xesto": {
-        "gl": "Estrela",
-        "es": "Estrella"
+        "gl": "Constelación",
+        "es": "Constelación"
        }
       }
      }
@@ -8576,11 +8697,11 @@
      "es": "El círculo que gira"
     }
    },
-   "centro": "party",
+   "centro": "lantern",
    "satelites": [
     "gift",
     "candle",
-    "lantern",
+    "party",
     "reindeer",
     "bell"
    ],
@@ -8604,6 +8725,11 @@
      "de": "reindeer",
      "tipo": "accion",
      "a": "gift"
+    },
+    {
+     "de": "lantern",
+     "tipo": "con",
+     "a": "party"
     }
    ],
    "repasa": [
@@ -8623,8 +8749,8 @@
      "respuesta": "party",
      "opciones": [
       "party",
-      "gift",
-      "candle"
+      "lantern",
+      "gift"
      ]
     },
     {
@@ -8639,7 +8765,7 @@
      "respuesta": "gift",
      "opciones": [
       "candle",
-      "lantern",
+      "party",
       "gift"
      ]
     },
@@ -8655,7 +8781,7 @@
      "opciones": [
       "reindeer",
       "candle",
-      "lantern"
+      "party"
      ]
     },
     {
@@ -8727,13 +8853,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "party",
-     "en": "In winter we celebrate. What is it?",
-     "r_en": "It is a winter party!",
-     "es": "En invierno celebramos. ¿Qué es?",
-     "r_es": "¡Es una fiesta de invierno!",
-     "gl": "No inverno celebramos. Que é?",
-     "r_gl": "É unha festa de inverno!"
+     "palabra": "lantern",
+     "en": "What lights the winter party at night?",
+     "r_en": "A lantern lights the winter party.",
+     "es": "¿Qué ilumina la fiesta de invierno por la noche?",
+     "r_es": "Un farolillo ilumina la fiesta de invierno.",
+     "gl": "Que ilumina a festa de inverno pola noite?",
+     "r_gl": "Un farol ilumina a festa de inverno."
     },
     {
      "fase": "cualidad",
@@ -8870,15 +8996,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Festas de inverno»: todo xira arredor de «Party» (Gift, Candle, Lantern, Reindeer e Bell). Pregúntalle: «A winter party! Touch the party.»",
-     "es": "Escena «Fiestas de invierno»: todo gira alrededor de «Party» (Gift, Candle, Lantern, Reindeer y Bell). Pregúntale: «A winter party! Touch the party.»",
+     "gl": "Escena «Festas de inverno»: todo xira arredor de «Lantern» (Gift, Candle, Party, Reindeer e Bell). Pregúntalle: «A winter party! Touch the party.»",
+     "es": "Escena «Fiestas de invierno»: todo gira alrededor de «Lantern» (Gift, Candle, Party, Reindeer y Bell). Pregúntale: «A winter party! Touch the party.»",
      "en": "A winter party! Touch the party.",
      "pezas": [
       {
-       "en": "Party",
-       "gl": "Festa",
-       "es": "Fiesta",
-       "lamina": "pal_party"
+       "en": "Lantern",
+       "gl": "Farol",
+       "es": "Farol",
+       "lamina": "pal_lantern"
       },
       {
        "en": "Gift",
@@ -8893,10 +9019,10 @@
        "lamina": "pal_pal_candle"
       },
       {
-       "en": "Lantern",
-       "gl": "Farol",
-       "es": "Farol",
-       "lamina": "pal_lantern"
+       "en": "Party",
+       "gl": "Festa",
+       "es": "Fiesta",
+       "lamina": "pal_party"
       },
       {
        "en": "Reindeer",
@@ -9056,15 +9182,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Festas de inverno», para quen empeza: só «Party», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Fiestas de invierno», para quien empieza: solo «Party», con la lámina, tocándola juntos.",
-     "en": "Party",
+     "gl": "Escena «Festas de inverno», para quen empeza: só «Lantern», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Fiestas de invierno», para quien empieza: solo «Lantern», con la lámina, tocándola juntos.",
+     "en": "Lantern",
      "pezas": [
       {
-       "en": "Party",
-       "gl": "Festa",
-       "es": "Fiesta",
-       "lamina": "pal_party"
+       "en": "Lantern",
+       "gl": "Farol",
+       "es": "Farol",
+       "lamina": "pal_lantern"
       },
       {
        "en": "Gift",
@@ -9075,57 +9201,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Festas de inverno» · apoio): \"Party\", mentres botas a auga.",
-       "es": "En el baño (escena «Fiestas de invierno» · apoyo): \"Party\", mientras echas el agua.",
-       "en": "Party",
+       "gl": "No baño (escena «Festas de inverno» · apoio): \"Lantern\", mentres botas a auga.",
+       "es": "En el baño (escena «Fiestas de invierno» · apoyo): \"Lantern\", mientras echas el agua.",
+       "en": "Lantern",
        "xesto": {
-        "gl": "Festa",
-        "es": "Fiesta"
+        "gl": "Farol",
+        "es": "Farol"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Festas de inverno» · apoio): \"Party\", ao sentar á mesa.",
-       "es": "En la comida (escena «Fiestas de invierno» · apoyo): \"Party\", al sentar a la mesa.",
-       "en": "Party",
+       "gl": "Na comida (escena «Festas de inverno» · apoio): \"Lantern\", ao sentar á mesa.",
+       "es": "En la comida (escena «Fiestas de invierno» · apoyo): \"Lantern\", al sentar a la mesa.",
+       "en": "Lantern",
        "xesto": {
-        "gl": "Festa",
-        "es": "Fiesta"
+        "gl": "Farol",
+        "es": "Farol"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Festas de inverno» · apoio): \"Party\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Fiestas de invierno» · apoyo): \"Party\", mirando por la ventana en la silla.",
-       "en": "Party",
+       "gl": "No coche (escena «Festas de inverno» · apoio): \"Lantern\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Fiestas de invierno» · apoyo): \"Lantern\", mirando por la ventana en la silla.",
+       "en": "Lantern",
        "xesto": {
-        "gl": "Festa",
-        "es": "Fiesta"
+        "gl": "Farol",
+        "es": "Farol"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Festas de inverno» · apoio): \"Party\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Fiestas de invierno» · apoyo): \"Party\", mientras ponemos la ropa.",
-       "en": "Party",
+       "gl": "Ao vestirse (escena «Festas de inverno» · apoio): \"Lantern\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Fiestas de invierno» · apoyo): \"Lantern\", mientras ponemos la ropa.",
+       "en": "Lantern",
        "xesto": {
-        "gl": "Festa",
-        "es": "Fiesta"
+        "gl": "Farol",
+        "es": "Farol"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Festas de inverno» · apoio): \"Party\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Fiestas de invierno» · apoyo): \"Party\", con voz suave antes del cuento.",
-       "en": "Party",
+       "gl": "Antes de durmir (escena «Festas de inverno» · apoio): \"Lantern\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Fiestas de invierno» · apoyo): \"Lantern\", con voz suave antes del cuento.",
+       "en": "Lantern",
        "xesto": {
-        "gl": "Festa",
-        "es": "Fiesta"
+        "gl": "Farol",
+        "es": "Farol"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Festas de inverno» · apoio): \"Party\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Fiestas de invierno» · apoyo): \"Party\", al aire libre con su gesto.",
-       "en": "Party",
+       "gl": "No parque (escena «Festas de inverno» · apoio): \"Lantern\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Fiestas de invierno» · apoyo): \"Lantern\", al aire libre con su gesto.",
+       "en": "Lantern",
        "xesto": {
-        "gl": "Festa",
-        "es": "Fiesta"
+        "gl": "Farol",
+        "es": "Farol"
        }
       }
      }
@@ -9713,13 +9839,13 @@
      "es": "¿Cuántos sonidos tiene el papel?"
     }
    },
-   "centro": "boat",
+   "centro": "lighthouse",
    "satelites": [
     "fisherman",
     "fishing net",
     "busy port",
     "sailing ship",
-    "lighthouse"
+    "boat"
    ],
    "conexiones": [
     {
@@ -9746,6 +9872,11 @@
      "de": "sailing ship",
      "tipo": "tipo",
      "a": "boat"
+    },
+    {
+     "de": "lighthouse",
+     "tipo": "con",
+     "a": "boat"
     }
    ],
    "repasa": [
@@ -9764,8 +9895,8 @@
      "respuesta": "boat",
      "opciones": [
       "boat",
-      "fisherman",
-      "fishing net"
+      "lighthouse",
+      "fisherman"
      ]
     },
     {
@@ -9812,7 +9943,7 @@
      "opciones": [
       "busy port",
       "sailing ship",
-      "lighthouse"
+      "boat"
      ]
     },
     {
@@ -9826,7 +9957,7 @@
      ],
      "respuesta": "sailing ship",
      "opciones": [
-      "lighthouse",
+      "boat",
       "old",
       "sailing ship"
      ]
@@ -9870,13 +10001,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "boat",
-     "en": "What floats on the sea?",
-     "r_en": "A boat floats on the sea.",
-     "es": "¿Qué flota en el mar?",
-     "r_es": "Un barco flota en el mar.",
-     "gl": "Que flota no mar?",
-     "r_gl": "Un barco flota no mar."
+     "palabra": "lighthouse",
+     "en": "What helped the old boats find the port at night?",
+     "r_en": "The lighthouse helped the boats at night.",
+     "es": "¿Qué ayudaba a los barcos antiguos a encontrar el puerto de noche?",
+     "r_es": "El faro ayudaba a los barcos de noche.",
+     "gl": "Que axudaba aos barcos antigos a atopar o porto de noite?",
+     "r_gl": "O faro axudaba aos barcos de noite."
     },
     {
      "fase": "cualidad",
@@ -10033,15 +10164,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «A vila antes»: todo xira arredor de «Boat» (Fisherman, Fishing net, Busy port, Sailing ship e Lighthouse). Pregúntalle: «Long ago, Vigo was full of boats. Touch the boat.»",
-     "es": "Escena «A vila antes»: todo gira alrededor de «Boat» (Fisherman, Fishing net, Busy port, Sailing ship y Lighthouse). Pregúntale: «Long ago, Vigo was full of boats. Touch the boat.»",
+     "gl": "Escena «A vila antes»: todo xira arredor de «Lighthouse» (Fisherman, Fishing net, Busy port, Sailing ship e Boat). Pregúntalle: «Long ago, Vigo was full of boats. Touch the boat.»",
+     "es": "Escena «A vila antes»: todo gira alrededor de «Lighthouse» (Fisherman, Fishing net, Busy port, Sailing ship y Boat). Pregúntale: «Long ago, Vigo was full of boats. Touch the boat.»",
      "en": "Long ago, Vigo was full of boats. Touch the boat.",
      "pezas": [
       {
-       "en": "Boat",
-       "gl": "Barco",
-       "es": "Barco",
-       "lamina": "barco"
+       "en": "Lighthouse",
+       "gl": "Faro",
+       "es": "Faro",
+       "lamina": "pal_lighthouse"
       },
       {
        "en": "Fisherman",
@@ -10068,10 +10199,10 @@
        "lamina": "pal_sailing_ship"
       },
       {
-       "en": "Lighthouse",
-       "gl": "Faro",
-       "es": "Faro",
-       "lamina": "pal_lighthouse"
+       "en": "Boat",
+       "gl": "Barco",
+       "es": "Barco",
+       "lamina": "barco"
       }
      ],
      "rutinas": {
@@ -10155,10 +10286,10 @@
        "lamina": "pal_sailing_ship"
       },
       {
-       "en": "Lighthouse",
-       "gl": "Faro",
-       "es": "Faro",
-       "lamina": "pal_lighthouse"
+       "en": "Boat",
+       "gl": "Barco",
+       "es": "Barco",
+       "lamina": "barco"
       }
      ],
      "rutinas": {
@@ -10219,15 +10350,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «A vila antes», para quen empeza: só «Boat», coa lámina, tocándoa xuntos.",
-     "es": "Escena «A vila antes», para quien empieza: solo «Boat», con la lámina, tocándola juntos.",
-     "en": "Boat",
+     "gl": "Escena «A vila antes», para quen empeza: só «Lighthouse», coa lámina, tocándoa xuntos.",
+     "es": "Escena «A vila antes», para quien empieza: solo «Lighthouse», con la lámina, tocándola juntos.",
+     "en": "Lighthouse",
      "pezas": [
       {
-       "en": "Boat",
-       "gl": "Barco",
-       "es": "Barco",
-       "lamina": "barco"
+       "en": "Lighthouse",
+       "gl": "Faro",
+       "es": "Faro",
+       "lamina": "pal_lighthouse"
       },
       {
        "en": "Fisherman",
@@ -10238,57 +10369,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «A vila antes» · apoio): \"Boat\", mentres botas a auga.",
-       "es": "En el baño (escena «A vila antes» · apoyo): \"Boat\", mientras echas el agua.",
-       "en": "Boat",
+       "gl": "No baño (escena «A vila antes» · apoio): \"Lighthouse\", mentres botas a auga.",
+       "es": "En el baño (escena «A vila antes» · apoyo): \"Lighthouse\", mientras echas el agua.",
+       "en": "Lighthouse",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Faro",
+        "es": "Faro"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «A vila antes» · apoio): \"Boat\", ao sentar á mesa.",
-       "es": "En la comida (escena «A vila antes» · apoyo): \"Boat\", al sentar a la mesa.",
-       "en": "Boat",
+       "gl": "Na comida (escena «A vila antes» · apoio): \"Lighthouse\", ao sentar á mesa.",
+       "es": "En la comida (escena «A vila antes» · apoyo): \"Lighthouse\", al sentar a la mesa.",
+       "en": "Lighthouse",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Faro",
+        "es": "Faro"
        }
       },
       "coche": {
-       "gl": "No coche (escena «A vila antes» · apoio): \"Boat\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «A vila antes» · apoyo): \"Boat\", mirando por la ventana en la silla.",
-       "en": "Boat",
+       "gl": "No coche (escena «A vila antes» · apoio): \"Lighthouse\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «A vila antes» · apoyo): \"Lighthouse\", mirando por la ventana en la silla.",
+       "en": "Lighthouse",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Faro",
+        "es": "Faro"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «A vila antes» · apoio): \"Boat\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «A vila antes» · apoyo): \"Boat\", mientras ponemos la ropa.",
-       "en": "Boat",
+       "gl": "Ao vestirse (escena «A vila antes» · apoio): \"Lighthouse\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «A vila antes» · apoyo): \"Lighthouse\", mientras ponemos la ropa.",
+       "en": "Lighthouse",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Faro",
+        "es": "Faro"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «A vila antes» · apoio): \"Boat\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «A vila antes» · apoyo): \"Boat\", con voz suave antes del cuento.",
-       "en": "Boat",
+       "gl": "Antes de durmir (escena «A vila antes» · apoio): \"Lighthouse\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «A vila antes» · apoyo): \"Lighthouse\", con voz suave antes del cuento.",
+       "en": "Lighthouse",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Faro",
+        "es": "Faro"
        }
       },
       "parque": {
-       "gl": "No parque (escena «A vila antes» · apoio): \"Boat\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «A vila antes» · apoyo): \"Boat\", al aire libre con su gesto.",
-       "en": "Boat",
+       "gl": "No parque (escena «A vila antes» · apoio): \"Lighthouse\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «A vila antes» · apoyo): \"Lighthouse\", al aire libre con su gesto.",
+       "en": "Lighthouse",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Faro",
+        "es": "Faro"
        }
       }
      }
@@ -11440,13 +11571,14 @@
      "es": "Aviones de papel"
     }
    },
-   "centro": "mask",
+   "centro": "confetti",
    "satelites": [
     "costume",
     "cape",
     "hat",
     "captain",
-    "plane"
+    "plane",
+    "mask"
    ],
    "conexiones": [
     {
@@ -11468,6 +11600,11 @@
      "de": "captain",
      "tipo": "accion",
      "a": "plane"
+    },
+    {
+     "de": "confetti",
+     "tipo": "con",
+     "a": "mask"
     }
    ],
    "repasa": [
@@ -11475,6 +11612,21 @@
     "fly"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the confetti.",
+     "es": "¡Mira! Toca: confeti.",
+     "gl": "Mira! Toca: confeti.",
+     "palabras": [
+      "confetti"
+     ],
+     "respuesta": "confetti",
+     "opciones": [
+      "confetti",
+      "costume",
+      "cape"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Carnival! Put on a mask. Touch the mask.",
@@ -11485,9 +11637,9 @@
      ],
      "respuesta": "mask",
      "opciones": [
-      "mask",
       "costume",
-      "cape"
+      "cape",
+      "mask"
      ]
     },
     {
@@ -11500,9 +11652,9 @@
      ],
      "respuesta": "costume",
      "opciones": [
-      "cape",
-      "hat",
-      "costume"
+      "captain",
+      "costume",
+      "hat"
      ]
     },
     {
@@ -11515,9 +11667,9 @@
      ],
      "respuesta": "cape",
      "opciones": [
-      "captain",
       "cape",
-      "hat"
+      "captain",
+      "plane"
      ]
     },
     {
@@ -11530,9 +11682,9 @@
      ],
      "respuesta": "hat",
      "opciones": [
-      "hat",
-      "captain",
-      "plane"
+      "plane",
+      "mask",
+      "hat"
      ]
     },
     {
@@ -11546,9 +11698,9 @@
      ],
      "respuesta": "captain",
      "opciones": [
-      "plane",
       "arms",
-      "captain"
+      "captain",
+      "mask"
      ]
     },
     {
@@ -11561,9 +11713,9 @@
      ],
      "respuesta": "plane",
      "opciones": [
-      "fly",
       "plane",
-      "arms"
+      "arms",
+      "fly"
      ]
     },
     {
@@ -11591,13 +11743,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "costume",
-     "en": "At Carnival, what do we wear?",
-     "r_en": "We wear a costume.",
-     "es": "En Carnaval, ¿qué nos ponemos?",
-     "r_es": "Nos ponemos un disfraz.",
-     "gl": "No Entroido, que nos poñemos?",
-     "r_gl": "Poñémonos un disfrace."
+     "palabra": "confetti",
+     "en": "What do we throw in the air at Carnival?",
+     "r_en": "We throw colourful confetti in the air.",
+     "es": "¿Qué tiramos al aire en Carnaval?",
+     "r_es": "Tiramos confeti de colores al aire.",
+     "gl": "Que tiramos ao aire no Entroido?",
+     "r_gl": "Tiramos confeti de cores ao aire."
     },
     {
      "fase": "cualidad",
@@ -11671,6 +11823,16 @@
       "es": "Capitán"
      }
     },
+    "confetti": {
+     "clave": "confetti",
+     "id": "0_2.febreiro.s1.confetti",
+     "en": "Confetti",
+     "lamina": "pal_confetti",
+     "significado": {
+      "gl": "Confeti",
+      "es": "Confeti"
+     }
+    },
     "costume": {
      "clave": "costume",
      "id": "3_4.febreiro.s4.costume",
@@ -11724,15 +11886,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Entroido con rimas»: todo xira arredor de «Mask» (Costume, Cape, Hat, Captain e Plane). Pregúntalle: «Carnival! Put on a mask. Touch the mask.»",
-     "es": "Escena «Carnaval con rimas»: todo gira alrededor de «Mask» (Costume, Cape, Hat, Captain y Plane). Pregúntale: «Carnival! Put on a mask. Touch the mask.»",
-     "en": "Carnival! Put on a mask. Touch the mask.",
+     "gl": "Escena «Entroido con rimas»: todo xira arredor de «Confetti» (Costume, Cape, Hat, Captain, Plane e Mask). Pregúntalle: «Look! Touch the confetti.»",
+     "es": "Escena «Carnaval con rimas»: todo gira alrededor de «Confetti» (Costume, Cape, Hat, Captain, Plane y Mask). Pregúntale: «Look! Touch the confetti.»",
+     "en": "Look! Touch the confetti.",
      "pezas": [
       {
-       "en": "Mask",
-       "gl": "Máscara",
-       "es": "Máscara",
-       "lamina": "pal_mask"
+       "en": "Confetti",
+       "gl": "Confeti",
+       "es": "Confeti",
+       "lamina": "pal_confetti"
       },
       {
        "en": "Costume",
@@ -11763,6 +11925,12 @@
        "gl": "Avión",
        "es": "Avión",
        "lamina": "pal_pal_plane"
+      },
+      {
+       "en": "Mask",
+       "gl": "Máscara",
+       "es": "Máscara",
+       "lamina": "pal_mask"
       }
      ],
      "rutinas": {
@@ -11776,48 +11944,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Entroido con rimas» · núcleo): \"Carnival! Put on a mask. Touch the mask.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Carnaval con rimas» · núcleo): \"Carnival! Put on a mask. Touch the mask.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «Entroido con rimas» · núcleo): \"Look! Touch the confetti.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Carnaval con rimas» · núcleo): \"Look! Touch the confetti.\", al sentar a la mesa.",
+       "en": "Look! Touch the confetti.",
+       "xesto": {
+        "gl": "Mira! Toca: confeti.",
+        "es": "¡Mira! Toca: confeti."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Entroido con rimas» · núcleo): \"Carnival! Put on a mask. Touch the mask.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Carnaval con rimas» · núcleo): \"Carnival! Put on a mask. Touch the mask.\", mirando por la ventana en la silla.",
        "en": "Carnival! Put on a mask. Touch the mask.",
        "xesto": {
         "gl": "Entroido! Pon unha máscara. Toca a máscara.",
         "es": "¡Carnaval! Ponte una máscara. Toca la máscara."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Entroido con rimas» · núcleo): \"A funny costume. Touch the costume.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Carnaval con rimas» · núcleo): \"A funny costume. Touch the costume.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Entroido con rimas» · núcleo): \"A funny costume. Touch the costume.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Carnaval con rimas» · núcleo): \"A funny costume. Touch the costume.\", mientras ponemos la ropa.",
        "en": "A funny costume. Touch the costume.",
        "xesto": {
         "gl": "Un disfrace divertido. Toca o disfrace.",
         "es": "Un disfraz divertido. Toca el disfraz."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Entroido con rimas» · núcleo): \"A red cape for a hero. Touch the cape.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Carnaval con rimas» · núcleo): \"A red cape for a hero. Touch the cape.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Entroido con rimas» · núcleo): \"A red cape for a hero. Touch the cape.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Carnaval con rimas» · núcleo): \"A red cape for a hero. Touch the cape.\", con voz suave antes del cuento.",
        "en": "A red cape for a hero. Touch the cape.",
        "xesto": {
         "gl": "Unha capa vermella de heroe. Toca a capa.",
         "es": "Una capa roja de héroe. Toca la capa."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Entroido con rimas» · núcleo): \"A tall pointy hat. Touch the hat.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Carnaval con rimas» · núcleo): \"A tall pointy hat. Touch the hat.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Entroido con rimas» · núcleo): \"A tall pointy hat. Touch the hat.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Carnaval con rimas» · núcleo): \"A tall pointy hat. Touch the hat.\", al aire libre con su gesto.",
        "en": "A tall pointy hat. Touch the hat.",
        "xesto": {
         "gl": "Un sombreiro alto e picudo. Toca o sombreiro.",
         "es": "Un sombrero alto y puntiagudo. Toca el sombrero."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Entroido con rimas» · núcleo): \"I am the captain of the plane. Touch the captain.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Carnaval con rimas» · núcleo): \"I am the captain of the plane. Touch the captain.\", al aire libre con su gesto.",
-       "en": "I am the captain of the plane. Touch the captain.",
-       "xesto": {
-        "gl": "Son a capitá do avión. Toca a capitá.",
-        "es": "Soy la capitana del avión. Toca la capitana."
        }
       }
      }
@@ -11840,16 +12008,16 @@
        "lamina": "pal_fly_action"
       },
       {
-       "en": "Captain",
-       "gl": "Capitán",
-       "es": "Capitán",
-       "lamina": "pal_captain"
-      },
-      {
        "en": "Plane",
        "gl": "Avión",
        "es": "Avión",
        "lamina": "pal_pal_plane"
+      },
+      {
+       "en": "Mask",
+       "gl": "Máscara",
+       "es": "Máscara",
+       "lamina": "pal_mask"
       }
      ],
      "rutinas": {
@@ -11910,15 +12078,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Entroido con rimas», para quen empeza: só «Mask», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Carnaval con rimas», para quien empieza: solo «Mask», con la lámina, tocándola juntos.",
-     "en": "Mask",
+     "gl": "Escena «Entroido con rimas», para quen empeza: só «Confetti», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Carnaval con rimas», para quien empieza: solo «Confetti», con la lámina, tocándola juntos.",
+     "en": "Confetti",
      "pezas": [
       {
-       "en": "Mask",
-       "gl": "Máscara",
-       "es": "Máscara",
-       "lamina": "pal_mask"
+       "en": "Confetti",
+       "gl": "Confeti",
+       "es": "Confeti",
+       "lamina": "pal_confetti"
       },
       {
        "en": "Costume",
@@ -11929,57 +12097,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Entroido con rimas» · apoio): \"Mask\", mentres botas a auga.",
-       "es": "En el baño (escena «Carnaval con rimas» · apoyo): \"Mask\", mientras echas el agua.",
-       "en": "Mask",
+       "gl": "No baño (escena «Entroido con rimas» · apoio): \"Confetti\", mentres botas a auga.",
+       "es": "En el baño (escena «Carnaval con rimas» · apoyo): \"Confetti\", mientras echas el agua.",
+       "en": "Confetti",
        "xesto": {
-        "gl": "Máscara",
-        "es": "Máscara"
+        "gl": "Confeti",
+        "es": "Confeti"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Entroido con rimas» · apoio): \"Mask\", ao sentar á mesa.",
-       "es": "En la comida (escena «Carnaval con rimas» · apoyo): \"Mask\", al sentar a la mesa.",
-       "en": "Mask",
+       "gl": "Na comida (escena «Entroido con rimas» · apoio): \"Confetti\", ao sentar á mesa.",
+       "es": "En la comida (escena «Carnaval con rimas» · apoyo): \"Confetti\", al sentar a la mesa.",
+       "en": "Confetti",
        "xesto": {
-        "gl": "Máscara",
-        "es": "Máscara"
+        "gl": "Confeti",
+        "es": "Confeti"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Entroido con rimas» · apoio): \"Mask\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Carnaval con rimas» · apoyo): \"Mask\", mirando por la ventana en la silla.",
-       "en": "Mask",
+       "gl": "No coche (escena «Entroido con rimas» · apoio): \"Confetti\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Carnaval con rimas» · apoyo): \"Confetti\", mirando por la ventana en la silla.",
+       "en": "Confetti",
        "xesto": {
-        "gl": "Máscara",
-        "es": "Máscara"
+        "gl": "Confeti",
+        "es": "Confeti"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Entroido con rimas» · apoio): \"Mask\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Carnaval con rimas» · apoyo): \"Mask\", mientras ponemos la ropa.",
-       "en": "Mask",
+       "gl": "Ao vestirse (escena «Entroido con rimas» · apoio): \"Confetti\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Carnaval con rimas» · apoyo): \"Confetti\", mientras ponemos la ropa.",
+       "en": "Confetti",
        "xesto": {
-        "gl": "Máscara",
-        "es": "Máscara"
+        "gl": "Confeti",
+        "es": "Confeti"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Entroido con rimas» · apoio): \"Mask\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Carnaval con rimas» · apoyo): \"Mask\", con voz suave antes del cuento.",
-       "en": "Mask",
+       "gl": "Antes de durmir (escena «Entroido con rimas» · apoio): \"Confetti\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Carnaval con rimas» · apoyo): \"Confetti\", con voz suave antes del cuento.",
+       "en": "Confetti",
        "xesto": {
-        "gl": "Máscara",
-        "es": "Máscara"
+        "gl": "Confeti",
+        "es": "Confeti"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Entroido con rimas» · apoio): \"Mask\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Carnaval con rimas» · apoyo): \"Mask\", al aire libre con su gesto.",
-       "en": "Mask",
+       "gl": "No parque (escena «Entroido con rimas» · apoio): \"Confetti\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Carnaval con rimas» · apoyo): \"Confetti\", al aire libre con su gesto.",
+       "en": "Confetti",
        "xesto": {
-        "gl": "Máscara",
-        "es": "Máscara"
+        "gl": "Confeti",
+        "es": "Confeti"
        }
       }
      }
@@ -14262,13 +14430,14 @@
      "es": "El mapa del tesoro"
     }
    },
-   "centro": "butterfly",
+   "centro": "honeycomb",
    "satelites": [
     "wings",
     "same",
     "half",
     "mirror",
-    "fold"
+    "fold",
+    "butterfly"
    ],
    "conexiones": [
     {
@@ -14290,6 +14459,11 @@
      "de": "wings",
      "tipo": "tipo",
      "a": "same"
+    },
+    {
+     "de": "honeycomb",
+     "tipo": "con",
+     "a": "butterfly"
     }
    ],
    "repasa": [
@@ -14297,6 +14471,21 @@
     "arms"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the honeycomb.",
+     "es": "¡Mira! Toca: panal.",
+     "gl": "Mira! Toca: panal.",
+     "palabras": [
+      "honeycomb"
+     ],
+     "respuesta": "honeycomb",
+     "opciones": [
+      "honeycomb",
+      "wings",
+      "same"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.",
@@ -14309,9 +14498,9 @@
      ],
      "respuesta": "butterfly",
      "opciones": [
-      "butterfly",
       "wings",
-      "same"
+      "same",
+      "butterfly"
      ]
     },
     {
@@ -14325,9 +14514,9 @@
      ],
      "respuesta": "wings",
      "opciones": [
-      "same",
-      "half",
-      "wings"
+      "mirror",
+      "wings",
+      "half"
      ]
     },
     {
@@ -14340,9 +14529,9 @@
      ],
      "respuesta": "same",
      "opciones": [
-      "mirror",
       "same",
-      "half"
+      "mirror",
+      "fold"
      ]
     },
     {
@@ -14356,9 +14545,9 @@
      ],
      "respuesta": "fold",
      "opciones": [
-      "fold",
-      "half",
-      "mirror"
+      "mirror",
+      "butterfly",
+      "fold"
      ]
     },
     {
@@ -14371,9 +14560,9 @@
      ],
      "respuesta": "half",
      "opciones": [
-      "fold",
       "face",
-      "half"
+      "half",
+      "butterfly"
      ]
     },
     {
@@ -14388,9 +14577,9 @@
      ],
      "respuesta": "mirror",
      "opciones": [
-      "arms",
       "mirror",
-      "face"
+      "face",
+      "arms"
      ]
     },
     {
@@ -14418,13 +14607,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "butterfly",
-     "en": "What insect has beautiful wings?",
-     "r_en": "A butterfly has beautiful wings.",
-     "es": "¿Qué insecto tiene alas preciosas?",
-     "r_es": "Una mariposa tiene alas preciosas.",
-     "gl": "Que insecto ten ás preciosas?",
-     "r_gl": "Unha bolboreta ten ás preciosas."
+     "palabra": "honeycomb",
+     "en": "Bees make little shapes that are all the same. What is it?",
+     "r_en": "It is a honeycomb with the same shapes.",
+     "es": "Las abejas hacen formas pequeñas todas iguales. ¿Qué es?",
+     "r_es": "Es un panal con formas iguales.",
+     "gl": "As abellas fan formas pequenas todas iguais. Que é?",
+     "r_gl": "É un panal con formas iguais."
     },
     {
      "fase": "cualidad",
@@ -14518,6 +14707,16 @@
       "es": "Mitad"
      }
     },
+    "honeycomb": {
+     "clave": "honeycomb",
+     "id": "5_6.marzo.s3.honeycomb",
+     "en": "Honeycomb",
+     "lamina": "pal_honeycomb",
+     "significado": {
+      "gl": "Panal",
+      "es": "Panal"
+     }
+    },
     "mirror": {
      "clave": "mirror",
      "id": "3_4.maio.s2.mirror",
@@ -14551,15 +14750,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Simetría»: todo xira arredor de «Butterfly» (Wings, Same, Half, Mirror e Fold). Pregúntalle: «Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.»",
-     "es": "Escena «Simetría»: todo gira alrededor de «Butterfly» (Wings, Same, Half, Mirror y Fold). Pregúntale: «Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.»",
-     "en": "Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.",
+     "gl": "Escena «Simetría»: todo xira arredor de «Honeycomb» (Wings, Same, Half, Mirror, Fold e Butterfly). Pregúntalle: «Look! Touch the honeycomb.»",
+     "es": "Escena «Simetría»: todo gira alrededor de «Honeycomb» (Wings, Same, Half, Mirror, Fold y Butterfly). Pregúntale: «Look! Touch the honeycomb.»",
+     "en": "Look! Touch the honeycomb.",
      "pezas": [
       {
-       "en": "Butterfly",
-       "gl": "Bolboreta",
-       "es": "Mariposa",
-       "lamina": "pal_butterfly"
+       "en": "Honeycomb",
+       "gl": "Panal",
+       "es": "Panal",
+       "lamina": "pal_honeycomb"
       },
       {
        "en": "Wings",
@@ -14590,6 +14789,12 @@
        "gl": "Pregar",
        "es": "Doblar",
        "lamina": "pal_fold"
+      },
+      {
+       "en": "Butterfly",
+       "gl": "Bolboreta",
+       "es": "Mariposa",
+       "lamina": "pal_butterfly"
       }
      ],
      "rutinas": {
@@ -14603,48 +14808,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Simetría» · núcleo): \"Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Simetría» · núcleo): \"Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «Simetría» · núcleo): \"Look! Touch the honeycomb.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Simetría» · núcleo): \"Look! Touch the honeycomb.\", al sentar a la mesa.",
+       "en": "Look! Touch the honeycomb.",
+       "xesto": {
+        "gl": "Mira! Toca: panal.",
+        "es": "¡Mira! Toca: panal."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Simetría» · núcleo): \"Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Simetría» · núcleo): \"Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.\", mirando por la ventana en la silla.",
        "en": "Paint half the paper, fold it, open it: a butterfly! Touch the butterfly.",
        "xesto": {
         "gl": "Pinta medio papel, dóbrao, ábreo: unha bolboreta! Toca a bolboreta.",
         "es": "Pinta medio papel, dóblalo, ábrelo: ¡una mariposa! Toca la mariposa."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Simetría» · núcleo): \"Two wings, exactly the same. Touch the wings.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Simetría» · núcleo): \"Two wings, exactly the same. Touch the wings.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Simetría» · núcleo): \"Two wings, exactly the same. Touch the wings.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Simetría» · núcleo): \"Two wings, exactly the same. Touch the wings.\", mientras ponemos la ropa.",
        "en": "Two wings, exactly the same. Touch the wings.",
        "xesto": {
         "gl": "Dúas ás, exactamente iguais. Toca as ás.",
         "es": "Dos alas, exactamente iguales. Toca las alas."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Simetría» · núcleo): \"Is this wing the same as that wing? Yes! Touch same.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Simetría» · núcleo): \"Is this wing the same as that wing? Yes! Touch same.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Simetría» · núcleo): \"Is this wing the same as that wing? Yes! Touch same.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Simetría» · núcleo): \"Is this wing the same as that wing? Yes! Touch same.\", con voz suave antes del cuento.",
        "en": "Is this wing the same as that wing? Yes! Touch same.",
        "xesto": {
         "gl": "Esta á é igual ca aquela? Si! Toca igual.",
         "es": "¿Esta ala es igual que aquella? ¡Sí! Toca igual."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Simetría» · núcleo): \"Fold it in half, press hard. Touch fold.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Simetría» · núcleo): \"Fold it in half, press hard. Touch fold.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Simetría» · núcleo): \"Fold it in half, press hard. Touch fold.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Simetría» · núcleo): \"Fold it in half, press hard. Touch fold.\", al aire libre con su gesto.",
        "en": "Fold it in half, press hard. Touch fold.",
        "xesto": {
         "gl": "Dóbrao pola metade, aperta forte. Toca dobrar.",
         "es": "Dóblalo por la mitad, aprieta fuerte. Toca doblar."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Simetría» · núcleo): \"One half, two halves. Touch half.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Simetría» · núcleo): \"One half, two halves. Touch half.\", al aire libre con su gesto.",
-       "en": "One half, two halves. Touch half.",
-       "xesto": {
-        "gl": "Unha metade, dúas metades. Toca metade.",
-        "es": "Una mitad, dos mitades. Toca mitad."
        }
       }
      }
@@ -14667,16 +14872,16 @@
        "lamina": "pal_arms"
       },
       {
-       "en": "Mirror",
-       "gl": "Espello",
-       "es": "Espejo",
-       "lamina": "pal_mirror"
-      },
-      {
        "en": "Fold",
        "gl": "Pregar",
        "es": "Doblar",
        "lamina": "pal_fold"
+      },
+      {
+       "en": "Butterfly",
+       "gl": "Bolboreta",
+       "es": "Mariposa",
+       "lamina": "pal_butterfly"
       }
      ],
      "rutinas": {
@@ -14737,15 +14942,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Simetría», para quen empeza: só «Butterfly», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Simetría», para quien empieza: solo «Butterfly», con la lámina, tocándola juntos.",
-     "en": "Butterfly",
+     "gl": "Escena «Simetría», para quen empeza: só «Honeycomb», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Simetría», para quien empieza: solo «Honeycomb», con la lámina, tocándola juntos.",
+     "en": "Honeycomb",
      "pezas": [
       {
-       "en": "Butterfly",
-       "gl": "Bolboreta",
-       "es": "Mariposa",
-       "lamina": "pal_butterfly"
+       "en": "Honeycomb",
+       "gl": "Panal",
+       "es": "Panal",
+       "lamina": "pal_honeycomb"
       },
       {
        "en": "Wings",
@@ -14756,57 +14961,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Simetría» · apoio): \"Butterfly\", mentres botas a auga.",
-       "es": "En el baño (escena «Simetría» · apoyo): \"Butterfly\", mientras echas el agua.",
-       "en": "Butterfly",
+       "gl": "No baño (escena «Simetría» · apoio): \"Honeycomb\", mentres botas a auga.",
+       "es": "En el baño (escena «Simetría» · apoyo): \"Honeycomb\", mientras echas el agua.",
+       "en": "Honeycomb",
        "xesto": {
-        "gl": "Bolboreta",
-        "es": "Mariposa"
+        "gl": "Panal",
+        "es": "Panal"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Simetría» · apoio): \"Butterfly\", ao sentar á mesa.",
-       "es": "En la comida (escena «Simetría» · apoyo): \"Butterfly\", al sentar a la mesa.",
-       "en": "Butterfly",
+       "gl": "Na comida (escena «Simetría» · apoio): \"Honeycomb\", ao sentar á mesa.",
+       "es": "En la comida (escena «Simetría» · apoyo): \"Honeycomb\", al sentar a la mesa.",
+       "en": "Honeycomb",
        "xesto": {
-        "gl": "Bolboreta",
-        "es": "Mariposa"
+        "gl": "Panal",
+        "es": "Panal"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Simetría» · apoio): \"Butterfly\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Simetría» · apoyo): \"Butterfly\", mirando por la ventana en la silla.",
-       "en": "Butterfly",
+       "gl": "No coche (escena «Simetría» · apoio): \"Honeycomb\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Simetría» · apoyo): \"Honeycomb\", mirando por la ventana en la silla.",
+       "en": "Honeycomb",
        "xesto": {
-        "gl": "Bolboreta",
-        "es": "Mariposa"
+        "gl": "Panal",
+        "es": "Panal"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Simetría» · apoio): \"Butterfly\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Simetría» · apoyo): \"Butterfly\", mientras ponemos la ropa.",
-       "en": "Butterfly",
+       "gl": "Ao vestirse (escena «Simetría» · apoio): \"Honeycomb\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Simetría» · apoyo): \"Honeycomb\", mientras ponemos la ropa.",
+       "en": "Honeycomb",
        "xesto": {
-        "gl": "Bolboreta",
-        "es": "Mariposa"
+        "gl": "Panal",
+        "es": "Panal"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Simetría» · apoio): \"Butterfly\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Simetría» · apoyo): \"Butterfly\", con voz suave antes del cuento.",
-       "en": "Butterfly",
+       "gl": "Antes de durmir (escena «Simetría» · apoio): \"Honeycomb\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Simetría» · apoyo): \"Honeycomb\", con voz suave antes del cuento.",
+       "en": "Honeycomb",
        "xesto": {
-        "gl": "Bolboreta",
-        "es": "Mariposa"
+        "gl": "Panal",
+        "es": "Panal"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Simetría» · apoio): \"Butterfly\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Simetría» · apoyo): \"Butterfly\", al aire libre con su gesto.",
-       "en": "Butterfly",
+       "gl": "No parque (escena «Simetría» · apoio): \"Honeycomb\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Simetría» · apoyo): \"Honeycomb\", al aire libre con su gesto.",
+       "en": "Honeycomb",
        "xesto": {
-        "gl": "Bolboreta",
-        "es": "Mariposa"
+        "gl": "Panal",
+        "es": "Panal"
        }
       }
      }
@@ -14829,9 +15034,9 @@
      "es": "El mapa del tesoro"
     }
    },
-   "centro": "flower",
+   "centro": "petal",
    "satelites": [
-    "petal",
+    "flower",
     "count",
     "starfish",
     "octopus",
@@ -14856,6 +15061,11 @@
     {
      "de": "leaf",
      "tipo": "partes",
+     "a": "flower"
+    },
+    {
+     "de": "petal",
+     "tipo": "con",
      "a": "flower"
     }
    ],
@@ -14981,13 +15191,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "flower",
-     "en": "What is this? It smells nice.",
-     "r_en": "It is a flower.",
-     "es": "¿Qué es esto? Huele bien.",
-     "r_es": "Es una flor.",
-     "gl": "Que é isto? Cheira ben.",
-     "r_gl": "É unha flor."
+     "palabra": "petal",
+     "en": "What do we count on a flower?",
+     "r_en": "We count the petals on the flower.",
+     "es": "¿Qué contamos en una flor?",
+     "r_es": "Contamos los pétalos de la flor.",
+     "gl": "Que contamos nunha flor?",
+     "r_gl": "Contamos os pétalos da flor."
     },
     {
      "fase": "cualidad",
@@ -15114,21 +15324,21 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Números na natureza»: todo xira arredor de «Flower» (Petal, Count, Starfish, Octopus e Leaf). Pregúntalle: «A flower in the garden. Touch the flower.»",
-     "es": "Escena «Números en la naturaleza»: todo gira alrededor de «Flower» (Petal, Count, Starfish, Octopus y Leaf). Pregúntale: «A flower in the garden. Touch the flower.»",
+     "gl": "Escena «Números na natureza»: todo xira arredor de «Petal» (Flower, Count, Starfish, Octopus e Leaf). Pregúntalle: «A flower in the garden. Touch the flower.»",
+     "es": "Escena «Números en la naturaleza»: todo gira alrededor de «Petal» (Flower, Count, Starfish, Octopus y Leaf). Pregúntale: «A flower in the garden. Touch the flower.»",
      "en": "A flower in the garden. Touch the flower.",
      "pezas": [
-      {
-       "en": "Flower",
-       "gl": "Flor",
-       "es": "Flor",
-       "lamina": "pal_flower"
-      },
       {
        "en": "Petal",
        "gl": "Pétalo",
        "es": "Pétalo",
        "lamina": "pal_petal"
+      },
+      {
+       "en": "Flower",
+       "gl": "Flor",
+       "es": "Flor",
+       "lamina": "pal_flower"
       },
       {
        "en": "Count",
@@ -15300,76 +15510,76 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Números na natureza», para quen empeza: só «Flower», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Números en la naturaleza», para quien empieza: solo «Flower», con la lámina, tocándola juntos.",
-     "en": "Flower",
+     "gl": "Escena «Números na natureza», para quen empeza: só «Petal», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Números en la naturaleza», para quien empieza: solo «Petal», con la lámina, tocándola juntos.",
+     "en": "Petal",
      "pezas": [
-      {
-       "en": "Flower",
-       "gl": "Flor",
-       "es": "Flor",
-       "lamina": "pal_flower"
-      },
       {
        "en": "Petal",
        "gl": "Pétalo",
        "es": "Pétalo",
        "lamina": "pal_petal"
+      },
+      {
+       "en": "Flower",
+       "gl": "Flor",
+       "es": "Flor",
+       "lamina": "pal_flower"
       }
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Números na natureza» · apoio): \"Flower\", mentres botas a auga.",
-       "es": "En el baño (escena «Números en la naturaleza» · apoyo): \"Flower\", mientras echas el agua.",
-       "en": "Flower",
+       "gl": "No baño (escena «Números na natureza» · apoio): \"Petal\", mentres botas a auga.",
+       "es": "En el baño (escena «Números en la naturaleza» · apoyo): \"Petal\", mientras echas el agua.",
+       "en": "Petal",
        "xesto": {
-        "gl": "Flor",
-        "es": "Flor"
+        "gl": "Pétalo",
+        "es": "Pétalo"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Números na natureza» · apoio): \"Flower\", ao sentar á mesa.",
-       "es": "En la comida (escena «Números en la naturaleza» · apoyo): \"Flower\", al sentar a la mesa.",
-       "en": "Flower",
+       "gl": "Na comida (escena «Números na natureza» · apoio): \"Petal\", ao sentar á mesa.",
+       "es": "En la comida (escena «Números en la naturaleza» · apoyo): \"Petal\", al sentar a la mesa.",
+       "en": "Petal",
        "xesto": {
-        "gl": "Flor",
-        "es": "Flor"
+        "gl": "Pétalo",
+        "es": "Pétalo"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Números na natureza» · apoio): \"Flower\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Números en la naturaleza» · apoyo): \"Flower\", mirando por la ventana en la silla.",
-       "en": "Flower",
+       "gl": "No coche (escena «Números na natureza» · apoio): \"Petal\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Números en la naturaleza» · apoyo): \"Petal\", mirando por la ventana en la silla.",
+       "en": "Petal",
        "xesto": {
-        "gl": "Flor",
-        "es": "Flor"
+        "gl": "Pétalo",
+        "es": "Pétalo"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Números na natureza» · apoio): \"Flower\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Números en la naturaleza» · apoyo): \"Flower\", mientras ponemos la ropa.",
-       "en": "Flower",
+       "gl": "Ao vestirse (escena «Números na natureza» · apoio): \"Petal\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Números en la naturaleza» · apoyo): \"Petal\", mientras ponemos la ropa.",
+       "en": "Petal",
        "xesto": {
-        "gl": "Flor",
-        "es": "Flor"
+        "gl": "Pétalo",
+        "es": "Pétalo"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Números na natureza» · apoio): \"Flower\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Números en la naturaleza» · apoyo): \"Flower\", con voz suave antes del cuento.",
-       "en": "Flower",
+       "gl": "Antes de durmir (escena «Números na natureza» · apoio): \"Petal\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Números en la naturaleza» · apoyo): \"Petal\", con voz suave antes del cuento.",
+       "en": "Petal",
        "xesto": {
-        "gl": "Flor",
-        "es": "Flor"
+        "gl": "Pétalo",
+        "es": "Pétalo"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Números na natureza» · apoio): \"Flower\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Números en la naturaleza» · apoyo): \"Flower\", al aire libre con su gesto.",
-       "en": "Flower",
+       "gl": "No parque (escena «Números na natureza» · apoio): \"Petal\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Números en la naturaleza» · apoyo): \"Petal\", al aire libre con su gesto.",
+       "en": "Petal",
        "xesto": {
-        "gl": "Flor",
-        "es": "Flor"
+        "gl": "Pétalo",
+        "es": "Pétalo"
        }
       }
      }
@@ -16519,9 +16729,9 @@
      "es": "La maleta que pesa"
     }
    },
-   "centro": "sea",
+   "centro": "seaweed",
    "satelites": [
-    "seaweed",
+    "sea",
     "octopus",
     "crab",
     "mussel",
@@ -16547,6 +16757,11 @@
      "de": "mussel",
      "tipo": "lugar",
      "a": "rock"
+    },
+    {
+     "de": "seaweed",
+     "tipo": "con",
+     "a": "sea"
     }
    ],
    "repasa": [
@@ -16671,13 +16886,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "sea",
-     "en": "Where do fish and octopus live?",
-     "r_en": "They live in the sea.",
-     "es": "¿Dónde viven los peces y el pulpo?",
-     "r_es": "Viven en el mar.",
-     "gl": "Onde viven os peixes e o polbo?",
-     "r_gl": "Viven no mar."
+     "palabra": "seaweed",
+     "en": "What green plant grows at the bottom of the ría?",
+     "r_en": "Seaweed grows at the bottom of the ría.",
+     "es": "¿Qué planta verde crece en el fondo de la ría?",
+     "r_es": "Las algas crecen en el fondo de la ría.",
+     "gl": "Que planta verde medra no fondo da ría?",
+     "r_gl": "As algas medran no fondo da ría."
     },
     {
      "fase": "cualidad",
@@ -16804,21 +17019,21 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Os fondos da ría»: todo xira arredor de «Sea» (Seaweed, Octopus, Crab, Mussel e Rock). Pregúntalle: «Down to the bottom of the sea. Touch the sea.»",
-     "es": "Escena «Los fondos de la ría»: todo gira alrededor de «Sea» (Seaweed, Octopus, Crab, Mussel y Rock). Pregúntale: «Down to the bottom of the sea. Touch the sea.»",
+     "gl": "Escena «Os fondos da ría»: todo xira arredor de «Seaweed» (Sea, Octopus, Crab, Mussel e Rock). Pregúntalle: «Down to the bottom of the sea. Touch the sea.»",
+     "es": "Escena «Los fondos de la ría»: todo gira alrededor de «Seaweed» (Sea, Octopus, Crab, Mussel y Rock). Pregúntale: «Down to the bottom of the sea. Touch the sea.»",
      "en": "Down to the bottom of the sea. Touch the sea.",
      "pezas": [
-      {
-       "en": "Sea",
-       "gl": "Mar",
-       "es": "Mar",
-       "lamina": "pal_sea"
-      },
       {
        "en": "Seaweed",
        "gl": "Algas",
        "es": "Algas",
        "lamina": "pal_seaweed"
+      },
+      {
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar",
+       "lamina": "pal_sea"
       },
       {
        "en": "Octopus",
@@ -16990,76 +17205,76 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Os fondos da ría», para quen empeza: só «Sea», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Los fondos de la ría», para quien empieza: solo «Sea», con la lámina, tocándola juntos.",
-     "en": "Sea",
+     "gl": "Escena «Os fondos da ría», para quen empeza: só «Seaweed», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Los fondos de la ría», para quien empieza: solo «Seaweed», con la lámina, tocándola juntos.",
+     "en": "Seaweed",
      "pezas": [
-      {
-       "en": "Sea",
-       "gl": "Mar",
-       "es": "Mar",
-       "lamina": "pal_sea"
-      },
       {
        "en": "Seaweed",
        "gl": "Algas",
        "es": "Algas",
        "lamina": "pal_seaweed"
+      },
+      {
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar",
+       "lamina": "pal_sea"
       }
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Os fondos da ría» · apoio): \"Sea\", mentres botas a auga.",
-       "es": "En el baño (escena «Los fondos de la ría» · apoyo): \"Sea\", mientras echas el agua.",
-       "en": "Sea",
+       "gl": "No baño (escena «Os fondos da ría» · apoio): \"Seaweed\", mentres botas a auga.",
+       "es": "En el baño (escena «Los fondos de la ría» · apoyo): \"Seaweed\", mientras echas el agua.",
+       "en": "Seaweed",
        "xesto": {
-        "gl": "Mar",
-        "es": "Mar"
+        "gl": "Algas",
+        "es": "Algas"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Os fondos da ría» · apoio): \"Sea\", ao sentar á mesa.",
-       "es": "En la comida (escena «Los fondos de la ría» · apoyo): \"Sea\", al sentar a la mesa.",
-       "en": "Sea",
+       "gl": "Na comida (escena «Os fondos da ría» · apoio): \"Seaweed\", ao sentar á mesa.",
+       "es": "En la comida (escena «Los fondos de la ría» · apoyo): \"Seaweed\", al sentar a la mesa.",
+       "en": "Seaweed",
        "xesto": {
-        "gl": "Mar",
-        "es": "Mar"
+        "gl": "Algas",
+        "es": "Algas"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Os fondos da ría» · apoio): \"Sea\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Los fondos de la ría» · apoyo): \"Sea\", mirando por la ventana en la silla.",
-       "en": "Sea",
+       "gl": "No coche (escena «Os fondos da ría» · apoio): \"Seaweed\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Los fondos de la ría» · apoyo): \"Seaweed\", mirando por la ventana en la silla.",
+       "en": "Seaweed",
        "xesto": {
-        "gl": "Mar",
-        "es": "Mar"
+        "gl": "Algas",
+        "es": "Algas"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Os fondos da ría» · apoio): \"Sea\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Los fondos de la ría» · apoyo): \"Sea\", mientras ponemos la ropa.",
-       "en": "Sea",
+       "gl": "Ao vestirse (escena «Os fondos da ría» · apoio): \"Seaweed\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Los fondos de la ría» · apoyo): \"Seaweed\", mientras ponemos la ropa.",
+       "en": "Seaweed",
        "xesto": {
-        "gl": "Mar",
-        "es": "Mar"
+        "gl": "Algas",
+        "es": "Algas"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Os fondos da ría» · apoio): \"Sea\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Los fondos de la ría» · apoyo): \"Sea\", con voz suave antes del cuento.",
-       "en": "Sea",
+       "gl": "Antes de durmir (escena «Os fondos da ría» · apoio): \"Seaweed\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Los fondos de la ría» · apoyo): \"Seaweed\", con voz suave antes del cuento.",
+       "en": "Seaweed",
        "xesto": {
-        "gl": "Mar",
-        "es": "Mar"
+        "gl": "Algas",
+        "es": "Algas"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Os fondos da ría» · apoio): \"Sea\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Los fondos de la ría» · apoyo): \"Sea\", al aire libre con su gesto.",
-       "en": "Sea",
+       "gl": "No parque (escena «Os fondos da ría» · apoio): \"Seaweed\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Los fondos de la ría» · apoyo): \"Seaweed\", al aire libre con su gesto.",
+       "en": "Seaweed",
        "xesto": {
-        "gl": "Mar",
-        "es": "Mar"
+        "gl": "Algas",
+        "es": "Algas"
        }
       }
      }
@@ -20495,13 +20710,14 @@
      "es": "La flauta del tren"
     }
    },
-   "centro": "cat",
+   "centro": "binoculars",
    "satelites": [
     "tube",
     "long",
     "short",
     "high",
-    "low"
+    "low",
+    "cat"
    ],
    "conexiones": [
     {
@@ -20528,6 +20744,11 @@
      "de": "tube",
      "tipo": "tamano",
      "a": "long"
+    },
+    {
+     "de": "binoculars",
+     "tipo": "con",
+     "a": "cat"
     }
    ],
    "repasa": [
@@ -20535,6 +20756,21 @@
     "whistle"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the binoculars.",
+     "es": "¡Mira! Toca: prismáticos.",
+     "gl": "Mira! Toca: prismáticos.",
+     "palabras": [
+      "binoculars"
+     ],
+     "respuesta": "binoculars",
+     "opciones": [
+      "binoculars",
+      "tube",
+      "long"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Lúa the cat has been with us for five years! Touch the cat.",
@@ -20545,9 +20781,9 @@
      ],
      "respuesta": "cat",
      "opciones": [
-      "cat",
       "tube",
-      "long"
+      "long",
+      "cat"
      ]
     },
     {
@@ -20560,9 +20796,9 @@
      ],
      "respuesta": "tube",
      "opciones": [
-      "long",
-      "short",
-      "tube"
+      "high",
+      "tube",
+      "short"
      ]
     },
     {
@@ -20577,9 +20813,9 @@
      ],
      "respuesta": "long",
      "opciones": [
-      "high",
       "long",
-      "short"
+      "high",
+      "low"
      ]
     },
     {
@@ -20594,9 +20830,9 @@
      ],
      "respuesta": "short",
      "opciones": [
-      "short",
-      "high",
-      "low"
+      "low",
+      "cat",
+      "short"
      ]
     },
     {
@@ -20611,9 +20847,9 @@
      ],
      "respuesta": "low",
      "opciones": [
-      "high",
       "train",
-      "low"
+      "low",
+      "cat"
      ]
     },
     {
@@ -20626,9 +20862,9 @@
      ],
      "respuesta": "high",
      "opciones": [
-      "whistle",
       "high",
-      "train"
+      "train",
+      "whistle"
      ]
     },
     {
@@ -20656,13 +20892,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "cat",
-     "en": "Who is five years old with you? Who is our friend?",
-     "r_en": "Lúa the cat! She is our friend.",
-     "es": "¿Quién cumple cinco años contigo? ¿Quién es nuestra amiga?",
-     "r_es": "¡Lúa, la gata! Es nuestra amiga.",
-     "gl": "Quen fai cinco anos contigo? Quen é a nosa amiga?",
-     "r_gl": "Lúa, a gata! É a nosa amiga."
+     "palabra": "binoculars",
+     "en": "Two long tubes help Lúa see far away. What are they?",
+     "r_en": "They are binoculars to see far away.",
+     "es": "Dos tubos largos ayudan a Lúa a ver lejos. ¿Qué son?",
+     "r_es": "Son prismáticos para ver lejos.",
+     "gl": "Dous tubos longos axudan a Lúa a ver lonxe. Que son?",
+     "r_gl": "Son prismáticos para ver lonxe."
     },
     {
      "fase": "cualidad",
@@ -20706,6 +20942,16 @@
     }
    ],
    "palabras": {
+    "binoculars": {
+     "clave": "binoculars",
+     "id": "4_5.abril.s1.binoculars",
+     "en": "Binoculars",
+     "lamina": "pal_binoculars",
+     "significado": {
+      "gl": "Prismáticos",
+      "es": "Prismáticos"
+     }
+    },
     "cat": {
      "clave": "cat",
      "id": "3_4.febreiro.s1.cat",
@@ -20789,15 +21035,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Cinco anos con Lúa»: todo xira arredor de «Cat» (Tube, Long, Short, High e Low). Pregúntalle: «Lúa the cat has been with us for five years! Touch the cat.»",
-     "es": "Escena «Cinco años con Lúa»: todo gira alrededor de «Cat» (Tube, Long, Short, High y Low). Pregúntale: «Lúa the cat has been with us for five years! Touch the cat.»",
-     "en": "Lúa the cat has been with us for five years! Touch the cat.",
+     "gl": "Escena «Cinco anos con Lúa»: todo xira arredor de «Binoculars» (Tube, Long, Short, High, Low e Cat). Pregúntalle: «Look! Touch the binoculars.»",
+     "es": "Escena «Cinco años con Lúa»: todo gira alrededor de «Binoculars» (Tube, Long, Short, High, Low y Cat). Pregúntale: «Look! Touch the binoculars.»",
+     "en": "Look! Touch the binoculars.",
      "pezas": [
       {
-       "en": "Cat",
-       "gl": "Gato",
-       "es": "Gato",
-       "lamina": "pal_cat"
+       "en": "Binoculars",
+       "gl": "Prismáticos",
+       "es": "Prismáticos",
+       "lamina": "pal_binoculars"
       },
       {
        "en": "Tube",
@@ -20828,6 +21074,12 @@
        "gl": "Grave",
        "es": "Grave",
        "lamina": "pal_low"
+      },
+      {
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato",
+       "lamina": "pal_cat"
       }
      ],
      "rutinas": {
@@ -20841,48 +21093,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Cinco anos con Lúa» · núcleo): \"Lúa the cat has been with us for five years! Touch the cat.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Cinco años con Lúa» · núcleo): \"Lúa the cat has been with us for five years! Touch the cat.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «Cinco anos con Lúa» · núcleo): \"Look! Touch the binoculars.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Cinco años con Lúa» · núcleo): \"Look! Touch the binoculars.\", al sentar a la mesa.",
+       "en": "Look! Touch the binoculars.",
+       "xesto": {
+        "gl": "Mira! Toca: prismáticos.",
+        "es": "¡Mira! Toca: prismáticos."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Cinco anos con Lúa» · núcleo): \"Lúa the cat has been with us for five years! Touch the cat.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Cinco años con Lúa» · núcleo): \"Lúa the cat has been with us for five years! Touch the cat.\", mirando por la ventana en la silla.",
        "en": "Lúa the cat has been with us for five years! Touch the cat.",
        "xesto": {
         "gl": "Lúa a gata leva cinco anos connosco! Toca a gata.",
         "es": "¡Lúa la gata lleva cinco años con nosotros! Toca la gata."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Cinco anos con Lúa» · núcleo): \"Blow across a tube: hooo. Touch the tube.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Cinco años con Lúa» · núcleo): \"Blow across a tube: hooo. Touch the tube.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Cinco anos con Lúa» · núcleo): \"Blow across a tube: hooo. Touch the tube.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Cinco años con Lúa» · núcleo): \"Blow across a tube: hooo. Touch the tube.\", mientras ponemos la ropa.",
        "en": "Blow across a tube: hooo. Touch the tube.",
        "xesto": {
         "gl": "Sopra por riba dun tubo: xuuu. Toca o tubo.",
         "es": "Sopla por encima de un tubo: juuu. Toca el tubo."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Cinco anos con Lúa» · núcleo): \"A long tube sounds low. Touch long.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Cinco años con Lúa» · núcleo): \"A long tube sounds low. Touch long.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Cinco anos con Lúa» · núcleo): \"A long tube sounds low. Touch long.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Cinco años con Lúa» · núcleo): \"A long tube sounds low. Touch long.\", con voz suave antes del cuento.",
        "en": "A long tube sounds low. Touch long.",
        "xesto": {
         "gl": "Un tubo longo soa grave. Toca longo.",
         "es": "Un tubo largo suena grave. Toca largo."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Cinco anos con Lúa» · núcleo): \"A short tube sounds high. Touch short.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Cinco años con Lúa» · núcleo): \"A short tube sounds high. Touch short.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Cinco anos con Lúa» · núcleo): \"A short tube sounds high. Touch short.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Cinco años con Lúa» · núcleo): \"A short tube sounds high. Touch short.\", al aire libre con su gesto.",
        "en": "A short tube sounds high. Touch short.",
        "xesto": {
         "gl": "Un tubo curto soa agudo. Toca curto.",
         "es": "Un tubo corto suena agudo. Toca corto."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Cinco anos con Lúa» · núcleo): \"Woo-woo! The train whistle is low. Touch low.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Cinco años con Lúa» · núcleo): \"Woo-woo! The train whistle is low. Touch low.\", al aire libre con su gesto.",
-       "en": "Woo-woo! The train whistle is low. Touch low.",
-       "xesto": {
-        "gl": "Uuu-uuu! O asubío do tren é grave. Toca grave.",
-        "es": "¡Uuu-uuu! El silbato del tren es grave. Toca grave."
        }
       }
      }
@@ -20905,16 +21157,16 @@
        "lamina": "pal_whistle"
       },
       {
-       "en": "High",
-       "gl": "Agudo, aguda",
-       "es": "Agudo, aguda",
-       "lamina": "pal_high"
-      },
-      {
        "en": "Low",
        "gl": "Grave",
        "es": "Grave",
        "lamina": "pal_low"
+      },
+      {
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato",
+       "lamina": "pal_cat"
       }
      ],
      "rutinas": {
@@ -20975,15 +21227,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Cinco anos con Lúa», para quen empeza: só «Cat», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Cinco años con Lúa», para quien empieza: solo «Cat», con la lámina, tocándola juntos.",
-     "en": "Cat",
+     "gl": "Escena «Cinco anos con Lúa», para quen empeza: só «Binoculars», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Cinco años con Lúa», para quien empieza: solo «Binoculars», con la lámina, tocándola juntos.",
+     "en": "Binoculars",
      "pezas": [
       {
-       "en": "Cat",
-       "gl": "Gato",
-       "es": "Gato",
-       "lamina": "pal_cat"
+       "en": "Binoculars",
+       "gl": "Prismáticos",
+       "es": "Prismáticos",
+       "lamina": "pal_binoculars"
       },
       {
        "en": "Tube",
@@ -20994,57 +21246,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Cinco anos con Lúa» · apoio): \"Cat\", mentres botas a auga.",
-       "es": "En el baño (escena «Cinco años con Lúa» · apoyo): \"Cat\", mientras echas el agua.",
-       "en": "Cat",
+       "gl": "No baño (escena «Cinco anos con Lúa» · apoio): \"Binoculars\", mentres botas a auga.",
+       "es": "En el baño (escena «Cinco años con Lúa» · apoyo): \"Binoculars\", mientras echas el agua.",
+       "en": "Binoculars",
        "xesto": {
-        "gl": "Gato",
-        "es": "Gato"
+        "gl": "Prismáticos",
+        "es": "Prismáticos"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Cinco anos con Lúa» · apoio): \"Cat\", ao sentar á mesa.",
-       "es": "En la comida (escena «Cinco años con Lúa» · apoyo): \"Cat\", al sentar a la mesa.",
-       "en": "Cat",
+       "gl": "Na comida (escena «Cinco anos con Lúa» · apoio): \"Binoculars\", ao sentar á mesa.",
+       "es": "En la comida (escena «Cinco años con Lúa» · apoyo): \"Binoculars\", al sentar a la mesa.",
+       "en": "Binoculars",
        "xesto": {
-        "gl": "Gato",
-        "es": "Gato"
+        "gl": "Prismáticos",
+        "es": "Prismáticos"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Cinco anos con Lúa» · apoio): \"Cat\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Cinco años con Lúa» · apoyo): \"Cat\", mirando por la ventana en la silla.",
-       "en": "Cat",
+       "gl": "No coche (escena «Cinco anos con Lúa» · apoio): \"Binoculars\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Cinco años con Lúa» · apoyo): \"Binoculars\", mirando por la ventana en la silla.",
+       "en": "Binoculars",
        "xesto": {
-        "gl": "Gato",
-        "es": "Gato"
+        "gl": "Prismáticos",
+        "es": "Prismáticos"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Cinco anos con Lúa» · apoio): \"Cat\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Cinco años con Lúa» · apoyo): \"Cat\", mientras ponemos la ropa.",
-       "en": "Cat",
+       "gl": "Ao vestirse (escena «Cinco anos con Lúa» · apoio): \"Binoculars\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Cinco años con Lúa» · apoyo): \"Binoculars\", mientras ponemos la ropa.",
+       "en": "Binoculars",
        "xesto": {
-        "gl": "Gato",
-        "es": "Gato"
+        "gl": "Prismáticos",
+        "es": "Prismáticos"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Cinco anos con Lúa» · apoio): \"Cat\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Cinco años con Lúa» · apoyo): \"Cat\", con voz suave antes del cuento.",
-       "en": "Cat",
+       "gl": "Antes de durmir (escena «Cinco anos con Lúa» · apoio): \"Binoculars\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Cinco años con Lúa» · apoyo): \"Binoculars\", con voz suave antes del cuento.",
+       "en": "Binoculars",
        "xesto": {
-        "gl": "Gato",
-        "es": "Gato"
+        "gl": "Prismáticos",
+        "es": "Prismáticos"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Cinco anos con Lúa» · apoio): \"Cat\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Cinco años con Lúa» · apoyo): \"Cat\", al aire libre con su gesto.",
-       "en": "Cat",
+       "gl": "No parque (escena «Cinco anos con Lúa» · apoio): \"Binoculars\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Cinco años con Lúa» · apoyo): \"Binoculars\", al aire libre con su gesto.",
+       "en": "Binoculars",
        "xesto": {
-        "gl": "Gato",
-        "es": "Gato"
+        "gl": "Prismáticos",
+        "es": "Prismáticos"
        }
       }
      }
@@ -21067,13 +21319,14 @@
      "es": "La flauta del tren"
     }
    },
-   "centro": "school",
+   "centro": "milestone",
    "satelites": [
     "backpack",
     "pencil",
     "write",
     "read",
-    "teacher"
+    "teacher",
+    "school"
    ],
    "conexiones": [
     {
@@ -21095,6 +21348,11 @@
      "de": "read",
      "tipo": "tipo",
      "a": "write"
+    },
+    {
+     "de": "milestone",
+     "tipo": "con",
+     "a": "school"
     }
    ],
    "repasa": [
@@ -21102,6 +21360,21 @@
     "friend"
    ],
    "cadena": [
+    {
+     "tipo": "toca",
+     "en": "Look! Touch the milestone.",
+     "es": "¡Mira! Toca: hito.",
+     "gl": "Mira! Toca: fito.",
+     "palabras": [
+      "milestone"
+     ],
+     "respuesta": "milestone",
+     "opciones": [
+      "milestone",
+      "backpack",
+      "pencil"
+     ]
+    },
     {
      "tipo": "toca",
      "en": "Soon, a new school! Touch the school.",
@@ -21112,9 +21385,9 @@
      ],
      "respuesta": "school",
      "opciones": [
-      "school",
       "backpack",
-      "pencil"
+      "pencil",
+      "school"
      ]
     },
     {
@@ -21127,9 +21400,9 @@
      ],
      "respuesta": "backpack",
      "opciones": [
-      "pencil",
-      "write",
-      "backpack"
+      "read",
+      "backpack",
+      "write"
      ]
     },
     {
@@ -21144,9 +21417,9 @@
      ],
      "respuesta": "pencil",
      "opciones": [
-      "read",
       "pencil",
-      "write"
+      "read",
+      "teacher"
      ]
     },
     {
@@ -21159,9 +21432,9 @@
      ],
      "respuesta": "write",
      "opciones": [
-      "write",
-      "read",
-      "teacher"
+      "teacher",
+      "school",
+      "write"
      ]
     },
     {
@@ -21175,9 +21448,9 @@
      ],
      "respuesta": "read",
      "opciones": [
-      "teacher",
       "book",
-      "read"
+      "read",
+      "school"
      ]
     },
     {
@@ -21191,9 +21464,9 @@
      ],
      "respuesta": "teacher",
      "opciones": [
-      "friend",
       "teacher",
-      "book"
+      "book",
+      "friend"
      ]
     },
     {
@@ -21220,13 +21493,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "school",
-     "en": "Where will you go in September?",
-     "r_en": "I will go to the big school.",
-     "es": "¿A dónde irás en septiembre?",
-     "r_es": "Iré al cole de mayores.",
-     "gl": "Onde irás en setembro?",
-     "r_gl": "Irei ao cole de maiores."
+     "palabra": "milestone",
+     "en": "Going to Primary is a big step. What do we call it?",
+     "r_en": "It is a big milestone for me.",
+     "es": "Ir a Primaria es un gran paso. ¿Cómo lo llamamos?",
+     "r_es": "Es un gran hito para mí.",
+     "gl": "Ir a Primaria é un gran paso. Como o chamamos?",
+     "r_gl": "É un gran fito para min."
     },
     {
      "fase": "cualidad",
@@ -21300,6 +21573,16 @@
       "es": "Amigo, amiga"
      }
     },
+    "milestone": {
+     "clave": "milestone",
+     "id": "5_6.xuno.s1.milestone",
+     "en": "Milestone",
+     "lamina": "pal_milestone",
+     "significado": {
+      "gl": "Fito",
+      "es": "Hito"
+     }
+    },
     "pencil": {
      "clave": "pencil",
      "id": "3_4.marzo.s1.pencil",
@@ -21353,15 +21636,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Preparados para Primaria»: todo xira arredor de «School» (Backpack, Pencil, Write, Read e Teacher). Pregúntalle: «Soon, a new school! Touch the school.»",
-     "es": "Escena «Listos para Primaria»: todo gira alrededor de «School» (Backpack, Pencil, Write, Read y Teacher). Pregúntale: «Soon, a new school! Touch the school.»",
-     "en": "Soon, a new school! Touch the school.",
+     "gl": "Escena «Preparados para Primaria»: todo xira arredor de «Milestone» (Backpack, Pencil, Write, Read, Teacher e School). Pregúntalle: «Look! Touch the milestone.»",
+     "es": "Escena «Listos para Primaria»: todo gira alrededor de «Milestone» (Backpack, Pencil, Write, Read, Teacher y School). Pregúntale: «Look! Touch the milestone.»",
+     "en": "Look! Touch the milestone.",
      "pezas": [
       {
-       "en": "School",
-       "gl": "Escola",
-       "es": "Escuela",
-       "lamina": "pal_school"
+       "en": "Milestone",
+       "gl": "Fito",
+       "es": "Hito",
+       "lamina": "pal_milestone"
       },
       {
        "en": "Backpack",
@@ -21392,6 +21675,12 @@
        "gl": "Mestra, mestre",
        "es": "Maestra, maestro",
        "lamina": "pal_teacher"
+      },
+      {
+       "en": "School",
+       "gl": "Escola",
+       "es": "Escuela",
+       "lamina": "pal_school"
       }
      ],
      "rutinas": {
@@ -21405,48 +21694,48 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Preparados para Primaria» · núcleo): \"Soon, a new school! Touch the school.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Listos para Primaria» · núcleo): \"Soon, a new school! Touch the school.\", al sentar a la mesa.",
+       "gl": "Na comida (escena «Preparados para Primaria» · núcleo): \"Look! Touch the milestone.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Listos para Primaria» · núcleo): \"Look! Touch the milestone.\", al sentar a la mesa.",
+       "en": "Look! Touch the milestone.",
+       "xesto": {
+        "gl": "Mira! Toca: fito.",
+        "es": "¡Mira! Toca: hito."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Preparados para Primaria» · núcleo): \"Soon, a new school! Touch the school.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Listos para Primaria» · núcleo): \"Soon, a new school! Touch the school.\", mirando por la ventana en la silla.",
        "en": "Soon, a new school! Touch the school.",
        "xesto": {
         "gl": "Pronto, un cole novo! Toca o cole.",
         "es": "¡Pronto, un cole nuevo! Toca el cole."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Preparados para Primaria» · núcleo): \"Pack your backpack. Touch the backpack.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Listos para Primaria» · núcleo): \"Pack your backpack. Touch the backpack.\", mirando por la ventana en la silla.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Preparados para Primaria» · núcleo): \"Pack your backpack. Touch the backpack.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Listos para Primaria» · núcleo): \"Pack your backpack. Touch the backpack.\", mientras ponemos la ropa.",
        "en": "Pack your backpack. Touch the backpack.",
        "xesto": {
         "gl": "Prepara a mochila. Toca a mochila.",
         "es": "Prepara la mochila. Toca la mochila."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Preparados para Primaria» · núcleo): \"A pencil in the backpack, ready to write. Touch the pencil.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Listos para Primaria» · núcleo): \"A pencil in the backpack, ready to write. Touch the pencil.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Preparados para Primaria» · núcleo): \"A pencil in the backpack, ready to write. Touch the pencil.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Listos para Primaria» · núcleo): \"A pencil in the backpack, ready to write. Touch the pencil.\", con voz suave antes del cuento.",
        "en": "A pencil in the backpack, ready to write. Touch the pencil.",
        "xesto": {
         "gl": "Un lapis na mochila, listo para escribir. Toca o lapis.",
         "es": "Un lápiz en la mochila, listo para escribir. Toca el lápiz."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Preparados para Primaria» · núcleo): \"Write your name. Touch write.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Listos para Primaria» · núcleo): \"Write your name. Touch write.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Preparados para Primaria» · núcleo): \"Write your name. Touch write.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Listos para Primaria» · núcleo): \"Write your name. Touch write.\", al aire libre con su gesto.",
        "en": "Write your name. Touch write.",
        "xesto": {
         "gl": "Escribe o teu nome. Toca escribir.",
         "es": "Escribe tu nombre. Toca escribir."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Preparados para Primaria» · núcleo): \"We will read a book. Touch read.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Listos para Primaria» · núcleo): \"We will read a book. Touch read.\", al aire libre con su gesto.",
-       "en": "We will read a book. Touch read.",
-       "xesto": {
-        "gl": "Imos ler un libro. Toca ler.",
-        "es": "Vamos a leer un libro. Toca leer."
        }
       }
      }
@@ -21469,16 +21758,16 @@
        "lamina": "pal_friend"
       },
       {
-       "en": "Read",
-       "gl": "Ler",
-       "es": "Leer",
-       "lamina": "pal_read"
-      },
-      {
        "en": "Teacher",
        "gl": "Mestra, mestre",
        "es": "Maestra, maestro",
        "lamina": "pal_teacher"
+      },
+      {
+       "en": "School",
+       "gl": "Escola",
+       "es": "Escuela",
+       "lamina": "pal_school"
       }
      ],
      "rutinas": {
@@ -21539,15 +21828,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Preparados para Primaria», para quen empeza: só «School», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Listos para Primaria», para quien empieza: solo «School», con la lámina, tocándola juntos.",
-     "en": "School",
+     "gl": "Escena «Preparados para Primaria», para quen empeza: só «Milestone», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Listos para Primaria», para quien empieza: solo «Milestone», con la lámina, tocándola juntos.",
+     "en": "Milestone",
      "pezas": [
       {
-       "en": "School",
-       "gl": "Escola",
-       "es": "Escuela",
-       "lamina": "pal_school"
+       "en": "Milestone",
+       "gl": "Fito",
+       "es": "Hito",
+       "lamina": "pal_milestone"
       },
       {
        "en": "Backpack",
@@ -21558,57 +21847,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Preparados para Primaria» · apoio): \"School\", mentres botas a auga.",
-       "es": "En el baño (escena «Listos para Primaria» · apoyo): \"School\", mientras echas el agua.",
-       "en": "School",
+       "gl": "No baño (escena «Preparados para Primaria» · apoio): \"Milestone\", mentres botas a auga.",
+       "es": "En el baño (escena «Listos para Primaria» · apoyo): \"Milestone\", mientras echas el agua.",
+       "en": "Milestone",
        "xesto": {
-        "gl": "Escola",
-        "es": "Escuela"
+        "gl": "Fito",
+        "es": "Hito"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Preparados para Primaria» · apoio): \"School\", ao sentar á mesa.",
-       "es": "En la comida (escena «Listos para Primaria» · apoyo): \"School\", al sentar a la mesa.",
-       "en": "School",
+       "gl": "Na comida (escena «Preparados para Primaria» · apoio): \"Milestone\", ao sentar á mesa.",
+       "es": "En la comida (escena «Listos para Primaria» · apoyo): \"Milestone\", al sentar a la mesa.",
+       "en": "Milestone",
        "xesto": {
-        "gl": "Escola",
-        "es": "Escuela"
+        "gl": "Fito",
+        "es": "Hito"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Preparados para Primaria» · apoio): \"School\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Listos para Primaria» · apoyo): \"School\", mirando por la ventana en la silla.",
-       "en": "School",
+       "gl": "No coche (escena «Preparados para Primaria» · apoio): \"Milestone\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Listos para Primaria» · apoyo): \"Milestone\", mirando por la ventana en la silla.",
+       "en": "Milestone",
        "xesto": {
-        "gl": "Escola",
-        "es": "Escuela"
+        "gl": "Fito",
+        "es": "Hito"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Preparados para Primaria» · apoio): \"School\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Listos para Primaria» · apoyo): \"School\", mientras ponemos la ropa.",
-       "en": "School",
+       "gl": "Ao vestirse (escena «Preparados para Primaria» · apoio): \"Milestone\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Listos para Primaria» · apoyo): \"Milestone\", mientras ponemos la ropa.",
+       "en": "Milestone",
        "xesto": {
-        "gl": "Escola",
-        "es": "Escuela"
+        "gl": "Fito",
+        "es": "Hito"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Preparados para Primaria» · apoio): \"School\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Listos para Primaria» · apoyo): \"School\", con voz suave antes del cuento.",
-       "en": "School",
+       "gl": "Antes de durmir (escena «Preparados para Primaria» · apoio): \"Milestone\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Listos para Primaria» · apoyo): \"Milestone\", con voz suave antes del cuento.",
+       "en": "Milestone",
        "xesto": {
-        "gl": "Escola",
-        "es": "Escuela"
+        "gl": "Fito",
+        "es": "Hito"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Preparados para Primaria» · apoio): \"School\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Listos para Primaria» · apoyo): \"School\", al aire libre con su gesto.",
-       "en": "School",
+       "gl": "No parque (escena «Preparados para Primaria» · apoio): \"Milestone\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Listos para Primaria» · apoyo): \"Milestone\", al aire libre con su gesto.",
+       "en": "Milestone",
        "xesto": {
-        "gl": "Escola",
-        "es": "Escuela"
+        "gl": "Fito",
+        "es": "Hito"
        }
       }
      }
@@ -22197,11 +22486,11 @@
      "es": "La flauta del tren"
     }
    },
-   "centro": "summer",
+   "centro": "suitcase",
    "satelites": [
     "beach",
     "holiday",
-    "suitcase",
+    "summer",
     "train",
     "sun"
    ],
@@ -22230,6 +22519,11 @@
      "de": "beach",
      "tipo": "lugar",
      "a": "summer"
+    },
+    {
+     "de": "suitcase",
+     "tipo": "con",
+     "a": "summer"
     }
    ],
    "repasa": [
@@ -22248,8 +22542,8 @@
      "respuesta": "summer",
      "opciones": [
       "summer",
-      "beach",
-      "holiday"
+      "suitcase",
+      "beach"
      ]
     },
     {
@@ -22263,7 +22557,7 @@
      "respuesta": "holiday",
      "opciones": [
       "beach",
-      "suitcase",
+      "summer",
       "holiday"
      ]
     },
@@ -22280,7 +22574,7 @@
      "opciones": [
       "train",
       "suitcase",
-      "holiday"
+      "summer"
      ]
     },
     {
@@ -22294,7 +22588,7 @@
      "respuesta": "train",
      "opciones": [
       "train",
-      "suitcase",
+      "summer",
       "sun"
      ]
     },
@@ -22353,13 +22647,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "summer",
-     "en": "What season is it now?",
-     "r_en": "It is summer.",
-     "es": "¿Qué estación es ahora?",
-     "r_es": "Es verano.",
-     "gl": "Que estación é agora?",
-     "r_gl": "É verán."
+     "palabra": "suitcase",
+     "en": "What do we pack for the summer holiday?",
+     "r_en": "We pack a suitcase for the holiday.",
+     "es": "¿Qué preparamos para las vacaciones de verano?",
+     "r_es": "Preparamos la maleta para las vacaciones.",
+     "gl": "Que preparamos para as vacacións de verán?",
+     "r_gl": "Preparamos a maleta para as vacacións."
     },
     {
      "fase": "cualidad",
@@ -22506,15 +22800,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Ola, verán!»: todo xira arredor de «Summer» (Beach, Holiday, Suitcase, Train e Sun). Pregúntalle: «Hello, summer! Touch summer.»",
-     "es": "Escena «¡Hola, verano!»: todo gira alrededor de «Summer» (Beach, Holiday, Suitcase, Train y Sun). Pregúntale: «Hello, summer! Touch summer.»",
+     "gl": "Escena «Ola, verán!»: todo xira arredor de «Suitcase» (Beach, Holiday, Summer, Train e Sun). Pregúntalle: «Hello, summer! Touch summer.»",
+     "es": "Escena «¡Hola, verano!»: todo gira alrededor de «Suitcase» (Beach, Holiday, Summer, Train y Sun). Pregúntale: «Hello, summer! Touch summer.»",
      "en": "Hello, summer! Touch summer.",
      "pezas": [
       {
-       "en": "Summer",
-       "gl": "Verán",
-       "es": "Verano",
-       "lamina": "pal_summer"
+       "en": "Suitcase",
+       "gl": "Maleta",
+       "es": "Maleta",
+       "lamina": "pal_pal_suitcase"
       },
       {
        "en": "Beach",
@@ -22529,10 +22823,10 @@
        "lamina": "pal_holiday"
       },
       {
-       "en": "Suitcase",
-       "gl": "Maleta",
-       "es": "Maleta",
-       "lamina": "pal_pal_suitcase"
+       "en": "Summer",
+       "gl": "Verán",
+       "es": "Verano",
+       "lamina": "pal_summer"
       },
       {
        "en": "Train",
@@ -22692,15 +22986,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Ola, verán!», para quen empeza: só «Summer», coa lámina, tocándoa xuntos.",
-     "es": "Escena «¡Hola, verano!», para quien empieza: solo «Summer», con la lámina, tocándola juntos.",
-     "en": "Summer",
+     "gl": "Escena «Ola, verán!», para quen empeza: só «Suitcase», coa lámina, tocándoa xuntos.",
+     "es": "Escena «¡Hola, verano!», para quien empieza: solo «Suitcase», con la lámina, tocándola juntos.",
+     "en": "Suitcase",
      "pezas": [
       {
-       "en": "Summer",
-       "gl": "Verán",
-       "es": "Verano",
-       "lamina": "pal_summer"
+       "en": "Suitcase",
+       "gl": "Maleta",
+       "es": "Maleta",
+       "lamina": "pal_pal_suitcase"
       },
       {
        "en": "Beach",
@@ -22711,57 +23005,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Ola, verán!» · apoio): \"Summer\", mentres botas a auga.",
-       "es": "En el baño (escena «¡Hola, verano!» · apoyo): \"Summer\", mientras echas el agua.",
-       "en": "Summer",
+       "gl": "No baño (escena «Ola, verán!» · apoio): \"Suitcase\", mentres botas a auga.",
+       "es": "En el baño (escena «¡Hola, verano!» · apoyo): \"Suitcase\", mientras echas el agua.",
+       "en": "Suitcase",
        "xesto": {
-        "gl": "Verán",
-        "es": "Verano"
+        "gl": "Maleta",
+        "es": "Maleta"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Ola, verán!» · apoio): \"Summer\", ao sentar á mesa.",
-       "es": "En la comida (escena «¡Hola, verano!» · apoyo): \"Summer\", al sentar a la mesa.",
-       "en": "Summer",
+       "gl": "Na comida (escena «Ola, verán!» · apoio): \"Suitcase\", ao sentar á mesa.",
+       "es": "En la comida (escena «¡Hola, verano!» · apoyo): \"Suitcase\", al sentar a la mesa.",
+       "en": "Suitcase",
        "xesto": {
-        "gl": "Verán",
-        "es": "Verano"
+        "gl": "Maleta",
+        "es": "Maleta"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Ola, verán!» · apoio): \"Summer\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «¡Hola, verano!» · apoyo): \"Summer\", mirando por la ventana en la silla.",
-       "en": "Summer",
+       "gl": "No coche (escena «Ola, verán!» · apoio): \"Suitcase\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «¡Hola, verano!» · apoyo): \"Suitcase\", mirando por la ventana en la silla.",
+       "en": "Suitcase",
        "xesto": {
-        "gl": "Verán",
-        "es": "Verano"
+        "gl": "Maleta",
+        "es": "Maleta"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Ola, verán!» · apoio): \"Summer\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¡Hola, verano!» · apoyo): \"Summer\", mientras ponemos la ropa.",
-       "en": "Summer",
+       "gl": "Ao vestirse (escena «Ola, verán!» · apoio): \"Suitcase\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¡Hola, verano!» · apoyo): \"Suitcase\", mientras ponemos la ropa.",
+       "en": "Suitcase",
        "xesto": {
-        "gl": "Verán",
-        "es": "Verano"
+        "gl": "Maleta",
+        "es": "Maleta"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Ola, verán!» · apoio): \"Summer\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «¡Hola, verano!» · apoyo): \"Summer\", con voz suave antes del cuento.",
-       "en": "Summer",
+       "gl": "Antes de durmir (escena «Ola, verán!» · apoio): \"Suitcase\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «¡Hola, verano!» · apoyo): \"Suitcase\", con voz suave antes del cuento.",
+       "en": "Suitcase",
        "xesto": {
-        "gl": "Verán",
-        "es": "Verano"
+        "gl": "Maleta",
+        "es": "Maleta"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Ola, verán!» · apoio): \"Summer\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «¡Hola, verano!» · apoyo): \"Summer\", al aire libre con su gesto.",
-       "en": "Summer",
+       "gl": "No parque (escena «Ola, verán!» · apoio): \"Suitcase\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «¡Hola, verano!» · apoyo): \"Suitcase\", al aire libre con su gesto.",
+       "en": "Suitcase",
        "xesto": {
-        "gl": "Verán",
-        "es": "Verano"
+        "gl": "Maleta",
+        "es": "Maleta"
        }
       }
      }

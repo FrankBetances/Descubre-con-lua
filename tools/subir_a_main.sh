@@ -16,6 +16,12 @@ REPO=FrankBetances/Descubre-con-lua
 RAMA=$(git rev-parse --abbrev-ref HEAD)
 SHA=$(git rev-parse HEAD)
 
+# F-20261217-5: nunca se sube a main con un defecto conocido sin arreglar.
+if grep -q '^- ' docs/DEFECTOS_ABIERTOS.md; then
+  echo "ALTO: hay defectos conocidos sin arreglar en docs/DEFECTOS_ABIERTOS.md:"
+  grep '^- ' docs/DEFECTOS_ABIERTOS.md; exit 1
+fi
+
 git fetch -q origin "$RAMA" main
 if [ "$(git rev-parse "origin/$RAMA")" != "$SHA" ]; then
   echo "ALTO: el commit local no está empujado a origin/$RAMA."; exit 1

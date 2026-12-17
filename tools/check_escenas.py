@@ -14,7 +14,9 @@ Falla si, en una edad con escenas:
     o una pregunta de tocar no nombra su respuesta;
   - el JSON no está al día con tools/escenas/ (tools/gen_escenas.py --check);
   - una palabra centro o satélite no está en la lista de su semana entre las
-    primeras, ni en una semana anterior (assets/content/tpr/).
+    primeras, ni en una semana anterior (assets/content/tpr/);
+  - de 2 a 6 años, una palabra centro se repite en otra escena, de su edad o
+    de otra (las edades no se mezclan).
 Dice además qué edades no tienen escenas todavía."""
 from __future__ import annotations
 
@@ -142,6 +144,19 @@ def main() -> int:
                     fallos.append(f"{n}: {k} ({w['id']}) no está en el catálogo")
                 elif CURSOS.index(c) > CURSOS.index(curso):
                     fallos.append(f"{n}: {k} es de {c}, una edad mayor")
+    # F-20261217-5: de 2 a 6 años, cada edad tiene sus propias palabras
+    # centro. Una palabra centro que ya fue centro en otra escena (de esa edad
+    # o de otra) mezcla las edades: se sustituye por una de la lista de su edad.
+    centros: dict[str, str] = {}
+    for curso in CURSOS[1:]:
+        ruta = RAIZ / "assets" / "content" / "escenas" / f"escenas_{curso}.json"
+        if not ruta.exists():
+            continue
+        for e in json.loads(ruta.read_text(encoding="utf-8"))["escenas"]:
+            if e["centro"] in centros:
+                fallos.append(f"{e['id']}: la palabra centro {e['centro']} ya es centro en {centros[e['centro']]}")
+            else:
+                centros[e["centro"]] = e["id"]
     for f in fallos:
         print("FALLO:", f)
     if sin:

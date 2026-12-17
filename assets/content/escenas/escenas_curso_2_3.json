@@ -14601,12 +14601,12 @@
      "es": "Primero mojo, después jabón"
     }
    },
-   "centro": "box",
+   "centro": "blocks",
    "satelites": [
     "ball",
     "big",
     "small",
-    "blocks",
+    "box",
     "teddy"
    ],
    "conexiones": [
@@ -14629,6 +14629,11 @@
      "de": "teddy",
      "tipo": "lugar",
      "a": "box"
+    },
+    {
+     "de": "blocks",
+     "tipo": "con",
+     "a": "box"
     }
    ],
    "repasa": [
@@ -14647,8 +14652,8 @@
      "respuesta": "box",
      "opciones": [
       "box",
-      "ball",
-      "big"
+      "blocks",
+      "ball"
      ]
     },
     {
@@ -14678,7 +14683,7 @@
      ],
      "respuesta": "big",
      "opciones": [
-      "blocks",
+      "box",
       "big",
       "small"
      ]
@@ -14695,7 +14700,7 @@
      "respuesta": "small",
      "opciones": [
       "small",
-      "blocks",
+      "box",
       "teddy"
      ]
     },
@@ -14754,13 +14759,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "teddy",
-     "en": "Who is this?",
-     "r_en": "Teddy!",
-     "es": "¿Quién es?",
-     "r_es": "¡Osito!",
-     "gl": "Quen é?",
-     "r_gl": "Osiño!"
+     "palabra": "blocks",
+     "en": "Look! What do we build with?",
+     "r_en": "Blocks!",
+     "es": "¡Mira! ¿Con qué construimos?",
+     "r_es": "¡Bloques!",
+     "gl": "Mira! Con que construímos?",
+     "r_gl": "Bloques!"
     },
     {
      "fase": "cualidad",
@@ -14887,15 +14892,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Cubos e bólas»: todo xira arredor de «Box» (Ball, Big, Small, Blocks e Teddy). Pregúntalle: «Boxes and balls. Touch the box.»",
-     "es": "Escena «Cubos y bolas»: todo gira alrededor de «Box» (Ball, Big, Small, Blocks y Teddy). Pregúntale: «Boxes and balls. Touch the box.»",
+     "gl": "Escena «Cubos e bólas»: todo xira arredor de «Blocks» (Ball, Big, Small, Box e Teddy). Pregúntalle: «Boxes and balls. Touch the box.»",
+     "es": "Escena «Cubos y bolas»: todo gira alrededor de «Blocks» (Ball, Big, Small, Box y Teddy). Pregúntale: «Boxes and balls. Touch the box.»",
      "en": "Boxes and balls. Touch the box.",
      "pezas": [
       {
-       "en": "Box",
-       "gl": "Caixa",
-       "es": "Caja",
-       "lamina": "pal_box"
+       "en": "Blocks",
+       "gl": "Bloques",
+       "es": "Bloques",
+       "lamina": "pal_blocks"
       },
       {
        "en": "Ball",
@@ -14916,10 +14921,10 @@
        "lamina": "pal_small"
       },
       {
-       "en": "Blocks",
-       "gl": "Bloques",
-       "es": "Bloques",
-       "lamina": "pal_blocks"
+       "en": "Box",
+       "gl": "Caixa",
+       "es": "Caja",
+       "lamina": "pal_box"
       },
       {
        "en": "Teddy",
@@ -15003,10 +15008,10 @@
        "lamina": "pal_circle"
       },
       {
-       "en": "Blocks",
-       "gl": "Bloques",
-       "es": "Bloques",
-       "lamina": "pal_blocks"
+       "en": "Box",
+       "gl": "Caixa",
+       "es": "Caja",
+       "lamina": "pal_box"
       },
       {
        "en": "Teddy",
@@ -15073,15 +15078,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Cubos e bólas», para quen empeza: só «Box», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Cubos y bolas», para quien empieza: solo «Box», con la lámina, tocándola juntos.",
-     "en": "Box",
+     "gl": "Escena «Cubos e bólas», para quen empeza: só «Blocks», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Cubos y bolas», para quien empieza: solo «Blocks», con la lámina, tocándola juntos.",
+     "en": "Blocks",
      "pezas": [
       {
-       "en": "Box",
-       "gl": "Caixa",
-       "es": "Caja",
-       "lamina": "pal_box"
+       "en": "Blocks",
+       "gl": "Bloques",
+       "es": "Bloques",
+       "lamina": "pal_blocks"
       },
       {
        "en": "Ball",
@@ -15092,57 +15097,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Cubos e bólas» · apoio): \"Box\", mentres botas a auga.",
-       "es": "En el baño (escena «Cubos y bolas» · apoyo): \"Box\", mientras echas el agua.",
-       "en": "Box",
+       "gl": "No baño (escena «Cubos e bólas» · apoio): \"Blocks\", mentres botas a auga.",
+       "es": "En el baño (escena «Cubos y bolas» · apoyo): \"Blocks\", mientras echas el agua.",
+       "en": "Blocks",
        "xesto": {
-        "gl": "Caixa",
-        "es": "Caja"
+        "gl": "Bloques",
+        "es": "Bloques"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Cubos e bólas» · apoio): \"Box\", ao sentar á mesa.",
-       "es": "En la comida (escena «Cubos y bolas» · apoyo): \"Box\", al sentar a la mesa.",
-       "en": "Box",
+       "gl": "Na comida (escena «Cubos e bólas» · apoio): \"Blocks\", ao sentar á mesa.",
+       "es": "En la comida (escena «Cubos y bolas» · apoyo): \"Blocks\", al sentar a la mesa.",
+       "en": "Blocks",
        "xesto": {
-        "gl": "Caixa",
-        "es": "Caja"
+        "gl": "Bloques",
+        "es": "Bloques"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Cubos e bólas» · apoio): \"Box\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Cubos y bolas» · apoyo): \"Box\", mirando por la ventana en la silla.",
-       "en": "Box",
+       "gl": "No coche (escena «Cubos e bólas» · apoio): \"Blocks\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Cubos y bolas» · apoyo): \"Blocks\", mirando por la ventana en la silla.",
+       "en": "Blocks",
        "xesto": {
-        "gl": "Caixa",
-        "es": "Caja"
+        "gl": "Bloques",
+        "es": "Bloques"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Cubos e bólas» · apoio): \"Box\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Cubos y bolas» · apoyo): \"Box\", mientras ponemos la ropa.",
-       "en": "Box",
+       "gl": "Ao vestirse (escena «Cubos e bólas» · apoio): \"Blocks\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Cubos y bolas» · apoyo): \"Blocks\", mientras ponemos la ropa.",
+       "en": "Blocks",
        "xesto": {
-        "gl": "Caixa",
-        "es": "Caja"
+        "gl": "Bloques",
+        "es": "Bloques"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Cubos e bólas» · apoio): \"Box\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Cubos y bolas» · apoyo): \"Box\", con voz suave antes del cuento.",
-       "en": "Box",
+       "gl": "Antes de durmir (escena «Cubos e bólas» · apoio): \"Blocks\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Cubos y bolas» · apoyo): \"Blocks\", con voz suave antes del cuento.",
+       "en": "Blocks",
        "xesto": {
-        "gl": "Caixa",
-        "es": "Caja"
+        "gl": "Bloques",
+        "es": "Bloques"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Cubos e bólas» · apoio): \"Box\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Cubos y bolas» · apoyo): \"Box\", al aire libre con su gesto.",
-       "en": "Box",
+       "gl": "No parque (escena «Cubos e bólas» · apoio): \"Blocks\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Cubos y bolas» · apoyo): \"Blocks\", al aire libre con su gesto.",
+       "en": "Blocks",
        "xesto": {
-        "gl": "Caixa",
-        "es": "Caja"
+        "gl": "Bloques",
+        "es": "Bloques"
        }
       }
      }
@@ -20238,10 +20243,10 @@
      "es": "La caja de las estrellas"
     }
    },
-   "centro": "boat",
+   "centro": "float",
    "satelites": [
     "sea",
-    "float",
+    "boat",
     "sink",
     "fish",
     "water"
@@ -20266,6 +20271,11 @@
      "de": "fish",
      "tipo": "lugar",
      "a": "water"
+    },
+    {
+     "de": "float",
+     "tipo": "con",
+     "a": "boat"
     }
    ],
    "repasa": [
@@ -20284,8 +20294,8 @@
      "respuesta": "boat",
      "opciones": [
       "boat",
-      "sea",
-      "float"
+      "float",
+      "sea"
      ]
     },
     {
@@ -20299,7 +20309,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "float",
+      "boat",
       "sink",
       "sea"
      ]
@@ -20375,7 +20385,7 @@
      "opciones": [
       "water",
       "wet",
-      "boat"
+      "float"
      ]
     }
    ],
@@ -20392,13 +20402,13 @@
     },
     {
      "fase": "nombre",
-     "palabra": "boat",
-     "en": "What is this?",
-     "r_en": "Boat!",
-     "es": "¿Qué es esto?",
-     "r_es": "¡Barco!",
-     "gl": "Que é isto?",
-     "r_gl": "Barco!"
+     "palabra": "float",
+     "en": "The boat stays up. What does it do?",
+     "r_en": "Floats!",
+     "es": "El barco se queda arriba. ¿Qué hace?",
+     "r_es": "¡Flota!",
+     "gl": "O barco queda arriba. Que fai?",
+     "r_gl": "Flota!"
     },
     {
      "fase": "cualidad",
@@ -20525,15 +20535,15 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Barcos na ría»: todo xira arredor de «Boat» (Sea, Float, Sink, Fish e Water). Pregúntalle: «Boats in the ría! Touch the boat.»",
-     "es": "Escena «Barcos en la ría»: todo gira alrededor de «Boat» (Sea, Float, Sink, Fish y Water). Pregúntale: «Boats in the ría! Touch the boat.»",
+     "gl": "Escena «Barcos na ría»: todo xira arredor de «Float» (Sea, Boat, Sink, Fish e Water). Pregúntalle: «Boats in the ría! Touch the boat.»",
+     "es": "Escena «Barcos en la ría»: todo gira alrededor de «Float» (Sea, Boat, Sink, Fish y Water). Pregúntale: «Boats in the ría! Touch the boat.»",
      "en": "Boats in the ría! Touch the boat.",
      "pezas": [
       {
-       "en": "Boat",
-       "gl": "Barco",
-       "es": "Barco",
-       "lamina": "barco"
+       "en": "Float",
+       "gl": "Flotar",
+       "es": "Flotar",
+       "lamina": "pal_float"
       },
       {
        "en": "Sea",
@@ -20542,10 +20552,10 @@
        "lamina": "pal_sea"
       },
       {
-       "en": "Float",
-       "gl": "Flotar",
-       "es": "Flotar",
-       "lamina": "pal_float"
+       "en": "Boat",
+       "gl": "Barco",
+       "es": "Barco",
+       "lamina": "barco"
       },
       {
        "en": "Sink",
@@ -20711,15 +20721,15 @@
      }
     },
     "apoio": {
-     "gl": "Escena «Barcos na ría», para quen empeza: só «Boat», coa lámina, tocándoa xuntos.",
-     "es": "Escena «Barcos en la ría», para quien empieza: solo «Boat», con la lámina, tocándola juntos.",
-     "en": "Boat",
+     "gl": "Escena «Barcos na ría», para quen empeza: só «Float», coa lámina, tocándoa xuntos.",
+     "es": "Escena «Barcos en la ría», para quien empieza: solo «Float», con la lámina, tocándola juntos.",
+     "en": "Float",
      "pezas": [
       {
-       "en": "Boat",
-       "gl": "Barco",
-       "es": "Barco",
-       "lamina": "barco"
+       "en": "Float",
+       "gl": "Flotar",
+       "es": "Flotar",
+       "lamina": "pal_float"
       },
       {
        "en": "Sea",
@@ -20730,57 +20740,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Barcos na ría» · apoio): \"Boat\", mentres botas a auga.",
-       "es": "En el baño (escena «Barcos en la ría» · apoyo): \"Boat\", mientras echas el agua.",
-       "en": "Boat",
+       "gl": "No baño (escena «Barcos na ría» · apoio): \"Float\", mentres botas a auga.",
+       "es": "En el baño (escena «Barcos en la ría» · apoyo): \"Float\", mientras echas el agua.",
+       "en": "Float",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Flotar",
+        "es": "Flotar"
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Barcos na ría» · apoio): \"Boat\", ao sentar á mesa.",
-       "es": "En la comida (escena «Barcos en la ría» · apoyo): \"Boat\", al sentar a la mesa.",
-       "en": "Boat",
+       "gl": "Na comida (escena «Barcos na ría» · apoio): \"Float\", ao sentar á mesa.",
+       "es": "En la comida (escena «Barcos en la ría» · apoyo): \"Float\", al sentar a la mesa.",
+       "en": "Float",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Flotar",
+        "es": "Flotar"
        }
       },
       "coche": {
-       "gl": "No coche (escena «Barcos na ría» · apoio): \"Boat\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Barcos en la ría» · apoyo): \"Boat\", mirando por la ventana en la silla.",
-       "en": "Boat",
+       "gl": "No coche (escena «Barcos na ría» · apoio): \"Float\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Barcos en la ría» · apoyo): \"Float\", mirando por la ventana en la silla.",
+       "en": "Float",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Flotar",
+        "es": "Flotar"
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Barcos na ría» · apoio): \"Boat\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Barcos en la ría» · apoyo): \"Boat\", mientras ponemos la ropa.",
-       "en": "Boat",
+       "gl": "Ao vestirse (escena «Barcos na ría» · apoio): \"Float\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Barcos en la ría» · apoyo): \"Float\", mientras ponemos la ropa.",
+       "en": "Float",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Flotar",
+        "es": "Flotar"
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Barcos na ría» · apoio): \"Boat\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Barcos en la ría» · apoyo): \"Boat\", con voz suave antes del cuento.",
-       "en": "Boat",
+       "gl": "Antes de durmir (escena «Barcos na ría» · apoio): \"Float\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Barcos en la ría» · apoyo): \"Float\", con voz suave antes del cuento.",
+       "en": "Float",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Flotar",
+        "es": "Flotar"
        }
       },
       "parque": {
-       "gl": "No parque (escena «Barcos na ría» · apoio): \"Boat\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Barcos en la ría» · apoyo): \"Boat\", al aire libre con su gesto.",
-       "en": "Boat",
+       "gl": "No parque (escena «Barcos na ría» · apoio): \"Float\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Barcos en la ría» · apoyo): \"Float\", al aire libre con su gesto.",
+       "en": "Float",
        "xesto": {
-        "gl": "Barco",
-        "es": "Barco"
+        "gl": "Flotar",
+        "es": "Flotar"
        }
       }
      }

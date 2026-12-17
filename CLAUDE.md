@@ -17,6 +17,8 @@ Las dictó Frank el 19/11/2026: «es obligatorio en todos los sentidos siempre h
 
 8. **R-MAIN.** Lo que está terminado y con su CI en verde en la rama se sube a `main` sin preguntar a Frank, en la misma tanda, con `bash tools/subir_a_main.sh`, que comprueba el run en verde de ese mismo commit, sube a `main` sin reescribir nada y espera el CI de `main`. Frank no hace de enlace ni repite «mergea y push al main»: esta regla es su autorización permanente. La dictó Frank el 02/12/2026: «desde el maldito principio te dije que sería en automático y que lo quería todo hecho desde el principio» y «tienes que arreglarlo en las reglas y en todo esto no puede volver a pasar nunca más» (F-20261202-3). Si el entorno bloquea el push aun así, se le dice a Frank en la primera línea, con la regla de permiso que lo deja pasar para siempre: `"Bash(git push origin HEAD:main)"` en `permissions.allow` de `.claude/settings.json`, que solo puede añadir él.
 
+9. **R-DEFECTO.** En cuanto Claude Code mide o ve un defecto de lo que Frank pidió, lo apunta en `docs/DEFECTOS_ABIERTOS.md` y se lo dice a Frank en la primera línea, antes de hacer nada más. Nada se sube a main con un defecto conocido: `tools/subir_a_main.sh` se para mientras quede una línea abierta (F-20261217-5).
+
 Blindaje: `.claude/hooks/blindaje.py` impide a Claude Code escribir en `.claude/` (hooks, settings, estado). Los frenos solo los cambia Frank.
 
 ## R∞ · REGLA SUPREMA · LA ORDEN LITERAL, SUS CRITERIOS ESCRITOS ANTES Y PROHIBIDO SIMULAR

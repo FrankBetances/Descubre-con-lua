@@ -219,7 +219,7 @@ DIALOGO = {
     ],
     (3, 3): [
         ("apple", "Apple! Big apple, small apple.", "Big!", "¡Manzana! Manzana grande, manzana pequeña.", "¡Grande!", "Mazá! Mazá grande, mazá pequena.", "Grande!"),
-        ("teddy", "Who is this?", "Teddy!", "¿Quién es?", "¡Osito!", "Quen é?", "Osiño!"),
+        ("blocks", "Look! What do we build with?", "Blocks!", "¡Mira! ¿Con qué construimos?", "¡Bloques!", "Mira! Con que construímos?", "Bloques!"),
         ("small", "Teddy is big or small?", "Small!", "¿El osito es grande o pequeño?", "¡Pequeño!", "O osiño é grande ou pequeno?", "Pequeno!"),
         ("blocks", "What do we stack?", "Blocks!", "¿Qué apilamos?", "¡Bloques!", "Que amoreamos?", "Bloques!"),
         ("box", "The teddy hid. Where?", "Box!", "El osito se escondió. ¿Dónde?", "¡En la caja!", "O osiño agochouse. Onde?", "Na caixa!"),
@@ -299,7 +299,7 @@ DIALOGO = {
     ],
     (6, 1): [
         ("wet", "Wet! The sea is wet.", "Sea!", "¡Mojado! El mar moja.", "¡Mar!", "Mollado! O mar molla.", "Mar!"),
-        ("boat", "What is this?", "Boat!", "¿Qué es esto?", "¡Barco!", "Que é isto?", "Barco!"),
+        ("float", "The boat stays up. What does it do?", "Floats!", "El barco se queda arriba. ¿Qué hace?", "¡Flota!", "O barco queda arriba. Que fai?", "Flota!"),
         ("float", "Boat goes up. It...?", "Floats!", "El barco se queda arriba. Flota...", "¡Flota!", "O barco queda arriba. Flota...", "Flota!"),
         ("fish", "Who swims under?", "Fish!", "¿Quién nada abajo?", "¡Pez!", "Quen nada abaixo?", "Peixe!"),
         ("sink", "We dropped a stone. What did it do?", "Sink!", "Tiramos una piedra. ¿Qué hizo?", "¡Se hundió!", "Tiramos unha pedra. Que fixo?", "Afundiu!"),

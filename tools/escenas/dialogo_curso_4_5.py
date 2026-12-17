@@ -18,7 +18,7 @@ DIALOGO = {
     ],
     (9, 2): [
         ("table", "Remember the table? Let's build on the table!", "We build on the table!", "¿Te acuerdas de la mesa? ¡Vamos a construir en la mesa!", "¡Construimos en la mesa!", "Lémbraste da mesa? Imos construír na mesa!", "Construímos na mesa!"),
-        ("tower", "What are we building?", "A tower!", "¿Qué estamos construyendo?", "¡Una torre!", "Que estamos construíndo?", "Unha torre!"),
+        ("tall tower", "We put block on block. What do we build?", "We build a tall tower.", "Ponemos bloque sobre bloque. ¿Qué construimos?", "Construimos una torre alta.", "Poñemos bloque sobre bloque. Que construímos?", "Construímos unha torre alta."),
         ("yellow", "What colours are the blocks?", "Yellow and blue blocks.", "¿De qué colores son los bloques?", "Bloques amarillos y azules.", "De que cores son os bloques?", "Bloques amarelos e azuis."),
         ("tall", "Put one more block. Is the tower small or tall?", "The tower is tall!", "Pon un bloque más. ¿La torre es pequeña o alta?", "¡La torre es alta!", "Pon un bloque máis. A torre é pequena ou alta?", "A torre é alta!"),
         ("big", "Oh! What happened to the big tower?", "It fell down!", "¡Oh! ¿Qué le pasó a la torre grande?", "¡Se cayó!", "Oh! Que lle pasou á torre grande?", "Caeu!"),
@@ -26,7 +26,7 @@ DIALOGO = {
     ],
     (9, 3): [
         ("small", "Remember small? Look at your small hands. Are they clean?", "My hands are dirty!", "¿Te acuerdas de pequeño? Mira tus manos pequeñas. ¿Están limpias?", "¡Mis manos están sucias!", "Lémbraste de pequeno? Mira as túas mans pequenas. Están limpas?", "As miñas mans están sucias!"),
-        ("soap", "What do we use to wash?", "We use soap.", "¿Qué usamos para lavar?", "Usamos jabón.", "Que usamos para lavar?", "Usamos xabón."),
+        ("soap bar", "What do we use to wash our hands?", "We use a soap bar.", "¿Qué usamos para lavarnos las manos?", "Usamos una pastilla de jabón.", "Que usamos para lavar as mans?", "Usamos unha pastilla de xabón."),
         ("wet", "Hands in the water. Are they wet or dry?", "My hands are wet.", "Las manos en el agua. ¿Están mojadas o secas?", "Mis manos están mojadas.", "As mans na auga. Están mollidas ou secas?", "As miñas mans están mollidas."),
         ("wash", "What do we do with soap and water?", "We wash our hands.", "¿Qué hacemos con jabón y agua?", "Nos lavamos las manos.", "Que facemos co xabón e a auga?", "Lavamos as mans."),
         ("towel", "We used the towel. What happened?", "The towel dried my hands.", "Usamos la toalla. ¿Qué pasó?", "La toalla me secó las manos.", "Usamos a toalla. Que pasou?", "A toalla secoume as mans."),
@@ -42,7 +42,7 @@ DIALOGO = {
     ],
     (10, 1): [
         ("happy", "Remember happy? Let's play a happy game!", "A happy game!", "¿Te acuerdas de contento? ¡Vamos a jugar a algo alegre!", "¡Un juego alegre!", "Lémbraste de contento? Imos xogar a algo alegre!", "Un xogo alegre!"),
-        ("ball", "What is this?", "It is a ball.", "¿Qué es esto?", "Es una pelota.", "Que é isto?", "É unha pelota."),
+        ("beach ball", "Big, light and colourful. What ball do we catch?", "We catch a beach ball.", "Grande, ligera y de colores. ¿Qué pelota cogemos?", "Cogemos una pelota de playa.", "Grande, lixeira e de cores. Que pelota collemos?", "Collemos unha pelota de praia."),
         ("red", "What colour is the ball?", "The ball is red.", "¿De qué color es la pelota?", "La pelota es roja.", "De que cor é a pelota?", "A pelota é vermella."),
         ("throw", "What do you do with the ball?", "I throw the ball.", "¿Qué haces con la pelota?", "Lanzo la pelota.", "Que fas coa pelota?", "Lanzo a pelota."),
         ("catch", "I threw it fast. What did you do?", "I caught the ball!", "La lancé rápido. ¿Qué hiciste tú?", "¡Cogí la pelota!", "Lanceina rápido. Que fixeches ti?", "Collín a pelota!"),
@@ -66,7 +66,7 @@ DIALOGO = {
     ],
     (10, 4): [
         ("stop", "Remember stop? The music plays... and stops!", "Music, music... stop!", "¿Te acuerdas de parar? La música suena... ¡y para!", "Música, música... ¡para!", "Lémbraste de parar? A música soa... e para!", "Música, música... para!"),
-        ("drum", "What is this instrument?", "It is a drum.", "¿Qué instrumento es este?", "Es un tambor.", "Que instrumento é este?", "É un tambor."),
+        ("clap pattern", "Clap, clap, stop! What do we make with our hands?", "We make a clap pattern.", "Palmada, palmada, ¡alto! ¿Qué hacemos con las manos?", "Hacemos una serie de palmadas.", "Palmada, palmada, alto! Que facemos coas mans?", "Facemos unha serie de palmadas."),
         ("loud", "Is the drum loud or quiet?", "The drum is loud!", "¿El tambor suena fuerte o flojito?", "¡El tambor suena fuerte!", "O tambor soa forte ou baixiño?", "O tambor soa forte!"),
         ("beat", "What do your hands do on the drum?", "My hands beat the drum.", "¿Qué hacen tus manos en el tambor?", "Mis manos tocan el tambor.", "Que fan as túas mans no tambor?", "As miñas mans tocan o tambor."),
         ("heart", "We ran. What did your heart do?", "My heart beat fast.", "Corrimos. ¿Qué hizo tu corazón?", "Mi corazón latió rápido.", "Corremos. Que fixo o teu corazón?", "O meu corazón latexou rápido."),
@@ -82,7 +82,7 @@ DIALOGO = {
     ],
     (11, 2): [
         ("green", "Remember green leaves? Now it is autumn. Look!", "The leaves are not green!", "¿Te acuerdas de las hojas verdes? Ahora es otoño. ¡Mira!", "¡Las hojas no son verdes!", "Lémbraste das follas verdes? Agora é outono. Mira!", "As follas non son verdes!"),
-        ("leaf", "What is this?", "It is a leaf.", "¿Qué es esto?", "Es una hoja.", "Que é isto?", "É unha folla."),
+        ("acorn", "What falls from the oak tree?", "An acorn falls down.", "¿Qué cae del roble?", "Cae una bellota.", "Que cae do carballo?", "Cae unha landra."),
         ("brown", "What colour is the leaf now?", "Brown and yellow.", "¿De qué color es la hoja ahora?", "Marrón y amarilla.", "De que cor é a folla agora?", "Marrón e amarela."),
         ("wind", "What moves the leaves?", "The wind moves the leaves.", "¿Qué mueve las hojas?", "El viento mueve las hojas.", "Que move as follas?", "O vento move as follas."),
         ("acorn", "What fell from the oak tree?", "An acorn fell down.", "¿Qué se cayó del roble?", "Se cayó una bellota.", "Que caeu do carballo?", "Caeu unha landra."),
@@ -114,7 +114,7 @@ DIALOGO = {
     ],
     (12, 2): [
         ("cold", "Remember cold? In winter we eat fruit. Which fruit?", "An apple!", "¿Te acuerdas de frío? En invierno comemos fruta. ¿Cuál?", "¡Una manzana!", "Lémbraste de frío? No inverno comemos froita. Cal?", "Unha mazá!"),
-        ("apple", "What is this?", "It is an apple.", "¿Qué es esto?", "Es una manzana.", "Que é isto?", "É unha mazá."),
+        ("add one more", "Two apples. What do we do to have three?", "We add one more.", "Dos manzanas. ¿Qué hacemos para tener tres?", "Añadimos una más.", "Dúas mazás. Que facemos para ter tres?", "Engadimos unha máis."),
         ("green", "What colours are the apples?", "Red apples and green apples.", "¿De qué colores son las manzanas?", "Manzanas rojas y manzanas verdes.", "De que cores son as mazás?", "Mazás vermellas e mazás verdes."),
         ("basket", "Where are the apples?", "In the basket.", "¿Dónde están las manzanas?", "En la cesta.", "Onde están as mazás?", "Na cesta."),
         ("big", "I ate one apple. Are there more or less now?", "Less! You ate one.", "Me comí una manzana. ¿Ahora hay más o menos?", "¡Menos! Te comiste una.", "Comín unha mazá. Agora hai máis ou menos?", "Menos! Comiches unha."),
@@ -130,7 +130,7 @@ DIALOGO = {
     ],
     (12, 4): [
         ("snow", "Remember snow? It is cold! What do we put on?", "We put on a coat!", "¿Te acuerdas de la nieve? ¡Hace frío! ¿Qué nos ponemos?", "¡Nos ponemos el abrigo!", "Lémbraste da neve? Vai frío! Que nos poñemos?", "Poñémonos o abrigo!"),
-        ("coat", "What is this?", "It is a coat.", "¿Qué es esto?", "Es un abrigo.", "Que é isto?", "É un abrigo."),
+        ("coat hook", "Where do we hang our coat?", "On the coat hook.", "¿Dónde colgamos el abrigo?", "En el colgador.", "Onde colgamos o abrigo?", "No colgadoiro."),
         ("warm", "Is the coat cold or warm?", "The coat is warm.", "¿El abrigo da frío o calor?", "El abrigo da calor.", "O abrigo dá frío ou calor?", "O abrigo dá calor."),
         ("hat", "What goes on your head?", "A hat on my head.", "¿Qué va en tu cabeza?", "Un gorro en la cabeza.", "Que vai na túa cabeza?", "Un gorro na cabeza."),
         ("scarf", "Your friend was cold. What did you share?", "I shared my scarf.", "Tu amigo tenía frío. ¿Qué compartiste?", "Compartí mi bufanda.", "O teu amigo tiña frío. Que compartiches?", "Compartín a miña bufanda."),
@@ -146,7 +146,7 @@ DIALOGO = {
     ],
     (1, 2): [
         ("school", "Remember school? In the classroom there is a box!", "A box in the classroom!", "¿Te acuerdas del cole? ¡En la clase hay una caja!", "¡Una caja en la clase!", "Lémbraste do cole? Na clase hai unha caixa!", "Unha caixa na clase!"),
-        ("box", "What is this?", "It is a box.", "¿Qué es esto?", "Es una caja.", "Que é isto?", "É unha caixa."),
+        ("cardboard box", "Teddy jumps in, out and on top. Of what?", "A cardboard box!", "El osito salta dentro, fuera y encima. ¿De qué?", "¡De una caja de cartón!", "O osiño salta dentro, fóra e enriba. De que?", "Dunha caixa de cartón!"),
         ("ball", "Where is the ball? In the box or on the box?", "The ball is in the box.", "¿Dónde está la pelota? ¿Dentro o encima de la caja?", "La pelota está dentro de la caja.", "Onde está a pelota? Dentro ou enriba da caixa?", "A pelota está dentro da caixa."),
         ("teddy", "Where is the teddy?", "The teddy is on the box.", "¿Dónde está el osito?", "El osito está encima de la caja.", "Onde está o osiño?", "O osiño está enriba da caixa."),
         ("up", "The teddy jumped. Where did it go?", "Up, and then down!", "El osito saltó. ¿A dónde fue?", "¡Arriba, y luego abajo!", "O osiño saltou. Onde foi?", "Arriba, e logo abaixo!"),
@@ -154,7 +154,7 @@ DIALOGO = {
     ],
     (1, 3): [
         ("street", "Remember the street? What goes on the street?", "Cars and buses!", "¿Te acuerdas de la calle? ¿Qué va por la calle?", "¡Coches y autobuses!", "Lémbraste da rúa? Que vai pola rúa?", "Coches e autobuses!"),
-        ("bus", "What is this?", "It is a bus.", "¿Qué es esto?", "Es un autobús.", "Que é isto?", "É un autobús."),
+        ("bus stop", "Where do we wait for the bus?", "At the bus stop.", "¿Dónde esperamos el autobús?", "En la parada del autobús.", "Onde agardamos o autobús?", "Na parada do autobús."),
         ("wheel", "What does the bus have? How many?", "Four wheels.", "¿Qué tiene el autobús? ¿Cuántas?", "Cuatro ruedas.", "Que ten o autobús? Cantas?", "Catro rodas."),
         ("train", "What is long and goes on the tracks?", "A long train.", "¿Qué es largo y va por las vías?", "Un tren largo.", "Que é longo e vai polas vías?", "Un tren longo."),
         ("stop", "The light was red. What did the bus do?", "The bus stopped.", "El semáforo estaba en rojo. ¿Qué hizo el autobús?", "El autobús paró.", "O semáforo estaba vermello. Que fixo o autobús?", "O autobús parou."),
@@ -170,7 +170,7 @@ DIALOGO = {
     ],
     (2, 1): [
         ("happy", "Remember happy? Carnival is a happy party!", "A happy party!", "¿Te acuerdas de contento? ¡El Carnaval es una fiesta alegre!", "¡Una fiesta alegre!", "Lémbraste de contento? O Entroido é unha festa alegre!", "Unha festa alegre!"),
-        ("mask", "What is this?", "It is a mask.", "¿Qué es esto?", "Es una máscara.", "Que é isto?", "É unha máscara."),
+        ("face mask", "What covers your face at Carnival?", "A funny face mask.", "¿Qué te tapa la cara en Carnaval?", "Una careta divertida.", "Que che tapa a cara no Entroido?", "Unha careta divertida."),
         ("blue", "What colour is the mask?", "The mask is blue.", "¿De qué color es la máscara?", "La máscara es azul.", "De que cor é a máscara?", "A máscara é azul."),
         ("face", "Where does the mask go?", "On my face.", "¿Dónde va la máscara?", "En mi cara.", "Onde vai a máscara?", "Na miña cara."),
         ("dance", "With the mask on, what did we do?", "We danced!", "Con la máscara puesta, ¿qué hicimos?", "¡Bailamos!", "Coa máscara posta, que fixemos?", "Bailamos!"),
@@ -186,7 +186,7 @@ DIALOGO = {
     ],
     (2, 3): [
         ("castle", "Remember the castle? Let's play a game in the castle!", "A game in the castle!", "¿Te acuerdas del castillo? ¡Vamos a jugar en el castillo!", "¡Un juego en el castillo!", "Lémbraste do castelo? Imos xogar no castelo!", "Un xogo no castelo!"),
-        ("turn", "Who plays now? Whose turn?", "My turn!", "¿Quién juega ahora? ¿De quién es el turno?", "¡Mi turno!", "Quen xoga agora? De quen é a quenda?", "A miña quenda!"),
+        ("speaking turn", "Who can talk now? It is my...?", "It is my speaking turn.", "¿Quién puede hablar ahora? Es mi...", "Es mi turno de palabra.", "Quen pode falar agora? É a miña...", "É a miña quenda de palabra."),
         ("friend", "Who plays with you?", "My friend plays with me.", "¿Quién juega contigo?", "Mi amigo juega conmigo.", "Quen xoga contigo?", "O meu amigo xoga comigo."),
         ("wait", "What do you do in your friend's turn?", "I wait.", "¿Qué haces en el turno de tu amigo?", "Espero.", "Que fas na quenda do teu amigo?", "Agardo."),
         ("win", "Your friend won. What did you say?", "Well done, friend!", "Tu amigo ganó. ¿Qué le dijiste?", "¡Muy bien, amigo!", "O teu amigo gañou. Que lle dixeches?", "Moi ben, amigo!"),
@@ -226,7 +226,7 @@ DIALOGO = {
     ],
     (3, 4): [
         ("milk", "Remember milk? Where do we buy milk?", "At the shop!", "¿Te acuerdas de la leche? ¿Dónde compramos la leche?", "¡En la tienda!", "Lémbraste do leite? Onde mercamos o leite?", "Na tenda!"),
-        ("shop", "What is this place?", "It is a shop.", "¿Qué sitio es este?", "Es una tienda.", "Que sitio é este?", "É unha tenda."),
+        ("shop window", "Where do we see the fish at the market?", "In the shop window.", "¿Dónde vemos el pescado en el mercado?", "En el escaparate.", "Onde vemos o peixe no mercado?", "No escaparate."),
         ("fish", "What is in the shop?", "Fish, bread and eggs.", "¿Qué hay en la tienda?", "Pescado, pan y huevos.", "Que hai na tenda?", "Peixe, pan e ovos."),
         ("egg", "How many eggs do we need?", "Six eggs!", "¿Cuántos huevos necesitamos?", "¡Seis huevos!", "Cantos ovos necesitamos?", "Seis ovos!"),
         ("bread", "What did we buy at the market?", "We bought bread and cheese.", "¿Qué compramos en el mercado?", "Compramos pan y queso.", "Que mercamos no mercado?", "Mercamos pan e queixo."),
@@ -242,7 +242,7 @@ DIALOGO = {
     ],
     (4, 2): [
         ("island", "Remember the island? Who flies over the island?", "Birds fly over it!", "¿Te acuerdas de la isla? ¿Quién vuela sobre la isla?", "¡Vuelan los pájaros!", "Lémbraste da illa? Quen voa sobre a illa?", "Voan os paxaros!"),
-        ("bird", "What is this?", "It is a bird.", "¿Qué es esto?", "Es un pájaro.", "Que é isto?", "É un paxaro."),
+        ("feather", "What covers the wings of a seagull?", "Soft white feathers.", "¿Qué cubre las alas de la gaviota?", "Plumas blancas y suaves.", "Que cobre as ás da gaivota?", "Plumas brancas e suaves."),
         ("wings", "What does the bird have?", "Two wings and feathers.", "¿Qué tiene el pájaro?", "Dos alas y plumas.", "Que ten o paxaro?", "Dúas ás e plumas."),
         ("fly", "What does the bird do with its wings?", "It flies.", "¿Qué hace el pájaro con las alas?", "Vuela.", "Que fai o paxaro coas ás?", "Voa."),
         ("nest", "Where did the bird go at night?", "It went to its nest.", "¿A dónde fue el pájaro por la noche?", "Se fue a su nido.", "Onde foi o paxaro pola noite?", "Foi ao seu niño."),
@@ -266,7 +266,7 @@ DIALOGO = {
     ],
     (5, 1): [
         ("water", "Remember water? Let's put things in the water!", "Things in the water!", "¿Te acuerdas del agua? ¡Vamos a meter cosas en el agua!", "¡Cosas en el agua!", "Lémbraste da auga? Imos meter cousas na auga!", "Cousas na auga!"),
-        ("boat", "What is this?", "It is a boat.", "¿Qué es esto?", "Es un barco.", "Que é isto?", "É un barco."),
+        ("paper boat", "What do we fold and put on the water?", "We fold a paper boat.", "¿Qué doblamos y ponemos en el agua?", "Doblamos un barco de papel.", "Que dobramos e poñemos na auga?", "Dobramos un barco de papel."),
         ("heavy", "Is the stone light or heavy?", "The stone is heavy.", "¿La piedra es ligera o pesada?", "La piedra es pesada.", "A pedra é lixeira ou pesada?", "A pedra é pesada."),
         ("float", "What does the boat do on the water?", "The boat floats.", "¿Qué hace el barco en el agua?", "El barco flota.", "Que fai o barco na auga?", "O barco flota."),
         ("sink", "We put the stone in the water. What happened?", "It sank!", "Metimos la piedra en el agua. ¿Qué pasó?", "¡Se hundió!", "Metemos a pedra na auga. Que pasou?", "Afundiu!"),
@@ -274,7 +274,7 @@ DIALOGO = {
     ],
     (5, 2): [
         ("float", "Remember float? Water moves the boat!", "Water moves!", "¿Te acuerdas de flotar? ¡El agua mueve el barco!", "¡El agua se mueve!", "Lémbraste de flotar? A auga move o barco!", "A auga móvese!"),
-        ("water", "What is this?", "It is water.", "¿Qué es esto?", "Es agua.", "Que é isto?", "É auga."),
+        ("water wheel", "Water falls and it turns. What is it?", "It is a water wheel.", "Cae el agua y gira. ¿Qué es?", "Es una rueda de agua.", "Cae a auga e xira. Que é?", "É unha roda de auga."),
         ("wet", "Touch the water. Is your hand dry or wet?", "My hand is wet.", "Toca el agua. ¿Tu mano está seca o mojada?", "Mi mano está mojada.", "Toca a auga. A túa man está seca ou mollada?", "A miña man está mollada."),
         ("pour", "What do you do with the cup?", "I pour the water.", "¿Qué haces con el vaso?", "Echo el agua.", "Que fas co vaso?", "Boto a auga."),
         ("splash", "You jumped in the puddle. What happened?", "Splash! The water jumped.", "Saltaste en el charco. ¿Qué pasó?", "¡Plaf! El agua saltó.", "Saltaches na poza. Que pasou?", "Plaf! A auga saltou."),
@@ -282,7 +282,7 @@ DIALOGO = {
     ],
     (5, 3): [
         ("wet", "Remember wet? What makes us wet outside?", "The rain!", "¿Te acuerdas de mojado? ¿Qué nos moja fuera?", "¡La lluvia!", "Lémbraste de mollado? Que nos molla fóra?", "A choiva!"),
-        ("rain", "What is this?", "It is rain.", "¿Qué es esto?", "Es lluvia.", "Que é isto?", "É choiva."),
+        ("rain boots", "It is raining. What do you put on your feet?", "I put on my rain boots.", "Llueve. ¿Qué te pones en los pies?", "Me pongo las botas de agua.", "Chove. Que pos nos pés?", "Poño as botas de auga."),
         ("cloud", "Where does the rain come from?", "From the grey clouds.", "¿De dónde viene la lluvia?", "De las nubes grises.", "De onde vén a choiva?", "Das nubes grises."),
         ("umbrella", "What do we open in the rain?", "We open an umbrella.", "¿Qué abrimos cuando llueve?", "Abrimos un paraguas.", "Que abrimos cando chove?", "Abrimos un paraugas."),
         ("rainbow", "The sun came out after the rain. What did we see?", "We saw a rainbow!", "Salió el sol después de la lluvia. ¿Qué vimos?", "¡Vimos un arcoíris!", "Saíu o sol despois da choiva. Que vimos?", "Vimos un arco da vella!"),
@@ -290,7 +290,7 @@ DIALOGO = {
     ],
     (5, 4): [
         ("rain", "Remember the rain? The rain goes to the river and to the sea!", "To the sea!", "¿Te acuerdas de la lluvia? ¡La lluvia va al río y al mar!", "¡Al mar!", "Lémbraste da choiva? A choiva vai ao río e ao mar!", "Ao mar!"),
-        ("sea", "What is this?", "It is the sea.", "¿Qué es esto?", "Es el mar.", "Que é isto?", "É o mar."),
+        ("sea urchin", "Round and spiky, under the sea. What is it?", "It is a sea urchin.", "Redondo y con pinchos, bajo el mar. ¿Qué es?", "Es un erizo de mar.", "Redondo e con picos, baixo o mar. Que é?", "É un ourizo de mar."),
         ("wave", "What does the sea make?", "Big waves.", "¿Qué hace el mar?", "Olas grandes.", "Que fai o mar?", "Ondas grandes."),
         ("fish", "Who swims in the sea?", "The fish swim.", "¿Quién nada en el mar?", "Los peces nadan.", "Quen nada no mar?", "Os peixes nadan."),
         ("shell", "On the sand, what did you find?", "I found a shell.", "En la arena, ¿qué encontraste?", "Encontré una concha.", "Na area, que atopaches?", "Atopei unha cuncha."),
@@ -306,7 +306,7 @@ DIALOGO = {
     ],
     (6, 2): [
         ("fox", "Remember the fox, the ice, the elephant and the octopus? We learned a lot!", "We learned a lot!", "¿Te acuerdas del zorro, el hielo, el elefante y el pulpo? ¡Aprendimos mucho!", "¡Aprendimos mucho!", "Lémbraste do raposo, o xeo, o elefante e o polbo? Aprendemos moito!", "Aprendemos moito!"),
-        ("tree", "What is this?", "It is a tree.", "¿Qué es esto?", "Es un árbol.", "Que é isto?", "É unha árbore."),
+        ("family tree", "Mum, dad, grandma and me. What do we draw?", "We draw a family tree.", "Mamá, papá, la abuela y yo. ¿Qué dibujamos?", "Dibujamos un árbol de familia.", "Mamá, papá, a avoa e mais eu. Que debuxamos?", "Debuxamos unha árbore de familia."),
         ("leaf", "In autumn, what colour were the leaves?", "Brown and yellow.", "En otoño, ¿de qué color eran las hojas?", "Marrones y amarillas.", "No outono, de que cor eran as follas?", "Marróns e amarelas."),
         ("snow", "In winter, what fell?", "Snow fell.", "En invierno, ¿qué cayó?", "Cayó nieve.", "No inverno, que caeu?", "Caeu neve."),
         ("flower", "In spring, what grew?", "Flowers grew!", "En primavera, ¿qué creció?", "¡Crecieron flores!", "Na primavera, que medrou?", "Medraron flores!"),
@@ -314,7 +314,7 @@ DIALOGO = {
     ],
     (6, 3): [
         ("flower", "Remember the flowers grew? You grew too!", "I grew too!", "¿Te acuerdas de que crecieron las flores? ¡Tú también creciste!", "¡Yo también crecí!", "Lémbraste de que medraron as flores? Ti tamén medraches!", "Eu tamén medrei!"),
-        ("school", "Where do you go every day?", "To school.", "¿A dónde vas cada día?", "Al cole.", "Onde vas cada día?", "Ao cole."),
+        ("school bag", "What do big children carry to school?", "They carry a school bag.", "¿Qué llevan los niños mayores a la escuela?", "Llevan una cartera.", "Que levan os nenos maiores á escola?", "Levan unha carteira."),
         ("tall", "Are you small or tall now?", "I am tall now!", "¿Ahora eres pequeño o alto?", "¡Ahora soy alto!", "Agora es pequeno ou alto?", "Agora son alto!"),
         ("backpack", "What do you carry to school?", "My backpack.", "¿Qué llevas al cole?", "Mi mochila.", "Que levas ao cole?", "A miña mochila."),
         ("teacher", "This year, who helped you?", "My teacher helped me.", "Este año, ¿quién te ayudó?", "Mi maestra me ayudó.", "Este ano, quen che axudou?", "A miña mestra axudoume."),
