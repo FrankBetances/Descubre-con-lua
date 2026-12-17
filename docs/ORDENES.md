@@ -999,3 +999,11 @@ Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete d
 - [x] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete
   Evidencia: tests de rutas de voz en verde (voice_id_test, audio_timer_meaning_fixes_test, referential_integrity_test) y flutter test --exclude-tags capturas con 1759 en verde; Gates de main run 50082318686 en verde: el paso del paquete de voz comprueba que el AAB lleva las mismas grabaciones que assets/voice_pack y el APK universal sale del AAB con el paquete. Que suenen en un Android real no lo he verificado.
 - [ ] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB
+
+## O-20261217-5 · Las escenas con sus preguntas de Lúa, dentro del juego del gato de 2 a 6 años
+
+Estado: abierta
+> (17/12/2026) «de 2 a 6 años toda las edades ahora todas, vas a pasar las escenas al gato a todas y las preguntas al gato, estructura todas» · «tiene que ser todo original como lo pedí y como se supone que hiciste todas las escenas tú trasládalas ahí y ya está» · «Todas las escenas deben estar en todas las edades ahora. Todo debe ser nuevo, debe haber conexiones significativas obligatorias» · «Hay que meterlo todo ahora todo se mete a la fuerza ahora»
+Fuente: assets/content/escenas/escenas_curso_2_3.json, escenas_curso_3_4.json, escenas_curso_4_5.json y escenas_curso_5_6.json (las 160 escenas originales con sus seis pasos de diálogo, escritas en tools/escenas/dialogo_curso_*.py con la base pedagógica de O-20261217-3: Ausubel, Hadley, lectura dialógica).
+- [ ] Inicio, En casa, Hoy, EL JUEGO DE HOY (el juego del gato): en 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años sale la escena de la semana con su tema, su STEAM y los seis pasos de Lúa, cada uno con su pregunta y su respuesta con voz, uno detrás de otro
+  Evidencia: Código: lib/features/familias/views/xogo_de_hoxe_screen.dart (DialogoLuaXogo con Lúa, el tema, el STEAM y los seis pasos con pregunta y respuesta con voz) y hoxe_familias_screen.dart (_abrirXogo pasa la escena de la semana de 2 a 6). Test: test/features/xogo_escena_test.dart abre El juego de hoy con la escena de cada edad de 2 a 6 y pulsa Ver la respuesta y Siguiente pregunta en los seis pasos. Esto no lo he visto en un aparato.

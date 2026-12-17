@@ -280,6 +280,12 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 _toca.dia.semana,
                 _toca.dia.dia,
               ),
+              escena: widget.cursoId == 'curso_0_2'
+                  ? null
+                  : EscenasRepositorio.sync(widget.cursoId)?.da(
+                      _toca.dia.mesCalendario,
+                      _toca.dia.semana,
+                    ),
             ),
           ),
         )

@@ -8,6 +8,7 @@ import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/lua_pixel.dart';
 import '../../../core/brand/lua_valeria.dart';
+import '../../../core/curriculum/escenas.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
@@ -42,6 +43,7 @@ class XogoDeHoxeScreen extends StatefulWidget {
     this.plan,
     this.agora,
     this.timerController,
+    this.escena,
   });
 
   final DiaCalendarioDual dia;
@@ -59,6 +61,10 @@ class XogoDeHoxeScreen extends StatefulWidget {
   final DailyTprPlan? plan;
   final DateTime? agora;
   final SessionCountdownController? timerController;
+
+  /// O-20261217-5: de 2 a 6 años, la escena de la semana con el diálogo
+  /// escalonado de Lúa entra en el juego del gato.
+  final EscenaSemana? escena;
 
   @override
   State<XogoDeHoxeScreen> createState() => _XogoDeHoxeScreenState();
@@ -242,6 +248,15 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       height: 1.5,
                     ),
                   ),
+                  if (widget.escena case final e?
+                      when e.dialogo.isNotEmpty) ...[
+                    const SizedBox(height: 22),
+                    DialogoLuaXogo(
+                      escena: e,
+                      language: lang,
+                      audioService: widget.audioService,
+                    ),
+                  ],
                   if (tpr.isNotEmpty) ...[
                     const SizedBox(height: 22),
                     _Ingles(
@@ -559,6 +574,160 @@ class _BarraFeito extends StatelessWidget {
                     ),
                   ),
                 ),
+    );
+  }
+}
+
+/// O-20261217-5: la escena de la semana en el juego del gato. Lúa hace las
+/// preguntas una a una, de lo que ya sabe a lo que pasa en casa; la persona
+/// adulta escucha la pregunta, espera, ve la respuesta y pasa a la siguiente.
+class DialogoLuaXogo extends StatefulWidget {
+  const DialogoLuaXogo({
+    super.key,
+    required this.escena,
+    required this.language,
+    this.audioService,
+  });
+
+  final EscenaSemana escena;
+  final AppLanguage language;
+  final OfflineAudioService? audioService;
+
+  @override
+  State<DialogoLuaXogo> createState() => _DialogoLuaXogoState();
+}
+
+class _DialogoLuaXogoState extends State<DialogoLuaXogo> {
+  int _i = 0;
+  bool _resposta = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final lang = widget.language;
+    final isGl = lang == AppLanguage.gl;
+    final pasos = widget.escena.dialogo;
+    final p = pasos[_i];
+    final ultimo = _i == pasos.length - 1;
+    return Container(
+      key: const Key('xogo_escena'),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        border: Border.all(color: context.acento.withAlpha(90)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            widget.escena.tema.resolve(lang),
+            key: const Key('xogo_escena_tema'),
+            style: const TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.w800,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+          if (widget.escena.steam case final st?)
+            Text(
+              st.resolve(lang),
+              style: const TextStyle(
+                fontSize: 13.5,
+                color: AppTheme.textSecondary,
+                height: 1.35,
+              ),
+            ),
+          const SizedBox(height: 12),
+          Text(
+            '${isGl ? 'Paso' : 'Paso'} ${_i + 1} / ${pasos.length} · ${p.nomeFase.resolve(lang)}',
+            key: Key('xogo_escena_paso_${_i + 1}'),
+            style: TextStyle(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w800,
+              letterSpacing: 0.6,
+              color: context.acento,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              SaltoLua(
+                key: ValueKey('xogo_lua_$_i'),
+                alEntrar: true,
+                child: const LuaValeria(ancho: 64),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    BotonEscuchar(
+                      key: const Key('xogo_escena_pregunta'),
+                      audioService: widget.audioService,
+                      texto: p.en,
+                      language: AppLanguage.en,
+                      interfaz: lang,
+                      style: estiloIngles(p.en, paraNeno: true),
+                      descripcion: p.en,
+                    ),
+                    Text(
+                      p.significado.resolve(lang),
+                      style: const TextStyle(
+                        fontSize: 14,
+                        color: AppTheme.textSecondary,
+                        height: 1.3,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          if (_resposta) ...[
+            BotonEscuchar(
+              key: const Key('xogo_escena_resposta'),
+              audioService: widget.audioService,
+              texto: p.respuesta,
+              language: AppLanguage.en,
+              interfaz: lang,
+              style: estiloIngles(p.respuesta, paraNeno: true),
+              descripcion: p.respuesta,
+            ),
+            Text(
+              p.respuestaSignificado.resolve(lang),
+              style: const TextStyle(
+                fontSize: 14,
+                color: AppTheme.textSecondary,
+                height: 1.3,
+              ),
+            ),
+            const SizedBox(height: 10),
+          ],
+          Align(
+            alignment: Alignment.centerRight,
+            child: FilledButton(
+              key: const Key('xogo_escena_seguinte'),
+              onPressed: () => setState(() {
+                if (!_resposta) {
+                  _resposta = true;
+                } else {
+                  _resposta = false;
+                  _i = ultimo ? 0 : _i + 1;
+                }
+              }),
+              child: Text(
+                !_resposta
+                    ? (isGl ? 'Ver a resposta' : 'Ver la respuesta')
+                    : ultimo
+                        ? (isGl ? 'Volver empezar' : 'Volver a empezar')
+                        : (isGl ? 'Seguinte pregunta' : 'Siguiente pregunta'),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
