@@ -27,6 +27,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "tools"))
 from gen_escenas import nombra  # noqa: E402
+from voice_corpus import collect_locutions, estilo_ingles, normalize, voice_id  # noqa: E402
 # Los tipos que la tarjeta de Hoy sabe decir (escena_da_semana_card.dart).
 TIPOS = {"accion", "color", "con", "contiene", "contrario", "estacion", "lugar",
          "necesita", "partes", "peso", "protege", "sabor", "sensacion", "sonido",
@@ -55,6 +56,7 @@ def primera_vez() -> dict[str, tuple[int, int, int, int]]:
 def main() -> int:
     fallos: list[str] = []
     pos = primera_vez()
+    voces = {loc.id for loc in collect_locutions()}
     r = subprocess.run([sys.executable, str(RAIZ / "tools" / "gen_escenas.py"), "--check"],
                        capture_output=True, text=True)
     if r.returncode:
@@ -129,6 +131,11 @@ def main() -> int:
                         fallos.append(f"{n} paso {i}: le falta pregunta o respuesta en una lengua")
                     if d.get("palabra") not in pals or not pals[d["palabra"]]["lamina"]:
                         fallos.append(f"{n} paso {i}: {d.get('palabra')} no tiene lámina en la escena")
+                for i, d in enumerate(dia, 1):
+                    for t in (d.get("en", ""), d.get("r_en", "")):
+                        v = normalize(t)
+                        if v and voice_id(estilo_ingles(v, True), v, "en") not in voces:
+                            fallos.append(f"{n} paso {i}: «{t}» no está en el corpus de voz")
             for k, w in pals.items():
                 c = curso_de.get(w["id"])
                 if c is None:

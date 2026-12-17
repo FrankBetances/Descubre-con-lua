@@ -1053,6 +1053,15 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                 fonte = f"{escena['id']}/p{n}"
                 _one_neno(pregunta["en"], fonte, seen)
                 _add({"gl": pregunta["gl"], "es": pregunta["es"]}, "tutor", f"{fonte}/significado", seen)
+            # O-20261217-3: el diálogo de Lúa de 2 a 6 años. La pregunta y la
+            # respuesta ampliada se oyen en inglés (con su versión lenta) y su
+            # significado en gallego o castellano.
+            for n, paso in enumerate(escena.get("dialogo") or [], 1):
+                fonte = f"{escena['id']}/d{n}"
+                for en, gl, es, parte in ((paso["en"], paso["gl"], paso["es"], "pregunta"),
+                                          (paso["r_en"], paso["r_gl"], paso["r_es"], "respuesta")):
+                    _one_neno(en, f"{fonte}/{parte}", seen)
+                    _add({"gl": gl, "es": es}, "tutor", f"{fonte}/{parte}/significado", seen)
 
     return sorted(seen.values(), key=lambda e: (e.lang, e.style, e.id))
 
