@@ -45,7 +45,8 @@
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
           "importancia": 38.87,
-          "curriculum_order": 630
+          "curriculum_order": 630,
+          "lamina": "pal_cur_city"
         },
         {
           "id": "4_5.xaneiro.s1.building",
@@ -62,7 +63,8 @@
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
           "importancia": 11.21,
-          "curriculum_order": 631
+          "curriculum_order": 631,
+          "lamina": "pal_cur_building"
         },
         {
           "id": "4_5.xaneiro.s1.library",
@@ -820,7 +822,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 8.67,
-          "curriculum_order": 673
+          "curriculum_order": 673,
+          "lamina": "pal_cur_upstairs"
         },
         {
           "id": "0_2.xaneiro.s4.music-box",
@@ -1492,7 +1495,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 13.51,
-          "curriculum_order": 710
+          "curriculum_order": 710,
+          "lamina": "pal_cur_helicopter"
         },
         {
           "id": "2_3.xaneiro.s1.bus-stop",
@@ -2160,7 +2164,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 11.13,
-          "curriculum_order": 747
+          "curriculum_order": 747,
+          "lamina": "pal_cur_mechanic"
         },
         {
           "id": "4_5.xaneiro.s4.nurse",
@@ -2177,7 +2182,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 15.4,
-          "curriculum_order": 748
+          "curriculum_order": 748,
+          "lamina": "pal_cur_nurse"
         },
         {
           "id": "4_5.xaneiro.s4.farmer",
@@ -2212,7 +2218,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 750
+          "curriculum_order": 750,
+          "lamina": "pal_cur_dentist"
         },
         {
           "id": "4_5.xaneiro.s4.firefighter",

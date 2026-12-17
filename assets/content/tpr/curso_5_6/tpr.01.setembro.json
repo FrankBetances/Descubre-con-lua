@@ -27,7 +27,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 1
+          "curriculum_order": 1,
+          "lamina": "pal_cur_meeting"
         },
         {
           "id": "5_6.setembro.s1.idea",
@@ -80,7 +81,8 @@
           "semantic_field": "building_objects",
           "importancia": 43.03,
           "nivel": "prioritaria",
-          "curriculum_order": 4
+          "curriculum_order": 4,
+          "lamina": "pal_cur_plan"
         },
         {
           "id": "2_3.setembro.s2.my-turn",
@@ -729,7 +731,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.31,
           "nivel": "prioritaria",
-          "curriculum_order": 40
+          "curriculum_order": 40,
+          "lamina": "pal_cur_choose"
         },
         {
           "id": "5_6.setembro.s2.team-huddle-up",
@@ -1267,7 +1270,8 @@
           "semantic_field": "everyday_world",
           "importancia": 34.53,
           "nivel": "prioritaria",
-          "curriculum_order": 70
+          "curriculum_order": 70,
+          "lamina": "pal_cur_answer"
         },
         {
           "id": "5_6.setembro.s3.try",
@@ -1284,7 +1288,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 42.44,
-          "curriculum_order": 71
+          "curriculum_order": 71,
+          "lamina": "pal_cur_try"
         },
         {
           "id": "5_6.setembro.s3.think",
@@ -1301,7 +1306,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 46.77,
-          "curriculum_order": 72
+          "curriculum_order": 72,
+          "lamina": "pal_cur_think"
         },
         {
           "id": "2_3.xuno.s2.sandpit",
@@ -1856,7 +1862,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.08,
           "nivel": "prioritaria",
-          "curriculum_order": 103
+          "curriculum_order": 103,
+          "lamina": "pal_cur_promise"
         },
         {
           "id": "5_6.setembro.s2.decide",
@@ -1873,7 +1880,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.13,
           "nivel": "prioritaria",
-          "curriculum_order": 104
+          "curriculum_order": 104,
+          "lamina": "pal_cur_decide"
         },
         {
           "id": "5_6.setembro.s4.accept",
@@ -1890,7 +1898,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 18.55,
-          "curriculum_order": 105
+          "curriculum_order": 105,
+          "lamina": "pal_cur_accept"
         },
         {
           "id": "5_6.setembro.s2.solve",

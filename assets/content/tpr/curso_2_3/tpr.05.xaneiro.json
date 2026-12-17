@@ -315,7 +315,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 33.45,
-          "curriculum_order": 131
+          "curriculum_order": 131,
+          "lamina": "pal_cur_road"
         },
         {
           "id": "5_6.setembro.s1.suggest",
@@ -358,7 +359,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 17.72,
-          "curriculum_order": 133
+          "curriculum_order": 133,
+          "lamina": "pal_cur_sailing"
         },
         {
           "id": "2_3.xaneiro.s4.ship",
@@ -393,7 +395,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 15.26,
-          "curriculum_order": 135
+          "curriculum_order": 135,
+          "lamina": "pal_cur_passenger"
         },
         {
           "id": "2_3.xaneiro.s4.engine",
@@ -410,7 +413,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 32.22,
-          "curriculum_order": 136
+          "curriculum_order": 136,
+          "lamina": "pal_cur_engine"
         },
         {
           "id": "5_6.outubro.s3.joint",

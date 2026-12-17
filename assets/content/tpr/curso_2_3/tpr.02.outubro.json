@@ -251,7 +251,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 54.99,
-          "curriculum_order": 36
+          "curriculum_order": 36,
+          "lamina": "pal_cur_around"
         },
         {
           "id": "3_4.xaneiro.s3.wheel",
@@ -286,7 +287,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 59.56,
-          "curriculum_order": 38
+          "curriculum_order": 38,
+          "lamina": "pal_cur_again"
         },
         {
           "id": "3_4.outubro.s3.stand-up",
@@ -625,7 +627,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 56
+          "curriculum_order": 56,
+          "lamina": "pal_cur_shorts"
         },
         {
           "id": "3_4.xaneiro.s1.shoe",

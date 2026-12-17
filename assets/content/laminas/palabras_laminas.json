@@ -111,6 +111,26 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "abroad": {
+   "clave": "pal_cur_abroad",
+   "orixe": "banco",
+   "porque": "Fluent «Airplane»: enseña «abroad» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Airplane/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "accept": {
+   "clave": "pal_cur_accept",
+   "orixe": "banco",
+   "porque": "Fluent «Thumbs up»: enseña «accept» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Thumbs up/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "acorn": {
    "clave": "pal_acorn",
    "orixe": "banco",
@@ -139,6 +159,16 @@
    "asset": "tools/gen_laminas_tpr.py#acrobatic",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "across": {
+   "clave": "pal_cur_across",
+   "orixe": "banco",
+   "porque": "Fluent «Right arrow»: enseña «across» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Right arrow/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "across the road": {
@@ -181,6 +211,36 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "actor": {
+   "clave": "pal_cur_actor",
+   "orixe": "banco",
+   "porque": "Fluent «Performing arts»: enseña «actor» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Performing arts/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "actress": {
+   "clave": "pal_cur_actress",
+   "orixe": "banco",
+   "porque": "Fluent «Performing arts»: enseña «actress» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Performing arts/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "add": {
+   "clave": "pal_cur_add",
+   "orixe": "banco",
+   "porque": "Fluent «Plus»: enseña «add» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Plus/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "add one more": {
    "clave": "pal_add_one_more",
    "orixe": "nova",
@@ -201,12 +261,62 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "adventure": {
+   "clave": "pal_cur_adventure",
+   "orixe": "banco",
+   "porque": "Fluent «Compass»: enseña «adventure» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Compass/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "afraid": {
+   "clave": "pal_cur_afraid",
+   "orixe": "banco",
+   "porque": "Fluent «Fearful face»: enseña «afraid» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Fearful face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "after": {
+   "clave": "pal_cur_after",
+   "orixe": "banco",
+   "porque": "Fluent «Play button»: enseña «after» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Play button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "after running, the heart beats faster": {
    "clave": "pal_after_running_the_heart_beats_faster",
    "orixe": "composta",
    "porque": "Niño corriendo y corazón latiendo rápido tras el ejercicio.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#after_running_the_heart_beats_faster",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "again": {
+   "clave": "pal_cur_again",
+   "orixe": "banco",
+   "porque": "Fluent «Repeat button»: enseña «again» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Repeat button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "age": {
+   "clave": "pal_cur_age",
+   "orixe": "banco",
+   "porque": "Fluent «Birthday cake»: enseña «age» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Birthday cake/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -267,6 +377,26 @@
    "porque": "Ojos bien abiertos mirando atento: coincide con el gesto de abrir mucho los ojos.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Eyes/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "alien": {
+   "clave": "pal_cur_alien",
+   "orixe": "banco",
+   "porque": "Fluent «Alien»: enseña «alien» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Alien/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "alive": {
+   "clave": "pal_cur_alive",
+   "orixe": "banco",
+   "porque": "Fluent «Seedling»: enseña «alive» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Seedling/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -441,6 +571,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "angry": {
+   "clave": "pal_cur_angry",
+   "orixe": "banco",
+   "porque": "Fluent «Angry face»: enseña «angry» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Angry face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "animal": {
    "clave": "pal_animal",
    "orixe": "banco",
@@ -489,6 +629,16 @@
    "asset": "tools/gen_laminas_tpr.py#ankle",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "answer": {
+   "clave": "pal_cur_answer",
+   "orixe": "banco",
+   "porque": "Fluent «Check mark button»: enseña «answer» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Check mark button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "ant": {
@@ -601,6 +751,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "arm": {
+   "clave": "pal_cur_arm",
+   "orixe": "banco",
+   "porque": "Fluent «Flexed biceps»: enseña «arm» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Flexed biceps/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "armchair": {
    "clave": "pal_armchair",
    "orixe": "banco",
@@ -661,6 +821,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "around": {
+   "clave": "pal_cur_around",
+   "orixe": "banco",
+   "porque": "Fluent «Cyclone»: enseña «around» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Cyclone/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "around the fire": {
    "clave": "pal_around_the_fire",
    "orixe": "composta",
@@ -711,6 +881,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "ask": {
+   "clave": "pal_cur_ask",
+   "orixe": "banco",
+   "porque": "Fluent «White question mark»: enseña «ask» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/White question mark/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "ask for": {
    "clave": "pal_ask_for",
    "orixe": "nova",
@@ -719,6 +899,16 @@
    "asset": "tools/gen_laminas_tpr.py#ask_for",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "asleep": {
+   "clave": "pal_cur_asleep",
+   "orixe": "banco",
+   "porque": "Fluent «Sleeping face»: enseña «asleep» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sleeping face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "astronaut": {
@@ -829,6 +1019,16 @@
    "asset": "tools/gen_laminas_tpr.py#awake",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "away": {
+   "clave": "pal_cur_away",
+   "orixe": "banco",
+   "porque": "Fluent «Card file box»: enseña «away» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Card file box/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "baa": {
@@ -979,6 +1179,16 @@
    "asset": "tools/gen_laminas_tpr.py#badge",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "bag": {
+   "clave": "pal_cur_bag",
+   "orixe": "banco",
+   "porque": "Fluent «Backpack»: enseña «bag» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Backpack/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "bagpipes": {
@@ -1181,6 +1391,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "band": {
+   "clave": "pal_cur_band",
+   "orixe": "banco",
+   "porque": "Fluent «Musical notes»: enseña «band» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Musical notes/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "bandage": {
    "clave": "pal_venda",
    "orixe": "nova",
@@ -1317,6 +1537,16 @@
    "porque": "Patito y barquito flotando en el agua como juguetes de baño.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_0_2.py#bath_toy",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "bathroom": {
+   "clave": "pal_cur_bathroom",
+   "orixe": "banco",
+   "porque": "Fluent «Bathtub»: enseña «bathroom» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Bathtub/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -1521,6 +1751,16 @@
    "licencia": "Apache-2.0",
    "revisado": true
   },
+  "beat fast": {
+   "clave": "pal_cur_beat_fast",
+   "orixe": "banco",
+   "porque": "Fluent «Beating heart»: enseña «beat fast» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Beating heart/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "beat your chest": {
    "clave": "pal_beat_your_chest",
    "orixe": "composta",
@@ -1531,10 +1771,40 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "beautiful": {
+   "clave": "pal_cur_beautiful",
+   "orixe": "banco",
+   "porque": "Fluent «Sparkles»: enseña «beautiful» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sparkles/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "because": {
+   "clave": "pal_cur_because",
+   "orixe": "banco",
+   "porque": "Fluent «Link»: enseña «because» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Link/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "bed": {
    "clave": "pal_bed",
    "orixe": "banco",
    "porque": "Cama infantil con almohada y manta.",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Bed/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "bedroom": {
+   "clave": "pal_cur_bedroom",
+   "orixe": "banco",
+   "porque": "Fluent «Bed»: enseña «bedroom» o su gesto (currículo 2-6, O-20261217-7).",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Bed/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
@@ -1631,6 +1901,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "before": {
+   "clave": "pal_cur_before",
+   "orixe": "banco",
+   "porque": "Fluent «Reverse button»: enseña «before» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Reverse button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "before and after": {
    "clave": "pal_before_and_after",
    "orixe": "nova",
@@ -1647,6 +1927,16 @@
    "porque": "Punto de partida e inicio de un camino o actividad.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_5_6.py#beginning",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "behind": {
+   "clave": "pal_cur_behind",
+   "orixe": "banco",
+   "porque": "Fluent «Back arrow»: enseña «behind» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Back arrow/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -2351,6 +2641,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "blood": {
+   "clave": "pal_cur_blood",
+   "orixe": "banco",
+   "porque": "Fluent «Drop of blood»: enseña «blood» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Drop of blood/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "bloom": {
    "clave": "pal_bloom",
    "orixe": "composta",
@@ -2911,6 +3211,26 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "born": {
+   "clave": "pal_cur_born",
+   "orixe": "banco",
+   "porque": "Fluent «Baby»: enseña «born» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Baby/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "both": {
+   "clave": "pal_cur_both",
+   "orixe": "banco",
+   "porque": "Fluent «Two hearts»: enseña «both» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Two hearts/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "both sides": {
    "clave": "pal_both_sides",
    "orixe": "nova",
@@ -2939,6 +3259,16 @@
    "asset": "assets/brand/laminas/pal_bottle.json",
    "sha": "1973cc64",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "bottom": {
+   "clave": "pal_cur_bottom",
+   "orixe": "banco",
+   "porque": "Fluent «Downwards button»: enseña «bottom» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Downwards button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "bounce": {
@@ -3631,6 +3961,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "building": {
+   "clave": "pal_cur_building",
+   "orixe": "banco",
+   "porque": "Fluent «Office building»: enseña «building» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Office building/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "bulb": {
    "clave": "pal_bulb",
    "orixe": "banco",
@@ -3699,6 +4039,16 @@
    "asset": "tools/gen_laminas_tpr.py#buoyant",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "burn": {
+   "clave": "pal_cur_burn",
+   "orixe": "banco",
+   "porque": "Fluent «Fire»: enseña «burn» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Fire/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "burp": {
@@ -3871,6 +4221,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "buy": {
+   "clave": "pal_cur_buy",
+   "orixe": "banco",
+   "porque": "Fluent «Shopping cart»: enseña «buy» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Shopping cart/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "buy bread": {
    "clave": "pal_buy_bread",
    "orixe": "nova",
@@ -3911,12 +4271,32 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "by myself": {
+   "clave": "pal_cur_by_myself",
+   "orixe": "banco",
+   "porque": "Fluent «Raising hands»: enseña «by myself» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Raising hands/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "by the sea": {
    "clave": "pal_by_the_sea",
    "orixe": "composta",
    "porque": "Niño sentado a la orilla del mar mirando las olas.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#by_the_sea",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "bye": {
+   "clave": "pal_cur_bye",
+   "orixe": "banco",
+   "porque": "Fluent «Waving hand»: enseña «bye» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Waving hand/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -4089,6 +4469,16 @@
    "asset": "tools/gen_laminas_tpr.py#calm_down_corner",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "camp": {
+   "clave": "pal_cur_camp",
+   "orixe": "banco",
+   "porque": "Fluent «Camping»: enseña «camp» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Camping/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "campfire": {
@@ -4302,6 +4692,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "care": {
+   "clave": "pal_cur_care",
+   "orixe": "banco",
+   "porque": "Fluent «Hugging face»: enseña «care» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hugging face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "care for the sea": {
    "clave": "pal_care_for_the_sea",
    "orixe": "composta",
@@ -4348,6 +4748,16 @@
    "porque": "Olla muy caliente con ondas de calor y mano apartándose mientras se sopla.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#careful_it_s_hot",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "carefully": {
+   "clave": "pal_cur_carefully",
+   "orixe": "banco",
+   "porque": "Fluent «Pinching hand»: enseña «carefully» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Pinching hand/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -4410,6 +4820,16 @@
    "asset": "tools/gen_laminas_tpr.py#carol_singers",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "carrot": {
+   "clave": "pal_cur_carrot",
+   "orixe": "banco",
+   "porque": "Fluent «Carrot»: enseña «carrot» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Carrot/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "carrot stick": {
@@ -4582,6 +5002,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "cave": {
+   "clave": "pal_cur_cave",
+   "orixe": "banco",
+   "porque": "Fluent «Mountain»: enseña «cave» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Mountain/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "ceiling": {
    "clave": "pal_ceiling",
    "orixe": "nova",
@@ -4740,6 +5170,16 @@
    "asset": "tools/gen_laminas_tpr.py#chapel",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "character": {
+   "clave": "pal_cur_character",
+   "orixe": "banco",
+   "porque": "Fluent «Joker»: enseña «character» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Joker/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "chart": {
@@ -4932,6 +5372,36 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "chicken": {
+   "clave": "pal_cur_chicken",
+   "orixe": "banco",
+   "porque": "Fluent «Chicken»: enseña «chicken» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Chicken/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "child": {
+   "clave": "pal_cur_child",
+   "orixe": "banco",
+   "porque": "Fluent «Child»: enseña «child» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Child/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "children": {
+   "clave": "pal_cur_children",
+   "orixe": "banco",
+   "porque": "Fluent «Children crossing»: enseña «children» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Children crossing/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "chilly": {
    "clave": "pal_chilly",
    "orixe": "nova",
@@ -5022,6 +5492,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "choose": {
+   "clave": "pal_cur_choose",
+   "orixe": "banco",
+   "porque": "Fluent «Check box with check»: enseña «choose» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Check box with check/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "choose fruit": {
    "clave": "pal_choose_fruit",
    "orixe": "nova",
@@ -5050,6 +5530,16 @@
    "asset": "tools/gen_laminas_tpr.py#choppy",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "chopsticks": {
+   "clave": "pal_cur_chopsticks",
+   "orixe": "banco",
+   "porque": "Fluent «Chopsticks»: enseña «chopsticks» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Chopsticks/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "chore": {
@@ -5130,6 +5620,16 @@
    "asset": "tools/gen_laminas_tpr.py#circular",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "city": {
+   "clave": "pal_cur_city",
+   "orixe": "banco",
+   "porque": "Fluent «Cityscape»: enseña «city» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Cityscape/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "city lights": {
@@ -5582,6 +6082,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "clothes": {
+   "clave": "pal_cur_clothes",
+   "orixe": "banco",
+   "porque": "Fluent «Womans clothes»: enseña «clothes» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Womans clothes/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "clothes peg": {
    "clave": "pal_clothes_peg",
    "orixe": "nova",
@@ -5622,6 +6132,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "clown": {
+   "clave": "pal_cur_clown",
+   "orixe": "banco",
+   "porque": "Fluent «Clown face»: enseña «clown» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Clown face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "clown nose": {
    "clave": "pal_clown_nose",
    "orixe": "nova",
@@ -5650,6 +6170,16 @@
    "asset": "tools/gen_laminas_tpr.py#clue",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "coast": {
+   "clave": "pal_cur_coast",
+   "orixe": "banco",
+   "porque": "Fluent «Desert island»: enseña «coast» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Desert island/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "coat": {
@@ -5700,6 +6230,16 @@
    "asset": "tools/gen_laminas_tpr.py#cockle",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "coconut": {
+   "clave": "pal_cur_coconut",
+   "orixe": "banco",
+   "porque": "Fluent «Coconut»: enseña «coconut» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Coconut/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "code": {
@@ -6092,6 +6632,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "concert": {
+   "clave": "pal_cur_concert",
+   "orixe": "banco",
+   "porque": "Fluent «Musical score»: enseña «concert» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Musical score/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "condense": {
    "clave": "pal_condense",
    "orixe": "nova",
@@ -6220,6 +6770,16 @@
    "asset": "tools/gen_laminas_tpr.py#cook",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "cooker": {
+   "clave": "pal_cur_cooker",
+   "orixe": "banco",
+   "porque": "Fluent «Cooking»: enseña «cooker» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Cooking/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "cool": {
@@ -6422,6 +6982,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "cough": {
+   "clave": "pal_cur_cough",
+   "orixe": "banco",
+   "porque": "Fluent «Face with medical mask»: enseña «cough» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Face with medical mask/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "count": {
    "clave": "pal_count",
    "orixe": "nova",
@@ -6538,6 +7108,16 @@
    "porque": "Huellas midiendo la distancia en pasos.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_5_6.py#counting_steps_measured",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "cover": {
+   "clave": "pal_cur_cover",
+   "orixe": "banco",
+   "porque": "Fluent «Face with hand over mouth»: enseña «cover» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Face with hand over mouth/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -6748,6 +7328,16 @@
    "porque": "Paleta de colores, pincel y chispas de imaginación.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_5_6.py#creative",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "creature": {
+   "clave": "pal_cur_creature",
+   "orixe": "banco",
+   "porque": "Fluent «Bug»: enseña «creature» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Bug/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -7082,6 +7672,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "cupboard": {
+   "clave": "pal_cur_cupboard",
+   "orixe": "banco",
+   "porque": "Fluent «File cabinet»: enseña «cupboard» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/File cabinet/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "curl into a ball": {
    "clave": "pal_bola",
    "orixe": "nova",
@@ -7128,6 +7728,16 @@
    "porque": "Cuerpo hecho bolita pequeñita en el suelo como una semilla.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_3_4.py#curl_up_small_like_a_tiny_seed",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "curly": {
+   "clave": "pal_cur_curly",
+   "orixe": "banco",
+   "porque": "Fluent «Person curly hair»: enseña «curly» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Person curly hair/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -7282,6 +7892,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "dad": {
+   "clave": "pal_cur_dad",
+   "orixe": "banco",
+   "porque": "Fluent «Man»: enseña «dad» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Man/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "daddy": {
    "clave": "pal_daddy",
    "orixe": "composta",
@@ -7402,6 +8022,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "dark green": {
+   "clave": "pal_cur_dark_green",
+   "orixe": "banco",
+   "porque": "Fluent «Evergreen tree»: enseña «dark green» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Evergreen tree/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "darker": {
    "clave": "pal_darker",
    "orixe": "nova",
@@ -7468,6 +8098,16 @@
    "porque": "Apretón de manos cerrando un buen trato.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_5_6.py#deal_handshake",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "decide": {
+   "clave": "pal_cur_decide",
+   "orixe": "banco",
+   "porque": "Fluent «Balance scale»: enseña «decide» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Balance scale/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -7600,6 +8240,16 @@
    "asset": "tools/gen_laminas_tpr.py#den",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "dentist": {
+   "clave": "pal_cur_dentist",
+   "orixe": "banco",
+   "porque": "Fluent «Tooth»: enseña «dentist» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Tooth/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "depart": {
@@ -7782,6 +8432,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "dinner": {
+   "clave": "pal_cur_dinner",
+   "orixe": "banco",
+   "porque": "Fluent «Pot of food»: enseña «dinner» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Pot of food/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "dip": {
    "clave": "pal_dip",
    "orixe": "nova",
@@ -7840,6 +8500,26 @@
    "asset": "tools/gen_laminas_tpr.py#dirty",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "dirty water": {
+   "clave": "pal_cur_dirty_water",
+   "orixe": "banco",
+   "porque": "Fluent «Non-potable water»: enseña «dirty water» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Non-potable water/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "disagree": {
+   "clave": "pal_cur_disagree",
+   "orixe": "banco",
+   "porque": "Fluent «Person gesturing no»: enseña «disagree» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Person gesturing no/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "disco": {
@@ -8972,6 +9652,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "electricity": {
+   "clave": "pal_cur_electricity",
+   "orixe": "banco",
+   "porque": "Fluent «High voltage»: enseña «electricity» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/High voltage/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "elephant": {
    "clave": "pal_elephant",
    "orixe": "banco",
@@ -9022,6 +9712,26 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "end": {
+   "clave": "pal_cur_end",
+   "orixe": "banco",
+   "porque": "Fluent «Chequered flag»: enseña «end» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Chequered flag/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "energy": {
+   "clave": "pal_cur_energy",
+   "orixe": "banco",
+   "porque": "Fluent «Battery»: enseña «energy» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Battery/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "energy saver": {
    "clave": "pal_energy_saver",
    "orixe": "nova",
@@ -9032,6 +9742,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "engine": {
+   "clave": "pal_cur_engine",
+   "orixe": "banco",
+   "porque": "Fluent «Gear»: enseña «engine» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Gear/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "enormous": {
    "clave": "pal_enormous",
    "orixe": "nova",
@@ -9040,6 +9760,16 @@
    "asset": "tools/gen_laminas_tpr.py#enormous",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "enough": {
+   "clave": "pal_cur_enough",
+   "orixe": "banco",
+   "porque": "Fluent «Raised hand»: enseña «enough» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Raised hand/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "enter on the left and exit on the right": {
@@ -9070,6 +9800,16 @@
    "asset": "tools/gen_laminas_tpr.py#equal",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "eraser": {
+   "clave": "pal_cur_eraser",
+   "orixe": "banco",
+   "porque": "Fluent «Pencil»: enseña «eraser» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Pencil/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "escalator": {
@@ -9352,6 +10092,26 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "excited": {
+   "clave": "pal_cur_excited",
+   "orixe": "banco",
+   "porque": "Fluent «Star-struck»: enseña «excited» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Star-struck/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "exercise": {
+   "clave": "pal_cur_exercise",
+   "orixe": "banco",
+   "porque": "Fluent «Person lifting weights»: enseña «exercise» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Person lifting weights/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "exercise book": {
    "clave": "pal_exercise_book",
    "orixe": "nova",
@@ -9380,6 +10140,16 @@
    "asset": "tools/gen_laminas_tpr.py#experiment",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "explain": {
+   "clave": "pal_cur_explain",
+   "orixe": "banco",
+   "porque": "Fluent «Left speech bubble»: enseña «explain» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Left speech bubble/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "explore": {
@@ -9498,6 +10268,16 @@
    "porque": "Paleta de colores y punto pintado en la mejilla.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_0_2.py#face_paint",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "factory": {
+   "clave": "pal_cur_factory",
+   "orixe": "banco",
+   "porque": "Fluent «Factory»: enseña «factory» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Factory/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -9932,6 +10712,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "feeling": {
+   "clave": "pal_cur_feeling",
+   "orixe": "banco",
+   "porque": "Fluent «Red heart»: enseña «feeling» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Red heart/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "feelings chart": {
    "clave": "pal_feelings_chart",
    "orixe": "nova",
@@ -9972,12 +10762,32 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "festival": {
+   "clave": "pal_cur_festival",
+   "orixe": "banco",
+   "porque": "Fluent «Party popper»: enseña «festival» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Party popper/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "festive": {
    "clave": "pal_festive",
    "orixe": "composta",
    "porque": "Ambiente festivo con banderines, globo y niño bailando alegre.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#festive",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "few": {
+   "clave": "pal_cur_few",
+   "orixe": "banco",
+   "porque": "Fluent «Pinching hand»: enseña «few» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Pinching hand/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -9990,6 +10800,16 @@
    "asset": "tools/gen_laminas_tpr.py#fewest",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "field": {
+   "clave": "pal_cur_field",
+   "orixe": "banco",
+   "porque": "Fluent «Sheaf of rice»: enseña «field» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sheaf of rice/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "fill": {
@@ -10392,6 +11212,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "fishing": {
+   "clave": "pal_cur_fishing",
+   "orixe": "banco",
+   "porque": "Fluent «Fishing pole»: enseña «fishing» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Fishing pole/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "fishing boat": {
    "clave": "pal_fishing_boat",
    "orixe": "composta",
@@ -10460,6 +11290,16 @@
    "asset": "tools/gen_laminas_escoita.py#five",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "flag": {
+   "clave": "pal_cur_flag",
+   "orixe": "banco",
+   "porque": "Fluent «Triangular flag»: enseña «flag» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Triangular flag/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "flamingo pose": {
@@ -10782,6 +11622,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "flower shape": {
+   "clave": "pal_cur_flower_shape",
+   "orixe": "banco",
+   "porque": "Fluent «Hibiscus»: enseña «flower shape» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hibiscus/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "flowerpot": {
    "clave": "pal_flowerpot",
    "orixe": "nova",
@@ -10850,6 +11700,16 @@
    "asset": "tools/gen_laminas_4_5.py#fly_action",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "fly away": {
+   "clave": "pal_cur_fly_away",
+   "orixe": "banco",
+   "porque": "Fluent «Dove»: enseña «fly away» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Dove/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "fly away, bird": {
@@ -10930,6 +11790,16 @@
    "asset": "tools/gen_laminas_tpr.py#foamy_mouth",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "fog": {
+   "clave": "pal_cur_fog",
+   "orixe": "banco",
+   "porque": "Fluent «Fog»: enseña «fog» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Fog/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "foggy": {
@@ -11040,6 +11910,16 @@
    "asset": "tools/gen_laminas_tpr.py#follow_with_eyes",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "food": {
+   "clave": "pal_cur_food",
+   "orixe": "banco",
+   "porque": "Fluent «Pot of food»: enseña «food» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Pot of food/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "food plate": {
@@ -11248,6 +12128,16 @@
    "porque": "Niño o niña tiritando helada entre copos de nieve y líneas de temblor.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#freezing",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "fresh air": {
+   "clave": "pal_cur_fresh_air",
+   "orixe": "banco",
+   "porque": "Fluent «Wind face»: enseña «fresh air» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Wind face/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -11502,6 +12392,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "fruit": {
+   "clave": "pal_cur_fruit",
+   "orixe": "banco",
+   "porque": "Fluent «Red apple»: enseña «fruit» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Red apple/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "fruit bowl": {
    "clave": "pal_fruit_bowl",
    "orixe": "nova",
@@ -11622,6 +12522,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "funny song": {
+   "clave": "pal_cur_funny_song",
+   "orixe": "banco",
+   "porque": "Fluent «Musical note»: enseña «funny song» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Musical note/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "furry": {
    "clave": "pal_furry",
    "orixe": "composta",
@@ -11638,6 +12548,16 @@
    "porque": "Abrigo peludo y esponjoso abrazado con cariño.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#furry_coat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "future": {
+   "clave": "pal_cur_future",
+   "orixe": "banco",
+   "porque": "Fluent «Rocket»: enseña «future» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Rocket/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -11688,6 +12608,16 @@
    "porque": "Caballo galopando junto a niño dando zancadas de galope con brazos recogidos.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_4_5.py#gallop_wild_horse",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "game": {
+   "clave": "pal_cur_game",
+   "orixe": "banco",
+   "porque": "Fluent «Game die»: enseña «game» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Game die/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -11992,6 +12922,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "girl": {
+   "clave": "pal_cur_girl",
+   "orixe": "banco",
+   "porque": "Fluent «Girl»: enseña «girl» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Girl/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "give": {
    "clave": "pal_give",
    "orixe": "nova",
@@ -12082,6 +13022,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "glasses": {
+   "clave": "pal_cur_glasses",
+   "orixe": "banco",
+   "porque": "Fluent «Glasses»: enseña «glasses» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Glasses/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "glassy": {
    "clave": "pal_glassy",
    "orixe": "nova",
@@ -12160,6 +13110,16 @@
    "asset": "tools/gen_laminas_tpr.py#glossy_black",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "glove": {
+   "clave": "pal_cur_glove",
+   "orixe": "banco",
+   "porque": "Fluent «Gloves»: enseña «glove» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Gloves/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "glove puppet": {
@@ -12512,6 +13472,26 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "grandparent": {
+   "clave": "pal_cur_grandparent",
+   "orixe": "banco",
+   "porque": "Fluent «Older person»: enseña «grandparent» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Older person/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "grape": {
+   "clave": "pal_cur_grape",
+   "orixe": "banco",
+   "porque": "Fluent «Grapes»: enseña «grape» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Grapes/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "grapes": {
    "clave": "pal_grapes",
    "orixe": "banco",
@@ -12568,6 +13548,16 @@
    "porque": "Queso moviéndose arriba y abajo sobre rallador metálico soltando virutas.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#grate",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "gray": {
+   "clave": "pal_cur_gray",
+   "orixe": "banco",
+   "porque": "Fluent «Rock»: enseña «gray» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Rock/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -12670,6 +13660,16 @@
    "asset": "tools/gen_laminas_tpr.py#gritty",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "ground": {
+   "clave": "pal_cur_ground",
+   "orixe": "banco",
+   "porque": "Fluent «Brick»: enseña «ground» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Brick/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "group": {
@@ -12812,6 +13812,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "guess": {
+   "clave": "pal_cur_guess",
+   "orixe": "banco",
+   "porque": "Fluent «Red question mark»: enseña «guess» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Red question mark/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "guess who's behind the mask": {
    "clave": "pal_guess_who_s_behind_the_mask",
    "orixe": "composta",
@@ -12870,6 +13880,16 @@
    "asset": "tools/gen_laminas_tpr.py#gutter",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "gym": {
+   "clave": "pal_cur_gym",
+   "orixe": "banco",
+   "porque": "Fluent «Person lifting weights»: enseña «gym» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Person lifting weights/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "ha, ha, ha": {
@@ -13038,6 +14058,16 @@
    "porque": "Toalla colgada junto a dos manos secándose.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_0_2.py#hand_towel",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "hand up": {
+   "clave": "pal_cur_hand_up",
+   "orixe": "banco",
+   "porque": "Fluent «Raised hand»: enseña «hand up» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Raised hand/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -13522,6 +14552,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "health": {
+   "clave": "pal_cur_health",
+   "orixe": "banco",
+   "porque": "Fluent «Green apple»: enseña «health» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Green apple/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "healthy": {
    "clave": "pal_healthy",
    "orixe": "composta",
@@ -13642,6 +14682,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "heat": {
+   "clave": "pal_cur_heat",
+   "orixe": "banco",
+   "porque": "Fluent «Hot face»: enseña «heat» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hot face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "heater": {
    "clave": "pal_heater",
    "orixe": "nova",
@@ -13758,6 +14808,16 @@
    "porque": "Torre de tres bloques junto a flecha vertical mostrando la altura.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_p9.py#height",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "helicopter": {
+   "clave": "pal_cur_helicopter",
+   "orixe": "banco",
+   "porque": "Fluent «Helicopter»: enseña «helicopter» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Helicopter/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -14042,6 +15102,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "hi": {
+   "clave": "pal_cur_hi",
+   "orixe": "banco",
+   "porque": "Fluent «Waving hand»: enseña «hi» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Waving hand/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "hidden": {
    "clave": "pal_hidden",
    "orixe": "nova",
@@ -14242,6 +15312,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "history": {
+   "clave": "pal_cur_history",
+   "orixe": "banco",
+   "porque": "Fluent «Scroll»: enseña «history» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Scroll/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "hive": {
    "clave": "pal_hive",
    "orixe": "nova",
@@ -14410,6 +15490,16 @@
    "asset": "tools/gen_laminas_tpr.py#hold_your_hat",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "hole": {
+   "clave": "pal_cur_hole",
+   "orixe": "banco",
+   "porque": "Fluent «Hole»: enseña «hole» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hole/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "holiday": {
@@ -14932,6 +16022,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "hundred": {
+   "clave": "pal_cur_hundred",
+   "orixe": "banco",
+   "porque": "Fluent «Hundred points»: enseña «hundred» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hundred points/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "hungry": {
    "clave": "pal_hungry",
    "orixe": "composta",
@@ -15352,6 +16452,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "ice skates": {
+   "clave": "pal_cur_ice_skates",
+   "orixe": "banco",
+   "porque": "Fluent «Ice skate»: enseña «ice skates» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Ice skate/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "iceberg": {
    "clave": "pal_iceberg",
    "orixe": "nova",
@@ -15662,6 +16772,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "important": {
+   "clave": "pal_cur_important",
+   "orixe": "banco",
+   "porque": "Fluent «Double exclamation mark»: enseña «important» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Double exclamation mark/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "in": {
    "clave": "pal_in",
    "orixe": "nova",
@@ -15860,6 +16980,16 @@
    "asset": "tools/laminas_0_2_nucleo.py#02_in_out_in",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "insect": {
+   "clave": "pal_cur_insect",
+   "orixe": "banco",
+   "porque": "Fluent «Lady beetle»: enseña «insect» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Lady beetle/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "inside": {
@@ -16282,6 +17412,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "jeans": {
+   "clave": "pal_cur_jeans",
+   "orixe": "banco",
+   "porque": "Fluent «Jeans»: enseña «jeans» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Jeans/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "jelly": {
    "clave": "pal_jelly",
    "orixe": "nova",
@@ -16342,6 +17482,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "job": {
+   "clave": "pal_cur_job",
+   "orixe": "banco",
+   "porque": "Fluent «Briefcase»: enseña «job» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Briefcase/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "jog": {
    "clave": "pal_jog",
    "orixe": "nova",
@@ -16360,6 +17510,16 @@
    "asset": "tools/gen_laminas_tpr.py#joint",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "joke": {
+   "clave": "pal_cur_joke",
+   "orixe": "banco",
+   "porque": "Fluent «Face with tears of joy»: enseña «joke» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Face with tears of joy/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "jolly": {
@@ -16862,6 +18022,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "knife": {
+   "clave": "pal_cur_knife",
+   "orixe": "banco",
+   "porque": "Fluent «Kitchen knife»: enseña «knife» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Kitchen knife/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "knight": {
    "clave": "pal_knight",
    "orixe": "composta",
@@ -16980,6 +18150,16 @@
    "asset": "tools/gen_laminas_tpr.py#ladybird_spots",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "lake": {
+   "clave": "pal_cur_lake",
+   "orixe": "banco",
+   "porque": "Fluent «National park»: enseña «lake» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/National park/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "lamb": {
@@ -17352,6 +18532,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "learn": {
+   "clave": "pal_cur_learn",
+   "orixe": "banco",
+   "porque": "Fluent «Open book»: enseña «learn» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Open book/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "learn to walk": {
    "clave": "pal_learn_to_walk",
    "orixe": "nova",
@@ -17552,6 +18742,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "letter": {
+   "clave": "pal_cur_letter",
+   "orixe": "banco",
+   "porque": "Fluent «Envelope»: enseña «letter» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Envelope/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "level": {
    "clave": "pal_level",
    "orixe": "nova",
@@ -17602,6 +18802,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "lie": {
+   "clave": "pal_cur_lie",
+   "orixe": "banco",
+   "porque": "Fluent «Person in bed»: enseña «lie» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Person in bed/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "lie on the grass": {
    "clave": "pal_lie_on_the_grass",
    "orixe": "composta",
@@ -17620,6 +18830,16 @@
    "asset": "tools/gen_laminas_tpr.py#lie_still",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "life": {
+   "clave": "pal_cur_life",
+   "orixe": "banco",
+   "porque": "Fluent «Herb»: enseña «life» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Herb/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "life jacket": {
@@ -17708,6 +18928,16 @@
    "porque": "Bombilla amarilla encendida.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Light bulb/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "light green": {
+   "clave": "pal_cur_light_green",
+   "orixe": "banco",
+   "porque": "Fluent «Seedling»: enseña «light green» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Seedling/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -17848,6 +19078,16 @@
    "porque": "Gato estirando el lomo y niño estirándose en el suelo como él.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#like_a_cat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "lime": {
+   "clave": "pal_cur_lime",
+   "orixe": "banco",
+   "porque": "Fluent «Lime»: enseña «lime» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Lime/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -18082,6 +19322,36 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "live": {
+   "clave": "pal_cur_live",
+   "orixe": "banco",
+   "porque": "Fluent «House with garden»: enseña «live» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/House with garden/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "living room": {
+   "clave": "pal_cur_living_room",
+   "orixe": "banco",
+   "porque": "Fluent «Couch and lamp»: enseña «living room» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Couch and lamp/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "lizard": {
+   "clave": "pal_cur_lizard",
+   "orixe": "banco",
+   "porque": "Fluent «Lizard»: enseña «lizard» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Lizard/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "load": {
    "clave": "pal_load",
    "orixe": "nova",
@@ -18120,6 +19390,16 @@
    "asset": "tools/gen_laminas_tpr.py#long",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "long ago": {
+   "clave": "pal_cur_long_ago",
+   "orixe": "banco",
+   "porque": "Fluent «Sauropod»: enseña «long ago» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sauropod/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "long straw is low, short high": {
@@ -18170,6 +19450,16 @@
    "asset": "tools/gen_laminas_tpr.py#look",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "look after": {
+   "clave": "pal_cur_look_after",
+   "orixe": "banco",
+   "porque": "Fluent «Heart hands»: enseña «look after» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Heart hands/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "look after animals": {
@@ -18340,6 +19630,16 @@
    "asset": "tools/gen_laminas_tpr.py#look_closely",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "look for": {
+   "clave": "pal_cur_look_for",
+   "orixe": "banco",
+   "porque": "Fluent «Magnifying glass tilted left»: enseña «look for» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Magnifying glass tilted left/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "look for a hair": {
@@ -18632,6 +19932,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "lose": {
+   "clave": "pal_cur_lose",
+   "orixe": "banco",
+   "porque": "Fluent «Thumbs down»: enseña «lose» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Thumbs down/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "lost": {
    "clave": "pal_lost",
    "orixe": "nova",
@@ -18722,6 +20032,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "lunch": {
+   "clave": "pal_cur_lunch",
+   "orixe": "banco",
+   "porque": "Fluent «Fork and knife with plate»: enseña «lunch» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Fork and knife with plate/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "lunch mat": {
    "clave": "pal_lunch_mat",
    "orixe": "nova",
@@ -18768,6 +20088,16 @@
    "porque": "Pulmones rosados ilustrados.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Lungs/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "machine": {
+   "clave": "pal_cur_machine",
+   "orixe": "banco",
+   "porque": "Fluent «Gear»: enseña «machine» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Gear/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -18888,6 +20218,16 @@
    "porque": "Mango maduro amarillo y rojo.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Mango/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "many": {
+   "clave": "pal_cur_many",
+   "orixe": "banco",
+   "porque": "Fluent «Hundred points»: enseña «many» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hundred points/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -19263,12 +20603,32 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "mechanic": {
+   "clave": "pal_cur_mechanic",
+   "orixe": "banco",
+   "porque": "Fluent «Mechanic»: enseña «mechanic» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Mechanic/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "meet the sea": {
    "clave": "pal_meet_the_sea",
    "orixe": "composta",
    "porque": "Niño llegando por la orilla del prado hasta encontrarse con las olas del mar.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_4_5.py#meet_the_sea",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "meeting": {
+   "clave": "pal_cur_meeting",
+   "orixe": "banco",
+   "porque": "Fluent «Busts in silhouette»: enseña «meeting» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Busts in silhouette/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -19299,6 +20659,16 @@
    "porque": "Cubito de hielo derritiéndose hasta convertirse en charco de agua líquida.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#melted_water",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "memory": {
+   "clave": "pal_cur_memory",
+   "orixe": "banco",
+   "porque": "Fluent «Framed picture»: enseña «memory» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Framed picture/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -19381,6 +20751,16 @@
    "asset": "tools/gen_laminas_tpr.py#messy",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "metre": {
+   "clave": "pal_cur_metre",
+   "orixe": "banco",
+   "porque": "Fluent «Straight ruler»: enseña «metre» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Straight ruler/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "metronome": {
@@ -19523,6 +20903,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "mistake": {
+   "clave": "pal_cur_mistake",
+   "orixe": "banco",
+   "porque": "Fluent «Red exclamation mark»: enseña «mistake» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Red exclamation mark/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "misty": {
    "clave": "pal_misty",
    "orixe": "nova",
@@ -19603,12 +20993,32 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "money": {
+   "clave": "pal_cur_money",
+   "orixe": "banco",
+   "porque": "Fluent «Coin»: enseña «money» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Coin/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "monkey": {
    "clave": "pal_monkey",
    "orixe": "banco",
    "porque": "Mono marrón con cola larga.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Monkey/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "monster": {
+   "clave": "pal_cur_monster",
+   "orixe": "banco",
+   "porque": "Fluent «Alien monster»: enseña «monster» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Alien monster/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -19661,6 +21071,16 @@
    "asset": "tools/gen_laminas_tpr.py#moonlight",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "more": {
+   "clave": "pal_cur_more",
+   "orixe": "banco",
+   "porque": "Fluent «Plus»: enseña «more» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Plus/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "more juice in my cup": {
@@ -19723,6 +21143,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "mother": {
+   "clave": "pal_cur_mother",
+   "orixe": "banco",
+   "porque": "Fluent «Woman»: enseña «mother» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Woman/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "mother bird": {
    "clave": "pal_mother_bird",
    "orixe": "composta",
@@ -19779,6 +21209,16 @@
    "porque": "Ratón blanco de orejas redondas.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Mouse/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "moustache": {
+   "clave": "pal_cur_moustache",
+   "orixe": "banco",
+   "porque": "Fluent «Man beard»: enseña «moustache» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Man beard/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -19891,6 +21331,16 @@
    "asset": "tools/gen_laminas_tpr.py#multicoloured",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "mum": {
+   "clave": "pal_cur_mum",
+   "orixe": "banco",
+   "porque": "Fluent «Woman»: enseña «mum» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Woman/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "mummy": {
@@ -20019,6 +21469,16 @@
    "porque": "Silla en el centro con notas musicales y niño caminando alrededor.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#musical_chairs",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "musician": {
+   "clave": "pal_cur_musician",
+   "orixe": "banco",
+   "porque": "Fluent «Saxophone»: enseña «musician» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Saxophone/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -20183,6 +21643,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "name": {
+   "clave": "pal_cur_name",
+   "orixe": "banco",
+   "porque": "Fluent «Name badge»: enseña «name» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Name badge/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "name tag": {
    "clave": "pal_name_tag",
    "orixe": "nova",
@@ -20251,6 +21721,16 @@
    "asset": "tools/gen_laminas_tpr.py#nappy_time",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "narrow": {
+   "clave": "pal_cur_narrow",
+   "orixe": "banco",
+   "porque": "Fluent «Straight ruler»: enseña «narrow» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Straight ruler/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "narrow street": {
@@ -20363,6 +21843,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "need": {
+   "clave": "pal_cur_need",
+   "orixe": "banco",
+   "porque": "Fluent «Palms up together»: enseña «need» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Palms up together/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "neigh": {
    "clave": "pal_neigh",
    "orixe": "nova",
@@ -20379,6 +21869,16 @@
    "porque": "Dos vecinos en casas contiguas saludándose alegres de ventana a puerta.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#neighbour",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "nervous": {
+   "clave": "pal_cur_nervous",
+   "orixe": "banco",
+   "porque": "Fluent «Anxious face with sweat»: enseña «nervous» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Anxious face with sweat/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -20413,6 +21913,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "net": {
+   "clave": "pal_cur_net",
+   "orixe": "banco",
+   "porque": "Fluent «Goal net»: enseña «net» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Goal net/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "never have we hidden the treasure so well": {
    "clave": "pal_never_hidden_treasure",
    "orixe": "composta",
@@ -20431,6 +21941,16 @@
    "asset": "assets/brand/laminas/pal_touch.json",
    "sha": "1973cc64",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "new school": {
+   "clave": "pal_cur_new_school",
+   "orixe": "banco",
+   "porque": "Fluent «School»: enseña «new school» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/School/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "new year": {
@@ -20463,6 +21983,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "next": {
+   "clave": "pal_cur_next",
+   "orixe": "banco",
+   "porque": "Fluent «Next track button»: enseña «next» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Next track button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "next in line": {
    "clave": "pal_next_in_line",
    "orixe": "nova",
@@ -20481,6 +22011,16 @@
    "asset": "tools/gen_laminas_tpr.py#next_stop",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "next to": {
+   "clave": "pal_cur_next_to",
+   "orixe": "banco",
+   "porque": "Fluent «Left-right arrow»: enseña «next to» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Left-right arrow/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "nibble": {
@@ -20531,6 +22071,16 @@
    "asset": "tools/laminas_0_2_nucleo.py#02_night_night",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "night sky": {
+   "clave": "pal_cur_night_sky",
+   "orixe": "banco",
+   "porque": "Fluent «Night with stars»: enseña «night sky» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Night with stars/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "nimble-footed": {
@@ -20591,6 +22141,16 @@
    "asset": "tools/gen_laminas_tpr.py#nod",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "noise": {
+   "clave": "pal_cur_noise",
+   "orixe": "banco",
+   "porque": "Fluent «Loudspeaker»: enseña «noise» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Loudspeaker/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "noisy": {
@@ -20673,6 +22233,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "notice": {
+   "clave": "pal_cur_notice",
+   "orixe": "banco",
+   "porque": "Fluent «Eyes»: enseña «notice» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Eyes/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "now draw that tiny hair": {
    "clave": "pal_draw",
    "orixe": "reutilizada",
@@ -20723,6 +22293,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "nurse": {
+   "clave": "pal_cur_nurse",
+   "orixe": "banco",
+   "porque": "Fluent «Health worker»: enseña «nurse» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Health worker/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "nursery": {
    "clave": "pal_nursery",
    "orixe": "composta",
@@ -20739,6 +22319,16 @@
    "porque": "Libro abierto de canciones infantiles acompañado de notas musicales.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#nursery_rhyme",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "nut": {
+   "clave": "pal_cur_nut",
+   "orixe": "banco",
+   "porque": "Fluent «Peanuts»: enseña «nut» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Peanuts/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -20843,6 +22433,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "ocean floor": {
+   "clave": "pal_cur_ocean_floor",
+   "orixe": "banco",
+   "porque": "Fluent «Coral»: enseña «ocean floor» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Coral/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "octopus": {
    "clave": "pal_octopus",
    "orixe": "banco",
@@ -20891,6 +22491,16 @@
    "asset": "tools/gen_laminas_tpr.py#old",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "old days": {
+   "clave": "pal_cur_old_days",
+   "orixe": "banco",
+   "porque": "Fluent «Old key»: enseña «old days» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Old key/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "old macdonald had a farm": {
@@ -21133,6 +22743,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "onion": {
+   "clave": "pal_cur_onion",
+   "orixe": "banco",
+   "porque": "Fluent «Onion»: enseña «onion» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Onion/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "only on the map can you find it": {
    "clave": "pal_only_on_the_map",
    "orixe": "composta",
@@ -21273,6 +22893,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "opinion": {
+   "clave": "pal_cur_opinion",
+   "orixe": "banco",
+   "porque": "Fluent «Thought balloon»: enseña «opinion» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Thought balloon/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "opposite": {
    "clave": "pal_opposite",
    "orixe": "nova",
@@ -21351,6 +22981,16 @@
    "asset": "tools/gen_laminas_tpr.py#ornament",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "other": {
+   "clave": "pal_cur_other",
+   "orixe": "banco",
+   "porque": "Fluent «Busts in silhouette»: enseña «other» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Busts in silhouette/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "otter": {
@@ -21433,6 +23073,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "outside": {
+   "clave": "pal_cur_outside",
+   "orixe": "banco",
+   "porque": "Fluent «Sun behind small cloud»: enseña «outside» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sun behind small cloud/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "oval": {
    "clave": "pal_oval",
    "orixe": "nova",
@@ -21441,6 +23091,16 @@
    "asset": "tools/gen_laminas_tpr.py#oval",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "oven": {
+   "clave": "pal_cur_oven",
+   "orixe": "banco",
+   "porque": "Fluent «Cooking»: enseña «oven» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Cooking/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "over the log": {
@@ -21883,6 +23543,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "partner": {
+   "clave": "pal_cur_partner",
+   "orixe": "banco",
+   "porque": "Fluent «Handshake»: enseña «partner» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Handshake/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "party": {
    "clave": "pal_party",
    "orixe": "banco",
@@ -21953,6 +23623,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "passenger": {
+   "clave": "pal_cur_passenger",
+   "orixe": "banco",
+   "porque": "Fluent «Seat»: enseña «passenger» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Seat/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "passport": {
    "clave": "pal_passport",
    "orixe": "nova",
@@ -21961,6 +23641,16 @@
    "asset": "tools/gen_laminas_5_6.py#passport",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "past": {
+   "clave": "pal_cur_past",
+   "orixe": "banco",
+   "porque": "Fluent «Hourglass done»: enseña «past» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hourglass done/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "pat": {
@@ -22391,6 +24081,16 @@
    "asset": "tools/gen_laminas_tpr.py#periwinkle",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "pet": {
+   "clave": "pal_cur_pet",
+   "orixe": "banco",
+   "porque": "Fluent «Dog face»: enseña «pet» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Dog face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "pet care": {
@@ -22883,6 +24583,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "plan": {
+   "clave": "pal_cur_plan",
+   "orixe": "banco",
+   "porque": "Fluent «Clipboard»: enseña «plan» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Clipboard/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "plane": {
    "clave": "pal_pal_plane",
    "orixe": "banco",
@@ -22993,6 +24703,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "play": {
+   "clave": "pal_cur_play",
+   "orixe": "banco",
+   "porque": "Fluent «Yo-yo»: enseña «play» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Yo-yo/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "play dough": {
    "clave": "pal_play_dough",
    "orixe": "nova",
@@ -23003,6 +24723,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "play together": {
+   "clave": "pal_cur_play_together",
+   "orixe": "banco",
+   "porque": "Fluent «People hugging»: enseña «play together» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/People hugging/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "play water music with spoons": {
    "clave": "auga",
    "orixe": "reutilizada",
@@ -23011,6 +24741,16 @@
    "asset": "assets/brand/laminas/auga.json",
    "sha": "1973cc64",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "player": {
+   "clave": "pal_cur_player",
+   "orixe": "banco",
+   "porque": "Fluent «Soccer ball»: enseña «player» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Soccer ball/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "playful summer": {
@@ -23193,6 +24933,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "polite": {
+   "clave": "pal_cur_polite",
+   "orixe": "banco",
+   "porque": "Fluent «Folded hands»: enseña «polite» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Folded hands/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "polluted": {
    "clave": "pal_polluted",
    "orixe": "nova",
@@ -23201,6 +24951,16 @@
    "asset": "tools/gen_laminas_tpr.py#polluted",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "pollution": {
+   "clave": "pal_cur_pollution",
+   "orixe": "banco",
+   "porque": "Fluent «Factory»: enseña «pollution» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Factory/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "pom-pom": {
@@ -23229,6 +24989,16 @@
    "porque": "Pato del estanque y niño caminando balanceándose agachado como él.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#pond_duck",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "pool": {
+   "clave": "pal_cur_pool",
+   "orixe": "banco",
+   "porque": "Fluent «Water wave»: enseña «pool» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Water wave/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -23543,6 +25313,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "price": {
+   "clave": "pal_cur_price",
+   "orixe": "banco",
+   "porque": "Fluent «Label»: enseña «price» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Label/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "prickly": {
    "clave": "pal_prickly",
    "orixe": "nova",
@@ -23551,6 +25331,16 @@
    "asset": "tools/gen_laminas_tpr.py#prickly",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "primary": {
+   "clave": "pal_cur_primary",
+   "orixe": "banco",
+   "porque": "Fluent «Notebook»: enseña «primary» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Notebook/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "primary colours": {
@@ -23593,6 +25383,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "prize": {
+   "clave": "pal_cur_prize",
+   "orixe": "banco",
+   "porque": "Fluent «Trophy»: enseña «prize» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Trophy/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "problem": {
    "clave": "pal_problem",
    "orixe": "nova",
@@ -23601,6 +25401,16 @@
    "asset": "tools/gen_laminas_tpr.py#problem",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "promise": {
+   "clave": "pal_cur_promise",
+   "orixe": "banco",
+   "porque": "Fluent «Handshake»: enseña «promise» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Handshake/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "protect": {
@@ -23621,6 +25431,16 @@
    "asset": "tools/gen_laminas_tpr.py#protected",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "proud": {
+   "clave": "pal_cur_proud",
+   "orixe": "banco",
+   "porque": "Fluent «Smiling face with sunglasses»: enseña «proud» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Smiling face with sunglasses/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "proud parents": {
@@ -23953,6 +25773,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "put": {
+   "clave": "pal_cur_put",
+   "orixe": "banco",
+   "porque": "Fluent «Package»: enseña «put» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Package/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "put a rough leaf in the ring": {
    "clave": "pal_rough_leaf_brown_ring",
    "orixe": "reutilizada",
@@ -24213,6 +26043,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "queen": {
+   "clave": "pal_cur_queen",
+   "orixe": "banco",
+   "porque": "Fluent «Crown»: enseña «queen» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Crown/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "question mark": {
    "clave": "pal_question_mark",
    "orixe": "banco",
@@ -24239,6 +26079,16 @@
    "porque": "Símbolo de rapidez para probar cambios de ritmo.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/High voltage/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "quickly": {
+   "clave": "pal_cur_quickly",
+   "orixe": "banco",
+   "porque": "Fluent «Dashing away»: enseña «quickly» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Dashing away/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -24309,6 +26159,16 @@
    "porque": "Niño quieto con ambas manos apoyadas sobre su barriga.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_3_4.py#quiet_hands_on_your_tummy",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "quietly": {
+   "clave": "pal_cur_quietly",
+   "orixe": "banco",
+   "porque": "Fluent «Speaker low volume»: enseña «quietly» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Speaker low volume/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -25073,6 +26933,26 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "remember": {
+   "clave": "pal_cur_remember",
+   "orixe": "banco",
+   "porque": "Fluent «Thought balloon»: enseña «remember» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Thought balloon/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "repeat": {
+   "clave": "pal_cur_repeat",
+   "orixe": "banco",
+   "porque": "Fluent «Repeat button»: enseña «repeat» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Repeat button/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "responsible": {
    "clave": "pal_responsible",
    "orixe": "composta",
@@ -25383,6 +27263,26 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "river": {
+   "clave": "pal_cur_river",
+   "orixe": "banco",
+   "porque": "Fluent «Water wave»: enseña «river» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Water wave/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "river bank": {
+   "clave": "pal_cur_river_bank",
+   "orixe": "banco",
+   "porque": "Fluent «National park»: enseña «river bank» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/National park/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "river mouth": {
    "clave": "pal_river_mouth",
    "orixe": "nova",
@@ -25399,6 +27299,16 @@
    "porque": "Niño sentado tranquilamente en la orilla verde del río.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#riverbank",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "road": {
+   "clave": "pal_cur_road",
+   "orixe": "banco",
+   "porque": "Fluent «Motorway»: enseña «road» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Motorway/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -25761,6 +27671,16 @@
    "asset": "tools/gen_laminas_tpr.py#rolling_pin",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "room": {
+   "clave": "pal_cur_room",
+   "orixe": "banco",
+   "porque": "Fluent «Couch and lamp»: enseña «room» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Couch and lamp/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "rooster": {
@@ -26203,6 +28123,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "rule": {
+   "clave": "pal_cur_rule",
+   "orixe": "banco",
+   "porque": "Fluent «Straight ruler»: enseña «rule» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Straight ruler/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "ruler": {
    "clave": "pal_ruler",
    "orixe": "banco",
@@ -26353,6 +28283,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "safe": {
+   "clave": "pal_cur_safe",
+   "orixe": "banco",
+   "porque": "Fluent «Shield»: enseña «safe» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Shield/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "safe and sound": {
    "clave": "pal_safe_and_sound",
    "orixe": "composta",
@@ -26381,6 +28321,16 @@
    "asset": "tools/gen_laminas_tpr.py#sail_across_the_ocean",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "sailing": {
+   "clave": "pal_cur_sailing",
+   "orixe": "banco",
+   "porque": "Fluent «Sailboat»: enseña «sailing» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sailboat/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "sailing along": {
@@ -26423,12 +28373,32 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "salad": {
+   "clave": "pal_cur_salad",
+   "orixe": "banco",
+   "porque": "Fluent «Green salad»: enseña «salad» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Green salad/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "sale": {
    "clave": "pal_sale",
    "orixe": "composta",
    "porque": "Bolsas, etiqueta lisa sin texto y monedas de tienda.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_escoita_2.py#sale",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "salt": {
+   "clave": "pal_cur_salt",
+   "orixe": "banco",
+   "porque": "Fluent «Salt»: enseña «salt» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Salt/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -26501,6 +28471,16 @@
    "asset": "tools/gen_laminas_tpr.py#same",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "same sound": {
+   "clave": "pal_cur_same_sound",
+   "orixe": "banco",
+   "porque": "Fluent «Speaker medium volume»: enseña «same sound» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Speaker medium volume/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "sand": {
@@ -26579,6 +28559,16 @@
    "porque": "Manos sacudiéndose granitos de arena dorada sobre la playa.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#sandy",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "save": {
+   "clave": "pal_cur_save",
+   "orixe": "banco",
+   "porque": "Fluent «Money bag»: enseña «save» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Money bag/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -26773,6 +28763,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "score": {
+   "clave": "pal_cur_score",
+   "orixe": "banco",
+   "porque": "Fluent «Goal net»: enseña «score» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Goal net/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "scoreboard": {
    "clave": "pal_scoreboard",
    "orixe": "nova",
@@ -26859,6 +28859,36 @@
    "porque": "Olas azules extendiéndose por el mar.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_3_4.py#sea",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "sea animal": {
+   "clave": "pal_cur_sea_animal",
+   "orixe": "banco",
+   "porque": "Fluent «Seal»: enseña «sea animal» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Seal/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "sea bird": {
+   "clave": "pal_cur_sea_bird",
+   "orixe": "banco",
+   "porque": "Fluent «Bird»: enseña «sea bird» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Bird/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "sea food": {
+   "clave": "pal_cur_sea_food",
+   "orixe": "banco",
+   "porque": "Fluent «Oyster»: enseña «sea food» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Oyster/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -26993,6 +29023,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "season": {
+   "clave": "pal_cur_season",
+   "orixe": "banco",
+   "porque": "Fluent «Fallen leaf»: enseña «season» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Fallen leaf/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "seat": {
    "clave": "pal_seat",
    "orixe": "banco",
@@ -27051,6 +29091,16 @@
    "asset": "assets/brand/laminas/pal_ceiling.json",
    "sha": "1973cc64",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "see you": {
+   "clave": "pal_cur_see_you",
+   "orixe": "banco",
+   "porque": "Fluent «Waving hand»: enseña «see you» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Waving hand/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "see you after summer": {
@@ -27553,6 +29603,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "shark": {
+   "clave": "pal_cur_shark",
+   "orixe": "banco",
+   "porque": "Fluent «Shark»: enseña «shark» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Shark/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "sharp": {
    "clave": "pal_sharp",
    "orixe": "nova",
@@ -27623,6 +29683,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "shell pattern": {
+   "clave": "pal_cur_shell_pattern",
+   "orixe": "banco",
+   "porque": "Fluent «Spiral shell»: enseña «shell pattern» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Spiral shell/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "shell pieces": {
    "clave": "pal_shell_pieces",
    "orixe": "nova",
@@ -27651,6 +29721,16 @@
    "asset": "tools/gen_laminas_tpr.py#shelter",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "shh": {
+   "clave": "pal_cur_shh",
+   "orixe": "banco",
+   "porque": "Fluent «Shushing face»: enseña «shh» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Shushing face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "shh, a heron": {
@@ -27749,6 +29829,16 @@
    "porque": "Barco grande de pasajeros navegando.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Passenger ship/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "shirt": {
+   "clave": "pal_cur_shirt",
+   "orixe": "banco",
+   "porque": "Fluent «Running shirt»: enseña «shirt» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Running shirt/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -27873,6 +29963,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "shorts": {
+   "clave": "pal_cur_shorts",
+   "orixe": "banco",
+   "porque": "Fluent «Shorts»: enseña «shorts» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Shorts/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "shoulder": {
    "clave": "pal_shoulder",
    "orixe": "nova",
@@ -27901,6 +30001,16 @@
    "asset": "tools/gen_laminas_tpr.py#shoulders",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "shout": {
+   "clave": "pal_cur_shout",
+   "orixe": "banco",
+   "porque": "Fluent «Megaphone»: enseña «shout» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Megaphone/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "shovel": {
@@ -28133,6 +30243,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "silly": {
+   "clave": "pal_cur_silly",
+   "orixe": "banco",
+   "porque": "Fluent «Zany face»: enseña «silly» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Zany face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "silly face": {
    "clave": "pal_silly_face",
    "orixe": "nova",
@@ -28201,6 +30321,26 @@
    "asset": "tools/gen_laminas_tpr.py#sing_louder",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "singer": {
+   "clave": "pal_cur_singer",
+   "orixe": "banco",
+   "porque": "Fluent «Singer»: enseña «singer» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Singer/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "singing": {
+   "clave": "pal_cur_singing",
+   "orixe": "banco",
+   "porque": "Fluent «Microphone»: enseña «singing» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Microphone/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "sink": {
@@ -28353,6 +30493,26 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "skate": {
+   "clave": "pal_cur_skate",
+   "orixe": "banco",
+   "porque": "Fluent «Roller skate»: enseña «skate» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Roller skate/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "skateboard": {
+   "clave": "pal_cur_skateboard",
+   "orixe": "banco",
+   "porque": "Fluent «Skateboard»: enseña «skateboard» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Skateboard/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "skeleton": {
    "clave": "pal_skeleton",
    "orixe": "nova",
@@ -28390,6 +30550,16 @@
    "porque": "Cuerda larga de comba y dos niños saltando a la vez con pies juntos.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#skipping_rope",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "skirt": {
+   "clave": "pal_cur_skirt",
+   "orixe": "banco",
+   "porque": "Fluent «Dress»: enseña «skirt» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Dress/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -28670,6 +30840,16 @@
    "porque": "Tortuga frenando aún más despacio.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_5_6.py#slower",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "slowly": {
+   "clave": "pal_cur_slowly",
+   "orixe": "banco",
+   "porque": "Fluent «Snail»: enseña «slowly» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Snail/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -29514,6 +31694,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "sorry": {
+   "clave": "pal_cur_sorry",
+   "orixe": "banco",
+   "porque": "Fluent «Pleading face»: enseña «sorry» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Pleading face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "sort": {
    "clave": "pal_sort",
    "orixe": "nova",
@@ -29694,6 +31884,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "special": {
+   "clave": "pal_cur_special",
+   "orixe": "banco",
+   "porque": "Fluent «Glowing star»: enseña «special» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Glowing star/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "speckled": {
    "clave": "pal_speckled",
    "orixe": "nova",
@@ -29702,6 +31902,16 @@
    "asset": "tools/gen_laminas_tpr.py#speckled",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "speech": {
+   "clave": "pal_cur_speech",
+   "orixe": "banco",
+   "porque": "Fluent «Studio microphone»: enseña «speech» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Studio microphone/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "speed bump": {
@@ -30122,6 +32332,16 @@
    "porque": "Cuchara metálica limpia.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Spoon/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "sport": {
+   "clave": "pal_cur_sport",
+   "orixe": "banco",
+   "porque": "Fluent «Sports medal»: enseña «sport» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sports medal/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -30764,6 +32984,16 @@
    "asset": "tools/gen_laminas_tpr.py#stem",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "step": {
+   "clave": "pal_cur_step",
+   "orixe": "banco",
+   "porque": "Fluent «Footprints»: enseña «step» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Footprints/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "step across": {
@@ -31516,6 +33746,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "strong": {
+   "clave": "pal_cur_strong",
+   "orixe": "banco",
+   "porque": "Fluent «Flexed biceps»: enseña «strong» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Flexed biceps/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "strong legs": {
    "clave": "pal_strong_legs",
    "orixe": "nova",
@@ -31572,6 +33812,16 @@
    "porque": "Canción del cascabel sonando con notas musicales.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_0_2.py#cancion_cascabel",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "sugar": {
+   "clave": "pal_cur_sugar",
+   "orixe": "banco",
+   "porque": "Fluent «Candy»: enseña «sugar» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Candy/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -31936,6 +34186,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "swan": {
+   "clave": "pal_cur_swan",
+   "orixe": "banco",
+   "porque": "Fluent «Swan»: enseña «swan» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Swan/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "swap": {
    "clave": "pal_swap",
    "orixe": "nova",
@@ -31994,6 +34254,16 @@
    "asset": "tools/gen_laminas_tpr.py#swaying",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "sweater": {
+   "clave": "pal_cur_sweater",
+   "orixe": "banco",
+   "porque": "Fluent «Coat»: enseña «sweater» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Coat/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "sweep": {
@@ -32086,6 +34356,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "swim down": {
+   "clave": "pal_cur_swim_down",
+   "orixe": "banco",
+   "porque": "Fluent «Diving mask»: enseña «swim down» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Diving mask/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "swim fast like a fish": {
    "clave": "pal_swim_fast_fish",
    "orixe": "reutilizada",
@@ -32156,6 +34436,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "swim together": {
+   "clave": "pal_cur_swim_together",
+   "orixe": "banco",
+   "porque": "Fluent «Dolphin»: enseña «swim together» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Dolphin/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "swim underwater": {
    "clave": "pal_swim_underwater",
    "orixe": "nova",
@@ -32172,6 +34462,26 @@
    "porque": "Pececito nadando ágil por el agua.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_0_2.py#swim_little_fish",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "swimming": {
+   "clave": "pal_cur_swimming",
+   "orixe": "banco",
+   "porque": "Fluent «Person swimming»: enseña «swimming» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Person swimming/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "swimsuit": {
+   "clave": "pal_cur_swimsuit",
+   "orixe": "banco",
+   "porque": "Fluent «One-piece swimsuit»: enseña «swimsuit» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/One-piece swimsuit/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -32314,6 +34624,16 @@
    "asset": "tools/gen_laminas_5_6.py#symmetry",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "t-shirt": {
+   "clave": "pal_cur_t_shirt",
+   "orixe": "banco",
+   "porque": "Fluent «T-shirt»: enseña «t-shirt» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/T-shirt/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "table": {
@@ -33056,6 +35376,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "tell": {
+   "clave": "pal_cur_tell",
+   "orixe": "banco",
+   "porque": "Fluent «Speaking head»: enseña «tell» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Speaking head/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "temperature": {
    "clave": "pal_temperature",
    "orixe": "composta",
@@ -33092,6 +35422,16 @@
    "porque": "Barreño con agua probando qué objeto flota arriba y cuál se hunde al fondo.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_tpr.py#test",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "than": {
+   "clave": "pal_cur_than",
+   "orixe": "banco",
+   "porque": "Fluent «Bar chart»: enseña «than» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Bar chart/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -34016,6 +36356,26 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "theatre": {
+   "clave": "pal_cur_theatre",
+   "orixe": "banco",
+   "porque": "Fluent «Performing arts»: enseña «theatre» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Performing arts/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "then": {
+   "clave": "pal_cur_then",
+   "orixe": "banco",
+   "porque": "Fluent «Right arrow»: enseña «then» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Right arrow/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "there are bubbles": {
    "clave": "pal_there_are_bubbles",
    "orixe": "banco",
@@ -34124,6 +36484,16 @@
    "asset": "tools/gen_laminas_tpr.py#thin",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "think": {
+   "clave": "pal_cur_think",
+   "orixe": "banco",
+   "porque": "Fluent «Thinking face»: enseña «think» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Thinking face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "think hard": {
@@ -34282,6 +36652,16 @@
    "porque": "Calendario de mañana junto a linterna iluminando.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_5_6.py#tomorrow_using_torch",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "thousand": {
+   "clave": "pal_cur_thousand",
+   "orixe": "banco",
+   "porque": "Fluent «Sparkles»: enseña «thousand» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Sparkles/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -34674,6 +37054,16 @@
    "asset": "tools/gen_laminas_5_6.py#tile",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "time": {
+   "clave": "pal_cur_time",
+   "orixe": "banco",
+   "porque": "Fluent «Hourglass not done»: enseña «time» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hourglass not done/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "time it": {
@@ -35306,6 +37696,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "toy boat": {
+   "clave": "pal_cur_toy_boat",
+   "orixe": "banco",
+   "porque": "Fluent «Canoe»: enseña «toy boat» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Canoe/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "toy box": {
    "clave": "pal_toy_box",
    "orixe": "nova",
@@ -35426,6 +37826,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "trainers": {
+   "clave": "pal_cur_trainers",
+   "orixe": "banco",
+   "porque": "Fluent «Running shoe»: enseña «trainers» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Running shoe/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "tram": {
    "clave": "pal_tram",
    "orixe": "banco",
@@ -35492,6 +37902,16 @@
    "porque": "Pie apoyándose firmemente al pisar el suelo.",
    "fuente": "composta",
    "asset": "tools/gen_laminas_2_3.py#tread",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "treasure": {
+   "clave": "pal_cur_treasure",
+   "orixe": "banco",
+   "porque": "Fluent «Gem stone»: enseña «treasure» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Gem stone/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -35616,6 +38036,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "trip": {
+   "clave": "pal_cur_trip",
+   "orixe": "banco",
+   "porque": "Fluent «Luggage»: enseña «trip» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Luggage/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "tropical": {
    "clave": "pal_tropical",
    "orixe": "nova",
@@ -35636,12 +38066,32 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "trousers": {
+   "clave": "pal_cur_trousers",
+   "orixe": "banco",
+   "porque": "Fluent «Jeans»: enseña «trousers» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Jeans/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "truck": {
    "clave": "pal_truck",
    "orixe": "banco",
    "porque": "Camión de reparto con caja y ruedas.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Delivery truck/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "try": {
+   "clave": "pal_cur_try",
+   "orixe": "banco",
+   "porque": "Fluent «Crossed fingers»: enseña «try» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Crossed fingers/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -36056,6 +38506,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "under": {
+   "clave": "pal_cur_under",
+   "orixe": "banco",
+   "porque": "Fluent «Down arrow»: enseña «under» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Down arrow/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "under the blanket": {
    "clave": "pal_under_the_blanket",
    "orixe": "nova",
@@ -36146,6 +38606,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "under water": {
+   "clave": "pal_cur_under_water",
+   "orixe": "banco",
+   "porque": "Fluent «Tropical fish»: enseña «under water» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Tropical fish/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "underpass": {
    "clave": "pal_underpass",
    "orixe": "nova",
@@ -36194,6 +38664,16 @@
    "asset": "tools/gen_laminas_tpr.py#unfold",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "unhappy": {
+   "clave": "pal_cur_unhappy",
+   "orixe": "banco",
+   "porque": "Fluent «Frowning face»: enseña «unhappy» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Frowning face/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "uniformed": {
@@ -36416,6 +38896,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "upstairs": {
+   "clave": "pal_cur_upstairs",
+   "orixe": "banco",
+   "porque": "Fluent «Up arrow»: enseña «upstairs» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Up arrow/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "upstairs and downstairs": {
    "clave": "pal_upstairs_and_downstairs",
    "orixe": "nova",
@@ -36436,6 +38926,16 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "use": {
+   "clave": "pal_cur_use",
+   "orixe": "banco",
+   "porque": "Fluent «Hammer»: enseña «use» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hammer/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "usually ice melts slowly": {
    "clave": "pal_ice",
    "orixe": "reutilizada",
@@ -36452,6 +38952,16 @@
    "porque": "Furgoneta amarilla con ventanas y ruedas.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Minibus/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "vegetable": {
+   "clave": "pal_cur_vegetable",
+   "orixe": "banco",
+   "porque": "Fluent «Broccoli»: enseña «vegetable» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Broccoli/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -36516,6 +39026,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "village": {
+   "clave": "pal_cur_village",
+   "orixe": "banco",
+   "porque": "Fluent «Houses»: enseña «village» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Houses/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "vine": {
    "clave": "pal_vine",
    "orixe": "nova",
@@ -36534,6 +39054,26 @@
    "asset": "tools/gen_laminas_tpr.py#vinegar",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "violin": {
+   "clave": "pal_cur_violin",
+   "orixe": "banco",
+   "porque": "Fluent «Violin»: enseña «violin» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Violin/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "voice": {
+   "clave": "pal_cur_voice",
+   "orixe": "banco",
+   "porque": "Fluent «Speaking head»: enseña «voice» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Speaking head/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "vote": {
@@ -38256,6 +40796,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "week": {
+   "clave": "pal_cur_week",
+   "orixe": "banco",
+   "porque": "Fluent «Calendar»: enseña «week» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Calendar/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "weigh": {
    "clave": "pal_weigh",
    "orixe": "composta",
@@ -38936,6 +41486,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "wild": {
+   "clave": "pal_cur_wild",
+   "orixe": "banco",
+   "porque": "Fluent «Herb»: enseña «wild» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Herb/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "wild and free": {
    "clave": "pal_wild_and_free",
    "orixe": "composta",
@@ -39486,12 +42046,62 @@
    "licencia": "MIT",
    "revisado": true
   },
+  "word": {
+   "clave": "pal_cur_word",
+   "orixe": "banco",
+   "porque": "Fluent «Speech balloon»: enseña «word» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Speech balloon/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "work": {
+   "clave": "pal_cur_work",
+   "orixe": "banco",
+   "porque": "Fluent «Hammer and wrench»: enseña «work» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Hammer and wrench/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "worker": {
+   "clave": "pal_cur_worker",
+   "orixe": "banco",
+   "porque": "Fluent «Construction worker»: enseña «worker» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Construction worker/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "world": {
+   "clave": "pal_cur_world",
+   "orixe": "banco",
+   "porque": "Fluent «Globe showing europe-africa»: enseña «world» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Globe showing europe-africa/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "worm": {
    "clave": "pal_worm",
    "orixe": "banco",
    "porque": "Lombriz rosada ondulada.",
    "fuente": "fluent-flat",
    "asset": "fluentui-emoji:assets/Worm/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
+  "worried": {
+   "clave": "pal_cur_worried",
+   "orixe": "banco",
+   "porque": "Fluent «Worried face»: enseña «worried» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Worried face/Flat",
    "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
    "licencia": "MIT",
    "revisado": true
@@ -39626,6 +42236,16 @@
    "licencia": "Propia",
    "revisado": true
   },
+  "wrong": {
+   "clave": "pal_cur_wrong",
+   "orixe": "banco",
+   "porque": "Fluent «Cross mark»: enseña «wrong» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Cross mark/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
+   "revisado": true
+  },
   "xylophone": {
    "clave": "pal_xylophone",
    "orixe": "nova",
@@ -39654,6 +42274,16 @@
    "asset": "tools/gen_laminas_tpr.py#yawn_wide",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "year": {
+   "clave": "pal_cur_year",
+   "orixe": "banco",
+   "porque": "Fluent «Tear-off calendar»: enseña «year» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Tear-off calendar/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "yellow": {
@@ -39904,6 +42534,16 @@
    "asset": "tools/gen_laminas_tpr.py#you_re_it",
    "sha": "6be3d38b",
    "licencia": "Propia",
+   "revisado": true
+  },
+  "young": {
+   "clave": "pal_cur_young",
+   "orixe": "banco",
+   "porque": "Fluent «Baby chick»: enseña «young» o su gesto (currículo 2-6, O-20261217-7).",
+   "fuente": "fluent-flat",
+   "asset": "fluentui-emoji:assets/Baby chick/Flat",
+   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+   "licencia": "MIT",
    "revisado": true
   },
   "your big shadow": {

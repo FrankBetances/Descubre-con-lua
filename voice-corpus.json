@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T20:36:00Z",
- "entries": 56473,
+ "generatedAt": "2026-12-17T20:37:57Z",
+ "entries": 56465,
  "byStyle": {
-  "child": 4373,
-  "slow": 10742,
+  "child": 4369,
+  "slow": 10738,
   "tutor": 41358
  },
  "byLang": {
-  "en": 26325,
+  "en": 26317,
   "es": 15073,
   "gl": 15075
  },
@@ -1792,15 +1792,6 @@
    "text": "Wait for your turn. Touch wait.",
    "speech": "Wait for your turn. Touch wait.",
    "source": "4_5.febreiro.s3/p3",
-   "pack": false
-  },
-  {
-   "id": "en_child_0a89761b_10",
-   "lang": "en",
-   "style": "child",
-   "text": "Mood meter",
-   "speech": "Mood meter",
-   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -3889,15 +3880,6 @@
    "text": "We put grapes and corn in the basket.",
    "speech": "We put grapes and corn in the basket.",
    "source": "5_6.novembro.s4/d4/respuesta",
-   "pack": false
-  },
-  {
-   "id": "en_child_184577e1_12",
-   "lang": "en",
-   "style": "child",
-   "text": "Kindness jar",
-   "speech": "Kindness jar",
-   "source": "leccions/curso_5_6/curso_5_6.09.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -16240,6 +16222,15 @@
    "pack": false
   },
   {
+   "id": "en_child_6a91cd0f_11",
+   "lang": "en",
+   "style": "child",
+   "text": "Ocean floor",
+   "speech": "Ocean floor",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_6a92c244_25",
    "lang": "en",
    "style": "child",
@@ -21253,15 +21244,6 @@
    "pack": false
   },
   {
-   "id": "en_child_8b1124f8_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Planet care",
-   "speech": "Planet care",
-   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_8b158d62_50",
    "lang": "en",
    "style": "child",
@@ -21529,15 +21511,6 @@
    "text": "We gave the plant water and sun. What happened?",
    "speech": "We gave the plant water and sun. What happened?",
    "source": "4_5.abril.s4/d5/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_8c5358d4_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Dolphin pod",
-   "speech": "Dolphin pod",
-   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -25957,15 +25930,6 @@
    "text": "What is yellow and long?",
    "speech": "What is yellow and long?",
    "source": "3_4.marzo.s3/d3/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_a79e7f19_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Peace table",
-   "speech": "Peace table",
-   "source": "leccions/curso_5_6/curso_5_6.09.2/capa/mais/peza",
    "pack": false
   },
   {
@@ -43366,15 +43330,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_0a89761b_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "Mood meter",
-   "speech": "Mood meter",
-   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_0a8c6a47_5",
    "lang": "en",
    "style": "slow",
@@ -48619,15 +48574,6 @@
    "text": "We put grapes and corn in the basket.",
    "speech": "We put grapes and corn in the basket.",
    "source": "5_6.novembro.s4/d4/respuesta/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_184577e1_12",
-   "lang": "en",
-   "style": "slow",
-   "text": "Kindness jar",
-   "speech": "Kindness jar",
-   "source": "leccions/curso_5_6/curso_5_6.09.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -79465,6 +79411,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_6a91cd0f_11",
+   "lang": "en",
+   "style": "slow",
+   "text": "Ocean floor",
+   "speech": "Ocean floor",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_6a92c244_25",
    "lang": "en",
    "style": "slow",
@@ -91003,15 +90958,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_8b1124f8_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Planet care",
-   "speech": "Planet care",
-   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_8b158d62_50",
    "lang": "en",
    "style": "slow",
@@ -91612,15 +91558,6 @@
    "text": "We gave the plant water and sun. What happened?",
    "speech": "We gave the plant water and sun. What happened?",
    "source": "4_5.abril.s4/d5/pregunta/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_8c5358d4_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Dolphin pod",
-   "speech": "Dolphin pod",
-   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -102205,15 +102142,6 @@
    "text": "What is yellow and long?",
    "speech": "What is yellow and long?",
    "source": "3_4.marzo.s3/d3/pregunta/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_a79e7f19_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Peace table",
-   "speech": "Peace table",
-   "source": "leccions/curso_5_6/curso_5_6.09.2/capa/mais/peza/slow",
    "pack": false
   },
   {

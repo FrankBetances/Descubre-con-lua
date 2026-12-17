@@ -45,7 +45,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 16.51,
-          "curriculum_order": 2
+          "curriculum_order": 2,
+          "lamina": "pal_cur_children"
         },
         {
           "id": "3_4.setembro.s1.name",
@@ -62,7 +63,8 @@
           "semantic_field": "everyday_world",
           "importancia": 44.01,
           "nivel": "prioritaria",
-          "curriculum_order": 3
+          "curriculum_order": 3,
+          "lamina": "pal_cur_name"
         },
         {
           "id": "3_4.abril.s1.morning",
@@ -247,7 +249,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 13
+          "curriculum_order": 13,
+          "lamina": "pal_cur_eraser"
         },
         {
           "id": "3_4.marzo.s1.pencil",
@@ -467,7 +470,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 26.68,
-          "curriculum_order": 25
+          "curriculum_order": 25,
+          "lamina": "pal_cur_mum"
         },
         {
           "id": "3_4.setembro.s3.dad",
@@ -484,7 +488,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 39.17,
-          "curriculum_order": 26
+          "curriculum_order": 26,
+          "lamina": "pal_cur_dad"
         },
         {
           "id": "3_4.setembro.s3.grandma",
@@ -742,7 +747,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 59.84,
-          "curriculum_order": 40
+          "curriculum_order": 40,
+          "lamina": "pal_cur_game"
         },
         {
           "id": "3_4.setembro.s2.share",

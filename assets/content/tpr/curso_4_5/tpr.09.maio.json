@@ -81,7 +81,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 37.73,
           "nivel": "prioritaria",
-          "curriculum_order": 1249
+          "curriculum_order": 1249,
+          "lamina": "pal_cur_guess"
         },
         {
           "id": "5_6.novembro.s1.heavy-side",
@@ -1659,7 +1660,8 @@
           "semantic_field": "nature_matter",
           "nivel": "prioritaria",
           "importancia": 11.9,
-          "curriculum_order": 1336
+          "curriculum_order": 1336,
+          "lamina": "pal_cur_fog"
         },
         {
           "id": "4_5.maio.s3.temperature",
@@ -2366,7 +2368,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 18.41,
-          "curriculum_order": 1375
+          "curriculum_order": 1375,
+          "lamina": "pal_cur_lake"
         },
         {
           "id": "4_5.maio.s2.stream",
@@ -2401,7 +2404,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 21.88,
-          "curriculum_order": 1377
+          "curriculum_order": 1377,
+          "lamina": "pal_cur_river_bank"
         },
         {
           "id": "0_2.xuno.s1.hello-sea",

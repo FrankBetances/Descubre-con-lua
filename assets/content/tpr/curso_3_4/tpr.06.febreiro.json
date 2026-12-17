@@ -27,7 +27,8 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 25.82,
-          "curriculum_order": 320
+          "curriculum_order": 320,
+          "lamina": "pal_cur_pet"
         },
         {
           "id": "0_2.xaneiro.s1.kitten",
@@ -767,7 +768,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 29.04,
-          "curriculum_order": 360
+          "curriculum_order": 360,
+          "lamina": "pal_cur_monster"
         },
         {
           "id": "3_4.febreiro.s4.alien",
@@ -784,7 +786,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 14.63,
-          "curriculum_order": 361
+          "curriculum_order": 361,
+          "lamina": "pal_cur_alien"
         },
         {
           "id": "4_5.febreiro.s2.robot",

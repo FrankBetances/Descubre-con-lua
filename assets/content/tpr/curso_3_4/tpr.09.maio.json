@@ -27,7 +27,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 54.98,
-          "curriculum_order": 532
+          "curriculum_order": 532,
+          "lamina": "pal_cur_before"
         },
         {
           "id": "3_4.maio.s1.after",
@@ -44,7 +45,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 60.48,
-          "curriculum_order": 533
+          "curriculum_order": 533,
+          "lamina": "pal_cur_after"
         },
         {
           "id": "3_4.maio.s1.lunch",
@@ -61,7 +63,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 42.87,
-          "curriculum_order": 534
+          "curriculum_order": 534,
+          "lamina": "pal_cur_lunch"
         },
         {
           "id": "3_4.maio.s1.use",
@@ -78,7 +81,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 39.67,
-          "curriculum_order": 535
+          "curriculum_order": 535,
+          "lamina": "pal_cur_use"
         },
         {
           "id": "0_2.maio.s3.dry-off",
@@ -408,7 +412,8 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 8.67,
-          "curriculum_order": 553
+          "curriculum_order": 553,
+          "lamina": "pal_cur_bathroom"
         },
         {
           "id": "3_4.maio.s2.shampoo",
@@ -718,7 +723,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 570
+          "curriculum_order": 570,
+          "lamina": "pal_cur_chopsticks"
         },
         {
           "id": "3_4.maio.s3.knife",
@@ -735,7 +741,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 15.47,
-          "curriculum_order": 571
+          "curriculum_order": 571,
+          "lamina": "pal_cur_knife"
         },
         {
           "id": "3_4.maio.s3.dinner",
@@ -752,7 +759,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 43.71,
-          "curriculum_order": 572
+          "curriculum_order": 572,
+          "lamina": "pal_cur_dinner"
         },
         {
           "id": "0_2.marzo.s1.blue-cup",
@@ -992,7 +1000,8 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 27.92,
-          "curriculum_order": 585
+          "curriculum_order": 585,
+          "lamina": "pal_cur_letter"
         },
         {
           "id": "3_4.xaneiro.s4.read",
@@ -1027,7 +1036,8 @@
           "semantic_field": "everyday_world",
           "importancia": 39.84,
           "nivel": "prioritaria",
-          "curriculum_order": 587
+          "curriculum_order": 587,
+          "lamina": "pal_cur_word"
         },
         {
           "id": "3_4.maio.s4.giant",

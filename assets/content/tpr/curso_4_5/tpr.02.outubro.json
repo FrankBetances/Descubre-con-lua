@@ -45,7 +45,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 10.07,
-          "curriculum_order": 146
+          "curriculum_order": 146,
+          "lamina": "pal_cur_quickly"
         },
         {
           "id": "3_4.xaneiro.s2.drop",
@@ -732,7 +733,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.56,
           "nivel": "prioritaria",
-          "curriculum_order": 184
+          "curriculum_order": 184,
+          "lamina": "pal_cur_lose"
         },
         {
           "id": "4_5.outubro.s2.score",
@@ -749,7 +751,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 27.08,
-          "curriculum_order": 185
+          "curriculum_order": 185,
+          "lamina": "pal_cur_score"
         },
         {
           "id": "5_6.febreiro.s4.run-home",
@@ -1469,7 +1472,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 16.94,
-          "curriculum_order": 225
+          "curriculum_order": 225,
+          "lamina": "pal_cur_carefully"
         },
         {
           "id": "4_5.outubro.s3.stand",
@@ -2119,7 +2123,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 63.92,
-          "curriculum_order": 261
+          "curriculum_order": 261,
+          "lamina": "pal_cur_time"
         },
         {
           "id": "2_3.outubro.s4.beat",

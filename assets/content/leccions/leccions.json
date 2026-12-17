@@ -58431,8 +58431,8 @@
          }
         },
         "mais": {
-         "gl": "«O tren baixa a costa», semana 9, para quen xa as di: engade «Orange», «Fall down» e «Leaf», deste mes, e proba a frase do paso seguinte, «The orange goes down fast.».",
-         "es": "«El tren baja la cuesta», semana 9, para quien ya las dice: añade «Orange», «Fall down» y «Leaf», de este mes, y prueba la frase del paso siguiente, «The orange goes down fast.».",
+         "gl": "«O tren baixa a costa», semana 9, para quen xa as di: engade «Orange», «Fall down» e «Slowly», do mesmo experimento, e proba a frase do paso seguinte, «The orange goes down fast.».",
+         "es": "«El tren baja la cuesta», semana 9, para quien ya las dice: añade «Orange», «Fall down» y «Slowly», del mismo experimento, y prueba la frase del paso siguiente, «The orange goes down fast.».",
          "en": "The orange goes down fast.",
          "pezas": [
           {
@@ -58456,14 +58456,14 @@
            "lamina": "pal_fall_down"
           },
           {
-           "en": "Leaf",
-           "gl": "Folla",
-           "es": "Hoja",
+           "en": "Slowly",
+           "gl": "Amodo",
+           "es": "Despacio",
            "xesto": {
-            "gl": "Baixar as mans abaneando coma unha folla",
-            "es": "Bajar las manos balanceándolas como una hoja"
+            "gl": "Moverse moi amodo",
+            "es": "Moverse muy despacio"
            },
-           "lamina": "pal_leaf"
+           "lamina": "pal_cur_slowly"
           }
          ],
          "rutinas": {
@@ -59058,8 +59058,8 @@
          }
         },
         "mais": {
-         "gl": "«O tren baixa a costa», semana 10, para quen xa as di: engade «Orange», «Basket» e «Mushroom», deste mes, e proba a frase do paso seguinte, «The tray goes down slowly.».",
-         "es": "«El tren baja la cuesta», semana 10, para quien ya las dice: añade «Orange», «Basket» y «Mushroom», de este mes, y prueba la frase del paso siguiente, «The tray goes down slowly.».",
+         "gl": "«O tren baixa a costa», semana 10, para quen xa as di: engade «Orange», «Slowly» e «Basket», deste mes, e proba a frase do paso seguinte, «The tray goes down slowly.».",
+         "es": "«El tren baja la cuesta», semana 10, para quien ya las dice: añade «Orange», «Slowly» y «Basket», de este mes, y prueba la frase del paso siguiente, «The tray goes down slowly.».",
          "en": "The tray goes down slowly.",
          "pezas": [
           {
@@ -59073,6 +59073,16 @@
            "lamina": "pal_orange"
           },
           {
+           "en": "Slowly",
+           "gl": "Amodo",
+           "es": "Despacio",
+           "xesto": {
+            "gl": "Moverse moi amodo",
+            "es": "Moverse muy despacio"
+           },
+           "lamina": "pal_cur_slowly"
+          },
+          {
            "en": "Basket",
            "gl": "Cesto",
            "es": "Cesta",
@@ -59081,16 +59091,6 @@
             "es": "Hacer una cesta con los brazos delante del cuerpo"
            },
            "lamina": "pal_pal_basket"
-          },
-          {
-           "en": "Mushroom",
-           "gl": "Cogomelo",
-           "es": "Seta",
-           "xesto": {
-            "gl": "Poñer as mans en forma de sombreiro sobre a cabeza",
-            "es": "Poner las manos en forma de sombrero sobre la cabeza"
-           },
-           "lamina": "pal_mushroom"
           }
          ],
          "rutinas": {
@@ -59808,8 +59808,8 @@
          }
         },
         "mais": {
-         "gl": "«O tren baixa a costa», semana 11, para quen xa as di: engade «Orange», «Fall down» e «Owl», deste mes, e proba a frase do paso seguinte, «Does the car go fast?».",
-         "es": "«El tren baja la cuesta», semana 11, para quien ya las dice: añade «Orange», «Fall down» y «Owl», de este mes, y prueba la frase del paso siguiente, «Does the car go fast?».",
+         "gl": "«O tren baixa a costa», semana 11, para quen xa as di: engade «Orange», «Fall down» e «Slowly», do mesmo experimento, e proba a frase do paso seguinte, «Does the car go fast?».",
+         "es": "«El tren baja la cuesta», semana 11, para quien ya las dice: añade «Orange», «Fall down» y «Slowly», del mismo experimento, y prueba la frase del paso siguiente, «Does the car go fast?».",
          "en": "Does the car go fast?",
          "pezas": [
           {
@@ -59833,14 +59833,14 @@
            "lamina": "pal_fall_down"
           },
           {
-           "en": "Owl",
-           "gl": "Moucho",
-           "es": "Búho",
+           "en": "Slowly",
+           "gl": "Amodo",
+           "es": "Despacio",
            "xesto": {
-            "gl": "Facer grandes ollos redondos cos dedos",
-            "es": "Hacer grandes ojos redondos con los dedos"
+            "gl": "Moverse moi amodo",
+            "es": "Moverse muy despacio"
            },
-           "lamina": "pal_owl"
+           "lamina": "pal_cur_slowly"
           }
          ],
          "rutinas": {
@@ -60371,8 +60371,8 @@
          }
         },
         "mais": {
-         "gl": "«O tren baixa a costa», semana 12, para quen xa as di: engade «Orange», «Fall down» e «Pumpkin», deste mes, e proba a frase do paso seguinte, «Pull the string tight!».",
-         "es": "«El tren baja la cuesta», semana 12, para quien ya las dice: añade «Orange», «Fall down» y «Pumpkin», de este mes, y prueba la frase del paso siguiente, «Pull the string tight!».",
+         "gl": "«O tren baixa a costa», semana 12, para quen xa as di: engade «Orange», «Fall down» e «Slowly», do mesmo experimento, e proba a frase do paso seguinte, «Pull the string tight!».",
+         "es": "«El tren baja la cuesta», semana 12, para quien ya las dice: añade «Orange», «Fall down» y «Slowly», del mismo experimento, y prueba la frase del paso siguiente, «Pull the string tight!».",
          "en": "Pull the string tight!",
          "pezas": [
           {
@@ -60396,14 +60396,14 @@
            "lamina": "pal_fall_down"
           },
           {
-           "en": "Pumpkin",
-           "gl": "Cabaza",
-           "es": "Calabaza",
+           "en": "Slowly",
+           "gl": "Amodo",
+           "es": "Despacio",
            "xesto": {
-            "gl": "Facer unha cabaza grande cos brazos en círculo",
-            "es": "Hacer una calabaza grande con los brazos en círculo"
+            "gl": "Moverse moi amodo",
+            "es": "Moverse muy despacio"
            },
-           "lamina": "pal_pumpkin"
+           "lamina": "pal_cur_slowly"
           }
          ],
          "rutinas": {
@@ -128854,10 +128854,20 @@
          }
         },
         "mais": {
-         "gl": "«A maleta que pesa», semana 29, para quen xa as di: engade «Switch off lights», «Leap out of the water» e «Ocean», deste mes, e proba a frase do paso seguinte, «Lift the heavy bag off floor.».",
-         "es": "«La maleta que pesa», semana 29, para quien ya las dice: añade «Switch off lights», «Leap out of the water» y «Ocean», de este mes, y prueba la frase del paso siguiente, «Lift the heavy bag off floor.».",
+         "gl": "«A maleta que pesa», semana 29, para quen xa as di: engade «Ocean floor», «Switch off lights» e «Leap out of the water», do mesmo experimento, e proba a frase do paso seguinte, «Lift the heavy bag off floor.».",
+         "es": "«La maleta que pesa», semana 29, para quien ya las dice: añade «Ocean floor», «Switch off lights» y «Leap out of the water», del mismo experimento, y prueba la frase del paso siguiente, «Lift the heavy bag off floor.».",
          "en": "Lift the heavy bag off floor.",
          "pezas": [
+          {
+           "en": "Ocean floor",
+           "gl": "Fondo do mar",
+           "es": "Fondo del mar",
+           "xesto": {
+            "gl": "Mans que baixan ata o chan",
+            "es": "Manos que bajan hasta el suelo"
+           },
+           "lamina": "pal_cur_ocean_floor"
+          },
           {
            "en": "Switch off lights",
            "gl": "Apagar as luces",
@@ -128877,68 +128887,58 @@
             "es": "Saltar con los brazos juntos"
            },
            "lamina": "pal_leap_out_of_the_water"
-          },
-          {
-           "en": "Ocean",
-           "gl": "Océano",
-           "es": "Océano",
-           "xesto": {
-            "gl": "Abrir os brazos moi grandes",
-            "es": "Abrir los brazos muy grandes"
-           },
-           "lamina": "pal_ocean"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 29 · «A maleta que pesa» · máis): \"Switch off lights\", mentres botas a auga.",
-           "es": "En el baño (sem. 29 · «La maleta que pesa» · más): \"Switch off lights\", mientras echas el agua.",
-           "en": "Switch off lights",
+           "gl": "No baño (sem. 29 · «A maleta que pesa» · máis): \"Ocean floor\", mentres botas a auga.",
+           "es": "En el baño (sem. 29 · «La maleta que pesa» · más): \"Ocean floor\", mientras echas el agua.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Mover un brazo en zigzag coma unha serpe",
             "es": "Mover un brazo en zigzag como una serpiente"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 29 · «A maleta que pesa» · máis): \"Switch off lights\", ao sentar á mesa.",
-           "es": "En la comida (sem. 29 · «La maleta que pesa» · más): \"Switch off lights\", al sentar a la mesa.",
-           "en": "Switch off lights",
+           "gl": "Na comida (sem. 29 · «A maleta que pesa» · máis): \"Ocean floor\", ao sentar á mesa.",
+           "es": "En la comida (sem. 29 · «La maleta que pesa» · más): \"Ocean floor\", al sentar a la mesa.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Mover un brazo en zigzag coma unha serpe",
             "es": "Mover un brazo en zigzag como una serpiente"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 29 · «A maleta que pesa» · máis): \"Switch off lights\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 29 · «La maleta que pesa» · más): \"Switch off lights\", mirando por la ventana en la silla.",
-           "en": "Switch off lights",
+           "gl": "No coche (sem. 29 · «A maleta que pesa» · máis): \"Ocean floor\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 29 · «La maleta que pesa» · más): \"Ocean floor\", mirando por la ventana en la silla.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Mover un brazo en zigzag coma unha serpe",
             "es": "Mover un brazo en zigzag como una serpiente"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 29 · «A maleta que pesa» · máis): \"Switch off lights\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 29 · «La maleta que pesa» · más): \"Switch off lights\", mientras ponemos la ropa.",
-           "en": "Switch off lights",
+           "gl": "Ao vestirse (sem. 29 · «A maleta que pesa» · máis): \"Ocean floor\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 29 · «La maleta que pesa» · más): \"Ocean floor\", mientras ponemos la ropa.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Mover un brazo en zigzag coma unha serpe",
             "es": "Mover un brazo en zigzag como una serpiente"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 29 · «A maleta que pesa» · máis): \"Switch off lights\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 29 · «La maleta que pesa» · más): \"Switch off lights\", con voz suave antes del cuento.",
-           "en": "Switch off lights",
+           "gl": "Antes de durmir (sem. 29 · «A maleta que pesa» · máis): \"Ocean floor\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 29 · «La maleta que pesa» · más): \"Ocean floor\", con voz suave antes del cuento.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Mover un brazo en zigzag coma unha serpe",
             "es": "Mover un brazo en zigzag como una serpiente"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 29 · «A maleta que pesa» · máis): \"Switch off lights\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 29 · «La maleta que pesa» · más): \"Switch off lights\", al aire libre con su gesto.",
-           "en": "Switch off lights",
+           "gl": "No parque (sem. 29 · «A maleta que pesa» · máis): \"Ocean floor\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 29 · «La maleta que pesa» · más): \"Ocean floor\", al aire libre con su gesto.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Mover un brazo en zigzag coma unha serpe",
             "es": "Mover un brazo en zigzag como una serpiente"
@@ -129533,10 +129533,20 @@
          }
         },
         "mais": {
-         "gl": "«A maleta que pesa», semana 30, para quen xa as di: engade «Switch off lights», «Leap out of the water» e «Seagrass», deste mes, e proba a frase do paso seguinte, «Take one bottle out of bag.».",
-         "es": "«La maleta que pesa», semana 30, para quien ya las dice: añade «Switch off lights», «Leap out of the water» y «Seagrass», de este mes, y prueba la frase del paso siguiente, «Take one bottle out of bag.».",
+         "gl": "«A maleta que pesa», semana 30, para quen xa as di: engade «Ocean floor», «Switch off lights» e «Leap out of the water», do mesmo experimento, e proba a frase do paso seguinte, «Take one bottle out of bag.».",
+         "es": "«La maleta que pesa», semana 30, para quien ya las dice: añade «Ocean floor», «Switch off lights» y «Leap out of the water», del mismo experimento, y prueba la frase del paso siguiente, «Take one bottle out of bag.».",
          "en": "Take one bottle out of bag.",
          "pezas": [
+          {
+           "en": "Ocean floor",
+           "gl": "Fondo do mar",
+           "es": "Fondo del mar",
+           "xesto": {
+            "gl": "Mans que baixan ata o chan",
+            "es": "Manos que bajan hasta el suelo"
+           },
+           "lamina": "pal_cur_ocean_floor"
+          },
           {
            "en": "Switch off lights",
            "gl": "Apagar as luces",
@@ -129556,68 +129566,58 @@
             "es": "Saltar con los brazos juntos"
            },
            "lamina": "pal_leap_out_of_the_water"
-          },
-          {
-           "en": "Seagrass",
-           "gl": "Pradería mariña",
-           "es": "Pradera marina",
-           "xesto": {
-            "gl": "Moverse ondulando",
-            "es": "Moverse ondulando"
-           },
-           "lamina": "pal_seagrass"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 30 · «A maleta que pesa» · máis): \"Switch off lights\", mentres botas a auga.",
-           "es": "En el baño (sem. 30 · «La maleta que pesa» · más): \"Switch off lights\", mientras echas el agua.",
-           "en": "Switch off lights",
+           "gl": "No baño (sem. 30 · «A maleta que pesa» · máis): \"Ocean floor\", mentres botas a auga.",
+           "es": "En el baño (sem. 30 · «La maleta que pesa» · más): \"Ocean floor\", mientras echas el agua.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Gatear polo chan un anaco",
             "es": "Gatear por el suelo un rato"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 30 · «A maleta que pesa» · máis): \"Switch off lights\", ao sentar á mesa.",
-           "es": "En la comida (sem. 30 · «La maleta que pesa» · más): \"Switch off lights\", al sentar a la mesa.",
-           "en": "Switch off lights",
+           "gl": "Na comida (sem. 30 · «A maleta que pesa» · máis): \"Ocean floor\", ao sentar á mesa.",
+           "es": "En la comida (sem. 30 · «La maleta que pesa» · más): \"Ocean floor\", al sentar a la mesa.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Gatear polo chan un anaco",
             "es": "Gatear por el suelo un rato"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 30 · «A maleta que pesa» · máis): \"Switch off lights\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 30 · «La maleta que pesa» · más): \"Switch off lights\", mirando por la ventana en la silla.",
-           "en": "Switch off lights",
+           "gl": "No coche (sem. 30 · «A maleta que pesa» · máis): \"Ocean floor\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 30 · «La maleta que pesa» · más): \"Ocean floor\", mirando por la ventana en la silla.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Gatear polo chan un anaco",
             "es": "Gatear por el suelo un rato"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 30 · «A maleta que pesa» · máis): \"Switch off lights\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 30 · «La maleta que pesa» · más): \"Switch off lights\", mientras ponemos la ropa.",
-           "en": "Switch off lights",
+           "gl": "Ao vestirse (sem. 30 · «A maleta que pesa» · máis): \"Ocean floor\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 30 · «La maleta que pesa» · más): \"Ocean floor\", mientras ponemos la ropa.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Gatear polo chan un anaco",
             "es": "Gatear por el suelo un rato"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 30 · «A maleta que pesa» · máis): \"Switch off lights\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 30 · «La maleta que pesa» · más): \"Switch off lights\", con voz suave antes del cuento.",
-           "en": "Switch off lights",
+           "gl": "Antes de durmir (sem. 30 · «A maleta que pesa» · máis): \"Ocean floor\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 30 · «La maleta que pesa» · más): \"Ocean floor\", con voz suave antes del cuento.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Gatear polo chan un anaco",
             "es": "Gatear por el suelo un rato"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 30 · «A maleta que pesa» · máis): \"Switch off lights\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 30 · «La maleta que pesa» · más): \"Switch off lights\", al aire libre con su gesto.",
-           "en": "Switch off lights",
+           "gl": "No parque (sem. 30 · «A maleta que pesa» · máis): \"Ocean floor\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 30 · «La maleta que pesa» · más): \"Ocean floor\", al aire libre con su gesto.",
+           "en": "Ocean floor",
            "xesto": {
             "gl": "Gatear polo chan un anaco",
             "es": "Gatear por el suelo un rato"
@@ -130286,8 +130286,8 @@
          }
         },
         "mais": {
-         "gl": "«A maleta que pesa», semana 31, para quen xa as di: engade «Switch off lights», «Leap out of the water» e «Planet care», deste mes, e proba a frase do paso seguinte, «Move the lighter suitcase across floor!».",
-         "es": "«La maleta que pesa», semana 31, para quien ya las dice: añade «Switch off lights», «Leap out of the water» y «Planet care», de este mes, y prueba la frase del paso siguiente, «Move the lighter suitcase across floor!».",
+         "gl": "«A maleta que pesa», semana 31, para quen xa as di: engade «Switch off lights», «Ocean floor» e «Leap out of the water», do mesmo experimento, e proba a frase do paso seguinte, «Move the lighter suitcase across floor!».",
+         "es": "«La maleta que pesa», semana 31, para quien ya las dice: añade «Switch off lights», «Ocean floor» y «Leap out of the water», del mismo experimento, y prueba la frase del paso siguiente, «Move the lighter suitcase across floor!».",
          "en": "Move the lighter suitcase across floor!",
          "pezas": [
           {
@@ -130301,6 +130301,16 @@
            "lamina": "pal_switch_off_lights"
           },
           {
+           "en": "Ocean floor",
+           "gl": "Fondo do mar",
+           "es": "Fondo del mar",
+           "xesto": {
+            "gl": "Mans que baixan ata o chan",
+            "es": "Manos que bajan hasta el suelo"
+           },
+           "lamina": "pal_cur_ocean_floor"
+          },
+          {
            "en": "Leap out of the water",
            "gl": "Saltar fóra da auga",
            "es": "Saltar fuera del agua",
@@ -130309,16 +130319,6 @@
             "es": "Saltar con los brazos juntos"
            },
            "lamina": "pal_leap_out_of_the_water"
-          },
-          {
-           "en": "Planet care",
-           "gl": "Coidado do planeta",
-           "es": "Cuidado del planeta",
-           "xesto": {
-            "gl": "Abrazar unha bóla do mundo",
-            "es": "Abrazar una bola del mundo"
-           },
-           "lamina": "pal_planet_care"
           }
          ],
          "rutinas": {
@@ -130841,8 +130841,8 @@
          }
         },
         "mais": {
-         "gl": "«A maleta que pesa», semana 32, para quen xa as di: engade «Leap out of the water», «Switch off lights» e «Dolphin pod», deste mes, e proba a frase do paso seguinte, «Flash once for yes, twice no!».",
-         "es": "«La maleta que pesa», semana 32, para quien ya las dice: añade «Leap out of the water», «Switch off lights» y «Dolphin pod», de este mes, y prueba la frase del paso siguiente, «Flash once for yes, twice no!».",
+         "gl": "«A maleta que pesa», semana 32, para quen xa as di: engade «Leap out of the water», «Ocean floor» e «Switch off lights», do mesmo experimento, e proba a frase do paso seguinte, «Flash once for yes, twice no!».",
+         "es": "«La maleta que pesa», semana 32, para quien ya las dice: añade «Leap out of the water», «Ocean floor» y «Switch off lights», del mismo experimento, y prueba la frase del paso siguiente, «Flash once for yes, twice no!».",
          "en": "Flash once for yes, twice no!",
          "pezas": [
           {
@@ -130856,6 +130856,16 @@
            "lamina": "pal_leap_out_of_the_water"
           },
           {
+           "en": "Ocean floor",
+           "gl": "Fondo do mar",
+           "es": "Fondo del mar",
+           "xesto": {
+            "gl": "Mans que baixan ata o chan",
+            "es": "Manos que bajan hasta el suelo"
+           },
+           "lamina": "pal_cur_ocean_floor"
+          },
+          {
            "en": "Switch off lights",
            "gl": "Apagar as luces",
            "es": "Apagar las luces",
@@ -130864,16 +130874,6 @@
             "es": "Pulsar el interruptor"
            },
            "lamina": "pal_switch_off_lights"
-          },
-          {
-           "en": "Dolphin pod",
-           "gl": "Grupo de golfiños",
-           "es": "Grupo de delfines",
-           "xesto": {
-            "gl": "Saltar xuntos coas mans en arco",
-            "es": "Saltar juntos con las manos en arco"
-           },
-           "lamina": "pal_dolphin_pod"
           }
          ],
          "rutinas": {
@@ -131585,8 +131585,8 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 33, para quen xa as di: engade «Watch the glitter settle», «Understand» e «Mood meter», deste mes, e proba a frase do paso seguinte, «It is dark, so use torch!».",
-         "es": "«Mensajes de luz», semana 33, para quien ya las dice: añade «Watch the glitter settle», «Understand» y «Mood meter», de este mes, y prueba la frase del paso siguiente, «It is dark, so use torch!».",
+         "gl": "«Mensaxes de luz», semana 33, para quen xa as di: engade «Watch the glitter settle», «Because» e «Understand», do mesmo experimento, e proba a frase do paso seguinte, «It is dark, so use torch!».",
+         "es": "«Mensajes de luz», semana 33, para quien ya las dice: añade «Watch the glitter settle», «Because» y «Understand», del mismo experimento, y prueba la frase del paso siguiente, «It is dark, so use torch!».",
          "en": "It is dark, so use torch!",
          "pezas": [
           {
@@ -131600,6 +131600,16 @@
            "lamina": "pal_watch_the_glitter_settle"
           },
           {
+           "en": "Because",
+           "gl": "Porque",
+           "es": "Porque",
+           "xesto": {
+            "gl": "Unir as dúas mans",
+            "es": "Unir las dos manos"
+           },
+           "lamina": "pal_cur_because"
+          },
+          {
            "en": "Understand",
            "gl": "Entender",
            "es": "Entender",
@@ -131608,16 +131618,6 @@
             "es": "Asentir y señalar la cabeza"
            },
            "lamina": "pal_understand"
-          },
-          {
-           "en": "Mood meter",
-           "gl": "Termómetro das emocións",
-           "es": "Termómetro de las emociones",
-           "xesto": {
-            "gl": "Subir e baixar o brazo",
-            "es": "Subir y bajar el brazo"
-           },
-           "lamina": "pal_mood_meter"
           }
          ],
          "rutinas": {
@@ -132288,8 +132288,8 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 34, para quen xa as di: engade «Understand», «Watch the glitter settle» e «Peace table», deste mes, e proba a frase do paso seguinte, «We watch and answer every question.».",
-         "es": "«Mensajes de luz», semana 34, para quien ya las dice: añade «Understand», «Watch the glitter settle» y «Peace table», de este mes, y prueba la frase del paso siguiente, «We watch and answer every question.».",
+         "gl": "«Mensaxes de luz», semana 34, para quen xa as di: engade «Understand», «Because» e «Watch the glitter settle», do mesmo experimento, e proba a frase do paso seguinte, «We watch and answer every question.».",
+         "es": "«Mensajes de luz», semana 34, para quien ya las dice: añade «Understand», «Because» y «Watch the glitter settle», del mismo experimento, y prueba la frase del paso siguiente, «We watch and answer every question.».",
          "en": "We watch and answer every question.",
          "pezas": [
           {
@@ -132303,6 +132303,16 @@
            "lamina": "pal_understand"
           },
           {
+           "en": "Because",
+           "gl": "Porque",
+           "es": "Porque",
+           "xesto": {
+            "gl": "Unir as dúas mans",
+            "es": "Unir las dos manos"
+           },
+           "lamina": "pal_cur_because"
+          },
+          {
            "en": "Watch the glitter settle",
            "gl": "Ver baixar a purpurina",
            "es": "Ver bajar la purpurina",
@@ -132311,16 +132321,6 @@
             "es": "Agitar y esperar"
            },
            "lamina": "pal_watch_the_glitter_settle"
-          },
-          {
-           "en": "Peace table",
-           "gl": "Mesa da paz",
-           "es": "Mesa de la paz",
-           "xesto": {
-            "gl": "Sentarse fronte a fronte",
-            "es": "Sentarse frente a frente"
-           },
-           "lamina": "pal_peace_table"
           }
          ],
          "rutinas": {
@@ -133056,8 +133056,8 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 35, para quen xa as di: engade «Understand», «Watch the glitter settle» e «Kindness jar», deste mes, e proba a frase do paso seguinte, «We understand the message because it glows.».",
-         "es": "«Mensajes de luz», semana 35, para quien ya las dice: añade «Understand», «Watch the glitter settle» y «Kindness jar», de este mes, y prueba la frase del paso siguiente, «We understand the message because it glows.».",
+         "gl": "«Mensaxes de luz», semana 35, para quen xa as di: engade «Understand», «Watch the glitter settle» e «Because», do mesmo experimento, e proba a frase do paso seguinte, «We understand the message because it glows.».",
+         "es": "«Mensajes de luz», semana 35, para quien ya las dice: añade «Understand», «Watch the glitter settle» y «Because», del mismo experimento, y prueba la frase del paso siguiente, «We understand the message because it glows.».",
          "en": "We understand the message because it glows.",
          "pezas": [
           {
@@ -133081,14 +133081,14 @@
            "lamina": "pal_watch_the_glitter_settle"
           },
           {
-           "en": "Kindness jar",
-           "gl": "Bote da bondade",
-           "es": "Bote de la bondad",
+           "en": "Because",
+           "gl": "Porque",
+           "es": "Porque",
            "xesto": {
-            "gl": "Meter un papel no bote",
-            "es": "Meter un papel en el bote"
+            "gl": "Unir as dúas mans",
+            "es": "Unir las dos manos"
            },
-           "lamina": "pal_kindness_jar"
+           "lamina": "pal_cur_because"
           }
          ],
          "rutinas": {
@@ -133641,8 +133641,8 @@
          }
         },
         "mais": {
-         "gl": "«Mensaxes de luz», semana 36, para quen xa as di: engade «Watch the glitter settle», «Understand» e «Self-care», deste mes, e proba a frase do paso seguinte, «Blow the straw and listen close!».",
-         "es": "«Mensajes de luz», semana 36, para quien ya las dice: añade «Watch the glitter settle», «Understand» y «Self-care», de este mes, y prueba la frase del paso siguiente, «Blow the straw and listen close!».",
+         "gl": "«Mensaxes de luz», semana 36, para quen xa as di: engade «Watch the glitter settle», «Because» e «Understand», do mesmo experimento, e proba a frase do paso seguinte, «Blow the straw and listen close!».",
+         "es": "«Mensajes de luz», semana 36, para quien ya las dice: añade «Watch the glitter settle», «Because» y «Understand», del mismo experimento, y prueba la frase del paso siguiente, «Blow the straw and listen close!».",
          "en": "Blow the straw and listen close!",
          "pezas": [
           {
@@ -133656,6 +133656,16 @@
            "lamina": "pal_watch_the_glitter_settle"
           },
           {
+           "en": "Because",
+           "gl": "Porque",
+           "es": "Porque",
+           "xesto": {
+            "gl": "Unir as dúas mans",
+            "es": "Unir las dos manos"
+           },
+           "lamina": "pal_cur_because"
+          },
+          {
            "en": "Understand",
            "gl": "Entender",
            "es": "Entender",
@@ -133664,16 +133674,6 @@
             "es": "Asentir y señalar la cabeza"
            },
            "lamina": "pal_understand"
-          },
-          {
-           "en": "Self-care",
-           "gl": "Autocoidado",
-           "es": "Autocuidado",
-           "xesto": {
-            "gl": "Abrazarse a si mesmo",
-            "es": "Abrazarse a sí mismo"
-           },
-           "lamina": "pal_self_care"
           }
          ],
          "rutinas": {

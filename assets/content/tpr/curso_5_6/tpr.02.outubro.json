@@ -63,7 +63,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.07,
           "nivel": "prioritaria",
-          "curriculum_order": 136
+          "curriculum_order": 136,
+          "lamina": "pal_cur_notice"
         },
         {
           "id": "5_6.outubro.s1.sound",
@@ -804,7 +805,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 33.01,
-          "curriculum_order": 177
+          "curriculum_order": 177,
+          "lamina": "pal_cur_beat_fast"
         },
         {
           "id": "5_6.outubro.s2.blood",
@@ -821,7 +823,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 20.3,
-          "curriculum_order": 178
+          "curriculum_order": 178,
+          "lamina": "pal_cur_blood"
         },
         {
           "id": "3_4.abril.s2.alive",
@@ -838,7 +841,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.59,
           "nivel": "prioritaria",
-          "curriculum_order": 179
+          "curriculum_order": 179,
+          "lamina": "pal_cur_alive"
         },
         {
           "id": "5_6.outubro.s2.life",
@@ -855,7 +859,8 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 40.23,
-          "curriculum_order": 180
+          "curriculum_order": 180,
+          "lamina": "pal_cur_life"
         },
         {
           "id": "2_3.xaneiro.s2.go-fast",
@@ -1594,7 +1599,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 30.37,
-          "curriculum_order": 221
+          "curriculum_order": 221,
+          "lamina": "pal_cur_exercise"
         },
         {
           "id": "5_6.outubro.s3.sport",
@@ -1611,7 +1617,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 26.38,
-          "curriculum_order": 222
+          "curriculum_order": 222,
+          "lamina": "pal_cur_sport"
         },
         {
           "id": "5_6.outubro.s3.gym",
@@ -1628,7 +1635,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 223
+          "curriculum_order": 223,
+          "lamina": "pal_cur_gym"
         },
         {
           "id": "2_3.setembro.s2.fit",
@@ -2296,7 +2304,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 23.79,
-          "curriculum_order": 260
+          "curriculum_order": 260,
+          "lamina": "pal_cur_asleep"
         },
         {
           "id": "3_4.decembro.s3.awake",

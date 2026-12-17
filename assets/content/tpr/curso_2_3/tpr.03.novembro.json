@@ -45,7 +45,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 34.39,
-          "curriculum_order": 62
+          "curriculum_order": 62,
+          "lamina": "pal_cur_ground"
         },
         {
           "id": "2_3.novembro.s1.gray",
@@ -62,7 +63,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 11.25,
-          "curriculum_order": 63
+          "curriculum_order": 63,
+          "lamina": "pal_cur_gray"
         },
         {
           "id": "2_3.xuno.s3.driftwood",
@@ -330,7 +332,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 55.23,
-          "curriculum_order": 77
+          "curriculum_order": 77,
+          "lamina": "pal_cur_step"
         },
         {
           "id": "2_3.novembro.s3.trainers",
@@ -347,7 +350,8 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 0.0,
-          "curriculum_order": 78
+          "curriculum_order": 78,
+          "lamina": "pal_cur_trainers"
         },
         {
           "id": "3_4.decembro.s4.noisy",
@@ -515,7 +519,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 83.58,
-          "curriculum_order": 87
+          "curriculum_order": 87,
+          "lamina": "pal_cur_more"
         },
         {
           "id": "3_4.setembro.s2.point",
