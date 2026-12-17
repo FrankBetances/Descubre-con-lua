@@ -19,7 +19,7 @@ frase entera, con because o con el pasado.
 DIALOGO = {
     (9, 1): [
         ("yellow", "Remember yellow? What yellow thing do we pass around?", "A yellow ball! We pass it around the circle.", "¿Te acuerdas del amarillo? ¿Qué cosa amarilla pasamos?", "¡Una pelota amarilla! La pasamos por el círculo.", "Lémbraste do amarelo? Que cousa amarela pasamos?", "Unha pelota amarela! Pasámola polo círculo."),
-        ("friends in a circle", "Who sits around you at the assembly?", "Friends in a circle sit around me.", "¿Quién se sienta a tu alrededor en la asamblea?", "Amigos en círculo se sientan a mi alrededor.", "Quen senta ao teu redor na asemblea?", "Amigos en círculo sentan ao meu redor."),
+        ("meeting", "New word! What do we say?", "Meeting!", "¡Palabra nueva! ¿Qué decimos?", "¡Reunión!", "Palabra nova! Que dicimos?", "Reunión!"),
         ("friend", "Who is next to you in the circle?", "My friend is next to me. A good friend!", "¿Quién está a tu lado en el círculo?", "Mi amigo está a mi lado. ¡Un buen amigo!", "Quen está ao teu lado no círculo?", "O meu amigo está ao meu lado. Un bo amigo!"),
         ("ears", "What do we do with our ears when a friend talks?", "We listen with our ears.", "¿Qué hacemos con las orejas cuando habla un amigo?", "Escuchamos con las orejas.", "Que facemos coas orellas cando fala un amigo?", "Escoitamos coas orellas."),
         ("turn", "Why do we wait for our turn?", "We wait because everybody wants to talk.", "¿Por qué esperamos nuestro turno?", "Esperamos porque todos quieren hablar.", "Por que agardamos a nosa quenda?", "Agardamos porque todos queren falar."),
@@ -27,7 +27,7 @@ DIALOGO = {
     ],
     (9, 2): [
         ("circle", "Remember our circle? Today we make two teams in the circle.", "Two teams in the circle!", "¿Te acuerdas del círculo? Hoy hacemos dos equipos en el círculo.", "¡Dos equipos en el círculo!", "Lémbraste do círculo? Hoxe facemos dous equipos no círculo.", "Dous equipos no círculo!"),
-        ("team", "What is this group of friends called?", "It is a team. We play together.", "¿Cómo se llama este grupo de amigos?", "Es un equipo. Jugamos juntos.", "Como se chama este grupo de amigos?", "É un equipo. Xogamos xuntos."),
+        ("leader", "New word! What do we say?", "Leader!", "¡Palabra nueva! ¿Qué decimos?", "¡Líder!", "Palabra nova! Que dicimos?", "Líder!"),
         ("blue", "What colours are the two teams?", "One team is yellow and one team is blue.", "¿De qué colores son los dos equipos?", "Un equipo es amarillo y el otro es azul.", "De que cores son os dous equipos?", "Un equipo é amarelo e o outro é azul."),
         ("leader", "What does the leader do?", "The leader helps the team and shows the way.", "¿Qué hace el líder?", "El líder ayuda al equipo y enseña el camino.", "Que fai o líder?", "O líder axuda ao equipo e ensina o camiño."),
         ("together", "Why is a team strong?", "A team is strong because we help each other.", "¿Por qué es fuerte un equipo?", "Un equipo es fuerte porque nos ayudamos.", "Por que é forte un equipo?", "Un equipo é forte porque nos axudamos."),
@@ -43,7 +43,7 @@ DIALOGO = {
     ],
     (9, 4): [
         ("green", "Remember the green we made? Today we paint with it.", "Green paint! We paint together.", "¿Te acuerdas del verde que hicimos? Hoy pintamos con él.", "¡Pintura verde! Pintamos juntos.", "Lémbraste do verde que fixemos? Hoxe pintamos con el.", "Pintura verde! Pintamos xuntos."),
-        ("plate", "Where is the paint?", "The paint is on the plate.", "¿Dónde está la pintura?", "La pintura está en el plato.", "Onde está a pintura?", "A pintura está no prato."),
+        ("promise", "New word! What do we say?", "Promise!", "¡Palabra nueva! ¿Qué decimos?", "¡Prometer!", "Palabra nova! Que dicimos?", "Prometer!"),
         ("drop", "How much paint do you take? A big drop or a small drop?", "A small drop, so there is paint for everybody.", "¿Cuánta pintura coges? ¿Una gota grande o una gota pequeña?", "Una gota pequeña, para que haya pintura para todos.", "Canta pintura colles? Unha pinga grande ou unha pinga pequena?", "Unha pinga pequena, para que haxa pintura para todos."),
         ("share", "There is one plate for two friends. What do we do?", "We share the plate.", "Hay un plato para dos amigos. ¿Qué hacemos?", "Compartimos el plato.", "Hai un prato para dous amigos. Que facemos?", "Compartimos o prato."),
         ("wait", "Why do you wait for your friend?", "I wait because we agree to take turns.", "¿Por qué esperas a tu amigo?", "Espero porque estamos de acuerdo en hacer turnos.", "Por que agardas polo teu amigo?", "Agardo porque estamos de acordo en facer quendas."),
@@ -51,7 +51,7 @@ DIALOGO = {
     ],
     (10, 1): [
         ("orange", "Remember orange? Look at this orange fruit. How do we know it is an orange?", "We can see it, smell it and taste it!", "¿Te acuerdas del naranja? Mira esta fruta. ¿Cómo sabemos que es una naranja?", "¡Podemos verla, olerla y probarla!", "Lémbraste do laranxa? Mira esta froita. Como sabemos que é unha laranxa?", "Podemos vela, cheirala e probala!"),
-        ("torch", "When it is dark, what helps our eyes to see?", "A torch helps our eyes to see in the dark.", "Cuando está oscuro, ¿qué ayuda a nuestros ojos a ver?", "Una linterna ayuda a nuestros ojos a ver en la oscuridad.", "Cando está escuro, que axuda aos nosos ollos a ver?", "Unha lanterna axuda aos nosos ollos a ver na escuridade."),
+        ("see", "New word! What do we say?", "See!", "¡Palabra nueva! ¿Qué decimos?", "¡Ver!", "Palabra nova! Que dicimos?", "Ver!"),
         ("torch", "It is dark. Can you see? What do we need?", "I cannot see in the dark. We need a torch.", "Está oscuro. ¿Puedes ver? ¿Qué necesitamos?", "No veo en la oscuridad. Necesitamos una linterna.", "Está escuro. Podes ver? Que necesitamos?", "Non vexo na escuridade. Necesitamos unha lanterna."),
         ("smell", "What does your nose do?", "My nose smells the orange.", "¿Qué hace tu nariz?", "Mi nariz huele la naranja.", "Que fai o teu nariz?", "O meu nariz cheira a laranxa."),
         ("taste", "Close your eyes and taste. How did you know it was an orange?", "I tasted it with my mouth, and it was sweet!", "Cierra los ojos y prueba. ¿Cómo supiste que era una naranja?", "La probé con la boca, ¡y era dulce!", "Pecha os ollos e proba. Como soubeches que era unha laranxa?", "Probeina coa boca, e era doce!"),
@@ -59,7 +59,7 @@ DIALOGO = {
     ],
     (10, 2): [
         ("run", "Remember run? Run on the spot! Now put your hand on your chest.", "Run, run! My hand is on my chest.", "¿Te acuerdas de correr? ¡Corre en el sitio! Ahora pon la mano en el pecho.", "¡Corre, corre! Mi mano está en el pecho.", "Lémbraste de correr? Corre no sitio! Agora pon a man no peito.", "Corre, corre! A miña man está no peito."),
-        ("heart", "What is inside your chest?", "My heart is inside my chest.", "¿Qué hay dentro de tu pecho?", "Mi corazón está dentro del pecho.", "Que hai dentro do teu peito?", "O meu corazón está dentro do peito."),
+        ("beat fast", "New word! What do we say?", "Beat fast!", "¡Palabra nueva! ¿Qué decimos?", "¡Latir rápido!", "Palabra nova! Que dicimos?", "Latexar rápido!"),
         ("fast", "Is your heart fast or slow now?", "It is fast, because I ran.", "¿Tu corazón va rápido o lento ahora?", "Va rápido, porque corrí.", "O teu corazón vai rápido ou lento agora?", "Vai rápido, porque corrín."),
         ("beat", "What does the heart do? Listen: boom, boom.", "The heart beats: boom, boom.", "¿Qué hace el corazón? Escucha: bum, bum.", "El corazón late: bum, bum.", "Que fai o corazón? Escoita: bum, bum.", "O corazón late: bum, bum."),
         ("slow", "Sit down and breathe slowly. What happened to your heart?", "I breathed slowly, and my heart got slow.", "Siéntate y respira despacio. ¿Qué le pasó a tu corazón?", "Respiré despacio, y mi corazón fue más lento.", "Senta e respira amodo. Que lle pasou ao teu corazón?", "Respirei amodo, e o meu corazón foi máis lento."),
@@ -67,7 +67,7 @@ DIALOGO = {
     ],
     (10, 3): [
         ("heart", "Remember your heart? Dance and feel it!", "I dance and my heart beats fast!", "¿Te acuerdas de tu corazón? ¡Baila y siéntelo!", "¡Bailo y mi corazón late rápido!", "Lémbraste do teu corazón? Baila e sénteo!", "Bailo e o meu corazón late rápido!"),
-        ("muscles", "When we dance, what makes our arms and legs move?", "Our muscles make our arms and legs move.", "Cuando bailamos, ¿qué mueve los brazos y las piernas?", "Los músculos mueven los brazos y las piernas.", "Cando bailamos, que move os brazos e as pernas?", "Os músculos moven os brazos e as pernas."),
+        ("exercise", "New word! What do we say?", "Exercise!", "¡Palabra nueva! ¿Qué decimos?", "¡Ejercicio!", "Palabra nova! Que dicimos?", "Exercicio!"),
         ("arms", "What do you move? Show me.", "I move my arms up and my legs fast.", "¿Qué mueves? Enséñamelo.", "Muevo los brazos arriba y las piernas rápido.", "Que moves? Ensínamo.", "Movo os brazos arriba e as pernas rápido."),
         ("spin", "Can you spin around?", "Yes! I spin around and around.", "¿Puedes dar vueltas?", "¡Sí! Doy vueltas y vueltas.", "Podes dar voltas?", "Si! Dou voltas e voltas."),
         ("shadow", "Dance in front of the torch. What did your shadow do?", "My shadow danced with me, because the light was behind me.", "Baila delante de la linterna. ¿Qué hizo tu sombra?", "Mi sombra bailó conmigo, porque la luz estaba detrás.", "Baila diante da lanterna. Que fixo a túa sombra?", "A miña sombra bailou comigo, porque a luz estaba detrás."),
@@ -75,7 +75,7 @@ DIALOGO = {
     ],
     (10, 4): [
         ("eyes", "Remember your eyes? Close your eyes. Is it day or night?", "My eyes are closed. It is night!", "¿Te acuerdas de tus ojos? Ciérralos. ¿Es de día o de noche?", "Tengo los ojos cerrados. ¡Es de noche!", "Lémbraste dos teus ollos? Pechaos. É de día ou de noite?", "Teño os ollos pechados. É de noite!"),
-        ("sleep", "What do we do at night?", "At night we sleep.", "¿Qué hacemos por la noche?", "Por la noche dormimos.", "Que facemos pola noite?", "Pola noite durmimos."),
+        ("tired", "New word! What do we say?", "Tired!", "¡Palabra nueva! ¿Qué decimos?", "¡Cansado, cansada!", "Palabra nova! Que dicimos?", "Canso, cansa!"),
         ("pillow", "Where do you put your head? Is it soft?", "On my pillow. It is soft.", "¿Dónde pones la cabeza? ¿Es blandita?", "En mi almohada. Es blandita.", "Onde pos a cabeza? É brandiña?", "Na miña almofada. É brandiña."),
         ("moon", "What is in the sky at night?", "The moon is in the sky at night.", "¿Qué hay en el cielo por la noche?", "La luna está en el cielo por la noche.", "Que hai no ceo pola noite?", "A lúa está no ceo pola noite."),
         ("dream", "Why do we need to sleep?", "We sleep because our body needs to rest. And we dream!", "¿Por qué necesitamos dormir?", "Dormimos porque el cuerpo necesita descansar. ¡Y soñamos!", "Por que necesitamos durmir?", "Durmimos porque o corpo precisa descansar. E soñamos!"),
@@ -83,7 +83,7 @@ DIALOGO = {
     ],
     (11, 1): [
         ("apple", "Remember the apple? One apple here, one apple there. Which is heavy?", "Let's find out with a scale!", "¿Te acuerdas de la manzana? Una manzana aquí y otra allí. ¿Cuál pesa?", "¡Vamos a averiguarlo con una balanza!", "Lémbraste da mazá? Unha mazá aquí e outra alí. Cal pesa?", "Imos descubrilo cunha balanza!"),
-        ("scale", "What do we use to compare weights?", "We use a scale.", "¿Qué usamos para comparar pesos?", "Usamos una balanza.", "Que usamos para comparar pesos?", "Usamos unha balanza."),
+        ("weight", "New word! What do we say?", "Weight!", "¡Palabra nueva! ¿Qué decimos?", "¡Peso!", "Palabra nova! Que dicimos?", "Peso!"),
         ("heavy", "One side goes down. Is it heavy or light?", "That side is heavy, so it goes down.", "Un lado baja. ¿Pesa mucho o poco?", "Ese lado pesa, por eso baja.", "Un lado baixa. Pesa moito ou pouco?", "Ese lado pesa, por iso baixa."),
         ("balance", "Now both sides are the same. What does the scale do?", "The scale balances. It stays flat.", "Ahora los dos lados son iguales. ¿Qué hace la balanza?", "La balanza se equilibra. Se queda plana.", "Agora os dous lados son iguais. Que fai a balanza?", "A balanza equilíbrase. Queda plana."),
         ("seesaw", "On the seesaw, why did you go up?", "I went up because my friend was heavier.", "En el balancín, ¿por qué subiste?", "Subí porque mi amigo pesaba más.", "No bambán, por que subiches?", "Subín porque o meu amigo pesaba máis."),
@@ -99,7 +99,7 @@ DIALOGO = {
     ],
     (11, 3): [
         ("count", "Remember counting chestnuts? Today we roast them!", "We count and then we roast them!", "¿Te acuerdas de contar castañas? ¡Hoy las asamos!", "¡Las contamos y luego las asamos!", "Lémbraste de contar castañas? Hoxe asámolas!", "Contámolas e despois asámolas!"),
-        ("pinecone", "What do we put in the fire to make it start?", "We put a dry pinecone in the fire.", "¿Qué ponemos en el fuego para que prenda?", "Ponemos una piña seca en el fuego.", "Que poñemos no lume para que prenda?", "Poñemos unha piña seca no lume."),
+        ("burn", "New word! What do we say?", "Burn!", "¡Palabra nueva! ¿Qué decimos?", "¡Quemar!", "Palabra nova! Que dicimos?", "Queimar!"),
         ("hot", "Is the fire hot or cold?", "The fire is very hot!", "¿El fuego está caliente o frío?", "¡El fuego está muy caliente!", "O lume está quente ou frío?", "O lume está moi quente!"),
         ("smoke", "What goes up from the fire? What colour is it?", "Grey smoke goes up.", "¿Qué sube del fuego? ¿De qué color es?", "Sube humo gris.", "Que sobe do lume? De que cor é?", "Sobe fume gris."),
         ("gloves", "Why did the adult use gloves?", "The adult used gloves because the fire was hot.", "¿Por qué el adulto usó guantes?", "El adulto usó guantes porque el fuego quemaba.", "Por que o adulto usou luvas?", "O adulto usou luvas porque o lume queimaba."),
@@ -107,7 +107,7 @@ DIALOGO = {
     ],
     (11, 4): [
         ("same", "Remember same? Are these two grapes the same?", "Yes, they are the same: small and round.", "¿Te acuerdas de igual? ¿Son iguales estas dos uvas?", "Sí, son iguales: pequeñas y redondas.", "Lémbraste de igual? Son iguais estas dúas uvas?", "Si, son iguais: pequenas e redondas."),
-        ("harvest", "In autumn we pick fruit. What is it called?", "It is the harvest.", "En otoño recogemos frutos. ¿Cómo se llama?", "Es la cosecha.", "No outono collemos froitos. Como se chama?", "É a colleita."),
+        ("nut", "New word! What do we say?", "Nut!", "¡Palabra nueva! ¿Qué decimos?", "¡Nuez!", "Palabra nova! Que dicimos?", "Noz!"),
         ("pumpkin", "What is this big orange thing?", "It is a big orange pumpkin.", "¿Qué es esta cosa grande y naranja?", "Es una calabaza grande y naranja.", "Que é esta cousa grande e laranxa?", "É unha cabaza grande e laranxa."),
         ("basket", "What do we put in the basket?", "We put grapes and corn in the basket.", "¿Qué ponemos en la cesta?", "Ponemos uvas y maíz en la cesta.", "Que poñemos na cesta?", "Poñemos uvas e millo na cesta."),
         ("leaf", "Why did the leaves fall from the tree?", "The leaves fell because it is autumn.", "¿Por qué cayeron las hojas del árbol?", "Las hojas cayeron porque es otoño.", "Por que caeron as follas da árbore?", "As follas caeron porque é outono."),
@@ -123,7 +123,7 @@ DIALOGO = {
     ],
     (12, 2): [
         ("moon", "Remember the moon? What else shines at night?", "The stars shine at night too!", "¿Te acuerdas de la luna? ¿Qué más brilla por la noche?", "¡Las estrellas también brillan por la noche!", "Lémbraste da lúa? Que máis brilla pola noite?", "As estrelas tamén brillan pola noite!"),
-        ("constellation", "Stars joined together make a picture. What is it called?", "It is called a constellation.", "Las estrellas unidas forman un dibujo. ¿Cómo se llama?", "Se llama constelación.", "As estrelas unidas forman un debuxo. Como se chama?", "Chámase constelación."),
+        ("astronaut", "New word! What do we say?", "Astronaut!", "¡Palabra nueva! ¿Qué decimos?", "¡Astronauta!", "Palabra nova! Que dicimos?", "Astronauta!"),
         ("sky", "Where are the stars? Are there many?", "There are many stars in the sky.", "¿Dónde están las estrellas? ¿Hay muchas?", "Hay muchas estrellas en el cielo.", "Onde están as estrelas? Hai moitas?", "Hai moitas estrelas no ceo."),
         ("telescope", "What do we use to look at the stars?", "We look at the stars with a telescope.", "¿Con qué miramos las estrellas?", "Miramos las estrellas con un telescopio.", "Con que miramos as estrelas?", "Miramos as estrelas cun telescopio."),
         ("constellation", "We joined the stars with lines. What did we make?", "We made a constellation, a picture with stars!", "Unimos las estrellas con líneas. ¿Qué hicimos?", "¡Hicimos una constelación, un dibujo de estrellas!", "Unimos as estrelas con liñas. Que fixemos?", "Fixemos unha constelación, un debuxo de estrelas!"),
@@ -131,7 +131,7 @@ DIALOGO = {
     ],
     (12, 3): [
         ("spin", "Remember the Earth spins? It goes around the sun, month after month.", "The Earth goes around the sun, month after month!", "¿Te acuerdas de que la Tierra gira? Da vueltas al sol, mes a mes.", "¡La Tierra da vueltas al sol, mes a mes!", "Lémbraste de que a Terra xira? Dá voltas ao sol, mes a mes.", "A Terra dá voltas ao sol, mes a mes!"),
-        ("calendar", "What do we use to count the days and the months?", "We use a calendar.", "¿Qué usamos para contar los días y los meses?", "Usamos un calendario.", "Que usamos para contar os días e os meses?", "Usamos un calendario."),
+        ("month", "New word! What do we say?", "Month!", "¡Palabra nueva! ¿Qué decimos?", "¡Mes!", "Palabra nova! Que dicimos?", "Mes!"),
         ("month", "What month is it now?", "It is December, a new month.", "¿Qué mes es ahora?", "Es diciembre, un mes nuevo.", "Que mes é agora?", "É decembro, un mes novo."),
         ("winter", "In December, what season starts?", "Winter starts. It is cold.", "En diciembre, ¿qué estación empieza?", "Empieza el invierno. Hace frío.", "En decembro, que estación comeza?", "Comeza o inverno. Vai frío."),
         ("snow", "In winter, what falls from the sky in the mountains? Why?", "Snow falls, because it is very cold.", "En invierno, ¿qué cae del cielo en la montaña? ¿Por qué?", "Cae nieve, porque hace mucho frío.", "No inverno, que cae do ceo no monte? Por que?", "Cae neve, porque vai moito frío."),
@@ -139,7 +139,7 @@ DIALOGO = {
     ],
     (12, 4): [
         ("winter", "Remember winter? It is cold and dark early. Let's light it up!", "It is winter. We need light!", "¿Te acuerdas del invierno? Hace frío y oscurece pronto. ¡Vamos a iluminarlo!", "Es invierno. ¡Necesitamos luz!", "Lémbraste do inverno? Vai frío e escurece cedo. Imos iluminalo!", "É inverno. Necesitamos luz!"),
-        ("lantern", "What lights the winter party at night?", "A lantern lights the winter party.", "¿Qué ilumina la fiesta de invierno por la noche?", "Un farolillo ilumina la fiesta de invierno.", "Que ilumina a festa de inverno pola noite?", "Un farol ilumina a festa de inverno."),
+        ("celebrate", "New word! What do we say?", "Celebrate!", "¡Palabra nueva! ¿Qué decimos?", "¡Celebrar!", "Palabra nova! Que dicimos?", "Celebrar!"),
         ("lantern", "What is inside the lantern?", "A candle is inside the lantern.", "¿Qué hay dentro del farolillo?", "Dentro del farolillo hay una vela.", "Que hai dentro do farol?", "Dentro do farol hai unha vela."),
         ("bell", "What does the bell do?", "The bell rings: ding, dong!", "¿Qué hace la campana?", "La campana suena: ¡din, don!", "Que fai a campá?", "A campá soa: din, don!"),
         ("reindeer", "In the story, what did the reindeer bring?", "The reindeer brought a gift.", "En el cuento, ¿qué trajo el reno?", "El reno trajo un regalo.", "No conto, que trouxo o reno?", "O reno trouxo un agasallo."),
@@ -147,7 +147,7 @@ DIALOGO = {
     ],
     (1, 1): [
         ("green", "Remember green? What is green in the square of Vigo?", "A big green tree!", "¿Te acuerdas del verde? ¿Qué es verde en la plaza de Vigo?", "¡Un árbol grande y verde!", "Lémbraste do verde? Que é verde na praza de Vigo?", "Unha árbore grande e verde!"),
-        ("olive", "This tree is very special. What tree is it?", "It is an olive tree.", "Este árbol es muy especial. ¿Qué árbol es?", "Es un olivo.", "Esta árbore é moi especial. Que árbore é?", "É unha oliveira."),
+        ("factory", "New word! What do we say?", "Factory!", "¡Palabra nueva! ¿Qué decimos?", "¡Fábrica!", "Palabra nova! Que dicimos?", "Fábrica!"),
         ("old", "Is the olive tree young or old?", "It is very, very old.", "¿El olivo es joven o viejo?", "Es muy, muy viejo.", "A oliveira é nova ou vella?", "É moi, moi vella."),
         ("leaf", "What moves on the tree when the wind blows?", "The leaves move in the wind.", "¿Qué se mueve en el árbol cuando sopla el viento?", "Las hojas se mueven con el viento.", "Que se move na árbore cando sopra o vento?", "As follas móvense co vento."),
         ("square", "Why is the olive tree in the square?", "People planted it a long time ago, and it grew there.", "¿Por qué el olivo está en la plaza?", "La gente lo plantó hace mucho tiempo, y creció allí.", "Por que a oliveira está na praza?", "A xente plantouna hai moito tempo, e medrou alí."),
@@ -155,7 +155,7 @@ DIALOGO = {
     ],
     (1, 2): [
         ("old", "Remember the old olive tree? Long ago, Vigo was a small fishing town.", "Long ago, Vigo was small and old!", "¿Te acuerdas del olivo viejo? Hace mucho, Vigo era un pueblo pequeño de pescadores.", "¡Hace mucho, Vigo era pequeño y antiguo!", "Lémbraste da oliveira vella? Hai moito, Vigo era unha vila pequena de pescadores.", "Hai moito, Vigo era pequeno e antigo!"),
-        ("lighthouse", "What helped the old boats find the port at night?", "The lighthouse helped the boats at night.", "¿Qué ayudaba a los barcos antiguos a encontrar el puerto de noche?", "El faro ayudaba a los barcos de noche.", "Que axudaba aos barcos antigos a atopar o porto de noite?", "O faro axudaba aos barcos de noite."),
+        ("past", "New word! What do we say?", "Past!", "¡Palabra nueva! ¿Qué decimos?", "¡Pasado!", "Palabra nova! Que dicimos?", "Pasado!"),
         ("fisherman", "Who goes in the boat?", "The fisherman goes in the boat.", "¿Quién va en el barco?", "El pescador va en el barco.", "Quen vai no barco?", "O pescador vai no barco."),
         ("fishing net", "What does the fisherman use to catch fish?", "He catches fish with a fishing net.", "¿Qué usa el pescador para coger peces?", "Coge peces con una red.", "Que usa o pescador para coller peixes?", "Colle peixes cunha rede."),
         ("lighthouse", "Why did the boats need the lighthouse at night?", "Because the light showed them the way home.", "¿Por qué los barcos necesitaban el faro por la noche?", "Porque la luz les enseñaba el camino a casa.", "Por que os barcos precisaban o faro pola noite?", "Porque a luz lles ensinaba o camiño á casa."),
@@ -163,7 +163,7 @@ DIALOGO = {
     ],
     (1, 3): [
         ("boat", "Remember the boats long ago? Grandpa knows the stories.", "Grandpa remembers the old boats!", "¿Te acuerdas de los barcos de antes? El abuelo sabe las historias.", "¡El abuelo se acuerda de los barcos antiguos!", "Lémbraste dos barcos de antes? O avó sabe as historias.", "O avó lémbrase dos barcos antigos!"),
-        ("photo", "What is this? Who is in it?", "It is an old photo of my family.", "¿Qué es esto? ¿Quién sale?", "Es una foto antigua de mi familia.", "Que é isto? Quen sae?", "É unha foto antiga da miña familia."),
+        ("grandparent", "New word! What do we say?", "Grandparent!", "¡Palabra nueva! ¿Qué decimos?", "¡Abuelo!", "Palabra nova! Que dicimos?", "Avó!"),
         ("baby", "Who is this little one in the photo?", "It is a baby. It is me when I was a baby!", "¿Quién es este pequeñito de la foto?", "Es un bebé. ¡Soy yo cuando era bebé!", "Quen é este pequeniño da foto?", "É un bebé. Son eu cando era bebé!"),
         ("grandma", "Who is holding the baby?", "Grandma is holding the baby.", "¿Quién sostiene al bebé?", "La abuela sostiene al bebé.", "Quen ten o bebé no colo?", "A avoa ten o bebé no colo."),
         ("castle", "Long ago, what did people build with stones?", "They built a castle with a stone wall.", "Hace mucho, ¿qué construyó la gente con piedras?", "Construyeron un castillo con una muralla de piedra.", "Hai moito, que construíu a xente con pedras?", "Construíron un castelo cunha muralla de pedra."),
@@ -171,7 +171,7 @@ DIALOGO = {
     ],
     (1, 4): [
         ("fire", "Remember fire? In some stories, a big animal breathes fire!", "A dragon breathes fire!", "¿Te acuerdas del fuego? En algunos cuentos, un animal grande echa fuego.", "¡Un dragón echa fuego!", "Lémbraste do lume? Nalgúns contos, un animal grande bota lume.", "Un dragón bota lume!"),
-        ("story", "What are we going to tell today?", "We are going to tell a story.", "¿Qué vamos a contar hoy?", "Vamos a contar un cuento.", "Que imos contar hoxe?", "Imos contar un conto."),
+        ("beginning", "New word! What do we say?", "Beginning!", "¡Palabra nueva! ¿Qué decimos?", "¡Comienzo!", "Palabra nova! Que dicimos?", "Comezo!"),
         ("book", "Where do we find stories?", "We find stories in a book.", "¿Dónde encontramos los cuentos?", "Encontramos los cuentos en un libro.", "Onde atopamos os contos?", "Atopamos os contos nun libro."),
         ("dragon", "Who is in the story? What is he like?", "A big green dragon. He is grumpy.", "¿Quién sale en el cuento? ¿Cómo es?", "Un dragón grande y verde. Está gruñón.", "Quen sae no conto? Como é?", "Un dragón grande e verde. Está rosmón."),
         ("princess", "What did the princess do?", "The princess talked to the dragon, and they became friends.", "¿Qué hizo la princesa?", "La princesa habló con el dragón, y se hicieron amigos.", "Que fixo a princesa?", "A princesa falou co dragón, e fixéronse amigos."),
@@ -179,7 +179,7 @@ DIALOGO = {
     ],
     (2, 1): [
         ("arms", "Remember your arms? Open your arms like wings and fly!", "I open my arms and I fly like a plane!", "¿Te acuerdas de tus brazos? ¡Ábrelos como alas y vuela!", "¡Abro los brazos y vuelo como un avión!", "Lémbraste dos teus brazos? Ábreos coma ás e voa!", "Abro os brazos e voo coma un avión!"),
-        ("confetti", "What do we throw in the air at Carnival?", "We throw colourful confetti in the air.", "¿Qué tiramos al aire en Carnaval?", "Tiramos confeti de colores al aire.", "Que tiramos ao aire no Entroido?", "Tiramos confeti de cores ao aire."),
+        ("costume", "New word! What do we say?", "Costume!", "¡Palabra nueva! ¿Qué decimos?", "¡Disfraz!", "Palabra nova! Que dicimos?", "Disfrace!"),
         ("mask", "What goes on your face?", "A mask goes on my face.", "¿Qué va en tu cara?", "Una máscara va en mi cara.", "Que vai na túa cara?", "Unha máscara vai na miña cara."),
         ("cape", "What does the cape do when you run?", "My cape flies behind me.", "¿Qué hace la capa cuando corres?", "Mi capa vuela detrás de mí.", "Que fai a capa cando corres?", "A miña capa voa detrás de min."),
         ("captain", "Who flew the plane in the rhyme?", "The captain flew the plane.", "¿Quién pilotaba el avión en la rima?", "La capitana pilotaba el avión.", "Quen pilotaba o avión na rima?", "A capitá pilotaba o avión."),
@@ -187,7 +187,7 @@ DIALOGO = {
     ],
     (2, 2): [
         ("friend", "Remember your friends? Today a friend leads the class.", "My friend is the leader today!", "¿Te acuerdas de tus amigos? Hoy un amigo dirige la clase.", "¡Hoy mi amigo es el líder!", "Lémbraste dos teus amigos? Hoxe un amigo dirixe a clase.", "Hoxe o meu amigo é o líder!"),
-        ("leader", "Who shows the team what to do?", "The leader shows the team.", "¿Quién enseña al equipo qué hacer?", "El líder enseña al equipo.", "Quen ensina ao equipo que facer?", "O líder ensina ao equipo."),
+        ("ask", "New word! What do we say?", "Ask!", "¡Palabra nueva! ¿Qué decimos?", "¡Preguntar!", "Palabra nova! Que dicimos?", "Preguntar!"),
         ("conductor", "Who leads the music with his hands?", "The conductor leads the music.", "¿Quién dirige la música con las manos?", "El director de orquesta dirige la música.", "Quen dirixe a música coas mans?", "O director de orquestra dirixe a música."),
         ("clap", "What do we do with our hands? Fast or slow?", "We clap: slow, slow, fast, fast!", "¿Qué hacemos con las manos? ¿Rápido o lento?", "Damos palmas: ¡lento, lento, rápido, rápido!", "Que facemos coas mans? Rápido ou lento?", "Damos palmas: lento, lento, rápido, rápido!"),
         ("rhythm", "Why did we all clap together?", "Because we followed the same rhythm.", "¿Por qué dimos palmas todos a la vez?", "Porque seguimos el mismo ritmo.", "Por que demos palmas todos á vez?", "Porque seguimos o mesmo ritmo."),
@@ -195,7 +195,7 @@ DIALOGO = {
     ],
     (2, 3): [
         ("loud", "Remember loud and soft? Sing loud... now sing soft.", "Loud! And now soft.", "¿Te acuerdas de fuerte y suave? Canta fuerte... ahora suave.", "¡Fuerte! Y ahora suave.", "Lémbraste de forte e suave? Canta forte... agora suave.", "Forte! E agora suave."),
-        ("song", "What are we going to sing?", "We are going to sing a song.", "¿Qué vamos a cantar?", "Vamos a cantar una canción.", "Que imos cantar?", "Imos cantar unha canción."),
+        ("singer", "New word! What do we say?", "Singer!", "¡Palabra nueva! ¿Qué decimos?", "¡Cantante!", "Palabra nova! Que dicimos?", "Cantante!"),
         ("choir", "Many children sing together. What is it?", "It is a choir.", "Muchos niños cantan juntos. ¿Qué es?", "Es un coro.", "Moitos nenos cantan xuntos. Que é?", "É un coro."),
         ("tambourine", "What instrument goes shake, shake?", "The tambourine goes shake, shake.", "¿Qué instrumento suena chas, chas?", "La pandereta suena chas, chas.", "Que instrumento soa chas, chas?", "A pandeireta soa chas, chas."),
         ("microphone", "Why did you sing into the microphone?", "Because the microphone made my voice loud.", "¿Por qué cantaste al micrófono?", "Porque el micrófono hizo mi voz más fuerte.", "Por que cantaches ao micrófono?", "Porque o micrófono fixo a miña voz máis forte."),
@@ -203,7 +203,7 @@ DIALOGO = {
     ],
     (2, 4): [
         ("princess", "Remember the princess and the dragon? Today the story goes backwards!", "The story goes backwards!", "¿Te acuerdas de la princesa y el dragón? ¡Hoy el cuento va al revés!", "¡El cuento va al revés!", "Lémbraste da princesa e o dragón? Hoxe o conto vai ao revés!", "O conto vai ao revés!"),
-        ("wolf", "Who is in this story?", "A wolf is in the story.", "¿Quién sale en este cuento?", "En el cuento sale un lobo.", "Quen sae neste conto?", "No conto sae un lobo."),
+        ("wrong", "New word! What do we say?", "Wrong!", "¡Palabra nueva! ¿Qué decimos?", "¡Mal!", "Palabra nova! Que dicimos?", "Mal!"),
         ("kind", "Is this wolf bad or kind?", "This wolf is kind! It is backwards.", "¿Este lobo es malo o bueno?", "¡Este lobo es bueno! Está al revés.", "Este lobo é malo ou bo?", "Este lobo é bo! Está ao revés."),
         ("mirror", "What does the mirror do with your face?", "The mirror shows my face backwards.", "¿Qué hace el espejo con tu cara?", "El espejo enseña mi cara al revés.", "Que fai o espello coa túa cara?", "O espello amosa a miña cara ao revés."),
         ("dragon", "In the backwards story, what did the dragon do in the castle?", "The dragon was scared, and the princess helped him.", "En el cuento al revés, ¿qué hizo el dragón en el castillo?", "El dragón tenía miedo, y la princesa lo ayudó.", "No conto ao revés, que fixo o dragón no castelo?", "O dragón tiña medo, e a princesa axudouno."),
@@ -219,7 +219,7 @@ DIALOGO = {
     ],
     (3, 2): [
         ("face", "Remember your face? Two eyes, two ears. One on each side!", "Two eyes and two ears, one on each side!", "¿Te acuerdas de tu cara? Dos ojos, dos orejas. ¡Uno a cada lado!", "¡Dos ojos y dos orejas, uno a cada lado!", "Lémbraste da túa cara? Dous ollos, dúas orellas. Un a cada lado!", "Dous ollos e dúas orellas, un a cada lado!"),
-        ("honeycomb", "Bees make little shapes that are all the same. What is it?", "It is a honeycomb with the same shapes.", "Las abejas hacen formas pequeñas todas iguales. ¿Qué es?", "Es un panal con formas iguales.", "As abellas fan formas pequenas todas iguais. Que é?", "É un panal con formas iguais."),
+        ("same", "New word! What do we say?", "Same!", "¡Palabra nueva! ¿Qué decimos?", "¡Igual!", "Palabra nova! Que dicimos?", "Igual!"),
         ("wings", "Are the two wings the same?", "Yes, the two wings are the same.", "¿Las dos alas son iguales?", "Sí, las dos alas son iguales.", "As dúas ás son iguais?", "Si, as dúas ás son iguais."),
         ("fold", "What do we do with the paper?", "We fold the paper in half.", "¿Qué hacemos con el papel?", "Doblamos el papel por la mitad.", "Que facemos co papel?", "Dobramos o papel pola metade."),
         ("mirror", "We put paint on one half and folded it. What happened?", "Both halves were the same, like in a mirror!", "Pusimos pintura en una mitad y doblamos. ¿Qué pasó?", "¡Las dos mitades quedaron iguales, como en un espejo!", "Puxemos pintura nunha metade e dobramos. Que pasou?", "As dúas metades quedaron iguais, coma nun espello!"),
@@ -227,7 +227,7 @@ DIALOGO = {
     ],
     (3, 3): [
         ("legs", "Remember your legs? How many legs do you have? Count!", "One, two. I have two legs.", "¿Te acuerdas de tus piernas? ¿Cuántas tienes? ¡Cuenta!", "Una, dos. Tengo dos piernas.", "Lémbraste das túas pernas? Cantas tes? Conta!", "Unha, dúas. Teño dúas pernas."),
-        ("petal", "What do we count on a flower?", "We count the petals on the flower.", "¿Qué contamos en una flor?", "Contamos los pétalos de la flor.", "Que contamos nunha flor?", "Contamos os pétalos da flor."),
+        ("five", "New word! What do we say?", "Five!", "¡Palabra nueva! ¿Qué decimos?", "¡Cinco!", "Palabra nova! Que dicimos?", "Cinco!"),
         ("petal", "How many petals does the flower have?", "One, two, three, four, five petals!", "¿Cuántos pétalos tiene la flor?", "¡Uno, dos, tres, cuatro, cinco pétalos!", "Cantos pétalos ten a flor?", "Un, dous, tres, catro, cinco pétalos!"),
         ("count", "What do we do with the arms of the starfish?", "We count them: five arms!", "¿Qué hacemos con los brazos de la estrella de mar?", "Los contamos: ¡cinco brazos!", "Que facemos cos brazos da estrela de mar?", "Contámolos: cinco brazos!"),
         ("octopus", "The octopus has more arms than the starfish. How many?", "The octopus has eight arms, because eight is more than five.", "El pulpo tiene más brazos que la estrella de mar. ¿Cuántos?", "El pulpo tiene ocho brazos, porque ocho es más que cinco.", "O polbo ten máis brazos ca a estrela de mar. Cantos?", "O polbo ten oito brazos, porque oito é máis ca cinco."),
@@ -235,7 +235,7 @@ DIALOGO = {
     ],
     (3, 4): [
         ("boat", "Remember the boat? What shape is its sail?", "The sail is a triangle!", "¿Te acuerdas del barco? ¿Qué forma tiene la vela?", "¡La vela es un triángulo!", "Lémbraste do barco? Que forma ten a vela?", "A vela é un triángulo!"),
-        ("shape", "Triangle, square, circle... what are they?", "They are shapes.", "Triángulo, cuadrado, círculo... ¿qué son?", "Son formas.", "Triángulo, cadrado, círculo... que son?", "Son formas."),
+        ("corner", "New word! What do we say?", "Corner!", "¡Palabra nueva! ¿Qué decimos?", "¡Esquina!", "Palabra nova! Que dicimos?", "Esquina!"),
         ("square", "How many sides does a square have?", "A square has four sides, all the same.", "¿Cuántos lados tiene un cuadrado?", "Un cuadrado tiene cuatro lados iguales.", "Cantos lados ten un cadrado?", "Un cadrado ten catro lados iguais."),
         ("circle", "Does a circle have corners?", "No, a circle is round. It has no corners.", "¿Un círculo tiene esquinas?", "No, un círculo es redondo. No tiene esquinas.", "Un círculo ten esquinas?", "Non, un círculo é redondo. Non ten esquinas."),
         ("map", "We drew a map. What did we put in the sea?", "We drew an island with shapes in the sea.", "Dibujamos un mapa. ¿Qué pusimos en el mar?", "Dibujamos una isla con formas en el mar.", "Debuxamos un mapa. Que puxemos no mar?", "Debuxamos unha illa con formas no mar."),
@@ -243,7 +243,7 @@ DIALOGO = {
     ],
     (4, 1): [
         ("sea", "Remember the sea? The ría of Vigo is our sea. Is it clean?", "The ría is our sea. We want it clean!", "¿Te acuerdas del mar? La ría de Vigo es nuestro mar. ¿Está limpia?", "La ría es nuestro mar. ¡La queremos limpia!", "Lémbraste do mar? A ría de Vigo é o noso mar. Está limpa?", "A ría é o noso mar. Querémola limpa!"),
-        ("beach", "Where do we play next to the sea?", "We play on the beach.", "¿Dónde jugamos al lado del mar?", "Jugamos en la playa.", "Onde xogamos ao lado do mar?", "Xogamos na praia."),
+        ("plastic", "New word! What do we say?", "Plastic!", "¡Palabra nueva! ¿Qué decimos?", "¡Plástico!", "Palabra nova! Que dicimos?", "Plástico!"),
         ("dirty", "There is rubbish on the sand. Is the beach clean or dirty?", "The beach is dirty.", "Hay basura en la arena. ¿La playa está limpia o sucia?", "La playa está sucia.", "Hai lixo na area. A praia está limpa ou sucia?", "A praia está sucia."),
         ("rubbish", "What do we do with the rubbish?", "We pick up the rubbish and put it in the bin.", "¿Qué hacemos con la basura?", "Recogemos la basura y la echamos a la papelera.", "Que facemos co lixo?", "Recollemos o lixo e botámolo á papeleira."),
         ("gloves", "Why did we wear gloves?", "We wore gloves to protect our hands.", "¿Por qué nos pusimos guantes?", "Nos pusimos guantes para proteger las manos.", "Por que puxemos luvas?", "Puxemos luvas para protexer as mans."),
@@ -251,7 +251,7 @@ DIALOGO = {
     ],
     (4, 2): [
         ("water", "Remember water? Under the water of the ría, there is a world!", "There is a world under the water!", "¿Te acuerdas del agua? ¡Bajo el agua de la ría hay un mundo!", "¡Hay un mundo bajo el agua!", "Lémbraste da auga? Baixo a auga da ría hai un mundo!", "Hai un mundo baixo a auga!"),
-        ("seaweed", "What green plant grows at the bottom of the ría?", "Seaweed grows at the bottom of the ría.", "¿Qué planta verde crece en el fondo de la ría?", "Las algas crecen en el fondo de la ría.", "Que planta verde medra no fondo da ría?", "As algas medran no fondo da ría."),
+        ("ocean floor", "New word! What do we say?", "Ocean floor!", "¡Palabra nueva! ¿Qué decimos?", "¡Fondo del mar!", "Palabra nova! Que dicimos?", "Fondo do mar!"),
         ("seaweed", "What green plant moves in the sea?", "Green seaweed moves in the sea.", "¿Qué planta verde se mueve en el mar?", "Las algas verdes se mueven en el mar.", "Que planta verde se move no mar?", "As algas verdes móvense no mar."),
         ("crab", "How does the crab walk?", "The crab walks sideways.", "¿Cómo camina el cangrejo?", "El cangrejo camina de lado.", "Como camiña o cangrexo?", "O cangrexo camiña de lado."),
         ("mussel", "Why do mussels live on the rocks?", "Because they hold on to the rocks, and the sea brings them food.", "¿Por qué los mejillones viven en las rocas?", "Porque se agarran a las rocas, y el mar les trae comida.", "Por que os mexillóns viven nas rochas?", "Porque se agarran ás rochas, e o mar tráelles comida."),
@@ -259,7 +259,7 @@ DIALOGO = {
     ],
     (4, 3): [
         ("bin", "Remember the bin? Today we use different bins for different rubbish.", "Different bins for different rubbish!", "¿Te acuerdas de la papelera? Hoy usamos cubos distintos para cada basura.", "¡Cubos distintos para cada basura!", "Lémbraste da papeleira? Hoxe usamos colectores distintos para cada lixo.", "Colectores distintos para cada lixo!"),
-        ("planet earth", "Where do we all live?", "We live on planet Earth.", "¿Dónde vivimos todos?", "Vivimos en el planeta Tierra.", "Onde vivimos todos?", "Vivimos no planeta Terra."),
+        ("recycle", "New word! What do we say?", "Recycle!", "¡Palabra nueva! ¿Qué decimos?", "¡Reciclar!", "Palabra nova! Que dicimos?", "Reciclar!"),
         ("plastic", "This bottle is light and you can squeeze it. What is it made of?", "It is made of plastic.", "Esta botella es ligera y se puede apretar. ¿De qué es?", "Es de plástico.", "Esta botella é lixeira e pódese apertar. De que é?", "É de plástico."),
         ("recycle", "What do we do with plastic bottles?", "We recycle them in the yellow bin.", "¿Qué hacemos con las botellas de plástico?", "Las reciclamos en el contenedor amarillo.", "Que facemos coas botellas de plástico?", "Reciclámolas no colector amarelo."),
         ("reusable bag", "Why did we take a reusable bag to the shop?", "Because we use it again and again, and it helps the planet.", "¿Por qué llevamos una bolsa reutilizable a la tienda?", "Porque la usamos una y otra vez, y ayuda al planeta.", "Por que levamos unha bolsa reutilizable á tenda?", "Porque a usamos unha e outra vez, e axuda ao planeta."),
@@ -275,7 +275,7 @@ DIALOGO = {
     ],
     (5, 1): [
         ("smile", "Remember smile? Smile! How do you feel?", "I smile because I feel happy!", "¿Te acuerdas de sonreír? ¡Sonríe! ¿Cómo te sientes?", "¡Sonrío porque estoy contento!", "Lémbraste de sorrir? Sorrí! Como te sentes?", "Sorrío porque estou contento!"),
-        ("feelings chart", "Where do we show how we feel?", "On the feelings chart.", "¿Dónde enseñamos cómo nos sentimos?", "En el panel de los sentimientos.", "Onde amosamos como nos sentimos?", "No panel dos sentimentos."),
+        ("surprised", "New word! What do we say?", "Surprised!", "¡Palabra nueva! ¿Qué decimos?", "¡Sorprendido, sorprendida!", "Palabra nova! Que dicimos?", "Sorprendido, sorprendida!"),
         ("happy", "Is this face happy or grumpy?", "This face is happy. The other one is grumpy.", "¿Esta cara está contenta o gruñona?", "Esta cara está contenta. La otra está gruñona.", "Esta cara está contenta ou rosmona?", "Esta cara está contenta. A outra está rosmona."),
         ("surprised", "Open your mouth and your eyes: oh! How do you feel?", "I feel surprised!", "Abre la boca y los ojos: ¡oh! ¿Cómo te sientes?", "¡Me siento sorprendido!", "Abre a boca e os ollos: oh! Como te sentes?", "Síntome sorprendido!"),
         ("calm", "You were grumpy. You breathed slowly. How do you feel now?", "I breathed slowly, and now I feel calm.", "Estabas gruñón. Respiraste despacio. ¿Cómo te sientes ahora?", "Respiré despacio, y ahora estoy tranquilo.", "Estabas rosmón. Respiraches amodo. Como te sentes agora?", "Respirei amodo, e agora estou tranquilo."),
@@ -283,7 +283,7 @@ DIALOGO = {
     ],
     (5, 2): [
         ("ball", "Remember the ball? Two friends want the same ball!", "Two friends, one ball. A problem!", "¿Te acuerdas de la pelota? ¡Dos amigos quieren la misma pelota!", "Dos amigos, una pelota. ¡Un problema!", "Lémbraste da pelota? Dous amigos queren a mesma pelota!", "Dous amigos, unha pelota. Un problema!"),
-        ("share", "What can we do with the ball?", "We can share the ball.", "¿Qué podemos hacer con la pelota?", "Podemos compartir la pelota.", "Que podemos facer coa pelota?", "Podemos compartir a pelota."),
+        ("opinion", "New word! What do we say?", "Opinion!", "¡Palabra nueva! ¿Qué decimos?", "¡Opinión!", "Palabra nova! Que dicimos?", "Opinión!"),
         ("turn", "Who plays first? And then?", "First me, then it is your turn.", "¿Quién juega primero? ¿Y luego?", "Primero yo, luego es tu turno.", "Quen xoga primeiro? E despois?", "Primeiro eu, despois é a túa quenda."),
         ("wait", "What do you do while your friend plays?", "I wait for my turn.", "¿Qué haces mientras juega tu amigo?", "Espero mi turno.", "Que fas mentres xoga o teu amigo?", "Agardo a miña quenda."),
         ("idea", "You had an idea and you agreed. What did you decide?", "We decided to play together, so we were both happy.", "Tuviste una idea y os pusisteis de acuerdo. ¿Qué decidisteis?", "Decidimos jugar juntos, y así los dos estábamos contentos.", "Tiveches unha idea e puxéstesvos de acordo. Que decidistes?", "Decidimos xogar xuntos, e así os dous estabamos contentos."),
@@ -291,7 +291,7 @@ DIALOGO = {
     ],
     (5, 3): [
         ("grumpy", "Remember grumpy? Your friend is grumpy and sad. What can you do?", "My friend is grumpy. I can help!", "¿Te acuerdas de gruñón? Tu amigo está gruñón y triste. ¿Qué puedes hacer?", "Mi amigo está gruñón. ¡Puedo ayudar!", "Lémbraste de rosmón? O teu amigo está rosmón e triste. Que podes facer?", "O meu amigo está rosmón. Podo axudar!"),
-        ("friend", "Who needs you now?", "My friend needs me.", "¿Quién te necesita ahora?", "Mi amigo me necesita.", "Quen te precisa agora?", "O meu amigo precísame."),
+        ("friendly", "New word! What do we say?", "Friendly!", "¡Palabra nueva! ¿Qué decimos?", "¡Simpático, simpática!", "Palabra nova! Que dicimos?", "Simpático, simpática!"),
         ("listen", "What do you do when your friend talks?", "I listen to my friend.", "¿Qué haces cuando tu amigo habla?", "Escucho a mi amigo.", "Que fas cando o teu amigo fala?", "Escoito o meu amigo."),
         ("hug", "What can you give your friend?", "I can give my friend a hug.", "¿Qué le puedes dar a tu amigo?", "Le puedo dar un abrazo a mi amigo.", "Que lle podes dar ao teu amigo?", "Podo darlle unha aperta ao meu amigo."),
         ("kind", "You helped your friend. How did your friend feel?", "My friend felt better, because I was kind.", "Ayudaste a tu amigo. ¿Cómo se sintió?", "Mi amigo se sintió mejor, porque fui amable.", "Axudaches o teu amigo. Como se sentiu?", "O meu amigo sentiuse mellor, porque fun amable."),
@@ -299,7 +299,7 @@ DIALOGO = {
     ],
     (5, 4): [
         ("hands", "Remember your hands? Before we eat, what do we do?", "We wash our hands!", "¿Te acuerdas de tus manos? Antes de comer, ¿qué hacemos?", "¡Nos lavamos las manos!", "Lémbraste das túas mans? Antes de comer, que facemos?", "Lavamos as mans!"),
-        ("healthy", "What do we want our body to be?", "We want a healthy body.", "¿Cómo queremos que esté nuestro cuerpo?", "Queremos un cuerpo sano.", "Como queremos que estea o noso corpo?", "Queremos un corpo san."),
+        ("health", "New word! What do we say?", "Health!", "¡Palabra nueva! ¿Qué decimos?", "¡Salud!", "Palabra nova! Que dicimos?", "Saúde!"),
         ("vegetables", "What green food makes us strong?", "Vegetables make us strong.", "¿Qué comida verde nos hace fuertes?", "Las verduras nos hacen fuertes.", "Que comida verde nos fai fortes?", "As verduras fannos fortes."),
         ("teeth", "What do we brush every night?", "We brush our teeth every night.", "¿Qué nos cepillamos cada noche?", "Nos cepillamos los dientes cada noche.", "Que cepillamos cada noite?", "Cepillamos os dentes cada noite."),
         ("water", "Why do we drink water after running?", "Because our body needs water to be healthy.", "¿Por qué bebemos agua después de correr?", "Porque el cuerpo necesita agua para estar sano.", "Por que bebemos auga despois de correr?", "Porque o corpo precisa auga para estar san."),
@@ -307,7 +307,7 @@ DIALOGO = {
     ],
     (6, 1): [
         ("train", "Remember the train? The train whistle is high: wheee!", "The whistle is high: wheee!", "¿Te acuerdas del tren? El silbato del tren es agudo: ¡uiii!", "El silbato es agudo: ¡uiii!", "Lémbraste do tren? O asubío do tren é agudo: uiii!", "O asubío é agudo: uiii!"),
-        ("binoculars", "Two long tubes help Lúa see far away. What are they?", "They are binoculars to see far away.", "Dos tubos largos ayudan a Lúa a ver lejos. ¿Qué son?", "Son prismáticos para ver lejos.", "Dous tubos longos axudan a Lúa a ver lonxe. Que son?", "Son prismáticos para ver lonxe."),
+        ("learn", "New word! What do we say?", "Learn!", "¡Palabra nueva! ¿Qué decimos?", "¡Aprender!", "Palabra nova! Que dicimos?", "Aprender!"),
         ("tube", "Look at these two tubes. Are they long or short?", "This tube is long and this tube is short.", "Mira estos dos tubos. ¿Son largos o cortos?", "Este tubo es largo y este es corto.", "Mira estes dous tubos. Son longos ou curtos?", "Este tubo é longo e este é curto."),
         ("high", "Blow into the short tube. What sound does it make?", "The short tube makes a high sound.", "Sopla en el tubo corto. ¿Qué sonido hace?", "El tubo corto hace un sonido agudo.", "Sopra no tubo curto. Que son fai?", "O tubo curto fai un son agudo."),
         ("low", "Why did the long tube sound low?", "Because the long tube is long, so the sound is low.", "¿Por qué el tubo largo sonó grave?", "Porque el tubo es largo, y por eso el sonido es grave.", "Por que o tubo longo soou grave?", "Porque o tubo é longo, e por iso o son é grave."),
@@ -315,7 +315,7 @@ DIALOGO = {
     ],
     (6, 2): [
         ("book", "Remember our books? Soon you will read them by yourself!", "Soon I will read books by myself!", "¿Te acuerdas de nuestros libros? ¡Pronto los leerás tú solo!", "¡Pronto leeré libros yo solo!", "Lémbraste dos nosos libros? Pronto os lerás ti só!", "Pronto lerei libros eu só!"),
-        ("milestone", "Going to Primary is a big step. What do we call it?", "It is a big milestone for me.", "Ir a Primaria es un gran paso. ¿Cómo lo llamamos?", "Es un gran hito para mí.", "Ir a Primaria é un gran paso. Como o chamamos?", "É un gran fito para min."),
+        ("ready", "New word! What do we say?", "Ready!", "¡Palabra nueva! ¿Qué decimos?", "¡Listo, lista!", "Palabra nova! Que dicimos?", "Preparado, preparada!"),
         ("backpack", "What do you carry on your back?", "I carry my backpack.", "¿Qué llevas en la espalda?", "Llevo mi mochila.", "Que levas ás costas?", "Levo a miña mochila."),
         ("pencil", "What is in your backpack?", "A pencil and a book are in my backpack.", "¿Qué hay en tu mochila?", "En mi mochila hay un lápiz y un libro.", "Que hai na túa mochila?", "Na miña mochila hai un lapis e un libro."),
         ("write", "What did you write with your pencil today?", "I wrote my name with my pencil.", "¿Qué escribiste hoy con el lápiz?", "Escribí mi nombre con el lápiz.", "Que escribiches hoxe co lapis?", "Escribín o meu nome co lapis."),
@@ -323,7 +323,7 @@ DIALOGO = {
     ],
     (6, 3): [
         ("smile", "Remember smile? Today is a happy day. Smile for the photo!", "I smile for the photo!", "¿Te acuerdas de sonreír? Hoy es un día feliz. ¡Sonríe para la foto!", "¡Sonrío para la foto!", "Lémbraste de sorrir? Hoxe é un día feliz. Sorrí para a foto!", "Sorrío para a foto!"),
-        ("graduation", "What party do we have at the end of the year?", "We have a graduation.", "¿Qué fiesta hacemos al final del curso?", "Hacemos una graduación.", "Que festa facemos ao final do curso?", "Facemos unha graduación."),
+        ("speech", "New word! What do we say?", "Speech!", "¡Palabra nueva! ¿Qué decimos?", "¡Discurso!", "Palabra nova! Que dicimos?", "Discurso!"),
         ("graduation cap", "What goes on your head? What shape is it?", "A graduation cap. It is a square on top.", "¿Qué va en tu cabeza? ¿Qué forma tiene?", "Un birrete. Arriba es un cuadrado.", "Que vai na túa cabeza? Que forma ten?", "Un birrete. Enriba é un cadrado."),
         ("diploma", "What does the teacher give you?", "The teacher gives me a diploma.", "¿Qué te da la maestra?", "La maestra me da un diploma.", "Que che dá a mestra?", "A mestra dáme un diploma."),
         ("clap", "When you got your diploma, what did everybody do?", "Everybody clapped, because I am big now!", "Cuando te dieron el diploma, ¿qué hicieron todos?", "Todos aplaudieron, ¡porque ya soy mayor!", "Cando che deron o diploma, que fixeron todos?", "Todos aplaudiron, porque xa son maior!"),
@@ -331,7 +331,7 @@ DIALOGO = {
     ],
     (6, 4): [
         ("goodbye", "Remember goodbye? We say goodbye to the school year. Hello, summer!", "Goodbye, school! Hello, summer!", "¿Te acuerdas de adiós? Decimos adiós al curso. ¡Hola, verano!", "¡Adiós, cole! ¡Hola, verano!", "Lémbraste de adeus? Dicimos adeus ao curso. Ola, verán!", "Adeus, cole! Ola, verán!"),
-        ("suitcase", "What do we pack for the summer holiday?", "We pack a suitcase for the holiday.", "¿Qué preparamos para las vacaciones de verano?", "Preparamos la maleta para las vacaciones.", "Que preparamos para as vacacións de verán?", "Preparamos a maleta para as vacacións."),
+        ("adventure", "New word! What do we say?", "Adventure!", "¡Palabra nueva! ¿Qué decimos?", "¡Aventura!", "Palabra nova! Que dicimos?", "Aventura!"),
         ("sun", "How is the sun in summer?", "The sun is hot and bright.", "¿Cómo está el sol en verano?", "El sol calienta y brilla.", "Como está o sol no verán?", "O sol quenta e brilla."),
         ("suitcase", "What do we pack for the holiday?", "We pack a suitcase. It is heavy!", "¿Qué preparamos para las vacaciones?", "Preparamos una maleta. ¡Pesa mucho!", "Que preparamos para as vacacións?", "Preparamos unha maleta. Pesa moito!"),
         ("train", "How did you travel on holiday?", "We travelled by train to the beach.", "¿Cómo viajaste en vacaciones?", "Viajamos en tren a la playa.", "Como viaxaches nas vacacións?", "Viaxamos en tren á praia."),

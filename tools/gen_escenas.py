@@ -67,8 +67,25 @@ def cargar_escenas() -> dict[str, list[dict]]:
             mod = importlib.import_module(f"escenas.{curso}")
         except ModuleNotFoundError:
             continue
-        out[curso] = mod.ESCENAS
+        out[curso] = [_cabe_en_la_sesion(e) for e in mod.ESCENAS]
     return out
+
+
+# La sesión diaria de casa dura cinco minutos y en ellos caben, como mucho, el
+# centro y siete satélites nuevos. Los satélites que sobran no se pierden: pasan
+# a repaso de la escena, en el mismo orden, y la cadena los sigue preguntando.
+MAX_SATELITES = 7
+
+
+def _cabe_en_la_sesion(esc: dict) -> dict:
+    sats = list(dict.fromkeys(s for s in esc["satelites"] if s != esc["centro"]))
+    if len(sats) <= MAX_SATELITES and len(sats) == len(esc["satelites"]):
+        return esc
+    resto = [s for s in sats[MAX_SATELITES:]]
+    esc = dict(esc)
+    esc["satelites"] = sats[:MAX_SATELITES]
+    esc["repasa"] = list(dict.fromkeys([*resto, *esc.get("repasa", [])]))
+    return esc
 
 
 IRREGULARES = {"foot": ["feet"], "leaf": ["leaves"], "mouse": ["mice"],
@@ -82,7 +99,7 @@ def nombra(k: str, en: str) -> bool:
     """La frase inglesa dice la palabra `k` (también en plural o conjugada).
     Una lámina que la frase no nombra no se enseña (O-20261216-2)."""
     texto = " " + " ".join(re.findall(r"[a-z]+", en.lower().replace("'s", ""))) + " "
-    k = k.lower().strip(" !?.,")
+    k = " ".join(re.findall(r"[a-z]+", k.lower()))
     formas = {k, k + "s", k + "es", k + "ing", k + "ed", k + "d"}
     if k.endswith("y"):
         formas |= {k[:-1] + "ies", k[:-1] + "ied"}
@@ -193,7 +210,7 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
                     pals.append(k)
             preg = {"tipo": tipo, "en": en, "es": es, "gl": gl, "palabras": pals}
             if tipo == "toca":
-                vecinas = [k for k in propias + esc["repasa"] if k != resp and palabra(k)["lamina"]]
+                vecinas = list(dict.fromkeys(k for k in propias + esc["repasa"] if k != resp and palabra(k)["lamina"]))
                 rot = n % max(1, len(vecinas))
                 vecinas = vecinas[rot:] + vecinas[:rot]
                 opciones = [resp] + vecinas[:2]

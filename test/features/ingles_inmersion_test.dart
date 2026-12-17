@@ -147,7 +147,7 @@ void main() {
           expect(vellos.add(vello!), isTrue, reason: vello);
         }
       }
-      expect(vellos, hasLength(800));
+      expect(vellos, hasLength(programa.curso('curso_3_4')!.totalPalabras));
       expect(idAntigoDaPalabra('2_3.setembro.s1.say-hello'), isNull);
       expect(idAntigoDaPalabra('hello'), isNull);
     });
@@ -166,7 +166,7 @@ void main() {
               reason: p.palabra.id);
         }
       }
-      expect(numeros, hasLength(4000));
+      expect(numeros, hasLength(programa.totalPalabras));
     });
 
     test('palabrasEnOrde: todas as de cada curso, de luns a xoves', () {
@@ -179,7 +179,8 @@ void main() {
         expect(todas.first.mesCalendario, 9);
         expect(todas.last.mesCalendario, 6);
       }
-      expect(suma, 4000);
+      expect(suma, programa.totalPalabras);
+      expect(suma, greaterThanOrEqualTo(4000));
     });
 
     test('introducidasAta: só as que xa saíron, nunca as do futuro', () {

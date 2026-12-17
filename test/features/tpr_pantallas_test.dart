@@ -306,7 +306,7 @@ void main() {
               find.descendant(
                   of: ver,
                   matching: find.text(
-                      gl ? 'Ver as 4.000 palabras' : 'Ver las 4.000 palabras')),
+                      gl ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras' : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras')),
               findsOneWidget);
           await tester.tap(ver);
           await tester.pumpAndSettle();
@@ -408,13 +408,13 @@ void main() {
         final gl = lang == AppLanguage.gl;
         expect(
             find.text(gl
-                ? 'PROXECCIÓN LÉXICA · 4.000 PALABRAS DE 0 A 6 ANOS'
-                : 'PROYECCIÓN LÉXICA · 4.000 PALABRAS DE 0 A 6 AÑOS'),
+                ? 'PROXECCIÓN LÉXICA · ${formatarMiles(programa.totalPalabras)} PALABRAS DE 0 A 6 ANOS'
+                : 'PROYECCIÓN LÉXICA · ${formatarMiles(programa.totalPalabras)} PALABRAS DE 0 A 6 AÑOS'),
             findsOneWidget);
         expect(
             find.textContaining(gl
-                ? '4.000 palabras en 5 cursos'
-                : '4.000 palabras en 5 cursos'),
+                ? '${formatarMiles(programa.totalPalabras)} palabras en 5 cursos'
+                : '${formatarMiles(programa.totalPalabras)} palabras en 5 cursos'),
             findsOneWidget);
         expect(erroresDe(tester), isEmpty,
             reason: 'A folla das 4.000 desborda en $etiqueta.');

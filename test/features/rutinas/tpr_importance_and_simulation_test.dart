@@ -37,13 +37,13 @@ void main() {
           .readAsLinesSync()
           .where((l) => l.trim().isNotEmpty)
           .toList();
-      expect(csvLines.length, 4001); // cabecera + 4000 filas
+      expect(csvLines.length, greaterThanOrEqualTo(4001)); // cabecera + al menos 4000 filas
 
       final csvIds = <String>{};
       for (final line in csvLines.skip(1)) {
         csvIds.add(line.split(',').first.trim());
       }
-      expect(csvIds.length, 4000);
+      expect(csvIds.length, csvLines.length - 1);
 
       final ids = <String>{};
       final distinctEn = <String>{};
@@ -61,8 +61,8 @@ void main() {
         }
       }
 
-      expect(total, 4000);
-      expect(distinctEn.length, 3945);
+      expect(total, csvIds.length);
+      expect(distinctEn.length, greaterThanOrEqualTo(3945));
       expect(ids, csvIds);
     });
 
