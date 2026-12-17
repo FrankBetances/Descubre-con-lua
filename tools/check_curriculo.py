@@ -107,6 +107,17 @@ def main() -> int:
         for w, v in visto.items():
             if len(donde.get(w, [])) > 1:
                 fallos.append(f"«{w}» está en varias semanas: {', '.join(donde[w])}")
+        # Decisión de Frank (17/12/2026, O-20261217-7): las palabras clave de mayo
+        # y junio de 2-3 no caben en sus 200 sesiones y se terminan de dominar en
+        # el repaso de septiembre de 3-4. Aquí se exige que estén en ese repaso.
+        esc = json.loads((RAIZ / "assets/content/escenas/escenas_curso_3_4.json").read_text(encoding="utf-8"))
+        esc = esc["escenas"] if isinstance(esc, dict) else esc
+        repaso = {k.lower() for e in esc if e["id"].startswith("3_4.setembro.") for k in e["repasa"]}
+        for ms, ws, *_ in CURRICULO["curso_2_3"]:
+            if ms.split(".")[0] in ("09", "10"):
+                for w in palabras(ws):
+                    if w not in repaso:
+                        fallos.append(f"curso_2_3 {ms}: «{w}» no está en el repaso de septiembre de 3-4")
     if fallos:
         print(f"FALLO (currículo 2-6, {len(fallos)}):\n  " + "\n  ".join(fallos))
         return 1

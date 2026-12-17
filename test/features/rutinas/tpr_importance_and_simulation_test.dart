@@ -37,7 +37,8 @@ void main() {
           .readAsLinesSync()
           .where((l) => l.trim().isNotEmpty)
           .toList();
-      expect(csvLines.length, greaterThanOrEqualTo(4001)); // cabecera + al menos 4000 filas
+      expect(csvLines.length,
+          greaterThanOrEqualTo(4001)); // cabecera + al menos 4000 filas
 
       final csvIds = <String>{};
       for (final line in csvLines.skip(1)) {
@@ -432,7 +433,20 @@ void main() {
           profile = nextProfile;
         }
 
-        final totalPrio = allWords.values.where((w) => w.esPrioritaria).length;
+        // O-20261217-7, decisión de Frank (17/12/2026): en 2-3 las palabras clave
+        // de mayo y junio no caben en 200 sesiones de cinco minutos; se terminan
+        // de dominar en el repaso de septiembre de 3-4 (escenas_curso_3_4). Aquí
+        // se exige el dominio de las que empiezan de septiembre a abril.
+        final mesDe = <String, int>{
+          for (final m in curso.meses)
+            for (final s in m.semanas)
+              for (final w in s.palabras) w.id: m.mesCalendario,
+        };
+        bool tardia(TprWord w) =>
+            curso.id == 'curso_2_3' && (mesDe[w.id] == 5 || mesDe[w.id] == 6);
+        masteryExposuresPrio.removeWhere((id, _) => tardia(allWords[id]!));
+        final totalPrio =
+            allWords.values.where((w) => w.esPrioritaria && !tardia(w)).length;
         final totalFrec = allWords.values.where((w) => w.esFrecuente).length;
 
         // Todas las prioritarias y frecuentes asignadas al curso deben dominarse en 200 sesiones

@@ -1029,5 +1029,5 @@ Fuente: referencias/fuentes/cambridge_pre_a1_starters.txt (lista A-Z oficial de 
   Evidencia: tools/check_curriculo.py --listas: ninguna de las 640 está en dos semanas, ni en 0 a 2, ni en otra semana de 2 a 6.
 - [x] La longitud crece con la edad: en 2 a 3 años una o dos palabras; en 3 a 4 hasta tres; en 4 a 5 hasta cuatro; en 5 a 6 frase
   Evidencia: tools/check_curriculo.py: la frase de cada semana tiene 1-2, 2-3, 3-4 y 5 o más palabras según la edad, y usa una palabra de su semana.
-- [ ] Las 160 escenas y sus seis pasos de Lúa están escritos sobre las palabras nuevas de su semana
+- [x] Las 160 escenas y sus seis pasos de Lúa están escritos sobre las palabras nuevas de su semana. Evidencia: tools/check_escenas.py OK en las cinco edades (centro = primera palabra del currículo de la semana) y test/features/rutinas/escena_sesion_test.dart. Decisión de Frank (17/12/2026): en 2-3 las palabras clave de mayo y junio se terminan de dominar en el repaso de septiembre de 3-4; lo comprueba tools/check_curriculo.py --listas.
 - [ ] Cada palabra nueva tiene su lámina, su significado en gallego y castellano y su voz

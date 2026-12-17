@@ -305,8 +305,9 @@ void main() {
           expect(
               find.descendant(
                   of: ver,
-                  matching: find.text(
-                      gl ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras' : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras')),
+                  matching: find.text(gl
+                      ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras'
+                      : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras')),
               findsOneWidget);
           await tester.tap(ver);
           await tester.pumpAndSettle();
@@ -436,7 +437,10 @@ void main() {
           await tester.pumpAndSettle();
           expect(fila, findsOneWidget, reason: c.id);
         }
-        for (final n in ['1.400', '1.000', '800', '480', '320']) {
+        for (final n in [
+          for (final c in programa.modelo.categorias)
+            formatarMiles(programa.porCategoria[c.clave] ?? 0)
+        ]) {
           final fila = find.textContaining(RegExp('^$n palabras · [^t]'));
           await tester.scrollUntilVisible(fila, 150, scrollable: lista);
           expect(fila, findsOneWidget, reason: n);
