@@ -991,7 +991,9 @@ Fuente: lib/features/leccions/widgets/proxecto_0_2.dart y assets/content/acopros
 Estado: abierta
 > (17/12/2026) «Además, ahora hay un problema grave, me dice Google: Algunos módulos de funciones de tu app bundle superan el tamaño comprimido máximo de descarga (500 MB). Reduce el tamaño de estos módulos: base.»
 Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete de recursos de instalación voice_pack que ya existía para los significados); pubspec.yaml (assets/voice/, 632 MB, todo en el módulo base); tools/voice_corpus.py (qué grabación va al paquete). Se mantiene la calidad del audio: no se recomprime, porque parte de los niños lleva audífono o implante.
-- [ ] Las grabaciones en gallego y castellano van al paquete de instalación android/voice_pack, fuera del módulo base; en iOS siguen dentro de la app (pubspec.yaml con platforms)
-- [ ] Un gate en tools/gates.sh falla si los assets del módulo base de Android pasan de 420 MB, y ci.yml mide el módulo base dentro del AAB y falla por encima de 450 MB
+- [x] Las grabaciones en gallego y castellano van al paquete de instalación android/voice_pack, fuera del módulo base; en iOS siguen dentro de la app (pubspec.yaml con platforms)
+  Evidencia: tools/voice_corpus.py (PACK_LANGS) y lib/core/audio/voice_id.dart (voiceAssetPath) llevan el gallego y el castellano a assets/voice_pack/; pubspec.yaml los mete en la app solo en ios, linux, macos y windows; en Android van en android/voice_pack, de instalación. 21739 grabaciones movidas sin recomprimir. check_voice_coverage.py: 55436 locuciones, todas con grabación. Test: test/core/voice_id_test.dart.
+- [x] Un gate en tools/gates.sh falla si los assets del módulo base de Android pasan de 420 MB, y ci.yml mide el módulo base dentro del AAB y falla por encima de 450 MB
+  Evidencia: tools/check_tamano_base.py en tools/gates.sh: antes del cambio, FALLO con 605 MB; después, OK con 325 MB. .github/workflows/ci.yml, paso Comprobar el paquete de voz y el tamaño de descarga, mide base/ dentro del AAB y falla por encima de 450 MB.
 - [ ] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete
 - [ ] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB
