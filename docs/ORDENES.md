@@ -985,7 +985,8 @@ Fuente: lib/features/leccions/widgets/proxecto_0_2.dart y assets/content/acopros
   Evidencia: Código: lib/features/familias/widgets/escena_da_semana_card.dart (El proyecto de la semana, paso a paso, con pregunta y respuesta de Lúa con voz). Test: escena_en_toda_la_app_test.dart exige los seis pasos en Hoy de casa, en la lección de la semana, en el Modo Aula y en Estimulación, en las cuatro edades. Captura: docs/capturas/proyecto-semana-2-3-es.png.
 - [x] Un gate tumba CI si una escena de 2 a 6 no tiene sus seis pasos, si un paso no nombra una palabra de la escena o si falta una lengua; tests por edad que pulsan EMPEZAR y recorren los pasos; capturas
   Evidencia: Gate: tools/check_escenas.py, dentro de tools/gates.sh. Tests: dialogo_lua_test.dart y empezar_escena_test.dart. Capturas arriba.
-- [ ] Voces de las frases nuevas, gates y CI en verde, main con subir_a_main.sh, APK y build nueva de iOS
+- [x] Voces de las frases nuevas, gates y CI en verde, main con subir_a_main.sh, APK y build nueva de iOS
+  Evidencia: voces generadas por el flujo Generate Voice Assets (run 50063449082 en verde, 55436 locuciones con grabación); Gates de la rama run 50073835497 en verde sobre d583adf22; subido a main con subir_a_main.sh; Gates de main run 50082318686 en verde con los artefactos android-apk y android-aab; iOS · TestFlight run 50082318714 en verde, build 17, Upload succeeded.
 
 ## O-20261217-4 · El AAB de Android no pasa de los 500 MB del módulo base que admite Google Play
 Estado: abierta
@@ -995,5 +996,6 @@ Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete d
   Evidencia: tools/voice_corpus.py (PACK_LANGS) y lib/core/audio/voice_id.dart (voiceAssetPath) llevan el gallego y el castellano a assets/voice_pack/; pubspec.yaml los mete en la app solo en ios, linux, macos y windows; en Android van en android/voice_pack, de instalación. 21739 grabaciones movidas sin recomprimir. check_voice_coverage.py: 55436 locuciones, todas con grabación. Test: test/core/voice_id_test.dart.
 - [x] Un gate en tools/gates.sh falla si los assets del módulo base de Android pasan de 420 MB, y ci.yml mide el módulo base dentro del AAB y falla por encima de 450 MB
   Evidencia: tools/check_tamano_base.py en tools/gates.sh: antes del cambio, FALLO con 605 MB; después, OK con 325 MB. .github/workflows/ci.yml, paso Comprobar el paquete de voz y el tamaño de descarga, mide base/ dentro del AAB y falla por encima de 450 MB.
-- [ ] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete
+- [x] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete
+  Evidencia: tests de rutas de voz en verde (voice_id_test, audio_timer_meaning_fixes_test, referential_integrity_test) y flutter test --exclude-tags capturas con 1759 en verde; Gates de main run 50082318686 en verde: el paso del paquete de voz comprueba que el AAB lleva las mismas grabaciones que assets/voice_pack y el APK universal sale del AAB con el paquete. Que suenen en un Android real no lo he verificado.
 - [ ] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB
