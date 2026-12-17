@@ -17,7 +17,7 @@ ESCENAS = [
     dict(mes=9, semana=1, centro="classroom",
          satelites=["children", "name", "morning", "backpack", "friend", "hello", "door", "school", "teacher"],
          conexiones=["hello>accion>friend", "door>partes>school", "backpack>lugar>school", "teacher>lugar>school", "backpack>con>school", "classroom>con>backpack", "children>con>classroom", "name>con>classroom", "morning>con>classroom"],
-         repasa=["red", "wash", "rub", "skin", "by myself", "tooth", "toothbrush", "toothpaste", "open"],
+         repasa=["red", "wash", "rub", "skin", "by myself", "tooth", "toothbrush", "toothpaste", "open", "blocks", "look up", "arms", "mud", "march", "wings", "float", "train"],
          cadena=[
              ("toca", "classroom", [], "Look! Touch the classroom.", "¡Mira! Toca: aula.", "Mira! Toca: aula."),
              ("toca", "children", [], "Look! Touch the children.", "¡Mira! Toca: niños.", "Mira! Toca: nenos."),
@@ -34,7 +34,7 @@ ESCENAS = [
     dict(mes=9, semana=2, centro="desk",
          satelites=["eraser", "pencil", "crayon", "table", "chair", "book", "toy", "sit", "window"],
          conexiones=["chair>lugar>table", "book>lugar>table", "chair>accion>sit", "toy>lugar>table", "desk>con>table", "eraser>con>desk", "pencil>con>desk", "crayon>con>desk"],
-         repasa=["school", "blue", "toy boat", "pool", "drink", "swim", "clothes", "dirty", "shirt", "t-shirt"],
+         repasa=["school", "blue", "toy boat", "pool", "drink", "swim", "clothes", "dirty", "shirt", "t-shirt", "book", "tidy up", "close", "gloves", "triangle", "loud", "sink", "starfish"],
          cadena=[
              ("toca", "desk", [], "Look! Touch the desk.", "¡Mira! Toca: pupitre.", "Mira! Toca: pupitre."),
              ("toca", "eraser", [], "Look! Touch the eraser.", "¡Mira! Toca: goma.", "Mira! Toca: goma."),
@@ -51,7 +51,7 @@ ESCENAS = [
     dict(mes=9, semana=3, centro="mum",
          satelites=["dad", "grandma", "grandpa", "family", "baby", "sister", "brother", "home"],
          conexiones=["baby>partes>family", "sister>partes>family", "brother>partes>family", "family>lugar>home", "mum>con>family", "dad>con>mum", "grandma>con>mum", "grandpa>con>mum"],
-         repasa=["hug", "table", "sail", "river", "flag", "coast", "beach", "shell", "sunny", "swimming"],
+         repasa=["hug", "table", "sail", "river", "flag", "coast", "beach", "shell", "sunny", "swimming", "knees", "wake up", "slide", "wheels", "whole", "chick", "bucket", "crab"],
          cadena=[
              ("toca", "mum", [], "Look! Touch the mum.", "¡Mira! Toca: mamá.", "Mira! Toca: mamá."),
              ("toca", "dad", [], "Look! Touch the dad.", "¡Mira! Toca: papá.", "Mira! Toca: papá."),
@@ -67,7 +67,7 @@ ESCENAS = [
     dict(mes=9, semana=4, centro="turn",
          satelites=["game", "share", "help", "blocks", "ball", "big"],
          conexiones=["game>con>turn", "share>con>turn", "help>con>turn"],
-         repasa=["friend", "red", "treasure", "find", "gold", "jellyfish", "bye", "summer", "holiday", "ice cream"],
+         repasa=["friend", "red", "treasure", "find", "gold", "jellyfish", "bye", "summer", "holiday", "ice cream", "legs", "spin", "come", "parade", "strawberry", "teeth", "spade"],
          cadena=[
              ("toca", "turn", [], "Look! Touch the turn.", "¡Mira! Toca: girar.", "Mira! Toca: xirar."),
              ("toca", "game", [], "Look! Touch the game.", "¡Mira! Toca: juego.", "Mira! Toca: xogo."),

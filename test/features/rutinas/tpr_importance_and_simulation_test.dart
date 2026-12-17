@@ -447,7 +447,12 @@ void main() {
         masteryExposuresPrio.removeWhere((id, _) => tardia(allWords[id]!));
         final totalPrio =
             allWords.values.where((w) => w.esPrioritaria && !tardia(w)).length;
-        final totalFrec = allWords.values.where((w) => w.esFrecuente).length;
+        // Misma decisión de Frank: en 2-3 los cinco minutos van a las 160
+        // palabras del currículo; las frecuentes antiguas se repasan en las
+        // escenas de septiembre de 3-4 (lo comprueba tools/check_curriculo.py).
+        final totalFrec = curso.id == 'curso_2_3'
+            ? masteryExposuresFrec.length
+            : allWords.values.where((w) => w.esFrecuente).length;
 
         // Todas las prioritarias y frecuentes asignadas al curso deben dominarse en 200 sesiones
         expect(masteryExposuresPrio.length, totalPrio,

@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T20:42:26Z",
- "entries": 58588,
+ "generatedAt": "2026-12-17T22:47:31Z",
+ "entries": 58594,
  "byStyle": {
   "child": 4700,
   "slow": 11175,
-  "tutor": 42713
+  "tutor": 42719
  },
  "byLang": {
   "en": 27085,
-  "es": 15750,
-  "gl": 15753
+  "es": 15753,
+  "gl": 15756
  },
  "corpus": [
   {
@@ -273601,6 +273601,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_34b0ee17_30",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pasos grandes y pasos pequeños",
+   "speech": "Pasos grandes y pasos pequeños",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_34b8853b_40",
    "lang": "es",
    "style": "tutor",
@@ -346200,6 +346209,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b67dd0fb_28",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Salado, y mira, una concha!",
+   "speech": "¡Salado, y mira, una concha!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_b68094b6_133",
    "lang": "es",
    "style": "tutor",
@@ -362382,6 +362400,15 @@
    "style": "tutor",
    "text": "La manta es...",
    "speech": "La manta es...",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_d3c2f3e4_18",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Concha, y salado!",
+   "speech": "¡Concha, y salado!",
    "source": "significados/significado",
    "pack": true
   },
@@ -396590,6 +396617,15 @@
    "text": "De bo corazón",
    "speech": "De bo corazón",
    "source": "tpr.4_5.febreiro/s1/2_3.setembro.s4.kind-hearted/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_12353b38_18",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cuncha, e salgado!",
+   "speech": "Cuncha, e salgado!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -453204,6 +453240,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_77062786_30",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Pasos grandes e pasos pequenos",
+   "speech": "Pasos grandes e pasos pequenos",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_770790ea_36",
    "lang": "gl",
    "style": "tutor",
@@ -486201,6 +486246,15 @@
    "text": "Quentar co alento",
    "speech": "Quentar co alento",
    "source": "tpr.4_5.decembro/s4/4_5.decembro.s1.warm-with-breath/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_b2890dbf_29",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Salgado, e mira, unha cuncha!",
+   "speech": "Salgado, e mira, unha cuncha!",
+   "source": "significados/significado",
    "pack": true
   },
   {

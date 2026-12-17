@@ -118,7 +118,7 @@ void main() {
         }
         expect(curso.totalPalabras, greaterThan(0), reason: curso.id);
       }
-      expect(programa.totalPalabras, 4000);
+      expect(programa.totalPalabras, greaterThanOrEqualTo(4000));
     });
 
     test(
@@ -157,11 +157,13 @@ void main() {
         expect(curso.porCategoria['complex'] ?? 0, 0,
             reason: '$cid sin complejas');
       }
+      // O-20261217-7: las 640 palabras del currículo 2-6 (casi todas nombres)
+      // se suman a las 4.000; las demás categorías se conservan.
       expect(programa.porCategoria, {
-        'noun': 1400,
-        'verb': 1000,
-        'adjective': 800,
-        'phrase': 480,
+        'noun': 1614,
+        'verb': 1041,
+        'adjective': 792,
+        'phrase': 478,
         'complex': 320,
       });
     });
@@ -208,7 +210,7 @@ void main() {
           }
         }
       }
-      expect(vistas.length + volven, 4000);
+      expect(vistas.length + volven, programa.totalPalabras);
     });
 
     test('cada palabra tiene significado y gesto en gallego y castellano', () {

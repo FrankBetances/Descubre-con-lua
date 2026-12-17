@@ -147,7 +147,12 @@ void main() {
           expect(vellos.add(vello!), isTrue, reason: vello);
         }
       }
-      expect(vellos, hasLength(programa.curso('curso_3_4')!.totalPalabras));
+      expect(
+          vellos,
+          hasLength(programa.cursos
+              .expand((c) => c.palabrasEnOrde)
+              .where((p) => p.palabra.id.startsWith('3_4.'))
+              .length));
       expect(idAntigoDaPalabra('2_3.setembro.s1.say-hello'), isNull);
       expect(idAntigoDaPalabra('hello'), isNull);
     });

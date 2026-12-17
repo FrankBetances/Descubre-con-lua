@@ -86,7 +86,15 @@
     "tooth",
     "toothbrush",
     "toothpaste",
-    "open"
+    "open",
+    "blocks",
+    "look up",
+    "arms",
+    "mud",
+    "march",
+    "wings",
+    "float",
+    "train"
    ],
    "cadena": [
     {
@@ -309,6 +317,16 @@
     }
    ],
    "palabras": {
+    "arms": {
+     "clave": "arms",
+     "id": "3_4.outubro.s3.arms",
+     "en": "Arms",
+     "lamina": "pal_arms",
+     "significado": {
+      "gl": "Brazos",
+      "es": "Brazos"
+     }
+    },
     "backpack": {
      "clave": "backpack",
      "id": "3_4.setembro.s2.backpack",
@@ -317,6 +335,16 @@
      "significado": {
       "gl": "Mochila",
       "es": "Mochila"
+     }
+    },
+    "blocks": {
+     "clave": "blocks",
+     "id": "3_4.setembro.s4.blocks",
+     "en": "Blocks",
+     "lamina": "pal_blocks",
+     "significado": {
+      "gl": "Bloques",
+      "es": "Bloques"
      }
     },
     "by myself": {
@@ -359,6 +387,16 @@
       "es": "Puerta"
      }
     },
+    "float": {
+     "clave": "float",
+     "id": "3_4.maio.s2.float",
+     "en": "Float",
+     "lamina": "pal_float",
+     "significado": {
+      "gl": "Flotar",
+      "es": "Flotar"
+     }
+    },
     "friend": {
      "clave": "friend",
      "id": "3_4.setembro.s1.friend",
@@ -379,6 +417,26 @@
       "es": "Hola"
      }
     },
+    "look up": {
+     "clave": "look up",
+     "id": "3_4.abril.s1.look-up",
+     "en": "Look up",
+     "lamina": "pal_look_up",
+     "significado": {
+      "gl": "Mirar arriba",
+      "es": "Mirar arriba"
+     }
+    },
+    "march": {
+     "clave": "march",
+     "id": "2_3.novembro.s1.stroll",
+     "en": "March",
+     "lamina": "pal_march",
+     "significado": {
+      "gl": "Marchar",
+      "es": "Marchar"
+     }
+    },
     "morning": {
      "clave": "morning",
      "id": "3_4.abril.s1.morning",
@@ -387,6 +445,16 @@
      "significado": {
       "gl": "Mañá",
       "es": "Mañana"
+     }
+    },
+    "mud": {
+     "clave": "mud",
+     "id": "3_4.xaneiro.s2.mud",
+     "en": "Mud",
+     "lamina": "pal_mud",
+     "significado": {
+      "gl": "Lama",
+      "es": "Barro"
      }
     },
     "name": {
@@ -489,6 +557,16 @@
       "es": "Pasta de dientes"
      }
     },
+    "train": {
+     "clave": "train",
+     "id": "3_4.xaneiro.s3.train",
+     "en": "Train",
+     "lamina": "pal_pal_train",
+     "significado": {
+      "gl": "Tren",
+      "es": "Tren"
+     }
+    },
     "wash": {
      "clave": "wash",
      "id": "3_4.maio.s1.wash",
@@ -497,6 +575,16 @@
      "significado": {
       "gl": "Lavar",
       "es": "Lavar"
+     }
+    },
+    "wings": {
+     "clave": "wings",
+     "id": "3_4.febreiro.s4.wings",
+     "en": "Wings",
+     "lamina": "pal_wings",
+     "significado": {
+      "gl": "Ás",
+      "es": "Alas"
      }
     }
    },
@@ -613,8 +701,8 @@
      }
     },
     "mais": {
-     "gl": "Escena «Ola, escola!», para quen xa as di: une as de hoxe coas que volven (School, Teacher, Red, Wash, Rub, Skin, By myself, Tooth, Toothbrush, Toothpaste e Open). Pregúntalle: «Wave hello to a friend with your hand. Where is your friend?»",
-     "es": "Escena «¡Hola, escuela!», para quien ya las dice: une las de hoy con las que vuelven (School, Teacher, Red, Wash, Rub, Skin, By myself, Tooth, Toothbrush, Toothpaste y Open). Pregúntale: «Wave hello to a friend with your hand. Where is your friend?»",
+     "gl": "Escena «Ola, escola!», para quen xa as di: une as de hoxe coas que volven (School, Teacher, Red, Wash, Rub, Skin, By myself, Tooth, Toothbrush, Toothpaste, Open, Blocks, Look up, Arms, Mud, March, Wings, Float e Train). Pregúntalle: «Wave hello to a friend with your hand. Where is your friend?»",
+     "es": "Escena «¡Hola, escuela!», para quien ya las dice: une las de hoy con las que vuelven (School, Teacher, Red, Wash, Rub, Skin, By myself, Tooth, Toothbrush, Toothpaste, Open, Blocks, Look up, Arms, Mud, March, Wings, Float y Train). Pregúntale: «Wave hello to a friend with your hand. Where is your friend?»",
      "en": "Wave hello to a friend with your hand. Where is your friend?",
      "pezas": [
       {
@@ -682,6 +770,54 @@
        "gl": "Abrir",
        "es": "Abrir",
        "lamina": "pal_open"
+      },
+      {
+       "en": "Blocks",
+       "gl": "Bloques",
+       "es": "Bloques",
+       "lamina": "pal_blocks"
+      },
+      {
+       "en": "Look up",
+       "gl": "Mirar arriba",
+       "es": "Mirar arriba",
+       "lamina": "pal_look_up"
+      },
+      {
+       "en": "Arms",
+       "gl": "Brazos",
+       "es": "Brazos",
+       "lamina": "pal_arms"
+      },
+      {
+       "en": "Mud",
+       "gl": "Lama",
+       "es": "Barro",
+       "lamina": "pal_mud"
+      },
+      {
+       "en": "March",
+       "gl": "Marchar",
+       "es": "Marchar",
+       "lamina": "pal_march"
+      },
+      {
+       "en": "Wings",
+       "gl": "Ás",
+       "es": "Alas",
+       "lamina": "pal_wings"
+      },
+      {
+       "en": "Float",
+       "gl": "Flotar",
+       "es": "Flotar",
+       "lamina": "pal_float"
+      },
+      {
+       "en": "Train",
+       "gl": "Tren",
+       "es": "Tren",
+       "lamina": "pal_pal_train"
       },
       {
        "en": "Hello",
@@ -910,7 +1046,15 @@
     "clothes",
     "dirty",
     "shirt",
-    "t-shirt"
+    "t-shirt",
+    "book",
+    "tidy up",
+    "close",
+    "gloves",
+    "triangle",
+    "loud",
+    "sink",
+    "starfish"
    ],
    "cadena": [
     {
@@ -1165,6 +1309,16 @@
       "es": "Silla"
      }
     },
+    "close": {
+     "clave": "close",
+     "id": "3_4.xaneiro.s2.close",
+     "en": "Close",
+     "lamina": "pal_close",
+     "significado": {
+      "gl": "Pechar",
+      "es": "Cerrar"
+     }
+    },
     "clothes": {
      "clave": "clothes",
      "id": "2_3.maio.s4.clothes",
@@ -1225,6 +1379,26 @@
       "es": "Goma"
      }
     },
+    "gloves": {
+     "clave": "gloves",
+     "id": "3_4.xaneiro.s1.gloves",
+     "en": "Gloves",
+     "lamina": "pal_gloves",
+     "significado": {
+      "gl": "Luvas",
+      "es": "Guantes"
+     }
+    },
+    "loud": {
+     "clave": "loud",
+     "id": "3_4.setembro.s1.loud",
+     "en": "Loud",
+     "lamina": "pal_loud",
+     "significado": {
+      "gl": "Forte (son)",
+      "es": "Fuerte (sonido)"
+     }
+    },
     "pencil": {
      "clave": "pencil",
      "id": "3_4.marzo.s1.pencil",
@@ -1265,6 +1439,16 @@
       "es": "Camisa"
      }
     },
+    "sink": {
+     "clave": "sink",
+     "id": "3_4.maio.s1.sink",
+     "en": "Sink",
+     "lamina": "pal_sink",
+     "significado": {
+      "gl": "Lavabo",
+      "es": "Lavabo"
+     }
+    },
     "sit": {
      "clave": "sit",
      "id": "3_4.setembro.s1.sit",
@@ -1273,6 +1457,16 @@
      "significado": {
       "gl": "Sentar",
       "es": "Sentarse"
+     }
+    },
+    "starfish": {
+     "clave": "starfish",
+     "id": "2_3.xuno.s3.sea-glass",
+     "en": "Starfish",
+     "lamina": "pal_starfish",
+     "significado": {
+      "gl": "Estrela de mar",
+      "es": "Estrella de mar"
      }
     },
     "swim": {
@@ -1305,6 +1499,16 @@
       "es": "Mesa"
      }
     },
+    "tidy up": {
+     "clave": "tidy up",
+     "id": "2_3.setembro.s3.roll-up",
+     "en": "Tidy up",
+     "lamina": "pal_tidy_up",
+     "significado": {
+      "gl": "Recoller",
+      "es": "Recoger"
+     }
+    },
     "toy": {
      "clave": "toy",
      "id": "3_4.setembro.s4.toy",
@@ -1323,6 +1527,16 @@
      "significado": {
       "gl": "Barquiño",
       "es": "Barquito"
+     }
+    },
+    "triangle": {
+     "clave": "triangle",
+     "id": "2_3.marzo.s3.cube",
+     "en": "Triangle",
+     "lamina": "pal_triangle",
+     "significado": {
+      "gl": "Triángulo",
+      "es": "Triángulo"
      }
     },
     "window": {
@@ -1449,8 +1663,8 @@
      }
     },
     "mais": {
-     "gl": "Escena «A miña aula», para quen xa as di: une as de hoxe coas que volven (Sit, Window, School, Blue, Toy boat, Pool, Drink, Swim, Clothes, Dirty, Shirt e T-shirt). Pregúntalle: «Find a blue toy and put it on the table.»",
-     "es": "Escena «Mi aula», para quien ya las dice: une las de hoy con las que vuelven (Sit, Window, School, Blue, Toy boat, Pool, Drink, Swim, Clothes, Dirty, Shirt y T-shirt). Pregúntale: «Find a blue toy and put it on the table.»",
+     "gl": "Escena «A miña aula», para quen xa as di: une as de hoxe coas que volven (Sit, Window, School, Blue, Toy boat, Pool, Drink, Swim, Clothes, Dirty, Shirt, T-shirt, Book, Tidy up, Close, Gloves, Triangle, Loud, Sink e Starfish). Pregúntalle: «Find a blue toy and put it on the table.»",
+     "es": "Escena «Mi aula», para quien ya las dice: une las de hoy con las que vuelven (Sit, Window, School, Blue, Toy boat, Pool, Drink, Swim, Clothes, Dirty, Shirt, T-shirt, Book, Tidy up, Close, Gloves, Triangle, Loud, Sink y Starfish). Pregúntale: «Find a blue toy and put it on the table.»",
      "en": "Find a blue toy and put it on the table.",
      "pezas": [
       {
@@ -1524,6 +1738,54 @@
        "gl": "Camiseta",
        "es": "Camiseta",
        "lamina": "pal_cur_t_shirt"
+      },
+      {
+       "en": "Book",
+       "gl": "Libro",
+       "es": "Libro",
+       "lamina": "pal_book"
+      },
+      {
+       "en": "Tidy up",
+       "gl": "Recoller",
+       "es": "Recoger",
+       "lamina": "pal_tidy_up"
+      },
+      {
+       "en": "Close",
+       "gl": "Pechar",
+       "es": "Cerrar",
+       "lamina": "pal_close"
+      },
+      {
+       "en": "Gloves",
+       "gl": "Luvas",
+       "es": "Guantes",
+       "lamina": "pal_gloves"
+      },
+      {
+       "en": "Triangle",
+       "gl": "Triángulo",
+       "es": "Triángulo",
+       "lamina": "pal_triangle"
+      },
+      {
+       "en": "Loud",
+       "gl": "Forte (son)",
+       "es": "Fuerte (sonido)",
+       "lamina": "pal_loud"
+      },
+      {
+       "en": "Sink",
+       "gl": "Lavabo",
+       "es": "Lavabo",
+       "lamina": "pal_sink"
+      },
+      {
+       "en": "Starfish",
+       "gl": "Estrela de mar",
+       "es": "Estrella de mar",
+       "lamina": "pal_starfish"
       },
       {
        "en": "Book",
@@ -1751,7 +2013,15 @@
     "beach",
     "shell",
     "sunny",
-    "swimming"
+    "swimming",
+    "knees",
+    "wake up",
+    "slide",
+    "wheels",
+    "whole",
+    "chick",
+    "bucket",
+    "crab"
    ],
    "cadena": [
     {
@@ -1991,6 +2261,26 @@
       "es": "Hermano"
      }
     },
+    "bucket": {
+     "clave": "bucket",
+     "id": "2_3.maio.s3.water-table",
+     "en": "Bucket",
+     "lamina": "pal_bucket",
+     "significado": {
+      "gl": "Balde",
+      "es": "Cubo"
+     }
+    },
+    "chick": {
+     "clave": "chick",
+     "id": "0_2.xaneiro.s2.chick",
+     "en": "Chick",
+     "lamina": "pal_chick",
+     "significado": {
+      "gl": "Pitiño",
+      "es": "Pollito"
+     }
+    },
     "coast": {
      "clave": "coast",
      "id": "2_3.xuno.s1.coast",
@@ -1999,6 +2289,16 @@
      "significado": {
       "gl": "Costa",
       "es": "Costa"
+     }
+    },
+    "crab": {
+     "clave": "crab",
+     "id": "3_4.xuno.s3.crab",
+     "en": "Crab",
+     "lamina": "pal_crab",
+     "significado": {
+      "gl": "Cangrexo",
+      "es": "Cangrejo"
      }
     },
     "dad": {
@@ -2071,6 +2371,16 @@
       "es": "Abrazar"
      }
     },
+    "knees": {
+     "clave": "knees",
+     "id": "3_4.outubro.s1.knees",
+     "en": "Knees",
+     "lamina": "pal_knees",
+     "significado": {
+      "gl": "Xeonllos",
+      "es": "Rodillas"
+     }
+    },
     "mum": {
      "clave": "mum",
      "id": "3_4.setembro.s3.mum",
@@ -2121,6 +2431,16 @@
       "es": "Hermana"
      }
     },
+    "slide": {
+     "clave": "slide",
+     "id": "3_4.decembro.s1.slide",
+     "en": "Slide",
+     "lamina": "pal_slide",
+     "significado": {
+      "gl": "Esvarar",
+      "es": "Deslizarse"
+     }
+    },
     "sunny": {
      "clave": "sunny",
      "id": "2_3.xuno.s1.calm-sea",
@@ -2149,6 +2469,36 @@
      "significado": {
       "gl": "Mesa",
       "es": "Mesa"
+     }
+    },
+    "wake up": {
+     "clave": "wake up",
+     "id": "3_4.decembro.s3.wake-up",
+     "en": "Wake up",
+     "lamina": "pal_wake_up",
+     "significado": {
+      "gl": "Espertar",
+      "es": "Despertar"
+     }
+    },
+    "wheels": {
+     "clave": "wheels",
+     "id": "0_2.marzo.s3.wheels",
+     "en": "Wheels",
+     "lamina": "pal_wheels",
+     "significado": {
+      "gl": "Rodas",
+      "es": "Ruedas"
+     }
+    },
+    "whole": {
+     "clave": "whole",
+     "id": "4_5.decembro.s2.whole",
+     "en": "Whole",
+     "lamina": "pal_whole",
+     "significado": {
+      "gl": "Enteiro",
+      "es": "Entero"
      }
     }
    },
@@ -2265,8 +2615,8 @@
      }
     },
     "mais": {
-     "gl": "Escena «A miña familia», para quen xa as di: une as de hoxe coas que volven (Home, Hug, Table, Sail, River, Flag, Coast, Beach, Shell, Sunny e Swimming). Pregúntalle: «Give your family a big hug!»",
-     "es": "Escena «Mi familia», para quien ya las dice: une las de hoy con las que vuelven (Home, Hug, Table, Sail, River, Flag, Coast, Beach, Shell, Sunny y Swimming). Pregúntale: «Give your family a big hug!»",
+     "gl": "Escena «A miña familia», para quen xa as di: une as de hoxe coas que volven (Home, Hug, Table, Sail, River, Flag, Coast, Beach, Shell, Sunny, Swimming, Knees, Wake up, Slide, Wheels, Whole, Chick, Bucket e Crab). Pregúntalle: «Give your family a big hug!»",
+     "es": "Escena «Mi familia», para quien ya las dice: une las de hoy con las que vuelven (Home, Hug, Table, Sail, River, Flag, Coast, Beach, Shell, Sunny, Swimming, Knees, Wake up, Slide, Wheels, Whole, Chick, Bucket y Crab). Pregúntale: «Give your family a big hug!»",
      "en": "Give your family a big hug!",
      "pezas": [
       {
@@ -2334,6 +2684,54 @@
        "gl": "Natación",
        "es": "Natación",
        "lamina": "pal_cur_swimming"
+      },
+      {
+       "en": "Knees",
+       "gl": "Xeonllos",
+       "es": "Rodillas",
+       "lamina": "pal_knees"
+      },
+      {
+       "en": "Wake up",
+       "gl": "Espertar",
+       "es": "Despertar",
+       "lamina": "pal_wake_up"
+      },
+      {
+       "en": "Slide",
+       "gl": "Esvarar",
+       "es": "Deslizarse",
+       "lamina": "pal_slide"
+      },
+      {
+       "en": "Wheels",
+       "gl": "Rodas",
+       "es": "Ruedas",
+       "lamina": "pal_wheels"
+      },
+      {
+       "en": "Whole",
+       "gl": "Enteiro",
+       "es": "Entero",
+       "lamina": "pal_whole"
+      },
+      {
+       "en": "Chick",
+       "gl": "Pitiño",
+       "es": "Pollito",
+       "lamina": "pal_chick"
+      },
+      {
+       "en": "Bucket",
+       "gl": "Balde",
+       "es": "Cubo",
+       "lamina": "pal_bucket"
+      },
+      {
+       "en": "Crab",
+       "gl": "Cangrexo",
+       "es": "Cangrejo",
+       "lamina": "pal_crab"
       },
       {
        "en": "Sister",
@@ -2534,7 +2932,14 @@
     "bye",
     "summer",
     "holiday",
-    "ice cream"
+    "ice cream",
+    "legs",
+    "spin",
+    "come",
+    "parade",
+    "strawberry",
+    "teeth",
+    "spade"
    ],
    "cadena": [
     {
@@ -2720,6 +3125,16 @@
       "es": "Adiós"
      }
     },
+    "come": {
+     "clave": "come",
+     "id": "3_4.setembro.s1.come",
+     "en": "Come",
+     "lamina": "pal_come",
+     "significado": {
+      "gl": "Vir",
+      "es": "Venir"
+     }
+    },
     "find": {
      "clave": "find",
      "id": "3_4.novembro.s2.find",
@@ -2800,6 +3215,26 @@
       "es": "Medusa"
      }
     },
+    "legs": {
+     "clave": "legs",
+     "id": "3_4.outubro.s3.legs",
+     "en": "Legs",
+     "lamina": "pal_legs",
+     "significado": {
+      "gl": "Pernas",
+      "es": "Piernas"
+     }
+    },
+    "parade": {
+     "clave": "parade",
+     "id": "3_4.febreiro.s4.parade",
+     "en": "Parade",
+     "lamina": "pal_parade",
+     "significado": {
+      "gl": "Desfile",
+      "es": "Desfile"
+     }
+    },
     "red": {
      "clave": "red",
      "id": "3_4.marzo.s1.red",
@@ -2820,6 +3255,36 @@
       "es": "Compartir"
      }
     },
+    "spade": {
+     "clave": "spade",
+     "id": "3_4.xuno.s2.spade",
+     "en": "Spade",
+     "lamina": "pal_spade",
+     "significado": {
+      "gl": "Pa",
+      "es": "Pala"
+     }
+    },
+    "spin": {
+     "clave": "spin",
+     "id": "2_3.novembro.s2.blow-away",
+     "en": "Spin",
+     "lamina": "pal_spin",
+     "significado": {
+      "gl": "Xirar",
+      "es": "Girar"
+     }
+    },
+    "strawberry": {
+     "clave": "strawberry",
+     "id": "3_4.marzo.s3.strawberry",
+     "en": "Strawberry",
+     "lamina": "pal_strawberry",
+     "significado": {
+      "gl": "Amorodo",
+      "es": "Fresa"
+     }
+    },
     "summer": {
      "clave": "summer",
      "id": "3_4.xuno.s4.summer",
@@ -2828,6 +3293,16 @@
      "significado": {
       "gl": "Verán",
       "es": "Verano"
+     }
+    },
+    "teeth": {
+     "clave": "teeth",
+     "id": "3_4.outubro.s2.teeth",
+     "en": "Teeth",
+     "lamina": "pal_teeth",
+     "significado": {
+      "gl": "Dentes",
+      "es": "Dientes"
      }
     },
     "together": {
@@ -2968,8 +3443,8 @@
      }
     },
     "mais": {
-     "gl": "Escena «Xogamos xuntos», para quen xa as di: une as de hoxe coas que volven (Friend, Red, Treasure, Find, Gold, Jellyfish, Bye, Summer, Holiday e Ice cream). Pregúntalle: «Share your blocks: one for you, one for me.»",
-     "es": "Escena «Jugamos juntos», para quien ya las dice: une las de hoy con las que vuelven (Friend, Red, Treasure, Find, Gold, Jellyfish, Bye, Summer, Holiday y Ice cream). Pregúntale: «Share your blocks: one for you, one for me.»",
+     "gl": "Escena «Xogamos xuntos», para quen xa as di: une as de hoxe coas que volven (Friend, Red, Treasure, Find, Gold, Jellyfish, Bye, Summer, Holiday, Ice cream, Legs, Spin, Come, Parade, Strawberry, Teeth e Spade). Pregúntalle: «Share your blocks: one for you, one for me.»",
+     "es": "Escena «Jugamos juntos», para quien ya las dice: une las de hoy con las que vuelven (Friend, Red, Treasure, Find, Gold, Jellyfish, Bye, Summer, Holiday, Ice cream, Legs, Spin, Come, Parade, Strawberry, Teeth y Spade). Pregúntale: «Share your blocks: one for you, one for me.»",
      "en": "Share your blocks: one for you, one for me.",
      "pezas": [
       {
@@ -3031,6 +3506,48 @@
        "gl": "Xeado",
        "es": "Helado",
        "lamina": "pal_ice_cream"
+      },
+      {
+       "en": "Legs",
+       "gl": "Pernas",
+       "es": "Piernas",
+       "lamina": "pal_legs"
+      },
+      {
+       "en": "Spin",
+       "gl": "Xirar",
+       "es": "Girar",
+       "lamina": "pal_spin"
+      },
+      {
+       "en": "Come",
+       "gl": "Vir",
+       "es": "Venir",
+       "lamina": "pal_come"
+      },
+      {
+       "en": "Parade",
+       "gl": "Desfile",
+       "es": "Desfile",
+       "lamina": "pal_parade"
+      },
+      {
+       "en": "Strawberry",
+       "gl": "Amorodo",
+       "es": "Fresa",
+       "lamina": "pal_strawberry"
+      },
+      {
+       "en": "Teeth",
+       "gl": "Dentes",
+       "es": "Dientes",
+       "lamina": "pal_teeth"
+      },
+      {
+       "en": "Spade",
+       "gl": "Pa",
+       "es": "Pala",
+       "lamina": "pal_spade"
       },
       {
        "en": "Ball",
