@@ -349,7 +349,7 @@ ESCENAS = [
          ]),
     # ── Febrero · cinemática: aviones de papel ────────────────────────────
     dict(mes=2, semana=1, centro="costume",
-         satelites=["joke", "funny song", "same sound", "confetti", "cape", "hat", "captain", "plane", "mask"],
+         satelites=["joke", "funny song", "same sound", "cape", "hat", "captain", "plane", "mask", "confetti"],
          conexiones=["mask>partes>costume", "cape>partes>costume", "hat>partes>costume", "captain>accion>plane", "confetti>con>mask", "costume>con>confetti", "joke>con>costume", "funny song>con>costume", "same sound>con>costume"],
          repasa=["arms", "fly"],
          cadena=[

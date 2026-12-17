@@ -1346,10 +1346,10 @@
     "cough",
     "cover",
     "fresh air",
-    "soap bar",
     "water",
     "wash",
-    "towel"
+    "towel",
+    "wet"
    ],
    "conexiones": [
     {
@@ -1404,10 +1404,10 @@
     }
    ],
    "repasa": [
-    "wet",
     "dry",
     "clean",
     "soap",
+    "soap bar",
     "small",
     "blue"
    ],
@@ -1452,7 +1452,7 @@
      ],
      "respuesta": "cover",
      "opciones": [
-      "soap bar",
+      "water",
       "cover",
       "fresh air"
      ]
@@ -1468,8 +1468,8 @@
      "respuesta": "fresh air",
      "opciones": [
       "fresh air",
-      "soap bar",
-      "water"
+      "water",
+      "wash"
      ]
     },
     {
@@ -1497,9 +1497,9 @@
      ],
      "respuesta": "soap",
      "opciones": [
-      "wash",
+      "towel",
       "soap",
-      "water"
+      "wash"
      ]
     },
     {
@@ -1514,8 +1514,8 @@
      "respuesta": "water",
      "opciones": [
       "water",
-      "towel",
-      "wet"
+      "wet",
+      "dry"
      ]
     },
     {
@@ -1548,8 +1548,8 @@
      "respuesta": "towel",
      "opciones": [
       "towel",
-      "clean",
-      "soap"
+      "soap",
+      "soap bar"
      ]
     },
     {
@@ -1563,7 +1563,7 @@
      ],
      "respuesta": "dry",
      "opciones": [
-      "soap",
+      "soap bar",
       "small",
       "dry"
      ]
@@ -1785,8 +1785,8 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Mans limpas, corpo san»: todo xira arredor de «Healthy» (Cough, Cover, Fresh air, Soap bar, Water, Wash e Towel). Pregúntalle: «Look! Touch the healthy.»",
-     "es": "Escena «Manos limpias, cuerpo sano»: todo gira alrededor de «Healthy» (Cough, Cover, Fresh air, Soap bar, Water, Wash y Towel). Pregúntale: «Look! Touch the healthy.»",
+     "gl": "Escena «Mans limpas, corpo san»: todo xira arredor de «Healthy» (Cough, Cover, Fresh air, Water, Wash, Towel e Wet). Pregúntalle: «Look! Touch the healthy.»",
+     "es": "Escena «Manos limpias, cuerpo sano»: todo gira alrededor de «Healthy» (Cough, Cover, Fresh air, Water, Wash, Towel y Wet). Pregúntale: «Look! Touch the healthy.»",
      "en": "Look! Touch the healthy.",
      "pezas": [
       {
@@ -1814,12 +1814,6 @@
        "lamina": "pal_cur_fresh_air"
       },
       {
-       "en": "Soap bar",
-       "gl": "Pastilla de xabón",
-       "es": "Pastilla de jabón",
-       "lamina": "pal_soap_bar"
-      },
-      {
        "en": "Water",
        "gl": "Auga",
        "es": "Agua",
@@ -1836,6 +1830,12 @@
        "gl": "Toalla",
        "es": "Toalla",
        "lamina": "toalla"
+      },
+      {
+       "en": "Wet",
+       "gl": "Mollado, mollada",
+       "es": "Mojado, mojada",
+       "lamina": "pal_wet"
       }
      ],
      "rutinas": {
@@ -1896,16 +1896,10 @@
      }
     },
     "mais": {
-     "gl": "Escena «Mans limpas, corpo san», para quen xa as di: une as de hoxe coas que volven (Wet, Dry, Clean, Soap, Small e Blue). Pregúntalle: «Clean hands! Show me your small, clean hands.»",
-     "es": "Escena «Manos limpias, cuerpo sano», para quien ya las dice: une las de hoy con las que vuelven (Wet, Dry, Clean, Soap, Small y Blue). Pregúntale: «Clean hands! Show me your small, clean hands.»",
+     "gl": "Escena «Mans limpas, corpo san», para quen xa as di: une as de hoxe coas que volven (Dry, Clean, Soap, Soap bar, Small e Blue). Pregúntalle: «Clean hands! Show me your small, clean hands.»",
+     "es": "Escena «Manos limpias, cuerpo sano», para quien ya las dice: une las de hoy con las que vuelven (Dry, Clean, Soap, Soap bar, Small y Blue). Pregúntale: «Clean hands! Show me your small, clean hands.»",
      "en": "Clean hands! Show me your small, clean hands.",
      "pezas": [
-      {
-       "en": "Wet",
-       "gl": "Mollado, mollada",
-       "es": "Mojado, mojada",
-       "lamina": "pal_wet"
-      },
       {
        "en": "Dry",
        "gl": "Seco, seca",
@@ -1925,6 +1919,12 @@
        "lamina": "pal_soap"
       },
       {
+       "en": "Soap bar",
+       "gl": "Pastilla de xabón",
+       "es": "Pastilla de jabón",
+       "lamina": "pal_soap_bar"
+      },
+      {
        "en": "Small",
        "gl": "Pequeno, pequena",
        "es": "Pequeño, pequeña",
@@ -1937,16 +1937,16 @@
        "lamina": "pal_blue"
       },
       {
-       "en": "Wash",
-       "gl": "Lavar",
-       "es": "Lavar",
-       "lamina": "pal_wash"
-      },
-      {
        "en": "Towel",
        "gl": "Toalla",
        "es": "Toalla",
        "lamina": "toalla"
+      },
+      {
+       "en": "Wet",
+       "gl": "Mollado, mollada",
+       "es": "Mojado, mojada",
+       "lamina": "pal_wet"
       }
      ],
      "rutinas": {
@@ -9091,10 +9091,10 @@
     "take away",
     "few",
     "many",
-    "add one more",
     "red",
     "green",
-    "big"
+    "big",
+    "small"
    ],
    "conexiones": [
     {
@@ -9144,9 +9144,9 @@
     }
    ],
    "repasa": [
-    "small",
     "basket",
     "apple",
+    "add one more",
     "ice",
     "cold"
    ],
@@ -9191,7 +9191,7 @@
      ],
      "respuesta": "few",
      "opciones": [
-      "add one more",
+      "red",
       "few",
       "many"
      ]
@@ -9207,8 +9207,8 @@
      "respuesta": "many",
      "opciones": [
       "many",
-      "add one more",
-      "red"
+      "red",
+      "green"
      ]
     },
     {
@@ -9236,9 +9236,9 @@
      ],
      "respuesta": "apple",
      "opciones": [
-      "green",
+      "big",
       "apple",
-      "red"
+      "green"
      ]
     },
     {
@@ -9253,8 +9253,8 @@
      "respuesta": "basket",
      "opciones": [
       "basket",
-      "green",
-      "big"
+      "big",
+      "small"
      ]
     },
     {
@@ -9289,7 +9289,7 @@
      "respuesta": "red",
      "opciones": [
       "red",
-      "apple",
+      "add one more",
       "ice"
      ]
     },
@@ -9523,8 +9523,8 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Máis e menos»: todo xira arredor de «Add» (Take away, Few, Many, Add one more, Red, Green e Big). Pregúntalle: «Look! Touch the add.»",
-     "es": "Escena «Más y menos»: todo gira alrededor de «Add» (Take away, Few, Many, Add one more, Red, Green y Big). Pregúntale: «Look! Touch the add.»",
+     "gl": "Escena «Máis e menos»: todo xira arredor de «Add» (Take away, Few, Many, Red, Green, Big e Small). Pregúntalle: «Look! Touch the add.»",
+     "es": "Escena «Más y menos»: todo gira alrededor de «Add» (Take away, Few, Many, Red, Green, Big y Small). Pregúntale: «Look! Touch the add.»",
      "en": "Look! Touch the add.",
      "pezas": [
       {
@@ -9552,12 +9552,6 @@
        "lamina": "pal_cur_many"
       },
       {
-       "en": "Add one more",
-       "gl": "Engadir un máis",
-       "es": "Añadir uno más",
-       "lamina": "pal_add_one_more"
-      },
-      {
        "en": "Red",
        "gl": "Vermello, vermella",
        "es": "Rojo, roja",
@@ -9574,6 +9568,12 @@
        "gl": "Grande",
        "es": "Grande",
        "lamina": "pal_big"
+      },
+      {
+       "en": "Small",
+       "gl": "Pequeno, pequena",
+       "es": "Pequeño, pequeña",
+       "lamina": "pal_small"
       }
      ],
      "rutinas": {
@@ -9634,16 +9634,10 @@
      }
     },
     "mais": {
-     "gl": "Escena «Máis e menos», para quen xa as di: une as de hoxe coas que volven (Small, Basket, Apple, Ice e Cold). Pregúntalle: «A cold apple from the fridge, cold like ice. Touch the ice.»",
-     "es": "Escena «Más y menos», para quien ya las dice: une las de hoy con las que vuelven (Small, Basket, Apple, Ice y Cold). Pregúntale: «A cold apple from the fridge, cold like ice. Touch the ice.»",
+     "gl": "Escena «Máis e menos», para quen xa as di: une as de hoxe coas que volven (Basket, Apple, Add one more, Ice e Cold). Pregúntalle: «A cold apple from the fridge, cold like ice. Touch the ice.»",
+     "es": "Escena «Más y menos», para quien ya las dice: une las de hoy con las que vuelven (Basket, Apple, Add one more, Ice y Cold). Pregúntale: «A cold apple from the fridge, cold like ice. Touch the ice.»",
      "en": "A cold apple from the fridge, cold like ice. Touch the ice.",
      "pezas": [
-      {
-       "en": "Small",
-       "gl": "Pequeno, pequena",
-       "es": "Pequeño, pequeña",
-       "lamina": "pal_small"
-      },
       {
        "en": "Basket",
        "gl": "Cesto",
@@ -9655,6 +9649,12 @@
        "gl": "Mazá",
        "es": "Manzana",
        "lamina": "pal_apple"
+      },
+      {
+       "en": "Add one more",
+       "gl": "Engadir un máis",
+       "es": "Añadir uno más",
+       "lamina": "pal_add_one_more"
       },
       {
        "en": "Ice",
@@ -9669,16 +9669,16 @@
        "lamina": "pal_cold"
       },
       {
-       "en": "Green",
-       "gl": "Verde",
-       "es": "Verde",
-       "lamina": "pal_green"
-      },
-      {
        "en": "Big",
        "gl": "Grande",
        "es": "Grande",
        "lamina": "pal_big"
+      },
+      {
+       "en": "Small",
+       "gl": "Pequeno, pequena",
+       "es": "Pequeño, pequeña",
+       "lamina": "pal_small"
       }
      ],
      "rutinas": {
@@ -10542,10 +10542,10 @@
     "kind",
     "need",
     "polite",
-    "coat hook",
     "hat",
     "scarf",
-    "warm"
+    "warm",
+    "cold"
    ],
    "conexiones": [
     {
@@ -10595,9 +10595,9 @@
     }
    ],
    "repasa": [
-    "cold",
     "gloves",
     "coat",
+    "coat hook",
     "snow",
     "star"
    ],
@@ -10642,7 +10642,7 @@
      ],
      "respuesta": "need",
      "opciones": [
-      "coat hook",
+      "hat",
       "need",
       "polite"
      ]
@@ -10658,8 +10658,8 @@
      "respuesta": "polite",
      "opciones": [
       "polite",
-      "coat hook",
-      "hat"
+      "hat",
+      "scarf"
      ]
     },
     {
@@ -10687,9 +10687,9 @@
      ],
      "respuesta": "coat",
      "opciones": [
-      "scarf",
+      "warm",
       "coat",
-      "hat"
+      "scarf"
      ]
     },
     {
@@ -10711,8 +10711,8 @@
      ],
      "respuesta": "hat",
      "opciones": [
-      "cold",
       "gloves",
+      "coat",
       "hat"
      ]
     },
@@ -10727,9 +10727,9 @@
      ],
      "respuesta": "scarf",
      "opciones": [
-      "coat",
+      "coat hook",
       "scarf",
-      "gloves"
+      "coat"
      ]
     },
     {
@@ -10744,7 +10744,7 @@
      "respuesta": "gloves",
      "opciones": [
       "gloves",
-      "coat",
+      "coat hook",
       "snow"
      ]
     },
@@ -10971,8 +10971,8 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Compartimos o abrigo»: todo xira arredor de «Give» (Kind, Need, Polite, Coat hook, Hat, Scarf e Warm). Pregúntalle: «Look! Touch the give.»",
-     "es": "Escena «Compartimos el abrigo»: todo gira alrededor de «Give» (Kind, Need, Polite, Coat hook, Hat, Scarf y Warm). Pregúntale: «Look! Touch the give.»",
+     "gl": "Escena «Compartimos o abrigo»: todo xira arredor de «Give» (Kind, Need, Polite, Hat, Scarf, Warm e Cold). Pregúntalle: «Look! Touch the give.»",
+     "es": "Escena «Compartimos el abrigo»: todo gira alrededor de «Give» (Kind, Need, Polite, Hat, Scarf, Warm y Cold). Pregúntale: «Look! Touch the give.»",
      "en": "Look! Touch the give.",
      "pezas": [
       {
@@ -11000,12 +11000,6 @@
        "lamina": "pal_cur_polite"
       },
       {
-       "en": "Coat hook",
-       "gl": "Colgadoiro",
-       "es": "Perchero",
-       "lamina": "pal_coat_hook"
-      },
-      {
        "en": "Hat",
        "gl": "Gorro",
        "es": "Gorro",
@@ -11022,6 +11016,12 @@
        "gl": "Quentiño, quentiña",
        "es": "Calentito, calentita",
        "lamina": "quente"
+      },
+      {
+       "en": "Cold",
+       "gl": "Frío, fría",
+       "es": "Frío, fría",
+       "lamina": "pal_cold"
       }
      ],
      "rutinas": {
@@ -11082,16 +11082,10 @@
      }
     },
     "mais": {
-     "gl": "Escena «Compartimos o abrigo», para quen xa as di: une as de hoxe coas que volven (Cold, Gloves, Coat, Snow e Star). Pregúntalle: «We share the coat. Two friends, one coat, walking in the snow.»",
-     "es": "Escena «Compartimos el abrigo», para quien ya las dice: une las de hoy con las que vuelven (Cold, Gloves, Coat, Snow y Star). Pregúntale: «We share the coat. Two friends, one coat, walking in the snow.»",
+     "gl": "Escena «Compartimos o abrigo», para quen xa as di: une as de hoxe coas que volven (Gloves, Coat, Coat hook, Snow e Star). Pregúntalle: «We share the coat. Two friends, one coat, walking in the snow.»",
+     "es": "Escena «Compartimos el abrigo», para quien ya las dice: une las de hoy con las que vuelven (Gloves, Coat, Coat hook, Snow y Star). Pregúntale: «We share the coat. Two friends, one coat, walking in the snow.»",
      "en": "We share the coat. Two friends, one coat, walking in the snow.",
      "pezas": [
-      {
-       "en": "Cold",
-       "gl": "Frío, fría",
-       "es": "Frío, fría",
-       "lamina": "pal_cold"
-      },
       {
        "en": "Gloves",
        "gl": "Luvas",
@@ -11103,6 +11097,12 @@
        "gl": "Abrigo",
        "es": "Abrigo",
        "lamina": "pal_coat"
+      },
+      {
+       "en": "Coat hook",
+       "gl": "Colgadoiro",
+       "es": "Perchero",
+       "lamina": "pal_coat_hook"
       },
       {
        "en": "Snow",
@@ -11117,16 +11117,16 @@
        "lamina": "pal_star"
       },
       {
-       "en": "Scarf",
-       "gl": "Bufanda",
-       "es": "Bufanda",
-       "lamina": "pal_scarf"
-      },
-      {
        "en": "Warm",
        "gl": "Quentiño, quentiña",
        "es": "Calentito, calentita",
        "lamina": "quente"
+      },
+      {
+       "en": "Cold",
+       "gl": "Frío, fría",
+       "es": "Frío, fría",
+       "lamina": "pal_cold"
       }
      ],
      "rutinas": {
@@ -26899,10 +26899,10 @@
     "young",
     "birthday",
     "age",
-    "school bag",
     "backpack",
     "friend",
-    "tall"
+    "tall",
+    "big"
    ],
    "conexiones": [
     {
@@ -26952,9 +26952,9 @@
     }
    ],
    "repasa": [
-    "big",
     "teacher",
     "school",
+    "school bag",
     "tree",
     "flower"
    ],
@@ -26999,7 +26999,7 @@
      ],
      "respuesta": "birthday",
      "opciones": [
-      "school bag",
+      "backpack",
       "birthday",
       "age"
      ]
@@ -27015,8 +27015,8 @@
      "respuesta": "age",
      "opciones": [
       "age",
-      "school bag",
-      "backpack"
+      "backpack",
+      "friend"
      ]
     },
     {
@@ -27044,9 +27044,9 @@
      ],
      "respuesta": "school",
      "opciones": [
-      "friend",
+      "tall",
       "school",
-      "backpack"
+      "friend"
      ]
     },
     {
@@ -27069,8 +27069,8 @@
      ],
      "respuesta": "backpack",
      "opciones": [
-      "big",
       "teacher",
+      "school",
       "backpack"
      ]
     },
@@ -27085,9 +27085,9 @@
      ],
      "respuesta": "friend",
      "opciones": [
-      "school",
+      "school bag",
       "friend",
-      "teacher"
+      "school"
      ]
     },
     {
@@ -27321,8 +27321,8 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Xa somos maiores»: todo xira arredor de «Grow up» (Young, Birthday, Age, School bag, Backpack, Friend e Tall). Pregúntalle: «Look! Touch the grow up.»",
-     "es": "Escena «Ya somos mayores»: todo gira alrededor de «Grow up» (Young, Birthday, Age, School bag, Backpack, Friend y Tall). Pregúntale: «Look! Touch the grow up.»",
+     "gl": "Escena «Xa somos maiores»: todo xira arredor de «Grow up» (Young, Birthday, Age, Backpack, Friend, Tall e Big). Pregúntalle: «Look! Touch the grow up.»",
+     "es": "Escena «Ya somos mayores»: todo gira alrededor de «Grow up» (Young, Birthday, Age, Backpack, Friend, Tall y Big). Pregúntale: «Look! Touch the grow up.»",
      "en": "Look! Touch the grow up.",
      "pezas": [
       {
@@ -27350,12 +27350,6 @@
        "lamina": "pal_cur_age"
       },
       {
-       "en": "School bag",
-       "gl": "Mochila da escola",
-       "es": "Mochila del colegio",
-       "lamina": "pal_school_bag"
-      },
-      {
        "en": "Backpack",
        "gl": "Mochila",
        "es": "Mochila",
@@ -27372,6 +27366,12 @@
        "gl": "Alto, alta",
        "es": "Alto, alta",
        "lamina": "pal_tall"
+      },
+      {
+       "en": "Big",
+       "gl": "Grande",
+       "es": "Grande",
+       "lamina": "pal_big"
       }
      ],
      "rutinas": {
@@ -27432,16 +27432,10 @@
      }
     },
     "mais": {
-     "gl": "Escena «Xa somos maiores», para quen xa as di: une as de hoxe coas que volven (Big, Teacher, School, Tree e Flower). Pregúntalle: «Like the flower and the tree, you grow and grow!»",
-     "es": "Escena «Ya somos mayores», para quien ya las dice: une las de hoy con las que vuelven (Big, Teacher, School, Tree y Flower). Pregúntale: «Like the flower and the tree, you grow and grow!»",
+     "gl": "Escena «Xa somos maiores», para quen xa as di: une as de hoxe coas que volven (Teacher, School, School bag, Tree e Flower). Pregúntalle: «Like the flower and the tree, you grow and grow!»",
+     "es": "Escena «Ya somos mayores», para quien ya las dice: une las de hoy con las que vuelven (Teacher, School, School bag, Tree y Flower). Pregúntale: «Like the flower and the tree, you grow and grow!»",
      "en": "Like the flower and the tree, you grow and grow!",
      "pezas": [
-      {
-       "en": "Big",
-       "gl": "Grande",
-       "es": "Grande",
-       "lamina": "pal_big"
-      },
       {
        "en": "Teacher",
        "gl": "Mestra, mestre",
@@ -27453,6 +27447,12 @@
        "gl": "Escola",
        "es": "Escuela",
        "lamina": "pal_school"
+      },
+      {
+       "en": "School bag",
+       "gl": "Mochila da escola",
+       "es": "Mochila del colegio",
+       "lamina": "pal_school_bag"
       },
       {
        "en": "Tree",
@@ -27467,16 +27467,16 @@
        "lamina": "pal_flower"
       },
       {
-       "en": "Friend",
-       "gl": "Amigo, amiga",
-       "es": "Amigo, amiga",
-       "lamina": "pal_friend"
-      },
-      {
        "en": "Tall",
        "gl": "Alto, alta",
        "es": "Alto, alta",
        "lamina": "pal_tall"
+      },
+      {
+       "en": "Big",
+       "gl": "Grande",
+       "es": "Grande",
+       "lamina": "pal_big"
       }
      ],
      "rutinas": {

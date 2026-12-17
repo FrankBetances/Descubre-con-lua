@@ -44,7 +44,7 @@ ESCENAS = [
              ("toca", "yellow", ["blue", "red"], "Red, blue, yellow blocks. Touch yellow.", "Bloques rojos, azules y amarillos. Toca el amarillo.", "Bloques vermellos, azuis e amarelos. Toca o amarelo."),
          ]),
     dict(mes=9, semana=3, centro="healthy",
-         satelites=["cough", "cover", "fresh air", "soap bar", "water", "wash", "towel", "wet", "dry", "clean", "soap"],
+         satelites=["cough", "cover", "fresh air", "water", "wash", "towel", "wet", "dry", "clean", "soap", "soap bar"],
          conexiones=["soap>accion>wash", "water>accion>wash", "towel>accion>dry", "wet>contrario>dry", "towel>steam>water", "soap bar>con>soap", "healthy>con>soap bar", "cough>con>healthy", "cover>con>healthy", "fresh air>con>healthy"],
          repasa=["small", "blue"],
          cadena=[
@@ -234,7 +234,7 @@ ESCENAS = [
              ("cuerpo", None, ["snow", "tree", "white"], "Snow falls on the tree. Make the tree white with your fingers.", "Cae nieve sobre el árbol. Pon el árbol blanco con los dedos.", "Cae neve sobre a árbore. Pon a árbore branca cos dedos."),
          ]),
     dict(mes=12, semana=2, centro="add",
-         satelites=["take away", "few", "many", "add one more", "red", "green", "big", "small", "basket", "apple"],
+         satelites=["take away", "few", "many", "red", "green", "big", "small", "basket", "apple", "add one more"],
          conexiones=["apple>color>red", "apple>color>green", "big>contrario>small", "apple>lugar>basket", "add one more>con>apple", "add>con>add one more", "take away>con>add", "few>con>add", "many>con>add"],
          repasa=["ice", "cold"],
          cadena=[
@@ -269,7 +269,7 @@ ESCENAS = [
              ("cuerpo", None, ["light", "dark", "apple"], "Light on, light off! In the dark, find a big red apple with your hands.", "¡Luz encendida, luz apagada! A oscuras, busca con las manos una manzana roja y grande.", "Luz acesa, luz apagada! Ás escuras, busca coas mans unha mazá vermella e grande."),
          ]),
     dict(mes=12, semana=4, centro="give",
-         satelites=["kind", "need", "polite", "coat hook", "hat", "scarf", "warm", "cold", "gloves", "coat"],
+         satelites=["kind", "need", "polite", "hat", "scarf", "warm", "cold", "gloves", "coat", "coat hook"],
          conexiones=["coat>sensacion>warm", "hat>lugar>coat", "scarf>sensacion>warm", "warm>contrario>cold", "coat hook>con>coat", "give>con>coat hook", "kind>con>give", "need>con>give", "polite>con>give"],
          repasa=["snow", "star"],
          cadena=[
@@ -669,7 +669,7 @@ ESCENAS = [
              ("cuerpo", None, ["elephant", "big", "small", "octopus"], "Be a big elephant, then a small octopus. Which animal do you like?", "Haz de elefante grande y luego de pulpo pequeño. ¿Qué animal te gusta?", "Fai de elefante grande e logo de polbo pequeno. Que animal che gusta?"),
          ]),
     dict(mes=6, semana=3, centro="grow up",
-         satelites=["young", "birthday", "age", "school bag", "backpack", "friend", "tall", "big", "teacher", "school"],
+         satelites=["young", "birthday", "age", "backpack", "friend", "tall", "big", "teacher", "school", "school bag"],
          conexiones=["backpack>lugar>school", "friend>lugar>school", "teacher>lugar>school", "tall>tamano>big", "school bag>con>school", "grow up>con>school bag", "young>con>grow up", "birthday>con>grow up", "age>con>grow up"],
          repasa=["tree", "flower"],
          cadena=[

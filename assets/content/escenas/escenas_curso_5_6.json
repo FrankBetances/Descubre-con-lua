@@ -14101,10 +14101,10 @@
     "joke",
     "funny song",
     "same sound",
-    "confetti",
     "cape",
     "hat",
-    "captain"
+    "captain",
+    "plane"
    ],
    "conexiones": [
     {
@@ -14154,8 +14154,8 @@
     }
    ],
    "repasa": [
-    "plane",
     "mask",
+    "confetti",
     "arms",
     "fly"
    ],
@@ -14200,7 +14200,7 @@
      ],
      "respuesta": "same sound",
      "opciones": [
-      "confetti",
+      "cape",
       "same sound",
       "funny song"
      ]
@@ -14230,8 +14230,8 @@
      ],
      "respuesta": "mask",
      "opciones": [
-      "confetti",
       "cape",
+      "hat",
       "mask"
      ]
     },
@@ -14245,9 +14245,9 @@
      ],
      "respuesta": "costume",
      "opciones": [
-      "captain",
+      "plane",
       "costume",
-      "hat"
+      "captain"
      ]
     },
     {
@@ -14261,8 +14261,8 @@
      "respuesta": "cape",
      "opciones": [
       "cape",
-      "captain",
-      "plane"
+      "plane",
+      "mask"
      ]
     },
     {
@@ -14275,8 +14275,8 @@
      ],
      "respuesta": "hat",
      "opciones": [
-      "plane",
       "mask",
+      "confetti",
       "hat"
      ]
     },
@@ -14293,7 +14293,7 @@
      "opciones": [
       "arms",
       "captain",
-      "mask"
+      "confetti"
      ]
     },
     {
@@ -14509,8 +14509,8 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Entroido con rimas»: todo xira arredor de «Costume» (Joke, Funny song, Same sound, Confetti, Cape, Hat e Captain). Pregúntalle: «Look! Touch the joke.»",
-     "es": "Escena «Carnaval con rimas»: todo gira alrededor de «Costume» (Joke, Funny song, Same sound, Confetti, Cape, Hat y Captain). Pregúntale: «Look! Touch the joke.»",
+     "gl": "Escena «Entroido con rimas»: todo xira arredor de «Costume» (Joke, Funny song, Same sound, Cape, Hat, Captain e Plane). Pregúntalle: «Look! Touch the joke.»",
+     "es": "Escena «Carnaval con rimas»: todo gira alrededor de «Costume» (Joke, Funny song, Same sound, Cape, Hat, Captain y Plane). Pregúntale: «Look! Touch the joke.»",
      "en": "Look! Touch the joke.",
      "pezas": [
       {
@@ -14538,12 +14538,6 @@
        "lamina": "pal_cur_same_sound"
       },
       {
-       "en": "Confetti",
-       "gl": "Confeti",
-       "es": "Confeti",
-       "lamina": "pal_confetti"
-      },
-      {
        "en": "Cape",
        "gl": "Capa",
        "es": "Capa",
@@ -14560,6 +14554,12 @@
        "gl": "Capitán",
        "es": "Capitán",
        "lamina": "pal_captain"
+      },
+      {
+       "en": "Plane",
+       "gl": "Avión",
+       "es": "Avión",
+       "lamina": "pal_pal_plane"
       }
      ],
      "rutinas": {
@@ -14620,21 +14620,21 @@
      }
     },
     "mais": {
-     "gl": "Escena «Entroido con rimas», para quen xa as di: une as de hoxe coas que volven (Plane, Mask, Arms e Fly). Pregúntalle: «Fly like a plane: arms out, zoom!»",
-     "es": "Escena «Carnaval con rimas», para quien ya las dice: une las de hoy con las que vuelven (Plane, Mask, Arms y Fly). Pregúntale: «Fly like a plane: arms out, zoom!»",
+     "gl": "Escena «Entroido con rimas», para quen xa as di: une as de hoxe coas que volven (Mask, Confetti, Arms e Fly). Pregúntalle: «Fly like a plane: arms out, zoom!»",
+     "es": "Escena «Carnaval con rimas», para quien ya las dice: une las de hoy con las que vuelven (Mask, Confetti, Arms y Fly). Pregúntale: «Fly like a plane: arms out, zoom!»",
      "en": "Fly like a plane: arms out, zoom!",
      "pezas": [
-      {
-       "en": "Plane",
-       "gl": "Avión",
-       "es": "Avión",
-       "lamina": "pal_pal_plane"
-      },
       {
        "en": "Mask",
        "gl": "Máscara",
        "es": "Máscara",
        "lamina": "pal_mask"
+      },
+      {
+       "en": "Confetti",
+       "gl": "Confeti",
+       "es": "Confeti",
+       "lamina": "pal_confetti"
       },
       {
        "en": "Arms",
@@ -14649,16 +14649,16 @@
        "lamina": "pal_fly_action"
       },
       {
-       "en": "Hat",
-       "gl": "Gorro",
-       "es": "Gorro",
-       "lamina": "pal_hat"
-      },
-      {
        "en": "Captain",
        "gl": "Capitán",
        "es": "Capitán",
        "lamina": "pal_captain"
+      },
+      {
+       "en": "Plane",
+       "gl": "Avión",
+       "es": "Avión",
+       "lamina": "pal_pal_plane"
       }
      ],
      "rutinas": {
