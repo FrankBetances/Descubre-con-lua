@@ -135,7 +135,8 @@ void main() {
 
   test('la escena que toca sale del mes y la semana del curso', () {
     final s = escenas.da(11, 1)!;
-    expect(s.centro, 'tree');
+    expect(s.centro,
+        'mountain'); // O-20261217-7: el centro es la palabra nueva del currículo
     expect(escenas.anterioresA(s).first.id, '4_5.outubro.s4');
     expect(escenas.da(7, 1), isNull);
   });
