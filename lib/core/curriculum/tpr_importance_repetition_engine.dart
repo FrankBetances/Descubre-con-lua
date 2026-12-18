@@ -99,12 +99,37 @@ class ChildRepetitionProfile {
   final int sesion;
   final Map<String, WordImportanceProgress> palabras;
 
-  static const Set<String> clavesJson = {'sesion', 'palabras'};
+  /// O-20261218-1: palabras (en inglés, en minúsculas) que la familia eligió
+  /// como las más importantes. Son las que se repiten hasta dominarlas.
+  final Set<String> elegidas;
+
+  static const Set<String> clavesJson = {'sesion', 'palabras', 'elegidas'};
 
   const ChildRepetitionProfile({
     this.sesion = 0,
     this.palabras = const {},
+    this.elegidas = const {},
   });
+
+  static String clave(String en) => en.trim().toLowerCase();
+
+  bool eElegida(String en) => elegidas.contains(clave(en));
+
+  /// Marca o desmarca una palabra como importante para la familia.
+  ChildRepetitionProfile conElegida(String en, bool importante) {
+    final k = clave(en);
+    final nuevas = {...elegidas};
+    if (importante) {
+      nuevas.add(k);
+    } else {
+      nuevas.remove(k);
+    }
+    return ChildRepetitionProfile(
+      sesion: sesion,
+      palabras: palabras,
+      elegidas: Set.unmodifiable(nuevas),
+    );
+  }
 
   int get nextSessionIndex => sesion + 1;
 
@@ -125,9 +150,15 @@ class ChildRepetitionProfile {
         }
       }
     }
+    final rawE = raw['elegidas'];
     return ChildRepetitionProfile(
       sesion: sesion,
       palabras: Map.unmodifiable(palabras),
+      elegidas: Set.unmodifiable({
+        if (rawE is List)
+          for (final e in rawE)
+            if (e is String && e.trim().isNotEmpty) clave(e),
+      }),
     );
   }
 
@@ -136,6 +167,7 @@ class ChildRepetitionProfile {
         'palabras': {
           for (final e in palabras.entries) e.key: e.value.toJson(),
         },
+        if (elegidas.isNotEmpty) 'elegidas': (elegidas.toList()..sort()),
       };
 }
 
@@ -246,6 +278,19 @@ class TprImportanceRepetitionEngine {
   static const int minReviewsPerSession = 4;
   static const int maxReviewsPerSession = 6;
 
+  /// O-20261218-1, orden de Frank: entran todas las palabras y la familia
+  /// decide cuáles son las más importantes; esas se repiten hasta dominarlas.
+  /// Mientras la familia no elija ninguna, se repiten las de más importancia
+  /// del currículo (prioritarias y frecuentes). En cuanto elige, sus elegidas
+  /// pasan a prioritarias (de 30 a 40 veces en al menos 8 sesiones, sin límite
+  /// de curso) y las demás siguen entrando con la escena de su semana como
+  /// apoyo (hasta 12 veces), sin ventana de dominio.
+  static TprWord paraFamilia(TprWord w, ChildRepetitionProfile profile) {
+    if (profile.elegidas.isEmpty) return w;
+    if (profile.eElegida(w.en)) return w.conNivel('prioritaria');
+    return w.conNivel('complementaria');
+  }
+
   /// Techo de palabras nuevas por sesión (no es cuota).
   static int maxNewWordsForCurso(String cursoId) =>
       (cursoId == 'curso_0_2' || cursoId == 'curso_2_3') ? 2 : 3;
@@ -253,12 +298,17 @@ class TprImportanceRepetitionEngine {
   /// Devuelve las palabras del curso ordenadas por `curriculum_order`, con las
   /// prioritarias primero y las frecuentes después (las complementarias nunca
   /// entran como nuevas en casa).
-  static List<TprWord> orderedHomeEligibleWords(CursoTpr curso) {
+  static List<TprWord> orderedHomeEligibleWords(
+    CursoTpr curso, {
+    ChildRepetitionProfile profile = const ChildRepetitionProfile(),
+  }) {
     final all = <TprWord>[
       for (final m in curso.meses)
         for (final s in m.semanas)
-          for (final w in s.palabras)
-            if (w.esPrioritaria || w.esFrecuente) w,
+          for (final w0 in s.palabras)
+            if (paraFamilia(w0, profile) case final w
+                when w.esPrioritaria || w.esFrecuente)
+              w,
     ];
     all.sort((a, b) {
       // Prioritarias primero; dentro de cada nivel, orden estricto de curriculum_order.
@@ -305,8 +355,8 @@ class TprImportanceRepetitionEngine {
     // vengan de una edad anterior; el resto del curso sigue detrás.
     final focoIds = {for (final w in foco) w.id};
     final eligible = [
-      ...foco,
-      for (final w in orderedHomeEligibleWords(curso))
+      for (final w in foco) paraFamilia(w, profile),
+      for (final w in orderedHomeEligibleWords(curso, profile: profile))
         if (!focoIds.contains(w.id)) w,
     ];
     final newCeiling = foco.isEmpty
@@ -540,7 +590,7 @@ class TprImportanceRepetitionEngine {
     for (final entry in plan.allEntries) {
       final prev = profile.progressFor(entry.word.id);
       nextPalabras[entry.word.id] = computeNextProgress(
-        word: entry.word,
+        word: paraFamilia(entry.word, profile),
         current: prev,
         sessionIndex: plan.sessionIndex,
         exposuresDelivered: entry.plannedExposures,
@@ -550,6 +600,7 @@ class TprImportanceRepetitionEngine {
     return ChildRepetitionProfile(
       sesion: math.max(profile.sesion, plan.sessionIndex),
       palabras: Map.unmodifiable(nextPalabras),
+      elegidas: profile.elegidas,
     );
   }
 

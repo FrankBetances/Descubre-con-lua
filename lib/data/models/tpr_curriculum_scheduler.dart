@@ -72,6 +72,30 @@ class TprWord {
         _phoneticGl = phoneticGl,
         _visemeSequence = visemeSequence;
 
+  /// La misma palabra con otro nivel de repetición (O-20261218-1: la familia
+  /// elige cuáles se repiten hasta dominarlas).
+  TprWord conNivel(String otro) => otro == nivel
+      ? this
+      : TprWord(
+          id: id,
+          en: en,
+          gl: gl,
+          es: es,
+          tprAction: tprAction,
+          category: category,
+          lamina: lamina,
+          volve: volve,
+          steamPillar: steamPillar,
+          curriculumBlock: curriculumBlock,
+          semanticField: semanticField,
+          importancia: importancia,
+          nivel: otro,
+          curriculumOrder: curriculumOrder,
+          phoneticEs: _phoneticEs,
+          phoneticGl: _phoneticGl,
+          visemeSequence: _visemeSequence,
+        );
+
   bool get esPrioritaria => nivel == 'prioritaria';
   bool get esFrecuente => nivel == 'frecuente';
   bool get esComplementaria => nivel == 'complementaria';

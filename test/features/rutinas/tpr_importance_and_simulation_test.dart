@@ -340,16 +340,29 @@ void main() {
       'O-20261215-1 · Paso 4.2: simulación de 200 sesiones sobre el catálogo real',
       () {
     test(
-        'curso escolar completo (200 sesiones) en los 5 cursos: ventanas 30-40 / 20-29, <=300s y sin cola creciente',
+        'curso escolar completo (200 sesiones) en los 5 cursos: las palabras que elige la familia se dominan (30-40 en 8 sesiones), <=300s y sin cola creciente',
         () {
       for (final curso in programa.cursos) {
-        var profile = const ChildRepetitionProfile();
+        // O-20261218-1, orden de Frank: entran todas las palabras y la familia
+        // decide cuáles son las más importantes; esas se repiten hasta
+        // dominarlas. Aquí la familia elige las prioritarias del primer
+        // trimestre; ningún otro dominio se exige dentro del curso.
+        final elegidas = <String>{
+          for (final m in curso.meses)
+            if (const [9, 10, 11, 12].contains(m.mesCalendario))
+              for (final s in m.semanas)
+                for (final w in s.palabras)
+                  if (w.esPrioritaria) ChildRepetitionProfile.clave(w.en),
+        };
+        expect(elegidas, isNotEmpty, reason: curso.id);
+        var profile = ChildRepetitionProfile(elegidas: elegidas);
         final masteryExposuresPrio = <String, int>{};
         final masteryExposuresFrec = <String, int>{};
         final allWords = <String, TprWord>{
           for (final m in curso.meses)
             for (final s in m.semanas)
-              for (final w in s.palabras) w.id: w,
+              for (final w in s.palabras)
+                w.id: TprImportanceRepetitionEngine.paraFamilia(w, profile),
         };
 
         var maxDuration = 0;
@@ -379,7 +392,7 @@ void main() {
             endDueReviews = plan.totalDueReviewsCount;
           }
 
-          // Ninguna complementaria entra como palabra nueva
+          // Fuera de la escena, solo entran como nuevas las que se repiten
           for (final nw in plan.newWords) {
             expect(nw.word.esComplementaria, isFalse);
           }
@@ -397,8 +410,8 @@ void main() {
             profile: profile,
             needsHelpByWordId: helpMap,
           );
+          expect(nextProfile.elegidas, elegidas);
 
-          // Capturar el momento exacto en que cada palabra pasa a mastered
           for (final entry in plan.allEntries) {
             final wid = entry.word.id;
             final prevStage = profile.progressFor(wid).masteryStage;
@@ -411,21 +424,15 @@ void main() {
                   nowState.exposureCount,
                   inInclusiveRange(30, 40),
                   reason:
-                      '${curso.id} prioritaria $wid dominada con ${nowState.exposureCount} exp',
+                      '${curso.id} elegida $wid dominada con ${nowState.exposureCount} exp',
                 );
                 expect(nowState.sessionsSeen, greaterThanOrEqualTo(8));
                 masteryExposuresPrio[wid] = nowState.exposureCount;
               } else if (w.esFrecuente) {
-                expect(
-                  nowState.exposureCount,
-                  inInclusiveRange(20, 29),
-                  reason:
-                      '${curso.id} frecuente $wid dominada con ${nowState.exposureCount} exp',
-                );
-                expect(nowState.sessionsSeen, greaterThanOrEqualTo(6));
                 masteryExposuresFrec[wid] = nowState.exposureCount;
               } else {
-                fail('Complementaria $wid no puede pasar a mastered');
+                fail(
+                    '$wid no elegida por la familia no puede pasar a mastered');
               }
             }
           }
@@ -433,39 +440,14 @@ void main() {
           profile = nextProfile;
         }
 
-        // O-20261217-7, decisión de Frank (17/12/2026): en 2-3 las palabras clave
-        // de mayo y junio no caben en 200 sesiones de cinco minutos; se terminan
-        // de dominar en el repaso de septiembre de 3-4 (escenas_curso_3_4). Aquí
-        // se exige el dominio de las que empiezan de septiembre a abril.
-        final mesDe = <String, int>{
-          for (final m in curso.meses)
-            for (final s in m.semanas)
-              for (final w in s.palabras) w.id: m.mesCalendario,
-        };
-        bool tardia(TprWord w) =>
-            curso.id == 'curso_2_3' && (mesDe[w.id] == 5 || mesDe[w.id] == 6);
-        masteryExposuresPrio.removeWhere((id, _) => tardia(allWords[id]!));
-        final totalPrio =
-            allWords.values.where((w) => w.esPrioritaria && !tardia(w)).length;
-        // Misma decisión de Frank: en 2-3 los cinco minutos van a las 160
-        // palabras del currículo; las frecuentes antiguas se repasan en las
-        // escenas de septiembre de 3-4 (lo comprueba tools/check_curriculo.py).
-        final totalFrec = curso.id == 'curso_2_3'
-            ? masteryExposuresFrec.length
-            : allWords.values.where((w) => w.esFrecuente).length;
-
-        // Todas las prioritarias y frecuentes asignadas al curso deben dominarse en 200 sesiones
+        // Todas las palabras que eligió la familia se dominan en el curso
+        final totalPrio = allWords.values.where((w) => w.esPrioritaria).length;
+        final totalFrec = allWords.values.where((w) => w.esFrecuente).length;
         expect(masteryExposuresPrio.length, totalPrio,
             reason:
-                '${curso.id}: faltan prioritarias por dominar en 200 sesiones');
-        expect(masteryExposuresFrec.length, totalFrec,
-            reason:
-                '${curso.id}: faltan frecuentes por dominar en 200 sesiones');
-        // La cola de repasos vencidos está acotada y no crece sin parar. En 2-3,
-        // por la decisión de Frank (O-20261217-7), lo que queda al acabar el
-        // curso pasa al repaso de septiembre de 3-4 y no se mide aquí.
-        expect(
-            curso.id == 'curso_2_3' ? 0 : endDueReviews, lessThanOrEqualTo(12),
+                '${curso.id}: faltan palabras elegidas por la familia por dominar');
+        // La cola de repasos vencidos está acotada y no crece sin parar
+        expect(endDueReviews, lessThanOrEqualTo(12),
             reason:
                 '${curso.id}: cola de repasos vencidos sin acotar ($endDueReviews)');
 
@@ -479,7 +461,7 @@ void main() {
         // ignore: avoid_print
         print(
           'SIM200 ${curso.id} | '
-          'prioritarias=${masteryExposuresPrio.length}/$totalPrio (${stats(masteryExposuresPrio.values)}) | '
+          'elegidas=${masteryExposuresPrio.length}/$totalPrio (${stats(masteryExposuresPrio.values)}) | '
           'frecuentes=${masteryExposuresFrec.length}/$totalFrec (${stats(masteryExposuresFrec.values)}) | '
           'max_due=$maxDueReviews (fin=$endDueReviews) | max_dur=${maxDuration}s',
         );

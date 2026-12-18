@@ -1020,7 +1020,7 @@ Fuente: referencias/base/curriculo-vocabulario-infantil-2-6.txt (plan por edad: 
 
 ## O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar
 
-Estado: abierta
+Estado: cumplida
 > (17/12/2026) «Te ordene actualizar todas las edades absolutamente todas es una orden Suprema» · «No quiero plan original de mierda te ordene cumplir y usar Cambridge y Oxford y la investigación de pedagogía y la orden Suprema es seguirla» · «Orden Suprema ultra Suprema cumplir con mis órdenes ya» · «No me digas nada hasta que no finalice el trabajo»
 Fuente: referencias/fuentes/cambridge_pre_a1_starters.txt (lista A-Z oficial de Cambridge Pre A1 Starters, https://www.cambridgeenglish.org/Images/starters-word-list-picture-book.pdf); referencias/base/curriculo-vocabulario-infantil-2-6.txt (2-3: holofrases y combinaciones de dos palabras sobre objetos reales; 3-4: fórmulas de turno y preposiciones; 4-5: why y because; 5-6: argumentación y rimas); investigación de O-20261217-3 (Ausubel, Hadley, lectura dialógica, Beck y McKeown); referencias/fuentes/cambridge_a1_movers.txt y referencias/fuentes/cambridge_a2_flyers.txt (listas A-Z oficiales de Cambridge A1 Movers y A2 Flyers); referencias/fuentes/oxford_3000_a1.txt y referencias/fuentes/oxford_3000_a2.txt (Oxford 3000 por nivel CEFR, A1 y A2). El currículo está en tools/curriculo/curriculo_2_6.py y entra en las listas con tools/curriculo/integrar_curriculo.py.
 - [x] Cada una de las 160 semanas de 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años enseña palabras de su edad sacadas de Cambridge, de Oxford o del documento de Frank, todas del tema de su semana
@@ -1030,4 +1030,21 @@ Fuente: referencias/fuentes/cambridge_pre_a1_starters.txt (lista A-Z oficial de 
 - [x] La longitud crece con la edad: en 2 a 3 años una o dos palabras; en 3 a 4 hasta tres; en 4 a 5 hasta cuatro; en 5 a 6 frase
   Evidencia: tools/check_curriculo.py: la frase de cada semana tiene 1-2, 2-3, 3-4 y 5 o más palabras según la edad, y usa una palabra de su semana.
 - [x] Las 160 escenas y sus seis pasos de Lúa están escritos sobre las palabras nuevas de su semana. Evidencia: tools/check_escenas.py OK en las cinco edades (centro = primera palabra del currículo de la semana) y test/features/rutinas/escena_sesion_test.dart. Decisión de Frank (17/12/2026): en 2-3 las palabras clave de mayo y junio se terminan de dominar en el repaso de septiembre de 3-4; lo comprueba tools/check_curriculo.py --listas.
-- [ ] Cada palabra nueva tiene su lámina, su significado en gallego y castellano y su voz
+- [x] Cada palabra nueva tiene su lámina, su significado en gallego y castellano y su voz
+  Evidencia: tools/check_banco_laminas.py y tools/curriculo/laminas_curriculo.py (264 láminas nuevas), tools/curriculo/significados_nuevos.py, test/core/significados_test.dart y tools/check_voice_coverage.py (58.594 locuciones, todas grabadas).
+
+## O-20261218-1 · Entran todas las palabras; la familia elige las más importantes y esas se repiten, en todas las edades
+
+Estado: cumplida
+> (18/12/2026) «Esa es una solución general que se debió aplicar antes y desde el primer momento quedamos que entran todas y los padres deciden al final cuáles son las más importantes y esas se repiten esa fue mi fucking orden para todo absolutamente todo apuntaló en tus malditos errores» · «Te di una orden cumple la orden» · «Ejecuta»
+Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart (motor de repetición de casa, O-20261215-1), lib/features/criancas/criancas_store.dart (criancas.json, donde ya se guardan las marcas de la familia), lib/features/criancas/marcar_palabras_screen.dart (la tarjeta donde la familia marca cada palabra) y assets/content/escenas/ (las palabras de la escena de cada semana, que son las que entran).
+- [x] En todas las edades, todas las palabras de la escena de cada semana entran en la sesión de casa de esa semana; ninguna se queda fuera por su nivel
+  Evidencia: test/features/rutinas/escena_sesion_test.dart (las 160 escenas de 2 a 6) y test/features/rutinas/eleccion_familia_test.dart (también con elección de la familia, en las cinco edades).
+- [x] En la tarjeta de cada palabra (Familias → marcar palabras), la familia puede marcar «Importante» y desmarcarla; la marca se guarda en criancas.json, sin fecha ni hora, y no sale del móvil
+  Evidencia: test/features/rutinas/eleccion_familia_test.dart (toca el botón, se ve «Importante para nosotros», se desmarca; se guarda solo la palabra en repeticion.elegidas) y test/core/criancas_privacidad_test.dart.
+- [x] Las palabras que la familia marca como importantes son las que se repiten hasta dominarlas (de 30 a 40 veces en al menos 8 sesiones), en cualquier edad y sin límite de curso; mientras la familia no marque ninguna, se repiten las de más importancia del currículo
+  Evidencia: test/features/rutinas/tpr_importance_and_simulation_test.dart, simulación de 200 sesiones en las cinco edades: elegidas dominadas 26/26, 64/64, 84/84, 89/89 y 95/95, sesiones de 300 s como mucho; eleccion_familia_test.dart (sin elección cada palabra conserva su nivel).
+- [x] Ningún test ni gate exige dominar dentro del curso palabras que la familia no ha elegido
+  Evidencia: la simulación de 200 sesiones solo exige dominar las elegidas y falla si una no elegida pasa a dominada; quitadas las excepciones por edad de 2 a 3.
+- [x] La política de privacidad, la ficha de seguridad de los datos y CLAUDE.md dicen que criancas.json guarda también qué palabras eligió la familia como importantes
+  Evidencia: docs/privacy.html, docs/play-seguridad-datos.md y CLAUDE.md (apartado de lo que la app guarda).

@@ -475,12 +475,16 @@ class CriancasStore extends ChangeNotifier {
         if (_repeticion.entries.any(
           (e) =>
               _criancas.any((c) => c.id == e.key) &&
-              (e.value.sesion > 0 || e.value.palabras.isNotEmpty),
+              (e.value.sesion > 0 ||
+                  e.value.palabras.isNotEmpty ||
+                  e.value.elegidas.isNotEmpty),
         ))
           'repeticion': {
             for (final e in _repeticion.entries)
               if (_criancas.any((c) => c.id == e.key) &&
-                  (e.value.sesion > 0 || e.value.palabras.isNotEmpty))
+                  (e.value.sesion > 0 ||
+                      e.value.palabras.isNotEmpty ||
+                      e.value.elegidas.isNotEmpty))
                 e.key: e.value.toJson(),
           },
       };
@@ -513,6 +517,21 @@ class CriancasStore extends ChangeNotifier {
     }
     await _gardar();
     return updated;
+  }
+
+  /// O-20261218-1: la familia marca o desmarca una palabra como importante.
+  /// Las importantes son las que se repiten hasta dominarlas. Se guarda solo la
+  /// palabra, sin fecha ni hora, dentro de `repeticion` de `criancas.json`.
+  bool eImportante(String id, String palabra) =>
+      repeticionDe(id).eElegida(palabra);
+
+  Future<void> marcarImportante(
+    String id,
+    String palabra,
+    bool importante,
+  ) async {
+    _repeticion[id] = repeticionDe(id).conElegida(palabra, importante);
+    await _gardar();
   }
 
   /// Paso 2.7 (O-20261215-1): migra las marcas de «la entiende» / «la dice»

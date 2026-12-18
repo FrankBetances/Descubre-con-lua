@@ -321,6 +321,73 @@ class TarxetaMarcarPalabra extends StatelessWidget {
               boton(Observacion.di, isGl ? 'Dío' : 'La dice'),
             ],
           ),
+          const SizedBox(height: 8),
+          // O-20261218-1: la familia elige las palabras más importantes; esas
+          // son las que se repiten hasta dominarlas.
+          Builder(builder: (context) {
+            final importante = store.eImportante(crianzaId, peza.en);
+            final texto = importante
+                ? (isGl ? 'Importante para nós' : 'Importante para nosotros')
+                : (isGl ? 'Marcar como importante' : 'Marcar como importante');
+            return Semantics(
+              button: true,
+              toggled: importante,
+              label: '${peza.en}: $texto',
+              child: Material(
+                key: ValueKey('${prefixoBoton}_${peza.en}_importante'),
+                color:
+                    importante ? acento.withValues(alpha: 0.12) : Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(12),
+                  side: BorderSide(
+                    color: importante ? acento : AppTheme.border,
+                    width: importante ? 1.8 : 1,
+                  ),
+                ),
+                child: InkWell(
+                  borderRadius: BorderRadius.circular(12),
+                  onTap: () => store.marcarImportante(
+                    crianzaId,
+                    peza.en,
+                    !importante,
+                  ),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minHeight: 48),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 10,
+                      ),
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Icon(
+                            importante
+                                ? Icons.star_rounded
+                                : Icons.star_outline_rounded,
+                            color: importante ? acento : AppTheme.textSecondary,
+                            size: 22,
+                          ),
+                          const SizedBox(width: 8),
+                          Flexible(
+                            child: Text(
+                              texto,
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(
+                                fontSize: 13.5,
+                                fontWeight: FontWeight.w800,
+                                color: AppTheme.textPrimary,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            );
+          }),
         ],
       ),
     );
