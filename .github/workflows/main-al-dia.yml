@@ -1,0 +1,35 @@
+name: Vigilar que el trabajo llegue a main
+
+# F-20261218-2: Frank pasó 48 horas pidiendo que los cambios llegaran a main y a
+# TestFlight mientras vivían en una rama claude/*. Por calendario, como
+# legal-urls.yml, porque ese fallo es mudo: la rama puede estar en verde y main
+# quedarse viejo. Un run rojo aquí le llega a Frank sin que nadie lo cuente.
+
+on:
+  schedule:
+    # Cada seis horas. `schedule` solo dispara con el fichero ya en main.
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: main-al-dia
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10  # F-20261202-1: ningún job sin techo.
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ninguna rama claude/* activa más de 24 horas fuera de main
+        run: python3 tools/check_main_al_dia.py
