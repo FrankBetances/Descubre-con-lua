@@ -105,6 +105,9 @@ def nombra(k: str, en: str) -> bool:
         formas |= {k[:-1] + "ies", k[:-1] + "ied"}
     if k.endswith("e"):
         formas |= {k[:-1] + "ing"}
+    # dig, digging; swim, swimming: consonante doblada tras vocal breve.
+    if re.fullmatch(r"[^aeiou ]*[aeiou][bdgmnprt]", k):
+        formas |= {k + k[-1] + "ing", k + k[-1] + "ed"}
     formas |= set(IRREGULARES.get(k, []))
     return any(f" {f} " in texto for f in formas)
 
@@ -303,6 +306,50 @@ def _toca_forma(en: str) -> str:
     return f"the {x}" if cat == "noun" or x in NOMINAL else x
 
 
+def asociar(esc: dict, palabra) -> dict:
+    """Tarea 6: sustantivo con verbo y con adjetivo, con su frase
+    (tools/escenas/asociar.py). Cada asociación es una conexión y una
+    pregunta de tocar la palabra que se asocia."""
+    from escenas.asociar import asociaciones
+    lista = asociaciones().get(esc["_id"], [])
+    if not lista:
+        return esc
+    esc = dict(esc)
+    conex = list(esc["conexiones"])
+    cadena = list(esc["cadena"])
+    # Las asociaciones que no caben en los 13 de la sesión (guardando sitio
+    # para las palabras que aún no salen en ninguna pregunta) van juntas en la
+    # última pregunta de asociación, que nombra todas sus palabras.
+    propias = [esc["centro"], *[x for x in esc["satelites"] if x != esc["centro"]]]
+    dichas = {x for t in cadena for x in ([t[1]] if t[1] else []) + list(t[2]) if nombra(x, t[3])}
+    sin = sum(1 for x in propias if x not in dichas and palabra(x)["lamina"]
+              and x not in {it[0] for it in lista} | {it[2] for it in lista})
+    libres = max(1, MAX_CADENA - len(cadena) - sin)
+    for i, (n, tipo, w, frase) in enumerate(lista):
+        for k in (n, w):
+            if not palabra(k)["lamina"]:
+                raise SystemExit(f"{esc['_id']}: {k} no tiene lámina (tools/escenas/asociar.py)")
+            if not nombra(k, frase):
+                raise SystemExit(f"{esc['_id']}: la frase «{frase}» no nombra {k}")
+        if not any({c.split(">")[0], c.split(">")[2]} == {n, w} for c in conex):
+            conex.append(f"{n}>{tipo}>{w}")
+        wn, ww = palabra(n), palabra(w)
+        en = f"{frase} Touch {_toca_forma(ww['en'])}."
+        es = (f"{wn['significado']['es'].capitalize()}: {ww['significado']['es'].lower()}. "
+              f"Toca: {ww['significado']['es'].lower()}.")
+        gl = (f"{wn['significado']['gl'].capitalize()}: {ww['significado']['gl'].lower()}. "
+              f"Toca: {ww['significado']['gl'].lower()}.")
+        if i >= libres:
+            t = cadena.pop()
+            cadena.append(("toca", w, [*t[2], t[1], n], f"{t[3].rsplit(' Touch ', 1)[0]} {en}",
+                           f"{t[4].rsplit(' Toca:', 1)[0]} {es}", f"{t[5].rsplit(' Toca:', 1)[0]} {gl}"))
+        else:
+            cadena.append(("toca", w, [n], en, es, gl))
+    esc["conexiones"] = conex
+    esc["cadena"] = cadena
+    return esc
+
+
 def reforzar(esc: dict, palabra) -> dict:
     """Tarea 5 (conexiones significativas obligatorias, más preguntas y más
     repeticiones): cada palabra de la escena queda unida al menos a otra, y
@@ -366,6 +413,7 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             # Sin repaso de su edad: vuelve el centro de la semana anterior.
             esc = dict(esc, repasa=[out[-1]["centro"]])
         esc = completar(esc, curso, entradas, palabra, [o["centro"] for o in out])
+        esc = asociar(dict(esc, _id=f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}"), palabra)
         esc = reforzar(esc, palabra)
         propias = [esc["centro"], *[s for s in esc["satelites"] if s != esc["centro"]]]
         cadena = []

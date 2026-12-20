@@ -48,6 +48,16 @@
      "a": "hands"
     },
     {
+     "de": "baby",
+     "tipo": "accion",
+     "a": "smile"
+    },
+    {
+     "de": "baby",
+     "tipo": "sensacion",
+     "a": "cheerful"
+    },
+    {
      "de": "hello",
      "tipo": "con",
      "a": "kiss"
@@ -155,34 +165,34 @@
     },
     {
      "tipo": "toca",
-     "en": "Baby and hello go together. Touch the baby.",
-     "es": "Bebé y hola van juntos. Toca: bebé.",
-     "gl": "Bebé e ola van xuntos. Toca: bebé.",
+     "en": "The baby can smile. Touch smile.",
+     "es": "Bebé: sonreír. Toca: sonreír.",
+     "gl": "Bebé: sorrir. Toca: sorrir.",
      "palabras": [
-      "baby",
-      "hello"
-     ],
-     "respuesta": "baby",
-     "opciones": [
       "smile",
-      "hands",
       "baby"
+     ],
+     "respuesta": "smile",
+     "opciones": [
+      "baby",
+      "hands",
+      "smile"
      ]
     },
     {
      "tipo": "toca",
-     "en": "Smile and hello go together. Touch smile.",
-     "es": "Sonreír y hola van juntos. Toca: sonreír.",
-     "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
+     "en": "A cheerful baby. Touch cheerful.",
+     "es": "Bebé: alegre. Toca: alegre.",
+     "gl": "Bebé: alegre. Toca: alegre.",
      "palabras": [
-      "smile",
-      "hello"
+      "cheerful",
+      "baby"
      ],
-     "respuesta": "smile",
+     "respuesta": "cheerful",
      "opciones": [
-      "kiss",
       "smile",
-      "hands"
+      "cheerful",
+      "baby"
      ]
     },
     {
@@ -211,6 +221,16 @@
      "significado": {
       "gl": "Bebé",
       "es": "Bebé"
+     }
+    },
+    "cheerful": {
+     "clave": "cheerful",
+     "id": "0_2.setembro.s1.cheerful",
+     "en": "Cheerful",
+     "lamina": "pal_cheerful",
+     "significado": {
+      "gl": "Alegre",
+      "es": "Alegre"
      }
     },
     "hands": {
@@ -409,21 +429,21 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Ola, pequeno!» · máis): \"Smile and hello go together. Touch smile.\", ao sentar á mesa.",
-       "es": "En la comida (escena «¡Hola, pequeño!» · más): \"Smile and hello go together. Touch smile.\", al sentar a la mesa.",
-       "en": "Smile and hello go together. Touch smile.",
+       "gl": "Na comida (escena «Ola, pequeno!» · máis): \"A cheerful baby. Touch cheerful.\", ao sentar á mesa.",
+       "es": "En la comida (escena «¡Hola, pequeño!» · más): \"A cheerful baby. Touch cheerful.\", al sentar a la mesa.",
+       "en": "A cheerful baby. Touch cheerful.",
        "xesto": {
-        "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
-        "es": "Sonreír y hola van juntos. Toca: sonreír."
+        "gl": "Bebé: alegre. Toca: alegre.",
+        "es": "Bebé: alegre. Toca: alegre."
        }
       },
       "coche": {
-       "gl": "No coche (escena «Ola, pequeno!» · máis): \"Baby and hello go together. Touch the baby.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «¡Hola, pequeño!» · más): \"Baby and hello go together. Touch the baby.\", mirando por la ventana en la silla.",
-       "en": "Baby and hello go together. Touch the baby.",
+       "gl": "No coche (escena «Ola, pequeno!» · máis): \"The baby can smile. Touch smile.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «¡Hola, pequeño!» · más): \"The baby can smile. Touch smile.\", mirando por la ventana en la silla.",
+       "en": "The baby can smile. Touch smile.",
        "xesto": {
-        "gl": "Bebé e ola van xuntos. Toca: bebé.",
-        "es": "Bebé y hola van juntos. Toca: bebé."
+        "gl": "Bebé: sorrir. Toca: sorrir.",
+        "es": "Bebé: sonreír. Toca: sonreír."
        }
       },
       "vestirse": {
@@ -576,6 +596,11 @@
      "de": "daddy",
      "tipo": "tipo",
      "a": "mummy"
+    },
+    {
+     "de": "baby",
+     "tipo": "sensacion",
+     "a": "glad"
     }
    ],
    "repasa": [
@@ -688,18 +713,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Baby and milk go together. Touch the baby.",
-     "es": "Bebé y leche van juntos. Toca: bebé.",
-     "gl": "Bebé e leite van xuntos. Toca: bebé.",
+     "en": "The baby is glad. Touch glad.",
+     "es": "Bebé: contento. Toca: contento.",
+     "gl": "Bebé: contento. Toca: contento.",
      "palabras": [
-      "baby",
-      "milk"
-     ],
-     "respuesta": "baby",
-     "opciones": [
-      "mummy",
-      "daddy",
+      "glad",
       "baby"
+     ],
+     "respuesta": "glad",
+     "opciones": [
+      "hello",
+      "mummy",
+      "glad"
      ]
     },
     {
@@ -770,6 +795,16 @@
      "significado": {
       "gl": "Papá",
       "es": "Papá"
+     }
+    },
+    "glad": {
+     "clave": "glad",
+     "id": "0_2.setembro.s2.glad",
+     "en": "Glad",
+     "lamina": "pal_glad",
+     "significado": {
+      "gl": "Contento",
+      "es": "Contento"
      }
     },
     "hello": {
@@ -992,12 +1027,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «A miña xente» · máis): \"Baby and milk go together. Touch the baby.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Mi gente» · más): \"Baby and milk go together. Touch the baby.\", mientras ponemos la ropa.",
-       "en": "Baby and milk go together. Touch the baby.",
+       "gl": "Ao vestirse (escena «A miña xente» · máis): \"The baby is glad. Touch glad.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Mi gente» · más): \"The baby is glad. Touch glad.\", mientras ponemos la ropa.",
+       "en": "The baby is glad. Touch glad.",
        "xesto": {
-        "gl": "Bebé e leite van xuntos. Toca: bebé.",
-        "es": "Bebé y leche van juntos. Toca: bebé."
+        "gl": "Bebé: contento. Toca: contento.",
+        "es": "Bebé: contento. Toca: contento."
        }
       },
       "durmir": {
@@ -1143,8 +1178,8 @@
      "a": "smile"
     },
     {
-     "de": "smile",
-     "tipo": "con",
+     "de": "face",
+     "tipo": "sensacion",
      "a": "happy"
     }
    ],
@@ -1257,18 +1292,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Face and smile go together. Touch the face.",
-     "es": "Cara y sonreír van juntos. Toca: cara.",
-     "gl": "Cara e sorrir van xuntos. Toca: cara.",
+     "en": "A happy face. Touch happy.",
+     "es": "Cara: contento, contenta. Toca: contento, contenta.",
+     "gl": "Cara: contento, contenta. Toca: contento, contenta.",
      "palabras": [
-      "face",
-      "smile"
+      "happy",
+      "face"
      ],
-     "respuesta": "face",
+     "respuesta": "happy",
      "opciones": [
       "smile",
-      "mouth",
-      "face"
+      "face",
+      "happy"
      ]
     },
     {
@@ -1300,22 +1335,6 @@
      "opciones": [
       "eyes",
       "mouth",
-      "happy"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Happy and smile go together. Touch happy.",
-     "es": "Contento, contenta y sonreír van juntos. Toca: contento, contenta.",
-     "gl": "Contento, contenta e sorrir van xuntos. Toca: contento, contenta.",
-     "palabras": [
-      "happy",
-      "smile"
-     ],
-     "respuesta": "happy",
-     "opciones": [
-      "eyes",
-      "tickle",
       "happy"
      ]
     }
@@ -1503,9 +1522,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Os primeiros sorrisos», para quen xa as di: une as de hoxe coas que volven (Mummy e Baby). Pregúntalle: «Happy and smile go together. Touch happy.»",
-     "es": "Escena «Las primeras sonrisas», para quien ya las dice: une las de hoy con las que vuelven (Mummy y Baby). Pregúntale: «Happy and smile go together. Touch happy.»",
-     "en": "Happy and smile go together. Touch happy.",
+     "gl": "Escena «Os primeiros sorrisos», para quen xa as di: une as de hoxe coas que volven (Mummy e Baby). Pregúntalle: «Eyes and face go together. Touch the eyes.»",
+     "es": "Escena «Las primeras sonrisas», para quien ya las dice: une las de hoy con las que vuelven (Mummy y Baby). Pregúntale: «Eyes and face go together. Touch the eyes.»",
+     "en": "Eyes and face go together. Touch the eyes.",
      "pezas": [
       {
        "en": "Mummy",
@@ -1534,57 +1553,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Os primeiros sorrisos» · máis): \"Happy and smile go together. Touch happy.\", mentres botas a auga.",
-       "es": "En el baño (escena «Las primeras sonrisas» · más): \"Happy and smile go together. Touch happy.\", mientras echas el agua.",
-       "en": "Happy and smile go together. Touch happy.",
-       "xesto": {
-        "gl": "Contento, contenta e sorrir van xuntos. Toca: contento, contenta.",
-        "es": "Contento, contenta y sonreír van juntos. Toca: contento, contenta."
-       }
-      },
-      "comida": {
-       "gl": "Na comida (escena «Os primeiros sorrisos» · máis): \"Eyes and face go together. Touch the eyes.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Las primeras sonrisas» · más): \"Eyes and face go together. Touch the eyes.\", al sentar a la mesa.",
+       "gl": "No baño (escena «Os primeiros sorrisos» · máis): \"Eyes and face go together. Touch the eyes.\", mentres botas a auga.",
+       "es": "En el baño (escena «Las primeras sonrisas» · más): \"Eyes and face go together. Touch the eyes.\", mientras echas el agua.",
        "en": "Eyes and face go together. Touch the eyes.",
        "xesto": {
         "gl": "Ollos e cara van xuntos. Toca: ollos.",
         "es": "Ojos y cara van juntos. Toca: ojos."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Os primeiros sorrisos» · máis): \"Mouth and face go together. Touch the mouth.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Las primeras sonrisas» · más): \"Mouth and face go together. Touch the mouth.\", mirando por la ventana en la silla.",
+      "comida": {
+       "gl": "Na comida (escena «Os primeiros sorrisos» · máis): \"Mouth and face go together. Touch the mouth.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Las primeras sonrisas» · más): \"Mouth and face go together. Touch the mouth.\", al sentar a la mesa.",
        "en": "Mouth and face go together. Touch the mouth.",
        "xesto": {
         "gl": "Boca e cara van xuntos. Toca: boca.",
         "es": "Boca y cara van juntos. Toca: boca."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Os primeiros sorrisos» · máis): \"Face and smile go together. Touch the face.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Las primeras sonrisas» · más): \"Face and smile go together. Touch the face.\", mientras ponemos la ropa.",
-       "en": "Face and smile go together. Touch the face.",
+      "coche": {
+       "gl": "No coche (escena «Os primeiros sorrisos» · máis): \"A happy face. Touch happy.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Las primeras sonrisas» · más): \"A happy face. Touch happy.\", mirando por la ventana en la silla.",
+       "en": "A happy face. Touch happy.",
        "xesto": {
-        "gl": "Cara e sorrir van xuntos. Toca: cara.",
-        "es": "Cara y sonreír van juntos. Toca: cara."
+        "gl": "Cara: contento, contenta. Toca: contento, contenta.",
+        "es": "Cara: contento, contenta. Toca: contento, contenta."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Os primeiros sorrisos» · máis): \"Tickle the tummy. Touch tickle.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Las primeras sonrisas» · más): \"Tickle the tummy. Touch tickle.\", con voz suave antes del cuento.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Os primeiros sorrisos» · máis): \"Tickle the tummy. Touch tickle.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Las primeras sonrisas» · más): \"Tickle the tummy. Touch tickle.\", mientras ponemos la ropa.",
        "en": "Tickle the tummy. Touch tickle.",
        "xesto": {
         "gl": "Cóxegas na barriga. Toca cóxegas.",
         "es": "Cosquillas en la barriga. Toca cosquillas."
        }
       },
-      "parque": {
-       "gl": "No parque (escena «Os primeiros sorrisos» · máis): \"A happy baby. Touch happy.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Las primeras sonrisas» · más): \"A happy baby. Touch happy.\", al aire libre con su gesto.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Os primeiros sorrisos» · máis): \"A happy baby. Touch happy.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Las primeras sonrisas» · más): \"A happy baby. Touch happy.\", con voz suave antes del cuento.",
        "en": "A happy baby. Touch happy.",
        "xesto": {
         "gl": "Un bebé contento. Toca contento.",
         "es": "Un bebé contento. Toca contento."
+       }
+      },
+      "parque": {
+       "gl": "No parque (escena «Os primeiros sorrisos» · máis): \"Tickle, tickle! A big smile.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Las primeras sonrisas» · más): \"Tickle, tickle! A big smile.\", al aire libre con su gesto.",
+       "en": "Tickle, tickle! A big smile.",
+       "xesto": {
+        "gl": "Cóxegas, cóxegas! Un gran sorriso.",
+        "es": "¡Cosquillas, cosquillas! Una gran sonrisa."
        }
       }
      }
@@ -2265,6 +2284,16 @@
      "de": "tummy",
      "tipo": "tipo",
      "a": "nose"
+    },
+    {
+     "de": "mouth",
+     "tipo": "accion",
+     "a": "yawn"
+    },
+    {
+     "de": "nose",
+     "tipo": "color",
+     "a": "rosy"
     }
    ],
    "repasa": [
@@ -2375,6 +2404,38 @@
     },
     {
      "tipo": "toca",
+     "en": "The mouth can yawn. Touch yawn.",
+     "es": "Boca: bostezar. Toca: bostezar.",
+     "gl": "Boca: bocexar. Toca: bocexar.",
+     "palabras": [
+      "yawn",
+      "mouth"
+     ],
+     "respuesta": "yawn",
+     "opciones": [
+      "water",
+      "nose",
+      "yawn"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A rosy nose. Touch rosy.",
+     "es": "Nariz: sonrosado. Toca: sonrosado.",
+     "gl": "Nariz: rosado. Toca: rosado.",
+     "palabras": [
+      "rosy",
+      "nose"
+     ],
+     "respuesta": "rosy",
+     "opciones": [
+      "eyes",
+      "rosy",
+      "nose"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Eyes and nose go together. Touch the eyes.",
      "es": "Ojos y nariz van juntos. Toca: ojos.",
      "gl": "Ollos e nariz van xuntos. Toca: ollos.",
@@ -2384,9 +2445,9 @@
      ],
      "respuesta": "eyes",
      "opciones": [
-      "nose",
-      "ears",
-      "eyes"
+      "eyes",
+      "mouth",
+      "hair"
      ]
     },
     {
@@ -2400,25 +2461,9 @@
      ],
      "respuesta": "ears",
      "opciones": [
-      "mouth",
-      "ears",
-      "eyes"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Mouth and ears go together. Touch the mouth.",
-     "es": "Boca y orejas van juntos. Toca: boca.",
-     "gl": "Boca e orellas van xuntos. Toca: boca.",
-     "palabras": [
-      "mouth",
+      "hair",
+      "tummy",
       "ears"
-     ],
-     "respuesta": "mouth",
-     "opciones": [
-      "mouth",
-      "ears",
-      "hair"
      ]
     },
     {
@@ -2432,9 +2477,9 @@
      ],
      "respuesta": "hair",
      "opciones": [
-      "mouth",
-      "tummy",
-      "hair"
+      "drip",
+      "hair",
+      "tummy"
      ]
     },
     {
@@ -2448,9 +2493,9 @@
      ],
      "respuesta": "tummy",
      "opciones": [
-      "drip",
       "tummy",
-      "hair"
+      "drip",
+      "water"
      ]
     }
    ],
@@ -2515,6 +2560,16 @@
       "es": "Nariz"
      }
     },
+    "rosy": {
+     "clave": "rosy",
+     "id": "0_2.outubro.s1.rosy",
+     "en": "Rosy",
+     "lamina": "pal_rosy",
+     "significado": {
+      "gl": "Rosado",
+      "es": "Sonrosado"
+     }
+    },
     "tummy": {
      "clave": "tummy",
      "id": "3_4.outubro.s2.tummy",
@@ -2533,6 +2588,16 @@
      "significado": {
       "gl": "Auga",
       "es": "Agua"
+     }
+    },
+    "yawn": {
+     "clave": "yawn",
+     "id": "3_4.decembro.s3.yawn",
+     "en": "Yawn",
+     "lamina": "pal_yawn",
+     "significado": {
+      "gl": "Bocexar",
+      "es": "Bostezar"
      }
     }
    },
@@ -2686,39 +2751,39 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Onde está o nariz?» · máis): \"Mouth and ears go together. Touch the mouth.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «¿Dónde está la nariz?» · más): \"Mouth and ears go together. Touch the mouth.\", mirando por la ventana en la silla.",
-       "en": "Mouth and ears go together. Touch the mouth.",
-       "xesto": {
-        "gl": "Boca e orellas van xuntos. Toca: boca.",
-        "es": "Boca y orejas van juntos. Toca: boca."
-       }
-      },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Onde está o nariz?» · máis): \"Ears and mouth go together. Touch the ears.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¿Dónde está la nariz?» · más): \"Ears and mouth go together. Touch the ears.\", mientras ponemos la ropa.",
+       "gl": "No coche (escena «Onde está o nariz?» · máis): \"Ears and mouth go together. Touch the ears.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «¿Dónde está la nariz?» · más): \"Ears and mouth go together. Touch the ears.\", mirando por la ventana en la silla.",
        "en": "Ears and mouth go together. Touch the ears.",
        "xesto": {
         "gl": "Orellas e boca van xuntos. Toca: orellas.",
         "es": "Orejas y boca van juntos. Toca: orejas."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Onde está o nariz?» · máis): \"Eyes and nose go together. Touch the eyes.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «¿Dónde está la nariz?» · más): \"Eyes and nose go together. Touch the eyes.\", con voz suave antes del cuento.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Onde está o nariz?» · máis): \"Eyes and nose go together. Touch the eyes.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¿Dónde está la nariz?» · más): \"Eyes and nose go together. Touch the eyes.\", mientras ponemos la ropa.",
        "en": "Eyes and nose go together. Touch the eyes.",
        "xesto": {
         "gl": "Ollos e nariz van xuntos. Toca: ollos.",
         "es": "Ojos y nariz van juntos. Toca: ojos."
        }
       },
-      "parque": {
-       "gl": "No parque (escena «Onde está o nariz?» · máis): \"A round tummy. Touch the tummy.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «¿Dónde está la nariz?» · más): \"A round tummy. Touch the tummy.\", al aire libre con su gesto.",
-       "en": "A round tummy. Touch the tummy.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Onde está o nariz?» · máis): \"A rosy nose. Touch rosy.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «¿Dónde está la nariz?» · más): \"A rosy nose. Touch rosy.\", con voz suave antes del cuento.",
+       "en": "A rosy nose. Touch rosy.",
        "xesto": {
-        "gl": "Unha barriga redonda. Toca a barriga.",
-        "es": "Una barriga redonda. Toca la barriga."
+        "gl": "Nariz: rosado. Toca: rosado.",
+        "es": "Nariz: sonrosado. Toca: sonrosado."
+       }
+      },
+      "parque": {
+       "gl": "No parque (escena «Onde está o nariz?» · máis): \"The mouth can yawn. Touch yawn.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «¿Dónde está la nariz?» · más): \"The mouth can yawn. Touch yawn.\", al aire libre con su gesto.",
+       "en": "The mouth can yawn. Touch yawn.",
+       "xesto": {
+        "gl": "Boca: bocexar. Toca: bocexar.",
+        "es": "Boca: bostezar. Toca: bostezar."
        }
       }
      }
@@ -2844,6 +2909,11 @@
      "de": "hug",
      "tipo": "tipo",
      "a": "kiss"
+    },
+    {
+     "de": "teddy",
+     "tipo": "accion",
+     "a": "hug"
     }
    ],
    "repasa": [
@@ -2957,12 +3027,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Hug and kiss go together. Touch hug.",
-     "es": "Abrazar y besar van juntos. Toca: abrazar.",
-     "gl": "Abrazar e bicar van xuntos. Toca: abrazar.",
+     "en": "Hug the teddy. Touch hug.",
+     "es": "Osito de peluche: abrazar. Toca: abrazar.",
+     "gl": "Osiño de peluche: abrazar. Toca: abrazar.",
      "palabras": [
       "hug",
-      "kiss"
+      "teddy"
      ],
      "respuesta": "hug",
      "opciones": [
@@ -3236,12 +3306,12 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Caricias» · máis): \"Hug and kiss go together. Touch hug.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Caricias» · más): \"Hug and kiss go together. Touch hug.\", mirando por la ventana en la silla.",
-       "en": "Hug and kiss go together. Touch hug.",
+       "gl": "No coche (escena «Caricias» · máis): \"Hug the teddy. Touch hug.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Caricias» · más): \"Hug the teddy. Touch hug.\", mirando por la ventana en la silla.",
+       "en": "Hug the teddy. Touch hug.",
        "xesto": {
-        "gl": "Abrazar e bicar van xuntos. Toca: abrazar.",
-        "es": "Abrazar y besar van juntos. Toca: abrazar."
+        "gl": "Osiño de peluche: abrazar. Toca: abrazar.",
+        "es": "Osito de peluche: abrazar. Toca: abrazar."
        }
       },
       "vestirse": {
@@ -3396,6 +3466,11 @@
      "a": "face"
     },
     {
+     "de": "face",
+     "tipo": "sensacion",
+     "a": "wide-eyed"
+    },
+    {
      "de": "mirror",
      "tipo": "con",
      "a": "hello"
@@ -3511,6 +3586,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A wide-eyed face. Touch wide-eyed.",
+     "es": "Cara: con los ojos abiertos. Toca: con los ojos abiertos.",
+     "gl": "Cara: cos ollos abertos. Toca: cos ollos abertos.",
+     "palabras": [
+      "wide-eyed",
+      "face"
+     ],
+     "respuesta": "wide-eyed",
+     "opciones": [
+      "soft",
+      "mirror",
+      "wide-eyed"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Baby and mirror go together. Touch the baby.",
      "es": "Bebé y espejo van juntos. Toca: bebé.",
      "gl": "Bebé e espello van xuntos. Toca: bebé.",
@@ -3520,25 +3611,9 @@
      ],
      "respuesta": "baby",
      "opciones": [
-      "mirror",
-      "face",
-      "baby"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Face and baby go together. Touch the face.",
-     "es": "Cara y bebé van juntos. Toca: cara.",
-     "gl": "Cara e bebé van xuntos. Toca: cara.",
-     "palabras": [
-      "face",
-      "baby"
-     ],
-     "respuesta": "face",
-     "opciones": [
       "smile",
-      "face",
-      "baby"
+      "baby",
+      "face"
      ]
     },
     {
@@ -3669,6 +3744,16 @@
      "significado": {
       "gl": "Suave",
       "es": "Suave"
+     }
+    },
+    "wide-eyed": {
+     "clave": "wide-eyed",
+     "id": "0_2.outubro.s3.wide-eyed",
+     "en": "Wide-eyed",
+     "lamina": "pal_wide_eyed",
+     "significado": {
+      "gl": "Cos ollos abertos",
+      "es": "Con los ojos abiertos"
      }
     }
    },
@@ -3831,21 +3916,21 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Espello, espelliño» · máis): \"Face and baby go together. Touch the face.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Espejo, espejito» · más): \"Face and baby go together. Touch the face.\", mientras ponemos la ropa.",
-       "en": "Face and baby go together. Touch the face.",
-       "xesto": {
-        "gl": "Cara e bebé van xuntos. Toca: cara.",
-        "es": "Cara y bebé van juntos. Toca: cara."
-       }
-      },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Espello, espelliño» · máis): \"Baby and mirror go together. Touch the baby.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Espejo, espejito» · más): \"Baby and mirror go together. Touch the baby.\", con voz suave antes del cuento.",
+       "gl": "Ao vestirse (escena «Espello, espelliño» · máis): \"Baby and mirror go together. Touch the baby.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Espejo, espejito» · más): \"Baby and mirror go together. Touch the baby.\", mientras ponemos la ropa.",
        "en": "Baby and mirror go together. Touch the baby.",
        "xesto": {
         "gl": "Bebé e espello van xuntos. Toca: bebé.",
         "es": "Bebé y espejo van juntos. Toca: bebé."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Espello, espelliño» · máis): \"A wide-eyed face. Touch wide-eyed.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Espejo, espejito» · más): \"A wide-eyed face. Touch wide-eyed.\", con voz suave antes del cuento.",
+       "en": "A wide-eyed face. Touch wide-eyed.",
+       "xesto": {
+        "gl": "Cara: cos ollos abertos. Toca: cos ollos abertos.",
+        "es": "Cara: con los ojos abiertos. Toca: con los ojos abiertos."
        }
       },
       "parque": {
@@ -3982,6 +4067,11 @@
      "a": "hands"
     },
     {
+     "de": "feet",
+     "tipo": "sensacion",
+     "a": "wiggly"
+    },
+    {
      "de": "hands",
      "tipo": "con",
      "a": "tummy"
@@ -4097,18 +4187,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Feet and hands go together. Touch the feet.",
-     "es": "Pies y manos van juntos. Toca: pies.",
-     "gl": "Pés e mans van xuntos. Toca: pés.",
+     "en": "Wiggly feet. Touch wiggly.",
+     "es": "Pies: inquieto. Toca: inquieto.",
+     "gl": "Pés: inquedo. Toca: inquedo.",
      "palabras": [
-      "feet",
-      "hands"
-     ],
-     "respuesta": "feet",
-     "opciones": [
-      "hands",
-      "fingers",
+      "wiggly",
       "feet"
+     ],
+     "respuesta": "wiggly",
+     "opciones": [
+      "drip",
+      "hands",
+      "wiggly"
      ]
     },
     {
@@ -4239,6 +4329,16 @@
      "significado": {
       "gl": "Auga",
       "es": "Agua"
+     }
+    },
+    "wiggly": {
+     "clave": "wiggly",
+     "id": "0_2.outubro.s4.wiggly",
+     "en": "Wiggly",
+     "lamina": "pal_xesto_wiggly",
+     "significado": {
+      "gl": "Inquedo",
+      "es": "Inquieto"
      }
     }
    },
@@ -4401,12 +4501,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «O meu corpo e o teu» · máis): \"Feet and hands go together. Touch the feet.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Mi cuerpo y el tuyo» · más): \"Feet and hands go together. Touch the feet.\", mientras ponemos la ropa.",
-       "en": "Feet and hands go together. Touch the feet.",
+       "gl": "Ao vestirse (escena «O meu corpo e o teu» · máis): \"Wiggly feet. Touch wiggly.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Mi cuerpo y el tuyo» · más): \"Wiggly feet. Touch wiggly.\", mientras ponemos la ropa.",
+       "en": "Wiggly feet. Touch wiggly.",
        "xesto": {
-        "gl": "Pés e mans van xuntos. Toca: pés.",
-        "es": "Pies y manos van juntos. Toca: pies."
+        "gl": "Pés: inquedo. Toca: inquedo.",
+        "es": "Pies: inquieto. Toca: inquieto."
        }
       },
       "durmir": {
@@ -4550,6 +4650,11 @@
      "de": "soft",
      "tipo": "contrario",
      "a": "hard"
+    },
+    {
+     "de": "stone",
+     "tipo": "accion",
+     "a": "scrunch"
     }
    ],
    "repasa": [
@@ -4663,6 +4768,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Scrunch the stone in your hand. Touch scrunch.",
+     "es": "Piedra: estrujar. Toca: estrujar.",
+     "gl": "Pedra: engurrar. Toca: engurrar.",
+     "palabras": [
+      "scrunch",
+      "stone"
+     ],
+     "respuesta": "scrunch",
+     "opciones": [
+      "ball",
+      "chestnut",
+      "scrunch"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Soft and hard go together. Touch soft.",
      "es": "Suave y duro, dura van juntos. Toca: suave.",
      "gl": "Suave e duro, dura van xuntos. Toca: suave.",
@@ -4672,9 +4793,9 @@
      ],
      "respuesta": "soft",
      "opciones": [
-      "chestnut",
-      "basket",
-      "soft"
+      "stone",
+      "soft",
+      "basket"
      ]
     },
     {
@@ -4688,9 +4809,9 @@
      ],
      "respuesta": "hard",
      "opciones": [
-      "stone",
       "hard",
-      "basket"
+      "stone",
+      "soft"
      ]
     },
     {
@@ -4704,9 +4825,9 @@
      ],
      "respuesta": "brown",
      "opciones": [
-      "brown",
-      "stone",
-      "soft"
+      "soft",
+      "hard",
+      "brown"
      ]
     }
    ],
@@ -4769,6 +4890,16 @@
      "significado": {
       "gl": "Duro, dura",
       "es": "Duro, dura"
+     }
+    },
+    "scrunch": {
+     "clave": "scrunch",
+     "id": "0_2.novembro.s1.scrunch",
+     "en": "Scrunch",
+     "lamina": "pal_scrunch",
+     "significado": {
+      "gl": "Engurrar",
+      "es": "Estrujar"
      }
     },
     "soft": {
@@ -4951,30 +5082,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Castañas e texturas» · máis): \"Drop the stone in the basket: boom!\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Castañas y texturas» · más): \"Drop the stone in the basket: boom!\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Castañas e texturas» · máis): \"Scrunch the stone in your hand. Touch scrunch.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Castañas y texturas» · más): \"Scrunch the stone in your hand. Touch scrunch.\", mientras ponemos la ropa.",
+       "en": "Scrunch the stone in your hand. Touch scrunch.",
+       "xesto": {
+        "gl": "Pedra: engurrar. Toca: engurrar.",
+        "es": "Piedra: estrujar. Toca: estrujar."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Castañas e texturas» · máis): \"Drop the stone in the basket: boom!\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Castañas y texturas» · más): \"Drop the stone in the basket: boom!\", con voz suave antes del cuento.",
        "en": "Drop the stone in the basket: boom!",
        "xesto": {
         "gl": "Solta a pedra no cesto: pum!",
         "es": "Suelta la piedra en la cesta: ¡pum!"
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Castañas e texturas» · máis): \"Chestnut and ball in the basket. Touch the basket.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Castañas y texturas» · más): \"Chestnut and ball in the basket. Touch the basket.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Castañas e texturas» · máis): \"Chestnut and ball in the basket. Touch the basket.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Castañas y texturas» · más): \"Chestnut and ball in the basket. Touch the basket.\", al aire libre con su gesto.",
        "en": "Chestnut and ball in the basket. Touch the basket.",
        "xesto": {
         "gl": "Castaña e pelota no cesto. Toca o cesto.",
         "es": "Castaña y pelota en la cesta. Toca la cesta."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Castañas e texturas» · máis): \"A big stone. Touch the stone.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Castañas y texturas» · más): \"A big stone. Touch the stone.\", al aire libre con su gesto.",
-       "en": "A big stone. Touch the stone.",
-       "xesto": {
-        "gl": "Unha pedra grande. Toca a pedra.",
-        "es": "Una piedra grande. Toca la piedra."
        }
       }
      }
@@ -5100,6 +5231,11 @@
      "de": "leaf",
      "tipo": "color",
      "a": "brown"
+    },
+    {
+     "de": "leaf",
+     "tipo": "accion",
+     "a": "float down"
     }
    ],
    "repasa": [
@@ -5211,6 +5347,22 @@
     },
     {
      "tipo": "toca",
+     "en": "The leaf can float down. Touch float down.",
+     "es": "Hoja: bajar flotando. Toca: bajar flotando.",
+     "gl": "Folla: baixar flotando. Toca: baixar flotando.",
+     "palabras": [
+      "float down",
+      "leaf"
+     ],
+     "respuesta": "float down",
+     "opciones": [
+      "chestnut",
+      "leaf",
+      "float down"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Tree and leaf go together. Touch the tree.",
      "es": "Árbol y hoja van juntos. Toca: árbol.",
      "gl": "Árbore e folla van xuntos. Toca: árbore.",
@@ -5220,9 +5372,9 @@
      ],
      "respuesta": "tree",
      "opciones": [
-      "leaf",
-      "wind",
-      "tree"
+      "stone",
+      "tree",
+      "wind"
      ]
     },
     {
@@ -5236,9 +5388,9 @@
      ],
      "respuesta": "wind",
      "opciones": [
-      "stone",
       "wind",
-      "tree"
+      "stone",
+      "down"
      ]
     },
     {
@@ -5252,9 +5404,9 @@
      ],
      "respuesta": "stone",
      "opciones": [
-      "stone",
-      "wind",
-      "down"
+      "down",
+      "brown",
+      "stone"
      ]
     },
     {
@@ -5268,9 +5420,9 @@
      ],
      "respuesta": "down",
      "opciones": [
-      "stone",
-      "brown",
-      "down"
+      "basket",
+      "down",
+      "brown"
      ]
     },
     {
@@ -5284,9 +5436,9 @@
      ],
      "respuesta": "brown",
      "opciones": [
-      "basket",
       "brown",
-      "down"
+      "basket",
+      "chestnut"
      ]
     }
    ],
@@ -5329,6 +5481,16 @@
      "significado": {
       "gl": "Abaixo",
       "es": "Abajo"
+     }
+    },
+    "float down": {
+     "clave": "float down",
+     "id": "0_2.novembro.s2.float-down",
+     "en": "Float down",
+     "lamina": "pal_float_down",
+     "significado": {
+      "gl": "Baixar flotando",
+      "es": "Bajar flotando"
      }
     },
     "leaf": {
@@ -5549,12 +5711,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «As follas caen» · máis): \"A brown chestnut. Touch brown.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Las hojas caen» · más): \"A brown chestnut. Touch brown.\", al aire libre con su gesto.",
-       "en": "A brown chestnut. Touch brown.",
+       "gl": "No parque (escena «As follas caen» · máis): \"The leaf can float down. Touch float down.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Las hojas caen» · más): \"The leaf can float down. Touch float down.\", al aire libre con su gesto.",
+       "en": "The leaf can float down. Touch float down.",
        "xesto": {
-        "gl": "Unha castaña marrón. Toca marrón.",
-        "es": "Una castaña marrón. Toca marrón."
+        "gl": "Folla: baixar flotando. Toca: baixar flotando.",
+        "es": "Hoja: bajar flotando. Toca: bajar flotando."
        }
       }
      }
@@ -5680,6 +5842,11 @@
      "de": "milk",
      "tipo": "sensacion",
      "a": "warm"
+    },
+    {
+     "de": "chestnut",
+     "tipo": "accion",
+     "a": "share out"
     }
    ],
    "repasa": [
@@ -5793,6 +5960,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Share out the chestnut. Touch share out.",
+     "es": "Castaña: repartir. Toca: repartir.",
+     "gl": "Castaña: repartir. Toca: repartir.",
+     "palabras": [
+      "share out",
+      "chestnut"
+     ],
+     "respuesta": "share out",
+     "opciones": [
+      "hands",
+      "hot",
+      "share out"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Hot and cold go together. Touch hot.",
      "es": "Caliente y frío, fría van juntos. Toca: caliente.",
      "gl": "Quente e frío, fría van xuntos. Toca: quente.",
@@ -5802,9 +5985,9 @@
      ],
      "respuesta": "hot",
      "opciones": [
-      "cold",
-      "warm",
-      "hot"
+      "fire",
+      "hot",
+      "warm"
      ]
     },
     {
@@ -5818,9 +6001,9 @@
      ],
      "respuesta": "cold",
      "opciones": [
-      "fire",
       "cold",
-      "warm"
+      "fire",
+      "chestnut"
      ]
     },
     {
@@ -5834,9 +6017,9 @@
      ],
      "respuesta": "fire",
      "opciones": [
-      "fire",
-      "warm",
-      "chestnut"
+      "chestnut",
+      "milk",
+      "fire"
      ]
     },
     {
@@ -5850,9 +6033,9 @@
      ],
      "respuesta": "milk",
      "opciones": [
-      "fire",
-      "chestnut",
-      "milk"
+      "leaf",
+      "milk",
+      "chestnut"
      ]
     }
    ],
@@ -5925,6 +6108,16 @@
      "significado": {
       "gl": "Leite",
       "es": "Leche"
+     }
+    },
+    "share out": {
+     "clave": "share out",
+     "id": "0_2.novembro.s3.share-out",
+     "en": "Share out",
+     "lamina": "pal_xesto_share_out",
+     "significado": {
+      "gl": "Repartir",
+      "es": "Repartir"
      }
     },
     "warm": {
@@ -6106,21 +6299,21 @@
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Magosto pequeno» · máis): \"Rub your hands: warm, warm.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Magosto pequeño» · más): \"Rub your hands: warm, warm.\", con voz suave antes del cuento.",
+       "gl": "Antes de durmir (escena «Magosto pequeno» · máis): \"Share out the chestnut. Touch share out.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Magosto pequeño» · más): \"Share out the chestnut. Touch share out.\", con voz suave antes del cuento.",
+       "en": "Share out the chestnut. Touch share out.",
+       "xesto": {
+        "gl": "Castaña: repartir. Toca: repartir.",
+        "es": "Castaña: repartir. Toca: repartir."
+       }
+      },
+      "parque": {
+       "gl": "No parque (escena «Magosto pequeno» · máis): \"Rub your hands: warm, warm.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Magosto pequeño» · más): \"Rub your hands: warm, warm.\", al aire libre con su gesto.",
        "en": "Rub your hands: warm, warm.",
        "xesto": {
         "gl": "Frega as mans: quentiño, quentiño.",
         "es": "Frota las manos: calentito, calentito."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Magosto pequeno» · máis): \"Warm milk. Touch the milk.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Magosto pequeño» · más): \"Warm milk. Touch the milk.\", al aire libre con su gesto.",
-       "en": "Warm milk. Touch the milk.",
-       "xesto": {
-        "gl": "Leite morno. Toca o leite.",
-        "es": "Leche templada. Toca la leche."
        }
       }
      }
@@ -6246,6 +6439,11 @@
      "de": "ball",
      "tipo": "lugar",
      "a": "basket"
+    },
+    {
+     "de": "box",
+     "tipo": "sensacion",
+     "a": "wobbly jelly"
     }
    ],
    "repasa": [
@@ -6359,18 +6557,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Box and ball go together. Touch the box.",
-     "es": "Caja y pelota van juntos. Toca: caja.",
-     "gl": "Caixa e pelota van xuntos. Toca: caixa.",
+     "en": "A box with wobbly jelly. Touch wobbly jelly.",
+     "es": "Caja: gelatina temblorosa. Toca: gelatina temblorosa.",
+     "gl": "Caixa: xelatina que treme. Toca: xelatina que treme.",
      "palabras": [
-      "box",
-      "ball"
-     ],
-     "respuesta": "box",
-     "opciones": [
-      "ball",
-      "basket",
+      "wobbly jelly",
       "box"
+     ],
+     "respuesta": "wobbly jelly",
+     "opciones": [
+      "stone",
+      "ball",
+      "wobbly jelly"
      ]
     },
     {
@@ -6517,6 +6715,16 @@
      "significado": {
       "gl": "Pedra",
       "es": "Piedra"
+     }
+    },
+    "wobbly jelly": {
+     "clave": "wobbly jelly",
+     "id": "0_2.novembro.s4.wobbly-jelly",
+     "en": "Wobbly jelly",
+     "lamina": "pal_wobbly_jelly",
+     "significado": {
+      "gl": "Xelatina que treme",
+      "es": "Gelatina temblorosa"
      }
     }
    },
@@ -6688,12 +6896,12 @@
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Mans que exploran» · máis): \"Box and ball go together. Touch the box.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Manos que exploran» · más): \"Box and ball go together. Touch the box.\", con voz suave antes del cuento.",
-       "en": "Box and ball go together. Touch the box.",
+       "gl": "Antes de durmir (escena «Mans que exploran» · máis): \"A box with wobbly jelly. Touch wobbly jelly.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Manos que exploran» · más): \"A box with wobbly jelly. Touch wobbly jelly.\", con voz suave antes del cuento.",
+       "en": "A box with wobbly jelly. Touch wobbly jelly.",
        "xesto": {
-        "gl": "Caixa e pelota van xuntos. Toca: caixa.",
-        "es": "Caja y pelota van juntos. Toca: caja."
+        "gl": "Caixa: xelatina que treme. Toca: xelatina que treme.",
+        "es": "Caja: gelatina temblorosa. Toca: gelatina temblorosa."
        }
       },
       "parque": {
@@ -6830,9 +7038,9 @@
      "a": "warm"
     },
     {
-     "de": "cold",
-     "tipo": "con",
-     "a": "hands"
+     "de": "hands",
+     "tipo": "accion",
+     "a": "rub hands"
     }
    ],
    "repasa": [
@@ -6945,6 +7153,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Cold hands? Rub hands. Touch rub hands.",
+     "es": "Manos: frotar las manos. Toca: frotar las manos.",
+     "gl": "Mans: fregar as mans. Toca: fregar as mans.",
+     "palabras": [
+      "rub hands",
+      "hands"
+     ],
+     "respuesta": "rub hands",
+     "opciones": [
+      "nose",
+      "cold",
+      "rub hands"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Hat and cold go together. Touch the hat.",
      "es": "Gorro y frío, fría van juntos. Toca: gorro.",
      "gl": "Gorro e frío, fría van xuntos. Toca: gorro.",
@@ -6954,9 +7178,9 @@
      ],
      "respuesta": "hat",
      "opciones": [
-      "cold",
-      "coat",
-      "hat"
+      "warm",
+      "hat",
+      "coat"
      ]
     },
     {
@@ -6970,25 +7194,9 @@
      ],
      "respuesta": "coat",
      "opciones": [
+      "coat",
       "warm",
-      "coat",
-      "hat"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Hands and cold go together. Touch the hands.",
-     "es": "Manos y frío, fría van juntos. Toca: manos.",
-     "gl": "Mans e frío, fría van xuntos. Toca: mans.",
-     "palabras": [
-      "hands",
-      "cold"
-     ],
-     "respuesta": "hands",
-     "opciones": [
-      "hands",
-      "coat",
-      "warm"
+      "hands"
      ]
     },
     {
@@ -7077,6 +7285,16 @@
      "significado": {
       "gl": "Nariz",
       "es": "Nariz"
+     }
+    },
+    "rub hands": {
+     "clave": "rub hands",
+     "id": "0_2.decembro.s1.rub-hands",
+     "en": "Rub hands",
+     "lamina": "pal_rub_hands",
+     "significado": {
+      "gl": "Fregar as mans",
+      "es": "Frotar las manos"
      }
     },
     "warm": {
@@ -7231,30 +7449,30 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Vai frío!» · máis): \"Hands and cold go together. Touch the hands.\", ao sentar á mesa.",
-       "es": "En la comida (escena «¡Hace frío!» · más): \"Hands and cold go together. Touch the hands.\", al sentar a la mesa.",
-       "en": "Hands and cold go together. Touch the hands.",
-       "xesto": {
-        "gl": "Mans e frío, fría van xuntos. Toca: mans.",
-        "es": "Manos y frío, fría van juntos. Toca: manos."
-       }
-      },
-      "coche": {
-       "gl": "No coche (escena «Vai frío!» · máis): \"Coat and cold go together. Touch the coat.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «¡Hace frío!» · más): \"Coat and cold go together. Touch the coat.\", mirando por la ventana en la silla.",
+       "gl": "Na comida (escena «Vai frío!» · máis): \"Coat and cold go together. Touch the coat.\", ao sentar á mesa.",
+       "es": "En la comida (escena «¡Hace frío!» · más): \"Coat and cold go together. Touch the coat.\", al sentar a la mesa.",
        "en": "Coat and cold go together. Touch the coat.",
        "xesto": {
         "gl": "Abrigo e frío, fría van xuntos. Toca: abrigo.",
         "es": "Abrigo y frío, fría van juntos. Toca: abrigo."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Vai frío!» · máis): \"Hat and cold go together. Touch the hat.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¡Hace frío!» · más): \"Hat and cold go together. Touch the hat.\", mientras ponemos la ropa.",
+      "coche": {
+       "gl": "No coche (escena «Vai frío!» · máis): \"Hat and cold go together. Touch the hat.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «¡Hace frío!» · más): \"Hat and cold go together. Touch the hat.\", mirando por la ventana en la silla.",
        "en": "Hat and cold go together. Touch the hat.",
        "xesto": {
         "gl": "Gorro e frío, fría van xuntos. Toca: gorro.",
         "es": "Gorro y frío, fría van juntos. Toca: gorro."
+       }
+      },
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Vai frío!» · máis): \"Cold hands? Rub hands. Touch rub hands.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¡Hace frío!» · más): \"Cold hands? Rub hands. Touch rub hands.\", mientras ponemos la ropa.",
+       "en": "Cold hands? Rub hands. Touch rub hands.",
+       "xesto": {
+        "gl": "Mans: fregar as mans. Toca: fregar as mans.",
+        "es": "Manos: frotar las manos. Toca: frotar las manos."
        }
       },
       "durmir": {
@@ -7398,6 +7616,11 @@
      "de": "teddy",
      "tipo": "tipo",
      "a": "blanket"
+    },
+    {
+     "de": "blanket",
+     "tipo": "sensacion",
+     "a": "snuggly"
     }
    ],
    "repasa": [
@@ -7510,6 +7733,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A snuggly blanket. Touch snuggly.",
+     "es": "Manta: mimoso. Toca: mimoso.",
+     "gl": "Manta: mimoso. Toca: mimoso.",
+     "palabras": [
+      "snuggly",
+      "blanket"
+     ],
+     "respuesta": "snuggly",
+     "opciones": [
+      "soft",
+      "hug",
+      "snuggly"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Warm and hug go together. Touch warm.",
      "es": "Calentito, calentita y abrazar van juntos. Toca: calentito, calentita.",
      "gl": "Quentiño, quentiña e abrazar van xuntos. Toca: quentiño, quentiña.",
@@ -7519,9 +7758,9 @@
      ],
      "respuesta": "warm",
      "opciones": [
-      "hug",
-      "mummy",
-      "warm"
+      "daddy",
+      "warm",
+      "mummy"
      ]
     },
     {
@@ -7535,9 +7774,9 @@
      ],
      "respuesta": "mummy",
      "opciones": [
-      "daddy",
       "mummy",
-      "warm"
+      "daddy",
+      "blanket"
      ]
     },
     {
@@ -7551,25 +7790,9 @@
      ],
      "respuesta": "daddy",
      "opciones": [
-      "daddy",
-      "mummy",
-      "blanket"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Blanket and teddy go together. Touch the blanket.",
-     "es": "Manta y osito de peluche van juntos. Toca: manta.",
-     "gl": "Manta e osiño de peluche van xuntos. Toca: manta.",
-     "palabras": [
       "blanket",
-      "teddy"
-     ],
-     "respuesta": "blanket",
-     "opciones": [
-      "daddy",
       "teddy",
-      "blanket"
+      "daddy"
      ]
     }
    ],
@@ -7622,6 +7845,16 @@
      "significado": {
       "gl": "Mamá",
       "es": "Mamá"
+     }
+    },
+    "snuggly": {
+     "clave": "snuggly",
+     "id": "0_2.decembro.s2.snuggly",
+     "en": "Snuggly",
+     "lamina": "pal_snuggly",
+     "significado": {
+      "gl": "Mimoso",
+      "es": "Mimoso"
      }
     },
     "soft": {
@@ -7756,9 +7989,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Abrazos quentes», para quen xa as di: une as de hoxe coas que volven (Cold e Soft). Pregúntalle: «Blanket and teddy go together. Touch the blanket.»",
-     "es": "Escena «Abrazos calentitos», para quien ya las dice: une las de hoy con las que vuelven (Cold y Soft). Pregúntale: «Blanket and teddy go together. Touch the blanket.»",
-     "en": "Blanket and teddy go together. Touch the blanket.",
+     "gl": "Escena «Abrazos quentes», para quen xa as di: une as de hoxe coas que volven (Cold e Soft). Pregúntalle: «Daddy and hug go together. Touch the daddy.»",
+     "es": "Escena «Abrazos calentitos», para quien ya las dice: une las de hoy con las que vuelven (Cold y Soft). Pregúntale: «Daddy and hug go together. Touch the daddy.»",
+     "en": "Daddy and hug go together. Touch the daddy.",
      "pezas": [
       {
        "en": "Cold",
@@ -7787,39 +8020,39 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Abrazos quentes» · máis): \"Blanket and teddy go together. Touch the blanket.\", mentres botas a auga.",
-       "es": "En el baño (escena «Abrazos calentitos» · más): \"Blanket and teddy go together. Touch the blanket.\", mientras echas el agua.",
-       "en": "Blanket and teddy go together. Touch the blanket.",
-       "xesto": {
-        "gl": "Manta e osiño de peluche van xuntos. Toca: manta.",
-        "es": "Manta y osito de peluche van juntos. Toca: manta."
-       }
-      },
-      "comida": {
-       "gl": "Na comida (escena «Abrazos quentes» · máis): \"Daddy and hug go together. Touch the daddy.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Abrazos calentitos» · más): \"Daddy and hug go together. Touch the daddy.\", al sentar a la mesa.",
+       "gl": "No baño (escena «Abrazos quentes» · máis): \"Daddy and hug go together. Touch the daddy.\", mentres botas a auga.",
+       "es": "En el baño (escena «Abrazos calentitos» · más): \"Daddy and hug go together. Touch the daddy.\", mientras echas el agua.",
        "en": "Daddy and hug go together. Touch the daddy.",
        "xesto": {
         "gl": "Papá e abrazar van xuntos. Toca: papá.",
         "es": "Papá y abrazar van juntos. Toca: papá."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Abrazos quentes» · máis): \"Mummy and hug go together. Touch the mummy.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Abrazos calentitos» · más): \"Mummy and hug go together. Touch the mummy.\", mirando por la ventana en la silla.",
+      "comida": {
+       "gl": "Na comida (escena «Abrazos quentes» · máis): \"Mummy and hug go together. Touch the mummy.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Abrazos calentitos» · más): \"Mummy and hug go together. Touch the mummy.\", al sentar a la mesa.",
        "en": "Mummy and hug go together. Touch the mummy.",
        "xesto": {
         "gl": "Mamá e abrazar van xuntos. Toca: mamá.",
         "es": "Mamá y abrazar van juntos. Toca: mamá."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Abrazos quentes» · máis): \"Warm and hug go together. Touch warm.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Abrazos calentitos» · más): \"Warm and hug go together. Touch warm.\", mientras ponemos la ropa.",
+      "coche": {
+       "gl": "No coche (escena «Abrazos quentes» · máis): \"Warm and hug go together. Touch warm.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Abrazos calentitos» · más): \"Warm and hug go together. Touch warm.\", mirando por la ventana en la silla.",
        "en": "Warm and hug go together. Touch warm.",
        "xesto": {
         "gl": "Quentiño, quentiña e abrazar van xuntos. Toca: quentiño, quentiña.",
         "es": "Calentito, calentita y abrazar van juntos. Toca: calentito, calentita."
+       }
+      },
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Abrazos quentes» · máis): \"A snuggly blanket. Touch snuggly.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Abrazos calentitos» · más): \"A snuggly blanket. Touch snuggly.\", mientras ponemos la ropa.",
+       "en": "A snuggly blanket. Touch snuggly.",
+       "xesto": {
+        "gl": "Manta: mimoso. Toca: mimoso.",
+        "es": "Manta: mimoso. Toca: mimoso."
        }
       },
       "durmir": {
@@ -7968,6 +8201,16 @@
      "de": "leaf",
      "tipo": "steam",
      "a": "light"
+    },
+    {
+     "de": "light",
+     "tipo": "accion",
+     "a": "switch on"
+    },
+    {
+     "de": "star",
+     "tipo": "sensacion",
+     "a": "twinkly"
     }
    ],
    "repasa": [
@@ -8081,18 +8324,34 @@
     },
     {
      "tipo": "toca",
-     "en": "Star and light go together. Touch the star.",
-     "es": "Estrella y luz van juntos. Toca: estrella.",
-     "gl": "Estrela e luz van xuntos. Toca: estrela.",
+     "en": "Switch on the light. Touch switch on.",
+     "es": "Luz: encender. Toca: encender.",
+     "gl": "Luz: acender. Toca: acender.",
      "palabras": [
-      "star",
+      "switch on",
       "light"
      ],
-     "respuesta": "star",
+     "respuesta": "switch on",
      "opciones": [
+      "warm",
       "light",
-      "moon",
+      "switch on"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A twinkly star. Touch twinkly.",
+     "es": "Estrella: centelleante. Toca: centelleante.",
+     "gl": "Estrela: escintilante. Toca: escintilante.",
+     "palabras": [
+      "twinkly",
       "star"
+     ],
+     "respuesta": "twinkly",
+     "opciones": [
+      "star",
+      "twinkly",
+      "light"
      ]
     },
     {
@@ -8106,9 +8365,9 @@
      ],
      "respuesta": "moon",
      "opciones": [
-      "shadow",
       "moon",
-      "star"
+      "shadow",
+      "hands"
      ]
     },
     {
@@ -8122,9 +8381,9 @@
      ],
      "respuesta": "leaf",
      "opciones": [
-      "leaf",
-      "moon",
-      "shadow"
+      "shadow",
+      "hands",
+      "leaf"
      ]
     }
    ],
@@ -8197,6 +8456,26 @@
      "significado": {
       "gl": "Estrela",
       "es": "Estrella"
+     }
+    },
+    "switch on": {
+     "clave": "switch on",
+     "id": "0_2.decembro.s3.switch-on",
+     "en": "Switch on",
+     "lamina": "pal_switch_on",
+     "significado": {
+      "gl": "Acender",
+      "es": "Encender"
+     }
+    },
+    "twinkly": {
+     "clave": "twinkly",
+     "id": "0_2.decembro.s3.twinkly",
+     "en": "Twinkly",
+     "lamina": "pal_twinkly",
+     "significado": {
+      "gl": "Escintilante",
+      "es": "Centelleante"
      }
     },
     "warm": {
@@ -8360,39 +8639,39 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Luces de inverno» · máis): \"Star and light go together. Touch the star.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Luces de invierno» · más): \"Star and light go together. Touch the star.\", mirando por la ventana en la silla.",
-       "en": "Star and light go together. Touch the star.",
+       "gl": "No coche (escena «Luces de inverno» · máis): \"A twinkly star. Touch twinkly.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Luces de invierno» · más): \"A twinkly star. Touch twinkly.\", mirando por la ventana en la silla.",
+       "en": "A twinkly star. Touch twinkly.",
        "xesto": {
-        "gl": "Estrela e luz van xuntos. Toca: estrela.",
-        "es": "Estrella y luz van juntos. Toca: estrella."
+        "gl": "Estrela: escintilante. Toca: escintilante.",
+        "es": "Estrella: centelleante. Toca: centelleante."
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Luces de inverno» · máis): \"Cold hands, warm hands. Touch the hands.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Luces de invierno» · más): \"Cold hands, warm hands. Touch the hands.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Luces de inverno» · máis): \"Switch on the light. Touch switch on.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Luces de invierno» · más): \"Switch on the light. Touch switch on.\", mientras ponemos la ropa.",
+       "en": "Switch on the light. Touch switch on.",
+       "xesto": {
+        "gl": "Luz: acender. Toca: acender.",
+        "es": "Luz: encender. Toca: encender."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Luces de inverno» · máis): \"Cold hands, warm hands. Touch the hands.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Luces de invierno» · más): \"Cold hands, warm hands. Touch the hands.\", con voz suave antes del cuento.",
        "en": "Cold hands, warm hands. Touch the hands.",
        "xesto": {
         "gl": "Mans frías, mans quentiñas. Toca as mans.",
         "es": "Manos frías, manos calentitas. Toca las manos."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Luces de inverno» · máis): \"Open your hands: the shadow grows!\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Luces de invierno» · más): \"Open your hands: the shadow grows!\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Luces de inverno» · máis): \"Open your hands: the shadow grows!\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Luces de invierno» · más): \"Open your hands: the shadow grows!\", al aire libre con su gesto.",
        "en": "Open your hands: the shadow grows!",
        "xesto": {
         "gl": "Abre as mans: a sombra crece!",
         "es": "Abre las manos: ¡la sombra crece!"
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Luces de inverno» · máis): \"A leaf in the window light: it glows. Touch the leaf.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Luces de invierno» · más): \"A leaf in the window light: it glows. Touch the leaf.\", al aire libre con su gesto.",
-       "en": "A leaf in the window light: it glows. Touch the leaf.",
-       "xesto": {
-        "gl": "Unha folla á luz da xanela: brilla. Toca a folla.",
-        "es": "Una hoja a la luz de la ventana: brilla. Toca la hoja."
        }
       }
      }
@@ -8518,6 +8797,11 @@
      "de": "music",
      "tipo": "accion",
      "a": "baby"
+    },
+    {
+     "de": "star",
+     "tipo": "sensacion",
+     "a": "sparkly"
     }
    ],
    "repasa": [
@@ -8629,18 +8913,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Star and light go together. Touch the star.",
-     "es": "Estrella y luz van juntos. Toca: estrella.",
-     "gl": "Estrela e luz van xuntos. Toca: estrela.",
+     "en": "A sparkly star. Touch sparkly.",
+     "es": "Estrella: brillante. Toca: brillante.",
+     "gl": "Estrela: brillante. Toca: brillante.",
      "palabras": [
-      "star",
-      "light"
-     ],
-     "respuesta": "star",
-     "opciones": [
-      "bell",
-      "light",
+      "sparkly",
       "star"
+     ],
+     "respuesta": "sparkly",
+     "opciones": [
+      "daddy",
+      "bell",
+      "sparkly"
      ]
     },
     {
@@ -8761,6 +9045,16 @@
      "significado": {
       "gl": "Música",
       "es": "Música"
+     }
+    },
+    "sparkly": {
+     "clave": "sparkly",
+     "id": "0_2.decembro.s4.sparkly",
+     "en": "Sparkly",
+     "lamina": "pal_sparkly",
+     "significado": {
+      "gl": "Brillante",
+      "es": "Brillante"
      }
     },
     "star": {
@@ -8933,12 +9227,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Festas en familia» · máis): \"Star and light go together. Touch the star.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Fiestas en familia» · más): \"Star and light go together. Touch the star.\", mientras ponemos la ropa.",
-       "en": "Star and light go together. Touch the star.",
+       "gl": "Ao vestirse (escena «Festas en familia» · máis): \"A sparkly star. Touch sparkly.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Fiestas en familia» · más): \"A sparkly star. Touch sparkly.\", mientras ponemos la ropa.",
+       "en": "A sparkly star. Touch sparkly.",
        "xesto": {
-        "gl": "Estrela e luz van xuntos. Toca: estrela.",
-        "es": "Estrella y luz van juntos. Toca: estrella."
+        "gl": "Estrela: brillante. Toca: brillante.",
+        "es": "Estrella: brillante. Toca: brillante."
        }
       },
       "durmir": {
@@ -9087,6 +9381,11 @@
      "de": "cat",
      "tipo": "lugar",
      "a": "basket"
+    },
+    {
+     "de": "cat",
+     "tipo": "sensacion",
+     "a": "purring"
     }
    ],
    "repasa": [
@@ -9195,6 +9494,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A purring cat. Touch purring.",
+     "es": "Gato: que ronronea. Toca: que ronronea.",
+     "gl": "Gato: que ronrona. Toca: que ronrona.",
+     "palabras": [
+      "purring",
+      "cat"
+     ],
+     "respuesta": "purring",
+     "opciones": [
+      "bell",
+      "dog",
+      "purring"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Woof and dog go together. Touch woof.",
      "es": "Ladrar y perro van juntos. Toca: ladrar.",
      "gl": "Ladrar e can van xuntos. Toca: ladrar.",
@@ -9204,9 +9519,9 @@
      ],
      "respuesta": "woof",
      "opciones": [
-      "dog",
-      "cat",
-      "woof"
+      "basket",
+      "woof",
+      "cat"
      ]
     },
     {
@@ -9220,9 +9535,9 @@
      ],
      "respuesta": "basket",
      "opciones": [
-      "woof",
       "basket",
-      "cat"
+      "woof",
+      "ball"
      ]
     },
     {
@@ -9236,9 +9551,9 @@
      ],
      "respuesta": "ball",
      "opciones": [
-      "ball",
-      "woof",
-      "basket"
+      "basket",
+      "milk",
+      "ball"
      ]
     },
     {
@@ -9252,9 +9567,9 @@
      ],
      "respuesta": "milk",
      "opciones": [
-      "basket",
-      "ball",
-      "milk"
+      "soft",
+      "milk",
+      "ball"
      ]
     }
    ],
@@ -9317,6 +9632,16 @@
      "significado": {
       "gl": "Leite",
       "es": "Leche"
+     }
+    },
+    "purring": {
+     "clave": "purring",
+     "id": "0_2.xaneiro.s1.purry",
+     "en": "Purring",
+     "lamina": "pal_xesto_purring",
+     "significado": {
+      "gl": "Que ronrona",
+      "es": "Que ronronea"
      }
     },
     "soft": {
@@ -9508,21 +9833,21 @@
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Guau e miau» · máis): \"The cat has a bell: ding, ding. Shake it!\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Guau y miau» · más): \"The cat has a bell: ding, ding. Shake it!\", con voz suave antes del cuento.",
+       "gl": "Antes de durmir (escena «Guau e miau» · máis): \"A purring cat. Touch purring.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Guau y miau» · más): \"A purring cat. Touch purring.\", con voz suave antes del cuento.",
+       "en": "A purring cat. Touch purring.",
+       "xesto": {
+        "gl": "Gato: que ronrona. Toca: que ronrona.",
+        "es": "Gato: que ronronea. Toca: que ronronea."
+       }
+      },
+      "parque": {
+       "gl": "No parque (escena «Guau e miau» · máis): \"The cat has a bell: ding, ding. Shake it!\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Guau y miau» · más): \"The cat has a bell: ding, ding. Shake it!\", al aire libre con su gesto.",
        "en": "The cat has a bell: ding, ding. Shake it!",
        "xesto": {
         "gl": "O gato leva unha campaíña: din, din. Axítaa!",
         "es": "El gato lleva una campanita: din, din. ¡Agítala!"
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Guau e miau» · máis): \"Woof like a dog: woof, woof!\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Guau y miau» · más): \"Woof like a dog: woof, woof!\", al aire libre con su gesto.",
-       "en": "Woof like a dog: woof, woof!",
-       "xesto": {
-        "gl": "Ladra coma un can: guau, guau!",
-        "es": "Ladra como un perro: ¡guau, guau!"
        }
       }
      }
@@ -9648,6 +9973,16 @@
      "de": "duck",
      "tipo": "tipo",
      "a": "hen"
+    },
+    {
+     "de": "sheep",
+     "tipo": "accion",
+     "a": "trot"
+    },
+    {
+     "de": "duck",
+     "tipo": "sensacion",
+     "a": "noisy farm"
     }
    ],
    "repasa": [
@@ -9759,6 +10094,38 @@
     },
     {
      "tipo": "toca",
+     "en": "The sheep can trot. Touch trot.",
+     "es": "Oveja: trotar. Toca: trotar.",
+     "gl": "Ovella: trotar. Toca: trotar.",
+     "palabras": [
+      "trot",
+      "sheep"
+     ],
+     "respuesta": "trot",
+     "opciones": [
+      "cat",
+      "cow",
+      "trot"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A duck on the noisy farm. Touch noisy farm.",
+     "es": "Pato: granja ruidosa. Toca: granja ruidosa.",
+     "gl": "Pato: granxa ruidosa. Toca: granxa ruidosa.",
+     "palabras": [
+      "noisy farm",
+      "duck"
+     ],
+     "respuesta": "noisy farm",
+     "opciones": [
+      "pig",
+      "noisy farm",
+      "cow"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Pig and cow go together. Touch the pig.",
      "es": "Cerdo y vaca van juntos. Toca: cerdo.",
      "gl": "Porco e vaca van xuntos. Toca: porco.",
@@ -9768,40 +10135,8 @@
      ],
      "respuesta": "pig",
      "opciones": [
-      "cow",
-      "sheep",
-      "pig"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Sheep and cow go together. Touch the sheep.",
-     "es": "Oveja y vaca van juntos. Toca: oveja.",
-     "gl": "Ovella e vaca van xuntos. Toca: ovella.",
-     "palabras": [
-      "sheep",
-      "cow"
-     ],
-     "respuesta": "sheep",
-     "opciones": [
+      "pig",
       "duck",
-      "sheep",
-      "pig"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Duck and hen go together. Touch the duck.",
-     "es": "Pato y gallina van juntos. Toca: pato.",
-     "gl": "Pato e galiña van xuntos. Toca: pato.",
-     "palabras": [
-      "duck",
-      "hen"
-     ],
-     "respuesta": "duck",
-     "opciones": [
-      "duck",
-      "sheep",
       "milk"
      ]
     },
@@ -9899,6 +10234,16 @@
       "es": "Leche"
      }
     },
+    "noisy farm": {
+     "clave": "noisy farm",
+     "id": "0_2.xaneiro.s2.noisy-farm",
+     "en": "Noisy farm",
+     "lamina": "pal_noisy_farm",
+     "significado": {
+      "gl": "Granxa ruidosa",
+      "es": "Granja ruidosa"
+     }
+    },
     "pig": {
      "clave": "pig",
      "id": "3_4.febreiro.s2.pig",
@@ -9917,6 +10262,16 @@
      "significado": {
       "gl": "Ovella",
       "es": "Oveja"
+     }
+    },
+    "trot": {
+     "clave": "trot",
+     "id": "0_2.xaneiro.s2.trot",
+     "en": "Trot",
+     "lamina": "pal_trot",
+     "significado": {
+      "gl": "Trotar",
+      "es": "Trotar"
      }
     }
    },
@@ -10070,30 +10425,30 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Na granxa» · máis): \"Duck and hen go together. Touch the duck.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «En la granja» · más): \"Duck and hen go together. Touch the duck.\", mirando por la ventana en la silla.",
-       "en": "Duck and hen go together. Touch the duck.",
-       "xesto": {
-        "gl": "Pato e galiña van xuntos. Toca: pato.",
-        "es": "Pato y gallina van juntos. Toca: pato."
-       }
-      },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Na granxa» · máis): \"Sheep and cow go together. Touch the sheep.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «En la granja» · más): \"Sheep and cow go together. Touch the sheep.\", mientras ponemos la ropa.",
-       "en": "Sheep and cow go together. Touch the sheep.",
-       "xesto": {
-        "gl": "Ovella e vaca van xuntos. Toca: ovella.",
-        "es": "Oveja y vaca van juntos. Toca: oveja."
-       }
-      },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Na granxa» · máis): \"Pig and cow go together. Touch the pig.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «En la granja» · más): \"Pig and cow go together. Touch the pig.\", con voz suave antes del cuento.",
+       "gl": "No coche (escena «Na granxa» · máis): \"Pig and cow go together. Touch the pig.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «En la granja» · más): \"Pig and cow go together. Touch the pig.\", mirando por la ventana en la silla.",
        "en": "Pig and cow go together. Touch the pig.",
        "xesto": {
         "gl": "Porco e vaca van xuntos. Toca: porco.",
         "es": "Cerdo y vaca van juntos. Toca: cerdo."
+       }
+      },
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Na granxa» · máis): \"A duck on the noisy farm. Touch noisy farm.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «En la granja» · más): \"A duck on the noisy farm. Touch noisy farm.\", mientras ponemos la ropa.",
+       "en": "A duck on the noisy farm. Touch noisy farm.",
+       "xesto": {
+        "gl": "Pato: granxa ruidosa. Toca: granxa ruidosa.",
+        "es": "Pato: granja ruidosa. Toca: granja ruidosa."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Na granxa» · máis): \"The sheep can trot. Touch trot.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «En la granja» · más): \"The sheep can trot. Touch trot.\", con voz suave antes del cuento.",
+       "en": "The sheep can trot. Touch trot.",
+       "xesto": {
+        "gl": "Ovella: trotar. Toca: trotar.",
+        "es": "Oveja: trotar. Toca: trotar."
        }
       },
       "parque": {
@@ -10231,6 +10586,11 @@
     },
     {
      "de": "bird",
+     "tipo": "sensacion",
+     "a": "chirpy"
+    },
+    {
+     "de": "bird",
      "tipo": "con",
      "a": "sun"
     }
@@ -10346,6 +10706,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A chirpy bird. Touch chirpy.",
+     "es": "Pájaro: cantarín. Toca: cantarín.",
+     "gl": "Paxaro: cantareiro. Toca: cantareiro.",
+     "palabras": [
+      "chirpy",
+      "bird"
+     ],
+     "respuesta": "chirpy",
+     "opciones": [
+      "hen",
+      "bird",
+      "chirpy"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Tree and bird go together. Touch the tree.",
      "es": "Árbol y pájaro van juntos. Toca: árbol.",
      "gl": "Árbore e paxaro van xuntos. Toca: árbore.",
@@ -10355,9 +10731,9 @@
      ],
      "respuesta": "tree",
      "opciones": [
-      "bird",
-      "bee",
-      "tree"
+      "fly",
+      "tree",
+      "bee"
      ]
     },
     {
@@ -10371,9 +10747,9 @@
      ],
      "respuesta": "flower",
      "opciones": [
-      "tree",
       "flower",
-      "bee"
+      "tree",
+      "fly"
      ]
     },
     {
@@ -10387,9 +10763,9 @@
      ],
      "respuesta": "sun",
      "opciones": [
-      "sun",
-      "tree",
-      "fly"
+      "fly",
+      "flower",
+      "sun"
      ]
     }
    ],
@@ -10412,6 +10788,16 @@
      "significado": {
       "gl": "Paxaro",
       "es": "Pájaro"
+     }
+    },
+    "chirpy": {
+     "clave": "chirpy",
+     "id": "0_2.xaneiro.s3.chirpy",
+     "en": "Chirpy",
+     "lamina": "pal_chirpy",
+     "significado": {
+      "gl": "Cantareiro",
+      "es": "Cantarín"
      }
     },
     "duck": {
@@ -10634,30 +11020,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Paxaros e bechos» · máis): \"The duck can fly; the hen just jumps. Touch fly.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Pájaros y bichitos» · más): \"The duck can fly; the hen just jumps. Touch fly.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Paxaros e bechos» · máis): \"A chirpy bird. Touch chirpy.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Pájaros y bichitos» · más): \"A chirpy bird. Touch chirpy.\", mientras ponemos la ropa.",
+       "en": "A chirpy bird. Touch chirpy.",
+       "xesto": {
+        "gl": "Paxaro: cantareiro. Toca: cantareiro.",
+        "es": "Pájaro: cantarín. Toca: cantarín."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Paxaros e bechos» · máis): \"The duck can fly; the hen just jumps. Touch fly.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Pájaros y bichitos» · más): \"The duck can fly; the hen just jumps. Touch fly.\", con voz suave antes del cuento.",
        "en": "The duck can fly; the hen just jumps. Touch fly.",
        "xesto": {
         "gl": "O pato voa; a galiña só salta. Toca voar.",
         "es": "El pato vuela; la gallina solo salta. Toca volar."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Paxaros e bechos» · máis): \"Hello, sun! Touch the sun.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Pájaros y bichitos» · más): \"Hello, sun! Touch the sun.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Paxaros e bechos» · máis): \"Hello, sun! Touch the sun.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Pájaros y bichitos» · más): \"Hello, sun! Touch the sun.\", al aire libre con su gesto.",
        "en": "Hello, sun! Touch the sun.",
        "xesto": {
         "gl": "Ola, sol! Toca o sol.",
         "es": "¡Hola, sol! Toca el sol."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Paxaros e bechos» · máis): \"The bee is on the flower. Touch the flower.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Pájaros y bichitos» · más): \"The bee is on the flower. Touch the flower.\", al aire libre con su gesto.",
-       "en": "The bee is on the flower. Touch the flower.",
-       "xesto": {
-        "gl": "A abella está na flor. Toca a flor.",
-        "es": "La abeja está en la flor. Toca la flor."
        }
       }
      }
@@ -10788,6 +11174,11 @@
      "de": "quiet",
      "tipo": "necesita",
      "a": "sleep"
+    },
+    {
+     "de": "moon",
+     "tipo": "sensacion",
+     "a": "dreamy"
     }
    ],
    "repasa": [
@@ -10900,18 +11291,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Moon and sleep go together. Touch the moon.",
-     "es": "Luna y dormir van juntos. Toca: luna.",
-     "gl": "Lúa e durmir van xuntos. Toca: lúa.",
+     "en": "A dreamy moon. Touch dreamy.",
+     "es": "Luna: soñador. Toca: soñador.",
+     "gl": "Lúa: soñador. Toca: soñador.",
      "palabras": [
-      "moon",
-      "sleep"
-     ],
-     "respuesta": "moon",
-     "opciones": [
-      "sleep",
-      "bed",
+      "dreamy",
       "moon"
+     ],
+     "respuesta": "dreamy",
+     "opciones": [
+      "blanket",
+      "sleep",
+      "dreamy"
      ]
     },
     {
@@ -11002,6 +11393,16 @@
      "significado": {
       "gl": "Manta",
       "es": "Manta"
+     }
+    },
+    "dreamy": {
+     "clave": "dreamy",
+     "id": "0_2.xaneiro.s4.dreamy",
+     "en": "Dreamy",
+     "lamina": "pal_xesto_dreamy",
+     "significado": {
+      "gl": "Soñador",
+      "es": "Soñador"
      }
     },
     "moon": {
@@ -11204,12 +11605,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Sons tranquilos» · máis): \"Moon and sleep go together. Touch the moon.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Sonidos tranquilos» · más): \"Moon and sleep go together. Touch the moon.\", mientras ponemos la ropa.",
-       "en": "Moon and sleep go together. Touch the moon.",
+       "gl": "Ao vestirse (escena «Sons tranquilos» · máis): \"A dreamy moon. Touch dreamy.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Sonidos tranquilos» · más): \"A dreamy moon. Touch dreamy.\", mientras ponemos la ropa.",
+       "en": "A dreamy moon. Touch dreamy.",
        "xesto": {
-        "gl": "Lúa e durmir van xuntos. Toca: lúa.",
-        "es": "Luna y dormir van juntos. Toca: luna."
+        "gl": "Lúa: soñador. Toca: soñador.",
+        "es": "Luna: soñador. Toca: soñador."
        }
       },
       "durmir": {
@@ -11904,9 +12305,9 @@
      "a": "rock"
     },
     {
-     "de": "rock",
-     "tipo": "con",
-     "a": "teddy"
+     "de": "teddy",
+     "tipo": "sensacion",
+     "a": "bouncy"
     }
    ],
    "repasa": [
@@ -12019,6 +12420,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A bouncy teddy. Touch bouncy.",
+     "es": "Osito de peluche: saltarín. Toca: saltarín.",
+     "gl": "Osiño de peluche: saltarico. Toca: saltarico.",
+     "palabras": [
+      "bouncy",
+      "teddy"
+     ],
+     "respuesta": "bouncy",
+     "opciones": [
+      "blanket",
+      "rock",
+      "bouncy"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Swing and rock go together. Touch swing.",
      "es": "Columpiarse y mecer van juntos. Toca: columpiarse.",
      "gl": "Randearse e arrolar van xuntos. Toca: randearse.",
@@ -12028,9 +12445,9 @@
      ],
      "respuesta": "swing",
      "opciones": [
-      "rock",
-      "baby",
-      "swing"
+      "teddy",
+      "swing",
+      "baby"
      ]
     },
     {
@@ -12044,9 +12461,9 @@
      ],
      "respuesta": "slow",
      "opciones": [
-      "swing",
       "slow",
-      "baby"
+      "swing",
+      "teddy"
      ]
     },
     {
@@ -12060,9 +12477,9 @@
      ],
      "respuesta": "song",
      "opciones": [
-      "song",
-      "swing",
-      "teddy"
+      "teddy",
+      "slow",
+      "song"
      ]
     }
    ],
@@ -12085,6 +12502,16 @@
      "significado": {
       "gl": "Manta",
       "es": "Manta"
+     }
+    },
+    "bouncy": {
+     "clave": "bouncy",
+     "id": "0_2.febreiro.s2.bouncy",
+     "en": "Bouncy",
+     "lamina": "pal_xesto_bouncy",
+     "significado": {
+      "gl": "Saltarico",
+      "es": "Saltarín"
      }
     },
     "mummy": {
@@ -12307,30 +12734,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Arrolo e balanceo» · máis): \"Rock the teddy in your arms: slow, slow.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Mecer y balancear» · más): \"Rock the teddy in your arms: slow, slow.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Arrolo e balanceo» · máis): \"A bouncy teddy. Touch bouncy.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Mecer y balancear» · más): \"A bouncy teddy. Touch bouncy.\", mientras ponemos la ropa.",
+       "en": "A bouncy teddy. Touch bouncy.",
+       "xesto": {
+        "gl": "Osiño de peluche: saltarico. Toca: saltarico.",
+        "es": "Osito de peluche: saltarín. Toca: saltarín."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Arrolo e balanceo» · máis): \"Rock the teddy in your arms: slow, slow.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Mecer y balancear» · más): \"Rock the teddy in your arms: slow, slow.\", con voz suave antes del cuento.",
        "en": "Rock the teddy in your arms: slow, slow.",
        "xesto": {
         "gl": "Arrola o osiño nos teus brazos: amodo, amodo.",
         "es": "Mece al osito en tus brazos: despacio, despacio."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Arrolo e balanceo» · máis): \"Mummy rocks the baby. Touch the baby.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Mecer y balancear» · más): \"Mummy rocks the baby. Touch the baby.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Arrolo e balanceo» · máis): \"Mummy rocks the baby. Touch the baby.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Mecer y balancear» · más): \"Mummy rocks the baby. Touch the baby.\", al aire libre con su gesto.",
        "en": "Mummy rocks the baby. Touch the baby.",
        "xesto": {
         "gl": "Mamá arrola o bebé. Toca o bebé.",
         "es": "Mamá mece al bebé. Toca el bebé."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Arrolo e balanceo» · máis): \"Teddy in a blanket. Touch the teddy.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Mecer y balancear» · más): \"Teddy in a blanket. Touch the teddy.\", al aire libre con su gesto.",
-       "en": "Teddy in a blanket. Touch the teddy.",
-       "xesto": {
-        "gl": "O osiño nunha manta. Toca o osiño.",
-        "es": "El osito en una manta. Toca el osito."
        }
       }
      }
@@ -12456,6 +12883,16 @@
      "de": "eyes",
      "tipo": "partes",
      "a": "face"
+    },
+    {
+     "de": "teddy",
+     "tipo": "accion",
+     "a": "peek out"
+    },
+    {
+     "de": "box",
+     "tipo": "sensacion",
+     "a": "hidden away"
     }
    ],
    "repasa": [
@@ -12570,6 +13007,38 @@
     },
     {
      "tipo": "toca",
+     "en": "The teddy can peek out. Touch peek out.",
+     "es": "Osito de peluche: espiar. Toca: espiar.",
+     "gl": "Osiño de peluche: espreitar. Toca: espreitar.",
+     "palabras": [
+      "peek out",
+      "teddy"
+     ],
+     "respuesta": "peek out",
+     "opciones": [
+      "smile",
+      "hands",
+      "peek out"
+     ]
+    },
+    {
+     "tipo": "toca",
+     "en": "A teddy hidden away in the box. Touch hidden away.",
+     "es": "Caja: escondido. Toca: escondido.",
+     "gl": "Caixa: agochado. Toca: agochado.",
+     "palabras": [
+      "hidden away",
+      "box"
+     ],
+     "respuesta": "hidden away",
+     "opciones": [
+      "eyes",
+      "hidden away",
+      "hands"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Face and baby go together. Touch the face.",
      "es": "Cara y bebé van juntos. Toca: cara.",
      "gl": "Cara e bebé van xuntos. Toca: cara.",
@@ -12579,25 +13048,9 @@
      ],
      "respuesta": "face",
      "opciones": [
-      "hands",
-      "eyes",
-      "face"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Box and teddy go together. Touch the box.",
-     "es": "Caja y osito de peluche van juntos. Toca: caja.",
-     "gl": "Caixa e osiño de peluche van xuntos. Toca: caixa.",
-     "palabras": [
-      "box",
-      "teddy"
-     ],
-     "respuesta": "box",
-     "opciones": [
+      "face",
       "baby",
-      "box",
-      "eyes"
+      "box"
      ]
     }
    ],
@@ -12652,6 +13105,16 @@
       "es": "Manos"
      }
     },
+    "hidden away": {
+     "clave": "hidden away",
+     "id": "0_2.febreiro.s3.hidden-away",
+     "en": "Hidden away",
+     "lamina": "pal_hidden_away",
+     "significado": {
+      "gl": "Agochado",
+      "es": "Escondido"
+     }
+    },
     "mummy": {
      "clave": "mummy",
      "id": "3_4.setembro.s3.mummy",
@@ -12660,6 +13123,16 @@
      "significado": {
       "gl": "Mamá",
       "es": "Mamá"
+     }
+    },
+    "peek out": {
+     "clave": "peek out",
+     "id": "0_2.febreiro.s3.peek-out",
+     "en": "Peek out",
+     "lamina": "pal_peek_out",
+     "significado": {
+      "gl": "Espreitar",
+      "es": "Espiar"
      }
     },
     "smile": {
@@ -12784,9 +13257,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Cucú, tras!», para quen xa as di: une as de hoxe coas que volven (Mummy e Smile). Pregúntalle: «Box and teddy go together. Touch the box.»",
-     "es": "Escena «¡Cucú, tras!», para quien ya las dice: une las de hoy con las que vuelven (Mummy y Smile). Pregúntale: «Box and teddy go together. Touch the box.»",
-     "en": "Box and teddy go together. Touch the box.",
+     "gl": "Escena «Cucú, tras!», para quen xa as di: une as de hoxe coas que volven (Mummy e Smile). Pregúntalle: «Face and baby go together. Touch the face.»",
+     "es": "Escena «¡Cucú, tras!», para quien ya las dice: une las de hoy con las que vuelven (Mummy y Smile). Pregúntale: «Face and baby go together. Touch the face.»",
+     "en": "Face and baby go together. Touch the face.",
      "pezas": [
       {
        "en": "Mummy",
@@ -12815,57 +13288,57 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Cucú, tras!» · máis): \"Box and teddy go together. Touch the box.\", mentres botas a auga.",
-       "es": "En el baño (escena «¡Cucú, tras!» · más): \"Box and teddy go together. Touch the box.\", mientras echas el agua.",
-       "en": "Box and teddy go together. Touch the box.",
-       "xesto": {
-        "gl": "Caixa e osiño de peluche van xuntos. Toca: caixa.",
-        "es": "Caja y osito de peluche van juntos. Toca: caja."
-       }
-      },
-      "comida": {
-       "gl": "Na comida (escena «Cucú, tras!» · máis): \"Face and baby go together. Touch the face.\", ao sentar á mesa.",
-       "es": "En la comida (escena «¡Cucú, tras!» · más): \"Face and baby go together. Touch the face.\", al sentar a la mesa.",
+       "gl": "No baño (escena «Cucú, tras!» · máis): \"Face and baby go together. Touch the face.\", mentres botas a auga.",
+       "es": "En el baño (escena «¡Cucú, tras!» · más): \"Face and baby go together. Touch the face.\", mientras echas el agua.",
        "en": "Face and baby go together. Touch the face.",
        "xesto": {
         "gl": "Cara e bebé van xuntos. Toca: cara.",
         "es": "Cara y bebé van juntos. Toca: cara."
        }
       },
+      "comida": {
+       "gl": "Na comida (escena «Cucú, tras!» · máis): \"A teddy hidden away in the box. Touch hidden away.\", ao sentar á mesa.",
+       "es": "En la comida (escena «¡Cucú, tras!» · más): \"A teddy hidden away in the box. Touch hidden away.\", al sentar a la mesa.",
+       "en": "A teddy hidden away in the box. Touch hidden away.",
+       "xesto": {
+        "gl": "Caixa: agochado. Toca: agochado.",
+        "es": "Caja: escondido. Toca: escondido."
+       }
+      },
       "coche": {
-       "gl": "No coche (escena «Cucú, tras!» · máis): \"The baby has a big smile. Touch the baby.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «¡Cucú, tras!» · más): \"The baby has a big smile. Touch the baby.\", mirando por la ventana en la silla.",
+       "gl": "No coche (escena «Cucú, tras!» · máis): \"The teddy can peek out. Touch peek out.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «¡Cucú, tras!» · más): \"The teddy can peek out. Touch peek out.\", mirando por la ventana en la silla.",
+       "en": "The teddy can peek out. Touch peek out.",
+       "xesto": {
+        "gl": "Osiño de peluche: espreitar. Toca: espreitar.",
+        "es": "Osito de peluche: espiar. Toca: espiar."
+       }
+      },
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Cucú, tras!» · máis): \"The baby has a big smile. Touch the baby.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¡Cucú, tras!» · más): \"The baby has a big smile. Touch the baby.\", mientras ponemos la ropa.",
        "en": "The baby has a big smile. Touch the baby.",
        "xesto": {
         "gl": "O bebé ten un gran sorriso. Toca o bebé.",
         "es": "El bebé tiene una gran sonrisa. Toca el bebé."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Cucú, tras!» · máis): \"There is teddy! Touch the teddy.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¡Cucú, tras!» · más): \"There is teddy! Touch the teddy.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Cucú, tras!» · máis): \"There is teddy! Touch the teddy.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «¡Cucú, tras!» · más): \"There is teddy! Touch the teddy.\", con voz suave antes del cuento.",
        "en": "There is teddy! Touch the teddy.",
        "xesto": {
         "gl": "Aquí está o osiño! Toca o osiño.",
         "es": "¡Aquí está el osito! Toca el osito."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Cucú, tras!» · máis): \"Teddy hides in the box. Touch the box.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «¡Cucú, tras!» · más): \"Teddy hides in the box. Touch the box.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Cucú, tras!» · máis): \"Teddy hides in the box. Touch the box.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «¡Cucú, tras!» · más): \"Teddy hides in the box. Touch the box.\", al aire libre con su gesto.",
        "en": "Teddy hides in the box. Touch the box.",
        "xesto": {
         "gl": "O osiño agóchase na caixa. Toca a caixa.",
         "es": "El osito se esconde en la caja. Toca la caja."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Cucú, tras!» · máis): \"Where is mummy's face? Touch the face.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «¡Cucú, tras!» · más): \"Where is mummy's face? Touch the face.\", al aire libre con su gesto.",
-       "en": "Where is mummy's face? Touch the face.",
-       "xesto": {
-        "gl": "Onde está a cara de mamá? Toca a cara.",
-        "es": "¿Dónde está la cara de mamá? Toca la cara."
        }
       }
      }
@@ -12996,6 +13469,11 @@
      "de": "shake",
      "tipo": "accion",
      "a": "bell"
+    },
+    {
+     "de": "bell",
+     "tipo": "sensacion",
+     "a": "tinkly"
     }
    ],
    "repasa": [
@@ -13108,6 +13586,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A tinkly bell. Touch tinkly.",
+     "es": "Campana: tintineante. Toca: tintineante.",
+     "gl": "Campá: cristalino. Toca: cristalino.",
+     "palabras": [
+      "tinkly",
+      "bell"
+     ],
+     "respuesta": "tinkly",
+     "opciones": [
+      "feet",
+      "music",
+      "tinkly"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Clap and music go together. Touch clap.",
      "es": "Aplaudir y música van juntos. Toca: aplaudir.",
      "gl": "Bater palmas e música van xuntos. Toca: bater palmas.",
@@ -13117,9 +13611,9 @@
      ],
      "respuesta": "clap",
      "opciones": [
-      "music",
-      "drum",
-      "clap"
+      "bell",
+      "clap",
+      "drum"
      ]
     },
     {
@@ -13133,9 +13627,9 @@
      ],
      "respuesta": "drum",
      "opciones": [
-      "bell",
       "drum",
-      "clap"
+      "bell",
+      "hands"
      ]
     },
     {
@@ -13149,9 +13643,9 @@
      ],
      "respuesta": "shake",
      "opciones": [
-      "shake",
-      "drum",
-      "bell"
+      "bell",
+      "hands",
+      "shake"
      ]
     }
    ],
@@ -13234,6 +13728,16 @@
      "significado": {
       "gl": "Canción",
       "es": "Canción"
+     }
+    },
+    "tinkly": {
+     "clave": "tinkly",
+     "id": "0_2.febreiro.s4.tinkly",
+     "en": "Tinkly",
+     "lamina": "pal_tinkly",
+     "significado": {
+      "gl": "Cristalino",
+      "es": "Tintineante"
      }
     }
    },
@@ -13396,30 +13900,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Música e mans» · máis): \"Hands up for music! Touch the hands.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Música y manos» · más): \"Hands up for music! Touch the hands.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Música e mans» · máis): \"A tinkly bell. Touch tinkly.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Música y manos» · más): \"A tinkly bell. Touch tinkly.\", mientras ponemos la ropa.",
+       "en": "A tinkly bell. Touch tinkly.",
+       "xesto": {
+        "gl": "Campá: cristalino. Toca: cristalino.",
+        "es": "Campana: tintineante. Toca: tintineante."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Música e mans» · máis): \"Hands up for music! Touch the hands.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Música y manos» · más): \"Hands up for music! Touch the hands.\", con voz suave antes del cuento.",
        "en": "Hands up for music! Touch the hands.",
        "xesto": {
         "gl": "Mans arriba coa música! Toca as mans.",
         "es": "¡Manos arriba con la música! Toca las manos."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Música e mans» · máis): \"Sing a song and kick your feet.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Música y manos» · más): \"Sing a song and kick your feet.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Música e mans» · máis): \"Sing a song and kick your feet.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Música y manos» · más): \"Sing a song and kick your feet.\", al aire libre con su gesto.",
        "en": "Sing a song and kick your feet.",
        "xesto": {
         "gl": "Canta unha canción e move os pés.",
         "es": "Canta una canción y mueve los pies."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Música e mans» · máis): \"Shake the bell. Touch shake.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Música y manos» · más): \"Shake the bell. Touch shake.\", al aire libre con su gesto.",
-       "en": "Shake the bell. Touch shake.",
-       "xesto": {
-        "gl": "Axita a campá. Toca axitar.",
-        "es": "Agita la campana. Toca agitar."
        }
       }
      }
@@ -13545,6 +14049,11 @@
      "de": "red",
      "tipo": "tipo",
      "a": "blue"
+    },
+    {
+     "de": "ball",
+     "tipo": "accion",
+     "a": "toss"
     }
    ],
    "repasa": [
@@ -13658,6 +14167,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Toss the ball. Touch toss.",
+     "es": "Pelota: lanzar. Toca: lanzar.",
+     "gl": "Pelota: lanzar. Toca: lanzar.",
+     "palabras": [
+      "toss",
+      "ball"
+     ],
+     "respuesta": "toss",
+     "opciones": [
+      "sun",
+      "red",
+      "toss"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Red and apple go together. Touch red.",
      "es": "Rojo, roja y manzana van juntos. Toca: rojo, roja.",
      "gl": "Vermello, vermella e mazá van xuntos. Toca: vermello, vermella.",
@@ -13667,9 +14192,9 @@
      ],
      "respuesta": "red",
      "opciones": [
-      "blue",
-      "yellow",
-      "red"
+      "ball",
+      "red",
+      "yellow"
      ]
     },
     {
@@ -13683,9 +14208,9 @@
      ],
      "respuesta": "blue",
      "opciones": [
-      "ball",
       "blue",
-      "yellow"
+      "ball",
+      "apple"
      ]
     }
    ],
@@ -13758,6 +14283,16 @@
      "significado": {
       "gl": "Sol",
       "es": "Sol"
+     }
+    },
+    "toss": {
+     "clave": "toss",
+     "id": "0_2.marzo.s1.toss",
+     "en": "Toss",
+     "lamina": "pal_toss",
+     "significado": {
+      "gl": "Lanzar",
+      "es": "Lanzar"
      }
     },
     "yellow": {
@@ -13921,39 +14456,39 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Vermello, azul, amarelo» · máis): \"A yellow sun, a red hat: point to them!\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Rojo, azul, amarillo» · más): \"A yellow sun, a red hat: point to them!\", mirando por la ventana en la silla.",
+       "gl": "No coche (escena «Vermello, azul, amarelo» · máis): \"Toss the ball. Touch toss.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Rojo, azul, amarillo» · más): \"Toss the ball. Touch toss.\", mirando por la ventana en la silla.",
+       "en": "Toss the ball. Touch toss.",
+       "xesto": {
+        "gl": "Pelota: lanzar. Toca: lanzar.",
+        "es": "Pelota: lanzar. Toca: lanzar."
+       }
+      },
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Vermello, azul, amarelo» · máis): \"A yellow sun, a red hat: point to them!\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Rojo, azul, amarillo» · más): \"A yellow sun, a red hat: point to them!\", mientras ponemos la ropa.",
        "en": "A yellow sun, a red hat: point to them!",
        "xesto": {
         "gl": "Un sol amarelo, un gorro vermello: sinálaos!",
         "es": "Un sol amarillo, un gorro rojo: ¡señálalos!"
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Vermello, azul, amarelo» · máis): \"Quack! Touch the duck.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Rojo, azul, amarillo» · más): \"Quack! Touch the duck.\", mientras ponemos la ropa.",
+      "durmir": {
+       "gl": "Antes de durmir (escena «Vermello, azul, amarelo» · máis): \"Quack! Touch the duck.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Rojo, azul, amarillo» · más): \"Quack! Touch the duck.\", con voz suave antes del cuento.",
        "en": "Quack! Touch the duck.",
        "xesto": {
         "gl": "Cuac! Toca o pato.",
         "es": "¡Cuac! Toca el pato."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Vermello, azul, amarelo» · máis): \"Where is the ball?\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Rojo, azul, amarillo» · más): \"Where is the ball?\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Vermello, azul, amarelo» · máis): \"Where is the ball?\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Rojo, azul, amarillo» · más): \"Where is the ball?\", al aire libre con su gesto.",
        "en": "Where is the ball?",
        "xesto": {
         "gl": "Onde está a pelota?",
         "es": "¿Dónde está la pelota?"
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Vermello, azul, amarelo» · máis): \"Touch the apple.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Rojo, azul, amarillo» · más): \"Touch the apple.\", al aire libre con su gesto.",
-       "en": "Touch the apple.",
-       "xesto": {
-        "gl": "Toca a mazá.",
-        "es": "Toca la manzana."
        }
       }
      }
@@ -14079,6 +14614,11 @@
      "de": "milk",
      "tipo": "lugar",
      "a": "cup"
+    },
+    {
+     "de": "banana",
+     "tipo": "accion",
+     "a": "mash"
     }
    ],
    "repasa": [
@@ -14190,18 +14730,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Banana and sweet go together. Touch the banana.",
-     "es": "Plátano y dulce van juntos. Toca: plátano.",
-     "gl": "Plátano e doce van xuntos. Toca: plátano.",
+     "en": "Mash the banana. Touch mash.",
+     "es": "Plátano: chafar. Toca: chafar.",
+     "gl": "Plátano: esmagar. Toca: esmagar.",
      "palabras": [
-      "banana",
-      "sweet"
-     ],
-     "respuesta": "banana",
-     "opciones": [
-      "apple",
-      "sweet",
+      "mash",
       "banana"
+     ],
+     "respuesta": "mash",
+     "opciones": [
+      "yellow",
+      "apple",
+      "mash"
      ]
     },
     {
@@ -14282,6 +14822,16 @@
      "significado": {
       "gl": "Vaso",
       "es": "Vaso"
+     }
+    },
+    "mash": {
+     "clave": "mash",
+     "id": "0_2.marzo.s2.mash",
+     "en": "Mash",
+     "lamina": "pal_mash",
+     "significado": {
+      "gl": "Esmagar",
+      "es": "Chafar"
      }
     },
     "milk": {
@@ -14494,12 +15044,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Doce, doce» · máis): \"Banana and sweet go together. Touch the banana.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Dulce, dulce» · más): \"Banana and sweet go together. Touch the banana.\", mientras ponemos la ropa.",
-       "en": "Banana and sweet go together. Touch the banana.",
+       "gl": "Ao vestirse (escena «Doce, doce» · máis): \"Mash the banana. Touch mash.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Dulce, dulce» · más): \"Mash the banana. Touch mash.\", mientras ponemos la ropa.",
+       "en": "Mash the banana. Touch mash.",
        "xesto": {
-        "gl": "Plátano e doce van xuntos. Toca: plátano.",
-        "es": "Plátano y dulce van juntos. Toca: plátano."
+        "gl": "Plátano: esmagar. Toca: esmagar.",
+        "es": "Plátano: chafar. Toca: chafar."
        }
       },
       "durmir": {
@@ -14643,6 +15193,11 @@
      "de": "hands",
      "tipo": "accion",
      "a": "ball"
+    },
+    {
+     "de": "ball",
+     "tipo": "sensacion",
+     "a": "rolling"
     }
    ],
    "repasa": [
@@ -14756,6 +15311,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A rolling ball. Touch rolling.",
+     "es": "Pelota: rodante. Toca: rodante.",
+     "gl": "Pelota: rodante. Toca: rodante.",
+     "palabras": [
+      "rolling",
+      "ball"
+     ],
+     "respuesta": "rolling",
+     "opciones": [
+      "blue",
+      "ball",
+      "rolling"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Box and roll go together. Touch the box.",
      "es": "Caja y rodar van juntos. Toca: caja.",
      "gl": "Caixa e rodar van xuntos. Toca: caixa.",
@@ -14765,9 +15336,9 @@
      ],
      "respuesta": "box",
      "opciones": [
-      "ball",
-      "roll",
-      "box"
+      "big",
+      "box",
+      "roll"
      ]
     },
     {
@@ -14781,9 +15352,9 @@
      ],
      "respuesta": "big",
      "opciones": [
-      "box",
       "big",
-      "roll"
+      "box",
+      "small"
      ]
     },
     {
@@ -14797,9 +15368,9 @@
      ],
      "respuesta": "small",
      "opciones": [
-      "small",
-      "box",
-      "big"
+      "big",
+      "hands",
+      "small"
      ]
     }
    ],
@@ -14872,6 +15443,16 @@
      "significado": {
       "gl": "Rodar",
       "es": "Rodar"
+     }
+    },
+    "rolling": {
+     "clave": "rolling",
+     "id": "0_2.marzo.s3.rolling",
+     "en": "Rolling",
+     "lamina": "pal_rolling",
+     "significado": {
+      "gl": "Rodante",
+      "es": "Rodante"
      }
     },
     "small": {
@@ -15044,30 +15625,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Pelotas que rodan» · máis): \"Catch it with your hands! Touch the hands.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Pelotas que ruedan» · más): \"Catch it with your hands! Touch the hands.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Pelotas que rodan» · máis): \"A rolling ball. Touch rolling.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Pelotas que ruedan» · más): \"A rolling ball. Touch rolling.\", mientras ponemos la ropa.",
+       "en": "A rolling ball. Touch rolling.",
+       "xesto": {
+        "gl": "Pelota: rodante. Toca: rodante.",
+        "es": "Pelota: rodante. Toca: rodante."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Pelotas que rodan» · máis): \"Catch it with your hands! Touch the hands.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Pelotas que ruedan» · más): \"Catch it with your hands! Touch the hands.\", con voz suave antes del cuento.",
        "en": "Catch it with your hands! Touch the hands.",
        "xesto": {
         "gl": "Cóllea coas mans! Toca as mans.",
         "es": "¡Cógela con las manos! Toca las manos."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Pelotas que rodan» · máis): \"Roll the ball to me with your hands.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Pelotas que ruedan» · más): \"Roll the ball to me with your hands.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Pelotas que rodan» · máis): \"Roll the ball to me with your hands.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Pelotas que ruedan» · más): \"Roll the ball to me with your hands.\", al aire libre con su gesto.",
        "en": "Roll the ball to me with your hands.",
        "xesto": {
         "gl": "Rólame a pelota coas mans.",
         "es": "Ruédame la pelota con las manos."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Pelotas que rodan» · máis): \"A small ball. Touch small.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Pelotas que ruedan» · más): \"A small ball. Touch small.\", al aire libre con su gesto.",
-       "en": "A small ball. Touch small.",
-       "xesto": {
-        "gl": "Unha pelota pequena. Toca pequeno.",
-        "es": "Una pelota pequeña. Toca pequeño."
        }
       }
      }
@@ -15193,6 +15774,11 @@
      "de": "banana",
      "tipo": "lugar",
      "a": "basket"
+    },
+    {
+     "de": "apple",
+     "tipo": "accion",
+     "a": "smell it"
     }
    ],
    "repasa": [
@@ -15306,6 +15892,22 @@
     },
     {
      "tipo": "toca",
+     "en": "An apple! Smell it. Touch smell it.",
+     "es": "Manzana: oler. Toca: oler.",
+     "gl": "Mazá: cheirar. Toca: cheirar.",
+     "palabras": [
+      "smell it",
+      "apple"
+     ],
+     "respuesta": "smell it",
+     "opciones": [
+      "ball",
+      "banana",
+      "smell it"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Yellow and banana go together. Touch yellow.",
      "es": "Amarillo, amarilla y plátano van juntos. Toca: amarillo, amarilla.",
      "gl": "Amarelo, amarela e plátano van xuntos. Toca: amarelo, amarela.",
@@ -15315,9 +15917,9 @@
      ],
      "respuesta": "yellow",
      "opciones": [
-      "banana",
-      "apple",
-      "yellow"
+      "green",
+      "yellow",
+      "apple"
      ]
     },
     {
@@ -15331,9 +15933,9 @@
      ],
      "respuesta": "red",
      "opciones": [
-      "yellow",
       "red",
-      "apple"
+      "yellow",
+      "green"
      ]
     },
     {
@@ -15347,9 +15949,9 @@
      ],
      "respuesta": "basket",
      "opciones": [
-      "basket",
-      "yellow",
-      "green"
+      "green",
+      "red",
+      "basket"
      ]
     }
    ],
@@ -15412,6 +16014,16 @@
      "significado": {
       "gl": "Vermello, vermella",
       "es": "Rojo, roja"
+     }
+    },
+    "smell it": {
+     "clave": "smell it",
+     "id": "0_2.marzo.s4.smell-it",
+     "en": "Smell it",
+     "lamina": "pal_xesto_smell_it",
+     "significado": {
+      "gl": "Cheirar",
+      "es": "Oler"
      }
     },
     "sweet": {
@@ -15594,30 +16206,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Froitas de cores» · máis): \"Taste the banana: sweet! Mmm.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Frutas de colores» · más): \"Taste the banana: sweet! Mmm.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Froitas de cores» · máis): \"An apple! Smell it. Touch smell it.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Frutas de colores» · más): \"An apple! Smell it. Touch smell it.\", mientras ponemos la ropa.",
+       "en": "An apple! Smell it. Touch smell it.",
+       "xesto": {
+        "gl": "Mazá: cheirar. Toca: cheirar.",
+        "es": "Manzana: oler. Toca: oler."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Froitas de cores» · máis): \"Taste the banana: sweet! Mmm.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Frutas de colores» · más): \"Taste the banana: sweet! Mmm.\", con voz suave antes del cuento.",
        "en": "Taste the banana: sweet! Mmm.",
        "xesto": {
         "gl": "Proba o plátano: doce! Mmm.",
         "es": "Prueba el plátano: ¡dulce! Mmm."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Froitas de cores» · máis): \"Fruit in this basket, ball in that basket. Touch the basket.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Frutas de colores» · más): \"Fruit in this basket, ball in that basket. Touch the basket.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Froitas de cores» · máis): \"Fruit in this basket, ball in that basket. Touch the basket.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Frutas de colores» · más): \"Fruit in this basket, ball in that basket. Touch the basket.\", al aire libre con su gesto.",
        "en": "Fruit in this basket, ball in that basket. Touch the basket.",
        "xesto": {
         "gl": "A froita neste cesto, a pelota naquel. Toca o cesto.",
         "es": "La fruta en esta cesta, la pelota en aquella. Toca la cesta."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Froitas de cores» · máis): \"A red apple. Touch red.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Frutas de colores» · más): \"A red apple. Touch red.\", al aire libre con su gesto.",
-       "en": "A red apple. Touch red.",
-       "xesto": {
-        "gl": "Unha mazá vermella. Toca vermello.",
-        "es": "Una manzana roja. Toca rojo."
        }
       }
      }
@@ -16904,6 +17516,11 @@
      "de": "flower",
      "tipo": "tipo",
      "a": "tree"
+    },
+    {
+     "de": "seed",
+     "tipo": "sensacion",
+     "a": "sprouting"
     }
    ],
    "repasa": [
@@ -17015,6 +17632,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A sprouting seed. Touch sprouting.",
+     "es": "Semilla: brotando. Toca: brotando.",
+     "gl": "Semente: brotando. Toca: brotando.",
+     "palabras": [
+      "sprouting",
+      "seed"
+     ],
+     "respuesta": "sprouting",
+     "opciones": [
+      "hands",
+      "seed",
+      "sprouting"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Flower and tree go together. Touch the flower.",
      "es": "Flor y árbol van juntos. Toca: flor.",
      "gl": "Flor e árbore van xuntos. Toca: flor.",
@@ -17024,9 +17657,9 @@
      ],
      "respuesta": "flower",
      "opciones": [
-      "seed",
-      "grow",
-      "flower"
+      "water",
+      "flower",
+      "grow"
      ]
     },
     {
@@ -17040,9 +17673,9 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "flower",
       "water",
-      "grow"
+      "flower",
+      "sun"
      ]
     },
     {
@@ -17056,9 +17689,9 @@
      ],
      "respuesta": "sun",
      "opciones": [
-      "sun",
-      "flower",
-      "water"
+      "water",
+      "tree",
+      "sun"
      ]
     },
     {
@@ -17072,9 +17705,9 @@
      ],
      "respuesta": "tree",
      "opciones": [
-      "water",
-      "sun",
-      "tree"
+      "rain",
+      "tree",
+      "sun"
      ]
     }
    ],
@@ -17127,6 +17760,16 @@
      "significado": {
       "gl": "Semente",
       "es": "Semilla"
+     }
+    },
+    "sprouting": {
+     "clave": "sprouting",
+     "id": "0_2.abril.s3.sprouting",
+     "en": "Sprouting",
+     "lamina": "pal_sprouting",
+     "significado": {
+      "gl": "Brotando",
+      "es": "Brotando"
      }
     },
     "sun": {
@@ -17328,21 +17971,21 @@
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Sementes que medran» · máis): \"A big tree. Touch the tree.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Semillas que crecen» · más): \"A big tree. Touch the tree.\", con voz suave antes del cuento.",
+       "gl": "Antes de durmir (escena «Sementes que medran» · máis): \"A sprouting seed. Touch sprouting.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Semillas que crecen» · más): \"A sprouting seed. Touch sprouting.\", con voz suave antes del cuento.",
+       "en": "A sprouting seed. Touch sprouting.",
+       "xesto": {
+        "gl": "Semente: brotando. Toca: brotando.",
+        "es": "Semilla: brotando. Toca: brotando."
+       }
+      },
+      "parque": {
+       "gl": "No parque (escena «Sementes que medran» · máis): \"A big tree. Touch the tree.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Semillas que crecen» · más): \"A big tree. Touch the tree.\", al aire libre con su gesto.",
        "en": "A big tree. Touch the tree.",
        "xesto": {
         "gl": "Unha árbore grande. Toca a árbore.",
         "es": "Un árbol grande. Toca el árbol."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Sementes que medran» · máis): \"After the rain, a flower. Touch the flower.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Semillas que crecen» · más): \"After the rain, a flower. Touch the flower.\", al aire libre con su gesto.",
-       "en": "After the rain, a flower. Touch the flower.",
-       "xesto": {
-        "gl": "Despois da chuvia, unha flor. Toca a flor.",
-        "es": "Después de la lluvia, una flor. Toca la flor."
        }
       }
      }
@@ -17468,6 +18111,11 @@
      "de": "drum",
      "tipo": "sonido",
      "a": "fingers"
+    },
+    {
+     "de": "drum",
+     "tipo": "accion",
+     "a": "drum fingers"
     }
    ],
    "repasa": [
@@ -17576,6 +18224,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Drum fingers on the drum. Touch drum fingers.",
+     "es": "Tambor: tamborilear. Toca: tamborilear.",
+     "gl": "Tambor: tamborilar. Toca: tamborilar.",
+     "palabras": [
+      "drum fingers",
+      "drum"
+     ],
+     "respuesta": "drum fingers",
+     "opciones": [
+      "clap",
+      "fingers",
+      "drum fingers"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Brush and towel go together. Touch the brush.",
      "es": "Pincel y toalla van juntos. Toca: pincel.",
      "gl": "Pincel e toalla van xuntos. Toca: pincel.",
@@ -17585,24 +18249,8 @@
      ],
      "respuesta": "brush",
      "opciones": [
-      "fingers",
-      "hands",
-      "brush"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Drum and fingers go together. Touch the drum.",
-     "es": "Tambor y dedos van juntos. Toca: tambor.",
-     "gl": "Tambor e dedos van xuntos. Toca: tambor.",
-     "palabras": [
-      "drum",
-      "fingers"
-     ],
-     "respuesta": "drum",
-     "opciones": [
       "towel",
-      "drum",
+      "brush",
       "hands"
      ]
     },
@@ -17652,6 +18300,16 @@
      "significado": {
       "gl": "Tambor",
       "es": "Tambor"
+     }
+    },
+    "drum fingers": {
+     "clave": "drum fingers",
+     "id": "0_2.abril.s4.drum-fingers",
+     "en": "Drum fingers",
+     "lamina": "pal_drum_fingers",
+     "significado": {
+      "gl": "Tamborilar",
+      "es": "Tamborilear"
      }
     },
     "fingers": {
@@ -17846,21 +18504,21 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Dedos que bailan» · máis): \"Drum and fingers go together. Touch the drum.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Dedos que bailan» · más): \"Drum and fingers go together. Touch the drum.\", al sentar a la mesa.",
-       "en": "Drum and fingers go together. Touch the drum.",
-       "xesto": {
-        "gl": "Tambor e dedos van xuntos. Toca: tambor.",
-        "es": "Tambor y dedos van juntos. Toca: tambor."
-       }
-      },
-      "coche": {
-       "gl": "No coche (escena «Dedos que bailan» · máis): \"Brush and towel go together. Touch the brush.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Dedos que bailan» · más): \"Brush and towel go together. Touch the brush.\", mirando por la ventana en la silla.",
+       "gl": "Na comida (escena «Dedos que bailan» · máis): \"Brush and towel go together. Touch the brush.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Dedos que bailan» · más): \"Brush and towel go together. Touch the brush.\", al sentar a la mesa.",
        "en": "Brush and towel go together. Touch the brush.",
        "xesto": {
         "gl": "Pincel e toalla van xuntos. Toca: pincel.",
         "es": "Pincel y toalla van juntos. Toca: pincel."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Dedos que bailan» · máis): \"Drum fingers on the drum. Touch drum fingers.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Dedos que bailan» · más): \"Drum fingers on the drum. Touch drum fingers.\", mirando por la ventana en la silla.",
+       "en": "Drum fingers on the drum. Touch drum fingers.",
+       "xesto": {
+        "gl": "Tambor: tamborilar. Toca: tamborilar.",
+        "es": "Tambor: tamborilear. Toca: tamborilear."
        }
       },
       "vestirse": {
@@ -18603,6 +19261,11 @@
      "de": "sponge",
      "tipo": "lugar",
      "a": "bath"
+    },
+    {
+     "de": "towel",
+     "tipo": "accion",
+     "a": "pat dry"
     }
    ],
    "repasa": [
@@ -18714,6 +19377,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Pat dry with the towel. Touch pat dry.",
+     "es": "Toalla: secar a toquecitos. Toca: secar a toquecitos.",
+     "gl": "Toalla: secar a palmadiñas. Toca: secar a palmadiñas.",
+     "palabras": [
+      "pat dry",
+      "towel"
+     ],
+     "respuesta": "pat dry",
+     "opciones": [
+      "tummy",
+      "bath",
+      "pat dry"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Soap and bath go together. Touch the soap.",
      "es": "Jabón y baño van juntos. Toca: jabón.",
      "gl": "Xabón e baño van xuntos. Toca: xabón.",
@@ -18723,25 +19402,9 @@
      ],
      "respuesta": "soap",
      "opciones": [
-      "bath",
-      "towel",
-      "soap"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Towel and bath go together. Touch the towel.",
-     "es": "Toalla y baño van juntos. Toca: toalla.",
-     "gl": "Toalla e baño van xuntos. Toca: toalla.",
-     "palabras": [
-      "towel",
-      "bath"
-     ],
-     "respuesta": "towel",
-     "opciones": [
       "duck",
-      "towel",
-      "soap"
+      "soap",
+      "towel"
      ]
     },
     {
@@ -18796,6 +19459,16 @@
      "significado": {
       "gl": "Pato",
       "es": "Pato"
+     }
+    },
+    "pat dry": {
+     "clave": "pat dry",
+     "id": "0_2.maio.s2.pat-dry",
+     "en": "Pat dry",
+     "lamina": "pal_pat_dry",
+     "significado": {
+      "gl": "Secar a palmadiñas",
+      "es": "Secar a toquecitos"
      }
     },
     "soap": {
@@ -19009,21 +19682,21 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «O baño agarimoso» · máis): \"Towel and bath go together. Touch the towel.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «El baño cariñoso» · más): \"Towel and bath go together. Touch the towel.\", mirando por la ventana en la silla.",
-       "en": "Towel and bath go together. Touch the towel.",
-       "xesto": {
-        "gl": "Toalla e baño van xuntos. Toca: toalla.",
-        "es": "Toalla y baño van juntos. Toca: toalla."
-       }
-      },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «O baño agarimoso» · máis): \"Soap and bath go together. Touch the soap.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «El baño cariñoso» · más): \"Soap and bath go together. Touch the soap.\", mientras ponemos la ropa.",
+       "gl": "No coche (escena «O baño agarimoso» · máis): \"Soap and bath go together. Touch the soap.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «El baño cariñoso» · más): \"Soap and bath go together. Touch the soap.\", mirando por la ventana en la silla.",
        "en": "Soap and bath go together. Touch the soap.",
        "xesto": {
         "gl": "Xabón e baño van xuntos. Toca: xabón.",
         "es": "Jabón y baño van juntos. Toca: jabón."
+       }
+      },
+      "vestirse": {
+       "gl": "Ao vestirse (escena «O baño agarimoso» · máis): \"Pat dry with the towel. Touch pat dry.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «El baño cariñoso» · más): \"Pat dry with the towel. Touch pat dry.\", mientras ponemos la ropa.",
+       "en": "Pat dry with the towel. Touch pat dry.",
+       "xesto": {
+        "gl": "Toalla: secar a palmadiñas. Toca: secar a palmadiñas.",
+        "es": "Toalla: secar a toquecitos. Toca: secar a toquecitos."
        }
       },
       "durmir": {
@@ -19167,6 +19840,11 @@
      "de": "soap",
      "tipo": "partes",
      "a": "bubbles"
+    },
+    {
+     "de": "towel",
+     "tipo": "accion",
+     "a": "dry off"
     }
    ],
    "repasa": [
@@ -19280,6 +19958,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Dry off with the towel. Touch dry off.",
+     "es": "Toalla: secarse. Toca: secarse.",
+     "gl": "Toalla: secarse. Toca: secarse.",
+     "palabras": [
+      "dry off",
+      "towel"
+     ],
+     "respuesta": "dry off",
+     "opciones": [
+      "duck",
+      "soap",
+      "dry off"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Water and soap go together. Touch the water.",
      "es": "Agua y jabón van juntos. Toca: agua.",
      "gl": "Auga e xabón van xuntos. Toca: auga.",
@@ -19289,24 +19983,8 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "soap",
-      "hands",
-      "water"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Towel and dry go together. Touch the towel.",
-     "es": "Toalla y seco, seca van juntos. Toca: toalla.",
-     "gl": "Toalla e seco, seca van xuntos. Toca: toalla.",
-     "palabras": [
       "towel",
-      "dry"
-     ],
-     "respuesta": "towel",
-     "opciones": [
       "water",
-      "towel",
       "hands"
      ]
     },
@@ -19356,6 +20034,16 @@
      "significado": {
       "gl": "Seco, seca",
       "es": "Seco, seca"
+     }
+    },
+    "dry off": {
+     "clave": "dry off",
+     "id": "0_2.maio.s3.dry-off",
+     "en": "Dry off",
+     "lamina": "pal_dry_off",
+     "significado": {
+      "gl": "Secarse",
+      "es": "Secarse"
      }
     },
     "duck": {
@@ -19550,21 +20238,21 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Mans limpas» · máis): \"Towel and dry go together. Touch the towel.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Manos limpias» · más): \"Towel and dry go together. Touch the towel.\", al sentar a la mesa.",
-       "en": "Towel and dry go together. Touch the towel.",
-       "xesto": {
-        "gl": "Toalla e seco, seca van xuntos. Toca: toalla.",
-        "es": "Toalla y seco, seca van juntos. Toca: toalla."
-       }
-      },
-      "coche": {
-       "gl": "No coche (escena «Mans limpas» · máis): \"Water and soap go together. Touch the water.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Manos limpias» · más): \"Water and soap go together. Touch the water.\", mirando por la ventana en la silla.",
+       "gl": "Na comida (escena «Mans limpas» · máis): \"Water and soap go together. Touch the water.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Manos limpias» · más): \"Water and soap go together. Touch the water.\", al sentar a la mesa.",
        "en": "Water and soap go together. Touch the water.",
        "xesto": {
         "gl": "Auga e xabón van xuntos. Toca: auga.",
         "es": "Agua y jabón van juntos. Toca: agua."
+       }
+      },
+      "coche": {
+       "gl": "No coche (escena «Mans limpas» · máis): \"Dry off with the towel. Touch dry off.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Manos limpias» · más): \"Dry off with the towel. Touch dry off.\", mirando por la ventana en la silla.",
+       "en": "Dry off with the towel. Touch dry off.",
+       "xesto": {
+        "gl": "Toalla: secarse. Toca: secarse.",
+        "es": "Toalla: secarse. Toca: secarse."
        }
       },
       "vestirse": {
@@ -19717,6 +20405,11 @@
      "de": "hands",
      "tipo": "accion",
      "a": "bubbles"
+    },
+    {
+     "de": "bubbles",
+     "tipo": "sensacion",
+     "a": "floating"
     }
    ],
    "repasa": [
@@ -19831,6 +20524,22 @@
     },
     {
      "tipo": "toca",
+     "en": "Floating bubbles. Touch floating.",
+     "es": "Burbujas: flotante. Toca: flotante.",
+     "gl": "Burbullas: flotante. Toca: flotante.",
+     "palabras": [
+      "floating",
+      "bubbles"
+     ],
+     "respuesta": "floating",
+     "opciones": [
+      "water",
+      "bubbles",
+      "floating"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Fly and bubbles go together. Touch fly.",
      "es": "Volar y burbujas van juntos. Toca: volar.",
      "gl": "Voar e burbullas van xuntos. Toca: voar.",
@@ -19840,9 +20549,9 @@
      ],
      "respuesta": "fly",
      "opciones": [
-      "bubbles",
-      "light",
-      "fly"
+      "shadow",
+      "fly",
+      "light"
      ]
     },
     {
@@ -19856,9 +20565,9 @@
      ],
      "respuesta": "dog",
      "opciones": [
-      "light",
       "dog",
-      "fly"
+      "light",
+      "shadow"
      ]
     },
     {
@@ -19872,9 +20581,9 @@
      ],
      "respuesta": "hands",
      "opciones": [
-      "hands",
-      "light",
-      "shadow"
+      "shadow",
+      "dog",
+      "hands"
      ]
     }
    ],
@@ -19897,6 +20606,16 @@
      "significado": {
       "gl": "Can",
       "es": "Perro"
+     }
+    },
+    "floating": {
+     "clave": "floating",
+     "id": "0_2.maio.s4.floating",
+     "en": "Floating",
+     "lamina": "pal_floating",
+     "significado": {
+      "gl": "Flotante",
+      "es": "Flotante"
      }
     },
     "fly": {
@@ -20119,30 +20838,30 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Burbullas» · máis): \"Your hands make a shadow. Touch the hands.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Burbujas» · más): \"Your hands make a shadow. Touch the hands.\", mientras ponemos la ropa.",
+       "gl": "Ao vestirse (escena «Burbullas» · máis): \"Floating bubbles. Touch floating.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Burbujas» · más): \"Floating bubbles. Touch floating.\", mientras ponemos la ropa.",
+       "en": "Floating bubbles. Touch floating.",
+       "xesto": {
+        "gl": "Burbullas: flotante. Toca: flotante.",
+        "es": "Burbujas: flotante. Toca: flotante."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Burbullas» · máis): \"Your hands make a shadow. Touch the hands.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Burbujas» · más): \"Your hands make a shadow. Touch the hands.\", con voz suave antes del cuento.",
        "en": "Your hands make a shadow. Touch the hands.",
        "xesto": {
         "gl": "As túas mans fan unha sombra. Toca as mans.",
         "es": "Tus manos hacen una sombra. Toca las manos."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Burbullas» · máis): \"Light off: bye, shadow. Touch the shadow.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Burbujas» · más): \"Light off: bye, shadow. Touch the shadow.\", con voz suave antes del cuento.",
+      "parque": {
+       "gl": "No parque (escena «Burbullas» · máis): \"Light off: bye, shadow. Touch the shadow.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Burbujas» · más): \"Light off: bye, shadow. Touch the shadow.\", al aire libre con su gesto.",
        "en": "Light off: bye, shadow. Touch the shadow.",
        "xesto": {
         "gl": "Luz apagada: adeus, sombra. Toca a sombra.",
         "es": "Luz apagada: adiós, sombra. Toca la sombra."
-       }
-      },
-      "parque": {
-       "gl": "No parque (escena «Burbullas» · máis): \"A dog shadow on the wall. Woof! Touch the dog.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Burbujas» · más): \"A dog shadow on the wall. Woof! Touch the dog.\", al aire libre con su gesto.",
-       "en": "A dog shadow on the wall. Woof! Touch the dog.",
-       "xesto": {
-        "gl": "Unha sombra de can na parede. Guau! Toca o can.",
-        "es": "Una sombra de perro en la pared. ¡Guau! Toca el perro."
        }
       }
      }
@@ -20273,6 +20992,11 @@
      "de": "sun",
      "tipo": "estacion",
      "a": "sea"
+    },
+    {
+     "de": "sea",
+     "tipo": "sensacion",
+     "a": "sparkling sea"
     }
    ],
    "repasa": [
@@ -20384,18 +21108,18 @@
     },
     {
      "tipo": "toca",
-     "en": "Sea and sand go together. Touch the sea.",
-     "es": "Mar y arena van juntos. Toca: mar.",
-     "gl": "Mar e area van xuntos. Toca: mar.",
+     "en": "Look at the sparkling sea. Touch sparkling sea.",
+     "es": "Mar: mar brillante. Toca: mar brillante.",
+     "gl": "Mar: mar brillante. Toca: mar brillante.",
      "palabras": [
-      "sea",
-      "sand"
-     ],
-     "respuesta": "sea",
-     "opciones": [
-      "sand",
-      "water",
+      "sparkling sea",
       "sea"
+     ],
+     "respuesta": "sparkling sea",
+     "opciones": [
+      "splash",
+      "sea",
+      "sparkling sea"
      ]
     },
     {
@@ -20502,6 +21226,16 @@
      "significado": {
       "gl": "Mar",
       "es": "Mar"
+     }
+    },
+    "sparkling sea": {
+     "clave": "sparkling sea",
+     "id": "0_2.xuno.s1.sparkling-sea",
+     "en": "Sparkling sea",
+     "lamina": "pal_sparkling_sea",
+     "significado": {
+      "gl": "Mar brillante",
+      "es": "Mar brillante"
      }
     },
     "splash": {
@@ -20713,12 +21447,12 @@
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «O mar e a praia» · máis): \"Sea and sand go together. Touch the sea.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «El mar y la playa» · más): \"Sea and sand go together. Touch the sea.\", con voz suave antes del cuento.",
-       "en": "Sea and sand go together. Touch the sea.",
+       "gl": "Antes de durmir (escena «O mar e a praia» · máis): \"Look at the sparkling sea. Touch sparkling sea.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «El mar y la playa» · más): \"Look at the sparkling sea. Touch sparkling sea.\", con voz suave antes del cuento.",
+       "en": "Look at the sparkling sea. Touch sparkling sea.",
        "xesto": {
-        "gl": "Mar e area van xuntos. Toca: mar.",
-        "es": "Mar y arena van juntos. Toca: mar."
+        "gl": "Mar: mar brillante. Toca: mar brillante.",
+        "es": "Mar: mar brillante. Toca: mar brillante."
        }
       },
       "parque": {
@@ -21973,6 +22707,11 @@
      "de": "hug",
      "tipo": "accion",
      "a": "teddy"
+    },
+    {
+     "de": "teddy",
+     "tipo": "sensacion",
+     "a": "treasured"
     }
    ],
    "repasa": [
@@ -22084,6 +22823,22 @@
     },
     {
      "tipo": "toca",
+     "en": "A treasured teddy. Touch treasured.",
+     "es": "Osito de peluche: querido. Toca: querido.",
+     "gl": "Osiño de peluche: querido. Toca: querido.",
+     "palabras": [
+      "treasured",
+      "teddy"
+     ],
+     "respuesta": "treasured",
+     "opciones": [
+      "daddy",
+      "hello",
+      "treasured"
+     ]
+    },
+    {
+     "tipo": "toca",
      "en": "Kiss and hug go together. Touch kiss.",
      "es": "Besar y abrazar van juntos. Toca: besar.",
      "gl": "Bicar e abrazar van xuntos. Toca: bicar.",
@@ -22093,9 +22848,9 @@
      ],
      "respuesta": "kiss",
      "opciones": [
-      "hello",
-      "hug",
-      "kiss"
+      "smile",
+      "kiss",
+      "hug"
      ]
     },
     {
@@ -22109,9 +22864,9 @@
      ],
      "respuesta": "hug",
      "opciones": [
-      "smile",
       "hug",
-      "kiss"
+      "smile",
+      "baby"
      ]
     },
     {
@@ -22125,9 +22880,9 @@
      ],
      "respuesta": "smile",
      "opciones": [
-      "smile",
-      "hug",
-      "baby"
+      "baby",
+      "teddy",
+      "smile"
      ]
     },
     {
@@ -22141,25 +22896,9 @@
      ],
      "respuesta": "baby",
      "opciones": [
-      "smile",
-      "teddy",
-      "baby"
-     ]
-    },
-    {
-     "tipo": "toca",
-     "en": "Teddy and hug go together. Touch the teddy.",
-     "es": "Osito de peluche y abrazar van juntos. Toca: osito de peluche.",
-     "gl": "Osiño de peluche e abrazar van xuntos. Toca: osiño de peluche.",
-     "palabras": [
-      "teddy",
-      "hug"
-     ],
-     "respuesta": "teddy",
-     "opciones": [
       "mummy",
-      "teddy",
-      "baby"
+      "baby",
+      "teddy"
      ]
     }
    ],
@@ -22252,6 +22991,16 @@
      "significado": {
       "gl": "Osiño de peluche",
       "es": "Osito de peluche"
+     }
+    },
+    "treasured": {
+     "clave": "treasured",
+     "id": "0_2.xuno.s4.treasured",
+     "en": "Treasured",
+     "lamina": "pal_xesto_treasured",
+     "significado": {
+      "gl": "Querido",
+      "es": "Querido"
      }
     }
    },
@@ -22356,9 +23105,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Adeus, curso!», para quen xa as di: une as de hoxe coas que volven (Mummy e Daddy). Pregúntalle: «Teddy and hug go together. Touch the teddy.»",
-     "es": "Escena «¡Adiós, curso!», para quien ya las dice: une las de hoy con las que vuelven (Mummy y Daddy). Pregúntale: «Teddy and hug go together. Touch the teddy.»",
-     "en": "Teddy and hug go together. Touch the teddy.",
+     "gl": "Escena «Adeus, curso!», para quen xa as di: une as de hoxe coas que volven (Mummy e Daddy). Pregúntalle: «Baby and smile go together. Touch the baby.»",
+     "es": "Escena «¡Adiós, curso!», para quien ya las dice: une las de hoy con las que vuelven (Mummy y Daddy). Pregúntale: «Baby and smile go together. Touch the baby.»",
+     "en": "Baby and smile go together. Touch the baby.",
      "pezas": [
       {
        "en": "Mummy",
@@ -22387,48 +23136,48 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Adeus, curso!» · máis): \"Teddy and hug go together. Touch the teddy.\", mentres botas a auga.",
-       "es": "En el baño (escena «¡Adiós, curso!» · más): \"Teddy and hug go together. Touch the teddy.\", mientras echas el agua.",
-       "en": "Teddy and hug go together. Touch the teddy.",
-       "xesto": {
-        "gl": "Osiño de peluche e abrazar van xuntos. Toca: osiño de peluche.",
-        "es": "Osito de peluche y abrazar van juntos. Toca: osito de peluche."
-       }
-      },
-      "comida": {
-       "gl": "Na comida (escena «Adeus, curso!» · máis): \"Baby and smile go together. Touch the baby.\", ao sentar á mesa.",
-       "es": "En la comida (escena «¡Adiós, curso!» · más): \"Baby and smile go together. Touch the baby.\", al sentar a la mesa.",
+       "gl": "No baño (escena «Adeus, curso!» · máis): \"Baby and smile go together. Touch the baby.\", mentres botas a auga.",
+       "es": "En el baño (escena «¡Adiós, curso!» · más): \"Baby and smile go together. Touch the baby.\", mientras echas el agua.",
        "en": "Baby and smile go together. Touch the baby.",
        "xesto": {
         "gl": "Bebé e sorrir van xuntos. Toca: bebé.",
         "es": "Bebé y sonreír van juntos. Toca: bebé."
        }
       },
-      "coche": {
-       "gl": "No coche (escena «Adeus, curso!» · máis): \"Smile and hello go together. Touch smile.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «¡Adiós, curso!» · más): \"Smile and hello go together. Touch smile.\", mirando por la ventana en la silla.",
+      "comida": {
+       "gl": "Na comida (escena «Adeus, curso!» · máis): \"Smile and hello go together. Touch smile.\", ao sentar á mesa.",
+       "es": "En la comida (escena «¡Adiós, curso!» · más): \"Smile and hello go together. Touch smile.\", al sentar a la mesa.",
        "en": "Smile and hello go together. Touch smile.",
        "xesto": {
         "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
         "es": "Sonreír y hola van juntos. Toca: sonreír."
        }
       },
-      "vestirse": {
-       "gl": "Ao vestirse (escena «Adeus, curso!» · máis): \"Hug and kiss go together. Touch hug.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¡Adiós, curso!» · más): \"Hug and kiss go together. Touch hug.\", mientras ponemos la ropa.",
+      "coche": {
+       "gl": "No coche (escena «Adeus, curso!» · máis): \"Hug and kiss go together. Touch hug.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «¡Adiós, curso!» · más): \"Hug and kiss go together. Touch hug.\", mirando por la ventana en la silla.",
        "en": "Hug and kiss go together. Touch hug.",
        "xesto": {
         "gl": "Abrazar e bicar van xuntos. Toca: abrazar.",
         "es": "Abrazar y besar van juntos. Toca: abrazar."
        }
       },
-      "durmir": {
-       "gl": "Antes de durmir (escena «Adeus, curso!» · máis): \"Kiss and hug go together. Touch kiss.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «¡Adiós, curso!» · más): \"Kiss and hug go together. Touch kiss.\", con voz suave antes del cuento.",
+      "vestirse": {
+       "gl": "Ao vestirse (escena «Adeus, curso!» · máis): \"Kiss and hug go together. Touch kiss.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¡Adiós, curso!» · más): \"Kiss and hug go together. Touch kiss.\", mientras ponemos la ropa.",
        "en": "Kiss and hug go together. Touch kiss.",
        "xesto": {
         "gl": "Bicar e abrazar van xuntos. Toca: bicar.",
         "es": "Besar y abrazar van juntos. Toca: besar."
+       }
+      },
+      "durmir": {
+       "gl": "Antes de durmir (escena «Adeus, curso!» · máis): \"A treasured teddy. Touch treasured.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «¡Adiós, curso!» · más): \"A treasured teddy. Touch treasured.\", con voz suave antes del cuento.",
+       "en": "A treasured teddy. Touch treasured.",
+       "xesto": {
+        "gl": "Osiño de peluche: querido. Toca: querido.",
+        "es": "Osito de peluche: querido. Toca: querido."
        }
       },
       "parque": {

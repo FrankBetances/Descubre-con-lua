@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -29,6 +30,33 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "tools"))
 from gen_escenas import nombra  # noqa: E402
+
+IRREG_PASADO = ("was were did had went came fell grew ran saw ate made took gave found flew "
+                "swam sang told got built caught drew threw wrote read").split()
+TIEMPOS = {"curso_3_4": ["presente continuo"], "curso_4_5": ["pasado"],
+           "curso_5_6": ["pasado", "futuro"]}
+
+
+def tiempo(texto: str, t: str) -> bool:
+    tl = texto.lower()
+    if t == "presente continuo":
+        return bool(re.search(r"\b(is|are|am|'re|'s)\s+\w+ing\b", tl))
+    if t == "pasado":
+        return bool(re.search(r"\b(%s|yesterday|last year|long ago)\b" % "|".join(IRREG_PASADO), tl)
+                    or re.search(r"\b(?!red\b|bed\b)\w{3,}ed\b", tl))
+    return bool(re.search(r"\b(will|going to|'ll|tomorrow)\b", tl))
+
+
+def _categorias() -> dict[str, str]:
+    cat: dict[str, str] = {}
+    for f in (RAIZ / "assets" / "content" / "tpr").glob("curso_*/tpr.*.json"):
+        for s in json.loads(f.read_text(encoding="utf-8"))["semanas"]:
+            for w in s["palabras"]:
+                cat.setdefault(w["en"].lower().strip(" !?.,"), w["category"])
+    return cat
+
+
+CATEG = _categorias()
 from voice_corpus import collect_locutions, estilo_ingles, normalize, voice_id  # noqa: E402
 # Los tipos que la tarjeta de Hoy sabe decir (escena_da_semana_card.dart).
 TIPOS = {"accion", "color", "con", "contiene", "contrario", "estacion", "lugar",
@@ -105,6 +133,19 @@ def main() -> int:
             if len(e["cadena"]) > 13:
                 fallos.append(f"{n}: {len(e['cadena'])} preguntas, la sesión de 5 minutos admite 13")
             unidas = {x for c in e["conexiones"] for x in (c["de"], c["a"])}
+            # Tarea 6: sustantivo unido a un verbo y a un adjetivo, y el tiempo
+            # verbal de su edad (Cambridge): 3 a 4 presente continuo; 4 a 5
+            # pasado; 5 a 6 pasado y futuro (tools/escenas/asociar.py).
+            pares = [{CATEG.get(c["de"]), CATEG.get(c["a"])} for c in e["conexiones"]]
+            if not any({"noun", "verb"} <= par for par in pares):
+                fallos.append(f"{n}: ningún sustantivo conectado con un verbo")
+            if not any({"noun", "adjective"} <= par for par in pares):
+                fallos.append(f"{n}: ningún sustantivo conectado con un adjetivo")
+            texto = " ".join([p["en"] for p in e["cadena"]]
+                             + [d.get("en", "") + " " + d.get("r_en", "") for d in e.get("dialogo", [])])
+            for t in TIEMPOS.get(curso, []):
+                if not tiempo(texto, t):
+                    fallos.append(f"{n}: ninguna frase en {t}")
             for k in [e["centro"], *e["satelites"]]:
                 if k not in unidas:
                     fallos.append(f"{n}: {k} no está conectada con ninguna palabra")
