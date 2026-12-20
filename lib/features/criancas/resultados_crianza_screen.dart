@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/brand/imaxe_escena.dart';
 import '../../core/curriculum/escenas.dart';
+import '../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../core/localization/app_language.dart';
 import '../../core/storage/calendario_store.dart';
 import '../../core/theme/app_theme.dart';
@@ -693,6 +694,32 @@ class _BarraSemana extends StatelessWidget {
 /// su lámina y su estrella. La familia marca como importantes las que quiera;
 /// esas pasan a prioritarias en la sesión de casa y se repiten hasta
 /// dominarlas. Las demás siguen entrando con la escena de su semana.
+/// Tarea 4 (O-20261215-1, O-20261218-1): lo que el motor de repetición hace
+/// con una palabra, dicho a la familia. Prioritaria: de 30 a 40 veces;
+/// frecuente: de 20 a 29; complementaria: apoyo con la escena, hasta 12.
+String textoRepeticions(
+  TprWord w,
+  WordImportanceProgress st,
+  AppLanguage lang,
+) {
+  final isGl = lang == AppLanguage.gl;
+  final n = st.exposureCount;
+  if (st.masteryStage == WordMasteryStage.mastered) {
+    return isGl
+        ? 'Dominada: $n veces. Volve unha vez ao mes.'
+        : 'Dominada: $n veces. Vuelve una vez al mes.';
+  }
+  if (w.esPrioritaria) {
+    return isGl ? 'Leva $n de 30 a 40 veces' : 'Lleva $n de 30 a 40 veces';
+  }
+  if (w.esFrecuente) {
+    return isGl ? 'Leva $n de 20 a 29 veces' : 'Lleva $n de 20 a 29 veces';
+  }
+  return isGl
+      ? 'Apoio coa escena: $n de ata 12 veces'
+      : 'Apoyo con la escena: $n de hasta 12 veces';
+}
+
 class _TodasDaSemana extends StatelessWidget {
   const _TodasDaSemana({
     super.key,
@@ -762,6 +789,12 @@ class _TodasDaSemana extends StatelessWidget {
             Builder(builder: (context) {
               final importante = store.eImportante(crianzaId, w.en);
               final significado = isGl ? w.gl : w.es;
+              final perfil = store.repeticionDe(crianzaId);
+              final repeticions = textoRepeticions(
+                TprImportanceRepetitionEngine.paraFamilia(w, perfil),
+                perfil.progressFor(w.id),
+                lang,
+              );
               return Padding(
                 padding: const EdgeInsets.only(bottom: 6),
                 child: Semantics(
@@ -823,6 +856,18 @@ class _TodasDaSemana extends StatelessWidget {
                                         fontSize: 13.5,
                                         height: 1.3,
                                         color: AppTheme.textSecondary,
+                                      ),
+                                    ),
+                                    // Tarea 4: el motor de repetición, a
+                                    // la vista: cuántas veces lleva y su meta.
+                                    Text(
+                                      repeticions,
+                                      key: ValueKey('repeticions_${w.en}'),
+                                      style: TextStyle(
+                                        fontSize: 13,
+                                        height: 1.3,
+                                        fontWeight: FontWeight.w700,
+                                        color: acento,
                                       ),
                                     ),
                                   ],

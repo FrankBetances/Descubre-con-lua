@@ -232,6 +232,14 @@ void main() {
       find.descendant(of: boton, matching: find.byIcon(Icons.star_rounded)),
       findsOneWidget,
     );
+    // Tarea 4: el motor, a la vista. La elegida pasa a la meta de 30 a 40.
+    expect(
+      find.descendant(
+        of: boton,
+        matching: find.text('Lleva 0 de 30 a 40 veces'),
+      ),
+      findsOneWidget,
+    );
     final enCasa = TprImportanceRepetitionEngine.orderedHomeEligibleWords(
       curso,
       profile: store.repeticionDe('n1'),
@@ -240,5 +248,48 @@ void main() {
       enCasa.any((w) => w.id == ultima.id && w.esPrioritaria),
       isTrue,
     );
+  });
+
+  test(
+      'tarea 4: lo que la familia lee de cada palabra sale del motor: '
+      '30 a 40, 20 a 29, apoyo hasta 12 o dominada', () {
+    const base = TprWord(
+      id: 'x',
+      en: 'tree',
+      gl: 'árbore',
+      es: 'árbol',
+      tprAction: LocalizedString(gl: '', es: ''),
+      category: 'noun',
+    );
+    const lleva = WordImportanceProgress(exposureCount: 7);
+    expect(
+      textoRepeticions(base.conNivel('prioritaria'), lleva, AppLanguage.es),
+      'Lleva 7 de 30 a 40 veces',
+    );
+    expect(
+      textoRepeticions(base.conNivel('frecuente'), lleva, AppLanguage.es),
+      'Lleva 7 de 20 a 29 veces',
+    );
+    expect(
+      textoRepeticions(base.conNivel('complementaria'), lleva, AppLanguage.gl),
+      'Apoio coa escena: 7 de ata 12 veces',
+    );
+    expect(
+      textoRepeticions(
+        base.conNivel('prioritaria'),
+        const WordImportanceProgress(
+          exposureCount: 32,
+          masteryStage: WordMasteryStage.mastered,
+        ),
+        AppLanguage.es,
+      ),
+      'Dominada: 32 veces. Vuelve una vez al mes.',
+    );
+    // Las cifras del texto son las del motor, no otras.
+    expect(TprImportanceRepetitionEngine.prioritariaMinExposures, 30);
+    expect(TprImportanceRepetitionEngine.prioritariaMaxExposures, 40);
+    expect(TprImportanceRepetitionEngine.frecuenteMinExposures, 20);
+    expect(TprImportanceRepetitionEngine.frecuenteMaxExposures, 29);
+    expect(TprImportanceRepetitionEngine.complementariaMaxSupportExposures, 12);
   });
 }
