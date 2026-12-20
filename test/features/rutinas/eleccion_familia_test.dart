@@ -13,6 +13,8 @@ import 'package:descubre_con_lua/data/models/leccion_model.dart';
 import 'package:descubre_con_lua/data/models/tpr_curriculum_scheduler.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/marcar_palabras_screen.dart';
+import 'package:descubre_con_lua/features/criancas/resultados_crianza_screen.dart';
+import 'package:descubre_con_lua/features/docentes/widgets/hoxe_na_aula.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -166,5 +168,77 @@ void main() {
     await Pasarela.asentar(tester);
     expect(store.eImportante('n1', 'Tree'), isFalse);
     expect(find.text('Marcar como importante'), findsOneWidget);
+  });
+
+  testWidgets(
+      'tarea 3: en Academy, Resultados del niño, salen TODAS las palabras de '
+      'la semana con su estrella; tocar una la hace importante y la sesión '
+      'de casa la repite como prioritaria', (tester) async {
+    tester.view.physicalSize = const Size(412, 30000);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
+    final agora = DateTime(2026, 10, 6, 10);
+    final toca = DiaQueToca.para(agora: agora);
+    final curso = programa.curso('curso_4_5')!;
+    final semana = curso.semana(toca.dia.mesCalendario, toca.dia.semana)!;
+    expect(semana.palabras.length, greaterThan(4));
+    final store = CriancasStore.enMemoria(const [
+      Crianza(id: 'n1', nome: 'Noa', idade: 4, curso: 'curso_4_5'),
+    ]);
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.temaFamilias,
+        home: ResultadosCrianzaScreen(
+          store: store,
+          language: AppLanguage.es,
+          onLanguageChanged: (_) {},
+          agora: agora,
+        ),
+      ),
+    );
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 600)),
+    );
+    await Pasarela.asentar(tester);
+
+    final tarxeta = find.byKey(const Key('resultados_todas_semana'));
+    expect(tarxeta, findsOneWidget);
+    for (final w in semana.palabras) {
+      expect(
+        find.descendant(
+          of: tarxeta,
+          matching: find.byKey(ValueKey('todas_${w.en}_importante')),
+        ),
+        findsOneWidget,
+        reason: w.id,
+      );
+    }
+    expect(
+      find.text('Importantes: 0 de ${semana.palabras.length}'),
+      findsOneWidget,
+    );
+
+    final ultima = semana.palabras.last;
+    final boton = find.byKey(ValueKey('todas_${ultima.en}_importante'));
+    await tester.ensureVisible(boton);
+    await tester.tap(boton);
+    await Pasarela.asentar(tester);
+    expect(store.eImportante('n1', ultima.en), isTrue);
+    expect(
+      find.text('Importantes: 1 de ${semana.palabras.length}'),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: boton, matching: find.byIcon(Icons.star_rounded)),
+      findsOneWidget,
+    );
+    final enCasa = TprImportanceRepetitionEngine.orderedHomeEligibleWords(
+      curso,
+      profile: store.repeticionDe('n1'),
+    );
+    expect(
+      enCasa.any((w) => w.id == ultima.id && w.esPrioritaria),
+      isTrue,
+    );
   });
 }

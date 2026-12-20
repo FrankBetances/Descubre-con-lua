@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../../core/brand/imaxe_escena.dart';
 import '../../core/curriculum/escenas.dart';
 import '../../core/localization/app_language.dart';
 import '../../core/storage/calendario_store.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/cabecera.dart';
 import '../../data/models/leccion_model.dart';
+import '../../data/models/tpr_curriculum_scheduler.dart';
 import '../docentes/widgets/hoxe_na_aula.dart';
 import '../premios/medallas_widget.dart';
 import '../premios/premios_model.dart';
@@ -49,6 +51,13 @@ class ResultadosCrianzaScreen extends StatefulWidget {
 class _ResultadosCrianzaScreenState extends State<ResultadosCrianzaScreen> {
   late final Future<Leccions?> _leccions = Leccions.cargar().then<Leccions?>(
     (l) => l,
+    onError: (_) => null,
+  );
+  // O-20261218-1 (tarea 3): todas las palabras de la semana, para que la
+  // familia elija entre todas las que entran cuáles se repiten.
+  late final Future<ProgramaTpr?> _programa =
+      ProgramaTpr.cargar().then<ProgramaTpr?>(
+    (p) => p,
     onError: (_) => null,
   );
   late AppLanguage _lang = widget.language;
@@ -286,6 +295,26 @@ class _ResultadosCrianzaScreenState extends State<ResultadosCrianzaScreen> {
                   onCambiar: (o) => store.observar(c.id, semanaKey, p.en, o),
                 ),
           ],
+        ),
+        // O-20261218-1 (tarea 3): entran todas las palabras de la semana y la
+        // familia decide cuáles son las más importantes; esas se repiten.
+        FutureBuilder<ProgramaTpr?>(
+          future: _programa,
+          builder: (context, snap) {
+            final semana = snap.data
+                ?.curso(c.curso)
+                ?.semana(toca.dia.mesCalendario, toca.dia.semana);
+            if (semana == null || semana.palabras.isEmpty) {
+              return const SizedBox.shrink();
+            }
+            return _TodasDaSemana(
+              key: const Key('resultados_todas_semana'),
+              palabras: semana.palabras,
+              store: store,
+              crianzaId: c.id,
+              lang: lang,
+            );
+          },
         ),
         // La evolución: solo semanas con marcas.
         tarxeta(
@@ -654,6 +683,169 @@ class _BarraSemana extends StatelessWidget {
               ),
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// O-20261218-1 (tarea 3): todas las palabras TPR de la semana del niño, con
+/// su lámina y su estrella. La familia marca como importantes las que quiera;
+/// esas pasan a prioritarias en la sesión de casa y se repiten hasta
+/// dominarlas. Las demás siguen entrando con la escena de su semana.
+class _TodasDaSemana extends StatelessWidget {
+  const _TodasDaSemana({
+    super.key,
+    required this.palabras,
+    required this.store,
+    required this.crianzaId,
+    required this.lang,
+  });
+
+  final List<TprWord> palabras;
+  final CriancasStore store;
+  final String crianzaId;
+  final AppLanguage lang;
+
+  @override
+  Widget build(BuildContext context) {
+    final isGl = lang == AppLanguage.gl;
+    final acento = context.acento;
+    final elixidas =
+        palabras.where((w) => store.eImportante(crianzaId, w.en)).length;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 14),
+      padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+        border: Border.all(color: AppTheme.border),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            isGl
+                ? 'Todas as palabras desta semana'
+                : 'Todas las palabras de esta semana',
+            style: const TextStyle(
+              fontSize: 17,
+              fontWeight: FontWeight.w800,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            isGl
+                ? 'Entran as ${palabras.length}. Marca coa estrela as máis importantes para vós: esas repítense ata dominalas.'
+                : 'Entran las ${palabras.length}. Marca con la estrella las más importantes para vosotros: esas se repiten hasta dominarlas.',
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.35,
+              color: AppTheme.textSecondary,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            isGl
+                ? 'Importantes: $elixidas de ${palabras.length}'
+                : 'Importantes: $elixidas de ${palabras.length}',
+            key: const Key('todas_semana_contador'),
+            style: TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w800,
+              color: acento,
+            ),
+          ),
+          const SizedBox(height: 8),
+          for (final w in palabras)
+            Builder(builder: (context) {
+              final importante = store.eImportante(crianzaId, w.en);
+              final significado = isGl ? w.gl : w.es;
+              return Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Semantics(
+                  button: true,
+                  toggled: importante,
+                  label: '${w.en}: $significado',
+                  child: Material(
+                    key: ValueKey('todas_${w.en}_importante'),
+                    color: importante
+                        ? acento.withValues(alpha: 0.12)
+                        : Colors.white,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(12),
+                      side: BorderSide(
+                        color: importante ? acento : AppTheme.border,
+                        width: importante ? 1.8 : 1,
+                      ),
+                    ),
+                    child: InkWell(
+                      borderRadius: BorderRadius.circular(12),
+                      onTap: () => store.marcarImportante(
+                        crianzaId,
+                        w.en,
+                        !importante,
+                      ),
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(minHeight: 56),
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 6,
+                          ),
+                          child: Row(
+                            children: [
+                              if (w.lamina case final lam?) ...[
+                                LaminaPalabra(
+                                  clave: lam,
+                                  significado: significado,
+                                  lang: lang,
+                                  ancho: 56,
+                                ),
+                                const SizedBox(width: 10),
+                              ],
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      w.en,
+                                      style: const TextStyle(
+                                        fontSize: 16,
+                                        fontWeight: FontWeight.w800,
+                                        color: AppTheme.textPrimary,
+                                      ),
+                                    ),
+                                    Text(
+                                      significado,
+                                      style: const TextStyle(
+                                        fontSize: 13.5,
+                                        height: 1.3,
+                                        color: AppTheme.textSecondary,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              Icon(
+                                importante
+                                    ? Icons.star_rounded
+                                    : Icons.star_outline_rounded,
+                                color: importante
+                                    ? acento
+                                    : AppTheme.textSecondary,
+                                size: 26,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              );
+            }),
         ],
       ),
     );
