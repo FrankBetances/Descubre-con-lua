@@ -1,4 +1,13 @@
 #!/usr/bin/env bash
-# F-20261126-12: no sale ningún push con contenido generado desfasado.
 # Se activa con: git config core.hooksPath tools/git-hooks
-exec bash "$(git rev-parse --show-toplevel)/tools/generadores_al_dia.sh"
+# F-20261220-1: orden de Frank del 20/12/2026, «Está prohibido enviar nada a
+# ningún lugar, si no están los cambios». Ningún push, a ninguna rama, mientras
+# docs/DEFECTOS_ABIERTOS.md tenga un defecto abierto (una línea que empieza por «- »).
+raiz="$(git rev-parse --show-toplevel)"
+abiertos=$(sed -n '/^Abiertos:/,/^Cerrados:/p' "$raiz/docs/DEFECTOS_ABIERTOS.md" | grep -c '^- ')
+if [ "$abiertos" -gt 0 ]; then
+  echo "ALTO (F-20261220-1): hay $abiertos defectos abiertos en docs/DEFECTOS_ABIERTOS.md; no se envía nada." >&2
+  exit 1
+fi
+# F-20261126-12: no sale ningún push con contenido generado desfasado.
+exec bash "$raiz/tools/generadores_al_dia.sh"
