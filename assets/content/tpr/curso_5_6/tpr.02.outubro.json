@@ -26,7 +26,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 61.87,
+          "importancia": 62.79,
           "nivel": "prioritaria",
           "curriculum_order": 90
         },
@@ -98,7 +98,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 22.75,
+          "importancia": 22.59,
           "nivel": "prioritaria",
           "curriculum_order": 94
         },
@@ -153,7 +153,8 @@
           "semantic_field": "everyday_world",
           "importancia": 38.27,
           "nivel": "prioritaria",
-          "curriculum_order": 97
+          "curriculum_order": 97,
+          "lamina": "pal_xesto_sense"
         },
         {
           "id": "5_6.outubro.s1.sight",
@@ -187,7 +188,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "family_home",
-          "importancia": 48.04,
+          "importancia": 45.72,
           "nivel": "prioritaria",
           "curriculum_order": 99
         },
@@ -260,7 +261,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 42.96,
           "nivel": "prioritaria",
-          "curriculum_order": 103
+          "curriculum_order": 103,
+          "lamina": "pal_xesto_tune_in"
         },
         {
           "id": "5_6.outubro.s1.aromatic",
@@ -277,7 +279,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 104
+          "curriculum_order": 104,
+          "lamina": "pal_xesto_aromatic"
         },
         {
           "id": "5_6.outubro.s1.hearing",
@@ -312,7 +315,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.19,
           "nivel": "frecuente",
-          "curriculum_order": 106
+          "curriculum_order": 106,
+          "lamina": "pal_xesto_identify"
         },
         {
           "id": "5_6.outubro.s1.listen-with-your-eyes-closed",
@@ -329,7 +333,8 @@
           "semantic_field": "body_care",
           "importancia": 24.3,
           "nivel": "frecuente",
-          "curriculum_order": 107
+          "curriculum_order": 107,
+          "lamina": "pal_xesto_listen_with_your_eyes_closed"
         },
         {
           "id": "5_6.outubro.s1.sensory",
@@ -364,7 +369,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 25.97,
           "nivel": "frecuente",
-          "curriculum_order": 109
+          "curriculum_order": 109,
+          "lamina": "pal_xesto_sharp_eyed"
         },
         {
           "id": "5_6.outubro.s1.smell-sense",
@@ -417,7 +423,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 22.43,
           "nivel": "frecuente",
-          "curriculum_order": 112
+          "curriculum_order": 112,
+          "lamina": "pal_xesto_what_s_in_the_bag"
         },
         {
           "id": "5_6.outubro.s1.which-sense-do-we-use",
@@ -434,7 +441,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.99,
           "nivel": "frecuente",
-          "curriculum_order": 113
+          "curriculum_order": 113,
+          "lamina": "pal_xesto_which_sense_do_we_use"
         }
       ]
     },
@@ -494,7 +502,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 26.59,
+          "importancia": 33.46,
           "nivel": "prioritaria",
           "curriculum_order": 116,
           "lamina": "pal_cur_alive"
@@ -532,7 +540,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 29.27,
           "nivel": "prioritaria",
-          "curriculum_order": 118
+          "curriculum_order": 118,
+          "lamina": "pal_xesto_slow_down_your_breathing"
         },
         {
           "id": "5_6.outubro.s2.can-you-feel-your-heart",
@@ -548,7 +557,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 31.57,
+          "importancia": 31.04,
           "nivel": "prioritaria",
           "curriculum_order": 119
         },
@@ -656,7 +665,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 34.3,
+          "importancia": 34.56,
           "nivel": "prioritaria",
           "curriculum_order": 125
         },
@@ -675,7 +684,7 @@
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
           "importancia": 26.88,
-          "nivel": "prioritaria",
+          "nivel": "frecuente",
           "curriculum_order": 126
         },
         {
@@ -881,7 +890,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 32.36,
+          "importancia": 31.76,
           "curriculum_order": 137,
           "lamina": "pal_cur_exercise"
         },
@@ -1116,7 +1125,8 @@
           "semantic_field": "daily_routines",
           "importancia": 40.59,
           "nivel": "prioritaria",
-          "curriculum_order": 150
+          "curriculum_order": 150,
+          "lamina": "pal_xesto_warm_up_exercise"
         },
         {
           "id": "5_6.outubro.s3.warm-up-your-body",
@@ -1137,6 +1147,24 @@
           "curriculum_order": 151
         },
         {
+          "id": "5_6.outubro.s3.stretch-as-high-as-you-can",
+          "en": "Stretch as high as you can",
+          "gl": "Estírate tan alto como poidas",
+          "es": "Estírate tan alto como puedas",
+          "tprAction": {
+            "gl": "Estirarse ao máximo",
+            "es": "Estirarse al máximo"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 29.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 152,
+          "lamina": "pal_xesto_stretch_as_high_as_you_can"
+        },
+        {
           "id": "5_6.outubro.s3.joint",
           "en": "Joint",
           "gl": "Articulación",
@@ -1152,7 +1180,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.24,
           "nivel": "frecuente",
-          "curriculum_order": 152
+          "curriculum_order": 153
         },
         {
           "id": "5_6.outubro.s3.loose",
@@ -1170,7 +1198,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 25.89,
           "nivel": "frecuente",
-          "curriculum_order": 153
+          "curriculum_order": 154
         },
         {
           "id": "5_6.outubro.s3.lunge",
@@ -1188,7 +1216,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 15.54,
           "nivel": "frecuente",
-          "curriculum_order": 154
+          "curriculum_order": 155
         },
         {
           "id": "5_6.outubro.s3.posture",
@@ -1206,7 +1234,7 @@
           "semantic_field": "everyday_world",
           "importancia": 16.05,
           "nivel": "frecuente",
-          "curriculum_order": 155
+          "curriculum_order": 156
         },
         {
           "id": "5_6.outubro.s3.rotate-arms",
@@ -1224,7 +1252,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 20.55,
           "nivel": "frecuente",
-          "curriculum_order": 156
+          "curriculum_order": 157
         },
         {
           "id": "5_6.outubro.s3.spine",
@@ -1241,23 +1269,6 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 20.78,
-          "nivel": "frecuente",
-          "curriculum_order": 157
-        },
-        {
-          "id": "5_6.outubro.s3.stretch-as-high-as-you-can",
-          "en": "Stretch as high as you can",
-          "gl": "Estírate tan alto como poidas",
-          "es": "Estírate tan alto como puedas",
-          "tprAction": {
-            "gl": "Estirarse ao máximo",
-            "es": "Estirarse al máximo"
-          },
-          "category": "complex",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 22.28,
           "nivel": "frecuente",
           "curriculum_order": 158
         },
@@ -1294,7 +1305,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 160
+          "curriculum_order": 160,
+          "lamina": "pal_xesto_upright_posture"
         },
         {
           "id": "5_6.outubro.s3.yoga-mat",
@@ -1464,7 +1476,8 @@
           "semantic_field": "daily_routines",
           "importancia": 32.55,
           "nivel": "prioritaria",
-          "curriculum_order": 169
+          "curriculum_order": 169,
+          "lamina": "pal_xesto_hours_of_sleep"
         },
         {
           "id": "5_6.outubro.s4.lights-out-eyes-closed",
@@ -1535,7 +1548,8 @@
           "semantic_field": "daily_routines",
           "importancia": 31.85,
           "nivel": "prioritaria",
-          "curriculum_order": 173
+          "curriculum_order": 173,
+          "lamina": "pal_xesto_tell_a_dream"
         },
         {
           "id": "5_6.outubro.s4.wake-up-early",
@@ -1624,7 +1638,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 178
+          "curriculum_order": 178,
+          "lamina": "pal_xesto_first_pyjamas_then_teeth_then_a_story"
         },
         {
           "id": "5_6.outubro.s4.get-ready-for-bed",
@@ -1677,7 +1692,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 181
+          "curriculum_order": 181,
+          "lamina": "pal_xesto_refreshed"
         },
         {
           "id": "5_6.outubro.s4.rise-and-shine",
@@ -1692,9 +1708,10 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 20.02,
+          "importancia": 21.67,
           "nivel": "frecuente",
-          "curriculum_order": 182
+          "curriculum_order": 182,
+          "lamina": "pal_xesto_rise_and_shine"
         },
         {
           "id": "5_6.outubro.s4.unwind",
@@ -1747,7 +1764,8 @@
           "semantic_field": "daily_routines",
           "importancia": 19.35,
           "nivel": "frecuente",
-          "curriculum_order": 185
+          "curriculum_order": 185,
+          "lamina": "pal_xesto_what_did_you_dream_about"
         }
       ]
     }

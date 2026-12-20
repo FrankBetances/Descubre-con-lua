@@ -26,7 +26,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 60.82,
+          "importancia": 60.75,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
@@ -207,7 +207,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 16.05,
           "nivel": "frecuente",
-          "curriculum_order": 11
+          "curriculum_order": 11,
+          "lamina": "pal_xesto_peaceful"
         },
         {
           "id": "0_2.setembro.s1.precious",
@@ -224,7 +225,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.08,
           "nivel": "frecuente",
-          "curriculum_order": 12
+          "curriculum_order": 12,
+          "lamina": "pal_xesto_precious"
         },
         {
           "id": "0_2.setembro.s1.snug",
@@ -241,7 +243,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 13
+          "curriculum_order": 13,
+          "lamina": "pal_xesto_snug"
         },
         {
           "id": "0_2.setembro.s1.nappy",
@@ -393,7 +396,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 21
+          "curriculum_order": 21,
+          "lamina": "pal_xesto_babble"
         },
         {
           "id": "0_2.setembro.s2.familiar",
@@ -410,7 +414,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 25.54,
           "nivel": "frecuente",
-          "curriculum_order": 22
+          "curriculum_order": 22,
+          "lamina": "pal_xesto_familiar"
         },
         {
           "id": "0_2.setembro.s2.glad",
@@ -463,7 +468,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 25
+          "curriculum_order": 25,
+          "lamina": "pal_xesto_loving"
         },
         {
           "id": "0_2.setembro.s2.nanny",
@@ -514,9 +520,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 32.13,
+          "importancia": 35.07,
           "nivel": "frecuente",
-          "curriculum_order": 28
+          "curriculum_order": 28,
+          "lamina": "pal_xesto_settle"
         },
         {
           "id": "0_2.setembro.s2.stroke",
@@ -740,7 +747,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 40
+          "curriculum_order": 40,
+          "lamina": "pal_xesto_chubby"
         },
         {
           "id": "0_2.setembro.s3.chuckle",
@@ -775,7 +783,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 42
+          "curriculum_order": 42,
+          "lamina": "pal_xesto_coax"
         },
         {
           "id": "0_2.setembro.s3.content",
@@ -792,7 +801,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 28.27,
           "nivel": "frecuente",
-          "curriculum_order": 43
+          "curriculum_order": 43,
+          "lamina": "pal_xesto_content"
         },
         {
           "id": "0_2.setembro.s3.coo-coo",
@@ -863,7 +873,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 19.17,
           "nivel": "frecuente",
-          "curriculum_order": 47
+          "curriculum_order": 47,
+          "lamina": "pal_xesto_gaze"
         },
         {
           "id": "0_2.setembro.s3.joyful",
@@ -880,7 +891,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 48
+          "curriculum_order": 48,
+          "lamina": "pal_xesto_joyful"
         },
         {
           "id": "0_2.setembro.s3.mobile",
@@ -1284,7 +1296,8 @@
           "semantic_field": "tools_tech",
           "importancia": 27.36,
           "nivel": "frecuente",
-          "curriculum_order": 70
+          "curriculum_order": 70,
+          "lamina": "pal_xesto_routine"
         },
         {
           "id": "0_2.setembro.s4.sip",

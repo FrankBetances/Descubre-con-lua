@@ -26,7 +26,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
-          "importancia": 53.24,
+          "importancia": 52.6,
           "nivel": "prioritaria",
           "curriculum_order": 72
         },
@@ -98,7 +98,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 69.24,
+          "importancia": 69.09,
           "nivel": "frecuente",
           "curriculum_order": 76
         },
@@ -594,7 +594,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.52,
           "nivel": "frecuente",
-          "curriculum_order": 103
+          "curriculum_order": 103,
+          "lamina": "pal_xesto_pat_softly"
         },
         {
           "id": "0_2.outubro.s2.shoulder-blade",
@@ -629,7 +630,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 105
+          "curriculum_order": 105,
+          "lamina": "pal_xesto_silky"
         },
         {
           "id": "0_2.outubro.s2.smooth-skin",
@@ -664,7 +666,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 21.9,
           "nivel": "frecuente",
-          "curriculum_order": 107
+          "curriculum_order": 107,
+          "lamina": "pal_xesto_tender"
         },
         {
           "id": "3_4.decembro.s4.pop",
@@ -680,7 +683,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 49.22,
+          "importancia": 49.07,
           "nivel": "complementaria",
           "curriculum_order": 108
         },
@@ -1040,7 +1043,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 55.97,
+          "importancia": 55.84,
           "nivel": "frecuente",
           "curriculum_order": 127
         },
@@ -1130,7 +1133,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
-          "importancia": 54.39,
+          "importancia": 55.05,
           "nivel": "frecuente",
           "curriculum_order": 132
         },
@@ -1311,7 +1314,8 @@
           "semantic_field": "body_care",
           "importancia": 25.65,
           "nivel": "frecuente",
-          "curriculum_order": 142
+          "curriculum_order": 142,
+          "lamina": "pal_xesto_ticklish_feet"
         },
         {
           "id": "0_2.outubro.s4.wiggly",
@@ -1328,7 +1332,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 143
+          "curriculum_order": 143,
+          "lamina": "pal_xesto_wiggly"
         },
         {
           "id": "3_4.decembro.s4.cake",

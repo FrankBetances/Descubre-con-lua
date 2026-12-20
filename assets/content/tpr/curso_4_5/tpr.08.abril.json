@@ -116,7 +116,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 38.5,
+          "importancia": 37.01,
           "nivel": "prioritaria",
           "curriculum_order": 716
         },
@@ -189,7 +189,8 @@
           "semantic_field": "nature_matter",
           "importancia": 33.69,
           "nivel": "prioritaria",
-          "curriculum_order": 720
+          "curriculum_order": 720,
+          "lamina": "pal_xesto_nature_reserve"
         },
         {
           "id": "4_5.abril.s1.spot-a-bird",
@@ -313,7 +314,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 10.07,
+          "importancia": 8.67,
           "nivel": "frecuente",
           "curriculum_order": 727
         },
@@ -422,7 +423,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.14,
           "nivel": "frecuente",
-          "curriculum_order": 733
+          "curriculum_order": 733,
+          "lamina": "pal_xesto_remote"
         },
         {
           "id": "4_5.abril.s1.rocky",
@@ -457,7 +459,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 735
+          "curriculum_order": 735,
+          "lamina": "pal_xesto_we_walk_on_the_path_so_the_plants_can_grow"
         },
         {
           "id": "4_5.abril.s1.what-bird-is-that",
@@ -474,7 +477,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 21.86,
           "nivel": "frecuente",
-          "curriculum_order": 736
+          "curriculum_order": 736,
+          "lamina": "pal_xesto_what_bird_is_that"
         },
         {
           "id": "4_5.abril.s1.wild-and-free",
@@ -571,7 +575,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 29.24,
+          "importancia": 27.59,
           "curriculum_order": 741,
           "lamina": "pal_cur_fly_away"
         },
@@ -608,7 +612,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 27.86,
           "nivel": "prioritaria",
-          "curriculum_order": 743
+          "curriculum_order": 743,
+          "lamina": "pal_xesto_dive_catch_fly"
         },
         {
           "id": "4_5.abril.s2.dry-wings",
@@ -877,7 +882,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 758
+          "curriculum_order": 758,
+          "lamina": "pal_xesto_squawk"
         },
         {
           "id": "4_5.abril.s2.squawk-like-a-seagull",
@@ -912,7 +918,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 760
+          "curriculum_order": 760,
+          "lamina": "pal_xesto_the_gull_flies_higher_than_the_cormorant"
         },
         {
           "id": "4_5.abril.s2.webbed",
@@ -1045,7 +1052,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 46.88,
+          "importancia": 45.23,
           "curriculum_order": 767,
           "lamina": "pal_cur_look_for"
         },
@@ -1082,7 +1089,8 @@
           "semantic_field": "daily_routines",
           "importancia": 37.77,
           "nivel": "prioritaria",
-          "curriculum_order": 769
+          "curriculum_order": 769,
+          "lamina": "pal_xesto_soft_voice"
         },
         {
           "id": "3_4.abril.s3.search",
@@ -1117,7 +1125,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 29.65,
           "nivel": "prioritaria",
-          "curriculum_order": 771
+          "curriculum_order": 771,
+          "lamina": "pal_xesto_what_lives_on_the_seabed"
         },
         {
           "id": "4_5.abril.s3.swim-in-a-group",
@@ -1186,9 +1195,10 @@
           "steam_pillar": "arts",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 3.45,
+          "importancia": 24.93,
           "nivel": "frecuente",
-          "curriculum_order": 775
+          "curriculum_order": 775,
+          "lamina": "pal_xesto_whisper_to_me"
         },
         {
           "id": "3_4.abril.s3.look-a-butterfly",
@@ -1259,7 +1269,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.3,
           "nivel": "frecuente",
-          "curriculum_order": 779
+          "curriculum_order": 779,
+          "lamina": "pal_xesto_don_t_touch_just_look"
         },
         {
           "id": "4_5.abril.s3.explore-the-seabed",
@@ -1536,7 +1547,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 30.65,
+          "importancia": 30.19,
           "nivel": "prioritaria",
           "curriculum_order": 794
         },
@@ -1681,7 +1692,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 38.95,
           "nivel": "prioritaria",
-          "curriculum_order": 802
+          "curriculum_order": 802,
+          "lamina": "pal_xesto_turn_off_lights"
         },
         {
           "id": "4_5.abril.s4.turn-off-the-tap",
@@ -1698,7 +1710,7 @@
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
           "importancia": 26.96,
-          "nivel": "prioritaria",
+          "nivel": "frecuente",
           "curriculum_order": 803
         },
         {
@@ -1806,7 +1818,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 25.91,
           "nivel": "frecuente",
-          "curriculum_order": 809
+          "curriculum_order": 809,
+          "lamina": "pal_xesto_leave_only_footprints"
         },
         {
           "id": "4_5.abril.s4.plastic-goes-in-the-yellow-bin",
@@ -1859,7 +1872,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 812
+          "curriculum_order": 812,
+          "lamina": "pal_xesto_reuse"
         },
         {
           "id": "4_5.abril.s4.thumbs-up-for-a-clean-beach",
@@ -1876,7 +1890,8 @@
           "semantic_field": "daily_routines",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 813
+          "curriculum_order": 813,
+          "lamina": "pal_xesto_thumbs_up_for_a_clean_beach"
         },
         {
           "id": "4_5.abril.s4.wasteful",
@@ -1893,7 +1908,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 814
+          "curriculum_order": 814,
+          "lamina": "pal_xesto_wasteful"
         }
       ]
     }

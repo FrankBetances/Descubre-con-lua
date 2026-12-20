@@ -1093,3 +1093,15 @@ Supuesto explícito y reversible: cada palabra vuelve a la edad, el mes y la sem
   Evidencia: tools/curriculo/niveles_por_importancia.py --check y tools/reordenar_tpr_inplace.py --check.
 - [ ] Cada semana sigue con su escena, y las palabras de la semana salen en su lección y en su cuento
   Evidencia: tools/gen_escenas.py --check, tools/gen_leccions.py --check y tools/check_contos_palabras.py.
+
+## O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático
+
+Estado: abierta
+> (20/12/2026) A la pregunta «¿Dibujo ahora las láminas de las 786 palabras que dejaste sin imagen el 19/11?»: «Ok , pero continúa ahora en automático, termina todas las órdenes de forma automática, sin atajos»
+Fuente: tools/tpr_sin_base_aprobadas.txt (las 786 que estaban sin imagen), la acción TPR de cada palabra en assets/content/tpr/ (el gesto que dibuja la lámina), tools/gen_laminas_palabras.py (el formato y las piezas del set), docs/PENDIENTES.md (la lista).
+- [ ] Cada una de las 4216 palabras TPR tiene su lámina, que dibuja esa palabra con el gesto de su acción TPR, sin texto ni emoji
+  Evidencia: tools/check_laminas_leccion.py (sin --tope-tpr) y tools/check_laminas.py.
+- [ ] Las lecciones vuelven a poder enseñar como nuevas las palabras que antes no tenían lámina
+  Evidencia: tools/gen_leccions.py --check.
+- [ ] Las tareas de docs/PENDIENTES.md se hacen en orden hasta la última que no pide build ni push
+  Evidencia: docs/PENDIENTES.md.

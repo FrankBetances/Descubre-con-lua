@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 29.84,
+          "importancia": 29.24,
           "curriculum_order": 256,
           "lamina": "pal_jacket"
         },
@@ -170,7 +170,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 46.8,
+          "importancia": 45.11,
           "nivel": "prioritaria",
           "curriculum_order": 263
         },
@@ -449,7 +449,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 69.79,
+          "importancia": 69.71,
           "nivel": "prioritaria",
           "curriculum_order": 278
         },
@@ -854,7 +854,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 16.94,
+          "importancia": 13.74,
           "nivel": "prioritaria",
           "curriculum_order": 300
         },
@@ -1197,7 +1197,8 @@
           "semantic_field": "body_care",
           "importancia": 13.09,
           "nivel": "frecuente",
-          "curriculum_order": 319
+          "curriculum_order": 319,
+          "lamina": "pal_xesto_where_s_your_hand"
         }
       ]
     },
@@ -1222,7 +1223,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 40.37,
+          "importancia": 39.97,
           "nivel": "prioritaria",
           "curriculum_order": 320
         },
@@ -1331,7 +1332,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 39.23,
           "nivel": "prioritaria",
-          "curriculum_order": 326
+          "curriculum_order": 326,
+          "lamina": "pal_xesto_with_music"
         },
         {
           "id": "0_2.decembro.s4.all-the-family",
@@ -1348,7 +1350,8 @@
           "semantic_field": "family_home",
           "importancia": 35.63,
           "nivel": "prioritaria",
-          "curriculum_order": 327
+          "curriculum_order": 327,
+          "lamina": "pal_xesto_all_the_family"
         },
         {
           "id": "0_2.decembro.s4.rock-and-sing",
@@ -1405,6 +1408,24 @@
           "curriculum_order": 330
         },
         {
+          "id": "2_3.decembro.s4.read-me-a-story",
+          "en": "Read me a story",
+          "gl": "Leme un conto",
+          "es": "Léeme un cuento",
+          "tprAction": {
+            "gl": "Traer un libro",
+            "es": "Traer un libro"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 32.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 331,
+          "lamina": "pal_xesto_read_me_a_story"
+        },
+        {
           "id": "2_3.decembro.s4.inside-is-warm",
           "en": "Inside is warm",
           "gl": "Dentro vai quentiño",
@@ -1420,7 +1441,7 @@
           "semantic_field": "daily_routines",
           "importancia": 21.48,
           "nivel": "frecuente",
-          "curriculum_order": 331
+          "curriculum_order": 332
         },
         {
           "id": "2_3.decembro.s4.is-it-warm",
@@ -1437,7 +1458,8 @@
           "semantic_field": "daily_routines",
           "importancia": 21.48,
           "nivel": "frecuente",
-          "curriculum_order": 332
+          "curriculum_order": 333,
+          "lamina": "pal_xesto_is_it_warm"
         },
         {
           "id": "2_3.decembro.s4.turn-the-page",
@@ -1455,7 +1477,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 23.54,
           "nivel": "frecuente",
-          "curriculum_order": 333
+          "curriculum_order": 334
         },
         {
           "id": "3_4.decembro.s4.cheer",
@@ -1472,7 +1494,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.19,
           "nivel": "frecuente",
-          "curriculum_order": 334
+          "curriculum_order": 335,
+          "lamina": "pal_xesto_cheer"
         },
         {
           "id": "3_4.decembro.s4.happy-new-year",
@@ -1490,7 +1513,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 25.96,
           "nivel": "frecuente",
-          "curriculum_order": 335
+          "curriculum_order": 336
         },
         {
           "id": "0_2.decembro.s4.ho-ho-ho",
@@ -1507,7 +1530,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 336
+          "curriculum_order": 337,
+          "lamina": "pal_xesto_ho_ho_ho"
         },
         {
           "id": "0_2.decembro.s4.merry-and-bright",
@@ -1524,7 +1548,8 @@
           "semantic_field": "colors_shapes",
           "importancia": 26.4,
           "nivel": "frecuente",
-          "curriculum_order": 337
+          "curriculum_order": 338,
+          "lamina": "pal_xesto_merry_and_bright"
         },
         {
           "id": "0_2.decembro.s4.what-s-inside",
@@ -1541,7 +1566,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 25.16,
           "nivel": "frecuente",
-          "curriculum_order": 338
+          "curriculum_order": 339,
+          "lamina": "pal_xesto_what_s_inside"
         },
         {
           "id": "2_3.decembro.s4.blanket-and-a-book",
@@ -1559,7 +1585,7 @@
           "semantic_field": "daily_routines",
           "importancia": 15.62,
           "nivel": "frecuente",
-          "curriculum_order": 339
+          "curriculum_order": 340
         },
         {
           "id": "2_3.decembro.s4.curl-up-on-the-sofa",
@@ -1576,23 +1602,6 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
           "importancia": 11.0,
-          "nivel": "frecuente",
-          "curriculum_order": 340
-        },
-        {
-          "id": "2_3.decembro.s4.read-me-a-story",
-          "en": "Read me a story",
-          "gl": "Leme un conto",
-          "es": "Léeme un cuento",
-          "tprAction": {
-            "gl": "Traer un libro",
-            "es": "Traer un libro"
-          },
-          "category": "phrase",
-          "steam_pillar": "arts",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 10.79,
           "nivel": "frecuente",
           "curriculum_order": 341
         },

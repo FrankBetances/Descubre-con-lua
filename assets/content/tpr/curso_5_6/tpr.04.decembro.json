@@ -26,7 +26,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 53.6,
+          "importancia": 53.51,
           "nivel": "prioritaria",
           "curriculum_order": 283
         },
@@ -62,7 +62,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 46.61,
+          "importancia": 46.5,
           "nivel": "prioritaria",
           "curriculum_order": 285
         },
@@ -116,7 +116,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 58.66,
+          "importancia": 57.33,
           "nivel": "prioritaria",
           "curriculum_order": 288
         },
@@ -242,7 +242,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 32.3,
+          "importancia": 31.38,
           "nivel": "prioritaria",
           "curriculum_order": 295
         },
@@ -431,7 +431,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 10.07,
+          "importancia": 8.67,
           "nivel": "prioritaria",
           "curriculum_order": 305
         },
@@ -594,7 +594,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.87,
           "nivel": "frecuente",
-          "curriculum_order": 314
+          "curriculum_order": 314,
+          "lamina": "pal_xesto_can_you_see_the_plough"
         },
         {
           "id": "5_6.decembro.s2.comet",
@@ -701,7 +702,8 @@
           "semantic_field": "daily_routines",
           "importancia": 20.79,
           "nivel": "frecuente",
-          "curriculum_order": 320
+          "curriculum_order": 320,
+          "lamina": "pal_xesto_stars_are_further_away_than_the_moon"
         },
         {
           "id": "5_6.decembro.s2.telescope",
@@ -736,7 +738,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 25.4,
           "nivel": "frecuente",
-          "curriculum_order": 322
+          "curriculum_order": 322,
+          "lamina": "pal_xesto_ten_nine_eight_blast_off"
         },
         {
           "id": "5_6.decembro.s2.weightless",
@@ -753,7 +756,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 323
+          "curriculum_order": 323,
+          "lamina": "pal_xesto_weightless"
         },
         {
           "id": "5_6.decembro.s2.zoom-through-space",
@@ -814,7 +818,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 29.7,
+          "importancia": 29.1,
           "nivel": "prioritaria",
           "curriculum_order": 326
         },
@@ -905,7 +909,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 50.72,
           "nivel": "prioritaria",
-          "curriculum_order": 331
+          "curriculum_order": 331,
+          "lamina": "pal_xesto_last_week"
         },
         {
           "id": "5_6.decembro.s3.longest-night",
@@ -958,7 +963,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 41.85,
           "nivel": "prioritaria",
-          "curriculum_order": 334
+          "curriculum_order": 334,
+          "lamina": "pal_xesto_next_month"
         },
         {
           "id": "5_6.decembro.s3.one-more-sleep",
@@ -975,7 +981,8 @@
           "semantic_field": "daily_routines",
           "importancia": 42.45,
           "nivel": "prioritaria",
-          "curriculum_order": 335
+          "curriculum_order": 335,
+          "lamina": "pal_xesto_one_more_sleep"
         },
         {
           "id": "5_6.decembro.s3.plan-ahead",
@@ -992,7 +999,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.16,
           "nivel": "prioritaria",
-          "curriculum_order": 336
+          "curriculum_order": 336,
+          "lamina": "pal_xesto_plan_ahead"
         },
         {
           "id": "5_6.decembro.s3.shortest-day",
@@ -1009,7 +1017,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 41.82,
           "nivel": "prioritaria",
-          "curriculum_order": 337
+          "curriculum_order": 337,
+          "lamina": "pal_xesto_shortest_day"
         },
         {
           "id": "5_6.decembro.s3.today",
@@ -1024,9 +1033,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 44.93,
+          "importancia": 45.13,
           "nivel": "prioritaria",
-          "curriculum_order": 338
+          "curriculum_order": 338,
+          "lamina": "pal_xesto_today"
         },
         {
           "id": "5_6.decembro.s3.tomorrow",
@@ -1043,7 +1053,8 @@
           "semantic_field": "everyday_world",
           "importancia": 30.95,
           "nivel": "prioritaria",
-          "curriculum_order": 339
+          "curriculum_order": 339,
+          "lamina": "pal_xesto_tomorrow"
         },
         {
           "id": "5_6.decembro.s3.wait-for",
@@ -1076,9 +1087,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 35.91,
+          "importancia": 39.35,
           "nivel": "prioritaria",
-          "curriculum_order": 341
+          "curriculum_order": 341,
+          "lamina": "pal_xesto_yesterday"
         },
         {
           "id": "5_6.decembro.s3.how-many-days-until-the-party",
@@ -1095,7 +1107,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 342
+          "curriculum_order": 342,
+          "lamina": "pal_xesto_how_many_days_until_the_party"
         },
         {
           "id": "5_6.decembro.s3.solstice",
@@ -1112,7 +1125,8 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 343
+          "curriculum_order": 343,
+          "lamina": "pal_xesto_solstice"
         },
         {
           "id": "5_6.decembro.s3.turn-the-page-of-the-calendar",
@@ -1147,7 +1161,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 19.17,
           "nivel": "frecuente",
-          "curriculum_order": 345
+          "curriculum_order": 345,
+          "lamina": "pal_xesto_what_day_is_it_today"
         },
         {
           "id": "5_6.decembro.s3.yesterday-was-monday-today-is-tuesday",
@@ -1162,9 +1177,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 14.4,
+          "importancia": 16.05,
           "nivel": "frecuente",
-          "curriculum_order": 346
+          "curriculum_order": 346,
+          "lamina": "pal_xesto_yesterday_was_monday_today_is_tuesday"
         }
       ]
     },
@@ -1207,7 +1223,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 30.65,
+          "importancia": 29.81,
           "curriculum_order": 348,
           "lamina": "pal_cur_festival"
         },
@@ -1334,7 +1350,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 31.21,
           "nivel": "prioritaria",
-          "curriculum_order": 355
+          "curriculum_order": 355,
+          "lamina": "pal_xesto_happy_holidays"
         },
         {
           "id": "5_6.decembro.s4.new-year",
@@ -1369,7 +1386,8 @@
           "semantic_field": "numbers_measure",
           "importancia": 28.27,
           "nivel": "prioritaria",
-          "curriculum_order": 357
+          "curriculum_order": 357,
+          "lamina": "pal_xesto_tradition"
         },
         {
           "id": "5_6.decembro.s4.carol-singers",
@@ -1440,7 +1458,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 361
+          "curriculum_order": 361,
+          "lamina": "pal_xesto_glittering"
         },
         {
           "id": "5_6.decembro.s4.handwritten",
@@ -1457,7 +1476,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 362
+          "curriculum_order": 362,
+          "lamina": "pal_xesto_handwritten"
         },
         {
           "id": "5_6.decembro.s4.hang-ornaments",
@@ -1492,7 +1512,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 364
+          "curriculum_order": 364,
+          "lamina": "pal_xesto_joyous"
         },
         {
           "id": "5_6.decembro.s4.make-a-card",
@@ -1527,7 +1548,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.13,
           "nivel": "frecuente",
-          "curriculum_order": 366
+          "curriculum_order": 366,
+          "lamina": "pal_xesto_make_a_resolution"
         },
         {
           "id": "5_6.decembro.s4.next-year-i-will-read-more-books",
@@ -1544,7 +1566,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 367
+          "curriculum_order": 367,
+          "lamina": "pal_xesto_next_year_i_will_read_more_books"
         },
         {
           "id": "5_6.decembro.s4.ornament",
@@ -1597,7 +1620,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.79,
           "nivel": "frecuente",
-          "curriculum_order": 370
+          "curriculum_order": 370,
+          "lamina": "pal_xesto_three_two_one_happy_new_year"
         },
         {
           "id": "5_6.decembro.s4.traditional",
@@ -1614,7 +1638,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 13.74,
           "nivel": "frecuente",
-          "curriculum_order": 371
+          "curriculum_order": 371,
+          "lamina": "pal_xesto_traditional"
         },
         {
           "id": "5_6.decembro.s4.wreath",

@@ -2,7 +2,7 @@
 
 Generado por `tools/gen_laminas_palabras.py`. Una fila por palabra o frase que se enseña (lección paso a paso, palabras del día, TPR y proyecto de 0-2).
 
-Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todavía: 0** (las cuenta y las nombra `python3 tools/check_laminas_leccion.py`).
+Con lámina: 4446. Sin lámina por decisión de Frank: 0. **Sin lámina todavía: 0** (las cuenta y las nombra `python3 tools/check_laminas_leccion.py`).
 
 | Palabra (en) | gl | es | Gesto | Lámina | Nueva o reutilizada | Por qué coincide |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13,36 +13,36 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | A spoon for you | Unha culler para ti | Una cuchara para ti | Dar la cuchara al bebé | `pal_a_spoon_for_you` | nova | Bebé sentado recibiendo la cuchara que le ofrecen. |
 | A stone drops. | Cae unha pedra. | Cae una piedra. | — | `vigo_nat_118` | reutilizada | Frase do STEAM do mes representada pola lámina de «stone» (vigo_nat_118). |
 | Above | Por riba | Por encima | Señalar por encima de la cabeza | `pal_above` | nova | Pelota flotando por encima del estante con flecha señalando hacia arriba. |
-| Abracadabra! | Abracadabra! | ¡Abracadabra! | Mover la varita | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Abracadabra! | Abracadabra! | ¡Abracadabra! | Mover la varita | `pal_xesto_abracadabra` | nova | Dibuja el gesto de su acción TPR, «Mover la varita», con lo que nombra la palabra. |
 | Abroad | No estranxeiro | En el extranjero | Señalar muy lejos | `pal_cur_abroad` | banco | Fluent «Airplane»: enseña «abroad» o su gesto (currículo 2-6, O-20261217-7). |
 | Accept | Aceptar | Aceptar | Asentir con la cabeza | `pal_cur_accept` | banco | Fluent «Thumbs up»: enseña «accept» o su gesto (currículo 2-6, O-20261217-7). |
-| Accomplished | Conseguido | Logrado | Levantar los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Achievement | Logro | Logro | Levantar los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Accomplished | Conseguido | Logrado | Levantar los brazos | `pal_xesto_accomplished` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos», con lo que nombra la palabra. |
+| Achievement | Logro | Logro | Levantar los brazos | `pal_xesto_achievement` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos», con lo que nombra la palabra. |
 | Acorn cap | Carapucha da landra | Capuchón de la bellota | Poner un dedo como un sombrero | `pal_acorn_cap` | nova | Bellota con su sombrerete marrón oscuro destacado arriba. |
 | Acorn | Landra | Bellota | Coger una bellota imaginaria con los dedos | `pal_acorn` | banco | Bellota clara con su capuchón. |
 | Acrobatic | Acrobático | Acrobático | Girar en el sitio | `pal_acrobatic` | nova | Niño haciendo acrobacias y girando sobre sí mismo. |
 | Across the road | Ao outro lado da rúa | Al otro lado de la calle | Caminar de un lado al otro | `pal_across_the_road` | nova | Niño cruzando de un lado al otro de la calle por las rayas. |
 | Across the sea | A través do mar | A través del mar | Remar hasta el otro lado del aula | `pal_across_the_sea` | nova | Barquito cruzando el mar de un extremo al otro con flecha larga. |
 | Across | Ao outro lado | Al otro lado | Cruzar con la mano | `pal_cur_across` | banco | Fluent «Right arrow»: enseña «across» o su gesto (currículo 2-6, O-20261217-7). |
-| Act it out | Representalo | Representarlo | Hacer la historia con el cuerpo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Act it out | Representalo | Representarlo | Hacer la historia con el cuerpo | `pal_xesto_act_it_out` | nova | Dibuja el gesto de su acción TPR, «Hacer la historia con el cuerpo», con lo que nombra la palabra. |
 | Act | Actuar | Actuar | Hacer un personaje con todo el cuerpo | `pal_act` | banco | Máscaras teatrales para actuar un personaje. |
 | Action! | Acción! | ¡Acción! | Cerrar la claqueta | `pal_action` | nova | Niño dando una palmada con los brazos frente a una claqueta de cine abierta que se cierra. |
 | Actor | Actor | Actor | Hacer una reverencia | `pal_cur_actor` | banco | Fluent «Performing arts»: enseña «actor» o su gesto (currículo 2-6, O-20261217-7). |
-| Actor's line | Frase do papel | Frase del papel | Decir una frase corta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Actor's line | Frase do papel | Frase del papel | Decir una frase corta | `pal_xesto_actor_s_line` | nova | Dibuja el gesto de su acción TPR, «Decir una frase corta», con lo que nombra la palabra. |
 | Actress | Actriz | Actriz | Hacer una reverencia | `pal_cur_actress` | banco | Fluent «Performing arts»: enseña «actress» o su gesto (currículo 2-6, O-20261217-7). |
 | Add one more | Engadir un máis | Añadir uno más | Poner otro bloque | `pal_add_one_more` | nova | Dos bloques apilados recibiendo un bloque rojo adicional encima. |
 | Add up | Sumar | Sumar | Juntar dos grupos | `pal_add_up` | nova | Dos grupos de manzanas juntándose en el centro para sumar. |
 | Add | Engadir | Añadir | Poner uno más | `pal_cur_add` | banco | Fluent «Plus»: enseña «add» o su gesto (currículo 2-6, O-20261217-7). |
-| Admire | Admirar | Admirar | Mirar con la boca abierta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Admire | Admirar | Admirar | Mirar con la boca abierta | `pal_xesto_admire` | nova | Dibuja el gesto de su acción TPR, «Mirar con la boca abierta», con lo que nombra la palabra. |
 | Adventure | Aventura | Aventura | Mirar con el catalejo | `pal_cur_adventure` | banco | Fluent «Compass»: enseña «adventure» o su gesto (currículo 2-6, O-20261217-7). |
-| Adventurous | Aventureiro | Aventurero | Caminar con paso firme | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Adventurous | Aventureiro | Aventurero | Caminar con paso firme | `pal_xesto_adventurous` | nova | Dibuja el gesto de su acción TPR, «Caminar con paso firme», con lo que nombra la palabra. |
 | Afraid | Con medo | Con miedo | Temblar y taparse | `pal_cur_afraid` | banco | Fluent «Fearful face»: enseña «afraid» o su gesto (currículo 2-6, O-20261217-7). |
 | After running, the heart beats faster | Despois de correr, o corazón latexa máis rápido | Después de correr, el corazón late más rápido | Correr y poner la mano en el pecho | `pal_after_running_the_heart_beats_faster` | composta | Niño corriendo y corazón latiendo rápido tras el ejercicio. |
 | After | Despois | Después | Mano hacia delante | `pal_cur_after` | banco | Fluent «Play button»: enseña «after» o su gesto (currículo 2-6, O-20261217-7). |
 | Again | Outra vez | Otra vez | Repetir el mismo gesto | `pal_cur_again` | banco | Fluent «Repeat button»: enseña «again» o su gesto (currículo 2-6, O-20261217-7). |
 | Age | Idade | Edad | Enseñar los años con los dedos | `pal_cur_age` | banco | Fluent «Birthday cake»: enseña «age» o su gesto (currículo 2-6, O-20261217-7). |
 | Agree | Estar de acordo | Estar de acuerdo | Asentir con la cabeza | `pal_agree` | banco | Marca de confirmación para acordar una hipótesis. |
-| Agreed | Acordado | Acordado | Asentir con la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Agreed | Acordado | Acordado | Asentir con la cabeza | `pal_xesto_agreed` | nova | Dibuja el gesto de su acción TPR, «Asentir con la cabeza», con lo que nombra la palabra. |
 | Agreement | Acordo | Acuerdo | Darse la mano con el compañero | `pal_agreement` | banco | Dos manos dándose la mano en señal de acuerdo. |
 | Ahoy, pirates! | Ei, piratas! | ¡Ah del barco, piratas! | Saludar con la mano en la frente | `pal_ahoy_pirates` | composta | Bandera pirata y niño haciendo saludo marinero en la frente. |
 | Air | Aire | Aire | Mover la mano en el aire | `pal_air` | composta | Corriente invisible de aire mostrada por ráfagas limpias en el cielo. |
@@ -51,13 +51,13 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Alive | Vivo, viva | Vivo, viva | Moverse con energía de los pies a la cabeza | `pal_cur_alive` | banco | Fluent «Seedling»: enseña «alive» o su gesto (currículo 2-6, O-20261217-7). |
 | All aboard the boat! | Todos ao barco! | ¡Todos al barco! | Subir al barco imaginario | `pal_all_aboard_the_boat` | nova | Barco en el agua con niños subiendo a cubierta. |
 | All aboard! | Todos a bordo! | ¡Todos a bordo! | Subir a un tren imaginario con un paso grande | `pal_all_aboard` | nova | Tren azul en el andén con flecha subiendo a bordo. |
-| All by myself | Eu só | Yo solo | Tocar el pecho orgulloso | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| All clean now | Xa todo limpo | Ya todo limpio | Abrir las manos limpias | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| All by myself | Eu só | Yo solo | Tocar el pecho orgulloso | `pal_xesto_all_by_myself` | nova | Dibuja el gesto de su acción TPR, «Tocar el pecho orgulloso», con lo que nombra la palabra. |
+| All clean now | Xa todo limpo | Ya todo limpio | Abrir las manos limpias | `pal_xesto_all_clean_now` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos limpias», con lo que nombra la palabra. |
 | All done! | Xa está! | ¡Ya está! | Abrir las manos al terminar | `pal_02_all_done` | nova | Cesta baleira e sinal verde indicando todo feito para All done. |
-| All gone! | Rematou! | ¡Se acabó! | Abrir las manos vacías hacia arriba | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| All gone! | Rematou! | ¡Se acabó! | Abrir las manos vacías hacia arriba | `pal_xesto_all_gone` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos vacías hacia arriba», con lo que nombra la palabra. |
 | All hands on deck! | Todos a cuberta! | ¡Todos a cubierta! | Correr al barco | `pal_all_hands_on_deck` | composta | Niños corriendo hacia la cubierta del barco. |
 | All the colours mixed into white! | Todas as cores mesturáronse en branco! | ¡Todos los colores se mezclaron en blanco! | — | `pal_colour` | reutilizada | Frase do STEAM do mes representada pola lámina de «colour» (pal_colour). |
-| All the family | Toda a familia | Toda la familia | Abrir los brazos a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| All the family | Toda a familia | Toda la familia | Abrir los brazos a todos | `pal_xesto_all_the_family` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos a todos», con lo que nombra la palabra. |
 | All together | Todos xuntos | Todos juntos | Darse las manos en círculo y subirlas a la vez | `pal_all_together` | nova | Tres niños cogidos de la mano levantando todos los brazos juntos. |
 | All wet! | Todo mollado! | ¡Todo mojado! | Enseñar las manos mojadas | `pal_all_wet` | composta | Manos abiertas cubiertas de gotas de agua: todo mojado. |
 | Almost at the top! | Xa case estamos arriba! | ¡Ya casi estamos arriba! | Estirar la mano hacia arriba | `pal_almost_at_the_top` | nova | Niño cerca de la cima de la montaña estirando la mano hacia la cumbre. |
@@ -68,9 +68,9 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | An oak grows from an acorn | Un carballo nace dunha landra | Un roble nace de una bellota | Encogerse y levantarse despacio | `pal_an_oak_grows_from_an_acorn` | composta | Bellota pequeña junto a flecha de crecimiento hacia un roble grande. |
 | Anchor | Áncora | Ancla | Bajar los brazos como un ancla | `pal_anchor` | banco | Ancla metálica de barco. |
 | Ancient town | Vila antiga | Villa antigua | Caminar despacio | `pal_ancient_town` | composta | Niño paseando despacio frente a las murallas de una villa antigua. |
-| Ancient | Moi vello | Antiquísimo | Mover la mano despacio como el tiempo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| And then what happened? | E que pasou despois? | ¿Y qué pasó después? | Señalar adelante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| And then... | E entón... | Y entonces... | Abrir una mano y luego la otra, con cara de misterio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ancient | Moi vello | Antiquísimo | Mover la mano despacio como el tiempo | `pal_xesto_ancient` | nova | Dibuja el gesto de su acción TPR, «Mover la mano despacio como el tiempo», con lo que nombra la palabra. |
+| And then what happened? | E que pasou despois? | ¿Y qué pasó después? | Señalar adelante | `pal_xesto_and_then_what_happened` | nova | Dibuja el gesto de su acción TPR, «Señalar adelante», con lo que nombra la palabra. |
+| And then... | E entón... | Y entonces... | Abrir una mano y luego la otra, con cara de misterio | `pal_xesto_and_then` | nova | Dibuja el gesto de su acción TPR, «Abrir una mano y luego la otra, con cara de misterio», con lo que nombra la palabra. |
 | Anemone | Anémona | Anémona | Abrir y cerrar los dedos despacio | `pal_anemone` | nova | Anémona marina sobre roca abriendo y meciendo sus tentáculos como pétalos en el fondo del mar. |
 | Angry | Enfadado | Enfadado | Ceño fruncido | `pal_cur_angry` | banco | Fluent «Angry face»: enseña «angry» o su gesto (currículo 2-6, O-20261217-7). |
 | Animal ears | Orellas de animal | Orejas de animal | Poner las manos como orejas | `pal_animal_ears` | nova | Niño con largas orejas de conejo colocadas sobre la cabeza. |
@@ -81,7 +81,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Answer | Resposta | Respuesta | Levantar la mano y responder | `pal_cur_answer` | banco | Fluent «Check mark button»: enseña «answer» o su gesto (currículo 2-6, O-20261217-7). |
 | Ant steps | Pasos de formiga | Pasos de hormiga | Dar pasos muy cortos | `pal_ant_steps` | composta | Hormiga pequeña y niño dando pasos diminutos. |
 | Ant | Formiga | Hormiga | Caminar en fila muy pequeñitos | `pal_ant` | banco | Hormiga de perfil con seis patas. |
-| Apologise | Pedir perdón | Pedir perdón | Poner la mano en el pecho y bajar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Apologise | Pedir perdón | Pedir perdón | Poner la mano en el pecho y bajar la cabeza | `pal_xesto_apologise` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho y bajar la cabeza», con lo que nombra la palabra. |
 | Applause | Aplauso | Aplauso | Aplaudir fuerte | `pal_applause` | banco | Dos manos aplaudiendo fuerte. |
 | Apple | mazá | manzana | — | `pal_apple` | banco | Manzana roja brillante con hoja verde. |
 | Apples and pears | Mazás e peras | Manzanas y peras | Coger una fruta con cada mano | `pal_apples_and_pears` | nova | Manzana roja y pera verde juntas sobre la mesa. |
@@ -89,20 +89,20 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Arch your back | Arquear as costas | Arquear la espalda | Hacer un gato con la espalda | `pal_arch_your_back` | nova | Gato arqueando bien alto el lomo con flecha curva encima. |
 | Arctic fox | Raposo ártico | Zorro ártico | Enroscarse como un zorro | `pal_arctic_fox` | nova | Zorro ártico blanco acurrucado sobre la nieve. |
 | Arctic | Ártico | Ártico | Abrazarse por el frío | `pal_arctic` | composta | Frío ártico con nieve y oso polar mientras el niño se abraza para calentarse. |
-| Are you OK? | Estás ben? | ¿Estás bien? | Inclinar la cabeza preguntando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Are you OK? | Estás ben? | ¿Estás bien? | Inclinar la cabeza preguntando | `pal_xesto_are_you_ok` | nova | Dibuja el gesto de su acción TPR, «Inclinar la cabeza preguntando», con lo que nombra la palabra. |
 | Arm | Brazo | Brazo | Estirar el brazo | `pal_cur_arm` | banco | Fluent «Flexed biceps»: enseña «arm» o su gesto (currículo 2-6, O-20261217-7). |
 | Armchair | Butaca | Sillón | Sentarse en el sillón | `pal_armchair` | banco | Sillón para sentarse. |
 | Arms out like a plane | Brazos abertos coma un avión | Brazos abiertos como un avión | Abrir los brazos | `pal_arms_out_like_a_plane` | composta | Avión volando y niño inclinando sus brazos abiertos como alas. |
 | Arms up high! | Brazos arriba! | ¡Brazos arriba! | Levantar los brazos para el jersey | `pal_arms_up_high` | composta | Camiseta preparada y niño levantando los dos brazos arriba para vestirla. |
 | Arms up! | Brazos arriba! | ¡Brazos arriba! | Subir los dos brazos de golpe | `pal_arms_up` | composta | Niño levantando bien alto los dos brazos. |
 | Arms | Brazos | Brazos | Abrir los brazos en cruz | `pal_arms` | nova | Niño abriendo los dos brazos rectos en cruz señalados hacia fuera. |
-| Aromatic | Aromático | Aromático | Oler y suspirar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Aromatic | Aromático | Aromático | Oler y suspirar | `pal_xesto_aromatic` | nova | Dibuja el gesto de su acción TPR, «Oler y suspirar», con lo que nombra la palabra. |
 | Around the fire | Arredor do lume | Alrededor del fuego | Caminar en círculo con el bebé | `pal_around_the_fire` | composta | Niños caminando en círculo alrededor de la hoguera cálida. |
 | Around the square | Arredor do cadrado | Alrededor del cuadrado | Caminar alrededor de un cuadrado imaginario | `pal_around_the_square` | nova | Recorrido siguiendo los cuatro lados de un cuadrado en el suelo. |
 | Around | Arredor | Alrededor | Dar una vuelta entera | `pal_cur_around` | banco | Fluent «Cyclone»: enseña «around» o su gesto (currículo 2-6, O-20261217-7). |
 | Arrange tiles | Colocar baldosas | Colocar azulejos | Poner piezas en fila | `pal_arrange_tiles` | nova | Azulejos de colores colocados en fila ordenadamente. |
 | arrive | chegar | llegar | — | `pal_arrive` | composta | Llegando por fin a la meta o estación. |
-| Ask for help | Pedir axuda | Pedir ayuda | Levantar la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ask for help | Pedir axuda | Pedir ayuda | Levantar la mano | `pal_xesto_ask_for_help` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano», con lo que nombra la palabra. |
 | Ask for | Pedir | Pedir | Extender la mano pidiendo | `pal_ask_for` | nova | Niño extendiendo la palma hacia delante para pedir la pelota. |
 | Ask | Preguntar | Preguntar | Mano abierta hacia arriba | `pal_cur_ask` | banco | Fluent «White question mark»: enseña «ask» o su gesto (currículo 2-6, O-20261217-7). |
 | Asleep | Durmido | Dormido | Cabeza en las manos | `pal_cur_asleep` | banco | Fluent «Sleeping face»: enseña «asleep» o su gesto (currículo 2-6, O-20261217-7). |
@@ -111,7 +111,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | At school, examine a leaf. | Na escola mira unha folla. | En la escuela mira una hoja. | — | `pal_school` | reutilizada | Frase do STEAM do mes representada pola lámina de «school» (pal_school). |
 | Audience | Público | Público | Sentarse y mirar al escenario | `pal_audience` | nova | Niños sentados como público mirando el escenario. |
 | Aunt | Tía | Tía | Señalar la foto de la tía | `pal_aunt` | nova | Retrato enmarcado de una tía sonriente señalado con el dedo índice. |
-| Autumn park | O parque | El parque | Señalar el parque en el mapa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Autumn park | O parque | El parque | Señalar el parque en el mapa | `pal_xesto_autumn_park` | nova | Dibuja el gesto de su acción TPR, «Señalar el parque en el mapa», con lo que nombra la palabra. |
 | Autumn walk | Paseo de outono | Paseo de otoño | Pasear con el bebé entre hojas | `pal_autumn_walk` | composta | Paseo otoñal acunando al bebé entre hojas caídas. |
 | Autumn | Outono | Otoño | Dejar caer hojas imaginarias desde arriba | `pal_autumn` | nova | Árbol otoñal con hojas naranjas, rojas y doradas cayendo al suelo. |
 | Autumn-coloured | Da cor do outono | Color otoño | Señalar hojas y castañas | `pal_autumn_coloured` | nova | Hojas naranjas, rojas y doradas junto a una castaña en colores cálidos de otoño. |
@@ -119,7 +119,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Away | Gardar | Guardar | Llevar algo a su sitio | `pal_cur_away` | banco | Fluent «Card file box»: enseña «away» o su gesto (currículo 2-6, O-20261217-7). |
 | Baa | Balar | Balar | Hacer «beee» como un cordero | `pal_baa` | composta | Oveja/cordero balando en el prado. |
 | Baa, lamb! | Bee, año! | ¡Bee, ovejita! | Posa la ovejita en la rampa y comprueba que no rueda. | `pal_02_baa_lamb` | nova | Año branco no prado con ondas de son para Baa, lamb! |
-| Babble | Balbucir | Balbucear | Repetir «ba-ba» con el bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Babble | Balbucir | Balbucear | Repetir «ba-ba» con el bebé | `pal_xesto_babble` | nova | Dibuja el gesto de su acción TPR, «Repetir «ba-ba» con el bebé», con lo que nombra la palabra. |
 | Baby bath | Bañeira de bebé | Bañera de bebé | Meter al bebé en la bañera despacio | `pal_baby_bath` | composta | Bebé chapoteando en la bañera con pompas. |
 | Baby oil | Aceite de bebé | Aceite de bebé | Frotar las manos con aceite | `pal_baby_oil` | banco | Bote de aceite suave para bebé. |
 | Baby photo | Foto de bebé | Foto de bebé | Acunar un bebé imaginario | `pal_baby_photo` | composta | Marco de madera con la foto de un bebé dentro. |
@@ -195,7 +195,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Bedroom | Cuarto | Dormitorio | Manos juntas bajo la cara | `pal_cur_bedroom` | banco | Fluent «Bed»: enseña «bedroom» o su gesto (currículo 2-6, O-20261217-7). |
 | Bedtime routine | Rutina de noite | Rutina de noche | Hacer los gestos de la noche en orden | `pal_bedtime_routine` | nova | Tres pasos de noche en orden: cepillo de dientes, cuento y cama. |
 | Bedtime story | Conto de noite | Cuento para dormir | Abrir un libro en el regazo | `pal_bedtime_story` | nova | Cuento ilustrado abierto bajo la noche estrellada a la hora de dormir. |
-| Bee rhymes with tree | Bee rima con tree | Bee rima con tree | Volar y estirarse como árbol | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Bee rhymes with tree | Bee rima con tree | Bee rima con tree | Volar y estirarse como árbol | `pal_xesto_bee_rhymes_with_tree` | nova | Dibuja el gesto de su acción TPR, «Volar y estirarse como árbol», con lo que nombra la palabra. |
 | Bee | Abella | Abeja | Mover los brazos pegados al cuerpo muy rápido | `pal_bee` | banco | Abeja con rayas y alas, coincidencia directa. |
 | Beep beep, nose! | Pi pi, nariz! | ¡Pi pi, nariz! | Apretar la nariz haciendo «pi pi» | `pal_beep_beep_nose` | nova | Cara sonriente con dedo apretando suavemente la nariz divertida. |
 | Beep | Pitar | Pitar | Tocar un claxon imaginario con la palma | `pal_beep` | composta | Claxon rojo pulsado junto al autobús emitiendo pitido sonoro. |
@@ -223,7 +223,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Bendy | Flexible | Flexible | Doblarse hacia adelante | `pal_bendy` | nova | Barra verde muy flexible doblada en forma de arco U. |
 | Berry | Baga | Baya | Coger una baya imaginaria | `pal_berry` | nova | Ramita con bayas rojas y moradas brillantes colgando. |
 | Beside | Ao lado | Al lado | Ponerse al lado de un amigo | `pal_beside` | nova | Dos amigos de pie colocados juntos lado a lado. |
-| Best moment | Mellor momento | Mejor momento | Levantar un dedo sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Best moment | Mellor momento | Mejor momento | Levantar un dedo sonriendo | `pal_xesto_best_moment` | nova | Dibuja el gesto de su acción TPR, «Levantar un dedo sonriendo», con lo que nombra la palabra. |
 | Between your fingers too! | Tamén entre os dedos! | ¡También entre los dedos! | Frotar entre los dedos | `pal_between_your_fingers_too` | nova | Dos manos entrelazadas con espuma limpiando entre los dedos. |
 | Between | Entre medias | En medio | Ponerse entre dos amigos | `pal_between` | nova | Tres niños en fila con el del medio señalado entre los dos. |
 | Bib | Babeiro | Babero | Atar el babero al cuello despacio | `pal_bib` | nova | Babero de tela con abertura para el cuello. |
@@ -244,10 +244,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Big, small, big | Grande, pequeno, grande | Grande, pequeño, grande | Alinea piedra grande, hoja pequeña y piedra grande. | `pal_02_big_small_big` | nova | Círculo grande, pequeno e grande en serie para Big, small, big. |
 | Bigger and bigger | Cada vez máis grande | Cada vez más grande | Abrir las manos cada vez más | `pal_bigger_and_bigger` | nova | Serie progresiva de cuatro globos creciendo cada vez más. |
 | Bigger now | Máis grande agora | Más grande ahora | Medir al bebé con la mano | `pal_bigger_now` | nova | Comparación de un brote pequeño creciendo a una planta mucho mayor. |
-| Bigger school | Escola máis grande | Colegio más grande | Abrir los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Bigger school | Escola máis grande | Colegio más grande | Abrir los brazos | `pal_xesto_bigger_school` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos», con lo que nombra la palabra. |
 | Bigger than an ant, smaller than a mouse | Maior ca unha formiga, menor ca un rato | Más grande que una hormiga, más pequeño que un ratón | Abrir los dedos poco y luego más | `pal_bigger_than_an_ant_smaller_than_a_mouse` | nova | Escala visual mostrando algo mayor que una hormiga y menor que un ratón. |
 | Bigger | Máis grande | Más grande | Abrir más los brazos | `pal_bigger` | nova | Círculo pequeño pasando por flecha a otro círculo notablemente más grande. |
-| Biggest | O máis grande | El más grande | Abrir los brazos al máximo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Biggest | O máis grande | El más grande | Abrir los brazos al máximo | `pal_xesto_biggest` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos al máximo», con lo que nombra la palabra. |
 | Bike ride | Paseo en bici | Paseo en bici | Pedalear en el aire | `pal_bike_ride` | nova | Niño paseando en bicicleta roja por el camino verde. |
 | Bike | Bicicleta | Bici | Sujetar un manillar imaginario y tocar el timbre | `pal_bike` | banco | Bicicleta infantil con manillar y dos ruedas. |
 | Bin | Papeleira | Papelera | Tirar el papel a la papelera | `pal_bin` | nova | Papelera verde con bola de papel entrando arriba. |
@@ -262,8 +262,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Birthday | Aniversario | Cumpleaños | Soplar velas imaginarias | `pal_birthday` | banco | Tarta de cumpleaños con velas encendidas. |
 | Biscuit | Galleta | Galleta | Partir una galleta en dos | `pal_biscuit` | banco | Galleta redonda con pepitas. |
 | Bite! | trabar, dar unha trabada | morder, dar un mordisco | Hacer como que se da un mordisco grande, abriendo y cerrando la boca y chocando los dientes. | `pal_bite` | composta | Manzana con marca de mordisco. |
-| Bitter | Amargo, amarga | Amargo, amarga | Poner cara de sorpresa y arrugar la nariz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Bittersweet | Agridoce | Agridulce | Sonreír y abrazar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Bitter | Amargo, amarga | Amargo, amarga | Poner cara de sorpresa y arrugar la nariz | `pal_xesto_bitter` | nova | Dibuja el gesto de su acción TPR, «Poner cara de sorpresa y arrugar la nariz», con lo que nombra la palabra. |
+| Bittersweet | Agridoce | Agridulce | Sonreír y abrazar | `pal_xesto_bittersweet` | nova | Dibuja el gesto de su acción TPR, «Sonreír y abrazar», con lo que nombra la palabra. |
 | Black | Negro, negra | Negro, negra | Señalar algo negro en el aula | `pal_black` | nova | Muestra de color negro puro y silueta de gato negro señalados con el dedo. |
 | Blade of grass | Folla de herba | Brizna de hierba | Coger una brizna de hierba | `pal_blade_of_grass` | nova | Una única brizna alta y esbelta de hierba verde con gotita. |
 | Blanket and a book | Manta e un libro | Manta y un libro | Taparse y abrir un libro | `pal_blanket_and_a_book` | nova | Manta abrigada doblada junto a un cuento abierto. |
@@ -280,7 +280,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Bloom | Florecer | Florecer | Abrir los brazos de golpe como una flor que se abre | `pal_bloom` | composta | Flor abierta y niño desplegando los brazos hacia arriba como pétalos. |
 | Blooming | En flor | En flor | Abrir los brazos grandes | `pal_blooming` | composta | Flores abiertas coloridas y niño abriendo grande los brazos en el prado. |
 | Blossom | Flor de árbore | Flor de árbol | Señalar las flores del árbol | `pal_blossom` | banco | Flor de árbol abierta con pétalos blancos. |
-| Blow a raspberry | Facer pedorretas | Hacer pedorretas | Hacer una pedorreta en la barriga | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Blow a raspberry | Facer pedorretas | Hacer pedorretas | Hacer una pedorreta en la barriga | `pal_xesto_blow_a_raspberry` | nova | Dibuja el gesto de su acción TPR, «Hacer una pedorreta en la barriga», con lo que nombra la palabra. |
 | Blow bubbles in water | Facer burbullas na auga | Hacer burbujas en el agua | Soplar en el agua con los labios | `pal_blow_bubbles_in_water` | nova | Pajita metida en el recipiente de agua soltando pompas de aire. |
 | Blow bubbles | Facer burbullas | Hacer burbujas | Soplar despacio por la varita | `pal_blow_bubbles` | composta | Varita mágica haciendo pompas de jabón que salen flotando. |
 | Blow harder! | Sopra máis forte! | ¡Sopla más fuerte! | Soplar con fuerza | `pal_blow_harder` | composta | Viento soplando con mucha fuerza para impulsar el velero. |
@@ -335,7 +335,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Bounce on knee | Brincar no xeonllo | Saltar en la rodilla | Hacer botar al bebé en la rodilla | `pal_bounce_on_knee` | composta | Adulto haciendo botar suavemente al bebé en la rodilla. |
 | Bounce up and down | Rebotar | Rebotar | Botar en el sitio | `pal_bounce_up_and_down` | nova | Niño rebotando arriba y abajo sobre colchoneta elástica. |
 | Bounce | Botar | Botar | Botar una pelota imaginaria con la mano | `pal_bounce` | nova | Pelota naranja botando en el suelo en trayectoria de V. |
-| Bouncy | Saltarico | Saltarín | Botar en el puf | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Bouncy | Saltarico | Saltarín | Botar en el puf | `pal_xesto_bouncy` | nova | Dibuja el gesto de su acción TPR, «Botar en el puf», con lo que nombra la palabra. |
 | Bow to the audience | Saudar ao público | Saludar al público | Inclinar el títere | `pal_bow_to_the_audience` | nova | Actor inclinándose en el escenario saludando al público. |
 | Bow | Facer unha reverencia | Hacer una reverencia | Inclinar el cuerpo hacia delante con una mano en el pecho | `pal_bow` | nova | Niño inclinando el tronco hacia delante haciendo una reverencia. |
 | Bowl | Cunca | Cuenco | Sostener un cuenco imaginario con las dos manos | `pal_bowl` | banco | Cuenco azul con cuchara. |
@@ -343,23 +343,23 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Box | caixa | caja | — | `pal_box` | banco | Caja de cartón cerrada. |
 | Boy | Neno | Niño | Señalar a un niño | `pal_boy` | banco | Niño sonriente en primer plano. |
 | Bracken | Fento | Helecho | Extender la mano como un helecho | `pal_bracken` | nova | Fronda amplia de helecho verde simétrico en el prado. |
-| Brackish | Salobre | Salobre | Probar y dudar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Brackish | Salobre | Salobre | Probar y dudar | `pal_xesto_brackish` | nova | Dibuja el gesto de su acción TPR, «Probar y dudar», con lo que nombra la palabra. |
 | Brake | Frear | Frenar | Parar y echar el cuerpo atrás | `pal_brake` | nova | Frenando la bicicleta con el cuerpo echado atrás y marcas de frenada. |
 | Branch | Póla | Rama | Extender un brazo y mover los dedos como hojas | `pal_branch` | nova | Rama de árbol extendida con brotes de hojas verdes al viento. |
 | Brave and kind | Valente e amable | Valiente y amable | Poner el puño y luego la mano abierta | `pal_brave_and_kind` | composta | Escudo protector junto a corazón cálido: valiente y amable. |
 | Brave knight | Cabaleiro valente | Caballero valiente | Levantar el pecho | `pal_brave_knight` | nova | Yelmo plateado con pluma roja y escudo de caballero. |
-| Brave | Valente | Valiente | Poner las manos en la cintura y sacar pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Brave | Valente | Valiente | Poner las manos en la cintura y sacar pecho | `pal_xesto_brave` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en la cintura y sacar pecho», con lo que nombra la palabra. |
 | Bread and cheese | Pan e queixo | Pan y queso | Juntar las dos manos como un bocadillo | `pal_bread_and_cheese` | composta | Rebanada de pan y cuña de queso servidas juntas en el plato. |
 | Bread is warm. | O pan está quente. | El pan está caliente. | — | `pal_bread` | reutilizada | Frase do STEAM do mes representada pola lámina de «bread» (pal_bread). |
 | Bread | pan | pan | — | `pal_bread` | banco | Rebanada de pan tierno. |
 | Breath | Alento | Aliento | Echar el aliento en el cristal | `pal_breath` | nova | Vaho tibio del aliento empañando el cristal frío de la ventana. |
-| Breathe calmly | Respirar tranquilo | Respirar tranquilo | Inspirar y espirar despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Breathe in slowly | Coller aire amodo | Coger aire despacio | Inspirar despacio por la nariz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Breathe calmly | Respirar tranquilo | Respirar tranquilo | Inspirar y espirar despacio | `pal_xesto_breathe_calmly` | nova | Dibuja el gesto de su acción TPR, «Inspirar y espirar despacio», con lo que nombra la palabra. |
+| Breathe in slowly | Coller aire amodo | Coger aire despacio | Inspirar despacio por la nariz | `pal_xesto_breathe_in_slowly` | nova | Dibuja el gesto de su acción TPR, «Inspirar despacio por la nariz», con lo que nombra la palabra. |
 | Breathe in, breathe out | Colle aire, bota aire | Coge aire, echa aire | Inflar y desinflar el pecho | `pal_breathe_in_breathe_out` | nova | Niño cogiendo aire por un lado y echando aire por el otro. |
-| Breathe slowly | Respirar amodo | Respirar despacio | Inflar la barriga y soltarla despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Breathe slowly | Respirar amodo | Respirar despacio | Inflar la barriga y soltarla despacio | `pal_xesto_breathe_slowly` | nova | Dibuja el gesto de su acción TPR, «Inflar la barriga y soltarla despacio», con lo que nombra la palabra. |
 | Breathe | Respirar | Respirar | Llenar de aire la barriga y soltarlo despacio | `pal_breathe` | nova | Niño respirando serenamente con flujo suave de aire entrando y saliendo. |
 | Breathing buddy | Compañeiro de respiración | Compañero de respiración | Poner un peluche en la barriga | `pal_breathing_buddy` | nova | Niño tumbado con un osito peluche subiendo sobre su barriga al respirar. |
-| Breathtaking | Impresionante | Impresionante | Abrir la boca sorprendidos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Breathtaking | Impresionante | Impresionante | Abrir la boca sorprendidos | `pal_xesto_breathtaking` | nova | Dibuja el gesto de su acción TPR, «Abrir la boca sorprendidos», con lo que nombra la palabra. |
 | Breeze | Brisa | Brisa | Soplar suave en la cara del bebé | `pal_breeze` | composta | Brisa suave haciendo ondear las hojitas en el aire. |
 | Breezy evening | Tarde fresca | Tarde fresca | Abanicarse despacio | `pal_breezy_evening` | nova | Atardecer anaranjado con brisa fresca meciendo las hojas. |
 | Breezy | Con brisa | Con brisa | Mover suavemente los brazos como la brisa | `pal_breezy` | nova | Brisa suave haciendo ondear ligeramente una cometa celeste en el cielo. |
@@ -369,7 +369,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Bright red | Vermello vivo | Rojo vivo | Señalar algo rojo vivo | `pal_bright_red` | nova | Círculo rojo muy vivo y brillante destacado y señalado con el dedo. |
 | Bright | Luminoso, luminosa | Luminoso, luminosa | Abrir las manos de golpe como un rayo de luz | `pal_bright` | composta | Luz muy viva y brillante con destellos. |
 | Brightest star | A estrela máis brillante | La estrella más brillante | Señalar una estrella | `pal_brightest_star` | nova | Estrella mucho más grande y brillante entre otras pequeñas en el cielo nocturno. |
-| Brilliant | Xenial | Genial | Levantar los brazos y decir «¡sí!» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Brilliant | Xenial | Genial | Levantar los brazos y decir «¡sí!» | `pal_xesto_brilliant` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos y decir «¡sí!»», con lo que nombra la palabra. |
 | Bring | Traer | Traer | Traer un juguete a la alfombra | `pal_bring` | nova | Niño llevando un balón hacia la alfombra con flecha indicativa. |
 | Broccoli | Brócoli | Brócoli | Hacer un árbol con la mano | `pal_broccoli` | banco | Ramillete de brócoli verde. |
 | Brother | Irmán | Hermano | Señalar al hermano y sonreír | `pal_brother` | nova | Hermano mayor señalado junto a su hermano menor en el prado. |
@@ -403,12 +403,12 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Build high | Construír alto | Construir alto | Poner bloques hasta arriba | `pal_build_high` | nova | Torre muy alta de bloques con gran flecha vertical hacia arriba. |
 | Build | Construír | Construir | Apilar bloques imaginarios cada vez más altos | `pal_build` | nova | Bloques apilándose unos sobre otros para construir una estructura. |
 | Builder | Albanel | Albañil | Poner ladrillos imaginarios | `pal_builder` | nova | Albañil con casco amarillo colocando ladrillos rojos. |
-| Building blocks | Bloques de construír | Bloques de construcción | Poner un bloque sobre otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Building blocks | Bloques de construír | Bloques de construcción | Poner un bloque sobre otro | `pal_xesto_building_blocks` | nova | Dibuja el gesto de su acción TPR, «Poner un bloque sobre otro», con lo que nombra la palabra. |
 | Building | Edificio | Edificio | Manos que suben muy alto | `pal_cur_building` | banco | Fluent «Office building»: enseña «building» o su gesto (currículo 2-6, O-20261217-7). |
 | Bumpy ride | Viaxe con saltos | Viaje con baches | Botar en la silla | `pal_bumpy_ride` | nova | Cochecito dando saltos sobre un camino ondulado lleno de baches. |
 | Bumpy walnut | Noz rugosa | Nuez rugosa | Rodar una nuez entre las manos | `pal_bumpy_walnut` | composta | Nuez rugosa rodando entre flechas circulares. |
 | Bumpy | Rugoso, rugosa | Rugoso, rugosa | Tocarse el brazo con pequeños golpecitos | `pal_bumpy` | nova | Mano palpando una superficie claramente rugosa de bultos y ondas. |
-| Bunch of grapes | Acio de uvas | Racimo de uvas | Colgar la mano como un racimo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Bunch of grapes | Acio de uvas | Racimo de uvas | Colgar la mano como un racimo | `pal_xesto_bunch_of_grapes` | nova | Dibuja el gesto de su acción TPR, «Colgar la mano como un racimo», con lo que nombra la palabra. |
 | Buoy | Boia | Boya | Subir y bajar como una boya | `pal_buoy` | nova | Boya marítima roja y blanca flotando sobre las olas del mar. |
 | Buoyant | Que flota | Que flota | Subir las manos despacio | `pal_buoyant` | nova | Pelota ligera flotando muy arriba sobre la superficie del agua. |
 | Burn | Queimar | Quemar | Retirar la mano de golpe | `pal_cur_burn` | banco | Fluent «Fire»: enseña «burn» o su gesto (currículo 2-6, O-20261217-7). |
@@ -418,7 +418,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Bus stop | Parada do autobús | Parada del autobús | Esperar de pie en la parada | `pal_bus_stop` | banco | Poste de parada de autobús. |
 | Bus | Autobús | Autobús | Sentarse en fila como en los asientos del autobús | `pal_bus` | banco | Autobús escolar amarillo con ruedas. |
 | Busy city | Cidade con vida | Ciudad con vida | Moverse rápido | `pal_busy_city` | banco | Ciudad con edificios iluminados y actividad. |
-| Busy fingers | Dedos inquedos | Dedos inquietos | Mover los dedos sin parar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Busy fingers | Dedos inquedos | Dedos inquietos | Mover los dedos sin parar | `pal_xesto_busy_fingers` | nova | Dibuja el gesto de su acción TPR, «Mover los dedos sin parar», con lo que nombra la palabra. |
 | Busy harbour | Porto activo | Puerto activo | Moverse trabajando | `pal_busy_harbour` | nova | Puerto activo con grúa en el muelle y barcos entrando y saliendo. |
 | Busy port | Porto con traballo | Puerto con trabajo | Mover los brazos trabajando | `pal_busy_port` | nova | Puerto activo con grúa cargando contenedores sobre un barco mercante. |
 | Busy street | Rúa con xente | Calle con gente | Mirar a un lado y a otro | `pal_busy_street` | nova | Calle con tráfico de coches y peatones mirando a ambos lados. |
@@ -431,7 +431,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Buy bread | Mercar pan | Comprar pan | Dar una moneda imaginaria | `pal_buy_bread` | nova | Moneda dorada ofrecida a cambio de una hogaza de pan recién hecho. |
 | Buy | Mercar | Comprar | Dar una moneda | `pal_cur_buy` | banco | Fluent «Shopping cart»: enseña «buy» o su gesto (currículo 2-6, O-20261217-7). |
 | Buzz | Zumbar | Zumbar | Hacer «bzzz» con los labios | `pal_buzz` | nova | Abeja volando en bucle dejando estela zumbante tras de sí. |
-| Buzz, buzz! | Bzzz, bzzz! | ¡Bzzz, bzzz! | Volar como una abeja diciendo «bzzz» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Buzz, buzz! | Bzzz, bzzz! | ¡Bzzz, bzzz! | Volar como una abeja diciendo «bzzz» | `pal_xesto_buzz_buzz` | nova | Dibuja el gesto de su acción TPR, «Volar como una abeja diciendo «bzzz»», con lo que nombra la palabra. |
 | By myself | Eu só | Yo solo | Señalarse el pecho | `pal_cur_by_myself` | banco | Fluent «Raising hands»: enseña «by myself» o su gesto (currículo 2-6, O-20261217-7). |
 | By the sea | Á beira do mar | A la orilla del mar | Sentarse juntos mirando el mar | `pal_by_the_sea` | composta | Niño sentado a la orilla del mar mirando las olas. |
 | Bye for now! | Ata logo! | ¡Hasta luego! | Saludar desde la puerta | `pal_bye_for_now` | composta | Niño saliendo por la puerta mientras agita la mano diciendo hasta luego. |
@@ -444,31 +444,31 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cake | Bolo | Tarta | Dibujar una tarta redonda y soplar las velas | `pal_cake` | nova | Tarta redonda con tres velas encendidas soplándose. |
 | Calendar | Calendario | Calendario | Pasar hojas de un calendario | `pal_calendar` | banco | Calendario de hojas mensuales. |
 | Calf | Cría | Cría | Acurrucarse junto a un amigo | `pal_calf` | composta | Vaca con cría tierna mientras dos amigos se acurrucan juntos. |
-| Calm and clear | Tranquilo e claro | Tranquilo y claro | Hablar despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Calm and clear | Tranquilo e claro | Tranquilo y claro | Hablar despacio | `pal_xesto_calm_and_clear` | nova | Dibuja el gesto de su acción TPR, «Hablar despacio», con lo que nombra la palabra. |
 | Calm down | Acougar | Calmarse | Respirar despacio con las manos en la barriga | `pal_calm_down` | nova | Niño sereno rodeado de halo suave bajando los hombros para calmarse. |
 | Calm jar | Bote da calma | Bote de la calma | Agitar y mirar cómo baja | `pal_calm_jar` | nova | Frasco transparente de la calma con agua azul y brillos reposando al fondo. |
-| Calm voice | Voz tranquila | Voz tranquila | Hablar despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Calm voice | Voz tranquila | Voz tranquila | Hablar despacio | `pal_xesto_calm_voice` | nova | Dibuja el gesto de su acción TPR, «Hablar despacio», con lo que nombra la palabra. |
 | Calm | Tranquilo, tranquila | Tranquilo, tranquila | Respirar hondo y dejar caer los hombros | `pal_calm` | nova | Niño con ojos cerrados, hombros caídos y respiración tranquila: calma. |
 | Calm-down corner | Recuncho da calma | Rincón de la calma | Sentarse en el rincón | `pal_calm_down_corner` | nova | Rincón de la calma con cojines suaves y niño respirando tranquilo. |
-| Calmer | Máis tranquilo | Más tranquilo | Bajar los hombros | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Calmer | Máis tranquilo | Más tranquilo | Bajar los hombros | `pal_xesto_calmer` | nova | Dibuja el gesto de su acción TPR, «Bajar los hombros», con lo que nombra la palabra. |
 | Camp | Campamento | Campamento | Tienda con las manos | `pal_cur_camp` | banco | Fluent «Camping»: enseña «camp» o su gesto (currículo 2-6, O-20261217-7). |
 | Campfire | Fogueira de campamento | Hoguera de campamento | Sentarse alrededor | `pal_campfire` | composta | Hoguera de campamento sobre troncos cruzados en la noche. |
 | Campsite | Cámping | Camping | Hacer una tienda con las manos | `pal_campsite` | nova | Tienda de campaña naranja acampada junto a pinos y fogata. |
-| Can I have more peas? | Póñesme máis chícharos? | ¿Me pones más guisantes? | Extender el plato | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Can I have one? | Podo coller unha? | ¿Puedo coger una? | Extender la mano pidiendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Can I keep it? | Podo gardalo? | ¿Puedo quedármelo? | Apretar el tesoro contra el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Can I play? | Podo xogar? | ¿Puedo jugar? | Acercarse y abrir la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Can I try some? | Podo probar? | ¿Puedo probar? | Extender la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Can I have more peas? | Póñesme máis chícharos? | ¿Me pones más guisantes? | Extender el plato | `pal_xesto_can_i_have_more_peas` | nova | Dibuja el gesto de su acción TPR, «Extender el plato», con lo que nombra la palabra. |
+| Can I have one? | Podo coller unha? | ¿Puedo coger una? | Extender la mano pidiendo | `pal_xesto_can_i_have_one` | nova | Dibuja el gesto de su acción TPR, «Extender la mano pidiendo», con lo que nombra la palabra. |
+| Can I keep it? | Podo gardalo? | ¿Puedo quedármelo? | Apretar el tesoro contra el pecho | `pal_xesto_can_i_keep_it` | nova | Dibuja el gesto de su acción TPR, «Apretar el tesoro contra el pecho», con lo que nombra la palabra. |
+| Can I play? | Podo xogar? | ¿Puedo jugar? | Acercarse y abrir la mano | `pal_xesto_can_i_play` | nova | Dibuja el gesto de su acción TPR, «Acercarse y abrir la mano», con lo que nombra la palabra. |
+| Can I try some? | Podo probar? | ¿Puedo probar? | Extender la mano | `pal_xesto_can_i_try_some` | nova | Dibuja el gesto de su acción TPR, «Extender la mano», con lo que nombra la palabra. |
 | Can red and blue make purple? | Poden vermello e azul facer morado? | ¿Pueden rojo y azul hacer morado? | — | `vermello` | reutilizada | Frase do STEAM do mes representada pola lámina de «red» (vermello). |
-| Can you catch me? | Pódesme pillar? | ¿Puedes pillarme? | Correr riendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Can you catch me? | Pódesme pillar? | ¿Puedes pillarme? | Correr riendo | `pal_xesto_can_you_catch_me` | nova | Dibuja el gesto de su acción TPR, «Correr riendo», con lo que nombra la palabra. |
 | Can you feel your heart? | Sentes o corazón? | ¿Sientes el corazón? | Poner la mano en el pecho | `pal_can_you_feel_your_heart` | composta | Corazón latiendo y niño sintiendo su pecho con la mano. |
-| Can you find something red? | Atopas algo vermello? | ¿Encuentras algo rojo? | Buscar alrededor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Can you find something red? | Atopas algo vermello? | ¿Encuentras algo rojo? | Buscar alrededor | `pal_xesto_can_you_find_something_red` | nova | Dibuja el gesto de su acción TPR, «Buscar alrededor», con lo que nombra la palabra. |
 | Can you guess tissue paper yourself? | Adiviñas o pano de papel ti? | ¿Adivinas el pañuelo de papel tú solo? | — | `pal_tissue` | reutilizada | Frase do STEAM do mes representada pola lámina de «tissue» (pal_tissue). |
-| Can you help me build? | Axúdasme a construír? | ¿Me ayudas a construir? | Extender un bloque a un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Can you see the Plough? | Ves o Carro? | ¿Ves el Carro? | Unir puntos en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Can you help me build? | Axúdasme a construír? | ¿Me ayudas a construir? | Extender un bloque a un amigo | `pal_xesto_can_you_help_me_build` | nova | Dibuja el gesto de su acción TPR, «Extender un bloque a un amigo», con lo que nombra la palabra. |
+| Can you see the Plough? | Ves o Carro? | ¿Ves el Carro? | Unir puntos en el aire | `pal_xesto_can_you_see_the_plough` | nova | Dibuja el gesto de su acción TPR, «Unir puntos en el aire», con lo que nombra la palabra. |
 | Can you shine the bright torch? | Podes alumar coa lanterna brillante? | ¿Puedes alumbrar con la linterna brillante? | — | `pal_shine` | reutilizada | Frase do STEAM do mes representada pola lámina de «shine» (pal_shine). |
 | Can you swim? | Sabes nadar? | ¿Sabes nadar? | Nadar con los brazos y mirar a otra persona | `pal_can_you_swim` | nova | Niño nadando en el mar dando brazadas hacia delante. |
-| Can you write your name? | Sabes escribir o teu nome? | ¿Sabes escribir tu nombre? | Escribir en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Can you write your name? | Sabes escribir o teu nome? | ¿Sabes escribir tu nombre? | Escribir en el aire | `pal_xesto_can_you_write_your_name` | nova | Dibuja el gesto de su acción TPR, «Escribir en el aire», con lo que nombra la palabra. |
 | Candle | Vela | Vela | Soplar despacio una vela imaginaria | `pal_pal_candle` | banco | Vela encendida con llama amarilla. |
 | Cannon | Canón | Cañón | Hacer un tubo con los brazos | `pal_cannon` | nova | Cañón oscuro de rueda de madera apuntando hacia lo alto. |
 | Canopy | Copa das árbores | Copa de los árboles | Abrir los brazos por encima de la cabeza | `pal_canopy` | composta | Árbol frondoso y niño curvando los brazos por encima imitando su copa. |
@@ -482,7 +482,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cardigan | Chaqueta de punto | Rebeca | Abotonar la rebeca | `pal_cardigan` | composta | Rebeca abotonada de manga larga. |
 | Care for the sea | Coidar o mar | Cuidar el mar | Abrazar el aire | `pal_care_for_the_sea` | composta | Cuidar el mar abrazando y protegiendo la vida marina. |
 | Care | Coidado | Cuidado | Acariciar con cariño | `pal_cur_care` | banco | Fluent «Hugging face»: enseña «care» o su gesto (currículo 2-6, O-20261217-7). |
-| Carefree | Despreocupado | Despreocupado | Saltar libres | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Carefree | Despreocupado | Despreocupado | Saltar libres | `pal_xesto_carefree` | nova | Dibuja el gesto de su acción TPR, «Saltar libres», con lo que nombra la palabra. |
 | Careful with nature | Coidadoso coa natureza | Cuidadoso con la naturaleza | Posar la mano suave | `pal_careful_with_nature` | nova | Dos manos ahuecadas cuidando con delicadeza un brote verde. |
 | Careful with the egg | Coidado co ovo | Cuidado con el huevo | Coger el huevo con mucho cuidado | `pal_careful_with_the_egg` | nova | Manos sosteniendo un huevo entero con mucho cuidado. |
 | Careful | Con coidado | Con cuidado | Caminar despacio mirando a un lado y al otro | `pal_careful` | composta | Niño llevando un vaso lleno con mucho cuidado. |
@@ -490,7 +490,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Carefully | Con coidado | Con cuidado | Mover las manos despacio | `pal_cur_carefully` | banco | Fluent «Pinching hand»: enseña «carefully» o su gesto (currículo 2-6, O-20261217-7). |
 | Caress | Acariñar | Acariciar | Pasar la mano muy despacio por el brazo | `pal_caress` | composta | Mano abierta acariciando despacio. |
 | Caring for others | Coidador | Cuidador | Abrazar un peluche | `pal_caring_for_others` | composta | Peluche cuidado con cariño y niño dando un abrazo tierno. |
-| Caring | Atento | Atento | Preguntar «¿estás bien?» con la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Caring | Atento | Atento | Preguntar «¿estás bien?» con la mano | `pal_xesto_caring` | nova | Dibuja el gesto de su acción TPR, «Preguntar «¿estás bien?» con la mano», con lo que nombra la palabra. |
 | Carnival float | Carroza | Carroza | Saludar desde una carroza | `pal_carnival_float` | composta | Carroza colorida de fiesta con globos y niño saludando encima de ella. |
 | Carol singers | Cantores de panxoliñas | Cantantes de villancicos | Cantar en grupo | `pal_carol_singers` | nova | Tres niños abrigados cantando villancicos juntos bajo la farola nocturna. |
 | Carol | Panxoliña | Villancico | Cantar un villancico bajito | `pal_carol` | composta | Árbol de Navidad y notas musicales brillantes de un villancico. |
@@ -504,7 +504,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cast a spell | Facer un feitizo | Hacer un hechizo | Mover la varita y decir «abracadabra» | `pal_cast_a_spell` | nova | Varita mágica trazando un arco encantado luminoso en el aire. |
 | Castle wall | Muralla | Muralla | Caminar rozando una pared | `pal_castle_wall` | composta | Niño caminando rozando con la mano la muralla de piedra. |
 | Castle | Castelo | Castillo | Levantar los brazos como torres de un castillo | `pal_castle` | banco | Castillo con torres y bandera. |
-| Cat and hat rhyme! | Cat e hat riman! | ¡Cat y hat riman! | Señalar la cabeza y hacer un gato | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Cat and hat rhyme! | Cat e hat riman! | ¡Cat y hat riman! | Señalar la cabeza y hacer un gato | `pal_xesto_cat_and_hat_rhyme` | nova | Dibuja el gesto de su acción TPR, «Señalar la cabeza y hacer un gato», con lo que nombra la palabra. |
 | Cat! | gato | gato | Ponerse a cuatro patas y arquear el lomo como un gato. | `pal_cat` | banco | Gato de cuerpo entero. |
 | Catch drops | Coller pingas | Coger gotas | Abrir la mano bajo la lluvia fina | `pal_catch_drops` | nova | Mano abierta hacia arriba recogiendo gotas finas de lluvia. |
 | Catch me! | Atrápame! | ¡Atrápame! | Alejarse despacio y dejarse atrapar | `pal_catch_me` | nova | Un niño corriendo delante y otro extendiendo los brazos para atraparlo. |
@@ -520,15 +520,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Celebration | Celebración | Celebración | Dar palmas contentos | `pal_celebration` | composta | Bola de confeti brillante y palmas de celebración. |
 | Centipede | Cempés | Ciempiés | Mover muchos dedos despacio | `pal_centipede` | nova | Ciempiés naranja largo con muchos pares de patitas caminando. |
 | Centre | Centro | Centro | Señalar el centro del cuerpo | `pal_centre` | nova | Diana circular señalando exactamente el punto rojo del centro. |
-| Ceremony | Cerimonia | Ceremonia | Caminar despacio y erguido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ceremony | Cerimonia | Ceremonia | Caminar despacio y erguido | `pal_xesto_ceremony` | nova | Dibuja el gesto de su acción TPR, «Caminar despacio y erguido», con lo que nombra la palabra. |
 | Certificate | Certificado | Certificado | Recibir un papel con las dos manos | `pal_certificate` | nova | Diploma o certificado oficial con sello rojo y cintas colgantes. |
 | Chair | Cadeira | Silla | Tocar la silla y sentarse en ella despacio | `pal_chair` | banco | Silla de madera de cuatro patas. |
 | Chalk | Xiz | Tiza | Dibujar en el suelo con la tiza | `pal_chalk` | nova | Mano sujetando una tiza blanca que traza líneas sobre la pizarra oscura del suelo. |
 | Chalky | De xiz | De tiza | Soplar el polvo de las manos | `pal_chalky` | nova | Barritas de tiza sobre pizarra soltando polvo blanco al soplar. |
-| Challenge | Desafío | Desafío | Poner los puños fuertes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Challenge | Desafío | Desafío | Poner los puños fuertes | `pal_xesto_challenge` | nova | Dibuja el gesto de su acción TPR, «Poner los puños fuertes», con lo que nombra la palabra. |
 | Change over time | Cambiar co tempo | Cambiar con el tiempo | Pasar de un gesto pequeño a uno grande | `pal_change_over_time` | nova | Tres etapas mostrando el crecimiento de semilla a brote y flor. |
-| Change the ending | Cambiar o final | Cambiar el final | Girar la mano al revés | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Change voices | Cambiar de voz | Cambiar de voz | Hablar grave y luego agudo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Change the ending | Cambiar o final | Cambiar el final | Girar la mano al revés | `pal_xesto_change_the_ending` | nova | Dibuja el gesto de su acción TPR, «Girar la mano al revés», con lo que nombra la palabra. |
+| Change voices | Cambiar de voz | Cambiar de voz | Hablar grave y luego agudo | `pal_xesto_change_voices` | nova | Dibuja el gesto de su acción TPR, «Hablar grave y luego agudo», con lo que nombra la palabra. |
 | Change | Cambiar | Cambiar | Cambiar el pañal contando «uno, dos» | `pal_change` | composta | Bebé junto a un pañal limpio con cierres para cambiar. |
 | Changing mat | Cambiador | Cambiador | Tumbar al bebé en el cambiador | `pal_changing_mat` | nova | Cambiador acolchado con el bebé tumbado y un pañal limpio al lado. |
 | Channel | Canle | Canal | Hacer un canal con las manos | `pal_channel` | nova | Canal estrecho de agua azul excavado entre dos orillas de arena. |
@@ -537,10 +537,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Chart | Táboa | Tabla | Marcar una señal en una tabla | `pal_chart` | nova | Tabla gráfica con barras de colores señalada con el índice. |
 | Chase after | Ir detrás | Ir detrás | Gatear detrás de la pelota | `pal_chase_after` | nova | Niño gateando rápido detrás de una pelota que rueda. |
 | Chase | Perseguir | Perseguir | Caminar rápido detrás de una compañera sin tocarla | `pal_chase` | nova | Dos niños persiguiéndose a paso rápido uno detrás del otro. |
-| Cheap | Barato | Barato | Enseñar una moneda | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Cheap | Barato | Barato | Enseñar una moneda | `pal_xesto_cheap` | nova | Dibuja el gesto de su acción TPR, «Enseñar una moneda», con lo que nombra la palabra. |
 | Cheek to cheek | Meixela con meixela | Mejilla con mejilla | Juntar mejilla con mejilla | `pal_cheek_to_cheek` | nova | Dos caras sonrientes pegando suavemente mejilla con mejilla. |
 | Cheeks | Meixelas | Mejillas | Inflar las mejillas y tocarlas con los dedos | `pal_cheeks` | nova | Dos dedos tocando las mejillas sonrosadas e infladas de una cara. |
-| Cheer | Animar | Animar | Levantar los brazos y decir «¡bravo!» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Cheer | Animar | Animar | Levantar los brazos y decir «¡bravo!» | `pal_xesto_cheer` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos y decir «¡bravo!»», con lo que nombra la palabra. |
 | Cheerful face | Cara alegre | Cara alegre | Sonreír muy grande | `pal_cheerful_face` | banco | Cara radiante con sonrisa abierta y ojos alegres. |
 | Cheerful | Alegre | Alegre | Abrir los ojos y sonreír mucho | `pal_cheerful` | nova | Niño radiante y alegre levantando los brazos con una sonrisa bajo el sol. |
 | Cheering crowd | Público aplaudindo | Público aplaudiendo | Aplaudir fuerte | `pal_cheering_crowd` | nova | Varios niños juntos animando y aplaudiendo como un público alegre. |
@@ -556,7 +556,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Chick | Pitiño | Pollito | Hacer «pío pío» con los dedos | `pal_chick` | banco | Pollito amarillo. |
 | Chicken | Galiña | Gallina | Batir alas | `pal_cur_chicken` | banco | Fluent «Chicken»: enseña «chicken» o su gesto (currículo 2-6, O-20261217-7). |
 | Child | Neno | Niño | Mano baja, pequeño | `pal_cur_child` | banco | Fluent «Child»: enseña «child» o su gesto (currículo 2-6, O-20261217-7). |
-| Childhood | Infancia | Infancia | Encogerse pequeño | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Childhood | Infancia | Infancia | Encogerse pequeño | `pal_xesto_childhood` | nova | Dibuja el gesto de su acción TPR, «Encogerse pequeño», con lo que nombra la palabra. |
 | Children | Nenos | Niños | Señalar a todo el grupo | `pal_cur_children` | banco | Fluent «Children crossing»: enseña «children» o su gesto (currículo 2-6, O-20261217-7). |
 | Chilly wind | Vento fresco | Viento fresco | Abrazarse por el frío | `pal_chilly_wind` | composta | Viento frío soplando y niño abrazándose el cuerpo para entrar en calor. |
 | Chilly | Fresquiño | Fresquito | Frotar los brazos como con frío | `pal_chilly` | nova | Niño abrigado frotándose los brazos ante la brisa fresca. |
@@ -568,15 +568,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Choir | Coro | Coro | Cantar juntos en fila | `pal_choir` | nova | Cuatro niños en fila cantando al unísono en coro con notas musicales. |
 | Chomp | Mastigar | Masticar | Mover la boca como una vaca comiendo hierba | `pal_chomp` | nova | Vaca moteada masticando con apetito un manojo de hierba fresca. |
 | Choose fruit | Escoller froita | Escoger fruta | Mirar y escoger una | `pal_choose_fruit` | nova | Frutero variado mientras la mano elige la manzana roja. |
-| Choose together | Escoller xuntos | Elegir juntos | Levantar las manos todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Choose together | Escoller xuntos | Elegir juntos | Levantar las manos todos | `pal_xesto_choose_together` | nova | Dibuja el gesto de su acción TPR, «Levantar las manos todos», con lo que nombra la palabra. |
 | Choose | Escoller | Elegir | Dudar entre dos manos y elegir una | `pal_cur_choose` | banco | Fluent «Check box with check»: enseña «choose» o su gesto (currículo 2-6, O-20261217-7). |
 | Chop | Picar | Trocear | Trocear con la mano plana | `pal_chop` | nova | Tabla de cortar con zanahoria partida en rodajas y cuchillo bajando. |
 | Choppy | Picado | Picado | Mover las manos en olas pequeñas | `pal_choppy` | nova | Mar picado lleno de olas puntiagudas agitando una barquita. |
 | Chopsticks | Palliños | Palillos | Dos dedos que pinzan | `pal_cur_chopsticks` | banco | Fluent «Chopsticks»: enseña «chopsticks» o su gesto (currículo 2-6, O-20261217-7). |
 | Chore | Tarefa da casa | Tarea de casa | Barrer en el aire | `pal_chore` | nova | Escoba barriendo el suelo en las tareas de casa. |
-| Chorus | Retrouso | Estribillo | Cantar todos a la vez | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Chorus | Retrouso | Estribillo | Cantar todos a la vez | `pal_xesto_chorus` | nova | Dibuja el gesto de su acción TPR, «Cantar todos a la vez», con lo que nombra la palabra. |
 | Chubby cheeks | Meixelas gordiñas | Mofletes | Inflar los mofletes y soltar el aire | `pal_chubby_cheeks` | nova | Cara risueña con mofletes grandes, redondos y rosados inflados. |
-| Chubby | Gordiño | Regordete | Apretar suave las piernas regordetas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Chubby | Gordiño | Regordete | Apretar suave las piernas regordetas | `pal_xesto_chubby` | nova | Dibuja el gesto de su acción TPR, «Apretar suave las piernas regordetas», con lo que nombra la palabra. |
 | Chuckle | Rir baixiño | Reír bajito | Reír bajito cerca de la oreja | `pal_chuckle` | nova | Niño tapándose un poco la boca riéndose bajito. |
 | Chunky | Groso | Grueso | Tocar un jersey grueso | `pal_chunky` | nova | Jersey grueso de punto con trenzas de lana colgado en una percha. |
 | Circle around | Dar voltas arredor | Dar vueltas alrededor | Caminar alrededor de un amigo | `pal_circle_around` | nova | Caminar dando toda la vuelta alrededor de un compañero. |
@@ -586,7 +586,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | City lights | Luces da cidade | Luces de la ciudad | Abrir y cerrar las manos en el aire | `pal_city_lights` | nova | Edificios de la ciudad de noche con muchas ventanas iluminadas brillando. |
 | City | Cidade | Ciudad | Edificios altos con las manos | `pal_cur_city` | banco | Fluent «Cityscape»: enseña «city» o su gesto (currículo 2-6, O-20261217-7). |
 | Clap a pattern | Bater un patrón | Dar palmas en patrón | Palma, palma, pie | `pal_clap_a_pattern` | nova | Patrón rítmico visual: dos palmas seguidas de un pisotón de zapato. |
-| Clap after me | Bate palmas despois de min | Da palmas después de mí | Repetir las palmas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Clap after me | Bate palmas despois de min | Da palmas después de mí | Repetir las palmas | `pal_xesto_clap_after_me` | nova | Dibuja el gesto de su acción TPR, «Repetir las palmas», con lo que nombra la palabra. |
 | Clap along | Acompañar con palmas | Acompañar con palmas | Dar palmas al ritmo de la canción | `pal_clap_along` | composta | Manos aplaudiendo al ritmo alegre de las notas musicales. |
 | Clap and stop | Palma e para | Palmada y para | Dar palmas y parar de golpe | `pal_clap_and_stop` | composta | Manos dando palmas y señal octogonal de parar de golpe. |
 | Clap flippers | Bater as aletas | Batir las aletas | Dar palmas como una foca | `pal_clap_flippers` | composta | Foca marina batiendo aletas y niño dando palmas igual. |
@@ -595,16 +595,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Clap your hands | Bate as palmas | Da palmas | Dar tres palmadas al oír la orden | `pal_clap_your_hands` | composta | Dos manos chocando al aplaudir con ritmo. |
 | Clap | aplaudir, dar palmas | aplaudir, dar palmas | Guía dos palmadas lentas. | `pal_clap` | composta | Dos manos dando palmas: aplaudir. |
 | Clap, clap, stamp! | Palma, palma, pisada! | ¡Palma, palma, pisada! | Dar dos palmas y pisar | `pal_clap_clap_stamp` | composta | Dar dos palmadas sonoras seguidas de una pisada fuerte. |
-| Clap, stamp, clap, stamp, what comes next? | Palma, pé, palma, pé, que vén agora? | Palma, pie, palma, pie, ¿qué viene ahora? | Hacer el patrón y parar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Clap, stamp, clap, stamp, what comes next? | Palma, pé, palma, pé, que vén agora? | Palma, pie, palma, pie, ¿qué viene ahora? | Hacer el patrón y parar | `pal_xesto_clap_stamp_clap_stamp_what_comes_next` | nova | Dibuja el gesto de su acción TPR, «Hacer el patrón y parar», con lo que nombra la palabra. |
 | Clapperboard | Claqueta | Claqueta | Cerrar los brazos como una claqueta | `pal_clapperboard` | banco | Claqueta de cine abierta y lista para cerrarse de golpe. |
 | Clapping | Batendo palmas | Dando palmas | Dar palmitas | `pal_clapping` | banco | Manos dando palmas con ondas. |
-| Class charter | Carta da clase | Carta de la clase | Firmar un papel imaginario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Class charter | Carta da clase | Carta de la clase | Firmar un papel imaginario | `pal_xesto_class_charter` | nova | Dibuja el gesto de su acción TPR, «Firmar un papel imaginario», con lo que nombra la palabra. |
 | Class photo | Foto da clase | Foto de la clase | Juntarse todos para la foto | `pal_class_photo` | nova | Fotografía escolar enmarcada con tres compañeros posando sonrientes. |
 | Class song | Canción da clase | Canción de la clase | Cantar todos juntos | `pal_class_song` | nova | Grupo de clase cantando con alegría y los brazos arriba. |
 | Classmate | Compañeiro | Compañero | Señalar a un compañero | `pal_classmate` | nova | Dos compañeros de clase juntos en sus pupitres señalándose amistosamente. |
 | Classroom job | Encargo da clase | Encargo de la clase | Señalar el propio encargo en el panel | `pal_classroom_job` | nova | Panel de encargos de la clase con tareas ilustradas señalado por una mano. |
 | Classroom | Aula | Aula | Abrir los brazos dentro del aula | `pal_classroom` | nova | Pizarra verde del aula y niño abriendo los brazos dentro de la clase. |
-| Clean and clear | Limpo e claro | Limpio y claro | Mover las manos suaves | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Clean and clear | Limpo e claro | Limpio y claro | Mover las manos suaves | `pal_xesto_clean_and_clear` | nova | Dibuja el gesto de su acción TPR, «Mover las manos suaves», con lo que nombra la palabra. |
 | Clean and shiny | Limpo e brillante | Limpio y brillante | Hacer brillar el espejo con el paño | `pal_clean_and_shiny` | nova | Espejo brillante destellando limpio junto a un paño verde. |
 | Clean beach | Praia limpa | Playa limpia | Enseñar la mano vacía | `pal_clean_beach` | nova | Playa de arena dorada reluciente y limpia junto al mar azul. |
 | Clean face | Cara limpa | Cara limpia | Enseñar la cara limpia en el espejo | `pal_clean_face` | nova | Cara limpia y sonriente reflejada junto a un espejo reluciente. |
@@ -612,11 +612,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Clean up | A recoller | A recoger | Señala la caja para guardar juntos al terminar. | `pal_02_clean_up` | nova | Xoguetes entrando nunha caixa ordenada para Clean up. |
 | Clean up, clean up | A recoller, a recoller | A recoger, a recoger | Cantar y recoger | `pal_clean_up_clean_up` | composta | Notas alegres de canción mientras se recogen juguetes en la caja. |
 | Clean | Limpo, limpa | Limpio, limpia | Enseñar las manos limpias y sonreír | `pal_clean` | composta | Manos limpias y relucientes tras lavarse bien. |
-| Clear table | Mesa baleira | Mesa despejada | Pasar la mano por la mesa despejada | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Clear voice | Voz clara | Voz clara | Hablar alto y despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Clear table | Mesa baleira | Mesa despejada | Pasar la mano por la mesa despejada | `pal_xesto_clear_table` | nova | Dibuja el gesto de su acción TPR, «Pasar la mano por la mesa despejada», con lo que nombra la palabra. |
+| Clear voice | Voz clara | Voz clara | Hablar alto y despacio | `pal_xesto_clear_voice` | nova | Dibuja el gesto de su acción TPR, «Hablar alto y despacio», con lo que nombra la palabra. |
 | Clear | Despexado, despexada | Despejado, despejada | Abrir las manos como si apartaran las nubes | `pal_clear` | nova | Cielo completamente despejado apartando las nubes hacia los lados. |
-| Clever idea | Idea intelixente | Idea inteligente | Señalar la cabeza sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Clever | Listo, lista | Listo, lista | Tocarse la frente con un dedo y sonreír | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Clever idea | Idea intelixente | Idea inteligente | Señalar la cabeza sonriendo | `pal_xesto_clever_idea` | nova | Dibuja el gesto de su acción TPR, «Señalar la cabeza sonriendo», con lo que nombra la palabra. |
+| Clever | Listo, lista | Listo, lista | Tocarse la frente con un dedo y sonreír | `pal_xesto_clever` | nova | Dibuja el gesto de su acción TPR, «Tocarse la frente con un dedo y sonreír», con lo que nombra la palabra. |
 | Cliff nest | Niño no cantil | Nido en el acantilado | Hacer un nido en la pared | `pal_cliff_nest` | nova | Nido de ramas con huevos posado en repisa alta de un acantilado. |
 | Cliff | Cantil | Acantilado | Poner la mano vertical | `pal_cliff` | banco | Acantilado rocoso alto junto al mar. |
 | Climb a ladder | Subir unha escada | Subir una escalera | Subir alternando manos y pies | `pal_climb_a_ladder` | composta | Escalera vertical con flecha indicando subir peldaño a peldaño. |
@@ -644,7 +644,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Coat hook | Colgadoiro | Perchero | Colgar la chaqueta en el perchero juntos | `pal_coat_hook` | composta | Perchero de madera con un abrigo colgado. |
 | Coat on the peg | Abrigo na percha | Abrigo en la percha | Colgar el abrigo | `pal_coat_on_the_peg` | composta | Abrigo colgado en su percha de madera. |
 | coat | abrigo | abrigo | — | `pal_coat` | banco | Abrigo cálido con solapas y botones, coincidencia directa. |
-| Coax | Animar con agarimo | Animar con cariño | Llamar al bebé con voz dulce | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Coax | Animar con agarimo | Animar con cariño | Llamar al bebé con voz dulce | `pal_xesto_coax` | nova | Dibuja el gesto de su acción TPR, «Llamar al bebé con voz dulce», con lo que nombra la palabra. |
 | Cobbles | Pedras da rúa | Adoquines | Pisar con cuidado | `pal_cobbles` | nova | Suelo empedrado con adoquines redondeados y niño pisando con cuidado. |
 | Cockle | Berberecho | Berberecho | Abrir y cerrar las manos como una concha | `pal_cockle` | nova | Concha redondeada y estriada de berberecho en la orilla marina. |
 | Coconut | Coco | Coco | Golpear un coco | `pal_cur_coconut` | banco | Fluent «Coconut»: enseña «coconut» o su gesto (currículo 2-6, O-20261217-7). |
@@ -674,16 +674,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Comet | Cometa | Cometa | Correr con un brazo detrás | `pal_comet` | banco | Cometa celeste con estela luminosa. |
 | Comfort | Consolar | Consolar | Poner la mano en el hombro de un amigo | `pal_comfort` | nova | Niño consolando a su compañero apoyando la mano amable en su hombro. |
 | Comfortable | Cómodo | Cómodo | Colocar un cojín detrás de la espalda | `pal_comfortable` | composta | Cojín suave apoyando cómodamente la espalda del niño. |
-| Comfy | Cómodo, cómoda | Cómodo, cómoda | Acomodarse en el suelo con una sonrisa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Comical | Cómico | Cómico | Hacer una mueca graciosa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Comfy | Cómodo, cómoda | Cómodo, cómoda | Acomodarse en el suelo con una sonrisa | `pal_xesto_comfy` | nova | Dibuja el gesto de su acción TPR, «Acomodarse en el suelo con una sonrisa», con lo que nombra la palabra. |
+| Comical | Cómico | Cómico | Hacer una mueca graciosa | `pal_xesto_comical` | nova | Dibuja el gesto de su acción TPR, «Hacer una mueca graciosa», con lo que nombra la palabra. |
 | Command | Orde | Orden | Levantar un dedo antes de la orden | `pal_command` | composta | Niño dando una indicación clara con gesto de mano. |
-| Communicate | Comunicarse | Comunicarse | Silbar y responder | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Communicate | Comunicarse | Comunicarse | Silbar y responder | `pal_xesto_communicate` | nova | Dibuja el gesto de su acción TPR, «Silbar y responder», con lo que nombra la palabra. |
 | Community | Comunidade | Comunidad | Cogerse todos de las manos | `pal_community` | nova | Grupo de tres compañeros unidos de la mano formando comunidad. |
-| Compare results | Comparar resultados | Comparar resultados | Poner las manos lado a lado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Compare results | Comparar resultados | Comparar resultados | Poner las manos lado a lado | `pal_xesto_compare_results` | nova | Dibuja el gesto de su acción TPR, «Poner las manos lado a lado», con lo que nombra la palabra. |
 | Compare | Comparar | Comparar | Poner dos hojas lado a lado | `pal_compare` | nova | Dos hojas de diferente tamaño colocadas lado a lado para comparar. |
 | Compass | Compás | Brújula | Girar señalando el norte | `pal_compass` | banco | Brújula con aguja señalando el norte. |
-| Compassionate | Compasivo | Compasivo | Poner las manos en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Compliment | Eloxio | Cumplido | Decir algo bonito sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Compassionate | Compasivo | Compasivo | Poner las manos en el pecho | `pal_xesto_compassionate` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en el pecho», con lo que nombra la palabra. |
+| Compliment | Eloxio | Cumplido | Decir algo bonito sonriendo | `pal_xesto_compliment` | nova | Dibuja el gesto de su acción TPR, «Decir algo bonito sonriendo», con lo que nombra la palabra. |
 | Compost | Composto | Compost | Echar restos de fruta | `pal_compost` | nova | Cajón de compostaje de madera recibiendo restos de fruta y hojas. |
 | Compromise | Termo medio | Término medio | Juntar las manos en el medio | `pal_compromise` | composta | Balanza equilibrada y acuerdo justo entre dos personas. |
 | Concert | Concerto | Concierto | Tocar un instrumento | `pal_cur_concert` | banco | Fluent «Musical score»: enseña «concert» o su gesto (currículo 2-6, O-20261217-7). |
@@ -693,18 +693,18 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cone | Cono | Cono | Rodear el cono corriendo | `pal_cone` | nova | Cono naranja y blanco de psicomotricidad sobre el suelo. |
 | Confetti cannon | Canón de confeti | Cañón de confeti | Abrir las manos de golpe | `pal_confetti_cannon` | nova | Tubo de fiesta lanzando confeti de colores al abrirse de golpe. |
 | Confetti | Confeti | Confeti | Agitar un bote cerrado con confeti | `pal_confetti` | banco | Bola de confeti de colores. |
-| Confident | Seguro | Seguro | Levantar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Confident | Seguro | Seguro | Levantar la cabeza | `pal_xesto_confident` | nova | Dibuja el gesto de su acción TPR, «Levantar la cabeza», con lo que nombra la palabra. |
 | Conga line | Fila de conga | Fila de conga | Bailar en fila con las manos en los hombros | `pal_conga_line` | nova | Tres niños bailando en fila de conga con manos sobre los hombros. |
-| Congratulations, class! | Parabéns, clase! | ¡Enhorabuena, clase! | Aplaudir | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Congratulations, class! | Parabéns, clase! | ¡Enhorabuena, clase! | Aplaudir | `pal_xesto_congratulations_class` | nova | Dibuja el gesto de su acción TPR, «Aplaudir», con lo que nombra la palabra. |
 | Connect the dots | Unir os puntos | Unir los puntos | Unir puntos con el dedo | `pal_connect_the_dots` | nova | Puntos rojos unidos en orden formando una figura con trazos. |
 | Connect | Conectar | Conectar | Unir dos piezas | `pal_connect` | nova | Dos piezas de colores acercándose para encajar y conectarse. |
-| Considerate | Considerado | Considerado | Esperar con las manos en el regazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Considerate | Considerado | Considerado | Esperar con las manos en el regazo | `pal_xesto_considerate` | nova | Dibuja el gesto de su acción TPR, «Esperar con las manos en el regazo», con lo que nombra la palabra. |
 | Constellation | Constelación | Constelación | Unir puntos en el aire | `pal_constellation` | nova | Constelación de siete estrellas unidas por finas líneas en el cielo nocturno. |
 | Construction site | Obra | Obra | Ponerse un casco imaginario | `pal_construction_site` | banco | Señal de obras con valla amarilla y negra. |
-| Content | Satisfeito | Satisfecho | Dejar al bebé tranquilo en el regazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Continue | Continuar | Continuar | Seguir el movimiento | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Content | Satisfeito | Satisfecho | Dejar al bebé tranquilo en el regazo | `pal_xesto_content` | nova | Dibuja el gesto de su acción TPR, «Dejar al bebé tranquilo en el regazo», con lo que nombra la palabra. |
+| Continue | Continuar | Continuar | Seguir el movimiento | `pal_xesto_continue` | nova | Dibuja el gesto de su acción TPR, «Seguir el movimiento», con lo que nombra la palabra. |
 | Coo coo | Arrulo | Arrullo | Arrullar como una paloma | `pal_coo_coo` | composta | Paloma blanca arrullando con ondas suaves de sonido. |
-| Coo | Facer sons suaves | Hacer gorgoritos | Responder a los sonidos del bebé con sonidos suaves | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Coo | Facer sons suaves | Hacer gorgoritos | Responder a los sonidos del bebé con sonidos suaves | `pal_xesto_coo` | nova | Dibuja el gesto de su acción TPR, «Responder a los sonidos del bebé con sonidos suaves», con lo que nombra la palabra. |
 | Cook | Cociñar | Cocinar | Echar ingredientes imaginarios en la olla | `pal_cook` | nova | Olla roja cocinando verduras con cuchara de madera y vapor. |
 | Cooker | Cociña | Cocina | Remover una olla en el fuego | `pal_cur_cooker` | banco | Fluent «Cooking»: enseña «cooker» o su gesto (currículo 2-6, O-20261217-7). |
 | Cool down | Refrescarse | Refrescarse | Mojar la nuca con agua | `pal_cool_down` | composta | Gota de agua fresca aplicada en la nuca y frente para quitar el calor. |
@@ -729,19 +729,19 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cotton | Algodón | Algodón | Pasar un algodón por la mejilla | `pal_cotton` | nova | Copo de algodón blanco muy esponjoso. |
 | Cough | Tose | Tos | Toser en el codo | `pal_cur_cough` | banco | Fluent «Face with medical mask»: enseña «cough» o su gesto (currículo 2-6, O-20261217-7). |
 | Count coins | Contar moedas | Contar monedas | Contar con los dedos | `pal_count_coins` | composta | Dedo contando tres monedas doradas alineadas sobre la mesa. |
-| Count down | Contar cara atrás | Contar hacia atrás | Contar de cinco a uno con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Count down | Contar cara atrás | Contar hacia atrás | Contar de cinco a uno con los dedos | `pal_xesto_count_down` | nova | Dibuja el gesto de su acción TPR, «Contar de cinco a uno con los dedos», con lo que nombra la palabra. |
 | Count in twos | Contar de dous en dous | Contar de dos en dos | Saltar dos pasos cada vez | `pal_count_in_twos` | nova | Parejas agrupadas de dos en dos para contar. |
 | Count petals | Contar pétalos | Contar pétalos | Contar hasta cinco | `pal_count_petals` | nova | Dedo señalando los pétalos blancos de una margarita para contarlos. |
 | Count rings | Contar os aneis | Contar los anillos | Contar círculos con el dedo | `pal_count_rings` | nova | Dedo señalando y contando los anillos de crecimiento de un tocón. |
 | Count the days | Contar os días | Contar los días | Contar con los dedos | `pal_count_the_days` | composta | Calendario y marcas contando cuántos días quedan. |
 | Count the teddy legs carefully. | Conta as patas do osiño. | Cuenta las patas del osito. | — | `pal_count` | reutilizada | Frase do STEAM do mes representada pola lámina de «count» (pal_count). |
-| Count to twenty | Contar ata vinte | Contar hasta veinte | Contar mientras se lavan las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Count to twenty | Contar ata vinte | Contar hasta veinte | Contar mientras se lavan las manos | `pal_xesto_count_to_twenty` | nova | Dibuja el gesto de su acción TPR, «Contar mientras se lavan las manos», con lo que nombra la palabra. |
 | Count votes | Contar votos | Contar votos | Contar manos con los dedos | `pal_count_votes` | nova | Tres niños levantando las manos mientras otro cuenta los votos. |
 | Count | Contar | Contar | Contar con los dedos hasta cinco | `pal_count` | nova | Fichas alineadas contándose una por una. |
 | Countdown to midnight | Contar ata a medianoite | Contar hasta la medianoche | Bajar los dedos | `pal_countdown_to_midnight` | composta | Reloj marcando la cuenta atrás hasta medianoche. |
-| Countdown | Conta atrás | Cuenta atrás | Bajar los dedos de cinco a cero | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Countdown | Conta atrás | Cuenta atrás | Bajar los dedos de cinco a cero | `pal_xesto_countdown` | nova | Dibuja el gesto de su acción TPR, «Bajar los dedos de cinco a cero», con lo que nombra la palabra. |
 | Counter | Ficha | Ficha | Mover la ficha dos casillas | `pal_counter` | nova | Ficha redonda roja saltando dos casillas sobre el tablero. |
-| Countless | Incontable | Incontable | Abrir las manos muchas veces | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Countless | Incontable | Incontable | Abrir las manos muchas veces | `pal_xesto_countless` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos muchas veces», con lo que nombra la palabra. |
 | Cover up | Tapar | Tapar | Tapar los pies con la manta | `pal_cover_up` | nova | Manta morada cubriendo los pies de la persona tumbada. |
 | Cover with soil | Tapar con terra | Tapar con tierra | Tapar la semilla con las manos | `pal_cover_with_soil` | nova | Dos manos echando tierra oscura sobre una semilla en el huerto. |
 | Cover | Tapar | Tapar | Taparse la boca con el codo | `pal_cur_cover` | banco | Fluent «Face with hand over mouth»: enseña «cover» o su gesto (currículo 2-6, O-20261217-7). |
@@ -761,7 +761,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Crawl | Gatear | Gatear | Gatear por el suelo un rato | `pal_crawl` | composta | Niño gateando a cuatro patas por el suelo. |
 | Crayon pot | Bote de ceras | Bote de ceras | Meter las ceras en el bote | `pal_crayon_pot` | nova | Bote verde con ceras de colores dentro y otra cera entrando en él. |
 | Crayon | Cera de cor | Cera de colores | Coger una cera imaginaria y pintar en el aire | `pal_crayon` | banco | Cera de color rojo con funda. |
-| Crayons in the pot | Ceras no bote | Ceras en el bote | Meter las ceras en el bote | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Crayons in the pot | Ceras no bote | Ceras en el bote | Meter las ceras en el bote | `pal_xesto_crayons_in_the_pot` | nova | Dibuja el gesto de su acción TPR, «Meter las ceras en el bote», con lo que nombra la palabra. |
 | Creamy | Cremoso, cremosa | Cremoso, cremosa | Mover la mano despacio como si removiera nata | `pal_creamy` | nova | Crema suave blanca en cuenco removida despacio en círculos con cuchara. |
 | Create a picture | Crear unha imaxe | Crear una imagen | Dibujar un marco | `pal_create_a_picture` | composta | Lienzo enmarcado sobre caballete con paisaje pintado y pincel. |
 | Creature | Bicho | Bicho | Dedos que caminan | `pal_cur_creature` | banco | Fluent «Bug»: enseña «creature» o su gesto (currículo 2-6, O-20261217-7). |
@@ -793,11 +793,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cucumber | Cogombro | Pepino | Cortar rodajas de pepino | `pal_cucumber` | banco | Pepino verde fresco. |
 | Cuddle | Aconchegarse | Acurrucarse | Encogerse y acurrucarse en el propio regazo | `pal_cuddle` | nova | Niño acurrucado abrazando sus rodillas y un cojín tibio. |
 | Cuddly | Apertable | Achuchable | Apretar el peluche contra el pecho | `pal_cuddly` | nova | Niño achuchando un osito de peluche contra su pecho. |
-| Cue | Sinal para entrar | Entrada | Señalar a un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Cue | Sinal para entrar | Entrada | Señalar a un amigo | `pal_xesto_cue` | nova | Dibuja el gesto de su acción TPR, «Señalar a un amigo», con lo que nombra la palabra. |
 | cup | cunca | taza | — | `pal_cup` | composta | Taza limpia encima de la mesa. |
 | Cupboard | Armario | Armario | Abrir una puerta de armario | `pal_cur_cupboard` | banco | Fluent «File cabinet»: enseña «cupboard» o su gesto (currículo 2-6, O-20261217-7). |
-| Curious mind | Mente curiosa | Mente curiosa | Mirar alrededor preguntando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Curious | Curioso, curiosa | Curioso, curiosa | Mirar de cerca con una lupa imaginaria | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Curious mind | Mente curiosa | Mente curiosa | Mirar alrededor preguntando | `pal_xesto_curious_mind` | nova | Dibuja el gesto de su acción TPR, «Mirar alrededor preguntando», con lo que nombra la palabra. |
+| Curious | Curioso, curiosa | Curioso, curiosa | Mirar de cerca con una lupa imaginaria | `pal_xesto_curious` | nova | Dibuja el gesto de su acción TPR, «Mirar de cerca con una lupa imaginaria», con lo que nombra la palabra. |
 | Curl into a ball | Facerse unha bóla | Hacerse una bola | Enroscarse en el suelo | `pal_bola` | nova | Un niño enroscado en el suelo, hecho una bola, abrazándose las piernas: el gesto. |
 | Curl up on the sofa | Aconchegarse no sofá | Acurrucarse en el sofá | Acurrucarse en el sofá | `pal_curl_up_on_the_sofa` | composta | Gato acurrucado cómodamente sobre el sofá. |
 | Curl up | Enroscarse | Hacerse un ovillo | Hacerse un ovillo como un gato | `pal_curl_up` | nova | Gato hecho un ovillo enroscado sobre una manta rosa. |
@@ -813,7 +813,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Cut a cross | Facer unha cruz | Hacer una cruz | Dibujar una cruz en el aire | `pal_cut_a_cross` | nova | Mano dibujando una cruz en aspa clara sobre una lámina blanca. |
 | Cut an apple! | Corta unha mazá! | ¡Corta una manzana! | — | `pal_cut` | reutilizada | Frase do STEAM do mes representada pola lámina de «cut» (pal_cut). |
 | Cut out | Recortar | Recortar | Hacer tijeras con los dedos | `pal_cut_out` | composta | Tijeras recortando una figura triangular amarilla de una hoja de papel. |
-| Cut! Once more, please | Corten! Outra vez, por favor | ¡Corten! Otra vez, por favor | Cruzar los brazos y repetir | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Cut! Once more, please | Corten! Outra vez, por favor | ¡Corten! Otra vez, por favor | Cruzar los brazos y repetir | `pal_xesto_cut_once_more_please` | nova | Dibuja el gesto de su acción TPR, «Cruzar los brazos y repetir», con lo que nombra la palabra. |
 | Cute | Riquiño, riquiña | Tierno, tierna | Juntar las manos bajo la barbilla y sonreír | `pal_cute` | composta | Pollito tierno y niño juntando las manos bajo la barbilla con sonrisa dulce. |
 | Cylinder | Cilindro | Cilindro | Rodar un tubo por la mesa | `pal_cylinder` | nova | Cilindro tumbado rodando por encima de la mesa. |
 | Dad | Papá | Papá | Abrazar | `pal_cur_dad` | banco | Fluent «Man»: enseña «dad» o su gesto (currículo 2-6, O-20261217-7). |
@@ -838,7 +838,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Decorate | Decorar | Decorar | Colgar adornos en el aire | `pal_decorate` | nova | Guirnalda verde decorada con bolas de colores colgadas a mano. |
 | Decoration | Adorno | Adorno | Colgar un adorno imaginario | `pal_decoration` | nova | Adorno brillante colgante con lazo dorado y estrella. |
 | Deep breath | Respiración fonda | Respiración profunda | Inflar la barriga de aire | `pal_deep_breath` | nova | Niño tomando aire profundo expandiendo el pecho con ondas de respiración. |
-| Deep voice | Voz grave | Voz grave | Hablar muy grave | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Deep voice | Voz grave | Voz grave | Hablar muy grave | `pal_xesto_deep_voice` | nova | Dibuja el gesto de su acción TPR, «Hablar muy grave», con lo que nombra la palabra. |
 | Deep | Fondo, fonda | Profundo, profunda | Bajar la mano muy abajo como en un agua profunda | `pal_deep` | nova | Fondo marino muy hondo con flecha vertical descendiendo hasta lo profundo. |
 | Deeper and deeper | Cada vez máis fondo | Cada vez más hondo | Cavar más y más | `pal_deeper_and_deeper` | nova | Agujero excavado en escalones cada vez más hondo con pala bajando. |
 | Deer | Cervo | Ciervo | Poner las manos abiertas en la cabeza como la cornamenta de un ciervo | `pal_deer` | banco | Ciervo de perfil con astas. |
@@ -847,54 +847,54 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Delicate | Delicado, delicada | Delicado, delicada | Coger algo muy frágil con la punta de los dedos | `pal_delicate` | nova | Dos manos sujetando con suma suavidad una frágil pompa transparente. |
 | Delicious | Delicioso, deliciosa | Delicioso, deliciosa | Besarse las puntas de los dedos con cara de gusto | `pal_delicious` | composta | Comida apetitosa y sabrosa sobre la mesa. |
 | Deliver | Repartir | Repartir | Entregar paquetes | `pal_deliver` | composta | Paquete entregado hacia delante sosteniendo la caja con las dos manos. |
-| Democratic | Democrático | Democrático | Levantar la mano y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Democratic | Democrático | Democrático | Levantar la mano y esperar | `pal_xesto_democratic` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano y esperar», con lo que nombra la palabra. |
 | Den | Tobo | Madriguera | Agacharse en un rincón | `pal_den` | nova | Madriguera en un montículo de tierra y hojas con animal agachado dentro. |
 | Dentist | Dentista | Dentista | Abrir mucho la boca | `pal_cur_dentist` | banco | Fluent «Tooth»: enseña «dentist» o su gesto (currículo 2-6, O-20261217-7). |
 | Depart | Saír | Salir | Saludar e irse | `pal_depart` | composta | Autobús saliendo en marcha mientras se dice adiós desde la acera. |
 | Desk | Pupitre | Pupitre | Sentarse bien en la mesa | `pal_desk` | nova | Pupitre escolar con libro abierto encima y silla debajo. |
-| Determined | Decidido | Decidido | Apretar los puños con fuerza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Determined | Decidido | Decidido | Apretar los puños con fuerza | `pal_xesto_determined` | nova | Dibuja el gesto de su acción TPR, «Apretar los puños con fuerza», con lo que nombra la palabra. |
 | Dewdrop | Pinga de orballo | Gota de rocío | Tocar la hierba mojada | `pal_dewdrop` | nova | Gota cristalina de rocío colgando de la punta de una brizna de hierba. |
 | Dewy | Orballado | Con rocío | Pasar la mano por la hierba | `pal_dewy` | nova | Hojas de hierba verde cubiertas de brillantes gotitas de rocío. |
 | Dialogue | Diálogo | Diálogo | Hablar y responder con dos manos | `pal_dialogue` | nova | Dos niños conversando por turnos con globos de diálogo vacíos sin texto. |
 | Diamond | Rombo | Rombo | Hacer un rombo con las manos | `pal_diamond` | banco | Rombo azul brillante. |
 | Dice | Dado | Dado | Lanzar un dado grande | `pal_dice` | banco | Dado cúbico de juego con puntos. |
 | Did you spin the painted circle? | Xiraches o círculo pintado? | ¿Giraste el círculo pintado? | — | `pal_spin` | reutilizada | Frase do STEAM do mes representada pola lámina de «spin» (pal_spin). |
-| Difference | Diferenza | Diferencia | Separar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Different opinions | Opinións distintas | Opiniones distintas | Señalar dos lados | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Difference | Diferenza | Diferencia | Separar las manos | `pal_xesto_difference` | nova | Dibuja el gesto de su acción TPR, «Separar las manos», con lo que nombra la palabra. |
+| Different opinions | Opinións distintas | Opiniones distintas | Señalar dos lados | `pal_xesto_different_opinions` | nova | Dibuja el gesto de su acción TPR, «Señalar dos lados», con lo que nombra la palabra. |
 | Different | Diferente | Diferente | Hacer un gesto distinto al de la compañera | `pal_different` | nova | Tres círculos azules iguales y una estrella naranja diferente. |
 | Dig a hole | Cavar un burato | Cavar un agujero | Cavar con las manos | `pal_dig_a_hole` | nova | Pala cavando un hoyo hondo en la tierra con montón al lado. |
 | Dig tunnels | Cavar túneles | Cavar túneles | Mover las manos como cavando | `pal_dig_tunnels` | nova | Montículo de arena con pala cavando un túnel oscuro por debajo. |
 | Dig | Cavar | Cavar | Cavar en el suelo con las manos | `pal_dig` | composta | Niño cavando la tierra con una pala pequeña. |
-| Diligent | Traballador | Trabajador | Secarse la frente con el brazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Diligent | Traballador | Trabajador | Secarse la frente con el brazo | `pal_xesto_diligent` | nova | Dibuja el gesto de su acción TPR, «Secarse la frente con el brazo», con lo que nombra la palabra. |
 | Dim | Tenue | Tenue | Bajar la luz despacio | `pal_dim` | nova | Lámpara de noche dando una luz tenue y suave en habitación oscura. |
 | Dimple | Coviña | Hoyuelo | Tocar el hoyuelo de la mejilla | `pal_dimple` | nova | Rostro sonriente señalando el hoyuelo marcado junto a la sonrisa. |
 | Dinner | Cea | Cena | Comer y bostezar | `pal_cur_dinner` | banco | Fluent «Pot of food»: enseña «dinner» o su gesto (currículo 2-6, O-20261217-7). |
 | Dip | Mollar | Mojar | Mojar los dedos en el agua | `pal_dip` | nova | Dedos bajando para mojarse brevemente dentro del agua del recipiente. |
 | Diploma | Diploma | Diploma | Recibir un papel con las dos manos | `pal_diploma` | nova | Diploma enrollado con lazo rojo y sello dorado. |
 | Direct traffic | Dirixir o tráfico | Dirigir el tráfico | Mover los brazos dando paso | `pal_direct_traffic` | nova | Niño con chaleco amarillo levantando la mano para dar paso o parar el coche. |
-| Direct | Dirixir | Dirigir | Mover los brazos dando órdenes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Direct | Dirixir | Dirigir | Mover los brazos dando órdenes | `pal_xesto_direct` | nova | Dibuja el gesto de su acción TPR, «Mover los brazos dando órdenes», con lo que nombra la palabra. |
 | Direction | Dirección | Dirección | Señalar hacia dónde se va | `pal_direction` | nova | Poste indicador de camino con flecha apuntando hacia delante junto al niño. |
 | Dirty water | Auga sucia | Agua sucia | Apartar la cara | `pal_cur_dirty_water` | banco | Fluent «Non-potable water»: enseña «dirty water» o su gesto (currículo 2-6, O-20261217-7). |
 | Dirty | Sucio, sucia | Sucio, sucia | Mirarse las manos con cara de asco divertido | `pal_dirty` | nova | Dos manos con manchas oscuras de barro mostrando suciedad. |
-| Disagree kindly | Discrepar con amabilidade | Discrepar con amabilidad | Negar sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Disagree kindly | Discrepar con amabilidade | Discrepar con amabilidad | Negar sonriendo | `pal_xesto_disagree_kindly` | nova | Dibuja el gesto de su acción TPR, «Negar sonriendo», con lo que nombra la palabra. |
 | Disagree | Non estar de acordo | No estar de acuerdo | Negar con el dedo | `pal_cur_disagree` | banco | Fluent «Person gesturing no»: enseña «disagree» o su gesto (currículo 2-6, O-20261217-7). |
-| Disagreement | Desacordo | Desacuerdo | Negar con la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Disagreement | Desacordo | Desacuerdo | Negar con la cabeza | `pal_xesto_disagreement` | nova | Dibuja el gesto de su acción TPR, «Negar con la cabeza», con lo que nombra la palabra. |
 | Disco | Discoteca | Discoteca | Señalar arriba y abajo bailando | `pal_disco` | nova | Pista oscura iluminada por bola de espejos con niño bailando señalando arriba y abajo. |
 | Discover | Descubrir | Descubrir | — | `pal_discover` | composta | Bebé curioso descubriendo objetos naturales dentro de una cesta. |
 | Distant | Afastado | Distante | Señalar lejos | `pal_distant` | nova | Mano señalando a una cima lejana en el horizonte tras la pradera. |
 | Dive deep | Mergullarse fondo | Bucear hondo | Bajar despacio | `pal_dive_deep` | nova | Buceador descendiendo hacia el fondo marino profundo con burbujas. |
 | Dive for fish | Mergullarse a pescar | Zambullirse a pescar | Bajar las manos juntas en picado | `pal_dive_for_fish` | nova | Ave marina bajando en picado a por un pez bajo el agua. |
 | Dive | Mergullarse | Zambullirse | Juntar las manos en punta y bajar hacia el suelo | `pal_dive` | nova | Niño lanzándose con brazos juntos en punta hacia el agua. |
-| Dive, catch, fly! | Mergúllate, colle, voa! | ¡Zambúllete, coge, vuela! | Bajar, coger y subir | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Dive, catch, fly! | Mergúllate, colle, voa! | ¡Zambúllete, coge, vuela! | Bajar, coger y subir | `pal_xesto_dive_catch_fly` | nova | Dibuja el gesto de su acción TPR, «Bajar, coger y subir», con lo que nombra la palabra. |
 | Diver | Mergullador | Buceador | Nadar despacio con burbujas | `pal_diver` | composta | Gafas de buceo sumergidas bajo el mar soltando burbujas hacia arriba. |
 | Dizzy | Mareadiño | Mareadito | Parar de girar y sonreír | `pal_dizzy` | nova | Niño sonriente un poco mareadito con espirales encima después de girar. |
-| Do you remember our first day? | Lembras o noso primeiro día? | ¿Recuerdas nuestro primer día? | Levantar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Do you remember? | Lémbraste? | ¿Te acuerdas? | Tocar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Do you want to play with us? | Queres xogar connosco? | ¿Quieres jugar con nosotros? | Abrir el círculo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Do you remember our first day? | Lembras o noso primeiro día? | ¿Recuerdas nuestro primer día? | Levantar un dedo | `pal_xesto_do_you_remember_our_first_day` | nova | Dibuja el gesto de su acción TPR, «Levantar un dedo», con lo que nombra la palabra. |
+| Do you remember? | Lémbraste? | ¿Te acuerdas? | Tocar la cabeza | `pal_xesto_do_you_remember` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza», con lo que nombra la palabra. |
+| Do you want to play with us? | Queres xogar connosco? | ¿Quieres jugar con nosotros? | Abrir el círculo | `pal_xesto_do_you_want_to_play_with_us` | nova | Dibuja el gesto de su acción TPR, «Abrir el círculo», con lo que nombra la palabra. |
 | Dodge | Esquivar | Esquivar | Apartarse de una pelota blanda | `pal_dodge` | nova | Niño inclinándose a un lado para esquivar una pelota que pasa. |
-| Does it float or sink? | Flota ou afunde? | ¿Flota o se hunde? | Señalar arriba o abajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Does it float or sink? | Flota ou afunde? | ¿Flota o se hunde? | Señalar arriba o abajo | `pal_xesto_does_it_float_or_sink` | nova | Dibuja el gesto de su acción TPR, «Señalar arriba o abajo», con lo que nombra la palabra. |
 | Does snake fit in group? | Cabe a serpe no grupo? | ¿Cabe la serpiente en el grupo? | — | `pal_pal_snake` | reutilizada | Frase do STEAM do mes representada pola lámina de «snake» (pal_pal_snake). |
-| Does that tickle? | Fai cóxegas? | ¿Hace cosquillas? | Hacer cosquillas despacio y parar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Does that tickle? | Fai cóxegas? | ¿Hace cosquillas? | Hacer cosquillas despacio y parar | `pal_xesto_does_that_tickle` | nova | Dibuja el gesto de su acción TPR, «Hacer cosquillas despacio y parar», con lo que nombra la palabra. |
 | Does the car go fast? | Vai rápido o coche? | ¿Va rápido el coche? | — | `pal_car` | reutilizada | Frase do STEAM do mes representada pola lámina de «car» (pal_car). |
 | Dog bowl | Cunca do can | Cuenco del perro | Enseñar el cuenco vacío | `pal_dog_bowl` | composta | Perro junto a su cuenco vacío en el suelo. |
 | Dog | can | perro | — | `pal_dog` | banco | Perro de cuerpo entero. |
@@ -905,8 +905,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Dolphin | Golfiño | Delfín | Saltar en arco con las manos juntas por delante | `pal_dolphin` | banco | Delfín azul saltando. |
 | Dolphins breathe air through a blowhole | Os golfiños respiran polo espiráculo | Los delfines respiran por el espiráculo | Soplar hacia arriba | `pal_dolphins_breathe_air_through_a_blowhole` | composta | Delfín asomando sobre el mar soplando aire y gotas por su espiráculo. |
 | Don't let teddy fall slowly! | Non deixes caer o osiño! | ¡No dejes caer el osito! | — | `pal_teddy` | reutilizada | Frase do STEAM do mes representada pola lámina de «teddy» (pal_teddy). |
-| Don't move a muscle! | Non te movas nada! | ¡No te muevas nada! | Quedarse como estatua | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Don't touch, just look | Non toques, só mira | No toques, solo mira | Poner las manos detrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Don't move a muscle! | Non te movas nada! | ¡No te muevas nada! | Quedarse como estatua | `pal_xesto_don_t_move_a_muscle` | nova | Dibuja el gesto de su acción TPR, «Quedarse como estatua», con lo que nombra la palabra. |
+| Don't touch, just look | Non toques, só mira | No toques, solo mira | Poner las manos detrás | `pal_xesto_don_t_touch_just_look` | nova | Dibuja el gesto de su acción TPR, «Poner las manos detrás», con lo que nombra la palabra. |
 | Donate | Doar | Donar | Meter algo en la caja | `pal_donate` | nova | Prenda doblada entrando dentro de la caja de donaciones. |
 | Donation box | Caixa de doazóns | Caja de donaciones | Meter una prenda en la caja | `pal_donation_box` | nova | Caja abierta marcada con un corazón llena de ropa y peluches para donar. |
 | Donkey | Burro | Burro | Mover las manos como orejas largas | `pal_donkey` | banco | Burro gris de perfil. |
@@ -930,7 +930,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Drawing folder | Carpeta de debuxos | Carpeta de dibujos | Abrir la carpeta | `pal_drawing_folder` | nova | Carpeta azul abierta asomando una lámina de dibujo guardada dentro. |
 | Dream journal | Caderno de soños | Cuaderno de sueños | Dibujar en el aire | `pal_dream_journal` | composta | Cuaderno de sueños abierto con nube de luna creciente y lápiz para dibujar. |
 | Dream | Soño | Sueño | Apoyar la cabeza en las manos y sonreír con los ojos cerrados | `pal_dream` | composta | Niño dormido soñando con nube de estrellas y luna. |
-| Dreamy | Soñador | Soñador | Mirar al techo sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Dreamy | Soñador | Soñador | Mirar al techo sonriendo | `pal_xesto_dreamy` | nova | Dibuja el gesto de su acción TPR, «Mirar al techo sonriendo», con lo que nombra la palabra. |
 | Dress up | Disfrazarse | Disfrazarse | Poner una capa al bebé | `pal_dress_up` | nova | Niño disfrazado con capa roja y corona dorada. |
 | Dress | Vestirse | Vestirse | Meter la cabeza por una camiseta imaginaria | `pal_dress` | nova | Niño metiendo la cabeza por la camiseta para vestirse. |
 | Dressed up | Disfrazado | Disfrazado | Enseñar el disfraz | `pal_dressed_up` | composta | Niño disfrazado con capa morada y corona dorada. |
@@ -966,7 +966,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Duck | Pato | Pato | Juntar las manos delante de la boca como un pico | `pal_duck` | banco | Pato verde y marrón de perfil. |
 | Dummy | Chupete | Chupete | Acercar el chupete y retirarlo jugando | `pal_dummy` | nova | Chupete de bebé con anilla y tetina. |
 | Dune | Duna | Duna | Dibujar una ola de arena | `pal_dune` | nova | Dunas curvas de arena dorada moldeadas por el viento junto al cielo. |
-| Eager | Con ganas | Con ganas | Saltar en el sitio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Eager | Con ganas | Con ganas | Saltar en el sitio | `pal_xesto_eager` | nova | Dibuja el gesto de su acción TPR, «Saltar en el sitio», con lo que nombra la palabra. |
 | Ear | Orella | Oreja | Pon la mano detrás de la oreja cerca del paño al frotar. | `pal_ear` | banco | Oreja humana de perfil. |
 | Early-rising | Madrugador | Madrugador | Desperezarse temprano | `pal_early_rising` | nova | Niño estirando los brazos desperezándose con el sol de la mañana. |
 | Earmuffs | Orelleiras | Orejeras | Tapar las orejas con las manos | `pal_earmuffs` | nova | Niño con orejeras rojas abrigadas cubriendo ambas orejas. |
@@ -979,7 +979,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Eat warm bread. | Come pan quente. | Come pan caliente. | — | `pal_eat` | reutilizada | Frase do STEAM do mes representada pola lámina de «eat» (pal_eat). |
 | Eat your greens! | Come a verdura! | ¡Come la verdura! | Llevar el tenedor a la boca | `pal_eat_your_greens` | composta | Plato lleno de brócoli y verdura verde con tenedor listo. |
 | Eat! | comer | comer | Llevarse las manos a la boca imitando comer con cuchara. | `pal_eat` | composta | Cuenco con cuchara listo para comer. |
-| Echo game | Xogo do eco | Juego del eco | Repetir las palmas que se oyen | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Echo game | Xogo do eco | Juego del eco | Repetir las palmas que se oyen | `pal_xesto_echo_game` | nova | Dibuja el gesto de su acción TPR, «Repetir las palmas que se oyen», con lo que nombra la palabra. |
 | Echo | Repetir coma o eco | Repetir como el eco | Repetir el sonido que se oye | `pal_echo` | nova | Niño gritando frente a una montaña con ondas de sonido que rebotan. |
 | Echoing | Con eco | Con eco | Repetir bajito | `pal_echoing` | composta | Montaña devolviendo ondas sonoras sucesivas de eco. |
 | Eco-friendly | Respectuoso co planeta | Respetuoso con el planeta | Abrazar una bola del mundo | `pal_eco_friendly` | composta | Planeta Tierra rodeado de brotes y hojas verdes. |
@@ -994,55 +994,55 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Electricity | Electricidade | Electricidad | Dedos que hacen rayos | `pal_cur_electricity` | banco | Fluent «High voltage»: enseña «electricity» o su gesto (currículo 2-6, O-20261217-7). |
 | Elephant | Elefante | Elefante | Extender un brazo delante de la nariz como una trompa | `pal_elephant` | banco | Elefante gris con trompa. |
 | Emotion card | Tarxeta de emocións | Tarjeta de emociones | Enseñar una cara | `pal_emotion_card` | nova | Dos tarjetas ilustradas con cara alegre y cara triste sin texto. |
-| Emotion | Emoción | Emoción | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Emotional | Emocionado | Emocionado | Poner las manos en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Empathy | Empatía | Empatía | Poner la mano en el hombro de un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Emotion | Emoción | Emoción | Poner la mano en el pecho | `pal_xesto_emotion` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
+| Emotional | Emocionado | Emocionado | Poner las manos en el pecho | `pal_xesto_emotional` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en el pecho», con lo que nombra la palabra. |
+| Empathy | Empatía | Empatía | Poner la mano en el hombro de un amigo | `pal_xesto_empathy` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el hombro de un amigo», con lo que nombra la palabra. |
 | Empty glass sounds very high. | O vaso baleiro soa agudo. | El vaso vacío suena agudo. | — | `pal_empty` | reutilizada | Frase do STEAM do mes representada pola lámina de «empty» (pal_empty). |
 | Empty out | Baleirar | Vaciar | Vaciar el vaso en la bandeja | `pal_empty_out` | nova | Vaso inclinado vaciando las últimas gotas sobre una bandeja. |
 | Empty | Baleiro, baleira | Vacío, vacía | Dar la vuelta a un cuenco imaginario y mirar dentro | `pal_empty` | nova | Vaso completamente transparente y vacío. |
-| Encourage | Animar | Animar | Dar palmas a un compañero | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Encourage | Animar | Animar | Dar palmas a un compañero | `pal_xesto_encourage` | nova | Dibuja el gesto de su acción TPR, «Dar palmas a un compañero», con lo que nombra la palabra. |
 | End | Fin | Final | Cerrar un libro | `pal_cur_end` | banco | Fluent «Chequered flag»: enseña «end» o su gesto (currículo 2-6, O-20261217-7). |
-| Ending | Final | Final | Cerrar un libro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Energetic | Con enerxía | Con energía | Saltar en el sitio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ending | Final | Final | Cerrar un libro | `pal_xesto_ending` | nova | Dibuja el gesto de su acción TPR, «Cerrar un libro», con lo que nombra la palabra. |
+| Energetic | Con enerxía | Con energía | Saltar en el sitio | `pal_xesto_energetic` | nova | Dibuja el gesto de su acción TPR, «Saltar en el sitio», con lo que nombra la palabra. |
 | Energy saver | Aforrador de enerxía | Ahorrador de energía | Apagar la luz | `pal_energy_saver` | nova | Mano apagando el interruptor junto a bombilla apagada de ahorro. |
 | Energy | Enerxía | Energía | Saltar con fuerza | `pal_cur_energy` | banco | Fluent «Battery»: enseña «energy» o su gesto (currículo 2-6, O-20261217-7). |
 | Engine | Motor | Motor | Hacer brrrum | `pal_cur_engine` | banco | Fluent «Gear»: enseña «engine» o su gesto (currículo 2-6, O-20261217-7). |
-| Enjoy your meal! | Bo proveito! | ¡Buen provecho! | Abrir las manos hacia el grupo antes de comer | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Enjoy your meal! | Bo proveito! | ¡Buen provecho! | Abrir las manos hacia el grupo antes de comer | `pal_xesto_enjoy_your_meal` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos hacia el grupo antes de comer», con lo que nombra la palabra. |
 | Enormous | Enorme | Enorme | Abrir los brazos muy grandes | `pal_enormous` | nova | Comparación visual de un círculo pequeño frente a una esfera enorme. |
 | Enough | Abonda | Suficiente | Mano en alto: parar | `pal_cur_enough` | banco | Fluent «Raised hand»: enseña «enough» o su gesto (currículo 2-6, O-20261217-7). |
 | Enter on the left and exit on the right | Entra pola esquerda e sae pola dereita | Entra por la izquierda y sal por la derecha | Caminar de un lado a otro | `pal_enter_on_the_left_and_exit_on_the_right` | nova | Entrada por la izquierda al escenario y salida por la derecha. |
 | Enter the stage | Entrar en escena | Entrar en escena | Dar pasos hacia el centro | `pal_enter_the_stage` | nova | Niño caminando hacia el centro para entrar en el escenario. |
-| Equal weight | Mesmo peso | Mismo peso | Poner las manos iguales | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Equal weight | Mesmo peso | Mismo peso | Poner las manos iguales | `pal_xesto_equal_weight` | nova | Dibuja el gesto de su acción TPR, «Poner las manos iguales», con lo que nombra la palabra. |
 | Equal | Igual | Igual | Poner las manos a la misma altura | `pal_equal` | nova | Balancín completamente horizontal con dos bloques iguales. |
 | Eraser | Goma | Goma | Borrar con el dedo | `pal_cur_eraser` | banco | Fluent «Pencil»: enseña «eraser» o su gesto (currículo 2-6, O-20261217-7). |
 | Escalator | Escaleira mecánica | Escalera mecánica | Quedarse quieto mientras sube | `pal_escalator` | nova | Escalera mecánica en diagonal con niño quieto subiendo en su peldaño. |
 | Escape | Fuxir | Escapar | Correr al refugio | `pal_escape` | composta | Niño corriendo rápido hacia el refugio seguro. |
-| Estimate | Estimar | Estimar | Mover la mano dudando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Estimate | Estimar | Estimar | Mover la mano dudando | `pal_xesto_estimate` | nova | Dibuja el gesto de su acción TPR, «Mover la mano dudando», con lo que nombra la palabra. |
 | Estuary | Ría | Ría | Dibujar la ría con el dedo | `pal_estuary` | nova | Ría azul que se ensancha entre colinas verdes hasta llegar al mar. |
 | Evaporation | Evaporación | Evaporación | Subir despacio las manos | `pal_evaporation` | nova | Charco calentado por el sol con vapor azul subiendo en ondas. |
-| Even number | Par | Par | Enseñar dos dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Even out | Igualar | Igualar | Ajustar los brazos hasta igualarlos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Even | Igualado | Igualado | Poner las manos a la misma altura | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Every little thing helps | Cada pouquiño axuda | Cada poquito ayuda | Juntar los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Every piece counts | Cada anaco conta | Cada trozo cuenta | Enseñar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Everybody, sing the chorus! | Todos, cantade o retrouso! | ¡Todos, cantad el estribillo! | Abrir los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Everyone can play | Todos poden xogar | Todos pueden jugar | Abrir los brazos a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Even number | Par | Par | Enseñar dos dedos | `pal_xesto_even_number` | nova | Dibuja el gesto de su acción TPR, «Enseñar dos dedos», con lo que nombra la palabra. |
+| Even out | Igualar | Igualar | Ajustar los brazos hasta igualarlos | `pal_xesto_even_out` | nova | Dibuja el gesto de su acción TPR, «Ajustar los brazos hasta igualarlos», con lo que nombra la palabra. |
+| Even | Igualado | Igualado | Poner las manos a la misma altura | `pal_xesto_even` | nova | Dibuja el gesto de su acción TPR, «Poner las manos a la misma altura», con lo que nombra la palabra. |
+| Every little thing helps | Cada pouquiño axuda | Cada poquito ayuda | Juntar los dedos | `pal_xesto_every_little_thing_helps` | nova | Dibuja el gesto de su acción TPR, «Juntar los dedos», con lo que nombra la palabra. |
+| Every piece counts | Cada anaco conta | Cada trozo cuenta | Enseñar un dedo | `pal_xesto_every_piece_counts` | nova | Dibuja el gesto de su acción TPR, «Enseñar un dedo», con lo que nombra la palabra. |
+| Everybody, sing the chorus! | Todos, cantade o retrouso! | ¡Todos, cantad el estribillo! | Abrir los brazos | `pal_xesto_everybody_sing_the_chorus` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos», con lo que nombra la palabra. |
+| Everyone can play | Todos poden xogar | Todos pueden jugar | Abrir los brazos a todos | `pal_xesto_everyone_can_play` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos a todos», con lo que nombra la palabra. |
 | Everyone, take a bow! | Todos, reverencia! | ¡Todos, reverencia! | Inclinarse juntos | `pal_everyone_take_a_bow` | nova | Dos niños inclinándose a la vez haciendo reverencia juntos. |
 | Exchange gifts | Intercambiar agasallos | Intercambiar regalos | Dar y recibir un paquete | `pal_exchange_gifts` | composta | Dos amigos intercambiando paquetes de regalo. |
-| Excited for next year | Con ganas do ano que vén | Con ganas del año que viene | Saltar contentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Excited for summer | Con ganas de verán | Con ganas de verano | Saltar contentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Excited for next year | Con ganas do ano que vén | Con ganas del año que viene | Saltar contentos | `pal_xesto_excited_for_next_year` | nova | Dibuja el gesto de su acción TPR, «Saltar contentos», con lo que nombra la palabra. |
+| Excited for summer | Con ganas de verán | Con ganas de verano | Saltar contentos | `pal_xesto_excited_for_summer` | nova | Dibuja el gesto de su acción TPR, «Saltar contentos», con lo que nombra la palabra. |
 | Excited | Emocionado, emocionada | Emocionado, emocionada | Dar saltitos en el sitio con alegría | `pal_cur_excited` | banco | Fluent «Star-struck»: enseña «excited» o su gesto (currículo 2-6, O-20261217-7). |
-| Exciting | Emocionante | Emocionante | Abrir mucho los ojos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Exciting | Emocionante | Emocionante | Abrir mucho los ojos | `pal_xesto_exciting` | nova | Dibuja el gesto de su acción TPR, «Abrir mucho los ojos», con lo que nombra la palabra. |
 | Exercise book | Caderno de exercicios | Cuaderno de ejercicios | Escribir en un cuaderno | `pal_exercise_book` | nova | Cuaderno abierto con páginas pautadas y lápiz amarillo encima. |
 | Exercise | Exercicio | Ejercicio | Hacer flexiones de brazos | `pal_cur_exercise` | banco | Fluent «Person lifting weights»: enseña «exercise» o su gesto (currículo 2-6, O-20261217-7). |
 | Exit the stage | Saír de escena | Salir de escena | Caminar hacia el lado | `pal_exit_the_stage` | nova | Niño caminando hacia el borde para salir del escenario. |
-| Expensive | Caro | Caro | Enseñar muchas monedas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Expensive | Caro | Caro | Enseñar muchas monedas | `pal_xesto_expensive` | nova | Dibuja el gesto de su acción TPR, «Enseñar muchas monedas», con lo que nombra la palabra. |
 | Experiment | Experimento | Experimento | Mirar con atención con la lupa | `pal_experiment` | nova | Probetas con líquidos de colores burbujeantes examinadas con lupa. |
 | Explain | Explicar | Explicar | Manos que dibujan en el aire | `pal_cur_explain` | banco | Fluent «Left speech bubble»: enseña «explain» o su gesto (currículo 2-6, O-20261217-7). |
 | Explore new places | Explorar sitios novos | Explorar sitios nuevos | Mirar alrededor con un mapa | `pal_explore_new_places` | nova | Mapa desplegado frente a senderos y montañas por explorar. |
 | Explore the seabed | Explorar o fondo | Explorar el fondo | Gatear mirando el suelo | `pal_explore_the_seabed` | composta | Niño gateando mirando de cerca conchas y corales en el suelo. |
 | Explore | Explorar | Explorar | Caminar despacio mirándolo todo con curiosidad | `pal_explore` | composta | Lupa y brújula explorando objetos y caminos nuevos. |
-| Express | Expresar | Expresar | Abrir las manos desde el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Express | Expresar | Expresar | Abrir las manos desde el pecho | `pal_xesto_express` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos desde el pecho», con lo que nombra la palabra. |
 | Eye to eye | Ollo con ollo | Ojo con ojo | Ponerse a la altura de los ojos del bebé | `pal_eye_to_eye` | nova | Adulto a la misma altura mirando frente a frente a los ojos del bebé. |
 | Eye | Ollo | Ojo | Señala tu ojo antes de mirar la hoja a la luz. | `pal_eye` | banco | Ojo abierto mirando al frente. |
 | Eyebrows | Cellas | Cejas | Pasar el dedo por las cejas | `pal_eyebrows` | composta | Dos ojos con las cejas marcadas justo encima. |
@@ -1053,10 +1053,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Face paint | Pintura de cara | Pintura de cara | Pintar un punto en la mejilla | `pal_face_paint` | composta | Paleta de colores y punto pintado en la mejilla. |
 | Face | Cara | Cara | Rodearse la cara con las manos | `pal_face` | nova | Cara frontal rodeada suavemente por las manos en las mejillas. |
 | Factory | Fábrica | Fábrica | Mover una palanca | `pal_cur_factory` | banco | Fluent «Factory»: enseña «factory» o su gesto (currículo 2-6, O-20261217-7). |
-| Faint | Débil | Suave | Tocar el tambor muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Fair solution | Solución xusta | Solución justa | Poner las manos iguales | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Faint | Débil | Suave | Tocar el tambor muy despacio | `pal_xesto_faint` | nova | Dibuja el gesto de su acción TPR, «Tocar el tambor muy despacio», con lo que nombra la palabra. |
+| Fair solution | Solución xusta | Solución justa | Poner las manos iguales | `pal_xesto_fair_solution` | nova | Dibuja el gesto de su acción TPR, «Poner las manos iguales», con lo que nombra la palabra. |
 | Fair | Xusto | Justo | Manos iguales a la misma altura | `pal_fair` | composta | Dos niños recibiendo exactamente una manzana igual cada uno: reparto justo. |
-| Fairest | O máis xusto | El más justo | Poner las manos iguales | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Fairest | O máis xusto | El más justo | Poner las manos iguales | `pal_xesto_fairest` | nova | Dibuja el gesto de su acción TPR, «Poner las manos iguales», con lo que nombra la palabra. |
 | Fairy lights | Luciñas | Lucecitas | Señalar las lucecitas que brillan | `pal_fairy_lights` | banco | Lucecitas doradas que brillan. |
 | Fairy tale | Conto de fadas | Cuento de hadas | Abrir un libro grande | `pal_fairy_tale` | composta | Libro abierto de cuentos mágicos con estrellas brillantes. |
 | Fairy | Fada | Hada | Batir las manos como alas pequeñas | `pal_fairy` | banco | Hada con alas y varita. |
@@ -1065,19 +1065,19 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | fall | caer | caer | — | `pal_fall` | composta | Objeto cayendo en vertical hacia el suelo. |
 | Falling | Caendo | Cayendo | Bajar despacio hasta el suelo como una hoja que cae | `pal_falling` | composta | Hoja cayendo suavemente y niño bajando despacio hasta el suelo. |
 | Falling, falling, falling down! | Caendo, caendo, caendo ao chan! | ¡Cayendo, cayendo, cayendo al suelo! | Dejar caer las hojas en lluvia ligera delante de ellos. | `pal_falling_falling_falling_down` | composta | Varias hojas cayendo suavemente hacia el suelo. |
-| Familiar | Coñecido | Conocido | Señalar una cara conocida | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Family audience | Familias no público | Familias en el público | Saludar a las familias | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Familiar | Coñecido | Conocido | Señalar una cara conocida | `pal_xesto_familiar` | nova | Dibuja el gesto de su acción TPR, «Señalar una cara conocida», con lo que nombra la palabra. |
+| Family audience | Familias no público | Familias en el público | Saludar a las familias | `pal_xesto_family_audience` | nova | Dibuja el gesto de su acción TPR, «Saludar a las familias», con lo que nombra la palabra. |
 | Family table | Mesa familiar | Mesa familiar | Sentar al bebé a la mesa con todos | `pal_family_table` | composta | Mesa familiar puesta con platos, adulto y bebé sentados. |
 | Family tree | Árbore xenealóxica | Árbol genealógico | Dibujar ramas en el aire | `pal_family_tree` | nova | Árbol frondoso con marcos ovalados de la familia colgados en sus ramas. |
 | Family | Familia | Familia | Abrir los brazos y cerrarlos en un gran abrazo | `pal_family` | nova | Familia reunida en un gran abrazo común entre padres y niño. |
-| Famous | Famoso | Famoso | Señalar orgullosos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Famous | Famoso | Famoso | Señalar orgullosos | `pal_xesto_famous` | nova | Dibuja el gesto de su acción TPR, «Señalar orgullosos», con lo que nombra la palabra. |
 | Fan yourself | Abanarse | Abanicarse | Abanicarse con la mano | `pal_fan_yourself` | nova | Niño abanicándose la cara acalorada con un abanico. |
 | Fan | Abano | Abanico | Abanicar al bebé suavemente | `pal_fan` | banco | Abanico plegable de tela roja. |
 | Far | Lonxe | Lejos | Señalar muy lejos con el brazo estirado | `pal_far` | nova | Niño con el brazo estirado señalando muy lejos al final de un camino largo. |
 | Faraway | Moi afastado | Muy lejano | Señalar muy lejos | `pal_faraway` | nova | Isla muy lejana en el horizonte del mar señalada con brazo extendido. |
 | Farewell hug | Aperta de despedida | Abrazo de despedida | Abrazar a un amigo | `pal_farewell_hug` | nova | Dos amigos abrazándose cálidamente mientras uno agita la mano al despedirse. |
-| Farewell party | Festa de despedida | Fiesta de despedida | Bailar y saludar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Farewell song | Canción de despedida | Canción de despedida | Cantar y saludar a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Farewell party | Festa de despedida | Fiesta de despedida | Bailar y saludar | `pal_xesto_farewell_party` | nova | Dibuja el gesto de su acción TPR, «Bailar y saludar», con lo que nombra la palabra. |
+| Farewell song | Canción de despedida | Canción de despedida | Cantar y saludar a todos | `pal_xesto_farewell_song` | nova | Dibuja el gesto de su acción TPR, «Cantar y saludar a todos», con lo que nombra la palabra. |
 | Farm | Granxa | Granja | Dibujar una valla en el aire con los brazos | `pal_farm` | composta | Granja con establo rojo, valla de madera y vaca pastando en el prado. |
 | Farmer | Labrego | Granjero | Sembrar con la mano | `pal_farmer` | banco | Granjero con sombrero de paja. |
 | Fast and slow | Rápido e lento | Rápido y lento | Caminar rápido y luego muy despacio | `pal_fast_and_slow` | composta | Tortuga lenta comparada con niño caminando y corriendo muy rápido. |
@@ -1105,7 +1105,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Feel | Palpar | Palpar | Palpar la textura con la mano abierta | `pal_feel` | nova | Palma de la mano abierta palpando la textura de la madera. |
 | Feeling | Sentimento | Sentimiento | Poner la mano en el pecho | `pal_cur_feeling` | banco | Fluent «Red heart»: enseña «feeling» o su gesto (currículo 2-6, O-20261217-7). |
 | Feelings chart | Panel das emocións | Panel de las emociones | Señalar una cara en el panel | `pal_feelings_chart` | nova | Panel mural con cuatro caras de emociones señalando una de ellas. |
-| Feelings words | Palabras dos sentimentos | Palabras de los sentimientos | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Feelings words | Palabras dos sentimentos | Palabras de los sentimientos | Poner la mano en el pecho | `pal_xesto_feelings_words` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
 | Feet on the floor | Pés no chan | Pies en el suelo | Posar los pies en el suelo | `pal_feet_on_the_floor` | nova | Dos pies calzados con zapatillas apoyados firmes en el suelo. |
 | Feet | Pés | Pies | Pisar suave marcando el pulso | `pal_feet` | nova | Dos pies descalzos pisando suave al ritmo del pulso. |
 | Ferry | Barco de pasaxe | Ferry | Balancearse como en el barco | `pal_ferry` | banco | Ferry navegando sobre el agua. |
@@ -1114,8 +1114,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Few | Poucos | Pocos | Enseñar dos dedos | `pal_cur_few` | banco | Fluent «Pinching hand»: enseña «few» o su gesto (currículo 2-6, O-20261217-7). |
 | Fewest | O que menos | El que menos | Señalar el grupo pequeño | `pal_fewest` | nova | Tres montones de bolas con dedo señalando el grupo que tiene menos (solo una). |
 | Field | Campo | Campo | Abrir los brazos a lo ancho | `pal_cur_field` | banco | Fluent «Sheaf of rice»: enseña «field» o su gesto (currículo 2-6, O-20261217-7). |
-| Fierce | Feroz | Feroz | Poner cara de feroz riendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Figure out | Descubrir | Averiguar | Abrir los ojos de golpe | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Fierce | Feroz | Feroz | Poner cara de feroz riendo | `pal_xesto_fierce` | nova | Dibuja el gesto de su acción TPR, «Poner cara de feroz riendo», con lo que nombra la palabra. |
+| Figure out | Descubrir | Averiguar | Abrir los ojos de golpe | `pal_xesto_figure_out` | nova | Dibuja el gesto de su acción TPR, «Abrir los ojos de golpe», con lo que nombra la palabra. |
 | Fill a crate | Encher unha caixa | Llenar una caja | Meter fruta en la caja | `pal_fill_a_crate` | nova | Caja de madera de listones llenándose con manzanas y naranjas. |
 | Fill a space | Encher un oco | Llenar un hueco | Encajar la mano en un hueco | `pal_fill_a_space` | nova | Bloque azul bajando a encajar para llenar el hueco de la base. |
 | Fill the bucket | Encher o balde | Llenar el cubo | Llenar el cubo de arena | `pal_fill_the_bucket` | nova | Pala de playa llenando de arena un cubo rojo. |
@@ -1123,8 +1123,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Fill | Encher | Llenar | Llenar una cesta imaginaria hasta arriba | `pal_fill` | composta | Jarra echando líquido hasta llenar el recipiente. |
 | Filling | Que enche | Que llena | Tocar la barriga llena | `pal_filling` | nova | Cuenco sustancioso de comida junto a niño tocando su barriga llena. |
 | Fin | Aleta | Aleta | Poner la mano en la espalda como aleta | `pal_fin` | nova | Aleta dorsal azul asomando sobre las olas del mar. |
-| Find a rhyme | Rimar | Rimar | Dar palmas en cada rima | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Find something red | Busca algo vermello | Busca algo rojo | Buscar por el aula y tocar algo rojo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Find a rhyme | Rimar | Rimar | Dar palmas en cada rima | `pal_xesto_find_a_rhyme` | nova | Dibuja el gesto de su acción TPR, «Dar palmas en cada rima», con lo que nombra la palabra. |
+| Find something red | Busca algo vermello | Busca algo rojo | Buscar por el aula y tocar algo rojo | `pal_xesto_find_something_red` | nova | Dibuja el gesto de su acción TPR, «Buscar por el aula y tocar algo rojo», con lo que nombra la palabra. |
 | Find the shape | Buscar a forma | Buscar la forma | Buscar un círculo en la sala | `pal_find_the_shape` | composta | Lupa buscando entre círculo, cuadrado y triángulo. |
 | Find the way | Atopar o camiño | Encontrar el camino | Mirar el mapa y señalar | `pal_find_the_way` | nova | Mapa con ruta curva dibujada de inicio a casita señalando cómo llegar. |
 | Find | Atopar | Encontrar | Buscar con la mano sobre los ojos y señalar al encontrar | `pal_find` | composta | Lupa encontrando exactamente el objeto escondido. |
@@ -1138,18 +1138,18 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Fire | Lume | Fuego | Señalar el fuego de lejos | `pal_fire` | banco | Llama de fuego cálida. |
 | Firefighter | Bombeiro | Bombero | Apuntar una manguera | `pal_firefighter` | banco | Persona bombera con casco y uniforme, coincidencia directa. |
 | Fireplace | Lareira | Chimenea | Señalar la chimenea de lejos | `pal_fireplace` | banco | Llama cálida de la chimenea. |
-| First day | Primeiro día | Primer día | Levantar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| First he whispers, then he shouts | Primeiro murmura, despois berra | Primero susurra, luego grita | Hablar bajo y luego alto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| First pyjamas, then teeth, then a story | Primeiro o pixama, despois os dentes, despois un conto | Primero el pijama, luego los dientes, luego un cuento | Hacer los tres gestos en orden | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| First day | Primeiro día | Primer día | Levantar un dedo | `pal_xesto_first_day` | nova | Dibuja el gesto de su acción TPR, «Levantar un dedo», con lo que nombra la palabra. |
+| First he whispers, then he shouts | Primeiro murmura, despois berra | Primero susurra, luego grita | Hablar bajo y luego alto | `pal_xesto_first_he_whispers_then_he_shouts` | nova | Dibuja el gesto de su acción TPR, «Hablar bajo y luego alto», con lo que nombra la palabra. |
+| First pyjamas, then teeth, then a story | Primeiro o pixama, despois os dentes, despois un conto | Primero el pijama, luego los dientes, luego un cuento | Hacer los tres gestos en orden | `pal_xesto_first_pyjamas_then_teeth_then_a_story` | nova | Dibuja el gesto de su acción TPR, «Hacer los tres gestos en orden», con lo que nombra la palabra. |
 | First slow, then fast | Primeiro amodo, despois rápido | Primero despacio, luego rápido | Golpear despacio y luego rápido | `pal_first_slow_then_fast` | composta | Primero ritmo muy despacio como la tortuga y después rápido como el conejo. |
 | First the blocks, then the cars | Primeiro os bloques, logo os coches | Primero los bloques, luego los coches | Recoger en dos turnos | `pal_first_the_blocks_then_the_cars` | nova | Primero recoger los bloques a su caja y después los coches. |
-| First the hero was lost, then she found her way home | Primeiro a heroína perdeuse, despois atopou o camiño a casa | Primero la heroína se perdió, luego encontró el camino a casa | Mirar alrededor y luego caminar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| First the solo, then the choir | Primeiro o solo, despois o coro | Primero el solo, luego el coro | Uno canta y luego todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| First we pick, then we sort, then we share | Primeiro collemos, despois clasificamos, despois repartimos | Primero cogemos, luego clasificamos, luego repartimos | Hacer los tres gestos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| First we sing, then we get our certificates, and finally we celebrate | Primeiro cantamos, despois recollemos os certificados e por último celebramos | Primero cantamos, luego recogemos los certificados y por último celebramos | Hacer los tres gestos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| First the hero was lost, then she found her way home | Primeiro a heroína perdeuse, despois atopou o camiño a casa | Primero la heroína se perdió, luego encontró el camino a casa | Mirar alrededor y luego caminar | `pal_xesto_first_the_hero_was_lost_then_she_found_her_way_home` | nova | Dibuja el gesto de su acción TPR, «Mirar alrededor y luego caminar», con lo que nombra la palabra. |
+| First the solo, then the choir | Primeiro o solo, despois o coro | Primero el solo, luego el coro | Uno canta y luego todos | `pal_xesto_first_the_solo_then_the_choir` | nova | Dibuja el gesto de su acción TPR, «Uno canta y luego todos», con lo que nombra la palabra. |
+| First we pick, then we sort, then we share | Primeiro collemos, despois clasificamos, despois repartimos | Primero cogemos, luego clasificamos, luego repartimos | Hacer los tres gestos | `pal_xesto_first_we_pick_then_we_sort_then_we_share` | nova | Dibuja el gesto de su acción TPR, «Hacer los tres gestos», con lo que nombra la palabra. |
+| First we sing, then we get our certificates, and finally we celebrate | Primeiro cantamos, despois recollemos os certificados e por último celebramos | Primero cantamos, luego recogemos los certificados y por último celebramos | Hacer los tres gestos | `pal_xesto_first_we_sing_then_we_get_our_certificates_and_finally_we_celebrate` | nova | Dibuja el gesto de su acción TPR, «Hacer los tres gestos», con lo que nombra la palabra. |
 | First | Primeiro, primeira | Primero, primera | Levantar un dedo y dar un paso adelante | `pal_first` | nova | Podio con el puesto más alto dorado y estrella brillante. |
-| First, then, finally | Primeiro, despois, por último | Primero, luego, por último | Levantar uno, dos y tres dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| First-ever | O primeiro de todos | El primero de todos | Levantar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| First, then, finally | Primeiro, despois, por último | Primero, luego, por último | Levantar uno, dos y tres dedos | `pal_xesto_first_then_finally` | nova | Dibuja el gesto de su acción TPR, «Levantar uno, dos y tres dedos», con lo que nombra la palabra. |
+| First-ever | O primeiro de todos | El primero de todos | Levantar un dedo | `pal_xesto_first_ever` | nova | Dibuja el gesto de su acción TPR, «Levantar un dedo», con lo que nombra la palabra. |
 | Fish for a living | Vivir da pesca | Vivir de la pesca | Lanzar la red | `pal_fish_for_a_living` | composta | Caña de pescar lanzada hacia los peces brillantes en el mar. |
 | Fish market | Lonxa | Lonja | Señalar cajas de pescado | `pal_fish_market` | nova | Mostrador de lonja con toldo y cajas azules con pescado fresco señalado. |
 | Fish supper | Cea de peixe | Cena de pescado | Hacer que se coge un pez con el pico | `pal_fish_supper` | nova | Cena nocturna de pescado servido entero en un plato bajo la luna. |
@@ -1162,10 +1162,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Fishing | Pesca | Pesca | Lanzar la caña | `pal_cur_fishing` | banco | Fluent «Fishing pole»: enseña «fishing» o su gesto (currículo 2-6, O-20261217-7). |
 | Fist | Puño | Puño | Cerrar la mano en puño | `pal_fist` | banco | Mano cerrada con firmeza formando un puño. |
 | Fit | Encaixar | Encajar | Meter la pieza en su hueco | `pal_fit` | nova | Pieza encajando exactamente en su hueco correspondiente. |
-| Five minutes each | Cinco minutos cada un | Cinco minutos cada uno | Enseñar cinco dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Five years | Cinco anos | Cinco años | Enseñar cinco dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Five minutes each | Cinco minutos cada un | Cinco minutos cada uno | Enseñar cinco dedos | `pal_xesto_five_minutes_each` | nova | Dibuja el gesto de su acción TPR, «Enseñar cinco dedos», con lo que nombra la palabra. |
+| Five years | Cinco anos | Cinco años | Enseñar cinco dedos | `pal_xesto_five_years` | nova | Dibuja el gesto de su acción TPR, «Enseñar cinco dedos», con lo que nombra la palabra. |
 | Five | Cinco | Cinco | Enseñar cinco dedos | `pal_five` | nova | Cinco estrellas doradas dispuestas como un cinco de dado, sin números. |
-| Five, four, three, two, one! | Cinco, catro, tres, dous, un! | ¡Cinco, cuatro, tres, dos, uno! | Bajar los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Five, four, three, two, one! | Cinco, catro, tres, dous, un! | ¡Cinco, cuatro, tres, dos, uno! | Bajar los dedos | `pal_xesto_five_four_three_two_one` | nova | Dibuja el gesto de su acción TPR, «Bajar los dedos», con lo que nombra la palabra. |
 | Flag | Bandeira | Bandera | Agitar una bandera | `pal_cur_flag` | banco | Fluent «Triangular flag»: enseña «flag» o su gesto (currículo 2-6, O-20261217-7). |
 | Flamingo pose | Postura de flamenco | Postura de flamenco | Sostenerse en un pie | `pal_flamingo_pose` | composta | Flamenco rosa en una pata imitado por un niño o una niña en equilibrio. |
 | Flap arms | Bater os brazos | Batir los brazos | Batir los brazos como el viento | `pal_flap_arms` | nova | Niño batiendo ambos brazos extendidos arriba y abajo como alas. |
@@ -1174,7 +1174,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Flash once for yes, twice no! | Fai un destello para si! | ¡Haz un destello para sí! | — | `pal_flash` | reutilizada | Frase do STEAM do mes representada pola lámina de «flash» (pal_flash). |
 | Flash | Destellar | Destellar | Abrir las manos de golpe | `pal_flash` | nova | Estallido luminoso de flash brillando de golpe sobre fondo oscuro. |
 | Flat | Plano, plana | Plano, plana | Tumbarse en el suelo muy estirados | `pal_flat` | nova | Tabla completamente plana y horizontal con línea recta indicando plano. |
-| Flavour | Sabor | Sabor | Relamerse los labios | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Flavour | Sabor | Sabor | Relamerse los labios | `pal_xesto_flavour` | nova | Dibuja el gesto de su acción TPR, «Relamerse los labios», con lo que nombra la palabra. |
 | Fleecy | De forro polar | Afelpado | Acariciar la chaqueta afelpada | `pal_fleecy` | composta | Chaqueta afelpada suave acariciada con la mano. |
 | Flex | Tensar | Tensar | Tensar el brazo | `pal_flex` | banco | Brazo flexionado marcando fuerza muscular. |
 | Flexible body | Corpo flexible | Cuerpo flexible | Doblarse despacio | `pal_flexible_body` | nova | Niño flexionando el cuerpo con flexibilidad hacia las puntas de los pies. |
@@ -1214,7 +1214,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Fly | Voar | Volar | Volar por el aula con los brazos abiertos, despacio | `pal_fly_action` | nova | Niño con los brazos extendidos en cruz como alas planeando: verbo volar. |
 | Foamy mouth | Boca con escuma | Boca con espuma | Señalar la espuma | `pal_foamy_mouth` | nova | Cara con espuma blanca de pasta o jabón alrededor de la boca señalada. |
 | Foamy | Escumoso | Espumoso | Soplar la espuma | `pal_foamy` | nova | Barreño rebosante de espuma blanca y burbujas ligeras al soplar. |
-| Focused | Concentrado | Concentrado | Mirar un punto fijo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Focused | Concentrado | Concentrado | Mirar un punto fijo | `pal_xesto_focused` | nova | Dibuja el gesto de su acción TPR, «Mirar un punto fijo», con lo que nombra la palabra. |
 | Fog | Néboa | Niebla | Manos delante de los ojos | `pal_cur_fog` | banco | Fluent «Fog»: enseña «fog» o su gesto (currículo 2-6, O-20261217-7). |
 | Foggy | Con néboa | Con niebla | Caminar despacio con las manos delante como entre niebla | `pal_foggy` | banco | Paisaje cubierto de niebla suave. |
 | Fold a paper plane with care. | Dobra un avión de papel ben. | Dobla un avión de papel con cuidado. | — | `pal_fold` | reutilizada | Frase do STEAM do mes representada pola lámina de «fold» (pal_fold). |
@@ -1236,32 +1236,32 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Footsteps | Pasos | Pasos | Pisar las huellas del suelo | `pal_footsteps` | composta | Sucesión de huellas en el suelo mostrando los pasos al caminar. |
 | Forehead | Fronte | Frente | Besar la frente del bebé | `pal_forehead` | composta | Bebé y flecha señalando la frente arriba de los ojos. |
 | Forest | Bosque | Bosque | Hacer muchos árboles con los brazos, entre todos | `pal_forest` | nova | Bosque frondoso con varios árboles verdes juntos. |
-| Forgive | Perdoar | Perdonar | Abrir los brazos a un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Forgive | Perdoar | Perdonar | Abrir los brazos a un amigo | `pal_xesto_forgive` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos a un amigo», con lo que nombra la palabra. |
 | fork | garfo | tenedor | — | `pal_fork` | nova | Tenedor metálico de tres púas en posición vertical. |
 | Fortress | Fortaleza | Fortaleza | Poner los brazos como murallas | `pal_fortress` | nova | Fortaleza de piedra con murallas almenadas y portón de madera. |
-| Found one! | Atopei unha! | ¡Encontré una! | Levantar la hoja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Found | Atopado | Encontrado | Sacar el juguete y celebrarlo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Found one! | Atopei unha! | ¡Encontré una! | Levantar la hoja | `pal_xesto_found_one` | nova | Dibuja el gesto de su acción TPR, «Levantar la hoja», con lo que nombra la palabra. |
+| Found | Atopado | Encontrado | Sacar el juguete y celebrarlo | `pal_xesto_found` | nova | Dibuja el gesto de su acción TPR, «Sacar el juguete y celebrarlo», con lo que nombra la palabra. |
 | Fountain | Fonte | Fuente | Subir las manos como el agua de la fuente | `pal_fountain` | banco | Fuente echando chorros de agua. |
 | Four-sided | De catro lados | De cuatro lados | Contar cuatro lados con los dedos | `pal_four_sided` | nova | Polígono cuadrilátero verde con sus cuatro lados y cuatro esquinas marcadas. |
 | Fox cub | Raposiño | Cachorro de zorro | Correr ligero de puntillas | `pal_fox_cub` | composta | Cachorro de zorro ligero junto al niño caminando rápido de puntillas. |
 | Fox | Raposo | Zorro | Poner las manos sobre la cabeza como orejas en punta | `pal_fox` | banco | Zorro naranja de frente con orejas en punta y hocico blanco. |
-| Fragile | Fráxil | Frágil | Coger algo con mucho cuidado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Fragile | Fráxil | Frágil | Coger algo con mucho cuidado | `pal_xesto_fragile` | nova | Dibuja el gesto de su acción TPR, «Coger algo con mucho cuidado», con lo que nombra la palabra. |
 | Fragrant | Recendente | Perfumado, perfumada | Oler una flor y suspirar de gusto | `pal_fragrant` | composta | Flor perfumada desprendiendo aroma hacia niño que la huele. |
-| Free | Libre | Libre | Moverse libres por el aula con los brazos sueltos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Freeze immediately | Conxelarse ao momento | Congelarse al momento | Pararse al instante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Freeze on command | Parar á orde | Pararse a la orden | Pararse cuando se dice «ya» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Free | Libre | Libre | Moverse libres por el aula con los brazos sueltos | `pal_xesto_free` | nova | Dibuja el gesto de su acción TPR, «Moverse libres por el aula con los brazos sueltos», con lo que nombra la palabra. |
+| Freeze immediately | Conxelarse ao momento | Congelarse al momento | Pararse al instante | `pal_xesto_freeze_immediately` | nova | Dibuja el gesto de su acción TPR, «Pararse al instante», con lo que nombra la palabra. |
+| Freeze on command | Parar á orde | Pararse a la orden | Pararse cuando se dice «ya» | `pal_xesto_freeze_on_command` | nova | Dibuja el gesto de su acción TPR, «Pararse cuando se dice «ya»», con lo que nombra la palabra. |
 | Freeze water | Conxelar auga | Congelar agua | Poner el cuerpo rígido | `pal_freeze_water` | nova | Gota líquida congelándose en un cubito de hielo brillante. |
 | Freeze | Conxelarse | Congelarse | Parar en seco y quedarse inmóviles como estatuas | `pal_freeze` | composta | Niño completamente quieto en postura de estatua. |
 | Freezer | Conxelador | Congelador | Abrir una puerta fría | `pal_freezer` | nova | Puerta del congelador abierta mostrando hielo y frío helado en su interior. |
 | Freezing | Xeado | Helado | Temblar como de frío | `pal_freezing` | composta | Niño o niña tiritando helada entre copos de nieve y líneas de temblor. |
 | Fresh air | Aire fresco | Aire fresco | Respirar hondo con la ventana abierta | `pal_cur_fresh_air` | banco | Fluent «Wind face»: enseña «fresh air» o su gesto (currículo 2-6, O-20261217-7). |
-| Fresh and clean | Limpo e fresco | Limpio y fresco | Oler al bebé después del cambio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Fresh breath | Alento fresco | Aliento fresco | Soplar en la mano y oler | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Fresh and clean | Limpo e fresco | Limpio y fresco | Oler al bebé después del cambio | `pal_xesto_fresh_and_clean` | nova | Dibuja el gesto de su acción TPR, «Oler al bebé después del cambio», con lo que nombra la palabra. |
+| Fresh breath | Alento fresco | Aliento fresco | Soplar en la mano y oler | `pal_xesto_fresh_breath` | nova | Dibuja el gesto de su acción TPR, «Soplar en la mano y oler», con lo que nombra la palabra. |
 | Fresh from the farm | Fresco da granxa | Fresco de la granja | Oler una fruta | `pal_fresh_from_the_farm` | composta | Granero rojo de granja con manzana y zanahoria frescas. |
 | Fresh green | Verde fresco | Verde fresco | Señalar la hierba nueva | `pal_fresh_green` | nova | Brotes nuevos de color verde fresco brillante saliendo de la tierra señalados. |
 | Fresh water | Auga doce | Agua dulce | Beber de mentira | `pal_fresh_water` | composta | Vaso de agua dulce cristalina recién recogida. |
-| Fresh | Fresco, fresca | Fresco, fresca | Respirar hondo el aire de la mañana | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Fresh-smelling | Que cheira a limpo | Con olor a limpio | Oler las manos limpias | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Fresh | Fresco, fresca | Fresco, fresca | Respirar hondo el aire de la mañana | `pal_xesto_fresh` | nova | Dibuja el gesto de su acción TPR, «Respirar hondo el aire de la mañana», con lo que nombra la palabra. |
+| Fresh-smelling | Que cheira a limpo | Con olor a limpio | Oler las manos limpias | `pal_xesto_fresh_smelling` | nova | Dibuja el gesto de su acción TPR, «Oler las manos limpias», con lo que nombra la palabra. |
 | Freshly picked | Acabado de coller | Recién cogido | Oler la fruta | `pal_freshly_picked` | composta | Manzana recién cogida de la rama con hoja verde. |
 | Friend | Amigo, amiga | Amigo, amiga | Dar la mano a la persona que está al lado | `pal_friend` | composta | Dos amigos sonriendo y dándose la mano en el prado. |
 | Friendly wolf | Lobo amigable | Lobo amigable | Sonreír con las orejas de lobo | `pal_friendly_wolf` | composta | Lobo amigable saludando simpático en el prado. |
@@ -1284,12 +1284,12 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Frost | Xeada | Escarcha | Señalar la escarcha en la ventana | `pal_frost` | composta | Escarcha helada y copos de hielo sobre la ventana. |
 | Frosty | Con xeada | Escarchado | Pasar el dedo por el cristal frío | `pal_frosty` | nova | Ventana helada cubierta de cristales azules de escarcha. |
 | Fruit bowl | Froiteiro | Frutero | Sacar frutas del frutero | `pal_fruit_bowl` | nova | Frutero de madera rebosante de manzana, naranja y plátano. |
-| Fruit in a bowl | Froita nunha cunca | Fruta en un cuenco | Meter fruta en el cuenco | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Fruit in a bowl | Froita nunha cunca | Fruta en un cuenco | Meter fruta en el cuenco | `pal_xesto_fruit_in_a_bowl` | nova | Dibuja el gesto de su acción TPR, «Meter fruta en el cuenco», con lo que nombra la palabra. |
 | Fruit peel | Pel da froita | Piel de la fruta | Pelar una fruta imaginaria | `pal_fruit_peel` | nova | Plátano con sus tiras amarillas de piel pelándose hacia fuera. |
 | Fruit salad | Macedonia | Macedonia | Mezclar fruta en un cuenco | `pal_fruit_salad` | nova | Cuenco transparente con trozos de macedonia de frutas y cuchara. |
 | Fruit | Froita | Fruta | Coger fruta del árbol | `pal_cur_fruit` | banco | Fluent «Red apple»: enseña «fruit» o su gesto (currículo 2-6, O-20261217-7). |
 | Fruity | Afroitado | Afrutado | Oler y sonreír | `pal_fruity` | composta | Conjunto variado de frutas frescas y dulces. |
-| Frustrated | Frustrado | Frustrado | Apretar los puños y soltarlos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Frustrated | Frustrado | Frustrado | Apretar los puños y soltarlos | `pal_xesto_frustrated` | nova | Dibuja el gesto de su acción TPR, «Apretar los puños y soltarlos», con lo que nombra la palabra. |
 | Full glass sounds very low. | O vaso cheo soa grave. | El vaso lleno suena grave. | — | `pal_full` | reutilizada | Frase do STEAM do mes representada pola lámina de «full» (pal_full). |
 | Full of pips | Con pebidas | Con pepitas | Señalar las pepitas de la sandía | `pal_full_of_pips` | nova | Tajada roja de sandía llena de pepitas negras señaladas con el dedo. |
 | Full to the top | Cheo ata arriba | Lleno hasta arriba | Llenar hasta el borde | `pal_full_to_the_top` | nova | Vaso transparente lleno de agua hasta el borde superior. |
@@ -1314,12 +1314,12 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Gate | Cancela | Verja | Abrir la verja del parque | `pal_gate` | nova | Verja de madera del parque abriéndose por la mitad hacia el camino verde. |
 | Gather acorns | Apañar landras | Recoger bellotas | Coger bellotas del suelo | `pal_gather_acorns` | nova | Bellotas recogidas del suelo y guardadas en una cesta. |
 | Gather | Xuntar | Juntar | Juntar hojas con las manos | `pal_gather` | nova | Dos manos juntando hojas caídas hacia un montón central. |
-| Gaze | Mirar fixamente | Mirar fijamente | Mirar a los ojos del bebé en silencio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Generous | Xeneroso | Generoso | Abrir los brazos para dar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Gaze | Mirar fixamente | Mirar fijamente | Mirar a los ojos del bebé en silencio | `pal_xesto_gaze` | nova | Dibuja el gesto de su acción TPR, «Mirar a los ojos del bebé en silencio», con lo que nombra la palabra. |
+| Generous | Xeneroso | Generoso | Abrir los brazos para dar | `pal_xesto_generous` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos para dar», con lo que nombra la palabra. |
 | Gentle hands | Mans suaves | Manos suaves | Acariciar muy despacio | `pal_gentle_hands` | composta | Manos abiertas moviéndose despacio con máxima suavidad. |
 | Gentle waves | Ondas suaves | Olas suaves | Balancear las manos muy suave, de lado a lado | `pal_gentle_waves` | composta | Olas pequeñas y suaves balanceándose despacio. |
 | gentle | con delicadeza | con delicadeza | — | `pal_gentle` | composta | Niño acariciando suavemente a un gato con cuidado y cariño. |
-| Gentle-hearted | De corazón doce | De corazón dulce | Hacer un corazón con las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Gentle-hearted | De corazón doce | De corazón dulce | Hacer un corazón con las manos | `pal_xesto_gentle_hearted` | nova | Dibuja el gesto de su acción TPR, «Hacer un corazón con las manos», con lo que nombra la palabra. |
 | Gently down the stream | Amodo polo río | Despacio por el río | Remar despacio | `pal_gently_down_the_stream` | nova | Barquita con remos navegando suavemente río abajo. |
 | Geometric | Xeométrico | Geométrico | Dibujar un triángulo | `pal_geometric` | nova | Triángulo rojo, cuadrado azul y círculo amarillo en estilo geométrico limpio. |
 | Germ-free | Sen xermes | Sin gérmenes | Enseñar las manos limpias | `pal_germ_free` | composta | Mano limpia con burbujas de jabón y sello verde sin gérmenes. |
@@ -1338,10 +1338,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Giraffe | Xirafa | Jirafa | Estirar mucho el cuello hacia arriba | `pal_giraffe` | banco | Jirafa alta de cuello largo. |
 | Girl | Nena | Niña | Señalar a una niña | `pal_cur_girl` | banco | Fluent «Girl»: enseña «girl» o su gesto (currículo 2-6, O-20261217-7). |
 | Give a card | Dar unha tarxeta | Dar una tarjeta | Extender la tarjeta | `pal_give_a_card` | nova | Mano ofreciendo una postal decorada con una flor. |
-| Give a compliment | Dicir un eloxio | Decir un cumplido | Hablar mirando a los ojos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Give a compliment | Dicir un eloxio | Decir un cumplido | Hablar mirando a los ojos | `pal_xesto_give_a_compliment` | nova | Dibuja el gesto de su acción TPR, «Hablar mirando a los ojos», con lo que nombra la palabra. |
 | Give a speech | Dar un discurso | Dar un discurso | Hablar alto y claro | `pal_give_a_speech` | composta | Niño hablando en público ante el micrófono sobre el atril. |
-| Give a thumbs up | Levantar o polgar | Levantar el pulgar | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Give away | Regalar | Regalar | Extender un objeto a otra persona | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Give a thumbs up | Levantar o polgar | Levantar el pulgar | Levantar el pulgar | `pal_xesto_give_a_thumbs_up` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
+| Give away | Regalar | Regalar | Extender un objeto a otra persona | `pal_xesto_give_away` | nova | Dibuja el gesto de su acción TPR, «Extender un objeto a otra persona», con lo que nombra la palabra. |
 | Give me five! | Choca esa! | ¡Choca esos cinco! | Chocar la palma de la mano con la de una compañera | `pal_give_me_five` | nova | Dos palmas abiertas chocando los cinco con destellos. |
 | Give | Dar | Dar | Extender la mano abierta hacia otra persona | `pal_give` | nova | Mano entregando un pequeño regalo a la otra mano. |
 | Glad | Contento | Contento | Dar palmas despacio | `pal_glad` | composta | Niño contento sonriendo y dando palmas despacio. |
@@ -1352,7 +1352,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Glide | Esvarar | Deslizarse | Pasar la mano plana por el aire | `pal_glide` | nova | Avión de papel planeando suavemente en línea recta. |
 | Glinting | Escintilante | Reluciente | Mover el cristal al sol | `pal_glinting` | nova | Cristal facetado lanzando destellos vivos al darle la luz del sol. |
 | Glitter | Purpurina | Purpurina | Agitar un bote con purpurina | `pal_glitter` | composta | Bote transparente lleno de purpurina brillante centelleando. |
-| Glittering | Resplandecente | Resplandeciente | Mover los dedos brillando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Glittering | Resplandecente | Resplandeciente | Mover los dedos brillando | `pal_xesto_glittering` | nova | Dibuja el gesto de su acción TPR, «Mover los dedos brillando», con lo que nombra la palabra. |
 | Glittery | Con purpurina | Con purpurina | Tocar un papel con purpurina | `pal_glittery` | nova | Cartulina rosa brillante cubierta de destellos de purpurina. |
 | Globe | Globo terráqueo | Globo terráqueo | Girar una bola imaginaria | `pal_globe` | banco | Globo terráqueo azul y verde. |
 | Gloomy | Escuro | Oscuro | Bajar la luz de la sala | `pal_gloomy` | nova | Cielo gris oscuro cubierto de nubes grises y lluvia. |
@@ -1375,14 +1375,14 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Gold | Ouro | Oro | Enseñar algo que brilla | `pal_gold` | composta | Lingote y moneda de oro brillante con destellos. |
 | Golden brown | Dourado | Dorado | Enseñar una hoja dorada a la luz | `pal_golden_brown` | nova | Hoja otoñal de color marrón dorado brillando a la luz del sol. |
 | Golden | Dourado, dourada | Dorado, dorada | Señalar algo dorado o amarillo brillante | `pal_golden` | nova | Lingote y medalla dorados relucientes señalados para mostrar el color dorado. |
-| Gone | Desaparecido | Desaparecido | Abrir las manos vacías | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Good deed | Boa acción | Buena acción | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Good job! | Moi ben! | ¡Muy bien! | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Gone | Desaparecido | Desaparecido | Abrir las manos vacías | `pal_xesto_gone` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos vacías», con lo que nombra la palabra. |
+| Good deed | Boa acción | Buena acción | Levantar el pulgar | `pal_xesto_good_deed` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
+| Good job! | Moi ben! | ¡Muy bien! | Levantar el pulgar | `pal_xesto_good_job` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
 | Good morning! | Bos días! | ¡Buenos días! | Estirar los brazos hacia el cielo como al despertar | `pal_good_morning` | composta | Sol amaneciendo y mano saludando alegremente por la mañana. |
 | Good morning, Sun! | Bos días, Sol! | ¡Buenos días, Sol! | Abrir los brazos | `pal_good_morning_sun` | composta | Amanecer luminoso y niño abriendo los brazos sonriente dando los buenos días al sol. |
 | Good night! | Boas noites! | ¡Buenas noches! | Decir adiós despacio y juntar las manos bajo la mejilla | `pal_good_night` | composta | Luna nocturna y niño arropado con ojos cerrados diciendo buenas noches. |
 | Good night, Moon | Boas noites, Lúa | Buenas noches, Luna | Cerrar los ojos | `pal_good_night_moon` | composta | Luna creciente brillante en la noche con niño despidiéndose. |
-| Good sport | Bo deportista | Buen deportista | Darse la mano al final | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Good sport | Bo deportista | Buen deportista | Darse la mano al final | `pal_xesto_good_sport` | nova | Dibuja el gesto de su acción TPR, «Darse la mano al final», con lo que nombra la palabra. |
 | Goodbye card | Tarxeta de despedida | Tarjeta de despedida | Dar una tarjeta a un amigo | `pal_goodbye_card` | nova | Tarjeta de despedida con una mano saludando y un sobre al lado. |
 | Goodbye | Adeus | Adiós | Decir adiós despacio con la mano mientras se camina hacia atrás | `pal_goodbye` | banco | Mano abierta saludando al despedirse: coincide con el gesto de adiós. |
 | Gorilla | Gorila | Gorila | Golpear el pecho suave | `pal_gorilla` | banco | Gorila de perfil. |
@@ -1390,11 +1390,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Grab | Agarrar | Agarrar | Agarrar algo imaginario con toda la mano | `pal_grab` | nova | Mano con dedos cerrados agarrando con fuerza una pelota roja. |
 | Graceful flight | Voo elegante | Vuelo elegante | Mover los brazos suave | `pal_graceful_flight` | nova | Ave blanca planeando en un vuelo elegante y suave por el cielo. |
 | Graceful steps | Pasos elegantes | Pasos elegantes | Caminar de puntillas despacio | `pal_graceful_steps` | nova | Niño andando suave de puntillas con brazos arqueados elegantes. |
-| Graceful | Elegante | Elegante | Moverse despacio y con elegancia como un delfín | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Graceful | Elegante | Elegante | Moverse despacio y con elegancia como un delfín | `pal_xesto_graceful` | nova | Dibuja el gesto de su acción TPR, «Moverse despacio y con elegancia como un delfín», con lo que nombra la palabra. |
 | Graduated | Graduado | Graduado | Levantar el certificado | `pal_graduated` | nova | Niño sonriente con birrete negro sosteniendo su diploma. |
 | Graduation cap | Birrete | Birrete | Ponerse un birrete imaginario | `pal_graduation_cap` | banco | Birrete azul con borla. |
 | Graduation | Graduación | Graduación | Lanzar un birrete al aire | `pal_graduation` | composta | Niño levantando alegre los brazos al lanzar el birrete de graduación. |
-| Gram | Gramo | Gramo | Juntar dos dedos muy poco | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Gram | Gramo | Gramo | Juntar dos dedos muy poco | `pal_xesto_gram` | nova | Dibuja el gesto de su acción TPR, «Juntar dos dedos muy poco», con lo que nombra la palabra. |
 | Grandad | Avó | Abuelo | Señalar la foto del abuelo | `pal_grandad` | composta | Abuelo sonriente en primer plano. |
 | Grandma | Avoa | Abuela | Poner las manos en las mejillas con cariño | `pal_grandma` | nova | Retrato cariñoso de la abuela con moño blanco y gafas. |
 | Grandpa | Avó | Abuelo | Saludar a lo lejos como si llegara el abuelo | `pal_grandpa` | composta | Abuelo canoso con gafas y bastón levantando la mano en saludo cariñoso. |
@@ -1406,12 +1406,12 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Grasshopper | Saltón | Saltamontes | Saltar como un saltamontes | `pal_grasshopper` | composta | Saltamontes dando un gran salto en arco sobre la hierba. |
 | Grassy | Herboso | Herboso | Tocar la hierba con la palma | `pal_grassy` | nova | Palma apoyada sobre tupidas briznas verdes de terreno herboso. |
 | Grate | Relar | Rallar | Mover la mano arriba y abajo | `pal_grate` | composta | Queso moviéndose arriba y abajo sobre rallador metálico soltando virutas. |
-| Grateful heart | Corazón agradecido | Corazón agradecido | Poner las manos en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Grateful | Agradecido, agradecida | Agradecido, agradecida | Juntar las manos en el pecho e inclinar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Grateful heart | Corazón agradecido | Corazón agradecido | Poner las manos en el pecho | `pal_xesto_grateful_heart` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en el pecho», con lo que nombra la palabra. |
+| Grateful | Agradecido, agradecida | Agradecido, agradecida | Juntar las manos en el pecho e inclinar la cabeza | `pal_xesto_grateful` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos en el pecho e inclinar la cabeza», con lo que nombra la palabra. |
 | Gray | Gris | Gris | Señalar algo gris | `pal_cur_gray` | banco | Fluent «Rock»: enseña «gray» o su gesto (currículo 2-6, O-20261217-7). |
 | Graze | Pacer | Pastar | Bajar la cabeza y mover la boca como quien come hierba | `pal_graze` | nova | Oveja con la cabeza agachada pastando tranquilamente en el prado. |
-| Great | Estupendo, estupenda | Estupendo, estupenda | Levantar los dos pulgares | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Great-grandparents | Bisavós | Bisabuelos | Señalar muy atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Great | Estupendo, estupenda | Estupendo, estupenda | Levantar los dos pulgares | `pal_xesto_great` | nova | Dibuja el gesto de su acción TPR, «Levantar los dos pulgares», con lo que nombra la palabra. |
+| Great-grandparents | Bisavós | Bisabuelos | Señalar muy atrás | `pal_xesto_great_grandparents` | nova | Dibuja el gesto de su acción TPR, «Señalar muy atrás», con lo que nombra la palabra. |
 | Green card | Tarxeta verde | Tarjeta verde | Correr al ver la tarjeta verde | `pal_green_card` | nova | Tarjeta verde dando paso libre y niño echando a correr. |
 | Green shoot | Gromo | Brote | Subir un dedo desde el puño | `semente` | reutilizada | Semilla con brote verde saliendo de la tierra. |
 | Green | Verde | Verde | Señalar algo verde en el aula | `pal_green` | nova | Mancha/círculo verde intenso. |
@@ -1419,7 +1419,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Greet | Saudar | Saludar | Inclinar la cabeza y sonreír al bebé | `pal_greet` | composta | Niño sonriendo y saludando con la mano. |
 | Grey | Gris | Gris | Señalar algo gris en el aula | `pal_grey` | nova | Objetos de color gris (piedra, cubo y esfera) señalados sobre la mesa. |
 | Gritty | Areento | Arenoso | Frotar arena entre los dedos | `pal_gritty` | nova | Granos gruesos y arenosos de arena notándose ásperos entre los dedos. |
-| Groovy | Marchoso | Marchoso | Bailar con mucha marcha | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Groovy | Marchoso | Marchoso | Bailar con mucha marcha | `pal_xesto_groovy` | nova | Dibuja el gesto de su acción TPR, «Bailar con mucha marcha», con lo que nombra la palabra. |
 | Ground | Chan | Suelo | Tocar el suelo | `pal_cur_ground` | banco | Fluent «Brick»: enseña «ground» o su gesto (currículo 2-6, O-20261217-7). |
 | Group hug | Aperta de grupo | Abrazo de grupo | Abrazarse todos juntos | `pal_group_hug` | nova | Tres amigos abrazándose juntos formando un gran abrazo de grupo. |
 | Group of five | Grupo de cinco | Grupo de cinco | Enseñar una mano abierta | `pal_group_of_five` | nova | Mano abierta con cinco dedos enseñando un grupo de cinco manzanas. |
@@ -1428,17 +1428,17 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Grow taller | Facerse máis alto | Hacerse más alto | Estirarse de puntillas | `pal_grow_taller` | composta | Brote pequeño creciendo hacia arriba junto a niño estirándose alto de puntillas. |
 | Grow up | Medrar | Crecer | Levantarse despacio | `pal_grow_up` | nova | Secuencia de crecimiento desde bebé hasta niño mayor. |
 | Grow | Medrar | Crecer | Pasar de agachados a estirados muy despacio | `pal_grow` | nova | Planta pequeña creciendo hasta convertirse en flor alta. |
-| Grow, grow, grow! | Medra, medra, medra! | ¡Crece, crece, crece! | Levantarse despacio hasta arriba | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Grow, grow, grow! | Medra, medra, medra! | ¡Crece, crece, crece! | Levantarse despacio hasta arriba | `pal_xesto_grow_grow_grow` | nova | Dibuja el gesto de su acción TPR, «Levantarse despacio hasta arriba», con lo que nombra la palabra. |
 | Growing | Medrando | Creciendo | Estirar los brazos hacia arriba | `pal_growing` | composta | Brote verde creciendo junto al niño que se estira alto hacia arriba. |
 | Growl | Rosmar | Gruñir | Hacer «grrr» bajito | `pal_growl` | composta | Oso gruñendo suavemente con ondas cortas. |
-| Grown bigger | Máis grande | Más grande | Estirarse alto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Grown so much | Moi medrado | Muy crecido | Estirarse hasta arriba | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Grown bigger | Máis grande | Más grande | Estirarse alto | `pal_xesto_grown_bigger` | nova | Dibuja el gesto de su acción TPR, «Estirarse alto», con lo que nombra la palabra. |
+| Grown so much | Moi medrado | Muy crecido | Estirarse hasta arriba | `pal_xesto_grown_so_much` | nova | Dibuja el gesto de su acción TPR, «Estirarse hasta arriba», con lo que nombra la palabra. |
 | Grown-up now | Maior agora | Mayor ahora | Ponerse de puntillas | `pal_grown_up_now` | nova | Niño pequeño que ha crecido mucho hasta hacerse mayor y alto. |
 | Grown-up | Maior | Mayor | Estirarse muy alto | `pal_grown_up` | nova | Persona adulta alta de pie junto a un niño pequeño. |
 | Growth chart | Táboa de altura | Tabla de altura | Medirse en la pared | `pal_growth_chart` | nova | Regla vertical de pared midiendo la altura de un niño. |
-| Grrr, grrr! | Grrr, grrr! | ¡Grrr, grrr! | Gruñir y sonreír | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Grrr, grrr! | Grrr, grrr! | ¡Grrr, grrr! | Gruñir y sonreír | `pal_xesto_grrr_grrr` | nova | Dibuja el gesto de su acción TPR, «Gruñir y sonreír», con lo que nombra la palabra. |
 | Grumpy | Rosmón | Gruñón | Cruzar los brazos y luego reír | `pal_grumpy` | nova | Niño con el ceño fruncido y brazos cruzados de mal humor. |
-| Guess the taste | Adiviñar o sabor | Adivinar el sabor | Probar con los ojos cerrados | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Guess the taste | Adiviñar o sabor | Adivinar el sabor | Probar con los ojos cerrados | `pal_xesto_guess_the_taste` | nova | Dibuja el gesto de su acción TPR, «Probar con los ojos cerrados», con lo que nombra la palabra. |
 | Guess who's behind the mask | Adiviña quen hai detrás da máscara | Adivina quién hay detrás de la máscara | Tapar la cara y descubrirla | `pal_guess_who_s_behind_the_mask` | composta | Niño cubriéndose los ojos con un antifaz para adivinar quién es. |
 | Guess | Adiviñar | Adivinar | Tocarse la barbilla pensativos y señalar | `pal_cur_guess` | banco | Fluent «Red question mark»: enseña «guess» o su gesto (currículo 2-6, O-20261217-7). |
 | Guitar | Guitarra | Guitarra | Sujetar una guitarra imaginaria contra el cuerpo | `pal_guitar` | banco | Guitarra acústica de madera. |
@@ -1457,7 +1457,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hamster | Hámster | Hámster | Inflar los mofletes como si guardáramos comida | `pal_hamster` | banco | Hámster tierno con mofletes. |
 | Hand gel | Xel de mans | Gel de manos | Frotar las manos con el gel | `pal_hand_gel` | nova | Bote dosificador de gel hidroalcohólico echando una gota sobre la palma. |
 | Hand in hand | Da man | De la mano | Coger la mano del compañero y caminar juntos | `pal_hand_in_hand` | composta | Dos niños caminando cogidos de la mano. |
-| Hand it over | Dalo | Darlo | Extender la mano con el juguete | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hand it over | Dalo | Darlo | Extender la mano con el juguete | `pal_xesto_hand_it_over` | nova | Dibuja el gesto de su acción TPR, «Extender la mano con el juguete», con lo que nombra la palabra. |
 | Hand on paper | Man no papel | Mano en el papel | Posar la mano en el papel | `pal_hand_on_paper` | nova | Mano abierta posada sobre una hoja blanca de papel. |
 | Hand over | Entregar | Entregar | Dar el objeto a la otra mano | `pal_hand_over` | nova | Bloque azul entregado directamente de una mano a la otra. |
 | Hand towel | Toalla de mans | Toalla de manos | Secar las manos en la toalla | `pal_hand_towel` | composta | Toalla colgada junto a dos manos secándose. |
@@ -1474,15 +1474,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hands up and cheer | Mans arriba e a animar | Manos arriba y a animar | Subir las manos y animar todos a la vez | `pal_hands_up_and_cheer` | nova | Dos niños con las manos en alto animando y celebrando. |
 | Hands | Mans | Manos | Abrir y girar las dos manos | `pal_hands` | composta | Dos manos abiertas girando suavemente. |
 | Handspan | Palmo | Palmo | Medir la mesa a palmos | `pal_handspan` | nova | Mano abierta extendida midiendo un palmo sobre la madera. |
-| Handwritten | Escrito a man | Escrito a mano | Escribir en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Handwritten | Escrito a man | Escrito a mano | Escribir en el aire | `pal_xesto_handwritten` | nova | Dibuja el gesto de su acción TPR, «Escribir en el aire», con lo que nombra la palabra. |
 | Hang ornaments | Colgar adornos | Colgar adornos | Estirarse a colgar | `pal_hang_ornaments` | nova | Mano colgando bolas de colores para adornar el árbol. |
 | Hang out | Tender | Tender | Colgar la ropa en la cuerda | `pal_hang_out` | composta | Ropa y toallas tendidas en el tendedero al sol. |
 | Hang up | Colgar | Colgar | Colgar el abrigo en la percha | `pal_hang_up` | nova | Abrigo azul colgado ordenadamente en una percha de madera. |
 | Hang | Pendurar | Colgar | Colgar una estrella imaginaria en lo alto | `pal_hang` | composta | Prenda colgada en su gancho en lo alto. |
-| Happiest | O máis feliz | El más feliz | Saltar de alegría | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Happiest | O máis feliz | El más feliz | Saltar de alegría | `pal_xesto_happiest` | nova | Dibuja el gesto de su acción TPR, «Saltar de alegría», con lo que nombra la palabra. |
 | Happy birthday! | Feliz aniversario! | ¡Feliz cumpleaños! | Dar palmas suaves y soplar una vela imaginaria | `pal_happy_birthday` | composta | Niño soplando las velas de la tarta entre confeti de cumpleaños. |
-| Happy ending | Final feliz | Final feliz | Sonreír y abrazar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Happy holidays! | Boas festas! | ¡Felices fiestas! | Saludar a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Happy ending | Final feliz | Final feliz | Sonreír y abrazar | `pal_xesto_happy_ending` | nova | Dibuja el gesto de su acción TPR, «Sonreír y abrazar», con lo que nombra la palabra. |
+| Happy holidays! | Boas festas! | ¡Felices fiestas! | Saludar a todos | `pal_xesto_happy_holidays` | nova | Dibuja el gesto de su acción TPR, «Saludar a todos», con lo que nombra la palabra. |
 | Happy New Year! | Feliz aninovo! | ¡Feliz Año Nuevo! | Abrazar a quien está al lado y sonreír | `pal_happy_new_year` | composta | Confeti festivo de Año Nuevo con amigos abrazándose sonrientes. |
 | Happy | Contento, contenta | Contento, contenta | Abrir los brazos con una sonrisa grande | `pal_happy` | composta | Niño feliz con gran sonrisa abriendo alegremente los brazos bajo el sol. |
 | Harbour wall | Espigón | Espigón | Estirar el brazo largo | `pal_harbour_wall` | nova | Espigón largo de piedra saliendo desde la costa con bolardos y baliza. |
@@ -1492,10 +1492,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hard-shelled | De casca dura | De caparazón duro | Golpear suave en la espalda | `pal_hard_shelled` | composta | Cangrejo con caparazón duro y flecha señalando su concha rígida. |
 | Hard-working | Traballador, traballadora | Trabajador, trabajadora | Llevar cargas imaginarias de un lado a otro | `pal_hard_working` | nova | Niño trabajador llevando cajas apiladas de un sitio a otro. |
 | Hare | Lebre | Liebre | Saltar largo como una liebre | `pal_hare` | composta | Liebre saltando largo sobre el prado. |
-| Harmonious | Harmonioso | Armonioso | Juntar las voces | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Harmony | Harmonía | Armonía | Juntar las manos suavemente | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Harmonious | Harmonioso | Armonioso | Juntar las voces | `pal_xesto_harmonious` | nova | Dibuja el gesto de su acción TPR, «Juntar las voces», con lo que nombra la palabra. |
+| Harmony | Harmonía | Armonía | Juntar las manos suavemente | `pal_xesto_harmony` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos suavemente», con lo que nombra la palabra. |
 | Harvest fruit | Apañar froita | Cosechar fruta | Coger fruta imaginaria | `pal_harvest_fruit` | composta | Fruta recién cogida metiéndose dentro de la cesta. |
-| Harvest time! | Hora da colleita! | ¡Hora de la cosecha! | Coger con la cesta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Harvest time! | Hora da colleita! | ¡Hora de la cosecha! | Coger con la cesta | `pal_xesto_harvest_time` | nova | Dibuja el gesto de su acción TPR, «Coger con la cesta», con lo que nombra la palabra. |
 | Harvest | Colleita | Cosecha | Coger y meter en una cesta | `pal_harvest` | nova | Cesta llena de la cosecha de manzanas, calabaza y espigas. |
 | Hat and mittens | Gorro e manoplas | Gorro y manoplas | Tocar el gorro y luego las manoplas | `pal_hat_and_mittens` | nova | Gorro de invierno con pompón y un par de manoplas calentitas. |
 | Hat brim | Aba do chapeu | Ala del sombrero | Sujetar el sombrero con el viento | `pal_hat_brim` | nova | Mano sujetando el ala ancha del sombrero de paja frente al viento. |
@@ -1506,7 +1506,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hatch | Saír do ovo | Salir del cascarón | Salir despacio de un huevo imaginario rompiendo la cáscara | `pal_hatch` | banco | Pollito amarillo saliendo del cascarón roto. |
 | Hatchling | Pitiño recén nado | Polluelo | Acurrucarse como un polluelo | `pal_hatchling` | composta | Polluelo saliendo del cascarón y niño acurrucado pequeñito. |
 | Have a nice summer! | Bo verán! | ¡Feliz verano! | Abrir los brazos hacia el grupo con alegría | `pal_have_a_nice_summer` | composta | Playa de verano con sombrilla y sol mientras el niño abre los brazos contento. |
-| Have fun! | Pásao ben! | ¡Pásalo bien! | Dar palmas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Have fun! | Pásao ben! | ¡Pásalo bien! | Dar palmas | `pal_xesto_have_fun` | nova | Dibuja el gesto de su acción TPR, «Dar palmas», con lo que nombra la palabra. |
 | He huffed and he puffed | Soprou e soprou | Sopló y sopló | Soplar dos veces | `pal_he_huffed_and_he_puffed` | composta | El lobo soplando con fuerza hacia la casita de paja. |
 | Head to toes | Da cabeza aos pés | De la cabeza a los pies | Acariciar desde la cabeza hasta los pies | `pal_head_to_toes` | composta | Cuerpo entero desde la cabeza hasta los pies con flecha vertical. |
 | Head | Cabeza | Cabeza | Roza suavemente la coronilla. | `cabeza` | reutilizada | Cabeza de niño o niña con orejas y pelo, dibujo propio. |
@@ -1528,7 +1528,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Heaviest | O máis pesado | El más pesado | Bajar el brazo al máximo | `pal_heaviest` | nova | Tres piedras comparadas señalando el peñasco más pesado. |
 | Heavy bag | Bolsa pesada | Bolsa pesada | Llevar una bolsa con esfuerzo | `pal_heavy_bag` | composta | Niño inclinado con esfuerzo cargando una mochila pesada con gotas de sudor. |
 | Heavy blanket | Manta pesada | Manta pesada | Posar la manta despacio | `pal_heavy_blanket` | nova | Manta acolchada gruesa y pesada cubriendo al niño dormido. |
-| Heavy side | Lado pesado | Lado pesado | Bajar un brazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Heavy side | Lado pesado | Lado pesado | Bajar un brazo | `pal_xesto_heavy_side` | nova | Dibuja el gesto de su acción TPR, «Bajar un brazo», con lo que nombra la palabra. |
 | Heavy steps | Pasos pesados | Pasos pesados | Pisar muy fuerte | `pal_heavy_steps` | nova | Niño levantando bien la pierna para dar pasos muy pesados. |
 | Heavy | Pesado, pesada | Pesado, pesada | Levantar una piedra imaginaria muy pesada | `pal_heavy` | nova | Niño intentando levantar una piedra grande y muy pesada. |
 | Hedgehog | Ourizo cacho | Erizo | Hacerse una bola en el suelo | `pal_ourizo` | nova | Un erizo de perfil, con sus púas, el hocico y las patas. |
@@ -1537,28 +1537,28 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hello! | Ola! | ¡Hola! | Traslado del peso de un pie al otro. | `pal_hello` | composta | Mano abierta saludando con un ¡hola!. |
 | Hello, flower! | Ola, flor! | ¡Hola, flor! | Saludar a una flor | `pal_hello_flower` | composta | Niño agitado saludando con una sonrisa a la flor del prado. |
 | Hello, friend! | Ola, amigo! | ¡Hola, amigo! | Saludar a un compañero | `pal_hello_friend` | composta | Dos amigos levantando la mano para saludarse. |
-| Hello, I'm Sock! | Ola, son Calcetín! | ¡Hola, soy Calcetín! | Mover la boca del títere | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hello, I'm Sock! | Ola, son Calcetín! | ¡Hola, soy Calcetín! | Mover la boca del títere | `pal_xesto_hello_i_m_sock` | nova | Dibuja el gesto de su acción TPR, «Mover la boca del títere», con lo que nombra la palabra. |
 | Hello, little chick | Ola, pitiño | Hola, pollito | Acariciar un pollito imaginario | `pal_hello_little_chick` | composta | Pollito pequeño acariciado mientras se le saluda con ternura. |
 | Hello, little one! | Ola, pequeno! | ¡Hola, pequeño! | Saludar cerca de la cara del bebé | `pal_hello_little_one` | composta | Bebé mirando alegre a la mano que lo saluda. |
 | Hello, sailor! | Ola, mariñeiro! | ¡Hola, marinero! | Hacer el saludo de marinero | `pal_hello_sailor` | nova | Niño con gorro marinero blanco haciendo el saludo militar. |
 | Hello, sea! | Ola, mar! | ¡Hola, mar! | Saludar al mar | `pal_hello_sea` | composta | Mano saludando ante las olas del mar. |
 | Hello, sun! | Ola, sol! | ¡Hola, sol! | Saludar hacia arriba y sonreír | `pal_hello_sun` | composta | Sol alto y niño saludándolo hacia arriba con la mano contenta. |
 | Help a friend | Axudar a un amigo | Ayudar a un amigo | Dar la mano a un amigo para levantarse | `pal_help_a_friend` | nova | Niño dando la mano a un amigo sentado para ayudarle a levantarse. |
-| Help others | Axudar aos demais | Ayudar a los demás | Dar la mano a alguien | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Help others | Axudar aos demais | Ayudar a los demás | Dar la mano a alguien | `pal_xesto_help_others` | nova | Dibuja el gesto de su acción TPR, «Dar la mano a alguien», con lo que nombra la palabra. |
 | Help | Axudar | Ayudar | Levantar entre dos un objeto imaginario pesado | `pal_help` | composta | Dos niños levantando juntos una caja pesada: ayudar entre dos. |
 | Helper | Axudante | Ayudante | Ponerse una medalla de ayudante | `pal_helper` | nova | Niño ayudante luciendo una medalla de estrella dorada. |
 | Helpful | Servizal | Servicial | Ayudar a un amigo a recoger | `pal_helpful` | nova | Dos amigos serviciales ayudándose a guardar los juguetes en la caja. |
-| Helping hand | Man amiga | Mano amiga | Extender la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Helping hand | Man amiga | Mano amiga | Extender la mano | `pal_xesto_helping_hand` | nova | Dibuja el gesto de su acción TPR, «Extender la mano», con lo que nombra la palabra. |
 | Hen | Galiña | Gallina | Doblar los brazos como alas y moverlos | `pal_hen` | nova | Gallina marrón de cuerpo entero con cresta roja en el prado. |
-| Here a moo, there a moo | Aquí un mu, alí un mu | Aquí un mu, allí un mu | Señalar a un lado y al otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Here a moo, there a moo | Aquí un mu, alí un mu | Aquí un mu, allí un mu | Señalar a un lado y al otro | `pal_xesto_here_a_moo_there_a_moo` | nova | Dibuja el gesto de su acción TPR, «Señalar a un lado y al otro», con lo que nombra la palabra. |
 | Here comes a wave! | Aí vén unha onda! | ¡Ahí viene una ola! | Levantar los brazos como una ola | `pal_here_comes_a_wave` | composta | Gran ola de mar avanzando con fuerza. |
 | Here comes the aeroplane! | Aí vén o avión! | ¡Ahí viene el avión! | Acercar la cuchara volando | `pal_here_comes_the_aeroplane` | nova | Cuchara con alas volando como un avión hacia el bebé. |
-| Here I am! | Aquí estou! | ¡Aquí estoy! | Aparecer detrás de la cortina | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Here it comes! | Aí vai! | ¡Ahí va! | Rodar la pelota hacia el bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Here it is! | Aquí está! | ¡Aquí está! | Señalar con alegría algo encontrado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Here I am! | Aquí estou! | ¡Aquí estoy! | Aparecer detrás de la cortina | `pal_xesto_here_i_am` | nova | Dibuja el gesto de su acción TPR, «Aparecer detrás de la cortina», con lo que nombra la palabra. |
+| Here it comes! | Aí vai! | ¡Ahí va! | Rodar la pelota hacia el bebé | `pal_xesto_here_it_comes` | nova | Dibuja el gesto de su acción TPR, «Rodar la pelota hacia el bebé», con lo que nombra la palabra. |
+| Here it is! | Aquí está! | ¡Aquí está! | Señalar con alegría algo encontrado | `pal_xesto_here_it_is` | nova | Dibuja el gesto de su acción TPR, «Señalar con alegría algo encontrado», con lo que nombra la palabra. |
 | Here you go | Toma | Toma | Dar el juguete a un amigo | `pal_here_you_go` | composta | Niño dando un libro a su compañero con gesto amable. |
-| Here's Grandad! | Aquí está o avó! | ¡Aquí está el abuelo! | Descubrir la foto del abuelo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Here's the shop | Aquí está a tenda | Aquí está la tienda | Señalar la tienda | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Here's Grandad! | Aquí está o avó! | ¡Aquí está el abuelo! | Descubrir la foto del abuelo | `pal_xesto_here_s_grandad` | nova | Dibuja el gesto de su acción TPR, «Descubrir la foto del abuelo», con lo que nombra la palabra. |
+| Here's the shop | Aquí está a tenda | Aquí está la tienda | Señalar la tienda | `pal_xesto_here_s_the_shop` | nova | Dibuja el gesto de su acción TPR, «Señalar la tienda», con lo que nombra la palabra. |
 | Here's your change | Aquí tes o cambio | Aquí tienes el cambio | Dar una moneda | `pal_here_s_your_change` | nova | Mano entregando monedas doradas de cambio en otra palma. |
 | Here, doggy! | Ven, canciño! | ¡Ven, perrito! | Llamar con el dedo y golpear las rodillas | `pal_here_doggy` | composta | Perrito viniendo contento mientras el niño le llama y golpea las rodillas. |
 | Hero | Protagonista | Protagonista | Poner las manos en la cadera | `pal_hero` | nova | Niño con capa roja y manos en la cadera como protagonista. |
@@ -1582,18 +1582,18 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Higher than the houses | Máis alto que as casas | Más alto que las casas | Levantar la mano por encima | `pal_higher_than_the_houses` | composta | Casas pequeñas a los lados y brazo levantado mucho más alto que los tejados. |
 | Hike | Facer andaina | Hacer senderismo | Caminar levantando las rodillas | `pal_hike` | composta | Bota de montaña subiendo por sendero hacia la cumbre. |
 | Hill | Outeiro | Colina | Señala o coge lo que nombras: colina. | `pal_hill` | nova | Colina verde alta bajo cielo azul con sendero hasta la cima. |
-| Hip, hip, hooray! | Hip, hip, hurra! | ¡Hip, hip, hurra! | Levantar los brazos tres veces | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hip, hip, hooray! | Hip, hip, hurra! | ¡Hip, hip, hurra! | Levantar los brazos tres veces | `pal_xesto_hip_hip_hooray` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos tres veces», con lo que nombra la palabra. |
 | Hippo | Hipopótamo | Hipopótamo | Abrir mucho la boca | `pal_hippo` | banco | Hipopótamo abriendo grande su hocico. |
 | Hips | Cadeiras | Caderas | Mover las caderas de un lado a otro | `pal_hips` | nova | Niño resaltando la cintura y caderas moviéndolas de un lado a otro. |
-| Historic | Histórico | Histórico | Tocar una piedra vieja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Historic | Histórico | Histórico | Tocar una piedra vieja | `pal_xesto_historic` | nova | Dibuja el gesto de su acción TPR, «Tocar una piedra vieja», con lo que nombra la palabra. |
 | History | Historia | Historia | Señalar hacia atrás | `pal_cur_history` | banco | Fluent «Scroll»: enseña «history» o su gesto (currículo 2-6, O-20261217-7). |
-| Ho, ho, ho! | Ho, ho, ho! | ¡Jo, jo, jo! | Dar palmadas en la barriga riendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Hobby | Afección | Afición | Hacer el gesto de una afición | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ho, ho, ho! | Ho, ho, ho! | ¡Jo, jo, jo! | Dar palmadas en la barriga riendo | `pal_xesto_ho_ho_ho` | nova | Dibuja el gesto de su acción TPR, «Dar palmadas en la barriga riendo», con lo que nombra la palabra. |
+| Hobby | Afección | Afición | Hacer el gesto de una afición | `pal_xesto_hobby` | nova | Dibuja el gesto de su acción TPR, «Hacer el gesto de una afición», con lo que nombra la palabra. |
 | Hold hands | Darse a man | Darse la mano | Cogerse de las manos en círculo | `pal_hold_hands` | composta | Dos niños caminando juntos agarrados de la mano. |
 | Hold ice | Suxeitar xeo | Sostener hielo | Temblar sosteniendo algo frío | `pal_hold_ice` | composta | Manos sosteniendo un cubito de hielo helado con copos alrededor. |
 | Hold it and listen with us! | Suxéitao e escoita connosco! | ¡Sujétalo y escucha con nosotros! | — | `pal_hold` | reutilizada | Frase do STEAM do mes representada pola lámina de «hold» (pal_hold). |
-| Hold it | Suxeitar | Sujetar | Poner la fruta en la mano del bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Hold it, please! | Suxéitao, por favor! | ¡Sujétalo, por favor! | Sujetar con las dos manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hold it | Suxeitar | Sujetar | Poner la fruta en la mano del bebé | `pal_xesto_hold_it` | nova | Dibuja el gesto de su acción TPR, «Poner la fruta en la mano del bebé», con lo que nombra la palabra. |
+| Hold it, please! | Suxéitao, por favor! | ¡Sujétalo, por favor! | Sujetar con las dos manos | `pal_xesto_hold_it_please` | nova | Dibuja el gesto de su acción TPR, «Sujetar con las dos manos», con lo que nombra la palabra. |
 | Hold me | Cóllome no colo | Abrázame | Da un abrazo suave al comparar texturas. | `pal_02_hold_me` | nova | Dúas figuras abrazándose para Hold me. |
 | Hold my hand | Dáme a man | Dame la mano | Coger la mano de la persona adulta | `pal_hold_my_hand` | composta | Manos estrechándose juntas para dar la mano. |
 | Hold on | Suxeitarse | Agarrarse | Agarrarse al banco | `pal_hold_on` | nova | Niño agarrado firmemente con ambas manos a la barra de madera. |
@@ -1601,7 +1601,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hold steady | Suxeitar firme | Sujetar firme | Sujetar la torre con las dos manos | `pal_hold_steady` | nova | Dos manos sujetando firme una torre alta de bloques para que no caiga. |
 | Hold this teddy with me! | Suxeita este osiño comigo! | ¡Sujeta este osito conmigo! | — | `pal_teddy` | reutilizada | Frase do STEAM do mes representada pola lámina de «teddy» (pal_teddy). |
 | Hold up high | Levantar alto | Levantar alto | Enseñar el tesoro a todos | `pal_hold_up_high` | nova | Niño levantando en lo alto un tesoro brillante para enseñarlo a todos. |
-| Hold up one finger for first | Levantar un dedo para «primeiro» | Levantar un dedo para «primero» | Levantar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hold up one finger for first | Levantar un dedo para «primeiro» | Levantar un dedo para «primero» | Levantar un dedo | `pal_xesto_hold_up_one_finger_for_first` | nova | Dibuja el gesto de su acción TPR, «Levantar un dedo», con lo que nombra la palabra. |
 | Hold up | Amosar | Mostrar | Levantar la castaña para verla | `pal_hold_up` | nova | Mano levantando una castaña en alto para mostrarla bien. |
 | Hold windmill high with me. | Suxeita o muíño comigo. | Sujeta el molino conmigo. | — | `pal_windmill` | reutilizada | Frase do STEAM do mes representada pola lámina de «windmill» (pal_windmill). |
 | Hold your breath | Aguantar o aire | Aguantar la respiración | Inflar las mejillas | `pal_hold_your_breath` | nova | Cara con los mofletes muy hinchados aguantando el aire dentro. |
@@ -1613,8 +1613,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hollow | Oco | Hueco | Mirar dentro del tubo | `pal_hollow` | nova | Tubo o cilindro hueco por dentro dejando ver el espacio vacío. |
 | Holly | Acivro | Acebo | Señalar las bolas rojas | `pal_holly` | nova | Rama de acebo con hojas verdes dentadas y tres bolitas rojas. |
 | Home | Casa | Casa | Juntar las manos por encima de la cabeza como un tejado | `pal_home` | banco | Casa con tejado y jardín. |
-| Homemade | Caseiro | Casero | Remover una olla | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Honest | Sincero | Sincero | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Homemade | Caseiro | Casero | Remover una olla | `pal_xesto_homemade` | nova | Dibuja el gesto de su acción TPR, «Remover una olla», con lo que nombra la palabra. |
+| Honest | Sincero | Sincero | Poner la mano en el pecho | `pal_xesto_honest` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
 | Honey is sweeter than lemon | O mel é máis doce ca o limón | La miel es más dulce que el limón | Sonreír y luego arrugar la cara | `pal_honey_is_sweeter_than_lemon` | composta | Tarro de miel dulce que hace sonreír frente al limón ácido. |
 | Honey | Mel | Miel | Mostrar el bote de miel y olerlo | `pal_honey` | banco | Tarro de miel dorada. |
 | Honeycomb | Panal | Panal | Hacer hexágonos con las manos | `pal_honeycomb` | nova | Celdas hexagonales doradas de panal con una abejita al lado. |
@@ -1623,7 +1623,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hooded towel | Toalla con carapucha | Toalla con capucha | Poner la capucha de la toalla | `pal_hooded_towel` | nova | Bebé envuelto en toalla azul celeste con capucha de orejitas. |
 | Hoop tunnel | Túnel de aros | Túnel de aros | Pasar por los aros | `pal_hoop_tunnel` | nova | Tres aros de colores alineados en fila formando un túnel para pasar. |
 | Hoop | Aro | Aro | Hacer un aro con los brazos por encima de la cabeza | `pal_hoop` | nova | Aro grande de psicomotricidad de color rojo. |
-| Hooray for us! | Hurra por nós! | ¡Hurra por nosotros! | Levantar los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hooray for us! | Hurra por nós! | ¡Hurra por nosotros! | Levantar los brazos | `pal_xesto_hooray_for_us` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos», con lo que nombra la palabra. |
 | Hoot, hoot! | Hu, hu! | ¡Uh, uh! | Hacer un búho con las manos y decir «uh, uh» | `pal_hoot_hoot` | composta | Búho posado en una rama nocturna haciendo su ulular. |
 | Hop along | Ir a saltiños | Ir a saltitos | Dar saltitos con los dedos | `pal_hop_along` | composta | Rana saltando por arcos sucesivos sobre la hierba. |
 | Hop around | Saltar arredor | Saltar alrededor | Saltar dando una vuelta | `pal_hop_around` | nova | Niño saltando a la pata coja mientras gira alrededor. |
@@ -1631,7 +1631,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hop on one foot | Saltar a pé coxo | Saltar a la pata coja | Saltar en un pie | `pal_hop_on_one_foot` | nova | Niño saltando en equilibrio sobre un solo pie. |
 | Hop to number three, then turn around | Salta ata o tres e dá a volta | Salta hasta el tres y date la vuelta | Saltar y girar | `pal_hop_to_number_three_then_turn_around` | nova | Tres casillas de salto (1, 2, 3 puntos), salto encima y flecha de dar la vuelta. |
 | Hop | Brincar | Brincar | Señala o coge lo que nombras: brincar. | `pal_hop` | composta | Niño saltando en el aire a la pata coja. |
-| Hopeful | Esperanzado | Esperanzado | Mirar hacia arriba sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hopeful | Esperanzado | Esperanzado | Mirar hacia arriba sonriendo | `pal_xesto_hopeful` | nova | Dibuja el gesto de su acción TPR, «Mirar hacia arriba sonriendo», con lo que nombra la palabra. |
 | Hopping | Dando brincos | Dando brincos | Brincar sin parar | `pal_hopping` | nova | Niño dando saltos sucesivos con arcos de bote en el prado. |
 | Hopscotch | Mariola | Rayuela | Saltar a la pata coja en los cuadros | `pal_hopscotch` | nova | Cuadros de rayuela en el suelo con niño saltando encima a la pata coja. |
 | Horn | Bucina | Bocina | Tocar la bocina | `pal_horn` | nova | Bocina con pera roja y trompeta dorada tocada con la mano emitiendo sonido. |
@@ -1642,27 +1642,27 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hot water bottle | Bolsa de auga quente | Bolsa de agua caliente | Poner la bolsa templada en la barriga | `pal_hot_water_bottle` | nova | Bolsa roja de goma acanalada para agua caliente. |
 | Hot | Quente | Caliente | Soplarse los dedos como si quemaran un poco | `pal_hot` | nova | Cuenco caliente soltando ondas rojas de calor junto a la mano. |
 | Hot, hot, hot! | Quente, quente, quente! | ¡Caliente, caliente, caliente! | Abanicar la mano como si quemara | `pal_hot_hot_hot` | nova | Taza muy caliente echando vapor con mano abanicándose. |
-| Hours of sleep | Horas de soño | Horas de sueño | Contar horas con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hours of sleep | Horas de soño | Horas de sueño | Contar horas con los dedos | `pal_xesto_hours_of_sleep` | nova | Dibuja el gesto de su acción TPR, «Contar horas con los dedos», con lo que nombra la palabra. |
 | House | Casa | Casa | Tejado con las manos | `pal_house` | banco | Casa con tejado rojo y puerta. |
 | Hover | Pairar | Cernerse | Quedarse con los brazos abiertos quietos | `pal_hover` | composta | Águila cerniéndose quieta en lo alto con las alas abiertas igual que el niño. |
-| How are you feeling today? | Como te sentes hoxe? | ¿Cómo te sientes hoy? | Señalar el termómetro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How big is baby? | Canto medra o bebé? | ¿Cuánto crece el bebé? | Abrir los brazos muy grandes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How can we help the planet? | Como podemos axudar ao planeta? | ¿Cómo podemos ayudar al planeta? | Abrir las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How do you feel? | Como te sentes? | ¿Cómo te sientes? | Señalar el panel de las emociones | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How does the story begin? | Como comeza a historia? | ¿Cómo empieza la historia? | Levantar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| How are you feeling today? | Como te sentes hoxe? | ¿Cómo te sientes hoy? | Señalar el termómetro | `pal_xesto_how_are_you_feeling_today` | nova | Dibuja el gesto de su acción TPR, «Señalar el termómetro», con lo que nombra la palabra. |
+| How big is baby? | Canto medra o bebé? | ¿Cuánto crece el bebé? | Abrir los brazos muy grandes | `pal_xesto_how_big_is_baby` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos muy grandes», con lo que nombra la palabra. |
+| How can we help the planet? | Como podemos axudar ao planeta? | ¿Cómo podemos ayudar al planeta? | Abrir las manos | `pal_xesto_how_can_we_help_the_planet` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos», con lo que nombra la palabra. |
+| How do you feel? | Como te sentes? | ¿Cómo te sientes? | Señalar el panel de las emociones | `pal_xesto_how_do_you_feel` | nova | Dibuja el gesto de su acción TPR, «Señalar el panel de las emociones», con lo que nombra la palabra. |
+| How does the story begin? | Como comeza a historia? | ¿Cómo empieza la historia? | Levantar un dedo | `pal_xesto_how_does_the_story_begin` | nova | Dibuja el gesto de su acción TPR, «Levantar un dedo», con lo que nombra la palabra. |
 | How fast do we run? | Que rápido corremos? | ¿Qué rápido corremos? | — | `pal_fast` | reutilizada | Frase do STEAM do mes representada pola lámina de «fast» (pal_fast). |
 | How full is the glass? | Que cheo está o vaso? | ¿Qué lleno está el vaso? | — | `pal_full` | reutilizada | Frase do STEAM do mes representada pola lámina de «full» (pal_full). |
-| How high can you jump? | Canto saltas? | ¿Cuánto saltas? | Saltar lo más alto posible | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How long can you stand on one leg? | Canto aguantas nun pé? | ¿Cuánto aguantas a la pata coja? | Contar en un pie | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How many chestnuts? | Cantas castañas? | ¿Cuántas castañas? | Contar con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How many crates did we fill? | Cantas caixas enchemos? | ¿Cuántas cajas llenamos? | Contar con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How many days until the party? | Cantos días faltan para a festa? | ¿Cuántos días faltan para la fiesta? | Contar con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How many legs has it got? | Cantas patas ten? | ¿Cuántas patas tiene? | Contar dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How many petals does it have? | Cantos pétalos ten? | ¿Cuántos pétalos tiene? | Contar con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How much is it? | Canto custa? | ¿Cuánto cuesta? | Señalar la fruta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How old are you? | Cantos anos tes? | ¿Cuántos años tienes? | Enseñar los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How old is this tree? | Cantos anos ten esta árbore? | ¿Cuántos años tiene este árbol? | Contar anillos con el dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| How would you feel if...? | Como te sentirías se...? | ¿Cómo te sentirías si...? | Tocar el pecho preguntando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| How high can you jump? | Canto saltas? | ¿Cuánto saltas? | Saltar lo más alto posible | `pal_xesto_how_high_can_you_jump` | nova | Dibuja el gesto de su acción TPR, «Saltar lo más alto posible», con lo que nombra la palabra. |
+| How long can you stand on one leg? | Canto aguantas nun pé? | ¿Cuánto aguantas a la pata coja? | Contar en un pie | `pal_xesto_how_long_can_you_stand_on_one_leg` | nova | Dibuja el gesto de su acción TPR, «Contar en un pie», con lo que nombra la palabra. |
+| How many chestnuts? | Cantas castañas? | ¿Cuántas castañas? | Contar con los dedos | `pal_xesto_how_many_chestnuts` | nova | Dibuja el gesto de su acción TPR, «Contar con los dedos», con lo que nombra la palabra. |
+| How many crates did we fill? | Cantas caixas enchemos? | ¿Cuántas cajas llenamos? | Contar con los dedos | `pal_xesto_how_many_crates_did_we_fill` | nova | Dibuja el gesto de su acción TPR, «Contar con los dedos», con lo que nombra la palabra. |
+| How many days until the party? | Cantos días faltan para a festa? | ¿Cuántos días faltan para la fiesta? | Contar con los dedos | `pal_xesto_how_many_days_until_the_party` | nova | Dibuja el gesto de su acción TPR, «Contar con los dedos», con lo que nombra la palabra. |
+| How many legs has it got? | Cantas patas ten? | ¿Cuántas patas tiene? | Contar dedos | `pal_xesto_how_many_legs_has_it_got` | nova | Dibuja el gesto de su acción TPR, «Contar dedos», con lo que nombra la palabra. |
+| How many petals does it have? | Cantos pétalos ten? | ¿Cuántos pétalos tiene? | Contar con los dedos | `pal_xesto_how_many_petals_does_it_have` | nova | Dibuja el gesto de su acción TPR, «Contar con los dedos», con lo que nombra la palabra. |
+| How much is it? | Canto custa? | ¿Cuánto cuesta? | Señalar la fruta | `pal_xesto_how_much_is_it` | nova | Dibuja el gesto de su acción TPR, «Señalar la fruta», con lo que nombra la palabra. |
+| How old are you? | Cantos anos tes? | ¿Cuántos años tienes? | Enseñar los dedos | `pal_xesto_how_old_are_you` | nova | Dibuja el gesto de su acción TPR, «Enseñar los dedos», con lo que nombra la palabra. |
+| How old is this tree? | Cantos anos ten esta árbore? | ¿Cuántos años tiene este árbol? | Contar anillos con el dedo | `pal_xesto_how_old_is_this_tree` | nova | Dibuja el gesto de su acción TPR, «Contar anillos con el dedo», con lo que nombra la palabra. |
+| How would you feel if...? | Como te sentirías se...? | ¿Cómo te sentirías si...? | Tocar el pecho preguntando | `pal_xesto_how_would_you_feel_if` | nova | Dibuja el gesto de su acción TPR, «Tocar el pecho preguntando», con lo que nombra la palabra. |
 | Howl | Ouvear | Aullar | Levantar la cabeza y hacer «auuu» muy suave | `pal_howl` | nova | Lobo sentado mirando arriba a la luna aullando. |
 | Huddle together | Xuntarse para quentarse | Juntarse para calentarse | Apretarse todos juntos | `pal_huddle_together` | nova | Tres niños muy juntos acurrucándose para darse calor en el frío. |
 | Huddle | Xuntarse | Acurrucarse juntos | Juntarse todos bajo una manta | `pal_huddle` | composta | Dos niños muy juntitos acurrucados bajo la misma manta cálida. |
@@ -1678,17 +1678,17 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Hum a tune | Cantaruxar | Tararear | Tararear con los labios cerrados | `pal_hum_a_tune` | composta | Niño tarareando una melodía con notas musicales en el aire. |
 | Hum along | Cantaruxar xuntos | Tararear juntos | Tararear con la boca cerrada | `pal_hum_along` | nova | Rostro sonriente con los labios cerrados tarareando notas musicales. |
 | Hum | Trautear | Tararear | Tararear con los labios cerrados: mmm | `pal_hum` | nova | Niño con labios cerrados tarareando notas musicales. |
-| Humid | Húmido | Húmedo | Abanicarse | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Humid | Húmido | Húmedo | Abanicarse | `pal_xesto_humid` | nova | Dibuja el gesto de su acción TPR, «Abanicarse», con lo que nombra la palabra. |
 | Hundred | Cen | Cien | Abrir las manos diez veces | `pal_cur_hundred` | banco | Fluent «Hundred points»: enseña «hundred» o su gesto (currículo 2-6, O-20261217-7). |
 | hungry | con fame | con hambre | — | `pal_hungry` | composta | Niño con mano en la barriga pensando en comida. |
 | Hurry | Apurarse | Darse prisa | Caminar rápido en el sitio con la cabeza tapada | `pal_hurry` | nova | Niño tapándose la cabeza y caminando rápido bajo la lluvia. |
 | Hush | Silencio | Silencio | Poner el dedo en los labios | `pal_hush` | nova | Dedo en los labios pidiendo silencio y calma suave. |
 | Hush, little baby | Shh, bebé | Shh, bebé | Mecer y cantar bajito | `pal_hush_little_baby` | nova | Bebé acunado tranquilo con dedo en los labios y nana suave. |
-| Hushed | Silencioso | Silencioso | Hablar muy bajito | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hushed | Silencioso | Silencioso | Hablar muy bajito | `pal_xesto_hushed` | nova | Dibuja el gesto de su acción TPR, «Hablar muy bajito», con lo que nombra la palabra. |
 | Hydrated | Ben hidratado | Bien hidratado | Beber y sonreír | `pal_hydrated` | composta | Niño o niña sonriente y fresca hidratándose con un vaso de agua limpia. |
-| Hypothesis | Hipótese | Hipótesis | Tocar la cabeza y decir «creo que» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Hypothesis | Hipótese | Hipótesis | Tocar la cabeza y decir «creo que» | `pal_xesto_hypothesis` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza y decir «creo que»», con lo que nombra la palabra. |
 | I am wet! | Estou mollado! | ¡Estoy mojado! | — | `pal_i_am_wet` | composta | Niño empapado con gotas cayendo alrededor: ¡estoy mojado! |
-| I can do it! | Podo eu! | ¡Puedo yo! | Levantar los brazos orgulloso | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| I can do it! | Podo eu! | ¡Puedo yo! | Levantar los brazos orgulloso | `pal_xesto_i_can_do_it` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos orgulloso», con lo que nombra la palabra. |
 | I choose the blue sock. | Escollo o calcetín azul. | Elijo el calcetín azul. | — | `pal_blue` | reutilizada | Frase do STEAM do mes representada pola lámina de «blue» (pal_blue). |
 | I feel better after a hug | Síntome mellor despois dunha aperta | Me siento mejor después de un abrazo | Abrazarse | `pal_i_feel_better_after_a_hug` | composta | Niño sonriendo aliviado y feliz después de darse un abrazo. |
 | I feel happy because we play | Estou contento porque xogamos | Estoy contento porque jugamos | Sonreír y dar palmas | `pal_i_feel_happy_because_we_play` | composta | Dos niños felices jugando juntos a la pelota y dando palmas. |
@@ -1698,17 +1698,17 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | I like bread. | Gústame o pan. | Me gusta el pan. | — | `pal_i_like_bread` | composta | Pan tierno junto a un corazón rojo: me gusta el pan. |
 | I like mango | Gústame o mango | Me gusta el mango | Tocar la barriga contentos | `pal_i_like_mango` | nova | Mango dorado brillante junto a niño feliz tocándose la barriga con agrado. |
 | I love you | Quérote | Te quiero | Hacer un corazón con las manos | `pal_i_love_you` | composta | Gesto de corazón con las manos y corazón rojo latiendo de cariño. |
-| I see it differently | Eu véxoo doutro xeito | Yo lo veo de otra manera | Girar la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| I think it will sink | Creo que se afundirá | Creo que se hundirá | Bajar la mano pensando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| I think so because | Penso iso porque | Pienso eso porque | Tocar la cabeza y explicar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| I want to be a baker | Quero ser panadeiro | Quiero ser panadero | Amasar pan | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| I see it differently | Eu véxoo doutro xeito | Yo lo veo de otra manera | Girar la mano | `pal_xesto_i_see_it_differently` | nova | Dibuja el gesto de su acción TPR, «Girar la mano», con lo que nombra la palabra. |
+| I think it will sink | Creo que se afundirá | Creo que se hundirá | Bajar la mano pensando | `pal_xesto_i_think_it_will_sink` | nova | Dibuja el gesto de su acción TPR, «Bajar la mano pensando», con lo que nombra la palabra. |
+| I think so because | Penso iso porque | Pienso eso porque | Tocar la cabeza y explicar | `pal_xesto_i_think_so_because` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza y explicar», con lo que nombra la palabra. |
+| I want to be a baker | Quero ser panadeiro | Quiero ser panadero | Amasar pan | `pal_xesto_i_want_to_be_a_baker` | nova | Dibuja el gesto de su acción TPR, «Amasar pan», con lo que nombra la palabra. |
 | I'm a lion! | Son un león! | ¡Soy un león! | Rugir y sacudir la melena | `pal_i_m_a_lion` | composta | Niño imitando al león con zarpas arriba junto a un león. |
 | I'm a tiger! | Son un tigre! | ¡Soy un tigre! | Poner las garras y reír | `pal_i_m_a_tiger` | composta | Tigre rayado y niño o niña imitando sus zarpas con alegría. |
-| I'm five and a half! | Teño cinco anos e medio! | ¡Tengo cinco años y medio! | Enseñar cinco dedos y medio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| I'm five and a half! | Teño cinco anos e medio! | ¡Tengo cinco años y medio! | Enseñar cinco dedos y medio | `pal_xesto_i_m_five_and_a_half` | nova | Dibuja el gesto de su acción TPR, «Enseñar cinco dedos y medio», con lo que nombra la palabra. |
 | I'm hungry | Teño fame | Tengo hambre | Tocarse la barriga y abrir la boca | `pal_i_m_hungry` | nova | Niño tocándose la barriga pensando en comida en un globo sobre la cabeza. |
-| I'm ready for Primary! | Estou listo para Primaria! | ¡Estoy listo para Primaria! | Levantar los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| I'm sorry | Síntoo | Lo siento | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| I'm taller now than in September | Agora son máis alto ca en setembro | Ahora soy más alto que en septiembre | Medir con la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| I'm ready for Primary! | Estou listo para Primaria! | ¡Estoy listo para Primaria! | Levantar los brazos | `pal_xesto_i_m_ready_for_primary` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos», con lo que nombra la palabra. |
+| I'm sorry | Síntoo | Lo siento | Poner la mano en el pecho | `pal_xesto_i_m_sorry` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
+| I'm taller now than in September | Agora son máis alto ca en setembro | Ahora soy más alto que en septiembre | Medir con la mano | `pal_xesto_i_m_taller_now_than_in_september` | nova | Dibuja el gesto de su acción TPR, «Medir con la mano», con lo que nombra la palabra. |
 | I'm taller than you! | Son máis alto ca ti! | ¡Soy más alto que tú! | Ponerse de puntillas riendo | `pal_i_m_taller_than_you` | nova | Niño estirado más alto que su compañero con línea comparativa de altura. |
 | Ice cream | Xeado | Helado | Sujetar un cucurucho imaginario con cuidado | `pal_ice_cream` | banco | Helado en cucurucho. |
 | Ice cube | Cubo de xeo | Cubito de hielo | Sostener un cubito de hielo imaginario | `pal_ice_cube` | composta | Cubito cuadrado de hielo frío sostenido sobre las manos. |
@@ -1721,23 +1721,23 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Icy | Xeado | Helado | Temblar como en el hielo | `pal_icy` | nova | Carámbanos afilados de hielo helado colgando sobre placa helada. |
 | Idea | Idea | Idea | Tocar la cabeza y abrir la mano | `pal_idea` | nova | Bombilla encendida brillante sobre la cabeza del niño cuando tiene una idea. |
 | Identical | Idéntico | Idéntico | Juntar las palmas | `pal_identical` | nova | Dos formas exactamente iguales y simétricas una frente a la otra. |
-| Identify | Identificar | Identificar | Nombrar algo tocándolo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| If I take one away, there are four | Se quito un, quedan catro | Si quito uno, quedan cuatro | Bajar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| If I touch you, you're it | Se te toco, pillas ti | Si te toco, pillas tú | Tocar y cambiar el papel | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| If it doesn't work, we try again | Se non funciona, volvemos probar | Si no funciona, volvemos a probar | Hacer y repetir | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Identify | Identificar | Identificar | Nombrar algo tocándolo | `pal_xesto_identify` | nova | Dibuja el gesto de su acción TPR, «Nombrar algo tocándolo», con lo que nombra la palabra. |
+| If I take one away, there are four | Se quito un, quedan catro | Si quito uno, quedan cuatro | Bajar un dedo | `pal_xesto_if_i_take_one_away_there_are_four` | nova | Dibuja el gesto de su acción TPR, «Bajar un dedo», con lo que nombra la palabra. |
+| If I touch you, you're it | Se te toco, pillas ti | Si te toco, pillas tú | Tocar y cambiar el papel | `pal_xesto_if_i_touch_you_you_re_it` | nova | Dibuja el gesto de su acción TPR, «Tocar y cambiar el papel», con lo que nombra la palabra. |
+| If it doesn't work, we try again | Se non funciona, volvemos probar | Si no funciona, volvemos a probar | Hacer y repetir | `pal_xesto_if_it_doesn_t_work_we_try_again` | nova | Dibuja el gesto de su acción TPR, «Hacer y repetir», con lo que nombra la palabra. |
 | If it's hot, we play with water | Se vai calor, xogamos con auga | Si hace calor, jugamos con agua | Abanicarse y salpicar | `pal_hot_play_with_water` | composta | Sol caluroso y juego refrescante con agua. |
 | If it's sunny, we go to the beach; if it rains, we read | Se vai sol, imos á praia; se chove, lemos | Si hace sol, vamos a la playa; si llueve, leemos | Abrir las manos y luego abrir un libro | `pal_if_it_s_sunny_we_go_to_the_beach_if_it_rains_we_` | nova | Viñeta partida: playa con sol a la izquierda y nube de lluvia con libro abierto a la derecha. |
 | If we pick up plastic, fish are safer | Se recollemos o plástico, os peixes están máis seguros | Si recogemos el plástico, los peces están más seguros | Recoger y nadar | `pal_if_we_pick_up_plastic_fish_are_safer` | composta | Recogiendo botella de plástico del mar para que naden seguros los peces. |
-| If you are the king, walk slowly | Se es o rei, camiña amodo | Si eres el rey, camina despacio | Caminar despacio y erguido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| If you fold it, both halves match | Se o dobras, as dúas metades coinciden | Si lo doblas, las dos mitades coinciden | Doblar y juntar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| If you roll a six, go again | Se sae un seis, volves tirar | Si sale un seis, vuelves a tirar | Tirar un dado imaginario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| If you want to talk, raise your hand | Se queres falar, levanta a man | Si quieres hablar, levanta la mano | Levantar la mano antes de hablar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| If you are the king, walk slowly | Se es o rei, camiña amodo | Si eres el rey, camina despacio | Caminar despacio y erguido | `pal_xesto_if_you_are_the_king_walk_slowly` | nova | Dibuja el gesto de su acción TPR, «Caminar despacio y erguido», con lo que nombra la palabra. |
+| If you fold it, both halves match | Se o dobras, as dúas metades coinciden | Si lo doblas, las dos mitades coinciden | Doblar y juntar las manos | `pal_xesto_if_you_fold_it_both_halves_match` | nova | Dibuja el gesto de su acción TPR, «Doblar y juntar las manos», con lo que nombra la palabra. |
+| If you roll a six, go again | Se sae un seis, volves tirar | Si sale un seis, vuelves a tirar | Tirar un dado imaginario | `pal_xesto_if_you_roll_a_six_go_again` | nova | Dibuja el gesto de su acción TPR, «Tirar un dado imaginario», con lo que nombra la palabra. |
+| If you want to talk, raise your hand | Se queres falar, levanta a man | Si quieres hablar, levanta la mano | Levantar la mano antes de hablar | `pal_xesto_if_you_want_to_talk_raise_your_hand` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano antes de hablar», con lo que nombra la palabra. |
 | Igloo | Iglú | Iglú | Hacer una cúpula con los brazos | `pal_igloo` | nova | Iglú blanco construido con bloques de nieve sobre suelo helado. |
 | Illustrate | Ilustrar | Ilustrar | Dibujar en el aire | `pal_illustrate` | composta | Libro abierto ilustrado con dibujos junto a una paleta de colores. |
-| Imaginary | Imaxinario | Imaginario | Mover los dedos mágicos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Imagine long ago | Imaxinar hai moito | Imaginar hace mucho | Cerrar los ojos y pensar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Imaginary | Imaxinario | Imaginario | Mover los dedos mágicos | `pal_xesto_imaginary` | nova | Dibuja el gesto de su acción TPR, «Mover los dedos mágicos», con lo que nombra la palabra. |
+| Imagine long ago | Imaxinar hai moito | Imaginar hace mucho | Cerrar los ojos y pensar | `pal_xesto_imagine_long_ago` | nova | Dibuja el gesto de su acción TPR, «Cerrar los ojos y pensar», con lo que nombra la palabra. |
 | Imagine the old ships | Imaxina os barcos antigos | Imagina los barcos antiguos | Cerrar los ojos | `pal_imagine_the_old_ships` | composta | Niño imaginando en su nube de pensamiento un barco antiguo de vela. |
-| Imagine | Imaxinar | Imaginar | Cerrar los ojos y sonreír pensando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Imagine | Imaxinar | Imaginar | Cerrar los ojos y sonreír pensando | `pal_xesto_imagine` | nova | Dibuja el gesto de su acción TPR, «Cerrar los ojos y sonreír pensando», con lo que nombra la palabra. |
 | Important | Importante | Importante | Dedo índice en alto | `pal_cur_important` | banco | Fluent «Double exclamation mark»: enseña «important» o su gesto (currículo 2-6, O-20261217-7). |
 | In and out | Dentro e fóra | Dentro y fuera | Meter y sacar el juguete de la caja | `pal_in_and_out` | nova | Pelota entrando y saliendo de una caja abierta con doble flecha. |
 | In autumn we mix warm colours. | No outono mesturamos cores cálidas. | En otoño mezclamos colores cálidos. | — | `pal_autumn` | reutilizada | Frase do STEAM do mes representada pola lámina de «autumn» (pal_autumn). |
@@ -1749,7 +1749,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | In the bath | No baño | En el baño | Meter un pie y luego el otro en una bañera imaginaria | `pal_in_the_bath` | composta | Bañera blanca llena de espuma donde se entra levantando un pie. |
 | In the morning, shadows will stretch. | Pola mañá a sombra estirarase. | Por la mañana se estirará. | — | `pal_morning` | reutilizada | A mesma frase que «in morning, shadow will stretch», corrixida en inglés (O-20261126-5). |
 | In the nest | No niño | En el nido | Hacer un nido con las manos | `pal_in_the_nest` | nova | Tres huevos azules reposando dentro de un nido de ramitas. |
-| In the past, people travelled by boat | Antes, a xente viaxaba en barco | Antes, la gente viajaba en barco | Remar sentados | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| In the past, people travelled by boat | Antes, a xente viaxaba en barco | Antes, la gente viajaba en barco | Remar sentados | `pal_xesto_in_the_past_people_travelled_by_boat` | nova | Dibuja el gesto de su acción TPR, «Remar sentados», con lo que nombra la palabra. |
 | In the pot | Na pota | En la olla | Echar dentro de la olla imaginaria lo que cogimos | `pal_in_the_pot` | nova | Ingredientes cayendo dentro de una olla de cocina. |
 | In the puddle | Na poza | En el charco | Saltar y quedarse dentro | `pal_in_the_puddle` | nova | Niño con las botas justo dentro de un charco azul salpicando agua. |
 | In the sand | Na area | En la arena | Sentarse y dibujar círculos en la arena imaginaria | `pal_in_the_sand` | composta | Niño sentado en la arena dibujando espirales con el dedo. |
@@ -1757,42 +1757,42 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | In the snow | Na neve | En la nieve | Caminar levantando mucho los pies como en la nieve | `pal_in_the_snow` | composta | Niño caminando por la nieve levantando bien los pies. |
 | In the tree | Na árbore | En el árbol | Señalar el árbol | `pal_in_the_tree` | nova | Nido y pajarito posados en lo alto de la copa del árbol señalados. |
 | In, out, in | Dentro, fóra, dentro | Dentro, fuera, dentro | Mete la pieza en la cesta, sácala y vuelve a meterla. | `pal_02_in_out_in` | nova | Pelota dentro, fóra e dentro da caixa en serie para In, out, in. |
-| Include someone | Incluír a alguén | Incluir a alguien | Abrir el círculo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Inclusive | Que inclúe a todos | Que incluye a todos | Abrir el círculo a otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Independent learner | Aprendiz autónomo | Aprendiz autónomo | Abrir un libro solo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Independent | Autónomo | Autónomo | Hacer el gesto de «puedo yo» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Include someone | Incluír a alguén | Incluir a alguien | Abrir el círculo | `pal_xesto_include_someone` | nova | Dibuja el gesto de su acción TPR, «Abrir el círculo», con lo que nombra la palabra. |
+| Inclusive | Que inclúe a todos | Que incluye a todos | Abrir el círculo a otro | `pal_xesto_inclusive` | nova | Dibuja el gesto de su acción TPR, «Abrir el círculo a otro», con lo que nombra la palabra. |
+| Independent learner | Aprendiz autónomo | Aprendiz autónomo | Abrir un libro solo | `pal_xesto_independent_learner` | nova | Dibuja el gesto de su acción TPR, «Abrir un libro solo», con lo que nombra la palabra. |
+| Independent | Autónomo | Autónomo | Hacer el gesto de «puedo yo» | `pal_xesto_independent` | nova | Dibuja el gesto de su acción TPR, «Hacer el gesto de «puedo yo»», con lo que nombra la palabra. |
 | Insect | Insecto | Insecto | Antenas con los dedos | `pal_cur_insect` | banco | Fluent «Lady beetle»: enseña «insect» o su gesto (currículo 2-6, O-20261217-7). |
 | Inside is warm | Dentro vai quentiño | Dentro hace calorcito | Abrazarse dentro de casa | `pal_inside_is_warm` | composta | Casita protegida por dentro donde hace calorcito al abrazarse. |
 | Inside out | Do revés | Del revés | Dar la vuelta a una prenda imaginaria | `pal_inside_out` | composta | Camiseta girada mostrando etiqueta y costuras del revés. |
 | Inside the hoop | Dentro do aro | Dentro del aro | Meterse dentro de un aro imaginario en el suelo | `pal_inside_the_hoop` | nova | Niño de pie justo dentro de un aro rojo posado en el suelo. |
 | Inside | Dentro | Dentro | Entrar por una puerta | `pal_inside` | composta | Pelota roja metida dentro de la cesta abierta. |
-| Intelligent | Intelixente | Inteligente | Tocar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Invent | Inventar | Inventar | Tocar la cabeza y abrir la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Intelligent | Intelixente | Inteligente | Tocar la cabeza | `pal_xesto_intelligent` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza», con lo que nombra la palabra. |
+| Invent | Inventar | Inventar | Tocar la cabeza y abrir la mano | `pal_xesto_invent` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza y abrir la mano», con lo que nombra la palabra. |
 | Invite | Convidar | Invitar | Llamar a un amigo con la mano | `pal_invite` | composta | Niño abriendo la mano con gesto amable para invitar a acercarse. |
-| Is ice hot or cold? | O xeo é quente ou frío? | ¿El hielo es caliente o frío? | Temblar respondiendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Is ice hot or cold? | O xeo é quente ou frío? | ¿El hielo es caliente o frío? | Temblar respondiendo | `pal_xesto_is_ice_hot_or_cold` | nova | Dibuja el gesto de su acción TPR, «Temblar respondiendo», con lo que nombra la palabra. |
 | Is it heavy now? | Pesa moito agora? | ¿Pesa mucho ahora? | — | `pal_heavy` | reutilizada | Frase do STEAM do mes representada pola lámina de «heavy» (pal_heavy). |
-| Is it sweet or sour? | É doce ou acedo? | ¿Es dulce o ácido? | Sonreír o arrugar la cara | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Is it the same on both sides? | É igual nos dous lados? | ¿Es igual en los dos lados? | Comparar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Is it warm? | Está quentiño? | ¿Está calentito? | Tocar la taza con cuidado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Is it sweet or sour? | É doce ou acedo? | ¿Es dulce o ácido? | Sonreír o arrugar la cara | `pal_xesto_is_it_sweet_or_sour` | nova | Dibuja el gesto de su acción TPR, «Sonreír o arrugar la cara», con lo que nombra la palabra. |
+| Is it the same on both sides? | É igual nos dous lados? | ¿Es igual en los dos lados? | Comparar las manos | `pal_xesto_is_it_the_same_on_both_sides` | nova | Dibuja el gesto de su acción TPR, «Comparar las manos», con lo que nombra la palabra. |
+| Is it warm? | Está quentiño? | ¿Está calentito? | Tocar la taza con cuidado | `pal_xesto_is_it_warm` | nova | Dibuja el gesto de su acción TPR, «Tocar la taza con cuidado», con lo que nombra la palabra. |
 | Is the shadow short now? | É curta agora a sombra? | ¿Es corta ahora la sombra? | — | `pal_shadow` | reutilizada | Frase do STEAM do mes representada pola lámina de «shadow» (pal_shadow). |
 | Is the stone wet? | Está mollada a pedra? | ¿Está mojada la piedra? | — | `vigo_nat_118` | reutilizada | Frase do STEAM do mes representada pola lámina de «stone» (vigo_nat_118). |
 | Island | Illa | Isla | Sentarse en el centro y abrazarse las rodillas como una isla | `pal_island` | banco | Isla rodeada de mar. |
 | Islands in the sea | Illas no mar | Islas en el mar | Hacer montes con las manos | `pal_islands_in_the_sea` | nova | Varias islas verdes pequeñas repartidas por el mar azul. |
-| It fell down because it was too high | Caeu porque era moi alta | Se cayó porque era muy alta | Dejar caer la torre y explicar con las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| It floats because it's light | Flota porque é lixeiro | Flota porque es ligero | Subir las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| It goes here | Vai aquí | Va aquí | Dejar el juguete en su sitio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| It fell down because it was too high | Caeu porque era moi alta | Se cayó porque era muy alta | Dejar caer la torre y explicar con las manos | `pal_xesto_it_fell_down_because_it_was_too_high` | nova | Dibuja el gesto de su acción TPR, «Dejar caer la torre y explicar con las manos», con lo que nombra la palabra. |
+| It floats because it's light | Flota porque é lixeiro | Flota porque es ligero | Subir las manos | `pal_xesto_it_floats_because_it_s_light` | nova | Dibuja el gesto de su acción TPR, «Subir las manos», con lo que nombra la palabra. |
+| It goes here | Vai aquí | Va aquí | Dejar el juguete en su sitio | `pal_xesto_it_goes_here` | nova | Dibuja el gesto de su acción TPR, «Dejar el juguete en su sitio», con lo que nombra la palabra. |
 | It is dark, so use torch! | Está escuro, así que usa lanterna! | ¡Está oscuro, así que usa linterna! | — | `pal_dark` | reutilizada | Frase do STEAM do mes representada pola lámina de «dark» (pal_dark). |
 | It is water. | É auga. | Es agua. | — | `auga` | reutilizada | Vaso con agua clara. |
-| It melts because it's warm | Derrétese porque vai calor | Se derrite porque hace calor | Bajar el cuerpo despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| It melts because it's warm | Derrétese porque vai calor | Se derrite porque hace calor | Bajar el cuerpo despacio | `pal_xesto_it_melts_because_it_s_warm` | nova | Dibuja el gesto de su acción TPR, «Bajar el cuerpo despacio», con lo que nombra la palabra. |
 | It smells good! | Que ben cheira! | ¡Qué bien huele! | Oler el aire con cara de gusto | `pal_it_smells_good` | composta | Niño oliendo encantado el buen olor que llega de una flor. |
-| It's a deal! | Trato feito! | ¡Trato hecho! | Darse la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| It's a draw! | Empate! | ¡Empate! | Juntar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| It's a deal! | Trato feito! | ¡Trato hecho! | Darse la mano | `pal_xesto_it_s_a_deal` | nova | Dibuja el gesto de su acción TPR, «Darse la mano», con lo que nombra la palabra. |
+| It's a draw! | Empate! | ¡Empate! | Juntar las manos | `pal_xesto_it_s_a_draw` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos», con lo que nombra la palabra. |
 | It's a star! | É unha estrela! | ¡Es una estrella! | Abrirse como una estrella | `pal_it_s_a_star` | nova | Niño abriendo brazos y piernas en forma de gran estrella dorada. |
 | It's going to hide the hat! | Vai tapar o gorro! | ¡Va a tapar el gorro! | — | `pal_hide` | reutilizada | A mesma frase que «it is going to hide hat», corrixida en inglés (O-20261126-5). |
 | It's hot! | Que calor! | ¡Qué calor! | Abanicarse con la mano y soplar | `pal_it_s_hot` | composta | Sol intenso dando mucho calor mientras la mano abanica la cara. |
 | It's pouring! | Chove moito! | ¡Llueve mucho! | Bajar los brazos rápido | `pal_it_s_pouring` | nova | Nube oscura descargando lluvia torrencial sobre un charco. |
 | It's raining | Chove | Llueve | Mover los dedos de arriba abajo | `pal_it_s_raining` | nova | Nube oscura dejando caer lluvia abundante sobre un charco en el suelo. |
-| It's you! | Es ti! | ¡Eres tú! | Tocar el pecho del bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| It's you! | Es ti! | ¡Eres tú! | Tocar el pecho del bebé | `pal_xesto_it_s_you` | nova | Dibuja el gesto de su acción TPR, «Tocar el pecho del bebé», con lo que nombra la palabra. |
 | It's your turn to direct | Tócache dirixir | Te toca dirigir | Pasar la claqueta | `pal_it_s_your_turn_to_direct` | composta | Flecha señalando al niño al que le toca dirigir. |
 | Jack-in-the-box | Caixa de sorpresas | Caja sorpresa | Abrir la caja y decir «¡oh!» | `pal_jack_in_the_box` | nova | Caja sorpresa abierta con muelle y muñeco saltando de golpe. |
 | Jacket | Chaqueta | Chaqueta | Ponerse la chaqueta | `pal_jacket` | nova | Chaqueta azul con cuello amarillo, cremallera central y dos bolsillos. |
@@ -1807,8 +1807,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Joint | Articulación | Articulación | Doblar el codo | `pal_joint` | nova | Brazo doblado rodeando con un círculo la articulación del codo. |
 | Joke | Chiste | Chiste | Reír tapándose la boca | `pal_cur_joke` | banco | Fluent «Face with tears of joy»: enseña «joke» o su gesto (currículo 2-6, O-20261217-7). |
 | Jolly | Divertido | Alegre | Reír mucho con el bebé | `pal_jolly` | composta | Niño muy alegre saltando y riendo al ritmo de la música. |
-| Joyful | Ledo | Gozoso | Levantar los brazos contentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Joyous | Alegre | Gozoso | Saltar contentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Joyful | Ledo | Gozoso | Levantar los brazos contentos | `pal_xesto_joyful` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos contentos», con lo que nombra la palabra. |
+| Joyous | Alegre | Gozoso | Saltar contentos | `pal_xesto_joyous` | nova | Dibuja el gesto de su acción TPR, «Saltar contentos», con lo que nombra la palabra. |
 | Jug | Xerra | Jarra | Llenar la jarra y vaciarla | `pal_jug` | nova | Jarra azul transparente con asa y pico para verter agua. |
 | Juice box | Zume en brik | Zumo en brik | Sujetar el brik con cuidado | `pal_juice_box` | banco | Brik de zumo de fruta con pajita. |
 | Juice in a cup | Zume no vaso | Zumo en el vaso | Verter zumo en el vaso | `pal_juice_in_a_cup` | composta | Zumo naranja servido en un vaso listo para beber. |
@@ -1828,16 +1828,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Jumping | Saltando | Saltando | Dar saltitos rápidos | `pal_jumping` | nova | Niño dando saltitos en el aire sobre el prado con flecha ascendente. |
 | Jungle | Selva | Selva | Apartar hojas con las manos | `pal_jungle` | composta | Selva tropical frondosa con palmera y tigre. |
 | Kangaroo | Canguro | Canguro | Saltar con los pies juntos | `pal_kangaroo` | banco | Canguro saltando con bolsa. |
-| Keep a promise | Cumprir unha promesa | Cumplir una promesa | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Keep in touch | Seguir en contacto | Seguir en contacto | Hacer un teléfono con la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Keep score | Levar os puntos | Llevar los puntos | Contar puntos con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Keep a promise | Cumprir unha promesa | Cumplir una promesa | Poner la mano en el pecho | `pal_xesto_keep_a_promise` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
+| Keep in touch | Seguir en contacto | Seguir en contacto | Hacer un teléfono con la mano | `pal_xesto_keep_in_touch` | nova | Dibuja el gesto de su acción TPR, «Hacer un teléfono con la mano», con lo que nombra la palabra. |
+| Keep score | Levar os puntos | Llevar los puntos | Contar puntos con los dedos | `pal_xesto_keep_score` | nova | Dibuja el gesto de su acción TPR, «Contar puntos con los dedos», con lo que nombra la palabra. |
 | Keep the beat | Levar o ritmo | Llevar el ritmo | Golpear las piernas al ritmo | `pal_keep_the_beat` | composta | Metrónomo y niño golpeando sus piernas al ritmo constante. |
 | Keep to the path | Seguir o camiño | Seguir el camino | Caminar por la línea | `pal_keep_to_the_path` | nova | Niño caminando con orden justo por encima de la línea del sendero. |
 | Keep warm together | Quentarse xuntos | Calentarse juntos | Apretarse todos | `pal_keep_warm_together` | nova | Dos niños juntos abrigados bajo una misma manta roja cálida. |
 | Keep warm | Manter quente | Mantener caliente | Tapar el huevo con las manos | `pal_keep_warm` | composta | Bufanda abrigada y bebida humeante para mantenerse calentito. |
 | Keep your distance | Garda distancia | Guarda distancia | Estirar el brazo | `pal_keep_your_distance` | nova | Dos niños separados con flechas bidireccionales marcando distancia. |
 | Keep | Gardar | Guardar | Guardar el recuerdo en la caja | `pal_keep` | nova | Osito de juguete guardándose dentro de una caja de madera. |
-| Keepsake | Recordo | Recuerdo | Enseñar un recuerdo pequeño | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Keepsake | Recordo | Recuerdo | Enseñar un recuerdo pequeño | `pal_xesto_keepsake` | nova | Dibuja el gesto de su acción TPR, «Enseñar un recuerdo pequeño», con lo que nombra la palabra. |
 | Kelp | Laminaria | Laminaria | Moverse ondulando como un alga | `pal_kelp` | nova | Algas laminarias verdes largas ondulando desde el fondo marino. |
 | Kennel | Caseta | Caseta | Hacer un tejado con las manos | `pal_kennel` | nova | Caseta de madera con tejado rojo y puerta arqueada. |
 | Key | Chave | Llave | Meter una llave imaginaria en la cerradura y girarla | `pal_key` | banco | Llave dorada antigua. |
@@ -1846,14 +1846,14 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Kick legs | Patexar | Patalear | Mover las piernas del bebé como en bici | `pal_kick_legs` | nova | Bebé tumbado boca arriba pataleando las piernas en bicicleta. |
 | Kick water | Patexar na auga | Patalear en el agua | Mover las piernas en el agua | `pal_kick_water` | nova | Niño pataleando alegremente dentro del agua salpicando gotitas. |
 | Kick | Dar unha patada | Dar una patada | Dar una patada suave a una pelota imaginaria | `pal_kick` | nova | Niño dando una patada a una pelota en el prado. |
-| Kilo | Quilo | Kilo | Pesar con la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Kind words make people smile | As palabras amables fan sorrir | Las palabras amables hacen sonreír | Sonreír y señalar la boca | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Kind words | Palabras amables | Palabras amables | Sonreír y hablar suave | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Kilo | Quilo | Kilo | Pesar con la mano | `pal_xesto_kilo` | nova | Dibuja el gesto de su acción TPR, «Pesar con la mano», con lo que nombra la palabra. |
+| Kind words make people smile | As palabras amables fan sorrir | Las palabras amables hacen sonreír | Sonreír y señalar la boca | `pal_xesto_kind_words_make_people_smile` | nova | Dibuja el gesto de su acción TPR, «Sonreír y señalar la boca», con lo que nombra la palabra. |
+| Kind words | Palabras amables | Palabras amables | Sonreír y hablar suave | `pal_xesto_kind_words` | nova | Dibuja el gesto de su acción TPR, «Sonreír y hablar suave», con lo que nombra la palabra. |
 | Kind | Amable | Amable | Ofrecer algo con una sonrisa | `pal_kind` | composta | Niño o niña amable ofreciendo una manzana con una sonrisa a su amiga. |
-| Kind-hearted | De bo corazón | De buen corazón | Acariciar el brazo de un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Kindest | O máis amable | El más amable | Sonreír muy grande | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Kind-hearted | De bo corazón | De buen corazón | Acariciar el brazo de un amigo | `pal_xesto_kind_hearted` | nova | Dibuja el gesto de su acción TPR, «Acariciar el brazo de un amigo», con lo que nombra la palabra. |
+| Kindest | O máis amable | El más amable | Sonreír muy grande | `pal_xesto_kindest` | nova | Dibuja el gesto de su acción TPR, «Sonreír muy grande», con lo que nombra la palabra. |
 | Kindness jar | Bote da bondade | Bote de la bondad | Meter un papel en el bote | `pal_kindness_jar` | nova | Tarro de cristal lleno de corazones de colores simbolizando la bondad. |
-| Kindness | Bondade | Bondad | Hacer un corazón con las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Kindness | Bondade | Bondad | Hacer un corazón con las manos | `pal_xesto_kindness` | nova | Dibuja el gesto de su acción TPR, «Hacer un corazón con las manos», con lo que nombra la palabra. |
 | King | Rei | Rey | Caminar erguidos y solemnes como un rey | `pal_king` | composta | Niño caminando recto y erguido con su corona dorada puesta como un rey. |
 | Kiss goodbye | Bicar ao despedirse | Besar al despedirse | Mandar un beso con la mano | `pal_kiss_goodbye` | banco | Beso suave de despedida. |
 | Kiss | Bicar | Besar | Llevarse los dedos a los labios y soltar un beso | `pal_kiss` | composta | Niño llevándose los dedos a los labios y lanzando un beso suave al aire. |
@@ -1872,7 +1872,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Knock on the door | Petar na porta | Llamar a la puerta | Golpear tres veces | `pal_knock_on_the_door` | composta | Puerta de madera con ondas de sonido al llamar con los nudillos. |
 | Knock over | Tirar abaixo | Derribar | Derribar la torre y reír | `pal_knock_over` | nova | Torre de bloques derribándose y cayendo por la mesa. |
 | Knock | Petar | Llamar (a la puerta) | Llamar a la calabaza con los nudillos: toc, toc | `pal_knock` | nova | Puño llamando a una puerta de madera con ondas de golpe. |
-| Knock, knock! | Toc, toc! | ¡Toc, toc! | Llamar dos veces en el aire y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Knock, knock! | Toc, toc! | ¡Toc, toc! | Llamar dos veces en el aire y esperar | `pal_xesto_knock_knock` | nova | Dibuja el gesto de su acción TPR, «Llamar dos veces en el aire y esperar», con lo que nombra la palabra. |
 | Knuckles | Artellos | Nudillos | Golpear despacio con los nudillos | `pal_knuckles` | composta | Puño cerrado mostrando los nudillos al frente. |
 | Lab coat | Bata de laboratorio | Bata de laboratorio | Abotonar una bata | `pal_lab_coat` | banco | Bata blanca de laboratorio. |
 | Ladder | Escada | Escalera de mano | Subir peldaños en el sitio | `pal_ladder` | banco | Escalera de mano con peldaños. |
@@ -1889,15 +1889,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Lantern | Farol | Farol | Llevar un farol de papel | `pal_lantern` | banco | Farol rojo de papel iluminado para llevar. |
 | Lap | Colo | Regazo | Sentar al bebé en el regazo | `pal_lap` | composta | Bebé sentado cómodamente en el regazo. |
 | Large | Grande | Grande | Abrir los brazos | `pal_large` | composta | Hoja pequeña a la izquierda ampliada en grande dentro de una lupa a la derecha. |
-| Last day | Último día | Último día | Enseñar un dedo y despedirse | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Last week | A semana pasada | La semana pasada | Señalar atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Last day | Último día | Último día | Enseñar un dedo y despedirse | `pal_xesto_last_day` | nova | Dibuja el gesto de su acción TPR, «Enseñar un dedo y despedirse», con lo que nombra la palabra. |
+| Last week | A semana pasada | La semana pasada | Señalar atrás | `pal_xesto_last_week` | nova | Dibuja el gesto de su acción TPR, «Señalar atrás», con lo que nombra la palabra. |
 | Last | Último, última | Último, última | Ponerse al final de la fila y sonreír | `pal_last` | nova | Fila de tres niños caminando hacia la derecha señalando al último atrás. |
 | Late | Tarde | Tarde | Correr mirando el reloj | `pal_late` | composta | Reloj despertador y niño corriendo deprisa porque llega tarde. |
 | Laugh together | Rir xuntos | Reír juntos | Reír todos | `pal_laugh_together` | nova | Dos amigos riendo juntos muy felices. |
 | Laugh | Rir | Reír | Reír alto con el bebé | `pal_laugh` | nova | Niño o niña riendo a carcajadas con destellos de alegría alrededor. |
 | Laundry basket | Cesto da roupa | Cesto de la ropa | Llevar el cesto con las dos manos | `pal_laundry_basket` | nova | Cesto trenzado lleno de ropa limpia doblada encima. |
 | Lay down | Deitar | Acostar | Acostar al bebé boca arriba despacio | `pal_lay_down` | nova | Bebé acostado suavemente boca arriba sobre el colchón. |
-| Lazy | Preguiceiro, preguiceira | Perezoso, perezosa | Estirarse muy despacio con un bostezo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Lazy | Preguiceiro, preguiceira | Perezoso, perezosa | Estirarse muy despacio con un bostezo | `pal_xesto_lazy` | nova | Dibuja el gesto de su acción TPR, «Estirarse muy despacio con un bostezo», con lo que nombra la palabra. |
 | Lead the way | Guiar | Guiar | Caminar delante señalando | `pal_lead_the_way` | nova | Niño caminando delante guiando el paso mientras señala el camino. |
 | Leader | Líder | Líder | Ponerse delante y señalar el camino | `pal_leader` | nova | Niño con bandera al frente guiando la fila mientras los demás lo siguen. |
 | Leaf litter | Follaxe caída | Hojarasca | Remover las hojas despacio | `pal_leaf_litter` | nova | Alfombra espesa de hojas secas caídas cubriendo el suelo del bosque. |
@@ -1915,7 +1915,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Leap | Brincar | Brincar | Dar un brinco largo hacia delante | `pal_leap` | nova | Niño dando un salto largo en arco hacia delante. |
 | Learn to walk | Aprender a camiñar | Aprender a caminar | Dar pasitos inseguros | `pal_learn_to_walk` | nova | Bebé dando sus primeros pasitos inseguros con los brazos abiertos. |
 | Learn | Aprender | Aprender | Abrir un libro y asentir | `pal_cur_learn` | banco | Fluent «Open book»: enseña «learn» o su gesto (currículo 2-6, O-20261217-7). |
-| Leave only footprints | Deixa só pegadas | Deja solo huellas | Pisar y mirar la huella | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Leave only footprints | Deixa só pegadas | Deja solo huellas | Pisar y mirar la huella | `pal_xesto_leave_only_footprints` | nova | Dibuja el gesto de su acción TPR, «Pisar y mirar la huella», con lo que nombra la palabra. |
 | Leaves are falling | Caen as follas | Caen las hojas | Bajar los dedos como hojas | `pal_leaves_are_falling` | composta | Hojas desprendiéndose del árbol y cayendo al suelo. |
 | Leaves on my shoes | Follas nos zapatos | Hojas en los zapatos | Señalar las hojas en los pies | `pal_leaves_on_my_shoes` | nova | Hojas de otoño pegadas encima de los zapatos señaladas con la mano. |
 | Left side | Lado esquerdo | Lado izquierdo | Señalar el lado izquierdo | `pal_left_side` | nova | Panel partido por la mitad con el lado izquierdo resaltado en azul y señalado. |
@@ -1925,28 +1925,28 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Legs | Pernas | Piernas | Darse unas palmadas suaves en las piernas | `pal_legs` | nova | Par de piernas con pantalones cortos y zapatillas señaladas con flechas. |
 | Lemon | Limón | Limón | Hacer rodar un limón imaginario entre las palmas | `pal_lemon` | banco | Limón amarillo brillante. |
 | Lentils | Lentellas | Lentejas | Echar lentejas en un bote | `pal_lentils` | nova | Cuenco blanco lleno de pequeñas lentejas pardas. |
-| Less than three | Menos de tres | Menos de tres | Enseñar dos dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Less than three | Menos de tres | Menos de tres | Enseñar dos dedos | `pal_xesto_less_than_three` | nova | Dibuja el gesto de su acción TPR, «Enseñar dos dedos», con lo que nombra la palabra. |
 | Let go | Soltar | Soltar | Abrir la mano y soltar el juguete | `pal_let_go` | composta | Mano abierta dejando caer suavemente una manzana. |
 | Let sand run | Deixar caer area | Dejar caer arena | Abrir la mano y dejar caer arena | `pal_let_sand_run` | nova | Mano abierta dejando escurrirse un chorro fino de granos de arena dorada. |
-| Let's breathe together | Respiremos xuntos | Respiremos juntos | Inspirar juntos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's build a bridge! | Imos facer unha ponte! | ¡Vamos a hacer un puente! | Juntar las manos en arco | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Let's breathe together | Respiremos xuntos | Respiremos juntos | Inspirar juntos | `pal_xesto_let_s_breathe_together` | nova | Dibuja el gesto de su acción TPR, «Inspirar juntos», con lo que nombra la palabra. |
+| Let's build a bridge! | Imos facer unha ponte! | ¡Vamos a hacer un puente! | Juntar las manos en arco | `pal_xesto_let_s_build_a_bridge` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos en arco», con lo que nombra la palabra. |
 | Let's build a snowman | Imos facer un boneco de neve | Vamos a hacer un muñeco de nieve | Amasar bolas de nieve imaginarias entre todos | `pal_let_s_build_a_snowman` | composta | Niño construyendo un muñeco de nieve con bolas de nieve. |
-| Let's clean the beach! | Imos limpar a praia! | ¡Vamos a limpiar la playa! | Coger una bolsa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's dance! | Imos bailar! | ¡Vamos a bailar! | Empezar a bailar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's dig! | Imos cavar! | ¡Vamos a cavar! | Cavar con la pala | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's find a fair solution | Busquemos unha solución xusta | Busquemos una solución justa | Juntar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's find out! | Imos descubrilo! | ¡Vamos a descubrirlo! | Frotarse las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Let's clean the beach! | Imos limpar a praia! | ¡Vamos a limpiar la playa! | Coger una bolsa | `pal_xesto_let_s_clean_the_beach` | nova | Dibuja el gesto de su acción TPR, «Coger una bolsa», con lo que nombra la palabra. |
+| Let's dance! | Imos bailar! | ¡Vamos a bailar! | Empezar a bailar | `pal_xesto_let_s_dance` | nova | Dibuja el gesto de su acción TPR, «Empezar a bailar», con lo que nombra la palabra. |
+| Let's dig! | Imos cavar! | ¡Vamos a cavar! | Cavar con la pala | `pal_xesto_let_s_dig` | nova | Dibuja el gesto de su acción TPR, «Cavar con la pala», con lo que nombra la palabra. |
+| Let's find a fair solution | Busquemos unha solución xusta | Busquemos una solución justa | Juntar las manos | `pal_xesto_let_s_find_a_fair_solution` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos», con lo que nombra la palabra. |
+| Let's find out! | Imos descubrilo! | ¡Vamos a descubrirlo! | Frotarse las manos | `pal_xesto_let_s_find_out` | nova | Dibuja el gesto de su acción TPR, «Frotarse las manos», con lo que nombra la palabra. |
 | Let's get cosy | Imos quentarnos | Vamos a calentarnos | Abrazarse bajo la manta | `pal_let_s_get_cosy` | composta | Niño abrazándose calentito arropado bajo una manta amarilla. |
 | Let's go to the beach! | Imos á praia! | ¡Vamos a la playa! | Coger la mochila imaginaria y caminar contentos | `pal_let_s_go_to_the_beach` | composta | Niño contento con su mochila caminando hacia la playa con sombrilla. |
 | Let's go to the park! | Imos ao parque! | ¡Vamos al parque! | Coger la mano y caminar | `pal_let_s_go_to_the_park` | composta | Dos niños caminando juntos cogidos de la mano rumbo al parque. |
-| Let's make music | Imos facer música | Vamos a hacer música | Repartir instrumentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Let's make music | Imos facer música | Vamos a hacer música | Repartir instrumentos | `pal_xesto_let_s_make_music` | nova | Dibuja el gesto de su acción TPR, «Repartir instrumentos», con lo que nombra la palabra. |
 | Let's parade! | Imos desfilar! | ¡Vamos a desfilar! | Ponerse en fila y marchar | `pal_let_s_parade` | nova | Tres niños en fila marchando alegremente en desfile. |
-| Let's play! | Imos xogar! | ¡Vamos a jugar! | Levantar los brazos y echar a andar juntos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's sing! | Imos cantar! | ¡Vamos a cantar! | Abrir los brazos y empezar una canción | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Let's try another way | Probemos doutro xeito | Probemos de otra manera | Girar y empezar de nuevo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Let's play! | Imos xogar! | ¡Vamos a jugar! | Levantar los brazos y echar a andar juntos | `pal_xesto_let_s_play` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos y echar a andar juntos», con lo que nombra la palabra. |
+| Let's sing! | Imos cantar! | ¡Vamos a cantar! | Abrir los brazos y empezar una canción | `pal_xesto_let_s_sing` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos y empezar una canción», con lo que nombra la palabra. |
+| Let's try another way | Probemos doutro xeito | Probemos de otra manera | Girar y empezar de nuevo | `pal_xesto_let_s_try_another_way` | nova | Dibuja el gesto de su acción TPR, «Girar y empezar de nuevo», con lo que nombra la palabra. |
 | Let's vote! | Imos votar! | ¡Vamos a votar! | Meter un papel en la urna | `pal_let_s_vote` | nova | Papeleta marcada entrando por la ranura de una urna azul de votación. |
 | Letter | Carta | Carta | Cerrar un sobre | `pal_cur_letter` | banco | Fluent «Envelope»: enseña «letter» o su gesto (currículo 2-6, O-20261217-7). |
-| Letters and numbers | Letras e números | Letras y números | Dibujar una A y un 1 | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Letters and numbers | Letras e números | Letras y números | Dibujar una A y un 1 | `pal_xesto_letters_and_numbers` | nova | Dibuja el gesto de su acción TPR, «Dibujar una A y un 1», con lo que nombra la palabra. |
 | Level | Nivelado | Nivelado | Poner los brazos a la misma altura | `pal_level` | nova | Nivel de burbuja amarillo perfectamente horizontal con la burbuja en el centro. |
 | Library | Biblioteca | Biblioteca | Abrir un libro | `pal_library` | nova | Estantería de biblioteca llena de libros de muchos colores. |
 | Lick a lolly | Lamber o xeado | Lamer el helado | Lamer en el aire | `pal_lick_a_lolly` | nova | Niño o niña sacando la lengua para lamer un cucurucho de helado. |
@@ -1955,7 +1955,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Lie still | Quedar quieto deitado | Quedarse quieto tumbado | Tumbarse sin moverse | `pal_lie_still` | nova | Niño tumbado totalmente quieto sobre una esterilla. |
 | Lie | Deitarse | Tumbarse | Tumbarse en el suelo | `pal_cur_lie` | banco | Fluent «Person in bed»: enseña «lie» o su gesto (currículo 2-6, O-20261217-7). |
 | Life jacket | Chaleco salvavidas | Chaleco salvavidas | Ponerse un chaleco imaginario | `pal_life_jacket` | nova | Chaleco salvavidas naranja con dos cintas negras y hebillas. |
-| Life story | Historia de vida | Historia de vida | Mover la mano de atrás a adelante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Life story | Historia de vida | Historia de vida | Mover la mano de atrás a adelante | `pal_xesto_life_story` | nova | Dibuja el gesto de su acción TPR, «Mover la mano de atrás a adelante», con lo que nombra la palabra. |
 | Life | Vida | Vida | Manos que crecen | `pal_cur_life` | banco | Fluent «Herb»: enseña «life» o su gesto (currículo 2-6, O-20261217-7). |
 | Lift a log | Levantar un tronco | Levantar un tronco | Levantar un tronco con cuidado | `pal_lift_a_log` | nova | Niño levantando un tronco de madera grueso con las dos manos. |
 | Lift head | Levantar a cabeza | Levantar la cabeza | Animar al bebé a levantar la cabeza boca abajo | `pal_lift_head` | nova | Bebé boca abajo apoyado en antebrazos levantando la cabeza con flecha hacia arriba. |
@@ -1970,10 +1970,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Light steps | Pasos lixeiros | Pasos ligeros | Pisar muy suave | `pal_light_steps` | composta | Pluma ligera indicando pisadas muy suaves sin apenas ruido. |
 | Light up | Iluminar | Iluminar | Abrir las manos de golpe | `pal_light_up` | nova | Linterna encendiéndose de golpe para iluminar la oscuridad. |
 | Light | Luz | Luz | Abrir de golpe las manos como una luz que se enciende | `pal_light` | composta | Bombilla encendida irradiando luz amarilla brillante. |
-| Lighter in weight | Máis lixeiro | Más ligero | Subir la mano que pesa menos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Lighter than water | Máis lixeiro ca a auga | Más ligero que el agua | Subir la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Lighter in weight | Máis lixeiro | Más ligero | Subir la mano que pesa menos | `pal_xesto_lighter_in_weight` | nova | Dibuja el gesto de su acción TPR, «Subir la mano que pesa menos», con lo que nombra la palabra. |
+| Lighter than water | Máis lixeiro ca a auga | Más ligero que el agua | Subir la mano | `pal_xesto_lighter_than_water` | nova | Dibuja el gesto de su acción TPR, «Subir la mano», con lo que nombra la palabra. |
 | Lighter | Máis claro | Más claro | Señalar la hoja más clara | `pal_lighter` | nova | Dos hojas comparadas señalando la de tono verde más claro. |
-| Lightest | O máis lixeiro | El más ligero | Subir el brazo al máximo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Lightest | O máis lixeiro | El más ligero | Subir el brazo al máximo | `pal_xesto_lightest` | nova | Dibuja el gesto de su acción TPR, «Subir el brazo al máximo», con lo que nombra la palabra. |
 | Lighthouse | Faro | Faro | Girar la cabeza despacio con una mano en la frente como una luz | `pal_lighthouse` | banco | Faro rayado con luz en lo alto. |
 | Lightning | Lóstrego | Relámpago | Dibujar un zigzag en el aire | `pal_lightning` | banco | Nube oscura descargando un rayo amarillo de relámpago. |
 | Lights in the dark | Luces na escuridade | Luces en la oscuridad | Abrir las manos en una sala oscura | `pal_lights_in_the_dark` | nova | Guirnalda de bombillas luminosas encendidas en una sala muy oscura. |
@@ -1985,7 +1985,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Like a cat | Coma un gato | Como un gato | Estirarse en el suelo como un gato al despertar | `pal_like_a_cat` | composta | Gato estirando el lomo y niño estirándose en el suelo como él. |
 | Lime | Lima | Lima | Exprimir una lima | `pal_cur_lime` | banco | Fluent «Lime»: enseña «lime» o su gesto (currículo 2-6, O-20261217-7). |
 | Line them up | Poñelos en fila | Ponerlos en fila | Poner los tesoros en fila | `pal_line_them_up` | nova | Cuatro bloques de colores colocados perfectamente en fila recta. |
-| Line up at the bell | Poñerse en fila ao timbre | Ponerse en fila al timbre | Ponerse en fila | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Line up at the bell | Poñerse en fila ao timbre | Ponerse en fila al timbre | Ponerse en fila | `pal_xesto_line_up_at_the_bell` | nova | Dibuja el gesto de su acción TPR, «Ponerse en fila», con lo que nombra la palabra. |
 | Line up by size | Aliñar por tamaño | Alinear por tamaño | Ponerse del más bajo al más alto | `pal_line_up_by_size` | nova | Cuatro bloques ordenados en fila creciente de pequeño a grande. |
 | Line up | Poñerse en fila | Ponerse en fila | Ponerse uno detrás de otro | `pal_line_up` | nova | Niños poniéndose en fila con flecha de alineación. |
 | Line | Liña | Línea | Ponerse en línea, un niño o una niña detrás de otra | `pal_line` | nova | Tres niños en línea recta uno detrás de otro. |
@@ -2000,18 +2000,18 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Listen to the woodpecker | Escoita o peto | Escucha al pájaro carpintero | Golpear con el dedo y escuchar | `pal_listen_to_the_woodpecker` | composta | Pájaro picoteando el tronco del árbol con ondas de sonido. |
 | Listen with a hand to the ear | Escoitar coa man na orella | Escuchar con la mano en la oreja | Llevar la mano a la oreja | `pal_listen_with_a_hand_to_the_ear` | nova | Niño escuchando atento con la mano llevada a la oreja. |
 | Listen with the cup phone! | Escoita co teléfono! | ¡Escucha con el teléfono! | — | `pal_cup` | reutilizada | Frase do STEAM do mes representada pola lámina de «cup» (pal_cup). |
-| Listen with your eyes closed | Pecha os ollos e escoita | Cierra los ojos y escucha | Cerrar los ojos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Listen with your eyes closed | Pecha os ollos e escoita | Cierra los ojos y escucha | Cerrar los ojos | `pal_xesto_listen_with_your_eyes_closed` | nova | Dibuja el gesto de su acción TPR, «Cerrar los ojos», con lo que nombra la palabra. |
 | Listen | Escoitar | Escuchar | — | `pal_listen` | nova | Niño escuchando en silencio con la mano junto a la oreja. |
-| Listen, what's that? | Escoita, que é iso? | Escucha, ¿qué es eso? | Parar y llevar la mano a la oreja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Listen, what's that? | Escoita, que é iso? | Escucha, ¿qué es eso? | Parar y llevar la mano a la oreja | `pal_xesto_listen_what_s_that` | nova | Dibuja el gesto de su acción TPR, «Parar y llevar la mano a la oreja», con lo que nombra la palabra. |
 | Listening tube | Tubo para escoitar | Tubo para escuchar | Escuchar el pecho de un amigo con un tubo de cartón | `pal_listening_tube` | nova | Dos niños usando un tubo de cartón para escuchar el latido del pecho. |
 | Litter | Lixo | Basura | Coger basura del suelo | `pal_litter` | composta | Residuos en el suelo del parque con niño agachándose a recoger la basura. |
 | Little finger | Dedo meniñeiro | Meñique | Enganchar el meñique | `pal_little_finger` | nova | Mano abierta señalando con una flecha el dedo meñique. |
 | Little fish | Peixiño | Pececito | Mover la mano como un pececito | `pal_little_fish` | banco | Pececito de colores. |
-| Little pig, let me in! | Porquiño, déixame entrar! | ¡Cerdito, déjame entrar! | Llamar a la puerta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Little pig, let me in! | Porquiño, déixame entrar! | ¡Cerdito, déjame entrar! | Llamar a la puerta | `pal_xesto_little_pig_let_me_in` | nova | Dibuja el gesto de su acción TPR, «Llamar a la puerta», con lo que nombra la palabra. |
 | Little seed, sleep | Semente, durme | Semillita, duerme | Encoger el cuerpo como una semilla | `pal_little_seed_sleep` | composta | Niño encogido en ovillo en el suelo como una semillita dormida bajo la luna. |
 | Little | Pequeniño, pequeniña | Pequeñito, pequeñita | Juntar el pulgar y el índice dejando un hueco pequeño | `pal_little` | nova | Dedos pulgar e índice haciendo el gesto de tamaño muy pequeño sobre una bolita. |
 | Live | Vivir | Vivir | Mano en el pecho | `pal_cur_live` | banco | Fluent «House with garden»: enseña «live» o su gesto (currículo 2-6, O-20261217-7). |
-| Lively | Animado | Animado | Bailar con energía | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Lively | Animado | Animado | Bailar con energía | `pal_xesto_lively` | nova | Dibuja el gesto de su acción TPR, «Bailar con energía», con lo que nombra la palabra. |
 | Living room | Salón | Salón | Sentarse en el sofá | `pal_cur_living_room` | banco | Fluent «Couch and lamp»: enseña «living room» o su gesto (currículo 2-6, O-20261217-7). |
 | Lizard | Lagarto | Lagartija | Arrastrarse por el suelo | `pal_cur_lizard` | banco | Fluent «Lizard»: enseña «lizard» o su gesto (currículo 2-6, O-20261217-7). |
 | Load | Cargar | Cargar | Meter cajas imaginarias | `pal_load` | nova | Carretilla verde cargándose con cajas de madera desde arriba. |
@@ -2019,7 +2019,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Long ago | Hai moito tempo | Hace mucho tiempo | Mano muy atrás | `pal_cur_long_ago` | banco | Fluent «Sauropod»: enseña «long ago» o su gesto (currículo 2-6, O-20261217-7). |
 | Long straw is low, short high. | Palla longa soa grave, curta agudo. | Pajita larga grave, corta agudo. | — | `pal_long` | reutilizada | Frase do STEAM do mes representada pola lámina de «long» (pal_long). |
 | Long | Longo, longa | Largo, larga | Separar mucho las manos para mostrar algo largo | `pal_long` | nova | Serpiente verde muy larga extendida de lado a lado con flecha de longitud. |
-| Long, long ago | Hai moito, moito tempo | Hace mucho, mucho tiempo | Señalar muy atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Long, long ago | Hai moito, moito tempo | Hace mucho, mucho tiempo | Señalar muy atrás | `pal_xesto_long_long_ago` | nova | Dibuja el gesto de su acción TPR, «Señalar muy atrás», con lo que nombra la palabra. |
 | Long-legged | De patas longas | De patas largas | Estirar los dedos | `pal_long_legged` | nova | Flamenco de patas muy largas y delgadas de pie en la orilla. |
 | Longer | Máis longo | Más largo | Separar mucho las manos | `pal_longer` | nova | Comparación de dos lápices: el azul inferior es claramente más largo. |
 | Longest night | A noite máis longa | La noche más larga | Separar mucho las manos | `pal_longest_night` | composta | Noche invernal larga y oscura llena de estrellas y luna creciente. |
@@ -2028,21 +2028,21 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Look around the chair and find it! | Busca pola cadeira e atópao! | ¡Busca por la silla y encuéntralo! | — | `pal_chair` | reutilizada | Frase do STEAM do mes representada pola lámina de «chair» (pal_chair). |
 | Look at all the lights! | Mira cantas luces! | ¡Mira cuántas luces! | Abrir los brazos admirados | `pal_look_at_all_the_lights` | composta | Guirnalda de bombillas de colores encendidas en la noche admirada con brazos abiertos. |
 | Look at me carry it! | Mírame levalo! | ¡Mírame llevarlo! | — | `pal_carry` | reutilizada | Frase do STEAM do mes representada pola lámina de «carry» (pal_carry). |
-| Look at me! | Mírame! | ¡Mírame! | Señalarse los ojos y luego al grupo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Look at me! | Mírame! | ¡Mírame! | Señalarse los ojos y luego al grupo | `pal_xesto_look_at_me` | nova | Dibuja el gesto de su acción TPR, «Señalarse los ojos y luego al grupo», con lo que nombra la palabra. |
 | Look at old photos | Mirar fotos vellas | Mirar fotos viejas | Pasar hojas de un álbum | `pal_look_at_old_photos` | nova | Álbum abierto con fotografías antiguas en blanco y negro. |
-| Look at one spot | Mira un punto | Mira un punto | Mirar un punto fijo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Look at one spot | Mira un punto | Mira un punto | Mirar un punto fijo | `pal_xesto_look_at_one_spot` | nova | Dibuja el gesto de su acción TPR, «Mirar un punto fijo», con lo que nombra la palabra. |
 | Look at orange and green paint. | Mira a pintura laranxa e verde. | Mira la pintura naranja y verde. | — | `pal_orange` | reutilizada | Frase do STEAM do mes representada pola lámina de «orange» (pal_orange). |
 | Look at that boat! | Mira ese barco! | ¡Mira ese barco! | — | `barco` | reutilizada | Frase do STEAM do mes representada pola lámina de «boat» (barco). |
 | Look at the ducks! | Mira os patos! | ¡Mira los patos! | Señalar los patos | `pal_look_at_the_ducks` | nova | Niño junto al estanque señalando hacia los patos nadando. |
 | Look at the lights | Mira as luces | Mira las luces | Señalar las luces al bebé | `pal_look_at_the_lights` | nova | Bebé mirando hacia arriba y señalando las luces encendidas de colores. |
 | Look at the wet mud! | Mira o barro mollado! | ¡Mira el barro mojado! | — | `pal_wet` | reutilizada | Frase do STEAM do mes representada pola lámina de «wet» (pal_wet). |
-| Look back on | Lembrar | Recordar | Mirar atrás sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Look back on | Lembrar | Recordar | Mirar atrás sonriendo | `pal_xesto_look_back_on` | nova | Dibuja el gesto de su acción TPR, «Mirar atrás sonriendo», con lo que nombra la palabra. |
 | Look back | Mirar atrás | Mirar atrás | Mirar las fotos del curso | `pal_look_back` | nova | Niño volviendo la cabeza para mirar hacia atrás al camino recorrido. |
 | Look behind you! | Mira detrás de ti! | ¡Mira detrás de ti! | Señalar detrás | `pal_look_behind_you` | nova | Niño girando la cabeza para mirar detrás donde señala una flecha. |
 | Look closely | Mirar de preto | Mirar de cerca | Acercar la lupa | `pal_look_closely` | nova | Ojo mirando muy de cerca una hoja a través de una lupa grande. |
 | Look for patterns | Buscar patróns | Buscar patrones | Mirar alrededor con la lupa | `pal_look_for_patterns` | nova | Lupa inspeccionando una serie repetida de círculo rojo y cuadrado azul. |
 | Look for | Buscar | Buscar | Mirar a un lado y al otro | `pal_cur_look_for` | banco | Fluent «Magnifying glass tilted left»: enseña «look for» o su gesto (currículo 2-6, O-20261217-7). |
-| Look forward | Ter ganas | Tener ganas | Mirar adelante sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Look forward | Ter ganas | Tener ganas | Mirar adelante sonriendo | `pal_xesto_look_forward` | nova | Dibuja el gesto de su acción TPR, «Mirar adelante sonriendo», con lo que nombra la palabra. |
 | Look how high it flies! | Mira que alto voa! | ¡Mira qué alto vuela! | Señalar muy alto | `pal_look_how_high_it_flies` | nova | Niño mirando al cielo y señalando un pájaro volando muy alto. |
 | Look how the room turns purple! | Mira como o cuarto vólvese morado! | ¡Mira cómo el cuarto se vuelve morado! | — | `pal_door` | reutilizada | Frase do STEAM do mes representada pola lámina de «door» (pal_door). |
 | Look in the soup spoon! | Mira na culler da sopa! | ¡Mira en la cuchara! | — | `pal_soup` | reutilizada | Frase do STEAM do mes representada pola lámina de «soup» (pal_soup). |
@@ -2053,11 +2053,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Look through binoculars | Mirar cos prismáticos | Mirar con los prismáticos | Hacer prismáticos con las manos | `pal_look_through_binoculars` | nova | Niño mirando a lo lejos a través de unos prismáticos negros. |
 | Look through the binoculars | Mira polos prismáticos | Mira por los prismáticos | Llevar las manos a los ojos | `pal_look_through_the_binoculars` | composta | Niño o niña mirando a lo lejos con unos prismáticos delante de los ojos. |
 | Look through the magic lens! | Mira pola lupa máxica! | ¡Mira por la lupa mágica! | — | `pal_lens` | reutilizada | Frase do STEAM do mes representada pola lámina de «lens» (pal_lens). |
-| Look through the tube! | Mira polo tubo! | ¡Mira por el tubo! | Mirar por el tubo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Look through the tube! | Mira polo tubo! | ¡Mira por el tubo! | Mirar por el tubo | `pal_xesto_look_through_the_tube` | nova | Dibuja el gesto de su acción TPR, «Mirar por el tubo», con lo que nombra la palabra. |
 | Look through | Mirar a través | Mirar a través | Mirar por el tubo | `pal_look_through` | nova | Ojo asomado mirando a través de un tubo hueco. |
 | Look under the log | Mira debaixo do tronco | Mira debajo del tronco | Levantar y mirar | `pal_look_under_the_log` | nova | Tronco ligeramente levantado para mirar los bichitos que viven debajo. |
 | Look up | Mirar arriba | Mirar arriba | Levantar la cabeza y mirar al cielo | `pal_look_up` | nova | Niño levantando la cabeza para mirar arriba hacia el cielo. |
-| Look what I found! | Mira o que atopei! | ¡Mira lo que encontré! | Abrir la mano con el tesoro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Look what I found! | Mira o que atopei! | ¡Mira lo que encontré! | Abrir la mano con el tesoro | `pal_xesto_look_what_i_found` | nova | Dibuja el gesto de su acción TPR, «Abrir la mano con el tesoro», con lo que nombra la palabra. |
 | Look | Mirar | Mirar | Hacer gafas con los dedos y mirar alrededor | `pal_look` | nova | Niño formando gafas con sus manos sobre los ojos mirando atento. |
 | Look! Both sides are the same! | Mira! Os dous lados son iguais! | ¡Mira! ¡Los dos lados son iguales! | — | `pal_side` | reutilizada | Frase do STEAM do mes representada pola lámina de «side» (pal_side). |
 | Look! Clean hands now. | Mira! Mans limpas agora. | ¡Mira! Manos limpias ahora. | — | `pal_clean` | reutilizada | Frase do STEAM do mes representada pola lámina de «clean» (pal_clean). |
@@ -2078,9 +2078,9 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Loud and soft | Forte e suave | Fuerte y suave | Golpear fuerte y luego suave | `pal_loud_and_soft` | nova | Golpe fuerte con ondas sonoras grandes frente a toque suave con onda pequeña. |
 | Loud | Forte (son) | Fuerte (sonido) | Dar palmadas con fuerza y luego parar | `pal_loud` | composta | Ondas sonoras muy grandes representando un sonido fuerte. |
 | Loud, then quiet | Forte e logo suave | Fuerte y luego suave | Golpear fuerte las piernas y luego muy suave | `pal_loud_then_quiet` | nova | Golpe fuerte en las piernas seguido de gesto suave y silencioso. |
-| Loudest | O máis forte | El más fuerte | Cantar muy fuerte | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Lovely | Precioso, preciosa | Precioso, preciosa | Juntar las manos en el pecho y suspirar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Loving | Agarimoso | Cariñoso | Apretar suave al bebé contra el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Loudest | O máis forte | El más fuerte | Cantar muy fuerte | `pal_xesto_loudest` | nova | Dibuja el gesto de su acción TPR, «Cantar muy fuerte», con lo que nombra la palabra. |
+| Lovely | Precioso, preciosa | Precioso, preciosa | Juntar las manos en el pecho y suspirar | `pal_xesto_lovely` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos en el pecho y suspirar», con lo que nombra la palabra. |
+| Loving | Agarimoso | Cariñoso | Apretar suave al bebé contra el pecho | `pal_xesto_loving` | nova | Dibuja el gesto de su acción TPR, «Apretar suave al bebé contra el pecho», con lo que nombra la palabra. |
 | Low | Grave | Grave | Bajar la mano al cantar una nota grave | `pal_low` | composta | Ondas lentas abajo y flecha hacia sonido grave/bajo. |
 | Lukewarm | Morno | Templado | Tocar el agua con el codo | `pal_lukewarm` | nova | Agua templada probada con cuidado metiendo la punta del codo. |
 | Lullaby | Canción de berce | Nana | Cantar una nana bajito | `pal_lullaby` | composta | Bebé dormido bajo la luna entre notas suaves de nana. |
@@ -2091,20 +2091,20 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Lunge | Dar unha zancada | Dar una zancada | Avanzar una pierna y doblarla | `pal_lunge` | nova | Niño haciendo una zancada profunda con una pierna flexionada adelante. |
 | Lungs | Pulmóns | Pulmones | Inflar el pecho de aire | `pal_lungs` | banco | Pulmones rosados ilustrados. |
 | Machine | Máquina | Máquina | Brazos como engranajes | `pal_cur_machine` | banco | Fluent «Gear»: enseña «machine» o su gesto (currículo 2-6, O-20261217-7). |
-| Magic | Máxico, máxica | Mágico, mágica | Mover una varita imaginaria en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Magical | Máxico | Mágico | Abrir los dedos de golpe | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Magic | Máxico, máxica | Mágico, mágica | Mover una varita imaginaria en el aire | `pal_xesto_magic` | nova | Dibuja el gesto de su acción TPR, «Mover una varita imaginaria en el aire», con lo que nombra la palabra. |
+| Magical | Máxico | Mágico | Abrir los dedos de golpe | `pal_xesto_magical` | nova | Dibuja el gesto de su acción TPR, «Abrir los dedos de golpe», con lo que nombra la palabra. |
 | Magnifying glass | Lupa | Lupa | Mirar a través de una lupa | `pal_magnifying_glass` | banco | Lupa con lente transparente. |
-| Majority | Maioría | Mayoría | Contar manos levantadas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Majority | Maioría | Mayoría | Contar manos levantadas | `pal_xesto_majority` | nova | Dibuja el gesto de su acción TPR, «Contar manos levantadas», con lo que nombra la palabra. |
 | Make a big pile! | Fai un montón grande! | ¡Haz un montón grande! | — | `pal_big` | reutilizada | Frase do STEAM do mes representada pola lámina de «big» (pal_big). |
 | Make a card | Facer unha postal | Hacer una postal | Doblar un papel | `pal_make_a_card` | nova | Postal de cartulina doblada con un corazón dibujado y lápiz. |
 | Make a circle | Facede un círculo | Haced un círculo | Darse las manos y formar un círculo entre todos | `pal_make_a_circle` | nova | Cuatro niños cogidos de la mano formando un círculo completo en el prado. |
-| Make a deal | Facer un trato | Hacer un trato | Darse la mano y asentir | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Make a resolution | Facer un propósito | Hacer un propósito | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Make a shape | Facer unha forma | Hacer una forma | Hacer una forma con el cuerpo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Make a deal | Facer un trato | Hacer un trato | Darse la mano y asentir | `pal_xesto_make_a_deal` | nova | Dibuja el gesto de su acción TPR, «Darse la mano y asentir», con lo que nombra la palabra. |
+| Make a resolution | Facer un propósito | Hacer un propósito | Poner la mano en el pecho | `pal_xesto_make_a_resolution` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
+| Make a shape | Facer unha forma | Hacer una forma | Hacer una forma con el cuerpo | `pal_xesto_make_a_shape` | nova | Dibuja el gesto de su acción TPR, «Hacer una forma con el cuerpo», con lo que nombra la palabra. |
 | Make a wish on a star | Pide un desexo a unha estrela | Pide un deseo a una estrella | Cerrar los ojos y sonreír | `pal_make_a_wish_on_a_star` | composta | Niño mirando una estrella fugaz en el cielo nocturno. |
 | Make a wish! | Pide un desexo! | ¡Pide un deseo! | Soplar el diente de león | `pal_make_a_wish` | composta | Pedir un deseo soplando el diente de león bajo una estrella brillante. |
 | Make faces | Facer carantoñas | Hacer muecas | Hacer caras divertidas en el espejo | `pal_make_faces` | composta | Caras divertidas haciendo muecas juguetonas. |
-| Make up | Facer as paces | Hacer las paces | Darse la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Make up | Facer as paces | Hacer las paces | Darse la mano | `pal_xesto_make_up` | nova | Dibuja el gesto de su acción TPR, «Darse la mano», con lo que nombra la palabra. |
 | Mama | Mamá | Mamá | Señala a mamá mientras sopla una burbuja. | `pal_02_mama` | nova | Muller sorrinte cos brazos abertos representando a mamá. |
 | Mane | Melena | Melena | Agitar el pelo como un león | `pal_mane` | nova | Melena espesa y dorada de león agitándose con el movimiento. |
 | Mango | Mango | Mango | Coger un mango imaginario | `pal_mango` | banco | Mango maduro amarillo y rojo. |
@@ -2143,21 +2143,21 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Mechanic | Mecánica | Mecánica | Apretar un tornillo | `pal_cur_mechanic` | banco | Fluent «Mechanic»: enseña «mechanic» o su gesto (currículo 2-6, O-20261217-7). |
 | Meet the sea | Chegar ao mar | Llegar al mar | Juntar las manos | `pal_meet_the_sea` | composta | Niño llegando por la orilla del prado hasta encontrarse con las olas del mar. |
 | Meeting | Reunión | Reunión | Sentarse en círculo | `pal_cur_meeting` | banco | Fluent «Busts in silhouette»: enseña «meeting» o su gesto (currículo 2-6, O-20261217-7). |
-| Melody | Melodía | Melodía | Mover la mano subiendo y bajando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Melody | Melodía | Melodía | Mover la mano subiendo y bajando | `pal_xesto_melody` | nova | Dibuja el gesto de su acción TPR, «Mover la mano subiendo y bajando», con lo que nombra la palabra. |
 | Melon | Melón | Melón | Tocar la corteza del melón | `pal_melon` | banco | Melón verde redondo. |
 | Melt | Derreterse | Derretirse | Derretirse despacio hasta quedar tumbados | `pal_melt` | nova | Cubito de hielo derritiéndose en un charco de agua bajo el sol. |
 | Melted water | Auga derretida | Agua derretida | Abrir las manos como agua que escurre | `pal_melted_water` | composta | Cubito de hielo derritiéndose hasta convertirse en charco de agua líquida. |
-| Melty | Derretido | Derretido | Dejarse caer despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Memorable | Memorable | Memorable | Abrir mucho los ojos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Melty | Derretido | Derretido | Dejarse caer despacio | `pal_xesto_melty` | nova | Dibuja el gesto de su acción TPR, «Dejarse caer despacio», con lo que nombra la palabra. |
+| Memorable | Memorable | Memorable | Abrir mucho los ojos | `pal_xesto_memorable` | nova | Dibuja el gesto de su acción TPR, «Abrir mucho los ojos», con lo que nombra la palabra. |
 | Memory box | Caixa dos recordos | Caja de los recuerdos | Guardar un dibujo en la caja | `vocab_56` | reutilizada | Caja de tesoros y recuerdos del set propio. |
 | Memory | Recordo | Recuerdo | Tocar la cabeza sonriendo | `pal_cur_memory` | banco | Fluent «Framed picture»: enseña «memory» o su gesto (currículo 2-6, O-20261217-7). |
 | Mend | Arranxar | Arreglar | Unir dos piezas | `pal_mend` | nova | Prenda azul reparada con un parche naranja cosido y aguja. |
 | Meow! | Miau! | ¡Miau! | Hacer bigotes con los dedos y decir «miau» | `pal_meow` | composta | Gato maullando suavemente con ondas de sonido. |
 | Meow, cat! | Miau, gato! | ¡Miau, gato! | Estira los bigotes viendo la sombra del gato. | `pal_02_meow_cat` | nova | Gato laranxa coas orellas dereitas e ondas de son para Meow, cat! |
-| Merry and bright | Alegre e brillante | Alegre y brillante | Dar palmas y abrir las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Merry and bright | Alegre e brillante | Alegre y brillante | Dar palmas y abrir las manos | `pal_xesto_merry_and_bright` | nova | Dibuja el gesto de su acción TPR, «Dar palmas y abrir las manos», con lo que nombra la palabra. |
 | Merry Christmas! | Bo Nadal! | ¡Feliz Navidad! | Abrir los brazos y desear feliz Navidad al grupo | `pal_merry_christmas` | composta | Árbol de Navidad iluminado y niño con los brazos abiertos deseando alegría. |
-| Merry tune | Melodía alegre | Melodía alegre | Tararear una melodía alegre | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Merry | Festivo | Festivo | Bailar con el bebé en el regazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Merry tune | Melodía alegre | Melodía alegre | Tararear una melodía alegre | `pal_xesto_merry_tune` | nova | Dibuja el gesto de su acción TPR, «Tararear una melodía alegre», con lo que nombra la palabra. |
+| Merry | Festivo | Festivo | Bailar con el bebé en el regazo | `pal_xesto_merry` | nova | Dibuja el gesto de su acción TPR, «Bailar con el bebé en el regazo», con lo que nombra la palabra. |
 | Messy | Desordenado, desordenada | Desordenado, desordenada | Mover las manos hacia todos lados como un remolino | `pal_messy` | nova | Juguetes, papeles y ceras esparcidos y torcidos en desorden. |
 | Metre | Metro | Metro | Medir con los brazos | `pal_cur_metre` | banco | Fluent «Straight ruler»: enseña «metre» o su gesto (currículo 2-6, O-20261217-7). |
 | Metronome | Metrónomo | Metrónomo | Mover el brazo como un metrónomo | `pal_metronome` | nova | Metrónomo de madera con varilla oscilando rítmicamente de lado a lado. |
@@ -2165,8 +2165,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Microphone | Micrófono | Micrófono | Sostener un micro imaginario | `pal_microphone` | banco | Micrófono de mano. |
 | Microplastic | Microplástico | Microplástico | Juntar dos dedos muy poco | `pal_microplastic` | composta | Lupa observando diminutos trocitos de microplástico de colores en el agua. |
 | Middle | Medio | Mitad | Señalar el centro | `pal_middle` | nova | Pieza central señalada en mitad de otras dos. |
-| Mighty | Poderoso | Poderoso | Poner los brazos fuertes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Mild | Suave | Suave | Mover la cabeza tranquilos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Mighty | Poderoso | Poderoso | Poner los brazos fuertes | `pal_xesto_mighty` | nova | Dibuja el gesto de su acción TPR, «Poner los brazos fuertes», con lo que nombra la palabra. |
+| Mild | Suave | Suave | Mover la cabeza tranquilos | `pal_xesto_mild` | nova | Dibuja el gesto de su acción TPR, «Mover la cabeza tranquilos», con lo que nombra la palabra. |
 | Milestone | Fito | Hito | Poner una piedra en el camino | `pal_milestone` | nova | Hito de piedra blanco con base roja señalando un punto del camino. |
 | Milk | Leite | Leche | Beber un vaso de leche imaginario y limpiarse el bigote | `pal_milk` | banco | Vaso lleno de leche blanca fresca. |
 | Minty | De menta | De menta | Soplar aliento fresco | `pal_minty` | composta | Hojitas verdes de menta con aire fresco y aroma limpio. |
@@ -2174,9 +2174,9 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Mirror check | Mirada ao espello | Mirada al espejo | Mirarse en el espejo | `pal_mirror_check` | nova | Espejo ovalado donde se refleja el rostro para mirarse. |
 | Mirror line | Eixe de simetría | Eje de simetría | Trazar una línea en el medio | `pal_mirror_line` | nova | Mariposa simétrica dividida por una línea vertical discontinua en el centro. |
 | Mirror | Espello | Espejo | Mirarse en un espejo imaginario y sonreír | `pal_mirror` | banco | Espejo de mano ovalado. |
-| Mirrored | Reflectido | Reflejado | Copiar un gesto al revés | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Mirrored | Reflectido | Reflejado | Copiar un gesto al revés | `pal_xesto_mirrored` | nova | Dibuja el gesto de su acción TPR, «Copiar un gesto al revés», con lo que nombra la palabra. |
 | Miss | Botar de menos | Echar de menos | Abrazarse a uno mismo pensando en alguien | `pal_miss` | nova | Tres círculos colocados y un cuarto hueco vacío que falta. |
-| Mission | Misión | Misión | Señalar un objetivo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Mission | Misión | Misión | Señalar un objetivo | `pal_xesto_mission` | nova | Dibuja el gesto de su acción TPR, «Señalar un objetivo», con lo que nombra la palabra. |
 | Mistake | Erro | Error | Mano en la frente: ¡vaya! | `pal_cur_mistake` | banco | Fluent «Red exclamation mark»: enseña «mistake» o su gesto (currículo 2-6, O-20261217-7). |
 | Misty | Neboento | Brumoso | Mover las manos como niebla | `pal_misty` | nova | Bandas densas de bruma flotando sobre las colinas verdes. |
 | Mittens | Manoplas | Manoplas | Poner las manoplas al bebé | `pal_mittens` | banco | Manoplas cálidas de invierno. |
@@ -2186,24 +2186,24 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Mmm, chestnuts! | Mmm, castañas! | ¡Mmm, castañas! | Tocar la barriga contentos | `pal_mmm_chestnuts` | nova | Plato lleno de castañas asadas junto a niño feliz tocándose la barriga. |
 | Mmm, orange! | Mmm, laranxa! | ¡Mmm, naranja! | Oler la naranja y sonreír | `pal_mmm_orange` | composta | Naranja fresca con aroma cítrico hacia niño contento. |
 | Mobile | Móbil de berce | Móvil de cuna | Hacer girar el móvil de la cuna | `pal_mobile` | nova | Móvil infantil de cuna con colgantes de colores girando arriba. |
-| Modern | Moderno | Moderno | Estirarse alto como un edificio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Modern | Moderno | Moderno | Estirarse alto como un edificio | `pal_xesto_modern` | nova | Dibuja el gesto de su acción TPR, «Estirarse alto como un edificio», con lo que nombra la palabra. |
 | Money | Diñeiro | Dinero | Contar monedas | `pal_cur_money` | banco | Fluent «Coin»: enseña «money» o su gesto (currículo 2-6, O-20261217-7). |
 | Monkey | Mono | Mono | Dar saltitos con las manos en las axilas | `pal_monkey` | banco | Mono marrón con cola larga. |
 | Monster | Monstro | Monstruo | Manos como garras | `pal_cur_monster` | banco | Fluent «Alien monster»: enseña «monster» o su gesto (currículo 2-6, O-20261217-7). |
 | Month | Mes | Mes | Señalar un mes | `pal_month` | nova | Hoja mensual completa de calendario señalada en la pared. |
 | Moo! | Muuu! | ¡Muuu! | Hacer cuernos con los dedos y decir «muuu» | `pal_moo` | composta | Vaca mugiendo en el prado con ondas sonoras visibles. |
 | Mood meter | Termómetro das emocións | Termómetro de las emociones | Subir y bajar el brazo | `pal_mood_meter` | nova | Panel de cuatro cuadrantes de colores de emociones con marcador circular. |
-| Mood | Estado de ánimo | Estado de ánimo | Mover la mano arriba y abajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Mood | Estado de ánimo | Estado de ánimo | Mover la mano arriba y abajo | `pal_xesto_mood` | nova | Dibuja el gesto de su acción TPR, «Mover la mano arriba y abajo», con lo que nombra la palabra. |
 | Moon | Lúa | Luna | Dibujar una luna redonda en el aire | `pal_moon` | banco | Luna llena amarilla y redonda brillando en la noche. |
 | Moonlight | Luz da lúa | Luz de la luna | Mover las manos despacio y suave | `pal_moonlight` | nova | Media luna nocturna bañando las colinas con un haz de luz pálida. |
-| More than five | Máis de cinco | Más de cinco | Enseñar cinco dedos y uno más | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| More than five | Máis de cinco | Más de cinco | Enseñar cinco dedos y uno más | `pal_xesto_more_than_five` | nova | Dibuja el gesto de su acción TPR, «Enseñar cinco dedos y uno más», con lo que nombra la palabra. |
 | More | Máis | Más | Juntar las puntas de los dedos | `pal_cur_more` | banco | Fluent «Plus»: enseña «more» o su gesto (currículo 2-6, O-20261217-7). |
 | More, please | Máis, por favor | Más, por favor | Juntar las puntas de los dedos de las dos manos | `pal_more_please` | composta | Vaso medio vacío pidiendo un poco más de forma amable. |
 | Morning | Mañá | Mañana | Desperezarse y abrir los ojos despacio | `pal_morning` | nova | Amanecer luminoso de mañana con el sol saliendo y niño desperezándose. |
 | Mosaic | Mosaico | Mosaico | Poner piezas una al lado de otra | `pal_mosaic` | nova | Mosaico de teselas cuadradas de colores variados. |
 | Moss | Musgo | Musgo | Acariciar el musgo con el bebé | `pal_moss` | composta | Capa verde esponjosa de musgo cubriendo una piedra. |
-| Most crabs walk sideways, but the spider crab walks forwards | A maioría dos cangrexos camiña de lado, pero a centola camiña cara adiante | La mayoría de los cangrejos camina de lado, pero la centolla camina hacia delante | Caminar de lado y después hacia delante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Most of us chose the park | A maioría escollemos o parque | La mayoría elegimos el parque | Contar manos y señalar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Most crabs walk sideways, but the spider crab walks forwards | A maioría dos cangrexos camiña de lado, pero a centola camiña cara adiante | La mayoría de los cangrejos camina de lado, pero la centolla camina hacia delante | Caminar de lado y después hacia delante | `pal_xesto_most_crabs_walk_sideways_but_the_spider_crab_walks_forwards` | nova | Dibuja el gesto de su acción TPR, «Caminar de lado y después hacia delante», con lo que nombra la palabra. |
+| Most of us chose the park | A maioría escollemos o parque | La mayoría elegimos el parque | Contar manos y señalar | `pal_xesto_most_of_us_chose_the_park` | nova | Dibuja el gesto de su acción TPR, «Contar manos y señalar», con lo que nombra la palabra. |
 | Most | O que máis | El que más | Señalar el grupo grande | `pal_most` | nova | Tres grupos de piezas con el dedo señalando claramente el grupo con más. |
 | Mother bird | Mamá paxaro | Mamá pájaro | Abrir los brazos como alas que protegen | `pal_mother_bird` | composta | Mamá pájaro protegiendo su nido con los brazos extendidos como alas. |
 | Mother | Nai | Madre | Abrazarse | `pal_cur_mother` | banco | Fluent «Woman»: enseña «mother» o su gesto (currículo 2-6, O-20261217-7). |
@@ -2217,7 +2217,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Move like a robot | Moverse coma un robot | Moverse como un robot | Mover los brazos a golpes | `pal_move_like_a_robot` | nova | Niño moviendo brazos rígidos en ángulo recto como un robot de juguete. |
 | Move the lighter suitcase across floor! | Move a maleta lixeira polo chan! | ¡Mueve la maleta ligera por el suelo! | — | `pal_move` | reutilizada | Frase do STEAM do mes representada pola lámina de «move» (pal_move). |
 | Move | Moverse | Moverse | Mover todo el cuerpo | `pal_move` | composta | Zapatilla en movimiento con flecha hacia delante. |
-| Much taller | Moito máis alto | Mucho más alto | Estirarse mucho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Much taller | Moito máis alto | Mucho más alto | Estirarse mucho | `pal_xesto_much_taller` | nova | Dibuja el gesto de su acción TPR, «Estirarse mucho», con lo que nombra la palabra. |
 | Mud | Lama | Barro | Pisar despacio como si los pies se pegaran al barro | `pal_mud` | nova | Charco de barro marrón con niño pisando despacio con dificultad. |
 | Muddy bank | Beira lamacenta | Orilla embarrada | Pisar con cuidado | `pal_muddy_bank` | nova | Orilla de barro junto al agua con niño caminando despacio por el borde. |
 | Muddy pig | Porco lamacento | Cerdo embarrado | Palmear las manos como en el barro | `pal_muddy_pig` | nova | Cerdito rosa con manchas marrones chapoteando en un charco de barro. |
@@ -2234,7 +2234,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Museum | Museo | Museo | Caminar despacio mirando | `pal_museum` | composta | Edificio clásico de museo y niño paseando despacio observando. |
 | Mushroom | Cogomelo | Seta | Poner las manos en forma de sombrero sobre la cabeza | `pal_mushroom` | banco | Seta roja con lunares blancos. |
 | Mushy peach | Pexego brando | Melocotón blando | Chafar un melocotón maduro | `pal_mushy_peach` | nova | Melocotón maduro aplastado y blando soltando gotas dulces. |
-| Mushy | Esmagado | Machacado | Machacar la castaña con un tenedor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Mushy | Esmagado | Machacado | Machacar la castaña con un tenedor | `pal_xesto_mushy` | nova | Dibuja el gesto de su acción TPR, «Machacar la castaña con un tenedor», con lo que nombra la palabra. |
 | Music box | Caixa de música | Caja de música | Dar cuerda a la caja de música | `pal_music_box` | nova | Caja de música de madera abierta con manivela lateral y notas musicales. |
 | Music | Música | Música | Mover la cabeza al pulso de la música | `pal_music` | composta | Notas musicales junto a auriculares. |
 | Musical chairs | Xogo das cadeiras | Juego de las sillas | Caminar alrededor de las sillas | `pal_musical_chairs` | composta | Silla en el centro con notas musicales y niño caminando alrededor. |
@@ -2246,15 +2246,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | My boat moves far! | O barco vai lonxe! | ¡Mi barco va lejos! | — | `barco` | reutilizada | Frase do STEAM do mes representada pola lámina de «boat» (barco). |
 | My cup on top! | O meu vaso arriba! | ¡Mi vaso encima! | — | `pal_cup` | reutilizada | Frase do STEAM do mes representada pola lámina de «cup» (pal_cup). |
 | My face turns upside down! | A cara vólvese do revés! | ¡Mi cara se gira al revés! | — | `pal_face` | reutilizada | Frase do STEAM do mes representada pola lámina de «face» (pal_face). |
-| My favourite day was the beach | O meu día favorito foi a praia | Mi día favorito fue la playa | Señalar el mar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| My grandma is older than my mum | A miña avoa é maior ca a miña nai | Mi abuela es mayor que mi madre | Señalar alto y menos alto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| My favourite day was the beach | O meu día favorito foi a praia | Mi día favorito fue la playa | Señalar el mar | `pal_xesto_my_favourite_day_was_the_beach` | nova | Dibuja el gesto de su acción TPR, «Señalar el mar», con lo que nombra la palabra. |
+| My grandma is older than my mum | A miña avoa é maior ca a miña nai | Mi abuela es mayor que mi madre | Señalar alto y menos alto | `pal_xesto_my_grandma_is_older_than_my_mum` | nova | Dibuja el gesto de su acción TPR, «Señalar alto y menos alto», con lo que nombra la palabra. |
 | My turn | A miña quenda | Mi turno | — | `pal_my_turn` | composta | Flecha apuntando hacia el propio niño indicando su turno. |
-| My turn, your turn | A miña vez, a túa vez | Mi turno, tu turno | Tocar la propia nariz y la del bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| My turn, your turn | A miña vez, a túa vez | Mi turno, tu turno | Tocar la propia nariz y la del bebé | `pal_xesto_my_turn_your_turn` | nova | Dibuja el gesto de su acción TPR, «Tocar la propia nariz y la del bebé», con lo que nombra la palabra. |
 | My warm light. | A miña luz. | Mi luz cálida. | — | `quente` | reutilizada | Frase do STEAM do mes representada pola lámina de «warm» (quente). |
 | Mystery bag | Bolsa misteriosa | Bolsa misteriosa | Meter la mano sin mirar | `pal_mystery_bag` | nova | Bolsa cerrada opaca con interrogación misteriosa. |
 | Nail brush | Cepillo de unllas | Cepillo de uñas | Frotar las uñas con el cepillo | `pal_nail_brush` | nova | Cepillo de madera con cerdas frotando limpiamente las uñas de la mano. |
 | Nails | Unllas | Uñas | Mirarse las uñas con los dedos estirados | `pal_nails` | nova | Mano abierta mostrando las uñas de los dedos limpias y resaltadas. |
-| Name a feeling | Nomear un sentimento | Nombrar un sentimiento | Señalar una cara | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Name a feeling | Nomear un sentimento | Nombrar un sentimiento | Señalar una cara | `pal_xesto_name_a_feeling` | nova | Dibuja el gesto de su acción TPR, «Señalar una cara», con lo que nombra la palabra. |
 | Name tag | Etiqueta do nome | Etiqueta del nombre | Señalar la etiqueta con el nombre | `pal_name_tag` | nova | Etiqueta de identificación sin texto con franjas limpias señalada. |
 | Name | Nome | Nombre | Poner la mano en el pecho al decir el propio nombre | `pal_cur_name` | banco | Fluent «Name badge»: enseña «name» o su gesto (currículo 2-6, O-20261217-7). |
 | Nanny | Coidadora | Cuidadora | Señalar a la persona que cuida | `pal_nanny` | nova | Cuidadora llevando el carrito infantil señalada amablemente. |
@@ -2265,8 +2265,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Nappy | Cueiro | Pañal | Dar palmaditas suaves al pañal al cambiarlo | `vocab_61` | reutilizada | Pañal limpio del set propio. |
 | Narrow street | Rúa estreita | Calle estrecha | Juntar las manos cerca | `pal_narrow_street` | nova | Callejuela estrecha encajada entre dos casas muy juntas. |
 | Narrow | Estreito | Estrecho | Manos muy juntas | `pal_cur_narrow` | banco | Fluent «Straight ruler»: enseña «narrow» o su gesto (currículo 2-6, O-20261217-7). |
-| Natural | Natural | Natural | Tocar una hoja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Nature reserve | Espazo protexido | Espacio protegido | Abrazar el aire con cuidado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Natural | Natural | Natural | Tocar una hoja | `pal_xesto_natural` | nova | Dibuja el gesto de su acción TPR, «Tocar una hoja», con lo que nombra la palabra. |
+| Nature reserve | Espazo protexido | Espacio protegido | Abrazar el aire con cuidado | `pal_xesto_nature_reserve` | nova | Dibuja el gesto de su acción TPR, «Abrazar el aire con cuidado», con lo que nombra la palabra. |
 | Nature | Natureza | Naturaleza | Abrir los brazos al aire libre | `pal_nature` | composta | Montaña, árbol y niño respirando el aire libre con los brazos abiertos. |
 | Near | Preto | Cerca | Acercar las manos hasta casi tocarse | `pal_near` | nova | Dos figuras muy juntas acercándose casi hasta tocarse. |
 | Nearby shop | Tenda próxima | Tienda cercana | Señalar cerca | `pal_nearby_shop` | nova | Niño justo al lado de la tienda cercana señalándola de cerca. |
@@ -2288,19 +2288,19 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Never touch hot glass! | Nunca toques cristal quente! | ¡Nunca toques cristal caliente! | — | `pal_touch` | reutilizada | Frase do STEAM do mes representada pola lámina de «touch» (pal_touch). |
 | New school | Escola nova | Escuela nueva | Caminar con una mochila | `pal_cur_new_school` | banco | Fluent «School»: enseña «new school» o su gesto (currículo 2-6, O-20261217-7). |
 | New Year | Ano novo | Año nuevo | Saltar al decir «año nuevo» | `pal_new_year` | composta | Reloj en medianoche, confeti de celebración y niño saltando de alegría. |
-| New | Novo, nova | Nuevo, nueva | Mostrar algo con las manos como si fuera un regalo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| New | Novo, nova | Nuevo, nueva | Mostrar algo con las manos como si fuera un regalo | `pal_xesto_new` | nova | Dibuja el gesto de su acción TPR, «Mostrar algo con las manos como si fuera un regalo», con lo que nombra la palabra. |
 | Newborn baby | Bebé recén nado | Bebé recién nacido | Acunar en los brazos | `pal_newborn_baby` | nova | Bebé recién nacido envuelto en su mantita. |
 | Newborn | Recén nado | Recién nacido | Acurrucarse muy pequeño | `pal_newborn` | composta | Bebé recién nacido muy pequeñito envuelto con suavidad. |
 | Next in line | O seguinte | El siguiente | Señalar adelante | `pal_next_in_line` | nova | Fila de niños caminando con flecha señalando al siguiente en turno. |
-| Next month | O mes que vén | El mes que viene | Señalar adelante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Next month | O mes que vén | El mes que viene | Señalar adelante | `pal_xesto_next_month` | nova | Dibuja el gesto de su acción TPR, «Señalar adelante», con lo que nombra la palabra. |
 | Next stop | Seguinte parada | Siguiente parada | Señalar adelante | `pal_next_stop` | nova | Autobús avanzando mientras se señala el poste de la siguiente parada. |
-| Next stop, please | Na seguinte, por favor | En la siguiente, por favor | Pulsar el botón | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Next to me | Ao meu carón | A mi lado | Dar unas palmaditas en el suelo al lado de uno mismo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Next stop, please | Na seguinte, por favor | En la siguiente, por favor | Pulsar el botón | `pal_xesto_next_stop_please` | nova | Dibuja el gesto de su acción TPR, «Pulsar el botón», con lo que nombra la palabra. |
+| Next to me | Ao meu carón | A mi lado | Dar unas palmaditas en el suelo al lado de uno mismo | `pal_xesto_next_to_me` | nova | Dibuja el gesto de su acción TPR, «Dar unas palmaditas en el suelo al lado de uno mismo», con lo que nombra la palabra. |
 | Next to | Ao lado | Al lado | Ponerse al lado | `pal_cur_next_to` | banco | Fluent «Left-right arrow»: enseña «next to» o su gesto (currículo 2-6, O-20261217-7). |
-| Next year I will learn to read books by myself | O ano que vén aprenderei a ler libros eu só | El año que viene aprenderé a leer libros yo solo | Abrir un libro imaginario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Next year I will read more books | O ano que vén lerei máis libros | El año que viene leeré más libros | Abrir un libro imaginario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Next year we will be the oldest | O ano que vén seremos os maiores | El año que viene seremos los mayores | Estirarse de puntillas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Next year | O ano que vén | El año que viene | Señalar adelante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Next year I will learn to read books by myself | O ano que vén aprenderei a ler libros eu só | El año que viene aprenderé a leer libros yo solo | Abrir un libro imaginario | `pal_xesto_next_year_i_will_learn_to_read_books_by_myself` | nova | Dibuja el gesto de su acción TPR, «Abrir un libro imaginario», con lo que nombra la palabra. |
+| Next year I will read more books | O ano que vén lerei máis libros | El año que viene leeré más libros | Abrir un libro imaginario | `pal_xesto_next_year_i_will_read_more_books` | nova | Dibuja el gesto de su acción TPR, «Abrir un libro imaginario», con lo que nombra la palabra. |
+| Next year we will be the oldest | O ano que vén seremos os maiores | El año que viene seremos los mayores | Estirarse de puntillas | `pal_xesto_next_year_we_will_be_the_oldest` | nova | Dibuja el gesto de su acción TPR, «Estirarse de puntillas», con lo que nombra la palabra. |
+| Next year | O ano que vén | El año que viene | Señalar adelante | `pal_xesto_next_year` | nova | Dibuja el gesto de su acción TPR, «Señalar adelante», con lo que nombra la palabra. |
 | Next | Seguinte | Siguiente | Señalar lo que viene | `pal_cur_next` | banco | Fluent «Next track button»: enseña «next» o su gesto (currículo 2-6, O-20261217-7). |
 | Nibble | Rillar | Mordisquear | Hacer que un peluche mordisquee la mano | `pal_nibble` | nova | Ratoncito mordisqueando suavemente una cuña de queso amarillo. |
 | Nice kitty | Que gatiño tan bo | Qué gatito tan bueno | Acariciar al gatito y sonreír | `pal_nice_kitty` | composta | Gatito tranquilo recibiendo una caricia suave en el lomo. |
@@ -2308,7 +2308,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Night night | Boas noites | Buenas noches | Apaga la linterna suavemente al terminar la proyección. | `pal_02_night_night` | nova | Lúa, estrelas e cama arroupada para Night night. |
 | Night sky | Ceo de noite | Cielo de noche | Señalar las estrellas | `pal_cur_night_sky` | banco | Fluent «Night with stars»: enseña «night sky» o su gesto (currículo 2-6, O-20261217-7). |
 | Night | Noite | Noche | Cerrar las manos delante de los ojos como cortinas | `pal_night` | banco | Cielo nocturno oscuro con luna y estrellas: noche. |
-| Nimble | Áxil | Ágil | Mover los dedos rápido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Nimble | Áxil | Ágil | Mover los dedos rápido | `pal_xesto_nimble` | nova | Dibuja el gesto de su acción TPR, «Mover los dedos rápido», con lo que nombra la palabra. |
 | No, thank you | Non, grazas | No, gracias | Negar con la cabeza despacio y sonreír | `pal_no_thank_you` | composta | Mano levantada declinando amablemente el ofrecimiento. |
 | Nod | Asentir | Asentir | Mover la cabeza arriba y abajo despacio | `pal_nod` | nova | Niño asintiendo arriba y abajo con flecha vertical doble junto a la cabeza. |
 | Noise | Ruído | Ruido | Taparse los oídos | `pal_cur_noise` | banco | Fluent «Loudspeaker»: enseña «noise» o su gesto (currículo 2-6, O-20261217-7). |
@@ -2317,16 +2317,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Noisy | Ruidoso, ruidosa | Ruidoso, ruidosa | Golpear el suelo con los pies y luego parar | `pal_noisy` | nova | Niño golpeando fuerte el suelo haciendo mucho ruido. |
 | Nose to nose | Nariz con nariz | Nariz con nariz | Tocar nariz con nariz | `pal_nose_to_nose` | nova | Dos caras de perfil acercando sus narices hasta tocarse punta con punta. |
 | Nose | Nariz | Nariz | Tocar la punta de la nariz | `pal_nose` | banco | Nariz de perfil en tono piel. |
-| Nostalgic | Nostálxico | Nostálgico | Sonreír mirando atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Not too hot | Non moi quente | No muy caliente | Tocar y retirar el dedo despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Nostalgic | Nostálxico | Nostálgico | Sonreír mirando atrás | `pal_xesto_nostalgic` | nova | Dibuja el gesto de su acción TPR, «Sonreír mirando atrás», con lo que nombra la palabra. |
+| Not too hot | Non moi quente | No muy caliente | Tocar y retirar el dedo despacio | `pal_xesto_not_too_hot` | nova | Dibuja el gesto de su acción TPR, «Tocar y retirar el dedo despacio», con lo que nombra la palabra. |
 | Notebook | Caderno | Cuaderno | Anotar en el aire | `pal_notebook` | banco | Cuaderno escolar con espiral. |
-| Notice feelings | Fixarse nos sentimentos | Fijarse en los sentimientos | Mirar la cara de un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Notice feelings | Fixarse nos sentimentos | Fijarse en los sentimientos | Mirar la cara de un amigo | `pal_xesto_notice_feelings` | nova | Dibuja el gesto de su acción TPR, «Mirar la cara de un amigo», con lo que nombra la palabra. |
 | Notice | Darse conta | Darse cuenta | Parar y señalar | `pal_cur_notice` | banco | Fluent «Eyes»: enseña «notice» o su gesto (currículo 2-6, O-20261217-7). |
 | Now draw that tiny hair! | Agora debuxa ese pelo pequeno! | ¡Ahora dibuja ese pelo pequeño! | — | `pal_draw` | reutilizada | Frase do STEAM do mes representada pola lámina de «draw» (pal_draw). |
 | Now I am folding the butterfly. | Agora estou dobrando a bolboreta. | Ahora estoy doblando la mariposa. | — | `pal_fold` | reutilizada | Frase do STEAM do mes representada pola lámina de «fold» (pal_fold). |
 | Now the sun sits high. | Agora o sol está alto. | Ahora el sol está alto. | — | `pal_sun` | reutilizada | Frase do STEAM do mes representada pola lámina de «sun» (pal_sun). |
 | Nudge | Empurrar suave | Empujar suave | Empujar la pelota con un dedo | `pal_nudge` | nova | Empujoncito suave con el dedo para hacer rodar la pelota. |
-| Number line | Recta numérica | Recta numérica | Caminar por una línea contando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Number line | Recta numérica | Recta numérica | Caminar por una línea contando | `pal_xesto_number_line` | nova | Dibuja el gesto de su acción TPR, «Caminar por una línea contando», con lo que nombra la palabra. |
 | Nurse | Enfermeira | Enfermera | Poner una tirita | `pal_cur_nurse` | banco | Fluent «Health worker»: enseña «nurse» o su gesto (currículo 2-6, O-20261217-7). |
 | Nursery rhyme | Cantiga infantil | Canción infantil | Cantar una canción infantil | `pal_nursery_rhyme` | composta | Libro abierto de canciones infantiles acompañado de notas musicales. |
 | Nursery | Escola infantil | Escuela infantil | Señalar la puerta de la escuela al llegar | `pal_nursery` | composta | Edificio colorido de la escuela infantil con puerta acogedora. |
@@ -2343,16 +2343,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Ocean floor | Fondo do mar | Fondo del mar | Manos que bajan hasta el suelo | `pal_cur_ocean_floor` | banco | Fluent «Coral»: enseña «ocean floor» o su gesto (currículo 2-6, O-20261217-7). |
 | Ocean | Océano | Océano | Abrir los brazos muy grandes | `pal_ocean` | composta | Gran océano azul abierto mostrado por las olas extensas y la ballena. |
 | Octopus | Polbo | Pulpo | Mover los brazos y los dedos como ocho patas | `pal_octopus` | banco | Pulpo rosado con tentáculos. |
-| Odd | Impar | Impar | Enseñar tres dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Off-stage | Fóra de escena | Fuera de escena | Agacharse detrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Odd | Impar | Impar | Enseñar tres dedos | `pal_xesto_odd` | nova | Dibuja el gesto de su acción TPR, «Enseñar tres dedos», con lo que nombra la palabra. |
+| Off-stage | Fóra de escena | Fuera de escena | Agacharse detrás | `pal_xesto_off_stage` | nova | Dibuja el gesto de su acción TPR, «Agacharse detrás», con lo que nombra la palabra. |
 | Oh no, it wobbles! | Ai non, abanea! | ¡Ay no, se tambalea! | — | `pal_wobble` | reutilizada | Frase do STEAM do mes representada pola lámina de «wobble» (pal_wobble). |
 | Oink, oink! | Oinc, oinc! | ¡Oinc, oinc! | Levantar la nariz con un dedo y decir «oinc, oinc» | `pal_oink_oink` | composta | Cerdito gruñendo con ondas de sonido sonoras. |
 | Old days | Antigamente | Antiguamente | Andar como un abuelo | `pal_cur_old_days` | banco | Fluent «Old key»: enseña «old days» o su gesto (currículo 2-6, O-20261217-7). |
 | Old MacDonald had a farm | O vello MacDonald tiña unha granxa | El viejo MacDonald tenía una granja | Cantar y hacer los animales | `pal_old_macdonald_had_a_farm` | composta | Granja con vaca, pato y notas musicales cantando la canción de la granja. |
 | Old town | Casco vello | Casco viejo | Caminar por calles estrechas | `pal_old_town` | composta | Calle estrecha entre casitas antiguas con niño paseando por medio. |
 | Old | Vello, vella | Viejo, vieja | Soplar el polvo de un libro viejo imaginario | `pal_old` | nova | Soplando la nube de polvo de un libro muy viejo para limpiarlo. |
-| Older | Maior | Mayor | Medirse la altura con la mano por encima de la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Oldest | O máis vello | El más viejo | Señalar arriba en el álbum | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Older | Maior | Mayor | Medirse la altura con la mano por encima de la cabeza | `pal_xesto_older` | nova | Dibuja el gesto de su acción TPR, «Medirse la altura con la mano por encima de la cabeza», con lo que nombra la palabra. |
+| Oldest | O máis vello | El más viejo | Señalar arriba en el álbum | `pal_xesto_oldest` | nova | Dibuja el gesto de su acción TPR, «Señalar arriba en el álbum», con lo que nombra la palabra. |
 | Olive tree | Oliveira | Olivo | Estirar los brazos como ramas viejas | `pal_olive_tree` | nova | Olivo de tronco retorcido y hojas verdes cargado de aceitunas. |
 | Olive | Oliva | Aceituna | Coger una aceituna con los dedos | `pal_olive` | banco | Aceituna verde brillante. |
 | On and off | Aceso e apagado | Encendido y apagado | Encender y apagar dos veces | `pal_on_and_off` | nova | Bombilla amarilla encendida a la izquierda y bombilla apagada a la derecha. |
@@ -2363,36 +2363,36 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | On the ice | No xeo | En el hielo | Caminar con cuidado | `pal_on_the_ice` | composta | Superficie helada azul claro con niño caminando con brazos abiertos para no resbalar. |
 | On the sofa | No sofá | En el sofá | Sentarse en un sofá imaginario y estirar las piernas | `pal_on_the_sofa` | composta | Sofá acogedor con niño sentado cómodamente. |
 | On the tree | Na árbore | En el árbol | Colgar adornos en un árbol que hace una compañera | `pal_on_the_tree` | nova | Árbol verde decorado con bolas de colores colgadas en sus ramas. |
-| On time | Á hora | A tiempo | Señalar el reloj y sonreír | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| On time | Á hora | A tiempo | Señalar el reloj y sonreír | `pal_xesto_on_time` | nova | Dibuja el gesto de su acción TPR, «Señalar el reloj y sonreír», con lo que nombra la palabra. |
 | On tiptoe | De puntiñas | De puntillas | Caminar de puntillas | `pal_on_tiptoe` | nova | Niño levantando los talones para caminar muy alto de puntillas. |
 | On | Posto | Puesto | Poner algo encima | `pal_on` | nova | Lámpara de mesa encendida irradiando luz amarilla. |
 | Once upon a time | Era unha vez | Érase una vez | Abrir los brazos despacio como quien abre un cuento | `pal_once_upon_a_time` | composta | Libro abierto de cuentos donde empieza la historia del castillo. |
 | One big bubble! | Unha burbulla grande! | ¡Una burbuja grande! | — | `pal_big` | reutilizada | Frase do STEAM do mes representada pola lámina de «big» (pal_big). |
-| One by one | Un a un | Uno a uno | Tocar el hombro de cada niño o niña, de una en una | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| One by one | Un a un | Uno a uno | Tocar el hombro de cada niño o niña, de una en una | `pal_xesto_one_by_one` | nova | Dibuja el gesto de su acción TPR, «Tocar el hombro de cada niño o niña, de una en una», con lo que nombra la palabra. |
 | One fish, two fish | Un peixe, dous peixes | Un pez, dos peces | Enseñar una mano y luego las dos | `pal_one_fish_two_fish` | nova | Un pez naranja a la izquierda y dos peces azules nadando a la derecha. |
-| One for you, one for me | Un para ti, un para min | Uno para ti, uno para mí | Repartir dos bloques | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| One for you, one for me | Un para ti, un para min | Uno para ti, uno para mí | Repartir dos bloques | `pal_xesto_one_for_you_one_for_me` | nova | Dibuja el gesto de su acción TPR, «Repartir dos bloques», con lo que nombra la palabra. |
 | One leaf, two leaves | Unha folla, dúas follas | Una hoja, dos hojas | Enseñar una hoja y luego dos | `pal_one_leaf_two_leaves` | nova | Una hoja verde a un lado y dos hojas verdes al otro lado. |
 | One more bite | Un bocado máis | Un bocado más | Enseñar un dedo y dar otro bocado | `pal_one_more_bite` | nova | Cuchara con un último bocado de comida junto al gesto de un dedo. |
-| One more sleep! | Só unha noite máis! | ¡Solo una noche más! | Enseñar un dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| One more sleep! | Só unha noite máis! | ¡Solo una noche más! | Enseñar un dedo | `pal_xesto_one_more_sleep` | nova | Dibuja el gesto de su acción TPR, «Enseñar un dedo», con lo que nombra la palabra. |
 | One peg, two pegs | Unha pinza, dúas pinzas | Una pinza, dos pinzas | Poner una pinza y luego otra | `pal_one_peg_two_pegs` | nova | Cuerda tendida con una pinza roja a un lado y dos pinzas azules al otro. |
-| One step, two steps | Un paso, dous pasos | Un paso, dos pasos | Dar un paso y luego dos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| One step, two steps | Un paso, dous pasos | Un paso, dos pasos | Dar un paso y luego dos | `pal_xesto_one_step_two_steps` | nova | Dibuja el gesto de su acción TPR, «Dar un paso y luego dos», con lo que nombra la palabra. |
 | One, two, three | Un, dous, tres | Uno, dos, tres | Marca tres dedos antes de soltar la pelota. | `pal_02_one_two_three` | nova | Tres torres en escaleira con 1, 2 e 3 puntos para One, two, three. |
 | One, two, toes | Un, dous, dedos dos pés | Uno, dos, deditos | Contar dos deditos de los pies | `pal_one_two_toes` | nova | Dedo tocando y contando suavemente los deditos de un pie descalzo. |
 | Onion | Cebola | Cebolla | Frotarse los ojos | `pal_cur_onion` | banco | Fluent «Onion»: enseña «onion» o su gesto (currículo 2-6, O-20261217-7). |
 | Oops, it spilled! | Ai, verteuse! | ¡Uy, se ha derramado! | Señalar el agua y reír | `pal_oops_it_spilled` | nova | Vaso volcado de lado dejando todo un charco de agua derramada. |
 | Open and close | Abrir e pechar | Abrir y cerrar | Abre y cierra la mano imitando la película de jabón. | `pal_02_open_close` | nova | Unha caixa aberta á esquerda e pechada á dereita para Open and close. |
 | Open and shut | Abrir e pechar | Abrir y cerrar | Abrir y cerrar las manos | `pal_open_and_shut` | nova | Mano abierta a un lado y puño cerrado al otro alternándose con flechas. |
-| Open hands to agree | Abrir as mans para acordar | Abrir las manos para acordar | Abrir las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Open hands to agree | Abrir as mans para acordar | Abrir las manos para acordar | Abrir las manos | `pal_xesto_open_hands_to_agree` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos», con lo que nombra la palabra. |
 | Open like a flower | Ábrete coma unha flor | Ábrete como una flor | Desde agachados, abrir brazos y manos despacio | `pal_open_like_a_flower` | nova | Flor abriendo sus pétalos hacia arriba y hacia fuera como una flor que florece. |
 | Open the box! | Abre a caixa! | ¡Abre la caja! | — | `pal_open` | reutilizada | Frase do STEAM do mes representada pola lámina de «open» (pal_open). |
 | Open up the fold | Abrir o dobrez | Abrir el doblez | Abrir la hoja despacio | `pal_open_up_the_fold` | nova | Hoja de papel doblada desplegándose abierta por el pliegue central. |
-| Open up | Abrir | Abrir | Romper el papel juntos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Open up | Abrir | Abrir | Romper el papel juntos | `pal_xesto_open_up` | nova | Dibuja el gesto de su acción TPR, «Romper el papel juntos», con lo que nombra la palabra. |
 | Open wide | Abrir ben | Abrir bien | Abrir mucho la boca con el bebé | `pal_open_wide` | nova | Cara abriendo bien grande la boca frente a una cuchara. |
 | Open your beak | Abrir o bico | Abrir el pico | Abrir mucho la boca | `pal_open_your_beak` | nova | Polluelo en el nido abriendo muy grande su pico naranja. |
 | Open your mouth wide | Abrir moito a boca | Abrir mucho la boca | Abrir la boca como un león | `pal_open_your_mouth_wide` | nova | León con melena abriendo mucho la boca mostrando un gran bostezo o rugido. |
 | Open | Abrir | Abrir | Abrir las manos despacio como una flor | `pal_open` | nova | Puerta abierta hacia fuera con flecha clara indicando abrir. |
-| Open, shut them | Ábreas, péchaas | Ábrelas, ciérralas | Abrir y cerrar las manos cantando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Open-minded | De mente aberta | De mente abierta | Abrir las manos desde la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Open, shut them | Ábreas, péchaas | Ábrelas, ciérralas | Abrir y cerrar las manos cantando | `pal_xesto_open_shut_them` | nova | Dibuja el gesto de su acción TPR, «Abrir y cerrar las manos cantando», con lo que nombra la palabra. |
+| Open-minded | De mente aberta | De mente abierta | Abrir las manos desde la cabeza | `pal_xesto_open_minded` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos desde la cabeza», con lo que nombra la palabra. |
 | Opinion | Opinión | Opinión | Poner la mano en el pecho y hablar | `pal_cur_opinion` | banco | Fluent «Thought balloon»: enseña «opinion» o su gesto (currículo 2-6, O-20261217-7). |
 | Opposite | De fronte | Enfrente | Señalar el otro lado | `pal_opposite` | nova | Dos casas frente a frente al otro lado de la calle con flechas opuestas. |
 | Orange slice | Gallo de laranxa | Gajo de naranja | Enseñar un gajo de naranja | `pal_orange_slice` | banco | Naranja fresca en gajos. |
@@ -2400,27 +2400,27 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Orbit | Órbita | Órbita | Caminar en círculo alrededor | `pal_orbit` | composta | Planeta azul siguiendo su órbita en círculo alrededor del Sol. |
 | Orchard | Horta de froiteiras | Huerto de frutales | Estirarse a coger fruta | `pal_orchard` | nova | Huerto de tres árboles frutales cargados de manzanas, naranjas y peras. |
 | Order | Orde | Orden | Poner tres cosas en fila | `pal_order` | nova | Tres piezas ordenadas de menor a mayor en estricta secuencia. |
-| Organised | Organizado | Organizado | Poner las cosas en fila | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Organised | Organizado | Organizado | Poner las cosas en fila | `pal_xesto_organised` | nova | Dibuja el gesto de su acción TPR, «Poner las cosas en fila», con lo que nombra la palabra. |
 | Ornament | Adorno | Adorno | Colgar un adorno | `pal_ornament` | nova | Adorno brillante rojo con franjas doradas y cinta para colgar. |
 | Other | Outro | Otro | Señalar al lado | `pal_cur_other` | banco | Fluent «Busts in silhouette»: enseña «other» o su gesto (currículo 2-6, O-20261217-7). |
 | Otter | Lontra | Nutria | Nadar de espaldas con las manos en la barriga | `pal_otter` | banco | Nutria marrón tumbada. |
 | Our shadow will grow long. | A nosa sombra medrará. | Nuestra sombra crecerá. | — | `pal_shadow` | reutilizada | Frase do STEAM do mes representada pola lámina de «shadow» (pal_shadow). |
 | Out of breath | Sen alento | Sin aliento | Respirar fuerte después de correr | `pal_out_of_breath` | nova | Niño apoyado en las rodillas resoplando fuerte después de correr. |
-| Out of sight | Fóra da vista | Fuera de la vista | Taparse detrás de las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Out of sight | Fóra da vista | Fuera de la vista | Taparse detrás de las manos | `pal_xesto_out_of_sight` | nova | Dibuja el gesto de su acción TPR, «Taparse detrás de las manos», con lo que nombra la palabra. |
 | Out of the basket | Fóra da cesta | Fuera de la cesta | Sacar un objeto de la cesta | `pal_out_of_the_basket` | nova | Pelota roja saliendo hacia fuera de una cesta de mimbre. |
 | Out of the egg | Fóra do ovo | Fuera del huevo | Salir encogido y estirarse | `pal_out_of_the_egg` | nova | Pollito amarillo saliendo hacia arriba del cascarón partido. |
 | Out of the puddle | Fóra da poza | Fuera del charco | Saltar y salir | `pal_out_of_the_puddle` | nova | Niño saltando desde el charco hasta quedar seco fuera. |
-| Out of tune | Desafinado | Desafinado | Hacer una mueca graciosa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Out you come | Fóra da auga | Fuera del agua | Sacar al bebé de la bañera | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Out of tune | Desafinado | Desafinado | Hacer una mueca graciosa | `pal_xesto_out_of_tune` | nova | Dibuja el gesto de su acción TPR, «Hacer una mueca graciosa», con lo que nombra la palabra. |
+| Out you come | Fóra da auga | Fuera del agua | Sacar al bebé de la bañera | `pal_xesto_out_you_come` | nova | Dibuja el gesto de su acción TPR, «Sacar al bebé de la bañera», con lo que nombra la palabra. |
 | Outside | Fóra | Fuera | Salir por una puerta | `pal_cur_outside` | banco | Fluent «Sun behind small cloud»: enseña «outside» o su gesto (currículo 2-6, O-20261217-7). |
 | Oven | Forno | Horno | Abrir la puerta del horno | `pal_cur_oven` | banco | Fluent «Cooking»: enseña «oven» o su gesto (currículo 2-6, O-20261217-7). |
-| Over or under? | Por riba ou por debaixo? | ¿Por encima o por debajo? | Señalar arriba y abajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Over or under? | Por riba ou por debaixo? | ¿Por encima o por debajo? | Señalar arriba y abajo | `pal_xesto_over_or_under` | nova | Dibuja el gesto de su acción TPR, «Señalar arriba y abajo», con lo que nombra la palabra. |
 | Over the log | Por riba do tronco | Por encima del tronco | Pasar la pierna por encima | `pal_over_the_log` | nova | Niño pasando la pierna por encima de un tronco caído en el prado. |
 | Over the stone | Por riba da pedra | Por encima de la piedra | Pasar por encima de una piedra imaginaria con un paso largo | `pal_over_the_stone` | nova | Niño dando una zancada larga por encima de una piedra grande. |
 | Over the waves | Por riba das ondas | Por encima de las olas | Pasar la mano por encima en ondas | `pal_over_the_waves` | nova | Barquito pasando por encima de grandes olas azules siguiendo un arco. |
 | Overflowing | Desbordando | Rebosando | Llenar el vaso hasta que rebose | `pal_overflowing` | nova | Vaso completamente lleno con el agua desbordándose por ambos bordes. |
 | Overpass | Paso superior | Paso elevado | Pasar la mano por encima | `pal_overpass` | nova | Puente peatonal en arco pasando por encima de la carretera. |
-| Overwhelmed | Desbordado | Abrumado | Poner las manos en la cabeza y respirar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Overwhelmed | Desbordado | Abrumado | Poner las manos en la cabeza y respirar | `pal_xesto_overwhelmed` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en la cabeza y respirar», con lo que nombra la palabra. |
 | Owl hoot | Canto do moucho | Ululato del búho | Hacer «uuu» bajito | `pal_owl_hoot` | composta | Búho ululando en la noche con ondas suaves. |
 | Owl | Moucho | Búho | Hacer grandes ojos redondos con los dedos | `pal_owl` | banco | Búho marrón de ojos grandes. |
 | Pack books and coat into suitcase! | Mete libros e abrigo na maleta! | ¡Mete libros y abrigo en la maleta! | — | `pal_pack` | reutilizada | Frase do STEAM do mes representada pola lámina de «pack» (pal_pack). |
@@ -2460,19 +2460,19 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Partner | Compañeiro | Compañero | Dar la mano a quien está al lado | `pal_cur_partner` | banco | Fluent «Handshake»: enseña «partner» o su gesto (currículo 2-6, O-20261217-7). |
 | Party blower | Matasogras | Matasuegras | Soplar el matasuegras cerca del bebé | `pal_party_blower` | banco | Accesorio festivo de soplar. |
 | Party | Festa | Fiesta | Dar vueltas en el sitio moviendo las manos | `pal_party` | banco | Cañón de fiesta con confeti. |
-| Pass around | Pasar de man en man | Pasar de mano en mano | Pasar al bebé con cuidado al abuelo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Pass it, please | Pásamo, por favor | Pásamelo, por favor | Extender la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Pass me a peg | Pásame unha pinza | Pásame una pinza | Extender la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Pass around | Pasar de man en man | Pasar de mano en mano | Pasar al bebé con cuidado al abuelo | `pal_xesto_pass_around` | nova | Dibuja el gesto de su acción TPR, «Pasar al bebé con cuidado al abuelo», con lo que nombra la palabra. |
+| Pass it, please | Pásamo, por favor | Pásamelo, por favor | Extender la mano | `pal_xesto_pass_it_please` | nova | Dibuja el gesto de su acción TPR, «Extender la mano», con lo que nombra la palabra. |
+| Pass me a peg | Pásame unha pinza | Pásame una pinza | Extender la mano | `pal_xesto_pass_me_a_peg` | nova | Dibuja el gesto de su acción TPR, «Extender la mano», con lo que nombra la palabra. |
 | Pass the ball | Pasar a pelota | Pasar la pelota | Pasar la pelota al de al lado | `pal_pass_the_ball` | composta | Pasando la pelota de un niño a otro con las manos. |
 | Pass the baton | Pasar o testemuño | Pasar el testigo | Dar el palo al siguiente | `pal_pass_the_baton` | nova | Dos corredores entregándose el testigo amarillo en carrera de relevos. |
 | Pass the plate | Pasar o prato | Pasar el plato | Pasar el plato al siguiente | `pal_pass_the_plate` | nova | Plato deslizándose sobre la mesa de una persona a la siguiente. |
 | Pass | Pasar | Pasar | Pasar un plato imaginario a quien está al lado | `pal_pass` | nova | Dos niños pasándose un plato de mano a mano. |
 | Passenger | Pasaxeiro | Pasajero | Sentarse y agarrarse | `pal_cur_passenger` | banco | Fluent «Seat»: enseña «passenger» o su gesto (currículo 2-6, O-20261217-7). |
 | Past | Pasado | Pasado | Mano por encima del hombro | `pal_cur_past` | banco | Fluent «Hourglass done»: enseña «past» o su gesto (currículo 2-6, O-20261217-7). |
-| Pastel | Pastel | Pastel | Mover las manos suave | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Pastel | Pastel | Pastel | Mover las manos suave | `pal_xesto_pastel` | nova | Dibuja el gesto de su acción TPR, «Mover las manos suave», con lo que nombra la palabra. |
 | Pat down | Aplanar | Aplanar | Aplanar la masa con la mano | `pal_pat_down` | nova | Mano abierta aplanando suavemente hacia abajo un montón de arena o masa. |
 | Pat dry | Secar a palmadiñas | Secar a toquecitos | Secar la piel a toquecitos | `pal_pat_dry` | nova | Toalla suave secando a toquecitos las gotas de agua sobre el brazo. |
-| Pat softly | Palmear suave | Dar palmaditas suaves | Dar palmaditas en la espalda suavemente | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Pat softly | Palmear suave | Dar palmaditas suaves | Dar palmaditas en la espalda suavemente | `pal_xesto_pat_softly` | nova | Dibuja el gesto de su acción TPR, «Dar palmaditas en la espalda suavemente», con lo que nombra la palabra. |
 | Pat the ball | Palmear a pelota | Palmear la pelota | Palmear la pelota con la mano abierta | `pal_pat_the_ball` | nova | Mano abierta dando palmaditas desde arriba a una pelota azul. |
 | Pat the sand | Palmear a area | Palmear la arena | Palmear la arena con la mano | `pal_pat_the_sand` | nova | Mano palmeando suavemente la arena dorada de la playa. |
 | Pat | Dar palmadiñas | Dar palmaditas | Dar palmaditas suaves a un animal imaginario | `pal_pat` | nova | Mano dando palmaditas suaves sobre el lomo de un perrito. |
@@ -2486,10 +2486,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Pay | Pagar | Pagar | Dar monedas imaginarias | `pal_pay` | nova | Monedas doradas entregándose sobre un mostrador para pagar. |
 | Pea | Chícharo | Guisante | Coger algo pequeñito | `pal_pea` | banco | Vaina verde abierta con guisantes redondos. |
 | Peace table | Mesa da paz | Mesa de la paz | Sentarse frente a frente | `pal_peace_table` | composta | Dos niños sentados frente a frente en la mesa de la paz con una paloma. |
-| Peaceful mind | Mente tranquila | Mente tranquila | Cerrar los ojos y respirar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Peaceful mind | Mente tranquila | Mente tranquila | Cerrar los ojos y respirar | `pal_xesto_peaceful_mind` | nova | Dibuja el gesto de su acción TPR, «Cerrar los ojos y respirar», con lo que nombra la palabra. |
 | Peaceful park | Parque tranquilo | Parque tranquilo | Respirar hondo en el parque | `pal_peaceful_park` | nova | Parque tranquilo con árbol frondoso, banco de madera y pájaro. |
-| Peaceful solution | Solución pacífica | Solución pacífica | Darse la mano sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Peaceful | Tranquilo | Sereno | Respirar despacio con el bebé en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Peaceful solution | Solución pacífica | Solución pacífica | Darse la mano sonriendo | `pal_xesto_peaceful_solution` | nova | Dibuja el gesto de su acción TPR, «Darse la mano sonriendo», con lo que nombra la palabra. |
+| Peaceful | Tranquilo | Sereno | Respirar despacio con el bebé en el pecho | `pal_xesto_peaceful` | nova | Dibuja el gesto de su acción TPR, «Respirar despacio con el bebé en el pecho», con lo que nombra la palabra. |
 | Peach | Pexego | Melocotón | Acariciar la piel del melocotón | `pal_peach` | banco | Melocotón rosado y naranja con hoja. |
 | Pear | Pera | Pera | Dibujar en el aire la forma de una pera | `pal_pear` | banco | Pera verde madura. |
 | Peas | Chícharos | Guisantes | Coger guisantes con los dedos | `pal_peas` | nova | Vaina verde abierta mostrando cuatro guisantes redondos en fila. |
@@ -2536,7 +2536,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Picnic | Merenda no campo | Pícnic | Extender un mantel imaginario y sentarse alrededor | `pal_picnic` | composta | Mantel de pícnic a cuadros sobre el prado con cesta, sándwich y manzana. |
 | Picture book | Libro de imaxes | Libro de imágenes | Pasar las páginas | `pal_picture_book` | nova | Libro infantil abierto mostrando grandes dibujos coloridos sin texto. |
 | Picture | Debuxo | Dibujo | Hacer un marco con las manos y mirar a través | `pal_picture` | banco | Cuadro enmarcado con paisaje para mirar a través. |
-| Piece by piece | Anaco a anaco | Trozo a trozo | Dar la fruta trozo a trozo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Piece by piece | Anaco a anaco | Trozo a trozo | Dar la fruta trozo a trozo | `pal_xesto_piece_by_piece` | nova | Dibuja el gesto de su acción TPR, «Dar la fruta trozo a trozo», con lo que nombra la palabra. |
 | Pier | Peirao | Muelle | Caminar hasta el final del muelle | `pal_pier` | nova | Muelle de madera sobre el agua con niño caminando hasta el borde. |
 | Pig | Porco | Cerdo | Empujar la punta de la nariz hacia arriba con un dedo | `pal_pig` | banco | Cerdito rosa de perfil. |
 | Pigeon | Pomba | Paloma | Arrullar y mover la cabeza | `pal_pigeon` | banco | Paloma en vuelo suave. |
@@ -2556,8 +2556,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Pitter-pat | Repenicar | Repiquetear | Golpear con los dedos en el suelo | `pal_pitter_pat` | nova | Gotitas de lluvia repiqueteando suavemente sobre el suelo. |
 | Pitter-patter | Tamborilar | Repiquetear | Golpear con los dedos en la mesa como la lluvia | `pal_pitter_patter` | composta | Lluvia ligera repiqueteando gotita a gotita. |
 | Place | Sitio | Sitio | Señalar el sitio de cada cosa | `pal_place` | nova | Estantería con tres sitios delimitados donde va cada cosa señalados. |
-| Plan ahead | Planificar | Planificar | Señalar adelante en el calendario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Plan B | Plan B | Plan B | Levantar dos dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Plan ahead | Planificar | Planificar | Señalar adelante en el calendario | `pal_xesto_plan_ahead` | nova | Dibuja el gesto de su acción TPR, «Señalar adelante en el calendario», con lo que nombra la palabra. |
+| Plan B | Plan B | Plan B | Levantar dos dedos | `pal_xesto_plan_b` | nova | Dibuja el gesto de su acción TPR, «Levantar dos dedos», con lo que nombra la palabra. |
 | Plan | Plano | Plano | Señalar un plano dibujado | `pal_cur_plan` | banco | Fluent «Clipboard»: enseña «plan» o su gesto (currículo 2-6, O-20261217-7). |
 | plane | avión | avión | — | `pal_pal_plane` | banco | Avión volando en ángulo. |
 | Planet care | Coidado do planeta | Cuidado del planeta | Abrazar una bola del mundo | `pal_planet_care` | composta | Manos abiertas cuidando y sosteniendo el planeta Tierra. |
@@ -2571,25 +2571,25 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Plastic | Plástico | Plástico | Arrugar un plástico | `pal_plastic` | nova | Botella y vaso de plástico translúcidos sobre la mesa. |
 | plate | prato | plato | — | `pal_plate` | nova | Plato redondo limpio visto desde arriba. |
 | Play dough | Plastilina | Plastilina | Hacer una bola de plastilina | `pal_play_dough` | nova | Bolas de plastilina de colores sobre la mesa junto a un rodillo. |
-| Play fair | Xogar limpo | Jugar limpio | Darse la mano antes de jugar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Play fair | Xogar limpo | Jugar limpio | Darse la mano antes de jugar | `pal_xesto_play_fair` | nova | Dibuja el gesto de su acción TPR, «Darse la mano antes de jugar», con lo que nombra la palabra. |
 | Play together | Xogar xuntos | Jugar juntos | Darse las manos | `pal_cur_play_together` | banco | Fluent «People hugging»: enseña «play together» o su gesto (currículo 2-6, O-20261217-7). |
 | Play water music with spoons! | Toca música con culleres! | ¡Toca música con cucharas! | — | `auga` | reutilizada | Frase do STEAM do mes representada pola lámina de «water» (auga). |
 | Play | Xogar | Jugar | Mover el cuerpo con alegría en el sitio | `pal_cur_play` | banco | Fluent «Yo-yo»: enseña «play» o su gesto (currículo 2-6, O-20261217-7). |
 | Player | Xogador | Jugador | Chutar una pelota | `pal_cur_player` | banco | Fluent «Soccer ball»: enseña «player» o su gesto (currículo 2-6, O-20261217-7). |
 | Playful summer | Verán xoguetón | Verano juguetón | Bailar contentos | `pal_playful_summer` | composta | Niño saltando alegre en la playa soleada jugando con pelota. |
-| Playful | Xoguetón, xoguetona | Juguetón, juguetona | Dar pequeños brincos como un cachorro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Playful | Xoguetón, xoguetona | Juguetón, juguetona | Dar pequeños brincos como un cachorro | `pal_xesto_playful` | nova | Dibuja el gesto de su acción TPR, «Dar pequeños brincos como un cachorro», con lo que nombra la palabra. |
 | Playground | Patio | Patio | Salir corriendo al patio | `pal_playground` | banco | Tobogán infantil del patio. |
 | Playmat | Alfombra de xogo | Alfombra de juego | Tumbar al bebé en la alfombra de juego | `pal_playmat` | nova | Alfombra de juegos acolchada con arco de colgantes y bebé encima. |
 | Playtime bell | Timbre do recreo | Timbre del recreo | Hacer «riiing» | `pal_playtime_bell` | nova | Campana dorada del recreo sonando con ondas a ambos lados. |
-| Plentiful | Abundante | Abundante | Abrir los brazos mucho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Plot twist | Sorpresa na historia | Giro en la historia | Girar y abrir la boca | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Plentiful | Abundante | Abundante | Abrir los brazos mucho | `pal_xesto_plentiful` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos mucho», con lo que nombra la palabra. |
+| Plot twist | Sorpresa na historia | Giro en la historia | Girar y abrir la boca | `pal_xesto_plot_twist` | nova | Dibuja el gesto de su acción TPR, «Girar y abrir la boca», con lo que nombra la palabra. |
 | Plough | Arar | Arar | Empujar un arado imaginario caminando despacio | `pal_plough` | composta | Tractor abriendo surco y niño caminando empujando el arado despacio. |
 | Plum | Ameixa | Ciruela | Enseñar la ciruela morada | `pal_plum` | nova | Ciruela morada madura con tallo y hojita verde sobre la mesa. |
 | Pocket | Peto | Bolsillo | Meter las manos en los bolsillos | `pal_pocket` | nova | Bolsillo cosido en pantalón azul con la mano entrando dentro. |
-| Poem | Poema | Poema | Recitar moviendo la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Poetic | Poético | Poético | Mover la mano despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Poem | Poema | Poema | Recitar moviendo la mano | `pal_xesto_poem` | nova | Dibuja el gesto de su acción TPR, «Recitar moviendo la mano», con lo que nombra la palabra. |
+| Poetic | Poético | Poético | Mover la mano despacio | `pal_xesto_poetic` | nova | Dibuja el gesto de su acción TPR, «Mover la mano despacio», con lo que nombra la palabra. |
 | Point at | Sinalar a | Señalar a | Señalar un pájaro | `pal_point_at` | nova | Niño señalando directamente a un pájaro azul en la rama. |
-| Point of view | Punto de vista | Punto de vista | Mirar desde otro lado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Point of view | Punto de vista | Punto de vista | Mirar desde otro lado | `pal_xesto_point_of_view` | nova | Dibuja el gesto de su acción TPR, «Mirar desde otro lado», con lo que nombra la palabra. |
 | Point to the sky | Sinalar o ceo | Señalar el cielo | Señalar arriba | `pal_point_to_the_sky` | nova | Niño en el campo mirando arriba y señalando hacia el cielo. |
 | Point to | Sinalar | Señalar | Señalar la nariz del bebé | `pal_point_to` | nova | Mano señalando suavemente la nariz del bebé sonriente. |
 | Point | Sinalar | Señalar | Señalar con el dedo algo que está cerca | `pal_point` | nova | Dedo índice extendido señalando directamente una pelota cercana. |
@@ -2614,7 +2614,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Pop, bubble! | Pum, burbulla! | ¡Pop, burbuja! | Toca suave con el índice cuando explota la burbuja. | `pal_02_pop_bubble` | nova | Burbulla grande estoupando con raios arredor para Pop, bubble! |
 | Pop, pop, pop! | Pop, pop, pop! | ¡Pop, pop, pop! | Tocar tres burbujas | `pal_pop_pop_pop` | nova | Tres pompas de jabón en el aire mientras el dedo explota una de ellas. |
 | Pop-up toy | Xoguete sorpresa | Juguete sorpresa | Pulsar el botón y ver salir el juguete | `pal_pop_up_toy` | nova | Caja sorpresa con muñeco de muelle saltando al pulsar el botón. |
-| Popping sound | Estalido | Estallido | Hacer «pop» con los labios | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Popping sound | Estalido | Estallido | Hacer «pop» con los labios | `pal_xesto_popping_sound` | nova | Dibuja el gesto de su acción TPR, «Hacer «pop» con los labios», con lo que nombra la palabra. |
 | Pose | Posar | Posar | Sonreír quietos para la foto | `pal_pose` | composta | Niña posando sonriente delante de la cámara de fotos. |
 | Post a letter | Botar unha carta | Echar una carta | Meter una hoja por una ranura | `pal_post_a_letter` | nova | Sobre blanco entrando por la ranura de un buzón rojo de correos. |
 | Postbox | Caixa do correo | Buzón | Meter una carta en el buzón | `pal_postbox` | banco | Buzón rojo de correo. |
@@ -2631,16 +2631,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Pour tea | Servir o té | Servir el té | Inclinar la tetera de juguete | `pal_pour_tea` | composta | Tetera inclinada sirviendo té caliente dentro de la taza. |
 | Pour | Verter | Echar | Echar agua imaginaria de un vaso a otro | `pal_pour` | composta | Jarra azul inclinando agua dentro de un vaso. |
 | Pram | Carriño | Cochecito | Empujar el cochecito despacio | `pal_pram` | nova | Niño empujando despacio un cochecito de paseo con ruedas. |
-| Precious sea | Mar valioso | Mar valioso | Poner las manos en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Precious | Precioso | Precioso | Acariciar la mano del bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Predict what's next | Adiviñar o seguinte | Adivinar lo siguiente | Señalar lo que viene | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Predict | Predicir | Predecir | Tocar la cabeza pensando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Prediction | Predición | Predicción | Tocar la cabeza pensando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Precious sea | Mar valioso | Mar valioso | Poner las manos en el pecho | `pal_xesto_precious_sea` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en el pecho», con lo que nombra la palabra. |
+| Precious | Precioso | Precioso | Acariciar la mano del bebé | `pal_xesto_precious` | nova | Dibuja el gesto de su acción TPR, «Acariciar la mano del bebé», con lo que nombra la palabra. |
+| Predict what's next | Adiviñar o seguinte | Adivinar lo siguiente | Señalar lo que viene | `pal_xesto_predict_what_s_next` | nova | Dibuja el gesto de su acción TPR, «Señalar lo que viene», con lo que nombra la palabra. |
+| Predict | Predicir | Predecir | Tocar la cabeza pensando | `pal_xesto_predict` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza pensando», con lo que nombra la palabra. |
+| Prediction | Predición | Predicción | Tocar la cabeza pensando | `pal_xesto_prediction` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza pensando», con lo que nombra la palabra. |
 | Present | Agasallo | Regalo | Dar un paquete pequeño | `pal_present` | banco | Regalo envuelto con lazo. |
 | Press hands | Premer as mans | Presionar las manos | Presionar la mano en el papel | `pal_press_hands` | nova | Dos manos presionando con fuerza una lámina sobre la mesa. |
 | Press the bell | Premer o timbre | Pulsar el timbre | Pulsar un botón en el aire | `pal_press_the_bell` | nova | Dedo pulsando el botón rojo de un timbre sonando. |
-| Pretend | Facer como que | Hacer como que | Poner cara de misterio y jugar a ser otro animal | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Pretty | Lindo, linda | Lindo, linda | Mirar una flor imaginaria y sonreír | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Pretend | Facer como que | Hacer como que | Poner cara de misterio y jugar a ser otro animal | `pal_xesto_pretend` | nova | Dibuja el gesto de su acción TPR, «Poner cara de misterio y jugar a ser otro animal», con lo que nombra la palabra. |
+| Pretty | Lindo, linda | Lindo, linda | Mirar una flor imaginaria y sonreír | `pal_xesto_pretty` | nova | Dibuja el gesto de su acción TPR, «Mirar una flor imaginaria y sonreír», con lo que nombra la palabra. |
 | Price | Prezo | Precio | Señalar una etiqueta | `pal_cur_price` | banco | Fluent «Label»: enseña «price» o su gesto (currículo 2-6, O-20261217-7). |
 | Prickly | Espiñento | Pinchudo | Acercar y alejar la mano del erizo | `pal_prickly` | nova | Erizo con púas afiladas y mano apartándose con cuidado. |
 | Primary colours | Cores primarias | Colores primarios | Enseñar tres dedos | `pal_primary_colours` | nova | Tres círculos con los colores primarios: rojo, amarillo y azul. |
@@ -2649,12 +2649,12 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Prism | Prisma | Prisma | Mirar la luz en un cristal | `pal_prism` | nova | Prisma triangular de cristal dividiendo la luz blanca en haz multicolor. |
 | Prize | Premio | Premio | Levantar una copa | `pal_cur_prize` | banco | Fluent «Trophy»: enseña «prize» o su gesto (currículo 2-6, O-20261217-7). |
 | Problem | Problema | Problema | Rascarse la cabeza pensando | `pal_problem` | nova | Niño pensativo rascándose la cabeza frente a piezas descolocadas. |
-| Promise card | Tarxeta do compromiso | Tarjeta del compromiso | Posar la mano en la tarjeta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Promise card | Tarxeta do compromiso | Tarjeta del compromiso | Posar la mano en la tarjeta | `pal_xesto_promise_card` | nova | Dibuja el gesto de su acción TPR, «Posar la mano en la tarjeta», con lo que nombra la palabra. |
 | Promise | Prometer | Prometer | Enganchar los meñiques | `pal_cur_promise` | banco | Fluent «Handshake»: enseña «promise» o su gesto (currículo 2-6, O-20261217-7). |
-| Props | Atrezo | Atrezo | Coger objetos imaginarios | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Props | Atrezo | Atrezo | Coger objetos imaginarios | `pal_xesto_props` | nova | Dibuja el gesto de su acción TPR, «Coger objetos imaginarios», con lo que nombra la palabra. |
 | Protect | Protexer | Proteger | Cubrir algo con las manos | `pal_protect` | composta | Escudo protegiendo un brote y una flor bajo la lluvia lateral, sin caras ni personajes. |
 | Protected | Protexido | Protegido | Hacer una cúpula con las manos | `pal_protected` | nova | Cúpula protectora arqueada sobre un brote verde frágil. |
-| Proud of myself | Orgulloso de min | Orgulloso de mí | Poner las manos en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Proud of myself | Orgulloso de min | Orgulloso de mí | Poner las manos en el pecho | `pal_xesto_proud_of_myself` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en el pecho», con lo que nombra la palabra. |
 | Proud parents | Familias orgullosas | Familias orgullosas | Aplaudir fuerte | `pal_proud_parents` | composta | Dos personas adultas aplaudiendo sonrientes y orgullosas. |
 | Proud peacock | Pavo real presumido | Pavo real presumido | Abrir los brazos como un pavo real | `pal_proud_peacock` | composta | Pavo real desplegando su cola en abanico igual que los brazos abiertos. |
 | Proud | Orgulloso, orgullosa | Orgulloso, orgullosa | Levantar la barbilla y caminar como un león | `pal_cur_proud` | banco | Fluent «Smiling face with sunglasses»: enseña «proud» o su gesto (currículo 2-6, O-20261217-7). |
@@ -2683,13 +2683,13 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Puppy | Canciño | Cachorro | Acariciar un cachorro de peluche | `pal_puppy` | banco | Cachorro tierno. |
 | Purple | Morado, morada | Morado, morada | Señalar algo morado en el aula | `pal_purple` | nova | Tres piezas moradas señaladas para identificar el color morado. |
 | Purr | Ronronar | Ronronear | Frotar la mejilla en la mano como un gato contento | `pal_purr` | nova | Gato contento con los ojos entrecerrados frotando su mejilla contra una mano y ronroneando. |
-| Purring | Que ronrona | Que ronronea | Hacer «rrrr» en la barriga | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Purring | Que ronrona | Que ronronea | Hacer «rrrr» en la barriga | `pal_xesto_purring` | nova | Dibuja el gesto de su acción TPR, «Hacer «rrrr» en la barriga», con lo que nombra la palabra. |
 | Push the box! | Empuxa a caixa! | ¡Empuja la caja! | — | `pal_push` | reutilizada | Frase do STEAM do mes representada pola lámina de «push» (pal_push). |
 | Push the fast train! | Empuxa o tren rápido! | ¡Empuja el tren rápido! | — | `pal_push` | reutilizada | Frase do STEAM do mes representada pola lámina de «push» (pal_push). |
 | Push | Empurrar | Empujar | Empujar con las dos manos una pared imaginaria | `pal_push` | composta | Niño empujando una caja pesada hacia delante. |
 | Put arms in | Meter os brazos | Meter los brazos | Meter un brazo y luego el otro | `pal_put_arms_in` | nova | Niño metiendo los brazos por las mangas de una chaqueta verde. |
 | Put away | Gardar | Guardar | Guardar un bloque en su sitio | `pal_put_away` | composta | Guardando las cosas ordenadas dentro de su caja. |
-| Put it back gently | Devolvelo con coidado | Devolverlo con cuidado | Posar algo muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Put it back gently | Devolvelo con coidado | Devolverlo con cuidado | Posar algo muy despacio | `pal_xesto_put_it_back_gently` | nova | Dibuja el gesto de su acción TPR, «Posar algo muy despacio», con lo que nombra la palabra. |
 | Put on your hat! | Pon o gorro | Ponte el gorro | Colocar el gorro en la cabeza mirando el espejo. | `pal_put_on_your_hat` | composta | Niño poniéndose el gorro encima de la cabeza. |
 | Put on your sun hat | Pon o sombreiro | Ponte el sombrero | Ponerse el sombrero al oír la orden | `pal_put_on_your_sun_hat` | composta | Sombrero de sol bajando hacia la cabeza del niño. |
 | Put on | Poñer | Ponerse | Ponerse una prenda imaginaria por la cabeza | `pal_put_on` | composta | Gesto de ponerse una prenda encima del cuerpo. |
@@ -2698,7 +2698,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Put the hat onto head. | Pon o gorro na cabeza. | Ponte el gorro en la cabeza. | — | `pal_hat` | reutilizada | Frase do STEAM do mes representada pola lámina de «hat» (pal_hat). |
 | Put the spoon next. | Pon a culler despois. | Pon la cuchara después. | — | `pal_pal_spoon` | reutilizada | Frase do STEAM do mes representada pola lámina de «spoon» (pal_pal_spoon). |
 | Put up the umbrella | Abre o paraugas | Abre el paraguas | Abrir un paraguas imaginario de golpe | `pal_put_up_the_umbrella` | composta | Paraguas abriéndose hacia arriba de golpe para cubrirse. |
-| Put yourself in their shoes | Poñerse no seu lugar | Ponerse en su lugar | Cambiar de sitio con un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Put yourself in their shoes | Poñerse no seu lugar | Ponerse en su lugar | Cambiar de sitio con un amigo | `pal_xesto_put_yourself_in_their_shoes` | nova | Dibuja el gesto de su acción TPR, «Cambiar de sitio con un amigo», con lo que nombra la palabra. |
 | Put | Pór | Poner | Dejar algo con la mano | `pal_cur_put` | banco | Fluent «Package»: enseña «put» o su gesto (currículo 2-6, O-20261217-7). |
 | Puzzle piece | Peza do crebacabezas | Pieza del puzle | Encajar una pieza | `pal_puzzle_piece` | banco | Pieza de puzle encajable. |
 | Puzzle | Crebacabezas | Puzle | Encajar una pieza | `pal_puzzle` | nova | Dos piezas de puzle azul y amarilla listas para encajar. |
@@ -2709,15 +2709,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Question mark | Signo de interrogación | Signo de interrogación | Dibujar un signo en el aire | `pal_question_mark` | banco | Signo de interrogación rojo en estilo plano. |
 | Queue up | Facer cola | Hacer cola | Ponerse en fila para el lavabo | `pal_queue_up` | nova | Tres niños haciendo cola ordenados uno detrás del otro. |
 | Quick | Rápido | Rápido | Señala o coge lo que nombras: rápido. | `pal_quick` | banco | Símbolo de rapidez para probar cambios de ritmo. |
-| Quick-thinking | Espelido | Espabilado | Tocar la cabeza y sonreír | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Quick-thinking | Espelido | Espabilado | Tocar la cabeza y sonreír | `pal_xesto_quick_thinking` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza y sonreír», con lo que nombra la palabra. |
 | Quickly | Axiña | Rápidamente | Mover las manos muy rápido | `pal_cur_quickly` | banco | Fluent «Dashing away»: enseña «quickly» o su gesto (currículo 2-6, O-20261217-7). |
 | Quiet as a mouse | Calado coma un rato | Callado como un ratón | Andar de puntillas sin hacer ni un ruido | `pal_quiet_as_a_mouse` | composta | Ratón silencioso y niño andando de puntillas sin hacer ruido. |
-| Quiet car | Coche silencioso | Coche silencioso | Mover la mano sin hacer ruido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Quiet car | Coche silencioso | Coche silencioso | Mover la mano sin hacer ruido | `pal_xesto_quiet_car` | nova | Dibuja el gesto de su acción TPR, «Mover la mano sin hacer ruido», con lo que nombra la palabra. |
 | Quiet corner | Recuncho tranquilo | Rincón tranquilo | Sentarse en el rincón | `pal_quiet_corner` | composta | Rincón tranquilo con cojines y gesto de silencio. |
 | Quiet time | Tempo tranquilo | Tiempo tranquilo | Sentarse en silencio | `pal_quiet_time` | composta | Rato tranquilo de calma, lectura y descanso. |
 | Quiet | Calado, calada | Callado, callada | Llevarse el dedo a los labios y bajar la voz | `pal_quiet` | composta | Dedo delante de la boca pidiendo estar en silencio y callado. |
 | Quietly | Baixiño | Bajito | Hablar muy bajo | `pal_cur_quietly` | banco | Fluent «Speaker low volume»: enseña «quietly» o su gesto (currículo 2-6, O-20261217-7). |
-| Quietly, quietly | Baixiño, baixiño | Bajito, bajito | Caminar muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Quietly, quietly | Baixiño, baixiño | Bajito, bajito | Caminar muy despacio | `pal_xesto_quietly_quietly` | nova | Dibuja el gesto de su acción TPR, «Caminar muy despacio», con lo que nombra la palabra. |
 | Quilt | Edredón | Edredón | Tapar al bebé con el edredón | `pal_quilt` | nova | Edredón suave de retales de colores para abrigarse. |
 | Quince | Marmelo | Membrillo | Coger un membrillo | `pal_quince` | nova | Membrillo amarillo maduro con una hoja verde en el tallo. |
 | Rabbit | Coello | Conejo | Poner dos dedos en la cabeza como orejas largas | `pal_rabbit` | banco | Conejo blanco de orejas largas. |
@@ -2752,26 +2752,26 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Rattle | Axóuxere | Sonajero | Agitar un sonajero imaginario junto a la oreja | `pal_rattle` | nova | Sonajero infantil agitado con ondas sonoras. |
 | Rattly | Sonoro | Que suena | Agitar la botella con arroz | `pal_rattly` | nova | Botella transparente con arroz dentro sonando fuerte al agitarse. |
 | Razor clam | Navalla | Navaja | Estirar la mano larga y fina | `pal_razor_clam` | nova | Concha alargada de navaja marina rayada junto al agua. |
-| Reach for | Tentar coller | Intentar coger | Estirar la mano hacia la burbuja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Reach for | Tentar coller | Intentar coger | Estirar la mano hacia la burbuja | `pal_xesto_reach_for` | nova | Dibuja el gesto de su acción TPR, «Estirar la mano hacia la burbuja», con lo que nombra la palabra. |
 | Reach up | Estirar cara arriba | Estirarse hacia arriba | Levantar los brazos al sol | `pal_reach_up` | composta | Sol brillante arriba y niño estirando mucho los brazos hacia él. |
 | Reach | Alcanzar | Alcanzar | Estirar el brazo para coger algo alto | `pal_reach` | nova | Niño estirando el brazo hacia arriba para alcanzar la manzana del estante. |
-| React | Reaccionar | Reaccionar | Moverse rápido a la señal | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Reaction | Reacción | Reacción | Moverse al oír una palmada | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| React | Reaccionar | Reaccionar | Moverse rápido a la señal | `pal_xesto_react` | nova | Dibuja el gesto de su acción TPR, «Moverse rápido a la señal», con lo que nombra la palabra. |
+| Reaction | Reacción | Reacción | Moverse al oír una palmada | `pal_xesto_reaction` | nova | Dibuja el gesto de su acción TPR, «Moverse al oír una palmada», con lo que nombra la palabra. |
 | Read in the shade | Ler á sombra | Leer a la sombra | Sentarse y abrir un libro | `pal_read_in_the_shade` | composta | Niño sentado leyendo un libro abierto bajo la sombra del árbol. |
-| Read me a story | Leme un conto | Léeme un cuento | Traer un libro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Read me a story | Leme un conto | Léeme un cuento | Traer un libro | `pal_xesto_read_me_a_story` | nova | Dibuja el gesto de su acción TPR, «Traer un libro», con lo que nombra la palabra. |
 | Read | Ler | Leer | Abrir un libro imaginario y seguir las líneas con el dedo | `pal_read` | nova | Niño leyendo un libro abierto con líneas impresas. |
-| Ready for more | Listo para máis | Listo para más | Dar un paso adelante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Ready for Primary | Listo para Primaria | Listo para Primaria | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Ready to go! | Listos para saír! | ¡Listos para salir! | Ponerse de pie y colocar las manos en las correas de la mochila | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ready for more | Listo para máis | Listo para más | Dar un paso adelante | `pal_xesto_ready_for_more` | nova | Dibuja el gesto de su acción TPR, «Dar un paso adelante», con lo que nombra la palabra. |
+| Ready for Primary | Listo para Primaria | Listo para Primaria | Levantar el pulgar | `pal_xesto_ready_for_primary` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
+| Ready to go! | Listos para saír! | ¡Listos para salir! | Ponerse de pie y colocar las manos en las correas de la mochila | `pal_xesto_ready_to_go` | nova | Dibuja el gesto de su acción TPR, «Ponerse de pie y colocar las manos en las correas de la mochila», con lo que nombra la palabra. |
 | Ready | Preparado, preparada | Listo, lista | Poner las manos en las rodillas y mirar a la persona docente | `pal_ready` | composta | Mesa lista con plato, cuchara y marca verde de verificación. |
-| Ready, go! | Listos, xa! | ¡Listos, ya! | Salir corriendo al oír «ya» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Ready, set, blow! | Preparados, listos, sopra! | ¡Preparados, listos, sopla! | Soplar a la señal | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Ready, steady, go! | Preparados, listos, xa! | ¡Preparados, listos, ya! | Agacharse, prepararse y salir al decir «go» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Ready, steady, stop! | Preparados, listos, para! | ¡Preparados, listos, para! | Parar en el «para» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ready, go! | Listos, xa! | ¡Listos, ya! | Salir corriendo al oír «ya» | `pal_xesto_ready_go` | nova | Dibuja el gesto de su acción TPR, «Salir corriendo al oír «ya»», con lo que nombra la palabra. |
+| Ready, set, blow! | Preparados, listos, sopra! | ¡Preparados, listos, sopla! | Soplar a la señal | `pal_xesto_ready_set_blow` | nova | Dibuja el gesto de su acción TPR, «Soplar a la señal», con lo que nombra la palabra. |
+| Ready, steady, go! | Preparados, listos, xa! | ¡Preparados, listos, ya! | Agacharse, prepararse y salir al decir «go» | `pal_xesto_ready_steady_go` | nova | Dibuja el gesto de su acción TPR, «Agacharse, prepararse y salir al decir «go»», con lo que nombra la palabra. |
+| Ready, steady, stop! | Preparados, listos, para! | ¡Preparados, listos, para! | Parar en el «para» | `pal_xesto_ready_steady_stop` | nova | Dibuja el gesto de su acción TPR, «Parar en el «para»», con lo que nombra la palabra. |
 | Receive | Recibir | Recibir | Extender las manos y coger | `pal_receive` | nova | Niño recibiendo con los brazos extendidos un paquete que le entregan. |
 | Recharge | Recargar | Recargar | Encogerse y luego estirarse | `pal_recharge` | composta | Pila recargándose con símbolo de energía. |
-| Recite | Recitar | Recitar | Hablar alto con una mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Record | Anotar | Anotar | Hacer una marca en la tabla | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Recite | Recitar | Recitar | Hablar alto con una mano en el pecho | `pal_xesto_recite` | nova | Dibuja el gesto de su acción TPR, «Hablar alto con una mano en el pecho», con lo que nombra la palabra. |
+| Record | Anotar | Anotar | Hacer una marca en la tabla | `pal_xesto_record` | nova | Dibuja el gesto de su acción TPR, «Hacer una marca en la tabla», con lo que nombra la palabra. |
 | Rectangle | Rectángulo | Rectángulo | Hacer un rectángulo con los dedos | `pal_rectangle` | nova | Rectángulo verde alargado con sus cuatro esquinas rectas bien marcadas. |
 | Recycle | Reciclar | Reciclar | Hacer un círculo con flechas | `pal_recycle` | banco | Símbolo verde de tres flechas en círculo de reciclar. |
 | Recycling bin | Colector de reciclaxe | Contenedor de reciclaje | Echar algo en el contenedor | `pal_recycling_bin` | composta | Contenedor de reciclaje con distintivo blanco y símbolo verde reciclable. |
@@ -2787,44 +2787,44 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Reef | Arrecife | Arrecife | Hacer formas con las manos | `pal_reef` | nova | Arrecife submarino con corales de colores y pececitos. |
 | Referee | Árbitro | Árbitro | Silbar y levantar la mano | `pal_referee` | composta | Silbato de árbitro y mano levantada marcando la señal. |
 | Referee's whistle | Asubío do árbitro | Silbato del árbitro | Parar al oír el pitido | `pal_referee_s_whistle` | composta | Silbato de árbitro sonando junto a tarjeta de aviso. |
-| Reflection game | Xogo do espello | Juego del espejo | Copiar los movimientos de un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Reflection game | Xogo do espello | Juego del espejo | Copiar los movimientos de un amigo | `pal_xesto_reflection_game` | nova | Dibuja el gesto de su acción TPR, «Copiar los movimientos de un amigo», con lo que nombra la palabra. |
 | Reflection | Reflexo | Reflejo | Señalar al bebé en el espejo | `pal_reflection` | nova | Espejo ovalado mostrando el reflejo del bebé dentro. |
 | Refract | Separar a luz | Separar la luz | Abrir la mano en abanico | `pal_refract` | nova | Prisma triangular abriendo y separando un haz de luz blanca en varios colores. |
-| Refreshed | Descansado e fresco | Descansado y fresco | Desperezarse sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Refreshed | Descansado e fresco | Descansado y fresco | Desperezarse sonriendo | `pal_xesto_refreshed` | nova | Dibuja el gesto de su acción TPR, «Desperezarse sonriendo», con lo que nombra la palabra. |
 | Refreshing splash | Salpicón refrescante | Salpicón refrescante | Sacudir las manos mojadas | `pal_refreshing_splash` | composta | Salpicón refrescante de gotas claras saltando al sacudir las manos. |
 | Refreshing | Refrescante | Refrescante | Beber y decir «aaah» | `pal_refreshing` | composta | Agua helada con cubito de hielo y brisa refrescante. |
-| Regular | Regular | Regular | Golpear siempre igual | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Rehearse | Ensaiar | Ensayar | Repetir un gesto varias veces | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Regular | Regular | Regular | Golpear siempre igual | `pal_xesto_regular` | nova | Dibuja el gesto de su acción TPR, «Golpear siempre igual», con lo que nombra la palabra. |
+| Rehearse | Ensaiar | Ensayar | Repetir un gesto varias veces | `pal_xesto_rehearse` | nova | Dibuja el gesto de su acción TPR, «Repetir un gesto varias veces», con lo que nombra la palabra. |
 | Reindeer | Reno | Reno | Poner las manos como cuernos | `pal_reindeer` | nova | Reno marrón de gran cornamenta y nariz roja. |
 | Relax | Relaxarse | Relajarse | Soltar los brazos | `pal_relax` | nova | Niño recostado tranquilamente con los ojos cerrados relajándose. |
 | Relaxed summer | Verán tranquilo | Verano tranquilo | Tumbarse a descansar | `pal_relaxed_summer` | composta | Niño descansando tumbado sobre la manta al sol de verano. |
-| Relaxed | Relaxado, relaxada | Relajado, relajada | Soltar el cuerpo y respirar despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Relaxing | Relaxante | Relajante | Soltar los hombros | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Relaxed | Relaxado, relaxada | Relajado, relajada | Soltar el cuerpo y respirar despacio | `pal_xesto_relaxed` | nova | Dibuja el gesto de su acción TPR, «Soltar el cuerpo y respirar despacio», con lo que nombra la palabra. |
+| Relaxing | Relaxante | Relajante | Soltar los hombros | `pal_xesto_relaxing` | nova | Dibuja el gesto de su acción TPR, «Soltar los hombros», con lo que nombra la palabra. |
 | Relay race | Carreira de relevos | Carrera de relevos | Pasar el testigo | `pal_relay_race` | nova | Carrera de relevos en pista roja con testigo y banderín de meta. |
-| Remember the past | Lembrar o pasado | Recordar el pasado | Señalar atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Remember when | Lembrar cando | Recordar cuando | Tocar la cabeza y señalar atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Remember the past | Lembrar o pasado | Recordar el pasado | Señalar atrás | `pal_xesto_remember_the_past` | nova | Dibuja el gesto de su acción TPR, «Señalar atrás», con lo que nombra la palabra. |
+| Remember when | Lembrar cando | Recordar cuando | Tocar la cabeza y señalar atrás | `pal_xesto_remember_when` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza y señalar atrás», con lo que nombra la palabra. |
 | Remember | Lembrar | Recordar | Tocarse la cabeza y asentir | `pal_cur_remember` | banco | Fluent «Thought balloon»: enseña «remember» o su gesto (currículo 2-6, O-20261217-7). |
-| Remote | Afastado | Lejano | Señalar muy lejos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Renewable | Renovable | Renovable | Hacer un círculo con la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Remote | Afastado | Lejano | Señalar muy lejos | `pal_xesto_remote` | nova | Dibuja el gesto de su acción TPR, «Señalar muy lejos», con lo que nombra la palabra. |
+| Renewable | Renovable | Renovable | Hacer un círculo con la mano | `pal_xesto_renewable` | nova | Dibuja el gesto de su acción TPR, «Hacer un círculo con la mano», con lo que nombra la palabra. |
 | Repeat | Repetición | Repetición | Hacer el mismo gesto dos veces | `pal_cur_repeat` | banco | Fluent «Repeat button»: enseña «repeat» o su gesto (currículo 2-6, O-20261217-7). |
-| Repeating | Que se repite | Que se repite | Hacer el mismo gesto otra vez | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Reply | Responder | Responder | Hacer que el títere responde | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Respectful | Respectuoso | Respetuoso | Escuchar mirando a quien habla | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Repeating | Que se repite | Que se repite | Hacer el mismo gesto otra vez | `pal_xesto_repeating` | nova | Dibuja el gesto de su acción TPR, «Hacer el mismo gesto otra vez», con lo que nombra la palabra. |
+| Reply | Responder | Responder | Hacer que el títere responde | `pal_xesto_reply` | nova | Dibuja el gesto de su acción TPR, «Hacer que el títere responde», con lo que nombra la palabra. |
+| Respectful | Respectuoso | Respetuoso | Escuchar mirando a quien habla | `pal_xesto_respectful` | nova | Dibuja el gesto de su acción TPR, «Escuchar mirando a quien habla», con lo que nombra la palabra. |
 | Responsible | Responsable | Responsable | Cuidar la planta de la clase | `pal_responsible` | composta | Recogiendo y cuidando las cosas con responsabilidad. |
 | Rest at the top | Descansar no alto | Descansar arriba | Sentarse y respirar | `pal_rest_at_the_top` | composta | Niño sentado descansando en la cima de la montaña. |
 | Rest time | Descanso | Descanso | Apoyar la cabeza en las manos | `pal_rest_time` | composta | Colchoneta y manta de descanso junto al reloj de arena. |
 | Rest | Descansar | Descansar | Apoyar la cabeza en los brazos y respirar despacio | `pal_rest` | nova | Niño descansando con la cabeza apoyada sobre los brazos encima de la mesa. |
 | Rested and happy | Descansado e contento | Descansado y contento | Estirar los brazos contentos | `pal_rested_and_happy` | composta | Niño o niña estirando los brazos contenta y descansada al despertar. |
-| Restful | Relaxante | Relajante | Cerrar los ojos despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Restful | Relaxante | Relajante | Cerrar los ojos despacio | `pal_xesto_restful` | nova | Dibuja el gesto de su acción TPR, «Cerrar los ojos despacio», con lo que nombra la palabra. |
 | Resting | En repouso | En reposo | Tumbarse tranquilos | `pal_resting` | nova | Niño en reposo tumbado cómodamente sobre un colchón. |
-| Result | Resultado | Resultado | Enseñar el resultado con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Retell | Volver contar | Volver a contar | Contar con los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Result | Resultado | Resultado | Enseñar el resultado con los dedos | `pal_xesto_result` | nova | Dibuja el gesto de su acción TPR, «Enseñar el resultado con los dedos», con lo que nombra la palabra. |
+| Retell | Volver contar | Volver a contar | Contar con los dedos | `pal_xesto_retell` | nova | Dibuja el gesto de su acción TPR, «Contar con los dedos», con lo que nombra la palabra. |
 | Return | Volver | Volver | Dar la vuelta y caminar de nuevo hacia el círculo | `pal_return` | nova | Niño dando la vuelta para caminar de regreso hacia el círculo. |
 | Reusable bag | Bolsa reutilizable | Bolsa reutilizable | Doblar y guardar la bolsa | `pal_reusable_bag` | nova | Bolsa reutilizable de tela verde con asas y dibujo de hoja. |
-| Reuse | Reutilizar | Reutilizar | Usar otra vez la bolsa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Rhyme card | Tarxeta de rima | Tarjeta de rima | Levantar dos tarjetas que riman | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Rhyme | Rimar | Rimar | Dar palmas en dos palabras que suenan igual | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Rhyming | Que rima | Que rima | Dar dos palmadas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Reuse | Reutilizar | Reutilizar | Usar otra vez la bolsa | `pal_xesto_reuse` | nova | Dibuja el gesto de su acción TPR, «Usar otra vez la bolsa», con lo que nombra la palabra. |
+| Rhyme card | Tarxeta de rima | Tarjeta de rima | Levantar dos tarjetas que riman | `pal_xesto_rhyme_card` | nova | Dibuja el gesto de su acción TPR, «Levantar dos tarjetas que riman», con lo que nombra la palabra. |
+| Rhyme | Rimar | Rimar | Dar palmas en dos palabras que suenan igual | `pal_xesto_rhyme` | nova | Dibuja el gesto de su acción TPR, «Dar palmas en dos palabras que suenan igual», con lo que nombra la palabra. |
+| Rhyming | Que rima | Que rima | Dar dos palmadas | `pal_xesto_rhyming` | nova | Dibuja el gesto de su acción TPR, «Dar dos palmadas», con lo que nombra la palabra. |
 | Rhythm | Ritmo | Ritmo | Golpear en las piernas al ritmo | `pal_rhythm` | composta | Pentagrama musical con ritmo y manos acompañando a compás. |
 | Rhythmic | Rítmico | Rítmico | Mover la cabeza al ritmo | `pal_rhythmic` | composta | Tambor acompañado de compases rítmicos regulares. |
 | Ribbon stick | Pau con cinta | Palo con cinta | Hacer círculos con la cinta | `pal_ribbon_stick` | nova | Varita de madera con larga cinta rosa ondulando en espiral. |
@@ -2845,11 +2845,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Rinse your hands | Enxaugar as mans | Enjuagarse las manos | Enjuagarse las manos bajo el grifo | `pal_rinse_your_hands` | nova | Dos manos enjuagándose bajo el chorro de agua de un grifo. |
 | Rinse | Enxaugar | Aclarar | Pasar las manos bajo un agua imaginaria | `pal_rinse` | nova | Manos abiertas pasándose bajo el chorro de agua del grifo. |
 | Ripe mango | Mango maduro | Mango maduro | Apretar suave el mango | `pal_ripe_mango` | nova | Mango maduro dorado y rojizo con hoja verde fresca. |
-| Ripe | Maduro, madura | Maduro, madura | Coger con cuidado una fruta madura de la rama | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Ripest | O máis maduro | El más maduro | Escoger la mejor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ripe | Maduro, madura | Maduro, madura | Coger con cuidado una fruta madura de la rama | `pal_xesto_ripe` | nova | Dibuja el gesto de su acción TPR, «Coger con cuidado una fruta madura de la rama», con lo que nombra la palabra. |
+| Ripest | O máis maduro | El más maduro | Escoger la mejor | `pal_xesto_ripest` | nova | Dibuja el gesto de su acción TPR, «Escoger la mejor», con lo que nombra la palabra. |
 | Ripples | Ondiñas | Ondas pequeñas | Mover un dedo en el agua | `pal_ripples` | nova | Ondas circulares abriéndose en la superficie del agua. |
 | Rise and fall | Subir e baixar | Subir y bajar | Subir y bajar como las olas | `pal_rise_and_fall` | nova | Olas subiendo y bajando con flechas hacia arriba y hacia abajo. |
-| Rise and shine! | Arriba, que sae o sol! | ¡Arriba, que sale el sol! | Estirarse hacia arriba | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Rise and shine! | Arriba, que sae o sol! | ¡Arriba, que sale el sol! | Estirarse hacia arriba | `pal_xesto_rise_and_shine` | nova | Dibuja el gesto de su acción TPR, «Estirarse hacia arriba», con lo que nombra la palabra. |
 | River bank | Beira do río | Orilla del río | Caminar por la orilla | `pal_cur_river_bank` | banco | Fluent «National park»: enseña «river bank» o su gesto (currículo 2-6, O-20261217-7). |
 | River mouth | Desembocadura | Desembocadura | Abrir las manos al llegar al mar | `pal_river_mouth` | nova | Río azul que se ensancha abriéndose al desembocar en el mar. |
 | River | Río | Río | Mano que ondula hacia delante | `pal_cur_river` | banco | Fluent «Water wave»: enseña «river» o su gesto (currículo 2-6, O-20261217-7). |
@@ -2859,7 +2859,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Roar | Ruxir | Rugir | Abrir mucho la boca y rugir suave: grrr | `pal_roar` | composta | León rugiendo fuerte con ondas hacia delante. |
 | Roasted | Asado | Asado | Señalar la castaña caliente | `pal_roasted` | nova | Castañas asadas humeando en la sartén señaladas con la mano. |
 | Roasting pan | Tixola de asar | Sartén de asar | Enseñar la sartén de lejos | `pal_roasting_pan` | composta | Sartén honda de cocina vista desde arriba. |
-| Roasting time | Tempo de asado | Tiempo de asado | Señalar el reloj | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Roasting time | Tempo de asado | Tiempo de asado | Señalar el reloj | `pal_xesto_roasting_time` | nova | Dibuja el gesto de su acción TPR, «Señalar el reloj», con lo que nombra la palabra. |
 | Robin | Paporroibo | Petirrojo | Señalar el pecho rojo | `pal_robin` | nova | Petirrojo con el pecho rojo vivo posado en una rama y señalado. |
 | Robin's nest | Niño de paporroibo | Nido de petirrojo | Hacer un nido con las manos | `pal_robin_s_nest` | nova | Nido de ramitas con huevos azules y petirrojo de pecho rojo al lado. |
 | Robot | Robot | Robot | Moverse con movimientos rígidos | `pal_robot` | banco | Robot metálico simpático. |
@@ -2875,7 +2875,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Rocking chair | Cadeira de balance | Mecedora | Mecerse en la silla con el bebé | `pal_rocking_chair` | composta | Mecedora curva con el bebé descansando en brazos. |
 | Rocking horse | Cabalo de balancín | Caballito balancín | Mecerse en el caballito balancín | `pal_rocking_horse` | banco | Caballito de madera para mecerse. |
 | Rocky | Rochoso | Rocoso | Tocar una superficie dura | `pal_rocky` | nova | Rocas duras e irregulares tocadas con la mano para notar su superficie. |
-| Role | Papel | Papel | Señalar la tarjeta del papel | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Role | Papel | Papel | Señalar la tarjeta del papel | `pal_xesto_role` | nova | Dibuja el gesto de su acción TPR, «Señalar la tarjeta del papel», con lo que nombra la palabra. |
 | Roll along | Rodar ao longo | Rodar a lo largo | Rodar el cilindro | `pal_roll_along` | nova | Cilindro verde rodando a lo largo de la mesa hacia delante. |
 | Roll back | Devolver rodando | Devolver rodando | Rodar la pelota de vuelta al bebé | `pal_roll_back` | nova | Pelota rodando de vuelta hacia el bebé. |
 | Roll down | Rodar cara abaixo | Rodar hacia abajo | Rodar de lado | `pal_roll_down` | nova | Rodando cuesta abajo por la ladera verde. |
@@ -2910,13 +2910,13 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Round | Redondo, redonda | Redondo, redonda | Mover la mano haciendo círculos pequeños | `pal_round` | nova | Forma completamente redonda sin esquinas. |
 | Roundabout | Rotonda | Rotonda | Caminar en círculo | `pal_roundabout` | nova | Rotonda circular con flechas indicando la vuelta alrededor. |
 | Route | Ruta | Ruta | Seguir una línea con el dedo | `pal_route` | nova | Ruta sinuosa marcada desde la bandera verde de salida hasta la meta roja. |
-| Routine | Rutina | Rutina | Tocar el reloj y hacer lo mismo cada día | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Routine | Rutina | Rutina | Tocar el reloj y hacer lo mismo cada día | `pal_xesto_routine` | nova | Dibuja el gesto de su acción TPR, «Tocar el reloj y hacer lo mismo cada día», con lo que nombra la palabra. |
 | Row of dolls | Fila de bonecas | Fila de muñecas | Alinear de pequeña a grande | `pal_row_of_dolls` | nova | Tres muñecas alineadas en fila ordenadas de pequeña a grande. |
 | Row the boat | Remar o bote | Remar la barca | Remar adelante y atrás | `pal_row_the_boat` | nova | Niño sentado en una barca remando sobre el agua con los dos remos. |
 | Row | Remar | Remar | Remar sentados con un remo imaginario | `pal_row` | composta | Bote con remo avanzando por el agua. |
-| Row, row, row your boat | Rema, rema, rema o teu bote | Rema, rema, rema tu barca | Remar cantando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Row, row, row your boat | Rema, rema, rema o teu bote | Rema, rema, rema tu barca | Remar cantando | `pal_xesto_row_row_row_your_boat` | nova | Dibuja el gesto de su acción TPR, «Remar cantando», con lo que nombra la palabra. |
 | Rowing boat | Bote de remos | Barca de remos | Remar sentados en el suelo | `pal_rowing_boat` | banco | Persona remando en barca de remos. |
-| Royal | Real | Real | Ponerse una corona imaginaria | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Royal | Real | Real | Ponerse una corona imaginaria | `pal_xesto_royal` | nova | Dibuja el gesto de su acción TPR, «Ponerse una corona imaginaria», con lo que nombra la palabra. |
 | Rub a leaf | Fregar unha folla | Frotar una hoja | Frotar la cera sobre la hoja | `pal_rub_a_leaf` | nova | Mano frotando suavemente una hoja verde sobre la mesa. |
 | Rub gently | Fregar amodo | Frotar despacio | Frotar la corteza y escuchar | `pal_rub_gently` | nova | Mano frotando suavemente la corteza de un tronco mientras suena. |
 | Rub hands | Fregar as mans | Frotar las manos | Frotar las manos para calentarlas | `pal_rub_hands` | nova | Dos manos juntándose y frotándose entre sí para entrar en calor. |
@@ -2935,7 +2935,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Ruler | Regra | Regla | Medir con una regla | `pal_ruler` | banco | Regla escolar recta amarilla con marcas de medida. |
 | Rumble | Tronar | Retumbar | Hacer «brrum» con la voz | `pal_thunder` | reutilizada | «Rumble» é o ronco do trono: a mesma lámina ca «thunder» (O-20261126-5). |
 | Rumbly bus | Autobús que retumba | Autobús que retumba | Hacer «brrrr» con la boca | `pal_rumbly_bus` | composta | Autobús amarillo vibrando y retumbando con líneas de movimiento. |
-| Rumbly | Retumbante | Retumbante | Hacer un sonido grave con la boca | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Rumbly | Retumbante | Retumbante | Hacer un sonido grave con la boca | `pal_xesto_rumbly` | nova | Dibuja el gesto de su acción TPR, «Hacer un sonido grave con la boca», con lo que nombra la palabra. |
 | Run home | Correr á casa | Correr a casa | Correr al rincón | `pal_run_home` | composta | Niño corriendo directo hacia su casa. |
 | Run like a fox | Correr coma un raposo | Correr como un zorro | Correr ligero y agachado | `pal_run_like_a_fox` | composta | Zorro rápido y niño corriendo ligero. |
 | Run through the sprinkler | Correr polo aspersor | Correr por el aspersor | Correr riendo | `pal_run_through_the_sprinkler` | composta | Aspersor soltando chorros de agua fresca y niño corriendo por debajo. |
@@ -2961,7 +2961,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Salty air | Aire do mar | Aire del mar | Inspirar por la nariz | `pal_salty_air` | composta | Brisa marina llegando hacia la nariz para respirar aire salado. |
 | Salty lips | Beizos salgados | Labios salados | Tocar los labios después del mar | `pal_salty_lips` | nova | Labios junto al mar con cristalitos blancos de sal tocados suavemente con un dedo. |
 | Salty shell | Cuncha salgada | Concha salada | Oler la concha | `pal_salty_shell` | composta | Concha marina soltando olor salado junto a salero. |
-| Salty wind | Vento salgado | Viento salado | Respirar el aire del mar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Salty wind | Vento salgado | Viento salado | Respirar el aire del mar | `pal_xesto_salty_wind` | nova | Dibuja el gesto de su acción TPR, «Respirar el aire del mar», con lo que nombra la palabra. |
 | Salty | Salgado, salgada | Salado, salada | Poner cara de sorpresa y beber agua | `pal_salty` | composta | Salero, gesto de sorpresa al probar algo salado y vaso de agua. |
 | Same sound | O mesmo son | El mismo sonido | Dos manos iguales en las orejas | `pal_cur_same_sound` | banco | Fluent «Speaker medium volume»: enseña «same sound» o su gesto (currículo 2-6, O-20261217-7). |
 | Same | Igual | Igual | Señala o coge lo que nombras: igual. | `pal_same` | nova | Dos tarjetas idénticas mostrando exactamente la misma estrella amarilla. |
@@ -2973,25 +2973,25 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sandpit | Areeiro | Arenero | Sentarse en el arenero | `pal_sandpit` | nova | Arenero de madera lleno de arena con cubo de playa. |
 | Sandwich | Bocadillo | Sándwich | Partir un sándwich en dos | `pal_sandwich` | banco | Sándwich de pan con lechuga y tomate. |
 | Sandy | Areento, areenta | Arenoso, arenosa | Sacudirse las manos como si tuvieran arena | `pal_sandy` | composta | Manos sacudiéndose granitos de arena dorada sobre la playa. |
-| Satisfied | Satisfeito | Satisfecho | Sonreír tranquilo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Satisfied | Satisfeito | Satisfecho | Sonreír tranquilo | `pal_xesto_satisfied` | nova | Dibuja el gesto de su acción TPR, «Sonreír tranquilo», con lo que nombra la palabra. |
 | Save water | Aforrar auga | Ahorrar agua | Cerrar el grifo | `pal_save_water` | nova | Mano cerrando el grifo del agua para ahorrar y evitar desperdiciar gotas. |
 | Save | Aforrar | Ahorrar | Guardar en el bolsillo | `pal_cur_save` | banco | Fluent «Money bag»: enseña «save» o su gesto (currículo 2-6, O-20261217-7). |
 | Savour | Saborear | Saborear | Masticar despacio cerrando los ojos | `pal_savour` | nova | Niño con ojos cerrados disfrutando y saboreando despacio su bocado. |
 | Say cheese! | Di pataca! | ¡Di patata! | Sonreír para la foto | `pal_say_cheese` | composta | Cámara enfocando una gran sonrisa encuadrada para la foto. |
 | Say goodbye | Despedirse | Despedirse | Saludar con la mano en la puerta | `pal_say_goodbye` | composta | Niño junto a la puerta agitando la mano para despedirse. |
 | Say hello | Dicir ola | Decir hola | Saludar a un compañero | `pal_say_hello` | nova | Dos amigos frente a frente levantando la mano para decir hola. |
-| Say please | Dicir por favor | Decir por favor | Juntar las manos pidiendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Say your line | Dicir a túa frase | Decir tu frase | Hablar cuando te señalan | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Say please | Dicir por favor | Decir por favor | Juntar las manos pidiendo | `pal_xesto_say_please` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos pidiendo», con lo que nombra la palabra. |
+| Say your line | Dicir a túa frase | Decir tu frase | Hablar cuando te señalan | `pal_xesto_say_your_line` | nova | Dibuja el gesto de su acción TPR, «Hablar cuando te señalan», con lo que nombra la palabra. |
 | Scale pan | Prato da balanza | Platillo | Abrir la mano plana | `pal_scale_pan` | nova | Balanza de platos destacando uno de sus platillos abiertos con un aro. |
 | Scale | Balanza | Balanza | Poner los brazos como una balanza | `pal_scale` | composta | Balanza de dos platillos y niño abriendo los brazos igual en equilibrio. |
 | Scallop | Vieira | Vieira | Abrir y cerrar la concha con las manos | `pal_scallop` | nova | Concha de vieira con sus características estrías en abanico y orejas en la base. |
 | Scarecrow | Espantallo | Espantapájaros | Abrir los brazos como un espantapájaros | `pal_scarecrow` | nova | Espantapájaros con sombrero de paja y brazos rígidos abiertos en cruz. |
 | Scarf | Bufanda | Bufanda | Enrollarse una bufanda imaginaria en el cuello | `pal_scarf` | banco | Bufanda cálida roja. |
 | Scarves | Panos de cores | Pañuelos de colores | Lanzar los pañuelos al aire | `pal_scarves` | nova | Pañuelos ligeros de colores ondulando al aire. |
-| Scene | Escena | Escena | Abrir los brazos como un marco | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Scene | Escena | Escena | Abrir los brazos como un marco | `pal_xesto_scene` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos como un marco», con lo que nombra la palabra. |
 | School bag | Mochila da escola | Mochila del colegio | Colgar la mochila al hombro | `pal_school_bag` | nova | Mochila escolar roja y azul con bolsillo frontal y asa superior. |
 | School | Escola | Escuela | Dibujar en el aire el tejado de la escuela con las manos | `pal_school` | banco | Edificio de escuela con reloj y bandera, coincidencia directa. |
-| Scientific | Científico | Científico | Ajustar las gafas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Scientific | Científico | Científico | Ajustar las gafas | `pal_xesto_scientific` | nova | Dibuja el gesto de su acción TPR, «Ajustar las gafas», con lo que nombra la palabra. |
 | Scientist | Científica | Científica | Ponerse unas gafas imaginarias | `pal_scientist` | banco | Científica con gafas y bata. |
 | Scoop sand | Coller area | Coger arena | Coger arena con la mano | `pal_scoop_sand` | nova | Pala roja recogiendo un puñado de arena dorada del suelo. |
 | Scoop | Coller coa culler | Coger con la cuchara | Coger yogur con la cuchara | `pal_scoop` | nova | Cuchara cogiendo una porción de yogur o crema de un cuenco. |
@@ -3000,8 +3000,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Scoreboard | Marcador | Marcador | Levantar un dedo por cada punto del marcador | `pal_scoreboard` | nova | Tablero marcador deportivo dividido en dos lados con fichas de puntuación. |
 | Scrapbook | Álbum de recortes | Álbum de recortes | Pegar un recorte | `pal_scrapbook` | nova | Álbum abierto de recortes con pegatinas, fotos y estrella pegada. |
 | Scratch | Rañar | Rascar | Rascarse la cabeza con un dedo | `pal_scratch` | nova | Niño llevándose la mano a la cabeza para rascarse. |
-| Scratchy | Rasposo | Rasposo | Pasar la mano por la corteza rasposa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Script | Guión | Guion | Leer un papel imaginario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Scratchy | Rasposo | Rasposo | Pasar la mano por la corteza rasposa | `pal_xesto_scratchy` | nova | Dibuja el gesto de su acción TPR, «Pasar la mano por la corteza rasposa», con lo que nombra la palabra. |
+| Script | Guión | Guion | Leer un papel imaginario | `pal_xesto_script` | nova | Dibuja el gesto de su acción TPR, «Leer un papel imaginario», con lo que nombra la palabra. |
 | Scrub nails | Fregar as unllas | Frotar las uñas | Frotar las puntas de los dedos | `pal_scrub_nails` | nova | Puntas de los dedos frotando y limpiando las uñas con espuma jabonosa contra la palma. |
 | Scrub | Refregar | Restregar | Restregar el dorso de las manos con fuerza | `pal_scrub` | composta | Manos enjabonadas restregando con fuerza haciendo espuma blanca. |
 | Scrumptious | Riquísimo | Riquísimo | Tocar la barriga y sonreír | `pal_scrumptious` | nova | Niño tocándose la barriga encantado ante un trozo delicioso de tarta. |
@@ -3014,8 +3014,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sea urchin | Ourizo de mar | Erizo de mar | Abrir los dedos como púas | `pal_sea_urchin` | nova | Erizo de mar oscuro cubierto de púas radiales sobre el fondo marino. |
 | Sea | Mar | Mar | Mover los brazos en ondas largas delante del cuerpo | `pal_sea` | composta | Olas azules extendiéndose por el mar. |
 | Seabed | Fondo do mar | Fondo del mar | Bajar las manos hasta el suelo | `pal_seabed` | nova | Fondo arenoso del mar con piedra, estrella de mar y burbujas. |
-| Seafaring | Mariñeiro | Marinero | Hacer el saludo marinero | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Seagrass is a home for little fish | A pradería é a casa dos peixiños | La pradera es la casa de los pececitos | Hacer un tejado con las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Seafaring | Mariñeiro | Marinero | Hacer el saludo marinero | `pal_xesto_seafaring` | nova | Dibuja el gesto de su acción TPR, «Hacer el saludo marinero», con lo que nombra la palabra. |
+| Seagrass is a home for little fish | A pradería é a casa dos peixiños | La pradera es la casa de los pececitos | Hacer un tejado con las manos | `pal_xesto_seagrass_is_a_home_for_little_fish` | nova | Dibuja el gesto de su acción TPR, «Hacer un tejado con las manos», con lo que nombra la palabra. |
 | Seagrass | Pradería mariña | Pradera marina | Moverse ondulando | `pal_seagrass` | nova | Pradera submarina de altas cintas verdes de hierba marina. |
 | Seagull | Gaivota | Gaviota | Abrir los brazos y planear despacio | `pal_seagull` | composta | Gaviota blanca planeando sobre las olas del mar con alas abiertas. |
 | Seahorse | Cabaliño de mar | Caballito de mar | Hacer una S con el dedo | `pal_seahorse` | nova | Caballito de mar naranja de perfil en el agua. |
@@ -3025,19 +3025,19 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Search | Buscar | Buscar | Buscar debajo de hojas imaginarias | `pal_search` | nova | Lupa levantando y buscando bajo las hojas caídas. |
 | Seaside | Beira do mar | Orilla del mar | Acercarse a la orilla con el bebé | `pal_seaside` | composta | Orilla del mar donde se unen el agua y la arena con concha. |
 | Season | Estación | Estación | Hacer un círculo con la mano | `pal_cur_season` | banco | Fluent «Fallen leaf»: enseña «season» o su gesto (currículo 2-6, O-20261217-7). |
-| Seasonal | De tempada | De temporada | Señalar el calendario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Seasonal | De tempada | De temporada | Señalar el calendario | `pal_xesto_seasonal` | nova | Dibuja el gesto de su acción TPR, «Señalar el calendario», con lo que nombra la palabra. |
 | Seat belt on! | Cinto posto! | ¡Cinturón puesto! | Cruzar un cinturón de seguridad imaginario por el pecho | `pal_seat_belt_on` | nova | Niño sentado con el cinturón de seguridad cruzado por el pecho. |
-| Seat belts on, please | Os cintos, por favor | Los cinturones, por favor | Ponerse el cinturón | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Seat belts on, please | Os cintos, por favor | Los cinturones, por favor | Ponerse el cinturón | `pal_xesto_seat_belts_on_please` | nova | Dibuja el gesto de su acción TPR, «Ponerse el cinturón», con lo que nombra la palabra. |
 | Seaweed | Algas | Algas | Tocar un alga mojada | `pal_seaweed` | nova | Algas verdes ondulando bajo el agua del mar. |
-| Seaworthy | Preparado para o mar | Listo para el mar | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Seaworthy | Preparado para o mar | Listo para el mar | Levantar el pulgar | `pal_xesto_seaworthy` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
 | Secret | Secreto, secreta | Secreto, secreta | Llevarse el dedo a los labios y guiñar un ojo | `pal_secret` | banco | Cara llevándose el dedo a los labios: secreto, igual que el gesto. |
-| See both sides | Ver as dúas partes | Ver las dos partes | Mirar a un lado y al otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| See both sides | Ver as dúas partes | Ver las dos partes | Mirar a un lado y al otro | `pal_xesto_see_both_sides` | nova | Dibuja el gesto de su acción TPR, «Mirar a un lado y al otro», con lo que nombra la palabra. |
 | See ceiling stars now! | Mira as estrelas no teito! | ¡Mira las estrellas en el techo! | — | `pal_ceiling` | reutilizada | Frase do STEAM do mes representada pola lámina de «ceiling» (pal_ceiling). |
 | See you after summer | Ata despois do verán | Hasta después del verano | Mandar un beso y saludar | `pal_see_you_after_summer` | composta | Sol brillante de verano con despedida agitando la mano y mandando un beso. |
-| See you in Primary! | Vémonos en Primaria! | ¡Nos vemos en Primaria! | Saludar a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| See you in September | Vémonos en setembro | Nos vemos en septiembre | Contar con los dedos y decir adiós hasta la vuelta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| See you next year! | Vémonos o ano que vén! | ¡Nos vemos el año que viene! | Saludar a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| See you soon! | Ata logo! | ¡Hasta pronto! | Decir adiós y luego señalar el calendario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| See you in Primary! | Vémonos en Primaria! | ¡Nos vemos en Primaria! | Saludar a todos | `pal_xesto_see_you_in_primary` | nova | Dibuja el gesto de su acción TPR, «Saludar a todos», con lo que nombra la palabra. |
+| See you in September | Vémonos en setembro | Nos vemos en septiembre | Contar con los dedos y decir adiós hasta la vuelta | `pal_xesto_see_you_in_september` | nova | Dibuja el gesto de su acción TPR, «Contar con los dedos y decir adiós hasta la vuelta», con lo que nombra la palabra. |
+| See you next year! | Vémonos o ano que vén! | ¡Nos vemos el año que viene! | Saludar a todos | `pal_xesto_see_you_next_year` | nova | Dibuja el gesto de su acción TPR, «Saludar a todos», con lo que nombra la palabra. |
+| See you soon! | Ata logo! | ¡Hasta pronto! | Decir adiós y luego señalar el calendario | `pal_xesto_see_you_soon` | nova | Dibuja el gesto de su acción TPR, «Decir adiós y luego señalar el calendario», con lo que nombra la palabra. |
 | See you | Ata logo | Hasta luego | Despedirse con la mano | `pal_cur_see_you` | banco | Fluent «Waving hand»: enseña «see you» o su gesto (currículo 2-6, O-20261217-7). |
 | See | Ver | Ver | Hacer prismáticos con las manos y mirar a lo lejos | `pal_see` | composta | Ojo mirando directamente hacia una flor. |
 | See-through | Transparente | Transparente | Mirar a través de una burbuja | `pal_see_through` | nova | Lámina de vidrio transparente delante de una pelota roja perfectamente visible. |
@@ -3048,11 +3048,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Seesaw | Balancín | Balancín | Subir y bajar con las manos | `pal_seesaw` | nova | Balancín inclinado subiendo de un lado y bajando del otro. |
 | Self-care | Autocoidado | Autocuidado | Abrazarse a sí mismo | `pal_self_care` | composta | Cuidarse lavando dientes y manos con cariño. |
 | Send a postcard | Enviar unha postal | Enviar una postal | Meter en un buzón | `pal_send_a_postcard` | nova | Postal entrando por la ranura del buzón rojo de correos. |
-| Send me a postcard! | Mándame unha postal! | ¡Mándame una postal! | Hacer que se escribe | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Send me a postcard! | Mándame unha postal! | ¡Mándame una postal! | Hacer que se escribe | `pal_xesto_send_me_a_postcard` | nova | Dibuja el gesto de su acción TPR, «Hacer que se escribe», con lo que nombra la palabra. |
 | Sense of smell | Olfacto | Olfato | Señalar la nariz | `pal_sense_of_smell` | nova | Nariz percibiendo olores señalada para representar el sentido del olfato. |
 | Sense of taste | Gusto | Gusto | Señalar la lengua | `pal_sense_of_taste` | nova | Boca con lengua saboreando una fresa señalada para el sentido del gusto. |
 | Sense of touch | Tacto | Tacto | Enseñar las manos abiertas | `pal_sense_of_touch` | nova | Dos manos abiertas palpando algodón suave y piña rugosa para sentir el tacto. |
-| Sense | Sentido | Sentido | Tocar ojos, orejas, nariz, boca y mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sense | Sentido | Sentido | Tocar ojos, orejas, nariz, boca y mano | `pal_xesto_sense` | nova | Dibuja el gesto de su acción TPR, «Tocar ojos, orejas, nariz, boca y mano», con lo que nombra la palabra. |
 | Sensory bag | Bolsa sensorial | Bolsa sensorial | Apretar la bolsa sensorial | `pal_sensory_bag` | nova | Bolsa sensorial transparente con piezas brillantes dentro. |
 | Sensory ball | Pelota sensorial | Pelota sensorial | Apretar la pelota con pinchos suaves | `pal_sensory_ball` | nova | Pelota sensorial morada cubierta de bultitos blandos. |
 | Sensory | Sensorial | Sensorial | Tocar varias texturas | `pal_sensory` | nova | Tablero sensorial con cuatro texturas distintas exploradas con el tacto. |
@@ -3063,23 +3063,23 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Set a timer | Poñer o temporizador | Poner el temporizador | Pulsar un botón imaginario | `pal_set_a_timer` | nova | Temporizador redondo rojo con flecha girando para ajustar el tiempo. |
 | Set of weights | Xogo de pesas | Juego de pesas | Poner pesas imaginarias | `pal_set_of_weights` | nova | Juego de tres pesas de hierro ordenadas de menor a mayor. |
 | Set sail | Zarpar | Zarpar | Empujar y salir navegando | `pal_set_sail` | composta | Velero soltando amarras impulsado por el viento sobre el mar. |
-| Setting | Lugar da historia | Lugar de la historia | Abrir los brazos como un escenario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Settle | Acougar | Calmarse | Pasar la mano por la espalda en círculos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Setting | Lugar da historia | Lugar de la historia | Abrir los brazos como un escenario | `pal_xesto_setting` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos como un escenario», con lo que nombra la palabra. |
+| Settle | Acougar | Calmarse | Pasar la mano por la espalda en círculos | `pal_xesto_settle` | nova | Dibuja el gesto de su acción TPR, «Pasar la mano por la espalda en círculos», con lo que nombra la palabra. |
 | Shade card | Carta de tons | Carta de tonos | Pasar de claro a oscuro | `pal_shade_card` | nova | Carta de tonos progresivos desde el azul más claro al más oscuro. |
 | Shade your eyes | Taparse do sol | Taparse del sol | Poner la mano sobre los ojos | `pal_shade_your_eyes` | nova | Niño llevando la mano horizontal sobre las cejas para taparse del sol. |
 | Shade | Sombra | Sombra | Ponerse a la sombra | `pal_shade` | nova | Niño resguardado a la sombra fresca debajo de un árbol frondoso. |
 | Shadow | Sombra | Sombra | Moverse imitando la sombra de otra persona | `pal_shadow` | nova | Niño de pie al sol proyectando su sombra oscura sobre la hierba. |
 | Shake dry | Sacudir para secar | Sacudir para secar | Sacudir las manos tres veces | `pal_shake_dry` | composta | Perro sacudiéndose con fuerza para soltar las gotas de agua. |
-| Shake hands kindly | Darse a man con agarimo | Darse la mano con cariño | Darse la mano sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Shake hands kindly | Darse a man con agarimo | Darse la mano con cariño | Darse la mano sonriendo | `pal_xesto_shake_hands_kindly` | nova | Dibuja el gesto de su acción TPR, «Darse la mano sonriendo», con lo que nombra la palabra. |
 | Shake hands | Dar a man | Dar la mano | Dar la mano a quien está al lado y moverla | `pal_shake_hands` | nova | Dos niños estrechándose la mano con cordialidad. |
 | Shake it all out! | Sacúdeo todo! | ¡Sacúdelo todo! | Sacudir el cuerpo | `pal_shake_it_all_out` | nova | Niño sacudiendo enérgicamente brazos y piernas para soltar todo el cuerpo. |
 | Shake off | Sacudir | Sacudir | Sacudir las manos mojadas | `pal_shake_off` | composta | Manos sacudiendo hacia abajo las gotas de agua restantes. |
-| Shake on it | Darse a man | Estrecharse la mano | Estrecharse la mano con el compañero | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Shake on it | Darse a man | Estrecharse la mano | Estrecharse la mano con el compañero | `pal_xesto_shake_on_it` | nova | Dibuja el gesto de su acción TPR, «Estrecharse la mano con el compañero», con lo que nombra la palabra. |
 | Shake out | Sacudir | Sacudir | Sacudir todo el cuerpo | `pal_shake_out` | nova | Sacudiendo una manta o alfombra al aire libre para quitar el polvo. |
 | Shake the bottle | Axita a botella | Agita la botella | Agitar una botella imaginaria con arroz | `pal_shake_the_bottle` | nova | Niño o niña agitando arriba y abajo una botella cerrada con granos dentro. |
 | Shake the glitter | Axitar a purpurina | Agitar la purpurina | Agitar la botella de purpurina | `pal_shake_the_glitter` | composta | Tarro de purpurina agitándose con ondas de movimiento y destellos. |
 | Shake the storm for us! | Axita a tormenta para nós! | ¡Agita la tormenta para nosotros! | — | `pal_shake` | reutilizada | Frase do STEAM do mes representada pola lámina de «shake» (pal_shake). |
-| Shake the tree gently! | Abanea a árbore amodo! | ¡Sacude el árbol despacio! | Sacudir suave | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Shake the tree gently! | Abanea a árbore amodo! | ¡Sacude el árbol despacio! | Sacudir suave | `pal_xesto_shake_the_tree_gently` | nova | Dibuja el gesto de su acción TPR, «Sacudir suave», con lo que nombra la palabra. |
 | Shake the tree | Abanear a árbore | Sacudir el árbol | Sacudir los brazos | `pal_shake_the_tree` | composta | Árbol frondoso sacudiéndose mientras caen manzanas rojas al suelo. |
 | Shake | Axitar | Agitar | Agitar todo el cuerpo como una maraca | `pal_shake` | nova | Niño agitando brazos y cuerpo con líneas de vibración a ambos lados. |
 | Shake, shake, shake! | Axita, axita, axita! | ¡Agita, agita, agita! | Agitar el sonajero tres veces | `pal_shake_shake_shake` | composta | Maraca sonando con líneas de agitación. |
@@ -3090,17 +3090,17 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Shape sorter | Encaixable de formas | Encajable de formas | Meter la forma en su hueco | `pal_shape_sorter` | nova | Caja amarilla encajable con huecos de círculo, triángulo y cuadrado. |
 | Shape | Forma | Forma | Hacer una forma con el cuerpo y quedarse quietos | `pal_shape` | nova | Círculo, cuadrado y triángulo mostrando formas geométricas. |
 | Shapes in the room | Formas na sala | Formas en la sala | Señalar formas alrededor | `pal_shapes_in_the_room` | nova | Triángulo, cuadrado y círculo colgados en la sala señalados. |
-| Share blocks | Compartir bloques | Compartir bloques | Dar la mitad de los bloques | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Share equally | Repartir por igual | Repartir por igual | Dar lo mismo a cada uno | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Share memories | Compartir recordos | Compartir recuerdos | Hablar mirando a un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Share out | Repartir | Repartir | Repartir castañas entre todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Share the fruit | Repartir a froita | Repartir la fruta | Dar una fruta a cada uno | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Share toys | Compartir xoguetes | Compartir juguetes | Dar un juguete | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Share blocks | Compartir bloques | Compartir bloques | Dar la mitad de los bloques | `pal_xesto_share_blocks` | nova | Dibuja el gesto de su acción TPR, «Dar la mitad de los bloques», con lo que nombra la palabra. |
+| Share equally | Repartir por igual | Repartir por igual | Dar lo mismo a cada uno | `pal_xesto_share_equally` | nova | Dibuja el gesto de su acción TPR, «Dar lo mismo a cada uno», con lo que nombra la palabra. |
+| Share memories | Compartir recordos | Compartir recuerdos | Hablar mirando a un amigo | `pal_xesto_share_memories` | nova | Dibuja el gesto de su acción TPR, «Hablar mirando a un amigo», con lo que nombra la palabra. |
+| Share out | Repartir | Repartir | Repartir castañas entre todos | `pal_xesto_share_out` | nova | Dibuja el gesto de su acción TPR, «Repartir castañas entre todos», con lo que nombra la palabra. |
+| Share the fruit | Repartir a froita | Repartir la fruta | Dar una fruta a cada uno | `pal_xesto_share_the_fruit` | nova | Dibuja el gesto de su acción TPR, «Dar una fruta a cada uno», con lo que nombra la palabra. |
+| Share toys | Compartir xoguetes | Compartir juguetes | Dar un juguete | `pal_xesto_share_toys` | nova | Dibuja el gesto de su acción TPR, «Dar un juguete», con lo que nombra la palabra. |
 | Share | Compartir | Compartir | — | `pal_share` | nova | Dos niños compartiendo por la mitad la fruta sobre la mesa. |
 | Shared blanket | Manta compartida | Manta compartida | Taparse dos con la misma manta | `pal_shared_blanket` | nova | Dos niños tapados juntos bajo la misma manta morada. |
-| Sharing | Que comparte | Que comparte | Partir la plastilina en dos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sharing | Que comparte | Que comparte | Partir la plastilina en dos | `pal_xesto_sharing` | nova | Dibuja el gesto de su acción TPR, «Partir la plastilina en dos», con lo que nombra la palabra. |
 | Shark | Quenlla | Tiburón | Aleta con la mano en la cabeza | `pal_cur_shark` | banco | Fluent «Shark»: enseña «shark» o su gesto (currículo 2-6, O-20261217-7). |
-| Sharp-eyed | De vista aguda | De vista aguda | Mirar muy atento | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sharp-eyed | De vista aguda | De vista aguda | Mirar muy atento | `pal_xesto_sharp_eyed` | nova | Dibuja el gesto de su acción TPR, «Mirar muy atento», con lo que nombra la palabra. |
 | Sheep | Ovella | Oveja | Hacer rizos en el aire alrededor de la cabeza | `pal_pal_sheep` | banco | Oveja blanca lanuda de perfil. |
 | Shelf | Estante | Estante | Dejar un libro en el estante | `pal_shelf` | nova | Estante de madera fijado a la pared con libros y pelota encima. |
 | Shell pattern | Debuxo da cuncha | Dibujo de la concha | Dibujar una espiral | `pal_cur_shell_pattern` | banco | Fluent «Spiral shell»: enseña «shell pattern» o su gesto (currículo 2-6, O-20261217-7). |
@@ -3131,20 +3131,20 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Shopping list | Lista da compra | Lista de la compra | Leer una lista imaginaria | `pal_shopping_list` | composta | Libreta de lista de la compra junto a carrito de mercado. |
 | Short | Baixo, baixa | Bajo, baja | Agacharse y hacerse bajito | `pal_short` | nova | Comparación entre figura alta y figura agachada bajita. |
 | Shorter | Máis curto | Más corto | Juntar las manos | `pal_shorter` | nova | Dos regletas donde la flecha señala la pieza más corta. |
-| Shortest day | O día máis curto | El día más corto | Juntar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Shortest day | O día máis curto | El día más corto | Juntar las manos | `pal_xesto_shortest_day` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos», con lo que nombra la palabra. |
 | Shorts | Pantalón curto | Pantalón corto | Señalar las rodillas | `pal_cur_shorts` | banco | Fluent «Shorts»: enseña «shorts» o su gesto (currículo 2-6, O-20261217-7). |
 | Shoulder blade | Omoplata | Omóplato | Pasar la mano por el hombro | `pal_shoulder_blade` | nova | Vista trasera señalando los dos omóplatos en la espalda. |
 | Shoulder | Ombro | Hombro | Tocarse los hombros | `pal_shoulder` | nova | Niño en primer plano con un aro dorado y flecha señalando su hombro. |
 | Shoulders | Ombros | Hombros | Tocar los hombros | `pal_shoulders` | nova | Niño señalando y tocando ambos hombros resaltados con aros. |
-| Shout for joy | Berrar de ledicia | Gritar de alegría | Levantar los brazos y gritar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Shout hooray | Berrar hurra | Gritar hurra | Levantar los brazos y gritar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Shout for joy | Berrar de ledicia | Gritar de alegría | Levantar los brazos y gritar | `pal_xesto_shout_for_joy` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos y gritar», con lo que nombra la palabra. |
+| Shout hooray | Berrar hurra | Gritar hurra | Levantar los brazos y gritar | `pal_xesto_shout_hooray` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos y gritar», con lo que nombra la palabra. |
 | Shout | Berrar | Gritar | Manos alrededor de la boca | `pal_cur_shout` | banco | Fluent «Megaphone»: enseña «shout» o su gesto (currículo 2-6, O-20261217-7). |
 | Show big arms | Amosar brazos grandes | Mostrar brazos grandes | Abrir los brazos mucho | `pal_show_big_arms` | nova | Niño mostrando los brazos extendidos todo lo ancho posible. |
-| Show me the heavy side | Amósame o lado pesado | Enséñame el lado pesado | Bajar un brazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Show me the heavy side | Amósame o lado pesado | Enséñame el lado pesado | Bajar un brazo | `pal_xesto_show_me_the_heavy_side` | nova | Dibuja el gesto de su acción TPR, «Bajar un brazo», con lo que nombra la palabra. |
 | Show me your teeth | Amósame os dentes | Enséñame los dientes | Sonreír mucho | `pal_show_me_your_teeth` | nova | Sonrisa grande mostrando las dos hileras limpias de dientes blancos. |
 | Show off | Presumir | Presumir | Girar y enseñar el disfraz | `pal_show_off` | composta | Niño luciendo su corona de disfraz mientras da vueltas. |
 | Show small fingers | Amosar dedos pequenos | Mostrar dedos pequeños | Juntar dos dedos | `pal_show_small_fingers` | nova | Dos manitas pequeñas abiertas enseñando los diez deditos separados. |
-| Show you care | Amosar que che importa | Mostrar que te importa | Abrazar suave | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Show you care | Amosar que che importa | Mostrar que te importa | Abrazar suave | `pal_xesto_show_you_care` | nova | Dibuja el gesto de su acción TPR, «Abrazar suave», con lo que nombra la palabra. |
 | Show | Amosar | Enseñar | Enseñar un dibujo imaginario al grupo | `pal_show` | nova | Niño levantando y enseñando un dibujo de una flor a otro compañero. |
 | Shower | Ducharse | Ducharse | Dejar caer agua imaginaria desde la cabeza con los dedos | `pal_shower` | banco | Alcachofa de ducha soltando chorros de agua. |
 | Shrink | Encoller | Encoger | Hacerse pequeño en el suelo | `pal_shrink` | nova | Bloque morado grande encogiéndose hasta hacerse pequeño. |
@@ -3156,24 +3156,24 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sieve toy | Peneira de xoguete | Tamiz de juguete | Tamizar arena | `pal_sieve_toy` | nova | Tamiz amarillo de juguete dejando caer arena fina. |
 | Sift | Peneirar | Tamizar | Mover el tamiz | `pal_sift` | nova | Colador tamizando lluvia fina de harina sobre un cuenco rojo. |
 | Sight | Vista | Vista | Señalar los ojos | `pal_sight` | nova | Ojo abierto con rayos visuales señalado para representar el sentido de la vista. |
-| Sign | Asinar | Firmar | Escribir el nombre en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Signal | Sinal | Señal | Levantar la mano como una señal | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Signature | Sinatura | Firma | Firmar en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sign | Asinar | Firmar | Escribir el nombre en el aire | `pal_xesto_sign` | nova | Dibuja el gesto de su acción TPR, «Escribir el nombre en el aire», con lo que nombra la palabra. |
+| Signal | Sinal | Señal | Levantar la mano como una señal | `pal_xesto_signal` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano como una señal», con lo que nombra la palabra. |
+| Signature | Sinatura | Firma | Firmar en el aire | `pal_xesto_signature` | nova | Dibuja el gesto de su acción TPR, «Firmar en el aire», con lo que nombra la palabra. |
 | Silent room | Sala en silencio | Sala en silencio | Poner el dedo en los labios | `pal_silent_room` | composta | Sala en silencio representada por dedo en los labios y altavoz silenciado. |
 | Silent | En silencio | En silencio | Taparse la boca con las manos | `pal_silent` | nova | Rostro en calma con el dedo índice en los labios pidiendo silencio. |
 | Silk scarf | Pano de seda | Pañuelo de seda | Dejar caer el pañuelo sobre la mano | `pal_silk_scarf` | nova | Pañuelo de seda rosa muy fino ondeando en el aire. |
-| Silky | Sedoso | Sedoso | Pasar un pañuelo de seda por la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Silky | Sedoso | Sedoso | Pasar un pañuelo de seda por la mano | `pal_xesto_silky` | nova | Dibuja el gesto de su acción TPR, «Pasar un pañuelo de seda por la mano», con lo que nombra la palabra. |
 | Silly face | Cara divertida | Cara graciosa | Poner una cara graciosa | `pal_silly_face` | nova | Cara haciendo una mueca divertida guiñando un ojo y sacando la lengua. |
 | Silly hat | Gorro gracioso | Gorro gracioso | Poner un gorro gracioso al bebé | `pal_silly_hat` | composta | Sombrero de copa divertido decorado con flor. |
 | Silly monster | Monstro gracioso | Monstruo gracioso | Poner cara de monstruo riendo | `pal_silly_monster` | nova | Monstruito verde simpático de un ojo con antenas y gran sonrisa. |
-| Silly story | Historia disparatada | Historia disparatada | Reír y encoger los hombros | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Silly story | Historia disparatada | Historia disparatada | Reír y encoger los hombros | `pal_xesto_silly_story` | nova | Dibuja el gesto de su acción TPR, «Reír y encoger los hombros», con lo que nombra la palabra. |
 | Silly | Parvo | Tonto | Hacer una mueca | `pal_cur_silly` | banco | Fluent «Zany face»: enseña «silly» o su gesto (currículo 2-6, O-20261217-7). |
 | Silver | Prateado, prateada | Plateado, plateada | Señalar algo plateado que reluzca | `pal_silver` | nova | Objetos de metal plateado brillante señalados sobre la mesa. |
 | Silvery | Prateado | Plateado | Enseñar un papel plateado | `pal_silvery` | nova | Lámina brillante de papel plateado con reflejos metálicos claros. |
-| Simon says touch your nose | Simón di: toca o nariz | Simón dice: tócate la nariz | Tocar la nariz solo si lo dice Simón | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Sing in tune | Cantar afinado | Cantar afinado | Cantar mirando al director | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Simon says touch your nose | Simón di: toca o nariz | Simón dice: tócate la nariz | Tocar la nariz solo si lo dice Simón | `pal_xesto_simon_says_touch_your_nose` | nova | Dibuja el gesto de su acción TPR, «Tocar la nariz solo si lo dice Simón», con lo que nombra la palabra. |
+| Sing in tune | Cantar afinado | Cantar afinado | Cantar mirando al director | `pal_xesto_sing_in_tune` | nova | Dibuja el gesto de su acción TPR, «Cantar mirando al director», con lo que nombra la palabra. |
 | Sing louder | Cantar máis forte | Cantar más fuerte | Abrir más la boca | `pal_sing_louder` | nova | Niño con la boca muy abierta cantando con gran volumen y notas grandes. |
-| Sing softer | Cantar máis suave | Cantar más suave | Bajar la voz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sing softer | Cantar máis suave | Cantar más suave | Bajar la voz | `pal_xesto_sing_softer` | nova | Dibuja el gesto de su acción TPR, «Bajar la voz», con lo que nombra la palabra. |
 | Sing | Cantar | Cantar | Abrir la boca y cantar un «la, la, la» suave | `pal_sing` | nova | Niño abriendo la boca suavemente mientras canta notas musicales. |
 | Singer | Cantante | Cantante | Coger un micrófono | `pal_cur_singer` | banco | Fluent «Singer»: enseña «singer» o su gesto (currículo 2-6, O-20261217-7). |
 | Singing | Cantar | Cantar | Cantar con la mano abierta | `pal_cur_singing` | banco | Fluent «Microphone»: enseña «singing» o su gesto (currículo 2-6, O-20261217-7). |
@@ -3188,10 +3188,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sit down | Sentar | Sentarse | Sentarse en el suelo | `pal_sit_down` | nova | Niño sentándose en una silla con flecha descendente. |
 | Sit on sofa, hear beat! | Senta no sofá e escoita! | ¡Siéntate en el sofá y escucha! | — | `pal_sit` | reutilizada | Frase do STEAM do mes representada pola lámina de «sit» (pal_sit). |
 | Sit up | Sentarse | Incorporarse | Ayudar al bebé a sentarse | `pal_sit_up` | nova | Bebé incorporándose hasta quedar sentado con flecha hacia arriba. |
-| Sit with me | Senta comigo | Siéntate conmigo | Dar palmaditas en el suelo al lado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sit with me | Senta comigo | Siéntate conmigo | Dar palmaditas en el suelo al lado | `pal_xesto_sit_with_me` | nova | Dibuja el gesto de su acción TPR, «Dar palmaditas en el suelo al lado», con lo que nombra la palabra. |
 | Sit | Sentar | Sentarse | Bajar despacio hasta sentarse en el suelo | `pal_sit` | composta | Niño sentándose en una silla. |
 | Six-sided | De seis lados | De seis lados | Enseñar seis dedos | `pal_six_sided` | nova | Figura de seis lados coloreados alternando segmentos para contarlos. |
-| Size | Tamaño | Tamaño | Abrir las manos a distinto tamaño | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Size | Tamaño | Tamaño | Abrir las manos a distinto tamaño | `pal_xesto_size` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos a distinto tamaño», con lo que nombra la palabra. |
 | Skate | Patinar | Patinar | Deslizarse de un pie al otro | `pal_cur_skate` | banco | Fluent «Roller skate»: enseña «skate» o su gesto (currículo 2-6, O-20261217-7). |
 | Skateboard | Monopatín | Monopatín | Deslizarse con un pie | `pal_cur_skateboard` | banco | Fluent «Skateboard»: enseña «skateboard» o su gesto (currículo 2-6, O-20261217-7). |
 | Skeleton | Esqueleto | Esqueleto | Moverse como un esqueleto de cuento | `pal_skeleton` | nova | Esqueleto blanco sonriente sobre fondo oscuro nocturno. |
@@ -3202,7 +3202,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sky blue | Azul ceo | Azul cielo | Señalar el cielo azul | `pal_sky_blue` | nova | Muestra brillante de azul cielo señalada bajo el cielo despejado. |
 | Sky | Ceo | Cielo | Señalar el cielo y mirar hacia arriba | `pal_sky` | nova | Niño mirando hacia lo alto señalando el cielo azul con nubes. |
 | Sledge | Trineo | Trineo | Sentarse y bajar una montaña imaginaria con los brazos arriba | `pal_sledge` | banco | Trineo para deslizarse sentado en la nieve. |
-| Sleek | Liso e rápido | Liso y rápido | Pasar la mano plana | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sleek | Liso e rápido | Liso y rápido | Pasar la mano plana | `pal_xesto_sleek` | nova | Dibuja el gesto de su acción TPR, «Pasar la mano plana», con lo que nombra la palabra. |
 | Sleep like the Moon | Durmir coma a Lúa | Dormir como la Luna | Apoyar la cabeza y cerrar los ojos | `pal_sleep_like_the_moon` | composta | Luna creciente acompañando al niño que duerme sereno. |
 | Sleep tight | Durme ben | Que duermas bien | Abrazarse fuerte y quedarse quietos | `pal_sleep_tight` | composta | Noche tranquila arropado fuerte y con los ojos cerrados para dormir bien. |
 | Sleep! | durmir | dormir | Apoyar la cabeza en las manos juntas, cerrar los ojos y respirar hondo de mentira. | `pal_sleep` | banco | Cara dormida tranquila. |
@@ -3223,26 +3223,26 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Slither | Arrastrarse | Reptar | Arrastrarse por el suelo como una serpiente | `pal_slither` | composta | Serpiente reptando pegada al suelo. |
 | Slope | Costa | Cuesta | Inclinar la mano como una cuesta | `pal_slope` | nova | Cuesta inclinada con pendiente descendente señalada con flecha. |
 | Slot in | Meter no oco | Meter en el hueco | Meter la pieza en el hueco | `pal_slot_in` | nova | Pieza verde encajando exactamente en el hueco de la base de madera. |
-| Slow down your breathing | Respirar máis amodo | Respirar más despacio | Inspirar y espirar muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Slow down | Ir máis amodo | Ir más despacio | Mover los brazos cada vez más despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Slow down your breathing | Respirar máis amodo | Respirar más despacio | Inspirar y espirar muy despacio | `pal_xesto_slow_down_your_breathing` | nova | Dibuja el gesto de su acción TPR, «Inspirar y espirar muy despacio», con lo que nombra la palabra. |
+| Slow down | Ir máis amodo | Ir más despacio | Mover los brazos cada vez más despacio | `pal_xesto_slow_down` | nova | Dibuja el gesto de su acción TPR, «Mover los brazos cada vez más despacio», con lo que nombra la palabra. |
 | Slow like a snail | Lento coma un caracol | Lento como un caracol | Avanzar muy, muy despacio por el suelo | `pal_slow_like_a_snail` | nova | Caracol avanzando lentamente sobre la hierba verde. |
 | Slow | Lento, lenta | Lento, lenta | Mover las manos muy despacio | `pal_slow` | composta | Tortuga avanzando con flecha corta y tranquila. |
 | Slower | Máis amodo | Más despacio | Golpear más despacio | `pal_slower` | composta | Tortuga frenando aún más despacio. |
 | Slowly | Amodo | Despacio | Moverse muy despacio | `pal_cur_slowly` | banco | Fluent «Snail»: enseña «slowly» o su gesto (currículo 2-6, O-20261217-7). |
-| Slowly, slowly | Amodiño, amodiño | Despacito, despacito | Hacer cualquier movimiento muy, muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Sluggish | Lentísimo | Lentísimo | Mover la mano muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Slowly, slowly | Amodiño, amodiño | Despacito, despacito | Hacer cualquier movimiento muy, muy despacio | `pal_xesto_slowly_slowly` | nova | Dibuja el gesto de su acción TPR, «Hacer cualquier movimiento muy, muy despacio», con lo que nombra la palabra. |
+| Sluggish | Lentísimo | Lentísimo | Mover la mano muy despacio | `pal_xesto_sluggish` | nova | Dibuja el gesto de su acción TPR, «Mover la mano muy despacio», con lo que nombra la palabra. |
 | Slurp up | Sorber | Sorber | Sorber zumo con una pajita | `pal_slurp_up` | composta | Sorbiendo zumo hacia arriba por la pajita del vaso. |
 | Slurp | Sorber | Sorber | Hacer que el peluche bebe del cuenco | `pal_slurp` | nova | Niño sorbiendo fideos largos directamente de un cuenco. |
 | Smack lips | Estalar os beizos | Relamerse | Relamerse contentos | `pal_smack_lips` | composta | Cara feliz relamiéndose los labios con la lengua ante una fresa dulce. |
-| Small and quick | Pequeno e rápido | Pequeño y rápido | Mover los dedos rápido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Small and quick | Pequeno e rápido | Pequeño y rápido | Mover los dedos rápido | `pal_xesto_small_and_quick` | nova | Dibuja el gesto de su acción TPR, «Mover los dedos rápido», con lo que nombra la palabra. |
 | Small! | pequeno | pequeño | Encogerse en el suelo como una bola. | `pal_small` | composta | Niño encogido en el suelo haciéndose pequeñito. |
 | Smaller | Máis pequeno | Más pequeño | Juntar más las manos | `pal_smaller` | nova | Dos pelotas comparadas señalando la pelota más pequeña. |
 | Smallest | O máis pequeno | El más pequeño | Juntar las manos hasta tocarse | `pal_smallest` | nova | Tres bolas ordenadas de grande a minúscula con una flecha marcando la más pequeña. |
-| Smell it | Cheirar | Oler | Acercar la fruta a la nariz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Smell it | Cheirar | Oler | Acercar la fruta a la nariz | `pal_xesto_smell_it` | nova | Dibuja el gesto de su acción TPR, «Acercar la fruta a la nariz», con lo que nombra la palabra. |
 | Smell the flower | Cheira a flor | Huele la flor | Inspirar por la nariz | `pal_smell_the_flower` | nova | Niño acercándose a oler el aroma de una flor en el prado. |
 | Smell | Cheirar | Oler | Oler una flor imaginaria cerca de la nariz | `pal_smell` | composta | Niño acercándose a oler una rosa con líneas de aroma. |
 | Smile at me | Sorrí para min | Sonríeme | Acercar la cara y sonreír | `pal_smile_at_me` | nova | Rostro cercano mirando de frente con una sonrisa cálida. |
-| Smile of thanks | Sorriso de agradecemento | Sonrisa de agradecimiento | Sonreír a alguien | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Smile of thanks | Sorriso de agradecemento | Sonrisa de agradecimiento | Sonreír a alguien | `pal_xesto_smile_of_thanks` | nova | Dibuja el gesto de su acción TPR, «Sonreír a alguien», con lo que nombra la palabra. |
 | Smile | Sorrir | Sonreír | Sonreír ampliamente mirando al grupo | `pal_smile` | nova | Rostro infantil con sonrisa amplia y alegre. |
 | Smiley face | Cara sorrinte | Cara sonriente | Dibujar una sonrisa en el aire | `pal_smiley_face` | banco | Cara amarilla con gran sonrisa alegre. |
 | Smoke | Fume | Humo | Subir las manos como el humo | `pal_smoke` | composta | Humo gris subiendo desde la madera hacia arriba. |
@@ -3257,7 +3257,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Snail | Caracol | Caracol | Hacer una espiral en el aire con el dedo | `pal_snail` | banco | Caracol con su concha en espiral. |
 | Snake | Serpe | Serpiente | Mover un brazo en zigzag como una serpiente | `pal_pal_snake` | banco | Serpiente verde ondulada. |
 | Snap | Pechar de golpe | Cerrar de golpe | Juntar las palmas de golpe como una boca que se cierra | `pal_snap` | nova | Mandíbulas cerrándose de golpe con chasquido en el extremo. |
-| Sniff a flower | Cheirar unha flor | Oler una flor | Acercar la flor a la nariz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sniff a flower | Cheirar unha flor | Oler una flor | Acercar la flor a la nariz | `pal_xesto_sniff_a_flower` | nova | Dibuja el gesto de su acción TPR, «Acercar la flor a la nariz», con lo que nombra la palabra. |
 | Sniff out | Descubrir polo cheiro | Descubrir por el olor | Oler y señalar | `pal_sniff_out` | composta | Perro olfateando el rastro hasta descubrir un hueso. |
 | Sniff the fruit | Cheirar a froita | Oler la fruta | Acercar la fruta a la nariz | `pal_sniff_the_fruit` | nova | Niño acercándose a oler una manzana fresca sobre la mesa. |
 | Sniff | Ulir | Olfatear | Olfatear el aire como un zorro | `pal_sniff` | composta | Nariz oliendo el aroma de una flor. |
@@ -3271,7 +3271,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Snowy outside | Nevado fóra | Nevado fuera | Señalar la ventana | `pal_snowy_outside` | nova | Ventana desde dentro señalando la nieve cayendo fuera. |
 | Snowy white | Branco coma a neve | Blanco como la nieve | Señalar algo blanco | `pal_snowy_white` | nova | Bola y muñeco blanco como la nieve señalados para mostrar el blanco puro. |
 | Snug in the towel | Abrigado na toalla | Arropado en la toalla | Envolver y abrazar | `pal_snug_in_the_towel` | composta | Bebé bien envuelto y arropado en una toalla azul suave. |
-| Snug | Abrigadiño | Arropadito | Arropar al bebé con la manta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Snug | Abrigadiño | Arropadito | Arropar al bebé con la manta | `pal_xesto_snug` | nova | Dibuja el gesto de su acción TPR, «Arropar al bebé con la manta», con lo que nombra la palabra. |
 | Snuggle | Aconchegarse | Acurrucarse | Acurrucar al bebé contra el pecho | `pal_snuggle` | nova | Bebé acurrucado tiernamente contra el pecho. |
 | Snuggly jumper | Xersei quentiño | Jersey calentito | Abrazarse con el jersey | `pal_snuggly_jumper` | composta | Jersey suave de abrigo abrazado para estar calentito. |
 | Snuggly | Mimoso | Mimoso | Acurrucar al bebé con la mejilla | `pal_snuggly` | composta | Bebé mimoso acurrucado mejilla con mejilla. |
@@ -3288,23 +3288,23 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Soapy | Con xabón | Enjabonado, enjabonada | Mover las manos como si resbalaran de jabón | `pal_soapy` | nova | Manos cubiertas de espuma jabonosa blanca y pompas flotando. |
 | Soar | Planear alto | Planear alto | Abrir los brazos y girar despacio | `pal_soar` | composta | Pájaro planeando alto y niño girando despacio con brazos abiertos. |
 | Soaring | Planeando | Planeando | Volar despacio | `pal_soaring` | nova | Ave planeando serenamente alto entre nubes con las alas abiertas. |
-| Social | Sociable | Sociable | Saludar a todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Social | Sociable | Sociable | Saludar a todos | `pal_xesto_social` | nova | Dibuja el gesto de su acción TPR, «Saludar a todos», con lo que nombra la palabra. |
 | Sock puppet | Monicreque de calcetín | Títere de calcetín | Abrir y cerrar la mano como una boca | `pal_sock_puppet` | nova | Mano metida dentro de un títere de calcetín con ojos de botón abriendo la boca. |
 | Sock | Calcetín | Calcetín | Tirar del calcetín | `pal_sock` | banco | Par de calcetines de rayas. |
 | Socks on the line | Calcetíns na corda | Calcetines en la cuerda | Colgar dos calcetines | `pal_socks_on_the_line` | nova | Par de calcetines de colores colgados con pinzas en la cuerda. |
 | Socks | Calcetíns | Calcetines | Subirse los calcetines imaginarios | `pal_socks` | banco | Par de calcetines de rayas. |
 | Sofa | Sofá | Sofá | Dejarse caer despacio sobre un sofá imaginario | `pal_sofa` | nova | Sofá morado mullido con reposabrazos en el salón. |
 | Soft and dry | Brando e seco | Suave y seco | Acariciar la piel seca | `pal_soft_and_dry` | composta | Toalla doblada seca y suave secando con cuidado la piel. |
-| Soft and slow | Suave e amodo | Suave y despacio | Mover las manos muy despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Soft and sweet | Brando e doce | Blando y dulce | Chafar un trozo de pera | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Soft and slow | Suave e amodo | Suave y despacio | Mover las manos muy despacio | `pal_xesto_soft_and_slow` | nova | Dibuja el gesto de su acción TPR, «Mover las manos muy despacio», con lo que nombra la palabra. |
+| Soft and sweet | Brando e doce | Blando y dulce | Chafar un trozo de pera | `pal_xesto_soft_and_sweet` | nova | Dibuja el gesto de su acción TPR, «Chafar un trozo de pera», con lo que nombra la palabra. |
 | Soft dry towel. | Toalla suave e seca. | Toalla suave y seca. | — | `pal_soft` | reutilizada | Frase do STEAM do mes representada pola lámina de «soft» (pal_soft). |
 | Soft like a cat | Suave coma un gato | Suave como un gato | Acariciar la propia mejilla | `pal_soft_like_a_cat` | composta | Gatito de pelo suave y niño acariciando su propia mejilla. |
 | Soft or rough? | Suave ou áspero? | ¿Suave o áspero? | Tocar una cosa suave y otra áspera | `pal_soft_or_rough` | nova | Comparación táctil entre algodón muy suave a la izquierda y roca áspera a la derecha. |
 | Soft toy | Peluche | Peluche | Dar el peluche al bebé | `pal_soft_toy` | nova | Osito de peluche suave de felpa marrón claro. |
-| Soft voice | Voz suave | Voz suave | Hablar muy suave | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Soft voice | Voz suave | Voz suave | Hablar muy suave | `pal_xesto_soft_voice` | nova | Dibuja el gesto de su acción TPR, «Hablar muy suave», con lo que nombra la palabra. |
 | Soft! | suave, brando | suave, blando | Tocarse las mejillas suavemente. | `pal_soft` | composta | Pluma ligera y suave. |
-| Soft-furred | De pelo suave | De pelo suave | Pasar la mano por el pelo del peluche | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Softer, please | Máis suave, por favor | Más suave, por favor | Bajar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Soft-furred | De pelo suave | De pelo suave | Pasar la mano por el pelo del peluche | `pal_xesto_soft_furred` | nova | Dibuja el gesto de su acción TPR, «Pasar la mano por el pelo del peluche», con lo que nombra la palabra. |
+| Softer, please | Máis suave, por favor | Más suave, por favor | Bajar las manos | `pal_xesto_softer_please` | nova | Dibuja el gesto de su acción TPR, «Bajar las manos», con lo que nombra la palabra. |
 | Soggy | Empapado | Empapado | Escurrir un guante mojado | `pal_soggy` | nova | Esponja completamente empapada soltando gotas gruesas de agua. |
 | Soil and rain make mud! | Terra e chuvia fan barro! | ¡Tierra y lluvia hacen barro! | — | `pal_soil` | reutilizada | Frase do STEAM do mes representada pola lámina de «soil» (pal_soil). |
 | Soil | Terra | Tierra | Tocar el suelo y frotar las manos como con tierra | `pal_soil` | nova | Montículo oscuro de tierra de jardín. |
@@ -3313,23 +3313,23 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sole | Planta do pé | Planta del pie | Tocar la planta del pie | `pal_sole` | nova | Planta del pie descalzo destacada en el centro mientras el dedo la toca. |
 | Solid | Macizo | Macizo | Golpear el cubo | `pal_solid` | nova | Bloque compacto completamente macizo por dentro. |
 | Solo | Solo | Solo | Dar un paso adelante y cantar | `pal_solo` | composta | Un solo niño iluminado por un foco cantando ante el micrófono. |
-| Solstice | Solsticio | Solsticio | Estirar los brazos al máximo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Solution | Solución | Solución | Chasquear los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Solstice | Solsticio | Solsticio | Estirar los brazos al máximo | `pal_xesto_solstice` | nova | Dibuja el gesto de su acción TPR, «Estirar los brazos al máximo», con lo que nombra la palabra. |
+| Solution | Solución | Solución | Chasquear los dedos | `pal_xesto_solution` | nova | Dibuja el gesto de su acción TPR, «Chasquear los dedos», con lo que nombra la palabra. |
 | Solve | Resolver | Resolver | Juntar dos piezas | `pal_solve` | nova | Dos piezas de puzle acercándose para encajar y resolver el reto. |
-| Solved | Resolto | Resuelto | Dar palmas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Solved | Resolto | Resuelto | Dar palmas | `pal_xesto_solved` | nova | Dibuja el gesto de su acción TPR, «Dar palmas», con lo que nombra la palabra. |
 | Some seeds inside! | Algunhas sementes dentro! | ¡Algunas semillas dentro! | — | `pal_seed` | reutilizada | Frase do STEAM do mes representada pola lámina de «seed» (pal_seed). |
 | Song | Canción | Canción | Mover las manos como si dirigiera una canción | `pal_song` | nova | Niño moviendo las manos dirigiendo una canción rodeado de notas. |
 | Songbird | Paxaro cantor | Pájaro cantor | Silbar como un pájaro | `pal_songbird` | nova | Pájaro cantor azul posado en una rama entonando notas musicales. |
 | Soothing | Calmante | Relajante | Acariciar la espalda en círculos | `pal_soothing` | nova | Caricia suave y circular en la espalda que calma y relaja. |
 | Sorry | Perdón | Perdón | Mano en el pecho | `pal_cur_sorry` | banco | Fluent «Pleading face»: enseña «sorry» o su gesto (currículo 2-6, O-20261217-7). |
-| Sort by number | Ordenar por número | Ordenar por número | Poner en fila de menos a más | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sort by number | Ordenar por número | Ordenar por número | Poner en fila de menos a más | `pal_xesto_sort_by_number` | nova | Dibuja el gesto de su acción TPR, «Poner en fila de menos a más», con lo que nombra la palabra. |
 | Sort | Clasificar | Clasificar | Juntar los objetos del mismo color | `pal_sort` | nova | Dos cestas clasificando piezas rojas a un lado y azules al otro. |
-| Sorted | Clasificado | Clasificado | Juntar ceras del mismo color | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sorted | Clasificado | Clasificado | Juntar ceras del mismo color | `pal_xesto_sorted` | nova | Dibuja el gesto de su acción TPR, «Juntar ceras del mismo color», con lo que nombra la palabra. |
 | Sound asleep | Profundamente durmido | Profundamente dormido | Apoyar la cabeza en las manos juntas | `pal_sound_asleep` | composta | Cama con persona profundamente dormida bajo la luna. |
 | Sound | Son | Sonido | Mano en la oreja | `pal_sound` | banco | Altavoz con ondas indicando intensidad sonora. |
 | Soup | Caldo | Caldo | Soplar una cuchara de caldo caliente | `pal_soup` | composta | Cuenco de caldo caliente con cuchara enfriándose con un soplido. |
 | Sour | Acedo, aceda | Ácido, ácida | Poner cara de limón, cerrando los ojos y arrugando la boca | `pal_sour` | nova | Limón amarillo con gesto fruncido de sabor muy ácido. |
-| Sourer | Máis acedo | Más ácido | Arrugar más la cara | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sourer | Máis acedo | Más ácido | Arrugar más la cara | `pal_xesto_sourer` | nova | Dibuja el gesto de su acción TPR, «Arrugar más la cara», con lo que nombra la palabra. |
 | Sow | Sementar | Sembrar | Echar semillas imaginarias al suelo | `pal_sow` | nova | Mano esparciendo semillas sobre los surcos de la tierra. |
 | Space | Espazo | Espacio | Flotar con los brazos abiertos | `pal_space` | composta | Espacio exterior con planeta con anillos y cohete flotando entre estrellas. |
 | Spade | Pa | Pala | Cavar con una pala imaginaria y echar la arena a un lado | `pal_spade` | nova | Pala de jardín con mango rojo y hoja metálica puntiaguda. |
@@ -3348,7 +3348,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Speed bump | Resalte | Resalto | Saltar un poco en el sitio | `pal_speed_bump` | nova | Resalto amarillo en la calzada con niño dando un botecito encima. |
 | Speed up and slow down | Acelerar e frear | Acelerar y frenar | Golpear más rápido y más despacio | `pal_speed_up_and_slow_down` | composta | Conejo veloz acelerando frente a tortuga despacio frenando el ritmo. |
 | Speed up | Acelerar | Acelerar | Mover los brazos cada vez más rápido | `pal_speed_up` | composta | Acelerando el paso con doble flecha de velocidad. |
-| Speedy | Veloz | Veloz | Mover los pies muy rápido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Speedy | Veloz | Veloz | Mover los pies muy rápido | `pal_xesto_speedy` | nova | Dibuja el gesto de su acción TPR, «Mover los pies muy rápido», con lo que nombra la palabra. |
 | Spice | Especia | Especia | Espolvorear algo con los dedos | `pal_spice` | nova | Dedos espolvoreando especia molida aromática sobre un cuenco de comida. |
 | Spicy | Picante | Picante | Abanicarse la boca | `pal_spicy` | composta | Guindilla picante roja echando calor junto a niño abanicándose la boca. |
 | Spider crab | Centola | Centolla | Caminar de lado con patas largas | `pal_spider_crab` | composta | Centolla marina de patas largas y niño caminando de lado con brazos abiertos. |
@@ -3367,7 +3367,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Spiral | Espiral | Espiral | Dibujar una espiral con el dedo | `pal_spiral` | nova | Espiral nítida trazada desde el centro hacia fuera en azul intenso. |
 | Spiralling | En espiral | En espiral | Girar el dedo | `pal_spiralling` | nova | Espiral continua girando hacia fuera. |
 | Spit in the sink | Cospe no lavabo | Escupe en el lavabo | Escupir en el lavabo | `pal_spit_in_the_sink` | nova | Niño inclinándose sobre el lavabo blanco tras cepillarse los dientes. |
-| Spit out | Cuspir | Escupir | Escupir en el lavabo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Spit out | Cuspir | Escupir | Escupir en el lavabo | `pal_xesto_spit_out` | nova | Dibuja el gesto de su acción TPR, «Escupir en el lavabo», con lo que nombra la palabra. |
 | Splash about | Chapotear | Chapotear | Golpear el agua con las palmas | `pal_splash_about` | nova | Manos golpeando el agua de la bañera salpicando gotas alrededor. |
 | Splash around | Salpicar arredor | Salpicar alrededor | Pisar fuerte en el charco | `pal_splash_around` | nova | Niño pisando fuerte en el charco salpicando gotas alrededor. |
 | Splash down | Caer salpicando | Caer salpicando | Bajar las manos y abrirlas | `pal_splash_down` | nova | Pelota cayendo al agua y levantando una gran corona de salpicaduras. |
@@ -3386,9 +3386,9 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sponge | Esponxa | Esponja | Apretar una esponja imaginaria sobre el brazo | `pal_sponge` | banco | Esponja amarilla porosa. |
 | spoon | culler | cuchara | — | `pal_pal_spoon` | banco | Cuchara metálica limpia. |
 | Sport | Deporte | Deporte | Correr en el sitio | `pal_cur_sport` | banco | Fluent «Sports medal»: enseña «sport» o su gesto (currículo 2-6, O-20261217-7). |
-| Sporty | Deportista | Deportista | Hacer un saludo deportivo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sporty | Deportista | Deportista | Hacer un saludo deportivo | `pal_xesto_sporty` | nova | Dibuja el gesto de su acción TPR, «Hacer un saludo deportivo», con lo que nombra la palabra. |
 | Spot a bird | Ver un paxaro | Avistar un pájaro | Señalar con los prismáticos | `pal_spot_a_bird` | nova | Prismáticos apuntando para avistar un pájaro en vuelo. |
-| Spot the mistake | Atopar o erro | Encontrar el error | Señalar y decir «aquí» | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Spot the mistake | Atopar o erro | Encontrar el error | Señalar y decir «aquí» | `pal_xesto_spot_the_mistake` | nova | Dibuja el gesto de su acción TPR, «Señalar y decir «aquí»», con lo que nombra la palabra. |
 | Spot | Descubrir | Descubrir | Señalar de repente | `pal_spot` | nova | Hoja blanca con una mancha roja de pintura en el centro. |
 | Spotless | Impecable | Impecable | Enseñar las manos limpias | `pal_spotless` | nova | Plato blanco completamente limpio e impecable echando destellos. |
 | Spotlight | Foco | Foco | Hacer un círculo de luz con las manos | `pal_spotlight` | nova | Foco proyectando un haz triangular de luz brillante en la oscuridad. |
@@ -3410,31 +3410,31 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Squash | Esmagar | Aplastar | Aplastar uvas imaginarias con los pies en el sitio | `pal_squash` | nova | Zapato aplastando hasta dejar plana una pieza blanda. |
 | Squat | Agacharse | Ponerse en cuclillas | Bajar en cuclillas | `pal_squat` | nova | Niño agachado en cuclillas doblando profundamente ambas rodillas. |
 | Squawk like a seagull! | Gralla coma unha gaivota! | ¡Grazna como una gaviota! | Hacer «cuac» | `pal_squawk_like_a_seagull` | nova | Gaviota blanca con el pico abierto graznando fuerte junto al mar. |
-| Squawk | Grallar | Graznar | Hacer «cuac» fuerte | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Squawk | Grallar | Graznar | Hacer «cuac» fuerte | `pal_xesto_squawk` | nova | Dibuja el gesto de su acción TPR, «Hacer «cuac» fuerte», con lo que nombra la palabra. |
 | Squeaky clean | Limpísimo | Limpísimo | Frotar la mano hasta que «chirría» | `pal_squeaky_clean` | nova | Manos lavadas relucientes y resplandecientes con destellos de limpieza total. |
-| Squeaky voice | Voz aguda | Voz aguda | Hablar muy agudo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Squeaky voice | Voz aguda | Voz aguda | Hablar muy agudo | `pal_xesto_squeaky_voice` | nova | Dibuja el gesto de su acción TPR, «Hablar muy agudo», con lo que nombra la palabra. |
 | Squeeze and let go | Aperta e solta | Aprieta y suelta | Apretar y abrir la mano | `pal_squeeze_and_let_go` | nova | Bola blanda apretada y encogida que vuelve a abrirse al soltarla. |
 | Squeeze tight | Apertar forte | Apretar fuerte | Dar un abrazo fuerte y soltar | `pal_squeeze_tight` | nova | Abrazo apretado con fuerza simbolizado por flechas hacia el centro. |
 | Squeeze | Espremer | Exprimir | Apretar una naranja imaginaria con las dos manos | `pal_squeeze` | nova | Manos apretando una naranja soltando gotas de zumo. |
-| Squeezy | Apertable | Estrujable | Apretar la pelota blanda | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Squeezy | Apertable | Estrujable | Apretar la pelota blanda | `pal_xesto_squeezy` | nova | Dibuja el gesto de su acción TPR, «Apretar la pelota blanda», con lo que nombra la palabra. |
 | Squelchy | Chapoteante | Chapoteante | Pisar y hacer «chof» | `pal_squelchy` | nova | Pisadas en el barro blando salpicando con ruido chapoteante. |
 | Squirrel | Esquío | Ardilla | Encoger las manos delante del pecho y dar saltitos | `pal_squirrel` | nova | Ardilla pelirroja con gran cola curva sujetando una bellota entre las patas. |
 | Squirt | Botar un chorro | Echar un chorro | Apretar y echar un chorro | `pal_squirt` | composta | Chorro saliendo a presión de un bote al apretarlo. |
 | Squishy | Blandiño | Blandito | Apretar algo blando y soltarlo | `pal_squishy` | nova | Bola blanda deformándose suavemente al apretarla con la mano. |
-| Stack up | Amorear | Amontonar | Amontonar bloques bien alto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stack up | Amorear | Amontonar | Amontonar bloques bien alto | `pal_xesto_stack_up` | nova | Dibuja el gesto de su acción TPR, «Amontonar bloques bien alto», con lo que nombra la palabra. |
 | Stack | Empillar | Apilar | Poner un vaso encima de otro | `pal_stack` | nova | Cubos o vasos apilados ordenadamente uno encima de otro. |
-| Stackable | Para empillar | Apilable | Apilar dos piezas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stackable | Para empillar | Apilable | Apilar dos piezas | `pal_xesto_stackable` | nova | Dibuja el gesto de su acción TPR, «Apilar dos piezas», con lo que nombra la palabra. |
 | Stacking cups | Vasos para empillar | Vasos apilables | Apilar los vasos de colores | `pal_stacking_cups` | nova | Torre de vasos apilables de colores del grande al pequeño. |
 | Stag beetle | Vacaloura | Ciervo volante | Poner los dedos como cuernos | `pal_stag_beetle` | nova | Escarabajo ciervo volante marrón oscuro con sus dos grandes cuernos. |
-| Stage directions | Indicacións de escena | Indicaciones de escena | Señalar izquierda y derecha | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Staircase | Escaleira | Escalera | Subir la mano escalón a escalón | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stage directions | Indicacións de escena | Indicaciones de escena | Señalar izquierda y derecha | `pal_xesto_stage_directions` | nova | Dibuja el gesto de su acción TPR, «Señalar izquierda y derecha», con lo que nombra la palabra. |
+| Staircase | Escaleira | Escalera | Subir la mano escalón a escalón | `pal_xesto_staircase` | nova | Dibuja el gesto de su acción TPR, «Subir la mano escalón a escalón», con lo que nombra la palabra. |
 | Stairs | Escaleiras | Escaleras | Subir escalones imaginarios levantando las rodillas | `pal_stairs` | nova | Escaleras de cuatro peldaños subiendo en diagonal. |
 | Stamp feet | Bater os pés | Patalear | Patalear en el suelo | `pal_stamp_feet` | nova | Niño pataleando con fuerza contra el suelo. |
 | Stamp | Pisar forte | Pisotear | Mover los pies del bebé como pisando | `pal_stamp` | nova | Niño pisoteando fuerte con el pie contra el suelo con líneas de impacto. |
 | Stand like a heron | Quedar coma unha garza | Quedarse como una garza | Sostenerse en un pie | `pal_stand_like_a_heron` | composta | Niño o niña sosteniéndose en un pie imitando a la garza del agua. |
 | Stand like a tree | Ponte coma unha árbore | Ponte como un árbol | Hacer la postura del árbol | `pal_stand_like_a_tree` | nova | Niño en equilibrio sobre una pierna con los brazos alzados como copa de árbol. |
 | Stand on one leg | Suxeitarse nun pé | Sostenerse en un pie | Levantar un pie y contar | `pal_stand_on_one_leg` | nova | Niño manteniendo el equilibrio sobre una sola pierna con brazos abiertos. |
-| Stand tall and proud | Erguerse orgulloso | Ponerse erguido y orgulloso | Estirarse recto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stand tall and proud | Erguerse orgulloso | Ponerse erguido y orgulloso | Estirarse recto | `pal_xesto_stand_tall_and_proud` | nova | Dibuja el gesto de su acción TPR, «Estirarse recto», con lo que nombra la palabra. |
 | Stand tall | Estar erguido | Estar erguido | Estirarse recto | `pal_stand_tall` | nova | Niño de pie muy recto y erguido junto a flecha vertical. |
 | Stand up | Ponte de pé | Ponte de pie | Ponerse de pie despacio desde el suelo | `pal_stand_up` | nova | Niño levantándose de la silla para ponerse de pie. |
 | Stand | Estar de pé | Estar de pie | Quedarse de pie quieto | `pal_stand` | composta | Dos bloques erguidos firmemente de pie sobre la mesa. |
@@ -3444,7 +3444,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Starlight | Luz de estrela | Luz de estrella | Abrir y cerrar las manos como estrellas | `pal_starlight` | nova | Estrella brillante enviando rayos de luz estelar hacia abajo en la noche. |
 | Starry night | Noite estrelada | Noche estrellada | Mirar arriba abriendo los dedos | `pal_starry_night` | nova | Cielo azul oscuro nocturno colmado de estrellas doradas y luna sobre las colinas. |
 | Starry | Estrelado | Estrellado | Abrir y cerrar los dedos | `pal_starry` | nova | Cielo nocturno completamente estrellado y lleno de estrellas. |
-| Stars are further away than the Moon | As estrelas están máis lonxe ca a Lúa | Las estrellas están más lejos que la Luna | Señalar cerca y lejos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stars are further away than the Moon | As estrelas están máis lonxe ca a Lúa | Las estrellas están más lejos que la Luna | Señalar cerca y lejos | `pal_xesto_stars_are_further_away_than_the_moon` | nova | Dibuja el gesto de su acción TPR, «Señalar cerca y lejos», con lo que nombra la palabra. |
 | Stars in dark room! | Estrelas no cuarto escuro! | ¡Estrellas en la habitación! | — | `pal_star` | reutilizada | Frase do STEAM do mes representada pola lámina de «star» (pal_star). |
 | Statue | Estatua | Estatua | Quedarse quieto como una estatua | `pal_statue` | composta | Figura completamente inmóvil sobre un pedestal. |
 | Stay in | Quedar na casa | Quedarse en casa | Señalar la casa y sentarse | `pal_stay_in` | composta | Niño quedándose dentro de casa tranquilo. |
@@ -3491,8 +3491,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Stony | De pedra | De piedra | Golpear una piedra | `pal_stony` | composta | Piedra dura gris recibiendo un golpecito que suena firme. |
 | Stop and go | Parar e seguir | Parar y seguir | Caminar, parar a la señal y volver a caminar | `pal_stop_and_go` | composta | Señal roja de parar alternada con el paso adelante al seguir. |
 | Stop in the box! | Para na caixa! | ¡Para en la caja! | — | `pal_stop` | reutilizada | Frase do STEAM do mes representada pola lámina de «stop» (pal_stop). |
-| Stop right there! | Para aí! | ¡Para ahí! | Parar y quedarse quieto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Stop spinning! | Deixa de xirar! | ¡Deja de girar! | Parar de golpe | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stop right there! | Para aí! | ¡Para ahí! | Parar y quedarse quieto | `pal_xesto_stop_right_there` | nova | Dibuja el gesto de su acción TPR, «Parar y quedarse quieto», con lo que nombra la palabra. |
+| Stop spinning! | Deixa de xirar! | ¡Deja de girar! | Parar de golpe | `pal_xesto_stop_spinning` | nova | Dibuja el gesto de su acción TPR, «Parar de golpe», con lo que nombra la palabra. |
 | Stop the ball! | Para a pelota! | ¡Para la pelota! | — | `pal_stop` | reutilizada | Frase do STEAM do mes representada pola lámina de «stop» (pal_stop). |
 | Stop! | parar | parar | Quedarse quieto de golpe, con las manos en alto. | `pal_stop` | composta | Señal de stop y niño quieto con las manos en alto. |
 | Stop, look and listen | Para, mira e escoita | Para, mira y escucha | Parar, mirar a ambos lados y llevarse la mano a la oreja | `pal_stop_look_and_listen` | composta | Señal de parar, ojos mirando y oreja escuchando. |
@@ -3512,9 +3512,9 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Stream | Regato | Arroyo | Mover la mano en olas pequeñas | `pal_stream` | nova | Arroyo serpenteante de agua clara siguiendo su cauce suave. |
 | Streamer | Serpentina | Serpentina | Lanzar una serpentina al aire | `pal_streamer` | banco | Cinta serpentina ondulada. |
 | Street lamp | Farol da rúa | Farol de la calle | Estirarse como un farol | `pal_street_lamp` | nova | Farol alto iluminando la calle durante la noche. |
-| Street sign | Placa da rúa | Placa de la calle | Leer una placa imaginaria | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Street sign | Placa da rúa | Placa de la calle | Leer una placa imaginaria | `pal_xesto_street_sign` | nova | Dibuja el gesto de su acción TPR, «Leer una placa imaginaria», con lo que nombra la palabra. |
 | Street | Rúa | Calle | Señala o coge lo que nombras: calle. | `pal_street` | nova | Calle urbana por donde caminan en fila los niños. |
-| Stretch as high as you can | Estírate tan alto como poidas | Estírate tan alto como puedas | Estirarse al máximo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Stretch as high as you can | Estírate tan alto como poidas | Estírate tan alto como puedas | Estirarse al máximo | `pal_xesto_stretch_as_high_as_you_can` | nova | Dibuja el gesto de su acción TPR, «Estirarse al máximo», con lo que nombra la palabra. |
 | Stretch out your arms | Estirar os brazos | Estirar los brazos | Estirar los brazos en cruz | `pal_stretch_out_your_arms` | nova | Niño estirando ambos brazos completamente en cruz hacia los lados. |
 | Stretch time | Volta á calma | Vuelta a la calma | Estirar despacio | `pal_stretch_time` | nova | Niño sobre la esterilla estirando despacio los brazos hacia arriba en calma. |
 | Stretch | Estirar | Estirar | Estirar todo el cuerpo hacia el techo | `pal_stretch` | composta | Niño estirándose hacia arriba todo lo posible. |
@@ -3527,21 +3527,21 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Stroke | Acariñar | Acariciar | Acariciar el pelo del bebé | `pal_stroke` | nova | Caricia delicada en el pelo del bebé con la mano abierta. |
 | Strong legs | Pernas fortes | Piernas fuertes | Empujar las manos con el pie | `pal_strong_legs` | nova | Niño empujando con mucha fuerza con el pie la pared resistente. |
 | Strong | Forte | Fuerte | Doblar los brazos mostrando fuerza | `pal_cur_strong` | banco | Fluent «Flexed biceps»: enseña «strong» o su gesto (currículo 2-6, O-20261217-7). |
-| Strongest house | A casa máis forte | La casa más fuerte | Poner los brazos firmes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Strongest house | A casa máis forte | La casa más fuerte | Poner los brazos firmes | `pal_xesto_strongest_house` | nova | Dibuja el gesto de su acción TPR, «Poner los brazos firmes», con lo que nombra la palabra. |
 | Strum | Tocar as cordas | Rasguear | Pasar los dedos por las cuerdas de una guitarra imaginaria | `pal_strum` | composta | Mano rasgueando las cuerdas de una guitarra acompañada de notas musicales. |
 | Stuck | Atascado | Atascado | Parar y encoger los hombros | `pal_stuck` | nova | Coche pequeño atascado en un charco de barro sin poder avanzar. |
 | Suck | Chupar | Chupar | Chupar un trozo de naranja | `pal_suck` | nova | Niño chupando un gajo dulce de naranja. |
-| Sudden | Repentino | Repentino | Parar de golpe | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Sudden | Repentino | Repentino | Parar de golpe | `pal_xesto_sudden` | nova | Dibuja el gesto de su acción TPR, «Parar de golpe», con lo que nombra la palabra. |
 | Sugar | Azucre | Azúcar | Echar azúcar con una cuchara | `pal_cur_sugar` | banco | Fluent «Candy»: enseña «sugar» o su gesto (currículo 2-6, O-20261217-7). |
 | Sugary | Azucrado | Azucarado | Tocar los labios con un dedo | `pal_sugary` | nova | Rosquilla dulce cubierta de cristalitos blancos de azúcar. |
-| Suggest | Suxerir | Sugerir | Abrir la mano hacia delante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Suggest | Suxerir | Sugerir | Abrir la mano hacia delante | `pal_xesto_suggest` | nova | Dibuja el gesto de su acción TPR, «Abrir la mano hacia delante», con lo que nombra la palabra. |
 | suitcase | maleta | maleta | — | `pal_pal_suitcase` | banco | Maleta de viaje con asa y ruedas. |
 | Summer hat | Chapeu de verán | Sombrero de verano | Ponerse el sombrero y sonreír | `pal_summer_hat` | composta | Sombrero amplio de ala ancha bajo el sol del verano. |
 | Summer holidays | Vacacións de verán | Vacaciones de verano | Abanicarse contentos | `pal_summer_holidays` | composta | Playa, sombrilla y sol radiante de vacaciones de verano. |
 | Summer reading | Lectura de verán | Lectura de verano | Abrir un libro a la sombra | `pal_summer_reading` | nova | Niño leyendo un libro abierto bajo la sombra de un árbol en un día soleado de verano. |
 | Summer | Verán | Verano | Abanicarse con un abanico imaginario | `pal_summer` | banco | Escena de verano en la playa con sol brillante y niños bañándose. |
 | Summertime | De verán | Veraniego | Abanicarse contentos | `pal_summertime` | composta | Ambiente veraniego con sol brillante, gafas de sol y helado. |
-| Summery | De verán | Veraniego | Abanicarse sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Summery | De verán | Veraniego | Abanicarse sonriendo | `pal_xesto_summery` | nova | Dibuja el gesto de su acción TPR, «Abanicarse sonriendo», con lo que nombra la palabra. |
 | Sun and rain together | Sol e choiva á vez | Sol y lluvia a la vez | Abrir una mano y mover la otra | `pal_sun_and_rain_together` | banco | Sol brillante y nube de lluvia cayendo a la vez. |
 | Sun and water | Sol e auga | Sol y agua | Señalar el sol y luego el agua | `pal_sun_and_water` | composta | Sol brillante arriba y agua azul clara con su gota al lado. |
 | Sun cream | Crema solar | Crema solar | Extender la crema en el brazo | `pal_sun_cream` | composta | Bote de crema protectora solar junto al sol. |
@@ -3564,17 +3564,17 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Sunshade | Parasol do carriño | Parasol del cochecito | Poner el parasol en el cochecito | `pal_sunshade` | banco | Parasol abierto dando sombra. |
 | Sunshine | Raiola | Luz del sol | Poner las manos en las mejillas como si calentaran | `pal_sunshine` | nova | Sol luminoso enviando largos rayos dorados sobre el prado. |
 | Superhero | Superheroe | Superhéroe | Poner los puños en la cadera | `pal_superhero` | banco | Figura de superhéroe con capa. |
-| Supportive | Que apoia | Que apoya | Poner la mano en el hombro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Supportive | Que apoia | Que apoya | Poner la mano en el hombro | `pal_xesto_supportive` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el hombro», con lo que nombra la palabra. |
 | Surf | Facer surf | Hacer surf | Mantener el equilibrio con los brazos abiertos sobre una tabla imaginaria | `pal_surf` | composta | Niño haciendo equilibrio con los brazos en cruz sobre la tabla encima de la ola. |
 | Surface | Saír á superficie | Salir a la superficie | Subir y coger aire | `pal_surface` | nova | Nadador subiendo hasta asomar la cabeza sobre la superficie del agua. |
-| Surprise ending | Final sorprendente | Final sorprendente | Abrir la boca | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Surprise ending | Final sorprendente | Final sorprendente | Abrir la boca | `pal_xesto_surprise_ending` | nova | Dibuja el gesto de su acción TPR, «Abrir la boca», con lo que nombra la palabra. |
 | Surprised | Sorprendido, sorprendida | Sorprendido, sorprendida | Abrir mucho los ojos y la boca con sorpresa | `pal_surprised` | banco | Cara con los ojos y la boca muy abiertos de sorpresa. |
-| Surprising | Sorprendente | Sorprendente | Abrir mucho los ojos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Sustainable | Sostible | Sostenible | Poner las manos en equilibrio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Surprising | Sorprendente | Sorprendente | Abrir mucho los ojos | `pal_xesto_surprising` | nova | Dibuja el gesto de su acción TPR, «Abrir mucho los ojos», con lo que nombra la palabra. |
+| Sustainable | Sostible | Sostenible | Poner las manos en equilibrio | `pal_xesto_sustainable` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en equilibrio», con lo que nombra la palabra. |
 | Swallow | Andoriña | Golondrina | Volar con los brazos en V | `pal_swallow` | nova | Golondrina negra y blanca volando con su cola ahorquillada. |
 | Swan | Cisne | Cisne | Cuello largo con el brazo | `pal_cur_swan` | banco | Fluent «Swan»: enseña «swan» o su gesto (currículo 2-6, O-20261217-7). |
-| Swap roles | Cambiar os papeis | Cambiar los papeles | Cambiar de sitio con un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Swap toys | Intercambiar xoguetes | Intercambiar juguetes | Cambiar un juguete | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Swap roles | Cambiar os papeis | Cambiar los papeles | Cambiar de sitio con un amigo | `pal_xesto_swap_roles` | nova | Dibuja el gesto de su acción TPR, «Cambiar de sitio con un amigo», con lo que nombra la palabra. |
+| Swap toys | Intercambiar xoguetes | Intercambiar juguetes | Cambiar un juguete | `pal_xesto_swap_toys` | nova | Dibuja el gesto de su acción TPR, «Cambiar un juguete», con lo que nombra la palabra. |
 | Swap | Intercambio | Intercambio | Cambiar un objeto con un amigo | `pal_swap` | nova | Pelota roja y cubo azul intercambiándose de posición. |
 | Sway hips | Mover as cadeiras | Mover las caderas | Mover las caderas al ritmo | `pal_sway_hips` | composta | Balanceando las caderas suavemente de un lado al otro. |
 | Sway like an oak | Abanearse coma un carballo | Mecerse como un roble | Mecer los brazos despacio | `pal_sway_like_an_oak` | composta | Roble frondoso y niño meciendo los brazos despacio como sus ramas. |
@@ -3605,7 +3605,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Swing seat | Randeeira de bebé | Columpio de bebé | Empujar el columpio despacio | `pal_swing_seat` | nova | Asiento de columpio suspendido por dos cuerdas al empujarlo suave. |
 | Swing | Randearse | Columpiarse | Balancear los brazos como colgados de una rama | `pal_swing` | nova | Columpio balanceándose hacia delante y arriba. |
 | Swirl | Facer remuíños | Arremolinar | Hacer remolinos con los brazos | `pal_swirl` | nova | Espiral amplia con flecha girando en remolino. |
-| Swirly | En remuíño | En remolino | Hacer un remolino con el dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Swirly | En remuíño | En remolino | Hacer un remolino con el dedo | `pal_xesto_swirly` | nova | Dibuja el gesto de su acción TPR, «Hacer un remolino con el dedo», con lo que nombra la palabra. |
 | Swish | Enxaugar | Enjuagar | Mover el agua en la boca | `pal_swish` | nova | Carrillos hinchados enjuagando el agua de un lado a otro junto al vaso. |
 | Swishing | Axitado | Ondulante | Mover la cadera como una cola | `pal_swishing` | nova | Cola esponjosa ondulando de lado a lado con arco de movimiento. |
 | Switch off lights | Apagar as luces | Apagar las luces | Pulsar el interruptor | `pal_switch_off_lights` | nova | Interruptor pulsado dejando la bombilla apagada. |
@@ -3614,7 +3614,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Switch | Cambiar de súpeto | Cambiar de golpe | Cambiar de dirección | `pal_switch` | nova | Interruptor de pared con palanca señalada. |
 | Swivel chair | Cadeira xiratoria | Silla giratoria | Girar despacio en la silla | `pal_swivel_chair` | composta | Silla giratoria dando vueltas despacio sobre su base. |
 | Swoop | Baixar en picado | Bajar en picado | Bajar los brazos volando | `pal_swoop` | nova | Águila bajando rápido en picado hacia abajo. |
-| Symbol | Símbolo | Símbolo | Dibujar un círculo y señalarlo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Symbol | Símbolo | Símbolo | Dibujar un círculo y señalarlo | `pal_xesto_symbol` | nova | Dibuja el gesto de su acción TPR, «Dibujar un círculo y señalarlo», con lo que nombra la palabra. |
 | Symmetrical | Simétrico | Simétrico | Abrir los brazos iguales | `pal_symmetrical` | nova | Eje central de simetría con figuras idénticas a izquierda y derecha. |
 | T-shirt | Camiseta | Camiseta | Ponerse la camiseta | `pal_cur_t_shirt` | banco | Fluent «T-shirt»: enseña «t-shirt» o su gesto (currículo 2-6, O-20261217-7). |
 | Table | Mesa | Mesa | Apoyar las palmas de las manos encima de la mesa | `pal_table` | nova | Mesa de madera con las dos manos apoyadas con firmeza encima. |
@@ -3627,7 +3627,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Take a bow | Facer unha reverencia | Hacer una reverencia | Inclinarse delante del público | `pal_take_a_bow` | nova | Niño inclinando el cuerpo entre cortinas rojas al terminar la función. |
 | Take a break | Facer unha pausa | Hacer una pausa | Parar y respirar | `pal_take_a_break` | nova | Niño o niña sentada en un banco descansando tranquila en una pausa. |
 | Take a mask | Coller a máscara | Coger la máscara | Coger y ponerse la máscara | `pal_take_a_mask` | nova | Niño cogiendo una máscara de carnaval para ponérsela. |
-| Take a turn | Coller a quenda | Tomar el turno | Coger el palo de la palabra | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Take a turn | Coller a quenda | Tomar el turno | Coger el palo de la palabra | `pal_xesto_take_a_turn` | nova | Dibuja el gesto de su acción TPR, «Coger el palo de la palabra», con lo que nombra la palabra. |
 | Take away | Restar | Restar | Quitar un dedo | `pal_take_away` | nova | Cuatro manzanas retirando una de ellas hacia fuera. |
 | Take cover | Resgardarse | Resguardarse | Taparse la cabeza con las manos | `pal_take_cover` | nova | Niño agachado protegiéndose la cabeza con ambos brazos bajo la lluvia. |
 | Take down | Recoller a roupa | Descolgar | Quitar la ropa de la cuerda | `pal_take_down` | nova | Descolgando ropa limpia de la cuerda de tender. |
@@ -3635,15 +3635,15 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Take it outside with you! | Lévao fóra contigo! | ¡Llévalo fuera contigo! | — | `pal_windy` | reutilizada | Frase do STEAM do mes representada pola lámina de «windy» (pal_windy). |
 | Take off your mask | Quita a máscara | Quítate la máscara | Quitarse la máscara imaginaria y sonreír | `pal_take_off_your_mask` | nova | Niño quitándose el antifaz de carnaval mostrando su cara sonriente. |
 | Take off | Quitar | Quitarse | Quitarse una prenda imaginaria y sacudirla | `pal_take_off` | nova | Niño o niña tirando hacia arriba para quitarse la camiseta. |
-| Take one away | Quitar un | Quitar uno | Retirar un bloque | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Take one away | Quitar un | Quitar uno | Retirar un bloque | `pal_xesto_take_one_away` | nova | Dibuja el gesto de su acción TPR, «Retirar un bloque», con lo que nombra la palabra. |
 | Take one bottle out of bag. | Saca unha botella da bolsa. | Saca una botella de la bolsa. | — | `pal_bottle` | reutilizada | Frase do STEAM do mes representada pola lámina de «bottle» (pal_bottle). |
-| Take only photos | Leva só fotos | Llévate solo fotos | Hacer una foto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Take photos | Facer fotos | Hacer fotos | Pulsar un botón imaginario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Take turns directing | Dirixir por quendas | Dirigir por turnos | Pasar la claqueta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Take turns talking | Falar por quendas | Hablar por turnos | Pasar el palo de la palabra | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Take only photos | Leva só fotos | Llévate solo fotos | Hacer una foto | `pal_xesto_take_only_photos` | nova | Dibuja el gesto de su acción TPR, «Hacer una foto», con lo que nombra la palabra. |
+| Take photos | Facer fotos | Hacer fotos | Pulsar un botón imaginario | `pal_xesto_take_photos` | nova | Dibuja el gesto de su acción TPR, «Pulsar un botón imaginario», con lo que nombra la palabra. |
+| Take turns directing | Dirixir por quendas | Dirigir por turnos | Pasar la claqueta | `pal_xesto_take_turns_directing` | nova | Dibuja el gesto de su acción TPR, «Pasar la claqueta», con lo que nombra la palabra. |
+| Take turns talking | Falar por quendas | Hablar por turnos | Pasar el palo de la palabra | `pal_xesto_take_turns_talking` | nova | Dibuja el gesto de su acción TPR, «Pasar el palo de la palabra», con lo que nombra la palabra. |
 | Take turns | Facer quendas | Turnarse | Pasar el juguete al siguiente | `pal_take_turns` | composta | Dos niños turnándose ordenadamente por turnos. |
 | Talk into your cup. | Fala polo teu vaso. | Habla por tu vaso. | — | `pal_talk` | reutilizada | Frase do STEAM do mes representada pola lámina de «talk» (pal_talk). |
-| Talk it through | Falalo | Hablarlo | Hablar con un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Talk it through | Falalo | Hablarlo | Hablar con un amigo | `pal_xesto_talk_it_through` | nova | Dibuja el gesto de su acción TPR, «Hablar con un amigo», con lo que nombra la palabra. |
 | Talk | Falar | Hablar | Abrir y cerrar la mano | `pal_talk` | banco | Silueta hablando con ondas suaves de voz. |
 | Talkative | Faladeiro | Hablador | Abrir y cerrar la boca del títere | `pal_talkative` | nova | Personaje muy hablador charlando sin parar con varios globos de diálogo. |
 | Talking stick | Pau da palabra | Palo de la palabra | Pasar el palo a quien habla | `pal_talking_stick` | nova | Palo decorado con cintas de colores para pedir el turno de palabra. |
@@ -3656,7 +3656,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Tally | Conta de pauciños | Recuento de palitos | Hacer palitos en el aire | `pal_tally` | nova | Pizarra oscura con grupo de cinco palitos de recuento cruzados. |
 | Tambourine | Pandeireta | Pandereta | Tocar una pandereta imaginaria al pulso | `pal_tambourine` | nova | Pandereta redonda con sonajas metálicas tocada con la mano al ritmo musical. |
 | Tangram | Tangram | Tangram | Encajar piezas | `pal_tangram` | nova | Rompecabezas tangram cuadrado formado por siete piezas geométricas de colores. |
-| Tangy | Acedo | Ácido | Poner cara de ácido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tangy | Acedo | Ácido | Poner cara de ácido | `pal_xesto_tangy` | nova | Dibuja el gesto de su acción TPR, «Poner cara de ácido», con lo que nombra la palabra. |
 | Tank | Tanque de auga | Tanque de agua | Señalar el tanque | `pal_tank` | nova | Tanque transparente lleno de agua azul señalado. |
 | Tap along | Seguir o ritmo | Seguir el ritmo | Dar golpecitos al ritmo | `pal_tap_along` | nova | Golpecitos suaves con el dedo sobre bloque musical de madera siguiendo la música. |
 | Tap lightly | Tocar lixeiro | Tocar suave | Tocar suave la rodilla | `pal_tap_lightly` | nova | Dedo dando toquecitos muy suaves sobre la rodilla. |
@@ -3669,10 +3669,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Tap with a spoon. | Peta cunha culler. | Golpea con una cuchara. | — | `pal_tap` | reutilizada | Frase do STEAM do mes representada pola lámina de «tap» (pal_tap). |
 | Tap | Billa | Grifo | Abrir y cerrar un grifo imaginario | `pal_tap` | nova | Grifo metálico de lavabo con llave azul y una gota de agua. |
 | Tap, spoon! | Tin, culler! | ¡Tin, cuchara! | Da un toque suave en el borde del vaso con la cuchara. | `pal_02_tap_spoon` | nova | Culler petando nun vaso de cristal con ondas de son para Tap, spoon! |
-| Tap, tap, tap | Toc, toc, toc | Toc, toc, toc | Dar tres golpecitos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tap, tap, tap | Toc, toc, toc | Toc, toc, toc | Dar tres golpecitos | `pal_xesto_tap_tap_tap` | nova | Dibuja el gesto de su acción TPR, «Dar tres golpecitos», con lo que nombra la palabra. |
 | Tap-tap | Plic, plic | Plic, plic | Tocar con el dedo en la palma al pulso de la lluvia | `pal_tap_tap` | composta | Dos golpecitos suaves con baquetas sobre superficie. |
 | Tape measure | Cinta métrica | Cinta métrica | Estirar una cinta imaginaria | `pal_tape_measure` | nova | Cinta métrica amarilla desenrollada con marcas de medida. |
-| Tapping game | Xogo de golpiños | Juego de golpecitos | Dar golpecitos por turnos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tapping game | Xogo de golpiños | Juego de golpecitos | Dar golpecitos por turnos | `pal_xesto_tapping_game` | nova | Dibuja el gesto de su acción TPR, «Dar golpecitos por turnos», con lo que nombra la palabra. |
 | Target | Diana | Diana | Apuntar a la diana | `pal_target` | nova | Diana concéntrica roja y blanca con flecha apuntando al centro. |
 | Taste a bit | Probar un pouco | Probar un poco | Acercar un trocito a la boca | `pal_taste_a_bit` | nova | Niño acercando un trocito de fresa del plato a la boca para probar. |
 | Taste sweet | Saber doce | Saber dulce | Sonreír al probar | `pal_taste_sweet` | composta | Niño o niña probando una cucharadita de miel dulce y sonriendo. |
@@ -3684,10 +3684,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Tea set | Xogo de té | Juego de té | Servir té de juguete | `pal_tea_set` | nova | Juego de té infantil con tetera azul y taza con platillo. |
 | Teacher | Mestra, mestre | Maestra, maestro | Señalar con suavidad a la persona docente | `pal_teacher` | banco | Docente junto a la pizarra. |
 | Team circle | Corro do equipo | Corrillo del equipo | Juntarse en círculo | `pal_team_circle` | nova | Equipo de cuatro jugadores reunidos en corrillo en círculo. |
-| Team leader | Xefe de equipo | Jefe de equipo | Ponerse una banda imaginaria | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Team leader | Xefe de equipo | Jefe de equipo | Ponerse una banda imaginaria | `pal_xesto_team_leader` | nova | Dibuja el gesto de su acción TPR, «Ponerse una banda imaginaria», con lo que nombra la palabra. |
 | Team | Equipo | Equipo | Juntar las manos en el centro | `pal_team` | nova | Equipo de tres niños con la misma camiseta unidos juntos. |
-| Team, huddle up! | Equipo, en corro! | ¡Equipo, en corro! | Juntarse en círculo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Teamwork | Traballo en equipo | Trabajo en equipo | Juntar las manos en el centro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Team, huddle up! | Equipo, en corro! | ¡Equipo, en corro! | Juntarse en círculo | `pal_xesto_team_huddle_up` | nova | Dibuja el gesto de su acción TPR, «Juntarse en círculo», con lo que nombra la palabra. |
+| Teamwork | Traballo en equipo | Trabajo en equipo | Juntar las manos en el centro | `pal_xesto_teamwork` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos en el centro», con lo que nombra la palabra. |
 | Teddy bandage is on leg. | A venda está na perna. | La venda está en la pierna. | — | `pal_teddy` | reutilizada | Frase do STEAM do mes representada pola lámina de «teddy» (pal_teddy). |
 | Teddy can sleep. | O osiño pode durmir. | El osito puede dormir. | — | `pal_teddy` | reutilizada | Frase do STEAM do mes representada pola lámina de «teddy» (pal_teddy). |
 | Teddy | Osiño de peluche | Osito de peluche | Abrazar un osito imaginario contra el pecho | `pal_teddy` | banco | Osito de peluche suave. |
@@ -3695,47 +3695,47 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Teeth | Dentes | Dientes | Enseñar los dientes con una sonrisa grande | `pal_teeth` | nova | Gran sonrisa abierta enseñando los dientes blancos alineados. |
 | Teethe | Botar os dentes | Echar los dientes | Dar el mordedor al bebé | `pal_teethe` | nova | Bebé mordisqueando un aro mordedor azul suave. |
 | Telescope | Telescopio | Telescopio | Mirar por un tubo imaginario | `pal_telescope` | banco | Telescopio apoyado en trípode. |
-| Tell a dream | Contar un soño | Contar un sueño | Mover las manos recordando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Tell a story | Contar unha historia | Contar una historia | Mover las manos explicando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Tell in order | Contar en orde | Contar en orden | Levantar uno, dos, tres dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tell a dream | Contar un soño | Contar un sueño | Mover las manos recordando | `pal_xesto_tell_a_dream` | nova | Dibuja el gesto de su acción TPR, «Mover las manos recordando», con lo que nombra la palabra. |
+| Tell a story | Contar unha historia | Contar una historia | Mover las manos explicando | `pal_xesto_tell_a_story` | nova | Dibuja el gesto de su acción TPR, «Mover las manos explicando», con lo que nombra la palabra. |
+| Tell in order | Contar en orde | Contar en orden | Levantar uno, dos, tres dedos | `pal_xesto_tell_in_order` | nova | Dibuja el gesto de su acción TPR, «Levantar uno, dos, tres dedos», con lo que nombra la palabra. |
 | Tell | Contar | Contar | Mano desde la boca hacia fuera | `pal_cur_tell` | banco | Fluent «Speaking head»: enseña «tell» o su gesto (currículo 2-6, O-20261217-7). |
 | Temperature | Temperatura | Temperatura | Señalar un termómetro | `pal_temperature` | composta | Termómetro central entre calor (sol y fuego) y frío (copo de nieve y hielo): temperatura. |
 | Tempo | Tempo musical | Tempo musical | Golpear rápido y luego despacio | `pal_tempo` | composta | Metrónomo en movimiento marcando cambios rápidos y lentos de tempo. |
 | Ten little fingers | Dez dedos pequenos | Diez deditos | Enseñar los diez dedos | `pal_ten_little_fingers` | nova | Dos manos abiertas completas mostrando claramente sus diez dedos. |
-| Ten, nine, eight... blast off! | Dez, nove, oito... despegamos! | ¡Diez, nueve, ocho... despegamos! | Contar y saltar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Tender | Tenro | Tierno | Besar la mano con ternura | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Test an idea | Probar unha idea | Probar una idea | Probar un gesto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ten, nine, eight... blast off! | Dez, nove, oito... despegamos! | ¡Diez, nueve, ocho... despegamos! | Contar y saltar | `pal_xesto_ten_nine_eight_blast_off` | nova | Dibuja el gesto de su acción TPR, «Contar y saltar», con lo que nombra la palabra. |
+| Tender | Tenro | Tierno | Besar la mano con ternura | `pal_xesto_tender` | nova | Dibuja el gesto de su acción TPR, «Besar la mano con ternura», con lo que nombra la palabra. |
+| Test an idea | Probar unha idea | Probar una idea | Probar un gesto | `pal_xesto_test_an_idea` | nova | Dibuja el gesto de su acción TPR, «Probar un gesto», con lo que nombra la palabra. |
 | Test | Probar | Probar | Probar un objeto en el agua | `pal_test` | composta | Barreño con agua probando qué objeto flota arriba y cuál se hunde al fondo. |
 | Than | Ca | Que | Comparar con las dos manos | `pal_cur_than` | banco | Fluent «Bar chart»: enseña «than» o su gesto (currículo 2-6, O-20261217-7). |
-| Thank the teachers | Agradecer ás mestras | Agradecer a las maestras | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Thank the teachers | Agradecer ás mestras | Agradecer a las maestras | Poner la mano en el pecho | `pal_xesto_thank_the_teachers` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
 | Thank you for everything | Grazas por todo | Gracias por todo | Poner la mano en el pecho | `pal_thank_you_everything` | composta | Niño llevando la mano al pecho junto a un gran corazón rojo: gracias por todo. |
-| Thank you for helping me | Grazas por axudarme | Gracias por ayudarme | Juntar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Thank you for helping me | Grazas por axudarme | Gracias por ayudarme | Juntar las manos | `pal_xesto_thank_you_for_helping_me` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos», con lo que nombra la palabra. |
 | Thank you so much! | Moitísimas grazas! | ¡Muchísimas gracias! | Juntar las manos y sonreír | `pal_thank_you_so_much` | banco | Dos manos juntas en señal de gratitud: coincide con el gesto. |
 | Thank you | Grazas | Gracias | — | `pal_thank_you` | composta | Manos agradecidas acompañadas de corazón afectuoso. |
 | Thank you, firefighter! | Grazas, bombeiro! | ¡Gracias, bombero! | Saludar al bombero | `pal_thank_you_firefighter` | composta | Camión de bomberos rojo y niño saludando agradecido con la mano. |
 | Thank you, Lúa! | Grazas, Lúa! | ¡Gracias, Lúa! | Saludar a Lúa | `pal_thank_you_l_a` | composta | Lobito Lúa y niño agitando la mano alegremente dándole las gracias. |
-| Thank-you note | Nota de agradecemento | Nota de agradecimiento | Entregar un papel | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Thankful | Agradecido | Agradecido | Poner la mano en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Thank-you note | Nota de agradecemento | Nota de agradecimiento | Entregar un papel | `pal_xesto_thank_you_note` | nova | Dibuja el gesto de su acción TPR, «Entregar un papel», con lo que nombra la palabra. |
+| Thankful | Agradecido | Agradecido | Poner la mano en el pecho | `pal_xesto_thankful` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho», con lo que nombra la palabra. |
 | That dark shadow. | Esa sombra escura. | Esa sombra oscura. | — | `pal_dark` | reutilizada | Frase do STEAM do mes representada pola lámina de «dark» (pal_dark). |
-| That's OK | Non pasa nada | No pasa nada | Sonreír y abrir las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| That's OK | Non pasa nada | No pasa nada | Sonreír y abrir las manos | `pal_xesto_that_s_ok` | nova | Dibuja el gesto de su acción TPR, «Sonreír y abrir las manos», con lo que nombra la palabra. |
 | The bag is dry inside. | A bolsa está seca dentro. | La bolsa está seca por dentro. | — | `pal_pal_suitcase` | reutilizada | Frase do STEAM do mes representada pola lámina de «suitcase» (pal_pal_suitcase). |
-| The bag is heavier with potatoes | A bolsa pesa máis con patacas | La bolsa pesa más con patatas | Bajar el brazo como si pesara | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The bag is heavier with potatoes | A bolsa pesa máis con patacas | La bolsa pesa más con patatas | Bajar el brazo como si pesara | `pal_xesto_the_bag_is_heavier_with_potatoes` | nova | Dibuja el gesto de su acción TPR, «Bajar el brazo como si pesara», con lo que nombra la palabra. |
 | The big wheel goes round and round | A noria dá voltas e voltas | La noria da vueltas y vueltas | Girar los brazos | `pal_the_big_wheel_goes_round_and_round` | composta | Noria grande girando sin parar en redondo. |
 | The boat floats. | O barco flota. | El barco flota. | — | `barco` | reutilizada | Frase do STEAM do mes representada pola lámina de «boat» (barco). |
-| The brick house is stronger than the straw house | A casa de ladrillo é máis forte ca a de palla | La casa de ladrillo es más fuerte que la de paja | Manos firmes y luego caer | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The brick house is stronger than the straw house | A casa de ladrillo é máis forte ca a de palla | La casa de ladrillo es más fuerte que la de paja | Manos firmes y luego caer | `pal_xesto_the_brick_house_is_stronger_than_the_straw_house` | nova | Dibuja el gesto de su acción TPR, «Manos firmes y luego caer», con lo que nombra la palabra. |
 | The cat says meow | O gato di miau | El gato dice miau | Señalar al gato y hacer «miau» | `pal_the_cat_says_meow` | composta | Gato maullando alegremente. |
-| The chestnut is heavier than the leaf | A castaña pesa máis ca a folla | La castaña pesa más que la hoja | Bajar una mano y subir la otra | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The chestnut is heavier than the leaf | A castaña pesa máis ca a folla | La castaña pesa más que la hoja | Bajar una mano y subir la otra | `pal_xesto_the_chestnut_is_heavier_than_the_leaf` | nova | Dibuja el gesto de su acción TPR, «Bajar una mano y subir la otra», con lo que nombra la palabra. |
 | The deeper you go, the darker it gets | Canto máis fondo, máis escuro | Cuanto más hondo, más oscuro | Bajar y cerrar los ojos | `pal_the_deeper_you_go_the_darker_it_gets` | nova | Gradiente marino desde luz clara arriba hasta fondo oscuro abajo con flecha descendente. |
 | The Earth goes around the Sun | A Terra xira arredor do Sol | La Tierra gira alrededor del Sol | Caminar alrededor de un amigo | `pal_the_earth_goes_around_the_sun` | composta | La Tierra dando la vuelta entera alrededor del Sol. |
-| The end | Fin | Fin | Cerrar las manos como un libro que se cierra | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The end | Fin | Fin | Cerrar las manos como un libro que se cierra | `pal_xesto_the_end` | nova | Dibuja el gesto de su acción TPR, «Cerrar las manos como un libro que se cierra», con lo que nombra la palabra. |
 | The grass tickles! | A herba fai cóxegas! | ¡La hierba hace cosquillas! | Reír tocando la hierba | `pal_the_grass_tickles` | nova | Niño riendo sobre el prado mientras las briznas altas de hierba le hacen cosquillas. |
-| The gull flies higher than the cormorant | A gaivota voa máis alto ca o corvo mariño | La gaviota vuela más alto que el cormorán | Volar alto y bajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The gull flies higher than the cormorant | A gaivota voa máis alto ca o corvo mariño | La gaviota vuela más alto que el cormorán | Volar alto y bajo | `pal_xesto_the_gull_flies_higher_than_the_cormorant` | nova | Dibuja el gesto de su acción TPR, «Volar alto y bajo», con lo que nombra la palabra. |
 | The leaf falls. | A folla cae. | La hoja cae. | — | `pal_the_leaf_falls` | composta | Hoja cayendo hacia el suelo. |
 | The leaf is small. | A folla é pequena. | La hoja es pequeña. | — | `pal_leaf` | reutilizada | Frase do STEAM do mes representada pola lámina de «leaf» (pal_leaf). |
 | The left side is the same as the right side | O lado esquerdo é igual ca o dereito | El lado izquierdo es igual que el derecho | Señalar los dos lados | `pal_the_left_side_is_the_same_as_the_right_side` | nova | Mariposa simétrica mostrando el lado izquierdo idéntico al lado derecho. |
 | The mother swims next to her calf | A nai nada á beira da súa cría | La madre nada al lado de su cría | Nadar junto a un amigo | `pal_the_mother_swims_next_to_her_calf` | composta | Ballena grande nadando en el mar justo al lado de su cría pequeña. |
 | The orange goes down fast. | A laranxa baixa rápido. | La naranja baja rápido. | — | `pal_orange` | reutilizada | Frase do STEAM do mes representada pola lámina de «orange» (pal_orange). |
-| The pattern repeats again and again | O patrón repítese unha e outra vez | El patrón se repite una y otra vez | Girar la mano en círculos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The pattern repeats again and again | O patrón repítese unha e outra vez | El patrón se repite una y otra vez | Girar la mano en círculos | `pal_xesto_the_pattern_repeats_again_and_again` | nova | Dibuja el gesto de su acción TPR, «Girar la mano en círculos», con lo que nombra la palabra. |
 | The plaster stays under water. | O apósito queda baixo a auga. | La tirita queda bajo el agua. | — | `pal_venda` | reutilizada | Frase do STEAM do mes representada pola lámina de «bandage» (pal_venda). |
 | The plate is empty now. | O prato está baleiro. | El plato está vacío. | — | `pal_plate` | reutilizada | Frase do STEAM do mes representada pola lámina de «plate» (pal_plate). |
 | The river runs into the sea | O río desemboca no mar | El río desemboca en el mar | Mover la mano hasta abrirla | `pal_the_river_runs_into_the_sea` | nova | Río azul serpenteante desembocando amplio en las aguas del mar. |
@@ -3743,27 +3743,27 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | The spoons sit on table. | As culleres están na mesa. | Las cucharas están en la mesa. | — | `pal_pal_spoon` | reutilizada | Frase do STEAM do mes representada pola lámina de «spoon» (pal_pal_spoon). |
 | The stone is heavy. | A pedra pesa. | La piedra pesa. | — | `vigo_nat_118` | reutilizada | Frase do STEAM do mes representada pola lámina de «stone» (vigo_nat_118). |
 | The stone looks much bigger. | A pedra vese moito maior. | La piedra se ve mucho más grande. | — | `vigo_nat_118` | reutilizada | Frase do STEAM do mes representada pola lámina de «stone» (vigo_nat_118). |
-| The stone sinks, but the cork floats | A pedra afúndese, pero a cortiza flota | La piedra se hunde, pero el corcho flota | Bajar una mano y subir la otra | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The stone sinks, but the cork floats | A pedra afúndese, pero a cortiza flota | La piedra se hunde, pero el corcho flota | Bajar una mano y subir la otra | `pal_xesto_the_stone_sinks_but_the_cork_floats` | nova | Dibuja el gesto de su acción TPR, «Bajar una mano y subir la otra», con lo que nombra la palabra. |
 | The sun comes up! | Sae o sol! | ¡Sale el sol! | Ondear el tul amarillo sobre sus rostros. | `pal_the_sun_comes_up` | composta | Sol saliendo por el horizonte hacia arriba. |
 | The sun is up! | Saíu o sol! | ¡Salió el sol! | Levantar las manos como el sol | `pal_the_sun_is_up` | nova | Sol ya alto brillando sobre las colinas verdes. |
 | The tower shadow grows long. | A sombra faise longa. | La sombra se hace larga. | — | `pal_tower` | reutilizada | Frase do STEAM do mes representada pola lámina de «tower» (pal_tower). |
-| The town was small, but now it is big | A vila era pequena, pero agora é grande | El pueblo era pequeño, pero ahora es grande | Juntar las manos y abrirlas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The town was small, but now it is big | A vila era pequena, pero agora é grande | El pueblo era pequeño, pero ahora es grande | Juntar las manos y abrirlas | `pal_xesto_the_town_was_small_but_now_it_is_big` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos y abrirlas», con lo que nombra la palabra. |
 | The tram is faster than the bus | O tranvía é máis rápido ca o autobús | El tranvía es más rápido que el autobús | Mover las manos rápido y despacio | `pal_the_tram_is_faster_than_the_bus` | nova | Tranvía verde adelantando con estelas de velocidad al autobús amarillo. |
 | The tray goes down slowly. | A bandexa baixa amodo. | La bandeja baja despacio. | — | `pal_tray` | reutilizada | Frase do STEAM do mes representada pola lámina de «tray» (pal_tray). |
 | The vet helps animals because she loves them | A veterinaria axuda aos animais porque os quere | La veterinaria ayuda a los animales porque los quiere | Acariciar un peluche | `pal_the_vet_helps_animals_because_she_loves_them` | composta | Veterinaria cuidando con estetoscopio y cariño a los animales. |
-| The warmer it gets, the faster it cooks | Canto máis quente, máis rápido se fai | Cuanto más caliente, más rápido se hace | Frotar las manos rápido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| The warmer it gets, the faster it cooks | Canto máis quente, máis rápido se fai | Cuanto más caliente, más rápido se hace | Frotar las manos rápido | `pal_xesto_the_warmer_it_gets_the_faster_it_cooks` | nova | Dibuja el gesto de su acción TPR, «Frotar las manos rápido», con lo que nombra la palabra. |
 | The wheels go round | As rodas xiran | Las ruedas giran | Girar los brazos como ruedas | `pal_the_wheels_go_round` | composta | Autobús con sus dos ruedas girando en círculos. |
 | The wind is blowing | Sopra o vento | Sopla el viento | Soplar y mover los brazos | `pal_the_wind_is_blowing` | composta | Ráfagas de aire moviendo las hojas por el campo. |
 | Theatre | Teatro | Teatro | Abrir el telón | `pal_cur_theatre` | banco | Fluent «Performing arts»: enseña «theatre» o su gesto (currículo 2-6, O-20261217-7). |
-| Theatrical | Teatral | Teatral | Abrir los brazos exagerando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Theatrical | Teatral | Teatral | Abrir los brazos exagerando | `pal_xesto_theatrical` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos exagerando», con lo que nombra la palabra. |
 | Then | Logo | Luego | Mano hacia delante | `pal_cur_then` | banco | Fluent «Right arrow»: enseña «then» o su gesto (currículo 2-6, O-20261217-7). |
 | There are three small spoons. | Hai tres culleres pequenas. | Hay tres cucharas pequeñas. | — | `pal_small` | reutilizada | Frase do STEAM do mes representada pola lámina de «small» (pal_small). |
 | There is one big plate. | Hai un prato grande. | Hay un plato grande. | — | `pal_big` | reutilizada | Frase do STEAM do mes representada pola lámina de «big» (pal_big). |
 | There is water on cloth. | Hai auga no pano. | Hay agua en el paño. | — | `auga` | reutilizada | Frase do STEAM do mes representada pola lámina de «water» (auga). |
-| There it is! | Aí está! | ¡Ahí está! | Señalar la sonrisa del bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| There it is! | Aí está! | ¡Ahí está! | Señalar la sonrisa del bebé | `pal_xesto_there_it_is` | nova | Dibuja el gesto de su acción TPR, «Señalar la sonrisa del bebé», con lo que nombra la palabra. |
 | Thermometer | Termómetro | Termómetro | Subir y bajar un dedo | `pal_thermometer` | banco | Termómetro rojo y blanco. |
 | Thermos | Termo | Termo | Servir algo caliente del termo | `pal_thermos` | nova | Termo metálico con tapón rojo manteniendo la bebida caliente. |
-| They lived happily ever after | Viviron felices para sempre | Vivieron felices para siempre | Abrazarse | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| They lived happily ever after | Viviron felices para sempre | Vivieron felices para siempre | Abrazarse | `pal_xesto_they_lived_happily_ever_after` | nova | Dibuja el gesto de su acción TPR, «Abrazarse», con lo que nombra la palabra. |
 | Thick | Mesto, mesta | Espeso, espesa | Remover con fuerza como en una papilla espesa | `pal_thick` | nova | Dos barras paralelas comparando una fina arriba y otra gruesa abajo. |
 | Thin | Delgado, delgada | Delgado, delgada | Juntar las palmas muy estiradas hacia arriba | `pal_thin` | nova | Forma alta y muy estrecha estirada entre las palmas juntas. |
 | Think hard | Pensar moito | Pensar mucho | Poner el dedo en la frente | `pal_think_hard` | nova | Niño pensativo con gran nube de ideas encendiéndose arriba. |
@@ -3773,19 +3773,19 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | This box is tall. | Esta caixa é alta. | Esta caja es alta. | — | `pal_box` | reutilizada | Frase do STEAM do mes representada pola lámina de «box» (pal_box). |
 | This card is for my grandma | Esta postal é para a miña avoa | Esta postal es para mi abuela | Enseñar la postal | `pal_this_card_is_for_my_grandma` | composta | Niño entregando con cariño una postal con flor a su abuela sonriente. |
 | This flower has more petals than that one | Esta flor ten máis pétalos ca esa | Esta flor tiene más pétalos que esa | Señalar y comparar | `pal_this_flower_has_more_petals_than_that_one` | nova | Flor de ocho pétalos comparada con otra de cuatro señalando la que tiene más. |
-| This is for you | Isto é para ti | Esto es para ti | Extender una postal | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| This is for you | Isto é para ti | Esto es para ti | Extender una postal | `pal_xesto_this_is_for_you` | nova | Dibuja el gesto de su acción TPR, «Extender una postal», con lo que nombra la palabra. |
 | This is my boat. | Este é o meu barco. | Este es mi barco. | — | `barco` | reutilizada | Frase do STEAM do mes representada pola lámina de «boat» (barco). |
-| This little piggy | Este porquiño | Este cerdito | Coger un dedo del pie tras otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| This little piggy | Este porquiño | Este cerdito | Coger un dedo del pie tras otro | `pal_xesto_this_little_piggy` | nova | Dibuja el gesto de su acción TPR, «Coger un dedo del pie tras otro», con lo que nombra la palabra. |
 | This one is darker than that one | Esta é máis escura ca esa | Esta es más oscura que esa | Comparar dos hojas | `pal_this_one_is_darker_than_that_one` | nova | Dos hojas lado a lado: una verde clara y otra mucho más oscura. |
 | This one is longer | Este é máis longo | Este es más largo | Señalar el más largo | `pal_this_one_is_longer` | nova | Lápiz rojo mucho más largo comparado con uno corto y señalado. |
-| This tree is older than our grandparents | Esta árbore é máis vella ca os nosos avós | Este árbol es más viejo que nuestros abuelos | Señalar y comparar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Thoughtful idea | Idea pensada | Idea pensada | Tocar la frente despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Thoughtful | Considerado | Atento | Tocar la cabeza y el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| This tree is older than our grandparents | Esta árbore é máis vella ca os nosos avós | Este árbol es más viejo que nuestros abuelos | Señalar y comparar | `pal_xesto_this_tree_is_older_than_our_grandparents` | nova | Dibuja el gesto de su acción TPR, «Señalar y comparar», con lo que nombra la palabra. |
+| Thoughtful idea | Idea pensada | Idea pensada | Tocar la frente despacio | `pal_xesto_thoughtful_idea` | nova | Dibuja el gesto de su acción TPR, «Tocar la frente despacio», con lo que nombra la palabra. |
+| Thoughtful | Considerado | Atento | Tocar la cabeza y el pecho | `pal_xesto_thoughtful` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza y el pecho», con lo que nombra la palabra. |
 | Thousand | Mil | Mil | Abrir mucho los brazos | `pal_cur_thousand` | banco | Fluent «Sparkles»: enseña «thousand» o su gesto (currículo 2-6, O-20261217-7). |
 | Thread beads | Enfiar contas | Ensartar cuentas | Pasar un hilo imaginario | `pal_thread_beads` | nova | Cuentas de colores ensartándose en un cordón. |
 | Three little pigs | Tres porquiños | Tres cerditos | Enseñar tres dedos | `pal_three_little_pigs` | composta | Tres cerditos rosados alineados uno junto al otro en el prado. |
-| Three plus two makes five | Tres máis dous son cinco | Tres más dos son cinco | Enseñar tres y dos dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Three, two, one, happy new year! | Tres, dous, un, feliz ano novo! | ¡Tres, dos, uno, feliz año nuevo! | Contar y saltar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Three plus two makes five | Tres máis dous son cinco | Tres más dos son cinco | Enseñar tres y dos dedos | `pal_xesto_three_plus_two_makes_five` | nova | Dibuja el gesto de su acción TPR, «Enseñar tres y dos dedos», con lo que nombra la palabra. |
+| Three, two, one, happy new year! | Tres, dous, un, feliz ano novo! | ¡Tres, dos, uno, feliz año nuevo! | Contar y saltar | `pal_xesto_three_two_one_happy_new_year` | nova | Dibuja el gesto de su acción TPR, «Contar y saltar», con lo que nombra la palabra. |
 | Through the grass | Pola herba | Por la hierba | Abrirse paso con las manos entre hierba alta | `pal_through_the_grass` | nova | Manos apartando y abriéndose paso entre briznas altas de hierba. |
 | Through the jungle | Pola selva | Por la selva | Caminar apartando hojas | `pal_through_the_jungle` | composta | Niño abriéndose paso entre grandes hojas y árboles de la selva. |
 | Throw and catch | Lanzar e coller | Lanzar y coger | Lanzar y coger una pelota | `pal_throw_and_catch` | nova | Dos niños lanzándose y cogiendo una pelota roja por el aire. |
@@ -3795,8 +3795,8 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Throw the plane across the room! | Lanza o avión polo cuarto! | ¡Lanza el avión por la habitación! | — | `pal_throw` | reutilizada | Frase do STEAM do mes representada pola lámina de «throw» (pal_throw). |
 | Throw | Lanzar | Lanzar | Lanzar una bola de nieve imaginaria muy suave | `pal_throw` | nova | Niño lanzando suavemente una bola de nieve blanca por el aire. |
 | Thumb | Polgar | Pulgar | Levantar el pulgar hacia arriba | `pal_thumb` | nova | Mano levantando claramente el dedo pulgar hacia arriba. |
-| Thumbs up for a clean beach! | Polgar arriba pola praia limpa! | ¡Pulgar arriba por la playa limpia! | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Thumbs up for a clean sea! | Polgar arriba polo mar limpo! | ¡Pulgar arriba por el mar limpio! | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Thumbs up for a clean beach! | Polgar arriba pola praia limpa! | ¡Pulgar arriba por la playa limpia! | Levantar el pulgar | `pal_xesto_thumbs_up_for_a_clean_beach` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
+| Thumbs up for a clean sea! | Polgar arriba polo mar limpo! | ¡Pulgar arriba por el mar limpio! | Levantar el pulgar | `pal_xesto_thumbs_up_for_a_clean_sea` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
 | Thumbs up | Polgar arriba | Pulgar arriba | Levantar el pulgar | `pal_thumbs_up` | banco | Mano haciendo el gesto del pulgar arriba. |
 | Thumping | Retumbante | Que retumba | Golpear con el pie y escuchar | `pal_thumping` | nova | Pie golpeando fuerte en el suelo con ondas de retumbo. |
 | Thunder | Trono | Trueno | Golpear en las piernas muy fuerte | `pal_thunder` | composta | Nube de tormenta con relámpago amarillo y estruendo de trueno. |
@@ -3806,10 +3806,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Tickle toes | Facer cóxegas nos pés | Hacer cosquillas en los pies | Pasar hierba por los pies | `pal_tickle_toes` | nova | Pluma suave haciendo cosquillas en los dedos del pie. |
 | Tickle tummy | Facer cóxegas na barriga | Hacer cosquillas en la barriga | Hacer cosquillas en la barriga despacio | `pal_tickle_tummy` | nova | Mano haciendo cosquillas suaves en la barriguita del bebé. |
 | Tickle | Facer cóxegas | Hacer cosquillas | Caminar con los dedos por el brazo haciendo cosquillas | `pal_tickle` | nova | Dedos caminando suavemente por el brazo haciendo cosquillas alegres. |
-| Ticklish feet | Pés con cóxegas | Pies cosquillosos | Hacer cosquillas en los pies | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Ticklish feet | Pés con cóxegas | Pies cosquillosos | Hacer cosquillas en los pies | `pal_xesto_ticklish_feet` | nova | Dibuja el gesto de su acción TPR, «Hacer cosquillas en los pies», con lo que nombra la palabra. |
 | Ticklish | Con cóxegas | Cosquilloso, cosquillosa | Reír encogidos cuando alguien se acerca con los dedos | `pal_ticklish` | nova | Niño riendo encogido mientras una pluma suave le hace cosquillas. |
 | Tickly grass | Herba que fai cóxegas | Hierba que hace cosquillas | Reír al tocar la hierba | `pal_tickly_grass` | nova | Hierba alta y fina rozando la planta del pie descalzo haciendo cosquillas. |
-| Tickly | Que fai cóxegas | Que hace cosquillas | Hacerse cosquillas suaves en el brazo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tickly | Que fai cóxegas | Que hace cosquillas | Hacerse cosquillas suaves en el brazo | `pal_xesto_tickly` | nova | Dibuja el gesto de su acción TPR, «Hacerse cosquillas suaves en el brazo», con lo que nombra la palabra. |
 | Tidal | De marea | De marea | Mover la mano adelante y atrás | `pal_tidal` | composta | Oleaje azul yendo y viniendo en el vaivén de las mareas. |
 | Tide | Marea | Marea | Mover la mano adelante y atrás | `pal_tide` | composta | Olas de la marea que vienen y van entre flechas. |
 | Tidy up | Recoller | Recoger | Señala o coge lo que nombras: recoger. | `pal_tidy_up` | composta | Juguetes sueltos recogidos y guardados dentro de su caja. |
@@ -3818,21 +3818,21 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Tidy-up song | Canción de recoller | Canción de recoger | Cantar mientras se recoge | `pal_tidy_up_song` | nova | Niño guardando bloques en la caja de juguetes mientras canta la canción. |
 | Tie up | Amarrar | Amarrar | Hacer un nudo en el aire | `pal_tie_up` | composta | Amarrando el barco con cabo firme al poste del puerto. |
 | Tie | Atar | Atar | Hacer un lazo con los dedos como en los cordones | `pal_tie` | nova | Zapatilla azul con los cordones recién atados en un lazo limpio. |
-| Tied | Empatados | Empatados | Juntar las dos manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tied | Empatados | Empatados | Juntar las dos manos | `pal_xesto_tied` | nova | Dibuja el gesto de su acción TPR, «Juntar las dos manos», con lo que nombra la palabra. |
 | Tiger cub | Tigriño | Cachorro de tigre | Acurrucarse como un cachorro de tigre | `pal_tiger_cub` | composta | Cachorro de tigre acurrucado y niño abrazándose suave como él. |
 | Tiger | Tigre | Tigre | Poner las manos como garras de tigre | `pal_tiger` | banco | Tigre rayado de cuerpo entero. |
 | Tight | Apertado, apertada | Apretado, apretada | Apretar los brazos contra el cuerpo | `pal_tight` | nova | Caja fuertemente apretada y atada por cintas rojas. |
 | Tightrope | Corda frouxa | Cuerda floja | Caminar por la línea con los brazos en cruz | `pal_tightrope` | nova | Niño caminando en equilibrio por una línea fina con los brazos en cruz. |
 | Tights | Medias | Leotardos | Tirar de los leotardos hacia arriba | `pal_tights` | nova | Leotardos morados largos estirándose hacia arriba al ponérselos. |
 | Tile | Baldosa | Azulejo | Posar la mano plana | `pal_tile` | nova | Azulejo cuadrado esmaltado con dibujo geométrico. |
-| Time for a drink | Hora de beber | Hora de beber | Acercar la botella | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Time for a drink | Hora de beber | Hora de beber | Acercar la botella | `pal_xesto_time_for_a_drink` | nova | Dibuja el gesto de su acción TPR, «Acercar la botella», con lo que nombra la palabra. |
 | Time it | Cronometrar | Cronometrar | Pulsar un cronómetro | `pal_time_it` | nova | Cronómetro deportivo pulsando el botón superior para medir el tiempo. |
 | Time | Tempo | Tiempo | Señalar el reloj de la muñeca | `pal_cur_time` | banco | Fluent «Hourglass not done»: enseña «time» o su gesto (currículo 2-6, O-20261217-7). |
 | Timeline | Liña do tempo | Línea del tiempo | Señalar de una punta a otra | `pal_timeline` | nova | Línea del tiempo de izquierda a derecha mostrando etapas sin texto ni cifras. |
 | Timer song | Canción de dous minutos | Canción de dos minutos | Cantar mientras se cepilla | `pal_timer_song` | composta | Reloj de arena junto al cepillo de dientes y notas para la canción de dos minutos. |
 | Timer | Temporizador | Temporizador | Girar un reloj imaginario | `pal_timer` | banco | Temporizador redondo con manecilla. |
-| Timetable board | Horario da clase | Horario de la clase | Señalar horas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Timetable | Horario | Horario | Señalar horas en un reloj | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Timetable board | Horario da clase | Horario de la clase | Señalar horas | `pal_xesto_timetable_board` | nova | Dibuja el gesto de su acción TPR, «Señalar horas», con lo que nombra la palabra. |
+| Timetable | Horario | Horario | Señalar horas en un reloj | `pal_xesto_timetable` | nova | Dibuja el gesto de su acción TPR, «Señalar horas en un reloj», con lo que nombra la palabra. |
 | Tinkly | Cristalino | Tintineante | Tocar la campanita despacio | `pal_tinkly` | nova | Campanita dorada emitiendo un tintineo suave y notas ligeras. |
 | Tiny bits | Anaquiños | Trocitos | Juntar los dedos | `pal_tiny_bits` | nova | Galleta partida en trocitos y miguitas pequeñas sobre tabla de madera. |
 | Tiny shoe | Zapatiño | Zapatito | Juntar mucho las manos | `pal_tiny_shoe` | nova | Zapatito diminuto señalado entre flechas pequeñas. |
@@ -3850,22 +3850,22 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Tissue | Pano de papel | Pañuelo de papel | Limpiar la nariz con un pañuelo | `pal_tissue` | nova | Pañuelo de papel blanco suave y ligero. |
 | Toadstool | Cogomelo de conto | Seta de cuento | Hacer un sombrero de seta con las manos | `pal_toadstool` | nova | Seta roja de cuento con sombrero de lunares blancos. |
 | Toasty warm | Quentiño | Calentito | Abrazar al bebé bien apretado | `pal_toasty_warm` | composta | Calorcito agradable abrazando al bebé bien apretado. |
-| Toasty | Morniño | Calentito | Acercar las manos al calorcito | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Toasty | Morniño | Calentito | Acercar las manos al calorcito | `pal_xesto_toasty` | nova | Dibuja el gesto de su acción TPR, «Acercar las manos al calorcito», con lo que nombra la palabra. |
 | Today it is hard. | Hoxe está duro. | Hoy está duro. | — | `pal_hard` | reutilizada | Frase do STEAM do mes representada pola lámina de «hard» (pal_hard). |
 | Today we paint a rainbow together. | Hoxe pintamos un arco da vella. | Hoy pintamos un arcoíris juntos. | — | `pal_pal_paint` | reutilizada | Frase do STEAM do mes representada pola lámina de «paint» (pal_pal_paint). |
-| Today | Hoxe | Hoy | Señalar el suelo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Today | Hoxe | Hoy | Señalar el suelo | `pal_xesto_today` | nova | Dibuja el gesto de su acción TPR, «Señalar el suelo», con lo que nombra la palabra. |
 | Toe | Dedo do pé | Dedo del pie | Tocarse los pies | `pal_toe` | composta | Pie descalzo con los dedos del pie rodeados por un círculo rojo. |
 | Toenails | Unllas dos pés | Uñas de los pies | Contar las uñas de los pies | `pal_toenails` | nova | Dedos del pie mostrando claramente las uñas pequeñas. |
 | Toes | Dedos dos pés | Dedos de los pies | Leve cosquilleo en los dedos de los pies. | `pes` | reutilizada | Pies descalzos con sus dedos visibles. |
-| Together again | Xuntos outra vez | Juntos otra vez | Abrazarse de nuevo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Together we are stronger | Xuntos somos máis fortes | Juntos somos más fuertes | Juntar las manos y levantarlas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Together again | Xuntos outra vez | Juntos otra vez | Abrazarse de nuevo | `pal_xesto_together_again` | nova | Dibuja el gesto de su acción TPR, «Abrazarse de nuevo», con lo que nombra la palabra. |
+| Together we are stronger | Xuntos somos máis fortes | Juntos somos más fuertes | Juntar las manos y levantarlas | `pal_xesto_together_we_are_stronger` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos y levantarlas», con lo que nombra la palabra. |
 | Together | Xuntos | Juntos | Juntar las manos de todos | `pal_together` | nova | Dos niños juntos cogiéndose de la mano con alegría. |
 | Tomato | Tomate | Tomate | Enseñar un tomate rojo | `pal_tomato` | banco | Tomate rojo brillante. |
-| Tomorrow | Mañá | Mañana | Señalar hacia delante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tomorrow | Mañá | Mañana | Señalar hacia delante | `pal_xesto_tomorrow` | nova | Dibuja el gesto de su acción TPR, «Señalar hacia delante», con lo que nombra la palabra. |
 | Tongue | Lingua | Lengua | Sacar la lengua y moverla de un lado a otro | `pal_tongue` | banco | Lengua rosada sacada. |
 | Toot the horn | Tocar a serea | Tocar la sirena | Hacer «tuuu» como el barco | `pal_toot_the_horn` | nova | Barquito haciendo sonar su bocina con ondas de sonido. |
 | Toot | Tocar a trompeta | Tocar la trompeta | Soplar una trompeta de juguete | `pal_toot` | composta | Trompeta dorada sonando con notas musicales al soplar. |
-| Toot, toot! | Tuu, tuu! | ¡Tuu, tuu! | Hacer la sirena del barco | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Toot, toot! | Tuu, tuu! | ¡Tuu, tuu! | Hacer la sirena del barco | `pal_xesto_toot_toot` | nova | Dibuja el gesto de su acción TPR, «Hacer la sirena del barco», con lo que nombra la palabra. |
 | Tooth | Dente | Diente | Señalar el primer diente | `pal_tooth` | banco | Diente blanco limpio. |
 | Toothbrush | Cepillo de dentes | Cepillo de dientes | Sujetar un cepillo de dientes imaginario | `pal_toothbrush` | banco | Cepillo de dientes con pasta. |
 | Toothpaste | Pasta de dentes | Pasta de dientes | Poner un poco de pasta | `pal_toothpaste` | nova | Tubo de pasta de dientes azul apretándose sobre el cepillo. |
@@ -3875,7 +3875,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Topple | Caer abaixo | Venirse abajo | Dejar caer la torre | `pal_topple` | nova | Torre de bloques inclinándose y viniéndose abajo. |
 | Torch | Lanterna | Linterna | Encender y apagar la linterna | `pal_torch` | banco | Linterna de mano encendida. |
 | Toss | Lanzar | Lanzar | Lanzar un pañuelo al aire | `pal_toss` | nova | Niño lanzando un pañuelo ligero suave hacia arriba. |
-| Total | Total | Total | Juntar todos los dedos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Total | Total | Total | Juntar todos los dedos | `pal_xesto_total` | nova | Dibuja el gesto de su acción TPR, «Juntar todos los dedos», con lo que nombra la palabra. |
 | Touch cold apple. | Toca a mazá fría. | Toca la manzana fría. | — | `pal_touch` | reutilizada | Frase do STEAM do mes representada pola lámina de «touch» (pal_touch). |
 | Touch your head | Toca a cabeza | Tócate la cabeza | Tocarse la cabeza con las dos manos al oír la orden | `pal_touch_your_head` | nova | Niño tocándose la cabeza con las dos manos. |
 | Touch your knees | Toca os xeonllos | Tócate las rodillas | Tocar las rodillas | `pal_touch_your_knees` | composta | Niño tocándose las dos rodillas con sus manos. |
@@ -3895,11 +3895,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Toy watering can | Regadeira de xoguete | Regadera de juguete | Verter agua con la regadera | `pal_toy_watering_can` | nova | Regadera roja de juguete inclinando el pico y regando una flor. |
 | Toy | Xoguete | Juguete | Coger un juguete imaginario y enseñarlo al grupo | `pal_toy` | composta | Osito de peluche y pieza de puzle mostrados como juguetes. |
 | Trace a spiral | Repasar unha espiral | Repasar una espiral | Seguir la espiral con el dedo | `pal_trace_a_spiral` | nova | Dedo trazando y repasando el recorrido de una espiral. |
-| Trace around | Repasar o bordo | Repasar el borde | Seguir el borde con el dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Trace | Trazar | Trazar | Seguir con un dedo el borde de una forma | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Trace around | Repasar o bordo | Repasar el borde | Seguir el borde con el dedo | `pal_xesto_trace_around` | nova | Dibuja el gesto de su acción TPR, «Seguir el borde con el dedo», con lo que nombra la palabra. |
+| Trace | Trazar | Trazar | Seguir con un dedo el borde de una forma | `pal_xesto_trace` | nova | Dibuja el gesto de su acción TPR, «Seguir con un dedo el borde de una forma», con lo que nombra la palabra. |
 | Tractor | Tractor | Tractor | Hacer «brum brum» empujando | `pal_tractor` | banco | Tractor verde agrícola con ruedas grandes. |
-| Tradition | Tradición | Tradición | Juntar las manos en círculo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Traditional | Tradicional | Tradicional | Bailar como antes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tradition | Tradición | Tradición | Juntar las manos en círculo | `pal_xesto_tradition` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos en círculo», con lo que nombra la palabra. |
+| Traditional | Tradicional | Tradicional | Bailar como antes | `pal_xesto_traditional` | nova | Dibuja el gesto de su acción TPR, «Bailar como antes», con lo que nombra la palabra. |
 | Traffic light game | Xogo do semáforo | Juego del semáforo | Parar y correr según el color | `pal_traffic_light_game` | composta | Semáforo con luz verde y niño echando a correr. |
 | Traffic light | Semáforo | Semáforo | Levantar la mano para parar y bajarla para seguir | `pal_traffic_light` | composta | Semáforo de luces y mano en alto imitando la señal de parar. |
 | Trail | Pista | Rastro | Seguir una línea en el suelo | `pal_trail` | nova | Sendero natural marcado con pisadas entre la hierba. |
@@ -3908,14 +3908,14 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Trainers | Zapatillas | Zapatillas | Atarse las zapatillas | `pal_cur_trainers` | banco | Fluent «Running shoe»: enseña «trainers» o su gesto (currículo 2-6, O-20261217-7). |
 | Tram | Tranvía | Tranvía | Caminar suave sobre una línea | `pal_tram` | banco | Tranvía urbano sobre raíles. |
 | Trampoline | Cama elástica | Cama elástica | Saltar sobre la cama elástica | `pal_trampoline` | nova | Cama elástica con patas y niño rebotando alto encima. |
-| Transfer | Facer transbordo | Hacer transbordo | Cambiar de un sitio a otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Transfer | Facer transbordo | Hacer transbordo | Cambiar de un sitio a otro | `pal_xesto_transfer` | nova | Dibuja el gesto de su acción TPR, «Cambiar de un sitio a otro», con lo que nombra la palabra. |
 | Travel by boat | Viaxar en barco | Viajar en barco | Balancearse sentados | `pal_travel_by_boat` | composta | Barco de pasajeros viajando sobre el mar. |
 | Travel map | Mapa de viaxe | Mapa de viaje | Señalar un sitio en el mapa | `pal_travel_map` | composta | Mapa extendido de viaje con ruta marcada y brújula. |
 | Travel | Viaxar | Viajar | Volar como un avión hasta otro rincón del aula | `pal_travel` | nova | Avión viajando sobre el planeta azul. |
 | Tray | Bandexa | Bandeja | Llevar la bandeja con las dos manos | `pal_tray` | nova | Bandeja de servir con asas llevando un vaso y un bollo. |
 | Treasure basket | Cesta dos tesouros | Cesta de los tesoros | Abrir la cesta y sacar un objeto | `pal_treasure_basket` | nova | Cesta baja de los tesoros llena de objetos naturales para sacar y explorar. |
 | Treasure | Tesouro | Tesoro | Abrir un cofre | `pal_cur_treasure` | banco | Fluent «Gem stone»: enseña «treasure» o su gesto (currículo 2-6, O-20261217-7). |
-| Treasured | Querido | Querido | Abrazar la caja de los recuerdos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Treasured | Querido | Querido | Abrazar la caja de los recuerdos | `pal_xesto_treasured` | nova | Dibuja el gesto de su acción TPR, «Abrazar la caja de los recuerdos», con lo que nombra la palabra. |
 | Tree bark | Cortiza | Corteza | Pasar la mano por la corteza | `pal_tree_bark` | composta | Tronco de árbol y corteza de madera. |
 | Tree planting | Plantación de árbores | Plantación de árboles | Cavar y plantar | `pal_tree_planting` | nova | Niño plantando y regando un árbol joven en el prado. |
 | Tree pose | Postura da árbore | Postura del árbol | Poner un pie en la rodilla | `pal_tree_pose` | nova | Postura de equilibrio sobre un pie con el otro doblado contra la rodilla. |
@@ -3926,37 +3926,37 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Triangle | Triángulo | Triángulo | Señala o coge lo que nombras: triángulo. | `pal_triangle` | banco | Triángulo rojo geométrico de tres lados. |
 | Trickle | Escorrer | Escurrir | Bajar un dedo por el cristal | `pal_trickle` | nova | Hilo fino de agua escurriendo lentamente por el cristal. |
 | Trickling | Pingando | Goteando | Mover un dedo despacio | `pal_trickling` | nova | Hilo fino de agua goteando suavemente por la roca hacia el charco. |
-| Tricky | Complicado | Complicado | Rascarse la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tricky | Complicado | Complicado | Rascarse la cabeza | `pal_xesto_tricky` | nova | Dibuja el gesto de su acción TPR, «Rascarse la cabeza», con lo que nombra la palabra. |
 | Tricycle | Triciclo | Triciclo | Pedalear en el aire | `pal_tricycle` | nova | Triciclo infantil rojo de tres ruedas y sillín amarillo. |
 | Trip | Viaxe | Viaje | Llevar una maleta | `pal_cur_trip` | banco | Fluent «Luggage»: enseña «trip» o su gesto (currículo 2-6, O-20261217-7). |
 | Tropical | Tropical | Tropical | Mover las manos como hierba alta | `pal_tropical` | nova | Palmera tropical con hojas amplias, flor de hibisco y sol cálido. |
 | Trot | Trotar | Trotar | Hacer trotar al bebé en la rodilla como un caballo | `pal_trot` | composta | Caballo trotando y niño imitando su trote. |
 | Trousers | Pantalón | Pantalón | Meter las piernas en el pantalón | `pal_cur_trousers` | banco | Fluent «Jeans»: enseña «trousers» o su gesto (currículo 2-6, O-20261217-7). |
-| Trustworthy | De confianza | De confianza | Poner la mano en el hombro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Try again | Intentalo de novo | Intentarlo de nuevo | Volver al principio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Try it | Probar | Probar | Acercar un trocito a la boca | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Try your best | Facelo o mellor posible | Hacerlo lo mejor posible | Apretar los puños con ánimo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Trustworthy | De confianza | De confianza | Poner la mano en el hombro | `pal_xesto_trustworthy` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el hombro», con lo que nombra la palabra. |
+| Try again | Intentalo de novo | Intentarlo de nuevo | Volver al principio | `pal_xesto_try_again` | nova | Dibuja el gesto de su acción TPR, «Volver al principio», con lo que nombra la palabra. |
+| Try it | Probar | Probar | Acercar un trocito a la boca | `pal_xesto_try_it` | nova | Dibuja el gesto de su acción TPR, «Acercar un trocito a la boca», con lo que nombra la palabra. |
+| Try your best | Facelo o mellor posible | Hacerlo lo mejor posible | Apretar los puños con ánimo | `pal_xesto_try_your_best` | nova | Dibuja el gesto de su acción TPR, «Apretar los puños con ánimo», con lo que nombra la palabra. |
 | Try | Intentar | Intentar | Probar otra vez | `pal_cur_try` | banco | Fluent «Crossed fingers»: enseña «try» o su gesto (currículo 2-6, O-20261217-7). |
 | Tube | Tubo | Tubo | Mirar a través de un tubo | `pal_tube` | nova | Tubo cilíndrico hueco de cartón abierto por los dos extremos. |
 | Tuck in | Aconchegar | Arropar | Meter la manta bajo el bebé | `pal_tuck_in` | nova | Bebé arropado cómodamente en la cama remetiéndole la manta. |
 | Tulip | Tulipán | Tulipán | Abrir las manos como un tulipán | `pal_tulip` | banco | Tulipán rojo con tallo y hojas. |
 | Tummy time | Tempo boca abaixo | Tiempo boca abajo | Poner al bebé boca abajo en la alfombra | `pal_tummy_time` | nova | Bebé tumbado boca abajo sobre la alfombra mirando una pelota delante. |
 | Tummy | Barriga | Barriga | Acaricia la tripita con movimientos circulares. | `barriga` | reutilizada | Barriga descubierta de frente, dibujo propio. |
-| Tune in | Prestar atención | Prestar atención | Llevar la mano a la oreja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Tuneful | Melodioso | Melodioso | Tararear bonito | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Tune in | Prestar atención | Prestar atención | Llevar la mano a la oreja | `pal_xesto_tune_in` | nova | Dibuja el gesto de su acción TPR, «Llevar la mano a la oreja», con lo que nombra la palabra. |
+| Tuneful | Melodioso | Melodioso | Tararear bonito | `pal_xesto_tuneful` | nova | Dibuja el gesto de su acción TPR, «Tararear bonito», con lo que nombra la palabra. |
 | Tunnel | Túnel | Túnel | Pasar la mano por el túnel de tela | `pal_tunnel` | nova | Túnel arqueado de juegos con flecha atravesándolo. |
 | Turn around | Dá a volta | Date la vuelta | Dar una vuelta entera y mirar al grupo | `pal_turn_around` | composta | Flecha circular rodeando al niño para darse la vuelta. |
 | Turn back | Volver atrás | Volver atrás | Darse la vuelta y caminar de vuelta | `pal_turn_back` | nova | Flecha de giro en U mostrando cómo darse la vuelta para caminar hacia atrás. |
-| Turn it around and try again | Dálle a volta e proba outra vez | Dale la vuelta y prueba otra vez | Girar y volver a probar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Turn it around and try again | Dálle a volta e proba outra vez | Dale la vuelta y prueba otra vez | Girar y volver a probar | `pal_xesto_turn_it_around_and_try_again` | nova | Dibuja el gesto de su acción TPR, «Girar y volver a probar», con lo que nombra la palabra. |
 | Turn left at the square | Xira á esquerda na praza | Gira a la izquierda en la plaza | Caminar y girar a la izquierda | `pal_turn_left_at_the_square` | nova | Plaza cuadrada con fuente central y flecha girando a la izquierda. |
 | Turn left | Xirar á esquerda | Girar a la izquierda | Girar hacia la izquierda | `pal_turn_left` | composta | Flecha curva girando hacia la izquierda. |
-| Turn off lights | Apagar as luces | Apagar las luces | Pulsar un interruptor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Turn off the light when you leave | Apaga a luz cando saias | Apaga la luz cuando salgas | Pulsar e irse | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Turn off lights | Apagar as luces | Apagar las luces | Pulsar un interruptor | `pal_xesto_turn_off_lights` | nova | Dibuja el gesto de su acción TPR, «Pulsar un interruptor», con lo que nombra la palabra. |
+| Turn off the light when you leave | Apaga a luz cando saias | Apaga la luz cuando salgas | Pulsar e irse | `pal_xesto_turn_off_the_light_when_you_leave` | nova | Dibuja el gesto de su acción TPR, «Pulsar e irse», con lo que nombra la palabra. |
 | Turn off the tap! | Pecha a billa! | ¡Cierra el grifo! | Girar el grifo | `pal_turn_off_the_tap` | nova | Grifo girado para cerrarlo cortando el chorro de agua. |
 | Turn off | Apagar | Apagar | Pulsar el interruptor y cerrar los ojos | `pal_turn_off` | composta | Bombilla apagada y tachada indicando apagar la luz. |
 | Turn on | Acender | Encender | Pulsar un interruptor imaginario y abrir los ojos | `pal_turn_on` | composta | Bombilla encendida con rayos brillantes de luz. |
-| Turn order | Orde de quendas | Orden de turnos | Señalar quién va primero | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Turn out | Desenformar | Desmoldar | Volcar el molde y levantarlo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Turn order | Orde de quendas | Orden de turnos | Señalar quién va primero | `pal_xesto_turn_order` | nova | Dibuja el gesto de su acción TPR, «Señalar quién va primero», con lo que nombra la palabra. |
+| Turn out | Desenformar | Desmoldar | Volcar el molde y levantarlo | `pal_xesto_turn_out` | nova | Dibuja el gesto de su acción TPR, «Volcar el molde y levantarlo», con lo que nombra la palabra. |
 | Turn over a stone | Darlle a volta a unha pedra | Dar la vuelta a una piedra | Voltear una piedra con cuidado | `pal_turn_over_a_stone` | nova | Dando la vuelta con cuidado a una piedra para mirar debajo. |
 | Turn right | Xirar á dereita | Girar a la derecha | Girar hacia la derecha | `pal_turn_right` | nova | Niño y flecha grande girando hacia la derecha. |
 | Turn the page of the calendar | Pasar a folla do calendario | Pasar la hoja del calendario | Pasar una hoja | `pal_turn_the_page_of_the_calendar` | nova | Calendario de pared levantando y pasando la hoja mensual. |
@@ -3978,9 +3978,9 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Two apples, please | Dúas mazás, por favor | Dos manzanas, por favor | Enseñar dos dedos | `pal_two_apples_please` | composta | Mano abierta extendida pidiendo con educación dos manzanas rojas. |
 | Two big stones. | Dúas pedras grandes. | Dos piedras grandes. | — | `pal_two_big_stones` | composta | Dos piedras grandes una al lado de la otra. |
 | Two by two | De dous en dous | De dos en dos | Ponerse por parejas y caminar de la mano | `pal_two_by_two` | nova | Niños caminando emparejados de dos en dos. |
-| Two, four, six, eight | Dous, catro, seis, oito | Dos, cuatro, seis, ocho | Saltar contando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Two, four, six, eight | Dous, catro, seis, oito | Dos, cuatro, seis, ocho | Saltar contando | `pal_xesto_two_four_six_eight` | nova | Dibuja el gesto de su acción TPR, «Saltar contando», con lo que nombra la palabra. |
 | Umbrella | Paraugas | Paraguas | Sostener un paraguas imaginario por encima de la cabeza | `pal_pal_umbrella` | banco | Paraguas abierto con gotas de lluvia. |
-| Unanimous | Por unanimidade | Por unanimidad | Levantar todos la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Unanimous | Por unanimidade | Por unanimidad | Levantar todos la mano | `pal_xesto_unanimous` | nova | Dibuja el gesto de su acción TPR, «Levantar todos la mano», con lo que nombra la palabra. |
 | Uncle | Tío | Tío | Señalar la foto del tío | `pal_uncle` | nova | Cuadro enmarcado de un tío sonriente con bigote señalado. |
 | Uncover | Destapar | Destapar | Quitar el pañuelo de encima del juguete | `pal_uncover` | nova | Levantando un pañuelo morado para destapar la pelota escondida. |
 | Under the blanket | Debaixo da manta | Debajo de la manta | Esconderse debajo de una manta imaginaria | `pal_under_the_blanket` | nova | Niño escondido debajo de una manta asomando la cabeza. |
@@ -3994,16 +3994,16 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Under water | Baixo a auga | Bajo el agua | Taparse la nariz | `pal_cur_under_water` | banco | Fluent «Tropical fish»: enseña «under water» o su gesto (currículo 2-6, O-20261217-7). |
 | Under | Debaixo | Debajo | Mano debajo de la otra | `pal_cur_under` | banco | Fluent «Down arrow»: enseña «under» o su gesto (currículo 2-6, O-20261217-7). |
 | Understand | Entender | Entender | Asentir y señalar la cabeza | `pal_understand` | banco | Bombilla iluminada tras comprobar cómo funciona. |
-| Understanding | Comprensivo | Comprensivo | Asentir despacio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Understanding | Comprensivo | Comprensivo | Asentir despacio | `pal_xesto_understanding` | nova | Dibuja el gesto de su acción TPR, «Asentir despacio», con lo que nombra la palabra. |
 | Underwater camera | Cámara submarina | Cámara submarina | Hacer fotos con las manos | `pal_underwater_camera` | nova | Cámara impermeable amarilla sacando fotos bajo el mar. |
 | Underwater | Submarino, submarina | Submarino, submarina | Inflar los mofletes y moverse despacio | `pal_underwater` | nova | Escena submarina con peces y burbujas bajo la línea del agua. |
 | Unfold | Despregar | Desplegar | Abrir los dedos despacio como una flor | `pal_unfold` | nova | Paño o papel doblado por el centro desplegándose abierto hacia ambos lados. |
-| Unforgettable | Inesquecible | Inolvidable | Poner las manos en el pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Unforgettable | Inesquecible | Inolvidable | Poner las manos en el pecho | `pal_xesto_unforgettable` | nova | Dibuja el gesto de su acción TPR, «Poner las manos en el pecho», con lo que nombra la palabra. |
 | Unhappy | Infeliz | Infeliz | Boca hacia abajo con los dedos | `pal_cur_unhappy` | banco | Fluent «Frowning face»: enseña «unhappy» o su gesto (currículo 2-6, O-20261217-7). |
 | Uniformed | De uniforme | Con uniforme | Estirar la ropa | `pal_uniformed` | nova | Escolar vestido impecablemente con su uniforme azul y corbata. |
 | Unpack | Desempaquetar | Desempaquetar | Sacar las cosas de la cesta | `pal_unpack` | nova | Sacando libros y objetos fuera de la caja abierta. |
 | Unsteady | Inestable | Inestable | Tambalearse y recuperarse | `pal_unsteady` | nova | Niño tambaleándose inestable sobre un tablón estrecho. |
-| Unstoppable | Imparable | Imparable | Correr en el sitio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Unstoppable | Imparable | Imparable | Correr en el sitio | `pal_xesto_unstoppable` | nova | Dibuja el gesto de su acción TPR, «Correr en el sitio», con lo que nombra la palabra. |
 | Unwind | Desconectar | Desconectar | Soltar los hombros | `pal_unwind` | composta | Relajarse y desconectar suavemente al final del día. |
 | Unwrap | Desembrullar | Desenvolver | Desenvolver despacio un regalo imaginario | `pal_unwrap` | nova | Desenvolviendo el papel de colores de un regalo. |
 | Up and away | Arriba e lonxe | Arriba y lejos | Lanzar la hoja hacia arriba | `pal_up_and_away` | composta | Hoja seca lanzada hacia arriba volando lejos en el cielo. |
@@ -4013,29 +4013,29 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Up in the air | No aire | En el aire | Señalar las burbujas arriba | `pal_up_in_the_air` | nova | Burbujas flotando arriba en el aire señaladas desde abajo. |
 | Up it goes! | Arriba vai! | ¡Arriba va! | Lanzar el pañuelo arriba | `pal_up_it_goes` | nova | Pañuelo azul lanzado bien alto justo por encima de la cabeza. |
 | Up the arm | Polo brazo arriba | Por el brazo arriba | Subir con los dedos hasta el hombro | `pal_up_the_arm` | nova | Flecha roja subiendo desde la mano a lo largo del brazo hacia el hombro. |
-| Up the hill and down again | Monte arriba e outra vez abaixo | Monte arriba y otra vez abajo | Subir y bajar con las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Up the hill and down again | Monte arriba e outra vez abaixo | Monte arriba y otra vez abajo | Subir y bajar con las manos | `pal_xesto_up_the_hill_and_down_again` | nova | Dibuja el gesto de su acción TPR, «Subir y bajar con las manos», con lo que nombra la palabra. |
 | Up the hill and down | Outeiro arriba e abaixo | Cuesta arriba y abajo | Subir y bajar con las manos | `pal_up_the_hill_and_down` | nova | Colina verde con flecha subiendo por una ladera y bajando por la otra. |
 | Up the palm tree | Pola palmeira arriba | Por la palmera arriba | Subir los brazos como trepando | `pal_up_the_palm_tree` | nova | Palmera tropical alta con flecha subiendo por el tronco. |
 | Up to the star | Ata a estrela | Hasta la estrella | Estirarse de puntillas hasta tocar una estrella imaginaria | `pal_up_to_the_star` | composta | Estrella brillante arriba y niño estirándose de puntillas para alcanzarla. |
 | Up with the crane | Arriba coa grúa | Arriba con la grúa | Levantar el brazo despacio | `pal_up_with_the_crane` | nova | Grúa amarilla elevando una carga pesada hacia arriba. |
-| Up you come! | Arriba! | ¡Arriba! | Levantar al bebé del suelo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Up you come! | Arriba! | ¡Arriba! | Levantar al bebé del suelo | `pal_xesto_up_you_come` | nova | Dibuja el gesto de su acción TPR, «Levantar al bebé del suelo», con lo que nombra la palabra. |
 | Up | Arriba | Arriba | Eleva las manos del bebé hacia arriba. | `pal_up` | composta | Niño levantando los brazos hacia arriba con flecha ascendente. |
 | Up, down, up | Arriba, abaixo, arriba | Arriba, abajo, arriba | Lleva la mano arriba, suelta abajo y vuelve a subir. | `pal_02_up_down_up` | nova | Tres frechas arriba, abaixo e arriba en serie para Up, down, up. |
 | Uphill | Costa arriba | Cuesta arriba | Caminar con esfuerzo | `pal_uphill` | nova | Subida pronunciada por una cuesta caminando inclinado con esfuerzo. |
-| Upright posture | Postura dereita | Postura recta | Sentarse recto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Upright posture | Postura dereita | Postura recta | Sentarse recto | `pal_xesto_upright_posture` | nova | Dibuja el gesto de su acción TPR, «Sentarse recto», con lo que nombra la palabra. |
 | Upright | Dereito | Derecho | Sentar al bebé derecho | `pal_upright` | nova | Bebé sentado bien derecho con guía vertical recta. |
 | Upside-down | Ao revés | Del revés | Poner las manos del revés | `pal_upside_down` | banco | Cara girada completamente del revés. |
 | Upstairs and downstairs | Escaleiras arriba e abaixo | Escaleras arriba y abajo | Subir y bajar escalones imaginarios en el sitio | `pal_upstairs_and_downstairs` | nova | Escaleras con flechas subiendo hacia arriba y bajando hacia abajo. |
 | Upstairs | Arriba | Arriba | Subir escalones | `pal_cur_upstairs` | banco | Fluent «Up arrow»: enseña «upstairs» o su gesto (currículo 2-6, O-20261217-7). |
 | Upstream | Río arriba | Río arriba | Mover la mano hacia arriba con esfuerzo | `pal_upstream` | composta | Corriente que baja mientras el pez sube río arriba a contracorriente. |
 | Use | Usar | Usar | Coger una herramienta | `pal_cur_use` | banco | Fluent «Hammer»: enseña «use» o su gesto (currículo 2-6, O-20261217-7). |
-| Useful helper | Axudante útil | Ayudante útil | Llevar una caja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Useful | Útil | Útil | Levantar una herramienta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Useful helper | Axudante útil | Ayudante útil | Llevar una caja | `pal_xesto_useful_helper` | nova | Dibuja el gesto de su acción TPR, «Llevar una caja», con lo que nombra la palabra. |
+| Useful | Útil | Útil | Levantar una herramienta | `pal_xesto_useful` | nova | Dibuja el gesto de su acción TPR, «Levantar una herramienta», con lo que nombra la palabra. |
 | Usually ice melts slowly. | O xeo derrétese amodo. | El hielo se derrite despacio. | — | `pal_ice` | reutilizada | Frase do STEAM do mes representada pola lámina de «ice» (pal_ice). |
 | Vegetable | Verdura | Verdura | Coger del huerto | `pal_cur_vegetable` | banco | Fluent «Broccoli»: enseña «vegetable» o su gesto (currículo 2-6, O-20261217-7). |
-| Vegetables make us strong | As verduras fannos fortes | Las verduras nos hacen fuertes | Poner los brazos fuertes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Vegetables make us strong | As verduras fannos fortes | Las verduras nos hacen fuertes | Poner los brazos fuertes | `pal_xesto_vegetables_make_us_strong` | nova | Dibuja el gesto de su acción TPR, «Poner los brazos fuertes», con lo que nombra la palabra. |
 | Vegetables | Verduras | Verduras | Enseñar una cesta de verduras | `pal_vegetables` | composta | Cesta llena de verduras frescas: zanahoria, brócoli y tomate. |
-| Verse | Verso | Verso | Marcar el ritmo de un verso | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Verse | Verso | Verso | Marcar el ritmo de un verso | `pal_xesto_verse` | nova | Dibuja el gesto de su acción TPR, «Marcar el ritmo de un verso», con lo que nombra la palabra. |
 | Very dizzy | Moi mareado | Muy mareado | Parar y tambalearse riendo | `pal_very_dizzy` | nova | Niño tambaleándose mareado con espirales dando vueltas sobre la cabeza. |
 | Very old | Moi vello | Muy viejo | Caminar despacio y encorvado | `pal_very_old` | composta | Bastón de apoyo y figura caminando muy despacio ligeramente encorvada. |
 | Vet | Veterinario | Veterinario | Acariciar un animal de peluche | `pal_vet` | composta | Estetoscopio veterinario y gatito cuidado con mimo. |
@@ -4044,13 +4044,13 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Vine | Liana | Liana | Agarrarse a una liana imaginaria | `pal_vine` | nova | Liana verde colgante con hojas enrollándose desde lo alto. |
 | Vinegar | Vinagre | Vinagre | Hacer mueca de ácido | `pal_vinegar` | nova | Botella de cristal con vinagre dorado sobre la mesa. |
 | Violin | Violín | Violín | Tocar el violín en el aire | `pal_cur_violin` | banco | Fluent «Violin»: enseña «violin» o su gesto (currículo 2-6, O-20261217-7). |
-| Visit | Visitar | Visitar | Caminar y mirar alrededor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Vivid | Vivo | Vivo | Abrir los ojos mucho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Visit | Visitar | Visitar | Caminar y mirar alrededor | `pal_xesto_visit` | nova | Dibuja el gesto de su acción TPR, «Caminar y mirar alrededor», con lo que nombra la palabra. |
+| Vivid | Vivo | Vivo | Abrir los ojos mucho | `pal_xesto_vivid` | nova | Dibuja el gesto de su acción TPR, «Abrir los ojos mucho», con lo que nombra la palabra. |
 | Voice | Voz | Voz | Hablar con una voz distinta | `pal_cur_voice` | banco | Fluent «Speaking head»: enseña «voice» o su gesto (currículo 2-6, O-20261217-7). |
-| Volunteer | Voluntario | Voluntario | Levantar la mano para ayudar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Volunteer | Voluntario | Voluntario | Levantar la mano para ayudar | `pal_xesto_volunteer` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano para ayudar», con lo que nombra la palabra. |
 | Waddle along | Camiñar bambeando | Caminar bamboleándose | Bambolearse de un lado a otro | `pal_waddle_along` | nova | Patito caminando bamboleándose de un lado a otro. |
 | Waddle | Bambearse | Anadear | Caminar balanceándose como un pato | `pal_waddle` | composta | Pato caminando y niño anadeando balanceando su cuerpo de un lado a otro. |
-| Waddling | Bambeante | Bamboleante | Bambolearse como un pingüino | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Waddling | Bambeante | Bamboleante | Bambolearse como un pingüino | `pal_xesto_waddling` | nova | Dibuja el gesto de su acción TPR, «Bambolearse como un pingüino», con lo que nombra la palabra. |
 | Wade in | Entrar camiñando na auga | Entrar caminando en el agua | Levantar las rodillas | `pal_wade_in` | nova | Niño entrando en el agua poco profunda levantando las rodillas al caminar. |
 | Wade | Camiñar pola auga | Caminar por el agua | Levantar mucho las piernas | `pal_wade` | nova | Niño caminando dentro del agua hasta las rodillas salpicando. |
 | Wag | Abanar o rabo | Mover la cola | Mover las caderas como una cola contenta | `pal_wag` | nova | Perrito contento moviendo la cola de lado a lado con arco de meneo. |
@@ -4083,7 +4083,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Walk through | Pasear entre | Pasear entre | Caminar mirando arriba | `pal_walk_through` | composta | Niño paseando tranquilo por en medio de dos árboles altos. |
 | Walk to school | Ir camiñando á escola | Ir caminando al colegio | Caminar en el sitio | `pal_walk_to_school` | composta | Niño caminando contento de camino hacia el colegio. |
 | Walk | Camiñar | Caminar | Caminar despacio en círculo | `pal_walk` | composta | Niño caminando con paso natural hacia delante. |
-| Walking is better than driving for short trips | Camiñar é mellor ca conducir para ir preto | Caminar es mejor que conducir para ir cerca | Caminar y sonreír | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Walking is better than driving for short trips | Camiñar é mellor ca conducir para ir preto | Caminar es mejor que conducir para ir cerca | Caminar y sonreír | `pal_xesto_walking_is_better_than_driving_for_short_trips` | nova | Dibuja el gesto de su acción TPR, «Caminar y sonreír», con lo que nombra la palabra. |
 | Walking stick | Caxato | Bastón | Caminar apoyándose en un bastón | `pal_walking_stick` | composta | Bastón de paseo acompañando al niño al caminar. |
 | Walnut | Noz | Nuez | Abrir una nuez imaginaria con las dos manos | `pal_walnut` | nova | Nuez entera con cáscara dura junto a otra mitad abierta mostrando el fruto. |
 | Warm as toast | Quente coma un pan | Calentito como el pan | Frotar la barriga del bebé | `pal_warm_as_toast` | nova | Tostada dorada calentita junto a un bebé arropado bien abrigado. |
@@ -4100,11 +4100,11 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Warm up | Quentarse | Calentarse | Frotarse las manos y el cuerpo para entrar en calor | `pal_warm_up` | nova | Niño moviéndose con energía y balanceando brazos para entrar en calor. |
 | Warm with breath | Quentar co alento | Calentar con el aliento | Soplar en las manos | `pal_warm_with_breath` | composta | Niño soplando vaho tibio directamente sobre las manos frías. |
 | Warm! | morno, quentiño | templado, calentito | Abrazarse el pecho, como quien está calentito. | `quente` | reutilizada | Taza humeante: algo calentito. |
-| Warm-hearted | De corazón quente | De buen corazón | Abrazarse a sí mismo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Warm-up exercise | Quecemento | Calentamiento | Mover los brazos en círculos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Warm-hearted | De corazón quente | De buen corazón | Abrazarse a sí mismo | `pal_xesto_warm_hearted` | nova | Dibuja el gesto de su acción TPR, «Abrazarse a sí mismo», con lo que nombra la palabra. |
+| Warm-up exercise | Quecemento | Calentamiento | Mover los brazos en círculos | `pal_xesto_warm_up_exercise` | nova | Dibuja el gesto de su acción TPR, «Mover los brazos en círculos», con lo que nombra la palabra. |
 | Warm... soft and warm | Morniño... suave e morno | Calentito... suave y calentito | Envolver los hombros en la toalla cálida. | `pal_warm_soft_and_warm` | composta | Toalla suave y bebida templada: calentito y suave. |
 | Warmer | Máis quente | Más caliente | Frotar las manos | `pal_warmer` | nova | Termómetro con la barra roja subiendo y flecha hacia arriba indicando más calor. |
-| Was the town always big? | A vila sempre foi grande? | ¿El pueblo siempre fue grande? | Abrir y cerrar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Was the town always big? | A vila sempre foi grande? | ¿El pueblo siempre fue grande? | Abrir y cerrar las manos | `pal_xesto_was_the_town_always_big` | nova | Dibuja el gesto de su acción TPR, «Abrir y cerrar las manos», con lo que nombra la palabra. |
 | Wash hair | Lavar o pelo | Lavar el pelo | Mojar el pelo con la mano | `pal_wash_hair` | nova | Niño lavándose el pelo con espuma blanca y agua. |
 | Wash hands | Lavar as mans | Lavar las manos | Frota palma contra palma escuchando la espuma. | `pal_02_wash_hands` | nova | Dúas mans xuntas con escuma e pompas de xabón para Wash hands. |
 | Wash muddy boots with me. | Lava as botas de barro comigo. | Lava las botas con barro conmigo. | — | `pal_wash` | reutilizada | Frase do STEAM do mes representada pola lámina de «wash» (pal_wash). |
@@ -4123,7 +4123,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Washing line | Tendal | Tendedero | Estirar una cuerda imaginaria | `pal_washing_line` | nova | Tendedero al aire libre entre dos postes con ropa tendida. |
 | Washing machine | Lavadora | Lavadora | Girar las manos como la lavadora | `pal_washing_machine` | banco | Lavadora con tambor redondo giratorio. |
 | Wasteful habit | Mal costume | Mala costumbre | Negar con la cabeza | `pal_wasteful_habit` | composta | Agua desperdiciándose y basura con aspa roja de mal hábito. |
-| Wasteful | Que malgasta | Que desperdicia | Dejar caer agua y parar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wasteful | Que malgasta | Que desperdicia | Dejar caer agua y parar | `pal_xesto_wasteful` | nova | Dibuja el gesto de su acción TPR, «Dejar caer agua y parar», con lo que nombra la palabra. |
 | Watch how far it can fly! | Mira que lonxe pode voar! | ¡Mira qué lejos puede volar! | — | `pal_far` | reutilizada | Frase do STEAM do mes representada pola lámina de «far» (pal_far). |
 | Watch it grow | Velo medrar | Verlo crecer | Subir la mano despacio | `pal_watch_it_grow` | nova | Planta en maceta creciendo poco a poco hasta florecer. |
 | Watch out, crocodile! | Coidado, crocodilo! | ¡Cuidado, cocodrilo! | Encoger las piernas de golpe y reír | `pal_watch_out_crocodile` | composta | Cocodrilo frente a niño sorprendido que encoge las piernas. |
@@ -4139,7 +4139,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Water break | Pausa para beber | Pausa para beber | Beber un sorbo | `pal_water_break` | composta | Pausa tras correr para hidratarse bebiendo agua de la botella. |
 | Water cup | Vaso de auga | Vaso de agua | Beber del propio vaso | `pal_water_cup` | nova | Vaso propio lleno de agua limpia junto al niño o a la niña para beber. |
 | Water cycle | Ciclo da auga | Ciclo del agua | Hacer un círculo con el dedo | `pal_water_cycle` | nova | Ciclo circular del agua entre el mar, las nubes y la lluvia. |
-| Water first, then soap | Primeiro auga, despois xabón | Primero agua, luego jabón | Hacer los dos gestos en orden | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Water first, then soap | Primeiro auga, despois xabón | Primero agua, luego jabón | Hacer los dos gestos en orden | `pal_xesto_water_first_then_soap` | nova | Dibuja el gesto de su acción TPR, «Hacer los dos gestos en orden», con lo que nombra la palabra. |
 | Water it | Regala | Regarla | Echar agua con la regadera | `pal_water_it` | composta | Regadera vertiendo agua sobre la planta de la maceta. |
 | Water on hands. | Auga nas mans. | Agua en las manos. | — | `auga` | reutilizada | Frase do STEAM do mes representada pola lámina de «water» (auga). |
 | Water on my toes | Auga nos dedos dos meus pés | Agua en mis deditos | Echar agua en los pies | `pal_water_on_my_toes` | nova | Pies descalzos chapoteando con los deditos en el agua. |
@@ -4159,7 +4159,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wave at your tiny face! | Saúda á túa cara! | ¡Saluda a tu cara pequeña! | — | `pal_wave` | reutilizada | Frase do STEAM do mes representada pola lámina de «wave» (pal_wave). |
 | Wave fingers | Mover os dedos | Mover los dedos | Mover los dedos como hierba | `pal_wave_fingers` | nova | Mano abierta moviendo los dedos suavemente de lado a lado. |
 | Wave goodbye | Acenar para despedirse | Decir adiós con la mano | Saludar desde la puerta | `pal_wave_goodbye` | composta | Niño levantando la mano abierta para despedirse diciendo adiós. |
-| Wave to families | Acenar ás familias | Saludar a las familias | Saludar al público | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wave to families | Acenar ás familias | Saludar a las familias | Saludar al público | `pal_xesto_wave_to_families` | nova | Dibuja el gesto de su acción TPR, «Saludar al público», con lo que nombra la palabra. |
 | Wave to the boat | Acenar ao barco | Saludar al barco | Saludar hacia el mar | `pal_wave_to_the_boat` | composta | Niño saludando con la mano al barco que navega. |
 | Wave your graduation cap | Axitar o birrete | Agitar el birrete | Agitar la mano en el aire | `pal_wave_your_graduation_cap` | composta | Niño sosteniendo en alto y agitando alegre el birrete en el aire. |
 | Wave | Acenar | Saludar con la mano | Mover la mano de un lado a otro para saludar | `pal_wave` | nova | Niño levantando y agitando su mano de un lado a otro para saludar. |
@@ -4169,21 +4169,21 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wavy-edged | De bordo ondulado | De borde ondulado | Dibujar ondas con el dedo | `pal_wavy_edged` | nova | Hoja de borde ondulado con sus ondas destacadas en amarillo. |
 | We are opening the folded paper. | Estamos abrindo o papel dobrado. | Estamos abriendo el papel doblado. | — | `pal_fold` | reutilizada | Frase do STEAM do mes representada pola lámina de «fold» (pal_fold). |
 | We are painting one paper side. | Estamos pintando un lado do papel. | Estamos pintando un lado del papel. | — | `pal_pal_paint` | reutilizada | Frase do STEAM do mes representada pola lámina de «paint» (pal_pal_paint). |
-| We can both be right | Podemos ter razón os dous | Podemos tener razón los dos | Darse la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| We can both be right | Podemos ter razón os dous | Podemos tener razón los dos | Darse la mano | `pal_xesto_we_can_both_be_right` | nova | Dibuja el gesto de su acción TPR, «Darse la mano», con lo que nombra la palabra. |
 | We cut a cross so it doesn't pop | Facemos unha cruz para que non estoupe | Hacemos una cruz para que no explote | Dibujar la cruz | `pal_we_cut_a_cross_so_it_doesn_t_pop` | composta | Castaña marcada con un corte en cruz para asarla sin que explote. |
-| We did it together | Fixémolo xuntos | Lo hicimos juntos | Juntar las manos y levantarlas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| We did it! | Conseguímolo! | ¡Lo conseguimos! | Levantar los brazos todos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| We found it! | Atopámolo! | ¡Lo encontramos! | Dar palmas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| We have grown so much in five years | Medramos moito en cinco anos | Hemos crecido mucho en cinco años | Estirarse hasta arriba | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| We listen because we care | Escoitamos porque nos importa | Escuchamos porque nos importa | Llevar la mano a la oreja y al pecho | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| We did it together | Fixémolo xuntos | Lo hicimos juntos | Juntar las manos y levantarlas | `pal_xesto_we_did_it_together` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos y levantarlas», con lo que nombra la palabra. |
+| We did it! | Conseguímolo! | ¡Lo conseguimos! | Levantar los brazos todos | `pal_xesto_we_did_it` | nova | Dibuja el gesto de su acción TPR, «Levantar los brazos todos», con lo que nombra la palabra. |
+| We found it! | Atopámolo! | ¡Lo encontramos! | Dar palmas | `pal_xesto_we_found_it` | nova | Dibuja el gesto de su acción TPR, «Dar palmas», con lo que nombra la palabra. |
+| We have grown so much in five years | Medramos moito en cinco anos | Hemos crecido mucho en cinco años | Estirarse hasta arriba | `pal_xesto_we_have_grown_so_much_in_five_years` | nova | Dibuja el gesto de su acción TPR, «Estirarse hasta arriba», con lo que nombra la palabra. |
+| We listen because we care | Escoitamos porque nos importa | Escuchamos porque nos importa | Llevar la mano a la oreja y al pecho | `pal_xesto_we_listen_because_we_care` | nova | Dibuja el gesto de su acción TPR, «Llevar la mano a la oreja y al pecho», con lo que nombra la palabra. |
 | We make a long row. | Facemos unha fila longa. | Hacemos una fila larga. | — | `pal_long` | reutilizada | Frase do STEAM do mes representada pola lámina de «long» (pal_long). |
 | We share because we care | Compartimos porque nos importa | Compartimos porque nos importa | Repartir y sonreír | `pal_we_share_because_we_care` | composta | Dos amigos repartiéndose por igual sus manzanas con cariño. |
 | We smell with our nose and taste with our tongue | Cheiramos co nariz e saboreamos coa lingua | Olemos con la nariz y saboreamos con la lengua | Señalar nariz y lengua | `pal_we_smell_with_our_nose_and_taste_with_our_tongue` | nova | Escena doble: oler una flor con la nariz y saborear una fresa con la lengua. |
-| We solved it together! | Resolvémolo xuntos! | ¡Lo resolvimos juntos! | Chocar las manos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| We solved it together! | Resolvémolo xuntos! | ¡Lo resolvimos juntos! | Chocar las manos | `pal_xesto_we_solved_it_together` | nova | Dibuja el gesto de su acción TPR, «Chocar las manos», con lo que nombra la palabra. |
 | We sometimes stir cold juice. | Ás veces remexemos o zume. | A veces removemos el zumo. | — | `pal_stir` | reutilizada | Frase do STEAM do mes representada pola lámina de «stir» (pal_stir). |
 | We spun the circle very fast! | Xiramos o círculo moi rápido! | ¡Giramos el círculo muy rápido! | — | `pal_circle` | reutilizada | Frase do STEAM do mes representada pola lámina de «circle» (pal_circle). |
 | We understand the message because it glows. | Entendemos a mensaxe porque brilla. | Entendemos el mensaje porque brilla. | — | `pal_understand` | reutilizada | Frase do STEAM do mes representada pola lámina de «understand» (pal_understand). |
-| We walk on the path so the plants can grow | Camiñamos polo camiño para que medren as plantas | Caminamos por el camino para que crezcan las plantas | Caminar por la línea | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| We walk on the path so the plants can grow | Camiñamos polo camiño para que medren as plantas | Caminamos por el camino para que crezcan las plantas | Caminar por la línea | `pal_xesto_we_walk_on_the_path_so_the_plants_can_grow` | nova | Dibuja el gesto de su acción TPR, «Caminar por la línea», con lo que nombra la palabra. |
 | We walk together. | Camiñamos xuntos. | Caminamos juntos. | — | `pal_walk` | reutilizada | Frase do STEAM do mes representada pola lámina de «walk» (pal_walk). |
 | We watch and answer every question. | Miramos e contestamos cada pregunta. | Miramos y contestamos cada pregunta. | — | `pal_watch` | reutilizada | Frase do STEAM do mes representada pola lámina de «watch» (pal_watch). |
 | We're going to see the sun. | Imos mirar o sol. | Vamos a mirar el sol. | — | `pal_sun` | reutilizada | A mesma frase que «we are going to check sun», corrixida en inglés (O-20261126-5). |
@@ -4199,14 +4199,14 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Weigh up | Pesar e comparar | Pesar y comparar | Sostener dos cosas y comparar | `pal_weigh_up` | nova | Niño sopesando una manzana pesada y una pluma ligera con las manos. |
 | Weigh | Pesar | Pesar | Levantar dos objetos y comparar | `pal_weigh` | composta | Balanza comparando el peso de una manzana y una pluma ligera. |
 | Weight | Peso | Peso | Bajar una mano pesada | `pal_weight` | nova | Pesa maciza de hierro sobre la mesa con flecha descendente de peso. |
-| Weightless | Sen peso | Ingrávido | Moverse flotando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Welcome back | De volta | De vuelta | Abrir los brazos contentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Weightless | Sen peso | Ingrávido | Moverse flotando | `pal_xesto_weightless` | nova | Dibuja el gesto de su acción TPR, «Moverse flotando», con lo que nombra la palabra. |
+| Welcome back | De volta | De vuelta | Abrir los brazos contentos | `pal_xesto_welcome_back` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos contentos», con lo que nombra la palabra. |
 | Welcome! | Benvido! | ¡Bienvenido! | Abrir los brazos al recibirlo | `pal_welcome` | composta | Puerta abierta recibiendo con los brazos extendidos en bienvenida. |
-| Welcoming | Acolledor | Acogedor | Abrir los brazos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Well done, explorer! | Moi ben, explorador! | ¡Muy bien, explorador! | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Welcoming | Acolledor | Acogedor | Abrir los brazos | `pal_xesto_welcoming` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos», con lo que nombra la palabra. |
+| Well done, explorer! | Moi ben, explorador! | ¡Muy bien, explorador! | Levantar el pulgar | `pal_xesto_well_done_explorer` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
 | Well-cared-for | Ben coidado | Bien cuidado | Acariciar una planta | `pal_well_cared_for` | composta | Planta cuidada con mimo acariciada suavemente por un niño. |
-| Well-rehearsed | Ben ensaiado | Bien ensayado | Repetir un gesto perfecto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Well-rested | Descansado | Descansado | Estirarse después de descansar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Well-rehearsed | Ben ensaiado | Bien ensayado | Repetir un gesto perfecto | `pal_xesto_well_rehearsed` | nova | Dibuja el gesto de su acción TPR, «Repetir un gesto perfecto», con lo que nombra la palabra. |
+| Well-rested | Descansado | Descansado | Estirarse después de descansar | `pal_xesto_well_rested` | nova | Dibuja el gesto de su acción TPR, «Estirarse después de descansar», con lo que nombra la palabra. |
 | Wellies | Botas de auga | Botas de agua | Poner las botitas al bebé | `botas` | reutilizada | Par de botas de agua amarillas del set propio. |
 | Wellington boots | Botas de goma | Botas de goma | Ponerse las botas de goma | `botas` | reutilizada | Botas de agua altas para la lluvia del set propio. |
 | Wet sponge | Esponxa mollada | Esponja mojada | Escurrir la esponja | `pal_wet_sponge` | nova | Esponja amarilla porosa goteando agua sobre un charco azul. |
@@ -4214,107 +4214,107 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wet | mollado | mojado | — | `pal_wet` | composta | Gotas grandes de agua cubriendo la escena: mojado. |
 | Wet, dry, wet | Mollado, seco, mollado | Mojado, seco, mojado | Alterna tocar esponja mojada, toalla seca y esponja. | `pal_02_wet_dry_wet` | nova | Serie auga, esponxa seca e auga para Wet, dry, wet. |
 | Whale | Balea | Ballena | Señala o coge lo que nombras: pingüino. | `pal_whale` | banco | Ballena azul soltando chorro de agua. |
-| What a colour! | Que cor! | ¡Qué color! | Enseñar la fruta a la luz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What animal are you? | Que animal es? | ¿Qué animal eres? | Señalar el disfraz de un amigo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What bird is that? | Que paxaro é ese? | ¿Qué pájaro es ese? | Señalar el cielo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What can we do? | Que podemos facer? | ¿Qué podemos hacer? | Abrir las manos preguntando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What can you see from here? | Que ves dende aquí? | ¿Qué ves desde aquí? | Mirar alrededor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What colour is broccoli? | De que cor é o brócoli? | ¿De qué color es el brócoli? | Señalar algo verde | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What colour is it? | De que cor é? | ¿De qué color es? | Encoger los hombros y señalar un objeto | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What comes next? | Que vén despois? | ¿Qué viene después? | Señalar y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What day is it today? | Que día é hoxe? | ¿Qué día es hoy? | Señalar el calendario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What did you dream about? | Que soñaches? | ¿Qué soñaste? | Tocar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What do you do to feel calm? | Que fas para estar tranquilo? | ¿Qué haces para estar tranquilo? | Respirar hondo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What do you think will happen? | Que cres que pasará? | ¿Qué crees que pasará? | Tocar la cabeza | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What do you want to be? | Que queres ser? | ¿Qué quieres ser? | Señalar varios oficios | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| What a colour! | Que cor! | ¡Qué color! | Enseñar la fruta a la luz | `pal_xesto_what_a_colour` | nova | Dibuja el gesto de su acción TPR, «Enseñar la fruta a la luz», con lo que nombra la palabra. |
+| What animal are you? | Que animal es? | ¿Qué animal eres? | Señalar el disfraz de un amigo | `pal_xesto_what_animal_are_you` | nova | Dibuja el gesto de su acción TPR, «Señalar el disfraz de un amigo», con lo que nombra la palabra. |
+| What bird is that? | Que paxaro é ese? | ¿Qué pájaro es ese? | Señalar el cielo | `pal_xesto_what_bird_is_that` | nova | Dibuja el gesto de su acción TPR, «Señalar el cielo», con lo que nombra la palabra. |
+| What can we do? | Que podemos facer? | ¿Qué podemos hacer? | Abrir las manos preguntando | `pal_xesto_what_can_we_do` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos preguntando», con lo que nombra la palabra. |
+| What can you see from here? | Que ves dende aquí? | ¿Qué ves desde aquí? | Mirar alrededor | `pal_xesto_what_can_you_see_from_here` | nova | Dibuja el gesto de su acción TPR, «Mirar alrededor», con lo que nombra la palabra. |
+| What colour is broccoli? | De que cor é o brócoli? | ¿De qué color es el brócoli? | Señalar algo verde | `pal_xesto_what_colour_is_broccoli` | nova | Dibuja el gesto de su acción TPR, «Señalar algo verde», con lo que nombra la palabra. |
+| What colour is it? | De que cor é? | ¿De qué color es? | Encoger los hombros y señalar un objeto | `pal_xesto_what_colour_is_it` | nova | Dibuja el gesto de su acción TPR, «Encoger los hombros y señalar un objeto», con lo que nombra la palabra. |
+| What comes next? | Que vén despois? | ¿Qué viene después? | Señalar y esperar | `pal_xesto_what_comes_next` | nova | Dibuja el gesto de su acción TPR, «Señalar y esperar», con lo que nombra la palabra. |
+| What day is it today? | Que día é hoxe? | ¿Qué día es hoy? | Señalar el calendario | `pal_xesto_what_day_is_it_today` | nova | Dibuja el gesto de su acción TPR, «Señalar el calendario», con lo que nombra la palabra. |
+| What did you dream about? | Que soñaches? | ¿Qué soñaste? | Tocar la cabeza | `pal_xesto_what_did_you_dream_about` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza», con lo que nombra la palabra. |
+| What do you do to feel calm? | Que fas para estar tranquilo? | ¿Qué haces para estar tranquilo? | Respirar hondo | `pal_xesto_what_do_you_do_to_feel_calm` | nova | Dibuja el gesto de su acción TPR, «Respirar hondo», con lo que nombra la palabra. |
+| What do you think will happen? | Que cres que pasará? | ¿Qué crees que pasará? | Tocar la cabeza | `pal_xesto_what_do_you_think_will_happen` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza», con lo que nombra la palabra. |
+| What do you want to be? | Que queres ser? | ¿Qué quieres ser? | Señalar varios oficios | `pal_xesto_what_do_you_want_to_be` | nova | Dibuja el gesto de su acción TPR, «Señalar varios oficios», con lo que nombra la palabra. |
 | What does cat do? | Que fai o gato? | ¿Qué hace el gato? | — | `pal_cat` | reutilizada | Frase do STEAM do mes representada pola lámina de «cat» (pal_cat). |
-| What does the cow say? | Que di a vaca? | ¿Qué dice la vaca? | Enseñar la vaca y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What grows on the ropes? | Que medra nas cordas? | ¿Qué crece en las cuerdas? | Señalar abajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What happened next? | Que pasou despois? | ¿Qué pasó después? | Señalar adelante | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What if the wolf was kind? | E se o lobo fose bo? | ¿Y si el lobo fuera bueno? | Tocar la cabeza pensando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What is it? | Que é? | ¿Qué es? | Enseñar un objeto y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What lives in the seagrass? | Que vive na pradería mariña? | ¿Qué vive en la pradera marina? | Mirar abajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What lives on the seabed? | Que vive no fondo do mar? | ¿Qué vive en el fondo del mar? | Mirar abajo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What shape is this? | Que forma é? | ¿Qué forma es? | Enseñar una forma y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What will happen if it gets warm? | Que pasará se vai calor? | ¿Qué pasará si hace calor? | Encoger los hombros | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What's in the bag? | Que hai na bolsa? | ¿Qué hay en la bolsa? | Meter la mano y adivinar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What's in the basket? | Que hai na cesta? | ¿Qué hay en la cesta? | Asomarse dentro de la cesta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What's inside? | Que hai dentro? | ¿Qué hay dentro? | Agitar la caja y escuchar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| What's your name? | Como te chamas? | ¿Cómo te llamas? | Poner la mano en el pecho y luego señalar a otra persona | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Whee! | Uiii! | ¡Uiii! | Levantar al bebé y bajarlo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| What does the cow say? | Que di a vaca? | ¿Qué dice la vaca? | Enseñar la vaca y esperar | `pal_xesto_what_does_the_cow_say` | nova | Dibuja el gesto de su acción TPR, «Enseñar la vaca y esperar», con lo que nombra la palabra. |
+| What grows on the ropes? | Que medra nas cordas? | ¿Qué crece en las cuerdas? | Señalar abajo | `pal_xesto_what_grows_on_the_ropes` | nova | Dibuja el gesto de su acción TPR, «Señalar abajo», con lo que nombra la palabra. |
+| What happened next? | Que pasou despois? | ¿Qué pasó después? | Señalar adelante | `pal_xesto_what_happened_next` | nova | Dibuja el gesto de su acción TPR, «Señalar adelante», con lo que nombra la palabra. |
+| What if the wolf was kind? | E se o lobo fose bo? | ¿Y si el lobo fuera bueno? | Tocar la cabeza pensando | `pal_xesto_what_if_the_wolf_was_kind` | nova | Dibuja el gesto de su acción TPR, «Tocar la cabeza pensando», con lo que nombra la palabra. |
+| What is it? | Que é? | ¿Qué es? | Enseñar un objeto y esperar | `pal_xesto_what_is_it` | nova | Dibuja el gesto de su acción TPR, «Enseñar un objeto y esperar», con lo que nombra la palabra. |
+| What lives in the seagrass? | Que vive na pradería mariña? | ¿Qué vive en la pradera marina? | Mirar abajo | `pal_xesto_what_lives_in_the_seagrass` | nova | Dibuja el gesto de su acción TPR, «Mirar abajo», con lo que nombra la palabra. |
+| What lives on the seabed? | Que vive no fondo do mar? | ¿Qué vive en el fondo del mar? | Mirar abajo | `pal_xesto_what_lives_on_the_seabed` | nova | Dibuja el gesto de su acción TPR, «Mirar abajo», con lo que nombra la palabra. |
+| What shape is this? | Que forma é? | ¿Qué forma es? | Enseñar una forma y esperar | `pal_xesto_what_shape_is_this` | nova | Dibuja el gesto de su acción TPR, «Enseñar una forma y esperar», con lo que nombra la palabra. |
+| What will happen if it gets warm? | Que pasará se vai calor? | ¿Qué pasará si hace calor? | Encoger los hombros | `pal_xesto_what_will_happen_if_it_gets_warm` | nova | Dibuja el gesto de su acción TPR, «Encoger los hombros», con lo que nombra la palabra. |
+| What's in the bag? | Que hai na bolsa? | ¿Qué hay en la bolsa? | Meter la mano y adivinar | `pal_xesto_what_s_in_the_bag` | nova | Dibuja el gesto de su acción TPR, «Meter la mano y adivinar», con lo que nombra la palabra. |
+| What's in the basket? | Que hai na cesta? | ¿Qué hay en la cesta? | Asomarse dentro de la cesta | `pal_xesto_what_s_in_the_basket` | nova | Dibuja el gesto de su acción TPR, «Asomarse dentro de la cesta», con lo que nombra la palabra. |
+| What's inside? | Que hai dentro? | ¿Qué hay dentro? | Agitar la caja y escuchar | `pal_xesto_what_s_inside` | nova | Dibuja el gesto de su acción TPR, «Agitar la caja y escuchar», con lo que nombra la palabra. |
+| What's your name? | Como te chamas? | ¿Cómo te llamas? | Poner la mano en el pecho y luego señalar a otra persona | `pal_xesto_what_s_your_name` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en el pecho y luego señalar a otra persona», con lo que nombra la palabra. |
+| Whee! | Uiii! | ¡Uiii! | Levantar al bebé y bajarlo | `pal_xesto_whee` | nova | Dibuja el gesto de su acción TPR, «Levantar al bebé y bajarlo», con lo que nombra la palabra. |
 | Wheel | Roda | Rueda | Dibujar una rueda grande en el aire | `pal_wheel` | banco | Rueda redonda con radios. |
 | Wheelbarrow | Carretilla | Carretilla | Empujar la carretilla con hojas | `pal_wheelbarrow` | composta | Carretilla llena de hojas empujada hacia delante por el jardín. |
 | Wheels | Rodas | Ruedas | Girar las ruedas de un coche de juguete | `pal_wheels` | composta | Dos ruedas girando a la vez en círculos. |
-| When I feel angry, I breathe slowly | Cando me enfado, respiro amodo | Cuando me enfado, respiro despacio | Apretar los puños y respirar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| When I feel angry, I breathe slowly | Cando me enfado, respiro amodo | Cuando me enfado, respiro despacio | Apretar los puños y respirar | `pal_xesto_when_i_feel_angry_i_breathe_slowly` | nova | Dibuja el gesto de su acción TPR, «Apretar los puños y respirar», con lo que nombra la palabra. |
 | When I look after my plant, it grows | Cando coido a miña planta, medra | Cuando cuido mi planta, crece | Regar y subir la mano | `pal_when_i_look_after_my_plant_it_grows` | composta | Brote pequeño regado creciendo con una flecha hasta ser un girasol alto. |
-| When I say freeze, don't move | Cando diga «freeze», non te movas | Cuando diga «freeze», no te muevas | Pararse como estatua | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| When I say freeze, don't move | Cando diga «freeze», non te movas | Cuando diga «freeze», no te muevas | Pararse como estatua | `pal_xesto_when_i_say_freeze_don_t_move` | nova | Dibuja el gesto de su acción TPR, «Pararse como estatua», con lo que nombra la palabra. |
 | When I was a baby, I couldn't walk | Cando era bebé, non sabía camiñar | Cuando era bebé, no sabía caminar | Gatear y luego caminar | `pal_when_i_was_a_baby_i_couldn_t_walk` | nova | Bebé gateando antes de aprender y niño ya caminando erguido. |
-| When I was two, I couldn't write my name, but now I can | Cando tiña dous anos non sabía escribir o nome, pero agora si | Cuando tenía dos años no sabía escribir mi nombre, pero ahora sí | Escribir en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| When the bell rings, we line up | Cando soa o timbre, poñémonos en fila | Cuando suena el timbre, nos ponemos en fila | Ponerse en fila | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| When the conductor stops, we stop | Cando o director para, nós paramos | Cuando el director para, nosotros paramos | Parar con la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| When I was two, I couldn't write my name, but now I can | Cando tiña dous anos non sabía escribir o nome, pero agora si | Cuando tenía dos años no sabía escribir mi nombre, pero ahora sí | Escribir en el aire | `pal_xesto_when_i_was_two_i_couldn_t_write_my_name_but_now_i_can` | nova | Dibuja el gesto de su acción TPR, «Escribir en el aire», con lo que nombra la palabra. |
+| When the bell rings, we line up | Cando soa o timbre, poñémonos en fila | Cuando suena el timbre, nos ponemos en fila | Ponerse en fila | `pal_xesto_when_the_bell_rings_we_line_up` | nova | Dibuja el gesto de su acción TPR, «Ponerse en fila», con lo que nombra la palabra. |
+| When the conductor stops, we stop | Cando o director para, nós paramos | Cuando el director para, nosotros paramos | Parar con la mano | `pal_xesto_when_the_conductor_stops_we_stop` | nova | Dibuja el gesto de su acción TPR, «Parar con la mano», con lo que nombra la palabra. |
 | When the drum stops, freeze | Cando pare o tambor, conxélate | Cuando pare el tambor, congélate | Bailar y parar con el silencio | `pal_when_the_drum_stops_freeze` | composta | Tambor detenido con señal roja y niño quieto como estatua. |
 | When the music stops, hide | Cando pare a música, escóndete | Cuando pare la música, escóndete | Bailar y esconderse | `pal_when_the_music_stops_hide` | nova | Música parada (notas tachadas) y niño escondiéndose detrás de la cortina. |
 | When the sun shines through the rain, we see a rainbow | Cando o sol brilla na choiva, vemos o arco da vella | Cuando el sol brilla en la lluvia, vemos el arcoíris | Dibujar un arco | `pal_when_the_sun_shines_through_the_rain_we_see_a_ra` | nova | Sol brillando a través de la lluvia formando un gran arcoíris en el cielo. |
-| When the timer rings, we swap | Cando soe o temporizador, cambiamos | Cuando suene el temporizador, cambiamos | Cambiar a la señal | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where are we on the map? | Onde estamos no mapa? | ¿Dónde estamos en el mapa? | Señalar el mapa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where are you going? | Onde vas? | ¿Adónde vas? | Abrir las manos y encoger los hombros | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where are your toes? | Onde están os dedos dos teus pés? | ¿Dónde están tus deditos? | Buscar los pies en el agua | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where did he go? | Onde foi? | ¿Adónde fue? | Esconder el títere | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where did I go? | Onde estou? | ¿Dónde estoy? | Esconderse detrás de una almohada | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where does it go? | Onde vai? | ¿Dónde va? | Coger un juguete y mirar alrededor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where does rain come from? | De onde vén a choiva? | ¿De dónde viene la lluvia? | Señalar las nubes | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where does the river go? | Onde vai o río? | ¿Adónde va el río? | Seguir con el dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| When the timer rings, we swap | Cando soe o temporizador, cambiamos | Cuando suene el temporizador, cambiamos | Cambiar a la señal | `pal_xesto_when_the_timer_rings_we_swap` | nova | Dibuja el gesto de su acción TPR, «Cambiar a la señal», con lo que nombra la palabra. |
+| Where are we on the map? | Onde estamos no mapa? | ¿Dónde estamos en el mapa? | Señalar el mapa | `pal_xesto_where_are_we_on_the_map` | nova | Dibuja el gesto de su acción TPR, «Señalar el mapa», con lo que nombra la palabra. |
+| Where are you going? | Onde vas? | ¿Adónde vas? | Abrir las manos y encoger los hombros | `pal_xesto_where_are_you_going` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos y encoger los hombros», con lo que nombra la palabra. |
+| Where are your toes? | Onde están os dedos dos teus pés? | ¿Dónde están tus deditos? | Buscar los pies en el agua | `pal_xesto_where_are_your_toes` | nova | Dibuja el gesto de su acción TPR, «Buscar los pies en el agua», con lo que nombra la palabra. |
+| Where did he go? | Onde foi? | ¿Adónde fue? | Esconder el títere | `pal_xesto_where_did_he_go` | nova | Dibuja el gesto de su acción TPR, «Esconder el títere», con lo que nombra la palabra. |
+| Where did I go? | Onde estou? | ¿Dónde estoy? | Esconderse detrás de una almohada | `pal_xesto_where_did_i_go` | nova | Dibuja el gesto de su acción TPR, «Esconderse detrás de una almohada», con lo que nombra la palabra. |
+| Where does it go? | Onde vai? | ¿Dónde va? | Coger un juguete y mirar alrededor | `pal_xesto_where_does_it_go` | nova | Dibuja el gesto de su acción TPR, «Coger un juguete y mirar alrededor», con lo que nombra la palabra. |
+| Where does rain come from? | De onde vén a choiva? | ¿De dónde viene la lluvia? | Señalar las nubes | `pal_xesto_where_does_rain_come_from` | nova | Dibuja el gesto de su acción TPR, «Señalar las nubes», con lo que nombra la palabra. |
+| Where does the river go? | Onde vai o río? | ¿Adónde va el río? | Seguir con el dedo | `pal_xesto_where_does_the_river_go` | nova | Dibuja el gesto de su acción TPR, «Seguir con el dedo», con lo que nombra la palabra. |
 | Where does your heart beat? | Onde latexa o teu corazón? | ¿Dónde late tu corazón? | — | `pal_heart` | reutilizada | Frase do STEAM do mes representada pola lámina de «heart» (pal_heart). |
 | Where is light? | Onde está a luz? | ¿Dónde está la luz? | — | `pal_light` | reutilizada | Frase do STEAM do mes representada pola lámina de «light» (pal_light). |
-| Where is the squirrel? | Onde está o esquío? | ¿Dónde está la ardilla? | Mirar alrededor con las manos sobre las cejas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Where is the squirrel? | Onde está o esquío? | ¿Dónde está la ardilla? | Mirar alrededor con las manos sobre las cejas | `pal_xesto_where_is_the_squirrel` | nova | Dibuja el gesto de su acción TPR, «Mirar alrededor con las manos sobre las cejas», con lo que nombra la palabra. |
 | Where is the water jug? | Onde está a xerra? | ¿Dónde está la jarra? | — | `auga` | reutilizada | Frase do STEAM do mes representada pola lámina de «water» (auga). |
 | Where is wet towel? | Onde está a toalla? | ¿Dónde está la toalla? | — | `pal_wet` | reutilizada | Frase do STEAM do mes representada pola lámina de «wet» (pal_wet). |
-| Where will you go this summer? | Onde irás este verán? | ¿Adónde irás este verano? | Señalar el mapa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where's teddy? | Onde está o osiño? | ¿Dónde está el osito? | Buscar el osito debajo de la manta | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where's the birdie? | Onde está o paxariño? | ¿Dónde está el pajarito? | Buscar el pájaro con la mano en la frente | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where's the monkey? | Onde está o mono? | ¿Dónde está el mono? | Mirar arriba y abajo buscando un mono | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where's the smile? | Onde está o sorriso? | ¿Dónde está la sonrisa? | Tapar y destapar la boca sonriendo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Where will you go this summer? | Onde irás este verán? | ¿Adónde irás este verano? | Señalar el mapa | `pal_xesto_where_will_you_go_this_summer` | nova | Dibuja el gesto de su acción TPR, «Señalar el mapa», con lo que nombra la palabra. |
+| Where's teddy? | Onde está o osiño? | ¿Dónde está el osito? | Buscar el osito debajo de la manta | `pal_xesto_where_s_teddy` | nova | Dibuja el gesto de su acción TPR, «Buscar el osito debajo de la manta», con lo que nombra la palabra. |
+| Where's the birdie? | Onde está o paxariño? | ¿Dónde está el pajarito? | Buscar el pájaro con la mano en la frente | `pal_xesto_where_s_the_birdie` | nova | Dibuja el gesto de su acción TPR, «Buscar el pájaro con la mano en la frente», con lo que nombra la palabra. |
+| Where's the monkey? | Onde está o mono? | ¿Dónde está el mono? | Mirar arriba y abajo buscando un mono | `pal_xesto_where_s_the_monkey` | nova | Dibuja el gesto de su acción TPR, «Mirar arriba y abajo buscando un mono», con lo que nombra la palabra. |
+| Where's the smile? | Onde está o sorriso? | ¿Dónde está la sonrisa? | Tapar y destapar la boca sonriendo | `pal_xesto_where_s_the_smile` | nova | Dibuja el gesto de su acción TPR, «Tapar y destapar la boca sonriendo», con lo que nombra la palabra. |
 | Where's the sun? | Onde está o sol? | ¿Dónde está el sol? | Buscar con la mano en la frente | `pal_wheres_the_sun` | composta | Sol escondiéndose detrás de una gran nube blanca. |
-| Where's your hand? | Onde está a túa man? | ¿Dónde está tu mano? | Sacar la mano por la manga | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Where's your nose? | Onde está o teu nariz? | ¿Dónde está tu nariz? | Buscar la nariz con el dedo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which boat is faster? | Que barco é máis rápido? | ¿Qué barco es más rápido? | Soplar y comparar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which bus goes to the beach? | Que autobús vai á praia? | ¿Qué autobús va a la playa? | Señalar el horario | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which is the biggest? | Cal é o máis grande? | ¿Cuál es el más grande? | Comparar tres cosas | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which light is the brightest? | Cal é a luz máis brillante? | ¿Cuál es la luz más brillante? | Señalar y comparar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which one is blue? | Cal é o azul? | ¿Cuál es el azul? | Enseñar dos objetos y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which one is heavier? | Cal pesa máis? | ¿Cuál pesa más? | Levantar uno en cada mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which piece goes here? | Que peza vai aquí? | ¿Qué pieza va aquí? | Señalar el hueco | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which sense do we use? | Que sentido usamos? | ¿Qué sentido usamos? | Señalar un sentido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Which side goes down? | Que lado baixa? | ¿Qué lado baja? | Señalar un lado | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Where's your hand? | Onde está a túa man? | ¿Dónde está tu mano? | Sacar la mano por la manga | `pal_xesto_where_s_your_hand` | nova | Dibuja el gesto de su acción TPR, «Sacar la mano por la manga», con lo que nombra la palabra. |
+| Where's your nose? | Onde está o teu nariz? | ¿Dónde está tu nariz? | Buscar la nariz con el dedo | `pal_xesto_where_s_your_nose` | nova | Dibuja el gesto de su acción TPR, «Buscar la nariz con el dedo», con lo que nombra la palabra. |
+| Which boat is faster? | Que barco é máis rápido? | ¿Qué barco es más rápido? | Soplar y comparar | `pal_xesto_which_boat_is_faster` | nova | Dibuja el gesto de su acción TPR, «Soplar y comparar», con lo que nombra la palabra. |
+| Which bus goes to the beach? | Que autobús vai á praia? | ¿Qué autobús va a la playa? | Señalar el horario | `pal_xesto_which_bus_goes_to_the_beach` | nova | Dibuja el gesto de su acción TPR, «Señalar el horario», con lo que nombra la palabra. |
+| Which is the biggest? | Cal é o máis grande? | ¿Cuál es el más grande? | Comparar tres cosas | `pal_xesto_which_is_the_biggest` | nova | Dibuja el gesto de su acción TPR, «Comparar tres cosas», con lo que nombra la palabra. |
+| Which light is the brightest? | Cal é a luz máis brillante? | ¿Cuál es la luz más brillante? | Señalar y comparar | `pal_xesto_which_light_is_the_brightest` | nova | Dibuja el gesto de su acción TPR, «Señalar y comparar», con lo que nombra la palabra. |
+| Which one is blue? | Cal é o azul? | ¿Cuál es el azul? | Enseñar dos objetos y esperar | `pal_xesto_which_one_is_blue` | nova | Dibuja el gesto de su acción TPR, «Enseñar dos objetos y esperar», con lo que nombra la palabra. |
+| Which one is heavier? | Cal pesa máis? | ¿Cuál pesa más? | Levantar uno en cada mano | `pal_xesto_which_one_is_heavier` | nova | Dibuja el gesto de su acción TPR, «Levantar uno en cada mano», con lo que nombra la palabra. |
+| Which piece goes here? | Que peza vai aquí? | ¿Qué pieza va aquí? | Señalar el hueco | `pal_xesto_which_piece_goes_here` | nova | Dibuja el gesto de su acción TPR, «Señalar el hueco», con lo que nombra la palabra. |
+| Which sense do we use? | Que sentido usamos? | ¿Qué sentido usamos? | Señalar un sentido | `pal_xesto_which_sense_do_we_use` | nova | Dibuja el gesto de su acción TPR, «Señalar un sentido», con lo que nombra la palabra. |
+| Which side goes down? | Que lado baixa? | ¿Qué lado baja? | Señalar un lado | `pal_xesto_which_side_goes_down` | nova | Dibuja el gesto de su acción TPR, «Señalar un lado», con lo que nombra la palabra. |
 | Whirl | Xirar | Dar vueltas | Girar despacio con el bebé en brazos | `pal_whirl` | nova | Dar vueltas despacio sosteniendo al bebé con arco circular de giro. |
 | Whirling | Que xira | Que gira | Girar un dedo en el aire | `pal_whirling` | nova | Dedo dibujando círculos rápidos girando en el aire. |
 | Whiskers | Bigotes | Bigotes | Dibujar bigotes en la cara con el dedo | `pal_whiskers` | banco | Bigotes largos en el hocico del gato. |
 | Whisper game | Xogo do segredo | Juego del secreto | Decir algo al oído | `pal_whisper_game` | nova | Niño ahuecando la mano para susurrar un secreto al oído de un amigo. |
-| Whisper to me | Dimo baixiño | Dímelo bajito | Acercar la oreja | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Whisper to me | Dimo baixiño | Dímelo bajito | Acercar la oreja | `pal_xesto_whisper_to_me` | nova | Dibuja el gesto de su acción TPR, «Acercar la oreja», con lo que nombra la palabra. |
 | Whisper | Musitar | Susurrar | Acercarse a la oreja de quien está al lado y hablar muy bajito, con la boca a la vista | `pal_whisper` | nova | Niño acercándose muy cerca a la oreja de su compañero para hablar bajito: susurrar. |
-| Whispery | Bisbado | Susurrante | Hablar con la voz muy bajita | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Whispery | Bisbado | Susurrante | Hablar con la voz muy bajita | `pal_xesto_whispery` | nova | Dibuja el gesto de su acción TPR, «Hablar con la voz muy bajita», con lo que nombra la palabra. |
 | Whistle a tune | Asubiar unha melodía | Silbar una melodía | Silbar bajito | `pal_whistle_a_tune` | composta | Niño silbando alegremente una melodía con notas en el aire. |
-| Whistle sound | Asubío de golfiño | Silbido de delfín | Silbar agudo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Whistle sound | Asubío de golfiño | Silbido de delfín | Silbar agudo | `pal_xesto_whistle_sound` | nova | Dibuja el gesto de su acción TPR, «Silbar agudo», con lo que nombra la palabra. |
 | Whistle | Asubiar | Silbar | Poner los labios en forma de «o» y soplar suave | `pal_whistle` | nova | Labios en círculo silbando una melodía alegre de notas musicales. |
 | White sail | Vela branca | Vela blanca | Abrir los brazos como una vela | `pal_white_sail` | nova | Vela triangular blanca bien desplegada sobre el barco en el agua. |
 | White | Branco, branca | Blanco, blanca | Señalar algo blanco en el aula | `pal_white` | nova | Mancha/círculo blanco con contorno nítido. |
-| Who agrees? | Quen está de acordo? | ¿Quién está de acuerdo? | Levantar la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Who am I? | Quen son eu? | ¿Quién soy yo? | Señalarse a uno mismo con cara de misterio | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Who are you today? | Quen es hoxe? | ¿Quién eres hoy? | Señalar el disfraz | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Who agrees? | Quen está de acordo? | ¿Quién está de acuerdo? | Levantar la mano | `pal_xesto_who_agrees` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano», con lo que nombra la palabra. |
+| Who am I? | Quen son eu? | ¿Quién soy yo? | Señalarse a uno mismo con cara de misterio | `pal_xesto_who_am_i` | nova | Dibuja el gesto de su acción TPR, «Señalarse a uno mismo con cara de misterio», con lo que nombra la palabra. |
+| Who are you today? | Quen es hoxe? | ¿Quién eres hoy? | Señalar el disfraz | `pal_xesto_who_are_you_today` | nova | Dibuja el gesto de su acción TPR, «Señalar el disfraz», con lo que nombra la palabra. |
 | Who can drink water now? | Quen bebe auga agora? | ¿Quién bebe agua ahora? | — | `pal_drink` | reutilizada | Frase do STEAM do mes representada pola lámina de «drink» (pal_drink). |
-| Who lives here? | Quen vive aquí? | ¿Quién vive aquí? | Mirar alrededor sorprendido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Who lives here? | Quen vive aquí? | ¿Quién vive aquí? | Mirar alrededor sorprendido | `pal_xesto_who_lives_here` | nova | Dibuja el gesto de su acción TPR, «Mirar alrededor sorprendido», con lo que nombra la palabra. |
 | Who runs fast? | Quen corre rápido? | ¿Quién corre rápido? | — | `pal_run` | reutilizada | Frase do STEAM do mes representada pola lámina de «run» (pal_run). |
 | Who runs very fast? | Quen corre moi rápido? | ¿Quién corre muy rápido? | — | `pal_run` | reutilizada | Frase do STEAM do mes representada pola lámina de «run» (pal_run). |
-| Who wants to be captain? | Quen quere ser capitán? | ¿Quién quiere ser capitán? | Levantar la mano | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Who's in the mirror? | Quen está no espello? | ¿Quién está en el espejo? | Señalar el espejo y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Who's there? | Quen anda aí? | ¿Quién anda ahí? | Poner la mano en la oreja y mirar alrededor | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Who's this? | Quen é este? | ¿Quién es este? | Señalar una foto y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Who wants to be captain? | Quen quere ser capitán? | ¿Quién quiere ser capitán? | Levantar la mano | `pal_xesto_who_wants_to_be_captain` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano», con lo que nombra la palabra. |
+| Who's in the mirror? | Quen está no espello? | ¿Quién está en el espejo? | Señalar el espejo y esperar | `pal_xesto_who_s_in_the_mirror` | nova | Dibuja el gesto de su acción TPR, «Señalar el espejo y esperar», con lo que nombra la palabra. |
+| Who's there? | Quen anda aí? | ¿Quién anda ahí? | Poner la mano en la oreja y mirar alrededor | `pal_xesto_who_s_there` | nova | Dibuja el gesto de su acción TPR, «Poner la mano en la oreja y mirar alrededor», con lo que nombra la palabra. |
+| Who's this? | Quen é este? | ¿Quién es este? | Señalar una foto y esperar | `pal_xesto_who_s_this` | nova | Dibuja el gesto de su acción TPR, «Señalar una foto y esperar», con lo que nombra la palabra. |
 | Whole | Enteiro | Entero | Juntar las dos mitades | `pal_whole` | nova | Naranja entera cerrada con dos flechas convergiendo hacia el centro. |
-| Wholesome | San e bo | Sano y bueno | Tocar la barriga contentos | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wholesome | San e bo | Sano y bueno | Tocar la barriga contentos | `pal_xesto_wholesome` | nova | Dibuja el gesto de su acción TPR, «Tocar la barriga contentos», con lo que nombra la palabra. |
 | Whoosh around | Correr coma o vento | Correr como el viento | Correr en círculo haciendo «fiuuu» | `pal_whoosh_around` | nova | Niño corriendo rápido en círculo con líneas de viento. |
 | Whoosh! | Fiuuu! | ¡Fiuuu! | Mover los brazos como el viento | `pal_whoosh` | nova | Ráfaga rápida de viento barriendo hojas en curva ascendente. |
 | Whose turn is it? | De quen é a quenda? | ¿De quién es el turno? | Mirar alrededor | `pal_whose_turn` | composta | Dos niños mirándose alternando el turno con la pelota en medio. |
-| Why do we wash our hands? | Por que lavamos as mans? | ¿Por qué nos lavamos las manos? | Encoger los hombros preguntando | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Why do we wash our hands? | Por que lavamos as mans? | ¿Por qué nos lavamos las manos? | Encoger los hombros preguntando | `pal_xesto_why_do_we_wash_our_hands` | nova | Dibuja el gesto de su acción TPR, «Encoger los hombros preguntando», con lo que nombra la palabra. |
 | Wide awake | Ben esperto | Bien despierto | Abrir mucho los ojos | `pal_wide_awake` | nova | Niño en la cama de noche con los ojos muy abiertos completamente despierto. |
 | Wide | Ancho, ancha | Ancho, ancha | Abrir mucho las piernas y los brazos | `pal_wide` | nova | Niño abriendo mucho brazos y piernas con flechas hacia lo ancho. |
 | Wide-eyed | Cos ollos abertos | Con los ojos abiertos | Abrir mucho los ojos sorprendidos | `pal_wide_eyed` | nova | Cara asombrada con los ojos redondos abiertos de par en par. |
@@ -4322,12 +4322,12 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wiggle hips | Menear as cadeiras | Menear las caderas | Menear las caderas riendo | `pal_wiggle_hips` | nova | Niño con manos en la cintura moviendo las caderas de un lado a otro. |
 | Wiggle your fingers | Move os dedos | Mueve los dedos | Mover los dedos en el aire como si tocaran el piano | `pal_wiggle_your_fingers` | nova | Dos manos moviendo rápidamente las puntas de los dedos. |
 | Wiggle your tail | Menear o rabo | Menear la cola | Menear la cola del disfraz | `pal_wiggle_your_tail` | nova | Perrito marrón moviendo alegremente la cola de un lado a otro. |
-| Wiggle | Menear | Menear | Menear las caderas de un lado a otro | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Wiggly | Inquedo | Inquieto | Mover todo el cuerpo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wiggle | Menear | Menear | Menear las caderas de un lado a otro | `pal_xesto_wiggle` | nova | Dibuja el gesto de su acción TPR, «Menear las caderas de un lado a otro», con lo que nombra la palabra. |
+| Wiggly | Inquedo | Inquieto | Mover todo el cuerpo | `pal_xesto_wiggly` | nova | Dibuja el gesto de su acción TPR, «Mover todo el cuerpo», con lo que nombra la palabra. |
 | Wild and free | Salvaxe e libre | Salvaje y libre | Correr con los brazos abiertos | `pal_wild_and_free` | composta | Niño corriendo libre con los brazos bien abiertos en el campo. |
 | Wild wind | Vento forte | Viento fuerte | Mover los brazos con fuerza | `pal_wild_wind` | nova | Viento fuerte en ráfagas doblando un árbol y arrastrando hojas. |
 | Wild | Salvaxe | Salvaje | Moverse con fuerza como un animal del monte | `pal_cur_wild` | banco | Fluent «Herb»: enseña «wild» o su gesto (currículo 2-6, O-20261217-7). |
-| Will it float? | Flotará? | ¿Flotará? | Echar un objeto y esperar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Will it float? | Flotará? | ¿Flotará? | Echar un objeto y esperar | `pal_xesto_will_it_float` | nova | Dibuja el gesto de su acción TPR, «Echar un objeto y esperar», con lo que nombra la palabra. |
 | Will it roll? | Rodará? | ¿Rodará? | Empujar y mirar | `pal_will_it_roll` | nova | Pelota en lo alto de una rampa recibiendo un empujón para ver si rueda. |
 | Win or lose, we have fun | Gañando ou perdendo, divertímonos | Ganando o perdiendo, nos divertimos | Sonreír y darse la mano | `pal_win_or_lose_we_have_fun` | composta | Dos jugadores dándose la mano contentos después del partido. |
 | Win | Gañar | Ganar | Levantar los brazos | `pal_win` | composta | Medalla de oro y niño alzando los dos brazos en señal de triunfo. |
@@ -4348,18 +4348,18 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Winner | Gañador | Ganador | Levantar los brazos contentos | `pal_winner` | composta | Trofeo de premio y ganador en el podio con los brazos levantados. |
 | Winning | Gañando | Ganando | Sonreír y dar palmas | `pal_winning` | composta | Trofeo brillante dorado y niño sonriendo y aplaudiendo contento. |
 | Winter | Inverno | Invierno | Abrazarse a uno mismo con frío | `pal_winter` | banco | Paisaje de invierno con nieve, muñeco de nieve y niños abrigados. |
-| Wipe clean | Limpar | Limpiar | Pasar el paño por la cara | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wipe clean | Limpar | Limpiar | Pasar el paño por la cara | `pal_xesto_wipe_clean` | nova | Dibuja el gesto de su acción TPR, «Pasar el paño por la cara», con lo que nombra la palabra. |
 | Wipe hands | Limpar as mans | Limpiarse las manos | Limpiarse las manos con una servilleta | `pal_wipe_hands` | nova | Dos manos sujetando una servilleta para secarse y limpiarse. |
 | Wipe the table | Limpar a mesa | Limpiar la mesa | Pasar el paño por la mesa | `pal_wipe_the_table` | nova | Paño amarillo deslizándose sobre la superficie de la mesa para limpiarla. |
-| Wipe | Enxugar | Secar | Secarse la cara con una toalla imaginaria | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wipe | Enxugar | Secar | Secarse la cara con una toalla imaginaria | `pal_xesto_wipe` | nova | Dibuja el gesto de su acción TPR, «Secarse la cara con una toalla imaginaria», con lo que nombra la palabra. |
 | Wipers | Limpaparabrisas | Limpiaparabrisas | Mover los brazos como limpiaparabrisas | `pal_wipers` | nova | Parabrisas con dos limpiaparabrisas barriendo en arco las gotas. |
 | Wish | Desexar | Desear | Cerrar los ojos y cruzar los dedos | `pal_wish` | composta | Estrella brillante en la noche al pedir un deseo. |
-| With Grandma | Coa avoa | Con la abuela | Coger la mano de la abuela | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| With music | Con música | Con música | Bailar únicamente mientras suena la música | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| With Grandma | Coa avoa | Con la abuela | Coger la mano de la abuela | `pal_xesto_with_grandma` | nova | Dibuja el gesto de su acción TPR, «Coger la mano de la abuela», con lo que nombra la palabra. |
+| With music | Con música | Con música | Bailar únicamente mientras suena la música | `pal_xesto_with_music` | nova | Dibuja el gesto de su acción TPR, «Bailar únicamente mientras suena la música», con lo que nombra la palabra. |
 | With the drum | Co tambor | Con el tambor | Caminar al pulso de un tambor imaginario | `pal_with_the_drum` | composta | Tambor marcando el pulso mientras el niño camina al ritmo. |
 | With the wind | Co vento | Con el viento | Correr con los brazos abiertos | `pal_with_the_wind` | composta | Viento soplando fuerte empujando al niño que corre con brazos abiertos. |
 | Wizard | Mago | Mago | Mover una varita | `pal_wizard` | nova | Sombrero azul estrellado de mago junto a varita mágica brillante. |
-| Wobble and hold | Bambear e aguantar | Tambalearse y aguantar | Tambalearse sin caer | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wobble and hold | Bambear e aguantar | Tambalearse y aguantar | Tambalearse sin caer | `pal_xesto_wobble_and_hold` | nova | Dibuja el gesto de su acción TPR, «Tambalearse sin caer», con lo que nombra la palabra. |
 | Wobble board | Táboa de equilibrio | Tabla de equilibrio | Balancearse encima de la tabla | `pal_wobble_board` | nova | Tabla curva de equilibrio con niño encima abriendo los brazos. |
 | Wobble | Bambear | Tambalearse | Tambalearse como una gelatina | `pal_wobble` | nova | Gelatina rosa sobre plato tambaleándose con ondas laterales. |
 | Wobbly bridge | Ponte que bambea | Puente que se tambalea | Caminar con equilibrio | `pal_wobbly_bridge` | nova | Puente ondulado que se mueve y niño cruzando en equilibrio con brazos en cruz. |
@@ -4368,10 +4368,10 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wobbly legs | Pernas que tremen | Piernas temblorosas | Temblar las piernas | `pal_wobbly_legs` | nova | Piernas arqueadas temblando como flan de lado a lado. |
 | Wobbly tooth | Dente que se move | Diente que se mueve | Tocar un diente con la lengua | `pal_wobbly_tooth` | nova | Boca abierta destacando un diente flojo torcido con líneas de movimiento. |
 | Wobbly tower | Torre que bambea | Torre que se tambalea | Mover la torre con cuidado | `pal_wobbly_tower` | nova | Torre alta de bloques inclinada tambaleándose a punto de caer. |
-| Wobbly | Bambeante | Bamboleante | Bambolear todo el cuerpo como una medusa | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wobbly | Bambeante | Bamboleante | Bambolear todo el cuerpo como una medusa | `pal_xesto_wobbly` | nova | Dibuja el gesto de su acción TPR, «Bambolear todo el cuerpo como una medusa», con lo que nombra la palabra. |
 | Wolf costume | Disfrace de lobo | Disfraz de lobo | Ponerse las orejas de lobo | `pal_wolf_costume` | composta | Disfraz de lobo preparado para representar el cuento. |
 | Wolf | Lobo | Lobo | Caminar a cuatro patas despacio | `pal_wolf` | banco | Lobo gris de frente con orejas en punta, coincidencia directa. |
-| Wonderful | Marabilloso, marabillosa | Maravilloso, maravillosa | Abrir los brazos y mirar alrededor con admiración | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wonderful | Marabilloso, marabillosa | Maravilloso, maravillosa | Abrir los brazos y mirar alrededor con admiración | `pal_xesto_wonderful` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos y mirar alrededor con admiración», con lo que nombra la palabra. |
 | Wood | Madeira | Madera | Golpear la madera | `pal_wood` | banco | Bloque y troncos de madera natural. |
 | Wooden block | Bloque de madeira | Bloque de madera | Poner una pieza encima de otra | `pal_wooden_block` | nova | Bloques de madera natural con veta apilados sobre la mesa. |
 | Wooden plank | Táboa de madeira | Tabla de madera | Llevar una tabla entre dos | `pal_wooden_plank` | nova | Dos niños llevando juntos una tabla larga de madera entre los dos. |
@@ -4380,7 +4380,7 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wooden | De madeira | De madera | Golpear la mesa | `pal_wooden` | nova | Superficie de madera con vetas recibiendo un golpe firme. |
 | Woodlouse | Porquiño da terra | Cochinilla | Hacer una bola con el cuerpo | `pal_woodlouse` | nova | Cochinilla segmentada junto a su forma enrollada hecha bola. |
 | Woodpecker | Peto | Pájaro carpintero | Golpear con el dedo como un pájaro carpintero | `pal_woodpecker` | nova | Pájaro carpintero de cresta roja y vientre blanco picoteando rápido el tronco. |
-| Woof | Ladrar | Ladrar | Hacer «guau» con suavidad | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Woof | Ladrar | Ladrar | Hacer «guau» con suavidad | `pal_xesto_woof` | nova | Dibuja el gesto de su acción TPR, «Hacer «guau» con suavidad», con lo que nombra la palabra. |
 | Woof, dog! | Guau, can! | ¡Guau, perro! | Mueve la sombra del perro mientras ladra suave. | `pal_02_woof_dog` | nova | Can de cor marrón ladrando con ondas de son para Woof, dog! |
 | Woof, woof! | Guau, guau! | ¡Guau, guau! | Poner las manos como patas y decir «guau, guau» | `pal_woof_woof` | composta | Perro simpático ladrando con ondas sonoras visibles. |
 | Wool | La | Lana | Acariciar la lana de una manta | `pal_wool` | banco | Ovillo de lana suave. |
@@ -4401,14 +4401,14 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Wreath | Coroa de flores | Corona de flores | Hacer un círculo con las manos | `pal_wreath` | nova | Corona circular de hojas verdes decorada con flores y lazo rojo. |
 | Wriggle toes | Menear os dedos dos pés | Mover los deditos | Mover los deditos en la arena | `pal_wriggle_toes` | nova | Dos pies descalzos en la arena moviendo los deditos con ondas. |
 | Wriggle | Retorcerse | Retorcerse | Retorcer los brazos como los de un pulpo | `pal_wriggle` | nova | Oruga verde retorciéndose en curvas sinuosas sobre la hierba. |
-| Wriggly | Que se retorce | Que se retuerce | Retorcer el cuerpo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Wriggly | Que se retorce | Que se retuerce | Retorcer el cuerpo | `pal_xesto_wriggly` | nova | Dibuja el gesto de su acción TPR, «Retorcer el cuerpo», con lo que nombra la palabra. |
 | Wring out | Espremer | Escurrir | Retorcer un paño mojado | `pal_wring_out` | nova | Paño mojado retorcido escurriendo gotas de agua hacia el suelo. |
 | Wrinkly | Engurrado, engurrada | Arrugado, arrugada | Arrugar la nariz y la frente | `pal_wrinkly` | nova | Hoja de papel muy arrugada con pliegues marcados en zigzag. |
 | Wrist | Boneca | Muñeca | Rodear la muñeca con los dedos | `pal_wrist` | composta | Mano señalando la muñeca rodeada por pulsera. |
 | Write a card | Escribir unha postal | Escribir una postal | Hacer que se escribe | `pal_write_a_card` | nova | Tarjeta abierta decorada con lápiz azul escribiendo dentro. |
-| Write a thank-you note | Escribir unha nota de grazas | Escribir una nota de agradecimiento | Escribir en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Write down | Anotar | Anotar | Escribir en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Write your name | Escribir o nome | Escribir tu nombre | Escribir en el aire | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Write a thank-you note | Escribir unha nota de grazas | Escribir una nota de agradecimiento | Escribir en el aire | `pal_xesto_write_a_thank_you_note` | nova | Dibuja el gesto de su acción TPR, «Escribir en el aire», con lo que nombra la palabra. |
+| Write down | Anotar | Anotar | Escribir en el aire | `pal_xesto_write_down` | nova | Dibuja el gesto de su acción TPR, «Escribir en el aire», con lo que nombra la palabra. |
+| Write your name | Escribir o nome | Escribir tu nombre | Escribir en el aire | `pal_xesto_write_your_name` | nova | Dibuja el gesto de su acción TPR, «Escribir en el aire», con lo que nombra la palabra. |
 | Write | Escribir | Escribir | Escribir el propio nombre en el suelo con el dedo | `pal_write` | nova | Lápiz amarillo escribiendo un trazo ondulado sobre una hoja blanca. |
 | Wrong | Mal | Mal | Negar con la cabeza | `pal_cur_wrong` | banco | Fluent «Cross mark»: enseña «wrong» o su gesto (currículo 2-6, O-20261217-7). |
 | Xylophone | Xilófono | Xilófono | Golpear las teclas del xilófono | `pal_xylophone` | nova | Xilófono infantil de láminas de colores con baqueta. |
@@ -4419,26 +4419,26 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Yellow | Amarelo, amarela | Amarillo, amarilla | Señalar algo amarillo en el aula | `pal_yellow` | nova | Objetos de color amarillo vivo señalados sobre la mesa. |
 | Yes, please | Si, por favor | Sí, por favor | Asentir con la cabeza y extender la mano | `pal_yes_please` | composta | Pulgar hacia arriba aceptando con gusto. |
 | Yesterday bread was soft. | Onte estaba brando. | Ayer estaba blando. | — | `pal_bread` | reutilizada | Frase do STEAM do mes representada pola lámina de «bread» (pal_bread). |
-| Yesterday was Monday, today is Tuesday | Onte foi luns, hoxe é martes | Ayer fue lunes, hoy es martes | Señalar atrás y al suelo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Yesterday was Monday, today is Tuesday | Onte foi luns, hoxe é martes | Ayer fue lunes, hoy es martes | Señalar atrás y al suelo | `pal_xesto_yesterday_was_monday_today_is_tuesday` | nova | Dibuja el gesto de su acción TPR, «Señalar atrás y al suelo», con lo que nombra la palabra. |
 | Yesterday we painted a colour circle. | Onte pintamos un círculo de cores. | Ayer pintamos un círculo de colores. | — | `pal_pal_paint` | reutilizada | Frase do STEAM do mes representada pola lámina de «paint» (pal_pal_paint). |
-| Yesterday | Onte | Ayer | Señalar hacia atrás | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Yesterday | Onte | Ayer | Señalar hacia atrás | `pal_xesto_yesterday` | nova | Dibuja el gesto de su acción TPR, «Señalar hacia atrás», con lo que nombra la palabra. |
 | Yoga mat | Esteira de ioga | Esterilla de yoga | Extender la esterilla | `pal_yoga_mat` | nova | Esterilla morada extendida en el suelo con un extremo enrollado. |
 | Yoghurt | Iogur | Yogur | Dar una cucharadita de yogur | `pal_yoghurt` | banco | Cuenco de yogur con cucharita. |
-| You and me | Ti e mais eu | Tú y yo | Señalar a otra persona y luego a uno mismo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| You and me | Ti e mais eu | Tú y yo | Señalar a otra persona y luego a uno mismo | `pal_xesto_you_and_me` | nova | Dibuja el gesto de su acción TPR, «Señalar a otra persona y luego a uno mismo», con lo que nombra la palabra. |
 | You are happy! | Estás contento! | ¡Estás contento! | — | `pal_you_are_happy` | composta | Cara muy sonriente y contenta. |
-| You can do it! | Ti podes! | ¡Tú puedes! | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| You first, then me | Ti primeiro, despois eu | Tú primero, luego yo | Señalar al amigo y a sí mismo | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| You think this, but I think that | Ti pensas isto, pero eu penso aquilo | Tú piensas esto, pero yo pienso aquello | Señalar a uno y a sí | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| You're a great friend | Es un gran amigo | Eres un gran amigo | Levantar el pulgar | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| You can do it! | Ti podes! | ¡Tú puedes! | Levantar el pulgar | `pal_xesto_you_can_do_it` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
+| You first, then me | Ti primeiro, despois eu | Tú primero, luego yo | Señalar al amigo y a sí mismo | `pal_xesto_you_first_then_me` | nova | Dibuja el gesto de su acción TPR, «Señalar al amigo y a sí mismo», con lo que nombra la palabra. |
+| You think this, but I think that | Ti pensas isto, pero eu penso aquilo | Tú piensas esto, pero yo pienso aquello | Señalar a uno y a sí | `pal_xesto_you_think_this_but_i_think_that` | nova | Dibuja el gesto de su acción TPR, «Señalar a uno y a sí», con lo que nombra la palabra. |
+| You're a great friend | Es un gran amigo | Eres un gran amigo | Levantar el pulgar | `pal_xesto_you_re_a_great_friend` | nova | Dibuja el gesto de su acción TPR, «Levantar el pulgar», con lo que nombra la palabra. |
 | You're it! | Pílloche! | ¡Te pillé! | Tocar un hombro | `pal_you_re_it` | nova | Niño tocando el hombro de un compañero para avisarle de que ahora le toca pillar. |
 | Young | Novo | Joven | Mano baja, pequeño | `pal_cur_young` | banco | Fluent «Baby chick»: enseña «young» o su gesto (currículo 2-6, O-20261217-7). |
-| Younger | Máis novo | Más joven | Encogerse | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Younger | Máis novo | Más joven | Encogerse | `pal_xesto_younger` | nova | Dibuja el gesto de su acción TPR, «Encogerse», con lo que nombra la palabra. |
 | Your big shadow! | A túa sombra grande! | ¡Tu sombra grande! | — | `pal_big` | reutilizada | Frase do STEAM do mes representada pola lámina de «big» (pal_big). |
-| Your hand in mine | A túa man na miña | Tu mano en la mía | Coger la mano del bebé | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Your hand in mine | A túa man na miña | Tu mano en la mía | Coger la mano del bebé | `pal_xesto_your_hand_in_mine` | nova | Dibuja el gesto de su acción TPR, «Coger la mano del bebé», con lo que nombra la palabra. |
 | Your tower stands strong! | A túa torre aguanta! | ¡Tu torre aguanta! | — | `pal_tower` | reutilizada | Frase do STEAM do mes representada pola lámina de «tower» (pal_tower). |
 | Your turn | A túa quenda | Tu turno | — | `pal_your_turn` | composta | Flecha señalando al compañero indicando que es su turno. |
-| Yuck or yum? | Puaj ou ñam? | ¿Puaj o ñam? | Poner dos caras | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
-| Yum yum! | Ñam ñam! | ¡Ñam ñam! | Hacer «ñam ñam» abriendo la boca | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Yuck or yum? | Puaj ou ñam? | ¿Puaj o ñam? | Poner dos caras | `pal_xesto_yuck_or_yum` | nova | Dibuja el gesto de su acción TPR, «Poner dos caras», con lo que nombra la palabra. |
+| Yum yum! | Ñam ñam! | ¡Ñam ñam! | Hacer «ñam ñam» abriendo la boca | `pal_xesto_yum_yum` | nova | Dibuja el gesto de su acción TPR, «Hacer «ñam ñam» abriendo la boca», con lo que nombra la palabra. |
 | Yummy chestnut! | Que rica a castaña! | ¡Qué rica la castaña! | Tocar la barriga y sonreír | `pal_yummy_chestnut` | nova | Niño saboreando una rica castaña recién asada y humeante. |
 | Yummy | Riquísimo, riquísima | Riquísimo, riquísima | Relamerse y decir «mmm» | `pal_yummy` | composta | Cara relamiéndose de gusto frente a un pastelito riquísimo. |
 | Zebra | Cebra | Cebra | Dibujar rayas en el brazo | `pal_zebra` | banco | Cebra con rayas blancas y negras. |
@@ -4449,6 +4449,6 @@ Con lámina: 3660. Sin lámina por decisión de Frank: 786. **Sin lámina todav�
 | Zip your coat | Pecha o abrigo | Cierra el abrigo | Subir la cremallera del abrigo imaginario | `pal_zip_your_coat` | nova | Abrigo rojo cerrando su cremallera central hacia arriba con flecha verde. |
 | Zip | Pechar a cremalleira | Subir la cremallera | Subir una cremallera imaginaria de abajo arriba | `pal_zip` | nova | Cremallera cerrándose de abajo hacia arriba con flecha verde ascendente. |
 | Zipper pull | Tirador da cremalleira | Tirador de la cremallera | Coger el tirador y subirlo | `pal_zipper_pull` | nova | Primer plano del tirador metálico dorado de una cremallera subiendo. |
-| Zippy | Rapidísimo | Rapidísimo | Pasar la mano muy rápido | — | sin lámina por decisión de Frank (O-20261119-3 y O-20261119-6) | sin base visual: motivo en docs/tpr_sin_base.md |
+| Zippy | Rapidísimo | Rapidísimo | Pasar la mano muy rápido | `pal_xesto_zippy` | nova | Dibuja el gesto de su acción TPR, «Pasar la mano muy rápido», con lo que nombra la palabra. |
 | Zoom through space | Voar polo espazo | Volar por el espacio | Correr con los brazos estirados | `pal_zoom_through_space` | composta | Niño corriendo con los brazos extendidos volando entre estrellas y cohete. |
 | Zoom | Ir a toda velocidade | Ir a toda velocidad | Mover los brazos como un coche rápido | `pal_zoom` | nova | Coche de carreras avanzando a gran velocidad con estelas largas. |

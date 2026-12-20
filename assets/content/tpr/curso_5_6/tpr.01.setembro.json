@@ -62,7 +62,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 32.4,
+          "importancia": 31.56,
           "nivel": "prioritaria",
           "curriculum_order": 3
         },
@@ -79,7 +79,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 46.35,
+          "importancia": 43.03,
           "nivel": "prioritaria",
           "curriculum_order": 4,
           "lamina": "pal_cur_plan"
@@ -116,7 +116,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 43.34,
+          "importancia": 41.69,
           "nivel": "prioritaria",
           "curriculum_order": 6
         },
@@ -133,9 +133,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 28.56,
+          "importancia": 39.56,
           "nivel": "prioritaria",
-          "curriculum_order": 7
+          "curriculum_order": 7,
+          "lamina": "pal_xesto_choose_together"
         },
         {
           "id": "5_6.setembro.s1.count-votes",
@@ -170,7 +171,8 @@
           "semantic_field": "numbers_measure",
           "importancia": 27.85,
           "nivel": "prioritaria",
-          "curriculum_order": 9
+          "curriculum_order": 9,
+          "lamina": "pal_xesto_majority"
         },
         {
           "id": "5_6.setembro.s1.shake-on-it",
@@ -187,7 +189,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 38.82,
           "nivel": "prioritaria",
-          "curriculum_order": 10
+          "curriculum_order": 10,
+          "lamina": "pal_xesto_shake_on_it"
         },
         {
           "id": "5_6.setembro.s1.thoughtful-idea",
@@ -204,7 +207,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 31.27,
           "nivel": "prioritaria",
-          "curriculum_order": 11
+          "curriculum_order": 11,
+          "lamina": "pal_xesto_thoughtful_idea"
         },
         {
           "id": "5_6.setembro.s1.who-agrees",
@@ -221,7 +225,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 37.17,
           "nivel": "prioritaria",
-          "curriculum_order": 12
+          "curriculum_order": 12,
+          "lamina": "pal_xesto_who_agrees"
         },
         {
           "id": "5_6.setembro.s1.democratic",
@@ -238,7 +243,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 13
+          "curriculum_order": 13,
+          "lamina": "pal_xesto_democratic"
         },
         {
           "id": "5_6.setembro.s1.fairest",
@@ -255,7 +261,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 14
+          "curriculum_order": 14,
+          "lamina": "pal_xesto_fairest"
         },
         {
           "id": "5_6.setembro.s1.i-think-that-because",
@@ -272,7 +279,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.48,
           "nivel": "frecuente",
-          "curriculum_order": 15
+          "curriculum_order": 15,
+          "lamina": "pal_xesto_i_think_so_because"
         },
         {
           "id": "5_6.setembro.s1.let-s-vote",
@@ -325,7 +333,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 18
+          "curriculum_order": 18,
+          "lamina": "pal_xesto_most_of_us_chose_the_park"
         },
         {
           "id": "5_6.setembro.s1.suggest",
@@ -342,7 +351,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 26.52,
           "nivel": "frecuente",
-          "curriculum_order": 19
+          "curriculum_order": 19,
+          "lamina": "pal_xesto_suggest"
         },
         {
           "id": "5_6.setembro.s1.unanimous",
@@ -359,7 +369,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 20
+          "curriculum_order": 20,
+          "lamina": "pal_xesto_unanimous"
         }
       ]
     },
@@ -384,7 +395,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 18.08,
+          "importancia": 15.0,
           "nivel": "prioritaria",
           "curriculum_order": 21
         },
@@ -402,7 +413,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 53.51,
+          "importancia": 53.34,
           "nivel": "prioritaria",
           "curriculum_order": 22
         },
@@ -420,7 +431,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 43.0,
+          "importancia": 42.82,
           "curriculum_order": 23,
           "lamina": "pal_follow"
         },
@@ -437,7 +448,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 37.39,
+          "importancia": 41.21,
           "nivel": "prioritaria",
           "curriculum_order": 24,
           "lamina": "pal_cur_choose"
@@ -475,7 +486,8 @@
           "semantic_field": "everyday_world",
           "importancia": 41.18,
           "nivel": "prioritaria",
-          "curriculum_order": 26
+          "curriculum_order": 26,
+          "lamina": "pal_xesto_challenge"
         },
         {
           "id": "5_6.setembro.s2.everyone-can-play",
@@ -492,7 +504,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 35.37,
           "nivel": "prioritaria",
-          "curriculum_order": 27
+          "curriculum_order": 27,
+          "lamina": "pal_xesto_everyone_can_play"
         },
         {
           "id": "5_6.setembro.s2.mission",
@@ -509,7 +522,8 @@
           "semantic_field": "everyday_world",
           "importancia": 29.9,
           "nivel": "prioritaria",
-          "curriculum_order": 28
+          "curriculum_order": 28,
+          "lamina": "pal_xesto_mission"
         },
         {
           "id": "5_6.setembro.s2.role",
@@ -526,7 +540,8 @@
           "semantic_field": "building_objects",
           "importancia": 30.79,
           "nivel": "prioritaria",
-          "curriculum_order": 29
+          "curriculum_order": 29,
+          "lamina": "pal_xesto_role"
         },
         {
           "id": "5_6.setembro.s2.team-circle",
@@ -561,7 +576,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 40.72,
           "nivel": "prioritaria",
-          "curriculum_order": 31
+          "curriculum_order": 31,
+          "lamina": "pal_xesto_team_huddle_up"
         },
         {
           "id": "5_6.setembro.s2.team-leader",
@@ -578,7 +594,26 @@
           "semantic_field": "everyday_world",
           "importancia": 33.13,
           "nivel": "prioritaria",
-          "curriculum_order": 32
+          "curriculum_order": 32,
+          "lamina": "pal_xesto_team_leader"
+        },
+        {
+          "id": "5_6.setembro.s2.together-we-are-stronger",
+          "en": "Together we are stronger",
+          "gl": "Xuntos somos máis fortes",
+          "es": "Juntos somos más fuertes",
+          "tprAction": {
+            "gl": "Xuntar as mans e levantalas",
+            "es": "Juntar las manos y levantarlas"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 29.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 33,
+          "lamina": "pal_xesto_together_we_are_stronger"
         },
         {
           "id": "5_6.setembro.s2.badge",
@@ -596,7 +631,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 33
+          "curriculum_order": 34
         },
         {
           "id": "5_6.setembro.s2.celebrate-as-a-team",
@@ -614,7 +649,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 17.23,
           "nivel": "frecuente",
-          "curriculum_order": 34
+          "curriculum_order": 35
         },
         {
           "id": "5_6.setembro.s2.determined",
@@ -631,7 +666,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 35
+          "curriculum_order": 36,
+          "lamina": "pal_xesto_determined"
         },
         {
           "id": "5_6.setembro.s2.encourage",
@@ -648,7 +684,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.82,
           "nivel": "frecuente",
-          "curriculum_order": 36
+          "curriculum_order": 37,
+          "lamina": "pal_xesto_encourage"
         },
         {
           "id": "5_6.setembro.s2.inclusive",
@@ -665,7 +702,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 37
+          "curriculum_order": 38,
+          "lamina": "pal_xesto_inclusive"
         },
         {
           "id": "5_6.setembro.s2.lead-the-way",
@@ -683,7 +721,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.21,
           "nivel": "frecuente",
-          "curriculum_order": 38
+          "curriculum_order": 39
         },
         {
           "id": "5_6.setembro.s2.organised",
@@ -700,7 +738,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 39
+          "curriculum_order": 40,
+          "lamina": "pal_xesto_organised"
         },
         {
           "id": "5_6.setembro.s2.supportive",
@@ -717,7 +756,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 40
+          "curriculum_order": 41,
+          "lamina": "pal_xesto_supportive"
         },
         {
           "id": "5_6.setembro.s2.teamwork",
@@ -734,24 +774,8 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 41
-        },
-        {
-          "id": "5_6.setembro.s2.together-we-are-stronger",
-          "en": "Together we are stronger",
-          "gl": "Xuntos somos máis fortes",
-          "es": "Juntos somos más fuertes",
-          "tprAction": {
-            "gl": "Xuntar as mans e levantalas",
-            "es": "Juntar las manos y levantarlas"
-          },
-          "category": "complex",
-          "steam_pillar": "core_language",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 21.17,
-          "nivel": "frecuente",
-          "curriculum_order": 42
+          "curriculum_order": 42,
+          "lamina": "pal_xesto_teamwork"
         },
         {
           "id": "5_6.setembro.s2.you-can-do-it",
@@ -768,7 +792,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.78,
           "nivel": "frecuente",
-          "curriculum_order": 43
+          "curriculum_order": 43,
+          "lamina": "pal_xesto_you_can_do_it"
         }
       ]
     },
@@ -810,7 +835,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.21,
+          "importancia": 36.33,
           "nivel": "prioritaria",
           "curriculum_order": 45,
           "lamina": "pal_cur_answer"
@@ -829,7 +854,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 44.38,
+          "importancia": 44.58,
           "curriculum_order": 46,
           "lamina": "pal_cur_try"
         },
@@ -847,7 +872,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 49.22,
+          "importancia": 52.23,
           "curriculum_order": 47,
           "lamina": "pal_cur_think"
         },
@@ -866,7 +891,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.01,
           "nivel": "prioritaria",
-          "curriculum_order": 48
+          "curriculum_order": 48,
+          "lamina": "pal_xesto_ask_for_help"
         },
         {
           "id": "5_6.setembro.s3.figure-out",
@@ -883,7 +909,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 47.77,
           "nivel": "prioritaria",
-          "curriculum_order": 49
+          "curriculum_order": 49,
+          "lamina": "pal_xesto_figure_out"
         },
         {
           "id": "5_6.setembro.s3.plan-b",
@@ -900,7 +927,8 @@
           "semantic_field": "building_objects",
           "importancia": 37.85,
           "nivel": "prioritaria",
-          "curriculum_order": 50
+          "curriculum_order": 50,
+          "lamina": "pal_xesto_plan_b"
         },
         {
           "id": "5_6.setembro.s3.puzzle-piece",
@@ -916,7 +944,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 35.74,
+          "importancia": 34.09,
           "nivel": "prioritaria",
           "curriculum_order": 51
         },
@@ -953,7 +981,8 @@
           "semantic_field": "everyday_world",
           "importancia": 34.53,
           "nivel": "prioritaria",
-          "curriculum_order": 53
+          "curriculum_order": 53,
+          "lamina": "pal_xesto_solution"
         },
         {
           "id": "5_6.setembro.s3.test-an-idea",
@@ -970,7 +999,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.2,
           "nivel": "prioritaria",
-          "curriculum_order": 54
+          "curriculum_order": 54,
+          "lamina": "pal_xesto_test_an_idea"
         },
         {
           "id": "5_6.setembro.s3.think-hard",
@@ -1005,7 +1035,26 @@
           "semantic_field": "movement_tpr",
           "importancia": 43.36,
           "nivel": "prioritaria",
-          "curriculum_order": 56
+          "curriculum_order": 56,
+          "lamina": "pal_xesto_try_again"
+        },
+        {
+          "id": "5_6.setembro.s3.we-solved-it-together",
+          "en": "We solved it together!",
+          "gl": "Resolvémolo xuntos!",
+          "es": "¡Lo resolvimos juntos!",
+          "tprAction": {
+            "gl": "Chocar as mans",
+            "es": "Chocar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 29.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 57,
+          "lamina": "pal_xesto_we_solved_it_together"
         },
         {
           "id": "5_6.setembro.s3.clever-idea",
@@ -1022,7 +1071,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.34,
           "nivel": "frecuente",
-          "curriculum_order": 57
+          "curriculum_order": 58,
+          "lamina": "pal_xesto_clever_idea"
         },
         {
           "id": "5_6.setembro.s3.clue",
@@ -1038,9 +1088,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 23.93,
+          "importancia": 22.53,
           "nivel": "frecuente",
-          "curriculum_order": 58
+          "curriculum_order": 59
         },
         {
           "id": "5_6.setembro.s3.if-it-doesn-t-work-we-try-again",
@@ -1057,7 +1107,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 59
+          "curriculum_order": 60,
+          "lamina": "pal_xesto_if_it_doesn_t_work_we_try_again"
         },
         {
           "id": "5_6.setembro.s3.let-s-try-another-way",
@@ -1074,7 +1125,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 15.94,
           "nivel": "frecuente",
-          "curriculum_order": 60
+          "curriculum_order": 61,
+          "lamina": "pal_xesto_let_s_try_another_way"
         },
         {
           "id": "5_6.setembro.s3.solved",
@@ -1089,9 +1141,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 12.17,
+          "importancia": 17.72,
           "nivel": "frecuente",
-          "curriculum_order": 61
+          "curriculum_order": 62,
+          "lamina": "pal_xesto_solved"
         },
         {
           "id": "5_6.setembro.s3.stuck",
@@ -1109,7 +1162,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 62
+          "curriculum_order": 63
         },
         {
           "id": "5_6.setembro.s3.tricky",
@@ -1126,24 +1179,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 63
-        },
-        {
-          "id": "5_6.setembro.s3.we-solved-it-together",
-          "en": "We solved it together!",
-          "gl": "Resolvémolo xuntos!",
-          "es": "¡Lo resolvimos juntos!",
-          "tprAction": {
-            "gl": "Chocar as mans",
-            "es": "Chocar las manos"
-          },
-          "category": "phrase",
-          "steam_pillar": "core_language",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 21.17,
-          "nivel": "frecuente",
-          "curriculum_order": 64
+          "curriculum_order": 64,
+          "lamina": "pal_xesto_tricky"
         },
         {
           "id": "5_6.setembro.s3.what-can-we-do",
@@ -1160,7 +1197,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.9,
           "nivel": "frecuente",
-          "curriculum_order": 65
+          "curriculum_order": 65,
+          "lamina": "pal_xesto_what_can_we_do"
         }
       ]
     },
@@ -1184,7 +1222,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 36.31,
+          "importancia": 33.62,
           "nivel": "prioritaria",
           "curriculum_order": 66,
           "lamina": "pal_cur_promise"
@@ -1202,7 +1240,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 33.6,
+          "importancia": 33.06,
           "nivel": "prioritaria",
           "curriculum_order": 67,
           "lamina": "pal_cur_decide"
@@ -1221,7 +1259,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 28.62,
+          "importancia": 27.22,
           "curriculum_order": 68,
           "lamina": "pal_cur_accept"
         },
@@ -1276,7 +1314,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 40.93,
           "nivel": "prioritaria",
-          "curriculum_order": 71
+          "curriculum_order": 71,
+          "lamina": "pal_xesto_even"
         },
         {
           "id": "5_6.setembro.s4.five-minutes-each",
@@ -1293,7 +1332,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 39.61,
           "nivel": "prioritaria",
-          "curriculum_order": 72
+          "curriculum_order": 72,
+          "lamina": "pal_xesto_five_minutes_each"
         },
         {
           "id": "5_6.setembro.s4.peaceful-solution",
@@ -1310,7 +1350,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 28.14,
           "nivel": "prioritaria",
-          "curriculum_order": 73
+          "curriculum_order": 73,
+          "lamina": "pal_xesto_peaceful_solution"
         },
         {
           "id": "5_6.setembro.s4.pinky-promise",
@@ -1363,7 +1404,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.17,
           "nivel": "prioritaria",
-          "curriculum_order": 76
+          "curriculum_order": 76,
+          "lamina": "pal_xesto_sign"
         },
         {
           "id": "5_6.setembro.s4.you-first-then-me",
@@ -1380,7 +1422,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 34.22,
           "nivel": "prioritaria",
-          "curriculum_order": 77
+          "curriculum_order": 77,
+          "lamina": "pal_xesto_you_first_then_me"
         },
         {
           "id": "5_6.setembro.s4.agreed",
@@ -1397,7 +1440,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 78
+          "curriculum_order": 78,
+          "lamina": "pal_xesto_agreed"
         },
         {
           "id": "5_6.setembro.s4.class-charter",
@@ -1414,7 +1458,8 @@
           "semantic_field": "building_objects",
           "importancia": 24.46,
           "nivel": "frecuente",
-          "curriculum_order": 79
+          "curriculum_order": 79,
+          "lamina": "pal_xesto_class_charter"
         },
         {
           "id": "5_6.setembro.s4.compromise",
@@ -1449,7 +1494,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.6,
           "nivel": "frecuente",
-          "curriculum_order": 81
+          "curriculum_order": 81,
+          "lamina": "pal_xesto_it_s_a_deal"
         },
         {
           "id": "5_6.setembro.s4.keep-a-promise",
@@ -1466,7 +1512,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.74,
           "nivel": "frecuente",
-          "curriculum_order": 82
+          "curriculum_order": 82,
+          "lamina": "pal_xesto_keep_a_promise"
         },
         {
           "id": "5_6.setembro.s4.make-a-deal",
@@ -1483,7 +1530,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.81,
           "nivel": "frecuente",
-          "curriculum_order": 83
+          "curriculum_order": 83,
+          "lamina": "pal_xesto_make_a_deal"
         },
         {
           "id": "5_6.setembro.s4.signature",
@@ -1500,7 +1548,8 @@
           "semantic_field": "everyday_world",
           "importancia": 23.02,
           "nivel": "frecuente",
-          "curriculum_order": 84
+          "curriculum_order": 84,
+          "lamina": "pal_xesto_signature"
         },
         {
           "id": "5_6.setembro.s4.swap",
@@ -1535,7 +1584,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 86
+          "curriculum_order": 86,
+          "lamina": "pal_xesto_swap_toys"
         },
         {
           "id": "5_6.setembro.s4.timer",
@@ -1570,7 +1620,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 88
+          "curriculum_order": 88,
+          "lamina": "pal_xesto_trustworthy"
         },
         {
           "id": "5_6.setembro.s4.when-the-timer-rings-we-swap",
@@ -1587,7 +1638,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.61,
           "nivel": "frecuente",
-          "curriculum_order": 89
+          "curriculum_order": 89,
+          "lamina": "pal_xesto_when_the_timer_rings_we_swap"
         }
       ]
     }

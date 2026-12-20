@@ -260,7 +260,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 47.38,
+          "importancia": 45.06,
           "nivel": "prioritaria",
           "curriculum_order": 933
         },
@@ -315,7 +315,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 29.65,
           "nivel": "prioritaria",
-          "curriculum_order": 936
+          "curriculum_order": 936,
+          "lamina": "pal_xesto_what_grows_on_the_ropes"
         },
         {
           "id": "4_5.xuno.s1.buoy",
@@ -422,7 +423,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 942
+          "curriculum_order": 942,
+          "lamina": "pal_xesto_seafaring"
         },
         {
           "id": "4_5.xuno.s1.wooden",
@@ -519,7 +521,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 17.72,
+          "importancia": 17.34,
           "nivel": "prioritaria",
           "curriculum_order": 947
         },
@@ -591,7 +593,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "spatial_logic",
-          "importancia": 51.48,
+          "importancia": 50.95,
           "nivel": "prioritaria",
           "curriculum_order": 951
         },
@@ -628,7 +630,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 35.12,
           "nivel": "prioritaria",
-          "curriculum_order": 953
+          "curriculum_order": 953,
+          "lamina": "pal_xesto_much_taller"
         },
         {
           "id": "4_5.xuno.s2.remember-when",
@@ -645,7 +648,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.39,
           "nivel": "prioritaria",
-          "curriculum_order": 954
+          "curriculum_order": 954,
+          "lamina": "pal_xesto_remember_when"
         },
         {
           "id": "4_5.xuno.s2.tell-a-story",
@@ -662,7 +666,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.51,
           "nivel": "prioritaria",
-          "curriculum_order": 955
+          "curriculum_order": 955,
+          "lamina": "pal_xesto_tell_a_story"
         },
         {
           "id": "3_4.xuno.s2.lovely",
@@ -679,7 +684,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.12,
           "nivel": "frecuente",
-          "curriculum_order": 956
+          "curriculum_order": 956,
+          "lamina": "pal_xesto_lovely"
         },
         {
           "id": "4_5.xuno.s2.achievement",
@@ -696,7 +702,8 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 957
+          "curriculum_order": 957,
+          "lamina": "pal_xesto_achievement"
         },
         {
           "id": "4_5.xuno.s2.browse",
@@ -731,7 +738,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 26.12,
           "nivel": "frecuente",
-          "curriculum_order": 959
+          "curriculum_order": 959,
+          "lamina": "pal_xesto_do_you_remember"
         },
         {
           "id": "4_5.xuno.s2.drawing-folder",
@@ -784,7 +792,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 20.79,
           "nivel": "frecuente",
-          "curriculum_order": 962
+          "curriculum_order": 962,
+          "lamina": "pal_xesto_i_m_taller_now_than_in_september"
         },
         {
           "id": "4_5.xuno.s2.memorable",
@@ -801,7 +810,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 963
+          "curriculum_order": 963,
+          "lamina": "pal_xesto_memorable"
         },
         {
           "id": "4_5.xuno.s2.my-favourite-day-was-the-beach",
@@ -818,7 +828,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 16.85,
           "nivel": "frecuente",
-          "curriculum_order": 964
+          "curriculum_order": 964,
+          "lamina": "pal_xesto_my_favourite_day_was_the_beach"
         },
         {
           "id": "4_5.xuno.s2.proud-of-myself",
@@ -835,7 +846,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 23.09,
           "nivel": "frecuente",
-          "curriculum_order": 965
+          "curriculum_order": 965,
+          "lamina": "pal_xesto_proud_of_myself"
         },
         {
           "id": "4_5.xuno.s2.timeline",
@@ -870,7 +882,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 967
+          "curriculum_order": 967,
+          "lamina": "pal_xesto_we_did_it"
         }
       ]
     },
@@ -954,24 +967,6 @@
           "lamina": "pal_cur_age"
         },
         {
-          "id": "2_3.xuno.s3.under-the-stone",
-          "en": "Under the stone",
-          "gl": "Debaixo da pedra",
-          "es": "Debajo de la piedra",
-          "tprAction": {
-            "gl": "Levantar a pedra e mirar",
-            "es": "Levantar la piedra y mirar"
-          },
-          "category": "complex",
-          "lamina": "pal_under_the_stone",
-          "steam_pillar": "science",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "spatial_logic",
-          "importancia": 26.79,
-          "nivel": "prioritaria",
-          "curriculum_order": 972
-        },
-        {
           "id": "4_5.xuno.s3.big-school",
           "en": "Big school",
           "gl": "Escola dos maiores",
@@ -987,7 +982,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 55.4,
           "nivel": "prioritaria",
-          "curriculum_order": 973
+          "curriculum_order": 972
         },
         {
           "id": "4_5.xuno.s3.cheering-crowd",
@@ -1005,7 +1000,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.29,
           "nivel": "prioritaria",
-          "curriculum_order": 974
+          "curriculum_order": 973
         },
         {
           "id": "4_5.xuno.s3.excited-for-next-year",
@@ -1022,7 +1017,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 28.67,
           "nivel": "prioritaria",
-          "curriculum_order": 975
+          "curriculum_order": 974,
+          "lamina": "pal_xesto_excited_for_next_year"
         },
         {
           "id": "4_5.xuno.s3.farewell-hug",
@@ -1040,7 +1036,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.87,
           "nivel": "prioritaria",
-          "curriculum_order": 976
+          "curriculum_order": 975
         },
         {
           "id": "4_5.xuno.s3.goal",
@@ -1058,7 +1054,7 @@
           "semantic_field": "everyday_world",
           "importancia": 30.09,
           "nivel": "prioritaria",
-          "curriculum_order": 977
+          "curriculum_order": 976
         },
         {
           "id": "4_5.xuno.s3.look-forward",
@@ -1073,9 +1069,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 41.07,
+          "importancia": 48.15,
           "nivel": "prioritaria",
-          "curriculum_order": 978
+          "curriculum_order": 977,
+          "lamina": "pal_xesto_look_forward"
         },
         {
           "id": "4_5.xuno.s3.next-year",
@@ -1092,7 +1089,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.56,
           "nivel": "prioritaria",
-          "curriculum_order": 979
+          "curriculum_order": 978,
+          "lamina": "pal_xesto_next_year"
         },
         {
           "id": "4_5.xuno.s3.ready-for-more",
@@ -1109,7 +1107,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 43.61,
           "nivel": "prioritaria",
-          "curriculum_order": 980
+          "curriculum_order": 979,
+          "lamina": "pal_xesto_ready_for_more"
         },
         {
           "id": "4_5.xuno.s3.receive",
@@ -1127,7 +1126,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.22,
           "nivel": "prioritaria",
-          "curriculum_order": 981
+          "curriculum_order": 980
         },
         {
           "id": "4_5.xuno.s3.see-you-next-year",
@@ -1144,7 +1143,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 32.72,
           "nivel": "prioritaria",
-          "curriculum_order": 982
+          "curriculum_order": 981,
+          "lamina": "pal_xesto_see_you_next_year"
         },
         {
           "id": "4_5.xuno.s3.stand-tall",
@@ -1162,7 +1162,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 51.21,
           "nivel": "prioritaria",
-          "curriculum_order": 983
+          "curriculum_order": 982
         },
         {
           "id": "4_5.xuno.s3.thank-you-for-everything",
@@ -1180,7 +1180,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 31.8,
           "nivel": "prioritaria",
-          "curriculum_order": 984
+          "curriculum_order": 983
         },
         {
           "id": "4_5.xuno.s3.wave-to-families",
@@ -1197,6 +1197,25 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.38,
           "nivel": "prioritaria",
+          "curriculum_order": 984,
+          "lamina": "pal_xesto_wave_to_families"
+        },
+        {
+          "id": "2_3.xuno.s3.under-the-stone",
+          "en": "Under the stone",
+          "gl": "Debaixo da pedra",
+          "es": "Debajo de la piedra",
+          "tprAction": {
+            "gl": "Levantar a pedra e mirar",
+            "es": "Levantar la piedra y mirar"
+          },
+          "category": "complex",
+          "lamina": "pal_under_the_stone",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.79,
+          "nivel": "frecuente",
           "curriculum_order": 985
         },
         {
@@ -1268,7 +1287,8 @@
           "semantic_field": "everyday_world",
           "importancia": 24.21,
           "nivel": "frecuente",
-          "curriculum_order": 989
+          "curriculum_order": 989,
+          "lamina": "pal_xesto_ceremony"
         },
         {
           "id": "4_5.xuno.s3.cheer-hooray",
@@ -1285,7 +1305,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 23.44,
           "nivel": "frecuente",
-          "curriculum_order": 990
+          "curriculum_order": 990,
+          "lamina": "pal_xesto_shout_hooray"
         },
         {
           "id": "4_5.xuno.s3.confident",
@@ -1302,7 +1323,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.28,
           "nivel": "frecuente",
-          "curriculum_order": 991
+          "curriculum_order": 991,
+          "lamina": "pal_xesto_confident"
         },
         {
           "id": "4_5.xuno.s3.hooray-for-us",
@@ -1319,7 +1341,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 992
+          "curriculum_order": 992,
+          "lamina": "pal_xesto_hooray_for_us"
         },
         {
           "id": "4_5.xuno.s3.next-year-we-will-be-the-oldest",
@@ -1336,7 +1359,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 993
+          "curriculum_order": 993,
+          "lamina": "pal_xesto_next_year_we_will_be_the_oldest"
         }
       ]
     },

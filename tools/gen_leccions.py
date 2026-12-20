@@ -37,8 +37,12 @@ import archivo_0_2 as A02  # noqa: E402
 PERMITIDAS = CE.listas()[0]
 # O-20261119-1: en las lecciones ninguna pieza sin lámina. Las que Frank dejó
 # sin imagen (O-20261119-3 y -6) entran por la sesión TPR, no como nuevas aquí.
+# Desde O-20261220-4 tienen lámina (tools/laminas_gesto.py): solo se apartan las
+# que sigan sin ella en assets/content/laminas/palabras_laminas.json.
 SIN_IMAGEN = {l.strip() for l in (Path(__file__).resolve().parent / "tpr_sin_base_aprobadas.txt")
-              .read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
+              .read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")} - set(
+    json.loads((Path(__file__).resolve().parent.parent / "assets/content/laminas/palabras_laminas.json")
+               .read_text(encoding="utf-8"))["pezas"])
 
 C = H.C
 SAIDA = C / "leccions" / "leccions.json"

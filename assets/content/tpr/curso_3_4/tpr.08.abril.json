@@ -26,7 +26,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "colors_shapes",
-          "importancia": 41.92,
+          "importancia": 41.0,
           "nivel": "prioritaria",
           "curriculum_order": 621
         },
@@ -116,7 +116,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 33.13,
+          "importancia": 33.4,
           "nivel": "prioritaria",
           "curriculum_order": 626
         },
@@ -351,7 +351,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 26.32,
           "nivel": "frecuente",
-          "curriculum_order": 639
+          "curriculum_order": 639,
+          "lamina": "pal_xesto_sniff_a_flower"
         },
         {
           "id": "2_3.abril.s1.blade-of-grass",
@@ -430,7 +431,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 46.47,
+          "importancia": 46.27,
           "nivel": "prioritaria",
           "curriculum_order": 643
         },
@@ -503,7 +504,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 30.93,
           "nivel": "prioritaria",
-          "curriculum_order": 647
+          "curriculum_order": 647,
+          "lamina": "pal_xesto_pretty"
         },
         {
           "id": "0_2.abril.s2.drip-drop",
@@ -609,7 +611,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 28.42,
+          "importancia": 27.09,
           "nivel": "prioritaria",
           "curriculum_order": 653
         },
@@ -646,7 +648,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.84,
           "nivel": "frecuente",
-          "curriculum_order": 655
+          "curriculum_order": 655,
+          "lamina": "pal_xesto_small_and_quick"
         },
         {
           "id": "3_4.abril.s2.bloom",
@@ -733,9 +736,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 14.4,
+          "importancia": 18.42,
           "nivel": "frecuente",
-          "curriculum_order": 660
+          "curriculum_order": 660,
+          "lamina": "pal_xesto_slowly_slowly"
         },
         {
           "id": "3_4.abril.s2.sow",
@@ -859,7 +863,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 19.34,
+          "importancia": 18.42,
           "nivel": "frecuente",
           "curriculum_order": 667
         },
@@ -958,7 +962,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 15.0,
+          "importancia": 14.4,
           "nivel": "prioritaria",
           "curriculum_order": 672
         },
@@ -1067,7 +1071,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 30.38,
           "nivel": "prioritaria",
-          "curriculum_order": 678
+          "curriculum_order": 678,
+          "lamina": "pal_xesto_buzz_buzz"
         },
         {
           "id": "3_4.abril.s3.hard-working",
@@ -1192,7 +1197,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.92,
           "nivel": "prioritaria",
-          "curriculum_order": 685
+          "curriculum_order": 685,
+          "lamina": "pal_xesto_curious"
         },
         {
           "id": "0_2.abril.s3.grow-grow-grow",
@@ -1209,7 +1215,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.74,
           "nivel": "prioritaria",
-          "curriculum_order": 686
+          "curriculum_order": 686,
+          "lamina": "pal_xesto_grow_grow_grow"
         },
         {
           "id": "0_2.abril.s3.watch-it-grow",
@@ -1242,9 +1249,28 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 19.21,
-          "nivel": "frecuente",
-          "curriculum_order": 688
+          "importancia": 27.88,
+          "nivel": "prioritaria",
+          "curriculum_order": 688,
+          "lamina": "pal_xesto_breathe_in_slowly"
+        },
+        {
+          "id": "3_4.abril.s3.where-are-you-going",
+          "en": "Where are you going?",
+          "gl": "Onde vas?",
+          "es": "¿Adónde vas?",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Abrir as mans e encoller os ombros",
+            "es": "Abrir las manos y encoger los hombros"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 689,
+          "lamina": "pal_xesto_where_are_you_going"
         },
         {
           "id": "2_3.abril.s3.close-the-book",
@@ -1262,7 +1288,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.75,
           "nivel": "frecuente",
-          "curriculum_order": 689
+          "curriculum_order": 690
         },
         {
           "id": "2_3.abril.s3.finger-on-lips",
@@ -1280,7 +1306,7 @@
           "semantic_field": "body_care",
           "importancia": 25.18,
           "nivel": "frecuente",
-          "curriculum_order": 690
+          "curriculum_order": 691
         },
         {
           "id": "2_3.abril.s3.from-loud-to-quiet",
@@ -1298,7 +1324,7 @@
           "semantic_field": "daily_routines",
           "importancia": 13.57,
           "nivel": "frecuente",
-          "curriculum_order": 691
+          "curriculum_order": 692
         },
         {
           "id": "2_3.abril.s3.shh-baby-s-sleeping",
@@ -1316,7 +1342,7 @@
           "semantic_field": "family_home",
           "importancia": 12.49,
           "nivel": "frecuente",
-          "curriculum_order": 692
+          "curriculum_order": 693
         },
         {
           "id": "3_4.abril.s3.delicate",
@@ -1334,7 +1360,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.84,
           "nivel": "frecuente",
-          "curriculum_order": 693
+          "curriculum_order": 694
         },
         {
           "id": "3_4.abril.s3.slimy",
@@ -1352,7 +1378,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 694
+          "curriculum_order": 695
         },
         {
           "id": "3_4.abril.s3.slow-like-a-snail",
@@ -1369,23 +1395,6 @@
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
           "importancia": 25.22,
-          "nivel": "frecuente",
-          "curriculum_order": 695
-        },
-        {
-          "id": "3_4.abril.s3.where-are-you-going",
-          "en": "Where are you going?",
-          "gl": "Onde vas?",
-          "es": "¿Adónde vas?",
-          "category": "phrase",
-          "tprAction": {
-            "gl": "Abrir as mans e encoller os ombros",
-            "es": "Abrir las manos y encoger los hombros"
-          },
-          "steam_pillar": "core_language",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 23.36,
           "nivel": "frecuente",
           "curriculum_order": 696
         },
@@ -1458,7 +1467,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 700
+          "curriculum_order": 700,
+          "lamina": "pal_xesto_quietly_quietly"
         }
       ]
     },
@@ -1611,7 +1621,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 41.35,
           "nivel": "prioritaria",
-          "curriculum_order": 708
+          "curriculum_order": 708,
+          "lamina": "pal_xesto_free"
         },
         {
           "id": "0_2.abril.s4.finger-on-your-nose",
@@ -1664,7 +1675,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 31.19,
           "nivel": "prioritaria",
-          "curriculum_order": 711
+          "curriculum_order": 711,
+          "lamina": "pal_xesto_open_shut_them"
         },
         {
           "id": "0_2.abril.s4.ten-little-fingers",
@@ -1699,7 +1711,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.82,
           "nivel": "prioritaria",
-          "curriculum_order": 713
+          "curriculum_order": 713,
+          "lamina": "pal_xesto_ready_steady_go"
         },
         {
           "id": "3_4.abril.s4.chase",
@@ -1734,7 +1747,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.67,
           "nivel": "prioritaria",
-          "curriculum_order": 715
+          "curriculum_order": 715,
+          "lamina": "pal_xesto_tap_tap_tap"
         },
         {
           "id": "2_3.abril.s4.hello-little-chick",

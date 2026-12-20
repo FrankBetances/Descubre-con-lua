@@ -80,7 +80,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 38.85,
+          "importancia": 38.63,
           "nivel": "prioritaria",
           "curriculum_order": 202
         },
@@ -193,6 +193,24 @@
           "curriculum_order": 208
         },
         {
+          "id": "4_5.novembro.s1.what-can-you-see-from-here",
+          "en": "What can you see from here?",
+          "gl": "Que ves dende aquí?",
+          "es": "¿Qué ves desde aquí?",
+          "tprAction": {
+            "gl": "Mirar arredor",
+            "es": "Mirar alrededor"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 31.79,
+          "nivel": "prioritaria",
+          "curriculum_order": 209,
+          "lamina": "pal_xesto_what_can_you_see_from_here"
+        },
+        {
           "id": "4_5.novembro.s1.steps",
           "en": "Steps",
           "gl": "Escaleiras",
@@ -206,9 +224,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 27.33,
-          "nivel": "prioritaria",
-          "curriculum_order": 209
+          "importancia": 22.59,
+          "nivel": "frecuente",
+          "curriculum_order": 210
         },
         {
           "id": "2_3.novembro.s1.along-the-path",
@@ -226,7 +244,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 8.34,
           "nivel": "frecuente",
-          "curriculum_order": 210
+          "curriculum_order": 211
         },
         {
           "id": "2_3.novembro.s1.pond-duck",
@@ -244,7 +262,7 @@
           "semantic_field": "nature_matter",
           "importancia": 8.56,
           "nivel": "frecuente",
-          "curriculum_order": 211
+          "curriculum_order": 212
         },
         {
           "id": "4_5.novembro.s1.almost-at-the-top",
@@ -262,7 +280,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 24.94,
           "nivel": "frecuente",
-          "curriculum_order": 212
+          "curriculum_order": 213
         },
         {
           "id": "4_5.novembro.s1.breathtaking",
@@ -279,7 +297,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 213
+          "curriculum_order": 214,
+          "lamina": "pal_xesto_breathtaking"
         },
         {
           "id": "4_5.novembro.s1.chapel",
@@ -297,7 +316,7 @@
           "semantic_field": "everyday_world",
           "importancia": 21.48,
           "nivel": "frecuente",
-          "curriculum_order": 214
+          "curriculum_order": 215
         },
         {
           "id": "4_5.novembro.s1.higher-than-the-houses",
@@ -315,7 +334,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.89,
           "nivel": "frecuente",
-          "curriculum_order": 215
+          "curriculum_order": 216
         },
         {
           "id": "4_5.novembro.s1.hike",
@@ -333,7 +352,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 216
+          "curriculum_order": 217
         },
         {
           "id": "4_5.novembro.s1.look-into-the-distance",
@@ -351,7 +370,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.22,
           "nivel": "frecuente",
-          "curriculum_order": 217
+          "curriculum_order": 218
         },
         {
           "id": "4_5.novembro.s1.panorama",
@@ -369,7 +388,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 218
+          "curriculum_order": 219
         },
         {
           "id": "4_5.novembro.s1.slope",
@@ -387,7 +406,7 @@
           "semantic_field": "building_objects",
           "importancia": 21.97,
           "nivel": "frecuente",
-          "curriculum_order": 219
+          "curriculum_order": 220
         },
         {
           "id": "4_5.novembro.s1.up-the-hill-and-down-again",
@@ -404,7 +423,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 220
+          "curriculum_order": 221,
+          "lamina": "pal_xesto_up_the_hill_and_down_again"
         },
         {
           "id": "4_5.novembro.s1.uphill",
@@ -422,7 +442,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 221
+          "curriculum_order": 222
         },
         {
           "id": "4_5.novembro.s1.viewpoint",
@@ -439,23 +459,6 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 8.67,
-          "nivel": "frecuente",
-          "curriculum_order": 222
-        },
-        {
-          "id": "4_5.novembro.s1.what-can-you-see-from-here",
-          "en": "What can you see from here?",
-          "gl": "Que ves dende aquí?",
-          "es": "¿Qué ves desde aquí?",
-          "tprAction": {
-            "gl": "Mirar arredor",
-            "es": "Mirar alrededor"
-          },
-          "category": "phrase",
-          "steam_pillar": "science",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "spatial_logic",
-          "importancia": 20.79,
           "nivel": "frecuente",
           "curriculum_order": 223
         }
@@ -482,7 +485,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 34.85,
+          "importancia": 34.39,
           "nivel": "prioritaria",
           "curriculum_order": 224
         },
@@ -517,7 +520,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 47.18,
+          "importancia": 56.08,
           "nivel": "prioritaria",
           "curriculum_order": 226,
           "lamina": "pal_cur_strong"
@@ -536,7 +539,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 52.02,
+          "importancia": 47.6,
           "nivel": "prioritaria",
           "curriculum_order": 227
         },
@@ -572,7 +575,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 65.73,
+          "importancia": 66.75,
           "nivel": "prioritaria",
           "curriculum_order": 229
         },
@@ -591,7 +594,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 29.53,
           "nivel": "prioritaria",
-          "curriculum_order": 230
+          "curriculum_order": 230,
+          "lamina": "pal_xesto_ancient"
         },
         {
           "id": "4_5.novembro.s2.count-rings",
@@ -607,7 +611,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 57.65,
+          "importancia": 54.52,
           "nivel": "prioritaria",
           "curriculum_order": 231
         },
@@ -842,7 +846,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "frecuente",
-          "curriculum_order": 244
+          "curriculum_order": 244,
+          "lamina": "pal_xesto_how_old_is_this_tree"
         },
         {
           "id": "4_5.novembro.s2.knobbly",
@@ -895,7 +900,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 21.97,
           "nivel": "frecuente",
-          "curriculum_order": 247
+          "curriculum_order": 247,
+          "lamina": "pal_xesto_mighty"
         },
         {
           "id": "4_5.novembro.s2.roots",
@@ -1046,27 +1052,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 36.67,
+          "importancia": 36.47,
           "nivel": "prioritaria",
           "curriculum_order": 255
-        },
-        {
-          "id": "2_3.novembro.s3.big-steps-and-little-steps",
-          "en": "Big steps and little steps",
-          "gl": "Pasos grandes e pequenos",
-          "es": "Pasos grandes y pequeños",
-          "tprAction": {
-            "gl": "Alternar pasos longos e curtos",
-            "es": "Alternar pasos largos y cortos"
-          },
-          "category": "complex",
-          "lamina": "pal_big_steps_and_little_steps",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 36.39,
-          "nivel": "prioritaria",
-          "curriculum_order": 256
         },
         {
           "id": "2_3.novembro.s3.heavy-steps",
@@ -1084,7 +1072,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 39.46,
           "nivel": "prioritaria",
-          "curriculum_order": 257
+          "curriculum_order": 256
         },
         {
           "id": "2_3.novembro.s3.light-steps",
@@ -1102,7 +1090,7 @@
           "semantic_field": "daily_routines",
           "importancia": 41.69,
           "nivel": "prioritaria",
-          "curriculum_order": 258
+          "curriculum_order": 257
         },
         {
           "id": "4_5.novembro.s3.bug-hotel",
@@ -1118,9 +1106,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 32.93,
+          "importancia": 31.28,
           "nivel": "prioritaria",
-          "curriculum_order": 259
+          "curriculum_order": 258
         },
         {
           "id": "4_5.novembro.s3.hard-shelled",
@@ -1138,7 +1126,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 39.29,
           "nivel": "prioritaria",
-          "curriculum_order": 260
+          "curriculum_order": 259
         },
         {
           "id": "4_5.novembro.s3.hidden-under",
@@ -1156,7 +1144,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 51.74,
           "nivel": "prioritaria",
-          "curriculum_order": 261
+          "curriculum_order": 260
         },
         {
           "id": "4_5.novembro.s3.leaf-litter",
@@ -1174,7 +1162,7 @@
           "semantic_field": "nature_matter",
           "importancia": 31.4,
           "nivel": "prioritaria",
-          "curriculum_order": 262
+          "curriculum_order": 261
         },
         {
           "id": "4_5.novembro.s3.look-closely",
@@ -1192,7 +1180,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 45.23,
           "nivel": "prioritaria",
-          "curriculum_order": 263
+          "curriculum_order": 262
         },
         {
           "id": "4_5.novembro.s3.look-under-the-log",
@@ -1210,7 +1198,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 31.24,
           "nivel": "prioritaria",
-          "curriculum_order": 264
+          "curriculum_order": 263
         },
         {
           "id": "4_5.novembro.s3.magnifying-glass",
@@ -1228,7 +1216,7 @@
           "semantic_field": "tools_tech",
           "importancia": 35.2,
           "nivel": "prioritaria",
-          "curriculum_order": 265
+          "curriculum_order": 264
         },
         {
           "id": "4_5.novembro.s3.many-legged",
@@ -1246,7 +1234,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 45.83,
           "nivel": "prioritaria",
-          "curriculum_order": 266
+          "curriculum_order": 265
         },
         {
           "id": "4_5.novembro.s3.put-it-back-gently",
@@ -1263,7 +1251,44 @@
           "semantic_field": "body_care",
           "importancia": 28.51,
           "nivel": "prioritaria",
-          "curriculum_order": 267
+          "curriculum_order": 266,
+          "lamina": "pal_xesto_put_it_back_gently"
+        },
+        {
+          "id": "4_5.novembro.s3.how-many-legs-has-it-got",
+          "en": "How many legs has it got?",
+          "gl": "Cantas patas ten?",
+          "es": "¿Cuántas patas tiene?",
+          "tprAction": {
+            "gl": "Contar dedos",
+            "es": "Contar dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 267,
+          "lamina": "pal_xesto_how_many_legs_has_it_got"
+        },
+        {
+          "id": "2_3.novembro.s3.big-steps-and-little-steps",
+          "en": "Big steps and little steps",
+          "gl": "Pasos grandes e pequenos",
+          "es": "Pasos grandes y pequeños",
+          "tprAction": {
+            "gl": "Alternar pasos longos e curtos",
+            "es": "Alternar pasos largos y cortos"
+          },
+          "category": "complex",
+          "lamina": "pal_big_steps_and_little_steps",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 18.76,
+          "nivel": "frecuente",
+          "curriculum_order": 268
         },
         {
           "id": "2_3.novembro.s3.boot-print",
@@ -1281,7 +1306,7 @@
           "semantic_field": "music_art",
           "importancia": 9.82,
           "nivel": "frecuente",
-          "curriculum_order": 268
+          "curriculum_order": 269
         },
         {
           "id": "4_5.novembro.s3.be-gentle-with-bugs",
@@ -1299,7 +1324,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 15.93,
           "nivel": "frecuente",
-          "curriculum_order": 269
+          "curriculum_order": 270
         },
         {
           "id": "4_5.novembro.s3.bigger-than-an-ant-smaller-than-a-mouse",
@@ -1317,7 +1342,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 270
+          "curriculum_order": 271
         },
         {
           "id": "4_5.novembro.s3.centipede",
@@ -1335,7 +1360,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 271
+          "curriculum_order": 272
         },
         {
           "id": "4_5.novembro.s3.curl-into-a-ball",
@@ -1353,7 +1378,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.95,
           "nivel": "frecuente",
-          "curriculum_order": 272
+          "curriculum_order": 273
         },
         {
           "id": "4_5.novembro.s3.dig-tunnels",
@@ -1371,7 +1396,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.4,
           "nivel": "frecuente",
-          "curriculum_order": 273
+          "curriculum_order": 274
         },
         {
           "id": "4_5.novembro.s3.earthworm",
@@ -1388,23 +1413,6 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "importancia": 8.67,
-          "nivel": "frecuente",
-          "curriculum_order": 274
-        },
-        {
-          "id": "4_5.novembro.s3.how-many-legs-has-it-got",
-          "en": "How many legs has it got?",
-          "gl": "Cantas patas ten?",
-          "es": "¿Cuántas patas tiene?",
-          "tprAction": {
-            "gl": "Contar dedos",
-            "es": "Contar dedos"
-          },
-          "category": "phrase",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 18.34,
           "nivel": "frecuente",
           "curriculum_order": 275
         },
@@ -1477,7 +1485,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 279
+          "curriculum_order": 279,
+          "lamina": "pal_xesto_wriggly"
         }
       ]
     },
@@ -1502,7 +1511,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "colors_shapes",
-          "importancia": 57.51,
+          "importancia": 57.36,
           "nivel": "prioritaria",
           "curriculum_order": 280
         },
@@ -1520,7 +1529,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 59.28,
+          "importancia": 58.36,
           "curriculum_order": 281,
           "lamina": "pal_cur_dark_green"
         },
@@ -1647,7 +1656,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 56.2,
           "nivel": "prioritaria",
-          "curriculum_order": 288
+          "curriculum_order": 288,
+          "lamina": "pal_xesto_found_one"
         },
         {
           "id": "4_5.novembro.s4.leaf-rubbing",
@@ -1808,7 +1818,8 @@
           "semantic_field": "colors_shapes",
           "importancia": 23.42,
           "nivel": "frecuente",
-          "curriculum_order": 297
+          "curriculum_order": 297,
+          "lamina": "pal_xesto_can_you_find_something_red"
         },
         {
           "id": "4_5.novembro.s4.collect-leaves",

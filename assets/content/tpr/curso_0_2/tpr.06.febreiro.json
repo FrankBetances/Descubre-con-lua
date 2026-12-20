@@ -62,7 +62,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 69.98,
+          "importancia": 69.91,
           "nivel": "frecuente",
           "curriculum_order": 360
         },
@@ -134,7 +134,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
-          "importancia": 44.48,
+          "importancia": 39.05,
           "nivel": "frecuente",
           "curriculum_order": 364
         },
@@ -242,7 +242,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 16.05,
+          "importancia": 14.4,
           "nivel": "frecuente",
           "curriculum_order": 370
         },
@@ -359,7 +359,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 51.5,
+          "importancia": 51.34,
           "nivel": "frecuente",
           "curriculum_order": 376
         },
@@ -413,7 +413,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 50.57,
+          "importancia": 48.92,
           "nivel": "frecuente",
           "curriculum_order": 379
         },
@@ -468,7 +468,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 382
+          "curriculum_order": 382,
+          "lamina": "pal_xesto_bouncy"
         },
         {
           "id": "0_2.febreiro.s2.dizzy",
@@ -520,7 +521,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 34.74,
+          "importancia": 29.31,
           "nivel": "frecuente",
           "curriculum_order": 385
         },
@@ -611,7 +612,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 10.07,
           "nivel": "frecuente",
-          "curriculum_order": 390
+          "curriculum_order": 390,
+          "lamina": "pal_xesto_whee"
         },
         {
           "id": "0_2.febreiro.s2.whirl",
@@ -744,7 +746,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 28.56,
+          "importancia": 25.36,
           "nivel": "frecuente",
           "curriculum_order": 397
         },
@@ -761,9 +763,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 17.34,
+          "importancia": 17.72,
           "nivel": "frecuente",
-          "curriculum_order": 398
+          "curriculum_order": 398,
+          "lamina": "pal_xesto_found"
         },
         {
           "id": "0_2.febreiro.s3.gone",
@@ -780,7 +783,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 16.05,
           "nivel": "frecuente",
-          "curriculum_order": 399
+          "curriculum_order": 399,
+          "lamina": "pal_xesto_gone"
         },
         {
           "id": "0_2.febreiro.s3.hidden-away",
@@ -869,7 +873,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 404
+          "curriculum_order": 404,
+          "lamina": "pal_xesto_surprising"
         },
         {
           "id": "0_2.febreiro.s3.tunnel",
@@ -885,7 +890,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 36.82,
+          "importancia": 36.28,
           "nivel": "frecuente",
           "curriculum_order": 405
         },
@@ -1075,7 +1080,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.06,
           "nivel": "frecuente",
-          "curriculum_order": 415
+          "curriculum_order": 415,
+          "lamina": "pal_xesto_merry_tune"
         },
         {
           "id": "0_2.febreiro.s4.nursery-rhyme",
@@ -1145,7 +1151,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 16.51,
+          "importancia": 13.01,
           "nivel": "frecuente",
           "curriculum_order": 419
         },
@@ -1163,7 +1169,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 37.79,
+          "importancia": 36.14,
           "nivel": "frecuente",
           "curriculum_order": 420
         },

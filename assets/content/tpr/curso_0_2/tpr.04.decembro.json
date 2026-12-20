@@ -728,7 +728,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 18.08,
+          "importancia": 20.62,
           "nivel": "frecuente",
           "curriculum_order": 260
         },
@@ -917,7 +917,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 50.31,
+          "importancia": 50.22,
           "nivel": "prioritaria",
           "curriculum_order": 270
         },
@@ -972,7 +972,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 56.99,
           "nivel": "frecuente",
-          "curriculum_order": 273
+          "curriculum_order": 273,
+          "lamina": "pal_xesto_open_up"
         },
         {
           "id": "0_2.decembro.s4.blow-kisses",
@@ -1061,7 +1062,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.46,
           "nivel": "frecuente",
-          "curriculum_order": 278
+          "curriculum_order": 278,
+          "lamina": "pal_xesto_merry"
         },
         {
           "id": "0_2.decembro.s4.pass-around",
@@ -1078,7 +1080,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 29.4,
           "nivel": "frecuente",
-          "curriculum_order": 279
+          "curriculum_order": 279,
+          "lamina": "pal_xesto_pass_around"
         },
         {
           "id": "0_2.decembro.s4.shiny-paper",

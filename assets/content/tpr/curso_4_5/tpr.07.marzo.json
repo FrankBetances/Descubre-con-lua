@@ -80,7 +80,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 33.31,
+          "importancia": 29.81,
           "curriculum_order": 607,
           "lamina": "pal_cur_salt"
         },
@@ -153,7 +153,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.88,
           "nivel": "prioritaria",
-          "curriculum_order": 611
+          "curriculum_order": 611,
+          "lamina": "pal_xesto_guess_the_taste"
         },
         {
           "id": "4_5.marzo.s1.pull-a-face",
@@ -295,7 +296,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 10.07,
+          "importancia": 8.67,
           "nivel": "frecuente",
           "curriculum_order": 619
         },
@@ -332,7 +333,8 @@
           "semantic_field": "everyday_world",
           "importancia": 19.38,
           "nivel": "frecuente",
-          "curriculum_order": 621
+          "curriculum_order": 621,
+          "lamina": "pal_xesto_flavour"
         },
         {
           "id": "4_5.marzo.s1.honey-is-sweeter-than-lemon",
@@ -367,7 +369,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 623
+          "curriculum_order": 623,
+          "lamina": "pal_xesto_is_it_sweet_or_sour"
         },
         {
           "id": "4_5.marzo.s1.mild",
@@ -384,7 +387,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.04,
           "nivel": "frecuente",
-          "curriculum_order": 624
+          "curriculum_order": 624,
+          "lamina": "pal_xesto_mild"
         },
         {
           "id": "4_5.marzo.s1.savour",
@@ -419,7 +423,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 626
+          "curriculum_order": 626,
+          "lamina": "pal_xesto_sourer"
         },
         {
           "id": "4_5.marzo.s1.spice",
@@ -526,7 +531,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 632
+          "curriculum_order": 632,
+          "lamina": "pal_xesto_yuck_or_yum"
         }
       ]
     },
@@ -551,7 +557,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 38.84,
+          "importancia": 35.34,
           "curriculum_order": 633,
           "lamina": "pal_large"
         },
@@ -587,7 +593,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 47.38,
+          "importancia": 47.16,
           "nivel": "prioritaria",
           "curriculum_order": 635
         },
@@ -768,7 +774,8 @@
           "semantic_field": "everyday_world",
           "importancia": 45.5,
           "nivel": "prioritaria",
-          "curriculum_order": 645
+          "curriculum_order": 645,
+          "lamina": "pal_xesto_size"
         },
         {
           "id": "4_5.marzo.s2.bigger",
@@ -803,7 +810,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 15.54,
           "nivel": "frecuente",
-          "curriculum_order": 647
+          "curriculum_order": 647,
+          "lamina": "pal_xesto_biggest"
         },
         {
           "id": "4_5.marzo.s2.giant-shoe",
@@ -946,7 +954,8 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 655
+          "curriculum_order": 655,
+          "lamina": "pal_xesto_staircase"
         },
         {
           "id": "4_5.marzo.s2.tiny-shoe",
@@ -981,7 +990,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.58,
           "nivel": "frecuente",
-          "curriculum_order": 657
+          "curriculum_order": 657,
+          "lamina": "pal_xesto_which_is_the_biggest"
         }
       ]
     },
@@ -1042,7 +1052,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 48.28,
+          "importancia": 47.32,
           "nivel": "prioritaria",
           "curriculum_order": 660
         },
@@ -1097,7 +1107,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 29.59,
           "nivel": "prioritaria",
-          "curriculum_order": 663
+          "curriculum_order": 663,
+          "lamina": "pal_xesto_can_i_have_more_peas"
         },
         {
           "id": "4_5.marzo.s3.eat-your-greens",
@@ -1204,7 +1215,26 @@
           "semantic_field": "colors_shapes",
           "importancia": 27.81,
           "nivel": "prioritaria",
-          "curriculum_order": 669
+          "curriculum_order": 669,
+          "lamina": "pal_xesto_what_colour_is_broccoli"
+        },
+        {
+          "id": "4_5.marzo.s3.vegetables-make-us-strong",
+          "en": "Vegetables make us strong",
+          "gl": "As verduras fannos fortes",
+          "es": "Las verduras nos hacen fuertes",
+          "tprAction": {
+            "gl": "Poñer os brazos fortes",
+            "es": "Poner los brazos fuertes"
+          },
+          "category": "complex",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 38.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 670,
+          "lamina": "pal_xesto_vegetables_make_us_strong"
         },
         {
           "id": "2_3.marzo.s3.pyramid",
@@ -1222,7 +1252,7 @@
           "semantic_field": "everyday_world",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 670
+          "curriculum_order": 671
         },
         {
           "id": "4_5.marzo.s3.beans",
@@ -1238,9 +1268,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 10.07,
+          "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 671
+          "curriculum_order": 672
         },
         {
           "id": "4_5.marzo.s3.boil",
@@ -1258,7 +1288,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 20.08,
           "nivel": "frecuente",
-          "curriculum_order": 672
+          "curriculum_order": 673
         },
         {
           "id": "4_5.marzo.s3.broccoli",
@@ -1276,7 +1306,7 @@
           "semantic_field": "nature_matter",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 673
+          "curriculum_order": 674
         },
         {
           "id": "4_5.marzo.s3.grate",
@@ -1294,7 +1324,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 674
+          "curriculum_order": 675
         },
         {
           "id": "4_5.marzo.s3.homemade",
@@ -1311,7 +1341,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 675
+          "curriculum_order": 676,
+          "lamina": "pal_xesto_homemade"
         },
         {
           "id": "4_5.marzo.s3.lentils",
@@ -1329,7 +1360,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 676
+          "curriculum_order": 677
         },
         {
           "id": "4_5.marzo.s3.nutritious",
@@ -1347,7 +1378,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 677
+          "curriculum_order": 678
         },
         {
           "id": "4_5.marzo.s3.peas",
@@ -1365,7 +1396,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 678
+          "curriculum_order": 679
         },
         {
           "id": "4_5.marzo.s3.peel-a-carrot",
@@ -1382,23 +1413,6 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "importancia": 17.24,
-          "nivel": "frecuente",
-          "curriculum_order": 679
-        },
-        {
-          "id": "4_5.marzo.s3.vegetables-make-us-strong",
-          "en": "Vegetables make us strong",
-          "gl": "As verduras fannos fortes",
-          "es": "Las verduras nos hacen fuertes",
-          "tprAction": {
-            "gl": "Poñer os brazos fortes",
-            "es": "Poner los brazos fuertes"
-          },
-          "category": "complex",
-          "steam_pillar": "engineering",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 24.25,
           "nivel": "frecuente",
           "curriculum_order": 680
         },
@@ -1417,7 +1431,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 681
+          "curriculum_order": 681,
+          "lamina": "pal_xesto_wholesome"
         }
       ]
     },
@@ -1442,7 +1457,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.35,
+          "importancia": 36.63,
           "nivel": "prioritaria",
           "curriculum_order": 682
         },
@@ -1495,7 +1510,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 31.28,
+          "importancia": 29.88,
           "nivel": "prioritaria",
           "curriculum_order": 685,
           "lamina": "pal_cur_price"
@@ -1713,7 +1728,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.15,
           "nivel": "frecuente",
-          "curriculum_order": 697
+          "curriculum_order": 697,
+          "lamina": "pal_xesto_pass_it_please"
         },
         {
           "id": "2_3.marzo.s4.pass-the-plate",
@@ -1784,7 +1800,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.24,
           "nivel": "frecuente",
-          "curriculum_order": 701
+          "curriculum_order": 701,
+          "lamina": "pal_xesto_cheap"
         },
         {
           "id": "4_5.marzo.s4.coin",
@@ -1819,7 +1836,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.1,
           "nivel": "frecuente",
-          "curriculum_order": 703
+          "curriculum_order": 703,
+          "lamina": "pal_xesto_expensive"
         },
         {
           "id": "4_5.marzo.s4.fresh-from-the-farm",
@@ -1854,7 +1872,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.36,
           "nivel": "frecuente",
-          "curriculum_order": 705
+          "curriculum_order": 705,
+          "lamina": "pal_xesto_how_much_is_it"
         },
         {
           "id": "4_5.marzo.s4.kilo",
@@ -1871,7 +1890,8 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 706
+          "curriculum_order": 706,
+          "lamina": "pal_xesto_kilo"
         },
         {
           "id": "4_5.marzo.s4.market-stall",
@@ -1942,7 +1962,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 710
+          "curriculum_order": 710,
+          "lamina": "pal_xesto_the_bag_is_heavier_with_potatoes"
         }
       ]
     }

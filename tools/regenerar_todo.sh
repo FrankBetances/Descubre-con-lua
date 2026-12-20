@@ -12,6 +12,7 @@ python3 tools/gen_hogar.py
 python3 tools/gen_reto_irmans.py
 python3 tools/gen_escenas_retos.py
 python3 tools/gen_laminas_palabras.py
+python3 tools/gen_escenas.py
 python3 tools/xera_ponte_ao_dia.py
 python3 tools/curriculo/sincronizar_importancia.py
 python3 tools/curriculo/niveles_por_importancia.py

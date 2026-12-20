@@ -62,7 +62,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 14.4,
+          "importancia": 13.74,
           "curriculum_order": 405,
           "lamina": "pal_cur_building"
         },
@@ -189,7 +189,8 @@
           "semantic_field": "everyday_world",
           "importancia": 29.58,
           "nivel": "prioritaria",
-          "curriculum_order": 412
+          "curriculum_order": 412,
+          "lamina": "pal_xesto_street_sign"
         },
         {
           "id": "4_5.xaneiro.s1.town-hall",
@@ -259,7 +260,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 33.06,
+          "importancia": 38.09,
           "nivel": "prioritaria",
           "curriculum_order": 416
         },
@@ -458,7 +459,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 427
+          "curriculum_order": 427,
+          "lamina": "pal_xesto_we_found_it"
         },
         {
           "id": "4_5.xaneiro.s1.where-are-we-on-the-map",
@@ -475,7 +477,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 428
+          "curriculum_order": 428,
+          "lamina": "pal_xesto_where_are_we_on_the_map"
         }
       ]
     },
@@ -680,7 +683,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 33.17,
+          "importancia": 31.52,
           "nivel": "prioritaria",
           "curriculum_order": 439
         },
@@ -699,7 +702,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 41.02,
           "nivel": "prioritaria",
-          "curriculum_order": 440
+          "curriculum_order": 440,
+          "lamina": "pal_xesto_over_or_under"
         },
         {
           "id": "4_5.xaneiro.s2.rope-bridge",
@@ -788,7 +792,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 29.39,
           "nivel": "prioritaria",
-          "curriculum_order": 445
+          "curriculum_order": 445,
+          "lamina": "pal_xesto_well_done_explorer"
         },
         {
           "id": "2_3.xaneiro.s2.fire-engine",
@@ -1101,7 +1106,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 34.98,
+          "importancia": 33.33,
           "nivel": "prioritaria",
           "curriculum_order": 462
         },
@@ -1156,7 +1161,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.82,
           "nivel": "prioritaria",
-          "curriculum_order": 465
+          "curriculum_order": 465,
+          "lamina": "pal_xesto_next_stop_please"
         },
         {
           "id": "4_5.xaneiro.s3.on-time",
@@ -1173,7 +1179,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 61.87,
           "nivel": "prioritaria",
-          "curriculum_order": 466
+          "curriculum_order": 466,
+          "lamina": "pal_xesto_on_time"
         },
         {
           "id": "4_5.xaneiro.s3.seat-belts-on-please",
@@ -1190,7 +1197,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 33.07,
           "nivel": "prioritaria",
-          "curriculum_order": 467
+          "curriculum_order": 467,
+          "lamina": "pal_xesto_seat_belts_on_please"
         },
         {
           "id": "4_5.xaneiro.s3.transfer",
@@ -1207,7 +1215,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.71,
           "nivel": "prioritaria",
-          "curriculum_order": 468
+          "curriculum_order": 468,
+          "lamina": "pal_xesto_transfer"
         },
         {
           "id": "2_3.xaneiro.s3.narrow-street",
@@ -1368,7 +1377,8 @@
           "semantic_field": "tools_tech",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 477
+          "curriculum_order": 477,
+          "lamina": "pal_xesto_timetable"
         },
         {
           "id": "4_5.xaneiro.s3.tram",
@@ -1403,7 +1413,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 16.85,
           "nivel": "frecuente",
-          "curriculum_order": 479
+          "curriculum_order": 479,
+          "lamina": "pal_xesto_which_bus_goes_to_the_beach"
         }
       ]
     },
@@ -1572,7 +1583,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 55.44,
+          "importancia": 50.1,
           "nivel": "prioritaria",
           "curriculum_order": 488
         },
@@ -1645,7 +1656,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 10.79,
           "nivel": "frecuente",
-          "curriculum_order": 492
+          "curriculum_order": 492,
+          "lamina": "pal_xesto_knock_knock"
         },
         {
           "id": "3_4.xaneiro.s4.tidy",
@@ -1734,7 +1746,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 497
+          "curriculum_order": 497,
+          "lamina": "pal_xesto_diligent"
         },
         {
           "id": "4_5.xaneiro.s4.i-want-to-be-a-baker",
@@ -1751,7 +1764,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 498
+          "curriculum_order": 498,
+          "lamina": "pal_xesto_i_want_to_be_a_baker"
         },
         {
           "id": "4_5.xaneiro.s4.knead",
@@ -1840,7 +1854,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 503
+          "curriculum_order": 503,
+          "lamina": "pal_xesto_useful"
         },
         {
           "id": "4_5.xaneiro.s4.vet",
@@ -1875,7 +1890,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 505
+          "curriculum_order": 505,
+          "lamina": "pal_xesto_what_do_you_want_to_be"
         }
       ]
     }

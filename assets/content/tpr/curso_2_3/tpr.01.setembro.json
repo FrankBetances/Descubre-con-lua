@@ -26,7 +26,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 50.18,
+          "importancia": 50.39,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 45.85,
+          "importancia": 45.14,
           "curriculum_order": 2,
           "lamina": "pal_cur_bag"
         },
@@ -225,7 +225,8 @@
           "semantic_field": "body_care",
           "importancia": 51.54,
           "nivel": "prioritaria",
-          "curriculum_order": 12
+          "curriculum_order": 12,
+          "lamina": "pal_xesto_welcome_back"
         },
         {
           "id": "2_3.setembro.s1.lunchbox",
@@ -340,7 +341,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 43.57,
+          "importancia": 38.21,
           "curriculum_order": 18,
           "lamina": "pal_fun"
         },
@@ -357,7 +358,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 62.45,
+          "importancia": 63.8,
           "nivel": "prioritaria",
           "curriculum_order": 19,
           "lamina": "pal_cur_play"
@@ -376,7 +377,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 54.5,
+          "importancia": 53.96,
           "nivel": "prioritaria",
           "curriculum_order": 20
         },
@@ -431,7 +432,8 @@
           "semantic_field": "building_objects",
           "importancia": 32.65,
           "nivel": "prioritaria",
-          "curriculum_order": 23
+          "curriculum_order": 23,
+          "lamina": "pal_xesto_building_blocks"
         },
         {
           "id": "2_3.setembro.s2.play-dough",
@@ -466,7 +468,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 48.38,
           "nivel": "prioritaria",
-          "curriculum_order": 25
+          "curriculum_order": 25,
+          "lamina": "pal_xesto_stack_up"
         },
         {
           "id": "2_3.setembro.s2.take-turns",
@@ -573,7 +576,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 31
+          "curriculum_order": 31,
+          "lamina": "pal_xesto_considerate"
         },
         {
           "id": "2_3.setembro.s2.sharing",
@@ -590,7 +594,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 32
+          "curriculum_order": 32,
+          "lamina": "pal_xesto_sharing"
         },
         {
           "id": "2_3.setembro.s2.tea-set",
@@ -669,7 +674,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "nivel": "prioritaria",
-          "importancia": 49.76,
+          "importancia": 50.34,
           "curriculum_order": 36,
           "lamina": "pal_cur_away"
         },
@@ -706,7 +711,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 69.24,
+          "importancia": 69.09,
           "nivel": "prioritaria",
           "curriculum_order": 38
         },
@@ -1004,7 +1009,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 54
+          "curriculum_order": 54,
+          "lamina": "pal_xesto_caring"
         },
         {
           "id": "2_3.setembro.s4.helper",

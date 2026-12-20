@@ -8073,7 +8073,7 @@
      "opciones": [
       "dog",
       "cat",
-      "basket"
+      "woof"
      ]
     },
     {
@@ -8087,8 +8087,8 @@
      ],
      "respuesta": "cat",
      "opciones": [
+      "woof",
       "basket",
-      "ball",
       "cat"
      ]
     },
@@ -8103,9 +8103,9 @@
      ],
      "respuesta": "ball",
      "opciones": [
-      "milk",
+      "basket",
       "ball",
-      "basket"
+      "woof"
      ]
     },
     {
@@ -8120,8 +8120,8 @@
      "respuesta": "milk",
      "opciones": [
       "milk",
-      "ball",
-      "soft"
+      "basket",
+      "ball"
      ]
     },
     {
@@ -8135,8 +8135,8 @@
      ],
      "respuesta": "basket",
      "opciones": [
+      "milk",
       "soft",
-      "bell",
       "basket"
      ]
     },
@@ -8236,7 +8236,7 @@
      "clave": "woof",
      "id": "0_2.xaneiro.s1.woof",
      "en": "Woof",
-     "lamina": null,
+     "lamina": "pal_xesto_woof",
      "significado": {
       "gl": "Ladrar",
       "es": "Ladrar"
@@ -8264,7 +8264,8 @@
       {
        "en": "Woof",
        "gl": "Ladrar",
-       "es": "Ladrar"
+       "es": "Ladrar",
+       "lamina": "pal_xesto_woof"
       },
       {
        "en": "Basket",

@@ -153,7 +153,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.08,
           "nivel": "prioritaria",
-          "curriculum_order": 439
+          "curriculum_order": 439,
+          "lamina": "pal_xesto_clever"
         },
         {
           "id": "3_4.febreiro.s1.like-a-cat",
@@ -188,7 +189,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 29.89,
           "nivel": "prioritaria",
-          "curriculum_order": 441
+          "curriculum_order": 441,
+          "lamina": "pal_xesto_where_did_i_go"
         },
         {
           "id": "3_4.febreiro.s1.bark",
@@ -295,7 +297,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 447
+          "curriculum_order": 447,
+          "lamina": "pal_xesto_playful"
         },
         {
           "id": "3_4.febreiro.s1.turtle",
@@ -384,7 +387,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 452
+          "curriculum_order": 452,
+          "lamina": "pal_xesto_grrr_grrr"
         },
         {
           "id": "2_3.febreiro.s1.hop-like-a-kangaroo",
@@ -594,24 +598,6 @@
           "curriculum_order": 463
         },
         {
-          "id": "2_3.febreiro.s2.big-mouth-hippo",
-          "en": "Big mouth, hippo!",
-          "gl": "Boca grande, hipopótamo!",
-          "es": "¡Boca grande, hipopótamo!",
-          "tprAction": {
-            "gl": "Abrir a boca moito",
-            "es": "Abrir mucho la boca"
-          },
-          "category": "phrase",
-          "lamina": "pal_big_mouth_hippo",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "body_care",
-          "importancia": 26.94,
-          "nivel": "prioritaria",
-          "curriculum_order": 464
-        },
-        {
           "id": "2_3.febreiro.s2.hot-and-sticky",
           "en": "Hot and sticky",
           "gl": "Quente e húmido",
@@ -627,7 +613,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 41.95,
           "nivel": "prioritaria",
-          "curriculum_order": 465
+          "curriculum_order": 464
         },
         {
           "id": "0_2.febreiro.s2.back-and-forth",
@@ -645,7 +631,7 @@
           "semantic_field": "body_care",
           "importancia": 29.28,
           "nivel": "prioritaria",
-          "curriculum_order": 466
+          "curriculum_order": 465
         },
         {
           "id": "0_2.febreiro.s2.rock-to-and-fro",
@@ -663,6 +649,24 @@
           "semantic_field": "daily_routines",
           "importancia": 30.0,
           "nivel": "prioritaria",
+          "curriculum_order": 466
+        },
+        {
+          "id": "2_3.febreiro.s2.big-mouth-hippo",
+          "en": "Big mouth, hippo!",
+          "gl": "Boca grande, hipopótamo!",
+          "es": "¡Boca grande, hipopótamo!",
+          "tprAction": {
+            "gl": "Abrir a boca moito",
+            "es": "Abrir mucho la boca"
+          },
+          "category": "phrase",
+          "lamina": "pal_big_mouth_hippo",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 26.94,
+          "nivel": "frecuente",
           "curriculum_order": 467
         },
         {
@@ -698,7 +702,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 22.79,
           "nivel": "frecuente",
-          "curriculum_order": 469
+          "curriculum_order": 469,
+          "lamina": "pal_xesto_who_lives_here"
         },
         {
           "id": "3_4.febreiro.s2.gallop",
@@ -1010,9 +1015,10 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 37.19,
+          "importancia": 51.21,
           "nivel": "prioritaria",
-          "curriculum_order": 486
+          "curriculum_order": 486,
+          "lamina": "pal_xesto_here_i_am"
         },
         {
           "id": "0_2.febreiro.s3.in-and-out",
@@ -1064,7 +1070,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
-          "importancia": 40.32,
+          "importancia": 38.67,
           "nivel": "prioritaria",
           "curriculum_order": 489
         },
@@ -1119,7 +1125,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 29.24,
           "nivel": "prioritaria",
-          "curriculum_order": 492
+          "curriculum_order": 492,
+          "lamina": "pal_xesto_where_s_teddy"
         },
         {
           "id": "3_4.febreiro.s3.scratch",
@@ -1190,7 +1197,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 15.52,
           "nivel": "frecuente",
-          "curriculum_order": 496
+          "curriculum_order": 496,
+          "lamina": "pal_xesto_where_s_the_monkey"
         },
         {
           "id": "3_4.febreiro.s3.wrinkly",
@@ -1396,7 +1404,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 32.92,
           "nivel": "prioritaria",
-          "curriculum_order": 507
+          "curriculum_order": 507,
+          "lamina": "pal_xesto_magic"
         },
         {
           "id": "3_4.febreiro.s4.who-am-i",
@@ -1413,7 +1422,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 30.95,
           "nivel": "prioritaria",
-          "curriculum_order": 508
+          "curriculum_order": 508,
+          "lamina": "pal_xesto_who_am_i"
         },
         {
           "id": "0_2.febreiro.s4.bang-the-drum",
@@ -1591,7 +1601,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 25.92,
+          "importancia": 25.19,
           "nivel": "frecuente",
           "curriculum_order": 518
         },
@@ -1610,7 +1620,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 23.58,
           "nivel": "frecuente",
-          "curriculum_order": 519
+          "curriculum_order": 519,
+          "lamina": "pal_xesto_pretend"
         },
         {
           "id": "3_4.febreiro.s4.take-off-your-mask",
@@ -1645,7 +1656,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 25.47,
           "nivel": "frecuente",
-          "curriculum_order": 521
+          "curriculum_order": 521,
+          "lamina": "pal_xesto_let_s_make_music"
         },
         {
           "id": "2_3.febreiro.s4.i-m-a-lion",
@@ -1698,7 +1710,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 8.19,
           "nivel": "frecuente",
-          "curriculum_order": 524
+          "curriculum_order": 524,
+          "lamina": "pal_xesto_what_animal_are_you"
         },
         {
           "id": "2_3.febreiro.s4.wiggle-a-tail",

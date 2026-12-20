@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 62.23,
+          "importancia": 60.77,
           "curriculum_order": 727,
           "lamina": "pal_cur_after"
         },
@@ -224,7 +224,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 42.79,
+          "importancia": 41.46,
           "nivel": "prioritaria",
           "curriculum_order": 737
         },
@@ -387,7 +387,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 10.38,
           "nivel": "frecuente",
-          "curriculum_order": 746
+          "curriculum_order": 746,
+          "lamina": "pal_xesto_i_can_do_it"
         },
         {
           "id": "2_3.maio.s1.pump-the-soap",
@@ -557,7 +558,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 46.13,
           "nivel": "prioritaria",
-          "curriculum_order": 755
+          "curriculum_order": 755,
+          "lamina": "pal_xesto_out_you_come"
         },
         {
           "id": "0_2.maio.s2.soft-and-dry",
@@ -626,9 +628,10 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 29.89,
+          "importancia": 38.57,
           "nivel": "prioritaria",
-          "curriculum_order": 759
+          "curriculum_order": 759,
+          "lamina": "pal_xesto_where_are_your_toes"
         },
         {
           "id": "0_2.maio.s2.wrap-in-a-towel",
@@ -681,7 +684,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 762
+          "curriculum_order": 762,
+          "lamina": "pal_xesto_relaxed"
         },
         {
           "id": "3_4.maio.s2.rubber-duck",
@@ -887,7 +891,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 38.25,
           "nivel": "prioritaria",
-          "curriculum_order": 773
+          "curriculum_order": 773,
+          "lamina": "pal_xesto_all_gone"
         },
         {
           "id": "3_4.maio.s3.favourite",
@@ -940,7 +945,8 @@
           "semantic_field": "daily_routines",
           "importancia": 32.15,
           "nivel": "prioritaria",
-          "curriculum_order": 776
+          "curriculum_order": 776,
+          "lamina": "pal_xesto_all_clean_now"
         },
         {
           "id": "0_2.maio.s3.clean-hands-happy-baby",
@@ -1119,7 +1125,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 21.58,
           "nivel": "frecuente",
-          "curriculum_order": 786
+          "curriculum_order": 786,
+          "lamina": "pal_xesto_enjoy_your_meal"
         },
         {
           "id": "3_4.maio.s3.i-m-hungry",
@@ -1226,7 +1233,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 9.5,
           "nivel": "frecuente",
-          "curriculum_order": 792
+          "curriculum_order": 792,
+          "lamina": "pal_xesto_will_it_float"
         }
       ]
     },
@@ -1251,7 +1259,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 52.67,
+          "importancia": 54.1,
           "nivel": "prioritaria",
           "curriculum_order": 793
         },
@@ -1287,7 +1295,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.12,
+          "importancia": 44.66,
           "nivel": "prioritaria",
           "curriculum_order": 795
         },
@@ -1378,7 +1386,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 35.54,
           "nivel": "prioritaria",
-          "curriculum_order": 800
+          "curriculum_order": 800,
+          "lamina": "pal_xesto_and_then"
         },
         {
           "id": "3_4.maio.s4.great",
@@ -1395,7 +1404,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 40.16,
           "nivel": "prioritaria",
-          "curriculum_order": 801
+          "curriculum_order": 801,
+          "lamina": "pal_xesto_great"
         },
         {
           "id": "3_4.maio.s4.imagine",
@@ -1412,7 +1422,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 40.44,
           "nivel": "prioritaria",
-          "curriculum_order": 802
+          "curriculum_order": 802,
+          "lamina": "pal_xesto_imagine"
         },
         {
           "id": "3_4.maio.s4.page",
@@ -1447,7 +1458,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 33.19,
           "nivel": "prioritaria",
-          "curriculum_order": 804
+          "curriculum_order": 804,
+          "lamina": "pal_xesto_the_end"
         },
         {
           "id": "0_2.maio.s4.follow-with-eyes",
@@ -1504,24 +1516,6 @@
           "curriculum_order": 807
         },
         {
-          "id": "2_3.maio.s4.bucket-of-water",
-          "en": "Bucket of water",
-          "gl": "Balde de auga",
-          "es": "Cubo de agua",
-          "tprAction": {
-            "gl": "Levar o balde con coidado",
-            "es": "Llevar el cubo con cuidado"
-          },
-          "category": "noun",
-          "lamina": "pal_bucket_of_water",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 26.92,
-          "nivel": "prioritaria",
-          "curriculum_order": 808
-        },
-        {
           "id": "3_4.maio.s4.big-like-a-giant",
           "en": "Big like a giant",
           "gl": "Grande coma un xigante",
@@ -1537,7 +1531,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.34,
           "nivel": "prioritaria",
-          "curriculum_order": 809
+          "curriculum_order": 808
         },
         {
           "id": "0_2.maio.s4.pop-pop-pop",
@@ -1555,6 +1549,24 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.58,
           "nivel": "prioritaria",
+          "curriculum_order": 809
+        },
+        {
+          "id": "2_3.maio.s4.bucket-of-water",
+          "en": "Bucket of water",
+          "gl": "Balde de auga",
+          "es": "Cubo de agua",
+          "tprAction": {
+            "gl": "Levar o balde con coidado",
+            "es": "Llevar el cubo con cuidado"
+          },
+          "category": "noun",
+          "lamina": "pal_bucket_of_water",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 26.92,
+          "nivel": "frecuente",
           "curriculum_order": 810
         },
         {
@@ -1626,7 +1638,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 17.72,
           "nivel": "frecuente",
-          "curriculum_order": 814
+          "curriculum_order": 814,
+          "lamina": "pal_xesto_rhyme"
         },
         {
           "id": "0_2.maio.s4.bubbles-everywhere",
@@ -1661,7 +1674,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 5.1,
           "nivel": "frecuente",
-          "curriculum_order": 816
+          "curriculum_order": 816,
+          "lamina": "pal_xesto_pass_me_a_peg"
         },
         {
           "id": "2_3.maio.s4.wash-wash-the-socks",

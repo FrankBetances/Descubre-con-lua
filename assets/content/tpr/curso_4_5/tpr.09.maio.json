@@ -26,7 +26,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 70.81,
+          "importancia": 72.26,
           "nivel": "prioritaria",
           "curriculum_order": 815
         },
@@ -117,7 +117,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.78,
           "nivel": "prioritaria",
-          "curriculum_order": 820
+          "curriculum_order": 820,
+          "lamina": "pal_xesto_independent"
         },
         {
           "id": "2_3.maio.s1.shake-dry",
@@ -224,7 +225,8 @@
           "semantic_field": "food_table",
           "importancia": 39.96,
           "nivel": "prioritaria",
-          "curriculum_order": 826
+          "curriculum_order": 826,
+          "lamina": "pal_xesto_lighter_than_water"
         },
         {
           "id": "4_5.maio.s1.record",
@@ -241,7 +243,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 29.74,
           "nivel": "prioritaria",
-          "curriculum_order": 827
+          "curriculum_order": 827,
+          "lamina": "pal_xesto_record"
         },
         {
           "id": "4_5.maio.s1.result",
@@ -258,7 +261,8 @@
           "semantic_field": "everyday_world",
           "importancia": 29.53,
           "nivel": "prioritaria",
-          "curriculum_order": 828
+          "curriculum_order": 828,
+          "lamina": "pal_xesto_result"
         },
         {
           "id": "4_5.maio.s1.sink-down",
@@ -279,6 +283,42 @@
           "curriculum_order": 829
         },
         {
+          "id": "4_5.maio.s1.i-think-it-will-sink",
+          "en": "I think it will sink",
+          "gl": "Creo que se afundirá",
+          "es": "Creo que se hundirá",
+          "tprAction": {
+            "gl": "Baixar a man pensando",
+            "es": "Bajar la mano pensando"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 29.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 830,
+          "lamina": "pal_xesto_i_think_it_will_sink"
+        },
+        {
+          "id": "4_5.maio.s1.it-floats-because-it-s-light",
+          "en": "It floats because it's light",
+          "gl": "Flota porque é lixeiro",
+          "es": "Flota porque es ligero",
+          "tprAction": {
+            "gl": "Subir as mans",
+            "es": "Subir las manos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 27.17,
+          "nivel": "prioritaria",
+          "curriculum_order": 831,
+          "lamina": "pal_xesto_it_floats_because_it_s_light"
+        },
+        {
           "id": "2_3.maio.s1.all-by-myself",
           "en": "All by myself",
           "gl": "Eu só",
@@ -293,7 +333,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 17.46,
           "nivel": "frecuente",
-          "curriculum_order": 830
+          "curriculum_order": 832,
+          "lamina": "pal_xesto_all_by_myself"
         },
         {
           "id": "2_3.maio.s1.hairband",
@@ -311,7 +352,7 @@
           "semantic_field": "body_care",
           "importancia": 23.0,
           "nivel": "frecuente",
-          "curriculum_order": 831
+          "curriculum_order": 833
         },
         {
           "id": "2_3.maio.s1.paper-in-the-bin",
@@ -329,7 +370,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 16.23,
           "nivel": "frecuente",
-          "curriculum_order": 832
+          "curriculum_order": 834
         },
         {
           "id": "4_5.maio.s1.buoyant",
@@ -347,7 +388,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 833
+          "curriculum_order": 835
         },
         {
           "id": "4_5.maio.s1.cork",
@@ -365,7 +406,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 834
+          "curriculum_order": 836
         },
         {
           "id": "4_5.maio.s1.does-it-float-or-sink",
@@ -382,41 +423,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "frecuente",
-          "curriculum_order": 835
-        },
-        {
-          "id": "4_5.maio.s1.i-think-it-will-sink",
-          "en": "I think it will sink",
-          "gl": "Creo que se afundirá",
-          "es": "Creo que se hundirá",
-          "tprAction": {
-            "gl": "Baixar a man pensando",
-            "es": "Bajar la mano pensando"
-          },
-          "category": "phrase",
-          "steam_pillar": "science",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 17.48,
-          "nivel": "frecuente",
-          "curriculum_order": 836
-        },
-        {
-          "id": "4_5.maio.s1.it-floats-because-it-s-light",
-          "en": "It floats because it's light",
-          "gl": "Flota porque é lixeiro",
-          "es": "Flota porque es ligero",
-          "tprAction": {
-            "gl": "Subir as mans",
-            "es": "Subir las manos"
-          },
-          "category": "complex",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "daily_routines",
-          "importancia": 23.15,
-          "nivel": "frecuente",
-          "curriculum_order": 837
+          "curriculum_order": 837,
+          "lamina": "pal_xesto_does_it_float_or_sink"
         },
         {
           "id": "4_5.maio.s1.marble",
@@ -451,7 +459,8 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 839
+          "curriculum_order": 839,
+          "lamina": "pal_xesto_prediction"
         },
         {
           "id": "4_5.maio.s1.tank",
@@ -486,7 +495,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 16.85,
           "nivel": "frecuente",
-          "curriculum_order": 841
+          "curriculum_order": 841,
+          "lamina": "pal_xesto_the_stone_sinks_but_the_cork_floats"
         },
         {
           "id": "4_5.maio.s1.waterlogged",
@@ -926,7 +936,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 22.13,
           "nivel": "frecuente",
-          "curriculum_order": 865
+          "curriculum_order": 865,
+          "lamina": "pal_xesto_ready_set_blow"
         },
         {
           "id": "4_5.maio.s2.trickling",
@@ -979,7 +990,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 22.18,
           "nivel": "frecuente",
-          "curriculum_order": 868
+          "curriculum_order": 868,
+          "lamina": "pal_xesto_which_boat_is_faster"
         }
       ]
     },
@@ -1148,7 +1160,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "functional_phrase",
           "semantic_field": "colors_shapes",
-          "importancia": 51.22,
+          "importancia": 47.93,
           "nivel": "prioritaria",
           "curriculum_order": 877
         },
@@ -1202,7 +1214,7 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 36.2,
+          "importancia": 30.86,
           "nivel": "prioritaria",
           "curriculum_order": 880
         },
@@ -1256,8 +1268,8 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "colors_shapes",
-          "importancia": 28.09,
-          "nivel": "prioritaria",
+          "importancia": 24.8,
+          "nivel": "frecuente",
           "curriculum_order": 883
         },
         {
@@ -1365,7 +1377,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 889
+          "curriculum_order": 889,
+          "lamina": "pal_xesto_humid"
         },
         {
           "id": "4_5.maio.s3.prism",
@@ -1436,7 +1449,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 22.43,
           "nivel": "frecuente",
-          "curriculum_order": 893
+          "curriculum_order": 893,
+          "lamina": "pal_xesto_where_does_rain_come_from"
         }
       ]
     },
@@ -1497,7 +1511,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 31.94,
+          "importancia": 31.34,
           "nivel": "prioritaria",
           "curriculum_order": 896
         },
@@ -1732,7 +1746,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 909
+          "curriculum_order": 909,
+          "lamina": "pal_xesto_brackish"
         },
         {
           "id": "4_5.maio.s4.estuary",
@@ -1893,7 +1908,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 22.52,
           "nivel": "frecuente",
-          "curriculum_order": 918
+          "curriculum_order": 918,
+          "lamina": "pal_xesto_where_does_the_river_go"
         },
         {
           "id": "4_5.maio.s4.winding",

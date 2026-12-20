@@ -98,7 +98,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 25.4,
+          "importancia": 26.4,
           "nivel": "prioritaria",
           "curriculum_order": 61
         },
@@ -359,7 +359,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 47.18,
+          "importancia": 45.34,
           "nivel": "prioritaria",
           "curriculum_order": 75
         },
@@ -377,7 +377,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 59.97,
+          "importancia": 60.1,
           "curriculum_order": 76,
           "lamina": "pal_cur_again"
         },
@@ -413,7 +413,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 47.57,
+          "importancia": 47.35,
           "nivel": "prioritaria",
           "curriculum_order": 78
         },
@@ -837,7 +837,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 101
+          "curriculum_order": 101,
+          "lamina": "pal_xesto_speedy"
         },
         {
           "id": "2_3.outubro.s3.sporty",
@@ -854,7 +855,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 102
+          "curriculum_order": 102,
+          "lamina": "pal_xesto_sporty"
         }
       ]
     },
@@ -1079,7 +1081,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 114
+          "curriculum_order": 114,
+          "lamina": "pal_xesto_groovy"
         },
         {
           "id": "2_3.outubro.s4.lively",
@@ -1096,7 +1099,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 20.29,
           "nivel": "frecuente",
-          "curriculum_order": 115
+          "curriculum_order": 115,
+          "lamina": "pal_xesto_lively"
         },
         {
           "id": "2_3.outubro.s4.shuffle",

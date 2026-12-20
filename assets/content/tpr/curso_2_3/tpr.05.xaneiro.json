@@ -98,7 +98,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 14.4,
+          "importancia": 13.74,
           "nivel": "prioritaria",
           "curriculum_order": 259
         },
@@ -323,7 +323,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 53.56,
+          "importancia": 53.42,
           "nivel": "prioritaria",
           "curriculum_order": 271
         },
@@ -360,7 +360,8 @@
           "semantic_field": "daily_routines",
           "importancia": 51.99,
           "nivel": "prioritaria",
-          "curriculum_order": 273
+          "curriculum_order": 273,
+          "lamina": "pal_xesto_quiet_car"
         },
         {
           "id": "2_3.xaneiro.s2.slow-down",
@@ -377,7 +378,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 46.45,
           "nivel": "prioritaria",
-          "curriculum_order": 274
+          "curriculum_order": 274,
+          "lamina": "pal_xesto_slow_down"
         },
         {
           "id": "2_3.xaneiro.s2.brake",
@@ -466,7 +468,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 279
+          "curriculum_order": 279,
+          "lamina": "pal_xesto_sluggish"
         },
         {
           "id": "2_3.xaneiro.s2.speed-bump",
@@ -537,7 +540,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 283
+          "curriculum_order": 283,
+          "lamina": "pal_xesto_zippy"
         }
       ]
     },
@@ -914,7 +918,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 35.14,
           "nivel": "prioritaria",
-          "curriculum_order": 303
+          "curriculum_order": 303,
+          "lamina": "pal_xesto_salty_wind"
         },
         {
           "id": "2_3.xaneiro.s4.anchor",

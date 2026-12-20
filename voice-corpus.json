@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-20T23:18:57Z",
- "entries": 58982,
+ "generatedAt": "2026-12-20T23:35:55Z",
+ "entries": 59016,
  "byStyle": {
-  "child": 4477,
-  "slow": 10946,
-  "tutor": 43559
+  "child": 4495,
+  "slow": 10964,
+  "tutor": 43557
  },
  "byLang": {
-  "en": 26632,
-  "es": 16173,
-  "gl": 16177
+  "en": 26668,
+  "es": 16172,
+  "gl": 16176
  },
  "corpus": [
   {
@@ -715,21 +715,21 @@
    "pack": false
   },
   {
-   "id": "en_child_0402cc8f_12",
-   "lang": "en",
-   "style": "child",
-   "text": "Puzzle piece",
-   "speech": "Puzzle piece",
-   "source": "leccions/curso_5_6/curso_5_6.01.3/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_041d2967_11",
    "lang": "en",
    "style": "child",
    "text": "Family tree",
    "speech": "Family tree",
    "source": "leccions/curso_5_6/curso_5_6.05.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_041e1a4a_10",
+   "lang": "en",
+   "style": "child",
+   "text": "Keep score",
+   "speech": "Keep score",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -1372,6 +1372,15 @@
    "pack": false
   },
   {
+   "id": "en_child_07ec466d_17",
+   "lang": "en",
+   "style": "child",
+   "text": "Breathe in slowly",
+   "speech": "Breathe in slowly",
+   "source": "leccions/curso_3_4/curso_3_4.08.3/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_07f44e34_16",
    "lang": "en",
    "style": "child",
@@ -1612,6 +1621,15 @@
    "text": "Beep, and Taxi!",
    "speech": "Beep, and Taxi!",
    "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s19/en",
+   "pack": false
+  },
+  {
+   "id": "en_child_09268f7d_25",
+   "lang": "en",
+   "style": "child",
+   "text": "How many legs has it got?",
+   "speech": "How many legs has it got?",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -1864,6 +1882,15 @@
    "text": "Wait for your turn. Touch wait.",
    "speech": "Wait for your turn. Touch wait.",
    "source": "4_5.febreiro.s3/p7",
+   "pack": false
+  },
+  {
+   "id": "en_child_0a67381b_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Stretch as high as you can",
+   "speech": "Stretch as high as you can",
+   "source": "leccions/curso_5_6/curso_5_6.02.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -2191,6 +2218,15 @@
    "pack": false
   },
   {
+   "id": "en_child_0cba117f_15",
+   "lang": "en",
+   "style": "child",
+   "text": "Read me a story",
+   "speech": "Read me a story",
+   "source": "leccions/curso_3_4/curso_3_4.04.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_0cba4f83_33",
    "lang": "en",
    "style": "child",
@@ -2503,15 +2539,6 @@
    "text": "The boat floats. The boot sinks.",
    "speech": "The boat floats. The boot sinks.",
    "source": "escoita/curso_2_3/1/pensamiento/compara",
-   "pack": false
-  },
-  {
-   "id": "en_child_0ecb836a_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Old town",
-   "speech": "Old town",
-   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -3016,6 +3043,15 @@
    "text": "Wet or dry? Now your hands are dry. Touch dry.",
    "speech": "Wet or dry? Now your hands are dry. Touch dry.",
    "source": "4_5.setembro.s3/p11",
+   "pack": false
+  },
+  {
+   "id": "en_child_134db098_20",
+   "lang": "en",
+   "style": "child",
+   "text": "Where are you going?",
+   "speech": "Where are you going?",
+   "source": "leccions/curso_3_4/curso_3_4.08.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -3649,6 +3685,15 @@
    "pack": false
   },
   {
+   "id": "en_child_16f15048_21",
+   "lang": "en",
+   "style": "child",
+   "text": "Which side goes down?",
+   "speech": "Which side goes down?",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_17048d44_25",
    "lang": "en",
    "style": "child",
@@ -3844,15 +3889,6 @@
    "text": "Why is a team strong?",
    "speech": "Why is a team strong?",
    "source": "5_6.setembro.s2/d5/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_17ccd831_14",
-   "lang": "en",
-   "style": "child",
-   "text": "Roll, and Old!",
-   "speech": "Roll, and Old!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/en",
    "pack": false
   },
   {
@@ -4321,6 +4357,15 @@
    "text": "We stamped. What went crunch?",
    "speech": "We stamped. What went crunch?",
    "source": "2_3.novembro.s3/d5/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_1b7f72db_11",
+   "lang": "en",
+   "style": "child",
+   "text": "Take photos",
+   "speech": "Take photos",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -4905,7 +4950,7 @@
    "style": "child",
    "text": "Reusable bag",
    "speech": "Reusable bag",
-   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza",
+   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -5068,15 +5113,6 @@
    "text": "Find a big leaf for this hoop.",
    "speech": "Find a big leaf for this hoop.",
    "source": "escoita/curso_2_3/3/leaf/frase",
-   "pack": false
-  },
-  {
-   "id": "en_child_1fe26244_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Fly away",
-   "speech": "Fly away",
-   "source": "leccions/curso_4_5/curso_4_5.08.2/capa/mais/peza",
    "pack": false
   },
   {
@@ -5602,6 +5638,15 @@
    "pack": false
   },
   {
+   "id": "en_child_224233b7_9",
+   "lang": "en",
+   "style": "child",
+   "text": "All done!",
+   "speech": "All done!",
+   "source": "leccions/curso_5_6/curso_5_6.07.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_22522dbe_32",
    "lang": "en",
    "style": "child",
@@ -5698,6 +5743,15 @@
    "text": "Boat! Let's go to the beach.",
    "speech": "Boat! Let's go to the beach.",
    "source": "2_3.xuno.s2/d1/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_236530d7_28",
+   "lang": "en",
+   "style": "child",
+   "text": "Hold up one finger for first",
+   "speech": "Hold up one finger for first",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -6124,15 +6178,6 @@
    "pack": false
   },
   {
-   "id": "en_child_2534f156_10",
-   "lang": "en",
-   "style": "child",
-   "text": "Pop-up toy",
-   "speech": "Pop up toy",
-   "source": "leccions/curso_0_2/curso_0_2.06.3/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_253600e8_32",
    "lang": "en",
    "style": "child",
@@ -6426,7 +6471,7 @@
    "style": "child",
    "text": "Look, a rainbow!",
    "speech": "Look, a rainbow!",
-   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.09.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -6850,15 +6895,6 @@
    "text": "Remember the castle? Today the story is silly!",
    "speech": "Remember the castle? Today the story is silly!",
    "source": "5_6.febreiro.s4/d1/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_29820ac5_10",
-   "lang": "en",
-   "style": "child",
-   "text": "Baby photo",
-   "speech": "Baby photo",
-   "source": "leccions/curso_5_6/curso_5_6.05.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -7375,6 +7411,15 @@
    "pack": false
   },
   {
+   "id": "en_child_2d9c8fce_25",
+   "lang": "en",
+   "style": "child",
+   "text": "Vegetables make us strong",
+   "speech": "Vegetables make us strong",
+   "source": "leccions/curso_4_5/curso_4_5.07.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_2d9dd4eb_23",
    "lang": "en",
    "style": "child",
@@ -7561,6 +7606,15 @@
    "text": "Where is the spoon?",
    "speech": "Where is the spoon?",
    "source": "nivel/curso_3_4/c3_4_p2_3/en",
+   "pack": false
+  },
+  {
+   "id": "en_child_2ed2e7bf_12",
+   "lang": "en",
+   "style": "child",
+   "text": "Look forward",
+   "speech": "Look forward",
+   "source": "leccions/curso_4_5/curso_4_5.10.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -9643,15 +9697,6 @@
    "pack": false
   },
   {
-   "id": "en_child_3a99fe5f_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Cradle song",
-   "speech": "Cradle song",
-   "source": "leccions/curso_0_2/curso_0_2.06.2/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_3abd7998_17",
    "lang": "en",
    "style": "child",
@@ -10225,15 +10270,6 @@
    "text": "Soft pat makes sleepy toes.",
    "speech": "Soft pat makes sleepy toes.",
    "source": "escoita/curso_2_3/9/pensamiento/explica/modelo",
-   "pack": false
-  },
-  {
-   "id": "en_child_3e8d83ad_7",
-   "lang": "en",
-   "style": "child",
-   "text": "Hand up",
-   "speech": "Hand up",
-   "source": "leccions/curso_4_5/curso_4_5.01.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -11065,15 +11101,6 @@
    "pack": false
   },
   {
-   "id": "en_child_4477093c_9",
-   "lang": "en",
-   "style": "child",
-   "text": "Cable car",
-   "speech": "Cable car",
-   "source": "leccions/curso_4_5/curso_4_5.05.3/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_447c9ab8_17",
    "lang": "en",
    "style": "child",
@@ -11323,15 +11350,6 @@
    "text": "Hold the lens handle and zoom in.",
    "speech": "Hold the lens handle and zoom in.",
    "source": "escoita/curso_4_5/4/pensamiento/proba",
-   "pack": false
-  },
-  {
-   "id": "en_child_463bd6d6_16",
-   "lang": "en",
-   "style": "child",
-   "text": "Change over time",
-   "speech": "Change over time",
-   "source": "leccions/curso_5_6/curso_5_6.05.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -11647,6 +11665,15 @@
    "text": "Hello, summer! Touch summer.",
    "speech": "Hello, summer! Touch summer.",
    "source": "2_3.xuno.s4/p3",
+   "pack": false
+  },
+  {
+   "id": "en_child_49388cb0_16",
+   "lang": "en",
+   "style": "child",
+   "text": "Rain, and Cloud!",
+   "speech": "Rain, and Cloud!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/en",
    "pack": false
   },
   {
@@ -12190,6 +12217,15 @@
    "pack": false
   },
   {
+   "id": "en_child_4cff2f40_19",
+   "lang": "en",
+   "style": "child",
+   "text": "Cloud, and Factory!",
+   "speech": "Cloud, and Factory!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/en",
+   "pack": false
+  },
+  {
    "id": "en_child_4d23a90c_20",
    "lang": "en",
    "style": "child",
@@ -12402,7 +12438,7 @@
    "style": "child",
    "text": "Switch off lights",
    "speech": "Switch off lights",
-   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza",
+   "source": "leccions/curso_5_6/curso_5_6.08.2/capa/mais/peza",
    "pack": false
   },
   {
@@ -12709,15 +12745,6 @@
    "text": "What do you see with the lens?",
    "speech": "What do you see with the lens?",
    "source": "escoita/curso_4_5/4/pensamiento/predice",
-   "pack": false
-  },
-  {
-   "id": "en_child_50ec8137_9",
-   "lang": "en",
-   "style": "child",
-   "text": "Bug hotel",
-   "speech": "Bug hotel",
-   "source": "leccions/curso_4_5/curso_4_5.03.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -13141,15 +13168,6 @@
    "text": "I can count the spoons on the table.",
    "speech": "I can count the spoons on the table.",
    "source": "5_6.novembro.s2/d6/respuesta",
-   "pack": false
-  },
-  {
-   "id": "en_child_5380b151_14",
-   "lang": "en",
-   "style": "child",
-   "text": "Toy tambourine",
-   "speech": "Toy tambourine",
-   "source": "leccions/curso_0_2/curso_0_2.06.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -14827,6 +14845,15 @@
    "pack": false
   },
   {
+   "id": "en_child_5dfe45ab_23",
+   "lang": "en",
+   "style": "child",
+   "text": "And then what happened?",
+   "speech": "And then what happened?",
+   "source": "leccions/curso_5_6/curso_5_6.05.4/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_5e032802_42",
    "lang": "en",
    "style": "child",
@@ -15966,7 +15993,7 @@
    "style": "child",
    "text": "Turn left at the square",
    "speech": "Turn left at the square",
-   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/nucleo/peza",
+   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -16758,7 +16785,7 @@
    "style": "child",
    "text": "Leap out of the water",
    "speech": "Leap out of the water",
-   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza",
+   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -16839,7 +16866,7 @@
    "style": "child",
    "text": "Big steps and little steps",
    "speech": "Big steps and little steps",
-   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.03.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -17383,6 +17410,15 @@
    "pack": false
   },
   {
+   "id": "en_child_6efa578b_10",
+   "lang": "en",
+   "style": "child",
+   "text": "Heavy side",
+   "speech": "Heavy side",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_6f177fc6_32",
    "lang": "en",
    "style": "child",
@@ -17425,6 +17461,15 @@
    "text": "Pretend to bite the apple: crunch!",
    "speech": "Pretend to bite the apple: crunch!",
    "source": "0_2.marzo.s2/p7",
+   "pack": false
+  },
+  {
+   "id": "en_child_6f58349f_18",
+   "lang": "en",
+   "style": "child",
+   "text": "Which one is blue?",
+   "speech": "Which one is blue?",
+   "source": "leccions/curso_0_2/curso_0_2.07.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -18022,6 +18067,15 @@
    "pack": false
   },
   {
+   "id": "en_child_736d4ff1_14",
+   "lang": "en",
+   "style": "child",
+   "text": "Slowly, slowly",
+   "speech": "Slowly, slowly",
+   "source": "leccions/curso_3_4/curso_3_4.08.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_737c9de4_21",
    "lang": "en",
    "style": "child",
@@ -18352,6 +18406,15 @@
    "text": "The family eats at the table at home. Where is home?",
    "speech": "The family eats at the table at home. Where is home?",
    "source": "3_4.setembro.s3/p9",
+   "pack": false
+  },
+  {
+   "id": "en_child_75803e17_26",
+   "lang": "en",
+   "style": "child",
+   "text": "It melts because it's warm",
+   "speech": "It melts because it's warm",
+   "source": "leccions/curso_4_5/curso_4_5.04.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -19480,6 +19543,15 @@
    "pack": false
   },
   {
+   "id": "en_child_7ca5a4b8_22",
+   "lang": "en",
+   "style": "child",
+   "text": "Water first, then soap",
+   "speech": "Water first, then soap",
+   "source": "leccions/curso_4_5/curso_4_5.01.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_7ca5fe87_44",
    "lang": "en",
    "style": "child",
@@ -19522,6 +19594,15 @@
    "text": "In the park!",
    "speech": "In the park!",
    "source": "3_4.abril.s4/d1/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_7cdd3ef5_22",
+   "lang": "en",
+   "style": "child",
+   "text": "Show me the heavy side",
+   "speech": "Show me the heavy side",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -19819,15 +19900,6 @@
    "text": "A coat in the rain: you are not wet. Touch the coat.",
    "speech": "A coat in the rain: you are not wet. Touch the coat.",
    "source": "3_4.xaneiro.s2/p11",
-   "pack": false
-  },
-  {
-   "id": "en_child_7eabd985_16",
-   "lang": "en",
-   "style": "child",
-   "text": "Rain, and Shake!",
-   "speech": "Rain, and Shake!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/en",
    "pack": false
   },
   {
@@ -20611,6 +20683,15 @@
    "text": "Ooh, a sour lemon! Touch the lemon.",
    "speech": "Ooh, a sour lemon! Touch the lemon.",
    "source": "3_4.marzo.s3/p9",
+   "pack": false
+  },
+  {
+   "id": "en_child_83e41832_20",
+   "lang": "en",
+   "style": "child",
+   "text": "I think it will sink",
+   "speech": "I think it will sink",
+   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -21438,7 +21519,7 @@
    "style": "child",
    "text": "Look at all the lights!",
    "speech": "Look at all the lights!",
-   "source": "leccions/curso_4_5/curso_4_5.04.1/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.04.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -21573,7 +21654,7 @@
    "style": "child",
    "text": "When the sun shines through the rain, we see a rainbow",
    "speech": "When the sun shines through the rain, we see a rainbow",
-   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.09.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -21583,6 +21664,15 @@
    "text": "Hot sun: hat on! Touch the sun.",
    "speech": "Hot sun: hat on! Touch the sun.",
    "source": "2_3.xuno.s2/p9",
+   "pack": false
+  },
+  {
+   "id": "en_child_898674b2_15",
+   "lang": "en",
+   "style": "child",
+   "text": "Choose together",
+   "speech": "Choose together",
+   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -21817,6 +21907,15 @@
    "text": "Who plays with you?",
    "speech": "Who plays with you?",
    "source": "2_3.xuno.s4/d4/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_8ad9de3e_38",
+   "lang": "en",
+   "style": "child",
+   "text": "Yesterday was Monday, today is Tuesday",
+   "speech": "Yesterday was Monday, today is Tuesday",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -22819,6 +22918,15 @@
    "pack": false
   },
   {
+   "id": "en_child_90df463c_13",
+   "lang": "en",
+   "style": "child",
+   "text": "Whisper to me",
+   "speech": "Whisper to me",
+   "source": "leccions/curso_4_5/curso_4_5.08.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_90fe518f_11",
    "lang": "en",
    "style": "child",
@@ -22860,7 +22968,7 @@
    "style": "child",
    "text": "Get dressed",
    "speech": "Get dressed",
-   "source": "leccions/curso_2_3/curso_2_3.04.3/capa/mais/peza",
+   "source": "leccions/curso_2_3/curso_2_3.04.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -23014,6 +23122,15 @@
    "text": "Look! Touch the then.",
    "speech": "Look! Touch the then.",
    "source": "5_6.xaneiro.s4/p4",
+   "pack": false
+  },
+  {
+   "id": "en_child_9259b788_28",
+   "lang": "en",
+   "style": "child",
+   "text": "Turn it around and try again",
+   "speech": "Turn it around and try again",
+   "source": "leccions/curso_5_6/curso_5_6.07.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -24889,6 +25006,15 @@
    "pack": false
   },
   {
+   "id": "en_child_9e72c7c9_16",
+   "lang": "en",
+   "style": "child",
+   "text": "Take only photos",
+   "speech": "Take only photos",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_9e98436c_9",
    "lang": "en",
    "style": "child",
@@ -25363,6 +25489,15 @@
    "text": "Boat trip",
    "speech": "Boat trip",
    "source": "leccions/curso_4_5/curso_4_5.08.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_a1cc4e32_22",
+   "lang": "en",
+   "style": "child",
+   "text": "We solved it together!",
+   "speech": "We solved it together!",
+   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -26950,6 +27085,15 @@
    "pack": false
   },
   {
+   "id": "en_child_ac345f01_24",
+   "lang": "en",
+   "style": "child",
+   "text": "Together we are stronger",
+   "speech": "Together we are stronger",
+   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_ac51472f_38",
    "lang": "en",
    "style": "child",
@@ -27271,6 +27415,15 @@
    "text": "Dirty hands? Touch the hands.",
    "speech": "Dirty hands? Touch the hands.",
    "source": "0_2.maio.s3/p1",
+   "pack": false
+  },
+  {
+   "id": "en_child_ae4892ea_28",
+   "lang": "en",
+   "style": "child",
+   "text": "It floats because it's light",
+   "speech": "It floats because it's light",
+   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -27913,6 +28066,15 @@
    "pack": false
   },
   {
+   "id": "en_child_b2d2196d_15",
+   "lang": "en",
+   "style": "child",
+   "text": "Rise and shine!",
+   "speech": "Rise and shine!",
+   "source": "leccions/curso_5_6/curso_5_6.02.4/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_b2d2c9a1_42",
    "lang": "en",
    "style": "child",
@@ -28093,15 +28255,6 @@
    "pack": false
   },
   {
-   "id": "en_child_b402be0a_10",
-   "lang": "en",
-   "style": "child",
-   "text": "Ballot box",
-   "speech": "Ballot box",
-   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_b404451d_23",
    "lang": "en",
    "style": "child",
@@ -28135,15 +28288,6 @@
    "text": "Compare one clear flash and two quick blinks.",
    "speech": "Compare one clear flash and two quick blinks.",
    "source": "escoita/curso_5_6/9/pensamiento/compara",
-   "pack": false
-  },
-  {
-   "id": "en_child_b442837b_14",
-   "lang": "en",
-   "style": "child",
-   "text": "Bubble mixture",
-   "speech": "Bubble mixture",
-   "source": "leccions/curso_0_2/curso_0_2.09.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -29106,7 +29250,7 @@
    "style": "child",
    "text": "Split open",
    "speech": "Split open",
-   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza",
+   "source": "leccions/curso_5_6/curso_5_6.03.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -29317,15 +29461,6 @@
    "pack": false
   },
   {
-   "id": "en_child_bbb849f9_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Old days",
-   "speech": "Old days",
-   "source": "leccions/curso_5_6/curso_5_6.05.2/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_bbbad9a2_22",
    "lang": "en",
    "style": "child",
@@ -29368,15 +29503,6 @@
    "text": "Remember loud and soft? Sing loud... now sing soft.",
    "speech": "Remember loud and soft? Sing loud... now sing soft.",
    "source": "5_6.febreiro.s3/d1/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_bbd1f065_13",
-   "lang": "en",
-   "style": "child",
-   "text": "Balance scale",
-   "speech": "Balance scale",
-   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -29494,15 +29620,6 @@
    "text": "Paddling pool",
    "speech": "Paddling pool",
    "source": "leccions/curso_0_2/curso_0_2.09.1/capa/mais/peza",
-   "pack": false
-  },
-  {
-   "id": "en_child_bcf81bb6_10",
-   "lang": "en",
-   "style": "child",
-   "text": "Dark green",
-   "speech": "Dark green",
-   "source": "leccions/curso_4_5/curso_4_5.03.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -30064,6 +30181,15 @@
    "pack": false
   },
   {
+   "id": "en_child_c0f35213_20",
+   "lang": "en",
+   "style": "child",
+   "text": "Where are your toes?",
+   "speech": "Where are your toes?",
+   "source": "leccions/curso_0_2/curso_0_2.09.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_c0f5b26b_30",
    "lang": "en",
    "style": "child",
@@ -30196,6 +30322,15 @@
    "text": "Match red, blue, red along the line.",
    "speech": "Match red, blue, red along the line.",
    "source": "escoita/curso_3_4/2/match/frase",
+   "pack": false
+  },
+  {
+   "id": "en_child_c19e1e06_18",
+   "lang": "en",
+   "style": "child",
+   "text": "Strong, and Round!",
+   "speech": "Strong, and Round!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/en",
    "pack": false
   },
   {
@@ -31342,15 +31477,6 @@
    "pack": false
   },
   {
-   "id": "en_child_c8aa8414_13",
-   "lang": "en",
-   "style": "child",
-   "text": "Exercise book",
-   "speech": "Exercise book",
-   "source": "leccions/curso_5_6/curso_5_6.10.2/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_c8c64bf1_22",
    "lang": "en",
    "style": "child",
@@ -31537,6 +31663,15 @@
    "text": "Where did we put the fruit?",
    "speech": "Where did we put the fruit?",
    "source": "3_4.novembro.s4/d5/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_ca4e036a_34",
+   "lang": "en",
+   "style": "child",
+   "text": "How long can you stand on one leg?",
+   "speech": "How long can you stand on one leg?",
+   "source": "leccions/curso_4_5/curso_4_5.02.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -32026,6 +32161,15 @@
    "pack": false
   },
   {
+   "id": "en_child_cd549d84_12",
+   "lang": "en",
+   "style": "child",
+   "text": "It's a draw!",
+   "speech": "It's a draw!",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_cd6db060_32",
    "lang": "en",
    "style": "child",
@@ -32086,15 +32230,6 @@
    "text": "Games have rules. My turn, your turn. Touch turn.",
    "speech": "Games have rules. My turn, your turn. Touch turn.",
    "source": "4_5.febreiro.s3/p6",
-   "pack": false
-  },
-  {
-   "id": "en_child_cdbce73f_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Hoop tunnel",
-   "speech": "Hoop tunnel",
-   "source": "leccions/curso_4_5/curso_4_5.05.2/capa/mais/peza",
    "pack": false
   },
   {
@@ -32329,6 +32464,15 @@
    "text": "Touch cold apple.",
    "speech": "Touch cold apple.",
    "source": "leccions/curso_0_2/curso_0_2.06.2/capa/mais",
+   "pack": false
+  },
+  {
+   "id": "en_child_cfc28e99_10",
+   "lang": "en",
+   "style": "child",
+   "text": "Here I am!",
+   "speech": "Here I am!",
+   "source": "leccions/curso_0_2/curso_0_2.06.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -33214,6 +33358,15 @@
    "pack": false
   },
   {
+   "id": "en_child_d3fcd740_37",
+   "lang": "en",
+   "style": "child",
+   "text": "The town was small, but now it is big",
+   "speech": "The town was small, but now it is big",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_d41e72db_46",
    "lang": "en",
    "style": "child",
@@ -33646,6 +33799,15 @@
    "pack": false
   },
   {
+   "id": "en_child_d63803d0_33",
+   "lang": "en",
+   "style": "child",
+   "text": "Turn off the light when you leave",
+   "speech": "Turn off the light when you leave",
+   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_d63e7568_21",
    "lang": "en",
    "style": "child",
@@ -33705,7 +33867,7 @@
    "style": "child",
    "text": "Jump out",
    "speech": "Jump out",
-   "source": "leccions/curso_5_6/curso_5_6.08.2/capa/mais/peza",
+   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/peza",
    "pack": false
   },
   {
@@ -33823,15 +33985,6 @@
    "text": "Look! Touch the balloon.",
    "speech": "Look! Touch the balloon.",
    "source": "3_4.xaneiro.s3/p5",
-   "pack": false
-  },
-  {
-   "id": "en_child_d708af9e_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Yellow duck",
-   "speech": "Yellow duck",
-   "source": "leccions/curso_0_2/curso_0_2.07.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -34111,15 +34264,6 @@
    "text": "The rain makes us wet. Touch wet.",
    "speech": "The rain makes us wet. Touch wet.",
    "source": "0_2.abril.s2/p4",
-   "pack": false
-  },
-  {
-   "id": "en_child_d8b17bb3_19",
-   "lang": "en",
-   "style": "child",
-   "text": "Shake, and Factory!",
-   "speech": "Shake, and Factory!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/en",
    "pack": false
   },
   {
@@ -34579,6 +34723,15 @@
    "text": "When is the owl awake?",
    "speech": "When is the owl awake?",
    "source": "3_4.novembro.s3/d3/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_db959868_27",
+   "lang": "en",
+   "style": "child",
+   "text": "What can you see from here?",
+   "speech": "What can you see from here?",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -36076,15 +36229,6 @@
    "pack": false
   },
   {
-   "id": "en_child_e513d031_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Look for",
-   "speech": "Look for",
-   "source": "leccions/curso_4_5/curso_4_5.08.3/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_e51cfbe0_27",
    "lang": "en",
    "style": "child",
@@ -36823,6 +36967,15 @@
    "pack": false
   },
   {
+   "id": "en_child_e9e9899a_19",
+   "lang": "en",
+   "style": "child",
+   "text": "What happened next?",
+   "speech": "What happened next?",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_e9f1b10b_60",
    "lang": "en",
    "style": "child",
@@ -37147,15 +37300,6 @@
    "pack": false
   },
   {
-   "id": "en_child_ebfc33da_15",
-   "lang": "en",
-   "style": "child",
-   "text": "Old, and Round!",
-   "speech": "Old, and Round!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/en",
-   "pack": false
-  },
-  {
    "id": "en_child_ec0b9642_33",
    "lang": "en",
    "style": "child",
@@ -37261,6 +37405,15 @@
    "text": "Spin the top on its pin.",
    "speech": "Spin the top on its pin.",
    "source": "escoita/curso_5_6/4/pensamiento/proba",
+   "pack": false
+  },
+  {
+   "id": "en_child_ecd1fa5a_34",
+   "lang": "en",
+   "style": "child",
+   "text": "If I take one away, there are four",
+   "speech": "If I take one away, there are four",
+   "source": "leccions/curso_5_6/curso_5_6.03.2/capa/mais/peza",
    "pack": false
   },
   {
@@ -37660,6 +37813,15 @@
    "pack": false
   },
   {
+   "id": "en_child_ef672e2d_17",
+   "lang": "en",
+   "style": "child",
+   "text": "Roll, and Strong!",
+   "speech": "Roll, and Strong!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/en",
+   "pack": false
+  },
+  {
    "id": "en_child_ef86f3ef_32",
    "lang": "en",
    "style": "child",
@@ -37738,6 +37900,15 @@
    "text": "Run on the spot: the heart goes fast! Touch fast.",
    "speech": "Run on the spot: the heart goes fast! Touch fast.",
    "source": "5_6.outubro.s2/p8",
+   "pack": false
+  },
+  {
+   "id": "en_child_efdbb396_18",
+   "lang": "en",
+   "style": "child",
+   "text": "Look what I found!",
+   "speech": "Look what I found!",
+   "source": "leccions/curso_3_4/curso_3_4.10.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -37873,15 +38044,6 @@
    "text": "What does the nose do?",
    "speech": "What does the nose do?",
    "source": "3_4.outubro.s2/d4/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_f0d280a4_10",
-   "lang": "en",
-   "style": "child",
-   "text": "Step stool",
-   "speech": "Step stool",
-   "source": "leccions/curso_0_2/curso_0_2.09.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -38853,7 +39015,7 @@
    "style": "child",
    "text": "Watch the glitter settle",
    "speech": "Watch the glitter settle",
-   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/nucleo/peza",
+   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -41944,21 +42106,21 @@
    "pack": false
   },
   {
-   "id": "en_slow_0402cc8f_12",
-   "lang": "en",
-   "style": "slow",
-   "text": "Puzzle piece",
-   "speech": "Puzzle piece",
-   "source": "leccions/curso_5_6/curso_5_6.01.3/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_041d2967_11",
    "lang": "en",
    "style": "slow",
    "text": "Family tree",
    "speech": "Family tree",
    "source": "leccions/curso_5_6/curso_5_6.05.3/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_041e1a4a_10",
+   "lang": "en",
+   "style": "slow",
+   "text": "Keep score",
+   "speech": "Keep score",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -43312,6 +43474,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_07ec466d_17",
+   "lang": "en",
+   "style": "slow",
+   "text": "Breathe in slowly",
+   "speech": "Breathe in slowly",
+   "source": "leccions/curso_3_4/curso_3_4.08.3/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_07f017af_4",
    "lang": "en",
    "style": "slow",
@@ -43786,6 +43957,15 @@
    "text": "Beep, and Taxi!",
    "speech": "Beep, and Taxi!",
    "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s19/en/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_09268f7d_25",
+   "lang": "en",
+   "style": "slow",
+   "text": "How many legs has it got?",
+   "speech": "How many legs has it got?",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -44308,6 +44488,15 @@
    "text": "tunnel",
    "speech": "tunnel",
    "source": "corpus/2954/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_0a67381b_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "Stretch as high as you can",
+   "speech": "Stretch as high as you can",
+   "source": "leccions/curso_5_6/curso_5_6.02.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -45310,6 +45499,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_0cba117f_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "Read me a story",
+   "speech": "Read me a story",
+   "source": "leccions/curso_3_4/curso_3_4.04.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_0cba4f83_33",
    "lang": "en",
    "style": "slow",
@@ -46153,15 +46351,6 @@
    "text": "Energetic",
    "speech": "Energetic",
    "source": "tpr.4_5.setembro/s3/4_5.setembro.s3.energetic",
-   "pack": false
-  },
-  {
-   "id": "en_slow_0ecb836a_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Old town",
-   "speech": "Old town",
-   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -47713,6 +47902,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_134db098_20",
+   "lang": "en",
+   "style": "slow",
+   "text": "Where are you going?",
+   "speech": "Where are you going?",
+   "source": "leccions/curso_3_4/curso_3_4.08.3/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_1350dd78_30",
    "lang": "en",
    "style": "slow",
@@ -49054,6 +49252,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_16f15048_21",
+   "lang": "en",
+   "style": "slow",
+   "text": "Which side goes down?",
+   "speech": "Which side goes down?",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_16f5c292_5",
    "lang": "en",
    "style": "slow",
@@ -49483,15 +49690,6 @@
    "text": "august",
    "speech": "august",
    "source": "corpus/1058/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_17ccd831_14",
-   "lang": "en",
-   "style": "slow",
-   "text": "Roll, and Old!",
-   "speech": "Roll, and Old!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/en/slow",
    "pack": false
   },
   {
@@ -50734,6 +50932,15 @@
    "text": "fracture",
    "speech": "fracture",
    "source": "corpus/3408/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_1b7f72db_11",
+   "lang": "en",
+   "style": "slow",
+   "text": "Take photos",
+   "speech": "Take photos",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -52074,7 +52281,7 @@
    "style": "slow",
    "text": "Reusable bag",
    "speech": "Reusable bag",
-   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -52462,15 +52669,6 @@
    "text": "Find a big leaf for this hoop.",
    "speech": "Find a big leaf for this hoop.",
    "source": "escoita/curso_2_3/3/leaf/frase/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_1fe26244_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Fly away",
-   "speech": "Fly away",
-   "source": "leccions/curso_4_5/curso_4_5.08.2/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -53509,6 +53707,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_224233b7_9",
+   "lang": "en",
+   "style": "slow",
+   "text": "All done!",
+   "speech": "All done!",
+   "source": "leccions/curso_5_6/curso_5_6.07.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_22522dbe_32",
    "lang": "en",
    "style": "slow",
@@ -53812,6 +54019,15 @@
    "text": "breath",
    "speech": "breath",
    "source": "corpus/118/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_236530d7_28",
+   "lang": "en",
+   "style": "slow",
+   "text": "Hold up one finger for first",
+   "speech": "Hold up one finger for first",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -54652,15 +54868,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_2534f156_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "Pop-up toy",
-   "speech": "Pop up toy",
-   "source": "leccions/curso_0_2/curso_0_2.06.3/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_2535d85a_8",
    "lang": "en",
    "style": "slow",
@@ -55467,7 +55674,7 @@
    "style": "slow",
    "text": "Look, a rainbow!",
    "speech": "Look, a rainbow!",
-   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.09.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -56422,15 +56629,6 @@
    "text": "Show",
    "speech": "Show",
    "source": "tpr.4_5.febreiro/s4/3_4.marzo.s1.show",
-   "pack": false
-  },
-  {
-   "id": "en_slow_29820ac5_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "Baby photo",
-   "speech": "Baby photo",
-   "source": "leccions/curso_5_6/curso_5_6.05.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -57883,6 +58081,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_2d9c8fce_25",
+   "lang": "en",
+   "style": "slow",
+   "text": "Vegetables make us strong",
+   "speech": "Vegetables make us strong",
+   "source": "leccions/curso_4_5/curso_4_5.07.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_2d9cbce8_5",
    "lang": "en",
    "style": "slow",
@@ -58312,6 +58519,15 @@
    "text": "Colour",
    "speech": "Colour",
    "source": "tpr.4_5.novembro/s4/3_4.marzo.s1.colour",
+   "pack": false
+  },
+  {
+   "id": "en_slow_2ed2e7bf_12",
+   "lang": "en",
+   "style": "slow",
+   "text": "Look forward",
+   "speech": "Look forward",
+   "source": "leccions/curso_4_5/curso_4_5.10.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -62977,15 +63193,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_3a99fe5f_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Cradle song",
-   "speech": "Cradle song",
-   "source": "leccions/curso_0_2/curso_0_2.06.2/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_3ab68efc_9",
    "lang": "en",
    "style": "slow",
@@ -64396,15 +64603,6 @@
    "text": "Soft pat makes sleepy toes.",
    "speech": "Soft pat makes sleepy toes.",
    "source": "escoita/curso_2_3/9/pensamiento/explica/modelo/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_3e8d83ad_7",
-   "lang": "en",
-   "style": "slow",
-   "text": "Hand up",
-   "speech": "Hand up",
-   "source": "leccions/curso_4_5/curso_4_5.01.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -66514,15 +66712,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_4477093c_9",
-   "lang": "en",
-   "style": "slow",
-   "text": "Cable car",
-   "speech": "Cable car",
-   "source": "leccions/curso_4_5/curso_4_5.05.3/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_447c9ab8_17",
    "lang": "en",
    "style": "slow",
@@ -67285,15 +67474,6 @@
    "text": "Hold the lens handle and zoom in.",
    "speech": "Hold the lens handle and zoom in.",
    "source": "escoita/curso_4_5/4/pensamiento/proba/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_463bd6d6_16",
-   "lang": "en",
-   "style": "slow",
-   "text": "Change over time",
-   "speech": "Change over time",
-   "source": "leccions/curso_5_6/curso_5_6.05.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -68347,6 +68527,15 @@
    "text": "Hello, summer! Touch summer.",
    "speech": "Hello, summer! Touch summer.",
    "source": "2_3.xuno.s4/p3/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_49388cb0_16",
+   "lang": "en",
+   "style": "slow",
+   "text": "Rain, and Cloud!",
+   "speech": "Rain, and Cloud!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/en/slow",
    "pack": false
   },
   {
@@ -69772,6 +69961,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_4cff2f40_19",
+   "lang": "en",
+   "style": "slow",
+   "text": "Cloud, and Factory!",
+   "speech": "Cloud, and Factory!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_4d0014bc_8",
    "lang": "en",
    "style": "slow",
@@ -70371,7 +70569,7 @@
    "style": "slow",
    "text": "Switch off lights",
    "speech": "Switch off lights",
-   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.08.2/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -71191,15 +71389,6 @@
    "text": "What do you see with the lens?",
    "speech": "What do you see with the lens?",
    "source": "escoita/curso_4_5/4/pensamiento/predice/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_50ec8137_9",
-   "lang": "en",
-   "style": "slow",
-   "text": "Bug hotel",
-   "speech": "Bug hotel",
-   "source": "leccions/curso_4_5/curso_4_5.03.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -72136,15 +72325,6 @@
    "text": "I can count the spoons on the table.",
    "speech": "I can count the spoons on the table.",
    "source": "5_6.novembro.s2/d6/respuesta/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_5380b151_14",
-   "lang": "en",
-   "style": "slow",
-   "text": "Toy tambourine",
-   "speech": "Toy tambourine",
-   "source": "leccions/curso_0_2/curso_0_2.06.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -76243,6 +76423,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_5dfe45ab_23",
+   "lang": "en",
+   "style": "slow",
+   "text": "And then what happened?",
+   "speech": "And then what happened?",
+   "source": "leccions/curso_5_6/curso_5_6.05.4/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_5e032802_42",
    "lang": "en",
    "style": "slow",
@@ -79371,7 +79560,7 @@
    "style": "slow",
    "text": "Turn left at the square",
    "speech": "Turn left at the square",
-   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/nucleo/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -81297,7 +81486,7 @@
    "style": "slow",
    "text": "Leap out of the water",
    "speech": "Leap out of the water",
-   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -81513,7 +81702,7 @@
    "style": "slow",
    "text": "Big steps and little steps",
    "speech": "Big steps and little steps",
-   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.03.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -82651,6 +82840,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_6efa578b_10",
+   "lang": "en",
+   "style": "slow",
+   "text": "Heavy side",
+   "speech": "Heavy side",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_6f023d15_4",
    "lang": "en",
    "style": "slow",
@@ -82765,6 +82963,15 @@
    "text": "structure",
    "speech": "structure",
    "source": "corpus/2881/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_6f58349f_18",
+   "lang": "en",
+   "style": "slow",
+   "text": "Which one is blue?",
+   "speech": "Which one is blue?",
+   "source": "leccions/curso_0_2/curso_0_2.07.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -84190,6 +84397,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_736d4ff1_14",
+   "lang": "en",
+   "style": "slow",
+   "text": "Slowly, slowly",
+   "speech": "Slowly, slowly",
+   "source": "leccions/curso_3_4/curso_3_4.08.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_737c9de4_21",
    "lang": "en",
    "style": "slow",
@@ -85024,6 +85240,15 @@
    "text": "Chubby",
    "speech": "Chubby",
    "source": "tpr.0_2.setembro/s3/0_2.setembro.s3.chubby",
+   "pack": false
+  },
+  {
+   "id": "en_slow_75803e17_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "It melts because it's warm",
+   "speech": "It melts because it's warm",
+   "source": "leccions/curso_4_5/curso_4_5.04.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -87574,6 +87799,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_7ca5a4b8_22",
+   "lang": "en",
+   "style": "slow",
+   "text": "Water first, then soap",
+   "speech": "Water first, then soap",
+   "source": "leccions/curso_4_5/curso_4_5.01.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_7ca5fe87_44",
    "lang": "en",
    "style": "slow",
@@ -87670,6 +87904,15 @@
    "text": "Spotted",
    "speech": "Spotted",
    "source": "tpr.2_3.febreiro/s1/0_2.febreiro.s1.spotted",
+   "pack": false
+  },
+  {
+   "id": "en_slow_7cdd3ef5_22",
+   "lang": "en",
+   "style": "slow",
+   "text": "Show me the heavy side",
+   "speech": "Show me the heavy side",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -88381,15 +88624,6 @@
    "text": "privacy",
    "speech": "privacy",
    "source": "corpus/1687/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_7eabd985_16",
-   "lang": "en",
-   "style": "slow",
-   "text": "Rain, and Shake!",
-   "speech": "Rain, and Shake!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/en/slow",
    "pack": false
   },
   {
@@ -90175,6 +90409,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_83e41832_20",
+   "lang": "en",
+   "style": "slow",
+   "text": "I think it will sink",
+   "speech": "I think it will sink",
+   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_83ec5a15_30",
    "lang": "en",
    "style": "slow",
@@ -91953,7 +92196,7 @@
    "style": "slow",
    "text": "Look at all the lights!",
    "speech": "Look at all the lights!",
-   "source": "leccions/curso_4_5/curso_4_5.04.1/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.04.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -92286,7 +92529,7 @@
    "style": "slow",
    "text": "When the sun shines through the rain, we see a rainbow",
    "speech": "When the sun shines through the rain, we see a rainbow",
-   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.09.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -92323,6 +92566,15 @@
    "text": "formation",
    "speech": "formation",
    "source": "corpus/2417/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_898674b2_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "Choose together",
+   "speech": "Choose together",
+   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -92872,6 +93124,15 @@
    "text": "Who plays with you?",
    "speech": "Who plays with you?",
    "source": "2_3.xuno.s4/d4/pregunta/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_8ad9de3e_38",
+   "lang": "en",
+   "style": "slow",
+   "text": "Yesterday was Monday, today is Tuesday",
+   "speech": "Yesterday was Monday, today is Tuesday",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -95350,6 +95611,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_90df463c_13",
+   "lang": "en",
+   "style": "slow",
+   "text": "Whisper to me",
+   "speech": "Whisper to me",
+   "source": "leccions/curso_4_5/curso_4_5.08.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_90e8ad1a_6",
    "lang": "en",
    "style": "slow",
@@ -95481,7 +95751,7 @@
    "style": "slow",
    "text": "Get dressed",
    "speech": "Get dressed",
-   "source": "leccions/curso_2_3/curso_2_3.04.3/capa/mais/peza/slow",
+   "source": "leccions/curso_2_3/curso_2_3.04.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -95797,6 +96067,15 @@
    "text": "Look! Touch the then.",
    "speech": "Look! Touch the then.",
    "source": "5_6.xaneiro.s4/p4/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_9259b788_28",
+   "lang": "en",
+   "style": "slow",
+   "text": "Turn it around and try again",
+   "speech": "Turn it around and try again",
+   "source": "leccions/curso_5_6/curso_5_6.07.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -100741,6 +101020,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_9e72c7c9_16",
+   "lang": "en",
+   "style": "slow",
+   "text": "Take only photos",
+   "speech": "Take only photos",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_9e7e7a65_7",
    "lang": "en",
    "style": "slow",
@@ -101827,6 +102115,15 @@
    "text": "Boat trip",
    "speech": "Boat trip",
    "source": "leccions/curso_4_5/curso_4_5.08.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_a1cc4e32_22",
+   "lang": "en",
+   "style": "slow",
+   "text": "We solved it together!",
+   "speech": "We solved it together!",
+   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -105844,6 +106141,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_ac345f01_24",
+   "lang": "en",
+   "style": "slow",
+   "text": "Together we are stronger",
+   "speech": "Together we are stronger",
+   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_ac3c2a26_8",
    "lang": "en",
    "style": "slow",
@@ -106669,6 +106975,15 @@
    "text": "infant",
    "speech": "infant",
    "source": "corpus/2501/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_ae4892ea_28",
+   "lang": "en",
+   "style": "slow",
+   "text": "It floats because it's light",
+   "speech": "It floats because it's light",
+   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -108328,6 +108643,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_b2d2196d_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "Rise and shine!",
+   "speech": "Rise and shine!",
+   "source": "leccions/curso_5_6/curso_5_6.02.4/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_b2d2c9a1_42",
    "lang": "en",
    "style": "slow",
@@ -108931,15 +109255,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_b402be0a_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "Ballot box",
-   "speech": "Ballot box",
-   "source": "leccions/curso_5_6/curso_5_6.01.1/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_b404451d_23",
    "lang": "en",
    "style": "slow",
@@ -109036,15 +109351,6 @@
    "text": "enact",
    "speech": "enact",
    "source": "corpus/3334/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_b442837b_14",
-   "lang": "en",
-   "style": "slow",
-   "text": "Bubble mixture",
-   "speech": "Bubble mixture",
-   "source": "leccions/curso_0_2/curso_0_2.09.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -111465,7 +111771,7 @@
    "style": "slow",
    "text": "Split open",
    "speech": "Split open",
-   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.03.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -111991,15 +112297,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_bbb849f9_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Old days",
-   "speech": "Old days",
-   "source": "leccions/curso_5_6/curso_5_6.05.2/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_bbba82f0_6",
    "lang": "en",
    "style": "slow",
@@ -112078,15 +112375,6 @@
    "text": "Bib",
    "speech": "Bib",
    "source": "tpr.0_2.xaneiro/s4/0_2.setembro.s1.bib",
-   "pack": false
-  },
-  {
-   "id": "en_slow_bbd1f065_13",
-   "lang": "en",
-   "style": "slow",
-   "text": "Balance scale",
-   "speech": "Balance scale",
-   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -112411,15 +112699,6 @@
    "text": "far",
    "speech": "far",
    "source": "corpus/286/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_bcf81bb6_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "Dark green",
-   "speech": "Dark green",
-   "source": "leccions/curso_4_5/curso_4_5.03.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -114016,6 +114295,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_c0f35213_20",
+   "lang": "en",
+   "style": "slow",
+   "text": "Where are your toes?",
+   "speech": "Where are your toes?",
+   "source": "leccions/curso_0_2/curso_0_2.09.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_c0f5b26b_30",
    "lang": "en",
    "style": "slow",
@@ -114319,6 +114607,15 @@
    "text": "mama",
    "speech": "mama",
    "source": "corpus/1536/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_c19e1e06_18",
+   "lang": "en",
+   "style": "slow",
+   "text": "Strong, and Round!",
+   "speech": "Strong, and Round!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/en/slow",
    "pack": false
   },
   {
@@ -117301,15 +117598,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_c8aa8414_13",
-   "lang": "en",
-   "style": "slow",
-   "text": "Exercise book",
-   "speech": "Exercise book",
-   "source": "leccions/curso_5_6/curso_5_6.10.2/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_c8aed220_5",
    "lang": "en",
    "style": "slow",
@@ -117847,6 +118135,15 @@
    "text": "Behind",
    "speech": "Behind",
    "source": "tpr.3_4.xaneiro/s3/3_4.xaneiro.s3.behind",
+   "pack": false
+  },
+  {
+   "id": "en_slow_ca4e036a_34",
+   "lang": "en",
+   "style": "slow",
+   "text": "How long can you stand on one leg?",
+   "speech": "How long can you stand on one leg?",
+   "source": "leccions/curso_4_5/curso_4_5.02.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -119002,6 +119299,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_cd549d84_12",
+   "lang": "en",
+   "style": "slow",
+   "text": "It's a draw!",
+   "speech": "It's a draw!",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_cd5b16e7_3",
    "lang": "en",
    "style": "slow",
@@ -119161,15 +119467,6 @@
    "text": "Games have rules. My turn, your turn. Touch turn.",
    "speech": "Games have rules. My turn, your turn. Touch turn.",
    "source": "4_5.febreiro.s3/p6/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_cdbce73f_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Hoop tunnel",
-   "speech": "Hoop tunnel",
-   "source": "leccions/curso_4_5/curso_4_5.05.2/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -119953,6 +120250,15 @@
    "text": "Milk!",
    "speech": "Milk!",
    "source": "2_3.decembro.s4/d4/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_slow_cfc28e99_10",
+   "lang": "en",
+   "style": "slow",
+   "text": "Here I am!",
+   "speech": "Here I am!",
+   "source": "leccions/curso_0_2/curso_0_2.06.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -121747,6 +122053,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_d3fcd740_37",
+   "lang": "en",
+   "style": "slow",
+   "text": "The town was small, but now it is big",
+   "speech": "The town was small, but now it is big",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_d41e72db_46",
    "lang": "en",
    "style": "slow",
@@ -122629,6 +122944,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_d63803d0_33",
+   "lang": "en",
+   "style": "slow",
+   "text": "Turn off the light when you leave",
+   "speech": "Turn off the light when you leave",
+   "source": "leccions/curso_5_6/curso_5_6.08.3/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_d6399011_4",
    "lang": "en",
    "style": "slow",
@@ -122733,7 +123057,7 @@
    "style": "slow",
    "text": "Jump out",
    "speech": "Jump out",
-   "source": "leccions/curso_5_6/curso_5_6.08.2/capa/mais/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -123022,15 +123346,6 @@
    "text": "Squeeze",
    "speech": "Squeeze",
    "source": "tpr.3_4.marzo/s3/3_4.marzo.s3.squeeze",
-   "pack": false
-  },
-  {
-   "id": "en_slow_d708af9e_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Yellow duck",
-   "speech": "Yellow duck",
-   "source": "leccions/curso_0_2/curso_0_2.07.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -123697,15 +124012,6 @@
    "text": "Coconut",
    "speech": "Coconut",
    "source": "tpr.2_3.marzo/s2/2_3.marzo.s2.coconut",
-   "pack": false
-  },
-  {
-   "id": "en_slow_d8b17bb3_19",
-   "lang": "en",
-   "style": "slow",
-   "text": "Shake, and Factory!",
-   "speech": "Shake, and Factory!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/en/slow",
    "pack": false
   },
   {
@@ -124894,6 +125200,15 @@
    "text": "remove",
    "speech": "remove",
    "source": "corpus/1744/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_db959868_27",
+   "lang": "en",
+   "style": "slow",
+   "text": "What can you see from here?",
+   "speech": "What can you see from here?",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -128380,15 +128695,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_e513d031_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Look for",
-   "speech": "Look for",
-   "source": "leccions/curso_4_5/curso_4_5.08.3/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_e5185c1a_4",
    "lang": "en",
    "style": "slow",
@@ -130378,6 +130684,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_e9e9899a_19",
+   "lang": "en",
+   "style": "slow",
+   "text": "What happened next?",
+   "speech": "What happened next?",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/mais/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_e9f1b10b_60",
    "lang": "en",
    "style": "slow",
@@ -131134,15 +131449,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_ebfc33da_15",
-   "lang": "en",
-   "style": "slow",
-   "text": "Old, and Round!",
-   "speech": "Old, and Round!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_ec02316d_9",
    "lang": "en",
    "style": "slow",
@@ -131500,6 +131806,15 @@
    "text": "Shiny",
    "speech": "Shiny",
    "source": "tpr.3_4.novembro/s2/3_4.novembro.s2.shiny",
+   "pack": false
+  },
+  {
+   "id": "en_slow_ecd1fa5a_34",
+   "lang": "en",
+   "style": "slow",
+   "text": "If I take one away, there are four",
+   "speech": "If I take one away, there are four",
+   "source": "leccions/curso_5_6/curso_5_6.03.2/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -132358,6 +132673,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_ef672e2d_17",
+   "lang": "en",
+   "style": "slow",
+   "text": "Roll, and Strong!",
+   "speech": "Roll, and Strong!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_ef6886ae_7",
    "lang": "en",
    "style": "slow",
@@ -132544,6 +132868,15 @@
    "text": "straightforward",
    "speech": "straightforward",
    "source": "corpus/3870/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_efdbb396_18",
+   "lang": "en",
+   "style": "slow",
+   "text": "Look what I found!",
+   "speech": "Look what I found!",
+   "source": "leccions/curso_3_4/curso_3_4.10.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -132868,15 +133201,6 @@
    "text": "creep",
    "speech": "creep",
    "source": "corpus/1237/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_f0d280a4_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "Step stool",
-   "speech": "Step stool",
-   "source": "leccions/curso_0_2/curso_0_2.09.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -135315,7 +135639,7 @@
    "style": "slow",
    "text": "Watch the glitter settle",
    "speech": "Watch the glitter settle",
-   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/nucleo/peza/slow",
+   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -240154,15 +240478,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_008c1f00_180",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Old» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Old» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_008f99e8_77",
    "lang": "es",
    "style": "tutor",
@@ -250497,6 +250812,15 @@
    "text": "¿Qué encontramos bajo el árbol?",
    "speech": "¿Qué encontramos bajo el árbol?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_11e736eb_15",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Rodar y Fuerte.",
+   "speech": "Rodar y Fuerte.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/sig",
    "pack": true
   },
   {
@@ -265597,15 +265921,6 @@
    "text": "En el charco",
    "speech": "En el charco",
    "source": "tpr.3_4.decembro/s1/2_3.decembro.s1.in-the-puddle/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_2bf10579_168",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («La camilla») dice «Shake» y «Rain» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («La camilla») dice «Shake» y «Rain» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/instrucion",
    "pack": true
   },
   {
@@ -282685,6 +283000,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_4952fcb0_168",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («La camilla») dice «Cloud» y «Rain» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («La camilla») dice «Cloud» y «Rain» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_4954a7d9_49",
    "lang": "es",
    "style": "tutor",
@@ -283069,15 +283393,6 @@
    "text": "Silencio",
    "speech": "Silencio",
    "source": "tpr.0_2.marzo/s3/0_2.xaneiro.s4.hush/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_4a03d8fe_182",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («¿Cuántos sonidos tiene el papel?») dice «Factory» y «Shake» a quien va en 4-5 años («La camilla»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («¿Cuántos sonidos tiene el papel?») dice «Factory» y «Shake» a quien va en 4-5 años («La camilla»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/instrucion",
    "pack": true
   },
   {
@@ -291151,6 +291466,15 @@
    "text": "Mira: ¡un perro! Un perro embarrado. ¡Guau!",
    "speech": "Mira: ¡un perro! Un perro embarrado. ¡Guau!",
    "source": "biblioteca/HIS-073/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_58597c88_179",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Strong» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Strong» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/instrucion",
    "pack": true
   },
   {
@@ -305150,6 +305474,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_70587539_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Fuerte y Redondo, redonda.",
+   "speech": "Fuerte y Redondo, redonda.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_70595ec4_21",
    "lang": "es",
    "style": "tutor",
@@ -316205,15 +316538,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_836ada8e_176",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Old» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Old» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_836e7205_30",
    "lang": "es",
    "style": "tutor",
@@ -317354,15 +317678,6 @@
    "text": "¡Toc, toc! ¡Una caja!",
    "speech": "¡Toc, toc! ¡Una caja!",
    "source": "biblioteca/HIS-048/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_858f8b2e_17",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Agitar y Fábrica.",
-   "speech": "Agitar y Fábrica.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/sig",
    "pack": true
   },
   {
@@ -321979,15 +322294,6 @@
    "text": "Despierta por la mañana.",
    "speech": "Despierta por la mañana.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_8e3e8a40_21",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Rodar y Viejo, vieja.",
-   "speech": "Rodar y Viejo, vieja.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/sig",
    "pack": true
   },
   {
@@ -330449,6 +330755,15 @@
    "text": "Gorro y manoplas",
    "speech": "Gorro y manoplas",
    "source": "tpr.3_4.decembro/s1/0_2.decembro.s1.hat-and-mittens/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_9d45269c_15",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Nube y Fábrica.",
+   "speech": "Nube y Fábrica.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/sig",
    "pack": true
   },
   {
@@ -343351,6 +343666,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b3c92abe_183",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Strong» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Strong» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_b3cd9272_47",
    "lang": "es",
    "style": "tutor",
@@ -345023,15 +345347,6 @@
    "text": "Cierra los ojos, escucha conmigo.",
    "speech": "Cierra los ojos, escucha conmigo.",
    "source": "gramatica/curso_5_6/1/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_b6b26a90_32",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Viejo, vieja y Redondo, redonda.",
-   "speech": "Viejo, vieja y Redondo, redonda.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/sig",
    "pack": true
   },
   {
@@ -361537,15 +361852,6 @@
    "text": "Ayudar y Preocupado.",
    "speech": "Ayudar y Preocupado.",
    "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_d3e570d7_16",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Lluvia y Agitar.",
-   "speech": "Lluvia y Agitar.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/sig",
    "pack": true
   },
   {
@@ -380550,6 +380856,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_f6dfe7cf_182",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («¿Cuántos sonidos tiene el papel?») dice «Factory» y «Cloud» a quien va en 4-5 años («La camilla»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («¿Cuántos sonidos tiene el papel?») dice «Factory» y «Cloud» a quien va en 4-5 años («La camilla»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_f6e3503f_13",
    "lang": "es",
    "style": "tutor",
@@ -388695,15 +389010,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_050f81a1_172",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Old» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Old» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_0514afb7_42",
    "lang": "gl",
    "style": "tutor",
@@ -396602,15 +396908,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_125255db_174",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Old» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Old» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_1253ef21_58",
    "lang": "gl",
    "style": "tutor",
@@ -401762,6 +402059,15 @@
    "text": "Tamén entre os dedos!",
    "speech": "Tamén entre os dedos!",
    "source": "tpr.4_5.setembro/s3/4_5.setembro.s3.between-your-fingers-too/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_1b84f264_159",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («A padiola») dille «Cloud» e «Rain» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («A padiola») dille «Cloud» e «Rain» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/instrucion",
    "pack": true
   },
   {
@@ -419887,15 +420193,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_3a496976_21",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Rodar e Vello, vella.",
-   "speech": "Rodar e Vello, vella.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_3a4a456a_47",
    "lang": "gl",
    "style": "tutor",
@@ -432146,15 +432443,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_51067196_32",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Vello, vella e Redondo, redonda.",
-   "speech": "Vello, vella e Redondo, redonda.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_51074345_43",
    "lang": "gl",
    "style": "tutor",
@@ -437486,15 +437774,6 @@
    "text": "Vermello ou azul?",
    "speech": "Vermello ou azul?",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_59e3f3e1_17",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Axitar e Fábrica.",
-   "speech": "Axitar e Fábrica.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/sig",
    "pack": true
   },
   {
@@ -447493,6 +447772,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6b8d8be0_15",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Nube e Fábrica.",
+   "speech": "Nube e Fábrica.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6b8f7a6a_8",
    "lang": "gl",
    "style": "tutor",
@@ -452160,6 +452448,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_730bd21f_177",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Strong» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Strong» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_730bf997_11",
    "lang": "gl",
    "style": "tutor",
@@ -453399,6 +453696,15 @@
    "text": "Mira! Lúa na toalla quentiña. Que quentiña!",
    "speech": "Mira! Lúa na toalla quentiña. Que quentiña!",
    "source": "biblioteca/HIS-030/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_75457e62_25",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Forte e Redondo, redonda.",
+   "speech": "Forte e Redondo, redonda.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/sig",
    "pack": true
   },
   {
@@ -476700,15 +477006,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_9d59c143_16",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Chuvia e Axitar.",
-   "speech": "Chuvia e Axitar.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_9d5cd9ac_41",
    "lang": "gl",
    "style": "tutor",
@@ -478573,6 +478870,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a04296fa_169",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («Cantos sons ten o papel?») dille «Factory» e «Cloud» a quen vai en 4-5 anos («A padiola»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («Cantos sons ten o papel?») dille «Factory» e «Cloud» a quen vai en 4-5 anos («A padiola»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a0494831_5",
    "lang": "gl",
    "style": "tutor",
@@ -479488,15 +479794,6 @@
    "text": "Imos brincando ata a mesa e alto! Hop, hop, alto... e senta!",
    "speech": "Imos brincando ata a mesa e alto! Hop, hop, alto... e senta!",
    "source": "biblioteca/HIS-082/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_a20c6577_169",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («Cantos sons ten o papel?») dille «Factory» e «Shake» a quen vai en 4-5 anos («A padiola»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («Cantos sons ten o papel?») dille «Factory» e «Shake» a quen vai en 4-5 anos («A padiola»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/instrucion",
    "pack": true
   },
   {
@@ -500344,6 +500641,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_c860b93f_175",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Strong» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Strong» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_c8644a25_23",
    "lang": "gl",
    "style": "tutor",
@@ -502344,6 +502650,15 @@
    "text": "Onde está o can marrón? E o gato gris? Tócalle o rabo ao can!",
    "speech": "Onde está o can marrón? E o gato gris? Tócalle o rabo ao can!",
    "source": "biblioteca/HIS-009/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_cbc81ea0_14",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Rodar e Forte.",
+   "speech": "Rodar e Forte.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/sig",
    "pack": true
   },
   {
@@ -511164,15 +511479,6 @@
    "text": "Mira! Toca: pinga.",
    "speech": "Mira! Toca: pinga.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_db66157b_159",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («A padiola») dille «Shake» e «Rain» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («A padiola») dille «Shake» e «Rain» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/instrucion",
    "pack": true
   },
   {

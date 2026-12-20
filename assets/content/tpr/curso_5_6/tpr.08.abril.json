@@ -117,7 +117,8 @@
           "semantic_field": "daily_routines",
           "importancia": 32.15,
           "nivel": "prioritaria",
-          "curriculum_order": 671
+          "curriculum_order": 671,
+          "lamina": "pal_xesto_clean_and_clear"
         },
         {
           "id": "5_6.abril.s1.give-a-thumbs-up",
@@ -134,7 +135,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 32.76,
           "nivel": "prioritaria",
-          "curriculum_order": 672
+          "curriculum_order": 672,
+          "lamina": "pal_xesto_give_a_thumbs_up"
         },
         {
           "id": "5_6.abril.s1.gloves-for-picking",
@@ -187,7 +189,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 32.07,
           "nivel": "prioritaria",
-          "curriculum_order": 675
+          "curriculum_order": 675,
+          "lamina": "pal_xesto_precious_sea"
         },
         {
           "id": "5_6.abril.s1.separate-waste",
@@ -222,7 +225,7 @@
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
           "importancia": 26.81,
-          "nivel": "prioritaria",
+          "nivel": "frecuente",
           "curriculum_order": 677
         },
         {
@@ -258,7 +261,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.4,
           "nivel": "frecuente",
-          "curriculum_order": 679
+          "curriculum_order": 679,
+          "lamina": "pal_xesto_every_piece_counts"
         },
         {
           "id": "5_6.abril.s1.if-we-pick-up-plastic-fish-are-safer",
@@ -293,7 +297,8 @@
           "semantic_field": "daily_routines",
           "importancia": 19.35,
           "nivel": "frecuente",
-          "curriculum_order": 681
+          "curriculum_order": 681,
+          "lamina": "pal_xesto_let_s_clean_the_beach"
         },
         {
           "id": "5_6.abril.s1.marine-life",
@@ -382,7 +387,8 @@
           "semantic_field": "daily_routines",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 686
+          "curriculum_order": 686,
+          "lamina": "pal_xesto_thumbs_up_for_a_clean_sea"
         },
         {
           "id": "5_6.abril.s1.volunteer",
@@ -399,7 +405,8 @@
           "semantic_field": "everyday_world",
           "importancia": 23.23,
           "nivel": "frecuente",
-          "curriculum_order": 687
+          "curriculum_order": 687,
+          "lamina": "pal_xesto_volunteer"
         }
       ]
     },
@@ -567,9 +574,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 28.84,
+          "importancia": 31.78,
           "nivel": "prioritaria",
-          "curriculum_order": 696
+          "curriculum_order": 696,
+          "lamina": "pal_xesto_take_only_photos"
         },
         {
           "id": "5_6.abril.s2.take-photos",
@@ -584,9 +592,10 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 34.64,
+          "importancia": 43.32,
           "nivel": "prioritaria",
-          "curriculum_order": 697
+          "curriculum_order": 697,
+          "lamina": "pal_xesto_take_photos"
         },
         {
           "id": "5_6.abril.s2.underwater-camera",
@@ -801,7 +810,8 @@
           "semantic_field": "family_home",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 709
+          "curriculum_order": 709,
+          "lamina": "pal_xesto_seagrass_is_a_home_for_little_fish"
         },
         {
           "id": "5_6.abril.s2.spider-crab",
@@ -836,7 +846,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 711
+          "curriculum_order": 711,
+          "lamina": "pal_xesto_most_crabs_walk_sideways_but_the_spider_crab_walks_forwards"
         },
         {
           "id": "5_6.abril.s2.what-lives-in-the-seagrass",
@@ -853,7 +864,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 26.68,
           "nivel": "frecuente",
-          "curriculum_order": 712
+          "curriculum_order": 712,
+          "lamina": "pal_xesto_what_lives_in_the_seagrass"
         }
       ]
     },
@@ -968,7 +980,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 34.92,
+          "importancia": 22.11,
           "nivel": "prioritaria",
           "curriculum_order": 718
         },
@@ -1023,7 +1035,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.75,
           "nivel": "prioritaria",
-          "curriculum_order": 721
+          "curriculum_order": 721,
+          "lamina": "pal_xesto_every_little_thing_helps"
         },
         {
           "id": "5_6.abril.s3.planet-care",
@@ -1076,7 +1089,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.3,
           "nivel": "prioritaria",
-          "curriculum_order": 724
+          "curriculum_order": 724,
+          "lamina": "pal_xesto_share_toys"
         },
         {
           "id": "5_6.abril.s3.switch-off-lights",
@@ -1092,7 +1106,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 37.89,
+          "importancia": 34.88,
           "nivel": "prioritaria",
           "curriculum_order": 725
         },
@@ -1169,6 +1183,24 @@
           "curriculum_order": 729
         },
         {
+          "id": "5_6.abril.s3.turn-off-the-light-when-you-leave",
+          "en": "Turn off the light when you leave",
+          "gl": "Apaga a luz cando saias",
+          "es": "Apaga la luz cuando salgas",
+          "tprAction": {
+            "gl": "Premer e marchar",
+            "es": "Pulsar e irse"
+          },
+          "category": "complex",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 30.23,
+          "nivel": "prioritaria",
+          "curriculum_order": 730,
+          "lamina": "pal_xesto_turn_off_the_light_when_you_leave"
+        },
+        {
           "id": "5_6.abril.s3.greener",
           "en": "Greener",
           "gl": "Máis verde",
@@ -1184,7 +1216,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 730
+          "curriculum_order": 731
         },
         {
           "id": "5_6.abril.s3.how-can-we-help-the-planet",
@@ -1201,7 +1233,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 731
+          "curriculum_order": 732,
+          "lamina": "pal_xesto_how_can_we_help_the_planet"
         },
         {
           "id": "5_6.abril.s3.mend",
@@ -1219,7 +1252,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 732
+          "curriculum_order": 733
         },
         {
           "id": "5_6.abril.s3.renewable",
@@ -1236,7 +1269,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 733
+          "curriculum_order": 734,
+          "lamina": "pal_xesto_renewable"
         },
         {
           "id": "5_6.abril.s3.solar-panel",
@@ -1254,7 +1288,7 @@
           "semantic_field": "nature_matter",
           "importancia": 26.27,
           "nivel": "frecuente",
-          "curriculum_order": 734
+          "curriculum_order": 735
         },
         {
           "id": "5_6.abril.s3.sustainable",
@@ -1271,24 +1305,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 735
-        },
-        {
-          "id": "5_6.abril.s3.turn-off-the-light-when-you-leave",
-          "en": "Turn off the light when you leave",
-          "gl": "Apaga a luz cando saias",
-          "es": "Apaga la luz cuando salgas",
-          "tprAction": {
-            "gl": "Premer e marchar",
-            "es": "Pulsar e irse"
-          },
-          "category": "complex",
-          "steam_pillar": "technology",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "daily_routines",
-          "importancia": 23.15,
-          "nivel": "frecuente",
-          "curriculum_order": 736
+          "curriculum_order": 736,
+          "lamina": "pal_xesto_sustainable"
         },
         {
           "id": "5_6.abril.s3.walking-is-better-than-driving-for-short-trips",
@@ -1305,7 +1323,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 737
+          "curriculum_order": 737,
+          "lamina": "pal_xesto_walking_is_better_than_driving_for_short_trips"
         },
         {
           "id": "5_6.abril.s3.wasteful-habit",
@@ -1366,7 +1385,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 61.78,
+          "importancia": 60.91,
           "nivel": "prioritaria",
           "curriculum_order": 740
         },
@@ -1438,7 +1457,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "food_table",
-          "importancia": 28.34,
+          "importancia": 27.05,
           "nivel": "prioritaria",
           "curriculum_order": 744
         },
@@ -1475,7 +1494,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 31.21,
           "nivel": "prioritaria",
-          "curriculum_order": 746
+          "curriculum_order": 746,
+          "lamina": "pal_xesto_social"
         },
         {
           "id": "5_6.abril.s4.watch-quietly",
@@ -1510,7 +1530,8 @@
           "semantic_field": "tools_tech",
           "importancia": 29.36,
           "nivel": "prioritaria",
-          "curriculum_order": 748
+          "curriculum_order": 748,
+          "lamina": "pal_xesto_whistle_sound"
         },
         {
           "id": "5_6.abril.s4.acrobatic",
@@ -1599,7 +1620,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.67,
           "nivel": "frecuente",
-          "curriculum_order": 753
+          "curriculum_order": 753,
+          "lamina": "pal_xesto_communicate"
         },
         {
           "id": "5_6.abril.s4.dolphin-pod",
@@ -1670,7 +1692,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 23.3,
           "nivel": "frecuente",
-          "curriculum_order": 757
+          "curriculum_order": 757,
+          "lamina": "pal_xesto_intelligent"
         },
         {
           "id": "5_6.abril.s4.keep-your-distance",
@@ -1705,7 +1728,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 759
+          "curriculum_order": 759,
+          "lamina": "pal_xesto_sleek"
         },
         {
           "id": "5_6.abril.s4.spout",

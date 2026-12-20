@@ -255,8 +255,30 @@ def pezas_ensinadas():
             yield f"0-2 mes {p['mesCalendario']}", w["en"], w.get("gl", ""), w.get("es", ""), (w.get("xesto") or {}).get("es", "")
 
 
+def _xestos():
+    """O-20261220-4: las 786 palabras que estaban sin imagen, con el gesto de su
+    acción TPR (tools/laminas_gesto.py)."""
+    sys.path.insert(0, str(RAIZ / "tools"))
+    import laminas_gesto as G  # noqa: E402
+    accion = {}
+    for fich in sorted((CONTIDO / "tpr").rglob("*.json")):
+        for s in json.loads(fich.read_text(encoding="utf-8")).get("semanas") or []:
+            for w in s.get("palabras") or []:
+                accion.setdefault(clave_de(w["en"]), (w.get("tprAction") or {}).get("es", ""))
+    out = {}
+    for k in sorted(G.GESTOS):
+        if k in DEBUXOS:
+            continue
+        slug = "xesto_" + (re.sub(r"[^a-z0-9]+", "_", k).strip("_") or "x")
+        porque = (f"Dibuja el gesto de su acción TPR, «{accion.get(k, '')}», con lo que nombra la palabra."
+                  if accion.get(k) else "Dibuja el gesto de la palabra con lo que nombra.")
+        out[k] = (slug, (lambda k=k: G.debuxar(k)), porque)
+    return out
+
+
 def construir():
     laminas, mapa = {}, {}
+    DEBUXOS.update(_xestos())
     if MAPA.exists():
         anterior = json.loads(MAPA.read_text(encoding="utf-8")).get("pezas") or {}
         for k, v in anterior.items():

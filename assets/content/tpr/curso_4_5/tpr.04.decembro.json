@@ -85,24 +85,6 @@
           "lamina": "pal_cur_skate"
         },
         {
-          "id": "2_3.decembro.s1.pull-on-boots",
-          "en": "Pull on boots",
-          "gl": "Calzar as botas",
-          "es": "Calzarse las botas",
-          "tprAction": {
-            "gl": "Tirar das botas cara arriba",
-            "es": "Tirar de las botas hacia arriba"
-          },
-          "category": "verb",
-          "lamina": "pal_pull_on_boots",
-          "steam_pillar": "technology",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 26.89,
-          "nivel": "prioritaria",
-          "curriculum_order": 310
-        },
-        {
           "id": "4_5.decembro.s1.freeze-water",
           "en": "Freeze water",
           "gl": "Conxelar auga",
@@ -118,7 +100,7 @@
           "semantic_field": "food_table",
           "importancia": 48.74,
           "nivel": "prioritaria",
-          "curriculum_order": 311
+          "curriculum_order": 310
         },
         {
           "id": "4_5.decembro.s1.hold-ice",
@@ -136,7 +118,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 36.1,
           "nivel": "prioritaria",
-          "curriculum_order": 312
+          "curriculum_order": 311
         },
         {
           "id": "4_5.decembro.s1.ice-cube",
@@ -154,7 +136,7 @@
           "semantic_field": "nature_matter",
           "importancia": 29.0,
           "nivel": "prioritaria",
-          "curriculum_order": 313
+          "curriculum_order": 312
         },
         {
           "id": "4_5.decembro.s1.melted-water",
@@ -172,7 +154,7 @@
           "semantic_field": "food_table",
           "importancia": 50.48,
           "nivel": "prioritaria",
-          "curriculum_order": 314
+          "curriculum_order": 313
         },
         {
           "id": "4_5.decembro.s1.observe",
@@ -190,7 +172,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.69,
           "nivel": "prioritaria",
-          "curriculum_order": 315
+          "curriculum_order": 314
         },
         {
           "id": "4_5.decembro.s1.puddle-ice",
@@ -208,7 +190,7 @@
           "semantic_field": "nature_matter",
           "importancia": 36.1,
           "nivel": "prioritaria",
-          "curriculum_order": 316
+          "curriculum_order": 315
         },
         {
           "id": "4_5.decembro.s1.warm-with-breath",
@@ -226,7 +208,7 @@
           "semantic_field": "daily_routines",
           "importancia": 34.92,
           "nivel": "prioritaria",
-          "curriculum_order": 317
+          "curriculum_order": 316
         },
         {
           "id": "3_4.decembro.s1.melt",
@@ -244,7 +226,43 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.99,
           "nivel": "prioritaria",
-          "curriculum_order": 318
+          "curriculum_order": 317
+        },
+        {
+          "id": "4_5.decembro.s1.it-melts-because-it-s-warm",
+          "en": "It melts because it's warm",
+          "gl": "Derrétese porque vai calor",
+          "es": "Se derrite porque hace calor",
+          "tprAction": {
+            "gl": "Baixar o corpo amodo",
+            "es": "Bajar el cuerpo despacio"
+          },
+          "category": "complex",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 31.46,
+          "nivel": "prioritaria",
+          "curriculum_order": 318,
+          "lamina": "pal_xesto_it_melts_because_it_s_warm"
+        },
+        {
+          "id": "2_3.decembro.s1.pull-on-boots",
+          "en": "Pull on boots",
+          "gl": "Calzar as botas",
+          "es": "Calzarse las botas",
+          "tprAction": {
+            "gl": "Tirar das botas cara arriba",
+            "es": "Tirar de las botas hacia arriba"
+          },
+          "category": "verb",
+          "lamina": "pal_pull_on_boots",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 26.89,
+          "nivel": "frecuente",
+          "curriculum_order": 319
         },
         {
           "id": "3_4.decembro.s1.let-s-build-a-snowman",
@@ -262,7 +280,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 3.2,
           "nivel": "frecuente",
-          "curriculum_order": 319
+          "curriculum_order": 320
         },
         {
           "id": "3_4.decembro.s1.sledge",
@@ -280,7 +298,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 320
+          "curriculum_order": 321
         },
         {
           "id": "4_5.decembro.s1.brr-freezing-hands",
@@ -298,7 +316,7 @@
           "semantic_field": "body_care",
           "importancia": 22.5,
           "nivel": "frecuente",
-          "curriculum_order": 321
+          "curriculum_order": 322
         },
         {
           "id": "4_5.decembro.s1.colder",
@@ -316,7 +334,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 322
+          "curriculum_order": 323
         },
         {
           "id": "4_5.decembro.s1.experiment",
@@ -334,7 +352,7 @@
           "semantic_field": "tools_tech",
           "importancia": 23.93,
           "nivel": "frecuente",
-          "curriculum_order": 323
+          "curriculum_order": 324
         },
         {
           "id": "4_5.decembro.s1.freezer",
@@ -352,7 +370,7 @@
           "semantic_field": "building_objects",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 324
+          "curriculum_order": 325
         },
         {
           "id": "4_5.decembro.s1.icicle",
@@ -370,7 +388,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 325
+          "curriculum_order": 326
         },
         {
           "id": "4_5.decembro.s1.is-ice-hot-or-cold",
@@ -387,24 +405,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "frecuente",
-          "curriculum_order": 326
-        },
-        {
-          "id": "4_5.decembro.s1.it-melts-because-it-s-warm",
-          "en": "It melts because it's warm",
-          "gl": "Derrétese porque vai calor",
-          "es": "Se derrite porque hace calor",
-          "tprAction": {
-            "gl": "Baixar o corpo amodo",
-            "es": "Bajar el cuerpo despacio"
-          },
-          "category": "complex",
-          "steam_pillar": "science",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "daily_routines",
-          "importancia": 20.79,
-          "nivel": "frecuente",
-          "curriculum_order": 327
+          "curriculum_order": 327,
+          "lamina": "pal_xesto_is_ice_hot_or_cold"
         },
         {
           "id": "4_5.decembro.s1.melty",
@@ -421,7 +423,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 328
+          "curriculum_order": 328,
+          "lamina": "pal_xesto_melty"
         },
         {
           "id": "4_5.decembro.s1.predict",
@@ -438,7 +441,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.33,
           "nivel": "frecuente",
-          "curriculum_order": 329
+          "curriculum_order": 329,
+          "lamina": "pal_xesto_predict"
         },
         {
           "id": "4_5.decembro.s1.thermometer",
@@ -491,7 +495,8 @@
           "semantic_field": "daily_routines",
           "importancia": 20.79,
           "nivel": "frecuente",
-          "curriculum_order": 332
+          "curriculum_order": 332,
+          "lamina": "pal_xesto_what_will_happen_if_it_gets_warm"
         }
       ]
     },
@@ -570,7 +575,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 62.4,
+          "importancia": 63.43,
           "curriculum_order": 336,
           "lamina": "pal_cur_many"
         },
@@ -607,7 +612,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 39.81,
           "nivel": "prioritaria",
-          "curriculum_order": 338
+          "curriculum_order": 338,
+          "lamina": "pal_xesto_less_than_three"
         },
         {
           "id": "4_5.decembro.s2.lighter-in-weight",
@@ -624,7 +630,8 @@
           "semantic_field": "spatial_logic",
           "importancia": 37.44,
           "nivel": "prioritaria",
-          "curriculum_order": 339
+          "curriculum_order": 339,
+          "lamina": "pal_xesto_lighter_in_weight"
         },
         {
           "id": "4_5.decembro.s2.measure-with-hands",
@@ -659,7 +666,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 44.47,
           "nivel": "prioritaria",
-          "curriculum_order": 341
+          "curriculum_order": 341,
+          "lamina": "pal_xesto_more_than_five"
         },
         {
           "id": "4_5.decembro.s2.pair-of-socks",
@@ -712,7 +720,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 40.46,
           "nivel": "prioritaria",
-          "curriculum_order": 344
+          "curriculum_order": 344,
+          "lamina": "pal_xesto_take_one_away"
         },
         {
           "id": "4_5.decembro.s2.tape-measure",
@@ -765,7 +774,8 @@
           "semantic_field": "communication_chunks",
           "importancia": 35.16,
           "nivel": "prioritaria",
-          "curriculum_order": 347
+          "curriculum_order": 347,
+          "lamina": "pal_xesto_which_one_is_heavier"
         },
         {
           "id": "2_3.decembro.s2.take-cover",
@@ -934,7 +944,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 43.34,
+          "importancia": 44.66,
           "curriculum_order": 356,
           "lamina": "pal_town"
         },
@@ -988,7 +998,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 63.78,
+          "importancia": 59.77,
           "nivel": "prioritaria",
           "curriculum_order": 359
         },
@@ -1114,7 +1124,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 45.77,
+          "importancia": 44.85,
           "nivel": "prioritaria",
           "curriculum_order": 366
         },
@@ -1133,7 +1143,8 @@
           "semantic_field": "daily_routines",
           "importancia": 26.42,
           "nivel": "frecuente",
-          "curriculum_order": 367
+          "curriculum_order": 367,
+          "lamina": "pal_xesto_which_light_is_the_brightest"
         },
         {
           "id": "2_3.decembro.s3.matching",
@@ -1168,7 +1179,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 21.06,
           "nivel": "frecuente",
-          "curriculum_order": 369
+          "curriculum_order": 369,
+          "lamina": "pal_xesto_admire"
         },
         {
           "id": "4_5.decembro.s3.dazzling",
@@ -1274,7 +1286,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 25.86,
+          "importancia": 23.49,
           "nivel": "frecuente",
           "curriculum_order": 375
         },
@@ -1409,7 +1421,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.54,
+          "importancia": 41.24,
           "nivel": "prioritaria",
           "curriculum_order": 382
         },
@@ -1482,7 +1494,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 32.83,
           "nivel": "prioritaria",
-          "curriculum_order": 386
+          "curriculum_order": 386,
+          "lamina": "pal_xesto_give_away"
         },
         {
           "id": "4_5.decembro.s4.grateful-heart",
@@ -1499,7 +1512,8 @@
           "semantic_field": "body_care",
           "importancia": 36.44,
           "nivel": "prioritaria",
-          "curriculum_order": 387
+          "curriculum_order": 387,
+          "lamina": "pal_xesto_grateful_heart"
         },
         {
           "id": "4_5.decembro.s4.help-others",
@@ -1516,7 +1530,8 @@
           "semantic_field": "movement_tpr",
           "importancia": 44.86,
           "nivel": "prioritaria",
-          "curriculum_order": 388
+          "curriculum_order": 388,
+          "lamina": "pal_xesto_help_others"
         },
         {
           "id": "4_5.decembro.s4.keep-warm-together",
@@ -1605,7 +1620,8 @@
           "semantic_field": "daily_routines",
           "importancia": 45.6,
           "nivel": "prioritaria",
-          "curriculum_order": 393
+          "curriculum_order": 393,
+          "lamina": "pal_xesto_warm_hearted"
         },
         {
           "id": "0_2.setembro.s1.coat-hook",
@@ -1639,8 +1655,9 @@
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
           "importancia": 26.69,
-          "nivel": "prioritaria",
-          "curriculum_order": 395
+          "nivel": "frecuente",
+          "curriculum_order": 395,
+          "lamina": "pal_xesto_this_is_for_you"
         },
         {
           "id": "4_5.decembro.s4.donate",
@@ -1675,7 +1692,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.67,
           "nivel": "frecuente",
-          "curriculum_order": 397
+          "curriculum_order": 397,
+          "lamina": "pal_xesto_generous"
         },
         {
           "id": "4_5.decembro.s4.kindness",
@@ -1692,7 +1710,8 @@
           "semantic_field": "nature_matter",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 398
+          "curriculum_order": 398,
+          "lamina": "pal_xesto_kindness"
         },
         {
           "id": "4_5.decembro.s4.neighbour",
@@ -1727,7 +1746,8 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 400
+          "curriculum_order": 400,
+          "lamina": "pal_xesto_thoughtful"
         },
         {
           "id": "4_5.decembro.s4.we-share-because-we-care",
