@@ -19,20 +19,16 @@
       }
     },
     {
-      "ref": "2_3.marzo.s1.find-the-shape"
+      "ref": "3_4.marzo.s2.circle"
     },
     {
-      "ref": "2_3.outubro.s3.red-card"
+      "ref": "3_4.marzo.s2.shape"
     },
     {
-      "ref": "2_3.marzo.s4.a-red-tomato",
-      "objeto": {
-        "gl": "Un tomate de verdade",
-        "es": "Un tomate de verdad"
-      }
+      "ref": "2_3.marzo.s4.tomato"
     },
     {
-      "ref": "2_3.marzo.s3.round-and-flat"
+      "ref": "2_3.marzo.s1.oval"
     }
   ],
   "descriptivas": [],
@@ -42,8 +38,7 @@
     {
       "ref": "frase.cmd.marzo.2_3.01",
       "usa": [
-        "frase.cmd.marzo.2_3.01",
-        "2_3.marzo.s1.find-the-shape"
+        "frase.cmd.marzo.2_3.01"
       ]
     }
   ],

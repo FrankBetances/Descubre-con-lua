@@ -12,38 +12,38 @@
   "cancion": null,
   "nucleo": [
     {
-      "ref": "3_4.novembro.s2.squirrel"
-    },
-    {
       "ref": "3_4.novembro.s2.chestnut"
-    },
-    {
-      "ref": "3_4.novembro.s3.boar"
     },
     {
       "ref": "3_4.novembro.s2.climb"
     },
     {
       "ref": "3_4.novembro.s2.hide"
+    },
+    {
+      "ref": "4_5.outubro.s1.quickly"
+    },
+    {
+      "ref": "3_4.xaneiro.s2.drop"
     }
   ],
   "descriptivas": [
     {
-      "ref": "4_5.outubro.s2.sly"
-    },
-    {
       "ref": "4_5.outubro.s2.nimble-footed"
     },
     {
-      "ref": "4_5.outubro.s1.alert"
+      "ref": "3_4.xaneiro.s3.careful"
+    },
+    {
+      "ref": "2_3.outubro.s3.still"
     }
   ],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.my-turn"
+      "ref": "3_4.novembro.s4.more-please"
     },
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "3_4.setembro.s1.bye-bye"
     }
   ],
   "estructura": {
@@ -57,15 +57,14 @@
     {
       "ref": "frase.cmd.outubro.5i.01",
       "usa": [
-        "3_4.novembro.s2.squirrel",
         "3_4.novembro.s2.chestnut"
       ]
     },
     {
       "ref": "frase.cmd.outubro.5i.02",
       "usa": [
-        "3_4.novembro.s3.boar",
-        "4_5.outubro.s1.alert"
+        "3_4.novembro.s2.chestnut",
+        "3_4.novembro.s2.climb"
       ]
     },
     {

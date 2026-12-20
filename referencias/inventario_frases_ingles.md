@@ -13,12 +13,12 @@ y comparte la grabación.
 
 | Fuente | Frases | Mismo texto en el banco | En el registro |
 | --- | --- | --- | --- |
-| `asambleas_primeiro_ciclo` | 43 | 13 | 43 |
+| `asambleas_primeiro_ciclo` | 43 | 8 | 43 |
 | `asambleas_segundo_ciclo` | 90 | 0 | 90 |
 | `calendario` | 55 | 0 | 55 |
 | `dinamicas_aula.json` | 5 | 0 | 5 |
-| `laminas` | 410 | 124 | 410 |
-| `steam` | 110 | 15 | 110 |
+| `laminas` | 410 | 95 | 410 |
+| `steam` | 110 | 6 | 110 |
 | `xogos_fogar.json` | 10 | 0 | 10 |
 | `registro/frases_propias.json` | 9 | 0 | 9 |
 | `registro/frases_lua.json` | 140 | 0 | 140 |

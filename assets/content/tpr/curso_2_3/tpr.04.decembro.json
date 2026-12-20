@@ -26,9 +26,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 27.94,
+          "importancia": 25.92,
           "nivel": "prioritaria",
-          "curriculum_order": 91
+          "curriculum_order": 51
         },
         {
           "id": "0_2.abril.s2.rain-boots",
@@ -44,9 +44,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 45.6,
+          "importancia": 54.28,
           "nivel": "prioritaria",
-          "curriculum_order": 92
+          "curriculum_order": 52
         },
         {
           "id": "3_4.abril.s4.pond",
@@ -62,9 +62,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 30.54,
+          "importancia": 34.7,
           "nivel": "prioritaria",
-          "curriculum_order": 93
+          "curriculum_order": 53
         },
         {
           "id": "2_3.decembro.s1.jump-in-c",
@@ -80,45 +80,9 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 37.83,
-          "curriculum_order": 94,
+          "importancia": 60.91,
+          "curriculum_order": 54,
           "lamina": "pal_jump_in"
-        },
-        {
-          "id": "3_4.xuno.s3.bumpy",
-          "en": "Bumpy",
-          "gl": "Rugoso, rugosa",
-          "es": "Rugoso, rugosa",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Tocar o brazo con pequenos golpiños",
-            "es": "Tocarse el brazo con pequeños golpecitos"
-          },
-          "lamina": "pal_bumpy",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 26.48,
-          "nivel": "complementaria",
-          "curriculum_order": 95
-        },
-        {
-          "id": "3_4.febreiro.s1.fluffy",
-          "en": "Fluffy",
-          "gl": "Fofo, fofa",
-          "es": "Esponjoso, esponjosa",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Acariñar un coello imaxinario moi fofo",
-            "es": "Acariciar un conejo imaginario muy esponjoso"
-          },
-          "lamina": "pal_fluffy",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 19.61,
-          "nivel": "complementaria",
-          "curriculum_order": 96
         }
       ]
     },
@@ -143,9 +107,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 49.4,
+          "importancia": 47.89,
           "nivel": "prioritaria",
-          "curriculum_order": 97
+          "curriculum_order": 55
         },
         {
           "id": "3_4.novembro.s1.sky",
@@ -161,9 +125,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 43.06,
+          "importancia": 47.39,
           "nivel": "prioritaria",
-          "curriculum_order": 98
+          "curriculum_order": 56
         },
         {
           "id": "3_4.xaneiro.s2.umbrella",
@@ -179,9 +143,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 27.41,
+          "importancia": 22.06,
           "nivel": "prioritaria",
-          "curriculum_order": 99
+          "curriculum_order": 57
         },
         {
           "id": "3_4.xaneiro.s2.grey",
@@ -197,9 +161,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 42.75,
+          "importancia": 46.82,
           "nivel": "prioritaria",
-          "curriculum_order": 100
+          "curriculum_order": 58
         },
         {
           "id": "2_3.decembro.s2.pour-down",
@@ -216,9 +180,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 33.22,
+          "importancia": 34.68,
           "nivel": "complementaria",
-          "curriculum_order": 101
+          "curriculum_order": 59
         }
       ]
     },
@@ -243,8 +207,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 31.71,
-          "curriculum_order": 102,
+          "importancia": 37.23,
+          "curriculum_order": 60,
           "lamina": "pal_cap"
         },
         {
@@ -261,8 +225,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 13.23,
-          "curriculum_order": 103,
+          "importancia": 30.95,
+          "curriculum_order": 61,
           "lamina": "pal_cur_jeans"
         },
         {
@@ -279,9 +243,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 26.25,
+          "importancia": 31.13,
           "nivel": "prioritaria",
-          "curriculum_order": 104
+          "curriculum_order": 62
         },
         {
           "id": "2_3.decembro.s3.on",
@@ -298,61 +262,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 87.97,
-          "curriculum_order": 105,
+          "curriculum_order": 63,
           "lamina": "pal_on"
-        },
-        {
-          "id": "3_4.xaneiro.s1.gloves",
-          "en": "Gloves",
-          "gl": "Luvas",
-          "es": "Guantes",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Meter os dedos un a un nunhas luvas imaxinarias",
-            "es": "Meter los dedos uno a uno en unos guantes imaginarios"
-          },
-          "lamina": "pal_gloves",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 28.97,
-          "nivel": "frecuente",
-          "curriculum_order": 106
-        },
-        {
-          "id": "4_5.xaneiro.s3.transfer",
-          "en": "Transfer",
-          "gl": "Facer transbordo",
-          "es": "Hacer transbordo",
-          "tprAction": {
-            "gl": "Cambiar dun sitio a outro",
-            "es": "Cambiar de un sitio a otro"
-          },
-          "category": "verb",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 27.71,
-          "nivel": "complementaria",
-          "curriculum_order": 107
-        },
-        {
-          "id": "3_4.setembro.s4.thirsty",
-          "en": "Thirsty",
-          "gl": "Con sede",
-          "es": "Con sed",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Facer o xesto de beber coa man en forma de vaso",
-            "es": "Hacer el gesto de beber con la mano en forma de vaso"
-          },
-          "lamina": "pal_thirsty",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "food_table",
-          "importancia": 23.42,
-          "nivel": "complementaria",
-          "curriculum_order": 108
         }
       ]
     },
@@ -377,8 +288,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 58.65,
-          "curriculum_order": 109,
+          "importancia": 57.39,
+          "curriculum_order": 64,
           "lamina": "pal_cur_room"
         },
         {
@@ -395,9 +306,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 31.26,
+          "importancia": 31.92,
           "nivel": "prioritaria",
-          "curriculum_order": 110
+          "curriculum_order": 65
         },
         {
           "id": "2_3.decembro.s4.pajamas",
@@ -413,8 +324,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 111,
+          "importancia": 13.01,
+          "curriculum_order": 66,
           "lamina": "pal_pajamas"
         },
         {
@@ -432,60 +343,8 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 43.97,
-          "curriculum_order": 112,
+          "curriculum_order": 67,
           "lamina": "pal_stay"
-        },
-        {
-          "id": "4_5.maio.s1.record",
-          "en": "Record",
-          "gl": "Anotar",
-          "es": "Anotar",
-          "tprAction": {
-            "gl": "Facer unha marca na táboa",
-            "es": "Hacer una marca en la tabla"
-          },
-          "category": "verb",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 29.74,
-          "nivel": "complementaria",
-          "curriculum_order": 113
-        },
-        {
-          "id": "0_2.febreiro.s3.seek",
-          "en": "Seek",
-          "gl": "Buscar",
-          "es": "Buscar",
-          "tprAction": {
-            "gl": "Mirar arredor buscando",
-            "es": "Mirar alrededor buscando"
-          },
-          "category": "verb",
-          "lamina": "pal_seek",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 26.94,
-          "nivel": "complementaria",
-          "curriculum_order": 114
-        },
-        {
-          "id": "0_2.febreiro.s2.bouncy",
-          "en": "Bouncy",
-          "gl": "Saltarico",
-          "es": "Saltarín",
-          "tprAction": {
-            "gl": "Brincar no pufe",
-            "es": "Botar en el puf"
-          },
-          "category": "adjective",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
-          "nivel": "complementaria",
-          "curriculum_order": 115
         }
       ]
     }

@@ -26,9 +26,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 47.56,
+          "importancia": 47.21,
           "nivel": "prioritaria",
-          "curriculum_order": 61
+          "curriculum_order": 35
         },
         {
           "id": "2_3.novembro.s1.ground",
@@ -44,8 +44,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 34.39,
-          "curriculum_order": 62,
+          "importancia": 39.07,
+          "curriculum_order": 36,
           "lamina": "pal_cur_ground"
         },
         {
@@ -62,8 +62,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 11.25,
-          "curriculum_order": 63,
+          "importancia": 27.76,
+          "curriculum_order": 37,
           "lamina": "pal_cur_gray"
         },
         {
@@ -80,63 +80,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 48.59,
+          "importancia": 45.54,
           "nivel": "prioritaria",
-          "curriculum_order": 64
-        },
-        {
-          "id": "3_4.decembro.s1.slide",
-          "en": "Slide",
-          "gl": "Esvarar",
-          "es": "Deslizarse",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Esvarar amodo polo chan sen levantar os pés",
-            "es": "Deslizarse despacio por el suelo sin levantar los pies"
-          },
-          "lamina": "pal_slide",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 41.76,
-          "nivel": "frecuente",
-          "curriculum_order": 65
-        },
-        {
-          "id": "3_4.setembro.s1.come",
-          "en": "Come",
-          "gl": "Vir",
-          "es": "Venir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Chamar co brazo para que se acheguen",
-            "es": "Llamar con el brazo para que se acerquen"
-          },
-          "lamina": "pal_come",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 62.42,
-          "nivel": "frecuente",
-          "curriculum_order": 66
-        },
-        {
-          "id": "3_4.novembro.s4.stir",
-          "en": "Stir",
-          "gl": "Remexer",
-          "es": "Remover",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Remexer o caldo cunha culler grande imaxinaria",
-            "es": "Remover el caldo con una cuchara grande imaginaria"
-          },
-          "lamina": "pal_stir",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 31.06,
-          "nivel": "complementaria",
-          "curriculum_order": 67
+          "curriculum_order": 38
         }
       ]
     },
@@ -163,7 +109,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.73,
           "nivel": "prioritaria",
-          "curriculum_order": 68
+          "curriculum_order": 39
         },
         {
           "id": "3_4.abril.s1.kite",
@@ -179,9 +125,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 8.67,
+          "importancia": 19.04,
           "nivel": "prioritaria",
-          "curriculum_order": 69
+          "curriculum_order": 40
         },
         {
           "id": "3_4.setembro.s4.pull",
@@ -197,9 +143,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 66.38,
+          "importancia": 61.31,
           "nivel": "prioritaria",
-          "curriculum_order": 70
+          "curriculum_order": 41
         },
         {
           "id": "3_4.marzo.s4.high",
@@ -217,78 +163,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 66.1,
           "nivel": "prioritaria",
-          "curriculum_order": 71
-        },
-        {
-          "id": "5_6.decembro.s3.tomorrow",
-          "en": "Tomorrow",
-          "gl": "Mañá",
-          "es": "Mañana",
-          "tprAction": {
-            "gl": "Sinalar cara adiante",
-            "es": "Señalar hacia delante"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 30.95,
-          "nivel": "complementaria",
-          "curriculum_order": 72
-        },
-        {
-          "id": "4_5.xuno.s3.goal",
-          "en": "Goal",
-          "gl": "Meta",
-          "es": "Meta",
-          "tprAction": {
-            "gl": "Sinalar un punto lonxe",
-            "es": "Señalar un punto lejos"
-          },
-          "category": "noun",
-          "lamina": "pal_goal",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 30.09,
-          "nivel": "complementaria",
-          "curriculum_order": 73
-        },
-        {
-          "id": "3_4.xuno.s1.row",
-          "en": "Row",
-          "gl": "Remar",
-          "es": "Remar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Remar sentados cun remo imaxinario",
-            "es": "Remar sentados con un remo imaginario"
-          },
-          "lamina": "pal_row",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 42.41,
-          "nivel": "complementaria",
-          "curriculum_order": 74
-        },
-        {
-          "id": "3_4.xaneiro.s3.drive",
-          "en": "Drive",
-          "gl": "Conducir",
-          "es": "Conducir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Xirar un volante imaxinario",
-            "es": "Girar un volante imaginario"
-          },
-          "lamina": "pal_drive",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 38.93,
-          "nivel": "complementaria",
-          "curriculum_order": 75
+          "curriculum_order": 42
         }
       ]
     },
@@ -313,9 +188,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 41.25,
+          "importancia": 39.74,
           "nivel": "prioritaria",
-          "curriculum_order": 76
+          "curriculum_order": 43
         },
         {
           "id": "2_3.novembro.s3.step",
@@ -331,8 +206,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 55.23,
-          "curriculum_order": 77,
+          "importancia": 52.11,
+          "curriculum_order": 44,
           "lamina": "pal_cur_step"
         },
         {
@@ -349,8 +224,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 78,
+          "importancia": 16.94,
+          "curriculum_order": 45,
           "lamina": "pal_cur_trainers"
         },
         {
@@ -367,79 +242,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 18.42,
+          "importancia": 19.61,
           "nivel": "prioritaria",
-          "curriculum_order": 79
-        },
-        {
-          "id": "3_4.xaneiro.s2.mud",
-          "en": "Mud",
-          "gl": "Lama",
-          "es": "Barro",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Pisar amodo coma se os pés se pegasen á lama",
-            "es": "Pisar despacio como si los pies se pegaran al barro"
-          },
-          "lamina": "pal_mud",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 35.93,
-          "nivel": "frecuente",
-          "curriculum_order": 80
-        },
-        {
-          "id": "5_6.setembro.s2.mission",
-          "en": "Mission",
-          "gl": "Misión",
-          "es": "Misión",
-          "tprAction": {
-            "gl": "Sinalar un obxectivo",
-            "es": "Señalar un objetivo"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.9,
-          "nivel": "complementaria",
-          "curriculum_order": 81
-        },
-        {
-          "id": "3_4.setembro.s1.new",
-          "en": "New",
-          "gl": "Novo, nova",
-          "es": "Nuevo, nueva",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Amosar algo coas mans como se fose un agasallo",
-            "es": "Mostrar algo con las manos como si fuera un regalo"
-          },
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 48.23,
-          "nivel": "complementaria",
-          "curriculum_order": 82
-        },
-        {
-          "id": "3_4.xuno.s1.rough",
-          "en": "Rough",
-          "gl": "Bravo, brava (mar)",
-          "es": "Bravo, brava (mar)",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Moverse con forza coma un mar bravo",
-            "es": "Moverse con fuerza como un mar bravo"
-          },
-          "lamina": "pal_rough",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 43.75,
-          "nivel": "complementaria",
-          "curriculum_order": 83
+          "curriculum_order": 46
         }
       ]
     },
@@ -464,9 +269,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 29.67,
+          "importancia": 31.87,
           "nivel": "prioritaria",
-          "curriculum_order": 84
+          "curriculum_order": 47
         },
         {
           "id": "0_2.novembro.s3.smoke",
@@ -482,9 +287,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 36.63,
+          "importancia": 30.3,
           "nivel": "prioritaria",
-          "curriculum_order": 85
+          "curriculum_order": 48
         },
         {
           "id": "3_4.maio.s3.eat",
@@ -500,9 +305,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "food_table",
-          "importancia": 60.75,
+          "importancia": 59.09,
           "nivel": "prioritaria",
-          "curriculum_order": 86
+          "curriculum_order": 49
         },
         {
           "id": "2_3.novembro.s4.more",
@@ -518,63 +323,9 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 83.58,
-          "curriculum_order": 87,
+          "importancia": 80.61,
+          "curriculum_order": 50,
           "lamina": "pal_cur_more"
-        },
-        {
-          "id": "3_4.setembro.s2.point",
-          "en": "Point",
-          "gl": "Sinalar",
-          "es": "Señalar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Sinalar co dedo algo que está preto",
-            "es": "Señalar con el dedo algo que está cerca"
-          },
-          "lamina": "pal_point",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 53.76,
-          "nivel": "complementaria",
-          "curriculum_order": 88
-        },
-        {
-          "id": "3_4.abril.s3.crawl",
-          "en": "Crawl",
-          "gl": "Gatear",
-          "es": "Gatear",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Gatear polo chan un anaco",
-            "es": "Gatear por el suelo un rato"
-          },
-          "lamina": "pal_crawl",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 35.21,
-          "nivel": "complementaria",
-          "curriculum_order": 89
-        },
-        {
-          "id": "3_4.marzo.s2.flat",
-          "en": "Flat",
-          "gl": "Plano, plana",
-          "es": "Plano, plana",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Tombar no chan moi estirados",
-            "es": "Tumbarse en el suelo muy estirados"
-          },
-          "lamina": "pal_flat",
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 44.25,
-          "nivel": "complementaria",
-          "curriculum_order": 90
         }
       ]
     }

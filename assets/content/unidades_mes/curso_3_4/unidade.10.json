@@ -12,19 +12,19 @@
   "cancion": null,
   "nucleo": [
     {
-      "ref": "3_4.xuno.s1.row"
-    },
-    {
       "ref": "3_4.xuno.s1.boat"
-    },
-    {
-      "ref": "3_4.xuno.s1.waves"
     },
     {
       "ref": "3_4.xuno.s1.fish"
     },
     {
       "ref": "3_4.xuno.s3.shell"
+    },
+    {
+      "ref": "5_6.abril.s1.ocean"
+    },
+    {
+      "ref": "3_4.xuno.s1.swimsuit"
     }
   ],
   "descriptivas": [],
@@ -33,7 +33,7 @@
       "ref": "3_4.xuno.s4.goodbye"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "3_4.setembro.s1.hello"
     }
   ],
   "estructura": null,
@@ -41,9 +41,7 @@
     {
       "ref": "frase.cmd.xuno.4i.01",
       "usa": [
-        "3_4.xuno.s1.row",
-        "3_4.xuno.s1.boat",
-        "3_4.xuno.s1.waves"
+        "3_4.xuno.s1.boat"
       ]
     },
     {
@@ -67,10 +65,10 @@
   ],
   "contraste": {
     "a": "3_4.xuno.s1.boat",
-    "b": "5_6.setembro.s1.vote",
+    "b": "3_4.xuno.s1.fish",
     "nota": {
-      "gl": "«boat» empeza cos dous beizos xuntos e «vote», cos dentes de arriba no beizo de abaixo, vibrando. Dilas ti diante dun espello.",
-      "es": "«boat» empieza con los dos labios juntos y «vote», con los dientes de arriba en el labio de abajo, vibrando. Dilas tú delante de un espejo."
+      "gl": "«Boat» empeza polo son da «b» e «Fish» polo da «f». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Boat» empieza por el sonido de la «b» y «Fish» por el de la «f». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

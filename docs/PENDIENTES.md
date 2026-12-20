@@ -4,8 +4,6 @@ Orden de Frank del 20/12/2026: se trabaja de arriba abajo, una tarea cada vez. U
 
 ## Pendientes
 
-1. Vocabulario escalonado según la edad madurativa, con las listas de Oxford y Cambridge, plan pedagógico por edad, sin mezclar edades.
-   Trabajo ya hecho: 5bcc607ad (tools/curriculo/curriculo_2_6.py, 160 semanas con fuente), c9da26a41 y 97c89e5f4 (clasificación por edad).
 2. Centrarse en las palabras más importantes: las que más se repiten en la vida se repiten más, las demás menos.
    Trabajo ya hecho: c9da26a41 (tools/importancia_tpr.py y tools/tpr_clasificacion.csv).
 3. Entran todas las palabras y los padres deciden al final cuáles son las más importantes, y esas se repiten.
@@ -50,6 +48,8 @@ Orden de Frank del 20/12/2026: se trabaja de arriba abajo, una tarea cada vez. U
 - Solo se hace lo que Frank ve.
 - Las 48 horas sin cambios no pueden volver a ocurrir nunca.
 
-## Terminadas
+## Hechas en el código, para ver en el build final
 
-(ninguna todavía: Frank no ha visto ninguna en la app)
+Frank (20/12/2026): no hay builds hasta que la lista llegue a cero; estas se ven en la app en ese build. Ninguna está vista todavía en la app.
+
+1. Solo las palabras de su edad, con las listas oficiales de Cambridge y Oxford por edad (20/12/2026). En 2 a 6 cada semana TPR, escena, diálogo de seis pasos, cuento semanal, lección, unidad del mes y microcuento lleva solo palabras de su edad o de una menor; lo sacado está en tools/curriculo/archivo_palabras_fuera_de_edad.json, sin perder ninguna. Comprobado con tools/check_curriculo.py --listas, tools/gen_escenas.py --check, tools/check_escenas.py, tools/curriculo/contos_de_su_edad.py --check, tools/check_contos_palabras.py, tools/gen_leccions.py --check, tools/check_unidades.py --estricto, tools/check_microcuentos.py --estricto y tools/generadores_al_dia.sh. Falta: las voces de los textos nuevos (tarea 15) y pasar los tests de Dart, que no he ejecutado porque compilan y no tengo permiso.

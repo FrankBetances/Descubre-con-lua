@@ -18,13 +18,13 @@
       "ref": "3_4.novembro.s2.find"
     },
     {
-      "ref": "5_6.outubro.s1.feel-without-looking"
+      "ref": "5_6.novembro.s1.weight"
     },
     {
-      "ref": "5_6.outubro.s1.mystery-bag"
+      "ref": "4_5.novembro.s4.compare"
     },
     {
-      "ref": "4_5.outubro.s1.command"
+      "ref": "5_6.novembro.s1.than"
     }
   ],
   "descriptivas": [
@@ -35,15 +35,15 @@
       "ref": "3_4.decembro.s1.cold"
     },
     {
-      "ref": "3_4.xuno.s1.rough"
+      "ref": "5_6.novembro.s2.most"
     }
   ],
   "formulas": [
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
@@ -66,15 +66,14 @@
     {
       "ref": "frase.cmd.novembro.6i.02",
       "usa": [
-        "3_4.xuno.s1.rough",
         "frase.estructura.into"
       ]
     },
     {
       "ref": "frase.cmd.novembro.6i.03",
       "usa": [
-        "3_4.setembro.s2.your-turn",
-        "4_5.outubro.s1.command"
+        "3_4.novembro.s2.chestnut",
+        "3_4.novembro.s2.find"
       ]
     }
   ],

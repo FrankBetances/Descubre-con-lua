@@ -15,16 +15,16 @@
       "ref": "3_4.xaneiro.s1.coat"
     },
     {
-      "ref": "3_4.decembro.s2.hang"
-    },
-    {
-      "ref": "3_4.outubro.s4.turn-around"
-    },
-    {
       "ref": "3_4.setembro.s1.sit"
     },
     {
       "ref": "4_5.decembro.s4.card"
+    },
+    {
+      "ref": "5_6.setembro.s1.meeting"
+    },
+    {
+      "ref": "5_6.setembro.s1.idea"
     }
   ],
   "descriptivas": [
@@ -32,18 +32,18 @@
       "ref": "3_4.febreiro.s3.green"
     },
     {
-      "ref": "4_5.outubro.s1.motionless"
+      "ref": "3_4.abril.s4.first"
     },
     {
-      "ref": "4_5.setembro.s1.responsible"
+      "ref": "3_4.abril.s2.alive"
     }
   ],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.here-you-go"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
@@ -57,23 +57,21 @@
     {
       "ref": "frase.cmd.setembro.6i.01",
       "usa": [
-        "3_4.decembro.s2.hang",
         "3_4.xaneiro.s1.coat"
       ]
     },
     {
       "ref": "frase.cmd.setembro.6i.02",
       "usa": [
-        "3_4.outubro.s4.turn-around",
-        "2_3.setembro.s2.here-you-go"
+        "3_4.xaneiro.s1.coat",
+        "3_4.setembro.s1.sit"
       ]
     },
     {
       "ref": "frase.cmd.setembro.6i.03",
       "usa": [
         "3_4.setembro.s1.sit",
-        "3_4.febreiro.s3.green",
-        "4_5.outubro.s1.motionless"
+        "3_4.febreiro.s3.green"
       ]
     }
   ],
@@ -85,10 +83,10 @@
   ],
   "contraste": {
     "a": "3_4.setembro.s1.sit",
-    "b": "3_4.xaneiro.s3.seat-belt-on",
+    "b": "5_6.setembro.s1.meeting",
     "nota": {
-      "gl": "A vogal curta de «sit» fronte á longa de «seat»: dilas ti, unha detrás da outra, exagerando a duración.",
-      "es": "La vocal corta de «sit» frente a la larga de «seat»: dilas tú, una detrás de otra, exagerando la duración."
+      "gl": "«Sit» empeza polo son da «s» e «Meeting» polo da «m». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Sit» empieza por el sonido de la «s» y «Meeting» por el de la «m». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

@@ -252,7 +252,7 @@ void main() {
       // Con el banco, el registro de frases resuelve el núcleo del mes.
       await contenido.loadRexistroFrases();
     });
-    expect(contenido.programaTprSync?.totalPalabras, 4000,
+    expect(contenido.programaTprSync?.totalPalabras, 828,
         reason: 'O inglés dos cinco cursos non chegou a lerse.');
   }
 

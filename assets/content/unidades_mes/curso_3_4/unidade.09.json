@@ -15,9 +15,6 @@
       "ref": "3_4.outubro.s1.clap"
     },
     {
-      "ref": "3_4.outubro.s4.clap-your-hands"
-    },
-    {
       "ref": "3_4.marzo.s4.high"
     },
     {
@@ -25,15 +22,18 @@
     },
     {
       "ref": "3_4.setembro.s1.friend"
+    },
+    {
+      "ref": "3_4.maio.s1.before"
     }
   ],
   "descriptivas": [],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.my-turn"
+      "ref": "frase.formula.help-me-please"
     },
     {
-      "ref": "frase.formula.help-me-please"
+      "ref": "3_4.xuno.s4.goodbye"
     }
   ],
   "estructura": null,
@@ -47,7 +47,6 @@
     {
       "ref": "frase.cmd.maio.4i.02",
       "usa": [
-        "3_4.outubro.s4.clap-your-hands",
         "3_4.setembro.s1.friend"
       ]
     },
@@ -67,11 +66,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.xuno.s1.row",
-    "b": "3_4.marzo.s4.low",
+    "a": "3_4.marzo.s4.high",
+    "b": "3_4.setembro.s1.friend",
     "nota": {
-      "gl": "A «r» de «row» non toca nada: a lingua vai cara atrás, sen vibrar. A «l» de «low» apoia a punta da lingua detrás dos dentes. Dilas ti amodo.",
-      "es": "La «r» de «row» no toca nada: la lengua va hacia atrás, sin vibrar. La «l» de «low» apoya la punta de la lengua detrás de los dientes. Dilas tú despacio."
+      "gl": "«High» empeza polo son da «h» e «Friend» polo da «f». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«High» empieza por el sonido de la «h» y «Friend» por el de la «f». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

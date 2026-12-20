@@ -12,19 +12,19 @@
   "cancion": null,
   "nucleo": [
     {
-      "ref": "3_4.novembro.s4.pot"
-    },
-    {
       "ref": "3_4.abril.s2.seed"
-    },
-    {
-      "ref": "3_4.abril.s2.soil"
     },
     {
       "ref": "3_4.novembro.s4.fill"
     },
     {
-      "ref": "5_6.maio.s4.water-the-plants"
+      "ref": "5_6.marzo.s1.pattern"
+    },
+    {
+      "ref": "5_6.marzo.s1.repeat"
+    },
+    {
+      "ref": "5_6.marzo.s1.next"
     }
   ],
   "descriptivas": [
@@ -40,17 +40,17 @@
   ],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.here-you-go"
+      "ref": "0_2.setembro.s4.all-done"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "0_2.maio.s2.bath-time"
     }
   ],
   "estructura": {
-    "ref": "4_5.xuno.s4.if-it-s-hot-we-play-with-water",
+    "ref": "frase.estructura.because",
     "nota": {
-      "gl": "If…: se pasa unha cousa, faise outra. O neno ou a nena escoita a condición e decide co corpo.",
-      "es": "If…: si pasa una cosa, se hace otra. El niño o la niña escucha la condición y decide con el cuerpo."
+      "gl": "Because: porque. A docente di a razón; o neno ou a nena responde co corpo ou cunha palabra.",
+      "es": "Because: porque. La docente dice la razón; el niño o la niña responde con el cuerpo o con una palabra."
     }
   },
   "ordenes": [
@@ -58,16 +58,14 @@
       "ref": "frase.cmd.marzo.6i.01",
       "usa": [
         "3_4.novembro.s4.fill",
-        "3_4.novembro.s4.pot",
-        "3_4.abril.s2.seed",
-        "5_6.maio.s4.water-the-plants"
+        "3_4.abril.s2.seed"
       ]
     },
     {
       "ref": "frase.cmd.marzo.6i.02",
       "usa": [
-        "2_3.setembro.s2.here-you-go",
-        "3_4.abril.s2.soil"
+        "3_4.abril.s2.seed",
+        "3_4.novembro.s4.fill"
       ]
     },
     {
@@ -75,9 +73,7 @@
       "usa": [
         "3_4.abril.s2.seed",
         "3_4.outubro.s1.big",
-        "3_4.novembro.s1.brown",
-        "3_4.novembro.s4.pot",
-        "4_5.xuno.s4.if-it-s-hot-we-play-with-water"
+        "3_4.novembro.s1.brown"
       ]
     }
   ],
@@ -92,11 +88,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.novembro.s4.pot",
-    "b": "4_5.novembro.s4.spot",
+    "a": "3_4.abril.s2.seed",
+    "b": "3_4.novembro.s4.fill",
     "nota": {
-      "gl": "«spot» empeza directamente coa «s», sen «e» diante; «pot» é a mesma palabra sen a «s». Dilas ti: «pot», «spot».",
-      "es": "«spot» empieza directamente con la «s», sin «e» delante; «pot» es la misma palabra sin la «s». Dilas tú: «pot», «spot»."
+      "gl": "«Seed» empeza polo son da «s» e «Fill» polo da «f». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Seed» empieza por el sonido de la «s» y «Fill» por el de la «f». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [
@@ -109,9 +105,7 @@
       "es": "Separa la semilla grande de la pequeña según la orden"
     }
   ],
-  "reactivar": [
-    "4_5.outubro.s1.statue"
-  ],
+  "reactivar": [],
   "hogar": {
     "momento": {
       "gl": "Ao preparar unha saída ou a mochila",

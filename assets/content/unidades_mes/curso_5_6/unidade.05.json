@@ -15,16 +15,16 @@
       "ref": "3_4.maio.s1.water"
     },
     {
-      "ref": "3_4.abril.s4.balance"
+      "ref": "5_6.xaneiro.s1.factory"
     },
     {
-      "ref": "4_5.outubro.s3.step-across"
+      "ref": "5_6.xaneiro.s1.machine"
     },
     {
-      "ref": "4_5.marzo.s3.balance-a-plate"
+      "ref": "5_6.xaneiro.s1.worker"
     },
     {
-      "ref": "4_5.outubro.s3.balance-beam"
+      "ref": "5_6.xaneiro.s1.history"
     }
   ],
   "descriptivas": [
@@ -40,24 +40,23 @@
   ],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.here-you-go"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
-    "ref": "4_5.xuno.s4.if-it-s-hot-we-play-with-water",
+    "ref": "frase.estructura.behind",
     "nota": {
-      "gl": "If…: se pasa unha cousa, faise outra. O neno ou a nena escoita a condición e decide co corpo.",
-      "es": "If…: si pasa una cosa, se hace otra. El niño o la niña escucha la condición y decide con el cuerpo."
+      "gl": "Behind e in front of: detrás e diante. Vaise co corpo antes que coa palabra.",
+      "es": "Behind y in front of: detrás y delante. Se va con el cuerpo antes que con la palabra."
     }
   },
   "ordenes": [
     {
       "ref": "frase.cmd.xaneiro.6i.01",
       "usa": [
-        "4_5.outubro.s3.step-across",
         "3_4.maio.s1.water",
         "3_4.xaneiro.s3.careful"
       ]
@@ -65,8 +64,8 @@
     {
       "ref": "frase.cmd.xaneiro.6i.02",
       "usa": [
-        "4_5.marzo.s3.balance-a-plate",
-        "2_3.setembro.s2.here-you-go"
+        "3_4.maio.s1.water",
+        "5_6.xaneiro.s1.factory"
       ]
     },
     {
@@ -74,8 +73,7 @@
       "usa": [
         "3_4.maio.s1.water",
         "3_4.decembro.s1.cold",
-        "3_4.xuno.s1.blue",
-        "4_5.xuno.s4.if-it-s-hot-we-play-with-water"
+        "3_4.xuno.s1.blue"
       ]
     }
   ],
@@ -90,11 +88,11 @@
     }
   ],
   "contraste": {
-    "a": "0_2.maio.s1.jug",
-    "b": "2_3.outubro.s3.jog",
+    "a": "3_4.maio.s1.water",
+    "b": "5_6.xaneiro.s1.factory",
     "nota": {
-      "gl": "A «u» de «jug» é curta e escura, a medio camiño dunha «a»; a «o» de «jog» é unha «a» ben aberta. Dilas ti, unha detrás da outra.",
-      "es": "La «u» de «jug» es corta y oscura, a medio camino de una «a»; la «o» de «jog» es una «a» bien abierta. Dilas tú, una detrás de otra."
+      "gl": "«Water» empeza polo son da «w» e «Factory» polo da «f». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Water» empieza por el sonido de la «w» y «Factory» por el de la «f». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

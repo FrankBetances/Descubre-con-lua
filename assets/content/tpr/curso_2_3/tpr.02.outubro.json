@@ -28,7 +28,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 58.68,
           "nivel": "prioritaria",
-          "curriculum_order": 24
+          "curriculum_order": 18
         },
         {
           "id": "3_4.xaneiro.s4.floor",
@@ -44,9 +44,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 46.51,
+          "importancia": 47.19,
           "nivel": "prioritaria",
-          "curriculum_order": 25
+          "curriculum_order": 19
         },
         {
           "id": "2_3.setembro.s3.mat",
@@ -62,9 +62,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 36.99,
+          "importancia": 32.54,
           "nivel": "prioritaria",
-          "curriculum_order": 26
+          "curriculum_order": 20
         },
         {
           "id": "3_4.outubro.s1.up",
@@ -82,150 +82,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 77.58,
           "nivel": "prioritaria",
-          "curriculum_order": 27
-        },
-        {
-          "id": "3_4.outubro.s1.knees",
-          "en": "Knees",
-          "gl": "Xeonllos",
-          "es": "Rodillas",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Tocar os xeonllos",
-            "es": "Tocar las rodillas"
-          },
-          "lamina": "pal_knees",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 30.0,
-          "nivel": "frecuente",
-          "curriculum_order": 28
-        },
-        {
-          "id": "3_4.outubro.s3.legs",
-          "en": "Legs",
-          "gl": "Pernas",
-          "es": "Piernas",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Dar unhas palmadas suaves nas pernas",
-            "es": "Darse unas palmadas suaves en las piernas"
-          },
-          "lamina": "pal_legs",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 25.51,
-          "nivel": "frecuente",
-          "curriculum_order": 29
-        },
-        {
-          "id": "3_4.abril.s1.look-up",
-          "en": "Look up",
-          "gl": "Mirar arriba",
-          "es": "Mirar arriba",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Levantar a cabeza e mirar ao ceo",
-            "es": "Levantar la cabeza y mirar al cielo"
-          },
-          "lamina": "pal_look_up",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 72.66,
-          "nivel": "frecuente",
-          "curriculum_order": 30
-        },
-        {
-          "id": "2_3.setembro.s3.roll-up",
-          "en": "Tidy up",
-          "gl": "Recoller",
-          "es": "Recoger",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: recoller.",
-            "es": "Señala o coge lo que nombras: recoger."
-          },
-          "category": "verb",
-          "lamina": "pal_tidy_up",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 67.62,
-          "nivel": "frecuente",
-          "curriculum_order": 31
-        },
-        {
-          "id": "3_4.decembro.s3.wake-up",
-          "en": "Wake up",
-          "gl": "Espertar",
-          "es": "Despertar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Abrir os ollos de golpe e sentar",
-            "es": "Abrir los ojos de golpe y sentarse"
-          },
-          "lamina": "pal_wake_up",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 59.52,
-          "nivel": "frecuente",
-          "curriculum_order": 32
-        },
-        {
-          "id": "4_5.marzo.s2.size",
-          "en": "Size",
-          "gl": "Tamaño",
-          "es": "Tamaño",
-          "tprAction": {
-            "gl": "Abrir as mans a distinto tamaño",
-            "es": "Abrir las manos a distinto tamaño"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 45.5,
-          "nivel": "complementaria",
-          "curriculum_order": 33
-        },
-        {
-          "id": "4_5.setembro.s2.measure",
-          "en": "Measure",
-          "gl": "Medir",
-          "es": "Medir",
-          "tprAction": {
-            "gl": "Medir cos palmos",
-            "es": "Medir con los palmos"
-          },
-          "category": "verb",
-          "lamina": "pal_measure",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 52.74,
-          "nivel": "complementaria",
-          "curriculum_order": 34
-        },
-        {
-          "id": "3_4.outubro.s3.bend",
-          "en": "Bend",
-          "gl": "Dobrar",
-          "es": "Flexionar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Dobrar os xeonllos e baixar un pouco",
-            "es": "Flexionar las rodillas y bajar un poco"
-          },
-          "lamina": "pal_bend",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 42.48,
-          "nivel": "complementaria",
-          "curriculum_order": 35
+          "curriculum_order": 21
         }
       ]
     },
@@ -250,8 +107,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 54.99,
-          "curriculum_order": 36,
+          "importancia": 52.71,
+          "curriculum_order": 22,
           "lamina": "pal_cur_around"
         },
         {
@@ -268,9 +125,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 47.05,
+          "importancia": 41.18,
           "nivel": "prioritaria",
-          "curriculum_order": 37
+          "curriculum_order": 23
         },
         {
           "id": "2_3.outubro.s2.again",
@@ -286,8 +143,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 59.56,
-          "curriculum_order": 38,
+          "importancia": 56.59,
+          "curriculum_order": 24,
           "lamina": "pal_cur_again"
         },
         {
@@ -304,115 +161,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
-          "importancia": 54.94,
+          "importancia": 62.02,
           "nivel": "prioritaria",
-          "curriculum_order": 39
-        },
-        {
-          "id": "2_3.novembro.s2.blow-away",
-          "en": "Spin",
-          "gl": "Xirar",
-          "es": "Girar",
-          "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: xirar.",
-            "es": "Señala o coge lo que nombras: girar."
-          },
-          "category": "verb",
-          "lamina": "pal_spin",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 60.5,
-          "nivel": "frecuente",
-          "curriculum_order": 40
-        },
-        {
-          "id": "3_4.outubro.s3.arms",
-          "en": "Arms",
-          "gl": "Brazos",
-          "es": "Brazos",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir os brazos en cruz",
-            "es": "Abrir los brazos en cruz"
-          },
-          "lamina": "pal_arms",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 30.0,
-          "nivel": "frecuente",
-          "curriculum_order": 41
-        },
-        {
-          "id": "5_6.novembro.s2.difference",
-          "en": "Difference",
-          "gl": "Diferenza",
-          "es": "Diferencia",
-          "tprAction": {
-            "gl": "Separar as mans",
-            "es": "Separar las manos"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.74,
-          "nivel": "complementaria",
-          "curriculum_order": 42
-        },
-        {
-          "id": "2_3.outubro.s2.direction",
-          "en": "Direction",
-          "gl": "Dirección",
-          "es": "Dirección",
-          "tprAction": {
-            "gl": "Sinalar cara a onde se vai",
-            "es": "Señalar hacia dónde se va"
-          },
-          "category": "noun",
-          "lamina": "pal_direction",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.18,
-          "nivel": "complementaria",
-          "curriculum_order": 43
-        },
-        {
-          "id": "3_4.novembro.s3.dig",
-          "en": "Dig",
-          "gl": "Cavar",
-          "es": "Cavar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Cavar no chan coas mans",
-            "es": "Cavar en el suelo con las manos"
-          },
-          "lamina": "pal_dig",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 38.98,
-          "nivel": "complementaria",
-          "curriculum_order": 44
-        },
-        {
-          "id": "4_5.setembro.s4.express",
-          "en": "Express",
-          "gl": "Expresar",
-          "es": "Expresar",
-          "tprAction": {
-            "gl": "Abrir as mans dende o peito",
-            "es": "Abrir las manos desde el pecho"
-          },
-          "category": "verb",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 26.03,
-          "nivel": "complementaria",
-          "curriculum_order": 45
+          "curriculum_order": 25
         }
       ]
     },
@@ -437,9 +188,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 64.28,
+          "importancia": 63.39,
           "nivel": "prioritaria",
-          "curriculum_order": 46
+          "curriculum_order": 26
         },
         {
           "id": "3_4.outubro.s1.stop",
@@ -457,7 +208,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 71.49,
           "nivel": "prioritaria",
-          "curriculum_order": 47
+          "curriculum_order": 27
         },
         {
           "id": "3_4.xaneiro.s3.go",
@@ -475,7 +226,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 68.06,
           "nivel": "prioritaria",
-          "curriculum_order": 48
+          "curriculum_order": 28
         },
         {
           "id": "3_4.outubro.s1.walk",
@@ -491,99 +242,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 61.41,
+          "importancia": 60.03,
           "nivel": "prioritaria",
-          "curriculum_order": 49
-        },
-        {
-          "id": "3_4.marzo.s1.picture",
-          "en": "Picture",
-          "gl": "Debuxo",
-          "es": "Dibujo",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Facer un marco coas mans e mirar a través",
-            "es": "Hacer un marco con las manos y mirar a través"
-          },
-          "lamina": "pal_picture",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "music_art",
-          "importancia": 52.12,
-          "nivel": "complementaria",
-          "curriculum_order": 50
-        },
-        {
-          "id": "4_5.maio.s2.channel",
-          "en": "Channel",
-          "gl": "Canle",
-          "es": "Canal",
-          "tprAction": {
-            "gl": "Facer unha canle coas mans",
-            "es": "Hacer un canal con las manos"
-          },
-          "category": "noun",
-          "lamina": "pal_channel",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.22,
-          "nivel": "complementaria",
-          "curriculum_order": 51
-        },
-        {
-          "id": "3_4.decembro.s4.wish",
-          "en": "Wish",
-          "gl": "Desexar",
-          "es": "Desear",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pechar os ollos e cruzar os dedos",
-            "es": "Cerrar los ojos y cruzar los dedos"
-          },
-          "lamina": "pal_wish",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 35.26,
-          "nivel": "complementaria",
-          "curriculum_order": 52
-        },
-        {
-          "id": "4_5.xuno.s3.receive",
-          "en": "Receive",
-          "gl": "Recibir",
-          "es": "Recibir",
-          "tprAction": {
-            "gl": "Estender as mans e coller",
-            "es": "Extender las manos y coger"
-          },
-          "category": "verb",
-          "lamina": "pal_receive",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 27.22,
-          "nivel": "complementaria",
-          "curriculum_order": 53
-        },
-        {
-          "id": "3_4.novembro.s4.sticky",
-          "en": "Sticky",
-          "gl": "Pegañento, pegañenta",
-          "es": "Pegajoso, pegajosa",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Separar as mans coma se estivesen pegadas",
-            "es": "Separar las manos como si estuvieran pegadas"
-          },
-          "lamina": "pal_sticky",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 21.48,
-          "nivel": "complementaria",
-          "curriculum_order": 54
+          "curriculum_order": 29
         }
       ]
     },
@@ -608,9 +269,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 66.29,
+          "importancia": 54.3,
           "nivel": "prioritaria",
-          "curriculum_order": 55
+          "curriculum_order": 30
         },
         {
           "id": "2_3.outubro.s4.shorts",
@@ -626,8 +287,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 56,
+          "importancia": 13.01,
+          "curriculum_order": 31,
           "lamina": "pal_cur_shorts"
         },
         {
@@ -644,9 +305,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 30.33,
+          "importancia": 28.68,
           "nivel": "prioritaria",
-          "curriculum_order": 57
+          "curriculum_order": 32
         },
         {
           "id": "2_3.outubro.s4.sock",
@@ -662,27 +323,9 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 25.41,
-          "curriculum_order": 58,
+          "importancia": 22.88,
+          "curriculum_order": 33,
           "lamina": "pal_sock"
-        },
-        {
-          "id": "3_4.xaneiro.s2.close",
-          "en": "Close",
-          "gl": "Pechar",
-          "es": "Cerrar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pechar un paraugas imaxinario xuntando as mans",
-            "es": "Cerrar un paraguas imaginario juntando las manos"
-          },
-          "lamina": "pal_close",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 60.04,
-          "nivel": "frecuente",
-          "curriculum_order": 59
         },
         {
           "id": "2_3.outubro.s1.kneecap",
@@ -699,9 +342,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
-          "importancia": 51.54,
+          "importancia": 54.08,
           "nivel": "complementaria",
-          "curriculum_order": 60
+          "curriculum_order": 34
         }
       ]
     }

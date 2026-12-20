@@ -188,6 +188,85 @@ def dialogo_de(curso: str) -> dict:
         return {}
 
 
+def solo_de_su_edad(esc: dict, entradas) -> dict:
+    """Orden de Frank (20/12/2026): «Las únicas palabras permitidas son las que
+    corresponden por edad». Solo llega a la app lo que está en las listas de su
+    edad (o de una edad menor, como repaso): un satélite, una conexión, un
+    repaso o una pregunta con una palabra de fuera se queda en la fuente, sin
+    salir. Las listas ya solo llevan palabras de su edad (archivo de lo sacado:
+    tools/curriculo/archivo_palabras_fuera_de_edad.json)."""
+    ok = lambda k: clave(k) in entradas
+    fuera = {clave(k) for k in [*esc["satelites"], *esc.get("repasa", [])] if not ok(k)}
+    for c in esc["conexiones"]:
+        fuera |= {clave(k) for k in c.split(">")[::2] if not ok(k)}
+    for (_t, resp, extra, *_r) in esc["cadena"]:
+        fuera |= {clave(k) for k in ([resp] if resp else []) + list(extra) if not ok(k)}
+    if not fuera:
+        return esc
+    esc = dict(esc)
+    esc["satelites"] = [k for k in esc["satelites"] if ok(k)]
+    esc["repasa"] = [k for k in esc.get("repasa", []) if ok(k)]
+    esc["conexiones"] = [c for c in esc["conexiones"] if all(ok(k) for k in c.split(">")[::2])]
+    esc["cadena"] = [p for p in esc["cadena"]
+                     if (p[1] is None or ok(p[1])) and all(ok(k) for k in p[2])
+                     and not any(nombra(k, p[3]) for k in fuera)]
+    return esc
+
+
+def semana_oficial(curso: str, mes: int, semana: int) -> list[str]:
+    """Las palabras de la lista de esa semana (ya solo de su edad), en orden."""
+    for f in (TPR_DIR / curso).glob("tpr.*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d["mesCalendario"] == mes:
+            for s in d["semanas"]:
+                if s["semana"] == semana:
+                    return [clave(w["en"]) for w in s["palabras"]]
+    return []
+
+
+def completar(esc: dict, curso: str, entradas, palabra, anteriores: list[str]) -> dict:
+    """Al dejar solo palabras de su edad, una escena puede quedarse corta. Se
+    completa con palabras de su propia semana (luego de semanas anteriores):
+    al menos 4 satélites, 6 preguntas y una pregunta que repasa algo de fuera
+    de la escena."""
+    esc = dict(esc)
+    con_lamina = lambda k: k in entradas and palabra(k)["lamina"]
+    usadas = {esc["centro"], *esc["satelites"]}
+    orden = [(m, w) for m in MESES_ORDEN for w in range(1, 5)]
+    i = orden.index((esc["mes"], esc["semana"])) if (esc["mes"], esc["semana"]) in orden else 0
+    candidatas = []
+    for (m, w) in [orden[i], *reversed(orden[:i])]:
+        candidatas += [k for k in semana_oficial(curso, m, w)
+                       if k not in usadas and k not in candidatas and con_lamina(k)]
+    sats = list(esc["satelites"])
+    while len(sats) < 4 and candidatas:
+        sats.append(candidatas.pop(0))
+    esc["satelites"] = sats
+    cadena = list(esc["cadena"])
+    preguntadas = {k for p in cadena for k in ([p[1]] if p[1] else []) + list(p[2]) if nombra(k, p[3])}
+    propias = {esc["centro"], *sats}
+    if not any(k not in propias for k in preguntadas):
+        rep = next((k for k in [*esc["repasa"], *reversed(anteriores)] if con_lamina(k) and k not in propias), None)
+        if rep:
+            if rep not in esc["repasa"]:
+                esc["repasa"] = [*esc["repasa"], rep]
+            w = palabra(rep)
+            cadena.insert(0, ("toca", rep, [], f"Remember the {w['en'].lower()}? Touch the {w['en'].lower()}.",
+                              f"¿Te acuerdas? Toca: {w['significado']['es'].lower()}.",
+                              f"Lémbraste? Toca: {w['significado']['gl'].lower()}."))
+    for k in [esc["centro"], *sats]:
+        if len(cadena) >= 6:
+            break
+        if not con_lamina(k):
+            continue
+        w = palabra(k)
+        cadena.append(("toca", k, [], f"Where is the {w['en'].lower()}? Touch the {w['en'].lower()}.",
+                       f"¿Dónde está? Toca: {w['significado']['es'].lower()}.",
+                       f"Onde está? Toca: {w['significado']['gl'].lower()}."))
+    esc["cadena"] = cadena
+    return esc
+
+
 def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
     def palabra(k: str) -> dict:
         e = principal(entradas[k])
@@ -201,6 +280,11 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
     }
     out = []
     for esc in sorted(escenas, key=lambda e: (MESES_ORDEN.index(e["mes"]), e["semana"])):
+        esc = solo_de_su_edad(esc, entradas)
+        if not esc["repasa"] and out:
+            # Sin repaso de su edad: vuelve el centro de la semana anterior.
+            esc = dict(esc, repasa=[out[-1]["centro"]])
+        esc = completar(esc, curso, entradas, palabra, [o["centro"] for o in out])
         propias = [esc["centro"], *[s for s in esc["satelites"] if s != esc["centro"]]]
         cadena = []
         for n, (tipo, resp, extra, en, es, gl) in enumerate(esc["cadena"]):
@@ -264,9 +348,10 @@ def main() -> int:
     entradas, temas = catalogo()
     fallos = []
     for curso, escenas in cargar_escenas().items():
+        # El centro y la lámina de cada paso del diálogo de Lúa tienen que ser de
+        # su edad; lo demás de fuera lo quita solo_de_su_edad al construir.
         faltan = sorted({k for e in escenas for k in
-                         [e["centro"], *e["satelites"], *e["repasa"]]
-                         + [x for p in e["cadena"] for x in ([p[1]] if p[1] else []) + list(p[2])]
+                         [e["centro"]]
                          + [d[0] for d in dialogo_de(curso).get((e["mes"], e["semana"]), [])]
                          if k not in entradas})
         if faltan:

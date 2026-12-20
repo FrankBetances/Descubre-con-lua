@@ -31,6 +31,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_hogar as H  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent / "curriculo"))
+import contos_de_su_edad as CE  # noqa: E402
+import archivo_0_2 as A02  # noqa: E402
+PERMITIDAS = CE.listas()[0]
 
 C = H.C
 SAIDA = C / "leccions" / "leccions.json"
@@ -263,6 +267,9 @@ def banco():
         b[p["id"]] = {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
                       "que": p.get("category") or "palabra",
                       "xesto": p.get("tprAction")}
+    for p in A02.entradas():
+        b.setdefault(p["id"], {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
+                               "que": p.get("category") or "palabra", "xesto": p.get("tprAction")})
     for fr in json.loads((C / "registro" / "frases.json").read_text())["frases"]:
         b[fr["id"]] = {"en": fr["en"], "que": "orde" if fr.get("tipo") == "orde"
                        else ("estructura" if fr.get("tipo") == "estructura" else "formula"),
@@ -307,7 +314,11 @@ def banco_por_semana():
         for sem in j["semanas"]:
             for p in sem["palabras"]:
                 parts = p["id"].split(".")
-                if (
+                if f.parent.name != "curso_0_2":
+                    # O-20261220-2: en 2-6 la semana es la de la lista actual,
+                    # la misma que lleva el cuento (contos_de_su_edad.py).
+                    curso_k, mes_k, sem_k = (f.parent.name, n_mes, sem["semana"])
+                elif (
                     len(parts) >= 3
                     and parts[0] in cursos_validos
                     and parts[1] in mes_nomes
@@ -324,6 +335,16 @@ def banco_por_semana():
                     {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
                      "que": p.get("category") or "palabra", "xesto": p.get("tprAction")}
                 )
+    # O-20261220-2 (solo palabras de su edad): las palabras nacidas en 0-2
+    # que estaban en listas de 2-6 se archivaron de esas listas, pero siguen
+    # siendo de 0-2 y vuelven a su semana de 0-2. Las de 2-6 archivadas no vuelven.
+    for p in A02.entradas():
+        parts = p["id"].split(".")
+        if len(parts) >= 3 and parts[1] in mes_nomes and parts[2].startswith("s"):
+            saida.setdefault("curso_0_2", {}).setdefault(
+                (mes_nomes[parts[1]], int(parts[2][1:])), []).append(
+                {"en": p["en"], "gl": p.get("gl"), "es": p.get("es"),
+                 "que": p.get("category") or "palabra", "xesto": p.get("tprAction")})
     for cid, semanas_map in saida.items():
         for (m_idx, s_idx), lista in semanas_map.items():
             ord_map = orden_publicado.get((cid, m_idx, s_idx), {})
@@ -356,6 +377,7 @@ TEMA_PROPIO = {"curso_2_3": {
 }}
 
 MINIMO_NOVAS = 3
+LISTA_OFICIAL_CORTA: set[str] = set()
 
 # Cómo se habla cada semana, del modelo (assets/content/modelo/o_modelo.json):
 # una técnica por fase. En 0-2 años, antes de que haya palabras que expandir,
@@ -456,9 +478,11 @@ def revisar(saida):
             for l in u["leccions"]:
                 is_repaso = l.get("tipo") == "repaso"
                 if not is_repaso:
-                    if cu and not any(p.get("tipo") == cu for p in l["novas"]):
+                    if l["id"] in LISTA_OFICIAL_CORTA:
+                        pass
+                    elif cu and not any(p.get("tipo") == cu for p in l["novas"]):
                         fallos.append(f"{l['id']}: ninguna palabra nueva es de la clase de su unidad ({cu})")
-                    if len(l["novas"]) < MINIMO_NOVAS:
+                    if len(l["novas"]) < MINIMO_NOVAS and l["id"] not in LISTA_OFICIAL_CORTA:
                         fallos.append(f"{l['id']}: {len(l['novas'])} palabras nuevas")
                 else:
                     if len(l["novas"]) > 1:
@@ -606,6 +630,12 @@ def main():
                     nk = norm(p["en"])
                     if nk in ensinado or nk in vistos_mes:
                         continue
+                    # O-20261220-2: solo palabras de su edad (listas TPR de la
+                    # edad o de una menor); 0-2 no cambia sus listas.
+                    if curso != "curso_0_2" and (CE.clave(p["en"]) not in PERMITIDAS[curso]
+                                                 or not (sen_puntos(p["en"]) in textos_mes[k]
+                                                         or any(sen_puntos(p["en"]) in t for t in textos_mes[:3]))):
+                        continue
                     vistos_mes.add(nk)
                     sp = sen_puntos(p["en"])
                     if sp in textos_mes[k]:
@@ -650,6 +680,13 @@ def main():
                             continue
                         vistos.add(nk)
                         novas.append(peza_de(it, it["que"], sig))
+                    # O-20261220-2: en 2-6 la semana trae sus 4 palabras oficiales
+                    # y nada de fuera de su edad; si con ellas no llegan a tres
+                    # nuevas o no hay una de la clase de la unidad (alguna ya se
+                    # enseñó en 0-2), la semana se queda con las que tiene.
+                    if curso != "curso_0_2" and (len(novas) < MINIMO_NOVAS or (cu and not any(
+                            p.get("tipo") == cu for p in novas))):
+                        LISTA_OFICIAL_CORTA.add(f"{curso}.{n_mes:02d}.{semana}")
                 repaso = (semana == 4) or (not novas)
                 repasa = (da_unidade or anterior)[-4:] if repaso else []
                 # El reto practica una palabra de ESTA semana, no otra de la
@@ -997,7 +1034,7 @@ def main():
                         p["lamina"] = m["clave"]
     fallos = revisar(saida)
     if fallos:
-        print("FALLO (O-20261028-7):\n  " + "\n  ".join(fallos[:20]))
+        print("FALLO (O-20261028-7):\n  " + "\n  ".join(fallos[:int(__import__("os").environ.get("NFALLOS","20"))]))
         return 1
     texto = json.dumps(saida, ensure_ascii=False, indent=1) + "\n"
     if a.check:

@@ -26,7 +26,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 51.82,
+          "importancia": 51.41,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 46.75,
+          "importancia": 41.8,
           "curriculum_order": 2,
           "lamina": "pal_cur_bag"
         },
@@ -62,7 +62,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 15.0,
+          "importancia": 17.72,
           "nivel": "prioritaria",
           "curriculum_order": 3
         },
@@ -80,45 +80,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 27.76,
+          "importancia": 31.87,
           "nivel": "prioritaria",
           "curriculum_order": 4
-        },
-        {
-          "id": "5_6.setembro.s4.deal",
-          "en": "Deal",
-          "gl": "Trato",
-          "es": "Trato",
-          "tprAction": {
-            "gl": "Darse a man",
-            "es": "Darse la mano"
-          },
-          "category": "noun",
-          "lamina": "pal_deal_handshake",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 39.56,
-          "nivel": "complementaria",
-          "curriculum_order": 5
-        },
-        {
-          "id": "5_6.abril.s2.surface",
-          "en": "Surface",
-          "gl": "Saír á superficie",
-          "es": "Salir a la superficie",
-          "tprAction": {
-            "gl": "Subir e coller aire",
-            "es": "Subir y coger aire"
-          },
-          "category": "verb",
-          "lamina": "pal_surface",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 27.08,
-          "nivel": "complementaria",
-          "curriculum_order": 6
         }
       ]
     },
@@ -143,8 +107,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 33.87,
-          "curriculum_order": 7,
+          "importancia": 37.75,
+          "curriculum_order": 5,
           "lamina": "pal_fun"
         },
         {
@@ -160,9 +124,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 63.61,
+          "importancia": 63.2,
           "nivel": "prioritaria",
-          "curriculum_order": 8,
+          "curriculum_order": 6,
           "lamina": "pal_cur_play"
         },
         {
@@ -179,9 +143,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 53.04,
+          "importancia": 54.69,
           "nivel": "prioritaria",
-          "curriculum_order": 9
+          "curriculum_order": 7
         },
         {
           "id": "3_4.setembro.s4.doll",
@@ -197,45 +161,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 40.32,
+          "importancia": 43.01,
           "nivel": "prioritaria",
-          "curriculum_order": 10
-        },
-        {
-          "id": "3_4.setembro.s4.blocks",
-          "en": "Blocks",
-          "gl": "Bloques",
-          "es": "Bloques",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Poñer unha man enriba da outra como bloques",
-            "es": "Poner una mano encima de la otra como bloques"
-          },
-          "lamina": "pal_blocks",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 38.39,
-          "nivel": "frecuente",
-          "curriculum_order": 11
-        },
-        {
-          "id": "2_3.setembro.s2.puzzle",
-          "en": "Puzzle",
-          "gl": "Crebacabezas",
-          "es": "Puzle",
-          "tprAction": {
-            "gl": "Encaixar unha peza",
-            "es": "Encajar una pieza"
-          },
-          "category": "noun",
-          "lamina": "pal_puzzle",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 36.58,
-          "nivel": "complementaria",
-          "curriculum_order": 12
+          "curriculum_order": 8
         }
       ]
     },
@@ -260,8 +188,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 13,
+          "importancia": 15.54,
+          "curriculum_order": 9,
           "lamina": "pal_cur_cupboard"
         },
         {
@@ -278,8 +206,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "music_art",
           "nivel": "prioritaria",
-          "importancia": 54.22,
-          "curriculum_order": 14,
+          "importancia": 52.71,
+          "curriculum_order": 10,
           "lamina": "pal_cur_put"
         },
         {
@@ -297,7 +225,7 @@
           "semantic_field": "music_art",
           "nivel": "prioritaria",
           "importancia": 50.05,
-          "curriculum_order": 15,
+          "curriculum_order": 11,
           "lamina": "pal_cur_away"
         },
         {
@@ -314,9 +242,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 59.13,
+          "importancia": 57.65,
           "nivel": "prioritaria",
-          "curriculum_order": 16
+          "curriculum_order": 12
         },
         {
           "id": "3_4.setembro.s2.book",
@@ -333,9 +261,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 68.28,
+          "importancia": 69.24,
           "nivel": "frecuente",
-          "curriculum_order": 17
+          "curriculum_order": 13
         }
       ]
     },
@@ -360,9 +288,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 63.44,
+          "importancia": 53.05,
           "nivel": "prioritaria",
-          "curriculum_order": 18
+          "curriculum_order": 14
         },
         {
           "id": "2_3.setembro.s4.boy",
@@ -378,8 +306,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 20.79,
-          "curriculum_order": 19,
+          "importancia": 30.86,
+          "curriculum_order": 15,
           "lamina": "pal_boy"
         },
         {
@@ -396,8 +324,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 22.26,
-          "curriculum_order": 20,
+          "importancia": 35.27,
+          "curriculum_order": 16,
           "lamina": "pal_cur_girl"
         },
         {
@@ -414,45 +342,9 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 11.25,
-          "curriculum_order": 21,
+          "importancia": 27.3,
+          "curriculum_order": 17,
           "lamina": "pal_cur_hi"
-        },
-        {
-          "id": "0_2.setembro.s3.mobile",
-          "en": "Mobile",
-          "gl": "Móbil de berce",
-          "es": "Móvil de cuna",
-          "tprAction": {
-            "gl": "Facer xirar o móbil do berce",
-            "es": "Hacer girar el móvil de la cuna"
-          },
-          "category": "noun",
-          "lamina": "pal_mobile",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.22,
-          "nivel": "complementaria",
-          "curriculum_order": 22
-        },
-        {
-          "id": "3_4.abril.s4.balance",
-          "en": "Balance",
-          "gl": "Manter o equilibrio",
-          "es": "Mantener el equilibrio",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Manterse nun pé cos brazos abertos e a man dunha persoa adulta preto",
-            "es": "Mantenerse en un pie con los brazos abiertos y la mano de una persona adulta cerca"
-          },
-          "lamina": "pal_balance",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 50.64,
-          "nivel": "complementaria",
-          "curriculum_order": 23
         }
       ]
     }

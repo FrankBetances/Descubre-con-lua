@@ -212,7 +212,11 @@ def comprobar() -> int:
     en_set = {w["en"].strip().lower() for w in palabras_por_id.values()}
     base = {l.strip() for l in (RAIZ / "tools/curriculo/palabras_base_3945.txt").read_text(encoding="utf-8").splitlines()
             if l.strip() and not l.startswith("#")}
-    perdidas = base - en_set
+    # Orden de Frank (20/12/2026): en 2-6 solo palabras de su edad. Las que
+    # salieron de las listas no se pierden: están en el archivo de rescate.
+    archivo = json.loads((RAIZ / "tools/curriculo/archivo_palabras_fuera_de_edad.json").read_text(encoding="utf-8"))
+    rescatadas = {p["en"].strip().lower() for v in archivo.values() for p in v}
+    perdidas = base - en_set - rescatadas
     if perdidas:
         errores.append(f"Se han perdido {len(perdidas)} palabras del banco: {sorted(perdidas)[:10]}")
 

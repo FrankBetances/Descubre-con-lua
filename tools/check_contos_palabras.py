@@ -62,6 +62,19 @@ def main() -> int:
                 if p.get('es'):
                     entry['es'].add(p['es'])
 
+    # O-20261220-2: las palabras nacidas en 0-2 que salieron de las listas de
+    # 2-6 por ser de otra edad siguen siendo de 0-2 (tools/curriculo/archivo_…).
+    arch = RAIZ / 'tools/curriculo/archivo_palabras_fuera_de_edad.json'
+    if arch.exists():
+        for v in json.loads(arch.read_text(encoding='utf-8')).values():
+            for p in v:
+                if p['id'].startswith('0_2.'):
+                    entry = glosas_validas.setdefault(clave(p['en']), {'gl': set(), 'es': set()})
+                    if p.get('gl'):
+                        entry['gl'].add(p['gl'])
+                    if p.get('es'):
+                        entry['es'].add(p['es'])
+
     # O-20261101-1: la página «Y además» (extra) cuenta, además, las palabras
     # nuevas de la lección de esa semana que no son del banco.
     lec = json.loads((RAIZ / 'assets/content/leccions/leccions.json').read_text(encoding='utf-8'))['cursos']

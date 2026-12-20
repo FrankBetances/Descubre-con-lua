@@ -18,17 +18,13 @@
       "ref": "frase.cmd.novembro.2_3.02"
     },
     {
-      "ref": "2_3.novembro.s2.the-wind-is-blowing"
+      "ref": "3_4.novembro.s1.blow"
     },
     {
-      "ref": "2_3.novembro.s3.crunchy-leaves",
-      "objeto": {
-        "gl": "As follas de cartolina",
-        "es": "Las hojas de cartulina"
-      }
+      "ref": "2_3.outubro.s3.race-track"
     },
     {
-      "ref": "2_3.novembro.s1.kick-a-leaf"
+      "ref": "2_3.novembro.s1.ground"
     }
   ],
   "descriptivas": [],
@@ -38,15 +34,13 @@
     {
       "ref": "frase.cmd.novembro.2_3.01",
       "usa": [
-        "frase.cmd.novembro.2_3.01",
-        "2_3.novembro.s2.the-wind-is-blowing"
+        "frase.cmd.novembro.2_3.01"
       ]
     },
     {
       "ref": "frase.cmd.novembro.2_3.02",
       "usa": [
-        "frase.cmd.novembro.2_3.02",
-        "2_3.novembro.s3.crunchy-leaves"
+        "frase.cmd.novembro.2_3.02"
       ]
     }
   ],
@@ -57,11 +51,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.abril.s3.worm",
-    "b": "3_4.decembro.s1.warm",
+    "a": "3_4.novembro.s1.blow",
+    "b": "2_3.outubro.s3.race-track",
     "nota": {
-      "gl": "A vogal de «worm» é un son neutro, coa boca case pechada e sen redondear; a de «warm», unha «o» aberta. Dilas ti, unha detrás da outra.",
-      "es": "La vocal de «worm» es un sonido neutro, con la boca casi cerrada y sin redondear; la de «warm», una «o» abierta. Dilas tú, una detrás de otra."
+      "gl": "«Blow» empeza polo son da «b» e «Park» polo da «p». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Blow» empieza por el sonido de la «b» y «Park» por el de la «p». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

@@ -163,7 +163,7 @@ void main() {
       expect(idDaTarxetaDeRepaso('a'), idDaTarxetaDeRepaso('a'));
     });
 
-    test('as 4.000 palabras teñen 4.000 números distintos', () {
+    test('todas as palabras do trayecto teñen números distintos', () {
       final numeros = <int>{};
       for (final c in programa.cursos) {
         for (final p in c.palabrasEnOrde) {
@@ -185,7 +185,7 @@ void main() {
         expect(todas.last.mesCalendario, 6);
       }
       expect(suma, programa.totalPalabras);
-      expect(suma, greaterThanOrEqualTo(4000));
+      expect(suma, 828); // O-20261220-2: só as palabras da súa idade
     });
 
     test('introducidasAta: só as que xa saíron, nunca as do futuro', () {

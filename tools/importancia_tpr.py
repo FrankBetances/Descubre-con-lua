@@ -446,8 +446,12 @@ def calcular_importancias(tpr_items: list[dict] | None = None) -> dict[str, dict
 def comprobar_contra_csv() -> int:
     tpr_items = cargar_tpr_completo()
     scores = calcular_importancias(tpr_items)
-    if len(scores) < 3945:
-        print(f"FAIL: se esperaban al menos 3945 palabras distintas y hay {len(scores)}", file=sys.stderr)
+    # Orden de Frank (20/12/2026): en 2-6 solo palabras de su edad; las demás
+    # están en el archivo de rescate y, sumadas, siguen siendo las 3945.
+    archivo = json.loads((RAIZ / "tools/curriculo/archivo_palabras_fuera_de_edad.json").read_text(encoding="utf-8"))
+    rescatadas = {clave_en(p["en"]) for v in archivo.values() for p in v}
+    if len(set(scores) | rescatadas) < 3945:
+        print(f"FAIL: se esperaban al menos 3945 palabras distintas entre listas y archivo y hay {len(set(scores) | rescatadas)}", file=sys.stderr)
         return 1
 
     if not CSV_PATH.exists():

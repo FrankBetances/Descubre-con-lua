@@ -21,10 +21,10 @@
       "ref": "3_4.outubro.s1.clap"
     },
     {
-      "ref": "3_4.outubro.s1.knees"
+      "ref": "3_4.outubro.s1.freeze"
     },
     {
-      "ref": "3_4.outubro.s1.freeze"
+      "ref": "2_3.setembro.s1.classroom"
     }
   ],
   "descriptivas": [],
@@ -33,7 +33,7 @@
       "ref": "3_4.setembro.s1.good-morning"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "3_4.xuno.s4.goodbye"
     }
   ],
   "estructura": null,
@@ -53,7 +53,6 @@
     {
       "ref": "frase.cmd.setembro.4i.03",
       "usa": [
-        "3_4.outubro.s1.knees",
         "3_4.outubro.s1.freeze"
       ]
     }

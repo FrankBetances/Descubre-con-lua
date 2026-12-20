@@ -26,9 +26,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.73,
+          "importancia": 38.18,
           "nivel": "prioritaria",
-          "curriculum_order": 209
+          "curriculum_order": 116
         },
         {
           "id": "0_2.abril.s1.wake",
@@ -44,9 +44,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.27,
+          "importancia": 38.54,
           "nivel": "prioritaria",
-          "curriculum_order": 210
+          "curriculum_order": 117
         },
         {
           "id": "3_4.abril.s1.spring",
@@ -62,9 +62,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 42.98,
+          "importancia": 46.88,
           "nivel": "prioritaria",
-          "curriculum_order": 211
+          "curriculum_order": 118
         },
         {
           "id": "2_3.abril.s1.lie",
@@ -80,116 +80,9 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 35.82,
-          "curriculum_order": 212,
+          "importancia": 36.2,
+          "curriculum_order": 119,
           "lamina": "pal_cur_lie"
-        },
-        {
-          "id": "5_6.setembro.s2.role",
-          "en": "Role",
-          "gl": "Papel",
-          "es": "Papel",
-          "tprAction": {
-            "gl": "Sinalar a tarxeta do papel",
-            "es": "Señalar la tarjeta del papel"
-          },
-          "category": "noun",
-          "steam_pillar": "engineering",
-          "curriculum_block": "core_noun",
-          "semantic_field": "building_objects",
-          "importancia": 30.79,
-          "nivel": "complementaria",
-          "curriculum_order": 213
-        },
-        {
-          "id": "0_2.setembro.s2.grandad",
-          "en": "Grandad",
-          "gl": "Avó",
-          "es": "Abuelo",
-          "tprAction": {
-            "gl": "Sinalar a foto do avó",
-            "es": "Señalar la foto del abuelo"
-          },
-          "category": "noun",
-          "lamina": "pal_grandad",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "family_home",
-          "importancia": 27.76,
-          "nivel": "complementaria",
-          "curriculum_order": 214
-        },
-        {
-          "id": "4_5.outubro.s1.target",
-          "en": "Target",
-          "gl": "Diana",
-          "es": "Diana",
-          "tprAction": {
-            "gl": "Apuntar á diana",
-            "es": "Apuntar a la diana"
-          },
-          "category": "noun",
-          "lamina": "pal_target",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.01,
-          "nivel": "complementaria",
-          "curriculum_order": 215
-        },
-        {
-          "id": "3_4.maio.s3.pass",
-          "en": "Pass",
-          "gl": "Pasar",
-          "es": "Pasar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pasar un prato imaxinario a quen está ao lado",
-            "es": "Pasar un plato imaginario a quien está al lado"
-          },
-          "lamina": "pal_pass",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 46.16,
-          "nivel": "complementaria",
-          "curriculum_order": 216
-        },
-        {
-          "id": "2_3.setembro.s1.bring",
-          "en": "Bring",
-          "gl": "Traer",
-          "es": "Traer",
-          "tprAction": {
-            "gl": "Traer un xoguete á alfombra",
-            "es": "Traer un juguete a la alfombra"
-          },
-          "category": "verb",
-          "lamina": "pal_bring",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 35.23,
-          "nivel": "complementaria",
-          "curriculum_order": 217
-        },
-        {
-          "id": "3_4.xuno.s4.pack",
-          "en": "Pack",
-          "gl": "Facer a maleta",
-          "es": "Hacer la maleta",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Meter roupa imaxinaria nunha maleta",
-            "es": "Meter ropa imaginaria en una maleta"
-          },
-          "lamina": "pal_pack",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 34.94,
-          "nivel": "complementaria",
-          "curriculum_order": 218
         }
       ]
     },
@@ -214,8 +107,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 219,
+          "importancia": 16.05,
+          "curriculum_order": 120,
           "lamina": "pal_cur_swan"
         },
         {
@@ -232,9 +125,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 44.44,
+          "importancia": 44.0,
           "nivel": "prioritaria",
-          "curriculum_order": 220
+          "curriculum_order": 121
         },
         {
           "id": "2_3.abril.s2.wing",
@@ -250,9 +143,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 26.94,
+          "importancia": 40.4,
           "nivel": "prioritaria",
-          "curriculum_order": 221
+          "curriculum_order": 122
         },
         {
           "id": "3_4.setembro.s1.listen",
@@ -268,44 +161,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 60.14,
+          "importancia": 58.68,
           "nivel": "prioritaria",
-          "curriculum_order": 222
-        },
-        {
-          "id": "3_4.febreiro.s4.wings",
-          "en": "Wings",
-          "gl": "Ás",
-          "es": "Alas",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir os brazos amplos coma ás grandes",
-            "es": "Abrir los brazos amplios como alas grandes"
-          },
-          "lamina": "pal_wings",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 22.59,
-          "nivel": "frecuente",
-          "curriculum_order": 223
-        },
-        {
-          "id": "5_6.febreiro.s2.scene",
-          "en": "Scene",
-          "gl": "Escena",
-          "es": "Escena",
-          "tprAction": {
-            "gl": "Abrir os brazos coma un marco",
-            "es": "Abrir los brazos como un marco"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 28.06,
-          "nivel": "complementaria",
-          "curriculum_order": 224
+          "curriculum_order": 123
         }
       ]
     },
@@ -330,9 +188,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 34.59,
+          "importancia": 32.06,
           "nivel": "prioritaria",
-          "curriculum_order": 225
+          "curriculum_order": 124
         },
         {
           "id": "2_3.abril.s3.shh",
@@ -348,8 +206,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 23.53,
-          "curriculum_order": 226,
+          "importancia": 20.14,
+          "curriculum_order": 125,
           "lamina": "pal_cur_shh"
         },
         {
@@ -366,8 +224,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 39.05,
-          "curriculum_order": 227,
+          "importancia": 39.48,
+          "curriculum_order": 126,
           "lamina": "pal_talk"
         },
         {
@@ -384,8 +242,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 18.74,
-          "curriculum_order": 228,
+          "importancia": 18.42,
+          "curriculum_order": 127,
           "lamina": "pal_cur_quietly"
         },
         {
@@ -402,45 +260,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 51.03,
+          "importancia": 48.03,
           "nivel": "frecuente",
-          "curriculum_order": 229
-        },
-        {
-          "id": "4_5.outubro.s3.centre",
-          "en": "Centre",
-          "gl": "Centro",
-          "es": "Centro",
-          "tprAction": {
-            "gl": "Sinalar o centro do corpo",
-            "es": "Señalar el centro del cuerpo"
-          },
-          "category": "noun",
-          "lamina": "pal_centre",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.32,
-          "nivel": "complementaria",
-          "curriculum_order": 230
-        },
-        {
-          "id": "3_4.outubro.s3.stretch",
-          "en": "Stretch",
-          "gl": "Estirar",
-          "es": "Estirar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Estirar todo o corpo cara ao teito",
-            "es": "Estirar todo el cuerpo hacia el techo"
-          },
-          "lamina": "pal_stretch",
-          "steam_pillar": "engineering",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 53.55,
-          "nivel": "complementaria",
-          "curriculum_order": 231
+          "curriculum_order": 128
         }
       ]
     },
@@ -465,9 +287,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 46.41,
+          "importancia": 44.79,
           "nivel": "prioritaria",
-          "curriculum_order": 232
+          "curriculum_order": 129
         },
         {
           "id": "2_3.abril.s4.chicken",
@@ -483,8 +305,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 17.01,
-          "curriculum_order": 233,
+          "importancia": 30.02,
+          "curriculum_order": 130,
           "lamina": "pal_cur_chicken"
         },
         {
@@ -501,8 +323,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 33.45,
-          "curriculum_order": 234,
+          "importancia": 31.35,
+          "curriculum_order": 131,
           "lamina": "pal_cur_mother"
         },
         {
@@ -521,79 +343,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 66.1,
           "nivel": "prioritaria",
-          "curriculum_order": 235
-        },
-        {
-          "id": "0_2.xaneiro.s2.chick",
-          "en": "Chick",
-          "gl": "Pitiño",
-          "es": "Pollito",
-          "tprAction": {
-            "gl": "Facer «pío pío» cos dedos",
-            "es": "Hacer «pío pío» con los dedos"
-          },
-          "category": "noun",
-          "lamina": "pal_chick",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 14.4,
-          "nivel": "frecuente",
-          "curriculum_order": 236
-        },
-        {
-          "id": "3_4.xaneiro.s3.plane",
-          "en": "Plane",
-          "gl": "Avión",
-          "es": "Avión",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir os brazos coma ás e voar amodo",
-            "es": "Abrir los brazos como alas y volar despacio"
-          },
-          "lamina": "pal_pal_plane",
-          "steam_pillar": "technology",
-          "curriculum_block": "core_noun",
-          "semantic_field": "tools_tech",
-          "importancia": 48.02,
-          "nivel": "complementaria",
-          "curriculum_order": 237
-        },
-        {
-          "id": "0_2.maio.s1.jug",
-          "en": "Jug",
-          "gl": "Xerra",
-          "es": "Jarra",
-          "tprAction": {
-            "gl": "Encher a xerra e baleirala",
-            "es": "Llenar la jarra y vaciarla"
-          },
-          "category": "noun",
-          "lamina": "pal_jug",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 35.29,
-          "nivel": "complementaria",
-          "curriculum_order": 238
-        },
-        {
-          "id": "3_4.novembro.s2.shiny",
-          "en": "Shiny",
-          "gl": "Relucente",
-          "es": "Reluciente",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Abrir e pechar as mans coma estreliñas que relocen",
-            "es": "Abrir y cerrar las manos como estrellitas que relucen"
-          },
-          "lamina": "pal_shiny",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 27.06,
-          "nivel": "complementaria",
-          "curriculum_order": 239
+          "curriculum_order": 132
         }
       ]
     }

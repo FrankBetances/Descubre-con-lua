@@ -91,11 +91,6 @@
       },
       {
         "orde": "cmd.outubro.6i.01",
-        "palabra": "3_4.xuno.s1.rough",
-        "motivo": "No curso, «rough» é o mar bravo; na orde, é unha folla rugosa."
-      },
-      {
-        "orde": "cmd.outubro.6i.01",
         "palabra": "3_4.decembro.s2.ring",
         "motivo": "No curso, «ring» é facer soar unha campá; na orde, «the brown ring» é un aro."
       },
@@ -103,11 +98,6 @@
         "orde": "cmd.outubro.6i.03",
         "palabra": "3_4.decembro.s2.ring",
         "motivo": "No curso, «ring» é facer soar unha campá; na orde, «jump over the ring» é un aro."
-      },
-      {
-        "orde": "cmd.novembro.6i.02",
-        "palabra": "3_4.xuno.s1.rough",
-        "motivo": "No curso, «rough» é o mar bravo; na orde, é a folla rugosa."
       },
       {
         "orde": "cmd.marzo.6i.01",
@@ -123,16 +113,6 @@
         "orde": "cmd.maio.6i.02",
         "palabra": "5_6.novembro.s2.group",
         "motivo": "No curso, «group» é agrupar de cinco en cinco; na orde, «the group» é o grupo da clase."
-      },
-      {
-        "orde": "cmd.xuno.6i.01",
-        "palabra": "4_5.novembro.s1.steps",
-        "motivo": "No curso, «steps» son as escaleiras; na orde, «five steps» son cinco pasos."
-      },
-      {
-        "orde": "conto_056_a_gran_charca_do_par",
-        "palabra": "3_4.febreiro.s1.bark",
-        "motivo": "«bark» é a casca da árbore no conto; no curso, ladrar"
       },
       {
         "orde": "conto_057_as_burbullas_que_que",
@@ -175,16 +155,6 @@
         "motivo": "«tap» é bater; no curso, a billa"
       },
       {
-        "orde": "conto_094_a_camelia_branca_dos",
-        "palabra": "4_5.novembro.s1.steps",
-        "motivo": "«silent steps» son pasos; no curso, as escaleiras"
-      },
-      {
-        "orde": "conto_095_o_mapa_do_tesouro_da",
-        "palabra": "4_5.novembro.s1.steps",
-        "motivo": "«three steps» son pasos; no curso, as escaleiras"
-      },
-      {
         "orde": "conto_100_a_canci_n_eterna_da_",
         "palabra": "3_4.setembro.s1.wave",
         "motivo": "«the eternal wave» é a onda; no curso, acenar"
@@ -215,6 +185,50 @@
           "es": "Quedarse quieto y bien firme sobre los dos pies"
         },
         "motivo": "o xesto do curso faise co bebé; aquí faino un grupo de 3 a 6 anos"
+      }
+    ],
+    "archivadas": [
+      {
+        "orde": "cmd.outubro.6i.01",
+        "palabra": "3_4.xuno.s1.rough",
+        "motivo": "No curso, «rough» é o mar bravo; na orde, é unha folla rugosa.",
+        "decision": "excluir",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+      },
+      {
+        "orde": "cmd.novembro.6i.02",
+        "palabra": "3_4.xuno.s1.rough",
+        "motivo": "No curso, «rough» é o mar bravo; na orde, é a folla rugosa.",
+        "decision": "excluir",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+      },
+      {
+        "orde": "cmd.xuno.6i.01",
+        "palabra": "4_5.novembro.s1.steps",
+        "motivo": "No curso, «steps» son as escaleiras; na orde, «five steps» son cinco pasos.",
+        "decision": "excluir",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+      },
+      {
+        "orde": "conto_056_a_gran_charca_do_par",
+        "palabra": "3_4.febreiro.s1.bark",
+        "motivo": "«bark» é a casca da árbore no conto; no curso, ladrar",
+        "decision": "excluir",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+      },
+      {
+        "orde": "conto_094_a_camelia_branca_dos",
+        "palabra": "4_5.novembro.s1.steps",
+        "motivo": "«silent steps» son pasos; no curso, as escaleiras",
+        "decision": "excluir",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+      },
+      {
+        "orde": "conto_095_o_mapa_do_tesouro_da",
+        "palabra": "4_5.novembro.s1.steps",
+        "motivo": "«three steps» son pasos; no curso, as escaleiras",
+        "decision": "excluir",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
       },
       {
         "palabra": "2_3.abril.s3.silent",
@@ -222,7 +236,26 @@
           "gl": "Quedar en silencio coa boca pechada e á vista",
           "es": "Quedarse en silencio con la boca cerrada y a la vista"
         },
-        "motivo": "o xesto do curso tapa a boca, e iso quita a lectura labial (decisión de L7 e L9); o curso queda á espera de Frank"
+        "motivo": "o xesto do curso tapa a boca, e iso quita a lectura labial (decisión de L7 e L9); o curso queda á espera de Frank",
+        "decision": "adaptar",
+        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+      },
+      {
+        "orde": "conto_088_o_solsticio_de_inver",
+        "palabra": "0_2.abril.s3.earth",
+        "motivo": "«like the Earth» é o planeta; no curso, a terra do chan",
+        "decision": "excluir",
+        "arquivada": "xa non sae do cruce; rescatada o 20/12/2026 (quitouse o 18/12 sen a palabra de Frank)"
+      },
+      {
+        "palabra": "0_2.febreiro.s4.stamp",
+        "xesto": {
+          "gl": "Pisar forte co pé no chan, un pé e despois o outro",
+          "es": "Pisar fuerte con el pie en el suelo, un pie y después el otro"
+        },
+        "motivo": "O xesto do curso de 0-2 faise co bebé; desde 2-3 o neno pisa forte el mesmo (escena 2_3.outubro.s4).",
+        "decision": "adaptar",
+        "arquivada": "xa non sae do cruce; rescatada o 20/12/2026 (quitouse o 18/12 sen a palabra de Frank)"
       }
     ]
   },
@@ -315,6 +348,28 @@
         "es": "Abrir los brazos con una sonrisa grande"
       }
     },
+    "3_4.abril.s3.tickle": {
+      "curso": "curso_0_2",
+      "mes": 9,
+      "en": "Tickle",
+      "gl": "Facer cóxegas",
+      "es": "Hacer cosquillas",
+      "xesto": {
+        "gl": "Camiñar cos dedos polo brazo facendo cóxegas",
+        "es": "Caminar con los dedos por el brazo haciendo cosquillas"
+      }
+    },
+    "3_4.xaneiro.s2.drip": {
+      "curso": "curso_0_2",
+      "mes": 9,
+      "en": "Drip",
+      "gl": "Pingar",
+      "es": "Gotear",
+      "xesto": {
+        "gl": "Tocar o chan cos dedos: pin, pin, pin",
+        "es": "Tocar el suelo con los dedos: plin, plin, plin"
+      }
+    },
     "3_4.novembro.s1.dry": {
       "curso": "curso_0_2",
       "mes": 9,
@@ -357,6 +412,17 @@
       "xesto": {
         "gl": "Abrir moito a boca e rugir suave: grrr",
         "es": "Abrir mucho la boca y rugir suave: grrr"
+      }
+    },
+    "3_4.outubro.s2.tummy": {
+      "curso": "curso_0_2",
+      "mes": 10,
+      "en": "Tummy",
+      "gl": "Barriga",
+      "es": "Barriga",
+      "xesto": {
+        "gl": "Tocar a barriga cun dedo e rir",
+        "es": "Tocarse la barriga con un dedo y reír"
       }
     },
     "3_4.decembro.s4.pop": {
@@ -612,6 +678,17 @@
         "es": "Meter los brazos en un abrigo imaginario"
       }
     },
+    "3_4.xaneiro.s1.hat": {
+      "curso": "curso_0_2",
+      "mes": 12,
+      "en": "Hat",
+      "gl": "Gorro",
+      "es": "Gorro",
+      "xesto": {
+        "gl": "Poñer un gorro imaxinario ata as orellas",
+        "es": "Ponerse un gorro imaginario hasta las orejas"
+      }
+    },
     "3_4.decembro.s2.light": {
       "curso": "curso_0_2",
       "mes": 12,
@@ -700,6 +777,17 @@
         "es": "Mover los brazos pegados al cuerpo muy rápido"
       }
     },
+    "3_4.febreiro.s1.bird": {
+      "curso": "curso_0_2",
+      "mes": 1,
+      "en": "Bird",
+      "gl": "Paxaro",
+      "es": "Pájaro",
+      "xesto": {
+        "gl": "Abrir e pechar os brazos amodo coma ás",
+        "es": "Abrir y cerrar los brazos despacio como alas"
+      }
+    },
     "3_4.abril.s2.flower": {
       "curso": "curso_0_2",
       "mes": 1,
@@ -720,6 +808,17 @@
       "xesto": {
         "gl": "Voar pola aula cos brazos abertos, amodo",
         "es": "Volar por el aula con los brazos abiertos, despacio"
+      }
+    },
+    "0_2.outubro.s2.knee": {
+      "curso": "curso_0_2",
+      "mes": 1,
+      "en": "Knee",
+      "gl": "Xeonllo",
+      "es": "Rodilla",
+      "xesto": {
+        "gl": "Tocar o xeonllo e dicir «pum»",
+        "es": "Tocar la rodilla y decir «pum»"
       }
     },
     "3_4.abril.s1.sun": {
@@ -797,6 +896,17 @@
       "xesto": {
         "gl": "Mover as mans moi amodo",
         "es": "Mover las manos muy despacio"
+      }
+    },
+    "0_2.setembro.s1.nursery": {
+      "curso": "curso_0_2",
+      "mes": 2,
+      "en": "Nursery",
+      "gl": "Escola infantil",
+      "es": "Escuela infantil",
+      "xesto": {
+        "gl": "Sinalar a porta da escola ao chegar",
+        "es": "Señalar la puerta de la escuela al llegar"
       }
     },
     "3_4.maio.s3.bread": {
@@ -975,6 +1085,17 @@
         "es": "Poner la mano en el corazón y sentir el latido"
       }
     },
+    "3_4.outubro.s3.back": {
+      "curso": "curso_0_2",
+      "mes": 6,
+      "en": "Back",
+      "gl": "Costas",
+      "es": "Espalda",
+      "xesto": {
+        "gl": "Tocar as costas coas dúas mans por detrás",
+        "es": "Tocarse la espalda con las dos manos por detrás"
+      }
+    },
     "3_4.xuno.s1.boat": {
       "curso": "curso_0_2",
       "mes": 6,
@@ -995,6 +1116,17 @@
       "xesto": {
         "gl": "Mover os brazos en ondas longas diante do corpo",
         "es": "Mover los brazos en ondas largas delante del cuerpo"
+      }
+    },
+    "3_4.setembro.s1.wave": {
+      "curso": "curso_0_2",
+      "mes": 6,
+      "en": "Wave",
+      "gl": "Acenar",
+      "es": "Saludar con la mano",
+      "xesto": {
+        "gl": "Mover a man dun lado a outro para saudar",
+        "es": "Mover la mano de un lado a otro para saludar"
       }
     },
     "3_4.xuno.s1.fish": {
@@ -1074,17 +1206,6 @@
         "es": "Dar la mano a la persona que está al lado"
       }
     },
-    "3_4.outubro.s3.bend": {
-      "curso": "curso_2_3",
-      "mes": 10,
-      "en": "Bend",
-      "gl": "Dobrar",
-      "es": "Flexionar",
-      "xesto": {
-        "gl": "Dobrar os xeonllos e baixar un pouco",
-        "es": "Flexionar las rodillas y bajar un poco"
-      }
-    },
     "3_4.xaneiro.s4.floor": {
       "curso": "curso_2_3",
       "mes": 10,
@@ -1105,17 +1226,6 @@
       "xesto": {
         "gl": "Saltar cos dous pés á vez",
         "es": "Saltar con los dos pies a la vez"
-      }
-    },
-    "3_4.outubro.s1.knees": {
-      "curso": "curso_2_3",
-      "mes": 10,
-      "en": "Knees",
-      "gl": "Xeonllos",
-      "es": "Rodillas",
-      "xesto": {
-        "gl": "Tocar os xeonllos",
-        "es": "Tocar las rodillas"
       }
     },
     "2_3.setembro.s3.mat": {
@@ -1140,17 +1250,6 @@
         "es": "Alzar las manos hacia el cielo"
       }
     },
-    "3_4.decembro.s3.wake-up": {
-      "curso": "curso_2_3",
-      "mes": 10,
-      "en": "Wake up",
-      "gl": "Espertar",
-      "es": "Despertar",
-      "xesto": {
-        "gl": "Abrir os ollos de golpe e sentar",
-        "es": "Abrir los ojos de golpe y sentarse"
-      }
-    },
     "2_3.outubro.s2.again": {
       "curso": "curso_2_3",
       "mes": 10,
@@ -1160,17 +1259,6 @@
       "xesto": {
         "gl": "Repetir o mesmo xesto",
         "es": "Repetir el mismo gesto"
-      }
-    },
-    "3_4.outubro.s3.arms": {
-      "curso": "curso_2_3",
-      "mes": 10,
-      "en": "Arms",
-      "gl": "Brazos",
-      "es": "Brazos",
-      "xesto": {
-        "gl": "Abrir os brazos en cruz",
-        "es": "Abrir los brazos en cruz"
       }
     },
     "2_3.outubro.s2.around": {
@@ -1184,28 +1272,6 @@
         "es": "Dar una vuelta entera"
       }
     },
-    "3_4.novembro.s3.dig": {
-      "curso": "curso_2_3",
-      "mes": 10,
-      "en": "Dig",
-      "gl": "Cavar",
-      "es": "Cavar",
-      "xesto": {
-        "gl": "Cavar no chan coas mans",
-        "es": "Cavar en el suelo con las manos"
-      }
-    },
-    "2_3.novembro.s2.blow-away": {
-      "curso": "curso_2_3",
-      "mes": 10,
-      "en": "Spin",
-      "gl": "Xirar",
-      "es": "Girar",
-      "xesto": {
-        "gl": "Sinala ou colle o que nomeas: xirar.",
-        "es": "Señala o coge lo que nombras: girar."
-      }
-    },
     "3_4.outubro.s3.stand-up": {
       "curso": "curso_2_3",
       "mes": 10,
@@ -1215,6 +1281,17 @@
       "xesto": {
         "gl": "Poñerse de pé amodo desde o chan",
         "es": "Ponerse de pie despacio desde el suelo"
+      }
+    },
+    "3_4.xaneiro.s3.go": {
+      "curso": "curso_2_3",
+      "mes": 10,
+      "en": "Go",
+      "gl": "Ir",
+      "es": "Ir",
+      "xesto": {
+        "gl": "Dar un paso adiante ao escoitar a palabra",
+        "es": "Dar un paso adelante al oír la palabra"
       }
     },
     "3_4.novembro.s3.run": {
@@ -1261,17 +1338,6 @@
         "es": "Bailar libremente en el sitio"
       }
     },
-    "3_4.setembro.s1.come": {
-      "curso": "curso_2_3",
-      "mes": 11,
-      "en": "Come",
-      "gl": "Vir",
-      "es": "Venir",
-      "xesto": {
-        "gl": "Chamar co brazo para que se acheguen",
-        "es": "Llamar con el brazo para que se acerquen"
-      }
-    },
     "2_3.novembro.s1.ground": {
       "curso": "curso_2_3",
       "mes": 11,
@@ -1292,17 +1358,6 @@
       "xesto": {
         "gl": "Sinala ou colle o que nomeas: pau.",
         "es": "Señala o coge lo que nombras: palo."
-      }
-    },
-    "3_4.novembro.s4.stir": {
-      "curso": "curso_2_3",
-      "mes": 11,
-      "en": "Stir",
-      "gl": "Remexer",
-      "es": "Remover",
-      "xesto": {
-        "gl": "Remexer o caldo cunha culler grande imaxinaria",
-        "es": "Remover el caldo con una cuchara grande imaginaria"
       }
     },
     "3_4.novembro.s1.blow": {
@@ -1338,17 +1393,6 @@
         "es": "Tirar de una cuerda imaginaria hacia uno mismo"
       }
     },
-    "3_4.xuno.s1.row": {
-      "curso": "curso_2_3",
-      "mes": 11,
-      "en": "Row",
-      "gl": "Remar",
-      "es": "Remar",
-      "xesto": {
-        "gl": "Remar sentados cun remo imaxinario",
-        "es": "Remar sentados con un remo imaginario"
-      }
-    },
     "3_4.xaneiro.s1.boots": {
       "curso": "curso_2_3",
       "mes": 11,
@@ -1369,28 +1413,6 @@
       "xesto": {
         "gl": "Dar un paso grande",
         "es": "Dar un paso grande"
-      }
-    },
-    "3_4.abril.s3.crawl": {
-      "curso": "curso_2_3",
-      "mes": 11,
-      "en": "Crawl",
-      "gl": "Gatear",
-      "es": "Gatear",
-      "xesto": {
-        "gl": "Gatear polo chan un anaco",
-        "es": "Gatear por el suelo un rato"
-      }
-    },
-    "3_4.setembro.s2.point": {
-      "curso": "curso_2_3",
-      "mes": 11,
-      "en": "Point",
-      "gl": "Sinalar",
-      "es": "Señalar",
-      "xesto": {
-        "gl": "Sinalar co dedo algo que está preto",
-        "es": "Señalar con el dedo algo que está cerca"
       }
     },
     "3_4.xaneiro.s2.puddle": {
@@ -1525,17 +1547,6 @@
         "es": "Andar a cuatro patas"
       }
     },
-    "3_4.marzo.s3.smooth": {
-      "curso": "curso_2_3",
-      "mes": 2,
-      "en": "Smooth",
-      "gl": "Liso, lisa",
-      "es": "Liso, lisa",
-      "xesto": {
-        "gl": "Pasar a man moi suave por unha mazá imaxinaria",
-        "es": "Pasar la mano muy suave por una manzana imaginaria"
-      }
-    },
     "3_4.febreiro.s3.snake": {
       "curso": "curso_2_3",
       "mes": 2,
@@ -1547,6 +1558,17 @@
         "es": "Mover un brazo en zigzag como una serpiente"
       }
     },
+    "3_4.decembro.s1.snow": {
+      "curso": "curso_2_3",
+      "mes": 2,
+      "en": "Snow",
+      "gl": "Neve",
+      "es": "Nieve",
+      "xesto": {
+        "gl": "Baixar os dedos amodo coma neve que cae",
+        "es": "Bajar los dedos despacio como nieve que cae"
+      }
+    },
     "3_4.febreiro.s2.horse": {
       "curso": "curso_2_3",
       "mes": 2,
@@ -1556,17 +1578,6 @@
       "xesto": {
         "gl": "Trotar no sitio suxeitando unhas rendas imaxinarias",
         "es": "Trotar en el sitio sujetando unas riendas imaginarias"
-      }
-    },
-    "2_3.novembro.s1.stroll": {
-      "curso": "curso_2_3",
-      "mes": 2,
-      "en": "March",
-      "gl": "Marchar",
-      "es": "Marchar",
-      "xesto": {
-        "gl": "Sinala ou colle o que nomeas: marchar.",
-        "es": "Señala o coge lo que nombras: marchar."
       }
     },
     "3_4.marzo.s2.circle": {
@@ -1613,39 +1624,6 @@
         "es": "Señala o coge lo que nombras: cuadrado."
       }
     },
-    "5_6.novembro.s2.pair": {
-      "curso": "curso_2_3",
-      "mes": 3,
-      "en": "Pair",
-      "gl": "Parella",
-      "es": "Pareja",
-      "xesto": {
-        "gl": "Xuntar dous dedos",
-        "es": "Juntar dos dedos"
-      }
-    },
-    "3_4.outubro.s3.reach": {
-      "curso": "curso_2_3",
-      "mes": 3,
-      "en": "Reach",
-      "gl": "Alcanzar",
-      "es": "Alcanzar",
-      "xesto": {
-        "gl": "Estirar o brazo para coller algo alto",
-        "es": "Estirar el brazo para coger algo alto"
-      }
-    },
-    "3_4.outubro.s4.tiptoe": {
-      "curso": "curso_2_3",
-      "mes": 3,
-      "en": "Tiptoe",
-      "gl": "Andar de puntas",
-      "es": "Andar de puntillas",
-      "xesto": {
-        "gl": "Camiñar de puntas moi calados",
-        "es": "Caminar de puntillas muy callados"
-      }
-    },
     "2_3.abril.s1.meadow": {
       "curso": "curso_2_3",
       "mes": 4,
@@ -1657,15 +1635,26 @@
         "es": "Señala o coge lo que nombras: hierba."
       }
     },
-    "3_4.maio.s3.pass": {
+    "2_3.abril.s1.lie": {
       "curso": "curso_2_3",
       "mes": 4,
-      "en": "Pass",
-      "gl": "Pasar",
-      "es": "Pasar",
+      "en": "Lie",
+      "gl": "Deitarse",
+      "es": "Tumbarse",
       "xesto": {
-        "gl": "Pasar un prato imaxinario a quen está ao lado",
-        "es": "Pasar un plato imaginario a quien está al lado"
+        "gl": "Deitarse no chan",
+        "es": "Tumbarse en el suelo"
+      }
+    },
+    "0_2.abril.s1.wake": {
+      "curso": "curso_2_3",
+      "mes": 4,
+      "en": "Wake",
+      "gl": "Espertar",
+      "es": "Despertar",
+      "xesto": {
+        "gl": "Espreguizarse co bebé",
+        "es": "Desperezarse con el bebé"
       }
     },
     "3_4.setembro.s1.listen": {
@@ -1712,17 +1701,6 @@
         "es": "Hablar muy bajo"
       }
     },
-    "3_4.outubro.s3.stretch": {
-      "curso": "curso_2_3",
-      "mes": 4,
-      "en": "Stretch",
-      "gl": "Estirar",
-      "es": "Estirar",
-      "xesto": {
-        "gl": "Estirar todo o corpo cara ao teito",
-        "es": "Estirar todo el cuerpo hacia el techo"
-      }
-    },
     "3_4.maio.s4.whisper": {
       "curso": "curso_2_3",
       "mes": 4,
@@ -1756,6 +1734,17 @@
         "es": "Frotar las palmas una contra otra"
       }
     },
+    "3_4.maio.s1.wash": {
+      "curso": "curso_2_3",
+      "mes": 5,
+      "en": "Wash",
+      "gl": "Lavar",
+      "es": "Lavar",
+      "xesto": {
+        "gl": "Lavar unha boneca imaxinaria con coidado",
+        "es": "Lavar una muñeca imaginaria con cuidado"
+      }
+    },
     "3_4.abril.s1.open": {
       "curso": "curso_2_3",
       "mes": 5,
@@ -1778,28 +1767,6 @@
         "es": "Mover los brazos como si nadáramos"
       }
     },
-    "3_4.maio.s2.float": {
-      "curso": "curso_2_3",
-      "mes": 6,
-      "en": "Float",
-      "gl": "Flotar",
-      "es": "Flotar",
-      "xesto": {
-        "gl": "Tombar de costas cos brazos abertos coma na auga",
-        "es": "Tumbarse boca arriba con los brazos abiertos como en el agua"
-      }
-    },
-    "3_4.setembro.s4.hungry": {
-      "curso": "curso_2_3",
-      "mes": 6,
-      "en": "Hungry",
-      "gl": "Con fame",
-      "es": "Con hambre",
-      "xesto": {
-        "gl": "Fregar a barriga en círculos",
-        "es": "Frotarse la barriga en círculos"
-      }
-    },
     "2_3.xuno.s1.river": {
       "curso": "curso_2_3",
       "mes": 6,
@@ -1809,28 +1776,6 @@
       "xesto": {
         "gl": "Man que ondula cara adiante",
         "es": "Mano que ondula hacia delante"
-      }
-    },
-    "3_4.decembro.s3.sleepy": {
-      "curso": "curso_2_3",
-      "mes": 6,
-      "en": "Sleepy",
-      "gl": "Con sono",
-      "es": "Con sueño",
-      "xesto": {
-        "gl": "Deixar caer a cabeza amodo cara a un lado",
-        "es": "Dejar caer la cabeza despacio hacia un lado"
-      }
-    },
-    "4_5.outubro.s1.command": {
-      "curso": "curso_2_3",
-      "mes": 6,
-      "en": "Command",
-      "gl": "Orde",
-      "es": "Orden",
-      "xesto": {
-        "gl": "Levantar un dedo antes da orde",
-        "es": "Levantar un dedo antes de la orden"
       }
     },
     "3_4.xuno.s3.shell": {
@@ -1899,15 +1844,15 @@
         "es": "Partir un objeto imaginario y dar la mitad"
       }
     },
-    "3_4.setembro.s3.calm": {
+    "3_4.outubro.s1.turn": {
       "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Calm",
-      "gl": "Tranquilo, tranquila",
-      "es": "Tranquilo, tranquila",
+      "mes": 9,
+      "en": "Turn",
+      "gl": "Xirar",
+      "es": "Girar",
       "xesto": {
-        "gl": "Respirar fondo e deixar caer os ombros",
-        "es": "Respirar hondo y dejar caer los hombros"
+        "gl": "Dar unha volta sobre un mesmo",
+        "es": "Dar una vuelta sobre uno mismo"
       }
     },
     "3_4.outubro.s3.elbow": {
@@ -1921,17 +1866,6 @@
         "es": "Tocarse un codo con la mano contraria"
       }
     },
-    "2_3.setembro.s1.hang-up": {
-      "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Hang up",
-      "gl": "Colgar",
-      "es": "Colgar",
-      "xesto": {
-        "gl": "Colgar o abrigo na percha",
-        "es": "Colgar el abrigo en la percha"
-      }
-    },
     "3_4.setembro.s2.look": {
       "curso": "curso_3_4",
       "mes": 10,
@@ -1941,17 +1875,6 @@
       "xesto": {
         "gl": "Facer anteollos cos dedos e mirar arredor",
         "es": "Hacer gafas con los dedos y mirar alrededor"
-      }
-    },
-    "0_2.xuno.s1.tide": {
-      "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Tide",
-      "gl": "Marea",
-      "es": "Marea",
-      "xesto": {
-        "gl": "Mover a man adiante e atrás",
-        "es": "Mover la mano adelante y atrás"
       }
     },
     "3_4.outubro.s2.touch": {
@@ -1965,26 +1888,15 @@
         "es": "Tocar suavemente algo que esté cerca"
       }
     },
-    "3_4.outubro.s4.turn-around": {
+    "3_4.outubro.s3.arm": {
       "curso": "curso_3_4",
       "mes": 10,
-      "en": "Turn around",
-      "gl": "Dá a volta",
-      "es": "Date la vuelta",
+      "en": "Arm",
+      "gl": "Brazo",
+      "es": "Brazo",
       "xesto": {
-        "gl": "Dar unha volta enteira e mirar ao grupo",
-        "es": "Dar una vuelta entera y mirar al grupo"
-      }
-    },
-    "4_5.xaneiro.s1.turn-left": {
-      "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Turn left",
-      "gl": "Xirar á esquerda",
-      "es": "Girar a la izquierda",
-      "xesto": {
-        "gl": "Xirar cara á esquerda",
-        "es": "Girar hacia la izquierda"
+        "gl": "Estirar o brazo",
+        "es": "Estirar el brazo"
       }
     },
     "3_4.setembro.s3.hold": {
@@ -1996,28 +1908,6 @@
       "xesto": {
         "gl": "Suxeitar unha pelota imaxinaria coas dúas mans sen deixala caer",
         "es": "Sostener una pelota imaginaria con las dos manos sin dejarla caer"
-      }
-    },
-    "0_2.xuno.s4.look-back": {
-      "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Look back",
-      "gl": "Mirar atrás",
-      "es": "Mirar atrás",
-      "xesto": {
-        "gl": "Mirar as fotos do curso",
-        "es": "Mirar las fotos del curso"
-      }
-    },
-    "3_4.novembro.s3.tiny": {
-      "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Tiny",
-      "gl": "Diminuto, diminuta",
-      "es": "Diminuto, diminuta",
-      "xesto": {
-        "gl": "Amosar algo diminuto entre dous dedos",
-        "es": "Mostrar algo diminuto entre dos dedos"
       }
     },
     "2_3.decembro.s1.jump-in": {
@@ -2053,37 +1943,15 @@
         "es": "Saltar la comba imaginaria"
       }
     },
-    "3_4.xaneiro.s1.tight": {
-      "curso": "curso_3_4",
-      "mes": 10,
-      "en": "Tight",
-      "gl": "Apertado, apertada",
-      "es": "Apretado, apretada",
-      "xesto": {
-        "gl": "Apertar os brazos contra o corpo",
-        "es": "Apretar los brazos contra el cuerpo"
-      }
-    },
-    "3_4.novembro.s1.branch": {
+    "3_4.novembro.s1.fall": {
       "curso": "curso_3_4",
       "mes": 11,
-      "en": "Branch",
-      "gl": "Póla",
-      "es": "Rama",
+      "en": "Fall",
+      "gl": "Caer",
+      "es": "Caer",
       "xesto": {
-        "gl": "Estender un brazo e mover os dedos coma follas",
-        "es": "Extender un brazo y mover los dedos como hojas"
-      }
-    },
-    "3_4.novembro.s4.pot": {
-      "curso": "curso_3_4",
-      "mes": 11,
-      "en": "Pot",
-      "gl": "Pota",
-      "es": "Olla",
-      "xesto": {
-        "gl": "Facer unha pota grande coas mans e mirar dentro",
-        "es": "Hacer una olla grande con las manos y mirar dentro"
+        "gl": "Mans que baixan",
+        "es": "Manos que bajan"
       }
     },
     "3_4.novembro.s1.slowly": {
@@ -2108,17 +1976,6 @@
         "es": "Mano debajo de la otra"
       }
     },
-    "4_5.novembro.s2.ancient": {
-      "curso": "curso_3_4",
-      "mes": 11,
-      "en": "Ancient",
-      "gl": "Moi vello",
-      "es": "Antiquísimo",
-      "xesto": {
-        "gl": "Mover a man amodo coma o tempo",
-        "es": "Mover la mano despacio como el tiempo"
-      }
-    },
     "2_3.setembro.s4.together": {
       "curso": "curso_3_4",
       "mes": 11,
@@ -2128,50 +1985,6 @@
       "xesto": {
         "gl": "Xuntar as mans de todos",
         "es": "Juntar las manos de todos"
-      }
-    },
-    "3_4.marzo.s4.whistle": {
-      "curso": "curso_3_4",
-      "mes": 11,
-      "en": "Whistle",
-      "gl": "Asubiar",
-      "es": "Silbar",
-      "xesto": {
-        "gl": "Poñer os beizos en forma de «o» e soprar suave",
-        "es": "Poner los labios en forma de «o» y soplar suave"
-      }
-    },
-    "3_4.novembro.s3.fox": {
-      "curso": "curso_3_4",
-      "mes": 11,
-      "en": "Fox",
-      "gl": "Raposo",
-      "es": "Zorro",
-      "xesto": {
-        "gl": "Poñer as mans sobre a cabeza coma orellas en punta",
-        "es": "Poner las manos sobre la cabeza como orejas en punta"
-      }
-    },
-    "3_4.novembro.s2.squirrel": {
-      "curso": "curso_3_4",
-      "mes": 11,
-      "en": "Squirrel",
-      "gl": "Esquío",
-      "es": "Ardilla",
-      "xesto": {
-        "gl": "Encoller as mans diante do peito e dar pequenos brincos",
-        "es": "Encoger las manos delante del pecho y dar saltitos"
-      }
-    },
-    "3_4.novembro.s4.corn": {
-      "curso": "curso_3_4",
-      "mes": 11,
-      "en": "Corn",
-      "gl": "Millo",
-      "es": "Maíz",
-      "xesto": {
-        "gl": "Debullar unha espiga de millo imaxinaria",
-        "es": "Desgranar una mazorca de maíz imaginaria"
       }
     },
     "3_4.decembro.s1.winter": {
@@ -2207,15 +2020,15 @@
         "es": "Hacer sonar una campana imaginaria: din, don"
       }
     },
-    "0_2.febreiro.s4.rhythm": {
+    "3_4.xaneiro.s4.turn-off": {
       "curso": "curso_3_4",
       "mes": 12,
-      "en": "Rhythm",
-      "gl": "Ritmo",
-      "es": "Ritmo",
+      "en": "Turn off",
+      "gl": "Apagar",
+      "es": "Apagar",
       "xesto": {
-        "gl": "Bater nas pernas ao ritmo",
-        "es": "Golpear en las piernas al ritmo"
+        "gl": "Premer o interruptor e pechar os ollos",
+        "es": "Pulsar el interruptor y cerrar los ojos"
       }
     },
     "4_5.decembro.s4.card": {
@@ -2229,17 +2042,6 @@
         "es": "Entregar una postal"
       }
     },
-    "3_4.xaneiro.s1.put-on": {
-      "curso": "curso_3_4",
-      "mes": 1,
-      "en": "Put on",
-      "gl": "Poñer",
-      "es": "Ponerse",
-      "xesto": {
-        "gl": "Poñer unha prenda imaxinaria pola cabeza",
-        "es": "Ponerse una prenda imaginaria por la cabeza"
-      }
-    },
     "3_4.abril.s1.cloudy": {
       "curso": "curso_3_4",
       "mes": 1,
@@ -2249,17 +2051,6 @@
       "xesto": {
         "gl": "Tapar o sol cunha man e poñer cara seria",
         "es": "Tapar el sol con una mano y poner cara seria"
-      }
-    },
-    "3_4.xaneiro.s4.busy": {
-      "curso": "curso_3_4",
-      "mes": 1,
-      "en": "Busy",
-      "gl": "Ocupado, ocupada",
-      "es": "Ocupado, ocupada",
-      "xesto": {
-        "gl": "Mover as mans moi rápido coma quen traballa moito",
-        "es": "Mover las manos muy rápido como quien trabaja mucho"
       }
     },
     "3_4.febreiro.s1.feed": {
@@ -2273,61 +2064,6 @@
         "es": "Extender la mano abierta con comida imaginaria"
       }
     },
-    "5_6.outubro.s2.chest": {
-      "curso": "curso_3_4",
-      "mes": 2,
-      "en": "Chest",
-      "gl": "Peito",
-      "es": "Pecho",
-      "xesto": {
-        "gl": "Pousar a man no peito",
-        "es": "Poner la mano en el pecho"
-      }
-    },
-    "3_4.abril.s4.free": {
-      "curso": "curso_3_4",
-      "mes": 2,
-      "en": "Free",
-      "gl": "Libre",
-      "es": "Libre",
-      "xesto": {
-        "gl": "Moverse libres pola aula cos brazos soltos",
-        "es": "Moverse libres por el aula con los brazos sueltos"
-      }
-    },
-    "3_4.febreiro.s4.leap": {
-      "curso": "curso_3_4",
-      "mes": 2,
-      "en": "Leap",
-      "gl": "Brincar",
-      "es": "Brincar",
-      "xesto": {
-        "gl": "Dar un brinco longo cara adiante",
-        "es": "Dar un brinco largo hacia delante"
-      }
-    },
-    "3_4.marzo.s1.paint": {
-      "curso": "curso_3_4",
-      "mes": 3,
-      "en": "Paint",
-      "gl": "Pintar",
-      "es": "Pintar",
-      "xesto": {
-        "gl": "Pintar unha parede imaxinaria con pinceladas grandes",
-        "es": "Pintar una pared imaginaria con pinceladas grandes"
-      }
-    },
-    "3_4.maio.s4.secret": {
-      "curso": "curso_3_4",
-      "mes": 3,
-      "en": "Secret",
-      "gl": "Secreto, secreta",
-      "es": "Secreto, secreta",
-      "xesto": {
-        "gl": "Levar o dedo aos beizos e chiscar un ollo",
-        "es": "Llevarse el dedo a los labios y guiñar un ojo"
-      }
-    },
     "3_4.decembro.s1.white": {
       "curso": "curso_3_4",
       "mes": 3,
@@ -2337,39 +2073,6 @@
       "xesto": {
         "gl": "Sinalar algo branco na aula",
         "es": "Señalar algo blanco en el aula"
-      }
-    },
-    "0_2.xaneiro.s1.curl-up": {
-      "curso": "curso_3_4",
-      "mes": 3,
-      "en": "Curl up",
-      "gl": "Enroscarse",
-      "es": "Hacerse un ovillo",
-      "xesto": {
-        "gl": "Facerse un novelo coma un gato",
-        "es": "Hacerse un ovillo como un gato"
-      }
-    },
-    "3_4.maio.s3.favourite": {
-      "curso": "curso_3_4",
-      "mes": 3,
-      "en": "Favourite",
-      "gl": "Favorito, favorita",
-      "es": "Favorito, favorita",
-      "xesto": {
-        "gl": "Abrazar un prato imaxinario e sorrir",
-        "es": "Abrazar un plato imaginario y sonreír"
-      }
-    },
-    "3_4.novembro.s3.wolf": {
-      "curso": "curso_3_4",
-      "mes": 3,
-      "en": "Wolf",
-      "gl": "Lobo",
-      "es": "Lobo",
-      "xesto": {
-        "gl": "Camiñar a catro patas amodo",
-        "es": "Caminar a cuatro patas despacio"
       }
     },
     "3_4.marzo.s1.rainbow": {
@@ -2383,39 +2086,6 @@
         "es": "Dibujar un arco grande en el aire con los dos brazos"
       }
     },
-    "2_3.xaneiro.s4.rope": {
-      "curso": "curso_3_4",
-      "mes": 4,
-      "en": "Rope",
-      "gl": "Corda",
-      "es": "Cuerda",
-      "xesto": {
-        "gl": "Tirar dunha corda imaxinaria",
-        "es": "Tirar de una cuerda imaginaria"
-      }
-    },
-    "0_2.abril.s1.sweet-smelling": {
-      "curso": "curso_3_4",
-      "mes": 4,
-      "en": "Sweet-smelling",
-      "gl": "Recendente",
-      "es": "Oloroso",
-      "xesto": {
-        "gl": "Cheirar e suspirar",
-        "es": "Oler y suspirar"
-      }
-    },
-    "3_4.xaneiro.s4.turn-on": {
-      "curso": "curso_3_4",
-      "mes": 4,
-      "en": "Turn on",
-      "gl": "Acender",
-      "es": "Encender",
-      "xesto": {
-        "gl": "Premer un interruptor imaxinario e abrir os ollos",
-        "es": "Pulsar un interruptor imaginario y abrir los ojos"
-      }
-    },
     "0_2.novembro.s2.garden": {
       "curso": "curso_3_4",
       "mes": 4,
@@ -2425,28 +2095,6 @@
       "xesto": {
         "gl": "Saír ao xardín da escola",
         "es": "Salir al jardín de la escuela"
-      }
-    },
-    "0_2.marzo.s2.honey": {
-      "curso": "curso_3_4",
-      "mes": 4,
-      "en": "Honey",
-      "gl": "Mel",
-      "es": "Miel",
-      "xesto": {
-        "gl": "Amosar o bote de mel e cheiralo",
-        "es": "Mostrar el bote de miel y olerlo"
-      }
-    },
-    "3_4.abril.s2.soil": {
-      "curso": "curso_3_4",
-      "mes": 4,
-      "en": "Soil",
-      "gl": "Terra",
-      "es": "Tierra",
-      "xesto": {
-        "gl": "Tocar o chan e refregar as mans coma con terra",
-        "es": "Tocar el suelo y frotar las manos como con tierra"
       }
     },
     "3_4.novembro.s3.wild": {
@@ -2471,61 +2119,6 @@
         "es": "Mover brazos y piernas como si trepáramos a un árbol"
       }
     },
-    "3_4.xuno.s1.dive": {
-      "curso": "curso_3_4",
-      "mes": 4,
-      "en": "Dive",
-      "gl": "Mergullarse",
-      "es": "Zambullirse",
-      "xesto": {
-        "gl": "Xuntar as mans en punta e baixar cara ao chan",
-        "es": "Juntar las manos en punta y bajar hacia el suelo"
-      }
-    },
-    "5_6.febreiro.s3.harmony": {
-      "curso": "curso_3_4",
-      "mes": 5,
-      "en": "Harmony",
-      "gl": "Harmonía",
-      "es": "Armonía",
-      "xesto": {
-        "gl": "Xuntar as mans suavemente",
-        "es": "Juntar las manos suavemente"
-      }
-    },
-    "0_2.outubro.s2.warm-hands": {
-      "curso": "curso_3_4",
-      "mes": 5,
-      "en": "Warm hands",
-      "gl": "Mans quentes",
-      "es": "Manos calientes",
-      "xesto": {
-        "gl": "Fregar as mans e pousalas na barriga",
-        "es": "Frotar las manos y posarlas en la barriga"
-      }
-    },
-    "0_2.abril.s3.pop-out": {
-      "curso": "curso_3_4",
-      "mes": 5,
-      "en": "Pop out",
-      "gl": "Asomar",
-      "es": "Asomar",
-      "xesto": {
-        "gl": "Sacar un dedo do puño",
-        "es": "Sacar un dedo del puño"
-      }
-    },
-    "3_4.maio.s4.giant": {
-      "curso": "curso_3_4",
-      "mes": 5,
-      "en": "Giant",
-      "gl": "Xigante",
-      "es": "Gigante",
-      "xesto": {
-        "gl": "Poñer voz grave e dar pasos pesados",
-        "es": "Poner voz grave y dar pasos pesados"
-      }
-    },
     "3_4.maio.s4.word": {
       "curso": "curso_3_4",
       "mes": 5,
@@ -2535,61 +2128,6 @@
       "xesto": {
         "gl": "Levar a man da boca cara adiante ao dicir unha palabra",
         "es": "Llevar la mano de la boca hacia delante al decir una palabra"
-      }
-    },
-    "2_3.abril.s1.roll-down": {
-      "curso": "curso_3_4",
-      "mes": 6,
-      "en": "Roll down",
-      "gl": "Rodar cara abaixo",
-      "es": "Rodar hacia abajo",
-      "xesto": {
-        "gl": "Rodar de lado",
-        "es": "Rodar de lado"
-      }
-    },
-    "2_3.abril.s3.silent": {
-      "curso": "curso_3_4",
-      "mes": 6,
-      "en": "Silent",
-      "gl": "En silencio",
-      "es": "En silencio",
-      "xesto": {
-        "gl": "Quedar en silencio coa boca pechada e á vista",
-        "es": "Quedarse en silencio con la boca cerrada y a la vista"
-      }
-    },
-    "5_6.abril.s2.take-only-photos": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Take only photos",
-      "gl": "Leva só fotos",
-      "es": "Llévate solo fotos",
-      "xesto": {
-        "gl": "Facer unha foto",
-        "es": "Hacer una foto"
-      }
-    },
-    "5_6.maio.s1.let-s-breathe-together": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Let's breathe together",
-      "gl": "Respiremos xuntos",
-      "es": "Respiremos juntos",
-      "xesto": {
-        "gl": "Inspirar xuntos",
-        "es": "Inspirar juntos"
-      }
-    },
-    "2_3.abril.s3.lie-still": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Lie still",
-      "gl": "Quedar quieto deitado",
-      "es": "Quedarse quieto tumbado",
-      "xesto": {
-        "gl": "Deitarse sen moverse",
-        "es": "Tumbarse sin moverse"
       }
     },
     "0_2.febreiro.s2.steady": {
@@ -2614,72 +2152,6 @@
         "es": "Estirarse todo lo posible con los brazos arriba"
       }
     },
-    "3_4.maio.s1.wash-your-hands": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Wash your hands",
-      "gl": "Lava as mans",
-      "es": "Lávate las manos",
-      "xesto": {
-        "gl": "Facer o xesto de lavar as mans ao escoitar a orde",
-        "es": "Hacer el gesto de lavarse las manos al oír la orden"
-      }
-    },
-    "5_6.decembro.s4.happy-holidays": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Happy holidays!",
-      "gl": "Boas festas!",
-      "es": "¡Felices fiestas!",
-      "xesto": {
-        "gl": "Acenar a todos",
-        "es": "Saludar a todos"
-      }
-    },
-    "4_5.setembro.s4.kind-words": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Kind words",
-      "gl": "Palabras amables",
-      "es": "Palabras amables",
-      "xesto": {
-        "gl": "Sorrir e falar suave",
-        "es": "Sonreír y hablar suave"
-      }
-    },
-    "3_4.maio.s2.wash-your-face": {
-      "curso": "curso_4_5",
-      "mes": 9,
-      "en": "Wash your face",
-      "gl": "Lava a cara",
-      "es": "Lávate la cara",
-      "xesto": {
-        "gl": "Lavar a cara con auga imaxinaria",
-        "es": "Lavarse la cara con agua imaginaria"
-      }
-    },
-    "4_5.xuno.s4.catch-the-frisbee": {
-      "curso": "curso_4_5",
-      "mes": 10,
-      "en": "Catch the frisbee!",
-      "gl": "Colle o disco!",
-      "es": "¡Coge el disco!",
-      "xesto": {
-        "gl": "Estender as mans",
-        "es": "Extender las manos"
-      }
-    },
-    "4_5.abril.s2.dive-catch-fly": {
-      "curso": "curso_4_5",
-      "mes": 10,
-      "en": "Dive, catch, fly!",
-      "gl": "Mergúllate, colle, voa!",
-      "es": "¡Zambúllete, coge, vuela!",
-      "xesto": {
-        "gl": "Baixar, coller e subir",
-        "es": "Bajar, coger y subir"
-      }
-    },
     "3_4.xaneiro.s2.drop": {
       "curso": "curso_4_5",
       "mes": 10,
@@ -2689,17 +2161,6 @@
       "xesto": {
         "gl": "Deixar caer unha pinga desde a punta do dedo",
         "es": "Dejar caer una gota desde la punta del dedo"
-      }
-    },
-    "5_6.xaneiro.s2.imagine-the-old-ships": {
-      "curso": "curso_4_5",
-      "mes": 10,
-      "en": "Imagine the old ships",
-      "gl": "Imaxina os barcos antigos",
-      "es": "Imagina los barcos antiguos",
-      "xesto": {
-        "gl": "Pechar os ollos",
-        "es": "Cerrar los ojos"
       }
     },
     "0_2.setembro.s4.lift": {
@@ -2713,28 +2174,6 @@
         "es": "Alzar los brazos por encima de la cabeza, como levantando algo"
       }
     },
-    "4_5.xaneiro.s3.next-stop-please": {
-      "curso": "curso_4_5",
-      "mes": 10,
-      "en": "Next stop, please",
-      "gl": "Na seguinte, por favor",
-      "es": "En la siguiente, por favor",
-      "xesto": {
-        "gl": "Premer o botón",
-        "es": "Pulsar el botón"
-      }
-    },
-    "0_2.maio.s4.reach-for": {
-      "curso": "curso_4_5",
-      "mes": 10,
-      "en": "Reach for",
-      "gl": "Tentar coller",
-      "es": "Intentar coger",
-      "xesto": {
-        "gl": "Estirar a man cara á burbulla",
-        "es": "Estirar la mano hacia la burbuja"
-      }
-    },
     "4_5.outubro.s3.stand": {
       "curso": "curso_4_5",
       "mes": 10,
@@ -2746,15 +2185,15 @@
         "es": "Quedarse de pie quieto"
       }
     },
-    "3_4.setembro.s3.thank-you": {
+    "2_3.outubro.s3.still": {
       "curso": "curso_4_5",
       "mes": 10,
-      "en": "Thank you",
-      "gl": "Grazas",
-      "es": "Gracias",
+      "en": "Still",
+      "gl": "Quieto",
+      "es": "Quieto",
       "xesto": {
-        "gl": "Pousar a man no peito e inclinar a cabeza",
-        "es": "Poner la mano en el pecho e inclinar la cabeza"
+        "gl": "Quedar quieto coma unha pedra",
+        "es": "Quedarse quieto como una piedra"
       }
     },
     "4_5.outubro.s4.time": {
@@ -2823,39 +2262,6 @@
         "es": "Esconder algo imaginario detrás de la espalda"
       }
     },
-    "2_3.setembro.s3.tray": {
-      "curso": "curso_4_5",
-      "mes": 11,
-      "en": "Tray",
-      "gl": "Bandexa",
-      "es": "Bandeja",
-      "xesto": {
-        "gl": "Levar a bandexa coas dúas mans",
-        "es": "Llevar la bandeja con las dos manos"
-      }
-    },
-    "2_3.outubro.s1.land-softly": {
-      "curso": "curso_4_5",
-      "mes": 11,
-      "en": "Land softly",
-      "gl": "Caer suave",
-      "es": "Caer suave",
-      "xesto": {
-        "gl": "Caer dobrando os xeonllos",
-        "es": "Caer doblando las rodillas"
-      }
-    },
-    "4_5.febreiro.s1.everyone-take-a-bow": {
-      "curso": "curso_4_5",
-      "mes": 12,
-      "en": "Everyone, take a bow!",
-      "gl": "Todos, reverencia!",
-      "es": "¡Todos, reverencia!",
-      "xesto": {
-        "gl": "Inclinarse xuntos",
-        "es": "Inclinarse juntos"
-      }
-    },
     "3_4.outubro.s1.freeze": {
       "curso": "curso_4_5",
       "mes": 12,
@@ -2865,39 +2271,6 @@
       "xesto": {
         "gl": "Parar en seco e quedar inmóbiles coma estatuas",
         "es": "Parar en seco y quedarse inmóviles como estatuas"
-      }
-    },
-    "5_6.setembro.s4.it-s-a-deal": {
-      "curso": "curso_4_5",
-      "mes": 12,
-      "en": "It's a deal!",
-      "gl": "Trato feito!",
-      "es": "¡Trato hecho!",
-      "xesto": {
-        "gl": "Darse a man",
-        "es": "Darse la mano"
-      }
-    },
-    "5_6.marzo.s3.look-a-spiral": {
-      "curso": "curso_4_5",
-      "mes": 12,
-      "en": "Look, a spiral!",
-      "gl": "Mira, unha espiral!",
-      "es": "¡Mira, una espiral!",
-      "xesto": {
-        "gl": "Debuxar a espiral",
-        "es": "Dibujar la espiral"
-      }
-    },
-    "4_5.maio.s2.ready-set-blow": {
-      "curso": "curso_4_5",
-      "mes": 12,
-      "en": "Ready, set, blow!",
-      "gl": "Preparados, listos, sopra!",
-      "es": "¡Preparados, listos, sopla!",
-      "xesto": {
-        "gl": "Soprar ao sinal",
-        "es": "Soplar a la señal"
       }
     },
     "3_4.setembro.s2.give": {
@@ -2911,92 +2284,15 @@
         "es": "Extender la mano abierta hacia otra persona"
       }
     },
-    "5_6.febreiro.s2.action": {
+    "3_4.maio.s4.kind": {
       "curso": "curso_4_5",
-      "mes": 1,
-      "en": "Action!",
-      "gl": "Acción!",
-      "es": "¡Acción!",
+      "mes": 12,
+      "en": "Kind",
+      "gl": "Amable",
+      "es": "Amable",
       "xesto": {
-        "gl": "Pechar a claqueta",
-        "es": "Cerrar la claqueta"
-      }
-    },
-    "5_6.setembro.s3.we-solved-it-together": {
-      "curso": "curso_4_5",
-      "mes": 1,
-      "en": "We solved it together!",
-      "gl": "Resolvémolo xuntos!",
-      "es": "¡Lo resolvimos juntos!",
-      "xesto": {
-        "gl": "Chocar as mans",
-        "es": "Chocar las manos"
-      }
-    },
-    "2_3.setembro.s2.here-you-go": {
-      "curso": "curso_4_5",
-      "mes": 1,
-      "en": "Here you go",
-      "gl": "Toma",
-      "es": "Toma",
-      "xesto": {
-        "gl": "Dar o xoguete a un amigo",
-        "es": "Dar el juguete a un amigo"
-      }
-    },
-    "5_6.setembro.s1.let-s-vote": {
-      "curso": "curso_4_5",
-      "mes": 1,
-      "en": "Let's vote!",
-      "gl": "Imos votar!",
-      "es": "¡Vamos a votar!",
-      "xesto": {
-        "gl": "Meter un papel na urna",
-        "es": "Meter un papel en la urna"
-      }
-    },
-    "3_4.abril.s4.ready-steady-go": {
-      "curso": "curso_4_5",
-      "mes": 1,
-      "en": "Ready, steady, go!",
-      "gl": "Preparados, listos, xa!",
-      "es": "¡Preparados, listos, ya!",
-      "xesto": {
-        "gl": "Agacharse, prepararse e saír ao dicir «go»",
-        "es": "Agacharse, prepararse y salir al decir «go»"
-      }
-    },
-    "5_6.febreiro.s1.cat-and-hat-rhyme": {
-      "curso": "curso_4_5",
-      "mes": 2,
-      "en": "Cat and hat rhyme!",
-      "gl": "Cat e hat riman!",
-      "es": "¡Cat y hat riman!",
-      "xesto": {
-        "gl": "Sinalar a cabeza e facer un gato",
-        "es": "Señalar la cabeza y hacer un gato"
-      }
-    },
-    "5_6.xuno.s4.see-you-in-primary": {
-      "curso": "curso_4_5",
-      "mes": 2,
-      "en": "See you in Primary!",
-      "gl": "Vémonos en Primaria!",
-      "es": "¡Nos vemos en Primaria!",
-      "xesto": {
-        "gl": "Acenar a todos",
-        "es": "Saludar a todos"
-      }
-    },
-    "0_2.xaneiro.s1.gentle-hands": {
-      "curso": "curso_4_5",
-      "mes": 2,
-      "en": "Gentle hands",
-      "gl": "Mans suaves",
-      "es": "Manos suaves",
-      "xesto": {
-        "gl": "Acariñar moi amodo",
-        "es": "Acariciar muy despacio"
+        "gl": "Ofrecer algo cun sorriso",
+        "es": "Ofrecer algo con una sonrisa"
       }
     },
     "4_5.febreiro.s4.voice": {
@@ -3021,28 +2317,6 @@
         "es": "Cruzar con la mano"
       }
     },
-    "5_6.febreiro.s2.clear-voice": {
-      "curso": "curso_4_5",
-      "mes": 4,
-      "en": "Clear voice",
-      "gl": "Voz clara",
-      "es": "Voz clara",
-      "xesto": {
-        "gl": "Falar alto e amodo",
-        "es": "Hablar alto y despacio"
-      }
-    },
-    "5_6.outubro.s2.boom-boom-boom-boom": {
-      "curso": "curso_4_5",
-      "mes": 4,
-      "en": "Boom-boom, boom-boom",
-      "gl": "Pum-pum, pum-pum",
-      "es": "Pum-pum, pum-pum",
-      "xesto": {
-        "gl": "Bater suave no peito",
-        "es": "Golpear suave en el pecho"
-      }
-    },
     "3_4.maio.s2.deep": {
       "curso": "curso_4_5",
       "mes": 4,
@@ -3052,17 +2326,6 @@
       "xesto": {
         "gl": "Baixar a man moi abaixo coma nunha auga fonda",
         "es": "Bajar la mano muy abajo como en un agua profunda"
-      }
-    },
-    "5_6.febreiro.s3.everybody-sing-the-chorus": {
-      "curso": "curso_4_5",
-      "mes": 4,
-      "en": "Everybody, sing the chorus!",
-      "gl": "Todos, cantade o retrouso!",
-      "es": "¡Todos, cantad el estribillo!",
-      "xesto": {
-        "gl": "Abrir os brazos",
-        "es": "Abrir los brazos"
       }
     },
     "3_4.outubro.s4.heavy": {
@@ -3076,17 +2339,6 @@
         "es": "Levantar una piedra imaginaria muy pesada"
       }
     },
-    "5_6.outubro.s4.rise-and-shine": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Rise and shine!",
-      "gl": "Arriba, que sae o sol!",
-      "es": "¡Arriba, que sale el sol!",
-      "xesto": {
-        "gl": "Estirarse cara arriba",
-        "es": "Estirarse hacia arriba"
-      }
-    },
     "3_4.novembro.s4.fill": {
       "curso": "curso_4_5",
       "mes": 5,
@@ -3096,28 +2348,6 @@
       "xesto": {
         "gl": "Encher un cesto imaxinario ata arriba",
         "es": "Llenar una cesta imaginaria hasta arriba"
-      }
-    },
-    "0_2.abril.s3.water-it": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Water it",
-      "gl": "Regala",
-      "es": "Regarla",
-      "xesto": {
-        "gl": "Botar auga co regador",
-        "es": "Echar agua con la regadera"
-      }
-    },
-    "5_6.decembro.s1.good-morning-sun": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Good morning, Sun!",
-      "gl": "Bos días, Sol!",
-      "es": "¡Buenos días, Sol!",
-      "xesto": {
-        "gl": "Abrir os brazos",
-        "es": "Abrir los brazos"
       }
     },
     "2_3.decembro.s2.storm": {
@@ -3131,28 +2361,6 @@
         "es": "Mover todo el cuerpo fuerte"
       }
     },
-    "5_6.marzo.s2.copy-my-movements": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Copy my movements",
-      "gl": "Copia os meus movementos",
-      "es": "Copia mis movimientos",
-      "xesto": {
-        "gl": "Moverse e agardar a copia",
-        "es": "Moverse y esperar la copia"
-      }
-    },
-    "5_6.abril.s4.look-dolphins": {
-      "curso": "curso_4_5",
-      "mes": 5,
-      "en": "Look, dolphins!",
-      "gl": "Mira, golfiños!",
-      "es": "¡Mira, delfines!",
-      "xesto": {
-        "gl": "Sinalar o mar",
-        "es": "Señalar el mar"
-      }
-    },
     "4_5.xuno.s1.work": {
       "curso": "curso_4_5",
       "mes": 6,
@@ -3162,94 +2370,6 @@
       "xesto": {
         "gl": "Martelar",
         "es": "Martillear"
-      }
-    },
-    "5_6.novembro.s4.chestnut-tree": {
-      "curso": "curso_4_5",
-      "mes": 6,
-      "en": "Chestnut tree",
-      "gl": "Castiñeiro",
-      "es": "Castaño",
-      "xesto": {
-        "gl": "Estirar os brazos coma pólas",
-        "es": "Estirar los brazos como ramas"
-      }
-    },
-    "5_6.outubro.s3.stand-like-a-tree": {
-      "curso": "curso_4_5",
-      "mes": 6,
-      "en": "Stand like a tree",
-      "gl": "Ponte coma unha árbore",
-      "es": "Ponte como un árbol",
-      "xesto": {
-        "gl": "Facer a postura da árbore",
-        "es": "Hacer la postura del árbol"
-      }
-    },
-    "5_6.setembro.s2.you-can-do-it": {
-      "curso": "curso_4_5",
-      "mes": 6,
-      "en": "You can do it!",
-      "gl": "Ti podes!",
-      "es": "¡Tú puedes!",
-      "xesto": {
-        "gl": "Levantar o polgar",
-        "es": "Levantar el pulgar"
-      }
-    },
-    "4_5.xuno.s3.stand-tall": {
-      "curso": "curso_4_5",
-      "mes": 6,
-      "en": "Stand tall",
-      "gl": "Estar erguido",
-      "es": "Estar erguido",
-      "xesto": {
-        "gl": "Estirarse dereito",
-        "es": "Estirarse recto"
-      }
-    },
-    "5_6.xaneiro.s4.and-then-what-happened": {
-      "curso": "curso_5_6",
-      "mes": 9,
-      "en": "And then what happened?",
-      "gl": "E que pasou despois?",
-      "es": "¿Y qué pasó después?",
-      "xesto": {
-        "gl": "Sinalar adiante",
-        "es": "Señalar adelante"
-      }
-    },
-    "4_5.novembro.s3.earthworm": {
-      "curso": "curso_5_6",
-      "mes": 9,
-      "en": "Earthworm",
-      "gl": "Miñoca",
-      "es": "Lombriz",
-      "xesto": {
-        "gl": "Estirar e encoller o corpo",
-        "es": "Estirar y encoger el cuerpo"
-      }
-    },
-    "5_6.marzo.s4.blue-and-yellow-make-green": {
-      "curso": "curso_5_6",
-      "mes": 9,
-      "en": "Blue and yellow make green",
-      "gl": "Azul e amarelo fan verde",
-      "es": "Azul y amarillo hacen verde",
-      "xesto": {
-        "gl": "Xuntar dúas mans",
-        "es": "Juntar dos manos"
-      }
-    },
-    "5_6.abril.s3.every-little-thing-helps": {
-      "curso": "curso_5_6",
-      "mes": 9,
-      "en": "Every little thing helps",
-      "gl": "Cada pouquiño axuda",
-      "es": "Cada poquito ayuda",
-      "xesto": {
-        "gl": "Xuntar os dedos",
-        "es": "Juntar los dedos"
       }
     },
     "3_4.outubro.s2.see": {
@@ -3263,149 +2383,6 @@
         "es": "Hacer prismáticos con las manos y mirar a lo lejos"
       }
     },
-    "3_4.outubro.s3.arms-up": {
-      "curso": "curso_5_6",
-      "mes": 10,
-      "en": "Arms up!",
-      "gl": "Brazos arriba!",
-      "es": "¡Brazos arriba!",
-      "xesto": {
-        "gl": "Subir os dous brazos de golpe",
-        "es": "Subir los dos brazos de golpe"
-      }
-    },
-    "3_4.febreiro.s3.slither": {
-      "curso": "curso_5_6",
-      "mes": 10,
-      "en": "Slither",
-      "gl": "Arrastrarse",
-      "es": "Reptar",
-      "xesto": {
-        "gl": "Arrastrarse polo chan coma unha serpe",
-        "es": "Arrastrarse por el suelo como una serpiente"
-      }
-    },
-    "5_6.decembro.s3.one-more-sleep": {
-      "curso": "curso_5_6",
-      "mes": 10,
-      "en": "One more sleep!",
-      "gl": "Só unha noite máis!",
-      "es": "¡Solo una noche más!",
-      "xesto": {
-        "gl": "Amosar un dedo",
-        "es": "Enseñar un dedo"
-      }
-    },
-    "5_6.maio.s4.thank-you-for-helping-me": {
-      "curso": "curso_5_6",
-      "mes": 10,
-      "en": "Thank you for helping me",
-      "gl": "Grazas por axudarme",
-      "es": "Gracias por ayudarme",
-      "xesto": {
-        "gl": "Xuntar as mans",
-        "es": "Juntar las manos"
-      }
-    },
-    "5_6.xaneiro.s3.i-m-five-and-a-half": {
-      "curso": "curso_5_6",
-      "mes": 11,
-      "en": "I'm five and a half!",
-      "gl": "Teño cinco anos e medio!",
-      "es": "¡Tengo cinco años y medio!",
-      "xesto": {
-        "gl": "Amosar cinco dedos e medio",
-        "es": "Enseñar cinco dedos y medio"
-      }
-    },
-    "5_6.xaneiro.s1.first-then-finally": {
-      "curso": "curso_5_6",
-      "mes": 11,
-      "en": "First, then, finally",
-      "gl": "Primeiro, despois, por último",
-      "es": "Primero, luego, por último",
-      "xesto": {
-        "gl": "Levantar un, dous e tres dedos",
-        "es": "Levantar uno, dos y tres dedos"
-      }
-    },
-    "5_6.xuno.s3.hip-hip-hooray": {
-      "curso": "curso_5_6",
-      "mes": 11,
-      "en": "Hip, hip, hooray!",
-      "gl": "Hip, hip, hurra!",
-      "es": "¡Hip, hip, hurra!",
-      "xesto": {
-        "gl": "Levantar os brazos tres veces",
-        "es": "Levantar los brazos tres veces"
-      }
-    },
-    "3_4.maio.s4.rhyme": {
-      "curso": "curso_5_6",
-      "mes": 11,
-      "en": "Rhyme",
-      "gl": "Rimar",
-      "es": "Rimar",
-      "xesto": {
-        "gl": "Bater palmas en dúas palabras que soan igual",
-        "es": "Dar palmas en dos palabras que suenan igual"
-      }
-    },
-    "4_5.maio.s4.otter": {
-      "curso": "curso_5_6",
-      "mes": 12,
-      "en": "Otter",
-      "gl": "Lontra",
-      "es": "Nutria",
-      "xesto": {
-        "gl": "Nadar de costas coas mans na barriga",
-        "es": "Nadar de espaldas con las manos en la barriga"
-      }
-    },
-    "5_6.febreiro.s1.recite": {
-      "curso": "curso_5_6",
-      "mes": 2,
-      "en": "Recite",
-      "gl": "Recitar",
-      "es": "Recitar",
-      "xesto": {
-        "gl": "Falar alto cunha man no peito",
-        "es": "Hablar alto con una mano en el pecho"
-      }
-    },
-    "0_2.xuno.s2.seahorse": {
-      "curso": "curso_5_6",
-      "mes": 2,
-      "en": "Seahorse",
-      "gl": "Cabaliño de mar",
-      "es": "Caballito de mar",
-      "xesto": {
-        "gl": "Facer un S co dedo",
-        "es": "Hacer una S con el dedo"
-      }
-    },
-    "4_5.abril.s4.turn-off-the-tap": {
-      "curso": "curso_5_6",
-      "mes": 2,
-      "en": "Turn off the tap!",
-      "gl": "Pecha a billa!",
-      "es": "¡Cierra el grifo!",
-      "xesto": {
-        "gl": "Xirar a billa",
-        "es": "Girar el grifo"
-      }
-    },
-    "3_4.setembro.s2.your-turn": {
-      "curso": "curso_5_6",
-      "mes": 2,
-      "en": "Your turn!",
-      "gl": "A túa vez!",
-      "es": "¡Te toca!",
-      "xesto": {
-        "gl": "Sinalar con amabilidade a quen lle toca",
-        "es": "Señalar con amabilidad a quien le toca"
-      }
-    },
     "5_6.marzo.s1.pattern": {
       "curso": "curso_5_6",
       "mes": 3,
@@ -3415,17 +2392,6 @@
       "xesto": {
         "gl": "Bater palma, pé, palma, pé",
         "es": "Dar palma, pie, palma, pie"
-      }
-    },
-    "4_5.xaneiro.s1.compass": {
-      "curso": "curso_5_6",
-      "mes": 3,
-      "en": "Compass",
-      "gl": "Compás",
-      "es": "Brújula",
-      "xesto": {
-        "gl": "Xirar sinalando o norte",
-        "es": "Girar señalando el norte"
       }
     },
     "0_2.outubro.s3.copy": {
@@ -3439,17 +2405,6 @@
         "es": "Repetir el gesto que hace otra persona"
       }
     },
-    "5_6.maio.s3.do-you-want-to-play-with-us": {
-      "curso": "curso_5_6",
-      "mes": 3,
-      "en": "Do you want to play with us?",
-      "gl": "Queres xogar connosco?",
-      "es": "¿Quieres jugar con nosotros?",
-      "xesto": {
-        "gl": "Abrir o círculo",
-        "es": "Abrir el círculo"
-      }
-    },
     "5_6.marzo.s3.five": {
       "curso": "curso_5_6",
       "mes": 3,
@@ -3460,17 +2415,6 @@
         "gl": "Mostrar cinco dedos",
         "es": "Enseñar cinco dedos"
       }
-    },
-    "3_4.xuno.s1.waves": {
-      "curso": "curso_5_6",
-      "mes": 4,
-      "en": "Waves",
-      "gl": "Ondas",
-      "es": "Olas",
-      "xesto": {
-        "gl": "Subir e baixar as mans coma ondas",
-        "es": "Subir y bajar las manos como olas"
-      }
     }
   },
   "ordes": {
@@ -3478,11 +2422,17 @@
       "3_4.decembro.s1.warm",
       "3_4.setembro.s3.soft"
     ],
+    "cmd.xaneiro.0_2.01": [
+      "3_4.xaneiro.s1.hat"
+    ],
     "cmd.febreiro.0_2.01": [
       "3_4.febreiro.s4.frog"
     ],
     "cmd.marzo.0_2.01": [
       "3_4.marzo.s2.roll"
+    ],
+    "cmd.abril.0_2.01": [
+      "3_4.maio.s1.tap"
     ],
     "cmd.abril.0_2.02": [
       "3_4.abril.s1.sun"
@@ -3499,6 +2449,7 @@
     ],
     "cmd.outubro.2_3.01": [
       "3_4.outubro.s1.head",
+      "0_2.outubro.s2.knee",
       "3_4.outubro.s1.toes"
     ],
     "cmd.outubro.2_3.02": [
@@ -3522,10 +2473,21 @@
       "3_4.decembro.s3.sleep"
     ],
     "cmd.decembro.2_3.03": [
-      "3_4.decembro.s3.wake-up"
+      "3_4.outubro.s1.up"
     ],
     "cmd.xaneiro.2_3.01": [
+      "2_3.setembro.s3.put",
+      "2_3.decembro.s3.on",
       "3_4.xaneiro.s1.coat"
+    ],
+    "cmd.xaneiro.2_3.02": [
+      "3_4.xaneiro.s2.stomp",
+      "3_4.xaneiro.s1.boots",
+      "3_4.xaneiro.s2.puddle"
+    ],
+    "cmd.febreiro.2_3.01": [
+      "3_4.febreiro.s4.fly",
+      "3_4.febreiro.s1.bird"
     ],
     "cmd.febreiro.2_3.02": [
       "3_4.outubro.s1.big",
@@ -3544,6 +2506,9 @@
       "3_4.outubro.s1.big",
       "3_4.abril.s2.flower"
     ],
+    "cmd.maio.2_3.01": [
+      "3_4.outubro.s4.face"
+    ],
     "cmd.maio.2_3.02": [
       "0_2.outubro.s2.belly"
     ],
@@ -3551,22 +2516,41 @@
       "3_4.novembro.s1.dry",
       "3_4.outubro.s1.toes"
     ],
+    "cmd.xuno.2_3.01": [
+      "3_4.setembro.s1.wave"
+    ],
+    "cmd.xuno.2_3.02": [
+      "3_4.setembro.s1.wave"
+    ],
+    "cmd.xuno.2_3.03": [
+      "3_4.setembro.s2.little",
+      "3_4.xuno.s1.fish",
+      "3_4.xuno.s1.sea"
+    ],
     "cmd.setembro.4i.01": [
-      "3_4.outubro.s3.stand-up"
+      "3_4.outubro.s3.stand-up",
+      "3_4.outubro.s1.clap",
+      "3_4.outubro.s1.hands"
     ],
     "cmd.setembro.4i.02": [
       "3_4.outubro.s1.walk",
       "3_4.marzo.s2.circle"
+    ],
+    "cmd.setembro.4i.03": [
+      "0_2.outubro.s2.knee"
     ],
     "cmd.outubro.4i.01": [
       "3_4.novembro.s1.blow",
       "3_4.novembro.s1.wind"
     ],
     "cmd.outubro.4i.02": [
+      "2_3.outubro.s2.around",
+      "3_4.outubro.s1.down",
       "3_4.novembro.s1.leaf"
     ],
     "cmd.outubro.4i.03": [
-      "2_3.setembro.s3.put"
+      "2_3.setembro.s3.put",
+      "3_4.novembro.s2.basket"
     ],
     "cmd.novembro.4i.01": [
       "3_4.novembro.s2.chestnut",
@@ -3586,21 +2570,24 @@
       "3_4.outubro.s3.fast"
     ],
     "cmd.decembro.4i.01": [
+      "2_3.setembro.s3.put",
+      "2_3.decembro.s3.on",
       "3_4.xaneiro.s1.boots"
     ],
     "cmd.decembro.4i.02": [
-      "3_4.xaneiro.s2.stomp"
+      "3_4.xaneiro.s2.stomp",
+      "3_4.decembro.s1.snow"
     ],
     "cmd.decembro.4i.03": [
-      "3_4.outubro.s4.tiptoe",
       "2_3.abril.s3.quietly",
       "3_4.novembro.s1.blow",
       "3_4.decembro.s2.light"
     ],
     "cmd.xaneiro.4i.01": [
       "3_4.maio.s1.tap",
-      "3_4.outubro.s1.knees",
+      "0_2.outubro.s2.knee",
       "3_4.abril.s1.rain",
+      "3_4.novembro.s1.fall",
       "3_4.outubro.s3.fast"
     ],
     "cmd.xaneiro.4i.02": [
@@ -3618,30 +2605,34 @@
       "3_4.setembro.s1.loud"
     ],
     "cmd.febreiro.4i.02": [
-      "3_4.setembro.s1.quiet"
+      "3_4.setembro.s1.quiet",
+      "3_4.outubro.s1.hands",
+      "2_3.decembro.s3.on",
+      "3_4.outubro.s2.tummy"
     ],
     "cmd.febreiro.4i.03": [
-      "3_4.xaneiro.s1.put-on",
+      "2_3.setembro.s3.put",
+      "2_3.decembro.s3.on",
       "2_3.febreiro.s1.animal",
       "3_4.febreiro.s4.mask",
       "3_4.febreiro.s3.roar"
     ],
     "cmd.marzo.4i.01": [
+      "3_4.outubro.s1.up",
       "3_4.outubro.s1.small",
-      "3_4.novembro.s3.tiny",
       "3_4.abril.s2.seed"
     ],
     "cmd.marzo.4i.02": [
       "3_4.abril.s2.grow"
     ],
     "cmd.marzo.4i.03": [
-      "3_4.novembro.s3.dig",
       "3_4.outubro.s1.hands"
     ],
     "cmd.abril.4i.01": [
       "3_4.febreiro.s2.horse"
     ],
     "cmd.abril.4i.02": [
+      "3_4.outubro.s1.walk",
       "3_4.outubro.s1.big",
       "3_4.febreiro.s2.cow"
     ],
@@ -3650,9 +2641,7 @@
     ],
     "cmd.maio.4i.01": [
       "3_4.outubro.s1.clap",
-      "0_2.febreiro.s4.rhythm",
-      "2_3.decembro.s3.on",
-      "5_6.outubro.s2.chest"
+      "2_3.decembro.s3.on"
     ],
     "cmd.maio.4i.02": [
       "3_4.outubro.s1.hands",
@@ -3663,8 +2652,9 @@
       "3_4.outubro.s1.clap"
     ],
     "cmd.xuno.4i.01": [
-      "3_4.xuno.s1.row",
-      "3_4.xuno.s1.boat"
+      "3_4.xuno.s1.boat",
+      "3_4.outubro.s1.big",
+      "3_4.setembro.s1.wave"
     ],
     "cmd.xuno.4i.02": [
       "3_4.xuno.s1.swim",
@@ -3678,8 +2668,8 @@
     ],
     "cmd.setembro.5i.01": [
       "3_4.outubro.s1.walk",
-      "3_4.decembro.s3.sleepy",
-      "3_4.febreiro.s3.bear"
+      "3_4.febreiro.s3.bear",
+      "2_3.setembro.s1.bag"
     ],
     "cmd.setembro.5i.02": [
       "3_4.decembro.s2.bell",
@@ -3694,32 +2684,33 @@
     ],
     "cmd.outubro.5i.01": [
       "2_3.decembro.s1.jump-in",
-      "3_4.novembro.s2.squirrel",
       "3_4.novembro.s2.chestnut"
     ],
     "cmd.outubro.5i.02": [
-      "3_4.novembro.s3.wild",
-      "3_4.setembro.s1.come"
+      "3_4.novembro.s3.wild"
     ],
     "cmd.outubro.5i.03": [
-      "3_4.novembro.s2.climb"
+      "3_4.novembro.s2.climb",
+      "3_4.novembro.s1.tree"
     ],
     "cmd.novembro.5i.01": [
-      "2_3.abril.s1.roll-down",
+      "3_4.marzo.s2.roll",
+      "3_4.outubro.s1.down",
       "3_4.novembro.s2.chestnut"
     ],
     "cmd.novembro.5i.02": [
-      "3_4.decembro.s3.wake-up",
-      "0_2.xaneiro.s1.curl-up",
+      "0_2.abril.s1.wake",
+      "3_4.outubro.s1.up",
       "3_4.outubro.s1.small"
     ],
     "cmd.novembro.5i.03": [
-      "0_2.abril.s3.pop-out",
-      "3_4.outubro.s4.dance"
+      "3_4.decembro.s4.pop",
+      "3_4.outubro.s4.dance",
+      "2_3.outubro.s2.around",
+      "0_2.novembro.s3.fire"
     ],
     "cmd.decembro.5i.01": [
       "3_4.outubro.s4.dance",
-      "3_4.abril.s4.free",
       "3_4.marzo.s4.drum",
       "3_4.setembro.s4.sing"
     ],
@@ -3727,12 +2718,11 @@
       "3_4.decembro.s1.cold",
       "3_4.decembro.s1.winter",
       "3_4.decembro.s3.night",
-      "0_2.xaneiro.s1.curl-up",
+      "3_4.outubro.s1.up",
       "3_4.outubro.s4.move"
     ],
     "cmd.decembro.5i.03": [
       "3_4.outubro.s3.stand-up",
-      "3_4.outubro.s3.stretch",
       "3_4.outubro.s4.tall"
     ],
     "cmd.xaneiro.5i.01": [
@@ -3743,11 +2733,12 @@
     ],
     "cmd.xaneiro.5i.02": [
       "3_4.novembro.s3.run",
-      "3_4.novembro.s2.hide"
+      "3_4.novembro.s2.hide",
+      "3_4.novembro.s1.under",
+      "3_4.xaneiro.s2.umbrella"
     ],
     "cmd.xaneiro.5i.03": [
       "3_4.abril.s1.sun",
-      "3_4.setembro.s1.come",
       "3_4.marzo.s4.shake",
       "3_4.maio.s1.water"
     ],
@@ -3756,68 +2747,58 @@
       "3_4.febreiro.s2.horse"
     ],
     "cmd.febreiro.5i.02": [
-      "3_4.novembro.s3.wolf",
       "3_4.outubro.s1.freeze"
     ],
     "cmd.febreiro.5i.03": [
       "2_3.abril.s3.quietly",
-      "3_4.novembro.s3.fox",
       "4_5.novembro.s2.wood"
     ],
     "cmd.marzo.5i.01": [
       "3_4.febreiro.s4.fly",
-      "3_4.xaneiro.s4.busy",
       "3_4.abril.s3.bee"
     ],
     "cmd.marzo.5i.02": [
       "3_4.novembro.s2.find",
       "3_4.marzo.s1.red",
       "3_4.abril.s2.flower",
-      "2_3.outubro.s1.land-softly"
+      "3_4.setembro.s3.soft"
     ],
     "cmd.marzo.5i.03": [
       "3_4.decembro.s3.sleep",
       "3_4.abril.s2.flower",
       "3_4.abril.s1.sun",
-      "3_4.decembro.s3.wake-up"
+      "0_2.abril.s1.wake",
+      "3_4.outubro.s1.up"
     ],
     "cmd.abril.5i.01": [
       "3_4.outubro.s1.walk",
-      "3_4.setembro.s3.calm",
       "3_4.febreiro.s2.sheep",
       "4_5.novembro.s1.field"
     ],
     "cmd.abril.5i.02": [
-      "3_4.setembro.s4.hungry",
-      "3_4.novembro.s3.wolf",
-      "3_4.decembro.s3.wake-up",
+      "0_2.abril.s1.wake",
+      "3_4.outubro.s1.up",
       "3_4.outubro.s1.freeze"
     ],
     "cmd.abril.5i.03": [
-      "3_4.novembro.s3.wolf",
       "3_4.decembro.s3.sleep",
       "2_3.outubro.s2.again",
-      "3_4.outubro.s4.tiptoe",
       "2_3.setembro.s3.away"
     ],
     "cmd.maio.5i.01": [
       "3_4.setembro.s4.pull",
-      "2_3.xaneiro.s4.rope",
       "2_3.setembro.s4.together"
     ],
     "cmd.maio.5i.02": [
       "3_4.setembro.s1.friend",
-      "3_4.setembro.s1.come",
       "3_4.setembro.s2.help"
     ],
     "cmd.maio.5i.03": [
       "3_4.maio.s4.whisper",
-      "3_4.maio.s4.secret",
       "3_4.maio.s4.word",
       "3_4.setembro.s1.friend"
     ],
     "cmd.xuno.5i.01": [
-      "3_4.setembro.s3.calm",
       "3_4.xuno.s1.sea",
       "3_4.outubro.s4.move",
       "3_4.novembro.s1.slowly"
@@ -3832,15 +2813,17 @@
       "3_4.decembro.s3.sleep",
       "2_3.setembro.s3.put",
       "3_4.outubro.s1.down",
-      "2_3.abril.s3.lie-still"
+      "2_3.abril.s1.lie",
+      "2_3.outubro.s3.still"
     ],
     "cmd.setembro.6i.01": [
       "3_4.outubro.s1.walk",
-      "2_3.setembro.s1.hang-up",
+      "3_4.outubro.s1.up",
       "3_4.xaneiro.s1.coat"
     ],
     "cmd.setembro.6i.02": [
-      "3_4.outubro.s4.turn-around",
+      "3_4.outubro.s1.turn",
+      "2_3.outubro.s2.around",
       "3_4.setembro.s2.give"
     ],
     "cmd.setembro.6i.03": [
@@ -3859,7 +2842,6 @@
       "3_4.outubro.s1.walk",
       "3_4.novembro.s1.slowly",
       "3_4.setembro.s2.give",
-      "3_4.marzo.s3.smooth",
       "3_4.novembro.s1.leaf",
       "3_4.setembro.s1.friend"
     ],
@@ -3874,12 +2856,11 @@
       "3_4.novembro.s2.chestnut"
     ],
     "cmd.novembro.6i.02": [
-      "2_3.setembro.s3.put",
-      "3_4.marzo.s3.smooth"
+      "2_3.setembro.s3.put"
     ],
     "cmd.novembro.6i.03": [
+      "3_4.outubro.s1.turn",
       "3_4.setembro.s2.give",
-      "4_5.outubro.s1.command",
       "3_4.setembro.s1.friend"
     ],
     "cmd.decembro.6i.01": [
@@ -3890,15 +2871,13 @@
       "3_4.outubro.s1.hands"
     ],
     "cmd.decembro.6i.02": [
-      "4_5.xaneiro.s1.turn-left",
-      "2_3.novembro.s3.step",
-      "2_3.xaneiro.s4.rope"
+      "3_4.outubro.s1.turn",
+      "2_3.novembro.s3.step"
     ],
     "cmd.decembro.6i.03": [
-      "2_3.setembro.s2.here-you-go",
+      "3_4.xaneiro.s3.go",
       "3_4.setembro.s2.give",
-      "3_4.decembro.s2.light",
-      "5_6.novembro.s2.pair"
+      "3_4.decembro.s2.light"
     ],
     "cmd.xaneiro.6i.01": [
       "2_3.novembro.s3.step",
@@ -3907,9 +2886,8 @@
       "2_3.xuno.s1.river"
     ],
     "cmd.xaneiro.6i.02": [
-      "3_4.abril.s4.ready-steady-go",
-      "3_4.maio.s3.pass",
-      "2_3.setembro.s3.tray",
+      "0_2.febreiro.s2.steady",
+      "3_4.xaneiro.s3.go",
       "3_4.setembro.s1.friend"
     ],
     "cmd.xaneiro.6i.03": [
@@ -3921,8 +2899,12 @@
     ],
     "cmd.febreiro.6i.01": [
       "2_3.setembro.s3.put",
-      "3_4.outubro.s3.arms-up",
+      "3_4.outubro.s3.arm",
+      "3_4.outubro.s1.up",
       "0_2.outubro.s4.foot"
+    ],
+    "cmd.febreiro.6i.02": [
+      "3_4.outubro.s1.turn"
     ],
     "cmd.febreiro.6i.03": [
       "3_4.setembro.s2.look",
@@ -3931,37 +2913,32 @@
     ],
     "cmd.marzo.6i.01": [
       "3_4.novembro.s4.fill",
-      "3_4.novembro.s4.pot",
       "3_4.abril.s2.seed",
-      "0_2.abril.s3.water-it"
+      "3_4.maio.s1.water"
     ],
     "cmd.marzo.6i.02": [
-      "2_3.setembro.s2.here-you-go",
-      "3_4.maio.s3.pass",
-      "3_4.abril.s2.soil",
+      "3_4.xaneiro.s3.go",
       "3_4.setembro.s1.friend"
     ],
     "cmd.marzo.6i.03": [
       "3_4.abril.s2.seed",
       "3_4.outubro.s1.big",
       "2_3.setembro.s3.put",
-      "3_4.novembro.s1.brown",
-      "3_4.novembro.s4.pot"
+      "3_4.novembro.s1.brown"
     ],
     "cmd.abril.6i.01": [
-      "3_4.novembro.s3.fox",
       "3_4.novembro.s2.hide",
-      "3_4.setembro.s2.point",
       "3_4.outubro.s3.elbow"
     ],
     "cmd.abril.6i.02": [
-      "3_4.febreiro.s3.slither",
+      "3_4.novembro.s1.under",
+      "3_4.abril.s4.stone",
       "3_4.febreiro.s3.snake"
     ],
     "cmd.abril.6i.03": [
       "3_4.novembro.s2.climb",
-      "5_6.novembro.s4.chestnut-tree",
-      "3_4.abril.s3.crawl",
+      "3_4.novembro.s2.chestnut",
+      "3_4.novembro.s1.tree",
       "3_4.febreiro.s3.green",
       "2_3.setembro.s3.mat"
     ],
@@ -3975,8 +2952,6 @@
       "5_6.marzo.s1.pattern"
     ],
     "cmd.maio.6i.03": [
-      "3_4.maio.s3.pass",
-      "0_2.febreiro.s4.rhythm",
       "2_3.xuno.s3.driftwood",
       "2_3.outubro.s2.around",
       "3_4.marzo.s2.circle"
@@ -3984,28 +2959,36 @@
     "cmd.xuno.6i.01": [
       "3_4.outubro.s1.walk",
       "5_6.marzo.s3.five",
+      "2_3.novembro.s3.step",
       "3_4.decembro.s1.white",
       "3_4.xuno.s3.shell"
     ],
     "cmd.xuno.6i.02": [
       "3_4.xuno.s3.shell",
-      "3_4.marzo.s3.smooth",
       "2_3.setembro.s3.put",
       "3_4.xuno.s1.blue",
       "3_4.novembro.s2.basket"
     ],
     "cmd.xuno.6i.03": [
-      "2_3.setembro.s2.here-you-go",
-      "3_4.setembro.s3.thank-you",
-      "3_4.setembro.s2.your-turn"
+      "3_4.xaneiro.s3.go",
+      "3_4.outubro.s1.turn"
     ]
   },
   "contos": {
+    "conto_003_onde_est_n_as_c_xega": [
+      "3_4.abril.s3.tickle"
+    ],
     "conto_007_o_gorro_de_la_quenti": [
       "3_4.decembro.s1.warm"
     ],
     "conto_008_a_l_mpada_que_alumea": [
       "3_4.outubro.s1.eyes"
+    ],
+    "conto_013_s1": [
+      "3_4.decembro.s1.cold"
+    ],
+    "conto_014_s2": [
+      "3_4.setembro.s3.hug"
     ],
     "conto_009_as_pegadas_do_can_no": [
       "3_4.setembro.s3.soft"
@@ -4020,7 +3003,21 @@
     "conto_013_a_cesta_de_froitas_d": [
       "3_4.marzo.s1.red"
     ],
+    "conto_027_s3": [
+      "3_4.marzo.s2.roll"
+    ],
     "conto_016_a_pinga_de_auga_que_": [
+      "3_4.xaneiro.s2.drip",
+      "3_4.maio.s1.tap"
+    ],
+    "conto_029_s1": [
+      "3_4.setembro.s1.hello",
+      "3_4.abril.s2.flower"
+    ],
+    "conto_030_s2": [
+      "3_4.xaneiro.s2.drip"
+    ],
+    "conto_032_s4": [
       "3_4.maio.s1.tap"
     ],
     "conto_017_burbullas_de_xab_n_n": [
@@ -4030,8 +3027,28 @@
     "conto_018_a_sementeira_na_hort": [
       "3_4.abril.s2.seed"
     ],
+    "conto_033_s1": [
+      "3_4.maio.s1.splash"
+    ],
+    "conto_036_s4": [
+      "3_4.decembro.s4.pop"
+    ],
+    "conto_020_o_gran_sol_que_despi": [
+      "3_4.outubro.s1.clap",
+      "3_4.outubro.s1.hands",
+      "3_4.abril.s2.grow"
+    ],
+    "conto_039_s3": [
+      "3_4.xaneiro.s1.hat"
+    ],
+    "conto_040_s4": [
+      "0_2.setembro.s1.nursery"
+    ],
     "conto_021_o_encontro_na_porta_": [
       "3_4.setembro.s1.hello",
+      "3_4.outubro.s1.hands"
+    ],
+    "conto_022_a_ronda_dos_amigos_n": [
       "3_4.outubro.s1.hands"
     ],
     "conto_023_os_p_s_que_saben_sal": [
@@ -4058,7 +3075,6 @@
       "3_4.xaneiro.s1.boots"
     ],
     "conto_028_a_sopa_quenti_a_que_": [
-      "3_4.novembro.s4.stir",
       "3_4.decembro.s1.warm",
       "3_4.outubro.s2.smell"
     ],
@@ -4070,6 +3086,7 @@
       "3_4.marzo.s4.shake"
     ],
     "conto_033_o_manzano_que_deu_ma": [
+      "3_4.outubro.s1.up",
       "3_4.marzo.s4.high"
     ],
     "conto_034_a_bolboreta_azul_que": [
@@ -4077,7 +3094,6 @@
       "3_4.abril.s2.flower"
     ],
     "conto_035_o_paraugas_amarelo_q": [
-      "3_4.setembro.s1.come",
       "2_3.decembro.s4.room"
     ],
     "conto_036_a_ra_que_quer_a_salt": [
@@ -4090,6 +3106,7 @@
       "3_4.novembro.s1.wind"
     ],
     "conto_038_a_herba_verde_que_ol": [
+      "2_3.novembro.s3.step",
       "2_3.decembro.s3.on",
       "3_4.febreiro.s3.green",
       "2_3.abril.s1.meadow"
@@ -4100,6 +3117,8 @@
       "3_4.xuno.s1.sea"
     ],
     "conto_040_a_festa_da_auga_e_o_": [
+      "3_4.maio.s1.wash",
+      "3_4.outubro.s1.hands",
       "3_4.maio.s1.clean",
       "3_4.maio.s1.water"
     ],
@@ -4108,20 +3127,19 @@
       "3_4.setembro.s1.friend"
     ],
     "conto_042_o_segredo_da_caixa_d": [
+      "3_4.setembro.s1.listen",
       "3_4.marzo.s4.shake",
       "3_4.setembro.s2.box"
     ],
+    "conto_043_o_neno_que_sab_a_cam": [
+      "3_4.xaneiro.s2.stomp",
+      "3_4.febreiro.s3.bear"
+    ],
     "conto_044_a_fraga_m_xica_dos_c": [
-      "3_4.outubro.s3.arms",
       "3_4.novembro.s1.tree"
     ],
     "conto_045_o_eiruga_que_quer_a_": [
-      "3_4.abril.s3.crawl",
-      "3_4.setembro.s3.soft",
-      "3_4.novembro.s3.tiny"
-    ],
-    "conto_046_o_reloxo_da_escola_q": [
-      "3_4.setembro.s3.calm"
+      "3_4.setembro.s3.soft"
     ],
     "conto_048_a_bufanda_longa_que_": [
       "3_4.setembro.s2.share",
@@ -4131,20 +3149,21 @@
       "2_3.setembro.s4.together"
     ],
     "conto_049_o_lobo_que_aprendeu_": [
-      "3_4.setembro.s3.hug",
-      "3_4.xaneiro.s1.tight"
+      "3_4.setembro.s3.hug"
     ],
     "conto_050_as_pegadas_misterios": [
       "2_3.novembro.s3.step"
     ],
     "historia_choiva_vigo": [
-      "3_4.abril.s1.rain"
+      "3_4.maio.s1.splash",
+      "3_4.abril.s1.rain",
+      "3_4.xaneiro.s2.puddle",
+      "3_4.outubro.s1.jump"
     ],
     "conto_051_o_disfrace_do_polvo_": [
       "3_4.outubro.s4.move",
-      "3_4.outubro.s3.arms",
-      "3_4.outubro.s4.dance",
-      "0_2.xuno.s1.tide"
+      "3_4.outubro.s3.arm",
+      "3_4.outubro.s4.dance"
     ],
     "conto_052_a_chifla_do_meco_que": [
       "3_4.outubro.s4.face"
@@ -4162,12 +3181,10 @@
       "3_4.abril.s2.flower"
     ],
     "conto_056_a_gran_charca_do_par": [
-      "3_4.maio.s2.float",
       "3_4.setembro.s2.little",
       "3_4.xuno.s1.boat"
     ],
     "conto_057_as_burbullas_que_que": [
-      "3_4.outubro.s3.reach",
       "3_4.decembro.s4.pop",
       "3_4.novembro.s1.sky",
       "2_3.maio.s1.soap-pump"
@@ -4178,7 +3195,8 @@
       "3_4.outubro.s1.feet"
     ],
     "conto_059_o_vello_faro_que_alu": [
-      "3_4.xaneiro.s4.turn-on",
+      "3_4.outubro.s1.turn",
+      "2_3.decembro.s3.on",
       "3_4.decembro.s2.light",
       "3_4.xuno.s1.boat",
       "3_4.setembro.s3.home"
@@ -4200,7 +3218,6 @@
     ],
     "conto_063_o_segredo_das_pedras": [
       "3_4.outubro.s2.touch",
-      "4_5.novembro.s2.ancient",
       "3_4.abril.s4.stone"
     ],
     "conto_064_o_le_n_que_aprendeu_": [
@@ -4209,17 +3226,14 @@
       "3_4.novembro.s1.tree"
     ],
     "conto_065_a_receita_tradiciona": [
-      "3_4.marzo.s3.sweet",
-      "0_2.marzo.s2.honey"
+      "3_4.marzo.s3.sweet"
     ],
     "conto_066_o_vento_do_norte_que": [
       "3_4.setembro.s1.listen",
-      "3_4.novembro.s1.wind",
-      "3_4.marzo.s4.whistle"
+      "3_4.novembro.s1.wind"
     ],
     "conto_067_o_neno_que_constru_u": [
       "0_2.setembro.s4.lift",
-      "3_4.novembro.s1.branch",
       "2_3.setembro.s4.together"
     ],
     "conto_068_a_noite_m_xica_das_l": [
@@ -4228,19 +3242,15 @@
       "3_4.outubro.s1.head"
     ],
     "conto_069_o_cabalo_que_corr_a_": [
-      "3_4.abril.s4.free",
       "3_4.decembro.s1.mountain"
     ],
     "conto_070_o_rato_sabio_que_sab": [
       "3_4.maio.s4.whisper",
-      "4_5.setembro.s4.kind-words",
+      "3_4.maio.s4.kind",
+      "3_4.maio.s4.word",
       "3_4.setembro.s1.friend"
     ],
-    "conto_139_s3": [
-      "4_5.xaneiro.s3.next-stop-please"
-    ],
     "conto_071_o_entroido_dos_cabez": [
-      "2_3.novembro.s1.stroll",
       "3_4.outubro.s1.big",
       "3_4.outubro.s1.head"
     ],
@@ -4249,19 +3259,14 @@
       "3_4.xuno.s3.shell",
       "4_5.outubro.s4.time"
     ],
-    "conto_141_s1": [
-      "4_5.febreiro.s1.everyone-take-a-bow"
-    ],
     "conto_073_a_horta_biodin_mica_": [
-      "3_4.novembro.s3.tiny",
       "3_4.xaneiro.s2.drop"
     ],
     "conto_074_a_flor_de_camelia_qu": [
       "3_4.setembro.s3.hold",
-      "0_2.xaneiro.s1.gentle-hands"
+      "3_4.outubro.s1.hands"
     ],
     "conto_075_o_arco_da_vella_dobr": [
-      "3_4.marzo.s1.paint",
       "3_4.marzo.s1.rainbow",
       "3_4.novembro.s1.sky",
       "3_4.xuno.s1.sea"
@@ -4272,242 +3277,140 @@
       "3_4.abril.s1.cloudy",
       "3_4.novembro.s1.sky"
     ],
-    "conto_150_s2": [
-      "4_5.abril.s2.dive-catch-fly"
-    ],
     "conto_077_o_barco_mari_eiro_qu": [
       "3_4.outubro.s3.slow",
       "2_3.xaneiro.s4.engine",
       "3_4.outubro.s1.jump"
     ],
     "conto_078_a_batalla_dos_xogos_": [
-      "2_3.novembro.s2.blow-away",
-      "4_5.xuno.s4.skip",
-      "2_3.xaneiro.s4.rope"
-    ],
-    "conto_154_s2": [
-      "4_5.maio.s2.ready-set-blow"
+      "4_5.xuno.s4.skip"
     ],
     "historia_auga_hixiene": [
-      "3_4.maio.s1.wash-your-hands"
+      "3_4.maio.s1.wash",
+      "3_4.outubro.s1.hands"
     ],
     "conto_079_o_misterio_dos_mexil": [
       "3_4.setembro.s4.pull",
       "3_4.outubro.s4.heavy",
-      "2_3.xaneiro.s4.rope",
       "3_4.febreiro.s3.green",
       "3_4.maio.s1.water"
     ],
     "conto_080_a_gran_fogueira_de_s": [
-      "3_4.maio.s2.wash-your-face",
-      "0_2.abril.s1.sweet-smelling"
-    ],
-    "conto_160_s4": [
-      "4_5.xuno.s4.catch-the-frisbee"
-    ],
-    "conto_081_o_caderno_de_bit_cor": [
-      "0_2.xuno.s1.tide"
+      "3_4.maio.s1.wash",
+      "3_4.outubro.s4.face",
+      "3_4.marzo.s3.sweet",
+      "3_4.outubro.s2.smell"
     ],
     "conto_082_a_asemblea_dos_sabio": [
       "3_4.abril.s1.morning",
-      "5_6.febreiro.s2.clear-voice"
-    ],
-    "conto_161_s1": [
-      "5_6.setembro.s1.let-s-vote"
-    ],
-    "conto_162_s2": [
-      "5_6.setembro.s2.you-can-do-it"
-    ],
-    "conto_163_s3": [
-      "5_6.setembro.s3.we-solved-it-together"
-    ],
-    "conto_164_s4": [
-      "5_6.setembro.s4.it-s-a-deal"
+      "4_5.febreiro.s4.voice"
     ],
     "conto_083_o_esquema_corporal_d": [
-      "3_4.outubro.s3.bend",
-      "3_4.outubro.s1.knees",
+      "0_2.outubro.s2.knee",
       "3_4.outubro.s3.elbow",
-      "4_5.xuno.s3.stand-tall",
-      "3_4.maio.s4.giant"
+      "4_5.outubro.s3.stand",
+      "3_4.outubro.s4.tall"
     ],
     "conto_084_a_lenda_dos_carballo": [
       "4_5.outubro.s3.stand",
       "3_4.maio.s2.deep",
-      "3_4.outubro.s3.arms"
-    ],
-    "conto_166_s2": [
-      "5_6.outubro.s2.boom-boom-boom-boom"
-    ],
-    "conto_167_s3": [
-      "5_6.outubro.s3.stand-like-a-tree"
-    ],
-    "conto_168_s4": [
-      "5_6.outubro.s4.rise-and-shine"
+      "3_4.outubro.s3.arm"
     ],
     "conto_085_o_magosto_popular_e_": [
       "3_4.setembro.s4.sing",
-      "5_6.febreiro.s3.harmony",
       "4_5.febreiro.s4.voice"
     ],
     "conto_086_a_rosa_dos_ventos_do": [
       "3_4.novembro.s2.find"
     ],
     "conto_087_a_coci_a_das_av_as__": [
-      "3_4.novembro.s4.corn",
       "3_4.maio.s3.bread",
       "3_4.outubro.s3.strong",
-      "0_2.outubro.s2.warm-hands"
+      "3_4.decembro.s1.warm",
+      "3_4.outubro.s1.hands"
     ],
     "conto_088_o_solsticio_de_inver": [
-      "2_3.novembro.s2.blow-away",
       "3_4.novembro.s1.slowly",
       "2_3.outubro.s2.around",
       "3_4.xaneiro.s4.lamp"
     ],
-    "conto_173_s1": [
-      "5_6.decembro.s1.good-morning-sun"
-    ],
-    "conto_175_s3": [
-      "5_6.decembro.s3.one-more-sleep"
-    ],
-    "conto_176_s4": [
-      "5_6.decembro.s4.happy-holidays"
-    ],
     "conto_089_a_lontra_que_xogaba_": [
       "3_4.xuno.s1.swim",
-      "4_5.maio.s4.otter",
       "3_4.maio.s1.splash"
     ],
     "conto_090_o_elefante_que_sab_a": [
       "3_4.setembro.s1.listen",
       "3_4.abril.s1.open",
       "3_4.outubro.s4.heart",
-      "4_5.setembro.s4.kind-words"
-    ],
-    "conto_177_s1": [
-      "5_6.xaneiro.s1.first-then-finally"
-    ],
-    "conto_178_s2": [
-      "5_6.xaneiro.s2.imagine-the-old-ships"
-    ],
-    "conto_179_s3": [
-      "5_6.xaneiro.s3.i-m-five-and-a-half"
-    ],
-    "conto_180_s4": [
-      "5_6.xaneiro.s4.and-then-what-happened"
+      "3_4.maio.s4.kind",
+      "3_4.maio.s4.word"
     ],
     "conto_091_os_m_zcaras_e_os_pel": [
       "3_4.decembro.s2.ring",
-      "3_4.febreiro.s4.leap",
       "4_5.abril.s1.across",
       "2_3.marzo.s1.oval"
     ],
     "conto_092_a_orquestra_dos_sons": [
       "3_4.decembro.s4.music"
     ],
-    "conto_181_s1": [
-      "5_6.febreiro.s1.cat-and-hat-rhyme"
-    ],
-    "conto_182_s2": [
-      "5_6.febreiro.s2.action"
-    ],
-    "conto_183_s3": [
-      "5_6.febreiro.s3.everybody-sing-the-chorus"
-    ],
     "conto_093_a_compostaxe_escolar": [
       "3_4.febreiro.s1.feed",
-      "3_4.abril.s2.soil",
-      "4_5.novembro.s3.earthworm",
       "4_5.xuno.s1.work"
     ],
     "conto_094_a_camelia_branca_dos": [
       "3_4.outubro.s1.walk",
-      "2_3.abril.s3.silent",
+      "2_3.novembro.s3.step",
       "0_2.novembro.s2.garden"
-    ],
-    "conto_186_s2": [
-      "5_6.marzo.s2.copy-my-movements"
-    ],
-    "conto_187_s3": [
-      "5_6.marzo.s3.look-a-spiral"
-    ],
-    "conto_188_s4": [
-      "5_6.marzo.s4.blue-and-yellow-make-green"
     ],
     "historia_primavera_horta": [
       "3_4.abril.s2.grow",
       "3_4.setembro.s2.little",
       "3_4.abril.s2.seed",
-      "0_2.maio.s4.reach-for",
       "3_4.abril.s1.sun"
     ],
     "conto_095_o_mapa_do_tesouro_da": [
       "3_4.setembro.s3.hold",
-      "4_5.xaneiro.s1.compass",
-      "0_2.febreiro.s2.steady"
+      "0_2.febreiro.s2.steady",
+      "2_3.novembro.s3.step"
     ],
     "conto_096_a_choiva_que_recarga": [
-      "4_5.abril.s4.turn-off-the-tap",
+      "3_4.xaneiro.s4.turn-off",
+      "3_4.maio.s1.tap",
       "3_4.xaneiro.s2.drop"
     ],
-    "conto_190_s2": [
-      "5_6.abril.s2.take-only-photos"
-    ],
-    "conto_191_s3": [
-      "5_6.abril.s3.every-little-thing-helps"
-    ],
-    "conto_192_s4": [
-      "5_6.abril.s4.look-dolphins"
-    ],
     "conto_097_a_batea_ecol_xica_e_": [
-      "3_4.xuno.s1.dive",
       "3_4.novembro.s1.under",
-      "3_4.xuno.s1.waves",
+      "3_4.setembro.s1.wave",
       "3_4.outubro.s2.see",
-      "0_2.xuno.s2.seahorse",
       "3_4.outubro.s4.dance"
     ],
     "conto_098_o_canto_das_letras_g": [
-      "5_6.febreiro.s1.recite",
-      "0_2.febreiro.s4.rhythm",
-      "3_4.maio.s4.rhyme",
-      "3_4.maio.s3.favourite",
       "3_4.maio.s4.word"
     ],
-    "conto_193_s1": [
-      "5_6.maio.s1.let-s-breathe-together"
-    ],
-    "conto_195_s3": [
-      "5_6.maio.s3.do-you-want-to-play-with-us"
-    ],
-    "conto_196_s4": [
-      "5_6.maio.s4.thank-you-for-helping-me"
-    ],
     "conto_099_a_despedida_da_escol": [
-      "0_2.xuno.s4.look-back",
-      "3_4.febreiro.s4.leap"
+      "3_4.setembro.s2.look",
+      "3_4.outubro.s3.back"
     ],
     "conto_100_a_canci_n_eterna_da_": [
       "3_4.setembro.s4.sing",
       "3_4.xuno.s1.sea",
       "3_4.setembro.s3.hold"
-    ],
-    "conto_199_s3": [
-      "5_6.xuno.s3.hip-hip-hooray"
-    ],
-    "conto_200_s4": [
-      "5_6.xuno.s4.see-you-in-primary"
     ]
   },
   "meses": {
     "curso_0_2": {
+      "10": [
+        "3_4.abril.s3.tickle"
+      ],
       "12": [
         "3_4.decembro.s1.warm",
         "3_4.setembro.s3.soft",
-        "3_4.outubro.s1.eyes"
+        "3_4.outubro.s1.eyes",
+        "3_4.decembro.s1.cold",
+        "3_4.setembro.s3.hug"
       ],
       "1": [
+        "3_4.xaneiro.s1.hat",
         "3_4.setembro.s3.soft",
         "3_4.setembro.s1.happy"
       ],
@@ -4520,18 +3423,27 @@
         "3_4.marzo.s1.red"
       ],
       "4": [
+        "3_4.maio.s1.tap",
         "3_4.abril.s1.sun",
-        "3_4.maio.s1.tap"
+        "3_4.xaneiro.s2.drip",
+        "3_4.setembro.s1.hello",
+        "3_4.abril.s2.flower"
       ],
       "5": [
         "3_4.outubro.s1.hands",
         "3_4.decembro.s4.pop",
         "3_4.setembro.s3.soft",
-        "3_4.abril.s2.seed"
+        "3_4.abril.s2.seed",
+        "3_4.maio.s1.splash"
       ],
       "6": [
         "3_4.outubro.s1.down",
-        "3_4.xuno.s1.blue"
+        "3_4.xuno.s1.blue",
+        "3_4.outubro.s1.clap",
+        "3_4.outubro.s1.hands",
+        "3_4.abril.s2.grow",
+        "3_4.xaneiro.s1.hat",
+        "0_2.setembro.s1.nursery"
       ]
     },
     "curso_2_3": {
@@ -4541,6 +3453,7 @@
       ],
       "10": [
         "3_4.outubro.s1.head",
+        "0_2.outubro.s2.knee",
         "3_4.outubro.s1.toes",
         "3_4.marzo.s4.shake",
         "3_4.outubro.s1.hands",
@@ -4561,19 +3474,25 @@
         "3_4.marzo.s4.shake",
         "3_4.setembro.s1.quiet",
         "3_4.decembro.s3.sleep",
-        "3_4.decembro.s3.wake-up",
+        "3_4.outubro.s1.up",
         "3_4.decembro.s1.cold",
         "3_4.xaneiro.s1.boots",
-        "3_4.novembro.s4.stir",
         "3_4.decembro.s1.warm",
         "3_4.outubro.s2.smell"
       ],
       "1": [
+        "2_3.setembro.s3.put",
+        "2_3.decembro.s3.on",
         "3_4.xaneiro.s1.coat",
+        "3_4.xaneiro.s2.stomp",
+        "3_4.xaneiro.s1.boots",
+        "3_4.xaneiro.s2.puddle",
         "3_4.outubro.s1.up",
         "3_4.marzo.s4.high"
       ],
       "2": [
+        "3_4.febreiro.s4.fly",
+        "3_4.febreiro.s1.bird",
         "3_4.outubro.s1.big",
         "3_4.febreiro.s3.bear",
         "3_4.xaneiro.s2.stomp",
@@ -4582,6 +3501,7 @@
       "3": [
         "3_4.marzo.s1.red",
         "0_2.outubro.s4.foot",
+        "3_4.outubro.s1.up",
         "3_4.marzo.s4.high",
         "2_3.decembro.s3.on",
         "3_4.abril.s2.flower"
@@ -4591,26 +3511,32 @@
         "2_3.novembro.s1.ground",
         "3_4.outubro.s1.big",
         "3_4.abril.s2.flower",
-        "3_4.setembro.s1.come",
         "2_3.decembro.s4.room",
         "3_4.febreiro.s4.frog",
         "3_4.marzo.s4.high"
       ],
       "5": [
+        "3_4.outubro.s4.face",
         "0_2.outubro.s2.belly",
         "3_4.novembro.s1.dry",
         "3_4.outubro.s1.toes",
         "3_4.novembro.s1.blow",
         "3_4.setembro.s3.soft",
         "3_4.novembro.s1.wind",
+        "2_3.novembro.s3.step",
         "2_3.decembro.s3.on",
         "3_4.febreiro.s3.green",
         "2_3.abril.s1.meadow"
       ],
       "6": [
+        "3_4.setembro.s1.wave",
+        "3_4.setembro.s2.little",
+        "3_4.xuno.s1.fish",
+        "3_4.xuno.s1.sea",
         "3_4.marzo.s4.high",
         "2_3.decembro.s3.on",
-        "3_4.xuno.s1.sea",
+        "3_4.maio.s1.wash",
+        "3_4.outubro.s1.hands",
         "3_4.maio.s1.clean",
         "3_4.maio.s1.water"
       ]
@@ -4618,19 +3544,27 @@
     "curso_3_4": {
       "9": [
         "3_4.outubro.s3.stand-up",
+        "3_4.outubro.s1.clap",
+        "3_4.outubro.s1.hands",
         "3_4.outubro.s1.walk",
         "3_4.marzo.s2.circle",
+        "0_2.outubro.s2.knee",
         "2_3.xuno.s3.treasure",
         "3_4.setembro.s1.friend",
+        "3_4.setembro.s1.listen",
         "3_4.marzo.s4.shake",
         "3_4.setembro.s2.box"
       ],
       "10": [
         "3_4.novembro.s1.blow",
         "3_4.novembro.s1.wind",
+        "2_3.outubro.s2.around",
+        "3_4.outubro.s1.down",
         "3_4.novembro.s1.leaf",
         "2_3.setembro.s3.put",
-        "3_4.outubro.s3.arms",
+        "3_4.novembro.s2.basket",
+        "3_4.xaneiro.s2.stomp",
+        "3_4.febreiro.s3.bear",
         "3_4.novembro.s1.tree"
       ],
       "11": [
@@ -4645,15 +3579,14 @@
         "3_4.outubro.s1.hands",
         "3_4.maio.s1.rub",
         "3_4.outubro.s3.fast",
-        "3_4.abril.s3.crawl",
-        "3_4.setembro.s3.soft",
-        "3_4.novembro.s3.tiny",
-        "3_4.setembro.s3.calm"
+        "3_4.setembro.s3.soft"
       ],
       "12": [
+        "2_3.setembro.s3.put",
+        "2_3.decembro.s3.on",
         "3_4.xaneiro.s1.boots",
         "3_4.xaneiro.s2.stomp",
-        "3_4.outubro.s4.tiptoe",
+        "3_4.decembro.s1.snow",
         "2_3.abril.s3.quietly",
         "3_4.novembro.s1.blow",
         "3_4.decembro.s2.light",
@@ -4665,8 +3598,9 @@
       ],
       "1": [
         "3_4.maio.s1.tap",
-        "3_4.outubro.s1.knees",
+        "0_2.outubro.s2.knee",
         "3_4.abril.s1.rain",
+        "3_4.novembro.s1.fall",
         "3_4.outubro.s3.fast",
         "3_4.outubro.s1.jump",
         "3_4.outubro.s1.big",
@@ -4674,30 +3608,31 @@
         "3_4.abril.s1.open",
         "3_4.xaneiro.s2.umbrella",
         "3_4.setembro.s3.hug",
-        "3_4.xaneiro.s1.tight",
-        "2_3.novembro.s3.step"
+        "2_3.novembro.s3.step",
+        "3_4.maio.s1.splash"
       ],
       "2": [
         "3_4.marzo.s4.shake",
         "3_4.decembro.s2.bell",
         "3_4.setembro.s1.loud",
         "3_4.setembro.s1.quiet",
-        "3_4.xaneiro.s1.put-on",
+        "3_4.outubro.s1.hands",
+        "2_3.decembro.s3.on",
+        "3_4.outubro.s2.tummy",
+        "2_3.setembro.s3.put",
         "2_3.febreiro.s1.animal",
         "3_4.febreiro.s4.mask",
         "3_4.febreiro.s3.roar",
         "3_4.outubro.s4.move",
-        "3_4.outubro.s3.arms",
+        "3_4.outubro.s3.arm",
         "3_4.outubro.s4.dance",
-        "0_2.xuno.s1.tide",
         "3_4.outubro.s4.face"
       ],
       "3": [
+        "3_4.outubro.s1.up",
         "3_4.outubro.s1.small",
-        "3_4.novembro.s3.tiny",
         "3_4.abril.s2.seed",
         "3_4.abril.s2.grow",
-        "3_4.novembro.s3.dig",
         "3_4.outubro.s1.hands",
         "3_4.maio.s1.water",
         "2_3.decembro.s3.on",
@@ -4710,21 +3645,18 @@
       ],
       "4": [
         "3_4.febreiro.s2.horse",
+        "3_4.outubro.s1.walk",
         "3_4.outubro.s1.big",
         "3_4.febreiro.s2.cow",
         "3_4.febreiro.s2.sheep",
-        "3_4.maio.s2.float",
         "3_4.setembro.s2.little",
         "3_4.xuno.s1.boat"
       ],
       "5": [
         "3_4.outubro.s1.clap",
-        "0_2.febreiro.s4.rhythm",
         "2_3.decembro.s3.on",
-        "5_6.outubro.s2.chest",
         "3_4.outubro.s1.hands",
         "3_4.setembro.s1.friend",
-        "3_4.outubro.s3.reach",
         "3_4.decembro.s4.pop",
         "3_4.novembro.s1.sky",
         "2_3.maio.s1.soap-pump",
@@ -4733,15 +3665,17 @@
         "3_4.outubro.s1.feet"
       ],
       "6": [
-        "3_4.xuno.s1.row",
         "3_4.xuno.s1.boat",
+        "3_4.outubro.s1.big",
+        "3_4.setembro.s1.wave",
         "3_4.xuno.s1.swim",
         "3_4.outubro.s3.fast",
         "3_4.xuno.s1.fish",
         "3_4.novembro.s2.find",
         "3_4.decembro.s1.white",
         "3_4.xuno.s3.shell",
-        "3_4.xaneiro.s4.turn-on",
+        "3_4.outubro.s1.turn",
+        "2_3.decembro.s3.on",
         "3_4.decembro.s2.light",
         "3_4.setembro.s3.home",
         "3_4.outubro.s1.hands",
@@ -4751,14 +3685,13 @@
     "curso_4_5": {
       "9": [
         "3_4.outubro.s1.walk",
-        "3_4.decembro.s3.sleepy",
         "3_4.febreiro.s3.bear",
+        "2_3.setembro.s1.bag",
         "3_4.decembro.s2.bell",
         "3_4.decembro.s2.ring",
         "3_4.novembro.s3.run",
         "3_4.marzo.s2.circle",
         "3_4.abril.s1.open",
-        "2_3.setembro.s1.bag",
         "3_4.setembro.s1.smile",
         "3_4.febreiro.s4.fly",
         "3_4.setembro.s2.look",
@@ -4769,47 +3702,42 @@
       ],
       "10": [
         "2_3.decembro.s1.jump-in",
-        "3_4.novembro.s2.squirrel",
         "3_4.novembro.s2.chestnut",
         "3_4.novembro.s3.wild",
-        "3_4.setembro.s1.come",
         "3_4.novembro.s2.climb",
+        "3_4.novembro.s1.tree",
         "3_4.outubro.s2.touch",
-        "4_5.novembro.s2.ancient",
         "3_4.abril.s4.stone",
         "2_3.decembro.s4.room",
-        "3_4.novembro.s1.under",
-        "3_4.novembro.s1.tree"
+        "3_4.novembro.s1.under"
       ],
       "11": [
-        "2_3.abril.s1.roll-down",
+        "3_4.marzo.s2.roll",
+        "3_4.outubro.s1.down",
         "3_4.novembro.s2.chestnut",
-        "3_4.decembro.s3.wake-up",
-        "0_2.xaneiro.s1.curl-up",
+        "0_2.abril.s1.wake",
+        "3_4.outubro.s1.up",
         "3_4.outubro.s1.small",
-        "0_2.abril.s3.pop-out",
+        "3_4.decembro.s4.pop",
         "3_4.outubro.s4.dance",
+        "2_3.outubro.s2.around",
+        "0_2.novembro.s3.fire",
         "3_4.marzo.s3.sweet",
-        "0_2.marzo.s2.honey",
         "3_4.setembro.s1.listen",
-        "3_4.novembro.s1.wind",
-        "3_4.marzo.s4.whistle"
+        "3_4.novembro.s1.wind"
       ],
       "12": [
         "3_4.outubro.s4.dance",
-        "3_4.abril.s4.free",
         "3_4.marzo.s4.drum",
         "3_4.setembro.s4.sing",
         "3_4.decembro.s1.cold",
         "3_4.decembro.s1.winter",
         "3_4.decembro.s3.night",
-        "0_2.xaneiro.s1.curl-up",
+        "3_4.outubro.s1.up",
         "3_4.outubro.s4.move",
         "3_4.outubro.s3.stand-up",
-        "3_4.outubro.s3.stretch",
         "3_4.outubro.s4.tall",
         "0_2.setembro.s4.lift",
-        "3_4.novembro.s1.branch",
         "2_3.setembro.s4.together",
         "3_4.setembro.s2.look",
         "3_4.decembro.s2.light",
@@ -4822,91 +3750,76 @@
         "3_4.xaneiro.s2.cloud",
         "3_4.novembro.s3.run",
         "3_4.novembro.s2.hide",
+        "3_4.novembro.s1.under",
+        "3_4.xaneiro.s2.umbrella",
         "3_4.abril.s1.sun",
-        "3_4.setembro.s1.come",
         "3_4.marzo.s4.shake",
         "3_4.maio.s1.water",
-        "3_4.abril.s4.free",
         "3_4.decembro.s1.mountain",
         "3_4.maio.s4.whisper",
-        "4_5.setembro.s4.kind-words",
-        "3_4.setembro.s1.friend",
-        "4_5.xaneiro.s3.next-stop-please"
+        "3_4.maio.s4.kind",
+        "3_4.maio.s4.word",
+        "3_4.setembro.s1.friend"
       ],
       "2": [
         "3_4.novembro.s3.wild",
         "3_4.febreiro.s2.horse",
-        "3_4.novembro.s3.wolf",
         "3_4.outubro.s1.freeze",
         "2_3.abril.s3.quietly",
-        "3_4.novembro.s3.fox",
         "4_5.novembro.s2.wood",
-        "2_3.novembro.s1.stroll",
         "3_4.outubro.s1.big",
         "3_4.outubro.s1.head",
         "3_4.maio.s1.rub",
         "3_4.xuno.s3.shell",
-        "4_5.outubro.s4.time",
-        "4_5.febreiro.s1.everyone-take-a-bow"
+        "4_5.outubro.s4.time"
       ],
       "3": [
         "3_4.febreiro.s4.fly",
-        "3_4.xaneiro.s4.busy",
         "3_4.abril.s3.bee",
         "3_4.novembro.s2.find",
         "3_4.marzo.s1.red",
         "3_4.abril.s2.flower",
-        "2_3.outubro.s1.land-softly",
+        "3_4.setembro.s3.soft",
         "3_4.decembro.s3.sleep",
         "3_4.abril.s1.sun",
-        "3_4.decembro.s3.wake-up",
-        "3_4.novembro.s3.tiny",
+        "0_2.abril.s1.wake",
+        "3_4.outubro.s1.up",
         "3_4.xaneiro.s2.drop",
         "3_4.setembro.s3.hold",
-        "0_2.xaneiro.s1.gentle-hands"
+        "3_4.outubro.s1.hands"
       ],
       "4": [
         "3_4.outubro.s1.walk",
-        "3_4.setembro.s3.calm",
         "3_4.febreiro.s2.sheep",
         "4_5.novembro.s1.field",
-        "3_4.setembro.s4.hungry",
-        "3_4.novembro.s3.wolf",
-        "3_4.decembro.s3.wake-up",
+        "0_2.abril.s1.wake",
+        "3_4.outubro.s1.up",
         "3_4.outubro.s1.freeze",
         "3_4.decembro.s3.sleep",
         "2_3.outubro.s2.again",
-        "3_4.outubro.s4.tiptoe",
         "2_3.setembro.s3.away",
-        "3_4.marzo.s1.paint",
         "3_4.marzo.s1.rainbow",
         "3_4.novembro.s1.sky",
         "3_4.xuno.s1.sea",
         "3_4.setembro.s2.look",
         "3_4.maio.s1.water",
-        "3_4.abril.s1.cloudy",
-        "4_5.abril.s2.dive-catch-fly"
+        "3_4.abril.s1.cloudy"
       ],
       "5": [
         "3_4.setembro.s4.pull",
-        "2_3.xaneiro.s4.rope",
         "2_3.setembro.s4.together",
         "3_4.setembro.s1.friend",
-        "3_4.setembro.s1.come",
         "3_4.setembro.s2.help",
         "3_4.maio.s4.whisper",
-        "3_4.maio.s4.secret",
         "3_4.maio.s4.word",
         "3_4.outubro.s3.slow",
         "2_3.xaneiro.s4.engine",
         "3_4.outubro.s1.jump",
-        "2_3.novembro.s2.blow-away",
         "4_5.xuno.s4.skip",
-        "4_5.maio.s2.ready-set-blow",
-        "3_4.maio.s1.wash-your-hands"
+        "3_4.maio.s1.wash",
+        "3_4.outubro.s1.hands"
       ],
       "6": [
-        "3_4.setembro.s3.calm",
         "3_4.xuno.s1.sea",
         "3_4.outubro.s4.move",
         "3_4.novembro.s1.slowly",
@@ -4915,36 +3828,33 @@
         "3_4.decembro.s3.sleep",
         "2_3.setembro.s3.put",
         "3_4.outubro.s1.down",
-        "2_3.abril.s3.lie-still",
+        "2_3.abril.s1.lie",
+        "2_3.outubro.s3.still",
         "3_4.setembro.s4.pull",
         "3_4.outubro.s4.heavy",
-        "2_3.xaneiro.s4.rope",
         "3_4.febreiro.s3.green",
         "3_4.maio.s1.water",
-        "3_4.maio.s2.wash-your-face",
-        "0_2.abril.s1.sweet-smelling",
-        "4_5.xuno.s4.catch-the-frisbee"
+        "3_4.maio.s1.wash",
+        "3_4.outubro.s4.face",
+        "3_4.marzo.s3.sweet",
+        "3_4.outubro.s2.smell"
       ]
     },
     "curso_5_6": {
       "9": [
         "3_4.outubro.s1.walk",
-        "2_3.setembro.s1.hang-up",
+        "3_4.outubro.s1.up",
         "3_4.xaneiro.s1.coat",
-        "3_4.outubro.s4.turn-around",
+        "3_4.outubro.s1.turn",
+        "2_3.outubro.s2.around",
         "3_4.setembro.s2.give",
         "3_4.setembro.s1.sit",
         "2_3.decembro.s3.on",
         "3_4.febreiro.s3.green",
         "2_3.setembro.s3.mat",
         "3_4.outubro.s1.freeze",
-        "0_2.xuno.s1.tide",
         "3_4.abril.s1.morning",
-        "5_6.febreiro.s2.clear-voice",
-        "5_6.setembro.s1.let-s-vote",
-        "5_6.setembro.s2.you-can-do-it",
-        "5_6.setembro.s3.we-solved-it-together",
-        "5_6.setembro.s4.it-s-a-deal"
+        "4_5.febreiro.s4.voice"
       ],
       "10": [
         "3_4.novembro.s1.leaf",
@@ -4953,20 +3863,14 @@
         "3_4.outubro.s1.walk",
         "3_4.novembro.s1.slowly",
         "3_4.setembro.s2.give",
-        "3_4.marzo.s3.smooth",
         "3_4.setembro.s1.friend",
         "3_4.outubro.s1.jump",
-        "3_4.outubro.s3.bend",
-        "3_4.outubro.s1.knees",
+        "0_2.outubro.s2.knee",
         "3_4.outubro.s3.elbow",
-        "4_5.xuno.s3.stand-tall",
-        "3_4.maio.s4.giant",
         "4_5.outubro.s3.stand",
+        "3_4.outubro.s4.tall",
         "3_4.maio.s2.deep",
-        "3_4.outubro.s3.arms",
-        "5_6.outubro.s2.boom-boom-boom-boom",
-        "5_6.outubro.s3.stand-like-a-tree",
-        "5_6.outubro.s4.rise-and-shine"
+        "3_4.outubro.s3.arm"
       ],
       "11": [
         "3_4.novembro.s2.find",
@@ -4974,12 +3878,10 @@
         "3_4.decembro.s1.cold",
         "3_4.novembro.s2.chestnut",
         "2_3.setembro.s3.put",
-        "3_4.marzo.s3.smooth",
+        "3_4.outubro.s1.turn",
         "3_4.setembro.s2.give",
-        "4_5.outubro.s1.command",
         "3_4.setembro.s1.friend",
         "3_4.setembro.s4.sing",
-        "5_6.febreiro.s3.harmony",
         "4_5.febreiro.s4.voice"
       ],
       "12": [
@@ -4988,155 +3890,117 @@
         "3_4.setembro.s3.hold",
         "3_4.setembro.s1.friend",
         "3_4.outubro.s1.hands",
-        "4_5.xaneiro.s1.turn-left",
+        "3_4.outubro.s1.turn",
         "2_3.novembro.s3.step",
-        "2_3.xaneiro.s4.rope",
-        "2_3.setembro.s2.here-you-go",
+        "3_4.xaneiro.s3.go",
         "3_4.setembro.s2.give",
         "3_4.decembro.s2.light",
-        "5_6.novembro.s2.pair",
-        "3_4.novembro.s4.corn",
         "3_4.maio.s3.bread",
         "3_4.outubro.s3.strong",
-        "0_2.outubro.s2.warm-hands",
-        "2_3.novembro.s2.blow-away",
+        "3_4.decembro.s1.warm",
         "2_3.outubro.s2.around",
-        "3_4.xaneiro.s4.lamp",
-        "5_6.decembro.s1.good-morning-sun",
-        "5_6.decembro.s3.one-more-sleep",
-        "5_6.decembro.s4.happy-holidays"
+        "3_4.xaneiro.s4.lamp"
       ],
       "1": [
         "2_3.novembro.s3.step",
         "3_4.novembro.s1.slowly",
         "3_4.maio.s1.water",
         "2_3.xuno.s1.river",
-        "3_4.abril.s4.ready-steady-go",
-        "3_4.maio.s3.pass",
-        "2_3.setembro.s3.tray",
+        "0_2.febreiro.s2.steady",
+        "3_4.xaneiro.s3.go",
         "3_4.setembro.s1.friend",
         "3_4.decembro.s1.cold",
         "3_4.outubro.s1.walk",
         "3_4.xuno.s1.blue",
         "2_3.setembro.s3.mat",
         "3_4.xuno.s1.swim",
-        "4_5.maio.s4.otter",
         "3_4.maio.s1.splash",
         "3_4.setembro.s1.listen",
         "3_4.abril.s1.open",
         "3_4.outubro.s4.heart",
-        "4_5.setembro.s4.kind-words",
-        "5_6.xaneiro.s1.first-then-finally",
-        "5_6.xaneiro.s2.imagine-the-old-ships",
-        "5_6.xaneiro.s3.i-m-five-and-a-half",
-        "5_6.xaneiro.s4.and-then-what-happened"
+        "3_4.maio.s4.kind",
+        "3_4.maio.s4.word"
       ],
       "2": [
         "2_3.setembro.s3.put",
-        "3_4.outubro.s3.arms-up",
+        "3_4.outubro.s3.arm",
+        "3_4.outubro.s1.up",
         "0_2.outubro.s4.foot",
+        "3_4.outubro.s1.turn",
         "3_4.setembro.s2.look",
         "4_5.decembro.s4.card",
         "3_4.marzo.s2.shape",
         "3_4.decembro.s2.ring",
-        "3_4.febreiro.s4.leap",
         "4_5.abril.s1.across",
         "2_3.marzo.s1.oval",
-        "3_4.decembro.s4.music",
-        "5_6.febreiro.s1.cat-and-hat-rhyme",
-        "5_6.febreiro.s2.action",
-        "5_6.febreiro.s3.everybody-sing-the-chorus"
+        "3_4.decembro.s4.music"
       ],
       "3": [
         "3_4.novembro.s4.fill",
-        "3_4.novembro.s4.pot",
         "3_4.abril.s2.seed",
-        "0_2.abril.s3.water-it",
-        "2_3.setembro.s2.here-you-go",
-        "3_4.maio.s3.pass",
-        "3_4.abril.s2.soil",
+        "3_4.maio.s1.water",
+        "3_4.xaneiro.s3.go",
         "3_4.setembro.s1.friend",
         "3_4.outubro.s1.big",
         "2_3.setembro.s3.put",
         "3_4.novembro.s1.brown",
         "3_4.febreiro.s1.feed",
-        "4_5.novembro.s3.earthworm",
         "4_5.xuno.s1.work",
         "3_4.outubro.s1.walk",
-        "2_3.abril.s3.silent",
+        "2_3.novembro.s3.step",
         "0_2.novembro.s2.garden",
-        "5_6.marzo.s2.copy-my-movements",
-        "5_6.marzo.s3.look-a-spiral",
-        "5_6.marzo.s4.blue-and-yellow-make-green",
         "3_4.abril.s2.grow",
         "3_4.setembro.s2.little",
-        "0_2.maio.s4.reach-for",
         "3_4.abril.s1.sun"
       ],
       "4": [
-        "3_4.novembro.s3.fox",
         "3_4.novembro.s2.hide",
-        "3_4.setembro.s2.point",
         "3_4.outubro.s3.elbow",
-        "3_4.febreiro.s3.slither",
+        "3_4.novembro.s1.under",
+        "3_4.abril.s4.stone",
         "3_4.febreiro.s3.snake",
         "3_4.novembro.s2.climb",
-        "5_6.novembro.s4.chestnut-tree",
-        "3_4.abril.s3.crawl",
+        "3_4.novembro.s2.chestnut",
+        "3_4.novembro.s1.tree",
         "3_4.febreiro.s3.green",
         "2_3.setembro.s3.mat",
         "3_4.setembro.s3.hold",
-        "4_5.xaneiro.s1.compass",
         "0_2.febreiro.s2.steady",
-        "4_5.abril.s4.turn-off-the-tap",
-        "3_4.xaneiro.s2.drop",
-        "5_6.abril.s2.take-only-photos",
-        "5_6.abril.s3.every-little-thing-helps",
-        "5_6.abril.s4.look-dolphins"
+        "2_3.novembro.s3.step",
+        "3_4.xaneiro.s4.turn-off",
+        "3_4.maio.s1.tap",
+        "3_4.xaneiro.s2.drop"
       ],
       "5": [
         "5_6.marzo.s1.pattern",
         "3_4.outubro.s1.clap",
         "3_4.outubro.s1.jump",
         "0_2.outubro.s3.copy",
-        "3_4.maio.s3.pass",
-        "0_2.febreiro.s4.rhythm",
         "2_3.xuno.s3.driftwood",
         "2_3.outubro.s2.around",
         "3_4.marzo.s2.circle",
-        "3_4.xuno.s1.dive",
         "3_4.novembro.s1.under",
-        "3_4.xuno.s1.waves",
+        "3_4.setembro.s1.wave",
         "3_4.outubro.s2.see",
-        "0_2.xuno.s2.seahorse",
         "3_4.outubro.s4.dance",
-        "5_6.febreiro.s1.recite",
-        "3_4.maio.s4.rhyme",
-        "3_4.maio.s3.favourite",
-        "3_4.maio.s4.word",
-        "5_6.maio.s1.let-s-breathe-together",
-        "5_6.maio.s3.do-you-want-to-play-with-us",
-        "5_6.maio.s4.thank-you-for-helping-me"
+        "3_4.maio.s4.word"
       ],
       "6": [
         "3_4.outubro.s1.walk",
         "5_6.marzo.s3.five",
+        "2_3.novembro.s3.step",
         "3_4.decembro.s1.white",
         "3_4.xuno.s3.shell",
-        "3_4.marzo.s3.smooth",
         "2_3.setembro.s3.put",
         "3_4.xuno.s1.blue",
         "3_4.novembro.s2.basket",
-        "2_3.setembro.s2.here-you-go",
-        "3_4.setembro.s3.thank-you",
-        "3_4.setembro.s2.your-turn",
-        "0_2.xuno.s4.look-back",
-        "3_4.febreiro.s4.leap",
+        "3_4.xaneiro.s3.go",
+        "3_4.outubro.s1.turn",
+        "3_4.setembro.s2.look",
+        "3_4.outubro.s3.back",
         "3_4.setembro.s4.sing",
         "3_4.xuno.s1.sea",
-        "3_4.setembro.s3.hold",
-        "5_6.xuno.s3.hip-hip-hooray",
-        "5_6.xuno.s4.see-you-in-primary"
+        "3_4.setembro.s3.hold"
       ]
     }
   }

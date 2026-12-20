@@ -20,17 +20,13 @@
       "ref": "frase.cmd.xaneiro.2_3.02"
     },
     {
-      "ref": "2_3.decembro.s3.zip-it-up"
+      "ref": "3_4.xaneiro.s3.bus"
     },
     {
-      "ref": "2_3.decembro.s1.wellington-boots"
+      "ref": "3_4.setembro.s1.sit"
     },
     {
-      "ref": "2_3.setembro.s1.coat-on-the-peg",
-      "objeto": {
-        "gl": "O abrigo na percha",
-        "es": "El abrigo en la percha"
-      }
+      "ref": "2_3.xaneiro.s1.ticket"
     }
   ],
   "descriptivas": [],
@@ -40,15 +36,13 @@
     {
       "ref": "frase.cmd.xaneiro.2_3.01",
       "usa": [
-        "frase.cmd.xaneiro.2_3.01",
-        "2_3.decembro.s3.zip-it-up"
+        "frase.cmd.xaneiro.2_3.01"
       ]
     },
     {
       "ref": "frase.cmd.xaneiro.2_3.02",
       "usa": [
-        "frase.cmd.xaneiro.2_3.02",
-        "2_3.decembro.s1.wellington-boots"
+        "frase.cmd.xaneiro.2_3.02"
       ]
     }
   ],
@@ -63,11 +57,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.xaneiro.s1.zip",
-    "b": "0_2.setembro.s4.sip",
+    "a": "3_4.xaneiro.s3.bus",
+    "b": "3_4.setembro.s1.sit",
     "nota": {
-      "gl": "A «z» de «zip» zoa coma unha abella, coa gorxa vibrando; a «s» de «sip» só sopra. Dilas ti coa man na gorxa.",
-      "es": "La «z» de «zip» zumba como una abeja, con la garganta vibrando; la «s» de «sip» solo sopla. Dilas tú con la mano en la garganta."
+      "gl": "«Bus» empeza polo son da «b» e «Sit» polo da «s». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Bus» empieza por el sonido de la «b» y «Sit» por el de la «s». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

@@ -21,10 +21,10 @@
       "ref": "3_4.abril.s2.flower"
     },
     {
-      "ref": "3_4.abril.s3.land"
+      "ref": "3_4.decembro.s3.sleep"
     },
     {
-      "ref": "3_4.decembro.s3.sleep"
+      "ref": "4_5.marzo.s1.sugar"
     }
   ],
   "descriptivas": [
@@ -32,18 +32,18 @@
       "ref": "3_4.marzo.s1.red"
     },
     {
-      "ref": "4_5.marzo.s1.sweeter"
+      "ref": "3_4.decembro.s4.delicious"
     },
     {
-      "ref": "3_4.decembro.s3.sleepy"
+      "ref": "3_4.febreiro.s3.huge"
     }
   ],
   "formulas": [
     {
-      "ref": "3_4.marzo.s3.yes-please"
+      "ref": "3_4.setembro.s1.good-morning"
     },
     {
-      "ref": "3_4.marzo.s3.no-thank-you"
+      "ref": "3_4.novembro.s4.more-please"
     }
   ],
   "estructura": {
@@ -65,8 +65,7 @@
       "ref": "frase.cmd.marzo.5i.02",
       "usa": [
         "3_4.marzo.s1.red",
-        "3_4.abril.s2.flower",
-        "3_4.abril.s3.land"
+        "3_4.abril.s2.flower"
       ]
     },
     {
@@ -84,11 +83,11 @@
     }
   ],
   "contraste": {
-    "a": "5_6.marzo.s1.bead",
-    "b": "2_3.outubro.s4.beat",
+    "a": "3_4.abril.s3.bee",
+    "b": "3_4.febreiro.s4.fly",
     "nota": {
-      "gl": "O final de «bead» vibra na gorxa e o de «beat» non; por iso a vogal de «bead» dura un pouco máis. Dilas ti coa man na gorxa.",
-      "es": "El final de «bead» vibra en la garganta y el de «beat» no; por eso la vocal de «bead» dura un poco más. Dilas tú con la mano en la garganta."
+      "gl": "«Bee» empeza polo son da «b» e «Fly» polo da «f». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Bee» empieza por el sonido de la «b» y «Fly» por el de la «f». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

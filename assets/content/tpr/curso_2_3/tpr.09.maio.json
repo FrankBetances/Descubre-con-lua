@@ -28,7 +28,7 @@
           "semantic_field": "daily_routines",
           "importancia": 57.07,
           "nivel": "prioritaria",
-          "curriculum_order": 240
+          "curriculum_order": 133
         },
         {
           "id": "3_4.maio.s1.rub",
@@ -46,7 +46,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 42.39,
           "nivel": "prioritaria",
-          "curriculum_order": 241
+          "curriculum_order": 134
         },
         {
           "id": "0_2.outubro.s2.skin",
@@ -62,9 +62,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 31.14,
+          "importancia": 35.48,
           "nivel": "prioritaria",
-          "curriculum_order": 242
+          "curriculum_order": 135
         },
         {
           "id": "2_3.maio.s1.by-myself",
@@ -80,27 +80,9 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 243,
+          "importancia": 23.08,
+          "curriculum_order": 136,
           "lamina": "pal_cur_by_myself"
-        },
-        {
-          "id": "3_4.decembro.s1.slippery",
-          "en": "Slippery",
-          "gl": "Esvaradío, esvaradía",
-          "es": "Resbaladizo, resbaladiza",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Mover os pés coma se esvarasen, sen caer",
-            "es": "Mover los pies como si resbalaran, sin caerse"
-          },
-          "lamina": "pal_slippery",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 18.74,
-          "nivel": "complementaria",
-          "curriculum_order": 244
         }
       ]
     },
@@ -125,9 +107,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 25.33,
+          "importancia": 36.69,
           "nivel": "prioritaria",
-          "curriculum_order": 245
+          "curriculum_order": 137
         },
         {
           "id": "3_4.maio.s2.toothbrush",
@@ -143,9 +125,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 18.08,
           "nivel": "prioritaria",
-          "curriculum_order": 246
+          "curriculum_order": 138
         },
         {
           "id": "2_3.maio.s1.toothpaste",
@@ -161,9 +143,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 17.72,
           "nivel": "prioritaria",
-          "curriculum_order": 247
+          "curriculum_order": 139
         },
         {
           "id": "3_4.abril.s1.open",
@@ -179,113 +161,9 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 64.21,
+          "importancia": 60.32,
           "nivel": "prioritaria",
-          "curriculum_order": 248
-        },
-        {
-          "id": "3_4.outubro.s2.teeth",
-          "en": "Teeth",
-          "gl": "Dentes",
-          "es": "Dientes",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Amosar os dentes cun sorriso grande",
-            "es": "Enseñar los dientes con una sonrisa grande"
-          },
-          "lamina": "pal_teeth",
-          "steam_pillar": "maths",
-          "curriculum_block": "core_noun",
-          "semantic_field": "numbers_measure",
-          "importancia": 19.61,
-          "nivel": "frecuente",
-          "curriculum_order": 249
-        },
-        {
-          "id": "5_6.setembro.s2.challenge",
-          "en": "Challenge",
-          "gl": "Desafío",
-          "es": "Desafío",
-          "tprAction": {
-            "gl": "Poñer os puños fortes",
-            "es": "Poner los puños fuertes"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 41.18,
-          "nivel": "complementaria",
-          "curriculum_order": 250
-        },
-        {
-          "id": "5_6.novembro.s2.total",
-          "en": "Total",
-          "gl": "Total",
-          "es": "Total",
-          "tprAction": {
-            "gl": "Xuntar todos os dedos",
-            "es": "Juntar todos los dedos"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.74,
-          "nivel": "complementaria",
-          "curriculum_order": 251
-        },
-        {
-          "id": "3_4.abril.s3.land",
-          "en": "Land",
-          "gl": "Pousarse",
-          "es": "Posarse",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Baixar os brazos amodo e pousarse no chan",
-            "es": "Bajar los brazos despacio y posarse en el suelo"
-          },
-          "lamina": "pal_land_action",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 42.62,
-          "nivel": "complementaria",
-          "curriculum_order": 252
-        },
-        {
-          "id": "5_6.febreiro.s2.direct",
-          "en": "Direct",
-          "gl": "Dirixir",
-          "es": "Dirigir",
-          "tprAction": {
-            "gl": "Mover os brazos dando ordes",
-            "es": "Mover los brazos dando órdenes"
-          },
-          "category": "verb",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 41.72,
-          "nivel": "complementaria",
-          "curriculum_order": 253
-        },
-        {
-          "id": "3_4.maio.s4.imagine",
-          "en": "Imagine",
-          "gl": "Imaxinar",
-          "es": "Imaginar",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Pechar os ollos e sorrir pensando",
-            "es": "Cerrar los ojos y sonreír pensando"
-          },
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 40.44,
-          "nivel": "complementaria",
-          "curriculum_order": 254
+          "curriculum_order": 140
         }
       ]
     },
@@ -310,8 +188,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 28.74,
-          "curriculum_order": 255,
+          "importancia": 54.14,
+          "curriculum_order": 141,
           "lamina": "pal_cur_toy_boat"
         },
         {
@@ -328,8 +206,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 31.69,
-          "curriculum_order": 256,
+          "importancia": 37.67,
+          "curriculum_order": 142,
           "lamina": "pal_cur_pool"
         },
         {
@@ -346,9 +224,9 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "food_table",
-          "importancia": 50.77,
+          "importancia": 52.21,
           "nivel": "prioritaria",
-          "curriculum_order": 257
+          "curriculum_order": 143
         },
         {
           "id": "3_4.xuno.s1.swim",
@@ -364,44 +242,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.49,
+          "importancia": 40.47,
           "nivel": "prioritaria",
-          "curriculum_order": 258
-        },
-        {
-          "id": "4_5.maio.s1.result",
-          "en": "Result",
-          "gl": "Resultado",
-          "es": "Resultado",
-          "tprAction": {
-            "gl": "Amosar o resultado cos dedos",
-            "es": "Enseñar el resultado con los dedos"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.53,
-          "nivel": "complementaria",
-          "curriculum_order": 259
-        },
-        {
-          "id": "4_5.febreiro.s1.act",
-          "en": "Act",
-          "gl": "Actuar",
-          "es": "Actuar",
-          "tprAction": {
-            "gl": "Facer un personaxe con todo o corpo",
-            "es": "Hacer un personaje con todo el cuerpo"
-          },
-          "category": "verb",
-          "lamina": "pal_act",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 33.87,
-          "nivel": "complementaria",
-          "curriculum_order": 260
+          "curriculum_order": 144
         }
       ]
     },
@@ -426,8 +269,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 36.98,
-          "curriculum_order": 261,
+          "importancia": 36.06,
+          "curriculum_order": 145,
           "lamina": "pal_cur_clothes"
         },
         {
@@ -444,9 +287,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 41.44,
+          "importancia": 47.58,
           "nivel": "prioritaria",
-          "curriculum_order": 262
+          "curriculum_order": 146
         },
         {
           "id": "2_3.maio.s4.shirt",
@@ -462,8 +305,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 35.13,
-          "curriculum_order": 263,
+          "importancia": 44.77,
+          "curriculum_order": 147,
           "lamina": "pal_cur_shirt"
         },
         {
@@ -480,62 +323,9 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 23.72,
-          "curriculum_order": 264,
+          "importancia": 39.77,
+          "curriculum_order": 148,
           "lamina": "pal_cur_t_shirt"
-        },
-        {
-          "id": "5_6.setembro.s3.solution",
-          "en": "Solution",
-          "gl": "Solución",
-          "es": "Solución",
-          "tprAction": {
-            "gl": "Chiscar os dedos",
-            "es": "Chasquear los dedos"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 34.53,
-          "nivel": "complementaria",
-          "curriculum_order": 265
-        },
-        {
-          "id": "3_4.maio.s3.serve",
-          "en": "Serve",
-          "gl": "Servir",
-          "es": "Servir",
-          "category": "verb",
-          "tprAction": {
-            "gl": "Servir comida imaxinaria nos pratos do grupo",
-            "es": "Servir comida imaginaria en los platos del grupo"
-          },
-          "lamina": "pal_serve",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 29.76,
-          "nivel": "complementaria",
-          "curriculum_order": 266
-        },
-        {
-          "id": "4_5.maio.s2.flow",
-          "en": "Flow",
-          "gl": "Fluír",
-          "es": "Fluir",
-          "tprAction": {
-            "gl": "Mover as mans suaves",
-            "es": "Mover las manos suaves"
-          },
-          "category": "verb",
-          "lamina": "pal_flow",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 27.43,
-          "nivel": "complementaria",
-          "curriculum_order": 267
         }
       ]
     }

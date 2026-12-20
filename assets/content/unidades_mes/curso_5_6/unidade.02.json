@@ -15,9 +15,6 @@
       "ref": "3_4.novembro.s1.leaf"
     },
     {
-      "ref": "3_4.marzo.s2.hoop"
-    },
-    {
       "ref": "3_4.decembro.s4.count"
     },
     {
@@ -25,17 +22,20 @@
     },
     {
       "ref": "3_4.setembro.s1.friend"
+    },
+    {
+      "ref": "3_4.outubro.s2.see"
     }
   ],
   "descriptivas": [
     {
-      "ref": "3_4.xuno.s1.rough"
-    },
-    {
-      "ref": "3_4.marzo.s3.smooth"
-    },
-    {
       "ref": "3_4.novembro.s1.brown"
+    },
+    {
+      "ref": "3_4.abril.s2.alive"
+    },
+    {
+      "ref": "3_4.decembro.s3.tired"
     }
   ],
   "formulas": [
@@ -43,7 +43,7 @@
       "ref": "frase.formula.here-you-are"
     },
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.maio.s2.bath-time"
     }
   ],
   "estructura": {
@@ -57,17 +57,14 @@
     {
       "ref": "frase.cmd.outubro.6i.01",
       "usa": [
-        "3_4.xuno.s1.rough",
         "3_4.novembro.s1.leaf",
         "3_4.novembro.s1.brown",
-        "3_4.marzo.s2.hoop",
         "frase.estructura.into"
       ]
     },
     {
       "ref": "frase.cmd.outubro.6i.02",
       "usa": [
-        "3_4.marzo.s3.smooth",
         "3_4.novembro.s1.leaf",
         "3_4.setembro.s1.friend"
       ]
@@ -77,8 +74,7 @@
       "usa": [
         "3_4.decembro.s4.count",
         "3_4.novembro.s1.leaf",
-        "3_4.outubro.s1.jump",
-        "3_4.marzo.s2.hoop"
+        "3_4.outubro.s1.jump"
       ]
     }
   ],

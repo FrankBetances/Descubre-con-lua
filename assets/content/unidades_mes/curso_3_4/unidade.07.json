@@ -21,19 +21,19 @@
       "ref": "3_4.outubro.s4.tall"
     },
     {
-      "ref": "3_4.novembro.s3.dig"
+      "ref": "3_4.marzo.s2.line"
     },
     {
-      "ref": "3_4.abril.s2.soil"
+      "ref": "3_4.xaneiro.s4.draw"
     }
   ],
   "descriptivas": [],
   "formulas": [
     {
-      "ref": "3_4.marzo.s3.yes-please"
+      "ref": "3_4.xuno.s4.goodbye"
     },
     {
-      "ref": "3_4.marzo.s3.no-thank-you"
+      "ref": "3_4.setembro.s1.hello"
     }
   ],
   "estructura": null,
@@ -54,8 +54,8 @@
     {
       "ref": "frase.cmd.marzo.4i.03",
       "usa": [
-        "3_4.novembro.s3.dig",
-        "3_4.abril.s2.soil"
+        "3_4.abril.s2.seed",
+        "3_4.outubro.s1.small"
       ]
     }
   ],
@@ -66,11 +66,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.novembro.s3.dig",
-    "b": "3_4.febreiro.s1.dog",
+    "a": "3_4.abril.s2.seed",
+    "b": "3_4.marzo.s2.line",
     "nota": {
-      "gl": "A «i» curta de «dig» fronte á «a» ben aberta de «dog»: dilas ti, unha detrás da outra.",
-      "es": "La «i» corta de «dig» frente a la «a» bien abierta de «dog»: dilas tú, una detrás de otra."
+      "gl": "«Seed» empeza polo son da «s» e «Line» polo da «l». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Seed» empieza por el sonido de la «s» y «Line» por el de la «l». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

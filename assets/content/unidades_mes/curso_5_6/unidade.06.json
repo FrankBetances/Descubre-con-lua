@@ -12,19 +12,19 @@
   "cancion": null,
   "nucleo": [
     {
-      "ref": "3_4.outubro.s3.arms-up"
-    },
-    {
       "ref": "3_4.febreiro.s4.costume"
     },
     {
       "ref": "3_4.marzo.s2.shape"
     },
     {
-      "ref": "4_5.outubro.s1.statue"
+      "ref": "5_6.febreiro.s1.joke"
     },
     {
-      "ref": "5_6.marzo.s2.copy-my-movements"
+      "ref": "5_6.febreiro.s1.funny-song"
+    },
+    {
+      "ref": "5_6.febreiro.s1.same-sound"
     }
   ],
   "descriptivas": [
@@ -32,18 +32,18 @@
       "ref": "4_5.xaneiro.s1.left"
     },
     {
-      "ref": "4_5.outubro.s1.motionless"
+      "ref": "3_4.marzo.s4.low"
     },
     {
-      "ref": "4_5.febreiro.s1.dramatic"
+      "ref": "4_5.xaneiro.s1.opposite"
     }
   ],
   "formulas": [
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "5_6.febreiro.s2.it-s-your-turn-to-direct"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
@@ -57,22 +57,20 @@
     {
       "ref": "frase.cmd.febreiro.6i.01",
       "usa": [
-        "3_4.outubro.s3.arms-up",
         "4_5.xaneiro.s1.left"
       ]
     },
     {
       "ref": "frase.cmd.febreiro.6i.02",
       "usa": [
-        "3_4.setembro.s2.your-turn",
-        "4_5.outubro.s1.statue"
+        "3_4.febreiro.s4.costume",
+        "3_4.marzo.s2.shape"
       ]
     },
     {
       "ref": "frase.cmd.febreiro.6i.03",
       "usa": [
-        "3_4.marzo.s2.shape",
-        "5_6.marzo.s2.copy-my-movements"
+        "3_4.marzo.s2.shape"
       ]
     }
   ],
@@ -87,11 +85,11 @@
     }
   ],
   "contraste": {
-    "a": "2_3.marzo.s2.chop",
-    "b": "2_3.xaneiro.s3.shop",
+    "a": "3_4.marzo.s2.shape",
+    "b": "5_6.febreiro.s1.joke",
     "nota": {
-      "gl": "«chop» empeza cun golpe, «ch», e «shop», cun «xx» longo e suave de pedir silencio. Dilas ti, unha detrás da outra.",
-      "es": "«chop» empieza con un golpe, «ch», y «shop», con un «sh» largo y suave de pedir silencio. Dilas tú, una detrás de otra."
+      "gl": "«Shape» empeza polo son da «s» e «Joke» polo da «j». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Shape» empieza por el sonido de la «s» y «Joke» por el de la «j». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [
@@ -104,9 +102,7 @@
       "es": "Copia la postura de la tarjeta"
     }
   ],
-  "reactivar": [
-    "3_4.abril.s4.balance"
-  ],
+  "reactivar": [],
   "hogar": {
     "momento": {
       "gl": "Ao preparar unha saída ou a mochila",

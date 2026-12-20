@@ -21,10 +21,10 @@
       "ref": "3_4.xaneiro.s2.stomp"
     },
     {
-      "ref": "3_4.outubro.s4.tiptoe"
+      "ref": "3_4.decembro.s2.light"
     },
     {
-      "ref": "3_4.decembro.s2.light"
+      "ref": "3_4.decembro.s1.winter"
     }
   ],
   "descriptivas": [],
@@ -33,7 +33,7 @@
       "ref": "frase.formula.help-me-please"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "3_4.xuno.s4.goodbye"
     }
   ],
   "estructura": null,
@@ -54,7 +54,6 @@
     {
       "ref": "frase.cmd.decembro.4i.03",
       "usa": [
-        "3_4.outubro.s4.tiptoe",
         "3_4.decembro.s2.light"
       ]
     }

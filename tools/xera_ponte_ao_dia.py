@@ -275,6 +275,17 @@ def xerar(fonte: dict):
     palabras, soltas, frases = cargar_traxecto()
     asembleas = cargar_asembleas() + cargar_contos()
     revision = fonte.get('revision', {})
+    # O-20261220-2: unha decisión sobre unha palabra que saíu das listas por
+    # ser doutra idade pasa a «archivadas», co seu motivo, sen borrala.
+    _arq = {p['id'] for v in json.loads((Path(__file__).resolve().parent / 'curriculo'
+            / 'archivo_palabras_fuera_de_edad.json').read_text(encoding='utf-8')).values() for p in v}
+    for _tipo in ('excluir', 'engadir', 'adaptar'):
+        for _d in list(revision.get(_tipo, [])):
+            if _d.get('palabra') in _arq:
+                revision[_tipo].remove(_d)
+                revision.setdefault('archivadas', []).append(
+                    {**_d, 'decision': _tipo,
+                     'arquivada': 'a palabra saíu das listas por ser doutra idade (O-20261220-2)'})
     ids_das_ordes = {c['id'] for a in asembleas for c in a['ordes']}
 
     fallos = []
@@ -353,11 +364,29 @@ def xerar(fonte: dict):
                 if pid not in do_curso:
                     do_curso.append(pid)
 
-    for e in excluir - usadas_excluir:
+    # O-20261220-2: unha decisión sobre unha palabra que saíu das listas por
+    # ser doutra idade non sobra por erro: pasa a «archivadas», co seu motivo,
+    # sen borrala (tools/curriculo/archivo_palabras_fuera_de_edad.json).
+    arquivo = {p['id'] for v in json.loads((Path(__file__).resolve().parent / 'curriculo'
+               / 'archivo_palabras_fuera_de_edad.json').read_text(encoding='utf-8')).values() for p in v}
+    rev = fonte.setdefault('revision', {})
+    for e in sorted(excluir - usadas_excluir):
+        if e[1] in arquivo:
+            for d in list(rev.get('excluir', [])):
+                if (d.get('orde'), d.get('palabra')) == e:
+                    rev['excluir'].remove(d)
+                    rev.setdefault('archivadas', []).append({**d, 'decision': 'excluir', 'arquivada': 'a palabra saíu das listas por ser doutra idade (O-20261220-2)'})
+            continue
         fallos.append(
             f'revision.excluir: {e[0]}/{e[1]} xa non sae do cruce; '
             'sobra esta decisión')
-    for pid in set(adaptar) - usadas:
+    for pid in sorted(set(adaptar) - usadas):
+        if pid in arquivo:
+            for d in list(rev.get('adaptar', [])):
+                if d.get('palabra') == pid:
+                    rev['adaptar'].remove(d)
+                    rev.setdefault('archivadas', []).append({**d, 'decision': 'adaptar', 'arquivada': 'a palabra saíu das listas por ser doutra idade (O-20261220-2)'})
+            continue
         fallos.append(
             f'revision.adaptar: {pid} non está en ningunha lista; '
             'sobra esta decisión')

@@ -26,8 +26,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 54.98,
-          "curriculum_order": 532,
+          "importancia": 56.19,
+          "curriculum_order": 130,
           "lamina": "pal_cur_before"
         },
         {
@@ -44,8 +44,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 60.48,
-          "curriculum_order": 533,
+          "importancia": 57.9,
+          "curriculum_order": 131,
           "lamina": "pal_cur_after"
         },
         {
@@ -62,8 +62,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 42.87,
-          "curriculum_order": 534,
+          "importancia": 37.14,
+          "curriculum_order": 132,
           "lamina": "pal_cur_lunch"
         },
         {
@@ -81,294 +81,8 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 39.67,
-          "curriculum_order": 535,
+          "curriculum_order": 133,
           "lamina": "pal_cur_use"
-        },
-        {
-          "id": "0_2.maio.s3.dry-off",
-          "en": "Dry off",
-          "gl": "Secarse",
-          "es": "Secarse",
-          "tprAction": {
-            "gl": "Secar as mans fregando",
-            "es": "Secarse las manos frotando"
-          },
-          "category": "verb",
-          "lamina": "pal_dry_off",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 52.53,
-          "nivel": "frecuente",
-          "curriculum_order": 536
-        },
-        {
-          "id": "0_2.outubro.s2.warm-hands",
-          "en": "Warm hands",
-          "gl": "Mans quentes",
-          "es": "Manos calientes",
-          "tprAction": {
-            "gl": "Fregar as mans e pousalas na barriga",
-            "es": "Frotar las manos y posarlas en la barriga"
-          },
-          "category": "adjective",
-          "lamina": "pal_warm_hands",
-          "steam_pillar": "science",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "body_care",
-          "importancia": 52.35,
-          "nivel": "frecuente",
-          "curriculum_order": 537
-        },
-        {
-          "id": "0_2.maio.s3.tidy-face",
-          "en": "Clean face",
-          "gl": "Cara limpa",
-          "es": "Cara limpia",
-          "tprAction": {
-            "gl": "Amosar a cara limpa no espello",
-            "es": "Enseñar la cara limpia en el espejo"
-          },
-          "category": "adjective",
-          "lamina": "pal_clean_face",
-          "steam_pillar": "technology",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "body_care",
-          "importancia": 51.42,
-          "nivel": "frecuente",
-          "curriculum_order": 538
-        },
-        {
-          "id": "2_3.febreiro.s3.seal",
-          "en": "Seal",
-          "gl": "Foca",
-          "es": "Foca",
-          "tprAction": {
-            "gl": "Bater as mans coma aletas",
-            "es": "Golpear las manos como aletas"
-          },
-          "category": "noun",
-          "lamina": "pal_seal",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 33.44,
-          "nivel": "complementaria",
-          "curriculum_order": 539
-        },
-        {
-          "id": "4_5.febreiro.s2.fairy",
-          "en": "Fairy",
-          "gl": "Fada",
-          "es": "Hada",
-          "tprAction": {
-            "gl": "Bater as mans coma ás pequenas",
-            "es": "Batir las manos como alas pequeñas"
-          },
-          "category": "noun",
-          "lamina": "pal_fairy",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 31.9,
-          "nivel": "complementaria",
-          "curriculum_order": 540
-        },
-        {
-          "id": "5_6.febreiro.s3.harmony",
-          "en": "Harmony",
-          "gl": "Harmonía",
-          "es": "Armonía",
-          "tprAction": {
-            "gl": "Xuntar as mans suavemente",
-            "es": "Juntar las manos suavemente"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 22.04,
-          "nivel": "complementaria",
-          "curriculum_order": 541
-        },
-        {
-          "id": "4_5.outubro.s4.pause",
-          "en": "Pause",
-          "gl": "Pausa",
-          "es": "Pausa",
-          "tprAction": {
-            "gl": "Parar coas mans abertas",
-            "es": "Parar con las manos abiertas"
-          },
-          "category": "noun",
-          "lamina": "pal_pause",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 21.27,
-          "nivel": "complementaria",
-          "curriculum_order": 542
-        },
-        {
-          "id": "0_2.maio.s2.soap-up",
-          "en": "Soap up",
-          "gl": "Enxaboar",
-          "es": "Enjabonar",
-          "tprAction": {
-            "gl": "Enxaboar as mans do bebé",
-            "es": "Enjabonar las manos del bebé"
-          },
-          "category": "verb",
-          "lamina": "pal_soap_up",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 49.16,
-          "nivel": "complementaria",
-          "curriculum_order": 543
-        },
-        {
-          "id": "4_5.maio.s2.splash-down",
-          "en": "Splash down",
-          "gl": "Caer salpicando",
-          "es": "Caer salpicando",
-          "tprAction": {
-            "gl": "Baixar as mans e abrilas",
-            "es": "Bajar las manos y abrirlas"
-          },
-          "category": "verb",
-          "lamina": "pal_splash_down",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 47.18,
-          "nivel": "complementaria",
-          "curriculum_order": 544
-        },
-        {
-          "id": "4_5.abril.s2.dry-wings",
-          "en": "Dry wings",
-          "gl": "Secar as ás",
-          "es": "Secar las alas",
-          "tprAction": {
-            "gl": "Abrir os brazos ao sol",
-            "es": "Abrir los brazos al sol"
-          },
-          "category": "verb",
-          "lamina": "pal_dry_wings",
-          "steam_pillar": "science",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 45.78,
-          "nivel": "complementaria",
-          "curriculum_order": 545
-        },
-        {
-          "id": "0_2.maio.s3.wipe-clean",
-          "en": "Wipe clean",
-          "gl": "Limpar",
-          "es": "Limpiar",
-          "tprAction": {
-            "gl": "Pasar o pano pola cara",
-            "es": "Pasar el paño por la cara"
-          },
-          "category": "verb",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "daily_routines",
-          "importancia": 34.39,
-          "nivel": "complementaria",
-          "curriculum_order": 546
-        },
-        {
-          "id": "2_3.marzo.s2.blend",
-          "en": "Blend",
-          "gl": "Triturar",
-          "es": "Batir",
-          "tprAction": {
-            "gl": "Xirar as mans coma unha batedora",
-            "es": "Girar las manos como una batidora"
-          },
-          "category": "verb",
-          "lamina": "pal_blend",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 23.46,
-          "nivel": "complementaria",
-          "curriculum_order": 547
-        },
-        {
-          "id": "4_5.marzo.s3.boil",
-          "en": "Boil",
-          "gl": "Cocer",
-          "es": "Hervir",
-          "tprAction": {
-            "gl": "Facer burbullas coas mans",
-            "es": "Hacer burbujas con las manos"
-          },
-          "category": "verb",
-          "lamina": "pal_boil",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 20.08,
-          "nivel": "complementaria",
-          "curriculum_order": 548
-        },
-        {
-          "id": "0_2.maio.s2.squeaky-clean",
-          "en": "Squeaky clean",
-          "gl": "Limpísimo",
-          "es": "Limpísimo",
-          "tprAction": {
-            "gl": "Fregar a man ata que «chía»",
-            "es": "Frotar la mano hasta que «chirría»"
-          },
-          "category": "adjective",
-          "lamina": "pal_squeaky_clean",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 40.17,
-          "nivel": "complementaria",
-          "curriculum_order": 549
-        },
-        {
-          "id": "4_5.abril.s4.tidy-beach",
-          "en": "Clean beach",
-          "gl": "Praia limpa",
-          "es": "Playa limpia",
-          "tprAction": {
-            "gl": "Amosar a man baleira",
-            "es": "Enseñar la mano vacía"
-          },
-          "category": "adjective",
-          "lamina": "pal_clean_beach",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "daily_routines",
-          "importancia": 39.87,
-          "nivel": "complementaria",
-          "curriculum_order": 550
-        },
-        {
-          "id": "0_2.novembro.s1.bumpy-walnut",
-          "en": "Bumpy walnut",
-          "gl": "Noz rugosa",
-          "es": "Nuez rugosa",
-          "tprAction": {
-            "gl": "Rodar unha noz entre as mans",
-            "es": "Rodar una nuez entre las manos"
-          },
-          "category": "adjective",
-          "lamina": "pal_bumpy_walnut",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 14.4,
-          "nivel": "complementaria",
-          "curriculum_order": 551
         }
       ]
     },
@@ -395,7 +109,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.77,
           "nivel": "prioritaria",
-          "curriculum_order": 552
+          "curriculum_order": 134
         },
         {
           "id": "3_4.maio.s2.bathroom",
@@ -411,8 +125,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 8.67,
-          "curriculum_order": 553,
+          "importancia": 13.01,
+          "curriculum_order": 135,
           "lamina": "pal_cur_bathroom"
         },
         {
@@ -431,7 +145,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "prioritaria",
-          "curriculum_order": 554
+          "curriculum_order": 136
         },
         {
           "id": "2_3.maio.s2.brush-head",
@@ -447,239 +161,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 21.87,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 555
-        },
-        {
-          "id": "0_2.abril.s3.pop-out",
-          "en": "Pop out",
-          "gl": "Asomar",
-          "es": "Asomar",
-          "tprAction": {
-            "gl": "Sacar un dedo do puño",
-            "es": "Sacar un dedo del puño"
-          },
-          "category": "verb",
-          "lamina": "pal_pop_out",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 53.32,
-          "nivel": "frecuente",
-          "curriculum_order": 556
-        },
-        {
-          "id": "0_2.febreiro.s3.pop-up",
-          "en": "Pop up",
-          "gl": "Aparecer de súpeto",
-          "es": "Aparecer de golpe",
-          "tprAction": {
-            "gl": "Erguerse de súpeto detrás do sofá",
-            "es": "Aparecer de golpe detrás del sofá"
-          },
-          "category": "verb",
-          "lamina": "pal_pop_up",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 53.32,
-          "nivel": "frecuente",
-          "curriculum_order": 557
-        },
-        {
-          "id": "4_5.abril.s2.glossy-black",
-          "en": "Glossy black",
-          "gl": "Negro brillante",
-          "es": "Negro brillante",
-          "tprAction": {
-            "gl": "Pasar a man polo cabelo",
-            "es": "Pasar la mano por el pelo"
-          },
-          "category": "adjective",
-          "lamina": "pal_glossy_black",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "colors_shapes",
-          "importancia": 50.12,
-          "nivel": "frecuente",
-          "curriculum_order": 558
-        },
-        {
-          "id": "0_2.novembro.s1.cotton",
-          "en": "Cotton",
-          "gl": "Algodón",
-          "es": "Algodón",
-          "tprAction": {
-            "gl": "Pasar un algodón pola meixela",
-            "es": "Pasar un algodón por la mejilla"
-          },
-          "category": "noun",
-          "lamina": "pal_cotton",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 30.59,
-          "nivel": "complementaria",
-          "curriculum_order": 559
-        },
-        {
-          "id": "4_5.abril.s1.cliff",
-          "en": "Cliff",
-          "gl": "Cantil",
-          "es": "Acantilado",
-          "tprAction": {
-            "gl": "Poñer a man vertical",
-            "es": "Poner la mano vertical"
-          },
-          "category": "noun",
-          "lamina": "pal_cliff",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 29.81,
-          "nivel": "complementaria",
-          "curriculum_order": 560
-        },
-        {
-          "id": "2_3.outubro.s4.sole",
-          "en": "Sole",
-          "gl": "Planta do pé",
-          "es": "Planta del pie",
-          "tprAction": {
-            "gl": "Tocar a planta do pé",
-            "es": "Tocar la planta del pie"
-          },
-          "category": "noun",
-          "lamina": "pal_sole",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 27.64,
-          "nivel": "complementaria",
-          "curriculum_order": 561
-        },
-        {
-          "id": "0_2.setembro.s2.uncle",
-          "en": "Uncle",
-          "gl": "Tío",
-          "es": "Tío",
-          "tprAction": {
-            "gl": "Sinalar a foto do tío",
-            "es": "Señalar la foto del tío"
-          },
-          "category": "noun",
-          "lamina": "pal_uncle",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.42,
-          "nivel": "complementaria",
-          "curriculum_order": 562
-        },
-        {
-          "id": "0_2.outubro.s1.forehead",
-          "en": "Forehead",
-          "gl": "Fronte",
-          "es": "Frente",
-          "tprAction": {
-            "gl": "Bicar a fronte do bebé",
-            "es": "Besar la frente del bebé"
-          },
-          "category": "noun",
-          "lamina": "pal_forehead",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 23.86,
-          "nivel": "complementaria",
-          "curriculum_order": 563
-        },
-        {
-          "id": "5_6.febreiro.s1.poem",
-          "en": "Poem",
-          "gl": "Poema",
-          "es": "Poema",
-          "tprAction": {
-            "gl": "Recitar movendo a man",
-            "es": "Recitar moviendo la mano"
-          },
-          "category": "noun",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 23.02,
-          "nivel": "complementaria",
-          "curriculum_order": 564
-        },
-        {
-          "id": "3_4.setembro.s3.gentle",
-          "en": "Gentle",
-          "gl": "Agarimoso, agarimosa",
-          "es": "Cariñoso, cariñosa",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Pasar a man con agarimo polo ombro do compañeiro",
-            "es": "Pasar la mano con cariño por el hombro del compañero"
-          },
-          "lamina": "pal_gentle",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 43.31,
-          "nivel": "complementaria",
-          "curriculum_order": 565
-        },
-        {
-          "id": "0_2.setembro.s1.precious",
-          "en": "Precious",
-          "gl": "Precioso",
-          "es": "Precioso",
-          "tprAction": {
-            "gl": "Acariñar a man do bebé",
-            "es": "Acariciar la mano del bebé"
-          },
-          "category": "adjective",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 27.08,
-          "nivel": "complementaria",
-          "curriculum_order": 566
-        },
-        {
-          "id": "0_2.outubro.s2.tender",
-          "en": "Tender",
-          "gl": "Tenro",
-          "es": "Tierno",
-          "tprAction": {
-            "gl": "Bicar a man con tenrura",
-            "es": "Besar la mano con ternura"
-          },
-          "category": "adjective",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 21.9,
-          "nivel": "complementaria",
-          "curriculum_order": 567
-        },
-        {
-          "id": "2_3.setembro.s3.sorted",
-          "en": "Sorted",
-          "gl": "Clasificado",
-          "es": "Clasificado",
-          "tprAction": {
-            "gl": "Xuntar ceras da mesma cor",
-            "es": "Juntar ceras del mismo color"
-          },
-          "category": "adjective",
-          "steam_pillar": "arts",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 20.08,
-          "nivel": "complementaria",
-          "curriculum_order": 568
+          "curriculum_order": 137
         }
       ]
     },
@@ -704,8 +188,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 47.87,
-          "curriculum_order": 569,
+          "importancia": 48.28,
+          "curriculum_order": 138,
           "lamina": "pal_fork"
         },
         {
@@ -722,8 +206,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 0.0,
-          "curriculum_order": 570,
+          "importancia": 8.67,
+          "curriculum_order": 139,
           "lamina": "pal_cur_chopsticks"
         },
         {
@@ -740,8 +224,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 15.47,
-          "curriculum_order": 571,
+          "importancia": 24.14,
+          "curriculum_order": 140,
           "lamina": "pal_cur_knife"
         },
         {
@@ -758,205 +242,9 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 43.71,
-          "curriculum_order": 572,
+          "importancia": 46.65,
+          "curriculum_order": 141,
           "lamina": "pal_cur_dinner"
-        },
-        {
-          "id": "0_2.marzo.s1.blue-cup",
-          "en": "Blue cup",
-          "gl": "Vaso azul",
-          "es": "Vaso azul",
-          "tprAction": {
-            "gl": "Amosar o vaso azul",
-            "es": "Enseñar el vaso azul"
-          },
-          "category": "noun",
-          "lamina": "pal_blue_cup",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "food_table",
-          "importancia": 56.41,
-          "nivel": "frecuente",
-          "curriculum_order": 573
-        },
-        {
-          "id": "2_3.abril.s3.soft-voice",
-          "en": "Soft voice",
-          "gl": "Voz suave",
-          "es": "Voz suave",
-          "tprAction": {
-            "gl": "Falar moi suave",
-            "es": "Hablar muy suave"
-          },
-          "category": "noun",
-          "steam_pillar": "arts",
-          "curriculum_block": "core_noun",
-          "semantic_field": "daily_routines",
-          "importancia": 52.17,
-          "nivel": "frecuente",
-          "curriculum_order": 574
-        },
-        {
-          "id": "2_3.novembro.s3.stomp-around",
-          "en": "Stomp around",
-          "gl": "Pisar forte arredor",
-          "es": "Pisar fuerte alrededor",
-          "tprAction": {
-            "gl": "Pisar forte dando unha volta",
-            "es": "Pisar fuerte dando una vuelta"
-          },
-          "category": "verb",
-          "lamina": "pal_stomp_around",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 55.99,
-          "nivel": "frecuente",
-          "curriculum_order": 575
-        },
-        {
-          "id": "0_2.outubro.s1.wrist",
-          "en": "Wrist",
-          "gl": "Boneca",
-          "es": "Muñeca",
-          "tprAction": {
-            "gl": "Rodear a boneca cos dedos",
-            "es": "Rodear la muñeca con los dedos"
-          },
-          "category": "noun",
-          "lamina": "pal_wrist",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 22.74,
-          "nivel": "complementaria",
-          "curriculum_order": 576
-        },
-        {
-          "id": "5_6.outubro.s3.spine",
-          "en": "Spine",
-          "gl": "Columna",
-          "es": "Columna",
-          "tprAction": {
-            "gl": "Pasar a man polas costas",
-            "es": "Pasar la mano por la espalda"
-          },
-          "category": "noun",
-          "lamina": "pal_spine",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 20.78,
-          "nivel": "complementaria",
-          "curriculum_order": 577
-        },
-        {
-          "id": "4_5.xaneiro.s2.crawl-under",
-          "en": "Crawl under",
-          "gl": "Gatear por debaixo",
-          "es": "Gatear por debajo",
-          "tprAction": {
-            "gl": "Gatear baixo a mesa",
-            "es": "Gatear bajo la mesa"
-          },
-          "category": "verb",
-          "lamina": "pal_crawl_under",
-          "steam_pillar": "maths",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 39.95,
-          "nivel": "complementaria",
-          "curriculum_order": 578
-        },
-        {
-          "id": "2_3.outubro.s2.spin-around",
-          "en": "Spin around",
-          "gl": "Dar a volta",
-          "es": "Darse la vuelta",
-          "tprAction": {
-            "gl": "Xirar sobre un pé",
-            "es": "Girar sobre un pie"
-          },
-          "category": "verb",
-          "lamina": "pal_spin_around",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "spatial_logic",
-          "importancia": 36.62,
-          "nivel": "complementaria",
-          "curriculum_order": 579
-        },
-        {
-          "id": "5_6.febreiro.s3.conduct",
-          "en": "Conduct",
-          "gl": "Dirixir a música",
-          "es": "Dirigir la música",
-          "tprAction": {
-            "gl": "Mover a batuta ao ritmo",
-            "es": "Mover la batuta al ritmo"
-          },
-          "category": "verb",
-          "lamina": "pal_conduct",
-          "steam_pillar": "arts",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 24.91,
-          "nivel": "complementaria",
-          "curriculum_order": 580
-        },
-        {
-          "id": "5_6.novembro.s1.estimate",
-          "en": "Estimate",
-          "gl": "Estimar",
-          "es": "Estimar",
-          "tprAction": {
-            "gl": "Mover a man dubidando",
-            "es": "Mover la mano dudando"
-          },
-          "category": "verb",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 23.3,
-          "nivel": "complementaria",
-          "curriculum_order": 581
-        },
-        {
-          "id": "4_5.outubro.s3.level",
-          "en": "Level",
-          "gl": "Nivelado",
-          "es": "Nivelado",
-          "tprAction": {
-            "gl": "Poñer os brazos á mesma altura",
-            "es": "Poner los brazos a la misma altura"
-          },
-          "category": "adjective",
-          "lamina": "pal_level",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 34.64,
-          "nivel": "complementaria",
-          "curriculum_order": 582
-        },
-        {
-          "id": "3_4.abril.s3.delicate",
-          "en": "Delicate",
-          "gl": "Delicado, delicada",
-          "es": "Delicado, delicada",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Coller algo moi fráxil coa punta dos dedos",
-            "es": "Coger algo muy frágil con la punta de los dedos"
-          },
-          "lamina": "pal_delicate",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 24.84,
-          "nivel": "complementaria",
-          "curriculum_order": 583
         }
       ]
     },
@@ -981,9 +269,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 53.13,
+          "importancia": 48.79,
           "nivel": "prioritaria",
-          "curriculum_order": 584
+          "curriculum_order": 142
         },
         {
           "id": "3_4.maio.s4.letter",
@@ -1000,7 +288,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 27.92,
-          "curriculum_order": 585,
+          "curriculum_order": 143,
           "lamina": "pal_cur_letter"
         },
         {
@@ -1017,9 +305,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.12,
+          "importancia": 36.39,
           "nivel": "prioritaria",
-          "curriculum_order": 586
+          "curriculum_order": 144
         },
         {
           "id": "3_4.maio.s4.word",
@@ -1034,134 +322,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.84,
+          "importancia": 36.42,
           "nivel": "prioritaria",
-          "curriculum_order": 587,
+          "curriculum_order": 145,
           "lamina": "pal_cur_word"
-        },
-        {
-          "id": "3_4.maio.s4.giant",
-          "en": "Giant",
-          "gl": "Xigante",
-          "es": "Gigante",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Poñer voz grave e dar pasos pesados",
-            "es": "Poner voz grave y dar pasos pesados"
-          },
-          "lamina": "pal_giant",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 36.55,
-          "nivel": "prioritaria",
-          "curriculum_order": 588
-        },
-        {
-          "id": "3_4.maio.s4.dragon",
-          "en": "Dragon",
-          "gl": "Dragón",
-          "es": "Dragón",
-          "category": "noun",
-          "tprAction": {
-            "gl": "Abrir as ás e soprar suave: fuuu",
-            "es": "Abrir las alas y soplar suave: fuuu"
-          },
-          "lamina": "pal_dragon",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.14,
-          "nivel": "prioritaria",
-          "curriculum_order": 589
-        },
-        {
-          "id": "4_5.febreiro.s2.princess",
-          "en": "Princess",
-          "gl": "Princesa",
-          "es": "Princesa",
-          "tprAction": {
-            "gl": "Facer unha reverencia elegante",
-            "es": "Hacer una reverencia elegante"
-          },
-          "category": "noun",
-          "lamina": "pal_princess",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 15.0,
-          "nivel": "prioritaria",
-          "curriculum_order": 590
-        },
-        {
-          "id": "4_5.marzo.s1.spice",
-          "en": "Spice",
-          "gl": "Especia",
-          "es": "Especia",
-          "tprAction": {
-            "gl": "Botar un pouco de especia cos dedos",
-            "es": "Espolvorear algo con los dedos"
-          },
-          "category": "noun",
-          "lamina": "pal_spice",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 24.35,
-          "nivel": "complementaria",
-          "curriculum_order": 591
-        },
-        {
-          "id": "2_3.xaneiro.s4.load",
-          "en": "Load",
-          "gl": "Cargar",
-          "es": "Cargar",
-          "tprAction": {
-            "gl": "Meter caixas imaxinarias",
-            "es": "Meter cajas imaginarias"
-          },
-          "category": "verb",
-          "lamina": "pal_load",
-          "steam_pillar": "core_language",
-          "curriculum_block": "tpr_verb",
-          "semantic_field": "movement_tpr",
-          "importancia": 25.33,
-          "nivel": "complementaria",
-          "curriculum_order": 592
-        },
-        {
-          "id": "3_4.maio.s4.great",
-          "en": "Great",
-          "gl": "Estupendo, estupenda",
-          "es": "Estupendo, estupenda",
-          "category": "adjective",
-          "tprAction": {
-            "gl": "Levantar os dous polgares",
-            "es": "Levantar los dos pulgares"
-          },
-          "steam_pillar": "maths",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 40.16,
-          "nivel": "complementaria",
-          "curriculum_order": 593
-        },
-        {
-          "id": "4_5.novembro.s2.mighty",
-          "en": "Mighty",
-          "gl": "Poderoso",
-          "es": "Poderoso",
-          "tprAction": {
-            "gl": "Poñer os brazos fortes",
-            "es": "Poner los brazos fuertes"
-          },
-          "category": "adjective",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 21.97,
-          "nivel": "complementaria",
-          "curriculum_order": 594
         }
       ]
     }

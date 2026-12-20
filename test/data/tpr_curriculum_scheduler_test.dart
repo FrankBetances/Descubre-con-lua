@@ -98,7 +98,7 @@ void main() {
     });
 
     test(
-        'en cada curso, diez meses de septiembre a junio, 4 semanas con tema y 4000 huecos totales',
+        'en cada curso, diez meses de septiembre a junio, 4 semanas con tema y palabras de su edad',
         () {
       for (final curso in programa.cursos) {
         expect(curso.meses.map((m) => m.mesCalendario),
@@ -118,7 +118,9 @@ void main() {
         }
         expect(curso.totalPalabras, greaterThan(0), reason: curso.id);
       }
-      expect(programa.totalPalabras, greaterThanOrEqualTo(4000));
+      // O-20261220-2: cada semana solo con palabras de su edad; las demás,
+      // en tools/curriculo/archivo_palabras_fuera_de_edad.json.
+      expect(programa.totalPalabras, 828);
     });
 
     test(
@@ -157,14 +159,13 @@ void main() {
         expect(curso.porCategoria['complex'] ?? 0, 0,
             reason: '$cid sin complejas');
       }
-      // O-20261217-7: las 640 palabras del currículo 2-6 (casi todas nombres)
-      // se suman a las 4.000; las demás categorías se conservan.
+      // O-20261220-2: solo las palabras de su edad en cada curso.
       expect(programa.porCategoria, {
-        'noun': 1614,
-        'verb': 1041,
-        'adjective': 792,
-        'phrase': 478,
-        'complex': 320,
+        'noun': 543,
+        'verb': 191,
+        'adjective': 85,
+        'phrase': 8,
+        'complex': 1,
       });
     });
 
@@ -181,7 +182,7 @@ void main() {
     // sencilla de una edad anterior puede volver como repaso si lo dice
     // «volve»; ninguna otra es nueva dos veces.
     test(
-        'ninguna palabra es nueva dos veces en las 4.000 del trayecto, '
+        'ninguna palabra es nueva dos veces en todo el trayecto, '
         'salvo las que vuelven de una edad anterior', () {
       final vistas = <String, String>{};
       final idsVistos = <String>{};

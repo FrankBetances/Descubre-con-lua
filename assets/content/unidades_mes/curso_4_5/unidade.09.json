@@ -21,21 +21,21 @@
       "ref": "3_4.maio.s4.whisper"
     },
     {
-      "ref": "3_4.maio.s4.secret"
+      "ref": "4_5.maio.s1.test"
     },
     {
-      "ref": "3_4.setembro.s2.all-together"
+      "ref": "4_5.maio.s1.top"
     }
   ],
   "descriptivas": [
     {
-      "ref": "4_5.setembro.s1.fair"
+      "ref": "4_5.febreiro.s3.fair"
     },
     {
-      "ref": "4_5.setembro.s2.sturdy"
+      "ref": "3_4.outubro.s4.heavy"
     },
     {
-      "ref": "4_5.xuno.s3.brave-and-kind"
+      "ref": "3_4.setembro.s2.empty"
     }
   ],
   "formulas": [
@@ -43,7 +43,7 @@
       "ref": "frase.formula.help-me-please"
     },
     {
-      "ref": "4_5.decembro.s4.thank-you-so-much"
+      "ref": "3_4.novembro.s4.more-please"
     }
   ],
   "estructura": {
@@ -57,8 +57,7 @@
     {
       "ref": "frase.cmd.maio.5i.01",
       "usa": [
-        "3_4.setembro.s4.pull",
-        "3_4.setembro.s2.all-together"
+        "3_4.setembro.s4.pull"
       ]
     },
     {
@@ -70,8 +69,7 @@
     {
       "ref": "frase.cmd.maio.5i.03",
       "usa": [
-        "3_4.maio.s4.whisper",
-        "3_4.maio.s4.secret"
+        "3_4.maio.s4.whisper"
       ]
     }
   ],

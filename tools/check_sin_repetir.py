@@ -179,6 +179,11 @@ def palabras_del_banco() -> set[str]:
         for semana in json.loads(fichero.read_text(encoding="utf-8"))["semanas"]:
             for palabra in semana["palabras"]:
                 banco.add(_limpia(palabra["en"]))
+    # O-20261220-2: las de 0-2 archivadas de las listas de 2-6 siguen en 0-2.
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).resolve().parent / "curriculo"))
+    import archivo_0_2
+    banco |= {_limpia(p["en"]) for p in archivo_0_2.entradas()}
     return banco
 
 

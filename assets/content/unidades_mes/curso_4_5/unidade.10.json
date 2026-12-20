@@ -15,9 +15,6 @@
       "ref": "3_4.xuno.s1.sea"
     },
     {
-      "ref": "3_4.xuno.s1.waves"
-    },
-    {
       "ref": "3_4.marzo.s4.shake"
     },
     {
@@ -25,17 +22,20 @@
     },
     {
       "ref": "3_4.xuno.s1.fish"
+    },
+    {
+      "ref": "4_5.xuno.s1.fishing"
     }
   ],
   "descriptivas": [
     {
-      "ref": "3_4.setembro.s3.calm"
+      "ref": "3_4.abril.s4.last"
     },
     {
-      "ref": "4_5.maio.s2.rushing"
+      "ref": "3_4.outubro.s3.fast"
     },
     {
-      "ref": "4_5.abril.s3.deep-blue"
+      "ref": "3_4.outubro.s4.tall"
     }
   ],
   "formulas": [
@@ -43,7 +43,7 @@
       "ref": "3_4.xuno.s4.goodbye"
     },
     {
-      "ref": "4_5.xuno.s3.thank-you-for-everything"
+      "ref": "3_4.novembro.s4.more-please"
     }
   ],
   "estructura": {
@@ -57,16 +57,14 @@
     {
       "ref": "frase.cmd.xuno.5i.01",
       "usa": [
-        "3_4.xuno.s1.sea",
-        "3_4.setembro.s3.calm"
+        "3_4.xuno.s1.sea"
       ]
     },
     {
       "ref": "frase.cmd.xuno.5i.02",
       "usa": [
         "3_4.marzo.s4.shake",
-        "3_4.xuno.s1.sea",
-        "4_5.maio.s2.rushing"
+        "3_4.xuno.s1.sea"
       ]
     },
     {

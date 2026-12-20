@@ -189,9 +189,12 @@ def comprobar() -> list:
     # repeticiones; ninguna de las 3945 palabras de antes se puede perder.
     base = {l.strip() for l in (RAIZ / "tools/curriculo/palabras_base_3945.txt").read_text(encoding="utf-8").splitlines()
             if l.strip() and not l.startswith("#")}
-    perdidas = base - en_distintas
-    if gran_total < 4000:
-        fallos.append(f"Trayecto: {gran_total} huecos, menos de 4000.")
+    # Orden de Frank (20/12/2026): «Las únicas palabras permitidas son las que
+    # corresponden por edad». Las que salieron de las listas de 2-6 están en el
+    # archivo de rescate: no se pierden, pero ya no cuentan como huecos.
+    archivo = json.loads((RAIZ / "tools/curriculo/archivo_palabras_fuera_de_edad.json").read_text(encoding="utf-8"))
+    rescatadas = {p["en"].strip().lower() for v in archivo.values() for p in v}
+    perdidas = base - en_distintas - rescatadas
     if perdidas:
         fallos.append(f"Trayecto: se han perdido {len(perdidas)} palabras: {sorted(perdidas)[:10]}.")
     return fallos
@@ -244,8 +247,9 @@ def main(argv: list) -> int:
             print(f"FALLO: {f}")
         if fallos:
             return 1
-        print("El inglés cumple el modelo: 5 cursos de 800 palabras, 4.000 sin "
-              "repetir, 20 por semana, reparto 280/200/160/96/64 en cada curso.")
+        print("El inglés cumple el modelo: cada semana con sus palabras de su edad "
+              "(O-20261220-2), ninguna de las 3945 perdida (las de otra edad, en "
+              "tools/curriculo/archivo_palabras_fuera_de_edad.json).")
         return 0
     if len(argv) == 2:
         return semana(CURSOS[0], int(argv[0]), int(argv[1]))

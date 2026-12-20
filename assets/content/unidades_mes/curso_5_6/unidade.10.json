@@ -18,13 +18,13 @@
       "ref": "3_4.novembro.s2.basket"
     },
     {
-      "ref": "4_5.novembro.s1.steps"
-    },
-    {
       "ref": "3_4.xuno.s1.sea"
     },
     {
-      "ref": "3_4.xuno.s3.look-a-shell"
+      "ref": "5_6.xuno.s1.learn"
+    },
+    {
+      "ref": "5_6.xuno.s1.future"
     }
   ],
   "descriptivas": [
@@ -32,32 +32,31 @@
       "ref": "3_4.decembro.s1.white"
     },
     {
-      "ref": "3_4.marzo.s3.smooth"
+      "ref": "3_4.xuno.s1.blue"
     },
     {
-      "ref": "3_4.xuno.s1.blue"
+      "ref": "3_4.febreiro.s3.proud"
     }
   ],
   "formulas": [
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
-    "ref": "4_5.xuno.s4.if-it-s-hot-we-play-with-water",
+    "ref": "frase.estructura.between",
     "nota": {
-      "gl": "If…: se pasa unha cousa, faise outra. O neno ou a nena escoita a condición e decide co corpo.",
-      "es": "If…: si pasa una cosa, se hace otra. El niño o la niña escucha la condición y decide con el cuerpo."
+      "gl": "Between e next to: entre e ao lado de. Con tres obxectos na mesa.",
+      "es": "Between y next to: entre y al lado de. Con tres objetos en la mesa."
     }
   },
   "ordenes": [
     {
       "ref": "frase.cmd.xuno.6i.01",
       "usa": [
-        "4_5.novembro.s1.steps",
         "3_4.decembro.s1.white",
         "3_4.xuno.s3.shell"
       ]
@@ -66,17 +65,15 @@
       "ref": "frase.cmd.xuno.6i.02",
       "usa": [
         "3_4.xuno.s3.shell",
-        "3_4.marzo.s3.smooth",
         "3_4.xuno.s1.blue",
-        "3_4.novembro.s2.basket",
-        "4_5.xuno.s4.if-it-s-hot-we-play-with-water"
+        "3_4.novembro.s2.basket"
       ]
     },
     {
       "ref": "frase.cmd.xuno.6i.03",
       "usa": [
-        "3_4.setembro.s3.thank-you",
-        "3_4.setembro.s2.your-turn"
+        "3_4.xuno.s3.shell",
+        "3_4.novembro.s2.basket"
       ]
     }
   ],

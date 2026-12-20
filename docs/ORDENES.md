@@ -1020,7 +1020,9 @@ Fuente: referencias/base/curriculo-vocabulario-infantil-2-6.txt (plan por edad: 
 
 ## O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar
 
-Estado: abierta (20/12/2026: Frank no lo ve en el build 20 de iOS ni en Android; la marca de cumplida se puso sin abrir la app)
+Estado: abierta
+
+Nota del 20/12/2026: Frank no lo ve en el build 20 de iOS ni en Android; la marca de cumplida se puso sin abrir la app.
 > (17/12/2026) «Te ordene actualizar todas las edades absolutamente todas es una orden Suprema» · «No quiero plan original de mierda te ordene cumplir y usar Cambridge y Oxford y la investigación de pedagogía y la orden Suprema es seguirla» · «Orden Suprema ultra Suprema cumplir con mis órdenes ya» · «No me digas nada hasta que no finalice el trabajo»
 Fuente: referencias/fuentes/cambridge_pre_a1_starters.txt (lista A-Z oficial de Cambridge Pre A1 Starters, https://www.cambridgeenglish.org/Images/starters-word-list-picture-book.pdf); referencias/base/curriculo-vocabulario-infantil-2-6.txt (2-3: holofrases y combinaciones de dos palabras sobre objetos reales; 3-4: fórmulas de turno y preposiciones; 4-5: why y because; 5-6: argumentación y rimas); investigación de O-20261217-3 (Ausubel, Hadley, lectura dialógica, Beck y McKeown); referencias/fuentes/cambridge_a1_movers.txt y referencias/fuentes/cambridge_a2_flyers.txt (listas A-Z oficiales de Cambridge A1 Movers y A2 Flyers); referencias/fuentes/oxford_3000_a1.txt y referencias/fuentes/oxford_3000_a2.txt (Oxford 3000 por nivel CEFR, A1 y A2). El currículo está en tools/curriculo/curriculo_2_6.py y entra en las listas con tools/curriculo/integrar_curriculo.py.
 - [x] Cada una de las 160 semanas de 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años enseña palabras de su edad sacadas de Cambridge, de Oxford o del documento de Frank, todas del tema de su semana
@@ -1035,7 +1037,9 @@ Fuente: referencias/fuentes/cambridge_pre_a1_starters.txt (lista A-Z oficial de 
 
 ## O-20261218-1 · Entran todas las palabras; la familia elige las más importantes y esas se repiten, en todas las edades
 
-Estado: abierta (20/12/2026: Frank no lo ve en el build 20 de iOS ni en Android; la marca de cumplida se puso sin abrir la app)
+Estado: abierta
+
+Nota del 20/12/2026: Frank no lo ve en el build 20 de iOS ni en Android; la marca de cumplida se puso sin abrir la app.
 > (18/12/2026) «Esa es una solución general que se debió aplicar antes y desde el primer momento quedamos que entran todas y los padres deciden al final cuáles son las más importantes y esas se repiten esa fue mi fucking orden para todo absolutamente todo apuntaló en tus malditos errores» · «Te di una orden cumple la orden» · «Ejecuta»
 Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart (motor de repetición de casa, O-20261215-1), lib/features/criancas/criancas_store.dart (criancas.json, donde ya se guardan las marcas de la familia), lib/features/criancas/marcar_palabras_screen.dart (la tarjeta donde la familia marca cada palabra) y assets/content/escenas/ (las palabras de la escena de cada semana, que son las que entran).
 - [x] En todas las edades, todas las palabras de la escena de cada semana entran en la sesión de casa de esa semana; ninguna se queda fuera por su nivel
@@ -1058,3 +1062,19 @@ Fuente: docs/DEFECTOS_ABIERTOS.md (los defectos abiertos), tools/gates.sh (los g
   Evidencia: tools/git-hooks/pre-push (activo con core.hooksPath) se para si hay una línea abierta.
 - [ ] Ningún build de iOS ni de Android hasta que tools/gates.sh salga entero en verde en local y la app abierta en local enseñe lo pedido en las cinco edades, con capturas
 - [ ] Cada orden marcada como cumplida tiene su captura de la app abierta, no solo tests
+
+## O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero
+
+Estado: abierta
+> (20/12/2026) «Las únicas palabras permitidas son las que corresponden por edad, no pueden aparecer ninguna palabra que no corresponda a su edad» · «A partir de ahora se trabaja automático y se va a continuar entregando las listas en orden ascendente, hasta que se completen todo el trabajo pendiente, solo se puede pasar a la siguiente tarea hasta que se finalice la que corresponde» · «Prohibido generar compilaciones de ningún tipo, sin permiso, prohibido generar capturas y navegar por aplicación, sin permiso, porque todo se tiene que hacer mirando el código solo el código»
+Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford por edad), docs/PENDIENTES.md (la lista), tools/curriculo/archivo_palabras_fuera_de_edad.json (lo sacado de las listas, sin perder nada).
+- [ ] En 2 a 6 años cada semana TPR lleva solo palabras de su edad o de una edad menor
+  Evidencia: tools/check_curriculo.py --listas y tools/reordenar_tpr_inplace.py --check.
+- [ ] Las escenas, sus preguntas y su diálogo de seis pasos solo nombran palabras de su edad
+  Evidencia: tools/gen_escenas.py --check y tools/check_escenas.py.
+- [ ] Los cuentos semanales solo llevan entre “…” palabras de su edad y traen todas las de su semana
+  Evidencia: tools/curriculo/contos_de_su_edad.py --check y tools/check_contos_palabras.py.
+- [ ] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
+  Evidencia: tools/gen_leccions.py --check.
+- [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md
+  Evidencia: tools/git-hooks/pre-push.

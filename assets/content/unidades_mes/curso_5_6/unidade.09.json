@@ -18,32 +18,32 @@
       "ref": "3_4.outubro.s1.jump"
     },
     {
-      "ref": "3_4.abril.s1.tap-tap"
-    },
-    {
       "ref": "5_6.marzo.s1.pattern"
     },
     {
       "ref": "3_4.marzo.s2.circle"
+    },
+    {
+      "ref": "5_6.maio.s1.worried"
     }
   ],
   "descriptivas": [
     {
-      "ref": "4_5.outubro.s4.rhythmic"
+      "ref": "3_4.decembro.s2.surprised"
     },
     {
-      "ref": "4_5.outubro.s4.faster"
+      "ref": "3_4.decembro.s4.excited"
     },
     {
-      "ref": "4_5.outubro.s4.slower"
+      "ref": "3_4.setembro.s4.friendly"
     }
   ],
   "formulas": [
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "2_3.setembro.s2.here-you-go"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
@@ -59,8 +59,7 @@
       "usa": [
         "5_6.marzo.s1.pattern",
         "3_4.outubro.s1.clap",
-        "3_4.outubro.s1.jump",
-        "3_4.abril.s1.tap-tap"
+        "3_4.outubro.s1.jump"
       ]
     },
     {
@@ -72,8 +71,7 @@
     {
       "ref": "frase.cmd.maio.6i.03",
       "usa": [
-        "3_4.marzo.s2.circle",
-        "2_3.setembro.s2.here-you-go"
+        "3_4.marzo.s2.circle"
       ]
     }
   ],
@@ -101,9 +99,7 @@
       "es": "El grupo copia su serie sin ayuda"
     }
   ],
-  "reactivar": [
-    "3_4.novembro.s3.fox"
-  ],
+  "reactivar": [],
   "hogar": {
     "momento": {
       "gl": "Ao preparar unha saída ou a mochila",

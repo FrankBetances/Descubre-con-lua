@@ -12,19 +12,19 @@
   "cancion": null,
   "nucleo": [
     {
-      "ref": "3_4.novembro.s3.fox"
-    },
-    {
       "ref": "3_4.novembro.s2.hide"
     },
     {
       "ref": "3_4.febreiro.s3.snake"
     },
     {
-      "ref": "3_4.febreiro.s3.slither"
+      "ref": "4_5.abril.s4.plastic"
     },
     {
-      "ref": "3_4.abril.s3.crawl"
+      "ref": "5_6.abril.s1.dirty-water"
+    },
+    {
+      "ref": "4_5.abril.s1.protect"
     }
   ],
   "descriptivas": [
@@ -32,18 +32,18 @@
       "ref": "3_4.febreiro.s3.green"
     },
     {
-      "ref": "3_4.marzo.s2.pointy"
+      "ref": "3_4.outubro.s2.dark"
     },
     {
-      "ref": "4_5.febreiro.s1.mysterious"
+      "ref": "3_4.abril.s2.alive"
     }
   ],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.my-turn"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
@@ -57,7 +57,6 @@
     {
       "ref": "frase.cmd.abril.6i.01",
       "usa": [
-        "3_4.novembro.s3.fox",
         "3_4.novembro.s2.hide"
       ]
     },
@@ -65,14 +64,12 @@
       "ref": "frase.cmd.abril.6i.02",
       "usa": [
         "frase.estructura.on-under",
-        "3_4.febreiro.s3.slither",
         "3_4.febreiro.s3.snake"
       ]
     },
     {
       "ref": "frase.cmd.abril.6i.03",
       "usa": [
-        "3_4.abril.s3.crawl",
         "3_4.febreiro.s3.green"
       ]
     }

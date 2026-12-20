@@ -12,19 +12,19 @@
   "cancion": null,
   "nucleo": [
     {
-      "ref": "3_4.setembro.s1.hand-in-hand"
-    },
-    {
-      "ref": "4_5.xaneiro.s1.turn-left"
-    },
-    {
       "ref": "3_4.decembro.s2.light"
     },
     {
-      "ref": "3_4.decembro.s2.candle"
+      "ref": "3_4.outubro.s1.walk"
     },
     {
-      "ref": "3_4.outubro.s1.walk"
+      "ref": "0_2.abril.s3.earth"
+    },
+    {
+      "ref": "5_6.decembro.s1.planet"
+    },
+    {
+      "ref": "5_6.decembro.s2.space"
     }
   ],
   "descriptivas": [
@@ -35,15 +35,15 @@
       "ref": "4_5.xaneiro.s1.left"
     },
     {
-      "ref": "4_5.decembro.s3.brightest"
+      "ref": "3_4.xaneiro.s3.far"
     }
   ],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.here-you-go"
+      "ref": "0_2.maio.s2.bath-time"
     },
     {
-      "ref": "4_5.decembro.s4.thank-you-so-much"
+      "ref": "0_2.setembro.s4.all-done"
     }
   ],
   "estructura": {
@@ -58,14 +58,12 @@
       "ref": "frase.cmd.decembro.6i.01",
       "usa": [
         "3_4.outubro.s1.walk",
-        "3_4.outubro.s3.slow",
-        "3_4.setembro.s1.hand-in-hand"
+        "3_4.outubro.s3.slow"
       ]
     },
     {
       "ref": "frase.cmd.decembro.6i.02",
       "usa": [
-        "4_5.xaneiro.s1.turn-left",
         "4_5.xaneiro.s1.left",
         "frase.estructura.across"
       ]
@@ -73,9 +71,7 @@
     {
       "ref": "frase.cmd.decembro.6i.03",
       "usa": [
-        "2_3.setembro.s2.here-you-go",
-        "3_4.decembro.s2.light",
-        "3_4.decembro.s2.candle"
+        "3_4.decembro.s2.light"
       ]
     }
   ],

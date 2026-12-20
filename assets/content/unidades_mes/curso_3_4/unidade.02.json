@@ -18,22 +18,22 @@
       "ref": "3_4.novembro.s1.leaf"
     },
     {
-      "ref": "3_4.outubro.s4.turn-around"
-    },
-    {
-      "ref": "3_4.novembro.s1.fall-down"
-    },
-    {
       "ref": "3_4.novembro.s1.pick-up"
+    },
+    {
+      "ref": "3_4.outubro.s3.elbow"
+    },
+    {
+      "ref": "3_4.outubro.s1.shoulder"
     }
   ],
   "descriptivas": [],
   "formulas": [
     {
-      "ref": "2_3.setembro.s2.my-turn"
+      "ref": "3_4.outubro.s1.down"
     },
     {
-      "ref": "3_4.setembro.s2.your-turn"
+      "ref": "3_4.xuno.s4.goodbye"
     }
   ],
   "estructura": null,
@@ -47,8 +47,6 @@
     {
       "ref": "frase.cmd.outubro.4i.02",
       "usa": [
-        "3_4.outubro.s4.turn-around",
-        "3_4.novembro.s1.fall-down",
         "3_4.novembro.s1.leaf"
       ]
     },
@@ -74,11 +72,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.marzo.s3.pick",
-    "b": "3_4.abril.s1.peek",
+    "a": "3_4.novembro.s1.blow",
+    "b": "3_4.novembro.s1.leaf",
     "nota": {
-      "gl": "A vogal curta e relaxada de «pick» fronte á longa e tensa de «peek»: dilas ti, unha detrás da outra, exagerando a duración.",
-      "es": "La vocal corta y relajada de «pick» frente a la larga y tensa de «peek»: dilas tú, una detrás de otra, exagerando la duración."
+      "gl": "«Blow» empeza polo son da «b» e «Leaf» polo da «l». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Blow» empieza por el sonido de la «b» y «Leaf» por el de la «l». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

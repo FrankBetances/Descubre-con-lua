@@ -15,27 +15,27 @@
       "ref": "3_4.febreiro.s2.sheep"
     },
     {
-      "ref": "3_4.novembro.s3.wolf"
-    },
-    {
-      "ref": "3_4.outubro.s4.tiptoe"
-    },
-    {
       "ref": "3_4.outubro.s1.walk"
     },
     {
       "ref": "3_4.decembro.s3.sleep"
+    },
+    {
+      "ref": "3_4.xuno.s1.island"
+    },
+    {
+      "ref": "4_5.abril.s1.boat-trip"
     }
   ],
   "descriptivas": [
     {
-      "ref": "3_4.setembro.s3.calm"
+      "ref": "3_4.maio.s2.deep"
     },
     {
-      "ref": "3_4.setembro.s4.hungry"
+      "ref": "3_4.outubro.s4.tall"
     },
     {
-      "ref": "4_5.outubro.s1.motionless"
+      "ref": "0_2.febreiro.s2.steady"
     }
   ],
   "formulas": [
@@ -43,7 +43,7 @@
       "ref": "frase.formula.here-you-are"
     },
     {
-      "ref": "3_4.setembro.s3.thank-you"
+      "ref": "3_4.novembro.s4.more-please"
     }
   ],
   "estructura": {
@@ -58,24 +58,20 @@
       "ref": "frase.cmd.abril.5i.01",
       "usa": [
         "3_4.outubro.s1.walk",
-        "3_4.febreiro.s2.sheep",
-        "3_4.setembro.s3.calm"
+        "3_4.febreiro.s2.sheep"
       ]
     },
     {
       "ref": "frase.cmd.abril.5i.02",
       "usa": [
-        "3_4.setembro.s4.hungry",
-        "3_4.novembro.s3.wolf",
-        "4_5.outubro.s1.motionless"
+        "3_4.febreiro.s2.sheep",
+        "3_4.outubro.s1.walk"
       ]
     },
     {
       "ref": "frase.cmd.abril.5i.03",
       "usa": [
-        "3_4.novembro.s3.wolf",
-        "3_4.decembro.s3.sleep",
-        "3_4.outubro.s4.tiptoe"
+        "3_4.decembro.s3.sleep"
       ]
     }
   ],
@@ -86,11 +82,11 @@
     }
   ],
   "contraste": {
-    "a": "3_4.setembro.s1.come",
-    "b": "3_4.setembro.s3.calm",
+    "a": "3_4.febreiro.s2.sheep",
+    "b": "3_4.outubro.s1.walk",
     "nota": {
-      "gl": "A vogal de «come» é curta e escura; a de «calm», unha «a» longa e aberta, e a «l» case non se oe. Dilas ti, unha detrás da outra.",
-      "es": "La vocal de «come» es corta y oscura; la de «calm», una «a» larga y abierta, y la «l» casi no se oye. Dilas tú, una detrás de otra."
+      "gl": "«Sheep» empeza polo son da «s» e «Walk» polo da «w». Dias ti amodo, unha despois da outra, alongando o primeiro son.",
+      "es": "«Sheep» empieza por el sonido de la «s» y «Walk» por el de la «w». Dilas tú despacio, una detrás de otra, alargando el primer sonido."
     }
   },
   "queObservar": [

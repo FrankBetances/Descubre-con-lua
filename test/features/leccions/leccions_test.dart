@@ -187,7 +187,11 @@ void main() {
             expect(l.repasa, isNotEmpty, reason: l.id);
           } else {
             expect(l.repaso, isFalse, reason: '${l.id}: semana sen nada novo');
-            expect(l.novas.length, greaterThanOrEqualTo(3), reason: l.id);
+            // O-20261220-2: en 2-6 la semana trae sus 4 palabras oficiales y
+            // ninguna de otra edad; si alguna ya se enseñó en 0-2, quedan menos.
+            expect(l.novas.length,
+                greaterThanOrEqualTo(c == 'curso_0_2' ? 3 : 2),
+                reason: l.id);
           }
           for (final p in l.novas) {
             expect(palabras.putIfAbsent(norm(p.en), () => c), c,
