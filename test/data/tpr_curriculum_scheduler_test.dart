@@ -118,9 +118,8 @@ void main() {
         }
         expect(curso.totalPalabras, greaterThan(0), reason: curso.id);
       }
-      // O-20261220-2: cada semana solo con palabras de su edad; las demás,
-      // en tools/curriculo/archivo_palabras_fuera_de_edad.json.
-      expect(programa.totalPalabras, 828);
+      // O-20261220-3: las 3417 apartadas vuelven, cada una a su edad.
+      expect(programa.totalPalabras, 4216);
     });
 
     test(
@@ -159,13 +158,13 @@ void main() {
         expect(curso.porCategoria['complex'] ?? 0, 0,
             reason: '$cid sin complejas');
       }
-      // O-20261220-2: solo las palabras de su edad en cada curso.
+      // O-20261220-3: entran todas las palabras, cada una en su edad.
       expect(programa.porCategoria, {
-        'noun': 543,
-        'verb': 191,
-        'adjective': 85,
-        'phrase': 8,
-        'complex': 1,
+        'noun': 1600,
+        'verb': 1034,
+        'adjective': 785,
+        'phrase': 477,
+        'complex': 320,
       });
     });
 

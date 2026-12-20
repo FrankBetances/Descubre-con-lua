@@ -121,7 +121,10 @@ def main() -> int:
         for f in sorted((RAIZ / "assets/content/tpr/curso_2_3").glob("tpr.*.json")):
             for sem in json.loads(f.read_text(encoding="utf-8"))["semanas"]:
                 for p in sem["palabras"]:
-                    if p["nivel"] == "frecuente" and p["en"].lower() not in repaso:
+                    # Solo las palabras clave (las oficiales de la semana): las demás
+                    # las repite la familia si las elige (F-20261218-1, O-20261220-3).
+                    if (p["nivel"] == "frecuente" and p["en"].lower().strip(" .!?") in visto
+                            and p["en"].lower() not in repaso):
                         fallos.append(f"curso_2_3: la frecuente «{p['en']}» no está en el repaso de septiembre de 3-4")
     if fallos:
         print(f"FALLO (currículo 2-6, {len(fallos)}):\n  " + "\n  ".join(fallos))

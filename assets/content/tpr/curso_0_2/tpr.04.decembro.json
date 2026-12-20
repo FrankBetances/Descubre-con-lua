@@ -28,7 +28,7 @@
           "semantic_field": "daily_routines",
           "importancia": 57.56,
           "nivel": "frecuente",
-          "curriculum_order": 71
+          "curriculum_order": 222
         },
         {
           "id": "3_4.xaneiro.s1.coat",
@@ -44,9 +44,243 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 54.79,
+          "importancia": 54.72,
           "nivel": "frecuente",
-          "curriculum_order": 72
+          "curriculum_order": 223
+        },
+        {
+          "id": "0_2.decembro.s1.breath",
+          "en": "Breath",
+          "gl": "Alento",
+          "es": "Aliento",
+          "tprAction": {
+            "gl": "Botar o alento no cristal",
+            "es": "Echar el aliento en el cristal"
+          },
+          "category": "noun",
+          "lamina": "pal_breath",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 39.77,
+          "nivel": "frecuente",
+          "curriculum_order": 224
+        },
+        {
+          "id": "0_2.decembro.s1.fireplace",
+          "en": "Fireplace",
+          "gl": "Lareira",
+          "es": "Chimenea",
+          "tprAction": {
+            "gl": "Sinalar a lareira de lonxe",
+            "es": "Señalar la chimenea de lejos"
+          },
+          "category": "noun",
+          "lamina": "pal_fireplace",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 225
+        },
+        {
+          "id": "0_2.decembro.s1.fleecy",
+          "en": "Fleecy",
+          "gl": "De forro polar",
+          "es": "Afelpado",
+          "tprAction": {
+            "gl": "Acariñar a chaqueta de forro",
+            "es": "Acariciar la chaqueta afelpada"
+          },
+          "category": "adjective",
+          "lamina": "pal_fleecy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 226
+        },
+        {
+          "id": "0_2.decembro.s1.freezing",
+          "en": "Freezing",
+          "gl": "Xeado",
+          "es": "Helado",
+          "tprAction": {
+            "gl": "Tremer coma de frío",
+            "es": "Temblar como de frío"
+          },
+          "category": "adjective",
+          "lamina": "pal_freezing",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 227
+        },
+        {
+          "id": "0_2.decembro.s1.frost",
+          "en": "Frost",
+          "gl": "Xeada",
+          "es": "Escarcha",
+          "tprAction": {
+            "gl": "Sinalar a xeada na fiestra",
+            "es": "Señalar la escarcha en la ventana"
+          },
+          "category": "noun",
+          "lamina": "pal_frost",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 20.92,
+          "nivel": "frecuente",
+          "curriculum_order": 228
+        },
+        {
+          "id": "0_2.decembro.s1.frosty",
+          "en": "Frosty",
+          "gl": "Con xeada",
+          "es": "Escarchado",
+          "tprAction": {
+            "gl": "Pasar o dedo polo cristal frío",
+            "es": "Pasar el dedo por el cristal frío"
+          },
+          "category": "adjective",
+          "lamina": "pal_frosty",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 229
+        },
+        {
+          "id": "0_2.decembro.s1.huddle",
+          "en": "Huddle",
+          "gl": "Xuntarse",
+          "es": "Acurrucarse juntos",
+          "tprAction": {
+            "gl": "Xuntarse todos baixo unha manta",
+            "es": "Juntarse todos bajo una manta"
+          },
+          "category": "verb",
+          "lamina": "pal_huddle",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 230
+        },
+        {
+          "id": "0_2.decembro.s1.mittens",
+          "en": "Mittens",
+          "gl": "Manoplas",
+          "es": "Manoplas",
+          "tprAction": {
+            "gl": "Poñer as luvas ao bebé",
+            "es": "Poner las manoplas al bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_mittens",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.75,
+          "nivel": "frecuente",
+          "curriculum_order": 231
+        },
+        {
+          "id": "0_2.decembro.s1.rub-hands",
+          "en": "Rub hands",
+          "gl": "Fregar as mans",
+          "es": "Frotar las manos",
+          "tprAction": {
+            "gl": "Fregar as mans para quentalas",
+            "es": "Frotar las manos para calentarlas"
+          },
+          "category": "verb",
+          "lamina": "pal_rub_hands",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 34.15,
+          "nivel": "frecuente",
+          "curriculum_order": 232
+        },
+        {
+          "id": "0_2.decembro.s1.snowsuit",
+          "en": "Snowsuit",
+          "gl": "Buzo de neve",
+          "es": "Buzo de nieve",
+          "tprAction": {
+            "gl": "Meter as pernas no buzo",
+            "es": "Meter las piernas en el buzo"
+          },
+          "category": "noun",
+          "lamina": "pal_snowsuit",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 233
+        },
+        {
+          "id": "0_2.decembro.s1.toasty-warm",
+          "en": "Toasty warm",
+          "gl": "Quentiño",
+          "es": "Calentito",
+          "tprAction": {
+            "gl": "Abrazar o bebé ben apertado",
+            "es": "Abrazar al bebé bien apretado"
+          },
+          "category": "adjective",
+          "lamina": "pal_toasty_warm",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 48.54,
+          "nivel": "frecuente",
+          "curriculum_order": 234
+        },
+        {
+          "id": "0_2.decembro.s1.tuck-in",
+          "en": "Tuck in",
+          "gl": "Aconchegar",
+          "es": "Arropar",
+          "tprAction": {
+            "gl": "Meter a manta baixo o bebé",
+            "es": "Meter la manta bajo el bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_tuck_in",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 38.62,
+          "nivel": "frecuente",
+          "curriculum_order": 235
+        },
+        {
+          "id": "0_2.decembro.s1.wrap-up",
+          "en": "Wrap up",
+          "gl": "Abrigar",
+          "es": "Abrigar",
+          "tprAction": {
+            "gl": "Envolver o bebé na manta",
+            "es": "Envolver al bebé en la manta"
+          },
+          "category": "verb",
+          "lamina": "pal_wrap_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 42.53,
+          "nivel": "frecuente",
+          "curriculum_order": 236
         }
       ]
     },
@@ -73,7 +307,259 @@
           "semantic_field": "numbers_measure",
           "importancia": 62.64,
           "nivel": "frecuente",
-          "curriculum_order": 73
+          "curriculum_order": 237
+        },
+        {
+          "id": "0_2.decembro.s2.heavy-blanket",
+          "en": "Heavy blanket",
+          "gl": "Manta pesada",
+          "es": "Manta pesada",
+          "tprAction": {
+            "gl": "Pousar a manta amodo",
+            "es": "Posar la manta despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_heavy_blanket",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 48.5,
+          "nivel": "frecuente",
+          "curriculum_order": 238
+        },
+        {
+          "id": "0_2.decembro.s2.rock-gently",
+          "en": "Rock gently",
+          "gl": "Randear amodo",
+          "es": "Mecer despacio",
+          "tprAction": {
+            "gl": "Randear o bebé moi amodo",
+            "es": "Mecer al bebé muy despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_rock_gently",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 47.53,
+          "nivel": "frecuente",
+          "curriculum_order": 239
+        },
+        {
+          "id": "0_2.decembro.s2.warm-feet",
+          "en": "Warm feet",
+          "gl": "Quentar os pés",
+          "es": "Calentar los pies",
+          "tprAction": {
+            "gl": "Fregar os pés do bebé",
+            "es": "Frotar los pies del bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_warm_feet",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 54.0,
+          "nivel": "frecuente",
+          "curriculum_order": 240
+        },
+        {
+          "id": "0_2.decembro.s2.warm-milk",
+          "en": "Warm milk",
+          "gl": "Leite morno",
+          "es": "Leche templada",
+          "tprAction": {
+            "gl": "Achegar o biberón morno",
+            "es": "Acercar el biberón templado"
+          },
+          "category": "noun",
+          "lamina": "vocab_62",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 54.99,
+          "nivel": "frecuente",
+          "curriculum_order": 241
+        },
+        {
+          "id": "0_2.decembro.s2.cardigan",
+          "en": "Cardigan",
+          "gl": "Chaqueta de punto",
+          "es": "Rebeca",
+          "tprAction": {
+            "gl": "Abotoar a chaqueta de punto",
+            "es": "Abotonar la rebeca"
+          },
+          "category": "noun",
+          "lamina": "pal_cardigan",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 242
+        },
+        {
+          "id": "0_2.decembro.s2.cover-up",
+          "en": "Cover up",
+          "gl": "Tapar",
+          "es": "Tapar",
+          "tprAction": {
+            "gl": "Tapar os pés coa manta",
+            "es": "Tapar los pies con la manta"
+          },
+          "category": "verb",
+          "lamina": "pal_cover_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 47.83,
+          "nivel": "frecuente",
+          "curriculum_order": 243
+        },
+        {
+          "id": "0_2.decembro.s2.heater",
+          "en": "Heater",
+          "gl": "Radiador",
+          "es": "Radiador",
+          "tprAction": {
+            "gl": "Sinalar o radiador quente",
+            "es": "Señalar el radiador caliente"
+          },
+          "category": "noun",
+          "lamina": "pal_heater",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 244
+        },
+        {
+          "id": "0_2.decembro.s2.lean-on",
+          "en": "Lean on",
+          "gl": "Apoiarse",
+          "es": "Apoyarse",
+          "tprAction": {
+            "gl": "Apoiar o bebé no ombro",
+            "es": "Apoyar al bebé en el hombro"
+          },
+          "category": "verb",
+          "lamina": "pal_lean_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.92,
+          "nivel": "frecuente",
+          "curriculum_order": 245
+        },
+        {
+          "id": "0_2.decembro.s2.quilt",
+          "en": "Quilt",
+          "gl": "Edredón",
+          "es": "Edredón",
+          "tprAction": {
+            "gl": "Tapar o bebé co edredón",
+            "es": "Tapar al bebé con el edredón"
+          },
+          "category": "noun",
+          "lamina": "pal_quilt",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 246
+        },
+        {
+          "id": "0_2.decembro.s2.sleepy-eyed",
+          "en": "Sleepy-eyed",
+          "gl": "Con ollos de sono",
+          "es": "Con ojitos de sueño",
+          "tprAction": {
+            "gl": "Pechar os ollos amodo",
+            "es": "Cerrar los ojos despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_sleepy_eyed",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 247
+        },
+        {
+          "id": "0_2.decembro.s2.slippers",
+          "en": "Slippers",
+          "gl": "Zapatillas",
+          "es": "Zapatillas",
+          "tprAction": {
+            "gl": "Poñer as zapatillas ao bebé",
+            "es": "Poner las zapatillas al bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_slippers",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 248
+        },
+        {
+          "id": "0_2.decembro.s2.snuggly",
+          "en": "Snuggly",
+          "gl": "Mimoso",
+          "es": "Mimoso",
+          "tprAction": {
+            "gl": "Aconchegar o bebé coa meixela",
+            "es": "Acurrucar al bebé con la mejilla"
+          },
+          "category": "adjective",
+          "lamina": "pal_snuggly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 249
+        },
+        {
+          "id": "0_2.decembro.s2.squeeze-tight",
+          "en": "Squeeze tight",
+          "gl": "Apertar forte",
+          "es": "Apretar fuerte",
+          "tprAction": {
+            "gl": "Dar unha aperta forte e soltar",
+            "es": "Dar un abrazo fuerte y soltar"
+          },
+          "category": "verb",
+          "lamina": "pal_squeeze_tight",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.72,
+          "nivel": "frecuente",
+          "curriculum_order": 250
+        },
+        {
+          "id": "0_2.decembro.s2.woolly-hat",
+          "en": "Woolly hat",
+          "gl": "Gorro de la",
+          "es": "Gorro de lana",
+          "tprAction": {
+            "gl": "Tocar o gorro de la",
+            "es": "Tocar el gorro de lana"
+          },
+          "category": "adjective",
+          "lamina": "pal_woolly_hat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 37.52,
+          "nivel": "frecuente",
+          "curriculum_order": 251
         },
         {
           "id": "0_2.setembro.s1.cot",
@@ -91,7 +577,7 @@
           "semantic_field": "daily_routines",
           "importancia": 21.32,
           "nivel": "complementaria",
-          "curriculum_order": 74
+          "curriculum_order": 252
         }
       ]
     },
@@ -116,9 +602,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 76.2,
+          "importancia": 76.91,
           "nivel": "prioritaria",
-          "curriculum_order": 75
+          "curriculum_order": 253
         },
         {
           "id": "2_3.marzo.s3.sphere",
@@ -134,9 +620,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 75.65,
+          "importancia": 76.54,
           "nivel": "prioritaria",
-          "curriculum_order": 76
+          "curriculum_order": 254
         },
         {
           "id": "3_4.decembro.s3.moon",
@@ -152,9 +638,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 52.69,
+          "importancia": 56.13,
           "nivel": "frecuente",
-          "curriculum_order": 77
+          "curriculum_order": 255
         },
         {
           "id": "3_4.outubro.s4.shadow",
@@ -172,7 +658,223 @@
           "semantic_field": "nature_matter",
           "importancia": 54.52,
           "nivel": "frecuente",
-          "curriculum_order": 78
+          "curriculum_order": 256
+        },
+        {
+          "id": "0_2.decembro.s3.switch-on",
+          "en": "Switch on",
+          "gl": "Acender",
+          "es": "Encender",
+          "tprAction": {
+            "gl": "Premer o interruptor e ver a luz",
+            "es": "Pulsar el interruptor y ver la luz"
+          },
+          "category": "verb",
+          "lamina": "pal_switch_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 51.69,
+          "nivel": "frecuente",
+          "curriculum_order": 257
+        },
+        {
+          "id": "0_2.decembro.s3.dim",
+          "en": "Dim",
+          "gl": "Tenue",
+          "es": "Tenue",
+          "tprAction": {
+            "gl": "Baixar a luz amodo",
+            "es": "Bajar la luz despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_dim",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 18.61,
+          "nivel": "frecuente",
+          "curriculum_order": 258
+        },
+        {
+          "id": "0_2.decembro.s3.fairy-lights",
+          "en": "Fairy lights",
+          "gl": "Luciñas",
+          "es": "Lucecitas",
+          "tprAction": {
+            "gl": "Sinalar as luciñas que brillan",
+            "es": "Señalar las lucecitas que brillan"
+          },
+          "category": "noun",
+          "lamina": "pal_fairy_lights",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.22,
+          "nivel": "frecuente",
+          "curriculum_order": 259
+        },
+        {
+          "id": "0_2.decembro.s3.glitter",
+          "en": "Glitter",
+          "gl": "Purpurina",
+          "es": "Purpurina",
+          "tprAction": {
+            "gl": "Axitar un bote con purpurina",
+            "es": "Agitar un bote con purpurina"
+          },
+          "category": "noun",
+          "lamina": "pal_glitter",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 18.08,
+          "nivel": "frecuente",
+          "curriculum_order": 260
+        },
+        {
+          "id": "0_2.decembro.s3.glittery",
+          "en": "Glittery",
+          "gl": "Con purpurina",
+          "es": "Con purpurina",
+          "tprAction": {
+            "gl": "Tocar un papel con purpurina",
+            "es": "Tocar un papel con purpurina"
+          },
+          "category": "adjective",
+          "lamina": "pal_glittery",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 261
+        },
+        {
+          "id": "0_2.decembro.s3.glowing",
+          "en": "Glowing",
+          "gl": "Luminoso",
+          "es": "Luminoso",
+          "tprAction": {
+            "gl": "Amosar unha lámpada acesa",
+            "es": "Enseñar una lámpara encendida"
+          },
+          "category": "adjective",
+          "lamina": "pal_glowing",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 262
+        },
+        {
+          "id": "0_2.decembro.s3.pine-tree",
+          "en": "Pine tree",
+          "gl": "Piñeiro",
+          "es": "Pino",
+          "tprAction": {
+            "gl": "Sinalar a árbore de Nadal",
+            "es": "Señalar el árbol de Navidad"
+          },
+          "category": "noun",
+          "lamina": "pal_pine_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.68,
+          "nivel": "frecuente",
+          "curriculum_order": 263
+        },
+        {
+          "id": "0_2.decembro.s3.snow-globe",
+          "en": "Snow globe",
+          "gl": "Bóla de neve",
+          "es": "Bola de nieve",
+          "tprAction": {
+            "gl": "Axitar a bóla de neve",
+            "es": "Agitar la bola de nieve"
+          },
+          "category": "noun",
+          "lamina": "pal_snow_globe",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 34.05,
+          "nivel": "frecuente",
+          "curriculum_order": 264
+        },
+        {
+          "id": "0_2.decembro.s3.sparkle",
+          "en": "Sparkle",
+          "gl": "Escintilar",
+          "es": "Destellar",
+          "tprAction": {
+            "gl": "Abrir e pechar os dedos rápido",
+            "es": "Abrir y cerrar los dedos rápido"
+          },
+          "category": "verb",
+          "lamina": "pal_sparkle",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.93,
+          "nivel": "frecuente",
+          "curriculum_order": 265
+        },
+        {
+          "id": "0_2.decembro.s3.star-light",
+          "en": "Starlight",
+          "gl": "Luz de estrela",
+          "es": "Luz de estrella",
+          "tprAction": {
+            "gl": "Abrir e pechar as mans coma estrelas",
+            "es": "Abrir y cerrar las manos como estrellas"
+          },
+          "category": "noun",
+          "lamina": "pal_starlight",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 266
+        },
+        {
+          "id": "0_2.decembro.s3.switch-off",
+          "en": "Switch off",
+          "gl": "Apagar",
+          "es": "Apagar",
+          "tprAction": {
+            "gl": "Apagar a luz e dicir «ooh»",
+            "es": "Apagar la luz y decir «ooh»"
+          },
+          "category": "verb",
+          "lamina": "pal_switch_off",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.69,
+          "nivel": "frecuente",
+          "curriculum_order": 267
+        },
+        {
+          "id": "0_2.decembro.s3.twinkly",
+          "en": "Twinkly",
+          "gl": "Escintilante",
+          "es": "Centelleante",
+          "tprAction": {
+            "gl": "Mover os dedos coma luces",
+            "es": "Mover los dedos como luces"
+          },
+          "category": "adjective",
+          "lamina": "pal_twinkly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 268
         },
         {
           "id": "3_4.febreiro.s3.snap",
@@ -188,9 +890,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 24.14,
+          "importancia": 22.74,
           "nivel": "complementaria",
-          "curriculum_order": 79
+          "curriculum_order": 269
         }
       ]
     },
@@ -215,9 +917,27 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 46.48,
+          "importancia": 50.31,
           "nivel": "prioritaria",
-          "curriculum_order": 80
+          "curriculum_order": 270
+        },
+        {
+          "id": "0_2.decembro.s4.family-table",
+          "en": "Family table",
+          "gl": "Mesa familiar",
+          "es": "Mesa familiar",
+          "tprAction": {
+            "gl": "Sentar o bebé á mesa con todos",
+            "es": "Sentar al bebé a la mesa con todos"
+          },
+          "category": "noun",
+          "lamina": "pal_family_table",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 51.9,
+          "nivel": "prioritaria",
+          "curriculum_order": 271
         },
         {
           "id": "3_4.decembro.s4.music",
@@ -233,9 +953,204 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 51.08,
+          "importancia": 52.11,
           "nivel": "frecuente",
-          "curriculum_order": 81
+          "curriculum_order": 272
+        },
+        {
+          "id": "0_2.decembro.s4.open-up",
+          "en": "Open up",
+          "gl": "Abrir",
+          "es": "Abrir",
+          "tprAction": {
+            "gl": "Rachar o papel xuntos",
+            "es": "Romper el papel juntos"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 56.99,
+          "nivel": "frecuente",
+          "curriculum_order": 273
+        },
+        {
+          "id": "0_2.decembro.s4.blow-kisses",
+          "en": "Blow kisses",
+          "gl": "Mandar bicos",
+          "es": "Mandar besos",
+          "tprAction": {
+            "gl": "Mandar bicos coa man",
+            "es": "Mandar besos con la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_blow_kisses",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.63,
+          "nivel": "frecuente",
+          "curriculum_order": 274
+        },
+        {
+          "id": "0_2.decembro.s4.carol",
+          "en": "Carol",
+          "gl": "Panxoliña",
+          "es": "Villancico",
+          "tprAction": {
+            "gl": "Cantar unha panxoliña baixiño",
+            "es": "Cantar un villancico bajito"
+          },
+          "category": "noun",
+          "lamina": "pal_carol",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 275
+        },
+        {
+          "id": "0_2.decembro.s4.jingle-bell",
+          "en": "Jingle bell",
+          "gl": "Cascabel",
+          "es": "Cascabel",
+          "tprAction": {
+            "gl": "Axitar un cascabel",
+            "es": "Agitar un cascabel"
+          },
+          "category": "noun",
+          "lamina": "cascabel",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 42.76,
+          "nivel": "frecuente",
+          "curriculum_order": 276
+        },
+        {
+          "id": "0_2.decembro.s4.jolly",
+          "en": "Jolly",
+          "gl": "Divertido",
+          "es": "Alegre",
+          "tprAction": {
+            "gl": "Rir moito co bebé",
+            "es": "Reír mucho con el bebé"
+          },
+          "category": "adjective",
+          "lamina": "pal_jolly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 277
+        },
+        {
+          "id": "0_2.decembro.s4.merry",
+          "en": "Merry",
+          "gl": "Festivo",
+          "es": "Festivo",
+          "tprAction": {
+            "gl": "Bailar co bebé no colo",
+            "es": "Bailar con el bebé en el regazo"
+          },
+          "category": "adjective",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.46,
+          "nivel": "frecuente",
+          "curriculum_order": 278
+        },
+        {
+          "id": "0_2.decembro.s4.pass-around",
+          "en": "Pass around",
+          "gl": "Pasar de man en man",
+          "es": "Pasar de mano en mano",
+          "tprAction": {
+            "gl": "Pasar o bebé con coidado ao avó",
+            "es": "Pasar al bebé con cuidado al abuelo"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 29.4,
+          "nivel": "frecuente",
+          "curriculum_order": 279
+        },
+        {
+          "id": "0_2.decembro.s4.shiny-paper",
+          "en": "Shiny paper",
+          "gl": "Papel brillante",
+          "es": "Papel brillante",
+          "tprAction": {
+            "gl": "Facer soar o papel brillante",
+            "es": "Hacer sonar el papel brillante"
+          },
+          "category": "adjective",
+          "lamina": "pal_shiny_paper",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 43.52,
+          "nivel": "frecuente",
+          "curriculum_order": 280
+        },
+        {
+          "id": "0_2.decembro.s4.sparkly",
+          "en": "Sparkly",
+          "gl": "Brillante",
+          "es": "Brillante",
+          "tprAction": {
+            "gl": "Amosar un papel brillante",
+            "es": "Enseñar un papel brillante"
+          },
+          "category": "adjective",
+          "lamina": "pal_sparkly",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 281
+        },
+        {
+          "id": "0_2.decembro.s4.stocking",
+          "en": "Stocking",
+          "gl": "Calcetín de Nadal",
+          "es": "Calcetín de Navidad",
+          "tprAction": {
+            "gl": "Meter a man no calcetín",
+            "es": "Meter la mano en el calcetín"
+          },
+          "category": "noun",
+          "lamina": "pal_stocking",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 282
+        },
+        {
+          "id": "0_2.decembro.s4.wrapping-paper",
+          "en": "Wrapping paper",
+          "gl": "Papel de agasallo",
+          "es": "Papel de regalo",
+          "tprAction": {
+            "gl": "Engurrar papel de agasallo",
+            "es": "Arrugar papel de regalo"
+          },
+          "category": "noun",
+          "lamina": "pal_wrapping_paper",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 43.52,
+          "nivel": "frecuente",
+          "curriculum_order": 283
         },
         {
           "id": "3_4.febreiro.s4.frog",
@@ -251,9 +1166,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 43.9,
+          "importancia": 43.43,
           "nivel": "complementaria",
-          "curriculum_order": 82
+          "curriculum_order": 284
         }
       ]
     }

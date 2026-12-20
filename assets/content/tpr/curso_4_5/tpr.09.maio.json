@@ -26,9 +26,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 69.93,
+          "importancia": 70.81,
           "nivel": "prioritaria",
-          "curriculum_order": 132
+          "curriculum_order": 815
         },
         {
           "id": "4_5.maio.s1.test",
@@ -44,9 +44,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 46.01,
+          "importancia": 46.97,
           "nivel": "prioritaria",
-          "curriculum_order": 133
+          "curriculum_order": 816
         },
         {
           "id": "4_5.maio.s1.top",
@@ -62,8 +62,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 54.26,
-          "curriculum_order": 134,
+          "importancia": 55.06,
+          "curriculum_order": 817,
           "lamina": "pal_top"
         },
         {
@@ -79,10 +79,432 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 41.17,
+          "importancia": 37.73,
           "nivel": "prioritaria",
-          "curriculum_order": 135,
+          "curriculum_order": 818,
           "lamina": "pal_cur_guess"
+        },
+        {
+          "id": "4_5.maio.s1.feather-boat",
+          "en": "Paper boat",
+          "gl": "Barco de papel",
+          "es": "Barco de papel",
+          "tprAction": {
+            "gl": "Dobrar un barco de papel",
+            "es": "Doblar un barco de papel"
+          },
+          "category": "noun",
+          "lamina": "pal_paper_boat",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 48.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 819
+        },
+        {
+          "id": "2_3.maio.s1.independent",
+          "en": "Independent",
+          "gl": "Autónomo",
+          "es": "Autónomo",
+          "tprAction": {
+            "gl": "Facer o xesto de «podo eu»",
+            "es": "Hacer el gesto de «puedo yo»"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 820
+        },
+        {
+          "id": "2_3.maio.s1.shake-dry",
+          "en": "Shake dry",
+          "gl": "Sacudir para secar",
+          "es": "Sacudir para secar",
+          "tprAction": {
+            "gl": "Sacudir as mans tres veces",
+            "es": "Sacudir las manos tres veces"
+          },
+          "category": "verb",
+          "lamina": "pal_shake_dry",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 35.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 821
+        },
+        {
+          "id": "4_5.maio.s1.chart",
+          "en": "Chart",
+          "gl": "Táboa",
+          "es": "Tabla",
+          "tprAction": {
+            "gl": "Marcar un sinal nunha táboa",
+            "es": "Marcar una señal en una tabla"
+          },
+          "category": "noun",
+          "lamina": "pal_chart",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 822
+        },
+        {
+          "id": "4_5.maio.s1.drop-a-stone",
+          "en": "Drop a stone",
+          "gl": "Deixar caer unha pedra",
+          "es": "Dejar caer una piedra",
+          "tprAction": {
+            "gl": "Soltar a pedra e mirar",
+            "es": "Soltar la piedra y mirar"
+          },
+          "category": "verb",
+          "lamina": "pal_drop_a_stone",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.23,
+          "nivel": "prioritaria",
+          "curriculum_order": 823
+        },
+        {
+          "id": "4_5.maio.s1.float-on-top",
+          "en": "Float on top",
+          "gl": "Flotar enriba",
+          "es": "Flotar arriba",
+          "tprAction": {
+            "gl": "Quedar arriba cos brazos abertos",
+            "es": "Quedarse arriba con los brazos abiertos"
+          },
+          "category": "verb",
+          "lamina": "pal_float_on_top",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 36.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 824
+        },
+        {
+          "id": "4_5.maio.s1.heavier-than-water",
+          "en": "Heavier than water",
+          "gl": "Máis pesado ca a auga",
+          "es": "Más pesado que el agua",
+          "tprAction": {
+            "gl": "Baixar a man",
+            "es": "Bajar la mano"
+          },
+          "category": "adjective",
+          "lamina": "pal_heavier_than_water",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "food_table",
+          "importancia": 39.96,
+          "nivel": "prioritaria",
+          "curriculum_order": 825
+        },
+        {
+          "id": "4_5.maio.s1.lighter-than-water",
+          "en": "Lighter than water",
+          "gl": "Máis lixeiro ca a auga",
+          "es": "Más ligero que el agua",
+          "tprAction": {
+            "gl": "Subir a man",
+            "es": "Subir la mano"
+          },
+          "category": "adjective",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "food_table",
+          "importancia": 39.96,
+          "nivel": "prioritaria",
+          "curriculum_order": 826
+        },
+        {
+          "id": "4_5.maio.s1.record",
+          "en": "Record",
+          "gl": "Anotar",
+          "es": "Anotar",
+          "tprAction": {
+            "gl": "Facer unha marca na táboa",
+            "es": "Hacer una marca en la tabla"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 29.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 827
+        },
+        {
+          "id": "4_5.maio.s1.result",
+          "en": "Result",
+          "gl": "Resultado",
+          "es": "Resultado",
+          "tprAction": {
+            "gl": "Amosar o resultado cos dedos",
+            "es": "Enseñar el resultado con los dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.53,
+          "nivel": "prioritaria",
+          "curriculum_order": 828
+        },
+        {
+          "id": "4_5.maio.s1.sink-down",
+          "en": "Sink down",
+          "gl": "Afundirse",
+          "es": "Hundirse",
+          "tprAction": {
+            "gl": "Baixar amodo ata o chan",
+            "es": "Bajar despacio hasta el suelo"
+          },
+          "category": "verb",
+          "lamina": "pal_sink_down",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 49.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 829
+        },
+        {
+          "id": "2_3.maio.s1.all-by-myself",
+          "en": "All by myself",
+          "gl": "Eu só",
+          "es": "Yo solo",
+          "tprAction": {
+            "gl": "Tocar o peito orgulloso",
+            "es": "Tocar el pecho orgulloso"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 17.46,
+          "nivel": "frecuente",
+          "curriculum_order": 830
+        },
+        {
+          "id": "2_3.maio.s1.hairband",
+          "en": "Hair tie",
+          "gl": "Goma do pelo",
+          "es": "Goma del pelo",
+          "tprAction": {
+            "gl": "Recoller o pelo cunha goma",
+            "es": "Recoger el pelo con una goma"
+          },
+          "category": "noun",
+          "lamina": "pal_hair_tie",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 23.0,
+          "nivel": "frecuente",
+          "curriculum_order": 831
+        },
+        {
+          "id": "2_3.maio.s1.paper-in-the-bin",
+          "en": "Paper in the bin",
+          "gl": "Papel na papeleira",
+          "es": "Papel en la papelera",
+          "tprAction": {
+            "gl": "Botar o papel",
+            "es": "Tirar el papel"
+          },
+          "category": "complex",
+          "lamina": "pal_paper_in_the_bin",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 16.23,
+          "nivel": "frecuente",
+          "curriculum_order": 832
+        },
+        {
+          "id": "4_5.maio.s1.buoyant",
+          "en": "Buoyant",
+          "gl": "Que flota",
+          "es": "Que flota",
+          "tprAction": {
+            "gl": "Subir as mans amodo",
+            "es": "Subir las manos despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_buoyant",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 833
+        },
+        {
+          "id": "4_5.maio.s1.cork",
+          "en": "Cork",
+          "gl": "Cortiza",
+          "es": "Corcho",
+          "tprAction": {
+            "gl": "Botar unha cortiza e mirala flotar",
+            "es": "Echar un corcho y mirarlo flotar"
+          },
+          "category": "noun",
+          "lamina": "pal_cork",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 834
+        },
+        {
+          "id": "4_5.maio.s1.does-it-float-or-sink",
+          "en": "Does it float or sink?",
+          "gl": "Flota ou afunde?",
+          "es": "¿Flota o se hunde?",
+          "tprAction": {
+            "gl": "Sinalar arriba ou abaixo",
+            "es": "Señalar arriba o abajo"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 17.48,
+          "nivel": "frecuente",
+          "curriculum_order": 835
+        },
+        {
+          "id": "4_5.maio.s1.i-think-it-will-sink",
+          "en": "I think it will sink",
+          "gl": "Creo que se afundirá",
+          "es": "Creo que se hundirá",
+          "tprAction": {
+            "gl": "Baixar a man pensando",
+            "es": "Bajar la mano pensando"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 17.48,
+          "nivel": "frecuente",
+          "curriculum_order": 836
+        },
+        {
+          "id": "4_5.maio.s1.it-floats-because-it-s-light",
+          "en": "It floats because it's light",
+          "gl": "Flota porque é lixeiro",
+          "es": "Flota porque es ligero",
+          "tprAction": {
+            "gl": "Subir as mans",
+            "es": "Subir las manos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 837
+        },
+        {
+          "id": "4_5.maio.s1.marble",
+          "en": "Marble",
+          "gl": "Bóla de vidro",
+          "es": "Canica",
+          "tprAction": {
+            "gl": "Deixar caer unha bóla de vidro",
+            "es": "Dejar caer una canica"
+          },
+          "category": "noun",
+          "lamina": "pal_marble",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.99,
+          "nivel": "frecuente",
+          "curriculum_order": 838
+        },
+        {
+          "id": "4_5.maio.s1.prediction",
+          "en": "Prediction",
+          "gl": "Predición",
+          "es": "Predicción",
+          "tprAction": {
+            "gl": "Tocar a cabeza pensando",
+            "es": "Tocar la cabeza pensando"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 839
+        },
+        {
+          "id": "4_5.maio.s1.tank",
+          "en": "Tank",
+          "gl": "Tanque de auga",
+          "es": "Tanque de agua",
+          "tprAction": {
+            "gl": "Sinalar o tanque",
+            "es": "Señalar el tanque"
+          },
+          "category": "noun",
+          "lamina": "pal_tank",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 25.26,
+          "nivel": "frecuente",
+          "curriculum_order": 840
+        },
+        {
+          "id": "4_5.maio.s1.the-stone-sinks-but-the-cork-floats",
+          "en": "The stone sinks, but the cork floats",
+          "gl": "A pedra afúndese, pero a cortiza flota",
+          "es": "La piedra se hunde, pero el corcho flota",
+          "tprAction": {
+            "gl": "Baixar unha man e subir a outra",
+            "es": "Bajar una mano y subir la otra"
+          },
+          "category": "complex",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.85,
+          "nivel": "frecuente",
+          "curriculum_order": 841
+        },
+        {
+          "id": "4_5.maio.s1.waterlogged",
+          "en": "Waterlogged",
+          "gl": "Empapado",
+          "es": "Empapado",
+          "tprAction": {
+            "gl": "Baixar o corpo pesado",
+            "es": "Bajar el cuerpo pesado"
+          },
+          "category": "adjective",
+          "lamina": "pal_waterlogged",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 842
         }
       ]
     },
@@ -107,9 +529,9 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 36.22,
+          "importancia": 37.9,
           "nivel": "prioritaria",
-          "curriculum_order": 136
+          "curriculum_order": 843
         },
         {
           "id": "3_4.novembro.s4.fill",
@@ -125,9 +547,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 40.89,
+          "importancia": 40.61,
           "nivel": "prioritaria",
-          "curriculum_order": 137
+          "curriculum_order": 844
         },
         {
           "id": "3_4.setembro.s2.empty",
@@ -143,9 +565,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 63.06,
+          "importancia": 62.99,
           "nivel": "prioritaria",
-          "curriculum_order": 138
+          "curriculum_order": 845
         },
         {
           "id": "3_4.setembro.s2.full",
@@ -161,9 +583,403 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 68.8,
+          "importancia": 68.64,
           "nivel": "prioritaria",
-          "curriculum_order": 139
+          "curriculum_order": 846
+        },
+        {
+          "id": "2_3.maio.s3.water-wheel",
+          "en": "Water wheel",
+          "gl": "Roda de auga",
+          "es": "Rueda de agua",
+          "tprAction": {
+            "gl": "Botar auga na roda",
+            "es": "Echar agua en la rueda"
+          },
+          "category": "noun",
+          "lamina": "pal_water_wheel",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 36.69,
+          "nivel": "prioritaria",
+          "curriculum_order": 847
+        },
+        {
+          "id": "4_5.maio.s2.block-the-water",
+          "en": "Block the water",
+          "gl": "Parar a auga",
+          "es": "Parar el agua",
+          "tprAction": {
+            "gl": "Poñer as mans diante",
+            "es": "Poner las manos delante"
+          },
+          "category": "verb",
+          "lamina": "pal_block_the_water",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 41.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 848
+        },
+        {
+          "id": "4_5.maio.s2.blow-the-boat",
+          "en": "Blow the boat",
+          "gl": "Soprar o barco",
+          "es": "Soplar el barco",
+          "tprAction": {
+            "gl": "Soprar forte",
+            "es": "Soplar fuerte"
+          },
+          "category": "verb",
+          "lamina": "pal_blow_the_boat",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 849
+        },
+        {
+          "id": "4_5.maio.s2.channel",
+          "en": "Channel",
+          "gl": "Canle",
+          "es": "Canal",
+          "tprAction": {
+            "gl": "Facer unha canle coas mans",
+            "es": "Hacer un canal con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_channel",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.22,
+          "nivel": "prioritaria",
+          "curriculum_order": 850
+        },
+        {
+          "id": "4_5.maio.s2.current",
+          "en": "Current",
+          "gl": "Corrente",
+          "es": "Corriente",
+          "tprAction": {
+            "gl": "Moverse levado pola auga",
+            "es": "Moverse llevado por el agua"
+          },
+          "category": "noun",
+          "lamina": "pal_current",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 33.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 851
+        },
+        {
+          "id": "4_5.maio.s2.flow",
+          "en": "Flow",
+          "gl": "Fluír",
+          "es": "Fluir",
+          "tprAction": {
+            "gl": "Mover as mans suaves",
+            "es": "Mover las manos suaves"
+          },
+          "category": "verb",
+          "lamina": "pal_flow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.43,
+          "nivel": "prioritaria",
+          "curriculum_order": 852
+        },
+        {
+          "id": "4_5.maio.s2.paper-boat-race",
+          "en": "Paper boat race",
+          "gl": "Carreira de barcos de papel",
+          "es": "Carrera de barcos de papel",
+          "tprAction": {
+            "gl": "Soprar un barco de papel",
+            "es": "Soplar un barco de papel"
+          },
+          "category": "noun",
+          "lamina": "pal_paper_boat_race",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 37.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 853
+        },
+        {
+          "id": "4_5.maio.s2.splash-down",
+          "en": "Splash down",
+          "gl": "Caer salpicando",
+          "es": "Caer salpicando",
+          "tprAction": {
+            "gl": "Baixar as mans e abrilas",
+            "es": "Bajar las manos y abrirlas"
+          },
+          "category": "verb",
+          "lamina": "pal_splash_down",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 47.18,
+          "nivel": "prioritaria",
+          "curriculum_order": 854
+        },
+        {
+          "id": "4_5.maio.s2.water-always-flows-downhill",
+          "en": "Water always flows downhill",
+          "gl": "A auga sempre baixa",
+          "es": "El agua siempre baja",
+          "tprAction": {
+            "gl": "Mover as mans de arriba abaixo",
+            "es": "Mover las manos de arriba abajo"
+          },
+          "category": "complex",
+          "lamina": "pal_water_always_flows_downhill",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 31.99,
+          "nivel": "prioritaria",
+          "curriculum_order": 855
+        },
+        {
+          "id": "4_5.maio.s2.water-pipe",
+          "en": "Water pipe",
+          "gl": "Cano",
+          "es": "Tubería",
+          "tprAction": {
+            "gl": "Facer un tubo cos brazos",
+            "es": "Hacer un tubo con los brazos"
+          },
+          "category": "noun",
+          "lamina": "pal_water_pipe",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 42.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 856
+        },
+        {
+          "id": "4_5.maio.s2.blow-harder",
+          "en": "Blow harder!",
+          "gl": "Sopra máis forte!",
+          "es": "¡Sopla más fuerte!",
+          "tprAction": {
+            "gl": "Soprar con forza",
+            "es": "Soplar con fuerza"
+          },
+          "category": "phrase",
+          "lamina": "pal_blow_harder",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 26.63,
+          "nivel": "frecuente",
+          "curriculum_order": 857
+        },
+        {
+          "id": "2_3.maio.s2.brush-brush-brush",
+          "en": "Brush, brush, brush",
+          "gl": "Cepilla, cepilla, cepilla",
+          "es": "Cepilla, cepilla, cepilla",
+          "tprAction": {
+            "gl": "Mover o cepillo no aire",
+            "es": "Mover el cepillo en el aire"
+          },
+          "category": "phrase",
+          "lamina": "pal_brush_brush_brush",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 19.06,
+          "nivel": "frecuente",
+          "curriculum_order": 858
+        },
+        {
+          "id": "2_3.maio.s2.brush-up-and-down",
+          "en": "Brush up and down",
+          "gl": "Cepillar arriba e abaixo",
+          "es": "Cepillar arriba y abajo",
+          "tprAction": {
+            "gl": "Mover o cepillo arriba e abaixo",
+            "es": "Mover el cepillo arriba y abajo"
+          },
+          "category": "verb",
+          "lamina": "pal_brush_up_and_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 16.27,
+          "nivel": "frecuente",
+          "curriculum_order": 859
+        },
+        {
+          "id": "2_3.maio.s2.open-the-mouth-wide",
+          "en": "Open your mouth wide",
+          "gl": "Abrir moito a boca",
+          "es": "Abrir mucho la boca",
+          "tprAction": {
+            "gl": "Abrir a boca coma un león",
+            "es": "Abrir la boca como un león"
+          },
+          "category": "verb",
+          "lamina": "pal_open_your_mouth_wide",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 18.71,
+          "nivel": "frecuente",
+          "curriculum_order": 860
+        },
+        {
+          "id": "3_4.maio.s2.top-to-toe",
+          "en": "Top to toe",
+          "gl": "Da cabeza aos pés",
+          "es": "De la cabeza a los pies",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Tocar da cabeza aos pés coas dúas mans",
+            "es": "Tocar de la cabeza a los pies con las dos manos"
+          },
+          "lamina": "pal_top_to_toe",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 18.25,
+          "nivel": "frecuente",
+          "curriculum_order": 861
+        },
+        {
+          "id": "4_5.maio.s2.dam",
+          "en": "Dam",
+          "gl": "Presa",
+          "es": "Presa",
+          "tprAction": {
+            "gl": "Poñer as mans coma un muro",
+            "es": "Poner las manos como un muro"
+          },
+          "category": "noun",
+          "lamina": "pal_dam",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.46,
+          "nivel": "frecuente",
+          "curriculum_order": 862
+        },
+        {
+          "id": "4_5.maio.s2.downstream",
+          "en": "Downstream",
+          "gl": "Río abaixo",
+          "es": "Río abajo",
+          "tprAction": {
+            "gl": "Mover a man cara abaixo",
+            "es": "Mover la mano hacia abajo"
+          },
+          "category": "adjective",
+          "lamina": "pal_downstream",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 863
+        },
+        {
+          "id": "4_5.maio.s2.drain-away",
+          "en": "Drain away",
+          "gl": "Escorrer",
+          "es": "Escurrirse",
+          "tprAction": {
+            "gl": "Abrir as mans cara abaixo",
+            "es": "Abrir las manos hacia abajo"
+          },
+          "category": "verb",
+          "lamina": "pal_drain_away",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.5,
+          "nivel": "frecuente",
+          "curriculum_order": 864
+        },
+        {
+          "id": "4_5.maio.s2.ready-set-blow",
+          "en": "Ready, set, blow!",
+          "gl": "Preparados, listos, sopra!",
+          "es": "¡Preparados, listos, sopla!",
+          "tprAction": {
+            "gl": "Soprar ao sinal",
+            "es": "Soplar a la señal"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.13,
+          "nivel": "frecuente",
+          "curriculum_order": 865
+        },
+        {
+          "id": "4_5.maio.s2.trickling",
+          "en": "Trickling",
+          "gl": "Pingando",
+          "es": "Goteando",
+          "tprAction": {
+            "gl": "Mover un dedo amodo",
+            "es": "Mover un dedo despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_trickling",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 866
+        },
+        {
+          "id": "4_5.maio.s2.upstream",
+          "en": "Upstream",
+          "gl": "Río arriba",
+          "es": "Río arriba",
+          "tprAction": {
+            "gl": "Mover a man cara arriba con esforzo",
+            "es": "Mover la mano hacia arriba con esfuerzo"
+          },
+          "category": "adjective",
+          "lamina": "pal_upstream",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 867
+        },
+        {
+          "id": "4_5.maio.s2.which-boat-is-faster",
+          "en": "Which boat is faster?",
+          "gl": "Que barco é máis rápido?",
+          "es": "¿Qué barco es más rápido?",
+          "tprAction": {
+            "gl": "Soprar e comparar",
+            "es": "Soplar y comparar"
+          },
+          "category": "phrase",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.18,
+          "nivel": "frecuente",
+          "curriculum_order": 868
         }
       ]
     },
@@ -188,9 +1004,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 40.6,
+          "importancia": 34.16,
           "nivel": "prioritaria",
-          "curriculum_order": 140
+          "curriculum_order": 869
         },
         {
           "id": "4_5.maio.s3.fog",
@@ -206,8 +1022,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
           "nivel": "prioritaria",
-          "importancia": 30.64,
-          "curriculum_order": 141,
+          "importancia": 24.07,
+          "curriculum_order": 870,
           "lamina": "pal_cur_fog"
         },
         {
@@ -224,8 +1040,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
           "nivel": "prioritaria",
-          "importancia": 36.42,
-          "curriculum_order": 142,
+          "importancia": 32.08,
+          "curriculum_order": 871,
           "lamina": "pal_temperature"
         },
         {
@@ -242,9 +1058,385 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 47.79,
+          "importancia": 44.16,
           "nivel": "prioritaria",
-          "curriculum_order": 143
+          "curriculum_order": 872
+        },
+        {
+          "id": "3_4.maio.s3.pass",
+          "en": "Pass",
+          "gl": "Pasar",
+          "es": "Pasar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pasar un prato imaxinario a quen está ao lado",
+            "es": "Pasar un plato imaginario a quien está al lado"
+          },
+          "lamina": "pal_pass",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 36.0,
+          "nivel": "prioritaria",
+          "curriculum_order": 873
+        },
+        {
+          "id": "4_5.maio.s3.collect-rain",
+          "en": "Collect rain",
+          "gl": "Recoller choiva",
+          "es": "Recoger lluvia",
+          "tprAction": {
+            "gl": "Poñer un vaso fóra",
+            "es": "Poner un vaso fuera"
+          },
+          "category": "verb",
+          "lamina": "pal_collect_rain",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 43.31,
+          "nivel": "prioritaria",
+          "curriculum_order": 874
+        },
+        {
+          "id": "4_5.maio.s3.colour-striped",
+          "en": "Rainbow-striped",
+          "gl": "De raias de cores",
+          "es": "De rayas de colores",
+          "tprAction": {
+            "gl": "Debuxar un arco de cores",
+            "es": "Dibujar un arco de colores"
+          },
+          "category": "adjective",
+          "lamina": "pal_rainbow_striped",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 32.65,
+          "nivel": "prioritaria",
+          "curriculum_order": 875
+        },
+        {
+          "id": "4_5.maio.s3.fall-as-rain",
+          "en": "Fall as rain",
+          "gl": "Caer en choiva",
+          "es": "Caer en lluvia",
+          "tprAction": {
+            "gl": "Baixar os dedos",
+            "es": "Bajar los dedos"
+          },
+          "category": "verb",
+          "lamina": "pal_fall_as_rain",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 35.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 876
+        },
+        {
+          "id": "4_5.maio.s3.look-a-rainbow",
+          "en": "Look, a rainbow!",
+          "gl": "Mira, un arco da vella!",
+          "es": "¡Mira, un arcoíris!",
+          "tprAction": {
+            "gl": "Sinalar o ceo",
+            "es": "Señalar el cielo"
+          },
+          "category": "phrase",
+          "lamina": "pal_look_a_rainbow",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 51.22,
+          "nivel": "prioritaria",
+          "curriculum_order": 877
+        },
+        {
+          "id": "4_5.maio.s3.rain-gauge",
+          "en": "Rain gauge",
+          "gl": "Pluviómetro",
+          "es": "Pluviómetro",
+          "tprAction": {
+            "gl": "Encher un vaso de choiva",
+            "es": "Llenar un vaso de lluvia"
+          },
+          "category": "noun",
+          "lamina": "pal_rain_gauge",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 878
+        },
+        {
+          "id": "4_5.maio.s3.steam",
+          "en": "Steam",
+          "gl": "Vapor",
+          "es": "Vapor",
+          "tprAction": {
+            "gl": "Subir os dedos coma vapor",
+            "es": "Subir los dedos como vapor"
+          },
+          "category": "noun",
+          "lamina": "pal_steam",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 39.29,
+          "nivel": "prioritaria",
+          "curriculum_order": 879
+        },
+        {
+          "id": "4_5.maio.s3.sun-and-rain-together",
+          "en": "Sun and rain together",
+          "gl": "Sol e choiva á vez",
+          "es": "Sol y lluvia a la vez",
+          "tprAction": {
+            "gl": "Abrir unha man e mover a outra",
+            "es": "Abrir una mano y mover la otra"
+          },
+          "category": "adjective",
+          "lamina": "pal_sun_and_rain_together",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 36.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 880
+        },
+        {
+          "id": "4_5.maio.s3.water-cycle",
+          "en": "Water cycle",
+          "gl": "Ciclo da auga",
+          "es": "Ciclo del agua",
+          "tprAction": {
+            "gl": "Facer un círculo co dedo",
+            "es": "Hacer un círculo con el dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_water_cycle",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 44.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 881
+        },
+        {
+          "id": "4_5.maio.s3.weather-station",
+          "en": "Weather station",
+          "gl": "Estación do tempo",
+          "es": "Estación meteorológica",
+          "tprAction": {
+            "gl": "Sinalar o sol, a choiva e o vento",
+            "es": "Señalar el sol, la lluvia y el viento"
+          },
+          "category": "noun",
+          "lamina": "pal_weather_station",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 35.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 882
+        },
+        {
+          "id": "4_5.maio.s3.when-the-sun-shines-through-the-rain-we-see-a-rainbow",
+          "en": "When the sun shines through the rain, we see a rainbow",
+          "gl": "Cando o sol brilla na choiva, vemos o arco da vella",
+          "es": "Cuando el sol brilla en la lluvia, vemos el arcoíris",
+          "tprAction": {
+            "gl": "Debuxar un arco",
+            "es": "Dibujar un arco"
+          },
+          "category": "complex",
+          "lamina": "pal_when_the_sun_shines_through_the_rain_we_see_a_ra",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 28.09,
+          "nivel": "prioritaria",
+          "curriculum_order": 883
+        },
+        {
+          "id": "3_4.maio.s3.serve",
+          "en": "Serve",
+          "gl": "Servir",
+          "es": "Servir",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Servir comida imaxinaria nos pratos do grupo",
+            "es": "Servir comida imaginaria en los platos del grupo"
+          },
+          "lamina": "pal_serve",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.42,
+          "nivel": "frecuente",
+          "curriculum_order": 884
+        },
+        {
+          "id": "3_4.maio.s3.thick",
+          "en": "Thick",
+          "gl": "Mesto, mesta",
+          "es": "Espeso, espesa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Remexer con forza coma nunha papa mesta",
+            "es": "Remover con fuerza como en una papilla espesa"
+          },
+          "lamina": "pal_thick",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.49,
+          "nivel": "frecuente",
+          "curriculum_order": 885
+        },
+        {
+          "id": "4_5.maio.s3.condense",
+          "en": "Condense",
+          "gl": "Condensarse",
+          "es": "Condensarse",
+          "tprAction": {
+            "gl": "Xuntar as mans en nube",
+            "es": "Juntar las manos en nube"
+          },
+          "category": "verb",
+          "lamina": "pal_condense",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 18.74,
+          "nivel": "frecuente",
+          "curriculum_order": 886
+        },
+        {
+          "id": "4_5.maio.s3.droplet",
+          "en": "Droplet",
+          "gl": "Pinguiña",
+          "es": "Gotita",
+          "tprAction": {
+            "gl": "Tocar a man cun dedo",
+            "es": "Tocar la mano con un dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_droplet",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 887
+        },
+        {
+          "id": "4_5.maio.s3.evaporation",
+          "en": "Evaporation",
+          "gl": "Evaporación",
+          "es": "Evaporación",
+          "tprAction": {
+            "gl": "Subir amodo as mans",
+            "es": "Subir despacio las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_evaporation",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 888
+        },
+        {
+          "id": "4_5.maio.s3.humid",
+          "en": "Humid",
+          "gl": "Húmido",
+          "es": "Húmedo",
+          "tprAction": {
+            "gl": "Abanarse",
+            "es": "Abanicarse"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 889
+        },
+        {
+          "id": "4_5.maio.s3.prism",
+          "en": "Prism",
+          "gl": "Prisma",
+          "es": "Prisma",
+          "tprAction": {
+            "gl": "Mirar a luz nun cristal",
+            "es": "Mirar la luz en un cristal"
+          },
+          "category": "noun",
+          "lamina": "pal_prism",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 890
+        },
+        {
+          "id": "4_5.maio.s3.refract",
+          "en": "Refract",
+          "gl": "Separar a luz",
+          "es": "Separar la luz",
+          "tprAction": {
+            "gl": "Abrir a man en abano",
+            "es": "Abrir la mano en abanico"
+          },
+          "category": "verb",
+          "lamina": "pal_refract",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 891
+        },
+        {
+          "id": "4_5.maio.s3.up-as-steam-down-as-rain",
+          "en": "Up as steam, down as rain",
+          "gl": "Sobe como vapor, baixa como choiva",
+          "es": "Sube como vapor, baja como lluvia",
+          "tprAction": {
+            "gl": "Subir e baixar as mans",
+            "es": "Subir y bajar las manos"
+          },
+          "category": "complex",
+          "lamina": "pal_up_as_steam_down_as_rain",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 892
+        },
+        {
+          "id": "4_5.maio.s3.where-does-rain-come-from",
+          "en": "Where does rain come from?",
+          "gl": "De onde vén a choiva?",
+          "es": "¿De dónde viene la lluvia?",
+          "tprAction": {
+            "gl": "Sinalar as nubes",
+            "es": "Señalar las nubes"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.43,
+          "nivel": "frecuente",
+          "curriculum_order": 893
         }
       ]
     },
@@ -269,9 +1461,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 18.08,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 144
+          "curriculum_order": 894
         },
         {
           "id": "4_5.maio.s4.lake",
@@ -287,8 +1479,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 31.42,
-          "curriculum_order": 145,
+          "importancia": 27.08,
+          "curriculum_order": 895,
           "lamina": "pal_cur_lake"
         },
         {
@@ -307,7 +1499,7 @@
           "semantic_field": "everyday_world",
           "importancia": 31.94,
           "nivel": "prioritaria",
-          "curriculum_order": 146
+          "curriculum_order": 896
         },
         {
           "id": "4_5.maio.s4.river-bank",
@@ -323,9 +1515,403 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 40.3,
-          "curriculum_order": 147,
+          "importancia": 36.28,
+          "curriculum_order": 897,
           "lamina": "pal_cur_river_bank"
+        },
+        {
+          "id": "4_5.abril.s3.sea-urchin",
+          "en": "Sea urchin",
+          "gl": "Ourizo de mar",
+          "es": "Erizo de mar",
+          "tprAction": {
+            "gl": "Abrir os dedos coma púas",
+            "es": "Abrir los dedos como púas"
+          },
+          "category": "noun",
+          "lamina": "pal_sea_urchin",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 36.46,
+          "nivel": "prioritaria",
+          "curriculum_order": 898
+        },
+        {
+          "id": "3_4.maio.s4.secret",
+          "en": "Secret",
+          "gl": "Secreto, secreta",
+          "es": "Secreto, secreta",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Levar o dedo aos beizos e chiscar un ollo",
+            "es": "Llevarse el dedo a los labios y guiñar un ojo"
+          },
+          "lamina": "pal_secret",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 29.11,
+          "nivel": "prioritaria",
+          "curriculum_order": 899
+        },
+        {
+          "id": "4_5.maio.s4.float-on-your-back",
+          "en": "Float on your back",
+          "gl": "Flotar de costas",
+          "es": "Flotar boca arriba",
+          "tprAction": {
+            "gl": "Deitarse cos brazos abertos",
+            "es": "Tumbarse con los brazos abiertos"
+          },
+          "category": "verb",
+          "lamina": "pal_float_on_your_back",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 29.5,
+          "nivel": "prioritaria",
+          "curriculum_order": 900
+        },
+        {
+          "id": "4_5.maio.s4.fresh-water",
+          "en": "Fresh water",
+          "gl": "Auga doce",
+          "es": "Agua dulce",
+          "tprAction": {
+            "gl": "Beber de mentira",
+            "es": "Beber de mentira"
+          },
+          "category": "noun",
+          "lamina": "pal_fresh_water",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 46.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 901
+        },
+        {
+          "id": "4_5.maio.s4.meet-the-sea",
+          "en": "Meet the sea",
+          "gl": "Chegar ao mar",
+          "es": "Llegar al mar",
+          "tprAction": {
+            "gl": "Xuntar as mans",
+            "es": "Juntar las manos"
+          },
+          "category": "verb",
+          "lamina": "pal_meet_the_sea",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 29.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 902
+        },
+        {
+          "id": "4_5.maio.s4.muddy-bank",
+          "en": "Muddy bank",
+          "gl": "Beira lamacenta",
+          "es": "Orilla embarrada",
+          "tprAction": {
+            "gl": "Pisar con coidado",
+            "es": "Pisar con cuidado"
+          },
+          "category": "adjective",
+          "lamina": "pal_muddy_bank",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 30.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 903
+        },
+        {
+          "id": "4_5.maio.s4.paddle-across",
+          "en": "Paddle across",
+          "gl": "Remar ao outro lado",
+          "es": "Remar al otro lado",
+          "tprAction": {
+            "gl": "Remar cara adiante",
+            "es": "Remar hacia delante"
+          },
+          "category": "verb",
+          "lamina": "pal_paddle_across",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 30.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 904
+        },
+        {
+          "id": "4_5.maio.s4.river-mouth",
+          "en": "River mouth",
+          "gl": "Desembocadura",
+          "es": "Desembocadura",
+          "tprAction": {
+            "gl": "Abrir as mans ao chegar ao mar",
+            "es": "Abrir las manos al llegar al mar"
+          },
+          "category": "noun",
+          "lamina": "pal_river_mouth",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 46.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 905
+        },
+        {
+          "id": "4_5.maio.s4.salt-water",
+          "en": "Salt water",
+          "gl": "Auga salgada",
+          "es": "Agua salada",
+          "tprAction": {
+            "gl": "Poñer cara de salgado",
+            "es": "Poner cara de salado"
+          },
+          "category": "noun",
+          "lamina": "pal_salt_water",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 44.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 906
+        },
+        {
+          "id": "4_5.maio.s4.wade-in",
+          "en": "Wade in",
+          "gl": "Entrar camiñando na auga",
+          "es": "Entrar caminando en el agua",
+          "tprAction": {
+            "gl": "Levantar os xeonllos",
+            "es": "Levantar las rodillas"
+          },
+          "category": "verb",
+          "lamina": "pal_wade_in",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 61.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 907
+        },
+        {
+          "id": "4_5.maio.s4.stand-like-a-heron",
+          "en": "Stand like a heron",
+          "gl": "Quedar coma unha garza",
+          "es": "Quedarse como una garza",
+          "tprAction": {
+            "gl": "Suxeitarse nun pé",
+            "es": "Sostenerse en un pie"
+          },
+          "category": "verb",
+          "lamina": "pal_stand_like_a_heron",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.4,
+          "nivel": "frecuente",
+          "curriculum_order": 908
+        },
+        {
+          "id": "4_5.maio.s4.brackish",
+          "en": "Brackish",
+          "gl": "Salobre",
+          "es": "Salobre",
+          "tprAction": {
+            "gl": "Probar e dubidar",
+            "es": "Probar y dudar"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 909
+        },
+        {
+          "id": "4_5.maio.s4.estuary",
+          "en": "Estuary",
+          "gl": "Ría",
+          "es": "Ría",
+          "tprAction": {
+            "gl": "Debuxar a ría co dedo",
+            "es": "Dibujar la ría con el dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_estuary",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 910
+        },
+        {
+          "id": "4_5.maio.s4.float-like-an-otter",
+          "en": "Float like an otter",
+          "gl": "Flota coma unha lontra",
+          "es": "Flota como una nutria",
+          "tprAction": {
+            "gl": "Deitarse e flotar",
+            "es": "Tumbarse y flotar"
+          },
+          "category": "phrase",
+          "lamina": "pal_float_like_an_otter",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 19.06,
+          "nivel": "frecuente",
+          "curriculum_order": 911
+        },
+        {
+          "id": "4_5.maio.s4.heron",
+          "en": "Heron",
+          "gl": "Garza",
+          "es": "Garza",
+          "tprAction": {
+            "gl": "Suxeitarse nun pé quieto",
+            "es": "Sostenerse en un pie quieto"
+          },
+          "category": "noun",
+          "lamina": "pal_heron",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 912
+        },
+        {
+          "id": "4_5.maio.s4.otter",
+          "en": "Otter",
+          "gl": "Lontra",
+          "es": "Nutria",
+          "tprAction": {
+            "gl": "Nadar de costas coas mans na barriga",
+            "es": "Nadar de espaldas con las manos en la barriga"
+          },
+          "category": "noun",
+          "lamina": "pal_otter",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 913
+        },
+        {
+          "id": "4_5.maio.s4.riverbank",
+          "en": "Riverbank",
+          "gl": "Beira do río",
+          "es": "Orilla del río",
+          "tprAction": {
+            "gl": "Sentarse na beira",
+            "es": "Sentarse en la orilla"
+          },
+          "category": "noun",
+          "lamina": "pal_riverbank",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 914
+        },
+        {
+          "id": "4_5.maio.s4.shh-a-heron",
+          "en": "Shh, a heron!",
+          "gl": "Shh, unha garza!",
+          "es": "¡Shh, una garza!",
+          "tprAction": {
+            "gl": "Poñer o dedo nos beizos",
+            "es": "Poner el dedo en los labios"
+          },
+          "category": "phrase",
+          "lamina": "pal_shh_a_heron",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 915
+        },
+        {
+          "id": "4_5.maio.s4.the-river-runs-into-the-sea",
+          "en": "The river runs into the sea",
+          "gl": "O río desemboca no mar",
+          "es": "El río desemboca en el mar",
+          "tprAction": {
+            "gl": "Mover a man ata abrila",
+            "es": "Mover la mano hasta abrirla"
+          },
+          "category": "complex",
+          "lamina": "pal_the_river_runs_into_the_sea",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.85,
+          "nivel": "frecuente",
+          "curriculum_order": 916
+        },
+        {
+          "id": "4_5.maio.s4.tidal",
+          "en": "Tidal",
+          "gl": "De marea",
+          "es": "De marea",
+          "tprAction": {
+            "gl": "Mover a man adiante e atrás",
+            "es": "Mover la mano adelante y atrás"
+          },
+          "category": "adjective",
+          "lamina": "pal_tidal",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 917
+        },
+        {
+          "id": "4_5.maio.s4.where-does-the-river-go",
+          "en": "Where does the river go?",
+          "gl": "Onde vai o río?",
+          "es": "¿Adónde va el río?",
+          "tprAction": {
+            "gl": "Seguir co dedo",
+            "es": "Seguir con el dedo"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.52,
+          "nivel": "frecuente",
+          "curriculum_order": 918
+        },
+        {
+          "id": "4_5.maio.s4.winding",
+          "en": "Winding",
+          "gl": "Serpenteante",
+          "es": "Serpenteante",
+          "tprAction": {
+            "gl": "Mover a man en zigzag",
+            "es": "Mover la mano en zigzag"
+          },
+          "category": "adjective",
+          "lamina": "pal_winding",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 919
         }
       ]
     }

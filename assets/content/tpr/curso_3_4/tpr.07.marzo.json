@@ -26,9 +26,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 55.11,
+          "importancia": 54.87,
           "nivel": "prioritaria",
-          "curriculum_order": 97
+          "curriculum_order": 526
         },
         {
           "id": "3_4.marzo.s1.purple",
@@ -46,7 +46,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 49.6,
           "nivel": "prioritaria",
-          "curriculum_order": 98
+          "curriculum_order": 527
         },
         {
           "id": "3_4.decembro.s1.white",
@@ -62,9 +62,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 68.75,
+          "importancia": 69.28,
           "nivel": "prioritaria",
-          "curriculum_order": 99
+          "curriculum_order": 528
         },
         {
           "id": "3_4.marzo.s1.black",
@@ -80,9 +80,310 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 56.61,
+          "importancia": 58.01,
           "nivel": "prioritaria",
-          "curriculum_order": 100
+          "curriculum_order": 529
+        },
+        {
+          "id": "3_4.marzo.s1.paint",
+          "en": "Paint",
+          "gl": "Pintar",
+          "es": "Pintar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pintar unha parede imaxinaria con pinceladas grandes",
+            "es": "Pintar una pared imaginaria con pinceladas grandes"
+          },
+          "lamina": "pal_pal_paint",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 49.16,
+          "nivel": "prioritaria",
+          "curriculum_order": 530
+        },
+        {
+          "id": "3_4.marzo.s1.colour-by-colour",
+          "en": "Colour by colour",
+          "gl": "Cor a cor",
+          "es": "Color a color",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Tocar cousas da aula dunha cor cada vez",
+            "es": "Tocar cosas del aula de un color cada vez"
+          },
+          "lamina": "pal_colour_by_colour",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 34.77,
+          "nivel": "prioritaria",
+          "curriculum_order": 531
+        },
+        {
+          "id": "3_4.marzo.s1.find-something-red",
+          "en": "Find something red",
+          "gl": "Busca algo vermello",
+          "es": "Busca algo rojo",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Buscar pola aula e tocar algo vermello",
+            "es": "Buscar por el aula y tocar algo rojo"
+          },
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 38.95,
+          "nivel": "prioritaria",
+          "curriculum_order": 532
+        },
+        {
+          "id": "3_4.marzo.s1.picture",
+          "en": "Picture",
+          "gl": "Debuxo",
+          "es": "Dibujo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer un marco coas mans e mirar a través",
+            "es": "Hacer un marco con las manos y mirar a través"
+          },
+          "lamina": "pal_picture",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 45.23,
+          "nivel": "prioritaria",
+          "curriculum_order": 533
+        },
+        {
+          "id": "3_4.marzo.s1.red-and-yellow",
+          "en": "Red and yellow",
+          "gl": "Vermello e amarelo",
+          "es": "Rojo y amarillo",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Tocar algo vermello e logo algo amarelo",
+            "es": "Tocar algo rojo y luego algo amarillo"
+          },
+          "lamina": "pal_red_and_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 35.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 534
+        },
+        {
+          "id": "0_2.marzo.s1.blue-and-yellow",
+          "en": "Blue and yellow",
+          "gl": "Azul e amarelo",
+          "es": "Azul y amarillo",
+          "tprAction": {
+            "gl": "Amosar un obxecto azul e outro amarelo",
+            "es": "Enseñar un objeto azul y otro amarillo"
+          },
+          "category": "complex",
+          "lamina": "pal_blue_and_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 35.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 535
+        },
+        {
+          "id": "0_2.marzo.s1.red-red-red",
+          "en": "Red, red, red!",
+          "gl": "Vermello, vermello, vermello!",
+          "es": "¡Rojo, rojo, rojo!",
+          "tprAction": {
+            "gl": "Tocar tres cousas vermellas",
+            "es": "Tocar tres cosas rojas"
+          },
+          "category": "phrase",
+          "lamina": "pal_red_red_red",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 38.95,
+          "nivel": "prioritaria",
+          "curriculum_order": 536
+        },
+        {
+          "id": "0_2.marzo.s1.up-it-goes",
+          "en": "Up it goes!",
+          "gl": "Arriba vai!",
+          "es": "¡Arriba va!",
+          "tprAction": {
+            "gl": "Lanzar o pano arriba",
+            "es": "Lanzar el pañuelo arriba"
+          },
+          "category": "phrase",
+          "lamina": "pal_up_it_goes",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 44.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 537
+        },
+        {
+          "id": "0_2.marzo.s1.which-one-is-blue",
+          "en": "Which one is blue?",
+          "gl": "Cal é o azul?",
+          "es": "¿Cuál es el azul?",
+          "tprAction": {
+            "gl": "Amosar dous obxectos e agardar",
+            "es": "Enseñar dos objetos y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 34.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 538
+        },
+        {
+          "id": "3_4.marzo.s1.what-colour-is-it",
+          "en": "What colour is it?",
+          "gl": "De que cor é?",
+          "es": "¿De qué color es?",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Encoller os ombros e sinalar un obxecto",
+            "es": "Encoger los hombros y señalar un objeto"
+          },
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 27.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 539
+        },
+        {
+          "id": "2_3.marzo.s1.draw-a-shape",
+          "en": "Draw a shape",
+          "gl": "Debuxar unha forma",
+          "es": "Dibujar una forma",
+          "tprAction": {
+            "gl": "Debuxar unha forma no chan",
+            "es": "Dibujar una forma en el suelo"
+          },
+          "category": "verb",
+          "lamina": "pal_draw_a_shape",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 21.53,
+          "nivel": "frecuente",
+          "curriculum_order": 540
+        },
+        {
+          "id": "2_3.marzo.s1.find-the-shape",
+          "en": "Find the shape",
+          "gl": "Buscar a forma",
+          "es": "Buscar la forma",
+          "tprAction": {
+            "gl": "Buscar un círculo na sala",
+            "es": "Buscar un círculo en la sala"
+          },
+          "category": "verb",
+          "lamina": "pal_find_the_shape",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 21.53,
+          "nivel": "frecuente",
+          "curriculum_order": 541
+        },
+        {
+          "id": "2_3.marzo.s1.it-s-a-star",
+          "en": "It's a star!",
+          "gl": "É unha estrela!",
+          "es": "¡Es una estrella!",
+          "tprAction": {
+            "gl": "Abrirse coma unha estrela",
+            "es": "Abrirse como una estrella"
+          },
+          "category": "phrase",
+          "lamina": "pal_it_s_a_star",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 20.17,
+          "nivel": "frecuente",
+          "curriculum_order": 542
+        },
+        {
+          "id": "2_3.marzo.s1.make-a-shape",
+          "en": "Make a shape",
+          "gl": "Facer unha forma",
+          "es": "Hacer una forma",
+          "tprAction": {
+            "gl": "Facer unha forma co corpo",
+            "es": "Hacer una forma con el cuerpo"
+          },
+          "category": "verb",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 21.53,
+          "nivel": "frecuente",
+          "curriculum_order": 543
+        },
+        {
+          "id": "2_3.marzo.s1.shapes-in-the-room",
+          "en": "Shapes in the room",
+          "gl": "Formas na sala",
+          "es": "Formas en la sala",
+          "tprAction": {
+            "gl": "Sinalar formas arredor",
+            "es": "Señalar formas alrededor"
+          },
+          "category": "complex",
+          "lamina": "pal_shapes_in_the_room",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 20.98,
+          "nivel": "frecuente",
+          "curriculum_order": 544
+        },
+        {
+          "id": "3_4.marzo.s1.sticker",
+          "en": "Sticker",
+          "gl": "Adhesivo",
+          "es": "Pegatina",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pegar un adhesivo imaxinario no dorso da man",
+            "es": "Pegar una pegatina imaginaria en el dorso de la mano"
+          },
+          "lamina": "pal_sticker",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 13.01,
+          "nivel": "frecuente",
+          "curriculum_order": 545
+        },
+        {
+          "id": "2_3.marzo.s1.what-shape-is-this",
+          "en": "What shape is this?",
+          "gl": "Que forma é?",
+          "es": "¿Qué forma es?",
+          "tprAction": {
+            "gl": "Amosar unha forma e agardar",
+            "es": "Enseñar una forma y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.34,
+          "nivel": "frecuente",
+          "curriculum_order": 546
         }
       ]
     },
@@ -107,9 +408,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 67.49,
+          "importancia": 69.0,
           "nivel": "prioritaria",
-          "curriculum_order": 101
+          "curriculum_order": 547
         },
         {
           "id": "3_4.outubro.s3.long",
@@ -125,9 +426,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 72.33,
+          "importancia": 72.98,
           "nivel": "prioritaria",
-          "curriculum_order": 102
+          "curriculum_order": 548
         },
         {
           "id": "3_4.outubro.s4.short",
@@ -143,9 +444,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 68.78,
+          "importancia": 68.19,
           "nivel": "prioritaria",
-          "curriculum_order": 103
+          "curriculum_order": 549
         },
         {
           "id": "3_4.xaneiro.s4.draw",
@@ -161,9 +462,398 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 48.8,
+          "importancia": 49.22,
           "nivel": "prioritaria",
-          "curriculum_order": 104
+          "curriculum_order": 550
+        },
+        {
+          "id": "3_4.marzo.s2.around-the-square",
+          "en": "Around the square",
+          "gl": "Arredor do cadrado",
+          "es": "Alrededor del cuadrado",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Camiñar arredor dun cadrado imaxinario",
+            "es": "Caminar alrededor de un cuadrado imaginario"
+          },
+          "lamina": "pal_around_the_square",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 36.53,
+          "nivel": "prioritaria",
+          "curriculum_order": 551
+        },
+        {
+          "id": "3_4.marzo.s2.flat",
+          "en": "Flat",
+          "gl": "Plano, plana",
+          "es": "Plano, plana",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Tombar no chan moi estirados",
+            "es": "Tumbarse en el suelo muy estirados"
+          },
+          "lamina": "pal_flat",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 33.31,
+          "nivel": "prioritaria",
+          "curriculum_order": 552
+        },
+        {
+          "id": "3_4.marzo.s2.make-a-circle",
+          "en": "Make a circle",
+          "gl": "Facede un círculo",
+          "es": "Haced un círculo",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Dar as mans e formar un círculo entre todos",
+            "es": "Darse las manos y formar un círculo entre todos"
+          },
+          "lamina": "pal_make_a_circle",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 35.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 553
+        },
+        {
+          "id": "3_4.marzo.s2.roll-the-circle",
+          "en": "Roll the hoop",
+          "gl": "Fai rodar o aro",
+          "es": "Haz rodar el aro",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Facer rodar un aro imaxinario polo chan",
+            "es": "Hacer rodar un aro imaginario por el suelo"
+          },
+          "lamina": "pal_roll_the_hoop",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 554
+        },
+        {
+          "id": "3_4.marzo.s2.straight",
+          "en": "Straight",
+          "gl": "Recto, recta",
+          "es": "Recto, recta",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Poñerse moi dereitos cos brazos pegados ao corpo",
+            "es": "Ponerse muy rectos con los brazos pegados al cuerpo"
+          },
+          "lamina": "pal_straight",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 34.88,
+          "nivel": "prioritaria",
+          "curriculum_order": 555
+        },
+        {
+          "id": "0_2.marzo.s2.one-more-bite",
+          "en": "One more bite",
+          "gl": "Un bocado máis",
+          "es": "Un bocado más",
+          "tprAction": {
+            "gl": "Amosar un dedo e dar outro bocado",
+            "es": "Enseñar un dedo y dar otro bocado"
+          },
+          "category": "complex",
+          "lamina": "pal_one_more_bite",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 54.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 556
+        },
+        {
+          "id": "0_2.marzo.s2.soft-and-sweet",
+          "en": "Soft and sweet",
+          "gl": "Brando e doce",
+          "es": "Blando y dulce",
+          "tprAction": {
+            "gl": "Esmagar un anaco de pera",
+            "es": "Chafar un trozo de pera"
+          },
+          "category": "adjective",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 40.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 557
+        },
+        {
+          "id": "3_4.marzo.s2.trace",
+          "en": "Trace",
+          "gl": "Trazar",
+          "es": "Trazar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Seguir cun dedo o bordo dunha forma",
+            "es": "Seguir con un dedo el borde de una forma"
+          },
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 558
+        },
+        {
+          "id": "0_2.marzo.s2.a-spoon-for-you",
+          "en": "A spoon for you",
+          "gl": "Unha culler para ti",
+          "es": "Una cuchara para ti",
+          "tprAction": {
+            "gl": "Dar a culler ao bebé",
+            "es": "Dar la cuchara al bebé"
+          },
+          "category": "complex",
+          "lamina": "pal_a_spoon_for_you",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 30.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 559
+        },
+        {
+          "id": "0_2.marzo.s2.here-comes-the-aeroplane",
+          "en": "Here comes the aeroplane!",
+          "gl": "Aí vén o avión!",
+          "es": "¡Ahí viene el avión!",
+          "tprAction": {
+            "gl": "Achegar a culler voando",
+            "es": "Acercar la cuchara volando"
+          },
+          "category": "phrase",
+          "lamina": "pal_here_comes_the_aeroplane",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 29.77,
+          "nivel": "prioritaria",
+          "curriculum_order": 560
+        },
+        {
+          "id": "2_3.marzo.s2.fruit-in-a-bowl",
+          "en": "Fruit in a bowl",
+          "gl": "Froita nunha cunca",
+          "es": "Fruta en un cuenco",
+          "tprAction": {
+            "gl": "Meter froita na cunca",
+            "es": "Meter fruta en el cuenco"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 17.65,
+          "nivel": "frecuente",
+          "curriculum_order": 561
+        },
+        {
+          "id": "2_3.marzo.s2.i-like-mango",
+          "en": "I like mango",
+          "gl": "Gústame o mango",
+          "es": "Me gusta el mango",
+          "tprAction": {
+            "gl": "Tocar a barriga contentos",
+            "es": "Tocar la barriga contentos"
+          },
+          "category": "phrase",
+          "lamina": "pal_i_like_mango",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.91,
+          "nivel": "frecuente",
+          "curriculum_order": 562
+        },
+        {
+          "id": "2_3.marzo.s2.share-the-fruit",
+          "en": "Share the fruit",
+          "gl": "Repartir a froita",
+          "es": "Repartir la fruta",
+          "tprAction": {
+            "gl": "Dar unha froita a cada un",
+            "es": "Dar una fruta a cada uno"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 15.73,
+          "nivel": "frecuente",
+          "curriculum_order": 563
+        },
+        {
+          "id": "2_3.marzo.s2.sniff-the-fruit",
+          "en": "Sniff the fruit",
+          "gl": "Cheirar a froita",
+          "es": "Oler la fruta",
+          "tprAction": {
+            "gl": "Achegar a froita ao nariz",
+            "es": "Acercar la fruta a la nariz"
+          },
+          "category": "verb",
+          "lamina": "pal_sniff_the_fruit",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 15.73,
+          "nivel": "frecuente",
+          "curriculum_order": 564
+        },
+        {
+          "id": "3_4.marzo.s2.dot",
+          "en": "Dot",
+          "gl": "Punto",
+          "es": "Punto",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar un punto no aire cun dedo",
+            "es": "Tocar un punto en el aire con un dedo"
+          },
+          "lamina": "pal_dot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.62,
+          "nivel": "frecuente",
+          "curriculum_order": 565
+        },
+        {
+          "id": "3_4.marzo.s2.hoop",
+          "en": "Hoop",
+          "gl": "Aro",
+          "es": "Aro",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer un aro cos brazos por riba da cabeza",
+            "es": "Hacer un aro con los brazos por encima de la cabeza"
+          },
+          "lamina": "pal_hoop",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 17.72,
+          "nivel": "frecuente",
+          "curriculum_order": 566
+        },
+        {
+          "id": "3_4.marzo.s2.inside-the-hoop",
+          "en": "Inside the hoop",
+          "gl": "Dentro do aro",
+          "es": "Dentro del aro",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Meterse dentro dun aro imaxinario no chan",
+            "es": "Meterse dentro de un aro imaginario en el suelo"
+          },
+          "lamina": "pal_inside_the_hoop",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.16,
+          "nivel": "frecuente",
+          "curriculum_order": 567
+        },
+        {
+          "id": "3_4.marzo.s2.pointy",
+          "en": "Pointy",
+          "gl": "Aguzado, aguzada",
+          "es": "Puntiagudo, puntiaguda",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Xuntar as mans en punta por riba da cabeza",
+            "es": "Juntar las manos en punta por encima de la cabeza"
+          },
+          "lamina": "pal_pointy",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 13.01,
+          "nivel": "frecuente",
+          "curriculum_order": 568
+        },
+        {
+          "id": "0_2.marzo.s2.yum-yum",
+          "en": "Yum yum!",
+          "gl": "Ñam ñam!",
+          "es": "¡Ñam ñam!",
+          "tprAction": {
+            "gl": "Facer «ñam ñam» abrindo a boca",
+            "es": "Hacer «ñam ñam» abriendo la boca"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 569
+        },
+        {
+          "id": "2_3.marzo.s2.a-slice-for-each",
+          "en": "A slice for each",
+          "gl": "Unha roda para cada un",
+          "es": "Una rodaja para cada uno",
+          "tprAction": {
+            "gl": "Repartir rodas",
+            "es": "Repartir rodajas"
+          },
+          "category": "complex",
+          "lamina": "pal_a_slice_for_each",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 0.84,
+          "nivel": "frecuente",
+          "curriculum_order": 570
+        },
+        {
+          "id": "2_3.marzo.s2.can-i-try-some",
+          "en": "Can I try some?",
+          "gl": "Podo probar?",
+          "es": "¿Puedo probar?",
+          "tprAction": {
+            "gl": "Estender a man",
+            "es": "Extender la mano"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 6.93,
+          "nivel": "frecuente",
+          "curriculum_order": 571
+        },
+        {
+          "id": "2_3.marzo.s2.grape-bunch",
+          "en": "Bunch of grapes",
+          "gl": "Acio de uvas",
+          "es": "Racimo de uvas",
+          "tprAction": {
+            "gl": "Colgar a man coma un acio",
+            "es": "Colgar la mano como un racimo"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 7.63,
+          "nivel": "frecuente",
+          "curriculum_order": 572
         }
       ]
     },
@@ -189,7 +879,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 15.54,
-          "curriculum_order": 105,
+          "curriculum_order": 573,
           "lamina": "pal_cur_lime"
         },
         {
@@ -206,9 +896,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 15.54,
+          "importancia": 13.01,
           "nivel": "prioritaria",
-          "curriculum_order": 106
+          "curriculum_order": 574
         },
         {
           "id": "2_3.marzo.s2.pineapple",
@@ -224,9 +914,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 10.07,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 107
+          "curriculum_order": 575
         },
         {
           "id": "0_2.marzo.s4.watermelon",
@@ -242,9 +932,438 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 13.01,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 108
+          "curriculum_order": 576
+        },
+        {
+          "id": "3_4.marzo.s3.bite",
+          "en": "Bite",
+          "gl": "Trabar",
+          "es": "Morder",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Dar unha trabadela pequena a unha mazá imaxinaria",
+            "es": "Dar un mordisco pequeño a una manzana imaginaria"
+          },
+          "lamina": "pal_bite",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 44.51,
+          "nivel": "prioritaria",
+          "curriculum_order": 577
+        },
+        {
+          "id": "3_4.marzo.s3.i-like-apples",
+          "en": "I like apples",
+          "gl": "Gústanme as mazás",
+          "es": "Me gustan las manzanas",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Abrazar unha mazá imaxinaria e sorrir",
+            "es": "Abrazar una manzana imaginaria y sonreír"
+          },
+          "lamina": "pal_i_like_apples",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.31,
+          "nivel": "prioritaria",
+          "curriculum_order": 578
+        },
+        {
+          "id": "3_4.marzo.s3.no-thank-you",
+          "en": "No, thank you",
+          "gl": "Non, grazas",
+          "es": "No, gracias",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Negar coa cabeza amodo e sorrir",
+            "es": "Negar con la cabeza despacio y sonreír"
+          },
+          "lamina": "pal_no_thank_you",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 34.72,
+          "nivel": "prioritaria",
+          "curriculum_order": 579
+        },
+        {
+          "id": "3_4.marzo.s3.smooth",
+          "en": "Smooth",
+          "gl": "Liso, lisa",
+          "es": "Liso, lisa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Pasar a man moi suave por unha mazá imaxinaria",
+            "es": "Pasar la mano muy suave por una manzana imaginaria"
+          },
+          "lamina": "pal_smooth",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 38.93,
+          "nivel": "prioritaria",
+          "curriculum_order": 580
+        },
+        {
+          "id": "3_4.marzo.s3.squeeze",
+          "en": "Squeeze",
+          "gl": "Espremer",
+          "es": "Exprimir",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Apertar unha laranxa imaxinaria coas dúas mans",
+            "es": "Apretar una naranja imaginaria con las dos manos"
+          },
+          "lamina": "pal_squeeze",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.46,
+          "nivel": "prioritaria",
+          "curriculum_order": 581
+        },
+        {
+          "id": "3_4.marzo.s3.yes-please",
+          "en": "Yes, please",
+          "gl": "Si, por favor",
+          "es": "Sí, por favor",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Asentir coa cabeza e estender a man",
+            "es": "Asentir con la cabeza y extender la mano"
+          },
+          "lamina": "pal_yes_please",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 43.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 582
+        },
+        {
+          "id": "0_2.marzo.s3.ball-to-baby",
+          "en": "Ball to baby",
+          "gl": "Pelota para o bebé",
+          "es": "Pelota para el bebé",
+          "tprAction": {
+            "gl": "Rodar a pelota ata o bebé",
+            "es": "Rodar la pelota hasta el bebé"
+          },
+          "category": "complex",
+          "lamina": "pal_ball_to_baby",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 40.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 583
+        },
+        {
+          "id": "0_2.marzo.s3.down-the-ramp",
+          "en": "Down the ramp",
+          "gl": "Pola rampla abaixo",
+          "es": "Por la rampa abajo",
+          "tprAction": {
+            "gl": "Soltar a pelota arriba da rampla",
+            "es": "Soltar la pelota arriba de la rampa"
+          },
+          "category": "complex",
+          "lamina": "pal_down_the_ramp",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 46.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 584
+        },
+        {
+          "id": "0_2.marzo.s3.here-it-comes",
+          "en": "Here it comes!",
+          "gl": "Aí vai!",
+          "es": "¡Ahí va!",
+          "tprAction": {
+            "gl": "Rodar a pelota cara ao bebé",
+            "es": "Rodar la pelota hacia el bebé"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 37.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 585
+        },
+        {
+          "id": "0_2.marzo.s3.roll-it-to-me",
+          "en": "Roll it to me",
+          "gl": "Ródaa cara a min",
+          "es": "Ruédala hacia mí",
+          "tprAction": {
+            "gl": "Abrir as mans para recibila",
+            "es": "Abrir las manos para recibirla"
+          },
+          "category": "phrase",
+          "lamina": "pal_roll_it_to_me",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.43,
+          "nivel": "prioritaria",
+          "curriculum_order": 586
+        },
+        {
+          "id": "0_2.marzo.s3.pat-the-ball",
+          "en": "Pat the ball",
+          "gl": "Palmear a pelota",
+          "es": "Palmear la pelota",
+          "tprAction": {
+            "gl": "Palmear a pelota coa man aberta",
+            "es": "Palmear la pelota con la mano abierta"
+          },
+          "category": "verb",
+          "lamina": "pal_pat_the_ball",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 587
+        },
+        {
+          "id": "2_3.marzo.s3.balance-on-top",
+          "en": "Balance on top",
+          "gl": "Equilibrar enriba",
+          "es": "Equilibrar encima",
+          "tprAction": {
+            "gl": "Pousar a pirámide enriba do cubo",
+            "es": "Poner la pirámide encima del cubo"
+          },
+          "category": "verb",
+          "lamina": "pal_balance_on_top",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.59,
+          "nivel": "frecuente",
+          "curriculum_order": 588
+        },
+        {
+          "id": "2_3.marzo.s3.rolly",
+          "en": "Easy to roll",
+          "gl": "Fácil de rodar",
+          "es": "Fácil de rodar",
+          "tprAction": {
+            "gl": "Rodar as mans",
+            "es": "Rodar las manos"
+          },
+          "category": "adjective",
+          "lamina": "pal_easy_to_roll",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 16.64,
+          "nivel": "frecuente",
+          "curriculum_order": 589
+        },
+        {
+          "id": "2_3.marzo.s3.round-and-flat",
+          "en": "Round and flat",
+          "gl": "Redondo e plano",
+          "es": "Redondo y plano",
+          "tprAction": {
+            "gl": "Amosar unha bóla e unha táboa",
+            "es": "Enseñar una bola y una tabla"
+          },
+          "category": "complex",
+          "lamina": "pal_round_and_flat",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.53,
+          "nivel": "frecuente",
+          "curriculum_order": 590
+        },
+        {
+          "id": "2_3.marzo.s3.throw-the-dice",
+          "en": "Roll the dice",
+          "gl": "Lanzar o dado",
+          "es": "Tirar el dado",
+          "tprAction": {
+            "gl": "Lanzar o dado e contar",
+            "es": "Tirar el dado y contar"
+          },
+          "category": "verb",
+          "lamina": "pal_roll_the_dice",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 16.64,
+          "nivel": "frecuente",
+          "curriculum_order": 591
+        },
+        {
+          "id": "2_3.marzo.s3.will-it-roll",
+          "en": "Will it roll?",
+          "gl": "Rodará?",
+          "es": "¿Rodará?",
+          "tprAction": {
+            "gl": "Empurrar e mirar",
+            "es": "Empujar y mirar"
+          },
+          "category": "phrase",
+          "lamina": "pal_will_it_roll",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.64,
+          "nivel": "frecuente",
+          "curriculum_order": 592
+        },
+        {
+          "id": "3_4.marzo.s3.apples-and-pears",
+          "en": "Apples and pears",
+          "gl": "Mazás e peras",
+          "es": "Manzanas y peras",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Coller unha froita con cada man",
+            "es": "Coger una fruta con cada mano"
+          },
+          "lamina": "pal_apples_and_pears",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 593
+        },
+        {
+          "id": "3_4.marzo.s3.bitter",
+          "en": "Bitter",
+          "gl": "Amargo, amarga",
+          "es": "Amargo, amarga",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Poñer cara de sorpresa e engurrar o nariz",
+            "es": "Poner cara de sorpresa y arrugar la nariz"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 22.74,
+          "nivel": "frecuente",
+          "curriculum_order": 594
+        },
+        {
+          "id": "3_4.marzo.s3.cherry",
+          "en": "Cherry",
+          "gl": "Cereixa",
+          "es": "Cereza",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pendurar dúas cereixas imaxinarias da orella",
+            "es": "Colgarse dos cerezas imaginarias de la oreja"
+          },
+          "lamina": "pal_cherry",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 595
+        },
+        {
+          "id": "3_4.marzo.s3.chew",
+          "en": "Chew",
+          "gl": "Mastigar",
+          "es": "Masticar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Mastigar amodo coa boca pechada",
+            "es": "Masticar despacio con la boca cerrada"
+          },
+          "lamina": "pal_chew",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.39,
+          "nivel": "frecuente",
+          "curriculum_order": 596
+        },
+        {
+          "id": "3_4.marzo.s3.lick",
+          "en": "Lick",
+          "gl": "Lamber",
+          "es": "Lamer",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Lamber unha piruleta imaxinaria",
+            "es": "Lamer una piruleta imaginaria"
+          },
+          "lamina": "pal_lick",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.66,
+          "nivel": "frecuente",
+          "curriculum_order": 597
+        },
+        {
+          "id": "3_4.marzo.s3.tasty",
+          "en": "Tasty",
+          "gl": "Saboroso, saborosa",
+          "es": "Sabroso, sabrosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Asentir coa cabeza mentres se mastiga",
+            "es": "Asentir con la cabeza mientras se mastica"
+          },
+          "lamina": "pal_tasty",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 598
+        },
+        {
+          "id": "2_3.marzo.s3.cube-on-the-cylinder",
+          "en": "Cube on the cylinder",
+          "gl": "Cubo no cilindro",
+          "es": "Cubo en el cilindro",
+          "tprAction": {
+            "gl": "Pousar o cubo enriba",
+            "es": "Poner el cubo encima"
+          },
+          "category": "complex",
+          "lamina": "pal_cube_on_the_cylinder",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 14.61,
+          "nivel": "frecuente",
+          "curriculum_order": 599
+        },
+        {
+          "id": "2_3.marzo.s3.look-through-the-tube",
+          "en": "Look through the tube!",
+          "gl": "Mira polo tubo!",
+          "es": "¡Mira por el tubo!",
+          "tprAction": {
+            "gl": "Mirar polo tubo",
+            "es": "Mirar por el tubo"
+          },
+          "category": "phrase",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 12.88,
+          "nivel": "frecuente",
+          "curriculum_order": 600
         }
       ]
     },
@@ -271,7 +1390,7 @@
           "semantic_field": "everyday_world",
           "importancia": 23.44,
           "nivel": "prioritaria",
-          "curriculum_order": 109
+          "curriculum_order": 601
         },
         {
           "id": "3_4.marzo.s4.guitar",
@@ -287,9 +1406,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 26.03,
+          "importancia": 24.63,
           "nivel": "prioritaria",
-          "curriculum_order": 110
+          "curriculum_order": 602
         },
         {
           "id": "3_4.marzo.s4.noise",
@@ -306,7 +1425,7 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 27.66,
-          "curriculum_order": 111,
+          "curriculum_order": 603,
           "lamina": "pal_cur_noise"
         },
         {
@@ -324,8 +1443,292 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 34.58,
-          "curriculum_order": 112,
+          "curriculum_order": 604,
           "lamina": "pal_cur_band"
+        },
+        {
+          "id": "3_4.marzo.s4.loud-then-quiet",
+          "en": "Loud, then quiet",
+          "gl": "Forte e logo suave",
+          "es": "Fuerte y luego suave",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Bater forte nas pernas e logo moi suave",
+            "es": "Golpear fuerte las piernas y luego muy suave"
+          },
+          "lamina": "pal_loud_then_quiet",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 34.97,
+          "nivel": "prioritaria",
+          "curriculum_order": 605
+        },
+        {
+          "id": "0_2.marzo.s4.juice-in-a-cup",
+          "en": "Juice in a cup",
+          "gl": "Zume no vaso",
+          "es": "Zumo en el vaso",
+          "tprAction": {
+            "gl": "Verter zume no vaso",
+            "es": "Verter zumo en el vaso"
+          },
+          "category": "complex",
+          "lamina": "pal_juice_in_a_cup",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 31.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 606
+        },
+        {
+          "id": "0_2.marzo.s4.mmm-orange",
+          "en": "Mmm, orange!",
+          "gl": "Mmm, laranxa!",
+          "es": "¡Mmm, naranja!",
+          "tprAction": {
+            "gl": "Cheirar a laranxa e sorrir",
+            "es": "Oler la naranja y sonreír"
+          },
+          "category": "phrase",
+          "lamina": "pal_mmm_orange",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 45.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 607
+        },
+        {
+          "id": "0_2.marzo.s4.pippy",
+          "en": "Full of pips",
+          "gl": "Con pebidas",
+          "es": "Con pepitas",
+          "tprAction": {
+            "gl": "Sinalar as pebidas da sandía",
+            "es": "Señalar las pepitas de la sandía"
+          },
+          "category": "adjective",
+          "lamina": "pal_full_of_pips",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 40.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 608
+        },
+        {
+          "id": "0_2.marzo.s4.what-a-colour",
+          "en": "What a colour!",
+          "gl": "Que cor!",
+          "es": "¡Qué color!",
+          "tprAction": {
+            "gl": "Amosar a froita á luz",
+            "es": "Enseñar la fruta a la luz"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 34.77,
+          "nivel": "prioritaria",
+          "curriculum_order": 609
+        },
+        {
+          "id": "3_4.marzo.s4.let-s-sing",
+          "en": "Let's sing!",
+          "gl": "Imos cantar!",
+          "es": "¡Vamos a cantar!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Abrir os brazos e comezar unha canción",
+            "es": "Abrir los brazos y empezar una canción"
+          },
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 26.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 610
+        },
+        {
+          "id": "0_2.marzo.s4.cold-and-fresh",
+          "en": "Cold and fresh",
+          "gl": "Frío e fresco",
+          "es": "Frío y fresco",
+          "tprAction": {
+            "gl": "Tocar unha froita da neveira",
+            "es": "Tocar una fruta de la nevera"
+          },
+          "category": "adjective",
+          "lamina": "pal_cold_and_fresh",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 28.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 611
+        },
+        {
+          "id": "2_3.marzo.s4.a-red-tomato",
+          "en": "A red tomato",
+          "gl": "Un tomate vermello",
+          "es": "Un tomate rojo",
+          "tprAction": {
+            "gl": "Amosar o tomate",
+            "es": "Enseñar el tomate"
+          },
+          "category": "complex",
+          "lamina": "pal_red_tomato",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 17.14,
+          "nivel": "frecuente",
+          "curriculum_order": 612
+        },
+        {
+          "id": "3_4.marzo.s4.bagpipes",
+          "en": "Bagpipes",
+          "gl": "Gaita",
+          "es": "Gaita",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Apertar un fol imaxinario baixo o brazo e soprar",
+            "es": "Apretar el fuelle de una gaita imaginaria bajo el brazo"
+          },
+          "lamina": "pal_bagpipes",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 613
+        },
+        {
+          "id": "3_4.marzo.s4.maraca",
+          "en": "Maraca",
+          "gl": "Maraca",
+          "es": "Maraca",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Axitar dúas maracas imaxinarias ao pulso",
+            "es": "Agitar dos maracas imaginarias al pulso"
+          },
+          "lamina": "pal_maraca",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 614
+        },
+        {
+          "id": "3_4.marzo.s4.shaky",
+          "en": "Shaky",
+          "gl": "Tremente",
+          "es": "Tembloroso, temblorosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Tremer as mans coma follas ao vento",
+            "es": "Temblar las manos como hojas al viento"
+          },
+          "lamina": "pal_shaky",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 615
+        },
+        {
+          "id": "3_4.marzo.s4.strum",
+          "en": "Strum",
+          "gl": "Tocar as cordas",
+          "es": "Rasguear",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pasar os dedos polas cordas dunha guitarra imaxinaria",
+            "es": "Pasar los dedos por las cuerdas de una guitarra imaginaria"
+          },
+          "lamina": "pal_strum",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 616
+        },
+        {
+          "id": "0_2.marzo.s4.piece-by-piece",
+          "en": "Piece by piece",
+          "gl": "Anaco a anaco",
+          "es": "Trozo a trozo",
+          "tprAction": {
+            "gl": "Dar a froita anaco a anaco",
+            "es": "Dar la fruta trozo a trozo"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 24.4,
+          "nivel": "frecuente",
+          "curriculum_order": 617
+        },
+        {
+          "id": "2_3.marzo.s4.carrots-and-cucumbers",
+          "en": "Carrots and cucumbers",
+          "gl": "Cenorias e cogombros",
+          "es": "Zanahorias y pepinos",
+          "tprAction": {
+            "gl": "Amosar un e despois o outro",
+            "es": "Enseñar uno y luego el otro"
+          },
+          "category": "complex",
+          "lamina": "pal_carrots_and_cucumbers",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 0.0,
+          "nivel": "frecuente",
+          "curriculum_order": 618
+        },
+        {
+          "id": "2_3.marzo.s4.crunch-a-carrot",
+          "en": "Crunch a carrot",
+          "gl": "Mastigar unha cenoria",
+          "es": "Morder una zanahoria",
+          "tprAction": {
+            "gl": "Facer que se morde e dicir «cranc»",
+            "es": "Hacer como que se muerde y decir «crac»"
+          },
+          "category": "verb",
+          "lamina": "pal_crunch_a_carrot",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 2.84,
+          "nivel": "frecuente",
+          "curriculum_order": 619
+        },
+        {
+          "id": "2_3.marzo.s4.what-s-in-the-basket",
+          "en": "What's in the basket?",
+          "gl": "Que hai na cesta?",
+          "es": "¿Qué hay en la cesta?",
+          "tprAction": {
+            "gl": "Espreitar dentro da cesta",
+            "es": "Asomarse dentro de la cesta"
+          },
+          "category": "phrase",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 8.03,
+          "nivel": "frecuente",
+          "curriculum_order": 620
         }
       ]
     }

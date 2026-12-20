@@ -25,9 +25,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "onomatopoeia",
           "semantic_field": "onomatopoeia",
-          "importancia": 24.34,
+          "importancia": 26.34,
           "nivel": "prioritaria",
-          "curriculum_order": 83
+          "curriculum_order": 285
         },
         {
           "id": "3_4.febreiro.s1.dog",
@@ -45,7 +45,7 @@
           "semantic_field": "nature_matter",
           "importancia": 57.3,
           "nivel": "prioritaria",
-          "curriculum_order": 84
+          "curriculum_order": 286
         },
         {
           "id": "3_4.febreiro.s1.cat",
@@ -63,7 +63,203 @@
           "semantic_field": "nature_matter",
           "importancia": 55.06,
           "nivel": "prioritaria",
-          "curriculum_order": 85
+          "curriculum_order": 287
+        },
+        {
+          "id": "0_2.xaneiro.s1.soft-furred",
+          "en": "Soft-furred",
+          "gl": "De pelo suave",
+          "es": "De pelo suave",
+          "tprAction": {
+            "gl": "Pasar a man polo pelo do peluche",
+            "es": "Pasar la mano por el pelo del peluche"
+          },
+          "category": "adjective",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 52.17,
+          "nivel": "frecuente",
+          "curriculum_order": 288
+        },
+        {
+          "id": "0_2.xaneiro.s1.collar",
+          "en": "Collar",
+          "gl": "Colar",
+          "es": "Collar",
+          "tprAction": {
+            "gl": "Tocar o colar do peluche",
+            "es": "Tocar el collar del peluche"
+          },
+          "category": "noun",
+          "lamina": "pal_collar",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.95,
+          "nivel": "frecuente",
+          "curriculum_order": 289
+        },
+        {
+          "id": "0_2.xaneiro.s1.curl-up",
+          "en": "Curl up",
+          "gl": "Enroscarse",
+          "es": "Hacerse un ovillo",
+          "tprAction": {
+            "gl": "Facerse un novelo coma un gato",
+            "es": "Hacerse un ovillo como un gato"
+          },
+          "category": "verb",
+          "lamina": "pal_curl_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 38.44,
+          "nivel": "frecuente",
+          "curriculum_order": 290
+        },
+        {
+          "id": "0_2.xaneiro.s1.dog-bowl",
+          "en": "Dog bowl",
+          "gl": "Cunca do can",
+          "es": "Cuenco del perro",
+          "tprAction": {
+            "gl": "Amosar a cunca baleira",
+            "es": "Enseñar el cuenco vacío"
+          },
+          "category": "noun",
+          "lamina": "pal_dog_bowl",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 45.12,
+          "nivel": "frecuente",
+          "curriculum_order": 291
+        },
+        {
+          "id": "0_2.xaneiro.s1.gentle-hands",
+          "en": "Gentle hands",
+          "gl": "Mans suaves",
+          "es": "Manos suaves",
+          "tprAction": {
+            "gl": "Acariñar moi amodo",
+            "es": "Acariciar muy despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_gentle_hands",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "body_care",
+          "importancia": 35.35,
+          "nivel": "frecuente",
+          "curriculum_order": 292
+        },
+        {
+          "id": "0_2.xaneiro.s1.kennel",
+          "en": "Kennel",
+          "gl": "Caseta",
+          "es": "Caseta",
+          "tprAction": {
+            "gl": "Facer un tellado coas mans",
+            "es": "Hacer un tejado con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_kennel",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 293
+        },
+        {
+          "id": "0_2.xaneiro.s1.mew",
+          "en": "Mew",
+          "gl": "Miañar",
+          "es": "Maullar",
+          "tprAction": {
+            "gl": "Facer «miau» baixiño",
+            "es": "Hacer «miau» bajito"
+          },
+          "category": "verb",
+          "lamina": "pal_mew",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 294
+        },
+        {
+          "id": "0_2.xaneiro.s1.purry",
+          "en": "Purring",
+          "gl": "Que ronrona",
+          "es": "Que ronronea",
+          "tprAction": {
+            "gl": "Facer «rrrr» na barriga",
+            "es": "Hacer «rrrr» en la barriga"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 295
+        },
+        {
+          "id": "0_2.xaneiro.s1.stroke-gently",
+          "en": "Stroke gently",
+          "gl": "Acariñar suave",
+          "es": "Acariciar suave",
+          "tprAction": {
+            "gl": "Acariñar o peluche dunha soa dirección",
+            "es": "Acariciar el peluche en una sola dirección"
+          },
+          "category": "verb",
+          "lamina": "pal_stroke_gently",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.79,
+          "nivel": "frecuente",
+          "curriculum_order": 296
+        },
+        {
+          "id": "0_2.xaneiro.s1.waggy",
+          "en": "Tail-wagging",
+          "gl": "Que move o rabo",
+          "es": "Que mueve el rabo",
+          "tprAction": {
+            "gl": "Menear a man coma un rabo",
+            "es": "Mover la mano como un rabo"
+          },
+          "category": "adjective",
+          "lamina": "pal_tail_wagging",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 25.13,
+          "nivel": "frecuente",
+          "curriculum_order": 297
+        },
+        {
+          "id": "0_2.xaneiro.s1.whiskers",
+          "en": "Whiskers",
+          "gl": "Bigotes",
+          "es": "Bigotes",
+          "tprAction": {
+            "gl": "Debuxar bigotes na cara co dedo",
+            "es": "Dibujar bigotes en la cara con el dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_whiskers",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 298
         },
         {
           "id": "0_2.setembro.s1.dummy",
@@ -81,7 +277,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "complementaria",
-          "curriculum_order": 86
+          "curriculum_order": 299
         },
         {
           "id": "0_2.setembro.s1.snuggle",
@@ -99,7 +295,7 @@
           "semantic_field": "daily_routines",
           "importancia": 19.92,
           "nivel": "complementaria",
-          "curriculum_order": 87
+          "curriculum_order": 300
         },
         {
           "id": "3_4.decembro.s3.cuddle",
@@ -117,7 +313,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 15.54,
           "nivel": "complementaria",
-          "curriculum_order": 88
+          "curriculum_order": 301
         }
       ]
     },
@@ -142,9 +338,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 38.65,
+          "importancia": 37.8,
           "nivel": "prioritaria",
-          "curriculum_order": 89
+          "curriculum_order": 302
         },
         {
           "id": "3_4.febreiro.s2.duck",
@@ -160,9 +356,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 35.94,
+          "importancia": 36.49,
           "nivel": "prioritaria",
-          "curriculum_order": 90
+          "curriculum_order": 303
         },
         {
           "id": "3_4.febreiro.s2.sheep",
@@ -180,7 +376,7 @@
           "semantic_field": "everyday_world",
           "importancia": 38.15,
           "nivel": "frecuente",
-          "curriculum_order": 91
+          "curriculum_order": 304
         },
         {
           "id": "3_4.febreiro.s2.pig",
@@ -196,9 +392,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 27.98,
+          "importancia": 29.12,
           "nivel": "frecuente",
-          "curriculum_order": 92
+          "curriculum_order": 305
         },
         {
           "id": "3_4.febreiro.s2.hen",
@@ -214,9 +410,153 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 13.74,
+          "importancia": 13.01,
           "nivel": "frecuente",
-          "curriculum_order": 93
+          "curriculum_order": 306
+        },
+        {
+          "id": "0_2.xaneiro.s2.barn",
+          "en": "Barn",
+          "gl": "Corte",
+          "es": "Establo",
+          "tprAction": {
+            "gl": "Facer un tellado coas mans",
+            "es": "Hacer un tejado con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_barn",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.7,
+          "nivel": "frecuente",
+          "curriculum_order": 307
+        },
+        {
+          "id": "0_2.xaneiro.s2.fluffy-chick",
+          "en": "Fluffy chick",
+          "gl": "Pitiño esponxoso",
+          "es": "Pollito esponjoso",
+          "tprAction": {
+            "gl": "Acariñar unha pluma amarela",
+            "es": "Acariciar una pluma amarilla"
+          },
+          "category": "adjective",
+          "lamina": "pal_fluffy_chick",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 308
+        },
+        {
+          "id": "0_2.xaneiro.s2.lamb",
+          "en": "Lamb",
+          "gl": "Año",
+          "es": "Cordero",
+          "tprAction": {
+            "gl": "Facer «beee» baixiño",
+            "es": "Hacer «beee» bajito"
+          },
+          "category": "noun",
+          "lamina": "pal_lamb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 32.35,
+          "nivel": "frecuente",
+          "curriculum_order": 309
+        },
+        {
+          "id": "0_2.xaneiro.s2.muddy-pig",
+          "en": "Muddy pig",
+          "gl": "Porco lamacento",
+          "es": "Cerdo embarrado",
+          "tprAction": {
+            "gl": "Palmear as mans coma no barro",
+            "es": "Palmear las manos como en el barro"
+          },
+          "category": "adjective",
+          "lamina": "pal_muddy_pig",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 23.92,
+          "nivel": "frecuente",
+          "curriculum_order": 310
+        },
+        {
+          "id": "0_2.xaneiro.s2.noisy-farm",
+          "en": "Noisy farm",
+          "gl": "Granxa ruidosa",
+          "es": "Granja ruidosa",
+          "tprAction": {
+            "gl": "Facer moitos sons de animais",
+            "es": "Hacer muchos sonidos de animales"
+          },
+          "category": "adjective",
+          "lamina": "pal_noisy_farm",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.59,
+          "nivel": "frecuente",
+          "curriculum_order": 311
+        },
+        {
+          "id": "0_2.xaneiro.s2.rooster",
+          "en": "Rooster",
+          "gl": "Galo",
+          "es": "Gallo",
+          "tprAction": {
+            "gl": "Estirar o pescozo e cantar",
+            "es": "Estirar el cuello y cantar"
+          },
+          "category": "noun",
+          "lamina": "pal_rooster",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 312
+        },
+        {
+          "id": "0_2.xaneiro.s2.trot",
+          "en": "Trot",
+          "gl": "Trotar",
+          "es": "Trotar",
+          "tprAction": {
+            "gl": "Brincar o bebé no xeonllo coma un cabalo",
+            "es": "Hacer trotar al bebé en la rodilla como un caballo"
+          },
+          "category": "verb",
+          "lamina": "pal_trot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 313
+        },
+        {
+          "id": "0_2.xaneiro.s2.woolly-lamb",
+          "en": "Woolly lamb",
+          "gl": "Año lanudo",
+          "es": "Cordero lanudo",
+          "tprAction": {
+            "gl": "Acariñar a la dun año de peluche",
+            "es": "Acariciar la lana de un cordero de peluche"
+          },
+          "category": "adjective",
+          "lamina": "pal_woolly_lamb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 23.2,
+          "nivel": "frecuente",
+          "curriculum_order": 314
         },
         {
           "id": "3_4.decembro.s3.dream",
@@ -232,9 +572,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 38.89,
+          "importancia": 46.27,
           "nivel": "complementaria",
-          "curriculum_order": 94
+          "curriculum_order": 315
         },
         {
           "id": "0_2.outubro.s2.belly",
@@ -250,9 +590,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
-          "importancia": 35.76,
+          "importancia": 40.09,
           "nivel": "complementaria",
-          "curriculum_order": 95
+          "curriculum_order": 316
         },
         {
           "id": "0_2.setembro.s1.lap",
@@ -270,7 +610,7 @@
           "semantic_field": "family_home",
           "importancia": 41.62,
           "nivel": "complementaria",
-          "curriculum_order": 96
+          "curriculum_order": 317
         }
       ]
     },
@@ -295,9 +635,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 47.39,
+          "importancia": 49.83,
           "nivel": "prioritaria",
-          "curriculum_order": 97
+          "curriculum_order": 318
         },
         {
           "id": "3_4.abril.s1.sun",
@@ -313,9 +653,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 54.33,
+          "importancia": 56.39,
           "nivel": "frecuente",
-          "curriculum_order": 98
+          "curriculum_order": 319
         },
         {
           "id": "3_4.abril.s2.flower",
@@ -331,9 +671,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 49.55,
+          "importancia": 47.01,
           "nivel": "frecuente",
-          "curriculum_order": 99
+          "curriculum_order": 320
         },
         {
           "id": "3_4.abril.s3.bee",
@@ -349,9 +689,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 44.58,
+          "importancia": 44.95,
           "nivel": "frecuente",
-          "curriculum_order": 100
+          "curriculum_order": 321
         },
         {
           "id": "3_4.febreiro.s4.fly",
@@ -367,9 +707,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.69,
+          "importancia": 43.25,
           "nivel": "frecuente",
-          "curriculum_order": 101
+          "curriculum_order": 322
         },
         {
           "id": "3_4.setembro.s3.family",
@@ -385,9 +725,261 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 58.39,
+          "importancia": 58.85,
           "nivel": "frecuente",
-          "curriculum_order": 102
+          "curriculum_order": 323
+        },
+        {
+          "id": "0_2.xaneiro.s3.hop-along",
+          "en": "Hop along",
+          "gl": "Ir a saltiños",
+          "es": "Ir a saltitos",
+          "tprAction": {
+            "gl": "Dar saltiños cos dedos",
+            "es": "Dar saltitos con los dedos"
+          },
+          "category": "verb",
+          "lamina": "pal_hop_along",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 50.76,
+          "nivel": "frecuente",
+          "curriculum_order": 324
+        },
+        {
+          "id": "0_2.xaneiro.s3.beak",
+          "en": "Beak",
+          "gl": "Bico",
+          "es": "Pico",
+          "tprAction": {
+            "gl": "Xuntar os dedos coma un bico",
+            "es": "Juntar los dedos como un pico"
+          },
+          "category": "noun",
+          "lamina": "pal_beak",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 325
+        },
+        {
+          "id": "0_2.xaneiro.s3.birdhouse",
+          "en": "Birdhouse",
+          "gl": "Casiña de paxaros",
+          "es": "Casita de pájaros",
+          "tprAction": {
+            "gl": "Facer unha casiña coas mans",
+            "es": "Hacer una casita con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_birdhouse",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 326
+        },
+        {
+          "id": "0_2.xaneiro.s3.caterpillar",
+          "en": "Caterpillar",
+          "gl": "Eiruga",
+          "es": "Oruga",
+          "tprAction": {
+            "gl": "Arrastrar o dedo amodo polo brazo",
+            "es": "Arrastrar el dedo despacio por el brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_caterpillar",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 327
+        },
+        {
+          "id": "0_2.xaneiro.s3.chirpy",
+          "en": "Chirpy",
+          "gl": "Cantareiro",
+          "es": "Cantarín",
+          "tprAction": {
+            "gl": "Asubiar e sorrir",
+            "es": "Silbar y sonreír"
+          },
+          "category": "adjective",
+          "lamina": "pal_chirpy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 328
+        },
+        {
+          "id": "0_2.xaneiro.s3.creep-up",
+          "en": "Creep up",
+          "gl": "Subir amodiño",
+          "es": "Subir despacito",
+          "tprAction": {
+            "gl": "Subir cos dedos polo brazo",
+            "es": "Subir con los dedos por el brazo"
+          },
+          "category": "verb",
+          "lamina": "pal_creep_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 40.37,
+          "nivel": "frecuente",
+          "curriculum_order": 329
+        },
+        {
+          "id": "0_2.xaneiro.s3.feathery",
+          "en": "Feathery",
+          "gl": "De plumas",
+          "es": "Con plumas",
+          "tprAction": {
+            "gl": "Pasar unha pluma pola man",
+            "es": "Pasar una pluma por la mano"
+          },
+          "category": "adjective",
+          "lamina": "pal_feathery",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 330
+        },
+        {
+          "id": "0_2.xaneiro.s3.flutter",
+          "en": "Flutter",
+          "gl": "Revoar",
+          "es": "Revolotear",
+          "tprAction": {
+            "gl": "Mover os dedos coma ás",
+            "es": "Mover los dedos como alas"
+          },
+          "category": "verb",
+          "lamina": "pal_flutter",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 15.0,
+          "nivel": "frecuente",
+          "curriculum_order": 331
+        },
+        {
+          "id": "0_2.xaneiro.s3.nibble",
+          "en": "Nibble",
+          "gl": "Rillar",
+          "es": "Mordisquear",
+          "tprAction": {
+            "gl": "Facer que un peluche rilla a man",
+            "es": "Hacer que un peluche mordisquee la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_nibble",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 332
+        },
+        {
+          "id": "0_2.xaneiro.s3.pigeon",
+          "en": "Pigeon",
+          "gl": "Pomba",
+          "es": "Paloma",
+          "tprAction": {
+            "gl": "Arrular e mover a cabeza",
+            "es": "Arrullar y mover la cabeza"
+          },
+          "category": "noun",
+          "lamina": "pal_pigeon",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 333
+        },
+        {
+          "id": "0_2.xaneiro.s3.robin",
+          "en": "Robin",
+          "gl": "Paporroibo",
+          "es": "Petirrojo",
+          "tprAction": {
+            "gl": "Sinalar o peito vermello",
+            "es": "Señalar el pecho rojo"
+          },
+          "category": "noun",
+          "lamina": "pal_robin",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 13.01,
+          "nivel": "frecuente",
+          "curriculum_order": 334
+        },
+        {
+          "id": "0_2.xaneiro.s3.sparrow",
+          "en": "Sparrow",
+          "gl": "Pardal",
+          "es": "Gorrión",
+          "tprAction": {
+            "gl": "Saltar cos dedos coma un pardal",
+            "es": "Saltar con los dedos como un gorrión"
+          },
+          "category": "noun",
+          "lamina": "pal_sparrow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 335
+        },
+        {
+          "id": "0_2.xaneiro.s3.speckled",
+          "en": "Speckled",
+          "gl": "Pintado",
+          "es": "Moteado",
+          "tprAction": {
+            "gl": "Tocar os puntos dun ovo de xoguete",
+            "es": "Tocar los puntos de un huevo de juguete"
+          },
+          "category": "adjective",
+          "lamina": "pal_speckled",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 336
+        },
+        {
+          "id": "0_2.xaneiro.s3.teeny",
+          "en": "Teeny",
+          "gl": "Pequerrecho",
+          "es": "Pequeñito",
+          "tprAction": {
+            "gl": "Amosar un espazo mínimo entre os dedos",
+            "es": "Enseñar un espacio mínimo entre los dedos"
+          },
+          "category": "adjective",
+          "lamina": "pal_teeny",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 337
         },
         {
           "id": "0_2.outubro.s2.knee",
@@ -405,7 +997,7 @@
           "semantic_field": "body_care",
           "importancia": 54.08,
           "nivel": "complementaria",
-          "curriculum_order": 103
+          "curriculum_order": 338
         },
         {
           "id": "0_2.setembro.s2.brother",
@@ -423,7 +1015,7 @@
           "semantic_field": "family_home",
           "importancia": 41.69,
           "nivel": "complementaria",
-          "curriculum_order": 104
+          "curriculum_order": 339
         }
       ]
     },
@@ -448,9 +1040,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 59.94,
+          "importancia": 61.2,
           "nivel": "prioritaria",
-          "curriculum_order": 105
+          "curriculum_order": 340
         },
         {
           "id": "3_4.setembro.s1.quiet",
@@ -466,9 +1058,45 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 61.8,
+          "importancia": 62.81,
           "nivel": "prioritaria",
-          "curriculum_order": 106
+          "curriculum_order": 341
+        },
+        {
+          "id": "0_2.xaneiro.s4.listen-close",
+          "en": "Listen close",
+          "gl": "Escoitar de preto",
+          "es": "Escuchar de cerca",
+          "tprAction": {
+            "gl": "Levar a man á orella",
+            "es": "Llevar la mano a la oreja"
+          },
+          "category": "verb",
+          "lamina": "pal_listen_close",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 51.96,
+          "nivel": "prioritaria",
+          "curriculum_order": 342
+        },
+        {
+          "id": "0_2.xaneiro.s4.music-box",
+          "en": "Music box",
+          "gl": "Caixa de música",
+          "es": "Caja de música",
+          "tprAction": {
+            "gl": "Darlle corda á caixa de música",
+            "es": "Dar cuerda a la caja de música"
+          },
+          "category": "noun",
+          "lamina": "pal_music_box",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 63.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 343
         },
         {
           "id": "3_4.decembro.s3.bed",
@@ -484,9 +1112,221 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 54.42,
+          "importancia": 55.29,
           "nivel": "frecuente",
-          "curriculum_order": 107
+          "curriculum_order": 344
+        },
+        {
+          "id": "0_2.xaneiro.s4.breathe-slowly",
+          "en": "Breathe slowly",
+          "gl": "Respirar amodo",
+          "es": "Respirar despacio",
+          "tprAction": {
+            "gl": "Inchar a barriga e soltala amodo",
+            "es": "Inflar la barriga y soltarla despacio"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.65,
+          "nivel": "frecuente",
+          "curriculum_order": 345
+        },
+        {
+          "id": "0_2.xaneiro.s4.dreamy",
+          "en": "Dreamy",
+          "gl": "Soñador",
+          "es": "Soñador",
+          "tprAction": {
+            "gl": "Mirar ao teito sorrindo",
+            "es": "Mirar al techo sonriendo"
+          },
+          "category": "adjective",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 346
+        },
+        {
+          "id": "0_2.xaneiro.s4.drift-off",
+          "en": "Drift off",
+          "gl": "Quedar durmido",
+          "es": "Quedarse dormido",
+          "tprAction": {
+            "gl": "Pechar os ollos e inclinar a cabeza",
+            "es": "Cerrar los ojos e inclinar la cabeza"
+          },
+          "category": "verb",
+          "lamina": "pal_drift_off",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 29.0,
+          "nivel": "frecuente",
+          "curriculum_order": 347
+        },
+        {
+          "id": "0_2.xaneiro.s4.faint",
+          "en": "Faint",
+          "gl": "Débil",
+          "es": "Suave",
+          "tprAction": {
+            "gl": "Tocar o tambor moi amodo",
+            "es": "Tocar el tambor muy despacio"
+          },
+          "category": "adjective",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 19.73,
+          "nivel": "frecuente",
+          "curriculum_order": 348
+        },
+        {
+          "id": "0_2.xaneiro.s4.heartbeat",
+          "en": "Heartbeat",
+          "gl": "Latexo",
+          "es": "Latido",
+          "tprAction": {
+            "gl": "Pousar a orella do bebé no peito",
+            "es": "Posar la oreja del bebé en el pecho"
+          },
+          "category": "noun",
+          "lamina": "pal_heartbeat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 349
+        },
+        {
+          "id": "0_2.xaneiro.s4.hushed",
+          "en": "Hushed",
+          "gl": "Silencioso",
+          "es": "Silencioso",
+          "tprAction": {
+            "gl": "Falar moi baixiño",
+            "es": "Hablar muy bajito"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 350
+        },
+        {
+          "id": "0_2.xaneiro.s4.lullaby",
+          "en": "Lullaby",
+          "gl": "Canción de berce",
+          "es": "Nana",
+          "tprAction": {
+            "gl": "Cantar unha nana baixiño",
+            "es": "Cantar una nana bajito"
+          },
+          "category": "noun",
+          "lamina": "pal_lullaby",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 351
+        },
+        {
+          "id": "0_2.xaneiro.s4.owl-hoot",
+          "en": "Owl hoot",
+          "gl": "Canto do moucho",
+          "es": "Ululato del búho",
+          "tprAction": {
+            "gl": "Facer «uuu» baixiño",
+            "es": "Hacer «uuu» bajito"
+          },
+          "category": "noun",
+          "lamina": "pal_owl_hoot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.3,
+          "nivel": "frecuente",
+          "curriculum_order": 352
+        },
+        {
+          "id": "0_2.xaneiro.s4.rain-stick",
+          "en": "Rain stick",
+          "gl": "Pau de choiva",
+          "es": "Palo de lluvia",
+          "tprAction": {
+            "gl": "Virar o pau de choiva amodo",
+            "es": "Girar el palo de lluvia despacio"
+          },
+          "category": "noun",
+          "lamina": "pal_rain_stick",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 41.35,
+          "nivel": "frecuente",
+          "curriculum_order": 353
+        },
+        {
+          "id": "0_2.xaneiro.s4.shush",
+          "en": "Shush",
+          "gl": "Mandar calar",
+          "es": "Chistar",
+          "tprAction": {
+            "gl": "Facer «shh» moi suave",
+            "es": "Hacer «shh» muy suave"
+          },
+          "category": "verb",
+          "lamina": "pal_shush",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 354
+        },
+        {
+          "id": "0_2.xaneiro.s4.soothing",
+          "en": "Soothing",
+          "gl": "Calmante",
+          "es": "Relajante",
+          "tprAction": {
+            "gl": "Acariñar as costas en círculos",
+            "es": "Acariciar la espalda en círculos"
+          },
+          "category": "adjective",
+          "lamina": "pal_soothing",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 355
+        },
+        {
+          "id": "0_2.xaneiro.s4.wind-chime",
+          "en": "Wind chime",
+          "gl": "Campaíñas de vento",
+          "es": "Campanillas de viento",
+          "tprAction": {
+            "gl": "Mover as campaíñas amodo",
+            "es": "Mover las campanitas despacio"
+          },
+          "category": "noun",
+          "lamina": "pal_wind_chime",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 35.14,
+          "nivel": "frecuente",
+          "curriculum_order": 356
         },
         {
           "id": "0_2.setembro.s1.bib",
@@ -504,7 +1344,7 @@
           "semantic_field": "food_table",
           "importancia": 19.92,
           "nivel": "complementaria",
-          "curriculum_order": 108
+          "curriculum_order": 357
         }
       ]
     }

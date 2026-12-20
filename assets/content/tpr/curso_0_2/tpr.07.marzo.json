@@ -28,7 +28,7 @@
           "semantic_field": "food_table",
           "importancia": 59.17,
           "nivel": "prioritaria",
-          "curriculum_order": 122
+          "curriculum_order": 424
         },
         {
           "id": "3_4.xuno.s1.blue",
@@ -46,7 +46,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 68.76,
           "nivel": "prioritaria",
-          "curriculum_order": 123
+          "curriculum_order": 425
         },
         {
           "id": "3_4.marzo.s1.yellow",
@@ -62,9 +62,261 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 64.55,
+          "importancia": 64.97,
           "nivel": "prioritaria",
-          "curriculum_order": 124
+          "curriculum_order": 426
+        },
+        {
+          "id": "0_2.marzo.s1.blue-cup",
+          "en": "Blue cup",
+          "gl": "Vaso azul",
+          "es": "Vaso azul",
+          "tprAction": {
+            "gl": "Amosar o vaso azul",
+            "es": "Enseñar el vaso azul"
+          },
+          "category": "noun",
+          "lamina": "pal_blue_cup",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 56.41,
+          "nivel": "frecuente",
+          "curriculum_order": 427
+        },
+        {
+          "id": "0_2.marzo.s1.red-ball",
+          "en": "Red ball",
+          "gl": "Pelota vermella",
+          "es": "Pelota roja",
+          "tprAction": {
+            "gl": "Rodar a pelota vermella",
+            "es": "Rodar la pelota roja"
+          },
+          "category": "noun",
+          "lamina": "pal_red_ball",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 61.42,
+          "nivel": "frecuente",
+          "curriculum_order": 428
+        },
+        {
+          "id": "0_2.marzo.s1.sky-blue",
+          "en": "Sky blue",
+          "gl": "Azul ceo",
+          "es": "Azul cielo",
+          "tprAction": {
+            "gl": "Sinalar o ceo azul",
+            "es": "Señalar el cielo azul"
+          },
+          "category": "adjective",
+          "lamina": "pal_sky_blue",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 52.41,
+          "nivel": "frecuente",
+          "curriculum_order": 429
+        },
+        {
+          "id": "0_2.marzo.s1.sunny-yellow",
+          "en": "Sunny yellow",
+          "gl": "Amarelo sol",
+          "es": "Amarillo sol",
+          "tprAction": {
+            "gl": "Abrir as mans coma o sol",
+            "es": "Abrir las manos como el sol"
+          },
+          "category": "adjective",
+          "lamina": "pal_sunny_yellow",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 52.56,
+          "nivel": "frecuente",
+          "curriculum_order": 430
+        },
+        {
+          "id": "0_2.marzo.s1.bright-red",
+          "en": "Bright red",
+          "gl": "Vermello vivo",
+          "es": "Rojo vivo",
+          "tprAction": {
+            "gl": "Sinalar algo vermello vivo",
+            "es": "Señalar algo rojo vivo"
+          },
+          "category": "adjective",
+          "lamina": "pal_bright_red",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 45.0,
+          "nivel": "frecuente",
+          "curriculum_order": 431
+        },
+        {
+          "id": "0_2.marzo.s1.colour-card",
+          "en": "Colour card",
+          "gl": "Tarxeta de cor",
+          "es": "Tarjeta de color",
+          "tprAction": {
+            "gl": "Amosar unha tarxeta de cor",
+            "es": "Enseñar una tarjeta de color"
+          },
+          "category": "noun",
+          "lamina": "pal_colour_card",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 44.28,
+          "nivel": "frecuente",
+          "curriculum_order": 432
+        },
+        {
+          "id": "0_2.marzo.s1.knock-over",
+          "en": "Knock over",
+          "gl": "Tirar abaixo",
+          "es": "Derribar",
+          "tprAction": {
+            "gl": "Tirar a torre e rir",
+            "es": "Derribar la torre y reír"
+          },
+          "category": "verb",
+          "lamina": "pal_knock_over",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.19,
+          "nivel": "frecuente",
+          "curriculum_order": 433
+        },
+        {
+          "id": "0_2.marzo.s1.rainbow-coloured",
+          "en": "Rainbow-coloured",
+          "gl": "De mil cores",
+          "es": "Multicolor",
+          "tprAction": {
+            "gl": "Mover a cinta de cores",
+            "es": "Mover la cinta de colores"
+          },
+          "category": "adjective",
+          "lamina": "pal_rainbow_coloured",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 32.65,
+          "nivel": "frecuente",
+          "curriculum_order": 434
+        },
+        {
+          "id": "0_2.marzo.s1.rainbow-ribbon",
+          "en": "Rainbow ribbon",
+          "gl": "Cinta de cores",
+          "es": "Cinta de colores",
+          "tprAction": {
+            "gl": "Mover a cinta en ondas",
+            "es": "Mover la cinta en ondas"
+          },
+          "category": "noun",
+          "lamina": "pal_rainbow_ribbon",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 32.65,
+          "nivel": "frecuente",
+          "curriculum_order": 435
+        },
+        {
+          "id": "0_2.marzo.s1.scarves",
+          "en": "Scarves",
+          "gl": "Panos de cores",
+          "es": "Pañuelos de colores",
+          "tprAction": {
+            "gl": "Lanzar os panos ao aire",
+            "es": "Lanzar los pañuelos al aire"
+          },
+          "category": "noun",
+          "lamina": "pal_scarves",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.21,
+          "nivel": "frecuente",
+          "curriculum_order": 436
+        },
+        {
+          "id": "0_2.marzo.s1.stack",
+          "en": "Stack",
+          "gl": "Empillar",
+          "es": "Apilar",
+          "tprAction": {
+            "gl": "Poñer un vaso enriba doutro",
+            "es": "Poner un vaso encima de otro"
+          },
+          "category": "verb",
+          "lamina": "pal_stack",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.12,
+          "nivel": "frecuente",
+          "curriculum_order": 437
+        },
+        {
+          "id": "0_2.marzo.s1.stacking-cups",
+          "en": "Stacking cups",
+          "gl": "Vasos para empillar",
+          "es": "Vasos apilables",
+          "tprAction": {
+            "gl": "Empillar os vasos de cores",
+            "es": "Apilar los vasos de colores"
+          },
+          "category": "noun",
+          "lamina": "pal_stacking_cups",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 438
+        },
+        {
+          "id": "0_2.marzo.s1.toss",
+          "en": "Toss",
+          "gl": "Lanzar",
+          "es": "Lanzar",
+          "tprAction": {
+            "gl": "Lanzar un pano ao aire",
+            "es": "Lanzar un pañuelo al aire"
+          },
+          "category": "verb",
+          "lamina": "pal_toss",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.64,
+          "nivel": "frecuente",
+          "curriculum_order": 439
+        },
+        {
+          "id": "0_2.marzo.s1.yellow-duck",
+          "en": "Yellow duck",
+          "gl": "Pato amarelo",
+          "es": "Pato amarillo",
+          "tprAction": {
+            "gl": "Flotar o pato amarelo",
+            "es": "Flotar el pato amarillo"
+          },
+          "category": "noun",
+          "lamina": "pal_yellow_duck",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 44.24,
+          "nivel": "frecuente",
+          "curriculum_order": 440
         }
       ]
     },
@@ -89,9 +341,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 45.33,
+          "importancia": 43.46,
           "nivel": "frecuente",
-          "curriculum_order": 125
+          "curriculum_order": 441
         },
         {
           "id": "3_4.marzo.s3.sweet",
@@ -107,9 +359,261 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 39.11,
+          "importancia": 41.03,
           "nivel": "frecuente",
-          "curriculum_order": 126
+          "curriculum_order": 442
+        },
+        {
+          "id": "0_2.marzo.s2.baby-spoon",
+          "en": "Baby spoon",
+          "gl": "Culleriña",
+          "es": "Cucharita",
+          "tprAction": {
+            "gl": "Achegar a culleriña á boca",
+            "es": "Acercar la cucharita a la boca"
+          },
+          "category": "noun",
+          "lamina": "pal_baby_spoon",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 47.36,
+          "nivel": "frecuente",
+          "curriculum_order": 443
+        },
+        {
+          "id": "0_2.marzo.s2.open-wide",
+          "en": "Open wide",
+          "gl": "Abrir ben",
+          "es": "Abrir bien",
+          "tprAction": {
+            "gl": "Abrir moito a boca co bebé",
+            "es": "Abrir mucho la boca con el bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_open_wide",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 47.11,
+          "nivel": "frecuente",
+          "curriculum_order": 444
+        },
+        {
+          "id": "0_2.marzo.s2.custard",
+          "en": "Custard",
+          "gl": "Crema",
+          "es": "Natillas",
+          "tprAction": {
+            "gl": "Mover a culler na crema",
+            "es": "Mover la cuchara en las natillas"
+          },
+          "category": "noun",
+          "lamina": "pal_custard",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 445
+        },
+        {
+          "id": "0_2.marzo.s2.feed-yourself",
+          "en": "Feed yourself",
+          "gl": "Comer só",
+          "es": "Comer solo",
+          "tprAction": {
+            "gl": "Deixar que colla a culler",
+            "es": "Dejar que coja la cuchara"
+          },
+          "category": "verb",
+          "lamina": "pal_feed_yourself",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.11,
+          "nivel": "frecuente",
+          "curriculum_order": 446
+        },
+        {
+          "id": "0_2.marzo.s2.honey",
+          "en": "Honey",
+          "gl": "Mel",
+          "es": "Miel",
+          "tprAction": {
+            "gl": "Amosar o bote de mel e cheiralo",
+            "es": "Mostrar el bote de miel y olerlo"
+          },
+          "category": "noun",
+          "lamina": "pal_honey",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 32.13,
+          "nivel": "frecuente",
+          "curriculum_order": 447
+        },
+        {
+          "id": "0_2.marzo.s2.mash",
+          "en": "Mash",
+          "gl": "Esmagar",
+          "es": "Chafar",
+          "tprAction": {
+            "gl": "Esmagar froita co garfo",
+            "es": "Chafar fruta con el tenedor"
+          },
+          "category": "verb",
+          "lamina": "pal_mash",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 448
+        },
+        {
+          "id": "0_2.marzo.s2.mashed-banana",
+          "en": "Mashed banana",
+          "gl": "Plátano esmagado",
+          "es": "Plátano chafado",
+          "tprAction": {
+            "gl": "Esmagar o plátano cun garfo",
+            "es": "Chafar el plátano con un tenedor"
+          },
+          "category": "noun",
+          "lamina": "pal_mashed_banana",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 34.33,
+          "nivel": "frecuente",
+          "curriculum_order": 449
+        },
+        {
+          "id": "0_2.marzo.s2.raisin",
+          "en": "Raisin",
+          "gl": "Pasa",
+          "es": "Pasa",
+          "tprAction": {
+            "gl": "Amosar unha pasa na palma da man",
+            "es": "Mostrar una pasa en la palma de la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_raisin",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 450
+        },
+        {
+          "id": "0_2.marzo.s2.scoop",
+          "en": "Scoop",
+          "gl": "Coller coa culler",
+          "es": "Coger con la cuchara",
+          "tprAction": {
+            "gl": "Coller iogur coa culler",
+            "es": "Coger yogur con la cuchara"
+          },
+          "category": "verb",
+          "lamina": "pal_scoop",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 13.01,
+          "nivel": "frecuente",
+          "curriculum_order": 451
+        },
+        {
+          "id": "0_2.marzo.s2.scrumptious",
+          "en": "Scrumptious",
+          "gl": "Riquísimo",
+          "es": "Riquísimo",
+          "tprAction": {
+            "gl": "Tocar a barriga e sorrir",
+            "es": "Tocar la barriga y sonreír"
+          },
+          "category": "adjective",
+          "lamina": "pal_scrumptious",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 452
+        },
+        {
+          "id": "0_2.marzo.s2.smack-lips",
+          "en": "Smack lips",
+          "gl": "Estalar os beizos",
+          "es": "Relamerse",
+          "tprAction": {
+            "gl": "Estalar os beizos contentos",
+            "es": "Relamerse contentos"
+          },
+          "category": "verb",
+          "lamina": "pal_smack_lips",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 453
+        },
+        {
+          "id": "0_2.marzo.s2.sticky-fingers",
+          "en": "Sticky fingers",
+          "gl": "Dedos pegañentos",
+          "es": "Dedos pegajosos",
+          "tprAction": {
+            "gl": "Abrir e pechar os dedos pegañentos",
+            "es": "Abrir y cerrar los dedos pegajosos"
+          },
+          "category": "adjective",
+          "lamina": "pal_sticky_fingers",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "body_care",
+          "importancia": 25.65,
+          "nivel": "frecuente",
+          "curriculum_order": 454
+        },
+        {
+          "id": "0_2.marzo.s2.sugary",
+          "en": "Sugary",
+          "gl": "Azucrado",
+          "es": "Azucarado",
+          "tprAction": {
+            "gl": "Tocar os beizos cun dedo",
+            "es": "Tocar los labios con un dedo"
+          },
+          "category": "adjective",
+          "lamina": "pal_sugary",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 455
+        },
+        {
+          "id": "0_2.marzo.s2.yoghurt",
+          "en": "Yoghurt",
+          "gl": "Iogur",
+          "es": "Yogur",
+          "tprAction": {
+            "gl": "Dar unha culleriña de iogur",
+            "es": "Dar una cucharadita de yogur"
+          },
+          "category": "noun",
+          "lamina": "pal_yoghurt",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 456
         }
       ]
     },
@@ -120,6 +624,239 @@
         "es": "Pelotas que ruedan"
       },
       "palabras": [
+        {
+          "id": "0_2.marzo.s3.roll-back",
+          "en": "Roll back",
+          "gl": "Devolver rodando",
+          "es": "Devolver rodando",
+          "tprAction": {
+            "gl": "Rodar a pelota de volta ao bebé",
+            "es": "Rodar la pelota de vuelta al bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_roll_back",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 50.09,
+          "nivel": "frecuente",
+          "curriculum_order": 457
+        },
+        {
+          "id": "0_2.marzo.s3.sit-up",
+          "en": "Sit up",
+          "gl": "Sentarse",
+          "es": "Incorporarse",
+          "tprAction": {
+            "gl": "Axudar ao bebé a sentarse",
+            "es": "Ayudar al bebé a sentarse"
+          },
+          "category": "verb",
+          "lamina": "pal_sit_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 53.5,
+          "nivel": "frecuente",
+          "curriculum_order": 458
+        },
+        {
+          "id": "0_2.marzo.s3.ball-pit",
+          "en": "Ball pit",
+          "gl": "Piscina de bólas",
+          "es": "Piscina de bolas",
+          "tprAction": {
+            "gl": "Meter as mans nas bólas",
+            "es": "Meter las manos en las bolas"
+          },
+          "category": "noun",
+          "lamina": "pal_ball_pit",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 37.61,
+          "nivel": "frecuente",
+          "curriculum_order": 459
+        },
+        {
+          "id": "0_2.marzo.s3.chase-after",
+          "en": "Chase after",
+          "gl": "Ir detrás",
+          "es": "Ir detrás",
+          "tprAction": {
+            "gl": "Gatear detrás da pelota",
+            "es": "Gatear detrás de la pelota"
+          },
+          "category": "verb",
+          "lamina": "pal_chase_after",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.73,
+          "nivel": "frecuente",
+          "curriculum_order": 460
+        },
+        {
+          "id": "0_2.marzo.s3.lightweight",
+          "en": "Lightweight",
+          "gl": "Leviño",
+          "es": "Ligerito",
+          "tprAction": {
+            "gl": "Levantar a pelota cun dedo",
+            "es": "Levantar la pelota con un dedo"
+          },
+          "category": "adjective",
+          "lamina": "pal_lightweight",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 461
+        },
+        {
+          "id": "0_2.marzo.s3.marble-run",
+          "en": "Ball run",
+          "gl": "Circuíto de bólas",
+          "es": "Circuito de bolas",
+          "tprAction": {
+            "gl": "Seguir a bóla co dedo",
+            "es": "Seguir la bola con el dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_ball_run",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 40.59,
+          "nivel": "frecuente",
+          "curriculum_order": 462
+        },
+        {
+          "id": "0_2.marzo.s3.nudge",
+          "en": "Nudge",
+          "gl": "Empurrar suave",
+          "es": "Empujar suave",
+          "tprAction": {
+            "gl": "Empurrar a pelota cun dedo",
+            "es": "Empujar la pelota con un dedo"
+          },
+          "category": "verb",
+          "lamina": "pal_nudge",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 463
+        },
+        {
+          "id": "0_2.marzo.s3.ramp",
+          "en": "Ramp",
+          "gl": "Rampla",
+          "es": "Rampa",
+          "tprAction": {
+            "gl": "Deixar baixar a pelota pola rampla",
+            "es": "Dejar bajar la pelota por la rampa"
+          },
+          "category": "noun",
+          "lamina": "pal_ramp",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 19.17,
+          "nivel": "frecuente",
+          "curriculum_order": 464
+        },
+        {
+          "id": "0_2.marzo.s3.rolling",
+          "en": "Rolling",
+          "gl": "Rodante",
+          "es": "Rodante",
+          "tprAction": {
+            "gl": "Rodar as mans unha sobre outra",
+            "es": "Rodar las manos una sobre otra"
+          },
+          "category": "adjective",
+          "lamina": "pal_rolling",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 465
+        },
+        {
+          "id": "0_2.marzo.s3.rolling-pin",
+          "en": "Rolling pin",
+          "gl": "Rolo de amasar",
+          "es": "Rodillo",
+          "tprAction": {
+            "gl": "Rodar o rolo pola mesa",
+            "es": "Rodar el rodillo por la mesa"
+          },
+          "category": "noun",
+          "lamina": "pal_rolling_pin",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.77,
+          "nivel": "frecuente",
+          "curriculum_order": 466
+        },
+        {
+          "id": "0_2.marzo.s3.sensory-ball",
+          "en": "Sensory ball",
+          "gl": "Pelota sensorial",
+          "es": "Pelota sensorial",
+          "tprAction": {
+            "gl": "Apertar a pelota con pinchos suaves",
+            "es": "Apretar la pelota con pinchos suaves"
+          },
+          "category": "noun",
+          "lamina": "pal_sensory_ball",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 47.67,
+          "nivel": "frecuente",
+          "curriculum_order": 467
+        },
+        {
+          "id": "0_2.marzo.s3.spinny",
+          "en": "Spinning",
+          "gl": "Xiratorio",
+          "es": "Giratorio",
+          "tprAction": {
+            "gl": "Facer xirar unha pelota",
+            "es": "Hacer girar una pelota"
+          },
+          "category": "adjective",
+          "lamina": "pal_spinning",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 468
+        },
+        {
+          "id": "0_2.marzo.s3.squeezy",
+          "en": "Squeezy",
+          "gl": "Apertable",
+          "es": "Estrujable",
+          "tprAction": {
+            "gl": "Apertar a pelota branda",
+            "es": "Apretar la pelota blanda"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 469
+        },
         {
           "id": "0_2.xaneiro.s4.hush",
           "en": "Hush",
@@ -136,7 +873,7 @@
           "semantic_field": "onomatopoeia",
           "importancia": 32.09,
           "nivel": "complementaria",
-          "curriculum_order": 127
+          "curriculum_order": 470
         },
         {
           "id": "3_4.setembro.s1.chair",
@@ -152,9 +889,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 47.72,
+          "importancia": 49.96,
           "nivel": "complementaria",
-          "curriculum_order": 128
+          "curriculum_order": 471
         }
       ]
     },
@@ -179,9 +916,239 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 68.66,
+          "importancia": 68.76,
           "nivel": "prioritaria",
-          "curriculum_order": 129
+          "curriculum_order": 472
+        },
+        {
+          "id": "0_2.marzo.s4.slurp-up",
+          "en": "Slurp up",
+          "gl": "Sorber",
+          "es": "Sorber",
+          "tprAction": {
+            "gl": "Sorber zume cunha palla",
+            "es": "Sorber zumo con una pajita"
+          },
+          "category": "verb",
+          "lamina": "pal_slurp_up",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.72,
+          "nivel": "frecuente",
+          "curriculum_order": 473
+        },
+        {
+          "id": "0_2.marzo.s4.blueberry",
+          "en": "Blueberry",
+          "gl": "Arando",
+          "es": "Arándano",
+          "tprAction": {
+            "gl": "Esmagar un arando e amosalo",
+            "es": "Aplastar un arándano y mostrarlo"
+          },
+          "category": "noun",
+          "lamina": "pal_blueberry",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 474
+        },
+        {
+          "id": "0_2.marzo.s4.fruit-bowl",
+          "en": "Fruit bowl",
+          "gl": "Froiteiro",
+          "es": "Frutero",
+          "tprAction": {
+            "gl": "Sacar froitas do froiteiro",
+            "es": "Sacar frutas del frutero"
+          },
+          "category": "noun",
+          "lamina": "pal_fruit_bowl",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 37.76,
+          "nivel": "frecuente",
+          "curriculum_order": 475
+        },
+        {
+          "id": "0_2.marzo.s4.hold-it",
+          "en": "Hold it",
+          "gl": "Suxeitar",
+          "es": "Sujetar",
+          "tprAction": {
+            "gl": "Poñer a froita na man do bebé",
+            "es": "Poner la fruta en la mano del bebé"
+          },
+          "category": "verb",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 30.24,
+          "nivel": "frecuente",
+          "curriculum_order": 476
+        },
+        {
+          "id": "0_2.marzo.s4.melon",
+          "en": "Melon",
+          "gl": "Melón",
+          "es": "Melón",
+          "tprAction": {
+            "gl": "Tocar a cortiza do melón",
+            "es": "Tocar la corteza del melón"
+          },
+          "category": "noun",
+          "lamina": "pal_melon",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 477
+        },
+        {
+          "id": "0_2.marzo.s4.mushy-peach",
+          "en": "Mushy peach",
+          "gl": "Pexego brando",
+          "es": "Melocotón blando",
+          "tprAction": {
+            "gl": "Esmagar un pexego maduro",
+            "es": "Chafar un melocotón maduro"
+          },
+          "category": "adjective",
+          "lamina": "pal_mushy_peach",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 478
+        },
+        {
+          "id": "0_2.marzo.s4.orange-slice",
+          "en": "Orange slice",
+          "gl": "Gallo de laranxa",
+          "es": "Gajo de naranja",
+          "tprAction": {
+            "gl": "Amosar un gallo de laranxa",
+            "es": "Enseñar un gajo de naranja"
+          },
+          "category": "noun",
+          "lamina": "pal_orange_slice",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 42.98,
+          "nivel": "frecuente",
+          "curriculum_order": 479
+        },
+        {
+          "id": "0_2.marzo.s4.peach",
+          "en": "Peach",
+          "gl": "Pexego",
+          "es": "Melocotón",
+          "tprAction": {
+            "gl": "Acariñar a pel do pexego",
+            "es": "Acariciar la piel del melocotón"
+          },
+          "category": "noun",
+          "lamina": "pal_peach",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 480
+        },
+        {
+          "id": "0_2.marzo.s4.plum",
+          "en": "Plum",
+          "gl": "Ameixa",
+          "es": "Ciruela",
+          "tprAction": {
+            "gl": "Amosar a ameixa morada",
+            "es": "Enseñar la ciruela morada"
+          },
+          "category": "noun",
+          "lamina": "pal_plum",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 481
+        },
+        {
+          "id": "0_2.marzo.s4.smell-it",
+          "en": "Smell it",
+          "gl": "Cheirar",
+          "es": "Oler",
+          "tprAction": {
+            "gl": "Achegar a froita ao nariz",
+            "es": "Acercar la fruta a la nariz"
+          },
+          "category": "verb",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.03,
+          "nivel": "frecuente",
+          "curriculum_order": 482
+        },
+        {
+          "id": "0_2.marzo.s4.suck",
+          "en": "Suck",
+          "gl": "Chupar",
+          "es": "Chupar",
+          "tprAction": {
+            "gl": "Chupar un anaco de laranxa",
+            "es": "Chupar un trozo de naranja"
+          },
+          "category": "verb",
+          "lamina": "pal_suck",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.21,
+          "nivel": "frecuente",
+          "curriculum_order": 483
+        },
+        {
+          "id": "0_2.marzo.s4.tangy",
+          "en": "Tangy",
+          "gl": "Acedo",
+          "es": "Ácido",
+          "tprAction": {
+            "gl": "Facer unha careta de acedo",
+            "es": "Poner cara de ácido"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 484
+        },
+        {
+          "id": "0_2.marzo.s4.try-it",
+          "en": "Try it",
+          "gl": "Probar",
+          "es": "Probar",
+          "tprAction": {
+            "gl": "Achegar un anaquiño á boca",
+            "es": "Acercar un trocito a la boca"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.11,
+          "nivel": "frecuente",
+          "curriculum_order": 485
         },
         {
           "id": "3_4.maio.s3.cheese",
@@ -197,9 +1164,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 43.38,
+          "importancia": 44.78,
           "nivel": "complementaria",
-          "curriculum_order": 130
+          "curriculum_order": 486
         }
       ]
     }

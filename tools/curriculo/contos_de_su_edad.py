@@ -64,14 +64,16 @@ def _glosas():
             for p in s["palabras"]:
                 e = g.setdefault(clave(p["en"]), {"gl": set(), "es": set()})
                 e["gl"].add(p.get("gl")); e["es"].add(p.get("es"))
-    for v in json.loads(ARCHIVO.read_text(encoding="utf-8")).values():
-        for p in v:
-            if p["id"].startswith("0_2."):
-                e = g.setdefault(clave(p["en"]), {"gl": set(), "es": set()})
-                e["gl"].add(p.get("gl")); e["es"].add(p.get("es"))
+    sys.path.insert(0, str(RAIZ / "tools/curriculo"))
+    import archivo_0_2  # noqa: E402
+    for p in archivo_0_2.entradas():
+        e = g.setdefault(clave(p["en"]), {"gl": set(), "es": set()})
+        e["gl"].add(p.get("gl")); e["es"].add(p.get("es"))
     return g
 
 
+_REG = RAIZ / "tools/curriculo/palabras_devueltas_20261220.json"
+DEVUELTAS = set(json.loads(_REG.read_text(encoding="utf-8"))["destinos"]) if _REG.exists() else set()
 NOVAS: dict = {}
 GLOSAS: dict = {}
 
@@ -84,9 +86,12 @@ def listas():
             j = json.loads(Path(f).read_text(encoding="utf-8"))
             for s in j["semanas"]:
                 por[c] |= {clave(p["en"]) for p in s["palabras"]}
-                semana[(c, j["orden"], s["semana"])] = s["palabras"]
-    cero = {clave(p["en"]) for v in json.loads(ARCHIVO.read_text(encoding="utf-8")).values()
-            for p in v if p["id"].startswith("0_2.")}
+                # O-20261220-3: las devueltas entran por la sesión TPR con su
+                # gesto y su lámina; el cuento solo tiene que llevar las demás.
+                semana[(c, j["orden"], s["semana"])] = [p for p in s["palabras"] if p["id"] not in DEVUELTAS]
+    sys.path.insert(0, str(RAIZ / "tools/curriculo"))
+    import archivo_0_2  # noqa: E402
+    cero = {clave(p["en"]) for p in archivo_0_2.entradas()}
     perm, acc = {}, set(cero)
     for c in CURSOS:
         acc |= por[c]
@@ -196,7 +201,7 @@ def arreglar(contos, perm, semana):
                 k = clave(w)
                 for campo, lang in (("vocabularioClave", "gl"), ("vocabularioClaveEs", "es")):
                     vals = p.get(campo) or []
-                    validos = GLOSAS.get(k, {}).get(lang, set()) | ({nov[k][lang]} if k in nov and p.get("extra") else set())
+                    validos = GLOSAS.get(k, {}).get(lang, set()) or ({nov[k][lang]} if k in nov and p.get("extra") else set())
                     if i < len(vals) and validos and vals[i] not in validos:
                         vals[i] = sorted(validos)[0]
                         cambios += 1

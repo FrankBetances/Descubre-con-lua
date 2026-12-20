@@ -26,9 +26,9 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 59.37,
+          "importancia": 61.87,
           "nivel": "prioritaria",
-          "curriculum_order": 17
+          "curriculum_order": 90
         },
         {
           "id": "5_6.outubro.s1.hear",
@@ -44,8 +44,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
           "nivel": "prioritaria",
-          "importancia": 50.63,
-          "curriculum_order": 18,
+          "importancia": 50.08,
+          "curriculum_order": 91,
           "lamina": "pal_hear"
         },
         {
@@ -61,9 +61,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 32.64,
+          "importancia": 31.07,
           "nivel": "prioritaria",
-          "curriculum_order": 19,
+          "curriculum_order": 92,
           "lamina": "pal_cur_notice"
         },
         {
@@ -80,9 +80,361 @@
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
           "nivel": "prioritaria",
-          "importancia": 52.83,
-          "curriculum_order": 20,
+          "importancia": 51.46,
+          "curriculum_order": 93,
           "lamina": "pal_sound"
+        },
+        {
+          "id": "0_2.decembro.s3.torch",
+          "en": "Torch",
+          "gl": "Lanterna",
+          "es": "Linterna",
+          "tprAction": {
+            "gl": "Acender e apagar a lanterna",
+            "es": "Encender y apagar la linterna"
+          },
+          "category": "noun",
+          "lamina": "pal_torch",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 22.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 94
+        },
+        {
+          "id": "5_6.outubro.s1.feel-without-looking",
+          "en": "Feel without looking",
+          "gl": "Tocar sen mirar",
+          "es": "Tocar sin mirar",
+          "tprAction": {
+            "gl": "Tocar cos ollos pechados",
+            "es": "Tocar con los ojos cerrados"
+          },
+          "category": "verb",
+          "lamina": "pal_feel_without_looking",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 36.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 95
+        },
+        {
+          "id": "5_6.outubro.s1.mystery-bag",
+          "en": "Mystery bag",
+          "gl": "Bolsa misteriosa",
+          "es": "Bolsa misteriosa",
+          "tprAction": {
+            "gl": "Meter a man sen mirar",
+            "es": "Meter la mano sin mirar"
+          },
+          "category": "noun",
+          "lamina": "pal_mystery_bag",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 96
+        },
+        {
+          "id": "5_6.outubro.s1.sense",
+          "en": "Sense",
+          "gl": "Sentido",
+          "es": "Sentido",
+          "tprAction": {
+            "gl": "Tocar ollos, orellas, nariz, boca e man",
+            "es": "Tocar ojos, orejas, nariz, boca y mano"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 38.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 97
+        },
+        {
+          "id": "5_6.outubro.s1.sight",
+          "en": "Sight",
+          "gl": "Vista",
+          "es": "Vista",
+          "tprAction": {
+            "gl": "Sinalar os ollos",
+            "es": "Señalar los ojos"
+          },
+          "category": "noun",
+          "lamina": "pal_sight",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 29.39,
+          "nivel": "prioritaria",
+          "curriculum_order": 98
+        },
+        {
+          "id": "5_6.outubro.s1.silent-room",
+          "en": "Silent room",
+          "gl": "Sala en silencio",
+          "es": "Sala en silencio",
+          "tprAction": {
+            "gl": "Poñer o dedo nos beizos",
+            "es": "Poner el dedo en los labios"
+          },
+          "category": "adjective",
+          "lamina": "pal_silent_room",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "family_home",
+          "importancia": 48.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 99
+        },
+        {
+          "id": "5_6.outubro.s1.sniff-out",
+          "en": "Sniff out",
+          "gl": "Descubrir polo cheiro",
+          "es": "Descubrir por el olor",
+          "tprAction": {
+            "gl": "Cheirar e sinalar",
+            "es": "Oler y señalar"
+          },
+          "category": "verb",
+          "lamina": "pal_sniff_out",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 100
+        },
+        {
+          "id": "5_6.outubro.s1.taste-sense",
+          "en": "Sense of taste",
+          "gl": "Gusto",
+          "es": "Gusto",
+          "tprAction": {
+            "gl": "Sinalar a lingua",
+            "es": "Señalar la lengua"
+          },
+          "category": "noun",
+          "lamina": "pal_sense_of_taste",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 27.88,
+          "nivel": "prioritaria",
+          "curriculum_order": 101
+        },
+        {
+          "id": "5_6.outubro.s1.touch-sense",
+          "en": "Sense of touch",
+          "gl": "Tacto",
+          "es": "Tacto",
+          "tprAction": {
+            "gl": "Amosar as mans abertas",
+            "es": "Enseñar las manos abiertas"
+          },
+          "category": "noun",
+          "lamina": "pal_sense_of_touch",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 102
+        },
+        {
+          "id": "5_6.outubro.s1.tune-in",
+          "en": "Tune in",
+          "gl": "Prestar atención",
+          "es": "Prestar atención",
+          "tprAction": {
+            "gl": "Levar a man á orella",
+            "es": "Llevar la mano a la oreja"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 42.96,
+          "nivel": "prioritaria",
+          "curriculum_order": 103
+        },
+        {
+          "id": "5_6.outubro.s1.aromatic",
+          "en": "Aromatic",
+          "gl": "Aromático",
+          "es": "Aromático",
+          "tprAction": {
+            "gl": "Cheirar e suspirar",
+            "es": "Oler y suspirar"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 104
+        },
+        {
+          "id": "5_6.outubro.s1.hearing",
+          "en": "Hearing",
+          "gl": "Oído",
+          "es": "Oído",
+          "tprAction": {
+            "gl": "Sinalar as orellas",
+            "es": "Señalar las orejas"
+          },
+          "category": "noun",
+          "lamina": "pal_hearing",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 105
+        },
+        {
+          "id": "5_6.outubro.s1.identify",
+          "en": "Identify",
+          "gl": "Identificar",
+          "es": "Identificar",
+          "tprAction": {
+            "gl": "Nomear algo tocándoo",
+            "es": "Nombrar algo tocándolo"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.19,
+          "nivel": "frecuente",
+          "curriculum_order": 106
+        },
+        {
+          "id": "5_6.outubro.s1.listen-with-your-eyes-closed",
+          "en": "Listen with your eyes closed",
+          "gl": "Pecha os ollos e escoita",
+          "es": "Cierra los ojos y escucha",
+          "tprAction": {
+            "gl": "Pechar os ollos",
+            "es": "Cerrar los ojos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 24.3,
+          "nivel": "frecuente",
+          "curriculum_order": 107
+        },
+        {
+          "id": "5_6.outubro.s1.sensory",
+          "en": "Sensory",
+          "gl": "Sensorial",
+          "es": "Sensorial",
+          "tprAction": {
+            "gl": "Tocar varias texturas",
+            "es": "Tocar varias texturas"
+          },
+          "category": "adjective",
+          "lamina": "pal_sensory",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 19.88,
+          "nivel": "frecuente",
+          "curriculum_order": 108
+        },
+        {
+          "id": "5_6.outubro.s1.sharp-eyed",
+          "en": "Sharp-eyed",
+          "gl": "De vista aguda",
+          "es": "De vista aguda",
+          "tprAction": {
+            "gl": "Mirar moi atento",
+            "es": "Mirar muy atento"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 25.97,
+          "nivel": "frecuente",
+          "curriculum_order": 109
+        },
+        {
+          "id": "5_6.outubro.s1.smell-sense",
+          "en": "Sense of smell",
+          "gl": "Olfacto",
+          "es": "Olfato",
+          "tprAction": {
+            "gl": "Sinalar o nariz",
+            "es": "Señalar la nariz"
+          },
+          "category": "noun",
+          "lamina": "pal_sense_of_smell",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 26.67,
+          "nivel": "frecuente",
+          "curriculum_order": 110
+        },
+        {
+          "id": "5_6.outubro.s1.we-smell-with-our-nose-and-taste-with-our-tongue",
+          "en": "We smell with our nose and taste with our tongue",
+          "gl": "Cheiramos co nariz e saboreamos coa lingua",
+          "es": "Olemos con la nariz y saboreamos con la lengua",
+          "tprAction": {
+            "gl": "Sinalar nariz e lingua",
+            "es": "Señalar nariz y lengua"
+          },
+          "category": "complex",
+          "lamina": "pal_we_smell_with_our_nose_and_taste_with_our_tongue",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 111
+        },
+        {
+          "id": "5_6.outubro.s1.what-s-in-the-bag",
+          "en": "What's in the bag?",
+          "gl": "Que hai na bolsa?",
+          "es": "¿Qué hay en la bolsa?",
+          "tprAction": {
+            "gl": "Meter a man e adiviñar",
+            "es": "Meter la mano y adivinar"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 22.43,
+          "nivel": "frecuente",
+          "curriculum_order": 112
+        },
+        {
+          "id": "5_6.outubro.s1.which-sense-do-we-use",
+          "en": "Which sense do we use?",
+          "gl": "Que sentido usamos?",
+          "es": "¿Qué sentido usamos?",
+          "tprAction": {
+            "gl": "Sinalar un sentido",
+            "es": "Señalar un sentido"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.99,
+          "nivel": "frecuente",
+          "curriculum_order": 113
         }
       ]
     },
@@ -107,8 +459,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 57.36,
-          "curriculum_order": 21,
+          "importancia": 56.09,
+          "curriculum_order": 114,
           "lamina": "pal_cur_beat_fast"
         },
         {
@@ -125,8 +477,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 36.81,
-          "curriculum_order": 22,
+          "importancia": 28.97,
+          "curriculum_order": 115,
           "lamina": "pal_cur_blood"
         },
         {
@@ -142,9 +494,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 35.26,
+          "importancia": 26.59,
           "nivel": "prioritaria",
-          "curriculum_order": 23,
+          "curriculum_order": 116,
           "lamina": "pal_cur_alive"
         },
         {
@@ -161,9 +513,350 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 35.9,
-          "curriculum_order": 24,
+          "importancia": 41.88,
+          "curriculum_order": 117,
           "lamina": "pal_cur_life"
+        },
+        {
+          "id": "5_6.outubro.s2.breathe-slow",
+          "en": "Slow down your breathing",
+          "gl": "Respirar máis amodo",
+          "es": "Respirar más despacio",
+          "tprAction": {
+            "gl": "Inspirar e expirar moi amodo",
+            "es": "Inspirar y espirar muy despacio"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 29.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 118
+        },
+        {
+          "id": "5_6.outubro.s2.can-you-feel-your-heart",
+          "en": "Can you feel your heart?",
+          "gl": "Sentes o corazón?",
+          "es": "¿Sientes el corazón?",
+          "tprAction": {
+            "gl": "Pousar a man no peito",
+            "es": "Poner la mano en el pecho"
+          },
+          "category": "phrase",
+          "lamina": "pal_can_you_feel_your_heart",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 31.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 119
+        },
+        {
+          "id": "5_6.outubro.s2.chest",
+          "en": "Chest",
+          "gl": "Peito",
+          "es": "Pecho",
+          "tprAction": {
+            "gl": "Pousar a man no peito",
+            "es": "Poner la mano en el pecho"
+          },
+          "category": "noun",
+          "lamina": "pal_chest",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 120
+        },
+        {
+          "id": "5_6.outubro.s2.feel-your-heartbeat",
+          "en": "Feel your heartbeat",
+          "gl": "Sentir o latexo",
+          "es": "Sentir el latido",
+          "tprAction": {
+            "gl": "Pousar a man no peito e esperar",
+            "es": "Poner la mano en el pecho y esperar"
+          },
+          "category": "verb",
+          "lamina": "pal_feel_your_heartbeat",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.62,
+          "nivel": "prioritaria",
+          "curriculum_order": 121
+        },
+        {
+          "id": "5_6.outubro.s2.listening-tube",
+          "en": "Listening tube",
+          "gl": "Tubo para escoitar",
+          "es": "Tubo para escuchar",
+          "tprAction": {
+            "gl": "Escoitar o peito dun amigo cun tubo de cartón",
+            "es": "Escuchar el pecho de un amigo con un tubo de cartón"
+          },
+          "category": "noun",
+          "lamina": "pal_listening_tube",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 32.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 122
+        },
+        {
+          "id": "5_6.outubro.s2.racing-heart",
+          "en": "Racing heart",
+          "gl": "Corazón acelerado",
+          "es": "Corazón acelerado",
+          "tprAction": {
+            "gl": "Bater rápido no peito",
+            "es": "Golpear rápido en el pecho"
+          },
+          "category": "adjective",
+          "lamina": "pal_racing_heart",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "body_care",
+          "importancia": 42.22,
+          "nivel": "prioritaria",
+          "curriculum_order": 123
+        },
+        {
+          "id": "5_6.outubro.s2.sprint-fast",
+          "en": "Sprint fast",
+          "gl": "Esprintar",
+          "es": "Esprintar",
+          "tprAction": {
+            "gl": "Correr moi rápido no sitio",
+            "es": "Correr muy rápido en el sitio"
+          },
+          "category": "verb",
+          "lamina": "pal_sprint_fast",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 124
+        },
+        {
+          "id": "3_4.xuno.s3.breathe",
+          "en": "Breathe",
+          "gl": "Respirar",
+          "es": "Respirar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Encher de aire a barriga e soltalo amodo",
+            "es": "Llenar de aire la barriga y soltarlo despacio"
+          },
+          "lamina": "pal_breathe",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.3,
+          "nivel": "prioritaria",
+          "curriculum_order": 125
+        },
+        {
+          "id": "5_6.outubro.s2.breathe-in-breathe-out",
+          "en": "Breathe in, breathe out",
+          "gl": "Colle aire, bota aire",
+          "es": "Coge aire, echa aire",
+          "tprAction": {
+            "gl": "Inchar e desinchar o peito",
+            "es": "Inflar y desinflar el pecho"
+          },
+          "category": "phrase",
+          "lamina": "pal_breathe_in_breathe_out",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.88,
+          "nivel": "prioritaria",
+          "curriculum_order": 126
+        },
+        {
+          "id": "5_6.outubro.s2.after-running-the-heart-beats-faster",
+          "en": "After running, the heart beats faster",
+          "gl": "Despois de correr, o corazón latexa máis rápido",
+          "es": "Después de correr, el corazón late más rápido",
+          "tprAction": {
+            "gl": "Correr e pousar a man no peito",
+            "es": "Correr y poner la mano en el pecho"
+          },
+          "category": "complex",
+          "lamina": "pal_after_running_the_heart_beats_faster",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 127
+        },
+        {
+          "id": "5_6.outubro.s2.bones",
+          "en": "Bones",
+          "gl": "Ósos",
+          "es": "Huesos",
+          "tprAction": {
+            "gl": "Tocar os ósos do brazo",
+            "es": "Tocar los huesos del brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_bones",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 128
+        },
+        {
+          "id": "5_6.outubro.s2.bony",
+          "en": "Bony",
+          "gl": "Osudo",
+          "es": "Huesudo",
+          "tprAction": {
+            "gl": "Tocar o nocello",
+            "es": "Tocar el tobillo"
+          },
+          "category": "adjective",
+          "lamina": "pal_bony",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 129
+        },
+        {
+          "id": "5_6.outubro.s2.boom-boom-boom-boom",
+          "en": "Boom-boom, boom-boom",
+          "gl": "Pum-pum, pum-pum",
+          "es": "Pum-pum, pum-pum",
+          "tprAction": {
+            "gl": "Bater suave no peito",
+            "es": "Golpear suave en el pecho"
+          },
+          "category": "phrase",
+          "lamina": "pal_boom_boom_boom_boom",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.64,
+          "nivel": "frecuente",
+          "curriculum_order": 130
+        },
+        {
+          "id": "5_6.outubro.s2.flex",
+          "en": "Flex",
+          "gl": "Tensar",
+          "es": "Tensar",
+          "tprAction": {
+            "gl": "Tensar o brazo",
+            "es": "Tensar el brazo"
+          },
+          "category": "verb",
+          "lamina": "pal_flex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 131
+        },
+        {
+          "id": "5_6.outubro.s2.lungs",
+          "en": "Lungs",
+          "gl": "Pulmóns",
+          "es": "Pulmones",
+          "tprAction": {
+            "gl": "Inchar o peito de aire",
+            "es": "Inflar el pecho de aire"
+          },
+          "category": "noun",
+          "lamina": "pal_lungs",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 132
+        },
+        {
+          "id": "5_6.outubro.s2.pulse",
+          "en": "Pulse",
+          "gl": "Pulso",
+          "es": "Pulso",
+          "tprAction": {
+            "gl": "Pousar dous dedos na boneca",
+            "es": "Poner dos dedos en la muñeca"
+          },
+          "category": "noun",
+          "lamina": "pal_pulse",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 21.69,
+          "nivel": "frecuente",
+          "curriculum_order": 133
+        },
+        {
+          "id": "5_6.outubro.s2.resting",
+          "en": "Resting",
+          "gl": "En repouso",
+          "es": "En reposo",
+          "tprAction": {
+            "gl": "Deitarse tranquilos",
+            "es": "Tumbarse tranquilos"
+          },
+          "category": "adjective",
+          "lamina": "pal_resting",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 134
+        },
+        {
+          "id": "5_6.outubro.s2.skeleton",
+          "en": "Skeleton",
+          "gl": "Esqueleto",
+          "es": "Esqueleto",
+          "tprAction": {
+            "gl": "Moverse coma un esqueleto de conto",
+            "es": "Moverse como un esqueleto de cuento"
+          },
+          "category": "noun",
+          "lamina": "pal_skeleton",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 135
+        },
+        {
+          "id": "5_6.outubro.s2.strong-muscled",
+          "en": "Muscular",
+          "gl": "Musculado",
+          "es": "Musculoso",
+          "tprAction": {
+            "gl": "Amosar os dous brazos fortes",
+            "es": "Enseñar los dos brazos fuertes"
+          },
+          "category": "adjective",
+          "lamina": "pal_muscular",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 136
         }
       ]
     },
@@ -188,8 +881,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 34.3,
-          "curriculum_order": 25,
+          "importancia": 32.36,
+          "curriculum_order": 137,
           "lamina": "pal_cur_exercise"
         },
         {
@@ -206,8 +899,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 34.65,
-          "curriculum_order": 26,
+          "importancia": 29.88,
+          "curriculum_order": 138,
           "lamina": "pal_cur_sport"
         },
         {
@@ -224,8 +917,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 16.51,
-          "curriculum_order": 27,
+          "importancia": 8.67,
+          "curriculum_order": 139,
           "lamina": "pal_cur_gym"
         },
         {
@@ -244,7 +937,382 @@
           "semantic_field": "movement_tpr",
           "importancia": 49.0,
           "nivel": "prioritaria",
-          "curriculum_order": 28
+          "curriculum_order": 140
+        },
+        {
+          "id": "5_6.outubro.s2.muscles",
+          "en": "Muscles",
+          "gl": "Músculos",
+          "es": "Músculos",
+          "tprAction": {
+            "gl": "Amosar o brazo forte",
+            "es": "Enseñar el brazo fuerte"
+          },
+          "category": "noun",
+          "lamina": "pal_muscles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 141
+        },
+        {
+          "id": "5_6.outubro.s3.arch-back",
+          "en": "Arch your back",
+          "gl": "Arquear as costas",
+          "es": "Arquear la espalda",
+          "tprAction": {
+            "gl": "Facer un gato coas costas",
+            "es": "Hacer un gato con la espalda"
+          },
+          "category": "verb",
+          "lamina": "pal_arch_your_back",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 40.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 142
+        },
+        {
+          "id": "5_6.outubro.s3.flexible-body",
+          "en": "Flexible body",
+          "gl": "Corpo flexible",
+          "es": "Cuerpo flexible",
+          "tprAction": {
+            "gl": "Dobrarse amodo",
+            "es": "Doblarse despacio"
+          },
+          "category": "adjective",
+          "lamina": "pal_flexible_body",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "body_care",
+          "importancia": 35.11,
+          "nivel": "prioritaria",
+          "curriculum_order": 143
+        },
+        {
+          "id": "5_6.outubro.s3.shake-it-all-out",
+          "en": "Shake it all out!",
+          "gl": "Sacúdeo todo!",
+          "es": "¡Sacúdelo todo!",
+          "tprAction": {
+            "gl": "Sacudir o corpo",
+            "es": "Sacudir el cuerpo"
+          },
+          "category": "phrase",
+          "lamina": "pal_shake_it_all_out",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 31.08,
+          "nivel": "prioritaria",
+          "curriculum_order": 144
+        },
+        {
+          "id": "5_6.outubro.s3.shake-out",
+          "en": "Shake out",
+          "gl": "Sacudir",
+          "es": "Sacudir",
+          "tprAction": {
+            "gl": "Sacudir todo o corpo",
+            "es": "Sacudir todo el cuerpo"
+          },
+          "category": "verb",
+          "lamina": "pal_shake_out",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 50.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 145
+        },
+        {
+          "id": "5_6.outubro.s3.stand-like-a-tree",
+          "en": "Stand like a tree",
+          "gl": "Ponte coma unha árbore",
+          "es": "Ponte como un árbol",
+          "tprAction": {
+            "gl": "Facer a postura da árbore",
+            "es": "Hacer la postura del árbol"
+          },
+          "category": "phrase",
+          "lamina": "pal_stand_like_a_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 29.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 146
+        },
+        {
+          "id": "5_6.outubro.s3.stretch-time",
+          "en": "Stretch time",
+          "gl": "Volta á calma",
+          "es": "Vuelta a la calma",
+          "tprAction": {
+            "gl": "Estirar amodo",
+            "es": "Estirar despacio"
+          },
+          "category": "noun",
+          "lamina": "pal_stretch_time",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 43.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 147
+        },
+        {
+          "id": "5_6.outubro.s3.touch-toes",
+          "en": "Touch your toes",
+          "gl": "Tocar os pés",
+          "es": "Tocar los pies",
+          "tprAction": {
+            "gl": "Baixar as mans ata os pés",
+            "es": "Bajar las manos hasta los pies"
+          },
+          "category": "verb",
+          "lamina": "pal_touch_your_toes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 39.95,
+          "nivel": "prioritaria",
+          "curriculum_order": 148
+        },
+        {
+          "id": "5_6.outubro.s3.tree-pose",
+          "en": "Tree pose",
+          "gl": "Postura da árbore",
+          "es": "Postura del árbol",
+          "tprAction": {
+            "gl": "Poñer un pé no xeonllo",
+            "es": "Poner un pie en la rodilla"
+          },
+          "category": "noun",
+          "lamina": "pal_tree_pose",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 149
+        },
+        {
+          "id": "5_6.outubro.s3.warm-up-exercise",
+          "en": "Warm-up exercise",
+          "gl": "Quecemento",
+          "es": "Calentamiento",
+          "tprAction": {
+            "gl": "Mover os brazos en círculos",
+            "es": "Mover los brazos en círculos"
+          },
+          "category": "noun",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 40.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 150
+        },
+        {
+          "id": "5_6.outubro.s3.warm-up-your-body",
+          "en": "Warm up your body",
+          "gl": "Quenta o corpo",
+          "es": "Calienta el cuerpo",
+          "tprAction": {
+            "gl": "Mover todo o corpo",
+            "es": "Mover todo el cuerpo"
+          },
+          "category": "phrase",
+          "lamina": "pal_warm_up_your_body",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 32.62,
+          "nivel": "prioritaria",
+          "curriculum_order": 151
+        },
+        {
+          "id": "5_6.outubro.s3.joint",
+          "en": "Joint",
+          "gl": "Articulación",
+          "es": "Articulación",
+          "tprAction": {
+            "gl": "Dobrar o cóbado",
+            "es": "Doblar el codo"
+          },
+          "category": "noun",
+          "lamina": "pal_joint",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.24,
+          "nivel": "frecuente",
+          "curriculum_order": 152
+        },
+        {
+          "id": "5_6.outubro.s3.loose",
+          "en": "Loose",
+          "gl": "Solto",
+          "es": "Suelto",
+          "tprAction": {
+            "gl": "Soltar os brazos",
+            "es": "Soltar los brazos"
+          },
+          "category": "adjective",
+          "lamina": "pal_loose",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 25.89,
+          "nivel": "frecuente",
+          "curriculum_order": 153
+        },
+        {
+          "id": "5_6.outubro.s3.lunge",
+          "en": "Lunge",
+          "gl": "Dar unha zancada",
+          "es": "Dar una zancada",
+          "tprAction": {
+            "gl": "Avanzar unha perna e dobrala",
+            "es": "Avanzar una pierna y doblarla"
+          },
+          "category": "verb",
+          "lamina": "pal_lunge",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 15.54,
+          "nivel": "frecuente",
+          "curriculum_order": 154
+        },
+        {
+          "id": "5_6.outubro.s3.posture",
+          "en": "Posture",
+          "gl": "Postura",
+          "es": "Postura",
+          "tprAction": {
+            "gl": "Sentarse ben dereito",
+            "es": "Sentarse bien recto"
+          },
+          "category": "noun",
+          "lamina": "pal_posture",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 16.05,
+          "nivel": "frecuente",
+          "curriculum_order": 155
+        },
+        {
+          "id": "5_6.outubro.s3.rotate-arms",
+          "en": "Rotate arms",
+          "gl": "Xirar os brazos",
+          "es": "Girar los brazos",
+          "tprAction": {
+            "gl": "Facer círculos cos brazos",
+            "es": "Hacer círculos con los brazos"
+          },
+          "category": "verb",
+          "lamina": "pal_rotate_arms",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.55,
+          "nivel": "frecuente",
+          "curriculum_order": 156
+        },
+        {
+          "id": "5_6.outubro.s3.spine",
+          "en": "Spine",
+          "gl": "Columna",
+          "es": "Columna",
+          "tprAction": {
+            "gl": "Pasar a man polas costas",
+            "es": "Pasar la mano por la espalda"
+          },
+          "category": "noun",
+          "lamina": "pal_spine",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.78,
+          "nivel": "frecuente",
+          "curriculum_order": 157
+        },
+        {
+          "id": "5_6.outubro.s3.stretch-as-high-as-you-can",
+          "en": "Stretch as high as you can",
+          "gl": "Estírate tan alto como poidas",
+          "es": "Estírate tan alto como puedas",
+          "tprAction": {
+            "gl": "Estirarse ao máximo",
+            "es": "Estirarse al máximo"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.28,
+          "nivel": "frecuente",
+          "curriculum_order": 158
+        },
+        {
+          "id": "5_6.outubro.s3.stretchy",
+          "en": "Stretchy",
+          "gl": "Elástico",
+          "es": "Elástico",
+          "tprAction": {
+            "gl": "Estirar moito os brazos",
+            "es": "Estirar mucho los brazos"
+          },
+          "category": "adjective",
+          "lamina": "pal_stretchy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 159
+        },
+        {
+          "id": "5_6.outubro.s3.upright-posture",
+          "en": "Upright posture",
+          "gl": "Postura dereita",
+          "es": "Postura recta",
+          "tprAction": {
+            "gl": "Sentarse recto",
+            "es": "Sentarse recto"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 160
+        },
+        {
+          "id": "5_6.outubro.s3.yoga-mat",
+          "en": "Yoga mat",
+          "gl": "Esteira de ioga",
+          "es": "Esterilla de yoga",
+          "tprAction": {
+            "gl": "Estender a esteira",
+            "es": "Extender la esterilla"
+          },
+          "category": "noun",
+          "lamina": "pal_yoga_mat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.12,
+          "nivel": "frecuente",
+          "curriculum_order": 161
         }
       ]
     },
@@ -269,9 +1337,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 21.87,
+          "importancia": 21.06,
           "nivel": "prioritaria",
-          "curriculum_order": 29
+          "curriculum_order": 162
         },
         {
           "id": "5_6.outubro.s4.asleep",
@@ -287,8 +1355,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 31.63,
-          "curriculum_order": 30,
+          "importancia": 27.29,
+          "curriculum_order": 163,
           "lamina": "pal_cur_asleep"
         },
         {
@@ -307,7 +1375,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 25.75,
           "nivel": "prioritaria",
-          "curriculum_order": 31
+          "curriculum_order": 164
         },
         {
           "id": "5_6.outubro.s2.relax",
@@ -323,9 +1391,363 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 30.17,
+          "importancia": 26.8,
           "nivel": "prioritaria",
-          "curriculum_order": 32
+          "curriculum_order": 165
+        },
+        {
+          "id": "3_4.decembro.s3.pillow",
+          "en": "Pillow",
+          "gl": "Almofada",
+          "es": "Almohada",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Afundir a cabeza nunha almofada imaxinaria",
+            "es": "Hundir la cabeza en una almohada imaginaria"
+          },
+          "lamina": "pal_pillow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 23.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 166
+        },
+        {
+          "id": "5_6.outubro.s4.alarm-clock",
+          "en": "Alarm clock",
+          "gl": "Espertador",
+          "es": "Despertador",
+          "tprAction": {
+            "gl": "Facer «ring ring»",
+            "es": "Hacer «ring ring»"
+          },
+          "category": "noun",
+          "lamina": "pal_alarm_clock",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 38.77,
+          "nivel": "prioritaria",
+          "curriculum_order": 167
+        },
+        {
+          "id": "5_6.outubro.s4.dream-journal",
+          "en": "Dream journal",
+          "gl": "Caderno de soños",
+          "es": "Cuaderno de sueños",
+          "tprAction": {
+            "gl": "Debuxar no aire",
+            "es": "Dibujar en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_dream_journal",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 38.97,
+          "nivel": "prioritaria",
+          "curriculum_order": 168
+        },
+        {
+          "id": "5_6.outubro.s4.hours-of-sleep",
+          "en": "Hours of sleep",
+          "gl": "Horas de soño",
+          "es": "Horas de sueño",
+          "tprAction": {
+            "gl": "Contar horas cos dedos",
+            "es": "Contar horas con los dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 32.55,
+          "nivel": "prioritaria",
+          "curriculum_order": 169
+        },
+        {
+          "id": "5_6.outubro.s4.lights-out-eyes-closed",
+          "en": "Lights out, eyes closed",
+          "gl": "Luz apagada, ollos pechados",
+          "es": "Luz apagada, ojos cerrados",
+          "tprAction": {
+            "gl": "Apagar e pechar os ollos",
+            "es": "Apagar y cerrar los ojos"
+          },
+          "category": "phrase",
+          "lamina": "pal_lights_out_eyes_closed",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 33.39,
+          "nivel": "prioritaria",
+          "curriculum_order": 170
+        },
+        {
+          "id": "5_6.outubro.s4.night-light",
+          "en": "Night light",
+          "gl": "Luz de noite",
+          "es": "Luz de noche",
+          "tprAction": {
+            "gl": "Facer unha luz pequena coas mans",
+            "es": "Hacer una luz pequeña con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_night_light",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 63.17,
+          "nivel": "prioritaria",
+          "curriculum_order": 171
+        },
+        {
+          "id": "5_6.outubro.s4.rest-time",
+          "en": "Rest time",
+          "gl": "Descanso",
+          "es": "Descanso",
+          "tprAction": {
+            "gl": "Pousar a cabeza nas mans",
+            "es": "Apoyar la cabeza en las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_rest_time",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 48.73,
+          "nivel": "prioritaria",
+          "curriculum_order": 172
+        },
+        {
+          "id": "5_6.outubro.s4.tell-a-dream",
+          "en": "Tell a dream",
+          "gl": "Contar un soño",
+          "es": "Contar un sueño",
+          "tprAction": {
+            "gl": "Mover as mans lembrando",
+            "es": "Mover las manos recordando"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 31.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 173
+        },
+        {
+          "id": "5_6.outubro.s4.wake-up-early",
+          "en": "Wake up early",
+          "gl": "Espertar cedo",
+          "es": "Despertar temprano",
+          "tprAction": {
+            "gl": "Espreguizarse e sentarse",
+            "es": "Desperezarse y sentarse"
+          },
+          "category": "verb",
+          "lamina": "pal_wake_up_early",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 36.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 174
+        },
+        {
+          "id": "5_6.outubro.s4.wide-awake",
+          "en": "Wide awake",
+          "gl": "Ben esperto",
+          "es": "Bien despierto",
+          "tprAction": {
+            "gl": "Abrir moito os ollos",
+            "es": "Abrir mucho los ojos"
+          },
+          "category": "adjective",
+          "lamina": "pal_wide_awake",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 30.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 175
+        },
+        {
+          "id": "5_6.outubro.s4.bedtime-routine",
+          "en": "Bedtime routine",
+          "gl": "Rutina de noite",
+          "es": "Rutina de noche",
+          "tprAction": {
+            "gl": "Facer os xestos da noite en orde",
+            "es": "Hacer los gestos de la noche en orden"
+          },
+          "category": "noun",
+          "lamina": "pal_bedtime_routine",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.31,
+          "nivel": "frecuente",
+          "curriculum_order": 176
+        },
+        {
+          "id": "5_6.outubro.s4.drowsy",
+          "en": "Drowsy",
+          "gl": "Adormecido",
+          "es": "Adormilado",
+          "tprAction": {
+            "gl": "Inclinar a cabeza",
+            "es": "Inclinar la cabeza"
+          },
+          "category": "adjective",
+          "lamina": "pal_drowsy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 177
+        },
+        {
+          "id": "5_6.outubro.s4.first-pyjamas-then-teeth-then-a-story",
+          "en": "First pyjamas, then teeth, then a story",
+          "gl": "Primeiro o pixama, despois os dentes, despois un conto",
+          "es": "Primero el pijama, luego los dientes, luego un cuento",
+          "tprAction": {
+            "gl": "Facer os tres xestos en orde",
+            "es": "Hacer los tres gestos en orden"
+          },
+          "category": "complex",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 178
+        },
+        {
+          "id": "5_6.outubro.s4.get-ready-for-bed",
+          "en": "Get ready for bed",
+          "gl": "Prepararse para durmir",
+          "es": "Prepararse para dormir",
+          "tprAction": {
+            "gl": "Poñer o pixama imaxinario",
+            "es": "Ponerse el pijama imaginario"
+          },
+          "category": "verb",
+          "lamina": "pal_get_ready_for_bed",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 26.11,
+          "nivel": "frecuente",
+          "curriculum_order": 179
+        },
+        {
+          "id": "5_6.outubro.s4.recharge",
+          "en": "Recharge",
+          "gl": "Recargar",
+          "es": "Recargar",
+          "tprAction": {
+            "gl": "Encollerse e despois estirarse",
+            "es": "Encogerse y luego estirarse"
+          },
+          "category": "verb",
+          "lamina": "pal_recharge",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 180
+        },
+        {
+          "id": "5_6.outubro.s4.refreshed",
+          "en": "Refreshed",
+          "gl": "Descansado e fresco",
+          "es": "Descansado y fresco",
+          "tprAction": {
+            "gl": "Espreguizarse sorrindo",
+            "es": "Desperezarse sonriendo"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 181
+        },
+        {
+          "id": "5_6.outubro.s4.rise-and-shine",
+          "en": "Rise and shine!",
+          "gl": "Arriba, que sae o sol!",
+          "es": "¡Arriba, que sale el sol!",
+          "tprAction": {
+            "gl": "Estirarse cara arriba",
+            "es": "Estirarse hacia arriba"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.02,
+          "nivel": "frecuente",
+          "curriculum_order": 182
+        },
+        {
+          "id": "5_6.outubro.s4.unwind",
+          "en": "Unwind",
+          "gl": "Desconectar",
+          "es": "Desconectar",
+          "tprAction": {
+            "gl": "Soltar os ombros",
+            "es": "Soltar los hombros"
+          },
+          "category": "verb",
+          "lamina": "pal_unwind",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 183
+        },
+        {
+          "id": "5_6.outubro.s4.well-slept",
+          "en": "Rested and happy",
+          "gl": "Descansado e contento",
+          "es": "Descansado y contento",
+          "tprAction": {
+            "gl": "Estirar os brazos contentos",
+            "es": "Estirar los brazos contentos"
+          },
+          "category": "adjective",
+          "lamina": "pal_rested_and_happy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 25.96,
+          "nivel": "frecuente",
+          "curriculum_order": 184
+        },
+        {
+          "id": "5_6.outubro.s4.what-did-you-dream-about",
+          "en": "What did you dream about?",
+          "gl": "Que soñaches?",
+          "es": "¿Qué soñaste?",
+          "tprAction": {
+            "gl": "Tocar a cabeza",
+            "es": "Tocar la cabeza"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 19.35,
+          "nivel": "frecuente",
+          "curriculum_order": 185
         }
       ]
     }

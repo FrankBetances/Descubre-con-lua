@@ -35,6 +35,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "curriculo"))
 import contos_de_su_edad as CE  # noqa: E402
 import archivo_0_2 as A02  # noqa: E402
 PERMITIDAS = CE.listas()[0]
+# O-20261119-1: en las lecciones ninguna pieza sin lámina. Las que Frank dejó
+# sin imagen (O-20261119-3 y -6) entran por la sesión TPR, no como nuevas aquí.
+SIN_IMAGEN = {l.strip() for l in (Path(__file__).resolve().parent / "tpr_sin_base_aprobadas.txt")
+              .read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
 
 C = H.C
 SAIDA = C / "leccions" / "leccions.json"
@@ -632,6 +636,8 @@ def main():
                         continue
                     # O-20261220-2: solo palabras de su edad (listas TPR de la
                     # edad o de una menor); 0-2 no cambia sus listas.
+                    if curso != "curso_0_2" and p["en"].lower().strip(" .!?") in SIN_IMAGEN:
+                        continue
                     if curso != "curso_0_2" and (CE.clave(p["en"]) not in PERMITIDAS[curso]
                                                  or not (sen_puntos(p["en"]) in textos_mes[k]
                                                          or any(sen_puntos(p["en"]) in t for t in textos_mes[:3]))):
@@ -677,6 +683,8 @@ def main():
                             break
                         nk = norm(it["en"])
                         if nk in ensinado or nk in vistos or not (it.get("gl") and it.get("es")):
+                            continue
+                        if curso != "curso_0_2" and it["en"].lower().strip(" .!?") in SIN_IMAGEN:
                             continue
                         vistos.add(nk)
                         novas.append(peza_de(it, it["que"], sig))

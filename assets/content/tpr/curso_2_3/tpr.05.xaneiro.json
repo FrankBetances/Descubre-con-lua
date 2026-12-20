@@ -26,9 +26,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 48.0,
+          "importancia": 49.36,
           "nivel": "prioritaria",
-          "curriculum_order": 68
+          "curriculum_order": 255
         },
         {
           "id": "3_4.setembro.s1.sit",
@@ -44,9 +44,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 57.87,
+          "importancia": 57.07,
           "nivel": "prioritaria",
-          "curriculum_order": 69
+          "curriculum_order": 256
         },
         {
           "id": "2_3.xaneiro.s1.ticket",
@@ -62,9 +62,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.79,
+          "importancia": 39.29,
           "nivel": "prioritaria",
-          "curriculum_order": 70
+          "curriculum_order": 257
         },
         {
           "id": "2_3.xaneiro.s1.driver",
@@ -80,9 +80,189 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 17.34,
+          "importancia": 13.01,
           "nivel": "prioritaria",
-          "curriculum_order": 71
+          "curriculum_order": 258
+        },
+        {
+          "id": "0_2.marzo.s3.wheels",
+          "en": "Wheels",
+          "gl": "Rodas",
+          "es": "Ruedas",
+          "tprAction": {
+            "gl": "Xirar as rodas dun coche de xoguete",
+            "es": "Girar las ruedas de un coche de juguete"
+          },
+          "category": "noun",
+          "lamina": "pal_wheels",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 14.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 259
+        },
+        {
+          "id": "2_3.xaneiro.s1.bell-button",
+          "en": "Bell button",
+          "gl": "Botón de parada",
+          "es": "Botón de parada",
+          "tprAction": {
+            "gl": "Premer o botón de parada",
+            "es": "Pulsar el botón de parada"
+          },
+          "category": "noun",
+          "lamina": "pal_bell_button",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 53.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 260
+        },
+        {
+          "id": "2_3.xaneiro.s1.get-off",
+          "en": "Get off",
+          "gl": "Baixar",
+          "es": "Bajar",
+          "tprAction": {
+            "gl": "Dar un paso cara abaixo",
+            "es": "Dar un paso hacia abajo"
+          },
+          "category": "verb",
+          "lamina": "pal_get_off",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.7,
+          "nivel": "prioritaria",
+          "curriculum_order": 261
+        },
+        {
+          "id": "2_3.xaneiro.s1.get-on",
+          "en": "Get on",
+          "gl": "Subir",
+          "es": "Subir",
+          "tprAction": {
+            "gl": "Dar un paso cara arriba",
+            "es": "Dar un paso hacia arriba"
+          },
+          "category": "verb",
+          "lamina": "pal_get_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 61.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 262
+        },
+        {
+          "id": "2_3.xaneiro.s1.next-stop",
+          "en": "Next stop",
+          "gl": "Seguinte parada",
+          "es": "Siguiente parada",
+          "tprAction": {
+            "gl": "Sinalar adiante",
+            "es": "Señalar adelante"
+          },
+          "category": "adjective",
+          "lamina": "pal_next_stop",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "spatial_logic",
+          "importancia": 57.23,
+          "nivel": "prioritaria",
+          "curriculum_order": 263
+        },
+        {
+          "id": "2_3.xaneiro.s1.rumbly-bus",
+          "en": "Rumbly bus",
+          "gl": "Autobús que retumba",
+          "es": "Autobús que retumba",
+          "tprAction": {
+            "gl": "Facer «brrrr» coa boca",
+            "es": "Hacer «brrrr» con la boca"
+          },
+          "category": "adjective",
+          "lamina": "pal_rumbly_bus",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 35.08,
+          "nivel": "prioritaria",
+          "curriculum_order": 264
+        },
+        {
+          "id": "2_3.xaneiro.s1.window-seat",
+          "en": "Window seat",
+          "gl": "Asento da xanela",
+          "es": "Asiento de la ventanilla",
+          "tprAction": {
+            "gl": "Sentarse e mirar pola xanela",
+            "es": "Sentarse y mirar por la ventanilla"
+          },
+          "category": "noun",
+          "lamina": "pal_window_seat",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 46.15,
+          "nivel": "prioritaria",
+          "curriculum_order": 265
+        },
+        {
+          "id": "2_3.xaneiro.s1.bumpy-ride",
+          "en": "Bumpy ride",
+          "gl": "Viaxe con saltos",
+          "es": "Viaje con baches",
+          "tprAction": {
+            "gl": "Brincar na cadeira",
+            "es": "Botar en la silla"
+          },
+          "category": "adjective",
+          "lamina": "pal_bumpy_ride",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 28.2,
+          "nivel": "frecuente",
+          "curriculum_order": 266
+        },
+        {
+          "id": "2_3.xaneiro.s1.handle",
+          "en": "Handle",
+          "gl": "Asa",
+          "es": "Asidero",
+          "tprAction": {
+            "gl": "Agarrarse á asa",
+            "es": "Agarrarse al asidero"
+          },
+          "category": "noun",
+          "lamina": "pal_handle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.8,
+          "nivel": "frecuente",
+          "curriculum_order": 267
+        },
+        {
+          "id": "2_3.xaneiro.s1.wipers",
+          "en": "Wipers",
+          "gl": "Limpaparabrisas",
+          "es": "Limpiaparabrisas",
+          "tprAction": {
+            "gl": "Mover os brazos coma limpaparabrisas",
+            "es": "Mover los brazos como limpiaparabrisas"
+          },
+          "category": "noun",
+          "lamina": "pal_wipers",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 268
         }
       ]
     },
@@ -107,9 +287,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 61.16,
+          "importancia": 61.66,
           "nivel": "prioritaria",
-          "curriculum_order": 72
+          "curriculum_order": 269
         },
         {
           "id": "2_3.xaneiro.s2.motorbike",
@@ -125,9 +305,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 23.67,
+          "importancia": 23.53,
           "nivel": "prioritaria",
-          "curriculum_order": 73
+          "curriculum_order": 270
         },
         {
           "id": "3_4.xaneiro.s3.car",
@@ -143,9 +323,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 52.67,
+          "importancia": 53.56,
           "nivel": "prioritaria",
-          "curriculum_order": 74
+          "curriculum_order": 271
         },
         {
           "id": "3_4.xaneiro.s3.bike",
@@ -161,9 +341,203 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 42.05,
+          "importancia": 43.93,
           "nivel": "prioritaria",
-          "curriculum_order": 75
+          "curriculum_order": 272
+        },
+        {
+          "id": "2_3.xaneiro.s2.quiet-car",
+          "en": "Quiet car",
+          "gl": "Coche silencioso",
+          "es": "Coche silencioso",
+          "tprAction": {
+            "gl": "Mover a man sen facer ruído",
+            "es": "Mover la mano sin hacer ruido"
+          },
+          "category": "adjective",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 51.99,
+          "nivel": "prioritaria",
+          "curriculum_order": 273
+        },
+        {
+          "id": "2_3.xaneiro.s2.slow-down",
+          "en": "Slow down",
+          "gl": "Ir máis amodo",
+          "es": "Ir más despacio",
+          "tprAction": {
+            "gl": "Mover os brazos cada vez máis amodo",
+            "es": "Mover los brazos cada vez más despacio"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 46.45,
+          "nivel": "prioritaria",
+          "curriculum_order": 274
+        },
+        {
+          "id": "2_3.xaneiro.s2.brake",
+          "en": "Brake",
+          "gl": "Frear",
+          "es": "Frenar",
+          "tprAction": {
+            "gl": "Parar e botar o corpo atrás",
+            "es": "Parar y echar el cuerpo atrás"
+          },
+          "category": "verb",
+          "lamina": "pal_brake",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.92,
+          "nivel": "frecuente",
+          "curriculum_order": 275
+        },
+        {
+          "id": "2_3.xaneiro.s2.crossing",
+          "en": "Crossing",
+          "gl": "Paso de peóns",
+          "es": "Paso de peatones",
+          "tprAction": {
+            "gl": "Camiñar polas raias",
+            "es": "Caminar por las rayas"
+          },
+          "category": "noun",
+          "lamina": "pal_crossing",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 276
+        },
+        {
+          "id": "2_3.xaneiro.s2.horn",
+          "en": "Horn",
+          "gl": "Bucina",
+          "es": "Bocina",
+          "tprAction": {
+            "gl": "Premer a bucina",
+            "es": "Tocar la bocina"
+          },
+          "category": "noun",
+          "lamina": "pal_horn",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.25,
+          "nivel": "frecuente",
+          "curriculum_order": 277
+        },
+        {
+          "id": "2_3.xaneiro.s2.scooter",
+          "en": "Scooter",
+          "gl": "Patinete",
+          "es": "Patinete",
+          "tprAction": {
+            "gl": "Empurrar co pé coma nun patinete",
+            "es": "Empujar con el pie como en un patinete"
+          },
+          "category": "noun",
+          "lamina": "pal_scooter",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 278
+        },
+        {
+          "id": "2_3.xaneiro.s2.sluggish",
+          "en": "Sluggish",
+          "gl": "Lentísimo",
+          "es": "Lentísimo",
+          "tprAction": {
+            "gl": "Mover a man moi amodo",
+            "es": "Mover la mano muy despacio"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 279
+        },
+        {
+          "id": "2_3.xaneiro.s2.speed-bump",
+          "en": "Speed bump",
+          "gl": "Resalte",
+          "es": "Resalto",
+          "tprAction": {
+            "gl": "Saltar un pouco no sitio",
+            "es": "Saltar un poco en el sitio"
+          },
+          "category": "noun",
+          "lamina": "pal_speed_bump",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.96,
+          "nivel": "frecuente",
+          "curriculum_order": 280
+        },
+        {
+          "id": "2_3.xaneiro.s2.steer",
+          "en": "Steer",
+          "gl": "Xirar o volante",
+          "es": "Girar el volante",
+          "tprAction": {
+            "gl": "Xirar o volante á dereita e á esquerda",
+            "es": "Girar el volante a derecha e izquierda"
+          },
+          "category": "verb",
+          "lamina": "pal_steer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.31,
+          "nivel": "frecuente",
+          "curriculum_order": 281
+        },
+        {
+          "id": "2_3.xaneiro.s2.tricycle",
+          "en": "Tricycle",
+          "gl": "Triciclo",
+          "es": "Triciclo",
+          "tprAction": {
+            "gl": "Pedalear no aire",
+            "es": "Pedalear en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_tricycle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 282
+        },
+        {
+          "id": "2_3.xaneiro.s2.zippy",
+          "en": "Zippy",
+          "gl": "Rapidísimo",
+          "es": "Rapidísimo",
+          "tprAction": {
+            "gl": "Pasar a man moi rápido",
+            "es": "Pasar la mano muy rápido"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 283
         }
       ]
     },
@@ -188,9 +562,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 44.48,
+          "importancia": 45.37,
           "nivel": "prioritaria",
-          "curriculum_order": 76
+          "curriculum_order": 284
         },
         {
           "id": "2_3.xaneiro.s3.house",
@@ -206,8 +580,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 66.9,
-          "curriculum_order": 77,
+          "importancia": 68.64,
+          "curriculum_order": 285,
           "lamina": "pal_house"
         },
         {
@@ -224,9 +598,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 35.7,
+          "importancia": 36.84,
           "nivel": "prioritaria",
-          "curriculum_order": 78
+          "curriculum_order": 286
         },
         {
           "id": "2_3.xaneiro.s3.road",
@@ -242,9 +616,171 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 37.79,
-          "curriculum_order": 79,
+          "importancia": 34.29,
+          "curriculum_order": 287,
           "lamina": "pal_cur_road"
+        },
+        {
+          "id": "2_3.xaneiro.s3.buy-bread",
+          "en": "Buy bread",
+          "gl": "Mercar pan",
+          "es": "Comprar pan",
+          "tprAction": {
+            "gl": "Dar unha moeda imaxinaria",
+            "es": "Dar una moneda imaginaria"
+          },
+          "category": "verb",
+          "lamina": "pal_buy_bread",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 51.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 288
+        },
+        {
+          "id": "2_3.xaneiro.s3.lamp-post",
+          "en": "Lamp post",
+          "gl": "Farol",
+          "es": "Farola",
+          "tprAction": {
+            "gl": "Estirarse alto coma un farol",
+            "es": "Estirarse alto como una farola"
+          },
+          "category": "noun",
+          "lamina": "pal_lamp_post",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 41.63,
+          "nivel": "prioritaria",
+          "curriculum_order": 289
+        },
+        {
+          "id": "2_3.xaneiro.s3.tall-buildings",
+          "en": "Tall buildings",
+          "gl": "Edificios altos",
+          "es": "Edificios altos",
+          "tprAction": {
+            "gl": "Mirar cara arriba moi alto",
+            "es": "Mirar hacia arriba muy alto"
+          },
+          "category": "adjective",
+          "lamina": "pal_tall_buildings",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 51.21,
+          "nivel": "prioritaria",
+          "curriculum_order": 290
+        },
+        {
+          "id": "2_3.xaneiro.s3.walk-along",
+          "en": "Walk along",
+          "gl": "Camiñar ao longo",
+          "es": "Caminar a lo largo",
+          "tprAction": {
+            "gl": "Camiñar en fila",
+            "es": "Caminar en fila"
+          },
+          "category": "verb",
+          "lamina": "pal_walk_along",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 40.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 291
+        },
+        {
+          "id": "2_3.xaneiro.s3.bakery",
+          "en": "Bakery",
+          "gl": "Panadaría",
+          "es": "Panadería",
+          "tprAction": {
+            "gl": "Cheirar o pan quente",
+            "es": "Oler el pan caliente"
+          },
+          "category": "noun",
+          "lamina": "pal_bakery",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 292
+        },
+        {
+          "id": "2_3.xaneiro.s3.busy-street",
+          "en": "Busy street",
+          "gl": "Rúa con xente",
+          "es": "Calle con gente",
+          "tprAction": {
+            "gl": "Mirar a un lado e a outro",
+            "es": "Mirar a un lado y a otro"
+          },
+          "category": "adjective",
+          "lamina": "pal_busy_street",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.59,
+          "nivel": "frecuente",
+          "curriculum_order": 293
+        },
+        {
+          "id": "2_3.xaneiro.s3.nearby-shop",
+          "en": "Nearby shop",
+          "gl": "Tenda próxima",
+          "es": "Tienda cercana",
+          "tprAction": {
+            "gl": "Sinalar preto",
+            "es": "Señalar cerca"
+          },
+          "category": "adjective",
+          "lamina": "pal_nearby_shop",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 28.38,
+          "nivel": "frecuente",
+          "curriculum_order": 294
+        },
+        {
+          "id": "2_3.xaneiro.s3.postbox",
+          "en": "Postbox",
+          "gl": "Caixa do correo",
+          "es": "Buzón",
+          "tprAction": {
+            "gl": "Meter unha carta no buzón",
+            "es": "Meter una carta en el buzón"
+          },
+          "category": "noun",
+          "lamina": "pal_postbox",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 295
+        },
+        {
+          "id": "2_3.xaneiro.s3.roundabout",
+          "en": "Roundabout",
+          "gl": "Rotonda",
+          "es": "Rotonda",
+          "tprAction": {
+            "gl": "Camiñar en círculo",
+            "es": "Caminar en círculo"
+          },
+          "category": "noun",
+          "lamina": "pal_roundabout",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 296
         }
       ]
     },
@@ -269,8 +805,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 8.67,
-          "curriculum_order": 80,
+          "importancia": 16.05,
+          "curriculum_order": 297,
           "lamina": "pal_cur_sailing"
         },
         {
@@ -287,8 +823,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 35.62,
-          "curriculum_order": 81,
+          "importancia": 32.12,
+          "curriculum_order": 298,
           "lamina": "pal_ship"
         },
         {
@@ -305,8 +841,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 28.27,
-          "curriculum_order": 82,
+          "importancia": 25.33,
+          "curriculum_order": 299,
           "lamina": "pal_cur_passenger"
         },
         {
@@ -323,9 +859,206 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 29.69,
-          "curriculum_order": 83,
+          "importancia": 28.55,
+          "curriculum_order": 300,
           "lamina": "pal_cur_engine"
+        },
+        {
+          "id": "2_3.xaneiro.s4.floating-boat",
+          "en": "Floating boat",
+          "gl": "Barco flotante",
+          "es": "Barco flotante",
+          "tprAction": {
+            "gl": "Mover a man coma un barco",
+            "es": "Mover la mano como un barco"
+          },
+          "category": "adjective",
+          "lamina": "pal_floating_boat",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 34.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 301
+        },
+        {
+          "id": "2_3.xaneiro.s4.lift-up",
+          "en": "Lift up",
+          "gl": "Levantar",
+          "es": "Levantar",
+          "tprAction": {
+            "gl": "Levantar unha caixa coma a grúa",
+            "es": "Levantar una caja como la grúa"
+          },
+          "category": "verb",
+          "lamina": "pal_lift_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 44.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 302
+        },
+        {
+          "id": "2_3.xaneiro.s4.salty-wind",
+          "en": "Salty wind",
+          "gl": "Vento salgado",
+          "es": "Viento salado",
+          "tprAction": {
+            "gl": "Respirar o aire do mar",
+            "es": "Respirar el aire del mar"
+          },
+          "category": "adjective",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 35.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 303
+        },
+        {
+          "id": "2_3.xaneiro.s4.anchor",
+          "en": "Anchor",
+          "gl": "Áncora",
+          "es": "Ancla",
+          "tprAction": {
+            "gl": "Baixar os brazos coma unha áncora",
+            "es": "Bajar los brazos como un ancla"
+          },
+          "category": "noun",
+          "lamina": "pal_anchor",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.41,
+          "nivel": "frecuente",
+          "curriculum_order": 304
+        },
+        {
+          "id": "2_3.xaneiro.s4.crane",
+          "en": "Crane",
+          "gl": "Guindastre",
+          "es": "Grúa",
+          "tprAction": {
+            "gl": "Levantar o brazo coma unha grúa",
+            "es": "Levantar el brazo como una grúa"
+          },
+          "category": "noun",
+          "lamina": "pal_crane",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 305
+        },
+        {
+          "id": "2_3.xaneiro.s4.ferry",
+          "en": "Ferry",
+          "gl": "Barco de pasaxe",
+          "es": "Ferry",
+          "tprAction": {
+            "gl": "Balancearse coma no barco",
+            "es": "Balancearse como en el barco"
+          },
+          "category": "noun",
+          "lamina": "pal_ferry",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 21.41,
+          "nivel": "frecuente",
+          "curriculum_order": 306
+        },
+        {
+          "id": "2_3.xaneiro.s4.harbour",
+          "en": "Harbour",
+          "gl": "Porto",
+          "es": "Puerto",
+          "tprAction": {
+            "gl": "Sinalar os barcos do porto",
+            "es": "Señalar los barcos del puerto"
+          },
+          "category": "noun",
+          "lamina": "pal_harbour",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 16.05,
+          "nivel": "frecuente",
+          "curriculum_order": 307
+        },
+        {
+          "id": "2_3.xaneiro.s4.load",
+          "en": "Load",
+          "gl": "Cargar",
+          "es": "Cargar",
+          "tprAction": {
+            "gl": "Meter caixas imaxinarias",
+            "es": "Meter cajas imaginarias"
+          },
+          "category": "verb",
+          "lamina": "pal_load",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.33,
+          "nivel": "frecuente",
+          "curriculum_order": 308
+        },
+        {
+          "id": "2_3.xaneiro.s4.pier",
+          "en": "Pier",
+          "gl": "Peirao",
+          "es": "Muelle",
+          "tprAction": {
+            "gl": "Camiñar ata o final do peirao",
+            "es": "Caminar hasta el final del muelle"
+          },
+          "category": "noun",
+          "lamina": "pal_pier",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 309
+        },
+        {
+          "id": "2_3.xaneiro.s4.rusty",
+          "en": "Rusty",
+          "gl": "Ferruxento",
+          "es": "Oxidado",
+          "tprAction": {
+            "gl": "Tocar unha cadea vella",
+            "es": "Tocar una cadena vieja"
+          },
+          "category": "adjective",
+          "lamina": "pal_rusty",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 310
+        },
+        {
+          "id": "2_3.xaneiro.s4.sailor",
+          "en": "Sailor",
+          "gl": "Mariñeiro",
+          "es": "Marinero",
+          "tprAction": {
+            "gl": "Facer o saúdo de mariñeiro",
+            "es": "Hacer el saludo de marinero"
+          },
+          "category": "noun",
+          "lamina": "pal_sailor",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 311
         }
       ]
     }

@@ -26,8 +26,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 41.85,
-          "curriculum_order": 149,
+          "importancia": 37.73,
+          "curriculum_order": 866,
           "lamina": "pal_cur_learn"
         },
         {
@@ -43,9 +43,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 34.57,
+          "importancia": 38.2,
           "nivel": "prioritaria",
-          "curriculum_order": 150,
+          "curriculum_order": 867,
           "lamina": "pal_cur_proud"
         },
         {
@@ -62,8 +62,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 37.45,
-          "curriculum_order": 151,
+          "importancia": 35.65,
+          "curriculum_order": 868,
           "lamina": "pal_cur_future"
         },
         {
@@ -79,10 +79,375 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 42.35,
+          "importancia": 40.69,
           "nivel": "prioritaria",
-          "curriculum_order": 152,
+          "curriculum_order": 869,
           "lamina": "pal_cur_memory"
+        },
+        {
+          "id": "2_3.marzo.s3.tube",
+          "en": "Tube",
+          "gl": "Tubo",
+          "es": "Tubo",
+          "tprAction": {
+            "gl": "Mirar a través dun tubo",
+            "es": "Mirar a través de un tubo"
+          },
+          "category": "noun",
+          "lamina": "pal_tube",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 35.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 870
+        },
+        {
+          "id": "4_5.abril.s1.binoculars",
+          "en": "Binoculars",
+          "gl": "Prismáticos",
+          "es": "Prismáticos",
+          "tprAction": {
+            "gl": "Facer prismáticos coas mans",
+            "es": "Hacer prismáticos con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_binoculars",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 19.61,
+          "nivel": "prioritaria",
+          "curriculum_order": 871
+        },
+        {
+          "id": "5_6.xuno.s1.best-moment",
+          "en": "Best moment",
+          "gl": "Mellor momento",
+          "es": "Mejor momento",
+          "tprAction": {
+            "gl": "Levantar un dedo sorrindo",
+            "es": "Levantar un dedo sonriendo"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 872
+        },
+        {
+          "id": "5_6.xuno.s1.farewell-party",
+          "en": "Farewell party",
+          "gl": "Festa de despedida",
+          "es": "Fiesta de despedida",
+          "tprAction": {
+            "gl": "Bailar e acenar",
+            "es": "Bailar y saludar"
+          },
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 32.05,
+          "nivel": "prioritaria",
+          "curriculum_order": 873
+        },
+        {
+          "id": "5_6.xuno.s1.first-day",
+          "en": "First day",
+          "gl": "Primeiro día",
+          "es": "Primer día",
+          "tprAction": {
+            "gl": "Levantar un dedo",
+            "es": "Levantar un dedo"
+          },
+          "category": "noun",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 59.82,
+          "nivel": "prioritaria",
+          "curriculum_order": 874
+        },
+        {
+          "id": "5_6.xuno.s1.five-years",
+          "en": "Five years",
+          "gl": "Cinco anos",
+          "es": "Cinco años",
+          "tprAction": {
+            "gl": "Amosar cinco dedos",
+            "es": "Enseñar cinco dedos"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 50.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 875
+        },
+        {
+          "id": "5_6.xuno.s1.grown-so-much",
+          "en": "Grown so much",
+          "gl": "Moi medrado",
+          "es": "Muy crecido",
+          "tprAction": {
+            "gl": "Estirarse ata arriba",
+            "es": "Estirarse hasta arriba"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 29.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 876
+        },
+        {
+          "id": "5_6.xuno.s1.hug-goodbye-to-l-a",
+          "en": "Hug Lúa goodbye",
+          "gl": "Despedirse de Lúa cunha aperta",
+          "es": "Despedirse de Lúa con un abrazo",
+          "tprAction": {
+            "gl": "Abrazar un peluche",
+            "es": "Abrazar un peluche"
+          },
+          "category": "verb",
+          "lamina": "pal_hug_l_a_goodbye",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 877
+        },
+        {
+          "id": "5_6.xuno.s1.look-back-on",
+          "en": "Look back on",
+          "gl": "Lembrar",
+          "es": "Recordar",
+          "tprAction": {
+            "gl": "Mirar atrás sorrindo",
+            "es": "Mirar atrás sonriendo"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 46.28,
+          "nivel": "prioritaria",
+          "curriculum_order": 878
+        },
+        {
+          "id": "5_6.xuno.s1.stick-in-photos",
+          "en": "Stick in photos",
+          "gl": "Pegar fotos",
+          "es": "Pegar fotos",
+          "tprAction": {
+            "gl": "Pegar no aire",
+            "es": "Pegar en el aire"
+          },
+          "category": "verb",
+          "lamina": "pal_stick_in_photos",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 40.99,
+          "nivel": "prioritaria",
+          "curriculum_order": 879
+        },
+        {
+          "id": "5_6.xuno.s1.thank-the-teachers",
+          "en": "Thank the teachers",
+          "gl": "Agradecer ás mestras",
+          "es": "Agradecer a las maestras",
+          "tprAction": {
+            "gl": "Pousar a man no peito",
+            "es": "Poner la mano en el pecho"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.72,
+          "nivel": "prioritaria",
+          "curriculum_order": 880
+        },
+        {
+          "id": "5_6.xuno.s1.thank-you-l-a",
+          "en": "Thank you, Lúa!",
+          "gl": "Grazas, Lúa!",
+          "es": "¡Gracias, Lúa!",
+          "tprAction": {
+            "gl": "Acenar a Lúa",
+            "es": "Saludar a Lúa"
+          },
+          "category": "phrase",
+          "lamina": "pal_thank_you_l_a",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 881
+        },
+        {
+          "id": "5_6.xuno.s1.laugh-together",
+          "en": "Laugh together",
+          "gl": "Rir xuntos",
+          "es": "Reír juntos",
+          "tprAction": {
+            "gl": "Rir todos",
+            "es": "Reír todos"
+          },
+          "category": "verb",
+          "lamina": "pal_laugh_together",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.05,
+          "nivel": "prioritaria",
+          "curriculum_order": 882
+        },
+        {
+          "id": "5_6.xuno.s1.do-you-remember-our-first-day",
+          "en": "Do you remember our first day?",
+          "gl": "Lembras o noso primeiro día?",
+          "es": "¿Recuerdas nuestro primer día?",
+          "tprAction": {
+            "gl": "Levantar un dedo",
+            "es": "Levantar un dedo"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 883
+        },
+        {
+          "id": "5_6.xuno.s1.happiest",
+          "en": "Happiest",
+          "gl": "O máis feliz",
+          "es": "El más feliz",
+          "tprAction": {
+            "gl": "Saltar de alegría",
+            "es": "Saltar de alegría"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 884
+        },
+        {
+          "id": "5_6.xuno.s1.nostalgic",
+          "en": "Nostalgic",
+          "gl": "Nostálxico",
+          "es": "Nostálgico",
+          "tprAction": {
+            "gl": "Sorrir mirando atrás",
+            "es": "Sonreír mirando atrás"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 885
+        },
+        {
+          "id": "5_6.xuno.s1.scrapbook",
+          "en": "Scrapbook",
+          "gl": "Álbum de recortes",
+          "es": "Álbum de recortes",
+          "tprAction": {
+            "gl": "Pegar un recorte",
+            "es": "Pegar un recorte"
+          },
+          "category": "noun",
+          "lamina": "pal_scrapbook",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 886
+        },
+        {
+          "id": "5_6.xuno.s1.unforgettable",
+          "en": "Unforgettable",
+          "gl": "Inesquecible",
+          "es": "Inolvidable",
+          "tprAction": {
+            "gl": "Pousar as mans no peito",
+            "es": "Poner las manos en el pecho"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 887
+        },
+        {
+          "id": "5_6.xuno.s1.we-have-grown-so-much-in-five-years",
+          "en": "We have grown so much in five years",
+          "gl": "Medramos moito en cinco anos",
+          "es": "Hemos crecido mucho en cinco años",
+          "tprAction": {
+            "gl": "Estirarse ata arriba",
+            "es": "Estirarse hasta arriba"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 888
+        },
+        {
+          "id": "5_6.xuno.s1.when-i-was-two-i-couldn-t-write-my-name-but-now-i-can",
+          "en": "When I was two, I couldn't write my name, but now I can",
+          "gl": "Cando tiña dous anos non sabía escribir o nome, pero agora si",
+          "es": "Cuando tenía dos años no sabía escribir mi nombre, pero ahora sí",
+          "tprAction": {
+            "gl": "Escribir no aire",
+            "es": "Escribir en el aire"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 889
+        },
+        {
+          "id": "3_4.marzo.s4.whistle",
+          "en": "Whistle",
+          "gl": "Asubiar",
+          "es": "Silbar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Poñer os beizos en forma de «o» e soprar suave",
+            "es": "Poner los labios en forma de «o» y soplar suave"
+          },
+          "lamina": "pal_whistle",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.43,
+          "nivel": "frecuente",
+          "curriculum_order": 890
         }
       ]
     },
@@ -107,9 +472,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 40.6,
+          "importancia": 45.37,
           "nivel": "prioritaria",
-          "curriculum_order": 153
+          "curriculum_order": 891
         },
         {
           "id": "5_6.xuno.s2.new-school",
@@ -125,8 +490,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 41.56,
-          "curriculum_order": 154,
+          "importancia": 39.11,
+          "curriculum_order": 892,
           "lamina": "pal_cur_new_school"
         },
         {
@@ -143,8 +508,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 34.3,
-          "curriculum_order": 155,
+          "importancia": 38.37,
+          "curriculum_order": 893,
           "lamina": "pal_cur_primary"
         },
         {
@@ -161,9 +526,337 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 37.15,
+          "importancia": 41.09,
           "nivel": "prioritaria",
-          "curriculum_order": 156
+          "curriculum_order": 894
+        },
+        {
+          "id": "5_6.xuno.s1.milestone",
+          "en": "Milestone",
+          "gl": "Fito",
+          "es": "Hito",
+          "tprAction": {
+            "gl": "Poñer unha pedra no camiño",
+            "es": "Poner una piedra en el camino"
+          },
+          "category": "noun",
+          "lamina": "pal_milestone",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 895
+        },
+        {
+          "id": "5_6.xuno.s2.bigger-school",
+          "en": "Bigger school",
+          "gl": "Escola máis grande",
+          "es": "Colegio más grande",
+          "tprAction": {
+            "gl": "Abrir os brazos",
+            "es": "Abrir los brazos"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 33.37,
+          "nivel": "prioritaria",
+          "curriculum_order": 896
+        },
+        {
+          "id": "5_6.xuno.s2.exercise-book",
+          "en": "Exercise book",
+          "gl": "Caderno de exercicios",
+          "es": "Cuaderno de ejercicios",
+          "tprAction": {
+            "gl": "Escribir nun caderno",
+            "es": "Escribir en un cuaderno"
+          },
+          "category": "noun",
+          "lamina": "pal_exercise_book",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 47.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 897
+        },
+        {
+          "id": "5_6.xuno.s2.independent-learner",
+          "en": "Independent learner",
+          "gl": "Aprendiz autónomo",
+          "es": "Aprendiz autónomo",
+          "tprAction": {
+            "gl": "Abrir un libro só",
+            "es": "Abrir un libro solo"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 28.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 898
+        },
+        {
+          "id": "5_6.xuno.s2.pencil-case",
+          "en": "Pencil case",
+          "gl": "Estoxo",
+          "es": "Estuche",
+          "tprAction": {
+            "gl": "Abrir e pechar o estoxo",
+            "es": "Abrir y cerrar el estuche"
+          },
+          "category": "noun",
+          "lamina": "pal_pencil_case",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 29.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 899
+        },
+        {
+          "id": "5_6.xuno.s2.playtime-bell",
+          "en": "Playtime bell",
+          "gl": "Timbre do recreo",
+          "es": "Timbre del recreo",
+          "tprAction": {
+            "gl": "Facer «riiing»",
+            "es": "Hacer «riiing»"
+          },
+          "category": "noun",
+          "lamina": "pal_playtime_bell",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 33.63,
+          "nivel": "prioritaria",
+          "curriculum_order": 900
+        },
+        {
+          "id": "5_6.xuno.s2.stand-tall-and-proud",
+          "en": "Stand tall and proud",
+          "gl": "Erguerse orgulloso",
+          "es": "Ponerse erguido y orgulloso",
+          "tprAction": {
+            "gl": "Estirarse dereito",
+            "es": "Estirarse recto"
+          },
+          "category": "verb",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 901
+        },
+        {
+          "id": "5_6.xuno.s2.timetable-board",
+          "en": "Timetable board",
+          "gl": "Horario da clase",
+          "es": "Horario de la clase",
+          "tprAction": {
+            "gl": "Sinalar horas",
+            "es": "Señalar horas"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 902
+        },
+        {
+          "id": "5_6.xuno.s2.can-you-write-your-name",
+          "en": "Can you write your name?",
+          "gl": "Sabes escribir o teu nome?",
+          "es": "¿Sabes escribir tu nombre?",
+          "tprAction": {
+            "gl": "Escribir no aire",
+            "es": "Escribir en el aire"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.49,
+          "nivel": "frecuente",
+          "curriculum_order": 903
+        },
+        {
+          "id": "5_6.xuno.s2.eager",
+          "en": "Eager",
+          "gl": "Con ganas",
+          "es": "Con ganas",
+          "tprAction": {
+            "gl": "Saltar no sitio",
+            "es": "Saltar en el sitio"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 21.48,
+          "nivel": "frecuente",
+          "curriculum_order": 904
+        },
+        {
+          "id": "5_6.xuno.s2.i-m-ready-for-primary",
+          "en": "I'm ready for Primary!",
+          "gl": "Estou listo para Primaria!",
+          "es": "¡Estoy listo para Primaria!",
+          "tprAction": {
+            "gl": "Levantar os brazos",
+            "es": "Levantar los brazos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 905
+        },
+        {
+          "id": "5_6.xuno.s2.letters-and-numbers",
+          "en": "Letters and numbers",
+          "gl": "Letras e números",
+          "es": "Letras y números",
+          "tprAction": {
+            "gl": "Debuxar un A e un 1",
+            "es": "Dibujar una A y un 1"
+          },
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 906
+        },
+        {
+          "id": "5_6.xuno.s2.line-up-at-the-bell",
+          "en": "Line up at the bell",
+          "gl": "Poñerse en fila ao timbre",
+          "es": "Ponerse en fila al timbre",
+          "tprAction": {
+            "gl": "Poñerse en fila",
+            "es": "Ponerse en fila"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.4,
+          "nivel": "frecuente",
+          "curriculum_order": 907
+        },
+        {
+          "id": "5_6.xuno.s2.next-year-i-will-learn-to-read-books-by-myself",
+          "en": "Next year I will learn to read books by myself",
+          "gl": "O ano que vén aprenderei a ler libros eu só",
+          "es": "El año que viene aprenderé a leer libros yo solo",
+          "tprAction": {
+            "gl": "Abrir un libro imaxinario",
+            "es": "Abrir un libro imaginario"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 18.34,
+          "nivel": "frecuente",
+          "curriculum_order": 908
+        },
+        {
+          "id": "5_6.xuno.s2.pack-your-pencil-case",
+          "en": "Pack your pencil case",
+          "gl": "Preparar o estoxo",
+          "es": "Preparar el estuche",
+          "tprAction": {
+            "gl": "Meter lapis no estoxo",
+            "es": "Meter lápices en el estuche"
+          },
+          "category": "verb",
+          "lamina": "pal_pack_your_pencil_case",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.1,
+          "nivel": "frecuente",
+          "curriculum_order": 909
+        },
+        {
+          "id": "5_6.xuno.s2.ready-for-primary",
+          "en": "Ready for Primary",
+          "gl": "Listo para Primaria",
+          "es": "Listo para Primaria",
+          "tprAction": {
+            "gl": "Levantar o polgar",
+            "es": "Levantar el pulgar"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 23.6,
+          "nivel": "frecuente",
+          "curriculum_order": 910
+        },
+        {
+          "id": "5_6.xuno.s2.try-your-best",
+          "en": "Try your best",
+          "gl": "Facelo o mellor posible",
+          "es": "Hacerlo lo mejor posible",
+          "tprAction": {
+            "gl": "Apertar os puños con ánimo",
+            "es": "Apretar los puños con ánimo"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.72,
+          "nivel": "frecuente",
+          "curriculum_order": 911
+        },
+        {
+          "id": "5_6.xuno.s2.when-the-bell-rings-we-line-up",
+          "en": "When the bell rings, we line up",
+          "gl": "Cando soa o timbre, poñémonos en fila",
+          "es": "Cuando suena el timbre, nos ponemos en fila",
+          "tprAction": {
+            "gl": "Poñerse en fila",
+            "es": "Ponerse en fila"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 912
+        },
+        {
+          "id": "5_6.xuno.s2.write-your-name",
+          "en": "Write your name",
+          "gl": "Escribir o nome",
+          "es": "Escribir tu nombre",
+          "tprAction": {
+            "gl": "Escribir no aire",
+            "es": "Escribir en el aire"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.35,
+          "nivel": "frecuente",
+          "curriculum_order": 913
         }
       ]
     },
@@ -187,9 +880,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 39.61,
+          "importancia": 35.89,
           "nivel": "prioritaria",
-          "curriculum_order": 157,
+          "curriculum_order": 914,
           "lamina": "pal_cur_speech"
         },
         {
@@ -206,8 +899,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 39.19,
-          "curriculum_order": 158,
+          "importancia": 43.3,
+          "curriculum_order": 915,
           "lamina": "pal_cur_important"
         },
         {
@@ -223,9 +916,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 38.49,
+          "importancia": 32.05,
           "nivel": "prioritaria",
-          "curriculum_order": 159,
+          "curriculum_order": 916,
           "lamina": "pal_cur_special"
         },
         {
@@ -242,9 +935,360 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 29.7,
+          "importancia": 27.71,
           "nivel": "prioritaria",
-          "curriculum_order": 160
+          "curriculum_order": 917
+        },
+        {
+          "id": "5_6.xuno.s3.graduate-cap",
+          "en": "Graduation cap",
+          "gl": "Birrete",
+          "es": "Birrete",
+          "tprAction": {
+            "gl": "Poñer un birrete imaxinario",
+            "es": "Ponerse un birrete imaginario"
+          },
+          "category": "noun",
+          "lamina": "pal_graduation_cap",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.15,
+          "nivel": "prioritaria",
+          "curriculum_order": 918
+        },
+        {
+          "id": "5_6.xuno.s3.graduation",
+          "en": "Graduation",
+          "gl": "Graduación",
+          "es": "Graduación",
+          "tprAction": {
+            "gl": "Lanzar un birrete ao aire",
+            "es": "Lanzar un birrete al aire"
+          },
+          "category": "noun",
+          "lamina": "pal_graduation",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 919
+        },
+        {
+          "id": "4_5.xuno.s3.diploma",
+          "en": "Diploma",
+          "gl": "Diploma",
+          "es": "Diploma",
+          "tprAction": {
+            "gl": "Recibir un papel coas dúas mans",
+            "es": "Recibir un papel con las dos manos"
+          },
+          "category": "noun",
+          "lamina": "pal_diploma",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 0.0,
+          "nivel": "prioritaria",
+          "curriculum_order": 920
+        },
+        {
+          "id": "5_6.xuno.s3.class-song",
+          "en": "Class song",
+          "gl": "Canción da clase",
+          "es": "Canción de la clase",
+          "tprAction": {
+            "gl": "Cantar todos xuntos",
+            "es": "Cantar todos juntos"
+          },
+          "category": "noun",
+          "lamina": "pal_class_song",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 39.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 921
+        },
+        {
+          "id": "5_6.xuno.s3.congratulations-class",
+          "en": "Congratulations, class!",
+          "gl": "Parabéns, clase!",
+          "es": "¡Enhorabuena, clase!",
+          "tprAction": {
+            "gl": "Aplaudir",
+            "es": "Aplaudir"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 922
+        },
+        {
+          "id": "5_6.xuno.s3.family-audience",
+          "en": "Family audience",
+          "gl": "Familias no público",
+          "es": "Familias en el público",
+          "tprAction": {
+            "gl": "Acenar ás familias",
+            "es": "Saludar a las familias"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "family_home",
+          "importancia": 38.72,
+          "nivel": "prioritaria",
+          "curriculum_order": 923
+        },
+        {
+          "id": "5_6.xuno.s3.proud-parents",
+          "en": "Proud parents",
+          "gl": "Familias orgullosas",
+          "es": "Familias orgullosas",
+          "tprAction": {
+            "gl": "Aplaudir forte",
+            "es": "Aplaudir fuerte"
+          },
+          "category": "noun",
+          "lamina": "pal_proud_parents",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 924
+        },
+        {
+          "id": "5_6.xuno.s3.walk-on-stage",
+          "en": "Walk on stage",
+          "gl": "Subir ao escenario",
+          "es": "Subir al escenario",
+          "tprAction": {
+            "gl": "Camiñar erguido",
+            "es": "Caminar erguido"
+          },
+          "category": "verb",
+          "lamina": "pal_walk_on_stage",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 42.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 925
+        },
+        {
+          "id": "5_6.xuno.s3.certificate",
+          "en": "Certificate",
+          "gl": "Certificado",
+          "es": "Certificado",
+          "tprAction": {
+            "gl": "Recibir un papel coas dúas mans",
+            "es": "Recibir un papel con las dos manos"
+          },
+          "category": "noun",
+          "lamina": "pal_certificate",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 27.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 926
+        },
+        {
+          "id": "5_6.xuno.s3.accomplished",
+          "en": "Accomplished",
+          "gl": "Conseguido",
+          "es": "Logrado",
+          "tprAction": {
+            "gl": "Levantar os brazos",
+            "es": "Levantar los brazos"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 927
+        },
+        {
+          "id": "5_6.xuno.s3.cheer-hurray",
+          "en": "Shout for joy",
+          "gl": "Berrar de ledicia",
+          "es": "Gritar de alegría",
+          "tprAction": {
+            "gl": "Levantar os brazos e berrar",
+            "es": "Levantar los brazos y gritar"
+          },
+          "category": "verb",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.46,
+          "nivel": "frecuente",
+          "curriculum_order": 928
+        },
+        {
+          "id": "5_6.xuno.s3.emotional",
+          "en": "Emotional",
+          "gl": "Emocionado",
+          "es": "Emocionado",
+          "tprAction": {
+            "gl": "Pousar as mans no peito",
+            "es": "Poner las manos en el pecho"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 929
+        },
+        {
+          "id": "5_6.xuno.s3.first-we-sing-then-we-get-our-certificates-and-finally-we-celebrate",
+          "en": "First we sing, then we get our certificates, and finally we celebrate",
+          "gl": "Primeiro cantamos, despois recollemos os certificados e por último celebramos",
+          "es": "Primero cantamos, luego recogemos los certificados y por último celebramos",
+          "tprAction": {
+            "gl": "Facer os tres xestos",
+            "es": "Hacer los tres gestos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 930
+        },
+        {
+          "id": "5_6.xuno.s3.give-a-speech",
+          "en": "Give a speech",
+          "gl": "Dar un discurso",
+          "es": "Dar un discurso",
+          "tprAction": {
+            "gl": "Falar alto e claro",
+            "es": "Hablar alto y claro"
+          },
+          "category": "verb",
+          "lamina": "pal_give_a_speech",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.44,
+          "nivel": "frecuente",
+          "curriculum_order": 931
+        },
+        {
+          "id": "5_6.xuno.s3.graduated",
+          "en": "Graduated",
+          "gl": "Graduado",
+          "es": "Graduado",
+          "tprAction": {
+            "gl": "Levantar o certificado",
+            "es": "Levantar el certificado"
+          },
+          "category": "adjective",
+          "lamina": "pal_graduated",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 932
+        },
+        {
+          "id": "5_6.xuno.s3.hip-hip-hooray",
+          "en": "Hip, hip, hooray!",
+          "gl": "Hip, hip, hurra!",
+          "es": "¡Hip, hip, hurra!",
+          "tprAction": {
+            "gl": "Levantar os brazos tres veces",
+            "es": "Levantar los brazos tres veces"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.48,
+          "nivel": "frecuente",
+          "curriculum_order": 933
+        },
+        {
+          "id": "5_6.xuno.s3.throw-caps-in-the-air",
+          "en": "Throw caps in the air",
+          "gl": "Lanzar os birretes",
+          "es": "Lanzar los birretes",
+          "tprAction": {
+            "gl": "Lanzar ao aire",
+            "es": "Lanzar al aire"
+          },
+          "category": "verb",
+          "lamina": "pal_throw_caps_in_the_air",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.4,
+          "nivel": "frecuente",
+          "curriculum_order": 934
+        },
+        {
+          "id": "5_6.xuno.s3.unstoppable",
+          "en": "Unstoppable",
+          "gl": "Imparable",
+          "es": "Imparable",
+          "tprAction": {
+            "gl": "Correr no sitio",
+            "es": "Correr en el sitio"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 935
+        },
+        {
+          "id": "5_6.xuno.s3.wave-a-graduate-cap",
+          "en": "Wave your graduation cap",
+          "gl": "Axitar o birrete",
+          "es": "Agitar el birrete",
+          "tprAction": {
+            "gl": "Axitar a man no aire",
+            "es": "Agitar la mano en el aire"
+          },
+          "category": "verb",
+          "lamina": "pal_wave_your_graduation_cap",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.84,
+          "nivel": "frecuente",
+          "curriculum_order": 936
+        },
+        {
+          "id": "5_6.xuno.s3.we-did-it-together",
+          "en": "We did it together",
+          "gl": "Fixémolo xuntos",
+          "es": "Lo hicimos juntos",
+          "tprAction": {
+            "gl": "Xuntar as mans e levantalas",
+            "es": "Juntar las manos y levantarlas"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.17,
+          "nivel": "frecuente",
+          "curriculum_order": 937
         }
       ]
     },
@@ -269,8 +1313,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 32.33,
-          "curriculum_order": 161,
+          "importancia": 30.82,
+          "curriculum_order": 938,
           "lamina": "pal_cur_adventure"
         },
         {
@@ -289,7 +1333,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 41.52,
           "nivel": "prioritaria",
-          "curriculum_order": 162
+          "curriculum_order": 939
         },
         {
           "id": "3_4.xuno.s4.travel",
@@ -305,9 +1349,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 34.0,
+          "importancia": 35.65,
           "nivel": "prioritaria",
-          "curriculum_order": 163
+          "curriculum_order": 940
         },
         {
           "id": "5_6.xuno.s4.abroad",
@@ -323,9 +1367,363 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 28.34,
-          "curriculum_order": 164,
+          "importancia": 25.4,
+          "curriculum_order": 941,
           "lamina": "pal_cur_abroad"
+        },
+        {
+          "id": "3_4.xuno.s4.suitcase",
+          "en": "Suitcase",
+          "gl": "Maleta",
+          "es": "Maleta",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Arrastrar unha maleta imaxinaria cunha man",
+            "es": "Arrastrar una maleta imaginaria con una mano"
+          },
+          "lamina": "pal_pal_suitcase",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 25.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 942
+        },
+        {
+          "id": "5_6.xuno.s4.go-on-holiday",
+          "en": "Go on holiday",
+          "gl": "Ir de vacacións",
+          "es": "Irse de vacaciones",
+          "tprAction": {
+            "gl": "Levar unha maleta imaxinaria",
+            "es": "Llevar una maleta imaginaria"
+          },
+          "category": "verb",
+          "lamina": "pal_go_on_holiday",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 40.49,
+          "nivel": "prioritaria",
+          "curriculum_order": 943
+        },
+        {
+          "id": "5_6.xuno.s4.keep-in-touch",
+          "en": "Keep in touch",
+          "gl": "Seguir en contacto",
+          "es": "Seguir en contacto",
+          "tprAction": {
+            "gl": "Facer un teléfono coa man",
+            "es": "Hacer un teléfono con la mano"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 41.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 944
+        },
+        {
+          "id": "5_6.xuno.s4.relaxed-summer",
+          "en": "Relaxed summer",
+          "gl": "Verán tranquilo",
+          "es": "Verano tranquilo",
+          "tprAction": {
+            "gl": "Deitarse a descansar",
+            "es": "Tumbarse a descansar"
+          },
+          "category": "adjective",
+          "lamina": "pal_relaxed_summer",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 37.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 945
+        },
+        {
+          "id": "5_6.xuno.s4.see-you-in-primary",
+          "en": "See you in Primary!",
+          "gl": "Vémonos en Primaria!",
+          "es": "¡Nos vemos en Primaria!",
+          "tprAction": {
+            "gl": "Acenar a todos",
+            "es": "Saludar a todos"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 33.31,
+          "nivel": "prioritaria",
+          "curriculum_order": 946
+        },
+        {
+          "id": "5_6.xuno.s4.starry-night",
+          "en": "Starry night",
+          "gl": "Noite estrelada",
+          "es": "Noche estrellada",
+          "tprAction": {
+            "gl": "Mirar arriba abrindo os dedos",
+            "es": "Mirar arriba abriendo los dedos"
+          },
+          "category": "noun",
+          "lamina": "pal_starry_night",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 51.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 947
+        },
+        {
+          "id": "5_6.xuno.s4.summer-holidays",
+          "en": "Summer holidays",
+          "gl": "Vacacións de verán",
+          "es": "Vacaciones de verano",
+          "tprAction": {
+            "gl": "Abanarse contentos",
+            "es": "Abanicarse contentos"
+          },
+          "category": "noun",
+          "lamina": "pal_summer_holidays",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 37.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 948
+        },
+        {
+          "id": "5_6.xuno.s4.summer-reading",
+          "en": "Summer reading",
+          "gl": "Lectura de verán",
+          "es": "Lectura de verano",
+          "tprAction": {
+            "gl": "Abrir un libro á sombra",
+            "es": "Abrir un libro a la sombra"
+          },
+          "category": "noun",
+          "lamina": "pal_summer_reading",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 37.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 949
+        },
+        {
+          "id": "5_6.xuno.s4.sun-soaked",
+          "en": "Sun-soaked",
+          "gl": "Cheo de sol",
+          "es": "Lleno de sol",
+          "tprAction": {
+            "gl": "Abrir os brazos ao sol",
+            "es": "Abrir los brazos al sol"
+          },
+          "category": "adjective",
+          "lamina": "pal_sun_soaked",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 35.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 950
+        },
+        {
+          "id": "5_6.xuno.s4.suncream-bottle",
+          "en": "Suncream bottle",
+          "gl": "Bote de crema solar",
+          "es": "Bote de crema solar",
+          "tprAction": {
+            "gl": "Estender crema",
+            "es": "Extender crema"
+          },
+          "category": "noun",
+          "lamina": "pal_suncream_bottle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 37.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 951
+        },
+        {
+          "id": "5_6.xuno.s4.travel-map",
+          "en": "Travel map",
+          "gl": "Mapa de viaxe",
+          "es": "Mapa de viaje",
+          "tprAction": {
+            "gl": "Sinalar un sitio no mapa",
+            "es": "Señalar un sitio en el mapa"
+          },
+          "category": "noun",
+          "lamina": "pal_travel_map",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 27.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 952
+        },
+        {
+          "id": "5_6.xuno.s4.adventurous",
+          "en": "Adventurous",
+          "gl": "Aventureiro",
+          "es": "Aventurero",
+          "tprAction": {
+            "gl": "Camiñar con paso firme",
+            "es": "Caminar con paso firme"
+          },
+          "category": "adjective",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 953
+        },
+        {
+          "id": "5_6.xuno.s4.campfire",
+          "en": "Campfire",
+          "gl": "Fogueira de campamento",
+          "es": "Hoguera de campamento",
+          "tprAction": {
+            "gl": "Sentarse arredor",
+            "es": "Sentarse alrededor"
+          },
+          "category": "noun",
+          "lamina": "pal_campfire",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 954
+        },
+        {
+          "id": "5_6.xuno.s4.carefree",
+          "en": "Carefree",
+          "gl": "Despreocupado",
+          "es": "Despreocupado",
+          "tprAction": {
+            "gl": "Saltar libres",
+            "es": "Saltar libres"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 955
+        },
+        {
+          "id": "5_6.xuno.s4.explore-new-places",
+          "en": "Explore new places",
+          "gl": "Explorar sitios novos",
+          "es": "Explorar sitios nuevos",
+          "tprAction": {
+            "gl": "Mirar arredor cun mapa",
+            "es": "Mirar alrededor con un mapa"
+          },
+          "category": "verb",
+          "lamina": "pal_explore_new_places",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.72,
+          "nivel": "frecuente",
+          "curriculum_order": 956
+        },
+        {
+          "id": "5_6.xuno.s4.if-it-s-sunny-we-go-to-the-beach-if-it-rains-we-read",
+          "en": "If it's sunny, we go to the beach; if it rains, we read",
+          "gl": "Se vai sol, imos á praia; se chove, lemos",
+          "es": "Si hace sol, vamos a la playa; si llueve, leemos",
+          "tprAction": {
+            "gl": "Abrir as mans e logo abrir un libro",
+            "es": "Abrir las manos y luego abrir un libro"
+          },
+          "category": "complex",
+          "lamina": "pal_if_it_s_sunny_we_go_to_the_beach_if_it_rains_we_",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 18.34,
+          "nivel": "frecuente",
+          "curriculum_order": 957
+        },
+        {
+          "id": "5_6.xuno.s4.read-in-the-shade",
+          "en": "Read in the shade",
+          "gl": "Ler á sombra",
+          "es": "Leer a la sombra",
+          "tprAction": {
+            "gl": "Sentarse e abrir un libro",
+            "es": "Sentarse y abrir un libro"
+          },
+          "category": "verb",
+          "lamina": "pal_read_in_the_shade",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.47,
+          "nivel": "frecuente",
+          "curriculum_order": 958
+        },
+        {
+          "id": "5_6.xuno.s4.send-a-postcard",
+          "en": "Send a postcard",
+          "gl": "Enviar unha postal",
+          "es": "Enviar una postal",
+          "tprAction": {
+            "gl": "Meter nun buzón",
+            "es": "Meter en un buzón"
+          },
+          "category": "verb",
+          "lamina": "pal_send_a_postcard",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.75,
+          "nivel": "frecuente",
+          "curriculum_order": 959
+        },
+        {
+          "id": "5_6.xuno.s4.send-me-a-postcard",
+          "en": "Send me a postcard!",
+          "gl": "Mándame unha postal!",
+          "es": "¡Mándame una postal!",
+          "tprAction": {
+            "gl": "Facer que se escribe",
+            "es": "Hacer que se escribe"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 19.75,
+          "nivel": "frecuente",
+          "curriculum_order": 960
+        },
+        {
+          "id": "5_6.xuno.s4.where-will-you-go-this-summer",
+          "en": "Where will you go this summer?",
+          "gl": "Onde irás este verán?",
+          "es": "¿Adónde irás este verano?",
+          "tprAction": {
+            "gl": "Sinalar o mapa",
+            "es": "Señalar el mapa"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 961
         }
       ]
     }

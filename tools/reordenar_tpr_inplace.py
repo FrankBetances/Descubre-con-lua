@@ -216,6 +216,12 @@ def comprobar() -> int:
     # salieron de las listas no se pierden: están en el archivo de rescate.
     archivo = json.loads((RAIZ / "tools/curriculo/archivo_palabras_fuera_de_edad.json").read_text(encoding="utf-8"))
     rescatadas = {p["en"].strip().lower() for v in archivo.values() for p in v}
+    # O-20261220-3: las 3417 vuelven a las listas; las 29 que se escriben igual
+    # que otra en inglés (salvo signos) entran una vez, con esa otra.
+    _reg = RAIZ / "tools/curriculo/palabras_devueltas_20261220.json"
+    if _reg.exists():
+        _r = json.loads(_reg.read_text(encoding="utf-8"))
+        rescatadas |= {p["en"].strip().lower() for p in _r["entradas"] if p["id"] in _r["fusionadas"]}
     perdidas = base - en_set - rescatadas
     if perdidas:
         errores.append(f"Se han perdido {len(perdidas)} palabras del banco: {sorted(perdidas)[:10]}")

@@ -26,7 +26,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 51.41,
+          "importancia": 50.18,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 41.8,
+          "importancia": 45.85,
           "curriculum_order": 2,
           "lamina": "pal_cur_bag"
         },
@@ -62,7 +62,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 17.72,
+          "importancia": 13.01,
           "nivel": "prioritaria",
           "curriculum_order": 3
         },
@@ -80,9 +80,242 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 31.87,
+          "importancia": 30.29,
           "nivel": "prioritaria",
           "curriculum_order": 4
+        },
+        {
+          "id": "2_3.setembro.s1.bring",
+          "en": "Bring",
+          "gl": "Traer",
+          "es": "Traer",
+          "tprAction": {
+            "gl": "Traer un xoguete á alfombra",
+            "es": "Traer un juguete a la alfombra"
+          },
+          "category": "verb",
+          "lamina": "pal_bring",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 38.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 5
+        },
+        {
+          "id": "2_3.setembro.s1.grown-up",
+          "en": "Grown-up",
+          "gl": "Maior",
+          "es": "Mayor",
+          "tprAction": {
+            "gl": "Estirarse moi alto",
+            "es": "Estirarse muy alto"
+          },
+          "category": "adjective",
+          "lamina": "pal_grown_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.72,
+          "nivel": "prioritaria",
+          "curriculum_order": 6
+        },
+        {
+          "id": "2_3.setembro.s1.hang-up",
+          "en": "Hang up",
+          "gl": "Colgar",
+          "es": "Colgar",
+          "tprAction": {
+            "gl": "Colgar o abrigo na percha",
+            "es": "Colgar el abrigo en la percha"
+          },
+          "category": "verb",
+          "lamina": "pal_hang_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 44.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 7
+        },
+        {
+          "id": "2_3.setembro.s1.put-away",
+          "en": "Put away",
+          "gl": "Gardar",
+          "es": "Guardar",
+          "tprAction": {
+            "gl": "Gardar un bloque no seu sitio",
+            "es": "Guardar un bloque en su sitio"
+          },
+          "category": "verb",
+          "lamina": "pal_put_away",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 8
+        },
+        {
+          "id": "2_3.setembro.s1.say-hello",
+          "en": "Say hello",
+          "gl": "Dicir ola",
+          "es": "Decir hola",
+          "tprAction": {
+            "gl": "Acenar a un compañeiro",
+            "es": "Saludar a un compañero"
+          },
+          "category": "verb",
+          "lamina": "pal_say_hello",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 38.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 9
+        },
+        {
+          "id": "2_3.setembro.s1.toy-box",
+          "en": "Toy box",
+          "gl": "Caixa dos xoguetes",
+          "es": "Caja de los juguetes",
+          "tprAction": {
+            "gl": "Meter un xoguete na caixa",
+            "es": "Meter un juguete en la caja"
+          },
+          "category": "noun",
+          "lamina": "pal_toy_box",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 43.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 10
+        },
+        {
+          "id": "2_3.setembro.s1.water-cup",
+          "en": "Water cup",
+          "gl": "Vaso de auga",
+          "es": "Vaso de agua",
+          "tprAction": {
+            "gl": "Beber do propio vaso",
+            "es": "Beber del propio vaso"
+          },
+          "category": "noun",
+          "lamina": "pal_water_cup",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 54.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 11
+        },
+        {
+          "id": "2_3.setembro.s1.welcome-back",
+          "en": "Welcome back",
+          "gl": "De volta",
+          "es": "De vuelta",
+          "tprAction": {
+            "gl": "Abrir os brazos contentos",
+            "es": "Abrir los brazos contentos"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "body_care",
+          "importancia": 51.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 12
+        },
+        {
+          "id": "2_3.setembro.s1.lunchbox",
+          "en": "Lunchbox",
+          "gl": "Fiambreira",
+          "es": "Fiambrera",
+          "tprAction": {
+            "gl": "Abrir e pechar a fiambreira",
+            "es": "Abrir y cerrar la fiambrera"
+          },
+          "category": "noun",
+          "lamina": "pal_lunchbox",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 13
+        },
+        {
+          "id": "2_3.setembro.s1.name-tag",
+          "en": "Name tag",
+          "gl": "Etiqueta do nome",
+          "es": "Etiqueta del nombre",
+          "tprAction": {
+            "gl": "Sinalar a etiqueta co nome",
+            "es": "Señalar la etiqueta con el nombre"
+          },
+          "category": "noun",
+          "lamina": "pal_name_tag",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.73,
+          "nivel": "frecuente",
+          "curriculum_order": 14
+        },
+        {
+          "id": "2_3.setembro.s1.nearby",
+          "en": "Nearby",
+          "gl": "Preto",
+          "es": "Cerca",
+          "tprAction": {
+            "gl": "Sentarse preto dun amigo",
+            "es": "Sentarse cerca de un amigo"
+          },
+          "category": "adjective",
+          "lamina": "pal_nearby",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 13.01,
+          "nivel": "frecuente",
+          "curriculum_order": 15
+        },
+        {
+          "id": "2_3.setembro.s1.neat",
+          "en": "Neat",
+          "gl": "Ordenado",
+          "es": "Ordenado",
+          "tprAction": {
+            "gl": "Aliñar os zapatos xuntos",
+            "es": "Alinear los zapatos juntos"
+          },
+          "category": "adjective",
+          "lamina": "pal_neat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 21.2,
+          "nivel": "frecuente",
+          "curriculum_order": 16
+        },
+        {
+          "id": "2_3.setembro.s1.peg",
+          "en": "Peg",
+          "gl": "Percha co nome",
+          "es": "Percha con el nombre",
+          "tprAction": {
+            "gl": "Colgar a mochila na súa percha",
+            "es": "Colgar la mochila en su percha"
+          },
+          "category": "noun",
+          "lamina": "pal_peg",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 17.34,
+          "nivel": "frecuente",
+          "curriculum_order": 17
         }
       ]
     },
@@ -107,8 +340,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 37.75,
-          "curriculum_order": 5,
+          "importancia": 43.57,
+          "curriculum_order": 18,
           "lamina": "pal_fun"
         },
         {
@@ -124,9 +357,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 63.2,
+          "importancia": 62.45,
           "nivel": "prioritaria",
-          "curriculum_order": 6,
+          "curriculum_order": 19,
           "lamina": "pal_cur_play"
         },
         {
@@ -143,9 +376,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 54.69,
+          "importancia": 54.5,
           "nivel": "prioritaria",
-          "curriculum_order": 7
+          "curriculum_order": 20
         },
         {
           "id": "3_4.setembro.s4.doll",
@@ -163,7 +396,219 @@
           "semantic_field": "everyday_world",
           "importancia": 43.01,
           "nivel": "prioritaria",
-          "curriculum_order": 8
+          "curriculum_order": 21
+        },
+        {
+          "id": "3_4.setembro.s4.blocks",
+          "en": "Blocks",
+          "gl": "Bloques",
+          "es": "Bloques",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñer unha man enriba da outra como bloques",
+            "es": "Poner una mano encima de la otra como bloques"
+          },
+          "lamina": "pal_blocks",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 37.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 22
+        },
+        {
+          "id": "2_3.setembro.s2.building-blocks",
+          "en": "Building blocks",
+          "gl": "Bloques de construír",
+          "es": "Bloques de construcción",
+          "tprAction": {
+            "gl": "Poñer un bloque sobre outro",
+            "es": "Poner un bloque sobre otro"
+          },
+          "category": "noun",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 32.65,
+          "nivel": "prioritaria",
+          "curriculum_order": 23
+        },
+        {
+          "id": "2_3.setembro.s2.play-dough",
+          "en": "Play dough",
+          "gl": "Plastilina",
+          "es": "Plastilina",
+          "tprAction": {
+            "gl": "Facer unha bóla de plastilina",
+            "es": "Hacer una bola de plastilina"
+          },
+          "category": "noun",
+          "lamina": "pal_play_dough",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 44.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 24
+        },
+        {
+          "id": "2_3.setembro.s2.stack-up",
+          "en": "Stack up",
+          "gl": "Amorear",
+          "es": "Amontonar",
+          "tprAction": {
+            "gl": "Amorear bloques ben alto",
+            "es": "Amontonar bloques bien alto"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 25
+        },
+        {
+          "id": "2_3.setembro.s2.take-turns",
+          "en": "Take turns",
+          "gl": "Facer quendas",
+          "es": "Turnarse",
+          "tprAction": {
+            "gl": "Pasar o xoguete ao seguinte",
+            "es": "Pasar el juguete al siguiente"
+          },
+          "category": "verb",
+          "lamina": "pal_take_turns",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 48.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 26
+        },
+        {
+          "id": "2_3.setembro.s2.toy-car",
+          "en": "Toy car",
+          "gl": "Coche de xoguete",
+          "es": "Cochecito",
+          "tprAction": {
+            "gl": "Rodar o coche pola mesa",
+            "es": "Rodar el cochecito por la mesa"
+          },
+          "category": "noun",
+          "lamina": "pal_toy_car",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 43.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 27
+        },
+        {
+          "id": "2_3.setembro.s2.train-set",
+          "en": "Train set",
+          "gl": "Tren de xoguete",
+          "es": "Tren de juguete",
+          "tprAction": {
+            "gl": "Empurrar o tren pola vía",
+            "es": "Empujar el tren por la vía"
+          },
+          "category": "noun",
+          "lamina": "pal_train_set",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 35.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 28
+        },
+        {
+          "id": "2_3.setembro.s2.wobbly-tower",
+          "en": "Wobbly tower",
+          "gl": "Torre que bambea",
+          "es": "Torre que se tambalea",
+          "tprAction": {
+            "gl": "Mover a torre con coidado",
+            "es": "Mover la torre con cuidado"
+          },
+          "category": "adjective",
+          "lamina": "pal_wobbly_tower",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 33.09,
+          "nivel": "prioritaria",
+          "curriculum_order": 29
+        },
+        {
+          "id": "2_3.setembro.s2.pour-tea",
+          "en": "Pour tea",
+          "gl": "Servir o té",
+          "es": "Servir el té",
+          "tprAction": {
+            "gl": "Inclinar a teteira de xoguete",
+            "es": "Inclinar la tetera de juguete"
+          },
+          "category": "verb",
+          "lamina": "pal_pour_tea",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 30
+        },
+        {
+          "id": "2_3.setembro.s2.considerate",
+          "en": "Considerate",
+          "gl": "Considerado",
+          "es": "Considerado",
+          "tprAction": {
+            "gl": "Esperar coas mans no colo",
+            "es": "Esperar con las manos en el regazo"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 31
+        },
+        {
+          "id": "2_3.setembro.s2.sharing",
+          "en": "Sharing",
+          "gl": "Que comparte",
+          "es": "Que comparte",
+          "tprAction": {
+            "gl": "Partir a plastilina en dous",
+            "es": "Partir la plastilina en dos"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 32
+        },
+        {
+          "id": "2_3.setembro.s2.tea-set",
+          "en": "Tea set",
+          "gl": "Xogo de té",
+          "es": "Juego de té",
+          "tprAction": {
+            "gl": "Servir té de xoguete",
+            "es": "Servir té de juguete"
+          },
+          "category": "noun",
+          "lamina": "pal_tea_set",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.47,
+          "nivel": "frecuente",
+          "curriculum_order": 33
         }
       ]
     },
@@ -189,7 +634,7 @@
           "semantic_field": "music_art",
           "nivel": "prioritaria",
           "importancia": 15.54,
-          "curriculum_order": 9,
+          "curriculum_order": 34,
           "lamina": "pal_cur_cupboard"
         },
         {
@@ -206,8 +651,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "music_art",
           "nivel": "prioritaria",
-          "importancia": 52.71,
-          "curriculum_order": 10,
+          "importancia": 54.06,
+          "curriculum_order": 35,
           "lamina": "pal_cur_put"
         },
         {
@@ -224,8 +669,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "nivel": "prioritaria",
-          "importancia": 50.05,
-          "curriculum_order": 11,
+          "importancia": 49.76,
+          "curriculum_order": 36,
           "lamina": "pal_cur_away"
         },
         {
@@ -242,9 +687,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 57.65,
+          "importancia": 58.93,
           "nivel": "prioritaria",
-          "curriculum_order": 12
+          "curriculum_order": 37
         },
         {
           "id": "3_4.setembro.s2.book",
@@ -262,8 +707,134 @@
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
           "importancia": 69.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 38
+        },
+        {
+          "id": "2_3.setembro.s3.box-lid",
+          "en": "Box lid",
+          "gl": "Tapa da caixa",
+          "es": "Tapa de la caja",
+          "tprAction": {
+            "gl": "Pechar a tapa da caixa",
+            "es": "Cerrar la tapa de la caja"
+          },
+          "category": "noun",
+          "lamina": "pal_box_lid",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 41.84,
+          "nivel": "prioritaria",
+          "curriculum_order": 39
+        },
+        {
+          "id": "2_3.setembro.s3.carry-carefully",
+          "en": "Carry carefully",
+          "gl": "Levar con coidado",
+          "es": "Llevar con cuidado",
+          "tprAction": {
+            "gl": "Levar a bandexa amodo",
+            "es": "Llevar la bandeja despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_carry_carefully",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 36.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 40
+        },
+        {
+          "id": "2_3.setembro.s3.crayon-pot",
+          "en": "Crayon pot",
+          "gl": "Bote de ceras",
+          "es": "Bote de ceras",
+          "tprAction": {
+            "gl": "Meter as ceras no bote",
+            "es": "Meter las ceras en el bote"
+          },
+          "category": "noun",
+          "lamina": "pal_crayon_pot",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 32.49,
+          "nivel": "prioritaria",
+          "curriculum_order": 41
+        },
+        {
+          "id": "2_3.setembro.s3.in-order",
+          "en": "In order",
+          "gl": "En orde",
+          "es": "En orden",
+          "tprAction": {
+            "gl": "Pousar tres cousas en fila",
+            "es": "Poner tres cosas en fila"
+          },
+          "category": "adjective",
+          "lamina": "pal_in_order",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "spatial_logic",
+          "importancia": 57.05,
+          "nivel": "prioritaria",
+          "curriculum_order": 42
+        },
+        {
+          "id": "2_3.setembro.s3.place",
+          "en": "Place",
+          "gl": "Sitio",
+          "es": "Sitio",
+          "tprAction": {
+            "gl": "Sinalar o sitio de cada cousa",
+            "es": "Señalar el sitio de cada cosa"
+          },
+          "category": "noun",
+          "lamina": "pal_place",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 42.29,
+          "nivel": "prioritaria",
+          "curriculum_order": 43
+        },
+        {
+          "id": "2_3.setembro.s3.drawer",
+          "en": "Drawer",
+          "gl": "Caixón",
+          "es": "Cajón",
+          "tprAction": {
+            "gl": "Abrir e pechar o caixón",
+            "es": "Abrir y cerrar el cajón"
+          },
+          "category": "noun",
+          "lamina": "pal_drawer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.27,
           "nivel": "frecuente",
-          "curriculum_order": 13
+          "curriculum_order": 44
+        },
+        {
+          "id": "2_3.setembro.s3.tray",
+          "en": "Tray",
+          "gl": "Bandexa",
+          "es": "Bandeja",
+          "tprAction": {
+            "gl": "Levar a bandexa coas dúas mans",
+            "es": "Llevar la bandeja con las dos manos"
+          },
+          "category": "noun",
+          "lamina": "pal_tray",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 27.79,
+          "nivel": "frecuente",
+          "curriculum_order": 45
         }
       ]
     },
@@ -288,9 +859,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 53.05,
+          "importancia": 52.78,
           "nivel": "prioritaria",
-          "curriculum_order": 14
+          "curriculum_order": 46
         },
         {
           "id": "2_3.setembro.s4.boy",
@@ -306,8 +877,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 30.86,
-          "curriculum_order": 15,
+          "importancia": 35.79,
+          "curriculum_order": 47,
           "lamina": "pal_boy"
         },
         {
@@ -324,8 +895,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 35.27,
-          "curriculum_order": 16,
+          "importancia": 32.33,
+          "curriculum_order": 48,
           "lamina": "pal_cur_girl"
         },
         {
@@ -342,9 +913,134 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 27.3,
-          "curriculum_order": 17,
+          "importancia": 21.32,
+          "curriculum_order": 49,
           "lamina": "pal_cur_hi"
+        },
+        {
+          "id": "2_3.setembro.s4.circle-time",
+          "en": "Circle time",
+          "gl": "Asemblea",
+          "es": "Asamblea",
+          "tprAction": {
+            "gl": "Sentarse en círculo",
+            "es": "Sentarse en círculo"
+          },
+          "category": "noun",
+          "lamina": "pal_circle_time",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 44.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 50
+        },
+        {
+          "id": "2_3.setembro.s4.hand-wave",
+          "en": "Hand wave",
+          "gl": "Saúdo coa man",
+          "es": "Saludo con la mano",
+          "tprAction": {
+            "gl": "Acenar a todos",
+            "es": "Saludar a todos"
+          },
+          "category": "noun",
+          "lamina": "pal_hand_wave",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 49.31,
+          "nivel": "prioritaria",
+          "curriculum_order": 51
+        },
+        {
+          "id": "2_3.setembro.s4.hold-hands",
+          "en": "Hold hands",
+          "gl": "Darse a man",
+          "es": "Darse la mano",
+          "tprAction": {
+            "gl": "Collerse das mans en círculo",
+            "es": "Cogerse de las manos en círculo"
+          },
+          "category": "verb",
+          "lamina": "pal_hold_hands",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 41.49,
+          "nivel": "prioritaria",
+          "curriculum_order": 52
+        },
+        {
+          "id": "2_3.setembro.s4.photo-wall",
+          "en": "Photo wall",
+          "gl": "Mural de fotos",
+          "es": "Mural de fotos",
+          "tprAction": {
+            "gl": "Buscar a propia foto no mural",
+            "es": "Buscar la propia foto en el mural"
+          },
+          "category": "noun",
+          "lamina": "pal_photo_wall",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 36.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 53
+        },
+        {
+          "id": "2_3.setembro.s4.caring",
+          "en": "Caring",
+          "gl": "Atento",
+          "es": "Atento",
+          "tprAction": {
+            "gl": "Preguntar «estás ben?» coa man",
+            "es": "Preguntar «¿estás bien?» con la mano"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 54
+        },
+        {
+          "id": "2_3.setembro.s4.helper",
+          "en": "Helper",
+          "gl": "Axudante",
+          "es": "Ayudante",
+          "tprAction": {
+            "gl": "Poñer unha medalla de axudante",
+            "es": "Ponerse una medalla de ayudante"
+          },
+          "category": "noun",
+          "lamina": "pal_helper",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 55
+        },
+        {
+          "id": "2_3.setembro.s4.sticker-chart",
+          "en": "Sticker chart",
+          "gl": "Táboa de adhesivos",
+          "es": "Tabla de pegatinas",
+          "tprAction": {
+            "gl": "Pegar un adhesivo na táboa",
+            "es": "Pegar una pegatina en la tabla"
+          },
+          "category": "noun",
+          "lamina": "pal_sticker_chart",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.91,
+          "nivel": "frecuente",
+          "curriculum_order": 56
         }
       ]
     }

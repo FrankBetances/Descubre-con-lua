@@ -185,7 +185,7 @@ void main() {
         expect(todas.last.mesCalendario, 6);
       }
       expect(suma, programa.totalPalabras);
-      expect(suma, 828); // O-20261220-2: só as palabras da súa idade
+      expect(suma, 4216); // O-20261220-3: entran todas, cada unha na súa idade
     });
 
     test('introducidasAta: só as que xa saíron, nunca as do futuro', () {

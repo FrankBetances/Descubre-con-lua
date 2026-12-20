@@ -1078,3 +1078,18 @@ Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford po
   Evidencia: tools/gen_leccions.py --check.
 - [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md
   Evidencia: tools/git-hooks/pre-push.
+
+## O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad
+
+Estado: abierta
+> (20/12/2026) «Un momento cómo puede ser que esté metiendo solo 825 palabras para seis años completos eso no me encaja por ningún lado» · «Me estás engañando, estás apostando por un atajo, y los atajos están prohibidos» · «Pues se quedan esas 3417 palabras y entran todas esas no se pueden quedar fuera, siempre mediante con acciones significativas, de forma escalonada y adaptadas a su edad, con sus respectivos gráficos y escenas»
+Fuente: tools/curriculo/archivo_palabras_fuera_de_edad.json (las 3417 apartadas el 20/12), el id de cada palabra (edad, mes y semana para los que se escribió), referencias/fuentes/ (Cambridge Starters, Movers y Flyers; Oxford 3000 A1 y A2).
+Supuesto explícito y reversible: cada palabra vuelve a la edad, el mes y la semana de su id. Si su id es de 2 a 3 o de 3 a 4 años y Cambridge Flyers u Oxford A2 la ponen en nivel A2, sube a 4 a 5 años. Las nacidas en 0 a 2 vuelven a 0 a 2. Si dos palabras se escriben igual en inglés, entra una vez, en la edad menor.
+- [ ] Ninguna de las 3417 queda fuera de las listas TPR: todas están en una semana de su edad
+  Evidencia: tools/curriculo/devolver_archivadas.py --check.
+- [ ] Cada palabra devuelta tiene su acción TPR (tprAction) y su lámina
+  Evidencia: tools/curriculo/devolver_archivadas.py --check y tools/check_laminas_leccion.py.
+- [ ] Entran escalonadas: dentro de cada semana, primero las prioritarias por importancia; la familia elige cuáles se repiten
+  Evidencia: tools/curriculo/niveles_por_importancia.py --check y tools/reordenar_tpr_inplace.py --check.
+- [ ] Cada semana sigue con su escena, y las palabras de la semana salen en su lección y en su cuento
+  Evidencia: tools/gen_escenas.py --check, tools/gen_leccions.py --check y tools/check_contos_palabras.py.

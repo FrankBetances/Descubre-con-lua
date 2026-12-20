@@ -194,6 +194,12 @@ def comprobar() -> list:
     # archivo de rescate: no se pierden, pero ya no cuentan como huecos.
     archivo = json.loads((RAIZ / "tools/curriculo/archivo_palabras_fuera_de_edad.json").read_text(encoding="utf-8"))
     rescatadas = {p["en"].strip().lower() for v in archivo.values() for p in v}
+    # O-20261220-3: las 3417 vuelven a las listas; las 29 que se escriben igual
+    # que otra en inglés (salvo signos) entran una vez, con esa otra.
+    _reg = RAIZ / "tools/curriculo/palabras_devueltas_20261220.json"
+    if _reg.exists():
+        _r = json.loads(_reg.read_text(encoding="utf-8"))
+        rescatadas |= {p["en"].strip().lower() for p in _r["entradas"] if p["id"] in _r["fusionadas"]}
     perdidas = base - en_distintas - rescatadas
     if perdidas:
         fallos.append(f"Trayecto: se han perdido {len(perdidas)} palabras: {sorted(perdidas)[:10]}.")
@@ -248,8 +254,8 @@ def main(argv: list) -> int:
         if fallos:
             return 1
         print("El inglés cumple el modelo: cada semana con sus palabras de su edad "
-              "(O-20261220-2), ninguna de las 3945 perdida (las de otra edad, en "
-              "tools/curriculo/archivo_palabras_fuera_de_edad.json).")
+              "(O-20261220-2), ninguna de las 3945 perdida: las 3417 devueltas a su edad "
+              "(O-20261220-3, tools/curriculo/palabras_devueltas_20261220.json).")
         return 0
     if len(argv) == 2:
         return semana(CURSOS[0], int(argv[0]), int(argv[1]))

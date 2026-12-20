@@ -26,9 +26,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 16.94,
+          "importancia": 15.54,
           "nivel": "prioritaria",
-          "curriculum_order": 132
+          "curriculum_order": 765
         },
         {
           "id": "5_6.maio.s1.worried",
@@ -44,8 +44,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 21.06,
-          "curriculum_order": 133,
+          "importancia": 20.38,
+          "curriculum_order": 766,
           "lamina": "pal_cur_worried"
         },
         {
@@ -61,9 +61,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 16.05,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 134,
+          "curriculum_order": 767,
           "lamina": "pal_cur_excited"
         },
         {
@@ -80,9 +80,428 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 28.55,
-          "curriculum_order": 135,
+          "importancia": 27.71,
+          "curriculum_order": 768,
           "lamina": "pal_cur_nervous"
+        },
+        {
+          "id": "3_4.setembro.s3.shy",
+          "en": "Shy",
+          "gl": "Tímido, tímida",
+          "es": "Tímido, tímida",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Tapar a cara coas mans e asomar un ollo",
+            "es": "Taparse la cara con las manos y asomar un ojo"
+          },
+          "lamina": "pal_shy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.46,
+          "nivel": "prioritaria",
+          "curriculum_order": 769
+        },
+        {
+          "id": "4_5.setembro.s4.feelings-chart",
+          "en": "Feelings chart",
+          "gl": "Panel das emocións",
+          "es": "Panel de las emociones",
+          "tprAction": {
+            "gl": "Sinalar unha cara no panel",
+            "es": "Señalar una cara en el panel"
+          },
+          "category": "noun",
+          "lamina": "pal_feelings_chart",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 11.51,
+          "nivel": "prioritaria",
+          "curriculum_order": 770
+        },
+        {
+          "id": "4_5.setembro.s4.grumpy",
+          "en": "Grumpy",
+          "gl": "Rosmón",
+          "es": "Gruñón",
+          "tprAction": {
+            "gl": "Cruzar os brazos e logo rir",
+            "es": "Cruzar los brazos y luego reír"
+          },
+          "category": "adjective",
+          "lamina": "pal_grumpy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 0.0,
+          "nivel": "prioritaria",
+          "curriculum_order": 771
+        },
+        {
+          "id": "5_6.maio.s1.calm-jar",
+          "en": "Calm jar",
+          "gl": "Bote da calma",
+          "es": "Bote de la calma",
+          "tprAction": {
+            "gl": "Axitar e mirar como baixa",
+            "es": "Agitar y mirar cómo baja"
+          },
+          "category": "noun",
+          "lamina": "pal_calm_jar",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 33.91,
+          "nivel": "prioritaria",
+          "curriculum_order": 772
+        },
+        {
+          "id": "5_6.maio.s1.mood",
+          "en": "Mood",
+          "gl": "Estado de ánimo",
+          "es": "Estado de ánimo",
+          "tprAction": {
+            "gl": "Mover a man arriba e abaixo",
+            "es": "Mover la mano arriba y abajo"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 27.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 773
+        },
+        {
+          "id": "5_6.maio.s1.name-a-feeling",
+          "en": "Name a feeling",
+          "gl": "Nomear un sentimento",
+          "es": "Nombrar un sentimiento",
+          "tprAction": {
+            "gl": "Sinalar unha cara",
+            "es": "Señalar una cara"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 774
+        },
+        {
+          "id": "5_6.maio.s1.worry-doll",
+          "en": "Worry doll",
+          "gl": "Boneca quitapesares",
+          "es": "Muñeca quitapenas",
+          "tprAction": {
+            "gl": "Susurrar a unha boneca",
+            "es": "Susurrar a una muñeca"
+          },
+          "category": "noun",
+          "lamina": "pal_worry_doll",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 34.69,
+          "nivel": "prioritaria",
+          "curriculum_order": 775
+        },
+        {
+          "id": "5_6.maio.s1.show-you-care",
+          "en": "Show you care",
+          "gl": "Amosar que che importa",
+          "es": "Mostrar que te importa",
+          "tprAction": {
+            "gl": "Abrazar suave",
+            "es": "Abrazar suave"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 776
+        },
+        {
+          "id": "3_4.setembro.s3.calm",
+          "en": "Calm",
+          "gl": "Tranquilo, tranquila",
+          "es": "Tranquilo, tranquila",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Respirar fondo e deixar caer os ombros",
+            "es": "Respirar hondo y dejar caer los hombros"
+          },
+          "lamina": "pal_calm",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 55.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 777
+        },
+        {
+          "id": "5_6.maio.s1.watch-the-glitter-settle",
+          "en": "Watch the glitter settle",
+          "gl": "Ver baixar a purpurina",
+          "es": "Ver bajar la purpurina",
+          "tprAction": {
+            "gl": "Axitar e agardar",
+            "es": "Agitar y esperar"
+          },
+          "category": "verb",
+          "lamina": "pal_watch_the_glitter_settle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.82,
+          "nivel": "frecuente",
+          "curriculum_order": 778
+        },
+        {
+          "id": "5_6.maio.s1.breathe-calmly",
+          "en": "Breathe calmly",
+          "gl": "Respirar tranquilo",
+          "es": "Respirar tranquilo",
+          "tprAction": {
+            "gl": "Inspirar e expirar amodo",
+            "es": "Inspirar y espirar despacio"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.65,
+          "nivel": "frecuente",
+          "curriculum_order": 779
+        },
+        {
+          "id": "5_6.maio.s1.breathing-buddy",
+          "en": "Breathing buddy",
+          "gl": "Compañeiro de respiración",
+          "es": "Compañero de respiración",
+          "tprAction": {
+            "gl": "Poñer un peluche na barriga",
+            "es": "Poner un peluche en la barriga"
+          },
+          "category": "noun",
+          "lamina": "pal_breathing_buddy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 780
+        },
+        {
+          "id": "5_6.maio.s1.calmer",
+          "en": "Calmer",
+          "gl": "Máis tranquilo",
+          "es": "Más tranquilo",
+          "tprAction": {
+            "gl": "Baixar os ombros",
+            "es": "Bajar los hombros"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 781
+        },
+        {
+          "id": "5_6.maio.s1.content-feeling",
+          "en": "Satisfied",
+          "gl": "Satisfeito",
+          "es": "Satisfecho",
+          "tprAction": {
+            "gl": "Sorrir tranquilo",
+            "es": "Sonreír tranquilo"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 782
+        },
+        {
+          "id": "5_6.maio.s1.emotion",
+          "en": "Emotion",
+          "gl": "Emoción",
+          "es": "Emoción",
+          "tprAction": {
+            "gl": "Pousar a man no peito",
+            "es": "Poner la mano en el pecho"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 26.1,
+          "nivel": "frecuente",
+          "curriculum_order": 783
+        },
+        {
+          "id": "5_6.maio.s1.face-card",
+          "en": "Emotion card",
+          "gl": "Tarxeta de emocións",
+          "es": "Tarjeta de emociones",
+          "tprAction": {
+            "gl": "Amosar unha cara",
+            "es": "Enseñar una cara"
+          },
+          "category": "noun",
+          "lamina": "pal_emotion_card",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.22,
+          "nivel": "frecuente",
+          "curriculum_order": 784
+        },
+        {
+          "id": "5_6.maio.s1.hopeful",
+          "en": "Hopeful",
+          "gl": "Esperanzado",
+          "es": "Esperanzado",
+          "tprAction": {
+            "gl": "Mirar cara arriba sorrindo",
+            "es": "Mirar hacia arriba sonriendo"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 785
+        },
+        {
+          "id": "5_6.maio.s1.how-are-you-feeling-today",
+          "en": "How are you feeling today?",
+          "gl": "Como te sentes hoxe?",
+          "es": "¿Cómo te sientes hoy?",
+          "tprAction": {
+            "gl": "Sinalar o termómetro",
+            "es": "Señalar el termómetro"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.09,
+          "nivel": "frecuente",
+          "curriculum_order": 786
+        },
+        {
+          "id": "5_6.maio.s1.i-feel-better-after-a-hug",
+          "en": "I feel better after a hug",
+          "gl": "Síntome mellor despois dunha aperta",
+          "es": "Me siento mejor después de un abrazo",
+          "tprAction": {
+            "gl": "Abrazarse",
+            "es": "Abrazarse"
+          },
+          "category": "complex",
+          "lamina": "pal_i_feel_better_after_a_hug",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 787
+        },
+        {
+          "id": "5_6.maio.s1.let-s-breathe-together",
+          "en": "Let's breathe together",
+          "gl": "Respiremos xuntos",
+          "es": "Respiremos juntos",
+          "tprAction": {
+            "gl": "Inspirar xuntos",
+            "es": "Inspirar juntos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.3,
+          "nivel": "frecuente",
+          "curriculum_order": 788
+        },
+        {
+          "id": "5_6.maio.s1.mood-meter",
+          "en": "Mood meter",
+          "gl": "Termómetro das emocións",
+          "es": "Termómetro de las emociones",
+          "tprAction": {
+            "gl": "Subir e baixar o brazo",
+            "es": "Subir y bajar el brazo"
+          },
+          "category": "noun",
+          "lamina": "pal_mood_meter",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.73,
+          "nivel": "frecuente",
+          "curriculum_order": 789
+        },
+        {
+          "id": "5_6.maio.s1.overwhelmed",
+          "en": "Overwhelmed",
+          "gl": "Desbordado",
+          "es": "Abrumado",
+          "tprAction": {
+            "gl": "Pousar as mans na cabeza e respirar",
+            "es": "Poner las manos en la cabeza y respirar"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 790
+        },
+        {
+          "id": "5_6.maio.s1.talk-it-through",
+          "en": "Talk it through",
+          "gl": "Falalo",
+          "es": "Hablarlo",
+          "tprAction": {
+            "gl": "Falar cun amigo",
+            "es": "Hablar con un amigo"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.32,
+          "nivel": "frecuente",
+          "curriculum_order": 791
+        },
+        {
+          "id": "5_6.maio.s1.when-i-feel-angry-i-breathe-slowly",
+          "en": "When I feel angry, I breathe slowly",
+          "gl": "Cando me enfado, respiro amodo",
+          "es": "Cuando me enfado, respiro despacio",
+          "tprAction": {
+            "gl": "Apertar os puños e respirar",
+            "es": "Apretar los puños y respirar"
+          },
+          "category": "complex",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.85,
+          "nivel": "frecuente",
+          "curriculum_order": 792
         }
       ]
     },
@@ -106,9 +525,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 37.6,
+          "importancia": 32.19,
           "nivel": "prioritaria",
-          "curriculum_order": 136,
+          "curriculum_order": 793,
           "lamina": "pal_cur_opinion"
         },
         {
@@ -125,8 +544,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
-          "importancia": 49.56,
-          "curriculum_order": 137,
+          "importancia": 52.63,
+          "curriculum_order": 794,
           "lamina": "pal_cur_because"
         },
         {
@@ -144,7 +563,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 25.4,
-          "curriculum_order": 138,
+          "curriculum_order": 795,
           "lamina": "pal_cur_disagree"
         },
         {
@@ -161,9 +580,351 @@
           "curriculum_block": "core_noun",
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
-          "importancia": 45.12,
-          "curriculum_order": 139,
+          "importancia": 49.45,
+          "curriculum_order": 796,
           "lamina": "pal_cur_sorry"
+        },
+        {
+          "id": "5_6.maio.s2.both-sides",
+          "en": "Both sides",
+          "gl": "As dúas partes",
+          "es": "Las dos partes",
+          "tprAction": {
+            "gl": "Sinalar a un e a outro",
+            "es": "Señalar a uno y a otro"
+          },
+          "category": "noun",
+          "lamina": "pal_both_sides",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 33.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 797
+        },
+        {
+          "id": "5_6.maio.s2.calm-and-clear",
+          "en": "Calm and clear",
+          "gl": "Tranquilo e claro",
+          "es": "Tranquilo y claro",
+          "tprAction": {
+            "gl": "Falar amodo",
+            "es": "Hablar despacio"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 29.98,
+          "nivel": "prioritaria",
+          "curriculum_order": 798
+        },
+        {
+          "id": "5_6.maio.s2.calm-voice",
+          "en": "Calm voice",
+          "gl": "Voz tranquila",
+          "es": "Voz tranquila",
+          "tprAction": {
+            "gl": "Falar amodo",
+            "es": "Hablar despacio"
+          },
+          "category": "noun",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 44.58,
+          "nivel": "prioritaria",
+          "curriculum_order": 799
+        },
+        {
+          "id": "5_6.maio.s2.different-opinions",
+          "en": "Different opinions",
+          "gl": "Opinións distintas",
+          "es": "Opiniones distintas",
+          "tprAction": {
+            "gl": "Sinalar dous lados",
+            "es": "Señalar dos lados"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 50.9,
+          "nivel": "prioritaria",
+          "curriculum_order": 800
+        },
+        {
+          "id": "5_6.maio.s2.fair-solution",
+          "en": "Fair solution",
+          "gl": "Solución xusta",
+          "es": "Solución justa",
+          "tprAction": {
+            "gl": "Poñer as mans iguais",
+            "es": "Poner las manos iguales"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 28.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 801
+        },
+        {
+          "id": "5_6.maio.s2.i-see-it-differently",
+          "en": "I see it differently",
+          "gl": "Eu véxoo doutro xeito",
+          "es": "Yo lo veo de otra manera",
+          "tprAction": {
+            "gl": "Xirar a man",
+            "es": "Girar la mano"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 802
+        },
+        {
+          "id": "5_6.maio.s2.make-up",
+          "en": "Make up",
+          "gl": "Facer as paces",
+          "es": "Hacer las paces",
+          "tprAction": {
+            "gl": "Darse a man",
+            "es": "Darse la mano"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 53.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 803
+        },
+        {
+          "id": "5_6.maio.s2.open-hands-to-agree",
+          "en": "Open hands to agree",
+          "gl": "Abrir as mans para acordar",
+          "es": "Abrir las manos para acordar",
+          "tprAction": {
+            "gl": "Abrir as mans",
+            "es": "Abrir las manos"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 32.23,
+          "nivel": "prioritaria",
+          "curriculum_order": 804
+        },
+        {
+          "id": "5_6.maio.s2.open-minded",
+          "en": "Open-minded",
+          "gl": "De mente aberta",
+          "es": "De mente abierta",
+          "tprAction": {
+            "gl": "Abrir as mans dende a cabeza",
+            "es": "Abrir las manos desde la cabeza"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 43.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 805
+        },
+        {
+          "id": "5_6.maio.s2.peace-table",
+          "en": "Peace table",
+          "gl": "Mesa da paz",
+          "es": "Mesa de la paz",
+          "tprAction": {
+            "gl": "Sentarse fronte a fronte",
+            "es": "Sentarse frente a frente"
+          },
+          "category": "noun",
+          "lamina": "pal_peace_table",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 40.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 806
+        },
+        {
+          "id": "5_6.maio.s2.point-of-view",
+          "en": "Point of view",
+          "gl": "Punto de vista",
+          "es": "Punto de vista",
+          "tprAction": {
+            "gl": "Mirar dende outro lado",
+            "es": "Mirar desde otro lado"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 30.2,
+          "nivel": "prioritaria",
+          "curriculum_order": 807
+        },
+        {
+          "id": "5_6.maio.s2.see-both-sides",
+          "en": "See both sides",
+          "gl": "Ver as dúas partes",
+          "es": "Ver las dos partes",
+          "tprAction": {
+            "gl": "Mirar a un lado e ao outro",
+            "es": "Mirar a un lado y al otro"
+          },
+          "category": "verb",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.22,
+          "nivel": "prioritaria",
+          "curriculum_order": 808
+        },
+        {
+          "id": "5_6.maio.s2.take-turns-talking",
+          "en": "Take turns talking",
+          "gl": "Falar por quendas",
+          "es": "Hablar por turnos",
+          "tprAction": {
+            "gl": "Pasar o pau da palabra",
+            "es": "Pasar el palo de la palabra"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.84,
+          "nivel": "prioritaria",
+          "curriculum_order": 809
+        },
+        {
+          "id": "5_6.maio.s2.disagree-kindly",
+          "en": "Disagree kindly",
+          "gl": "Discrepar con amabilidade",
+          "es": "Discrepar con amabilidad",
+          "tprAction": {
+            "gl": "Negar sorrindo",
+            "es": "Negar sonriendo"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.08,
+          "nivel": "frecuente",
+          "curriculum_order": 810
+        },
+        {
+          "id": "5_6.maio.s2.disagreement",
+          "en": "Disagreement",
+          "gl": "Desacordo",
+          "es": "Desacuerdo",
+          "tprAction": {
+            "gl": "Negar coa cabeza",
+            "es": "Negar con la cabeza"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 811
+        },
+        {
+          "id": "5_6.maio.s2.feelings-words",
+          "en": "Feelings words",
+          "gl": "Palabras dos sentimentos",
+          "es": "Palabras de los sentimientos",
+          "tprAction": {
+            "gl": "Pousar a man no peito",
+            "es": "Poner la mano en el pecho"
+          },
+          "category": "noun",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 812
+        },
+        {
+          "id": "5_6.maio.s2.let-s-find-a-fair-solution",
+          "en": "Let's find a fair solution",
+          "gl": "Busquemos unha solución xusta",
+          "es": "Busquemos una solución justa",
+          "tprAction": {
+            "gl": "Xuntar as mans",
+            "es": "Juntar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 813
+        },
+        {
+          "id": "5_6.maio.s2.understanding",
+          "en": "Understanding",
+          "gl": "Comprensivo",
+          "es": "Comprensivo",
+          "tprAction": {
+            "gl": "Asentir amodo",
+            "es": "Asentir despacio"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 814
+        },
+        {
+          "id": "5_6.maio.s2.we-can-both-be-right",
+          "en": "We can both be right",
+          "gl": "Podemos ter razón os dous",
+          "es": "Podemos tener razón los dos",
+          "tprAction": {
+            "gl": "Darse a man",
+            "es": "Darse la mano"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 24.86,
+          "nivel": "frecuente",
+          "curriculum_order": 815
+        },
+        {
+          "id": "5_6.maio.s2.you-think-this-but-i-think-that",
+          "en": "You think this, but I think that",
+          "gl": "Ti pensas isto, pero eu penso aquilo",
+          "es": "Tú piensas esto, pero yo pienso aquello",
+          "tprAction": {
+            "gl": "Sinalar a un e a si",
+            "es": "Señalar a uno y a sí"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 816
         }
       ]
     },
@@ -188,9 +949,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 21.48,
+          "importancia": 22.06,
           "nivel": "prioritaria",
-          "curriculum_order": 140
+          "curriculum_order": 817
         },
         {
           "id": "5_6.maio.s3.understand",
@@ -206,8 +967,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 43.25,
-          "curriculum_order": 141,
+          "importancia": 41.8,
+          "curriculum_order": 818,
           "lamina": "pal_understand"
         },
         {
@@ -223,9 +984,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 17.34,
+          "importancia": 16.05,
           "nivel": "prioritaria",
-          "curriculum_order": 142,
+          "curriculum_order": 819,
           "lamina": "pal_cur_feeling"
         },
         {
@@ -242,9 +1003,351 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 43.77,
-          "curriculum_order": 143,
+          "importancia": 42.12,
+          "curriculum_order": 820,
           "lamina": "pal_cur_other"
+        },
+        {
+          "id": "5_6.maio.s3.give-a-compliment",
+          "en": "Give a compliment",
+          "gl": "Dicir un eloxio",
+          "es": "Decir un cumplido",
+          "tprAction": {
+            "gl": "Falar mirando aos ollos",
+            "es": "Hablar mirando a los ojos"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 821
+        },
+        {
+          "id": "5_6.maio.s3.good-deed",
+          "en": "Good deed",
+          "gl": "Boa acción",
+          "es": "Buena acción",
+          "tprAction": {
+            "gl": "Levantar o polgar",
+            "es": "Levantar el pulgar"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 35.84,
+          "nivel": "prioritaria",
+          "curriculum_order": 822
+        },
+        {
+          "id": "5_6.maio.s3.helping-hand",
+          "en": "Helping hand",
+          "gl": "Man amiga",
+          "es": "Mano amiga",
+          "tprAction": {
+            "gl": "Estender a man",
+            "es": "Extender la mano"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 42.82,
+          "nivel": "prioritaria",
+          "curriculum_order": 823
+        },
+        {
+          "id": "5_6.maio.s3.include-someone",
+          "en": "Include someone",
+          "gl": "Incluír a alguén",
+          "es": "Incluir a alguien",
+          "tprAction": {
+            "gl": "Abrir o círculo",
+            "es": "Abrir el círculo"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 30.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 824
+        },
+        {
+          "id": "5_6.maio.s3.notice-feelings",
+          "en": "Notice feelings",
+          "gl": "Fixarse nos sentimentos",
+          "es": "Fijarse en los sentimientos",
+          "tprAction": {
+            "gl": "Mirar a cara dun amigo",
+            "es": "Mirar la cara de un amigo"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.5,
+          "nivel": "prioritaria",
+          "curriculum_order": 825
+        },
+        {
+          "id": "5_6.maio.s3.put-yourself-in-their-shoes",
+          "en": "Put yourself in their shoes",
+          "gl": "Poñerse no seu lugar",
+          "es": "Ponerse en su lugar",
+          "tprAction": {
+            "gl": "Cambiar de sitio cun amigo",
+            "es": "Cambiar de sitio con un amigo"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 27.43,
+          "nivel": "prioritaria",
+          "curriculum_order": 826
+        },
+        {
+          "id": "5_6.maio.s3.shake-hands-kindly",
+          "en": "Shake hands kindly",
+          "gl": "Darse a man con agarimo",
+          "es": "Darse la mano con cariño",
+          "tprAction": {
+            "gl": "Darse a man sorrindo",
+            "es": "Darse la mano sonriendo"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 35.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 827
+        },
+        {
+          "id": "5_6.maio.s3.smile-of-thanks",
+          "en": "Smile of thanks",
+          "gl": "Sorriso de agradecemento",
+          "es": "Sonrisa de agradecimiento",
+          "tprAction": {
+            "gl": "Sorrir a alguén",
+            "es": "Sonreír a alguien"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 38.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 828
+        },
+        {
+          "id": "5_6.maio.s3.buddy-bench",
+          "en": "Buddy bench",
+          "gl": "Banco dos amigos",
+          "es": "Banco de los amigos",
+          "tprAction": {
+            "gl": "Sentarse e facer sitio",
+            "es": "Sentarse y hacer sitio"
+          },
+          "category": "noun",
+          "lamina": "pal_buddy_bench",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 25.43,
+          "nivel": "frecuente",
+          "curriculum_order": 829
+        },
+        {
+          "id": "5_6.maio.s3.compassionate",
+          "en": "Compassionate",
+          "gl": "Compasivo",
+          "es": "Compasivo",
+          "tprAction": {
+            "gl": "Pousar as mans no peito",
+            "es": "Poner las manos en el pecho"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 830
+        },
+        {
+          "id": "5_6.maio.s3.compliment",
+          "en": "Compliment",
+          "gl": "Eloxio",
+          "es": "Cumplido",
+          "tprAction": {
+            "gl": "Dicir algo bonito sorrindo",
+            "es": "Decir algo bonito sonriendo"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 831
+        },
+        {
+          "id": "5_6.maio.s3.do-you-want-to-play-with-us",
+          "en": "Do you want to play with us?",
+          "gl": "Queres xogar connosco?",
+          "es": "¿Quieres jugar con nosotros?",
+          "tprAction": {
+            "gl": "Abrir o círculo",
+            "es": "Abrir el círculo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 18.34,
+          "nivel": "frecuente",
+          "curriculum_order": 832
+        },
+        {
+          "id": "5_6.maio.s3.empathy",
+          "en": "Empathy",
+          "gl": "Empatía",
+          "es": "Empatía",
+          "tprAction": {
+            "gl": "Pousar a man no ombro dun amigo",
+            "es": "Poner la mano en el hombro de un amigo"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 833
+        },
+        {
+          "id": "5_6.maio.s3.gentle-hearted",
+          "en": "Gentle-hearted",
+          "gl": "De corazón doce",
+          "es": "De corazón dulce",
+          "tprAction": {
+            "gl": "Facer un corazón coas mans",
+            "es": "Hacer un corazón con las manos"
+          },
+          "category": "adjective",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.1,
+          "nivel": "frecuente",
+          "curriculum_order": 834
+        },
+        {
+          "id": "5_6.maio.s3.how-would-you-feel-if",
+          "en": "How would you feel if...?",
+          "gl": "Como te sentirías se...?",
+          "es": "¿Cómo te sentirías si...?",
+          "tprAction": {
+            "gl": "Tocar o peito preguntando",
+            "es": "Tocar el pecho preguntando"
+          },
+          "category": "complex",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 19.54,
+          "nivel": "frecuente",
+          "curriculum_order": 835
+        },
+        {
+          "id": "5_6.maio.s3.kind-words-make-people-smile",
+          "en": "Kind words make people smile",
+          "gl": "As palabras amables fan sorrir",
+          "es": "Las palabras amables hacen sonreír",
+          "tprAction": {
+            "gl": "Sorrir e sinalar a boca",
+            "es": "Sonreír y señalar la boca"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 19.35,
+          "nivel": "frecuente",
+          "curriculum_order": 836
+        },
+        {
+          "id": "5_6.maio.s3.kindest",
+          "en": "Kindest",
+          "gl": "O máis amable",
+          "es": "El más amable",
+          "tprAction": {
+            "gl": "Sorrir moi grande",
+            "es": "Sonreír muy grande"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 837
+        },
+        {
+          "id": "5_6.maio.s3.kindness-jar",
+          "en": "Kindness jar",
+          "gl": "Bote da bondade",
+          "es": "Bote de la bondad",
+          "tprAction": {
+            "gl": "Meter un papel no bote",
+            "es": "Meter un papel en el bote"
+          },
+          "category": "noun",
+          "lamina": "pal_kindness_jar",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 22.66,
+          "nivel": "frecuente",
+          "curriculum_order": 838
+        },
+        {
+          "id": "5_6.maio.s3.welcoming",
+          "en": "Welcoming",
+          "gl": "Acolledor",
+          "es": "Acogedor",
+          "tprAction": {
+            "gl": "Abrir os brazos",
+            "es": "Abrir los brazos"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 839
+        },
+        {
+          "id": "5_6.maio.s3.you-re-a-great-friend",
+          "en": "You're a great friend",
+          "gl": "Es un gran amigo",
+          "es": "Eres un gran amigo",
+          "tprAction": {
+            "gl": "Levantar o polgar",
+            "es": "Levantar el pulgar"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.49,
+          "nivel": "frecuente",
+          "curriculum_order": 840
         }
       ]
     },
@@ -270,7 +1373,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 32.75,
-          "curriculum_order": 144,
+          "curriculum_order": 841,
           "lamina": "pal_cur_health"
         },
         {
@@ -286,9 +1389,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 39.13,
+          "importancia": 38.17,
           "nivel": "prioritaria",
-          "curriculum_order": 145,
+          "curriculum_order": 842,
           "lamina": "pal_cur_safe"
         },
         {
@@ -304,9 +1407,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 56.25,
+          "importancia": 52.23,
           "nivel": "prioritaria",
-          "curriculum_order": 146,
+          "curriculum_order": 843,
           "lamina": "pal_cur_look_after"
         },
         {
@@ -323,9 +1426,27 @@
           "curriculum_block": "core_noun",
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
-          "importancia": 39.06,
-          "curriculum_order": 147,
+          "importancia": 44.58,
+          "curriculum_order": 844,
           "lamina": "pal_cur_care"
+        },
+        {
+          "id": "4_5.marzo.s3.vegetables",
+          "en": "Vegetables",
+          "gl": "Verduras",
+          "es": "Verduras",
+          "tprAction": {
+            "gl": "Amosar unha cesta de verduras",
+            "es": "Enseñar una cesta de verduras"
+          },
+          "category": "noun",
+          "lamina": "pal_vegetables",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 12.17,
+          "nivel": "prioritaria",
+          "curriculum_order": 845
         },
         {
           "id": "3_4.outubro.s4.stop-and-go",
@@ -342,8 +1463,343 @@
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
           "importancia": 51.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 846
+        },
+        {
+          "id": "5_6.maio.s4.garden-plot",
+          "en": "Garden plot",
+          "gl": "Parcela da horta",
+          "es": "Parcela del huerto",
+          "tprAction": {
+            "gl": "Cavar no aire",
+            "es": "Cavar en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_garden_plot",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 33.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 847
+        },
+        {
+          "id": "5_6.maio.s4.quiet-time",
+          "en": "Quiet time",
+          "gl": "Tempo tranquilo",
+          "es": "Tiempo tranquilo",
+          "tprAction": {
+            "gl": "Sentarse en silencio",
+            "es": "Sentarse en silencio"
+          },
+          "category": "noun",
+          "lamina": "pal_quiet_time",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 51.99,
+          "nivel": "prioritaria",
+          "curriculum_order": 848
+        },
+        {
+          "id": "5_6.maio.s4.self-care",
+          "en": "Self-care",
+          "gl": "Autocoidado",
+          "es": "Autocuidado",
+          "tprAction": {
+            "gl": "Abrazarse a si mesmo",
+            "es": "Abrazarse a sí mismo"
+          },
+          "category": "noun",
+          "lamina": "pal_self_care",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 849
+        },
+        {
+          "id": "5_6.maio.s4.thank-you-note",
+          "en": "Thank-you note",
+          "gl": "Nota de agradecemento",
+          "es": "Nota de agradecimiento",
+          "tprAction": {
+            "gl": "Entregar un papel",
+            "es": "Entregar un papel"
+          },
+          "category": "noun",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 32.5,
+          "nivel": "prioritaria",
+          "curriculum_order": 850
+        },
+        {
+          "id": "5_6.maio.s4.tidy-your-room",
+          "en": "Tidy your room",
+          "gl": "Ordenar o cuarto",
+          "es": "Ordenar el cuarto",
+          "tprAction": {
+            "gl": "Recoller xoguetes",
+            "es": "Recoger juguetes"
+          },
+          "category": "verb",
+          "lamina": "pal_tidy_your_room",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 34.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 851
+        },
+        {
+          "id": "5_6.maio.s4.water-the-plants",
+          "en": "Water the plants",
+          "gl": "Regar as plantas",
+          "es": "Regar las plantas",
+          "tprAction": {
+            "gl": "Inclinar un regador",
+            "es": "Inclinar una regadera"
+          },
+          "category": "verb",
+          "lamina": "pal_water_the_plants",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 43.98,
+          "nivel": "prioritaria",
+          "curriculum_order": 852
+        },
+        {
+          "id": "5_6.maio.s4.well-cared-for",
+          "en": "Well-cared-for",
+          "gl": "Ben coidado",
+          "es": "Bien cuidado",
+          "tprAction": {
+            "gl": "Acariñar unha planta",
+            "es": "Acariciar una planta"
+          },
+          "category": "adjective",
+          "lamina": "pal_well_cared_for",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 29.39,
+          "nivel": "prioritaria",
+          "curriculum_order": 853
+        },
+        {
+          "id": "5_6.maio.s4.caring-for-others",
+          "en": "Caring for others",
+          "gl": "Coidador",
+          "es": "Cuidador",
+          "tprAction": {
+            "gl": "Abrazar un peluche",
+            "es": "Abrazar un peluche"
+          },
+          "category": "adjective",
+          "lamina": "pal_caring_for_others",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 148
+          "curriculum_order": 854
+        },
+        {
+          "id": "5_6.maio.s4.chore",
+          "en": "Chore",
+          "gl": "Tarefa da casa",
+          "es": "Tarea de casa",
+          "tprAction": {
+            "gl": "Varrer no aire",
+            "es": "Barrer en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_chore",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 855
+        },
+        {
+          "id": "5_6.maio.s4.hobby",
+          "en": "Hobby",
+          "gl": "Afección",
+          "es": "Afición",
+          "tprAction": {
+            "gl": "Facer o xesto dunha afección",
+            "es": "Hacer el gesto de una afición"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.85,
+          "nivel": "frecuente",
+          "curriculum_order": 856
+        },
+        {
+          "id": "5_6.maio.s4.i-help-at-home-by-setting-the-table",
+          "en": "I help at home by setting the table",
+          "gl": "Axudo na casa poñendo a mesa",
+          "es": "Ayudo en casa poniendo la mesa",
+          "tprAction": {
+            "gl": "Poñer pratos imaxinarios",
+            "es": "Poner platos imaginarios"
+          },
+          "category": "complex",
+          "lamina": "pal_i_help_at_home_by_setting_the_table",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 857
+        },
+        {
+          "id": "5_6.maio.s4.pet-care",
+          "en": "Pet care",
+          "gl": "Coidado da mascota",
+          "es": "Cuidado de la mascota",
+          "tprAction": {
+            "gl": "Acariñar e dar de comer",
+            "es": "Acariciar y dar de comer"
+          },
+          "category": "noun",
+          "lamina": "pal_pet_care",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 25.79,
+          "nivel": "frecuente",
+          "curriculum_order": 858
+        },
+        {
+          "id": "5_6.maio.s4.relaxing",
+          "en": "Relaxing",
+          "gl": "Relaxante",
+          "es": "Relajante",
+          "tprAction": {
+            "gl": "Soltar os ombros",
+            "es": "Soltar los hombros"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 859
+        },
+        {
+          "id": "5_6.maio.s4.take-a-break",
+          "en": "Take a break",
+          "gl": "Facer unha pausa",
+          "es": "Hacer una pausa",
+          "tprAction": {
+            "gl": "Parar e respirar",
+            "es": "Parar y respirar"
+          },
+          "category": "verb",
+          "lamina": "pal_take_a_break",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.11,
+          "nivel": "frecuente",
+          "curriculum_order": 860
+        },
+        {
+          "id": "5_6.maio.s4.thank-you-for-helping-me",
+          "en": "Thank you for helping me",
+          "gl": "Grazas por axudarme",
+          "es": "Gracias por ayudarme",
+          "tprAction": {
+            "gl": "Xuntar as mans",
+            "es": "Juntar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.83,
+          "nivel": "frecuente",
+          "curriculum_order": 861
+        },
+        {
+          "id": "5_6.maio.s4.useful-helper",
+          "en": "Useful helper",
+          "gl": "Axudante útil",
+          "es": "Ayudante útil",
+          "tprAction": {
+            "gl": "Levar unha caixa",
+            "es": "Llevar una caja"
+          },
+          "category": "adjective",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 862
+        },
+        {
+          "id": "5_6.maio.s4.what-do-you-do-to-feel-calm",
+          "en": "What do you do to feel calm?",
+          "gl": "Que fas para estar tranquilo?",
+          "es": "¿Qué haces para estar tranquilo?",
+          "tprAction": {
+            "gl": "Respirar fondo",
+            "es": "Respirar hondo"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 863
+        },
+        {
+          "id": "5_6.maio.s4.when-i-look-after-my-plant-it-grows",
+          "en": "When I look after my plant, it grows",
+          "gl": "Cando coido a miña planta, medra",
+          "es": "Cuando cuido mi planta, crece",
+          "tprAction": {
+            "gl": "Regar e subir a man",
+            "es": "Regar y subir la mano"
+          },
+          "category": "complex",
+          "lamina": "pal_when_i_look_after_my_plant_it_grows",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 864
+        },
+        {
+          "id": "5_6.maio.s4.write-a-thank-you-note",
+          "en": "Write a thank-you note",
+          "gl": "Escribir unha nota de grazas",
+          "es": "Escribir una nota de agradecimiento",
+          "tprAction": {
+            "gl": "Escribir no aire",
+            "es": "Escribir en el aire"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.44,
+          "nivel": "frecuente",
+          "curriculum_order": 865
         }
       ]
     }

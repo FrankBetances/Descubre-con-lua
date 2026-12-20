@@ -26,9 +26,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 23.38,
+          "importancia": 24.95,
           "nivel": "prioritaria",
-          "curriculum_order": 49
+          "curriculum_order": 145
         },
         {
           "id": "3_4.abril.s4.stone",
@@ -46,7 +46,7 @@
           "semantic_field": "nature_matter",
           "importancia": 55.2,
           "nivel": "frecuente",
-          "curriculum_order": 50
+          "curriculum_order": 146
         },
         {
           "id": "3_4.novembro.s2.basket",
@@ -62,9 +62,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 38.04,
+          "importancia": 40.1,
           "nivel": "frecuente",
-          "curriculum_order": 51
+          "curriculum_order": 147
         },
         {
           "id": "3_4.novembro.s1.brown",
@@ -80,9 +80,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "colors_shapes",
-          "importancia": 57.76,
+          "importancia": 58.01,
           "nivel": "frecuente",
-          "curriculum_order": 52
+          "curriculum_order": 148
         },
         {
           "id": "3_4.novembro.s2.hard",
@@ -98,9 +98,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 50.93,
+          "importancia": 53.06,
           "nivel": "frecuente",
-          "curriculum_order": 53
+          "curriculum_order": 149
         },
         {
           "id": "3_4.setembro.s2.window",
@@ -116,9 +116,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 62.56,
+          "importancia": 61.29,
           "nivel": "frecuente",
-          "curriculum_order": 54
+          "curriculum_order": 150
         },
         {
           "id": "3_4.setembro.s1.door",
@@ -134,9 +134,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 59.03,
+          "importancia": 59.69,
           "nivel": "frecuente",
-          "curriculum_order": 55
+          "curriculum_order": 151
         },
         {
           "id": "3_4.maio.s3.spoon",
@@ -152,9 +152,260 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 58.43,
+          "importancia": 58.69,
           "nivel": "frecuente",
-          "curriculum_order": 56
+          "curriculum_order": 152
+        },
+        {
+          "id": "0_2.novembro.s1.bumpy-walnut",
+          "en": "Bumpy walnut",
+          "gl": "Noz rugosa",
+          "es": "Nuez rugosa",
+          "tprAction": {
+            "gl": "Rodar unha noz entre as mans",
+            "es": "Rodar una nuez entre las manos"
+          },
+          "category": "adjective",
+          "lamina": "pal_bumpy_walnut",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 153
+        },
+        {
+          "id": "0_2.novembro.s1.chestnut-shell",
+          "en": "Chestnut husk",
+          "gl": "Ourizo",
+          "es": "Erizo de castaña",
+          "tprAction": {
+            "gl": "Amosar o ourizo sen tocalo",
+            "es": "Enseñar el erizo sin tocarlo"
+          },
+          "category": "noun",
+          "lamina": "pal_chestnut_husk",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 154
+        },
+        {
+          "id": "0_2.novembro.s1.cotton",
+          "en": "Cotton",
+          "gl": "Algodón",
+          "es": "Algodón",
+          "tprAction": {
+            "gl": "Pasar un algodón pola meixela",
+            "es": "Pasar un algodón por la mejilla"
+          },
+          "category": "noun",
+          "lamina": "pal_cotton",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 30.59,
+          "nivel": "frecuente",
+          "curriculum_order": 155
+        },
+        {
+          "id": "0_2.novembro.s1.discover",
+          "en": "Discover",
+          "gl": "Descubrir",
+          "es": "Descubrir",
+          "tprAction": {
+            "gl": "Deixar o bebé tocar a cesta",
+            "es": "Dejar al bebé tocar la cesta"
+          },
+          "category": "verb",
+          "lamina": "pal_discover",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 39.0,
+          "nivel": "frecuente",
+          "curriculum_order": 156
+        },
+        {
+          "id": "0_2.novembro.s1.fuzzy",
+          "en": "Fuzzy",
+          "gl": "Peludiño",
+          "es": "Peludito",
+          "tprAction": {
+            "gl": "Acariñar unha manta peluda",
+            "es": "Acariciar una manta peluda"
+          },
+          "category": "adjective",
+          "lamina": "pal_fuzzy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 157
+        },
+        {
+          "id": "0_2.novembro.s1.hold-up",
+          "en": "Hold up",
+          "gl": "Amosar",
+          "es": "Mostrar",
+          "tprAction": {
+            "gl": "Levantar a castaña para vela",
+            "es": "Levantar la castaña para verla"
+          },
+          "category": "verb",
+          "lamina": "pal_hold_up",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.49,
+          "nivel": "frecuente",
+          "curriculum_order": 158
+        },
+        {
+          "id": "0_2.novembro.s1.moss",
+          "en": "Moss",
+          "gl": "Musgo",
+          "es": "Musgo",
+          "tprAction": {
+            "gl": "Acariñar o musgo co bebé",
+            "es": "Acariciar el musgo con el bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_moss",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 159
+        },
+        {
+          "id": "0_2.novembro.s1.pebble",
+          "en": "Pebble",
+          "gl": "Pedriña",
+          "es": "Piedrecita",
+          "tprAction": {
+            "gl": "Poñer unha pedriña na man",
+            "es": "Poner una piedrecita en la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_pebble",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 160
+        },
+        {
+          "id": "0_2.novembro.s1.prickly",
+          "en": "Prickly",
+          "gl": "Espiñento",
+          "es": "Pinchudo",
+          "tprAction": {
+            "gl": "Achegar e afastar a man do ourizo",
+            "es": "Acercar y alejar la mano del erizo"
+          },
+          "category": "adjective",
+          "lamina": "pal_prickly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 161
+        },
+        {
+          "id": "0_2.novembro.s1.rub-gently",
+          "en": "Rub gently",
+          "gl": "Fregar amodo",
+          "es": "Frotar despacio",
+          "tprAction": {
+            "gl": "Fregar a cortiza e escoitar",
+            "es": "Frotar la corteza y escuchar"
+          },
+          "category": "verb",
+          "lamina": "pal_rub_gently",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.9,
+          "nivel": "frecuente",
+          "curriculum_order": 162
+        },
+        {
+          "id": "0_2.novembro.s1.scratchy",
+          "en": "Scratchy",
+          "gl": "Rasposo",
+          "es": "Rasposo",
+          "tprAction": {
+            "gl": "Pasar a man pola cortiza rasposa",
+            "es": "Pasar la mano por la corteza rasposa"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 163
+        },
+        {
+          "id": "0_2.novembro.s1.scrunch",
+          "en": "Scrunch",
+          "gl": "Engurrar",
+          "es": "Estrujar",
+          "tprAction": {
+            "gl": "Engurrar un papel coa man",
+            "es": "Estrujar un papel con la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_scrunch",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 164
+        },
+        {
+          "id": "0_2.novembro.s1.tree-bark",
+          "en": "Tree bark",
+          "gl": "Cortiza",
+          "es": "Corteza",
+          "tprAction": {
+            "gl": "Pasar a man pola cortiza",
+            "es": "Pasar la mano por la corteza"
+          },
+          "category": "noun",
+          "lamina": "pal_tree_bark",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 29.18,
+          "nivel": "frecuente",
+          "curriculum_order": 165
+        },
+        {
+          "id": "0_2.novembro.s1.twig",
+          "en": "Twig",
+          "gl": "Ramiña",
+          "es": "Ramita",
+          "tprAction": {
+            "gl": "Dar unha ramiña pequena",
+            "es": "Dar una ramita pequeña"
+          },
+          "category": "noun",
+          "lamina": "pal_twig",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 166
         }
       ]
     },
@@ -181,7 +432,7 @@
           "semantic_field": "nature_matter",
           "importancia": 51.14,
           "nivel": "prioritaria",
-          "curriculum_order": 57
+          "curriculum_order": 167
         },
         {
           "id": "3_4.outubro.s1.down",
@@ -199,7 +450,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 74.01,
           "nivel": "prioritaria",
-          "curriculum_order": 58
+          "curriculum_order": 168
         },
         {
           "id": "3_4.novembro.s1.tree",
@@ -215,9 +466,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 49.5,
+          "importancia": 54.54,
           "nivel": "frecuente",
-          "curriculum_order": 59
+          "curriculum_order": 169
         },
         {
           "id": "3_4.novembro.s1.wind",
@@ -233,9 +484,279 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 47.16,
+          "importancia": 48.56,
           "nivel": "frecuente",
-          "curriculum_order": 60
+          "curriculum_order": 170
+        },
+        {
+          "id": "0_2.novembro.s2.float-down",
+          "en": "Float down",
+          "gl": "Baixar flotando",
+          "es": "Bajar flotando",
+          "tprAction": {
+            "gl": "Baixar a man amodo coma unha folla",
+            "es": "Bajar la mano despacio como una hoja"
+          },
+          "category": "verb",
+          "lamina": "pal_float_down",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 52.66,
+          "nivel": "frecuente",
+          "curriculum_order": 171
+        },
+        {
+          "id": "0_2.novembro.s2.autumn-walk",
+          "en": "Autumn walk",
+          "gl": "Paseo de outono",
+          "es": "Paseo de otoño",
+          "tprAction": {
+            "gl": "Pasear co bebé entre follas",
+            "es": "Pasear con el bebé entre hojas"
+          },
+          "category": "noun",
+          "lamina": "pal_autumn_walk",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 42.9,
+          "nivel": "frecuente",
+          "curriculum_order": 172
+        },
+        {
+          "id": "0_2.novembro.s2.breeze",
+          "en": "Breeze",
+          "gl": "Brisa",
+          "es": "Brisa",
+          "tprAction": {
+            "gl": "Soprar suave na cara do bebé",
+            "es": "Soplar suave en la cara del bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_breeze",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 21.69,
+          "nivel": "frecuente",
+          "curriculum_order": 173
+        },
+        {
+          "id": "0_2.novembro.s2.chilly",
+          "en": "Chilly",
+          "gl": "Fresquiño",
+          "es": "Fresquito",
+          "tprAction": {
+            "gl": "Fregar os brazos coma con frío",
+            "es": "Frotar los brazos como con frío"
+          },
+          "category": "adjective",
+          "lamina": "pal_chilly",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 174
+        },
+        {
+          "id": "0_2.novembro.s2.crinkly",
+          "en": "Crinkly",
+          "gl": "Engurrado",
+          "es": "Arrugado",
+          "tprAction": {
+            "gl": "Engurrar unha folla seca",
+            "es": "Arrugar una hoja seca"
+          },
+          "category": "adjective",
+          "lamina": "pal_crinkly",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 175
+        },
+        {
+          "id": "0_2.novembro.s2.drift",
+          "en": "Drift",
+          "gl": "Planear",
+          "es": "Planear",
+          "tprAction": {
+            "gl": "Deixar caer unha folla dende arriba",
+            "es": "Dejar caer una hoja desde arriba"
+          },
+          "category": "verb",
+          "lamina": "pal_drift",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.74,
+          "nivel": "frecuente",
+          "curriculum_order": 176
+        },
+        {
+          "id": "0_2.novembro.s2.floaty",
+          "en": "Floaty",
+          "gl": "Lixeiriño",
+          "es": "Ligerito",
+          "tprAction": {
+            "gl": "Soprar unha folla para que voe",
+            "es": "Soplar una hoja para que vuele"
+          },
+          "category": "adjective",
+          "lamina": "pal_floaty",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 177
+        },
+        {
+          "id": "0_2.novembro.s2.gather",
+          "en": "Gather",
+          "gl": "Xuntar",
+          "es": "Juntar",
+          "tprAction": {
+            "gl": "Xuntar follas coas mans",
+            "es": "Juntar hojas con las manos"
+          },
+          "category": "verb",
+          "lamina": "pal_gather",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 29.28,
+          "nivel": "frecuente",
+          "curriculum_order": 178
+        },
+        {
+          "id": "0_2.novembro.s2.golden-brown",
+          "en": "Golden brown",
+          "gl": "Dourado",
+          "es": "Dorado",
+          "tprAction": {
+            "gl": "Amosar unha folla dourada á luz",
+            "es": "Enseñar una hoja dorada a la luz"
+          },
+          "category": "adjective",
+          "lamina": "pal_golden_brown",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 40.41,
+          "nivel": "frecuente",
+          "curriculum_order": 179
+        },
+        {
+          "id": "0_2.novembro.s2.kick-leaves",
+          "en": "Kick leaves",
+          "gl": "Patear follas",
+          "es": "Patear hojas",
+          "tprAction": {
+            "gl": "Mover os pés entre as follas",
+            "es": "Mover los pies entre las hojas"
+          },
+          "category": "verb",
+          "lamina": "pal_kick_leaves",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.41,
+          "nivel": "frecuente",
+          "curriculum_order": 180
+        },
+        {
+          "id": "0_2.novembro.s2.leaf-pile",
+          "en": "Leaf pile",
+          "gl": "Morea de follas",
+          "es": "Montón de hojas",
+          "tprAction": {
+            "gl": "Facer unha morea de follas",
+            "es": "Hacer un montón de hojas"
+          },
+          "category": "noun",
+          "lamina": "pal_leaf_pile",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 43.61,
+          "nivel": "frecuente",
+          "curriculum_order": 181
+        },
+        {
+          "id": "0_2.novembro.s2.rake",
+          "en": "Rake",
+          "gl": "Angazo",
+          "es": "Rastrillo",
+          "tprAction": {
+            "gl": "Pasar un angazo de xoguete",
+            "es": "Pasar un rastrillo de juguete"
+          },
+          "category": "noun",
+          "lamina": "pal_rake",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 182
+        },
+        {
+          "id": "0_2.novembro.s2.tree-trunk",
+          "en": "Tree trunk",
+          "gl": "Tronco",
+          "es": "Tronco",
+          "tprAction": {
+            "gl": "Abrazar un tronco co bebé",
+            "es": "Abrazar un tronco con el bebé"
+          },
+          "category": "noun",
+          "lamina": "pal_tree_trunk",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 30.26,
+          "nivel": "frecuente",
+          "curriculum_order": 183
+        },
+        {
+          "id": "0_2.novembro.s2.wheelbarrow",
+          "en": "Wheelbarrow",
+          "gl": "Carretilla",
+          "es": "Carretilla",
+          "tprAction": {
+            "gl": "Empurrar a carretilla con follas",
+            "es": "Empujar la carretilla con hojas"
+          },
+          "category": "noun",
+          "lamina": "pal_wheelbarrow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 184
+        },
+        {
+          "id": "0_2.novembro.s2.whoosh",
+          "en": "Whoosh!",
+          "gl": "Fiuuu!",
+          "es": "¡Fiuuu!",
+          "tprAction": {
+            "gl": "Mover os brazos coma o vento",
+            "es": "Mover los brazos como el viento"
+          },
+          "category": "phrase",
+          "lamina": "pal_whoosh",
+          "steam_pillar": "arts",
+          "curriculum_block": "onomatopoeia",
+          "semantic_field": "onomatopoeia",
+          "importancia": 29.35,
+          "nivel": "frecuente",
+          "curriculum_order": 185
         }
       ]
     },
@@ -262,7 +783,7 @@
           "semantic_field": "daily_routines",
           "importancia": 65.82,
           "nivel": "prioritaria",
-          "curriculum_order": 61
+          "curriculum_order": 186
         },
         {
           "id": "3_4.novembro.s2.hot",
@@ -278,9 +799,9 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 52.07,
+          "importancia": 56.07,
           "nivel": "prioritaria",
-          "curriculum_order": 62
+          "curriculum_order": 187
         },
         {
           "id": "0_2.novembro.s3.fire",
@@ -296,9 +817,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 48.84,
+          "importancia": 49.54,
           "nivel": "frecuente",
-          "curriculum_order": 63
+          "curriculum_order": 188
         },
         {
           "id": "3_4.decembro.s1.cold",
@@ -314,9 +835,222 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 56.53,
+          "importancia": 56.74,
           "nivel": "frecuente",
-          "curriculum_order": 64
+          "curriculum_order": 189
+        },
+        {
+          "id": "0_2.novembro.s3.clap-along",
+          "en": "Clap along",
+          "gl": "Acompañar con palmas",
+          "es": "Acompañar con palmas",
+          "tprAction": {
+            "gl": "Bater palmas co ritmo da canción",
+            "es": "Dar palmas al ritmo de la canción"
+          },
+          "category": "verb",
+          "lamina": "pal_clap_along",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 49.64,
+          "nivel": "frecuente",
+          "curriculum_order": 190
+        },
+        {
+          "id": "0_2.novembro.s3.crumbs",
+          "en": "Crumbs",
+          "gl": "Migallas",
+          "es": "Migas",
+          "tprAction": {
+            "gl": "Recoller as migas cos dedos",
+            "es": "Recoger las migas con los dedos"
+          },
+          "category": "noun",
+          "lamina": "pal_crumbs",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 191
+        },
+        {
+          "id": "0_2.novembro.s3.mushy",
+          "en": "Mushy",
+          "gl": "Esmagado",
+          "es": "Machacado",
+          "tprAction": {
+            "gl": "Esmagar a castaña cun garfo",
+            "es": "Machacar la castaña con un tenedor"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 192
+        },
+        {
+          "id": "0_2.novembro.s3.nutty",
+          "en": "Nutty",
+          "gl": "Con sabor a noz",
+          "es": "Con sabor a nuez",
+          "tprAction": {
+            "gl": "Cheirar unha noz aberta",
+            "es": "Oler una nuez abierta"
+          },
+          "category": "adjective",
+          "lamina": "pal_nutty",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 193
+        },
+        {
+          "id": "0_2.novembro.s3.paper-cone",
+          "en": "Paper cone",
+          "gl": "Cucurucho",
+          "es": "Cucurucho",
+          "tprAction": {
+            "gl": "Facer un cucurucho de papel",
+            "es": "Hacer un cucurucho de papel"
+          },
+          "category": "noun",
+          "lamina": "pal_paper_cone",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 43.52,
+          "nivel": "frecuente",
+          "curriculum_order": 194
+        },
+        {
+          "id": "0_2.novembro.s3.roasting-pan",
+          "en": "Roasting pan",
+          "gl": "Tixola de asar",
+          "es": "Sartén de asar",
+          "tprAction": {
+            "gl": "Amosar a tixola de lonxe",
+            "es": "Enseñar la sartén de lejos"
+          },
+          "category": "noun",
+          "lamina": "pal_roasting_pan",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 32.51,
+          "nivel": "frecuente",
+          "curriculum_order": 195
+        },
+        {
+          "id": "0_2.novembro.s3.share-out",
+          "en": "Share out",
+          "gl": "Repartir",
+          "es": "Repartir",
+          "tprAction": {
+            "gl": "Repartir castañas entre todos",
+            "es": "Repartir castañas entre todos"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.55,
+          "nivel": "frecuente",
+          "curriculum_order": 196
+        },
+        {
+          "id": "0_2.novembro.s3.smoky",
+          "en": "Smoky",
+          "gl": "Afumado",
+          "es": "Ahumado",
+          "tprAction": {
+            "gl": "Abanar coa man coma o fume",
+            "es": "Abanicar con la mano como el humo"
+          },
+          "category": "adjective",
+          "lamina": "pal_smoky",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 197
+        },
+        {
+          "id": "0_2.novembro.s3.songbird",
+          "en": "Songbird",
+          "gl": "Paxaro cantor",
+          "es": "Pájaro cantor",
+          "tprAction": {
+            "gl": "Asubiar coma un paxaro",
+            "es": "Silbar como un pájaro"
+          },
+          "category": "noun",
+          "lamina": "pal_songbird",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 198
+        },
+        {
+          "id": "0_2.novembro.s3.sway",
+          "en": "Sway",
+          "gl": "Abanearse",
+          "es": "Balancearse",
+          "tprAction": {
+            "gl": "Abanear o bebé ao son da música",
+            "es": "Balancear al bebé al son de la música"
+          },
+          "category": "verb",
+          "lamina": "pal_sway",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 16.51,
+          "nivel": "frecuente",
+          "curriculum_order": 199
+        },
+        {
+          "id": "0_2.novembro.s3.sweet-potato",
+          "en": "Sweet potato",
+          "gl": "Pataca doce",
+          "es": "Boniato",
+          "tprAction": {
+            "gl": "Tocar a pataca doce morna",
+            "es": "Tocar el boniato templado"
+          },
+          "category": "noun",
+          "lamina": "pal_sweet_potato",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 23.74,
+          "nivel": "frecuente",
+          "curriculum_order": 200
+        },
+        {
+          "id": "0_2.novembro.s3.toasty",
+          "en": "Toasty",
+          "gl": "Morniño",
+          "es": "Calentito",
+          "tprAction": {
+            "gl": "Achegar as mans ao quentiño",
+            "es": "Acercar las manos al calorcito"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 13.74,
+          "nivel": "frecuente",
+          "curriculum_order": 201
         }
       ]
     },
@@ -343,7 +1077,7 @@
           "semantic_field": "building_objects",
           "importancia": 68.13,
           "nivel": "prioritaria",
-          "curriculum_order": 65
+          "curriculum_order": 202
         },
         {
           "id": "3_4.setembro.s2.ball",
@@ -361,7 +1095,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 61.13,
           "nivel": "prioritaria",
-          "curriculum_order": 66
+          "curriculum_order": 203
         },
         {
           "id": "3_4.outubro.s1.big",
@@ -379,7 +1113,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 72.54,
           "nivel": "prioritaria",
-          "curriculum_order": 67
+          "curriculum_order": 204
         },
         {
           "id": "3_4.outubro.s1.small",
@@ -397,7 +1131,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 71.42,
           "nivel": "prioritaria",
-          "curriculum_order": 68
+          "curriculum_order": 205
         },
         {
           "id": "3_4.marzo.s2.roll",
@@ -415,7 +1149,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 59.1,
           "nivel": "frecuente",
-          "curriculum_order": 69
+          "curriculum_order": 206
         },
         {
           "id": "3_4.setembro.s3.home",
@@ -433,7 +1167,259 @@
           "semantic_field": "family_home",
           "importancia": 66.52,
           "nivel": "frecuente",
-          "curriculum_order": 70
+          "curriculum_order": 207
+        },
+        {
+          "id": "0_2.novembro.s4.pat-down",
+          "en": "Pat down",
+          "gl": "Aplanar",
+          "es": "Aplanar",
+          "tprAction": {
+            "gl": "Aplanar a masa coa man",
+            "es": "Aplanar la masa con la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_pat_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 49.85,
+          "nivel": "frecuente",
+          "curriculum_order": 208
+        },
+        {
+          "id": "0_2.novembro.s4.chew-on",
+          "en": "Chew on",
+          "gl": "Morder",
+          "es": "Mordisquear",
+          "tprAction": {
+            "gl": "Deixar morder o mordedor limpo",
+            "es": "Dejar morder el mordedor limpio"
+          },
+          "category": "verb",
+          "lamina": "pal_chew_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 46.03,
+          "nivel": "frecuente",
+          "curriculum_order": 209
+        },
+        {
+          "id": "0_2.novembro.s4.crackly",
+          "en": "Crackly",
+          "gl": "Que estala",
+          "es": "Crujiente al tacto",
+          "tprAction": {
+            "gl": "Engurrar papel para que soe",
+            "es": "Arrugar papel para que suene"
+          },
+          "category": "adjective",
+          "lamina": "pal_crackly",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 210
+        },
+        {
+          "id": "0_2.novembro.s4.dough",
+          "en": "Dough",
+          "gl": "Masa",
+          "es": "Masa",
+          "tprAction": {
+            "gl": "Esmagar a masa coa palma",
+            "es": "Aplastar la masa con la palma"
+          },
+          "category": "noun",
+          "lamina": "pal_dough",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 211
+        },
+        {
+          "id": "0_2.novembro.s4.hand-over",
+          "en": "Hand over",
+          "gl": "Entregar",
+          "es": "Entregar",
+          "tprAction": {
+            "gl": "Dar o obxecto á outra man",
+            "es": "Dar el objeto a la otra mano"
+          },
+          "category": "verb",
+          "lamina": "pal_hand_over",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 42.82,
+          "nivel": "frecuente",
+          "curriculum_order": 212
+        },
+        {
+          "id": "0_2.novembro.s4.jelly",
+          "en": "Jelly",
+          "gl": "Xelatina",
+          "es": "Gelatina",
+          "tprAction": {
+            "gl": "Tocar a xelatina que treme",
+            "es": "Tocar la gelatina que tiembla"
+          },
+          "category": "noun",
+          "lamina": "pal_jelly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 213
+        },
+        {
+          "id": "0_2.novembro.s4.poke",
+          "en": "Poke",
+          "gl": "Tocar co dedo",
+          "es": "Tocar con el dedo",
+          "tprAction": {
+            "gl": "Tocar a masa co dedo índice",
+            "es": "Tocar la masa con el dedo índice"
+          },
+          "category": "verb",
+          "lamina": "pal_poke",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 18.47,
+          "nivel": "frecuente",
+          "curriculum_order": 214
+        },
+        {
+          "id": "0_2.novembro.s4.rattle-toy",
+          "en": "Rattle toy",
+          "gl": "Xoguete sonoro",
+          "es": "Juguete sonoro",
+          "tprAction": {
+            "gl": "Axitar o xoguete preto da orella",
+            "es": "Agitar el juguete cerca de la oreja"
+          },
+          "category": "noun",
+          "lamina": "pal_rattle_toy",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 30.42,
+          "nivel": "frecuente",
+          "curriculum_order": 215
+        },
+        {
+          "id": "0_2.novembro.s4.sensory-bag",
+          "en": "Sensory bag",
+          "gl": "Bolsa sensorial",
+          "es": "Bolsa sensorial",
+          "tprAction": {
+            "gl": "Premer a bolsa sensorial",
+            "es": "Apretar la bolsa sensorial"
+          },
+          "category": "noun",
+          "lamina": "pal_sensory_bag",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 27.84,
+          "nivel": "frecuente",
+          "curriculum_order": 216
+        },
+        {
+          "id": "0_2.novembro.s4.silk-scarf",
+          "en": "Silk scarf",
+          "gl": "Pano de seda",
+          "es": "Pañuelo de seda",
+          "tprAction": {
+            "gl": "Deixar caer o pano sobre a man",
+            "es": "Dejar caer el pañuelo sobre la mano"
+          },
+          "category": "noun",
+          "lamina": "pal_silk_scarf",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "daily_routines",
+          "importancia": 34.99,
+          "nivel": "frecuente",
+          "curriculum_order": 217
+        },
+        {
+          "id": "0_2.novembro.s4.sponge-ball",
+          "en": "Sponge ball",
+          "gl": "Pelota de esponxa",
+          "es": "Pelota de esponja",
+          "tprAction": {
+            "gl": "Apertar a pelota de esponxa",
+            "es": "Apretar la pelota de esponja"
+          },
+          "category": "noun",
+          "lamina": "pal_sponge_ball",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 40.59,
+          "nivel": "frecuente",
+          "curriculum_order": 218
+        },
+        {
+          "id": "0_2.novembro.s4.squishy",
+          "en": "Squishy",
+          "gl": "Blandiño",
+          "es": "Blandito",
+          "tprAction": {
+            "gl": "Apertar algo brando e soltalo",
+            "es": "Apretar algo blando y soltarlo"
+          },
+          "category": "adjective",
+          "lamina": "pal_squishy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 219
+        },
+        {
+          "id": "0_2.novembro.s4.wobbly-jelly",
+          "en": "Wobbly jelly",
+          "gl": "Xelatina que treme",
+          "es": "Gelatina temblorosa",
+          "tprAction": {
+            "gl": "Mover o prato para que trema",
+            "es": "Mover el plato para que tiemble"
+          },
+          "category": "adjective",
+          "lamina": "pal_wobbly_jelly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 220
+        },
+        {
+          "id": "0_2.novembro.s4.wooden-spoon",
+          "en": "Wooden spoon",
+          "gl": "Culler de madeira",
+          "es": "Cuchara de madera",
+          "tprAction": {
+            "gl": "Bater a culler de madeira nunha pota",
+            "es": "Golpear la cuchara de madera en una olla"
+          },
+          "category": "noun",
+          "lamina": "pal_wooden_spoon",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "food_table",
+          "importancia": 40.61,
+          "nivel": "frecuente",
+          "curriculum_order": 221
         }
       ]
     }

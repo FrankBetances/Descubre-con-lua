@@ -28,7 +28,7 @@
           "semantic_field": "daily_routines",
           "importancia": 46.89,
           "nivel": "prioritaria",
-          "curriculum_order": 65
+          "curriculum_order": 343
         },
         {
           "id": "3_4.xaneiro.s1.trousers",
@@ -45,7 +45,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 20.57,
-          "curriculum_order": 66,
+          "curriculum_order": 344,
           "lamina": "pal_cur_trousers"
         },
         {
@@ -63,7 +63,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 20.99,
-          "curriculum_order": 67,
+          "curriculum_order": 345,
           "lamina": "pal_cur_skirt"
         },
         {
@@ -82,7 +82,366 @@
           "semantic_field": "movement_tpr",
           "importancia": 37.12,
           "nivel": "prioritaria",
-          "curriculum_order": 68
+          "curriculum_order": 346
+        },
+        {
+          "id": "3_4.xaneiro.s1.inside-out",
+          "en": "Inside out",
+          "gl": "Do revés",
+          "es": "Del revés",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Dar a volta a unha prenda imaxinaria",
+            "es": "Dar la vuelta a una prenda imaginaria"
+          },
+          "lamina": "pal_inside_out",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 48.49,
+          "nivel": "prioritaria",
+          "curriculum_order": 347
+        },
+        {
+          "id": "3_4.xaneiro.s1.put-on",
+          "en": "Put on",
+          "gl": "Poñer",
+          "es": "Ponerse",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Poñer unha prenda imaxinaria pola cabeza",
+            "es": "Ponerse una prenda imaginaria por la cabeza"
+          },
+          "lamina": "pal_put_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 58.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 348
+        },
+        {
+          "id": "3_4.xaneiro.s1.put-on-your-hat",
+          "en": "Put on your hat!",
+          "gl": "Pon o gorro!",
+          "es": "¡Ponte el gorro!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Poñer un gorro imaxinario ao escoitar a orde",
+            "es": "Ponerse un gorro imaginario al oír la orden"
+          },
+          "lamina": "pal_put_on_your_hat",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 43.79,
+          "nivel": "prioritaria",
+          "curriculum_order": 349
+        },
+        {
+          "id": "3_4.xaneiro.s1.ready-to-go",
+          "en": "Ready to go!",
+          "gl": "Listos para saír!",
+          "es": "¡Listos para salir!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Poñerse de pé e colocar as mans nas correas da mochila",
+            "es": "Ponerse de pie y colocar las manos en las correas de la mochila"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.71,
+          "nivel": "prioritaria",
+          "curriculum_order": 350
+        },
+        {
+          "id": "3_4.xaneiro.s1.take-off",
+          "en": "Take off",
+          "gl": "Quitar",
+          "es": "Quitarse",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Quitar unha prenda imaxinaria e sacudila",
+            "es": "Quitarse una prenda imaginaria y sacudirla"
+          },
+          "lamina": "pal_take_off",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 351
+        },
+        {
+          "id": "3_4.xaneiro.s1.tight",
+          "en": "Tight",
+          "gl": "Apertado, apertada",
+          "es": "Apretado, apretada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Apertar os brazos contra o corpo",
+            "es": "Apretar los brazos contra el cuerpo"
+          },
+          "lamina": "pal_tight",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 36.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 352
+        },
+        {
+          "id": "3_4.xaneiro.s1.zip",
+          "en": "Zip",
+          "gl": "Pechar a cremalleira",
+          "es": "Subir la cremallera",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Subir unha cremalleira imaxinaria de abaixo arriba",
+            "es": "Subir una cremallera imaginaria de abajo arriba"
+          },
+          "lamina": "pal_zip",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 32.53,
+          "nivel": "prioritaria",
+          "curriculum_order": 353
+        },
+        {
+          "id": "0_2.xaneiro.s1.here-doggy",
+          "en": "Here, doggy!",
+          "gl": "Ven, canciño!",
+          "es": "¡Ven, perrito!",
+          "tprAction": {
+            "gl": "Chamar co dedo e bater nos xeonllos",
+            "es": "Llamar con el dedo y golpear las rodillas"
+          },
+          "category": "phrase",
+          "lamina": "pal_here_doggy",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 46.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 354
+        },
+        {
+          "id": "0_2.xaneiro.s1.nice-kitty",
+          "en": "Nice kitty",
+          "gl": "Que gatiño tan bo",
+          "es": "Qué gatito tan bueno",
+          "tprAction": {
+            "gl": "Acariñar o gatiño e sorrir",
+            "es": "Acariciar al gatito y sonreír"
+          },
+          "category": "phrase",
+          "lamina": "pal_nice_kitty",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 355
+        },
+        {
+          "id": "0_2.xaneiro.s1.soft-like-a-cat",
+          "en": "Soft like a cat",
+          "gl": "Suave coma un gato",
+          "es": "Suave como un gato",
+          "tprAction": {
+            "gl": "Acariñar a propia meixela",
+            "es": "Acariciar la propia mejilla"
+          },
+          "category": "complex",
+          "lamina": "pal_soft_like_a_cat",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 45.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 356
+        },
+        {
+          "id": "0_2.xaneiro.s1.the-cat-says-meow",
+          "en": "The cat says meow",
+          "gl": "O gato di miau",
+          "es": "El gato dice miau",
+          "tprAction": {
+            "gl": "Sinalar o gato e facer «miau»",
+            "es": "Señalar al gato y hacer «miau»"
+          },
+          "category": "complex",
+          "lamina": "pal_the_cat_says_meow",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.15,
+          "nivel": "prioritaria",
+          "curriculum_order": 357
+        },
+        {
+          "id": "2_3.xaneiro.s1.on-the-bus",
+          "en": "On the bus",
+          "gl": "No autobús",
+          "es": "En el autobús",
+          "tprAction": {
+            "gl": "Sentarse coma no autobús",
+            "es": "Sentarse como en el autobús"
+          },
+          "category": "complex",
+          "lamina": "pal_on_the_bus",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 358
+        },
+        {
+          "id": "2_3.xaneiro.s1.wait-in-line",
+          "en": "Wait in line",
+          "gl": "Agardar na fila",
+          "es": "Esperar en la fila",
+          "tprAction": {
+            "gl": "Agardar un detrás doutro",
+            "es": "Esperar uno detrás de otro"
+          },
+          "category": "verb",
+          "lamina": "pal_wait_in_line",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 29.56,
+          "nivel": "prioritaria",
+          "curriculum_order": 359
+        },
+        {
+          "id": "3_4.xaneiro.s1.zip-your-coat",
+          "en": "Zip your coat",
+          "gl": "Pecha o abrigo",
+          "es": "Cierra el abrigo",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Subir a cremalleira do abrigo imaxinario",
+            "es": "Subir la cremallera del abrigo imaginario"
+          },
+          "lamina": "pal_zip_your_coat",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 29.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 360
+        },
+        {
+          "id": "2_3.xaneiro.s1.press-the-bell",
+          "en": "Press the bell",
+          "gl": "Premer o timbre",
+          "es": "Pulsar el timbre",
+          "tprAction": {
+            "gl": "Premer un botón no aire",
+            "es": "Pulsar un botón en el aire"
+          },
+          "category": "verb",
+          "lamina": "pal_press_the_bell",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 17.81,
+          "nivel": "frecuente",
+          "curriculum_order": 361
+        },
+        {
+          "id": "3_4.xaneiro.s1.spotty",
+          "en": "Spotty",
+          "gl": "De lunares",
+          "es": "De lunares",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Tocar puntos por todo o corpo cun dedo",
+            "es": "Tocar puntos por todo el cuerpo con un dedo"
+          },
+          "lamina": "pal_spotty",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 362
+        },
+        {
+          "id": "3_4.xaneiro.s1.woolly",
+          "en": "Woolly",
+          "gl": "De la",
+          "es": "De lana",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Acariñar unha prenda de la imaxinaria",
+            "es": "Acariciar una prenda de lana imaginaria"
+          },
+          "lamina": "pal_woolly",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 363
+        },
+        {
+          "id": "2_3.xaneiro.s1.beep-beep-bus",
+          "en": "Beep, beep, bus!",
+          "gl": "Pi, pi, autobús!",
+          "es": "¡Pi, pi, autobús!",
+          "tprAction": {
+            "gl": "Premer unha bucina imaxinaria",
+            "es": "Pulsar una bocina imaginaria"
+          },
+          "category": "phrase",
+          "lamina": "pal_beep_beep_bus",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 13.98,
+          "nivel": "frecuente",
+          "curriculum_order": 364
+        },
+        {
+          "id": "2_3.xaneiro.s1.look-out",
+          "en": "Look out of the window",
+          "gl": "Mirar pola xanela",
+          "es": "Mirar por la ventanilla",
+          "tprAction": {
+            "gl": "Mirar pola xanela co dedo",
+            "es": "Mirar por la ventanilla con el dedo"
+          },
+          "category": "verb",
+          "lamina": "pal_look_out_of_the_window",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 11.0,
+          "nivel": "frecuente",
+          "curriculum_order": 365
+        },
+        {
+          "id": "2_3.xaneiro.s1.up-and-down-the-city",
+          "en": "Up and down the city",
+          "gl": "Arriba e abaixo pola cidade",
+          "es": "Arriba y abajo por la ciudad",
+          "tprAction": {
+            "gl": "Mover o volante e inclinarse",
+            "es": "Mover el volante e inclinarse"
+          },
+          "category": "complex",
+          "lamina": "pal_up_and_down_the_city",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 9.91,
+          "nivel": "frecuente",
+          "curriculum_order": 366
         }
       ]
     },
@@ -107,9 +466,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 44.73,
+          "importancia": 46.31,
           "nivel": "prioritaria",
-          "curriculum_order": 69
+          "curriculum_order": 367
         },
         {
           "id": "3_4.abril.s1.cloudy",
@@ -127,7 +486,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.35,
           "nivel": "prioritaria",
-          "curriculum_order": 70
+          "curriculum_order": 368
         },
         {
           "id": "3_4.xaneiro.s2.inside",
@@ -143,8 +502,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 44.31,
-          "curriculum_order": 71,
+          "importancia": 45.15,
+          "curriculum_order": 369,
           "lamina": "pal_inside"
         },
         {
@@ -161,9 +520,294 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 57.38,
+          "importancia": 59.7,
           "nivel": "prioritaria",
-          "curriculum_order": 72
+          "curriculum_order": 370
+        },
+        {
+          "id": "3_4.xaneiro.s2.jump-in-the-puddle",
+          "en": "Jump in the puddle",
+          "gl": "Salta na poza",
+          "es": "Salta en el charco",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Saltar cos dous pés dentro dunha poza imaxinaria",
+            "es": "Saltar con los dos pies dentro de un charco imaginario"
+          },
+          "lamina": "pal_jump_in_the_puddle",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 32.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 371
+        },
+        {
+          "id": "3_4.xaneiro.s2.put-up-the-umbrella",
+          "en": "Put up the umbrella",
+          "gl": "Abre o paraugas",
+          "es": "Abre el paraguas",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Abrir un paraugas imaxinario de golpe",
+            "es": "Abrir un paraguas imaginario de golpe"
+          },
+          "lamina": "pal_put_up_the_umbrella",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 32.56,
+          "nivel": "prioritaria",
+          "curriculum_order": 372
+        },
+        {
+          "id": "3_4.xaneiro.s2.stomp-your-boots",
+          "en": "Stomp your boots",
+          "gl": "Pisa forte coas botas",
+          "es": "Pisa fuerte con las botas",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Pisar forte coas botas imaxinarias: pum, pum",
+            "es": "Pisar fuerte con las botas imaginarias: pum, pum"
+          },
+          "lamina": "pal_stomp_your_boots",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 30.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 373
+        },
+        {
+          "id": "3_4.xaneiro.s2.under-the-umbrella",
+          "en": "Under the umbrella",
+          "gl": "Debaixo do paraugas",
+          "es": "Debajo del paraguas",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Xuntarse varias nenos e nenas debaixo dun paraugas imaxinario",
+            "es": "Juntarse varias niños y niñas debajo de un paraguas imaginario"
+          },
+          "lamina": "pal_under_the_umbrella",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 41.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 374
+        },
+        {
+          "id": "3_4.xaneiro.s2.wipe",
+          "en": "Wipe",
+          "gl": "Enxugar",
+          "es": "Secar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Enxugar a cara cunha toalla imaxinaria",
+            "es": "Secarse la cara con una toalla imaginaria"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.55,
+          "nivel": "prioritaria",
+          "curriculum_order": 375
+        },
+        {
+          "id": "0_2.xaneiro.s2.on-the-farm",
+          "en": "On the farm",
+          "gl": "Na granxa",
+          "es": "En la granja",
+          "tprAction": {
+            "gl": "Abrir os brazos coma a granxa",
+            "es": "Abrir los brazos como la granja"
+          },
+          "category": "complex",
+          "lamina": "pal_on_the_farm",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 40.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 376
+        },
+        {
+          "id": "2_3.xaneiro.s2.go-fast",
+          "en": "Go fast!",
+          "gl": "Vai rápido!",
+          "es": "¡Ve rápido!",
+          "tprAction": {
+            "gl": "Correr no sitio",
+            "es": "Correr en el sitio"
+          },
+          "category": "phrase",
+          "lamina": "pal_go_fast",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 37.98,
+          "nivel": "prioritaria",
+          "curriculum_order": 377
+        },
+        {
+          "id": "2_3.xaneiro.s2.go-slow",
+          "en": "Go slow",
+          "gl": "Vai amodo",
+          "es": "Ve despacio",
+          "tprAction": {
+            "gl": "Camiñar moi amodo",
+            "es": "Caminar muy despacio"
+          },
+          "category": "phrase",
+          "lamina": "pal_go_slow",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.3,
+          "nivel": "prioritaria",
+          "curriculum_order": 378
+        },
+        {
+          "id": "3_4.xaneiro.s2.muddy",
+          "en": "Muddy",
+          "gl": "Enlamado, enlamada",
+          "es": "Embarrado, embarrada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mirar as botas imaxinarias con cara de sorpresa",
+            "es": "Mirarse las botas imaginarias con cara de sorpresa"
+          },
+          "lamina": "pal_muddy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 26.21,
+          "nivel": "frecuente",
+          "curriculum_order": 379
+        },
+        {
+          "id": "3_4.xaneiro.s2.raincoat",
+          "en": "Raincoat",
+          "gl": "Chuvasqueiro",
+          "es": "Chubasquero",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñer a carapucha dun chuvasqueiro imaxinario",
+            "es": "Ponerse la capucha de un chubasquero imaginario"
+          },
+          "lamina": "pal_raincoat",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 380
+        },
+        {
+          "id": "3_4.xaneiro.s2.rainy",
+          "en": "Rainy",
+          "gl": "Chuvioso, chuviosa",
+          "es": "Lluvioso, lluviosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Baixar os dedos coma chuvia e mirar arriba",
+            "es": "Bajar los dedos como lluvia y mirar arriba"
+          },
+          "lamina": "pal_rainy",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 16.05,
+          "nivel": "frecuente",
+          "curriculum_order": 381
+        },
+        {
+          "id": "0_2.xaneiro.s2.here-a-moo-there-a-moo",
+          "en": "Here a moo, there a moo",
+          "gl": "Aquí un mu, alí un mu",
+          "es": "Aquí un mu, allí un mu",
+          "tprAction": {
+            "gl": "Sinalar a un lado e ao outro",
+            "es": "Señalar a un lado y al otro"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 18.34,
+          "nivel": "frecuente",
+          "curriculum_order": 382
+        },
+        {
+          "id": "0_2.xaneiro.s2.old-macdonald-had-a-farm",
+          "en": "Old MacDonald had a farm",
+          "gl": "O vello MacDonald tiña unha granxa",
+          "es": "El viejo MacDonald tenía una granja",
+          "tprAction": {
+            "gl": "Cantar e facer os animais",
+            "es": "Cantar y hacer los animales"
+          },
+          "category": "phrase",
+          "lamina": "pal_old_macdonald_had_a_farm",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 383
+        },
+        {
+          "id": "0_2.xaneiro.s2.what-does-the-cow-say",
+          "en": "What does the cow say?",
+          "gl": "Que di a vaca?",
+          "es": "¿Qué dice la vaca?",
+          "tprAction": {
+            "gl": "Amosar a vaca e agardar",
+            "es": "Enseñar la vaca y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 384
+        },
+        {
+          "id": "2_3.xaneiro.s2.faster-and-faster",
+          "en": "Faster and faster",
+          "gl": "Cada vez máis rápido",
+          "es": "Cada vez más rápido",
+          "tprAction": {
+            "gl": "Acelerar os pasos",
+            "es": "Acelerar los pasos"
+          },
+          "category": "complex",
+          "lamina": "pal_faster_and_faster",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 0.0,
+          "nivel": "frecuente",
+          "curriculum_order": 385
+        },
+        {
+          "id": "2_3.xaneiro.s2.nee-naw-nee-naw",
+          "en": "Nee-naw, nee-naw!",
+          "gl": "Ni-no, ni-no!",
+          "es": "¡Ni-no, ni-no!",
+          "tprAction": {
+            "gl": "Facer a sirena e correr",
+            "es": "Hacer la sirena y correr"
+          },
+          "category": "phrase",
+          "lamina": "pal_nee_naw_nee_naw",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 0.0,
+          "nivel": "frecuente",
+          "curriculum_order": 386
         }
       ]
     },
@@ -188,8 +832,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 43.87,
-          "curriculum_order": 73,
+          "importancia": 49.04,
+          "curriculum_order": 387,
           "lamina": "pal_cur_behind"
         },
         {
@@ -206,8 +850,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 40.3,
-          "curriculum_order": 74,
+          "importancia": 38.9,
+          "curriculum_order": 388,
           "lamina": "pal_front"
         },
         {
@@ -224,8 +868,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 51.64,
-          "curriculum_order": 75,
+          "importancia": 46.21,
+          "curriculum_order": 389,
           "lamina": "pal_cur_next_to"
         },
         {
@@ -242,9 +886,295 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "spatial_logic",
-          "importancia": 57.96,
+          "importancia": 57.6,
           "nivel": "prioritaria",
-          "curriculum_order": 76
+          "curriculum_order": 390
+        },
+        {
+          "id": "3_4.xaneiro.s3.drive",
+          "en": "Drive",
+          "gl": "Conducir",
+          "es": "Conducir",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Xirar un volante imaxinario",
+            "es": "Girar un volante imaginario"
+          },
+          "lamina": "pal_drive",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 35.51,
+          "nivel": "prioritaria",
+          "curriculum_order": 391
+        },
+        {
+          "id": "3_4.xaneiro.s3.stop-look-and-listen",
+          "en": "Stop, look and listen",
+          "gl": "Para, mira e escoita",
+          "es": "Para, mira y escucha",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Parar, mirar a ambos lados e levar a man á orella",
+            "es": "Parar, mirar a ambos lados y llevarse la mano a la oreja"
+          },
+          "lamina": "pal_stop_look_and_listen",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.12,
+          "nivel": "prioritaria",
+          "curriculum_order": 392
+        },
+        {
+          "id": "0_2.xaneiro.s3.in-the-nest",
+          "en": "In the nest",
+          "gl": "No niño",
+          "es": "En el nido",
+          "tprAction": {
+            "gl": "Facer un niño coas mans",
+            "es": "Hacer un nido con las manos"
+          },
+          "category": "complex",
+          "lamina": "pal_in_the_nest",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 32.65,
+          "nivel": "prioritaria",
+          "curriculum_order": 393
+        },
+        {
+          "id": "0_2.xaneiro.s3.up-the-arm",
+          "en": "Up the arm",
+          "gl": "Polo brazo arriba",
+          "es": "Por el brazo arriba",
+          "tprAction": {
+            "gl": "Subir cos dedos ata o ombro",
+            "es": "Subir con los dedos hasta el hombro"
+          },
+          "category": "complex",
+          "lamina": "pal_up_the_arm",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 40.84,
+          "nivel": "prioritaria",
+          "curriculum_order": 394
+        },
+        {
+          "id": "2_3.xaneiro.s3.wait-for-green",
+          "en": "Wait for green",
+          "gl": "Agarda polo verde",
+          "es": "Espera al verde",
+          "tprAction": {
+            "gl": "Parar e agardar",
+            "es": "Parar y esperar"
+          },
+          "category": "phrase",
+          "lamina": "pal_wait_for_green",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 28.46,
+          "nivel": "prioritaria",
+          "curriculum_order": 395
+        },
+        {
+          "id": "0_2.xaneiro.s3.tweet-tweet",
+          "en": "Tweet, tweet!",
+          "gl": "Pío, pío!",
+          "es": "¡Pío, pío!",
+          "tprAction": {
+            "gl": "Abrir e pechar os dedos coma un bico",
+            "es": "Abrir y cerrar los dedos como un pico"
+          },
+          "category": "phrase",
+          "lamina": "pal_tweet_tweet",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 28.01,
+          "nivel": "prioritaria",
+          "curriculum_order": 396
+        },
+        {
+          "id": "2_3.xaneiro.s3.hold-my-hand",
+          "en": "Hold my hand",
+          "gl": "Dáme a man",
+          "es": "Dame la mano",
+          "tprAction": {
+            "gl": "Coller a man da persoa adulta",
+            "es": "Coger la mano de la persona adulta"
+          },
+          "category": "verb",
+          "lamina": "pal_hold_my_hand",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 18.86,
+          "nivel": "frecuente",
+          "curriculum_order": 397
+        },
+        {
+          "id": "2_3.xaneiro.s3.look-left-look-right",
+          "en": "Look left, look right",
+          "gl": "Mira á esquerda, mira á dereita",
+          "es": "Mira a la izquierda, mira a la derecha",
+          "tprAction": {
+            "gl": "Mirar aos dous lados",
+            "es": "Mirar a los dos lados"
+          },
+          "category": "phrase",
+          "lamina": "pal_look_left_look_right",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 21.92,
+          "nivel": "frecuente",
+          "curriculum_order": 398
+        },
+        {
+          "id": "3_4.xaneiro.s3.all-aboard",
+          "en": "All aboard!",
+          "gl": "Todos a bordo!",
+          "es": "¡Todos a bordo!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Subir a un tren imaxinario cun paso grande",
+            "es": "Subir a un tren imaginario con un paso grande"
+          },
+          "lamina": "pal_all_aboard",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.92,
+          "nivel": "frecuente",
+          "curriculum_order": 399
+        },
+        {
+          "id": "3_4.xaneiro.s3.beep-beep",
+          "en": "Beep, beep!",
+          "gl": "Pi, pi!",
+          "es": "¡Pi, pi!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Premer unha bucina imaxinaria dúas veces",
+            "es": "Apretar un claxon imaginario dos veces"
+          },
+          "lamina": "pal_beep_beep",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.4,
+          "nivel": "frecuente",
+          "curriculum_order": 400
+        },
+        {
+          "id": "3_4.xaneiro.s3.pedal",
+          "en": "Pedal",
+          "gl": "Pedalear",
+          "es": "Pedalear",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Tombar de costas e pedalear no aire",
+            "es": "Tumbarse boca arriba y pedalear en el aire"
+          },
+          "lamina": "pal_pedal",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 15.0,
+          "nivel": "frecuente",
+          "curriculum_order": 401
+        },
+        {
+          "id": "0_2.xaneiro.s3.where-s-the-birdie",
+          "en": "Where's the birdie?",
+          "gl": "Onde está o paxariño?",
+          "es": "¿Dónde está el pajarito?",
+          "tprAction": {
+            "gl": "Buscar o paxaro coa man na testa",
+            "es": "Buscar el pájaro con la mano en la frente"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.36,
+          "nivel": "frecuente",
+          "curriculum_order": 402
+        },
+        {
+          "id": "2_3.xaneiro.s3.across-the-road",
+          "en": "Across the road",
+          "gl": "Ao outro lado da rúa",
+          "es": "Al otro lado de la calle",
+          "tprAction": {
+            "gl": "Camiñar dun lado ao outro",
+            "es": "Caminar de un lado al otro"
+          },
+          "category": "complex",
+          "lamina": "pal_across_the_road",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 11.01,
+          "nivel": "frecuente",
+          "curriculum_order": 403
+        },
+        {
+          "id": "2_3.xaneiro.s3.cross-the-road",
+          "en": "Cross the road",
+          "gl": "Cruzar a rúa",
+          "es": "Cruzar la calle",
+          "tprAction": {
+            "gl": "Mirar aos lados e camiñar",
+            "es": "Mirar a los lados y caminar"
+          },
+          "category": "verb",
+          "lamina": "pal_cross_the_road",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 9.8,
+          "nivel": "frecuente",
+          "curriculum_order": 404
+        },
+        {
+          "id": "2_3.xaneiro.s3.here-s-the-shop",
+          "en": "Here's the shop",
+          "gl": "Aquí está a tenda",
+          "es": "Aquí está la tienda",
+          "tprAction": {
+            "gl": "Sinalar a tenda",
+            "es": "Señalar la tienda"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 10.94,
+          "nivel": "frecuente",
+          "curriculum_order": 405
+        },
+        {
+          "id": "2_3.xaneiro.s3.post-a-letter",
+          "en": "Post a letter",
+          "gl": "Botar unha carta",
+          "es": "Echar una carta",
+          "tprAction": {
+            "gl": "Meter unha folla por unha raña",
+            "es": "Meter una hoja por una ranura"
+          },
+          "category": "verb",
+          "lamina": "pal_post_a_letter",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 9.55,
+          "nivel": "frecuente",
+          "curriculum_order": 406
         }
       ]
     },
@@ -271,7 +1201,7 @@
           "semantic_field": "everyday_world",
           "importancia": 37.29,
           "nivel": "prioritaria",
-          "curriculum_order": 77
+          "curriculum_order": 407
         },
         {
           "id": "3_4.xaneiro.s4.living-room",
@@ -288,7 +1218,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 51.35,
-          "curriculum_order": 78,
+          "curriculum_order": 408,
           "lamina": "pal_cur_living_room"
         },
         {
@@ -305,9 +1235,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 16.05,
+          "importancia": 17.34,
           "nivel": "prioritaria",
-          "curriculum_order": 79
+          "curriculum_order": 409
         },
         {
           "id": "2_3.decembro.s4.armchair",
@@ -323,9 +1253,383 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 12.17,
+          "importancia": 8.67,
           "nivel": "prioritaria",
-          "curriculum_order": 80
+          "curriculum_order": 410
+        },
+        {
+          "id": "3_4.xaneiro.s4.stairs",
+          "en": "Stairs",
+          "gl": "Escaleiras",
+          "es": "Escaleras",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Subir chanzos imaxinarios levantando os xeonllos",
+            "es": "Subir escalones imaginarios levantando las rodillas"
+          },
+          "lamina": "pal_stairs",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 411
+        },
+        {
+          "id": "3_4.xaneiro.s4.busy",
+          "en": "Busy",
+          "gl": "Ocupado, ocupada",
+          "es": "Ocupado, ocupada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mover as mans moi rápido coma quen traballa moito",
+            "es": "Mover las manos muy rápido como quien trabaja mucho"
+          },
+          "lamina": "pal_busy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 35.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 412
+        },
+        {
+          "id": "3_4.xaneiro.s4.on-the-sofa",
+          "en": "On the sofa",
+          "gl": "No sofá",
+          "es": "En el sofá",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Sentar nun sofá imaxinario e estirar as pernas",
+            "es": "Sentarse en un sofá imaginario y estirar las piernas"
+          },
+          "lamina": "pal_on_the_sofa",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 51.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 413
+        },
+        {
+          "id": "3_4.xaneiro.s4.rest",
+          "en": "Rest",
+          "gl": "Descansar",
+          "es": "Descansar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pousar a cabeza nos brazos e respirar amodo",
+            "es": "Apoyar la cabeza en los brazos y respirar despacio"
+          },
+          "lamina": "pal_rest",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 53.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 414
+        },
+        {
+          "id": "3_4.xaneiro.s4.turn-on",
+          "en": "Turn on",
+          "gl": "Acender",
+          "es": "Encender",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Premer un interruptor imaxinario e abrir os ollos",
+            "es": "Pulsar un interruptor imaginario y abrir los ojos"
+          },
+          "lamina": "pal_turn_on",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 56.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 415
+        },
+        {
+          "id": "0_2.xaneiro.s4.hush-little-baby",
+          "en": "Hush, little baby",
+          "gl": "Shh, bebé",
+          "es": "Shh, bebé",
+          "tprAction": {
+            "gl": "Randear e cantar baixiño",
+            "es": "Mecer y cantar bajito"
+          },
+          "category": "phrase",
+          "lamina": "pal_hush_little_baby",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 43.51,
+          "nivel": "prioritaria",
+          "curriculum_order": 416
+        },
+        {
+          "id": "0_2.xaneiro.s4.soft-and-slow",
+          "en": "Soft and slow",
+          "gl": "Suave e amodo",
+          "es": "Suave y despacio",
+          "tprAction": {
+            "gl": "Mover as mans moi amodo",
+            "es": "Mover las manos muy despacio"
+          },
+          "category": "complex",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 40.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 417
+        },
+        {
+          "id": "0_2.xaneiro.s4.sound-asleep",
+          "en": "Sound asleep",
+          "gl": "Profundamente durmido",
+          "es": "Profundamente dormido",
+          "tprAction": {
+            "gl": "Pousar a cabeza nas mans xuntas",
+            "es": "Apoyar la cabeza en las manos juntas"
+          },
+          "category": "complex",
+          "lamina": "pal_sound_asleep",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 32.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 418
+        },
+        {
+          "id": "3_4.xaneiro.s4.key",
+          "en": "Key",
+          "gl": "Chave",
+          "es": "Llave",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Meter unha chave imaxinaria na pechadura e xirala",
+            "es": "Meter una llave imaginaria en la cerradura y girarla"
+          },
+          "lamina": "pal_key",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 29.11,
+          "nivel": "prioritaria",
+          "curriculum_order": 419
+        },
+        {
+          "id": "2_3.xaneiro.s4.bye-bye-boat",
+          "en": "Bye-bye, boat!",
+          "gl": "Adeus, barco!",
+          "es": "¡Adiós, barco!",
+          "tprAction": {
+            "gl": "Acenar ao barco",
+            "es": "Saludar al barco"
+          },
+          "category": "phrase",
+          "lamina": "pal_bye_bye_boat",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.48,
+          "nivel": "frecuente",
+          "curriculum_order": 420
+        },
+        {
+          "id": "2_3.xaneiro.s4.hello-sailor",
+          "en": "Hello, sailor!",
+          "gl": "Ola, mariñeiro!",
+          "es": "¡Hola, marinero!",
+          "tprAction": {
+            "gl": "Facer o saúdo de mariñeiro",
+            "es": "Hacer el saludo de marinero"
+          },
+          "category": "phrase",
+          "lamina": "pal_hello_sailor",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 24.26,
+          "nivel": "frecuente",
+          "curriculum_order": 421
+        },
+        {
+          "id": "2_3.xaneiro.s4.up-with-the-crane",
+          "en": "Up with the crane",
+          "gl": "Arriba coa grúa",
+          "es": "Arriba con la grúa",
+          "tprAction": {
+            "gl": "Levantar o brazo amodo",
+            "es": "Levantar el brazo despacio"
+          },
+          "category": "complex",
+          "lamina": "pal_up_with_the_crane",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 21.12,
+          "nivel": "frecuente",
+          "curriculum_order": 422
+        },
+        {
+          "id": "3_4.xaneiro.s4.comfy",
+          "en": "Comfy",
+          "gl": "Cómodo, cómoda",
+          "es": "Cómodo, cómoda",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Acomodarse no chan cun sorriso",
+            "es": "Acomodarse en el suelo con una sonrisa"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 423
+        },
+        {
+          "id": "3_4.xaneiro.s4.messy",
+          "en": "Messy",
+          "gl": "Desordenado, desordenada",
+          "es": "Desordenado, desordenada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mover as mans cara a todos os lados coma un remuíño",
+            "es": "Mover las manos hacia todos lados como un remolino"
+          },
+          "lamina": "pal_messy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 424
+        },
+        {
+          "id": "3_4.xaneiro.s4.tick-tock",
+          "en": "Tick, tock!",
+          "gl": "Tic, tac!",
+          "es": "¡Tic, tac!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Mover a cabeza dun lado a outro ao pulso",
+            "es": "Mover la cabeza de un lado a otro al pulso"
+          },
+          "lamina": "pal_tick_tock",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.88,
+          "nivel": "frecuente",
+          "curriculum_order": 425
+        },
+        {
+          "id": "3_4.xaneiro.s4.upstairs-and-downstairs",
+          "en": "Upstairs and downstairs",
+          "gl": "Escaleiras arriba e abaixo",
+          "es": "Escaleras arriba y abajo",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Subir e baixar chanzos imaxinarios no sitio",
+            "es": "Subir y bajar escalones imaginarios en el sitio"
+          },
+          "lamina": "pal_upstairs_and_downstairs",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 426
+        },
+        {
+          "id": "0_2.xaneiro.s4.hum-a-tune",
+          "en": "Hum a tune",
+          "gl": "Cantaruxar",
+          "es": "Tararear",
+          "tprAction": {
+            "gl": "Cantaruxar cos beizos pechados",
+            "es": "Tararear con los labios cerrados"
+          },
+          "category": "verb",
+          "lamina": "pal_hum_a_tune",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.56,
+          "nivel": "frecuente",
+          "curriculum_order": 427
+        },
+        {
+          "id": "0_2.xaneiro.s4.listen-what-s-that",
+          "en": "Listen, what's that?",
+          "gl": "Escoita, que é iso?",
+          "es": "Escucha, ¿qué es eso?",
+          "tprAction": {
+            "gl": "Parar e levar a man á orella",
+            "es": "Parar y llevar la mano a la oreja"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 26.07,
+          "nivel": "frecuente",
+          "curriculum_order": 428
+        },
+        {
+          "id": "2_3.xaneiro.s4.toot-the-horn",
+          "en": "Toot the horn",
+          "gl": "Tocar a serea",
+          "es": "Tocar la sirena",
+          "tprAction": {
+            "gl": "Facer «tuuu» coma o barco",
+            "es": "Hacer «tuuu» como el barco"
+          },
+          "category": "verb",
+          "lamina": "pal_toot_the_horn",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 5.47,
+          "nivel": "frecuente",
+          "curriculum_order": 429
+        },
+        {
+          "id": "2_3.xaneiro.s4.toot-toot",
+          "en": "Toot, toot!",
+          "gl": "Tuu, tuu!",
+          "es": "¡Tuu, tuu!",
+          "tprAction": {
+            "gl": "Facer a serea do barco",
+            "es": "Hacer la sirena del barco"
+          },
+          "category": "phrase",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 0.0,
+          "nivel": "frecuente",
+          "curriculum_order": 430
+        },
+        {
+          "id": "2_3.xaneiro.s4.wave-to-the-boat",
+          "en": "Wave to the boat",
+          "gl": "Acenar ao barco",
+          "es": "Saludar al barco",
+          "tprAction": {
+            "gl": "Acenar cara ao mar",
+            "es": "Saludar hacia el mar"
+          },
+          "category": "verb",
+          "lamina": "pal_wave_to_the_boat",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 13.94,
+          "nivel": "frecuente",
+          "curriculum_order": 431
         }
       ]
     }

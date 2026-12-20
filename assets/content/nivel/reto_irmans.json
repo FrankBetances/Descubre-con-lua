@@ -30,23 +30,23 @@
      "lamina": "auga"
     },
     "palabraMaior": {
-     "en": "School",
-     "gl": "Escola",
-     "es": "Escuela",
-     "lamina": "pal_school"
+     "en": "Hello!",
+     "gl": "Ola!",
+     "es": "¡Hola!",
+     "lamina": "pal_hello"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 1 (0-2 anos e 2-3 anos)",
      "es": "Reto de hermanos · Semana 1 (0-2 años y 2-3 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 2-3 anos («Flota ou afúndese?») dille «School» e «Water» a quen vai en 0-2 anos («Mollado e seco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 2-3 años («¿Flota o se hunde?») dice «School» y «Water» a quien va en 0-2 años («Mojado y seco»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 2-3 anos («Flota ou afúndese?») dille «Hello!» e «Water» a quen vai en 0-2 anos («Mollado e seco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 2-3 años («¿Flota o se hunde?») dice «Hello!» y «Water» a quien va en 0-2 años («Mojado y seco»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Water, and School!",
+    "fraseEn": "Water, and Hello!",
     "fraseSignificado": {
-     "gl": "Auga e Escola.",
-     "es": "Agua y Escuela."
+     "gl": "Auga e Ola.",
+     "es": "Agua y ¡Hola."
     }
    },
    {
@@ -77,23 +77,23 @@
      "lamina": "pal_wet"
     },
     "palabraMaior": {
-     "en": "Play",
-     "gl": "Xogar",
-     "es": "Jugar",
-     "lamina": "pal_cur_play"
+     "en": "Take turns",
+     "gl": "Facer quendas",
+     "es": "Turnarse",
+     "lamina": "pal_take_turns"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (0-2 anos e 2-3 anos)",
      "es": "Reto de hermanos · Semana 2 (0-2 años y 2-3 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 2-3 anos («Flota ou afúndese?») dille «Play» e «Wet» a quen vai en 0-2 anos («Mollado e seco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 2-3 años («¿Flota o se hunde?») dice «Play» y «Wet» a quien va en 0-2 años («Mojado y seco»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 2-3 anos («Flota ou afúndese?») dille «Take turns» e «Wet» a quen vai en 0-2 anos («Mollado e seco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 2-3 años («¿Flota o se hunde?») dice «Take turns» y «Wet» a quien va en 0-2 años («Mojado y seco»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Wet, and Play!",
+    "fraseEn": "Wet, and Take turns!",
     "fraseSignificado": {
-     "gl": "Mollado e Xogar.",
-     "es": "Mojado y Jugar."
+     "gl": "Mollado e Facer quendas.",
+     "es": "Mojado y Turnarse."
     }
    },
    {
@@ -171,23 +171,23 @@
      "lamina": "auga"
     },
     "palabraMaior": {
-     "en": "Play",
-     "gl": "Xogar",
-     "es": "Jugar",
-     "lamina": "pal_cur_play"
+     "en": "Take turns",
+     "gl": "Facer quendas",
+     "es": "Turnarse",
+     "lamina": "pal_take_turns"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (0-2 anos e 2-3 anos)",
      "es": "Reto de hermanos · Semana 4 (0-2 años y 2-3 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 2-3 anos («Flota ou afúndese?») dille «Play» e «Water» a quen vai en 0-2 anos («Mollado e seco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 2-3 años («¿Flota o se hunde?») dice «Play» y «Water» a quien va en 0-2 años («Mojado y seco»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 2-3 anos («Flota ou afúndese?») dille «Take turns» e «Water» a quen vai en 0-2 anos («Mollado e seco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 2-3 años («¿Flota o se hunde?») dice «Take turns» y «Water» a quien va en 0-2 años («Mojado y seco»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Water, and Play!",
+    "fraseEn": "Water, and Take turns!",
     "fraseSignificado": {
-     "gl": "Auga e Xogar.",
-     "es": "Agua y Jugar."
+     "gl": "Auga e Facer quendas.",
+     "es": "Agua y Turnarse."
     }
    },
    {
@@ -641,23 +641,23 @@
      "lamina": "pal_02_tick_tock"
     },
     "palabraMaior": {
-     "en": "Cloud",
-     "gl": "Nube",
-     "es": "Nube",
-     "lamina": "pal_cloud"
+     "en": "Flash",
+     "gl": "Destellar",
+     "es": "Destellar",
+     "lamina": "pal_flash"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (0-2 anos e 2-3 anos)",
      "es": "Reto de hermanos · Semana 2 (0-2 años y 2-3 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 2-3 anos («Pum grande, pum pequeno») dille «Cloud» e «Tick-tock, clock!» a quen vai en 0-2 anos («Follas ao trasluz»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 2-3 años («Pum grande, pum pequeño») dice «Cloud» y «Tick-tock, clock!» a quien va en 0-2 años («Hojas a contraluz»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 2-3 anos («Pum grande, pum pequeno») dille «Flash» e «Tick-tock, clock!» a quen vai en 0-2 anos («Follas ao trasluz»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 2-3 años («Pum grande, pum pequeño») dice «Flash» y «Tick-tock, clock!» a quien va en 0-2 años («Hojas a contraluz»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Tick-tock, clock, and Cloud!",
+    "fraseEn": "Tick-tock, clock, and Flash!",
     "fraseSignificado": {
-     "gl": "Tic-tac, reloxo e Nube.",
-     "es": "¡Tic-tac, reloj y Nube."
+     "gl": "Tic-tac, reloxo e Destellar.",
+     "es": "¡Tic-tac, reloj y Destellar."
     }
    },
    {
@@ -688,23 +688,23 @@
      "lamina": "pal_good_morning"
     },
     "palabraMaior": {
-     "en": "Cap",
-     "gl": "Gorra",
-     "es": "Gorra",
-     "lamina": "pal_cap"
+     "en": "Fasten",
+     "gl": "Abrochar",
+     "es": "Abrochar",
+     "lamina": "pal_fasten"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (0-2 anos e 2-3 anos)",
      "es": "Reto de hermanos · Semana 3 (0-2 años y 2-3 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 2-3 anos («Pum grande, pum pequeno») dille «Cap» e «Good morning» a quen vai en 0-2 anos («Follas ao trasluz»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 2-3 años («Pum grande, pum pequeño») dice «Cap» y «Good morning» a quien va en 0-2 años («Hojas a contraluz»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 2-3 anos («Pum grande, pum pequeno») dille «Fasten» e «Good morning» a quen vai en 0-2 anos («Follas ao trasluz»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 2-3 años («Pum grande, pum pequeño») dice «Fasten» y «Good morning» a quien va en 0-2 años («Hojas a contraluz»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Good morning, and Cap!",
+    "fraseEn": "Good morning, and Fasten!",
     "fraseSignificado": {
-     "gl": "Bos días e Gorra.",
-     "es": "Buenos días y Gorra."
+     "gl": "Bos días e Abrochar.",
+     "es": "Buenos días y Abrochar."
     }
    },
    {
@@ -735,23 +735,23 @@
      "lamina": "pal_eye"
     },
     "palabraMaior": {
-     "en": "Cloud",
-     "gl": "Nube",
-     "es": "Nube",
-     "lamina": "pal_cloud"
+     "en": "Flash",
+     "gl": "Destellar",
+     "es": "Destellar",
+     "lamina": "pal_flash"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (0-2 anos e 2-3 anos)",
      "es": "Reto de hermanos · Semana 4 (0-2 años y 2-3 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 2-3 anos («Pum grande, pum pequeno») dille «Cloud» e «Eye» a quen vai en 0-2 anos («Follas ao trasluz»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 2-3 años («Pum grande, pum pequeño») dice «Cloud» y «Eye» a quien va en 0-2 años («Hojas a contraluz»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 2-3 anos («Pum grande, pum pequeno») dille «Flash» e «Eye» a quen vai en 0-2 anos («Follas ao trasluz»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 2-3 años («Pum grande, pum pequeño») dice «Flash» y «Eye» a quien va en 0-2 años («Hojas a contraluz»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Eye, and Cloud!",
+    "fraseEn": "Eye, and Flash!",
     "fraseSignificado": {
-     "gl": "Ollo e Nube.",
-     "es": "Ojo y Nube."
+     "gl": "Ollo e Destellar.",
+     "es": "Ojo y Destellar."
     }
    },
    {
@@ -1906,29 +1906,29 @@
      }
     },
     "palabraMenor": {
-     "en": "School",
-     "gl": "Escola",
-     "es": "Escuela",
-     "lamina": "pal_school"
+     "en": "Hello!",
+     "gl": "Ola!",
+     "es": "¡Hola!",
+     "lamina": "pal_hello"
     },
     "palabraMaior": {
-     "en": "Hello",
-     "gl": "Ola",
-     "es": "Hola",
-     "lamina": "pal_hello"
+     "en": "Classroom",
+     "gl": "Aula",
+     "es": "Aula",
+     "lamina": "pal_classroom"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 1 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 1 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «Hello» e «School» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «Hello» y «School» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «Classroom» e «Hello!» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «Classroom» y «Hello!» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "School, and Hello!",
+    "fraseEn": "Hello, and Classroom!",
     "fraseSignificado": {
-     "gl": "Escola e Ola.",
-     "es": "Escuela y Hola."
+     "gl": "Ola e Aula.",
+     "es": "¡Hola y Aula."
     }
    },
    {
@@ -1953,29 +1953,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Play",
-     "gl": "Xogar",
-     "es": "Jugar",
-     "lamina": "pal_cur_play"
+     "en": "Take turns",
+     "gl": "Facer quendas",
+     "es": "Turnarse",
+     "lamina": "pal_take_turns"
     },
     "palabraMaior": {
-     "en": "Window",
-     "gl": "Fiestra",
-     "es": "Ventana",
-     "lamina": "pal_window"
+     "en": "train",
+     "gl": "tren",
+     "es": "tren",
+     "lamina": "pal_pal_train"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 2 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «Window» e «Play» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «Window» y «Play» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «train» e «Take turns» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «train» y «Take turns» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Play, and Window!",
+    "fraseEn": "Take turns, and train!",
     "fraseSignificado": {
-     "gl": "Xogar e Fiestra.",
-     "es": "Jugar y Ventana."
+     "gl": "Facer quendas e tren.",
+     "es": "Turnarse y tren."
     }
    },
    {
@@ -2006,23 +2006,23 @@
      "lamina": "pal_cur_put"
     },
     "palabraMaior": {
-     "en": "Baby",
-     "gl": "Bebé",
-     "es": "Bebé",
-     "lamina": "pal_baby"
+     "en": "My turn",
+     "gl": "A miña quenda",
+     "es": "Mi turno",
+     "lamina": "pal_my_turn"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 3 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «Baby» e «Put» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «Baby» y «Put» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «My turn» e «Put» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «My turn» y «Put» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Put, and Baby!",
+    "fraseEn": "Put, and My turn!",
     "fraseSignificado": {
-     "gl": "Pór e Bebé.",
-     "es": "Poner y Bebé."
+     "gl": "Pór e A miña quenda.",
+     "es": "Poner y Mi turno."
     }
    },
    {
@@ -2047,29 +2047,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Play",
-     "gl": "Xogar",
-     "es": "Jugar",
-     "lamina": "pal_cur_play"
+     "en": "Take turns",
+     "gl": "Facer quendas",
+     "es": "Turnarse",
+     "lamina": "pal_take_turns"
     },
     "palabraMaior": {
-     "en": "cup",
-     "gl": "cunca",
-     "es": "taza",
-     "lamina": "pal_cup"
+     "en": "train",
+     "gl": "tren",
+     "es": "tren",
+     "lamina": "pal_pal_train"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 4 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «cup» e «Play» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «cup» y «Play» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Que torre aguanta?») dille «train» e «Take turns» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «train» y «Take turns» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Play, and cup!",
+    "fraseEn": "Take turns, and train!",
     "fraseSignificado": {
-     "gl": "Xogar e cunca.",
-     "es": "Jugar y taza."
+     "gl": "Facer quendas e tren.",
+     "es": "Turnarse y tren."
     }
    },
    {
@@ -2147,23 +2147,23 @@
      "lamina": "pal_cur_around"
     },
     "palabraMaior": {
-     "en": "Smell",
-     "gl": "Cheirar",
-     "es": "Oler",
-     "lamina": "pal_smell"
+     "en": "Your turn",
+     "gl": "A túa quenda",
+     "es": "Tu turno",
+     "lamina": "pal_your_turn"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 2 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Smell» e «Around» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Smell» y «Around» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Your turn» e «Around» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Your turn» y «Around» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Around, and Smell!",
+    "fraseEn": "Around, and Your turn!",
     "fraseSignificado": {
-     "gl": "Arredor e Cheirar.",
-     "es": "Alrededor y Oler."
+     "gl": "Arredor e A túa quenda.",
+     "es": "Alrededor y Tu turno."
     }
    },
    {
@@ -2194,9 +2194,9 @@
      "lamina": "pal_zoom"
     },
     "palabraMaior": {
-     "en": "push",
-     "gl": "empurrar",
-     "es": "empujar",
+     "en": "Push",
+     "gl": "Empurrar",
+     "es": "Empujar",
      "lamina": "pal_push"
     },
     "titulo": {
@@ -2204,13 +2204,13 @@
      "es": "Reto de hermanos · Semana 3 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «push» e «Zoom» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «push» y «Zoom» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Push» e «Zoom» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Push» y «Zoom» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Zoom, and push!",
+    "fraseEn": "Zoom, and Push!",
     "fraseSignificado": {
-     "gl": "Ir a toda velocidade e empurrar.",
-     "es": "Ir a toda velocidad y empujar."
+     "gl": "Ir a toda velocidade e Empurrar.",
+     "es": "Ir a toda velocidad y Empujar."
     }
    },
    {
@@ -2241,23 +2241,23 @@
      "lamina": "pal_cur_around"
     },
     "palabraMaior": {
-     "en": "Smell",
-     "gl": "Cheirar",
-     "es": "Oler",
-     "lamina": "pal_smell"
+     "en": "Your turn",
+     "gl": "A túa quenda",
+     "es": "Tu turno",
+     "lamina": "pal_your_turn"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 4 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Smell» e «Around» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Smell» y «Around» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Your turn» e «Around» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Your turn» y «Around» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Around, and Smell!",
+    "fraseEn": "Around, and Your turn!",
     "fraseSignificado": {
-     "gl": "Arredor e Cheirar.",
-     "es": "Alrededor y Oler."
+     "gl": "Arredor e A túa quenda.",
+     "es": "Alrededor y Tu turno."
     }
    },
    {
@@ -2476,23 +2476,23 @@
      "lamina": "pal_puddle"
     },
     "palabraMaior": {
-     "en": "Stomp",
-     "gl": "Patear",
-     "es": "Pisotear",
-     "lamina": "pal_stomp"
+     "en": "Boots",
+     "gl": "Botas",
+     "es": "Botas",
+     "lamina": "pal_boots"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 1 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 1 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Stomp» e «Puddle» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Stomp» y «Puddle» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Boots» e «Puddle» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Boots» y «Puddle» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Puddle, and Stomp!",
+    "fraseEn": "Puddle, and Boots!",
     "fraseSignificado": {
-     "gl": "Poza e Patear.",
-     "es": "Charco y Pisotear."
+     "gl": "Poza e Botas.",
+     "es": "Charco y Botas."
     }
    },
    {
@@ -2517,10 +2517,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Cloud",
-     "gl": "Nube",
-     "es": "Nube",
-     "lamina": "pal_cloud"
+     "en": "Flash",
+     "gl": "Destellar",
+     "es": "Destellar",
+     "lamina": "pal_flash"
     },
     "palabraMaior": {
      "en": "Light",
@@ -2533,13 +2533,13 @@
      "es": "Reto de hermanos · Semana 2 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Light» e «Cloud» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Light» y «Cloud» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Light» e «Flash» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Light» y «Flash» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Cloud, and Light!",
+    "fraseEn": "Flash, and Light!",
     "fraseSignificado": {
-     "gl": "Nube e Luz.",
-     "es": "Nube y Luz."
+     "gl": "Destellar e Luz.",
+     "es": "Destellar y Luz."
     }
    },
    {
@@ -2564,10 +2564,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Cap",
-     "gl": "Gorra",
-     "es": "Gorra",
-     "lamina": "pal_cap"
+     "en": "Fasten",
+     "gl": "Abrochar",
+     "es": "Abrochar",
+     "lamina": "pal_fasten"
     },
     "palabraMaior": {
      "en": "Yawn",
@@ -2580,13 +2580,13 @@
      "es": "Reto de hermanos · Semana 3 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Yawn» e «Cap» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Yawn» y «Cap» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Yawn» e «Fasten» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Yawn» y «Fasten» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Cap, and Yawn!",
+    "fraseEn": "Fasten, and Yawn!",
     "fraseSignificado": {
-     "gl": "Gorra e Bocexar.",
-     "es": "Gorra y Bostezar."
+     "gl": "Abrochar e Bocexar.",
+     "es": "Abrochar y Bostezar."
     }
    },
    {
@@ -2611,10 +2611,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Cloud",
-     "gl": "Nube",
-     "es": "Nube",
-     "lamina": "pal_cloud"
+     "en": "Flash",
+     "gl": "Destellar",
+     "es": "Destellar",
+     "lamina": "pal_flash"
     },
     "palabraMaior": {
      "en": "Light",
@@ -2627,13 +2627,13 @@
      "es": "Reto de hermanos · Semana 4 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Light» e «Cloud» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Light» y «Cloud» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («O teléfono de vasos») dille «Light» e «Flash» a quen vai en 2-3 anos («Pum grande, pum pequeno»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («El teléfono de vasos») dice «Light» y «Flash» a quien va en 2-3 años («Pum grande, pum pequeño»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Cloud, and Light!",
+    "fraseEn": "Flash, and Light!",
     "fraseSignificado": {
-     "gl": "Nube e Luz.",
-     "es": "Nube y Luz."
+     "gl": "Destellar e Luz.",
+     "es": "Destellar y Luz."
     }
    },
    {
@@ -2805,23 +2805,23 @@
      "lamina": "pal_motorbike"
     },
     "palabraMaior": {
-     "en": "Drip",
-     "gl": "Pingar",
-     "es": "Gotear",
-     "lamina": "pal_drip"
+     "en": "cup",
+     "gl": "cunca",
+     "es": "taza",
+     "lamina": "pal_cup"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 4 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («A sombra da torre») dille «Drip» e «Motorbike» a quen vai en 2-3 anos («Pan duro, pan brando»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («La sombra de la torre») dice «Drip» y «Motorbike» a quien va en 2-3 años («Pan duro, pan blando»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («A sombra da torre») dille «cup» e «Motorbike» a quen vai en 2-3 anos («Pan duro, pan brando»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («La sombra de la torre») dice «cup» y «Motorbike» a quien va en 2-3 años («Pan duro, pan blando»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Motorbike, and Drip!",
+    "fraseEn": "Motorbike, and cup!",
     "fraseSignificado": {
-     "gl": "Moto e Pingar.",
-     "es": "Moto y Gotear."
+     "gl": "Moto e cunca.",
+     "es": "Moto y taza."
     }
    },
    {
@@ -3134,23 +3134,23 @@
      "lamina": "pal_star"
     },
     "palabraMaior": {
-     "en": "Banana",
-     "gl": "Plátano",
-     "es": "Plátano",
-     "lamina": "pal_pal_banana"
+     "en": "Thank you",
+     "gl": "Grazas",
+     "es": "Gracias",
+     "lamina": "pal_thank_you"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 3 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Un prato para cada un») dille «Banana» e «Star» a quen vai en 2-3 anos («Primeiro mollo, despois xabón»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («Un plato para cada uno») dice «Banana» y «Star» a quien va en 2-3 años («Primero mojo, después jabón»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Un prato para cada un») dille «Thank you» e «Star» a quen vai en 2-3 anos («Primeiro mollo, despois xabón»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («Un plato para cada uno») dice «Thank you» y «Star» a quien va en 2-3 años («Primero mojo, después jabón»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Star, and Banana!",
+    "fraseEn": "Star, and Thank you!",
     "fraseSignificado": {
-     "gl": "Estrela e Plátano.",
-     "es": "Estrella y Plátano."
+     "gl": "Estrela e Grazas.",
+     "es": "Estrella y Gracias."
     }
    },
    {
@@ -3275,23 +3275,23 @@
      "lamina": "pal_wing"
     },
     "palabraMaior": {
-     "en": "Flower",
-     "gl": "Flor",
-     "es": "Flor",
-     "lamina": "pal_flower"
+     "en": "hungry",
+     "gl": "con fame",
+     "es": "con hambre",
+     "lamina": "pal_hungry"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 2 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Verter amodo») dille «Flower» e «Wing» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («Verter despacio») dice «Flower» y «Wing» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Verter amodo») dille «hungry» e «Wing» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («Verter despacio») dice «hungry» y «Wing» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Wing, and Flower!",
+    "fraseEn": "Wing, and hungry!",
     "fraseSignificado": {
-     "gl": "Á e Flor.",
-     "es": "Ala y Flor."
+     "gl": "Á e con fame.",
+     "es": "Ala y con hambre."
     }
    },
    {
@@ -3369,23 +3369,23 @@
      "lamina": "pal_wing"
     },
     "palabraMaior": {
-     "en": "Flower",
-     "gl": "Flor",
-     "es": "Flor",
-     "lamina": "pal_flower"
+     "en": "hungry",
+     "gl": "con fame",
+     "es": "con hambre",
+     "lamina": "pal_hungry"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (2-3 anos e 3-4 anos)",
      "es": "Reto de hermanos · Semana 4 (2-3 años y 3-4 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 3-4 anos («Verter amodo») dille «Flower» e «Wing» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 3-4 años («Verter despacio») dice «Flower» y «Wing» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 3-4 anos («Verter amodo») dille «hungry» e «Wing» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 3-4 años («Verter despacio») dice «hungry» y «Wing» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Wing, and Flower!",
+    "fraseEn": "Wing, and hungry!",
     "fraseSignificado": {
-     "gl": "Á e Flor.",
-     "es": "Ala y Flor."
+     "gl": "Á e con fame.",
+     "es": "Ala y con hambre."
     }
    },
    {
@@ -3788,29 +3788,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Hello",
-     "gl": "Ola",
-     "es": "Hola",
-     "lamina": "pal_hello"
+     "en": "Classroom",
+     "gl": "Aula",
+     "es": "Aula",
+     "lamina": "pal_classroom"
     },
     "palabraMaior": {
-     "en": "Rule",
-     "gl": "Norma",
-     "es": "Norma",
-     "lamina": "pal_cur_rule"
+     "en": "Bell",
+     "gl": "Campá",
+     "es": "Campana",
+     "lamina": "pal_bell"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 1 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 1 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Rule» e «Hello» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Rule» y «Hello» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Bell» e «Classroom» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Bell» y «Classroom» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Hello, and Rule!",
+    "fraseEn": "Classroom, and Bell!",
     "fraseSignificado": {
-     "gl": "Ola e Norma.",
-     "es": "Hola y Norma."
+     "gl": "Aula e Campá.",
+     "es": "Aula y Campana."
     }
    },
    {
@@ -3835,10 +3835,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Window",
-     "gl": "Fiestra",
-     "es": "Ventana",
-     "lamina": "pal_window"
+     "en": "train",
+     "gl": "tren",
+     "es": "tren",
+     "lamina": "pal_pal_train"
     },
     "palabraMaior": {
      "en": "Tall",
@@ -3851,13 +3851,13 @@
      "es": "Reto de hermanos · Semana 2 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Tall» e «Window» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Tall» y «Window» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Tall» e «train» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Tall» y «train» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Window, and Tall!",
+    "fraseEn": "train, and Tall!",
     "fraseSignificado": {
-     "gl": "Fiestra e Alto, alta.",
-     "es": "Ventana y Alto, alta."
+     "gl": "tren e Alto, alta.",
+     "es": "tren y Alto, alta."
     }
    },
    {
@@ -3882,10 +3882,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Baby",
-     "gl": "Bebé",
-     "es": "Bebé",
-     "lamina": "pal_baby"
+     "en": "My turn",
+     "gl": "A miña quenda",
+     "es": "Mi turno",
+     "lamina": "pal_my_turn"
     },
     "palabraMaior": {
      "en": "Healthy",
@@ -3898,13 +3898,13 @@
      "es": "Reto de hermanos · Semana 3 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Healthy» e «Baby» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Healthy» y «Baby» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Healthy» e «My turn» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Healthy» y «My turn» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Baby, and Healthy!",
+    "fraseEn": "My turn, and Healthy!",
     "fraseSignificado": {
-     "gl": "Bebé e San.",
-     "es": "Bebé y Sano."
+     "gl": "A miña quenda e San.",
+     "es": "Mi turno y Sano."
     }
    },
    {
@@ -3929,10 +3929,10 @@
      }
     },
     "palabraMenor": {
-     "en": "cup",
-     "gl": "cunca",
-     "es": "taza",
-     "lamina": "pal_cup"
+     "en": "train",
+     "gl": "tren",
+     "es": "tren",
+     "lamina": "pal_pal_train"
     },
     "palabraMaior": {
      "en": "Tall",
@@ -3945,13 +3945,13 @@
      "es": "Reto de hermanos · Semana 4 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Tall» e «cup» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Tall» y «cup» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Tall» e «train» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Tall» y «train» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "cup, and Tall!",
+    "fraseEn": "train, and Tall!",
     "fraseSignificado": {
-     "gl": "cunca e Alto, alta.",
-     "es": "taza y Alto, alta."
+     "gl": "tren e Alto, alta.",
+     "es": "tren y Alto, alta."
     }
    },
    {
@@ -4023,10 +4023,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Smell",
-     "gl": "Cheirar",
-     "es": "Oler",
-     "lamina": "pal_smell"
+     "en": "Your turn",
+     "gl": "A túa quenda",
+     "es": "Tu turno",
+     "lamina": "pal_your_turn"
     },
     "palabraMaior": {
      "en": "Hide",
@@ -4039,13 +4039,13 @@
      "es": "Reto de hermanos · Semana 2 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Hide» e «Smell» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Escuchar el corazón») dice «Hide» y «Smell» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Hide» e «Your turn» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Escuchar el corazón») dice «Hide» y «Your turn» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Smell, and Hide!",
+    "fraseEn": "Your turn, and Hide!",
     "fraseSignificado": {
-     "gl": "Cheirar e Agochar.",
-     "es": "Oler y Esconder."
+     "gl": "A túa quenda e Agochar.",
+     "es": "Tu turno y Esconder."
     }
    },
    {
@@ -4070,9 +4070,9 @@
      }
     },
     "palabraMenor": {
-     "en": "push",
-     "gl": "empurrar",
-     "es": "empujar",
+     "en": "Push",
+     "gl": "Empurrar",
+     "es": "Empujar",
      "lamina": "pal_push"
     },
     "palabraMaior": {
@@ -4086,13 +4086,13 @@
      "es": "Reto de hermanos · Semana 3 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Careful» e «push» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Escuchar el corazón») dice «Careful» y «push» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Careful» e «Push» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Escuchar el corazón») dice «Careful» y «Push» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "push, and Careful!",
+    "fraseEn": "Push, and Careful!",
     "fraseSignificado": {
-     "gl": "empurrar e Con coidado.",
-     "es": "empujar y Con cuidado."
+     "gl": "Empurrar e Con coidado.",
+     "es": "Empujar y Con cuidado."
     }
    },
    {
@@ -4117,10 +4117,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Smell",
-     "gl": "Cheirar",
-     "es": "Oler",
-     "lamina": "pal_smell"
+     "en": "Your turn",
+     "gl": "A túa quenda",
+     "es": "Tu turno",
+     "lamina": "pal_your_turn"
     },
     "palabraMaior": {
      "en": "Hide",
@@ -4133,13 +4133,13 @@
      "es": "Reto de hermanos · Semana 4 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Hide» e «Smell» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Escuchar el corazón») dice «Hide» y «Smell» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Hide» e «Your turn» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Escuchar el corazón») dice «Hide» y «Your turn» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Smell, and Hide!",
+    "fraseEn": "Your turn, and Hide!",
     "fraseSignificado": {
-     "gl": "Cheirar e Agochar.",
-     "es": "Oler y Esconder."
+     "gl": "A túa quenda e Agochar.",
+     "es": "Tu turno y Esconder."
     }
    },
    {
@@ -4217,23 +4217,23 @@
      "lamina": "pal_roll"
     },
     "palabraMaior": {
-     "en": "Strong",
-     "gl": "Forte",
-     "es": "Fuerte",
-     "lamina": "pal_cur_strong"
+     "en": "Old",
+     "gl": "Vello, vella",
+     "es": "Viejo, vieja",
+     "lamina": "pal_old"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 2 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Strong» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Strong» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Old» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Old» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Roll, and Strong!",
+    "fraseEn": "Roll, and Old!",
     "fraseSignificado": {
-     "gl": "Rodar e Forte.",
-     "es": "Rodar y Fuerte."
+     "gl": "Rodar e Vello, vella.",
+     "es": "Rodar y Viejo, vieja."
     }
    },
    {
@@ -4264,23 +4264,23 @@
      "lamina": "pal_sniff"
     },
     "palabraMaior": {
-     "en": "Insect",
-     "gl": "Insecto",
-     "es": "Insecto",
-     "lamina": "pal_cur_insect"
+     "en": "gentle",
+     "gl": "con delicadeza",
+     "es": "con delicadeza",
+     "lamina": "pal_gentle"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 3 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Insect» e «Sniff» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Insect» y «Sniff» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «gentle» e «Sniff» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «gentle» y «Sniff» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Sniff, and Insect!",
+    "fraseEn": "Sniff, and gentle!",
     "fraseSignificado": {
-     "gl": "Ulir e Insecto.",
-     "es": "Olfatear y Insecto."
+     "gl": "Ulir e con delicadeza.",
+     "es": "Olfatear y con delicadeza."
     }
    },
    {
@@ -4311,23 +4311,23 @@
      "lamina": "pal_roll"
     },
     "palabraMaior": {
-     "en": "Strong",
-     "gl": "Forte",
-     "es": "Fuerte",
-     "lamina": "pal_cur_strong"
+     "en": "Old",
+     "gl": "Vello, vella",
+     "es": "Viejo, vieja",
+     "lamina": "pal_old"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 4 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Strong» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Strong» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «Old» e «Roll» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «Old» y «Roll» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Roll, and Strong!",
+    "fraseEn": "Roll, and Old!",
     "fraseSignificado": {
-     "gl": "Rodar e Forte.",
-     "es": "Rodar y Fuerte."
+     "gl": "Rodar e Vello, vella.",
+     "es": "Rodar y Viejo, vieja."
     }
    },
    {
@@ -4352,10 +4352,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Stomp",
-     "gl": "Patear",
-     "es": "Pisotear",
-     "lamina": "pal_stomp"
+     "en": "Boots",
+     "gl": "Botas",
+     "es": "Botas",
+     "lamina": "pal_boots"
     },
     "palabraMaior": {
      "en": "Drum",
@@ -4368,13 +4368,13 @@
      "es": "Reto de hermanos · Semana 1 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Coa lupa, máis grande») dille «Drum» e «Stomp» a quen vai en 3-4 anos («O teléfono de vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Con la lupa, más grande») dice «Drum» y «Stomp» a quien va en 3-4 años («El teléfono de vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Coa lupa, máis grande») dille «Drum» e «Boots» a quen vai en 3-4 anos («O teléfono de vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Con la lupa, más grande») dice «Drum» y «Boots» a quien va en 3-4 años («El teléfono de vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Stomp, and Drum!",
+    "fraseEn": "Boots, and Drum!",
     "fraseSignificado": {
-     "gl": "Patear e Tambor.",
-     "es": "Pisotear y Tambor."
+     "gl": "Botas e Tambor.",
+     "es": "Botas y Tambor."
     }
    },
    {
@@ -4405,23 +4405,23 @@
      "lamina": "pal_light"
     },
     "palabraMaior": {
-     "en": "Few",
-     "gl": "Poucos",
-     "es": "Pocos",
-     "lamina": "pal_cur_few"
+     "en": "Gloves",
+     "gl": "Luvas",
+     "es": "Guantes",
+     "lamina": "pal_gloves"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 2 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Coa lupa, máis grande») dille «Few» e «Light» a quen vai en 3-4 anos («O teléfono de vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Con la lupa, más grande») dice «Few» y «Light» a quien va en 3-4 años («El teléfono de vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Coa lupa, máis grande») dille «Gloves» e «Light» a quen vai en 3-4 anos («O teléfono de vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Con la lupa, más grande») dice «Gloves» y «Light» a quien va en 3-4 años («El teléfono de vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Light, and Few!",
+    "fraseEn": "Light, and Gloves!",
     "fraseSignificado": {
-     "gl": "Luz e Poucos.",
-     "es": "Luz y Pocos."
+     "gl": "Luz e Luvas.",
+     "es": "Luz y Guantes."
     }
    },
    {
@@ -4499,23 +4499,23 @@
      "lamina": "pal_light"
     },
     "palabraMaior": {
-     "en": "Few",
-     "gl": "Poucos",
-     "es": "Pocos",
-     "lamina": "pal_cur_few"
+     "en": "Gloves",
+     "gl": "Luvas",
+     "es": "Guantes",
+     "lamina": "pal_gloves"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 4 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («Coa lupa, máis grande») dille «Few» e «Light» a quen vai en 3-4 anos («O teléfono de vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («Con la lupa, más grande») dice «Few» y «Light» a quien va en 3-4 años («El teléfono de vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («Coa lupa, máis grande») dille «Gloves» e «Light» a quen vai en 3-4 anos («O teléfono de vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («Con la lupa, más grande») dice «Gloves» y «Light» a quien va en 3-4 años («El teléfono de vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Light, and Few!",
+    "fraseEn": "Light, and Gloves!",
     "fraseSignificado": {
-     "gl": "Luz e Poucos.",
-     "es": "Luz y Pocos."
+     "gl": "Luz e Luvas.",
+     "es": "Luz y Guantes."
     }
    },
    {
@@ -4681,10 +4681,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Drip",
-     "gl": "Pingar",
-     "es": "Gotear",
-     "lamina": "pal_drip"
+     "en": "cup",
+     "gl": "cunca",
+     "es": "taza",
+     "lamina": "pal_cup"
     },
     "palabraMaior": {
      "en": "Cloudy",
@@ -4697,13 +4697,13 @@
      "es": "Reto de hermanos · Semana 4 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («A padiola») dille «Cloudy» e «Drip» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («La camilla») dice «Cloudy» y «Drip» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («A padiola») dille «Cloudy» e «cup» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («La camilla») dice «Cloudy» y «cup» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Drip, and Cloudy!",
+    "fraseEn": "cup, and Cloudy!",
     "fraseSignificado": {
-     "gl": "Pingar e Nubrado, nubrada.",
-     "es": "Gotear y Nublado, nublada."
+     "gl": "cunca e Nubrado, nubrada.",
+     "es": "taza y Nublado, nublada."
     }
    },
    {
@@ -5010,29 +5010,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Banana",
-     "gl": "Plátano",
-     "es": "Plátano",
-     "lamina": "pal_pal_banana"
+     "en": "Thank you",
+     "gl": "Grazas",
+     "es": "Gracias",
+     "lamina": "pal_thank_you"
     },
     "palabraMaior": {
-     "en": "Vegetable",
-     "gl": "Verdura",
-     "es": "Verdura",
-     "lamina": "pal_cur_vegetable"
+     "en": "hat",
+     "gl": "sombreiro",
+     "es": "sombrero",
+     "lamina": "pal_hat"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 3 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («O muíño de vento») dille «Vegetable» e «Banana» a quen vai en 3-4 anos («Un prato para cada un»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («El molinillo de viento») dice «Vegetable» y «Banana» a quien va en 3-4 años («Un plato para cada uno»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («O muíño de vento») dille «hat» e «Thank you» a quen vai en 3-4 anos («Un prato para cada un»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («El molinillo de viento») dice «hat» y «Thank you» a quien va en 3-4 años («Un plato para cada uno»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Banana, and Vegetable!",
+    "fraseEn": "Thank you, and hat!",
     "fraseSignificado": {
-     "gl": "Plátano e Verdura.",
-     "es": "Plátano y Verdura."
+     "gl": "Grazas e sombreiro.",
+     "es": "Gracias y sombrero."
     }
    },
    {
@@ -5151,29 +5151,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Flower",
-     "gl": "Flor",
-     "es": "Flor",
-     "lamina": "pal_flower"
+     "en": "hungry",
+     "gl": "con fame",
+     "es": "con hambre",
+     "lamina": "pal_hungry"
     },
     "palabraMaior": {
-     "en": "Nest",
-     "gl": "Niño",
-     "es": "Nido",
-     "lamina": "pal_nest"
+     "en": "stormy",
+     "gl": "de treboada",
+     "es": "de tormenta",
+     "lamina": "pal_stormy"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 2 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 2 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «Nest» e «Flower» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («La orquesta de la tormenta») dice «Nest» y «Flower» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «stormy» e «hungry» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («La orquesta de la tormenta») dice «stormy» y «hungry» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Flower, and Nest!",
+    "fraseEn": "hungry, and stormy!",
     "fraseSignificado": {
-     "gl": "Flor e Niño.",
-     "es": "Flor y Nido."
+     "gl": "con fame e de treboada.",
+     "es": "con hambre y de tormenta."
     }
    },
    {
@@ -5245,29 +5245,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Flower",
-     "gl": "Flor",
-     "es": "Flor",
-     "lamina": "pal_flower"
+     "en": "hungry",
+     "gl": "con fame",
+     "es": "con hambre",
+     "lamina": "pal_hungry"
     },
     "palabraMaior": {
-     "en": "Nest",
-     "gl": "Niño",
-     "es": "Nido",
-     "lamina": "pal_nest"
+     "en": "stormy",
+     "gl": "de treboada",
+     "es": "de tormenta",
+     "lamina": "pal_stormy"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 4 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 4 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «Nest» e «Flower» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («La orquesta de la tormenta») dice «Nest» y «Flower» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «stormy» e «hungry» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («La orquesta de la tormenta») dice «stormy» y «hungry» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Flower, and Nest!",
+    "fraseEn": "hungry, and stormy!",
     "fraseSignificado": {
-     "gl": "Flor e Niño.",
-     "es": "Flor y Nido."
+     "gl": "con fame e de treboada.",
+     "es": "con hambre y de tormenta."
     }
    },
    {
@@ -5392,23 +5392,23 @@
      "lamina": "pal_fork"
     },
     "palabraMaior": {
-     "en": "Storm",
-     "gl": "Treboada",
-     "es": "Tormenta",
-     "lamina": "pal_storm"
+     "en": "Collect rain",
+     "gl": "Recoller choiva",
+     "es": "Recoger lluvia",
+     "lamina": "pal_collect_rain"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (3-4 anos e 4-5 anos)",
      "es": "Reto de hermanos · Semana 3 (3-4 años y 4-5 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 4-5 anos («A sombra e o sol») dille «Storm» e «fork» a quen vai en 3-4 anos («A música dos vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 4-5 años («La sombra y el sol») dice «Storm» y «fork» a quien va en 3-4 años («La música de los vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 4-5 anos («A sombra e o sol») dille «Collect rain» e «fork» a quen vai en 3-4 anos («A música dos vasos»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 4-5 años («La sombra y el sol») dice «Collect rain» y «fork» a quien va en 3-4 años («La música de los vasos»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "fork, and Storm!",
+    "fraseEn": "fork, and Collect rain!",
     "fraseSignificado": {
-     "gl": "garfo e Treboada.",
-     "es": "tenedor y Tormenta."
+     "gl": "garfo e Recoller choiva.",
+     "es": "tenedor y Recoger lluvia."
     }
    },
    {
@@ -5670,10 +5670,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Rule",
-     "gl": "Norma",
-     "es": "Norma",
-     "lamina": "pal_cur_rule"
+     "en": "Bell",
+     "gl": "Campá",
+     "es": "Campana",
+     "lamina": "pal_bell"
     },
     "palabraMaior": {
      "en": "Meeting",
@@ -5686,13 +5686,13 @@
      "es": "Reto de hermanos · Semana 1 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («Cores que nacen») dille «Meeting» e «Rule» a quen vai en 4-5 anos («Que venda absorbe?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («Colores que nacen») dice «Meeting» y «Rule» a quien va en 4-5 años («¿Qué venda absorbe?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («Cores que nacen») dille «Meeting» e «Bell» a quen vai en 4-5 anos («Que venda absorbe?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («Colores que nacen») dice «Meeting» y «Bell» a quien va en 4-5 años («¿Qué venda absorbe?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Rule, and Meeting!",
+    "fraseEn": "Bell, and Meeting!",
     "fraseSignificado": {
-     "gl": "Norma e Reunión.",
-     "es": "Norma y Reunión."
+     "gl": "Campá e Reunión.",
+     "es": "Campana y Reunión."
     }
    },
    {
@@ -6093,10 +6093,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Strong",
-     "gl": "Forte",
-     "es": "Fuerte",
-     "lamina": "pal_cur_strong"
+     "en": "Old",
+     "gl": "Vello, vella",
+     "es": "Viejo, vieja",
+     "lamina": "pal_old"
     },
     "palabraMaior": {
      "en": "Round",
@@ -6109,13 +6109,13 @@
      "es": "Reto de hermanos · Semana 2 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Strong» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Strong» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Old» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Old» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Strong, and Round!",
+    "fraseEn": "Old, and Round!",
     "fraseSignificado": {
-     "gl": "Forte e Redondo, redonda.",
-     "es": "Fuerte y Redondo, redonda."
+     "gl": "Vello, vella e Redondo, redonda.",
+     "es": "Viejo, vieja y Redondo, redonda."
     }
    },
    {
@@ -6140,10 +6140,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Insect",
-     "gl": "Insecto",
-     "es": "Insecto",
-     "lamina": "pal_cur_insect"
+     "en": "gentle",
+     "gl": "con delicadeza",
+     "es": "con delicadeza",
+     "lamina": "pal_gentle"
     },
     "palabraMaior": {
      "en": "Colourful",
@@ -6156,13 +6156,13 @@
      "es": "Reto de hermanos · Semana 3 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A bolboreta igual») dille «Colourful» e «Insect» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La mariposa igual») dice «Colourful» y «Insect» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A bolboreta igual») dille «Colourful» e «gentle» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La mariposa igual») dice «Colourful» y «gentle» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Insect, and Colourful!",
+    "fraseEn": "gentle, and Colourful!",
     "fraseSignificado": {
-     "gl": "Insecto e Colorido.",
-     "es": "Insecto y Colorido."
+     "gl": "con delicadeza e Colorido.",
+     "es": "con delicadeza y Colorido."
     }
    },
    {
@@ -6187,10 +6187,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Strong",
-     "gl": "Forte",
-     "es": "Fuerte",
-     "lamina": "pal_cur_strong"
+     "en": "Old",
+     "gl": "Vello, vella",
+     "es": "Viejo, vieja",
+     "lamina": "pal_old"
     },
     "palabraMaior": {
      "en": "Round",
@@ -6203,13 +6203,13 @@
      "es": "Reto de hermanos · Semana 4 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Strong» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Strong» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A bolboreta igual») dille «Round» e «Old» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La mariposa igual») dice «Round» y «Old» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Strong, and Round!",
+    "fraseEn": "Old, and Round!",
     "fraseSignificado": {
-     "gl": "Forte e Redondo, redonda.",
-     "es": "Fuerte y Redondo, redonda."
+     "gl": "Vello, vella e Redondo, redonda.",
+     "es": "Viejo, vieja y Redondo, redonda."
     }
    },
    {
@@ -6281,10 +6281,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Few",
-     "gl": "Poucos",
-     "es": "Pocos",
-     "lamina": "pal_cur_few"
+     "en": "Gloves",
+     "gl": "Luvas",
+     "es": "Guantes",
+     "lamina": "pal_gloves"
     },
     "palabraMaior": {
      "en": "Space",
@@ -6297,13 +6297,13 @@
      "es": "Reto de hermanos · Semana 2 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («O círculo que xira») dille «Space» e «Few» a quen vai en 4-5 anos («Coa lupa, máis grande»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («El círculo que gira») dice «Space» y «Few» a quien va en 4-5 años («Con la lupa, más grande»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («O círculo que xira») dille «Space» e «Gloves» a quen vai en 4-5 anos («Coa lupa, máis grande»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («El círculo que gira») dice «Space» y «Gloves» a quien va en 4-5 años («Con la lupa, más grande»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Few, and Space!",
+    "fraseEn": "Gloves, and Space!",
     "fraseSignificado": {
-     "gl": "Poucos e Espazo.",
-     "es": "Pocos y Espacio."
+     "gl": "Luvas e Espazo.",
+     "es": "Guantes y Espacio."
     }
    },
    {
@@ -6334,23 +6334,23 @@
      "lamina": "pal_bright"
     },
     "palabraMaior": {
-     "en": "Calendar",
-     "gl": "Calendario",
-     "es": "Calendario",
-     "lamina": "pal_calendar"
+     "en": "Count the days",
+     "gl": "Contar os días",
+     "es": "Contar los días",
+     "lamina": "pal_count_the_days"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (4-5 anos e 5-6 anos)",
      "es": "Reto de hermanos · Semana 3 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («O círculo que xira») dille «Calendar» e «Bright» a quen vai en 4-5 anos («Coa lupa, máis grande»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («El círculo que gira») dice «Calendar» y «Bright» a quien va en 4-5 años («Con la lupa, más grande»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («O círculo que xira») dille «Count the days» e «Bright» a quen vai en 4-5 anos («Coa lupa, máis grande»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («El círculo que gira») dice «Count the days» y «Bright» a quien va en 4-5 años («Con la lupa, más grande»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Bright, and Calendar!",
+    "fraseEn": "Bright, and Count the days!",
     "fraseSignificado": {
-     "gl": "Luminoso, luminosa e Calendario.",
-     "es": "Luminoso, luminosa y Calendario."
+     "gl": "Luminoso, luminosa e Contar os días.",
+     "es": "Luminoso, luminosa y Contar los días."
     }
    },
    {
@@ -6375,10 +6375,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Few",
-     "gl": "Poucos",
-     "es": "Pocos",
-     "lamina": "pal_cur_few"
+     "en": "Gloves",
+     "gl": "Luvas",
+     "es": "Guantes",
+     "lamina": "pal_gloves"
     },
     "palabraMaior": {
      "en": "Space",
@@ -6391,13 +6391,13 @@
      "es": "Reto de hermanos · Semana 4 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («O círculo que xira») dille «Space» e «Few» a quen vai en 4-5 anos («Coa lupa, máis grande»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («El círculo que gira») dice «Space» y «Few» a quien va en 4-5 años («Con la lupa, más grande»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («O círculo que xira») dille «Space» e «Gloves» a quen vai en 4-5 anos («Coa lupa, máis grande»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («El círculo que gira») dice «Space» y «Gloves» a quien va en 4-5 años («Con la lupa, más grande»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Few, and Space!",
+    "fraseEn": "Gloves, and Space!",
     "fraseSignificado": {
-     "gl": "Poucos e Espazo.",
-     "es": "Pocos y Espacio."
+     "gl": "Luvas e Espazo.",
+     "es": "Guantes y Espacio."
     }
    },
    {
@@ -6892,29 +6892,29 @@
      }
     },
     "palabraMenor": {
-     "en": "Vegetable",
-     "gl": "Verdura",
-     "es": "Verdura",
-     "lamina": "pal_cur_vegetable"
+     "en": "hat",
+     "gl": "sombreiro",
+     "es": "sombrero",
+     "lamina": "pal_hat"
     },
     "palabraMaior": {
-     "en": "Five",
-     "gl": "Cinco",
-     "es": "Cinco",
-     "lamina": "pal_five"
+     "en": "suitcase",
+     "gl": "maleta",
+     "es": "maleta",
+     "lamina": "pal_pal_suitcase"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (4-5 anos e 5-6 anos)",
      "es": "Reto de hermanos · Semana 3 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («O mapa do tesouro») dille «Five» e «Vegetable» a quen vai en 4-5 anos («O muíño de vento»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («El mapa del tesoro») dice «Five» y «Vegetable» a quien va en 4-5 años («El molinillo de viento»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («O mapa do tesouro») dille «suitcase» e «hat» a quen vai en 4-5 anos («O muíño de vento»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («El mapa del tesoro») dice «suitcase» y «hat» a quien va en 4-5 años («El molinillo de viento»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Vegetable, and Five!",
+    "fraseEn": "hat, and suitcase!",
     "fraseSignificado": {
-     "gl": "Verdura e Cinco.",
-     "es": "Verdura y Cinco."
+     "gl": "sombreiro e maleta.",
+     "es": "sombrero y maleta."
     }
    },
    {
@@ -7033,10 +7033,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Nest",
-     "gl": "Niño",
-     "es": "Nido",
-     "lamina": "pal_nest"
+     "en": "stormy",
+     "gl": "de treboada",
+     "es": "de tormenta",
+     "lamina": "pal_stormy"
     },
     "palabraMaior": {
      "en": "Ocean floor",
@@ -7049,13 +7049,13 @@
      "es": "Reto de hermanos · Semana 2 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A maleta que pesa») dille «Ocean floor» e «Nest» a quen vai en 4-5 anos («A orquestra da tormenta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La maleta que pesa») dice «Ocean floor» y «Nest» a quien va en 4-5 años («La orquesta de la tormenta»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A maleta que pesa») dille «Ocean floor» e «stormy» a quen vai en 4-5 anos («A orquestra da tormenta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La maleta que pesa») dice «Ocean floor» y «stormy» a quien va en 4-5 años («La orquesta de la tormenta»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Nest, and Ocean floor!",
+    "fraseEn": "stormy, and Ocean floor!",
     "fraseSignificado": {
-     "gl": "Niño e Fondo do mar.",
-     "es": "Nido y Fondo del mar."
+     "gl": "de treboada e Fondo do mar.",
+     "es": "de tormenta y Fondo del mar."
     }
    },
    {
@@ -7086,23 +7086,23 @@
      "lamina": "pal_deep"
     },
     "palabraMaior": {
-     "en": "Energy",
-     "gl": "Enerxía",
-     "es": "Energía",
-     "lamina": "pal_cur_energy"
+     "en": "Planet Earth",
+     "gl": "Terra",
+     "es": "Tierra",
+     "lamina": "pal_planet_earth"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (4-5 anos e 5-6 anos)",
      "es": "Reto de hermanos · Semana 3 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A maleta que pesa») dille «Energy» e «Deep» a quen vai en 4-5 anos («A orquestra da tormenta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La maleta que pesa») dice «Energy» y «Deep» a quien va en 4-5 años («La orquesta de la tormenta»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A maleta que pesa») dille «Planet Earth» e «Deep» a quen vai en 4-5 anos («A orquestra da tormenta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La maleta que pesa») dice «Planet Earth» y «Deep» a quien va en 4-5 años («La orquesta de la tormenta»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Deep, and Energy!",
+    "fraseEn": "Deep, and Planet Earth!",
     "fraseSignificado": {
-     "gl": "Fondo, fonda e Enerxía.",
-     "es": "Profundo, profunda y Energía."
+     "gl": "Fondo, fonda e Terra.",
+     "es": "Profundo, profunda y Tierra."
     }
    },
    {
@@ -7127,10 +7127,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Nest",
-     "gl": "Niño",
-     "es": "Nido",
-     "lamina": "pal_nest"
+     "en": "stormy",
+     "gl": "de treboada",
+     "es": "de tormenta",
+     "lamina": "pal_stormy"
     },
     "palabraMaior": {
      "en": "Ocean floor",
@@ -7143,13 +7143,13 @@
      "es": "Reto de hermanos · Semana 4 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A maleta que pesa») dille «Ocean floor» e «Nest» a quen vai en 4-5 anos («A orquestra da tormenta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La maleta que pesa») dice «Ocean floor» y «Nest» a quien va en 4-5 años («La orquesta de la tormenta»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A maleta que pesa») dille «Ocean floor» e «stormy» a quen vai en 4-5 anos («A orquestra da tormenta»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La maleta que pesa») dice «Ocean floor» y «stormy» a quien va en 4-5 años («La orquesta de la tormenta»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Nest, and Ocean floor!",
+    "fraseEn": "stormy, and Ocean floor!",
     "fraseSignificado": {
-     "gl": "Niño e Fondo do mar.",
-     "es": "Nido y Fondo del mar."
+     "gl": "de treboada e Fondo do mar.",
+     "es": "de tormenta y Fondo del mar."
     }
    },
    {
@@ -7268,10 +7268,10 @@
      }
     },
     "palabraMenor": {
-     "en": "Storm",
-     "gl": "Treboada",
-     "es": "Tormenta",
-     "lamina": "pal_storm"
+     "en": "Collect rain",
+     "gl": "Recoller choiva",
+     "es": "Recoger lluvia",
+     "lamina": "pal_collect_rain"
     },
     "palabraMaior": {
      "en": "Friendly",
@@ -7284,13 +7284,13 @@
      "es": "Reto de hermanos · Semana 3 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Friendly» e «Storm» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («Mensajes de luz») dice «Friendly» y «Storm» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Friendly» e «Collect rain» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («Mensajes de luz») dice «Friendly» y «Collect rain» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Storm, and Friendly!",
+    "fraseEn": "Collect rain, and Friendly!",
     "fraseSignificado": {
-     "gl": "Treboada e Simpático, simpática.",
-     "es": "Tormenta y Simpático, simpática."
+     "gl": "Recoller choiva e Simpático, simpática.",
+     "es": "Recoger lluvia y Simpático, simpática."
     }
    },
    {
@@ -7368,23 +7368,23 @@
      "lamina": "pal_cur_fishing"
     },
     "palabraMaior": {
-     "en": "Learn",
-     "gl": "Aprender",
-     "es": "Aprender",
-     "lamina": "pal_cur_learn"
+     "en": "Basket",
+     "gl": "Cesto",
+     "es": "Cesta",
+     "lamina": "pal_pal_basket"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 1 (4-5 anos e 5-6 anos)",
      "es": "Reto de hermanos · Semana 1 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A frauta do tren») dille «Learn» e «Fishing» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La flauta del tren») dice «Learn» y «Fishing» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A frauta do tren») dille «Basket» e «Fishing» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La flauta del tren») dice «Basket» y «Fishing» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Fishing, and Learn!",
+    "fraseEn": "Fishing, and Basket!",
     "fraseSignificado": {
-     "gl": "Pesca e Aprender.",
-     "es": "Pesca y Aprender."
+     "gl": "Pesca e Cesto.",
+     "es": "Pesca y Cesta."
     }
    },
    {
@@ -7462,23 +7462,23 @@
      "lamina": "pal_cur_young"
     },
     "palabraMaior": {
-     "en": "Speech",
-     "gl": "Discurso",
-     "es": "Discurso",
-     "lamina": "pal_cur_speech"
+     "en": "Important",
+     "gl": "Importante",
+     "es": "Importante",
+     "lamina": "pal_cur_important"
     },
     "titulo": {
      "gl": "Reto de irmáns · Semana 3 (4-5 anos e 5-6 anos)",
      "es": "Reto de hermanos · Semana 3 (4-5 años y 5-6 años)"
     },
     "instrucion": {
-     "gl": "Quen vai en 5-6 anos («A frauta do tren») dille «Speech» e «Young» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-     "es": "Quien va en 5-6 años («La flauta del tren») dice «Speech» y «Young» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos."
+     "gl": "Quen vai en 5-6 anos («A frauta do tren») dille «Important» e «Young» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+     "es": "Quien va en 5-6 años («La flauta del tren») dice «Important» y «Young» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos."
     },
-    "fraseEn": "Young, and Speech!",
+    "fraseEn": "Young, and Important!",
     "fraseSignificado": {
-     "gl": "Novo e Discurso.",
-     "es": "Joven y Discurso."
+     "gl": "Novo e Importante.",
+     "es": "Joven y Importante."
     }
    },
    {

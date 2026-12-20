@@ -31,13 +31,14 @@ void main() {
       'O-20261215-1 · Paso 4.1: integridad curricular in-place en assets/content/tpr/',
       () {
     test(
-        '828 huecos de su edad, y con el archivo las 3945 palabras inglesas distintas; ids únicos y en el CSV',
+        '4216 huecos, cada palabra en su edad, y al menos las 3945 palabras inglesas distintas; ids únicos y en el CSV',
         () {
       final csvLines = File('tools/tpr_clasificacion.csv')
           .readAsLinesSync()
           .where((l) => l.trim().isNotEmpty)
           .toList();
-      expect(csvLines.length, 829); // cabecera + los 828 huecos (O-20261220-2)
+      expect(
+          csvLines.length, 4217); // cabecera + los 4216 huecos (O-20261220-3)
 
       final csvIds = <String>{};
       for (final line in csvLines.skip(1)) {
@@ -63,8 +64,8 @@ void main() {
 
       expect(total, csvIds.length);
       // O-20261220-2: las de otra edad no se pierden, van al archivo.
-      final archivo = jsonDecode(File(
-                  'tools/curriculo/archivo_palabras_fuera_de_edad.json')
+      final archivo = jsonDecode(
+          File('tools/curriculo/archivo_palabras_fuera_de_edad.json')
               .readAsStringSync()) as Map<String, dynamic>;
       for (final v in archivo.values) {
         for (final p in (v as List).cast<Map>()) {

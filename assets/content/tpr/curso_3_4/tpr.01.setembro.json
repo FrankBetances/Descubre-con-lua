@@ -26,7 +26,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 15.54,
+          "importancia": 22.42,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
@@ -61,7 +61,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 36.04,
+          "importancia": 44.01,
           "nivel": "prioritaria",
           "curriculum_order": 3,
           "lamina": "pal_cur_name"
@@ -80,9 +80,222 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 45.29,
+          "importancia": 45.72,
           "nivel": "prioritaria",
           "curriculum_order": 4
+        },
+        {
+          "id": "3_4.setembro.s2.backpack",
+          "en": "Backpack",
+          "gl": "Mochila",
+          "es": "Mochila",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Poñer unha mochila imaxinaria ás costas",
+            "es": "Ponerse una mochila imaginaria a la espalda"
+          },
+          "lamina": "pal_backpack",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 16.94,
+          "nivel": "prioritaria",
+          "curriculum_order": 5
+        },
+        {
+          "id": "3_4.setembro.s1.hand-in-hand",
+          "en": "Hand in hand",
+          "gl": "Da man",
+          "es": "De la mano",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Coller a man do compañeiro e camiñar xuntos",
+            "es": "Coger la mano del compañero y caminar juntos"
+          },
+          "lamina": "pal_hand_in_hand",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 48.29,
+          "nivel": "prioritaria",
+          "curriculum_order": 6
+        },
+        {
+          "id": "3_4.setembro.s1.new",
+          "en": "New",
+          "gl": "Novo, nova",
+          "es": "Nuevo, nueva",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Amosar algo coas mans como se fose un agasallo",
+            "es": "Mostrar algo con las manos como si fuera un regalo"
+          },
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 50.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 7
+        },
+        {
+          "id": "0_2.setembro.s1.hello-little-one",
+          "en": "Hello, little one!",
+          "gl": "Ola, pequeno!",
+          "es": "¡Hola, pequeño!",
+          "tprAction": {
+            "gl": "Acenar preto da cara do bebé",
+            "es": "Saludar cerca de la cara del bebé"
+          },
+          "category": "phrase",
+          "lamina": "pal_hello_little_one",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 49.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 8
+        },
+        {
+          "id": "0_2.setembro.s1.in-my-arms",
+          "en": "In my arms",
+          "gl": "Nos meus brazos",
+          "es": "En mis brazos",
+          "tprAction": {
+            "gl": "Coller o bebé en brazos",
+            "es": "Coger al bebé en brazos"
+          },
+          "category": "complex",
+          "lamina": "pal_in_my_arms",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 61.22,
+          "nivel": "prioritaria",
+          "curriculum_order": 9
+        },
+        {
+          "id": "2_3.setembro.s1.back-in-the-box",
+          "en": "Back in the box",
+          "gl": "Outra vez na caixa",
+          "es": "Otra vez en la caja",
+          "tprAction": {
+            "gl": "Meter o xoguete na caixa",
+            "es": "Meter el juguete en la caja"
+          },
+          "category": "complex",
+          "lamina": "pal_back_in_the_box",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 43.91,
+          "nivel": "prioritaria",
+          "curriculum_order": 10
+        },
+        {
+          "id": "3_4.abril.s1.look-up",
+          "en": "Look up",
+          "gl": "Mirar arriba",
+          "es": "Mirar arriba",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Levantar a cabeza e mirar ao ceo",
+            "es": "Levantar la cabeza y mirar al cielo"
+          },
+          "lamina": "pal_look_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 63.0,
+          "nivel": "prioritaria",
+          "curriculum_order": 11
+        },
+        {
+          "id": "3_4.xaneiro.s3.train",
+          "en": "Train",
+          "gl": "Tren",
+          "es": "Tren",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer un tren poñendo as mans nos ombros de quen vai diante",
+            "es": "Hacer un tren poniendo las manos en los hombros de quien va delante"
+          },
+          "lamina": "pal_pal_train",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 56.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 12
+        },
+        {
+          "id": "2_3.setembro.s1.coat-on-the-peg",
+          "en": "Coat on the peg",
+          "gl": "Abrigo na percha",
+          "es": "Abrigo en la percha",
+          "tprAction": {
+            "gl": "Colgar o abrigo",
+            "es": "Colgar el abrigo"
+          },
+          "category": "complex",
+          "lamina": "pal_coat_on_the_peg",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 16.8,
+          "nivel": "frecuente",
+          "curriculum_order": 13
+        },
+        {
+          "id": "2_3.setembro.s1.it-goes-here",
+          "en": "It goes here",
+          "gl": "Vai aquí",
+          "es": "Va aquí",
+          "tprAction": {
+            "gl": "Pousar o xoguete no seu sitio",
+            "es": "Dejar el juguete en su sitio"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 22.79,
+          "nivel": "frecuente",
+          "curriculum_order": 14
+        },
+        {
+          "id": "0_2.setembro.s1.mummy-and-me",
+          "en": "Mummy and me",
+          "gl": "A mamá e mais eu",
+          "es": "Mamá y yo",
+          "tprAction": {
+            "gl": "Sinalar a mamá e despois o bebé",
+            "es": "Señalar a mamá y luego al bebé"
+          },
+          "category": "complex",
+          "lamina": "pal_mummy_and_me",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 22.5,
+          "nivel": "frecuente",
+          "curriculum_order": 15
+        },
+        {
+          "id": "2_3.setembro.s1.where-does-it-go",
+          "en": "Where does it go?",
+          "gl": "Onde vai?",
+          "es": "¿Dónde va?",
+          "tprAction": {
+            "gl": "Coller un xoguete e mirar arredor",
+            "es": "Coger un juguete y mirar alrededor"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 15.49,
+          "nivel": "frecuente",
+          "curriculum_order": 16
         }
       ]
     },
@@ -107,9 +320,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 32.12,
+          "importancia": 27.78,
           "nivel": "prioritaria",
-          "curriculum_order": 5
+          "curriculum_order": 17
         },
         {
           "id": "3_4.setembro.s2.eraser",
@@ -126,7 +339,7 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 8.67,
-          "curriculum_order": 6,
+          "curriculum_order": 18,
           "lamina": "pal_cur_eraser"
         },
         {
@@ -143,9 +356,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 32.26,
+          "importancia": 35.76,
           "nivel": "prioritaria",
-          "curriculum_order": 7
+          "curriculum_order": 19
         },
         {
           "id": "3_4.setembro.s2.crayon",
@@ -163,7 +376,306 @@
           "semantic_field": "music_art",
           "importancia": 19.17,
           "nivel": "prioritaria",
-          "curriculum_order": 8
+          "curriculum_order": 20
+        },
+        {
+          "id": "3_4.setembro.s2.all-together",
+          "en": "All together",
+          "gl": "Todos xuntos",
+          "es": "Todos juntos",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Dar as mans en círculo e subilas á vez",
+            "es": "Darse las manos en círculo y subirlas a la vez"
+          },
+          "lamina": "pal_all_together",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 35.89,
+          "nivel": "prioritaria",
+          "curriculum_order": 21
+        },
+        {
+          "id": "3_4.setembro.s2.one-by-one",
+          "en": "One by one",
+          "gl": "Un a un",
+          "es": "Uno a uno",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Tocar o ombro de cada neno ou nena, dunha en unha",
+            "es": "Tocar el hombro de cada niño o niña, de una en una"
+          },
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 44.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 22
+        },
+        {
+          "id": "3_4.setembro.s2.point",
+          "en": "Point",
+          "gl": "Sinalar",
+          "es": "Señalar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Sinalar co dedo algo que está preto",
+            "es": "Señalar con el dedo algo que está cerca"
+          },
+          "lamina": "pal_point",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 52.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 23
+        },
+        {
+          "id": "3_4.setembro.s2.your-turn",
+          "en": "Your turn!",
+          "gl": "A túa vez!",
+          "es": "¡Te toca!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Sinalar con amabilidade a quen lle toca",
+            "es": "Señalar con amabilidad a quien le toca"
+          },
+          "lamina": "pal_your_turn",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 63.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 24
+        },
+        {
+          "id": "0_2.setembro.s2.bye-for-now",
+          "en": "Bye for now!",
+          "gl": "Ata logo!",
+          "es": "¡Hasta luego!",
+          "tprAction": {
+            "gl": "Acenar dende a porta",
+            "es": "Saludar desde la puerta"
+          },
+          "category": "phrase",
+          "lamina": "pal_bye_for_now",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 38.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 25
+        },
+        {
+          "id": "0_2.setembro.s2.here-s-grandad",
+          "en": "Here's Grandad!",
+          "gl": "Aquí está o avó!",
+          "es": "¡Aquí está el abuelo!",
+          "tprAction": {
+            "gl": "Descubrir a foto do avó",
+            "es": "Descubrir la foto del abuelo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 45.29,
+          "nivel": "prioritaria",
+          "curriculum_order": 26
+        },
+        {
+          "id": "0_2.setembro.s2.pick-up-baby",
+          "en": "Pick up baby",
+          "gl": "Coller o bebé",
+          "es": "Coger al bebé",
+          "tprAction": {
+            "gl": "Levantar o bebé do chan amodo",
+            "es": "Levantar al bebé del suelo despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_pick_up_baby",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "family_home",
+          "importancia": 42.6,
+          "nivel": "prioritaria",
+          "curriculum_order": 27
+        },
+        {
+          "id": "0_2.setembro.s2.who-s-this",
+          "en": "Who's this?",
+          "gl": "Quen é este?",
+          "es": "¿Quién es este?",
+          "tprAction": {
+            "gl": "Sinalar unha foto e agardar",
+            "es": "Señalar una foto y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.95,
+          "nivel": "prioritaria",
+          "curriculum_order": 28
+        },
+        {
+          "id": "2_3.setembro.s2.here-you-go",
+          "en": "Here you go",
+          "gl": "Toma",
+          "es": "Toma",
+          "tprAction": {
+            "gl": "Dar o xoguete a un amigo",
+            "es": "Dar el juguete a un amigo"
+          },
+          "category": "phrase",
+          "lamina": "pal_here_you_go",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 37.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 29
+        },
+        {
+          "id": "2_3.setembro.s2.my-turn",
+          "en": "My turn!",
+          "gl": "A miña vez!",
+          "es": "¡Mi turno!",
+          "tprAction": {
+            "gl": "Tocar o peito e sorrir",
+            "es": "Tocar el pecho y sonreír"
+          },
+          "category": "phrase",
+          "lamina": "pal_my_turn",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 61.18,
+          "nivel": "prioritaria",
+          "curriculum_order": 30
+        },
+        {
+          "id": "3_4.xaneiro.s2.close",
+          "en": "Close",
+          "gl": "Pechar",
+          "es": "Cerrar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pechar un paraugas imaxinario xuntando as mans",
+            "es": "Cerrar un paraguas imaginario juntando las manos"
+          },
+          "lamina": "pal_close",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 61.52,
+          "nivel": "prioritaria",
+          "curriculum_order": 31
+        },
+        {
+          "id": "2_3.setembro.s3.roll-up",
+          "en": "Tidy up",
+          "gl": "Recoller",
+          "es": "Recoger",
+          "tprAction": {
+            "gl": "Sinala ou colle o que nomeas: recoller.",
+            "es": "Señala o coge lo que nombras: recoger."
+          },
+          "category": "verb",
+          "lamina": "pal_tidy_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.72,
+          "nivel": "prioritaria",
+          "curriculum_order": 32
+        },
+        {
+          "id": "0_2.setembro.s2.safe-and-sound",
+          "en": "Safe and sound",
+          "gl": "San e salvo",
+          "es": "Sano y salvo",
+          "tprAction": {
+            "gl": "Abrazar o bebé ao volver",
+            "es": "Abrazar al bebé al volver"
+          },
+          "category": "adjective",
+          "lamina": "pal_safe_and_sound",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 29.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 33
+        },
+        {
+          "id": "2_3.setembro.s2.can-i-play",
+          "en": "Can I play?",
+          "gl": "Podo xogar?",
+          "es": "¿Puedo jugar?",
+          "tprAction": {
+            "gl": "Achegarse e abrir a man",
+            "es": "Acercarse y abrir la mano"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.97,
+          "nivel": "frecuente",
+          "curriculum_order": 34
+        },
+        {
+          "id": "2_3.setembro.s2.hand-it-over",
+          "en": "Hand it over",
+          "gl": "Dalo",
+          "es": "Darlo",
+          "tprAction": {
+            "gl": "Estender a man co xoguete",
+            "es": "Extender la mano con el juguete"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 19.97,
+          "nivel": "frecuente",
+          "curriculum_order": 35
+        },
+        {
+          "id": "0_2.setembro.s2.with-grandma",
+          "en": "With Grandma",
+          "gl": "Coa avoa",
+          "es": "Con la abuela",
+          "tprAction": {
+            "gl": "Coller a man da avoa",
+            "es": "Coger la mano de la abuela"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 25.65,
+          "nivel": "frecuente",
+          "curriculum_order": 36
+        },
+        {
+          "id": "2_3.setembro.s2.one-for-you-one-for-me",
+          "en": "One for you, one for me",
+          "gl": "Un para ti, un para min",
+          "es": "Uno para ti, uno para mí",
+          "tprAction": {
+            "gl": "Repartir dous bloques",
+            "es": "Repartir dos bloques"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 6.84,
+          "nivel": "frecuente",
+          "curriculum_order": 37
         }
       ]
     },
@@ -188,8 +700,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
-          "importancia": 26.68,
-          "curriculum_order": 9,
+          "importancia": 29.21,
+          "curriculum_order": 38,
           "lamina": "pal_cur_mum"
         },
         {
@@ -207,7 +719,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 42.67,
-          "curriculum_order": 10,
+          "curriculum_order": 39,
           "lamina": "pal_cur_dad"
         },
         {
@@ -224,9 +736,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "family_home",
-          "importancia": 26.25,
+          "importancia": 28.97,
           "nivel": "prioritaria",
-          "curriculum_order": 11
+          "curriculum_order": 40
         },
         {
           "id": "3_4.setembro.s3.grandpa",
@@ -242,9 +754,327 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 14.4,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 12
+          "curriculum_order": 41
+        },
+        {
+          "id": "3_4.setembro.s3.gentle",
+          "en": "Gentle",
+          "gl": "Agarimoso, agarimosa",
+          "es": "Cariñoso, cariñosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Pasar a man con agarimo polo ombro do compañeiro",
+            "es": "Pasar la mano con cariño por el hombro del compañero"
+          },
+          "lamina": "pal_gentle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 41.51,
+          "nivel": "prioritaria",
+          "curriculum_order": 42
+        },
+        {
+          "id": "3_4.setembro.s3.i-love-you",
+          "en": "I love you",
+          "gl": "Quérote",
+          "es": "Te quiero",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Facer un corazón coas mans",
+            "es": "Hacer un corazón con las manos"
+          },
+          "lamina": "pal_i_love_you",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 36.43,
+          "nivel": "prioritaria",
+          "curriculum_order": 43
+        },
+        {
+          "id": "3_4.setembro.s3.next-to-me",
+          "en": "Next to me",
+          "gl": "Ao meu carón",
+          "es": "A mi lado",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Dar unhas palmadiñas no chan ao lado dun mesmo",
+            "es": "Dar unas palmaditas en el suelo al lado de uno mismo"
+          },
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 35.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 44
+        },
+        {
+          "id": "3_4.setembro.s3.thank-you",
+          "en": "Thank you",
+          "gl": "Grazas",
+          "es": "Gracias",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Pousar a man no peito e inclinar a cabeza",
+            "es": "Poner la mano en el pecho e inclinar la cabeza"
+          },
+          "lamina": "pal_thank_you",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 54.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 45
+        },
+        {
+          "id": "0_2.setembro.s3.eye-to-eye",
+          "en": "Eye to eye",
+          "gl": "Ollo con ollo",
+          "es": "Ojo con ojo",
+          "tprAction": {
+            "gl": "Poñerse á altura dos ollos do bebé",
+            "es": "Ponerse a la altura de los ojos del bebé"
+          },
+          "category": "complex",
+          "lamina": "pal_eye_to_eye",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 32.4,
+          "nivel": "prioritaria",
+          "curriculum_order": 46
+        },
+        {
+          "id": "0_2.setembro.s3.smile-at-me",
+          "en": "Smile at me",
+          "gl": "Sorrí para min",
+          "es": "Sonríeme",
+          "tprAction": {
+            "gl": "Achegar a cara e sorrir",
+            "es": "Acercar la cara y sonreír"
+          },
+          "category": "complex",
+          "lamina": "pal_smile_at_me",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 30.49,
+          "nivel": "prioritaria",
+          "curriculum_order": 47
+        },
+        {
+          "id": "0_2.setembro.s3.there-it-is",
+          "en": "There it is!",
+          "gl": "Aí está!",
+          "es": "¡Ahí está!",
+          "tprAction": {
+            "gl": "Sinalar o sorriso do bebé",
+            "es": "Señalar la sonrisa del bebé"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 38.9,
+          "nivel": "prioritaria",
+          "curriculum_order": 48
+        },
+        {
+          "id": "3_4.decembro.s3.wake-up",
+          "en": "Wake up",
+          "gl": "Espertar",
+          "es": "Despertar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Abrir os ollos de golpe e sentar",
+            "es": "Abrir los ojos de golpe y sentarse"
+          },
+          "lamina": "pal_wake_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 45.91,
+          "nivel": "prioritaria",
+          "curriculum_order": 49
+        },
+        {
+          "id": "4_5.decembro.s2.whole",
+          "en": "Whole",
+          "gl": "Enteiro",
+          "es": "Entero",
+          "tprAction": {
+            "gl": "Xuntar as dúas metades",
+            "es": "Juntar las dos mitades"
+          },
+          "category": "noun",
+          "lamina": "pal_whole",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 55.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 50
+        },
+        {
+          "id": "2_3.setembro.s3.clean-up-clean-up",
+          "en": "Clean up, clean up",
+          "gl": "A recoller, a recoller",
+          "es": "A recoger, a recoger",
+          "tprAction": {
+            "gl": "Cantar e recoller",
+            "es": "Cantar y recoger"
+          },
+          "category": "phrase",
+          "lamina": "pal_clean_up_clean_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 19.28,
+          "nivel": "frecuente",
+          "curriculum_order": 51
+        },
+        {
+          "id": "2_3.setembro.s3.good-job",
+          "en": "Good job!",
+          "gl": "Moi ben!",
+          "es": "¡Muy bien!",
+          "tprAction": {
+            "gl": "Levantar o polgar",
+            "es": "Levantar el pulgar"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 17.71,
+          "nivel": "frecuente",
+          "curriculum_order": 52
+        },
+        {
+          "id": "2_3.setembro.s3.pick-up-toys",
+          "en": "Pick up toys",
+          "gl": "Recoller xoguetes",
+          "es": "Recoger juguetes",
+          "tprAction": {
+            "gl": "Agacharse e coller un xoguete",
+            "es": "Agacharse y coger un juguete"
+          },
+          "category": "verb",
+          "lamina": "pal_pick_up_toys",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 23.34,
+          "nivel": "frecuente",
+          "curriculum_order": 53
+        },
+        {
+          "id": "3_4.setembro.s3.what-s-your-name",
+          "en": "What's your name?",
+          "gl": "Como te chamas?",
+          "es": "¿Cómo te llamas?",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Pousar a man no peito e logo sinalar a outra persoa",
+            "es": "Poner la mano en el pecho y luego señalar a otra persona"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 21.78,
+          "nivel": "frecuente",
+          "curriculum_order": 54
+        },
+        {
+          "id": "0_2.setembro.s3.where-s-the-smile",
+          "en": "Where's the smile?",
+          "gl": "Onde está o sorriso?",
+          "es": "¿Dónde está la sonrisa?",
+          "tprAction": {
+            "gl": "Tapar e destapar a boca sorrindo",
+            "es": "Tapar y destapar la boca sonriendo"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 24.37,
+          "nivel": "frecuente",
+          "curriculum_order": 55
+        },
+        {
+          "id": "2_3.setembro.s3.crayons-in-the-pot",
+          "en": "Crayons in the pot",
+          "gl": "Ceras no bote",
+          "es": "Ceras en el bote",
+          "tprAction": {
+            "gl": "Meter as ceras no bote",
+            "es": "Meter las ceras en el bote"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 13.04,
+          "nivel": "frecuente",
+          "curriculum_order": 56
+        },
+        {
+          "id": "2_3.setembro.s3.first-the-blocks-then-the-cars",
+          "en": "First the blocks, then the cars",
+          "gl": "Primeiro os bloques, logo os coches",
+          "es": "Primero los bloques, luego los coches",
+          "tprAction": {
+            "gl": "Recoller en dúas quendas",
+            "es": "Recoger en dos turnos"
+          },
+          "category": "complex",
+          "lamina": "pal_first_the_blocks_then_the_cars",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 8.75,
+          "nivel": "frecuente",
+          "curriculum_order": 57
+        },
+        {
+          "id": "2_3.setembro.s3.shut-the-drawer",
+          "en": "Shut the drawer",
+          "gl": "Pechar o caixón",
+          "es": "Cerrar el cajón",
+          "tprAction": {
+            "gl": "Empurrar o caixón",
+            "es": "Empujar el cajón"
+          },
+          "category": "verb",
+          "lamina": "pal_shut_the_drawer",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 3.65,
+          "nivel": "frecuente",
+          "curriculum_order": 58
+        },
+        {
+          "id": "2_3.setembro.s3.wipe-the-table",
+          "en": "Wipe the table",
+          "gl": "Limpar a mesa",
+          "es": "Limpiar la mesa",
+          "tprAction": {
+            "gl": "Pasar o pano pola mesa",
+            "es": "Pasar el paño por la mesa"
+          },
+          "category": "verb",
+          "lamina": "pal_wipe_the_table",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 12.91,
+          "nivel": "frecuente",
+          "curriculum_order": 59
         }
       ]
     },
@@ -269,9 +1099,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 69.08,
+          "importancia": 70.09,
           "nivel": "prioritaria",
-          "curriculum_order": 13
+          "curriculum_order": 60
         },
         {
           "id": "3_4.setembro.s4.game",
@@ -287,8 +1117,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 54.63,
-          "curriculum_order": 14,
+          "importancia": 58.13,
+          "curriculum_order": 61,
           "lamina": "pal_cur_game"
         },
         {
@@ -305,9 +1135,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 42.06,
+          "importancia": 45.08,
           "nivel": "prioritaria",
-          "curriculum_order": 15
+          "curriculum_order": 62
         },
         {
           "id": "3_4.setembro.s2.help",
@@ -323,9 +1153,309 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 60.05,
+          "importancia": 61.82,
           "nivel": "prioritaria",
-          "curriculum_order": 16
+          "curriculum_order": 63
+        },
+        {
+          "id": "3_4.setembro.s4.give-me-five",
+          "en": "Give me five!",
+          "gl": "Choca esa!",
+          "es": "¡Choca esos cinco!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Chocar a palma da man coa dunha compañeira",
+            "es": "Chocar la palma de la mano con la de una compañera"
+          },
+          "lamina": "pal_give_me_five",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 39.61,
+          "nivel": "prioritaria",
+          "curriculum_order": 64
+        },
+        {
+          "id": "3_4.setembro.s4.hungry",
+          "en": "Hungry",
+          "gl": "Con fame",
+          "es": "Con hambre",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Fregar a barriga en círculos",
+            "es": "Frotarse la barriga en círculos"
+          },
+          "lamina": "pal_hungry",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "food_table",
+          "importancia": 39.47,
+          "nivel": "prioritaria",
+          "curriculum_order": 65
+        },
+        {
+          "id": "3_4.setembro.s4.let-s-play",
+          "en": "Let's play!",
+          "gl": "Imos xogar!",
+          "es": "¡Vamos a jugar!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Levantar os brazos e botar a andar xuntos",
+            "es": "Levantar los brazos y echar a andar juntos"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 35.37,
+          "nivel": "prioritaria",
+          "curriculum_order": 66
+        },
+        {
+          "id": "3_4.setembro.s4.wave-and-smile",
+          "en": "Wave and smile",
+          "gl": "Acenar e sorrir",
+          "es": "Saludar y sonreír",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Acenar coa man e sorrir ao mesmo tempo",
+            "es": "Saludar con la mano y sonreír a la vez"
+          },
+          "lamina": "pal_wave_and_smile",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 38.48,
+          "nivel": "prioritaria",
+          "curriculum_order": 67
+        },
+        {
+          "id": "3_4.setembro.s4.you-and-me",
+          "en": "You and me",
+          "gl": "Ti e mais eu",
+          "es": "Tú y yo",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Sinalar a outra persoa e logo a un mesmo",
+            "es": "Señalar a otra persona y luego a uno mismo"
+          },
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 34.18,
+          "nivel": "prioritaria",
+          "curriculum_order": 68
+        },
+        {
+          "id": "0_2.setembro.s4.before-and-after",
+          "en": "Before and after",
+          "gl": "Antes e despois",
+          "es": "Antes y después",
+          "tprAction": {
+            "gl": "Sinalar o cueiro sucio e despois o limpo",
+            "es": "Señalar el pañal sucio y luego el limpio"
+          },
+          "category": "complex",
+          "lamina": "pal_before_and_after",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.93,
+          "nivel": "prioritaria",
+          "curriculum_order": 69
+        },
+        {
+          "id": "0_2.setembro.s4.fresh-and-clean",
+          "en": "Fresh and clean",
+          "gl": "Limpo e fresco",
+          "es": "Limpio y fresco",
+          "tprAction": {
+            "gl": "Cheirar o bebé despois do cambio",
+            "es": "Oler al bebé después del cambio"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 31.44,
+          "nivel": "prioritaria",
+          "curriculum_order": 70
+        },
+        {
+          "id": "0_2.setembro.s4.nappy-time",
+          "en": "Nappy time!",
+          "gl": "Hora do cueiro!",
+          "es": "¡Hora del pañal!",
+          "tprAction": {
+            "gl": "Coller o cueiro e amosalo",
+            "es": "Coger el pañal y enseñarlo"
+          },
+          "category": "phrase",
+          "lamina": "pal_nappy_time",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 55.12,
+          "nivel": "prioritaria",
+          "curriculum_order": 71
+        },
+        {
+          "id": "0_2.setembro.s4.up-you-come",
+          "en": "Up you come!",
+          "gl": "Arriba!",
+          "es": "¡Arriba!",
+          "tprAction": {
+            "gl": "Levantar o bebé do chan",
+            "es": "Levantar al bebé del suelo"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 46.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 72
+        },
+        {
+          "id": "3_4.setembro.s1.come",
+          "en": "Come",
+          "gl": "Vir",
+          "es": "Venir",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Chamar co brazo para que se acheguen",
+            "es": "Llamar con el brazo para que se acerquen"
+          },
+          "lamina": "pal_come",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 57.79,
+          "nivel": "prioritaria",
+          "curriculum_order": 73
+        },
+        {
+          "id": "2_3.setembro.s4.hello-friend",
+          "en": "Hello, friend!",
+          "gl": "Ola, amigo!",
+          "es": "¡Hola, amigo!",
+          "tprAction": {
+            "gl": "Acenar a un compañeiro",
+            "es": "Saludar a un compañero"
+          },
+          "category": "phrase",
+          "lamina": "pal_hello_friend",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 24.26,
+          "nivel": "frecuente",
+          "curriculum_order": 74
+        },
+        {
+          "id": "2_3.setembro.s4.help-a-friend",
+          "en": "Help a friend",
+          "gl": "Axudar a un amigo",
+          "es": "Ayudar a un amigo",
+          "tprAction": {
+            "gl": "Dar a man a un amigo para erguerse",
+            "es": "Dar la mano a un amigo para levantarse"
+          },
+          "category": "verb",
+          "lamina": "pal_help_a_friend",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.76,
+          "nivel": "frecuente",
+          "curriculum_order": 75
+        },
+        {
+          "id": "2_3.setembro.s4.hug-a-friend",
+          "en": "Hug a friend",
+          "gl": "Abrazar a un amigo",
+          "es": "Abrazar a un amigo",
+          "tprAction": {
+            "gl": "Dar unha aperta suave",
+            "es": "Dar un abrazo suave"
+          },
+          "category": "verb",
+          "lamina": "pal_hug_a_friend",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 21.41,
+          "nivel": "frecuente",
+          "curriculum_order": 76
+        },
+        {
+          "id": "2_3.setembro.s4.sit-with-me",
+          "en": "Sit with me",
+          "gl": "Senta comigo",
+          "es": "Siéntate conmigo",
+          "tprAction": {
+            "gl": "Palmear o chan á beira",
+            "es": "Dar palmaditas en el suelo al lado"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 17.4,
+          "nivel": "frecuente",
+          "curriculum_order": 77
+        },
+        {
+          "id": "3_4.setembro.s4.funny",
+          "en": "Funny",
+          "gl": "Divertido, divertida",
+          "es": "Divertido, divertida",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Facer unha cara divertida e rir",
+            "es": "Poner una cara divertida y reír"
+          },
+          "lamina": "pal_funny",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 16.94,
+          "nivel": "frecuente",
+          "curriculum_order": 78
+        },
+        {
+          "id": "3_4.setembro.s4.thirsty",
+          "en": "Thirsty",
+          "gl": "Con sede",
+          "es": "Con sed",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Facer o xesto de beber coa man en forma de vaso",
+            "es": "Hacer el gesto de beber con la mano en forma de vaso"
+          },
+          "lamina": "pal_thirsty",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "food_table",
+          "importancia": 23.42,
+          "nivel": "frecuente",
+          "curriculum_order": 79
+        },
+        {
+          "id": "2_3.setembro.s4.are-you-ok",
+          "en": "Are you OK?",
+          "gl": "Estás ben?",
+          "es": "¿Estás bien?",
+          "tprAction": {
+            "gl": "Inclinar a cabeza preguntando",
+            "es": "Inclinar la cabeza preguntando"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 10.51,
+          "nivel": "frecuente",
+          "curriculum_order": 80
         }
       ]
     }

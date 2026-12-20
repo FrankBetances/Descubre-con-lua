@@ -26,9 +26,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "colors_shapes",
-          "importancia": 38.87,
+          "importancia": 41.92,
           "nivel": "prioritaria",
-          "curriculum_order": 113
+          "curriculum_order": 621
         },
         {
           "id": "3_4.novembro.s1.windy",
@@ -46,7 +46,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.02,
           "nivel": "prioritaria",
-          "curriculum_order": 114
+          "curriculum_order": 622
         },
         {
           "id": "3_4.decembro.s4.colourful",
@@ -62,9 +62,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 22.24,
+          "importancia": 23.23,
           "nivel": "prioritaria",
-          "curriculum_order": 115
+          "curriculum_order": 623
         },
         {
           "id": "3_4.abril.s1.glasses",
@@ -80,9 +80,314 @@
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
           "nivel": "prioritaria",
-          "importancia": 13.01,
-          "curriculum_order": 116,
+          "importancia": 12.17,
+          "curriculum_order": 624,
           "lamina": "pal_cur_glasses"
+        },
+        {
+          "id": "3_4.abril.s1.hello-sun",
+          "en": "Hello, sun!",
+          "gl": "Ola, sol!",
+          "es": "¡Hola, sol!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Acenar cara arriba e sorrir",
+            "es": "Saludar hacia arriba y sonreír"
+          },
+          "lamina": "pal_hello_sun",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 45.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 625
+        },
+        {
+          "id": "3_4.abril.s1.shine",
+          "en": "Shine",
+          "gl": "Brillar",
+          "es": "Brillar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Abrir os brazos de golpe coma un sol que sae",
+            "es": "Abrir los brazos de golpe como un sol que sale"
+          },
+          "lamina": "pal_shine",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 33.13,
+          "nivel": "prioritaria",
+          "curriculum_order": 626
+        },
+        {
+          "id": "3_4.abril.s1.tap-tap",
+          "en": "Tap-tap",
+          "gl": "Plic, plic",
+          "es": "Plic, plic",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Petar co dedo na palma ao pulso da chuvia",
+            "es": "Tocar con el dedo en la palma al pulso de la lluvia"
+          },
+          "lamina": "pal_tap_tap",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 40.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 627
+        },
+        {
+          "id": "3_4.abril.s1.warm-up",
+          "en": "Warm up",
+          "gl": "Quentarse",
+          "es": "Calentarse",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Fregar as mans e o corpo para quentarse",
+            "es": "Frotarse las manos y el cuerpo para entrar en calor"
+          },
+          "lamina": "pal_warm_up",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "daily_routines",
+          "importancia": 52.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 628
+        },
+        {
+          "id": "0_2.abril.s1.flower-in-my-hand",
+          "en": "Flower in my hand",
+          "gl": "Flor na miña man",
+          "es": "Flor en mi mano",
+          "tprAction": {
+            "gl": "Poñer a flor na palma",
+            "es": "Poner la flor en la palma"
+          },
+          "category": "complex",
+          "lamina": "pal_flower_in_my_hand",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 31.45,
+          "nivel": "prioritaria",
+          "curriculum_order": 629
+        },
+        {
+          "id": "0_2.abril.s1.hello-flower",
+          "en": "Hello, flower!",
+          "gl": "Ola, flor!",
+          "es": "¡Hola, flor!",
+          "tprAction": {
+            "gl": "Saudar a unha flor",
+            "es": "Saludar a una flor"
+          },
+          "category": "phrase",
+          "lamina": "pal_hello_flower",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 43.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 630
+        },
+        {
+          "id": "0_2.abril.s1.the-sun-is-up",
+          "en": "The sun is up!",
+          "gl": "Saíu o sol!",
+          "es": "¡Salió el sol!",
+          "tprAction": {
+            "gl": "Levantar as mans coma o sol",
+            "es": "Levantar las manos como el sol"
+          },
+          "category": "phrase",
+          "lamina": "pal_the_sun_is_up",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 33.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 631
+        },
+        {
+          "id": "3_4.abril.s1.rain-then-sun",
+          "en": "Rain, then sun",
+          "gl": "Chuvia e logo sol",
+          "es": "Lluvia y luego sol",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Facer chuvia cos dedos e logo abrir as mans coma o sol",
+            "es": "Hacer lluvia con los dedos y luego abrir las manos como el sol"
+          },
+          "lamina": "pal_rain_then_sun",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 632
+        },
+        {
+          "id": "2_3.abril.s1.on-the-grass",
+          "en": "On the grass",
+          "gl": "Na herba",
+          "es": "En la hierba",
+          "tprAction": {
+            "gl": "Sentarse na herba",
+            "es": "Sentarse en la hierba"
+          },
+          "category": "complex",
+          "lamina": "pal_on_the_grass",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 24.68,
+          "nivel": "frecuente",
+          "curriculum_order": 633
+        },
+        {
+          "id": "3_4.abril.s1.behind-the-clouds",
+          "en": "Behind the clouds",
+          "gl": "Detrás das nubes",
+          "es": "Detrás de las nubes",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Agocharse detrás dos brazos e asomar de novo",
+            "es": "Esconderse detrás de los brazos y asomarse de nuevo"
+          },
+          "lamina": "pal_behind_the_clouds",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.66,
+          "nivel": "frecuente",
+          "curriculum_order": 634
+        },
+        {
+          "id": "3_4.abril.s1.peek",
+          "en": "Peek",
+          "gl": "Espreitar",
+          "es": "Espiar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Espreitar por un burato feito cos dedos",
+            "es": "Asomarse por un agujero hecho con los dedos"
+          },
+          "lamina": "pal_peek",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 16.51,
+          "nivel": "frecuente",
+          "curriculum_order": 635
+        },
+        {
+          "id": "3_4.abril.s1.sunshine",
+          "en": "Sunshine",
+          "gl": "Raiola",
+          "es": "Luz del sol",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pousar as mans nas meixelas coma se quentasen",
+            "es": "Poner las manos en las mejillas como si calentaran"
+          },
+          "lamina": "pal_sunshine",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 636
+        },
+        {
+          "id": "0_2.abril.s1.pick-a-daisy",
+          "en": "Pick a daisy",
+          "gl": "Coller unha margarida",
+          "es": "Coger una margarita",
+          "tprAction": {
+            "gl": "Coller unha flor con coidado",
+            "es": "Coger una flor con cuidado"
+          },
+          "category": "verb",
+          "lamina": "pal_pick_a_daisy",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.6,
+          "nivel": "frecuente",
+          "curriculum_order": 637
+        },
+        {
+          "id": "0_2.abril.s1.smell-the-flower",
+          "en": "Smell the flower",
+          "gl": "Cheira a flor",
+          "es": "Huele la flor",
+          "tprAction": {
+            "gl": "Inspirar polo nariz",
+            "es": "Inspirar por la nariz"
+          },
+          "category": "phrase",
+          "lamina": "pal_smell_the_flower",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 26.32,
+          "nivel": "frecuente",
+          "curriculum_order": 638
+        },
+        {
+          "id": "0_2.abril.s1.sniff-a-flower",
+          "en": "Sniff a flower",
+          "gl": "Cheirar unha flor",
+          "es": "Oler una flor",
+          "tprAction": {
+            "gl": "Achegar a flor ao nariz",
+            "es": "Acercar la flor a la nariz"
+          },
+          "category": "verb",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.32,
+          "nivel": "frecuente",
+          "curriculum_order": 639
+        },
+        {
+          "id": "2_3.abril.s1.blade-of-grass",
+          "en": "Blade of grass",
+          "gl": "Folla de herba",
+          "es": "Brizna de hierba",
+          "tprAction": {
+            "gl": "Coller unha folla de herba",
+            "es": "Coger una brizna de hierba"
+          },
+          "category": "noun",
+          "lamina": "pal_blade_of_grass",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 5.72,
+          "nivel": "frecuente",
+          "curriculum_order": 640
+        },
+        {
+          "id": "2_3.abril.s1.the-grass-tickles",
+          "en": "The grass tickles!",
+          "gl": "A herba fai cóxegas!",
+          "es": "¡La hierba hace cosquillas!",
+          "tprAction": {
+            "gl": "Rir tocando a herba",
+            "es": "Reír tocando la hierba"
+          },
+          "category": "phrase",
+          "lamina": "pal_the_grass_tickles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 6.68,
+          "nivel": "frecuente",
+          "curriculum_order": 641
         }
       ]
     },
@@ -107,9 +412,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 49.06,
+          "importancia": 50.18,
           "nivel": "prioritaria",
-          "curriculum_order": 117
+          "curriculum_order": 642
         },
         {
           "id": "0_2.novembro.s2.garden",
@@ -125,9 +430,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 47.05,
+          "importancia": 46.47,
           "nivel": "prioritaria",
-          "curriculum_order": 118
+          "curriculum_order": 643
         },
         {
           "id": "3_4.decembro.s2.beautiful",
@@ -142,9 +447,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 13.01,
+          "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 119,
+          "curriculum_order": 644,
           "lamina": "pal_cur_beautiful"
         },
         {
@@ -160,10 +465,457 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 30.37,
+          "importancia": 32.6,
           "nivel": "prioritaria",
-          "curriculum_order": 120,
+          "curriculum_order": 645,
           "lamina": "pal_cur_wild"
+        },
+        {
+          "id": "3_4.abril.s2.soil",
+          "en": "Soil",
+          "gl": "Terra",
+          "es": "Tierra",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar o chan e refregar as mans coma con terra",
+            "es": "Tocar el suelo y frotar las manos como con tierra"
+          },
+          "lamina": "pal_soil",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 42.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 646
+        },
+        {
+          "id": "3_4.abril.s2.pretty",
+          "en": "Pretty",
+          "gl": "Lindo, linda",
+          "es": "Lindo, linda",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mirar unha flor imaxinaria e sorrir",
+            "es": "Mirar una flor imaginaria y sonreír"
+          },
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 30.93,
+          "nivel": "prioritaria",
+          "curriculum_order": 647
+        },
+        {
+          "id": "0_2.abril.s2.drip-drop",
+          "en": "Drip, drop!",
+          "gl": "Pinga, pinga!",
+          "es": "¡Gota, gota!",
+          "tprAction": {
+            "gl": "Tocar a man dúas veces",
+            "es": "Tocar la mano dos veces"
+          },
+          "category": "phrase",
+          "lamina": "pal_drip_drop",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 648
+        },
+        {
+          "id": "0_2.abril.s2.rain-on-the-window",
+          "en": "Rain on the window",
+          "gl": "Choiva no cristal",
+          "es": "Lluvia en el cristal",
+          "tprAction": {
+            "gl": "Bater amodo no cristal",
+            "es": "Golpear despacio en el cristal"
+          },
+          "category": "complex",
+          "lamina": "pal_rain_on_the_window",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 32.62,
+          "nivel": "prioritaria",
+          "curriculum_order": 649
+        },
+        {
+          "id": "2_3.abril.s2.in-the-tree",
+          "en": "In the tree",
+          "gl": "Na árbore",
+          "es": "En el árbol",
+          "tprAction": {
+            "gl": "Sinalar a árbore",
+            "es": "Señalar el árbol"
+          },
+          "category": "complex",
+          "lamina": "pal_in_the_tree",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 27.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 650
+        },
+        {
+          "id": "3_4.abril.s2.be-a-little-seed",
+          "en": "Be a little seed",
+          "gl": "Sé unha semente pequena",
+          "es": "Sé una semillita",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Encollerse no chan coma unha semente",
+            "es": "Encogerse en el suelo como una semilla"
+          },
+          "lamina": "pal_be_a_little_seed",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.32,
+          "nivel": "prioritaria",
+          "curriculum_order": 651
+        },
+        {
+          "id": "3_4.abril.s2.open-your-flower",
+          "en": "Open like a flower",
+          "gl": "Ábrete coma unha flor",
+          "es": "Ábrete como una flor",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Desde agachados, abrir brazos e mans amodo",
+            "es": "Desde agachados, abrir brazos y manos despacio"
+          },
+          "lamina": "pal_open_like_a_flower",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.53,
+          "nivel": "prioritaria",
+          "curriculum_order": 652
+        },
+        {
+          "id": "3_4.abril.s2.watering-can",
+          "en": "Watering can",
+          "gl": "Regadeira",
+          "es": "Regadera",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Inclinar unha regadeira imaxinaria",
+            "es": "Inclinar una regadera imaginaria"
+          },
+          "lamina": "pal_watering_can",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 28.42,
+          "nivel": "prioritaria",
+          "curriculum_order": 653
+        },
+        {
+          "id": "0_2.abril.s2.watch-the-rain",
+          "en": "Watch the rain",
+          "gl": "Mirar a choiva",
+          "es": "Mirar la lluvia",
+          "tprAction": {
+            "gl": "Mirar pola fiestra co bebé",
+            "es": "Mirar por la ventana con el bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_watch_the_rain",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 654
+        },
+        {
+          "id": "2_3.abril.s2.quick-little",
+          "en": "Small and quick",
+          "gl": "Pequeno e rápido",
+          "es": "Pequeño y rápido",
+          "tprAction": {
+            "gl": "Mover os dedos rápido",
+            "es": "Mover los dedos rápido"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 22.84,
+          "nivel": "frecuente",
+          "curriculum_order": 655
+        },
+        {
+          "id": "3_4.abril.s2.bloom",
+          "en": "Bloom",
+          "gl": "Florecer",
+          "es": "Florecer",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Abrir os brazos de golpe coma unha flor que se abre",
+            "es": "Abrir los brazos de golpe como una flor que se abre"
+          },
+          "lamina": "pal_bloom",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.78,
+          "nivel": "frecuente",
+          "curriculum_order": 656
+        },
+        {
+          "id": "3_4.abril.s2.flowerpot",
+          "en": "Flowerpot",
+          "gl": "Testo",
+          "es": "Maceta",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Pousar unha planta imaxinaria nun testo",
+            "es": "Poner una planta imaginaria en una maceta"
+          },
+          "lamina": "pal_flowerpot",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 657
+        },
+        {
+          "id": "3_4.abril.s2.fragrant",
+          "en": "Fragrant",
+          "gl": "Recendente",
+          "es": "Perfumado, perfumada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Cheirar unha flor e suspirar de gusto",
+            "es": "Oler una flor y suspirar de gusto"
+          },
+          "lamina": "pal_fragrant",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 658
+        },
+        {
+          "id": "3_4.abril.s2.from-seed-to-flower",
+          "en": "From seed to flower",
+          "gl": "De semente a flor",
+          "es": "De semilla a flor",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Pasar de bóla no chan a flor aberta",
+            "es": "Pasar de bola en el suelo a flor abierta"
+          },
+          "lamina": "pal_from_seed_to_flower",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.8,
+          "nivel": "frecuente",
+          "curriculum_order": 659
+        },
+        {
+          "id": "3_4.abril.s2.slowly-slowly",
+          "en": "Slowly, slowly",
+          "gl": "Amodiño, amodiño",
+          "es": "Despacito, despacito",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Facer calquera movemento moi, moi amodo",
+            "es": "Hacer cualquier movimiento muy, muy despacio"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 660
+        },
+        {
+          "id": "3_4.abril.s2.sow",
+          "en": "Sow",
+          "gl": "Sementar",
+          "es": "Sembrar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Botar sementes imaxinarias ao chan",
+            "es": "Echar semillas imaginarias al suelo"
+          },
+          "lamina": "pal_sow",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 661
+        },
+        {
+          "id": "3_4.abril.s2.sprinkle",
+          "en": "Sprinkle",
+          "gl": "Regar",
+          "es": "Regar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Regar unha planta imaxinaria cos dedos",
+            "es": "Regar una planta imaginaria con los dedos"
+          },
+          "lamina": "pal_sprinkle",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 662
+        },
+        {
+          "id": "3_4.abril.s2.sprout",
+          "en": "Sprout",
+          "gl": "Agromar",
+          "es": "Brotar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Sacar un dedo do puño pechado",
+            "es": "Sacar un dedo del puño cerrado"
+          },
+          "lamina": "pal_sprout",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 663
+        },
+        {
+          "id": "3_4.abril.s2.stem",
+          "en": "Stem",
+          "gl": "Talo",
+          "es": "Tallo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Estirar o brazo moi dereito coma un talo",
+            "es": "Estirar el brazo muy recto como un tallo"
+          },
+          "lamina": "pal_stem",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 23.37,
+          "nivel": "frecuente",
+          "curriculum_order": 664
+        },
+        {
+          "id": "3_4.abril.s2.thin",
+          "en": "Thin",
+          "gl": "Delgado, delgada",
+          "es": "Delgado, delgada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Xuntar as palmas moi estiradas cara arriba",
+            "es": "Juntar las palmas muy estiradas hacia arriba"
+          },
+          "lamina": "pal_thin",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.56,
+          "nivel": "frecuente",
+          "curriculum_order": 665
+        },
+        {
+          "id": "0_2.abril.s2.drop-by-drop",
+          "en": "Drop by drop",
+          "gl": "Pinga a pinga",
+          "es": "Gota a gota",
+          "tprAction": {
+            "gl": "Deixar caer pingas unha a unha",
+            "es": "Dejar caer gotas una a una"
+          },
+          "category": "complex",
+          "lamina": "pal_drop_by_drop",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 24.15,
+          "nivel": "frecuente",
+          "curriculum_order": 666
+        },
+        {
+          "id": "0_2.abril.s2.it-s-raining",
+          "en": "It's raining",
+          "gl": "Chove",
+          "es": "Llueve",
+          "tprAction": {
+            "gl": "Mover os dedos de arriba abaixo",
+            "es": "Mover los dedos de arriba abajo"
+          },
+          "category": "phrase",
+          "lamina": "pal_it_s_raining",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 19.34,
+          "nivel": "frecuente",
+          "curriculum_order": 667
+        },
+        {
+          "id": "2_3.abril.s2.fly-away-bird",
+          "en": "Fly away, bird!",
+          "gl": "Voa, paxaro!",
+          "es": "¡Vuela, pájaro!",
+          "tprAction": {
+            "gl": "Abrir as mans cara arriba",
+            "es": "Abrir las manos hacia arriba"
+          },
+          "category": "phrase",
+          "lamina": "pal_fly_away_bird",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 12.98,
+          "nivel": "frecuente",
+          "curriculum_order": 668
+        },
+        {
+          "id": "2_3.abril.s2.listen-to-the-birds",
+          "en": "Listen to the birds",
+          "gl": "Escoita os paxaros",
+          "es": "Escucha a los pájaros",
+          "tprAction": {
+            "gl": "Levar a man á orella",
+            "es": "Llevar la mano a la oreja"
+          },
+          "category": "phrase",
+          "lamina": "pal_listen_to_the_birds",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 11.67,
+          "nivel": "frecuente",
+          "curriculum_order": 669
+        },
+        {
+          "id": "2_3.abril.s2.peck-at-seeds",
+          "en": "Peck at seeds",
+          "gl": "Picar sementes",
+          "es": "Picotear semillas",
+          "tprAction": {
+            "gl": "Picar coa man coma un bico",
+            "es": "Picotear con la mano como un pico"
+          },
+          "category": "verb",
+          "lamina": "pal_peck_at_seeds",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 0.0,
+          "nivel": "frecuente",
+          "curriculum_order": 670
         }
       ]
     },
@@ -189,7 +941,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 29.26,
-          "curriculum_order": 121,
+          "curriculum_order": 671,
           "lamina": "pal_cur_creature"
         },
         {
@@ -208,7 +960,7 @@
           "semantic_field": "everyday_world",
           "importancia": 15.0,
           "nivel": "prioritaria",
-          "curriculum_order": 122
+          "curriculum_order": 672
         },
         {
           "id": "3_4.abril.s3.snail",
@@ -224,9 +976,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 19.88,
+          "importancia": 20.38,
           "nivel": "prioritaria",
-          "curriculum_order": 123
+          "curriculum_order": 673
         },
         {
           "id": "3_4.abril.s3.butterfly",
@@ -242,9 +994,471 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 41.35,
+          "importancia": 41.86,
           "nivel": "prioritaria",
-          "curriculum_order": 124
+          "curriculum_order": 674
+        },
+        {
+          "id": "3_4.abril.s3.ant",
+          "en": "Ant",
+          "gl": "Formiga",
+          "es": "Hormiga",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Camiñar en fila moi pequeniños",
+            "es": "Caminar en fila muy pequeñitos"
+          },
+          "lamina": "pal_ant",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 20.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 675
+        },
+        {
+          "id": "3_4.abril.s3.ladybird",
+          "en": "Ladybird",
+          "gl": "Xoaniña",
+          "es": "Mariquita",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Facer puntiños no dorso da man cun dedo",
+            "es": "Hacer puntitos en el dorso de la mano con un dedo"
+          },
+          "lamina": "pal_ladybird",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 18.08,
+          "nivel": "prioritaria",
+          "curriculum_order": 676
+        },
+        {
+          "id": "3_4.abril.s3.worm",
+          "en": "Worm",
+          "gl": "Miñoca",
+          "es": "Lombriz",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Mover un dedo en ondas coma unha miñoca",
+            "es": "Mover un dedo en ondas como una lombriz"
+          },
+          "lamina": "pal_worm",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 26.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 677
+        },
+        {
+          "id": "3_4.abril.s3.buzz-buzz",
+          "en": "Buzz, buzz!",
+          "gl": "Bzzz, bzzz!",
+          "es": "¡Bzzz, bzzz!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Voar coma unha abella dicindo «bzzz»",
+            "es": "Volar como una abeja diciendo «bzzz»"
+          },
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 678
+        },
+        {
+          "id": "3_4.abril.s3.hard-working",
+          "en": "Hard-working",
+          "gl": "Traballador, traballadora",
+          "es": "Trabajador, trabajadora",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Levar cargas imaxinarias dun lado a outro",
+            "es": "Llevar cargas imaginarias de un lado a otro"
+          },
+          "lamina": "pal_hard_working",
+          "steam_pillar": "engineering",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 39.29,
+          "nivel": "prioritaria",
+          "curriculum_order": 679
+        },
+        {
+          "id": "3_4.abril.s3.land",
+          "en": "Land",
+          "gl": "Pousarse",
+          "es": "Posarse",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Baixar os brazos amodo e pousarse no chan",
+            "es": "Bajar los brazos despacio y posarse en el suelo"
+          },
+          "lamina": "pal_land_action",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 36.14,
+          "nivel": "prioritaria",
+          "curriculum_order": 680
+        },
+        {
+          "id": "0_2.abril.s3.little-seed-sleep",
+          "en": "Little seed, sleep",
+          "gl": "Semente, durme",
+          "es": "Semillita, duerme",
+          "tprAction": {
+            "gl": "Encoller o corpo coma unha semente",
+            "es": "Encoger el cuerpo como una semilla"
+          },
+          "category": "phrase",
+          "lamina": "pal_little_seed_sleep",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 39.02,
+          "nivel": "prioritaria",
+          "curriculum_order": 681
+        },
+        {
+          "id": "0_2.abril.s3.seed-in-the-soil",
+          "en": "Seed in the soil",
+          "gl": "Semente na terra",
+          "es": "Semilla en la tierra",
+          "tprAction": {
+            "gl": "Meter a semente e tapala",
+            "es": "Meter la semilla y taparla"
+          },
+          "category": "complex",
+          "lamina": "pal_seed_in_the_soil",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 31.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 682
+        },
+        {
+          "id": "0_2.abril.s3.tall-and-green",
+          "en": "Tall and green",
+          "gl": "Alto e verde",
+          "es": "Alto y verde",
+          "tprAction": {
+            "gl": "Estirar o brazo coma un talo",
+            "es": "Estirar el brazo como un tallo"
+          },
+          "category": "adjective",
+          "lamina": "pal_tall_and_green",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "colors_shapes",
+          "importancia": 39.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 683
+        },
+        {
+          "id": "3_4.abril.s3.crawl",
+          "en": "Crawl",
+          "gl": "Gatear",
+          "es": "Gatear",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Gatear polo chan un anaco",
+            "es": "Gatear por el suelo un rato"
+          },
+          "lamina": "pal_crawl",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.71,
+          "nivel": "prioritaria",
+          "curriculum_order": 684
+        },
+        {
+          "id": "3_4.abril.s3.curious",
+          "en": "Curious",
+          "gl": "Curioso, curiosa",
+          "es": "Curioso, curiosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Mirar de preto cunha lupa imaxinaria",
+            "es": "Mirar de cerca con una lupa imaginaria"
+          },
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 685
+        },
+        {
+          "id": "0_2.abril.s3.grow-grow-grow",
+          "en": "Grow, grow, grow!",
+          "gl": "Medra, medra, medra!",
+          "es": "¡Crece, crece, crece!",
+          "tprAction": {
+            "gl": "Erguerse amodo ata arriba",
+            "es": "Levantarse despacio hasta arriba"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 28.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 686
+        },
+        {
+          "id": "0_2.abril.s3.watch-it-grow",
+          "en": "Watch it grow",
+          "gl": "Velo medrar",
+          "es": "Verlo crecer",
+          "tprAction": {
+            "gl": "Subir a man amodo",
+            "es": "Subir la mano despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_watch_it_grow",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 687
+        },
+        {
+          "id": "2_3.abril.s3.breathe-in-slowly",
+          "en": "Breathe in slowly",
+          "gl": "Coller aire amodo",
+          "es": "Coger aire despacio",
+          "tprAction": {
+            "gl": "Inspirar amodo polo nariz",
+            "es": "Inspirar despacio por la nariz"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 19.21,
+          "nivel": "frecuente",
+          "curriculum_order": 688
+        },
+        {
+          "id": "2_3.abril.s3.close-the-book",
+          "en": "Close the book",
+          "gl": "Pechar o libro",
+          "es": "Cerrar el libro",
+          "tprAction": {
+            "gl": "Pechar o libro amodo",
+            "es": "Cerrar el libro despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_close_the_book",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 24.75,
+          "nivel": "frecuente",
+          "curriculum_order": 689
+        },
+        {
+          "id": "2_3.abril.s3.finger-on-lips",
+          "en": "Finger on lips",
+          "gl": "Dedo nos beizos",
+          "es": "Dedo en los labios",
+          "tprAction": {
+            "gl": "Pousar o dedo nos beizos",
+            "es": "Posar el dedo en los labios"
+          },
+          "category": "noun",
+          "lamina": "pal_finger_on_lips",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 25.18,
+          "nivel": "frecuente",
+          "curriculum_order": 690
+        },
+        {
+          "id": "2_3.abril.s3.from-loud-to-quiet",
+          "en": "From loud to quiet",
+          "gl": "De forte a baixiño",
+          "es": "De fuerte a bajito",
+          "tprAction": {
+            "gl": "Falar forte e despois baixo",
+            "es": "Hablar fuerte y luego bajo"
+          },
+          "category": "complex",
+          "lamina": "pal_from_loud_to_quiet",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 13.57,
+          "nivel": "frecuente",
+          "curriculum_order": 691
+        },
+        {
+          "id": "2_3.abril.s3.shh-baby-s-sleeping",
+          "en": "Shh, baby's sleeping",
+          "gl": "Shh, o bebé dorme",
+          "es": "Shh, el bebé duerme",
+          "tprAction": {
+            "gl": "Poñer o dedo nos beizos",
+            "es": "Poner el dedo en los labios"
+          },
+          "category": "phrase",
+          "lamina": "pal_shh_baby_s_sleeping",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 12.49,
+          "nivel": "frecuente",
+          "curriculum_order": 692
+        },
+        {
+          "id": "3_4.abril.s3.delicate",
+          "en": "Delicate",
+          "gl": "Delicado, delicada",
+          "es": "Delicado, delicada",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Coller algo moi fráxil coa punta dos dedos",
+            "es": "Coger algo muy frágil con la punta de los dedos"
+          },
+          "lamina": "pal_delicate",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.84,
+          "nivel": "frecuente",
+          "curriculum_order": 693
+        },
+        {
+          "id": "3_4.abril.s3.slimy",
+          "en": "Slimy",
+          "gl": "Baboso, babosa",
+          "es": "Viscoso, viscosa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Tocar algo imaxinario e sacudir a man",
+            "es": "Tocar algo imaginario y sacudir la mano"
+          },
+          "lamina": "pal_slimy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 694
+        },
+        {
+          "id": "3_4.abril.s3.slow-like-a-snail",
+          "en": "Slow like a snail",
+          "gl": "Lento coma un caracol",
+          "es": "Lento como un caracol",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Avanzar moi, moi amodo polo chan",
+            "es": "Avanzar muy, muy despacio por el suelo"
+          },
+          "lamina": "pal_slow_like_a_snail",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 25.22,
+          "nivel": "frecuente",
+          "curriculum_order": 695
+        },
+        {
+          "id": "3_4.abril.s3.where-are-you-going",
+          "en": "Where are you going?",
+          "gl": "Onde vas?",
+          "es": "¿Adónde vas?",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Abrir as mans e encoller os ombros",
+            "es": "Abrir las manos y encoger los hombros"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.36,
+          "nivel": "frecuente",
+          "curriculum_order": 696
+        },
+        {
+          "id": "0_2.abril.s3.bigger-and-bigger",
+          "en": "Bigger and bigger",
+          "gl": "Cada vez máis grande",
+          "es": "Cada vez más grande",
+          "tprAction": {
+            "gl": "Abrir as mans cada vez máis",
+            "es": "Abrir las manos cada vez más"
+          },
+          "category": "complex",
+          "lamina": "pal_bigger_and_bigger",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 697
+        },
+        {
+          "id": "0_2.abril.s3.cover-with-soil",
+          "en": "Cover with soil",
+          "gl": "Tapar con terra",
+          "es": "Tapar con tierra",
+          "tprAction": {
+            "gl": "Tapar a semente coas mans",
+            "es": "Tapar la semilla con las manos"
+          },
+          "category": "verb",
+          "lamina": "pal_cover_with_soil",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.32,
+          "nivel": "frecuente",
+          "curriculum_order": 698
+        },
+        {
+          "id": "0_2.abril.s3.plant-a-seed",
+          "en": "Plant a seed",
+          "gl": "Plantar",
+          "es": "Plantar",
+          "tprAction": {
+            "gl": "Afundir un dedo na terra",
+            "es": "Hundir un dedo en la tierra"
+          },
+          "category": "verb",
+          "lamina": "pal_plant_a_seed",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 26.06,
+          "nivel": "frecuente",
+          "curriculum_order": 699
+        },
+        {
+          "id": "2_3.abril.s3.quietly-quietly",
+          "en": "Quietly, quietly",
+          "gl": "Baixiño, baixiño",
+          "es": "Bajito, bajito",
+          "tprAction": {
+            "gl": "Camiñar moi amodo",
+            "es": "Caminar muy despacio"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 0.0,
+          "nivel": "frecuente",
+          "curriculum_order": 700
         }
       ]
     },
@@ -269,9 +1483,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 11.21,
+          "importancia": 10.07,
           "nivel": "prioritaria",
-          "curriculum_order": 125
+          "curriculum_order": 701
         },
         {
           "id": "3_4.novembro.s2.climb",
@@ -287,9 +1501,9 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 47.63,
+          "importancia": 49.47,
           "nivel": "prioritaria",
-          "curriculum_order": 126
+          "curriculum_order": 702
         },
         {
           "id": "3_4.abril.s4.skateboard",
@@ -305,8 +1519,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 13.01,
-          "curriculum_order": 127,
+          "importancia": 12.17,
+          "curriculum_order": 703,
           "lamina": "pal_cur_skateboard"
         },
         {
@@ -323,9 +1537,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 30.72,
+          "importancia": 37.29,
           "nivel": "prioritaria",
-          "curriculum_order": 128
+          "curriculum_order": 704
         },
         {
           "id": "2_3.outubro.s2.merry-go-round",
@@ -342,9 +1556,365 @@
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
           "importancia": 36.49,
-          "nivel": "complementaria",
-          "curriculum_order": 129,
+          "nivel": "prioritaria",
+          "curriculum_order": 705,
           "volve": "curso_0_2"
+        },
+        {
+          "id": "3_4.abril.s4.bench",
+          "en": "Bench",
+          "gl": "Banco",
+          "es": "Banco",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Sentar nun banco imaxinario e descansar",
+            "es": "Sentarse en un banco imaginario y descansar"
+          },
+          "lamina": "pal_bench",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 34.37,
+          "nivel": "prioritaria",
+          "curriculum_order": 706
+        },
+        {
+          "id": "3_4.abril.s4.catch-me",
+          "en": "Catch me!",
+          "gl": "Atrápame!",
+          "es": "¡Atrápame!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Afastarse amodo e deixarse atrapar",
+            "es": "Alejarse despacio y dejarse atrapar"
+          },
+          "lamina": "pal_catch_me",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 39.57,
+          "nivel": "prioritaria",
+          "curriculum_order": 707
+        },
+        {
+          "id": "3_4.abril.s4.free",
+          "en": "Free",
+          "gl": "Libre",
+          "es": "Libre",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Moverse libres pola aula cos brazos soltos",
+            "es": "Moverse libres por el aula con los brazos sueltos"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 41.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 708
+        },
+        {
+          "id": "0_2.abril.s4.finger-on-your-nose",
+          "en": "Finger on your nose",
+          "gl": "Dedo no nariz",
+          "es": "Dedo en la nariz",
+          "tprAction": {
+            "gl": "Pousar un dedo no nariz",
+            "es": "Posar un dedo en la nariz"
+          },
+          "category": "complex",
+          "lamina": "pal_finger_on_your_nose",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 31.69,
+          "nivel": "prioritaria",
+          "curriculum_order": 709
+        },
+        {
+          "id": "0_2.abril.s4.open-and-shut",
+          "en": "Open and shut",
+          "gl": "Abrir e pechar",
+          "es": "Abrir y cerrar",
+          "tprAction": {
+            "gl": "Abrir e pechar as mans",
+            "es": "Abrir y cerrar las manos"
+          },
+          "category": "verb",
+          "lamina": "pal_open_and_shut",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 31.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 710
+        },
+        {
+          "id": "0_2.abril.s4.open-shut-them",
+          "en": "Open, shut them",
+          "gl": "Ábreas, péchaas",
+          "es": "Ábrelas, ciérralas",
+          "tprAction": {
+            "gl": "Abrir e pechar as mans cantando",
+            "es": "Abrir y cerrar las manos cantando"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 711
+        },
+        {
+          "id": "0_2.abril.s4.ten-little-fingers",
+          "en": "Ten little fingers",
+          "gl": "Dez dedos pequenos",
+          "es": "Diez deditos",
+          "tprAction": {
+            "gl": "Amosar os dez dedos",
+            "es": "Enseñar los diez dedos"
+          },
+          "category": "complex",
+          "lamina": "pal_ten_little_fingers",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 42.45,
+          "nivel": "prioritaria",
+          "curriculum_order": 712
+        },
+        {
+          "id": "3_4.abril.s4.ready-steady-go",
+          "en": "Ready, steady, go!",
+          "gl": "Preparados, listos, xa!",
+          "es": "¡Preparados, listos, ya!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Agacharse, prepararse e saír ao dicir «go»",
+            "es": "Agacharse, prepararse y salir al decir «go»"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 28.82,
+          "nivel": "prioritaria",
+          "curriculum_order": 713
+        },
+        {
+          "id": "3_4.abril.s4.chase",
+          "en": "Chase",
+          "gl": "Perseguir",
+          "es": "Perseguir",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Camiñar rápido detrás dunha compañeira sen tocala",
+            "es": "Caminar rápido detrás de una compañera sin tocarla"
+          },
+          "lamina": "pal_chase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 27.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 714
+        },
+        {
+          "id": "0_2.abril.s4.tap-tap-tap",
+          "en": "Tap, tap, tap",
+          "gl": "Toc, toc, toc",
+          "es": "Toc, toc, toc",
+          "tprAction": {
+            "gl": "Dar tres golpiños",
+            "es": "Dar tres golpecitos"
+          },
+          "category": "phrase",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 28.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 715
+        },
+        {
+          "id": "2_3.abril.s4.hello-little-chick",
+          "en": "Hello, little chick",
+          "gl": "Ola, pitiño",
+          "es": "Hola, pollito",
+          "tprAction": {
+            "gl": "Acariñar un pitiño imaxinario",
+            "es": "Acariciar un pollito imaginario"
+          },
+          "category": "phrase",
+          "lamina": "pal_hello_little_chick",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 24.59,
+          "nivel": "frecuente",
+          "curriculum_order": 716
+        },
+        {
+          "id": "2_3.abril.s4.open-beak",
+          "en": "Open your beak",
+          "gl": "Abrir o bico",
+          "es": "Abrir el pico",
+          "tprAction": {
+            "gl": "Abrir moito a boca",
+            "es": "Abrir mucho la boca"
+          },
+          "category": "verb",
+          "lamina": "pal_open_your_beak",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.32,
+          "nivel": "frecuente",
+          "curriculum_order": 717
+        },
+        {
+          "id": "2_3.abril.s4.out-of-the-egg",
+          "en": "Out of the egg",
+          "gl": "Fóra do ovo",
+          "es": "Fuera del huevo",
+          "tprAction": {
+            "gl": "Saír encollido e estirarse",
+            "es": "Salir encogido y estirarse"
+          },
+          "category": "complex",
+          "lamina": "pal_out_of_the_egg",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 17.21,
+          "nivel": "frecuente",
+          "curriculum_order": 718
+        },
+        {
+          "id": "3_4.abril.s4.hatch",
+          "en": "Hatch",
+          "gl": "Saír do ovo",
+          "es": "Salir del cascarón",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Saír amodo dun ovo imaxinario rompendo a casca",
+            "es": "Salir despacio de un huevo imaginario rompiendo la cáscara"
+          },
+          "lamina": "pal_hatch",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.01,
+          "nivel": "frecuente",
+          "curriculum_order": 719
+        },
+        {
+          "id": "3_4.abril.s4.through-the-grass",
+          "en": "Through the grass",
+          "gl": "Pola herba",
+          "es": "Por la hierba",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Abrir paso coas mans entre herba alta",
+            "es": "Abrirse paso con las manos entre hierba alta"
+          },
+          "lamina": "pal_through_the_grass",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 21.08,
+          "nivel": "frecuente",
+          "curriculum_order": 720
+        },
+        {
+          "id": "0_2.abril.s4.fingers-and-thumbs",
+          "en": "Fingers and thumbs",
+          "gl": "Dedos e polgares",
+          "es": "Dedos y pulgares",
+          "tprAction": {
+            "gl": "Mover os dedos e despois os polgares",
+            "es": "Mover los dedos y luego los pulgares"
+          },
+          "category": "noun",
+          "lamina": "pal_fingers_and_thumbs",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 24.15,
+          "nivel": "frecuente",
+          "curriculum_order": 721
+        },
+        {
+          "id": "2_3.abril.s4.careful-with-the-egg",
+          "en": "Careful with the egg",
+          "gl": "Coidado co ovo",
+          "es": "Cuidado con el huevo",
+          "tprAction": {
+            "gl": "Coller o ovo con moito coidado",
+            "es": "Coger el huevo con mucho cuidado"
+          },
+          "category": "phrase",
+          "lamina": "pal_careful_with_the_egg",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 9.24,
+          "nivel": "frecuente",
+          "curriculum_order": 722
+        },
+        {
+          "id": "2_3.abril.s4.crack-crack",
+          "en": "Crack, crack!",
+          "gl": "Crac, crac!",
+          "es": "¡Crac, crac!",
+          "tprAction": {
+            "gl": "Abrir as mans amodo",
+            "es": "Abrir las manos despacio"
+          },
+          "category": "phrase",
+          "lamina": "pal_crack_crack",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 11.15,
+          "nivel": "frecuente",
+          "curriculum_order": 723
+        },
+        {
+          "id": "2_3.abril.s4.crack-out",
+          "en": "Come out of the egg",
+          "gl": "Saír do ovo",
+          "es": "Salir del huevo",
+          "tprAction": {
+            "gl": "Saír dunha bóla co corpo",
+            "es": "Salir de una bola con el cuerpo"
+          },
+          "category": "verb",
+          "lamina": "pal_come_out_of_the_egg",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 11.0,
+          "nivel": "frecuente",
+          "curriculum_order": 724
+        },
+        {
+          "id": "2_3.abril.s4.robin-s-nest",
+          "en": "Robin's nest",
+          "gl": "Niño de paporroibo",
+          "es": "Nido de petirrojo",
+          "tprAction": {
+            "gl": "Facer un niño coas mans",
+            "es": "Hacer un nido con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_robin_s_nest",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 5.11,
+          "nivel": "frecuente",
+          "curriculum_order": 725
         }
       ]
     }

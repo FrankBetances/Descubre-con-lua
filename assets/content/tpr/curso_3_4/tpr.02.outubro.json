@@ -28,7 +28,7 @@
           "semantic_field": "body_care",
           "importancia": 39.67,
           "nivel": "prioritaria",
-          "curriculum_order": 17
+          "curriculum_order": 81
         },
         {
           "id": "3_4.outubro.s1.shoulder",
@@ -45,7 +45,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 44.69,
-          "curriculum_order": 18,
+          "curriculum_order": 82,
           "lamina": "pal_shoulder"
         },
         {
@@ -63,7 +63,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 37.35,
-          "curriculum_order": 19,
+          "curriculum_order": 83,
           "lamina": "pal_toe"
         },
         {
@@ -82,7 +82,203 @@
           "semantic_field": "everyday_world",
           "importancia": 30.02,
           "nivel": "prioritaria",
-          "curriculum_order": 20
+          "curriculum_order": 84
+        },
+        {
+          "id": "3_4.outubro.s1.shoulders",
+          "en": "Shoulders",
+          "gl": "Ombros",
+          "es": "Hombros",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Tocar os ombros",
+            "es": "Tocar los hombros"
+          },
+          "lamina": "pal_shoulders",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 22.59,
+          "nivel": "prioritaria",
+          "curriculum_order": 85
+        },
+        {
+          "id": "0_2.outubro.s1.beep-beep-nose",
+          "en": "Beep beep, nose!",
+          "gl": "Pi pi, nariz!",
+          "es": "¡Pi pi, nariz!",
+          "tprAction": {
+            "gl": "Premer o nariz facendo «pi pi»",
+            "es": "Apretar la nariz haciendo «pi pi»"
+          },
+          "category": "phrase",
+          "lamina": "pal_beep_beep_nose",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 34.87,
+          "nivel": "prioritaria",
+          "curriculum_order": 86
+        },
+        {
+          "id": "0_2.outubro.s1.one-two-toes",
+          "en": "One, two, toes",
+          "gl": "Un, dous, dedos dos pés",
+          "es": "Uno, dos, deditos",
+          "tprAction": {
+            "gl": "Contar dous dedos dos pés",
+            "es": "Contar dos deditos de los pies"
+          },
+          "category": "complex",
+          "lamina": "pal_one_two_toes",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 47.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 87
+        },
+        {
+          "id": "0_2.outubro.s1.pat-a-cake",
+          "en": "Pat-a-cake",
+          "gl": "Bater palmiñas",
+          "es": "Palmitas",
+          "tprAction": {
+            "gl": "Bater palmiñas co bebé",
+            "es": "Hacer palmitas con el bebé"
+          },
+          "category": "verb",
+          "lamina": "pal_pat_a_cake",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "food_table",
+          "importancia": 35.55,
+          "nivel": "prioritaria",
+          "curriculum_order": 88
+        },
+        {
+          "id": "0_2.outubro.s1.ears-and-nose",
+          "en": "Ears and nose",
+          "gl": "Orellas e nariz",
+          "es": "Orejas y nariz",
+          "tprAction": {
+            "gl": "Tocar as orellas e despois o nariz",
+            "es": "Tocar las orejas y luego la nariz"
+          },
+          "category": "noun",
+          "lamina": "pal_ears_and_nose",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 29.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 89
+        },
+        {
+          "id": "0_2.outubro.s1.nose-to-nose",
+          "en": "Nose to nose",
+          "gl": "Nariz con nariz",
+          "es": "Nariz con nariz",
+          "tprAction": {
+            "gl": "Tocar nariz con nariz",
+            "es": "Tocar nariz con nariz"
+          },
+          "category": "complex",
+          "lamina": "pal_nose_to_nose",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 29.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 90
+        },
+        {
+          "id": "2_3.outubro.s1.jump-and-land",
+          "en": "Jump and land",
+          "gl": "Salta e cae",
+          "es": "Salta y cae",
+          "tprAction": {
+            "gl": "Saltar e caer suave",
+            "es": "Saltar y caer suave"
+          },
+          "category": "complex",
+          "lamina": "pal_jump_and_land",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.34,
+          "nivel": "frecuente",
+          "curriculum_order": 91
+        },
+        {
+          "id": "2_3.outubro.s1.jump-up-high",
+          "en": "Jump up high",
+          "gl": "Saltar alto",
+          "es": "Saltar alto",
+          "tprAction": {
+            "gl": "Saltar cos brazos arriba",
+            "es": "Saltar con los brazos arriba"
+          },
+          "category": "verb",
+          "lamina": "pal_jump_up_high",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.24,
+          "nivel": "frecuente",
+          "curriculum_order": 92
+        },
+        {
+          "id": "0_2.outubro.s1.where-s-your-nose",
+          "en": "Where's your nose?",
+          "gl": "Onde está o teu nariz?",
+          "es": "¿Dónde está tu nariz?",
+          "tprAction": {
+            "gl": "Buscar o nariz co dedo",
+            "es": "Buscar la nariz con el dedo"
+          },
+          "category": "phrase",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 23.84,
+          "nivel": "frecuente",
+          "curriculum_order": 93
+        },
+        {
+          "id": "2_3.outubro.s1.bounce-up-and-down",
+          "en": "Bounce up and down",
+          "gl": "Rebotar",
+          "es": "Rebotar",
+          "tprAction": {
+            "gl": "Brincar no sitio",
+            "es": "Botar en el sitio"
+          },
+          "category": "verb",
+          "lamina": "pal_bounce_up_and_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 11.5,
+          "nivel": "frecuente",
+          "curriculum_order": 94
+        },
+        {
+          "id": "2_3.outubro.s1.how-high-can-you-jump",
+          "en": "How high can you jump?",
+          "gl": "Canto saltas?",
+          "es": "¿Cuánto saltas?",
+          "tprAction": {
+            "gl": "Saltar o máis alto posible",
+            "es": "Saltar lo más alto posible"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 9.9,
+          "nivel": "frecuente",
+          "curriculum_order": 95
         }
       ]
     },
@@ -109,7 +305,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 66.52,
           "nivel": "prioritaria",
-          "curriculum_order": 21
+          "curriculum_order": 96
         },
         {
           "id": "3_4.outubro.s2.touch",
@@ -127,7 +323,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 60.22,
           "nivel": "prioritaria",
-          "curriculum_order": 22
+          "curriculum_order": 97
         },
         {
           "id": "3_4.outubro.s2.moustache",
@@ -144,7 +340,7 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 8.67,
-          "curriculum_order": 23,
+          "curriculum_order": 98,
           "lamina": "pal_cur_moustache"
         },
         {
@@ -161,9 +357,310 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 14.4,
-          "curriculum_order": 24,
+          "importancia": 12.17,
+          "curriculum_order": 99,
           "lamina": "pal_cur_curly"
+        },
+        {
+          "id": "3_4.outubro.s2.hands-on-your-tummy",
+          "en": "Hands on your tummy",
+          "gl": "Mans na barriga",
+          "es": "Manos en la barriga",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Pousar as mans na barriga e notar como sobe e baixa",
+            "es": "Poner las manos en la barriga y notar cómo sube y baja"
+          },
+          "lamina": "pal_hands_on_your_tummy",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 41.55,
+          "nivel": "prioritaria",
+          "curriculum_order": 100
+        },
+        {
+          "id": "3_4.outubro.s2.tongue",
+          "en": "Tongue",
+          "gl": "Lingua",
+          "es": "Lengua",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Sacar a lingua e movela dun lado a outro",
+            "es": "Sacar la lengua y moverla de un lado a otro"
+          },
+          "lamina": "pal_tongue",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 31.24,
+          "nivel": "prioritaria",
+          "curriculum_order": 101
+        },
+        {
+          "id": "0_2.outubro.s2.head-to-toes",
+          "en": "Head to toes",
+          "gl": "Da cabeza aos pés",
+          "es": "De la cabeza a los pies",
+          "tprAction": {
+            "gl": "Acariñar dende a cabeza ata os pés",
+            "es": "Acariciar desde la cabeza hasta los pies"
+          },
+          "category": "complex",
+          "lamina": "pal_head_to_toes",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 47.31,
+          "nivel": "prioritaria",
+          "curriculum_order": 102
+        },
+        {
+          "id": "0_2.outubro.s2.this-little-piggy",
+          "en": "This little piggy",
+          "gl": "Este porquiño",
+          "es": "Este cerdito",
+          "tprAction": {
+            "gl": "Coller un dedo do pé tras outro",
+            "es": "Coger un dedo del pie tras otro"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.08,
+          "nivel": "prioritaria",
+          "curriculum_order": 103
+        },
+        {
+          "id": "2_3.outubro.s2.stop-spinning",
+          "en": "Stop spinning!",
+          "gl": "Deixa de xirar!",
+          "es": "¡Deja de girar!",
+          "tprAction": {
+            "gl": "Parar de súpeto",
+            "es": "Parar de golpe"
+          },
+          "category": "phrase",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.08,
+          "nivel": "prioritaria",
+          "curriculum_order": 104
+        },
+        {
+          "id": "2_3.outubro.s2.roll-on-the-floor",
+          "en": "Roll on the floor",
+          "gl": "Rodar polo chan",
+          "es": "Rodar por el suelo",
+          "tprAction": {
+            "gl": "Rodar de lado na alfombra",
+            "es": "Rodar de lado en la alfombra"
+          },
+          "category": "verb",
+          "lamina": "pal_roll_on_the_floor",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 18.38,
+          "nivel": "frecuente",
+          "curriculum_order": 105
+        },
+        {
+          "id": "2_3.outubro.s2.round-the-chair",
+          "en": "Round the chair",
+          "gl": "Arredor da cadeira",
+          "es": "Alrededor de la silla",
+          "tprAction": {
+            "gl": "Camiñar arredor da cadeira",
+            "es": "Caminar alrededor de la silla"
+          },
+          "category": "complex",
+          "lamina": "pal_round_the_chair",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 26.24,
+          "nivel": "frecuente",
+          "curriculum_order": 106
+        },
+        {
+          "id": "2_3.outubro.s2.turn-to-the-door",
+          "en": "Turn to the door",
+          "gl": "Vira cara á porta",
+          "es": "Gírate hacia la puerta",
+          "tprAction": {
+            "gl": "Virarse cara á porta",
+            "es": "Girarse hacia la puerta"
+          },
+          "category": "phrase",
+          "lamina": "pal_turn_to_the_door",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 19.72,
+          "nivel": "frecuente",
+          "curriculum_order": 107
+        },
+        {
+          "id": "3_4.outubro.s2.blink",
+          "en": "Blink",
+          "gl": "Pestanexar",
+          "es": "Parpadear",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pechar e abrir os ollos moi rápido",
+            "es": "Cerrar y abrir los ojos muy rápido"
+          },
+          "lamina": "pal_blink",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 19.38,
+          "nivel": "frecuente",
+          "curriculum_order": 108
+        },
+        {
+          "id": "3_4.outubro.s2.cheeks",
+          "en": "Cheeks",
+          "gl": "Meixelas",
+          "es": "Mejillas",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Inflar as meixelas e tocalas cos dedos",
+            "es": "Inflar las mejillas y tocarlas con los dedos"
+          },
+          "lamina": "pal_cheeks",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 109
+        },
+        {
+          "id": "3_4.outubro.s2.close-your-eyes-and-listen",
+          "en": "Close your eyes and listen",
+          "gl": "Pecha os ollos e escoita",
+          "es": "Cierra los ojos y escucha",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Pechar os ollos e quedar quietos escoitando",
+            "es": "Cerrar los ojos y quedarse quietos escuchando"
+          },
+          "lamina": "pal_close_your_eyes_and_listen",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 25.58,
+          "nivel": "frecuente",
+          "curriculum_order": 110
+        },
+        {
+          "id": "3_4.outubro.s2.tickly",
+          "en": "Tickly",
+          "gl": "Que fai cóxegas",
+          "es": "Que hace cosquillas",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Facer cóxegas suaves no propio brazo",
+            "es": "Hacerse cosquillas suaves en el brazo"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 12.17,
+          "nivel": "frecuente",
+          "curriculum_order": 111
+        },
+        {
+          "id": "3_4.outubro.s2.yummy",
+          "en": "Yummy",
+          "gl": "Riquísimo, riquísima",
+          "es": "Riquísimo, riquísima",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Lamber os beizos e dicir «mmm»",
+            "es": "Relamerse y decir «mmm»"
+          },
+          "lamina": "pal_yummy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 19.61,
+          "nivel": "frecuente",
+          "curriculum_order": 112
+        },
+        {
+          "id": "0_2.outubro.s2.blow-a-raspberry",
+          "en": "Blow a raspberry",
+          "gl": "Facer pedorretas",
+          "es": "Hacer pedorretas",
+          "tprAction": {
+            "gl": "Facer unha pedorreta na barriga",
+            "es": "Hacer una pedorreta en la barriga"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.13,
+          "nivel": "frecuente",
+          "curriculum_order": 113
+        },
+        {
+          "id": "0_2.outubro.s2.does-that-tickle",
+          "en": "Does that tickle?",
+          "gl": "Fai cóxegas?",
+          "es": "¿Hace cosquillas?",
+          "tprAction": {
+            "gl": "Facer cóxegas amodo e parar",
+            "es": "Hacer cosquillas despacio y parar"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 114
+        },
+        {
+          "id": "0_2.outubro.s2.round-and-round-the-garden",
+          "en": "Round and round the garden",
+          "gl": "Arredor do xardín",
+          "es": "Alrededor del jardín",
+          "tprAction": {
+            "gl": "Debuxar círculos na palma",
+            "es": "Dibujar círculos en la palma"
+          },
+          "category": "phrase",
+          "lamina": "pal_round_and_round_the_garden",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 25.4,
+          "nivel": "frecuente",
+          "curriculum_order": 115
+        },
+        {
+          "id": "2_3.outubro.s2.spin-like-a-top",
+          "en": "Spin like a top",
+          "gl": "Xira coma un trompo",
+          "es": "Gira como una peonza",
+          "tprAction": {
+            "gl": "Xirar cos brazos pegados",
+            "es": "Girar con los brazos pegados"
+          },
+          "category": "phrase",
+          "lamina": "pal_spin_like_a_top",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 12.96,
+          "nivel": "frecuente",
+          "curriculum_order": 116
         }
       ]
     },
@@ -189,7 +686,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 47.04,
-          "curriculum_order": 25,
+          "curriculum_order": 117,
           "lamina": "pal_cur_arm"
         },
         {
@@ -206,9 +703,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 45.65,
+          "importancia": 49.01,
           "nivel": "prioritaria",
-          "curriculum_order": 26
+          "curriculum_order": 118
         },
         {
           "id": "3_4.setembro.s4.push",
@@ -226,7 +723,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 65.58,
           "nivel": "prioritaria",
-          "curriculum_order": 27
+          "curriculum_order": 119
         },
         {
           "id": "3_4.novembro.s2.carry",
@@ -242,9 +739,382 @@
           "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 40.89,
+          "importancia": 42.64,
           "nivel": "prioritaria",
-          "curriculum_order": 28
+          "curriculum_order": 120
+        },
+        {
+          "id": "3_4.outubro.s3.arms-up",
+          "en": "Arms up!",
+          "gl": "Brazos arriba!",
+          "es": "¡Brazos arriba!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Subir os dous brazos de golpe",
+            "es": "Subir los dos brazos de golpe"
+          },
+          "lamina": "pal_arms_up",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 59.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 121
+        },
+        {
+          "id": "3_4.outubro.s3.bend",
+          "en": "Bend",
+          "gl": "Dobrar",
+          "es": "Flexionar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Dobrar os xeonllos e baixar un pouco",
+            "es": "Flexionar las rodillas y bajar un poco"
+          },
+          "lamina": "pal_bend",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 122
+        },
+        {
+          "id": "3_4.outubro.s3.fast-and-slow",
+          "en": "Fast and slow",
+          "gl": "Rápido e lento",
+          "es": "Rápido y lento",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Camiñar rápido e logo moi amodo",
+            "es": "Caminar rápido y luego muy despacio"
+          },
+          "lamina": "pal_fast_and_slow",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 123
+        },
+        {
+          "id": "3_4.outubro.s3.stretch",
+          "en": "Stretch",
+          "gl": "Estirar",
+          "es": "Estirar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Estirar todo o corpo cara ao teito",
+            "es": "Estirar todo el cuerpo hacia el techo"
+          },
+          "lamina": "pal_stretch",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 51.91,
+          "nivel": "prioritaria",
+          "curriculum_order": 124
+        },
+        {
+          "id": "3_4.outubro.s3.up-and-down",
+          "en": "Up and down",
+          "gl": "Arriba e abaixo",
+          "es": "Arriba y abajo",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Subir e baixar os brazos ao pulso",
+            "es": "Subir y bajar los brazos al pulso"
+          },
+          "lamina": "pal_up_and_down",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 41.78,
+          "nivel": "prioritaria",
+          "curriculum_order": 125
+        },
+        {
+          "id": "0_2.outubro.s3.behind-my-hands",
+          "en": "Behind my hands",
+          "gl": "Detrás das miñas mans",
+          "es": "Detrás de mis manos",
+          "tprAction": {
+            "gl": "Esconderse detrás das mans",
+            "es": "Esconderse detrás de las manos"
+          },
+          "category": "complex",
+          "lamina": "pal_behind_my_hands",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 33.76,
+          "nivel": "prioritaria",
+          "curriculum_order": 126
+        },
+        {
+          "id": "0_2.outubro.s3.it-s-you",
+          "en": "It's you!",
+          "gl": "Es ti!",
+          "es": "¡Eres tú!",
+          "tprAction": {
+            "gl": "Tocar o peito do bebé",
+            "es": "Tocar el pecho del bebé"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 34.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 127
+        },
+        {
+          "id": "0_2.outubro.s3.mirror-bright",
+          "en": "Clean and shiny",
+          "gl": "Limpo e brillante",
+          "es": "Limpio y brillante",
+          "tprAction": {
+            "gl": "Facer brillar o espello co pano",
+            "es": "Hacer brillar el espejo con el paño"
+          },
+          "category": "adjective",
+          "lamina": "pal_clean_and_shiny",
+          "steam_pillar": "technology",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "daily_routines",
+          "importancia": 32.15,
+          "nivel": "prioritaria",
+          "curriculum_order": 128
+        },
+        {
+          "id": "0_2.outubro.s3.stick-out",
+          "en": "Stick out your tongue",
+          "gl": "Sacar a lingua",
+          "es": "Sacar la lengua",
+          "tprAction": {
+            "gl": "Sacar a lingua e agardar a copia",
+            "es": "Sacar la lengua y esperar la copia"
+          },
+          "category": "verb",
+          "lamina": "pal_stick_out_your_tongue",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 32.89,
+          "nivel": "prioritaria",
+          "curriculum_order": 129
+        },
+        {
+          "id": "2_3.outubro.s3.ready-go",
+          "en": "Ready, go!",
+          "gl": "Listos, xa!",
+          "es": "¡Listos, ya!",
+          "tprAction": {
+            "gl": "Saír correndo ao oír «xa»",
+            "es": "Salir corriendo al oír «ya»"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.64,
+          "nivel": "prioritaria",
+          "curriculum_order": 130
+        },
+        {
+          "id": "2_3.outubro.s3.stop-right-there",
+          "en": "Stop right there!",
+          "gl": "Para aí!",
+          "es": "¡Para ahí!",
+          "tprAction": {
+            "gl": "Parar e quedar quieto",
+            "es": "Parar y quedarse quieto"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 30.42,
+          "nivel": "prioritaria",
+          "curriculum_order": 131
+        },
+        {
+          "id": "0_2.outubro.s3.peekaboo-i-see-you",
+          "en": "Peekaboo, I see you!",
+          "gl": "Cucú, xa te vexo!",
+          "es": "¡Cucú, ya te veo!",
+          "tprAction": {
+            "gl": "Tapar a cara e descubrila",
+            "es": "Tapar la cara y descubrirla"
+          },
+          "category": "phrase",
+          "lamina": "pal_peekaboo_i_see_you",
+          "steam_pillar": "science",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 132
+        },
+        {
+          "id": "2_3.outubro.s3.out-of-breath",
+          "en": "Out of breath",
+          "gl": "Sen alento",
+          "es": "Sin aliento",
+          "tprAction": {
+            "gl": "Respirar forte despois de correr",
+            "es": "Respirar fuerte después de correr"
+          },
+          "category": "adjective",
+          "lamina": "pal_out_of_breath",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "spatial_logic",
+          "importancia": 20.52,
+          "nivel": "frecuente",
+          "curriculum_order": 133
+        },
+        {
+          "id": "2_3.outubro.s3.run-run-run",
+          "en": "Run, run, run!",
+          "gl": "Corre, corre, corre!",
+          "es": "¡Corre, corre, corre!",
+          "tprAction": {
+            "gl": "Correr no sitio",
+            "es": "Correr en el sitio"
+          },
+          "category": "phrase",
+          "lamina": "pal_run_run_run",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.37,
+          "nivel": "frecuente",
+          "curriculum_order": 134
+        },
+        {
+          "id": "3_4.outubro.s3.thumb",
+          "en": "Thumb",
+          "gl": "Polgar",
+          "es": "Pulgar",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Levantar o polgar cara arriba",
+            "es": "Levantar el pulgar hacia arriba"
+          },
+          "lamina": "pal_thumb",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 21.34,
+          "nivel": "frecuente",
+          "curriculum_order": 135
+        },
+        {
+          "id": "3_4.outubro.s3.wiggle",
+          "en": "Wiggle",
+          "gl": "Menear",
+          "es": "Menear",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Menear as cadeiras dun lado a outro",
+            "es": "Menear las caderas de un lado a otro"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 136
+        },
+        {
+          "id": "3_4.outubro.s3.wiggle-your-fingers",
+          "en": "Wiggle your fingers",
+          "gl": "Move os dedos",
+          "es": "Mueve los dedos",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Mover os dedos no aire coma se tocasen o piano",
+            "es": "Mover los dedos en el aire como si tocaran el piano"
+          },
+          "lamina": "pal_wiggle_your_fingers",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 22.5,
+          "nivel": "frecuente",
+          "curriculum_order": 137
+        },
+        {
+          "id": "0_2.outubro.s3.hands-and-feet",
+          "en": "Hands and feet",
+          "gl": "Mans e pés",
+          "es": "Manos y pies",
+          "tprAction": {
+            "gl": "Amosar as mans e despois os pés",
+            "es": "Enseñar las manos y luego los pies"
+          },
+          "category": "noun",
+          "lamina": "pal_hands_and_feet",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 22.5,
+          "nivel": "frecuente",
+          "curriculum_order": 138
+        },
+        {
+          "id": "0_2.outubro.s3.who-s-in-the-mirror",
+          "en": "Who's in the mirror?",
+          "gl": "Quen está no espello?",
+          "es": "¿Quién está en el espejo?",
+          "tprAction": {
+            "gl": "Sinalar o espello e agardar",
+            "es": "Señalar el espejo y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.4,
+          "nivel": "frecuente",
+          "curriculum_order": 139
+        },
+        {
+          "id": "2_3.outubro.s3.run-to-the-cone",
+          "en": "Run to the cone",
+          "gl": "Corre ata o cono",
+          "es": "Corre hasta el cono",
+          "tprAction": {
+            "gl": "Correr e tocar o cono",
+            "es": "Correr y tocar el cono"
+          },
+          "category": "complex",
+          "lamina": "pal_run_to_the_cone",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 13.42,
+          "nivel": "frecuente",
+          "curriculum_order": 140
+        },
+        {
+          "id": "2_3.outubro.s3.whistle-blow",
+          "en": "Referee's whistle",
+          "gl": "Asubío do árbitro",
+          "es": "Silbato del árbitro",
+          "tprAction": {
+            "gl": "Parar ao oír o asubío",
+            "es": "Parar al oír el pitido"
+          },
+          "category": "noun",
+          "lamina": "pal_referee_s_whistle",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 4.16,
+          "nivel": "frecuente",
+          "curriculum_order": 141
         }
       ]
     },
@@ -269,8 +1139,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 42.19,
-          "curriculum_order": 29,
+          "importancia": 44.64,
+          "curriculum_order": 142,
           "lamina": "pal_move"
         },
         {
@@ -288,7 +1158,7 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 8.67,
-          "curriculum_order": 30,
+          "curriculum_order": 143,
           "lamina": "pal_cur_singing"
         },
         {
@@ -307,7 +1177,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 56.65,
           "nivel": "prioritaria",
-          "curriculum_order": 31
+          "curriculum_order": 144
         },
         {
           "id": "4_5.xuno.s4.skip",
@@ -325,7 +1195,290 @@
           "semantic_field": "movement_tpr",
           "importancia": 26.24,
           "nivel": "prioritaria",
-          "curriculum_order": 32
+          "curriculum_order": 145
+        },
+        {
+          "id": "3_4.outubro.s4.belly-button",
+          "en": "Belly button",
+          "gl": "Embigo",
+          "es": "Ombligo",
+          "category": "noun",
+          "tprAction": {
+            "gl": "Buscar o embigo cun dedo",
+            "es": "Buscarse el ombligo con un dedo"
+          },
+          "lamina": "pal_belly_button",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "body_care",
+          "importancia": 48.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 146
+        },
+        {
+          "id": "3_4.outubro.s4.clap-your-hands",
+          "en": "Clap your hands",
+          "gl": "Bate as palmas",
+          "es": "Da palmas",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Bater as palmas tres veces ao escoitar a orde",
+            "es": "Dar tres palmadas al oír la orden"
+          },
+          "lamina": "pal_clap_your_hands",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 36.42,
+          "nivel": "prioritaria",
+          "curriculum_order": 147
+        },
+        {
+          "id": "3_4.outubro.s4.look-at-me",
+          "en": "Look at me!",
+          "gl": "Mírame!",
+          "es": "¡Mírame!",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Sinalar os propios ollos e logo o grupo",
+            "es": "Señalarse los ojos y luego al grupo"
+          },
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 148
+        },
+        {
+          "id": "3_4.outubro.s4.round-and-round",
+          "en": "Round and round",
+          "gl": "Voltas e máis voltas",
+          "es": "Vueltas y más vueltas",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Xirar as mans unha arredor da outra",
+            "es": "Girar las manos una alrededor de la otra"
+          },
+          "lamina": "pal_round_and_round",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 38.05,
+          "nivel": "prioritaria",
+          "curriculum_order": 149
+        },
+        {
+          "id": "3_4.outubro.s4.tiptoe",
+          "en": "Tiptoe",
+          "gl": "Andar de puntas",
+          "es": "Andar de puntillas",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Camiñar de puntas moi calados",
+            "es": "Caminar de puntillas muy callados"
+          },
+          "lamina": "pal_tiptoe",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 41.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 150
+        },
+        {
+          "id": "3_4.outubro.s4.turn-around",
+          "en": "Turn around",
+          "gl": "Dá a volta",
+          "es": "Date la vuelta",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Dar unha volta enteira e mirar ao grupo",
+            "es": "Dar una vuelta entera y mirar al grupo"
+          },
+          "lamina": "pal_turn_around",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 53.3,
+          "nivel": "prioritaria",
+          "curriculum_order": 151
+        },
+        {
+          "id": "0_2.outubro.s4.bounce-on-knee",
+          "en": "Bounce on knee",
+          "gl": "Brincar no xeonllo",
+          "es": "Saltar en la rodilla",
+          "tprAction": {
+            "gl": "Brincar o bebé no xeonllo",
+            "es": "Hacer botar al bebé en la rodilla"
+          },
+          "category": "verb",
+          "lamina": "pal_bounce_on_knee",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "body_care",
+          "importancia": 37.26,
+          "nivel": "prioritaria",
+          "curriculum_order": 152
+        },
+        {
+          "id": "0_2.outubro.s4.how-big-is-baby",
+          "en": "How big is baby?",
+          "gl": "Canto medra o bebé?",
+          "es": "¿Cuánto crece el bebé?",
+          "tprAction": {
+            "gl": "Abrir os brazos moi grandes",
+            "es": "Abrir los brazos muy grandes"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "family_home",
+          "importancia": 34.86,
+          "nivel": "prioritaria",
+          "curriculum_order": 153
+        },
+        {
+          "id": "0_2.outubro.s4.my-turn-your-turn",
+          "en": "My turn, your turn",
+          "gl": "A miña vez, a túa vez",
+          "es": "Mi turno, tu turno",
+          "tprAction": {
+            "gl": "Tocar o propio nariz e o do bebé",
+            "es": "Tocar la propia nariz y la del bebé"
+          },
+          "category": "phrase",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 31.18,
+          "nivel": "prioritaria",
+          "curriculum_order": 154
+        },
+        {
+          "id": "0_2.outubro.s4.so-big",
+          "en": "So big!",
+          "gl": "Moi grande!",
+          "es": "¡Muy grande!",
+          "tprAction": {
+            "gl": "Levantar os brazos ben alto",
+            "es": "Levantar los brazos bien alto"
+          },
+          "category": "phrase",
+          "lamina": "pal_so_big",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 51.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 155
+        },
+        {
+          "id": "0_2.outubro.s4.your-hand-in-mine",
+          "en": "Your hand in mine",
+          "gl": "A túa man na miña",
+          "es": "Tu mano en la mía",
+          "tprAction": {
+            "gl": "Coller a man do bebé",
+            "es": "Coger la mano del bebé"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 35.46,
+          "nivel": "prioritaria",
+          "curriculum_order": 156
+        },
+        {
+          "id": "2_3.outubro.s4.dance-and-freeze",
+          "en": "Dance and freeze",
+          "gl": "Baila e conxélate",
+          "es": "Baila y congélate",
+          "tprAction": {
+            "gl": "Bailar e parar de súpeto",
+            "es": "Bailar y parar de golpe"
+          },
+          "category": "complex",
+          "lamina": "pal_dance_and_freeze",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.31,
+          "nivel": "frecuente",
+          "curriculum_order": 157
+        },
+        {
+          "id": "2_3.outubro.s4.feet-on-the-floor",
+          "en": "Feet on the floor",
+          "gl": "Pés no chan",
+          "es": "Pies en el suelo",
+          "tprAction": {
+            "gl": "Pousar os pés no chan",
+            "es": "Posar los pies en el suelo"
+          },
+          "category": "phrase",
+          "lamina": "pal_feet_on_the_floor",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 19.16,
+          "nivel": "frecuente",
+          "curriculum_order": 158
+        },
+        {
+          "id": "2_3.outubro.s4.let-s-dance",
+          "en": "Let's dance!",
+          "gl": "Imos bailar!",
+          "es": "¡Vamos a bailar!",
+          "tprAction": {
+            "gl": "Empezar a bailar",
+            "es": "Empezar a bailar"
+          },
+          "category": "phrase",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 22.59,
+          "nivel": "frecuente",
+          "curriculum_order": 159
+        },
+        {
+          "id": "3_4.outubro.s4.floppy",
+          "en": "Floppy",
+          "gl": "Frouxo, frouxa",
+          "es": "Flojo, floja",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Deixar caer os brazos frouxos coma un monicreque",
+            "es": "Dejar caer los brazos flojos como una marioneta"
+          },
+          "lamina": "pal_floppy",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 160
+        },
+        {
+          "id": "3_4.outubro.s4.stiff",
+          "en": "Stiff",
+          "gl": "Teso, tesa",
+          "es": "Tieso, tiesa",
+          "category": "adjective",
+          "tprAction": {
+            "gl": "Moverse teso coma un robot",
+            "es": "Moverse tieso como un robot"
+          },
+          "lamina": "pal_stiff",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 20.57,
+          "nivel": "frecuente",
+          "curriculum_order": 161
         }
       ]
     }

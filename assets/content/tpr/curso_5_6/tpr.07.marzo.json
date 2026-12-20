@@ -26,9 +26,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 56.25,
+          "importancia": 55.61,
           "nivel": "prioritaria",
-          "curriculum_order": 99
+          "curriculum_order": 570
         },
         {
           "id": "5_6.marzo.s1.repeat",
@@ -43,9 +43,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 48.54,
+          "importancia": 47.87,
           "nivel": "prioritaria",
-          "curriculum_order": 100,
+          "curriculum_order": 571,
           "lamina": "pal_cur_repeat"
         },
         {
@@ -62,8 +62,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 58.83,
-          "curriculum_order": 101,
+          "importancia": 63.08,
+          "curriculum_order": 572,
           "lamina": "pal_cur_next"
         },
         {
@@ -82,7 +82,43 @@
           "semantic_field": "movement_tpr",
           "importancia": 53.9,
           "nivel": "prioritaria",
-          "curriculum_order": 102
+          "curriculum_order": 573
+        },
+        {
+          "id": "5_6.marzo.s1.stripes",
+          "en": "Stripes",
+          "gl": "Raias",
+          "es": "Rayas",
+          "tprAction": {
+            "gl": "Debuxar raias no aire",
+            "es": "Dibujar rayas en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_stripes",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 10.07,
+          "nivel": "prioritaria",
+          "curriculum_order": 574
+        },
+        {
+          "id": "5_6.marzo.s3.spiral",
+          "en": "Spiral",
+          "gl": "Espiral",
+          "es": "Espiral",
+          "tprAction": {
+            "gl": "Debuxar unha espiral co dedo",
+            "es": "Dibujar una espiral con el dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_spiral",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 15.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 575
         },
         {
           "id": "0_2.setembro.s4.all-done",
@@ -98,9 +134,307 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 44.69,
+          "importancia": 38.25,
+          "nivel": "prioritaria",
+          "curriculum_order": 576
+        },
+        {
+          "id": "5_6.marzo.s1.clap-a-pattern",
+          "en": "Clap a pattern",
+          "gl": "Bater un patrón",
+          "es": "Dar palmas en patrón",
+          "tprAction": {
+            "gl": "Palma, palma, pé",
+            "es": "Palma, palma, pie"
+          },
+          "category": "verb",
+          "lamina": "pal_clap_a_pattern",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 39.98,
+          "nivel": "prioritaria",
+          "curriculum_order": 577
+        },
+        {
+          "id": "5_6.marzo.s1.continue",
+          "en": "Continue",
+          "gl": "Continuar",
+          "es": "Continuar",
+          "tprAction": {
+            "gl": "Seguir o movemento",
+            "es": "Seguir el movimiento"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 28.83,
+          "nivel": "prioritaria",
+          "curriculum_order": 578
+        },
+        {
+          "id": "5_6.marzo.s1.next-in-line",
+          "en": "Next in line",
+          "gl": "O seguinte",
+          "es": "El siguiente",
+          "tprAction": {
+            "gl": "Sinalar adiante",
+            "es": "Señalar adelante"
+          },
+          "category": "adjective",
+          "lamina": "pal_next_in_line",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "spatial_logic",
+          "importancia": 39.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 579
+        },
+        {
+          "id": "5_6.marzo.s1.red-blue-red-blue",
+          "en": "Red, blue, red, blue",
+          "gl": "Vermello, azul, vermello, azul",
+          "es": "Rojo, azul, rojo, azul",
+          "tprAction": {
+            "gl": "Alternar mans",
+            "es": "Alternar manos"
+          },
+          "category": "phrase",
+          "lamina": "pal_red_blue_red_blue",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 30.41,
+          "nivel": "prioritaria",
+          "curriculum_order": 580
+        },
+        {
+          "id": "5_6.marzo.s1.regular",
+          "en": "Regular",
+          "gl": "Regular",
+          "es": "Regular",
+          "tprAction": {
+            "gl": "Bater sempre igual",
+            "es": "Golpear siempre igual"
+          },
+          "category": "adjective",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 27.92,
+          "nivel": "prioritaria",
+          "curriculum_order": 581
+        },
+        {
+          "id": "5_6.marzo.s1.sequence-strip",
+          "en": "Sequence strip",
+          "gl": "Tira de secuencia",
+          "es": "Tira de secuencia",
+          "tprAction": {
+            "gl": "Sinalar de esquerda a dereita",
+            "es": "Señalar de izquierda a derecha"
+          },
+          "category": "noun",
+          "lamina": "pal_sequence_strip",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 32.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 582
+        },
+        {
+          "id": "5_6.marzo.s1.what-comes-next",
+          "en": "What comes next?",
+          "gl": "Que vén despois?",
+          "es": "¿Qué viene después?",
+          "tprAction": {
+            "gl": "Sinalar e agardar",
+            "es": "Señalar y esperar"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 39.85,
+          "nivel": "prioritaria",
+          "curriculum_order": 583
+        },
+        {
+          "id": "5_6.marzo.s1.alternating",
+          "en": "Alternating",
+          "gl": "Alterno",
+          "es": "Alterno",
+          "tprAction": {
+            "gl": "Man arriba, man abaixo",
+            "es": "Mano arriba, mano abajo"
+          },
+          "category": "adjective",
+          "lamina": "pal_alternating",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 103
+          "curriculum_order": 584
+        },
+        {
+          "id": "5_6.marzo.s1.bead",
+          "en": "Bead",
+          "gl": "Conta",
+          "es": "Cuenta",
+          "tprAction": {
+            "gl": "Enfiar unha conta imaxinaria",
+            "es": "Ensartar una cuenta imaginaria"
+          },
+          "category": "noun",
+          "lamina": "pal_bead",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 17.35,
+          "nivel": "frecuente",
+          "curriculum_order": 585
+        },
+        {
+          "id": "5_6.marzo.s1.clap-stamp-clap-stamp-what-comes-next",
+          "en": "Clap, stamp, clap, stamp, what comes next?",
+          "gl": "Palma, pé, palma, pé, que vén agora?",
+          "es": "Palma, pie, palma, pie, ¿qué viene ahora?",
+          "tprAction": {
+            "gl": "Facer o patrón e parar",
+            "es": "Hacer el patrón y parar"
+          },
+          "category": "complex",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 586
+        },
+        {
+          "id": "5_6.marzo.s1.necklace",
+          "en": "Necklace",
+          "gl": "Colar de contas",
+          "es": "Collar de cuentas",
+          "tprAction": {
+            "gl": "Debuxar un colar no pescozo",
+            "es": "Dibujar un collar en el cuello"
+          },
+          "category": "noun",
+          "lamina": "pal_necklace",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 587
+        },
+        {
+          "id": "5_6.marzo.s1.predict-what-s-next",
+          "en": "Predict what's next",
+          "gl": "Adiviñar o seguinte",
+          "es": "Adivinar lo siguiente",
+          "tprAction": {
+            "gl": "Sinalar o que vén",
+            "es": "Señalar lo que viene"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 22.09,
+          "nivel": "frecuente",
+          "curriculum_order": 588
+        },
+        {
+          "id": "5_6.marzo.s1.repeating",
+          "en": "Repeating",
+          "gl": "Que se repite",
+          "es": "Que se repite",
+          "tprAction": {
+            "gl": "Facer o mesmo xesto outra vez",
+            "es": "Hacer el mismo gesto otra vez"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 10.07,
+          "nivel": "frecuente",
+          "curriculum_order": 589
+        },
+        {
+          "id": "5_6.marzo.s1.spot-the-mistake",
+          "en": "Spot the mistake",
+          "gl": "Atopar o erro",
+          "es": "Encontrar el error",
+          "tprAction": {
+            "gl": "Sinalar e dicir «aquí»",
+            "es": "Señalar y decir «aquí»"
+          },
+          "category": "verb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.54,
+          "nivel": "frecuente",
+          "curriculum_order": 590
+        },
+        {
+          "id": "5_6.marzo.s1.the-pattern-repeats-again-and-again",
+          "en": "The pattern repeats again and again",
+          "gl": "O patrón repítese unha e outra vez",
+          "es": "El patrón se repite una y otra vez",
+          "tprAction": {
+            "gl": "Xirar a man en círculos",
+            "es": "Girar la mano en círculos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 591
+        },
+        {
+          "id": "5_6.marzo.s1.thread-beads",
+          "en": "Thread beads",
+          "gl": "Enfiar contas",
+          "es": "Ensartar cuentas",
+          "tprAction": {
+            "gl": "Pasar un fío imaxinario",
+            "es": "Pasar un hilo imaginario"
+          },
+          "category": "verb",
+          "lamina": "pal_thread_beads",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 25.73,
+          "nivel": "frecuente",
+          "curriculum_order": 592
+        },
+        {
+          "id": "5_6.marzo.s1.zigzag",
+          "en": "Zigzag",
+          "gl": "Zigzag",
+          "es": "Zigzag",
+          "tprAction": {
+            "gl": "Debuxar un zigzag",
+            "es": "Dibujar un zigzag"
+          },
+          "category": "noun",
+          "lamina": "pal_zigzag",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 593
         }
       ]
     },
@@ -125,9 +459,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 68.29,
+          "importancia": 68.52,
           "nivel": "prioritaria",
-          "curriculum_order": 104
+          "curriculum_order": 594
         },
         {
           "id": "5_6.marzo.s2.both",
@@ -143,8 +477,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
-          "importancia": 46.81,
-          "curriculum_order": 105,
+          "importancia": 48.8,
+          "curriculum_order": 595,
           "lamina": "pal_cur_both"
         },
         {
@@ -161,9 +495,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 47.81,
+          "importancia": 50.18,
           "nivel": "prioritaria",
-          "curriculum_order": 106
+          "curriculum_order": 596
         },
         {
           "id": "0_2.outubro.s3.copy",
@@ -179,9 +513,383 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 32.99,
+          "importancia": 34.04,
           "nivel": "prioritaria",
-          "curriculum_order": 107
+          "curriculum_order": 597
+        },
+        {
+          "id": "5_6.marzo.s3.honeycomb",
+          "en": "Honeycomb",
+          "gl": "Panal",
+          "es": "Panal",
+          "tprAction": {
+            "gl": "Facer hexágonos coas mans",
+            "es": "Hacer hexágonos con las manos"
+          },
+          "category": "noun",
+          "lamina": "pal_honeycomb",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 598
+        },
+        {
+          "id": "5_6.marzo.s2.butterfly-print",
+          "en": "Butterfly print",
+          "gl": "Estampa de bolboreta",
+          "es": "Estampa de mariposa",
+          "tprAction": {
+            "gl": "Pintar e dobrar o papel",
+            "es": "Pintar y doblar el papel"
+          },
+          "category": "noun",
+          "lamina": "pal_butterfly_print",
+          "steam_pillar": "arts",
+          "curriculum_block": "core_noun",
+          "semantic_field": "music_art",
+          "importancia": 29.66,
+          "nivel": "prioritaria",
+          "curriculum_order": 599
+        },
+        {
+          "id": "5_6.marzo.s2.cut-out",
+          "en": "Cut out",
+          "gl": "Recortar",
+          "es": "Recortar",
+          "tprAction": {
+            "gl": "Facer tesoiras cos dedos",
+            "es": "Hacer tijeras con los dedos"
+          },
+          "category": "verb",
+          "lamina": "pal_cut_out",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 55.54,
+          "nivel": "prioritaria",
+          "curriculum_order": 600
+        },
+        {
+          "id": "5_6.marzo.s2.fold-paper",
+          "en": "Fold paper",
+          "gl": "Dobrar papel",
+          "es": "Doblar papel",
+          "tprAction": {
+            "gl": "Dobrar unha folla pola metade",
+            "es": "Doblar una hoja por la mitad"
+          },
+          "category": "verb",
+          "lamina": "pal_fold_paper",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 37.56,
+          "nivel": "prioritaria",
+          "curriculum_order": 601
+        },
+        {
+          "id": "5_6.marzo.s2.left-side",
+          "en": "Left side",
+          "gl": "Lado esquerdo",
+          "es": "Lado izquierdo",
+          "tprAction": {
+            "gl": "Sinalar o lado esquerdo",
+            "es": "Señalar el lado izquierdo"
+          },
+          "category": "noun",
+          "lamina": "pal_left_side",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "spatial_logic",
+          "importancia": 61.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 602
+        },
+        {
+          "id": "5_6.marzo.s2.match-both-sides",
+          "en": "Match both sides",
+          "gl": "Igualar os dous lados",
+          "es": "Igualar los dos lados",
+          "tprAction": {
+            "gl": "Mover as dúas mans iguais",
+            "es": "Mover las dos manos iguales"
+          },
+          "category": "verb",
+          "lamina": "pal_match_both_sides",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 32.96,
+          "nivel": "prioritaria",
+          "curriculum_order": 603
+        },
+        {
+          "id": "5_6.marzo.s2.mirror-a-friend",
+          "en": "Mirror a friend",
+          "gl": "Imitar a un amigo coma un espello",
+          "es": "Imitar a un amigo como un espejo",
+          "tprAction": {
+            "gl": "Copiar os xestos de fronte",
+            "es": "Copiar los gestos de frente"
+          },
+          "category": "verb",
+          "lamina": "pal_mirror_a_friend",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.67,
+          "nivel": "prioritaria",
+          "curriculum_order": 604
+        },
+        {
+          "id": "5_6.marzo.s2.mirror-line",
+          "en": "Mirror line",
+          "gl": "Eixe de simetría",
+          "es": "Eje de simetría",
+          "tprAction": {
+            "gl": "Trazar unha liña no medio",
+            "es": "Trazar una línea en el medio"
+          },
+          "category": "noun",
+          "lamina": "pal_mirror_line",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 50.91,
+          "nivel": "prioritaria",
+          "curriculum_order": 605
+        },
+        {
+          "id": "5_6.marzo.s2.open-up-the-fold",
+          "en": "Open up the fold",
+          "gl": "Abrir o dobrez",
+          "es": "Abrir el doblez",
+          "tprAction": {
+            "gl": "Abrir a folla amodo",
+            "es": "Abrir la hoja despacio"
+          },
+          "category": "verb",
+          "lamina": "pal_open_up_the_fold",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "spatial_logic",
+          "importancia": 30.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 606
+        },
+        {
+          "id": "5_6.marzo.s2.reflection-game",
+          "en": "Reflection game",
+          "gl": "Xogo do espello",
+          "es": "Juego del espejo",
+          "tprAction": {
+            "gl": "Copiar os movementos dun amigo",
+            "es": "Copiar los movimientos de un amigo"
+          },
+          "category": "noun",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "tools_tech",
+          "importancia": 44.68,
+          "nivel": "prioritaria",
+          "curriculum_order": 607
+        },
+        {
+          "id": "5_6.marzo.s2.right-side",
+          "en": "Right side",
+          "gl": "Lado dereito",
+          "es": "Lado derecho",
+          "tprAction": {
+            "gl": "Sinalar o lado dereito",
+            "es": "Señalar el lado derecho"
+          },
+          "category": "noun",
+          "lamina": "pal_right_side",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "spatial_logic",
+          "importancia": 50.36,
+          "nivel": "prioritaria",
+          "curriculum_order": 608
+        },
+        {
+          "id": "5_6.marzo.s2.snowflake-cut",
+          "en": "Paper snowflake",
+          "gl": "Floco recortado",
+          "es": "Copo recortado",
+          "tprAction": {
+            "gl": "Dobrar e recortar no aire",
+            "es": "Doblar y recortar en el aire"
+          },
+          "category": "noun",
+          "lamina": "pal_paper_snowflake",
+          "steam_pillar": "engineering",
+          "curriculum_block": "core_noun",
+          "semantic_field": "building_objects",
+          "importancia": 43.52,
+          "nivel": "prioritaria",
+          "curriculum_order": 609
+        },
+        {
+          "id": "5_6.marzo.s2.copy-my-movements",
+          "en": "Copy my movements",
+          "gl": "Copia os meus movementos",
+          "es": "Copia mis movimientos",
+          "tprAction": {
+            "gl": "Moverse e agardar a copia",
+            "es": "Moverse y esperar la copia"
+          },
+          "category": "phrase",
+          "lamina": "pal_copy_my_movements",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 27.06,
+          "nivel": "prioritaria",
+          "curriculum_order": 610
+        },
+        {
+          "id": "3_4.marzo.s2.fold",
+          "en": "Fold",
+          "gl": "Pregar",
+          "es": "Doblar",
+          "category": "verb",
+          "tprAction": {
+            "gl": "Pregar un papel imaxinario pola metade",
+            "es": "Doblar un papel imaginario por la mitad"
+          },
+          "lamina": "pal_fold",
+          "steam_pillar": "engineering",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 40.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 611
+        },
+        {
+          "id": "5_6.marzo.s2.identical",
+          "en": "Identical",
+          "gl": "Idéntico",
+          "es": "Idéntico",
+          "tprAction": {
+            "gl": "Xuntar as palmas",
+            "es": "Juntar las palmas"
+          },
+          "category": "adjective",
+          "lamina": "pal_identical",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 22.74,
+          "nivel": "frecuente",
+          "curriculum_order": 612
+        },
+        {
+          "id": "5_6.marzo.s2.if-you-fold-it-both-halves-match",
+          "en": "If you fold it, both halves match",
+          "gl": "Se o dobras, as dúas metades coinciden",
+          "es": "Si lo doblas, las dos mitades coinciden",
+          "tprAction": {
+            "gl": "Dobrar e xuntar as mans",
+            "es": "Doblar y juntar las manos"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 20.79,
+          "nivel": "frecuente",
+          "curriculum_order": 613
+        },
+        {
+          "id": "5_6.marzo.s2.is-it-the-same-on-both-sides",
+          "en": "Is it the same on both sides?",
+          "gl": "É igual nos dous lados?",
+          "es": "¿Es igual en los dos lados?",
+          "tprAction": {
+            "gl": "Comparar as mans",
+            "es": "Comparar las manos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 614
+        },
+        {
+          "id": "5_6.marzo.s2.lopsided",
+          "en": "Lopsided",
+          "gl": "Torto",
+          "es": "Torcido",
+          "tprAction": {
+            "gl": "Inclinarse dun lado",
+            "es": "Inclinarse de un lado"
+          },
+          "category": "adjective",
+          "lamina": "pal_lopsided",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 615
+        },
+        {
+          "id": "5_6.marzo.s2.mirrored",
+          "en": "Mirrored",
+          "gl": "Reflectido",
+          "es": "Reflejado",
+          "tprAction": {
+            "gl": "Copiar un xesto ao revés",
+            "es": "Copiar un gesto al revés"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 616
+        },
+        {
+          "id": "5_6.marzo.s2.symmetrical",
+          "en": "Symmetrical",
+          "gl": "Simétrico",
+          "es": "Simétrico",
+          "tprAction": {
+            "gl": "Abrir os brazos iguais",
+            "es": "Abrir los brazos iguales"
+          },
+          "category": "adjective",
+          "lamina": "pal_symmetrical",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 617
+        },
+        {
+          "id": "5_6.marzo.s2.the-left-side-is-the-same-as-the-right-side",
+          "en": "The left side is the same as the right side",
+          "gl": "O lado esquerdo é igual ca o dereito",
+          "es": "El lado izquierdo es igual que el derecho",
+          "tprAction": {
+            "gl": "Sinalar os dous lados",
+            "es": "Señalar los dos lados"
+          },
+          "category": "complex",
+          "lamina": "pal_the_left_side_is_the_same_as_the_right_side",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 24.81,
+          "nivel": "frecuente",
+          "curriculum_order": 618
         }
       ]
     },
@@ -206,8 +914,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 63.59,
-          "curriculum_order": 108,
+          "importancia": 64.81,
+          "curriculum_order": 619,
           "lamina": "pal_five"
         },
         {
@@ -224,8 +932,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 34.42,
-          "curriculum_order": 109,
+          "importancia": 31.48,
+          "curriculum_order": 620,
           "lamina": "pal_cur_thousand"
         },
         {
@@ -242,8 +950,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 51.87,
-          "curriculum_order": 110,
+          "importancia": 43.68,
+          "curriculum_order": 621,
           "lamina": "pal_cur_shell_pattern"
         },
         {
@@ -260,9 +968,347 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 55.55,
-          "curriculum_order": 111,
+          "importancia": 50.61,
+          "curriculum_order": 622,
           "lamina": "pal_cur_flower_shape"
+        },
+        {
+          "id": "0_2.abril.s1.petal",
+          "en": "Petal",
+          "gl": "Pétalo",
+          "es": "Pétalo",
+          "tprAction": {
+            "gl": "Pasar un pétalo pola meixela",
+            "es": "Pasar un pétalo por la mejilla"
+          },
+          "category": "noun",
+          "lamina": "pal_petal",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 13.74,
+          "nivel": "prioritaria",
+          "curriculum_order": 623
+        },
+        {
+          "id": "5_6.marzo.s3.count-petals",
+          "en": "Count petals",
+          "gl": "Contar pétalos",
+          "es": "Contar pétalos",
+          "tprAction": {
+            "gl": "Contar ata cinco",
+            "es": "Contar hasta cinco"
+          },
+          "category": "verb",
+          "lamina": "pal_count_petals",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 46.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 624
+        },
+        {
+          "id": "5_6.marzo.s3.look-a-spiral",
+          "en": "Look, a spiral!",
+          "gl": "Mira, unha espiral!",
+          "es": "¡Mira, una espiral!",
+          "tprAction": {
+            "gl": "Debuxar a espiral",
+            "es": "Dibujar la espiral"
+          },
+          "category": "phrase",
+          "lamina": "pal_look_a_spiral",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 38.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 625
+        },
+        {
+          "id": "5_6.marzo.s3.look-for-patterns",
+          "en": "Look for patterns",
+          "gl": "Buscar patróns",
+          "es": "Buscar patrones",
+          "tprAction": {
+            "gl": "Mirar arredor coa lupa",
+            "es": "Mirar alrededor con la lupa"
+          },
+          "category": "verb",
+          "lamina": "pal_look_for_patterns",
+          "steam_pillar": "technology",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 44.04,
+          "nivel": "prioritaria",
+          "curriculum_order": 626
+        },
+        {
+          "id": "5_6.marzo.s3.measure-a-leaf",
+          "en": "Measure a leaf",
+          "gl": "Medir unha folla",
+          "es": "Medir una hoja",
+          "tprAction": {
+            "gl": "Medir con dedos",
+            "es": "Medir con dedos"
+          },
+          "category": "verb",
+          "lamina": "pal_measure_a_leaf",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 38.27,
+          "nivel": "prioritaria",
+          "curriculum_order": 627
+        },
+        {
+          "id": "5_6.marzo.s3.petal-count",
+          "en": "Petal count",
+          "gl": "Conta de pétalos",
+          "es": "Cuenta de pétalos",
+          "tprAction": {
+            "gl": "Contar pétalos cos dedos",
+            "es": "Contar pétalos con los dedos"
+          },
+          "category": "noun",
+          "lamina": "pal_petal_count",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 46.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 628
+        },
+        {
+          "id": "5_6.marzo.s3.six-sided",
+          "en": "Six-sided",
+          "gl": "De seis lados",
+          "es": "De seis lados",
+          "tprAction": {
+            "gl": "Amosar seis dedos",
+            "es": "Enseñar seis dedos"
+          },
+          "category": "adjective",
+          "lamina": "pal_six_sided",
+          "steam_pillar": "maths",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 49.1,
+          "nivel": "prioritaria",
+          "curriculum_order": 629
+        },
+        {
+          "id": "5_6.marzo.s3.sort-by-number",
+          "en": "Sort by number",
+          "gl": "Ordenar por número",
+          "es": "Ordenar por número",
+          "tprAction": {
+            "gl": "Poñer en fila de menos a máis",
+            "es": "Poner en fila de menos a más"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 37.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 630
+        },
+        {
+          "id": "5_6.marzo.s3.bees-build-hexagons-because-they-fit-together",
+          "en": "Bees build hexagons because they fit together",
+          "gl": "As abellas fan hexágonos porque encaixan",
+          "es": "Las abejas hacen hexágonos porque encajan",
+          "tprAction": {
+            "gl": "Xuntar as mans en hexágono",
+            "es": "Juntar las manos en hexágono"
+          },
+          "category": "complex",
+          "lamina": "pal_bees_build_hexagons_because_they_fit_together",
+          "steam_pillar": "engineering",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 16.85,
+          "nivel": "frecuente",
+          "curriculum_order": 631
+        },
+        {
+          "id": "5_6.marzo.s3.countless",
+          "en": "Countless",
+          "gl": "Incontable",
+          "es": "Incontable",
+          "tprAction": {
+            "gl": "Abrir as mans moitas veces",
+            "es": "Abrir las manos muchas veces"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 632
+        },
+        {
+          "id": "5_6.marzo.s3.hexagon",
+          "en": "Hexagon",
+          "gl": "Hexágono",
+          "es": "Hexágono",
+          "tprAction": {
+            "gl": "Contar seis lados",
+            "es": "Contar seis lados"
+          },
+          "category": "noun",
+          "lamina": "pal_hexagon",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 633
+        },
+        {
+          "id": "5_6.marzo.s3.how-many-petals-does-it-have",
+          "en": "How many petals does it have?",
+          "gl": "Cantos pétalos ten?",
+          "es": "¿Cuántos pétalos tiene?",
+          "tprAction": {
+            "gl": "Contar cos dedos",
+            "es": "Contar con los dedos"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 18.34,
+          "nivel": "frecuente",
+          "curriculum_order": 634
+        },
+        {
+          "id": "5_6.marzo.s3.ladybird-spots",
+          "en": "Ladybird spots",
+          "gl": "Pintas da xoaniña",
+          "es": "Puntos de la mariquita",
+          "tprAction": {
+            "gl": "Contar pintas",
+            "es": "Contar puntos"
+          },
+          "category": "noun",
+          "lamina": "pal_ladybird_spots",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 635
+        },
+        {
+          "id": "5_6.marzo.s3.natural",
+          "en": "Natural",
+          "gl": "Natural",
+          "es": "Natural",
+          "tprAction": {
+            "gl": "Tocar unha folla",
+            "es": "Tocar una hoja"
+          },
+          "category": "adjective",
+          "steam_pillar": "science",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 13.74,
+          "nivel": "frecuente",
+          "curriculum_order": 636
+        },
+        {
+          "id": "5_6.marzo.s3.pinecone-scales",
+          "en": "Pinecone scales",
+          "gl": "Escamas da piña",
+          "es": "Escamas de la piña",
+          "tprAction": {
+            "gl": "Tocar as escamas",
+            "es": "Tocar las escamas"
+          },
+          "category": "noun",
+          "lamina": "pal_pinecone_scales",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 14.4,
+          "nivel": "frecuente",
+          "curriculum_order": 637
+        },
+        {
+          "id": "5_6.marzo.s3.snail-shell",
+          "en": "Snail shell",
+          "gl": "Cuncha de caracol",
+          "es": "Concha de caracol",
+          "tprAction": {
+            "gl": "Enrolar o dedo",
+            "es": "Enrollar el dedo"
+          },
+          "category": "noun",
+          "lamina": "pal_snail_shell",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 25.43,
+          "nivel": "frecuente",
+          "curriculum_order": 638
+        },
+        {
+          "id": "5_6.marzo.s3.spiralling",
+          "en": "Spiralling",
+          "gl": "En espiral",
+          "es": "En espiral",
+          "tprAction": {
+            "gl": "Xirar o dedo",
+            "es": "Girar el dedo"
+          },
+          "category": "adjective",
+          "lamina": "pal_spiralling",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 639
+        },
+        {
+          "id": "5_6.marzo.s3.this-flower-has-more-petals-than-that-one",
+          "en": "This flower has more petals than that one",
+          "gl": "Esta flor ten máis pétalos ca esa",
+          "es": "Esta flor tiene más pétalos que esa",
+          "tprAction": {
+            "gl": "Sinalar e comparar",
+            "es": "Señalar y comparar"
+          },
+          "category": "complex",
+          "lamina": "pal_this_flower_has_more_petals_than_that_one",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 640
+        },
+        {
+          "id": "5_6.marzo.s3.trace-a-spiral",
+          "en": "Trace a spiral",
+          "gl": "Repasar unha espiral",
+          "es": "Repasar una espiral",
+          "tprAction": {
+            "gl": "Seguir a espiral co dedo",
+            "es": "Seguir la espiral con el dedo"
+          },
+          "category": "verb",
+          "lamina": "pal_trace_a_spiral",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 20.12,
+          "nivel": "frecuente",
+          "curriculum_order": 641
         }
       ]
     },
@@ -287,9 +1333,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 39.25,
+          "importancia": 40.39,
           "nivel": "prioritaria",
-          "curriculum_order": 112
+          "curriculum_order": 642
         },
         {
           "id": "5_6.xaneiro.s4.middle",
@@ -305,9 +1351,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
-          "importancia": 43.4,
+          "importancia": 40.87,
           "nivel": "prioritaria",
-          "curriculum_order": 113
+          "curriculum_order": 643
         },
         {
           "id": "4_5.xaneiro.s1.left",
@@ -323,9 +1369,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "spatial_logic",
-          "importancia": 67.7,
+          "importancia": 69.68,
           "nivel": "prioritaria",
-          "curriculum_order": 114
+          "curriculum_order": 644
         },
         {
           "id": "5_6.marzo.s4.right",
@@ -341,9 +1387,365 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 63.31,
-          "curriculum_order": 115,
+          "importancia": 67.8,
+          "curriculum_order": 645,
           "lamina": "pal_right"
+        },
+        {
+          "id": "5_6.marzo.s4.colour-wheel",
+          "en": "Colour wheel",
+          "gl": "Roda de cores",
+          "es": "Rueda de colores",
+          "tprAction": {
+            "gl": "Xirar a man en círculo",
+            "es": "Girar la mano en círculo"
+          },
+          "category": "noun",
+          "lamina": "pal_colour_wheel",
+          "steam_pillar": "technology",
+          "curriculum_block": "core_noun",
+          "semantic_field": "colors_shapes",
+          "importancia": 51.03,
+          "nivel": "prioritaria",
+          "curriculum_order": 646
+        },
+        {
+          "id": "5_6.marzo.s4.create-a-picture",
+          "en": "Create a picture",
+          "gl": "Crear unha imaxe",
+          "es": "Crear una imagen",
+          "tprAction": {
+            "gl": "Debuxar un marco",
+            "es": "Dibujar un marco"
+          },
+          "category": "verb",
+          "lamina": "pal_create_a_picture",
+          "steam_pillar": "arts",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 29.34,
+          "nivel": "prioritaria",
+          "curriculum_order": 647
+        },
+        {
+          "id": "5_6.marzo.s4.from-light-to-dark",
+          "en": "From light to dark",
+          "gl": "De claro a escuro",
+          "es": "De claro a oscuro",
+          "tprAction": {
+            "gl": "Mover a man de arriba abaixo",
+            "es": "Mover la mano de arriba abajo"
+          },
+          "category": "phrase",
+          "lamina": "pal_from_light_to_dark",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "daily_routines",
+          "importancia": 33.96,
+          "nivel": "prioritaria",
+          "curriculum_order": 648
+        },
+        {
+          "id": "5_6.marzo.s4.mix-colours",
+          "en": "Mix colours",
+          "gl": "Mesturar cores",
+          "es": "Mezclar colores",
+          "tprAction": {
+            "gl": "Remexer co dedo",
+            "es": "Remover con el dedo"
+          },
+          "category": "verb",
+          "lamina": "pal_mix_colours",
+          "steam_pillar": "science",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 34.35,
+          "nivel": "prioritaria",
+          "curriculum_order": 649
+        },
+        {
+          "id": "5_6.marzo.s4.primary-colours",
+          "en": "Primary colours",
+          "gl": "Cores primarias",
+          "es": "Colores primarios",
+          "tprAction": {
+            "gl": "Amosar tres dedos",
+            "es": "Enseñar tres dedos"
+          },
+          "category": "noun",
+          "lamina": "pal_primary_colours",
+          "steam_pillar": "maths",
+          "curriculum_block": "core_noun",
+          "semantic_field": "numbers_measure",
+          "importancia": 28.38,
+          "nivel": "prioritaria",
+          "curriculum_order": 650
+        },
+        {
+          "id": "5_6.marzo.s4.arrange-tiles",
+          "en": "Arrange tiles",
+          "gl": "Colocar baldosas",
+          "es": "Colocar azulejos",
+          "tprAction": {
+            "gl": "Pousar pezas en fila",
+            "es": "Poner piezas en fila"
+          },
+          "category": "verb",
+          "lamina": "pal_arrange_tiles",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 23.08,
+          "nivel": "frecuente",
+          "curriculum_order": 651
+        },
+        {
+          "id": "5_6.marzo.s4.blue-and-yellow-make-green",
+          "en": "Blue and yellow make green",
+          "gl": "Azul e amarelo fan verde",
+          "es": "Azul y amarillo hacen verde",
+          "tprAction": {
+            "gl": "Xuntar dúas mans",
+            "es": "Juntar dos manos"
+          },
+          "category": "complex",
+          "lamina": "pal_blue_and_yellow_make_green",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "colors_shapes",
+          "importancia": 22.43,
+          "nivel": "frecuente",
+          "curriculum_order": 652
+        },
+        {
+          "id": "5_6.marzo.s4.darkest-shade",
+          "en": "Darkest shade",
+          "gl": "O ton máis escuro",
+          "es": "El tono más oscuro",
+          "tprAction": {
+            "gl": "Sinalar o máis escuro",
+            "es": "Señalar el más oscuro"
+          },
+          "category": "adjective",
+          "lamina": "pal_darkest_shade",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 24.04,
+          "nivel": "frecuente",
+          "curriculum_order": 653
+        },
+        {
+          "id": "5_6.marzo.s4.fill-a-space",
+          "en": "Fill a space",
+          "gl": "Encher un oco",
+          "es": "Llenar un hueco",
+          "tprAction": {
+            "gl": "Encaixar a man nun oco",
+            "es": "Encajar la mano en un hueco"
+          },
+          "category": "verb",
+          "lamina": "pal_fill_a_space",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 22.39,
+          "nivel": "frecuente",
+          "curriculum_order": 654
+        },
+        {
+          "id": "5_6.marzo.s4.geometric",
+          "en": "Geometric",
+          "gl": "Xeométrico",
+          "es": "Geométrico",
+          "tprAction": {
+            "gl": "Debuxar un triángulo",
+            "es": "Dibujar un triángulo"
+          },
+          "category": "adjective",
+          "lamina": "pal_geometric",
+          "steam_pillar": "arts",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 655
+        },
+        {
+          "id": "5_6.marzo.s4.mosaic",
+          "en": "Mosaic",
+          "gl": "Mosaico",
+          "es": "Mosaico",
+          "tprAction": {
+            "gl": "Poñer pezas unha ao lado doutra",
+            "es": "Poner piezas una al lado de otra"
+          },
+          "category": "noun",
+          "lamina": "pal_mosaic",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 656
+        },
+        {
+          "id": "5_6.marzo.s4.palette",
+          "en": "Palette",
+          "gl": "Paleta de pintor",
+          "es": "Paleta de pintor",
+          "tprAction": {
+            "gl": "Suxeitar unha paleta",
+            "es": "Sostener una paleta"
+          },
+          "category": "noun",
+          "lamina": "pal_palette",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 657
+        },
+        {
+          "id": "5_6.marzo.s4.pastel",
+          "en": "Pastel",
+          "gl": "Pastel",
+          "es": "Pastel",
+          "tprAction": {
+            "gl": "Mover as mans suave",
+            "es": "Mover las manos suave"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 658
+        },
+        {
+          "id": "5_6.marzo.s4.rotate-a-piece",
+          "en": "Rotate a piece",
+          "gl": "Xirar unha peza",
+          "es": "Girar una pieza",
+          "tprAction": {
+            "gl": "Xirar a man",
+            "es": "Girar la mano"
+          },
+          "category": "verb",
+          "lamina": "pal_rotate_a_piece",
+          "steam_pillar": "core_language",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "movement_tpr",
+          "importancia": 17.04,
+          "nivel": "frecuente",
+          "curriculum_order": 659
+        },
+        {
+          "id": "5_6.marzo.s4.shade-card",
+          "en": "Shade card",
+          "gl": "Carta de tons",
+          "es": "Carta de tonos",
+          "tprAction": {
+            "gl": "Pasar de claro a escuro",
+            "es": "Pasar de claro a oscuro"
+          },
+          "category": "noun",
+          "lamina": "pal_shade_card",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 24.04,
+          "nivel": "frecuente",
+          "curriculum_order": 660
+        },
+        {
+          "id": "5_6.marzo.s4.tangram",
+          "en": "Tangram",
+          "gl": "Tangram",
+          "es": "Tangram",
+          "tprAction": {
+            "gl": "Encaixar pezas",
+            "es": "Encajar piezas"
+          },
+          "category": "noun",
+          "lamina": "pal_tangram",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 8.67,
+          "nivel": "frecuente",
+          "curriculum_order": 661
+        },
+        {
+          "id": "5_6.marzo.s4.tile",
+          "en": "Tile",
+          "gl": "Baldosa",
+          "es": "Azulejo",
+          "tprAction": {
+            "gl": "Pousar a man plana",
+            "es": "Posar la mano plana"
+          },
+          "category": "noun",
+          "lamina": "pal_tile",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 19.31,
+          "nivel": "frecuente",
+          "curriculum_order": 662
+        },
+        {
+          "id": "5_6.marzo.s4.turn-it-around-and-try-again",
+          "en": "Turn it around and try again",
+          "gl": "Dálle a volta e proba outra vez",
+          "es": "Dale la vuelta y prueba otra vez",
+          "tprAction": {
+            "gl": "Xirar e volver probar",
+            "es": "Girar y volver a probar"
+          },
+          "category": "complex",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 23.15,
+          "nivel": "frecuente",
+          "curriculum_order": 663
+        },
+        {
+          "id": "5_6.marzo.s4.vivid",
+          "en": "Vivid",
+          "gl": "Vivo",
+          "es": "Vivo",
+          "tprAction": {
+            "gl": "Abrir os ollos moito",
+            "es": "Abrir los ojos mucho"
+          },
+          "category": "adjective",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 19.52,
+          "nivel": "frecuente",
+          "curriculum_order": 664
+        },
+        {
+          "id": "5_6.marzo.s4.which-piece-goes-here",
+          "en": "Which piece goes here?",
+          "gl": "Que peza vai aquí?",
+          "es": "¿Qué pieza va aquí?",
+          "tprAction": {
+            "gl": "Sinalar o oco",
+            "es": "Señalar el hueco"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 25.99,
+          "nivel": "frecuente",
+          "curriculum_order": 665
         }
       ]
     }
