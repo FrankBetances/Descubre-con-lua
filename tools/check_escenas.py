@@ -100,6 +100,16 @@ def main() -> int:
                     fallos.append(f"{n}: conexión de tipo desconocido {c['tipo']}")
             if len(e["cadena"]) < 6:
                 fallos.append(f"{n}: {len(e['cadena'])} preguntas, al menos 6")
+            # Tarea 5: conexiones obligatorias y más preguntas, sin pasar de los
+            # 5 minutos de la sesión (MAX_CADENA en tools/gen_escenas.py).
+            if len(e["cadena"]) > 13:
+                fallos.append(f"{n}: {len(e['cadena'])} preguntas, la sesión de 5 minutos admite 13")
+            unidas = {x for c in e["conexiones"] for x in (c["de"], c["a"])}
+            for k in [e["centro"], *e["satelites"]]:
+                if k not in unidas:
+                    fallos.append(f"{n}: {k} no está conectada con ninguna palabra")
+                if pals[k]["lamina"] and not any(k in p["palabras"] for p in e["cadena"]):
+                    fallos.append(f"{n}: {k} no sale en ninguna pregunta")
             propias = {e["centro"], *e["satelites"]}
             if not any(k not in propias for p in e["cadena"] for k in p["palabras"]):
                 fallos.append(f"{n}: la cadena no repasa nada de fuera de la escena")

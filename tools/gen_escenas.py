@@ -224,6 +224,24 @@ def semana_oficial(curso: str, mes: int, semana: int) -> list[str]:
     return []
 
 
+_CATEGORIAS: dict[str, str] | None = None
+
+
+def _toca_en(modo: str, en: str) -> str:
+    """La pregunta de tocar, en inglés correcto según el tipo de palabra
+    (tarea 5): «Where is the tree? Touch the tree.» solo con sustantivos."""
+    global _CATEGORIAS
+    from escenas.corregir_toca import categorias, nueva
+    if _CATEGORIAS is None:
+        _CATEGORIAS = categorias()
+    x = en.lower()
+    otra = nueva(x, _CATEGORIAS.get(clave(en), "?"))
+    if otra is not None:
+        return otra if modo == "Where" else otra.replace("Look!", "Remember?", 1)
+    pre = "Remember the" if modo == "Remember" else "Where is the"
+    return f"{pre} {x}? Touch the {x}."
+
+
 def completar(esc: dict, curso: str, entradas, palabra, anteriores: list[str]) -> dict:
     """Al dejar solo palabras de su edad, una escena puede quedarse corta. Se
     completa con palabras de su propia semana (luego de semanas anteriores):
@@ -251,7 +269,7 @@ def completar(esc: dict, curso: str, entradas, palabra, anteriores: list[str]) -
             if rep not in esc["repasa"]:
                 esc["repasa"] = [*esc["repasa"], rep]
             w = palabra(rep)
-            cadena.insert(0, ("toca", rep, [], f"Remember the {w['en'].lower()}? Touch the {w['en'].lower()}.",
+            cadena.insert(0, ("toca", rep, [], _toca_en("Remember", w["en"]),
                               f"¿Te acuerdas? Toca: {w['significado']['es'].lower()}.",
                               f"Lémbraste? Toca: {w['significado']['gl'].lower()}."))
     for k in [esc["centro"], *sats]:
@@ -260,9 +278,72 @@ def completar(esc: dict, curso: str, entradas, palabra, anteriores: list[str]) -
         if not con_lamina(k):
             continue
         w = palabra(k)
-        cadena.append(("toca", k, [], f"Where is the {w['en'].lower()}? Touch the {w['en'].lower()}.",
+        cadena.append(("toca", k, [], _toca_en("Where", w["en"]),
                        f"¿Dónde está? Toca: {w['significado']['es'].lower()}.",
                        f"Onde está? Toca: {w['significado']['gl'].lower()}."))
+    esc["cadena"] = cadena
+    return esc
+
+
+# La sesión de casa la cierra un temporizador a los 300 s: saludo 20, palabra
+# nueva 34, cuatro preguntas de escenas anteriores 40, cuento y despedida 75
+# (lib/features/rutinas/views/micro_capsule_session_screen.dart). Quedan 131 s:
+# 13 preguntas de 10 s. Más preguntas dejarían sin cuento ni premio.
+MAX_CADENA = 13
+
+
+def _toca_forma(en: str) -> str:
+    """«the tree» con un sustantivo; «tall» o «sit down» sin artículo."""
+    global _CATEGORIAS
+    from escenas.corregir_toca import NOMINAL, categorias
+    if _CATEGORIAS is None:
+        _CATEGORIAS = categorias()
+    x = en.lower()
+    cat = _CATEGORIAS.get(clave(en), "noun")
+    return f"the {x}" if cat == "noun" or x in NOMINAL else x
+
+
+def reforzar(esc: dict, palabra) -> dict:
+    """Tarea 5 (conexiones significativas obligatorias, más preguntas y más
+    repeticiones): cada palabra de la escena queda unida al menos a otra, y
+    cada una con lámina sale al menos en dos preguntas. La segunda pregunta
+    nace de su conexión: «Leaf and tree go together. Touch the leaf.»"""
+    esc = dict(esc)
+    propias = [esc["centro"], *[s for s in esc["satelites"] if s != esc["centro"]]]
+    conex = list(esc["conexiones"])
+    unidas = {x for c in conex for x in (c.split(">")[0], c.split(">")[2])}
+    for k in propias:
+        if k in unidas:
+            continue
+        otra = esc["centro"] if k != esc["centro"] else propias[1]
+        conex.append(f"{otra}>con>{k}")
+        unidas |= {k, otra}
+    esc["conexiones"] = conex
+    cadena = list(esc["cadena"])
+
+    def trabaja(t) -> set[str]:
+        return {x for x in ([t[1]] if t[1] else []) + list(t[2]) if nombra(x, t[3])}
+
+    veces = {k: sum(1 for t in cadena if k in trabaja(t)) for k in propias}
+    # Primero las que no salen en ninguna pregunta, luego las que salen en una.
+    orden = sorted((k for k in propias if veces[k] < 2 and palabra(k)["lamina"]),
+                   key=lambda k: veces[k])
+    for k in orden:
+        if len(cadena) >= MAX_CADENA:
+            break
+        pares = [c.split(">") for c in conex if k in (c.split(">")[0], c.split(">")[2])]
+        if not pares:
+            continue
+        de, _, a = pares[0]
+        otra = a if de == k else de
+        wk, wo = palabra(k), palabra(otra)
+        en = f"{wk['en'].capitalize()} and {wo['en'].lower()} go together. Touch {_toca_forma(wk['en'])}."
+        es = (f"{wk['significado']['es'].capitalize()} y {wo['significado']['es'].lower()} van juntos. "
+              f"Toca: {wk['significado']['es'].lower()}.")
+        gl = (f"{wk['significado']['gl'].capitalize()} e {wo['significado']['gl'].lower()} van xuntos. "
+              f"Toca: {wk['significado']['gl'].lower()}.")
+        cadena.append(("toca", k, [otra], en, es, gl))
+        veces[k] += 1
     esc["cadena"] = cadena
     return esc
 
@@ -285,6 +366,7 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             # Sin repaso de su edad: vuelve el centro de la semana anterior.
             esc = dict(esc, repasa=[out[-1]["centro"]])
         esc = completar(esc, curso, entradas, palabra, [o["centro"] for o in out])
+        esc = reforzar(esc, palabra)
         propias = [esc["centro"], *[s for s in esc["satelites"] if s != esc["centro"]]]
         cadena = []
         for n, (tipo, resp, extra, en, es, gl) in enumerate(esc["cadena"]):
