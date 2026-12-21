@@ -26,7 +26,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 56.92,
+          "importancia": 60.28,
           "curriculum_order": 736,
           "lamina": "pal_cur_before"
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 60.95,
+          "importancia": 64.37,
           "curriculum_order": 737,
           "lamina": "pal_cur_after"
         },
@@ -62,7 +62,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 44.52,
+          "importancia": 51.7,
           "curriculum_order": 738,
           "lamina": "pal_cur_lunch"
         },
@@ -80,7 +80,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
-          "importancia": 41.32,
+          "importancia": 45.89,
           "curriculum_order": 739,
           "lamina": "pal_cur_use"
         },
@@ -98,7 +98,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 42.59,
+          "importancia": 46.23,
           "nivel": "prioritaria",
           "curriculum_order": 740
         },
@@ -116,7 +116,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 34.62,
+          "importancia": 41.7,
           "nivel": "prioritaria",
           "curriculum_order": 741
         },
@@ -134,7 +134,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 41.7,
+          "importancia": 46.36,
           "nivel": "prioritaria",
           "curriculum_order": 742
         },
@@ -152,7 +152,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 57.97,
+          "importancia": 58.8,
           "nivel": "prioritaria",
           "curriculum_order": 743
         },
@@ -170,7 +170,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 32.8,
+          "importancia": 41.48,
           "nivel": "prioritaria",
           "curriculum_order": 744
         },
@@ -188,7 +188,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 47.51,
+          "importancia": 49.56,
           "nivel": "prioritaria",
           "curriculum_order": 745
         },
@@ -206,7 +206,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 38.85,
+          "importancia": 44.59,
           "nivel": "prioritaria",
           "curriculum_order": 746
         },
@@ -224,27 +224,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 41.46,
+          "importancia": 43.54,
           "nivel": "prioritaria",
           "curriculum_order": 747
-        },
-        {
-          "id": "3_4.maio.s1.rub-your-hands",
-          "en": "Rub your hands",
-          "gl": "Frega as mans",
-          "es": "Frótate las manos",
-          "category": "phrase",
-          "tprAction": {
-            "gl": "Fregar as mans moi rápido para quentalas",
-            "es": "Frotarse las manos muy rápido para calentarlas"
-          },
-          "lamina": "pal_rub_your_hands",
-          "steam_pillar": "core_language",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "body_care",
-          "importancia": 27.11,
-          "nivel": "prioritaria",
-          "curriculum_order": 748
         },
         {
           "id": "2_3.maio.s1.front-and-back",
@@ -260,7 +242,25 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 19.31,
+          "importancia": 40.79,
+          "nivel": "prioritaria",
+          "curriculum_order": 748
+        },
+        {
+          "id": "3_4.maio.s1.rub-your-hands",
+          "en": "Rub your hands",
+          "gl": "Frega as mans",
+          "es": "Frótate las manos",
+          "category": "phrase",
+          "tprAction": {
+            "gl": "Fregar as mans moi rápido para quentalas",
+            "es": "Frotarse las manos muy rápido para calentarlas"
+          },
+          "lamina": "pal_rub_your_hands",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "body_care",
+          "importancia": 34.19,
           "nivel": "frecuente",
           "curriculum_order": 749
         },
@@ -278,7 +278,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 12.71,
+          "importancia": 34.19,
           "nivel": "frecuente",
           "curriculum_order": 750
         },
@@ -296,7 +296,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 14.4,
+          "importancia": 19.88,
           "nivel": "frecuente",
           "curriculum_order": 751
         },
@@ -314,7 +314,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 12.17,
+          "importancia": 19.04,
           "nivel": "frecuente",
           "curriculum_order": 752
         },
@@ -332,7 +332,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 17.34,
+          "importancia": 26.02,
           "nivel": "frecuente",
           "curriculum_order": 753
         },
@@ -350,7 +350,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 14.4,
+          "importancia": 19.88,
           "nivel": "frecuente",
           "curriculum_order": 754
         },
@@ -368,7 +368,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 755
         },
@@ -385,7 +385,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 10.38,
+          "importancia": 31.86,
           "nivel": "frecuente",
           "curriculum_order": 756,
           "lamina": "pal_xesto_i_can_do_it"
@@ -404,7 +404,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 13.77,
+          "importancia": 35.25,
           "nivel": "frecuente",
           "curriculum_order": 757
         }
@@ -431,7 +431,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 24.77,
+          "importancia": 31.1,
           "nivel": "prioritaria",
           "curriculum_order": 758
         },
@@ -449,7 +449,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 12.17,
+          "importancia": 16.51,
           "curriculum_order": 759,
           "lamina": "pal_cur_bathroom"
         },
@@ -467,7 +467,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "prioritaria",
           "curriculum_order": 760
         },
@@ -485,7 +485,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 12.17,
+          "importancia": 16.51,
           "nivel": "prioritaria",
           "curriculum_order": 761
         },
@@ -503,7 +503,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 33.46,
+          "importancia": 40.54,
           "nivel": "prioritaria",
           "curriculum_order": 762
         },
@@ -521,7 +521,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 39.38,
+          "importancia": 46.46,
           "nivel": "prioritaria",
           "curriculum_order": 763
         },
@@ -539,7 +539,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 37.68,
+          "importancia": 44.76,
           "nivel": "prioritaria",
           "curriculum_order": 764
         },
@@ -556,7 +556,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 46.13,
+          "importancia": 54.81,
           "nivel": "prioritaria",
           "curriculum_order": 765,
           "lamina": "pal_xesto_out_you_come"
@@ -575,7 +575,7 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "daily_routines",
-          "importancia": 40.59,
+          "importancia": 49.27,
           "nivel": "prioritaria",
           "curriculum_order": 766
         },
@@ -593,7 +593,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "family_home",
-          "importancia": 31.85,
+          "importancia": 40.53,
           "nivel": "prioritaria",
           "curriculum_order": 767
         },
@@ -611,7 +611,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 29.5,
+          "importancia": 38.18,
           "nivel": "prioritaria",
           "curriculum_order": 768
         },
@@ -628,7 +628,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 38.57,
+          "importancia": 42.07,
           "nivel": "prioritaria",
           "curriculum_order": 769,
           "lamina": "pal_xesto_where_are_your_toes"
@@ -647,7 +647,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 29.5,
+          "importancia": 38.18,
           "nivel": "prioritaria",
           "curriculum_order": 770
         },
@@ -665,7 +665,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 18.08,
+          "importancia": 22.59,
           "nivel": "frecuente",
           "curriculum_order": 771
         },
@@ -682,7 +682,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 12.17,
+          "importancia": 17.34,
           "nivel": "frecuente",
           "curriculum_order": 772,
           "lamina": "pal_xesto_relaxed"
@@ -701,7 +701,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 24.34,
+          "importancia": 31.42,
           "nivel": "frecuente",
           "curriculum_order": 773
         },
@@ -719,7 +719,7 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 21.55,
+          "importancia": 27.88,
           "nivel": "frecuente",
           "curriculum_order": 774
         },
@@ -737,7 +737,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 12.17,
+          "importancia": 16.51,
           "nivel": "frecuente",
           "curriculum_order": 775
         },
@@ -755,7 +755,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 7.66,
+          "importancia": 29.14,
           "nivel": "frecuente",
           "curriculum_order": 776
         },
@@ -773,7 +773,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 14.73,
+          "importancia": 36.21,
           "nivel": "frecuente",
           "curriculum_order": 777
         },
@@ -791,7 +791,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 14.03,
+          "importancia": 35.51,
           "nivel": "frecuente",
           "curriculum_order": 778
         }
@@ -818,7 +818,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 48.28,
+          "importancia": 48.14,
           "curriculum_order": 779,
           "lamina": "pal_fork"
         },
@@ -836,7 +836,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "curriculum_order": 780,
           "lamina": "pal_cur_chopsticks"
         },
@@ -854,7 +854,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 24.14,
+          "importancia": 30.47,
           "curriculum_order": 781,
           "lamina": "pal_cur_knife"
         },
@@ -872,7 +872,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 46.65,
+          "importancia": 48.92,
           "curriculum_order": 782,
           "lamina": "pal_cur_dinner"
         },
@@ -889,7 +889,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 38.25,
+          "importancia": 45.33,
           "nivel": "prioritaria",
           "curriculum_order": 783,
           "lamina": "pal_xesto_all_gone"
@@ -908,7 +908,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 32.13,
+          "importancia": 37.65,
           "nivel": "prioritaria",
           "curriculum_order": 784
         },
@@ -926,7 +926,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 31.28,
+          "importancia": 37.88,
           "nivel": "prioritaria",
           "curriculum_order": 785
         },
@@ -943,7 +943,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 32.15,
+          "importancia": 41.7,
           "nivel": "prioritaria",
           "curriculum_order": 786,
           "lamina": "pal_xesto_all_clean_now"
@@ -962,7 +962,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 33.68,
+          "importancia": 42.36,
           "nivel": "prioritaria",
           "curriculum_order": 787
         },
@@ -980,7 +980,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "food_table",
-          "importancia": 47.62,
+          "importancia": 48.74,
           "nivel": "prioritaria",
           "curriculum_order": 788
         },
@@ -998,27 +998,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 35.36,
+          "importancia": 45.33,
           "nivel": "prioritaria",
           "curriculum_order": 789
-        },
-        {
-          "id": "3_4.maio.s3.bread-and-cheese",
-          "en": "Bread and cheese",
-          "gl": "Pan e queixo",
-          "es": "Pan y queso",
-          "category": "complex",
-          "tprAction": {
-            "gl": "Xuntar as dúas mans coma un bocadillo",
-            "es": "Juntar las dos manos como un bocadillo"
-          },
-          "lamina": "pal_bread_and_cheese",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "food_table",
-          "importancia": 29.78,
-          "nivel": "prioritaria",
-          "curriculum_order": 790
         },
         {
           "id": "0_2.maio.s3.blow-nose",
@@ -1034,9 +1016,9 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
-          "importancia": 29.83,
+          "importancia": 38.51,
           "nivel": "prioritaria",
-          "curriculum_order": 791
+          "curriculum_order": 790
         },
         {
           "id": "0_2.maio.s3.wash-wash-wash",
@@ -1052,9 +1034,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 29.58,
+          "importancia": 38.26,
           "nivel": "prioritaria",
-          "curriculum_order": 792
+          "curriculum_order": 791
         },
         {
           "id": "2_3.maio.s3.from-cup-to-cup",
@@ -1070,9 +1052,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "functional_phrase",
           "semantic_field": "food_table",
-          "importancia": 15.93,
-          "nivel": "frecuente",
-          "curriculum_order": 793
+          "importancia": 37.41,
+          "nivel": "prioritaria",
+          "curriculum_order": 792
         },
         {
           "id": "2_3.maio.s3.full-to-the-top",
@@ -1088,7 +1070,25 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 17.67,
+          "importancia": 39.73,
+          "nivel": "prioritaria",
+          "curriculum_order": 793
+        },
+        {
+          "id": "3_4.maio.s3.bread-and-cheese",
+          "en": "Bread and cheese",
+          "gl": "Pan e queixo",
+          "es": "Pan y queso",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Xuntar as dúas mans coma un bocadillo",
+            "es": "Juntar las dos manos como un bocadillo"
+          },
+          "lamina": "pal_bread_and_cheese",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "food_table",
+          "importancia": 36.86,
           "nivel": "frecuente",
           "curriculum_order": 794
         },
@@ -1106,7 +1106,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 795
         },
@@ -1123,7 +1123,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 21.58,
+          "importancia": 28.66,
           "nivel": "frecuente",
           "curriculum_order": 796,
           "lamina": "pal_xesto_enjoy_your_meal"
@@ -1142,7 +1142,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "food_table",
-          "importancia": 22.5,
+          "importancia": 29.58,
           "nivel": "frecuente",
           "curriculum_order": 797
         },
@@ -1160,7 +1160,7 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 19.34,
+          "importancia": 23.08,
           "nivel": "frecuente",
           "curriculum_order": 798
         },
@@ -1178,7 +1178,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
-          "importancia": 22.5,
+          "importancia": 31.18,
           "nivel": "frecuente",
           "curriculum_order": 799
         },
@@ -1196,7 +1196,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 9.5,
+          "importancia": 30.98,
           "nivel": "frecuente",
           "curriculum_order": 800
         },
@@ -1214,7 +1214,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 0.0,
+          "importancia": 21.48,
           "nivel": "frecuente",
           "curriculum_order": 801
         },
@@ -1231,7 +1231,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 9.5,
+          "importancia": 30.98,
           "nivel": "frecuente",
           "curriculum_order": 802,
           "lamina": "pal_xesto_will_it_float"
@@ -1259,7 +1259,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 54.1,
+          "importancia": 59.32,
           "nivel": "prioritaria",
           "curriculum_order": 803
         },
@@ -1277,7 +1277,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
-          "importancia": 27.92,
+          "importancia": 38.29,
           "curriculum_order": 804,
           "lamina": "pal_cur_letter"
         },
@@ -1295,7 +1295,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 44.66,
+          "importancia": 49.1,
           "nivel": "prioritaria",
           "curriculum_order": 805
         },
@@ -1312,7 +1312,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 36.42,
+          "importancia": 39.5,
           "nivel": "prioritaria",
           "curriculum_order": 806,
           "lamina": "pal_cur_word"
@@ -1331,7 +1331,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 32.99,
+          "importancia": 40.17,
           "nivel": "prioritaria",
           "curriculum_order": 807
         },
@@ -1349,7 +1349,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 24.14,
+          "importancia": 30.47,
           "nivel": "prioritaria",
           "curriculum_order": 808
         },
@@ -1367,7 +1367,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 16.51,
           "nivel": "prioritaria",
           "curriculum_order": 809
         },
@@ -1384,7 +1384,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 35.54,
+          "importancia": 42.62,
           "nivel": "prioritaria",
           "curriculum_order": 810,
           "lamina": "pal_xesto_and_then"
@@ -1402,7 +1402,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 40.16,
+          "importancia": 47.04,
           "nivel": "prioritaria",
           "curriculum_order": 811,
           "lamina": "pal_xesto_great"
@@ -1420,7 +1420,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 40.44,
+          "importancia": 47.52,
           "nivel": "prioritaria",
           "curriculum_order": 812,
           "lamina": "pal_xesto_imagine"
@@ -1439,7 +1439,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 32.61,
+          "importancia": 41.92,
           "nivel": "prioritaria",
           "curriculum_order": 813
         },
@@ -1456,7 +1456,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 33.19,
+          "importancia": 40.27,
           "nivel": "prioritaria",
           "curriculum_order": 814,
           "lamina": "pal_xesto_the_end"
@@ -1475,7 +1475,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
-          "importancia": 33.01,
+          "importancia": 41.69,
           "nivel": "prioritaria",
           "curriculum_order": 815
         },
@@ -1493,7 +1493,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 36.89,
+          "importancia": 45.57,
           "nivel": "prioritaria",
           "curriculum_order": 816
         },
@@ -1511,27 +1511,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 35.3,
+          "importancia": 43.98,
           "nivel": "prioritaria",
           "curriculum_order": 817
-        },
-        {
-          "id": "3_4.maio.s4.big-like-a-giant",
-          "en": "Big like a giant",
-          "gl": "Grande coma un xigante",
-          "es": "Grande como un gigante",
-          "category": "complex",
-          "tprAction": {
-            "gl": "Estirarse moito e camiñar a pasos grandes",
-            "es": "Estirarse mucho y caminar a pasos grandes"
-          },
-          "lamina": "pal_big_like_a_giant",
-          "steam_pillar": "maths",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 28.34,
-          "nivel": "prioritaria",
-          "curriculum_order": 818
         },
         {
           "id": "0_2.maio.s4.pop-pop-pop",
@@ -1547,9 +1529,9 @@
           "steam_pillar": "arts",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 28.58,
+          "importancia": 37.26,
           "nivel": "prioritaria",
-          "curriculum_order": 819
+          "curriculum_order": 818
         },
         {
           "id": "2_3.maio.s4.bucket-of-water",
@@ -1565,9 +1547,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "food_table",
-          "importancia": 37.59,
+          "importancia": 43.65,
           "nivel": "prioritaria",
-          "curriculum_order": 820
+          "curriculum_order": 819
         },
         {
           "id": "2_3.maio.s4.one-peg-two-pegs",
@@ -1583,9 +1565,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 19.95,
-          "nivel": "frecuente",
-          "curriculum_order": 821
+          "importancia": 41.43,
+          "nivel": "prioritaria",
+          "curriculum_order": 820
         },
         {
           "id": "2_3.maio.s4.socks-on-the-line",
@@ -1601,7 +1583,25 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 21.39,
+          "importancia": 42.87,
+          "nivel": "prioritaria",
+          "curriculum_order": 821
+        },
+        {
+          "id": "3_4.maio.s4.big-like-a-giant",
+          "en": "Big like a giant",
+          "gl": "Grande coma un xigante",
+          "es": "Grande como un gigante",
+          "category": "complex",
+          "tprAction": {
+            "gl": "Estirarse moito e camiñar a pasos grandes",
+            "es": "Estirarse mucho y caminar a pasos grandes"
+          },
+          "lamina": "pal_big_like_a_giant",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 35.42,
           "nivel": "frecuente",
           "curriculum_order": 822
         },
@@ -1619,7 +1619,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 23.85,
+          "importancia": 30.93,
           "nivel": "frecuente",
           "curriculum_order": 823
         },
@@ -1636,7 +1636,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 17.72,
+          "importancia": 23.81,
           "nivel": "frecuente",
           "curriculum_order": 824,
           "lamina": "pal_xesto_rhyme"
@@ -1655,7 +1655,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 14.4,
+          "importancia": 23.08,
           "nivel": "frecuente",
           "curriculum_order": 825
         },
@@ -1672,7 +1672,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 5.1,
+          "importancia": 26.58,
           "nivel": "frecuente",
           "curriculum_order": 826,
           "lamina": "pal_xesto_pass_me_a_peg"
@@ -1691,7 +1691,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 9.24,
+          "importancia": 30.72,
           "nivel": "frecuente",
           "curriculum_order": 827
         }

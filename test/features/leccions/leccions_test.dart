@@ -192,7 +192,10 @@ void main() {
         for (final l in u.leccions) {
           if (l.numero == 4) {
             expect(l.repaso, isTrue, reason: '${l.id}: semana 4 é de repaso');
-            expect(l.novas.length, lessThanOrEqualTo(1), reason: l.id);
+            // R-3569: en 2-6 a semana 4 ensina tamén todas as da súa lista.
+            if (c == 'curso_0_2') {
+              expect(l.novas.length, lessThanOrEqualTo(1), reason: l.id);
+            }
             expect(l.repasa, isNotEmpty, reason: l.id);
           } else {
             expect(l.repaso, isFalse, reason: '${l.id}: semana sen nada novo');

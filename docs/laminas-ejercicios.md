@@ -103,7 +103,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Around the square | Arredor do cadrado | Alrededor del cuadrado | Caminar alrededor de un cuadrado imaginario | `pal_around_the_square` | nova | Recorrido siguiendo los cuatro lados de un cuadrado en el suelo. |
 | Around | Arredor | Alrededor | Dar una vuelta entera | `pal_cur_around` | banco | Fluent «Cyclone»: enseña «around» o su gesto (currículo 2-6, O-20261217-7). |
 | Arrange tiles | Colocar baldosas | Colocar azulejos | Poner piezas en fila | `pal_arrange_tiles` | nova | Azulejos de colores colocados en fila ordenadamente. |
-| arrive | chegar | llegar | — | `pal_arrive` | composta | Llegando por fin a la meta o estación. |
+| Arrive | Chegar | Llegar | Parar y abrir los brazos | `pal_arrive` | composta | Llegando por fin a la meta o estación. |
 | Ask for help | Pedir axuda | Pedir ayuda | Levantar la mano | `pal_xesto_ask_for_help` | nova | Dibuja el gesto de su acción TPR, «Levantar la mano», con lo que nombra la palabra. |
 | Ask for | Pedir | Pedir | Extender la mano pidiendo | `pal_ask_for` | nova | Niño extendiendo la palma hacia delante para pedir la pelota. |
 | Ask | Preguntar | Preguntar | Mano abierta hacia arriba | `pal_cur_ask` | banco | Fluent «White question mark»: enseña «ask» o su gesto (currículo 2-6, O-20261217-7). |
@@ -322,7 +322,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Bonnet | Gorriño | Gorrito | Poner y quitar un gorrito ante el espejo | `pal_bonnet` | nova | Gorrito infantil de bebé con visera festoneada y cintas colgantes. |
 | Bony | Osudo | Huesudo | Tocar el tobillo | `pal_bony` | nova | Tobillo perfilado señalando con el dedo el hueso sobresaliente. |
 | Boo! | Bu! | ¡Bu! | Descubrir la cara de repente y sonreír | `pal_boo` | composta | Cara descubriendo el ojo de golpe para decir ¡bu! |
-| Book | Libro | Libro | Señala o coge lo que nombras: libro. | `pal_book` | composta | Manos abiertas juntándose y abriéndose como un libro. |
+| Book | Libro | Libro | Juntar las palmas y abrirlas como un libro | `pal_book` | composta | Manos abiertas juntándose y abriéndose como un libro. |
 | Boom goes the thunder | Pum, fai o trono | Bum, hace el trueno | Golpear en las piernas una vez fuerte | `pal_boom_goes_the_thunder` | composta | Nube con rayo de trueno y niño dando una palmada fuerte en las piernas. |
 | Boom-boom, boom-boom | Pum-pum, pum-pum | Pum-pum, pum-pum | Golpear suave en el pecho | `pal_boom_boom_boom_boom` | composta | Corazón latiendo pum-pum y niño tocando suavemente su pecho. |
 | Booming | Retumbante | Retumbante | Golpear fuerte el tambor una vez | `pal_booming` | composta | Tambor retumbando con grandes ondas de sonido al golpear fuerte. |
@@ -649,7 +649,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Coast | Costa | Costa | Señalar el mar a lo lejos | `pal_cur_coast` | banco | Fluent «Desert island»: enseña «coast» o su gesto (currículo 2-6, O-20261217-7). |
 | Coat hook | Colgadoiro | Perchero | Colgar la chaqueta en el perchero juntos | `pal_coat_hook` | composta | Perchero de madera con un abrigo colgado. |
 | Coat on the peg | Abrigo na percha | Abrigo en la percha | Colgar el abrigo | `pal_coat_on_the_peg` | composta | Abrigo colgado en su percha de madera. |
-| coat | abrigo | abrigo | — | `pal_coat` | banco | Abrigo cálido con solapas y botones, coincidencia directa. |
+| Coat | Abrigo | Abrigo | Meter los brazos en un abrigo imaginario | `pal_coat` | banco | Abrigo cálido con solapas y botones, coincidencia directa. |
 | Coax | Animar con agarimo | Animar con cariño | Llamar al bebé con voz dulce | `pal_xesto_coax` | nova | Dibuja el gesto de su acción TPR, «Llamar al bebé con voz dulce», con lo que nombra la palabra. |
 | Cobbles | Pedras da rúa | Adoquines | Pisar con cuidado | `pal_cobbles` | nova | Suelo empedrado con adoquines redondeados y niño pisando con cuidado. |
 | Cockle | Berberecho | Berberecho | Abrir y cerrar las manos como una concha | `pal_cockle` | nova | Concha redondeada y estriada de berberecho en la orilla marina. |
@@ -671,7 +671,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Colour | Cor | Color | Señalar tres cosas de colores diferentes | `pal_colour` | nova | Tres manchas de colores distintos señaladas para nombrar el color. |
 | Colourful plate | Prato de cores | Plato de colores | Señalar los colores del plato | `pal_colourful_plate` | nova | Plato lleno de alimentos coloridos rojo, amarillo y verde. |
 | Colourful reef | Arrecife de cores | Arrecife de colores | Mover las manos de colores | `pal_colourful_reef` | nova | Arrecife marino multicolor con corales rosados, naranjas, morados y peces. |
-| Colourful | Colorido | Colorido | — | `pal_colourful` | nova | Ramillete de globos muy colorido con muchos tonos brillantes juntos. |
+| Colourful | De cores | De colores | Señalar cosas de muchos colores en el aula | `pal_colourful` | nova | Ramillete de globos muy colorido con muchos tonos brillantes juntos. |
 | Comb | Peite | Peine | Señala o coge lo que nombras: peine. | `pal_comb` | nova | Peine azul de dientes uniformes para peinar el pelo. |
 | Come here for a hug | Ven que te aperte | Ven que te abrazo | Abrir los brazos y esperar | `pal_come_here_for_a_hug` | nova | Niño esperando con los brazos abiertos a su amigo que se acerca. |
 | Come here, puppy | Ven aquí, cachorriño | Ven aquí, cachorrito | Llamar con un gesto suave y dar palmadas en las rodillas | `pal_come_here_puppy` | nova | Perrito trotando alegremente hacia quien lo llama con la mano. |
@@ -1330,7 +1330,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Generous | Xeneroso | Generoso | Abrir los brazos para dar | `pal_xesto_generous` | nova | Dibuja el gesto de su acción TPR, «Abrir los brazos para dar», con lo que nombra la palabra. |
 | Gentle hands | Mans suaves | Manos suaves | Acariciar muy despacio | `pal_gentle_hands` | composta | Manos abiertas moviéndose despacio con máxima suavidad. |
 | Gentle waves | Ondas suaves | Olas suaves | Balancear las manos muy suave, de lado a lado | `pal_gentle_waves` | composta | Olas pequeñas y suaves balanceándose despacio. |
-| gentle | con delicadeza | con delicadeza | — | `pal_gentle` | composta | Niño acariciando suavemente a un gato con cuidado y cariño. |
+| Gentle | Agarimoso, agarimosa | Cariñoso, cariñosa | Pasar la mano con cariño por el hombro del compañero | `pal_gentle` | composta | Niño acariciando suavemente a un gato con cuidado y cariño. |
 | Gentle-hearted | De corazón doce | De corazón dulce | Hacer un corazón con las manos | `pal_xesto_gentle_hearted` | nova | Dibuja el gesto de su acción TPR, «Hacer un corazón con las manos», con lo que nombra la palabra. |
 | Gently down the stream | Amodo polo río | Despacio por el río | Remar despacio | `pal_gently_down_the_stream` | nova | Barquita con remos navegando suavemente río abajo. |
 | Geometric | Xeométrico | Geométrico | Dibujar un triángulo | `pal_geometric` | nova | Triángulo rojo, cuadrado azul y círculo amarillo en estilo geométrico limpio. |
@@ -1371,7 +1371,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Glossy black | Negro brillante | Negro brillante | Pasar la mano por el pelo | `pal_glossy_black` | nova | Canto rodado negro muy brillante con reflejo blanco luminoso. |
 | Glove puppet | Monicreque de luva | Títere de guante | Hacer hablar al títere | `pal_glove_puppet` | nova | Títere de guante de rana verde redondeado colocado en la mano. |
 | Glove | Luva | Guante | Ponerse los guantes | `pal_cur_glove` | banco | Fluent «Gloves»: enseña «glove» o su gesto (currículo 2-6, O-20261217-7). |
-| Gloves | Luvas | Guantes | — | `pal_gloves` | banco | Par de guantes cálidos. |
+| Gloves | Luvas | Guantes | Meter los dedos uno a uno en unos guantes imaginarios | `pal_gloves` | banco | Par de guantes cálidos. |
 | Glowing moon | Lúa brillante | Luna brillante | Hacer un círculo luminoso | `pal_glowing_moon` | nova | Luna llena amarilla brillando intensamente en el cielo nocturno. |
 | Glowing | Luminoso | Luminoso | Enseñar una lámpara encendida | `pal_glowing` | nova | Lámpara encendida irradiando una luz cálida y luminosa. |
 | Glue | Pegamento | Pegamento | Extender pegamento imaginario con un dedo | `pal_glue` | nova | Bote de pegamento escolar con tapón naranja y gota blanca. |
@@ -1514,7 +1514,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Hat on, hat off | Gorro posto, gorro fóra | Gorro puesto, gorro fuera | Poner y quitar el gorro | `pal_hat_on_hat_off` | composta | Gorro y bebé con flecha indicando ponerse y quitarse el gorro. |
 | Hat on, please | O chapeu, por favor | El sombrero, por favor | Poner el sombrero al bebé | `pal_hat_on_please` | nova | Sombrero amarillo bajando con cariño sobre la cabeza del bebé. |
 | Hat pompom | Pompón do gorro | Pompón del gorro | Tocar el pompón del gorro | `pal_hat_pompom` | nova | Gorro de punto destacando su gran pompón mullido arriba mientras el dedo lo toca. |
-| hat | sombreiro | sombrero | — | `pal_hat` | banco | Sombrero de ala ancha con cinta, coincidencia directa. |
+| Hat | Gorro | Gorro | Ponerse un gorro imaginario hasta las orejas | `pal_hat` | banco | Sombrero de ala ancha con cinta, coincidencia directa. |
 | Hatch | Saír do ovo | Salir del cascarón | Salir despacio de un huevo imaginario rompiendo la cáscara | `pal_hatch` | banco | Pollito amarillo saliendo del cascarón roto. |
 | Hatchling | Pitiño recén nado | Polluelo | Acurrucarse como un polluelo | `pal_hatchling` | composta | Polluelo saliendo del cascarón y niño acurrucado pequeñito. |
 | Have a nice summer! | Bo verán! | ¡Feliz verano! | Abrir los brazos hacia el grupo con alegría | `pal_have_a_nice_summer` | composta | Playa de verano con sombrilla y sol mientras el niño abre los brazos contento. |
@@ -1623,7 +1623,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Hold your hat! | Suxeita o chapeu! | ¡Sujeta el sombrero! | Posar las manos en la cabeza | `pal_hold_your_hat` | nova | Niño sujetando con las dos manos el ala de su sombrero contra el viento. |
 | Hold | Suxeitar | Sostener | Sostener una pelota imaginaria con las dos manos sin dejarla caer | `pal_hold` | composta | Dos manos abiertas sujetando firme una pelota roja sin dejarla caer. |
 | Hole | Burato | Agujero | Hacer un círculo con los dedos | `pal_cur_hole` | banco | Fluent «Hole»: enseña «hole» o su gesto (currículo 2-6, O-20261217-7). |
-| Holiday | Vacacións | Vacaciones | — | `pal_holiday` | composta | Niño saltando con los brazos arriba junto a sombrilla de playa y maleta: vacaciones. |
+| Holiday | Vacacións | Vacaciones | Saltar de alegría con los brazos arriba | `pal_holiday` | composta | Niño saltando con los brazos arriba junto a sombrilla de playa y maleta: vacaciones. |
 | Hollow trunk | Tronco oco | Tronco hueco | Hacer un hueco con las manos | `pal_hollow_trunk` | nova | Tronco grueso de árbol con un hueco oscuro ovalado en el centro. |
 | Hollow | Oco | Hueco | Mirar dentro del tubo | `pal_hollow` | nova | Tubo o cilindro hueco por dentro dejando ver el espacio vacío. |
 | Holly | Acivro | Acebo | Señalar las bolas rojas | `pal_holly` | nova | Rama de acebo con hojas verdes dentadas y tres bolitas rojas. |
@@ -1695,7 +1695,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Hum | Trautear | Tararear | Tararear con los labios cerrados: mmm | `pal_hum` | nova | Niño con labios cerrados tarareando notas musicales. |
 | Humid | Húmido | Húmedo | Abanicarse | `pal_xesto_humid` | nova | Dibuja el gesto de su acción TPR, «Abanicarse», con lo que nombra la palabra. |
 | Hundred | Cen | Cien | Abrir las manos diez veces | `pal_cur_hundred` | banco | Fluent «Hundred points»: enseña «hundred» o su gesto (currículo 2-6, O-20261217-7). |
-| hungry | con fame | con hambre | — | `pal_hungry` | composta | Niño con mano en la barriga pensando en comida. |
+| Hungry | Con fame | Con hambre | Frotarse la barriga en círculos | `pal_hungry` | composta | Niño con mano en la barriga pensando en comida. |
 | Hurry | Apurarse | Darse prisa | Caminar rápido en el sitio con la cabeza tapada | `pal_hurry` | nova | Niño tapándose la cabeza y caminando rápido bajo la lluvia. |
 | Hurry, the train is leaving! | Présa, que o tren marcha! | ¡Deprisa, que el tren se va! | — | `pal_hurry_train_leaving` | reutilizada | Versión curta de «We have to hurry because the train is leaving in front of us.» para a idade (O-20261126-5): a mesma acción. |
 | hurt | doer, facer dano | doler, hacer daño | — | `pal_hurt` | banco | Cara con venda en la cabeza mostrando daño o dolor. |
@@ -1834,7 +1834,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Jug | Xerra | Jarra | Llenar la jarra y vaciarla | `pal_jug` | nova | Jarra azul transparente con asa y pico para verter agua. |
 | Juice box | Zume en brik | Zumo en brik | Sujetar el brik con cuidado | `pal_juice_box` | banco | Brik de zumo de fruta con pajita. |
 | Juice in a cup | Zume no vaso | Zumo en el vaso | Verter zumo en el vaso | `pal_juice_in_a_cup` | composta | Zumo naranja servido en un vaso listo para beber. |
-| juice | zume | zumo | — | `pal_juice` | composta | Vaso lleno de zumo naranja con pajita y naranja. |
+| Juice | Zume | Zumo | Beber con pajita | `pal_juice` | composta | Vaso lleno de zumo naranja con pajita y naranja. |
 | Juicy | Zumarento, zumarenta | Jugoso, jugosa | Exprimir un racimo de uvas imaginario entre las manos | `pal_juicy` | nova | Naranja partida goteando abundante zumo fresco. |
 | Jump and land | Salta e cae | Salta y cae | Saltar y caer suave | `pal_jump_and_land` | nova | Trayectoria de salto alto seguido de aterrizaje suave flexionando rodillas. |
 | Jump for joy | Saltar de ledicia | Saltar de alegría | Saltar con los brazos arriba | `pal_jump_for_joy` | composta | Niño saltando muy alto con los brazos abiertos de pura alegría. |
@@ -2023,7 +2023,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Listen with a hand to the ear | Escoitar coa man na orella | Escuchar con la mano en la oreja | Llevar la mano a la oreja | `pal_listen_with_a_hand_to_the_ear` | nova | Niño escuchando atento con la mano llevada a la oreja. |
 | Listen with the cup phone! | Escoita co teléfono! | ¡Escucha con el teléfono! | — | `pal_cup` | reutilizada | Frase do STEAM do mes representada pola lámina de «cup» (pal_cup). |
 | Listen with your eyes closed | Pecha os ollos e escoita | Cierra los ojos y escucha | Cerrar los ojos | `pal_xesto_listen_with_your_eyes_closed` | nova | Dibuja el gesto de su acción TPR, «Cerrar los ojos», con lo que nombra la palabra. |
-| Listen | Escoitar | Escuchar | — | `pal_listen` | nova | Niño escuchando en silencio con la mano junto a la oreja. |
+| Listen | Escoitar | Escuchar | Llevarse la mano a la oreja y quedarse en silencio | `pal_listen` | nova | Niño escuchando en silencio con la mano junto a la oreja. |
 | Listen, what's that? | Escoita, que é iso? | Escucha, ¿qué es eso? | Parar y llevar la mano a la oreja | `pal_xesto_listen_what_s_that` | nova | Dibuja el gesto de su acción TPR, «Parar y llevar la mano a la oreja», con lo que nombra la palabra. |
 | Listening tube | Tubo para escoitar | Tubo para escuchar | Escuchar el pecho de un amigo con un tubo de cartón | `pal_listening_tube` | nova | Dos niños usando un tubo de cartón para escuchar el latido del pecho. |
 | Litter | Lixo | Basura | Coger basura del suelo | `pal_litter` | composta | Residuos en el suelo del parque con niño agachándose a recoger la basura. |
@@ -2137,7 +2137,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Many soap bubbles! | Moitas burbullas! | ¡Muchas burbujas! | — | `pal_soap` | reutilizada | Frase do STEAM do mes representada pola lámina de «soap» (pal_soap). |
 | Many | Moitos | Muchos | Abrir las dos manos | `pal_cur_many` | banco | Fluent «Hundred points»: enseña «many» o su gesto (currículo 2-6, O-20261217-7). |
 | Many-legged | De moitas patas | De muchas patas | Mover todos los dedos | `pal_many_legged` | nova | Oruga verde con hileras de muchas patitas caminando por debajo. |
-| map | mapa | mapa | — | `pal_map` | banco | Mapa desplegado del mundo, coincidencia directa con mapa. |
+| Map | Mapa | Mapa | Abrir un mapa imaginario | `pal_map` | banco | Mapa desplegado del mundo, coincidencia directa con mapa. |
 | Maraca | Maraca | Maraca | Agitar dos maracas imaginarias al pulso | `pal_maraca` | banco | Par de maracas coloridas para agitar al ritmo. |
 | Marble | Bóla de vidro | Canica | Dejar caer una canica | `pal_marble` | nova | Canica de cristal azul brillante con vetas interiores claras. |
 | March like a knight | Marchar coma un cabaleiro | Marchar como un caballero | Marchar recto | `pal_march_like_a_knight` | composta | Yelmo de caballero y niño marchando muy recto y firme. |
@@ -2208,7 +2208,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Mittens | Manoplas | Manoplas | Poner las manoplas al bebé | `pal_mittens` | banco | Manoplas cálidas de invierno. |
 | Mix colours | Mesturar cores | Mezclar colores | Remover con el dedo | `pal_mix_colours` | nova | Pintura azul y amarilla mezclándose en el centro en verde brillante. |
 | Mix red and yellow paint now! | Mestura pintura vermella e amarela! | ¡Mezcla pintura roja y amarilla! | — | `pal_mix` | reutilizada | Frase do STEAM do mes representada pola lámina de «mix» (pal_mix). |
-| Mix | Mesturar | Mezclar | — | `pal_mix` | nova | Cuenco con masa y cuchara removiendo en círculo para mezclar. |
+| Mix | Mesturar | Mezclar | Mezclar pinturas imaginarias moviendo la mano en círculos | `pal_mix` | nova | Cuenco con masa y cuchara removiendo en círculo para mezclar. |
 | Mmm, chestnuts! | Mmm, castañas! | ¡Mmm, castañas! | Tocar la barriga contentos | `pal_mmm_chestnuts` | nova | Plato lleno de castañas asadas junto a niño feliz tocándose la barriga. |
 | Mmm, orange! | Mmm, laranxa! | ¡Mmm, naranja! | Oler la naranja y sonreír | `pal_mmm_orange` | composta | Naranja fresca con aroma cítrico hacia niño contento. |
 | Mobile | Móbil de berce | Móvil de cuna | Hacer girar el móvil de la cuna | `pal_mobile` | nova | Móvil infantil de cuna con colgantes de colores girando arriba. |
@@ -2248,7 +2248,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Mud | Lama | Barro | Pisar despacio como si los pies se pegaran al barro | `pal_mud` | nova | Charco de barro marrón con niño pisando despacio con dificultad. |
 | Muddy bank | Beira lamacenta | Orilla embarrada | Pisar con cuidado | `pal_muddy_bank` | nova | Orilla de barro junto al agua con niño caminando despacio por el borde. |
 | Muddy pig | Porco lamacento | Cerdo embarrado | Palmear las manos como en el barro | `pal_muddy_pig` | nova | Cerdito rosa con manchas marrones chapoteando en un charco de barro. |
-| muddy | enlamado | embarrado | — | `pal_muddy` | banco | Charco grande de barro salpicando: embarrado. |
+| Muddy | Enlamado, enlamada | Embarrado, embarrada | Mirarse las botas imaginarias con cara de sorpresa | `pal_muddy` | banco | Charco grande de barro salpicando: embarrado. |
 | Mug | Cunca | Taza | Coger la taza con las dos manos | `pal_mug` | nova | Taza roja grande con asa echando un suave vapor caliente. |
 | Multicoloured | Multicolor | Multicolor | Señalar muchos colores | `pal_multicoloured` | nova | Molinillo multicolor de seis aspas brillantes señalado. |
 | Mum | Mamá | Mamá | Abrazar | `pal_cur_mum` | banco | Fluent «Woman»: enseña «mum» o su gesto (currículo 2-6, O-20261217-7). |
@@ -2461,7 +2461,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Paddling pool | Piscina pequena | Piscina hinchable | Meter los pies en la piscina | `pal_paddling_pool` | nova | Piscina infantil azul llena de agua con patito. |
 | Page | Páxina | Página | Pasar una página imaginaria con un dedo | `pal_page` | nova | Página de papel con líneas escritas de un cuento. |
 | Paint stripes | Pintar raias | Pintar rayas | Pintar rayas en la cara con el dedo | `pal_paint_stripes` | composta | Cara sonriente con rayas de colores pintadas en las mejillas y pincel. |
-| paint | pintura | pintura | — | `pal_pal_paint` | banco | Paleta de artista con varios colores. |
+| Paint | Pintar | Pintar | Pintar una pared imaginaria con pinceladas grandes | `pal_pal_paint` | banco | Paleta de artista con varios colores. |
 | Pair of socks | Par de calcetíns | Par de calcetines | Juntar dos calcetines | `pal_pair_of_socks` | nova | Par de calcetines rojos idénticos con franja amarilla colocados juntos. |
 | Pair | Parella | Pareja | Juntar dos dedos | `pal_pair` | nova | Pareja de dos zapatos rojos iguales colocados uno junto al otro. |
 | Pajamas | Pixama | Pijama | Ponerse el pijama | `pal_pajamas` | nova | Pijama azul celeste de dos piezas con estrellitas amarillas. |
@@ -3127,7 +3127,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Share out | Repartir | Repartir | Repartir castañas entre todos | `pal_xesto_share_out` | nova | Dibuja el gesto de su acción TPR, «Repartir castañas entre todos», con lo que nombra la palabra. |
 | Share the fruit | Repartir a froita | Repartir la fruta | Dar una fruta a cada uno | `pal_xesto_share_the_fruit` | nova | Dibuja el gesto de su acción TPR, «Dar una fruta a cada uno», con lo que nombra la palabra. |
 | Share toys | Compartir xoguetes | Compartir juguetes | Dar un juguete | `pal_xesto_share_toys` | nova | Dibuja el gesto de su acción TPR, «Dar un juguete», con lo que nombra la palabra. |
-| Share | Compartir | Compartir | — | `pal_share` | nova | Dos niños compartiendo por la mitad la fruta sobre la mesa. |
+| Share | Compartir | Compartir | Partir un objeto imaginario y dar la mitad | `pal_share` | nova | Dos niños compartiendo por la mitad la fruta sobre la mesa. |
 | Shared blanket | Manta compartida | Manta compartida | Taparse dos con la misma manta | `pal_shared_blanket` | nova | Dos niños tapados juntos bajo la misma manta morada. |
 | Sharing | Que comparte | Que comparte | Partir la plastilina en dos | `pal_xesto_sharing` | nova | Dibuja el gesto de su acción TPR, «Partir la plastilina en dos», con lo que nombra la palabra. |
 | Shark | Quenlla | Tiburón | Aleta con la mano en la cabeza | `pal_cur_shark` | banco | Fluent «Shark»: enseña «shark» o su gesto (currículo 2-6, O-20261217-7). |
@@ -3250,7 +3250,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Slippers | Zapatillas | Zapatillas | Poner las zapatillas al bebé | `pal_slippers` | nova | Par de zapatillas suaves de casa. |
 | Slippery fish | Peixe esvaradío | Pez resbaladizo | Resbalar las manos una sobre otra | `pal_slippery_fish` | nova | Pez naranja resbalándose entre las manos con gotitas de agua. |
 | Slippery soap | Xabón esvaradío | Jabón resbaladizo | Dejar resbalar el jabón | `pal_slippery_soap` | nova | Pastilla de jabón rosa resbalando rodeada de pompas. |
-| Slippery | Esvaradío | Resbaladizo | — | `pal_slippery` | nova | Niño resbalando sobre un charco brillante manteniendo el equilibrio. |
+| Slippery | Esvaradío, esvaradía | Resbaladizo, resbaladiza | Mover los pies como si resbalaran, sin caerse | `pal_slippery` | nova | Niño resbalando sobre un charco brillante manteniendo el equilibrio. |
 | Slither | Arrastrarse | Reptar | Arrastrarse por el suelo como una serpiente | `pal_slither` | composta | Serpiente reptando pegada al suelo. |
 | Slope | Costa | Cuesta | Inclinar la mano como una cuesta | `pal_slope` | nova | Cuesta inclinada con pendiente descendente señalada con flecha. |
 | Slot in | Meter no oco | Meter en el hueco | Meter la pieza en el hueco | `pal_slot_in` | nova | Pieza verde encajando exactamente en el hueco de la base de madera. |
@@ -3281,7 +3281,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Smooth pebble | Pedra lisa | Piedra lisa | Acariciar una piedra lisa | `pal_smooth_pebble` | composta | Piedra lisa redondeada acariciada suavemente con los dedos. |
 | Smooth sand | Area lisa | Arena lisa | Alisar la arena con la mano | `pal_smooth_sand` | nova | Mano alisando la arena de la playa dejándola suave y plana. |
 | Smooth skin | Pel suave | Piel suave | Acariciar la mejilla con el dorso de la mano | `pal_smooth_skin` | nova | Niño acariciándose suavemente la mejilla con el dorso de la mano. |
-| smooth | liso | liso | — | `pal_smooth` | nova | Superficie pulida, suave y perfectamente lisa. |
+| Smooth | Liso, lisa | Liso, lisa | Pasar la mano muy suave por una manzana imaginaria | `pal_smooth` | nova | Superficie pulida, suave y perfectamente lisa. |
 | Smoothie | Batido | Batido | Soplar por la pajita | `pal_smoothie` | composta | Vaso de batido fresco con fresa y pajita haciendo burbujas al soplar. |
 | Snack | Merenda | Merienda | Llevarse a la boca un trozo de fruta imaginaria | `pal_snack` | composta | Merienda sana con manzana y galleta servidas en el plato. |
 | Snail shell | Cuncha de caracol | Concha de caracol | Enrollar el dedo | `pal_snail_shell` | nova | Concha enrollada en espiral de caracol sobre la hierba. |
@@ -3503,7 +3503,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Sticker chart | Táboa de adhesivos | Tabla de pegatinas | Pegar una pegatina en la tabla | `pal_sticker_chart` | nova | Tabla cuadriculada de recompensas con pegatinas de estrellas. |
 | Sticker | Adhesivo | Pegatina | Pegar una pegatina imaginaria en el dorso de la mano | `pal_sticker` | nova | Pegatina dorada de estrella despegándose de la esquina. |
 | Sticky fingers | Dedos pegañentos | Dedos pegajosos | Abrir y cerrar los dedos pegajosos | `pal_sticky_fingers` | nova | Mano abierta con hilos pegajosos dorados entre los dedos abiertos. |
-| sticky | pegañento | pegajoso | — | `pal_sticky` | nova | Sustancia espesa pegajosa con hilos colgando. |
+| Sticky | Pegañento, pegañenta | Pegajoso, pegajosa | Separar las manos como si estuvieran pegadas | `pal_sticky` | nova | Sustancia espesa pegajosa con hilos colgando. |
 | Stiff | Teso, tesa | Tieso, tiesa | Moverse tieso como un robot | `pal_stiff` | nova | Robot tieso y rígido con brazos y piernas completamente rectos. |
 | Still | Quieto | Quieto | Quedarse quieto como una piedra | `pal_still` | nova | Niño completamente quieto de pie junto a una piedra firme. |
 | Stir | Remexer | Remover | Remover el caldo con una cuchara grande imaginaria | `pal_stir` | composta | Cuchara dando vueltas en círculo dentro de un cuenco. |
@@ -3530,7 +3530,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Stopwatch | Cronómetro | Cronómetro | Pulsar el botón del cronómetro | `pal_stopwatch` | banco | Cronómetro con botón superior y aguja roja, coincidencia directa. |
 | Store | Almacenar | Almacenar | Guardar la caja | `pal_store` | nova | Estantería de almacenaje guardando cajas ordenadas por pisos. |
 | Storm | Treboada | Tormenta | Mover todo el cuerpo fuerte | `pal_storm` | nova | Nube oscura de tormenta con rayo amarillo y lluvia intensa. |
-| stormy | de treboada | de tormenta | — | `pal_stormy` | banco | Nube oscura de tormenta con rayo y lluvia. |
+| Stormy | Tormentoso | Tormentoso | Mover las manos con fuerza | `pal_stormy` | banco | Nube oscura de tormenta con rayo y lluvia. |
 | Story | Conto | Cuento | Abrir un libro imaginario y mirar al grupo | `pal_story` | composta | Libro de cuentos abierto mostrando imágenes y páginas. |
 | Storyboard | Guión gráfico | Guion gráfico | Dibujar tres cuadros en el aire | `pal_storyboard` | nova | Hoja de guion gráfico dividida en tres viñetas visuales consecutivas sin texto. |
 | Straight on, then right | Recto e logo á dereita | Recto y luego a la derecha | Caminar recto y girar | `pal_straight_on_then_right` | nova | Niño caminando primero recto y luego doblando hacia la derecha. |
@@ -3742,7 +3742,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Thank you for everything | Grazas por todo | Gracias por todo | Poner la mano en el pecho | `pal_thank_you_everything` | composta | Niño llevando la mano al pecho junto a un gran corazón rojo: gracias por todo. |
 | Thank you for helping me | Grazas por axudarme | Gracias por ayudarme | Juntar las manos | `pal_xesto_thank_you_for_helping_me` | nova | Dibuja el gesto de su acción TPR, «Juntar las manos», con lo que nombra la palabra. |
 | Thank you so much! | Moitísimas grazas! | ¡Muchísimas gracias! | Juntar las manos y sonreír | `pal_thank_you_so_much` | banco | Dos manos juntas en señal de gratitud: coincide con el gesto. |
-| Thank you | Grazas | Gracias | — | `pal_thank_you` | composta | Manos agradecidas acompañadas de corazón afectuoso. |
+| Thank you | Grazas | Gracias | Poner la mano en el pecho e inclinar la cabeza | `pal_thank_you` | composta | Manos agradecidas acompañadas de corazón afectuoso. |
 | Thank you, firefighter! | Grazas, bombeiro! | ¡Gracias, bombero! | Saludar al bombero | `pal_thank_you_firefighter` | composta | Camión de bomberos rojo y niño saludando agradecido con la mano. |
 | Thank you, Lúa! | Grazas, Lúa! | ¡Gracias, Lúa! | Saludar a Lúa | `pal_thank_you_l_a` | composta | Lobito Lúa y niño agitando la mano alegremente dándole las gracias. |
 | Thank-you note | Nota de agradecemento | Nota de agradecimiento | Entregar un papel | `pal_xesto_thank_you_note` | nova | Dibuja el gesto de su acción TPR, «Entregar un papel», con lo que nombra la palabra. |
@@ -4378,7 +4378,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Window pane | Cristal | Cristal | Seguir una gota en el cristal | `vocab_51` | reutilizada | Ventana con cristal y sol del set propio. |
 | Window seat | Asento da xanela | Asiento de la ventanilla | Sentarse y mirar por la ventanilla | `pal_window_seat` | composta | Ventana luminosa con banco acolchado abajo y niño sentado en él. |
 | Window | Fiestra | Ventana | Dibujar un cuadrado en el aire y mirar a través | `pal_window` | banco | Ventana abierta mirando al cielo azul. |
-| windy | con vento | con viento | — | `pal_windy` | banco | Escena de viento fuerte soplando espirales de aire y hojas. |
+| Windy | Con vento | Con viento | Balancear el cuerpo como si lo empujara el viento | `pal_windy` | banco | Escena de viento fuerte soplando espirales de aire y hojas. |
 | Wing | Á | Ala | Abrir un brazo como un ala | `pal_wing` | banco | Ala blanca emplumada. |
 | Wings up, wings down | Ás arriba, ás abaixo | Alas arriba, alas abajo | Subir y bajar los brazos | `pal_wings_up_wings_down` | nova | Pájaro batiendo las alas con flechas vertical hacia arriba y hacia abajo. |
 | Wings | Ás | Alas | Abrir los brazos amplios como alas grandes | `pal_wings` | composta | Par de alas blancas grandes desplegadas a ambos lados. |
@@ -4476,7 +4476,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Your big shadow! | A túa sombra grande! | ¡Tu sombra grande! | — | `pal_big` | reutilizada | Frase do STEAM do mes representada pola lámina de «big» (pal_big). |
 | Your hand in mine | A túa man na miña | Tu mano en la mía | Coger la mano del bebé | `pal_xesto_your_hand_in_mine` | nova | Dibuja el gesto de su acción TPR, «Coger la mano del bebé», con lo que nombra la palabra. |
 | Your tower stands strong! | A túa torre aguanta! | ¡Tu torre aguanta! | — | `pal_tower` | reutilizada | Frase do STEAM do mes representada pola lámina de «tower» (pal_tower). |
-| Your turn | A túa quenda | Tu turno | — | `pal_your_turn` | composta | Flecha señalando al compañero indicando que es su turno. |
+| Your turn! | A túa vez! | ¡Te toca! | Señalar con amabilidad a quien le toca | `pal_your_turn` | composta | Flecha señalando al compañero indicando que es su turno. |
 | Yuck or yum? | Puaj ou ñam? | ¿Puaj o ñam? | Poner dos caras | `pal_xesto_yuck_or_yum` | nova | Dibuja el gesto de su acción TPR, «Poner dos caras», con lo que nombra la palabra. |
 | Yum yum! | Ñam ñam! | ¡Ñam ñam! | Hacer «ñam ñam» abriendo la boca | `pal_xesto_yum_yum` | nova | Dibuja el gesto de su acción TPR, «Hacer «ñam ñam» abriendo la boca», con lo que nombra la palabra. |
 | Yummy chestnut! | Que rica a castaña! | ¡Qué rica la castaña! | Tocar la barriga y sonreír | `pal_yummy_chestnut` | nova | Niño saboreando una rica castaña recién asada y humeante. |

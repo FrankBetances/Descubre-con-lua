@@ -86,9 +86,9 @@ def listas():
             j = json.loads(Path(f).read_text(encoding="utf-8"))
             for s in j["semanas"]:
                 por[c] |= {clave(p["en"]) for p in s["palabras"]}
-                # O-20261220-3: las devueltas entran por la sesión TPR con su
-                # gesto y su lámina; el cuento solo tiene que llevar las demás.
-                semana[(c, j["orden"], s["semana"])] = [p for p in s["palabras"] if p["id"] not in DEVUELTAS]
+                # R-3569 (21/12/2026): el cuento de la semana lleva TODAS sus
+                # palabras, también las devueltas por O-20261220-3.
+                semana[(c, j["orden"], s["semana"])] = list(s["palabras"])
     sys.path.insert(0, str(RAIZ / "tools/curriculo"))
     import archivo_0_2  # noqa: E402
     cero = {clave(p["en"]) for p in archivo_0_2.entradas()}
@@ -129,7 +129,7 @@ def quitar(texto: str, w: str, signif: str, lang: str) -> str:
     return texto
 
 
-def meter(p: dict, w: str, g: str, e: str, n: int) -> None:
+def meter(p: dict, w: str, g: str, e: str, n: int, xesto: tuple | None = None) -> None:
     def dentro(texto, s):
         m = re.search(rf"(?<![\wáéíóúñ]){re.escape(s)}(?![\wáéíóúñ])", texto, re.I) if s else None
         return m
@@ -138,6 +138,10 @@ def meter(p: dict, w: str, g: str, e: str, n: int) -> None:
     if mg and me:
         p["texto"]["gl"] = p["texto"]["gl"][:mg.end()] + f" (“{w}”)" + p["texto"]["gl"][mg.end():]
         p["texto"]["es"] = p["texto"]["es"][:me.end()] + f" (“{w}”)" + p["texto"]["es"][me.end():]
+    elif xesto:
+        xg, xe = xesto
+        p["texto"]["gl"] = (p["texto"]["gl"].rstrip() + f" Facemos o xesto, {xg[0].lower() + xg[1:]}: «{gc}», “{w}”.").strip()
+        p["texto"]["es"] = (p["texto"]["es"].rstrip() + f" Hacemos el gesto, {xe[0].lower() + xe[1:]}: «{ec}», “{w}”.").strip()
     else:
         tg, te = PLANTILLAS[n % len(PLANTILLAS)]
         p["texto"]["gl"] = p["texto"]["gl"].rstrip() + " " + tg.format(g=gc, w=w)
@@ -180,13 +184,25 @@ def arreglar(contos, perm, semana):
         for x in faltan:
             libres = [p for p in paginas if len(p.get("palabras") or []) < MAX]
             if not libres:
-                break
+                # R-3569: si las páginas están llenas (el visor pinta cuatro
+                # palabras por página), el cuento crece con una página «E
+                # ademais» con la lámina de la palabra y su gesto.
+                nova = {"numero": len(c["paginas"]) + 1,
+                        "tituloPagina": {"gl": "E ademais", "es": "Y además"},
+                        "lamina": x.get("lamina") or c["paginas"][-1].get("lamina", ""),
+                        "extra": True, "texto": {"gl": "", "es": ""},
+                        "palabras": [], "vocabularioClave": [], "vocabularioClaveEs": []}
+                c["paginas"].append(nova)
+                paginas.append(nova)
+                libres = [nova]
             vacias = [p for p in libres if not p.get("palabras")]
             con_sig = [p for p in libres if x["gl"].lower() in p["texto"]["gl"].lower()
                        and x["es"].lower() in p["texto"]["es"].lower()]
             dest = (vacias or con_sig or sorted(libres, key=lambda p: len(p.get("palabras") or []))
                     )[0]
-            meter(dest, x["en"], x["gl"], x["es"], n + c["mesNumero"])
+            tpr = x.get("tprAction") if isinstance(x.get("tprAction"), dict) else {}
+            meter(dest, x["en"], x["gl"], x["es"], n + c["mesNumero"],
+                  (tpr["gl"], tpr["es"]) if dest.get("extra") and tpr.get("gl") and tpr.get("es") else None)
             n += 1
             cambios += 1
         # Una página sin ninguna palabra repasa una de la semana.

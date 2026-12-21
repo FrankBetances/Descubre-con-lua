@@ -26,7 +26,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 63.35,
+          "importancia": 64.3,
           "nivel": "prioritaria",
           "curriculum_order": 92
         },
@@ -44,7 +44,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
           "nivel": "prioritaria",
-          "importancia": 49.05,
+          "importancia": 50.45,
           "curriculum_order": 93,
           "lamina": "pal_hear"
         },
@@ -61,7 +61,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 31.07,
+          "importancia": 37.64,
           "nivel": "prioritaria",
           "curriculum_order": 94,
           "lamina": "pal_cur_notice"
@@ -80,7 +80,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "body_care",
           "nivel": "prioritaria",
-          "importancia": 51.6,
+          "importancia": 54.98,
           "curriculum_order": 95,
           "lamina": "pal_sound"
         },
@@ -98,7 +98,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 22.24,
+          "importancia": 24.6,
           "nivel": "prioritaria",
           "curriculum_order": 96
         },
@@ -116,7 +116,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 36.64,
+          "importancia": 41.3,
           "nivel": "prioritaria",
           "curriculum_order": 97
         },
@@ -134,7 +134,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 29.81,
+          "importancia": 34.47,
           "nivel": "prioritaria",
           "curriculum_order": 98
         },
@@ -151,7 +151,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 38.27,
+          "importancia": 45.53,
           "nivel": "prioritaria",
           "curriculum_order": 99,
           "lamina": "pal_xesto_sense"
@@ -170,7 +170,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 29.39,
+          "importancia": 35.72,
           "nivel": "prioritaria",
           "curriculum_order": 100
         },
@@ -188,7 +188,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "family_home",
-          "importancia": 45.72,
+          "importancia": 47.36,
           "nivel": "prioritaria",
           "curriculum_order": 101
         },
@@ -206,7 +206,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 55.66,
+          "importancia": 62.74,
           "nivel": "prioritaria",
           "curriculum_order": 102
         },
@@ -224,7 +224,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 27.88,
+          "importancia": 34.96,
           "nivel": "prioritaria",
           "curriculum_order": 103
         },
@@ -242,7 +242,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 31.85,
+          "importancia": 38.93,
           "nivel": "prioritaria",
           "curriculum_order": 104
         },
@@ -259,10 +259,28 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 42.96,
+          "importancia": 50.04,
           "nivel": "prioritaria",
           "curriculum_order": 105,
           "lamina": "pal_xesto_tune_in"
+        },
+        {
+          "id": "5_6.outubro.s1.smell-sense",
+          "en": "Sense of smell",
+          "gl": "Olfacto",
+          "es": "Olfato",
+          "tprAction": {
+            "gl": "Sinalar o nariz",
+            "es": "Señalar la nariz"
+          },
+          "category": "noun",
+          "lamina": "pal_sense_of_smell",
+          "steam_pillar": "science",
+          "curriculum_block": "core_noun",
+          "semantic_field": "nature_matter",
+          "importancia": 33.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 106
         },
         {
           "id": "5_6.outubro.s1.aromatic",
@@ -277,9 +295,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
-          "curriculum_order": 106,
+          "curriculum_order": 107,
           "lamina": "pal_xesto_aromatic"
         },
         {
@@ -296,9 +314,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
-          "curriculum_order": 107
+          "curriculum_order": 108
         },
         {
           "id": "5_6.outubro.s1.identify",
@@ -313,9 +331,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 25.19,
+          "importancia": 31.52,
           "nivel": "frecuente",
-          "curriculum_order": 108,
+          "curriculum_order": 109,
           "lamina": "pal_xesto_identify"
         },
         {
@@ -331,9 +349,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 24.3,
+          "importancia": 31.38,
           "nivel": "frecuente",
-          "curriculum_order": 109,
+          "curriculum_order": 110,
           "lamina": "pal_xesto_listen_with_your_eyes_closed"
         },
         {
@@ -350,9 +368,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 19.88,
+          "importancia": 21.48,
           "nivel": "frecuente",
-          "curriculum_order": 110
+          "curriculum_order": 111
         },
         {
           "id": "5_6.outubro.s1.sharp-eyed",
@@ -367,28 +385,10 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 25.97,
+          "importancia": 33.05,
           "nivel": "frecuente",
-          "curriculum_order": 111,
+          "curriculum_order": 112,
           "lamina": "pal_xesto_sharp_eyed"
-        },
-        {
-          "id": "5_6.outubro.s1.smell-sense",
-          "en": "Sense of smell",
-          "gl": "Olfacto",
-          "es": "Olfato",
-          "tprAction": {
-            "gl": "Sinalar o nariz",
-            "es": "Señalar la nariz"
-          },
-          "category": "noun",
-          "lamina": "pal_sense_of_smell",
-          "steam_pillar": "science",
-          "curriculum_block": "core_noun",
-          "semantic_field": "nature_matter",
-          "importancia": 26.67,
-          "nivel": "frecuente",
-          "curriculum_order": 112
         },
         {
           "id": "5_6.outubro.s1.we-smell-with-our-nose-and-taste-with-our-tongue",
@@ -404,7 +404,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 20.79,
+          "importancia": 27.87,
           "nivel": "frecuente",
           "curriculum_order": 113
         },
@@ -421,7 +421,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 22.43,
+          "importancia": 29.51,
           "nivel": "frecuente",
           "curriculum_order": 114,
           "lamina": "pal_xesto_what_s_in_the_bag"
@@ -439,7 +439,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 14.99,
+          "importancia": 22.07,
           "nivel": "frecuente",
           "curriculum_order": 115,
           "lamina": "pal_xesto_which_sense_do_we_use"
@@ -485,7 +485,7 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 56.09,
+          "importancia": 54.49,
           "curriculum_order": 117,
           "lamina": "pal_cur_beat_fast"
         },
@@ -503,7 +503,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 28.97,
+          "importancia": 35.3,
           "curriculum_order": 118,
           "lamina": "pal_cur_blood"
         },
@@ -520,7 +520,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 33.46,
+          "importancia": 38.98,
           "nivel": "prioritaria",
           "curriculum_order": 119,
           "lamina": "pal_cur_alive"
@@ -539,7 +539,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 41.88,
+          "importancia": 48.75,
           "curriculum_order": 120,
           "lamina": "pal_cur_life"
         },
@@ -556,7 +556,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 29.27,
+          "importancia": 36.35,
           "nivel": "prioritaria",
           "curriculum_order": 121,
           "lamina": "pal_xesto_slow_down_your_breathing"
@@ -575,7 +575,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 31.04,
+          "importancia": 33.7,
           "nivel": "prioritaria",
           "curriculum_order": 122
         },
@@ -593,7 +593,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 31.78,
+          "importancia": 37.3,
           "nivel": "prioritaria",
           "curriculum_order": 123
         },
@@ -611,7 +611,7 @@
           "steam_pillar": "science",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 32.62,
+          "importancia": 39.7,
           "nivel": "prioritaria",
           "curriculum_order": 124
         },
@@ -629,7 +629,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "core_noun",
           "semantic_field": "building_objects",
-          "importancia": 32.25,
+          "importancia": 39.33,
           "nivel": "prioritaria",
           "curriculum_order": 125
         },
@@ -647,7 +647,7 @@
           "steam_pillar": "science",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "body_care",
-          "importancia": 42.22,
+          "importancia": 49.3,
           "nivel": "prioritaria",
           "curriculum_order": 126
         },
@@ -665,7 +665,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 41.13,
+          "importancia": 48.21,
           "nivel": "prioritaria",
           "curriculum_order": 127
         },
@@ -683,7 +683,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 34.56,
+          "importancia": 42.06,
           "nivel": "prioritaria",
           "curriculum_order": 128
         },
@@ -701,8 +701,8 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 26.88,
-          "nivel": "frecuente",
+          "importancia": 33.96,
+          "nivel": "prioritaria",
           "curriculum_order": 129
         },
         {
@@ -719,7 +719,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 20.79,
+          "importancia": 27.87,
           "nivel": "frecuente",
           "curriculum_order": 130
         },
@@ -737,7 +737,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 131
         },
@@ -755,7 +755,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 132
         },
@@ -773,7 +773,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 20.64,
+          "importancia": 27.72,
           "nivel": "frecuente",
           "curriculum_order": 133
         },
@@ -791,7 +791,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 134
         },
@@ -809,7 +809,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 135
         },
@@ -827,7 +827,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 21.69,
+          "importancia": 28.02,
           "nivel": "frecuente",
           "curriculum_order": 136
         },
@@ -845,7 +845,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 10.07,
+          "importancia": 15.54,
           "nivel": "frecuente",
           "curriculum_order": 137
         },
@@ -863,7 +863,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "music_art",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 138
         },
@@ -881,7 +881,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 139
         },
@@ -898,7 +898,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 23.72,
+          "importancia": 23.14,
           "nivel": "frecuente",
           "curriculum_order": 140,
           "lamina": "pal_i_am_not_finished_yet"
@@ -926,7 +926,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 31.76,
+          "importancia": 38.2,
           "curriculum_order": 141,
           "lamina": "pal_cur_exercise"
         },
@@ -944,7 +944,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 29.88,
+          "importancia": 36.75,
           "curriculum_order": 142,
           "lamina": "pal_cur_sport"
         },
@@ -962,7 +962,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "curriculum_order": 143,
           "lamina": "pal_cur_gym"
         },
@@ -980,7 +980,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 49.17,
+          "importancia": 49.92,
           "nivel": "prioritaria",
           "curriculum_order": 144
         },
@@ -998,7 +998,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 8.67,
+          "importancia": 16.51,
           "nivel": "prioritaria",
           "curriculum_order": 145
         },
@@ -1016,7 +1016,7 @@
           "steam_pillar": "engineering",
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
-          "importancia": 40.06,
+          "importancia": 39.48,
           "nivel": "prioritaria",
           "curriculum_order": 146
         },
@@ -1034,7 +1034,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "body_care",
-          "importancia": 35.11,
+          "importancia": 42.19,
           "nivel": "prioritaria",
           "curriculum_order": 147
         },
@@ -1052,7 +1052,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "spatial_logic",
-          "importancia": 31.08,
+          "importancia": 38.16,
           "nivel": "prioritaria",
           "curriculum_order": 148
         },
@@ -1070,7 +1070,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 50.07,
+          "importancia": 57.15,
           "nivel": "prioritaria",
           "curriculum_order": 149
         },
@@ -1088,7 +1088,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 29.27,
+          "importancia": 36.35,
           "nivel": "prioritaria",
           "curriculum_order": 150
         },
@@ -1106,7 +1106,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 43.44,
+          "importancia": 50.52,
           "nivel": "prioritaria",
           "curriculum_order": 151
         },
@@ -1124,7 +1124,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "body_care",
-          "importancia": 39.95,
+          "importancia": 47.03,
           "nivel": "prioritaria",
           "curriculum_order": 152
         },
@@ -1142,7 +1142,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 30.68,
+          "importancia": 37.76,
           "nivel": "prioritaria",
           "curriculum_order": 153
         },
@@ -1159,7 +1159,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 40.59,
+          "importancia": 47.67,
           "nivel": "prioritaria",
           "curriculum_order": 154,
           "lamina": "pal_xesto_warm_up_exercise"
@@ -1178,7 +1178,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 32.62,
+          "importancia": 39.7,
           "nivel": "prioritaria",
           "curriculum_order": 155
         },
@@ -1195,8 +1195,8 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 29.36,
-          "nivel": "prioritaria",
+          "importancia": 30.47,
+          "nivel": "frecuente",
           "curriculum_order": 156,
           "lamina": "pal_xesto_stretch_as_high_as_you_can"
         },
@@ -1214,7 +1214,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 26.24,
+          "importancia": 32.57,
           "nivel": "frecuente",
           "curriculum_order": 157
         },
@@ -1232,7 +1232,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 25.89,
+          "importancia": 31.36,
           "nivel": "frecuente",
           "curriculum_order": 158
         },
@@ -1250,7 +1250,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 15.54,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 159
         },
@@ -1268,7 +1268,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 16.05,
+          "importancia": 20.62,
           "nivel": "frecuente",
           "curriculum_order": 160
         },
@@ -1286,7 +1286,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 20.55,
+          "importancia": 27.63,
           "nivel": "frecuente",
           "curriculum_order": 161
         },
@@ -1304,7 +1304,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 20.78,
+          "importancia": 27.11,
           "nivel": "frecuente",
           "curriculum_order": 162
         },
@@ -1322,7 +1322,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 163
         },
@@ -1339,7 +1339,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 14.4,
+          "importancia": 21.48,
           "nivel": "frecuente",
           "curriculum_order": 164,
           "lamina": "pal_xesto_upright_posture"
@@ -1358,7 +1358,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 22.12,
+          "importancia": 29.2,
           "nivel": "frecuente",
           "curriculum_order": 165
         }
@@ -1385,7 +1385,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 21.06,
+          "importancia": 22.42,
           "nivel": "prioritaria",
           "curriculum_order": 166
         },
@@ -1403,7 +1403,7 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 27.29,
+          "importancia": 35.0,
           "curriculum_order": 167,
           "lamina": "pal_cur_asleep"
         },
@@ -1421,7 +1421,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 25.75,
+          "importancia": 32.62,
           "nivel": "prioritaria",
           "curriculum_order": 168
         },
@@ -1439,7 +1439,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 26.8,
+          "importancia": 36.31,
           "nivel": "prioritaria",
           "curriculum_order": 169
         },
@@ -1457,7 +1457,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 23.57,
+          "importancia": 38.57,
           "nivel": "prioritaria",
           "curriculum_order": 170
         },
@@ -1475,7 +1475,7 @@
           "steam_pillar": "technology",
           "curriculum_block": "core_noun",
           "semantic_field": "tools_tech",
-          "importancia": 38.77,
+          "importancia": 45.85,
           "nivel": "prioritaria",
           "curriculum_order": 171
         },
@@ -1493,7 +1493,7 @@
           "steam_pillar": "arts",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 38.97,
+          "importancia": 46.05,
           "nivel": "prioritaria",
           "curriculum_order": 172
         },
@@ -1510,7 +1510,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 32.55,
+          "importancia": 39.63,
           "nivel": "prioritaria",
           "curriculum_order": 173,
           "lamina": "pal_xesto_hours_of_sleep"
@@ -1529,7 +1529,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 33.39,
+          "importancia": 40.47,
           "nivel": "prioritaria",
           "curriculum_order": 174
         },
@@ -1547,7 +1547,7 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 63.17,
+          "importancia": 64.77,
           "nivel": "prioritaria",
           "curriculum_order": 175
         },
@@ -1565,7 +1565,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "daily_routines",
-          "importancia": 48.73,
+          "importancia": 55.81,
           "nivel": "prioritaria",
           "curriculum_order": 176
         },
@@ -1582,7 +1582,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 31.85,
+          "importancia": 38.93,
           "nivel": "prioritaria",
           "curriculum_order": 177,
           "lamina": "pal_xesto_tell_a_dream"
@@ -1601,7 +1601,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "spatial_logic",
-          "importancia": 36.13,
+          "importancia": 43.21,
           "nivel": "prioritaria",
           "curriculum_order": 178
         },
@@ -1619,63 +1619,9 @@
           "steam_pillar": "engineering",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 30.92,
+          "importancia": 38.0,
           "nivel": "prioritaria",
           "curriculum_order": 179
-        },
-        {
-          "id": "5_6.outubro.s4.bedtime-routine",
-          "en": "Bedtime routine",
-          "gl": "Rutina de noite",
-          "es": "Rutina de noche",
-          "tprAction": {
-            "gl": "Facer os xestos da noite en orde",
-            "es": "Hacer los gestos de la noche en orden"
-          },
-          "category": "noun",
-          "lamina": "pal_bedtime_routine",
-          "steam_pillar": "core_language",
-          "curriculum_block": "core_noun",
-          "semantic_field": "everyday_world",
-          "importancia": 25.31,
-          "nivel": "frecuente",
-          "curriculum_order": 180
-        },
-        {
-          "id": "5_6.outubro.s4.drowsy",
-          "en": "Drowsy",
-          "gl": "Adormecido",
-          "es": "Adormilado",
-          "tprAction": {
-            "gl": "Inclinar a cabeza",
-            "es": "Inclinar la cabeza"
-          },
-          "category": "adjective",
-          "lamina": "pal_drowsy",
-          "steam_pillar": "core_language",
-          "curriculum_block": "adjective_opposite",
-          "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
-          "nivel": "frecuente",
-          "curriculum_order": 181
-        },
-        {
-          "id": "5_6.outubro.s4.first-pyjamas-then-teeth-then-a-story",
-          "en": "First pyjamas, then teeth, then a story",
-          "gl": "Primeiro o pixama, despois os dentes, despois un conto",
-          "es": "Primero el pijama, luego los dientes, luego un cuento",
-          "tprAction": {
-            "gl": "Facer os tres xestos en orde",
-            "es": "Hacer los tres gestos en orden"
-          },
-          "category": "complex",
-          "steam_pillar": "arts",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "communication_chunks",
-          "importancia": 23.15,
-          "nivel": "frecuente",
-          "curriculum_order": 182,
-          "lamina": "pal_xesto_first_pyjamas_then_teeth_then_a_story"
         },
         {
           "id": "5_6.outubro.s4.get-ready-for-bed",
@@ -1691,9 +1637,63 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 26.11,
+          "importancia": 33.19,
+          "nivel": "prioritaria",
+          "curriculum_order": 180
+        },
+        {
+          "id": "5_6.outubro.s4.bedtime-routine",
+          "en": "Bedtime routine",
+          "gl": "Rutina de noite",
+          "es": "Rutina de noche",
+          "tprAction": {
+            "gl": "Facer os xestos da noite en orde",
+            "es": "Hacer los gestos de la noche en orden"
+          },
+          "category": "noun",
+          "lamina": "pal_bedtime_routine",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 32.39,
           "nivel": "frecuente",
-          "curriculum_order": 183
+          "curriculum_order": 181
+        },
+        {
+          "id": "5_6.outubro.s4.drowsy",
+          "en": "Drowsy",
+          "gl": "Adormecido",
+          "es": "Adormilado",
+          "tprAction": {
+            "gl": "Inclinar a cabeza",
+            "es": "Inclinar la cabeza"
+          },
+          "category": "adjective",
+          "lamina": "pal_drowsy",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 15.0,
+          "nivel": "frecuente",
+          "curriculum_order": 182
+        },
+        {
+          "id": "5_6.outubro.s4.first-pyjamas-then-teeth-then-a-story",
+          "en": "First pyjamas, then teeth, then a story",
+          "gl": "Primeiro o pixama, despois os dentes, despois un conto",
+          "es": "Primero el pijama, luego los dientes, luego un cuento",
+          "tprAction": {
+            "gl": "Facer os tres xestos en orde",
+            "es": "Hacer los tres gestos en orden"
+          },
+          "category": "complex",
+          "steam_pillar": "arts",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.23,
+          "nivel": "frecuente",
+          "curriculum_order": 183,
+          "lamina": "pal_xesto_first_pyjamas_then_teeth_then_a_story"
         },
         {
           "id": "5_6.outubro.s4.recharge",
@@ -1709,7 +1709,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 184
         },
@@ -1726,7 +1726,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 185,
           "lamina": "pal_xesto_refreshed"
@@ -1744,7 +1744,7 @@
           "steam_pillar": "science",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 21.67,
+          "importancia": 27.68,
           "nivel": "frecuente",
           "curriculum_order": 186,
           "lamina": "pal_xesto_rise_and_shine"
@@ -1763,7 +1763,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 8.67,
+          "importancia": 15.0,
           "nivel": "frecuente",
           "curriculum_order": 187
         },
@@ -1781,7 +1781,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 25.96,
+          "importancia": 33.04,
           "nivel": "frecuente",
           "curriculum_order": 188
         },
@@ -1798,7 +1798,7 @@
           "steam_pillar": "core_language",
           "curriculum_block": "functional_phrase",
           "semantic_field": "daily_routines",
-          "importancia": 19.35,
+          "importancia": 26.43,
           "nivel": "frecuente",
           "curriculum_order": 189,
           "lamina": "pal_xesto_what_did_you_dream_about"

@@ -493,7 +493,7 @@ def revisar(saida):
                     if len(l["novas"]) < MINIMO_NOVAS and l["id"] not in LISTA_OFICIAL_CORTA:
                         fallos.append(f"{l['id']}: {len(l['novas'])} palabras nuevas")
                 else:
-                    if len(l["novas"]) > 1:
+                    if len(l["novas"]) > 1 and curso == "curso_0_2":
                         fallos.append(f"{l['id']}: semana de repaso con {len(l['novas'])} palabras nuevas (máx 1)")
                     if not l["repasa"]:
                         fallos.append(f"{l['id']}: semana de repaso sin palabras en repasa")
@@ -653,7 +653,9 @@ def main():
                     else:
                         destino = next((w for w in range(3) if sp in textos_mes[w]), k)
                         cands_mes[destino].append(p)
-            if len(cands_mes[3]) > 1:
+            # 0-2: como mucho una nueva en la semana 4. En 2-6 (R-3569) cada
+            # palabra se enseña en la lección de su semana, también la 4.
+            if curso == "curso_0_2" and len(cands_mes[3]) > 1:
                 quedan_w4 = []
                 extras_w4 = []
                 for p in cands_mes[3]:
@@ -681,16 +683,28 @@ def main():
                 # Primero, las de la clase que trabaja la unidad de gramática;
                 # luego, las que salen en el cuento de la semana.
                 cu = cat_da_unidade(puntos[gram["ruta"][curso][str(mes)]["punto"]]["titulo"]["es"])
-                if semana < 4:
+                # R-3569 (21/12/2026): en 2-6 la lección enseña como nuevas
+                # TODAS las palabras de su semana TPR, la semana 4 incluida.
+                todas_2_6 = curso != "curso_0_2"
+                if semana < 4 or todas_2_6:
                     for it in sorted(da_semana, key=lambda x: (x["que"] != cu, norm(x["en"]) not in do_conto)):
-                        if len(novas) >= MINIMO_NOVAS and (not cu or any(p.get("tipo") == cu for p in novas)):
+                        if not todas_2_6 and len(novas) >= MINIMO_NOVAS and (
+                                not cu or any(p.get("tipo") == cu for p in novas)):
                             break
                         nk = norm(it["en"])
                         if nk in ensinado or nk in vistos or not (it.get("gl") and it.get("es")):
                             continue
                         # Ni una palabra que el plan ya reserva a otra semana
                         # del mes: se enseñaría dos veces.
-                        if any(nk == norm(q["en"]) for w in range(4) if w != k for q in cands_mes[w]):
+                        if todas_2_6:
+                            # R-3569: se enseña en la semana de su lista TPR;
+                            # si el plan la guardaba para una semana posterior
+                            # del mes, deja de estar allí.
+                            for w in range(k + 1, 4):
+                                cands_mes[w] = [q for q in cands_mes[w] if norm(q["en"]) != nk]
+                            if any(nk == norm(q["en"]) for w in range(k) for q in cands_mes[w]):
+                                continue
+                        elif any(nk == norm(q["en"]) for w in range(4) if w != k for q in cands_mes[w]):
                             continue
                         if curso != "curso_0_2" and it["en"].lower().strip(" .!?") in SIN_IMAGEN:
                             continue
@@ -878,7 +892,14 @@ def main():
                 lec_obj["repasa"] = [dict(pezas_curso[nk]) for nk in due_rep]
                 lec_obj["xaSabe"] = [dict(pezas_curso[nk]) for nk in due_xa]
                 rep_str = ", ".join(f"«{p['en']}»" for p in lec_obj["repasa"][:4])
-                if lec_obj["novas"]:
+                if len(lec_obj["novas"]) > 1:
+                    # R-3569: en 2-6 la semana 4 enseña todas las de su semana.
+                    novas_str = ", ".join(f"«{p['en']}»" for p in lec_obj["novas"])
+                    lec_obj["dias"][0]["texto"] = {
+                        "gl": f"Escoita ti as palabras novas, {novas_str}, e repasa {rep_str} co seu xesto.",
+                        "es": f"Escucha tú las palabras nuevas, {novas_str}, y repasa {rep_str} con su gesto.",
+                    }
+                elif lec_obj["novas"]:
                     nova_str = f"«{lec_obj['novas'][0]['en']}»"
                     lec_obj["dias"][0]["texto"] = {
                         "gl": f"Escoita ti a palabra nova, {nova_str}, e repasa {rep_str} co seu xesto.",
@@ -928,6 +949,18 @@ def main():
                 if cand:
                     l_p["xaSabe"] = cand[:4]
                     break
+        # R-3569: en 2-6 cada palabra de la semana TPR sale en la lección de
+        # su semana. La que ya fue nueva en una edad anterior (o antes en el
+        # curso) no se enseña dos veces: vuelve en «Ya sabe».
+        if curso != "curso_0_2":
+            for l_p in leccions_post:
+                _m, _s = (int(x) for x in l_p["id"].split(".")[1:3])
+                ten = {norm(x["en"]) for k_ in ("novas", "xaSabe", "repasa") for x in l_p.get(k_) or []}
+                for it in bsem.get(curso, {}).get((_m, _s), []):
+                    if norm(it["en"]) not in ten and it.get("gl") and it.get("es"):
+                        l_p.setdefault("xaSabe", []).append(
+                            con_significado(peza_de(it, it["que"], sig), idx))
+                        ten.add(norm(it["en"]))
         if ultimas_do_curso and leccions_post:
             vistos_s1 = {norm(p["en"]) for p in (leccions_post[0].get("xaSabe") or []) if p.get("en")}
             extras = [dict(p) for p in ultimas_do_curso if norm(p["en"]) not in vistos_s1]
