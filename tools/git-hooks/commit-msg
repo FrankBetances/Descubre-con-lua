@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Se activa con: git config core.hooksPath tools/git-hooks
+# F-20261221-2: una tarea cada vez. El commit tiene que nombrar la orden
+# «En curso:» de docs/PENDIENTES.md, y esa orden no cambia hasta estar cumplida.
+raiz="$(git rev-parse --show-toplevel)"
+exec python3 "$raiz/tools/check_tarea_en_curso.py" --mensaje "$1"

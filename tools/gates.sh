@@ -190,6 +190,9 @@ run_gate "portal names come from their JSON" python3 tools/xera_nomes.py --check
 # curso a curso, y ninguna palabra puede ser nueva dos veces en los cinco.
 run_gate "English: 4,000 slots, 3,945 distinct words, age-appropriate TPR" \
   python3 tools/planificador_5_palabras.py --check
+# F-20261221-2: una tarea cada vez; la orden en curso no cambia hasta estar cumplida.
+run_gate "One task at a time: the order in progress is closed before the next (F-20261221-2)" \
+  python3 tools/check_tarea_en_curso.py
 run_gate "TPR word importance scores match tools/tpr_clasificacion.csv (O-20261215-1)" \
   python3 tools/importancia_tpr.py --check
 run_gate "TPR JSONs match tools/tpr_clasificacion.csv in-place with STEAM and zero loss (O-20261215-1)" \

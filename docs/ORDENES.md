@@ -1176,3 +1176,13 @@ Estado: abierta
 Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden de las tareas). Siguen en vigor la prohibición de compilar, arrancar la app, hacer capturas y enviar nada hasta que todo esté en el código.
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
+
+## O-20261221-7 · Una tarea cada vez, con una guarda que lo impida
+
+Estado: cumplida
+> (21/12/2026) «Además, sigues sin terminar el trabajo, yo te ordené a ti completar cada una las tareas y no puedes pasar a una tarea sin haber finalizado la siguiente es obligatorio, si no pon algún Hook pero está prohibido que siga pasando»
+Fuente: docs/PENDIENTES.md (lista en orden de Frank del 20/12/2026), docs/ORDENES.md (estado de cada orden) y tools/git-hooks/ (hooks de git activos con core.hooksPath). Fallo de Claude Code: F-20261221-2.
+- [x] docs/PENDIENTES.md dice qué orden está en curso, y no se puede pasar a otra hasta que esa esté cumplida
+  Evidencia: línea «En curso: O-20261221-5» en docs/PENDIENTES.md; tools/check_tarea_en_curso.py, en tools/gates.sh, falla si la línea cambia a otra orden sin que la que se deja esté «Estado: cumplida».
+- [x] Ningún commit de otra tarea entra mientras la en curso siga abierta
+  Evidencia: tools/git-hooks/commit-msg llama a tools/check_tarea_en_curso.py --mensaje y rechaza el commit que no nombra la orden en curso; probado con un mensaje sin la orden (sale ALTO, código 1) y con ella (OK).
