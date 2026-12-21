@@ -277,20 +277,22 @@ def dias_da_escena(curso: str, esc: dict, propias: list[str], conexiones: list[d
             gesto = w.get("tprAction") or {}
             pal = palabra(k)
             sig = pal["significado"]
-            if cat == "verb":
+            # D3 (check_sin_repetir): ninguna pregunta pide decir ni repetir; un
+            # verbo «say …» se trata como frase que Lúa dice y la criatura vive.
+            if cat == "verb" and not re.match(r"say\b", x.lower()):
                 opciones_en = [f"Can you {x.lower()}? Show me!",
                                f"Let's {x.lower()} together! Can you {x.lower()}?"]
                 en = next((o for o in opciones_en if o.lower() not in _USADAS), opciones_en[0])
                 q = {"tipo": "cuerpo", "en": en,
                      "es": f"¿Sabes {sig['es'].lower()}? Enséñamelo con el cuerpo: {gesto.get('es', '').rstrip('.').lower()}.",
                      "gl": f"Sabes {sig['gl'].lower()}? Amósamo co corpo: {gesto.get('gl', '').rstrip('.').lower()}."}
-            elif cat in ("phrase", "complex") or not pal["lamina"]:
+            elif cat in ("phrase", "complex", "verb") or not pal["lamina"]:
                 dicha = w["en"].strip() if w["en"].strip()[-1:] in "!?." else w["en"].strip() + "!"
-                opciones_en = [f"Say it with me: {dicha}", f"Let's say it again: {dicha}"]
+                opciones_en = [f"Listen to Lúa: {dicha}", f"Listen once more: {dicha}"]
                 en = next((o for o in opciones_en if o.lower() not in _USADAS), opciones_en[0])
                 q = {"tipo": "cuerpo", "en": en,
-                     "es": f"Lo decimos juntos: «{sig['es']}». {gesto.get('es', '').rstrip('.')}.",
-                     "gl": f"Dicímolo xuntos: «{sig['gl']}». {gesto.get('gl', '').rstrip('.')}."}
+                     "es": f"Escucha a Lúa: «{sig['es']}». {gesto.get('es', '').rstrip('.')}.",
+                     "gl": f"Escoita a Lúa: «{sig['gl']}». {gesto.get('gl', '').rstrip('.')}."}
             else:
                 en = _toca_en("Where", w["en"])
                 es_ = f"Busca y toca: {sig['es'].lower()}."

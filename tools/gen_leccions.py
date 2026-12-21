@@ -1052,6 +1052,25 @@ def main():
                     vistos_w.add(k_)
                     banco_w.append(x)
                 banco_w.sort(key=lambda x: (not _do_steam(x), sen_puntos(x["en"]) not in texto_c))
+                # Última semana del último mes: la propia lista y la del mes ya
+                # están en lo que la criatura sabe. Para que «Máis» traiga sus
+                # tres piezas se tira de meses anteriores de la misma edad,
+                # primero los más cercanos (sigue siendo vocabulario de su edad).
+                de_outro_mes = False
+                if len(banco_w) < 3:
+                    for (m_, w_), lista_ in sorted(bsem.get(curso, {}).items(), key=lambda kv: (-kv[0][0], kv[0][1])):
+                        if m_ >= n_u:
+                            continue
+                        for x in lista_:
+                            k_ = norm(x["en"])
+                            if k_ in xa or k_ in vistos_w or not (x.get("gl") and x.get("es")) \
+                                    or not _mapa_vi.get(x["en"].lower().strip(" .!?")):
+                                continue
+                            vistos_w.add(k_)
+                            banco_w.append(x)
+                            de_outro_mes = True
+                        if len(banco_w) >= 3:
+                            break
                 mais_pz = [_pz(x) for x in banco_w[:3]]
                 seg = proxima_frase.get(l_obj["id"]) or (l_obj.get("fraseGramatica") or {})
                 fr_mais = seg.get("en") or fg_en
@@ -1075,10 +1094,10 @@ def main():
                         "rutinas": _ruts_capa("núcleo", "núcleo", foco_en),
                     },
                     "mais": {
-                        "gl": (f"«{st_gl}», semana {sem_index}, para quen xa as di: engade {_lista(mais_pz, ' e ')}, {'do mesmo experimento' if all(_do_steam(x) for x in banco_w[:3]) else 'deste mes'}, "
+                        "gl": (f"«{st_gl}», semana {sem_index}, para quen xa as di: engade {_lista(mais_pz, ' e ')}, {'de meses anteriores' if de_outro_mes else 'do mesmo experimento' if all(_do_steam(x) for x in banco_w[:3]) else 'deste mes'}, "
                                f"e proba {paso_gl}, «{fr_mais}»." if mais_pz else
                                f"«{st_gl}», semana {sem_index}, para quen xa as di: proba {paso_gl}, «{fr_mais}»."),
-                        "es": (f"«{st_es}», semana {sem_index}, para quien ya las dice: añade {_lista(mais_pz, ' y ')}, {'del mismo experimento' if all(_do_steam(x) for x in banco_w[:3]) else 'de este mes'}, "
+                        "es": (f"«{st_es}», semana {sem_index}, para quien ya las dice: añade {_lista(mais_pz, ' y ')}, {'de meses anteriores' if de_outro_mes else 'del mismo experimento' if all(_do_steam(x) for x in banco_w[:3]) else 'de este mes'}, "
                                f"y prueba {paso_es}, «{fr_mais}»." if mais_pz else
                                f"«{st_es}», semana {sem_index}, para quien ya las dice: prueba {paso_es}, «{fr_mais}»."),
                         "en": fr_mais,

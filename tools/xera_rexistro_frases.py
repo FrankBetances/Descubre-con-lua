@@ -199,9 +199,14 @@ def construir() -> tuple[dict, list[str], str]:
     por_fonte: dict[str, list[int]] = {}
 
     for frase in propias:
-        if norm(frase["en"]) in do_banco:
-            fallos.append(f"{frase['id']}: «{frase['en']}» ya es "
-                          f"{do_banco[norm(frase['en'])]} del banco: cítalo")
+        # Al volver al banco las 3417 palabras (O-20261220-3), algunas frases
+        # propias coinciden con una. No se borran (R-BORRAR): traen su gesto y
+        # su nota. Cada una declara con qué id del banco coincide; una que no lo
+        # declare, o que declare otro, sigue fallando.
+        no_banco_id = do_banco.get(norm(frase["en"]))
+        if frase.get("tamenNoBanco") != no_banco_id:
+            fallos.append(f"{frase['id']}: «{frase['en']}» es {no_banco_id} "
+                          f"en el banco y declara {frase.get('tamenNoBanco')}")
         frases.append(frase)
 
     for frase in candidatas():
@@ -262,8 +267,8 @@ y comparte la grabación.
 | Fuente | Frases | Mismo texto en el banco | En el registro |
 | --- | --- | --- | --- |
 {filas}
-| `registro/frases_propias.json` | {len(so_propias)} | 0 | {len(so_propias)} |
-| `registro/frases_lua.json` | {len(de_lua)} | 0 | {len(de_lua)} |
+| `registro/frases_propias.json` | {len(so_propias)} | {sum("tamenNoBanco" in f for f in so_propias)} | {len(so_propias)} |
+| `registro/frases_lua.json` | {len(de_lua)} | {sum("tamenNoBanco" in f for f in de_lua)} | {len(de_lua)} |
 
 ## Lo que todavía no entra, y dónde se resuelve
 

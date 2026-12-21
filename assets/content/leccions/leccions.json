@@ -100152,8 +100152,8 @@
          }
         },
         "mais": {
-         "gl": "«A caixa das estrelas», semana 40, para quen xa as di: engade «Star», deste mes, e proba a frase do mes enteira, sen axuda, «See ceiling stars now!».",
-         "es": "«La caja de las estrellas», semana 40, para quien ya las dice: añade «Star», de este mes, y prueba la frase del mes entera, sin ayuda, «See ceiling stars now!».",
+         "gl": "«A caixa das estrelas», semana 40, para quen xa as di: engade «Star», «Wash» e «Rub», de meses anteriores, e proba a frase do mes enteira, sen axuda, «See ceiling stars now!».",
+         "es": "«La caja de las estrellas», semana 40, para quien ya las dice: añade «Star», «Wash» y «Rub», de meses anteriores, y prueba la frase del mes entera, sin ayuda, «See ceiling stars now!».",
          "en": "See ceiling stars now!",
          "pezas": [
           {
@@ -100165,6 +100165,26 @@
             "es": "Abrir brazos y piernas en forma de estrella"
            },
            "lamina": "pal_star"
+          },
+          {
+           "en": "Wash",
+           "gl": "Lavar",
+           "es": "Lavar",
+           "xesto": {
+            "gl": "Lavar unha boneca imaxinaria con coidado",
+            "es": "Lavar una muñeca imaginaria con cuidado"
+           },
+           "lamina": "pal_wash"
+          },
+          {
+           "en": "Rub",
+           "gl": "Fregar",
+           "es": "Frotar",
+           "xesto": {
+            "gl": "Fregar as palmas unha contra a outra",
+            "es": "Frotar las palmas una contra otra"
+           },
+           "lamina": "pal_rub"
           }
          ],
          "rutinas": {
@@ -329552,60 +329572,91 @@
          }
         },
         "mais": {
-         "gl": "«Que roupa pide o tempo?», semana 40, para quen xa as di: proba a frase do mes enteira, sen axuda, «Zip coat up against rain!».",
-         "es": "«¿Qué ropa pide el tiempo?», semana 40, para quien ya las dice: prueba la frase del mes entera, sin ayuda, «Zip coat up against rain!».",
+         "gl": "«Que roupa pide o tempo?», semana 40, para quen xa as di: engade «Island», «Are you ready?» e «Boat trip», de meses anteriores, e proba a frase do mes enteira, sen axuda, «Zip coat up against rain!».",
+         "es": "«¿Qué ropa pide el tiempo?», semana 40, para quien ya las dice: añade «Island», «Are you ready?» y «Boat trip», de meses anteriores, y prueba la frase del mes entera, sin ayuda, «Zip coat up against rain!».",
          "en": "Zip coat up against rain!",
-         "pezas": [],
+         "pezas": [
+          {
+           "en": "Island",
+           "gl": "Illa",
+           "es": "Isla",
+           "xesto": {
+            "gl": "Sentar no medio e abrazar os xeonllos coma unha illa",
+            "es": "Sentarse en el centro y abrazarse las rodillas como una isla"
+           },
+           "lamina": "pal_island"
+          },
+          {
+           "en": "Are you ready?",
+           "gl": "Preparados?",
+           "es": "¿Preparados?",
+           "xesto": {
+            "gl": "Levantar o polgar e mirar a todos",
+            "es": "Levantar el pulgar y mirar a todos"
+           },
+           "lamina": "pal_are_you_ready"
+          },
+          {
+           "en": "Boat trip",
+           "gl": "Viaxe en barco",
+           "es": "Viaje en barco",
+           "xesto": {
+            "gl": "Balancearse coma no barco",
+            "es": "Balancearse como en el barco"
+           },
+           "lamina": "pal_boat_trip"
+          }
+         ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 40 · «Que roupa pide o tempo?» · máis): \"Zip coat up against rain!\", mentres botas a auga.",
-           "es": "En el baño (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Zip coat up against rain!\", mientras echas el agua.",
-           "en": "Zip coat up against rain!",
+           "gl": "No baño (sem. 40 · «Que roupa pide o tempo?» · máis): \"Island\", mentres botas a auga.",
+           "es": "En el baño (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Island\", mientras echas el agua.",
+           "en": "Island",
            "xesto": {
             "gl": "Abanarse e salpicar",
             "es": "Abanicarse y salpicar"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 40 · «Que roupa pide o tempo?» · máis): \"Zip coat up against rain!\", ao sentar á mesa.",
-           "es": "En la comida (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Zip coat up against rain!\", al sentar a la mesa.",
-           "en": "Zip coat up against rain!",
+           "gl": "Na comida (sem. 40 · «Que roupa pide o tempo?» · máis): \"Island\", ao sentar á mesa.",
+           "es": "En la comida (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Island\", al sentar a la mesa.",
+           "en": "Island",
            "xesto": {
             "gl": "Abanarse e salpicar",
             "es": "Abanicarse y salpicar"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 40 · «Que roupa pide o tempo?» · máis): \"Zip coat up against rain!\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Zip coat up against rain!\", mirando por la ventana en la silla.",
-           "en": "Zip coat up against rain!",
+           "gl": "No coche (sem. 40 · «Que roupa pide o tempo?» · máis): \"Island\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Island\", mirando por la ventana en la silla.",
+           "en": "Island",
            "xesto": {
             "gl": "Abanarse e salpicar",
             "es": "Abanicarse y salpicar"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 40 · «Que roupa pide o tempo?» · máis): \"Zip coat up against rain!\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Zip coat up against rain!\", mientras ponemos la ropa.",
-           "en": "Zip coat up against rain!",
+           "gl": "Ao vestirse (sem. 40 · «Que roupa pide o tempo?» · máis): \"Island\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Island\", mientras ponemos la ropa.",
+           "en": "Island",
            "xesto": {
             "gl": "Abanarse e salpicar",
             "es": "Abanicarse y salpicar"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 40 · «Que roupa pide o tempo?» · máis): \"Zip coat up against rain!\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Zip coat up against rain!\", con voz suave antes del cuento.",
-           "en": "Zip coat up against rain!",
+           "gl": "Antes de durmir (sem. 40 · «Que roupa pide o tempo?» · máis): \"Island\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Island\", con voz suave antes del cuento.",
+           "en": "Island",
            "xesto": {
             "gl": "Abanarse e salpicar",
             "es": "Abanicarse y salpicar"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 40 · «Que roupa pide o tempo?» · máis): \"Zip coat up against rain!\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Zip coat up against rain!\", al aire libre con su gesto.",
-           "en": "Zip coat up against rain!",
+           "gl": "No parque (sem. 40 · «Que roupa pide o tempo?» · máis): \"Island\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 40 · «¿Qué ropa pide el tiempo?» · más): \"Island\", al aire libre con su gesto.",
+           "en": "Island",
            "xesto": {
             "gl": "Abanarse e salpicar",
             "es": "Abanicarse y salpicar"
@@ -351731,6 +351782,21 @@
          "lamina": "pal_tip_the_scale"
         },
         {
+         "tipo": "adjective",
+         "en": "Most",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "O que máis",
+         "es": "El que más",
+         "xesto": {
+          "gl": "Sinalar o grupo grande",
+          "es": "Señalar el grupo grande"
+         },
+         "lamina": "pal_most"
+        },
+        {
          "tipo": "noun",
          "en": "Heavy side",
          "que": {
@@ -351969,21 +352035,6 @@
           "es": "Bajar una mano y subir la otra"
          },
          "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Most",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "O que máis",
-         "es": "El que más",
-         "xesto": {
-          "gl": "Sinalar o grupo grande",
-          "es": "Señalar el grupo grande"
-         },
-         "lamina": "pal_most"
         }
        ],
        "repasa": [],
@@ -352061,8 +352112,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Weight», «Compare», «It is fair to share», «Than», «Balance», «Balance arms», «Even out», «Weigh up», «Estimate», «Tip the scale», «Heavy side», «Which side goes down?», «Show me the heavy side», «Seesaw», «Scale», «Balance scale», «Set of weights», «Gram», «Scale pan», «Pointer», «Balanced scale», «Equal weight», «Heaviest», «Lightest», «Drop a light feather», «The chestnut is heavier than the leaf», «Most», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Weight», «Compare», «It is fair to share», «Than», «Balance», «Balance arms», «Even out», «Weigh up», «Estimate», «Tip the scale», «Heavy side», «Which side goes down?», «Show me the heavy side», «Seesaw», «Scale», «Balance scale», «Set of weights», «Gram», «Scale pan», «Pointer», «Balanced scale», «Equal weight», «Heaviest», «Lightest», «Drop a light feather», «The chestnut is heavier than the leaf», «Most», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Weight», «Compare», «It is fair to share», «Than», «Balance», «Balance arms», «Even out», «Weigh up», «Estimate», «Tip the scale», «Most», «Heavy side», «Which side goes down?», «Show me the heavy side», «Seesaw», «Scale», «Balance scale», «Set of weights», «Gram», «Scale pan», «Pointer», «Balanced scale», «Equal weight», «Heaviest», «Lightest», «Drop a light feather», «The chestnut is heavier than the leaf», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Weight», «Compare», «It is fair to share», «Than», «Balance», «Balance arms», «Even out», «Weigh up», «Estimate», «Tip the scale», «Most», «Heavy side», «Which side goes down?», «Show me the heavy side», «Seesaw», «Scale», «Balance scale», «Set of weights», «Gram», «Scale pan», «Pointer», «Balanced scale», «Equal weight», «Heaviest», «Lightest», «Drop a light feather», «The chestnut is heavier than the leaf», y dilas con su gesto."
          }
         },
         {
@@ -352216,6 +352267,16 @@
             "es": "Bajar un brazo"
            },
            "lamina": "pal_tip_the_scale"
+          },
+          {
+           "en": "Most",
+           "gl": "O que máis",
+           "es": "El que más",
+           "xesto": {
+            "gl": "Sinalar o grupo grande",
+            "es": "Señalar el grupo grande"
+           },
+           "lamina": "pal_most"
           },
           {
            "en": "Heavy side",
@@ -352376,16 +352437,6 @@
             "es": "Bajar una mano y subir la otra"
            },
            "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-          },
-          {
-           "en": "Most",
-           "gl": "O que máis",
-           "es": "El que más",
-           "xesto": {
-            "gl": "Sinalar o grupo grande",
-            "es": "Señalar el grupo grande"
-           },
-           "lamina": "pal_most"
           }
          ],
          "rutinas": {
@@ -353875,6 +353926,21 @@
          "lamina": "pal_tip_the_scale"
         },
         {
+         "tipo": "adjective",
+         "en": "Most",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "O que máis",
+         "es": "El que más",
+         "xesto": {
+          "gl": "Sinalar o grupo grande",
+          "es": "Señalar el grupo grande"
+         },
+         "lamina": "pal_most"
+        },
+        {
          "tipo": "noun",
          "en": "Heavy side",
          "que": {
@@ -354113,21 +354179,6 @@
           "es": "Bajar una mano y subir la otra"
          },
          "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Most",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "O que máis",
-         "es": "El que más",
-         "xesto": {
-          "gl": "Sinalar o grupo grande",
-          "es": "Señalar el grupo grande"
-         },
-         "lamina": "pal_most"
         },
         {
          "tipo": "verb",
@@ -355935,6 +355986,21 @@
          "lamina": "pal_tip_the_scale"
         },
         {
+         "tipo": "adjective",
+         "en": "Most",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "O que máis",
+         "es": "El que más",
+         "xesto": {
+          "gl": "Sinalar o grupo grande",
+          "es": "Señalar el grupo grande"
+         },
+         "lamina": "pal_most"
+        },
+        {
          "tipo": "noun",
          "en": "Heavy side",
          "que": {
@@ -356173,21 +356239,6 @@
           "es": "Bajar una mano y subir la otra"
          },
          "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Most",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "O que máis",
-         "es": "El que más",
-         "xesto": {
-          "gl": "Sinalar o grupo grande",
-          "es": "Señalar el grupo grande"
-         },
-         "lamina": "pal_most"
         },
         {
          "tipo": "verb",
@@ -360540,6 +360591,21 @@
          "lamina": "pal_tip_the_scale"
         },
         {
+         "tipo": "adjective",
+         "en": "Most",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "O que máis",
+         "es": "El que más",
+         "xesto": {
+          "gl": "Sinalar o grupo grande",
+          "es": "Señalar el grupo grande"
+         },
+         "lamina": "pal_most"
+        },
+        {
          "tipo": "noun",
          "en": "Heavy side",
          "que": {
@@ -360778,21 +360844,6 @@
           "es": "Bajar una mano y subir la otra"
          },
          "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Most",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "O que máis",
-         "es": "El que más",
-         "xesto": {
-          "gl": "Sinalar o grupo grande",
-          "es": "Señalar el grupo grande"
-         },
-         "lamina": "pal_most"
         },
         {
          "tipo": "verb",
@@ -370133,6 +370184,21 @@
          "lamina": "pal_tip_the_scale"
         },
         {
+         "tipo": "adjective",
+         "en": "Most",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "O que máis",
+         "es": "El que más",
+         "xesto": {
+          "gl": "Sinalar o grupo grande",
+          "es": "Señalar el grupo grande"
+         },
+         "lamina": "pal_most"
+        },
+        {
          "tipo": "noun",
          "en": "Heavy side",
          "que": {
@@ -370371,21 +370437,6 @@
           "es": "Bajar una mano y subir la otra"
          },
          "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Most",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "O que máis",
-         "es": "El que más",
-         "xesto": {
-          "gl": "Sinalar o grupo grande",
-          "es": "Señalar el grupo grande"
-         },
-         "lamina": "pal_most"
         },
         {
          "tipo": "noun",
@@ -392532,6 +392583,21 @@
          "lamina": "pal_tip_the_scale"
         },
         {
+         "tipo": "adjective",
+         "en": "Most",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "O que máis",
+         "es": "El que más",
+         "xesto": {
+          "gl": "Sinalar o grupo grande",
+          "es": "Señalar el grupo grande"
+         },
+         "lamina": "pal_most"
+        },
+        {
          "tipo": "noun",
          "en": "Heavy side",
          "que": {
@@ -392770,21 +392836,6 @@
           "es": "Bajar una mano y subir la otra"
          },
          "lamina": "pal_xesto_the_chestnut_is_heavier_than_the_leaf"
-        },
-        {
-         "tipo": "adjective",
-         "en": "Most",
-         "que": {
-          "gl": "Adxectivo: como é",
-          "es": "Adjetivo: cómo es"
-         },
-         "gl": "O que máis",
-         "es": "El que más",
-         "xesto": {
-          "gl": "Sinalar o grupo grande",
-          "es": "Señalar el grupo grande"
-         },
-         "lamina": "pal_most"
         },
         {
          "tipo": "noun",
@@ -440388,60 +440439,91 @@
          }
         },
         "mais": {
-         "gl": "«A frauta do tren», semana 40, para quen xa as di: proba a frase do mes enteira, sen axuda, «Wait! Listen and count high notes!».",
-         "es": "«La flauta del tren», semana 40, para quien ya las dice: prueba la frase del mes entera, sin ayuda, «Wait! Listen and count high notes!».",
+         "gl": "«A frauta do tren», semana 40, para quen xa as di: engade «Plastic», «Dirty water» e «Fasten your seatbelts», de meses anteriores, e proba a frase do mes enteira, sen axuda, «Wait! Listen and count high notes!».",
+         "es": "«La flauta del tren», semana 40, para quien ya las dice: añade «Plastic», «Dirty water» y «Fasten your seatbelts», de meses anteriores, y prueba la frase del mes entera, sin ayuda, «Wait! Listen and count high notes!».",
          "en": "Wait! Listen and count high notes!",
-         "pezas": [],
+         "pezas": [
+          {
+           "en": "Plastic",
+           "gl": "Plástico",
+           "es": "Plástico",
+           "xesto": {
+            "gl": "Engurrar un plástico",
+            "es": "Arrugar un plástico"
+           },
+           "lamina": "pal_plastic"
+          },
+          {
+           "en": "Dirty water",
+           "gl": "Auga sucia",
+           "es": "Agua sucia",
+           "xesto": {
+            "gl": "Apartar a cara",
+            "es": "Apartar la cara"
+           },
+           "lamina": "pal_cur_dirty_water"
+          },
+          {
+           "en": "Fasten your seatbelts",
+           "gl": "Abrochade os cintos",
+           "es": "Abrochaos los cinturones",
+           "xesto": {
+            "gl": "Cruzar un cinto imaxinario e facer clic",
+            "es": "Cruzar un cinturón imaginario y hacer clic"
+           },
+           "lamina": "pal_fasten_your_seatbelts"
+          }
+         ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 40 · «A frauta do tren» · máis): \"Wait! Listen and count high notes!\", mentres botas a auga.",
-           "es": "En el baño (sem. 40 · «La flauta del tren» · más): \"Wait! Listen and count high notes!\", mientras echas el agua.",
-           "en": "Wait! Listen and count high notes!",
+           "gl": "No baño (sem. 40 · «A frauta do tren» · máis): \"Plastic\", mentres botas a auga.",
+           "es": "En el baño (sem. 40 · «La flauta del tren» · más): \"Plastic\", mientras echas el agua.",
+           "en": "Plastic",
            "xesto": {
             "gl": "Mirar co catalexo",
             "es": "Mirar con el catalejo"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 40 · «A frauta do tren» · máis): \"Wait! Listen and count high notes!\", ao sentar á mesa.",
-           "es": "En la comida (sem. 40 · «La flauta del tren» · más): \"Wait! Listen and count high notes!\", al sentar a la mesa.",
-           "en": "Wait! Listen and count high notes!",
+           "gl": "Na comida (sem. 40 · «A frauta do tren» · máis): \"Plastic\", ao sentar á mesa.",
+           "es": "En la comida (sem. 40 · «La flauta del tren» · más): \"Plastic\", al sentar a la mesa.",
+           "en": "Plastic",
            "xesto": {
             "gl": "Mirar co catalexo",
             "es": "Mirar con el catalejo"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 40 · «A frauta do tren» · máis): \"Wait! Listen and count high notes!\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 40 · «La flauta del tren» · más): \"Wait! Listen and count high notes!\", mirando por la ventana en la silla.",
-           "en": "Wait! Listen and count high notes!",
+           "gl": "No coche (sem. 40 · «A frauta do tren» · máis): \"Plastic\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 40 · «La flauta del tren» · más): \"Plastic\", mirando por la ventana en la silla.",
+           "en": "Plastic",
            "xesto": {
             "gl": "Mirar co catalexo",
             "es": "Mirar con el catalejo"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 40 · «A frauta do tren» · máis): \"Wait! Listen and count high notes!\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 40 · «La flauta del tren» · más): \"Wait! Listen and count high notes!\", mientras ponemos la ropa.",
-           "en": "Wait! Listen and count high notes!",
+           "gl": "Ao vestirse (sem. 40 · «A frauta do tren» · máis): \"Plastic\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 40 · «La flauta del tren» · más): \"Plastic\", mientras ponemos la ropa.",
+           "en": "Plastic",
            "xesto": {
             "gl": "Mirar co catalexo",
             "es": "Mirar con el catalejo"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 40 · «A frauta do tren» · máis): \"Wait! Listen and count high notes!\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 40 · «La flauta del tren» · más): \"Wait! Listen and count high notes!\", con voz suave antes del cuento.",
-           "en": "Wait! Listen and count high notes!",
+           "gl": "Antes de durmir (sem. 40 · «A frauta do tren» · máis): \"Plastic\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 40 · «La flauta del tren» · más): \"Plastic\", con voz suave antes del cuento.",
+           "en": "Plastic",
            "xesto": {
             "gl": "Mirar co catalexo",
             "es": "Mirar con el catalejo"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 40 · «A frauta do tren» · máis): \"Wait! Listen and count high notes!\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 40 · «La flauta del tren» · más): \"Wait! Listen and count high notes!\", al aire libre con su gesto.",
-           "en": "Wait! Listen and count high notes!",
+           "gl": "No parque (sem. 40 · «A frauta do tren» · máis): \"Plastic\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 40 · «La flauta del tren» · más): \"Plastic\", al aire libre con su gesto.",
+           "en": "Plastic",
            "xesto": {
             "gl": "Mirar co catalexo",
             "es": "Mirar con el catalejo"
