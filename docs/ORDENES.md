@@ -1182,6 +1182,16 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
 
+## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos
+
+Estado: abierta
+> (21/12/2026) «Sigue con la tarea 9, la sesión de cinco minutos»
+Fuente: docs/PENDIENTES.md, tarea 9 («La sesión diaria con Lúa dura de verdad 5 minutos», trabajo ya hecho en 97c89e5f4, 2802aaafe y 82640969c); O-20261216-1 (PASO 1, sesión de 240 a 300 s); lib/features/rutinas/views/micro_capsule_session_screen.dart (DailySessionBuilder); lib/core/curriculum/escenas.dart (EscenaSemana.paraElDia, R-3569); test/features/rutinas/daily_session_real_duration_test.dart y test/features/rutinas/tpr_importance_and_simulation_test.dart. Los pasos 4 y 5 de O-20261216-1 (compilar y subir) van en las tareas 18 y 19.
+- [ ] Inicio, En casa, Hoy, sesión con Lúa: en las cinco edades, en las 40 semanas y de lunes a viernes, con la escena del día, la sesión dura entre 240 y 300 s
+- [ ] Ningún paso avanza solo antes de su tiempo y a los 300 s Lúa cierra la sesión aunque queden pasos
+- [ ] La sesión de cada día pregunta por las palabras nuevas de ese día dentro de la escena
+- [ ] La simulación de 200 sesiones del curso entero queda en verde en las cinco edades: cada sesión cabe en 300 s, las palabras que elige la familia se dominan y la cola de repasos no crece
+
 ## O-20261221-7 · Una tarea cada vez, con una guarda que lo impida
 
 Estado: cumplida
