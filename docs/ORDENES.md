@@ -1185,6 +1185,7 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 ## O-20261221-12 · Terminar todas las órdenes abiertas, revisión automática al final, corregir y lanzar los builds de Android e iOS
 
 Estado: abierta
+> (21/12/2026) «Continúa en modo orquestador termina todo lo queda pendiente»
 > (21/12/2026) «Ahora corrige todos los errores que aparezcan, y cierra de forma automática todo lo que queda en adelante no me preguntes nada. El objetivo es que tiene que salir una versión de iOS con todos los cambios que pedí, no puedes parar hasta que no vea yo en TestFlight una versión con todo lo que pedí, no me preguntes nada y hazlo ya»
 > (21/12/2026) «Lo que estás poniendo de primero está mal, hay que terminar todas las tareas yo no te dije que terminara una y otra no te dije que termine todas las tareas pendientes»
 > (21/12/2026) «Yo no quiero comprobar nada contigo tú termina el trabajo completo, sin atajos sin hacer trampas, sin engañarme, cuando completes todas las tareas ejecutas, revisión de forma automática y corrige los errores, luego que estén corregidos los errores se lanzan todos los builds, de forma automática, quiero una copia en iOS y una copia para Android funcional Esta noche ya»
