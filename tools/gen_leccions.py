@@ -925,7 +925,10 @@ def main():
             ("parque", "No parque", "En el parque", "ao aire libre co seu xesto", "al aire libre con su gesto"),
         )
         _todas_l = [l for u_ in unidades for l in u_["leccions"]]
-        proxima_frase = {a_["id"]: (b_.get("fraseGramatica") or {}) for a_, b_ in zip(_todas_l, _todas_l[1:])}
+        # El paso siguiente solo dentro del mismo mes: la última semana no
+        # adelanta la frase del mes que viene, que se repetiría (tarea 7).
+        proxima_frase = {a_["id"]: (b_.get("fraseGramatica") or {}) for a_, b_ in zip(_todas_l, _todas_l[1:])
+                         if a_["id"].split(".")[1] == b_["id"].split(".")[1]}
         sem_index = 0
         for u_obj in unidades:
             st_tit = (u_obj.get("steam") or {}).get("titulo") or {"gl": u_obj["titulo"]["gl"], "es": u_obj["titulo"]["es"]}
@@ -990,6 +993,10 @@ def main():
                 mais_pz = [_pz(x) for x in banco_w[:3]]
                 seg = proxima_frase.get(l_obj["id"]) or (l_obj.get("fraseGramatica") or {})
                 fr_mais = seg.get("en") or fg_en
+                if l_obj["id"] in proxima_frase:
+                    paso_gl, paso_es = "a frase do paso seguinte", "la frase del paso siguiente"
+                else:
+                    paso_gl, paso_es = "a frase do mes enteira, sen axuda", "la frase del mes entera, sin ayuda"
                 novas_l = l_obj.get("novas") or l_obj.get("repasa") or []
                 curta = min(novas_l, key=lambda x: len(x["en"].split())) if novas_l else {"en": foco_en}
                 coñecida = next(iter(l_obj.get("xaSabe") or []), None)
@@ -1007,11 +1014,11 @@ def main():
                     },
                     "mais": {
                         "gl": (f"«{st_gl}», semana {sem_index}, para quen xa as di: engade {_lista(mais_pz, ' e ')}, {'do mesmo experimento' if all(_do_steam(x) for x in banco_w[:3]) else 'deste mes'}, "
-                               f"e proba a frase do paso seguinte, «{fr_mais}»." if mais_pz else
-                               f"«{st_gl}», semana {sem_index}, para quen xa as di: proba a frase do paso seguinte, «{fr_mais}»."),
+                               f"e proba {paso_gl}, «{fr_mais}»." if mais_pz else
+                               f"«{st_gl}», semana {sem_index}, para quen xa as di: proba {paso_gl}, «{fr_mais}»."),
                         "es": (f"«{st_es}», semana {sem_index}, para quien ya las dice: añade {_lista(mais_pz, ' y ')}, {'del mismo experimento' if all(_do_steam(x) for x in banco_w[:3]) else 'de este mes'}, "
-                               f"y prueba la frase del paso siguiente, «{fr_mais}»." if mais_pz else
-                               f"«{st_es}», semana {sem_index}, para quien ya las dice: prueba la frase del paso siguiente, «{fr_mais}»."),
+                               f"y prueba {paso_es}, «{fr_mais}»." if mais_pz else
+                               f"«{st_es}», semana {sem_index}, para quien ya las dice: prueba {paso_es}, «{fr_mais}»."),
                         "en": fr_mais,
                         "pezas": mais_pz,
                         "rutinas": _ruts_capa("máis", "más", (mais_pz or [{"en": fr_mais}])[0]["en"]),

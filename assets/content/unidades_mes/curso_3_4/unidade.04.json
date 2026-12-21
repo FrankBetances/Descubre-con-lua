@@ -187,54 +187,13 @@
           "es": "Combinar"
         },
         "frase": {
-          "en": "Here you are! Now it is your turn to build.",
-          "gl": "Aquí tes! Agora tócache construír a ti.",
-          "es": "¡Aquí tienes! Ahora te toca construir a ti."
-        },
-        "queFacer": {
-          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Here you are! Now it is your turn to build.» e, despois, «Look at this!».",
-          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Here you are! Now it is your turn to build.» y, después, «Look at this!»."
-        },
-        "mans": {
-          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
-          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
-        },
-        "esperaSegundos": 5,
-        "nonPedir": {
-          "gl": "Non hai que dicilo nin pasalo á lingua da casa: se o fai co corpo, xa respondeu.",
-          "es": "No hay que decirlo ni pasarlo a la lengua de casa: si lo hace con el cuerpo, ya ha respondido."
-        },
-        "recast": {
-          "silencio": {
-            "gl": "Fai ti o xesto e volve dicir «Here you are! Now it is your turn to build.» amodo, sorrindo, e segue co xogo.",
-            "es": "Haz tú el gesto y vuelve a decir «Here you are! Now it is your turn to build.» despacio, sonriendo, y sigue con el juego."
-          },
-          "linguaCasa": {
-            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Here you are! Now it is your turn to build.».",
-            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Here you are! Now it is your turn to build.»."
-          },
-          "unhaPalabra": {
-            "gl": "Celébrao e engade o que falta: «Yes! Here you are! Now it is your turn to build.».",
-            "es": "Celébralo y añade lo que falta: «Yes! Here you are! Now it is your turn to build.»."
-          }
-        }
-      },
-      {
-        "id": "reto.curso_3_4.12.4",
-        "semana": 4,
-        "fase": "consolidar",
-        "nomeFase": {
-          "gl": "Consolidar",
-          "es": "Consolidar"
-        },
-        "frase": {
           "en": "Let's share! First my turn, then your turn.",
           "gl": "Compartimos! Primeiro a miña quenda e despois a túa.",
           "es": "¡Compartimos! Primero mi turno y después el tuyo."
         },
         "queFacer": {
-          "gl": "Di o comezo, «Let's share! First my turn, then your…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
-          "es": "Di el comienzo, «Let's share! First my turn, then your…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Let's share! First my turn, then your turn.» e, despois, «Look at this!».",
+          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Let's share! First my turn, then your turn.» y, después, «Look at this!»."
         },
         "mans": {
           "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
@@ -257,6 +216,47 @@
           "unhaPalabra": {
             "gl": "Celébrao e engade o que falta: «Yes! Let's share! First my turn, then your turn.».",
             "es": "Celébralo y añade lo que falta: «Yes! Let's share! First my turn, then your turn.»."
+          }
+        }
+      },
+      {
+        "id": "reto.curso_3_4.12.4",
+        "semana": 4,
+        "fase": "consolidar",
+        "nomeFase": {
+          "gl": "Consolidar",
+          "es": "Consolidar"
+        },
+        "frase": {
+          "en": "Look, what is on the bridge?",
+          "gl": "Mira, que hai enriba da ponte?",
+          "es": "Mira, ¿qué hay encima del puente?"
+        },
+        "queFacer": {
+          "gl": "Di o comezo, «Look, what is on the…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
+          "es": "Di el comienzo, «Look, what is on the…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+        },
+        "mans": {
+          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
+          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
+        },
+        "esperaSegundos": 5,
+        "nonPedir": {
+          "gl": "Non hai que dicilo nin pasalo á lingua da casa: se o fai co corpo, xa respondeu.",
+          "es": "No hay que decirlo ni pasarlo a la lengua de casa: si lo hace con el cuerpo, ya ha respondido."
+        },
+        "recast": {
+          "silencio": {
+            "gl": "Fai ti o xesto e volve dicir «Look, what is on the bridge?» amodo, sorrindo, e segue co xogo.",
+            "es": "Haz tú el gesto y vuelve a decir «Look, what is on the bridge?» despacio, sonriendo, y sigue con el juego."
+          },
+          "linguaCasa": {
+            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Look, what is on the bridge?».",
+            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Look, what is on the bridge?»."
+          },
+          "unhaPalabra": {
+            "gl": "Celébrao e engade o que falta: «Yes! Look, what is on the bridge?».",
+            "es": "Celébralo y añade lo que falta: «Yes! Look, what is on the bridge?»."
           }
         }
       }

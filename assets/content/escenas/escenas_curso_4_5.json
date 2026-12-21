@@ -185,8 +185,8 @@
     {
      "tipo": "toca",
      "en": "Book and table go together. Touch the book.",
-     "es": "Libro y mesa van juntos. Toca: libro.",
-     "gl": "Libro e mesa van xuntos. Toca: libro.",
+     "es": "Pareja: libro y mesa. Toca: libro.",
+     "gl": "Parella: libro e mesa. Toca: libro.",
      "palabras": [
       "book",
       "table"
@@ -304,9 +304,9 @@
      "palabra": "sit",
      "en": "What do we do with the chair?",
      "r_en": "We sit on the chair.",
-     "es": "¿Qué hacemos con silla?",
+     "es": "Mira: silla. ¿Qué hacemos?",
      "r_es": "Nos sentamos en la silla.",
-     "gl": "Que facemos con cadeira?",
+     "gl": "Mira: cadeira. Que facemos?",
      "r_gl": "Sentamos na cadeira."
     },
     {
@@ -651,8 +651,8 @@
        "es": "En el parque (escena «Nuestras normas» · más): \"Book and table go together. Touch the book.\", al aire libre con su gesto.",
        "en": "Book and table go together. Touch the book.",
        "xesto": {
-        "gl": "Libro e mesa van xuntos. Toca: libro.",
-        "es": "Libro y mesa van juntos. Toca: libro."
+        "gl": "Parella: libro e mesa. Toca: libro.",
+        "es": "Pareja: libro y mesa. Toca: libro."
        }
       }
      }
@@ -2475,8 +2475,8 @@
     {
      "tipo": "toca",
      "en": "Happy and smile go together. Touch happy.",
-     "es": "Contento, contenta y sonreír van juntos. Toca: contento, contenta.",
-     "gl": "Contento, contenta e sorrir van xuntos. Toca: contento, contenta.",
+     "es": "Pareja: contento, contenta y sonreír. Toca: contento, contenta.",
+     "gl": "Parella: contento, contenta e sorrir. Toca: contento, contenta.",
      "palabras": [
       "happy",
       "smile"
@@ -2874,8 +2874,8 @@
        "es": "En la comida (escena «Sentimientos y palabras» · más): \"Happy and smile go together. Touch happy.\", al sentar a la mesa.",
        "en": "Happy and smile go together. Touch happy.",
        "xesto": {
-        "gl": "Contento, contenta e sorrir van xuntos. Toca: contento, contenta.",
-        "es": "Contento, contenta y sonreír van juntos. Toca: contento, contenta."
+        "gl": "Parella: contento, contenta e sorrir. Toca: contento, contenta.",
+        "es": "Pareja: contento, contenta y sonreír. Toca: contento, contenta."
        }
       },
       "coche": {
@@ -5313,8 +5313,8 @@
     {
      "tipo": "toca",
      "en": "Drum and beat go together. Touch the drum.",
-     "es": "Tambor y compás van juntos. Toca: tambor.",
-     "gl": "Tambor e compás van xuntos. Toca: tambor.",
+     "es": "Pareja: tambor y compás. Toca: tambor.",
+     "gl": "Parella: tambor e compás. Toca: tambor.",
      "palabras": [
       "drum",
       "beat"
@@ -9869,8 +9869,8 @@
     {
      "tipo": "toca",
      "en": "Small and add go together. Touch small.",
-     "es": "Pequeño, pequeña y añadir van juntos. Toca: pequeño, pequeña.",
-     "gl": "Pequeno, pequena e engadir van xuntos. Toca: pequeno, pequena.",
+     "es": "Pareja: pequeño, pequeña y añadir. Toca: pequeño, pequeña.",
+     "gl": "Parella: pequeno, pequena e engadir. Toca: pequeno, pequena.",
      "palabras": [
       "small",
       "add"
@@ -10243,8 +10243,8 @@
        "es": "En el baño (escena «Más y menos» · más): \"Small and add go together. Touch small.\", mientras echas el agua.",
        "en": "Small and add go together. Touch small.",
        "xesto": {
-        "gl": "Pequeno, pequena e engadir van xuntos. Toca: pequeno, pequena.",
-        "es": "Pequeño, pequeña y añadir van juntos. Toca: pequeño, pequeña."
+        "gl": "Parella: pequeno, pequena e engadir. Toca: pequeno, pequena.",
+        "es": "Pareja: pequeño, pequeña y añadir. Toca: pequeño, pequeña."
        }
       },
       "comida": {
@@ -11430,9 +11430,9 @@
      "palabra": "hat",
      "en": "What is in the coat?",
      "r_en": "A hat on my head.",
-     "es": "¿Qué hay en abrigo?",
+     "es": "Mira: abrigo. ¿Qué hay ahí?",
      "r_es": "Un gorro en la cabeza.",
-     "gl": "Que hai en abrigo?",
+     "gl": "Mira: abrigo. Que hai aí?",
      "r_gl": "Un gorro na cabeza."
     },
     {
@@ -16020,9 +16020,9 @@
      "palabra": "castle",
      "en": "Where is the king?",
      "r_en": "In a big castle.",
-     "es": "¿Dónde está rey?",
+     "es": "Mira: rey. ¿Dónde está?",
      "r_es": "En un castillo grande.",
-     "gl": "Onde está rei?",
+     "gl": "Mira: rei. Onde está?",
      "r_gl": "Nun castelo grande."
     },
     {
@@ -16747,9 +16747,9 @@
      "palabra": "friend",
      "en": "What can we turn?",
      "r_en": "My friend plays with me.",
-     "es": "¿Qué podemos girar?",
+     "es": "Acción: girar. ¿Con qué?",
      "r_es": "Mi amigo juega conmigo.",
-     "gl": "Que podemos xirar?",
+     "gl": "Acción: xirar. Con que?",
      "r_gl": "O meu amigo xoga comigo."
     },
     {
@@ -24797,8 +24797,8 @@
     {
      "tipo": "toca",
      "en": "Splash and water go together. Touch splash.",
-     "es": "Salpicar y agua van juntos. Toca: salpicar.",
-     "gl": "Salpicar e auga van xuntos. Toca: salpicar.",
+     "es": "Pareja: salpicar y agua. Toca: salpicar.",
+     "gl": "Parella: salpicar e auga. Toca: salpicar.",
      "palabras": [
       "splash",
       "water"
@@ -24885,9 +24885,9 @@
      "palabra": "pour",
      "en": "What do we do with the water?",
      "r_en": "Pour!",
-     "es": "¿Qué hacemos con agua?",
+     "es": "Mira: agua. ¿Qué hacemos?",
      "r_es": "¡Echar!",
-     "gl": "Que facemos con auga?",
+     "gl": "Mira: auga. Que facemos?",
      "r_gl": "Verter!"
     },
     {
@@ -25249,8 +25249,8 @@
        "es": "Antes de dormir (escena «Agua en movimiento» · más): \"Splash and water go together. Touch splash.\", con voz suave antes del cuento.",
        "en": "Splash and water go together. Touch splash.",
        "xesto": {
-        "gl": "Salpicar e auga van xuntos. Toca: salpicar.",
-        "es": "Salpicar y agua van juntos. Toca: salpicar."
+        "gl": "Parella: salpicar e auga. Toca: salpicar.",
+        "es": "Pareja: salpicar y agua. Toca: salpicar."
        }
       },
       "parque": {
@@ -25490,8 +25490,8 @@
     {
      "tipo": "toca",
      "en": "Rain boots and rain go together. Touch the rain boots.",
-     "es": "Botas de lluvia y lluvia van juntos. Toca: botas de lluvia.",
-     "gl": "Botas de choiva e chuvia van xuntos. Toca: botas de choiva.",
+     "es": "Pareja: botas de lluvia y lluvia. Toca: botas de lluvia.",
+     "gl": "Parella: botas de choiva e chuvia. Toca: botas de choiva.",
      "palabras": [
       "rain boots",
       "rain"
@@ -25935,8 +25935,8 @@
        "es": "En el parque (escena «Lluvia y sol, arcoíris» · núcleo): \"Rain boots and rain go together. Touch the rain boots.\", al aire libre con su gesto.",
        "en": "Rain boots and rain go together. Touch the rain boots.",
        "xesto": {
-        "gl": "Botas de choiva e chuvia van xuntos. Toca: botas de choiva.",
-        "es": "Botas de lluvia y lluvia van juntos. Toca: botas de lluvia."
+        "gl": "Parella: botas de choiva e chuvia. Toca: botas de choiva.",
+        "es": "Pareja: botas de lluvia y lluvia. Toca: botas de lluvia."
        }
       }
      }
@@ -29411,8 +29411,8 @@
     {
      "tipo": "toca",
      "en": "Bucket and sand go together. Touch the bucket.",
-     "es": "Cubo y arena van juntos. Toca: cubo.",
-     "gl": "Balde e area van xuntos. Toca: balde.",
+     "es": "Pareja: cubo y arena. Toca: cubo.",
+     "gl": "Parella: balde e area. Toca: balde.",
      "palabras": [
       "bucket",
       "sand"
@@ -29427,8 +29427,8 @@
     {
      "tipo": "toca",
      "en": "Spade and sand go together. Touch the spade.",
-     "es": "Pala y arena van juntos. Toca: pala.",
-     "gl": "Pa e area van xuntos. Toca: pa.",
+     "es": "Pareja: pala y arena. Toca: pala.",
+     "gl": "Parella: pa e area. Toca: pa.",
      "palabras": [
       "spade",
       "sand"
@@ -29925,8 +29925,8 @@
        "es": "En el parque (escena «Juegos de verano» · más): \"Spade and sand go together. Touch the spade.\", al aire libre con su gesto.",
        "en": "Spade and sand go together. Touch the spade.",
        "xesto": {
-        "gl": "Pa e area van xuntos. Toca: pa.",
-        "es": "Pala y arena van juntos. Toca: pala."
+        "gl": "Parella: pa e area. Toca: pa.",
+        "es": "Pareja: pala y arena. Toca: pala."
        }
       }
      }

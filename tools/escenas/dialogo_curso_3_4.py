@@ -236,7 +236,7 @@ DIALOGO = {
         ('wet', 'Remember wet? Rain makes us wet!', 'Wet, wet!', '¿Te acuerdas de mojado? ¡La lluvia nos moja!', '¡Mojados!', 'Lémbraste de mollado? A choiva móllanos!', 'Mollados!'),
         ('rainbow', 'New word! What do we say?', 'Rainbow!', '¡Palabra nueva! ¿Qué decimos?', '¡Arcoíris!', 'Palabra nova! Que dicimos?', 'Arco da vella!'),
         ('hot', 'Is the sun hot or cold?', 'Hot sun!', '¿El sol calienta o enfría?', '¡Sol caliente!', 'O sol quenta ou arrefría?', 'Sol quente!'),
-        ('cloud', 'Where does rain come from?', 'A cloud.', '¿De dónde viene la lluvia?', 'De una nube.', 'De onde vén a choiva?', 'Dunha nube.'),
+        ('cloud', 'Look up! What brings the rain?', 'A cloud.', '¡Mira arriba! ¿Qué trae la lluvia?', 'Una nube.', 'Mira arriba! Que trae a choiva?', 'Unha nube.'),
         ('rainbow', 'Rain and sun came. What did we see?', 'A rainbow!', 'Vinieron lluvia y sol. ¿Qué vimos?', '¡Un arcoíris!', 'Viñeron choiva e sol. Que vimos?', 'Un arco da vella!'),
         ('umbrella', 'At home, sun or rain today?', 'Sun today!', 'En casa, ¿hoy sol o lluvia?', '¡Hoy sol!', 'Na casa, hoxe sol ou choiva?', 'Hoxe sol!'),
     ],

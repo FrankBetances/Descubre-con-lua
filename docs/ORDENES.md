@@ -1105,3 +1105,13 @@ Fuente: tools/tpr_sin_base_aprobadas.txt (las 786 que estaban sin imagen), la ac
   Evidencia: tools/gen_leccions.py --check.
 - [ ] Las tareas de docs/PENDIENTES.md se hacen en orden hasta la última que no pide build ni push
   Evidencia: docs/PENDIENTES.md.
+
+## O-20261221-1 · Completar la tarea 7: nada repetido en todo el contenido
+
+Estado: cumplida
+> (21/12/2026) A la pregunta «¿Sigo con la tarea 7 en el resto del contenido o paso a la 8?»: «Completa la 7»
+Fuente: docs/PENDIENTES.md (tarea 7, Todo nuevo y original, nada repetido, y el recuento de frases repetidas entre semanas), assets/content/ (asambleas, láminas, gramatica, curriculo, biblioteca, registro, leccions, unidades_mes).
+- [x] Ninguna frase inglesa de cinco palabras o más que ve o escucha el niño o la familia se repite entre dos semanas, unidades, cuentos o fichas distintas de todo assets/content/
+  Evidencia: tools/check_nada_repetido.py, en tools/generadores_al_dia.sh, da OK (antes 180 repetidas). Las frases cambiadas viven en tools/escenas/biblioteca_propias.py (52 de la biblioteca), tools/escenas/microcuentos_propios.py (13 de los microcuentos), tools/gen_hogar.py (retos de casa sin repetir) y tools/gen_leccions.py (la capa de más no adelanta la frase del mes siguiente).
+- [x] Las escenas siguen sin ninguna pregunta ni paso de Lúa repetido
+  Evidencia: tools/check_escenas.py.

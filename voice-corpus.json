@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-21T05:53:48Z",
- "entries": 62149,
+ "generatedAt": "2026-12-21T06:12:42Z",
+ "entries": 62424,
  "byStyle": {
   "child": 5287,
   "slow": 11756,
-  "tutor": 45106
+  "tutor": 45381
  },
  "byLang": {
-  "en": 28252,
-  "es": 16946,
-  "gl": 16951
+  "en": 28315,
+  "es": 17052,
+  "gl": 17057
  },
  "corpus": [
   {
@@ -405,7 +405,7 @@
    "style": "child",
    "text": "Put the apple.",
    "speech": "Put the apple.",
-   "source": "leccions/curso_0_2/curso_0_2.04.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.05.1/capa/nucleo",
    "pack": false
   },
   {
@@ -451,6 +451,15 @@
    "text": "Look! Touch the chicken.",
    "speech": "Look! Touch the chicken.",
    "source": "2_3.abril.s4/p1",
+   "pack": false
+  },
+  {
+   "id": "en_child_01f625c5_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Look up! What brings the rain?",
+   "speech": "Look up! What brings the rain?",
+   "source": "3_4.abril.s1/d4/pregunta",
    "pack": false
   },
   {
@@ -2322,7 +2331,7 @@
    "style": "child",
    "text": "Tap the glass gently now!",
    "speech": "Tap the glass gently now!",
-   "source": "leccions/curso_3_4/curso_3_4.08.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.09.1/capa/nucleo",
    "pack": false
   },
   {
@@ -3582,7 +3591,7 @@
    "style": "child",
    "text": "Watch the paper windmill spin!",
    "speech": "Watch the paper windmill spin!",
-   "source": "leccions/curso_4_5/curso_4_5.06.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.07.1/capa/nucleo",
    "pack": false
   },
   {
@@ -3906,7 +3915,7 @@
    "style": "child",
    "text": "Close your eyes, listen with me.",
    "speech": "Close your eyes, listen with me.",
-   "source": "leccions/curso_5_6/curso_5_6.04.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/nucleo",
    "pack": false
   },
   {
@@ -4113,7 +4122,7 @@
    "style": "child",
    "text": "Can you shine the bright torch?",
    "speech": "Can you shine the bright torch?",
-   "source": "leccions/curso_5_6/curso_5_6.01.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.02.1/capa/nucleo",
    "pack": false
   },
   {
@@ -8505,7 +8514,7 @@
    "style": "child",
    "text": "Drop the nut!",
    "speech": "Drop the nut!",
-   "source": "leccions/curso_2_3/curso_2_3.03.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.04.1/capa/nucleo",
    "pack": false
   },
   {
@@ -8748,7 +8757,7 @@
    "style": "child",
    "text": "Roll the ball!",
    "speech": "Roll the ball!",
-   "source": "leccions/curso_0_2/curso_0_2.09.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.10.1/capa/nucleo",
    "pack": false
   },
   {
@@ -9045,7 +9054,7 @@
    "style": "child",
    "text": "Cold apple!",
    "speech": "Cold apple!",
-   "source": "leccions/curso_0_2/curso_0_2.05.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.06.1/capa/nucleo",
    "pack": false
   },
   {
@@ -11385,7 +11394,7 @@
    "style": "child",
    "text": "Cut an apple!",
    "speech": "Cut an apple!",
-   "source": "leccions/curso_2_3/curso_2_3.05.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.06.1/capa/nucleo",
    "pack": false
   },
   {
@@ -14589,7 +14598,7 @@
    "style": "child",
    "text": "Water on hands.",
    "speech": "Water on hands.",
-   "source": "leccions/curso_2_3/curso_2_3.06.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.07.1/capa/nucleo",
    "pack": false
   },
   {
@@ -15354,7 +15363,7 @@
    "style": "child",
    "text": "Flash once for yes, twice no!",
    "speech": "Flash once for yes, twice no!",
-   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/nucleo",
    "pack": false
   },
   {
@@ -15759,7 +15768,7 @@
    "style": "child",
    "text": "This big leaf.",
    "speech": "This big leaf.",
-   "source": "leccions/curso_0_2/curso_0_2.03.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.04.1/capa/nucleo",
    "pack": false
   },
   {
@@ -17172,7 +17181,7 @@
    "style": "child",
    "text": "One big bubble!",
    "speech": "One big bubble!",
-   "source": "leccions/curso_0_2/curso_0_2.06.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.07.1/capa/nucleo",
    "pack": false
   },
   {
@@ -17181,7 +17190,7 @@
    "style": "child",
    "text": "Hide the treasure under a chair!",
    "speech": "Hide the treasure under a chair!",
-   "source": "leccions/curso_5_6/curso_5_6.06.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.07.1/capa/nucleo",
    "pack": false
   },
   {
@@ -18792,7 +18801,7 @@
    "style": "child",
    "text": "Look in the soup spoon!",
    "speech": "Look in the soup spoon!",
-   "source": "leccions/curso_3_4/curso_3_4.09.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.10.1/capa/nucleo",
    "pack": false
   },
   {
@@ -19413,7 +19422,7 @@
    "style": "child",
    "text": "Pull the string tight!",
    "speech": "Pull the string tight!",
-   "source": "leccions/curso_3_4/curso_3_4.03.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.04.1/capa/nucleo",
    "pack": false
   },
   {
@@ -20565,7 +20574,7 @@
    "style": "child",
    "text": "Look at the wet mud!",
    "speech": "Look at the wet mud!",
-   "source": "leccions/curso_4_5/curso_4_5.05.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/nucleo",
    "pack": false
   },
   {
@@ -21753,7 +21762,7 @@
    "style": "child",
    "text": "Soap on hands.",
    "speech": "Soap on hands.",
-   "source": "leccions/curso_0_2/curso_0_2.07.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.08.1/capa/nucleo",
    "pack": false
   },
   {
@@ -21933,7 +21942,7 @@
    "style": "child",
    "text": "Blow the straw and listen close!",
    "speech": "Blow the straw and listen close!",
-   "source": "leccions/curso_5_6/curso_5_6.09.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.10.1/capa/nucleo",
    "pack": false
   },
   {
@@ -21978,7 +21987,7 @@
    "style": "child",
    "text": "Shine the torch low!",
    "speech": "Shine the torch low!",
-   "source": "leccions/curso_3_4/curso_3_4.04.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.05.1/capa/nucleo",
    "pack": false
   },
   {
@@ -22140,7 +22149,7 @@
    "style": "child",
    "text": "It is water.",
    "speech": "It is water.",
-   "source": "leccions/curso_0_2/curso_0_2.01.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.02.1/capa/nucleo",
    "pack": false
   },
   {
@@ -22239,7 +22248,7 @@
    "style": "child",
    "text": "Big stone, small leaf.",
    "speech": "Big stone, small leaf.",
-   "source": "leccions/curso_2_3/curso_2_3.02.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.03.1/capa/nucleo",
    "pack": false
   },
   {
@@ -24363,7 +24372,7 @@
    "style": "child",
    "text": "Always squeeze soft bread.",
    "speech": "Always squeeze soft bread.",
-   "source": "leccions/curso_2_3/curso_2_3.04.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.05.1/capa/nucleo",
    "pack": false
   },
   {
@@ -25731,7 +25740,7 @@
    "style": "child",
    "text": "Hold this teddy with me!",
    "speech": "Hold this teddy with me!",
-   "source": "leccions/curso_4_5/curso_4_5.04.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/nucleo",
    "pack": false
   },
   {
@@ -30510,7 +30519,7 @@
    "style": "child",
    "text": "Who runs very fast?",
    "speech": "Who runs very fast?",
-   "source": "leccions/curso_2_3/curso_2_3.08.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.09.1/capa/nucleo",
    "pack": false
   },
   {
@@ -30681,7 +30690,7 @@
    "style": "child",
    "text": "Where is light?",
    "speech": "Where is light?",
-   "source": "leccions/curso_0_2/curso_0_2.08.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.09.1/capa/nucleo",
    "pack": false
   },
   {
@@ -31005,7 +31014,7 @@
    "style": "child",
    "text": "At night, look up!",
    "speech": "At night, look up!",
-   "source": "leccions/curso_2_3/curso_2_3.09.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.10.1/capa/nucleo",
    "pack": false
   },
   {
@@ -31032,7 +31041,7 @@
    "style": "child",
    "text": "Pack books and coat into suitcase!",
    "speech": "Pack books and coat into suitcase!",
-   "source": "leccions/curso_5_6/curso_5_6.07.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/nucleo",
    "pack": false
   },
   {
@@ -31806,7 +31815,7 @@
    "style": "child",
    "text": "Look through the magic lens!",
    "speech": "Look through the magic lens!",
-   "source": "leccions/curso_4_5/curso_4_5.03.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.04.1/capa/nucleo",
    "pack": false
   },
   {
@@ -32103,7 +32112,7 @@
    "style": "child",
    "text": "A big leaf.",
    "speech": "A big leaf.",
-   "source": "leccions/curso_0_2/curso_0_2.02.4/capa/mais",
+   "source": "leccions/curso_0_2/curso_0_2.03.1/capa/nucleo",
    "pack": false
   },
   {
@@ -32553,7 +32562,7 @@
    "style": "child",
    "text": "Look out into the sky!",
    "speech": "Look out into the sky!",
-   "source": "leccions/curso_4_5/curso_4_5.09.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/nucleo",
    "pack": false
   },
   {
@@ -35460,7 +35469,7 @@
    "style": "child",
    "text": "Push the fast train!",
    "speech": "Push the fast train!",
-   "source": "leccions/curso_3_4/curso_3_4.02.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.03.1/capa/nucleo",
    "pack": false
   },
   {
@@ -36936,7 +36945,7 @@
    "style": "child",
    "text": "Where is the water jug?",
    "speech": "Where is the water jug?",
-   "source": "leccions/curso_3_4/curso_3_4.07.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.08.1/capa/nucleo",
    "pack": false
   },
   {
@@ -37746,7 +37755,7 @@
    "style": "child",
    "text": "Fold a paper plane with care.",
    "speech": "Fold a paper plane with care.",
-   "source": "leccions/curso_5_6/curso_5_6.05.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.06.1/capa/nucleo",
    "pack": false
   },
   {
@@ -38016,7 +38025,7 @@
    "style": "child",
    "text": "Yesterday we painted a colour circle.",
    "speech": "Yesterday we painted a colour circle.",
-   "source": "leccions/curso_5_6/curso_5_6.03.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.04.1/capa/nucleo",
    "pack": false
   },
   {
@@ -38835,7 +38844,7 @@
    "style": "child",
    "text": "Listen to the rain tube!",
    "speech": "Listen to the rain tube!",
-   "source": "leccions/curso_4_5/curso_4_5.07.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.08.1/capa/nucleo",
    "pack": false
   },
   {
@@ -40383,7 +40392,7 @@
    "style": "child",
    "text": "We're going to see the sun.",
    "speech": "We're going to see the sun.",
-   "source": "leccions/curso_4_5/curso_4_5.08.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/nucleo",
    "pack": false
   },
   {
@@ -40806,7 +40815,7 @@
    "style": "child",
    "text": "We make a long row.",
    "speech": "We make a long row.",
-   "source": "leccions/curso_3_4/curso_3_4.01.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.02.1/capa/nucleo",
    "pack": false
   },
   {
@@ -40942,15 +40951,6 @@
    "text": "The blue sea. Touch blue.",
    "speech": "The blue sea. Touch blue.",
    "source": "0_2.xuno.s2/p3",
-   "pack": false
-  },
-  {
-   "id": "en_child_dca8154a_26",
-   "lang": "en",
-   "style": "child",
-   "text": "Where does rain come from?",
-   "speech": "Where does rain come from?",
-   "source": "3_4.abril.s1/d4/pregunta",
    "pack": false
   },
   {
@@ -43704,7 +43704,7 @@
    "style": "child",
    "text": "Ice is always cold.",
    "speech": "Ice is always cold.",
-   "source": "leccions/curso_3_4/curso_3_4.05.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.06.1/capa/nucleo",
    "pack": false
   },
   {
@@ -44514,7 +44514,7 @@
    "style": "child",
    "text": "Where is wet towel?",
    "speech": "Where is wet towel?",
-   "source": "leccions/curso_2_3/curso_2_3.07.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.08.1/capa/nucleo",
    "pack": false
   },
   {
@@ -44784,7 +44784,7 @@
    "style": "child",
    "text": "Where does your heart beat?",
    "speech": "Where does your heart beat?",
-   "source": "leccions/curso_4_5/curso_4_5.01.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.02.1/capa/nucleo",
    "pack": false
   },
   {
@@ -45315,7 +45315,7 @@
    "style": "child",
    "text": "Count the teddy legs carefully.",
    "speech": "Count the teddy legs carefully.",
-   "source": "leccions/curso_4_5/curso_4_5.02.4/capa/mais",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/nucleo",
    "pack": false
   },
   {
@@ -45702,7 +45702,7 @@
    "style": "child",
    "text": "We are painting one paper side.",
    "speech": "We are painting one paper side.",
-   "source": "leccions/curso_5_6/curso_5_6.02.4/capa/mais",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/nucleo",
    "pack": false
   },
   {
@@ -45882,7 +45882,7 @@
    "style": "child",
    "text": "This is my boat.",
    "speech": "This is my boat.",
-   "source": "leccions/curso_2_3/curso_2_3.01.4/capa/mais",
+   "source": "leccions/curso_2_3/curso_2_3.02.1/capa/nucleo",
    "pack": false
   },
   {
@@ -47592,7 +47592,7 @@
    "style": "child",
    "text": "There is one big plate.",
    "speech": "There is one big plate.",
-   "source": "leccions/curso_3_4/curso_3_4.06.4/capa/mais",
+   "source": "leccions/curso_3_4/curso_3_4.07.1/capa/nucleo",
    "pack": false
   },
   {
@@ -48411,7 +48411,7 @@
    "style": "slow",
    "text": "Put the apple.",
    "speech": "Put the apple.",
-   "source": "leccions/curso_0_2/curso_0_2.04.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.05.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -48475,6 +48475,15 @@
    "text": "clause",
    "speech": "clause",
    "source": "corpus/2140/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_01f625c5_30",
+   "lang": "en",
+   "style": "slow",
+   "text": "Look up! What brings the rain?",
+   "speech": "Look up! What brings the rain?",
+   "source": "3_4.abril.s1/d4/pregunta/slow",
    "pack": false
   },
   {
@@ -52326,7 +52335,7 @@
    "style": "slow",
    "text": "Tap the glass gently now!",
    "speech": "Tap the glass gently now!",
-   "source": "leccions/curso_3_4/curso_3_4.08.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.09.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -55566,7 +55575,7 @@
    "style": "slow",
    "text": "Watch the paper windmill spin!",
    "speech": "Watch the paper windmill spin!",
-   "source": "leccions/curso_4_5/curso_4_5.06.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.07.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -56187,7 +56196,7 @@
    "style": "slow",
    "text": "Close your eyes, listen with me.",
    "speech": "Close your eyes, listen with me.",
-   "source": "leccions/curso_5_6/curso_5_6.04.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -56583,7 +56592,7 @@
    "style": "slow",
    "text": "Can you shine the bright torch?",
    "speech": "Can you shine the bright torch?",
-   "source": "leccions/curso_5_6/curso_5_6.01.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.02.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -65988,7 +65997,7 @@
    "style": "slow",
    "text": "Drop the nut!",
    "speech": "Drop the nut!",
-   "source": "leccions/curso_2_3/curso_2_3.03.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.04.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -66564,7 +66573,7 @@
    "style": "slow",
    "text": "Roll the ball!",
    "speech": "Roll the ball!",
-   "source": "leccions/curso_0_2/curso_0_2.09.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.10.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -67194,7 +67203,7 @@
    "style": "slow",
    "text": "Cold apple!",
    "speech": "Cold apple!",
-   "source": "leccions/curso_0_2/curso_0_2.05.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.06.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -72198,7 +72207,7 @@
    "style": "slow",
    "text": "Cut an apple!",
    "speech": "Cut an apple!",
-   "source": "leccions/curso_2_3/curso_2_3.05.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.06.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -79812,7 +79821,7 @@
    "style": "slow",
    "text": "Water on hands.",
    "speech": "Water on hands.",
-   "source": "leccions/curso_2_3/curso_2_3.06.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.07.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -81468,7 +81477,7 @@
    "style": "slow",
    "text": "Flash once for yes, twice no!",
    "speech": "Flash once for yes, twice no!",
-   "source": "leccions/curso_5_6/curso_5_6.08.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -82386,7 +82395,7 @@
    "style": "slow",
    "text": "This big leaf.",
    "speech": "This big leaf.",
-   "source": "leccions/curso_0_2/curso_0_2.03.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.04.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -85518,7 +85527,7 @@
    "style": "slow",
    "text": "One big bubble!",
    "speech": "One big bubble!",
-   "source": "leccions/curso_0_2/curso_0_2.06.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.07.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -85545,7 +85554,7 @@
    "style": "slow",
    "text": "Hide the treasure under a chair!",
    "speech": "Hide the treasure under a chair!",
-   "source": "leccions/curso_5_6/curso_5_6.06.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.07.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -89424,7 +89433,7 @@
    "style": "slow",
    "text": "Look in the soup spoon!",
    "speech": "Look in the soup spoon!",
-   "source": "leccions/curso_3_4/curso_3_4.09.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.10.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -90702,7 +90711,7 @@
    "style": "slow",
    "text": "Pull the string tight!",
    "speech": "Pull the string tight!",
-   "source": "leccions/curso_3_4/curso_3_4.03.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.04.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -93042,7 +93051,7 @@
    "style": "slow",
    "text": "Look at the wet mud!",
    "speech": "Look at the wet mud!",
-   "source": "leccions/curso_4_5/curso_4_5.05.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -95607,7 +95616,7 @@
    "style": "slow",
    "text": "Soap on hands.",
    "speech": "Soap on hands.",
-   "source": "leccions/curso_0_2/curso_0_2.07.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.08.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -96003,7 +96012,7 @@
    "style": "slow",
    "text": "Blow the straw and listen close!",
    "speech": "Blow the straw and listen close!",
-   "source": "leccions/curso_5_6/curso_5_6.09.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.10.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -96075,7 +96084,7 @@
    "style": "slow",
    "text": "Shine the torch low!",
    "speech": "Shine the torch low!",
-   "source": "leccions/curso_3_4/curso_3_4.04.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.05.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -96462,7 +96471,7 @@
    "style": "slow",
    "text": "It is water.",
    "speech": "It is water.",
-   "source": "leccions/curso_0_2/curso_0_2.01.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.02.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -96687,7 +96696,7 @@
    "style": "slow",
    "text": "Big stone, small leaf.",
    "speech": "Big stone, small leaf.",
-   "source": "leccions/curso_2_3/curso_2_3.02.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.03.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -101034,7 +101043,7 @@
    "style": "slow",
    "text": "Always squeeze soft bread.",
    "speech": "Always squeeze soft bread.",
-   "source": "leccions/curso_2_3/curso_2_3.04.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.05.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -103905,7 +103914,7 @@
    "style": "slow",
    "text": "Hold this teddy with me!",
    "speech": "Hold this teddy with me!",
-   "source": "leccions/curso_4_5/curso_4_5.04.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -114975,7 +114984,7 @@
    "style": "slow",
    "text": "Who runs very fast?",
    "speech": "Who runs very fast?",
-   "source": "leccions/curso_2_3/curso_2_3.08.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.09.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -115263,7 +115272,7 @@
    "style": "slow",
    "text": "Where is light?",
    "speech": "Where is light?",
-   "source": "leccions/curso_0_2/curso_0_2.08.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.09.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -115974,7 +115983,7 @@
    "style": "slow",
    "text": "At night, look up!",
    "speech": "At night, look up!",
-   "source": "leccions/curso_2_3/curso_2_3.09.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.10.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -116001,7 +116010,7 @@
    "style": "slow",
    "text": "Pack books and coat into suitcase!",
    "speech": "Pack books and coat into suitcase!",
-   "source": "leccions/curso_5_6/curso_5_6.07.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -117837,7 +117846,7 @@
    "style": "slow",
    "text": "Look through the magic lens!",
    "speech": "Look through the magic lens!",
-   "source": "leccions/curso_4_5/curso_4_5.03.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.04.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -118512,7 +118521,7 @@
    "style": "slow",
    "text": "A big leaf.",
    "speech": "A big leaf.",
-   "source": "leccions/curso_0_2/curso_0_2.02.4/capa/mais/slow",
+   "source": "leccions/curso_0_2/curso_0_2.03.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -119511,7 +119520,7 @@
    "style": "slow",
    "text": "Look out into the sky!",
    "speech": "Look out into the sky!",
-   "source": "leccions/curso_4_5/curso_4_5.09.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -126657,7 +126666,7 @@
    "style": "slow",
    "text": "Push the fast train!",
    "speech": "Push the fast train!",
-   "source": "leccions/curso_3_4/curso_3_4.02.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.03.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -130113,7 +130122,7 @@
    "style": "slow",
    "text": "Where is the water jug?",
    "speech": "Where is the water jug?",
-   "source": "leccions/curso_3_4/curso_3_4.07.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.08.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -131958,7 +131967,7 @@
    "style": "slow",
    "text": "Fold a paper plane with care.",
    "speech": "Fold a paper plane with care.",
-   "source": "leccions/curso_5_6/curso_5_6.05.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.06.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -132606,7 +132615,7 @@
    "style": "slow",
    "text": "Yesterday we painted a colour circle.",
    "speech": "Yesterday we painted a colour circle.",
-   "source": "leccions/curso_5_6/curso_5_6.03.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.04.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -134442,7 +134451,7 @@
    "style": "slow",
    "text": "Listen to the rain tube!",
    "speech": "Listen to the rain tube!",
-   "source": "leccions/curso_4_5/curso_4_5.07.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.08.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -137556,7 +137565,7 @@
    "style": "slow",
    "text": "We're going to see the sun.",
    "speech": "We're going to see the sun.",
-   "source": "leccions/curso_4_5/curso_4_5.08.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.09.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -138465,7 +138474,7 @@
    "style": "slow",
    "text": "We make a long row.",
    "speech": "We make a long row.",
-   "source": "leccions/curso_3_4/curso_3_4.01.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.02.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -138781,15 +138790,6 @@
    "text": "upgrade",
    "speech": "upgrade",
    "source": "corpus/3955/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_dca8154a_26",
-   "lang": "en",
-   "style": "slow",
-   "text": "Where does rain come from?",
-   "speech": "Where does rain come from?",
-   "source": "3_4.abril.s1/d4/pregunta/slow",
    "pack": false
   },
   {
@@ -144864,7 +144864,7 @@
    "style": "slow",
    "text": "Ice is always cold.",
    "speech": "Ice is always cold.",
-   "source": "leccions/curso_3_4/curso_3_4.05.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.06.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -146493,7 +146493,7 @@
    "style": "slow",
    "text": "Where is wet towel?",
    "speech": "Where is wet towel?",
-   "source": "leccions/curso_2_3/curso_2_3.07.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.08.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -147105,7 +147105,7 @@
    "style": "slow",
    "text": "Where does your heart beat?",
    "speech": "Where does your heart beat?",
-   "source": "leccions/curso_4_5/curso_4_5.01.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.02.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -148275,7 +148275,7 @@
    "style": "slow",
    "text": "Count the teddy legs carefully.",
    "speech": "Count the teddy legs carefully.",
-   "source": "leccions/curso_4_5/curso_4_5.02.4/capa/mais/slow",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -149229,7 +149229,7 @@
    "style": "slow",
    "text": "We are painting one paper side.",
    "speech": "We are painting one paper side.",
-   "source": "leccions/curso_5_6/curso_5_6.02.4/capa/mais/slow",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -149589,7 +149589,7 @@
    "style": "slow",
    "text": "This is my boat.",
    "speech": "This is my boat.",
-   "source": "leccions/curso_2_3/curso_2_3.01.4/capa/mais/slow",
+   "source": "leccions/curso_2_3/curso_2_3.02.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -153126,7 +153126,7 @@
    "style": "slow",
    "text": "There is one big plate.",
    "speech": "There is one big plate.",
-   "source": "leccions/curso_3_4/curso_3_4.06.4/capa/mais/slow",
+   "source": "leccions/curso_3_4/curso_3_4.07.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -154414,6 +154414,15 @@
    "text": "One step, two steps",
    "speech": "One step, two steps",
    "source": "tpr.4_5.outubro/s4/2_3.outubro.s4.one-step-two-steps",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_0381dafd_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes! The lost sheep! It has a blue ribbon!",
+   "speech": "Yes! The lost sheep! It has a blue ribbon!",
+   "source": "microcuento.curso_4_5.08/1/recast.sinala",
    "pack": false
   },
   {
@@ -157297,6 +157306,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_0a3e1fce_33",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the snack box? Touch it!",
+   "speech": "Where is the snack box? Touch it!",
+   "source": "biblioteca/HIS-050",
+   "pack": false
+  },
+  {
    "id": "en_tutor_0a447e92_27",
    "lang": "en",
    "style": "tutor",
@@ -157936,6 +157954,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_0bc41039_32",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Rub, rub, rub! Make big bubbles!",
+   "speech": "Rub, rub, rub! Make big bubbles!",
+   "source": "biblioteca/HIS-039",
+   "pack": false
+  },
+  {
    "id": "en_tutor_0bce8969_31",
    "lang": "en",
    "style": "tutor",
@@ -158131,6 +158158,15 @@
    "text": "The poor kitten was cold and wet.",
    "speech": "The poor kitten was cold and wet.",
    "source": "corpus/638/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_0c6b085c_32",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Do you sleep with a cat at home?",
+   "speech": "Do you sleep with a cat at home?",
+   "source": "biblioteca/HIS-047",
    "pack": false
   },
   {
@@ -160507,6 +160543,15 @@
    "text": "Yes, a drawing! A drawing of the butterfly.",
    "speech": "Yes, a drawing! A drawing of the butterfly.",
    "source": "biblioteca/HIS-086",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_12487360_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the apple in the straw? Touch it!",
+   "speech": "Where is the apple in the straw? Touch it!",
+   "source": "biblioteca/HIS-025",
    "pack": false
   },
   {
@@ -163651,6 +163696,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_19ac3291_52",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you swim your fingers like the fish? Swim, swim!",
+   "speech": "Can you swim your fingers like the fish? Swim, swim!",
+   "source": "biblioteca/HIS-017",
+   "pack": false
+  },
+  {
    "id": "en_tutor_19ae7ff4_11",
    "lang": "en",
    "style": "tutor",
@@ -164323,6 +164377,15 @@
    "text": "The casualty department was busy all night.",
    "speech": "The casualty department was busy all night.",
    "source": "corpus/3143/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_1bb9f860_40",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Stretch up high to the top of the slide!",
+   "speech": "Stretch up high to the top of the slide!",
+   "source": "biblioteca/HIS-049",
    "pack": false
   },
   {
@@ -165271,6 +165334,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_1e8faa89_44",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Tiptoe! Yes, Lúa carries the tray on tiptoe.",
+   "speech": "Tiptoe! Yes, Lúa carries the tray on tiptoe.",
+   "source": "biblioteca/HIS-069",
+   "pack": false
+  },
+  {
    "id": "en_tutor_1e97f54e_29",
    "lang": "en",
    "style": "tutor",
@@ -165280,12 +165352,30 @@
    "pack": false
   },
   {
+   "id": "en_tutor_1ea6c508_32",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is Lúa running? Touch Lúa!",
+   "speech": "Where is Lúa running? Touch Lúa!",
+   "source": "biblioteca/HIS-045",
+   "pack": false
+  },
+  {
    "id": "en_tutor_1eaf5d21_67",
    "lang": "en",
    "style": "tutor",
    "text": "Where is the little dog? Under the table or on the chair? Touch it!",
    "speech": "Where is the little dog? Under the table or on the chair? Touch it!",
    "source": "biblioteca/HIS-081",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_1eb6783c_45",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Let's knock on the basket! Knock, knock! Tap!",
+   "speech": "Let's knock on the basket! Knock, knock! Tap!",
+   "source": "biblioteca/HIS-027",
    "pack": false
   },
   {
@@ -166801,6 +166891,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_233751ba_36",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is Lúa at the gate? Touch Lúa!",
+   "speech": "Where is Lúa at the gate? Touch Lúa!",
+   "source": "biblioteca/HIS-053",
+   "pack": false
+  },
+  {
    "id": "en_tutor_23397551_22",
    "lang": "en",
    "style": "tutor",
@@ -168097,6 +168196,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_26742650_40",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the cat in the straw? Touch it!",
+   "speech": "Where is the cat in the straw? Touch it!",
+   "source": "biblioteca/HIS-047",
+   "pack": false
+  },
+  {
    "id": "en_tutor_268b8063_28",
    "lang": "en",
    "style": "tutor",
@@ -168526,6 +168634,15 @@
    "text": "The puppy rolled over to have its belly rubbed.",
    "speech": "The puppy rolled over to have its belly rubbed.",
    "source": "corpus/3089/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_274e2d8d_39",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you swim like the little blue fish?",
+   "speech": "Can you swim like the little blue fish?",
+   "source": "microcuento.curso_2_3.10/2/triada.achegar",
    "pack": false
   },
   {
@@ -168976,6 +169093,15 @@
    "text": "If you fold it, both halves match",
    "speech": "If you fold it, both halves match",
    "source": "tpr.5_6.marzo/s2/5_6.marzo.s2.if-you-fold-it-both-halves-match",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_2849cda8_33",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Hungry! Yes, Lúa needs her spoon.",
+   "speech": "Hungry! Yes, Lúa needs her spoon.",
+   "source": "biblioteca/HIS-063",
    "pack": false
   },
   {
@@ -169597,6 +169723,15 @@
    "text": "Look, Lúa counts the leaves. One, two, three…",
    "speech": "Look, Lúa counts the leaves. One, two, three…",
    "source": "microcuento.curso_5_6.02/3/recast.silencio",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_29da45ca_45",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the box under the blanket? Touch it!",
+   "speech": "Where is the box under the blanket? Touch it!",
+   "source": "biblioteca/HIS-051",
    "pack": false
   },
   {
@@ -171081,7 +171216,7 @@
    "style": "tutor",
    "text": "Do you jump in puddles?",
    "speech": "Do you jump in puddles?",
-   "source": "microcuento.curso_3_4.05/3/triada.achegar",
+   "source": "biblioteca/HIS-042",
    "pack": false
   },
   {
@@ -173290,6 +173425,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_32d3c390_35",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Run like the dog! Run, run... stop!",
+   "speech": "Run like the dog! Run, run... stop!",
+   "source": "biblioteca/HIS-041",
+   "pack": false
+  },
+  {
    "id": "en_tutor_32d4ef53_11",
    "lang": "en",
    "style": "tutor",
@@ -173323,6 +173467,15 @@
    "text": "We had dinner at a fish restaurant.",
    "speech": "We had dinner at a fish restaurant.",
    "source": "corpus/1754/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_32deb0d3_41",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the ball on the slide? Touch it!",
+   "speech": "Where is the ball on the slide? Touch it!",
+   "source": "biblioteca/HIS-049",
    "pack": false
   },
   {
@@ -174550,6 +174703,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_3663b456_55",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the chestnut inside the spiky shell? Touch it!",
+   "speech": "Where is the chestnut inside the spiky shell? Touch it!",
+   "source": "microcuento.curso_5_6.03/3/triada.sinalar",
+   "pack": false
+  },
+  {
    "id": "en_tutor_366ed85d_28",
    "lang": "en",
    "style": "tutor",
@@ -175171,6 +175333,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_38356c93_31",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Do you eat apples on the train?",
+   "speech": "Do you eat apples on the train?",
+   "source": "biblioteca/HIS-028",
+   "pack": false
+  },
+  {
    "id": "en_tutor_38566893_22",
    "lang": "en",
    "style": "tutor",
@@ -175276,6 +175447,15 @@
    "text": "The police officer helped us cross the road.",
    "speech": "The police officer helped us cross the road.",
    "source": "corpus/586/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_38992690_32",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Oh! Mud on my hands! Wash, wash!",
+   "speech": "Oh! Mud on my hands! Wash, wash!",
+   "source": "biblioteca/HIS-034",
    "pack": false
   },
   {
@@ -175621,6 +175801,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_39747560_49",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where are the waves coming? Touch the fast waves!",
+   "speech": "Where are the waves coming? Touch the fast waves!",
+   "source": "microcuento.curso_4_5.10/2/triada.sinalar",
+   "pack": false
+  },
+  {
    "id": "en_tutor_3979410e_11",
    "lang": "en",
    "style": "tutor",
@@ -175861,6 +176050,15 @@
    "text": "The children behaved very well on the trip.",
    "speech": "The children behaved very well on the trip.",
    "source": "corpus/2090/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_3a46ffb9_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you hop like the boat? Hop, hop, stop!",
+   "speech": "Can you hop like the boat? Hop, hop, stop!",
+   "source": "biblioteca/HIS-018",
    "pack": false
   },
   {
@@ -178555,6 +178753,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_410ae6b1_33",
+   "lang": "en",
+   "style": "tutor",
+   "text": "What is moving in the tall grass?",
+   "speech": "What is moving in the tall grass?",
+   "source": "microcuento.curso_5_6.08/2/casa",
+   "pack": false
+  },
+  {
    "id": "en_tutor_4117c005_56",
    "lang": "en",
    "style": "tutor",
@@ -179362,6 +179569,15 @@
    "text": "Play is fundamental for children's learning.",
    "speech": "Play is fundamental for children's learning.",
    "source": "corpus/2430/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_42ee04e6_38",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Clap! Where is the box? Touch the box!",
+   "speech": "Clap! Where is the box? Touch the box!",
+   "source": "biblioteca/HIS-054",
    "pack": false
   },
   {
@@ -182884,6 +183100,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_4cad0ef0_47",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look! The sheep and Lúa splash! Splash, splash!",
+   "speech": "Look! The sheep and Lúa splash! Splash, splash!",
+   "source": "biblioteca/HIS-014",
+   "pack": false
+  },
+  {
    "id": "en_tutor_4cadc5db_9",
    "lang": "en",
    "style": "tutor",
@@ -183118,6 +183343,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_4d65509f_28",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, a box! Clap, clap, box!",
+   "speech": "Yes, a box! Clap, clap, box!",
+   "source": "biblioteca/HIS-054",
+   "pack": false
+  },
+  {
    "id": "en_tutor_4d6580ba_36",
    "lang": "en",
    "style": "tutor",
@@ -183241,6 +183475,15 @@
    "text": "Do you run fast?",
    "speech": "Do you run fast?",
    "source": "biblioteca/HIS-045",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_4de4402e_46",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you splash like the thirsty sheep? Splash!",
+   "speech": "Can you splash like the thirsty sheep? Splash!",
+   "source": "biblioteca/HIS-014",
    "pack": false
   },
   {
@@ -184801,6 +185044,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_51d1bc90_53",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look closely! Which leg is hurt? Touch the dog's leg!",
+   "speech": "Look closely! Which leg is hurt? Touch the dog's leg!",
+   "source": "biblioteca/HIS-071",
+   "pack": false
+  },
+  {
    "id": "en_tutor_51d3016c_31",
    "lang": "en",
    "style": "tutor",
@@ -186205,6 +186457,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_5505b763_48",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the lost sheep? Touch the little sheep!",
+   "speech": "Where is the lost sheep? Touch the little sheep!",
+   "source": "microcuento.curso_4_5.08/1/triada.sinalar",
+   "pack": false
+  },
+  {
    "id": "en_tutor_550c0af1_19",
    "lang": "en",
    "style": "tutor",
@@ -187228,6 +187489,15 @@
    "text": "Clap pattern",
    "speech": "Clap pattern",
    "source": "tpr.4_5.outubro/s4/4_5.outubro.s4.clap-pattern",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_57f4ba99_39",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you run after the red leaf? Whoosh!",
+   "speech": "Can you run after the red leaf? Whoosh!",
+   "source": "microcuento.curso_3_4.02/2/triada.achegar",
    "pack": false
   },
   {
@@ -188920,6 +189190,15 @@
    "text": "Baby spoon",
    "speech": "Baby spoon",
    "source": "tpr.0_2.marzo/s2/0_2.marzo.s2.baby-spoon",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_5c34ba87_44",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you wave hello to the duck? Hello, duck!",
+   "speech": "Can you wave hello to the duck? Hello, duck!",
+   "source": "microcuento.curso_3_4.01/1/triada.imitar",
    "pack": false
   },
   {
@@ -192613,6 +192892,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_654cf34c_38",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the dog? Stop, dog! Touch it!",
+   "speech": "Where is the dog? Stop, dog! Touch it!",
+   "source": "biblioteca/HIS-042",
+   "pack": false
+  },
+  {
    "id": "en_tutor_654d378f_41",
    "lang": "en",
    "style": "tutor",
@@ -194635,6 +194923,15 @@
    "text": "Are you hungry at snack time?",
    "speech": "Are you hungry at snack time?",
    "source": "biblioteca/HIS-050",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_6a0bc66b_48",
+   "lang": "en",
+   "style": "tutor",
+   "text": "The bridge! They cross the little wooden bridge!",
+   "speech": "The bridge! They cross the little wooden bridge!",
+   "source": "microcuento.curso_5_6.04/3/recast.linguaCasa",
    "pack": false
   },
   {
@@ -199431,7 +199728,7 @@
    "style": "tutor",
    "text": "Do you splash in the bath, like the little fish?",
    "speech": "Do you splash in the bath, like the little fish?",
-   "source": "microcuento.curso_2_3.10/2/triada.achegar",
+   "source": "biblioteca/HIS-001",
    "pack": false
   },
   {
@@ -201865,6 +202162,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_7b6211e2_51",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Look, Lúa gives the squirrel a chestnut. Thank you!",
+   "speech": "Look, Lúa gives the squirrel a chestnut. Thank you!",
+   "source": "microcuento.curso_4_5.02/4/recast.silencio",
+   "pack": false
+  },
+  {
    "id": "en_tutor_7b71b577_12",
    "lang": "en",
    "style": "tutor",
@@ -203728,12 +204034,30 @@
    "pack": false
   },
   {
+   "id": "en_tutor_7ffb4f4c_34",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the warm bread? Touch it!",
+   "speech": "Where is the warm bread? Touch it!",
+   "source": "biblioteca/HIS-029",
+   "pack": false
+  },
+  {
    "id": "en_tutor_8008ee2a_23",
    "lang": "en",
    "style": "tutor",
    "text": "It's raining! Boots on!",
    "speech": "It's raining! Boots on!",
    "source": "registro/frase.steam_mes.STEAM-4_5-06.01",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_800f1e47_36",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the wet dog? Touch the dog!",
+   "speech": "Where is the wet dog? Touch the dog!",
+   "source": "biblioteca/HIS-046",
    "pack": false
   },
   {
@@ -204214,6 +204538,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_811c4d2e_38",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Tiptoe to the toy dog! Tiptoe, tiptoe!",
+   "speech": "Tiptoe to the toy dog! Tiptoe, tiptoe!",
+   "source": "biblioteca/HIS-044",
+   "pack": false
+  },
+  {
    "id": "en_tutor_811fd957_67",
    "lang": "en",
    "style": "tutor",
@@ -204562,6 +204895,15 @@
    "text": "Do you like bubbles in your bath?",
    "speech": "Do you like bubbles in your bath?",
    "source": "microcuento.curso_2_3.09/2/triada.achegar",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_81fbde1d_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the apple on the train? Touch it!",
+   "speech": "Where is the apple on the train? Touch it!",
+   "source": "biblioteca/HIS-028",
    "pack": false
   },
   {
@@ -207346,6 +207688,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_886df7e7_40",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the paper boat? Touch the boat!",
+   "speech": "Where is the paper boat? Touch the boat!",
+   "source": "biblioteca/HIS-018",
+   "pack": false
+  },
+  {
    "id": "en_tutor_88762147_29",
    "lang": "en",
    "style": "tutor",
@@ -208387,6 +208738,15 @@
    "text": "Planet care",
    "speech": "Planet care",
    "source": "tpr.5_6.abril/s3/5_6.abril.s3.planet-care",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_8b18039c_38",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Do you wash your hands before you eat?",
+   "speech": "Do you wash your hands before you eat?",
+   "source": "biblioteca/HIS-033",
    "pack": false
   },
   {
@@ -209808,7 +210168,7 @@
    "style": "tutor",
    "text": "Where is the dog? Touch the dog!",
    "speech": "Where is the dog? Touch the dog!",
-   "source": "microcuento.curso_4_5.09/2/triada.sinalar",
+   "source": "biblioteca/HIS-041",
    "pack": false
   },
   {
@@ -210826,6 +211186,15 @@
    "text": "Where is the little sheep?",
    "speech": "Where is the little sheep?",
    "source": "microcuento.curso_3_4.08/2/casa",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_91172e38_48",
+   "lang": "en",
+   "style": "tutor",
+   "text": "What do you pack in your suitcase for a holiday?",
+   "speech": "What do you pack in your suitcase for a holiday?",
+   "source": "biblioteca/HIS-096",
    "pack": false
   },
   {
@@ -214309,6 +214678,15 @@
    "text": "Soft and warm, gentle little arms!",
    "speech": "Soft and warm, gentle little arms!",
    "source": "registro/frase.xogo.xogo_06_masaxe_72bpm",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_99f07a8e_39",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes! The apple! The apple in the straw!",
+   "speech": "Yes! The apple! The apple in the straw!",
+   "source": "biblioteca/HIS-025",
    "pack": false
   },
   {
@@ -220963,6 +221341,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_aab52386_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you walk your wet paws? Pat, pat, pat!",
+   "speech": "Can you walk your wet paws? Pat, pat, pat!",
+   "source": "biblioteca/HIS-015",
+   "pack": false
+  },
+  {
    "id": "en_tutor_aac01e45_38",
    "lang": "en",
    "style": "tutor",
@@ -226845,7 +227232,7 @@
    "style": "tutor",
    "text": "Do you see squirrels in the park?",
    "speech": "Do you see squirrels in the park?",
-   "source": "microcuento.curso_4_5.02/3/triada.achegar",
+   "source": "biblioteca/HIS-008",
    "pack": false
   },
   {
@@ -228379,6 +228766,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_bdd6dc03_37",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the towel up high? Touch it!",
+   "speech": "Where is the towel up high? Touch it!",
+   "source": "biblioteca/HIS-038",
+   "pack": false
+  },
+  {
    "id": "en_tutor_bddae4b1_29",
    "lang": "en",
    "style": "tutor",
@@ -229762,15 +230158,6 @@
    "text": "It seldom snows in Galicia.",
    "speech": "It seldom snows in Galicia.",
    "source": "corpus/3799/frase",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_c13e2956_21",
-   "lang": "en",
-   "style": "tutor",
-   "text": "What is in the grass?",
-   "speech": "What is in the grass?",
-   "source": "microcuento.curso_5_6.08/2/casa",
    "pack": false
   },
   {
@@ -232942,6 +233329,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_c8cfc45c_40",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you hop like a big drop? Plop, plop!",
+   "speech": "Can you hop like a big drop? Plop, plop!",
+   "source": "biblioteca/HIS-023",
+   "pack": false
+  },
+  {
    "id": "en_tutor_c8d547a1_29",
    "lang": "en",
    "style": "tutor",
@@ -233398,6 +233794,15 @@
    "text": "Look at the ducks!",
    "speech": "Look at the ducks!",
    "source": "tpr.3_4.novembro/s1/2_3.novembro.s1.look-at-the-ducks",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_ca36ad12_25",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, rub! Bubbles fly up!",
+   "speech": "Yes, rub! Bubbles fly up!",
+   "source": "biblioteca/HIS-039",
    "pack": false
   },
   {
@@ -234226,6 +234631,15 @@
    "text": "I didn't mean to offend you.",
    "speech": "I didn't mean to offend you.",
    "source": "corpus/2639/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_cc29971b_41",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where are the bubbles? Touch the bubbles!",
+   "speech": "Where are the bubbles? Touch the bubbles!",
+   "source": "biblioteca/HIS-039",
    "pack": false
   },
   {
@@ -236956,6 +237370,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_d292845a_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the ball rolling? Touch the ball!",
+   "speech": "Where is the ball rolling? Touch the ball!",
+   "source": "biblioteca/HIS-055",
+   "pack": false
+  },
+  {
    "id": "en_tutor_d29538e3_62",
    "lang": "en",
    "style": "tutor",
@@ -237163,6 +237586,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_d2ed48ce_36",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Tiptoe! The cat is sleepy! Shh, shh!",
+   "speech": "Tiptoe! The cat is sleepy! Shh, shh!",
+   "source": "biblioteca/HIS-040",
+   "pack": false
+  },
+  {
    "id": "en_tutor_d2f3a142_39",
    "lang": "en",
    "style": "tutor",
@@ -237286,6 +237718,15 @@
    "text": "Oh! The snake is alive!",
    "speech": "Oh! The snake is alive!",
    "source": "registro/frase.lua.5_6.08.4",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_d32ac08f_45",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you fall like the leaf? Down, down, down!",
+   "speech": "Can you fall like the leaf? Down, down, down!",
+   "source": "biblioteca/HIS-019",
    "pack": false
   },
   {
@@ -237826,6 +238267,15 @@
    "text": "Plants make sugar by photosynthesis.",
    "speech": "Plants make sugar by photosynthesis.",
    "source": "corpus/3897/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_d4a924fe_47",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you walk your fingers to the stone? Tiptoe!",
+   "speech": "Can you walk your fingers to the stone? Tiptoe!",
+   "source": "biblioteca/HIS-021",
    "pack": false
   },
   {
@@ -238870,6 +239320,15 @@
    "text": "Look! What can you see?",
    "speech": "Look! What can you see?",
    "source": "sesion45/conto",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_d766bbd0_43",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the water for the hands? Touch it!",
+   "speech": "Where is the water for the hands? Touch it!",
+   "source": "biblioteca/HIS-033",
    "pack": false
   },
   {
@@ -240007,6 +240466,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_da79ba0e_42",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the dog with long ears? Touch it!",
+   "speech": "Where is the dog with long ears? Touch it!",
+   "source": "microcuento.curso_4_5.09/2/triada.sinalar",
+   "pack": false
+  },
+  {
    "id": "en_tutor_da9c8949_42",
    "lang": "en",
    "style": "tutor",
@@ -240247,6 +240715,15 @@
    "text": "Look, Lúa walks carefully. Careful, careful!",
    "speech": "Look, Lúa walks carefully. Careful, careful!",
    "source": "microcuento.curso_5_6.05/2/recast.silencio",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_db431608_41",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Do you jump in puddles with your friends?",
+   "speech": "Do you jump in puddles with your friends?",
+   "source": "microcuento.curso_3_4.05/3/triada.achegar",
    "pack": false
   },
   {
@@ -242572,6 +243049,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_e1658269_31",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Is your dog wet after the bath?",
+   "speech": "Is your dog wet after the bath?",
+   "source": "biblioteca/HIS-046",
+   "pack": false
+  },
+  {
    "id": "en_tutor_e184c08b_19",
    "lang": "en",
    "style": "tutor",
@@ -244525,6 +245011,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_e665f479_51",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, yellow! Mix bright yellow with blue for green.",
+   "speech": "Yes, yellow! Mix bright yellow with blue for green.",
+   "source": "biblioteca/HIS-087",
+   "pack": false
+  },
+  {
    "id": "en_tutor_e67b6302_12",
    "lang": "en",
    "style": "tutor",
@@ -245614,6 +246109,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_e991a4d1_45",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you hop like the train? Choo, choo, stop!",
+   "speech": "Can you hop like the train? Choo, choo, stop!",
+   "source": "biblioteca/HIS-028",
+   "pack": false
+  },
+  {
    "id": "en_tutor_e99651c0_12",
    "lang": "en",
    "style": "tutor",
@@ -245944,6 +246448,15 @@
    "text": "The school was evacuated during the fire drill.",
    "speech": "The school was evacuated during the fire drill.",
    "source": "corpus/3353/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_ea3d4638_28",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, wash! Wash the mud off!",
+   "speech": "Yes, wash! Wash the mud off!",
+   "source": "biblioteca/HIS-034",
    "pack": false
   },
   {
@@ -248104,6 +248617,15 @@
    "text": "Look, Lúa tiptoes slowly. Tiptoe, tiptoe... stop.",
    "speech": "Look, Lúa tiptoes slowly. Tiptoe, tiptoe... stop.",
    "source": "biblioteca/HIS-099",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_f012c4e7_34",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Tiptoe after the ball! Stop, ball!",
+   "speech": "Tiptoe after the ball! Stop, ball!",
+   "source": "biblioteca/HIS-055",
    "pack": false
   },
   {
@@ -251401,6 +251923,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_f886656b_28",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, go! Float, ball, float!",
+   "speech": "Yes, go! Float, ball, float!",
+   "source": "biblioteca/HIS-052",
+   "pack": false
+  },
+  {
    "id": "en_tutor_f897d586_43",
    "lang": "en",
    "style": "tutor",
@@ -252814,6 +253345,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_fc78e2cf_41",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the ball in the water? Touch it!",
+   "speech": "Where is the ball in the water? Touch it!",
+   "source": "biblioteca/HIS-052",
+   "pack": false
+  },
+  {
    "id": "en_tutor_fc91a013_53",
    "lang": "en",
    "style": "tutor",
@@ -253552,6 +254092,15 @@
    "pack": false
   },
   {
+   "id": "en_tutor_fe4de0b6_36",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Yes, ball! The ball is in the water!",
+   "speech": "Yes, ball! The ball is in the water!",
+   "source": "biblioteca/HIS-052",
+   "pack": false
+  },
+  {
    "id": "en_tutor_fe4f6118_40",
    "lang": "en",
    "style": "tutor",
@@ -253666,6 +254215,24 @@
    "text": "The story has a tragic ending.",
    "speech": "The story has a tragic ending.",
    "source": "corpus/3933/frase",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_fea1bdf4_41",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Where is the soap for the baby? Touch it!",
+   "speech": "Where is the soap for the baby? Touch it!",
+   "source": "biblioteca/HIS-035",
+   "pack": false
+  },
+  {
+   "id": "en_tutor_fea44850_39",
+   "lang": "en",
+   "style": "tutor",
+   "text": "Can you climb a tree like the squirrel?",
+   "speech": "Can you climb a tree like the squirrel?",
+   "source": "microcuento.curso_4_5.02/3/triada.achegar",
    "pack": false
   },
   {
@@ -254878,6 +255445,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_00b6582d_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡De puntillas tras la pelota! ¡Para, pelota!",
+   "speech": "¡De puntillas tras la pelota! ¡Para, pelota!",
+   "source": "biblioteca/HIS-055/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_00bc16c6_22",
    "lang": "es",
    "style": "tutor",
@@ -254959,6 +255535,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_00e31b16_46",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: frío, fría y abrigo. Toca: frío, fría.",
+   "speech": "Pareja: frío, fría y abrigo. Toca: frío, fría.",
+   "source": "2_3.decembro.s3/p5/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_00e60c1f_40",
    "lang": "es",
    "style": "tutor",
@@ -254992,6 +255577,15 @@
    "text": "Crecer desde el suelo despacio",
    "speech": "Crecer desde el suelo despacio",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_00f168e0_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: silla. ¿Qué hacemos?",
+   "speech": "Mira: silla. ¿Qué hacemos?",
+   "source": "4_5.setembro.s1/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -256633,6 +257227,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_039f47e4_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Por dónde rueda la pelota? ¡Toca la pelota!",
+   "speech": "¿Por dónde rueda la pelota? ¡Toca la pelota!",
+   "source": "biblioteca/HIS-055/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_03a4906c_16",
    "lang": "es",
    "style": "tutor",
@@ -256756,6 +257359,15 @@
    "text": "Pulpo",
    "speech": "Pulpo",
    "source": "tpr.3_4.xuno/s3/3_4.xuno.s3.octopus/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_03bea24f_33",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, una caja! ¡Plas, plas, caja!",
+   "speech": "¡Sí, una caja! ¡Plas, plas, caja!",
+   "source": "biblioteca/HIS-054/significado",
    "pack": true
   },
   {
@@ -257899,15 +258511,6 @@
    "text": "Dibujar",
    "speech": "Dibujar",
    "source": "tpr.3_4.marzo/s2/3_4.xaneiro.s4.draw/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_058fd0f2_29",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Qué comes tú en la merienda?",
-   "speech": "¿Qué comes tú en la merienda?",
-   "source": "biblioteca/HIS-033/significado",
    "pack": true
   },
   {
@@ -260301,6 +260904,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_09569c50_53",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes nadar con los dedos como el pez? ¡Nada, nada!",
+   "speech": "¿Puedes nadar con los dedos como el pez? ¡Nada, nada!",
+   "source": "biblioteca/HIS-017/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_09595e17_16",
    "lang": "es",
    "style": "tutor",
@@ -260499,6 +261111,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_09a6e729_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: fuego. ¿Qué hay ahí?",
+   "speech": "Mira: fuego. ¿Qué hay ahí?",
+   "source": "3_4.novembro.s2/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_09ac6d0b_13",
    "lang": "es",
    "style": "tutor",
@@ -260541,6 +261162,15 @@
    "text": "Manos a las mejillas: ¡Ohhh!",
    "speech": "Manos a las mejillas: ¡Ohhh!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_09caf9db_38",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: grande y pelota. Toca: grande.",
+   "speech": "Pareja: grande y pelota. Toca: grande.",
+   "source": "2_3.setembro.s2/p7/significado",
    "pack": true
   },
   {
@@ -261867,6 +262497,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_0bb3cd78_53",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: grande. Busca al lado y toca: pequeño, pequeña.",
+   "speech": "Mira: grande. Busca al lado y toca: pequeño, pequeña.",
+   "source": "2_3.setembro.s2/p8/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_0bbf906a_49",
    "lang": "es",
    "style": "tutor",
@@ -262521,6 +263160,15 @@
    "text": "Negro brillante",
    "speech": "Negro brillante",
    "source": "tpr.4_5.abril/s2/4_5.abril.s2.glossy-black/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_0ce6412c_45",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: rojo, roja y tarta. Toca: rojo, roja.",
+   "speech": "Pareja: rojo, roja y tarta. Toca: rojo, roja.",
+   "source": "2_3.marzo.s4/p7/significado",
    "pack": true
   },
   {
@@ -265179,6 +265827,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_116d81f3_32",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: manzana. ¿De qué color es?",
+   "speech": "Mira: manzana. ¿De qué color es?",
+   "source": "2_3.marzo.s2/d3/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_116e36d2_42",
    "lang": "es",
    "style": "tutor",
@@ -267573,6 +268230,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_152b6432_38",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: fiesta y regalo. Toca: fiesta.",
+   "speech": "Pareja: fiesta y regalo. Toca: fiesta.",
+   "source": "5_6.decembro.s4/p4/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_152bcde9_32",
    "lang": "es",
    "style": "tutor",
@@ -268653,6 +269319,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_175b3679_43",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la manzana en la paja? ¡Tócala!",
+   "speech": "¿Dónde está la manzana en la paja? ¡Tócala!",
+   "source": "biblioteca/HIS-025/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_17663fc2_4",
    "lang": "es",
    "style": "tutor",
@@ -269118,6 +269793,15 @@
    "text": "Llevar con cuidado",
    "speech": "Llevar con cuidado",
    "source": "tpr.2_3.setembro/s3/2_3.setembro.s3.carry-carefully/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_187fee53_23",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: rey. ¿Dónde está?",
+   "speech": "Mira: rey. ¿Dónde está?",
+   "source": "4_5.febreiro.s2/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -271938,6 +272622,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_1ceeb7c0_34",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, frotar! ¡Las burbujas vuelan!",
+   "speech": "¡Sí, frotar! ¡Las burbujas vuelan!",
+   "source": "biblioteca/HIS-039/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_1cf73341_3",
    "lang": "es",
    "style": "tutor",
@@ -272637,6 +273330,15 @@
    "text": "Volver",
    "speech": "Volver",
    "source": "tpr.3_4.xuno/s4/3_4.xuno.s4.return/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_1df80ad5_46",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira! ¡La oveja y Lúa chapotean! ¡Chap, chap!",
+   "speech": "¡Mira! ¡La oveja y Lúa chapotean! ¡Chap, chap!",
+   "source": "biblioteca/HIS-014/significado",
    "pack": true
   },
   {
@@ -274485,6 +275187,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_20ed5035_39",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: esperar y girar. Toca: esperar.",
+   "speech": "Pareja: esperar y girar. Toca: esperar.",
+   "source": "5_6.maio.s2/p6/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_20f0833b_15",
    "lang": "es",
    "style": "tutor",
@@ -274895,6 +275606,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_21b760a0_43",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la manzana en el tren? ¡Tócala!",
+   "speech": "¿Dónde está la manzana en el tren? ¡Tócala!",
+   "source": "biblioteca/HIS-028/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_21c1cf9a_44",
    "lang": "es",
    "style": "tutor",
@@ -274928,6 +275648,15 @@
    "text": "Ponte botas, mantenlas limpias.",
    "speech": "Ponte botas, mantenlas limpias.",
    "source": "gramatica/curso_4_5/2/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_21ccd63f_32",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Tú duermes con un gato en casa?",
+   "speech": "¿Tú duermes con un gato en casa?",
+   "source": "biblioteca/HIS-047/significado",
    "pack": true
   },
   {
@@ -275156,6 +275885,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_224c2c98_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, lavar! ¡Lava el barro!",
+   "speech": "¡Sí, lavar! ¡Lava el barro!",
+   "source": "biblioteca/HIS-034/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_22510bef_27",
    "lang": "es",
    "style": "tutor",
@@ -275216,6 +275954,15 @@
    "text": "Fresco de la granja",
    "speech": "Fresco de la granja",
    "source": "tpr.4_5.marzo/s4/4_5.marzo.s4.fresh-from-the-farm/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_22653cd1_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, pelota! ¡La pelota está en el agua!",
+   "speech": "¡Sí, pelota! ¡La pelota está en el agua!",
+   "source": "biblioteca/HIS-052/significado",
    "pack": true
   },
   {
@@ -275396,6 +276143,15 @@
    "text": "¿Tienes una piedra en casa?",
    "speech": "¿Tienes una piedra en casa?",
    "source": "biblioteca/HIS-020/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_22a801d2_46",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes saltar como el barco? ¡Hop, hop, para!",
+   "speech": "¿Puedes saltar como el barco? ¡Hop, hop, para!",
+   "source": "biblioteca/HIS-018/significado",
    "pack": true
   },
   {
@@ -276862,6 +277618,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_24f51253_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: rodillas y pies. Toca: rodillas.",
+   "speech": "Pareja: rodillas y pies. Toca: rodillas.",
+   "source": "3_4.outubro.s1/p7/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_24f5921e_5",
    "lang": "es",
    "style": "tutor",
@@ -277799,6 +278564,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_26754dea_49",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes saltar como una gota grande? ¡Plof, plof!",
+   "speech": "¿Puedes saltar como una gota grande? ¡Plof, plof!",
+   "source": "biblioteca/HIS-023/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_2677c264_33",
    "lang": "es",
    "style": "tutor",
@@ -278255,6 +279029,15 @@
    "text": "El rey lleva una corona. ¿Dónde está la corona?",
    "speech": "El rey lleva una corona. ¿Dónde está la corona?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_26e71507_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: abrigo. ¿Qué hay ahí?",
+   "speech": "Mira: abrigo. ¿Qué hay ahí?",
+   "source": "4_5.decembro.s4/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -279613,6 +280396,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_28df2283_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el perro? ¡Para, perro! ¡Tócalo!",
+   "speech": "¿Dónde está el perro? ¡Para, perro! ¡Tócalo!",
+   "source": "biblioteca/HIS-042/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_28e107b2_50",
    "lang": "es",
    "style": "tutor",
@@ -280132,6 +280924,24 @@
    "text": "Derretirse",
    "speech": "Derretirse",
    "source": "tpr.4_5.decembro/s1/3_4.decembro.s1.melt/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_29b206f1_34",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Por dónde corre Lúa? ¡Toca a Lúa!",
+   "speech": "¿Por dónde corre Lúa? ¡Toca a Lúa!",
+   "source": "biblioteca/HIS-045/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_29bc72d4_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Acción: girar. ¿Con qué?",
+   "speech": "Acción: girar. ¿Con qué?",
+   "source": "4_5.febreiro.s3/d3/pregunta/significado",
    "pack": true
   },
   {
@@ -282790,15 +283600,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_2e8c3e96_19",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Qué hay en hierba?",
-   "speech": "¿Qué hay en hierba?",
-   "source": "2_3.abril.s1/d2/pregunta/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_2e8cf58e_122",
    "lang": "es",
    "style": "tutor",
@@ -283408,6 +284209,15 @@
    "text": "Pisa despacio, no derrames el agua",
    "speech": "Pisa despacio, no derrames el agua",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_2fb9a493_31",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Acción: amigo, amiga. ¿Con qué?",
+   "speech": "Acción: amigo, amiga. ¿Con qué?",
+   "source": "3_4.xuno.s4/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -285967,6 +286777,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_33df0218_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡De puntillas! ¡El gato tiene sueño! ¡Shh, shh!",
+   "speech": "¡De puntillas! ¡El gato tiene sueño! ¡Shh, shh!",
+   "source": "biblioteca/HIS-040/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_33e36cfb_31",
    "lang": "es",
    "style": "tutor",
@@ -286153,15 +286972,6 @@
    "text": "Señalar con el dedo mientras se nombra ayuda más que repetir la palabra varias veces.",
    "speech": "Señalar con el dedo mientras se nombra ayuda más que repetir la palabra varias veces.",
    "source": "aula.conto.01/afirmaciones/afirmacion_02/enunciado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_343fb732_31",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Comes manzanas en la merienda?",
-   "speech": "¿Comes manzanas en la merienda?",
-   "source": "biblioteca/HIS-028/significado",
    "pack": true
   },
   {
@@ -287020,6 +287830,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_35d001c4_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Acción: plástico. ¿Con qué?",
+   "speech": "Acción: plástico. ¿Con qué?",
+   "source": "5_6.abril.s3/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_35d33291_34",
    "lang": "es",
    "style": "tutor",
@@ -287695,6 +288514,15 @@
    "text": "Las manos en el agua. ¿Están mojadas o secas?",
    "speech": "Las manos en el agua. ¿Están mojadas o secas?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_36b04c6e_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Vamos a llamar a la cesta! ¡Toc, toc! ¡Tap!",
+   "speech": "¡Vamos a llamar a la cesta! ¡Toc, toc! ¡Tap!",
+   "source": "biblioteca/HIS-027/significado",
    "pack": true
   },
   {
@@ -288541,6 +289369,15 @@
    "text": "Limpio, limpia",
    "speech": "Limpio, limpia",
    "source": "tpr.2_3.setembro/s3/3_4.maio.s1.clean/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_38144e8b_32",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: sol y hierba. Toca: sol.",
+   "speech": "Pareja: sol y hierba. Toca: sol.",
+   "source": "2_3.abril.s1/p7/significado",
    "pack": true
   },
   {
@@ -291325,6 +292162,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_3c91e27e_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Qué metes en la maleta para las vacaciones?",
+   "speech": "¿Qué metes en la maleta para las vacaciones?",
+   "source": "biblioteca/HIS-096/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_3c96ba32_48",
    "lang": "es",
    "style": "tutor",
@@ -292990,6 +293836,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_3f390567_34",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: rey y princesa. Toca: rey.",
+   "speech": "Pareja: rey y princesa. Toca: rey.",
+   "source": "5_6.xaneiro.s4/p7/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_3f3aa280_67",
    "lang": "es",
    "style": "tutor",
@@ -293602,6 +294457,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_40567150_39",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Tu perro está mojado después del baño?",
+   "speech": "¿Tu perro está mojado después del baño?",
+   "source": "biblioteca/HIS-046/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_4056a5d1_6",
    "lang": "es",
    "style": "tutor",
@@ -293914,6 +294778,15 @@
    "text": "¡Una castaña! ¡Salta, salta!",
    "speech": "¡Una castaña! ¡Salta, salta!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_40bc587f_46",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: vacaciones y verano. Toca: vacaciones.",
+   "speech": "Pareja: vacaciones y verano. Toca: vacaciones.",
+   "source": "3_4.xuno.s4/p4/significado",
    "pack": true
   },
   {
@@ -294898,6 +295771,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_428b6701_35",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Oh! ¡Barro en mis manos! ¡A lavar!",
+   "speech": "¡Oh! ¡Barro en mis manos! ¡A lavar!",
+   "source": "biblioteca/HIS-034/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_428da211_22",
    "lang": "es",
    "style": "tutor",
@@ -295066,6 +295948,15 @@
    "text": "Toalla de baño",
    "speech": "Toalla de baño",
    "source": "tpr.0_2.maio/s2/0_2.maio.s2.bath-towel/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_42d905b0_42",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la pelota en el agua? ¡Tócala!",
+   "speech": "¿Dónde está la pelota en el agua? ¡Tócala!",
+   "source": "biblioteca/HIS-052/significado",
    "pack": true
   },
   {
@@ -298624,6 +299515,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_483eb3cf_9",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Una nube.",
+   "speech": "Una nube.",
+   "source": "3_4.abril.s1/d4/respuesta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_48405926_42",
    "lang": "es",
    "style": "tutor",
@@ -299911,6 +300811,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_4a7c0771_33",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: pala y arena. Toca: pala.",
+   "speech": "Pareja: pala y arena. Toca: pala.",
+   "source": "4_5.xuno.s4/p8/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_4a7f1da8_56",
    "lang": "es",
    "style": "tutor",
@@ -300745,6 +301654,15 @@
    "text": "Rueda la pelota. ¿Aguanta la torre? Toca la pelota.",
    "speech": "Rueda la pelota. ¿Aguanta la torre? Toca la pelota.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_4bd0b608_52",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: plátano y amarillo, amarilla. Toca: plátano.",
+   "speech": "Pareja: plátano y amarillo, amarilla. Toca: plátano.",
+   "source": "2_3.marzo.s2/p7/significado",
    "pack": true
   },
   {
@@ -301765,6 +302683,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_4d9cbc05_31",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: calendario. ¿De quién es?",
+   "speech": "Mira: calendario. ¿De quién es?",
+   "source": "5_6.decembro.s3/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_4d9cfb8b_47",
    "lang": "es",
    "style": "tutor",
@@ -302611,6 +303538,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_4f0e1400_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Acción: cantar. ¿Con qué?",
+   "speech": "Acción: cantar. ¿Con qué?",
+   "source": "5_6.febreiro.s3/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_4f11fe39_12",
    "lang": "es",
    "style": "tutor",
@@ -303112,6 +304048,15 @@
    "text": "¡Mira! Toca: morado, morada.",
    "speech": "¡Mira! Toca: morado, morada.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_4fd451bc_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: ruedas. ¿Qué tiene?",
+   "speech": "Mira: ruedas. ¿Qué tiene?",
+   "source": "2_3.xaneiro.s1/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -303652,6 +304597,15 @@
    "text": "Con delicadeza, con delicadeza... una venda suave en tu pata.",
    "speech": "Con delicadeza, con delicadeza... una venda suave en tu pata.",
    "source": "biblioteca/HIS-070/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_50c95f6c_41",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está Lúa en la valla? ¡Toca a Lúa!",
+   "speech": "¿Dónde está Lúa en la valla? ¡Toca a Lúa!",
+   "source": "biblioteca/HIS-053/significado",
    "pack": true
   },
   {
@@ -304966,6 +305920,15 @@
    "text": "Barato va con...",
    "speech": "Barato va con...",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_53106d6c_38",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: sonreír y hola. Toca: sonreír.",
+   "speech": "Pareja: sonreír y hola. Toca: sonreír.",
+   "source": "0_2.xuno.s4/p3/significado",
    "pack": true
   },
   {
@@ -310126,6 +311089,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_5bd26156_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: máscara. ¿Qué tiene?",
+   "speech": "Mira: máscara. ¿Qué tiene?",
+   "source": "5_6.febreiro.s1/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_5bd4eab9_60",
    "lang": "es",
    "style": "tutor",
@@ -313294,6 +314266,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_60d2c813_54",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes caminar con las patas mojadas? ¡Pat, pat, pat!",
+   "speech": "¿Puedes caminar con las patas mojadas? ¡Pat, pat, pat!",
+   "source": "biblioteca/HIS-015/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_60d52287_16",
    "lang": "es",
    "style": "tutor",
@@ -314673,6 +315654,15 @@
    "text": "¿Qué pasa primero en el cuento?",
    "speech": "¿Qué pasa primero en el cuento?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_631ac552_28",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: disfraz. ¿De quién es?",
+   "speech": "Mira: disfraz. ¿De quién es?",
+   "source": "5_6.febreiro.s1/d3/pregunta/significado",
    "pack": true
   },
   {
@@ -316410,6 +317400,15 @@
    "text": "Protagonista",
    "speech": "Protagonista",
    "source": "tpr.5_6.xaneiro/s4/5_6.xaneiro.s4.hero/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_65f8b1e2_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: cera de colores. ¿De qué color es?",
+   "speech": "Mira: cera de colores. ¿De qué color es?",
+   "source": "3_4.marzo.s1/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -318852,6 +319851,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_6a0a04c4_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: música. ¿Qué hacemos?",
+   "speech": "Mira: música. ¿Qué hacemos?",
+   "source": "2_3.outubro.s4/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_6a0c4e96_41",
    "lang": "es",
    "style": "tutor",
@@ -319725,6 +320733,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_6b6c6185_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: león. ¿Dónde está?",
+   "speech": "Mira: león. ¿Dónde está?",
+   "source": "3_4.febreiro.s3/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_6b6cc445_32",
    "lang": "es",
    "style": "tutor",
@@ -319749,6 +320766,15 @@
    "text": "Porque el tubo es largo, y por eso el sonido es grave.",
    "speech": "Porque el tubo es largo, y por eso el sonido es grave.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_6b80cb7e_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: salpicar y agua. Toca: salpicar.",
+   "speech": "Pareja: salpicar y agua. Toca: salpicar.",
+   "source": "4_5.maio.s2/p9/significado",
    "pack": true
   },
   {
@@ -323066,6 +324092,15 @@
    "text": "Esterilla de yoga",
    "speech": "Esterilla de yoga",
    "source": "tpr.5_6.outubro/s3/5_6.outubro.s3.yoga-mat/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_70f0b51a_58",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: pequeño, pequeña y añadir. Toca: pequeño, pequeña.",
+   "speech": "Pareja: pequeño, pequeña y añadir. Toca: pequeño, pequeña.",
+   "source": "4_5.decembro.s2/p13/significado",
    "pack": true
   },
   {
@@ -326954,6 +327989,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_772ab02a_37",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Hambre! Sí, Lúa necesita su cuchara.",
+   "speech": "¡Hambre! Sí, Lúa necesita su cuchara.",
+   "source": "biblioteca/HIS-063/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_772bb25f_37",
    "lang": "es",
    "style": "tutor",
@@ -329677,12 +330721,12 @@
    "pack": true
   },
   {
-   "id": "es_tutor_7b99aff4_63",
+   "id": "es_tutor_7b9a96a9_38",
    "lang": "es",
    "style": "tutor",
-   "text": "¡Mira bien! ¿Qué pata está levantada? ¡Tócale la pata al perro!",
-   "speech": "¡Mira bien! ¿Qué pata está levantada? ¡Tócale la pata al perro!",
-   "source": "biblioteca/HIS-071/significado",
+   "text": "Pareja: tambor y compás. Toca: tambor.",
+   "speech": "Pareja: tambor y compás. Toca: tambor.",
+   "source": "4_5.outubro.s4/p6/significado",
    "pack": true
   },
   {
@@ -332125,6 +333169,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_7fa69dfd_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Palmas! ¿Dónde está la caja? ¡Toca la caja!",
+   "speech": "¡Palmas! ¿Dónde está la caja? ¡Toca la caja!",
+   "source": "biblioteca/HIS-054/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_7fa8a8ed_34",
    "lang": "es",
    "style": "tutor",
@@ -334340,6 +335393,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_83627136_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Comes manzanas en el tren?",
+   "speech": "¿Comes manzanas en el tren?",
+   "source": "biblioteca/HIS-028/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_836e7205_30",
    "lang": "es",
    "style": "tutor",
@@ -334607,6 +335669,15 @@
    "text": "Una flor amarilla huele bien. Toca oler.",
    "speech": "Una flor amarilla huele bien. Toca oler.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_83e89910_45",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la pelota en el tobogán? ¡Tócala!",
+   "speech": "¿Dónde está la pelota en el tobogán? ¡Tócala!",
+   "source": "biblioteca/HIS-049/significado",
    "pack": true
   },
   {
@@ -336832,6 +337903,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_87b2a132_53",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡De puntillas hasta el perro de trapo! ¡De puntillas!",
+   "speech": "¡De puntillas hasta el perro de trapo! ¡De puntillas!",
+   "source": "biblioteca/HIS-044/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_87b7fd41_4",
    "lang": "es",
    "style": "tutor",
@@ -337720,6 +338800,15 @@
    "text": "Es diciembre, un mes nuevo.",
    "speech": "Es diciembre, un mes nuevo.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_897688b0_37",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Estírate bien alto hasta el tobogán!",
+   "speech": "¡Estírate bien alto hasta el tobogán!",
+   "source": "biblioteca/HIS-049/significado",
    "pack": true
   },
   {
@@ -338830,6 +339919,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_8b86e51a_57",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: pequeño, pequeña y botar. Toca: pequeño, pequeña.",
+   "speech": "Pareja: pequeño, pequeña y botar. Toca: pequeño, pequeña.",
+   "source": "2_3.marzo.s3/p8/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_8b8b3d45_26",
    "lang": "es",
    "style": "tutor",
@@ -338899,6 +339997,15 @@
    "text": "¡Chip, chap, lluvia! ¡Salta en el charco!",
    "speech": "¡Chip, chap, lluvia! ¡Salta en el charco!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_8bab7982_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el gato en la paja? ¡Tócalo!",
+   "speech": "¿Dónde está el gato en la paja? ¡Tócalo!",
+   "source": "biblioteca/HIS-047/significado",
    "pack": true
   },
   {
@@ -341666,6 +342773,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_906cceb3_46",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde están las burbujas? ¡Toca las burbujas!",
+   "speech": "¿Dónde están las burbujas? ¡Toca las burbujas!",
+   "source": "biblioteca/HIS-039/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_9072c832_5",
    "lang": "es",
    "style": "tutor",
@@ -341828,6 +342944,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_90c7fc72_43",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la caja bajo la manta? ¡Tócala!",
+   "speech": "¿Dónde está la caja bajo la manta? ¡Tócala!",
+   "source": "biblioteca/HIS-051/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_90c8ed7e_35",
    "lang": "es",
    "style": "tutor",
@@ -341915,6 +343040,15 @@
    "text": "¡Mira mis dientes! Toca los dientes.",
    "speech": "¡Mira mis dientes! Toca los dientes.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_90f3d8b4_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: equipo. ¿De quién es?",
+   "speech": "Mira: equipo. ¿De quién es?",
+   "source": "5_6.setembro.s2/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -342725,6 +343859,15 @@
    "text": "¿Aquí tienes tu…?",
    "speech": "¿Aquí tienes tu…?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_923755e8_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes chapotear como la oveja con sed? ¡Chap!",
+   "speech": "¿Puedes chapotear como la oveja con sed? ¡Chap!",
+   "source": "biblioteca/HIS-014/significado",
    "pack": true
   },
   {
@@ -343598,6 +344741,15 @@
    "text": "Cebra",
    "speech": "Cebra",
    "source": "tpr.2_3.febreiro/s4/2_3.febreiro.s1.zebra/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_93c046f4_36",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: marrón y hoja. Toca: marrón.",
+   "speech": "Pareja: marrón y hoja. Toca: marrón.",
+   "source": "0_2.novembro.s2/p7/significado",
    "pack": true
   },
   {
@@ -346031,6 +347183,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_9792af1f_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el perro mojado? ¡Toca al perro!",
+   "speech": "¿Dónde está el perro mojado? ¡Toca al perro!",
+   "source": "biblioteca/HIS-046/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_97943c81_25",
    "lang": "es",
    "style": "tutor",
@@ -347795,6 +348956,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_9ad227cc_53",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡De puntillas! Sí, Lúa lleva la bandeja de puntillas.",
+   "speech": "¡De puntillas! Sí, Lúa lleva la bandeja de puntillas.",
+   "source": "biblioteca/HIS-069/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_9ad8ce50_59",
    "lang": "es",
    "style": "tutor",
@@ -348821,6 +349991,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_9c92f51d_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: fiesta. ¿De quién es?",
+   "speech": "Mira: fiesta. ¿De quién es?",
+   "source": "3_4.decembro.s4/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_9c93b844_15",
    "lang": "es",
    "style": "tutor",
@@ -349034,6 +350213,15 @@
    "text": "Canción de dos minutos",
    "speech": "Canción de dos minutos",
    "source": "tpr.2_3.maio/s2/2_3.maio.s2.timer-song/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_9d04eea9_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el agua para las manos? ¡Tócala!",
+   "speech": "¿Dónde está el agua para las manos? ¡Tócala!",
+   "source": "biblioteca/HIS-033/significado",
    "pack": true
   },
   {
@@ -351311,6 +352499,15 @@
    "text": "Sentarse y atar las botas imaginarias en silencio.",
    "speech": "Sentarse y atar las botas imaginarias en silencio.",
    "source": "asamblea.primeiro_ciclo.xaneiro.2_3_anos/fase/4/consigna",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_a09879d9_38",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: bailar y música. Toca: bailar.",
+   "speech": "Pareja: bailar y música. Toca: bailar.",
+   "source": "5_6.outubro.s3/p6/significado",
    "pack": true
   },
   {
@@ -355369,6 +356566,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_a748824b_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Acción: lavar. ¿Con qué?",
+   "speech": "Acción: lavar. ¿Con qué?",
+   "source": "2_3.maio.s1/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_a74d5601_39",
    "lang": "es",
    "style": "tutor",
@@ -355537,6 +356743,15 @@
    "text": "Antes va con...",
    "speech": "Antes va con...",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_a78e5ffe_42",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: salpicar y charco. Toca: salpicar.",
+   "speech": "Pareja: salpicar y charco. Toca: salpicar.",
+   "source": "2_3.decembro.s1/p9/significado",
    "pack": true
   },
   {
@@ -361918,6 +363133,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b28005c7_61",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes caminar con los dedos hasta la piedra? ¡De puntillas!",
+   "speech": "¿Puedes caminar con los dedos hasta la piedra? ¡De puntillas!",
+   "source": "biblioteca/HIS-021/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_b281be35_32",
    "lang": "es",
    "style": "tutor",
@@ -363277,6 +364501,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b4c24fb5_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: jabón. ¿Qué hacemos?",
+   "speech": "Mira: jabón. ¿Qué hacemos?",
+   "source": "3_4.maio.s1/d4/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_b4c8a267_14",
    "lang": "es",
    "style": "tutor",
@@ -363589,6 +364822,15 @@
    "text": "¿El hielo es caliente o frío?",
    "speech": "¿El hielo es caliente o frío?",
    "source": "tpr.4_5.decembro/s1/4_5.decembro.s1.is-ice-hot-or-cold/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_b5483d61_41",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí! ¡La manzana! ¡La manzana en la paja!",
+   "speech": "¡Sí! ¡La manzana! ¡La manzana en la paja!",
+   "source": "biblioteca/HIS-025/significado",
    "pack": true
   },
   {
@@ -364889,6 +366131,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b79437aa_63",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: contento, contenta y sonreír. Toca: contento, contenta.",
+   "speech": "Pareja: contento, contenta y sonreír. Toca: contento, contenta.",
+   "source": "4_5.setembro.s4/p12/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_b7950709_38",
    "lang": "es",
    "style": "tutor",
@@ -366146,15 +367397,6 @@
    "text": "Es una rueda de agua.",
    "speech": "Es una rueda de agua.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_b98cb680_36",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Tú te estiras cuando te despiertas?",
-   "speech": "¿Tú te estiras cuando te despiertas?",
-   "source": "biblioteca/HIS-047/significado",
    "pack": true
   },
   {
@@ -367526,6 +368768,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_bc04cd20_34",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira arriba! ¿Qué trae la lluvia?",
+   "speech": "¡Mira arriba! ¿Qué trae la lluvia?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_bc0ab949_30",
    "lang": "es",
    "style": "tutor",
@@ -367559,6 +368810,15 @@
    "text": "Señala los tres colores primarios listos en la paleta delante del papel.",
    "speech": "Señala los tres colores primarios listos en la paleta delante del papel.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_bc13d64b_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: árbol. ¿Qué hay ahí?",
+   "speech": "Mira: árbol. ¿Qué hay ahí?",
+   "source": "3_4.febreiro.s3/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -367658,6 +368918,15 @@
    "text": "¡Sol! ¡Sombrero puesto!",
    "speech": "¡Sol! ¡Sombrero puesto!",
    "source": "steam/STEAM-4_5-06/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_bc3ee305_33",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: cubo y arena. Toca: cubo.",
+   "speech": "Pareja: cubo y arena. Toca: cubo.",
+   "source": "4_5.xuno.s4/p7/significado",
    "pack": true
   },
   {
@@ -368747,6 +370016,15 @@
    "text": "Ordenar",
    "speech": "Ordenar",
    "source": "tpr.5_6.xaneiro/s4/5_6.xaneiro.s4.sequence/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_bdfa0771_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: cabeza. ¿Qué hacemos?",
+   "speech": "Mira: cabeza. ¿Qué hacemos?",
+   "source": "3_4.outubro.s1/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -374078,6 +375356,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_c729bd76_39",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: caliente y sol. Toca: caliente.",
+   "speech": "Pareja: caliente y sol. Toca: caliente.",
+   "source": "3_4.abril.s1/p5/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_c73454a1_34",
    "lang": "es",
    "style": "tutor",
@@ -375392,6 +376679,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_c932e493_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: semilla y tierra. Toca: semilla.",
+   "speech": "Pareja: semilla y tierra. Toca: semilla.",
+   "source": "3_4.abril.s2/p5/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_c9369676_7",
    "lang": "es",
    "style": "tutor",
@@ -375857,6 +377153,15 @@
    "text": "En casa, el osito se va a...",
    "speech": "En casa, el osito se va a...",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_c9d5031f_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Corre como el perro! Corre, corre... ¡para!",
+   "speech": "¡Corre como el perro! Corre, corre... ¡para!",
+   "source": "biblioteca/HIS-041/significado",
    "pack": true
   },
   {
@@ -377165,6 +378470,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_cbd62220_46",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el barco de papel? ¡Toca el barco!",
+   "speech": "¿Dónde está el barco de papel? ¡Toca el barco!",
+   "source": "biblioteca/HIS-018/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_cbd68b3a_7",
    "lang": "es",
    "style": "tutor",
@@ -377576,6 +378890,15 @@
    "text": "¿Por qué gira el molinillo?",
    "speech": "¿Por qué gira el molinillo?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_cc9e89af_31",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, va! ¡Flota, pelota, flota!",
+   "speech": "¡Sí, va! ¡Flota, pelota, flota!",
+   "source": "biblioteca/HIS-052/significado",
    "pack": true
   },
   {
@@ -379240,15 +380563,6 @@
    "text": "¡Mira! ¡Una manzana! La manzana cae. ¿Un mordisco para el caballo?",
    "speech": "¡Mira! ¡Una manzana! La manzana cae. ¿Un mordisco para el caballo?",
    "source": "biblioteca/HIS-025/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_cf91bfc8_23",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Qué desayunas en casa?",
-   "speech": "¿Qué desayunas en casa?",
-   "source": "biblioteca/HIS-096/significado",
    "pack": true
   },
   {
@@ -381772,6 +383086,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_d3dfc92b_35",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Te lavas las manos antes de comer?",
+   "speech": "¿Te lavas las manos antes de comer?",
+   "source": "biblioteca/HIS-033/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_d3e0e253_9",
    "lang": "es",
    "style": "tutor",
@@ -382102,6 +383425,15 @@
    "text": "Bisabuelos",
    "speech": "Bisabuelos",
    "source": "tpr.5_6.xaneiro/s3/5_6.xaneiro.s3.great-grandparents/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_d474c48b_48",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: manzana. Busca al lado y toca: rojo, roja.",
+   "speech": "Mira: manzana. Busca al lado y toca: rojo, roja.",
+   "source": "2_3.marzo.s2/p5/significado",
    "pack": true
   },
   {
@@ -382584,6 +383916,15 @@
    "text": "Quedarse",
    "speech": "Quedarse",
    "source": "tpr.2_3.decembro/s4/2_3.decembro.s4.stay/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_d54564d5_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: espejo. ¿Qué hacemos?",
+   "speech": "Mira: espejo. ¿Qué hacemos?",
+   "source": "5_6.marzo.s2/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -384450,6 +385791,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_d88bea69_32",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: sol y verano. Toca: sol.",
+   "speech": "Pareja: sol y verano. Toca: sol.",
+   "source": "5_6.xuno.s4/p10/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_d88d86df_8",
    "lang": "es",
    "style": "tutor",
@@ -384878,6 +386228,15 @@
    "style": "tutor",
    "text": "¡Sí, cae! ¡Cae, cae, hoja!",
    "speech": "¡Sí, cae! ¡Cae, cae, hoja!",
+   "source": "biblioteca/HIS-019/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_d970f295_41",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes caer como la hoja? ¡Abajo, abajo!",
+   "speech": "¿Puedes caer como la hoja? ¡Abajo, abajo!",
    "source": "biblioteca/HIS-019/significado",
    "pack": true
   },
@@ -385665,6 +387024,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_dacec540_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: hierba. ¿Qué hay ahí?",
+   "speech": "Mira: hierba. ¿Qué hay ahí?",
+   "source": "2_3.abril.s1/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_dad04e15_23",
    "lang": "es",
    "style": "tutor",
@@ -386085,6 +387453,15 @@
    "text": "Torre alta va con...",
    "speech": "Torre alta va con...",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_db7977bc_43",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el jabón para el bebé? ¡Tócalo!",
+   "speech": "¿Dónde está el jabón para el bebé? ¡Tócalo!",
+   "source": "biblioteca/HIS-035/significado",
    "pack": true
   },
   {
@@ -387942,6 +389319,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_def8056a_34",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: besar y bebé. Toca: besar.",
+   "speech": "Pareja: besar y bebé. Toca: besar.",
+   "source": "0_2.decembro.s4/p6/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_def8525a_19",
    "lang": "es",
    "style": "tutor",
@@ -388263,6 +389649,15 @@
    "text": "Sofá",
    "speech": "Sofá",
    "source": "tpr.3_4.xaneiro/s4/3_4.xaneiro.s4.sofa/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_df78f2cf_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la caja de la merienda? ¡Tócala!",
+   "speech": "¿Dónde está la caja de la merienda? ¡Tócala!",
+   "source": "biblioteca/HIS-050/significado",
    "pack": true
   },
   {
@@ -388869,6 +390264,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_e07d1022_29",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Acción: calcetines. ¿Con qué?",
+   "speech": "Acción: calcetines. ¿Con qué?",
+   "source": "2_3.maio.s4/d3/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_e0815b71_20",
    "lang": "es",
    "style": "tutor",
@@ -389046,6 +390450,15 @@
    "text": "En el recibidor de casa: el menor se quita la chaqueta con calma. En lugar de hacer preguntas directas, la madre acompaña el movimiento con ritmo: «Coat off, hang it up! ¡Muy bien, qué acogedora queda la entrada!»",
    "speech": "En el recibidor de casa: el menor se quita la chaqueta con calma. En lugar de hacer preguntas directas, la madre acompaña el movimiento con ritmo: «Coat off, hang it up! ¡Muy bien, qué acogedora queda la entrada!»",
    "source": "academy.segundo_ciclo.setembro.01/ejemploCotidiano",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e0bfb9b6_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: gallina. ¿Qué tiene?",
+   "speech": "Mira: gallina. ¿Qué tiene?",
+   "source": "2_3.abril.s4/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -390561,6 +391974,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_e357170a_45",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Puedes saltar como el tren? ¡Chu, chu, para!",
+   "speech": "¿Puedes saltar como el tren? ¡Chu, chu, para!",
+   "source": "biblioteca/HIS-028/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_e3575426_34",
    "lang": "es",
    "style": "tutor",
@@ -390576,6 +391998,15 @@
    "text": "Este árbol es más viejo que nuestros abuelos",
    "speech": "Este árbol es más viejo que nuestros abuelos",
    "source": "tpr.5_6.xaneiro/s1/5_6.xaneiro.s1.this-tree-is-older-than-our-grandparents/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e36505d0_34",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: libro y mesa. Toca: libro.",
+   "speech": "Pareja: libro y mesa. Toca: libro.",
+   "source": "4_5.setembro.s1/p8/significado",
    "pack": true
   },
   {
@@ -392262,6 +393693,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_e6616138_33",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: gorro y sol. Toca: gorro.",
+   "speech": "Pareja: gorro y sol. Toca: gorro.",
+   "source": "0_2.xuno.s3/p3/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_e661958f_7",
    "lang": "es",
    "style": "tutor",
@@ -392858,6 +394298,15 @@
    "text": "Cara sonriente",
    "speech": "Cara sonriente",
    "source": "tpr.0_2.setembro/s3/0_2.setembro.s3.smile-face/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e75542c3_37",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el pan caliente? ¡Tócalo!",
+   "speech": "¿Dónde está el pan caliente? ¡Tócalo!",
+   "source": "biblioteca/HIS-029/significado",
    "pack": true
   },
   {
@@ -395426,6 +396875,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_ebb230fc_59",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí, amarillo! Mezcla amarillo vivo con azul para el verde.",
+   "speech": "¡Sí, amarillo! Mezcla amarillo vivo con azul para el verde.",
+   "source": "biblioteca/HIS-087/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_ebb5cf72_18",
    "lang": "es",
    "style": "tutor",
@@ -397830,6 +399288,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_efff1702_32",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: baño y pato. Toca: baño.",
+   "speech": "Pareja: baño y pato. Toca: baño.",
+   "source": "3_4.maio.s2/p4/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_f0017a8a_64",
    "lang": "es",
    "style": "tutor",
@@ -398928,15 +400395,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_f209f9d4_28",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Tienes burbujas en tu baño?",
-   "speech": "¿Tienes burbujas en tu baño?",
-   "source": "biblioteca/HIS-046/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_f20afccf_8",
    "lang": "es",
    "style": "tutor",
@@ -399909,12 +401367,30 @@
    "pack": true
   },
   {
+   "id": "es_tutor_f3b52f59_38",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: música y bailar. Toca: música.",
+   "speech": "Pareja: música y bailar. Toca: música.",
+   "source": "2_3.outubro.s4/p6/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_f3b70155_21",
    "lang": "es",
    "style": "tutor",
    "text": "Luces en la oscuridad",
    "speech": "Luces en la oscuridad",
    "source": "tpr.4_5.decembro/s3/4_5.decembro.s3.lights-in-the-dark/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_f3b89e31_60",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira bien! ¿Qué pata está herida? ¡Tócale la pata al perro!",
+   "speech": "¡Mira bien! ¿Qué pata está herida? ¡Tócale la pata al perro!",
+   "source": "biblioteca/HIS-071/significado",
    "pack": true
   },
   {
@@ -400041,6 +401517,15 @@
    "text": "¡Mira! ¡Aquí está la manzana! En la paja. ¡Lista para morder!",
    "speech": "¡Mira! ¡Aquí está la manzana! En la paja. ¡Lista para morder!",
    "source": "biblioteca/HIS-025/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_f3e4cfea_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Frota, frota, frota! ¡Haz burbujas grandes!",
+   "speech": "¡Frota, frota, frota! ¡Haz burbujas grandes!",
+   "source": "biblioteca/HIS-039/significado",
    "pack": true
   },
   {
@@ -401202,6 +402687,15 @@
    "text": "¿Tú te frotas las manos con jabón?",
    "speech": "¿Tú te frotas las manos con jabón?",
    "source": "biblioteca/HIS-039/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_f5dcf933_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: agua. ¿Qué hacemos?",
+   "speech": "Mira: agua. ¿Qué hacemos?",
+   "source": "4_5.maio.s2/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -405102,6 +406596,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_fcabca28_42",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la toalla en lo alto? ¡Tócala!",
+   "speech": "¿Dónde está la toalla en lo alto? ¡Tócala!",
+   "source": "biblioteca/HIS-038/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_fcaeeb6a_7",
    "lang": "es",
    "style": "tutor",
@@ -405459,6 +406962,15 @@
    "text": "Con sabor a nuez",
    "speech": "Con sabor a nuez",
    "source": "tpr.0_2.novembro/s3/0_2.novembro.s3.nutty/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_fd2be9c7_56",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pareja: botas de lluvia y lluvia. Toca: botas de lluvia.",
+   "speech": "Pareja: botas de lluvia y lluvia. Toca: botas de lluvia.",
+   "source": "4_5.maio.s3/p5/significado",
    "pack": true
   },
   {
@@ -406611,6 +408123,15 @@
    "text": "Piernas",
    "speech": "Piernas",
    "source": "tpr.2_3.outubro/s1/3_4.outubro.s3.legs/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_ff12a19b_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira: mar. ¿Qué hay ahí?",
+   "speech": "Mira: mar. ¿Qué hay ahí?",
+   "source": "3_4.xuno.s3/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -410619,6 +412140,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_0580e99c_44",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: vacacións e verán. Toca: vacacións.",
+   "speech": "Parella: vacacións e verán. Toca: vacacións.",
+   "source": "3_4.xuno.s4/p4/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_05827840_36",
    "lang": "gl",
    "style": "tutor",
@@ -412236,6 +413766,15 @@
    "text": "Un tren rápido.",
    "speech": "Un tren rápido.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_07fd0a4d_43",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde están as burbullas? Toca as burbullas!",
+   "speech": "Onde están as burbullas? Toca as burbullas!",
+   "source": "biblioteca/HIS-039/significado",
    "pack": true
   },
   {
@@ -421331,6 +422870,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_16c67402_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Palmas! Onde está a caixa? Toca a caixa!",
+   "speech": "Palmas! Onde está a caixa? Toca a caixa!",
+   "source": "biblioteca/HIS-054/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_16c76e2b_16",
    "lang": "gl",
    "style": "tutor",
@@ -422165,6 +423713,15 @@
    "text": "Esta flor ten máis pétalos ca esa",
    "speech": "Esta flor ten máis pétalos ca esa",
    "source": "tpr.5_6.marzo/s3/5_6.marzo.s3.this-flower-has-more-petals-than-that-one/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_1837df56_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Acción: xirar. Con que?",
+   "speech": "Acción: xirar. Con que?",
+   "source": "4_5.febreiro.s3/d3/pregunta/significado",
    "pack": true
   },
   {
@@ -423068,6 +424625,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_19eb56ae_30",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Acción: amigo, amiga. Con que?",
+   "speech": "Acción: amigo, amiga. Con que?",
+   "source": "3_4.xuno.s4/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_19ec5378_14",
    "lang": "gl",
    "style": "tutor",
@@ -423236,6 +424802,15 @@
    "text": "Solta o obxecto sen empuxalo e mira como baixa.",
    "speech": "Solta o obxecto sen empuxalo e mira como baixa.",
    "source": "steam/I2-CINEMATICA-001/observar/0",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_1a1a616f_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: grande e pelota. Toca: grande.",
+   "speech": "Parella: grande e pelota. Toca: grande.",
+   "source": "2_3.setembro.s2/p7/significado",
    "pack": true
   },
   {
@@ -423434,6 +425009,15 @@
    "text": "Que comida levas cando vas merendar ao campo?",
    "speech": "Que comida levas cando vas merendar ao campo?",
    "source": "biblioteca/HIS-094/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_1a6d8878_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: galiña. Que ten?",
+   "speech": "Mira: galiña. Que ten?",
+   "source": "2_3.abril.s4/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -425489,6 +427073,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_1daa9ea4_61",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: vermello, vermella e bolo. Toca: vermello, vermella.",
+   "speech": "Parella: vermello, vermella e bolo. Toca: vermello, vermella.",
+   "source": "2_3.marzo.s4/p7/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_1dabeafc_13",
    "lang": "gl",
    "style": "tutor",
@@ -426560,6 +428153,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_1fc48473_24",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: equipo. De quen é?",
+   "speech": "Mira: equipo. De quen é?",
+   "source": "5_6.setembro.s2/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_1fc63ee1_24",
    "lang": "gl",
    "style": "tutor",
@@ -426755,6 +428357,15 @@
    "text": "Onde están os paxaros?",
    "speech": "Onde están os paxaros?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_2028a412_26",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: cabeza. Que facemos?",
+   "speech": "Mira: cabeza. Que facemos?",
+   "source": "3_4.outubro.s1/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -427214,6 +428825,15 @@
    "text": "Estrela!",
    "speech": "Estrela!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_20ba55d4_41",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: salpicar e poza. Toca: salpicar.",
+   "speech": "Parella: salpicar e poza. Toca: salpicar.",
+   "source": "2_3.decembro.s1/p9/significado",
    "pack": true
   },
   {
@@ -427694,6 +429314,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_219c9755_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Corre coma o can! Corre, corre... para!",
+   "speech": "Corre coma o can! Corre, corre... para!",
+   "source": "biblioteca/HIS-041/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_219d20fa_43",
    "lang": "gl",
    "style": "tutor",
@@ -428168,15 +429797,6 @@
    "text": "Noutro sitio",
    "speech": "Noutro sitio",
    "source": "progresion.primeiro_ciclo.0_2/s4/d2/foco",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_2267826d_59",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Mira ben! Que perna está levantada? Tócalle a perna ao can!",
-   "speech": "Mira ben! Que perna está levantada? Tócalle a perna ao can!",
-   "source": "biblioteca/HIS-071/significado",
    "pack": true
   },
   {
@@ -428915,6 +430535,15 @@
    "text": "Mira, os paxaros beben a auga. Glu, glu!",
    "speech": "Mira, os paxaros beben a auga. Glu, glu!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_2389c14f_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: balde e area. Toca: balde.",
+   "speech": "Parella: balde e area. Toca: balde.",
+   "source": "4_5.xuno.s4/p7/significado",
    "pack": true
   },
   {
@@ -430808,6 +432437,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_2691ff84_32",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a mazá no tren? Tócaa!",
+   "speech": "Onde está a mazá no tren? Tócaa!",
+   "source": "biblioteca/HIS-028/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_2694de10_18",
    "lang": "gl",
    "style": "tutor",
@@ -430931,6 +432569,15 @@
    "text": "Podes facerlle cóxegas á túa barriga? Barriga, barriga!",
    "speech": "Podes facerlle cóxegas á túa barriga? Barriga, barriga!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_26bef78a_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: festa e agasallo. Toca: festa.",
+   "speech": "Parella: festa e agasallo. Toca: festa.",
+   "source": "5_6.decembro.s4/p4/significado",
    "pack": true
   },
   {
@@ -431233,6 +432880,15 @@
    "text": "Imos dar unha aperta pequeniña con dous dedos, coma unha abella: pequeniña... aperta!",
    "speech": "Imos dar unha aperta pequeniña con dous dedos, coma unha abella: pequeniña... aperta!",
    "source": "biblioteca/HIS-098/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_274b017b_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a pelota na auga? Tócaa!",
+   "speech": "Onde está a pelota na auga? Tócaa!",
+   "source": "biblioteca/HIS-052/significado",
    "pack": true
   },
   {
@@ -431566,6 +433222,15 @@
    "text": "Orellas de animal",
    "speech": "Orellas de animal",
    "source": "tpr.2_3.febreiro/s1/2_3.febreiro.s1.animal-ears/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_27e35519_53",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: grande. Busca ao lado e toca: pequeno, pequena.",
+   "speech": "Mira: grande. Busca ao lado e toca: pequeno, pequena.",
+   "source": "2_3.setembro.s2/p8/significado",
    "pack": true
   },
   {
@@ -434458,6 +436123,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_2cb475de_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Imos petar na cesta! Toc, toc! Tap!",
+   "speech": "Imos petar na cesta! Toc, toc! Tap!",
+   "source": "biblioteca/HIS-027/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_2cb709e2_21",
    "lang": "gl",
    "style": "tutor",
@@ -435391,15 +437065,6 @@
    "text": "Toca o pandeiro a ritmo pausado e desprázase entre o grupo.",
    "speech": "Toca o pandeiro a ritmo pausado e desprázase entre o grupo.",
    "source": "asamblea.segundo_ciclo.decembro.5_infantil/fase/3/cmd/cmd.decembro.5i.01/modeladoDocente",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_2e39845e_17",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Que hai en herba?",
-   "speech": "Que hai en herba?",
-   "source": "2_3.abril.s1/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -438184,6 +439849,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_3271e5c6_37",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o xabón para o bebé? Tócao!",
+   "speech": "Onde está o xabón para o bebé? Tócao!",
+   "source": "biblioteca/HIS-035/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_3272cd26_7",
    "lang": "gl",
    "style": "tutor",
@@ -439057,6 +440731,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_33de3763_38",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Que metes na maleta para as vacacións?",
+   "speech": "Que metes na maleta para as vacacións?",
+   "source": "biblioteca/HIS-096/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_33e4501c_50",
    "lang": "gl",
    "style": "tutor",
@@ -439486,6 +441169,15 @@
    "text": "lixeiro",
    "speech": "lixeiro",
    "source": "escoita/curso_2_3/2/light/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_348a1cd8_30",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, fregar! As burbullas voan!",
+   "speech": "Si, fregar! As burbullas voan!",
+   "source": "biblioteca/HIS-039/significado",
    "pack": true
   },
   {
@@ -440992,6 +442684,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_37093ef8_21",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: rodas. Que ten?",
+   "speech": "Mira: rodas. Que ten?",
+   "source": "2_3.xaneiro.s1/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_370c1ce7_49",
    "lang": "gl",
    "style": "tutor",
@@ -441952,6 +443653,15 @@
    "text": "Autobús",
    "speech": "Autobús",
    "source": "tpr.2_3.xaneiro/s1/3_4.xaneiro.s3.bus/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_38a6861a_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes caer coma a folla? Abaixo, abaixo!",
+   "speech": "Podes caer coma a folla? Abaixo, abaixo!",
+   "source": "biblioteca/HIS-019/significado",
    "pack": true
   },
   {
@@ -448062,6 +449772,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_432818d4_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: agardar e xirar. Toca: agardar.",
+   "speech": "Parella: agardar e xirar. Toca: agardar.",
+   "source": "5_6.maio.s2/p6/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_432bf7e6_15",
    "lang": "gl",
    "style": "tutor",
@@ -448284,6 +450003,15 @@
    "text": "Si, o caranguexo! Un caranguexo grande durmía na porta.",
    "speech": "Si, o caranguexo! Un caranguexo grande durmía na porta.",
    "source": "biblioteca/HIS-099/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_43ae1253_28",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si! A mazá! A mazá na palla!",
+   "speech": "Si! A mazá! A mazá na palla!",
+   "source": "biblioteca/HIS-025/significado",
    "pack": true
   },
   {
@@ -448755,6 +450483,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_445a71a4_56",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, amarelo! Mestura amarelo vivo con azul para o verde.",
+   "speech": "Si, amarelo! Mestura amarelo vivo con azul para o verde.",
+   "source": "biblioteca/HIS-087/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_445c75f0_17",
    "lang": "gl",
    "style": "tutor",
@@ -448833,6 +450570,15 @@
    "text": "Mans: lavar. Toca: lavar.",
    "speech": "Mans: lavar. Toca: lavar.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_448c6a17_33",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a mazá na palla? Tócaa!",
+   "speech": "Onde está a mazá na palla? Tócaa!",
+   "source": "biblioteca/HIS-025/significado",
    "pack": true
   },
   {
@@ -448923,6 +450669,15 @@
    "text": "Sol",
    "speech": "Sol",
    "source": "tpr.0_2.xaneiro/s3/3_4.abril.s1.sun/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_44c8c5af_24",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Acción: cantar. Con que?",
+   "speech": "Acción: cantar. Con que?",
+   "source": "5_6.febreiro.s3/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -450101,6 +451856,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_46d7fb5f_20",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Comes mazás no tren?",
+   "speech": "Comes mazás no tren?",
+   "source": "biblioteca/HIS-028/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_46dcb30e_25",
    "lang": "gl",
    "style": "tutor",
@@ -450467,6 +452231,15 @@
    "text": "Mira como o cuarto vólvese morado!",
    "speech": "Mira como o cuarto vólvese morado!",
    "source": "gramatica/curso_5_6/10/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_4795464d_37",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a pelota no tobogán? Tócaa!",
+   "speech": "Onde está a pelota no tobogán? Tócaa!",
+   "source": "biblioteca/HIS-049/significado",
    "pack": true
   },
   {
@@ -453845,6 +455618,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_4d9e2365_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: tambor e compás. Toca: tambor.",
+   "speech": "Parella: tambor e compás. Toca: tambor.",
+   "source": "4_5.outubro.s4/p6/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_4d9efe3f_40",
    "lang": "gl",
    "style": "tutor",
@@ -454787,6 +456569,15 @@
    "text": "Mira: splash, splash! Lúa lava a perna do can. Con delicadeza!",
    "speech": "Mira: splash, splash! Lúa lava a perna do can. Con delicadeza!",
    "source": "biblioteca/HIS-073/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_4f34c2bc_30",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o pan quente? Tócao!",
+   "speech": "Onde está o pan quente? Tócao!",
+   "source": "biblioteca/HIS-029/significado",
    "pack": true
   },
   {
@@ -456635,6 +458426,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_5244185d_36",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o can mollado? Toca o can!",
+   "speech": "Onde está o can mollado? Toca o can!",
+   "source": "biblioteca/HIS-046/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_52510320_28",
    "lang": "gl",
    "style": "tutor",
@@ -456668,6 +458468,15 @@
    "text": "Unha folla! Cae, folla!",
    "speech": "Unha folla! Cae, folla!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_5259e951_26",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: disfrace. De quen é?",
+   "speech": "Mira: disfrace. De quen é?",
+   "source": "5_6.febreiro.s1/d3/pregunta/significado",
    "pack": true
   },
   {
@@ -460154,6 +461963,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_57c799b6_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: bicar e bebé. Toca: bicar.",
+   "speech": "Parella: bicar e bebé. Toca: bicar.",
+   "source": "0_2.decembro.s4/p6/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_57ca2bc9_48",
    "lang": "gl",
    "style": "tutor",
@@ -461321,6 +463139,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_59d8993b_31",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira arriba! Que trae a choiva?",
+   "speech": "Mira arriba! Que trae a choiva?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_59d99721_48",
    "lang": "gl",
    "style": "tutor",
@@ -462335,6 +464162,15 @@
    "text": "Que sitio é este?",
    "speech": "Que sitio é este?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_5b662642_24",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, lavar! Lava o barro!",
+   "speech": "Si, lavar! Lava o barro!",
+   "source": "biblioteca/HIS-034/significado",
    "pack": true
   },
   {
@@ -464818,6 +466654,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_5faa319e_36",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: sorrir e ola. Toca: sorrir.",
+   "speech": "Parella: sorrir e ola. Toca: sorrir.",
+   "source": "0_2.xuno.s4/p3/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_5faa7993_61",
    "lang": "gl",
    "style": "tutor",
@@ -465427,6 +467272,15 @@
    "text": "Solución",
    "speech": "Solución",
    "source": "tpr.5_6.setembro/s3/5_6.setembro.s3.solution/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_60891462_41",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o barco de papel? Toca o barco!",
+   "speech": "Onde está o barco de papel? Toca o barco!",
+   "source": "biblioteca/HIS-018/significado",
    "pack": true
   },
   {
@@ -467128,6 +468982,15 @@
    "text": "Durante a exploración convén ir preguntando «como está a auga?» para que nomeen a sensación.",
    "speech": "Durante a exploración convén ir preguntando «como está a auga?» para que nomeen a sensación.",
    "source": "aula.exploracion.01/afirmaciones/afirmacion_01/enunciado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6334f6e4_32",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: cera de cor. De que cor é?",
+   "speech": "Mira: cera de cor. De que cor é?",
+   "source": "3_4.marzo.s1/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -470884,6 +472747,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6990b072_29",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Lavas as mans antes de comer?",
+   "speech": "Lavas as mans antes de comer?",
+   "source": "biblioteca/HIS-033/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6993279a_9",
    "lang": "gl",
    "style": "tutor",
@@ -471208,6 +473080,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6a3c6256_27",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Acción: calcetíns. Con que?",
+   "speech": "Acción: calcetíns. Con que?",
+   "source": "2_3.maio.s4/d3/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6a3c8bb0_16",
    "lang": "gl",
    "style": "tutor",
@@ -471259,6 +473140,15 @@
    "text": "Quen xoga ao escondite contigo?",
    "speech": "Quen xoga ao escondite contigo?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6a5e4f6d_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: bailar e música. Toca: bailar.",
+   "speech": "Parella: bailar e música. Toca: bailar.",
+   "source": "5_6.outubro.s3/p6/significado",
    "pack": true
   },
   {
@@ -471604,6 +473494,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6aeb2ef0_37",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a auga para as mans? Tócaa!",
+   "speech": "Onde está a auga para as mans? Tócaa!",
+   "source": "biblioteca/HIS-033/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6aef2e44_24",
    "lang": "gl",
    "style": "tutor",
@@ -471763,6 +473662,15 @@
    "text": "Onde está a tarxeta da lúa? Toca a lúa!",
    "speech": "Onde está a tarxeta da lúa? Toca a lúa!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6b336aac_45",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes chapotear coma a ovella con sede? Chap!",
+   "speech": "Podes chapotear coma a ovella con sede? Chap!",
+   "source": "biblioteca/HIS-014/significado",
    "pack": true
   },
   {
@@ -473467,6 +475375,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6dcb3e11_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: lume. Que hai aí?",
+   "speech": "Mira: lume. Que hai aí?",
+   "source": "3_4.novembro.s2/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6dcdf539_20",
    "lang": "gl",
    "style": "tutor",
@@ -473680,6 +475597,15 @@
    "text": "Mira! Toca: verde claro.",
    "speech": "Mira! Toca: verde claro.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6e245426_60",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: pequeno, pequena e engadir. Toca: pequeno, pequena.",
+   "speech": "Parella: pequeno, pequena e engadir. Toca: pequeno, pequena.",
+   "source": "4_5.decembro.s2/p13/significado",
    "pack": true
   },
   {
@@ -474031,6 +475957,15 @@
    "text": "Chan e parque van xuntos. Toca: chan.",
    "speech": "Chan e parque van xuntos. Toca: chan.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6eb507a4_24",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: auga. Que facemos?",
+   "speech": "Mira: auga. Que facemos?",
+   "source": "4_5.maio.s2/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -477027,6 +478962,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_735433ad_25",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: mazá. De que cor é?",
+   "speech": "Mira: mazá. De que cor é?",
+   "source": "2_3.marzo.s2/d3/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_73547211_11",
    "lang": "gl",
    "style": "tutor",
@@ -477738,6 +479682,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_74a8d4a6_32",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: sol e verán. Toca: sol.",
+   "speech": "Parella: sol e verán. Toca: sol.",
+   "source": "5_6.xuno.s4/p10/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_74a8d8d5_10",
    "lang": "gl",
    "style": "tutor",
@@ -478257,6 +480210,15 @@
    "text": "Estamos abrindo o papel dobrado.",
    "speech": "Estamos abrindo o papel dobrado.",
    "source": "gramatica/curso_5_6/11/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_7565f325_32",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Estírate ben alto ata o tobogán!",
+   "speech": "Estírate ben alto ata o tobogán!",
+   "source": "biblioteca/HIS-049/significado",
    "pack": true
   },
   {
@@ -481536,15 +483498,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_7ae99c18_24",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Que comes ti na merenda?",
-   "speech": "Que comes ti na merenda?",
-   "source": "biblioteca/HIS-033/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_7af49fd6_182",
    "lang": "gl",
    "style": "tutor",
@@ -481767,6 +483720,15 @@
    "text": "Na alfombra do salón, cunha sabana vella.",
    "speech": "Na alfombra do salón, cunha sabana vella.",
    "source": "asamblea.segundo_ciclo.xuno.5_infantil/microRutina/escenaCotidiana",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_7b76efb6_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o can? Para, can! Tócao!",
+   "speech": "Onde está o can? Para, can! Tócao!",
+   "source": "biblioteca/HIS-042/significado",
    "pack": true
   },
   {
@@ -486351,6 +488313,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_83c3bdbc_24",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: herba. Que hai aí?",
+   "speech": "Mira: herba. Que hai aí?",
+   "source": "2_3.abril.s1/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_83c3c4fa_7",
    "lang": "gl",
    "style": "tutor",
@@ -488390,6 +490361,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_8716d3c1_63",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: contento, contenta e sorrir. Toca: contento, contenta.",
+   "speech": "Parella: contento, contenta e sorrir. Toca: contento, contenta.",
+   "source": "4_5.setembro.s4/p12/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_8717b7f1_6",
    "lang": "gl",
    "style": "tutor",
@@ -488414,6 +490394,15 @@
    "text": "Cando fala un amigo, escoitamos. Toca escoitar.",
    "speech": "Cando fala un amigo, escoitamos. Toca escoitar.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_8725ecbc_54",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira ben! Que pata está ferida? Tócalle a pata ao can!",
+   "speech": "Mira ben! Que pata está ferida? Tócalle a pata ao can!",
+   "source": "biblioteca/HIS-071/significado",
    "pack": true
   },
   {
@@ -489226,6 +491215,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_885e8cb3_38",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Paseniño ata o can de trapo! Paseniño!",
+   "speech": "Paseniño ata o can de trapo! Paseniño!",
+   "source": "biblioteca/HIS-044/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_88746c30_44",
    "lang": "gl",
    "style": "tutor",
@@ -489520,6 +491518,15 @@
    "text": "Di a orde coa voz do personaxe e non fagas nada. Conta ata tres. Se ninguén actúa, modela e segue sen comentario.",
    "speech": "Di a orde coa voz do personaxe e non fagas nada. Conta ata tres. Se ninguén actúa, modela e segue sen comentario.",
    "source": "progresion.segundo_ciclo.5/s4/d1/consigna",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_88f33ad9_25",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: árbore. Que hai aí?",
+   "speech": "Mira: árbore. Que hai aí?",
+   "source": "3_4.febreiro.s3/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -492517,6 +494524,15 @@
    "text": "Ledo",
    "speech": "Ledo",
    "source": "tpr.0_2.setembro/s3/0_2.setembro.s3.joyful/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_8d7c89de_32",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: sol e herba. Toca: sol.",
+   "speech": "Parella: sol e herba. Toca: sol.",
+   "source": "2_3.abril.s1/p7/significado",
    "pack": true
   },
   {
@@ -495846,6 +497862,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_92a161a1_33",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o gato na palla? Tócao!",
+   "speech": "Onde está o gato na palla? Tócao!",
+   "source": "biblioteca/HIS-047/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_92a1d762_58",
    "lang": "gl",
    "style": "tutor",
@@ -496293,15 +498318,6 @@
    "text": "Estou contento! Toca contento.",
    "speech": "Estou contento! Toca contento.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_9357cbcf_28",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Ti estíraste cando espertas?",
-   "speech": "Ti estíraste cando espertas?",
-   "source": "biblioteca/HIS-047/significado",
    "pack": true
   },
   {
@@ -497160,15 +499176,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_94c2a99a_26",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Tes burbullas no teu baño?",
-   "speech": "Tes burbullas no teu baño?",
-   "source": "biblioteca/HIS-046/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_94c5f48a_37",
    "lang": "gl",
    "style": "tutor",
@@ -497463,6 +499470,15 @@
    "text": "Verdura",
    "speech": "Verdura",
    "source": "tpr.4_5.marzo/s3/4_5.marzo.s3.vegetable/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_9552a769_38",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Por onde rola a pelota? Toca a pelota!",
+   "speech": "Por onde rola a pelota? Toca a pelota!",
+   "source": "biblioteca/HIS-055/significado",
    "pack": true
   },
   {
@@ -498735,6 +500751,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_975686c4_36",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a caixa da merenda? Tócaa!",
+   "speech": "Onde está a caixa da merenda? Tócaa!",
+   "source": "biblioteca/HIS-050/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_9758ed23_40",
    "lang": "gl",
    "style": "tutor",
@@ -499681,6 +501706,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_98e2c455_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Fame! Si, Lúa precisa a súa culler.",
+   "speech": "Fame! Si, Lúa precisa a súa culler.",
+   "source": "biblioteca/HIS-063/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_98e920c0_24",
    "lang": "gl",
    "style": "tutor",
@@ -499795,6 +501829,15 @@
    "text": "Rampla baixa e estable, apoiada no chan. O que rode ten que ser grande e estar enteiro: se o cartón se rompe ou se molla, retírao. Que ninguén suba á rampla.",
    "speech": "Rampla baixa e estable, apoiada no chan. O que rode ten que ser grande e estar enteiro: se o cartón se rompe ou se molla, retírao. Que ninguén suba á rampla.",
    "source": "steam/I2-CINEMATICA-001/seguridad",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_990b90e2_36",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Paseniño! O gato ten sono! Shh, shh!",
+   "speech": "Paseniño! O gato ten sono! Shh, shh!",
+   "source": "biblioteca/HIS-040/significado",
    "pack": true
   },
   {
@@ -500421,6 +502464,15 @@
    "text": "Lembras unha poza no camiño da escola? Era grande ou pequena?",
    "speech": "Lembras unha poza no camiño da escola? Era grande ou pequena?",
    "source": "biblioteca/HIS-076/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_9a14f603_49",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes camiñar cos dedos ata a pedra? De puntiñas!",
+   "speech": "Podes camiñar cos dedos ata a pedra? De puntiñas!",
+   "source": "biblioteca/HIS-021/significado",
    "pack": true
   },
   {
@@ -501276,6 +503328,15 @@
    "text": "Salta, salta!",
    "speech": "Salta, salta!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_9b99a97f_29",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: pa e area. Toca: pa.",
+   "speech": "Parella: pa e area. Toca: pa.",
+   "source": "4_5.xuno.s4/p8/significado",
    "pack": true
   },
   {
@@ -503232,6 +505293,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_9e62a7d8_30",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, vai! Flota, pelota, flota!",
+   "speech": "Si, vai! Flota, pelota, flota!",
+   "source": "biblioteca/HIS-052/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_9e649c83_200",
    "lang": "gl",
    "style": "tutor",
@@ -504655,6 +506725,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a09e4978_43",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira! A ovella e Lúa chapotean! Chap, chap!",
+   "speech": "Mira! A ovella e Lúa chapotean! Chap, chap!",
+   "source": "biblioteca/HIS-014/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a0aea63f_26",
    "lang": "gl",
    "style": "tutor",
@@ -505411,6 +507490,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a1fa268a_47",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: frío, fría e abrigo. Toca: frío, fría.",
+   "speech": "Parella: frío, fría e abrigo. Toca: frío, fría.",
+   "source": "2_3.decembro.s3/p5/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a1faea51_50",
    "lang": "gl",
    "style": "tutor",
@@ -506122,6 +508210,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a31e75ce_41",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: salpicar e auga. Toca: salpicar.",
+   "speech": "Parella: salpicar e auga. Toca: salpicar.",
+   "source": "4_5.maio.s2/p9/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a3222db5_12",
    "lang": "gl",
    "style": "tutor",
@@ -506173,6 +508270,15 @@
    "text": "Chaqueta de choiva",
    "speech": "Chaqueta de choiva",
    "source": "tpr.2_3.decembro/s2/2_3.decembro.s2.rain-jacket/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_a345cbbb_49",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes camiñar coas patas molladas? Pat, pat, pat!",
+   "speech": "Podes camiñar coas patas molladas? Pat, pat, pat!",
+   "source": "biblioteca/HIS-015/significado",
    "pack": true
   },
   {
@@ -507867,15 +509973,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_a65dec90_23",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Comes mazás na merenda?",
-   "speech": "Comes mazás na merenda?",
-   "source": "biblioteca/HIS-028/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_a663ac0e_49",
    "lang": "gl",
    "style": "tutor",
@@ -508107,6 +510204,15 @@
    "text": "Xogas coa area na praia ou no parque? Que fas?",
    "speech": "Xogas coa area na praia ou no parque? Que fas?",
    "source": "biblioteca/HIS-058/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_a6b7c543_42",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes saltar coma o barco? Hop, hop, para!",
+   "speech": "Podes saltar coma o barco? Hop, hop, para!",
+   "source": "biblioteca/HIS-018/significado",
    "pack": true
   },
   {
@@ -508395,15 +510501,6 @@
    "text": "Mira! Toca: opinión.",
    "speech": "Mira! Toca: opinión.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_a77ef481_21",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Que almorzas na casa?",
-   "speech": "Que almorzas na casa?",
-   "source": "biblioteca/HIS-096/significado",
    "pack": true
   },
   {
@@ -509217,6 +511314,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a8ff3c96_27",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: espello. Que facemos?",
+   "speech": "Mira: espello. Que facemos?",
+   "source": "5_6.marzo.s2/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a9018c63_19",
    "lang": "gl",
    "style": "tutor",
@@ -509259,6 +511365,15 @@
    "text": "Rola a pelota cara a min.",
    "speech": "Rola a pelota cara a min.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_a90ef08c_25",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: xabón. Que facemos?",
+   "speech": "Mira: xabón. Que facemos?",
+   "source": "3_4.maio.s1/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -509712,6 +511827,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a9dfbcf4_57",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: botas de choiva e chuvia. Toca: botas de choiva.",
+   "speech": "Parella: botas de choiva e chuvia. Toca: botas de choiva.",
+   "source": "4_5.maio.s3/p5/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a9e260d4_50",
    "lang": "gl",
    "style": "tutor",
@@ -510135,6 +512259,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_aab36a0d_27",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: cadeira. Que facemos?",
+   "speech": "Mira: cadeira. Que facemos?",
+   "source": "4_5.setembro.s1/d4/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_aab90a18_36",
    "lang": "gl",
    "style": "tutor",
@@ -510393,6 +512526,15 @@
    "text": "Restar",
    "speech": "Restar",
    "source": "tpr.4_5.decembro/s2/5_6.novembro.s2.take-away/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_ab28e1df_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, unha caixa! Plas, plas, caixa!",
+   "speech": "Si, unha caixa! Plas, plas, caixa!",
+   "source": "biblioteca/HIS-054/significado",
    "pack": true
   },
   {
@@ -511395,6 +513537,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_acd68739_44",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "De puntas! Si, Lúa leva a bandexa de puntas.",
+   "speech": "De puntas! Si, Lúa leva a bandexa de puntas.",
+   "source": "biblioteca/HIS-069/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_acdce4cc_18",
    "lang": "gl",
    "style": "tutor",
@@ -511566,6 +513717,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ad02f316_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: mar. Que hai aí?",
+   "speech": "Mira: mar. Que hai aí?",
+   "source": "3_4.xuno.s3/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ad044b53_60",
    "lang": "gl",
    "style": "tutor",
@@ -511725,6 +513885,15 @@
    "text": "O paxaro fixo un niño.",
    "speech": "O paxaro fixo un niño.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_ad49eb20_28",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: calendario. De quen é?",
+   "speech": "Mira: calendario. De quen é?",
+   "source": "5_6.decembro.s3/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -513642,6 +515811,15 @@
    "text": "A pelota entra na caixa. Toca a caixa.",
    "speech": "A pelota entra na caixa. Toca a caixa.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_b0bfa65c_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: libro e mesa. Toca: libro.",
+   "speech": "Parella: libro e mesa. Toca: libro.",
+   "source": "4_5.setembro.s1/p8/significado",
    "pack": true
   },
   {
@@ -517434,6 +519612,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_b70835d3_10",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Unha nube.",
+   "speech": "Unha nube.",
+   "source": "3_4.abril.s1/d4/respuesta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_b70ac9f3_29",
    "lang": "gl",
    "style": "tutor",
@@ -517713,6 +519900,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_b75c2718_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: xeonllos e pés. Toca: xeonllos.",
+   "speech": "Parella: xeonllos e pés. Toca: xeonllos.",
+   "source": "3_4.outubro.s1/p7/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_b761eb1a_25",
    "lang": "gl",
    "style": "tutor",
@@ -517944,6 +520140,15 @@
    "text": "Zapatillas e botas van xuntos. Toca: zapatillas.",
    "speech": "Zapatillas e botas van xuntos. Toca: zapatillas.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_b7b7aafc_21",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: rei. Onde está?",
+   "speech": "Mira: rei. Onde está?",
+   "source": "4_5.febreiro.s2/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -519063,6 +521268,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_b9af9bc5_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: música e bailar. Toca: música.",
+   "speech": "Parella: música e bailar. Toca: música.",
+   "source": "2_3.outubro.s4/p6/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_b9b080c1_49",
    "lang": "gl",
    "style": "tutor",
@@ -519342,6 +521556,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ba27a29b_27",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ti dormes cun gato na casa?",
+   "speech": "Ti dormes cun gato na casa?",
+   "source": "biblioteca/HIS-047/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ba285d83_23",
    "lang": "gl",
    "style": "tutor",
@@ -519501,6 +521724,15 @@
    "text": "Vaso cheo ou a medio encher?",
    "speech": "Vaso cheo ou a medio encher?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_ba848f0c_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: gorro e sol. Toca: gorro.",
+   "speech": "Parella: gorro e sol. Toca: gorro.",
+   "source": "0_2.xuno.s3/p3/significado",
    "pack": true
   },
   {
@@ -520091,6 +522323,15 @@
    "text": "Que é vermello con puntos?",
    "speech": "Que é vermello con puntos?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_bb7ee8fb_41",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes saltar coma o tren? Chu, chu, para!",
+   "speech": "Podes saltar coma o tren? Chu, chu, para!",
+   "source": "biblioteca/HIS-028/significado",
    "pack": true
   },
   {
@@ -520796,6 +523037,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_bcbae05b_26",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Acción: plástico. Con que?",
+   "speech": "Acción: plástico. Con que?",
+   "source": "5_6.abril.s3/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_bcc14d6d_7",
    "lang": "gl",
    "style": "tutor",
@@ -521225,6 +523475,15 @@
    "text": "Quen vai en 3-4 anos («O tren baixa a costa») dille «Roll» e «Blow» a quen vai en 2-3 anos («Grande aquí, pequeno alí»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
    "speech": "Quen vai en 3-4 anos («O tren baixa a costa») dille «Roll» e «Blow» a quen vai en 2-3 anos («Grande aquí, pequeno alí»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
    "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s10/instrucion",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_bd74f4b8_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si, pelota! A pelota está na auga!",
+   "speech": "Si, pelota! A pelota está na auga!",
+   "source": "biblioteca/HIS-052/significado",
    "pack": true
   },
   {
@@ -521837,6 +524096,15 @@
    "text": "Dúas ordes, en parellas",
    "speech": "Dúas ordes, en parellas",
    "source": "progresion.segundo_ciclo.6/s1/d4/foco",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_beaca40a_43",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Frega, frega, frega! Fai burbullas grandes!",
+   "speech": "Frega, frega, frega! Fai burbullas grandes!",
+   "source": "biblioteca/HIS-039/significado",
    "pack": true
   },
   {
@@ -522831,6 +525099,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_c05cf145_48",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes saltar coma unha pinga grande? Plof, plof!",
+   "speech": "Podes saltar coma unha pinga grande? Plof, plof!",
+   "source": "biblioteca/HIS-023/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_c0635e94_12",
    "lang": "gl",
    "style": "tutor",
@@ -523812,6 +526089,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_c23694d3_31",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Por onde corre Lúa? Toca a Lúa!",
+   "speech": "Por onde corre Lúa? Toca a Lúa!",
+   "source": "biblioteca/HIS-045/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_c24054d2_39",
    "lang": "gl",
    "style": "tutor",
@@ -523971,6 +526257,15 @@
    "text": "Unha abella!",
    "speech": "Unha abella!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_c29cb3b4_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a caixa baixo a manta? Tócaa!",
+   "speech": "Onde está a caixa baixo a manta? Tócaa!",
+   "source": "biblioteca/HIS-051/significado",
    "pack": true
   },
   {
@@ -524555,6 +526850,15 @@
      ". O robot fai só esa orde."
     ]
    ],
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_c39fa45a_51",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: plátano e amarelo, amarela. Toca: plátano.",
+   "speech": "Parella: plátano e amarelo, amarela. Toca: plátano.",
+   "source": "2_3.marzo.s2/p7/significado",
    "pack": true
   },
   {
@@ -525586,6 +527890,15 @@
    "text": "Son suave!",
    "speech": "Son suave!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_c5710ce6_47",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Podes nadar cos dedos coma o peixe? Nada, nada!",
+   "speech": "Podes nadar cos dedos coma o peixe? Nada, nada!",
+   "source": "biblioteca/HIS-017/significado",
    "pack": true
   },
   {
@@ -528370,6 +530683,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ca2deefe_36",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: quente e sol. Toca: quente.",
+   "speech": "Parella: quente e sol. Toca: quente.",
+   "source": "3_4.abril.s1/p5/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ca31f690_7",
    "lang": "gl",
    "style": "tutor",
@@ -529482,6 +531804,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_cbdeca1b_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: rei e princesa. Toca: rei.",
+   "speech": "Parella: rei e princesa. Toca: rei.",
+   "source": "5_6.xaneiro.s4/p7/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_cbded850_34",
    "lang": "gl",
    "style": "tutor",
@@ -529551,6 +531882,15 @@
    "text": "Montamos!",
    "speech": "Montamos!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_cc0cda21_39",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "O teu can está mollado despois do baño?",
+   "speech": "O teu can está mollado despois do baño?",
+   "source": "biblioteca/HIS-046/significado",
    "pack": true
   },
   {
@@ -531702,6 +534042,15 @@
    "text": "É auga.",
    "speech": "É auga.",
    "source": "gramatica/curso_0_2/10/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_cfcf8482_25",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: abrigo. Que hai aí?",
+   "speech": "Mira: abrigo. Que hai aí?",
+   "source": "4_5.decembro.s4/d4/pregunta/significado",
    "pack": true
   },
   {
@@ -537393,6 +539742,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_d9517929_28",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Oh! Barro nas mans! A lavar!",
+   "speech": "Oh! Barro nas mans! A lavar!",
+   "source": "biblioteca/HIS-034/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_d9597dcc_58",
    "lang": "gl",
    "style": "tutor",
@@ -539922,6 +542280,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ddb32ea2_58",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: pequeno, pequena e botar. Toca: pequeno, pequena.",
+   "speech": "Parella: pequeno, pequena e botar. Toca: pequeno, pequena.",
+   "source": "2_3.marzo.s3/p8/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ddb74952_16",
    "lang": "gl",
    "style": "tutor",
@@ -540558,6 +542925,15 @@
    "text": "Espertador",
    "speech": "Espertador",
    "source": "tpr.5_6.outubro/s4/5_6.outubro.s4.alarm-clock/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_dea18ef0_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: semente e terra. Toca: semente.",
+   "speech": "Parella: semente e terra. Toca: semente.",
+   "source": "3_4.abril.s2/p5/significado",
    "pack": true
   },
   {
@@ -544845,6 +547221,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_e5e142de_33",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: baño e pato. Toca: baño.",
+   "speech": "Parella: baño e pato. Toca: baño.",
+   "source": "3_4.maio.s2/p4/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_e5e5aece_31",
    "lang": "gl",
    "style": "tutor",
@@ -545372,6 +547757,15 @@
    "text": "Mira como cae cada gota na pía.",
    "speech": "Mira como cae cada gota na pía.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e68cab03_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: festa. De quen é?",
+   "speech": "Mira: festa. De quen é?",
+   "source": "3_4.decembro.s4/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -546149,6 +548543,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_e7d7bd06_37",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Paseniño tras a pelota! Para, pelota!",
+   "speech": "Paseniño tras a pelota! Para, pelota!",
+   "source": "biblioteca/HIS-055/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_e7d8cc5d_4",
    "lang": "gl",
    "style": "tutor",
@@ -546437,6 +548840,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_e845b2dd_26",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: música. Que facemos?",
+   "speech": "Mira: música. Que facemos?",
+   "source": "2_3.outubro.s4/d2/pregunta/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_e84a70c8_32",
    "lang": "gl",
    "style": "tutor",
@@ -546695,6 +549107,15 @@
    "text": "Círculo, brazos cruzados sobre o peito e un xiro suave para saudar a Lúa.",
    "speech": "Círculo, brazos cruzados sobre o peito e un xiro suave para saudar a Lúa.",
    "source": "asamblea.segundo_ciclo.abril.4_infantil/fase/1/consigna",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e8ad84ec_37",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está Lúa na cancela? Toca a Lúa!",
+   "speech": "Onde está Lúa na cancela? Toca a Lúa!",
+   "source": "biblioteca/HIS-053/significado",
    "pack": true
   },
   {
@@ -547109,6 +549530,15 @@
    "text": "Saltar arredor",
    "speech": "Saltar arredor",
    "source": "tpr.2_3.febreiro/s1/2_3.febreiro.s1.hop-around/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e95ef627_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: máscara. Que ten?",
+   "speech": "Mira: máscara. Que ten?",
+   "source": "5_6.febreiro.s1/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -556328,6 +558758,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_f8ff60b1_53",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: mazá. Busca ao lado e toca: vermello, vermella.",
+   "speech": "Mira: mazá. Busca ao lado e toca: vermello, vermella.",
+   "source": "2_3.marzo.s2/p5/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_f902efab_10",
    "lang": "gl",
    "style": "tutor",
@@ -556541,6 +558980,15 @@
    "text": "O mono tiña fame. Que comeu?",
    "speech": "O mono tiña fame. Que comeu?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_f963da16_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Acción: lavar. Con que?",
+   "speech": "Acción: lavar. Con que?",
+   "source": "2_3.maio.s1/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -557867,6 +560315,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_fb831b1e_38",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Parella: marrón e folla. Toca: marrón.",
+   "speech": "Parella: marrón e folla. Toca: marrón.",
+   "source": "0_2.novembro.s2/p7/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_fb8f1e8e_39",
    "lang": "gl",
    "style": "tutor",
@@ -557918,6 +560375,15 @@
    "text": "Fresco da granxa",
    "speech": "Fresco da granxa",
    "source": "tpr.4_5.marzo/s4/4_5.marzo.s4.fresh-from-the-farm/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_fbaa8772_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira: león. Onde está?",
+   "speech": "Mira: león. Onde está?",
+   "source": "3_4.febreiro.s3/d2/pregunta/significado",
    "pack": true
   },
   {
@@ -559403,6 +561869,15 @@
    "text": "Pisa amodo, non verques a auga",
    "speech": "Pisa amodo, non verques a auga",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_fe530015_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a toalla no alto? Tócaa!",
+   "speech": "Onde está a toalla no alto? Tócaa!",
+   "source": "biblioteca/HIS-038/significado",
    "pack": true
   },
   {

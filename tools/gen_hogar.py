@@ -186,6 +186,42 @@ def xoga(xogo, curso):
     return lo <= max(a, 1) and a + 1 <= hi
 
 
+# Frases de cinco o más palabras ya dadas en otro mes o en otra edad: no se
+# repiten (tarea 7, O-20261221-1). Se toma la siguiente de la lista de la unidad.
+_DADAS: set[str] = set()
+
+
+def frases_escena(curso, mes):
+    """Las frases de la adulta en las escenas de ese mes y edad, por semana:
+    el diálogo (2-6) y, si no hay, la cadena (0-2). Son de su mes y su edad."""
+    f = C / "escenas" / f"escenas_{curso}.json"
+    if not f.exists():
+        return []
+    out = []
+    for e in sorted(json.loads(f.read_text())["escenas"], key=lambda e: e["semana"]):
+        if e["mes"] != mes:
+            continue
+        for p in (e.get("dialogo") or []) + (e.get("cadena") or []):
+            if p.get("en") and p.get("gl") and p.get("es") and len(p["en"].split()) >= 5:
+                out.append({"en": p["en"], "gl": p["gl"], "es": p["es"]})
+    return out
+
+
+def nova(lista, i, extra=()):
+    for k in range(len(lista) + len(extra)):
+        item = lista[(i + k) % len(lista)] if k < len(lista) else extra[k - len(lista)]
+        clave = " ".join(item["en"].lower().split())
+        if len(clave.split()) < 5 or clave not in _DADAS:
+            if len(clave.split()) >= 5:
+                _DADAS.add(clave)
+            return item
+    SIN_NOVA.append(lista[i % len(lista)]["en"])
+    return lista[i % len(lista)]
+
+
+SIN_NOVA: list[str] = []
+
+
 def hogar(curso, mes, unidade, plan, cal, sig, xogos, steam, anterior):
     uid, n = mes_dentro(cal, curso, mes)
     u = plan[uid]
@@ -193,11 +229,12 @@ def hogar(curso, mes, unidade, plan, cal, sig, xogos, steam, anterior):
     # 18-36: órdenes TPR con su gesto; 3-6: fórmulas de turno (apartado 3).
     seg = u.get("accionsTPR") or u.get("formulas") or []
     fra = u.get("frasesAdulta") or []
+    escena_mes = frases_escena(curso, mes)
     escollidas = [
         ("palabra", voc[(2 * n) % len(voc)]),
-        ("orde" if u.get("accionsTPR") else "formula", seg[n % len(seg)]),
-        ("frase", fra[n % len(fra)]),
-        ("frase", fra[(n + 1) % len(fra)]),
+        ("orde" if u.get("accionsTPR") else "formula", nova(seg, n, escena_mes)),
+        ("frase", nova(fra, n, escena_mes)),
+        ("frase", nova(fra, n + 1, escena_mes)),
     ]
     (mgl, mes_), (egl, ees) = MOMENTO[uid]
     momento, escena = {"gl": mgl, "es": mes_}, {"gl": egl, "es": ees}
@@ -290,6 +327,9 @@ def main():
     sen_voz = [f for f in frases if f not in ingles]
     if sen_voz:
         print(f"FALLO: frases de las guías de casa sin voz: {sen_voz}")
+        return 1
+    if SIN_NOVA:
+        print(f"FALLO: {len(SIN_NOVA)} retos de casa sin frase nueva: {SIN_NOVA}")
         return 1
     if a.check and vellas:
         print(f"FALLO: {vellas} unidades con el bloque hogar sin regenerar "

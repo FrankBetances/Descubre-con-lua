@@ -203,54 +203,13 @@
           "es": "Combinar"
         },
         "frase": {
-          "en": "Wonderful! Please show your ticket to the officer.",
-          "gl": "Estupendo! Por favor, ensínalle o billete á persoa do control.",
-          "es": "¡Estupendo! Por favor, enséñale el billete a la persona del control."
-        },
-        "queFacer": {
-          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Wonderful! Please show your ticket to the officer.» e, despois, «Fasten your seatbelts».",
-          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Wonderful! Please show your ticket to the officer.» y, después, «Fasten your seatbelts»."
-        },
-        "mans": {
-          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
-          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
-        },
-        "esperaSegundos": 5,
-        "nonPedir": {
-          "gl": "Non é unha proba: se responde na lingua da casa, tamén vale, e o xogo segue.",
-          "es": "No es una prueba: si responde en la lengua de casa, también vale, y el juego sigue."
-        },
-        "recast": {
-          "silencio": {
-            "gl": "Fai ti o xesto e volve dicir «Wonderful! Please show your ticket to the officer.» amodo, sorrindo, e segue co xogo.",
-            "es": "Haz tú el gesto y vuelve a decir «Wonderful! Please show your ticket to the officer.» despacio, sonriendo, y sigue con el juego."
-          },
-          "linguaCasa": {
-            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Wonderful! Please show your ticket to the officer.».",
-            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Wonderful! Please show your ticket to the officer.»."
-          },
-          "unhaPalabra": {
-            "gl": "Celébrao e engade o que falta: «Yes! Wonderful! Please show your ticket to the officer.».",
-            "es": "Celébralo y añade lo que falta: «Yes! Wonderful! Please show your ticket to the officer.»."
-          }
-        }
-      },
-      {
-        "id": "reto.curso_5_6.04.4",
-        "semana": 4,
-        "fase": "consolidar",
-        "nomeFase": {
-          "gl": "Consolidar",
-          "es": "Consolidar"
-        },
-        "frase": {
           "en": "Do you remember which vehicle the explorers used when they crossed the wide river?",
           "gl": "Lembras que vehículo usaron os exploradores cando cruzaron o río ancho?",
           "es": "¿Te acuerdas de qué vehículo usaron los exploradores cuando cruzaron el río ancho?"
         },
         "queFacer": {
-          "gl": "Di o comezo, «Do you remember which vehicle the explorers used when they crossed the wide…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
-          "es": "Di el comienzo, «Do you remember which vehicle the explorers used when they crossed the wide…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Do you remember which vehicle the explorers used when they crossed the wide river?» e, despois, «Fasten your seatbelts».",
+          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Do you remember which vehicle the explorers used when they crossed the wide river?» y, después, «Fasten your seatbelts»."
         },
         "mans": {
           "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
@@ -273,6 +232,47 @@
           "unhaPalabra": {
             "gl": "Celébrao e engade o que falta: «Yes! Do you remember which vehicle the explorers used when they crossed the wide river?».",
             "es": "Celébralo y añade lo que falta: «Yes! Do you remember which vehicle the explorers used when they crossed the wide river?»."
+          }
+        }
+      },
+      {
+        "id": "reto.curso_5_6.04.4",
+        "semana": 4,
+        "fase": "consolidar",
+        "nomeFase": {
+          "gl": "Consolidar",
+          "es": "Consolidar"
+        },
+        "frase": {
+          "en": "Why by plane?",
+          "gl": "Por que en avión?",
+          "es": "¿Por qué en avión?"
+        },
+        "queFacer": {
+          "gl": "Di o comezo, «Why by…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
+          "es": "Di el comienzo, «Why by…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+        },
+        "mans": {
+          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
+          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
+        },
+        "esperaSegundos": 5,
+        "nonPedir": {
+          "gl": "Non é unha proba: se responde na lingua da casa, tamén vale, e o xogo segue.",
+          "es": "No es una prueba: si responde en la lengua de casa, también vale, y el juego sigue."
+        },
+        "recast": {
+          "silencio": {
+            "gl": "Fai ti o xesto e volve dicir «Why by plane?» amodo, sorrindo, e segue co xogo.",
+            "es": "Haz tú el gesto y vuelve a decir «Why by plane?» despacio, sonriendo, y sigue con el juego."
+          },
+          "linguaCasa": {
+            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Why by plane?».",
+            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Why by plane?»."
+          },
+          "unhaPalabra": {
+            "gl": "Celébrao e engade o que falta: «Yes! Why by plane?».",
+            "es": "Celébralo y añade lo que falta: «Yes! Why by plane?»."
           }
         }
       }
@@ -462,7 +462,7 @@
         },
         "casa": {
           "tipo": "queOnde",
-          "en": "What is in the grass?",
+          "en": "What is moving in the tall grass?",
           "axuda": {
             "gl": "Pregunta e agarda. Se o di na súa lingua ou move o brazo en zigzag, devólvello: «A snake! A green snake!».",
             "es": "Pregunta y espera. Si lo dice en su lengua o mueve el brazo en zigzag, devuélveselo: «A snake! A green snake!»."

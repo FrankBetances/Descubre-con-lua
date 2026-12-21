@@ -205,54 +205,13 @@
           "es": "Combinar"
         },
         "frase": {
-          "en": "Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.",
-          "gl": "Si! Dóelle a pata porque caeu. Poñámoslle unha venda suave.",
-          "es": "¡Sí! Le duele la pata porque se cayó. Vamos a ponerle una venda suave."
-        },
-        "queFacer": {
-          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.» e, despois, «Where does it hurt?».",
-          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.» y, después, «Where does it hurt?»."
-        },
-        "mans": {
-          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
-          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
-        },
-        "esperaSegundos": 5,
-        "nonPedir": {
-          "gl": "Non é unha proba: se responde na lingua da casa, tamén vale, e o xogo segue.",
-          "es": "No es una prueba: si responde en la lengua de casa, también vale, y el juego sigue."
-        },
-        "recast": {
-          "silencio": {
-            "gl": "Fai ti o xesto e volve dicir «Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.» amodo, sorrindo, e segue co xogo.",
-            "es": "Haz tú el gesto y vuelve a decir «Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.» despacio, sonriendo, y sigue con el juego."
-          },
-          "linguaCasa": {
-            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.».",
-            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.»."
-          },
-          "unhaPalabra": {
-            "gl": "Celébrao e engade o que falta: «Yes! Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.».",
-            "es": "Celébralo y añade lo que falta: «Yes! Yes! His paw is hurt because he fell down. Let's put a soft bandage on it.»."
-          }
-        }
-      },
-      {
-        "id": "reto.curso_4_5.10.4",
-        "semana": 4,
-        "fase": "consolidar",
-        "nomeFase": {
-          "gl": "Consolidar",
-          "es": "Consolidar"
-        },
-        "frase": {
           "en": "The little kitten is scared of the doctor.",
           "gl": "O gatiño ten medo do doutor.",
           "es": "El gatito tiene miedo del doctor."
         },
         "queFacer": {
-          "gl": "Di o comezo, «The little kitten is scared of the…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
-          "es": "Di el comienzo, «The little kitten is scared of the…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «The little kitten is scared of the doctor.» e, despois, «Where does it hurt?».",
+          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «The little kitten is scared of the doctor.» y, después, «Where does it hurt?»."
         },
         "mans": {
           "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
@@ -275,6 +234,47 @@
           "unhaPalabra": {
             "gl": "Celébrao e engade o que falta: «Yes! The little kitten is scared of the doctor.».",
             "es": "Celébralo y añade lo que falta: «Yes! The little kitten is scared of the doctor.»."
+          }
+        }
+      },
+      {
+        "id": "reto.curso_4_5.10.4",
+        "semana": 4,
+        "fase": "consolidar",
+        "nomeFase": {
+          "gl": "Consolidar",
+          "es": "Consolidar"
+        },
+        "frase": {
+          "en": "Do you remember when it rained a lot yesterday? How did you feel?",
+          "gl": "Lembras cando onte choveu moito? Como te sentiches?",
+          "es": "¿Te acuerdas de cuando ayer llovió mucho? ¿Cómo te sentiste?"
+        },
+        "queFacer": {
+          "gl": "Di o comezo, «Do you remember when it rained a lot yesterday? How did you…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
+          "es": "Di el comienzo, «Do you remember when it rained a lot yesterday? How did you…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+        },
+        "mans": {
+          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
+          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
+        },
+        "esperaSegundos": 5,
+        "nonPedir": {
+          "gl": "Non é unha proba: se responde na lingua da casa, tamén vale, e o xogo segue.",
+          "es": "No es una prueba: si responde en la lengua de casa, también vale, y el juego sigue."
+        },
+        "recast": {
+          "silencio": {
+            "gl": "Fai ti o xesto e volve dicir «Do you remember when it rained a lot yesterday? How did you feel?» amodo, sorrindo, e segue co xogo.",
+            "es": "Haz tú el gesto y vuelve a decir «Do you remember when it rained a lot yesterday? How did you feel?» despacio, sonriendo, y sigue con el juego."
+          },
+          "linguaCasa": {
+            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Do you remember when it rained a lot yesterday? How did you feel?».",
+            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Do you remember when it rained a lot yesterday? How did you feel?»."
+          },
+          "unhaPalabra": {
+            "gl": "Celébrao e engade o que falta: «Yes! Do you remember when it rained a lot yesterday? How did you feel?».",
+            "es": "Celébralo y añade lo que falta: «Yes! Do you remember when it rained a lot yesterday? How did you feel?»."
           }
         }
       }
@@ -498,7 +498,7 @@
             }
           },
           "achegar": {
-            "en": "Do you see squirrels in the park?",
+            "en": "Can you climb a tree like the squirrel?",
             "axuda": {
               "gl": "Fai co dedo coma se buscases no parque e agarda.",
               "es": "Haz con el dedo como si buscaras en el parque y espera."
@@ -585,7 +585,7 @@
         },
         "recast": {
           "silencio": {
-            "en": "Look, Lúa gives a chestnut. Here you are!",
+            "en": "Look, Lúa gives the squirrel a chestnut. Thank you!",
             "axuda": {
               "gl": "Fai ti o xesto de dar unha castaña coa man aberta.",
               "es": "Haz tú el gesto de dar una castaña con la mano abierta."

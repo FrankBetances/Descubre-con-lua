@@ -411,8 +411,8 @@ def _variantes_toca(k: str, otra: str, palabra) -> list[tuple[str, str, str]]:
     sk, so = ({x: w["significado"][x].lower() for x in ("es", "gl")} for w in (wk, wo))
     return [
         (f"{_cap(wk['en'].lower())} and {wo['en'].lower()} go together. Touch {fk}.",
-         f"{_cap(sk['es'])} y {so['es']} van juntos. Toca: {sk['es']}.",
-         f"{_cap(sk['gl'])} e {so['gl']} van xuntos. Toca: {sk['gl']}."),
+         f"Pareja: {sk['es']} y {so['es']}. Toca: {sk['es']}.",
+         f"Parella: {sk['gl']} e {so['gl']}. Toca: {sk['gl']}."),
         (f"Look at {fo}. Now touch {fk}.",
          f"Mira: {so['es']}. Ahora toca: {sk['es']}.",
          f"Mira: {so['gl']}. Agora toca: {sk['gl']}."),
@@ -420,8 +420,8 @@ def _variantes_toca(k: str, otra: str, palabra) -> list[tuple[str, str, str]]:
          f"Primero {so['es']}, luego {sk['es']}. Toca: {sk['es']}.",
          f"Primeiro {so['gl']}, despois {sk['gl']}. Toca: {sk['gl']}."),
         (f"Can you find {fk} near {fo}? Touch {fk}.",
-         f"¿Encuentras {sk['es']} cerca de {so['es']}? Toca: {sk['es']}.",
-         f"Atopas {sk['gl']} preto de {so['gl']}? Toca: {sk['gl']}."),
+         f"Mira: {so['es']}. Busca al lado y toca: {sk['es']}.",
+         f"Mira: {so['gl']}. Busca ao lado e toca: {sk['gl']}."),
     ]
 
 
@@ -435,21 +435,21 @@ def _pregunta_conexion(w: str, c: dict, palabra) -> list[tuple[str, str, str]]:
     so = {x: wo["significado"][x].lower() for x in ("es", "gl")}
     out = []
     if tipo == "accion" and w == a:
-        out.append((f"What do we do with {fo}?", f"¿Qué hacemos con {so['es']}?", f"Que facemos con {so['gl']}?"))
+        out.append((f"What do we do with {fo}?", f"Mira: {so['es']}. ¿Qué hacemos?", f"Mira: {so['gl']}. Que facemos?"))
     elif tipo == "accion":
-        out.append((f"What can we {wo['en'].lower()}?", f"¿Qué podemos {so['es']}?", f"Que podemos {so['gl']}?"))
+        out.append((f"What can we {wo['en'].lower()}?", f"Acción: {so['es']}. ¿Con qué?", f"Acción: {so['gl']}. Con que?"))
     elif tipo == "partes" and w == a:
-        out.append((f"What does {fo} have?", f"¿Qué tiene {so['es']}?", f"Que ten {so['gl']}?"))
+        out.append((f"What does {fo} have?", f"Mira: {so['es']}. ¿Qué tiene?", f"Mira: {so['gl']}. Que ten?"))
     elif tipo == "partes":
-        out.append((f"What has {fo}?", f"¿Quién tiene {so['es']}?", f"Quen ten {so['gl']}?"))
+        out.append((f"What has {fo}?", f"Mira: {so['es']}. ¿De quién es?", f"Mira: {so['gl']}. De quen é?"))
     elif tipo == "lugar" and w == de:
-        out.append((f"What is in {fo}?", f"¿Qué hay en {so['es']}?", f"Que hai en {so['gl']}?"))
+        out.append((f"What is in {fo}?", f"Mira: {so['es']}. ¿Qué hay ahí?", f"Mira: {so['gl']}. Que hai aí?"))
     elif tipo == "lugar":
-        out.append((f"Where is {fo}?", f"¿Dónde está {so['es']}?", f"Onde está {so['gl']}?"))
+        out.append((f"Where is {fo}?", f"Mira: {so['es']}. ¿Dónde está?", f"Mira: {so['gl']}. Onde está?"))
     elif tipo == "necesita" and w == a:
-        out.append((f"What does {fo} need?", f"¿Qué necesita {so['es']}?", f"Que necesita {so['gl']}?"))
+        out.append((f"What does {fo} need?", f"Mira: {so['es']}. ¿Qué necesita?", f"Mira: {so['gl']}. Que necesita?"))
     elif tipo == "color" and w == a:
-        out.append((f"What colour is {fo}?", f"¿De qué color es {so['es']}?", f"De que cor é {so['gl']}?"))
+        out.append((f"What colour is {fo}?", f"Mira: {so['es']}. ¿De qué color es?", f"Mira: {so['gl']}. De que cor é?"))
     elif tipo == "contrario":
         out.append((f"What is the opposite of {wo['en'].lower()}?", f"¿Qué es lo contrario de {so['es']}?",
                     f"Que é o contrario de {so['gl']}?"))

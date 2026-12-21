@@ -855,8 +855,8 @@
     {
      "tipo": "toca",
      "en": "Big and ball go together. Touch big.",
-     "es": "Grande y pelota van juntos. Toca: grande.",
-     "gl": "Grande e pelota van xuntos. Toca: grande.",
+     "es": "Pareja: grande y pelota. Toca: grande.",
+     "gl": "Parella: grande e pelota. Toca: grande.",
      "palabras": [
       "big",
       "ball"
@@ -871,8 +871,8 @@
     {
      "tipo": "toca",
      "en": "Can you find small near big? Touch small.",
-     "es": "¿Encuentras pequeño, pequeña cerca de grande? Toca: pequeño, pequeña.",
-     "gl": "Atopas pequeno, pequena preto de grande? Toca: pequeno, pequena.",
+     "es": "Mira: grande. Busca al lado y toca: pequeño, pequeña.",
+     "gl": "Mira: grande. Busca ao lado e toca: pequeno, pequena.",
      "palabras": [
       "small",
       "big"
@@ -1328,8 +1328,8 @@
        "es": "En el parque (escena «Jugamos juntos» · más): \"Can you find small near big? Touch small.\", al aire libre con su gesto.",
        "en": "Can you find small near big? Touch small.",
        "xesto": {
-        "gl": "Atopas pequeno, pequena preto de grande? Toca: pequeno, pequena.",
-        "es": "¿Encuentras pequeño, pequeña cerca de grande? Toca: pequeño, pequeña."
+        "gl": "Mira: grande. Busca ao lado e toca: pequeno, pequena.",
+        "es": "Mira: grande. Busca al lado y toca: pequeño, pequeña."
        }
       }
      }
@@ -5011,8 +5011,8 @@
     {
      "tipo": "toca",
      "en": "Music and dance go together. Touch the music.",
-     "es": "Música y bailar van juntos. Toca: música.",
-     "gl": "Música e bailar van xuntos. Toca: música.",
+     "es": "Pareja: música y bailar. Toca: música.",
+     "gl": "Parella: música e bailar. Toca: música.",
      "palabras": [
       "music",
       "dance"
@@ -5148,9 +5148,9 @@
      "palabra": "dance",
      "en": "What do we do with the music?",
      "r_en": "Dance!",
-     "es": "¿Qué hacemos con música?",
+     "es": "Mira: música. ¿Qué hacemos?",
      "r_es": "¡Bailar!",
-     "gl": "Que facemos con música?",
+     "gl": "Mira: música. Que facemos?",
      "r_gl": "Bailar!"
     },
     {
@@ -8603,8 +8603,8 @@
     {
      "tipo": "toca",
      "en": "Splash and puddle go together. Touch splash.",
-     "es": "Salpicar y charco van juntos. Toca: salpicar.",
-     "gl": "Salpicar e poza van xuntos. Toca: salpicar.",
+     "es": "Pareja: salpicar y charco. Toca: salpicar.",
+     "gl": "Parella: salpicar e poza. Toca: salpicar.",
      "palabras": [
       "splash",
       "puddle"
@@ -9045,8 +9045,8 @@
        "es": "Antes de dormir (escena «¡Charcos!» · más): \"Splash and puddle go together. Touch splash.\", con voz suave antes del cuento.",
        "en": "Splash and puddle go together. Touch splash.",
        "xesto": {
-        "gl": "Salpicar e poza van xuntos. Toca: salpicar.",
-        "es": "Salpicar y charco van juntos. Toca: salpicar."
+        "gl": "Parella: salpicar e poza. Toca: salpicar.",
+        "es": "Pareja: salpicar y charco. Toca: salpicar."
        }
       },
       "parque": {
@@ -9999,8 +9999,8 @@
     {
      "tipo": "toca",
      "en": "Cold and coat go together. Touch cold.",
-     "es": "Frío, fría y abrigo van juntos. Toca: frío, fría.",
-     "gl": "Frío, fría e abrigo van xuntos. Toca: frío, fría.",
+     "es": "Pareja: frío, fría y abrigo. Toca: frío, fría.",
+     "gl": "Parella: frío, fría e abrigo. Toca: frío, fría.",
      "palabras": [
       "cold",
       "coat"
@@ -10432,8 +10432,8 @@
        "es": "En el parque (escena «Ropa de invierno» · núcleo): \"Cold and coat go together. Touch cold.\", al aire libre con su gesto.",
        "en": "Cold and coat go together. Touch cold.",
        "xesto": {
-        "gl": "Frío, fría e abrigo van xuntos. Toca: frío, fría.",
-        "es": "Frío, fría y abrigo van juntos. Toca: frío, fría."
+        "gl": "Parella: frío, fría e abrigo. Toca: frío, fría.",
+        "es": "Pareja: frío, fría y abrigo. Toca: frío, fría."
        }
       }
      }
@@ -11635,9 +11635,9 @@
      "palabra": "bus",
      "en": "What does the wheels have?",
      "r_en": "Bus!",
-     "es": "¿Qué tiene ruedas?",
+     "es": "Mira: ruedas. ¿Qué tiene?",
      "r_es": "¡Autobús!",
-     "gl": "Que ten rodas?",
+     "gl": "Mira: rodas. Que ten?",
      "r_gl": "Autobús!"
     },
     {
@@ -17951,8 +17951,8 @@
     {
      "tipo": "toca",
      "en": "Can you find red near the apple? Touch red.",
-     "es": "¿Encuentras rojo, roja cerca de manzana? Toca: rojo, roja.",
-     "gl": "Atopas vermello, vermella preto de mazá? Toca: vermello, vermella.",
+     "es": "Mira: manzana. Busca al lado y toca: rojo, roja.",
+     "gl": "Mira: mazá. Busca ao lado e toca: vermello, vermella.",
      "palabras": [
       "red",
       "apple"
@@ -17983,8 +17983,8 @@
     {
      "tipo": "toca",
      "en": "Banana and yellow go together. Touch the banana.",
-     "es": "Plátano y amarillo, amarilla van juntos. Toca: plátano.",
-     "gl": "Plátano e amarelo, amarela van xuntos. Toca: plátano.",
+     "es": "Pareja: plátano y amarillo, amarilla. Toca: plátano.",
+     "gl": "Parella: plátano e amarelo, amarela. Toca: plátano.",
      "palabras": [
       "banana",
       "yellow"
@@ -18113,9 +18113,9 @@
      "palabra": "red",
      "en": "What colour is the apple?",
      "r_en": "Red!",
-     "es": "¿De qué color es manzana?",
+     "es": "Mira: manzana. ¿De qué color es?",
      "r_es": "¡Roja!",
-     "gl": "De que cor é mazá?",
+     "gl": "Mira: mazá. De que cor é?",
      "r_gl": "Vermella!"
     },
     {
@@ -18377,8 +18377,8 @@
        "es": "En el parque (escena «Frutas de primavera» · núcleo): \"Can you find red near the apple? Touch red.\", al aire libre con su gesto.",
        "en": "Can you find red near the apple? Touch red.",
        "xesto": {
-        "gl": "Atopas vermello, vermella preto de mazá? Toca: vermello, vermella.",
-        "es": "¿Encuentras rojo, roja cerca de manzana? Toca: rojo, roja."
+        "gl": "Mira: mazá. Busca ao lado e toca: vermello, vermella.",
+        "es": "Mira: manzana. Busca al lado y toca: rojo, roja."
        }
       }
      }
@@ -18748,8 +18748,8 @@
     {
      "tipo": "toca",
      "en": "Small and bounce go together. Touch small.",
-     "es": "Pequeño, pequeña y botar van juntos. Toca: pequeño, pequeña.",
-     "gl": "Pequeno, pequena e botar van xuntos. Toca: pequeno, pequena.",
+     "es": "Pareja: pequeño, pequeña y botar. Toca: pequeño, pequeña.",
+     "gl": "Parella: pequeno, pequena e botar. Toca: pequeno, pequena.",
      "palabras": [
       "small",
       "bounce"
@@ -19234,8 +19234,8 @@
        "es": "En el parque (escena «Cubos y bolas» · más): \"Small and bounce go together. Touch small.\", al aire libre con su gesto.",
        "en": "Small and bounce go together. Touch small.",
        "xesto": {
-        "gl": "Pequeno, pequena e botar van xuntos. Toca: pequeno, pequena.",
-        "es": "Pequeño, pequeña y botar van juntos. Toca: pequeño, pequeña."
+        "gl": "Parella: pequeno, pequena e botar. Toca: pequeno, pequena.",
+        "es": "Pareja: pequeño, pequeña y botar. Toca: pequeño, pequeña."
        }
       }
      }
@@ -19491,8 +19491,8 @@
     {
      "tipo": "toca",
      "en": "Red and cake go together. Touch red.",
-     "es": "Rojo, roja y tarta van juntos. Toca: rojo, roja.",
-     "gl": "Vermello, vermella e bolo van xuntos. Toca: vermello, vermella.",
+     "es": "Pareja: rojo, roja y tarta. Toca: rojo, roja.",
+     "gl": "Parella: vermello, vermella e bolo. Toca: vermello, vermella.",
      "palabras": [
       "red",
       "cake"
@@ -20238,8 +20238,8 @@
     {
      "tipo": "toca",
      "en": "Sun and grass go together. Touch the sun.",
-     "es": "Sol y hierba van juntos. Toca: sol.",
-     "gl": "Sol e herba van xuntos. Toca: sol.",
+     "es": "Pareja: sol y hierba. Toca: sol.",
+     "gl": "Parella: sol e herba. Toca: sol.",
      "palabras": [
       "sun",
       "grass"
@@ -20364,9 +20364,9 @@
      "palabra": "flower",
      "en": "What is in the grass?",
      "r_en": "Flower!",
-     "es": "¿Qué hay en hierba?",
+     "es": "Mira: hierba. ¿Qué hay ahí?",
      "r_es": "¡Flor!",
-     "gl": "Que hai en herba?",
+     "gl": "Mira: herba. Que hai aí?",
      "r_gl": "Flor!"
     },
     {
@@ -22541,9 +22541,9 @@
      "palabra": "egg",
      "en": "What does the hen have?",
      "r_en": "Egg!",
-     "es": "¿Qué tiene gallina?",
+     "es": "Mira: gallina. ¿Qué tiene?",
      "r_es": "¡Huevo!",
-     "gl": "Que ten galiña?",
+     "gl": "Mira: galiña. Que ten?",
      "r_gl": "Ovo!"
     },
     {
@@ -23263,9 +23263,9 @@
      "palabra": "soap",
      "en": "What can we wash?",
      "r_en": "Soap!",
-     "es": "¿Qué podemos lavar?",
+     "es": "Acción: lavar. ¿Con qué?",
      "r_es": "¡Jabón!",
-     "gl": "Que podemos lavar?",
+     "gl": "Acción: lavar. Con que?",
      "r_gl": "Xabón!"
     },
     {
@@ -25496,9 +25496,9 @@
      "palabra": "wash",
      "en": "What can we socks?",
      "r_en": "Wash!",
-     "es": "¿Qué podemos calcetines?",
+     "es": "Acción: calcetines. ¿Con qué?",
      "r_es": "¡Lavar!",
-     "gl": "Que podemos calcetíns?",
+     "gl": "Acción: calcetíns. Con que?",
      "r_gl": "Lavar!"
     },
     {

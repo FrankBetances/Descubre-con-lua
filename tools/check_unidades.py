@@ -280,6 +280,17 @@ def ingles_do_curriculo(curso: str, mes: int) -> set[str]:
             for i in un.get(campo) or [] if isinstance(i, dict) and i.get("en")}
 
 
+def ingles_da_escena(curso: str, mes) -> set[str]:
+    """Las frases de las escenas de ese mes y edad (tarea 7): cuando el plan
+    del mes ya no tiene una frase sin repetir, el reto de casa toma una de la
+    escena de su mes, que es de su edad y de su semana."""
+    f = Path(__file__).resolve().parents[1] / "assets/content/escenas" / f"escenas_{curso}.json"
+    if not f.exists():
+        return set()
+    return {p["en"] for e in json.loads(f.read_text(encoding="utf-8"))["escenas"] if e.get("mes") == mes
+            for p in (e.get("dialogo") or []) + (e.get("cadena") or []) if p.get("en")}
+
+
 def revisar_hogar(curso: str, u: dict, donde: str, fallos: list[str]) -> None:
     """F5, apartado 8.3: la guía de casa del mes."""
     h = u.get("hogar")
@@ -291,7 +302,7 @@ def revisar_hogar(curso: str, u: dict, donde: str, fallos: list[str]) -> None:
     retos = h.get("retosCasa") or []
     if [r.get("semana") for r in retos] != [1, 2, 3, 4]:
         fallos.append(f"{donde}: hogar.retosCasa: tienen que ser cuatro, semanas 1 a 4")
-    ingles = ingles_do_curriculo(curso, u.get("mesCalendario"))
+    ingles = ingles_do_curriculo(curso, u.get("mesCalendario")) | ingles_da_escena(curso, u.get("mesCalendario"))
     for r in retos:
         rd = f"{donde}: hogar.reto.{r.get('semana')}"
         en = (r.get("frase") or {}).get("en")

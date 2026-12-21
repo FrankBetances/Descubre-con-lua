@@ -187,13 +187,13 @@
           "es": "Combinar"
         },
         "frase": {
-          "en": "Let's share! First my turn, then your turn.",
-          "gl": "Compartimos! Primeiro a miña quenda e despois a túa.",
-          "es": "¡Compartimos! Primero mi turno y después el tuyo."
+          "en": "Yes, a big red truck is on the bridge!",
+          "gl": "Si, un camión vermello e grande está enriba da ponte!",
+          "es": "¡Sí, un camión rojo y grande está encima del puente!"
         },
         "queFacer": {
-          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Let's share! First my turn, then your turn.» e, despois, «My turn».",
-          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Let's share! First my turn, then your turn.» y, después, «My turn»."
+          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Yes, a big red truck is on the bridge!» e, despois, «My turn».",
+          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Yes, a big red truck is on the bridge!» y, después, «My turn»."
         },
         "mans": {
           "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
@@ -206,16 +206,16 @@
         },
         "recast": {
           "silencio": {
-            "gl": "Fai ti o xesto e volve dicir «Let's share! First my turn, then your turn.» amodo, sorrindo, e segue co xogo.",
-            "es": "Haz tú el gesto y vuelve a decir «Let's share! First my turn, then your turn.» despacio, sonriendo, y sigue con el juego."
+            "gl": "Fai ti o xesto e volve dicir «Yes, a big red truck is on the bridge!» amodo, sorrindo, e segue co xogo.",
+            "es": "Haz tú el gesto y vuelve a decir «Yes, a big red truck is on the bridge!» despacio, sonriendo, y sigue con el juego."
           },
           "linguaCasa": {
-            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Let's share! First my turn, then your turn.».",
-            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Let's share! First my turn, then your turn.»."
+            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Yes, a big red truck is on the bridge!».",
+            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Yes, a big red truck is on the bridge!»."
           },
           "unhaPalabra": {
-            "gl": "Celébrao e engade o que falta: «Yes! Let's share! First my turn, then your turn.».",
-            "es": "Celébralo y añade lo que falta: «Yes! Let's share! First my turn, then your turn.»."
+            "gl": "Celébrao e engade o que falta: «Yes! Yes, a big red truck is on the bridge!».",
+            "es": "Celébralo y añade lo que falta: «Yes! Yes, a big red truck is on the bridge!»."
           }
         }
       },
@@ -228,13 +228,13 @@
           "es": "Consolidar"
         },
         "frase": {
-          "en": "Look, what is on the bridge?",
-          "gl": "Mira, que hai enriba da ponte?",
-          "es": "Mira, ¿qué hay encima del puente?"
+          "en": "On the bridge!",
+          "gl": "Enriba da ponte!",
+          "es": "¡Encima del puente!"
         },
         "queFacer": {
-          "gl": "Di o comezo, «Look, what is on the…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
-          "es": "Di el comienzo, «Look, what is on the…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+          "gl": "Di o comezo, «On the…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
+          "es": "Di el comienzo, «On the…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
         },
         "mans": {
           "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
@@ -247,16 +247,16 @@
         },
         "recast": {
           "silencio": {
-            "gl": "Fai ti o xesto e volve dicir «Look, what is on the bridge?» amodo, sorrindo, e segue co xogo.",
-            "es": "Haz tú el gesto y vuelve a decir «Look, what is on the bridge?» despacio, sonriendo, y sigue con el juego."
+            "gl": "Fai ti o xesto e volve dicir «On the bridge!» amodo, sorrindo, e segue co xogo.",
+            "es": "Haz tú el gesto y vuelve a decir «On the bridge!» despacio, sonriendo, y sigue con el juego."
           },
           "linguaCasa": {
-            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Look, what is on the bridge?».",
-            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Look, what is on the bridge?»."
+            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «On the bridge!».",
+            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «On the bridge!»."
           },
           "unhaPalabra": {
-            "gl": "Celébrao e engade o que falta: «Yes! Look, what is on the bridge?».",
-            "es": "Celébralo y añade lo que falta: «Yes! Look, what is on the bridge?»."
+            "gl": "Celébrao e engade o que falta: «Yes! On the bridge!».",
+            "es": "Celébralo y añade lo que falta: «Yes! On the bridge!»."
           }
         }
       }
@@ -480,7 +480,7 @@
             }
           },
           "achegar": {
-            "en": "Do you jump in puddles?",
+            "en": "Do you jump in puddles with your friends?",
             "axuda": {
               "gl": "Dá un saltiño no sitio e agarda un xesto ou un si.",
               "es": "Da un saltito en el sitio y espera un gesto o un sí."

@@ -4195,8 +4195,8 @@
     {
      "tipo": "toca",
      "en": "Knees and feet go together. Touch the knees.",
-     "es": "Rodillas y pies van juntos. Toca: rodillas.",
-     "gl": "Xeonllos e pés van xuntos. Toca: xeonllos.",
+     "es": "Pareja: rodillas y pies. Toca: rodillas.",
+     "gl": "Parella: xeonllos e pés. Toca: xeonllos.",
      "palabras": [
       "knees",
       "feet"
@@ -4339,9 +4339,9 @@
      "palabra": "touch",
      "en": "What do we do with the head?",
      "r_en": "Touch your knees!",
-     "es": "¿Qué hacemos con cabeza?",
+     "es": "Mira: cabeza. ¿Qué hacemos?",
      "r_es": "¡Tócate las rodillas!",
-     "gl": "Que facemos con cabeza?",
+     "gl": "Mira: cabeza. Que facemos?",
      "r_gl": "Toca os xeonllos!"
     },
     {
@@ -8094,9 +8094,9 @@
      "palabra": "potato",
      "en": "What is in the fire?",
      "r_en": "Potato!",
-     "es": "¿Qué hay en fuego?",
+     "es": "Mira: fuego. ¿Qué hay ahí?",
      "r_es": "¡Patata!",
-     "gl": "Que hai en lume?",
+     "gl": "Mira: lume. Que hai aí?",
      "r_gl": "Pataca!"
     },
     {
@@ -12587,9 +12587,9 @@
      "palabra": "cake",
      "en": "What has the party?",
      "r_en": "A cake.",
-     "es": "¿Quién tiene fiesta?",
+     "es": "Mira: fiesta. ¿De quién es?",
      "r_es": "Una tarta.",
-     "gl": "Quen ten festa?",
+     "gl": "Mira: festa. De quen é?",
      "r_gl": "Unha torta."
     },
     {
@@ -17854,9 +17854,9 @@
      "palabra": "jungle",
      "en": "Where is the lion?",
      "r_en": "In the jungle.",
-     "es": "¿Dónde está león?",
+     "es": "Mira: león. ¿Dónde está?",
      "r_es": "En la selva.",
-     "gl": "Onde está león?",
+     "gl": "Mira: león. Onde está?",
      "r_gl": "Na selva."
     },
     {
@@ -17874,9 +17874,9 @@
      "palabra": "monkey",
      "en": "What is in the tree?",
      "r_en": "The monkey.",
-     "es": "¿Qué hay en árbol?",
+     "es": "Mira: árbol. ¿Qué hay ahí?",
      "r_es": "El mono.",
-     "gl": "Que hai en árbore?",
+     "gl": "Mira: árbore. Que hai aí?",
      "r_gl": "O mono."
     },
     {
@@ -19310,9 +19310,9 @@
      "palabra": "pink",
      "en": "What colour is the crayon?",
      "r_en": "Pink!",
-     "es": "¿De qué color es cera de colores?",
+     "es": "Mira: cera de colores. ¿De qué color es?",
      "r_es": "¡Rosa!",
-     "gl": "De que cor é cera de cor?",
+     "gl": "Mira: cera de cor. De que cor é?",
      "r_gl": "Rosa!"
     },
     {
@@ -22144,8 +22144,8 @@
     {
      "tipo": "toca",
      "en": "Hot and sun go together. Touch hot.",
-     "es": "Caliente y sol van juntos. Toca: caliente.",
-     "gl": "Quente e sol van xuntos. Toca: quente.",
+     "es": "Pareja: caliente y sol. Toca: caliente.",
+     "gl": "Parella: quente e sol. Toca: quente.",
      "palabras": [
       "hot",
       "sun"
@@ -22315,12 +22315,12 @@
     {
      "fase": "accion",
      "palabra": "cloud",
-     "en": "Where does rain come from?",
+     "en": "Look up! What brings the rain?",
      "r_en": "A cloud.",
-     "es": "¿De dónde viene la lluvia?",
-     "r_es": "De una nube.",
-     "gl": "De onde vén a choiva?",
-     "r_gl": "Dunha nube."
+     "es": "¡Mira arriba! ¿Qué trae la lluvia?",
+     "r_es": "Una nube.",
+     "gl": "Mira arriba! Que trae a choiva?",
+     "r_gl": "Unha nube."
     },
     {
      "fase": "porque",
@@ -22571,8 +22571,8 @@
        "es": "En el parque (escena «Llueve y hace sol» · núcleo): \"Hot and sun go together. Touch hot.\", al aire libre con su gesto.",
        "en": "Hot and sun go together. Touch hot.",
        "xesto": {
-        "gl": "Quente e sol van xuntos. Toca: quente.",
-        "es": "Caliente y sol van juntos. Toca: caliente."
+        "gl": "Parella: quente e sol. Toca: quente.",
+        "es": "Pareja: caliente y sol. Toca: caliente."
        }
       }
      }
@@ -22885,8 +22885,8 @@
     {
      "tipo": "toca",
      "en": "Seed and soil go together. Touch the seed.",
-     "es": "Semilla y tierra van juntos. Toca: semilla.",
-     "gl": "Semente e terra van xuntos. Toca: semente.",
+     "es": "Pareja: semilla y tierra. Toca: semilla.",
+     "gl": "Parella: semente e terra. Toca: semente.",
      "palabras": [
       "seed",
       "soil"
@@ -23310,8 +23310,8 @@
        "es": "En el parque (escena «Semillas y flores» · núcleo): \"Seed and soil go together. Touch the seed.\", al aire libre con su gesto.",
        "en": "Seed and soil go together. Touch the seed.",
        "xesto": {
-        "gl": "Semente e terra van xuntos. Toca: semente.",
-        "es": "Semilla y tierra van juntos. Toca: semilla."
+        "gl": "Parella: semente e terra. Toca: semente.",
+        "es": "Pareja: semilla y tierra. Toca: semilla."
        }
       }
      }
@@ -25317,9 +25317,9 @@
      "palabra": "wash",
      "en": "What do we do with the soap?",
      "r_en": "Wash our hands.",
-     "es": "¿Qué hacemos con jabón?",
+     "es": "Mira: jabón. ¿Qué hacemos?",
      "r_es": "Lavarnos las manos.",
-     "gl": "Que facemos con xabón?",
+     "gl": "Mira: xabón. Que facemos?",
      "r_gl": "Lavar as mans."
     },
     {
@@ -25875,8 +25875,8 @@
     {
      "tipo": "toca",
      "en": "Bath and duck go together. Touch the bath.",
-     "es": "Baño y pato van juntos. Toca: baño.",
-     "gl": "Baño e pato van xuntos. Toca: baño.",
+     "es": "Pareja: baño y pato. Toca: baño.",
+     "gl": "Parella: baño e pato. Toca: baño.",
      "palabras": [
       "bath",
       "duck"
@@ -26295,8 +26295,8 @@
        "es": "Antes de dormir (escena «La hora del baño» · núcleo): \"Bath and duck go together. Touch the bath.\", con voz suave antes del cuento.",
        "en": "Bath and duck go together. Touch the bath.",
        "xesto": {
-        "gl": "Baño e pato van xuntos. Toca: baño.",
-        "es": "Baño y pato van juntos. Toca: baño."
+        "gl": "Parella: baño e pato. Toca: baño.",
+        "es": "Pareja: baño y pato. Toca: baño."
        }
       },
       "parque": {
@@ -29824,9 +29824,9 @@
      "palabra": "octopus",
      "en": "What is in the sea?",
      "r_en": "Octopus!",
-     "es": "¿Qué hay en mar?",
+     "es": "Mira: mar. ¿Qué hay ahí?",
      "r_es": "¡Pulpo!",
-     "gl": "Que hai en mar?",
+     "gl": "Mira: mar. Que hai aí?",
      "r_gl": "Polbo!"
     },
     {
@@ -30402,8 +30402,8 @@
     {
      "tipo": "toca",
      "en": "Holiday and summer go together. Touch the holiday.",
-     "es": "Vacaciones y verano van juntos. Toca: vacaciones.",
-     "gl": "Vacacións e verán van xuntos. Toca: vacacións.",
+     "es": "Pareja: vacaciones y verano. Toca: vacaciones.",
+     "gl": "Parella: vacacións e verán. Toca: vacacións.",
      "palabras": [
       "holiday",
       "summer"
@@ -30570,9 +30570,9 @@
      "palabra": "goodbye",
      "en": "What can we friend?",
      "r_en": "Goodbye!",
-     "es": "¿Qué podemos amigo, amiga?",
+     "es": "Acción: amigo, amiga. ¿Con qué?",
      "r_es": "¡Adiós!",
-     "gl": "Que podemos amigo, amiga?",
+     "gl": "Acción: amigo, amiga. Con que?",
      "r_gl": "Adeus!"
     },
     {
@@ -30875,8 +30875,8 @@
        "es": "Antes de dormir (escena «¡Hasta pronto, verano!» · núcleo): \"Holiday and summer go together. Touch the holiday.\", con voz suave antes del cuento.",
        "en": "Holiday and summer go together. Touch the holiday.",
        "xesto": {
-        "gl": "Vacacións e verán van xuntos. Toca: vacacións.",
-        "es": "Vacaciones y verano van juntos. Toca: vacaciones."
+        "gl": "Parella: vacacións e verán. Toca: vacacións.",
+        "es": "Pareja: vacaciones y verano. Toca: vacaciones."
        }
       },
       "parque": {

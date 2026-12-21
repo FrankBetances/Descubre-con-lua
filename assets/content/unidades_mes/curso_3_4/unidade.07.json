@@ -188,54 +188,13 @@
           "es": "Combinar"
         },
         "frase": {
-          "en": "Pour the soup in the plate. Here you are! Thank you!",
-          "gl": "Bota a sopa no prato. Aquí tes! Grazas!",
-          "es": "Echa la sopa en el plato. ¡Aquí tienes! ¡Gracias!"
-        },
-        "queFacer": {
-          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Pour the soup in the plate. Here you are! Thank you!» e, despois, «Here you are».",
-          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Pour the soup in the plate. Here you are! Thank you!» y, después, «Here you are»."
-        },
-        "mans": {
-          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
-          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
-        },
-        "esperaSegundos": 5,
-        "nonPedir": {
-          "gl": "Non hai que dicilo nin pasalo á lingua da casa: se o fai co corpo, xa respondeu.",
-          "es": "No hay que decirlo ni pasarlo a la lengua de casa: si lo hace con el cuerpo, ya ha respondido."
-        },
-        "recast": {
-          "silencio": {
-            "gl": "Fai ti o xesto e volve dicir «Pour the soup in the plate. Here you are! Thank you!» amodo, sorrindo, e segue co xogo.",
-            "es": "Haz tú el gesto y vuelve a decir «Pour the soup in the plate. Here you are! Thank you!» despacio, sonriendo, y sigue con el juego."
-          },
-          "linguaCasa": {
-            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Pour the soup in the plate. Here you are! Thank you!».",
-            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Pour the soup in the plate. Here you are! Thank you!»."
-          },
-          "unhaPalabra": {
-            "gl": "Celébrao e engade o que falta: «Yes! Pour the soup in the plate. Here you are! Thank you!».",
-            "es": "Celébralo y añade lo que falta: «Yes! Pour the soup in the plate. Here you are! Thank you!»."
-          }
-        }
-      },
-      {
-        "id": "reto.curso_3_4.03.4",
-        "semana": 4,
-        "fase": "consolidar",
-        "nomeFase": {
-          "gl": "Consolidar",
-          "es": "Consolidar"
-        },
-        "frase": {
           "en": "Can you pass the bread? Here you are! Thank you!",
           "gl": "Pásasme o pan? Aquí tes! Grazas!",
           "es": "¿Me pasas el pan? ¡Aquí tienes! ¡Gracias!"
         },
         "queFacer": {
-          "gl": "Di o comezo, «Can you pass the bread? Here you are! Thank…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
-          "es": "Di el comienzo, «Can you pass the bread? Here you are! Thank…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+          "gl": "Xunta a frase desta semana coa da semana pasada nun xogo curto: «Can you pass the bread? Here you are! Thank you!» e, despois, «Here you are».",
+          "es": "Junta la frase de esta semana con la de la semana pasada en un juego corto: «Can you pass the bread? Here you are! Thank you!» y, después, «Here you are»."
         },
         "mans": {
           "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
@@ -258,6 +217,47 @@
           "unhaPalabra": {
             "gl": "Celébrao e engade o que falta: «Yes! Can you pass the bread? Here you are! Thank you!».",
             "es": "Celébralo y añade lo que falta: «Yes! Can you pass the bread? Here you are! Thank you!»."
+          }
+        }
+      },
+      {
+        "id": "reto.curso_3_4.03.4",
+        "semana": 4,
+        "fase": "consolidar",
+        "nomeFase": {
+          "gl": "Consolidar",
+          "es": "Consolidar"
+        },
+        "frase": {
+          "en": "Remember the sun? What colour is it?",
+          "gl": "Lémbraste do sol? De que cor é?",
+          "es": "¿Te acuerdas del sol? ¿De qué color es?"
+        },
+        "queFacer": {
+          "gl": "Di o comezo, «Remember the sun? What colour is…», e deixa o oco. Se o completa co corpo ou cunha palabra, celébrao e di a frase enteira.",
+          "es": "Di el comienzo, «Remember the sun? What colour is…», y deja el hueco. Si lo completa con el cuerpo o con una palabra, celébralo y di la frase entera."
+        },
+        "mans": {
+          "gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
+          "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."
+        },
+        "esperaSegundos": 5,
+        "nonPedir": {
+          "gl": "Non hai que dicilo nin pasalo á lingua da casa: se o fai co corpo, xa respondeu.",
+          "es": "No hay que decirlo ni pasarlo a la lengua de casa: si lo hace con el cuerpo, ya ha respondido."
+        },
+        "recast": {
+          "silencio": {
+            "gl": "Fai ti o xesto e volve dicir «Remember the sun? What colour is it?» amodo, sorrindo, e segue co xogo.",
+            "es": "Haz tú el gesto y vuelve a decir «Remember the sun? What colour is it?» despacio, sonriendo, y sigue con el juego."
+          },
+          "linguaCasa": {
+            "gl": "Acolle o que di na lingua da casa, asente e devólvello en inglés: «Remember the sun? What colour is it?».",
+            "es": "Acoge lo que dice en la lengua de casa, asiente y devuélveselo en inglés: «Remember the sun? What colour is it?»."
+          },
+          "unhaPalabra": {
+            "gl": "Celébrao e engade o que falta: «Yes! Remember the sun? What colour is it?».",
+            "es": "Celébralo y añade lo que falta: «Yes! Remember the sun? What colour is it?»."
           }
         }
       }
