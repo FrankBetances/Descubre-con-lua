@@ -94,6 +94,17 @@ def rellenar(u, c):
                 usados.add(e[0])
                 claves_usadas.add(CE.clave(e[1]))
                 n += 1
+    # Reactivar: cada mes menos septiembre repasa una pieza del núcleo del mes
+    # anterior (la asamblea lo enseña y check_unidades.py lo exige si se cita).
+    if u["orden"] > 1 and not u.get("reactivar"):
+        ant = RAIZ / "assets/content/unidades_mes" / c / f"unidade.{u['orden'] - 1:02d}.json"
+        if ant.exists():
+            refs = [x if isinstance(x, str) else x.get("ref")
+                    for x in json.loads(ant.read_text(encoding="utf-8")).get("nucleo") or []]
+            palabras = [r for r in refs if r and not r.startswith("frase.")]
+            if palabras or refs:
+                u["reactivar"] = [(palabras or refs)[0]]
+                n += 1
     if c in ("curso_4_5", "curso_5_6") and not u.get("estructura"):
         reg = [x for x in json.loads((RAIZ / "assets/content/registro/frases.json").read_text(encoding="utf-8"))["frases"]
                if x.get("tipo") == "estructura"]

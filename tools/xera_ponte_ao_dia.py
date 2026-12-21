@@ -279,6 +279,14 @@ def xerar(fonte: dict):
     # ser doutra idade pasa a «archivadas», co seu motivo, sen borrala.
     _arq = {p['id'] for v in json.loads((Path(__file__).resolve().parent / 'curriculo'
             / 'archivo_palabras_fuera_de_edad.json').read_text(encoding='utf-8')).values() for p in v}
+    # O-20261220-3: las palabras devueltas a las listas vuelven a ser del curso,
+    # así que una decisión archivada sobre ellas vuelve a estar en vigor.
+    _arq = _arq - set(palabras)
+    for _d in list(revision.get('archivadas', [])):
+        if _d.get('palabra') in palabras and 'O-20261220-2' in _d.get('arquivada', '') and _d.get('decision') in ('excluir', 'engadir', 'adaptar'):
+            revision['archivadas'].remove(_d)
+            revision.setdefault(_d['decision'], []).append(
+                {k: v for k, v in _d.items() if k not in ('decision', 'arquivada')})
     for _tipo in ('excluir', 'engadir', 'adaptar'):
         for _d in list(revision.get(_tipo, [])):
             if _d.get('palabra') in _arq:
@@ -371,7 +379,7 @@ def xerar(fonte: dict):
                / 'archivo_palabras_fuera_de_edad.json').read_text(encoding='utf-8')).values() for p in v}
     rev = fonte.setdefault('revision', {})
     for e in sorted(excluir - usadas_excluir):
-        if e[1] in arquivo:
+        if e[1] in arquivo and e[1] not in palabras:
             for d in list(rev.get('excluir', [])):
                 if (d.get('orde'), d.get('palabra')) == e:
                     rev['excluir'].remove(d)
@@ -381,7 +389,7 @@ def xerar(fonte: dict):
             f'revision.excluir: {e[0]}/{e[1]} xa non sae do cruce; '
             'sobra esta decisión')
     for pid in sorted(set(adaptar) - usadas):
-        if pid in arquivo:
+        if pid in arquivo and pid not in palabras:
             for d in list(rev.get('adaptar', [])):
                 if d.get('palabra') == pid:
                     rev['adaptar'].remove(d)

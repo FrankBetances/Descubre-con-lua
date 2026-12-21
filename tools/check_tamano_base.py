@@ -11,6 +11,7 @@ lo descarga aparte. El tamaño real del AAB lo mide además ci.yml.
 """
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -18,6 +19,9 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
 UMBRAL = 420 * 1024 * 1024
+# O-20261217-4: con las voces inglesas que aún faltan por sintetizar (van al
+# módulo base) el total no puede pasar de aquí; ci.yml tumba el AAB real a 450 MB.
+UMBRAL_PROYECTADO = 440 * 1024 * 1024
 
 
 def main() -> int:
@@ -43,6 +47,22 @@ def main() -> int:
         total += n
         detalle.append((n, ruta))
     mb = total / 1024 / 1024
+    # Las voces inglesas del corpus que todavía no existen irán a assets/voice
+    # (módulo base): se estiman con el tamaño medio de las que ya hay.
+    voz = RAIZ / "assets" / "voice"
+    grabadas = {f.stem: f.stat().st_size for f in voz.glob("*.m4a")}
+    if grabadas:
+        medio = sum(grabadas.values()) / len(grabadas)
+        corpus = json.loads((RAIZ / "voice-corpus.json").read_text(encoding="utf-8"))["corpus"]
+        faltan = sum(1 for e in corpus
+                     if e["lang"] == "en" and e["id"] not in grabadas)
+        proyectado = total + faltan * medio
+        print(f"Proyección con {faltan} voces inglesas por sintetizar: "
+              f"{proyectado / 1024 / 1024:.0f} MB (tope {UMBRAL_PROYECTADO // 1024 // 1024} MB).")
+        if proyectado > UMBRAL_PROYECTADO:
+            print("FALLO: con las voces inglesas que faltan el módulo base pasaría del tope; "
+                  "mueve lo grande al paquete android/voice_pack.")
+            return 1
     if total > UMBRAL:
         print(f"FALLO: el módulo base de Android lleva {mb:.0f} MB de assets, "
               f"más de {UMBRAL // 1024 // 1024} MB; Play no deja pasar de 500 MB.")

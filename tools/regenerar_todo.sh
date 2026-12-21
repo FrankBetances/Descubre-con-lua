@@ -17,5 +17,6 @@ python3 tools/xera_ponte_ao_dia.py
 python3 tools/curriculo/sincronizar_importancia.py
 python3 tools/curriculo/niveles_por_importancia.py
 python3 tools/gen_laminas_palabras.py --control
+python3 tools/curriculo/significados_de_piezas.py
 python3 tools/export_voice_corpus.py
 bash tools/generadores_al_dia.sh

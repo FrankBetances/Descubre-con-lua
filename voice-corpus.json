@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-21T14:55:11Z",
- "entries": 71336,
+ "generatedAt": "2026-12-21T20:51:07Z",
+ "entries": 71362,
  "byStyle": {
   "child": 7034,
   "slow": 13509,
-  "tutor": 50793
+  "tutor": 50819
  },
  "byLang": {
   "en": 31815,
-  "es": 19759,
-  "gl": 19762
+  "es": 19772,
+  "gl": 19775
  },
  "corpus": [
   {
@@ -286704,7 +286704,7 @@
    "style": "tutor",
    "text": "Leche y Caballo.",
    "speech": "Leche y Caballo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -289470,7 +289470,7 @@
    "style": "tutor",
    "text": "Destellar y Luz.",
    "speech": "Destellar y Luz.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -289614,7 +289614,7 @@
    "style": "tutor",
    "text": "Ojo y Charco.",
    "speech": "Ojo y Charco.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -290946,7 +290946,7 @@
    "style": "tutor",
    "text": "Cuchara y Rodilla.",
    "speech": "Cuchara y Rodilla.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -291729,7 +291729,7 @@
    "style": "tutor",
    "text": "Esponja y Vacío, vacía.",
    "speech": "Esponja y Vacío, vacía.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -292314,7 +292314,7 @@
    "style": "tutor",
    "text": "Desperdicio y Saltar fuera.",
    "speech": "Desperdicio y Saltar fuera.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -292494,7 +292494,7 @@
    "style": "tutor",
    "text": "Probar y ¡Buen viaje.",
    "speech": "Probar y ¡Buen viaje.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -292566,6 +292566,15 @@
    "style": "tutor",
    "text": "¡Botas puestas y salta en el charco! ¿Dónde está el charco?",
    "speech": "¡Botas puestas y salta en el charco! ¿Dónde está el charco?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_086415a4_35",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Sabes nadar como el pececito azul?",
+   "speech": "¿Sabes nadar como el pececito azul?",
    "source": "significados/significado",
    "pack": true
   },
@@ -292949,7 +292958,7 @@
    "style": "tutor",
    "text": "Cuidar animales y ¿Y qué pasó después.",
    "speech": "Cuidar animales y ¿Y qué pasó después.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -293759,7 +293768,7 @@
    "style": "tutor",
    "text": "Pantalón corto y Moverse.",
    "speech": "Pantalón corto y Moverse.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -294002,7 +294011,7 @@
    "style": "tutor",
    "text": "Navegar y Océano.",
    "speech": "Navegar y Océano.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -295496,7 +295505,7 @@
    "style": "tutor",
    "text": "Chis y De nada.",
    "speech": "Chis y De nada.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -296153,7 +296162,7 @@
    "style": "tutor",
    "text": "Cuchara y Pantalón corto.",
    "speech": "Cuchara y Pantalón corto.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -296873,7 +296882,7 @@
    "style": "tutor",
    "text": "¡Hola y tren.",
    "speech": "¡Hola y tren.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -297629,7 +297638,7 @@
    "style": "tutor",
    "text": "Abrochar y Bostezar.",
    "speech": "Abrochar y Bostezar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -297998,7 +298007,7 @@
    "style": "tutor",
    "text": "Círculo y Semilla.",
    "speech": "Círculo y Semilla.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -299105,7 +299114,7 @@
    "style": "tutor",
    "text": "Autobús y Lluvia.",
    "speech": "Autobús y Lluvia.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -299447,7 +299456,7 @@
    "style": "tutor",
    "text": "Insecto y cortar.",
    "speech": "Insecto y cortar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -299528,7 +299537,7 @@
    "style": "tutor",
    "text": "Rodar y Fuerte.",
    "speech": "Rodar y Fuerte.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -301778,7 +301787,7 @@
    "style": "tutor",
    "text": "Rápidamente y Contar.",
    "speech": "Rápidamente y Contar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -305639,7 +305648,7 @@
    "style": "tutor",
    "text": "Calle y Pitar.",
    "speech": "Calle y Pitar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -306386,6 +306395,15 @@
    "style": "tutor",
    "text": "Escuela y puerta van juntos. Toca: escuela.",
    "speech": "Escuela y puerta van juntos. Toca: escuela.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_1c234ee3_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la oveja perdida? ¡Toca la ovejita!",
+   "speech": "¿Dónde está la oveja perdida? ¡Toca la ovejita!",
    "source": "significados/significado",
    "pack": true
   },
@@ -308492,7 +308510,7 @@
    "style": "tutor",
    "text": "Esconder y Vivo, viva.",
    "speech": "Esconder y Vivo, viva.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -308906,7 +308924,7 @@
    "style": "tutor",
    "text": "¡Tic-tac, reloj y Destellar.",
    "speech": "¡Tictac, reloj y Destellar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -310162,7 +310180,7 @@
    "style": "tutor",
    "text": "Pie y Soleado.",
    "speech": "Pie y Soleado.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -310207,7 +310225,7 @@
    "style": "tutor",
    "text": "¡Mira detrás de ti y Mal.",
    "speech": "¡Mira detrás de ti y Mal.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -312272,6 +312290,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_24681d13_49",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está la castaña dentro del erizo? ¡Tócala!",
+   "speech": "¿Dónde está la castaña dentro del erizo? ¡Tócala!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_24726871_46",
    "lang": "es",
    "style": "tutor",
@@ -313309,7 +313336,7 @@
    "style": "tutor",
    "text": "Rodilla y caer.",
    "speech": "Rodilla y caer.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -313984,7 +314011,7 @@
    "style": "tutor",
    "text": "Adiós, adiós y Grave.",
    "speech": "Adiós, adiós y Grave.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s23/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -315330,7 +315357,7 @@
    "style": "tutor",
    "text": "Isla y Plástico.",
    "speech": "Isla y Plástico.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -316077,7 +316104,7 @@
    "style": "tutor",
    "text": "A recoger y Calle.",
    "speech": "A recoger y Calle.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -316257,7 +316284,7 @@
    "style": "tutor",
    "text": "Barco y Descansar.",
    "speech": "Barco y Descansar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -316464,7 +316491,7 @@
    "style": "tutor",
    "text": "Plátano y Verdura.",
    "speech": "Plátano y Verdura.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -317031,7 +317058,7 @@
    "style": "tutor",
    "text": "Grande, pequeño, grande y Paso.",
    "speech": "Grande, pequeño, grande y Paso.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -317427,7 +317454,7 @@
    "style": "tutor",
    "text": "Flotar boca arriba y Parar y seguir.",
    "speech": "Flotar boca arriba y Parar y seguir.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -321261,7 +321288,7 @@
    "style": "tutor",
    "text": "Pelota y Navegar.",
    "speech": "Pelota y Navegar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -321657,7 +321684,7 @@
    "style": "tutor",
    "text": "Nido y Fondo del mar.",
    "speech": "Nido y Fondo del mar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -321846,7 +321873,7 @@
    "style": "tutor",
    "text": "Hoja y Abrir rompiendo.",
    "speech": "Hoja y Abrir rompiendo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -322683,7 +322710,7 @@
    "style": "tutor",
    "text": "Leche y Animal.",
    "speech": "Leche y Animal.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -324447,7 +324474,7 @@
    "style": "tutor",
    "text": "Arcoíris y Isla.",
    "speech": "Arcoíris y Isla.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -325593,7 +325620,7 @@
    "style": "tutor",
    "text": "Gotear y Por encima.",
    "speech": "Gotear y Por encima.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -325755,7 +325782,7 @@
    "style": "tutor",
    "text": "Diente y Esponja.",
    "speech": "Diente y Esponja.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -327123,7 +327150,7 @@
    "style": "tutor",
    "text": "Hoja y Parque.",
    "speech": "Hoja y Parque.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -327726,7 +327753,7 @@
    "style": "tutor",
    "text": "Moto y Gotear.",
    "speech": "Moto y Gotear.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -330426,7 +330453,7 @@
    "style": "tutor",
    "text": "Descansar y Cuidar animales.",
    "speech": "Descansar y Cuidar animales.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -331164,7 +331191,7 @@
    "style": "tutor",
    "text": "Charco y Pisotear.",
    "speech": "Charco y Pisotear.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -331317,7 +331344,7 @@
    "style": "tutor",
    "text": "Oler y Esconder.",
    "speech": "Oler y Esconder.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -331915,6 +331942,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_3fdf2c69_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Sabes correr tras la hoja roja? ¡Zuuum!",
+   "speech": "¿Sabes correr tras la hoja roja? ¡Zuuum!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_3fe38c9f_24",
    "lang": "es",
    "style": "tutor",
@@ -332137,6 +332173,15 @@
    "text": "Yes, it is cold! Right foot in, left foot in, zip your warm coat. ¡Listo!",
    "speech": "Yes, it is cold! Right foot in, left foot in, zip your warm coat. ¡Listo!",
    "source": "asamblea.segundo_ciclo.decembro.4_infantil/microRutina/pauta/0/modeladoIndirecto",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_404204fc_51",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Por dónde vienen las olas? ¡Toca las olas rápidas!",
+   "speech": "¿Por dónde vienen las olas? ¡Toca las olas rápidas!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -332460,7 +332505,7 @@
    "style": "tutor",
    "text": "Abrir rompiendo y Coger.",
    "speech": "Abrir rompiendo y Coger.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -332533,6 +332578,15 @@
    "text": "Muro de piedra",
    "speech": "Muro de piedra",
    "source": "tpr.5_6.xaneiro/s3/5_6.xaneiro.s1.stone-wall/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_40af6a08_52",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Sabes saludar al patito con la mano? ¡Hola, patito!",
+   "speech": "¿Sabes saludar al patito con la mano? ¡Hola, patito!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -333711,7 +333765,7 @@
    "style": "tutor",
    "text": "Poner y Bebé.",
    "speech": "Poner y Bebé.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -334710,7 +334764,7 @@
    "style": "tutor",
    "text": "Pocos y Izquierdo.",
    "speech": "Pocos y Izquierdo.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -335061,7 +335115,7 @@
    "style": "tutor",
    "text": "Luz y Pocos.",
    "speech": "Luz y Pocos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -338031,7 +338085,7 @@
    "style": "tutor",
    "text": "Pitar y Taxi.",
    "speech": "Pitar y Taxi.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -338643,7 +338697,7 @@
    "style": "tutor",
    "text": "Castaña y Montaña.",
    "speech": "Castaña y Montaña.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -340164,7 +340218,7 @@
    "style": "tutor",
    "text": "Semilla y Llueve con fuerza.",
    "speech": "Semilla y Llueve con fuerza.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -340866,7 +340920,7 @@
    "style": "tutor",
    "text": "Explotar y ¡Muchísimas gracias.",
    "speech": "Explotar y ¡Muchísimas gracias.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -341685,7 +341739,7 @@
    "style": "tutor",
    "text": "Mercado y Esquina.",
    "speech": "Mercado y Esquina.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -341968,6 +342022,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_4dbe1684_47",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Dónde está el perro de orejas largas? ¡Tócalo!",
+   "speech": "¿Dónde está el perro de orejas largas? ¡Tócalo!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_4dc1e3d7_62",
    "lang": "es",
    "style": "tutor",
@@ -342144,7 +342207,7 @@
    "style": "tutor",
    "text": "¡Muchísimas gracias y Celebrar.",
    "speech": "¡Muchísimas gracias y Celebrar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -344610,7 +344673,7 @@
    "style": "tutor",
    "text": "caer y Rápidamente.",
    "speech": "caer y Rápidamente.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -344988,7 +345051,7 @@
    "style": "tutor",
    "text": "Joven y Importante.",
    "speech": "Joven y Importante.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -347643,7 +347706,7 @@
    "style": "tutor",
    "text": "Fuerte y Sumar.",
    "speech": "Fuerte y Sumar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -347760,7 +347823,7 @@
    "style": "tutor",
    "text": "Mamá y Círculo.",
    "speech": "Mamá y Círculo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -348534,7 +348597,7 @@
    "style": "tutor",
    "text": "Hierba y Arcoíris.",
    "speech": "Hierba y Arcoíris.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -351351,7 +351414,7 @@
    "style": "tutor",
    "text": "Patio y Desperdicio.",
    "speech": "Patio y Desperdicio.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -351810,7 +351873,7 @@
    "style": "tutor",
    "text": "Adiós y Adiós.",
    "speech": "Adiós y Adiós.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -353808,7 +353871,7 @@
    "style": "tutor",
    "text": "Por encima y Pasado.",
    "speech": "Por encima y Pasado.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -354240,7 +354303,7 @@
    "style": "tutor",
    "text": "Perro y Ropa.",
    "speech": "Perro y Ropa.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -354528,7 +354591,7 @@
    "style": "tutor",
    "text": "Uno, dos, tres y Tesoro.",
    "speech": "Uno, dos, tres y Tesoro.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -354726,7 +354789,7 @@
    "style": "tutor",
    "text": "Bebé y Limón.",
    "speech": "Bebé y Limón.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -355194,7 +355257,7 @@
    "style": "tutor",
    "text": "Con cuidado y Encajar.",
    "speech": "Con cuidado y Encajar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -355275,7 +355338,7 @@
    "style": "tutor",
    "text": "Alrededor y Oler.",
    "speech": "Alrededor y Oler.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -356522,7 +356585,7 @@
    "style": "tutor",
    "text": "Flor y Nido.",
    "speech": "Flor y Nido.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -356675,7 +356738,7 @@
    "style": "tutor",
    "text": "Limpiarse las manos y Tambor.",
    "speech": "Limpiarse las manos y Tambor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -359627,7 +359690,7 @@
    "style": "tutor",
    "text": "Mapa y Fábrica.",
    "speech": "Mapa y Fábrica.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -359681,7 +359744,7 @@
    "style": "tutor",
    "text": "Darse la mano y taza.",
    "speech": "Darse la mano y taza.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -359699,7 +359762,7 @@
    "style": "tutor",
    "text": "taza y Enfadado.",
    "speech": "taza y Enfadado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -361949,7 +362012,7 @@
    "style": "tutor",
    "text": "Oreja y Hierba.",
    "speech": "Oreja y Hierba.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -362390,7 +362453,7 @@
    "style": "tutor",
    "text": "Caja y Autobús.",
    "speech": "Caja y Autobús.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -363497,7 +363560,7 @@
    "style": "tutor",
    "text": "Taxi y Árbol genealógico.",
    "speech": "Taxi y Árbol genealógico.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -363637,7 +363700,7 @@
    "style": "tutor",
    "text": "Ojo y Quedarse.",
    "speech": "Ojo y Quedarse.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -364330,7 +364393,7 @@
    "style": "tutor",
    "text": "Oso polar y ¿Qué quieres.",
    "speech": "Oso polar y ¿Qué quieres.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -365221,7 +365284,7 @@
    "style": "tutor",
    "text": "Pisotear y venda.",
    "speech": "Pisotear y venda.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -365752,7 +365815,7 @@
    "style": "tutor",
    "text": "Máscara y Pirata.",
    "speech": "Máscara y Pirata.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -365860,6 +365923,15 @@
    "style": "tutor",
    "text": "Peludo, peluda y máscara van juntos. Toca: peludo, peluda.",
    "speech": "Peludo, peluda y máscara van juntos. Toca: peludo, peluda.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_6fcc1b37_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡El puente! ¡Cruzan el puente de madera!",
+   "speech": "¡El puente! ¡Cruzan el puente de madera!",
    "source": "significados/significado",
    "pack": true
   },
@@ -368124,7 +368196,7 @@
    "style": "tutor",
    "text": "Lluvia y Mapa.",
    "speech": "Lluvia y Mapa.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -368160,7 +368232,7 @@
    "style": "tutor",
    "text": "Mojado y Turnarse.",
    "speech": "Mojado y Turnarse.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -368971,7 +369043,7 @@
    "style": "tutor",
    "text": "Mono y Máscara.",
    "speech": "Mono y Máscara.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -369052,7 +369124,7 @@
    "style": "tutor",
    "text": "Adiós y Pícnic.",
    "speech": "Adiós y Pícnic.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -370159,7 +370231,7 @@
    "style": "tutor",
    "text": "Pirata y Compañero.",
    "speech": "Pirata y Compañero.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -370240,7 +370312,7 @@
    "style": "tutor",
    "text": "Mi turno y Alto, alta.",
    "speech": "Mi turno y Alto, alta.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -370807,7 +370879,7 @@
    "style": "tutor",
    "text": "Soleado y Arena.",
    "speech": "Soleado y Arena.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -373138,7 +373210,7 @@
    "style": "tutor",
    "text": "Agua y ¡Hola.",
    "speech": "Agua y ¡Hola.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -373462,7 +373534,7 @@
    "style": "tutor",
    "text": "Profundo, profunda y Tierra.",
    "speech": "Profundo, profunda y Tierra.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -374736,7 +374808,7 @@
    "style": "tutor",
    "text": "Parque y Castaña.",
    "speech": "Parque y Castaña.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -378643,7 +378715,7 @@
    "style": "tutor",
    "text": "Animal y plato.",
    "speech": "Animal y plato.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -380092,7 +380164,7 @@
    "style": "tutor",
    "text": "De nada y Profundo, profunda.",
    "speech": "De nada y Profundo, profunda.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -382584,7 +382656,7 @@
    "style": "tutor",
    "text": "Llueve con fuerza y Patrón.",
    "speech": "Llueve con fuerza y Patrón.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -383268,7 +383340,7 @@
    "style": "tutor",
    "text": "Color y Almacenar.",
    "speech": "Color y Almacenar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -383727,7 +383799,7 @@
    "style": "tutor",
    "text": "Tambor y Mercado.",
    "speech": "Tambor y Mercado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -384060,7 +384132,7 @@
    "style": "tutor",
    "text": "Suave y Ala.",
    "speech": "Suave y Ala.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -384123,7 +384195,7 @@
    "style": "tutor",
    "text": "tren y Norma.",
    "speech": "tren y Norma.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -384465,7 +384537,7 @@
    "style": "tutor",
    "text": "Pelota y Adiós.",
    "speech": "Pelota y Adiós.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -384960,7 +385032,7 @@
    "style": "tutor",
    "text": "Mamá y Limpiarse las manos.",
    "speech": "Mamá y Limpiarse las manos.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -389623,7 +389695,7 @@
    "style": "tutor",
    "text": "Enfadado y Trato.",
    "speech": "Enfadado y Trato.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -390217,7 +390289,7 @@
    "style": "tutor",
    "text": "Último, última y Escuela nueva.",
    "speech": "Último, última y Escuela nueva.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -394033,7 +394105,7 @@
    "style": "tutor",
    "text": "¡Miau, gato y Barquito.",
    "speech": "¡Miau, gato y Barquito.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -395491,7 +395563,7 @@
    "style": "tutor",
    "text": "Verdura y maleta.",
    "speech": "Verdura y maleta.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -397012,7 +397084,7 @@
    "style": "tutor",
    "text": "Pesca y Aprender.",
    "speech": "Pesca y Aprender.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -398461,7 +398533,7 @@
    "style": "tutor",
    "text": "Pan y Moto.",
    "speech": "Pan y Moto.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -400509,7 +400581,7 @@
    "style": "tutor",
    "text": "Huevo y Patio.",
    "speech": "Huevo y Patio.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -400779,7 +400851,7 @@
    "style": "tutor",
    "text": "Tesoro y Pulpo.",
    "speech": "Tesoro y Pulpo.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -403983,7 +404055,7 @@
    "style": "tutor",
    "text": "Barquito y tenedor.",
    "speech": "Barquito y tenedor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -404929,6 +405001,15 @@
    "text": "Teatro de títeres",
    "speech": "Teatro de títeres",
    "source": "tpr.4_5.febreiro/s4/4_5.febreiro.s4.puppet-theatre/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_a89d5917_44",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Sí! ¡La oveja perdida! ¡Lleva un lazo azul!",
+   "speech": "¡Sí! ¡La oveja perdida! ¡Lleva un lazo azul!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -405945,7 +406026,7 @@
    "style": "tutor",
    "text": "Ayúdame, por favor y Con cuidado.",
    "speech": "Ayúdame, por favor y Con cuidado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -406746,7 +406827,7 @@
    "style": "tutor",
    "text": "Recoger lluvia y Simpático, simpática.",
    "speech": "Recoger lluvia y Simpático, simpática.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -406899,7 +406980,7 @@
    "style": "tutor",
    "text": "Buenos días y Abrochar.",
    "speech": "Buenos días y Abrochar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -408384,7 +408465,7 @@
    "style": "tutor",
    "text": "Paso y ¡Mira esto.",
    "speech": "Paso y ¡Mira esto.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -411409,6 +411490,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_b2438e54_40",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Sabes subir a un árbol como la ardilla?",
+   "speech": "¿Sabes subir a un árbol como la ardilla?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_b248e982_5",
    "lang": "es",
    "style": "tutor",
@@ -411576,7 +411666,7 @@
    "style": "tutor",
    "text": "Caja y Barco.",
    "speech": "Caja y Barco.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -412233,7 +412323,7 @@
    "style": "tutor",
    "text": "Moverse y Compás.",
    "speech": "Moverse y Compás.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -415213,7 +415303,7 @@
    "style": "tutor",
    "text": "Limón y Línea.",
    "speech": "Limón y Línea.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -415348,7 +415438,7 @@
    "style": "tutor",
    "text": "Adiós y Estrella.",
    "speech": "Adiós y Estrella.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -416140,7 +416230,7 @@
    "style": "tutor",
    "text": "Océano y Pesca.",
    "speech": "Océano y Pesca.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -416293,7 +416383,7 @@
    "style": "tutor",
    "text": "Perro y Burbujas.",
    "speech": "Perro y Burbujas.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -419587,7 +419677,7 @@
    "style": "tutor",
    "text": "Coger y Color.",
    "speech": "Coger y Color.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -420460,7 +420550,7 @@
    "style": "tutor",
    "text": "¡Chof, agua y Poner.",
    "speech": "¡Chof, agua y Poner.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -423583,7 +423673,7 @@
    "style": "tutor",
    "text": "Rana y ¡Mira detrás de ti.",
    "speech": "Rana y ¡Mira detrás de ti.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -424915,7 +425005,7 @@
    "style": "tutor",
    "text": "Cubo de agua y Flotar boca arriba.",
    "speech": "Cubo de agua y Flotar boca arriba.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -427435,7 +427525,7 @@
    "style": "tutor",
    "text": "Caliente y Mono.",
    "speech": "Caliente y Mono.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -427525,7 +427615,7 @@
    "style": "tutor",
    "text": "Vacío, vacía y peligroso.",
    "speech": "Vacío, vacía y peligroso.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -429838,7 +429928,7 @@
    "style": "tutor",
    "text": "Bebé y Sano.",
    "speech": "Bebé y Sano.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -430027,7 +430117,7 @@
    "style": "tutor",
    "text": "Soplar y Rodar.",
    "speech": "Soplar y Rodar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -430234,7 +430324,7 @@
    "style": "tutor",
    "text": "Ir a toda velocidad y Ayúdame, por favor.",
    "speech": "Ir a toda velocidad y Ayúdame, por favor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -431134,7 +431224,7 @@
    "style": "tutor",
    "text": "Estrella y Plátano.",
    "speech": "Estrella y Plátano.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -432546,7 +432636,7 @@
    "style": "tutor",
    "text": "Quedarse y Explotar.",
    "speech": "Quedarse y Explotar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -433239,7 +433329,7 @@
    "style": "tutor",
    "text": "Compás y Relajarse.",
    "speech": "Compás y Relajarse.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -433995,7 +434085,7 @@
    "style": "tutor",
    "text": "Arena y Último, última.",
    "speech": "Arena y Último, última.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -436313,7 +436403,7 @@
    "style": "tutor",
    "text": "Grande y Soplar.",
    "speech": "Grande y Soplar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -436673,7 +436763,7 @@
    "style": "tutor",
    "text": "tenedor y Recoger lluvia.",
    "speech": "tenedor y Recoger lluvia.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -436844,7 +436934,7 @@
    "style": "tutor",
    "text": "Sano y ¿Hacemos un cambio.",
    "speech": "Sano y ¿Hacemos un cambio.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -437222,7 +437312,7 @@
    "style": "tutor",
    "text": "¡Tin, cuchara y Ir a toda velocidad.",
    "speech": "¡Tin, cuchara y Ir a toda velocidad.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -438149,7 +438239,7 @@
    "style": "tutor",
    "text": "Ropa y Cubo de agua.",
    "speech": "Ropa y Cubo de agua.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -438680,6 +438770,15 @@
    "style": "tutor",
    "text": "Plano: hacer un trato. Toca: hacer un trato.",
    "speech": "Plano: hacer un trato. Toca: hacer un trato.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_d9b4c59a_51",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mira, Lúa le da una castaña a la ardilla. ¡Gracias!",
+   "speech": "Mira, Lúa le da una castaña a la ardilla. ¡Gracias!",
    "source": "significados/significado",
    "pack": true
   },
@@ -439373,7 +439472,7 @@
    "style": "tutor",
    "text": "Línea y Enorme.",
    "speech": "Línea y Enorme.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -442019,7 +442118,7 @@
    "style": "tutor",
    "text": "Luminoso, luminosa y Contar los días.",
    "speech": "Luminoso, luminosa y Contar los días.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -442028,7 +442127,7 @@
    "style": "tutor",
    "text": "Alto, alta y papel.",
    "speech": "Alto, alta y papel.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -442829,7 +442928,16 @@
    "style": "tutor",
    "text": "Pulpo y Joven.",
    "speech": "Pulpo y Joven.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s39/sig",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e06289ef_32",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Qué se mueve en la hierba alta?",
+   "speech": "¿Qué se mueve en la hierba alta?",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -443522,7 +443630,7 @@
    "style": "tutor",
    "text": "Bostezar y Luminoso, luminosa.",
    "speech": "Bostezar y Luminoso, luminosa.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -445322,7 +445430,7 @@
    "style": "tutor",
    "text": "Montaña y Peso.",
    "speech": "Montaña y Peso.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -448612,7 +448720,7 @@
    "style": "tutor",
    "text": "Antes y Probar.",
    "speech": "Antes y Probar.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -449098,7 +449206,7 @@
    "style": "tutor",
    "text": "Norma y Reunión.",
    "speech": "Norma y Reunión.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -449674,7 +449782,7 @@
    "style": "tutor",
    "text": "Enorme y Igual.",
    "speech": "Enorme y Igual.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -450196,6 +450304,15 @@
    "style": "tutor",
    "text": "La linterna hace brillar las estrellas en la oscuridad.",
    "speech": "La linterna hace brillar las estrellas en la oscuridad.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_eb1838c9_38",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Saltas en los charcos con tus amigos?",
+   "speech": "¿Saltas en los charcos con tus amigos?",
    "source": "significados/significado",
    "pack": true
   },
@@ -452302,7 +452419,7 @@
    "style": "tutor",
    "text": "Ala y Flor.",
    "speech": "Ala y Flor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -452496,7 +452613,7 @@
    "style": "tutor",
    "text": "Agua y Darse la mano.",
    "speech": "Agua y Darse la mano.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -453419,7 +453536,7 @@
    "style": "tutor",
    "text": "¡Mira esto y Insecto.",
    "speech": "¡Mira esto y Insecto.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -455138,7 +455255,7 @@
    "style": "tutor",
    "text": "Lavar las manos y Chis.",
    "speech": "Lavar las manos y Chis.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -455156,7 +455273,7 @@
    "style": "tutor",
    "text": "Turnarse y Mi turno.",
    "speech": "Turnarse y Mi turno.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -455543,7 +455660,7 @@
    "style": "tutor",
    "text": "plato y Teatro.",
    "speech": "plato y Teatro.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -457001,7 +457118,7 @@
    "style": "tutor",
    "text": "Pícnic y Aventura.",
    "speech": "Pícnic y Aventura.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -457541,7 +457658,7 @@
    "style": "tutor",
    "text": "¿Qué quieres y Adiós, adiós.",
    "speech": "¿Qué quieres y Adiós, adiós.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -457739,7 +457856,7 @@
    "style": "tutor",
    "text": "Caballo y Rana.",
    "speech": "Caballo y Rana.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -458540,7 +458657,7 @@
    "style": "tutor",
    "text": "Fuerte y Alrededor.",
    "speech": "Fuerte y Alrededor.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -459197,7 +459314,7 @@
    "style": "tutor",
    "text": "venda y Tierra.",
    "speech": "venda y Tierra.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -461177,7 +461294,7 @@
    "style": "tutor",
    "text": "Oreja y Huevo.",
    "speech": "Oreja y Huevo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -462050,7 +462167,7 @@
    "style": "tutor",
    "text": "Burbujas y Antes.",
    "speech": "Burbujas y Antes.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -463301,7 +463418,7 @@
    "style": "tutor",
    "text": "Teatro y Disfraz.",
    "speech": "Teatro y Disfraz.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -463643,7 +463760,7 @@
    "style": "tutor",
    "text": "Pato y Diente.",
    "speech": "Pato y Diente.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -465119,7 +465236,7 @@
    "style": "tutor",
    "text": "Roupa e Balde de auga.",
    "speech": "Roupa e Balde de auga.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -466514,7 +466631,7 @@
    "style": "tutor",
    "text": "Leite e Cabalo.",
    "speech": "Leite e Cabalo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -467999,7 +468116,7 @@
    "style": "tutor",
    "text": "Ir a toda velocidade e Axúdame, por favor.",
    "speech": "Ir a toda velocidade e Axúdame, por favor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -471541,7 +471658,7 @@
    "style": "tutor",
    "text": "Arredor e Cheirar.",
    "speech": "Arredor e Cheirar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -472225,7 +472342,7 @@
    "style": "tutor",
    "text": "Abrochar e Bocexar.",
    "speech": "Abrochar e Bocexar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -474371,6 +474488,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_0da626bf_45",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sabes saudar o parrulo coa man? Ola, parrulo!",
+   "speech": "Sabes saudar o parrulo coa man? Ola, parrulo!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_0da62ded_21",
    "lang": "gl",
    "style": "tutor",
@@ -474916,7 +475042,7 @@
    "style": "tutor",
    "text": "Lavar as mans e Chis.",
    "speech": "Lavar as mans e Chis.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -476932,7 +477058,7 @@
    "style": "tutor",
    "text": "Destellar e Luz.",
    "speech": "Destellar e Luz.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -479296,7 +479422,7 @@
    "style": "tutor",
    "text": "Ra e Mira detrás de ti.",
    "speech": "Ra e Mira detrás de ti.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -479323,7 +479449,7 @@
    "style": "tutor",
    "text": "Ola e tren.",
    "speech": "Ola e tren.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -480520,7 +480646,7 @@
    "style": "tutor",
    "text": "Antes e Probar.",
    "speech": "Antes e Probar.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -480736,6 +480862,15 @@
    "style": "tutor",
    "text": "Unha máscara.",
    "speech": "Unha máscara.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_16702dc3_42",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está o can das orellas longas? Tócao!",
+   "speech": "Onde está o can das orellas longas? Tócao!",
    "source": "significados/significado",
    "pack": true
   },
@@ -482194,7 +482329,7 @@
    "style": "tutor",
    "text": "Flor e Niño.",
    "speech": "Flor e Niño.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -482563,7 +482698,7 @@
    "style": "tutor",
    "text": "Mollado e Facer quendas.",
    "speech": "Mollado e Facer quendas.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -483517,7 +483652,7 @@
    "style": "tutor",
    "text": "Quedar e Estourar.",
    "speech": "Quedar e Estourar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -485299,7 +485434,7 @@
    "style": "tutor",
    "text": "Océano e Pesca.",
    "speech": "Océano e Pesca.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -485326,7 +485461,7 @@
    "style": "tutor",
    "text": "Moverse e Compás.",
    "speech": "Moverse e Compás.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -486550,7 +486685,7 @@
    "style": "tutor",
    "text": "Mamá e Limpar as mans.",
    "speech": "Mamá e Limpar as mans.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -488656,7 +488791,7 @@
    "style": "tutor",
    "text": "Mamá e Círculo.",
    "speech": "Mamá e Círculo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -489079,7 +489214,7 @@
    "style": "tutor",
    "text": "Mono e Máscara.",
    "speech": "Mono e Máscara.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -489871,7 +490006,7 @@
    "style": "tutor",
    "text": "Pór e Bebé.",
    "speech": "Pór e Bebé.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -490186,7 +490321,7 @@
    "style": "tutor",
    "text": "Enfadado e Trato.",
    "speech": "Enfadado e Trato.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -491797,7 +491932,7 @@
    "style": "tutor",
    "text": "Culler e Xeonllo.",
    "speech": "Culler e Xeonllo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -493548,7 +493683,7 @@
    "style": "tutor",
    "text": "Can e Roupa.",
    "speech": "Can e Roupa.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -494367,7 +494502,7 @@
    "style": "tutor",
    "text": "Pesca e Aprender.",
    "speech": "Pesca e Aprender.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -495438,7 +495573,7 @@
    "style": "tutor",
    "text": "Chuvia e Mapa.",
    "speech": "Chuvia e Mapa.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -497679,7 +497814,7 @@
    "style": "tutor",
    "text": "Paso e Mira isto.",
    "speech": "Paso e Mira isto.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -498165,7 +498300,7 @@
    "style": "tutor",
    "text": "Polbo e Novo.",
    "speech": "Polbo e Novo.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -498345,7 +498480,7 @@
    "style": "tutor",
    "text": "Recoller choiva e Simpático, simpática.",
    "speech": "Recoller choiva e Simpático, simpática.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -501207,7 +501342,7 @@
    "style": "tutor",
    "text": "Insecto e cortar.",
    "speech": "Insecto e cortar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -501423,7 +501558,7 @@
    "style": "tutor",
    "text": "Chove con forza e Patrón.",
    "speech": "Chove con forza e Patrón.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -501504,7 +501639,7 @@
    "style": "tutor",
    "text": "Caixa e Autobús.",
    "speech": "Caixa e Autobús.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -501729,7 +501864,7 @@
    "style": "tutor",
    "text": "Caixa e Barco.",
    "speech": "Caixa e Barco.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -502989,7 +503124,7 @@
    "style": "tutor",
    "text": "Cabalo e Ra.",
    "speech": "Cabalo e Ra.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -503196,7 +503331,7 @@
    "style": "tutor",
    "text": "Orella e Herba.",
    "speech": "Orella e Herba.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -503412,7 +503547,7 @@
    "style": "tutor",
    "text": "Probar e Boa viaxe.",
    "speech": "Probar e Boa viaxe.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -503583,7 +503718,7 @@
    "style": "tutor",
    "text": "Limón e Liña.",
    "speech": "Limón e Liña.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -504330,7 +504465,7 @@
    "style": "tutor",
    "text": "Soleado e Area.",
    "speech": "Soleado e Area.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -504573,7 +504708,7 @@
    "style": "tutor",
    "text": "Abrir rompendo e Coller.",
    "speech": "Abrir rompendo e Coller.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -506031,7 +506166,7 @@
    "style": "tutor",
    "text": "Bocexar e Luminoso, luminosa.",
    "speech": "Bocexar e Luminoso, luminosa.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -506112,7 +506247,7 @@
    "style": "tutor",
    "text": "Teatro e Disfrace.",
    "speech": "Teatro e Disfrace.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -506859,7 +506994,7 @@
    "style": "tutor",
    "text": "Con coidado e Encaixar.",
    "speech": "Con coidado e Encaixar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -507651,7 +507786,7 @@
    "style": "tutor",
    "text": "Alto, alta e papel.",
    "speech": "Alto, alta e papel.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -507921,7 +508056,7 @@
    "style": "tutor",
    "text": "Pé e Soleado.",
    "speech": "Pé e Soleado.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -508002,7 +508137,7 @@
    "style": "tutor",
    "text": "cunca e Enfadado.",
    "speech": "cunca e Enfadado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -508236,7 +508371,7 @@
    "style": "tutor",
    "text": "Facer quendas e A miña quenda.",
    "speech": "Facer quendas e A miña quenda.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -508749,6 +508884,15 @@
    "style": "tutor",
    "text": "Dicímolo xuntos: «Frega as mans». Fregar as mans moi rápido para quentalas.",
    "speech": "Dicímolo xuntos: «Frega as mans». Fregar as mans moi rápido para quentalas.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_3e3f40fe_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A ponte! Cruzan a ponte de madeira!",
+   "speech": "A ponte! Cruzan a ponte de madeira!",
    "source": "significados/significado",
    "pack": true
   },
@@ -511049,7 +511193,7 @@
    "style": "tutor",
    "text": "Xeonllo e caer.",
    "speech": "Xeonllo e caer.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -511355,7 +511499,7 @@
    "style": "tutor",
    "text": "Auga e Darse a man.",
    "speech": "Auga e Darse a man.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -511751,7 +511895,7 @@
    "style": "tutor",
    "text": "Patear e venda.",
    "speech": "Patear e venda.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -512948,7 +513092,7 @@
    "style": "tutor",
    "text": "Suave e Á.",
    "speech": "Suave e Á.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -513029,7 +513173,7 @@
    "style": "tutor",
    "text": "prato e Teatro.",
    "speech": "prato e Teatro.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -513065,7 +513209,7 @@
    "style": "tutor",
    "text": "Pelota e Adeus.",
    "speech": "Pelota e Adeus.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -513345,6 +513489,15 @@
    "text": "Gústanme as mazás",
    "speech": "Gústanme as mazás",
    "source": "tpr.3_4.marzo/s3/3_4.marzo.s3.i-like-apples/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_44ab2678_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sabes subir a unha árbore coma o esquío?",
+   "speech": "Sabes subir a unha árbore coma o esquío?",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -516814,7 +516967,7 @@
    "style": "tutor",
    "text": "Enorme e Igual.",
    "speech": "Enorme e Igual.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -518299,7 +518452,7 @@
    "style": "tutor",
    "text": "Forte e Sumar.",
    "speech": "Forte e Sumar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -518794,7 +518947,7 @@
    "style": "tutor",
    "text": "Adeus, adeus e Grave.",
    "speech": "Adeus, adeus e Grave.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s23/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -519307,7 +519460,7 @@
    "style": "tutor",
    "text": "De nada e Fondo, fonda.",
    "speech": "De nada e Fondo, fonda.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -519406,7 +519559,7 @@
    "style": "tutor",
    "text": "Pelota e Navegar.",
    "speech": "Pelota e Navegar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -520486,7 +520639,7 @@
    "style": "tutor",
    "text": "Folla e Parque.",
    "speech": "Folla e Parque.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -521035,7 +521188,7 @@
    "style": "tutor",
    "text": "Pato e Dente.",
    "speech": "Pato e Dente.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -522826,7 +522979,7 @@
    "style": "tutor",
    "text": "Mapa e Fábrica.",
    "speech": "Mapa e Fábrica.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -524842,7 +524995,7 @@
    "style": "tutor",
    "text": "Montaña e Peso.",
    "speech": "Montaña e Peso.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -525526,7 +525679,7 @@
    "style": "tutor",
    "text": "Compás e Relaxarse.",
    "speech": "Compás e Relaxarse.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -526354,7 +526507,7 @@
    "style": "tutor",
    "text": "Culler e Pantalón curto.",
    "speech": "Culler e Pantalón curto.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -526769,7 +526922,7 @@
    "style": "tutor",
    "text": "Semente e Chove con forza.",
    "speech": "Semente e Chove con forza.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -532224,7 +532377,7 @@
    "style": "tutor",
    "text": "Limpar as mans e Tambor.",
    "speech": "Limpar as mans e Tambor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -533196,7 +533349,7 @@
    "style": "tutor",
    "text": "Forte e Arredor.",
    "speech": "Forte e Arredor.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -534024,7 +534177,7 @@
    "style": "tutor",
    "text": "Ollo e Poza.",
    "speech": "Ollo e Poza.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -534978,7 +535131,7 @@
    "style": "tutor",
    "text": "Oso polar e Que queres.",
    "speech": "Oso polar e Que queres.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -535122,7 +535275,7 @@
    "style": "tutor",
    "text": "Axiña e Contar.",
    "speech": "Axiña e Contar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -535239,7 +535392,7 @@
    "style": "tutor",
    "text": "Barquiño e garfo.",
    "speech": "Barquiño e garfo.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -535473,7 +535626,7 @@
    "style": "tutor",
    "text": "Flotar de costas e Parar e seguir.",
    "speech": "Flotar de costas e Parar e seguir.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -535644,7 +535797,7 @@
    "style": "tutor",
    "text": "Círculo e Semente.",
    "speech": "Círculo e Semente.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s25/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -538182,7 +538335,7 @@
    "style": "tutor",
    "text": "caer e Axiña.",
    "speech": "caer e Axiña.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s05/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -538263,7 +538416,7 @@
    "style": "tutor",
    "text": "Autobús e Chuvia.",
    "speech": "Autobús e Chuvia.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s17/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -538650,7 +538803,7 @@
    "style": "tutor",
    "text": "Herba e Arco da vella.",
    "speech": "Herba e Arco da vella.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -541467,7 +541620,7 @@
    "style": "tutor",
    "text": "Balde de auga e Flotar de costas.",
    "speech": "Balde de auga e Flotar de costas.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s36/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -541809,7 +541962,7 @@
    "style": "tutor",
    "text": "Luminoso, luminosa e Contar os días.",
    "speech": "Luminoso, luminosa e Contar os días.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -542169,7 +542322,7 @@
    "style": "tutor",
    "text": "Arco da vella e Illa.",
    "speech": "Arco da vella e Illa.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -542952,7 +543105,7 @@
    "style": "tutor",
    "text": "Miau, gato e Barquiño.",
    "speech": "Miau, gato e Barquiño.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -543717,7 +543870,7 @@
    "style": "tutor",
    "text": "Á e Flor.",
    "speech": "Á e Flor.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -545324,7 +545477,7 @@
    "style": "tutor",
    "text": "Navegar e Océano.",
    "speech": "Navegar e Océano.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s37/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -546215,7 +546368,7 @@
    "style": "tutor",
    "text": "Animal e prato.",
    "speech": "Animal e prato.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -547560,6 +547713,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_756b5f99_26",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Que se move na herba alta?",
+   "speech": "Que se move na herba alta?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_756e9eb7_26",
    "lang": "gl",
    "style": "tutor",
@@ -547601,6 +547763,15 @@
    "style": "tutor",
    "text": "Voa coma unha folla co vento.",
    "speech": "Voa coma unha folla co vento.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_758882ba_40",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Si! A ovella perdida! Leva un lazo azul!",
+   "speech": "Si! A ovella perdida! Leva un lazo azul!",
    "source": "significados/significado",
    "pack": true
   },
@@ -547827,6 +547998,15 @@
    "text": "Palmas!",
    "speech": "Palmas!",
    "source": "curriculo/T2.U6/frasesAdulta/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_75dd0945_35",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Saltas nos charcos cos teus amigos?",
+   "speech": "Saltas nos charcos cos teus amigos?",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -548267,7 +548447,7 @@
    "style": "tutor",
    "text": "Bebé e San.",
    "speech": "Bebé e San.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -548708,7 +548888,7 @@
    "style": "tutor",
    "text": "Mercado e Esquina.",
    "speech": "Mercado e Esquina.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -548861,7 +549041,7 @@
    "style": "tutor",
    "text": "Taxi e Árbore xenealóxica.",
    "speech": "Taxi e Árbore xenealóxica.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -550598,7 +550778,7 @@
    "style": "tutor",
    "text": "Mira isto e Insecto.",
    "speech": "Mira isto e Insecto.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -551021,7 +551201,7 @@
    "style": "tutor",
    "text": "Luz e Poucos.",
    "speech": "Luz e Poucos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -553712,7 +553892,7 @@
    "style": "tutor",
    "text": "Rúa e Pitar.",
    "speech": "Rúa e Pitar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -554459,7 +554639,7 @@
    "style": "tutor",
    "text": "Barco e Descansar.",
    "speech": "Barco e Descansar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -555116,7 +555296,7 @@
    "style": "tutor",
    "text": "Tambor e Mercado.",
    "speech": "Tambor e Mercado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s28/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -555153,6 +555333,15 @@
    "text": "Ti podes!",
    "speech": "Ti podes!",
    "source": "tpr.5_6.setembro/s2/5_6.setembro.s2.you-can-do-it/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_80e12df8_47",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira, Lúa dálle unha castaña ao esquío. Grazas!",
+   "speech": "Mira, Lúa dálle unha castaña ao esquío. Grazas!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -555287,7 +555476,7 @@
    "style": "tutor",
    "text": "tren e Norma.",
    "speech": "tren e Norma.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -555989,7 +556178,7 @@
    "style": "tutor",
    "text": "Liña e Enorme.",
    "speech": "Liña e Enorme.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -555998,7 +556187,7 @@
    "style": "tutor",
    "text": "Moitísimas grazas e Celebrar.",
    "speech": "Moitísimas grazas e Celebrar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -556943,7 +557132,7 @@
    "style": "tutor",
    "text": "Agochar e Vivo, viva.",
    "speech": "Agochar e Vivo, viva.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -558608,7 +558797,7 @@
    "style": "tutor",
    "text": "Descansar e Coidar animais.",
    "speech": "Descansar e Coidar animais.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -559153,7 +559342,7 @@
    "style": "tutor",
    "text": "Dente e Esponxa.",
    "speech": "Dente e Esponxa.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -562428,7 +562617,7 @@
    "style": "tutor",
    "text": "Pitar e Taxi.",
    "speech": "Pitar e Taxi.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -563859,7 +564048,7 @@
    "style": "tutor",
    "text": "Coidar animais e E que pasou despois.",
    "speech": "Coidar animais e E que pasou despois.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s20/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -567176,7 +567365,7 @@
    "style": "tutor",
    "text": "Fondo, fonda e Terra.",
    "speech": "Fondo, fonda e Terra.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -570110,7 +570299,7 @@
    "style": "tutor",
    "text": "Chaf, auga e Pór.",
    "speech": "Chaf, auga e Pór.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -570551,7 +570740,7 @@
    "style": "tutor",
    "text": "Chis e De nada.",
    "speech": "Chis e De nada.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -570857,7 +571046,7 @@
    "style": "tutor",
    "text": "Pirata e Compañeiro.",
    "speech": "Pirata e Compañeiro.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -570947,7 +571136,7 @@
    "style": "tutor",
    "text": "Estourar e Moitísimas grazas.",
    "speech": "Estourar e Moitísimas grazas.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -571469,7 +571658,7 @@
    "style": "tutor",
    "text": "Pantalón curto e Moverse.",
    "speech": "Pantalón curto e Moverse.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s08/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -571541,7 +571730,7 @@
    "style": "tutor",
    "text": "Último, última e Escola nova.",
    "speech": "Último, última e Escola nova.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -574463,7 +574652,7 @@
    "style": "tutor",
    "text": "Burbullas e Antes.",
    "speech": "Burbullas e Antes.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -576920,7 +577109,7 @@
    "style": "tutor",
    "text": "Tin, culler e Ir a toda velocidade.",
    "speech": "Tin, culler e Ir a toda velocidade.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -577650,7 +577839,7 @@
    "style": "tutor",
    "text": "Darse a man e cunca.",
    "speech": "Darse a man e cunca.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -578586,7 +578775,7 @@
    "style": "tutor",
    "text": "Baleiro, baleira e perigoso.",
    "speech": "Baleiro, baleira e perigoso.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -579342,7 +579531,7 @@
    "style": "tutor",
    "text": "Niño e Fondo do mar.",
    "speech": "Niño e Fondo do mar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s30/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -581285,7 +581474,7 @@
    "style": "tutor",
    "text": "Plátano e Verdura.",
    "speech": "Plátano e Verdura.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -581802,6 +581991,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a666da9c_47",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Por onde veñen as ondas? Toca as ondas rápidas!",
+   "speech": "Por onde veñen as ondas? Toca as ondas rápidas!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a668c5f2_25",
    "lang": "gl",
    "style": "tutor",
@@ -581888,7 +582086,7 @@
    "style": "tutor",
    "text": "Adeus e Adeus.",
    "speech": "Adeus e Adeus.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -585011,7 +585209,7 @@
    "style": "tutor",
    "text": "Grande e Soprar.",
    "speech": "Grande e Soprar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -585263,7 +585461,7 @@
    "style": "tutor",
    "text": "Patio e Refugallo.",
    "speech": "Patio e Refugallo.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -585839,7 +586037,7 @@
    "style": "tutor",
    "text": "Parque e Castaña.",
    "speech": "Parque e Castaña.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -586325,7 +586523,7 @@
    "style": "tutor",
    "text": "Orella e Ovo.",
    "speech": "Orella e Ovo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -588746,7 +588944,7 @@
    "style": "tutor",
    "text": "Leite e Animal.",
    "speech": "Leite e Animal.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s21/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -588998,7 +589196,7 @@
    "style": "tutor",
    "text": "Area e Último, última.",
    "speech": "Area e Último, última.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s38/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -590874,6 +591072,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_b3fc8e90_32",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sabes nadar coma o peixiño azul?",
+   "speech": "Sabes nadar coma o peixiño azul?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_b3ff51ab_17",
    "lang": "gl",
    "style": "tutor",
@@ -591401,7 +591608,7 @@
    "style": "tutor",
    "text": "Tesouro e Polbo.",
    "speech": "Tesouro e Polbo.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -592139,7 +592346,7 @@
    "style": "tutor",
    "text": "garfo e Recoller choiva.",
    "speech": "garfo e Recoller choiva.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s35/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -592454,7 +592661,7 @@
    "style": "tutor",
    "text": "Ovo e Patio.",
    "speech": "Ovo e Patio.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -593300,7 +593507,7 @@
    "style": "tutor",
    "text": "Verdura e maleta.",
    "speech": "Verdura e maleta.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -594335,7 +594542,7 @@
    "style": "tutor",
    "text": "Pingar e Por riba.",
    "speech": "Pingar e Por riba.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -594470,7 +594677,7 @@
    "style": "tutor",
    "text": "Tic-tac, reloxo e Destellar.",
    "speech": "Tictac, reloxo e Destellar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -594659,7 +594866,7 @@
    "style": "tutor",
    "text": "A miña quenda e Alto, alta.",
    "speech": "A miña quenda e Alto, alta.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s02/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -596059,7 +596266,7 @@
    "style": "tutor",
    "text": "Mira detrás de ti e Mal.",
    "speech": "Mira detrás de ti e Mal.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s24/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -596887,7 +597094,7 @@
    "style": "tutor",
    "text": "A recoller e Rúa.",
    "speech": "A recoller e Rúa.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s19/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -599399,7 +599606,7 @@
    "style": "tutor",
    "text": "Norma e Reunión.",
    "speech": "Norma e Reunión.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -600159,6 +600366,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_c18726f4_44",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a castaña dentro do ourizo? Tócaa!",
+   "speech": "Onde está a castaña dentro do ourizo? Tócaa!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_c18a2ace_11",
    "lang": "gl",
    "style": "tutor",
@@ -600731,7 +600947,7 @@
    "style": "tutor",
    "text": "Por riba e Pasado.",
    "speech": "Por riba e Pasado.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -601136,7 +601352,7 @@
    "style": "tutor",
    "text": "Novo e Importante.",
    "speech": "Novo e Importante.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -602103,7 +602319,7 @@
    "style": "tutor",
    "text": "Bebé e Limón.",
    "speech": "Bebé e Limón.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s26/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -604317,7 +604533,7 @@
    "style": "tutor",
    "text": "Estrela e Plátano.",
    "speech": "Estrela e Plátano.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -605109,7 +605325,7 @@
    "style": "tutor",
    "text": "Esponxa e Baleiro, baleira.",
    "speech": "Esponxa e Baleiro, baleira.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s34/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -606207,7 +606423,7 @@
    "style": "tutor",
    "text": "Refugallo e Saltar fóra.",
    "speech": "Refugallo e Saltar fóra.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s32/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -607049,7 +607265,7 @@
    "style": "tutor",
    "text": "Rodar e Forte.",
    "speech": "Rodar e Forte.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -608399,7 +608615,7 @@
    "style": "tutor",
    "text": "Quente e Mono.",
    "speech": "Quente e Mono.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -609119,7 +609335,7 @@
    "style": "tutor",
    "text": "Axúdame, por favor e Con coidado.",
    "speech": "Axúdame, por favor e Con coidado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -610802,7 +611018,7 @@
    "style": "tutor",
    "text": "Folla e Abrir rompendo.",
    "speech": "Folla e Abrir rompendo.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -611189,7 +611405,7 @@
    "style": "tutor",
    "text": "Cor e Almacenar.",
    "speech": "Cor e Almacenar.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -613731,6 +613947,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_d591803a_44",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Onde está a ovella perdida? Toca a ovelliña!",
+   "speech": "Onde está a ovella perdida? Toca a ovelliña!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_d5919186_5",
    "lang": "gl",
    "style": "tutor",
@@ -613907,7 +614132,7 @@
    "style": "tutor",
    "text": "Grande, pequeno, grande e Paso.",
    "speech": "Grande, pequeno, grande e Paso.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s11/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -617804,7 +618029,7 @@
    "style": "tutor",
    "text": "venda e Terra.",
    "speech": "venda e Terra.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -618605,7 +618830,7 @@
    "style": "tutor",
    "text": "Can e Burbullas.",
    "speech": "Can e Burbullas.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s33/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -619010,7 +619235,7 @@
    "style": "tutor",
    "text": "Bos días e Abrochar.",
    "speech": "Bos días e Abrochar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s15/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -619865,7 +620090,7 @@
    "style": "tutor",
    "text": "Merenda no campo e Aventura.",
    "speech": "Merenda no campo e Aventura.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -621485,7 +621710,7 @@
    "style": "tutor",
    "text": "Illa e Plástico.",
    "speech": "Illa e Plástico.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s29/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -625417,7 +625642,7 @@
    "style": "tutor",
    "text": "Castaña e Montaña.",
    "speech": "Castaña e Montaña.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s09/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -625561,7 +625786,7 @@
    "style": "tutor",
    "text": "Moto e Pingar.",
    "speech": "Moto e Pingar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -626722,7 +626947,7 @@
    "style": "tutor",
    "text": "Máscara e Pirata.",
    "speech": "Máscara e Pirata.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s22/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -628117,7 +628342,7 @@
    "style": "tutor",
    "text": "San e Facemos un troco.",
    "speech": "San e Facemos un troco.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -628819,7 +629044,7 @@
    "style": "tutor",
    "text": "Un, dous, tres e Tesouro.",
    "speech": "Un, dous, tres e Tesouro.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s39/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -629701,7 +629926,7 @@
    "style": "tutor",
    "text": "Poucos e Esquerdo.",
    "speech": "Poucos e Esquerdo.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s14/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -630313,7 +630538,7 @@
    "style": "tutor",
    "text": "Pan e Moto.",
    "speech": "Pan e Moto.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s18/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -631096,7 +631321,7 @@
    "style": "tutor",
    "text": "Auga e Ola.",
    "speech": "Auga e Ola.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s01/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -631366,7 +631591,7 @@
    "style": "tutor",
    "text": "Coller e Cor.",
    "speech": "Coller e Cor.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s12/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -631420,7 +631645,7 @@
    "style": "tutor",
    "text": "Adeus e Merenda no campo.",
    "speech": "Adeus e Merenda no campo.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s40/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -632977,7 +633202,7 @@
    "style": "tutor",
    "text": "Adeus e Estrela.",
    "speech": "Adeus e Estrela.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s27/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -638278,7 +638503,7 @@
    "style": "tutor",
    "text": "Poza e Patear.",
    "speech": "Poza e Patear.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s13/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -638998,7 +639223,7 @@
    "style": "tutor",
    "text": "Ollo e Quedar.",
    "speech": "Ollo e Quedar.",
-   "source": "nivel/irmans/curso_0_2__curso_2_3/reto_irmans.curso_0_2.curso_2_3.s16/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -639313,7 +639538,7 @@
    "style": "tutor",
    "text": "Que queres e Adeus, adeus.",
    "speech": "Que queres e Adeus, adeus.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -639655,7 +639880,7 @@
    "style": "tutor",
    "text": "Soprar e Rodar.",
    "speech": "Soprar e Rodar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s10/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -642458,6 +642683,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ff165903_42",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Sabes correr tras a folla vermella? Zuuum!",
+   "speech": "Sabes correr tras a folla vermella? Zuuum!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ff184d9c_22",
    "lang": "gl",
    "style": "tutor",
@@ -642643,7 +642877,7 @@
    "style": "tutor",
    "text": "Cheirar e Agochar.",
    "speech": "Cheirar e Agochar.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s06/sig",
+   "source": "significados/significado",
    "pack": true
   },
   {

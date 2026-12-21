@@ -158,6 +158,36 @@
         "orde": "conto_100_a_canci_n_eterna_da_",
         "palabra": "3_4.setembro.s1.wave",
         "motivo": "«the eternal wave» é a onda; no curso, acenar"
+      },
+      {
+        "orde": "cmd.outubro.6i.01",
+        "palabra": "3_4.xuno.s1.rough",
+        "motivo": "No curso, «rough» é o mar bravo; na orde, é unha folla rugosa."
+      },
+      {
+        "orde": "cmd.novembro.6i.02",
+        "palabra": "3_4.xuno.s1.rough",
+        "motivo": "No curso, «rough» é o mar bravo; na orde, é a folla rugosa."
+      },
+      {
+        "orde": "cmd.xuno.6i.01",
+        "palabra": "4_5.novembro.s1.steps",
+        "motivo": "No curso, «steps» son as escaleiras; na orde, «five steps» son cinco pasos."
+      },
+      {
+        "orde": "conto_056_a_gran_charca_do_par",
+        "palabra": "3_4.febreiro.s1.bark",
+        "motivo": "«bark» é a casca da árbore no conto; no curso, ladrar"
+      },
+      {
+        "orde": "conto_094_a_camelia_branca_dos",
+        "palabra": "4_5.novembro.s1.steps",
+        "motivo": "«silent steps» son pasos; no curso, as escaleiras"
+      },
+      {
+        "orde": "conto_095_o_mapa_do_tesouro_da",
+        "palabra": "4_5.novembro.s1.steps",
+        "motivo": "«three steps» son pasos; no curso, as escaleiras"
       }
     ],
     "engadir": [],
@@ -185,50 +215,6 @@
           "es": "Quedarse quieto y bien firme sobre los dos pies"
         },
         "motivo": "o xesto do curso faise co bebé; aquí faino un grupo de 3 a 6 anos"
-      }
-    ],
-    "archivadas": [
-      {
-        "orde": "cmd.outubro.6i.01",
-        "palabra": "3_4.xuno.s1.rough",
-        "motivo": "No curso, «rough» é o mar bravo; na orde, é unha folla rugosa.",
-        "decision": "excluir",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
-      },
-      {
-        "orde": "cmd.novembro.6i.02",
-        "palabra": "3_4.xuno.s1.rough",
-        "motivo": "No curso, «rough» é o mar bravo; na orde, é a folla rugosa.",
-        "decision": "excluir",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
-      },
-      {
-        "orde": "cmd.xuno.6i.01",
-        "palabra": "4_5.novembro.s1.steps",
-        "motivo": "No curso, «steps» son as escaleiras; na orde, «five steps» son cinco pasos.",
-        "decision": "excluir",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
-      },
-      {
-        "orde": "conto_056_a_gran_charca_do_par",
-        "palabra": "3_4.febreiro.s1.bark",
-        "motivo": "«bark» é a casca da árbore no conto; no curso, ladrar",
-        "decision": "excluir",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
-      },
-      {
-        "orde": "conto_094_a_camelia_branca_dos",
-        "palabra": "4_5.novembro.s1.steps",
-        "motivo": "«silent steps» son pasos; no curso, as escaleiras",
-        "decision": "excluir",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
-      },
-      {
-        "orde": "conto_095_o_mapa_do_tesouro_da",
-        "palabra": "4_5.novembro.s1.steps",
-        "motivo": "«three steps» son pasos; no curso, as escaleiras",
-        "decision": "excluir",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
       },
       {
         "palabra": "2_3.abril.s3.silent",
@@ -236,10 +222,42 @@
           "gl": "Quedar en silencio coa boca pechada e á vista",
           "es": "Quedarse en silencio con la boca cerrada y a la vista"
         },
-        "motivo": "o xesto do curso tapa a boca, e iso quita a lectura labial (decisión de L7 e L9); o curso queda á espera de Frank",
-        "decision": "adaptar",
-        "arquivada": "a palabra saíu das listas por ser doutra idade (O-20261220-2)"
+        "motivo": "o xesto do curso tapa a boca, e iso quita a lectura labial (decisión de L7 e L9); o curso queda á espera de Frank"
       },
+      {
+        "palabra": "0_2.setembro.s1.snug",
+        "xesto": {
+          "gl": "Arroupar o peluche coa manta, ben quentiño",
+          "es": "Arropar al peluche con la manta, bien calentito"
+        },
+        "motivo": "O xesto do curso de 0-2 faise co bebé; desde aquí o neno arroupa el mesmo un peluche."
+      },
+      {
+        "palabra": "0_2.novembro.s2.breeze",
+        "xesto": {
+          "gl": "Soprar suave na cara do peluche",
+          "es": "Soplar suave en la cara del peluche"
+        },
+        "motivo": "O xesto do curso de 0-2 faise co bebé; desde aquí o neno fai el mesmo o xesto cun peluche."
+      },
+      {
+        "palabra": "0_2.novembro.s3.sway",
+        "xesto": {
+          "gl": "Abanear o peluche ao son da música",
+          "es": "Balancear al peluche al son de la música"
+        },
+        "motivo": "O xesto do curso de 0-2 faise co bebé; desde aquí o neno fai el mesmo o xesto cun peluche."
+      },
+      {
+        "palabra": "0_2.novembro.s3.around-the-fire",
+        "xesto": {
+          "gl": "Camiñar en círculo cun peluche na man",
+          "es": "Caminar en círculo con un peluche en la mano"
+        },
+        "motivo": "O xesto do curso de 0-2 faise co bebé; desde aquí o neno fai el mesmo o xesto cun peluche."
+      }
+    ],
+    "archivadas": [
       {
         "orde": "conto_088_o_solsticio_de_inver",
         "palabra": "0_2.abril.s3.earth",
@@ -300,8 +318,8 @@
       "gl": "Abrigadiño",
       "es": "Arropadito",
       "xesto": {
-        "gl": "Arroupar o bebé coa manta",
-        "es": "Arropar al bebé con la manta"
+        "gl": "Arroupar o peluche coa manta, ben quentiño",
+        "es": "Arropar al peluche con la manta, bien calentito"
       }
     },
     "3_4.febreiro.s3.bear": {
@@ -542,8 +560,8 @@
       "gl": "Brisa",
       "es": "Brisa",
       "xesto": {
-        "gl": "Soprar suave na cara do bebé",
-        "es": "Soplar suave en la cara del bebé"
+        "gl": "Soprar suave na cara do peluche",
+        "es": "Soplar suave en la cara del peluche"
       }
     },
     "3_4.outubro.s1.down": {
@@ -630,8 +648,8 @@
       "gl": "Abanearse",
       "es": "Balancearse",
       "xesto": {
-        "gl": "Abanear o bebé ao son da música",
-        "es": "Balancear al bebé al son de la música"
+        "gl": "Abanear o peluche ao son da música",
+        "es": "Balancear al peluche al son de la música"
       }
     },
     "3_4.decembro.s1.warm": {
@@ -1961,8 +1979,8 @@
       "gl": "En silencio",
       "es": "En silencio",
       "xesto": {
-        "gl": "Pechar a boca coas mans",
-        "es": "Taparse la boca con las manos"
+        "gl": "Quedar en silencio coa boca pechada e á vista",
+        "es": "Quedarse en silencio con la boca cerrada y a la vista"
       }
     },
     "3_4.maio.s4.whisper": {
@@ -2412,8 +2430,8 @@
       "gl": "Arredor do lume",
       "es": "Alrededor del fuego",
       "xesto": {
-        "gl": "Camiñar en círculo co bebé",
-        "es": "Caminar en círculo con el bebé"
+        "gl": "Camiñar en círculo cun peluche na man",
+        "es": "Caminar en círculo con un peluche en la mano"
       }
     },
     "3_4.novembro.s3.boar": {
@@ -2623,17 +2641,6 @@
       "xesto": {
         "gl": "Premer un interruptor imaxinario e abrir os ollos",
         "es": "Pulsar un interruptor imaginario y abrir los ojos"
-      }
-    },
-    "3_4.febreiro.s1.bark": {
-      "curso": "curso_3_4",
-      "mes": 2,
-      "en": "Bark",
-      "gl": "Ladrar",
-      "es": "Ladrar",
-      "xesto": {
-        "gl": "Abrir e pechar a boca coma un can que ladra",
-        "es": "Abrir y cerrar la boca como un perro que ladra"
       }
     },
     "3_4.febreiro.s1.feed": {
@@ -2900,17 +2907,6 @@
         "es": "Juntar las manos en punta y bajar hacia el suelo"
       }
     },
-    "3_4.xuno.s1.rough": {
-      "curso": "curso_3_4",
-      "mes": 6,
-      "en": "Rough",
-      "gl": "Bravo, brava (mar)",
-      "es": "Bravo, brava (mar)",
-      "xesto": {
-        "gl": "Moverse con forza coma un mar bravo",
-        "es": "Moverse con fuerza como un mar bravo"
-      }
-    },
     "0_2.febreiro.s2.steady": {
       "curso": "curso_4_5",
       "mes": 9,
@@ -3030,17 +3026,6 @@
       "xesto": {
         "gl": "Debuxar unha montaña grande no aire cos brazos",
         "es": "Dibujar una montaña grande en el aire con los brazos"
-      }
-    },
-    "4_5.novembro.s1.steps": {
-      "curso": "curso_4_5",
-      "mes": 11,
-      "en": "Steps",
-      "gl": "Escaleiras",
-      "es": "Escalones",
-      "xesto": {
-        "gl": "Subir chanzos no sitio",
-        "es": "Subir escalones en el sitio"
       }
     },
     "4_5.novembro.s2.roots": {
@@ -3801,7 +3786,6 @@
       "3_4.outubro.s1.freeze"
     ],
     "cmd.outubro.6i.01": [
-      "3_4.xuno.s1.rough",
       "3_4.novembro.s1.leaf",
       "2_3.setembro.s3.put",
       "3_4.novembro.s1.brown"
@@ -3826,7 +3810,6 @@
     ],
     "cmd.novembro.6i.02": [
       "2_3.setembro.s3.put",
-      "3_4.xuno.s1.rough",
       "3_4.marzo.s3.smooth"
     ],
     "cmd.novembro.6i.03": [
@@ -3942,7 +3925,6 @@
     "cmd.xuno.6i.01": [
       "3_4.outubro.s1.walk",
       "5_6.marzo.s3.five",
-      "4_5.novembro.s1.steps",
       "3_4.decembro.s1.white",
       "3_4.xuno.s3.shell"
     ],
@@ -4134,7 +4116,6 @@
     "conto_056_a_gran_charca_do_par": [
       "3_4.maio.s2.float",
       "3_4.setembro.s2.little",
-      "3_4.febreiro.s1.bark",
       "3_4.xuno.s1.boat"
     ],
     "conto_057_as_burbullas_que_que": [
@@ -4330,7 +4311,6 @@
     "conto_094_a_camelia_branca_dos": [
       "3_4.outubro.s1.walk",
       "2_3.abril.s3.silent",
-      "4_5.novembro.s1.steps",
       "0_2.novembro.s2.garden"
     ],
     "historia_primavera_horta": [
@@ -4343,8 +4323,7 @@
     "conto_095_o_mapa_do_tesouro_da": [
       "3_4.setembro.s3.hold",
       "4_5.xaneiro.s1.compass",
-      "0_2.febreiro.s2.steady",
-      "4_5.novembro.s1.steps"
+      "0_2.febreiro.s2.steady"
     ],
     "conto_096_a_choiva_que_recarga": [
       "4_5.abril.s4.turn-off-the-tap",
@@ -4608,7 +4587,6 @@
         "3_4.febreiro.s2.sheep",
         "3_4.maio.s2.float",
         "3_4.setembro.s2.little",
-        "3_4.febreiro.s1.bark",
         "3_4.xuno.s1.boat"
       ],
       "5": [
@@ -4828,7 +4806,6 @@
         "3_4.abril.s1.morning"
       ],
       "10": [
-        "3_4.xuno.s1.rough",
         "3_4.novembro.s1.leaf",
         "2_3.setembro.s3.put",
         "3_4.novembro.s1.brown",
@@ -4854,7 +4831,6 @@
         "3_4.decembro.s1.cold",
         "3_4.novembro.s2.chestnut",
         "2_3.setembro.s3.put",
-        "3_4.xuno.s1.rough",
         "3_4.marzo.s3.smooth",
         "3_4.setembro.s2.your-turn",
         "3_4.setembro.s2.give",
@@ -4939,7 +4915,6 @@
         "4_5.xuno.s1.work",
         "3_4.outubro.s1.walk",
         "2_3.abril.s3.silent",
-        "4_5.novembro.s1.steps",
         "0_2.novembro.s2.garden",
         "3_4.abril.s2.grow",
         "3_4.setembro.s2.little",
@@ -4962,7 +4937,6 @@
         "3_4.setembro.s3.hold",
         "4_5.xaneiro.s1.compass",
         "0_2.febreiro.s2.steady",
-        "4_5.novembro.s1.steps",
         "4_5.abril.s4.turn-off-the-tap",
         "3_4.xaneiro.s2.drop"
       ],
@@ -4991,7 +4965,6 @@
       "6": [
         "3_4.outubro.s1.walk",
         "5_6.marzo.s3.five",
-        "4_5.novembro.s1.steps",
         "3_4.decembro.s1.white",
         "3_4.xuno.s3.shell",
         "3_4.marzo.s3.smooth",

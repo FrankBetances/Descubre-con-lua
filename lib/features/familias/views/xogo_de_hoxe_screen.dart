@@ -160,6 +160,15 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       color: context.acento,
                     ),
                   ),
+                  if (widget.escena case final e?
+                      when e.dialogo.isNotEmpty) ...[
+                    const SizedBox(height: 10),
+                    DialogoLuaXogo(
+                      escena: e,
+                      language: lang,
+                      audioService: widget.audioService,
+                    ),
+                  ],
                   if (!feito) ...[
                     const SizedBox(height: 10),
                     SessionCountdownTimer(
@@ -248,15 +257,6 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       height: 1.5,
                     ),
                   ),
-                  if (widget.escena case final e?
-                      when e.dialogo.isNotEmpty) ...[
-                    const SizedBox(height: 22),
-                    DialogoLuaXogo(
-                      escena: e,
-                      language: lang,
-                      audioService: widget.audioService,
-                    ),
-                  ],
                   if (tpr.isNotEmpty) ...[
                     const SizedBox(height: 22),
                     _Ingles(

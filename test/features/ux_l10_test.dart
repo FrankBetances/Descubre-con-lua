@@ -78,9 +78,10 @@ void main() {
       expect(en('conto_094_a_camelia'), isNot(contains('Steps')));
       expect(en('conto_100_a_canci'), isNot(contains('Wave')));
       expect(en('conto_088_o_sol'), isNot(contains('Earth')));
-      // E o que si: «Lift the heavy branch together, team!».
-      expect(en('conto_067_o_neno'),
-          ['Lift', 'Heavy', 'Branch', 'Together', 'Team']);
+      // E o que si: «Lift the heavy branch together, team!». «Heavy» e «Team»
+      // ensínanse en 4-5 en maio e febreiro (O-20261220-3), despois deste
+      // conto de decembro: aínda non se saben e non entran.
+      expect(en('conto_067_o_neno'), ['Lift', 'Branch', 'Together']);
     });
 
     test('ningún xesto se fai co bebé nin tapa a boca', () {

@@ -50,6 +50,11 @@ void main() {
         ),
       );
       await Pasarela.asentar(tester);
+      // La escena va arriba, antes del momento y la rutina de siempre.
+      expect(
+        tester.getTopLeft(find.byKey(const Key('xogo_escena'))).dy,
+        lessThan(tester.getTopLeft(find.byKey(const Key('xogo_momento'))).dy),
+      );
       final seguinte = find.byKey(const Key('xogo_escena_seguinte'));
       await tester.ensureVisible(seguinte);
       expect(find.text(escena.tema.es), findsOneWidget);
