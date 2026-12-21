@@ -638,7 +638,10 @@ void main() {
       expect(find.byKey(const Key('learn_empezar')), findsOneWidget);
       expect(find.byKey(const Key('learn_xp')), findsOneWidget);
 
-      // martes: o nodo de hoxe é o segundo.
+      // martes: o nodo de hoxe é o segundo. Desde O-20261221-10 a escena e as
+      // súas actividades van dentro da roda, enriba dos nodos: báixase ata el.
+      await tester.ensureVisible(find.byKey(const ValueKey('learn_nodo_1')));
+      await tester.pump();
       await tester.tap(find.byKey(const ValueKey('learn_nodo_1')));
       await Pasarela.asentar(tester);
       expect(find.byKey(const Key('leccion_progreso')), findsOneWidget);
