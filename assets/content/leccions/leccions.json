@@ -1906,7 +1906,64 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "orde",
+         "en": "Up",
+         "que": {
+          "gl": "Orde: unha acción",
+          "es": "Orden: una acción"
+         },
+         "gl": "Arriba",
+         "es": "Arriba",
+         "xesto": {
+          "gl": "Eleva as mans do bebé cara arriba.",
+          "es": "Eleva las manos del bebé hacia arriba."
+         },
+         "lamina": "pal_up"
+        },
+        {
+         "tipo": "orde",
+         "en": "Down",
+         "que": {
+          "gl": "Orde: unha acción",
+          "es": "Orden: una acción"
+         },
+         "gl": "Abaixo",
+         "es": "Abajo",
+         "xesto": {
+          "gl": "Baixa as mans e apóiaas nos seus muslos.",
+          "es": "Baja las manos y apóyalas en sus muslos."
+         },
+         "lamina": "pal_down"
+        },
+        {
+         "tipo": "noun",
+         "en": "Water",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "auga",
+         "es": "agua",
+         "lamina": "auga"
+        },
+        {
+         "tipo": "verb",
+         "en": "Greet",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Saudar",
+         "es": "Saludar",
+         "xesto": {
+          "gl": "Inclinar a cabeza e sorrir ao bebé",
+          "es": "Inclinar la cabeza y sonreír al bebé"
+         },
+         "lamina": "pal_greet"
+        }
+       ],
        "novas": [
         {
          "tipo": "adjective",
@@ -2311,8 +2368,8 @@
          }
         },
         "apoio": {
-         "gl": "«Mollado e seco», semana 4, con calma: só «Wet», co seu xesto.",
-         "es": "«Mojado y seco», semana 4, con calma: solo «Wet», con su gesto.",
+         "gl": "«Mollado e seco», semana 4, con calma: só «Wet», co seu xesto, xunto a «Up», que xa coñece.",
+         "es": "«Mojado y seco», semana 4, con calma: solo «Wet», con su gesto, junto a «Up», que ya conoce.",
          "en": "Wet",
          "pezas": [
           {
@@ -2320,6 +2377,16 @@
            "gl": "mollado",
            "es": "mojado",
            "lamina": "pal_wet"
+          },
+          {
+           "en": "Up",
+           "gl": "Arriba",
+           "es": "Arriba",
+           "xesto": {
+            "gl": "Eleva as mans do bebé cara arriba.",
+            "es": "Eleva las manos del bebé hacia arriba."
+           },
+           "lamina": "pal_up"
           }
          ],
          "rutinas": {
@@ -28682,7 +28749,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "orde",
+         "en": "Hello!",
+         "que": {
+          "gl": "Orde: unha acción",
+          "es": "Orden: una acción"
+         },
+         "gl": "Ola!",
+         "es": "¡Hola!",
+         "xesto": {
+          "gl": "Traslado do peso dun pé ao outro.",
+          "es": "Traslado del peso de un pie al otro."
+         },
+         "lamina": "pal_hello"
+        },
+        {
+         "tipo": "noun",
+         "en": "School",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Escola",
+         "es": "Escuela",
+         "xesto": {
+          "gl": "Debuxar no aire o tellado da escola coas mans",
+          "es": "Dibujar en el aire el tejado de la escuela con las manos"
+         },
+         "lamina": "pal_school"
+        },
+        {
+         "tipo": "verb",
+         "en": "Bring",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Traer",
+         "es": "Traer",
+         "xesto": {
+          "gl": "Traer un xoguete á alfombra",
+          "es": "Traer un juguete a la alfombra"
+         },
+         "lamina": "pal_bring"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -29122,8 +29235,8 @@
          }
         },
         "apoio": {
-         "gl": "«Flota ou afúndese?», semana 4, con calma: só «Play», co seu xesto.",
-         "es": "«¿Flota o se hunde?», semana 4, con calma: solo «Play», con su gesto.",
+         "gl": "«Flota ou afúndese?», semana 4, con calma: só «Play», co seu xesto, xunto a «Hello!», que xa coñece.",
+         "es": "«¿Flota o se hunde?», semana 4, con calma: solo «Play», con su gesto, junto a «Hello!», que ya conoce.",
          "en": "Play",
          "pezas": [
           {
@@ -29135,6 +29248,16 @@
             "es": "Mover el cuerpo con alegría en el sitio"
            },
            "lamina": "pal_cur_play"
+          },
+          {
+           "en": "Hello!",
+           "gl": "Ola!",
+           "es": "¡Hola!",
+           "xesto": {
+            "gl": "Traslado do peso dun pé ao outro.",
+            "es": "Traslado del peso de un pie al otro."
+           },
+           "lamina": "pal_hello"
           }
          ],
          "rutinas": {
@@ -31054,7 +31177,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Knee",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Xeonllo",
+         "es": "Rodilla",
+         "xesto": {
+          "gl": "Sinala ou colle o que nomeas: xeonllo.",
+          "es": "Señala o coge lo que nombras: rodilla."
+         },
+         "lamina": "pal_knee"
+        },
+        {
+         "tipo": "verb",
+         "en": "Jump",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Chimpar",
+         "es": "Saltar",
+         "xesto": {
+          "gl": "Saltar cos dous pés á vez",
+          "es": "Saltar con los dos pies a la vez"
+         },
+         "lamina": "pal_jump"
+        },
+        {
+         "tipo": "noun",
+         "en": "Floor",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Chan",
+         "es": "Suelo",
+         "xesto": {
+          "gl": "Tocar o chan coas palmas das mans",
+          "es": "Tocar el suelo con las palmas de las manos"
+         },
+         "lamina": "pal_floor"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -31494,8 +31663,8 @@
          }
         },
         "apoio": {
-         "gl": "«O vento empurra o barco», semana 8, con calma: só «Around», co seu xesto.",
-         "es": "«El viento empuja el barco», semana 8, con calma: solo «Around», con su gesto.",
+         "gl": "«O vento empurra o barco», semana 8, con calma: só «Around», co seu xesto, xunto a «Knee», que xa coñece.",
+         "es": "«El viento empuja el barco», semana 8, con calma: solo «Around», con su gesto, junto a «Knee», que ya conoce.",
          "en": "Around",
          "pezas": [
           {
@@ -31507,6 +31676,16 @@
             "es": "Dar una vuelta entera"
            },
            "lamina": "pal_cur_around"
+          },
+          {
+           "en": "Knee",
+           "gl": "Xeonllo",
+           "es": "Rodilla",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: xeonllo.",
+            "es": "Señala o coge lo que nombras: rodilla."
+           },
+           "lamina": "pal_knee"
           }
          ],
          "rutinas": {
@@ -33565,7 +33744,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Park",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Parque",
+         "es": "Parque",
+         "xesto": {
+          "gl": "Sinala ou colle o que nomeas: parque.",
+          "es": "Señala o coge lo que nombras: parque."
+         },
+         "lamina": "pal_park"
+        },
+        {
+         "tipo": "noun",
+         "en": "Ground",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Chan",
+         "es": "Suelo",
+         "xesto": {
+          "gl": "Tocar o chan",
+          "es": "Tocar el suelo"
+         },
+         "lamina": "pal_cur_ground"
+        },
+        {
+         "tipo": "verb",
+         "en": "Point at",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Sinalar a",
+         "es": "Señalar a",
+         "xesto": {
+          "gl": "Sinalar un paxaro",
+          "es": "Señalar un pájaro"
+         },
+         "lamina": "pal_point_at"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -34005,8 +34230,8 @@
          }
         },
         "apoio": {
-         "gl": "«Grande aquí, pequeno alí», semana 12, con calma: só «Blow», co seu xesto.",
-         "es": "«Grande aquí, pequeño allí», semana 12, con calma: solo «Blow», con su gesto.",
+         "gl": "«Grande aquí, pequeno alí», semana 12, con calma: só «Blow», co seu xesto, xunto a «Park», que xa coñece.",
+         "es": "«Grande aquí, pequeño allí», semana 12, con calma: solo «Blow», con su gesto, junto a «Park», que ya conoce.",
          "en": "Blow",
          "pezas": [
           {
@@ -34018,6 +34243,16 @@
             "es": "Soplar fuerte una hoja imaginaria"
            },
            "lamina": "pal_blow"
+          },
+          {
+           "en": "Park",
+           "gl": "Parque",
+           "es": "Parque",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: parque.",
+            "es": "Señala o coge lo que nombras: parque."
+           },
+           "lamina": "pal_park"
           }
          ],
          "rutinas": {
@@ -36076,7 +36311,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Puddle",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Poza",
+         "es": "Charco",
+         "xesto": {
+          "gl": "Debuxar unha poza redonda no chan co pé",
+          "es": "Dibujar un charco redondo en el suelo con el pie"
+         },
+         "lamina": "pal_puddle"
+        },
+        {
+         "tipo": "noun",
+         "en": "Rain boots",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Botas de choiva",
+         "es": "Botas de lluvia",
+         "xesto": {
+          "gl": "Bater as botas no chan",
+          "es": "Golpear las botas en el suelo"
+         },
+         "lamina": "pal_rain_boots"
+        },
+        {
+         "tipo": "verb",
+         "en": "Jump in",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Saltar dentro",
+         "es": "Saltar dentro",
+         "xesto": {
+          "gl": "Saltar cara adiante",
+          "es": "Saltar hacia delante"
+         },
+         "lamina": "pal_jump_in"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -36516,8 +36797,8 @@
          }
         },
         "apoio": {
-         "gl": "«Pum grande, pum pequeno», semana 16, con calma: só «Flash», co seu xesto.",
-         "es": "«Pum grande, pum pequeño», semana 16, con calma: solo «Flash», con su gesto.",
+         "gl": "«Pum grande, pum pequeno», semana 16, con calma: só «Flash», co seu xesto, xunto a «Puddle», que xa coñece.",
+         "es": "«Pum grande, pum pequeño», semana 16, con calma: solo «Flash», con su gesto, junto a «Puddle», que ya conoce.",
          "en": "Flash",
          "pezas": [
           {
@@ -36529,6 +36810,16 @@
             "es": "Abrir las manos de golpe"
            },
            "lamina": "pal_flash"
+          },
+          {
+           "en": "Puddle",
+           "gl": "Poza",
+           "es": "Charco",
+           "xesto": {
+            "gl": "Debuxar unha poza redonda no chan co pé",
+            "es": "Dibujar un charco redondo en el suelo con el pie"
+           },
+           "lamina": "pal_puddle"
           }
          ],
          "rutinas": {
@@ -38722,7 +39013,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Bus",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Autobús",
+         "es": "Autobús",
+         "xesto": {
+          "gl": "Sentar en fila coma nos asentos do autobús",
+          "es": "Sentarse en fila como en los asientos del autobús"
+         },
+         "lamina": "pal_bus"
+        },
+        {
+         "tipo": "verb",
+         "en": "Sit",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Sentar",
+         "es": "Sentarse",
+         "xesto": {
+          "gl": "Baixar amodo ata sentar no chan",
+          "es": "Bajar despacio hasta sentarse en el suelo"
+         },
+         "lamina": "pal_sit"
+        },
+        {
+         "tipo": "noun",
+         "en": "Ticket",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Billete",
+         "es": "Billete",
+         "xesto": {
+          "gl": "Dar o billete ao condutor",
+          "es": "Dar el billete al conductor"
+         },
+         "lamina": "pal_pal_ticket"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -39162,8 +39499,8 @@
          }
         },
         "apoio": {
-         "gl": "«Pan duro, pan brando», semana 20, con calma: só «Motorbike», co seu xesto.",
-         "es": "«Pan duro, pan blando», semana 20, con calma: solo «Motorbike», con su gesto.",
+         "gl": "«Pan duro, pan brando», semana 20, con calma: só «Motorbike», co seu xesto, xunto a «Bus», que xa coñece.",
+         "es": "«Pan duro, pan blando», semana 20, con calma: solo «Motorbike», con su gesto, junto a «Bus», que ya conoce.",
          "en": "Motorbike",
          "pezas": [
           {
@@ -39175,6 +39512,16 @@
             "es": "Girar el puño como una moto"
            },
            "lamina": "pal_motorbike"
+          },
+          {
+           "en": "Bus",
+           "gl": "Autobús",
+           "es": "Autobús",
+           "xesto": {
+            "gl": "Sentar en fila coma nos asentos do autobús",
+            "es": "Sentarse en fila como en los asientos del autobús"
+           },
+           "lamina": "pal_bus"
           }
          ],
          "rutinas": {
@@ -41368,7 +41715,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Animal",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Animal",
+         "es": "Animal",
+         "xesto": {
+          "gl": "Andar a catro patas",
+          "es": "Andar a cuatro patas"
+         },
+         "lamina": "pal_animal"
+        },
+        {
+         "tipo": "noun",
+         "en": "Paw",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pata",
+         "es": "Pata",
+         "xesto": {
+          "gl": "Amosar a man coma unha pata",
+          "es": "Enseñar la mano como una pata"
+         },
+         "lamina": "pal_paw"
+        },
+        {
+         "tipo": "noun",
+         "en": "Animal ears",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Orellas de animal",
+         "es": "Orejas de animal",
+         "xesto": {
+          "gl": "Poñer as mans coma orellas",
+          "es": "Poner las manos como orejas"
+         },
+         "lamina": "pal_animal_ears"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -41808,8 +42201,8 @@
          }
         },
         "apoio": {
-         "gl": "«A estrela da mazá», semana 24, con calma: só «Monkey», co seu xesto.",
-         "es": "«La estrella de la manzana», semana 24, con calma: solo «Monkey», con su gesto.",
+         "gl": "«A estrela da mazá», semana 24, con calma: só «Monkey», co seu xesto, xunto a «Animal», que xa coñece.",
+         "es": "«La estrella de la manzana», semana 24, con calma: solo «Monkey», con su gesto, junto a «Animal», que ya conoce.",
          "en": "Monkey",
          "pezas": [
           {
@@ -41821,6 +42214,16 @@
             "es": "Dar saltitos con las manos en las axilas"
            },
            "lamina": "pal_monkey"
+          },
+          {
+           "en": "Animal",
+           "gl": "Animal",
+           "es": "Animal",
+           "xesto": {
+            "gl": "Andar a catro patas",
+            "es": "Andar a cuatro patas"
+           },
+           "lamina": "pal_animal"
           }
          ],
          "rutinas": {
@@ -44014,7 +44417,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Circle",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Círculo",
+         "es": "Círculo",
+         "xesto": {
+          "gl": "Debuxar un círculo grande co dedo",
+          "es": "Dibujar un círculo grande con el dedo"
+         },
+         "lamina": "pal_circle"
+        },
+        {
+         "tipo": "noun",
+         "en": "Shape",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Forma",
+         "es": "Forma",
+         "xesto": {
+          "gl": "Facer unha forma co corpo e quedar quietos",
+          "es": "Hacer una forma con el cuerpo y quedarse quietos"
+         },
+         "lamina": "pal_shape"
+        },
+        {
+         "tipo": "noun",
+         "en": "Square",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Cadrado",
+         "es": "Cuadrado",
+         "xesto": {
+          "gl": "Sinala ou colle o que nomeas: cadrado.",
+          "es": "Señala o coge lo que nombras: cuadrado."
+         },
+         "lamina": "pal_square"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -44454,8 +44903,8 @@
          }
         },
         "apoio": {
-         "gl": "«Primeiro mollo, despois xabón», semana 28, con calma: só «Lemon», co seu xesto.",
-         "es": "«Primero mojo, después jabón», semana 28, con calma: solo «Lemon», con su gesto.",
+         "gl": "«Primeiro mollo, despois xabón», semana 28, con calma: só «Lemon», co seu xesto, xunto a «Circle», que xa coñece.",
+         "es": "«Primero mojo, después jabón», semana 28, con calma: solo «Lemon», con su gesto, junto a «Circle», que ya conoce.",
          "en": "Lemon",
          "pezas": [
           {
@@ -44467,6 +44916,16 @@
             "es": "Hacer rodar un limón imaginario entre las palmas"
            },
            "lamina": "pal_lemon"
+          },
+          {
+           "en": "Circle",
+           "gl": "Círculo",
+           "es": "Círculo",
+           "xesto": {
+            "gl": "Debuxar un círculo grande co dedo",
+            "es": "Dibujar un círculo grande con el dedo"
+           },
+           "lamina": "pal_circle"
           }
          ],
          "rutinas": {
@@ -46660,7 +47119,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Grass",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Herba",
+         "es": "Hierba",
+         "xesto": {
+          "gl": "Sinala ou colle o que nomeas: herba.",
+          "es": "Señala o coge lo que nombras: hierba."
+         },
+         "lamina": "pal_grass"
+        },
+        {
+         "tipo": "verb",
+         "en": "Wake",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Espertar",
+         "es": "Despertar",
+         "xesto": {
+          "gl": "Espreguizarse co bebé",
+          "es": "Desperezarse con el bebé"
+         },
+         "lamina": "pal_wake"
+        },
+        {
+         "tipo": "noun",
+         "en": "Spring",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Primavera",
+         "es": "Primavera",
+         "xesto": {
+          "gl": "Respirar fondo e sorrir co sol na cara",
+          "es": "Respirar hondo y sonreír con el sol en la cara"
+         },
+         "lamina": "pal_spring"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -47100,8 +47605,8 @@
          }
         },
         "apoio": {
-         "gl": "«A toalla mollada pesa», semana 32, con calma: só «Wing», co seu xesto.",
-         "es": "«La toalla mojada pesa», semana 32, con calma: solo «Wing», con su gesto.",
+         "gl": "«A toalla mollada pesa», semana 32, con calma: só «Wing», co seu xesto, xunto a «Grass», que xa coñece.",
+         "es": "«La toalla mojada pesa», semana 32, con calma: solo «Wing», con su gesto, junto a «Grass», que ya conoce.",
          "en": "Wing",
          "pezas": [
           {
@@ -47113,6 +47618,16 @@
             "es": "Abrir un brazo como un ala"
            },
            "lamina": "pal_wing"
+          },
+          {
+           "en": "Grass",
+           "gl": "Herba",
+           "es": "Hierba",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: herba.",
+            "es": "Señala o coge lo que nombras: hierba."
+           },
+           "lamina": "pal_grass"
           }
          ],
          "rutinas": {
@@ -49306,7 +49821,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Bubbles",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Burbullas",
+         "es": "Burbujas",
+         "xesto": {
+          "gl": "Sinala ou colle o que nomeas: burbullas.",
+          "es": "Señala o coge lo que nombras: burbujas."
+         },
+         "lamina": "pal_bubbles"
+        },
+        {
+         "tipo": "noun",
+         "en": "Skin",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pel",
+         "es": "Piel",
+         "xesto": {
+          "gl": "Acariñar a pel do brazo",
+          "es": "Acariciar la piel del brazo"
+         },
+         "lamina": "pal_skin"
+        },
+        {
+         "tipo": "noun",
+         "en": "By myself",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Eu só",
+         "es": "Yo solo",
+         "xesto": {
+          "gl": "Sinalarse no peito",
+          "es": "Señalarse el pecho"
+         },
+         "lamina": "pal_cur_by_myself"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -49746,8 +50307,8 @@
          }
         },
         "apoio": {
-         "gl": "«Pasos que corren, pasos que dormen», semana 36, con calma: só «Tooth», co seu xesto.",
-         "es": "«Pasos que corren, pasos que duermen», semana 36, con calma: solo «Tooth», con su gesto.",
+         "gl": "«Pasos que corren, pasos que dormen», semana 36, con calma: só «Tooth», co seu xesto, xunto a «Bubbles», que xa coñece.",
+         "es": "«Pasos que corren, pasos que duermen», semana 36, con calma: solo «Tooth», con su gesto, junto a «Bubbles», que ya conoce.",
          "en": "Tooth",
          "pezas": [
           {
@@ -49759,6 +50320,16 @@
             "es": "Señalar el primer diente"
            },
            "lamina": "pal_tooth"
+          },
+          {
+           "en": "Bubbles",
+           "gl": "Burbullas",
+           "es": "Burbujas",
+           "xesto": {
+            "gl": "Sinala ou colle o que nomeas: burbullas.",
+            "es": "Señala o coge lo que nombras: burbujas."
+           },
+           "lamina": "pal_bubbles"
           }
          ],
          "rutinas": {
@@ -54921,7 +55492,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Classroom",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Aula",
+         "es": "Aula",
+         "xesto": {
+          "gl": "Abrir os brazos dentro da aula",
+          "es": "Abrir los brazos dentro del aula"
+         },
+         "lamina": "pal_classroom"
+        },
+        {
+         "tipo": "noun",
+         "en": "Door",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Porta",
+         "es": "Puerta",
+         "xesto": {
+          "gl": "Abrir e pechar unha porta imaxinaria",
+          "es": "Abrir y cerrar una puerta imaginaria"
+         },
+         "lamina": "pal_door"
+        },
+        {
+         "tipo": "noun",
+         "en": "Chair",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Cadeira",
+         "es": "Silla",
+         "xesto": {
+          "gl": "Tocar a cadeira e sentar nela amodo",
+          "es": "Tocar la silla y sentarse en ella despacio"
+         },
+         "lamina": "pal_chair"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -55345,8 +55962,8 @@
          }
         },
         "apoio": {
-         "gl": "«Que torre aguanta?», semana 4, con calma: só «train», co seu xesto.",
-         "es": "«¿Qué torre aguanta?», semana 4, con calma: solo «train», con su gesto.",
+         "gl": "«Que torre aguanta?», semana 4, con calma: só «train», co seu xesto, xunto a «Classroom», que xa coñece.",
+         "es": "«¿Qué torre aguanta?», semana 4, con calma: solo «train», con su gesto, junto a «Classroom», que ya conoce.",
          "en": "train",
          "pezas": [
           {
@@ -55354,6 +55971,16 @@
            "gl": "tren",
            "es": "tren",
            "lamina": "pal_pal_train"
+          },
+          {
+           "en": "Classroom",
+           "gl": "Aula",
+           "es": "Aula",
+           "xesto": {
+            "gl": "Abrir os brazos dentro da aula",
+            "es": "Abrir los brazos dentro del aula"
+           },
+           "lamina": "pal_classroom"
           }
          ],
          "rutinas": {
@@ -57229,7 +57856,49 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "verb",
+         "en": "fall",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "caer",
+         "es": "caer",
+         "lamina": "pal_fall"
+        },
+        {
+         "tipo": "noun",
+         "en": "Elbow",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Cóbado",
+         "es": "Codo",
+         "xesto": {
+          "gl": "Tocar un cóbado coa man contraria",
+          "es": "Tocarse un codo con la mano contraria"
+         },
+         "lamina": "pal_elbow"
+        },
+        {
+         "tipo": "noun",
+         "en": "Shoulder",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Ombro",
+         "es": "Hombro",
+         "xesto": {
+          "gl": "Tocar os ombros",
+          "es": "Tocarse los hombros"
+         },
+         "lamina": "pal_shoulder"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -57661,8 +58330,8 @@
          }
         },
         "apoio": {
-         "gl": "«Vermello, azul, vermello…», semana 8, con calma: só «Smell», co seu xesto.",
-         "es": "«Rojo, azul, rojo…», semana 8, con calma: solo «Smell», con su gesto.",
+         "gl": "«Vermello, azul, vermello…», semana 8, con calma: só «Smell», co seu xesto, xunto a «fall», que xa coñece.",
+         "es": "«Rojo, azul, rojo…», semana 8, con calma: solo «Smell», con su gesto, junto a «fall», que ya conoce.",
          "en": "Smell",
          "pezas": [
           {
@@ -57674,6 +58343,12 @@
             "es": "Oler una flor imaginaria cerca de la nariz"
            },
            "lamina": "pal_smell"
+          },
+          {
+           "en": "fall",
+           "gl": "caer",
+           "es": "caer",
+           "lamina": "pal_fall"
           }
          ],
          "rutinas": {
@@ -59712,7 +60387,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Chestnut",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Castaña",
+         "es": "Castaña",
+         "xesto": {
+          "gl": "Facer unha castaña coas mans pechadas",
+          "es": "Hacer una castaña con las manos cerradas"
+         },
+         "lamina": "pal_pal_chestnut"
+        },
+        {
+         "tipo": "verb",
+         "en": "Crunch",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Renxer",
+         "es": "Crujir",
+         "xesto": {
+          "gl": "Pisar forte no sitio coma sobre follas secas",
+          "es": "Pisar fuerte en el sitio como sobre hojas secas"
+         },
+         "lamina": "pal_crunch"
+        },
+        {
+         "tipo": "verb",
+         "en": "Falling",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Caendo",
+         "es": "Cayendo",
+         "xesto": {
+          "gl": "Baixar amodo ata o chan coma unha folla que cae",
+          "es": "Bajar despacio hasta el suelo como una hoja que cae"
+         },
+         "lamina": "pal_falling"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -60152,8 +60873,8 @@
          }
         },
         "apoio": {
-         "gl": "«O tren baixa a costa», semana 12, con calma: só «Roll», co seu xesto.",
-         "es": "«El tren baja la cuesta», semana 12, con calma: solo «Roll», con su gesto.",
+         "gl": "«O tren baixa a costa», semana 12, con calma: só «Roll», co seu xesto, xunto a «Chestnut», que xa coñece.",
+         "es": "«El tren baja la cuesta», semana 12, con calma: solo «Roll», con su gesto, junto a «Chestnut», que ya conoce.",
          "en": "Roll",
          "pezas": [
           {
@@ -60165,6 +60886,16 @@
             "es": "Rodar por el suelo como una croqueta"
            },
            "lamina": "pal_roll"
+          },
+          {
+           "en": "Chestnut",
+           "gl": "Castaña",
+           "es": "Castaña",
+           "xesto": {
+            "gl": "Facer unha castaña coas mans pechadas",
+            "es": "Hacer una castaña con las manos cerradas"
+           },
+           "lamina": "pal_pal_chestnut"
           }
          ],
          "rutinas": {
@@ -62211,7 +62942,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Boots",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Botas",
+         "es": "Botas",
+         "xesto": {
+          "gl": "Meter os pés en botas imaxinarias e pisar forte",
+          "es": "Meter los pies en botas imaginarias y pisar fuerte"
+         },
+         "lamina": "pal_boots"
+        },
+        {
+         "tipo": "verb",
+         "en": "Stomp",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Patear",
+         "es": "Pisotear",
+         "xesto": {
+          "gl": "Pisar forte cos dous pés no sitio",
+          "es": "Pisar fuerte con los dos pies en el sitio"
+         },
+         "lamina": "pal_stomp"
+        },
+        {
+         "tipo": "noun",
+         "en": "Winter",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Inverno",
+         "es": "Invierno",
+         "xesto": {
+          "gl": "Abrazarse a un mesmo con frío",
+          "es": "Abrazarse a uno mismo con frío"
+         },
+         "lamina": "pal_winter"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -62651,8 +63428,8 @@
          }
         },
         "apoio": {
-         "gl": "«O teléfono de vasos», semana 16, con calma: só «Light», co seu xesto.",
-         "es": "«El teléfono de vasos», semana 16, con calma: solo «Light», con su gesto.",
+         "gl": "«O teléfono de vasos», semana 16, con calma: só «Light», co seu xesto, xunto a «Boots», que xa coñece.",
+         "es": "«El teléfono de vasos», semana 16, con calma: solo «Light», con su gesto, junto a «Boots», que ya conoce.",
          "en": "Light",
          "pezas": [
           {
@@ -62664,6 +63441,16 @@
             "es": "Abrir de golpe las manos como una luz que se enciende"
            },
            "lamina": "pal_light"
+          },
+          {
+           "en": "Boots",
+           "gl": "Botas",
+           "es": "Botas",
+           "xesto": {
+            "gl": "Meter os pés en botas imaxinarias e pisar forte",
+            "es": "Meter los pies en botas imaginarias y pisar fuerte"
+           },
+           "lamina": "pal_boots"
           }
          ],
          "rutinas": {
@@ -64845,7 +65632,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Rain",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Chuvia",
+         "es": "Lluvia",
+         "xesto": {
+          "gl": "Mover os dedos por riba da cabeza coma chuvia miúda",
+          "es": "Mover los dedos por encima de la cabeza como lluvia fina"
+         },
+         "lamina": "pal_rain"
+        },
+        {
+         "tipo": "noun",
+         "en": "Umbrella",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Paraugas",
+         "es": "Paraguas",
+         "xesto": {
+          "gl": "Suxeitar un paraugas imaxinario por riba da cabeza",
+          "es": "Sostener un paraguas imaginario por encima de la cabeza"
+         },
+         "lamina": "pal_pal_umbrella"
+        },
+        {
+         "tipo": "verb",
+         "en": "Dress",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Vestirse",
+         "es": "Vestirse",
+         "xesto": {
+          "gl": "Meter a cabeza por unha camiseta imaxinaria",
+          "es": "Meter la cabeza por una camiseta imaginaria"
+         },
+         "lamina": "pal_dress"
+        }
+       ],
        "novas": [
         {
          "tipo": "noun",
@@ -65243,8 +66076,8 @@
          }
         },
         "apoio": {
-         "gl": "«A sombra da torre», semana 20, con calma: só «cup», co seu xesto.",
-         "es": "«La sombra de la torre», semana 20, con calma: solo «cup», con su gesto.",
+         "gl": "«A sombra da torre», semana 20, con calma: só «cup», co seu xesto, xunto a «Rain», que xa coñece.",
+         "es": "«La sombra de la torre», semana 20, con calma: solo «cup», con su gesto, junto a «Rain», que ya conoce.",
          "en": "cup",
          "pezas": [
           {
@@ -65252,6 +66085,16 @@
            "gl": "cunca",
            "es": "taza",
            "lamina": "pal_cup"
+          },
+          {
+           "en": "Rain",
+           "gl": "Chuvia",
+           "es": "Lluvia",
+           "xesto": {
+            "gl": "Mover os dedos por riba da cabeza coma chuvia miúda",
+            "es": "Mover los dedos por encima de la cabeza como lluvia fina"
+           },
+           "lamina": "pal_rain"
           }
          ],
          "rutinas": {
@@ -72734,7 +73577,68 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Horse",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Cabalo",
+         "es": "Caballo",
+         "xesto": {
+          "gl": "Trotar no sitio suxeitando unhas rendas imaxinarias",
+          "es": "Trotar en el sitio sujetando unas riendas imaginarias"
+         },
+         "lamina": "pal_pal_horse"
+        },
+        {
+         "tipo": "noun",
+         "en": "Cow",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Vaca",
+         "es": "Vaca",
+         "xesto": {
+          "gl": "Facer cornos pequenos cos índices e camiñar amodo",
+          "es": "Hacer cuernos pequeños con los índices y caminar despacio"
+         },
+         "lamina": "pal_pal_cow"
+        },
+        {
+         "tipo": "noun",
+         "en": "Sheep",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Ovella",
+         "es": "Oveja",
+         "xesto": {
+          "gl": "Facer rizos no aire arredor da cabeza",
+          "es": "Hacer rizos en el aire alrededor de la cabeza"
+         },
+         "lamina": "pal_pal_sheep"
+        },
+        {
+         "tipo": "noun",
+         "en": "Rainbow",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Arco da vella",
+         "es": "Arcoíris",
+         "xesto": {
+          "gl": "Debuxar un arco grande no aire cos dous brazos",
+          "es": "Dibujar un arco grande en el aire con los dos brazos"
+         },
+         "lamina": "pal_rainbow"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -73166,8 +74070,8 @@
          }
         },
         "apoio": {
-         "gl": "«Verter amodo», semana 32, con calma: só «hungry», co seu xesto.",
-         "es": "«Verter despacio», semana 32, con calma: solo «hungry», con su gesto.",
+         "gl": "«Verter amodo», semana 32, con calma: só «hungry», co seu xesto, xunto a «Horse», que xa coñece.",
+         "es": "«Verter despacio», semana 32, con calma: solo «hungry», con su gesto, junto a «Horse», que ya conoce.",
          "en": "hungry",
          "pezas": [
           {
@@ -73175,6 +74079,16 @@
            "gl": "con fame",
            "es": "con hambre",
            "lamina": "pal_hungry"
+          },
+          {
+           "en": "Horse",
+           "gl": "Cabalo",
+           "es": "Caballo",
+           "xesto": {
+            "gl": "Trotar no sitio suxeitando unhas rendas imaxinarias",
+            "es": "Trotar en el sitio sujetando unas riendas imaginarias"
+           },
+           "lamina": "pal_pal_horse"
           }
          ],
          "rutinas": {
@@ -80975,7 +81889,49 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Bell",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Campá",
+         "es": "Campana",
+         "xesto": {
+          "gl": "Mover o puño dun lado a outro coma unha campá",
+          "es": "Mover el puño de un lado a otro como una campana"
+         },
+         "lamina": "pal_bell"
+        },
+        {
+         "tipo": "verb",
+         "en": "Listen",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Escoitar",
+         "es": "Escuchar",
+         "lamina": "pal_listen"
+        },
+        {
+         "tipo": "noun",
+         "en": "Rule",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Norma",
+         "es": "Norma",
+         "xesto": {
+          "gl": "Levantar un dedo coma unha norma",
+          "es": "Levantar un dedo como una norma"
+         },
+         "lamina": "pal_cur_rule"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -81415,8 +82371,8 @@
          }
         },
         "apoio": {
-         "gl": "«Que venda absorbe?», semana 4, con calma: só «Tall», co seu xesto.",
-         "es": "«¿Qué venda absorbe?», semana 4, con calma: solo «Tall», con su gesto.",
+         "gl": "«Que venda absorbe?», semana 4, con calma: só «Tall», co seu xesto, xunto a «Bell», que xa coñece.",
+         "es": "«¿Qué venda absorbe?», semana 4, con calma: solo «Tall», con su gesto, junto a «Bell», que ya conoce.",
          "en": "Tall",
          "pezas": [
           {
@@ -81428,6 +82384,16 @@
             "es": "Estirarse todo lo posible con los brazos arriba"
            },
            "lamina": "pal_tall"
+          },
+          {
+           "en": "Bell",
+           "gl": "Campá",
+           "es": "Campana",
+           "xesto": {
+            "gl": "Mover o puño dun lado a outro coma unha campá",
+            "es": "Mover el puño de un lado a otro como una campana"
+           },
+           "lamina": "pal_bell"
           }
          ],
          "rutinas": {
@@ -83343,7 +84309,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "verb",
+         "en": "Climb",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Rubir",
+         "es": "Trepar",
+         "xesto": {
+          "gl": "Mover brazos e pernas coma se rubísemos a unha árbore",
+          "es": "Mover brazos y piernas como si trepáramos a un árbol"
+         },
+         "lamina": "pal_climb"
+        },
+        {
+         "tipo": "noun",
+         "en": "Quickly",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Axiña",
+         "es": "Rápidamente",
+         "xesto": {
+          "gl": "Mover as mans moi rápido",
+          "es": "Mover las manos muy rápido"
+         },
+         "lamina": "pal_cur_quickly"
+        },
+        {
+         "tipo": "verb",
+         "en": "Lift",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Erguer",
+         "es": "Alzar",
+         "xesto": {
+          "gl": "Erguer o bebé por riba da cabeza",
+          "es": "Alzar al bebé por encima de la cabeza"
+         },
+         "lamina": "pal_lift"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -83775,8 +84787,8 @@
          }
         },
         "apoio": {
-         "gl": "«Escoitar o corazón», semana 8, con calma: só «Hide», co seu xesto.",
-         "es": "«Escuchar el corazón», semana 8, con calma: solo «Hide», con su gesto.",
+         "gl": "«Escoitar o corazón», semana 8, con calma: só «Hide», co seu xesto, xunto a «Climb», que xa coñece.",
+         "es": "«Escuchar el corazón», semana 8, con calma: solo «Hide», con su gesto, junto a «Climb», que ya conoce.",
          "en": "Hide",
          "pezas": [
           {
@@ -83788,6 +84800,16 @@
             "es": "Esconder algo imaginario detrás de la espalda"
            },
            "lamina": "pal_hide"
+          },
+          {
+           "en": "Climb",
+           "gl": "Rubir",
+           "es": "Trepar",
+           "xesto": {
+            "gl": "Mover brazos e pernas coma se rubísemos a unha árbore",
+            "es": "Mover brazos y piernas como si trepáramos a un árbol"
+           },
+           "lamina": "pal_climb"
           }
          ],
          "rutinas": {
@@ -85826,7 +86848,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Mountain",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Montaña",
+         "es": "Montaña",
+         "xesto": {
+          "gl": "Debuxar unha montaña grande no aire cos brazos",
+          "es": "Dibujar una montaña grande en el aire con los brazos"
+         },
+         "lamina": "pal_mountain"
+        },
+        {
+         "tipo": "noun",
+         "en": "Village",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Aldea",
+         "es": "Aldea",
+         "xesto": {
+          "gl": "Tellados coas mans",
+          "es": "Tejados con las manos"
+         },
+         "lamina": "pal_cur_village"
+        },
+        {
+         "tipo": "noun",
+         "en": "Field",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Campo",
+         "es": "Campo",
+         "xesto": {
+          "gl": "Abrir os brazos ao largo",
+          "es": "Abrir los brazos a lo ancho"
+         },
+         "lamina": "pal_cur_field"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -86258,8 +87326,8 @@
          }
         },
         "apoio": {
-         "gl": "«Dúas patas, catro patas», semana 12, con calma: só «Strong», co seu xesto.",
-         "es": "«Dos patas, cuatro patas», semana 12, con calma: solo «Strong», con su gesto.",
+         "gl": "«Dúas patas, catro patas», semana 12, con calma: só «Strong», co seu xesto, xunto a «Mountain», que xa coñece.",
+         "es": "«Dos patas, cuatro patas», semana 12, con calma: solo «Strong», con su gesto, junto a «Mountain», que ya conoce.",
          "en": "Strong",
          "pezas": [
           {
@@ -86271,6 +87339,16 @@
             "es": "Doblar los brazos mostrando fuerza"
            },
            "lamina": "pal_cur_strong"
+          },
+          {
+           "en": "Mountain",
+           "gl": "Montaña",
+           "es": "Montaña",
+           "xesto": {
+            "gl": "Debuxar unha montaña grande no aire cos brazos",
+            "es": "Dibujar una montaña grande en el aire con los brazos"
+           },
+           "lamina": "pal_mountain"
           }
          ],
          "rutinas": {
@@ -88360,7 +89438,68 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Drum",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Tambor",
+         "es": "Tambor",
+         "xesto": {
+          "gl": "Tocar un tambor imaxinario nas pernas",
+          "es": "Tocar un tambor imaginario en las piernas"
+         },
+         "lamina": "pal_drum"
+        },
+        {
+         "tipo": "noun",
+         "en": "Night",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Noite",
+         "es": "Noche",
+         "xesto": {
+          "gl": "Pechar as mans diante dos ollos coma cortinas",
+          "es": "Cerrar las manos delante de los ojos como cortinas"
+         },
+         "lamina": "pal_night"
+        },
+        {
+         "tipo": "noun",
+         "en": "Sun",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Sol",
+         "es": "Sol",
+         "xesto": {
+          "gl": "Abrir os dedos das mans coma raios de sol",
+          "es": "Abrir los dedos de las manos como rayos de sol"
+         },
+         "lamina": "pal_sun"
+        },
+        {
+         "tipo": "verb",
+         "en": "Freeze",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Conxelarse",
+         "es": "Congelarse",
+         "xesto": {
+          "gl": "Parar en seco e quedar inmóbiles coma estatuas",
+          "es": "Parar en seco y quedarse inmóviles como estatuas"
+         },
+         "lamina": "pal_freeze"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -88792,8 +89931,8 @@
          }
         },
         "apoio": {
-         "gl": "«Coa lupa, máis grande», semana 16, con calma: só «Gloves», co seu xesto.",
-         "es": "«Con la lupa, más grande», semana 16, con calma: solo «Gloves», con su gesto.",
+         "gl": "«Coa lupa, máis grande», semana 16, con calma: só «Gloves», co seu xesto, xunto a «Drum», que xa coñece.",
+         "es": "«Con la lupa, más grande», semana 16, con calma: solo «Gloves», con su gesto, junto a «Drum», que ya conoce.",
          "en": "Gloves",
          "pezas": [
           {
@@ -88801,6 +89940,16 @@
            "gl": "Luvas",
            "es": "Guantes",
            "lamina": "pal_gloves"
+          },
+          {
+           "en": "Drum",
+           "gl": "Tambor",
+           "es": "Tambor",
+           "xesto": {
+            "gl": "Tocar un tambor imaxinario nas pernas",
+            "es": "Tocar un tambor imaginario en las piernas"
+           },
+           "lamina": "pal_drum"
           }
          ],
          "rutinas": {
@@ -91001,7 +92150,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Cloud",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Nube",
+         "es": "Nube",
+         "xesto": {
+          "gl": "Facer unha nube grande e mol cos brazos",
+          "es": "Hacer una nube grande y blandita con los brazos"
+         },
+         "lamina": "pal_cloud"
+        },
+        {
+         "tipo": "verb",
+         "en": "Shake",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Axitar",
+         "es": "Agitar",
+         "xesto": {
+          "gl": "Axitar todo o corpo coma unha maraca",
+          "es": "Agitar todo el cuerpo como una maraca"
+         },
+         "lamina": "pal_shake"
+        },
+        {
+         "tipo": "noun",
+         "en": "Map",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Mapa",
+         "es": "Mapa",
+         "xesto": {
+          "gl": "Abrir un mapa imaxinario",
+          "es": "Abrir un mapa imaginario"
+         },
+         "lamina": "pal_map"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -91441,8 +92636,8 @@
          }
         },
         "apoio": {
-         "gl": "«A padiola», semana 20, con calma: só «Cloudy», co seu xesto.",
-         "es": "«La camilla», semana 20, con calma: solo «Cloudy», con su gesto.",
+         "gl": "«A padiola», semana 20, con calma: só «Cloudy», co seu xesto, xunto a «Cloud», que xa coñece.",
+         "es": "«La camilla», semana 20, con calma: solo «Cloudy», con su gesto, junto a «Cloud», que ya conoce.",
          "en": "Cloudy",
          "pezas": [
           {
@@ -91454,6 +92649,16 @@
             "es": "Tapar el sol con una mano y poner cara seria"
            },
            "lamina": "pal_cloudy"
+          },
+          {
+           "en": "Cloud",
+           "gl": "Nube",
+           "es": "Nube",
+           "xesto": {
+            "gl": "Facer unha nube grande e mol cos brazos",
+            "es": "Hacer una nube grande y blandita con los brazos"
+           },
+           "lamina": "pal_cloud"
           }
          ],
          "rutinas": {
@@ -93701,7 +94906,68 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Theatre",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Teatro",
+         "es": "Teatro",
+         "xesto": {
+          "gl": "Abrir o pano",
+          "es": "Abrir el telón"
+         },
+         "lamina": "pal_cur_theatre"
+        },
+        {
+         "tipo": "noun",
+         "en": "Actor",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Actor",
+         "es": "Actor",
+         "xesto": {
+          "gl": "Facer unha reverencia",
+          "es": "Hacer una reverencia"
+         },
+         "lamina": "pal_cur_actor"
+        },
+        {
+         "tipo": "noun",
+         "en": "Actress",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Actriz",
+         "es": "Actriz",
+         "xesto": {
+          "gl": "Facer unha reverencia",
+          "es": "Hacer una reverencia"
+         },
+         "lamina": "pal_cur_actress"
+        },
+        {
+         "tipo": "noun",
+         "en": "Clown",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Pallaso",
+         "es": "Payaso",
+         "xesto": {
+          "gl": "Nariz de pallaso",
+          "es": "Nariz de payaso"
+         },
+         "lamina": "pal_cur_clown"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -94133,8 +95399,8 @@
          }
         },
         "apoio": {
-         "gl": "«Facemos lama», semana 24, con calma: só «Dark», co seu xesto.",
-         "es": "«Hacemos barro», semana 24, con calma: solo «Dark», con su gesto.",
+         "gl": "«Facemos lama», semana 24, con calma: só «Dark», co seu xesto, xunto a «Theatre», que xa coñece.",
+         "es": "«Hacemos barro», semana 24, con calma: solo «Dark», con su gesto, junto a «Theatre», que ya conoce.",
          "en": "Dark",
          "pezas": [
           {
@@ -94146,6 +95412,16 @@
             "es": "Taparse los ojos con las manos"
            },
            "lamina": "pal_dark"
+          },
+          {
+           "en": "Theatre",
+           "gl": "Teatro",
+           "es": "Teatro",
+           "xesto": {
+            "gl": "Abrir o pano",
+            "es": "Abrir el telón"
+           },
+           "lamina": "pal_cur_theatre"
           }
          ],
          "rutinas": {
@@ -96330,7 +97606,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "verb",
+         "en": "Fly",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Voar",
+         "es": "Volar",
+         "xesto": {
+          "gl": "Voar pola aula cos brazos abertos, amodo",
+          "es": "Volar por el aula con los brazos abiertos, despacio"
+         },
+         "lamina": "pal_fly_action"
+        },
+        {
+         "tipo": "noun",
+         "en": "Sugar",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Azucre",
+         "es": "Azúcar",
+         "xesto": {
+          "gl": "Botar azucre cunha culler",
+          "es": "Echar azúcar con una cuchara"
+         },
+         "lamina": "pal_cur_sugar"
+        },
+        {
+         "tipo": "adjective",
+         "en": "Delicious",
+         "que": {
+          "gl": "Adxectivo: como é",
+          "es": "Adjetivo: cómo es"
+         },
+         "gl": "Delicioso, deliciosa",
+         "es": "Delicioso, deliciosa",
+         "xesto": {
+          "gl": "Bicar as puntas dos dedos con cara de gusto",
+          "es": "Besarse las puntas de los dedos con cara de gusto"
+         },
+         "lamina": "pal_delicious"
+        }
+       ],
        "novas": [
         {
          "tipo": "adjective",
@@ -96724,8 +98046,8 @@
          }
         },
         "apoio": {
-         "gl": "«O muíño de vento», semana 28, con calma: só «windy», co seu xesto.",
-         "es": "«El molinillo de viento», semana 28, con calma: solo «windy», con su gesto.",
+         "gl": "«O muíño de vento», semana 28, con calma: só «windy», co seu xesto, xunto a «Fly», que xa coñece.",
+         "es": "«El molinillo de viento», semana 28, con calma: solo «windy», con su gesto, junto a «Fly», que ya conoce.",
          "en": "windy",
          "pezas": [
           {
@@ -96733,6 +98055,16 @@
            "gl": "con vento",
            "es": "con viento",
            "lamina": "pal_windy"
+          },
+          {
+           "en": "Fly",
+           "gl": "Voar",
+           "es": "Volar",
+           "xesto": {
+            "gl": "Voar pola aula cos brazos abertos, amodo",
+            "es": "Volar por el aula con los brazos abiertos, despacio"
+           },
+           "lamina": "pal_fly_action"
           }
          ],
          "rutinas": {
@@ -105922,19 +107254,19 @@
          "lamina": "pal_pal_paint"
         },
         {
-         "tipo": "noun",
-         "en": "Idea",
+         "tipo": "verb",
+         "en": "Choose together",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Idea",
-         "es": "Idea",
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
          "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
          },
-         "lamina": "pal_idea"
+         "lamina": "pal_xesto_choose_together"
         }
        ],
        "repasa": [],
@@ -106012,8 +107344,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras novas, «Meeting», «paint», «Idea», e dias co seu xesto.",
-          "es": "Escucha tú las palabras nuevas, «Meeting», «paint», «Idea», y dilas con su gesto."
+          "gl": "Escoita ti as palabras novas, «Meeting», «paint», «Choose together», e dias co seu xesto.",
+          "es": "Escucha tú las palabras nuevas, «Meeting», «paint», «Choose together», y dilas con su gesto."
          }
         },
         {
@@ -106061,15 +107393,15 @@
           "es": "Viernes"
          },
          "texto": {
-          "gl": "Lede o conto da semana, «Sabela e a gran votación»: nel saen «Meeting», «paint», «Idea».",
-          "es": "Leed el cuento de la semana, «Sabela y la gran votación»: en él salen «Meeting», «paint», «Idea»."
+          "gl": "Lede o conto da semana, «Sabela e a gran votación»: nel saen «Meeting», «paint», «Choose together».",
+          "es": "Leed el cuento de la semana, «Sabela y la gran votación»: en él salen «Meeting», «paint», «Choose together»."
          }
         }
        ],
        "capas": {
         "nucleo": {
-         "gl": "Semana 1 · «Cores que nacen»: practica o núcleo (Meeting, paint, Idea) coa frase «In autumn we mix warm colours.».",
-         "es": "Semana 1 · «Colores que nacen»: practica el núcleo (Meeting, paint, Idea) con la frase «In autumn we mix warm colours.».",
+         "gl": "Semana 1 · «Cores que nacen»: practica o núcleo (Meeting, paint, Choose together) coa frase «In autumn we mix warm colours.».",
+         "es": "Semana 1 · «Colores que nacen»: practica el núcleo (Meeting, paint, Choose together) con la frase «In autumn we mix warm colours.».",
          "en": "In autumn we mix warm colours.",
          "pezas": [
           {
@@ -106089,14 +107421,14 @@
            "lamina": "pal_pal_paint"
           },
           {
-           "en": "Idea",
-           "gl": "Idea",
-           "es": "Idea",
+           "en": "Choose together",
+           "gl": "Escoller xuntos",
+           "es": "Elegir juntos",
            "xesto": {
-            "gl": "Tocar a cabeza e abrir a man",
-            "es": "Tocar la cabeza y abrir la mano"
+            "gl": "Levantar as mans todos",
+            "es": "Levantar las manos todos"
            },
-           "lamina": "pal_idea"
+           "lamina": "pal_xesto_choose_together"
           }
          ],
          "rutinas": {
@@ -106157,20 +107489,10 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 1, para quen xa as di: engade «Choose together», «Together we are stronger» e «We solved it together!», do mesmo experimento, e proba a frase do paso seguinte, «Mix red and yellow paint now!».",
-         "es": "«Colores que nacen», semana 1, para quien ya las dice: añade «Choose together», «Together we are stronger» y «We solved it together!», del mismo experimento, y prueba la frase del paso siguiente, «Mix red and yellow paint now!».",
+         "gl": "«Cores que nacen», semana 1, para quen xa as di: engade «Together we are stronger», «We solved it together!» e «Idea», deste mes, e proba a frase do paso seguinte, «Mix red and yellow paint now!».",
+         "es": "«Colores que nacen», semana 1, para quien ya las dice: añade «Together we are stronger», «We solved it together!» y «Idea», de este mes, y prueba la frase del paso siguiente, «Mix red and yellow paint now!».",
          "en": "Mix red and yellow paint now!",
          "pezas": [
-          {
-           "en": "Choose together",
-           "gl": "Escoller xuntos",
-           "es": "Elegir juntos",
-           "xesto": {
-            "gl": "Levantar as mans todos",
-            "es": "Levantar las manos todos"
-           },
-           "lamina": "pal_xesto_choose_together"
-          },
           {
            "en": "Together we are stronger",
            "gl": "Xuntos somos máis fortes",
@@ -106190,58 +107512,68 @@
             "es": "Chocar las manos"
            },
            "lamina": "pal_xesto_we_solved_it_together"
+          },
+          {
+           "en": "Idea",
+           "gl": "Idea",
+           "es": "Idea",
+           "xesto": {
+            "gl": "Tocar a cabeza e abrir a man",
+            "es": "Tocar la cabeza y abrir la mano"
+           },
+           "lamina": "pal_idea"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 1 · «Cores que nacen» · máis): \"Choose together\", mentres botas a auga.",
-           "es": "En el baño (sem. 1 · «Colores que nacen» · más): \"Choose together\", mientras echas el agua.",
-           "en": "Choose together",
+           "gl": "No baño (sem. 1 · «Cores que nacen» · máis): \"Together we are stronger\", mentres botas a auga.",
+           "es": "En el baño (sem. 1 · «Colores que nacen» · más): \"Together we are stronger\", mientras echas el agua.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Sentar en círculo",
             "es": "Sentarse en círculo"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 1 · «Cores que nacen» · máis): \"Choose together\", ao sentar á mesa.",
-           "es": "En la comida (sem. 1 · «Colores que nacen» · más): \"Choose together\", al sentar a la mesa.",
-           "en": "Choose together",
+           "gl": "Na comida (sem. 1 · «Cores que nacen» · máis): \"Together we are stronger\", ao sentar á mesa.",
+           "es": "En la comida (sem. 1 · «Colores que nacen» · más): \"Together we are stronger\", al sentar a la mesa.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Sentar en círculo",
             "es": "Sentarse en círculo"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 1 · «Cores que nacen» · máis): \"Choose together\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 1 · «Colores que nacen» · más): \"Choose together\", mirando por la ventana en la silla.",
-           "en": "Choose together",
+           "gl": "No coche (sem. 1 · «Cores que nacen» · máis): \"Together we are stronger\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 1 · «Colores que nacen» · más): \"Together we are stronger\", mirando por la ventana en la silla.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Sentar en círculo",
             "es": "Sentarse en círculo"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 1 · «Cores que nacen» · máis): \"Choose together\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 1 · «Colores que nacen» · más): \"Choose together\", mientras ponemos la ropa.",
-           "en": "Choose together",
+           "gl": "Ao vestirse (sem. 1 · «Cores que nacen» · máis): \"Together we are stronger\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 1 · «Colores que nacen» · más): \"Together we are stronger\", mientras ponemos la ropa.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Sentar en círculo",
             "es": "Sentarse en círculo"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 1 · «Cores que nacen» · máis): \"Choose together\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 1 · «Colores que nacen» · más): \"Choose together\", con voz suave antes del cuento.",
-           "en": "Choose together",
+           "gl": "Antes de durmir (sem. 1 · «Cores que nacen» · máis): \"Together we are stronger\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 1 · «Colores que nacen» · más): \"Together we are stronger\", con voz suave antes del cuento.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Sentar en círculo",
             "es": "Sentarse en círculo"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 1 · «Cores que nacen» · máis): \"Choose together\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 1 · «Colores que nacen» · más): \"Choose together\", al aire libre con su gesto.",
-           "en": "Choose together",
+           "gl": "No parque (sem. 1 · «Cores que nacen» · máis): \"Together we are stronger\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 1 · «Colores que nacen» · más): \"Together we are stronger\", al aire libre con su gesto.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Sentar en círculo",
             "es": "Sentarse en círculo"
@@ -106394,19 +107726,19 @@
          "lamina": "pal_pal_paint"
         },
         {
-         "tipo": "noun",
-         "en": "Idea",
+         "tipo": "verb",
+         "en": "Choose together",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Idea",
-         "es": "Idea",
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
          "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
          },
-         "lamina": "pal_idea"
+         "lamina": "pal_xesto_choose_together"
         }
        ],
        "novas": [
@@ -106680,8 +108012,8 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 2, para quen xa as di: engade «Together we are stronger», «Choose together» e «We solved it together!», do mesmo experimento, e proba a frase do paso seguinte, «Look at orange and green paint.».",
-         "es": "«Colores que nacen», semana 2, para quien ya las dice: añade «Together we are stronger», «Choose together» y «We solved it together!», del mismo experimento, y prueba la frase del paso siguiente, «Look at orange and green paint.».",
+         "gl": "«Cores que nacen», semana 2, para quen xa as di: engade «Together we are stronger», «We solved it together!» e «Leader», deste mes, e proba a frase do paso seguinte, «Look at orange and green paint.».",
+         "es": "«Colores que nacen», semana 2, para quien ya las dice: añade «Together we are stronger», «We solved it together!» y «Leader», de este mes, y prueba la frase del paso siguiente, «Look at orange and green paint.».",
          "en": "Look at orange and green paint.",
          "pezas": [
           {
@@ -106695,16 +108027,6 @@
            "lamina": "pal_xesto_together_we_are_stronger"
           },
           {
-           "en": "Choose together",
-           "gl": "Escoller xuntos",
-           "es": "Elegir juntos",
-           "xesto": {
-            "gl": "Levantar as mans todos",
-            "es": "Levantar las manos todos"
-           },
-           "lamina": "pal_xesto_choose_together"
-          },
-          {
            "en": "We solved it together!",
            "gl": "Resolvémolo xuntos!",
            "es": "¡Lo resolvimos juntos!",
@@ -106713,6 +108035,16 @@
             "es": "Chocar las manos"
            },
            "lamina": "pal_xesto_we_solved_it_together"
+          },
+          {
+           "en": "Leader",
+           "gl": "Líder",
+           "es": "Líder",
+           "xesto": {
+            "gl": "Poñerse diante e sinalar o camiño",
+            "es": "Ponerse delante y señalar el camino"
+           },
+           "lamina": "pal_leader"
           }
          ],
          "rutinas": {
@@ -106917,19 +108249,19 @@
          "lamina": "pal_pal_paint"
         },
         {
-         "tipo": "noun",
-         "en": "Idea",
+         "tipo": "verb",
+         "en": "Choose together",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Idea",
-         "es": "Idea",
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
          "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
          },
-         "lamina": "pal_idea"
+         "lamina": "pal_xesto_choose_together"
         },
         {
          "tipo": "noun",
@@ -106945,6 +108277,21 @@
           "es": "Entregar una postal"
          },
          "lamina": "pal_card"
+        },
+        {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
         },
         {
          "tipo": "adjective",
@@ -107233,8 +108580,8 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 3, para quen xa as di: engade «We solved it together!», «Choose together» e «Together we are stronger», do mesmo experimento, e proba a frase do paso seguinte, «Today we paint a rainbow together.».",
-         "es": "«Colores que nacen», semana 3, para quien ya las dice: añade «We solved it together!», «Choose together» y «Together we are stronger», del mismo experimento, y prueba la frase del paso siguiente, «Today we paint a rainbow together.».",
+         "gl": "«Cores que nacen», semana 3, para quen xa as di: engade «We solved it together!», «Together we are stronger» e «Answer», deste mes, e proba a frase do paso seguinte, «Today we paint a rainbow together.».",
+         "es": "«Colores que nacen», semana 3, para quien ya las dice: añade «We solved it together!», «Together we are stronger» y «Answer», de este mes, y prueba la frase del paso siguiente, «Today we paint a rainbow together.».",
          "en": "Today we paint a rainbow together.",
          "pezas": [
           {
@@ -107248,16 +108595,6 @@
            "lamina": "pal_xesto_we_solved_it_together"
           },
           {
-           "en": "Choose together",
-           "gl": "Escoller xuntos",
-           "es": "Elegir juntos",
-           "xesto": {
-            "gl": "Levantar as mans todos",
-            "es": "Levantar las manos todos"
-           },
-           "lamina": "pal_xesto_choose_together"
-          },
-          {
            "en": "Together we are stronger",
            "gl": "Xuntos somos máis fortes",
            "es": "Juntos somos más fuertes",
@@ -107266,6 +108603,16 @@
             "es": "Juntar las manos y levantarlas"
            },
            "lamina": "pal_xesto_together_we_are_stronger"
+          },
+          {
+           "en": "Answer",
+           "gl": "Resposta",
+           "es": "Respuesta",
+           "xesto": {
+            "gl": "Levantar a man e responder",
+            "es": "Levantar la mano y responder"
+           },
+           "lamina": "pal_cur_answer"
           }
          ],
          "rutinas": {
@@ -107442,7 +108789,49 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Meeting",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Reunión",
+         "es": "Reunión",
+         "xesto": {
+          "gl": "Sentar en círculo",
+          "es": "Sentarse en círculo"
+         },
+         "lamina": "pal_cur_meeting"
+        },
+        {
+         "tipo": "verb",
+         "en": "paint",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "pintura",
+         "es": "pintura",
+         "lamina": "pal_pal_paint"
+        },
+        {
+         "tipo": "verb",
+         "en": "Choose together",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
+         "xesto": {
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
+         },
+         "lamina": "pal_xesto_choose_together"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -107459,6 +108848,21 @@
           "es": "Entregar una postal"
          },
          "lamina": "pal_card"
+        },
+        {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
         },
         {
          "tipo": "adjective",
@@ -107595,8 +108999,8 @@
           "es": "Lunes"
          },
          "texto": {
-          "gl": "Escoita ti as palabras que volven, «Card», «Green», «Problem», «Try», e dias co seu xesto.",
-          "es": "Escucha tú las palabras que vuelven, «Card», «Green», «Problem», «Try», y dilas con su gesto."
+          "gl": "Escoita ti as palabras que volven, «Card», «Idea», «Green», «Problem», e dias co seu xesto.",
+          "es": "Escucha tú las palabras que vuelven, «Card», «Idea», «Green», «Problem», y dilas con su gesto."
          }
         },
         {
@@ -107664,6 +109068,16 @@
             "es": "Entregar una postal"
            },
            "lamina": "pal_card"
+          },
+          {
+           "en": "Idea",
+           "gl": "Idea",
+           "es": "Idea",
+           "xesto": {
+            "gl": "Tocar a cabeza e abrir a man",
+            "es": "Tocar la cabeza y abrir la mano"
+           },
+           "lamina": "pal_idea"
           },
           {
            "en": "Green",
@@ -107764,20 +109178,10 @@
          }
         },
         "mais": {
-         "gl": "«Cores que nacen», semana 4, para quen xa as di: engade «Choose together», «Together we are stronger» e «We solved it together!», do mesmo experimento, e proba a frase do mes enteira, sen axuda, «Today we paint a rainbow together.».",
-         "es": "«Colores que nacen», semana 4, para quien ya las dice: añade «Choose together», «Together we are stronger» y «We solved it together!», del mismo experimento, y prueba la frase del mes entera, sin ayuda, «Today we paint a rainbow together.».",
+         "gl": "«Cores que nacen», semana 4, para quen xa as di: engade «Together we are stronger», «We solved it together!» e «Deal», deste mes, e proba a frase do mes enteira, sen axuda, «Today we paint a rainbow together.».",
+         "es": "«Colores que nacen», semana 4, para quien ya las dice: añade «Together we are stronger», «We solved it together!» y «Deal», de este mes, y prueba la frase del mes entera, sin ayuda, «Today we paint a rainbow together.».",
          "en": "Today we paint a rainbow together.",
          "pezas": [
-          {
-           "en": "Choose together",
-           "gl": "Escoller xuntos",
-           "es": "Elegir juntos",
-           "xesto": {
-            "gl": "Levantar as mans todos",
-            "es": "Levantar las manos todos"
-           },
-           "lamina": "pal_xesto_choose_together"
-          },
           {
            "en": "Together we are stronger",
            "gl": "Xuntos somos máis fortes",
@@ -107797,58 +109201,68 @@
             "es": "Chocar las manos"
            },
            "lamina": "pal_xesto_we_solved_it_together"
+          },
+          {
+           "en": "Deal",
+           "gl": "Trato",
+           "es": "Trato",
+           "xesto": {
+            "gl": "Darse a man",
+            "es": "Darse la mano"
+           },
+           "lamina": "pal_deal_handshake"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 4 · «Cores que nacen» · máis): \"Choose together\", mentres botas a auga.",
-           "es": "En el baño (sem. 4 · «Colores que nacen» · más): \"Choose together\", mientras echas el agua.",
-           "en": "Choose together",
+           "gl": "No baño (sem. 4 · «Cores que nacen» · máis): \"Together we are stronger\", mentres botas a auga.",
+           "es": "En el baño (sem. 4 · «Colores que nacen» · más): \"Together we are stronger\", mientras echas el agua.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Entregar unha postal",
             "es": "Entregar una postal"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 4 · «Cores que nacen» · máis): \"Choose together\", ao sentar á mesa.",
-           "es": "En la comida (sem. 4 · «Colores que nacen» · más): \"Choose together\", al sentar a la mesa.",
-           "en": "Choose together",
+           "gl": "Na comida (sem. 4 · «Cores que nacen» · máis): \"Together we are stronger\", ao sentar á mesa.",
+           "es": "En la comida (sem. 4 · «Colores que nacen» · más): \"Together we are stronger\", al sentar a la mesa.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Entregar unha postal",
             "es": "Entregar una postal"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 4 · «Cores que nacen» · máis): \"Choose together\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 4 · «Colores que nacen» · más): \"Choose together\", mirando por la ventana en la silla.",
-           "en": "Choose together",
+           "gl": "No coche (sem. 4 · «Cores que nacen» · máis): \"Together we are stronger\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 4 · «Colores que nacen» · más): \"Together we are stronger\", mirando por la ventana en la silla.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Entregar unha postal",
             "es": "Entregar una postal"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 4 · «Cores que nacen» · máis): \"Choose together\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 4 · «Colores que nacen» · más): \"Choose together\", mientras ponemos la ropa.",
-           "en": "Choose together",
+           "gl": "Ao vestirse (sem. 4 · «Cores que nacen» · máis): \"Together we are stronger\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 4 · «Colores que nacen» · más): \"Together we are stronger\", mientras ponemos la ropa.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Entregar unha postal",
             "es": "Entregar una postal"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 4 · «Cores que nacen» · máis): \"Choose together\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 4 · «Colores que nacen» · más): \"Choose together\", con voz suave antes del cuento.",
-           "en": "Choose together",
+           "gl": "Antes de durmir (sem. 4 · «Cores que nacen» · máis): \"Together we are stronger\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 4 · «Colores que nacen» · más): \"Together we are stronger\", con voz suave antes del cuento.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Entregar unha postal",
             "es": "Entregar una postal"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 4 · «Cores que nacen» · máis): \"Choose together\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 4 · «Colores que nacen» · más): \"Choose together\", al aire libre con su gesto.",
-           "en": "Choose together",
+           "gl": "No parque (sem. 4 · «Cores que nacen» · máis): \"Together we are stronger\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 4 · «Colores que nacen» · más): \"Together we are stronger\", al aire libre con su gesto.",
+           "en": "Together we are stronger",
            "xesto": {
             "gl": "Entregar unha postal",
             "es": "Entregar una postal"
@@ -107857,8 +109271,8 @@
          }
         },
         "apoio": {
-         "gl": "«Cores que nacen», semana 4, con calma: só «Card», co seu xesto.",
-         "es": "«Colores que nacen», semana 4, con calma: solo «Card», con su gesto.",
+         "gl": "«Cores que nacen», semana 4, con calma: só «Card», co seu xesto, xunto a «Meeting», que xa coñece.",
+         "es": "«Colores que nacen», semana 4, con calma: solo «Card», con su gesto, junto a «Meeting», que ya conoce.",
          "en": "Card",
          "pezas": [
           {
@@ -107870,6 +109284,16 @@
             "es": "Entregar una postal"
            },
            "lamina": "pal_card"
+          },
+          {
+           "en": "Meeting",
+           "gl": "Reunión",
+           "es": "Reunión",
+           "xesto": {
+            "gl": "Sentar en círculo",
+            "es": "Sentarse en círculo"
+           },
+           "lamina": "pal_cur_meeting"
           }
          ],
          "rutinas": {
@@ -108064,19 +109488,19 @@
          "lamina": "pal_pal_paint"
         },
         {
-         "tipo": "noun",
-         "en": "Idea",
+         "tipo": "verb",
+         "en": "Choose together",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Idea",
-         "es": "Idea",
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
          "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
          },
-         "lamina": "pal_idea"
+         "lamina": "pal_xesto_choose_together"
         },
         {
          "tipo": "noun",
@@ -108619,6 +110043,21 @@
           "es": "Entregar una postal"
          },
          "lamina": "pal_card"
+        },
+        {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
         },
         {
          "tipo": "adjective",
@@ -109806,7 +111245,53 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "verb",
+         "en": "Count",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Contar",
+         "es": "Contar",
+         "xesto": {
+          "gl": "Contar cos dedos ata cinco",
+          "es": "Contar con los dedos hasta cinco"
+         },
+         "lamina": "pal_count"
+        },
+        {
+         "tipo": "verb",
+         "en": "See",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Ver",
+         "es": "Ver",
+         "xesto": {
+          "gl": "Facer prismáticos coas mans e mirar lonxe",
+          "es": "Hacer prismáticos con las manos y mirar a lo lejos"
+         },
+         "lamina": "pal_see"
+        },
+        {
+         "tipo": "verb",
+         "en": "Hear",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Oír",
+         "es": "Oír",
+         "xesto": {
+          "gl": "Man na orella",
+          "es": "Mano en la oreja"
+         },
+         "lamina": "pal_hear"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -110263,8 +111748,8 @@
          }
         },
         "apoio": {
-         "gl": "«O mundo de cores», semana 8, con calma: só «Brown», co seu xesto.",
-         "es": "«El mundo de colores», semana 8, con calma: solo «Brown», con su gesto.",
+         "gl": "«O mundo de cores», semana 8, con calma: só «Brown», co seu xesto, xunto a «Count», que xa coñece.",
+         "es": "«El mundo de colores», semana 8, con calma: solo «Brown», con su gesto, junto a «Count», que ya conoce.",
          "en": "Brown",
          "pezas": [
           {
@@ -110276,6 +111761,16 @@
             "es": "Señalar algo marrón en el aula"
            },
            "lamina": "pal_brown"
+          },
+          {
+           "en": "Count",
+           "gl": "Contar",
+           "es": "Contar",
+           "xesto": {
+            "gl": "Contar cos dedos ata cinco",
+            "es": "Contar con los dedos hasta cinco"
+           },
+           "lamina": "pal_count"
           }
          ],
          "rutinas": {
@@ -110470,19 +111965,19 @@
          "lamina": "pal_pal_paint"
         },
         {
-         "tipo": "noun",
-         "en": "Idea",
+         "tipo": "verb",
+         "en": "Choose together",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Idea",
-         "es": "Idea",
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
          "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
          },
-         "lamina": "pal_idea"
+         "lamina": "pal_xesto_choose_together"
         },
         {
          "tipo": "verb",
@@ -111095,6 +112590,21 @@
           "es": "Entregar una postal"
          },
          "lamina": "pal_card"
+        },
+        {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
         },
         {
          "tipo": "adjective",
@@ -112401,7 +113911,68 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "verb",
+         "en": "Find",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Atopar",
+         "es": "Encontrar",
+         "xesto": {
+          "gl": "Buscar coa man sobre os ollos e sinalar ao atopar",
+          "es": "Buscar con la mano sobre los ojos y señalar al encontrar"
+         },
+         "lamina": "pal_find"
+        },
+        {
+         "tipo": "noun",
+         "en": "Weight",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Peso",
+         "es": "Peso",
+         "xesto": {
+          "gl": "Baixar unha man pesada",
+          "es": "Bajar una mano pesada"
+         },
+         "lamina": "pal_weight"
+        },
+        {
+         "tipo": "verb",
+         "en": "Compare",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Comparar",
+         "es": "Comparar",
+         "xesto": {
+          "gl": "Poñer dúas follas lado a lado",
+          "es": "Poner dos hojas lado a lado"
+         },
+         "lamina": "pal_compare"
+        },
+        {
+         "tipo": "noun",
+         "en": "Than",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Ca",
+         "es": "Que",
+         "xesto": {
+          "gl": "Comparar coas dúas mans",
+          "es": "Comparar con las dos manos"
+         },
+         "lamina": "pal_cur_than"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -112850,8 +114421,8 @@
          }
         },
         "apoio": {
-         "gl": "«A bolboreta igual», semana 12, con calma: só «Round», co seu xesto.",
-         "es": "«La mariposa igual», semana 12, con calma: solo «Round», con su gesto.",
+         "gl": "«A bolboreta igual», semana 12, con calma: só «Round», co seu xesto, xunto a «Find», que xa coñece.",
+         "es": "«La mariposa igual», semana 12, con calma: solo «Round», con su gesto, junto a «Find», que ya conoce.",
          "en": "Round",
          "pezas": [
           {
@@ -112863,6 +114434,16 @@
             "es": "Mover la mano haciendo círculos pequeños"
            },
            "lamina": "pal_round"
+          },
+          {
+           "en": "Find",
+           "gl": "Atopar",
+           "es": "Encontrar",
+           "xesto": {
+            "gl": "Buscar coa man sobre os ollos e sinalar ao atopar",
+            "es": "Buscar con la mano sobre los ojos y señalar al encontrar"
+           },
+           "lamina": "pal_find"
           }
          ],
          "rutinas": {
@@ -115018,7 +116599,49 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Earth",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Terra",
+         "es": "Tierra",
+         "xesto": {
+          "gl": "Tocar a terra coa punta dos dedos",
+          "es": "Tocar la tierra con la punta de los dedos"
+         },
+         "lamina": "terra"
+        },
+        {
+         "tipo": "noun",
+         "en": "Planet",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Planeta",
+         "es": "Planeta",
+         "xesto": {
+          "gl": "Xirar arredor dun amigo",
+          "es": "Girar alrededor de un amigo"
+         },
+         "lamina": "pal_planet"
+        },
+        {
+         "tipo": "verb",
+         "en": "Mix",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Mesturar",
+         "es": "Mezclar",
+         "lamina": "pal_mix"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -115508,8 +117131,8 @@
          }
         },
         "apoio": {
-         "gl": "«O círculo que xira», semana 16, con calma: só «Space», co seu xesto.",
-         "es": "«El círculo que gira», semana 16, con calma: solo «Space», con su gesto.",
+         "gl": "«O círculo que xira», semana 16, con calma: só «Space», co seu xesto, xunto a «Earth», que xa coñece.",
+         "es": "«El círculo que gira», semana 16, con calma: solo «Space», con su gesto, junto a «Earth», que ya conoce.",
          "en": "Space",
          "pezas": [
           {
@@ -115521,6 +117144,16 @@
             "es": "Flotar con los brazos abiertos"
            },
            "lamina": "pal_space"
+          },
+          {
+           "en": "Earth",
+           "gl": "Terra",
+           "es": "Tierra",
+           "xesto": {
+            "gl": "Tocar a terra coa punta dos dedos",
+            "es": "Tocar la tierra con la punta de los dedos"
+           },
+           "lamina": "terra"
           }
          ],
          "rutinas": {
@@ -115715,19 +117348,19 @@
          "lamina": "pal_pal_paint"
         },
         {
-         "tipo": "noun",
-         "en": "Idea",
+         "tipo": "verb",
+         "en": "Choose together",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Idea",
-         "es": "Idea",
+         "gl": "Escoller xuntos",
+         "es": "Elegir juntos",
          "xesto": {
-          "gl": "Tocar a cabeza e abrir a man",
-          "es": "Tocar la cabeza y abrir la mano"
+          "gl": "Levantar as mans todos",
+          "es": "Levantar las manos todos"
          },
-         "lamina": "pal_idea"
+         "lamina": "pal_xesto_choose_together"
         },
         {
          "tipo": "verb",
@@ -116396,6 +118029,21 @@
           "es": "Entregar una postal"
          },
          "lamina": "pal_card"
+        },
+        {
+         "tipo": "noun",
+         "en": "Idea",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Idea",
+         "es": "Idea",
+         "xesto": {
+          "gl": "Tocar a cabeza e abrir a man",
+          "es": "Tocar la cabeza y abrir la mano"
+         },
+         "lamina": "pal_idea"
         },
         {
          "tipo": "adjective",
@@ -117802,7 +119450,68 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Factory",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Fábrica",
+         "es": "Fábrica",
+         "xesto": {
+          "gl": "Mover unha panca",
+          "es": "Mover una palanca"
+         },
+         "lamina": "pal_cur_factory"
+        },
+        {
+         "tipo": "noun",
+         "en": "Machine",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Máquina",
+         "es": "Máquina",
+         "xesto": {
+          "gl": "Brazos coma engrenaxes",
+          "es": "Brazos como engranajes"
+         },
+         "lamina": "pal_cur_machine"
+        },
+        {
+         "tipo": "noun",
+         "en": "Worker",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Obreiro",
+         "es": "Obrero",
+         "xesto": {
+          "gl": "Martelar",
+          "es": "Martillear"
+         },
+         "lamina": "pal_cur_worker"
+        },
+        {
+         "tipo": "noun",
+         "en": "History",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Historia",
+         "es": "Historia",
+         "xesto": {
+          "gl": "Sinalar cara atrás",
+          "es": "Señalar hacia atrás"
+         },
+         "lamina": "pal_cur_history"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -118242,8 +119951,8 @@
          }
         },
         "apoio": {
-         "gl": "«Cantos sons ten o papel?», semana 20, con calma: só «Blue», co seu xesto.",
-         "es": "«¿Cuántos sonidos tiene el papel?», semana 20, con calma: solo «Blue», con su gesto.",
+         "gl": "«Cantos sons ten o papel?», semana 20, con calma: só «Blue», co seu xesto, xunto a «Factory», que xa coñece.",
+         "es": "«¿Cuántos sonidos tiene el papel?», semana 20, con calma: solo «Blue», con su gesto, junto a «Factory», que ya conoce.",
          "en": "Blue",
          "pezas": [
           {
@@ -118255,6 +119964,16 @@
             "es": "Señalar algo azul en el aula"
            },
            "lamina": "pal_blue"
+          },
+          {
+           "en": "Factory",
+           "gl": "Fábrica",
+           "es": "Fábrica",
+           "xesto": {
+            "gl": "Mover unha panca",
+            "es": "Mover una palanca"
+           },
+           "lamina": "pal_cur_factory"
           }
          ],
          "rutinas": {
@@ -120598,7 +122317,64 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "noun",
+         "en": "Costume",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Disfrace",
+         "es": "Disfraz",
+         "xesto": {
+          "gl": "Vestir un disfrace imaxinario e dar unha volta",
+          "es": "Ponerse un disfraz imaginario y dar una vuelta"
+         },
+         "lamina": "pal_costume"
+        },
+        {
+         "tipo": "noun",
+         "en": "Joke",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Chiste",
+         "es": "Chiste",
+         "xesto": {
+          "gl": "Rir tapando a boca",
+          "es": "Reír tapándose la boca"
+         },
+         "lamina": "pal_cur_joke"
+        },
+        {
+         "tipo": "noun",
+         "en": "Funny song",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Canción divertida",
+         "es": "Canción divertida",
+         "xesto": {
+          "gl": "Cantar e rir",
+          "es": "Cantar y reír"
+         },
+         "lamina": "pal_cur_funny_song"
+        },
+        {
+         "tipo": "noun",
+         "en": "plane",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "avión",
+         "es": "avión",
+         "lamina": "pal_pal_plane"
+        }
+       ],
        "novas": [],
        "repasa": [
         {
@@ -120945,20 +122721,10 @@
          }
         },
         "mais": {
-         "gl": "«Avións de papel», semana 24, para quen xa as di: engade «Plane», «Walk backwards» e «Hum along», do mesmo experimento, e proba a frase do mes enteira, sen axuda, «Watch how far it can fly!».",
-         "es": "«Aviones de papel», semana 24, para quien ya las dice: añade «Plane», «Walk backwards» y «Hum along», del mismo experimento, y prueba la frase del mes entera, sin ayuda, «Watch how far it can fly!».",
+         "gl": "«Avións de papel», semana 24, para quen xa as di: engade «Walk backwards», «Hum along» e «Wrong», deste mes, e proba a frase do mes enteira, sen axuda, «Watch how far it can fly!».",
+         "es": "«Aviones de papel», semana 24, para quien ya las dice: añade «Walk backwards», «Hum along» y «Wrong», de este mes, y prueba la frase del mes entera, sin ayuda, «Watch how far it can fly!».",
          "en": "Watch how far it can fly!",
          "pezas": [
-          {
-           "en": "Plane",
-           "gl": "Avión",
-           "es": "Avión",
-           "xesto": {
-            "gl": "Abrir os brazos coma ás e voar amodo",
-            "es": "Abrir los brazos como alas y volar despacio"
-           },
-           "lamina": "pal_pal_plane"
-          },
           {
            "en": "Walk backwards",
            "gl": "Camiñar de costas",
@@ -120978,58 +122744,68 @@
             "es": "Tararear con la boca cerrada"
            },
            "lamina": "pal_hum_along"
+          },
+          {
+           "en": "Wrong",
+           "gl": "Mal",
+           "es": "Mal",
+           "xesto": {
+            "gl": "Negar coa cabeza",
+            "es": "Negar con la cabeza"
+           },
+           "lamina": "pal_cur_wrong"
           }
          ],
          "rutinas": {
           "bano": {
-           "gl": "No baño (sem. 24 · «Avións de papel» · máis): \"Plane\", mentres botas a auga.",
-           "es": "En el baño (sem. 24 · «Aviones de papel» · más): \"Plane\", mientras echas el agua.",
-           "en": "Plane",
+           "gl": "No baño (sem. 24 · «Avións de papel» · máis): \"Walk backwards\", mentres botas a auga.",
+           "es": "En el baño (sem. 24 · «Aviones de papel» · más): \"Walk backwards\", mientras echas el agua.",
+           "en": "Walk backwards",
            "xesto": {
             "gl": "Dar a man a quen está ao lado",
             "es": "Dar la mano a quien está al lado"
            }
           },
           "comida": {
-           "gl": "Na comida (sem. 24 · «Avións de papel» · máis): \"Plane\", ao sentar á mesa.",
-           "es": "En la comida (sem. 24 · «Aviones de papel» · más): \"Plane\", al sentar a la mesa.",
-           "en": "Plane",
+           "gl": "Na comida (sem. 24 · «Avións de papel» · máis): \"Walk backwards\", ao sentar á mesa.",
+           "es": "En la comida (sem. 24 · «Aviones de papel» · más): \"Walk backwards\", al sentar a la mesa.",
+           "en": "Walk backwards",
            "xesto": {
             "gl": "Dar a man a quen está ao lado",
             "es": "Dar la mano a quien está al lado"
            }
           },
           "coche": {
-           "gl": "No coche (sem. 24 · «Avións de papel» · máis): \"Plane\", mirando pola fiestra na cadeira.",
-           "es": "En el coche (sem. 24 · «Aviones de papel» · más): \"Plane\", mirando por la ventana en la silla.",
-           "en": "Plane",
+           "gl": "No coche (sem. 24 · «Avións de papel» · máis): \"Walk backwards\", mirando pola fiestra na cadeira.",
+           "es": "En el coche (sem. 24 · «Aviones de papel» · más): \"Walk backwards\", mirando por la ventana en la silla.",
+           "en": "Walk backwards",
            "xesto": {
             "gl": "Dar a man a quen está ao lado",
             "es": "Dar la mano a quien está al lado"
            }
           },
           "vestirse": {
-           "gl": "Ao vestirse (sem. 24 · «Avións de papel» · máis): \"Plane\", mentres pomos a roupa.",
-           "es": "Al vestirse (sem. 24 · «Aviones de papel» · más): \"Plane\", mientras ponemos la ropa.",
-           "en": "Plane",
+           "gl": "Ao vestirse (sem. 24 · «Avións de papel» · máis): \"Walk backwards\", mentres pomos a roupa.",
+           "es": "Al vestirse (sem. 24 · «Aviones de papel» · más): \"Walk backwards\", mientras ponemos la ropa.",
+           "en": "Walk backwards",
            "xesto": {
             "gl": "Dar a man a quen está ao lado",
             "es": "Dar la mano a quien está al lado"
            }
           },
           "durmir": {
-           "gl": "Antes de durmir (sem. 24 · «Avións de papel» · máis): \"Plane\", con voz suave antes do conto.",
-           "es": "Antes de dormir (sem. 24 · «Aviones de papel» · más): \"Plane\", con voz suave antes del cuento.",
-           "en": "Plane",
+           "gl": "Antes de durmir (sem. 24 · «Avións de papel» · máis): \"Walk backwards\", con voz suave antes do conto.",
+           "es": "Antes de dormir (sem. 24 · «Aviones de papel» · más): \"Walk backwards\", con voz suave antes del cuento.",
+           "en": "Walk backwards",
            "xesto": {
             "gl": "Dar a man a quen está ao lado",
             "es": "Dar la mano a quien está al lado"
            }
           },
           "parque": {
-           "gl": "No parque (sem. 24 · «Avións de papel» · máis): \"Plane\", ao aire libre co seu xesto.",
-           "es": "En el parque (sem. 24 · «Aviones de papel» · más): \"Plane\", al aire libre con su gesto.",
-           "en": "Plane",
+           "gl": "No parque (sem. 24 · «Avións de papel» · máis): \"Walk backwards\", ao aire libre co seu xesto.",
+           "es": "En el parque (sem. 24 · «Aviones de papel» · más): \"Walk backwards\", al aire libre con su gesto.",
+           "en": "Walk backwards",
            "xesto": {
             "gl": "Dar a man a quen está ao lado",
             "es": "Dar la mano a quien está al lado"
@@ -121038,8 +122814,8 @@
          }
         },
         "apoio": {
-         "gl": "«Avións de papel», semana 24, con calma: só «Partner», co seu xesto.",
-         "es": "«Aviones de papel», semana 24, con calma: solo «Partner», con su gesto.",
+         "gl": "«Avións de papel», semana 24, con calma: só «Partner», co seu xesto, xunto a «Costume», que xa coñece.",
+         "es": "«Aviones de papel», semana 24, con calma: solo «Partner», con su gesto, junto a «Costume», que ya conoce.",
          "en": "Partner",
          "pezas": [
           {
@@ -121051,6 +122827,16 @@
             "es": "Dar la mano a quien está al lado"
            },
            "lamina": "pal_cur_partner"
+          },
+          {
+           "en": "Costume",
+           "gl": "Disfrace",
+           "es": "Disfraz",
+           "xesto": {
+            "gl": "Vestir un disfrace imaxinario e dar unha volta",
+            "es": "Ponerse un disfraz imaginario y dar una vuelta"
+           },
+           "lamina": "pal_costume"
           }
          ],
          "rutinas": {
@@ -123405,7 +125191,68 @@
          }
         ]
        },
-       "xaSabe": [],
+       "xaSabe": [
+        {
+         "tipo": "verb",
+         "en": "Fill",
+         "que": {
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
+         },
+         "gl": "Encher",
+         "es": "Llenar",
+         "xesto": {
+          "gl": "Encher un cesto imaxinario ata arriba",
+          "es": "Llenar una cesta imaginaria hasta arriba"
+         },
+         "lamina": "pal_fill"
+        },
+        {
+         "tipo": "noun",
+         "en": "Pattern",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Patrón",
+         "es": "Patrón",
+         "xesto": {
+          "gl": "Bater palma, pé, palma, pé",
+          "es": "Dar palma, pie, palma, pie"
+         },
+         "lamina": "pal_pattern"
+        },
+        {
+         "tipo": "noun",
+         "en": "Repeat",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Repetición",
+         "es": "Repetición",
+         "xesto": {
+          "gl": "Facer o mesmo xesto dúas veces",
+          "es": "Hacer el mismo gesto dos veces"
+         },
+         "lamina": "pal_cur_repeat"
+        },
+        {
+         "tipo": "noun",
+         "en": "Next",
+         "que": {
+          "gl": "Nome: unha cousa",
+          "es": "Nombre: una cosa"
+         },
+         "gl": "Seguinte",
+         "es": "Siguiente",
+         "xesto": {
+          "gl": "Sinalar o que vén",
+          "es": "Señalar lo que viene"
+         },
+         "lamina": "pal_cur_next"
+        }
+       ],
        "novas": [
         {
          "tipo": "noun",
@@ -123799,8 +125646,8 @@
          }
         },
         "apoio": {
-         "gl": "«O mapa do tesouro», semana 28, con calma: só «Holiday», co seu xesto.",
-         "es": "«El mapa del tesoro», semana 28, con calma: solo «Holiday», con su gesto.",
+         "gl": "«O mapa do tesouro», semana 28, con calma: só «Holiday», co seu xesto, xunto a «Fill», que xa coñece.",
+         "es": "«El mapa del tesoro», semana 28, con calma: solo «Holiday», con su gesto, junto a «Fill», que ya conoce.",
          "en": "Holiday",
          "pezas": [
           {
@@ -123808,6 +125655,16 @@
            "gl": "Vacacións",
            "es": "Vacaciones",
            "lamina": "pal_holiday"
+          },
+          {
+           "en": "Fill",
+           "gl": "Encher",
+           "es": "Llenar",
+           "xesto": {
+            "gl": "Encher un cesto imaxinario ata arriba",
+            "es": "Llenar una cesta imaginaria hasta arriba"
+           },
+           "lamina": "pal_fill"
           }
          ],
          "rutinas": {

@@ -688,6 +688,10 @@ def main():
                         nk = norm(it["en"])
                         if nk in ensinado or nk in vistos or not (it.get("gl") and it.get("es")):
                             continue
+                        # Ni una palabra que el plan ya reserva a otra semana
+                        # del mes: se enseñaría dos veces.
+                        if any(nk == norm(q["en"]) for w in range(4) if w != k for q in cands_mes[w]):
+                            continue
                         if curso != "curso_0_2" and it["en"].lower().strip(" .!?") in SIN_IMAGEN:
                             continue
                         vistos.add(nk)
@@ -899,6 +903,31 @@ def main():
         for u_obj in unidades:
             VI.sustituir_leccions(curso, u_obj["leccions"], _mapa_vi)
         leccions_post = [l for u_obj in unidades for l in u_obj["leccions"]]
+        # La sustitución por edad puede traer una palabra que el curso ya
+        # enseñó: una palabra se enseña una sola vez por curso.
+        _ya_nova = set()
+        for l_p in leccions_post:
+            _quedan = []
+            for p_p in l_p.get("novas") or []:
+                k_p = norm(p_p.get("en") or "")
+                if k_p and k_p in _ya_nova:
+                    continue
+                _ya_nova.add(k_p)
+                _quedan.append(p_p)
+            l_p["novas"] = _quedan
+        # Una semana de repaso nunca se queda sin «Ya sabe»: si el repaso
+        # espaciado no trae ninguna, van las últimas enseñadas hace al menos
+        # tres semanas.
+        for i_p, l_p in enumerate(leccions_post):
+            if l_p.get("tipo") != "repaso" or l_p.get("xaSabe"):
+                continue
+            ya = {norm(x["en"]) for x in l_p.get("repasa") or []}
+            for j_p in range(i_p - 3, -1, -1):
+                cand = [dict(x) for x in leccions_post[j_p].get("novas") or []
+                        if norm(x["en"]) not in ya]
+                if cand:
+                    l_p["xaSabe"] = cand[:4]
+                    break
         if ultimas_do_curso and leccions_post:
             vistos_s1 = {norm(p["en"]) for p in (leccions_post[0].get("xaSabe") or []) if p.get("en")}
             extras = [dict(p) for p in ultimas_do_curso if norm(p["en"]) not in vistos_s1]
