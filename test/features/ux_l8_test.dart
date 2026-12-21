@@ -360,10 +360,11 @@ void main() {
         expect(find.byKey(const Key('hoxe_ponte_ao_dia')), findsNothing);
 
         await idade(tester, 'curso_4_5');
-        await Pasarela.abrirMaisParaCasa(tester);
+        // O-20261221-3: la puerta, en la tarjeta del mes de Hoy.
+        await Pasarela.abrirTarxeta(tester, 'mes');
         final porta = find.byKey(const Key('hoxe_ponte_ao_dia'));
         await tester.scrollUntilVisible(porta, 200,
-            scrollable: find.byType(Scrollable).first);
+            scrollable: find.byType(Scrollable).last);
         final cantas = ponte.doMes('curso_4_5', 10).length;
         expect(
             find.descendant(

@@ -92,29 +92,32 @@ void main() {
       expect(camino, findsOneWidget);
       expect(tester.getRect(camino).top, lessThan(barra.top),
           reason: 'O camiño queda baixo a barra de pestanas');
+      // O-20261221-3: debajo del camino, todo en tarjetas. El proyecto se
+      // abre en su tarjeta, entero.
       final cabeceira = find.byKey(const Key('proxecto_0_2'));
-      expect(cabeceira, findsNothing, reason: 'o proxecto vai pregado');
-      final botonProxecto = find.byKey(const Key('paso_leccion_semana'));
-      await tester.scrollUntilVisible(botonProxecto, 300,
-          scrollable: find.byType(Scrollable).first);
-      await tester.tap(botonProxecto);
-      await Pasarela.asentar(tester);
+      expect(cabeceira, findsNothing, reason: 'o proxecto vai na súa tarxeta');
+      final mosaico = find.byKey(const Key('mosaico_tarxetas'));
+      expect(find.byKey(const Key('hoxe_aula_complementario')), findsNothing);
+      await Pasarela.abrirTarxeta(tester, 'leccion');
+      expect(find.byKey(const ValueKey('pantalla_tarxeta_leccion')),
+          findsOneWidget);
       expect(cabeceira, findsOneWidget);
-      expect(tester.getTopLeft(cabeceira).dy,
-          greaterThan(tester.getTopLeft(botonProxecto).dy),
-          reason: 'o proxecto ábrese debaixo do seu botón');
-
-      // La asamblea sigue, en el material complementario.
-      // O-20261101-1: el material del día va plegado al final.
-      await Pasarela.abrirMaisParaCasa(tester);
-      final boton = find.byKey(const Key('boton_asemblea_de_hoxe'));
-      await tester.scrollUntilVisible(boton, 300,
-          scrollable: find.byType(Scrollable).first);
+      await Pasarela.volverDaTarxeta(tester);
+      final scroll = find.byType(Scrollable).first;
+      tester.state<ScrollableState>(scroll).position.jumpTo(0);
+      await tester.pumpAndSettle();
+      final yCamino = tester.getTopLeft(camino).dy;
+      await tester.scrollUntilVisible(mosaico, 300, scrollable: scroll);
       expect(
-          tester.getTopLeft(boton).dy,
-          greaterThan(tester
-              .getTopLeft(find.byKey(const Key('hoxe_aula_complementario')))
-              .dy));
+          tester.getTopLeft(mosaico).dy +
+              tester.state<ScrollableState>(scroll).position.pixels,
+          greaterThan(yCamino),
+          reason: 'as tarxetas van debaixo do camiño');
+
+      // La asamblea, en su tarjeta, con las cuatro fases y su nombre corto.
+      await Pasarela.abrirTarxeta(tester, 'asemblea');
+      final boton = find.byKey(const Key('boton_asemblea_de_hoxe'));
+      expect(boton, findsOneWidget);
 
       // Las cuatro fases, con su nombre corto.
       for (final f in gl
@@ -127,6 +130,7 @@ void main() {
             findsOneWidget,
             reason: f);
       }
+      await Pasarela.volverDaTarxeta(tester);
 
       // El nivel y la racha ya no están aquí: están en «Eu».
       expect(find.byType(LuaGameStrip), findsNothing);
@@ -138,11 +142,9 @@ void main() {
     testWidgets('as fases da tarxeta son as que abre o botón (${lang.code})',
         (tester) async {
       await abrir(tester, portal(lang, venres));
-      // O-20261101-1: el material del día va plegado al final.
-      await Pasarela.abrirMaisParaCasa(tester);
+      // O-20261221-3: la asamblea, en su tarjeta.
+      await Pasarela.abrirTarxeta(tester, 'asemblea');
       final boton = find.byKey(const Key('boton_asemblea_de_hoxe'));
-      await tester.scrollUntilVisible(boton, 300,
-          scrollable: find.byType(Scrollable).first);
       await tester.ensureVisible(boton);
       await tester.pumpAndSettle();
       final chips = tester
@@ -170,11 +172,11 @@ void main() {
     testWidgets('a ciencia: cando toca, os días que non toca (${lang.code})',
         (tester) async {
       await abrir(tester, portal(lang, venres));
-      // O-20261101-1: el material del día va plegado al final.
-      await Pasarela.abrirMaisParaCasa(tester);
-      final fila = find.byKey(const ValueKey('hoxe_aula_ciencia'));
-      await tester.dragUntilVisible(
-          fila, find.byKey(const Key('hoxe_docentes')), const Offset(0, -200));
+      // O-20261221-3: la ciencia, en su tarjeta.
+      final fila = find.byKey(const ValueKey('tarxeta_steam'));
+      await tester.scrollUntilVisible(fila, 300,
+          scrollable: find.byType(Scrollable).first);
+      await tester.ensureVisible(fila);
       await tester.pumpAndSettle();
       // 0-2 años: «Brando e duro», el miércoles de la semana 2 de noviembre.
       expect(
@@ -192,10 +194,9 @@ void main() {
       expect(sesion.audiencia, SteamAudiencia.aula);
     });
 
-    // O-20261201-2 (lote 2, elegido por Frank): debajo del camino, tres
-    // botones grandes en este orden; la lección va plegada en el tercero.
-    testWidgets(
-        'O-20261201-2 · tres botóns grandes baixo o camiño (${lang.code})',
+    // O-20261221-3: debajo del camino, todo en tarjetas, en este orden:
+    // sesión de 45, asamblea y lección. Cada una abre lo suyo entero.
+    testWidgets('O-20261221-3 · tarxetas baixo o camiño (${lang.code})',
         (tester) async {
       await abrir(tester, portal(lang, venres));
       for (final curso in ['curso_0_2', 'curso_3_4']) {
@@ -206,24 +207,32 @@ void main() {
           await Pasarela.asentar(tester);
         }
         final camino = find.byKey(const Key('aula_camino'));
-        final sesion = find.byKey(const Key('paso_sesion45'));
-        final asemblea = find.byKey(const Key('paso_asemblea_do_dia'));
-        final leccion = find.byKey(const Key('paso_leccion_semana'));
-        final mais = find.byKey(const Key('hoxe_aula_complementario'));
-        await tester.scrollUntilVisible(mais, 300,
-            scrollable: find.byType(Scrollable).first);
-        await tester.pumpAndSettle();
-        double y(Finder f) => tester.getTopLeft(f).dy;
+        final sesion = find.byKey(const ValueKey('tarxeta_sesion45'));
+        final asemblea = find.byKey(const ValueKey('tarxeta_asemblea'));
+        final leccion = find.byKey(const ValueKey('tarxeta_leccion'));
+        // La lista solo construye lo que está cerca de la vista: la altura
+        // se mide sobre la lista entera, sumando lo desplazado.
+        final scroll = find.byType(Scrollable).first;
+        double desprazado() =>
+            tester.state<ScrollableState>(scroll).position.pixels;
+        double y(Finder f) => tester.getTopLeft(f).dy + desprazado();
+        double x(Finder f) => tester.getTopLeft(f).dx;
+        bool antes(Finder a, Finder b) =>
+            y(a) < y(b) || (y(a) == y(b) && x(a) < x(b));
         expect(camino, findsOneWidget, reason: curso);
-        expect(y(camino), lessThan(y(sesion)), reason: curso);
-        expect(y(sesion), lessThan(y(asemblea)), reason: curso);
-        expect(y(asemblea), lessThan(y(leccion)), reason: curso);
-        expect(y(leccion), lessThan(y(mais)), reason: curso);
-        expect(find.byKey(const Key('hoxe_aula_leccion_aberta')), findsNothing,
-            reason: '$curso: a lección vai pregada');
+        final yCamino = y(camino);
+        await tester.scrollUntilVisible(leccion, 300, scrollable: scroll);
+        await tester.pumpAndSettle();
+        expect(yCamino, lessThan(y(sesion)), reason: curso);
+        expect(antes(sesion, asemblea), isTrue, reason: curso);
+        expect(antes(asemblea, leccion), isTrue, reason: curso);
+        expect(find.byKey(const Key('hoxe_aula_complementario')), findsNothing,
+            reason: curso);
+        await tester.ensureVisible(leccion);
+        await tester.pumpAndSettle();
         await tester.tap(leccion);
         await Pasarela.asentar(tester);
-        final aberta = find.byKey(const Key('hoxe_aula_leccion_aberta'));
+        final aberta = find.byKey(const ValueKey('pantalla_tarxeta_leccion'));
         expect(aberta, findsOneWidget, reason: curso);
         expect(
             find.descendant(
@@ -233,8 +242,7 @@ void main() {
                     : 'leccion_ruta_gramatica'))),
             findsOneWidget,
             reason: '$curso: dentro está a lección enteira');
-        await tester.tap(leccion);
-        await Pasarela.asentar(tester);
+        await Pasarela.volverDaTarxeta(tester);
         tester
             .state<ScrollableState>(find.byType(Scrollable).first)
             .position
@@ -243,17 +251,21 @@ void main() {
       }
     });
 
+    testWidgets(
+        'O-20261221-3 · cada tarxeta de Hoxe do aula abre o seu (${lang.code})',
+        (tester) async {
+      await abrir(tester, portal(lang, venres));
+      final ids = await Pasarela.tocarTodasAsTarxetas(tester);
+      expect(ids, containsAll(['sesion45', 'asemblea', 'leccion']));
+    });
+
     testWidgets('fin de semana: a lección da semana (${lang.code})',
         (tester) async {
       await abrir(tester, portal(lang, domingo));
       expect(texto(tester, 'hoxe_aula_titulo'),
           gl ? 'A lección desta semana' : 'La lección de esta semana');
-      // O-20261201-2: el proyecto, plegado en su botón grande.
-      final botonProxecto = find.byKey(const Key('paso_leccion_semana'));
-      await tester.scrollUntilVisible(botonProxecto, 300,
-          scrollable: find.byType(Scrollable).first);
-      await tester.tap(botonProxecto);
-      await Pasarela.asentar(tester);
+      // O-20261221-3: el proyecto, en su tarjeta.
+      await Pasarela.abrirTarxeta(tester, 'leccion');
       expect(find.byKey(const Key('proxecto_0_2')), findsOneWidget);
     });
 

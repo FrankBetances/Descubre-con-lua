@@ -52,11 +52,12 @@ void main() {
     ));
     await Pasarela.asentar(tester);
 
-    final lista = find.byType(Scrollable).first;
+    // O-20261221-3: las rutinas, en la tarjeta de la semana de Hoy.
+    await Pasarela.abrirTarxeta(tester, 'semana');
     await tester.scrollUntilVisible(
       find.byKey(const Key('rutinas_fogar_card')),
       250,
-      scrollable: lista,
+      scrollable: find.byType(Scrollable).last,
     );
     expect(find.byKey(const Key('rutinas_fogar_card')), findsOneWidget);
     expect(find.byKey(const ValueKey('rutina_fogar_bano')), findsOneWidget);
@@ -64,15 +65,22 @@ void main() {
     expect(find.textContaining('No baño'), findsWidgets);
 
     // Cambia a Antón (c2) na fila superior.
+    await Pasarela.volverDaTarxeta(tester);
+    tester
+        .state<ScrollableState>(find.byType(Scrollable).first)
+        .position
+        .jumpTo(0);
+    await tester.pumpAndSettle();
     await tester.ensureVisible(find.byKey(const ValueKey('hoxe_neno_c2')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const ValueKey('hoxe_neno_c2')));
     await Pasarela.asentar(tester);
 
+    await Pasarela.abrirTarxeta(tester, 'semana');
     await tester.scrollUntilVisible(
       find.byKey(const Key('rutinas_fogar_card')),
       250,
-      scrollable: find.byType(Scrollable).first,
+      scrollable: find.byType(Scrollable).last,
     );
     expect(find.byKey(const ValueKey('rutina_fogar_parque')), findsOneWidget);
     expect(find.byKey(const ValueKey('rutina_fogar_bano')), findsNothing);
@@ -140,7 +148,9 @@ void main() {
     ));
     await Pasarela.asentar(tester);
 
-    final lista = find.byType(Scrollable).first;
+    // O-20261221-3: el reto de hermanos, en la tarjeta de la semana de Hoy.
+    await Pasarela.abrirTarxeta(tester, 'semana');
+    final lista = find.byType(Scrollable).last;
     await tester.scrollUntilVisible(
       find.byKey(const Key('reto_irmans_card')),
       250,

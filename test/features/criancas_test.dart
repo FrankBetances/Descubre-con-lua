@@ -272,12 +272,10 @@ void main() {
       expect(find.byKey(const ValueKey('hoxe_neno_toca_c3')), findsOneWidget);
 
       // 1) Activo inicial: Noa (0-2): Hoxe, Calendario y Explorar en curso_0_2.
-      await tester.scrollUntilVisible(
-        find.byKey(const Key('proxecto_0_2')),
-        300,
-        scrollable: find.byType(Scrollable).first,
-      );
+      // O-20261221-3: el proyecto, en la tarjeta de la lección de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'leccion');
       expect(find.byKey(const Key('proxecto_0_2')), findsOneWidget);
+      await Pasarela.volverDaTarxeta(tester);
       await tester.tap(find.byKey(const Key('pestana_calendario')));
       await Pasarela.asentar(tester);
       expect(
@@ -303,10 +301,11 @@ void main() {
       await Pasarela.asentar(tester);
       expect(store.activa!.id, 'c2');
       expect(find.byKey(const Key('proxecto_0_2')), findsNothing);
+      await Pasarela.abrirTarxeta(tester, 'leccion');
       await tester.scrollUntilVisible(
         find.byKey(const Key('leccion_cabeceira')),
         300,
-        scrollable: find.byType(Scrollable).first,
+        scrollable: find.byType(Scrollable).last,
       );
       expect(
         find.byWidgetPredicate(
@@ -318,6 +317,7 @@ void main() {
         ),
         findsOneWidget,
       );
+      await Pasarela.volverDaTarxeta(tester);
 
       await tester.tap(find.byKey(const Key('pestana_calendario')));
       await Pasarela.asentar(tester);
@@ -345,10 +345,11 @@ void main() {
       await Pasarela.asentar(tester);
       expect(store.activa!.id, 'c3');
 
+      await Pasarela.abrirTarxeta(tester, 'leccion');
       await tester.scrollUntilVisible(
         find.byKey(const Key('leccion_cabeceira')),
         300,
-        scrollable: find.byType(Scrollable).first,
+        scrollable: find.byType(Scrollable).last,
       );
       expect(
         find.byWidgetPredicate(
@@ -360,6 +361,7 @@ void main() {
         ),
         findsOneWidget,
       );
+      await Pasarela.volverDaTarxeta(tester);
 
       await tester.tap(find.byKey(const Key('pestana_calendario')));
       await Pasarela.asentar(tester);
@@ -541,12 +543,11 @@ void main() {
         Crianza(id: 'c1', nome: 'Uxía', idade: 4, curso: 'curso_4_5'),
       ]);
       await abrir(tester, store);
+      // O-20261221-3: los premios de Lúa, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'premios');
       final tarxeta = find.byKey(const Key('tarxeta_lua'));
-      await tester.scrollUntilVisible(
-        tarxeta,
-        300,
-        scrollable: find.byType(Scrollable).first,
-      );
+      await tester.ensureVisible(tarxeta);
+      await tester.pumpAndSettle();
       expect(find.text('Nivel 1 · Gatiña'), findsOneWidget);
       expect(find.byKey(const Key('lua_racha')), findsOneWidget);
 
@@ -802,13 +803,16 @@ void main() {
       );
       await Pasarela.asentar(tester);
 
+      // O-20261201-6 (F-20261201-2): la ruta de Lúa sigue a la vista aunque
+      // haya más de 6.
+      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
+      expect(find.byKey(const Key('learn_camino')), findsOneWidget);
+      // O-20261221-3: las que vuelven, en su tarjeta de Hoy. Solo enseña un
+      // bloque de hasta 4 tarjetas a la vez.
+      await Pasarela.abrirTarxeta(tester, 'volven');
       expect(find.byKey(const Key('volven_hoxe_card')), findsOneWidget);
       expect(find.byKey(const Key('volven_hoxe_titulo')), findsOneWidget);
       expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
-      // Solo enseña un bloque de hasta 4 tarjetas a la vez. O-20261201-6
-      // (F-20261201-2): la ruta de Lúa sigue a la vista aunque haya más de 6.
-      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
-      expect(find.byKey(const Key('learn_camino')), findsOneWidget);
       final visibles = find.byWidgetPredicate(
         (w) =>
             w.key is ValueKey<String> &&
@@ -823,12 +827,19 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('volven_marcar_Clap_di')));
       await Pasarela.asentar(tester);
       expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsNothing);
-      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
       expect(find.byKey(const ValueKey('volven_hoxe_Clap')), findsNothing);
+      await Pasarela.volverDaTarxeta(tester);
+      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
 
       // Cambiar a Antón (c2) muestra solo sus 2 palabras vencidas.
+      tester
+          .state<ScrollableState>(find.byType(Scrollable).first)
+          .position
+          .jumpTo(0);
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('hoxe_neno_c2')));
       await Pasarela.asentar(tester);
+      await Pasarela.abrirTarxeta(tester, 'volven');
       expect(find.byKey(const ValueKey('volven_hoxe_Coat')), findsOneWidget);
       expect(find.byKey(const ValueKey('volven_hoxe_Seed')), findsOneWidget);
       expect(find.byKey(const ValueKey('volven_hoxe_Knees')), findsNothing);
@@ -944,6 +955,8 @@ void main() {
 
       expect(find.byKey(const Key('aviso_duas_semanas_sen_marcas')),
           findsOneWidget);
+      // O-20261221-3: la pregunta del domingo, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'domingo');
       expect(find.byKey(const Key('lua_pregunta_card')), findsOneWidget);
       expect(find.byKey(const Key('lua_pregunta_titulo')), findsOneWidget);
 
@@ -959,6 +972,7 @@ void main() {
 
       expect(store.tarxetasDe('c1'), isNotEmpty);
       expect(store.criancas.single.semanasConMarcas, 1);
+      await Pasarela.volverDaTarxeta(tester);
       expect(
           find.byKey(const Key('aviso_duas_semanas_sen_marcas')), findsNothing);
     },
@@ -1067,6 +1081,8 @@ void main() {
       );
 
       await abrir(tester, store);
+      // O-20261221-3: la capa de la semana, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'semana');
       expect(find.byKey(const ValueKey('capa_semanal_mais')), findsOneWidget);
       for (final pz in maisPezas) {
         expect(
@@ -1074,6 +1090,8 @@ void main() {
           findsOneWidget,
         );
       }
+
+      await Pasarela.volverDaTarxeta(tester);
 
       // Mesmo neno con >6 tarxetas vencidas pasa a capa apoio e mostra as súas pezas.
       final antes = martes.subtract(const Duration(days: 10));
@@ -1099,6 +1117,7 @@ void main() {
       );
 
       await abrir(tester, store);
+      await Pasarela.abrirTarxeta(tester, 'semana');
       expect(find.byKey(const ValueKey('capa_semanal_apoio')), findsOneWidget);
       expect(find.byKey(const ValueKey('capa_semanal_mais')), findsNothing);
       for (final pz in apoioPezas) {
@@ -1165,10 +1184,12 @@ void main() {
 
       // 1) Nena con cupo = 2.
       await abrir(tester, store);
+      // O-20261221-3: la lección de la semana, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'leccion');
       await tester.scrollUntilVisible(
         find.byKey(const Key('leccion_novas')),
         300,
-        scrollable: find.byType(Scrollable).first,
+        scrollable: find.byType(Scrollable).last,
       );
       final chip2 = find.descendant(
         of: find.byKey(const Key('leccion_novas')),
@@ -1180,6 +1201,7 @@ void main() {
             .where((s) => s.peza != null && s.peza!.tipo != 'gramatica'),
         hasLength(2),
       );
+      await Pasarela.volverDaTarxeta(tester);
 
       // Abrir a lección do día dende Hoxe e verificar os 2 pasos de palabra.
       // O proxecto da semana (O-20261217-3) alonga Hoxe: hai que volver subir.
@@ -1227,10 +1249,12 @@ void main() {
       // 2) Cambiar ao neno con cupo = 5 na mesma semana e curso.
       await store.escoller('c2');
       await abrir(tester, store);
+      // O-20261221-3: la lección de la semana, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'leccion');
       await tester.scrollUntilVisible(
         find.byKey(const Key('leccion_novas')),
         300,
-        scrollable: find.byType(Scrollable).first,
+        scrollable: find.byType(Scrollable).last,
       );
       final chip5 = find.descendant(
         of: find.byKey(const Key('leccion_novas')),
@@ -1284,8 +1308,16 @@ void main() {
       );
       await Pasarela.asentar(tester);
 
-      expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
       expect(find.byKey(const Key('learn_banner')), findsOneWidget);
+      // O-20261221-3: las que vuelven, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'volven');
+      expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
+      await Pasarela.volverDaTarxeta(tester);
+      tester
+          .state<ScrollableState>(find.byType(Scrollable).first)
+          .position
+          .jumpTo(0);
+      await tester.pumpAndSettle();
       // El 16/11/2026 es lunes: el nodo de hoy es el primero.
       final nodo = find.byKey(const ValueKey('learn_nodo_0'));
       expect(nodo, findsOneWidget);

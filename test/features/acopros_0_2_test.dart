@@ -71,7 +71,9 @@ void main() {
         ),
       ));
       await Pasarela.asentar(tester);
-      final lista = find.byType(Scrollable).first;
+      // O-20261221-3: el proyecto, en la tarjeta de la lección de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'leccion');
+      final lista = find.byType(Scrollable).last;
       await tester.scrollUntilVisible(
           find.byKey(const Key('proxecto_0_2')), 300,
           scrollable: lista);
@@ -116,10 +118,9 @@ void main() {
       ),
     ));
     await Pasarela.asentar(tester);
-    await Pasarela.abrirMaisParaCasa(tester);
-    await tester.scrollUntilVisible(
-        find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar')), 300,
-        scrollable: find.byType(Scrollable).first);
+    await Pasarela.abrirTarxeta(tester, 'palabras');
+    await tester
+        .ensureVisible(find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar')));
     await tester.pumpAndSettle();
     final palabras =
         find.byKey(const Key('palabras_proxecto_0_2'), skipOffstage: false);

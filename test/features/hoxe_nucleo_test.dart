@@ -1,11 +1,15 @@
 import 'dart:io';
 
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import '../helpers/pasarela.dart';
 
 import 'package:descubre_con_lua/core/audio/mock_offline_audio_service.dart';
+import 'package:descubre_con_lua/core/audio/widgets/boton_escuchar.dart';
+import 'package:descubre_con_lua/core/curriculum/escenas.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/storage/calendario_store.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
@@ -15,6 +19,7 @@ import 'package:descubre_con_lua/data/repositories/calendario_repository.dart';
 import 'package:descubre_con_lua/data/repositories/content_repository.dart';
 import 'package:descubre_con_lua/features/docentes/views/hoxe_docentes_screen.dart';
 import 'package:descubre_con_lua/features/familias/views/hoxe_familias_screen.dart';
+import 'package:descubre_con_lua/features/leccions/widgets/escena_leccion.dart';
 
 /// M3.10 (D1): en Hoy, el núcleo del mes va delante y las cinco del día
 /// quedan plegadas debajo. Y el criterio de M3.9: el mismo día, el MISMO
@@ -65,6 +70,16 @@ void main() {
     }
     await repo.loadDinamicas();
     await repo.loadSteamUnits();
+    // O-20261217-2: de 2 a 6, las palabras de hoy son las de la escena de la
+    // semana. En la app se leen al abrir Hoy; aquí, antes, para que el test
+    // no dependa de cuándo termina esa lectura.
+    for (final c in cursos) {
+      EscenasRepositorio.poner(
+          c,
+          EscenasCurso.fromJson(json.decode(
+              await File('assets/content/escenas/escenas_$c.json')
+                  .readAsString()) as Map<String, dynamic>));
+    }
     calendario = await CalendarioContenido.cargar(stringLoader: ler);
   });
 
@@ -135,10 +150,10 @@ void main() {
         );
 
     Future<void> abrirPalabras(WidgetTester tester) async {
-      await Pasarela.abrirMaisParaCasa(tester);
+      // O-20261221-3: las palabras, en su tarjeta de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'palabras');
       final tarxeta = find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar'));
-      await tester.dragUntilVisible(tarxeta,
-          find.byKey(const Key('hoxe_familias')), const Offset(0, -150));
+      await tester.ensureVisible(tarxeta);
       await tester.pumpAndSettle();
       final abrir = find.descendant(
           of: tarxeta,
@@ -156,18 +171,8 @@ void main() {
       await pintar(tester, casa(lunes));
       await abrirPalabras(tester);
       final tarxeta = find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar'));
-      final curso = repo.cursoTprSync('curso_2_3')!;
-      for (final p in curso.planDoDia(10, 3, 1)!.newWords) {
-        expect(find.descendant(of: tarxeta, matching: find.text(p.en)),
-            findsOneWidget,
-            reason: p.en);
-      }
-      expect(
-          find.descendant(
-              of: tarxeta,
-              matching:
-                  find.text(curso.modelo.dia(1)!.dinamicaFogar.resolve(lang))),
-          findsOneWidget);
+      // O-20261217-2: las de hoy, en casa, son las de la escena de la semana.
+      escenaVisible(tarxeta, EscenasRepositorio.sync('curso_2_3')!.da(10, 3)!);
       expect(erroresDe(tester), isEmpty);
     });
 
@@ -177,12 +182,7 @@ void main() {
       await pintar(tester, casa(DateTime(2026, 8, 3)));
       await abrirPalabras(tester);
       final tarxeta = find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar'));
-      for (final p
-          in repo.cursoTprSync('curso_2_3')!.planDoDia(9, 1, 1)!.newWords) {
-        expect(find.descendant(of: tarxeta, matching: find.text(p.en)),
-            findsOneWidget,
-            reason: p.en);
-      }
+      escenaVisible(tarxeta, EscenasRepositorio.sync('curso_2_3')!.da(9, 1)!);
       expect(erroresDe(tester), isEmpty);
     });
   }
@@ -250,13 +250,12 @@ Future<void> comprobar(
   final nucleo = repo.nucleoSync(repo.unidadeDoMesSync(curso, 10)!);
   expect(nucleo, isNotEmpty);
 
-  // O-20261101-1: en casa y en el aula, lo complementario va plegado.
-  if (find.byKey(const Key('hoxe_complementario')).evaluate().isNotEmpty ||
-      find.byKey(const Key('hoxe_familias')).evaluate().isNotEmpty ||
-      find.byKey(const Key('hoxe_docentes')).evaluate().isNotEmpty) {
-    await Pasarela.abrirMaisParaCasa(tester);
-  }
-  await tester.dragUntilVisible(tarxeta, lista, const Offset(0, -150));
+  // O-20261221-3: en casa y en el aula, las palabras van en su tarjeta.
+  expect(lista, findsOneWidget);
+  await Pasarela.abrirTarxeta(tester, 'palabras');
+  expect(
+      find.byKey(const ValueKey('pantalla_tarxeta_palabras')), findsOneWidget);
+  await tester.ensureVisible(tarxeta);
   await tester.pumpAndSettle();
   final enTarxeta = find.descendant(
       of: tarxeta, matching: find.byKey(const Key('nucleo_de_hoxe')));
@@ -267,36 +266,45 @@ Future<void> comprobar(
         reason: p.en);
   }
 
-  final plan = repo.cursoTprSync(curso)!.planDoDia(10, 3, 1)!;
-  final nova = plan.newWords.first.en;
-  expect(find.descendant(of: tarxeta, matching: find.text(nova)), findsNothing,
-      reason: 'As do día van pregadas.');
+  // O-20261217-2: de 2 a 6, las palabras de hoy son las de la escena. En
+  // casa, a la vista; en el aula, plegadas bajo el núcleo.
+  final escena = EscenasRepositorio.sync(curso)!.da(10, 3)!;
+  final escenaNaTarxeta =
+      find.descendant(of: tarxeta, matching: find.byType(PalabrasEscenaSemana));
+  final pliegue = find.descendant(
+      of: tarxeta, matching: find.byKey(const Key('abrir_palabras_do_dia')));
+  if (pliegue.evaluate().isEmpty) {
+    escenaVisible(tarxeta, escena);
+    return;
+  }
+  expect(escenaNaTarxeta, findsNothing, reason: 'As do día van pregadas.');
   expect(
       find.descendant(
           of: tarxeta,
           matching: find.text(gl ? 'PALABRAS DE HOXE' : 'PALABRAS DE HOY')),
       findsOneWidget);
+  await tester.ensureVisible(pliegue);
+  await tester.pumpAndSettle();
+  await tester.tap(pliegue);
+  await tester.pumpAndSettle();
+  escenaVisible(tarxeta, escena);
+}
 
-  // O-20261109-4 (ACOPROS): en 0-2, las palabras de la semana del proyecto.
-  if (find
-      .descendant(
-          of: tarxeta,
-          matching: find.byKey(const Key('palabras_proxecto_0_2'),
-              skipOffstage: false),
-          skipOffstage: false)
-      .evaluate()
-      .isNotEmpty) {
-    return;
-  }
-  final abrir = find.descendant(
-      of: tarxeta, matching: find.byKey(const Key('abrir_palabras_do_dia')));
-  await tester.ensureVisible(abrir);
-  await tester.pumpAndSettle();
-  await tester.tap(abrir);
-  await tester.pumpAndSettle();
-  for (final p in plan.newWords) {
+/// Que la tarjeta enseñe las palabras de la escena de la semana, todas.
+void escenaVisible(Finder tarxeta, EscenaSemana escena) {
+  final bloque =
+      find.descendant(of: tarxeta, matching: find.byType(PalabrasEscenaSemana));
+  expect(bloque, findsOneWidget, reason: escena.id);
+  // Las del foco de la escena, cada una con su voz.
+  final foco = escena.focoConCupo(null);
+  expect(foco, isNotEmpty, reason: escena.id);
+  for (final p in foco) {
     expect(
-        find.descendant(of: tarxeta, matching: find.text(p.en)), findsOneWidget,
-        reason: p.en);
+        find.descendant(
+            of: bloque,
+            matching: find.byWidgetPredicate(
+                (w) => w is BotonEscuchar && w.texto == p.en)),
+        findsWidgets,
+        reason: '${escena.id}: ${p.en}');
   }
 }

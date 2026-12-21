@@ -203,15 +203,19 @@ void main() {
     testWidgets('«Hoxe» de la docente trae la sesión el día que le toca',
         (tester) async {
       await pintar(tester, hoxe(DateTime(2026, 12, 9)));
-      // O-20261101-1: el material del día va plegado al final.
-      await Pasarela.abrirMaisParaCasa(tester);
-      final fila = find.byKey(const ValueKey('fila_steam_I4-OPTICA-001'));
-      await tester.dragUntilVisible(
-          fila, find.byKey(const Key('hoxe_docentes')), const Offset(0, -200));
+      // O-20261221-3: la sesión STEAM del día, en su tarjeta de Hoy.
+      final fila = find.byKey(const ValueKey('tarxeta_steam'));
+      await tester.scrollUntilVisible(fila, 300,
+          scrollable: find.byType(Scrollable).first);
       await tester.pumpAndSettle();
-      expect(fila, findsOneWidget);
-      expect(find.text('A sesión STEAM de hoxe'), findsOneWidget);
-      expect(find.text('Sombras grandes e pequenas'), findsOneWidget);
+      expect(
+          find.descendant(
+              of: fila, matching: find.text('A sesión STEAM de hoxe')),
+          findsOneWidget);
+      expect(
+          find.descendant(
+              of: fila, matching: find.text('Sombras grandes e pequenas')),
+          findsOneWidget);
       await verYTocar(tester, fila);
       final sesion = tester.widget<SteamSesionGuiadaScreen>(
           find.byType(SteamSesionGuiadaScreen));
@@ -222,23 +226,21 @@ void main() {
     testWidgets('«Hoxe» de la docente no la trae el día siguiente',
         (tester) async {
       await pintar(tester, hoxe(DateTime(2026, 12, 10)));
-      await Pasarela.abrirMaisParaCasa(tester);
-      expect(find.byKey(const Key('hoxe_aula_asemblea'), skipOffstage: false),
-          findsOneWidget);
-      // Hasta el final de la lista: lo que no se ha construido no se busca.
-      // Ata a fila de ciencia: a tarxeta do plan curricular (F11) fai a
-      // lista máis longa.
-      await tester.scrollUntilVisible(
-          find.byKey(const ValueKey('hoxe_aula_ciencia')), 400,
-          scrollable: find.descendant(
-              of: find.byKey(const Key('hoxe_docentes')),
-              matching: find.byType(Scrollable)));
+      // O-20261221-3: la asamblea y la ciencia, en sus tarjetas de Hoy.
+      final ciencia = find.byKey(const ValueKey('tarxeta_steam'));
+      await tester.scrollUntilVisible(ciencia, 300,
+          scrollable: find.byType(Scrollable).first);
       await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('tarxeta_asemblea')), findsOneWidget);
       expect(find.byType(FilaSteamDoDia), findsNothing);
+      expect(
+          find.descendant(
+              of: ciencia, matching: find.text('A sesión STEAM de hoxe')),
+          findsNothing);
       // En su lugar, cuándo fue: la docente sabe que ya pasó.
       expect(
           find.descendant(
-              of: find.byKey(const ValueKey('hoxe_aula_ciencia')),
+              of: ciencia,
               matching: find.text('Foi o mércores da semana 2 de decembro')),
           findsOneWidget);
     });
@@ -570,11 +572,10 @@ void main() {
             ),
             escala,
           );
-          // O-20261101-1: el material del día va plegado al final.
-          await Pasarela.abrirMaisParaCasa(tester);
-          final fila = find.byType(FilaSteamDoDia);
-          await tester.dragUntilVisible(fila,
-              find.byKey(const Key('hoxe_docentes')), const Offset(0, -200));
+          // O-20261221-3: la sesión STEAM del día, en su tarjeta de Hoy.
+          final fila = find.byKey(const ValueKey('tarxeta_steam'));
+          await tester.scrollUntilVisible(fila, 300,
+              scrollable: find.byType(Scrollable).first);
           await tester.pumpAndSettle();
           expect(fila, findsOneWidget);
           expect(errores(tester), isEmpty);

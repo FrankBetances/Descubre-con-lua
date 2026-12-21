@@ -125,31 +125,73 @@ class Pasarela {
   /// O-20261028-4: en Hoxe de la casa, lo complementario va plegado en «Máis
   /// para casa». Lo abre una vez (si ya está abierto, no hace nada).
   static Future<void> abrirMaisParaCasa(WidgetTester tester) async {
-    // Solo en Hoy, de casa o del aula: en otra pantalla no hay pliegue.
-    if (find.byKey(const Key('hoxe_familias')).evaluate().isEmpty &&
-        find.byKey(const Key('hoxe_docentes')).evaluate().isEmpty) {
-      return;
-    }
-    final mais = find.byKey(const Key('hoxe_complementario'));
-    if (mais.evaluate().isEmpty) {
-      await tester.scrollUntilVisible(mais, 400,
+    // O-20261221-3: ya no hay «Más para casa» plegado; cada cosa es una
+    // tarjeta (abrirTarxeta).
+  }
+
+  /// O-20261221-3: en Hoy, de casa o del aula, lo que no es el camino de
+  /// Lúa va en tarjetas. Baja hasta la tarjeta `tarxeta_<id>` y la toca:
+  /// abre su pantalla o la pantalla a la que lleva.
+  static Future<void> abrirTarxeta(WidgetTester tester, String id) async {
+    final t = find.byKey(ValueKey('tarxeta_$id'));
+    await tester.scrollUntilVisible(t, 300,
+        scrollable: find.byType(Scrollable).first);
+    await tester.ensureVisible(t);
+    await tester.pumpAndSettle();
+    await tester.tap(t);
+    await asentar(tester);
+  }
+
+  /// O-20261221-3: toca, una a una, todas las tarjetas de Hoy y exige que
+  /// cada una abra una pantalla encima (la suya o la que lleva), que tape
+  /// las tarjetas. Vuelve a Hoy después de cada una. Devuelve los ids.
+  static Future<List<String>> tocarTodasAsTarxetas(WidgetTester tester) async {
+    final mosaico = find.byKey(const Key('mosaico_tarxetas'));
+    await tester.scrollUntilVisible(mosaico, 300,
+        scrollable: find.byType(Scrollable).first);
+    final ids = [
+      for (final e in find
+          .descendant(
+              of: mosaico,
+              matching: find.byWidgetPredicate((w) =>
+                  w is InkWell &&
+                  w.key is ValueKey<String> &&
+                  (w.key! as ValueKey<String>).value.startsWith('tarxeta_')))
+          .evaluate())
+        ((e.widget.key! as ValueKey<String>).value).substring(8),
+    ];
+    for (final id in ids) {
+      final t = find.byKey(ValueKey('tarxeta_$id'));
+      await tester.scrollUntilVisible(t, 300,
           scrollable: find.byType(Scrollable).first);
+      await tester.ensureVisible(t);
+      await tester.pumpAndSettle();
+      final navegador = Navigator.of(tester.element(mosaico));
+      await tester.tap(t);
+      // Hay pantallas con animación sin fin (Lúa respira): fotogramas
+      // contados, sin esperar a que todo se pare.
+      await _fotogramas(tester);
+      expect(t.hitTestable(), findsNothing,
+          reason: 'a tarxeta $id non abre nada á vista');
+      navegador.pop();
+      await _fotogramas(tester);
+      expect(t.hitTestable(), findsOneWidget, reason: 'volver de $id');
     }
-    // Ya abierto: en casa se ve el código; en el aula, el material del día.
-    for (final k in [
-      'hoxe_codigo_escola',
-      'hoxe_aula_palabras',
-      'boton_asemblea_de_hoxe',
-      'hoxe_aula_sen_asemblea',
-    ]) {
-      if (find.byKey(Key(k), skipOffstage: false).evaluate().isNotEmpty) {
-        return;
-      }
+    return ids;
+  }
+
+  static Future<void> _fotogramas(WidgetTester tester) async {
+    for (var i = 0; i < 8; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 40)));
     }
-    await tester.ensureVisible(mais);
-    await tester.pumpAndSettle();
-    await tester.tap(mais);
-    await tester.pumpAndSettle();
+  }
+
+  /// Vuelve de la pantalla de una tarjeta a Hoy.
+  static Future<void> volverDaTarxeta(WidgetTester tester) async {
+    await tester.tap(find.byKey(const ValueKey('boton_atras')).last);
+    await asentar(tester);
   }
 
   Future<void> cargar() async {

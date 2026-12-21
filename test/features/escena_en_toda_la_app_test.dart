@@ -147,15 +147,16 @@ void main() {
         );
         await esperar(tester);
 
-        tarxetaConPreguntas(const Key('hoxe_escena_semana'), e);
         // La cabecera del camino lleva el tema de la escena y su STEAM.
         expect(find.text(e.tema.es), findsWidgets);
-        // Las palabras de hoy, en Más material, son las de la escena.
-        await Pasarela.abrirMaisParaCasa(tester);
-        await tester.scrollUntilVisible(
-            find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar')), 300,
-            scrollable: find.byType(Scrollable).first);
-        await Pasarela.asentar(tester);
+        // O-20261221-3: la escena, en su tarjeta de Hoy.
+        await Pasarela.abrirTarxeta(tester, 'escena');
+        tarxetaConPreguntas(const Key('hoxe_escena_semana'), e);
+        await Pasarela.volverDaTarxeta(tester);
+        // Las palabras de hoy, en su tarjeta, son las de la escena.
+        final nombra =
+            find.textContaining('scena «${e.tema.es}»', skipOffstage: false);
+        await Pasarela.abrirTarxeta(tester, 'palabras');
         expect(
             find.byKey(const Key('palabras_escena_semana'),
                 skipOffstage: false),
@@ -163,11 +164,12 @@ void main() {
         expect(
             find.byKey(Key('palabra_escena_${e.centro}'), skipOffstage: false),
             findsOneWidget);
+        var nombran = nombra.evaluate().length;
+        await Pasarela.volverDaTarxeta(tester);
         // El núcleo y las rutinas de casa nombran la escena.
-        expect(
-          find.textContaining('scena «${e.tema.es}»'),
-          findsAtLeastNWidgets(2),
-        );
+        await Pasarela.abrirTarxeta(tester, 'semana');
+        nombran += nombra.evaluate().length;
+        expect(nombran, greaterThanOrEqualTo(2), reason: e.id);
       });
 
       testWidgets('la lección de la semana empieza por la escena',
@@ -232,7 +234,6 @@ void main() {
           ),
         );
         await esperar(tester);
-        tarxetaConPreguntas(const Key('hoxe_aula_escena'), e);
         // El camino del aula lleva el tema de la escena.
         expect(
           find.descendant(
@@ -241,6 +242,9 @@ void main() {
           ),
           findsOneWidget,
         );
+        // O-20261221-3: la escena, en su tarjeta de Hoy.
+        await Pasarela.abrirTarxeta(tester, 'escena');
+        tarxetaConPreguntas(const Key('hoxe_aula_escena'), e);
       });
 
       testWidgets('Estimulación trae la escena de la semana', (tester) async {

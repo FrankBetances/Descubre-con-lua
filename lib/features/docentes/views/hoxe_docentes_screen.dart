@@ -14,6 +14,7 @@ import '../../../core/localization/localized_string.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
+import '../../../core/widgets/mosaico_tarxetas.dart';
 import '../../../data/models/asamblea_segundo_ciclo_model.dart';
 import '../../../data/models/cuento_model.dart';
 import '../../../data/models/dinamica_model.dart';
@@ -29,7 +30,6 @@ import '../../familias/widgets/selector_idade.dart';
 import '../../juega/widgets/aula_ciclo_panel.dart' show nomeDoMes;
 import '../../premios/premios_repository.dart';
 import '../../leccions/widgets/leccion_da_semana.dart';
-import '../../../core/brand/lamina_vector.dart';
 import '../../../core/brand/lua_valeria.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../criancas/xogo_lua.dart';
@@ -86,7 +86,6 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
 
   /// O-20261201-2: la lección de la semana (en 0-2, el proyecto del mes),
   /// plegada dentro del tercer botón grande.
-  bool _leccionAberta = false;
   Cuento? _conto;
   DinamicaPedagogica? _dinamica;
   SteamUnit? _steam;
@@ -292,6 +291,19 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
     );
   }
 
+  /// O-20261221-3: abre el contenido de una tarjeta de Hoy en su pantalla.
+  void _abrirTarxeta(String id, String titulo, WidgetBuilder corpo) {
+    abrirPantallaTarxeta(
+      context,
+      id: id,
+      titulo: titulo,
+      language: widget.language,
+      onLanguageChanged: widget.onLanguageChanged,
+      corpo: corpo,
+      escoitar: widget.calendario,
+    ).then((_) => mounted ? setState(() {}) : null);
+  }
+
   @override
   Widget build(BuildContext context) {
     final lang = widget.language;
@@ -412,310 +424,332 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
               audioService: widget.audioService,
               agora: widget.agora,
             ),
-            // O-20261217-2: de 2 a 6, la escena de la semana a la vista, para
-            // la asamblea: sus palabras, cómo se conectan y sus preguntas.
-            if (escenaAula case final escena?) ...[
-              const SizedBox(height: 14),
-              EscenaDaSemanaCard(
-                key: const Key('hoxe_aula_escena'),
-                escena: escena,
-                language: lang,
-                audioService: widget.audioService,
-                conPreguntas: true,
-              ),
-            ],
-            const SizedBox(height: 16),
-            _BotonGrande(
-              claveFila: const Key('paso_sesion45'),
-              lamina: 'ico_programacion',
-              titulo: NomesDocentes.botonSesion45.resolve(lang),
-              di: NomesDocentes.botonSesion45Di.resolve(lang),
-              onTap: () => Navigator.of(context).push(RutaLua(
-                de: context,
-                builder: (_) => Sesion45Screen(
-                  repository: widget.repository,
-                  cursoId: widget.cursoId,
-                  mesCalendario: _toca.dia.mesCalendario,
-                  segundoCiclo: !widget.cursoId.startsWith('curso_0_2') &&
-                      !widget.cursoId.startsWith('curso_2_3'),
-                  language: lang,
-                  onLanguageChanged: widget.onLanguageChanged,
-                  audioService: widget.audioService,
-                ),
-              )),
-            ),
-            if (grupo != null) ...[
-              const SizedBox(height: 10),
-              _BotonGrande(
-                claveFila: const Key('paso_asemblea_do_dia'),
-                lamina: 'ico_asembleas',
-                titulo: NomesDocentes.botonAsemblea.resolve(lang),
-                di: NomesDocentes.botonAsembleaDi.resolve(lang),
-                onTap: () => _comezar(grupo),
-              ),
-            ],
-            const SizedBox(height: 10),
-            _BotonGrande(
-              claveFila: const Key('paso_leccion_semana'),
-              lamina: 'ico_contos',
-              titulo: (widget.cursoId == 'curso_0_2'
-                      ? NomesDocentes.botonProxecto
-                      : NomesDocentes.botonLeccion)
-                  .resolve(lang),
-              di: (widget.cursoId == 'curso_0_2'
-                      ? NomesDocentes.botonProxectoDi
-                      : NomesDocentes.botonLeccionDi)
-                  .resolve(lang),
-              aberto: _leccionAberta,
-              onTap: () => setState(() => _leccionAberta = !_leccionAberta),
-            ),
-            if (_leccionAberta) ...[
-              const SizedBox(height: 10),
-              LeccionDaSemanaCargada(
-                key: const Key('hoxe_aula_leccion_aberta'),
-                // La escena ya va a la vista, encima (O-20261217-2).
-                conEscena: false,
-                cursoId: widget.cursoId,
-                mesCalendario: _toca.dia.mesCalendario,
-                semana: _toca.dia.semana,
-                dia: _toca.dia.dia,
-                language: lang,
-                audioService: widget.audioService,
-                enAula: true,
-              ),
-            ],
-            const SizedBox(height: 18),
-            Material(
-              color: Colors.white,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-                side: const BorderSide(color: AppTheme.border),
-              ),
-              clipBehavior: Clip.antiAlias,
-              child: ExpansionTile(
-                key: const Key('hoxe_complementario'),
-                title: Text(
-                  isGl ? 'Máis material do día' : 'Más material del día',
-                  key: const Key('hoxe_aula_complementario'),
-                  style: const TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                      color: AppTheme.textPrimary),
-                ),
-                subtitle: Text(
-                  isGl
-                      ? 'A asemblea antiga, as palabras do banco e o plan do mes, para consultar.'
-                      : 'La asamblea antigua, las palabras del banco y el plan del mes, para consultar.',
-                  style: const TextStyle(
-                      fontSize: 14, color: AppTheme.textSecondary),
-                ),
-                childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
-                expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  if (grupo != null)
-                    _TarxetaAsemblea(
-                      grupo: grupo,
-                      repository: widget.repository,
-                      toca: _toca,
-                      language: lang,
-                      onComezar: () => _comezar(grupo),
-                    )
-                  else
-                    Container(
-                      key: const Key('hoxe_aula_sen_asemblea'),
-                      padding: const EdgeInsets.all(18),
-                      decoration: BoxDecoration(
-                        color: Colors.white,
-                        borderRadius: BorderRadius.circular(20),
-                        border: Border.all(color: AppTheme.border),
-                      ),
-                      child: Text(
-                        isGl
-                            ? 'Este mes non ten asemblea escrita para este grupo.'
-                            : 'Este mes no tiene asamblea escrita para este grupo.',
-                        style: const TextStyle(
-                          fontSize: 15.5,
-                          color: AppTheme.textSecondary,
-                        ),
+            // O-20261221-3: debajo del camino, todo lo demás en tarjetas
+            // cortas que abren su contenido entero o su pantalla.
+            const SizedBox(height: 14),
+            MosaicoTarxetas(
+              tarxetas: [
+                if (escenaAula case final escena?)
+                  TarxetaHoxe(
+                    id: 'escena',
+                    icono: Icons.landscape_rounded,
+                    titulo:
+                        isGl ? 'A escena da semana' : 'La escena de la semana',
+                    linea: escena.tema.resolve(lang),
+                    onTap: () => _abrirTarxeta(
+                      'escena',
+                      isGl ? 'A escena da semana' : 'La escena de la semana',
+                      (context) => EscenaDaSemanaCard(
+                        key: const Key('hoxe_aula_escena'),
+                        escena: escena,
+                        language: lang,
+                        audioService: widget.audioService,
+                        conPreguntas: true,
                       ),
                     ),
-                  if (plan != null && curso != null && programa != null) ...[
-                    const SizedBox(height: 14),
-                    Card(
-                      key: const Key('hoxe_aula_palabras'),
-                      margin: EdgeInsets.zero,
-                      child: Padding(
-                        padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            // M3.10 (D1): el núcleo del mes delante; las cinco
-                            // del día, plegadas debajo, para que la tarjeta no
-                            // crezca. Sin núcleo leído, la tarjeta de siempre.
-                            if (nucleo.isNotEmpty &&
-                                widget.cursoId != 'curso_0_2') ...[
-                              NucleoDeHoxe(
-                                nucleo: nucleo,
-                                language: lang,
-                                audioService: widget.audioService,
-                              ),
-                              const SizedBox(height: 10),
-                              PalabrasDoDiaPlegadas(
-                                titulo: tituloPalabras,
-                                language: lang,
-                                child: widget.cursoId == 'curso_0_2'
-                                    ? PalabrasProxecto02(
-                                        mesCalendario: _toca.dia.mesCalendario,
-                                        semana: _toca.dia.semana,
-                                        language: lang,
-                                        audioService: widget.audioService,
-                                      )
-                                    : escenaAula != null
-                                        ? PalabrasEscenaSemana(
-                                            escena: escenaAula,
-                                            language: lang,
-                                            audioService: widget.audioService,
-                                          )
-                                        : PalabrasDoDia(
-                                            plan: plan,
-                                            modeloDoDia:
-                                                curso.modelo.dia(_toca.dia.dia),
-                                            semana: curso.semana(
-                                                _toca.dia.mesCalendario,
-                                                _toca.dia.semana),
-                                            language: lang,
-                                            audioService: widget.audioService,
-                                            detalle: false,
-                                          ),
-                              ),
-                            ] else ...[
-                              Text(
-                                tituloPalabras,
-                                style: const TextStyle(
-                                  fontSize: 12.5,
-                                  fontWeight: FontWeight.w800,
-                                  letterSpacing: 0.8,
-                                  color: AppTheme.textSecondary,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
-                              if (widget.cursoId == 'curso_0_2')
-                                PalabrasProxecto02(
-                                  mesCalendario: _toca.dia.mesCalendario,
-                                  semana: _toca.dia.semana,
-                                  language: lang,
-                                  audioService: widget.audioService,
-                                )
-                              else if (escenaAula != null)
-                                PalabrasEscenaSemana(
-                                  escena: escenaAula,
-                                  language: lang,
-                                  audioService: widget.audioService,
-                                )
-                              else
-                                PalabrasDoDia(
-                                  plan: plan,
-                                  modeloDoDia: curso.modelo.dia(_toca.dia.dia),
-                                  semana: curso.semana(_toca.dia.mesCalendario,
-                                      _toca.dia.semana),
-                                  language: lang,
-                                  audioService: widget.audioService,
-                                  detalle: false,
-                                ),
-                            ],
-                            Align(
-                              alignment: Alignment.centerLeft,
-                              child: TextButton(
-                                key: const Key('boton_ver_palabras_do_curso'),
-                                onPressed: () => _verPalabras(programa),
-                                child: Text(isGl
-                                    ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras'
-                                    : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras'),
+                  ),
+                TarxetaHoxe(
+                  id: 'sesion45',
+                  icono: Icons.schedule_rounded,
+                  titulo: NomesDocentes.botonSesion45.resolve(lang),
+                  linea: NomesDocentes.botonSesion45Di.resolve(lang),
+                  onTap: () => Navigator.of(context).push(RutaLua(
+                    de: context,
+                    builder: (_) => Sesion45Screen(
+                      repository: widget.repository,
+                      cursoId: widget.cursoId,
+                      mesCalendario: _toca.dia.mesCalendario,
+                      segundoCiclo: !widget.cursoId.startsWith('curso_0_2') &&
+                          !widget.cursoId.startsWith('curso_2_3'),
+                      language: lang,
+                      onLanguageChanged: widget.onLanguageChanged,
+                      audioService: widget.audioService,
+                    ),
+                  )),
+                ),
+                TarxetaHoxe(
+                  id: 'asemblea',
+                  icono: Icons.groups_rounded,
+                  titulo: NomesDocentes.botonAsemblea.resolve(lang),
+                  linea: grupo != null
+                      ? NomesDocentes.botonAsembleaDi.resolve(lang)
+                      : (isGl
+                          ? 'Este mes non ten asemblea escrita para este grupo.'
+                          : 'Este mes no tiene asamblea escrita para este grupo.'),
+                  onTap: () => _abrirTarxeta(
+                    'asemblea',
+                    NomesDocentes.botonAsemblea.resolve(lang),
+                    (context) => grupo != null
+                        ? _TarxetaAsemblea(
+                            grupo: grupo,
+                            repository: widget.repository,
+                            toca: _toca,
+                            language: lang,
+                            onComezar: () => _comezar(grupo),
+                          )
+                        : Container(
+                            key: const Key('hoxe_aula_sen_asemblea'),
+                            padding: const EdgeInsets.all(18),
+                            decoration: BoxDecoration(
+                              color: Colors.white,
+                              borderRadius: BorderRadius.circular(20),
+                              border: Border.all(color: AppTheme.border),
+                            ),
+                            child: Text(
+                              isGl
+                                  ? 'Este mes non ten asemblea escrita para este grupo.'
+                                  : 'Este mes no tiene asamblea escrita para este grupo.',
+                              style: const TextStyle(
+                                fontSize: 15.5,
+                                color: AppTheme.textSecondary,
                               ),
                             ),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ],
-                  const SizedBox(height: 14),
-                  TarxetaCurricular(
-                    cursoId: widget.cursoId,
-                    mesCalendario: _toca.dia.mesCalendario,
-                    language: lang,
-                    audioService: widget.audioService,
-                    conAccesos: false,
+                          ),
                   ),
-                  PasosDoMes(
-                    cursoId: widget.cursoId,
-                    mesCalendario: _toca.dia.mesCalendario,
-                    semana: _toca.dia.semana,
-                    language: lang,
-                    audioService: widget.audioService,
-                  ),
-                  if (_conto case final conto?) ...[
-                    const SizedBox(height: 6),
-                    _FilaRecurso(
-                      clave: 'hoxe_aula_conto',
-                      icona: Icons.auto_stories_rounded,
-                      rotulo: isGl
-                          ? 'CONTO LONGO DA SEMANA'
-                          : 'CUENTO LARGO DE LA SEMANA',
-                      titulo: conto.titulo.resolve(lang),
-                      onTap: () => _abrirConto(conto),
+                ),
+                TarxetaHoxe(
+                  id: 'leccion',
+                  icono: Icons.menu_book_rounded,
+                  titulo: (widget.cursoId == 'curso_0_2'
+                          ? NomesDocentes.botonProxecto
+                          : NomesDocentes.botonLeccion)
+                      .resolve(lang),
+                  linea: (widget.cursoId == 'curso_0_2'
+                          ? NomesDocentes.botonProxectoDi
+                          : NomesDocentes.botonLeccionDi)
+                      .resolve(lang),
+                  onTap: () => _abrirTarxeta(
+                    'leccion',
+                    (widget.cursoId == 'curso_0_2'
+                            ? NomesDocentes.botonProxecto
+                            : NomesDocentes.botonLeccion)
+                        .resolve(lang),
+                    (context) => LeccionDaSemanaCargada(
+                      // La escena ya va a la vista, encima (O-20261217-2).
+                      conEscena: false,
+                      cursoId: widget.cursoId,
+                      mesCalendario: _toca.dia.mesCalendario,
+                      semana: _toca.dia.semana,
+                      dia: _toca.dia.dia,
+                      language: lang,
+                      audioService: widget.audioService,
+                      enAula: true,
                     ),
-                  ],
-                  if (_dinamica case final d?) ...[
-                    const SizedBox(height: 10),
-                    _FilaRecurso(
-                      clave: 'hoxe_aula_dinamica',
-                      icona: Icons.groups_rounded,
-                      rotulo: 'DINÁMICA · ${d.duracionMinutos} MIN',
-                      titulo: d.titulo.resolve(lang),
-                      onTap: () => Navigator.of(context).push(
-                        RutaLua(
-                          de: context,
-                          builder: (_) => DinamicasScreen(
-                            repository: widget.repository,
-                            audioService: widget.audioService,
-                            initialLanguage: lang,
-                            onLanguageChanged: widget.onLanguageChanged,
+                  ),
+                ),
+                if (plan != null && curso != null && programa != null)
+                  TarxetaHoxe(
+                    id: 'palabras',
+                    icono: Icons.record_voice_over_rounded,
+                    titulo:
+                        isGl ? 'As palabras de hoxe' : 'Las palabras de hoy',
+                    linea: isGl
+                        ? 'O núcleo do mes e as de hoxe, coa súa voz.'
+                        : 'El núcleo del mes y las de hoy, con su voz.',
+                    onTap: () => _abrirTarxeta(
+                      'palabras',
+                      isGl ? 'As palabras de hoxe' : 'Las palabras de hoy',
+                      (context) => Card(
+                        key: const Key('hoxe_aula_palabras'),
+                        margin: EdgeInsets.zero,
+                        child: Padding(
+                          padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              // M3.10 (D1): el núcleo del mes delante; las cinco
+                              // del día, plegadas debajo, para que la tarjeta no
+                              // crezca. Sin núcleo leído, la tarjeta de siempre.
+                              if (nucleo.isNotEmpty &&
+                                  widget.cursoId != 'curso_0_2') ...[
+                                NucleoDeHoxe(
+                                  nucleo: nucleo,
+                                  language: lang,
+                                  audioService: widget.audioService,
+                                ),
+                                const SizedBox(height: 10),
+                                PalabrasDoDiaPlegadas(
+                                  titulo: tituloPalabras,
+                                  language: lang,
+                                  child: widget.cursoId == 'curso_0_2'
+                                      ? PalabrasProxecto02(
+                                          mesCalendario:
+                                              _toca.dia.mesCalendario,
+                                          semana: _toca.dia.semana,
+                                          language: lang,
+                                          audioService: widget.audioService,
+                                        )
+                                      : escenaAula != null
+                                          ? PalabrasEscenaSemana(
+                                              escena: escenaAula,
+                                              language: lang,
+                                              audioService: widget.audioService,
+                                            )
+                                          : PalabrasDoDia(
+                                              plan: plan,
+                                              modeloDoDia: curso.modelo
+                                                  .dia(_toca.dia.dia),
+                                              semana: curso.semana(
+                                                  _toca.dia.mesCalendario,
+                                                  _toca.dia.semana),
+                                              language: lang,
+                                              audioService: widget.audioService,
+                                              detalle: false,
+                                            ),
+                                ),
+                              ] else ...[
+                                Text(
+                                  tituloPalabras,
+                                  style: const TextStyle(
+                                    fontSize: 12.5,
+                                    fontWeight: FontWeight.w800,
+                                    letterSpacing: 0.8,
+                                    color: AppTheme.textSecondary,
+                                  ),
+                                ),
+                                const SizedBox(height: 6),
+                                if (widget.cursoId == 'curso_0_2')
+                                  PalabrasProxecto02(
+                                    mesCalendario: _toca.dia.mesCalendario,
+                                    semana: _toca.dia.semana,
+                                    language: lang,
+                                    audioService: widget.audioService,
+                                  )
+                                else if (escenaAula != null)
+                                  PalabrasEscenaSemana(
+                                    escena: escenaAula,
+                                    language: lang,
+                                    audioService: widget.audioService,
+                                  )
+                                else
+                                  PalabrasDoDia(
+                                    plan: plan,
+                                    modeloDoDia:
+                                        curso.modelo.dia(_toca.dia.dia),
+                                    semana: curso.semana(
+                                        _toca.dia.mesCalendario,
+                                        _toca.dia.semana),
+                                    language: lang,
+                                    audioService: widget.audioService,
+                                    detalle: false,
+                                  ),
+                              ],
+                              Align(
+                                alignment: Alignment.centerLeft,
+                                child: TextButton(
+                                  key: const Key('boton_ver_palabras_do_curso'),
+                                  onPressed: () => _verPalabras(programa),
+                                  child: Text(isGl
+                                      ? 'Ver as ${formatarMiles(programa.totalPalabras)} palabras'
+                                      : 'Ver las ${formatarMiles(programa.totalPalabras)} palabras'),
+                                ),
+                              ),
+                            ],
                           ),
                         ),
                       ),
                     ),
-                  ],
-                  if (_steam case final steam?) ...[
-                    const SizedBox(height: 10),
-                    FilaSteamDoDia(
-                      unidade: steam,
-                      audiencia: SteamAudiencia.aula,
-                      language: lang,
-                      onTap: () => _abrirSteam(steam),
+                  ),
+                TarxetaHoxe(
+                  id: 'mes',
+                  icono: Icons.calendar_month_rounded,
+                  titulo: isGl ? 'O mes' : 'El mes',
+                  linea: isGl
+                      ? 'O que se traballa este mes e os seus pasos.'
+                      : 'Lo que se trabaja este mes y sus pasos.',
+                  onTap: () => _abrirTarxeta(
+                    'mes',
+                    isGl ? 'O mes' : 'El mes',
+                    (context) => Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        TarxetaCurricular(
+                          cursoId: widget.cursoId,
+                          mesCalendario: _toca.dia.mesCalendario,
+                          language: lang,
+                          audioService: widget.audioService,
+                          conAccesos: false,
+                        ),
+                        PasosDoMes(
+                          cursoId: widget.cursoId,
+                          mesCalendario: _toca.dia.mesCalendario,
+                          semana: _toca.dia.semana,
+                          language: lang,
+                          audioService: widget.audioService,
+                        )
+                      ],
                     ),
-                  ] else if (_steamDoCurso case final steam?) ...[
-                    const SizedBox(height: 10),
-                    _FilaRecurso(
-                      clave: 'hoxe_aula_ciencia',
-                      icona: Icons.science_rounded,
-                      rotulo: isGl
-                          ? 'CIENCIA COAS MANS · STEAM'
-                          : 'CIENCIA CON LAS MANOS · STEAM',
-                      titulo: _candoToca(steam.diaNoCalendario!, lang),
-                      onTap: () => _abrirSteam(steam),
+                  ),
+                ),
+                if (_conto case final conto?)
+                  TarxetaHoxe(
+                    id: 'conto',
+                    icono: Icons.auto_stories_rounded,
+                    titulo: isGl
+                        ? 'O conto longo da semana'
+                        : 'El cuento largo de la semana',
+                    linea: conto.titulo.resolve(lang),
+                    onTap: () => _abrirConto(conto),
+                  ),
+                if (_dinamica case final d?)
+                  TarxetaHoxe(
+                    id: 'dinamica',
+                    icono: Icons.directions_run_rounded,
+                    titulo: isGl
+                        ? 'Dinámica · ${d.duracionMinutos} min'
+                        : 'Dinámica · ${d.duracionMinutos} min',
+                    linea: d.titulo.resolve(lang),
+                    onTap: () => Navigator.of(context).push(
+                      RutaLua(
+                        de: context,
+                        builder: (_) => DinamicasScreen(
+                          repository: widget.repository,
+                          audioService: widget.audioService,
+                          initialLanguage: lang,
+                          onLanguageChanged: widget.onLanguageChanged,
+                        ),
+                      ),
                     ),
-                  ],
-                  if (widget.calendario case final cal?) ...[
-                    const SizedBox(height: 18),
-                    ListaDePracticaCard(
-                      store: cal,
-                      perfil: 'aula',
-                      dia: widget.agora ?? DateTime.now(),
-                      language: lang,
+                  ),
+                if (_steam case final steam?)
+                  TarxetaHoxe(
+                    id: 'steam',
+                    icono: Icons.science_rounded,
+                    titulo: isGl
+                        ? 'A sesión STEAM de hoxe'
+                        : 'La sesión STEAM de hoy',
+                    linea: steam.titulo.resolve(lang),
+                    onTap: () => _abrirSteam(steam),
+                  )
+                else if (_steamDoCurso case final steam?)
+                  TarxetaHoxe(
+                    id: 'steam',
+                    icono: Icons.science_rounded,
+                    titulo:
+                        isGl ? 'Ciencia coas mans' : 'Ciencia con las manos',
+                    linea: _candoToca(steam.diaNoCalendario!, lang),
+                    onTap: () => _abrirSteam(steam),
+                  ),
+                if (widget.calendario case final cal?)
+                  TarxetaHoxe(
+                    id: 'practica',
+                    icono: Icons.checklist_rounded,
+                    titulo: 'Lista de práctica',
+                    linea: isGl
+                        ? 'O que fixestes e o que queda.'
+                        : 'Lo que habéis hecho y lo que queda.',
+                    onTap: () => _abrirTarxeta(
+                      'practica',
+                      'Lista de práctica',
+                      (context) => ListaDePracticaCard(
+                        store: cal,
+                        perfil: 'aula',
+                        dia: widget.agora ?? DateTime.now(),
+                        language: lang,
+                      ),
                     ),
-                  ],
-                ],
-              ),
+                  ),
+              ],
             ),
           ],
         ),
@@ -879,80 +913,6 @@ class _TarxetaAsemblea extends StatelessWidget {
   }
 }
 
-/// Una fila que lleva a algo: icono, rótulo, título y flecha.
-class _FilaRecurso extends StatelessWidget {
-  const _FilaRecurso({
-    required this.clave,
-    required this.icona,
-    required this.rotulo,
-    required this.titulo,
-    required this.onTap,
-  });
-
-  final String clave;
-  final IconData icona;
-  final String rotulo;
-  final String titulo;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return Card(
-      margin: EdgeInsets.zero,
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        key: ValueKey(clave),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(14),
-          child: Row(
-            children: [
-              Container(
-                width: 46,
-                height: 46,
-                decoration: BoxDecoration(
-                  color: context.acentoTint,
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                child: Icon(icona, color: context.acento, size: 24),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      rotulo,
-                      style: const TextStyle(
-                        fontSize: 12,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: 0.8,
-                        color: AppTheme.textSecondary,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      titulo,
-                      style: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w800,
-                        color: AppTheme.textPrimary,
-                        height: 1.25,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const Icon(Icons.chevron_right_rounded,
-                  color: AppTheme.textSecondary),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 /// O-20261119-7 (Frank: «quiero el Modo Aula como camino con banner, igual
 /// que el de casa»): la caja verde de la unidad y los cinco días en zigzag,
 /// con Lúa al lado. El día de hoy abre la lección paso a paso, como en casa;
@@ -1060,92 +1020,4 @@ class _CaminoDoAula extends StatelessWidget {
           );
         },
       );
-}
-
-/// O-20261201-2: un botón grande de Modo Aula → Hoy, con su lámina propia
-/// (la familia de ico_estimulacion), el nombre y una línea de qué hay dentro.
-/// Con [aberto] no es null, se pliega y despliega en vez de abrir otra pantalla.
-class _BotonGrande extends StatelessWidget {
-  const _BotonGrande({
-    required this.claveFila,
-    required this.lamina,
-    required this.titulo,
-    required this.di,
-    required this.onTap,
-    this.aberto,
-  });
-
-  final Key claveFila;
-  final String lamina;
-  final String titulo;
-  final String di;
-  final VoidCallback onTap;
-  final bool? aberto;
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      key: claveFila,
-      color: AppTheme.card,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-        side: BorderSide(
-          color: aberto == true ? context.acento : AppTheme.border,
-          width: aberto == true ? 1.5 : 1,
-        ),
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
-          child: Row(
-            children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(14),
-                child: LaminaEscena(clave: lamina, ancho: 56),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      titulo,
-                      style: const TextStyle(
-                        fontFamily: AppTheme.fontTitulos,
-                        fontSize: 19,
-                        fontWeight: FontWeight.w700,
-                        color: AppTheme.textPrimary,
-                        height: 1.2,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      di,
-                      style: const TextStyle(
-                        fontSize: 14.5,
-                        color: AppTheme.textSecondary,
-                        height: 1.35,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              Icon(
-                aberto == null
-                    ? Icons.chevron_right_rounded
-                    : (aberto!
-                        ? Icons.expand_less_rounded
-                        : Icons.expand_more_rounded),
-                color: context.acento,
-                size: 28,
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
 }

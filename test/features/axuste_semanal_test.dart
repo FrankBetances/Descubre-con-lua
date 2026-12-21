@@ -252,11 +252,19 @@ void main() {
       );
       await Pasarela.asentar(tester);
 
+      // O-20261221-3: el ajuste, en la tarjeta de la semana de Hoy.
+      await Pasarela.abrirTarxeta(tester, 'semana');
       final expl = find.byKey(const Key('axuste_semanal_explicacion'));
       expect(expl, findsOneWidget);
       final textExpl = tester.widget<Text>(expl).data!;
       expect(textExpl, isNot(contains('%')));
       expect(textExpl, contains('Uxía'));
+      await Pasarela.volverDaTarxeta(tester);
+      tester
+          .state<ScrollableState>(find.byType(Scrollable).first)
+          .position
+          .jumpTo(0);
+      await tester.pumpAndSettle();
 
       // Abrir hoja del chip y abrir «Tarxeta para a escola».
       await tester.tap(find.byKey(const Key('selector_idade')));

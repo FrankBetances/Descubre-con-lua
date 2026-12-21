@@ -270,9 +270,10 @@ void main() {
             );
 
         Future<void> baixarAsPalabras(WidgetTester tester) async {
-          // O-20261101-1: el material del día va plegado al final.
-          await Pasarela.abrirMaisParaCasa(tester);
-          await tester.dragUntilVisible(palabras, lista, const Offset(0, -150));
+          // O-20261221-3: las palabras, en su tarjeta de Hoy.
+          expect(lista, findsOneWidget);
+          await Pasarela.abrirTarxeta(tester, 'palabras');
+          await tester.ensureVisible(palabras);
           await tester.pumpAndSettle();
         }
 
@@ -388,6 +389,7 @@ void main() {
             compruebaPalabras(
                 palabras, programa.curso(id)!.planDoDia(9, 4, 3)!, lang);
             expect(erroresDe(tester), isEmpty, reason: id);
+            await Pasarela.volverDaTarxeta(tester);
           }
         });
       });
@@ -599,8 +601,8 @@ void main() {
       const hoxe = (mesCalendario: 9, semana: 4, dia: 3);
       final lista = find.byKey(const Key('hoxe_docentes'));
       final palabras = find.byKey(const Key('hoxe_aula_palabras'));
-      await Pasarela.abrirMaisParaCasa(tester);
-      await tester.dragUntilVisible(palabras, lista, const Offset(0, -150));
+      await Pasarela.abrirTarxeta(tester, 'palabras');
+      await tester.ensureVisible(palabras);
       await tester.pumpAndSettle();
       await abrirPliegue(tester, palabras);
       compruebaPalabras(palabras,
@@ -627,6 +629,7 @@ void main() {
       await tester.tap(pechar);
       await tester.pumpAndSettle();
       expect(find.byType(ProxeccionDoCurso), findsNothing);
+      await Pasarela.volverDaTarxeta(tester);
 
       // «Comezar a asemblea»: o grupo elíxese arriba e abre a asemblea DESE
       // grupo, ese día. Un curso de cada ciclo: o de 1.º leva material e
@@ -641,8 +644,8 @@ void main() {
         await tester.pumpAndSettle();
         await tester.tap(find.byKey(ValueKey('idade_$cursoId')));
         await tester.pumpAndSettle();
-        await Pasarela.abrirMaisParaCasa(tester);
-        await tester.dragUntilVisible(palabras, lista, const Offset(0, -150));
+        await Pasarela.abrirTarxeta(tester, 'palabras');
+        await tester.ensureVisible(palabras);
         await tester.pumpAndSettle();
         await abrirPliegue(tester, palabras);
         compruebaPalabras(
@@ -651,14 +654,10 @@ void main() {
                 .curso(cursoId)!
                 .planDoDia(hoxe.mesCalendario, hoxe.semana, hoxe.dia)!,
             lang);
-        // P11: la asamblea va en el material complementario, justo encima
-        // de las palabras: la lista solo mantiene lo que está cerca de la
-        // vista, así que se sube hasta ella.
+        // O-20261221-3: la asamblea, en su tarjeta de Hoy.
+        await Pasarela.volverDaTarxeta(tester);
+        await Pasarela.abrirTarxeta(tester, 'asemblea');
         final iniciar = find.byKey(const Key('boton_asemblea_de_hoxe'));
-        await tester.scrollUntilVisible(iniciar, -200,
-            scrollable: find
-                .descendant(of: lista, matching: find.byType(Scrollable))
-                .first);
         await tester.ensureVisible(iniciar);
         await tester.pumpAndSettle();
         await tester.tap(iniciar);
@@ -681,6 +680,7 @@ void main() {
         tester.state<NavigatorState>(find.byType(Navigator).first).pop();
         await tester.pumpAndSettle();
         expect(find.byType(AsambleaPlayerScreen), findsNothing);
+        await Pasarela.volverDaTarxeta(tester);
       }
     });
 
@@ -700,9 +700,8 @@ void main() {
         tamano: const Size(400, 2600),
       );
       final tarxeta = find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar'));
-      await Pasarela.abrirMaisParaCasa(tester);
-      await tester.scrollUntilVisible(tarxeta, 200,
-          scrollable: find.byType(Scrollable).first);
+      await Pasarela.abrirTarxeta(tester, 'palabras');
+      await tester.ensureVisible(tarxeta);
       await tester.pumpAndSettle();
       expect(tarxeta, findsOneWidget);
       final hoxe = diaDoCursoParaHoxe().dia;

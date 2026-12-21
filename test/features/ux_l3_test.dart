@@ -11,6 +11,7 @@ import 'package:descubre_con_lua/core/theme/app_theme.dart';
 import 'package:descubre_con_lua/data/models/calendario_model.dart';
 import 'package:descubre_con_lua/features/cuentos/views/cuentos_list_screen.dart';
 import 'package:descubre_con_lua/features/familias/portal_familias_screen.dart';
+import 'package:descubre_con_lua/features/familias/views/codigo_da_escola_screen.dart';
 import 'package:descubre_con_lua/features/familias/views/hoxe_familias_screen.dart';
 import 'package:descubre_con_lua/features/familias/views/xogo_de_hoxe_screen.dart';
 
@@ -76,23 +77,39 @@ void main() {
         w.key == const Key('leccion_cabeceira') ||
         w.key == const Key('proxecto_0_2'),
   );
+  // O-20261221-3: la lección entera es una tarjeta de Hoy; se abre en su
+  // pantalla.
+  Future<void> volverAHoxe(WidgetTester tester) async {
+    while (find
+        .byWidgetPredicate((w) =>
+            w.key is ValueKey<String> &&
+            (w.key as ValueKey<String>).value.startsWith('pantalla_tarxeta_'))
+        .evaluate()
+        .isNotEmpty) {
+      await Pasarela.volverDaTarxeta(tester);
+    }
+  }
+
   Future<void> verLeccion(WidgetTester tester) async {
+    await volverAHoxe(tester);
+    await Pasarela.abrirTarxeta(tester, 'leccion');
     await tester.scrollUntilVisible(
       leccion,
       300,
-      scrollable: find.byType(Scrollable).first,
+      scrollable: find.byType(Scrollable).last,
     );
     await tester.pumpAndSettle();
   }
 
   // P11: el juego de tres minutos, en el material complementario.
   Future<void> irAoXogo(WidgetTester tester) async {
-    await Pasarela.abrirMaisParaCasa(tester);
+    await volverAHoxe(tester);
+    await Pasarela.abrirTarxeta(tester, 'xogo');
     final comezar = find.byKey(const Key('hoxe_comezar'));
     await tester.scrollUntilVisible(
       comezar,
       300,
-      scrollable: find.byType(Scrollable).first,
+      scrollable: find.byType(Scrollable).last,
     );
     await tester.ensureVisible(comezar);
     await tester.pumpAndSettle();
@@ -132,16 +149,16 @@ void main() {
       expect(xogo, contains('«$conto»'));
       // Un solo botón principal: «Comezar».
       expect(find.byKey(const Key('hoxe_comezar')), findsOneWidget);
+      // O-20261221-3: el cuento es una tarjeta de Hoy con su título.
+      await volverAHoxe(tester);
+      final tarxetaConto = find.byKey(const ValueKey('tarxeta_conto'));
       await tester.scrollUntilVisible(
-        find.byKey(const Key('hoxe_conto_da_semana')),
+        tarxetaConto,
         200,
         scrollable: find.byType(Scrollable).first,
       );
       expect(
-        find.descendant(
-          of: find.byKey(const Key('hoxe_conto_da_semana')),
-          matching: find.text(conto),
-        ),
+        find.descendant(of: tarxetaConto, matching: find.text(conto)),
         findsOneWidget,
       );
     });
@@ -246,35 +263,51 @@ void main() {
       },
     );
 
-    testWidgets('«Máis para casa» vai pregado, ao final (${lang.code})', (
-      tester,
-    ) async {
+    testWidgets(
+        'O-20261221-3 · Hoxe en tarxetas, sen lista longa (${lang.code})',
+        (tester) async {
       await abrirPortal(tester, lang, agora: venres);
-      final mais = find.byKey(const Key('hoxe_complementario'));
-      await tester.scrollUntilVisible(
-        mais,
-        300,
-        scrollable: find.byType(Scrollable).first,
-      );
-      // Debajo de la lección (en 0-2, el proyecto del mes): lo último de Hoy.
-      final guia = find.byKey(const Key('proxecto_0_2'));
-      expect(
-        tester.getTopLeft(mais).dy,
-        greaterThan(tester.getTopLeft(guia).dy),
-      );
-      // Plegado: el juego y el código no están hasta que se abre.
-      for (final k in ['hoxe_comezar', 'hoxe_codigo_escola']) {
-        expect(
-          find.byKey(Key(k), skipOffstage: false),
-          findsNothing,
-          reason: k,
-        );
+      // Ya no hay «Máis para casa» plegado ni bloques largos abiertos en Hoy.
+      expect(find.byKey(const Key('hoxe_complementario')), findsNothing);
+      for (final k in [
+        'hoxe_comezar',
+        'hoxe_codigo_escola',
+        'proxecto_0_2',
+        'tarxeta_ingles_de_hoxe_fogar',
+      ]) {
+        expect(find.byKey(Key(k), skipOffstage: false), findsNothing,
+            reason: k);
       }
-      await Pasarela.abrirMaisParaCasa(tester);
+      // Debajo del camino de Lúa, las tarjetas.
+      final mosaico = find.byKey(const Key('mosaico_tarxetas'));
+      await tester.scrollUntilVisible(mosaico, 300,
+          scrollable: find.byType(Scrollable).first);
       expect(
-        find.byKey(const Key('hoxe_codigo_escola'), skipOffstage: false),
-        findsOneWidget,
+        tester.getTopLeft(mosaico).dy,
+        greaterThan(
+            tester.getTopLeft(find.byKey(const Key('learn_nodo_4'))).dy),
       );
+      for (final id in ['xogo', 'sesion', 'leccion', 'mes', 'codigo']) {
+        expect(find.byKey(ValueKey('tarxeta_$id'), skipOffstage: false),
+            findsOneWidget,
+            reason: id);
+      }
+      // Tocar una tarjeta abre su contenido entero, a la vista.
+      await Pasarela.abrirTarxeta(tester, 'xogo');
+      expect(
+          find.byKey(const ValueKey('pantalla_tarxeta_xogo')), findsOneWidget);
+      expect(find.byKey(const Key('hoxe_xogo')), findsOneWidget);
+      await Pasarela.volverDaTarxeta(tester);
+      await Pasarela.abrirTarxeta(tester, 'codigo');
+      expect(find.byType(CodigoDaEscolaScreen), findsOneWidget);
+    });
+
+    testWidgets(
+        'O-20261221-3 · cada tarxeta de Hoxe da casa abre o seu (${lang.code})',
+        (tester) async {
+      await abrirPortal(tester, lang, agora: venres);
+      final ids = await Pasarela.tocarTodasAsTarxetas(tester);
+      expect(ids, containsAll(['xogo', 'sesion', 'leccion', 'mes', 'codigo']));
     });
 
     testWidgets(
@@ -284,12 +317,12 @@ void main() {
         // viernes; en «Máis para casa» salen las palabras de la semana del
         // proyecto.
         await abrirPortal(tester, lang, agora: venres);
-        await Pasarela.abrirMaisParaCasa(tester);
+        await Pasarela.abrirTarxeta(tester, 'palabras');
         final tarxeta = find.byKey(const Key('tarxeta_ingles_de_hoxe_fogar'));
         await tester.scrollUntilVisible(
           tarxeta,
           200,
-          scrollable: find.byType(Scrollable).first,
+          scrollable: find.byType(Scrollable).last,
         );
         await tester.pumpAndSettle();
         expect(
@@ -374,6 +407,7 @@ void main() {
       final antes = texto(tester, 'hoxe_xogo_texto');
       // O-20261221-2: en 0 a 2 la tarjeta sigue igual, sin los pasos.
       expect(find.byKey(const Key('hoxe_xogo_paso_1')), findsNothing);
+      await volverAHoxe(tester);
       await tester.drag(find.byType(Scrollable).first, const Offset(0, 30000));
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('selector_idade')));
@@ -412,6 +446,7 @@ void main() {
 
       // Explorar → Contos abre en esa edad, con el cuento de la semana
       // delante.
+      await volverAHoxe(tester);
       await tester.tap(find.byKey(const Key('pestana_explorar')));
       await Pasarela.asentar(tester);
       await tester.tap(find.byKey(const ValueKey('explorar_contos')));
