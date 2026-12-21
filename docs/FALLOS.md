@@ -314,3 +314,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Frank ordenó hacer las tareas de una en una, cerrando cada una antes de la siguiente. Durante una semana Claude Code abrió varias órdenes a la vez (Hoy en tarjetas, lecciones, plan curricular, repaso), arregló lo que iba fallando en cada una y no cerró las de las 3569 palabras. Frank: «no puedes pasar a una tarea sin haber finalizado la siguiente es obligatorio, si no pon algún Hook pero está prohibido que siga pasando». Lo hizo Claude Code.
 - Causa raíz: nada decía cuál era la tarea en curso ni impedía hacer commits de otra mientras esa seguía abierta.
 - Guarda: tools/check_tarea_en_curso.py (en tools/gates.sh) y tools/git-hooks/commit-msg: docs/PENDIENTES.md lleva «En curso: O-…»; el commit que no nombra esa orden no entra, y la línea no puede cambiar a otra orden mientras la que se deja no esté cumplida. El hook de sesión que lo pararía antes del commit vive en la carpeta de hooks de Claude Code, que solo escribe Frank.
+
+## F-20261221-3 · Tomó «todas las tareas» por solo las tareas numeradas
+- Qué pasó: Frank ordenó «termina todas las tareas». Claude Code respondió con un plan que solo cubría las tareas 11 a 16 de docs/PENDIENTES.md y dejaba fuera los criterios abiertos de las demás órdenes y los defectos abiertos. Frank: «yo no te dije que terminara una y otra no te dije que termine todas las tareas pendientes». Lo hizo Claude Code.
+- Causa raíz: docs/PENDIENTES.md solo listaba una parte de lo abierto, y Claude Code tomó esa parte por el todo.
+- Guarda: tools/check_pendientes_completos.py (en tools/gates.sh): falla si una orden abierta de docs/ORDENES.md no sale en docs/PENDIENTES.md.

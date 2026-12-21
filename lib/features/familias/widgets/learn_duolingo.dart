@@ -25,6 +25,7 @@ import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import 'paso_escoita.dart';
 import '../../leccions/widgets/lua_pregunta.dart';
+import 'actividad_lua_preguntas.dart';
 
 /// La pantalla «Learn» de duolingo-clone, copiada (O-20261109-5).
 ///
@@ -327,6 +328,29 @@ class CaminoNodos extends StatelessWidget {
     this.escena,
   });
 
+  List<Widget> _actividadesLua(EscenaSemana e, int dia) {
+    final delDia = e.paraElDia(dia);
+    final tramos = repartirPreguntas(delDia.cadena, actividadesLuaDelDia);
+    var desde = 0;
+    return [
+      for (final (i, t) in tramos.indexed)
+        () {
+          final w = ActividadLuaPreguntas(
+            escena: delDia,
+            numero: i + 1,
+            total: tramos.length,
+            preguntas: t,
+            desde: desde,
+            totalCadena: delDia.cadena.length,
+            language: language,
+            audioService: audioService,
+          );
+          desde += t.length;
+          return w;
+        }(),
+    ];
+  }
+
   static double sangria(int i) {
     final c = i % 8;
     final int n;
@@ -392,6 +416,10 @@ class CaminoNodos extends StatelessWidget {
                       language: language,
                       audioService: audioService,
                     ),
+                  // O-20261221-11: las preguntas del día van dentro de las
+                  // actividades con Lúa, en orden y enteras.
+                  if (escena != null)
+                    ..._actividadesLua(escena!, (actual + 1).clamp(1, 5)),
                   for (var i = 0; i < etiquetas.length; i++)
                     Padding(
                       padding: EdgeInsets.only(top: i == 0 ? 4 : 1),

@@ -1182,16 +1182,31 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
 
-## O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear
+## O-20261221-12 · Terminar todas las órdenes abiertas, revisión automática al final, corregir y lanzar los builds de Android e iOS
 
 Estado: abierta
+> (21/12/2026) «Lo que estás poniendo de primero está mal, hay que terminar todas las tareas yo no te dije que terminara una y otra no te dije que termine todas las tareas pendientes»
+> (21/12/2026) «Yo no quiero comprobar nada contigo tú termina el trabajo completo, sin atajos sin hacer trampas, sin engañarme, cuando completes todas las tareas ejecutas, revisión de forma automática y corrige los errores, luego que estén corregidos los errores se lanzan todos los builds, de forma automática, quiero una copia en iOS y una copia para Android funcional Esta noche ya»
+Fuente: docs/PENDIENTES.md (tareas 12 a 19 y la lista de todas las órdenes abiertas) y docs/DEFECTOS_ABIERTOS.md.
+- [ ] Cada orden abierta de docs/PENDIENTES.md queda cumplida con su evidencia en este fichero, salvo los criterios que solo se cierran con build, subida o el móvil de Frank
+- [ ] docs/DEFECTOS_ABIERTOS.md sin ningún defecto abierto
+- [ ] Revisión automática final: flutter test entero, tools/gates.sh y generadores en verde en local
+- [ ] Subido a main con tools/subir_a_main.sh y lanzados los builds: APK y AAB de Android y iOS en TestFlight, con sus runs en verde
+
+## O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear
+
+Estado: cumplida
 > (17/12/2026) «No entiendes que la puta actividad que tienes puesta y es una única frase joder y te dije que tienen que ser cosas escalonadas con preguntas con lo como lo has hecho con 0-2 años»
 > (20/12/2026, lista de docs/PENDIENTES.md, tarea 11) «Las preguntas integradas en las actividades con Lúa, no en una tarjeta aparte, sin trocear.»
 Fuente: lib/features/leccions/widgets/proxecto_0_2.dart (en 0 a 2 las preguntas van dentro de cada actividad del proyecto); lib/features/familias/widgets/learn_duolingo.dart (actividades de la rueda y EMPEZAR, pasosDaEscena); lib/features/familias/widgets/escena_da_semana_card.dart (hoy las preguntas en una tarjeta aparte); lib/core/curriculum/escenas.dart (cadena, dialogo, paraElDia); trabajo ya hecho en 84f6a602d. Por orden de Frank no se arranca la app ni se hacen capturas: se comprueba con el código y con tests.
-- [ ] Inicio, En casa, Hoy, de 2 a 6 años: cada actividad con Lúa del día lleva dentro sus preguntas de la escena del día (Lúa pregunta, espera y amplía), como cada actividad del proyecto de 0 a 2, y no en una tarjeta aparte
-- [ ] Sin trocear: la cadena de preguntas del día sale entera y en orden dentro de las actividades, sin cortarla en trozos sueltos ni repartirla en tarjetas distintas
-- [ ] Lo mismo en Modo Aula, Hoy, de 2 a 6 años
-- [ ] Un test por edad (2 a 3, 3 a 4, 4 a 5 y 5 a 6), en gallego y castellano, busca cada pregunta del día dentro de la pieza de su actividad con Lúa y comprueba que la cadena está entera y en orden; 0 a 2 sigue igual
+- [x] Inicio, En casa, Hoy, de 2 a 6 años: cada actividad con Lúa del día lleva dentro sus preguntas de la escena del día (Lúa pregunta, espera y amplía), como cada actividad del proyecto de 0 a 2, y no en una tarjeta aparte
+  Evidencia: lib/features/familias/widgets/actividad_lua_preguntas.dart (ActividadLuaPreguntas, Keys actividade_lua_<n> y actividade_lua_<n>_pregunta_<k>), pintada por CaminoNodos en learn_duolingo.dart bajo la escena de la rueda: tres momentos con Lúa, cada pregunta con voz, traducción y «Lúa espera la respuesta y la amplía». test/features/preguntas_actividades_test.dart (19 de 19 en verde). No lo he visto en la app.
+- [x] Sin trocear: la cadena de preguntas del día sale entera y en orden dentro de las actividades, sin cortarla en trozos sueltos ni repartirla en tarjetas distintas
+  Evidencia: repartirPreguntas parte la cadena de paraElDia en tramos seguidos (5, 4 y 4 cuando son 13); el test comprueba en las cuatro edades, todas sus escenas y los cinco días que unidos dan la cadena exacta, y en pantalla que salen enteras y en orden.
+- [x] Lo mismo en Modo Aula, Hoy, de 2 a 6 años
+  Evidencia: hoxe_docentes_screen.dart pasa la escena a CaminoNodos, así que las actividades salen también en el Modo Aula; preguntas_actividades_test.dart cubre aula en las cuatro edades y en gl y es.
+- [x] Un test por edad (2 a 3, 3 a 4, 4 a 5 y 5 a 6), en gallego y castellano, busca cada pregunta del día dentro de la pieza de su actividad con Lúa y comprueba que la cadena está entera y en orden; 0 a 2 sigue igual
+  Evidencia: test/features/preguntas_actividades_test.dart, 19 tests en verde (reparto puro; 2 a 3, 3 a 4, 4 a 5 y 5 a 6 en gl y es, casa y aula; 0 a 2 sin escena ni actividades). La batería entera se corre en la revisión final de todas las tareas, por orden de Frank.
 
 ## O-20261221-10 · Tarea 10: la rueda de Hoy de 2 a 6 años lleva dentro la escena de la semana, con animación, como en 0 a 2
 
@@ -1214,7 +1229,11 @@ Estado: abierta
 > (21/12/2026) «Pero qué estás haciendo? Llevas una semana trabajando y no terminas, debes trabajar en modo orquestador opus dirige y sonnet ejecuta, termina ya joder»
 > (21/12/2026) «Yo hace mucho, y se hace como yo digo que soy el jefe, trabaja en motor orquesta ahora ya»
 > (21/12/2026) «No se lanza nada en paralelo, se hacen una poruna como ordeno y siempre se van a hacer así, no se va a detener el trabajo hasta que no estén completas todas, cuando se completen todas las tareas se lanzan los Build, todo en modo automático, no quiero que me preguntes nada más hasta que esté todo listo, y  está prohibido que lances nada que no esté terminado y que pueda haber en mi móvil para corregir»
-Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez).
+> (21/12/2026) «Lo que estás poniendo de primero está mal, hay que terminar todas las tareas yo no te dije que terminara una y otra no te dije que termine todas las tareas pendientes» (todas = las 20 órdenes abiertas de docs/PENDIENTES.md y los defectos de docs/DEFECTOS_ABIERTOS.md)
+> (21/12/2026) «Yo no quiero comprobar nada contigo tú termina el trabajo completo, sin atajos sin hacer trampas, sin engañarme, cuando completes todas las tareas ejecutas, revisión de forma automática y corrige los errores, luego que estén corregidos los errores se lanzan todos los builds, de forma automática, quiero una copia en iOS y una copia para Android funcional Esta noche ya»
+> (21/12/2026) «Ejecuta mi orden completa ya finaliza esto ya, termina todas las tareas. Cuando termines todas las tareas avisa y comprobamos, pero no separa hasta no terminar todas las tareas ya»
+> (21/12/2026) «haz el trabajo de una puta vez todo y se va a revisar al final no podemos seguir así porque no vamos a acabar nunca, como que se hacen ciento de comprobación y mi permiso de que van a revisar tantas veces para que, a mí termíname el trabajo ya y cuando termines revisa»
+Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez). Desde este mensaje: las tareas 11 a 16 se hacen seguidas, solo código, sin baterías de tests entre una y otra; al final, una sola revisión completa (tests, gates), se arregla lo que salga y se lanzan los builds.
 - [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo
 - [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas
 - [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank

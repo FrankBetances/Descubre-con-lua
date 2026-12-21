@@ -193,6 +193,7 @@ run_gate "English: 4,000 slots, 3,945 distinct words, age-appropriate TPR" \
 # F-20261221-2: una tarea cada vez; la orden en curso no cambia hasta estar cumplida.
 run_gate "One task at a time: the order in progress is closed before the next (F-20261221-2)" \
   python3 tools/check_tarea_en_curso.py
+  python3 tools/check_pendientes_completos.py
 run_gate "TPR word importance scores match tools/tpr_clasificacion.csv (O-20261215-1)" \
   python3 tools/importancia_tpr.py --check
 run_gate "TPR JSONs match tools/tpr_clasificacion.csv in-place with STEAM and zero loss (O-20261215-1)" \
