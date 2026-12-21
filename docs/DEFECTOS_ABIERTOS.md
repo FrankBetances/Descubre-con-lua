@@ -7,6 +7,7 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
+- 21/12/2026. El build 21 de TestFlight (commit 844821479) salió con voces sin grabar en las tres lenguas. En main ya están las castellanas y las inglesas; faltan 4207 gallegas, que genera el run 50903401246 (tools/check_voice_coverage.py).
 
 Cerrados:
 - 20/12/2026. Las semanas de 2 a 6 años llevan las 4 palabras oficiales delante y detrás 20 o 30 palabras viejas de la semana; la lista sigue desordenada. Decisión de Frank pendiente: las viejas a repaso o borradas. · cerrado el 21/12/2026: Frank decidió R-3569, todas entran como nuevas en su semana, ordenadas por importancia; test/data/tpr_3569_todas_test.dart y reordenar_tpr_inplace.py --check.
