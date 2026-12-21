@@ -1,5 +1,14 @@
 # Lúa · Edición Vigo (Flutter) · Notas para Claude Code
 
+## R-3569 · NUNCA SE DEJA FUERA NINGUNA DE LAS 3569 PALABRAS
+
+La dictó Frank el 21/12/2026: «Nunca absolutamente nunca puedes dejar fuera las 3569 palabras, sus conexiones significativas, sus preguntas, sus escenas, sus imágenes, regla suprema que se debe cumplir siempre y entra en todas partes». Manda junto a R∞. Nació de un fallo de Claude Code (docs/FALLOS.md, F-20261221-1): marcó 2889 de las 3569 palabras de 2 a 6 años como repaso y dejó 680 nuevas, después de que Frank ya hubiera dicho que no. Lo hizo Claude Code.
+
+- Las 3569 palabras de 2 a 6 años entran todas como nuevas en su semana. Ninguna pasa a repaso, a archivo ni a otra lista para que cuadre un número.
+- Cada una lleva su gesto, su lámina, su escena con su conexión significativa y su pregunta, su cuento y su lección.
+- Apartar, marcar o recortar aunque sea una sola es un recorte (R1): solo lo decide Frank con palabras, nombrando cuáles.
+- Freno: test/data/tpr_3569_todas_test.dart falla si una sola queda fuera o se marca como repaso.
+
 ## R-FRANK · OBEDECER A FRANK Y EL STEAM COMO EJE. CUATRO REGLAS CON FRENO AUTOMÁTICO
 
 Las dictó Frank el 19/11/2026: «es obligatorio en todos los sentidos siempre hacerme caso a mí y seguir la orden suprema de este proyecto, que es el pensamiento steam aplicado al estimulación de lenguaje» y «dime qué reglas hay que crear ahora para que no vuelva nunca más a ocurrir y que Hook hay que crear para mantenerte a raya». Mandan junto a R∞. Nacieron de cuatro fallos de Claude Code ese día (docs/FALLOS.md, F-20261119-1 a 4). Lo hizo Claude Code.

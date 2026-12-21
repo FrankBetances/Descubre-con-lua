@@ -1153,3 +1153,26 @@ Fuente: assets/content/curriculo/tramo_3_6.json (unidades T3.U3.1, T3.U3.2, T3.U
   Evidencia: python3 tools/curriculo/integrar_plan_unidades.py --check (comprueba las 40 en las novedades de leccions.json y en las palabras del cuento de su semana en historias_progresivas.json), dentro de tools/generadores_al_dia.sh. No lo he visto en la app.
 - [x] Las diez que chocan con otra fuente de Frank se resuelven como diga Frank: block, tall, build, still, delicious, empty, full y pour (palabras oficiales de semana de 4 a 5 en tools/curriculo/curriculo_2_6.py) y doctor / vet y Why a bandage? The cat is sick. (léxico prohibido por el documento del modelo)
   Evidencia: decisión de Frank del 21/12/2026: «Dejar las diez fuera». No entran en ninguna lista nueva; test/features/leccions/leccions_test.dart, «todo o que o plan ensina aparece no curso que o usa ou antes», las nombra una a una en foraPorFrank y pasa (23 de 23); cualquier otra pieza del plan sin enseñar lo tumba.
+
+## O-20261221-5 · Entran las 3569 palabras de 2 a 6 años, todas, con sus conexiones, preguntas, escenas e imágenes
+
+Estado: abierta
+> (21/12/2026) «pasan a repaso, pero vamos como es posible que no este hecho si desde hace una semana estas trabajando en eso ?»
+> (21/12/2026) «Esta es la segunda vez que te ordeno que no hagas eso no puedes meter solo 680 palabras para toda la aplicación, te dije que entraban las 3569 ninguna van a entrar en repaso van a entrar todas las 3569, que sea la última vez que hagas eso, te ordeno que sea la última vez que intentes hacer trampa»
+> (21/12/2026) «Llevas tiempo intentando colarme esto si me autorización cuando yo te dije ya que no»
+> (21/12/2026) «Es la última vez si se cierra esto se meten las 3569, y no vas a parar hasta que no estén todo el trabajo hecho con las 3569 palabras»
+> (21/12/2026) «Nunca absolutamente nunca puedes dejar fuera las 3569 palabras, sus conexiones significativas, sus preguntas, sus escenas, sus imágenes, regla suprema que se debe cumplir siempre y entra en todas partes»
+Fuente: assets/content/tpr/curso_2_3 a curso_5_6 (3569 palabras en 160 semanas); lib/data/models/tpr_curriculum_scheduler.dart (WeeklyTprScheduler.scheduleWeek reparte todas las de la semana como nuevas de lunes a jueves); O-20261220-3 (las 3417 devueltas entran todas, con acciones significativas, escalonadas, con gráficos y escenas). Fallo de Claude Code: F-20261221-1 en docs/FALLOS.md (marcó 2889 como repaso y dejó 680 nuevas).
+- [ ] Las 3569 palabras de 2 a 6 entran como nuevas en su semana: ninguna lleva marca de repaso y de lunes a jueves el día las enseña todas
+- [ ] Cada una de las 3569 tiene su acción TPR (gesto) y su lámina
+- [ ] Cada una sale en la escena de su semana con su conexión significativa y su pregunta
+- [ ] Cada una sale en el cuento de su semana y en su lección
+- [ ] Un test falla si una sola de las 3569 queda fuera, se marca como repaso o pierde su gesto, su lámina, su escena, su pregunta, su cuento o su lección
+
+## O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código
+
+Estado: abierta
+> (21/12/2026) «Te ordeno trabajar de forma automática hasta cerrar cada criterio en el codigo, orden suprema de Frank Alberto Betances»
+Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden de las tareas). Siguen en vigor la prohibición de compilar, arrancar la app, hacer capturas y enviar nada hasta que todo esté en el código.
+- [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
+- [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
