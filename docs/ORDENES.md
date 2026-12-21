@@ -1182,11 +1182,23 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
 
-## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos
+## O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final
 
 Estado: abierta
+> (21/12/2026) «Pero qué estás haciendo? Llevas una semana trabajando y no terminas, debes trabajar en modo orquestador opus dirige y sonnet ejecuta, termina ya joder»
+> (21/12/2026) «Yo hace mucho, y se hace como yo digo que soy el jefe, trabaja en motor orquesta ahora ya»
+> (21/12/2026) «No se lanza nada en paralelo, se hacen una poruna como ordeno y siempre se van a hacer así, no se va a detener el trabajo hasta que no estén completas todas, cuando se completen todas las tareas se lanzan los Build, todo en modo automático, no quiero que me preguntes nada más hasta que esté todo listo, y  está prohibido que lances nada que no esté terminado y que pueda haber en mi móvil para corregir»
+Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez).
+- [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo
+- [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas
+- [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank
+
+## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos
+
+Estado: cumplida
 > (21/12/2026) «Sigue con la tarea 9, la sesión de cinco minutos»
 > (21/12/2026), sobre las palabras ya dominadas que no caben en el repaso mensual de los cinco minutos: «Se van eliminando cuando los padres lo consideren si no se amplia la sesion»
+> (21/12/2026), entre poner un tope de palabras con estrella aprendiéndose a la vez o dejar crecer la sesión: «Tope de elegidas»
 Fuente: docs/PENDIENTES.md, tarea 9 («La sesión diaria con Lúa dura de verdad 5 minutos», trabajo ya hecho en 97c89e5f4, 2802aaafe y 82640969c); O-20261216-1 (PASO 1, sesión de 240 a 300 s); lib/features/rutinas/views/micro_capsule_session_screen.dart (DailySessionBuilder); lib/core/curriculum/escenas.dart (EscenaSemana.paraElDia, R-3569); test/features/rutinas/daily_session_real_duration_test.dart y test/features/rutinas/tpr_importance_and_simulation_test.dart. Los pasos 4 y 5 de O-20261216-1 (compilar y subir) van en las tareas 18 y 19.
 - [x] Inicio, En casa, Hoy, sesión con Lúa: en las cinco edades, en las 40 semanas y de lunes a viernes, con la escena del día, la sesión dura entre 240 y 300 s
   Evidencia: test/features/rutinas/sesion_cinco_minutos_test.dart: las 1000 sesiones (5 edades, 40 semanas, 5 días) suman entre 240 y 300 s, y un widget test que toca cada paso con la escena del lunes mide entre 240 y 300 s reales del temporizador en las cinco edades. No lo he visto en la app.
@@ -1194,11 +1206,14 @@ Fuente: docs/PENDIENTES.md, tarea 9 («La sesión diaria con Lúa dura de verdad
   Evidencia: test/features/rutinas/daily_session_real_duration_test.dart en verde (la pausa de 5 s no avanza sola; a los 300 s el temporizador cierra aunque queden actividades).
 - [x] La sesión de cada día pregunta por las palabras nuevas de ese día dentro de la escena
   Evidencia: test/features/rutinas/sesion_cinco_minutos_test.dart comprueba en las 1000 sesiones que las preguntas del día de la escena salen en la sesión de ese día; test/features/rutinas/escena_sesion_test.dart en verde con la escena del lunes.
-- [ ] La simulación de 200 sesiones del curso entero queda en verde en las cinco edades: cada sesión cabe en 300 s, las palabras que elige la familia se dominan y la cola de repasos no crece
+- [x] La simulación de 200 sesiones del curso entero queda en verde en las cinco edades: cada sesión cabe en 300 s, las palabras que elige la familia se dominan y la cola de repasos no crece
+  Evidencia: test/features/rutinas/tpr_importance_and_simulation_test.dart en verde en los cinco cursos: cada sesión cabe en 300 s y, con ampliación, en 420 s; toda elegida empezada antes de la sesión 150 se domina con 30 a 36 exposiciones en al menos 8 sesiones; cola final 10, 1, 7, 10 y 10 (límite 12). Supuesto de la simulación: la familia quita la estrella cuando la dominada pasa bien su primer repaso mensual. Motor: las nuevas del currículo no entran con más de 10 repasos en cola (maxDueParaNuevasCurriculo).
 - [x] Academy, Resultados del niño: una palabra elegida y ya dominada dice que vuelve una vez al mes mientras tenga su estrella, y al quitarle la estrella la familia la saca del repaso: la sesión de casa deja de traerla
   Evidencia: textoRepeticions en lib/features/criancas/resultados_crianza_screen.dart («Dominada: N veces. Vuelve una vez al mes mientras tenga la estrella; quítasela cuando ya la sepa.»), comprobado en test/features/rutinas/eleccion_familia_test.dart (en verde, también la estrella de la tarjeta de todas las palabras); test/features/rutinas/sesion_cinco_minutos_test.dart: al quitar la estrella a las dominadas, la sesión siguiente ya no las trae.
 - [x] Si la familia no las quita y los repasos mensuales de las dominadas no caben en los 300 s, la sesión se amplía sola hasta 2 minutos (como mucho 420 s) solo con esos repasos, y lo dice en la pantalla de la sesión
   Evidencia: TprImportanceRepetitionEngine (isExtension, maxExtensionSeconds 120) y DailySessionBuilder (paso 4b), con extendOnce del temporizador al abrir la sesión; test/features/rutinas/sesion_cinco_minutos_test.dart: la ampliación lleva solo dominadas, el temporizador pasa de 300 s sin superar 420 y el saludo de Lúa dice «la sesión se amplía hasta 2 minutos… quítales la estrella en Resultados» (Key sesion_ampliada). No lo he visto en la app.
+- [x] Como mucho 40 palabras con estrella se aprenden a la vez; las demás elegidas esperan y entran según se dominan las anteriores, y en Academy, Resultados del niño, la que espera lo dice
+  Evidencia: TprImportanceRepetitionEngine.maxElegidasActivas = 40, elegidasAprendiendo y elegidaEnEspera; la simulación comprueba que nunca se aprenden más de 40 a la vez; Resultados dice «En espera: entra cuando domine una de las 40 que ya aprende.», comprobado en test/features/rutinas/eleccion_familia_test.dart. No lo he visto en la app.
 
 ## O-20261221-7 · Una tarea cada vez, con una guarda que lo impida
 

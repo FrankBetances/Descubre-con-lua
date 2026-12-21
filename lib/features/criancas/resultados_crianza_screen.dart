@@ -314,6 +314,7 @@ class _ResultadosCrianzaScreenState extends State<ResultadosCrianzaScreen> {
               store: store,
               crianzaId: c.id,
               lang: lang,
+              curso: snap.data?.curso(c.curso),
             );
           },
         ),
@@ -700,10 +701,17 @@ class _BarraSemana extends StatelessWidget {
 String textoRepeticions(
   TprWord w,
   WordImportanceProgress st,
-  AppLanguage lang,
-) {
+  AppLanguage lang, {
+  bool enEspera = false,
+}) {
   final isGl = lang == AppLanguage.gl;
   final n = st.exposureCount;
+  // O-20261221-8, Frank: «Tope de elegidas».
+  if (enEspera) {
+    return isGl
+        ? 'En espera: entra cando domine unha das 40 que xa aprende.'
+        : 'En espera: entra cuando domine una de las 40 que ya aprende.';
+  }
   if (st.masteryStage == WordMasteryStage.mastered) {
     return isGl
         // O-20261221-8: vuelve mientras tenga la estrella; la familia la
@@ -729,12 +737,16 @@ class _TodasDaSemana extends StatelessWidget {
     required this.store,
     required this.crianzaId,
     required this.lang,
+    this.curso,
   });
 
   final List<TprWord> palabras;
   final CriancasStore store;
   final String crianzaId;
   final AppLanguage lang;
+
+  /// O-20261221-8: para saber cuántas elegidas se aprenden ya (tope de 40).
+  final CursoTpr? curso;
 
   @override
   Widget build(BuildContext context) {
@@ -792,10 +804,16 @@ class _TodasDaSemana extends StatelessWidget {
               final importante = store.eImportante(crianzaId, w.en);
               final significado = isGl ? w.gl : w.es;
               final perfil = store.repeticionDe(crianzaId);
+              final aprendiendo = curso == null
+                  ? 0
+                  : TprImportanceRepetitionEngine.elegidasAprendiendo(
+                      curso!, perfil);
               final repeticions = textoRepeticions(
                 TprImportanceRepetitionEngine.paraFamilia(w, perfil),
                 perfil.progressFor(w.id),
                 lang,
+                enEspera: TprImportanceRepetitionEngine.elegidaEnEspera(
+                    w, perfil, aprendiendo),
               );
               return Padding(
                 padding: const EdgeInsets.only(bottom: 6),

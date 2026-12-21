@@ -263,6 +263,48 @@ class TprImportanceRepetitionEngine {
   /// caben en los 300 s amplían la sesión hasta 2 minutos.
   static const int maxExtensionSeconds = 120;
 
+  /// O-20261221-8, Frank: «Tope de elegidas». Como mucho 40 palabras con
+  /// estrella se aprenden a la vez; las demás esperan su turno y entran según
+  /// se dominan las anteriores.
+  static const int maxElegidasActivas = 40;
+
+  /// Cuántas palabras con estrella se están aprendiendo ahora (empezadas y
+  /// sin dominar).
+  static int elegidasAprendiendo(
+      CursoTpr curso, ChildRepetitionProfile profile) {
+    var n = 0;
+    final vistas = <String>{};
+    for (final m in curso.meses) {
+      for (final s in m.semanas) {
+        for (final w in s.palabras) {
+          if (!vistas.add(w.id) || !profile.eElegida(w.en)) continue;
+          final st = profile.progressFor(w.id);
+          if (st.exposureCount > 0 &&
+              st.masteryStage != WordMasteryStage.mastered) {
+            n++;
+          }
+        }
+      }
+    }
+    return n;
+  }
+
+  /// Una elegida que aún no ha empezado y espera turno porque ya se aprenden
+  /// [maxElegidasActivas].
+  static bool elegidaEnEspera(
+    TprWord w,
+    ChildRepetitionProfile profile,
+    int aprendiendo,
+  ) =>
+      profile.eElegida(w.en) &&
+      profile.progressFor(w.id).exposureCount == 0 &&
+      aprendiendo >= maxElegidasActivas;
+
+  /// Cola total de repasos (activos y de mantenimiento) por encima de la cual
+  /// no entran palabras nuevas del currículo: seis repasos en los 300 s más
+  /// los cuatro de mantenimiento que caben en la ampliación de 120 s.
+  static const int maxDueParaNuevasCurriculo = 10;
+
   /// Microinteracciones estándar (4 = 37 s) y compactas (3 = 29 s).
   static const List<HomeMicroInteraction> fourInteractions = [
     HomeMicroInteraction.listenAudio,
@@ -390,9 +432,15 @@ class TprImportanceRepetitionEngine {
     final dueActive = <({TprWord word, WordImportanceProgress state})>[];
     final dueMaintenance = <({TprWord word, WordImportanceProgress state})>[];
     final unseen = <TprWord>[];
+    var activas = 0;
 
     for (final w in eligible) {
       final st = profile.progressFor(w.id);
+      if (profile.eElegida(w.en) &&
+          st.exposureCount > 0 &&
+          st.masteryStage != WordMasteryStage.mastered) {
+        activas++;
+      }
       if (st.exposureCount == 0 &&
           st.masteryStage == WordMasteryStage.newWord) {
         unseen.add(w);
@@ -484,6 +532,11 @@ class TprImportanceRepetitionEngine {
     if (dueActive.length <= maxReviewsPerSession + newCeiling) {
       for (final word in unseen) {
         if (chosenNew.length >= newCeiling) break;
+        final elegida = profile.eElegida(word.en);
+        if (elegida && activas >= maxElegidasActivas) continue;
+        // Las que no elige la familia (niveles del currículo) no entran si la
+        // cola total, con las dominadas, ya no cabe en 300 s + ampliación.
+        if (!elegida && totalDue > maxDueParaNuevasCurriculo) break;
         final interactions = _interactionsFor(
           word: word,
           state: const WordImportanceProgress(),
@@ -500,6 +553,7 @@ class TprImportanceRepetitionEngine {
           ),
         );
         usedSeconds += secs;
+        if (elegida) activas++;
       }
     }
 

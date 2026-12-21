@@ -365,6 +365,7 @@ void main() {
         };
         expect(elegidas, isNotEmpty, reason: curso.id);
         var profile = ChildRepetitionProfile(elegidas: elegidas);
+        var quedan = elegidas;
         final masteryExposuresPrio = <String, int>{};
         final masteryExposuresFrec = <String, int>{};
         final allWords = <String, TprWord>{
@@ -374,6 +375,13 @@ void main() {
                 w.id: TprImportanceRepetitionEngine.paraFamilia(w, profile),
         };
 
+        final crudas = <String, TprWord>{
+          for (final m in curso.meses)
+            for (final s in m.semanas)
+              for (final w in s.palabras) w.id: w,
+        };
+        var maxActivas = 0;
+        final empezo = <String, int>{};
         var maxDuration = 0;
         var maxDueReviews = 0;
         var endDueReviews = 0;
@@ -427,7 +435,7 @@ void main() {
             profile: profile,
             needsHelpByWordId: helpMap,
           );
-          expect(nextProfile.elegidas, elegidas);
+          expect(nextProfile.elegidas, quedan);
 
           for (final entry in plan.allEntries) {
             final wid = entry.word.id;
@@ -435,7 +443,11 @@ void main() {
             final nowState = nextProfile.progressFor(wid);
             if (prevStage != WordMasteryStage.mastered &&
                 nowState.masteryStage == WordMasteryStage.mastered) {
-              final w = allWords[wid]!;
+              // El nivel con el que la trató el motor en esa sesión: si la
+              // familia ya quitó todas las estrellas, vuelven los niveles
+              // del currículo (O-20261218-1).
+              final w = TprImportanceRepetitionEngine.paraFamilia(
+                  crudas[wid]!, profile);
               if (w.esPrioritaria) {
                 expect(
                   nowState.exposureCount,
@@ -454,15 +466,43 @@ void main() {
             }
           }
 
+          for (final e in plan.newWords) {
+            empezo.putIfAbsent(e.word.id, () => session);
+          }
           profile = nextProfile;
+          // O-20261221-8, Frank: «Se van eliminando cuando los padres lo
+          // consideren». Supuesto de la simulación: la familia quita la
+          // estrella cuando la palabra dominada pasa bien su primer repaso
+          // mensual.
+          for (final e in plan.allEntries) {
+            if (e.isMaintenance && !(helpMap[e.word.id] ?? false)) {
+              profile = profile.conElegida(e.word.en, false);
+            }
+          }
+          quedan = profile.elegidas;
+          final activas =
+              TprImportanceRepetitionEngine.elegidasAprendiendo(curso, profile);
+          if (activas > maxActivas) maxActivas = activas;
         }
 
-        // Todas las palabras que eligió la familia se dominan en el curso
+        // O-20261221-8, Frank: «Tope de elegidas». Como mucho 40 se aprenden
+        // a la vez; las demás esperan su turno. Toda elegida que empieza
+        // antes de la sesión 150 se domina dentro del curso.
+        final sinDominar = [
+          for (final w in allWords.values)
+            if (w.esPrioritaria &&
+                (empezo[w.id] ?? 999) <= 150 &&
+                !masteryExposuresPrio.containsKey(w.id))
+              w.id,
+        ];
+        expect(sinDominar, isEmpty,
+            reason: '${curso.id}: empezadas a tiempo y sin dominar');
+        expect(maxActivas,
+            lessThanOrEqualTo(TprImportanceRepetitionEngine.maxElegidasActivas),
+            reason: '${curso.id}: más de 40 elegidas a la vez');
         final totalPrio = allWords.values.where((w) => w.esPrioritaria).length;
         final totalFrec = allWords.values.where((w) => w.esFrecuente).length;
-        expect(masteryExposuresPrio.length, totalPrio,
-            reason:
-                '${curso.id}: faltan palabras elegidas por la familia por dominar');
+        expect(masteryExposuresPrio.length, greaterThan(0), reason: curso.id);
         // La cola de repasos vencidos está acotada y no crece sin parar
         expect(endDueReviews, lessThanOrEqualTo(12),
             reason:
@@ -478,7 +518,7 @@ void main() {
         // ignore: avoid_print
         print(
           'SIM200 ${curso.id} | '
-          'elegidas=${masteryExposuresPrio.length}/$totalPrio (${stats(masteryExposuresPrio.values)}) | '
+          'elegidas=${masteryExposuresPrio.length}/$totalPrio (${stats(masteryExposuresPrio.values)}) | a la vez=$maxActivas | '
           'frecuentes=${masteryExposuresFrec.length}/$totalFrec (${stats(masteryExposuresFrec.values)}) | '
           'max_due=$maxDueReviews (fin=$endDueReviews) | max_dur=${maxDuration}s',
         );

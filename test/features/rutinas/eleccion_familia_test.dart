@@ -291,6 +291,25 @@ void main() {
       'Dominada: 32 veces. Vuelve una vez al mes mientras tenga la estrella; '
       'quítasela cuando ya la sepa.',
     );
+    // O-20261221-8: la elegida que espera turno por el tope de 40 lo dice.
+    expect(
+      textoRepeticions(base.conNivel('prioritaria'),
+          const WordImportanceProgress(), AppLanguage.es,
+          enEspera: true),
+      'En espera: entra cuando domine una de las 40 que ya aprende.',
+    );
+    expect(
+      TprImportanceRepetitionEngine.elegidaEnEspera(
+          base,
+          const ChildRepetitionProfile(elegidas: {'tree'}),
+          TprImportanceRepetitionEngine.maxElegidasActivas),
+      isTrue,
+    );
+    expect(
+      TprImportanceRepetitionEngine.elegidaEnEspera(
+          base, const ChildRepetitionProfile(elegidas: {'tree'}), 39),
+      isFalse,
+    );
     // Las cifras del texto son las del motor, no otras.
     expect(TprImportanceRepetitionEngine.prioritariaMinExposures, 30);
     expect(TprImportanceRepetitionEngine.prioritariaMaxExposures, 40);
