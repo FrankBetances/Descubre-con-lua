@@ -1187,9 +1187,12 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 Estado: abierta
 > (21/12/2026) «Sigue con la tarea 9, la sesión de cinco minutos»
 Fuente: docs/PENDIENTES.md, tarea 9 («La sesión diaria con Lúa dura de verdad 5 minutos», trabajo ya hecho en 97c89e5f4, 2802aaafe y 82640969c); O-20261216-1 (PASO 1, sesión de 240 a 300 s); lib/features/rutinas/views/micro_capsule_session_screen.dart (DailySessionBuilder); lib/core/curriculum/escenas.dart (EscenaSemana.paraElDia, R-3569); test/features/rutinas/daily_session_real_duration_test.dart y test/features/rutinas/tpr_importance_and_simulation_test.dart. Los pasos 4 y 5 de O-20261216-1 (compilar y subir) van en las tareas 18 y 19.
-- [ ] Inicio, En casa, Hoy, sesión con Lúa: en las cinco edades, en las 40 semanas y de lunes a viernes, con la escena del día, la sesión dura entre 240 y 300 s
-- [ ] Ningún paso avanza solo antes de su tiempo y a los 300 s Lúa cierra la sesión aunque queden pasos
-- [ ] La sesión de cada día pregunta por las palabras nuevas de ese día dentro de la escena
+- [x] Inicio, En casa, Hoy, sesión con Lúa: en las cinco edades, en las 40 semanas y de lunes a viernes, con la escena del día, la sesión dura entre 240 y 300 s
+  Evidencia: test/features/rutinas/sesion_cinco_minutos_test.dart: las 1000 sesiones (5 edades, 40 semanas, 5 días) suman entre 240 y 300 s, y un widget test que toca cada paso con la escena del lunes mide entre 240 y 300 s reales del temporizador en las cinco edades. No lo he visto en la app.
+- [x] Ningún paso avanza solo antes de su tiempo y a los 300 s Lúa cierra la sesión aunque queden pasos
+  Evidencia: test/features/rutinas/daily_session_real_duration_test.dart en verde (la pausa de 5 s no avanza sola; a los 300 s el temporizador cierra aunque queden actividades).
+- [x] La sesión de cada día pregunta por las palabras nuevas de ese día dentro de la escena
+  Evidencia: test/features/rutinas/sesion_cinco_minutos_test.dart comprueba en las 1000 sesiones que las preguntas del día de la escena salen en la sesión de ese día; test/features/rutinas/escena_sesion_test.dart en verde con la escena del lunes.
 - [ ] La simulación de 200 sesiones del curso entero queda en verde en las cinco edades: cada sesión cabe en 300 s, las palabras que elige la familia se dominan y la cola de repasos no crece
 
 ## O-20261221-7 · Una tarea cada vez, con una guarda que lo impida
