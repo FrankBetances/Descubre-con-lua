@@ -1182,6 +1182,17 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
 
+## O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear
+
+Estado: abierta
+> (17/12/2026) «No entiendes que la puta actividad que tienes puesta y es una única frase joder y te dije que tienen que ser cosas escalonadas con preguntas con lo como lo has hecho con 0-2 años»
+> (20/12/2026, lista de docs/PENDIENTES.md, tarea 11) «Las preguntas integradas en las actividades con Lúa, no en una tarjeta aparte, sin trocear.»
+Fuente: lib/features/leccions/widgets/proxecto_0_2.dart (en 0 a 2 las preguntas van dentro de cada actividad del proyecto); lib/features/familias/widgets/learn_duolingo.dart (actividades de la rueda y EMPEZAR, pasosDaEscena); lib/features/familias/widgets/escena_da_semana_card.dart (hoy las preguntas en una tarjeta aparte); lib/core/curriculum/escenas.dart (cadena, dialogo, paraElDia); trabajo ya hecho en 84f6a602d. Por orden de Frank no se arranca la app ni se hacen capturas: se comprueba con el código y con tests.
+- [ ] Inicio, En casa, Hoy, de 2 a 6 años: cada actividad con Lúa del día lleva dentro sus preguntas de la escena del día (Lúa pregunta, espera y amplía), como cada actividad del proyecto de 0 a 2, y no en una tarjeta aparte
+- [ ] Sin trocear: la cadena de preguntas del día sale entera y en orden dentro de las actividades, sin cortarla en trozos sueltos ni repartirla en tarjetas distintas
+- [ ] Lo mismo en Modo Aula, Hoy, de 2 a 6 años
+- [ ] Un test por edad (2 a 3, 3 a 4, 4 a 5 y 5 a 6), en gallego y castellano, busca cada pregunta del día dentro de la pieza de su actividad con Lúa y comprueba que la cadena está entera y en orden; 0 a 2 sigue igual
+
 ## O-20261221-10 · Tarea 10: la rueda de Hoy de 2 a 6 años lleva dentro la escena de la semana, con animación, como en 0 a 2
 
 Estado: cumplida
