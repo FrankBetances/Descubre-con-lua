@@ -188,6 +188,10 @@ class HomeSessionWordEntry {
   final TprWord word;
   final bool isNew;
   final bool isMaintenance;
+
+  /// O-20261221-8: repaso mensual de una palabra dominada que no cabe en los
+  /// 300 s y va en la ampliación de la sesión (hasta 2 minutos).
+  final bool isExtension;
   final List<HomeMicroInteraction> interactions;
   final WordImportanceProgress previousState;
 
@@ -197,6 +201,7 @@ class HomeSessionWordEntry {
     required this.interactions,
     required this.previousState,
     this.isMaintenance = false,
+    this.isExtension = false,
   });
 
   int get plannedExposures => interactions.length;
@@ -226,9 +231,23 @@ class HomeDailySessionPlan {
   int get estimatedDurationSeconds =>
       allEntries.fold(0, (sum, e) => sum + e.estimatedSeconds);
 
+  /// Lo que ocupa la ampliación: solo repasos mensuales de dominadas.
+  int get extensionSeconds => allEntries
+      .where((e) => e.isExtension)
+      .fold(0, (sum, e) => sum + e.estimatedSeconds);
+
+  bool get isExtended => extensionSeconds > 0;
+
+  /// Los cinco minutos de siempre, sin contar la ampliación.
   bool get fitsInFiveMinutes =>
-      estimatedDurationSeconds <=
+      estimatedDurationSeconds - extensionSeconds <=
       TprImportanceRepetitionEngine.maxSessionSeconds;
+
+  /// Con la ampliación, como mucho 300 + 120 s.
+  bool get fitsWithExtension =>
+      estimatedDurationSeconds <=
+      TprImportanceRepetitionEngine.maxSessionSeconds +
+          TprImportanceRepetitionEngine.maxExtensionSeconds;
 }
 
 /// Motor de repetición espaciada por importancia sobre `assets/content/tpr/`
@@ -238,6 +257,11 @@ class TprImportanceRepetitionEngine {
 
   /// Duración máxima de una sesión diaria en casa (5 minutos exactos).
   static const int maxSessionSeconds = 300;
+
+  /// O-20261221-8, Frank: «Se van eliminando cuando los padres lo consideren
+  /// si no se amplia la sesion». Las dominadas que la familia no quita y no
+  /// caben en los 300 s amplían la sesión hasta 2 minutos.
+  static const int maxExtensionSeconds = 120;
 
   /// Microinteracciones estándar (4 = 37 s) y compactas (3 = 29 s).
   static const List<HomeMicroInteraction> fourInteractions = [
@@ -416,7 +440,9 @@ class TprImportanceRepetitionEngine {
       final interactions = _interactionsFor(
         word: item.word,
         state: item.state,
-        compact: chosenReviews.length >= 4,
+        // Mientras quedan palabras por estrenar, seis repasos de 4 (222 s) y
+        // dos nuevas de 4 (74 s) caben en 300 s.
+        compact: chosenReviews.length >= 4 && unseen.isEmpty,
       );
       final secs = interactions.fold<int>(0, (s, i) => s + i.seconds);
       if (usedSeconds + secs > maxSessionSeconds) break;
@@ -453,7 +479,9 @@ class TprImportanceRepetitionEngine {
     // caben enteros en la sesión (dueActive <= maxReviewsPerSession) y queda
     // tiempo dentro de los 300 segundos.
     final chosenNew = <HomeSessionWordEntry>[];
-    if (dueActive.length <= maxReviewsPerSession) {
+    // Entran nuevas aunque la cola pase un poco de los seis repasos: así las
+    // últimas elegidas del trimestre se estrenan a tiempo de dominarse.
+    if (dueActive.length <= maxReviewsPerSession + newCeiling) {
       for (final word in unseen) {
         if (chosenNew.length >= newCeiling) break;
         final interactions = _interactionsFor(
@@ -473,6 +501,28 @@ class TprImportanceRepetitionEngine {
         );
         usedSeconds += secs;
       }
+    }
+
+    // 3. O-20261221-8: las dominadas vencidas que no han cabido amplían la
+    // sesión, hasta 2 minutos, mientras la familia no les quite la estrella.
+    final yaEstan = {for (final e in chosenReviews) e.word.id};
+    var extensionUsed = 0;
+    for (final item in dueMaintenance) {
+      if (yaEstan.contains(item.word.id)) continue;
+      const interactions = threeInteractions;
+      final secs = interactions.fold<int>(0, (s, i) => s + i.seconds);
+      if (extensionUsed + secs > maxExtensionSeconds) break;
+      chosenReviews.add(
+        HomeSessionWordEntry(
+          word: item.word,
+          isNew: false,
+          isMaintenance: true,
+          isExtension: true,
+          interactions: interactions,
+          previousState: item.state,
+        ),
+      );
+      extensionUsed += secs;
     }
 
     return HomeDailySessionPlan(

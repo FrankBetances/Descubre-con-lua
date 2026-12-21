@@ -391,6 +391,14 @@ void main() {
             reason:
                 '${curso.id} sesión $session supera 300s (${plan.estimatedDurationSeconds}s)',
           );
+          // O-20261221-8, Frank: «Se van eliminando cuando los padres lo
+          // consideren si no se amplia la sesion». Aquí la familia no quita
+          // ninguna: la ampliación lleva solo repasos de dominadas, hasta 120 s.
+          expect(plan.fitsWithExtension, isTrue,
+              reason: '${curso.id} sesión $session supera 420s');
+          for (final e in plan.allEntries.where((e) => e.isExtension)) {
+            expect(e.isMaintenance, isTrue);
+          }
           if (plan.estimatedDurationSeconds > maxDuration) {
             maxDuration = plan.estimatedDurationSeconds;
           }

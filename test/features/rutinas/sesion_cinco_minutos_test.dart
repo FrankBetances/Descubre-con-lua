@@ -172,4 +172,108 @@ void main() {
       audio.dispose();
     }
   });
+
+  // O-20261221-8, Frank: «Se van eliminando cuando los padres lo consideren
+  // si no se amplia la sesion».
+  ({HomeDailySessionPlan plan, ChildRepetitionProfile profile}) ampliada(
+      CursoTpr curso) {
+    final elegidas = <String>{
+      for (final m in curso.meses)
+        if (const [9, 10, 11, 12].contains(m.mesCalendario))
+          for (final s in m.semanas)
+            for (final w in s.palabras)
+              if (w.esPrioritaria) ChildRepetitionProfile.clave(w.en),
+    };
+    var profile = ChildRepetitionProfile(elegidas: elegidas);
+    for (var n = 1; n <= 200; n++) {
+      final plan = TprImportanceRepetitionEngine.buildDailySession(
+          curso: curso, profile: profile, sessionIndex: n);
+      if (plan.isExtended) return (plan: plan, profile: profile);
+      profile = TprImportanceRepetitionEngine.applySession(
+          plan: plan, profile: profile);
+    }
+    throw StateError('${curso.id}: ninguna sesión ampliada');
+  }
+
+  test(
+      'as dominadas que non caben amplían a sesión ata 2 minutos, e ao '
+      'quitarlles a estrela a familia sácaas do repaso', () {
+    final curso = programa.curso('curso_2_3')!;
+    final r = ampliada(curso);
+    final ext = [
+      for (final e in r.plan.allEntries)
+        if (e.isExtension) e,
+    ];
+    expect(ext, isNotEmpty);
+    for (final e in ext) {
+      expect(e.isMaintenance, isTrue);
+      expect(r.profile.progressFor(e.word.id).masteryStage,
+          WordMasteryStage.mastered);
+    }
+    expect(r.plan.fitsInFiveMinutes, isTrue);
+    expect(r.plan.extensionSeconds,
+        lessThanOrEqualTo(TprImportanceRepetitionEngine.maxExtensionSeconds));
+    var sinEstrela = r.profile;
+    for (final e in ext) {
+      sinEstrela = sinEstrela.conElegida(e.word.en, false);
+    }
+    final despois = TprImportanceRepetitionEngine.buildDailySession(
+        curso: curso, profile: sinEstrela, sessionIndex: r.plan.sessionIndex);
+    final ids = {for (final e in despois.allEntries) e.word.id};
+    for (final e in ext) {
+      expect(ids, isNot(contains(e.word.id)), reason: e.word.en);
+    }
+  });
+
+  testWidgets(
+      'Inicio, En casa, Hoy, sesión con Lúa: con dominadas que non caben, o '
+      'temporizador pasa a 7 minutos e Lúa dio por que', (tester) async {
+    tester.view.physicalSize = const Size(430, 932);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
+    final curso = programa.curso('curso_2_3')!;
+    final plan = ampliada(curso).plan;
+    final words = [for (final e in plan.allEntries) e.word.toWordItem()];
+    final pasos = DailySessionBuilder.build(
+      cursoId: curso.id,
+      activeDailyWords: words,
+      cursoTpr: curso,
+      homePlan: plan,
+    );
+    expect(pasos.any((p) => p.isExtension), isTrue);
+    final audio = MockOfflineAudioService();
+    addTearDown(audio.dispose);
+    final store = AbilityRatingStore.enMemoria();
+    addTearDown(store.dispose);
+    final ctrl = SessionCountdownController(
+      initialDuration: const Duration(seconds: 300),
+      extensionDuration: const Duration(seconds: 120),
+      autoStart: true,
+    );
+    addTearDown(ctrl.dispose);
+    await tester.pumpWidget(MaterialApp(
+      theme: AppTheme.temaFamilias,
+      home: MicroCapsuleSessionScreen(
+        type: MicroCapsuleType.activeTpr,
+        cursoId: curso.id,
+        activeDailyWords: words,
+        language: AppLanguage.es,
+        audioService: audio,
+        abilityStore: store,
+        cursoTpr: curso,
+        homeSessionPlan: plan,
+        timerController: ctrl,
+      ),
+    ));
+    await tester.pump();
+    expect(ctrl.remainingSeconds, greaterThan(300));
+    expect(ctrl.remainingSeconds, lessThanOrEqualTo(420));
+    expect(find.byKey(const Key('sesion_ampliada')), findsOneWidget);
+    expect(find.textContaining('quítales la estrella'), findsOneWidget);
+    final total = pasos.fold<int>(0, (a, p) => a + p.minSeconds);
+    expect(total, lessThanOrEqualTo(420));
+    await tester.pumpWidget(const SizedBox());
+    ctrl.pause();
+    await tester.pump(const Duration(seconds: 1));
+  });
 }

@@ -74,6 +74,9 @@ class DailySessionTimings {
   static const int minSessionSeconds = 240;
   static const int targetFillSeconds = 255;
   static const int maxSessionSeconds = 300;
+
+  /// O-20261221-8: lo que puede ampliarse la sesión con las dominadas.
+  static const int maxExtensionSeconds = 120;
 }
 
 /// Tipos de paso dentro de la sesión guiada de 5 minutos.
@@ -103,6 +106,10 @@ class DailySessionStep {
   final int pageIndex;
   final bool isReview;
 
+  /// O-20261221-8: repaso de una palabra dominada que va en la ampliación de
+  /// la sesión, hasta 2 minutos más.
+  final bool isExtension;
+
   /// Solo en [DailySessionStepKind.sceneQuestion]: la escena y su pregunta.
   final EscenaSemana? escena;
   final PreguntaEscena? pregunta;
@@ -118,6 +125,7 @@ class DailySessionStep {
     this.options = const [],
     this.pageIndex = 0,
     this.isReview = false,
+    this.isExtension = false,
     this.escena,
     this.pregunta,
     this.numeroPregunta = 0,
@@ -164,6 +172,7 @@ class DailySessionBuilder {
 
     final newEntries = <({WordItem item, TprWord? tpr})>[];
     final reviewEntries = <({WordItem item, TprWord? tpr})>[];
+    final extensionEntries = <({WordItem item, TprWord? tpr})>[];
     final usedIds = <String>{};
 
     TprWord? tprDe(String id) {
@@ -201,7 +210,11 @@ class DailySessionBuilder {
         }
       }
       for (final e in homePlan.reviewWords) {
-        if (usedIds.add(e.word.id)) {
+        if (e.isExtension) {
+          if (usedIds.add(e.word.id)) {
+            extensionEntries.add((item: e.word.toWordItem(), tpr: e.word));
+          }
+        } else if (usedIds.add(e.word.id)) {
           reviewEntries.add((item: e.word.toWordItem(), tpr: e.word));
         }
       }
@@ -344,13 +357,15 @@ class DailySessionBuilder {
     const reservedClosing = DailySessionTimings.storyPageSeconds * 3 +
         DailySessionTimings.farewellAwardSeconds; // 60 + 15 = 75 s
 
-    void addReviewPair(({WordItem item, TprWord? tpr}) e, int seed) {
+    void addReviewPair(({WordItem item, TprWord? tpr}) e, int seed,
+        {bool isExtension = false}) {
       addStep(DailySessionStep(
         kind: DailySessionStepKind.reviewTpr,
         minSeconds: DailySessionTimings.reviewTprSeconds,
         word: e.item,
         tprWord: e.tpr,
         isReview: true,
+        isExtension: isExtension,
       ));
       addStep(DailySessionStep(
         kind: DailySessionStepKind.reviewRecognition,
@@ -359,6 +374,7 @@ class DailySessionBuilder {
         tprWord: e.tpr,
         options: buildOptions(e.item, seed),
         isReview: true,
+        isExtension: isExtension,
       ));
     }
 
@@ -407,6 +423,20 @@ class DailySessionBuilder {
         usedIds.add(w.id);
         addReviewPair((item: w.toWordItem(), tpr: w), reviewSeed++);
       }
+    }
+
+    // 4b. O-20261221-8, Frank: «Se van eliminando cuando los padres lo
+    //     consideren si no se amplia la sesion». Las dominadas que la familia
+    //     no ha quitado y no caben amplían la sesión, hasta 2 minutos.
+    var extensionSeconds = 0;
+    for (final e in extensionEntries) {
+      const par = DailySessionTimings.reviewTprSeconds +
+          DailySessionTimings.reviewRecognitionSeconds;
+      if (extensionSeconds + par > DailySessionTimings.maxExtensionSeconds) {
+        break;
+      }
+      addReviewPair(e, reviewSeed++, isExtension: true);
+      extensionSeconds += par;
     }
 
     // 5. Mini cuento o canción del día con las palabras activas (3 páginas = 60 s)
@@ -524,6 +554,10 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
   late final bool _ownsTimerController;
   late final List<DailySessionStep> _steps;
 
+  int get _dominadasAmpliadas => _steps
+      .where((s) => s.isExtension && s.kind == DailySessionStepKind.reviewTpr)
+      .length;
+
   Timer? _stepTimer;
   int _stepIndex = 0;
   int _stepRemainingSeconds = 0;
@@ -556,6 +590,10 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
       escena: widget.escena?.paraElDia((widget.now ?? DateTime.now()).weekday),
       escenasPrevias: widget.escenasPrevias,
     );
+    // O-20261221-8: con repasos de dominadas que no caben, la sesión se amplía.
+    if (_steps.any((s) => s.isExtension)) {
+      _timerController.extendOnce();
+    }
     _startStep(0);
   }
 
@@ -1120,6 +1158,21 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   color: AppTheme.textPrimary,
                 ),
               ),
+              if (_dominadasAmpliadas > 0) ...[
+                const SizedBox(height: 8),
+                Text(
+                  isGl
+                      ? 'Hoxe volven $_dominadasAmpliadas palabras que xa domina: a sesión amplíase ata 2 minutos. Cando xa as saiba, quítalles a estrela en Resultados.'
+                      : 'Hoy vuelven $_dominadasAmpliadas palabras que ya domina: la sesión se amplía hasta 2 minutos. Cuando ya las sepa, quítales la estrella en Resultados.',
+                  key: const Key('sesion_ampliada'),
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    color: AppTheme.textSecondary,
+                    height: 1.35,
+                  ),
+                ),
+              ],
               const SizedBox(height: 10),
               Container(
                 padding: const EdgeInsets.all(12),

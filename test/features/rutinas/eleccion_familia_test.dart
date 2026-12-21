@@ -196,12 +196,17 @@ void main() {
         ),
       ),
     );
-    await tester.runAsync(
-      () => Future<void>.delayed(const Duration(milliseconds: 600)),
-    );
+    // Las listas de las cinco edades pesan más desde R-3569: se espera a que
+    // el programa termine de cargar, con un tope de 10 s.
+    final tarxeta = find.byKey(const Key('resultados_todas_semana'));
+    for (var i = 0; i < 50 && tarxeta.evaluate().isEmpty; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 200)),
+      );
+      await tester.pump();
+    }
     await Pasarela.asentar(tester);
 
-    final tarxeta = find.byKey(const Key('resultados_todas_semana'));
     expect(tarxeta, findsOneWidget);
     for (final w in semana.palabras) {
       expect(
@@ -283,7 +288,8 @@ void main() {
         ),
         AppLanguage.es,
       ),
-      'Dominada: 32 veces. Vuelve una vez al mes.',
+      'Dominada: 32 veces. Vuelve una vez al mes mientras tenga la estrella; '
+      'quítasela cuando ya la sepa.',
     );
     // Las cifras del texto son las del motor, no otras.
     expect(TprImportanceRepetitionEngine.prioritariaMinExposures, 30);

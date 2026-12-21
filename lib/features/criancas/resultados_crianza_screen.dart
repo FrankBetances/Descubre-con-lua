@@ -706,8 +706,10 @@ String textoRepeticions(
   final n = st.exposureCount;
   if (st.masteryStage == WordMasteryStage.mastered) {
     return isGl
-        ? 'Dominada: $n veces. Volve unha vez ao mes.'
-        : 'Dominada: $n veces. Vuelve una vez al mes.';
+        // O-20261221-8: vuelve mientras tenga la estrella; la familia la
+        // quita cuando lo considere.
+        ? 'Dominada: $n veces. Volve unha vez ao mes mentres teña a estrela; quítalla cando xa a saiba.'
+        : 'Dominada: $n veces. Vuelve una vez al mes mientras tenga la estrella; quítasela cuando ya la sepa.';
   }
   if (w.esPrioritaria) {
     return isGl ? 'Leva $n de 30 a 40 veces' : 'Lleva $n de 30 a 40 veces';
