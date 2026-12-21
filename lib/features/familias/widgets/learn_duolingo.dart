@@ -308,6 +308,11 @@ class CaminoNodos extends StatelessWidget {
   final AppLanguage language;
   final OfflineAudioService? audioService;
 
+  /// O-20261221-10: de 2 a 6 años, la escena de la semana va DENTRO de la
+  /// rueda: la lámina centro y las palabras del día de [actual], con Lúa
+  /// haciendo la pregunta, con la misma animación que Lúa en la rueda de 0-2.
+  final EscenaSemana? escena;
+
   const CaminoNodos({
     super.key,
     required this.etiquetas,
@@ -319,6 +324,7 @@ class CaminoNodos extends StatelessWidget {
     this.preguntas = const [],
     this.language = AppLanguage.es,
     this.audioService,
+    this.escena,
   });
 
   static double sangria(int i) {
@@ -345,7 +351,9 @@ class CaminoNodos extends StatelessWidget {
         child: Stack(
           alignment: Alignment.topCenter,
           children: [
-            if (lua != null && preguntas.isNotEmpty)
+            if (escena != null)
+              const SizedBox.shrink()
+            else if (lua != null && preguntas.isNotEmpty)
               Positioned(
                 key: const Key('learn_lua'),
                 left: c.maxWidth / 2 + 6,
@@ -376,6 +384,14 @@ class CaminoNodos extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
+                  if (escena != null)
+                    _EscenaRueda(
+                      escena: escena!,
+                      dia: (actual + 1).clamp(1, 5),
+                      lua: lua,
+                      language: language,
+                      audioService: audioService,
+                    ),
                   for (var i = 0; i < etiquetas.length; i++)
                     Padding(
                       padding: EdgeInsets.only(top: i == 0 ? 4 : 1),
@@ -409,6 +425,101 @@ class CaminoNodos extends StatelessWidget {
                 ],
               ),
             ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// O-20261221-10: la escena del día DENTRO de la rueda. Lámina centro y
+/// palabras del día a un lado, y Lúa con su globo haciendo la pregunta al
+/// otro. Anima como la rueda de 0-2: entra con [Entrada], la lámina flota con
+/// [Flotar] y Lúa flota y salta a cada pregunta (LuaPregunta).
+class _EscenaRueda extends StatelessWidget {
+  final EscenaSemana escena;
+  final int dia;
+  final Widget? lua;
+  final AppLanguage language;
+  final OfflineAudioService? audioService;
+
+  const _EscenaRueda({
+    required this.escena,
+    required this.dia,
+    required this.lua,
+    required this.language,
+    required this.audioService,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final lang = language;
+    final delDia = escena.paraElDia(dia);
+    final propias = escena.palabrasDelDia(dia);
+    final palabras = propias.isNotEmpty ? propias : delDia.focoConCupo(4);
+    final centro = delDia.palabras[delDia.centro];
+    return Entrada(
+      orden: 0,
+      child: Padding(
+        key: const Key('learn_escena_rueda'),
+        padding: const EdgeInsets.fromLTRB(10, 4, 10, 4),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Column(
+                children: [
+                  if (centro?.lamina case final c?)
+                    Flotar(
+                      child: Container(
+                        key: const Key('learn_escena_centro'),
+                        child: LaminaPalabra(
+                          clave: c,
+                          significado: centro!.significado.resolve(lang),
+                          lang: lang,
+                          ancho: 110,
+                        ),
+                      ),
+                    ),
+                  const SizedBox(height: 6),
+                  Wrap(
+                    alignment: WrapAlignment.center,
+                    spacing: 6,
+                    runSpacing: 4,
+                    children: [
+                      for (final p in palabras)
+                        Container(
+                          key: Key('learn_escena_palabra_${p.clave}'),
+                          padding: const EdgeInsets.symmetric(
+                              horizontal: 8, vertical: 3),
+                          decoration: BoxDecoration(
+                            color: Colors.white,
+                            borderRadius: BorderRadius.circular(10),
+                            border: Border.all(color: DuoCores.trilla),
+                          ),
+                          child: Text(
+                            p.en,
+                            style: const TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w800,
+                              color: DuoCores.textoVerde,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+            if (lua != null)
+              delDia.cadena.isNotEmpty
+                  ? LuaPregunta(
+                      lua: lua!,
+                      preguntas: delDia.cadena,
+                      language: lang,
+                      audioService: audioService,
+                    )
+                  : SaltoLua(child: lua!),
           ],
         ),
       ),

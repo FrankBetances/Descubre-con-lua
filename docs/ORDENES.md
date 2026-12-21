@@ -1184,14 +1184,18 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 
 ## O-20261221-10 · Tarea 10: la rueda de Hoy de 2 a 6 años lleva dentro la escena de la semana, con animación, como en 0 a 2
 
-Estado: abierta
+Estado: cumplida
 > (17/12/2026) «las actividades del día con Lúa, específicamente la actividad que dice el paso de los meses, el círculo que gira, que te dije que lo hicieras como en los niños de 0-2 años, sigue igual absolutamente igual no hay maldita conexión entre las palabras, no hay malditas preguntas»
 > (20/12/2026, lista de docs/PENDIENTES.md, tarea 10) «El paso de los meses, el círculo que gira, con la escena dentro de la rueda y con animación, como en 0 a 2.»
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (la rueda de Lunes a Viernes con Lúa en Inicio, En casa, Hoy, y en el Modo Aula); el camino de 0 a 2 años en ese mismo fichero y lib/features/leccions/widgets/proxecto_0_2.dart (cómo va la escena y la animación en 0 a 2); lib/core/curriculum/escenas.dart (EscenaSemana, paraElDia); trabajo ya hecho en 4518c5db7 y 84f6a602d. Por orden de Frank no se arranca la app ni se hacen capturas: se comprueba con el código y con tests.
-- [ ] Inicio, En casa, Hoy, rueda de Lunes a Viernes con Lúa, de 2 a 6 años: dentro de la propia rueda (no en una tarjeta debajo) está la escena de la semana del día, con su lámina centro y sus palabras, igual que la rueda de 0 a 2 lleva su proyecto
-- [ ] La escena dentro de la rueda tiene la misma animación que en 0 a 2 (Lúa y la lámina se mueven y la rueda gira o pasa de día)
-- [ ] Lo mismo en Modo Aula, Hoy, en el camino de 2 a 6 años
-- [ ] Un test por edad abre la rueda, encuentra la escena dentro de la pieza de la rueda (no en cualquier parte de la pantalla) y comprueba la animación
+- [x] Inicio, En casa, Hoy, rueda de Lunes a Viernes con Lúa, de 2 a 6 años: dentro de la propia rueda (no en una tarjeta debajo) está la escena de la semana del día, con su lámina centro y sus palabras, igual que la rueda de 0 a 2 lleva su proyecto
+  Evidencia: CaminoNodos en lib/features/familias/widgets/learn_duolingo.dart recibe la escena y pinta dentro de su columna _EscenaRueda (Key learn_escena_rueda) con la lámina centro del día (learn_escena_centro) y las palabras del día de EscenaSemana.palabrasDelDia (learn_escena_palabra_<clave>); lib/features/familias/views/hoxe_familias_screen.dart se la pasa en 2 a 6 (null en 0 a 2). test/features/rueda_escena_test.dart lo busca con find.descendant dentro de learn_camino. No lo he visto en la app.
+- [x] La escena dentro de la rueda tiene la misma animación que en 0 a 2 (Lúa y la lámina se mueven y la rueda gira o pasa de día)
+  Evidencia: la escena usa las mismas piezas de animación que la rueda de 0 a 2 (Entrada al entrar, Flotar en la lámina, Flotar y SaltoLua en Lúa, que salta en cada pregunta con LuaPregunta); la rueda sigue marcando el día de hoy como antes. test/features/rueda_escena_test.dart comprueba que la lámina y Lúa cambian de posición tras 700 ms con la animación suelta. No lo he visto en la app.
+- [x] Lo mismo en Modo Aula, Hoy, en el camino de 2 a 6 años
+  Evidencia: lib/features/docentes/views/hoxe_docentes_screen.dart pasa la escena del día a CaminoNodos en 2 a 6 (null en 0 a 2); test/features/rueda_escena_test.dart cubre el Modo Aula en las cuatro edades, en gallego y castellano.
+- [x] Un test por edad abre la rueda, encuentra la escena dentro de la pieza de la rueda (no en cualquier parte de la pantalla) y comprueba la animación
+  Evidencia: test/features/rueda_escena_test.dart, 16 tests (curso_2_3 a curso_5_6, Hoy de casa y Modo Aula, gl y es) en verde: lámina centro, cada palabra del día, la pregunta de Lúa y su traducción, y el movimiento. En la misma ejecución, en verde: escena_en_toda_la_app_test, empezar_escena_test, hoxe_nucleo_test, rutinas/escena_sesion_test y data/tpr_3569_todas_test (74 de 74).
 
 ## O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final
 

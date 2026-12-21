@@ -1003,6 +1003,9 @@ class _CaminoDoAula extends StatelessWidget {
                 feitoHoxe: false,
                 empezar: 'Empezar',
                 onNodo: abrir,
+                escena: escenaBanner,
+                language: lang,
+                audioService: audioService,
                 lua: FutureBuilder<CatalogoLua>(
                   future: CatalogoLua.cargar(),
                   initialData: CatalogoLua.lido,
