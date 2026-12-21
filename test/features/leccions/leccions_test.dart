@@ -96,6 +96,13 @@ void main() {
 
   // O-20261028-7: lo que el plan enseña sale en la primera edad que usa la
   // unidad; la siguiente no lo repite, lo da por sabido.
+  // O-20261221-4: Frank, 21/12/2026, «Dejar las diez fuera». Oito son
+  // palabras oficiais de semana de 4 a 5 (tools/curriculo/curriculo_2_6.py)
+  // e dúas levan doctor e sick, que o documento do modelo prohíbe.
+  const foraPorFrank = {
+    'block', 'tall', 'build', 'still', 'delicious', 'empty', 'full', 'pour', //
+    'doctor / vet', 'why a bandage the cat is sick',
+  };
   test('todo o que o plan ensina aparece no curso que o usa ou antes', () {
     final ensinado = <String>{};
     for (final c in cursos) {
@@ -113,7 +120,9 @@ void main() {
           File('assets/content/curriculo/calendario_curricular.json')
               .readAsStringSync())['cursos'][c] as Map;
       for (final uid in cal.values.toSet()) {
-        expect(plan[uid]!.difference(ensinado), isEmpty, reason: '$c $uid');
+        expect(
+            plan[uid]!.difference(ensinado).difference(foraPorFrank), isEmpty,
+            reason: '$c $uid');
       }
     }
   });
