@@ -1115,3 +1115,15 @@ Fuente: docs/PENDIENTES.md (tarea 7, Todo nuevo y original, nada repetido, y el 
   Evidencia: tools/check_nada_repetido.py, en tools/generadores_al_dia.sh, da OK (antes 180 repetidas). Las frases cambiadas viven en tools/escenas/biblioteca_propias.py (52 de la biblioteca), tools/escenas/microcuentos_propios.py (13 de los microcuentos), tools/gen_hogar.py (retos de casa sin repetir) y tools/gen_leccions.py (la capa de más no adelanta la frase del mes siguiente).
 - [x] Las escenas siguen sin ninguna pregunta ni paso de Lúa repetido
   Evidencia: tools/check_escenas.py.
+
+## O-20261221-2 · Tarea 8: la actividad del día con Lúa, escalonada con preguntas, como en 0 a 2
+
+Estado: cumplida
+> (21/12/2026) «Continúa con la ocho ya»
+Fuente: docs/PENDIENTES.md (tarea 8, Actividades escalonadas con preguntas, como en 0 a 2; trabajo ya hecho 84f6a602d); O-20261217-3 («la puta actividad que tienes puesta y es una única frase joder y te dije que tienen que ser cosas escalonadas con preguntas»); lib/features/familias/views/hoxe_familias_screen.dart (_TarxetaXogo, la tarjeta EL JUEGO DE HOY, que de 2 a 6 enseñaba solo el momento y una frase de rutina); assets/content/escenas/escenas_<curso>.json (dialogo de seis pasos).
+- [x] Inicio, En casa, Hoy, tarjeta EL JUEGO DE HOY, de 2 a 6 años: el título es el tema de la escena de la semana y debajo van los seis pasos escalonados de Lúa, cada uno con su número, el nombre de su fase y su pregunta en inglés con su traducción
+  Evidencia: Código: lib/features/familias/views/hoxe_familias_screen.dart (_TarxetaXogo recibe la escena de la semana; _PasoEscalonado con claves hoxe_xogo_paso_1 a hoxe_xogo_paso_6, y STEAM con hoxe_xogo_steam). Test: test/features/ux_l3_test.dart, en 5 a 6 exige los seis pasos y ninguno más. El test está escrito y no se ha ejecutado, por la orden de Frank de no compilar; dart analyze limpio. Esto no lo he visto en la app.
+- [x] La frase de rutina de siempre no se quita: va debajo de los pasos, no arriba
+  Evidencia: Código: misma tarjeta, hoxe_xogo_texto con el momento y la frase de rutina detrás del último paso. Test: ux_l3_test.dart comprueba que el texto contiene la frase de rutina de 5 a 6 (sin ejecutar).
+- [x] En 0 a 2 años la tarjeta sigue igual
+  Evidencia: Código: en 0 a 2 la escena es null y la tarjeta pinta el momento y la frase como antes. Test: ux_l3_test.dart exige que en 0 a 2 no haya hoxe_xogo_paso_1 (sin ejecutar).

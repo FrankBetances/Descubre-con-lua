@@ -372,6 +372,8 @@ void main() {
       expect(find.byKey(const Key('proxecto_0_2')), findsOneWidget);
       await irAoXogo(tester);
       final antes = texto(tester, 'hoxe_xogo_texto');
+      // O-20261221-2: en 0 a 2 la tarjeta sigue igual, sin los pasos.
+      expect(find.byKey(const Key('hoxe_xogo_paso_1')), findsNothing);
       await tester.drag(find.byType(Scrollable).first, const Offset(0, 30000));
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const ValueKey('selector_idade')));
@@ -400,7 +402,13 @@ void main() {
               .familias
               .rutinaFogar
               .resolve(lang);
-      expect(esperado, startsWith(despois));
+      // O-20261221-2: de 2 a 6 la frase de rutina va debajo de los seis
+      // pasos de Lúa, con su momento delante.
+      expect(despois, contains(esperado.split('. ').first));
+      for (var i = 1; i <= 6; i++) {
+        expect(find.byKey(Key('hoxe_xogo_paso_$i')), findsOneWidget);
+      }
+      expect(find.byKey(const Key('hoxe_xogo_paso_7')), findsNothing);
 
       // Explorar → Contos abre en esa edad, con el cuento de la semana
       // delante.

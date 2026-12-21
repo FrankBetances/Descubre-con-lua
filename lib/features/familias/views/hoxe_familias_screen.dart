@@ -1377,6 +1377,14 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         feito: _toca.eHoxe && _feitoHoxe,
                         racha: widget.store.rachaActual,
                         onComezar: _abrirXogo,
+                        // O-20261221-2: de 2 a 6 años, la escena de la
+                        // semana con los seis pasos de Lúa.
+                        escena: widget.cursoId == 'curso_0_2'
+                            ? null
+                            : EscenasRepositorio.sync(widget.cursoId)?.da(
+                                _toca.dia.mesCalendario,
+                                _toca.dia.semana,
+                              ),
                       ),
                     if (plan != null && curso != null) ...[
                       const SizedBox(height: 14),
@@ -1555,7 +1563,13 @@ class _TarxetaXogo extends StatelessWidget {
     required this.feito,
     required this.racha,
     required this.onComezar,
+    this.escena,
   });
+
+  /// O-20261221-2: de 2 a 6 años, la actividad del día deja de ser una sola
+  /// frase: el tema de la escena y los seis pasos escalonados de Lúa, cada
+  /// uno con su pregunta. La frase de rutina sigue, debajo.
+  final EscenaSemana? escena;
 
   final DiaCalendarioDual dia;
   final AppLanguage language;
@@ -1613,28 +1627,74 @@ class _TarxetaXogo extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 6),
-          Text(
-            fam.momento.resolve(language),
-            key: const Key('hoxe_xogo_titulo'),
-            style: const TextStyle(
-              fontSize: 23,
-              fontWeight: FontWeight.w800,
-              color: AppTheme.textPrimary,
-              height: 1.15,
+          if (escena case final e? when e.dialogo.isNotEmpty) ...[
+            Text(
+              e.tema.resolve(language),
+              key: const Key('hoxe_xogo_titulo'),
+              style: const TextStyle(
+                fontSize: 23,
+                fontWeight: FontWeight.w800,
+                color: AppTheme.textPrimary,
+                height: 1.15,
+              ),
             ),
-          ),
-          const SizedBox(height: 8),
-          // Entera: cortada con puntos suspensivos se perdía justo el título
-          // del cuento, que es lo que une el juego con la escuela.
-          Text(
-            _comezo(fam.rutinaFogar.resolve(language)),
-            key: const Key('hoxe_xogo_texto'),
-            style: const TextStyle(
-              fontSize: 15.5,
-              color: AppTheme.textPrimary,
-              height: 1.4,
+            if (e.steam?.resolve(language) case final st?
+                when st.isNotEmpty) ...[
+              const SizedBox(height: 4),
+              Text(
+                'STEAM: $st',
+                key: const Key('hoxe_xogo_steam'),
+                style: TextStyle(
+                  fontSize: 13.5,
+                  fontWeight: FontWeight.w700,
+                  color: context.acento,
+                ),
+              ),
+            ],
+            const SizedBox(height: 10),
+            for (final (i, d) in e.dialogo.indexed)
+              _PasoEscalonado(
+                key: Key('hoxe_xogo_paso_${i + 1}'),
+                numero: i + 1,
+                total: e.dialogo.length,
+                paso: d,
+                language: language,
+              ),
+            const SizedBox(height: 6),
+            Text(
+              '${fam.momento.resolve(language)}: '
+              '${_comezo(fam.rutinaFogar.resolve(language))}',
+              key: const Key('hoxe_xogo_texto'),
+              style: const TextStyle(
+                fontSize: 14,
+                color: AppTheme.textSecondary,
+                height: 1.4,
+              ),
             ),
-          ),
+          ] else ...[
+            Text(
+              fam.momento.resolve(language),
+              key: const Key('hoxe_xogo_titulo'),
+              style: const TextStyle(
+                fontSize: 23,
+                fontWeight: FontWeight.w800,
+                color: AppTheme.textPrimary,
+                height: 1.15,
+              ),
+            ),
+            const SizedBox(height: 8),
+            // Entera: cortada con puntos suspensivos se perdía justo el título
+            // del cuento, que es lo que une el juego con la escuela.
+            Text(
+              _comezo(fam.rutinaFogar.resolve(language)),
+              key: const Key('hoxe_xogo_texto'),
+              style: const TextStyle(
+                fontSize: 15.5,
+                color: AppTheme.textPrimary,
+                height: 1.4,
+              ),
+            ),
+          ],
           const SizedBox(height: 16),
           if (!feito)
             SizedBox(
@@ -1685,6 +1745,89 @@ class _TarxetaXogo extends StatelessWidget {
                 ),
               ],
             ),
+        ],
+      ),
+    );
+  }
+}
+
+/// O-20261221-2: un paso de la escalera de Lúa en la tarjeta del juego de
+/// hoy: su número, su fase, la pregunta en inglés y lo que significa.
+class _PasoEscalonado extends StatelessWidget {
+  const _PasoEscalonado({
+    super.key,
+    required this.numero,
+    required this.total,
+    required this.paso,
+    required this.language,
+  });
+
+  final int numero;
+  final int total;
+  final PasoDialogo paso;
+  final AppLanguage language;
+
+  @override
+  Widget build(BuildContext context) {
+    final isGl = language == AppLanguage.gl;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: 30,
+            height: 30,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: context.acento,
+              shape: BoxShape.circle,
+            ),
+            child: Text(
+              '$numero',
+              style: const TextStyle(
+                fontSize: 15,
+                fontWeight: FontWeight.w900,
+                color: Colors.white,
+              ),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  isGl
+                      ? 'Paso $numero de $total · ${paso.nomeFase.resolve(language)}'
+                      : 'Paso $numero de $total · ${paso.nomeFase.resolve(language)}',
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w800,
+                    color: context.acento,
+                  ),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  paso.en,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w800,
+                    color: AppTheme.textPrimary,
+                    height: 1.3,
+                  ),
+                ),
+                Text(
+                  paso.significado.resolve(language),
+                  style: const TextStyle(
+                    fontSize: 14,
+                    color: AppTheme.textSecondary,
+                    height: 1.3,
+                  ),
+                ),
+              ],
+            ),
+          ),
         ],
       ),
     );
