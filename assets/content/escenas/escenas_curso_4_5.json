@@ -184,9 +184,9 @@
     },
     {
      "tipo": "toca",
-     "en": "The book is on the table. Where is the book?",
-     "es": "El libro está encima de la mesa. ¿Dónde está el libro?",
-     "gl": "O libro está enriba da mesa. Onde está o libro?",
+     "en": "Book and table go together. Touch the book.",
+     "es": "Libro y mesa van juntos. Toca: libro.",
+     "gl": "Libro e mesa van xuntos. Toca: libro.",
      "palabras": [
       "book",
       "table"
@@ -282,11 +282,11 @@
     {
      "fase": "nombre",
      "palabra": "rule",
-     "en": "New word! What do we say?",
+     "en": "Respectful goes with...?",
      "r_en": "Rule!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Respetuoso va con...",
      "r_es": "¡Norma!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Respectuoso vai con...",
      "r_gl": "Norma!"
     },
     {
@@ -302,11 +302,11 @@
     {
      "fase": "accion",
      "palabra": "sit",
-     "en": "What do we do on the chair?",
+     "en": "What do we do with the chair?",
      "r_en": "We sit on the chair.",
-     "es": "¿Qué hacemos en la silla?",
+     "es": "¿Qué hacemos con silla?",
      "r_es": "Nos sentamos en la silla.",
-     "gl": "Que facemos na cadeira?",
+     "gl": "Que facemos con cadeira?",
      "r_gl": "Sentamos na cadeira."
     },
     {
@@ -647,12 +647,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «As nosas normas» · máis): \"The book is on the table. Where is the book?\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Nuestras normas» · más): \"The book is on the table. Where is the book?\", al aire libre con su gesto.",
-       "en": "The book is on the table. Where is the book?",
+       "gl": "No parque (escena «As nosas normas» · máis): \"Book and table go together. Touch the book.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Nuestras normas» · más): \"Book and table go together. Touch the book.\", al aire libre con su gesto.",
+       "en": "Book and table go together. Touch the book.",
        "xesto": {
-        "gl": "O libro está enriba da mesa. Onde está o libro?",
-        "es": "El libro está encima de la mesa. ¿Dónde está el libro?"
+        "gl": "Libro e mesa van xuntos. Toca: libro.",
+        "es": "Libro y mesa van juntos. Toca: libro."
        }
       }
      }
@@ -991,9 +991,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Big and small go together. Touch big.",
-     "es": "Grande y pequeño, pequeña van juntos. Toca: grande.",
-     "gl": "Grande e pequeno, pequena van xuntos. Toca: grande.",
+     "en": "First small, then big. Touch big.",
+     "es": "Primero pequeño, pequeña, luego grande. Toca: grande.",
+     "gl": "Primeiro pequeno, pequena, despois grande. Toca: grande.",
      "palabras": [
       "big",
       "small"
@@ -1020,11 +1020,11 @@
     {
      "fase": "nombre",
      "palabra": "build",
-     "en": "New word! What do we say?",
+     "en": "Tall tower goes with...?",
      "r_en": "Build!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Torre alta va con...",
      "r_es": "¡Construir!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Torre alta vai con...",
      "r_gl": "Construír!"
     },
     {
@@ -1293,9 +1293,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Construímos xuntos», para quen xa as di: une as de hoxe coas que volven (Blue, Table e Red). Pregúntalle: «Big and small go together. Touch big.»",
-     "es": "Escena «Construimos juntos», para quien ya las dice: une las de hoy con las que vuelven (Blue, Table y Red). Pregúntale: «Big and small go together. Touch big.»",
-     "en": "Big and small go together. Touch big.",
+     "gl": "Escena «Construímos xuntos», para quen xa as di: une as de hoxe coas que volven (Blue, Table e Red). Pregúntalle: «First small, then big. Touch big.»",
+     "es": "Escena «Construimos juntos», para quien ya las dice: une las de hoy con las que vuelven (Blue, Table y Red). Pregúntale: «First small, then big. Touch big.»",
+     "en": "First small, then big. Touch big.",
      "pezas": [
       {
        "en": "Blue",
@@ -1330,12 +1330,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Construímos xuntos» · máis): \"Big and small go together. Touch big.\", mentres botas a auga.",
-       "es": "En el baño (escena «Construimos juntos» · más): \"Big and small go together. Touch big.\", mientras echas el agua.",
-       "en": "Big and small go together. Touch big.",
+       "gl": "No baño (escena «Construímos xuntos» · máis): \"First small, then big. Touch big.\", mentres botas a auga.",
+       "es": "En el baño (escena «Construimos juntos» · más): \"First small, then big. Touch big.\", mientras echas el agua.",
+       "en": "First small, then big. Touch big.",
        "xesto": {
-        "gl": "Grande e pequeno, pequena van xuntos. Toca: grande.",
-        "es": "Grande y pequeño, pequeña van juntos. Toca: grande."
+        "gl": "Primeiro pequeno, pequena, despois grande. Toca: grande.",
+        "es": "Primero pequeño, pequeña, luego grande. Toca: grande."
        }
       },
       "comida": {
@@ -1746,11 +1746,11 @@
     {
      "fase": "nombre",
      "palabra": "healthy",
-     "en": "New word! What do we say?",
+     "en": "Soap bar goes with...?",
      "r_en": "Healthy!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Pastilla de jabón va con...",
      "r_es": "¡Sano!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Pastilla de xabón vai con...",
      "r_gl": "San!"
     },
     {
@@ -2474,12 +2474,12 @@
     },
     {
      "tipo": "toca",
-     "en": "A happy face. Touch happy.",
-     "es": "Cara: contento, contenta. Toca: contento, contenta.",
-     "gl": "Cara: contento, contenta. Toca: contento, contenta.",
+     "en": "Happy and smile go together. Touch happy.",
+     "es": "Contento, contenta y sonreír van juntos. Toca: contento, contenta.",
+     "gl": "Contento, contenta e sorrir van xuntos. Toca: contento, contenta.",
      "palabras": [
       "happy",
-      "face"
+      "smile"
      ],
      "respuesta": "happy",
      "opciones": [
@@ -2519,11 +2519,11 @@
     {
      "fase": "nombre",
      "palabra": "angry",
-     "en": "New word! What do we say?",
+     "en": "Face goes with...?",
      "r_en": "Angry!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Cara va con...",
      "r_es": "¡Enfadado!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Cara vai con...",
      "r_gl": "Enfadado!"
     },
     {
@@ -2870,12 +2870,12 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Sentimentos e palabras» · máis): \"A happy face. Touch happy.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Sentimientos y palabras» · más): \"A happy face. Touch happy.\", al sentar a la mesa.",
-       "en": "A happy face. Touch happy.",
+       "gl": "Na comida (escena «Sentimentos e palabras» · máis): \"Happy and smile go together. Touch happy.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Sentimientos y palabras» · más): \"Happy and smile go together. Touch happy.\", al sentar a la mesa.",
+       "en": "Happy and smile go together. Touch happy.",
        "xesto": {
-        "gl": "Cara: contento, contenta. Toca: contento, contenta.",
-        "es": "Cara: contento, contenta. Toca: contento, contenta."
+        "gl": "Contento, contenta e sorrir van xuntos. Toca: contento, contenta.",
+        "es": "Contento, contenta y sonreír van juntos. Toca: contento, contenta."
        }
       },
       "coche": {
@@ -3256,11 +3256,11 @@
     {
      "fase": "nombre",
      "palabra": "quick",
-     "en": "New word! What do we say?",
+     "en": "Quickly goes with...?",
      "r_en": "Quick!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Rápidamente va con...",
      "r_es": "¡Rápido!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Axiña vai con...",
      "r_gl": "Rápido!"
     },
     {
@@ -3996,11 +3996,11 @@
     {
      "fase": "nombre",
      "palabra": "race",
-     "en": "New word! What do we say?",
+     "en": "Fox goes with...?",
      "r_en": "Race!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Zorro va con...",
      "r_es": "¡Echar una carrera!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Raposo vai con...",
      "r_gl": "Botar unha carreira!"
     },
     {
@@ -4698,11 +4698,11 @@
     {
      "fase": "nombre",
      "palabra": "careful",
-     "en": "New word! What do we say?",
+     "en": "Foot goes with...?",
      "r_en": "Careful!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Pie va con...",
      "r_es": "¡Con cuidado!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Pé vai con...",
      "r_gl": "Con coidado!"
     },
     {
@@ -5312,11 +5312,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Boom, boom! Touch the drum.",
-     "es": "¡Bum, bum! Toca el tambor.",
-     "gl": "Bum, bum! Toca o tambor.",
+     "en": "Drum and beat go together. Touch the drum.",
+     "es": "Tambor y compás van juntos. Toca: tambor.",
+     "gl": "Tambor e compás van xuntos. Toca: tambor.",
      "palabras": [
-      "drum"
+      "drum",
+      "beat"
      ],
      "respuesta": "drum",
      "opciones": [
@@ -5429,21 +5430,21 @@
     {
      "fase": "nombre",
      "palabra": "clock",
-     "en": "New word! What do we say?",
+     "en": "Clap pattern goes with...?",
      "r_en": "Clock!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Serie de palmas va con...",
      "r_es": "¡Reloj!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Serie de palmas vai con...",
      "r_gl": "Reloxo!"
     },
     {
      "fase": "cualidad",
      "palabra": "loud",
-     "en": "Is the drum loud or quiet?",
+     "en": "Clap goes with...?",
      "r_en": "The drum is loud!",
-     "es": "¿El tambor suena fuerte o flojito?",
+     "es": "Aplaudir va con...",
      "r_es": "¡El tambor suena fuerte!",
-     "gl": "O tambor soa forte ou baixiño?",
+     "gl": "Bater palmas vai con...",
      "r_gl": "O tambor soa forte!"
     },
     {
@@ -6192,11 +6193,11 @@
     {
      "fase": "nombre",
      "palabra": "mountain",
-     "en": "New word! What do we say?",
+     "en": "Tree goes with...?",
      "r_en": "Mountain!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Árbol va con...",
      "r_es": "¡Montaña!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Árbore vai con...",
      "r_gl": "Montaña!"
     },
     {
@@ -6946,11 +6947,11 @@
     {
      "fase": "nombre",
      "palabra": "hill",
-     "en": "New word! What do we say?",
+     "en": "Acorn goes with...?",
      "r_en": "Hill!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Bellota va con...",
      "r_es": "¡Colina!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Landra vai con...",
      "r_gl": "Outeiro!"
     },
     {
@@ -6966,11 +6967,11 @@
     {
      "fase": "accion",
      "palabra": "wind",
-     "en": "What moves the leaves?",
+     "en": "Look at the leaf. What goes with it?",
      "r_en": "The wind moves the leaves.",
-     "es": "¿Qué mueve las hojas?",
+     "es": "Mira: hoja. ¿Qué va con eso?",
      "r_es": "El viento mueve las hojas.",
-     "gl": "Que move as follas?",
+     "gl": "Mira: folla. Que vai con iso?",
      "r_gl": "O vento move as follas."
     },
     {
@@ -7694,11 +7695,11 @@
     {
      "fase": "nombre",
      "palabra": "insect",
-     "en": "New word! What do we say?",
+     "en": "Snail goes with...?",
      "r_en": "Insect!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Caracol va con...",
      "r_es": "¡Insecto!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Caracol vai con...",
      "r_gl": "Insecto!"
     },
     {
@@ -8437,11 +8438,11 @@
     {
      "fase": "nombre",
      "palabra": "colour",
-     "en": "New word! What do we say?",
+     "en": "Mushroom goes with...?",
      "r_en": "Colour!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Seta va con...",
      "r_es": "¡Color!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Cogomelo vai con...",
      "r_gl": "Cor!"
     },
     {
@@ -9157,11 +9158,11 @@
     {
      "fase": "nombre",
      "palabra": "freeze",
-     "en": "New word! What do we say?",
+     "en": "Ice goes with...?",
      "r_en": "Freeze!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Hielo va con...",
      "r_es": "¡Congelarse!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Xeo vai con...",
      "r_gl": "Conxelarse!"
     },
     {
@@ -9867,12 +9868,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Small and big go together. Touch small.",
-     "es": "Pequeño, pequeña y grande van juntos. Toca: pequeño, pequeña.",
-     "gl": "Pequeno, pequena e grande van xuntos. Toca: pequeno, pequena.",
+     "en": "Small and add go together. Touch small.",
+     "es": "Pequeño, pequeña y añadir van juntos. Toca: pequeño, pequeña.",
+     "gl": "Pequeno, pequena e engadir van xuntos. Toca: pequeno, pequena.",
      "palabras": [
       "small",
-      "big"
+      "add"
      ],
      "respuesta": "small",
      "opciones": [
@@ -9896,11 +9897,11 @@
     {
      "fase": "nombre",
      "palabra": "add",
-     "en": "New word! What do we say?",
+     "en": "Add one more goes with...?",
      "r_en": "Add!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Añadir uno más va con...",
      "r_es": "¡Añadir!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Engadir un máis vai con...",
      "r_gl": "Engadir!"
     },
     {
@@ -10189,9 +10190,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Máis e menos», para quen xa as di: une as de hoxe coas que volven (Basket, Apple, Add one more, Ice e Cold). Pregúntalle: «Small and big go together. Touch small.»",
-     "es": "Escena «Más y menos», para quien ya las dice: une las de hoy con las que vuelven (Basket, Apple, Add one more, Ice y Cold). Pregúntale: «Small and big go together. Touch small.»",
-     "en": "Small and big go together. Touch small.",
+     "gl": "Escena «Máis e menos», para quen xa as di: une as de hoxe coas que volven (Basket, Apple, Add one more, Ice e Cold). Pregúntalle: «Small and add go together. Touch small.»",
+     "es": "Escena «Más y menos», para quien ya las dice: une las de hoy con las que vuelven (Basket, Apple, Add one more, Ice y Cold). Pregúntale: «Small and add go together. Touch small.»",
+     "en": "Small and add go together. Touch small.",
      "pezas": [
       {
        "en": "Basket",
@@ -10238,12 +10239,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Máis e menos» · máis): \"Small and big go together. Touch small.\", mentres botas a auga.",
-       "es": "En el baño (escena «Más y menos» · más): \"Small and big go together. Touch small.\", mientras echas el agua.",
-       "en": "Small and big go together. Touch small.",
+       "gl": "No baño (escena «Máis e menos» · máis): \"Small and add go together. Touch small.\", mentres botas a auga.",
+       "es": "En el baño (escena «Más y menos» · más): \"Small and add go together. Touch small.\", mientras echas el agua.",
+       "en": "Small and add go together. Touch small.",
        "xesto": {
-        "gl": "Pequeno, pequena e grande van xuntos. Toca: pequeno, pequena.",
-        "es": "Pequeño, pequeña y grande van juntos. Toca: pequeño, pequeña."
+        "gl": "Pequeno, pequena e engadir van xuntos. Toca: pequeno, pequena.",
+        "es": "Pequeño, pequeña y añadir van juntos. Toca: pequeño, pequeña."
        }
       },
       "comida": {
@@ -10655,11 +10656,11 @@
     {
      "fase": "nombre",
      "palabra": "electricity",
-     "en": "New word! What do we say?",
+     "en": "Star goes with...?",
      "r_en": "Electricity!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Estrella va con...",
      "r_es": "¡Electricidad!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Estrela vai con...",
      "r_gl": "Electricidade!"
     },
     {
@@ -11407,11 +11408,11 @@
     {
      "fase": "nombre",
      "palabra": "give",
-     "en": "New word! What do we say?",
+     "en": "Coat hook goes with...?",
      "r_en": "Give!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Perchero va con...",
      "r_es": "¡Dar!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Colgadoiro vai con...",
      "r_gl": "Dar!"
     },
     {
@@ -11427,11 +11428,11 @@
     {
      "fase": "accion",
      "palabra": "hat",
-     "en": "What goes on your head?",
+     "en": "What is in the coat?",
      "r_en": "A hat on my head.",
-     "es": "¿Qué va en tu cabeza?",
+     "es": "¿Qué hay en abrigo?",
      "r_es": "Un gorro en la cabeza.",
-     "gl": "Que vai na túa cabeza?",
+     "gl": "Que hai en abrigo?",
      "r_gl": "Un gorro na cabeza."
     },
     {
@@ -12923,11 +12924,11 @@
     {
      "fase": "nombre",
      "palabra": "above",
-     "en": "New word! What do we say?",
+     "en": "Cardboard box goes with...?",
      "r_en": "Above!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Caja de cartón va con...",
      "r_es": "¡Por encima!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Caixa de cartón vai con...",
      "r_gl": "Por riba!"
     },
     {
@@ -13703,11 +13704,11 @@
     {
      "fase": "nombre",
      "palabra": "taxi",
-     "en": "New word! What do we say?",
+     "en": "Bus stop goes with...?",
      "r_en": "Taxi!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Parada del autobús va con...",
      "r_es": "¡Taxi!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Parada do autobús vai con...",
      "r_gl": "Taxi!"
     },
     {
@@ -14482,11 +14483,11 @@
     {
      "fase": "nombre",
      "palabra": "mechanic",
-     "en": "New word! What do we say?",
+     "en": "Firefighter goes with...?",
      "r_en": "Mechanic!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Bombero va con...",
      "r_es": "¡Mecánica!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Bombeiro vai con...",
      "r_gl": "Mecánica!"
     },
     {
@@ -15225,11 +15226,11 @@
     {
      "fase": "nombre",
      "palabra": "theatre",
-     "en": "New word! What do we say?",
+     "en": "Face mask goes with...?",
      "r_en": "Theatre!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Careta va con...",
      "r_es": "¡Teatro!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Careta vai con...",
      "r_gl": "Teatro!"
     },
     {
@@ -15997,11 +15998,11 @@
     {
      "fase": "nombre",
      "palabra": "pirate",
-     "en": "New word! What do we say?",
+     "en": "King goes with...?",
      "r_en": "Pirate!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Rey va con...",
      "r_es": "¡Pirata!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Rei vai con...",
      "r_gl": "Pirata!"
     },
     {
@@ -16017,11 +16018,11 @@
     {
      "fase": "accion",
      "palabra": "castle",
-     "en": "Where does the king live?",
+     "en": "Where is the king?",
      "r_en": "In a big castle.",
-     "es": "¿Dónde vive el rey?",
+     "es": "¿Dónde está rey?",
      "r_es": "En un castillo grande.",
-     "gl": "Onde vive o rei?",
+     "gl": "Onde está rei?",
      "r_gl": "Nun castelo grande."
     },
     {
@@ -16734,21 +16735,21 @@
     {
      "fase": "nombre",
      "palabra": "player",
-     "en": "New word! What do we say?",
+     "en": "Speaking turn goes with...?",
      "r_en": "Player!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Turno de palabra va con...",
      "r_es": "¡Jugador!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Quenda de palabra vai con...",
      "r_gl": "Xogador!"
     },
     {
      "fase": "cualidad",
      "palabra": "friend",
-     "en": "Who plays with you?",
+     "en": "What can we turn?",
      "r_en": "My friend plays with me.",
-     "es": "¿Quién juega contigo?",
+     "es": "¿Qué podemos girar?",
      "r_es": "Mi amigo juega conmigo.",
-     "gl": "Quen xoga contigo?",
+     "gl": "Que podemos xirar?",
      "r_gl": "O meu amigo xoga comigo."
     },
     {
@@ -17496,11 +17497,11 @@
     {
      "fase": "nombre",
      "palabra": "show",
-     "en": "New word! What do we say?",
+     "en": "Puppet goes with...?",
      "r_en": "Show!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Títere va con...",
      "r_es": "¡Enseñar!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Monicreque vai con...",
      "r_gl": "Amosar!"
     },
     {
@@ -18228,11 +18229,11 @@
     {
      "fase": "nombre",
      "palabra": "sugar",
-     "en": "New word! What do we say?",
+     "en": "Lemon goes with...?",
      "r_en": "Sugar!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Limón va con...",
      "r_es": "¡Azúcar!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Limón vai con...",
      "r_gl": "Azucre!"
     },
     {
@@ -18951,11 +18952,11 @@
     {
      "fase": "nombre",
      "palabra": "large",
-     "en": "New word! What do we say?",
+     "en": "Look at the elephant. What goes with it?",
      "r_en": "Large!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Mira: elefante. ¿Qué va con eso?",
      "r_es": "¡Grande!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Mira: elefante. Que vai con iso?",
      "r_gl": "Grande!"
     },
     {
@@ -19581,9 +19582,9 @@
     },
     {
      "tipo": "toca",
-     "en": "The banana is yellow. Touch yellow.",
-     "es": "El plátano es amarillo. Toca el amarillo.",
-     "gl": "O plátano é amarelo. Toca o amarelo.",
+     "en": "First the banana, then yellow. Touch yellow.",
+     "es": "Primero plátano, luego amarillo, amarilla. Toca: amarillo, amarilla.",
+     "gl": "Primeiro plátano, despois amarelo, amarela. Toca: amarelo, amarela.",
      "palabras": [
       "yellow",
       "banana"
@@ -19693,11 +19694,11 @@
     {
      "fase": "nombre",
      "palabra": "vegetable",
-     "en": "New word! What do we say?",
+     "en": "Banana goes with...?",
      "r_en": "Vegetable!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Plátano va con...",
      "r_es": "¡Verdura!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Plátano vai con...",
      "r_gl": "Verdura!"
     },
     {
@@ -20443,11 +20444,11 @@
     {
      "fase": "nombre",
      "palabra": "market",
-     "en": "New word! What do we say?",
+     "en": "Cheap goes with...?",
      "r_en": "Market!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Barato va con...",
      "r_es": "¡Mercado!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Barato vai con...",
      "r_gl": "Mercado!"
     },
     {
@@ -21063,9 +21064,9 @@
     },
     {
      "tipo": "toca",
-     "en": "The sea is blue. Touch blue.",
-     "es": "El mar es azul. Toca el azul.",
-     "gl": "O mar é azul. Toca o azul.",
+     "en": "Look at the sea. Now touch blue.",
+     "es": "Mira: mar. Ahora toca: azul.",
+     "gl": "Mira: mar. Agora toca: azul.",
      "palabras": [
       "blue",
       "sea"
@@ -21198,11 +21199,11 @@
     {
      "fase": "nombre",
      "palabra": "island",
-     "en": "What is this?",
+     "en": "Look at the sea. What goes with it?",
      "r_en": "It is an island.",
-     "es": "¿Qué es esto?",
+     "es": "Mira: mar. ¿Qué va con eso?",
      "r_es": "Es una isla.",
-     "gl": "Que é isto?",
+     "gl": "Mira: mar. Que vai con iso?",
      "r_gl": "É unha illa."
     },
     {
@@ -21802,12 +21803,13 @@
     },
     {
      "tipo": "cuerpo",
-     "en": "Open your wings and fly!",
-     "es": "¡Abre las alas y vuela!",
-     "gl": "Abre as ás e voa!",
+     "en": "Open your wings and fly like a sea bird!",
+     "es": "¡Abre las alas y vuela como un ave marina!",
+     "gl": "Abre as ás e voa coma unha ave mariña!",
      "palabras": [
       "fly",
-      "wings"
+      "wings",
+      "bird"
      ]
     },
     {
@@ -21931,11 +21933,11 @@
     {
      "fase": "nombre",
      "palabra": "sea bird",
-     "en": "New word! What do we say?",
+     "en": "Feather goes with...?",
      "r_en": "Sea bird!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Pluma va con...",
      "r_es": "¡Ave marina!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Pluma vai con...",
      "r_gl": "Ave mariña!"
     },
     {
@@ -22158,12 +22160,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Gaivotas e cormoráns» · núcleo): \"Open your wings and fly!\", mentres botas a auga.",
-       "es": "En el baño (escena «Gaviotas y cormoranes» · núcleo): \"Open your wings and fly!\", mientras echas el agua.",
-       "en": "Open your wings and fly!",
+       "gl": "No baño (escena «Gaivotas e cormoráns» · núcleo): \"Open your wings and fly like a sea bird!\", mentres botas a auga.",
+       "es": "En el baño (escena «Gaviotas y cormoranes» · núcleo): \"Open your wings and fly like a sea bird!\", mientras echas el agua.",
+       "en": "Open your wings and fly like a sea bird!",
        "xesto": {
-        "gl": "Abre as ás e voa!",
-        "es": "¡Abre las alas y vuela!"
+        "gl": "Abre as ás e voa coma unha ave mariña!",
+        "es": "¡Abre las alas y vuela como un ave marina!"
        }
       },
       "comida": {
@@ -22662,11 +22664,11 @@
     {
      "fase": "nombre",
      "palabra": "swim down",
-     "en": "New word! What do we say?",
+     "en": "Octopus goes with...?",
      "r_en": "Swim down!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Pulpo va con...",
      "r_es": "¡Bucear hacia abajo!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Polbo vai con...",
      "r_gl": "Mergullarse!"
     },
     {
@@ -23410,11 +23412,11 @@
     {
      "fase": "nombre",
      "palabra": "rubbish",
-     "en": "New word! What do we say?",
+     "en": "Plant goes with...?",
      "r_en": "Rubbish!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Planta va con...",
      "r_es": "¡Desperdicio!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Planta vai con...",
      "r_gl": "Refugallo!"
     },
     {
@@ -24138,11 +24140,11 @@
     {
      "fase": "nombre",
      "palabra": "heavy",
-     "en": "New word! What do we say?",
+     "en": "Stone goes with...?",
      "r_en": "Heavy!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Piedra va con...",
      "r_es": "¡Pesado, pesada!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Pedra vai con...",
      "r_gl": "Pesado, pesada!"
     },
     {
@@ -24794,11 +24796,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Splash! Touch splash.",
-     "es": "¡Chof! Toca salpicar.",
-     "gl": "Chof! Toca salpicar.",
+     "en": "Splash and water go together. Touch splash.",
+     "es": "Salpicar y agua van juntos. Toca: salpicar.",
+     "gl": "Salpicar e auga van xuntos. Toca: salpicar.",
      "palabras": [
-      "splash"
+      "splash",
+      "water"
      ],
      "respuesta": "splash",
      "opciones": [
@@ -24880,11 +24883,11 @@
     {
      "fase": "nombre",
      "palabra": "pour",
-     "en": "New word! What do we say?",
+     "en": "What do we do with the water?",
      "r_en": "Pour!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "¿Qué hacemos con agua?",
      "r_es": "¡Echar!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Que facemos con auga?",
      "r_gl": "Verter!"
     },
     {
@@ -25242,12 +25245,12 @@
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (escena «Auga en movemento» · máis): \"Splash! Touch splash.\", con voz suave antes do conto.",
-       "es": "Antes de dormir (escena «Agua en movimiento» · más): \"Splash! Touch splash.\", con voz suave antes del cuento.",
-       "en": "Splash! Touch splash.",
+       "gl": "Antes de durmir (escena «Auga en movemento» · máis): \"Splash and water go together. Touch splash.\", con voz suave antes do conto.",
+       "es": "Antes de dormir (escena «Agua en movimiento» · más): \"Splash and water go together. Touch splash.\", con voz suave antes del cuento.",
+       "en": "Splash and water go together. Touch splash.",
        "xesto": {
-        "gl": "Chof! Toca salpicar.",
-        "es": "¡Chof! Toca salpicar."
+        "gl": "Salpicar e auga van xuntos. Toca: salpicar.",
+        "es": "Salpicar y agua van juntos. Toca: salpicar."
        }
       },
       "parque": {
@@ -25486,11 +25489,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Look! Touch the rain boots.",
-     "es": "¡Mira! Toca: botas de lluvia.",
-     "gl": "Mira! Toca: botas de choiva.",
+     "en": "Rain boots and rain go together. Touch the rain boots.",
+     "es": "Botas de lluvia y lluvia van juntos. Toca: botas de lluvia.",
+     "gl": "Botas de choiva e chuvia van xuntos. Toca: botas de choiva.",
      "palabras": [
-      "rain boots"
+      "rain boots",
+      "rain"
      ],
      "respuesta": "rain boots",
      "opciones": [
@@ -25635,11 +25639,11 @@
     {
      "fase": "nombre",
      "palabra": "storm",
-     "en": "New word! What do we say?",
+     "en": "Rain boots goes with...?",
      "r_en": "Storm!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Botas de lluvia va con...",
      "r_es": "¡Tormenta!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Botas de choiva vai con...",
      "r_gl": "Treboada!"
     },
     {
@@ -25927,12 +25931,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Choiva e sol, arco da vella» · núcleo): \"Look! Touch the rain boots.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Lluvia y sol, arcoíris» · núcleo): \"Look! Touch the rain boots.\", al aire libre con su gesto.",
-       "en": "Look! Touch the rain boots.",
+       "gl": "No parque (escena «Choiva e sol, arco da vella» · núcleo): \"Rain boots and rain go together. Touch the rain boots.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Lluvia y sol, arcoíris» · núcleo): \"Rain boots and rain go together. Touch the rain boots.\", al aire libre con su gesto.",
+       "en": "Rain boots and rain go together. Touch the rain boots.",
        "xesto": {
-        "gl": "Mira! Toca: botas de choiva.",
-        "es": "¡Mira! Toca: botas de lluvia."
+        "gl": "Botas de choiva e chuvia van xuntos. Toca: botas de choiva.",
+        "es": "Botas de lluvia y lluvia van juntos. Toca: botas de lluvia."
        }
       }
      }
@@ -26417,11 +26421,11 @@
     {
      "fase": "nombre",
      "palabra": "waterfall",
-     "en": "New word! What do we say?",
+     "en": "Sea urchin goes with...?",
      "r_en": "Waterfall!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Erizo de mar va con...",
      "r_es": "¡Cascada!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Ourizo de mar vai con...",
      "r_gl": "Fervenza!"
     },
     {
@@ -27201,11 +27205,11 @@
     {
      "fase": "nombre",
      "palabra": "fishing",
-     "en": "New word! What do we say?",
+     "en": "Rope goes with...?",
      "r_en": "Fishing!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Cuerda va con...",
      "r_es": "¡Pesca!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Corda vai con...",
      "r_gl": "Pesca!"
     },
     {
@@ -27917,9 +27921,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Sun and flower go together. Touch the sun.",
-     "es": "Sol y flor van juntos. Toca: sol.",
-     "gl": "Sol e flor van xuntos. Toca: sol.",
+     "en": "Look at the flower. Now touch the sun.",
+     "es": "Mira: flor. Ahora toca: sol.",
+     "gl": "Mira: flor. Agora toca: sol.",
      "palabras": [
       "sun",
       "flower"
@@ -27946,11 +27950,11 @@
     {
      "fase": "nombre",
      "palabra": "remember",
-     "en": "New word! What do we say?",
+     "en": "Last goes with...?",
      "r_en": "Remember!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Último, última va con...",
      "r_es": "¡Recordar!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Último, última vai con...",
      "r_gl": "Lembrar!"
     },
     {
@@ -28289,9 +28293,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Lembramos o curso», para quen xa as di: une as de hoxe coas que volven (Flower, Tree, Fox, Ice, Elephant e Octopus). Pregúntalle: «Sun and flower go together. Touch the sun.»",
-     "es": "Escena «Recordamos el curso», para quien ya las dice: une las de hoy con las que vuelven (Flower, Tree, Fox, Ice, Elephant y Octopus). Pregúntale: «Sun and flower go together. Touch the sun.»",
-     "en": "Sun and flower go together. Touch the sun.",
+     "gl": "Escena «Lembramos o curso», para quen xa as di: une as de hoxe coas que volven (Flower, Tree, Fox, Ice, Elephant e Octopus). Pregúntalle: «Look at the flower. Now touch the sun.»",
+     "es": "Escena «Recordamos el curso», para quien ya las dice: une las de hoy con las que vuelven (Flower, Tree, Fox, Ice, Elephant y Octopus). Pregúntale: «Look at the flower. Now touch the sun.»",
+     "en": "Look at the flower. Now touch the sun.",
      "pezas": [
       {
        "en": "Flower",
@@ -28344,12 +28348,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Lembramos o curso» · máis): \"Sun and flower go together. Touch the sun.\", mentres botas a auga.",
-       "es": "En el baño (escena «Recordamos el curso» · más): \"Sun and flower go together. Touch the sun.\", mientras echas el agua.",
-       "en": "Sun and flower go together. Touch the sun.",
+       "gl": "No baño (escena «Lembramos o curso» · máis): \"Look at the flower. Now touch the sun.\", mentres botas a auga.",
+       "es": "En el baño (escena «Recordamos el curso» · más): \"Look at the flower. Now touch the sun.\", mientras echas el agua.",
+       "en": "Look at the flower. Now touch the sun.",
        "xesto": {
-        "gl": "Sol e flor van xuntos. Toca: sol.",
-        "es": "Sol y flor van juntos. Toca: sol."
+        "gl": "Mira: flor. Agora toca: sol.",
+        "es": "Mira: flor. Ahora toca: sol."
        }
       },
       "comida": {
@@ -28758,11 +28762,11 @@
     {
      "fase": "nombre",
      "palabra": "grow up",
-     "en": "New word! What do we say?",
+     "en": "School bag goes with...?",
      "r_en": "Grow up!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Mochila del colegio va con...",
      "r_es": "¡Crecer!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Mochila da escola vai con...",
      "r_gl": "Medrar!"
     },
     {
@@ -29406,9 +29410,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Fill the bucket with sand. Where is the bucket?",
-     "es": "Llena el cubo de arena. ¿Dónde está el cubo?",
-     "gl": "Enche o caldeiro de area. Onde está o caldeiro?",
+     "en": "Bucket and sand go together. Touch the bucket.",
+     "es": "Cubo y arena van juntos. Toca: cubo.",
+     "gl": "Balde e area van xuntos. Toca: balde.",
      "palabras": [
       "bucket",
       "sand"
@@ -29422,11 +29426,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Dig with the spade. Touch the spade.",
-     "es": "Cava con la pala. Toca la pala.",
-     "gl": "Cava coa pa. Toca a pa.",
+     "en": "Spade and sand go together. Touch the spade.",
+     "es": "Pala y arena van juntos. Toca: pala.",
+     "gl": "Pa e area van xuntos. Toca: pa.",
      "palabras": [
-      "spade"
+      "spade",
+      "sand"
      ],
      "respuesta": "spade",
      "opciones": [
@@ -29519,11 +29524,11 @@
     {
      "fase": "nombre",
      "palabra": "picnic",
-     "en": "New word! What do we say?",
+     "en": "Beach goes with...?",
      "r_en": "Picnic!",
-     "es": "¡Palabra nueva! ¿Qué decimos?",
+     "es": "Playa va con...",
      "r_es": "¡Pícnic!",
-     "gl": "Palabra nova! Que dicimos?",
+     "gl": "Praia vai con...",
      "r_gl": "Merenda no campo!"
     },
     {
@@ -29916,12 +29921,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Xogos de verán» · máis): \"Dig with the spade. Touch the spade.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Juegos de verano» · más): \"Dig with the spade. Touch the spade.\", al aire libre con su gesto.",
-       "en": "Dig with the spade. Touch the spade.",
+       "gl": "No parque (escena «Xogos de verán» · máis): \"Spade and sand go together. Touch the spade.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Juegos de verano» · más): \"Spade and sand go together. Touch the spade.\", al aire libre con su gesto.",
+       "en": "Spade and sand go together. Touch the spade.",
        "xesto": {
-        "gl": "Cava coa pa. Toca a pa.",
-        "es": "Cava con la pala. Toca la pala."
+        "gl": "Pa e area van xuntos. Toca: pa.",
+        "es": "Pala y arena van juntos. Toca: pala."
        }
       }
      }

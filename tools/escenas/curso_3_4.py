@@ -635,7 +635,7 @@ ESCENAS = [
              ("toca", "spade", [], "Dig, dig with the spade. Touch the spade.", "Cava, cava con la pala. Toca la pala.", "Cava, cava coa pa. Toca a pa."),
              ("toca", "shell", ["sand"], "A pretty shell in the sand. Where is the shell?", "Una concha bonita en la arena. ¿Dónde está la concha?", "Unha cuncha bonita na area. Onde está a cuncha?"),
              ("toca", "crab", [], "Look, a crab! Touch the crab.", "¡Mira, un cangrejo! Toca el cangrejo.", "Mira, un cangrexo! Toca o cangrexo."),
-             ("cuerpo", None, ["crab"], "Walk sideways like a crab.", "Anda de lado como un cangrejo.", "Anda de lado coma un cangrexo."),
+             ("cuerpo", None, ["crab"], "Walk sideways like a crab on the sand.", "Anda de lado como un cangrejo en la arena.", "Anda de lado coma un cangrexo na area."),
              ("toca", "hat", ["sun"], "Hot sun: put on your hat! Touch the hat.", "Sol fuerte: ¡ponte el gorro! Toca el gorro.", "Sol forte: pon o gorro! Toca o gorro."),
          ]),
     dict(mes=6, semana=3, centro="octopus",

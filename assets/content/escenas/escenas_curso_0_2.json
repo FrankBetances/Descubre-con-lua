@@ -3634,9 +3634,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Eyes and face go together. Touch the eyes.",
-     "es": "Ojos y cara van juntos. Toca: ojos.",
-     "gl": "Ollos e cara van xuntos. Toca: ollos.",
+     "en": "Look at the face. Now touch the eyes.",
+     "es": "Mira: cara. Ahora toca: ojos.",
+     "gl": "Mira: cara. Agora toca: ollos.",
      "palabras": [
       "eyes",
       "face"
@@ -3898,12 +3898,12 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Espello, espelliño» · máis): \"Eyes and face go together. Touch the eyes.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Espejo, espejito» · más): \"Eyes and face go together. Touch the eyes.\", al sentar a la mesa.",
-       "en": "Eyes and face go together. Touch the eyes.",
+       "gl": "Na comida (escena «Espello, espelliño» · máis): \"Look at the face. Now touch the eyes.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Espejo, espejito» · más): \"Look at the face. Now touch the eyes.\", al sentar a la mesa.",
+       "en": "Look at the face. Now touch the eyes.",
        "xesto": {
-        "gl": "Ollos e cara van xuntos. Toca: ollos.",
-        "es": "Ojos y cara van juntos. Toca: ojos."
+        "gl": "Mira: cara. Agora toca: ollos.",
+        "es": "Mira: cara. Ahora toca: ojos."
        }
       },
       "coche": {
@@ -5331,12 +5331,12 @@
     },
     {
      "tipo": "toca",
-     "en": "A brown chestnut. Touch brown.",
-     "es": "Una castaña marrón. Toca marrón.",
-     "gl": "Unha castaña marrón. Toca marrón.",
+     "en": "Brown and leaf go together. Touch brown.",
+     "es": "Marrón y hoja van juntos. Toca: marrón.",
+     "gl": "Marrón e folla van xuntos. Toca: marrón.",
      "palabras": [
       "brown",
-      "chestnut"
+      "leaf"
      ],
      "respuesta": "brown",
      "opciones": [
@@ -5427,9 +5427,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Brown and leaf go together. Touch brown.",
-     "es": "Marrón y hoja van juntos. Toca: marrón.",
-     "gl": "Marrón e folla van xuntos. Toca: marrón.",
+     "en": "Look at the leaf. Now touch brown.",
+     "es": "Mira: hoja. Ahora toca: marrón.",
+     "gl": "Mira: folla. Agora toca: marrón.",
      "palabras": [
       "brown",
       "leaf"
@@ -5635,9 +5635,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «As follas caen», para quen xa as di: une as de hoxe coas que volven (Basket e Chestnut). Pregúntalle: «Brown and leaf go together. Touch brown.»",
-     "es": "Escena «Las hojas caen», para quien ya las dice: une las de hoy con las que vuelven (Basket y Chestnut). Pregúntale: «Brown and leaf go together. Touch brown.»",
-     "en": "Brown and leaf go together. Touch brown.",
+     "gl": "Escena «As follas caen», para quen xa as di: une as de hoxe coas que volven (Basket e Chestnut). Pregúntalle: «Look at the leaf. Now touch brown.»",
+     "es": "Escena «Las hojas caen», para quien ya las dice: une las de hoy con las que vuelven (Basket y Chestnut). Pregúntale: «Look at the leaf. Now touch brown.»",
+     "en": "Look at the leaf. Now touch brown.",
      "pezas": [
       {
        "en": "Basket",
@@ -5666,12 +5666,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «As follas caen» · máis): \"Brown and leaf go together. Touch brown.\", mentres botas a auga.",
-       "es": "En el baño (escena «Las hojas caen» · más): \"Brown and leaf go together. Touch brown.\", mientras echas el agua.",
-       "en": "Brown and leaf go together. Touch brown.",
+       "gl": "No baño (escena «As follas caen» · máis): \"Look at the leaf. Now touch brown.\", mentres botas a auga.",
+       "es": "En el baño (escena «Las hojas caen» · más): \"Look at the leaf. Now touch brown.\", mientras echas el agua.",
+       "en": "Look at the leaf. Now touch brown.",
        "xesto": {
-        "gl": "Marrón e folla van xuntos. Toca: marrón.",
-        "es": "Marrón y hoja van juntos. Toca: marrón."
+        "gl": "Mira: folla. Agora toca: marrón.",
+        "es": "Mira: hoja. Ahora toca: marrón."
        }
       },
       "comida": {
@@ -8881,12 +8881,12 @@
     },
     {
      "tipo": "toca",
-     "en": "A kiss from daddy. Touch the kiss.",
-     "es": "Un beso de papá. Toca el beso.",
-     "gl": "Un bico de papá. Toca o bico.",
+     "en": "Kiss and baby go together. Touch kiss.",
+     "es": "Besar y bebé van juntos. Toca: besar.",
+     "gl": "Bicar e bebé van xuntos. Toca: bicar.",
      "palabras": [
       "kiss",
-      "daddy"
+      "baby"
      ],
      "respuesta": "kiss",
      "opciones": [
@@ -8929,9 +8929,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Kiss and baby go together. Touch kiss.",
-     "es": "Besar y bebé van juntos. Toca: besar.",
-     "gl": "Bicar e bebé van xuntos. Toca: bicar.",
+     "en": "Look at the baby. Now touch kiss.",
+     "es": "Mira: bebé. Ahora toca: besar.",
+     "gl": "Mira: bebé. Agora toca: bicar.",
      "palabras": [
       "kiss",
       "baby"
@@ -9158,12 +9158,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Festas en familia» · núcleo): \"A kiss from daddy. Touch the kiss.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Fiestas en familia» · núcleo): \"A kiss from daddy. Touch the kiss.\", al aire libre con su gesto.",
-       "en": "A kiss from daddy. Touch the kiss.",
+       "gl": "No parque (escena «Festas en familia» · núcleo): \"Kiss and baby go together. Touch kiss.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Fiestas en familia» · núcleo): \"Kiss and baby go together. Touch kiss.\", al aire libre con su gesto.",
+       "en": "Kiss and baby go together. Touch kiss.",
        "xesto": {
-        "gl": "Un bico de papá. Toca o bico.",
-        "es": "Un beso de papá. Toca el beso."
+        "gl": "Bicar e bebé van xuntos. Toca: bicar.",
+        "es": "Besar y bebé van juntos. Toca: besar."
        }
       }
      }
@@ -9218,12 +9218,12 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Festas en familia» · máis): \"Kiss and baby go together. Touch kiss.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Fiestas en familia» · más): \"Kiss and baby go together. Touch kiss.\", mirando por la ventana en la silla.",
-       "en": "Kiss and baby go together. Touch kiss.",
+       "gl": "No coche (escena «Festas en familia» · máis): \"Look at the baby. Now touch kiss.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Fiestas en familia» · más): \"Look at the baby. Now touch kiss.\", mirando por la ventana en la silla.",
+       "en": "Look at the baby. Now touch kiss.",
        "xesto": {
-        "gl": "Bicar e bebé van xuntos. Toca: bicar.",
-        "es": "Besar y bebé van juntos. Toca: besar."
+        "gl": "Mira: bebé. Agora toca: bicar.",
+        "es": "Mira: bebé. Ahora toca: besar."
        }
       },
       "vestirse": {
@@ -9245,12 +9245,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Festas en familia» · máis): \"A kiss from daddy. Touch the kiss.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Fiestas en familia» · más): \"A kiss from daddy. Touch the kiss.\", al aire libre con su gesto.",
-       "en": "A kiss from daddy. Touch the kiss.",
+       "gl": "No parque (escena «Festas en familia» · máis): \"Kiss and baby go together. Touch kiss.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Fiestas en familia» · más): \"Kiss and baby go together. Touch kiss.\", al aire libre con su gesto.",
+       "en": "Kiss and baby go together. Touch kiss.",
        "xesto": {
-        "gl": "Un bico de papá. Toca o bico.",
-        "es": "Un beso de papá. Toca el beso."
+        "gl": "Bicar e bebé van xuntos. Toca: bicar.",
+        "es": "Besar y bebé van juntos. Toca: besar."
        }
       }
      }
@@ -15270,11 +15270,12 @@
     },
     {
      "tipo": "toca",
-     "en": "A small ball. Touch small.",
-     "es": "Una pelota pequeña. Toca pequeño.",
-     "gl": "Unha pelota pequena. Toca pequeno.",
+     "en": "Look at big. Now touch small.",
+     "es": "Mira: grande. Ahora toca: pequeño, pequeña.",
+     "gl": "Mira: grande. Agora toca: pequeno, pequena.",
      "palabras": [
-      "small"
+      "small",
+      "big"
      ],
      "respuesta": "small",
      "opciones": [
@@ -15343,9 +15344,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Big and small go together. Touch big.",
-     "es": "Grande y pequeño, pequeña van juntos. Toca: grande.",
-     "gl": "Grande e pequeno, pequena van xuntos. Toca: grande.",
+     "en": "Look at small. Now touch big.",
+     "es": "Mira: pequeño, pequeña. Ahora toca: grande.",
+     "gl": "Mira: pequeno, pequena. Agora toca: grande.",
      "palabras": [
       "big",
       "small"
@@ -15359,9 +15360,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Small and big go together. Touch small.",
-     "es": "Pequeño, pequeña y grande van juntos. Toca: pequeño, pequeña.",
-     "gl": "Pequeno, pequena e grande van xuntos. Toca: pequeno, pequena.",
+     "en": "First big, then small. Touch small.",
+     "es": "Primero grande, luego pequeño, pequeña. Toca: pequeño, pequeña.",
+     "gl": "Primeiro grande, despois pequeno, pequena. Toca: pequeno, pequena.",
      "palabras": [
       "small",
       "big"
@@ -15556,20 +15557,20 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Pelotas que rodan» · núcleo): \"A small ball. Touch small.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Pelotas que ruedan» · núcleo): \"A small ball. Touch small.\", al aire libre con su gesto.",
-       "en": "A small ball. Touch small.",
+       "gl": "No parque (escena «Pelotas que rodan» · núcleo): \"Look at big. Now touch small.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Pelotas que ruedan» · núcleo): \"Look at big. Now touch small.\", al aire libre con su gesto.",
+       "en": "Look at big. Now touch small.",
        "xesto": {
-        "gl": "Unha pelota pequena. Toca pequeno.",
-        "es": "Una pelota pequeña. Toca pequeño."
+        "gl": "Mira: grande. Agora toca: pequeno, pequena.",
+        "es": "Mira: grande. Ahora toca: pequeño, pequeña."
        }
       }
      }
     },
     "mais": {
-     "gl": "Escena «Pelotas que rodan», para quen xa as di: une as de hoxe coas que volven (Red e Blue). Pregúntalle: «Small and big go together. Touch small.»",
-     "es": "Escena «Pelotas que ruedan», para quien ya las dice: une las de hoy con las que vuelven (Red y Blue). Pregúntale: «Small and big go together. Touch small.»",
-     "en": "Small and big go together. Touch small.",
+     "gl": "Escena «Pelotas que rodan», para quen xa as di: une as de hoxe coas que volven (Red e Blue). Pregúntalle: «First big, then small. Touch small.»",
+     "es": "Escena «Pelotas que ruedan», para quien ya las dice: une las de hoy con las que vuelven (Red y Blue). Pregúntale: «First big, then small. Touch small.»",
+     "en": "First big, then small. Touch small.",
      "pezas": [
       {
        "en": "Red",
@@ -15598,21 +15599,21 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Pelotas que rodan» · máis): \"Small and big go together. Touch small.\", mentres botas a auga.",
-       "es": "En el baño (escena «Pelotas que ruedan» · más): \"Small and big go together. Touch small.\", mientras echas el agua.",
-       "en": "Small and big go together. Touch small.",
+       "gl": "No baño (escena «Pelotas que rodan» · máis): \"First big, then small. Touch small.\", mentres botas a auga.",
+       "es": "En el baño (escena «Pelotas que ruedan» · más): \"First big, then small. Touch small.\", mientras echas el agua.",
+       "en": "First big, then small. Touch small.",
        "xesto": {
-        "gl": "Pequeno, pequena e grande van xuntos. Toca: pequeno, pequena.",
-        "es": "Pequeño, pequeña y grande van juntos. Toca: pequeño, pequeña."
+        "gl": "Primeiro grande, despois pequeno, pequena. Toca: pequeno, pequena.",
+        "es": "Primero grande, luego pequeño, pequeña. Toca: pequeño, pequeña."
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Pelotas que rodan» · máis): \"Big and small go together. Touch big.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Pelotas que ruedan» · más): \"Big and small go together. Touch big.\", al sentar a la mesa.",
-       "en": "Big and small go together. Touch big.",
+       "gl": "Na comida (escena «Pelotas que rodan» · máis): \"Look at small. Now touch big.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Pelotas que ruedan» · más): \"Look at small. Now touch big.\", al sentar a la mesa.",
+       "en": "Look at small. Now touch big.",
        "xesto": {
-        "gl": "Grande e pequeno, pequena van xuntos. Toca: grande.",
-        "es": "Grande y pequeño, pequeña van juntos. Toca: grande."
+        "gl": "Mira: pequeno, pequena. Agora toca: grande.",
+        "es": "Mira: pequeño, pequeña. Ahora toca: grande."
        }
       },
       "coche": {
@@ -15850,9 +15851,9 @@
     },
     {
      "tipo": "toca",
-     "en": "A red apple. Touch red.",
-     "es": "Una manzana roja. Toca rojo.",
-     "gl": "Unha mazá vermella. Toca vermello.",
+     "en": "Look at the apple. Now touch red.",
+     "es": "Mira: manzana. Ahora toca: rojo, roja.",
+     "gl": "Mira: mazá. Agora toca: vermello, vermella.",
      "palabras": [
       "red",
       "apple"
@@ -15924,9 +15925,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Red and apple go together. Touch red.",
-     "es": "Rojo, roja y manzana van juntos. Toca: rojo, roja.",
-     "gl": "Vermello, vermella e mazá van xuntos. Toca: vermello, vermella.",
+     "en": "First the apple, then red. Touch red.",
+     "es": "Primero manzana, luego rojo, roja. Toca: rojo, roja.",
+     "gl": "Primeiro mazá, despois vermello, vermella. Toca: vermello, vermella.",
      "palabras": [
       "red",
       "apple"
@@ -16137,12 +16138,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Froitas de cores» · núcleo): \"A red apple. Touch red.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Frutas de colores» · núcleo): \"A red apple. Touch red.\", al aire libre con su gesto.",
-       "en": "A red apple. Touch red.",
+       "gl": "No parque (escena «Froitas de cores» · núcleo): \"Look at the apple. Now touch red.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Frutas de colores» · núcleo): \"Look at the apple. Now touch red.\", al aire libre con su gesto.",
+       "en": "Look at the apple. Now touch red.",
        "xesto": {
-        "gl": "Unha mazá vermella. Toca vermello.",
-        "es": "Una manzana roja. Toca rojo."
+        "gl": "Mira: mazá. Agora toca: vermello, vermella.",
+        "es": "Mira: manzana. Ahora toca: rojo, roja."
        }
       }
      }
@@ -16188,12 +16189,12 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Froitas de cores» · máis): \"Red and apple go together. Touch red.\", ao sentar á mesa.",
-       "es": "En la comida (escena «Frutas de colores» · más): \"Red and apple go together. Touch red.\", al sentar a la mesa.",
-       "en": "Red and apple go together. Touch red.",
+       "gl": "Na comida (escena «Froitas de cores» · máis): \"First the apple, then red. Touch red.\", ao sentar á mesa.",
+       "es": "En la comida (escena «Frutas de colores» · más): \"First the apple, then red. Touch red.\", al sentar a la mesa.",
+       "en": "First the apple, then red. Touch red.",
        "xesto": {
-        "gl": "Vermello, vermella e mazá van xuntos. Toca: vermello, vermella.",
-        "es": "Rojo, roja y manzana van juntos. Toca: rojo, roja."
+        "gl": "Primeiro mazá, despois vermello, vermella. Toca: vermello, vermella.",
+        "es": "Primero manzana, luego rojo, roja. Toca: rojo, roja."
        }
       },
       "coche": {
@@ -21704,9 +21705,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Wave and sea go together. Touch wave.",
-     "es": "Saludar con la mano y mar van juntos. Toca: saludar con la mano.",
-     "gl": "Acenar e mar van xuntos. Toca: acenar.",
+     "en": "Look at the sea. Now touch wave.",
+     "es": "Mira: mar. Ahora toca: saludar con la mano.",
+     "gl": "Mira: mar. Agora toca: acenar.",
      "palabras": [
       "wave",
       "sea"
@@ -22008,12 +22009,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Peixiños e ondas» · máis): \"Wave and sea go together. Touch wave.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Pececitos y olas» · más): \"Wave and sea go together. Touch wave.\", mientras ponemos la ropa.",
-       "en": "Wave and sea go together. Touch wave.",
+       "gl": "Ao vestirse (escena «Peixiños e ondas» · máis): \"Look at the sea. Now touch wave.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Pececitos y olas» · más): \"Look at the sea. Now touch wave.\", mientras ponemos la ropa.",
+       "en": "Look at the sea. Now touch wave.",
        "xesto": {
-        "gl": "Acenar e mar van xuntos. Toca: acenar.",
-        "es": "Saludar con la mano y mar van juntos. Toca: saludar con la mano."
+        "gl": "Mira: mar. Agora toca: acenar.",
+        "es": "Mira: mar. Ahora toca: saludar con la mano."
        }
       },
       "durmir": {
@@ -22197,11 +22198,12 @@
     },
     {
      "tipo": "toca",
-     "en": "Hat on! Touch the hat.",
-     "es": "¡Gorro puesto! Toca el gorro.",
-     "gl": "Gorro posto! Toca o gorro.",
+     "en": "Hat and sun go together. Touch the hat.",
+     "es": "Gorro y sol van juntos. Toca: gorro.",
+     "gl": "Gorro e sol van xuntos. Toca: gorro.",
      "palabras": [
-      "hat"
+      "hat",
+      "sun"
      ],
      "respuesta": "hat",
      "opciones": [
@@ -22270,9 +22272,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Hat and sun go together. Touch the hat.",
-     "es": "Gorro y sol van juntos. Toca: gorro.",
-     "gl": "Gorro e sol van xuntos. Toca: gorro.",
+     "en": "Look at the sun. Now touch the hat.",
+     "es": "Mira: sol. Ahora toca: gorro.",
+     "gl": "Mira: sol. Agora toca: gorro.",
      "palabras": [
       "hat",
       "sun"
@@ -22302,9 +22304,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Roll and ball go together. Touch roll.",
-     "es": "Rodar y pelota van juntos. Toca: rodar.",
-     "gl": "Rodar e pelota van xuntos. Toca: rodar.",
+     "en": "Look at the ball. Now touch roll.",
+     "es": "Mira: pelota. Ahora toca: rodar.",
+     "gl": "Mira: pelota. Agora toca: rodar.",
      "palabras": [
       "roll",
       "ball"
@@ -22471,12 +22473,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Sol de verán» · núcleo): \"Hat on! Touch the hat.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Sol de verano» · núcleo): \"Hat on! Touch the hat.\", mientras ponemos la ropa.",
-       "en": "Hat on! Touch the hat.",
+       "gl": "Ao vestirse (escena «Sol de verán» · núcleo): \"Hat and sun go together. Touch the hat.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Sol de verano» · núcleo): \"Hat and sun go together. Touch the hat.\", mientras ponemos la ropa.",
+       "en": "Hat and sun go together. Touch the hat.",
        "xesto": {
-        "gl": "Gorro posto! Toca o gorro.",
-        "es": "¡Gorro puesto! Toca el gorro."
+        "gl": "Gorro e sol van xuntos. Toca: gorro.",
+        "es": "Gorro y sol van juntos. Toca: gorro."
        }
       },
       "durmir": {
@@ -22500,9 +22502,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Sol de verán», para quen xa as di: une as de hoxe coas que volven (Box e Sea). Pregúntalle: «Roll and ball go together. Touch roll.»",
-     "es": "Escena «Sol de verano», para quien ya las dice: une las de hoy con las que vuelven (Box y Sea). Pregúntale: «Roll and ball go together. Touch roll.»",
-     "en": "Roll and ball go together. Touch roll.",
+     "gl": "Escena «Sol de verán», para quen xa as di: une as de hoxe coas que volven (Box e Sea). Pregúntalle: «Look at the ball. Now touch roll.»",
+     "es": "Escena «Sol de verano», para quien ya las dice: une las de hoy con las que vuelven (Box y Sea). Pregúntale: «Look at the ball. Now touch roll.»",
+     "en": "Look at the ball. Now touch roll.",
      "pezas": [
       {
        "en": "Box",
@@ -22531,12 +22533,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Sol de verán» · máis): \"Roll and ball go together. Touch roll.\", mentres botas a auga.",
-       "es": "En el baño (escena «Sol de verano» · más): \"Roll and ball go together. Touch roll.\", mientras echas el agua.",
-       "en": "Roll and ball go together. Touch roll.",
+       "gl": "No baño (escena «Sol de verán» · máis): \"Look at the ball. Now touch roll.\", mentres botas a auga.",
+       "es": "En el baño (escena «Sol de verano» · más): \"Look at the ball. Now touch roll.\", mientras echas el agua.",
+       "en": "Look at the ball. Now touch roll.",
        "xesto": {
-        "gl": "Rodar e pelota van xuntos. Toca: rodar.",
-        "es": "Rodar y pelota van juntos. Toca: rodar."
+        "gl": "Mira: pelota. Agora toca: rodar.",
+        "es": "Mira: pelota. Ahora toca: rodar."
        }
       },
       "comida": {
@@ -22549,12 +22551,12 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Sol de verán» · máis): \"Hat and sun go together. Touch the hat.\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Sol de verano» · más): \"Hat and sun go together. Touch the hat.\", mirando por la ventana en la silla.",
-       "en": "Hat and sun go together. Touch the hat.",
+       "gl": "No coche (escena «Sol de verán» · máis): \"Look at the sun. Now touch the hat.\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Sol de verano» · más): \"Look at the sun. Now touch the hat.\", mirando por la ventana en la silla.",
+       "en": "Look at the sun. Now touch the hat.",
        "xesto": {
-        "gl": "Gorro e sol van xuntos. Toca: gorro.",
-        "es": "Gorro y sol van juntos. Toca: gorro."
+        "gl": "Mira: sol. Agora toca: gorro.",
+        "es": "Mira: sol. Ahora toca: gorro."
        }
       },
       "vestirse": {
@@ -22751,11 +22753,12 @@
     },
     {
      "tipo": "toca",
-     "en": "A big smile. Touch the smile.",
-     "es": "Una gran sonrisa. Toca la sonrisa.",
-     "gl": "Un gran sorriso. Toca o sorriso.",
+     "en": "Smile and hello go together. Touch smile.",
+     "es": "Sonreír y hola van juntos. Toca: sonreír.",
+     "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
      "palabras": [
-      "smile"
+      "smile",
+      "hello"
      ],
      "respuesta": "smile",
      "opciones": [
@@ -22839,9 +22842,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Kiss and hug go together. Touch kiss.",
-     "es": "Besar y abrazar van juntos. Toca: besar.",
-     "gl": "Bicar e abrazar van xuntos. Toca: bicar.",
+     "en": "Look at hug. Now touch kiss.",
+     "es": "Mira: abrazar. Ahora toca: besar.",
+     "gl": "Mira: abrazar. Agora toca: bicar.",
      "palabras": [
       "kiss",
       "hug"
@@ -22871,9 +22874,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Smile and hello go together. Touch smile.",
-     "es": "Sonreír y hola van juntos. Toca: sonreír.",
-     "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
+     "en": "Look at hello. Now touch smile.",
+     "es": "Mira: hola. Ahora toca: sonreír.",
+     "gl": "Mira: ola. Agora toca: sorrir.",
      "palabras": [
       "smile",
       "hello"
@@ -23076,12 +23079,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Adeus, curso!» · núcleo): \"A big smile. Touch the smile.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¡Adiós, curso!» · núcleo): \"A big smile. Touch the smile.\", mientras ponemos la ropa.",
-       "en": "A big smile. Touch the smile.",
+       "gl": "Ao vestirse (escena «Adeus, curso!» · núcleo): \"Smile and hello go together. Touch smile.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¡Adiós, curso!» · núcleo): \"Smile and hello go together. Touch smile.\", mientras ponemos la ropa.",
+       "en": "Smile and hello go together. Touch smile.",
        "xesto": {
-        "gl": "Un gran sorriso. Toca o sorriso.",
-        "es": "Una gran sonrisa. Toca la sonrisa."
+        "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
+        "es": "Sonreír y hola van juntos. Toca: sonreír."
        }
       },
       "durmir": {
@@ -23145,12 +23148,12 @@
        }
       },
       "comida": {
-       "gl": "Na comida (escena «Adeus, curso!» · máis): \"Smile and hello go together. Touch smile.\", ao sentar á mesa.",
-       "es": "En la comida (escena «¡Adiós, curso!» · más): \"Smile and hello go together. Touch smile.\", al sentar a la mesa.",
-       "en": "Smile and hello go together. Touch smile.",
+       "gl": "Na comida (escena «Adeus, curso!» · máis): \"Look at hello. Now touch smile.\", ao sentar á mesa.",
+       "es": "En la comida (escena «¡Adiós, curso!» · más): \"Look at hello. Now touch smile.\", al sentar a la mesa.",
+       "en": "Look at hello. Now touch smile.",
        "xesto": {
-        "gl": "Sorrir e ola van xuntos. Toca: sorrir.",
-        "es": "Sonreír y hola van juntos. Toca: sonreír."
+        "gl": "Mira: ola. Agora toca: sorrir.",
+        "es": "Mira: hola. Ahora toca: sonreír."
        }
       },
       "coche": {
@@ -23163,12 +23166,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Adeus, curso!» · máis): \"Kiss and hug go together. Touch kiss.\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «¡Adiós, curso!» · más): \"Kiss and hug go together. Touch kiss.\", mientras ponemos la ropa.",
-       "en": "Kiss and hug go together. Touch kiss.",
+       "gl": "Ao vestirse (escena «Adeus, curso!» · máis): \"Look at hug. Now touch kiss.\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «¡Adiós, curso!» · más): \"Look at hug. Now touch kiss.\", mientras ponemos la ropa.",
+       "en": "Look at hug. Now touch kiss.",
        "xesto": {
-        "gl": "Bicar e abrazar van xuntos. Toca: bicar.",
-        "es": "Besar y abrazar van juntos. Toca: besar."
+        "gl": "Mira: abrazar. Agora toca: bicar.",
+        "es": "Mira: abrazar. Ahora toca: besar."
        }
       },
       "durmir": {

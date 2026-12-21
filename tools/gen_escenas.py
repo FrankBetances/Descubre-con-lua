@@ -395,6 +395,70 @@ def reforzar(esc: dict, palabra) -> dict:
     return esc
 
 
+_USADAS: set[str] = set()
+_USADAS_DIALOGO: set[str] = set()
+NUEVA_PALABRA = "New word! What do we say?"
+
+
+def _cap(t: str) -> str:
+    return t[:1].upper() + t[1:]
+
+
+def _variantes_toca(k: str, otra: str, palabra) -> list[tuple[str, str, str]]:
+    """Otras maneras de pedir que se toque `k` junto a `otra` (tarea 7)."""
+    wk, wo = palabra(k), palabra(otra)
+    fk, fo = _toca_forma(wk["en"]), _toca_forma(wo["en"])
+    sk, so = ({x: w["significado"][x].lower() for x in ("es", "gl")} for w in (wk, wo))
+    return [
+        (f"{_cap(wk['en'].lower())} and {wo['en'].lower()} go together. Touch {fk}.",
+         f"{_cap(sk['es'])} y {so['es']} van juntos. Toca: {sk['es']}.",
+         f"{_cap(sk['gl'])} e {so['gl']} van xuntos. Toca: {sk['gl']}."),
+        (f"Look at {fo}. Now touch {fk}.",
+         f"Mira: {so['es']}. Ahora toca: {sk['es']}.",
+         f"Mira: {so['gl']}. Agora toca: {sk['gl']}."),
+        (f"First {fo}, then {fk}. Touch {fk}.",
+         f"Primero {so['es']}, luego {sk['es']}. Toca: {sk['es']}.",
+         f"Primeiro {so['gl']}, despois {sk['gl']}. Toca: {sk['gl']}."),
+        (f"Can you find {fk} near {fo}? Touch {fk}.",
+         f"¿Encuentras {sk['es']} cerca de {so['es']}? Toca: {sk['es']}.",
+         f"Atopas {sk['gl']} preto de {so['gl']}? Toca: {sk['gl']}."),
+    ]
+
+
+def _pregunta_conexion(w: str, c: dict, palabra) -> list[tuple[str, str, str]]:
+    """Preguntas del diálogo de Lúa cuya respuesta es `w`, sacadas de una
+    conexión de la escena (tarea 7: en vez de «New word! What do we say?»)."""
+    de, tipo, a = c["de"], c["tipo"], c["a"]
+    o = a if de == w else de
+    wo = palabra(o)
+    fo = _toca_forma(wo["en"])
+    so = {x: wo["significado"][x].lower() for x in ("es", "gl")}
+    out = []
+    if tipo == "accion" and w == a:
+        out.append((f"What do we do with {fo}?", f"¿Qué hacemos con {so['es']}?", f"Que facemos con {so['gl']}?"))
+    elif tipo == "accion":
+        out.append((f"What can we {wo['en'].lower()}?", f"¿Qué podemos {so['es']}?", f"Que podemos {so['gl']}?"))
+    elif tipo == "partes" and w == a:
+        out.append((f"What does {fo} have?", f"¿Qué tiene {so['es']}?", f"Que ten {so['gl']}?"))
+    elif tipo == "partes":
+        out.append((f"What has {fo}?", f"¿Quién tiene {so['es']}?", f"Quen ten {so['gl']}?"))
+    elif tipo == "lugar" and w == de:
+        out.append((f"What is in {fo}?", f"¿Qué hay en {so['es']}?", f"Que hai en {so['gl']}?"))
+    elif tipo == "lugar":
+        out.append((f"Where is {fo}?", f"¿Dónde está {so['es']}?", f"Onde está {so['gl']}?"))
+    elif tipo == "necesita" and w == a:
+        out.append((f"What does {fo} need?", f"¿Qué necesita {so['es']}?", f"Que necesita {so['gl']}?"))
+    elif tipo == "color" and w == a:
+        out.append((f"What colour is {fo}?", f"¿De qué color es {so['es']}?", f"De que cor é {so['gl']}?"))
+    elif tipo == "contrario":
+        out.append((f"What is the opposite of {wo['en'].lower()}?", f"¿Qué es lo contrario de {so['es']}?",
+                    f"Que é o contrario de {so['gl']}?"))
+    out.append((f"{_cap(wo['en'].lower())} goes with...?", f"{_cap(so['es'])} va con...", f"{_cap(so['gl'])} vai con..."))
+    out.append((f"Look at {fo}. What goes with it?", f"Mira: {so['es']}. ¿Qué va con eso?",
+                f"Mira: {so['gl']}. Que vai con iso?"))
+    return out
+
+
 def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
     def palabra(k: str) -> dict:
         e = principal(entradas[k])
@@ -431,11 +495,37 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
                 giro = n % 3
                 preg["respuesta"] = resp
                 preg["opciones"] = opciones[giro:] + opciones[:giro]
+            # Tarea 7: nada repetido. Una pregunta de tocar que ya salió en otra
+            # escena (de cualquier edad, en orden) se pide de otra manera.
+            if tipo == "toca" and preg["en"].lower() in _USADAS:
+                conex = [c.split(">") for c in esc["conexiones"]]
+                otras = [c[2] if c[0] == resp else c[0] for c in conex if resp in (c[0], c[2])]
+                otras += [x for x in propias if x != resp and x not in otras]
+                for otra in otras:
+                    nueva = next((v for v in _variantes_toca(resp, otra, palabra)
+                                  if v[0].lower() not in _USADAS), None)
+                    if nueva:
+                        preg["en"], preg["es"], preg["gl"] = nueva
+                        preg["palabras"] = [x for x in dict.fromkeys([resp, otra]) if nombra(x, nueva[0])]
+                        break
+            _USADAS.add(preg["en"].lower())
             cadena.append(preg)
         dialogo = [
             dict(zip(("fase", "palabra", "en", "r_en", "es", "r_es", "gl", "r_gl"), (FASES[n], *paso)))
             for n, paso in enumerate(dialogo_de(curso).get((esc["mes"], esc["semana"]), []))
         ]
+        conexiones = [dict(zip(("de", "tipo", "a"), c.split(">"))) for c in esc["conexiones"]]
+        for d in dialogo:
+            if d["en"] == NUEVA_PALABRA or d["en"].lower() in _USADAS_DIALOGO:
+                cs = sorted((c for c in conexiones if d["palabra"] in (c["de"], c["a"])),
+                            key=lambda c: c["tipo"] == "con")
+                for c in cs:
+                    nueva = next((v for v in _pregunta_conexion(d["palabra"], c, palabra)
+                                  if v[0].lower() not in _USADAS_DIALOGO), None)
+                    if nueva:
+                        d["en"], d["es"], d["gl"] = nueva
+                        break
+            _USADAS_DIALOGO.add(d["en"].lower())
         usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"])
                         | {d["palabra"] for d in dialogo})
         tema = temas[(curso, esc["mes"], esc["semana"])]
@@ -446,7 +536,7 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             # R-STEAM: cada escena nombra el STEAM de su mes.
             "steam": steam_mes[(curso, esc["mes"])],
             "centro": esc["centro"], "satelites": [s for s in esc["satelites"] if s != esc["centro"]],
-            "conexiones": [dict(zip(("de", "tipo", "a"), c.split(">"))) for c in esc["conexiones"]],
+            "conexiones": conexiones,
             "repasa": esc["repasa"],
             "cadena": cadena,
             # O-20261217-3: el diálogo escalonado de Lúa (2 a 6 años).
@@ -477,6 +567,9 @@ def main() -> int:
     check = "--check" in sys.argv
     entradas, temas = catalogo()
     fallos = []
+    construidas: list[dict] = []
+    _USADAS.clear()
+    _USADAS_DIALOGO.clear()
     for curso, escenas in cargar_escenas().items():
         # El centro y la lámina de cada paso del diálogo de Lúa tienen que ser de
         # su edad; lo demás de fuera lo quita solo_de_su_edad al construir.
@@ -487,7 +580,9 @@ def main() -> int:
         if faltan:
             fallos.append(f"{curso}: palabras que no están en el catálogo: {faltan}")
             continue
-        texto = json.dumps(construir(curso, escenas, entradas, temas), ensure_ascii=False, indent=1) + "\n"
+        hechas = construir(curso, escenas, entradas, temas)
+        construidas.append(hechas)
+        texto = json.dumps(hechas, ensure_ascii=False, indent=1) + "\n"
         ruta = SAIDA / f"escenas_{curso}.json"
         if check:
             if not ruta.exists() or ruta.read_text(encoding="utf-8") != texto:
@@ -502,13 +597,13 @@ def main() -> int:
     sig_ruta = RAIZ / "assets" / "content" / "significados" / "significados.json"
     sig = json.loads(sig_ruta.read_text(encoding="utf-8"))
     nuevo = dict(sig["significados"])
-    for curso, escenas in cargar_escenas().items():
-        for e in escenas:
-            for (_t, _r, _x, en, es, gl) in e["cadena"]:
-                nuevo.setdefault(en, {"gl": gl, "es": es})
-            for (_l, en, r_en, es, r_es, gl, r_gl) in dialogo_de(curso).get((e["mes"], e["semana"]), []):
-                nuevo.setdefault(en, {"gl": gl, "es": es})
-                nuevo.setdefault(r_en, {"gl": r_gl, "es": r_es})
+    for hechas in construidas:
+        for e in hechas["escenas"]:
+            for p in e["cadena"]:
+                nuevo.setdefault(p["en"], {"gl": p["gl"], "es": p["es"]})
+            for d in e.get("dialogo", []):
+                nuevo.setdefault(d["en"], {"gl": d["gl"], "es": d["es"]})
+                nuevo.setdefault(d["r_en"], {"gl": d["r_gl"], "es": d["r_es"]})
     if nuevo != sig["significados"]:
         if check:
             fallos.append("significados.json no tiene el significado de todas las preguntas: corre python3 tools/gen_escenas.py")

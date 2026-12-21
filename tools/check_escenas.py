@@ -96,6 +96,7 @@ def main() -> int:
         for fila in csv.DictReader(f):
             curso_de[fila["id"]] = fila["curso_destino"]
     sin = []
+    vistas: dict[str, str] = {}
     for curso in CURSOS:
         ruta = RAIZ / "assets" / "content" / "escenas" / f"escenas_{curso}.json"
         if not ruta.exists():
@@ -154,6 +155,15 @@ def main() -> int:
             propias = {e["centro"], *e["satelites"]}
             if not any(k not in propias for p in e["cadena"] for k in p["palabras"]):
                 fallos.append(f"{n}: la cadena no repasa nada de fuera de la escena")
+            # Tarea 7: nada repetido. Ninguna pregunta ni paso del diálogo de Lúa
+            # se dice igual en dos escenas, y no queda «New word! What do we say?».
+            for t in [p["en"] for p in e["cadena"]] + [d["en"] for d in e.get("dialogo", [])]:
+                k = t.strip().lower()
+                if k == "new word! what do we say?":
+                    fallos.append(f"{n}: el diálogo pregunta «{t}», que no se puede contestar")
+                elif k in vistas and vistas[k] != n:
+                    fallos.append(f"{n}: «{t}» ya sale en {vistas[k]}")
+                vistas.setdefault(k, n)
             for i, p in enumerate(e["cadena"], 1):
                 if not p["palabras"]:
                     fallos.append(f"{n} pregunta {i}: no trabaja ninguna palabra")

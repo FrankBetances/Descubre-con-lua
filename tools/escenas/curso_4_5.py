@@ -522,7 +522,7 @@ ESCENAS = [
              ("toca", "fly away", [], "Look! Can you fly away? Touch fly away.", "¡Mira! Toca: echar a volar.", "Mira! Toca: saír voando."),
              ("toca", "bird", [], "Seagulls and cormorants fly over the sea. Touch the bird.", "Gaviotas y cormoranes vuelan sobre el mar. Toca el pájaro.", "Gaivotas e corvos mariños voan sobre o mar. Toca o paxaro."),
              ("toca", "wings", ["bird"], "Birds have wings. Where are the wings?", "Los pájaros tienen alas. ¿Dónde están las alas?", "Os paxaros teñen ás. Onde están as ás?"),
-             ("cuerpo", None, ["fly", "wings", "bird"], "Open your wings and fly!", "¡Abre las alas y vuela!", "Abre as ás e voa!"),
+             ("cuerpo", None, ["fly", "wings", "bird"], "Open your wings and fly like a sea bird!", "¡Abre las alas y vuela como un ave marina!", "Abre as ás e voa coma unha ave mariña!"),
              ("toca", "sky", ["fly"], "Birds fly in the sky. Touch the sky.", "Los pájaros vuelan en el cielo. Toca el cielo.", "Os paxaros voan no ceo. Toca o ceo."),
              ("toca", "feather", ["bird"], "A soft feather falls down. Touch the feather.", "Cae una pluma suave. Toca la pluma.", "Cae unha pluma suave. Toca a pluma."),
              ("toca", "nest", ["bird"], "The bird has eggs in the nest. Where is the nest?", "El pájaro tiene huevos en el nido. ¿Dónde está el nido?", "O paxaro ten ovos no niño. Onde está o niño?"),

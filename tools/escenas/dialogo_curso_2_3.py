@@ -140,7 +140,7 @@ DIALOGO = {
     (1, 1): [
         ('home', "Home! Let's go out. Here comes the...?", 'Bus!', '¡Casa! Vamos a salir. Viene el...', '¡Autobús!', 'Casa! Imos saír. Vén o...', 'Autobús!'),
         ('bus', 'What is this?', 'Bus!', '¿Qué es esto?', '¡Autobús!', 'Que é isto?', 'Autobús!'),
-        ('big', 'Big or small?', 'Big!', '¿Grande o pequeño?', '¡Grande!', 'Grande ou pequeno?', 'Grande!'),
+        ('big', 'Is the bus big or small?', 'Big!', '¿El autobús es grande o pequeño?', '¡Grande!', 'O autobús é grande ou pequeno?', 'Grande!'),
         ('go', 'Stop or go?', 'Go!', '¿Para o sigue?', '¡Sigue!', 'Para ou segue?', 'Segue!'),
         ('stop', 'The bus came to us. What did it do?', 'Stop!', 'El autobús llegó. ¿Qué hizo?', '¡Parar!', 'O autobús chegou. Que fixo?', 'Parar!'),
         ('driver', 'At home, be the bus...?', 'Driver!', 'En casa, sé el...', '¡Conductor!', 'Na casa, se o...', 'Condutor!'),
@@ -205,7 +205,7 @@ DIALOGO = {
         ('drum', 'Drum! A drum is round.', 'Circle!', '¡Tambor! Un tambor es redondo.', '¡Círculo!', 'Tambor! Un tambor é redondo.', 'Círculo!'),
         ('circle', 'What shape?', 'Circle!', '¿Qué forma?', '¡Círculo!', 'Que forma?', 'Círculo!'),
         ('square', 'And this?', 'Square!', '¿Y esta?', '¡Cuadrado!', 'E esta?', 'Cadrado!'),
-        ('red', 'What colour?', 'Red!', '¿De qué color?', '¡Rojo!', 'De que cor?', 'Vermello!'),
+        ('red', 'What colour is the square?', 'Red!', '¿De qué color es el cuadrado?', '¡Rojo!', 'De que cor é o cadrado?', 'Vermello!'),
         ('star', 'We drew points. What did we make?', 'Star!', 'Dibujamos puntas. ¿Qué hicimos?', '¡Estrella!', 'Debuxamos puntas. Que fixemos?', 'Estrela!'),
         ('box', 'At home, a box is a...?', 'Square!', 'En casa, una caja es un...', '¡Cuadrado!', 'Na casa, unha caixa é un...', 'Cadrado!'),
     ],
