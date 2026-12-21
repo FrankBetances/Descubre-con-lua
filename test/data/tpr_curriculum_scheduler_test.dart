@@ -119,7 +119,8 @@ void main() {
         expect(curso.totalPalabras, greaterThan(0), reason: curso.id);
       }
       // O-20261220-3: las 3417 apartadas vuelven, cada una a su edad.
-      expect(programa.totalPalabras, 4216);
+      // O-20261221-4: y entran 40 piezas del plan curricular en su edad.
+      expect(programa.totalPalabras, 4256);
     });
 
     test(
@@ -159,12 +160,13 @@ void main() {
             reason: '$cid sin complejas');
       }
       // O-20261220-3: entran todas las palabras, cada una en su edad.
+      // O-20261221-4: más 40 piezas del plan curricular.
       expect(programa.porCategoria, {
-        'noun': 1600,
-        'verb': 1034,
-        'adjective': 785,
-        'phrase': 477,
-        'complex': 320,
+        'noun': 1603,
+        'verb': 1037,
+        'adjective': 787,
+        'phrase': 498,
+        'complex': 331,
       });
     });
 

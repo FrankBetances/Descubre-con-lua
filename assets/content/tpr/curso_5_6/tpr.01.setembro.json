@@ -616,6 +616,24 @@
           "lamina": "pal_xesto_together_we_are_stronger"
         },
         {
+          "id": "5_6.setembro.s2.paper",
+          "en": "Paper",
+          "gl": "Papel",
+          "es": "Papel",
+          "tprAction": {
+            "gl": "Alisar unha folla enriba da mesa",
+            "es": "Alisar una hoja encima de la mesa"
+          },
+          "category": "noun",
+          "steam_pillar": "core_language",
+          "curriculum_block": "core_noun",
+          "semantic_field": "everyday_world",
+          "importancia": 64.09,
+          "nivel": "prioritaria",
+          "curriculum_order": 34,
+          "lamina": "pal_pal_paper"
+        },
+        {
           "id": "5_6.setembro.s2.badge",
           "en": "Badge",
           "gl": "Insignia",
@@ -631,7 +649,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 34
+          "curriculum_order": 35
         },
         {
           "id": "5_6.setembro.s2.celebrate-as-a-team",
@@ -649,7 +667,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 17.23,
           "nivel": "frecuente",
-          "curriculum_order": 35
+          "curriculum_order": 36
         },
         {
           "id": "5_6.setembro.s2.determined",
@@ -666,7 +684,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 36,
+          "curriculum_order": 37,
           "lamina": "pal_xesto_determined"
         },
         {
@@ -684,7 +702,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.82,
           "nivel": "frecuente",
-          "curriculum_order": 37,
+          "curriculum_order": 38,
           "lamina": "pal_xesto_encourage"
         },
         {
@@ -702,7 +720,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 38,
+          "curriculum_order": 39,
           "lamina": "pal_xesto_inclusive"
         },
         {
@@ -721,7 +739,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.21,
           "nivel": "frecuente",
-          "curriculum_order": 39
+          "curriculum_order": 40
         },
         {
           "id": "5_6.setembro.s2.organised",
@@ -738,7 +756,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 40,
+          "curriculum_order": 41,
           "lamina": "pal_xesto_organised"
         },
         {
@@ -756,7 +774,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 41,
+          "curriculum_order": 42,
           "lamina": "pal_xesto_supportive"
         },
         {
@@ -774,7 +792,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 42,
+          "curriculum_order": 43,
           "lamina": "pal_xesto_teamwork"
         },
         {
@@ -792,7 +810,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.78,
           "nivel": "frecuente",
-          "curriculum_order": 43,
+          "curriculum_order": 44,
           "lamina": "pal_xesto_you_can_do_it"
         }
       ]
@@ -818,9 +836,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 43.88,
+          "importancia": 41.14,
           "nivel": "prioritaria",
-          "curriculum_order": 44
+          "curriculum_order": 45
         },
         {
           "id": "5_6.setembro.s3.answer",
@@ -835,9 +853,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 36.84,
+          "importancia": 36.33,
           "nivel": "prioritaria",
-          "curriculum_order": 45,
+          "curriculum_order": 46,
           "lamina": "pal_cur_answer"
         },
         {
@@ -855,7 +873,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 44.58,
-          "curriculum_order": 46,
+          "curriculum_order": 47,
           "lamina": "pal_cur_try"
         },
         {
@@ -872,8 +890,8 @@
           "curriculum_block": "tpr_verb",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 52.23,
-          "curriculum_order": 47,
+          "importancia": 51.38,
+          "curriculum_order": 48,
           "lamina": "pal_cur_think"
         },
         {
@@ -891,7 +909,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.01,
           "nivel": "prioritaria",
-          "curriculum_order": 48,
+          "curriculum_order": 49,
           "lamina": "pal_xesto_ask_for_help"
         },
         {
@@ -909,7 +927,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 47.77,
           "nivel": "prioritaria",
-          "curriculum_order": 49,
+          "curriculum_order": 50,
           "lamina": "pal_xesto_figure_out"
         },
         {
@@ -927,7 +945,7 @@
           "semantic_field": "building_objects",
           "importancia": 37.85,
           "nivel": "prioritaria",
-          "curriculum_order": 50,
+          "curriculum_order": 51,
           "lamina": "pal_xesto_plan_b"
         },
         {
@@ -946,7 +964,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.09,
           "nivel": "prioritaria",
-          "curriculum_order": 51
+          "curriculum_order": 52
         },
         {
           "id": "5_6.setembro.s3.question-mark",
@@ -964,7 +982,7 @@
           "semantic_field": "music_art",
           "importancia": 29.4,
           "nivel": "prioritaria",
-          "curriculum_order": 52
+          "curriculum_order": 53
         },
         {
           "id": "5_6.setembro.s3.solution",
@@ -981,7 +999,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.53,
           "nivel": "prioritaria",
-          "curriculum_order": 53,
+          "curriculum_order": 54,
           "lamina": "pal_xesto_solution"
         },
         {
@@ -999,7 +1017,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.2,
           "nivel": "prioritaria",
-          "curriculum_order": 54,
+          "curriculum_order": 55,
           "lamina": "pal_xesto_test_an_idea"
         },
         {
@@ -1018,7 +1036,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 39.29,
           "nivel": "prioritaria",
-          "curriculum_order": 55
+          "curriculum_order": 56
         },
         {
           "id": "5_6.setembro.s3.try-again",
@@ -1035,7 +1053,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 43.36,
           "nivel": "prioritaria",
-          "curriculum_order": 56,
+          "curriculum_order": 57,
           "lamina": "pal_xesto_try_again"
         },
         {
@@ -1053,8 +1071,26 @@
           "semantic_field": "communication_chunks",
           "importancia": 29.85,
           "nivel": "prioritaria",
-          "curriculum_order": 57,
+          "curriculum_order": 58,
           "lamina": "pal_xesto_we_solved_it_together"
+        },
+        {
+          "id": "5_6.setembro.s3.can-we-trade",
+          "en": "Can we trade?",
+          "gl": "Facemos un troco?",
+          "es": "¿Hacemos un cambio?",
+          "tprAction": {
+            "gl": "Ofrecer unha cousa e sinalar a do outro",
+            "es": "Ofrecer una cosa y señalar la del otro"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 36.7,
+          "nivel": "prioritaria",
+          "curriculum_order": 59,
+          "lamina": "pal_can_we_trade"
         },
         {
           "id": "5_6.setembro.s3.clever-idea",
@@ -1071,7 +1107,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.34,
           "nivel": "frecuente",
-          "curriculum_order": 58,
+          "curriculum_order": 60,
           "lamina": "pal_xesto_clever_idea"
         },
         {
@@ -1090,7 +1126,7 @@
           "semantic_field": "tools_tech",
           "importancia": 22.53,
           "nivel": "frecuente",
-          "curriculum_order": 59
+          "curriculum_order": 61
         },
         {
           "id": "5_6.setembro.s3.if-it-doesn-t-work-we-try-again",
@@ -1107,7 +1143,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 60,
+          "curriculum_order": 62,
           "lamina": "pal_xesto_if_it_doesn_t_work_we_try_again"
         },
         {
@@ -1125,7 +1161,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 15.94,
           "nivel": "frecuente",
-          "curriculum_order": 61,
+          "curriculum_order": 63,
           "lamina": "pal_xesto_let_s_try_another_way"
         },
         {
@@ -1143,7 +1179,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 17.72,
           "nivel": "frecuente",
-          "curriculum_order": 62,
+          "curriculum_order": 64,
           "lamina": "pal_xesto_solved"
         },
         {
@@ -1162,7 +1198,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 63
+          "curriculum_order": 65
         },
         {
           "id": "5_6.setembro.s3.tricky",
@@ -1179,7 +1215,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 64,
+          "curriculum_order": 66,
           "lamina": "pal_xesto_tricky"
         },
         {
@@ -1197,7 +1233,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.9,
           "nivel": "frecuente",
-          "curriculum_order": 65,
+          "curriculum_order": 67,
           "lamina": "pal_xesto_what_can_we_do"
         }
       ]
@@ -1224,7 +1260,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.62,
           "nivel": "prioritaria",
-          "curriculum_order": 66,
+          "curriculum_order": 68,
           "lamina": "pal_cur_promise"
         },
         {
@@ -1242,7 +1278,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.06,
           "nivel": "prioritaria",
-          "curriculum_order": 67,
+          "curriculum_order": 69,
           "lamina": "pal_cur_decide"
         },
         {
@@ -1260,7 +1296,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 27.22,
-          "curriculum_order": 68,
+          "curriculum_order": 70,
           "lamina": "pal_cur_accept"
         },
         {
@@ -1279,7 +1315,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.71,
           "nivel": "prioritaria",
-          "curriculum_order": 69
+          "curriculum_order": 71
         },
         {
           "id": "5_6.setembro.s4.deal",
@@ -1297,7 +1333,7 @@
           "semantic_field": "everyday_world",
           "importancia": 36.84,
           "nivel": "prioritaria",
-          "curriculum_order": 70
+          "curriculum_order": 72
         },
         {
           "id": "5_6.setembro.s4.even",
@@ -1314,7 +1350,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 40.93,
           "nivel": "prioritaria",
-          "curriculum_order": 71,
+          "curriculum_order": 73,
           "lamina": "pal_xesto_even"
         },
         {
@@ -1332,7 +1368,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 39.61,
           "nivel": "prioritaria",
-          "curriculum_order": 72,
+          "curriculum_order": 74,
           "lamina": "pal_xesto_five_minutes_each"
         },
         {
@@ -1350,7 +1386,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 28.14,
           "nivel": "prioritaria",
-          "curriculum_order": 73,
+          "curriculum_order": 75,
           "lamina": "pal_xesto_peaceful_solution"
         },
         {
@@ -1369,7 +1405,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.35,
           "nivel": "prioritaria",
-          "curriculum_order": 74
+          "curriculum_order": 76
         },
         {
           "id": "5_6.setembro.s4.set-a-timer",
@@ -1387,7 +1423,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.17,
           "nivel": "prioritaria",
-          "curriculum_order": 75
+          "curriculum_order": 77
         },
         {
           "id": "5_6.setembro.s4.sign",
@@ -1404,7 +1440,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 33.17,
           "nivel": "prioritaria",
-          "curriculum_order": 76,
+          "curriculum_order": 78,
           "lamina": "pal_xesto_sign"
         },
         {
@@ -1422,7 +1458,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 34.22,
           "nivel": "prioritaria",
-          "curriculum_order": 77,
+          "curriculum_order": 79,
           "lamina": "pal_xesto_you_first_then_me"
         },
         {
@@ -1440,7 +1476,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 78,
+          "curriculum_order": 80,
           "lamina": "pal_xesto_agreed"
         },
         {
@@ -1458,7 +1494,7 @@
           "semantic_field": "building_objects",
           "importancia": 24.46,
           "nivel": "frecuente",
-          "curriculum_order": 79,
+          "curriculum_order": 81,
           "lamina": "pal_xesto_class_charter"
         },
         {
@@ -1477,7 +1513,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.32,
           "nivel": "frecuente",
-          "curriculum_order": 80
+          "curriculum_order": 82
         },
         {
           "id": "5_6.setembro.s4.it-s-a-deal",
@@ -1494,7 +1530,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.6,
           "nivel": "frecuente",
-          "curriculum_order": 81,
+          "curriculum_order": 83,
           "lamina": "pal_xesto_it_s_a_deal"
         },
         {
@@ -1512,7 +1548,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.74,
           "nivel": "frecuente",
-          "curriculum_order": 82,
+          "curriculum_order": 84,
           "lamina": "pal_xesto_keep_a_promise"
         },
         {
@@ -1530,7 +1566,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.81,
           "nivel": "frecuente",
-          "curriculum_order": 83,
+          "curriculum_order": 85,
           "lamina": "pal_xesto_make_a_deal"
         },
         {
@@ -1548,7 +1584,7 @@
           "semantic_field": "everyday_world",
           "importancia": 23.02,
           "nivel": "frecuente",
-          "curriculum_order": 84,
+          "curriculum_order": 86,
           "lamina": "pal_xesto_signature"
         },
         {
@@ -1567,7 +1603,7 @@
           "semantic_field": "everyday_world",
           "importancia": 16.51,
           "nivel": "frecuente",
-          "curriculum_order": 85
+          "curriculum_order": 87
         },
         {
           "id": "5_6.setembro.s4.swap-toys",
@@ -1584,7 +1620,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 86,
+          "curriculum_order": 88,
           "lamina": "pal_xesto_swap_toys"
         },
         {
@@ -1603,7 +1639,7 @@
           "semantic_field": "tools_tech",
           "importancia": 16.05,
           "nivel": "frecuente",
-          "curriculum_order": 87
+          "curriculum_order": 89
         },
         {
           "id": "5_6.setembro.s4.trustworthy",
@@ -1620,7 +1656,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 88,
+          "curriculum_order": 90,
           "lamina": "pal_xesto_trustworthy"
         },
         {
@@ -1638,7 +1674,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.61,
           "nivel": "frecuente",
-          "curriculum_order": 89,
+          "curriculum_order": 91,
           "lamina": "pal_xesto_when_the_timer_rings_we_swap"
         }
       ]

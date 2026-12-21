@@ -60,7 +60,11 @@ def _peza_semana_lec(unidade: dict, s_idx: int) -> tuple[dict, dict]:
     lec = unidade["leccions"][s_idx]
     st = unidade.get("steam") or {"id": "", "titulo": unidade["titulo"]}
     cands = (lec.get("novas") or lec.get("repasa") or lec.get("xaSabe") or [])
-    p = cands[0] if cands else (lec.get("fraseGramatica") or {"en": "Look!", "gl": "Mira!", "es": "¡Mira!"})
+    # O-20261221-4: el mayor le dice al pequeño una pieza corta. Las frases
+    # largas del plan (cinco palabras o más) se quedan en su lección: en el
+    # reto saldrían en dos parejas de edades a la vez.
+    cortas = [x for x in cands if len(x["en"].split()) < 5]
+    p = (cortas or cands)[0] if cands else (lec.get("fraseGramatica") or {"en": "Look!", "gl": "Mira!", "es": "¡Mira!"})
     return {
         "en": p["en"],
         "gl": p.get("gl", ""),

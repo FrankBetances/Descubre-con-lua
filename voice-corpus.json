@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-21T10:58:57Z",
- "entries": 62424,
+ "generatedAt": "2026-12-21T11:32:52Z",
+ "entries": 62502,
  "byStyle": {
-  "child": 5287,
-  "slow": 11756,
-  "tutor": 45381
+  "child": 5315,
+  "slow": 11790,
+  "tutor": 45397
  },
  "byLang": {
-  "en": 28315,
-  "es": 17052,
-  "gl": 17057
+  "en": 28377,
+  "es": 17060,
+  "gl": 17065
  },
  "corpus": [
   {
@@ -100,15 +100,6 @@
    "text": "Is this face happy or grumpy?",
    "speech": "Is this face happy or grumpy?",
    "source": "5_6.maio.s1/d3/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_00618469_22",
-   "lang": "en",
-   "style": "child",
-   "text": "gentle, and Colourful!",
-   "speech": "gentle, and Colourful!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/en",
    "pack": false
   },
   {
@@ -1588,12 +1579,12 @@
    "pack": false
   },
   {
-   "id": "en_child_07f63dd3_19",
+   "id": "en_child_07f636af_15",
    "lang": "en",
    "style": "child",
-   "text": "Motorbike, and cup!",
-   "speech": "Motorbike, and cup!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/en",
+   "text": "Can I help you?",
+   "speech": "Can I help you?",
+   "source": "leccions/curso_4_5/curso_4_5.01.2/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -2641,6 +2632,15 @@
    "pack": false
   },
   {
+   "id": "en_child_0d00068e_27",
+   "lang": "en",
+   "style": "child",
+   "text": "What do you want, and coat!",
+   "speech": "What do you want, and coat!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/en",
+   "pack": false
+  },
+  {
    "id": "en_child_0d072580_31",
    "lang": "en",
    "style": "child",
@@ -2773,15 +2773,6 @@
    "text": "I want a captain costume with a hat.",
    "speech": "I want a captain costume with a hat.",
    "source": "5_6.febreiro.s1/d6/respuesta",
-   "pack": false
-  },
-  {
-   "id": "en_child_0deb71c4_15",
-   "lang": "en",
-   "style": "child",
-   "text": "Zoom, and Push!",
-   "speech": "Zoom, and Push!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/en",
    "pack": false
   },
   {
@@ -2938,6 +2929,15 @@
    "pack": false
   },
   {
+   "id": "en_child_0ed993fe_24",
+   "lang": "en",
+   "style": "child",
+   "text": "I feel proud of our work",
+   "speech": "I feel proud of our work",
+   "source": "leccions/curso_5_6/curso_5_6.04.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_0ee25c63_45",
    "lang": "en",
    "style": "child",
@@ -3088,6 +3088,15 @@
    "text": "Warm hands. Touch warm.",
    "speech": "Warm hands. Touch warm.",
    "source": "0_2.novembro.s3/p4",
+   "pack": false
+  },
+  {
+   "id": "en_child_0f9e3cc6_34",
+   "lang": "en",
+   "style": "child",
+   "text": "First the heart, then the bandage.",
+   "speech": "First the heart, then the bandage.",
+   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -4279,6 +4288,15 @@
    "pack": false
   },
   {
+   "id": "en_child_168bc701_28",
+   "lang": "en",
+   "style": "child",
+   "text": "Hurry, the train is leaving!",
+   "speech": "Hurry, the train is leaving!",
+   "source": "leccions/curso_5_6/curso_5_6.10.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_16932d30_23",
    "lang": "en",
    "style": "child",
@@ -4648,15 +4666,6 @@
    "pack": false
   },
   {
-   "id": "en_child_18242a58_18",
-   "lang": "en",
-   "style": "child",
-   "text": "Sniff, and gentle!",
-   "speech": "Sniff, and gentle!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/en",
-   "pack": false
-  },
-  {
    "id": "en_child_182c7cf6_44",
    "lang": "en",
    "style": "child",
@@ -4747,15 +4756,6 @@
    "pack": false
   },
   {
-   "id": "en_child_18ccceaf_9",
-   "lang": "en",
-   "style": "child",
-   "text": "Fresh air",
-   "speech": "Fresh air",
-   "source": "leccions/curso_4_5/curso_4_5.01.3/capa/nucleo/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_18e26ad5_26",
    "lang": "en",
    "style": "child",
@@ -4789,6 +4789,15 @@
    "text": "A whale!",
    "speech": "A whale!",
    "source": "3_4.xuno.s3/d3/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_18fb3c30_13",
+   "lang": "en",
+   "style": "child",
+   "text": "Look at this!",
+   "speech": "Look at this!",
+   "source": "leccions/curso_3_4/curso_3_4.03.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -7195,15 +7204,6 @@
    "pack": false
   },
   {
-   "id": "en_child_24f460f8_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Sea food",
-   "speech": "Sea food",
-   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/nucleo/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_24f7a6df_35",
    "lang": "en",
    "style": "child",
@@ -8140,6 +8140,15 @@
    "pack": false
   },
   {
+   "id": "en_child_299a3e95_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Zoom, and Help me, please!",
+   "speech": "Zoom, and Help me, please!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/en",
+   "pack": false
+  },
+  {
    "id": "en_child_29a99168_41",
    "lang": "en",
    "style": "child",
@@ -8631,7 +8640,7 @@
    "style": "child",
    "text": "Grown-up now",
    "speech": "Grown up now",
-   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.10.2/capa/mais/peza",
    "pack": false
   },
   {
@@ -9895,6 +9904,15 @@
    "pack": false
   },
   {
+   "id": "en_child_334f7e13_24",
+   "lang": "en",
+   "style": "child",
+   "text": "Put it under the bridge.",
+   "speech": "Put it under the bridge.",
+   "source": "leccions/curso_3_4/curso_3_4.05.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_335946aa_26",
    "lang": "en",
    "style": "child",
@@ -11038,15 +11056,6 @@
    "pack": false
   },
   {
-   "id": "en_child_39cd9b1f_19",
-   "lang": "en",
-   "style": "child",
-   "text": "Ocean, and Fishing!",
-   "speech": "Ocean, and Fishing!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/en",
-   "pack": false
-  },
-  {
    "id": "en_child_39d01ebf_43",
    "lang": "en",
    "style": "child",
@@ -11233,6 +11242,15 @@
    "text": "Put on your mask and dance!",
    "speech": "Put on your mask and dance!",
    "source": "4_5.febreiro.s1/p11",
+   "pack": false
+  },
+  {
+   "id": "en_child_3aa3699c_34",
+   "lang": "en",
+   "style": "child",
+   "text": "The big wheel goes round and round",
+   "speech": "The big wheel goes round and round",
+   "source": "leccions/curso_4_5/curso_4_5.04.3/capa/mais/peza",
    "pack": false
   },
   {
@@ -11485,15 +11503,6 @@
    "text": "We dance!",
    "speech": "We dance!",
    "source": "3_4.outubro.s4/d4/respuesta",
-   "pack": false
-  },
-  {
-   "id": "en_child_3c274742_15",
-   "lang": "en",
-   "style": "child",
-   "text": "Bear, and coat!",
-   "speech": "Bear, and coat!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/en",
    "pack": false
   },
   {
@@ -12649,12 +12658,12 @@
    "pack": false
   },
   {
-   "id": "en_child_42986ef1_14",
+   "id": "en_child_428de1a4_29",
    "lang": "en",
    "style": "child",
-   "text": "Bee, and Deep!",
-   "speech": "Bee, and Deep!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/en",
+   "text": "When it rains, we need boots.",
+   "speech": "When it rains, we need boots.",
+   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -12700,6 +12709,15 @@
    "text": "Look! Touch the gym.",
    "speech": "Look! Touch the gym.",
    "source": "5_6.outubro.s3/p3",
+   "pack": false
+  },
+  {
+   "id": "en_child_430cc963_21",
+   "lang": "en",
+   "style": "child",
+   "text": "More juice in my cup.",
+   "speech": "More juice in my cup.",
+   "source": "leccions/curso_3_4/curso_3_4.10.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -15178,6 +15196,15 @@
    "pack": false
   },
   {
+   "id": "en_child_51c6783f_14",
+   "lang": "en",
+   "style": "child",
+   "text": "Last, and map!",
+   "speech": "Last, and map!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/en",
+   "pack": false
+  },
+  {
    "id": "en_child_51d09e70_34",
    "lang": "en",
    "style": "child",
@@ -15736,6 +15763,15 @@
    "pack": false
   },
   {
+   "id": "en_child_54d94dce_39",
+   "lang": "en",
+   "style": "child",
+   "text": "The brush is between the cup and paper.",
+   "speech": "The brush is between the cup and paper.",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_54dd1a89_26",
    "lang": "en",
    "style": "child",
@@ -16012,6 +16048,15 @@
    "text": "Different opinions goes with...?",
    "speech": "Different opinions goes with...?",
    "source": "5_6.maio.s2/d2/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_56d2e7f9_16",
+   "lang": "en",
+   "style": "child",
+   "text": "Hello, and make!",
+   "speech": "Hello, and make!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/en",
    "pack": false
   },
   {
@@ -16672,6 +16717,15 @@
    "pack": false
   },
   {
+   "id": "en_child_59f3894b_17",
+   "lang": "en",
+   "style": "child",
+   "text": "Have a safe trip!",
+   "speech": "Have a safe trip!",
+   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_59fc1641_22",
    "lang": "en",
    "style": "child",
@@ -17290,15 +17344,6 @@
    "text": "A purring cat. Touch purring.",
    "speech": "A purring cat. Touch purring.",
    "source": "0_2.xaneiro.s1/p8",
-   "pack": false
-  },
-  {
-   "id": "en_child_5d32b2e9_20",
-   "lang": "en",
-   "style": "child",
-   "text": "Empty, and Discover!",
-   "speech": "Empty, and Discover!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/en",
    "pack": false
   },
   {
@@ -19093,15 +19138,6 @@
    "pack": false
   },
   {
-   "id": "en_child_670645da_18",
-   "lang": "en",
-   "style": "child",
-   "text": "Help, and Worried!",
-   "speech": "Help, and Worried!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/en",
-   "pack": false
-  },
-  {
    "id": "en_child_6725eda3_6",
    "lang": "en",
    "style": "child",
@@ -19795,15 +19831,6 @@
    "pack": false
   },
   {
-   "id": "en_child_6a5b9f05_20",
-   "lang": "en",
-   "style": "child",
-   "text": "Classroom, and Bell!",
-   "speech": "Classroom, and Bell!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/en",
-   "pack": false
-  },
-  {
    "id": "en_child_6a5bc848_13",
    "lang": "en",
    "style": "child",
@@ -19998,7 +20025,7 @@
    "style": "child",
    "text": "Big steps and little steps",
    "speech": "Big steps and little steps",
-   "source": "leccions/curso_4_5/curso_4_5.03.3/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -20407,6 +20434,15 @@
    "pack": false
   },
   {
+   "id": "en_child_6d428821_22",
+   "lang": "en",
+   "style": "child",
+   "text": "Come under my umbrella",
+   "speech": "Come under my umbrella",
+   "source": "leccions/curso_4_5/curso_4_5.07.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_6d4a5252_44",
    "lang": "en",
    "style": "child",
@@ -20512,6 +20548,15 @@
    "text": "Look! Touch the pajamas.",
    "speech": "Look! Touch the pajamas.",
    "source": "2_3.decembro.s4/p3",
+   "pack": false
+  },
+  {
+   "id": "en_child_6dee628e_20",
+   "lang": "en",
+   "style": "child",
+   "text": "Take turns, and cup!",
+   "speech": "Take turns, and cup!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/en",
    "pack": false
   },
   {
@@ -22063,6 +22108,15 @@
    "pack": false
   },
   {
+   "id": "en_child_767cba7e_20",
+   "lang": "en",
+   "style": "child",
+   "text": "I push and it falls.",
+   "speech": "I push and it falls.",
+   "source": "leccions/curso_3_4/curso_3_4.05.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_768345ae_39",
    "lang": "en",
    "style": "child",
@@ -23431,15 +23485,6 @@
    "pack": false
   },
   {
-   "id": "en_child_7ddcd99f_20",
-   "lang": "en",
-   "style": "child",
-   "text": "Fishing, and Basket!",
-   "speech": "Fishing, and Basket!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/en",
-   "pack": false
-  },
-  {
    "id": "en_child_7de3284d_14",
    "lang": "en",
    "style": "child",
@@ -23743,6 +23788,15 @@
    "text": "Vegetable and banana go together. Touch the vegetable.",
    "speech": "Vegetable and banana go together. Touch the vegetable.",
    "source": "4_5.marzo.s3/p12",
+   "pack": false
+  },
+  {
+   "id": "en_child_7fdbc9e4_19",
+   "lang": "en",
+   "style": "child",
+   "text": "Where does it hurt?",
+   "speech": "Where does it hurt?",
+   "source": "leccions/curso_4_5/curso_4_5.01.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -24691,6 +24745,15 @@
    "pack": false
   },
   {
+   "id": "en_child_84bd11dc_15",
+   "lang": "en",
+   "style": "child",
+   "text": "make, and Bell!",
+   "speech": "make, and Bell!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/en",
+   "pack": false
+  },
+  {
    "id": "en_child_84c376d9_30",
    "lang": "en",
    "style": "child",
@@ -25300,6 +25363,15 @@
    "text": "Wet boots!",
    "speech": "Wet boots!",
    "source": "3_4.xaneiro.s2/d5/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_87dc1ef3_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Book, and You are welcome!",
+   "speech": "Book, and You are welcome!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/en",
    "pack": false
   },
   {
@@ -26257,6 +26329,15 @@
    "pack": false
   },
   {
+   "id": "en_child_8c958501_21",
+   "lang": "en",
+   "style": "child",
+   "text": "I am not finished yet",
+   "speech": "I am not finished yet",
+   "source": "leccions/curso_5_6/curso_5_6.02.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_8c95fe67_11",
    "lang": "en",
    "style": "child",
@@ -26797,12 +26878,30 @@
    "pack": false
   },
   {
+   "id": "en_child_8f691b85_33",
+   "lang": "en",
+   "style": "child",
+   "text": "Polar bear, and What do you want!",
+   "speech": "Polar bear, and What do you want!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/en",
+   "pack": false
+  },
+  {
    "id": "en_child_8f759a6e_46",
    "lang": "en",
    "style": "child",
    "text": "Pretend to be a firefighter. Now a happy face!",
    "speech": "Pretend to be a firefighter. Now a happy face!",
    "source": "4_5.febreiro.s1/p12",
+   "pack": false
+  },
+  {
+   "id": "en_child_8f7c8d9b_15",
+   "lang": "en",
+   "style": "child",
+   "text": "Welcome aboard!",
+   "speech": "Welcome aboard!",
+   "source": "leccions/curso_5_6/curso_5_6.06.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -28192,6 +28291,15 @@
    "pack": false
   },
   {
+   "id": "en_child_9707edd0_22",
+   "lang": "en",
+   "style": "child",
+   "text": "May I see your ticket?",
+   "speech": "May I see your ticket?",
+   "source": "leccions/curso_5_6/curso_5_6.07.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_9713c532_39",
    "lang": "en",
    "style": "child",
@@ -28840,6 +28948,15 @@
    "pack": false
   },
   {
+   "id": "en_child_9ae629e0_27",
+   "lang": "en",
+   "style": "child",
+   "text": "Yellow and blue make green!",
+   "speech": "Yellow and blue make green!",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_9ae890e1_21",
    "lang": "en",
    "style": "child",
@@ -29092,6 +29209,15 @@
    "pack": false
   },
   {
+   "id": "en_child_9c2e86ce_23",
+   "lang": "en",
+   "style": "child",
+   "text": "Do not worry, be gentle",
+   "speech": "Do not worry, be gentle",
+   "source": "leccions/curso_4_5/curso_4_5.04.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_9c38a221_19",
    "lang": "en",
    "style": "child",
@@ -29296,6 +29422,15 @@
    "text": "Look! Touch the plan.",
    "speech": "Look! Touch the plan.",
    "source": "5_6.setembro.s1/p4",
+   "pack": false
+  },
+  {
+   "id": "en_child_9d5c333d_26",
+   "lang": "en",
+   "style": "child",
+   "text": "A full plate on the table.",
+   "speech": "A full plate on the table.",
+   "source": "leccions/curso_3_4/curso_3_4.10.2/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -29728,6 +29863,15 @@
    "text": "Who sits on the shelf?",
    "speech": "Who sits on the shelf?",
    "source": "2_3.setembro.s3/d4/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_9fa282ff_18",
+   "lang": "en",
+   "style": "child",
+   "text": "It is raining hard",
+   "speech": "It is raining hard",
+   "source": "leccions/curso_4_5/curso_4_5.07.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -30208,15 +30352,6 @@
    "pack": false
   },
   {
-   "id": "en_child_a2e3b151_7",
-   "lang": "en",
-   "style": "child",
-   "text": "Next to",
-   "speech": "Next to",
-   "source": "leccions/curso_3_4/curso_3_4.05.3/capa/mais/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_a2e6527f_13",
    "lang": "en",
    "style": "child",
@@ -30298,6 +30433,15 @@
    "pack": false
   },
   {
+   "id": "en_child_a36884c8_15",
+   "lang": "en",
+   "style": "child",
+   "text": "Ocean, and Sea!",
+   "speech": "Ocean, and Sea!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/en",
+   "pack": false
+  },
+  {
    "id": "en_child_a382cb41_23",
    "lang": "en",
    "style": "child",
@@ -30313,6 +30457,15 @@
    "text": "Chestnut and ball in the basket. Touch the basket.",
    "speech": "Chestnut and ball in the basket. Touch the basket.",
    "source": "0_2.novembro.s1/p6",
+   "pack": false
+  },
+  {
+   "id": "en_child_a396bdd0_19",
+   "lang": "en",
+   "style": "child",
+   "text": "It is fair to share",
+   "speech": "It is fair to share",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -30667,6 +30820,15 @@
    "pack": false
   },
   {
+   "id": "en_child_a51afd1f_23",
+   "lang": "en",
+   "style": "child",
+   "text": "Step, and Look at this!",
+   "speech": "Step, and Look at this!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/en",
+   "pack": false
+  },
+  {
    "id": "en_child_a55ff19d_22",
    "lang": "en",
    "style": "child",
@@ -30775,6 +30937,15 @@
    "pack": false
   },
   {
+   "id": "en_child_a5f25a8e_29",
+   "lang": "en",
+   "style": "child",
+   "text": "Help me, please, and Careful!",
+   "speech": "Help me, please, and Careful!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/en",
+   "pack": false
+  },
+  {
    "id": "en_child_a5f4e741_27",
    "lang": "en",
    "style": "child",
@@ -30790,6 +30961,15 @@
    "text": "The sun gives us light. Touch the sun.",
    "speech": "The sun gives us light. Touch the sun.",
    "source": "5_6.decembro.s1/p6",
+   "pack": false
+  },
+  {
+   "id": "en_child_a5fddca6_15",
+   "lang": "en",
+   "style": "child",
+   "text": "You are welcome",
+   "speech": "You are welcome",
+   "source": "leccions/curso_3_4/curso_3_4.08.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -31621,6 +31801,15 @@
    "pack": false
   },
   {
+   "id": "en_child_aa57841c_16",
+   "lang": "en",
+   "style": "child",
+   "text": "gentle, and cut!",
+   "speech": "gentle, and cut!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/en",
+   "pack": false
+  },
+  {
    "id": "en_child_aa60733f_55",
    "lang": "en",
    "style": "child",
@@ -31855,15 +32044,6 @@
    "pack": false
   },
   {
-   "id": "en_child_abaeb047_16",
-   "lang": "en",
-   "style": "child",
-   "text": "cup, and Cloudy!",
-   "speech": "cup, and Cloudy!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/en",
-   "pack": false
-  },
-  {
    "id": "en_child_abb7f924_29",
    "lang": "en",
    "style": "child",
@@ -31924,6 +32104,15 @@
    "text": "The snake is slithering. Touch slither.",
    "speech": "The snake is slithering. Touch slither.",
    "source": "3_4.febreiro.s3/p11",
+   "pack": false
+  },
+  {
+   "id": "en_child_ac113ea6_15",
+   "lang": "en",
+   "style": "child",
+   "text": "Help me, please",
+   "speech": "Help me, please",
+   "source": "leccions/curso_3_4/curso_3_4.02.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -32368,15 +32557,6 @@
    "pack": false
   },
   {
-   "id": "en_child_ae9661ef_16",
-   "lang": "en",
-   "style": "child",
-   "text": "Step, and Sniff!",
-   "speech": "Step, and Sniff!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/en",
-   "pack": false
-  },
-  {
    "id": "en_child_aea6c575_45",
    "lang": "en",
    "style": "child",
@@ -32464,15 +32644,6 @@
    "text": "hat, and suitcase!",
    "speech": "hat, and suitcase!",
    "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s27/en",
-   "pack": false
-  },
-  {
-   "id": "en_child_af0d8116_21",
-   "lang": "en",
-   "style": "child",
-   "text": "Hello, and Classroom!",
-   "speech": "Hello, and Classroom!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/en",
    "pack": false
   },
   {
@@ -32599,15 +32770,6 @@
    "text": "Where did the bird go at night?",
    "speech": "Where did the bird go at night?",
    "source": "4_5.abril.s2/d5/pregunta",
-   "pack": false
-  },
-  {
-   "id": "en_child_aff6de8d_21",
-   "lang": "en",
-   "style": "child",
-   "text": "Polar bear, and Bear!",
-   "speech": "Polar bear, and Bear!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/en",
    "pack": false
   },
   {
@@ -32755,6 +32917,15 @@
    "pack": false
   },
   {
+   "id": "en_child_b137e60c_16",
+   "lang": "en",
+   "style": "child",
+   "text": "Sea, and Basket!",
+   "speech": "Sea, and Basket!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/en",
+   "pack": false
+  },
+  {
    "id": "en_child_b14babc1_33",
    "lang": "en",
    "style": "child",
@@ -32842,6 +33013,15 @@
    "text": "The beach!",
    "speech": "The beach!",
    "source": "3_4.xuno.s2/d1/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_b1f6e350_17",
+   "lang": "en",
+   "style": "child",
+   "text": "What do you want?",
+   "speech": "What do you want?",
+   "source": "leccions/curso_3_4/curso_3_4.06.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -33538,6 +33718,15 @@
    "pack": false
   },
   {
+   "id": "en_child_b5524d7a_21",
+   "lang": "en",
+   "style": "child",
+   "text": "Fasten your seatbelts",
+   "speech": "Fasten your seatbelts",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_b55ba2c0_31",
    "lang": "en",
    "style": "child",
@@ -34015,15 +34204,6 @@
    "pack": false
   },
   {
-   "id": "en_child_b7ddf4b8_14",
-   "lang": "en",
-   "style": "child",
-   "text": "Book, and Bee!",
-   "speech": "Book, and Bee!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/en",
-   "pack": false
-  },
-  {
    "id": "en_child_b7fd6159_35",
    "lang": "en",
    "style": "child",
@@ -34246,6 +34426,15 @@
    "text": "Where is the branch?",
    "speech": "Where is the branch?",
    "source": "4_5.novembro.s1/p9",
+   "pack": false
+  },
+  {
+   "id": "en_child_b93bfeba_14",
+   "lang": "en",
+   "style": "child",
+   "text": "Are you ready?",
+   "speech": "Are you ready?",
+   "source": "leccions/curso_4_5/curso_4_5.08.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -34906,6 +35095,15 @@
    "pack": false
   },
   {
+   "id": "en_child_bd5d84cf_11",
+   "lang": "en",
+   "style": "child",
+   "text": "Wait for me",
+   "speech": "Wait for me",
+   "source": "leccions/curso_4_5/curso_4_5.03.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_bd78c0ab_31",
    "lang": "en",
    "style": "child",
@@ -35002,6 +35200,15 @@
    "text": "Snack and fire go together. Touch the snack.",
    "speech": "Snack and fire go together. Touch the snack.",
    "source": "2_3.novembro.s4/p10",
+   "pack": false
+  },
+  {
+   "id": "en_child_bddae4b1_29",
+   "lang": "en",
+   "style": "child",
+   "text": "Put your feet into the boots.",
+   "speech": "Put your feet into the boots.",
+   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/mais/peza",
    "pack": false
   },
   {
@@ -35833,6 +36040,15 @@
    "pack": false
   },
   {
+   "id": "en_child_c26363ba_25",
+   "lang": "en",
+   "style": "child",
+   "text": "Look at this, and gentle!",
+   "speech": "Look at this, and gentle!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/en",
+   "pack": false
+  },
+  {
    "id": "en_child_c263e497_23",
    "lang": "en",
    "style": "child",
@@ -35956,6 +36172,15 @@
    "text": "Your tower stands strong!",
    "speech": "Your tower stands strong!",
    "source": "leccions/curso_3_4/curso_3_4.01.2/capa/mais",
+   "pack": false
+  },
+  {
+   "id": "en_child_c2f096fa_21",
+   "lang": "en",
+   "style": "child",
+   "text": "Empty, and dangerous!",
+   "speech": "Empty, and dangerous!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/en",
    "pack": false
   },
   {
@@ -36922,6 +37147,15 @@
    "pack": false
   },
   {
+   "id": "en_child_c852f596_26",
+   "lang": "en",
+   "style": "child",
+   "text": "You are welcome, and Deep!",
+   "speech": "You are welcome, and Deep!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/en",
+   "pack": false
+  },
+  {
    "id": "en_child_c854f7d0_40",
    "lang": "en",
    "style": "child",
@@ -37027,6 +37261,15 @@
    "text": "Tree and bird go together. Touch the tree.",
    "speech": "Tree and bird go together. Touch the tree.",
    "source": "0_2.xaneiro.s3/p9",
+   "pack": false
+  },
+  {
+   "id": "en_child_c92aee66_14",
+   "lang": "en",
+   "style": "child",
+   "text": "cup, and Tall!",
+   "speech": "cup, and Tall!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/en",
    "pack": false
   },
   {
@@ -37714,15 +37957,6 @@
    "pack": false
   },
   {
-   "id": "en_child_cd03e04b_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Turn off",
-   "speech": "Turn off",
-   "source": "leccions/curso_3_4/curso_3_4.04.3/capa/nucleo/peza",
-   "pack": false
-  },
-  {
    "id": "en_child_cd0c8a7b_32",
    "lang": "en",
    "style": "child",
@@ -38350,15 +38584,6 @@
    "text": "Slow and rock go together. Touch slow.",
    "speech": "Slow and rock go together. Touch slow.",
    "source": "0_2.febreiro.s2/p10",
-   "pack": false
-  },
-  {
-   "id": "en_child_d06764c1_18",
-   "lang": "en",
-   "style": "child",
-   "text": "Push, and Careful!",
-   "speech": "Push, and Careful!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/en",
    "pack": false
   },
   {
@@ -40243,6 +40468,15 @@
    "pack": false
   },
   {
+   "id": "en_child_d8e7f0e2_12",
+   "lang": "en",
+   "style": "child",
+   "text": "Here you are",
+   "speech": "Here you are",
+   "source": "leccions/curso_3_4/curso_3_4.07.2/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_d8ed5a48_31",
    "lang": "en",
    "style": "child",
@@ -40761,7 +40995,7 @@
    "style": "child",
    "text": "What can you see from here?",
    "speech": "What can you see from here?",
-   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -42277,6 +42511,15 @@
    "pack": false
   },
   {
+   "id": "en_child_e39c8032_13",
+   "lang": "en",
+   "style": "child",
+   "text": "Can we trade?",
+   "speech": "Can we trade?",
+   "source": "leccions/curso_5_6/curso_5_6.01.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_e3b42f74_35",
    "lang": "en",
    "style": "child",
@@ -42436,6 +42679,15 @@
    "text": "The penguin can waddle along. Touch waddle along.",
    "speech": "The penguin can waddle along. Touch waddle along.",
    "source": "2_3.febreiro.s3/p8",
+   "pack": false
+  },
+  {
+   "id": "en_child_e4736021_24",
+   "lang": "en",
+   "style": "child",
+   "text": "The car is on the block.",
+   "speech": "The car is on the block.",
+   "source": "leccions/curso_3_4/curso_3_4.04.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -42760,15 +43012,6 @@
    "text": "A big rock on the sea floor. Touch the rock.",
    "speech": "A big rock on the sea floor. Touch the rock.",
    "source": "5_6.abril.s2/p8",
-   "pack": false
-  },
-  {
-   "id": "en_child_e626b800_11",
-   "lang": "en",
-   "style": "child",
-   "text": "Cut a cross",
-   "speech": "Cut a cross",
-   "source": "leccions/curso_5_6/curso_5_6.03.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -43924,6 +44167,15 @@
    "pack": false
   },
   {
+   "id": "en_child_ec48e2fc_13",
+   "lang": "en",
+   "style": "child",
+   "text": "Look outside!",
+   "speech": "Look outside!",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
    "id": "en_child_ec4c314a_19",
    "lang": "en",
    "style": "child",
@@ -44209,15 +44461,6 @@
    "text": "A yellow banana. Touch the banana.",
    "speech": "A yellow banana. Touch the banana.",
    "source": "0_2.marzo.s2/p3",
-   "pack": false
-  },
-  {
-   "id": "en_child_edc3eb8f_8",
-   "lang": "en",
-   "style": "child",
-   "text": "Wait for",
-   "speech": "Wait for",
-   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/nucleo/peza",
    "pack": false
   },
   {
@@ -44623,6 +44866,24 @@
    "text": "Look what I found!",
    "speech": "Look what I found!",
    "source": "leccions/curso_3_4/curso_3_4.10.3/capa/mais/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_efe73548_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Healthy, and Can we trade!",
+   "speech": "Healthy, and Can we trade!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/en",
+   "pack": false
+  },
+  {
+   "id": "en_child_eff25a33_27",
+   "lang": "en",
+   "style": "child",
+   "text": "Help, and Have a safe trip!",
+   "speech": "Help, and Have a safe trip!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/en",
    "pack": false
   },
   {
@@ -45325,15 +45586,6 @@
    "text": "Cold water. Touch the water.",
    "speech": "Cold water. Touch the water.",
    "source": "0_2.xuno.s1/p3",
-   "pack": false
-  },
-  {
-   "id": "en_child_f46d4827_21",
-   "lang": "en",
-   "style": "child",
-   "text": "Healthy, and Problem!",
-   "speech": "Healthy, and Problem!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/en",
    "pack": false
   },
   {
@@ -47809,15 +48061,6 @@
    "text": "Is this face happy or grumpy?",
    "speech": "Is this face happy or grumpy?",
    "source": "5_6.maio.s1/d3/pregunta/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_00618469_22",
-   "lang": "en",
-   "style": "slow",
-   "text": "gentle, and Colourful!",
-   "speech": "gentle, and Colourful!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/en/slow",
    "pack": false
   },
   {
@@ -50827,12 +51070,12 @@
    "pack": false
   },
   {
-   "id": "en_slow_07f63dd3_19",
+   "id": "en_slow_07f636af_15",
    "lang": "en",
    "style": "slow",
-   "text": "Motorbike, and cup!",
-   "speech": "Motorbike, and cup!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/en/slow",
+   "text": "Can I help you?",
+   "speech": "Can I help you?",
+   "source": "leccions/curso_4_5/curso_4_5.01.2/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -53104,6 +53347,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_0d00068e_27",
+   "lang": "en",
+   "style": "slow",
+   "text": "What do you want, and coat!",
+   "speech": "What do you want, and coat!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_0d01a504_5",
    "lang": "en",
    "style": "slow",
@@ -53500,15 +53752,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_0deb71c4_15",
-   "lang": "en",
-   "style": "slow",
-   "text": "Zoom, and Push!",
-   "speech": "Zoom, and Push!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_0dee56c1_5",
    "lang": "en",
    "style": "slow",
@@ -53896,6 +54139,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_0ed993fe_24",
+   "lang": "en",
+   "style": "slow",
+   "text": "I feel proud of our work",
+   "speech": "I feel proud of our work",
+   "source": "leccions/curso_5_6/curso_5_6.04.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_0ee25c63_45",
    "lang": "en",
    "style": "slow",
@@ -54190,6 +54442,15 @@
    "text": "thirst",
    "speech": "thirst",
    "source": "corpus/870/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_0f9e3cc6_34",
+   "lang": "en",
+   "style": "slow",
+   "text": "First the heart, then the bandage.",
+   "speech": "First the heart, then the bandage.",
+   "source": "leccions/curso_4_5/curso_4_5.05.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -56326,6 +56587,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_1541e419_7",
+   "lang": "en",
+   "style": "slow",
+   "text": "Bandage",
+   "speech": "Bandage",
+   "source": "tpr.4_5.decembro/s1/4_5.decembro.s1.bandage",
+   "pack": false
+  },
+  {
    "id": "en_slow_15452349_26",
    "lang": "en",
    "style": "slow",
@@ -56872,6 +57142,15 @@
    "text": "Open your mouth like a lion. Where is the mouth?",
    "speech": "Open your mouth like a lion. Where is the mouth?",
    "source": "3_4.outubro.s2/p9/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_168bc701_28",
+   "lang": "en",
+   "style": "slow",
+   "text": "Hurry, the train is leaving!",
+   "speech": "Hurry, the train is leaving!",
+   "source": "leccions/curso_5_6/curso_5_6.10.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -57667,15 +57946,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_18242a58_18",
-   "lang": "en",
-   "style": "slow",
-   "text": "Sniff, and gentle!",
-   "speech": "Sniff, and gentle!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_182c7cf6_44",
    "lang": "en",
    "style": "slow",
@@ -57838,15 +58108,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_18ccceaf_9",
-   "lang": "en",
-   "style": "slow",
-   "text": "Fresh air",
-   "speech": "Fresh air",
-   "source": "leccions/curso_4_5/curso_4_5.01.3/capa/nucleo/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_18ce2786_8",
    "lang": "en",
    "style": "slow",
@@ -57925,6 +58186,15 @@
    "text": "A whale!",
    "speech": "A whale!",
    "source": "3_4.xuno.s3/d3/respuesta/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_18fb3c30_13",
+   "lang": "en",
+   "style": "slow",
+   "text": "Look at this!",
+   "speech": "Look at this!",
+   "source": "leccions/curso_3_4/curso_3_4.03.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -58023,7 +58293,7 @@
    "style": "slow",
    "text": "Scissors",
    "speech": "Scissors",
-   "source": "lamina/vocab_42/en",
+   "source": "tpr.5_6.outubro/s1/5_6.outubro.s1.scissors",
    "pack": false
   },
   {
@@ -62932,15 +63202,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_24f460f8_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Sea food",
-   "speech": "Sea food",
-   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/nucleo/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_24f7a6df_35",
    "lang": "en",
    "style": "slow",
@@ -65011,6 +65272,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_299a3e95_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "Zoom, and Help me, please!",
+   "speech": "Zoom, and Help me, please!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_29a99168_41",
    "lang": "en",
    "style": "slow",
@@ -66330,7 +66600,7 @@
    "style": "slow",
    "text": "Grown-up now",
    "speech": "Grown up now",
-   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.10.2/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -69007,6 +69277,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_334f7e13_24",
+   "lang": "en",
+   "style": "slow",
+   "text": "Put it under the bridge.",
+   "speech": "Put it under the bridge.",
+   "source": "leccions/curso_3_4/curso_3_4.05.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_335244de_10",
    "lang": "en",
    "style": "slow",
@@ -71464,15 +71743,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_39cd9b1f_19",
-   "lang": "en",
-   "style": "slow",
-   "text": "Ocean, and Fishing!",
-   "speech": "Ocean, and Fishing!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_39d01ebf_43",
    "lang": "en",
    "style": "slow",
@@ -71857,6 +72127,15 @@
    "text": "Footprint",
    "speech": "Footprint",
    "source": "tpr.0_2.xuno/s4/0_2.xuno.s4.footprint",
+   "pack": false
+  },
+  {
+   "id": "en_slow_3aa3699c_34",
+   "lang": "en",
+   "style": "slow",
+   "text": "The big wheel goes round and round",
+   "speech": "The big wheel goes round and round",
+   "source": "leccions/curso_4_5/curso_4_5.04.3/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -72415,15 +72694,6 @@
    "text": "We dance!",
    "speech": "We dance!",
    "source": "3_4.outubro.s4/d4/respuesta/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_3c274742_15",
-   "lang": "en",
-   "style": "slow",
-   "text": "Bear, and coat!",
-   "speech": "Bear, and coat!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/en/slow",
    "pack": false
   },
   {
@@ -74893,6 +75163,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_428de1a4_29",
+   "lang": "en",
+   "style": "slow",
+   "text": "When it rains, we need boots.",
+   "speech": "When it rains, we need boots.",
+   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_4295b444_6",
    "lang": "en",
    "style": "slow",
@@ -74908,15 +75187,6 @@
    "text": "Holiday",
    "speech": "Holiday",
    "source": "tpr.2_3.xuno/s4/3_4.xuno.s4.holiday",
-   "pack": false
-  },
-  {
-   "id": "en_slow_42986ef1_14",
-   "lang": "en",
-   "style": "slow",
-   "text": "Bee, and Deep!",
-   "speech": "Bee, and Deep!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/en/slow",
    "pack": false
   },
   {
@@ -75079,6 +75349,15 @@
    "text": "contact",
    "speech": "contact",
    "source": "corpus/1213/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_430cc963_21",
+   "lang": "en",
+   "style": "slow",
+   "text": "More juice in my cup.",
+   "speech": "More juice in my cup.",
+   "source": "leccions/curso_3_4/curso_3_4.10.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -77419,6 +77698,15 @@
    "text": "Scrunch the stone in your hand. Touch scrunch.",
    "speech": "Scrunch the stone in your hand. Touch scrunch.",
    "source": "0_2.novembro.s1/p8/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_486bedcf_4",
+   "lang": "en",
+   "style": "slow",
+   "text": "Make",
+   "speech": "Make",
+   "source": "tpr.3_4.setembro/s1/3_4.setembro.s1.make",
    "pack": false
   },
   {
@@ -81103,6 +81391,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_51c6783f_14",
+   "lang": "en",
+   "style": "slow",
+   "text": "Last, and map!",
+   "speech": "Last, and map!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_51d09e70_34",
    "lang": "en",
    "style": "slow",
@@ -82300,6 +82597,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_54d94dce_39",
+   "lang": "en",
+   "style": "slow",
+   "text": "The brush is between the cup and paper.",
+   "speech": "The brush is between the cup and paper.",
+   "source": "leccions/curso_5_6/curso_5_6.05.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_54dd1a89_26",
    "lang": "en",
    "style": "slow",
@@ -83026,6 +83332,15 @@
    "text": "Different opinions goes with...?",
    "speech": "Different opinions goes with...?",
    "source": "5_6.maio.s2/d2/pregunta/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_56d2e7f9_16",
+   "lang": "en",
+   "style": "slow",
+   "text": "Hello, and make!",
+   "speech": "Hello, and make!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/en/slow",
    "pack": false
   },
   {
@@ -83875,6 +84190,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_58e25863_3",
+   "lang": "en",
+   "style": "slow",
+   "text": "Cut",
+   "speech": "Cut",
+   "source": "tpr.5_6.novembro/s3/5_6.novembro.s3.cut",
+   "pack": false
+  },
+  {
    "id": "en_slow_58f5fa89_52",
    "lang": "en",
    "style": "slow",
@@ -84493,6 +84817,15 @@
    "text": "Climb up the tree like a squirrel.",
    "speech": "Climb up the tree like a squirrel.",
    "source": "4_5.novembro.s4/p10/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_59f3894b_17",
+   "lang": "en",
+   "style": "slow",
+   "text": "Have a safe trip!",
+   "speech": "Have a safe trip!",
+   "source": "leccions/curso_5_6/curso_5_6.09.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -85825,15 +86158,6 @@
    "text": "Moss",
    "speech": "Moss",
    "source": "tpr.0_2.novembro/s1/0_2.novembro.s1.moss",
-   "pack": false
-  },
-  {
-   "id": "en_slow_5d32b2e9_20",
-   "lang": "en",
-   "style": "slow",
-   "text": "Empty, and Discover!",
-   "speech": "Empty, and Discover!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/en/slow",
    "pack": false
   },
   {
@@ -89356,6 +89680,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_65c915c0_6",
+   "lang": "en",
+   "style": "slow",
+   "text": "Broken",
+   "speech": "Broken",
+   "source": "tpr.3_4.novembro/s1/3_4.novembro.s1.broken",
+   "pack": false
+  },
+  {
    "id": "en_slow_65d5776b_3",
    "lang": "en",
    "style": "slow",
@@ -90028,15 +90361,6 @@
    "text": "whale",
    "speech": "whale",
    "source": "corpus/3994/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_670645da_18",
-   "lang": "en",
-   "style": "slow",
-   "text": "Help, and Worried!",
-   "speech": "Help, and Worried!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/en/slow",
    "pack": false
   },
   {
@@ -91552,15 +91876,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_6a5b9f05_20",
-   "lang": "en",
-   "style": "slow",
-   "text": "Classroom, and Bell!",
-   "speech": "Classroom, and Bell!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_6a5bc848_13",
    "lang": "en",
    "style": "slow",
@@ -91962,7 +92277,7 @@
    "style": "slow",
    "text": "Big steps and little steps",
    "speech": "Big steps and little steps",
-   "source": "leccions/curso_4_5/curso_4_5.03.3/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -92605,6 +92920,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_6d428821_22",
+   "lang": "en",
+   "style": "slow",
+   "text": "Come under my umbrella",
+   "speech": "Come under my umbrella",
+   "source": "leccions/curso_4_5/curso_4_5.07.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_6d4a5252_44",
    "lang": "en",
    "style": "slow",
@@ -92863,6 +93187,15 @@
    "text": "land",
    "speech": "land",
    "source": "corpus/458/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_6dee628e_20",
+   "lang": "en",
+   "style": "slow",
+   "text": "Take turns, and cup!",
+   "speech": "Take turns, and cup!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/en/slow",
    "pack": false
   },
   {
@@ -96295,6 +96628,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_767cba7e_20",
+   "lang": "en",
+   "style": "slow",
+   "text": "I push and it falls.",
+   "speech": "I push and it falls.",
+   "source": "leccions/curso_3_4/curso_3_4.05.3/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_768345ae_39",
    "lang": "en",
    "style": "slow",
@@ -99085,15 +99427,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_7ddcd99f_20",
-   "lang": "en",
-   "style": "slow",
-   "text": "Fishing, and Basket!",
-   "speech": "Fishing, and Basket!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_7de2adb1_5",
    "lang": "en",
    "style": "slow",
@@ -99793,6 +100126,15 @@
    "text": "Vegetable and banana go together. Touch the vegetable.",
    "speech": "Vegetable and banana go together. Touch the vegetable.",
    "source": "4_5.marzo.s3/p12/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_7fdbc9e4_19",
+   "lang": "en",
+   "style": "slow",
+   "text": "Where does it hurt?",
+   "speech": "Where does it hurt?",
+   "source": "leccions/curso_4_5/curso_4_5.01.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -101713,6 +102055,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_84bd11dc_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "make, and Bell!",
+   "speech": "make, and Bell!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_84c0e109_5",
    "lang": "en",
    "style": "slow",
@@ -102934,6 +103285,15 @@
    "text": "Wet boots!",
    "speech": "Wet boots!",
    "source": "3_4.xaneiro.s2/d5/respuesta/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_87dc1ef3_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "Book, and You are welcome!",
+   "speech": "Book, and You are welcome!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/en/slow",
    "pack": false
   },
   {
@@ -105043,6 +105403,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_8c958501_21",
+   "lang": "en",
+   "style": "slow",
+   "text": "I am not finished yet",
+   "speech": "I am not finished yet",
+   "source": "leccions/curso_5_6/curso_5_6.02.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_8c958c7c_5",
    "lang": "en",
    "style": "slow",
@@ -106267,6 +106636,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_8f691b85_33",
+   "lang": "en",
+   "style": "slow",
+   "text": "Polar bear, and What do you want!",
+   "speech": "Polar bear, and What do you want!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_8f735a56_6",
    "lang": "en",
    "style": "slow",
@@ -106291,6 +106669,15 @@
    "text": "Forest!",
    "speech": "Forest!",
    "source": "3_4.novembro.s3/d2/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_slow_8f7c8d9b_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "Welcome aboard!",
+   "speech": "Welcome aboard!",
+   "source": "leccions/curso_5_6/curso_5_6.06.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -109390,6 +109777,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_9707edd0_22",
+   "lang": "en",
+   "style": "slow",
+   "text": "May I see your ticket?",
+   "speech": "May I see your ticket?",
+   "source": "leccions/curso_5_6/curso_5_6.07.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_9713c532_39",
    "lang": "en",
    "style": "slow",
@@ -111010,6 +111406,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_9ae629e0_27",
+   "lang": "en",
+   "style": "slow",
+   "text": "Yellow and blue make green!",
+   "speech": "Yellow and blue make green!",
+   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_9ae890e1_21",
    "lang": "en",
    "style": "slow",
@@ -111667,6 +112072,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_9c2e86ce_23",
+   "lang": "en",
+   "style": "slow",
+   "text": "Do not worry, be gentle",
+   "speech": "Do not worry, be gentle",
+   "source": "leccions/curso_4_5/curso_4_5.04.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_9c38a221_19",
    "lang": "en",
    "style": "slow",
@@ -112168,6 +112582,15 @@
    "text": "Nurse",
    "speech": "Nurse",
    "source": "tpr.4_5.xaneiro/s4/4_5.xaneiro.s4.nurse",
+   "pack": false
+  },
+  {
+   "id": "en_slow_9d5c333d_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "A full plate on the table.",
+   "speech": "A full plate on the table.",
+   "source": "leccions/curso_3_4/curso_3_4.10.2/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -113095,6 +113518,15 @@
    "text": "music",
    "speech": "music",
    "source": "corpus/547/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_9fa282ff_18",
+   "lang": "en",
+   "style": "slow",
+   "text": "It is raining hard",
+   "speech": "It is raining hard",
+   "source": "leccions/curso_4_5/curso_4_5.07.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -114331,15 +114763,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_a2e3b151_7",
-   "lang": "en",
-   "style": "slow",
-   "text": "Next to",
-   "speech": "Next to",
-   "source": "leccions/curso_3_4/curso_3_4.05.3/capa/mais/peza/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_a2e6527f_13",
    "lang": "en",
    "style": "slow",
@@ -114520,6 +114943,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_a36884c8_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "Ocean, and Sea!",
+   "speech": "Ocean, and Sea!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_a37c0f74_9",
    "lang": "en",
    "style": "slow",
@@ -114553,6 +114985,15 @@
    "text": "Chestnut and ball in the basket. Touch the basket.",
    "speech": "Chestnut and ball in the basket. Touch the basket.",
    "source": "0_2.novembro.s1/p6/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_a396bdd0_19",
+   "lang": "en",
+   "style": "slow",
+   "text": "It is fair to share",
+   "speech": "It is fair to share",
+   "source": "leccions/curso_5_6/curso_5_6.03.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -115222,6 +115663,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_a51afd1f_23",
+   "lang": "en",
+   "style": "slow",
+   "text": "Step, and Look at this!",
+   "speech": "Step, and Look at this!",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_a52bcaf9_5",
    "lang": "en",
    "style": "slow",
@@ -115519,6 +115969,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_a5f25a8e_29",
+   "lang": "en",
+   "style": "slow",
+   "text": "Help me, please, and Careful!",
+   "speech": "Help me, please, and Careful!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_a5f4e741_27",
    "lang": "en",
    "style": "slow",
@@ -115543,6 +116002,15 @@
    "text": "The sun gives us light. Touch the sun.",
    "speech": "The sun gives us light. Touch the sun.",
    "source": "5_6.decembro.s1/p6/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_a5fddca6_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "You are welcome",
+   "speech": "You are welcome",
+   "source": "leccions/curso_3_4/curso_3_4.08.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -117319,6 +117787,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_aa57841c_16",
+   "lang": "en",
+   "style": "slow",
+   "text": "gentle, and cut!",
+   "speech": "gentle, and cut!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_aa590989_6",
    "lang": "en",
    "style": "slow",
@@ -117949,15 +118426,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_abaeb047_16",
-   "lang": "en",
-   "style": "slow",
-   "text": "cup, and Cloudy!",
-   "speech": "cup, and Cloudy!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_abb7f924_29",
    "lang": "en",
    "style": "slow",
@@ -118072,6 +118540,15 @@
    "text": "brave",
    "speech": "brave",
    "source": "corpus/1119/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_ac113ea6_15",
+   "lang": "en",
+   "style": "slow",
+   "text": "Help me, please",
+   "speech": "Help me, please",
+   "source": "leccions/curso_3_4/curso_3_4.02.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -119101,15 +119578,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_ae9661ef_16",
-   "lang": "en",
-   "style": "slow",
-   "text": "Step, and Sniff!",
-   "speech": "Step, and Sniff!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_ae97e7d2_5",
    "lang": "en",
    "style": "slow",
@@ -119341,15 +119809,6 @@
    "text": "hat, and suitcase!",
    "speech": "hat, and suitcase!",
    "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s27/en/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_af0d8116_21",
-   "lang": "en",
-   "style": "slow",
-   "text": "Hello, and Classroom!",
-   "speech": "Hello, and Classroom!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/en/slow",
    "pack": false
   },
   {
@@ -119719,15 +120178,6 @@
    "text": "snake",
    "speech": "snake",
    "source": "corpus/1840/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_aff6de8d_21",
-   "lang": "en",
-   "style": "slow",
-   "text": "Polar bear, and Bear!",
-   "speech": "Polar bear, and Bear!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/en/slow",
    "pack": false
   },
   {
@@ -120109,6 +120559,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_b137e60c_16",
+   "lang": "en",
+   "style": "slow",
+   "text": "Sea, and Basket!",
+   "speech": "Sea, and Basket!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_b1407af4_5",
    "lang": "en",
    "style": "slow",
@@ -120349,6 +120808,15 @@
    "text": "fill",
    "speech": "fill",
    "source": "corpus/300/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_b1f6e350_17",
+   "lang": "en",
+   "style": "slow",
+   "text": "What do you want?",
+   "speech": "What do you want?",
+   "source": "leccions/curso_3_4/curso_3_4.06.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -121945,6 +122413,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_b5524d7a_21",
+   "lang": "en",
+   "style": "slow",
+   "text": "Fasten your seatbelts",
+   "speech": "Fasten your seatbelts",
+   "source": "leccions/curso_5_6/curso_5_6.08.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_b55426cf_7",
    "lang": "en",
    "style": "slow",
@@ -123034,15 +123511,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_b7ddf4b8_14",
-   "lang": "en",
-   "style": "slow",
-   "text": "Book, and Bee!",
-   "speech": "Book, and Bee!",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/en/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_b7de0498_10",
    "lang": "en",
    "style": "slow",
@@ -123499,6 +123967,15 @@
    "text": "Where is the branch?",
    "speech": "Where is the branch?",
    "source": "4_5.novembro.s1/p9/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_b93bfeba_14",
+   "lang": "en",
+   "style": "slow",
+   "text": "Are you ready?",
+   "speech": "Are you ready?",
+   "source": "leccions/curso_4_5/curso_4_5.08.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -125248,6 +125725,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_bd5d84cf_11",
+   "lang": "en",
+   "style": "slow",
+   "text": "Wait for me",
+   "speech": "Wait for me",
+   "source": "leccions/curso_4_5/curso_4_5.03.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_bd64c427_9",
    "lang": "en",
    "style": "slow",
@@ -125461,6 +125947,15 @@
    "text": "Snack and fire go together. Touch the snack.",
    "speech": "Snack and fire go together. Touch the snack.",
    "source": "2_3.novembro.s4/p10/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_bddae4b1_29",
+   "lang": "en",
+   "style": "slow",
+   "text": "Put your feet into the boots.",
+   "speech": "Put your feet into the boots.",
+   "source": "leccions/curso_4_5/curso_4_5.10.1/capa/mais/peza/slow",
    "pack": false
   },
   {
@@ -127489,6 +127984,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_c26363ba_25",
+   "lang": "en",
+   "style": "slow",
+   "text": "Look at this, and gentle!",
+   "speech": "Look at this, and gentle!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_c263e497_23",
    "lang": "en",
    "style": "slow",
@@ -127828,6 +128332,15 @@
    "text": "Your tower stands strong!",
    "speech": "Your tower stands strong!",
    "source": "leccions/curso_3_4/curso_3_4.01.2/capa/mais/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_c2f096fa_21",
+   "lang": "en",
+   "style": "slow",
+   "text": "Empty, and dangerous!",
+   "speech": "Empty, and dangerous!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/en/slow",
    "pack": false
   },
   {
@@ -130090,6 +130603,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_c852f596_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "You are welcome, and Deep!",
+   "speech": "You are welcome, and Deep!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_c854f7d0_40",
    "lang": "en",
    "style": "slow",
@@ -130402,6 +130924,15 @@
    "text": "join",
    "speech": "join",
    "source": "corpus/440/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_c92aee66_14",
+   "lang": "en",
+   "style": "slow",
+   "text": "cup, and Tall!",
+   "speech": "cup, and Tall!",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/en/slow",
    "pack": false
   },
   {
@@ -131467,6 +131998,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_cbf01b93_9",
+   "lang": "en",
+   "style": "slow",
+   "text": "Dangerous",
+   "speech": "Dangerous",
+   "source": "tpr.5_6.maio/s2/5_6.maio.s2.dangerous",
+   "pack": false
+  },
+  {
    "id": "en_slow_cbf263b2_36",
    "lang": "en",
    "style": "slow",
@@ -131869,15 +132409,6 @@
    "text": "Look, shadow!",
    "speech": "Look, shadow!",
    "source": "acopros/5/mira_e_nota/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_cd03e04b_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Turn off",
-   "speech": "Turn off",
-   "source": "leccions/curso_3_4/curso_3_4.04.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -133372,15 +133903,6 @@
    "text": "Slow and rock go together. Touch slow.",
    "speech": "Slow and rock go together. Touch slow.",
    "source": "0_2.febreiro.s2/p10/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_d06764c1_18",
-   "lang": "en",
-   "style": "slow",
-   "text": "Push, and Careful!",
-   "speech": "Push, and Careful!",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/en/slow",
    "pack": false
   },
   {
@@ -137218,6 +137740,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_d8e7f0e2_12",
+   "lang": "en",
+   "style": "slow",
+   "text": "Here you are",
+   "speech": "Here you are",
+   "source": "leccions/curso_3_4/curso_3_4.07.2/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_d8e8196c_4",
    "lang": "en",
    "style": "slow",
@@ -138366,7 +138897,7 @@
    "style": "slow",
    "text": "What can you see from here?",
    "speech": "What can you see from here?",
-   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/mais/peza/slow",
+   "source": "leccions/curso_4_5/curso_4_5.03.1/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -141304,6 +141835,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_e2ea49d8_4",
+   "lang": "en",
+   "style": "slow",
+   "text": "Hurt",
+   "speech": "Hurt",
+   "source": "tpr.4_5.outubro/s2/4_5.outubro.s2.hurt",
+   "pack": false
+  },
+  {
    "id": "en_slow_e2ead050_12",
    "lang": "en",
    "style": "slow",
@@ -141571,6 +142111,15 @@
    "text": "Grey smoke goes up. Touch the smoke.",
    "speech": "Grey smoke goes up. Touch the smoke.",
    "source": "5_6.novembro.s3/p8/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_e39c8032_13",
+   "lang": "en",
+   "style": "slow",
+   "text": "Can we trade?",
+   "speech": "Can we trade?",
+   "source": "leccions/curso_5_6/curso_5_6.01.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -141913,6 +142462,15 @@
    "text": "assure",
    "speech": "assure",
    "source": "corpus/1049/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_e4736021_24",
+   "lang": "en",
+   "style": "slow",
+   "text": "The car is on the block.",
+   "speech": "The car is on the block.",
+   "source": "leccions/curso_3_4/curso_3_4.04.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -142606,15 +143164,6 @@
    "text": "sad",
    "speech": "sad",
    "source": "corpus/711/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_e626b800_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "Cut a cross",
-   "speech": "Cut a cross",
-   "source": "leccions/curso_5_6/curso_5_6.03.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -145300,6 +145849,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_ec48e2fc_13",
+   "lang": "en",
+   "style": "slow",
+   "text": "Look outside!",
+   "speech": "Look outside!",
+   "source": "leccions/curso_4_5/curso_4_5.06.1/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_ec4c314a_19",
    "lang": "en",
    "style": "slow",
@@ -145882,15 +146440,6 @@
    "text": "harm",
    "speech": "harm",
    "source": "corpus/1432/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_edc3eb8f_8",
-   "lang": "en",
-   "style": "slow",
-   "text": "Wait for",
-   "speech": "Wait for",
-   "source": "leccions/curso_5_6/curso_5_6.04.3/capa/nucleo/peza/slow",
    "pack": false
   },
   {
@@ -146722,6 +147271,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_efe73548_26",
+   "lang": "en",
+   "style": "slow",
+   "text": "Healthy, and Can we trade!",
+   "speech": "Healthy, and Can we trade!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/en/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_efe8e986_6",
    "lang": "en",
    "style": "slow",
@@ -146737,6 +147295,15 @@
    "text": "Sprinkle",
    "speech": "Sprinkle",
    "source": "tpr.3_4.abril/s2/3_4.abril.s2.sprinkle",
+   "pack": false
+  },
+  {
+   "id": "en_slow_eff25a33_27",
+   "lang": "en",
+   "style": "slow",
+   "text": "Help, and Have a safe trip!",
+   "speech": "Help, and Have a safe trip!",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/en/slow",
    "pack": false
   },
   {
@@ -148357,15 +148924,6 @@
    "text": "tropics",
    "speech": "tropics",
    "source": "corpus/3944/lemma",
-   "pack": false
-  },
-  {
-   "id": "en_slow_f46d4827_21",
-   "lang": "en",
-   "style": "slow",
-   "text": "Healthy, and Problem!",
-   "speech": "Healthy, and Problem!",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/en/slow",
    "pack": false
   },
   {
@@ -152640,7 +153198,7 @@
    "style": "slow",
    "text": "Paper",
    "speech": "Paper",
-   "source": "lamina/vocab_44/en",
+   "source": "tpr.5_6.setembro/s2/5_6.setembro.s2.paper",
    "pack": false
   },
   {
@@ -156285,7 +156843,7 @@
    "style": "tutor",
    "text": "Can I help you?",
    "speech": "Can I help you?",
-   "source": "curriculo/T3.U4.1/formulas",
+   "source": "tpr.4_5.setembro/s2/4_5.setembro.s2.can-i-help-you",
    "pack": false
   },
   {
@@ -159120,7 +159678,7 @@
    "style": "tutor",
    "text": "I feel proud of our work",
    "speech": "I feel proud of our work",
-   "source": "curriculo/T3.U5.1/formulas",
+   "source": "tpr.5_6.decembro/s1/5_6.decembro.s1.i-feel-proud-of-our-work",
    "pack": false
   },
   {
@@ -159372,7 +159930,7 @@
    "style": "tutor",
    "text": "First the heart, then the bandage.",
    "speech": "First the heart, then the bandage.",
-   "source": "curriculo/T3.U4.1/estructuras",
+   "source": "tpr.4_5.xaneiro/s1/4_5.xaneiro.s1.first-the-heart-then-the-bandage",
    "pack": false
   },
   {
@@ -162360,7 +162918,7 @@
    "style": "tutor",
    "text": "Hurry, the train is leaving!",
    "speech": "Hurry, the train is leaving!",
-   "source": "curriculo/T3.U5.2/estructuras",
+   "source": "tpr.5_6.xuno/s1/5_6.xuno.s1.hurry-the-train-is-leaving",
    "pack": false
   },
   {
@@ -163449,7 +164007,7 @@
    "style": "tutor",
    "text": "Look at this!",
    "speech": "Look at this!",
-   "source": "curriculo/T3.U3.1/formulas",
+   "source": "tpr.3_4.novembro/s3/3_4.novembro.s3.look-at-this",
    "pack": false
   },
   {
@@ -173637,7 +174195,7 @@
    "style": "tutor",
    "text": "Put it under the bridge.",
    "speech": "Put it under the bridge.",
-   "source": "curriculo/T3.U3.1/estructuras",
+   "source": "tpr.3_4.xaneiro/s2/3_4.xaneiro.s2.put-it-under-the-bridge",
    "pack": false
   },
   {
@@ -179433,7 +179991,7 @@
    "style": "tutor",
    "text": "When it rains, we need boots.",
    "speech": "When it rains, we need boots.",
-   "source": "curriculo/T3.U4.2/estructuras",
+   "source": "tpr.4_5.xuno/s1/4_5.xuno.s1.when-it-rains-we-need-boots",
    "pack": false
   },
   {
@@ -179649,7 +180207,7 @@
    "style": "tutor",
    "text": "More juice in my cup.",
    "speech": "More juice in my cup.",
-   "source": "curriculo/T3.U3.2/estructuras",
+   "source": "tpr.3_4.xuno/s1/3_4.xuno.s1.more-juice-in-my-cup",
    "pack": false
   },
   {
@@ -186381,7 +186939,7 @@
    "style": "tutor",
    "text": "The brush is between the cup and paper.",
    "speech": "The brush is between the cup and paper.",
-   "source": "curriculo/T3.U5.1/estructuras",
+   "source": "tpr.5_6.xaneiro/s1/5_6.xaneiro.s1.the-brush-is-between-the-cup-and-paper",
    "pack": false
   },
   {
@@ -188316,7 +188874,7 @@
    "style": "tutor",
    "text": "Have a safe trip!",
    "speech": "Have a safe trip!",
-   "source": "curriculo/T3.U5.2/formulas",
+   "source": "tpr.5_6.maio/s1/5_6.maio.s1.have-a-safe-trip",
    "pack": false
   },
   {
@@ -196137,7 +196695,7 @@
    "style": "tutor",
    "text": "Come under my umbrella",
    "speech": "Come under my umbrella",
-   "source": "curriculo/T3.U4.2/formulas",
+   "source": "tpr.4_5.marzo/s2/4_5.marzo.s2.come-under-my-umbrella",
    "pack": false
   },
   {
@@ -200187,7 +200745,7 @@
    "style": "tutor",
    "text": "I push and it falls.",
    "speech": "I push and it falls.",
-   "source": "curriculo/T3.U3.1/estructuras",
+   "source": "tpr.3_4.xaneiro/s3/3_4.xaneiro.s3.i-push-and-it-falls",
    "pack": false
   },
   {
@@ -203976,7 +204534,7 @@
    "style": "tutor",
    "text": "Where does it hurt?",
    "speech": "Where does it hurt?",
-   "source": "curriculo/T3.U4.1/formulas",
+   "source": "tpr.4_5.setembro/s3/4_5.setembro.s3.where-does-it-hurt",
    "pack": false
   },
   {
@@ -209367,7 +209925,7 @@
    "style": "tutor",
    "text": "I am not finished yet",
    "speech": "I am not finished yet",
-   "source": "curriculo/T3.U5.1/formulas",
+   "source": "tpr.5_6.outubro/s2/5_6.outubro.s2.i-am-not-finished-yet",
    "pack": false
   },
   {
@@ -210627,7 +211185,7 @@
    "style": "tutor",
    "text": "Welcome aboard!",
    "speech": "Welcome aboard!",
-   "source": "curriculo/T3.U5.2/formulas",
+   "source": "tpr.5_6.febreiro/s3/5_6.febreiro.s3.welcome-aboard",
    "pack": false
   },
   {
@@ -213561,7 +214119,7 @@
    "style": "tutor",
    "text": "May I see your ticket?",
    "speech": "May I see your ticket?",
-   "source": "curriculo/T3.U5.2/formulas",
+   "source": "tpr.5_6.marzo/s2/5_6.marzo.s2.may-i-see-your-ticket",
    "pack": false
   },
   {
@@ -215082,7 +215640,7 @@
    "style": "tutor",
    "text": "Yellow and blue make green!",
    "speech": "Yellow and blue make green!",
-   "source": "curriculo/T3.U5.1/estructuras",
+   "source": "tpr.5_6.decembro/s3/5_6.decembro.s3.yellow-and-blue-make-green",
    "pack": false
   },
   {
@@ -215676,7 +216234,7 @@
    "style": "tutor",
    "text": "Do not worry, be gentle",
    "speech": "Do not worry, be gentle",
-   "source": "curriculo/T3.U4.1/formulas",
+   "source": "tpr.4_5.decembro/s2/4_5.decembro.s2.do-not-worry-be-gentle",
    "pack": false
   },
   {
@@ -216162,7 +216720,7 @@
    "style": "tutor",
    "text": "A full plate on the table.",
    "speech": "A full plate on the table.",
-   "source": "curriculo/T3.U3.2/estructuras",
+   "source": "tpr.3_4.xuno/s2/3_4.xuno.s2.a-full-plate-on-the-table",
    "pack": false
   },
   {
@@ -217098,7 +217656,7 @@
    "style": "tutor",
    "text": "It is raining hard",
    "speech": "It is raining hard",
-   "source": "curriculo/T3.U4.2/formulas",
+   "source": "tpr.4_5.marzo/s1/4_5.marzo.s1.it-is-raining-hard",
    "pack": false
   },
   {
@@ -218610,7 +219168,7 @@
    "style": "tutor",
    "text": "It is fair to share",
    "speech": "It is fair to share",
-   "source": "curriculo/T3.U5.1/formulas",
+   "source": "tpr.5_6.novembro/s1/5_6.novembro.s1.it-is-fair-to-share",
    "pack": false
   },
   {
@@ -219510,7 +220068,7 @@
    "style": "tutor",
    "text": "You are welcome",
    "speech": "You are welcome",
-   "source": "curriculo/T3.U3.2/formulas",
+   "source": "tpr.3_4.abril/s3/3_4.abril.s3.you-are-welcome",
    "pack": false
   },
   {
@@ -221805,7 +222363,7 @@
    "style": "tutor",
    "text": "Help me, please",
    "speech": "Help me, please",
-   "source": "curriculo/T3.U3.1/formulas",
+   "source": "tpr.3_4.outubro/s3/3_4.outubro.s3.help-me-please",
    "pack": false
   },
   {
@@ -224307,7 +224865,7 @@
    "style": "tutor",
    "text": "What do you want?",
    "speech": "What do you want?",
-   "source": "curriculo/T3.U3.2/formulas",
+   "source": "tpr.3_4.febreiro/s3/3_4.febreiro.s3.what-do-you-want",
    "pack": false
   },
   {
@@ -225423,7 +225981,7 @@
    "style": "tutor",
    "text": "Fasten your seatbelts",
    "speech": "Fasten your seatbelts",
-   "source": "curriculo/T3.U5.2/formulas",
+   "source": "tpr.5_6.abril/s1/5_6.abril.s1.fasten-your-seatbelts",
    "pack": false
   },
   {
@@ -226791,7 +227349,7 @@
    "style": "tutor",
    "text": "Are you ready?",
    "speech": "Are you ready?",
-   "source": "curriculo/T3.U4.2/formulas",
+   "source": "tpr.4_5.abril/s1/4_5.abril.s1.are-you-ready",
    "pack": false
   },
   {
@@ -228546,7 +229104,7 @@
    "style": "tutor",
    "text": "Wait for me",
    "speech": "Wait for me",
-   "source": "curriculo/T3.U4.1/formulas",
+   "source": "tpr.4_5.novembro/s2/4_5.novembro.s2.wait-for-me",
    "pack": false
   },
   {
@@ -228780,7 +229338,7 @@
    "style": "tutor",
    "text": "Put your feet into the boots.",
    "speech": "Put your feet into the boots.",
-   "source": "registro/frase.estructura.into",
+   "source": "tpr.4_5.xuno/s2/4_5.xuno.s2.put-your-feet-into-the-boots",
    "pack": false
   },
   {
@@ -239886,7 +240444,7 @@
    "style": "tutor",
    "text": "Here you are",
    "speech": "Here you are",
-   "source": "curriculo/T3.U3.2/formulas",
+   "source": "tpr.3_4.marzo/s2/3_4.marzo.s2.here-you-are",
    "pack": false
   },
   {
@@ -243882,7 +244440,7 @@
    "style": "tutor",
    "text": "Can we trade?",
    "speech": "Can we trade?",
-   "source": "curriculo/T3.U5.1/formulas",
+   "source": "tpr.5_6.setembro/s3/5_6.setembro.s3.can-we-trade",
    "pack": false
   },
   {
@@ -244305,7 +244863,7 @@
    "style": "tutor",
    "text": "The car is on the block.",
    "speech": "The car is on the block.",
-   "source": "registro/frase.estructura.on-under",
+   "source": "tpr.3_4.decembro/s3/3_4.decembro.s3.the-car-is-on-the-block",
    "pack": false
   },
   {
@@ -247221,7 +247779,7 @@
    "style": "tutor",
    "text": "Look outside!",
    "speech": "Look outside!",
-   "source": "curriculo/T3.U4.2/formulas",
+   "source": "tpr.4_5.febreiro/s1/4_5.febreiro.s1.look-outside",
    "pack": false
   },
   {
@@ -256939,6 +257497,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_0343aff7_7",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Tijeras",
+   "speech": "Tijeras",
+   "source": "tpr.5_6.outubro/s1/5_6.outubro.s1.scissors/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_03487cd0_166",
    "lang": "es",
    "style": "tutor",
@@ -257196,7 +257763,7 @@
    "style": "tutor",
    "text": "De nada",
    "speech": "De nada",
-   "source": "curriculo/T3.U3.2/formulas/significado",
+   "source": "tpr.3_4.abril/s3/3_4.abril.s3.you-are-welcome/significado",
    "pack": true
   },
   {
@@ -257772,7 +258339,7 @@
    "style": "tutor",
    "text": "¿Qué quieres?",
    "speech": "¿Qué quieres?",
-   "source": "curriculo/T3.U3.2/formulas/significado",
+   "source": "tpr.3_4.febreiro/s3/3_4.febreiro.s3.what-do-you-want/significado",
    "pack": true
   },
   {
@@ -258051,7 +258618,7 @@
    "style": "tutor",
    "text": "¡Bienvenidos a bordo!",
    "speech": "¡Bienvenidos a bordo!",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.febreiro/s3/5_6.febreiro.s3.welcome-aboard/significado",
    "pack": true
   },
   {
@@ -258718,6 +259285,15 @@
    "text": "Árbol y hoja van juntos. Toca: árbol.",
    "speech": "Árbol y hoja van juntos. Toca: árbol.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_05f3acf1_22",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Último, última y mapa.",
+   "speech": "Último, última y mapa.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/sig",
    "pack": true
   },
   {
@@ -260392,6 +260968,15 @@
    "text": "Diferente",
    "speech": "Diferente",
    "source": "tpr.3_4.febreiro/s4/3_4.febreiro.s4.different/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_08b222c5_183",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 3-4 años («Verter despacio») dice «You are welcome» y «Book» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 3-4 años («Verter despacio») dice «You are welcome» y «Book» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/instrucion",
    "pack": true
   },
   {
@@ -262794,6 +263379,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_0c4ece61_199",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 3-4 años («El hielo en el zumo») dice «What do you want?» y «Polar bear» a quien va en 2-3 años («La estrella de la manzana»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 3-4 años («El hielo en el zumo») dice «What do you want?» y «Polar bear» a quien va en 2-3 años («La estrella de la manzana»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_0c5164d8_27",
    "lang": "es",
    "style": "tutor",
@@ -263888,7 +264482,7 @@
    "style": "tutor",
    "text": "Aquí tienes",
    "speech": "Aquí tienes",
-   "source": "curriculo/T3.U3.2/formulas/significado",
+   "source": "tpr.3_4.marzo/s2/3_4.marzo.s2.here-you-are/significado",
    "pack": true
   },
   {
@@ -264972,15 +265566,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_1013c29a_178",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («Colores que nacen») dice «Problem» y «Healthy» a quien va en 4-5 años («¿Qué venda absorbe?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («Colores que nacen») dice «Problem» y «Healthy» a quien va en 4-5 años («¿Qué venda absorbe?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_10157edb_119",
    "lang": "es",
    "style": "tutor",
@@ -265302,6 +265887,15 @@
    "text": "¡Sí, la toalla! ¡La toalla suave de Lúa!",
    "speech": "¡Sí, la toalla! ¡La toalla suave de Lúa!",
    "source": "biblioteca/HIS-036/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_108e3db0_182",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («¿Qué ropa pide el tiempo?») dice «Sea» y «Ocean» a quien va en 3-4 años («La cara en la cuchara»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («¿Qué ropa pide el tiempo?») dice «Sea» y «Ocean» a quien va en 3-4 años («La cara en la cuchara»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/instrucion",
    "pack": true
   },
   {
@@ -265662,15 +266256,6 @@
    "text": "Pateamos la pelota. ¿A dónde fue?",
    "speech": "Pateamos la pelota. ¿A dónde fue?",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_1135e627_184",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 3-4 años («El tren baja la cuesta») dice «Sniff» y «Step» a quien va en 2-3 años («Grande aquí, pequeño allí»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 3-4 años («El tren baja la cuesta») dice «Sniff» y «Step» a quien va en 2-3 años («Grande aquí, pequeño allí»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/instrucion",
    "pack": true
   },
   {
@@ -266489,7 +267074,7 @@
    "style": "tutor",
    "text": "El coche está encima del bloque.",
    "speech": "El coche está encima del bloque.",
-   "source": "curriculo/T3.U3.1/estructuras/significado",
+   "source": "tpr.3_4.decembro/s3/3_4.decembro.s3.the-car-is-on-the-block/significado",
    "pack": true
   },
   {
@@ -269346,6 +269931,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_176a4de0_173",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Tall» y «cup» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Tall» y «cup» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_176d2d8a_38",
    "lang": "es",
    "style": "tutor",
@@ -271281,6 +271875,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_1a9f2c90_21",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Ayudar y ¡Buen viaje.",
+   "speech": "Ayudar y ¡Buen viaje.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_1aa3eb46_36",
    "lang": "es",
    "style": "tutor",
@@ -271430,7 +272033,7 @@
    "style": "tutor",
    "text": "Ven debajo de mi paraguas",
    "speech": "Ven debajo de mi paraguas",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.marzo/s2/4_5.marzo.s2.come-under-my-umbrella/significado",
    "pack": true
   },
   {
@@ -276785,15 +277388,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_238f1755_186",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («¿Qué ropa pide el tiempo?») dice «Fishing» y «Ocean» a quien va en 3-4 años («La cara en la cuchara»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («¿Qué ropa pide el tiempo?») dice «Fishing» y «Ocean» a quien va en 3-4 años («La cara en la cuchara»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_2390404e_17",
    "lang": "es",
    "style": "tutor",
@@ -276809,15 +277403,6 @@
    "text": "En casa, por turnos: primero diriges tú, luego mamá.",
    "speech": "En casa, por turnos: primero diriges tú, luego mamá.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_2395ab47_168",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («La camilla») dice «Cloudy» y «cup» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («La camilla») dice «Cloudy» y «cup» a quien va en 3-4 años («La sombra de la torre»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/instrucion",
    "pack": true
   },
   {
@@ -278879,15 +279464,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_26c8f45a_168",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («Hacemos barro») dice «coat» y «Bear» a quien va en 3-4 años («El hielo en el zumo»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («Hacemos barro») dice «coat» y «Bear» a quien va en 3-4 años («El hielo en el zumo»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_26c973d5_4",
    "lang": "es",
    "style": "tutor",
@@ -279501,7 +280077,7 @@
    "style": "tutor",
    "text": "El pincel está entre el vaso y el papel.",
    "speech": "El pincel está entre el vaso y el papel.",
-   "source": "curriculo/T3.U5.1/estructuras/significado",
+   "source": "tpr.5_6.xaneiro/s1/5_6.xaneiro.s1.the-brush-is-between-the-cup-and-paper/significado",
    "pack": true
   },
   {
@@ -279673,6 +280249,15 @@
    "text": "¿Puedes soplar como el viento? ¡Whoosh, whoosh!",
    "speech": "¿Puedes soplar como el viento? ¡Whoosh, whoosh!",
    "source": "biblioteca/HIS-026/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_27e5eeb5_13",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Océano y Mar.",
+   "speech": "Océano y Mar.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/sig",
    "pack": true
   },
   {
@@ -282151,15 +282736,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_2bbfff9f_27",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Abeja y Profundo, profunda.",
-   "speech": "Abeja y Profundo, profunda.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_2bc0ae71_83",
    "lang": "es",
    "style": "tutor",
@@ -283663,6 +284239,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_2eb9adab_9",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Peligroso",
+   "speech": "Peligroso",
+   "source": "tpr.5_6.maio/s2/5_6.maio.s2.dangerous/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_2ebb5f16_17",
    "lang": "es",
    "style": "tutor",
@@ -285109,15 +285694,6 @@
    "text": "Las olas suben y bajan. Muévete como el barco.",
    "speech": "Las olas suben y bajan. Muévete como el barco.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_313c7047_16",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Paso y Olfatear.",
-   "speech": "Paso y Olfatear.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/sig",
    "pack": true
   },
   {
@@ -287380,15 +287956,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_34e1550a_16",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Oso polar y Oso.",
-   "speech": "Oso polar y Oso.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_34e26689_5",
    "lang": "es",
    "style": "tutor",
@@ -287890,6 +288457,15 @@
    "text": "¿Tienes una pelota en casa?",
    "speech": "¿Tienes una pelota en casa?",
    "source": "biblioteca/HIS-005/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_35da9fa0_178",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («La flauta del tren») dice «map» y «Last» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («La flauta del tren») dice «map» y «Last» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/instrucion",
    "pack": true
   },
   {
@@ -295056,7 +295632,7 @@
    "style": "tutor",
    "text": "¡Mira esto!",
    "speech": "¡Mira esto!",
-   "source": "curriculo/T3.U3.1/formulas/significado",
+   "source": "tpr.3_4.novembro/s3/3_4.novembro.s3.look-at-this/significado",
    "pack": true
   },
   {
@@ -298498,6 +299074,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_46c7f43c_16",
+   "lang": "es",
+   "style": "tutor",
+   "text": "hacer y Campana.",
+   "speech": "hacer y Campana.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_46cad28f_41",
    "lang": "es",
    "style": "tutor",
@@ -298612,15 +299197,6 @@
    "text": "Mira, Lúa se pone el chubasquero. ¡Lluvia, lluvia!",
    "speech": "Mira, Lúa se pone el chubasquero. ¡Lluvia, lluvia!",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_46ea6f10_184",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («La flauta del tren») dice «Basket» y «Fishing» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («La flauta del tren») dice «Basket» y «Fishing» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/instrucion",
    "pack": true
   },
   {
@@ -299493,7 +300069,7 @@
    "style": "tutor",
    "text": "¿Hacemos un cambio?",
    "speech": "¿Hacemos un cambio?",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.setembro/s3/5_6.setembro.s3.can-we-trade/significado",
    "pack": true
   },
   {
@@ -302949,7 +303525,7 @@
    "style": "tutor",
    "text": "Abrochaos los cinturones",
    "speech": "Abrochaos los cinturones",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.abril/s1/5_6.abril.s1.fasten-your-seatbelts/significado",
    "pack": true
   },
   {
@@ -303642,7 +304218,7 @@
    "style": "tutor",
    "text": "Un plato lleno encima de la mesa.",
    "speech": "Un plato lleno encima de la mesa.",
-   "source": "curriculo/T3.U3.2/estructuras/significado",
+   "source": "tpr.3_4.xuno/s2/3_4.xuno.s2.a-full-plate-on-the-table/significado",
    "pack": true
   },
   {
@@ -304003,15 +304579,6 @@
    "text": "¿Qué haces cuando hace mucho frío fuera?",
    "speech": "¿Qué haces cuando hace mucho frío fuera?",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_4fbdc65f_174",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («Mensajes de luz») dice «Discover» y «Empty» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («Mensajes de luz») dice «Discover» y «Empty» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/instrucion",
    "pack": true
   },
   {
@@ -305059,15 +305626,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_5172e1bd_30",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Ir a toda velocidad y Empujar.",
-   "speech": "Ir a toda velocidad y Empujar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_517469e3_52",
    "lang": "es",
    "style": "tutor",
@@ -305100,7 +305658,7 @@
    "style": "tutor",
    "text": "Venda",
    "speech": "Venda",
-   "source": "tpr.4_5.marzo/s1/4_5.marzo.s1.blindfold/significado",
+   "source": "tpr.4_5.decembro/s1/4_5.decembro.s1.bandage/significado",
    "pack": true
   },
   {
@@ -306094,15 +306652,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_5350c3de_24",
-   "lang": "es",
-   "style": "tutor",
-   "text": "taza y Nublado, nublada.",
-   "speech": "taza y Nublado, nublada.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_53533288_34",
    "lang": "es",
    "style": "tutor",
@@ -306613,6 +307162,15 @@
    "text": "¡Hielo!",
    "speech": "¡Hielo!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_5420a243_16",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Libro y De nada.",
+   "speech": "Libro y De nada.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/sig",
    "pack": true
   },
   {
@@ -308020,6 +308578,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_56bc8f83_181",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («Hacemos barro») dice «coat» y «What do you want?» a quien va en 3-4 años («El hielo en el zumo»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («Hacemos barro») dice «coat» y «What do you want?» a quien va en 3-4 años («El hielo en el zumo»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_56bcd102_43",
    "lang": "es",
    "style": "tutor",
@@ -308269,6 +308836,15 @@
    "text": "¡Primero palmas, después saltamos!",
    "speech": "¡Primero palmas, después saltamos!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_571aec1c_178",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «cup» y «Take turns» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «cup» y «Take turns» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/instrucion",
    "pack": true
   },
   {
@@ -308763,7 +309339,7 @@
    "style": "tutor",
    "text": "¿Puedo ayudarte?",
    "speech": "¿Puedo ayudarte?",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.setembro/s2/4_5.setembro.s2.can-i-help-you/significado",
    "pack": true
   },
   {
@@ -308800,15 +309376,6 @@
    "text": "Nudillos",
    "speech": "Nudillos",
    "source": "tpr.0_2.abril/s4/0_2.abril.s4.knuckles/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_5818322b_25",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Vacío, vacía y Descubrir.",
-   "speech": "Vacío, vacía y Descubrir.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/sig",
    "pack": true
   },
   {
@@ -308961,7 +309528,7 @@
    "style": "tutor",
    "text": "Empujo y se cae.",
    "speech": "Empujo y se cae.",
-   "source": "curriculo/T3.U3.1/estructuras/significado",
+   "source": "tpr.3_4.xaneiro/s3/3_4.xaneiro.s3.i-push-and-it-falls/significado",
    "pack": true
   },
   {
@@ -309838,6 +310405,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_59c67786_177",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («La mariposa igual») dice «cut» y «gentle» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («La mariposa igual») dice «cut» y «gentle» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_59c72e22_36",
    "lang": "es",
    "style": "tutor",
@@ -309970,15 +310546,6 @@
    "text": "Abrir y cerrar dos dedos",
    "speech": "Abrir y cerrar dos dedos",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_5a07feff_183",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («La mariposa igual») dice «Colourful» y «gentle» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («La mariposa igual») dice «Colourful» y «gentle» a quien va en 4-5 años («Dos patas, cuatro patas»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/instrucion",
    "pack": true
   },
   {
@@ -310207,6 +310774,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_5a77c044_18",
+   "lang": "es",
+   "style": "tutor",
+   "text": "taza y Alto, alta.",
+   "speech": "taza y Alto, alta.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_5a82d796_44",
    "lang": "es",
    "style": "tutor",
@@ -310249,15 +310825,6 @@
    "text": "En el experimento «El mapa del tesoro» (leer el recorrido), pídele con un gesto que siga un camino dibujado en un papel.",
    "speech": "En el experimento «El mapa del tesoro» (leer el recorrido), pídele con un gesto que siga un camino dibujado en un papel.",
    "source": "nivel/curso_5_6/c5_6_p1_2/instrucion",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_5a920b0b_180",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «Classroom» y «Hello!» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «Classroom» y «Hello!» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/instrucion",
    "pack": true
   },
   {
@@ -311247,7 +311814,7 @@
    "style": "tutor",
    "text": "Todavía no he terminado",
    "speech": "Todavía no he terminado",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.outubro/s2/5_6.outubro.s2.i-am-not-finished-yet/significado",
    "pack": true
   },
   {
@@ -312124,15 +312691,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_5d535720_186",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 3-4 años («El hielo en el zumo») dice «Bear» y «Polar bear» a quien va en 2-3 años («La estrella de la manzana»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 3-4 años («El hielo en el zumo») dice «Bear» y «Polar bear» a quien va en 2-3 años («La estrella de la manzana»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_5d548f62_8",
    "lang": "es",
    "style": "tutor",
@@ -312264,7 +312822,7 @@
    "style": "tutor",
    "text": "Llueve con fuerza",
    "speech": "Llueve con fuerza",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.marzo/s1/4_5.marzo.s1.it-is-raining-hard/significado",
    "pack": true
   },
   {
@@ -312544,15 +313102,6 @@
    "text": "¡Los dedos de los pies!",
    "speech": "¡Los dedos de los pies!",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_5e044677_26",
-   "lang": "es",
-   "style": "tutor",
-   "text": "con delicadeza y Colorido.",
-   "speech": "con delicadeza y Colorido.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/sig",
    "pack": true
   },
   {
@@ -315486,15 +316035,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_62c55048_26",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Olfatear y con delicadeza.",
-   "speech": "Olfatear y con delicadeza.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_62c78587_53",
    "lang": "es",
    "style": "tutor",
@@ -316805,7 +317345,7 @@
    "style": "tutor",
    "text": "¿Dónde te duele?",
    "speech": "¿Dónde te duele?",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.setembro/s3/4_5.setembro.s3.where-does-it-hurt/significado",
    "pack": true
   },
   {
@@ -318201,6 +318741,15 @@
    "text": "Guisante",
    "speech": "Guisante",
    "source": "tpr.2_3.marzo/s4/2_3.marzo.s4.pea/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_671e7afe_175",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «make» y «Hello!» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 3-4 años («¿Qué torre aguanta?») dice «make» y «Hello!» a quien va en 2-3 años («¿Flota o se hunde?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/instrucion",
    "pack": true
   },
   {
@@ -322088,6 +322637,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_6d8c9e75_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Oso polar y ¿Qué quieres.",
+   "speech": "Oso polar y ¿Qué quieres.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_6d9303a6_15",
    "lang": "es",
    "style": "tutor",
@@ -322304,15 +322862,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_6df5c406_171",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 3-4 años («Verter despacio») dice «Bee» y «Book» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 3-4 años («Verter despacio») dice «Bee» y «Book» a quien va en 2-3 años («La toalla mojada pesa»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_6df7cea0_34",
    "lang": "es",
    "style": "tutor",
@@ -322376,6 +322925,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_6e0d479a_188",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («La orquesta de la tormenta») dice «Deep» y «You are welcome» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («La orquesta de la tormenta») dice «Deep» y «You are welcome» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_6e0e8d12_12",
    "lang": "es",
    "style": "tutor",
@@ -322391,6 +322949,15 @@
    "text": "Vamos a dibujar muy suave con un dedo: ¡Shhh...!",
    "speech": "Vamos a dibujar muy suave con un dedo: ¡Shhh...!",
    "source": "biblioteca/HIS-086/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_6e1055b6_189",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Help me, please» y «Zoom» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Help me, please» y «Zoom» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/instrucion",
    "pack": true
   },
   {
@@ -324923,6 +325490,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_722577d1_17",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Doler, hacer daño",
+   "speech": "Doler, hacer daño",
+   "source": "tpr.4_5.outubro/s2/4_5.outubro.s2.hurt/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_72259700_67",
    "lang": "es",
    "style": "tutor",
@@ -326672,6 +327248,15 @@
    "text": "¡Frota el jabón! ¡Frota, frota!",
    "speech": "¡Frota el jabón! ¡Frota, frota!",
    "source": "biblioteca/HIS-035/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_7501688a_16",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Turnarse y taza.",
+   "speech": "Turnarse y taza.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/sig",
    "pack": true
   },
   {
@@ -329471,6 +330056,15 @@
    "text": "Coloca los dos cestos y formula la condicional completa.",
    "speech": "Coloca los dos cestos y formula la condicional completa.",
    "source": "asamblea.segundo_ciclo.xuno.6_infantil/fase/3/cmd/cmd.xuno.6i.02/modeladoDocente",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_79c25276_6",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Cortar",
+   "speech": "Cortar",
+   "source": "tpr.5_6.novembro/s3/5_6.novembro.s3.cut/significado",
    "pack": true
   },
   {
@@ -335042,15 +335636,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_82abfcfe_172",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 5-6 años («Mensajes de luz») dice «Worried» y «Help» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 5-6 años («Mensajes de luz») dice «Worried» y «Help» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_82af42d9_26",
    "lang": "es",
    "style": "tutor",
@@ -335816,6 +336401,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_8449e307_29",
+   "lang": "es",
+   "style": "tutor",
+   "text": "De nada y Profundo, profunda.",
+   "speech": "De nada y Profundo, profunda.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_844cef7b_44",
    "lang": "es",
    "style": "tutor",
@@ -336470,15 +337064,6 @@
    "text": "¿Dónde está el corderito? ¡Toca su lana blanca y suave!",
    "speech": "¿Dónde está el corderito? ¡Toca su lana blanca y suave!",
    "source": "biblioteca/HIS-077/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_855bea38_13",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Hola y Aula.",
-   "speech": "¡Hola y Aula.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/sig",
    "pack": true
   },
   {
@@ -337738,6 +338323,15 @@
    "text": "¡Luz! ¡Oh, la luz!",
    "speech": "¡Luz! ¡Oh, la luz!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_876b3c30_12",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Mar y Cesta.",
+   "speech": "Mar y Cesta.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/sig",
    "pack": true
   },
   {
@@ -340113,7 +340707,7 @@
    "style": "tutor",
    "text": "Cuando llueve, necesitamos botas.",
    "speech": "Cuando llueve, necesitamos botas.",
-   "source": "curriculo/T3.U4.2/estructuras/significado",
+   "source": "tpr.4_5.xuno/s1/4_5.xuno.s1.when-it-rains-we-need-boots/significado",
    "pack": true
   },
   {
@@ -342507,7 +343101,7 @@
    "style": "tutor",
    "text": "No te preocupes, con delicadeza",
    "speech": "No te preocupes, con delicadeza",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.decembro/s2/4_5.decembro.s2.do-not-worry-be-gentle/significado",
    "pack": true
   },
   {
@@ -346481,6 +347075,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_964d4130_192",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «gentle» y «Look at this!» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «gentle» y «Look at this!» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_964d8fdf_14",
    "lang": "es",
    "style": "tutor",
@@ -346532,6 +347135,15 @@
    "text": "La palabra que se aprende es la que llega mientras el niño o la niña ya está mirando eso. No la que se dice primero ni la que se repite más: la que coincide. El dedo es lo que hace coincidir; sin él, tu voz va por un lado y la atención de la rueda por otro, y la página pasa sin dejar nada.",
    "speech": "La palabra que se aprende es la que llega mientras el niño o la niña ya está mirando eso. No la que se dice primero ni la que se repite más: la que coincide. El dedo es lo que hace coincidir; sin él, tu voz va por un lado y la atención de la rueda por otro, y la página pasa sin dejar nada.",
    "source": "aula.conto.01/porQueImporta",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_9667b1d3_4",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Roto",
+   "speech": "Roto",
+   "source": "tpr.3_4.novembro/s1/3_4.novembro.s1.broken/significado",
    "pack": true
   },
   {
@@ -349141,7 +349753,7 @@
    "style": "tutor",
    "text": "¡Deprisa, que el tren se va!",
    "speech": "¡Deprisa, que el tren se va!",
-   "source": "curriculo/T3.U5.2/estructuras/significado",
+   "source": "tpr.5_6.xuno/s1/5_6.xuno.s1.hurry-the-train-is-leaving/significado",
    "pack": true
   },
   {
@@ -351494,6 +352106,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_9ed10328_22",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Qué quieres y abrigo.",
+   "speech": "¿Qué quieres y abrigo.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_9ed115b7_26",
    "lang": "es",
    "style": "tutor",
@@ -351554,6 +352175,15 @@
    "text": "Mira la cara de Lúa. Toca la cara.",
    "speech": "Mira la cara de Lúa. Toca la cara.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_9ee2422f_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "con delicadeza y cortar.",
+   "speech": "con delicadeza y cortar.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/sig",
    "pack": true
   },
   {
@@ -358240,6 +358870,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_aa451c59_33",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Ayúdame, por favor y Con cuidado.",
+   "speech": "Ayúdame, por favor y Con cuidado.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_aa4b780d_12",
    "lang": "es",
    "style": "tutor",
@@ -359320,6 +359959,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_ac520efa_174",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Bell» y «make» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Bell» y «make» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_ac53efe7_33",
    "lang": "es",
    "style": "tutor",
@@ -359416,6 +360064,15 @@
    "text": "¡Ahora dibuja ese pelo pequeño!",
    "speech": "¡Ahora dibuja ese pelo pequeño!",
    "source": "gramatica/curso_4_5/12/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_ac7b0f41_180",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («La flauta del tren») dice «Basket» y «Sea» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («La flauta del tren») dice «Basket» y «Sea» a quien va en 4-5 años («¿Qué ropa pide el tiempo?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/instrucion",
    "pack": true
   },
   {
@@ -360406,6 +361063,15 @@
    "text": "¿Ahora el plato está lleno o vacío? ¡Tócalo, suave!",
    "speech": "¿Ahora el plato está lleno o vacío? ¡Tócalo, suave!",
    "source": "biblioteca/HIS-069/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_ae0c105a_18",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Paso y ¡Mira esto.",
+   "speech": "Paso y ¡Mira esto.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/sig",
    "pack": true
   },
   {
@@ -362110,15 +362776,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_b0d62ca9_184",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «gentle» y «Sniff» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («Dos patas, cuatro patas») dice «gentle» y «Sniff» a quien va en 3-4 años («El tren baja la cuesta»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_b0d7523e_8",
    "lang": "es",
    "style": "tutor",
@@ -362380,15 +363037,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_b151f4ad_16",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Sano y Problema.",
-   "speech": "Sano y Problema.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_b154de1b_20",
    "lang": "es",
    "style": "tutor",
@@ -362567,15 +363215,6 @@
    "text": "¡Mira, un arcoíris!",
    "speech": "¡Mira, un arcoíris!",
    "source": "tpr.4_5.maio/s3/4_5.maio.s3.look-a-rainbow/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_b18d723c_14",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Pesca y Cesta.",
-   "speech": "Pesca y Cesta.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/sig",
    "pack": true
   },
   {
@@ -363049,15 +363688,6 @@
    "text": "Cámara submarina",
    "speech": "Cámara submarina",
    "source": "tpr.5_6.abril/s2/5_6.abril.s2.underwater-camera/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_b25a92ef_22",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Empujar y Con cuidado.",
-   "speech": "Empujar y Con cuidado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/sig",
    "pack": true
   },
   {
@@ -363958,15 +364588,6 @@
    "text": "Modelado narrativo expresivo, mirando arriba como si hubiese ramas.",
    "speech": "Modelado narrativo expresivo, mirando arriba como si hubiese ramas.",
    "source": "asamblea.segundo_ciclo.outubro.5_infantil/fase/3/cmd/cmd.outubro.5i.03/modeladoDocente",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_b3f77f5d_178",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Push» y «Zoom» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 3-4 años («Rojo, azul, rojo…») dice «Push» y «Zoom» a quien va en 2-3 años («El viento empuja el barco»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/instrucion",
    "pack": true
   },
   {
@@ -367135,7 +367756,7 @@
    "style": "tutor",
    "text": "Qué orgullo de nuestro trabajo",
    "speech": "Qué orgullo de nuestro trabajo",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.decembro/s1/5_6.decembro.s1.i-feel-proud-of-our-work/significado",
    "pack": true
   },
   {
@@ -367145,15 +367766,6 @@
    "text": "Zumo y tarta van juntos. Toca: zumo.",
    "speech": "Zumo y tarta van juntos. Toca: zumo.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_b92b2ab5_15",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Océano y Pesca.",
-   "speech": "Océano y Pesca.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/sig",
    "pack": true
   },
   {
@@ -368161,7 +368773,7 @@
    "style": "tutor",
    "text": "¡Buen viaje!",
    "speech": "¡Buen viaje!",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.maio/s1/5_6.maio.s1.have-a-safe-trip/significado",
    "pack": true
   },
   {
@@ -369934,7 +370546,7 @@
    "style": "tutor",
    "text": "Ayúdame, por favor",
    "speech": "Ayúdame, por favor",
-   "source": "curriculo/T3.U3.1/formulas/significado",
+   "source": "tpr.3_4.outubro/s3/3_4.outubro.s3.help-me-please/significado",
    "pack": true
   },
   {
@@ -370330,7 +370942,7 @@
    "style": "tutor",
    "text": "¿Puedo ver tu billete?",
    "speech": "¿Puedo ver tu billete?",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.marzo/s2/5_6.marzo.s2.may-i-see-your-ticket/significado",
    "pack": true
   },
   {
@@ -371095,7 +371707,7 @@
    "style": "tutor",
    "text": "¡Mira fuera!",
    "speech": "¡Mira fuera!",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.febreiro/s1/4_5.febreiro.s1.look-outside/significado",
    "pack": true
   },
   {
@@ -373385,6 +373997,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_c3c1fa66_175",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («Mensajes de luz») dice «dangerous» y «Empty» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («Mensajes de luz») dice «dangerous» y «Empty» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_c3cbcfa4_53",
    "lang": "es",
    "style": "tutor",
@@ -374894,6 +375515,15 @@
    "text": "¡Una vela! ¡Luz, luz!",
    "speech": "¡Una vela! ¡Luz, luz!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_c682026c_184",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («Colores que nacen») dice «Can we trade?» y «Healthy» a quien va en 4-5 años («¿Qué venda absorbe?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («Colores que nacen») dice «Can we trade?» y «Healthy» a quien va en 4-5 años («¿Qué venda absorbe?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/instrucion",
    "pack": true
   },
   {
@@ -376958,6 +377588,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_c9972046_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Vacío, vacía y peligroso.",
+   "speech": "Vacío, vacía y peligroso.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_c999439a_29",
    "lang": "es",
    "style": "tutor",
@@ -378970,7 +379609,7 @@
    "style": "tutor",
    "text": "Espérame",
    "speech": "Espérame",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.novembro/s2/4_5.novembro.s2.wait-for-me/significado",
    "pack": true
   },
   {
@@ -379313,6 +379952,15 @@
    "text": "Vaso",
    "speech": "Vaso",
    "source": "tpr.0_2.setembro/s4/3_4.setembro.s4.cup/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_cd5e34e3_41",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Ir a toda velocidad y Ayúdame, por favor.",
+   "speech": "Ir a toda velocidad y Ayúdame, por favor.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/sig",
    "pack": true
   },
   {
@@ -382366,15 +383014,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_d285cee3_14",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Libro y Abeja.",
-   "speech": "Libro y Abeja.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_d2864a50_47",
    "lang": "es",
    "style": "tutor",
@@ -382956,7 +383595,7 @@
    "style": "tutor",
    "text": "Ponlo debajo del puente.",
    "speech": "Ponlo debajo del puente.",
-   "source": "curriculo/T3.U3.1/estructuras/significado",
+   "source": "tpr.3_4.xaneiro/s2/3_4.xaneiro.s2.put-it-under-the-bridge/significado",
    "pack": true
   },
   {
@@ -383110,15 +383749,6 @@
    "text": "¡Sí, mojada! Lúa estaba mojada. ¡Ahora, un abrazo!",
    "speech": "¡Sí, mojada! Lúa estaba mojada. ¡Ahora, un abrazo!",
    "source": "biblioteca/HIS-012/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_d3e3f2bc_20",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Ayudar y Preocupado.",
-   "speech": "Ayudar y Preocupado.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
    "pack": true
   },
   {
@@ -384873,6 +385503,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_d6ceb164_26",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Sano y ¿Hacemos un cambio.",
+   "speech": "Sano y ¿Hacemos un cambio.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_d6d4778c_13",
    "lang": "es",
    "style": "tutor",
@@ -385674,15 +386313,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_d86b76b9_175",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («Escuchar el corazón») dice «Careful» y «Push» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («Escuchar el corazón») dice «Careful» y «Push» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_d86bf8e2_25",
    "lang": "es",
    "style": "tutor",
@@ -386309,7 +386939,7 @@
    "style": "tutor",
    "text": "Mete los pies en las botas.",
    "speech": "Mete los pies en las botas.",
-   "source": "curriculo/T3.U4.2/estructuras/significado",
+   "source": "tpr.4_5.xuno/s2/4_5.xuno.s2.put-your-feet-into-the-boots/significado",
    "pack": true
   },
   {
@@ -388635,6 +389265,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_ddde22ee_182",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 5-6 años («Mensajes de luz») dice «Have a safe trip!» y «Help» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 5-6 años («Mensajes de luz») dice «Have a safe trip!» y «Help» a quien va en 4-5 años («La sombra y el sol»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_dde02086_7",
    "lang": "es",
    "style": "tutor",
@@ -388731,15 +389370,6 @@
    "text": "Une la primera y la segunda orden en una serie, sin parar entre ellas. Primero muy despacio, después al ritmo normal.",
    "speech": "Une la primera y la segunda orden en una serie, sin parar entre ellas. Primero muy despacio, después al ritmo normal.",
    "source": "progresion.segundo_ciclo.4/s3/d1/consigna",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_de0b0107_181",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 3-4 años («La sombra de la torre») dice «cup» y «Motorbike» a quien va en 2-3 años («Pan duro, pan blando»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 3-4 años («La sombra de la torre») dice «cup» y «Motorbike» a quien va en 2-3 años («Pan duro, pan blando»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/instrucion",
    "pack": true
   },
   {
@@ -390147,15 +390777,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_e0632439_179",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Bell» y «Classroom» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («¿Qué venda absorbe?») dice «Bell» y «Classroom» a quien va en 3-4 años («¿Qué torre aguanta?»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_e0641023_36",
    "lang": "es",
    "style": "tutor",
@@ -390539,7 +391160,7 @@
    "style": "tutor",
    "text": "¡Amarillo y azul hacen verde!",
    "speech": "¡Amarillo y azul hacen verde!",
-   "source": "curriculo/T3.U5.1/estructuras/significado",
+   "source": "tpr.5_6.decembro/s3/5_6.decembro.s3.yellow-and-blue-make-green/significado",
    "pack": true
   },
   {
@@ -391620,15 +392241,6 @@
    "text": "¡Brum, rápido! Toca rápido.",
    "speech": "¡Brum, rápido! Toca rápido.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_e2bbd8c9_13",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Oso y abrigo.",
-   "speech": "Oso y abrigo.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/sig",
    "pack": true
   },
   {
@@ -392775,15 +393387,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_e4c60f7f_176",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Quien va en 4-5 años («La orquesta de la tormenta») dice «Deep» y «Bee» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "speech": "Quien va en 4-5 años («La orquesta de la tormenta») dice «Deep» y «Bee» a quien va en 3-4 años («Verter despacio»), haciendo el gesto juntos. La persona adulta marca a los dos.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/instrucion",
-   "pack": true
-  },
-  {
    "id": "es_tutor_e4c65b4c_142",
    "lang": "es",
    "style": "tutor",
@@ -393855,15 +394458,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_e691f2d8_15",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Aula y Campana.",
-   "speech": "Aula y Campana.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/sig",
-   "pack": true
-  },
-  {
    "id": "es_tutor_e6984a1c_8",
    "lang": "es",
    "style": "tutor",
@@ -394324,7 +394918,7 @@
    "style": "tutor",
    "text": "Es justo compartir",
    "speech": "Es justo compartir",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.novembro/s1/5_6.novembro.s1.it-is-fair-to-share/significado",
    "pack": true
   },
   {
@@ -394343,6 +394937,15 @@
    "text": "Puerta",
    "speech": "Puerta",
    "source": "tpr.0_2.novembro/s1/3_4.setembro.s1.door/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e7681a54_186",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 4-5 años («Escuchar el corazón») dice «Careful» y «Help me, please» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 4-5 años («Escuchar el corazón») dice «Careful» y «Help me, please» a quien va en 3-4 años («Rojo, azul, rojo…»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/instrucion",
    "pack": true
   },
   {
@@ -398883,6 +399486,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_ef6f5b7f_28",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira esto y con delicadeza.",
+   "speech": "¡Mira esto y con delicadeza.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/sig",
+   "pack": true
+  },
+  {
    "id": "es_tutor_ef6f7588_26",
    "lang": "es",
    "style": "tutor",
@@ -399581,7 +400193,7 @@
    "style": "tutor",
    "text": "Primero el corazón, luego la venda.",
    "speech": "Primero el corazón, luego la venda.",
-   "source": "curriculo/T3.U4.1/estructuras/significado",
+   "source": "tpr.4_5.xaneiro/s1/4_5.xaneiro.s1.first-the-heart-then-the-bandage/significado",
    "pack": true
   },
   {
@@ -403181,7 +403793,7 @@
    "style": "tutor",
    "text": "¿Preparados?",
    "speech": "¿Preparados?",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.abril/s1/4_5.abril.s1.are-you-ready/significado",
    "pack": true
   },
   {
@@ -403734,6 +404346,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_f7aa0c46_192",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Quien va en 3-4 años («El tren baja la cuesta») dice «Look at this!» y «Step» a quien va en 2-3 años («Grande aquí, pequeño allí»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "speech": "Quien va en 3-4 años («El tren baja la cuesta») dice «Look at this!» y «Step» a quien va en 2-3 años («Grande aquí, pequeño allí»), haciendo el gesto juntos. La persona adulta marca a los dos.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/instrucion",
+   "pack": true
+  },
+  {
    "id": "es_tutor_f7adca33_8",
    "lang": "es",
    "style": "tutor",
@@ -404055,6 +404676,15 @@
    "text": "¿Qué llevamos a la playa?",
    "speech": "¿Qué llevamos a la playa?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_f824c1f0_14",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Hola y hacer.",
+   "speech": "¡Hola y hacer.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/sig",
    "pack": true
   },
   {
@@ -405363,6 +405993,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_fa5dbd50_5",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Hacer",
+   "speech": "Hacer",
+   "source": "tpr.3_4.setembro/s1/3_4.setembro.s1.make/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_fa5fe1ed_18",
    "lang": "es",
    "style": "tutor",
@@ -405620,7 +406259,7 @@
    "style": "tutor",
    "text": "Más zumo en mi taza.",
    "speech": "Más zumo en mi taza.",
-   "source": "curriculo/T3.U3.2/estructuras/significado",
+   "source": "tpr.3_4.xuno/s1/3_4.xuno.s1.more-juice-in-my-cup/significado",
    "pack": true
   },
   {
@@ -406224,15 +406863,6 @@
    "text": "¿Dónde está la cola del perro? ¡Tócala! ¿Está contento ahora?",
    "speech": "¿Dónde está la cola del perro? ¡Tócala! ¿Está contento ahora?",
    "source": "biblioteca/HIS-070/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_fc13376b_12",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Moto y taza.",
-   "speech": "Moto y taza.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/sig",
    "pack": true
   },
   {
@@ -410052,15 +410682,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_01dd0bd2_179",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («A bolboreta igual») dille «Colourful» e «gentle» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («A bolboreta igual») dille «Colourful» e «gentle» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_01dd175f_3",
    "lang": "gl",
    "style": "tutor",
@@ -410894,7 +411515,7 @@
    "style": "tutor",
    "text": "O coche está enriba do bloque.",
    "speech": "O coche está enriba do bloque.",
-   "source": "curriculo/T3.U3.1/estructuras/significado",
+   "source": "tpr.3_4.decembro/s3/3_4.decembro.s3.the-car-is-on-the-block/significado",
    "pack": true
   },
   {
@@ -411029,7 +411650,7 @@
    "style": "tutor",
    "text": "De nada",
    "speech": "De nada",
-   "source": "curriculo/T3.U3.2/formulas/significado",
+   "source": "tpr.3_4.abril/s3/3_4.abril.s3.you-are-welcome/significado",
    "pack": true
   },
   {
@@ -411723,6 +412344,15 @@
    "text": "Imos trincar mazás coma Lúa: Ñam, crac!",
    "speech": "Imos trincar mazás coma Lúa: Ñam, crac!",
    "source": "biblioteca/HIS-094/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_04d23a1d_42",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ir a toda velocidade e Axúdame, por favor.",
+   "speech": "Ir a toda velocidade e Axúdame, por favor.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/sig",
    "pack": true
   },
   {
@@ -413108,7 +413738,7 @@
    "style": "tutor",
    "text": "Ven debaixo do meu paraugas",
    "speech": "Ven debaixo do meu paraugas",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.marzo/s2/4_5.marzo.s2.come-under-my-umbrella/significado",
    "pack": true
   },
   {
@@ -415885,7 +416515,7 @@
    "style": "tutor",
    "text": "Axúdame, por favor",
    "speech": "Axúdame, por favor",
-   "source": "curriculo/T3.U3.1/formulas/significado",
+   "source": "tpr.3_4.outubro/s3/3_4.outubro.s3.help-me-please/significado",
    "pack": true
   },
   {
@@ -417095,6 +417725,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_0d7760a8_170",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Facemos lama») dille «coat» e «What do you want?» a quen vai en 3-4 anos («O xeo no zume»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Facemos lama») dille «coat» e «What do you want?» a quen vai en 3-4 anos («O xeo no zume»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_0d7b6cad_26",
    "lang": "gl",
    "style": "tutor",
@@ -417514,7 +418153,7 @@
    "style": "tutor",
    "text": "Aquí tes",
    "speech": "Aquí tes",
-   "source": "curriculo/T3.U3.2/formulas/significado",
+   "source": "tpr.3_4.marzo/s2/3_4.marzo.s2.here-you-are/significado",
    "pack": true
   },
   {
@@ -426043,7 +426682,7 @@
    "style": "tutor",
    "text": "Mira fóra!",
    "speech": "Mira fóra!",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.febreiro/s1/4_5.febreiro.s1.look-outside/significado",
    "pack": true
   },
   {
@@ -426515,24 +427154,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_1cdd6c96_16",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Oso polar e Oso.",
-   "speech": "Oso polar e Oso.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/sig",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_1ce0a4a1_15",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Océano e Pesca.",
-   "speech": "Océano e Pesca.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_1ce1051b_16",
    "lang": "gl",
    "style": "tutor",
@@ -426970,7 +427591,7 @@
    "style": "tutor",
    "text": "Benvidos a bordo!",
    "speech": "Benvidos a bordo!",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.febreiro/s3/5_6.febreiro.s3.welcome-aboard/significado",
    "pack": true
   },
   {
@@ -430736,6 +431357,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_23d69d69_14",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "facer e Campá.",
+   "speech": "facer e Campá.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_23dab5f8_34",
    "lang": "gl",
    "style": "tutor",
@@ -433036,6 +433666,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_2792433b_170",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 3-4 anos («Que torre aguanta?») dille «make» e «Hello!» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 3-4 anos («Que torre aguanta?») dille «make» e «Hello!» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_27970f44_35",
    "lang": "gl",
    "style": "tutor",
@@ -433132,6 +433771,15 @@
    "text": "Abrir e pechar",
    "speech": "Abrir e pechar",
    "source": "tpr.3_4.abril/s4/0_2.abril.s4.open-and-shut/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_27b52f39_173",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («A bolboreta igual») dille «cut» e «gentle» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («A bolboreta igual») dille «cut» e «gentle» a quen vai en 4-5 anos («Dúas patas, catro patas»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/instrucion",
    "pack": true
   },
   {
@@ -434725,15 +435373,6 @@
    "text": "Grazas por todo",
    "speech": "Grazas por todo",
    "source": "tpr.4_5.xuno/s3/4_5.xuno.s3.thank-you-for-everything/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_2aa0bddd_157",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («Facemos lama») dille «coat» e «Bear» a quen vai en 3-4 anos («O xeo no zume»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («Facemos lama») dille «coat» e «Bear» a quen vai en 3-4 anos («O xeo no zume»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/instrucion",
    "pack": true
   },
   {
@@ -437149,6 +437788,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_2e5a61a3_17",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Paso e Mira isto.",
+   "speech": "Paso e Mira isto.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_2e5eba76_21",
    "lang": "gl",
    "style": "tutor",
@@ -439026,7 +439674,7 @@
    "style": "tutor",
    "text": "Boa viaxe!",
    "speech": "Boa viaxe!",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.maio/s1/5_6.maio.s1.have-a-safe-trip/significado",
    "pack": true
   },
   {
@@ -439768,6 +440416,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_3242fb70_167",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Tall» e «cup» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Tall» e «cup» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_32477a37_20",
    "lang": "gl",
    "style": "tutor",
@@ -439980,7 +440637,7 @@
    "style": "tutor",
    "text": "É xusto compartir",
    "speech": "É xusto compartir",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.novembro/s1/5_6.novembro.s1.it-is-fair-to-share/significado",
    "pack": true
   },
   {
@@ -440335,15 +440992,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_332f3dfa_171",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («Cores que nacen») dille «Problem» e «Healthy» a quen vai en 4-5 anos («Que venda absorbe?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («Cores que nacen») dille «Problem» e «Healthy» a quen vai en 4-5 anos («Que venda absorbe?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_333042bd_8",
    "lang": "gl",
    "style": "tutor",
@@ -440628,7 +441276,7 @@
    "style": "tutor",
    "text": "Abrochade os cintos",
    "speech": "Abrochade os cintos",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.abril/s1/5_6.abril.s1.fasten-your-seatbelts/significado",
    "pack": true
   },
   {
@@ -442108,15 +442756,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_361538c0_25",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "cunca e Nubrado, nubrada.",
-   "speech": "cunca e Nubrado, nubrada.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_361be15b_27",
    "lang": "gl",
    "style": "tutor",
@@ -442774,6 +443413,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_371f6fd4_171",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Que roupa pide o tempo?») dille «Sea» e «Ocean» a quen vai en 3-4 anos («A cara na culler»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Que roupa pide o tempo?») dille «Sea» e «Ocean» a quen vai en 3-4 anos («A cara na culler»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_37279f3d_33",
    "lang": "gl",
    "style": "tutor",
@@ -443229,7 +443877,7 @@
    "style": "tutor",
    "text": "Podo ver o teu billete?",
    "speech": "Podo ver o teu billete?",
-   "source": "curriculo/T3.U5.2/formulas/significado",
+   "source": "tpr.5_6.marzo/s2/5_6.marzo.s2.may-i-see-your-ticket/significado",
    "pack": true
   },
   {
@@ -445722,7 +446370,7 @@
    "style": "tutor",
    "text": "Chove con forza",
    "speech": "Chove con forza",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.marzo/s1/4_5.marzo.s1.it-is-raining-hard/significado",
    "pack": true
   },
   {
@@ -449552,7 +450200,7 @@
    "style": "tutor",
    "text": "O pincel está entre o vaso e o papel.",
    "speech": "O pincel está entre o vaso e o papel.",
-   "source": "curriculo/T3.U5.1/estructuras/significado",
+   "source": "tpr.5_6.xaneiro/s1/5_6.xaneiro.s1.the-brush-is-between-the-cup-and-paper/significado",
    "pack": true
   },
   {
@@ -450929,7 +451577,7 @@
    "style": "tutor",
    "text": "Podo axudarte?",
    "speech": "Podo axudarte?",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.setembro/s2/4_5.setembro.s2.can-i-help-you/significado",
    "pack": true
   },
   {
@@ -451726,7 +452374,7 @@
    "style": "tutor",
    "text": "Preparados?",
    "speech": "Preparados?",
-   "source": "curriculo/T3.U4.2/formulas/significado",
+   "source": "tpr.4_5.abril/s1/4_5.abril.s1.are-you-ready/significado",
    "pack": true
   },
   {
@@ -451970,15 +452618,6 @@
    "text": "Corten! Outra vez, por favor",
    "speech": "Corten! Outra vez, por favor",
    "source": "tpr.5_6.febreiro/s2/5_6.febreiro.s2.cut-once-more-please/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_470d5045_13",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Moto e cunca.",
-   "speech": "Moto e cunca.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/sig",
    "pack": true
   },
   {
@@ -453194,15 +453833,6 @@
    "text": "Navegar!",
    "speech": "Navegar!",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_4957e1cf_29",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Baleiro, baleira e Descubrir.",
-   "speech": "Baleiro, baleira e Descubrir.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/sig",
    "pack": true
   },
   {
@@ -455393,15 +456023,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_4d354542_168",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 3-4 anos («O xeo no zume») dille «Bear» e «Polar bear» a quen vai en 2-3 anos («A estrela da mazá»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 3-4 anos («O xeo no zume») dille «Bear» e «Polar bear» a quen vai en 2-3 anos («A estrela da mazá»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_4d3c682e_18",
    "lang": "gl",
    "style": "tutor",
@@ -455678,6 +456299,15 @@
    "text": "Arriba e abaixo no balancín. Toca o balancín.",
    "speech": "Arriba e abaixo no balancín. Toca o balancín.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_4dafd74f_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "De nada e Fondo, fonda.",
+   "speech": "De nada e Fondo, fonda.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/sig",
    "pack": true
   },
   {
@@ -456991,7 +457621,7 @@
    "style": "tutor",
    "text": "Amarelo e azul fan verde!",
    "speech": "Amarelo e azul fan verde!",
-   "source": "curriculo/T3.U5.1/estructuras/significado",
+   "source": "tpr.5_6.decembro/s3/5_6.decembro.s3.yellow-and-blue-make-green/significado",
    "pack": true
   },
   {
@@ -457891,7 +458521,7 @@
    "style": "tutor",
    "text": "Venda",
    "speech": "Venda",
-   "source": "tpr.4_5.marzo/s1/4_5.marzo.s1.blindfold/significado",
+   "source": "tpr.4_5.decembro/s1/4_5.decembro.s1.bandage/significado",
    "pack": true
   },
   {
@@ -460253,6 +460883,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_550cae54_27",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira isto e con delicadeza.",
+   "speech": "Mira isto e con delicadeza.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_5512060c_8",
    "lang": "gl",
    "style": "tutor",
@@ -461168,15 +461807,6 @@
    "text": "Chuvioso e Banco",
    "speech": "Chuvioso e Banco",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_5685b987_178",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Careful» e «Push» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Careful» e «Push» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/instrucion",
    "pack": true
   },
   {
@@ -464881,7 +465511,7 @@
    "style": "tutor",
    "text": "Non te preocupes, con delicadeza",
    "speech": "Non te preocupes, con delicadeza",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.decembro/s2/4_5.decembro.s2.do-not-worry-be-gentle/significado",
    "pack": true
   },
   {
@@ -465611,15 +466241,6 @@
    "text": "Árbore! Mira as follas.",
    "speech": "Árbore! Mira as follas.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_5dd63e83_26",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "con delicadeza e Colorido.",
-   "speech": "con delicadeza e Colorido.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/sig",
    "pack": true
   },
   {
@@ -468598,15 +469219,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_627f8d90_22",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Ulir e con delicadeza.",
-   "speech": "Ulir e con delicadeza.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_628336c4_7",
    "lang": "gl",
    "style": "tutor",
@@ -468694,6 +469306,15 @@
    "text": "De pólas",
    "speech": "De pólas",
    "source": "tpr.2_3.abril/s4/2_3.abril.s4.twiggy/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_629fd7fa_176",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Have a safe trip!» e «Help» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Have a safe trip!» e «Help» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/instrucion",
    "pack": true
   },
   {
@@ -469207,6 +469828,15 @@
    "text": "Baño vai con...",
    "speech": "Baño vai con...",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6395d40f_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Oso polar e Que queres.",
+   "speech": "Oso polar e Que queres.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/sig",
    "pack": true
   },
   {
@@ -473575,6 +474205,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6b102ba6_19",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "cunca e Alto, alta.",
+   "speech": "cunca e Alto, alta.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s04/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6b10f1ad_13",
    "lang": "gl",
    "style": "tutor",
@@ -474121,15 +474760,6 @@
    "text": "Amigos na escola. Toca o amigo.",
    "speech": "Amigos na escola. Toca o amigo.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_6be22797_12",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Paso e Ulir.",
-   "speech": "Paso e Ulir.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/sig",
    "pack": true
   },
   {
@@ -478625,7 +479255,7 @@
    "style": "tutor",
    "text": "Empurro e cae.",
    "speech": "Empurro e cae.",
-   "source": "curriculo/T3.U3.1/estructuras/significado",
+   "source": "tpr.3_4.xaneiro/s3/3_4.xaneiro.s3.i-push-and-it-falls/significado",
    "pack": true
   },
   {
@@ -481847,7 +482477,7 @@
    "style": "tutor",
    "text": "Que queres?",
    "speech": "Que queres?",
-   "source": "curriculo/T3.U3.2/formulas/significado",
+   "source": "tpr.3_4.febreiro/s3/3_4.febreiro.s3.what-do-you-want/significado",
    "pack": true
   },
   {
@@ -482631,6 +483261,15 @@
    "text": "Podes saltar na poza? Un, dous, tres… salta!",
    "speech": "Podes saltar na poza? Un, dous, tres… salta!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_79c25276_6",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Cortar",
+   "speech": "Cortar",
+   "source": "tpr.5_6.novembro/s3/5_6.novembro.s3.cut/significado",
    "pack": true
   },
   {
@@ -483801,6 +484440,15 @@
    "text": "Postura",
    "speech": "Postura",
    "source": "tpr.5_6.outubro/s3/5_6.outubro.s3.posture/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_7b9b3d23_170",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («A frauta do tren») dille «map» e «Last» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («A frauta do tren») dille «map» e «Last» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/instrucion",
    "pack": true
   },
   {
@@ -485267,7 +485915,7 @@
    "style": "tutor",
    "text": "Aínda non rematei",
    "speech": "Aínda non rematei",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.outubro/s2/5_6.outubro.s2.i-am-not-finished-yet/significado",
    "pack": true
   },
   {
@@ -486518,7 +487166,7 @@
    "style": "tutor",
    "text": "Un prato cheo enriba da mesa.",
    "speech": "Un prato cheo enriba da mesa.",
-   "source": "curriculo/T3.U3.2/estructuras/significado",
+   "source": "tpr.3_4.xuno/s2/3_4.xuno.s2.a-full-plate-on-the-table/significado",
    "pack": true
   },
   {
@@ -487278,6 +487926,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_81ac4d4f_8",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Perigoso",
+   "speech": "Perigoso",
+   "source": "tpr.5_6.maio/s2/5_6.maio.s2.dangerous/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_81ad832a_41",
    "lang": "gl",
    "style": "tutor",
@@ -487833,15 +488490,6 @@
    "text": "A semente que esperta na horta",
    "speech": "A semente que esperta na horta",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_82cc07fc_32",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Ir a toda velocidade e Empurrar.",
-   "speech": "Ir a toda velocidade e Empurrar.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/sig",
    "pack": true
   },
   {
@@ -490226,15 +490874,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_86cf0052_15",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "San e Problema.",
-   "speech": "San e Problema.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_86d3d03c_9",
    "lang": "gl",
    "style": "tutor",
@@ -490748,15 +491387,6 @@
    "text": "Móbil de berce",
    "speech": "Móbil de berce",
    "source": "tpr.0_2.setembro/s3/0_2.setembro.s3.mobile/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_879e5cbe_14",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Pesca e Cesto.",
-   "speech": "Pesca e Cesto.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/sig",
    "pack": true
   },
   {
@@ -491841,7 +492471,7 @@
    "style": "tutor",
    "text": "Cando chove, necesitamos botas.",
    "speech": "Cando chove, necesitamos botas.",
-   "source": "curriculo/T3.U4.2/estructuras/significado",
+   "source": "tpr.4_5.xuno/s1/4_5.xuno.s1.when-it-rains-we-need-boots/significado",
    "pack": true
   },
   {
@@ -492004,6 +492634,15 @@
    "text": "Lúa e o polbo axudáronse. Lembras un día no que axudaches a un amigo ou a unha amiga?",
    "speech": "Lúa e o polbo axudáronse. Lembras un día no que axudaches a un amigo ou a unha amiga?",
    "source": "biblioteca/HIS-006/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_89afe646_19",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Axudar e Boa viaxe.",
+   "speech": "Axudar e Boa viaxe.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
    "pack": true
   },
   {
@@ -492661,6 +493300,15 @@
    "text": "Soño",
    "speech": "Soño",
    "source": "tpr.0_2.xaneiro/s2/3_4.decembro.s3.dream/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_8aa13a72_12",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mar e Cesto.",
+   "speech": "Mar e Cesto.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/sig",
    "pack": true
   },
   {
@@ -494019,7 +494667,7 @@
    "style": "tutor",
    "text": "Mete os pés nas botas.",
    "speech": "Mete os pés nas botas.",
-   "source": "curriculo/T3.U4.2/estructuras/significado",
+   "source": "tpr.4_5.xuno/s2/4_5.xuno.s2.put-your-feet-into-the-boots/significado",
    "pack": true
   },
   {
@@ -494820,7 +495468,7 @@
    "style": "tutor",
    "text": "Primeiro o corazón, despois a venda.",
    "speech": "Primeiro o corazón, despois a venda.",
-   "source": "curriculo/T3.U4.1/estructuras/significado",
+   "source": "tpr.4_5.xaneiro/s1/4_5.xaneiro.s1.first-the-heart-then-the-bandage/significado",
    "pack": true
   },
   {
@@ -494875,6 +495523,15 @@
    "text": "A venda está na perna.",
    "speech": "A venda está na perna.",
    "source": "gramatica/curso_4_5/9/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_8df99707_178",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «Deep» e «You are welcome» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «Deep» e «You are welcome» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/instrucion",
    "pack": true
   },
   {
@@ -495033,6 +495690,15 @@
    "text": "Está chovendo! Semente grande, semente pequena!",
    "speech": "Está chovendo! Semente grande, semente pequena!",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_8e2e1e1e_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Facer quendas e cunca.",
+   "speech": "Facer quendas e cunca.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/sig",
    "pack": true
   },
   {
@@ -497012,7 +497678,7 @@
    "style": "tutor",
    "text": "Mira isto!",
    "speech": "Mira isto!",
-   "source": "curriculo/T3.U3.1/formulas/significado",
+   "source": "tpr.3_4.novembro/s3/3_4.novembro.s3.look-at-this/significado",
    "pack": true
   },
   {
@@ -497376,15 +498042,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_91dabd71_159",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («A padiola») dille «Cloudy» e «cup» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («A padiola») dille «Cloudy» e «cup» a quen vai en 3-4 anos («A sombra da torre»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s20/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_91daf6c0_11",
    "lang": "gl",
    "style": "tutor",
@@ -497697,15 +498354,6 @@
    "text": "Si, a caracola estaba debaixo da rocha! Unha caracola rosa e brillante.",
    "speech": "Si, a caracola estaba debaixo da rocha! Unha caracola rosa e brillante.",
    "source": "biblioteca/HIS-006/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_9269fd48_180",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Push» e «Zoom» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Push» e «Zoom» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/instrucion",
    "pack": true
   },
   {
@@ -499923,15 +500571,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_960e8b07_20",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Axudar e Preocupado.",
-   "speech": "Axudar e Preocupado.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_960eb4a0_42",
    "lang": "gl",
    "style": "tutor",
@@ -500157,6 +500796,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_9667b1d3_4",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Roto",
+   "speech": "Roto",
+   "source": "tpr.3_4.novembro/s1/3_4.novembro.s1.broken/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_966965dd_48",
    "lang": "gl",
    "style": "tutor",
@@ -500352,15 +501000,6 @@
    "text": "Imos respirar coma a ra: colle aire… e bótao… amodo.",
    "speech": "Imos respirar coma a ra: colle aire… e bótao… amodo.",
    "source": "biblioteca/HIS-087/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_96b9de65_13",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Oso e abrigo.",
-   "speech": "Oso e abrigo.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/sig",
    "pack": true
   },
   {
@@ -502219,6 +502858,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_99b57615_176",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 3-4 anos («Verter amodo») dille «You are welcome» e «Book» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 3-4 anos («Verter amodo») dille «You are welcome» e «Book» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_99b7535f_50",
    "lang": "gl",
    "style": "tutor",
@@ -503247,6 +503895,15 @@
    "text": "Mira, dous ollos. Miau! Un gato!",
    "speech": "Mira, dous ollos. Miau! Un gato!",
    "source": "biblioteca/HIS-043/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_9b7ed6cc_168",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Bell» e «make» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Bell» e «make» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/instrucion",
    "pack": true
   },
   {
@@ -504903,15 +505560,6 @@
    "text": "Cruzamos a ponte a modiño!",
    "speech": "Cruzamos a ponte a modiño!",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_9dd79262_166",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Worried» e «Help» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Worried» e «Help» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s33/instrucion",
    "pack": true
   },
   {
@@ -507283,6 +507931,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_a1a0d164_28",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Baleiro, baleira e perigoso.",
+   "speech": "Baleiro, baleira e perigoso.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_a1a1b143_26",
    "lang": "gl",
    "style": "tutor",
@@ -508536,6 +509193,15 @@
    "text": "Es un gran amigo",
    "speech": "Es un gran amigo",
    "source": "tpr.5_6.maio/s3/5_6.maio.s3.you-re-a-great-friend/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_a3ac779b_173",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 3-4 anos («Que torre aguanta?») dille «cup» e «Take turns» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 3-4 anos («Que torre aguanta?») dille «cup» e «Take turns» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s04/instrucion",
    "pack": true
   },
   {
@@ -510063,15 +510729,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_a68601c2_173",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 3-4 anos («A sombra da torre») dille «cup» e «Motorbike» a quen vai en 2-3 anos («Pan duro, pan brando»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 3-4 anos («A sombra da torre») dille «cup» e «Motorbike» a quen vai en 2-3 anos («Pan duro, pan brando»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s20/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_a686968a_13",
    "lang": "gl",
    "style": "tutor",
@@ -510132,6 +510789,15 @@
    "text": "Mira! Toca: no estranxeiro.",
    "speech": "Mira! Toca: no estranxeiro.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_a69c238a_5",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Facer",
+   "speech": "Facer",
+   "source": "tpr.3_4.setembro/s1/3_4.setembro.s1.make/significado",
    "pack": true
   },
   {
@@ -511158,15 +511824,6 @@
    "text": "Mira! Toca: redondo, redonda.",
    "speech": "Mira! Toca: redondo, redonda.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_a8ba0c34_178",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «gentle» e «Sniff» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «gentle» e «Sniff» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/instrucion",
    "pack": true
   },
   {
@@ -512355,15 +513012,6 @@
    "text": "Como nadou tan rápido o golfiño?",
    "speech": "Como nadou tan rápido o golfiño?",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_aae8c4df_23",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Empurrar e Con coidado.",
-   "speech": "Empurrar e Con coidado.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/sig",
    "pack": true
   },
   {
@@ -513948,15 +514596,6 @@
    "text": "Intercambio de rol entre os dous membros da parella.",
    "speech": "Intercambio de rol entre os dous membros da parella.",
    "source": "asamblea.segundo_ciclo.febreiro.6_infantil/fase/3/cmd/cmd.febreiro.6i.02/accionFisica",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_ad6a9c57_11",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Ola e Aula.",
-   "speech": "Ola e Aula.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/sig",
    "pack": true
   },
   {
@@ -516849,15 +517488,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_b26cd9cd_15",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Libro e Abella.",
-   "speech": "Libro e Abella.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_b26dada3_8",
    "lang": "gl",
    "style": "tutor",
@@ -518033,7 +518663,7 @@
    "style": "tutor",
    "text": "Présa, que o tren marcha!",
    "speech": "Présa, que o tren marcha!",
-   "source": "curriculo/T3.U5.2/estructuras/significado",
+   "source": "tpr.5_6.xuno/s1/5_6.xuno.s1.hurry-the-train-is-leaving/significado",
    "pack": true
   },
   {
@@ -518583,6 +519213,15 @@
    "text": "Agrupar",
    "speech": "Agrupar",
    "source": "tpr.5_6.setembro/s2/5_6.novembro.s2.group/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_b553431a_169",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («Mensaxes de luz») dille «dangerous» e «Empty» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («Mensaxes de luz») dille «dangerous» e «Empty» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/instrucion",
    "pack": true
   },
   {
@@ -522920,6 +523559,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_bc7f4905_191",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Help me, please» e «Zoom» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 3-4 anos («Vermello, azul, vermello…») dille «Help me, please» e «Zoom» a quen vai en 2-3 anos («O vento empurra o barco»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s07/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_bc821fe3_24",
    "lang": "gl",
    "style": "tutor",
@@ -524317,6 +524965,15 @@
    "text": "O círculo acolledor na asemblea",
    "speech": "O círculo acolledor na asemblea",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_bf0edb1c_172",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («A frauta do tren») dille «Basket» e «Sea» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («A frauta do tren») dille «Basket» e «Sea» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/instrucion",
    "pack": true
   },
   {
@@ -526916,15 +527573,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_c3b2af5f_22",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Abella e Fondo, fonda.",
-   "speech": "Abella e Fondo, fonda.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/sig",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_c3b7ba0b_38",
    "lang": "gl",
    "style": "tutor",
@@ -527448,7 +528096,7 @@
    "style": "tutor",
    "text": "Máis zume na miña cunca.",
    "speech": "Máis zume na miña cunca.",
-   "source": "curriculo/T3.U3.2/estructuras/significado",
+   "source": "tpr.3_4.xuno/s1/3_4.xuno.s1.more-juice-in-my-cup/significado",
    "pack": true
   },
   {
@@ -527638,15 +528286,6 @@
    "text": "Ladrar e can van xuntos. Toca: ladrar.",
    "speech": "Ladrar e can van xuntos. Toca: ladrar.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_c4f02ca9_168",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Discover» e «Empty» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («Mensaxes de luz») dille «Discover» e «Empty» a quen vai en 4-5 anos («A sombra e o sol»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s34/instrucion",
    "pack": true
   },
   {
@@ -529194,7 +529833,7 @@
    "style": "tutor",
    "text": "Que orgullo do noso traballo",
    "speech": "Que orgullo do noso traballo",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.decembro/s1/5_6.decembro.s1.i-feel-proud-of-our-work/significado",
    "pack": true
   },
   {
@@ -529846,6 +530485,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_c8a24473_24",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "con delicadeza e cortar.",
+   "speech": "con delicadeza e cortar.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s11/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_c8b1ebb2_31",
    "lang": "gl",
    "style": "tutor",
@@ -530490,16 +531138,7 @@
    "style": "tutor",
    "text": "Agárdame",
    "speech": "Agárdame",
-   "source": "curriculo/T3.U4.1/formulas/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_c9e15b9a_177",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 3-4 anos («O tren baixa a costa») dille «Sniff» e «Step» a quen vai en 2-3 anos («Grande aquí, pequeno alí»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 3-4 anos («O tren baixa a costa») dille «Sniff» e «Step» a quen vai en 2-3 anos («Grande aquí, pequeno alí»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/instrucion",
+   "source": "tpr.4_5.novembro/s2/4_5.novembro.s2.wait-for-me/significado",
    "pack": true
   },
   {
@@ -533010,6 +533649,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_cdf56e3f_186",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «gentle» e «Look at this!» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Dúas patas, catro patas») dille «gentle» e «Look at this!» a quen vai en 3-4 anos («O tren baixa a costa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s11/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_cdf69e52_48",
    "lang": "gl",
    "style": "tutor",
@@ -533523,6 +534171,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_cef0b316_33",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Axúdame, por favor e Con coidado.",
+   "speech": "Axúdame, por favor e Con coidado.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_cef3ce40_25",
    "lang": "gl",
    "style": "tutor",
@@ -533700,6 +534357,15 @@
    "text": "Cunchas na bolsa",
    "speech": "Cunchas na bolsa",
    "source": "tpr.3_4.xuno/s3/2_3.xuno.s3.shells-in-the-bag/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_cf45584c_177",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 5-6 anos («Cores que nacen») dille «Can we trade?» e «Healthy» a quen vai en 4-5 anos («Que venda absorbe?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 5-6 anos («Cores que nacen») dille «Can we trade?» e «Healthy» a quen vai en 4-5 anos («Que venda absorbe?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/instrucion",
    "pack": true
   },
   {
@@ -539994,6 +540660,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_d9b0097f_16",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Libro e De nada.",
+   "speech": "Libro e De nada.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_d9b1e054_26",
    "lang": "gl",
    "style": "tutor",
@@ -542037,6 +542712,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_dd43cc80_16",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Doer, facer dano",
+   "speech": "Doer, facer dano",
+   "source": "tpr.4_5.outubro/s2/4_5.outubro.s2.hurt/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_dd4557e0_18",
    "lang": "gl",
    "style": "tutor",
@@ -543627,15 +544311,6 @@
    "text": "Na casa, ponte a bufanda.",
    "speech": "Na casa, ponte a bufanda.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_dfe9a804_164",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 3-4 anos («Verter amodo») dille «Bee» e «Book» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 3-4 anos («Verter amodo») dille «Bee» e «Book» a quen vai en 2-3 anos («A toalla mollada pesa»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s31/instrucion",
    "pack": true
   },
   {
@@ -545916,15 +546591,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_e3b14b45_173",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Bell» e «Classroom» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («Que venda absorbe?») dille «Bell» e «Classroom» a quen vai en 3-4 anos («Que torre aguanta?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_e3b785e5_24",
    "lang": "gl",
    "style": "tutor",
@@ -546147,6 +546813,15 @@
    "text": "Por que soan distinto os botes?",
    "speech": "Por que soan distinto os botes?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e424c9e7_185",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 3-4 anos («O tren baixa a costa») dille «Look at this!» e «Step» a quen vai en 2-3 anos («Grande aquí, pequeno alí»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 3-4 anos («O tren baixa a costa») dille «Look at this!» e «Step» a quen vai en 2-3 anos («Grande aquí, pequeno alí»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s11/instrucion",
    "pack": true
   },
   {
@@ -546615,6 +547290,15 @@
    "text": "Segue o mapa ata o tesouro. Toca o mapa.",
    "speech": "Segue o mapa ata o tesouro. Toca o mapa.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e51e4bfb_8",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Tesoiras",
+   "speech": "Tesoiras",
+   "source": "tpr.5_6.outubro/s1/5_6.outubro.s1.scissors/significado",
    "pack": true
   },
   {
@@ -549061,7 +549745,7 @@
    "style": "tutor",
    "text": "Ponno debaixo da ponte.",
    "speech": "Ponno debaixo da ponte.",
-   "source": "curriculo/T3.U3.1/estructuras/significado",
+   "source": "tpr.3_4.xaneiro/s2/3_4.xaneiro.s2.put-it-under-the-bridge/significado",
    "pack": true
   },
   {
@@ -549668,15 +550352,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_e99e98c6_166",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «Deep» e «Bee» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («A orquestra da tormenta») dille «Deep» e «Bee» a quen vai en 3-4 anos («Verter amodo»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s31/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_e9a0028d_11",
    "lang": "gl",
    "style": "tutor",
@@ -549818,6 +550493,15 @@
    "text": "Tambor e mans van xuntos. Toca: tambor.",
    "speech": "Tambor e mans van xuntos. Toca: tambor.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e9cf8368_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "San e Facemos un troco.",
+   "speech": "San e Facemos un troco.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s03/sig",
    "pack": true
   },
   {
@@ -550622,6 +551306,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_eb2623c1_13",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Océano e Mar.",
+   "speech": "Océano e Mar.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_eb28aa62_43",
    "lang": "gl",
    "style": "tutor",
@@ -550735,7 +551428,7 @@
    "style": "tutor",
    "text": "Facemos un troco?",
    "speech": "Facemos un troco?",
-   "source": "curriculo/T3.U5.1/formulas/significado",
+   "source": "tpr.5_6.setembro/s3/5_6.setembro.s3.can-we-trade/significado",
    "pack": true
   },
   {
@@ -552107,6 +552800,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_edcfbbf8_189",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Careful» e «Help me, please» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 4-5 anos («Escoitar o corazón») dille «Careful» e «Help me, please» a quen vai en 3-4 anos («Vermello, azul, vermello…»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s07/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_edd0adc0_40",
    "lang": "gl",
    "style": "tutor",
@@ -552575,6 +553277,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_eeb3cf55_181",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Quen vai en 3-4 anos («O xeo no zume») dille «What do you want?» e «Polar bear» a quen vai en 2-3 anos («A estrela da mazá»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "speech": "Quen vai en 3-4 anos («O xeo no zume») dille «What do you want?» e «Polar bear» a quen vai en 2-3 anos («A estrela da mazá»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s23/instrucion",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_eeb86b1a_9",
    "lang": "gl",
    "style": "tutor",
@@ -552662,15 +553373,6 @@
    "text": "Pola porta.",
    "speech": "Pola porta.",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_eee50513_176",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 5-6 anos («A frauta do tren») dille «Basket» e «Fishing» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 5-6 anos («A frauta do tren») dille «Basket» e «Fishing» a quen vai en 4-5 anos («Que roupa pide o tempo?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/instrucion",
    "pack": true
   },
   {
@@ -555923,6 +556625,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_f414fda6_20",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Que queres e abrigo.",
+   "speech": "Que queres e abrigo.",
+   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s23/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_f416c751_38",
    "lang": "gl",
    "style": "tutor",
@@ -556976,15 +557687,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_f613f3a5_175",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 4-5 anos («Que roupa pide o tempo?») dille «Fishing» e «Ocean» a quen vai en 3-4 anos («A cara na culler»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 4-5 anos («Que roupa pide o tempo?») dille «Fishing» e «Ocean» a quen vai en 3-4 anos («A cara na culler»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s37/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_f6171782_32",
    "lang": "gl",
    "style": "tutor",
@@ -557863,7 +558565,7 @@
    "style": "tutor",
    "text": "Onde che doe?",
    "speech": "Onde che doe?",
-   "source": "curriculo/T3.U4.1/formulas/significado",
+   "source": "tpr.4_5.setembro/s3/4_5.setembro.s3.where-does-it-hurt/significado",
    "pack": true
   },
   {
@@ -557927,15 +558629,6 @@
    "text": "Baixa o pulso do pandeiro e camiña pesadamente.",
    "speech": "Baixa o pulso do pandeiro e camiña pesadamente.",
    "source": "asamblea.segundo_ciclo.abril.4_infantil/fase/3/cmd/cmd.abril.4i.02/modeladoDocente",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_f7821627_13",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Aula e Campá.",
-   "speech": "Aula e Campá.",
-   "source": "nivel/irmans/curso_3_4__curso_4_5/reto_irmans.curso_3_4.curso_4_5.s01/sig",
    "pack": true
   },
   {
@@ -559289,15 +559982,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_f9c95a6a_175",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Quen vai en 3-4 anos («Que torre aguanta?») dille «Classroom» e «Hello!» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "speech": "Quen vai en 3-4 anos («Que torre aguanta?») dille «Classroom» e «Hello!» a quen vai en 2-3 anos («Flota ou afúndese?»), facendo o xesto xuntos. A persoa adulta marca aos dous.",
-   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/instrucion",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_f9caf80f_32",
    "lang": "gl",
    "style": "tutor",
@@ -559586,6 +560270,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_fa4caee7_12",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ola e facer.",
+   "speech": "Ola e facer.",
+   "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s01/sig",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_fa51836c_49",
    "lang": "gl",
    "style": "tutor",
@@ -559763,6 +560456,15 @@
    "text": "Soleado e Adeus.",
    "speech": "Soleado e Adeus.",
    "source": "nivel/irmans/curso_2_3__curso_3_4/reto_irmans.curso_2_3.curso_3_4.s40/sig",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_fa85fde5_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Último, última e mapa.",
+   "speech": "Último, última e mapa.",
+   "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s40/sig",
    "pack": true
   },
   {

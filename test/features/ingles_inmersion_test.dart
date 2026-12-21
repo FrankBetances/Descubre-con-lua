@@ -185,7 +185,8 @@ void main() {
         expect(todas.last.mesCalendario, 6);
       }
       expect(suma, programa.totalPalabras);
-      expect(suma, 4216); // O-20261220-3: entran todas, cada unha na súa idade
+      expect(suma,
+          4256); // O-20261220-3 e O-20261221-4: entran todas, e 40 pezas do plan
     });
 
     test('introducidasAta: só as que xa saíron, nunca as do futuro', () {

@@ -27,7 +27,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 32.9,
-          "curriculum_order": 604,
+          "curriculum_order": 612,
           "lamina": "pal_cur_sugar"
         },
         {
@@ -46,7 +46,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 45.77,
           "nivel": "prioritaria",
-          "curriculum_order": 605
+          "curriculum_order": 613
         },
         {
           "id": "3_4.decembro.s4.delicious",
@@ -64,7 +64,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 36.85,
           "nivel": "prioritaria",
-          "curriculum_order": 606
+          "curriculum_order": 614
         },
         {
           "id": "4_5.marzo.s1.salt",
@@ -81,7 +81,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 29.81,
-          "curriculum_order": 607,
+          "curriculum_order": 615,
           "lamina": "pal_cur_salt"
         },
         {
@@ -100,7 +100,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "prioritaria",
-          "curriculum_order": 608
+          "curriculum_order": 616
         },
         {
           "id": "2_3.marzo.s1.four-sided",
@@ -118,7 +118,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 36.14,
           "nivel": "prioritaria",
-          "curriculum_order": 609
+          "curriculum_order": 617
         },
         {
           "id": "2_3.marzo.s1.heart-shape",
@@ -136,7 +136,7 @@
           "semantic_field": "body_care",
           "importancia": 38.01,
           "nivel": "prioritaria",
-          "curriculum_order": 610
+          "curriculum_order": 618
         },
         {
           "id": "4_5.marzo.s1.guess-the-taste",
@@ -153,7 +153,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.88,
           "nivel": "prioritaria",
-          "curriculum_order": 611,
+          "curriculum_order": 619,
           "lamina": "pal_xesto_guess_the_taste"
         },
         {
@@ -172,7 +172,7 @@
           "semantic_field": "body_care",
           "importancia": 41.29,
           "nivel": "prioritaria",
-          "curriculum_order": 612
+          "curriculum_order": 620
         },
         {
           "id": "4_5.marzo.s1.taste-sweet",
@@ -190,7 +190,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.47,
           "nivel": "prioritaria",
-          "curriculum_order": 613
+          "curriculum_order": 621
         },
         {
           "id": "4_5.marzo.s1.taste-test",
@@ -208,7 +208,7 @@
           "semantic_field": "nature_matter",
           "importancia": 41.47,
           "nivel": "prioritaria",
-          "curriculum_order": 614
+          "curriculum_order": 622
         },
         {
           "id": "4_5.marzo.s1.tasting-spoon",
@@ -226,7 +226,25 @@
           "semantic_field": "food_table",
           "importancia": 40.61,
           "nivel": "prioritaria",
-          "curriculum_order": 615
+          "curriculum_order": 623
+        },
+        {
+          "id": "4_5.marzo.s1.it-is-raining-hard",
+          "en": "It is raining hard",
+          "gl": "Chove con forza",
+          "es": "Llueve con fuerza",
+          "tprAction": {
+            "gl": "Baixar os dedos rápido coma choiva forte",
+            "es": "Bajar los dedos deprisa como lluvia fuerte"
+          },
+          "category": "phrase",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.17,
+          "nivel": "prioritaria",
+          "curriculum_order": 624,
+          "lamina": "pal_raining_hard"
         },
         {
           "id": "2_3.marzo.s1.a-heart-with-my-hands",
@@ -244,7 +262,7 @@
           "semantic_field": "body_care",
           "importancia": 5.9,
           "nivel": "frecuente",
-          "curriculum_order": 616
+          "curriculum_order": 625
         },
         {
           "id": "2_3.marzo.s1.corner-piece",
@@ -262,7 +280,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 20.19,
           "nivel": "frecuente",
-          "curriculum_order": 617
+          "curriculum_order": 626
         },
         {
           "id": "3_4.marzo.s1.glue",
@@ -280,7 +298,7 @@
           "semantic_field": "building_objects",
           "importancia": 22.54,
           "nivel": "frecuente",
-          "curriculum_order": 618
+          "curriculum_order": 627
         },
         {
           "id": "4_5.marzo.s1.blindfold",
@@ -298,7 +316,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 619
+          "curriculum_order": 628
         },
         {
           "id": "4_5.marzo.s1.close-your-eyes-and-taste",
@@ -316,7 +334,7 @@
           "semantic_field": "body_care",
           "importancia": 25.4,
           "nivel": "frecuente",
-          "curriculum_order": 620
+          "curriculum_order": 629
         },
         {
           "id": "4_5.marzo.s1.flavour",
@@ -333,7 +351,7 @@
           "semantic_field": "everyday_world",
           "importancia": 19.38,
           "nivel": "frecuente",
-          "curriculum_order": 621,
+          "curriculum_order": 630,
           "lamina": "pal_xesto_flavour"
         },
         {
@@ -352,7 +370,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 622
+          "curriculum_order": 631
         },
         {
           "id": "4_5.marzo.s1.is-it-sweet-or-sour",
@@ -369,7 +387,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 623,
+          "curriculum_order": 632,
           "lamina": "pal_xesto_is_it_sweet_or_sour"
         },
         {
@@ -387,7 +405,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.04,
           "nivel": "frecuente",
-          "curriculum_order": 624,
+          "curriculum_order": 633,
           "lamina": "pal_xesto_mild"
         },
         {
@@ -406,7 +424,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 625
+          "curriculum_order": 634
         },
         {
           "id": "4_5.marzo.s1.sourer",
@@ -423,7 +441,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 626,
+          "curriculum_order": 635,
           "lamina": "pal_xesto_sourer"
         },
         {
@@ -442,7 +460,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.35,
           "nivel": "frecuente",
-          "curriculum_order": 627
+          "curriculum_order": 636
         },
         {
           "id": "4_5.marzo.s1.spicy",
@@ -460,7 +478,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 628
+          "curriculum_order": 637
         },
         {
           "id": "4_5.marzo.s1.sprinkle-spice",
@@ -478,7 +496,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.72,
           "nivel": "frecuente",
-          "curriculum_order": 629
+          "curriculum_order": 638
         },
         {
           "id": "4_5.marzo.s1.sweeter",
@@ -496,7 +514,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 630
+          "curriculum_order": 639
         },
         {
           "id": "4_5.marzo.s1.vinegar",
@@ -514,7 +532,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 631
+          "curriculum_order": 640
         },
         {
           "id": "4_5.marzo.s1.yuck-or-yum",
@@ -531,7 +549,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 632,
+          "curriculum_order": 641,
           "lamina": "pal_xesto_yuck_or_yum"
         }
       ]
@@ -558,7 +576,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 35.34,
-          "curriculum_order": 633,
+          "curriculum_order": 642,
           "lamina": "pal_large"
         },
         {
@@ -577,7 +595,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 35.02,
           "nivel": "prioritaria",
-          "curriculum_order": 634
+          "curriculum_order": 643
         },
         {
           "id": "3_4.abril.s4.wide",
@@ -595,7 +613,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 47.16,
           "nivel": "prioritaria",
-          "curriculum_order": 635
+          "curriculum_order": 644
         },
         {
           "id": "4_5.marzo.s2.narrow",
@@ -612,7 +630,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 32.4,
-          "curriculum_order": 636,
+          "curriculum_order": 645,
           "lamina": "pal_cur_narrow"
         },
         {
@@ -631,7 +649,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 38.17,
           "nivel": "prioritaria",
-          "curriculum_order": 637
+          "curriculum_order": 646
         },
         {
           "id": "4_5.marzo.s2.big-bigger-biggest",
@@ -649,7 +667,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 40.72,
           "nivel": "prioritaria",
-          "curriculum_order": 638
+          "curriculum_order": 647
         },
         {
           "id": "4_5.marzo.s2.from-small-to-big",
@@ -667,7 +685,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 31.95,
           "nivel": "prioritaria",
-          "curriculum_order": 639
+          "curriculum_order": 648
         },
         {
           "id": "4_5.marzo.s2.grow-taller",
@@ -685,7 +703,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 35.5,
           "nivel": "prioritaria",
-          "curriculum_order": 640
+          "curriculum_order": 649
         },
         {
           "id": "4_5.marzo.s2.line-up-by-size",
@@ -703,7 +721,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 30.41,
           "nivel": "prioritaria",
-          "curriculum_order": 641
+          "curriculum_order": 650
         },
         {
           "id": "4_5.marzo.s2.order",
@@ -721,7 +739,7 @@
           "semantic_field": "tools_tech",
           "importancia": 46.54,
           "nivel": "prioritaria",
-          "curriculum_order": 642
+          "curriculum_order": 651
         },
         {
           "id": "4_5.marzo.s2.show-big-arms",
@@ -739,7 +757,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 40.72,
           "nivel": "prioritaria",
-          "curriculum_order": 643
+          "curriculum_order": 652
         },
         {
           "id": "4_5.marzo.s2.show-small-fingers",
@@ -757,7 +775,7 @@
           "semantic_field": "body_care",
           "importancia": 44.77,
           "nivel": "prioritaria",
-          "curriculum_order": 644
+          "curriculum_order": 653
         },
         {
           "id": "4_5.marzo.s2.size",
@@ -774,8 +792,26 @@
           "semantic_field": "everyday_world",
           "importancia": 45.5,
           "nivel": "prioritaria",
-          "curriculum_order": 645,
+          "curriculum_order": 654,
           "lamina": "pal_xesto_size"
+        },
+        {
+          "id": "4_5.marzo.s2.come-under-my-umbrella",
+          "en": "Come under my umbrella",
+          "gl": "Ven debaixo do meu paraugas",
+          "es": "Ven debajo de mi paraguas",
+          "tprAction": {
+            "gl": "Suxeitar un paraugas e facer sitio",
+            "es": "Sujetar un paraguas y hacer sitio"
+          },
+          "category": "phrase",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 44.42,
+          "nivel": "prioritaria",
+          "curriculum_order": 655,
+          "lamina": "pal_come_under_umbrella"
         },
         {
           "id": "4_5.marzo.s2.bigger",
@@ -793,7 +829,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 22.06,
           "nivel": "frecuente",
-          "curriculum_order": 646
+          "curriculum_order": 656
         },
         {
           "id": "4_5.marzo.s2.biggest",
@@ -810,7 +846,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 15.54,
           "nivel": "frecuente",
-          "curriculum_order": 647,
+          "curriculum_order": 657,
           "lamina": "pal_xesto_biggest"
         },
         {
@@ -829,7 +865,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.52,
           "nivel": "frecuente",
-          "curriculum_order": 648
+          "curriculum_order": 658
         },
         {
           "id": "4_5.marzo.s2.i-m-taller-than-you",
@@ -847,7 +883,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.88,
           "nivel": "frecuente",
-          "curriculum_order": 649
+          "curriculum_order": 659
         },
         {
           "id": "4_5.marzo.s2.nesting-dolls",
@@ -865,7 +901,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 650
+          "curriculum_order": 660
         },
         {
           "id": "4_5.marzo.s2.row-of-dolls",
@@ -883,7 +919,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 22.18,
           "nivel": "frecuente",
-          "curriculum_order": 651
+          "curriculum_order": 661
         },
         {
           "id": "4_5.marzo.s2.shrink",
@@ -901,7 +937,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 19.38,
           "nivel": "frecuente",
-          "curriculum_order": 652
+          "curriculum_order": 662
         },
         {
           "id": "4_5.marzo.s2.smaller",
@@ -919,7 +955,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 13.01,
           "nivel": "frecuente",
-          "curriculum_order": 653
+          "curriculum_order": 663
         },
         {
           "id": "4_5.marzo.s2.smallest",
@@ -937,7 +973,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 654
+          "curriculum_order": 664
         },
         {
           "id": "4_5.marzo.s2.staircase",
@@ -954,7 +990,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 655,
+          "curriculum_order": 665,
           "lamina": "pal_xesto_staircase"
         },
         {
@@ -973,7 +1009,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.52,
           "nivel": "frecuente",
-          "curriculum_order": 656
+          "curriculum_order": 666
         },
         {
           "id": "4_5.marzo.s2.which-is-the-biggest",
@@ -990,7 +1026,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.58,
           "nivel": "frecuente",
-          "curriculum_order": 657,
+          "curriculum_order": 667,
           "lamina": "pal_xesto_which_is_the_biggest"
         }
       ]
@@ -1017,7 +1053,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 27.18,
-          "curriculum_order": 658,
+          "curriculum_order": 668,
           "lamina": "pal_cur_vegetable"
         },
         {
@@ -1035,7 +1071,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 31.37,
-          "curriculum_order": 659,
+          "curriculum_order": 669,
           "lamina": "pal_cur_salad"
         },
         {
@@ -1054,7 +1090,7 @@
           "semantic_field": "food_table",
           "importancia": 47.14,
           "nivel": "prioritaria",
-          "curriculum_order": 660
+          "curriculum_order": 670
         },
         {
           "id": "4_5.marzo.s3.carrot",
@@ -1071,7 +1107,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 29.82,
-          "curriculum_order": 661,
+          "curriculum_order": 671,
           "lamina": "pal_cur_carrot"
         },
         {
@@ -1090,7 +1126,7 @@
           "semantic_field": "food_table",
           "importancia": 39.09,
           "nivel": "prioritaria",
-          "curriculum_order": 662
+          "curriculum_order": 672
         },
         {
           "id": "4_5.marzo.s3.can-i-have-more-peas",
@@ -1107,7 +1143,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 29.59,
           "nivel": "prioritaria",
-          "curriculum_order": 663,
+          "curriculum_order": 673,
           "lamina": "pal_xesto_can_i_have_more_peas"
         },
         {
@@ -1126,7 +1162,7 @@
           "semantic_field": "food_table",
           "importancia": 32.96,
           "nivel": "prioritaria",
-          "curriculum_order": 664
+          "curriculum_order": 674
         },
         {
           "id": "4_5.marzo.s3.egg-cup",
@@ -1144,7 +1180,7 @@
           "semantic_field": "food_table",
           "importancia": 44.1,
           "nivel": "prioritaria",
-          "curriculum_order": 665
+          "curriculum_order": 675
         },
         {
           "id": "4_5.marzo.s3.food-plate",
@@ -1162,7 +1198,7 @@
           "semantic_field": "food_table",
           "importancia": 37.64,
           "nivel": "prioritaria",
-          "curriculum_order": 666
+          "curriculum_order": 676
         },
         {
           "id": "4_5.marzo.s3.leafy-green",
@@ -1180,7 +1216,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 48.13,
           "nivel": "prioritaria",
-          "curriculum_order": 667
+          "curriculum_order": 677
         },
         {
           "id": "4_5.marzo.s3.wash-vegetables",
@@ -1198,7 +1234,7 @@
           "semantic_field": "daily_routines",
           "importancia": 37.1,
           "nivel": "prioritaria",
-          "curriculum_order": 668
+          "curriculum_order": 678
         },
         {
           "id": "4_5.marzo.s3.what-colour-is-broccoli",
@@ -1215,7 +1251,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 27.81,
           "nivel": "prioritaria",
-          "curriculum_order": 669,
+          "curriculum_order": 679,
           "lamina": "pal_xesto_what_colour_is_broccoli"
         },
         {
@@ -1233,7 +1269,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 38.27,
           "nivel": "prioritaria",
-          "curriculum_order": 670,
+          "curriculum_order": 680,
           "lamina": "pal_xesto_vegetables_make_us_strong"
         },
         {
@@ -1252,7 +1288,7 @@
           "semantic_field": "everyday_world",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 671
+          "curriculum_order": 681
         },
         {
           "id": "4_5.marzo.s3.beans",
@@ -1270,7 +1306,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 672
+          "curriculum_order": 682
         },
         {
           "id": "4_5.marzo.s3.boil",
@@ -1288,7 +1324,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 20.08,
           "nivel": "frecuente",
-          "curriculum_order": 673
+          "curriculum_order": 683
         },
         {
           "id": "4_5.marzo.s3.broccoli",
@@ -1306,7 +1342,7 @@
           "semantic_field": "nature_matter",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 674
+          "curriculum_order": 684
         },
         {
           "id": "4_5.marzo.s3.grate",
@@ -1324,7 +1360,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 675
+          "curriculum_order": 685
         },
         {
           "id": "4_5.marzo.s3.homemade",
@@ -1341,7 +1377,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 676,
+          "curriculum_order": 686,
           "lamina": "pal_xesto_homemade"
         },
         {
@@ -1360,7 +1396,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 677
+          "curriculum_order": 687
         },
         {
           "id": "4_5.marzo.s3.nutritious",
@@ -1378,7 +1414,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 678
+          "curriculum_order": 688
         },
         {
           "id": "4_5.marzo.s3.peas",
@@ -1396,7 +1432,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 679
+          "curriculum_order": 689
         },
         {
           "id": "4_5.marzo.s3.peel-a-carrot",
@@ -1414,7 +1450,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 17.24,
           "nivel": "frecuente",
-          "curriculum_order": 680
+          "curriculum_order": 690
         },
         {
           "id": "4_5.marzo.s3.wholesome",
@@ -1431,7 +1467,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 681,
+          "curriculum_order": 691,
           "lamina": "pal_xesto_wholesome"
         }
       ]
@@ -1459,7 +1495,7 @@
           "semantic_field": "everyday_world",
           "importancia": 36.63,
           "nivel": "prioritaria",
-          "curriculum_order": 682
+          "curriculum_order": 692
         },
         {
           "id": "4_5.marzo.s4.buy",
@@ -1476,7 +1512,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 44.08,
-          "curriculum_order": 683,
+          "curriculum_order": 693,
           "lamina": "pal_cur_buy"
         },
         {
@@ -1494,7 +1530,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 34.15,
-          "curriculum_order": 684,
+          "curriculum_order": 694,
           "lamina": "pal_cur_money"
         },
         {
@@ -1512,7 +1548,7 @@
           "semantic_field": "everyday_world",
           "importancia": 29.88,
           "nivel": "prioritaria",
-          "curriculum_order": 685,
+          "curriculum_order": 695,
           "lamina": "pal_cur_price"
         },
         {
@@ -1531,7 +1567,7 @@
           "semantic_field": "family_home",
           "importancia": 46.15,
           "nivel": "prioritaria",
-          "curriculum_order": 686
+          "curriculum_order": 696
         },
         {
           "id": "3_4.marzo.s4.shake-the-bottle",
@@ -1549,7 +1585,7 @@
           "semantic_field": "food_table",
           "importancia": 37.02,
           "nivel": "prioritaria",
-          "curriculum_order": 687
+          "curriculum_order": 697
         },
         {
           "id": "4_5.marzo.s4.ask-for",
@@ -1567,7 +1603,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.15,
           "nivel": "prioritaria",
-          "curriculum_order": 688
+          "curriculum_order": 698
         },
         {
           "id": "4_5.marzo.s4.choose-fruit",
@@ -1585,7 +1621,7 @@
           "semantic_field": "food_table",
           "importancia": 37.76,
           "nivel": "prioritaria",
-          "curriculum_order": 689
+          "curriculum_order": 699
         },
         {
           "id": "4_5.marzo.s4.count-coins",
@@ -1603,7 +1639,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 46.33,
           "nivel": "prioritaria",
-          "curriculum_order": 690
+          "curriculum_order": 700
         },
         {
           "id": "4_5.marzo.s4.heavy-bag",
@@ -1621,7 +1657,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 56.86,
           "nivel": "prioritaria",
-          "curriculum_order": 691
+          "curriculum_order": 701
         },
         {
           "id": "4_5.marzo.s4.here-s-your-change",
@@ -1639,7 +1675,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 28.02,
           "nivel": "prioritaria",
-          "curriculum_order": 692
+          "curriculum_order": 702
         },
         {
           "id": "4_5.marzo.s4.pay",
@@ -1657,7 +1693,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.07,
           "nivel": "prioritaria",
-          "curriculum_order": 693
+          "curriculum_order": 703
         },
         {
           "id": "4_5.marzo.s4.shopping-bag",
@@ -1675,7 +1711,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.84,
           "nivel": "prioritaria",
-          "curriculum_order": 694
+          "curriculum_order": 704
         },
         {
           "id": "4_5.marzo.s4.shopping-list",
@@ -1693,7 +1729,7 @@
           "semantic_field": "everyday_world",
           "importancia": 30.79,
           "nivel": "prioritaria",
-          "curriculum_order": 695
+          "curriculum_order": 705
         },
         {
           "id": "4_5.marzo.s4.two-apples-please",
@@ -1711,7 +1747,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 45.53,
           "nivel": "prioritaria",
-          "curriculum_order": 696
+          "curriculum_order": 706
         },
         {
           "id": "2_3.marzo.s4.pass-it-please",
@@ -1728,7 +1764,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.15,
           "nivel": "frecuente",
-          "curriculum_order": 697,
+          "curriculum_order": 707,
           "lamina": "pal_xesto_pass_it_please"
         },
         {
@@ -1747,7 +1783,7 @@
           "semantic_field": "food_table",
           "importancia": 15.63,
           "nivel": "frecuente",
-          "curriculum_order": 698
+          "curriculum_order": 708
         },
         {
           "id": "3_4.marzo.s4.musical",
@@ -1765,7 +1801,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 699
+          "curriculum_order": 709
         },
         {
           "id": "3_4.marzo.s4.with-the-drum",
@@ -1783,7 +1819,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 18.45,
           "nivel": "frecuente",
-          "curriculum_order": 700
+          "curriculum_order": 710
         },
         {
           "id": "4_5.marzo.s4.cheap",
@@ -1800,7 +1836,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.24,
           "nivel": "frecuente",
-          "curriculum_order": 701,
+          "curriculum_order": 711,
           "lamina": "pal_xesto_cheap"
         },
         {
@@ -1819,7 +1855,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 22.6,
           "nivel": "frecuente",
-          "curriculum_order": 702
+          "curriculum_order": 712
         },
         {
           "id": "4_5.marzo.s4.expensive",
@@ -1836,7 +1872,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.1,
           "nivel": "frecuente",
-          "curriculum_order": 703,
+          "curriculum_order": 713,
           "lamina": "pal_xesto_expensive"
         },
         {
@@ -1855,7 +1891,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 18.28,
           "nivel": "frecuente",
-          "curriculum_order": 704
+          "curriculum_order": 714
         },
         {
           "id": "4_5.marzo.s4.how-much-is-it",
@@ -1872,7 +1908,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.36,
           "nivel": "frecuente",
-          "curriculum_order": 705,
+          "curriculum_order": 715,
           "lamina": "pal_xesto_how_much_is_it"
         },
         {
@@ -1890,7 +1926,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 706,
+          "curriculum_order": 716,
           "lamina": "pal_xesto_kilo"
         },
         {
@@ -1909,7 +1945,7 @@
           "semantic_field": "everyday_world",
           "importancia": 21.82,
           "nivel": "frecuente",
-          "curriculum_order": 707
+          "curriculum_order": 717
         },
         {
           "id": "4_5.marzo.s4.pack-the-bag",
@@ -1927,7 +1963,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.49,
           "nivel": "frecuente",
-          "curriculum_order": 708
+          "curriculum_order": 718
         },
         {
           "id": "4_5.marzo.s4.shopkeeper",
@@ -1945,7 +1981,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 709
+          "curriculum_order": 719
         },
         {
           "id": "4_5.marzo.s4.the-bag-is-heavier-with-potatoes",
@@ -1962,7 +1998,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 710,
+          "curriculum_order": 720,
           "lamina": "pal_xesto_the_bag_is_heavier_with_potatoes"
         }
       ]

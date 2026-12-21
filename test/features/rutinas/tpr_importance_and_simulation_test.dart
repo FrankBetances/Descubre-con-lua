@@ -31,14 +31,14 @@ void main() {
       'O-20261215-1 · Paso 4.1: integridad curricular in-place en assets/content/tpr/',
       () {
     test(
-        '4216 huecos, cada palabra en su edad, y al menos las 3945 palabras inglesas distintas; ids únicos y en el CSV',
+        '4256 huecos, cada palabra en su edad, y al menos las 3945 palabras inglesas distintas; ids únicos y en el CSV',
         () {
       final csvLines = File('tools/tpr_clasificacion.csv')
           .readAsLinesSync()
           .where((l) => l.trim().isNotEmpty)
           .toList();
-      expect(
-          csvLines.length, 4217); // cabecera + los 4216 huecos (O-20261220-3)
+      expect(csvLines.length,
+          4257); // cabecera + los 4256 huecos (O-20261220-3, O-20261221-4)
 
       final csvIds = <String>{};
       for (final line in csvLines.skip(1)) {

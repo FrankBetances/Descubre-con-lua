@@ -26,9 +26,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "daily_routines",
-          "importancia": 47.25,
+          "importancia": 46.89,
           "nivel": "prioritaria",
-          "curriculum_order": 343
+          "curriculum_order": 348
         },
         {
           "id": "3_4.xaneiro.s1.trousers",
@@ -45,7 +45,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 20.57,
-          "curriculum_order": 344,
+          "curriculum_order": 349,
           "lamina": "pal_cur_trousers"
         },
         {
@@ -63,7 +63,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 20.99,
-          "curriculum_order": 345,
+          "curriculum_order": 350,
           "lamina": "pal_cur_skirt"
         },
         {
@@ -82,7 +82,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 37.12,
           "nivel": "prioritaria",
-          "curriculum_order": 346
+          "curriculum_order": 351
         },
         {
           "id": "3_4.xaneiro.s1.inside-out",
@@ -100,7 +100,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 48.49,
           "nivel": "prioritaria",
-          "curriculum_order": 347
+          "curriculum_order": 352
         },
         {
           "id": "3_4.xaneiro.s1.put-on",
@@ -118,7 +118,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 58.07,
           "nivel": "prioritaria",
-          "curriculum_order": 348
+          "curriculum_order": 353
         },
         {
           "id": "3_4.xaneiro.s1.put-on-your-hat",
@@ -136,7 +136,7 @@
           "semantic_field": "daily_routines",
           "importancia": 43.79,
           "nivel": "prioritaria",
-          "curriculum_order": 349
+          "curriculum_order": 354
         },
         {
           "id": "3_4.xaneiro.s1.ready-to-go",
@@ -153,7 +153,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 33.71,
           "nivel": "prioritaria",
-          "curriculum_order": 350,
+          "curriculum_order": 355,
           "lamina": "pal_xesto_ready_to_go"
         },
         {
@@ -172,7 +172,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.64,
           "nivel": "prioritaria",
-          "curriculum_order": 351
+          "curriculum_order": 356
         },
         {
           "id": "3_4.xaneiro.s1.tight",
@@ -190,7 +190,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 36.2,
           "nivel": "prioritaria",
-          "curriculum_order": 352
+          "curriculum_order": 357
         },
         {
           "id": "3_4.xaneiro.s1.zip",
@@ -208,7 +208,7 @@
           "semantic_field": "daily_routines",
           "importancia": 32.53,
           "nivel": "prioritaria",
-          "curriculum_order": 353
+          "curriculum_order": 358
         },
         {
           "id": "0_2.xaneiro.s1.here-doggy",
@@ -226,7 +226,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 46.19,
           "nivel": "prioritaria",
-          "curriculum_order": 354
+          "curriculum_order": 359
         },
         {
           "id": "0_2.xaneiro.s1.nice-kitty",
@@ -244,7 +244,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 31.33,
           "nivel": "prioritaria",
-          "curriculum_order": 355
+          "curriculum_order": 360
         },
         {
           "id": "0_2.xaneiro.s1.soft-like-a-cat",
@@ -262,7 +262,7 @@
           "semantic_field": "daily_routines",
           "importancia": 45.19,
           "nivel": "prioritaria",
-          "curriculum_order": 356
+          "curriculum_order": 361
         },
         {
           "id": "0_2.xaneiro.s1.the-cat-says-meow",
@@ -280,25 +280,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 31.15,
           "nivel": "prioritaria",
-          "curriculum_order": 357
-        },
-        {
-          "id": "2_3.xaneiro.s1.on-the-bus",
-          "en": "On the bus",
-          "gl": "No autobús",
-          "es": "En el autobús",
-          "tprAction": {
-            "gl": "Sentarse coma no autobús",
-            "es": "Sentarse como en el autobús"
-          },
-          "category": "complex",
-          "lamina": "pal_on_the_bus",
-          "steam_pillar": "technology",
-          "curriculum_block": "functional_phrase",
-          "semantic_field": "spatial_logic",
-          "importancia": 26.94,
-          "nivel": "prioritaria",
-          "curriculum_order": 358
+          "curriculum_order": 362
         },
         {
           "id": "2_3.xaneiro.s1.wait-in-line",
@@ -316,7 +298,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 29.56,
           "nivel": "prioritaria",
-          "curriculum_order": 359
+          "curriculum_order": 363
         },
         {
           "id": "3_4.xaneiro.s1.zip-your-coat",
@@ -334,7 +316,25 @@
           "semantic_field": "daily_routines",
           "importancia": 29.07,
           "nivel": "prioritaria",
-          "curriculum_order": 360
+          "curriculum_order": 364
+        },
+        {
+          "id": "2_3.xaneiro.s1.on-the-bus",
+          "en": "On the bus",
+          "gl": "No autobús",
+          "es": "En el autobús",
+          "tprAction": {
+            "gl": "Sentarse coma no autobús",
+            "es": "Sentarse como en el autobús"
+          },
+          "category": "complex",
+          "lamina": "pal_on_the_bus",
+          "steam_pillar": "technology",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "spatial_logic",
+          "importancia": 26.94,
+          "nivel": "frecuente",
+          "curriculum_order": 365
         },
         {
           "id": "2_3.xaneiro.s1.press-the-bell",
@@ -352,7 +352,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 17.81,
           "nivel": "frecuente",
-          "curriculum_order": 361
+          "curriculum_order": 366
         },
         {
           "id": "3_4.xaneiro.s1.spotty",
@@ -370,7 +370,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 362
+          "curriculum_order": 367
         },
         {
           "id": "3_4.xaneiro.s1.woolly",
@@ -388,7 +388,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 363
+          "curriculum_order": 368
         },
         {
           "id": "2_3.xaneiro.s1.beep-beep-bus",
@@ -406,7 +406,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 13.98,
           "nivel": "frecuente",
-          "curriculum_order": 364
+          "curriculum_order": 369
         },
         {
           "id": "2_3.xaneiro.s1.look-out",
@@ -424,7 +424,7 @@
           "semantic_field": "family_home",
           "importancia": 11.0,
           "nivel": "frecuente",
-          "curriculum_order": 365
+          "curriculum_order": 370
         },
         {
           "id": "2_3.xaneiro.s1.up-and-down-the-city",
@@ -442,7 +442,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 9.91,
           "nivel": "frecuente",
-          "curriculum_order": 366
+          "curriculum_order": 371
         }
       ]
     },
@@ -467,9 +467,9 @@
           "steam_pillar": "science",
           "curriculum_block": "core_noun",
           "semantic_field": "nature_matter",
-          "importancia": 46.31,
+          "importancia": 44.73,
           "nivel": "prioritaria",
-          "curriculum_order": 367
+          "curriculum_order": 372
         },
         {
           "id": "3_4.abril.s1.cloudy",
@@ -487,7 +487,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 24.35,
           "nivel": "prioritaria",
-          "curriculum_order": 368
+          "curriculum_order": 373
         },
         {
           "id": "3_4.xaneiro.s2.inside",
@@ -504,7 +504,7 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 44.31,
-          "curriculum_order": 369,
+          "curriculum_order": 374,
           "lamina": "pal_inside"
         },
         {
@@ -521,9 +521,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 59.79,
+          "importancia": 59.6,
           "nivel": "prioritaria",
-          "curriculum_order": 370
+          "curriculum_order": 375
         },
         {
           "id": "3_4.xaneiro.s2.jump-in-the-puddle",
@@ -541,7 +541,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 32.54,
           "nivel": "prioritaria",
-          "curriculum_order": 371
+          "curriculum_order": 376
         },
         {
           "id": "3_4.xaneiro.s2.put-up-the-umbrella",
@@ -559,7 +559,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 32.56,
           "nivel": "prioritaria",
-          "curriculum_order": 372
+          "curriculum_order": 377
         },
         {
           "id": "3_4.xaneiro.s2.stomp-your-boots",
@@ -577,7 +577,7 @@
           "semantic_field": "daily_routines",
           "importancia": 30.6,
           "nivel": "prioritaria",
-          "curriculum_order": 373
+          "curriculum_order": 378
         },
         {
           "id": "3_4.xaneiro.s2.under-the-umbrella",
@@ -595,7 +595,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 41.02,
           "nivel": "prioritaria",
-          "curriculum_order": 374
+          "curriculum_order": 379
         },
         {
           "id": "3_4.xaneiro.s2.wipe",
@@ -612,7 +612,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 34.15,
           "nivel": "prioritaria",
-          "curriculum_order": 375,
+          "curriculum_order": 380,
           "lamina": "pal_xesto_wipe"
         },
         {
@@ -631,7 +631,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 40.94,
           "nivel": "prioritaria",
-          "curriculum_order": 376
+          "curriculum_order": 381
         },
         {
           "id": "2_3.xaneiro.s2.go-fast",
@@ -649,7 +649,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 37.98,
           "nivel": "prioritaria",
-          "curriculum_order": 377
+          "curriculum_order": 382
         },
         {
           "id": "2_3.xaneiro.s2.go-slow",
@@ -667,7 +667,25 @@
           "semantic_field": "communication_chunks",
           "importancia": 36.3,
           "nivel": "prioritaria",
-          "curriculum_order": 378
+          "curriculum_order": 383
+        },
+        {
+          "id": "3_4.xaneiro.s2.put-it-under-the-bridge",
+          "en": "Put it under the bridge.",
+          "gl": "Ponno debaixo da ponte.",
+          "es": "Ponlo debajo del puente.",
+          "tprAction": {
+            "gl": "Pasar unha man por debaixo do outro brazo",
+            "es": "Pasar una mano por debajo del otro brazo"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 38.33,
+          "nivel": "prioritaria",
+          "curriculum_order": 384,
+          "lamina": "pal_put_it_under_the_bridge"
         },
         {
           "id": "3_4.xaneiro.s2.muddy",
@@ -685,7 +703,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.21,
           "nivel": "frecuente",
-          "curriculum_order": 379
+          "curriculum_order": 385
         },
         {
           "id": "3_4.xaneiro.s2.raincoat",
@@ -703,7 +721,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 380
+          "curriculum_order": 386
         },
         {
           "id": "3_4.xaneiro.s2.rainy",
@@ -721,7 +739,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 16.05,
           "nivel": "frecuente",
-          "curriculum_order": 381
+          "curriculum_order": 387
         },
         {
           "id": "0_2.xaneiro.s2.here-a-moo-there-a-moo",
@@ -738,7 +756,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 382,
+          "curriculum_order": 388,
           "lamina": "pal_xesto_here_a_moo_there_a_moo"
         },
         {
@@ -757,7 +775,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 383
+          "curriculum_order": 389
         },
         {
           "id": "0_2.xaneiro.s2.what-does-the-cow-say",
@@ -774,7 +792,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 384,
+          "curriculum_order": 390,
           "lamina": "pal_xesto_what_does_the_cow_say"
         },
         {
@@ -793,7 +811,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 385
+          "curriculum_order": 391
         },
         {
           "id": "2_3.xaneiro.s2.nee-naw-nee-naw",
@@ -811,7 +829,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 386
+          "curriculum_order": 392
         }
       ]
     },
@@ -836,8 +854,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 47.45,
-          "curriculum_order": 387,
+          "importancia": 46.81,
+          "curriculum_order": 393,
           "lamina": "pal_cur_behind"
         },
         {
@@ -855,7 +873,7 @@
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
           "importancia": 38.9,
-          "curriculum_order": 388,
+          "curriculum_order": 394,
           "lamina": "pal_front"
         },
         {
@@ -872,8 +890,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "spatial_logic",
           "nivel": "prioritaria",
-          "importancia": 46.21,
-          "curriculum_order": 389,
+          "importancia": 44.56,
+          "curriculum_order": 395,
           "lamina": "pal_cur_next_to"
         },
         {
@@ -892,7 +910,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 57.6,
           "nivel": "prioritaria",
-          "curriculum_order": 390
+          "curriculum_order": 396
         },
         {
           "id": "3_4.xaneiro.s3.drive",
@@ -908,9 +926,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 35.51,
+          "importancia": 36.05,
           "nivel": "prioritaria",
-          "curriculum_order": 391
+          "curriculum_order": 397
         },
         {
           "id": "3_4.xaneiro.s3.stop-look-and-listen",
@@ -928,7 +946,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 30.12,
           "nivel": "prioritaria",
-          "curriculum_order": 392
+          "curriculum_order": 398
         },
         {
           "id": "0_2.xaneiro.s3.in-the-nest",
@@ -946,7 +964,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 32.65,
           "nivel": "prioritaria",
-          "curriculum_order": 393
+          "curriculum_order": 399
         },
         {
           "id": "0_2.xaneiro.s3.up-the-arm",
@@ -964,7 +982,7 @@
           "semantic_field": "body_care",
           "importancia": 40.84,
           "nivel": "prioritaria",
-          "curriculum_order": 394
+          "curriculum_order": 400
         },
         {
           "id": "2_3.xaneiro.s3.wait-for-green",
@@ -982,7 +1000,7 @@
           "semantic_field": "colors_shapes",
           "importancia": 28.46,
           "nivel": "prioritaria",
-          "curriculum_order": 395
+          "curriculum_order": 401
         },
         {
           "id": "0_2.xaneiro.s3.tweet-tweet",
@@ -1000,7 +1018,25 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.01,
           "nivel": "prioritaria",
-          "curriculum_order": 396
+          "curriculum_order": 402
+        },
+        {
+          "id": "3_4.xaneiro.s3.i-push-and-it-falls",
+          "en": "I push and it falls.",
+          "gl": "Empurro e cae.",
+          "es": "Empujo y se cae.",
+          "tprAction": {
+            "gl": "Empurrar co dedo e deixar caer a man",
+            "es": "Empujar con el dedo y dejar caer la mano"
+          },
+          "category": "complex",
+          "steam_pillar": "maths",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 33.75,
+          "nivel": "prioritaria",
+          "curriculum_order": 403,
+          "lamina": "pal_i_push_and_it_falls"
         },
         {
           "id": "2_3.xaneiro.s3.hold-my-hand",
@@ -1018,7 +1054,7 @@
           "semantic_field": "body_care",
           "importancia": 18.86,
           "nivel": "frecuente",
-          "curriculum_order": 397
+          "curriculum_order": 404
         },
         {
           "id": "2_3.xaneiro.s3.look-left-look-right",
@@ -1036,7 +1072,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 21.92,
           "nivel": "frecuente",
-          "curriculum_order": 398
+          "curriculum_order": 405
         },
         {
           "id": "3_4.xaneiro.s3.all-aboard",
@@ -1054,7 +1090,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.92,
           "nivel": "frecuente",
-          "curriculum_order": 399
+          "curriculum_order": 406
         },
         {
           "id": "3_4.xaneiro.s3.beep-beep",
@@ -1072,7 +1108,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 21.4,
           "nivel": "frecuente",
-          "curriculum_order": 400
+          "curriculum_order": 407
         },
         {
           "id": "3_4.xaneiro.s3.pedal",
@@ -1090,7 +1126,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 15.0,
           "nivel": "frecuente",
-          "curriculum_order": 401
+          "curriculum_order": 408
         },
         {
           "id": "0_2.xaneiro.s3.where-s-the-birdie",
@@ -1107,7 +1143,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.36,
           "nivel": "frecuente",
-          "curriculum_order": 402,
+          "curriculum_order": 409,
           "lamina": "pal_xesto_where_s_the_birdie"
         },
         {
@@ -1126,7 +1162,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 11.01,
           "nivel": "frecuente",
-          "curriculum_order": 403
+          "curriculum_order": 410
         },
         {
           "id": "2_3.xaneiro.s3.cross-the-road",
@@ -1144,7 +1180,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 9.8,
           "nivel": "frecuente",
-          "curriculum_order": 404
+          "curriculum_order": 411
         },
         {
           "id": "2_3.xaneiro.s3.here-s-the-shop",
@@ -1161,7 +1197,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 10.94,
           "nivel": "frecuente",
-          "curriculum_order": 405,
+          "curriculum_order": 412,
           "lamina": "pal_xesto_here_s_the_shop"
         },
         {
@@ -1180,7 +1216,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 9.55,
           "nivel": "frecuente",
-          "curriculum_order": 406
+          "curriculum_order": 413
         }
       ]
     },
@@ -1207,7 +1243,7 @@
           "semantic_field": "everyday_world",
           "importancia": 37.29,
           "nivel": "prioritaria",
-          "curriculum_order": 407
+          "curriculum_order": 414
         },
         {
           "id": "3_4.xaneiro.s4.living-room",
@@ -1224,7 +1260,7 @@
           "semantic_field": "everyday_world",
           "nivel": "prioritaria",
           "importancia": 51.35,
-          "curriculum_order": 408,
+          "curriculum_order": 415,
           "lamina": "pal_cur_living_room"
         },
         {
@@ -1243,7 +1279,7 @@
           "semantic_field": "everyday_world",
           "importancia": 17.72,
           "nivel": "prioritaria",
-          "curriculum_order": 409
+          "curriculum_order": 416
         },
         {
           "id": "2_3.decembro.s4.armchair",
@@ -1261,7 +1297,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "prioritaria",
-          "curriculum_order": 410
+          "curriculum_order": 417
         },
         {
           "id": "3_4.xaneiro.s4.stairs",
@@ -1279,7 +1315,7 @@
           "semantic_field": "everyday_world",
           "importancia": 22.25,
           "nivel": "prioritaria",
-          "curriculum_order": 411
+          "curriculum_order": 418
         },
         {
           "id": "3_4.xaneiro.s4.busy",
@@ -1297,7 +1333,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 35.19,
           "nivel": "prioritaria",
-          "curriculum_order": 412
+          "curriculum_order": 419
         },
         {
           "id": "3_4.xaneiro.s4.on-the-sofa",
@@ -1315,7 +1351,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 51.83,
           "nivel": "prioritaria",
-          "curriculum_order": 413
+          "curriculum_order": 420
         },
         {
           "id": "3_4.xaneiro.s4.rest",
@@ -1333,7 +1369,7 @@
           "semantic_field": "daily_routines",
           "importancia": 53.74,
           "nivel": "prioritaria",
-          "curriculum_order": 414
+          "curriculum_order": 421
         },
         {
           "id": "3_4.xaneiro.s4.turn-on",
@@ -1351,7 +1387,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 56.03,
           "nivel": "prioritaria",
-          "curriculum_order": 415
+          "curriculum_order": 422
         },
         {
           "id": "0_2.xaneiro.s4.hush-little-baby",
@@ -1369,7 +1405,7 @@
           "semantic_field": "family_home",
           "importancia": 43.51,
           "nivel": "prioritaria",
-          "curriculum_order": 416
+          "curriculum_order": 423
         },
         {
           "id": "0_2.xaneiro.s4.soft-and-slow",
@@ -1386,7 +1422,7 @@
           "semantic_field": "daily_routines",
           "importancia": 40.59,
           "nivel": "prioritaria",
-          "curriculum_order": 417,
+          "curriculum_order": 424,
           "lamina": "pal_xesto_soft_and_slow"
         },
         {
@@ -1405,7 +1441,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 32.25,
           "nivel": "prioritaria",
-          "curriculum_order": 418
+          "curriculum_order": 425
         },
         {
           "id": "3_4.xaneiro.s4.key",
@@ -1423,7 +1459,7 @@
           "semantic_field": "tools_tech",
           "importancia": 29.11,
           "nivel": "prioritaria",
-          "curriculum_order": 419
+          "curriculum_order": 426
         },
         {
           "id": "2_3.xaneiro.s4.bye-bye-boat",
@@ -1441,7 +1477,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 21.48,
           "nivel": "frecuente",
-          "curriculum_order": 420
+          "curriculum_order": 427
         },
         {
           "id": "2_3.xaneiro.s4.hello-sailor",
@@ -1459,7 +1495,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.26,
           "nivel": "frecuente",
-          "curriculum_order": 421
+          "curriculum_order": 428
         },
         {
           "id": "2_3.xaneiro.s4.up-with-the-crane",
@@ -1477,7 +1513,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 21.12,
           "nivel": "frecuente",
-          "curriculum_order": 422
+          "curriculum_order": 429
         },
         {
           "id": "3_4.xaneiro.s4.comfy",
@@ -1494,7 +1530,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 423,
+          "curriculum_order": 430,
           "lamina": "pal_xesto_comfy"
         },
         {
@@ -1513,7 +1549,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 424
+          "curriculum_order": 431
         },
         {
           "id": "3_4.xaneiro.s4.tick-tock",
@@ -1531,7 +1567,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 21.88,
           "nivel": "frecuente",
-          "curriculum_order": 425
+          "curriculum_order": 432
         },
         {
           "id": "3_4.xaneiro.s4.upstairs-and-downstairs",
@@ -1549,7 +1585,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 14.4,
           "nivel": "frecuente",
-          "curriculum_order": 426
+          "curriculum_order": 433
         },
         {
           "id": "0_2.xaneiro.s4.hum-a-tune",
@@ -1567,7 +1603,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 25.56,
           "nivel": "frecuente",
-          "curriculum_order": 427
+          "curriculum_order": 434
         },
         {
           "id": "0_2.xaneiro.s4.listen-what-s-that",
@@ -1584,7 +1620,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 26.07,
           "nivel": "frecuente",
-          "curriculum_order": 428,
+          "curriculum_order": 435,
           "lamina": "pal_xesto_listen_what_s_that"
         },
         {
@@ -1603,7 +1639,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 5.47,
           "nivel": "frecuente",
-          "curriculum_order": 429
+          "curriculum_order": 436
         },
         {
           "id": "2_3.xaneiro.s4.toot-toot",
@@ -1620,7 +1656,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 0.0,
           "nivel": "frecuente",
-          "curriculum_order": 430,
+          "curriculum_order": 437,
           "lamina": "pal_xesto_toot_toot"
         },
         {
@@ -1639,7 +1675,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 13.94,
           "nivel": "frecuente",
-          "curriculum_order": 431
+          "curriculum_order": 438
         }
       ]
     }

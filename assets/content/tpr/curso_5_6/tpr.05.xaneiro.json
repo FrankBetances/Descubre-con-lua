@@ -27,7 +27,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 37.73,
-          "curriculum_order": 373,
+          "curriculum_order": 381,
           "lamina": "pal_cur_factory"
         },
         {
@@ -45,7 +45,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 43.98,
-          "curriculum_order": 374,
+          "curriculum_order": 382,
           "lamina": "pal_cur_machine"
         },
         {
@@ -63,7 +63,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 15.54,
-          "curriculum_order": 375,
+          "curriculum_order": 383,
           "lamina": "pal_cur_worker"
         },
         {
@@ -79,9 +79,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "core_noun",
           "semantic_field": "everyday_world",
-          "importancia": 37.87,
+          "importancia": 37.33,
           "nivel": "prioritaria",
-          "curriculum_order": 376,
+          "curriculum_order": 384,
           "lamina": "pal_cur_history"
         },
         {
@@ -100,7 +100,7 @@
           "semantic_field": "everyday_world",
           "importancia": 21.9,
           "nivel": "prioritaria",
-          "curriculum_order": 377
+          "curriculum_order": 385
         },
         {
           "id": "5_6.xaneiro.s1.first-then-finally",
@@ -117,7 +117,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 42.73,
           "nivel": "prioritaria",
-          "curriculum_order": 378,
+          "curriculum_order": 386,
           "lamina": "pal_xesto_first_then_finally"
         },
         {
@@ -135,7 +135,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.8,
           "nivel": "prioritaria",
-          "curriculum_order": 379,
+          "curriculum_order": 387,
           "lamina": "pal_xesto_imagine_long_ago"
         },
         {
@@ -153,7 +153,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 39.46,
           "nivel": "prioritaria",
-          "curriculum_order": 380,
+          "curriculum_order": 388,
           "lamina": "pal_xesto_long_long_ago"
         },
         {
@@ -172,7 +172,7 @@
           "semantic_field": "everyday_world",
           "importancia": 30.54,
           "nivel": "prioritaria",
-          "curriculum_order": 381
+          "curriculum_order": 389
         },
         {
           "id": "5_6.xaneiro.s1.olive-tree",
@@ -190,7 +190,7 @@
           "semantic_field": "nature_matter",
           "importancia": 30.62,
           "nivel": "prioritaria",
-          "curriculum_order": 382
+          "curriculum_order": 390
         },
         {
           "id": "5_6.xaneiro.s1.stone-statue",
@@ -208,7 +208,7 @@
           "semantic_field": "nature_matter",
           "importancia": 30.62,
           "nivel": "prioritaria",
-          "curriculum_order": 383
+          "curriculum_order": 391
         },
         {
           "id": "5_6.xaneiro.s1.tell-in-order",
@@ -225,7 +225,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 44.67,
           "nivel": "prioritaria",
-          "curriculum_order": 384,
+          "curriculum_order": 392,
           "lamina": "pal_xesto_tell_in_order"
         },
         {
@@ -244,7 +244,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 33.61,
           "nivel": "prioritaria",
-          "curriculum_order": 385
+          "curriculum_order": 393
         },
         {
           "id": "5_6.xaneiro.s1.visit",
@@ -261,7 +261,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 31.09,
           "nivel": "prioritaria",
-          "curriculum_order": 386,
+          "curriculum_order": 394,
           "lamina": "pal_xesto_visit"
         },
         {
@@ -279,7 +279,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 40.77,
           "nivel": "prioritaria",
-          "curriculum_order": 387,
+          "curriculum_order": 395,
           "lamina": "pal_xesto_what_happened_next"
         },
         {
@@ -297,7 +297,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.15,
           "nivel": "prioritaria",
-          "curriculum_order": 388,
+          "curriculum_order": 396,
           "lamina": "pal_xesto_famous"
         },
         {
@@ -316,7 +316,7 @@
           "semantic_field": "everyday_world",
           "importancia": 28.23,
           "nivel": "prioritaria",
-          "curriculum_order": 389
+          "curriculum_order": 397
         },
         {
           "id": "5_6.xaneiro.s1.hold-up-one-finger-for-first",
@@ -333,8 +333,26 @@
           "semantic_field": "body_care",
           "importancia": 34.15,
           "nivel": "prioritaria",
-          "curriculum_order": 390,
+          "curriculum_order": 398,
           "lamina": "pal_xesto_hold_up_one_finger_for_first"
+        },
+        {
+          "id": "5_6.xaneiro.s1.the-brush-is-between-the-cup-and-paper",
+          "en": "The brush is between the cup and paper.",
+          "gl": "O pincel está entre o vaso e o papel.",
+          "es": "El pincel está entre el vaso y el papel.",
+          "tprAction": {
+            "gl": "Pór unha man entre os dous puños",
+            "es": "Poner una mano entre los dos puños"
+          },
+          "category": "complex",
+          "steam_pillar": "core_language",
+          "curriculum_block": "functional_phrase",
+          "semantic_field": "communication_chunks",
+          "importancia": 30.81,
+          "nivel": "prioritaria",
+          "curriculum_order": 399,
+          "lamina": "pal_brush_between_cup_paper"
         },
         {
           "id": "5_6.xaneiro.s1.museum",
@@ -352,7 +370,7 @@
           "semantic_field": "everyday_world",
           "importancia": 26.24,
           "nivel": "frecuente",
-          "curriculum_order": 391
+          "curriculum_order": 400
         },
         {
           "id": "5_6.xaneiro.s1.historic",
@@ -369,7 +387,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 392,
+          "curriculum_order": 401,
           "lamina": "pal_xesto_historic"
         },
         {
@@ -387,7 +405,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 26.01,
           "nivel": "frecuente",
-          "curriculum_order": 393,
+          "curriculum_order": 402,
           "lamina": "pal_xesto_remember_the_past"
         },
         {
@@ -406,7 +424,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 394
+          "curriculum_order": 403
         },
         {
           "id": "5_6.xaneiro.s1.symbol",
@@ -423,7 +441,7 @@
           "semantic_field": "music_art",
           "importancia": 23.44,
           "nivel": "frecuente",
-          "curriculum_order": 395,
+          "curriculum_order": 404,
           "lamina": "pal_xesto_symbol"
         },
         {
@@ -441,7 +459,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 16.85,
           "nivel": "frecuente",
-          "curriculum_order": 396,
+          "curriculum_order": 405,
           "lamina": "pal_xesto_this_tree_is_older_than_our_grandparents"
         }
       ]
@@ -468,7 +486,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 41.46,
-          "curriculum_order": 397,
+          "curriculum_order": 406,
           "lamina": "pal_cur_past"
         },
         {
@@ -486,7 +504,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 58.56,
-          "curriculum_order": 398,
+          "curriculum_order": 407,
           "lamina": "pal_cur_long_ago"
         },
         {
@@ -505,7 +523,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 41.46,
           "nivel": "prioritaria",
-          "curriculum_order": 399
+          "curriculum_order": 408
         },
         {
           "id": "5_6.xaneiro.s2.old-days",
@@ -522,7 +540,7 @@
           "semantic_field": "communication_chunks",
           "nivel": "prioritaria",
           "importancia": 33.61,
-          "curriculum_order": 400,
+          "curriculum_order": 409,
           "lamina": "pal_cur_old_days"
         },
         {
@@ -541,7 +559,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.66,
           "nivel": "prioritaria",
-          "curriculum_order": 401
+          "curriculum_order": 410
         },
         {
           "id": "2_3.xaneiro.s4.busy-port",
@@ -559,7 +577,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 13.07,
           "nivel": "prioritaria",
-          "curriculum_order": 402
+          "curriculum_order": 411
         },
         {
           "id": "3_4.xuno.s1.lighthouse",
@@ -577,7 +595,7 @@
           "semantic_field": "nature_matter",
           "importancia": 0.0,
           "nivel": "prioritaria",
-          "curriculum_order": 403
+          "curriculum_order": 412
         },
         {
           "id": "5_6.xaneiro.s2.ancient-town",
@@ -595,7 +613,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.17,
           "nivel": "prioritaria",
-          "curriculum_order": 404
+          "curriculum_order": 413
         },
         {
           "id": "5_6.xaneiro.s2.busy-city",
@@ -613,7 +631,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.59,
           "nivel": "prioritaria",
-          "curriculum_order": 405
+          "curriculum_order": 414
         },
         {
           "id": "5_6.xaneiro.s2.castle-wall",
@@ -631,7 +649,7 @@
           "semantic_field": "building_objects",
           "importancia": 32.79,
           "nivel": "prioritaria",
-          "curriculum_order": 406
+          "curriculum_order": 415
         },
         {
           "id": "5_6.xaneiro.s2.grow-bigger",
@@ -649,7 +667,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 35.5,
           "nivel": "prioritaria",
-          "curriculum_order": 407
+          "curriculum_order": 416
         },
         {
           "id": "5_6.xaneiro.s2.lantern-light",
@@ -667,7 +685,7 @@
           "semantic_field": "daily_routines",
           "importancia": 56.09,
           "nivel": "prioritaria",
-          "curriculum_order": 408
+          "curriculum_order": 417
         },
         {
           "id": "5_6.xaneiro.s2.modern",
@@ -684,7 +702,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 28.76,
           "nivel": "prioritaria",
-          "curriculum_order": 409,
+          "curriculum_order": 418,
           "lamina": "pal_xesto_modern"
         },
         {
@@ -703,7 +721,7 @@
           "semantic_field": "tools_tech",
           "importancia": 28.68,
           "nivel": "prioritaria",
-          "curriculum_order": 410
+          "curriculum_order": 419
         },
         {
           "id": "5_6.xaneiro.s2.travel-by-boat",
@@ -721,7 +739,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 27.78,
           "nivel": "prioritaria",
-          "curriculum_order": 411
+          "curriculum_order": 420
         },
         {
           "id": "5_6.xaneiro.s2.vigo-was-small-but-now-it-is-big",
@@ -738,7 +756,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 28.98,
           "nivel": "prioritaria",
-          "curriculum_order": 412,
+          "curriculum_order": 421,
           "lamina": "pal_xesto_the_town_was_small_but_now_it_is_big"
         },
         {
@@ -757,7 +775,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 26.81,
           "nivel": "frecuente",
-          "curriculum_order": 413
+          "curriculum_order": 422
         },
         {
           "id": "5_6.xaneiro.s2.before-people-travelled-by-boat",
@@ -774,7 +792,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 414,
+          "curriculum_order": 423,
           "lamina": "pal_xesto_in_the_past_people_travelled_by_boat"
         },
         {
@@ -793,7 +811,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 415
+          "curriculum_order": 424
         },
         {
           "id": "5_6.xaneiro.s2.cobbles",
@@ -811,7 +829,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 416
+          "curriculum_order": 425
         },
         {
           "id": "5_6.xaneiro.s2.defend",
@@ -829,7 +847,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 24.56,
           "nivel": "frecuente",
-          "curriculum_order": 417
+          "curriculum_order": 426
         },
         {
           "id": "5_6.xaneiro.s2.fish-for-a-living",
@@ -847,7 +865,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 22.95,
           "nivel": "frecuente",
-          "curriculum_order": 418
+          "curriculum_order": 427
         },
         {
           "id": "5_6.xaneiro.s2.fortress",
@@ -865,7 +883,7 @@
           "semantic_field": "everyday_world",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 419
+          "curriculum_order": 428
         },
         {
           "id": "5_6.xaneiro.s2.imagine-the-old-ships",
@@ -883,7 +901,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.04,
           "nivel": "frecuente",
-          "curriculum_order": 420
+          "curriculum_order": 429
         },
         {
           "id": "5_6.xaneiro.s2.sail-across-the-ocean",
@@ -901,7 +919,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 15.28,
           "nivel": "frecuente",
-          "curriculum_order": 421
+          "curriculum_order": 430
         },
         {
           "id": "5_6.xaneiro.s2.was-vigo-always-big",
@@ -918,7 +936,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 23.17,
           "nivel": "frecuente",
-          "curriculum_order": 422,
+          "curriculum_order": 431,
           "lamina": "pal_xesto_was_the_town_always_big"
         }
       ]
@@ -945,7 +963,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 18.74,
-          "curriculum_order": 423,
+          "curriculum_order": 432,
           "lamina": "pal_cur_grandparent"
         },
         {
@@ -963,7 +981,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 37.17,
-          "curriculum_order": 424,
+          "curriculum_order": 433,
           "lamina": "pal_cur_born"
         },
         {
@@ -982,7 +1000,7 @@
           "semantic_field": "family_home",
           "importancia": 57.77,
           "nivel": "prioritaria",
-          "curriculum_order": 425
+          "curriculum_order": 434
         },
         {
           "id": "5_6.xaneiro.s3.child",
@@ -999,7 +1017,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 43.18,
-          "curriculum_order": 426,
+          "curriculum_order": 435,
           "lamina": "pal_cur_child"
         },
         {
@@ -1018,7 +1036,7 @@
           "semantic_field": "family_home",
           "importancia": 41.92,
           "nivel": "prioritaria",
-          "curriculum_order": 427
+          "curriculum_order": 436
         },
         {
           "id": "5_6.xaneiro.s3.change-over-time",
@@ -1036,7 +1054,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 31.96,
           "nivel": "prioritaria",
-          "curriculum_order": 428
+          "curriculum_order": 437
         },
         {
           "id": "5_6.xaneiro.s3.first-ever",
@@ -1053,7 +1071,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 51.32,
           "nivel": "prioritaria",
-          "curriculum_order": 429,
+          "curriculum_order": 438,
           "lamina": "pal_xesto_first_ever"
         },
         {
@@ -1071,7 +1089,7 @@
           "semantic_field": "everyday_world",
           "importancia": 34.4,
           "nivel": "prioritaria",
-          "curriculum_order": 430,
+          "curriculum_order": 439,
           "lamina": "pal_xesto_great_grandparents"
         },
         {
@@ -1090,7 +1108,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 32.7,
           "nivel": "prioritaria",
-          "curriculum_order": 431
+          "curriculum_order": 440
         },
         {
           "id": "5_6.xaneiro.s3.life-story",
@@ -1107,7 +1125,7 @@
           "semantic_field": "music_art",
           "importancia": 38.81,
           "nivel": "prioritaria",
-          "curriculum_order": 432,
+          "curriculum_order": 441,
           "lamina": "pal_xesto_life_story"
         },
         {
@@ -1126,7 +1144,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 28.87,
           "nivel": "prioritaria",
-          "curriculum_order": 433
+          "curriculum_order": 442
         },
         {
           "id": "5_6.xaneiro.s3.newborn-baby",
@@ -1144,7 +1162,7 @@
           "semantic_field": "family_home",
           "importancia": 41.92,
           "nivel": "prioritaria",
-          "curriculum_order": 434
+          "curriculum_order": 443
         },
         {
           "id": "5_6.xaneiro.s3.share-memories",
@@ -1161,7 +1179,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 30.3,
           "nivel": "prioritaria",
-          "curriculum_order": 435,
+          "curriculum_order": 444,
           "lamina": "pal_xesto_share_memories"
         },
         {
@@ -1180,7 +1198,7 @@
           "semantic_field": "nature_matter",
           "importancia": 41.9,
           "nivel": "prioritaria",
-          "curriculum_order": 436
+          "curriculum_order": 445
         },
         {
           "id": "5_6.xaneiro.s3.childhood",
@@ -1197,7 +1215,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 437,
+          "curriculum_order": 446,
           "lamina": "pal_xesto_childhood"
         },
         {
@@ -1215,7 +1233,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 22.34,
           "nivel": "frecuente",
-          "curriculum_order": 438,
+          "curriculum_order": 447,
           "lamina": "pal_xesto_how_old_are_you"
         },
         {
@@ -1233,7 +1251,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.79,
           "nivel": "frecuente",
-          "curriculum_order": 439,
+          "curriculum_order": 448,
           "lamina": "pal_xesto_i_m_five_and_a_half"
         },
         {
@@ -1251,7 +1269,7 @@
           "semantic_field": "family_home",
           "importancia": 18.34,
           "nivel": "frecuente",
-          "curriculum_order": 440,
+          "curriculum_order": 449,
           "lamina": "pal_xesto_my_grandma_is_older_than_my_mum"
         },
         {
@@ -1269,7 +1287,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 12.17,
           "nivel": "frecuente",
-          "curriculum_order": 441,
+          "curriculum_order": 450,
           "lamina": "pal_xesto_oldest"
         },
         {
@@ -1288,7 +1306,7 @@
           "semantic_field": "family_home",
           "importancia": 22.28,
           "nivel": "frecuente",
-          "curriculum_order": 442
+          "curriculum_order": 451
         },
         {
           "id": "5_6.xaneiro.s3.younger",
@@ -1305,7 +1323,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 443,
+          "curriculum_order": 452,
           "lamina": "pal_xesto_younger"
         }
       ]
@@ -1333,7 +1351,7 @@
           "semantic_field": "everyday_world",
           "importancia": 10.07,
           "nivel": "prioritaria",
-          "curriculum_order": 444
+          "curriculum_order": 453
         },
         {
           "id": "5_6.xaneiro.s4.end",
@@ -1350,7 +1368,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 38.76,
-          "curriculum_order": 445,
+          "curriculum_order": 454,
           "lamina": "pal_cur_end"
         },
         {
@@ -1367,9 +1385,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 74.11,
+          "importancia": 74.79,
           "nivel": "prioritaria",
-          "curriculum_order": 446
+          "curriculum_order": 455
         },
         {
           "id": "5_6.xaneiro.s4.then",
@@ -1385,8 +1403,8 @@
           "curriculum_block": "core_noun",
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
-          "importancia": 56.2,
-          "curriculum_order": 447,
+          "importancia": 56.83,
+          "curriculum_order": 456,
           "lamina": "pal_cur_then"
         },
         {
@@ -1404,7 +1422,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 38.85,
           "nivel": "prioritaria",
-          "curriculum_order": 448,
+          "curriculum_order": 457,
           "lamina": "pal_xesto_act_it_out"
         },
         {
@@ -1422,7 +1440,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 31.21,
           "nivel": "prioritaria",
-          "curriculum_order": 449,
+          "curriculum_order": 458,
           "lamina": "pal_xesto_happy_ending"
         },
         {
@@ -1441,7 +1459,7 @@
           "semantic_field": "everyday_world",
           "importancia": 31.76,
           "nivel": "prioritaria",
-          "curriculum_order": 450
+          "curriculum_order": 459
         },
         {
           "id": "5_6.xaneiro.s4.sequence",
@@ -1459,7 +1477,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 38.1,
           "nivel": "prioritaria",
-          "curriculum_order": 451
+          "curriculum_order": 460
         },
         {
           "id": "5_6.xaneiro.s4.surprising-end",
@@ -1476,7 +1494,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 27.59,
           "nivel": "prioritaria",
-          "curriculum_order": 452,
+          "curriculum_order": 461,
           "lamina": "pal_xesto_surprise_ending"
         },
         {
@@ -1495,7 +1513,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 33.47,
           "nivel": "prioritaria",
-          "curriculum_order": 453
+          "curriculum_order": 462
         },
         {
           "id": "5_6.xaneiro.s4.and-then-what-happened",
@@ -1512,7 +1530,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 30.72,
           "nivel": "prioritaria",
-          "curriculum_order": 454,
+          "curriculum_order": 463,
           "lamina": "pal_xesto_and_then_what_happened"
         },
         {
@@ -1530,7 +1548,7 @@
           "semantic_field": "everyday_world",
           "importancia": 16.51,
           "nivel": "frecuente",
-          "curriculum_order": 455,
+          "curriculum_order": 464,
           "lamina": "pal_xesto_ending"
         },
         {
@@ -1548,7 +1566,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 456,
+          "curriculum_order": 465,
           "lamina": "pal_xesto_exciting"
         },
         {
@@ -1566,7 +1584,7 @@
           "semantic_field": "family_home",
           "importancia": 23.15,
           "nivel": "frecuente",
-          "curriculum_order": 457,
+          "curriculum_order": 466,
           "lamina": "pal_xesto_first_the_hero_was_lost_then_she_found_her_way_home"
         },
         {
@@ -1584,7 +1602,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.48,
           "nivel": "frecuente",
-          "curriculum_order": 458,
+          "curriculum_order": 467,
           "lamina": "pal_xesto_how_does_the_story_begin"
         },
         {
@@ -1603,7 +1621,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 19.24,
           "nivel": "frecuente",
-          "curriculum_order": 459
+          "curriculum_order": 468
         },
         {
           "id": "5_6.xaneiro.s4.imaginary",
@@ -1620,7 +1638,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 15.0,
           "nivel": "frecuente",
-          "curriculum_order": 460,
+          "curriculum_order": 469,
           "lamina": "pal_xesto_imaginary"
         },
         {
@@ -1638,7 +1656,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 18.26,
           "nivel": "frecuente",
-          "curriculum_order": 461,
+          "curriculum_order": 470,
           "lamina": "pal_xesto_invent"
         },
         {
@@ -1656,7 +1674,7 @@
           "semantic_field": "everyday_world",
           "importancia": 24.4,
           "nivel": "frecuente",
-          "curriculum_order": 462,
+          "curriculum_order": 471,
           "lamina": "pal_xesto_plot_twist"
         },
         {
@@ -1674,7 +1692,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 463,
+          "curriculum_order": 472,
           "lamina": "pal_xesto_retell"
         },
         {
@@ -1692,7 +1710,7 @@
           "semantic_field": "everyday_world",
           "importancia": 15.54,
           "nivel": "frecuente",
-          "curriculum_order": 464,
+          "curriculum_order": 473,
           "lamina": "pal_xesto_setting"
         },
         {
@@ -1711,7 +1729,7 @@
           "semantic_field": "music_art",
           "importancia": 8.67,
           "nivel": "frecuente",
-          "curriculum_order": 465
+          "curriculum_order": 474
         },
         {
           "id": "5_6.xaneiro.s4.they-lived-happily-ever-after",
@@ -1728,7 +1746,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 19.51,
           "nivel": "frecuente",
-          "curriculum_order": 466,
+          "curriculum_order": 475,
           "lamina": "pal_xesto_they_lived_happily_ever_after"
         }
       ]

@@ -26,7 +26,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "core_noun",
           "semantic_field": "numbers_measure",
-          "importancia": 22.75,
+          "importancia": 17.34,
           "nivel": "prioritaria",
           "curriculum_order": 1
         },
@@ -133,7 +133,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 50.41,
+          "importancia": 49.83,
           "nivel": "prioritaria",
           "curriculum_order": 7,
           "lamina": "pal_xesto_new"
@@ -188,7 +188,7 @@
           "steam_pillar": "maths",
           "curriculum_block": "functional_phrase",
           "semantic_field": "body_care",
-          "importancia": 43.91,
+          "importancia": 45.86,
           "nivel": "prioritaria",
           "curriculum_order": 10
         },
@@ -229,6 +229,24 @@
           "curriculum_order": 12
         },
         {
+          "id": "3_4.setembro.s1.make",
+          "en": "Make",
+          "gl": "Facer",
+          "es": "Hacer",
+          "tprAction": {
+            "gl": "Facer cos dedos coma quen molda barro",
+            "es": "Hacer con los dedos como quien moldea barro"
+          },
+          "category": "verb",
+          "steam_pillar": "maths",
+          "curriculum_block": "tpr_verb",
+          "semantic_field": "everyday_world",
+          "importancia": 57.16,
+          "nivel": "prioritaria",
+          "curriculum_order": 13,
+          "lamina": "pal_make"
+        },
+        {
           "id": "2_3.setembro.s1.coat-on-the-peg",
           "en": "Coat on the peg",
           "gl": "Abrigo na percha",
@@ -244,7 +262,7 @@
           "semantic_field": "daily_routines",
           "importancia": 16.8,
           "nivel": "frecuente",
-          "curriculum_order": 13
+          "curriculum_order": 14
         },
         {
           "id": "2_3.setembro.s1.it-goes-here",
@@ -261,7 +279,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 22.79,
           "nivel": "frecuente",
-          "curriculum_order": 14,
+          "curriculum_order": 15,
           "lamina": "pal_xesto_it_goes_here"
         },
         {
@@ -280,7 +298,7 @@
           "semantic_field": "family_home",
           "importancia": 22.5,
           "nivel": "frecuente",
-          "curriculum_order": 15
+          "curriculum_order": 16
         },
         {
           "id": "2_3.setembro.s1.where-does-it-go",
@@ -297,7 +315,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 15.49,
           "nivel": "frecuente",
-          "curriculum_order": 16,
+          "curriculum_order": 17,
           "lamina": "pal_xesto_where_does_it_go"
         }
       ]
@@ -325,7 +343,7 @@
           "semantic_field": "everyday_world",
           "importancia": 27.78,
           "nivel": "prioritaria",
-          "curriculum_order": 17
+          "curriculum_order": 18
         },
         {
           "id": "3_4.setembro.s2.eraser",
@@ -342,7 +360,7 @@
           "semantic_field": "daily_routines",
           "nivel": "prioritaria",
           "importancia": 8.67,
-          "curriculum_order": 18,
+          "curriculum_order": 19,
           "lamina": "pal_cur_eraser"
         },
         {
@@ -361,7 +379,7 @@
           "semantic_field": "music_art",
           "importancia": 35.76,
           "nivel": "prioritaria",
-          "curriculum_order": 19
+          "curriculum_order": 20
         },
         {
           "id": "3_4.setembro.s2.crayon",
@@ -379,7 +397,7 @@
           "semantic_field": "music_art",
           "importancia": 19.17,
           "nivel": "prioritaria",
-          "curriculum_order": 20
+          "curriculum_order": 21
         },
         {
           "id": "3_4.setembro.s2.all-together",
@@ -397,7 +415,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 35.89,
           "nivel": "prioritaria",
-          "curriculum_order": 21
+          "curriculum_order": 22
         },
         {
           "id": "3_4.setembro.s2.one-by-one",
@@ -414,7 +432,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 44.75,
           "nivel": "prioritaria",
-          "curriculum_order": 22,
+          "curriculum_order": 23,
           "lamina": "pal_xesto_one_by_one"
         },
         {
@@ -433,7 +451,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 52.25,
           "nivel": "prioritaria",
-          "curriculum_order": 23
+          "curriculum_order": 24
         },
         {
           "id": "3_4.setembro.s2.your-turn",
@@ -451,7 +469,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 63.1,
           "nivel": "prioritaria",
-          "curriculum_order": 24
+          "curriculum_order": 25
         },
         {
           "id": "0_2.setembro.s2.bye-for-now",
@@ -469,7 +487,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 38.25,
           "nivel": "prioritaria",
-          "curriculum_order": 25
+          "curriculum_order": 26
         },
         {
           "id": "0_2.setembro.s2.here-s-grandad",
@@ -486,7 +504,7 @@
           "semantic_field": "family_home",
           "importancia": 45.29,
           "nivel": "prioritaria",
-          "curriculum_order": 26,
+          "curriculum_order": 27,
           "lamina": "pal_xesto_here_s_grandad"
         },
         {
@@ -505,7 +523,7 @@
           "semantic_field": "family_home",
           "importancia": 42.6,
           "nivel": "prioritaria",
-          "curriculum_order": 27
+          "curriculum_order": 28
         },
         {
           "id": "0_2.setembro.s2.who-s-this",
@@ -522,7 +540,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 30.95,
           "nivel": "prioritaria",
-          "curriculum_order": 28,
+          "curriculum_order": 29,
           "lamina": "pal_xesto_who_s_this"
         },
         {
@@ -541,7 +559,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 37.19,
           "nivel": "prioritaria",
-          "curriculum_order": 29
+          "curriculum_order": 30
         },
         {
           "id": "2_3.setembro.s2.my-turn",
@@ -557,9 +575,9 @@
           "steam_pillar": "technology",
           "curriculum_block": "functional_phrase",
           "semantic_field": "communication_chunks",
-          "importancia": 61.18,
+          "importancia": 60.9,
           "nivel": "prioritaria",
-          "curriculum_order": 30
+          "curriculum_order": 31
         },
         {
           "id": "3_4.xaneiro.s2.close",
@@ -577,7 +595,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 60.94,
           "nivel": "prioritaria",
-          "curriculum_order": 31
+          "curriculum_order": 32
         },
         {
           "id": "2_3.setembro.s3.roll-up",
@@ -595,7 +613,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 55.72,
           "nivel": "prioritaria",
-          "curriculum_order": 32
+          "curriculum_order": 33
         },
         {
           "id": "0_2.setembro.s2.safe-and-sound",
@@ -613,7 +631,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 29.59,
           "nivel": "prioritaria",
-          "curriculum_order": 33
+          "curriculum_order": 34
         },
         {
           "id": "2_3.setembro.s2.can-i-play",
@@ -630,7 +648,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 20.97,
           "nivel": "frecuente",
-          "curriculum_order": 34,
+          "curriculum_order": 35,
           "lamina": "pal_xesto_can_i_play"
         },
         {
@@ -648,7 +666,7 @@
           "semantic_field": "body_care",
           "importancia": 19.97,
           "nivel": "frecuente",
-          "curriculum_order": 35,
+          "curriculum_order": 36,
           "lamina": "pal_xesto_hand_it_over"
         },
         {
@@ -666,7 +684,7 @@
           "semantic_field": "family_home",
           "importancia": 25.65,
           "nivel": "frecuente",
-          "curriculum_order": 36,
+          "curriculum_order": 37,
           "lamina": "pal_xesto_with_grandma"
         },
         {
@@ -684,7 +702,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 6.84,
           "nivel": "frecuente",
-          "curriculum_order": 37,
+          "curriculum_order": 38,
           "lamina": "pal_xesto_one_for_you_one_for_me"
         }
       ]
@@ -711,7 +729,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 29.21,
-          "curriculum_order": 38,
+          "curriculum_order": 39,
           "lamina": "pal_cur_mum"
         },
         {
@@ -729,7 +747,7 @@
           "semantic_field": "movement_tpr",
           "nivel": "prioritaria",
           "importancia": 42.67,
-          "curriculum_order": 39,
+          "curriculum_order": 40,
           "lamina": "pal_cur_dad"
         },
         {
@@ -748,7 +766,7 @@
           "semantic_field": "family_home",
           "importancia": 28.97,
           "nivel": "prioritaria",
-          "curriculum_order": 40
+          "curriculum_order": 41
         },
         {
           "id": "3_4.setembro.s3.grandpa",
@@ -766,7 +784,7 @@
           "semantic_field": "everyday_world",
           "importancia": 12.17,
           "nivel": "prioritaria",
-          "curriculum_order": 41
+          "curriculum_order": 42
         },
         {
           "id": "3_4.setembro.s3.gentle",
@@ -782,9 +800,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",
-          "importancia": 41.51,
+          "importancia": 43.19,
           "nivel": "prioritaria",
-          "curriculum_order": 42
+          "curriculum_order": 43
         },
         {
           "id": "3_4.setembro.s3.i-love-you",
@@ -802,7 +820,7 @@
           "semantic_field": "family_home",
           "importancia": 36.43,
           "nivel": "prioritaria",
-          "curriculum_order": 43
+          "curriculum_order": 44
         },
         {
           "id": "3_4.setembro.s3.next-to-me",
@@ -819,7 +837,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 35.83,
           "nivel": "prioritaria",
-          "curriculum_order": 44,
+          "curriculum_order": 45,
           "lamina": "pal_xesto_next_to_me"
         },
         {
@@ -838,7 +856,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 54.24,
           "nivel": "prioritaria",
-          "curriculum_order": 45
+          "curriculum_order": 46
         },
         {
           "id": "0_2.setembro.s3.eye-to-eye",
@@ -856,7 +874,7 @@
           "semantic_field": "body_care",
           "importancia": 32.4,
           "nivel": "prioritaria",
-          "curriculum_order": 46
+          "curriculum_order": 47
         },
         {
           "id": "0_2.setembro.s3.smile-at-me",
@@ -874,7 +892,7 @@
           "semantic_field": "body_care",
           "importancia": 30.49,
           "nivel": "prioritaria",
-          "curriculum_order": 47
+          "curriculum_order": 48
         },
         {
           "id": "0_2.setembro.s3.there-it-is",
@@ -891,7 +909,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 38.9,
           "nivel": "prioritaria",
-          "curriculum_order": 48,
+          "curriculum_order": 49,
           "lamina": "pal_xesto_there_it_is"
         },
         {
@@ -910,7 +928,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 45.91,
           "nivel": "prioritaria",
-          "curriculum_order": 49
+          "curriculum_order": 50
         },
         {
           "id": "4_5.decembro.s2.whole",
@@ -928,7 +946,7 @@
           "semantic_field": "numbers_measure",
           "importancia": 55.47,
           "nivel": "prioritaria",
-          "curriculum_order": 50
+          "curriculum_order": 51
         },
         {
           "id": "2_3.setembro.s3.clean-up-clean-up",
@@ -946,7 +964,7 @@
           "semantic_field": "daily_routines",
           "importancia": 19.28,
           "nivel": "frecuente",
-          "curriculum_order": 51
+          "curriculum_order": 52
         },
         {
           "id": "2_3.setembro.s3.good-job",
@@ -963,7 +981,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.71,
           "nivel": "frecuente",
-          "curriculum_order": 52,
+          "curriculum_order": 53,
           "lamina": "pal_xesto_good_job"
         },
         {
@@ -982,7 +1000,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 23.34,
           "nivel": "frecuente",
-          "curriculum_order": 53
+          "curriculum_order": 54
         },
         {
           "id": "3_4.setembro.s3.what-s-your-name",
@@ -999,7 +1017,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 21.78,
           "nivel": "frecuente",
-          "curriculum_order": 54,
+          "curriculum_order": 55,
           "lamina": "pal_xesto_what_s_your_name"
         },
         {
@@ -1017,7 +1035,7 @@
           "semantic_field": "body_care",
           "importancia": 24.37,
           "nivel": "frecuente",
-          "curriculum_order": 55,
+          "curriculum_order": 56,
           "lamina": "pal_xesto_where_s_the_smile"
         },
         {
@@ -1035,7 +1053,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 13.04,
           "nivel": "frecuente",
-          "curriculum_order": 56,
+          "curriculum_order": 57,
           "lamina": "pal_xesto_crayons_in_the_pot"
         },
         {
@@ -1054,7 +1072,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 8.75,
           "nivel": "frecuente",
-          "curriculum_order": 57
+          "curriculum_order": 58
         },
         {
           "id": "2_3.setembro.s3.shut-the-drawer",
@@ -1072,7 +1090,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 3.65,
           "nivel": "frecuente",
-          "curriculum_order": 58
+          "curriculum_order": 59
         },
         {
           "id": "2_3.setembro.s3.wipe-the-table",
@@ -1090,7 +1108,7 @@
           "semantic_field": "food_table",
           "importancia": 12.91,
           "nivel": "frecuente",
-          "curriculum_order": 59
+          "curriculum_order": 60
         }
       ]
     },
@@ -1117,7 +1135,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 70.09,
           "nivel": "prioritaria",
-          "curriculum_order": 60
+          "curriculum_order": 61
         },
         {
           "id": "3_4.setembro.s4.game",
@@ -1134,7 +1152,7 @@
           "semantic_field": "sensory_contrast",
           "nivel": "prioritaria",
           "importancia": 58.13,
-          "curriculum_order": 61,
+          "curriculum_order": 62,
           "lamina": "pal_cur_game"
         },
         {
@@ -1151,9 +1169,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 45.08,
+          "importancia": 46.4,
           "nivel": "prioritaria",
-          "curriculum_order": 62
+          "curriculum_order": 63
         },
         {
           "id": "3_4.setembro.s2.help",
@@ -1169,9 +1187,9 @@
           "steam_pillar": "maths",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 61.82,
+          "importancia": 64.59,
           "nivel": "prioritaria",
-          "curriculum_order": 63
+          "curriculum_order": 64
         },
         {
           "id": "3_4.setembro.s4.give-me-five",
@@ -1189,7 +1207,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 39.61,
           "nivel": "prioritaria",
-          "curriculum_order": 64
+          "curriculum_order": 65
         },
         {
           "id": "3_4.setembro.s4.hungry",
@@ -1207,7 +1225,7 @@
           "semantic_field": "food_table",
           "importancia": 39.4,
           "nivel": "prioritaria",
-          "curriculum_order": 65
+          "curriculum_order": 66
         },
         {
           "id": "3_4.setembro.s4.let-s-play",
@@ -1224,7 +1242,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 35.37,
           "nivel": "prioritaria",
-          "curriculum_order": 66,
+          "curriculum_order": 67,
           "lamina": "pal_xesto_let_s_play"
         },
         {
@@ -1243,7 +1261,7 @@
           "semantic_field": "body_care",
           "importancia": 38.48,
           "nivel": "prioritaria",
-          "curriculum_order": 67
+          "curriculum_order": 68
         },
         {
           "id": "3_4.setembro.s4.you-and-me",
@@ -1260,7 +1278,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 34.18,
           "nivel": "prioritaria",
-          "curriculum_order": 68,
+          "curriculum_order": 69,
           "lamina": "pal_xesto_you_and_me"
         },
         {
@@ -1279,7 +1297,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 33.93,
           "nivel": "prioritaria",
-          "curriculum_order": 69
+          "curriculum_order": 70
         },
         {
           "id": "0_2.setembro.s4.fresh-and-clean",
@@ -1296,7 +1314,7 @@
           "semantic_field": "daily_routines",
           "importancia": 31.44,
           "nivel": "prioritaria",
-          "curriculum_order": 70,
+          "curriculum_order": 71,
           "lamina": "pal_xesto_fresh_and_clean"
         },
         {
@@ -1315,7 +1333,7 @@
           "semantic_field": "daily_routines",
           "importancia": 55.12,
           "nivel": "prioritaria",
-          "curriculum_order": 71
+          "curriculum_order": 72
         },
         {
           "id": "0_2.setembro.s4.up-you-come",
@@ -1332,7 +1350,7 @@
           "semantic_field": "spatial_logic",
           "importancia": 46.13,
           "nivel": "prioritaria",
-          "curriculum_order": 72,
+          "curriculum_order": 73,
           "lamina": "pal_xesto_up_you_come"
         },
         {
@@ -1349,9 +1367,9 @@
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",
-          "importancia": 57.79,
+          "importancia": 59.54,
           "nivel": "prioritaria",
-          "curriculum_order": 73
+          "curriculum_order": 74
         },
         {
           "id": "2_3.setembro.s4.hello-friend",
@@ -1369,7 +1387,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 24.26,
           "nivel": "frecuente",
-          "curriculum_order": 74
+          "curriculum_order": 75
         },
         {
           "id": "2_3.setembro.s4.help-a-friend",
@@ -1387,7 +1405,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 19.76,
           "nivel": "frecuente",
-          "curriculum_order": 75
+          "curriculum_order": 76
         },
         {
           "id": "2_3.setembro.s4.hug-a-friend",
@@ -1405,7 +1423,7 @@
           "semantic_field": "movement_tpr",
           "importancia": 21.41,
           "nivel": "frecuente",
-          "curriculum_order": 76
+          "curriculum_order": 77
         },
         {
           "id": "2_3.setembro.s4.sit-with-me",
@@ -1422,7 +1440,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 17.4,
           "nivel": "frecuente",
-          "curriculum_order": 77,
+          "curriculum_order": 78,
           "lamina": "pal_xesto_sit_with_me"
         },
         {
@@ -1441,7 +1459,7 @@
           "semantic_field": "sensory_contrast",
           "importancia": 17.34,
           "nivel": "frecuente",
-          "curriculum_order": 78
+          "curriculum_order": 79
         },
         {
           "id": "3_4.setembro.s4.thirsty",
@@ -1459,7 +1477,7 @@
           "semantic_field": "food_table",
           "importancia": 24.26,
           "nivel": "frecuente",
-          "curriculum_order": 79
+          "curriculum_order": 80
         },
         {
           "id": "2_3.setembro.s4.are-you-ok",
@@ -1476,7 +1494,7 @@
           "semantic_field": "communication_chunks",
           "importancia": 10.51,
           "nivel": "frecuente",
-          "curriculum_order": 80,
+          "curriculum_order": 81,
           "lamina": "pal_xesto_are_you_ok"
         }
       ]
