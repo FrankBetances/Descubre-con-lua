@@ -2,7 +2,7 @@
 
 Orden de Frank del 20/12/2026: se trabaja de arriba abajo, una tarea cada vez. Una tarea solo sale de esta lista cuando Frank la ve en la app. No se lanza ningún build hasta que la lista llegue a cero. Cada tarea dice dónde está ya el trabajo hecho, para rescatarlo y no tirarlo.
 
-En curso: O-20261221-8
+En curso: O-20261221-10
 
 ## Pendientes
 

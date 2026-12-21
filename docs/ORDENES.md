@@ -1182,6 +1182,17 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
 
+## O-20261221-10 · Tarea 10: la rueda de Hoy de 2 a 6 años lleva dentro la escena de la semana, con animación, como en 0 a 2
+
+Estado: abierta
+> (17/12/2026) «las actividades del día con Lúa, específicamente la actividad que dice el paso de los meses, el círculo que gira, que te dije que lo hicieras como en los niños de 0-2 años, sigue igual absolutamente igual no hay maldita conexión entre las palabras, no hay malditas preguntas»
+> (20/12/2026, lista de docs/PENDIENTES.md, tarea 10) «El paso de los meses, el círculo que gira, con la escena dentro de la rueda y con animación, como en 0 a 2.»
+Fuente: lib/features/familias/widgets/learn_duolingo.dart (la rueda de Lunes a Viernes con Lúa en Inicio, En casa, Hoy, y en el Modo Aula); el camino de 0 a 2 años en ese mismo fichero y lib/features/leccions/widgets/proxecto_0_2.dart (cómo va la escena y la animación en 0 a 2); lib/core/curriculum/escenas.dart (EscenaSemana, paraElDia); trabajo ya hecho en 4518c5db7 y 84f6a602d. Por orden de Frank no se arranca la app ni se hacen capturas: se comprueba con el código y con tests.
+- [ ] Inicio, En casa, Hoy, rueda de Lunes a Viernes con Lúa, de 2 a 6 años: dentro de la propia rueda (no en una tarjeta debajo) está la escena de la semana del día, con su lámina centro y sus palabras, igual que la rueda de 0 a 2 lleva su proyecto
+- [ ] La escena dentro de la rueda tiene la misma animación que en 0 a 2 (Lúa y la lámina se mueven y la rueda gira o pasa de día)
+- [ ] Lo mismo en Modo Aula, Hoy, en el camino de 2 a 6 años
+- [ ] Un test por edad abre la rueda, encuentra la escena dentro de la pieza de la rueda (no en cualquier parte de la pantalla) y comprueba la animación
+
 ## O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final
 
 Estado: abierta
