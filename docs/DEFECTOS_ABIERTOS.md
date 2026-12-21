@@ -7,9 +7,9 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
-- 21/12/2026. El build 21 de TestFlight (commit 844821479) salió con voces sin grabar en las tres lenguas. En main ya están las castellanas y las inglesas; faltan 4207 gallegas, que genera el run 50903401246 (tools/check_voice_coverage.py).
 
 Cerrados:
+- 21/12/2026. El build 21 de TestFlight (commit 844821479) salió con voces sin grabar en las tres lenguas. En main ya están las castellanas y las inglesas; faltan 4207 gallegas, que genera el run 50903401246 (tools/check_voice_coverage.py). · cerrado el 21/12/2026: el run 50903401246 acabó en verde con las 71362 locuciones grabadas. Van en el build 22. Las 1650 frases reescritas después las graba el flujo de voz de la rama antes de subir a main, y check_voice_coverage.py no deja pasar los gates sin ellas.
 - 20/12/2026. Las semanas de 2 a 6 años llevan las 4 palabras oficiales delante y detrás 20 o 30 palabras viejas de la semana; la lista sigue desordenada. Decisión de Frank pendiente: las viejas a repaso o borradas. · cerrado el 21/12/2026: Frank decidió R-3569, todas entran como nuevas en su semana, ordenadas por importancia; test/data/tpr_3569_todas_test.dart y reordenar_tpr_inplace.py --check.
 - 20/12/2026. Frank no ve los cambios en el build 20 de iOS (commit 302a9fdff) y dice que Android está roto; la app no se ha abierto para comprobarlo. · cerrado el 21/12/2026 por orden de Frank («Bórrala ya y Mergea al main ya»): el build nuevo desde main sustituye al 20.
 - 20/12/2026. Los cuentos semanales de 2 a 6 años no llevan las palabras de su semana nueva: no se rehicieron con las listas de O-20261217-7, y tools/check_contos_palabras.py ya no comprueba las 20 palabras de la semana. · cerrado el 21/12/2026: los cuentos de 2 a 6 llevan todas las palabras de su semana (O-20261221-5, contos_de_su_edad.py); test/data/tpr_3569_todas_test.dart exige el cuento de cada una de las 3569.

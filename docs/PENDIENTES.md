@@ -55,7 +55,7 @@ Frank (20/12/2026): no hay builds hasta que la lista llegue a cero; estas se ven
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
 - O-20261202-2 · Cada uno de los cuatro caminos entra en su contenido (1 criterios sin cerrar)
-- O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan (9 criterios sin cerrar)
+- O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan (6 criterios sin cerrar)
 - O-20261216-1 · Sesión diaria real de 5 minutos, currículo escalonado por edad de verdad y arranque en español para el piloto de República Dominicana (1 criterios sin cerrar)
 - O-20261216-2 · Escenas conectadas: cada palabra unida a otras con preguntas y repasos con sentido, en las cinco edades (0 criterios sin cerrar)
 - O-20261216-3 · Generar las voces, arreglar lo que falle y compilar (0 criterios sin cerrar)
@@ -68,9 +68,9 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar (0 criterios sin cerrar)
 - O-20261218-1 · Entran todas las palabras; la familia elige las más importantes y esas se repiten, en todas las edades (0 criterios sin cerrar)
 - O-20261220-1 · No se envía nada a ningún sitio ni se genera ningún build hasta que estén todos los cambios (3 criterios sin cerrar)
-- O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero (5 criterios sin cerrar)
-- O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad (4 criterios sin cerrar)
-- O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (3 criterios sin cerrar)
+- O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero (3 criterios sin cerrar)
+- O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad (0 criterios sin cerrar)
+- O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (2 criterios sin cerrar)
 - O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código (2 criterios sin cerrar)
-- O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (4 criterios sin cerrar)
+- O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (1 criterios sin cerrar)
 - O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (3 criterios sin cerrar)

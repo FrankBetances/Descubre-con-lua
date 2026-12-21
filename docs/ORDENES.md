@@ -850,17 +850,17 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [x] Plan con tareas cerradas, ficheros disjuntos por ola y criterio de terminada en cada una · evidencia: docs/PLAN-IOS.md
 - [ ] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia:
 - [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia:
-- [ ] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia:
+- [x] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia: test/features/ios_sin_ra_test.dart, en gallego y castellano, casa y aula.
 - [ ] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia:
 - [ ] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia:
-- [ ] Firma y subida a TestFlight desde la nube sin EAS, con la subida aceptada por App Store Connect · evidencia:
+- [x] Firma y subida a TestFlight desde la nube sin EAS, con la subida aceptada por App Store Connect · evidencia: .github/workflows/ios-testflight.yml, run 50903401443 de iOS · TestFlight sobre main 844821479 en verde: build 21, «Upload succeeded» en su registro.
 > (09/12/2026) «ya esta , ademas ahora el repo de descubre con lua es publico, dame el prompt para antigravity»
 > (09/12/2026) «Yo necesito que todo se haga en GitHub , necesito ahorrar lo máximo posible de Xcode»
 > (09/12/2026) «Yo no quiero nada en mi ordenador, no quiero nada mano todo tiene que automatizarse»
 > (09/12/2026) «Si tú no puedes dar seguimiento, pásaselo a Antigravity y que lo hagan neón»
 > (09/12/2026) «Vamos a ver, joder ya Antigravity está trabajando con el prom que me diste y si es equivocado es tu culpa»
 - [ ] Nada se instala ni se compila en el ordenador de Frank y nada se lanza a mano: ios.yml corre los gates en Linux y, si salen en verde, el build de simulador en macos-15 solo, con cada push de código a ios/comun · evidencia:
-- [ ] El Mac se gasta lo mínimo: un solo build por run, iPhone e iPad en el mismo job, sin CocoaPods, con caché de Flutter, y cancelado si llega otro push · evidencia:
+- [x] El Mac se gasta lo mínimo: un solo build por run, iPhone e iPad en el mismo job, sin CocoaPods, con caché de Flutter, y cancelado si llega otro push · evidencia: .github/workflows/ios.yml, un solo job de Mac con iPhone e iPad, sin Podfile, caché de Flutter y cancel-in-progress.
 - [x] El prompt vigente para Antigravity no pide instalar nada ni correr nada en el ordenador de Frank · evidencia: tools/check_prompt_local.py (en tools/gates.sh; en rojo con el prompt del 9/12/2026 que pedía instalar Flutter 3.47.9)
 > (10/12/2026, sobre el aviso ITMS-90725 del build 6) «Y entonces, con respecto a esto, qué solución tenemos»
 > (10/12/2026) «Pero yo no te mandé hacer un nuevo build , yo te mandé a corregir el mecanismo que es muy distinto»
@@ -1005,7 +1005,7 @@ Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete d
 Estado: abierta
 > (17/12/2026) «de 2 a 6 años toda las edades ahora todas, vas a pasar las escenas al gato a todas y las preguntas al gato, estructura todas» · «tiene que ser todo original como lo pedí y como se supone que hiciste todas las escenas tú trasládalas ahí y ya está» · «Todas las escenas deben estar en todas las edades ahora. Todo debe ser nuevo, debe haber conexiones significativas obligatorias» · «Hay que meterlo todo ahora todo se mete a la fuerza ahora»
 Fuente: assets/content/escenas/escenas_curso_2_3.json, escenas_curso_3_4.json, escenas_curso_4_5.json y escenas_curso_5_6.json (las 160 escenas originales con sus seis pasos de diálogo, escritas en tools/escenas/dialogo_curso_*.py con la base pedagógica de O-20261217-3: Ausubel, Hadley, lectura dialógica).
-- [ ] Inicio, En casa, Hoy, EL JUEGO DE HOY (el juego del gato): en 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años sale la escena de la semana con su tema, su STEAM y los seis pasos de Lúa, cada uno con su pregunta y su respuesta con voz, uno detrás de otro
+- [ ] Inicio, En casa, Hoy, EL JUEGO DE HOY (el juego del gato): en 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años sale la escena de la semana con su tema, su STEAM y los seis pasos de Lúa, cada uno con su pregunta y su respuesta con voz, uno detrás de otro · en código: lib/features/familias/views/xogo_de_hoxe_screen.dart pinta DialogoLuaXogo arriba, con los seis pasos de cada una de las 160 escenas; test/features/xogo_escena_test.dart lo recorre en las cuatro edades. Las voces de los pasos están grabadas (run 50903401246, 71362 locuciones completas). Falta verlo en la app.
   Evidencia: Código: lib/features/familias/views/xogo_de_hoxe_screen.dart (DialogoLuaXogo con Lúa, el tema, el STEAM y los seis pasos con pregunta y respuesta con voz) y hoxe_familias_screen.dart (_abrirXogo pasa la escena de la semana de 2 a 6). Test: test/features/xogo_escena_test.dart abre El juego de hoy con la escena de cada edad de 2 a 6 y pulsa Ver la respuesta y Siguiente pregunta en los seis pasos. Esto no lo he visto en un aparato.
 
 ## O-20261217-6 · Las palabras de cada escena, de su edad y sin mezclar edades
@@ -1070,9 +1070,9 @@ Estado: abierta
 Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford por edad), docs/PENDIENTES.md (la lista), tools/curriculo/archivo_palabras_fuera_de_edad.json (lo sacado de las listas, sin perder nada).
 - [ ] En 2 a 6 años cada semana TPR lleva solo palabras de su edad o de una edad menor
   Evidencia: tools/check_curriculo.py --listas y tools/reordenar_tpr_inplace.py --check.
-- [ ] Las escenas, sus preguntas y su diálogo de seis pasos solo nombran palabras de su edad
+- [x] Las escenas, sus preguntas y su diálogo de seis pasos solo nombran palabras de su edad · evidencia: tools/check_escenas.py y tools/gen_escenas.py --check en verde: ninguna palabra de una escena entra por primera vez en una edad mayor.
   Evidencia: tools/gen_escenas.py --check y tools/check_escenas.py.
-- [ ] Los cuentos semanales solo llevan entre “…” palabras de su edad y traen todas las de su semana
+- [x] Los cuentos semanales solo llevan entre “…” palabras de su edad y traen todas las de su semana · evidencia: tools/curriculo/contos_de_su_edad.py --check: fuera de edad 0, de su semana sin cuento 0; test/data/tpr_3569_todas_test.dart exige el cuento de cada palabra.
   Evidencia: tools/curriculo/contos_de_su_edad.py --check y tools/check_contos_palabras.py.
 - [ ] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
   Evidencia: tools/gen_leccions.py --check.
@@ -1081,17 +1081,17 @@ Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford po
 
 ## O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad
 
-Estado: abierta
+Estado: cumplida
 > (20/12/2026) «Un momento cómo puede ser que esté metiendo solo 825 palabras para seis años completos eso no me encaja por ningún lado» · «Me estás engañando, estás apostando por un atajo, y los atajos están prohibidos» · «Pues se quedan esas 3417 palabras y entran todas esas no se pueden quedar fuera, siempre mediante con acciones significativas, de forma escalonada y adaptadas a su edad, con sus respectivos gráficos y escenas»
 Fuente: tools/curriculo/archivo_palabras_fuera_de_edad.json (las 3417 apartadas el 20/12), el id de cada palabra (edad, mes y semana para los que se escribió), referencias/fuentes/ (Cambridge Starters, Movers y Flyers; Oxford 3000 A1 y A2).
 Supuesto explícito y reversible: cada palabra vuelve a la edad, el mes y la semana de su id. Si su id es de 2 a 3 o de 3 a 4 años y Cambridge Flyers u Oxford A2 la ponen en nivel A2, sube a 4 a 5 años. Las nacidas en 0 a 2 vuelven a 0 a 2. Si dos palabras se escriben igual en inglés, entra una vez, en la edad menor.
-- [ ] Ninguna de las 3417 queda fuera de las listas TPR: todas están en una semana de su edad
+- [x] Ninguna de las 3417 queda fuera de las listas TPR: todas están en una semana de su edad · evidencia: tools/curriculo/devolver_archivadas.py --check: las 3417 están en las listas (3388 con su id y 29 con la misma palabra inglesa ya presente).
   Evidencia: tools/curriculo/devolver_archivadas.py --check.
-- [ ] Cada palabra devuelta tiene su acción TPR (tprAction) y su lámina
+- [x] Cada palabra devuelta tiene su acción TPR (tprAction) y su lámina · evidencia: tools/curriculo/devolver_archivadas.py --check y tools/check_laminas_leccion.py: 4256 plazas TPR, ninguna sin lámina.
   Evidencia: tools/curriculo/devolver_archivadas.py --check y tools/check_laminas_leccion.py.
-- [ ] Entran escalonadas: dentro de cada semana, primero las prioritarias por importancia; la familia elige cuáles se repiten
+- [x] Entran escalonadas: dentro de cada semana, primero las prioritarias por importancia; la familia elige cuáles se repiten · evidencia: tools/curriculo/niveles_por_importancia.py --check y tools/reordenar_tpr_inplace.py --check en verde; la elección de la familia, en test/features/rutinas/eleccion_familia_test.dart.
   Evidencia: tools/curriculo/niveles_por_importancia.py --check y tools/reordenar_tpr_inplace.py --check.
-- [ ] Cada semana sigue con su escena, y las palabras de la semana salen en su lección y en su cuento
+- [x] Cada semana sigue con su escena, y las palabras de la semana salen en su lección y en su cuento · evidencia: test/data/tpr_3569_todas_test.dart en verde: cada una de las 3569 con su escena, su conexión, su pregunta, su cuento y su lección.
   Evidencia: tools/gen_escenas.py --check, tools/gen_leccions.py --check y tools/check_contos_palabras.py.
 
 ## O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático
@@ -1101,7 +1101,7 @@ Estado: abierta
 Fuente: tools/tpr_sin_base_aprobadas.txt (las 786 que estaban sin imagen), la acción TPR de cada palabra en assets/content/tpr/ (el gesto que dibuja la lámina), tools/gen_laminas_palabras.py (el formato y las piezas del set), docs/PENDIENTES.md (la lista).
 - [ ] Cada una de las 4216 palabras TPR tiene su lámina, que dibuja esa palabra con el gesto de su acción TPR, sin texto ni emoji
   Evidencia: tools/check_laminas_leccion.py (sin --tope-tpr) y tools/check_laminas.py.
-- [ ] Las lecciones vuelven a poder enseñar como nuevas las palabras que antes no tenían lámina
+- [x] Las lecciones vuelven a poder enseñar como nuevas las palabras que antes no tenían lámina · evidencia: tools/check_laminas_leccion.py sin tope: 25926 piezas enseñadas, todas con su lámina.
   Evidencia: tools/gen_leccions.py --check.
 - [ ] Las tareas de docs/PENDIENTES.md se hacen en orden hasta la última que no pide build ni push
   Evidencia: docs/PENDIENTES.md.
