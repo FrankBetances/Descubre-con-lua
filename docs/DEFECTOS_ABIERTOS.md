@@ -14,6 +14,7 @@ Abiertos:
 - 18/12/2026. Sobran 630 grabaciones (7,4 MB) de contenido que ya no existe; el gate de voz de tools/gates.sh sale rojo. Borrarlas pide el «borra» de Frank (R-BORRAR): python3 tools/prune_voice_assets.py --borrar.
 
 Cerrados:
+· 21/12/2026. Las preguntas nuevas del diálogo de las escenas decían en gallego y castellano el nombre sin artículo, por ejemplo «¿Qué hay en hierba?». Lo hice yo en la tarea 7. Cerrado el 21/12/2026 en tools/gen_escenas.py con la forma «Mira: hierba. ¿Qué hay ahí?»; comprobado con tools/check_escenas.py y leyendo escenas_curso_2_3.json.
 · 18/12/2026. Unidades del mes que citaban palabras que ya no estaban en las listas: cerrado el 20/12/2026, tools/check_unidades.py --estricto da 50 de 50.
 · 18/12/2026. Ocho microcuentos de 4 a 6 años con palabras que ya no eran del núcleo: cerrado el 20/12/2026, tools/check_microcuentos.py --estricto da 40 de 40.
 · 20/12/2026. 191 preguntas de las escenas decían «Look! Touch the X.» con un verbo o un adjetivo (Touch the sit down, Touch the tall), que no es inglés: corregidas el mismo día según el tipo de palabra (tools/escenas/corregir_toca.py --check, en tools/generadores_al_dia.sh).
