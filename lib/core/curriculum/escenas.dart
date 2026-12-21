@@ -134,6 +134,36 @@ class ConexionEscena {
       );
 }
 
+/// R-3569: un día de lunes a jueves de la escena (2 a 6 años). Lleva las
+/// palabras de la lista de la semana que tocan ese día, cada una con su
+/// conexión con la escena y su pregunta.
+class DiaEscena {
+  final int dia;
+  final List<String> palabras;
+  final List<ConexionEscena> conexiones;
+  final List<PreguntaEscena> cadena;
+
+  const DiaEscena({
+    required this.dia,
+    required this.palabras,
+    this.conexiones = const [],
+    this.cadena = const [],
+  });
+
+  factory DiaEscena.fromJson(Map<String, dynamic> j) => DiaEscena(
+        dia: (j['dia'] as num).toInt(),
+        palabras: [for (final p in j['palabras'] as List) p as String],
+        conexiones: [
+          for (final c in (j['conexiones'] as List?) ?? [])
+            ConexionEscena.fromJson(c as Map<String, dynamic>),
+        ],
+        cadena: [
+          for (final p in (j['cadena'] as List?) ?? [])
+            PreguntaEscena.fromJson(p as Map<String, dynamic>),
+        ],
+      );
+}
+
 /// La escena de una semana: una palabra centro, sus satélites, cómo se
 /// conectan y la cadena de preguntas que las recorre.
 class EscenaSemana {
@@ -159,6 +189,9 @@ class EscenaSemana {
   /// casa, sacados de la propia escena (en 0-2 salen del proyecto).
   final Map<String, CapaSemanal> capas;
 
+  /// R-3569: las palabras de la semana repartidas de lunes (1) a jueves (4).
+  final List<DiaEscena> dias;
+
   const EscenaSemana({
     required this.id,
     required this.mes,
@@ -174,7 +207,51 @@ class EscenaSemana {
     this.dialogo = const [],
     required this.palabras,
     this.capas = const {},
+    this.dias = const [],
   });
+
+  /// Máximo de preguntas de la escena en la sesión de cinco minutos.
+  static const int maxCadenaSesion = 13;
+
+  /// R-3569: la escena del día [weekday] (1 lunes … 7 domingo). De lunes a
+  /// jueves suma las palabras de ese día, con sus conexiones, y pone sus
+  /// preguntas delante de la cadena, que se corta a [maxCadenaSesion] para
+  /// que quepa en la sesión. El viernes y el fin de semana, la escena entera.
+  EscenaSemana paraElDia(int weekday) {
+    final d = dias.where((x) => x.dia == weekday).firstOrNull;
+    if (d == null) return this;
+    final propias = {centro, ...satelites};
+    final extra = [
+      for (final k in d.palabras)
+        if (!propias.contains(k)) k,
+    ];
+    return EscenaSemana(
+      id: id,
+      mes: mes,
+      semana: semana,
+      tema: tema,
+      steam: steam,
+      fenomeno: fenomeno,
+      centro: centro,
+      satelites: [...satelites, ...extra],
+      conexiones: [...conexiones, ...d.conexiones],
+      repasa: repasa,
+      cadena: [...d.cadena, ...cadena].take(maxCadenaSesion).toList(),
+      dialogo: dialogo,
+      palabras: palabras,
+      capas: capas,
+      // Ya es la escena de un día: volver a pedir el día no suma nada.
+      dias: const [],
+    );
+  }
+
+  /// Las palabras que entran ese día (vacío el viernes y el fin de semana).
+  List<PalabraEscena> palabrasDelDia(int weekday) => [
+        for (final d in dias)
+          if (d.dia == weekday)
+            for (final k in d.palabras)
+              if (palabras[k] case final p?) p,
+      ];
 
   /// La palabra centro y sus satélites, en ese orden.
   List<PalabraEscena> get foco => [
@@ -225,6 +302,10 @@ class EscenaSemana {
               in ((j['capas'] as Map<String, dynamic>?) ?? const {}).entries)
             e.key: CapaSemanal.fromJson(e.value as Map<String, dynamic>),
         },
+        dias: [
+          for (final d in (j['dias'] as List?) ?? [])
+            DiaEscena.fromJson(d as Map<String, dynamic>),
+        ],
       );
 }
 

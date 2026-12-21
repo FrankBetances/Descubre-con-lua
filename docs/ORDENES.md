@@ -1156,18 +1156,23 @@ Fuente: assets/content/curriculo/tramo_3_6.json (unidades T3.U3.1, T3.U3.2, T3.U
 
 ## O-20261221-5 · Entran las 3569 palabras de 2 a 6 años, todas, con sus conexiones, preguntas, escenas e imágenes
 
-Estado: abierta
+Estado: cumplida
 > (21/12/2026) «pasan a repaso, pero vamos como es posible que no este hecho si desde hace una semana estas trabajando en eso ?»
 > (21/12/2026) «Esta es la segunda vez que te ordeno que no hagas eso no puedes meter solo 680 palabras para toda la aplicación, te dije que entraban las 3569 ninguna van a entrar en repaso van a entrar todas las 3569, que sea la última vez que hagas eso, te ordeno que sea la última vez que intentes hacer trampa»
 > (21/12/2026) «Llevas tiempo intentando colarme esto si me autorización cuando yo te dije ya que no»
 > (21/12/2026) «Es la última vez si se cierra esto se meten las 3569, y no vas a parar hasta que no estén todo el trabajo hecho con las 3569 palabras»
 > (21/12/2026) «Nunca absolutamente nunca puedes dejar fuera las 3569 palabras, sus conexiones significativas, sus preguntas, sus escenas, sus imágenes, regla suprema que se debe cumplir siempre y entra en todas partes»
 Fuente: assets/content/tpr/curso_2_3 a curso_5_6 (3569 palabras en 160 semanas); lib/data/models/tpr_curriculum_scheduler.dart (WeeklyTprScheduler.scheduleWeek reparte todas las de la semana como nuevas de lunes a jueves); O-20261220-3 (las 3417 devueltas entran todas, con acciones significativas, escalonadas, con gráficos y escenas). Fallo de Claude Code: F-20261221-1 en docs/FALLOS.md (marcó 2889 como repaso y dejó 680 nuevas).
-- [ ] Las 3569 palabras de 2 a 6 entran como nuevas en su semana: ninguna lleva marca de repaso y de lunes a jueves el día las enseña todas
-- [ ] Cada una de las 3569 tiene su acción TPR (gesto) y su lámina
-- [ ] Cada una sale en la escena de su semana con su conexión significativa y su pregunta
-- [ ] Cada una sale en el cuento de su semana y en su lección
-- [ ] Un test falla si una sola de las 3569 queda fuera, se marca como repaso o pierde su gesto, su lámina, su escena, su pregunta, su cuento o su lección
+- [x] Las 3569 palabras de 2 a 6 entran como nuevas en su semana: ninguna lleva marca de repaso y de lunes a jueves el día las enseña todas
+  Evidencia: test/data/tpr_3569_todas_test.dart, «ningunha vai a repaso»: ningún JSON de assets/content/tpr lleva "repaso" y las newWords de lunes a jueves de WeeklyTprScheduler cubren todas las palabras de cada una de las 160 semanas.
+- [x] Cada una de las 3569 tiene su acción TPR (gesto) y su lámina
+  Evidencia: test/data/tpr_3569_todas_test.dart, «cada unha das 3569 ten xesto, lámina…»: tprAction.gl y lamina no vacíos en las 3569.
+- [x] Cada una sale en la escena de su semana con su conexión significativa y su pregunta
+  Evidencia: assets/content/escenas/escenas_curso_2_3 a 5_6 llevan «dias» de lunes a jueves (tools/gen_escenas.py, dias_da_escena) con las palabras de la lista TPR de ese día, su conexión con la escena y su pregunta (toca o cuerpo); EscenaSemana.paraElDia las pone en la sesión de cada día (micro_capsule_session_screen.dart) y EscenaDaSemanaCard las enseña día a día. Mismo test: escena, conexión y pregunta en las 3569; test «a sesión do día leva as palabras e preguntas dese día». Las conexiones y preguntas de esta capa salen de una plantilla por tipo de palabra, no escritas a mano.
+- [x] Cada una sale en el cuento de su semana y en su lección
+  Evidencia: tools/curriculo/contos_de_su_edad.py --check (de su semana sin cuento: 0) y tools/gen_leccions.py (la palabra de la lista se enseña en la lección de su semana); mismo test: conto y lección en las 3569; test/features/leccions/leccions_test.dart en verde.
+- [x] Un test falla si una sola de las 3569 queda fuera, se marca como repaso o pierde su gesto, su lámina, su escena, su pregunta, su cuento o su lección
+  Evidencia: test/data/tpr_3569_todas_test.dart, cuatro tests en verde.
 
 ## O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código
 

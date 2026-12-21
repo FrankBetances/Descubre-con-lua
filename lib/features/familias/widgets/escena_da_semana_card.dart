@@ -186,6 +186,48 @@ class EscenaDaSemanaCard extends StatelessWidget {
                 ),
               ),
             ),
+          // R-3569: todas las palabras de la semana, por día, con su conexión
+          // y su pregunta; la sesión de cada día las trabaja dentro de esta
+          // escena.
+          if (escena.dias.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Text(
+              isGl
+                  ? 'TODAS AS PALABRAS DA SEMANA, DÍA A DÍA'
+                  : 'TODAS LAS PALABRAS DE LA SEMANA, DÍA A DÍA',
+              key: const Key('escena_semana_dias'),
+              style: kicker,
+            ),
+            const SizedBox(height: 4),
+            for (final d in escena.dias)
+              Padding(
+                key: Key('escena_semana_dia_${d.dia}'),
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Text(
+                  '${_nomeDia(d.dia, isGl)}: ${[
+                    for (final k in d.palabras) en(k)
+                  ].join(', ')}',
+                  style: const TextStyle(
+                    fontSize: 14,
+                    color: AppTheme.textPrimary,
+                    height: 1.35,
+                  ),
+                ),
+              ),
+            for (final d in escena.dias)
+              for (final c in d.conexiones)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 2),
+                  child: Text(
+                    '${en(c.de)} ${_tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
+                    style: const TextStyle(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                      color: AppTheme.textSecondary,
+                    ),
+                  ),
+                ),
+          ],
           // O-20261217-3: el diálogo de Lúa, paso a paso, como el proyecto
           // de 0-2: de lo que ya sabe a llevarlo a casa.
           if (conPreguntas && escena.dialogo.isNotEmpty) ...[
@@ -328,3 +370,11 @@ class EscenaDaSemanaCard extends StatelessWidget {
     );
   }
 }
+
+String _nomeDia(int dia, bool isGl) => switch (dia) {
+      1 => isGl ? 'Luns' : 'Lunes',
+      2 => isGl ? 'Martes' : 'Martes',
+      3 => isGl ? 'Mércores' : 'Miércoles',
+      4 => isGl ? 'Xoves' : 'Jueves',
+      _ => isGl ? 'Venres' : 'Viernes',
+    };

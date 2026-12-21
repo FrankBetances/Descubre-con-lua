@@ -552,7 +552,8 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
       activeDailyWords: widget.activeDailyWords,
       cursoTpr: widget.cursoTpr,
       homePlan: widget.homeSessionPlan,
-      escena: widget.escena,
+      // R-3569: cada día de lunes a jueves, la escena con las palabras de ese día.
+      escena: widget.escena?.paraElDia((widget.now ?? DateTime.now()).weekday),
       escenasPrevias: widget.escenasPrevias,
     );
     _startStep(0);

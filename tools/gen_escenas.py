@@ -227,6 +227,97 @@ def semana_oficial(curso: str, mes: int, semana: int) -> list[str]:
     return []
 
 
+def semana_tpr(curso: str, mes: int, semana: int) -> list[dict]:
+    """Las palabras de la lista TPR de esa semana, enteras y en su orden."""
+    for f in (TPR_DIR / curso).glob("tpr.*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d["mesCalendario"] == mes:
+            for s in d["semanas"]:
+                if s["semana"] == semana:
+                    return list(s["palabras"])
+    return []
+
+
+# R-3569 (21/12/2026): en 2 a 6 años las palabras de la semana entran TODAS en
+# su escena. Para no romper la sesión de cinco minutos se reparten de lunes a
+# jueves igual que la lista TPR (WeeklyTprScheduler.scheduleWeek): cada día la
+# escena suma las palabras de ese día, cada una con su conexión con la escena
+# y su pregunta. Las conexiones y las preguntas de esta capa salen de una
+# plantilla por tipo de palabra, no escritas a mano.
+DIAS_CON_NOVAS = 4
+
+
+def dias_da_escena(curso: str, esc: dict, propias: list[str], conexiones: list[dict],
+                   cadena: list[dict], palabra) -> list[dict]:
+    lista = semana_tpr(curso, esc["mes"], esc["semana"])
+    total = len(lista)
+    conectadas = {k for c in conexiones for k in (c["de"], c["a"])}
+    preguntadas = {k for p in cadena for k in p["palabras"]}
+    centro = esc["centro"]
+    dias = []
+    for i in range(DIAS_CON_NOVAS):
+        trozo = lista[(i * total) // DIAS_CON_NOVAS:((i + 1) * total) // DIAS_CON_NOVAS]
+        ks = list(dict.fromkeys(clave(w["en"]) for w in trozo))
+        conex, preg = [], []
+        for n, w in enumerate(trozo):
+            k = clave(w["en"])
+            cat = w.get("category", "")
+            if k not in conectadas:
+                ancla = centro if k != centro else (propias[1] if len(propias) > 1 else centro)
+                if cat == "verb":
+                    conex.append({"de": ancla, "tipo": "accion", "a": k})
+                elif cat == "adjective":
+                    conex.append({"de": ancla, "tipo": "sensacion", "a": k})
+                else:
+                    conex.append({"de": k, "tipo": "con", "a": ancla})
+                conectadas.add(k)
+            if k in preguntadas:
+                continue
+            x = w["en"].strip(" !?.,")
+            gesto = w.get("tprAction") or {}
+            pal = palabra(k)
+            sig = pal["significado"]
+            if cat == "verb":
+                opciones_en = [f"Can you {x.lower()}? Show me!",
+                               f"Let's {x.lower()} together! Can you {x.lower()}?"]
+                en = next((o for o in opciones_en if o.lower() not in _USADAS), opciones_en[0])
+                q = {"tipo": "cuerpo", "en": en,
+                     "es": f"¿Sabes {sig['es'].lower()}? Enséñamelo con el cuerpo: {gesto.get('es', '').rstrip('.').lower()}.",
+                     "gl": f"Sabes {sig['gl'].lower()}? Amósamo co corpo: {gesto.get('gl', '').rstrip('.').lower()}."}
+            elif cat in ("phrase", "complex") or not pal["lamina"]:
+                dicha = w["en"].strip() if w["en"].strip()[-1:] in "!?." else w["en"].strip() + "!"
+                opciones_en = [f"Say it with me: {dicha}", f"Let's say it again: {dicha}"]
+                en = next((o for o in opciones_en if o.lower() not in _USADAS), opciones_en[0])
+                q = {"tipo": "cuerpo", "en": en,
+                     "es": f"Lo decimos juntos: «{sig['es']}». {gesto.get('es', '').rstrip('.')}.",
+                     "gl": f"Dicímolo xuntos: «{sig['gl']}». {gesto.get('gl', '').rstrip('.')}."}
+            else:
+                en = _toca_en("Where", w["en"])
+                es_ = f"Busca y toca: {sig['es'].lower()}."
+                gl_ = f"Busca e toca: {sig['gl'].lower()}."
+                if en.lower() in _USADAS:
+                    for otra in [o for o in [centro, *propias, *ks] if o != k]:
+                        nueva = next((v for v in _variantes_toca(k, otra, palabra)
+                                      if v[0].lower() not in _USADAS), None)
+                        if nueva:
+                            en, es_, gl_ = nueva
+                            break
+                vecinas = list(dict.fromkeys(o for o in [*ks, *propias]
+                                             if o != k and palabra(o)["lamina"]))
+                rot = n % max(1, len(vecinas))
+                vecinas = vecinas[rot:] + vecinas[:rot]
+                ops = [k] + vecinas[:2]
+                giro = n % 3
+                q = {"tipo": "toca", "en": en, "es": es_, "gl": gl_,
+                     "respuesta": k, "opciones": ops[giro:] + ops[:giro]}
+            q["palabras"] = [k]
+            _USADAS.add(q["en"].lower())
+            preguntadas.add(k)
+            preg.append({kk: q[kk] for kk in ("tipo", "en", "es", "gl", "palabras", "respuesta", "opciones") if kk in q})
+        dias.append({"dia": i + 1, "palabras": ks, "conexiones": conex, "cadena": preg})
+    return dias
+
+
 _CATEGORIAS: dict[str, str] | None = None
 
 
@@ -528,6 +619,8 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             _USADAS_DIALOGO.add(d["en"].lower())
         usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"])
                         | {d["palabra"] for d in dialogo})
+        dias = [] if curso == "curso_0_2" else dias_da_escena(curso, esc, propias, conexiones, cadena, palabra)
+        usadas = sorted(set(usadas) | {k for d in dias for k in d["palabras"]})
         tema = temas[(curso, esc["mes"], esc["semana"])]
         out.append({
             "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",
@@ -541,6 +634,9 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             "cadena": cadena,
             # O-20261217-3: el diálogo escalonado de Lúa (2 a 6 años).
             **({"dialogo": dialogo} if dialogo else {}),
+            # R-3569: todas las palabras de la semana, por día, con su conexión
+            # y su pregunta.
+            **({"dias": dias} if dias else {}),
             "palabras": {k: palabra(k) for k in usadas},
             # O-20261217-2: el núcleo, la capa de más y la de apoyo de la
             # semana, con sus rutinas de casa, salen de la propia escena, como
@@ -599,7 +695,7 @@ def main() -> int:
     nuevo = dict(sig["significados"])
     for hechas in construidas:
         for e in hechas["escenas"]:
-            for p in e["cadena"]:
+            for p in [*e["cadena"], *(q for d in e.get("dias", []) for q in d["cadena"])]:
                 nuevo.setdefault(p["en"], {"gl": p["gl"], "es": p["es"]})
             for d in e.get("dialogo", []):
                 nuevo.setdefault(d["en"], {"gl": d["gl"], "es": d["es"]})

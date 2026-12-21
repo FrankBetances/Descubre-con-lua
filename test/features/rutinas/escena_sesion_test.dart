@@ -148,7 +148,9 @@ void main() {
     tester.view.devicePixelRatio = 1.0;
     addTearDown(tester.view.reset);
 
-    final escena = escenas.da(11, 1)!;
+    // R-3569: el lunes la sesión trabaja la escena con las palabras del lunes.
+    final lunes = DateTime(2026, 11, 2);
+    final escena = escenas.da(11, 1)!.paraElDia(lunes.weekday);
     final curso = programa.curso('curso_4_5')!;
     final plan = TprImportanceRepetitionEngine.buildDailySession(
       curso: curso,
@@ -179,6 +181,7 @@ void main() {
           cursoTpr: curso,
           homeSessionPlan: plan,
           timerController: ctrl,
+          now: lunes,
           escena: escena,
           escenasPrevias: escenas.anterioresA(escena),
         ),
