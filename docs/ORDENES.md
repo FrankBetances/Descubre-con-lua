@@ -1194,6 +1194,17 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [ ] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia:
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz
+Estado: abierta
+> (22/12/2026) «acabo de ver el build de android es un gb es demasiado, se supone que lo reducirías»
+>
+> (22/12/2026) «te habia puesto una alerta del playstore que me advertía que si era mayor de 500 mb no podria subirlo, no esta en tus notas ?»
+Fuente: docs/ORDENES.md (O-20261217-4, el aviso de Google Play sobre los 500 MB); assets/voice y assets/voice_pack (1120 MB de grabaciones en AAC, de los 1211 MB del AAB del run 51036504843).
+- [ ] El AAB entero pesa menos de 500 MB y el CI falla si pasa · evidencia:
+- [ ] El APK de pruebas pesa menos de 650 MB y lleva las 81253 voces · evidencia:
+- [ ] Las eses y las efes no se apagan: ninguna franja de la voz cambia más de 2 dB frente a la original · evidencia:
+- [ ] Frank oye las voces en su Android y las da por buenas · evidencia:
+
 ## O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build
 
 Estado: abierta

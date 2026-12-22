@@ -40,13 +40,21 @@ def _info(nome: str, compresion: int) -> zipfile.ZipInfo:
     return i
 
 
+def _datos(ze: zipfile.ZipFile, i: zipfile.ZipInfo, voz: Path | None) -> bytes:
+    # O-20261222-4: las voces inglesas salen de la carpeta, ya en Opus
+    # (tools/voces_android.py), y no del APK, que se compiló antes de convertir.
+    if voz and i.filename.startswith(VOZ) and i.filename.endswith(".m4a"):
+        return (voz / i.filename[len(VOZ):]).read_bytes()
+    return ze.read(i)
+
+
 def _e_sinatura(nome: str) -> bool:
     return nome.startswith("META-INF/") and (
         nome.endswith((".SF", ".RSA", ".DSA", ".EC")) or nome == "META-INF/MANIFEST.MF"
     )
 
 
-def construir(entrada: Path, saida: Path, paquete: Path) -> None:
+def construir(entrada: Path, saida: Path, paquete: Path, voz: Path | None = None) -> None:
     indice: list[str] = []
     banco = bytearray()
     n_banco = 0
@@ -64,7 +72,7 @@ def construir(entrada: Path, saida: Path, paquete: Path) -> None:
         for i in ze.infolist():
             if _e_sinatura(i.filename):
                 continue
-            datos = ze.read(i)
+            datos = _datos(ze, i, voz)
             if i.filename.startswith(VOZ) and i.filename.endswith(".m4a"):
                 if len(banco) + len(datos) > TOPE_BANCO:
                     pechar()
@@ -78,7 +86,7 @@ def construir(entrada: Path, saida: Path, paquete: Path) -> None:
             zs.writestr(_info(PAQUETE + f.name, zipfile.ZIP_STORED), f.read_bytes())
 
 
-def comprobar(entrada: Path, saida: Path, paquete: Path) -> list[str]:
+def comprobar(entrada: Path, saida: Path, paquete: Path, voz: Path | None = None) -> list[str]:
     fallos: list[str] = []
     with zipfile.ZipFile(entrada) as ze, zipfile.ZipFile(saida) as zs:
         nomes = zs.namelist()
@@ -106,7 +114,7 @@ def comprobar(entrada: Path, saida: Path, paquete: Path) -> list[str]:
                 sae = bancos[b][pos:pos + tam] if b else b""
             else:
                 sae = zs.read(nome) if nome in zs.NameToInfo else None
-            if sae != ze.read(i):
+            if sae != _datos(ze, i, voz):
                 fallos.append(f"{nome}: falta o no es idéntico")
         ficheiros = sorted(paquete.glob("*.m4a"))
         for f in ficheiros:
@@ -161,8 +169,9 @@ def main() -> int:
         return autotest()
     entrada, saida = Path(sys.argv[1]), Path(sys.argv[2])
     paquete = Path(sys.argv[3]) if len(sys.argv) > 3 else RAIZ / "assets" / "voice_pack"
-    construir(entrada, saida, paquete)
-    fallos = comprobar(entrada, saida, paquete)
+    voz = RAIZ / "assets" / "voice"
+    construir(entrada, saida, paquete, voz)
+    fallos = comprobar(entrada, saida, paquete, voz)
     for f in fallos[:20]:
         print("FALLO: " + f)
     return 1 if fallos else 0

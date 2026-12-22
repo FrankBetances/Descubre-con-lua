@@ -237,6 +237,7 @@ run_gate "every locution has a recording" python3 tools/check_voice_coverage.py
 # los veía: un fichero de más no es una locución de menos.
 run_gate "no recording left over from content that is gone" \
   python3 tools/prune_voice_assets.py --check
+run_gate "Android voices in Opus keep the voice and fit in 500 MB (O-20261222-4)" python3 tools/voces_android.py --medir 240
 run_gate "no recording peaks near full scale" python3 tools/check_voice_levels.py
 run_gate "manual PDF and Word match their source" python3 tools/check_manual_build.py
 # --offline: la mitad de red vive en su propio workflow, por calendario. Entre

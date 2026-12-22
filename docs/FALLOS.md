@@ -339,3 +339,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: el run 51036172007 de main (22/12/2026, 10:38 UTC) no llegó a dar un solo paso: GitHub no tuvo un Mac libre en 15 minutos y lo canceló. Claude Code vigilaba los Gates de main y no el build de iOS, y Frank preguntó por qué no veía nada en TestFlight.
 - Causa raíz: tools/subir_a_main.sh acababa mirando solo los Gates; nadie miraba el build de iOS ni lo relanzaba cuando el fallo era de GitHub y no del código.
 - Guarda: tools/vigilar_ios.sh, que lanza tools/subir_a_main.sh en cada subida: espera el build hasta TestFlight, lo relanza si GitHub no dio máquina y dice en qué paso falló si el fallo es del código.
+
+## F-20261222-5 · El build de Android llegó a 1,2 GB y Frank lo vio antes de que se le dijera
+- Qué pasó: Frank avisó el 17/12/2026 del límite de 500 MB de Google Play. Claude Code sacó las voces gallegas y castellanas a un paquete aparte y dio el peso por resuelto; el total siguió creciendo con cada voz nueva hasta 1211 MB (AAB) y 1272 MB (APK), y no se lo dijo.
+- Causa raíz: el tope solo miraba el módulo base. Nadie medía el AAB entero, y las voces iban en AAC a 48 kbps.
+- Guarda: tools/voces_android.py (en tools/gates.sh: falla si el AAB previsto pasa de 500 MB o si la voz cambia) y .github/workflows/ci.yml (mide el AAB entero y falla por encima de 500 MB)

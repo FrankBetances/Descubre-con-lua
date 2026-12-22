@@ -76,7 +76,7 @@ jobs:
     # O-20261202-1 (F-20261202-1): un run bueno ya tarda unos 35 minutos (los
     # gates, 20-27); con 40 de techo, un día de red lenta lo cancelaba. Cada
     # paso de red o de bundletool tiene además su propio límite.
-    timeout-minutes: 85
+    timeout-minutes: 110
 
     env:
       HAS_SIGNING_SECRETS: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 != '' }}
@@ -147,7 +147,7 @@ jobs:
 
       - name: Install the content gates' dependencies
         # pyyaml: lo lee tools/check_ci_timeouts.py (F-20261202-1).
-        run: pip install numpy Pillow pyyaml
+        run: pip install numpy Pillow pyyaml av
 
       # F-20261126-12: lo generado desfasado sale en rojo en un minuto, antes
       # de compilar nada, en vez de al final de veinticinco minutos de gates.
@@ -231,6 +231,21 @@ jobs:
 
       - name: Run the gates
         run: ./tools/gates.sh ${{ env.PERMISO_BUILD != 'si' && '--fast' || '' }}
+
+      # O-20261222-4: Android lleva las mismas voces en Opus, a un tercio del
+      # peso. Se convierten aquí, en la copia del servidor: el repositorio no
+      # cambia. Lo ya convertido se guarda para el siguiente run.
+      - name: Voces ya convertidas en runs anteriores
+        if: env.PERMISO_BUILD == 'si'
+        uses: actions/cache@v4
+        with:
+          path: ~/voces_opus
+          key: voces-opus-16-${{ hashFiles('voice-corpus.json') }}
+          restore-keys: voces-opus-16-
+      - name: Voces de Android en Opus
+        if: env.PERMISO_BUILD == 'si'
+        timeout-minutes: 40
+        run: python3 tools/voces_android.py --en-el-servidor | tee -a "$GITHUB_STEP_SUMMARY"
 
       # El APK que firma la clave de depuración es indistinguible a simple vista
       # del que firma la de release, y Play lo rechaza en la subida, no antes.
@@ -389,6 +404,13 @@ jobs:
           echo "Módulo base en el AAB: $((base / 1048576)) MB (tope de Play: 500 MB)" >> "$GITHUB_STEP_SUMMARY"
           if [ "$base" -gt 471859200 ]; then
             echo "::error::El módulo base del AAB pesa $((base / 1048576)) MB; Play no deja pasar de 500 MB."
+            exit 1
+          fi
+          # O-20261222-4: y el AAB entero, voces incluidas, no pasa de 500 MB.
+          todo=$(stat -c %s "$aab")
+          echo "AAB entero: $((todo / 1048576)) MB (tope: 500 MB)" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$todo" -gt 524288000 ]; then
+            echo "::error::El AAB pesa $((todo / 1048576)) MB, más de 500 MB."
             exit 1
           fi
           timeout 600 java -Xmx4g -jar build/bundletool.jar build-apks --bundle="$aab" \
