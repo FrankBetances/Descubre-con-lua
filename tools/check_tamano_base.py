@@ -18,7 +18,10 @@ from pathlib import Path
 import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
-UMBRAL = 420 * 1024 * 1024
+# 440 y no 420 desde el 22/12/2026: el tope de 440 ya estaba escrito para el día
+# en que todas las voces inglesas estuvieran grabadas, y ese día es hoy (81253 de
+# 81253). ci.yml mide además el AAB de verdad y lo tumba a 450 MB.
+UMBRAL = 440 * 1024 * 1024
 # O-20261217-4: con las voces inglesas que aún faltan por sintetizar (van al
 # módulo base) el total no puede pasar de aquí; ci.yml tumba el AAB real a 450 MB.
 UMBRAL_PROYECTADO = 440 * 1024 * 1024
