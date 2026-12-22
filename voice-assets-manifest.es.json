@@ -2,9 +2,9 @@
  "lang": "es",
  "voice": "Sharvard (femenina) · rhasspy/piper-voices",
  "peakDbfs": -3.0,
- "entries": 24407,
- "totalBytes": 337327446,
- "totalSeconds": 60178.8,
+ "entries": 24645,
+ "totalBytes": 339821271,
+ "totalSeconds": 60610.73,
  "files": [
   {
    "id": "es_slow_1f518b1d_4",
@@ -637,12 +637,6 @@
    "bytes": 9945
   },
   {
-   "id": "es_tutor_00f168e0_26",
-   "file": "es_tutor_00f168e0_26.m4a",
-   "seconds": 1.58,
-   "bytes": 9155
-  },
-  {
    "id": "es_tutor_00f2202f_45",
    "file": "es_tutor_00f2202f_45.m4a",
    "seconds": 2.54,
@@ -881,6 +875,12 @@
    "file": "es_tutor_015cf783_41.m4a",
    "seconds": 2.38,
    "bytes": 13349
+  },
+  {
+   "id": "es_tutor_015d2ade_35",
+   "file": "es_tutor_015d2ade_35.m4a",
+   "seconds": 1.96,
+   "bytes": 11156
   },
   {
    "id": "es_tutor_01660136_6",
@@ -1169,6 +1169,12 @@
    "file": "es_tutor_01dd175f_3.m4a",
    "seconds": 0.33,
    "bytes": 2722
+  },
+  {
+   "id": "es_tutor_01dd45ca_46",
+   "file": "es_tutor_01dd45ca_46.m4a",
+   "seconds": 2.5,
+   "bytes": 13870
   },
   {
    "id": "es_tutor_01dd761b_22",
@@ -1667,6 +1673,12 @@
    "file": "es_tutor_02c99024_14.m4a",
    "seconds": 0.94,
    "bytes": 5937
+  },
+  {
+   "id": "es_tutor_02c9db4b_50",
+   "file": "es_tutor_02c9db4b_50.m4a",
+   "seconds": 3.12,
+   "bytes": 17100
   },
   {
    "id": "es_tutor_02ca9435_79",
@@ -3073,6 +3085,12 @@
    "bytes": 13580
   },
   {
+   "id": "es_tutor_0502e252_43",
+   "file": "es_tutor_0502e252_43.m4a",
+   "seconds": 2.53,
+   "bytes": 14116
+  },
+  {
    "id": "es_tutor_05033d87_4",
    "file": "es_tutor_05033d87_4.m4a",
    "seconds": 0.39,
@@ -3367,6 +3385,12 @@
    "bytes": 17492
   },
   {
+   "id": "es_tutor_056df60c_14",
+   "file": "es_tutor_056df60c_14.m4a",
+   "seconds": 0.82,
+   "bytes": 5418
+  },
+  {
    "id": "es_tutor_056ecca6_14",
    "file": "es_tutor_056ecca6_14.m4a",
    "seconds": 0.93,
@@ -3539,6 +3563,12 @@
    "file": "es_tutor_05bee287_14.m4a",
    "seconds": 1.04,
    "bytes": 6681
+  },
+  {
+   "id": "es_tutor_05c3a2e3_14",
+   "file": "es_tutor_05c3a2e3_14.m4a",
+   "seconds": 0.89,
+   "bytes": 5685
   },
   {
    "id": "es_tutor_05cd2614_21",
@@ -3911,6 +3941,12 @@
    "file": "es_tutor_0673fde5_15.m4a",
    "seconds": 1.15,
    "bytes": 7036
+  },
+  {
+   "id": "es_tutor_06746385_10",
+   "file": "es_tutor_06746385_10.m4a",
+   "seconds": 0.71,
+   "bytes": 4815
   },
   {
    "id": "es_tutor_0678e855_71",
@@ -4801,6 +4837,12 @@
    "bytes": 13950
   },
   {
+   "id": "es_tutor_07fafe90_12",
+   "file": "es_tutor_07fafe90_12.m4a",
+   "seconds": 0.81,
+   "bytes": 5425
+  },
+  {
    "id": "es_tutor_07ff4d4e_96",
    "file": "es_tutor_07ff4d4e_96.m4a",
    "seconds": 5.11,
@@ -4901,6 +4943,12 @@
    "file": "es_tutor_08201055_41.m4a",
    "seconds": 2.68,
    "bytes": 14888
+  },
+  {
+   "id": "es_tutor_082084c5_37",
+   "file": "es_tutor_082084c5_37.m4a",
+   "seconds": 2.14,
+   "bytes": 12054
   },
   {
    "id": "es_tutor_0822b040_42",
@@ -5821,12 +5869,6 @@
    "bytes": 3318
   },
   {
-   "id": "es_tutor_09a6e729_26",
-   "file": "es_tutor_09a6e729_26.m4a",
-   "seconds": 1.49,
-   "bytes": 8738
-  },
-  {
    "id": "es_tutor_09a7ecde_83",
    "file": "es_tutor_09a7ecde_83.m4a",
    "seconds": 4.82,
@@ -6427,6 +6469,12 @@
    "bytes": 13133
   },
   {
+   "id": "es_tutor_0a9bdd9e_11",
+   "file": "es_tutor_0a9bdd9e_11.m4a",
+   "seconds": 0.7,
+   "bytes": 4643
+  },
+  {
    "id": "es_tutor_0a9cce56_18",
    "file": "es_tutor_0a9cce56_18.m4a",
    "seconds": 1.24,
@@ -6563,6 +6611,12 @@
    "file": "es_tutor_0adb00bd_21.m4a",
    "seconds": 1.49,
    "bytes": 8699
+  },
+  {
+   "id": "es_tutor_0adb1ce6_48",
+   "file": "es_tutor_0adb1ce6_48.m4a",
+   "seconds": 2.62,
+   "bytes": 14653
   },
   {
    "id": "es_tutor_0ae73d3f_34",
@@ -6895,6 +6949,12 @@
    "bytes": 4019
   },
   {
+   "id": "es_tutor_0b724648_49",
+   "file": "es_tutor_0b724648_49.m4a",
+   "seconds": 2.77,
+   "bytes": 15451
+  },
+  {
    "id": "es_tutor_0b78cf57_43",
    "file": "es_tutor_0b78cf57_43.m4a",
    "seconds": 2.57,
@@ -7153,6 +7213,12 @@
    "bytes": 18192
   },
   {
+   "id": "es_tutor_0bfb0289_52",
+   "file": "es_tutor_0bfb0289_52.m4a",
+   "seconds": 2.87,
+   "bytes": 15814
+  },
+  {
    "id": "es_tutor_0bfcd8f4_28",
    "file": "es_tutor_0bfcd8f4_28.m4a",
    "seconds": 1.6,
@@ -7187,12 +7253,6 @@
    "file": "es_tutor_0c07456a_17.m4a",
    "seconds": 1.1,
    "bytes": 6794
-  },
-  {
-   "id": "es_tutor_0c09299a_12",
-   "file": "es_tutor_0c09299a_12.m4a",
-   "seconds": 0.89,
-   "bytes": 5808
   },
   {
    "id": "es_tutor_0c0ac637_9",
@@ -7481,6 +7541,12 @@
    "file": "es_tutor_0c777dfa_20.m4a",
    "seconds": 1.16,
    "bytes": 7090
+  },
+  {
+   "id": "es_tutor_0c7c8642_14",
+   "file": "es_tutor_0c7c8642_14.m4a",
+   "seconds": 0.84,
+   "bytes": 5435
   },
   {
    "id": "es_tutor_0c7ca7d4_48",
@@ -9457,6 +9523,18 @@
    "bytes": 17008
   },
   {
+   "id": "es_tutor_0ffe4681_32",
+   "file": "es_tutor_0ffe4681_32.m4a",
+   "seconds": 1.81,
+   "bytes": 10401
+  },
+  {
+   "id": "es_tutor_0fff05f2_11",
+   "file": "es_tutor_0fff05f2_11.m4a",
+   "seconds": 0.64,
+   "bytes": 4405
+  },
+  {
    "id": "es_tutor_1001a10f_44",
    "file": "es_tutor_1001a10f_44.m4a",
    "seconds": 2.51,
@@ -10081,6 +10159,12 @@
    "bytes": 10903
   },
   {
+   "id": "es_tutor_111c05bd_31",
+   "file": "es_tutor_111c05bd_31.m4a",
+   "seconds": 1.68,
+   "bytes": 9879
+  },
+  {
    "id": "es_tutor_111cb71f_22",
    "file": "es_tutor_111cb71f_22.m4a",
    "seconds": 1.35,
@@ -10289,12 +10373,6 @@
    "file": "es_tutor_116bb52a_44.m4a",
    "seconds": 2.46,
    "bytes": 13804
-  },
-  {
-   "id": "es_tutor_116d81f3_32",
-   "file": "es_tutor_116d81f3_32.m4a",
-   "seconds": 1.97,
-   "bytes": 11365
   },
   {
    "id": "es_tutor_116e2107_73",
@@ -12715,6 +12793,12 @@
    "bytes": 23909
   },
   {
+   "id": "es_tutor_15ab16b8_45",
+   "file": "es_tutor_15ab16b8_45.m4a",
+   "seconds": 2.57,
+   "bytes": 14494
+  },
+  {
    "id": "es_tutor_15b577d7_37",
    "file": "es_tutor_15b577d7_37.m4a",
    "seconds": 2.21,
@@ -12829,6 +12913,12 @@
    "bytes": 4242
   },
   {
+   "id": "es_tutor_15f60a27_28",
+   "file": "es_tutor_15f60a27_28.m4a",
+   "seconds": 1.71,
+   "bytes": 9879
+  },
+  {
    "id": "es_tutor_15f677c8_51",
    "file": "es_tutor_15f677c8_51.m4a",
    "seconds": 3.11,
@@ -12923,6 +13013,12 @@
    "file": "es_tutor_16156b8e_73.m4a",
    "seconds": 4.4,
    "bytes": 23592
+  },
+  {
+   "id": "es_tutor_1616fca1_28",
+   "file": "es_tutor_1616fca1_28.m4a",
+   "seconds": 1.46,
+   "bytes": 8790
   },
   {
    "id": "es_tutor_16188a8f_25",
@@ -13079,6 +13175,12 @@
    "file": "es_tutor_165f8cc4_16.m4a",
    "seconds": 1.04,
    "bytes": 6525
+  },
+  {
+   "id": "es_tutor_16621369_13",
+   "file": "es_tutor_16621369_13.m4a",
+   "seconds": 0.74,
+   "bytes": 4870
   },
   {
    "id": "es_tutor_1669c27c_49",
@@ -13825,6 +13927,12 @@
    "bytes": 16379
   },
   {
+   "id": "es_tutor_1812500e_54",
+   "file": "es_tutor_1812500e_54.m4a",
+   "seconds": 3.38,
+   "bytes": 18413
+  },
+  {
    "id": "es_tutor_1816739e_22",
    "file": "es_tutor_1816739e_22.m4a",
    "seconds": 1.29,
@@ -14011,6 +14119,12 @@
    "bytes": 20152
   },
   {
+   "id": "es_tutor_1866c90a_10",
+   "file": "es_tutor_1866c90a_10.m4a",
+   "seconds": 0.57,
+   "bytes": 4297
+  },
+  {
    "id": "es_tutor_18678a4a_36",
    "file": "es_tutor_18678a4a_36.m4a",
    "seconds": 2.35,
@@ -14045,12 +14159,6 @@
    "file": "es_tutor_187f7690_18.m4a",
    "seconds": 1.07,
    "bytes": 6530
-  },
-  {
-   "id": "es_tutor_187fee53_23",
-   "file": "es_tutor_187fee53_23.m4a",
-   "seconds": 1.39,
-   "bytes": 8223
   },
   {
    "id": "es_tutor_18806191_12",
@@ -14761,6 +14869,12 @@
    "bytes": 16372
   },
   {
+   "id": "es_tutor_199e6849_31",
+   "file": "es_tutor_199e6849_31.m4a",
+   "seconds": 1.7,
+   "bytes": 9838
+  },
+  {
    "id": "es_tutor_199e708c_89",
    "file": "es_tutor_199e708c_89.m4a",
    "seconds": 4.96,
@@ -14861,6 +14975,12 @@
    "file": "es_tutor_19bc68ac_38.m4a",
    "seconds": 2.16,
    "bytes": 12246
+  },
+  {
+   "id": "es_tutor_19bd72ca_31",
+   "file": "es_tutor_19bd72ca_31.m4a",
+   "seconds": 1.82,
+   "bytes": 10559
   },
   {
    "id": "es_tutor_19c31a51_37",
@@ -15475,6 +15595,12 @@
    "bytes": 3219
   },
   {
+   "id": "es_tutor_1ad10892_45",
+   "file": "es_tutor_1ad10892_45.m4a",
+   "seconds": 2.33,
+   "bytes": 13056
+  },
+  {
    "id": "es_tutor_1ad3be1f_33",
    "file": "es_tutor_1ad3be1f_33.m4a",
    "seconds": 2.25,
@@ -15509,6 +15635,12 @@
    "file": "es_tutor_1adf7a69_65.m4a",
    "seconds": 3.74,
    "bytes": 20439
+  },
+  {
+   "id": "es_tutor_1ae58e09_14",
+   "file": "es_tutor_1ae58e09_14.m4a",
+   "seconds": 0.8,
+   "bytes": 5418
   },
   {
    "id": "es_tutor_1ae6ae24_19",
@@ -15743,6 +15875,12 @@
    "file": "es_tutor_1b3d79e0_44.m4a",
    "seconds": 2.53,
    "bytes": 14216
+  },
+  {
+   "id": "es_tutor_1b3f7c79_12",
+   "file": "es_tutor_1b3f7c79_12.m4a",
+   "seconds": 0.89,
+   "bytes": 5903
   },
   {
    "id": "es_tutor_1b423f6b_34",
@@ -16307,6 +16445,12 @@
    "file": "es_tutor_1c352782_29.m4a",
    "seconds": 1.53,
    "bytes": 8942
+  },
+  {
+   "id": "es_tutor_1c384d31_31",
+   "file": "es_tutor_1c384d31_31.m4a",
+   "seconds": 1.89,
+   "bytes": 10849
   },
   {
    "id": "es_tutor_1c39aa0b_63",
@@ -18199,6 +18343,12 @@
    "bytes": 10424
   },
   {
+   "id": "es_tutor_1f40bc07_10",
+   "file": "es_tutor_1f40bc07_10.m4a",
+   "seconds": 0.72,
+   "bytes": 4906
+  },
+  {
    "id": "es_tutor_1f427933_17",
    "file": "es_tutor_1f427933_17.m4a",
    "seconds": 1.07,
@@ -19033,6 +19183,12 @@
    "bytes": 50764
   },
   {
+   "id": "es_tutor_20cd68e5_48",
+   "file": "es_tutor_20cd68e5_48.m4a",
+   "seconds": 2.83,
+   "bytes": 15594
+  },
+  {
    "id": "es_tutor_20d02d7f_35",
    "file": "es_tutor_20d02d7f_35.m4a",
    "seconds": 2.09,
@@ -19543,6 +19699,12 @@
    "bytes": 13755
   },
   {
+   "id": "es_tutor_21ca8ba2_50",
+   "file": "es_tutor_21ca8ba2_50.m4a",
+   "seconds": 3.0,
+   "bytes": 16685
+  },
+  {
    "id": "es_tutor_21ccd63f_32",
    "file": "es_tutor_21ccd63f_32.m4a",
    "seconds": 1.6,
@@ -19655,6 +19817,12 @@
    "file": "es_tutor_2206821a_43.m4a",
    "seconds": 2.47,
    "bytes": 13993
+  },
+  {
+   "id": "es_tutor_2216b3d4_30",
+   "file": "es_tutor_2216b3d4_30.m4a",
+   "seconds": 1.88,
+   "bytes": 10800
   },
   {
    "id": "es_tutor_22198025_7",
@@ -20503,6 +20671,12 @@
    "bytes": 4985
   },
   {
+   "id": "es_tutor_235ee43f_12",
+   "file": "es_tutor_235ee43f_12.m4a",
+   "seconds": 0.81,
+   "bytes": 5411
+  },
+  {
    "id": "es_tutor_23652d4c_90",
    "file": "es_tutor_23652d4c_90.m4a",
    "seconds": 5.2,
@@ -20647,6 +20821,12 @@
    "bytes": 11287
   },
   {
+   "id": "es_tutor_23acb7d6_14",
+   "file": "es_tutor_23acb7d6_14.m4a",
+   "seconds": 0.81,
+   "bytes": 5478
+  },
+  {
    "id": "es_tutor_23ada7c3_14",
    "file": "es_tutor_23ada7c3_14.m4a",
    "seconds": 0.89,
@@ -20747,6 +20927,12 @@
    "file": "es_tutor_23ecea9e_62.m4a",
    "seconds": 3.38,
    "bytes": 18426
+  },
+  {
+   "id": "es_tutor_23ed3f0d_9",
+   "file": "es_tutor_23ed3f0d_9.m4a",
+   "seconds": 0.72,
+   "bytes": 4876
   },
   {
    "id": "es_tutor_23f11652_30",
@@ -22687,12 +22873,6 @@
    "bytes": 19426
   },
   {
-   "id": "es_tutor_26e71507_27",
-   "file": "es_tutor_26e71507_27.m4a",
-   "seconds": 1.56,
-   "bytes": 9196
-  },
-  {
    "id": "es_tutor_26ee0da5_4",
    "file": "es_tutor_26ee0da5_4.m4a",
    "seconds": 0.42,
@@ -22703,6 +22883,12 @@
    "file": "es_tutor_26f04dcc_15.m4a",
    "seconds": 0.94,
    "bytes": 6085
+  },
+  {
+   "id": "es_tutor_26f083a0_8",
+   "file": "es_tutor_26f083a0_8.m4a",
+   "seconds": 0.49,
+   "bytes": 3828
   },
   {
    "id": "es_tutor_26f2f6f1_66",
@@ -23851,6 +24037,12 @@
    "bytes": 4647
   },
   {
+   "id": "es_tutor_28b29a95_10",
+   "file": "es_tutor_28b29a95_10.m4a",
+   "seconds": 0.57,
+   "bytes": 4046
+  },
+  {
    "id": "es_tutor_28b2e0bb_36",
    "file": "es_tutor_28b2e0bb_36.m4a",
    "seconds": 2.15,
@@ -24469,12 +24661,6 @@
    "bytes": 10224
   },
   {
-   "id": "es_tutor_29bc72d4_24",
-   "file": "es_tutor_29bc72d4_24.m4a",
-   "seconds": 1.61,
-   "bytes": 9435
-  },
-  {
    "id": "es_tutor_29bf29f6_67",
    "file": "es_tutor_29bf29f6_67.m4a",
    "seconds": 3.67,
@@ -24503,6 +24689,12 @@
    "file": "es_tutor_29cb7fc9_18.m4a",
    "seconds": 1.25,
    "bytes": 7646
+  },
+  {
+   "id": "es_tutor_29cd167a_11",
+   "file": "es_tutor_29cd167a_11.m4a",
+   "seconds": 0.68,
+   "bytes": 4670
   },
   {
    "id": "es_tutor_29cf9be2_69",
@@ -24851,6 +25043,12 @@
    "file": "es_tutor_2a6b4e5a_51.m4a",
    "seconds": 3.87,
    "bytes": 21103
+  },
+  {
+   "id": "es_tutor_2a6b6ce0_13",
+   "file": "es_tutor_2a6b6ce0_13.m4a",
+   "seconds": 0.74,
+   "bytes": 4872
   },
   {
    "id": "es_tutor_2a720d5f_33",
@@ -25735,6 +25933,12 @@
    "bytes": 9391
   },
   {
+   "id": "es_tutor_2bf3d997_54",
+   "file": "es_tutor_2bf3d997_54.m4a",
+   "seconds": 3.55,
+   "bytes": 19537
+  },
+  {
    "id": "es_tutor_2bf9ae27_18",
    "file": "es_tutor_2bf9ae27_18.m4a",
    "seconds": 1.31,
@@ -26119,6 +26323,12 @@
    "bytes": 12265
   },
   {
+   "id": "es_tutor_2cac0b62_13",
+   "file": "es_tutor_2cac0b62_13.m4a",
+   "seconds": 0.72,
+   "bytes": 4952
+  },
+  {
    "id": "es_tutor_2cad02ad_11",
    "file": "es_tutor_2cad02ad_11.m4a",
    "seconds": 0.94,
@@ -26263,6 +26473,12 @@
    "bytes": 10148
   },
   {
+   "id": "es_tutor_2ce454c0_37",
+   "file": "es_tutor_2ce454c0_37.m4a",
+   "seconds": 2.05,
+   "bytes": 11677
+  },
+  {
    "id": "es_tutor_2cec3056_30",
    "file": "es_tutor_2cec3056_30.m4a",
    "seconds": 2.28,
@@ -26405,6 +26621,12 @@
    "file": "es_tutor_2d2ea4ef_22.m4a",
    "seconds": 1.67,
    "bytes": 9751
+  },
+  {
+   "id": "es_tutor_2d346e81_30",
+   "file": "es_tutor_2d346e81_30.m4a",
+   "seconds": 1.85,
+   "bytes": 10554
   },
   {
    "id": "es_tutor_2d3e75e5_64",
@@ -27049,6 +27271,12 @@
    "bytes": 12755
   },
   {
+   "id": "es_tutor_2e8571ce_53",
+   "file": "es_tutor_2e8571ce_53.m4a",
+   "seconds": 2.84,
+   "bytes": 15813
+  },
+  {
    "id": "es_tutor_2e87492b_19",
    "file": "es_tutor_2e87492b_19.m4a",
    "seconds": 1.39,
@@ -27607,12 +27835,6 @@
    "bytes": 12294
   },
   {
-   "id": "es_tutor_2fb9a493_31",
-   "file": "es_tutor_2fb9a493_31.m4a",
-   "seconds": 2.24,
-   "bytes": 12648
-  },
-  {
    "id": "es_tutor_2fbdf763_78",
    "file": "es_tutor_2fbdf763_78.m4a",
    "seconds": 4.06,
@@ -27893,6 +28115,12 @@
    "file": "es_tutor_30421a67_4.m4a",
    "seconds": 0.37,
    "bytes": 3016
+  },
+  {
+   "id": "es_tutor_304a95dd_42",
+   "file": "es_tutor_304a95dd_42.m4a",
+   "seconds": 2.36,
+   "bytes": 13212
   },
   {
    "id": "es_tutor_304c50f9_58",
@@ -29053,6 +29281,12 @@
    "bytes": 16273
   },
   {
+   "id": "es_tutor_325331ac_49",
+   "file": "es_tutor_325331ac_49.m4a",
+   "seconds": 2.88,
+   "bytes": 15827
+  },
+  {
    "id": "es_tutor_3253cd35_67",
    "file": "es_tutor_3253cd35_67.m4a",
    "seconds": 4.11,
@@ -29135,6 +29369,12 @@
    "file": "es_tutor_326b7c21_48.m4a",
    "seconds": 2.68,
    "bytes": 14840
+  },
+  {
+   "id": "es_tutor_326bca34_10",
+   "file": "es_tutor_326bca34_10.m4a",
+   "seconds": 0.64,
+   "bytes": 4428
   },
   {
    "id": "es_tutor_3272cd26_7",
@@ -29341,6 +29581,12 @@
    "bytes": 13445
   },
   {
+   "id": "es_tutor_32c80716_10",
+   "file": "es_tutor_32c80716_10.m4a",
+   "seconds": 0.7,
+   "bytes": 4631
+  },
+  {
    "id": "es_tutor_32c8d4e2_44",
    "file": "es_tutor_32c8d4e2_44.m4a",
    "seconds": 2.55,
@@ -29531,6 +29777,12 @@
    "file": "es_tutor_3307835d_58.m4a",
    "seconds": 3.61,
    "bytes": 19784
+  },
+  {
+   "id": "es_tutor_3307fb27_42",
+   "file": "es_tutor_3307fb27_42.m4a",
+   "seconds": 2.28,
+   "bytes": 12803
   },
   {
    "id": "es_tutor_330a7d7e_6",
@@ -30139,6 +30391,12 @@
    "bytes": 12163
   },
   {
+   "id": "es_tutor_3415beb6_49",
+   "file": "es_tutor_3415beb6_49.m4a",
+   "seconds": 2.76,
+   "bytes": 15369
+  },
+  {
    "id": "es_tutor_3416c440_181",
    "file": "es_tutor_3416c440_181.m4a",
    "seconds": 10.96,
@@ -30415,6 +30673,12 @@
    "bytes": 4485
   },
   {
+   "id": "es_tutor_34a206e7_65",
+   "file": "es_tutor_34a206e7_65.m4a",
+   "seconds": 3.63,
+   "bytes": 19869
+  },
+  {
    "id": "es_tutor_34a3340f_39",
    "file": "es_tutor_34a3340f_39.m4a",
    "seconds": 2.4,
@@ -30473,6 +30737,12 @@
    "file": "es_tutor_34b415a0_67.m4a",
    "seconds": 4.28,
    "bytes": 23274
+  },
+  {
+   "id": "es_tutor_34b49342_55",
+   "file": "es_tutor_34b49342_55.m4a",
+   "seconds": 3.12,
+   "bytes": 17193
   },
   {
    "id": "es_tutor_34b8853b_40",
@@ -30581,6 +30851,12 @@
    "file": "es_tutor_34ec2889_41.m4a",
    "seconds": 2.55,
    "bytes": 14110
+  },
+  {
+   "id": "es_tutor_34edb9e8_41",
+   "file": "es_tutor_34edb9e8_41.m4a",
+   "seconds": 2.61,
+   "bytes": 14737
   },
   {
    "id": "es_tutor_34ee9522_78",
@@ -30785,6 +31061,12 @@
    "file": "es_tutor_35410a8b_17.m4a",
    "seconds": 1.3,
    "bytes": 7779
+  },
+  {
+   "id": "es_tutor_3541d984_13",
+   "file": "es_tutor_3541d984_13.m4a",
+   "seconds": 0.79,
+   "bytes": 5125
   },
   {
    "id": "es_tutor_35479b23_6",
@@ -31027,12 +31309,6 @@
    "bytes": 9247
   },
   {
-   "id": "es_tutor_35d001c4_27",
-   "file": "es_tutor_35d001c4_27.m4a",
-   "seconds": 1.89,
-   "bytes": 10861
-  },
-  {
    "id": "es_tutor_35d11ede_87",
    "file": "es_tutor_35d11ede_87.m4a",
    "seconds": 4.47,
@@ -31115,6 +31391,12 @@
    "file": "es_tutor_35e935a7_58.m4a",
    "seconds": 3.52,
    "bytes": 19138
+  },
+  {
+   "id": "es_tutor_35eca226_34",
+   "file": "es_tutor_35eca226_34.m4a",
+   "seconds": 1.82,
+   "bytes": 10474
   },
   {
    "id": "es_tutor_35f752fb_82",
@@ -31837,6 +32119,12 @@
    "bytes": 18972
   },
   {
+   "id": "es_tutor_3700da46_46",
+   "file": "es_tutor_3700da46_46.m4a",
+   "seconds": 2.8,
+   "bytes": 15454
+  },
+  {
    "id": "es_tutor_370213e7_49",
    "file": "es_tutor_370213e7_49.m4a",
    "seconds": 2.81,
@@ -32411,6 +32699,12 @@
    "file": "es_tutor_380f3c97_14.m4a",
    "seconds": 1.14,
    "bytes": 7037
+  },
+  {
+   "id": "es_tutor_381419db_11",
+   "file": "es_tutor_381419db_11.m4a",
+   "seconds": 0.67,
+   "bytes": 4678
   },
   {
    "id": "es_tutor_3816b987_46",
@@ -33935,6 +34229,12 @@
    "file": "es_tutor_3a7d8b1d_97.m4a",
    "seconds": 5.39,
    "bytes": 28615
+  },
+  {
+   "id": "es_tutor_3a7d9411_53",
+   "file": "es_tutor_3a7d9411_53.m4a",
+   "seconds": 2.93,
+   "bytes": 16031
   },
   {
    "id": "es_tutor_3a7eaca7_61",
@@ -36253,6 +36553,12 @@
    "bytes": 4827
   },
   {
+   "id": "es_tutor_3e736d7d_54",
+   "file": "es_tutor_3e736d7d_54.m4a",
+   "seconds": 3.32,
+   "bytes": 18211
+  },
+  {
    "id": "es_tutor_3e7376c6_26",
    "file": "es_tutor_3e7376c6_26.m4a",
    "seconds": 1.43,
@@ -36949,6 +37255,18 @@
    "bytes": 13540
   },
   {
+   "id": "es_tutor_3f9f9730_15",
+   "file": "es_tutor_3f9f9730_15.m4a",
+   "seconds": 0.98,
+   "bytes": 6110
+  },
+  {
+   "id": "es_tutor_3f9fbaa8_58",
+   "file": "es_tutor_3f9fbaa8_58.m4a",
+   "seconds": 3.34,
+   "bytes": 18231
+  },
+  {
    "id": "es_tutor_3fae3cd0_40",
    "file": "es_tutor_3fae3cd0_40.m4a",
    "seconds": 2.16,
@@ -37013,6 +37331,12 @@
    "file": "es_tutor_3fc4f3bb_29.m4a",
    "seconds": 2.02,
    "bytes": 11551
+  },
+  {
+   "id": "es_tutor_3fc5c9af_47",
+   "file": "es_tutor_3fc5c9af_47.m4a",
+   "seconds": 2.86,
+   "bytes": 15802
   },
   {
    "id": "es_tutor_3fc7ef9c_48",
@@ -37115,6 +37439,12 @@
    "file": "es_tutor_3ff5bc2e_67.m4a",
    "seconds": 3.97,
    "bytes": 21551
+  },
+  {
+   "id": "es_tutor_3ff76781_16",
+   "file": "es_tutor_3ff76781_16.m4a",
+   "seconds": 1.04,
+   "bytes": 6550
   },
   {
    "id": "es_tutor_3ffad9e9_10",
@@ -38149,6 +38479,12 @@
    "bytes": 6179
   },
   {
+   "id": "es_tutor_41ab34b8_10",
+   "file": "es_tutor_41ab34b8_10.m4a",
+   "seconds": 0.7,
+   "bytes": 4643
+  },
+  {
    "id": "es_tutor_41acc838_6",
    "file": "es_tutor_41acc838_6.m4a",
    "seconds": 0.44,
@@ -38339,6 +38675,12 @@
    "file": "es_tutor_42067f75_74.m4a",
    "seconds": 4.46,
    "bytes": 23868
+  },
+  {
+   "id": "es_tutor_420994c2_19",
+   "file": "es_tutor_420994c2_19.m4a",
+   "seconds": 1.13,
+   "bytes": 7147
   },
   {
    "id": "es_tutor_4209ffc8_45",
@@ -38629,6 +38971,12 @@
    "bytes": 16261
   },
   {
+   "id": "es_tutor_429bf83b_57",
+   "file": "es_tutor_429bf83b_57.m4a",
+   "seconds": 3.37,
+   "bytes": 18444
+  },
+  {
    "id": "es_tutor_429c3b57_58",
    "file": "es_tutor_429c3b57_58.m4a",
    "seconds": 3.24,
@@ -38723,6 +39071,12 @@
    "file": "es_tutor_42c95bdf_20.m4a",
    "seconds": 1.46,
    "bytes": 8650
+  },
+  {
+   "id": "es_tutor_42cca0be_11",
+   "file": "es_tutor_42cca0be_11.m4a",
+   "seconds": 0.71,
+   "bytes": 4925
   },
   {
    "id": "es_tutor_42cf1808_56",
@@ -39545,6 +39899,12 @@
    "file": "es_tutor_43fb0aca_33.m4a",
    "seconds": 2.15,
    "bytes": 12147
+  },
+  {
+   "id": "es_tutor_44028f6f_43",
+   "file": "es_tutor_44028f6f_43.m4a",
+   "seconds": 2.14,
+   "bytes": 11967
   },
   {
    "id": "es_tutor_44046c86_66",
@@ -40879,6 +41239,12 @@
    "bytes": 11128
   },
   {
+   "id": "es_tutor_4655ed2a_13",
+   "file": "es_tutor_4655ed2a_13.m4a",
+   "seconds": 0.84,
+   "bytes": 5423
+  },
+  {
    "id": "es_tutor_4658ca81_67",
    "file": "es_tutor_4658ca81_67.m4a",
    "seconds": 3.65,
@@ -41449,6 +41815,12 @@
    "bytes": 4007
   },
   {
+   "id": "es_tutor_471960fe_14",
+   "file": "es_tutor_471960fe_14.m4a",
+   "seconds": 0.93,
+   "bytes": 5816
+  },
+  {
    "id": "es_tutor_471c81a9_28",
    "file": "es_tutor_471c81a9_28.m4a",
    "seconds": 1.83,
@@ -41759,6 +42131,12 @@
    "file": "es_tutor_478db768_45.m4a",
    "seconds": 2.38,
    "bytes": 13494
+  },
+  {
+   "id": "es_tutor_478e007c_38",
+   "file": "es_tutor_478e007c_38.m4a",
+   "seconds": 2.05,
+   "bytes": 11629
   },
   {
    "id": "es_tutor_478f1397_44",
@@ -42325,6 +42703,12 @@
    "bytes": 5271
   },
   {
+   "id": "es_tutor_486ede00_43",
+   "file": "es_tutor_486ede00_43.m4a",
+   "seconds": 2.39,
+   "bytes": 13420
+  },
+  {
    "id": "es_tutor_486f8e03_32",
    "file": "es_tutor_486f8e03_32.m4a",
    "seconds": 1.9,
@@ -42799,6 +43183,12 @@
    "bytes": 9032
   },
   {
+   "id": "es_tutor_494bed50_10",
+   "file": "es_tutor_494bed50_10.m4a",
+   "seconds": 0.63,
+   "bytes": 4508
+  },
+  {
    "id": "es_tutor_4954a7d9_49",
    "file": "es_tutor_4954a7d9_49.m4a",
    "seconds": 2.6,
@@ -43249,6 +43639,12 @@
    "bytes": 17534
   },
   {
+   "id": "es_tutor_4a2aa875_43",
+   "file": "es_tutor_4a2aa875_43.m4a",
+   "seconds": 2.81,
+   "bytes": 15660
+  },
+  {
    "id": "es_tutor_4a2c0b31_35",
    "file": "es_tutor_4a2c0b31_35.m4a",
    "seconds": 1.87,
@@ -43399,6 +43795,12 @@
    "bytes": 8916
   },
   {
+   "id": "es_tutor_4a6cf009_41",
+   "file": "es_tutor_4a6cf009_41.m4a",
+   "seconds": 2.86,
+   "bytes": 15855
+  },
+  {
    "id": "es_tutor_4a6df3c7_72",
    "file": "es_tutor_4a6df3c7_72.m4a",
    "seconds": 4.25,
@@ -43541,6 +43943,12 @@
    "file": "es_tutor_4aa9ee3b_36.m4a",
    "seconds": 2.37,
    "bytes": 13276
+  },
+  {
+   "id": "es_tutor_4aabeaf7_30",
+   "file": "es_tutor_4aabeaf7_30.m4a",
+   "seconds": 1.64,
+   "bytes": 9725
   },
   {
    "id": "es_tutor_4ab2187c_14",
@@ -44797,6 +45205,12 @@
    "bytes": 13947
   },
   {
+   "id": "es_tutor_4ce5f97a_10",
+   "file": "es_tutor_4ce5f97a_10.m4a",
+   "seconds": 0.71,
+   "bytes": 4827
+  },
+  {
    "id": "es_tutor_4ce7c191_73",
    "file": "es_tutor_4ce7c191_73.m4a",
    "seconds": 4.11,
@@ -45013,6 +45427,18 @@
    "bytes": 10808
   },
   {
+   "id": "es_tutor_4d458c75_12",
+   "file": "es_tutor_4d458c75_12.m4a",
+   "seconds": 0.78,
+   "bytes": 5102
+  },
+  {
+   "id": "es_tutor_4d477578_62",
+   "file": "es_tutor_4d477578_62.m4a",
+   "seconds": 3.81,
+   "bytes": 20517
+  },
+  {
    "id": "es_tutor_4d497b30_44",
    "file": "es_tutor_4d497b30_44.m4a",
    "seconds": 2.64,
@@ -45151,6 +45577,12 @@
    "bytes": 3050
   },
   {
+   "id": "es_tutor_4d8f7123_43",
+   "file": "es_tutor_4d8f7123_43.m4a",
+   "seconds": 2.48,
+   "bytes": 13878
+  },
+  {
    "id": "es_tutor_4d908bcf_7",
    "file": "es_tutor_4d908bcf_7.m4a",
    "seconds": 0.53,
@@ -45181,6 +45613,12 @@
    "bytes": 17514
   },
   {
+   "id": "es_tutor_4d986a1a_13",
+   "file": "es_tutor_4d986a1a_13.m4a",
+   "seconds": 0.8,
+   "bytes": 5463
+  },
+  {
    "id": "es_tutor_4d997beb_39",
    "file": "es_tutor_4d997beb_39.m4a",
    "seconds": 2.11,
@@ -45191,12 +45629,6 @@
    "file": "es_tutor_4d9b4578_78.m4a",
    "seconds": 4.85,
    "bytes": 26049
-  },
-  {
-   "id": "es_tutor_4d9cbc05_31",
-   "file": "es_tutor_4d9cbc05_31.m4a",
-   "seconds": 1.9,
-   "bytes": 10882
   },
   {
    "id": "es_tutor_4d9cfb8b_47",
@@ -45569,6 +46001,12 @@
    "file": "es_tutor_4e3425ff_48.m4a",
    "seconds": 3.47,
    "bytes": 18946
+  },
+  {
+   "id": "es_tutor_4e34bfad_12",
+   "file": "es_tutor_4e34bfad_12.m4a",
+   "seconds": 0.84,
+   "bytes": 5480
   },
   {
    "id": "es_tutor_4e38e7ea_22",
@@ -46027,12 +46465,6 @@
    "bytes": 8428
   },
   {
-   "id": "es_tutor_4f0e1400_25",
-   "file": "es_tutor_4f0e1400_25.m4a",
-   "seconds": 1.68,
-   "bytes": 10026
-  },
-  {
    "id": "es_tutor_4f11fe39_12",
    "file": "es_tutor_4f11fe39_12.m4a",
    "seconds": 0.91,
@@ -46163,6 +46595,12 @@
    "file": "es_tutor_4f443ac3_20.m4a",
    "seconds": 1.24,
    "bytes": 7630
+  },
+  {
+   "id": "es_tutor_4f46c881_15",
+   "file": "es_tutor_4f46c881_15.m4a",
+   "seconds": 1.04,
+   "bytes": 6510
   },
   {
    "id": "es_tutor_4f4f6cd8_8",
@@ -46489,12 +46927,6 @@
    "bytes": 13460
   },
   {
-   "id": "es_tutor_4fd451bc_25",
-   "file": "es_tutor_4fd451bc_25.m4a",
-   "seconds": 1.42,
-   "bytes": 8458
-  },
-  {
    "id": "es_tutor_4fd82bda_9",
    "file": "es_tutor_4fd82bda_9.m4a",
    "seconds": 0.55,
@@ -46607,6 +47039,12 @@
    "file": "es_tutor_50067255_50.m4a",
    "seconds": 2.87,
    "bytes": 15806
+  },
+  {
+   "id": "es_tutor_50087f67_44",
+   "file": "es_tutor_50087f67_44.m4a",
+   "seconds": 2.45,
+   "bytes": 13587
   },
   {
    "id": "es_tutor_500b6f86_57",
@@ -46991,6 +47429,12 @@
    "file": "es_tutor_50c95f6c_41.m4a",
    "seconds": 2.33,
    "bytes": 13227
+  },
+  {
+   "id": "es_tutor_50cb9a2e_12",
+   "file": "es_tutor_50cb9a2e_12.m4a",
+   "seconds": 0.79,
+   "bytes": 5119
   },
   {
    "id": "es_tutor_50d463ac_10",
@@ -48757,6 +49201,12 @@
    "bytes": 28910
   },
   {
+   "id": "es_tutor_53d81917_47",
+   "file": "es_tutor_53d81917_47.m4a",
+   "seconds": 2.61,
+   "bytes": 14644
+  },
+  {
    "id": "es_tutor_53d99a0e_9",
    "file": "es_tutor_53d99a0e_9.m4a",
    "seconds": 0.55,
@@ -48989,12 +49439,6 @@
    "file": "es_tutor_544c3f09_32.m4a",
    "seconds": 1.81,
    "bytes": 10525
-  },
-  {
-   "id": "es_tutor_544f21a1_6",
-   "file": "es_tutor_544f21a1_6.m4a",
-   "seconds": 0.5,
-   "bytes": 3755
   },
   {
    "id": "es_tutor_5452dad5_40",
@@ -49771,6 +50215,12 @@
    "bytes": 12966
   },
   {
+   "id": "es_tutor_55a3841b_14",
+   "file": "es_tutor_55a3841b_14.m4a",
+   "seconds": 0.66,
+   "bytes": 4737
+  },
+  {
    "id": "es_tutor_55a6f9be_36",
    "file": "es_tutor_55a6f9be_36.m4a",
    "seconds": 2.0,
@@ -50395,6 +50845,12 @@
    "bytes": 10613
   },
   {
+   "id": "es_tutor_56b618d4_13",
+   "file": "es_tutor_56b618d4_13.m4a",
+   "seconds": 0.84,
+   "bytes": 5388
+  },
+  {
    "id": "es_tutor_56b664c9_44",
    "file": "es_tutor_56b664c9_44.m4a",
    "seconds": 2.4,
@@ -50473,6 +50929,12 @@
    "bytes": 21864
   },
   {
+   "id": "es_tutor_56dff9ef_12",
+   "file": "es_tutor_56dff9ef_12.m4a",
+   "seconds": 0.75,
+   "bytes": 5229
+  },
+  {
    "id": "es_tutor_56e16d9b_41",
    "file": "es_tutor_56e16d9b_41.m4a",
    "seconds": 2.53,
@@ -50507,6 +50969,12 @@
    "file": "es_tutor_56e9a5b6_57.m4a",
    "seconds": 3.23,
    "bytes": 17804
+  },
+  {
+   "id": "es_tutor_56ec1d4e_14",
+   "file": "es_tutor_56ec1d4e_14.m4a",
+   "seconds": 0.86,
+   "bytes": 5719
   },
   {
    "id": "es_tutor_56eebed0_63",
@@ -50729,6 +51197,12 @@
    "file": "es_tutor_574d0cfc_40.m4a",
    "seconds": 2.59,
    "bytes": 14433
+  },
+  {
+   "id": "es_tutor_575464da_49",
+   "file": "es_tutor_575464da_49.m4a",
+   "seconds": 3.49,
+   "bytes": 19260
   },
   {
    "id": "es_tutor_57551f24_5",
@@ -51325,6 +51799,12 @@
    "bytes": 12471
   },
   {
+   "id": "es_tutor_583f5a59_50",
+   "file": "es_tutor_583f5a59_50.m4a",
+   "seconds": 2.82,
+   "bytes": 15674
+  },
+  {
    "id": "es_tutor_583fd10b_35",
    "file": "es_tutor_583fd10b_35.m4a",
    "seconds": 1.7,
@@ -51503,6 +51983,12 @@
    "file": "es_tutor_589b0cdb_65.m4a",
    "seconds": 3.59,
    "bytes": 19683
+  },
+  {
+   "id": "es_tutor_589b202b_51",
+   "file": "es_tutor_589b202b_51.m4a",
+   "seconds": 3.27,
+   "bytes": 18079
   },
   {
    "id": "es_tutor_589c9358_117",
@@ -52219,6 +52705,12 @@
    "bytes": 5754
   },
   {
+   "id": "es_tutor_59dce007_34",
+   "file": "es_tutor_59dce007_34.m4a",
+   "seconds": 2.12,
+   "bytes": 12061
+  },
+  {
    "id": "es_tutor_59deeef3_46",
    "file": "es_tutor_59deeef3_46.m4a",
    "seconds": 2.79,
@@ -52279,10 +52771,22 @@
    "bytes": 14659
   },
   {
+   "id": "es_tutor_59fa6486_11",
+   "file": "es_tutor_59fa6486_11.m4a",
+   "seconds": 0.6,
+   "bytes": 4164
+  },
+  {
    "id": "es_tutor_59ffd23a_12",
    "file": "es_tutor_59ffd23a_12.m4a",
    "seconds": 0.7,
    "bytes": 4664
+  },
+  {
+   "id": "es_tutor_5a01db8f_35",
+   "file": "es_tutor_5a01db8f_35.m4a",
+   "seconds": 2.19,
+   "bytes": 12377
   },
   {
    "id": "es_tutor_5a029fb8_74",
@@ -53399,12 +53903,6 @@
    "file": "es_tutor_5bd1828f_34.m4a",
    "seconds": 2.08,
    "bytes": 11765
-  },
-  {
-   "id": "es_tutor_5bd26156_26",
-   "file": "es_tutor_5bd26156_26.m4a",
-   "seconds": 1.42,
-   "bytes": 8489
   },
   {
    "id": "es_tutor_5bd4a7e6_71",
@@ -54709,6 +55207,12 @@
    "bytes": 11818
   },
   {
+   "id": "es_tutor_5e0cc9e4_40",
+   "file": "es_tutor_5e0cc9e4_40.m4a",
+   "seconds": 2.44,
+   "bytes": 13656
+  },
+  {
    "id": "es_tutor_5e0d7175_67",
    "file": "es_tutor_5e0d7175_67.m4a",
    "seconds": 3.4,
@@ -55189,6 +55693,12 @@
    "bytes": 8007
   },
   {
+   "id": "es_tutor_5ed7c119_41",
+   "file": "es_tutor_5ed7c119_41.m4a",
+   "seconds": 2.31,
+   "bytes": 13093
+  },
+  {
    "id": "es_tutor_5ed81b4f_65",
    "file": "es_tutor_5ed81b4f_65.m4a",
    "seconds": 3.72,
@@ -55469,6 +55979,12 @@
    "file": "es_tutor_5f4d5fb5_39.m4a",
    "seconds": 2.33,
    "bytes": 13237
+  },
+  {
+   "id": "es_tutor_5f4f2746_15",
+   "file": "es_tutor_5f4f2746_15.m4a",
+   "seconds": 1.01,
+   "bytes": 6366
   },
   {
    "id": "es_tutor_5f5065e4_9",
@@ -57619,12 +58135,6 @@
    "bytes": 8944
   },
   {
-   "id": "es_tutor_631ac552_28",
-   "file": "es_tutor_631ac552_28.m4a",
-   "seconds": 1.82,
-   "bytes": 10496
-  },
-  {
    "id": "es_tutor_6321a2f2_14",
    "file": "es_tutor_6321a2f2_14.m4a",
    "seconds": 1.03,
@@ -58609,6 +59119,12 @@
    "bytes": 24989
   },
   {
+   "id": "es_tutor_65028e54_13",
+   "file": "es_tutor_65028e54_13.m4a",
+   "seconds": 0.92,
+   "bytes": 5939
+  },
+  {
    "id": "es_tutor_650a9ff8_37",
    "file": "es_tutor_650a9ff8_37.m4a",
    "seconds": 1.92,
@@ -58745,6 +59261,12 @@
    "file": "es_tutor_653b382f_14.m4a",
    "seconds": 0.88,
    "bytes": 5572
+  },
+  {
+   "id": "es_tutor_653d1738_14",
+   "file": "es_tutor_653d1738_14.m4a",
+   "seconds": 0.79,
+   "bytes": 5128
   },
   {
    "id": "es_tutor_653deebc_28",
@@ -58919,6 +59441,12 @@
    "file": "es_tutor_657bd93a_16.m4a",
    "seconds": 0.96,
    "bytes": 6111
+  },
+  {
+   "id": "es_tutor_657c30a6_53",
+   "file": "es_tutor_657c30a6_53.m4a",
+   "seconds": 3.11,
+   "bytes": 17127
   },
   {
    "id": "es_tutor_657dd171_60",
@@ -59263,6 +59791,12 @@
    "bytes": 26794
   },
   {
+   "id": "es_tutor_65fc814e_13",
+   "file": "es_tutor_65fc814e_13.m4a",
+   "seconds": 0.86,
+   "bytes": 5661
+  },
+  {
    "id": "es_tutor_66002f04_39",
    "file": "es_tutor_66002f04_39.m4a",
    "seconds": 2.15,
@@ -59339,6 +59873,12 @@
    "file": "es_tutor_661b00e6_7.m4a",
    "seconds": 0.6,
    "bytes": 4137
+  },
+  {
+   "id": "es_tutor_661f6766_55",
+   "file": "es_tutor_661f6766_55.m4a",
+   "seconds": 3.25,
+   "bytes": 17773
   },
   {
    "id": "es_tutor_6622275b_14",
@@ -60241,6 +60781,12 @@
    "bytes": 8196
   },
   {
+   "id": "es_tutor_67a5853a_10",
+   "file": "es_tutor_67a5853a_10.m4a",
+   "seconds": 0.78,
+   "bytes": 5141
+  },
+  {
    "id": "es_tutor_67a75d19_20",
    "file": "es_tutor_67a75d19_20.m4a",
    "seconds": 1.38,
@@ -60967,6 +61513,12 @@
    "bytes": 17963
   },
   {
+   "id": "es_tutor_68f34419_25",
+   "file": "es_tutor_68f34419_25.m4a",
+   "seconds": 1.38,
+   "bytes": 8259
+  },
+  {
    "id": "es_tutor_68fa4e41_51",
    "file": "es_tutor_68fa4e41_51.m4a",
    "seconds": 3.25,
@@ -61045,6 +61597,12 @@
    "bytes": 13955
   },
   {
+   "id": "es_tutor_691ce0e2_10",
+   "file": "es_tutor_691ce0e2_10.m4a",
+   "seconds": 0.48,
+   "bytes": 3583
+  },
+  {
    "id": "es_tutor_691d7d60_53",
    "file": "es_tutor_691d7d60_53.m4a",
    "seconds": 3.04,
@@ -61091,6 +61649,12 @@
    "file": "es_tutor_693d5abc_11.m4a",
    "seconds": 0.81,
    "bytes": 5399
+  },
+  {
+   "id": "es_tutor_69403351_48",
+   "file": "es_tutor_69403351_48.m4a",
+   "seconds": 2.93,
+   "bytes": 16254
   },
   {
    "id": "es_tutor_694166c8_42",
@@ -61529,12 +62093,6 @@
    "file": "es_tutor_6a0304f4_18.m4a",
    "seconds": 1.14,
    "bytes": 7050
-  },
-  {
-   "id": "es_tutor_6a0a04c4_27",
-   "file": "es_tutor_6a0a04c4_27.m4a",
-   "seconds": 1.73,
-   "bytes": 10171
   },
   {
    "id": "es_tutor_6a0c4e96_41",
@@ -62137,6 +62695,12 @@
    "bytes": 5323
   },
   {
+   "id": "es_tutor_6adf03fc_38",
+   "file": "es_tutor_6adf03fc_38.m4a",
+   "seconds": 2.17,
+   "bytes": 12225
+  },
+  {
    "id": "es_tutor_6ae629d1_34",
    "file": "es_tutor_6ae629d1_34.m4a",
    "seconds": 2.05,
@@ -62269,6 +62833,12 @@
    "bytes": 14874
   },
   {
+   "id": "es_tutor_6b33b955_28",
+   "file": "es_tutor_6b33b955_28.m4a",
+   "seconds": 1.94,
+   "bytes": 11122
+  },
+  {
    "id": "es_tutor_6b37ac51_15",
    "file": "es_tutor_6b37ac51_15.m4a",
    "seconds": 1.09,
@@ -62393,12 +62963,6 @@
    "file": "es_tutor_6b6ba885_8.m4a",
    "seconds": 0.63,
    "bytes": 4433
-  },
-  {
-   "id": "es_tutor_6b6c6185_24",
-   "file": "es_tutor_6b6c6185_24.m4a",
-   "seconds": 1.53,
-   "bytes": 8922
   },
   {
    "id": "es_tutor_6b6cc445_32",
@@ -63295,6 +63859,12 @@
    "bytes": 18563
   },
   {
+   "id": "es_tutor_6d255b6a_30",
+   "file": "es_tutor_6d255b6a_30.m4a",
+   "seconds": 1.67,
+   "bytes": 9605
+  },
+  {
    "id": "es_tutor_6d2b816e_47",
    "file": "es_tutor_6d2b816e_47.m4a",
    "seconds": 2.58,
@@ -63787,6 +64357,12 @@
    "bytes": 3447
   },
   {
+   "id": "es_tutor_6df0dd76_38",
+   "file": "es_tutor_6df0dd76_38.m4a",
+   "seconds": 2.43,
+   "bytes": 13748
+  },
+  {
    "id": "es_tutor_6df2e65d_43",
    "file": "es_tutor_6df2e65d_43.m4a",
    "seconds": 2.17,
@@ -64199,6 +64775,12 @@
    "file": "es_tutor_6e8d94f1_89.m4a",
    "seconds": 5.33,
    "bytes": 28447
+  },
+  {
+   "id": "es_tutor_6e8f76d7_13",
+   "file": "es_tutor_6e8f76d7_13.m4a",
+   "seconds": 0.8,
+   "bytes": 5266
   },
   {
    "id": "es_tutor_6e8fa7e1_23",
@@ -64789,6 +65371,12 @@
    "bytes": 16278
   },
   {
+   "id": "es_tutor_6f9fae58_28",
+   "file": "es_tutor_6f9fae58_28.m4a",
+   "seconds": 1.78,
+   "bytes": 10348
+  },
+  {
    "id": "es_tutor_6fa49b7f_25",
    "file": "es_tutor_6fa49b7f_25.m4a",
    "seconds": 1.38,
@@ -65039,6 +65627,12 @@
    "file": "es_tutor_702db94f_47.m4a",
    "seconds": 2.57,
    "bytes": 14368
+  },
+  {
+   "id": "es_tutor_70321cd0_55",
+   "file": "es_tutor_70321cd0_55.m4a",
+   "seconds": 3.0,
+   "bytes": 16580
   },
   {
    "id": "es_tutor_7036163e_12",
@@ -66077,6 +66671,12 @@
    "file": "es_tutor_71fa4b67_10.m4a",
    "seconds": 0.84,
    "bytes": 5369
+  },
+  {
+   "id": "es_tutor_72023206_30",
+   "file": "es_tutor_72023206_30.m4a",
+   "seconds": 1.6,
+   "bytes": 9466
   },
   {
    "id": "es_tutor_7205a256_71",
@@ -67357,6 +67957,12 @@
    "bytes": 3855
   },
   {
+   "id": "es_tutor_7401f220_35",
+   "file": "es_tutor_7401f220_35.m4a",
+   "seconds": 2.31,
+   "bytes": 12949
+  },
+  {
    "id": "es_tutor_7401faf9_37",
    "file": "es_tutor_7401faf9_37.m4a",
    "seconds": 2.52,
@@ -67621,10 +68227,22 @@
    "bytes": 9618
   },
   {
+   "id": "es_tutor_746a58ce_62",
+   "file": "es_tutor_746a58ce_62.m4a",
+   "seconds": 3.09,
+   "bytes": 16965
+  },
+  {
    "id": "es_tutor_746ad2a0_44",
    "file": "es_tutor_746ad2a0_44.m4a",
    "seconds": 2.51,
    "bytes": 13987
+  },
+  {
+   "id": "es_tutor_7473973d_11",
+   "file": "es_tutor_7473973d_11.m4a",
+   "seconds": 0.85,
+   "bytes": 5733
   },
   {
    "id": "es_tutor_74742a6a_5",
@@ -68177,6 +68795,12 @@
    "file": "es_tutor_7562dabe_89.m4a",
    "seconds": 4.54,
    "bytes": 24458
+  },
+  {
+   "id": "es_tutor_7563710b_14",
+   "file": "es_tutor_7563710b_14.m4a",
+   "seconds": 1.2,
+   "bytes": 7305
   },
   {
    "id": "es_tutor_75655bbf_8",
@@ -68915,6 +69539,12 @@
    "file": "es_tutor_76a316b2_75.m4a",
    "seconds": 4.38,
    "bytes": 23783
+  },
+  {
+   "id": "es_tutor_76a362db_23",
+   "file": "es_tutor_76a362db_23.m4a",
+   "seconds": 1.37,
+   "bytes": 8323
   },
   {
    "id": "es_tutor_76a4833a_60",
@@ -70189,6 +70819,12 @@
    "bytes": 21354
   },
   {
+   "id": "es_tutor_79010929_14",
+   "file": "es_tutor_79010929_14.m4a",
+   "seconds": 0.96,
+   "bytes": 6063
+  },
+  {
    "id": "es_tutor_79012233_59",
    "file": "es_tutor_79012233_59.m4a",
    "seconds": 3.26,
@@ -70265,6 +70901,12 @@
    "file": "es_tutor_7917054f_16.m4a",
    "seconds": 0.92,
    "bytes": 5833
+  },
+  {
+   "id": "es_tutor_7918ee37_32",
+   "file": "es_tutor_7918ee37_32.m4a",
+   "seconds": 1.8,
+   "bytes": 10405
   },
   {
    "id": "es_tutor_791b577c_31",
@@ -71059,6 +71701,12 @@
    "bytes": 6056
   },
   {
+   "id": "es_tutor_7a6884ea_42",
+   "file": "es_tutor_7a6884ea_42.m4a",
+   "seconds": 2.48,
+   "bytes": 13903
+  },
+  {
    "id": "es_tutor_7a69ada9_66",
    "file": "es_tutor_7a69ada9_66.m4a",
    "seconds": 3.54,
@@ -71371,6 +72019,12 @@
    "bytes": 27233
   },
   {
+   "id": "es_tutor_7ae07018_35",
+   "file": "es_tutor_7ae07018_35.m4a",
+   "seconds": 2.39,
+   "bytes": 13433
+  },
+  {
    "id": "es_tutor_7ae0b404_71",
    "file": "es_tutor_7ae0b404_71.m4a",
    "seconds": 4.09,
@@ -71429,6 +72083,12 @@
    "file": "es_tutor_7af18e66_90.m4a",
    "seconds": 4.89,
    "bytes": 26225
+  },
+  {
+   "id": "es_tutor_7af1b656_42",
+   "file": "es_tutor_7af1b656_42.m4a",
+   "seconds": 2.45,
+   "bytes": 13683
   },
   {
    "id": "es_tutor_7afa8dae_24",
@@ -71851,6 +72511,12 @@
    "bytes": 14277
   },
   {
+   "id": "es_tutor_7b8fb75b_15",
+   "file": "es_tutor_7b8fb75b_15.m4a",
+   "seconds": 0.84,
+   "bytes": 5379
+  },
+  {
    "id": "es_tutor_7b8fe086_26",
    "file": "es_tutor_7b8fe086_26.m4a",
    "seconds": 1.42,
@@ -71969,6 +72635,12 @@
    "file": "es_tutor_7bc2cd51_65.m4a",
    "seconds": 3.27,
    "bytes": 17995
+  },
+  {
+   "id": "es_tutor_7bc5a831_36",
+   "file": "es_tutor_7bc5a831_36.m4a",
+   "seconds": 2.11,
+   "bytes": 11954
   },
   {
    "id": "es_tutor_7bc8d40e_57",
@@ -74269,6 +74941,12 @@
    "bytes": 10167
   },
   {
+   "id": "es_tutor_8000761c_9",
+   "file": "es_tutor_8000761c_9.m4a",
+   "seconds": 0.53,
+   "bytes": 3943
+  },
+  {
    "id": "es_tutor_8001b098_14",
    "file": "es_tutor_8001b098_14.m4a",
    "seconds": 0.98,
@@ -74579,6 +75257,12 @@
    "file": "es_tutor_8083ec4d_20.m4a",
    "seconds": 1.24,
    "bytes": 7575
+  },
+  {
+   "id": "es_tutor_808d7dab_49",
+   "file": "es_tutor_808d7dab_49.m4a",
+   "seconds": 2.59,
+   "bytes": 14310
   },
   {
    "id": "es_tutor_808e4083_175",
@@ -75031,6 +75715,12 @@
    "bytes": 4884
   },
   {
+   "id": "es_tutor_8161ada0_15",
+   "file": "es_tutor_8161ada0_15.m4a",
+   "seconds": 0.94,
+   "bytes": 5995
+  },
+  {
    "id": "es_tutor_8167d86c_49",
    "file": "es_tutor_8167d86c_49.m4a",
    "seconds": 1.94,
@@ -75379,6 +76069,12 @@
    "bytes": 65776
   },
   {
+   "id": "es_tutor_81f28202_13",
+   "file": "es_tutor_81f28202_13.m4a",
+   "seconds": 0.86,
+   "bytes": 5608
+  },
+  {
    "id": "es_tutor_81f4e5cb_18",
    "file": "es_tutor_81f4e5cb_18.m4a",
    "seconds": 1.23,
@@ -75425,6 +76121,12 @@
    "file": "es_tutor_82029964_25.m4a",
    "seconds": 1.9,
    "bytes": 10957
+  },
+  {
+   "id": "es_tutor_82042dca_12",
+   "file": "es_tutor_82042dca_12.m4a",
+   "seconds": 0.84,
+   "bytes": 5390
   },
   {
    "id": "es_tutor_820531d5_13",
@@ -75809,6 +76511,12 @@
    "file": "es_tutor_8298d1dc_8.m4a",
    "seconds": 0.53,
    "bytes": 3974
+  },
+  {
+   "id": "es_tutor_82990777_36",
+   "file": "es_tutor_82990777_36.m4a",
+   "seconds": 2.21,
+   "bytes": 12558
   },
   {
    "id": "es_tutor_829aff17_19",
@@ -77419,6 +78127,12 @@
    "bytes": 8013
   },
   {
+   "id": "es_tutor_8593d184_41",
+   "file": "es_tutor_8593d184_41.m4a",
+   "seconds": 2.35,
+   "bytes": 13203
+  },
+  {
    "id": "es_tutor_85941515_22",
    "file": "es_tutor_85941515_22.m4a",
    "seconds": 1.34,
@@ -78157,6 +78871,12 @@
    "bytes": 17008
   },
   {
+   "id": "es_tutor_86c7bb2d_10",
+   "file": "es_tutor_86c7bb2d_10.m4a",
+   "seconds": 0.6,
+   "bytes": 4215
+  },
+  {
    "id": "es_tutor_86c884dc_45",
    "file": "es_tutor_86c884dc_45.m4a",
    "seconds": 3.07,
@@ -78841,6 +79561,12 @@
    "bytes": 14378
   },
   {
+   "id": "es_tutor_8808fdb7_13",
+   "file": "es_tutor_8808fdb7_13.m4a",
+   "seconds": 0.85,
+   "bytes": 5619
+  },
+  {
    "id": "es_tutor_880bf127_63",
    "file": "es_tutor_880bf127_63.m4a",
    "seconds": 4.3,
@@ -79345,6 +80071,12 @@
    "bytes": 21033
   },
   {
+   "id": "es_tutor_88de0734_12",
+   "file": "es_tutor_88de0734_12.m4a",
+   "seconds": 0.67,
+   "bytes": 4669
+  },
+  {
    "id": "es_tutor_88e1ae63_6",
    "file": "es_tutor_88e1ae63_6.m4a",
    "seconds": 0.48,
@@ -79403,6 +80135,12 @@
    "file": "es_tutor_8901774e_51.m4a",
    "seconds": 2.94,
    "bytes": 16335
+  },
+  {
+   "id": "es_tutor_8907c0a0_9",
+   "file": "es_tutor_8907c0a0_9.m4a",
+   "seconds": 0.64,
+   "bytes": 4497
   },
   {
    "id": "es_tutor_890a4b68_27",
@@ -79613,6 +80351,12 @@
    "file": "es_tutor_897d64ce_21.m4a",
    "seconds": 1.21,
    "bytes": 7320
+  },
+  {
+   "id": "es_tutor_897ed6a4_39",
+   "file": "es_tutor_897ed6a4_39.m4a",
+   "seconds": 2.5,
+   "bytes": 13947
   },
   {
    "id": "es_tutor_89820186_6",
@@ -79939,6 +80683,12 @@
    "bytes": 4377
   },
   {
+   "id": "es_tutor_8a1929ee_21",
+   "file": "es_tutor_8a1929ee_21.m4a",
+   "seconds": 1.13,
+   "bytes": 7112
+  },
+  {
    "id": "es_tutor_8a1a4498_64",
    "file": "es_tutor_8a1a4498_64.m4a",
    "seconds": 3.91,
@@ -80239,6 +80989,12 @@
    "bytes": 6221
   },
   {
+   "id": "es_tutor_8aa2d6ee_12",
+   "file": "es_tutor_8aa2d6ee_12.m4a",
+   "seconds": 0.71,
+   "bytes": 4983
+  },
+  {
    "id": "es_tutor_8aa707d9_64",
    "file": "es_tutor_8aa707d9_64.m4a",
    "seconds": 3.32,
@@ -80279,6 +81035,12 @@
    "file": "es_tutor_8ab20d3c_30.m4a",
    "seconds": 1.67,
    "bytes": 9625
+  },
+  {
+   "id": "es_tutor_8ab234e6_34",
+   "file": "es_tutor_8ab234e6_34.m4a",
+   "seconds": 1.92,
+   "bytes": 10967
   },
   {
    "id": "es_tutor_8ab364e8_46",
@@ -80327,6 +81089,12 @@
    "file": "es_tutor_8ac26fc7_13.m4a",
    "seconds": 0.99,
    "bytes": 6173
+  },
+  {
+   "id": "es_tutor_8ac3b62c_13",
+   "file": "es_tutor_8ac3b62c_13.m4a",
+   "seconds": 0.8,
+   "bytes": 5177
   },
   {
    "id": "es_tutor_8ac4f702_58",
@@ -80905,6 +81673,12 @@
    "bytes": 11813
   },
   {
+   "id": "es_tutor_8bcc9582_34",
+   "file": "es_tutor_8bcc9582_34.m4a",
+   "seconds": 2.17,
+   "bytes": 12280
+  },
+  {
    "id": "es_tutor_8bcee544_63",
    "file": "es_tutor_8bcee544_63.m4a",
    "seconds": 3.74,
@@ -81131,6 +81905,12 @@
    "file": "es_tutor_8c3e11f3_14.m4a",
    "seconds": 0.94,
    "bytes": 6187
+  },
+  {
+   "id": "es_tutor_8c4055ea_11",
+   "file": "es_tutor_8c4055ea_11.m4a",
+   "seconds": 0.58,
+   "bytes": 4191
   },
   {
    "id": "es_tutor_8c43b62f_77",
@@ -81371,6 +82151,12 @@
    "file": "es_tutor_8ccc609e_7.m4a",
    "seconds": 0.6,
    "bytes": 4219
+  },
+  {
+   "id": "es_tutor_8ccd9e68_43",
+   "file": "es_tutor_8ccd9e68_43.m4a",
+   "seconds": 2.4,
+   "bytes": 13490
   },
   {
    "id": "es_tutor_8cd90ec5_80",
@@ -82417,6 +83203,12 @@
    "bytes": 15122
   },
   {
+   "id": "es_tutor_8e982916_54",
+   "file": "es_tutor_8e982916_54.m4a",
+   "seconds": 2.81,
+   "bytes": 15595
+  },
+  {
    "id": "es_tutor_8e982917_18",
    "file": "es_tutor_8e982917_18.m4a",
    "seconds": 1.29,
@@ -83275,6 +84067,12 @@
    "bytes": 4905
   },
   {
+   "id": "es_tutor_901ec7f0_47",
+   "file": "es_tutor_901ec7f0_47.m4a",
+   "seconds": 2.22,
+   "bytes": 12460
+  },
+  {
    "id": "es_tutor_90246e77_87",
    "file": "es_tutor_90246e77_87.m4a",
    "seconds": 5.06,
@@ -83731,12 +84529,6 @@
    "bytes": 12895
   },
   {
-   "id": "es_tutor_90f3d8b4_27",
-   "file": "es_tutor_90f3d8b4_27.m4a",
-   "seconds": 1.63,
-   "bytes": 9359
-  },
-  {
    "id": "es_tutor_90f8a7a1_52",
    "file": "es_tutor_90f8a7a1_52.m4a",
    "seconds": 2.93,
@@ -83837,6 +84629,12 @@
    "file": "es_tutor_912c7a6c_29.m4a",
    "seconds": 1.85,
    "bytes": 10589
+  },
+  {
+   "id": "es_tutor_912d5560_44",
+   "file": "es_tutor_912d5560_44.m4a",
+   "seconds": 2.38,
+   "bytes": 13267
   },
   {
    "id": "es_tutor_912eb6b9_11",
@@ -84883,6 +85681,12 @@
    "bytes": 11780
   },
   {
+   "id": "es_tutor_92e9a904_45",
+   "file": "es_tutor_92e9a904_45.m4a",
+   "seconds": 2.59,
+   "bytes": 14466
+  },
+  {
    "id": "es_tutor_92ecdee7_14",
    "file": "es_tutor_92ecdee7_14.m4a",
    "seconds": 0.85,
@@ -85333,6 +86137,12 @@
    "bytes": 7559
   },
   {
+   "id": "es_tutor_93b21dbd_10",
+   "file": "es_tutor_93b21dbd_10.m4a",
+   "seconds": 0.66,
+   "bytes": 4742
+  },
+  {
    "id": "es_tutor_93b3116e_13",
    "file": "es_tutor_93b3116e_13.m4a",
    "seconds": 0.93,
@@ -85651,6 +86461,12 @@
    "bytes": 14659
   },
   {
+   "id": "es_tutor_9424e2e5_56",
+   "file": "es_tutor_9424e2e5_56.m4a",
+   "seconds": 2.83,
+   "bytes": 15655
+  },
+  {
    "id": "es_tutor_94254a13_32",
    "file": "es_tutor_94254a13_32.m4a",
    "seconds": 2.19,
@@ -85789,6 +86605,12 @@
    "bytes": 11784
   },
   {
+   "id": "es_tutor_946579d3_34",
+   "file": "es_tutor_946579d3_34.m4a",
+   "seconds": 1.89,
+   "bytes": 10865
+  },
+  {
    "id": "es_tutor_9465f272_36",
    "file": "es_tutor_9465f272_36.m4a",
    "seconds": 2.08,
@@ -85829,6 +86651,12 @@
    "file": "es_tutor_9476591e_8.m4a",
    "seconds": 0.52,
    "bytes": 3788
+  },
+  {
+   "id": "es_tutor_94773979_40",
+   "file": "es_tutor_94773979_40.m4a",
+   "seconds": 2.19,
+   "bytes": 12579
   },
   {
    "id": "es_tutor_94773ada_72",
@@ -87529,6 +88357,12 @@
    "bytes": 10823
   },
   {
+   "id": "es_tutor_9758f557_12",
+   "file": "es_tutor_9758f557_12.m4a",
+   "seconds": 0.67,
+   "bytes": 4676
+  },
+  {
    "id": "es_tutor_975d27f8_19",
    "file": "es_tutor_975d27f8_19.m4a",
    "seconds": 1.23,
@@ -88465,6 +89299,12 @@
    "bytes": 13963
   },
   {
+   "id": "es_tutor_99207e02_36",
+   "file": "es_tutor_99207e02_36.m4a",
+   "seconds": 1.72,
+   "bytes": 9824
+  },
+  {
    "id": "es_tutor_99217a48_77",
    "file": "es_tutor_99217a48_77.m4a",
    "seconds": 4.64,
@@ -88549,6 +89389,12 @@
    "bytes": 21094
   },
   {
+   "id": "es_tutor_99551219_40",
+   "file": "es_tutor_99551219_40.m4a",
+   "seconds": 2.46,
+   "bytes": 13648
+  },
+  {
    "id": "es_tutor_99553c19_67",
    "file": "es_tutor_99553c19_67.m4a",
    "seconds": 3.63,
@@ -88607,6 +89453,12 @@
    "file": "es_tutor_996d0541_51.m4a",
    "seconds": 2.95,
    "bytes": 16324
+  },
+  {
+   "id": "es_tutor_996df8c8_15",
+   "file": "es_tutor_996df8c8_15.m4a",
+   "seconds": 0.84,
+   "bytes": 5393
   },
   {
    "id": "es_tutor_9970367e_37",
@@ -89363,6 +90215,12 @@
    "file": "es_tutor_9aa5365b_4.m4a",
    "seconds": 0.41,
    "bytes": 3255
+  },
+  {
+   "id": "es_tutor_9aad2f17_34",
+   "file": "es_tutor_9aad2f17_34.m4a",
+   "seconds": 2.19,
+   "bytes": 12317
   },
   {
    "id": "es_tutor_9ab5dd9e_82",
@@ -90409,12 +91267,6 @@
    "bytes": 13516
   },
   {
-   "id": "es_tutor_9c92f51d_27",
-   "file": "es_tutor_9c92f51d_27.m4a",
-   "seconds": 1.68,
-   "bytes": 9921
-  },
-  {
    "id": "es_tutor_9c93b844_15",
    "file": "es_tutor_9c93b844_15.m4a",
    "seconds": 0.96,
@@ -90497,6 +91349,12 @@
    "file": "es_tutor_9cb9d250_29.m4a",
    "seconds": 1.58,
    "bytes": 9203
+  },
+  {
+   "id": "es_tutor_9cb9d610_36",
+   "file": "es_tutor_9cb9d610_36.m4a",
+   "seconds": 2.28,
+   "bytes": 12790
   },
   {
    "id": "es_tutor_9cbba871_25",
@@ -91189,6 +92047,12 @@
    "bytes": 24475
   },
   {
+   "id": "es_tutor_9de93207_38",
+   "file": "es_tutor_9de93207_38.m4a",
+   "seconds": 2.24,
+   "bytes": 12742
+  },
+  {
    "id": "es_tutor_9de97238_24",
    "file": "es_tutor_9de97238_24.m4a",
    "seconds": 1.52,
@@ -91411,6 +92275,12 @@
    "bytes": 14683
   },
   {
+   "id": "es_tutor_9e47a761_17",
+   "file": "es_tutor_9e47a761_17.m4a",
+   "seconds": 0.99,
+   "bytes": 6365
+  },
+  {
    "id": "es_tutor_9e486419_18",
    "file": "es_tutor_9e486419_18.m4a",
    "seconds": 1.11,
@@ -91439,6 +92309,12 @@
    "file": "es_tutor_9e5134a7_105.m4a",
    "seconds": 5.43,
    "bytes": 28947
+  },
+  {
+   "id": "es_tutor_9e520ad0_28",
+   "file": "es_tutor_9e520ad0_28.m4a",
+   "seconds": 1.87,
+   "bytes": 10899
   },
   {
    "id": "es_tutor_9e5dcd30_54",
@@ -91607,6 +92483,12 @@
    "file": "es_tutor_9e99765e_40.m4a",
    "seconds": 2.25,
    "bytes": 12746
+  },
+  {
+   "id": "es_tutor_9e99ae57_12",
+   "file": "es_tutor_9e99ae57_12.m4a",
+   "seconds": 0.78,
+   "bytes": 5160
   },
   {
    "id": "es_tutor_9e9c8d74_26",
@@ -92485,6 +93367,12 @@
    "bytes": 14703
   },
   {
+   "id": "es_tutor_9fdf1345_29",
+   "file": "es_tutor_9fdf1345_29.m4a",
+   "seconds": 1.6,
+   "bytes": 9451
+  },
+  {
    "id": "es_tutor_9fe02427_70",
    "file": "es_tutor_9fe02427_70.m4a",
    "seconds": 3.7,
@@ -92731,6 +93619,12 @@
    "bytes": 5921
   },
   {
+   "id": "es_tutor_a046e8c3_60",
+   "file": "es_tutor_a046e8c3_60.m4a",
+   "seconds": 3.38,
+   "bytes": 18461
+  },
+  {
    "id": "es_tutor_a04aa7f4_80",
    "file": "es_tutor_a04aa7f4_80.m4a",
    "seconds": 4.54,
@@ -92765,6 +93659,12 @@
    "file": "es_tutor_a05d9dbe_70.m4a",
    "seconds": 3.97,
    "bytes": 21581
+  },
+  {
+   "id": "es_tutor_a05ded7e_37",
+   "file": "es_tutor_a05ded7e_37.m4a",
+   "seconds": 2.18,
+   "bytes": 12233
   },
   {
    "id": "es_tutor_a0679480_65",
@@ -92963,6 +93863,12 @@
    "file": "es_tutor_a0d01c2b_67.m4a",
    "seconds": 4.08,
    "bytes": 22018
+  },
+  {
+   "id": "es_tutor_a0d08c5e_18",
+   "file": "es_tutor_a0d08c5e_18.m4a",
+   "seconds": 1.08,
+   "bytes": 6920
   },
   {
    "id": "es_tutor_a0d7d403_69",
@@ -93281,6 +94187,12 @@
    "file": "es_tutor_a15d36ae_74.m4a",
    "seconds": 4.67,
    "bytes": 25037
+  },
+  {
+   "id": "es_tutor_a15ec8aa_13",
+   "file": "es_tutor_a15ec8aa_13.m4a",
+   "seconds": 0.92,
+   "bytes": 5855
   },
   {
    "id": "es_tutor_a16225f5_54",
@@ -94117,6 +95029,12 @@
    "bytes": 14619
   },
   {
+   "id": "es_tutor_a2cbe4b0_13",
+   "file": "es_tutor_a2cbe4b0_13.m4a",
+   "seconds": 0.89,
+   "bytes": 5952
+  },
+  {
    "id": "es_tutor_a2cc6e25_39",
    "file": "es_tutor_a2cc6e25_39.m4a",
    "seconds": 2.11,
@@ -94133,6 +95051,12 @@
    "file": "es_tutor_a2d16547_58.m4a",
    "seconds": 3.23,
    "bytes": 17707
+  },
+  {
+   "id": "es_tutor_a2d56e33_37",
+   "file": "es_tutor_a2d56e33_37.m4a",
+   "seconds": 2.16,
+   "bytes": 12275
   },
   {
    "id": "es_tutor_a2d6335e_72",
@@ -94205,6 +95129,12 @@
    "file": "es_tutor_a2f85c89_111.m4a",
    "seconds": 6.04,
    "bytes": 31953
+  },
+  {
+   "id": "es_tutor_a2fd0d59_40",
+   "file": "es_tutor_a2fd0d59_40.m4a",
+   "seconds": 2.14,
+   "bytes": 12035
   },
   {
    "id": "es_tutor_a2feacde_15",
@@ -94381,6 +95311,12 @@
    "bytes": 11296
   },
   {
+   "id": "es_tutor_a34a6a69_31",
+   "file": "es_tutor_a34a6a69_31.m4a",
+   "seconds": 1.82,
+   "bytes": 10430
+  },
+  {
    "id": "es_tutor_a34d91aa_19",
    "file": "es_tutor_a34d91aa_19.m4a",
    "seconds": 1.18,
@@ -94517,6 +95453,12 @@
    "file": "es_tutor_a392df94_34.m4a",
    "seconds": 2.25,
    "bytes": 12774
+  },
+  {
+   "id": "es_tutor_a39459a7_31",
+   "file": "es_tutor_a39459a7_31.m4a",
+   "seconds": 1.7,
+   "bytes": 9906
   },
   {
    "id": "es_tutor_a39bb3ea_45",
@@ -94673,6 +95615,12 @@
    "file": "es_tutor_a3e2fcaf_45.m4a",
    "seconds": 3.0,
    "bytes": 16481
+  },
+  {
+   "id": "es_tutor_a3e3ac6d_60",
+   "file": "es_tutor_a3e3ac6d_60.m4a",
+   "seconds": 3.47,
+   "bytes": 18902
   },
   {
    "id": "es_tutor_a3e45f5d_31",
@@ -94841,6 +95789,12 @@
    "file": "es_tutor_a437d6e9_110.m4a",
    "seconds": 6.54,
    "bytes": 34645
+  },
+  {
+   "id": "es_tutor_a4394a61_36",
+   "file": "es_tutor_a4394a61_36.m4a",
+   "seconds": 2.09,
+   "bytes": 11829
   },
   {
    "id": "es_tutor_a43cf9c0_19",
@@ -95549,6 +96503,12 @@
    "file": "es_tutor_a5512aa9_54.m4a",
    "seconds": 3.12,
    "bytes": 17302
+  },
+  {
+   "id": "es_tutor_a5535cfa_48",
+   "file": "es_tutor_a5535cfa_48.m4a",
+   "seconds": 2.64,
+   "bytes": 14538
   },
   {
    "id": "es_tutor_a55704c2_89",
@@ -96709,12 +97669,6 @@
    "bytes": 17747
   },
   {
-   "id": "es_tutor_a748824b_24",
-   "file": "es_tutor_a748824b_24.m4a",
-   "seconds": 1.53,
-   "bytes": 8982
-  },
-  {
    "id": "es_tutor_a74bdba9_57",
    "file": "es_tutor_a74bdba9_57.m4a",
    "seconds": 3.33,
@@ -96779,6 +97733,12 @@
    "file": "es_tutor_a763b914_68.m4a",
    "seconds": 3.68,
    "bytes": 20133
+  },
+  {
+   "id": "es_tutor_a7678187_14",
+   "file": "es_tutor_a7678187_14.m4a",
+   "seconds": 0.78,
+   "bytes": 5200
   },
   {
    "id": "es_tutor_a769ffc3_39",
@@ -96925,6 +97885,12 @@
    "bytes": 11587
   },
   {
+   "id": "es_tutor_a7aabbe5_44",
+   "file": "es_tutor_a7aabbe5_44.m4a",
+   "seconds": 2.66,
+   "bytes": 14683
+  },
+  {
    "id": "es_tutor_a7ad206d_44",
    "file": "es_tutor_a7ad206d_44.m4a",
    "seconds": 2.52,
@@ -97019,6 +97985,12 @@
    "file": "es_tutor_a7d025ee_44.m4a",
    "seconds": 2.48,
    "bytes": 14052
+  },
+  {
+   "id": "es_tutor_a7d08846_35",
+   "file": "es_tutor_a7d08846_35.m4a",
+   "seconds": 2.0,
+   "bytes": 11254
   },
   {
    "id": "es_tutor_a7d3353a_36",
@@ -97751,6 +98723,12 @@
    "file": "es_tutor_a91d4b02_23.m4a",
    "seconds": 1.34,
    "bytes": 7972
+  },
+  {
+   "id": "es_tutor_a9242527_15",
+   "file": "es_tutor_a9242527_15.m4a",
+   "seconds": 0.98,
+   "bytes": 6111
   },
   {
    "id": "es_tutor_a9276f99_21",
@@ -99199,6 +100177,12 @@
    "bytes": 26760
   },
   {
+   "id": "es_tutor_abf63292_41",
+   "file": "es_tutor_abf63292_41.m4a",
+   "seconds": 2.33,
+   "bytes": 13062
+  },
+  {
    "id": "es_tutor_abf86637_43",
    "file": "es_tutor_abf86637_43.m4a",
    "seconds": 2.87,
@@ -99269,6 +100253,12 @@
    "file": "es_tutor_ac13c720_57.m4a",
    "seconds": 3.44,
    "bytes": 18622
+  },
+  {
+   "id": "es_tutor_ac143b77_34",
+   "file": "es_tutor_ac143b77_34.m4a",
+   "seconds": 2.11,
+   "bytes": 12091
   },
   {
    "id": "es_tutor_ac1447d8_70",
@@ -100441,6 +101431,12 @@
    "bytes": 35054
   },
   {
+   "id": "es_tutor_ae39b70b_42",
+   "file": "es_tutor_ae39b70b_42.m4a",
+   "seconds": 2.41,
+   "bytes": 13449
+  },
+  {
    "id": "es_tutor_ae3a57ff_56",
    "file": "es_tutor_ae3a57ff_56.m4a",
    "seconds": 3.37,
@@ -100529,6 +101525,12 @@
    "file": "es_tutor_ae65c363_57.m4a",
    "seconds": 3.31,
    "bytes": 18271
+  },
+  {
+   "id": "es_tutor_ae6c8801_49",
+   "file": "es_tutor_ae6c8801_49.m4a",
+   "seconds": 2.57,
+   "bytes": 14441
   },
   {
    "id": "es_tutor_ae6e5872_71",
@@ -100649,6 +101651,12 @@
    "file": "es_tutor_aea616e7_82.m4a",
    "seconds": 4.54,
    "bytes": 24295
+  },
+  {
+   "id": "es_tutor_aea623f8_30",
+   "file": "es_tutor_aea623f8_30.m4a",
+   "seconds": 1.78,
+   "bytes": 10267
   },
   {
    "id": "es_tutor_aeae1dc1_40",
@@ -101209,6 +102217,12 @@
    "bytes": 18916
   },
   {
+   "id": "es_tutor_af9eca0b_15",
+   "file": "es_tutor_af9eca0b_15.m4a",
+   "seconds": 0.94,
+   "bytes": 6139
+  },
+  {
    "id": "es_tutor_afa15232_23",
    "file": "es_tutor_afa15232_23.m4a",
    "seconds": 1.38,
@@ -101591,6 +102605,12 @@
    "file": "es_tutor_b0327864_18.m4a",
    "seconds": 1.21,
    "bytes": 7319
+  },
+  {
+   "id": "es_tutor_b0339b53_10",
+   "file": "es_tutor_b0339b53_10.m4a",
+   "seconds": 0.66,
+   "bytes": 4700
   },
   {
    "id": "es_tutor_b037e4a0_30",
@@ -102121,6 +103141,12 @@
    "bytes": 20786
   },
   {
+   "id": "es_tutor_b10de4aa_14",
+   "file": "es_tutor_b10de4aa_14.m4a",
+   "seconds": 0.98,
+   "bytes": 6084
+  },
+  {
    "id": "es_tutor_b112b32d_6",
    "file": "es_tutor_b112b32d_6.m4a",
    "seconds": 0.56,
@@ -102323,6 +103349,12 @@
    "file": "es_tutor_b16e2446_25.m4a",
    "seconds": 1.78,
    "bytes": 10201
+  },
+  {
+   "id": "es_tutor_b16f961d_50",
+   "file": "es_tutor_b16f961d_50.m4a",
+   "seconds": 2.61,
+   "bytes": 14752
   },
   {
    "id": "es_tutor_b1721143_44",
@@ -103075,6 +104107,12 @@
    "bytes": 13008
   },
   {
+   "id": "es_tutor_b2b26643_51",
+   "file": "es_tutor_b2b26643_51.m4a",
+   "seconds": 2.98,
+   "bytes": 16580
+  },
+  {
    "id": "es_tutor_b2b37f9e_56",
    "file": "es_tutor_b2b37f9e_56.m4a",
    "seconds": 3.72,
@@ -103639,6 +104677,12 @@
    "bytes": 53706
   },
   {
+   "id": "es_tutor_b3c9a5f3_18",
+   "file": "es_tutor_b3c9a5f3_18.m4a",
+   "seconds": 0.96,
+   "bytes": 6142
+  },
+  {
    "id": "es_tutor_b3c9abe5_79",
    "file": "es_tutor_b3c9abe5_79.m4a",
    "seconds": 4.67,
@@ -104089,12 +105133,6 @@
    "bytes": 6312
   },
   {
-   "id": "es_tutor_b47f620e_10",
-   "file": "es_tutor_b47f620e_10.m4a",
-   "seconds": 0.59,
-   "bytes": 4259
-  },
-  {
    "id": "es_tutor_b4821a69_59",
    "file": "es_tutor_b4821a69_59.m4a",
    "seconds": 3.05,
@@ -104215,12 +105253,6 @@
    "bytes": 13205
   },
   {
-   "id": "es_tutor_b4c24fb5_26",
-   "file": "es_tutor_b4c24fb5_26.m4a",
-   "seconds": 1.67,
-   "bytes": 9630
-  },
-  {
    "id": "es_tutor_b4c8a267_14",
    "file": "es_tutor_b4c8a267_14.m4a",
    "seconds": 0.85,
@@ -104273,6 +105305,12 @@
    "file": "es_tutor_b4e161b6_65.m4a",
    "seconds": 3.98,
    "bytes": 21520
+  },
+  {
+   "id": "es_tutor_b4e2edd9_48",
+   "file": "es_tutor_b4e2edd9_48.m4a",
+   "seconds": 2.51,
+   "bytes": 13971
   },
   {
    "id": "es_tutor_b4e3c199_39",
@@ -105017,6 +106055,12 @@
    "file": "es_tutor_b6372377_34.m4a",
    "seconds": 2.17,
    "bytes": 12253
+  },
+  {
+   "id": "es_tutor_b6375d88_36",
+   "file": "es_tutor_b6375d88_36.m4a",
+   "seconds": 1.63,
+   "bytes": 9361
   },
   {
    "id": "es_tutor_b63ad233_12",
@@ -105877,6 +106921,12 @@
    "bytes": 15772
   },
   {
+   "id": "es_tutor_b7e65429_11",
+   "file": "es_tutor_b7e65429_11.m4a",
+   "seconds": 0.7,
+   "bytes": 4693
+  },
+  {
    "id": "es_tutor_b7e6e24e_19",
    "file": "es_tutor_b7e6e24e_19.m4a",
    "seconds": 0.88,
@@ -106471,6 +107521,12 @@
    "bytes": 19936
   },
   {
+   "id": "es_tutor_b8d8ed0f_11",
+   "file": "es_tutor_b8d8ed0f_11.m4a",
+   "seconds": 0.71,
+   "bytes": 4959
+  },
+  {
    "id": "es_tutor_b8ddbecd_45",
    "file": "es_tutor_b8ddbecd_45.m4a",
    "seconds": 2.44,
@@ -106943,6 +107999,12 @@
    "file": "es_tutor_b9aa06d7_29.m4a",
    "seconds": 2.11,
    "bytes": 12063
+  },
+  {
+   "id": "es_tutor_b9b0a0b0_11",
+   "file": "es_tutor_b9b0a0b0_11.m4a",
+   "seconds": 0.72,
+   "bytes": 4890
   },
   {
    "id": "es_tutor_b9b0d29b_36",
@@ -107809,6 +108871,12 @@
    "bytes": 18734
   },
   {
+   "id": "es_tutor_bb6ffe31_9",
+   "file": "es_tutor_bb6ffe31_9.m4a",
+   "seconds": 0.64,
+   "bytes": 4447
+  },
+  {
    "id": "es_tutor_bb736dc9_38",
    "file": "es_tutor_bb736dc9_38.m4a",
    "seconds": 2.21,
@@ -108223,12 +109291,6 @@
    "bytes": 19840
   },
   {
-   "id": "es_tutor_bc13d64b_26",
-   "file": "es_tutor_bc13d64b_26.m4a",
-   "seconds": 1.42,
-   "bytes": 8477
-  },
-  {
    "id": "es_tutor_bc163783_45",
    "file": "es_tutor_bc163783_45.m4a",
    "seconds": 2.61,
@@ -108599,6 +109661,12 @@
    "file": "es_tutor_bcc9d8b5_63.m4a",
    "seconds": 3.32,
    "bytes": 18344
+  },
+  {
+   "id": "es_tutor_bcc9eebe_50",
+   "file": "es_tutor_bcc9eebe_50.m4a",
+   "seconds": 2.66,
+   "bytes": 14764
   },
   {
    "id": "es_tutor_bcd2108e_14",
@@ -109271,12 +110339,6 @@
    "file": "es_tutor_bdf6bc5c_7.m4a",
    "seconds": 0.57,
    "bytes": 4042
-  },
-  {
-   "id": "es_tutor_bdfa0771_27",
-   "file": "es_tutor_bdfa0771_27.m4a",
-   "seconds": 1.65,
-   "bytes": 9620
   },
   {
    "id": "es_tutor_bdfb5bee_71",
@@ -110309,6 +111371,12 @@
    "file": "es_tutor_bfd592c4_29.m4a",
    "seconds": 1.52,
    "bytes": 8885
+  },
+  {
+   "id": "es_tutor_bfdafccc_13",
+   "file": "es_tutor_bfdafccc_13.m4a",
+   "seconds": 0.88,
+   "bytes": 5615
   },
   {
    "id": "es_tutor_bfded659_9",
@@ -111389,6 +112457,12 @@
    "file": "es_tutor_c1f3f65e_47.m4a",
    "seconds": 2.37,
    "bytes": 13263
+  },
+  {
+   "id": "es_tutor_c1f6627d_28",
+   "file": "es_tutor_c1f6627d_28.m4a",
+   "seconds": 1.59,
+   "bytes": 9526
   },
   {
    "id": "es_tutor_c1f666c1_56",
@@ -113881,6 +114955,12 @@
    "bytes": 20573
   },
   {
+   "id": "es_tutor_c696aab3_10",
+   "file": "es_tutor_c696aab3_10.m4a",
+   "seconds": 0.64,
+   "bytes": 4445
+  },
+  {
    "id": "es_tutor_c6999947_19",
    "file": "es_tutor_c6999947_19.m4a",
    "seconds": 1.16,
@@ -114139,6 +115219,12 @@
    "bytes": 24167
   },
   {
+   "id": "es_tutor_c6fce18a_48",
+   "file": "es_tutor_c6fce18a_48.m4a",
+   "seconds": 2.97,
+   "bytes": 16247
+  },
+  {
    "id": "es_tutor_c702019a_91",
    "file": "es_tutor_c702019a_91.m4a",
    "seconds": 5.04,
@@ -114281,6 +115367,12 @@
    "file": "es_tutor_c73a0776_52.m4a",
    "seconds": 3.36,
    "bytes": 18422
+  },
+  {
+   "id": "es_tutor_c73b5222_44",
+   "file": "es_tutor_c73b5222_44.m4a",
+   "seconds": 2.45,
+   "bytes": 13663
   },
   {
    "id": "es_tutor_c73d04f0_77",
@@ -114835,6 +115927,12 @@
    "bytes": 16488
   },
   {
+   "id": "es_tutor_c835752a_35",
+   "file": "es_tutor_c835752a_35.m4a",
+   "seconds": 2.26,
+   "bytes": 12891
+  },
+  {
    "id": "es_tutor_c835bf51_9",
    "file": "es_tutor_c835bf51_9.m4a",
    "seconds": 0.65,
@@ -114869,6 +115967,12 @@
    "file": "es_tutor_c83f5ad1_12.m4a",
    "seconds": 0.91,
    "bytes": 5825
+  },
+  {
+   "id": "es_tutor_c83ff94a_57",
+   "file": "es_tutor_c83ff94a_57.m4a",
+   "seconds": 3.29,
+   "bytes": 17962
   },
   {
    "id": "es_tutor_c8428a02_57",
@@ -114923,6 +116027,12 @@
    "file": "es_tutor_c85081ac_3.m4a",
    "seconds": 0.31,
    "bytes": 2737
+  },
+  {
+   "id": "es_tutor_c851b813_35",
+   "file": "es_tutor_c851b813_35.m4a",
+   "seconds": 1.89,
+   "bytes": 10800
   },
   {
    "id": "es_tutor_c8529461_9",
@@ -115273,6 +116383,12 @@
    "bytes": 16299
   },
   {
+   "id": "es_tutor_c8d2e267_54",
+   "file": "es_tutor_c8d2e267_54.m4a",
+   "seconds": 2.96,
+   "bytes": 16266
+  },
+  {
    "id": "es_tutor_c8d31b41_13",
    "file": "es_tutor_c8d31b41_13.m4a",
    "seconds": 0.75,
@@ -115573,6 +116689,12 @@
    "bytes": 11857
   },
   {
+   "id": "es_tutor_c96aef33_11",
+   "file": "es_tutor_c96aef33_11.m4a",
+   "seconds": 0.72,
+   "bytes": 4877
+  },
+  {
    "id": "es_tutor_c96e8483_81",
    "file": "es_tutor_c96e8483_81.m4a",
    "seconds": 4.45,
@@ -115631,6 +116753,12 @@
    "file": "es_tutor_c978e5f9_70.m4a",
    "seconds": 4.25,
    "bytes": 22957
+  },
+  {
+   "id": "es_tutor_c97ac87c_53",
+   "file": "es_tutor_c97ac87c_53.m4a",
+   "seconds": 2.76,
+   "bytes": 15305
   },
   {
    "id": "es_tutor_c97c74a4_62",
@@ -115817,6 +116945,12 @@
    "file": "es_tutor_c9c37c91_24.m4a",
    "seconds": 1.34,
    "bytes": 7976
+  },
+  {
+   "id": "es_tutor_c9c447a0_40",
+   "file": "es_tutor_c9c447a0_40.m4a",
+   "seconds": 2.52,
+   "bytes": 14154
   },
   {
    "id": "es_tutor_c9c5271f_35",
@@ -118417,6 +119551,12 @@
    "bytes": 3925
   },
   {
+   "id": "es_tutor_ce3c75f6_20",
+   "file": "es_tutor_ce3c75f6_20.m4a",
+   "seconds": 1.23,
+   "bytes": 7528
+  },
+  {
    "id": "es_tutor_ce3db652_64",
    "file": "es_tutor_ce3db652_64.m4a",
    "seconds": 3.74,
@@ -118745,6 +119885,12 @@
    "file": "es_tutor_ceaf2045_42.m4a",
    "seconds": 2.3,
    "bytes": 12911
+  },
+  {
+   "id": "es_tutor_ceb1db6b_49",
+   "file": "es_tutor_ceb1db6b_49.m4a",
+   "seconds": 2.9,
+   "bytes": 16060
   },
   {
    "id": "es_tutor_ceb23aa8_32",
@@ -120271,6 +121417,18 @@
    "bytes": 8565
   },
   {
+   "id": "es_tutor_d19013aa_43",
+   "file": "es_tutor_d19013aa_43.m4a",
+   "seconds": 2.47,
+   "bytes": 13942
+  },
+  {
+   "id": "es_tutor_d1919c7d_33",
+   "file": "es_tutor_d1919c7d_33.m4a",
+   "seconds": 2.11,
+   "bytes": 12022
+  },
+  {
    "id": "es_tutor_d19311d1_26",
    "file": "es_tutor_d19311d1_26.m4a",
    "seconds": 1.78,
@@ -120961,6 +122119,12 @@
    "bytes": 6510
   },
   {
+   "id": "es_tutor_d298d2fc_30",
+   "file": "es_tutor_d298d2fc_30.m4a",
+   "seconds": 1.87,
+   "bytes": 10691
+  },
+  {
    "id": "es_tutor_d29f6483_38",
    "file": "es_tutor_d29f6483_38.m4a",
    "seconds": 2.21,
@@ -121151,6 +122315,12 @@
    "file": "es_tutor_d30ce533_5.m4a",
    "seconds": 0.37,
    "bytes": 2951
+  },
+  {
+   "id": "es_tutor_d30de351_53",
+   "file": "es_tutor_d30de351_53.m4a",
+   "seconds": 3.0,
+   "bytes": 16516
   },
   {
    "id": "es_tutor_d311ea85_44",
@@ -121423,6 +122593,12 @@
    "bytes": 10789
   },
   {
+   "id": "es_tutor_d380b1b0_48",
+   "file": "es_tutor_d380b1b0_48.m4a",
+   "seconds": 2.69,
+   "bytes": 14799
+  },
+  {
    "id": "es_tutor_d3818fd3_8",
    "file": "es_tutor_d3818fd3_8.m4a",
    "seconds": 0.46,
@@ -121523,6 +122699,12 @@
    "file": "es_tutor_d3bfb103_14.m4a",
    "seconds": 0.84,
    "bytes": 5321
+  },
+  {
+   "id": "es_tutor_d3c2d764_37",
+   "file": "es_tutor_d3c2d764_37.m4a",
+   "seconds": 2.17,
+   "bytes": 12326
   },
   {
    "id": "es_tutor_d3c2f3e4_18",
@@ -122359,12 +123541,6 @@
    "bytes": 4145
   },
   {
-   "id": "es_tutor_d54564d5_27",
-   "file": "es_tutor_d54564d5_27.m4a",
-   "seconds": 1.83,
-   "bytes": 10687
-  },
-  {
    "id": "es_tutor_d548c426_29",
    "file": "es_tutor_d548c426_29.m4a",
    "seconds": 2.23,
@@ -122699,6 +123875,12 @@
    "file": "es_tutor_d5cf5955_50.m4a",
    "seconds": 2.95,
    "bytes": 16320
+  },
+  {
+   "id": "es_tutor_d5d10c34_29",
+   "file": "es_tutor_d5d10c34_29.m4a",
+   "seconds": 1.5,
+   "bytes": 8935
   },
   {
    "id": "es_tutor_d5d11e0b_77",
@@ -123319,6 +124501,12 @@
    "bytes": 11799
   },
   {
+   "id": "es_tutor_d6c28c25_12",
+   "file": "es_tutor_d6c28c25_12.m4a",
+   "seconds": 0.84,
+   "bytes": 5397
+  },
+  {
    "id": "es_tutor_d6c2a5da_41",
    "file": "es_tutor_d6c2a5da_41.m4a",
    "seconds": 2.44,
@@ -123613,6 +124801,12 @@
    "bytes": 6105
   },
   {
+   "id": "es_tutor_d74498f3_41",
+   "file": "es_tutor_d74498f3_41.m4a",
+   "seconds": 2.55,
+   "bytes": 14145
+  },
+  {
    "id": "es_tutor_d745bc16_43",
    "file": "es_tutor_d745bc16_43.m4a",
    "seconds": 2.6,
@@ -123659,6 +124853,12 @@
    "file": "es_tutor_d75beb7b_31.m4a",
    "seconds": 1.87,
    "bytes": 10688
+  },
+  {
+   "id": "es_tutor_d75cbafc_47",
+   "file": "es_tutor_d75cbafc_47.m4a",
+   "seconds": 2.77,
+   "bytes": 15294
   },
   {
    "id": "es_tutor_d763697b_61",
@@ -123859,6 +125059,12 @@
    "bytes": 11788
   },
   {
+   "id": "es_tutor_d7ca79c1_36",
+   "file": "es_tutor_d7ca79c1_36.m4a",
+   "seconds": 1.94,
+   "bytes": 11045
+  },
+  {
    "id": "es_tutor_d7cca889_7",
    "file": "es_tutor_d7cca889_7.m4a",
    "seconds": 0.48,
@@ -123971,6 +125177,12 @@
    "file": "es_tutor_d7faf2ff_53.m4a",
    "seconds": 3.19,
    "bytes": 17452
+  },
+  {
+   "id": "es_tutor_d7fb74bf_46",
+   "file": "es_tutor_d7fb74bf_46.m4a",
+   "seconds": 2.62,
+   "bytes": 14671
   },
   {
    "id": "es_tutor_d80a2088_9",
@@ -124181,6 +125393,12 @@
    "file": "es_tutor_d861f342_23.m4a",
    "seconds": 1.58,
    "bytes": 9297
+  },
+  {
+   "id": "es_tutor_d8640c8c_9",
+   "file": "es_tutor_d8640c8c_9.m4a",
+   "seconds": 0.59,
+   "bytes": 4158
   },
   {
    "id": "es_tutor_d8691879_103",
@@ -124579,6 +125797,12 @@
    "bytes": 24591
   },
   {
+   "id": "es_tutor_d919d425_15",
+   "file": "es_tutor_d919d425_15.m4a",
+   "seconds": 1.17,
+   "bytes": 7085
+  },
+  {
    "id": "es_tutor_d91bc69c_79",
    "file": "es_tutor_d91bc69c_79.m4a",
    "seconds": 4.84,
@@ -124907,6 +126131,12 @@
    "file": "es_tutor_d9c1663b_65.m4a",
    "seconds": 3.55,
    "bytes": 19472
+  },
+  {
+   "id": "es_tutor_d9c365b6_34",
+   "file": "es_tutor_d9c365b6_34.m4a",
+   "seconds": 2.28,
+   "bytes": 12744
   },
   {
    "id": "es_tutor_d9c53031_56",
@@ -125455,12 +126685,6 @@
    "bytes": 7299
   },
   {
-   "id": "es_tutor_dacec540_27",
-   "file": "es_tutor_dacec540_27.m4a",
-   "seconds": 1.5,
-   "bytes": 8983
-  },
-  {
    "id": "es_tutor_dad00292_30",
    "file": "es_tutor_dad00292_30.m4a",
    "seconds": 1.75,
@@ -125869,6 +127093,12 @@
    "bytes": 6616
   },
   {
+   "id": "es_tutor_db7709ac_12",
+   "file": "es_tutor_db7709ac_12.m4a",
+   "seconds": 0.74,
+   "bytes": 4870
+  },
+  {
    "id": "es_tutor_db7977bc_43",
    "file": "es_tutor_db7977bc_43.m4a",
    "seconds": 2.3,
@@ -126137,6 +127367,12 @@
    "file": "es_tutor_dbfa8e55_32.m4a",
    "seconds": 2.11,
    "bytes": 12079
+  },
+  {
+   "id": "es_tutor_dbfb5a85_13",
+   "file": "es_tutor_dbfb5a85_13.m4a",
+   "seconds": 0.81,
+   "bytes": 5387
   },
   {
    "id": "es_tutor_dc01c04f_43",
@@ -126419,6 +127655,12 @@
    "file": "es_tutor_dc868c77_41.m4a",
    "seconds": 2.59,
    "bytes": 14431
+  },
+  {
+   "id": "es_tutor_dc86fc98_15",
+   "file": "es_tutor_dc86fc98_15.m4a",
+   "seconds": 0.93,
+   "bytes": 5818
   },
   {
    "id": "es_tutor_dc87af44_59",
@@ -127579,6 +128821,12 @@
    "bytes": 24348
   },
   {
+   "id": "es_tutor_deca51a5_36",
+   "file": "es_tutor_deca51a5_36.m4a",
+   "seconds": 2.25,
+   "bytes": 12657
+  },
+  {
    "id": "es_tutor_deccccc9_35",
    "file": "es_tutor_deccccc9_35.m4a",
    "seconds": 1.89,
@@ -127835,6 +129083,12 @@
    "file": "es_tutor_df318a23_34.m4a",
    "seconds": 1.8,
    "bytes": 10399
+  },
+  {
+   "id": "es_tutor_df32b716_40",
+   "file": "es_tutor_df32b716_40.m4a",
+   "seconds": 2.22,
+   "bytes": 12526
   },
   {
    "id": "es_tutor_df36bd29_41",
@@ -128521,12 +129775,6 @@
    "bytes": 23725
   },
   {
-   "id": "es_tutor_e07d1022_29",
-   "file": "es_tutor_e07d1022_29.m4a",
-   "seconds": 2.0,
-   "bytes": 11344
-  },
-  {
    "id": "es_tutor_e0815b71_20",
    "file": "es_tutor_e0815b71_20.m4a",
    "seconds": 1.21,
@@ -128549,6 +129797,12 @@
    "file": "es_tutor_e0846621_38.m4a",
    "seconds": 2.57,
    "bytes": 14427
+  },
+  {
+   "id": "es_tutor_e084a3cf_48",
+   "file": "es_tutor_e084a3cf_48.m4a",
+   "seconds": 2.59,
+   "bytes": 14367
   },
   {
    "id": "es_tutor_e08747c7_14",
@@ -128675,12 +129929,6 @@
    "file": "es_tutor_e0bb1bde_213.m4a",
    "seconds": 11.6,
    "bytes": 61255
-  },
-  {
-   "id": "es_tutor_e0bfb9b6_26",
-   "file": "es_tutor_e0bfb9b6_26.m4a",
-   "seconds": 1.42,
-   "bytes": 8514
   },
   {
    "id": "es_tutor_e0bfd2dc_183",
@@ -129311,6 +130559,12 @@
    "file": "es_tutor_e1eb87dc_73.m4a",
    "seconds": 3.98,
    "bytes": 21577
+  },
+  {
+   "id": "es_tutor_e1ecad4b_49",
+   "file": "es_tutor_e1ecad4b_49.m4a",
+   "seconds": 2.89,
+   "bytes": 15898
   },
   {
    "id": "es_tutor_e1ece012_55",
@@ -130043,6 +131297,12 @@
    "file": "es_tutor_e3335941_34.m4a",
    "seconds": 2.24,
    "bytes": 12713
+  },
+  {
+   "id": "es_tutor_e3347962_13",
+   "file": "es_tutor_e3347962_13.m4a",
+   "seconds": 0.75,
+   "bytes": 5184
   },
   {
    "id": "es_tutor_e3357348_8",
@@ -131137,6 +132397,12 @@
    "bytes": 20798
   },
   {
+   "id": "es_tutor_e5064da3_40",
+   "file": "es_tutor_e5064da3_40.m4a",
+   "seconds": 2.05,
+   "bytes": 11840
+  },
+  {
    "id": "es_tutor_e50b1f18_80",
    "file": "es_tutor_e50b1f18_80.m4a",
    "seconds": 4.19,
@@ -131339,6 +132605,12 @@
    "file": "es_tutor_e5653a22_75.m4a",
    "seconds": 4.32,
    "bytes": 23254
+  },
+  {
+   "id": "es_tutor_e5663f9e_56",
+   "file": "es_tutor_e5663f9e_56.m4a",
+   "seconds": 3.44,
+   "bytes": 18712
   },
   {
    "id": "es_tutor_e568e604_19",
@@ -132115,6 +133387,12 @@
    "bytes": 16081
   },
   {
+   "id": "es_tutor_e6d3ac8e_12",
+   "file": "es_tutor_e6d3ac8e_12.m4a",
+   "seconds": 0.74,
+   "bytes": 4873
+  },
+  {
    "id": "es_tutor_e6d5eee8_57",
    "file": "es_tutor_e6d5eee8_57.m4a",
    "seconds": 3.51,
@@ -132203,6 +133481,12 @@
    "file": "es_tutor_e7033188_4.m4a",
    "seconds": 0.35,
    "bytes": 3087
+  },
+  {
+   "id": "es_tutor_e707f369_42",
+   "file": "es_tutor_e707f369_42.m4a",
+   "seconds": 2.61,
+   "bytes": 14630
   },
   {
    "id": "es_tutor_e70ab1b1_50",
@@ -132749,6 +134033,12 @@
    "file": "es_tutor_e80af7e1_24.m4a",
    "seconds": 1.57,
    "bytes": 9210
+  },
+  {
+   "id": "es_tutor_e80b0cb0_14",
+   "file": "es_tutor_e80b0cb0_14.m4a",
+   "seconds": 0.85,
+   "bytes": 5483
   },
   {
    "id": "es_tutor_e80c0759_38",
@@ -133681,6 +134971,12 @@
    "bytes": 9850
   },
   {
+   "id": "es_tutor_e9a4c61f_20",
+   "file": "es_tutor_e9a4c61f_20.m4a",
+   "seconds": 0.98,
+   "bytes": 6131
+  },
+  {
    "id": "es_tutor_e9a64ec0_69",
    "file": "es_tutor_e9a64ec0_69.m4a",
    "seconds": 3.8,
@@ -134443,6 +135739,12 @@
    "bytes": 20644
   },
   {
+   "id": "es_tutor_eb032296_12",
+   "file": "es_tutor_eb032296_12.m4a",
+   "seconds": 0.73,
+   "bytes": 4901
+  },
+  {
    "id": "es_tutor_eb046a04_67",
    "file": "es_tutor_eb046a04_67.m4a",
    "seconds": 3.82,
@@ -134689,10 +135991,22 @@
    "bytes": 9409
   },
   {
+   "id": "es_tutor_eb78ece5_44",
+   "file": "es_tutor_eb78ece5_44.m4a",
+   "seconds": 2.8,
+   "bytes": 15594
+  },
+  {
    "id": "es_tutor_eb7a5b17_47",
    "file": "es_tutor_eb7a5b17_47.m4a",
    "seconds": 2.6,
    "bytes": 14271
+  },
+  {
+   "id": "es_tutor_eb7b296e_50",
+   "file": "es_tutor_eb7b296e_50.m4a",
+   "seconds": 2.86,
+   "bytes": 15746
   },
   {
    "id": "es_tutor_eb7e89f9_36",
@@ -134717,6 +136031,12 @@
    "file": "es_tutor_eb870f42_44.m4a",
    "seconds": 2.64,
    "bytes": 14616
+  },
+  {
+   "id": "es_tutor_eb88e7bf_41",
+   "file": "es_tutor_eb88e7bf_41.m4a",
+   "seconds": 2.36,
+   "bytes": 13244
   },
   {
    "id": "es_tutor_eb89703a_71",
@@ -135005,6 +136325,12 @@
    "file": "es_tutor_ec0a9794_5.m4a",
    "seconds": 0.45,
    "bytes": 3524
+  },
+  {
+   "id": "es_tutor_ec0ded63_10",
+   "file": "es_tutor_ec0ded63_10.m4a",
+   "seconds": 0.58,
+   "bytes": 4198
   },
   {
    "id": "es_tutor_ec1249c1_25",
@@ -136387,6 +137713,12 @@
    "bytes": 20529
   },
   {
+   "id": "es_tutor_eeaa97e0_22",
+   "file": "es_tutor_eeaa97e0_22.m4a",
+   "seconds": 1.38,
+   "bytes": 8405
+  },
+  {
    "id": "es_tutor_eeab6920_7",
    "file": "es_tutor_eeab6920_7.m4a",
    "seconds": 0.52,
@@ -137171,6 +138503,12 @@
    "file": "es_tutor_efea98ce_66.m4a",
    "seconds": 3.88,
    "bytes": 21100
+  },
+  {
+   "id": "es_tutor_efeafe4a_11",
+   "file": "es_tutor_efeafe4a_11.m4a",
+   "seconds": 0.72,
+   "bytes": 4901
   },
   {
    "id": "es_tutor_efeb376c_64",
@@ -138559,6 +139897,12 @@
    "bytes": 9522
   },
   {
+   "id": "es_tutor_f286f0f1_13",
+   "file": "es_tutor_f286f0f1_13.m4a",
+   "seconds": 0.81,
+   "bytes": 5423
+  },
+  {
    "id": "es_tutor_f2896711_15",
    "file": "es_tutor_f2896711_15.m4a",
    "seconds": 0.86,
@@ -138701,6 +140045,12 @@
    "file": "es_tutor_f2bb5318_33.m4a",
    "seconds": 1.6,
    "bytes": 9400
+  },
+  {
+   "id": "es_tutor_f2bbff92_46",
+   "file": "es_tutor_f2bbff92_46.m4a",
+   "seconds": 2.48,
+   "bytes": 13950
   },
   {
    "id": "es_tutor_f2bd51bd_57",
@@ -139879,6 +141229,12 @@
    "bytes": 11157
   },
   {
+   "id": "es_tutor_f4bf3ed3_40",
+   "file": "es_tutor_f4bf3ed3_40.m4a",
+   "seconds": 2.32,
+   "bytes": 12923
+  },
+  {
    "id": "es_tutor_f4c30ba0_59",
    "file": "es_tutor_f4c30ba0_59.m4a",
    "seconds": 3.52,
@@ -140551,12 +141907,6 @@
    "bytes": 33103
   },
   {
-   "id": "es_tutor_f5dcf933_25",
-   "file": "es_tutor_f5dcf933_25.m4a",
-   "seconds": 1.44,
-   "bytes": 8488
-  },
-  {
    "id": "es_tutor_f5e078d0_24",
    "file": "es_tutor_f5e078d0_24.m4a",
    "seconds": 1.54,
@@ -140699,6 +142049,12 @@
    "file": "es_tutor_f61b61f5_51.m4a",
    "seconds": 3.85,
    "bytes": 20764
+  },
+  {
+   "id": "es_tutor_f61bc73d_47",
+   "file": "es_tutor_f61bc73d_47.m4a",
+   "seconds": 2.17,
+   "bytes": 12340
   },
   {
    "id": "es_tutor_f61cb01b_60",
@@ -141301,6 +142657,12 @@
    "bytes": 9857
   },
   {
+   "id": "es_tutor_f709d28b_11",
+   "file": "es_tutor_f709d28b_11.m4a",
+   "seconds": 0.79,
+   "bytes": 5141
+  },
+  {
    "id": "es_tutor_f70e9a03_43",
    "file": "es_tutor_f70e9a03_43.m4a",
    "seconds": 2.96,
@@ -141541,6 +142903,12 @@
    "bytes": 10355
   },
   {
+   "id": "es_tutor_f773a991_13",
+   "file": "es_tutor_f773a991_13.m4a",
+   "seconds": 0.75,
+   "bytes": 5231
+  },
+  {
    "id": "es_tutor_f77533ca_27",
    "file": "es_tutor_f77533ca_27.m4a",
    "seconds": 1.54,
@@ -141647,6 +143015,12 @@
    "file": "es_tutor_f7a5fd2c_29.m4a",
    "seconds": 1.61,
    "bytes": 9404
+  },
+  {
+   "id": "es_tutor_f7a77a17_38",
+   "file": "es_tutor_f7a77a17_38.m4a",
+   "seconds": 1.99,
+   "bytes": 11324
   },
   {
    "id": "es_tutor_f7aa0c46_192",
@@ -141793,6 +143167,12 @@
    "bytes": 13463
   },
   {
+   "id": "es_tutor_f7e1c652_34",
+   "file": "es_tutor_f7e1c652_34.m4a",
+   "seconds": 1.74,
+   "bytes": 10149
+  },
+  {
    "id": "es_tutor_f7e539f0_90",
    "file": "es_tutor_f7e539f0_90.m4a",
    "seconds": 4.9,
@@ -141923,6 +143303,12 @@
    "file": "es_tutor_f8112a93_53.m4a",
    "seconds": 3.29,
    "bytes": 17974
+  },
+  {
+   "id": "es_tutor_f811355e_37",
+   "file": "es_tutor_f811355e_37.m4a",
+   "seconds": 2.07,
+   "bytes": 11813
   },
   {
    "id": "es_tutor_f814f256_43",
@@ -142433,6 +143819,12 @@
    "file": "es_tutor_f8fd4256_42.m4a",
    "seconds": 2.22,
    "bytes": 12499
+  },
+  {
+   "id": "es_tutor_f90334e2_38",
+   "file": "es_tutor_f90334e2_38.m4a",
+   "seconds": 2.22,
+   "bytes": 12492
   },
   {
    "id": "es_tutor_f9033b02_88",
@@ -143353,6 +144745,12 @@
    "bytes": 14917
   },
   {
+   "id": "es_tutor_fa89ba7a_32",
+   "file": "es_tutor_fa89ba7a_32.m4a",
+   "seconds": 1.86,
+   "bytes": 10599
+  },
+  {
    "id": "es_tutor_fa8bb967_47",
    "file": "es_tutor_fa8bb967_47.m4a",
    "seconds": 2.65,
@@ -143501,6 +144899,12 @@
    "file": "es_tutor_fad8a79f_84.m4a",
    "seconds": 4.53,
    "bytes": 24298
+  },
+  {
+   "id": "es_tutor_fadbd0fa_37",
+   "file": "es_tutor_fadbd0fa_37.m4a",
+   "seconds": 2.07,
+   "bytes": 11894
   },
   {
    "id": "es_tutor_fadeb186_46",
@@ -143689,6 +145093,12 @@
    "bytes": 16505
   },
   {
+   "id": "es_tutor_fb387ac5_35",
+   "file": "es_tutor_fb387ac5_35.m4a",
+   "seconds": 1.72,
+   "bytes": 9849
+  },
+  {
    "id": "es_tutor_fb3a0b04_72",
    "file": "es_tutor_fb3a0b04_72.m4a",
    "seconds": 4.04,
@@ -143861,6 +145271,12 @@
    "file": "es_tutor_fb815707_4.m4a",
    "seconds": 0.44,
    "bytes": 3488
+  },
+  {
+   "id": "es_tutor_fb839749_38",
+   "file": "es_tutor_fb839749_38.m4a",
+   "seconds": 1.87,
+   "bytes": 10948
   },
   {
    "id": "es_tutor_fb83b65f_59",
@@ -144443,6 +145859,12 @@
    "file": "es_tutor_fc9dc25b_6.m4a",
    "seconds": 0.49,
    "bytes": 3699
+  },
+  {
+   "id": "es_tutor_fc9e3108_41",
+   "file": "es_tutor_fc9e3108_41.m4a",
+   "seconds": 2.28,
+   "bytes": 12699
   },
   {
    "id": "es_tutor_fca17d16_52",
@@ -145069,6 +146491,12 @@
    "bytes": 3801
   },
   {
+   "id": "es_tutor_fd946297_52",
+   "file": "es_tutor_fd946297_52.m4a",
+   "seconds": 3.12,
+   "bytes": 17192
+  },
+  {
    "id": "es_tutor_fd9474c6_34",
    "file": "es_tutor_fd9474c6_34.m4a",
    "seconds": 1.96,
@@ -145603,6 +147031,12 @@
    "bytes": 13989
   },
   {
+   "id": "es_tutor_fe78486d_50",
+   "file": "es_tutor_fe78486d_50.m4a",
+   "seconds": 3.08,
+   "bytes": 17051
+  },
+  {
    "id": "es_tutor_fe7a8187_70",
    "file": "es_tutor_fe7a8187_70.m4a",
    "seconds": 4.21,
@@ -145889,12 +147323,6 @@
    "file": "es_tutor_ff000059_7.m4a",
    "seconds": 0.56,
    "bytes": 3910
-  },
-  {
-   "id": "es_tutor_ff12a19b_24",
-   "file": "es_tutor_ff12a19b_24.m4a",
-   "seconds": 1.3,
-   "bytes": 7731
   },
   {
    "id": "es_tutor_ff134c5e_59",
