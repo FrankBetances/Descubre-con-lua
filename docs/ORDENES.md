@@ -1201,9 +1201,9 @@ Estado: abierta
 >
 > (22/12/2026) «te habia puesto una alerta del playstore que me advertía que si era mayor de 500 mb no podria subirlo, no esta en tus notas ?»
 Fuente: docs/ORDENES.md (O-20261217-4, el aviso de Google Play sobre los 500 MB); assets/voice y assets/voice_pack (1120 MB de grabaciones en AAC, de los 1211 MB del AAB del run 51036504843).
-- [ ] El AAB entero pesa menos de 500 MB y el CI falla si pasa · evidencia:
-- [ ] El APK de pruebas pesa menos de 650 MB y lleva las 81253 voces · evidencia:
-- [ ] Las eses y las efes no se apagan: ninguna franja de la voz cambia más de 2 dB frente a la original · evidencia:
+- [x] El AAB entero pesa menos de 500 MB y el CI falla si pasa · evidencia: .github/workflows/ci.yml, el run 51097546879 de main en verde midió 478 MB; el run 51064621559 falló con 503 MB
+- [x] El APK de pruebas pesa menos de 650 MB y lleva las 81253 voces · evidencia: tools/apk_unico.py, en el run 51097546879 de main: 499 MB con las 81887 grabaciones del repositorio
+- [x] Las eses y las efes no se apagan: ninguna franja de la voz cambia más de 2 dB frente a la original · evidencia: tools/voces_android.py, con --medir 900 el cambio mayor es de 1,1 dB
 - [ ] Frank oye las voces en su Android y las da por buenas · evidencia:
 
 ## O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build
