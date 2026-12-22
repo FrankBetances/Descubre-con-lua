@@ -1192,7 +1192,7 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [ ] Inicio, En casa, Hoy y Modo Aula, Hoy: un campo de color con Lúa y el titular, y cada tarjeta con su color, en las cinco edades · evidencia:
 - [ ] Inicio, En casa, Hoy, El juego de hoy: se ve como un juego, con la lámina de la escena y Lúa, y no como una lista de frases; los seis pasos siguen dentro · evidencia:
 - [ ] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia:
-- [ ] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia:
+- [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
 ## O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build
 
