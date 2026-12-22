@@ -24,6 +24,9 @@ class NomesInicio {
       es: 'La lección de la semana para el aula');
   static const quenFaiIsto =
       LocalizedString(gl: 'Quen fai isto', es: 'Quién hace esto');
+  static const lema = LocalizedString(
+      gl: 'A alegría de oír as súas primeiras palabras.',
+      es: 'La alegría de oír sus primeras palabras.');
   static const privacidade = LocalizedString(
       gl: 'Sen datos, sen contas e sen conexión',
       es: 'Sin datos, sin cuentas y sin conexión');

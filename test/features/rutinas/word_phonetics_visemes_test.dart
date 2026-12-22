@@ -255,6 +255,10 @@ void main() {
       expect(f('Where are you?'), 'uér ar yu');
       expect(f('cake'), 'kéik');
       expect(f('slide'), 'sláid');
+      // Salía leída letra a letra: «kommunity», «donashon».
+      expect(f('community'), 'komiúniti');
+      expect(f('donation'), 'dounéishon');
+      expect(f('donation', gl: true), 'dounéixon');
     });
   });
 }

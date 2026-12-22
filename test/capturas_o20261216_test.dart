@@ -18,33 +18,33 @@ import 'package:descubre_con_lua/features/rutinas/views/micro_capsule_session_sc
 import 'package:descubre_con_lua/main.dart';
 
 Future<void> _loadRealFonts() async {
-  final nunito = FontLoader('Nunito');
+  final jakarta = FontLoader('PlusJakartaSans');
   for (final f in [
-    'assets/fonts/Nunito-Regular.ttf',
-    'assets/fonts/Nunito-SemiBold.ttf',
-    'assets/fonts/Nunito-Bold.ttf',
-    'assets/fonts/Nunito-ExtraBold.ttf',
+    'assets/fonts/PlusJakartaSans-Regular.ttf',
+    'assets/fonts/PlusJakartaSans-SemiBold.ttf',
+    'assets/fonts/PlusJakartaSans-Bold.ttf',
+    'assets/fonts/PlusJakartaSans-ExtraBold.ttf',
   ]) {
     final file = File(f);
     if (file.existsSync()) {
-      nunito
+      jakarta
           .addFont(Future.value(ByteData.view(file.readAsBytesSync().buffer)));
     }
   }
-  await nunito.load();
+  await jakarta.load();
 
-  final fredoka = FontLoader('Fredoka');
+  final newsreader = FontLoader('Newsreader');
   for (final f in [
-    'assets/fonts/Fredoka-SemiBold.ttf',
-    'assets/fonts/Fredoka-Bold.ttf',
+    'assets/fonts/Newsreader-Medium.ttf',
+    'assets/fonts/Newsreader-SemiBold.ttf',
   ]) {
     final file = File(f);
     if (file.existsSync()) {
-      fredoka
+      newsreader
           .addFont(Future.value(ByteData.view(file.readAsBytesSync().buffer)));
     }
   }
-  await fredoka.load();
+  await newsreader.load();
 }
 
 void main() {

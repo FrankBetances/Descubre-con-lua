@@ -9,7 +9,6 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
-import '../../../core/brand/lua_pixel.dart';
 import '../../criancas/xogo_lua.dart' show CatalogoLua;
 import '../../../core/curriculum/escenas.dart';
 import '../../../core/localization/app_language.dart';
@@ -23,7 +22,9 @@ import '../../../core/theme/app_theme.dart';
 import '../../rutinas/widgets/daily_micro_capsules_planner.dart';
 import '../../../data/models/fsrs_card_model.dart';
 import '../../../core/widgets/cabecera.dart';
+import '../../../core/widgets/celebracion_xuntos.dart';
 import '../../../core/widgets/mosaico_tarxetas.dart';
+import '../../../core/widgets/movimiento.dart';
 import '../../../data/models/calendario_model.dart';
 import '../../../data/models/cuento_model.dart';
 import '../../../data/models/dia_calendario_dual_model.dart';
@@ -920,6 +921,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     ...[
                       const SizedBox(height: 6),
                       BannerUnidade(
+                        campo: AppTheme.campoDeCurso(widget.cursoId),
                         // O-20261217-2: de 2 a 6, la escena y su STEAM.
                         titulo: escenaHoxe?.tema.resolve(lang) ??
                             u.titulo.resolve(lang),
@@ -1731,113 +1733,79 @@ class _TarxetaXogo extends StatelessWidget {
   Widget build(BuildContext context) {
     final isGl = language == AppLanguage.gl;
     final fam = dia.familias;
+    final e = escena;
+    final conEscena = e != null && e.dialogo.isNotEmpty;
+    final campo = conEscena
+        ? AppTheme.campoDeCurso('curso_${e.id.split('.').first}')
+        : AppTheme.campoRosa;
+    // O-20261222-3: se ve como un juego. Lúa, el tema y «Comenzar» arriba, y
+    // debajo el tablero: seis casillas de color, cada una con su lámina.
     return Container(
       key: const Key('hoxe_xogo'),
+      clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
-        color: context.acentoTint,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: context.acento.withAlpha(70)),
-        boxShadow: [
-          BoxShadow(
-            color: context.acento.withAlpha(36),
-            blurRadius: 18,
-            offset: const Offset(0, 6),
-          ),
-        ],
+        color: campo,
+        borderRadius: BorderRadius.circular(28),
       ),
-      padding: const EdgeInsets.fromLTRB(18, 16, 18, 18),
+      padding: const EdgeInsets.fromLTRB(16, 18, 16, 18),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Expanded(
-                child: Text(
-                  rotulo,
-                  style: TextStyle(
-                    fontSize: 12.5,
-                    fontWeight: FontWeight.w800,
-                    letterSpacing: 0.8,
-                    color: context.acento,
-                  ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      rotulo,
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: 0.8,
+                        color: AppTheme.tinta,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      conEscena
+                          ? e.tema.resolve(language)
+                          : fam.momento.resolve(language),
+                      key: const Key('hoxe_xogo_titulo'),
+                      style: const TextStyle(
+                        fontFamily: AppTheme.fontTitulos,
+                        fontSize: 31,
+                        fontWeight: FontWeight.w600,
+                        color: AppTheme.tinta,
+                        height: 1.05,
+                      ),
+                    ),
+                    if (e?.steam?.resolve(language) case final st?
+                        when conEscena && st.isNotEmpty) ...[
+                      const SizedBox(height: 6),
+                      Text(
+                        'STEAM: $st',
+                        key: const Key('hoxe_xogo_steam'),
+                        style: const TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w700,
+                          color: AppTheme.tinta,
+                          height: 1.25,
+                        ),
+                      ),
+                    ],
+                  ],
                 ),
               ),
-              const SizedBox(width: 8),
+              const SizedBox(width: 10),
               const ExcludeSemantics(
-                child: LuaPixel(pose: LuaPose.head, size: 34),
+                child: SaltoLua(
+                  alEntrar: true,
+                  child: MedallonLua(tam: 96, child: LuaValeria(ancho: 64)),
+                ),
               ),
             ],
           ),
-          const SizedBox(height: 6),
-          if (escena case final e? when e.dialogo.isNotEmpty) ...[
-            Text(
-              e.tema.resolve(language),
-              key: const Key('hoxe_xogo_titulo'),
-              style: const TextStyle(
-                fontSize: 23,
-                fontWeight: FontWeight.w800,
-                color: AppTheme.textPrimary,
-                height: 1.15,
-              ),
-            ),
-            if (e.steam?.resolve(language) case final st?
-                when st.isNotEmpty) ...[
-              const SizedBox(height: 4),
-              Text(
-                'STEAM: $st',
-                key: const Key('hoxe_xogo_steam'),
-                style: TextStyle(
-                  fontSize: 13.5,
-                  fontWeight: FontWeight.w700,
-                  color: context.acento,
-                ),
-              ),
-            ],
-            const SizedBox(height: 10),
-            for (final (i, d) in e.dialogo.indexed)
-              _PasoEscalonado(
-                key: Key('hoxe_xogo_paso_${i + 1}'),
-                numero: i + 1,
-                total: e.dialogo.length,
-                paso: d,
-                language: language,
-              ),
-            const SizedBox(height: 6),
-            Text(
-              '${fam.momento.resolve(language)}: '
-              '${_comezo(fam.rutinaFogar.resolve(language))}',
-              key: const Key('hoxe_xogo_texto'),
-              style: const TextStyle(
-                fontSize: 14,
-                color: AppTheme.textSecondary,
-                height: 1.4,
-              ),
-            ),
-          ] else ...[
-            Text(
-              fam.momento.resolve(language),
-              key: const Key('hoxe_xogo_titulo'),
-              style: const TextStyle(
-                fontSize: 23,
-                fontWeight: FontWeight.w800,
-                color: AppTheme.textPrimary,
-                height: 1.15,
-              ),
-            ),
-            const SizedBox(height: 8),
-            // Entera: cortada con puntos suspensivos se perdía justo el título
-            // del cuento, que es lo que une el juego con la escuela.
-            Text(
-              _comezo(fam.rutinaFogar.resolve(language)),
-              key: const Key('hoxe_xogo_texto'),
-              style: const TextStyle(
-                fontSize: 15.5,
-                color: AppTheme.textPrimary,
-                height: 1.4,
-              ),
-            ),
-          ],
           const SizedBox(height: 16),
           if (!feito)
             SizedBox(
@@ -1861,7 +1829,7 @@ class _TarxetaXogo extends StatelessWidget {
               children: [
                 const Icon(
                   Icons.check_circle_rounded,
-                  color: AppTheme.successInk,
+                  color: AppTheme.tinta,
                   size: 26,
                 ),
                 const SizedBox(width: 8),
@@ -1877,7 +1845,7 @@ class _TarxetaXogo extends StatelessWidget {
                     style: const TextStyle(
                       fontSize: 15,
                       fontWeight: FontWeight.w800,
-                      color: AppTheme.successInk,
+                      color: AppTheme.tinta,
                       height: 1.3,
                     ),
                   ),
@@ -1888,8 +1856,82 @@ class _TarxetaXogo extends StatelessWidget {
                 ),
               ],
             ),
+          if (conEscena) ...[
+            const SizedBox(height: 16),
+            _Taboleiro(escena: e, language: language),
+          ],
+          const SizedBox(height: 12),
+          Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: const Color(0x99FFFFFF),
+              borderRadius: BorderRadius.circular(20),
+            ),
+            // Entera: cortada con puntos suspensivos se perdía justo el título
+            // del cuento, que es lo que une el juego con la escuela.
+            child: Text(
+              conEscena
+                  ? '${fam.momento.resolve(language)}: '
+                      '${_comezo(fam.rutinaFogar.resolve(language))}'
+                  : _comezo(fam.rutinaFogar.resolve(language)),
+              key: const Key('hoxe_xogo_texto'),
+              style: const TextStyle(
+                fontSize: 15,
+                color: AppTheme.tinta,
+                height: 1.4,
+              ),
+            ),
+          ),
         ],
       ),
+    );
+  }
+}
+
+/// Las seis casillas del juego, de dos en dos. Con la letra grande del sistema
+/// van en una columna, para que nada se corte.
+class _Taboleiro extends StatelessWidget {
+  const _Taboleiro({required this.escena, required this.language});
+
+  final EscenaSemana escena;
+  final AppLanguage language;
+
+  @override
+  Widget build(BuildContext context) {
+    final porFila = MediaQuery.textScalerOf(context).scale(1) > 1.3 ? 1 : 2;
+    final pasos = escena.dialogo;
+    return Column(
+      children: [
+        for (var i = 0; i < pasos.length; i += porFila)
+          Padding(
+            padding: EdgeInsets.only(top: i == 0 ? 0 : 10),
+            child: IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (var j = i; j < i + porFila; j++) ...[
+                    if (j > i) const SizedBox(width: 10),
+                    Expanded(
+                      child: j >= pasos.length
+                          ? const SizedBox.shrink()
+                          : Entrada(
+                              orden: j,
+                              child: _PasoEscalonado(
+                                key: Key('hoxe_xogo_paso_${j + 1}'),
+                                numero: j + 1,
+                                total: pasos.length,
+                                paso: pasos[j],
+                                palabra: escena.palabras[pasos[j].lamina],
+                                language: language,
+                              ),
+                            ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ),
+      ],
     );
   }
 }
@@ -1902,73 +1944,93 @@ class _PasoEscalonado extends StatelessWidget {
     required this.numero,
     required this.total,
     required this.paso,
+    required this.palabra,
     required this.language,
   });
 
   final int numero;
   final int total;
   final PasoDialogo paso;
+  final PalabraEscena? palabra;
   final AppLanguage language;
 
   @override
   Widget build(BuildContext context) {
-    final isGl = language == AppLanguage.gl;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
-      child: Row(
+    final campo = AppTheme.campos[(numero - 1) % AppTheme.campos.length];
+    return Container(
+      padding: const EdgeInsets.fromLTRB(10, 10, 10, 12),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(22),
+      ),
+      child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Container(
-            width: 30,
-            height: 30,
-            alignment: Alignment.center,
+            width: double.infinity,
+            padding: const EdgeInsets.all(8),
             decoration: BoxDecoration(
-              color: context.acento,
-              shape: BoxShape.circle,
+              color: campo,
+              borderRadius: BorderRadius.circular(16),
             ),
-            child: Text(
-              '$numero',
-              style: const TextStyle(
-                fontSize: 15,
-                fontWeight: FontWeight.w900,
-                color: Colors.white,
-              ),
-            ),
-          ),
-          const SizedBox(width: 10),
-          Expanded(
-            child: Column(
+            child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  isGl
-                      ? 'Paso $numero de $total · ${paso.nomeFase.resolve(language)}'
-                      : 'Paso $numero de $total · ${paso.nomeFase.resolve(language)}',
-                  style: TextStyle(
-                    fontSize: 12.5,
-                    fontWeight: FontWeight.w800,
-                    color: context.acento,
+                Container(
+                  constraints:
+                      const BoxConstraints(minWidth: 30, minHeight: 30),
+                  alignment: Alignment.center,
+                  decoration: const BoxDecoration(
+                    color: AppTheme.tinta,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Text(
+                    '$numero',
+                    style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w800,
+                      color: Colors.white,
+                    ),
                   ),
                 ),
-                const SizedBox(height: 2),
-                Text(
-                  paso.en,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w800,
-                    color: AppTheme.textPrimary,
-                    height: 1.3,
+                const Spacer(),
+                if (palabra case final w? when w.lamina != null)
+                  LaminaPalabra(
+                    clave: w.lamina!,
+                    significado: w.significado.resolve(language),
+                    lang: language,
+                    ancho: 78,
                   ),
-                ),
-                Text(
-                  paso.significado.resolve(language),
-                  style: const TextStyle(
-                    fontSize: 14,
-                    color: AppTheme.textSecondary,
-                    height: 1.3,
-                  ),
-                ),
               ],
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            'Paso $numero de $total · ${paso.nomeFase.resolve(language)}',
+            style: const TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w700,
+              color: AppTheme.petroleo,
+              height: 1.25,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            paso.en,
+            style: const TextStyle(
+              fontSize: 15.5,
+              fontWeight: FontWeight.w800,
+              color: AppTheme.tinta,
+              height: 1.25,
+            ),
+          ),
+          const SizedBox(height: 2),
+          Text(
+            paso.significado.resolve(language),
+            style: const TextStyle(
+              fontSize: 14,
+              color: AppTheme.textSecondary,
+              height: 1.3,
             ),
           ),
         ],

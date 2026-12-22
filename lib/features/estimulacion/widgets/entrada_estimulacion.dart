@@ -52,10 +52,9 @@ class EntradaEstimulacionCard extends StatelessWidget {
       child: Material(
         key: Key(
             enAula ? 'entrada_estimulacion_aula' : 'entrada_estimulacion_casa'),
-        color: Colors.white,
+        color: AppTheme.campoLila,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-          side: BorderSide(color: context.acento.withAlpha(90), width: 1.5),
         ),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
@@ -96,9 +95,9 @@ class EntradaEstimulacionCard extends StatelessWidget {
                             maxLines: 2,
                             style: const TextStyle(
                               fontFamily: AppTheme.fontTitulos,
-                              fontSize: 14,
-                              fontWeight: FontWeight.w700,
-                              color: AppTheme.textPrimary,
+                              fontSize: 15.5,
+                              fontWeight: FontWeight.w600,
+                              color: AppTheme.tinta,
                               height: 1.2,
                             ))
                       else
@@ -118,7 +117,7 @@ class EntradaEstimulacionCard extends StatelessWidget {
                           descricion,
                           style: const TextStyle(
                             fontSize: 14,
-                            color: AppTheme.textSecondary,
+                            color: AppTheme.tinta,
                             height: 1.35,
                           ),
                         ),
@@ -126,9 +125,10 @@ class EntradaEstimulacionCard extends StatelessWidget {
                   ),
                 ),
                 SizedBox(width: compacta ? 2 : 6),
-                Icon(
-                  Icons.chevron_right_rounded,
-                  color: context.acento,
+                const Icon(
+                  Icons.arrow_forward_rounded,
+                  color: AppTheme.tinta,
+                  size: 22,
                 ),
               ],
             ),

@@ -291,6 +291,17 @@ class Pasarela {
         for (final peso in ['Regular', 'SemiBold', 'Bold', 'ExtraBold'])
           'assets/fonts/Nunito-$peso.ttf',
       ],
+      'PlusJakartaSans': [
+        'assets/fonts/PlusJakartaSans-Regular.ttf',
+        'assets/fonts/PlusJakartaSans-SemiBold.ttf',
+        'assets/fonts/PlusJakartaSans-Bold.ttf',
+        'assets/fonts/PlusJakartaSans-ExtraBold.ttf',
+      ],
+      'Newsreader': [
+        'assets/fonts/Newsreader-Medium.ttf',
+        'assets/fonts/Newsreader-SemiBold.ttf',
+        'assets/fonts/Newsreader-MediumItalic.ttf',
+      ],
       'Fredoka': [
         for (final peso in ['SemiBold', 'Bold'])
           'assets/fonts/Fredoka-$peso.ttf',

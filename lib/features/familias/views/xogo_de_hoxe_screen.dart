@@ -6,6 +6,7 @@ import '../../../core/widgets/pauta_espera_recast.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
+import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/brand/lua_pixel.dart';
 import '../../../core/brand/lua_valeria.dart';
 import '../../../core/curriculum/escenas.dart';
@@ -15,6 +16,7 @@ import '../../../core/localization/significados.dart';
 import '../../../core/storage/calendario_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
+import '../../../core/widgets/celebracion_xuntos.dart';
 import '../../../core/widgets/movimiento.dart';
 import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../data/models/calendario_model.dart';
@@ -74,6 +76,7 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
   late AppLanguage _language = widget.language;
   bool _porque = false;
   bool _celebrado = false;
+  final _lista = ScrollController();
   late final SessionCountdownController _timer;
   late final bool _ownsTimer;
 
@@ -91,6 +94,7 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
 
   @override
   void dispose() {
+    _lista.dispose();
     if (_ownsTimer) {
       _timer.dispose();
     }
@@ -120,7 +124,15 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
   void _xaOFixemos() {
     _timer.pause();
     unawaited(widget.store.registrarHogar(widget.agora ?? DateTime.now()));
-    setState(() {});
+    // O-20261222-3: «Ya lo hicimos» también se celebra entre los dos.
+    setState(() => _celebrado = true);
+    if (_lista.hasClients) {
+      _lista.animateTo(
+        0,
+        duration: const Duration(milliseconds: 350),
+        curve: Curves.easeOut,
+      );
+    }
   }
 
   @override
@@ -149,6 +161,7 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
             Expanded(
               child: ListView(
                 key: const Key('xogo_de_hoxe'),
+                controller: _lista,
                 padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
                 children: [
                   Text(
@@ -160,6 +173,17 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       color: context.acento,
                     ),
                   ),
+                  if (_celebrado) ...[
+                    const SizedBox(height: 12),
+                    CelebracionXuntos(
+                      key: const Key('xogo_celebracion'),
+                      language: lang,
+                      agora: widget.agora,
+                      titular: isGl
+                          ? 'Bravo! Rematastes os 3 minutos de xogo xuntos.'
+                          : '¡Bravo! Habéis completado los 3 minutos de juego juntos.',
+                    ),
+                  ],
                   if (widget.escena case final e?
                       when e.dialogo.isNotEmpty) ...[
                     const SizedBox(height: 10),
@@ -185,46 +209,6 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       },
                     ),
                   ],
-                  if (_celebrado) ...[
-                    const SizedBox(height: 12),
-                    Container(
-                      key: const Key('xogo_celebracion'),
-                      padding: const EdgeInsets.all(14),
-                      decoration: BoxDecoration(
-                        color: Color.alphaBlend(
-                          AppTheme.successInk.withAlpha(14),
-                          Colors.white,
-                        ),
-                        borderRadius:
-                            BorderRadius.circular(AppTheme.radiusCard),
-                        border: Border.all(
-                          color: AppTheme.successInk.withAlpha(80),
-                        ),
-                      ),
-                      child: Row(
-                        children: [
-                          const SaltoLua(
-                            alEntrar: true,
-                            child: LuaValeria(ancho: 56, cara: CaraLua.love),
-                          ),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Text(
-                              isGl
-                                  ? 'Bravo! Rematastes os 3 minutos de xogo xuntos.'
-                                  : '¡Bravo! Habéis completado los 3 minutos de juego juntos.',
-                              style: const TextStyle(
-                                fontSize: 15,
-                                fontWeight: FontWeight.w700,
-                                color: AppTheme.successInk,
-                                height: 1.35,
-                              ),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
                   const SizedBox(height: 14),
                   Text(
                     isGl ? 'O momento' : 'El momento',
@@ -240,10 +224,11 @@ class _XogoDeHoxeScreenState extends State<XogoDeHoxeScreen> {
                       fam.momento.resolve(lang),
                       key: const Key('xogo_momento'),
                       style: const TextStyle(
-                        fontSize: 26,
-                        fontWeight: FontWeight.w800,
-                        color: AppTheme.textPrimary,
-                        height: 1.15,
+                        fontFamily: AppTheme.fontTitulos,
+                        fontSize: 29,
+                        fontWeight: FontWeight.w600,
+                        color: AppTheme.tinta,
+                        height: 1.1,
                       ),
                     ),
                   ),
@@ -608,122 +593,188 @@ class _DialogoLuaXogoState extends State<DialogoLuaXogo> {
     final pasos = widget.escena.dialogo;
     final p = pasos[_i];
     final ultimo = _i == pasos.length - 1;
-    return Container(
+    final w = widget.escena.palabras[p.lamina];
+    // O-20261222-3: cada pregunta, su color, su lámina grande y Lúa hablando.
+    return AnimatedContainer(
       key: const Key('xogo_escena'),
-      padding: const EdgeInsets.all(16),
+      duration: movimientoQuieto(context)
+          ? Duration.zero
+          : const Duration(milliseconds: 350),
+      padding: const EdgeInsets.fromLTRB(16, 18, 16, 16),
       decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-        border: Border.all(color: context.acento.withAlpha(90)),
+        color: AppTheme.campos[_i % AppTheme.campos.length],
+        borderRadius: BorderRadius.circular(28),
       ),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Text(
             widget.escena.tema.resolve(lang),
             key: const Key('xogo_escena_tema'),
             style: const TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: AppTheme.textPrimary,
+              fontFamily: AppTheme.fontTitulos,
+              fontSize: 27,
+              fontWeight: FontWeight.w600,
+              color: AppTheme.tinta,
+              height: 1.08,
             ),
           ),
-          if (widget.escena.steam case final st?)
+          if (widget.escena.steam case final st?) ...[
+            const SizedBox(height: 4),
             Text(
               st.resolve(lang),
               style: const TextStyle(
-                fontSize: 13.5,
-                color: AppTheme.textSecondary,
+                fontSize: 14,
+                fontWeight: FontWeight.w600,
+                color: AppTheme.tinta,
                 height: 1.35,
               ),
             ),
+          ],
           const SizedBox(height: 12),
-          Text(
-            '${isGl ? 'Paso' : 'Paso'} ${_i + 1} / ${pasos.length} · ${p.nomeFase.resolve(lang)}',
-            key: Key('xogo_escena_paso_${_i + 1}'),
-            style: TextStyle(
-              fontSize: 12.5,
-              fontWeight: FontWeight.w800,
-              letterSpacing: 0.6,
-              color: context.acento,
-            ),
+          // Los pasos, como las casillas del tablero: por dónde vais.
+          Row(
+            children: [
+              for (var k = 0; k < pasos.length; k++)
+                Expanded(
+                  child: Container(
+                    height: 10,
+                    margin: EdgeInsets.only(left: k == 0 ? 0 : 5),
+                    decoration: BoxDecoration(
+                      color: k <= _i ? AppTheme.tinta : const Color(0x99FFFFFF),
+                      borderRadius: BorderRadius.circular(5),
+                    ),
+                  ),
+                ),
+            ],
           ),
           const SizedBox(height: 8),
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              SaltoLua(
-                key: ValueKey('xogo_lua_$_i'),
-                alEntrar: true,
-                child: const LuaValeria(ancho: 64),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Column(
+          Text(
+            'Paso ${_i + 1} / ${pasos.length} · ${p.nomeFase.resolve(lang)}',
+            key: Key('xogo_escena_paso_${_i + 1}'),
+            style: const TextStyle(
+              fontSize: 13,
+              fontWeight: FontWeight.w800,
+              color: AppTheme.tinta,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(24),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (w != null && w.lamina != null) ...[
+                  Center(
+                    child: Entrada(
+                      key: ValueKey('xogo_lamina_$_i'),
+                      child: LaminaPalabra(
+                        clave: w.lamina!,
+                        significado: w.significado.resolve(lang),
+                        lang: lang,
+                        ancho: 210,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                ],
+                Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    BotonEscuchar(
-                      key: const Key('xogo_escena_pregunta'),
-                      audioService: widget.audioService,
-                      texto: p.en,
-                      language: AppLanguage.en,
-                      interfaz: lang,
-                      style: estiloIngles(p.en, paraNeno: true),
-                      descripcion: p.en,
+                    SaltoLua(
+                      key: ValueKey('xogo_lua_$_i'),
+                      alEntrar: true,
+                      child: const MedallonLua(
+                        tam: 68,
+                        child: LuaValeria(ancho: 48),
+                      ),
                     ),
-                    Text(
-                      p.significado.resolve(lang),
-                      style: const TextStyle(
-                        fontSize: 14,
-                        color: AppTheme.textSecondary,
-                        height: 1.3,
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          BotonEscuchar(
+                            key: const Key('xogo_escena_pregunta'),
+                            audioService: widget.audioService,
+                            texto: p.en,
+                            language: AppLanguage.en,
+                            interfaz: lang,
+                            style: estiloIngles(p.en, paraNeno: true),
+                            descripcion: p.en,
+                          ),
+                          Text(
+                            p.significado.resolve(lang),
+                            style: const TextStyle(
+                              fontSize: 15,
+                              color: AppTheme.textSecondary,
+                              height: 1.3,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ],
                 ),
-              ),
-            ],
+                if (_resposta) ...[
+                  const SizedBox(height: 12),
+                  Entrada(
+                    child: Container(
+                      padding: const EdgeInsets.all(12),
+                      decoration: BoxDecoration(
+                        color: AppTheme.docentesTint,
+                        borderRadius: BorderRadius.circular(18),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          BotonEscuchar(
+                            key: const Key('xogo_escena_resposta'),
+                            audioService: widget.audioService,
+                            texto: p.respuesta,
+                            language: AppLanguage.en,
+                            interfaz: lang,
+                            style: estiloIngles(p.respuesta, paraNeno: true),
+                            descripcion: p.respuesta,
+                          ),
+                          Text(
+                            p.respuestaSignificado.resolve(lang),
+                            style: const TextStyle(
+                              fontSize: 15,
+                              color: AppTheme.textSecondary,
+                              height: 1.3,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+              ],
+            ),
           ),
-          const SizedBox(height: 10),
-          if (_resposta) ...[
-            BotonEscuchar(
-              key: const Key('xogo_escena_resposta'),
-              audioService: widget.audioService,
-              texto: p.respuesta,
-              language: AppLanguage.en,
-              interfaz: lang,
-              style: estiloIngles(p.respuesta, paraNeno: true),
-              descripcion: p.respuesta,
-            ),
-            Text(
-              p.respuestaSignificado.resolve(lang),
-              style: const TextStyle(
-                fontSize: 14,
-                color: AppTheme.textSecondary,
-                height: 1.3,
-              ),
-            ),
-            const SizedBox(height: 10),
-          ],
-          Align(
-            alignment: Alignment.centerRight,
-            child: FilledButton(
-              key: const Key('xogo_escena_seguinte'),
-              onPressed: () => setState(() {
-                if (!_resposta) {
-                  _resposta = true;
-                } else {
-                  _resposta = false;
-                  _i = ultimo ? 0 : _i + 1;
-                }
-              }),
-              child: Text(
-                !_resposta
-                    ? (isGl ? 'Ver a resposta' : 'Ver la respuesta')
-                    : ultimo
-                        ? (isGl ? 'Volver empezar' : 'Volver a empezar')
-                        : (isGl ? 'Seguinte pregunta' : 'Siguiente pregunta'),
-              ),
+          const SizedBox(height: 14),
+          FilledButton(
+            key: const Key('xogo_escena_seguinte'),
+            style: FilledButton.styleFrom(minimumSize: const Size(0, 54)),
+            onPressed: () => setState(() {
+              if (!_resposta) {
+                _resposta = true;
+              } else {
+                _resposta = false;
+                _i = ultimo ? 0 : _i + 1;
+              }
+            }),
+            child: Text(
+              !_resposta
+                  ? (isGl ? 'Ver a resposta' : 'Ver la respuesta')
+                  : ultimo
+                      ? (isGl ? 'Volver empezar' : 'Volver a empezar')
+                      : (isGl ? 'Seguinte pregunta' : 'Siguiente pregunta'),
             ),
           ),
         ],

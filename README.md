@@ -365,8 +365,8 @@ Las condiciones de una licencia institucional se acuerdan caso por caso y
 **pueden ser gratuitas** (convenios con administraciones, pilotos). Se piden en
 frank.alberto.betances.reinoso@gmail.com.
 
-Los componentes de terceros conservan su licencia: las tipografías Nunito y
-Fredoka (SIL OFL 1.1), las imágenes de Fluent Emoji (MIT), Google ARCore SDK,
+Los componentes de terceros conservan su licencia: las tipografías
+Newsreader, Plus Jakarta Sans, Nunito y Fredoka (SIL OFL 1.1), las imágenes de Fluent Emoji (MIT), Google ARCore SDK,
 Google Filament y Google MediaPipe Tasks Vision (Apache 2.0), Flutter y sus
 paquetes, y los modelos de voz Celtia, Sharvard y LJSpeech, que **solo corren en
 compilación y nunca en el aparato**. Los logotipos institucionales son marcas de

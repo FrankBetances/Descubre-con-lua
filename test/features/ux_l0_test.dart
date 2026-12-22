@@ -162,13 +162,13 @@ void main() {
       await completo.initialize();
       // La tipografía real: con la de relleno de los tests, más ancha, se
       // parte cualquier etiqueta y el test no mide la app (regla 1c).
-      final nunito = FontLoader('Nunito');
+      final jakarta = FontLoader('PlusJakartaSans');
       for (final peso in ['Regular', 'SemiBold', 'Bold', 'ExtraBold']) {
-        nunito.addFont(File('assets/fonts/Nunito-$peso.ttf')
+        jakarta.addFont(File('assets/fonts/PlusJakartaSans-$peso.ttf')
             .readAsBytes()
             .then((b) => ByteData.view(b.buffer)));
       }
-      await nunito.load();
+      await jakarta.load();
     });
 
     testWidgets('ningún texto de la barra se parte, y volver tiene nombre',

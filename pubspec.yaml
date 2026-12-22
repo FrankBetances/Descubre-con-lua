@@ -144,6 +144,27 @@ flutter:
           weight: 800
     # O-20261119-8: Fredoka en los títulos, como en Valeria (src/ui/fonts.ts).
     # Instancias fijas de 600 y 700 sacadas de la variable de google/fonts (OFL).
+    - family: Newsreader
+      fonts:
+        - asset: assets/fonts/Newsreader-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Newsreader-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Newsreader-MediumItalic.ttf
+          weight: 500
+          style: italic
+    # O-20261222-3: las dos letras de earlifyhealth.com. Instancias fijas
+    # sacadas de las variables de google/fonts (OFL).
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-ExtraBold.ttf
+          weight: 800
     - family: Fredoka
       fonts:
         - asset: assets/fonts/Fredoka-SemiBold.ttf

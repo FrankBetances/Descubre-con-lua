@@ -79,8 +79,9 @@ class TarxetaEscolaScreen extends StatelessWidget {
                             crianza.nome,
                             key: const Key('tarxeta_escola_nome'),
                             style: const TextStyle(
+                              fontFamily: AppTheme.fontTitulos,
                               fontSize: 22,
-                              fontWeight: FontWeight.w800,
+                              fontWeight: FontWeight.w600,
                               color: AppTheme.textPrimary,
                             ),
                           ),

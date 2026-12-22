@@ -19,22 +19,22 @@ void main() {
       expect(theme.colorScheme.surface, equals(const Color(0xFFF6FAFA)));
     });
 
-    test('Nunito is the family, and it ships inside the app', () {
+    test('Plus Jakarta Sans is the family, and it ships inside the app', () {
       // La fuente va empaquetada: el APK no tiene permiso de INTERNET y no
       // puede descargarla en tiempo de ejecución.
-      expect(AppTheme.fontFamily, equals('Nunito'));
+      expect(AppTheme.fontFamily, equals('PlusJakartaSans'));
       // ThemeData propaga la familia al textTheme: comprobarlo ahí es
       // comprobar lo que de verdad pinta el cuerpo de texto.
       expect(
         AppTheme.lightTheme.textTheme.bodyMedium?.fontFamily,
-        equals('Nunito'),
+        equals('PlusJakartaSans'),
       );
-      // O-20261119-8: los títulos en Fredoka, como en Valeria.
-      expect(AppTheme.fontTitulos, equals('Fredoka'));
+      // O-20261222-3: los titulares en Newsreader, como en earlifyhealth.com.
+      expect(AppTheme.fontTitulos, equals('Newsreader'));
       expect(AppTheme.lightTheme.textTheme.titleLarge?.fontFamily,
-          equals('Fredoka'));
-      expect(File('assets/fonts/Fredoka-Bold.ttf').existsSync(), isTrue);
-      expect(File('assets/fonts/OFL-Fredoka.txt').existsSync(), isTrue);
+          equals('Newsreader'));
+      expect(File('assets/fonts/Newsreader-SemiBold.ttf').existsSync(), isTrue);
+      expect(File('assets/fonts/OFL-Newsreader.txt').existsSync(), isTrue);
     });
 
     test('white is never put on the brand turquoise', () {
@@ -53,16 +53,19 @@ void main() {
     }
 
     test('cada portal tiene su acento, y pasa AA (lote L2)', () {
-      final portales = {
-        AppTheme.familias: AppTheme.temaFamilias,
-        AppTheme.docentes: AppTheme.temaDocentes,
-      };
-      for (final MapEntry(key: acento, value: tema) in portales.entries) {
-        // La cabecera y el botón principal, del acento.
-        expect(tema.appBarTheme.backgroundColor, acento);
+      final portales = [
+        (AppTheme.familias, AppTheme.campoCoral, AppTheme.temaFamilias),
+        (AppTheme.docentes, AppTheme.campoMenta, AppTheme.temaDocentes),
+      ];
+      for (final (acento, campo, tema) in portales) {
+        // O-20261222-3: la cabecera es el campo de color del portal, con la
+        // letra en tinta; el botón principal, tinta con la letra en blanco.
+        expect(tema.appBarTheme.backgroundColor, campo);
+        expect(tema.appBarTheme.foregroundColor, AppTheme.tinta);
         expect(tema.colorScheme.primary, acento);
-        // Blanco sobre el acento: la cabecera, el botón, el chip elegido.
         expect(contraste(Colors.white, acento), greaterThanOrEqualTo(4.5));
+        expect(
+            contraste(Colors.white, AppTheme.tinta), greaterThanOrEqualTo(4.5));
         // El acento como letra: sobre blanco, sobre el fondo de la página y
         // sobre su fondo claro.
         for (final fondo in [
@@ -74,8 +77,10 @@ void main() {
               reason: '$acento sobre $fondo');
         }
       }
-      // El naranja de familias y el turquesa oscuro de docentes.
-      expect(AppTheme.familias, const Color(0xFFB4530F));
+      for (final campo in AppTheme.campos) {
+        expect(contraste(AppTheme.tinta, campo), greaterThanOrEqualTo(7));
+      }
+      expect(AppTheme.familias, const Color(0xFF0F6B7A));
       expect(AppTheme.docentes, AppTheme.primaryInk);
     });
 

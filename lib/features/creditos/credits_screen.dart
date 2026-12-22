@@ -148,6 +148,27 @@ class _CreditsScreenState extends State<CreditsScreen> {
         'como en Valeria. La licencia viaja en el paquete, en assets/fonts/OFL-Fredoka.txt.',
   );
 
+  static const _newsreaderDesc = LocalizedString(
+    gl: 'The Newsreader Project Authors. SIL Open Font License 1.1. Os '
+        'titulares, como en earlifyhealth.com. A licenza viaxa no paquete, en assets/fonts/OFL-Newsreader.txt.',
+    es: 'The Newsreader Project Authors. SIL Open Font License 1.1. Los '
+        'titulares, como en earlifyhealth.com. La licencia viaja en el paquete, en assets/fonts/OFL-Newsreader.txt.',
+  );
+
+  static const _jakartaDesc = LocalizedString(
+    gl: 'The Plus Jakarta Sans Project Authors. SIL Open Font License 1.1. O '
+        'texto, como en earlifyhealth.com. A licenza viaxa no paquete, en assets/fonts/OFL-PlusJakartaSans.txt.',
+    es: 'The Plus Jakarta Sans Project Authors. SIL Open Font License 1.1. El '
+        'texto, como en earlifyhealth.com. La licencia viaja en el paquete, en assets/fonts/OFL-PlusJakartaSans.txt.',
+  );
+
+  static const _cmuDesc = LocalizedString(
+    gl: 'Copyright (C) 1993-2015 Carnegie Mellon University. Licenza BSD de '
+        'dúas cláusulas. Del sae a pronuncia escrita das palabras inglesas.',
+    es: 'Copyright (C) 1993-2015 Carnegie Mellon University. Licencia BSD de '
+        'dos cláusulas. De él sale la pronunciación escrita de las palabras inglesas.',
+  );
+
   static const _imagesKicker = LocalizedString(
     gl: 'AS IMAXES',
     es: 'LAS IMÁGENES',
@@ -364,6 +385,21 @@ class _CreditsScreenState extends State<CreditsScreen> {
                         _Entry(
                           name: 'Fredoka',
                           detail: _fredokaDesc.resolve(currentLanguage),
+                        ),
+                        const SizedBox(height: AppTheme.spaceMd),
+                        _Entry(
+                          name: 'Newsreader',
+                          detail: _newsreaderDesc.resolve(currentLanguage),
+                        ),
+                        const SizedBox(height: AppTheme.spaceMd),
+                        _Entry(
+                          name: 'Plus Jakarta Sans',
+                          detail: _jakartaDesc.resolve(currentLanguage),
+                        ),
+                        const SizedBox(height: AppTheme.spaceMd),
+                        _Entry(
+                          name: 'CMU Pronouncing Dictionary',
+                          detail: _cmuDesc.resolve(currentLanguage),
                         ),
                       ],
                     ),

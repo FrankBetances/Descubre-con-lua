@@ -14,17 +14,50 @@ import 'package:flutter/material.dart';
 class AppTheme {
   AppTheme._();
 
+  // ------------------------------------------------ earlifyhealth.com
+  /// O-20261222-3: el diseño de la web de la casa. Los campos son colores
+  /// enteros, con [tinta] encima (de 8:1 para arriba); nunca con blanco.
+  static const Color tinta = Color(0xFF0A1E2E);
+  static const Color petroleo = Color(0xFF0F6B7A);
+  static const Color turquesa = Color(0xFF00C8BE);
+  static const Color campoMenta = Color(0xFF86E3D4);
+  static const Color campoCoral = Color(0xFFFFB3A0);
+  static const Color campoCeo = Color(0xFFA3D3FF);
+  static const Color campoVerde = Color(0xFFAEE39A);
+  static const Color campoLila = Color(0xFFCDB8FF);
+  static const Color campoRosa = Color(0xFFFFB5D2);
+
+  /// En este orden se reparten entre las tarjetas y los pasos de un juego.
+  static const List<Color> campos = [
+    campoCoral,
+    campoMenta,
+    campoCeo,
+    campoVerde,
+    campoLila,
+    campoRosa,
+  ];
+
+  /// Cada edad tiene su campo, el mismo en casa y en el aula.
+  static Color campoDeCurso(String cursoId) => switch (cursoId) {
+        'curso_0_2' => campoRosa,
+        'curso_2_3' => campoCoral,
+        'curso_3_4' => campoVerde,
+        'curso_4_5' => campoCeo,
+        'curso_5_6' => campoLila,
+        _ => campoMenta,
+      };
+
   // ---------------------------------------------------------------- color
   static const Color primary = Color(0xFF00C4BE); // Turquesa de marca
   static const Color primaryDark = Color(0xFF00A39E); // Pulsado / activo
   static const Color primaryLight = Color(0xFFE6F9F8); // Fondo destacado
   static const Color primaryTint = Color(0xFFF0FDF9); // Fondo muy suave
-  static const Color pageBg = Color(0xFFF6FAFA);
+  static const Color pageBg = Color(0xFFEFF8F6);
   static const Color card = Color(0xFFFFFFFF);
-  static const Color border = Color(0xFFE9EEEE);
+  static const Color border = Color(0xFFDCE9E6);
   static const Color borderActive = Color(0xFFCDEEEC);
-  static const Color textPrimary = Color(0xFF1F2937);
-  static const Color textSecondary = Color(0xFF4B5563);
+  static const Color textPrimary = tinta;
+  static const Color textSecondary = Color(0xFF475569);
 
   /// Texto atenuado. Era #9AA6A5, que sobre blanco da 2,51:1 y no se leía;
   /// este da 5,53:1 sobre blanco y 5,26:1 sobre el fondo de página.
@@ -67,7 +100,7 @@ class AppTheme {
   /// es el tono MÁS CLARO que todavía pasa AA con texto pequeño: 5,16:1. Subir
   /// más ya no pasa —#158C85 se queda en 4,10— así que aquí no hay margen sin
   /// perder legibilidad.
-  static const Color primaryInk = Color(0xFF127A75);
+  static const Color primaryInk = petroleo;
 
   // ------------------------------------------------ acentos de los portales
   /// Cada portal tiene un acento: el de su cabecera, su botón principal, sus
@@ -77,12 +110,12 @@ class AppTheme {
   /// El turquesa de marca ([primary]) se queda para fondos, ilustración y
   /// detalles: nunca con texto blanco encima, que da 2,18:1.
 
-  /// Familias: el naranja de la casa, oscurecido hasta pasar AA (5,02:1 con
-  /// blanco). El de antes, #DD6B20, se quedaba en 3,39:1.
-  static const Color familias = Color(0xFFB4530F);
+  /// Familias: el petróleo de los enlaces de la web. Lo que distingue a cada
+  /// portal es su campo: coral en casa, menta en la escuela.
+  static const Color familias = petroleo;
 
   /// Fondo claro de familias, para chips y avisos. El acento encima da 4,70:1.
-  static const Color familiasTint = Color(0xFFFFF6EF);
+  static const Color familiasTint = Color(0xFFFFEDE8);
 
   /// Docentes: el turquesa oscuro de la barra (5,16:1 con blanco).
   static const Color docentes = primaryInk;
@@ -104,9 +137,9 @@ class AppTheme {
   static const Color surfaceVariant = primaryLight;
 
   // --------------------------------------------------------------- radios
-  static const double radiusCard = 16.0;
-  static const double radiusField = 12.0;
-  static const double radiusButton = 14.0;
+  static const double radiusCard = 24.0;
+  static const double radiusField = 16.0;
+  static const double radiusButton = 28.0;
 
   // ------------------------------------------------------------ espaciado
   static const double spaceXs = 4.0;
@@ -119,20 +152,22 @@ class AppTheme {
   /// Área táctil mínima accesible en Android.
   static const double touchMin = 48.0;
 
-  static const String fontFamily = 'Nunito';
+  static const String fontFamily = 'PlusJakartaSans';
 
-  /// O-20261119-8: los títulos en Fredoka, redonda y amable, como en Valeria
-  /// (src/ui/fonts.ts: Fredoka para títulos, Nunito para texto).
-  static const String fontTitulos = 'Fredoka';
+  /// O-20261222-3: los titulares grandes en Newsreader, como en la web. Solo
+  /// tiene 500 y 600: un titular nunca sale en negra.
+  static const String fontTitulos = 'Newsreader';
 
   // -------------------------------------------------------------- sombras
   /// Sombra de tarjeta. Suave y neutra: la tarjeta se separa del fondo sin
   /// pesar.
   static const List<BoxShadow> shadowCard = [
+    BoxShadow(color: Color(0x0A0A1E2E), offset: Offset(0, 1), blurRadius: 3),
     BoxShadow(
-      color: Color(0x140F172A),
-      offset: Offset(0, 2),
-      blurRadius: 10,
+      color: Color(0x240A1E2E),
+      offset: Offset(0, 14),
+      blurRadius: 30,
+      spreadRadius: -14,
     ),
   ];
 
@@ -148,10 +183,11 @@ class AppTheme {
   /// Tema claro de la app: el de las docentes y el de las pantallas comunes.
   /// Los adultos son los únicos que miran esta pantalla, así que el cuerpo de
   /// texto no baja de 16sp.
-  static ThemeData get lightTheme => temaDe(docentes, docentesTint);
+  static ThemeData get lightTheme => temaDe(docentes, docentesTint, campoMenta);
 
   /// Tema del Portal Familias y de todo lo que se abre desde él.
-  static ThemeData get temaFamilias => temaDe(familias, familiasTint);
+  static ThemeData get temaFamilias =>
+      temaDe(familias, familiasTint, campoCoral);
 
   /// Tema del Portal Docentes. Es el de la app: se nombra para que quien abre
   /// el portal diga qué tema quiere y no dependa de cuál sea el de serie.
@@ -163,7 +199,7 @@ class AppTheme {
   /// principal, los enlaces, el chip elegido, la pestaña activa. Por eso una
   /// pantalla no escribe colores de botón ni de chip: si lo hace, se sale del
   /// sistema y, casi siempre, del contraste AA. Lo vigila `ux_l2_test.dart`.
-  static ThemeData temaDe(Color acento, Color tinte) {
+  static ThemeData temaDe(Color acento, Color tinte, Color campo) {
     final colorScheme = ColorScheme(
       brightness: Brightness.light,
       primary: acento,
@@ -203,41 +239,41 @@ class AppTheme {
       textTheme: const TextTheme(
         headlineLarge: TextStyle(
           fontFamily: fontTitulos,
-          fontSize: 30.0,
-          fontWeight: FontWeight.w800,
+          fontSize: 34.0,
+          fontWeight: FontWeight.w600,
           color: textPrimary,
-          height: 1.25,
+          height: 1.12,
         ),
         headlineMedium: TextStyle(
           fontFamily: fontTitulos,
-          fontSize: 24.0,
-          fontWeight: FontWeight.w800,
+          fontSize: 27.0,
+          fontWeight: FontWeight.w600,
           color: textPrimary,
           height: 1.3,
         ),
         headlineSmall: TextStyle(
           fontFamily: fontTitulos,
-          fontSize: 20.0,
-          fontWeight: FontWeight.w700,
+          fontSize: 23.0,
+          fontWeight: FontWeight.w600,
           color: textPrimary,
           height: 1.35,
         ),
         titleLarge: TextStyle(
           fontFamily: fontTitulos,
           fontSize: 22.0,
-          fontWeight: FontWeight.w800,
+          fontWeight: FontWeight.w600,
           color: textPrimary,
           height: 1.3,
         ),
         titleMedium: TextStyle(
-          fontFamily: fontTitulos,
+          fontFamily: fontFamily,
           fontSize: 18.0,
           fontWeight: FontWeight.w700,
           color: textPrimary,
           height: 1.35,
         ),
         titleSmall: TextStyle(
-          fontFamily: fontTitulos,
+          fontFamily: fontFamily,
           fontSize: 16.0,
           fontWeight: FontWeight.w700,
           color: textPrimary,
@@ -273,8 +309,8 @@ class AppTheme {
         labelSmall: TextStyle(fontSize: 12.0),
       ),
       appBarTheme: AppBarTheme(
-        backgroundColor: acento,
-        foregroundColor: Colors.white,
+        backgroundColor: campo,
+        foregroundColor: tinta,
         elevation: 0,
         scrolledUnderElevation: 0,
         // A la izquierda, como en Android: deja más sitio al título entre la
@@ -283,10 +319,10 @@ class AppTheme {
         titleSpacing: 4,
         titleTextStyle: const TextStyle(
           fontFamily: fontTitulos,
-          fontSize: 20.0,
-          fontWeight: FontWeight.w800,
-          color: Colors.white,
-          letterSpacing: 0.1,
+          fontSize: 23.0,
+          fontWeight: FontWeight.w600,
+          color: tinta,
+          height: 1.1,
         ),
       ),
       cardTheme: CardThemeData(
@@ -305,7 +341,7 @@ class AppTheme {
       // Botón principal: uno por pantalla, relleno del acento.
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          backgroundColor: acento,
+          backgroundColor: tinta,
           foregroundColor: Colors.white,
           disabledBackgroundColor: border,
           disabledForegroundColor: textMuted,
@@ -326,13 +362,28 @@ class AppTheme {
           ),
         ),
       ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          backgroundColor: tinta,
+          foregroundColor: Colors.white,
+          disabledBackgroundColor: border,
+          disabledForegroundColor: textMuted,
+          minimumSize: const Size(0, touchMin),
+          shape: const StadiumBorder(),
+          textStyle: const TextStyle(
+            fontFamily: fontFamily,
+            fontSize: 16.0,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+      ),
       // Secundario: con borde, mismo radio, nunca otro relleno.
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
-          foregroundColor: acento,
+          foregroundColor: tinta,
           backgroundColor: card,
           disabledForegroundColor: textMuted,
-          side: BorderSide(color: acento.withValues(alpha: 0.45), width: 1.5),
+          side: const BorderSide(color: Color(0x4D0F6B7A), width: 1.5),
           minimumSize: const Size(0, touchMin),
           padding: const EdgeInsets.symmetric(
             horizontal: spaceXl,
@@ -406,7 +457,7 @@ class AppTheme {
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: card,
         surfaceTintColor: Colors.transparent,
-        indicatorColor: tinte,
+        indicatorColor: campo,
         height: 68,
         elevation: 0,
         labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
@@ -414,7 +465,7 @@ class AppTheme {
           (estados) => IconThemeData(
             size: 24,
             color:
-                estados.contains(WidgetState.selected) ? acento : textSecondary,
+                estados.contains(WidgetState.selected) ? tinta : textSecondary,
           ),
         ),
         labelTextStyle: WidgetStateProperty.resolveWith(
@@ -425,7 +476,7 @@ class AppTheme {
                 ? FontWeight.w800
                 : FontWeight.w700,
             color:
-                estados.contains(WidgetState.selected) ? acento : textSecondary,
+                estados.contains(WidgetState.selected) ? tinta : textSecondary,
           ),
         ),
       ),
@@ -437,10 +488,14 @@ class AppTheme {
 ///
 /// Una pantalla que se abre desde los dos portales —la formación, una cápsula,
 /// el calendario— no puede escribir su color: con `context.acento` sale
-/// naranja si se abrió desde Familias y turquesa oscuro desde Docentes.
+/// el de cada uno, y con `context.campo`, su campo de color.
 extension AcentoDoPortal on BuildContext {
   /// Para texto, iconos y bordes: pasa AA sobre blanco y sobre [acentoTint].
   Color get acento => Theme.of(this).colorScheme.primary;
+
+  /// El campo de color del portal: coral en casa, menta en la escuela.
+  Color get campo =>
+      Theme.of(this).appBarTheme.backgroundColor ?? AppTheme.campoMenta;
 
   /// El fondo claro del acento.
   Color get acentoTint => Theme.of(this).colorScheme.primaryContainer;

@@ -28,8 +28,8 @@ class SelectorIdiomaWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final tema = Theme.of(context);
-    final acento = tema.appBarTheme.backgroundColor ?? tema.colorScheme.primary;
+    // La lengua elegida, en azul noche; la otra, letra sobre el campo.
+    const acento = AppTheme.tinta;
     final ancho = compact ? AppTheme.touchMin : 96.0;
     // Dos letras en una pastilla de 34 px: con la letra del sistema muy
     // grande se saldrían, y GL/ES se leen igual a 1,3.
@@ -44,9 +44,9 @@ class SelectorIdiomaWidget extends StatelessWidget {
               height: 34,
               width: ancho * 2 + 4,
               decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(17),
+                borderRadius: BorderRadius.circular(24),
                 border: Border.all(
-                  color: Colors.white.withValues(alpha: 0.75),
+                  color: const Color(0x800A1E2E),
                 ),
               ),
             ),
@@ -87,15 +87,15 @@ class SelectorIdiomaWidget extends StatelessWidget {
               height: 28,
               alignment: Alignment.center,
               decoration: BoxDecoration(
-                color: elixida ? Colors.white : Colors.transparent,
-                borderRadius: BorderRadius.circular(14),
+                color: elixida ? acento : Colors.transparent,
+                borderRadius: BorderRadius.circular(20),
               ),
               child: Text(
                 compact ? lang.flagLabel : lang.displayName,
                 maxLines: 1,
                 style: TextStyle(
                   fontFamily: AppTheme.fontFamily,
-                  color: elixida ? acento : Colors.white,
+                  color: elixida ? Colors.white : acento,
                   fontWeight: FontWeight.w800,
                   fontSize: 14.0,
                 ),

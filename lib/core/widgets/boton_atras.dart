@@ -6,9 +6,8 @@ import '../theme/app_theme.dart';
 ///
 /// La flecha blanca de serie sobre la barra verde se leía mal: Frank lo dijo
 /// —«el botón de atrás es difícil de leer, necesita más contraste»—. Esto es
-/// un disco blanco con la flecha en el acento de la cabecera, el mismo
-/// contraste que la lengua elegida en el selector del otro lado: naranja en
-/// familias, turquesa oscuro en docentes.
+/// un disco blanco con la flecha en azul noche, sobre el campo de color del
+/// portal.
 ///
 /// El disco mide 40, pero se pulsa en 48 × 48 dp, el mínimo táctil de Android.
 class BotonAtras extends StatelessWidget {
@@ -16,11 +15,7 @@ class BotonAtras extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final fondo = Theme.of(context).appBarTheme.backgroundColor;
-    // Sobre una barra clara, el acento sería invisible en el disco blanco.
-    final flecha = fondo == null || fondo.computeLuminance() > 0.5
-        ? AppTheme.primaryInk
-        : fondo;
+    const flecha = AppTheme.tinta;
     return Center(
       child: Semantics(
         button: true,
@@ -42,7 +37,7 @@ class BotonAtras extends StatelessWidget {
                     color: Colors.white,
                     shape: BoxShape.circle,
                   ),
-                  child: Icon(
+                  child: const Icon(
                     Icons.arrow_back_rounded,
                     size: 24,
                     color: flecha,

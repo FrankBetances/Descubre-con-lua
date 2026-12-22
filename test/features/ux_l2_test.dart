@@ -24,7 +24,7 @@ import '../helpers/pasarela.dart';
 ///
 /// - la cabecera común, con GL/ES;
 /// - el título entero, sin cortar;
-/// - la cabecera y el botón principal con el acento de su portal, y como
+/// - la cabecera con el campo de su portal y el botón principal en tinta, y como
 ///   mucho un botón principal por pantalla;
 /// - que cada texto pase AA (4,5:1, o 3:1 si es grande) contra el color que
 ///   de verdad tiene detrás, medido en la imagen pintada y no en el código;
@@ -40,7 +40,7 @@ void main() {
   ThemeData temaDe(Portal portal) =>
       portal == Portal.familias ? AppTheme.temaFamilias : AppTheme.lightTheme;
   Color acentoDe(Portal portal) =>
-      portal == Portal.familias ? AppTheme.familias : AppTheme.docentes;
+      portal == Portal.familias ? AppTheme.campoCoral : AppTheme.campoMenta;
 
   for (final def in p.pantallas) {
     for (final lang in AppLanguage.deInterfaz) {
@@ -81,7 +81,7 @@ void main() {
           final fondo = barra.backgroundColor ??
               Theme.of(tester.element(cab)).appBarTheme.backgroundColor;
           if (fondo != acento) {
-            fallos.add('Cabecera de color $fondo y no del acento $acento.');
+            fallos.add('Cabecera de color $fondo y no del campo $acento.');
           }
         }
 
@@ -143,26 +143,26 @@ void main() {
               .backgroundColor!;
     }
 
-    // Inicio → Na casa: naranja.
+    // Inicio → Na casa: coral.
     await tester.tap(find.byKey(const ValueKey('inicio_na_casa')));
     await Pasarela.asentar(tester);
-    expect(cabecera(), AppTheme.familias);
+    expect(cabecera(), AppTheme.campoCoral);
 
     // Portal Familias → Explorar → Contos: sigue naranja aunque Contos no
     // sepa de quién es.
     await tester.tap(find.byKey(const Key('pestana_explorar')));
     await Pasarela.asentar(tester);
-    expect(cabecera(), AppTheme.familias);
+    expect(cabecera(), AppTheme.campoCoral);
     await tester.tap(find.byKey(const ValueKey('explorar_contos')));
     await Pasarela.asentar(tester);
     expect(find.text('Cuentos'), findsWidgets);
-    expect(cabecera(), AppTheme.familias);
+    expect(cabecera(), AppTheme.campoCoral);
 
-    // Contos → un cuento: dos pantallas por debajo del portal, aún naranja.
+    // Contos → un cuento: dos pantallas por debajo del portal, aún coral.
     await tester.tap(find.byIcon(Icons.chevron_right_rounded).first);
     await Pasarela.asentar(tester);
     expect(find.text('Cuento'), findsOneWidget);
-    expect(cabecera(), AppTheme.familias);
+    expect(cabecera(), AppTheme.campoCoral);
 
     // Y de vuelta al inicio, el Portal Docentes es turquesa oscuro.
     for (var i = 0; i < 3; i++) {
@@ -171,7 +171,7 @@ void main() {
     }
     await tester.tap(find.byKey(const ValueKey('inicio_na_escola')));
     await Pasarela.asentar(tester);
-    expect(cabecera(), AppTheme.docentes);
+    expect(cabecera(), AppTheme.campoMenta);
   });
 
   test('un solo estilo de icono: el redondeado', () {
@@ -378,9 +378,9 @@ Future<List<String>> _revisarVista(WidgetTester tester, String nome,
           .descendant(
               of: find.byWidget(e.widget), matching: find.byType(Material))
           .first);
-      if (material.color != acento) {
+      if (material.color != AppTheme.tinta) {
         fallos.add('Botón principal de color ${material.color} y no del '
-            'acento $acento: ${_rotulo(e)}.');
+            'azul noche: ${_rotulo(e)}.');
       }
     }
   }
@@ -458,7 +458,8 @@ Future<List<String>> _auditarTexto(WidgetTester tester, Key marco) async {
     // O-20261119-8: Nunito en el texto y Fredoka en los títulos, como en
     // Valeria. Ninguna otra familia.
     if (familia != AppTheme.fontFamily && familia != AppTheme.fontTitulos) {
-      fallos.add('Fuera de Nunito y Fredoka ($familia): «${_corto(texto)}».');
+      fallos.add(
+          'Fuera de Plus Jakarta Sans y Newsreader ($familia): «${_corto(texto)}».');
     }
 
     final tamano = estilo?.fontSize ?? 14;

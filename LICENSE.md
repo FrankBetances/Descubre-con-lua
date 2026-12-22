@@ -126,6 +126,9 @@ queda fuera del alcance de este documento:
 | --- | --- | --- |
 | Nunito | Tipografía | SIL Open Font License 1.1, incluida en `assets/fonts/OFL.txt` |
 | Fredoka | Tipografía de los títulos | SIL Open Font License 1.1, incluida en `assets/fonts/OFL-Fredoka.txt` |
+| Newsreader | Tipografía de los titulares | SIL Open Font License 1.1, incluida en `assets/fonts/OFL-Newsreader.txt` |
+| Plus Jakarta Sans | Tipografía del texto | SIL Open Font License 1.1, incluida en `assets/fonts/OFL-PlusJakartaSans.txt` |
+| CMU Pronouncing Dictionary | Origen de la pronunciación escrita de las palabras inglesas | BSD de dos cláusulas, (c) 1993-2015 Carnegie Mellon University, incluida en `tools/fonetica/LICENSE-cmudict.txt` |
 | Flutter, Dart y sus paquetes | Marco de trabajo y dependencias | Licencias de cada proyecto, según `pubspec.lock` |
 | Celtia · Proxecto Nós | Modelo de voz en gallego, usado en compilación | Términos del modelo en su repositorio de origen |
 | Sharvard · rhasspy/piper-voices | Modelo de voz en castellano, usado en compilación | Términos del modelo en su repositorio de origen |

@@ -804,16 +804,8 @@ class _TarxetaAsemblea extends StatelessWidget {
     return Container(
       key: const Key('hoxe_aula_asemblea'),
       decoration: BoxDecoration(
-        color: context.acentoTint,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: context.acento.withAlpha(70)),
-        boxShadow: [
-          BoxShadow(
-            color: context.acento.withAlpha(36),
-            blurRadius: 18,
-            offset: const Offset(0, 6),
-          ),
-        ],
+        color: AppTheme.campoMenta,
+        borderRadius: BorderRadius.circular(28),
       ),
       padding: const EdgeInsets.fromLTRB(18, 16, 18, 18),
       child: Column(
@@ -824,11 +816,11 @@ class _TarxetaAsemblea extends StatelessWidget {
                     'semana ${toca.dia.semana} · $minutos min'
                 .toUpperCase(),
             key: const Key('hoxe_aula_rotulo'),
-            style: TextStyle(
+            style: const TextStyle(
               fontSize: 12.5,
               fontWeight: FontWeight.w800,
               letterSpacing: 0.8,
-              color: context.acento,
+              color: AppTheme.tinta,
             ),
           ),
           const SizedBox(height: 6),
@@ -836,10 +828,11 @@ class _TarxetaAsemblea extends StatelessWidget {
             tema,
             key: const Key('hoxe_aula_tema'),
             style: const TextStyle(
-              fontSize: 21,
-              fontWeight: FontWeight.w800,
-              color: AppTheme.textPrimary,
-              height: 1.2,
+              fontFamily: AppTheme.fontTitulos,
+              fontSize: 29,
+              fontWeight: FontWeight.w600,
+              color: AppTheme.tinta,
+              height: 1.08,
             ),
           ),
           const SizedBox(height: 14),
@@ -856,8 +849,7 @@ class _TarxetaAsemblea extends StatelessWidget {
                         const EdgeInsets.symmetric(vertical: 8, horizontal: 4),
                     decoration: BoxDecoration(
                       color: Colors.white,
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: context.acento.withAlpha(60)),
+                      borderRadius: BorderRadius.circular(16),
                     ),
                     child: Column(
                       children: [
@@ -989,6 +981,7 @@ class _CaminoDoAula extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               BannerUnidade(
+                campo: AppTheme.campoDeCurso(cursoId),
                 titulo:
                     escenaBanner?.tema.resolve(lang) ?? u.titulo.resolve(lang),
                 descricion: escenaBanner?.steam?.resolve(lang) ??

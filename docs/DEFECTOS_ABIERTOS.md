@@ -7,6 +7,7 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
+- 22/12/2026. Visto en la app: la pronunciación escrita de las palabras que no están en la tabla sale leída letra a letra («kommunity» por community, «donashon» por donation).
 
 Cerrados:
 · 22/12/2026. Visto en la app: en el juego de hoy (los seis pasos de Lúa) quedan 59 preguntas de molde de 2 a 6 años, como «Bell goes with...?». · cerrado el 22/12/2026: eran 161, contando las de otros moldes de la misma función; escritas una a una en tools/escenas/dialogo_escrito.txt, y tools/check_escenas_sin_plantilla.py falla si vuelve una.

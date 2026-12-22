@@ -4,6 +4,8 @@ import '../../core/brand/ilustracion_portal.dart';
 import '../../core/brand/lua_pixel.dart';
 import '../../core/localization/app_language.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/widgets/celebracion_xuntos.dart';
+import '../../core/widgets/movimiento.dart';
 import '../../core/widgets/paxina_sen_scroll.dart';
 import 'nomes_inicio.dart';
 
@@ -15,8 +17,8 @@ import 'nomes_inicio.dart';
 /// ocupaba 2,4 pantallas: cada portal con su ilustración, cuatro viñetas y la
 /// guía de dos minutos, y el de la escuela por debajo del pliegue.
 ///
-/// Conserva la estructura de la del proyecto anterior de la casa: fondo
-/// turquesa a sangre, círculos decorativos, la gata en una baldosa clara, el
+/// O-20261222-3: el inicio de earlifyhealth.com en la app: campo menta a
+/// sangre, círculos decorativos, la gata en su medallón, el
 /// nombre y una línea de privacidad al pie. El texto va en TINTA OSCURA, no en
 /// blanco: sobre el turquesa de marca el blanco da 2,18:1 y aquí esto se mira
 /// en un aula con ventanales. Ver `AppTheme.primaryInk`.
@@ -49,7 +51,7 @@ class WelcomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppTheme.primary,
+      backgroundColor: AppTheme.campoMenta,
       body: Stack(
         children: [
           // Los dos círculos del proyecto anterior de la casa. Decorativos y nada más, así que van
@@ -103,25 +105,47 @@ class WelcomeScreen extends StatelessWidget {
                       Column(
                         children: [
                           const SizedBox(height: AppTheme.spaceMd),
-                          Container(
-                            padding: const EdgeInsets.all(AppTheme.spaceMd),
-                            decoration: BoxDecoration(
-                              color: context.acentoTint,
-                              borderRadius: BorderRadius.circular(28),
-                            ),
-                            child: const LuaPixel(
-                              pose: LuaPose.sit,
-                              size: 96,
+                          const SaltoLua(
+                            alEntrar: true,
+                            child: MedallonLua(
+                              tam: 156,
+                              child: LuaPixel(pose: LuaPose.sit, size: 104),
                             ),
                           ),
                           const SizedBox(height: AppTheme.spaceLg),
-                          Text(
-                            'Descubre con Lúa',
+                          // Titular de la web: Newsreader, con una parte en
+                          // cursiva petróleo.
+                          Text.rich(
+                            const TextSpan(
+                              text: 'Descubre ',
+                              children: [
+                                TextSpan(
+                                  text: 'con Lúa',
+                                  style: TextStyle(
+                                    fontStyle: FontStyle.italic,
+                                    color: Color(0xFF0A525E),
+                                  ),
+                                ),
+                              ],
+                            ),
                             textAlign: TextAlign.center,
                             style: Theme.of(context)
                                 .textTheme
                                 .headlineLarge
-                                ?.copyWith(color: AppTheme.dark),
+                                ?.copyWith(
+                                  color: AppTheme.tinta,
+                                  fontSize: 42,
+                                  fontWeight: FontWeight.w500,
+                                ),
+                          ),
+                          const SizedBox(height: AppTheme.spaceXs),
+                          Text(
+                            NomesInicio.lema.resolve(currentLanguage),
+                            textAlign: TextAlign.center,
+                            style: Theme.of(context)
+                                .textTheme
+                                .bodyLarge
+                                ?.copyWith(color: AppTheme.tinta, height: 1.3),
                           ),
                           const SizedBox(height: AppTheme.spaceLg),
                         ],
@@ -149,7 +173,7 @@ class WelcomeScreen extends StatelessWidget {
                             clave: 'inicio_na_casa',
                             nome: NomesInicio.casa.resolve(currentLanguage),
                             di: NomesInicio.casaDi.resolve(currentLanguage),
-                            acento: AppTheme.familias,
+                            campo: AppTheme.campoCoral,
                             ilustracion: const IlustracionFamilia(
                               width: 226,
                               height: 100,
@@ -161,7 +185,7 @@ class WelcomeScreen extends StatelessWidget {
                             clave: 'inicio_na_escola',
                             nome: NomesInicio.escola.resolve(currentLanguage),
                             di: NomesInicio.escolaDi.resolve(currentLanguage),
-                            acento: AppTheme.docentes,
+                            campo: AppTheme.campoVerde,
                             ilustracion: const IlustracionEscola(
                               width: 226,
                               height: 100,
@@ -220,7 +244,7 @@ class _Resposta extends StatelessWidget {
     required this.clave,
     required this.nome,
     required this.di,
-    required this.acento,
+    required this.campo,
     required this.ilustracion,
     required this.onTap,
   });
@@ -228,7 +252,7 @@ class _Resposta extends StatelessWidget {
   final String clave;
   final String nome;
   final String di;
-  final Color acento;
+  final Color campo;
   final Widget ilustracion;
   final VoidCallback onTap;
 
@@ -243,64 +267,67 @@ class _Resposta extends StatelessWidget {
       label: '$nome. $di',
       onTap: onTap,
       excludeSemantics: true,
-      child: Material(
-        color: Colors.white,
-        elevation: 0,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          key: ValueKey(clave),
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsets.all(AppTheme.spaceSm),
-            child: Row(
-              children: [
-                // La escena entera, a escala y recortada al centro: dibujada
-                // para el ancho de una tarjeta, aquí va en miniatura.
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(AppTheme.radiusField),
-                  child: SizedBox(
-                    width: 92,
-                    height: 76,
-                    child: FittedBox(
-                      fit: BoxFit.cover,
-                      child: ilustracion,
+      child: Pulsable(
+        child: Material(
+          color: campo,
+          elevation: 0,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+          ),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            key: ValueKey(clave),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.all(AppTheme.spaceSm),
+              child: Row(
+                children: [
+                  // La escena entera, a escala y recortada al centro: dibujada
+                  // para el ancho de una tarjeta, aquí va en miniatura.
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(AppTheme.radiusField),
+                    child: SizedBox(
+                      width: 92,
+                      height: 76,
+                      child: FittedBox(
+                        fit: BoxFit.cover,
+                        child: ilustracion,
+                      ),
                     ),
                   ),
-                ),
-                const SizedBox(width: AppTheme.spaceMd),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        nome,
-                        style: TextStyle(
-                          fontFamily: AppTheme.fontFamily,
-                          fontSize: 21,
-                          fontWeight: FontWeight.w800,
-                          color: acento,
-                          height: 1.15,
+                  const SizedBox(width: AppTheme.spaceMd),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          nome,
+                          style: const TextStyle(
+                            fontFamily: AppTheme.fontTitulos,
+                            fontSize: 28,
+                            fontWeight: FontWeight.w600,
+                            color: AppTheme.tinta,
+                            height: 1.05,
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 2),
-                      Text(
-                        di,
-                        style: const TextStyle(
-                          fontFamily: AppTheme.fontFamily,
-                          fontSize: 15,
-                          fontWeight: FontWeight.w600,
-                          color: AppTheme.textPrimary,
-                          height: 1.3,
+                        const SizedBox(height: 2),
+                        Text(
+                          di,
+                          style: const TextStyle(
+                            fontFamily: AppTheme.fontFamily,
+                            fontSize: 15,
+                            fontWeight: FontWeight.w600,
+                            color: AppTheme.textPrimary,
+                            height: 1.3,
+                          ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
-                ),
-                Icon(Icons.chevron_right_rounded, color: acento, size: 28),
-              ],
+                  const Icon(Icons.arrow_forward_rounded,
+                      color: AppTheme.tinta, size: 26),
+                ],
+              ),
             ),
           ),
         ),
@@ -321,7 +348,7 @@ class _Blob extends StatelessWidget {
       width: size,
       height: size,
       decoration: const BoxDecoration(
-        color: Color(0x1AFFFFFF),
+        color: Color(0x4DFFFFFF),
         shape: BoxShape.circle,
       ),
     );

@@ -209,6 +209,7 @@ run_gate "2-6 weekly words come from Cambridge/Oxford by age, none repeated (O-2
 # preguntas encadenadas que repasan lo anterior y sin vocabulario futuro.
 run_gate "every week is a connected scene with chained questions (O-20261216-2)" \
   python3 tools/check_escenas.py
+run_gate "written pronunciation comes from how each word sounds" python3 tools/fonetica/xera_fonetica.py --check
 # Nace de un encargo de Frank: «no tiene sentido un cuento que no tenga las
 # palabras del día». El cuento de cada semana se lee los mismos días que sus
 # palabras, y no traía ninguna. Ahora trae las veinte, entre “…” y declaradas

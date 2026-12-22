@@ -1,4 +1,5 @@
 import '../../core/localization/localized_string.dart';
+import 'fonetica_cmu.dart';
 import 'word_item_model.dart';
 
 /// Catálogo curado y motor heurístico local para transcripción figurada (ES/GL)
@@ -604,14 +605,17 @@ class PhoneticVisemeLexicon {
     final tokens = english
         .trim()
         .toLowerCase()
-        .split(RegExp(r'[\s\-]+'))
+        .split(RegExp(r'[\s\-/]+'))
         .where((t) => t.isNotEmpty)
         .toList();
     if (tokens.isEmpty) return '';
 
     final mapped = <String>[];
     for (final rawToken in tokens) {
-      final alpha = rawToken.replaceAll(RegExp(r"[^a-z']"), '');
+      final alpha = rawToken
+          .replaceAll('’', "'")
+          .replaceAll(RegExp(r"[^a-záéíóúñ']"), '')
+          .replaceAll(RegExp(r"^'+|'+$"), '');
       if (alpha.isEmpty) continue;
       final curated = findCurated(alpha);
       if (curated != null) {
@@ -1051,7 +1055,10 @@ class PhoneticVisemeLexicon {
   };
 
   static String _approxWord(String w, {required bool galego}) {
-    final sabida = _frecuentes[w.toLowerCase()];
+    // Primero la tabla escrita a mano; después, cómo se dice según el
+    // diccionario de pronunciación. Las reglas de letras quedan para lo que
+    // no esté en ninguna de las dos.
+    final sabida = _frecuentes[w.toLowerCase()] ?? foneticaCmu[w.toLowerCase()];
     if (sabida != null) {
       return galego
           ? sabida

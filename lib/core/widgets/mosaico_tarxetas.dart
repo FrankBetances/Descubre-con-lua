@@ -4,6 +4,7 @@ import '../localization/app_language.dart';
 import '../navigation/ruta_lua.dart';
 import '../theme/app_theme.dart';
 import 'cabecera.dart';
+import 'movimiento.dart';
 
 /// O-20261221-3: en Hoy, de casa y del aula, debajo de los niños, la
 /// estimulación y el camino de Lúa, todo lo demás es una tarjeta corta: un
@@ -55,7 +56,10 @@ class MosaicoTarxetas extends StatelessWidget {
                   if (j > i) const SizedBox(width: 10),
                   Expanded(
                     child: j < tarxetas.length
-                        ? _Tarxeta(t: tarxetas[j])
+                        ? _Tarxeta(
+                            t: tarxetas[j],
+                            campo: AppTheme.campos[j % AppTheme.campos.length],
+                          )
                         : const SizedBox.shrink(),
                   ),
                 ],
@@ -70,7 +74,10 @@ class MosaicoTarxetas extends StatelessWidget {
 
 class _Tarxeta extends StatelessWidget {
   final TarxetaHoxe t;
-  const _Tarxeta({required this.t});
+
+  /// O-20261222-3: cada tarjeta, su color de la web, con la letra en tinta.
+  final Color campo;
+  const _Tarxeta({required this.t, required this.campo});
 
   @override
   Widget build(BuildContext context) {
@@ -78,63 +85,66 @@ class _Tarxeta extends StatelessWidget {
       button: true,
       label: '${t.titulo}. ${t.linea}',
       excludeSemantics: true,
-      child: Material(
-        color: Colors.white,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppTheme.radiusCard),
-          side: const BorderSide(color: AppTheme.border),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          key: ValueKey('tarxeta_${t.id}'),
-          onTap: t.onTap,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(14, 14, 12, 14),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Container(
-                      width: 40,
-                      height: 40,
-                      decoration: BoxDecoration(
-                        color: context.acentoTint,
-                        shape: BoxShape.circle,
+      child: Pulsable(
+        child: Material(
+          color: campo,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppTheme.radiusCard),
+          ),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            key: ValueKey('tarxeta_${t.id}'),
+            onTap: t.onTap,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(14, 14, 12, 14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Container(
+                        width: 48,
+                        height: 48,
+                        decoration: const BoxDecoration(
+                          color: Colors.white,
+                          shape: BoxShape.circle,
+                        ),
+                        child: Icon(t.icono, color: AppTheme.tinta, size: 26),
                       ),
-                      child: Icon(t.icono, color: context.acento, size: 22),
+                      const Spacer(),
+                      const Icon(
+                        Icons.arrow_forward_rounded,
+                        color: AppTheme.tinta,
+                        size: 22,
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  Text(
+                    t.titulo,
+                    style: const TextStyle(
+                      fontFamily: AppTheme.fontTitulos,
+                      fontSize: 21,
+                      fontWeight: FontWeight.w600,
+                      color: AppTheme.tinta,
+                      height: 1.1,
                     ),
-                    const Spacer(),
-                    Icon(
-                      Icons.chevron_right_rounded,
-                      color: context.acento,
+                  ),
+                  if (t.linea.isNotEmpty) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      t.linea,
+                      maxLines: 3,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 14,
+                        color: AppTheme.tinta,
+                        height: 1.3,
+                      ),
                     ),
                   ],
-                ),
-                const SizedBox(height: 10),
-                Text(
-                  t.titulo,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w800,
-                    color: AppTheme.textPrimary,
-                    height: 1.2,
-                  ),
-                ),
-                if (t.linea.isNotEmpty) ...[
-                  const SizedBox(height: 4),
-                  Text(
-                    t.linea,
-                    maxLines: 3,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                      fontSize: 14,
-                      color: AppTheme.textSecondary,
-                      height: 1.3,
-                    ),
-                  ),
                 ],
-              ],
+              ),
             ),
           ),
         ),

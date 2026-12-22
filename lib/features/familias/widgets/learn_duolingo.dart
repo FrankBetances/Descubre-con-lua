@@ -13,6 +13,7 @@ import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/mouth_viseme_widget.dart';
+import '../../../core/widgets/celebracion_xuntos.dart';
 import '../../../core/widgets/movimiento.dart';
 import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
@@ -36,20 +37,19 @@ import '../../leccions/widgets/lua_pregunta.dart';
 /// barra de la lección con la X y el botón de abajo, y la pantalla de fin con
 /// «Total XP». Lo que cambia: los corazones son la racha, y el premio es Lúa.
 class DuoCores {
-  // green-500 de la fuente da 2,3:1 con texto blanco y no pasa el gate de
-  // contraste (ux_l2): se usa green-700 y green-800, el mismo verde más
-  // oscuro, que da 5:1.
-  static const verde = Color(0xFF15803D);
-  static const verdeBorde = Color(0xFF166534);
-  static const verdeClaro = Color(0xFF4ADE80);
-  static const bloqueado = Color(0xFFE5E5E5);
-  static const bloqueadoBorde = Color(0xFFA3A3A3);
-  static const laranxa = Color(0xFFFB923C);
-  static const laranxaTexto = Color(0xFFC2410C);
-  static const rosa = Color(0xFFF43F5E);
-  static const rosaTexto = Color(0xFFBE123C);
-  static const trilla = Color(0xFFE5E7EB);
-  static const textoVerde = Color(0xFF15803D);
+  // O-20261222-3: los colores de earlifyhealth.com. El petróleo con blanco da
+  // 6:1 y la tinta sobre los campos, más de 8:1.
+  static const verde = AppTheme.petroleo;
+  static const verdeBorde = Color(0xFF0A525E);
+  static const verdeClaro = AppTheme.turquesa;
+  static const bloqueado = Color(0xFFDCE9E6);
+  static const bloqueadoBorde = Color(0xFF8FA3A0);
+  static const laranxa = AppTheme.campoCoral;
+  static const laranxaTexto = Color(0xFFB23A1E);
+  static const rosa = AppTheme.campoRosa;
+  static const rosaTexto = Color(0xFFB0215F);
+  static const trilla = Color(0xFFDCE9E6);
+  static const textoVerde = AppTheme.petroleo;
 }
 
 /// `user-progress.tsx`: el curso a la izquierda, los puntos y la racha.
@@ -109,12 +109,16 @@ class BannerUnidade extends StatelessWidget {
   final String descricion;
   final String continuar;
   final VoidCallback? onContinuar;
+
+  /// O-20261222-3: el campo de color de la edad.
+  final Color campo;
   const BannerUnidade({
     super.key,
     required this.titulo,
     required this.descricion,
     required this.continuar,
     this.onContinuar,
+    this.campo = AppTheme.campoMenta,
   });
 
   @override
@@ -126,17 +130,8 @@ class BannerUnidade extends StatelessWidget {
               key: const Key('learn_banner'),
               clipBehavior: Clip.antiAlias,
               decoration: BoxDecoration(
-                color: DuoCores.verde,
-                // O-20261119-7: el verde de siempre, que se oscurece hacia abajo; nunca más claro, para que el blanco pase AA.
-                gradient: const LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [DuoCores.verde, DuoCores.verdeBorde],
-                ),
-                borderRadius: BorderRadius.circular(16),
-                border: const Border(
-                  bottom: BorderSide(color: DuoCores.verdeBorde, width: 4),
-                ),
+                color: campo,
+                borderRadius: BorderRadius.circular(28),
               ),
               child: Stack(
                 children: [
@@ -153,7 +148,7 @@ class BannerUnidade extends StatelessWidget {
                   ),
                   Padding(
                     padding: const EdgeInsets.symmetric(
-                        horizontal: 16, vertical: 11),
+                        horizontal: 20, vertical: 16),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
@@ -161,9 +156,10 @@ class BannerUnidade extends StatelessWidget {
                           titulo,
                           style: const TextStyle(
                             fontFamily: AppTheme.fontTitulos,
-                            fontSize: 21,
-                            fontWeight: FontWeight.w800,
-                            color: Colors.white,
+                            fontSize: 28,
+                            fontWeight: FontWeight.w600,
+                            height: 1.08,
+                            color: AppTheme.tinta,
                           ),
                         ),
                         const SizedBox(height: 4),
@@ -172,7 +168,8 @@ class BannerUnidade extends StatelessWidget {
                           style: const TextStyle(
                             fontSize: 15.5,
                             height: 1.3,
-                            color: Colors.white,
+                            fontWeight: FontWeight.w600,
+                            color: AppTheme.tinta,
                           ),
                         ),
                         // En la fuente el botón va `hidden ... xl:flex`: en el móvil no
@@ -211,7 +208,7 @@ class _Circulo extends StatelessWidget {
         height: diametro,
         decoration: const BoxDecoration(
           shape: BoxShape.circle,
-          color: Color(0x1FFFFFFF),
+          color: Color(0x59FFFFFF),
         ),
       );
 }
@@ -246,20 +243,11 @@ class _BotonDuo extends StatelessWidget {
           onTap: onTap,
           child: Container(
             width: ancho ? double.infinity : null,
-            constraints: const BoxConstraints(minHeight: 48),
+            constraints: const BoxConstraints(minHeight: 54),
             padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
-            decoration: BoxDecoration(
+            decoration: ShapeDecoration(
               color: off ? DuoCores.bloqueado : fondo,
-              borderRadius: BorderRadius.circular(14),
-              border: Border(
-                bottom: BorderSide(
-                  color: off ? DuoCores.bloqueadoBorde : borde,
-                  width: 4,
-                ),
-                top: BorderSide(color: off ? DuoCores.bloqueado : borde),
-                left: BorderSide(color: off ? DuoCores.bloqueado : borde),
-                right: BorderSide(color: off ? DuoCores.bloqueado : borde),
-              ),
+              shape: StadiumBorder(side: BorderSide(color: borde)),
             ),
             child: Row(
               mainAxisSize: ancho ? MainAxisSize.max : MainAxisSize.min,
@@ -271,13 +259,12 @@ class _BotonDuo extends StatelessWidget {
                 ],
                 Flexible(
                   child: Text(
-                    texto.toUpperCase(),
+                    texto,
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      fontFamily: AppTheme.fontTitulos,
-                      fontSize: 16,
-                      letterSpacing: 0.6,
-                      fontWeight: FontWeight.w900,
+                      fontFamily: AppTheme.fontFamily,
+                      fontSize: 17,
+                      fontWeight: FontWeight.w700,
                       color: off ? Colors.white : cor,
                     ),
                   ),
@@ -393,6 +380,7 @@ class CaminoNodos extends StatelessWidget {
                           child: _Nodo(
                             key: ValueKey('learn_nodo_$i'),
                             avance: actual / etiquetas.length,
+                            campo: AppTheme.campos[i % AppTheme.campos.length],
                             etiqueta: etiquetas[i],
                             estado: i < actual || (i == actual && feitoHoxe)
                                 ? EstadoNodo.feito
@@ -418,6 +406,10 @@ class CaminoNodos extends StatelessWidget {
 
 class _Nodo extends StatelessWidget {
   final double avance;
+
+  /// O-20261222-3: cada día del camino tiene su color; el que aún no se abre
+  /// lo enseña más claro, no en gris.
+  final Color campo;
   final String etiqueta;
   final EstadoNodo estado;
   final bool ultimo;
@@ -426,6 +418,7 @@ class _Nodo extends StatelessWidget {
   const _Nodo({
     super.key,
     this.avance = 0,
+    this.campo = AppTheme.campoMenta,
     required this.etiqueta,
     required this.estado,
     required this.ultimo,
@@ -437,17 +430,13 @@ class _Nodo extends StatelessWidget {
   Widget build(BuildContext context) {
     final bloq = estado == EstadoNodo.bloqueado;
     final boton = Container(
-      width: 60,
-      height: 60,
+      width: 64,
+      height: 64,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: bloq ? DuoCores.bloqueado : DuoCores.verde,
-        border: Border(
-          bottom: BorderSide(
-            color: bloq ? DuoCores.bloqueadoBorde : DuoCores.verdeBorde,
-            width: 6,
-          ),
-        ),
+        color: bloq ? Color.lerp(campo, Colors.white, 0.5) : campo,
+        border: Border.all(color: Colors.white, width: 4),
+        boxShadow: AppTheme.shadowCard,
       ),
       child: Icon(
         estado == EstadoNodo.feito
@@ -456,7 +445,7 @@ class _Nodo extends StatelessWidget {
                 ? Icons.workspace_premium_rounded
                 : Icons.star_rounded,
         size: 32,
-        color: bloq ? DuoCores.bloqueadoBorde : Colors.white,
+        color: bloq ? const Color(0x800A1E2E) : AppTheme.tinta,
       ),
     );
     // O-20261111-2 (B): los cinco nodos responden siempre. Quien los pinta
@@ -508,23 +497,19 @@ class _Nodo extends StatelessWidget {
                             child: Container(
                               key: const Key('learn_empezar'),
                               padding: const EdgeInsets.symmetric(
-                                horizontal: 12,
-                                vertical: 8,
+                                horizontal: 16,
+                                vertical: 9,
                               ),
-                              decoration: BoxDecoration(
-                                color: Colors.white,
-                                borderRadius: BorderRadius.circular(12),
-                                border: Border.all(
-                                  color: DuoCores.trilla,
-                                  width: 2,
-                                ),
+                              decoration: const ShapeDecoration(
+                                color: AppTheme.tinta,
+                                shape: StadiumBorder(),
                               ),
                               child: Text(
                                 empezar.toUpperCase(),
                                 style: const TextStyle(
                                   fontWeight: FontWeight.w900,
                                   letterSpacing: 0.6,
-                                  color: DuoCores.textoVerde,
+                                  color: Colors.white,
                                 ),
                               ),
                             ),
@@ -541,7 +526,7 @@ class _Nodo extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 13,
                     fontWeight: FontWeight.w800,
-                    color: bloq ? AppTheme.textMuted : DuoCores.textoVerde,
+                    color: bloq ? AppTheme.textSecondary : AppTheme.tinta,
                   ),
                 ),
               ],
@@ -958,99 +943,131 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
     final onEscoitar = (widget.store != null && widget.crianza != null)
         ? (String en) => widget.store!.rexistrarEscoita(widget.crianza!.id, en)
         : null;
-    return Scaffold(
-      backgroundColor: Colors.white,
-      body: SafeArea(
-        child: Column(
-          children: [
-            // header.tsx: la X, la barra y la racha.
-            Padding(
-              padding: const EdgeInsets.fromLTRB(8, 12, 20, 8),
-              child: Row(
-                children: [
-                  IconButton(
-                    key: const Key('leccion_pechar'),
-                    tooltip: isGl ? 'Saír' : 'Salir',
-                    icon: const Icon(
-                      Icons.close_rounded,
-                      color: Color(0xFF64748B),
-                      size: 28,
+    // O-20261222-3: cada paso, su campo de color, y lo que se enseña, en una
+    // tarjeta blanca y redonda, como en la web.
+    final campo = _fin
+        ? AppTheme.campoMenta
+        : AppTheme.campos[_i % AppTheme.campos.length];
+    return AnimatedContainer(
+      duration: movimientoQuieto(context)
+          ? Duration.zero
+          : const Duration(milliseconds: 450),
+      color: campo,
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        body: SafeArea(
+          child: Column(
+            children: [
+              // header.tsx: la X, la barra y la racha.
+              Padding(
+                padding: const EdgeInsets.fromLTRB(8, 12, 20, 8),
+                child: Row(
+                  children: [
+                    IconButton(
+                      key: const Key('leccion_pechar'),
+                      tooltip: isGl ? 'Saír' : 'Salir',
+                      icon: const Icon(
+                        Icons.close_rounded,
+                        color: AppTheme.tinta,
+                        size: 28,
+                      ),
+                      onPressed: () => Navigator.of(context).maybePop(),
                     ),
-                    onPressed: () => Navigator.of(context).maybePop(),
-                  ),
-                  Expanded(
-                    child: ClipRRect(
-                      borderRadius: BorderRadius.circular(8),
-                      // O-20261119-7: la barra corre hasta su sitio.
-                      child: TweenAnimationBuilder<double>(
-                        tween: Tween(end: _fin ? 1 : (_i + 1) / total),
-                        duration: movimientoQuieto(context)
-                            ? Duration.zero
-                            : const Duration(milliseconds: 450),
-                        curve: Curves.easeOutCubic,
-                        builder: (context, v, _) => LinearProgressIndicator(
-                          key: const Key('leccion_progreso'),
-                          value: v,
-                          minHeight: 16,
-                          backgroundColor: DuoCores.trilla,
-                          color: DuoCores.verde,
+                    Expanded(
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(8),
+                        // O-20261119-7: la barra corre hasta su sitio.
+                        child: TweenAnimationBuilder<double>(
+                          tween: Tween(end: _fin ? 1 : (_i + 1) / total),
+                          duration: movimientoQuieto(context)
+                              ? Duration.zero
+                              : const Duration(milliseconds: 450),
+                          curve: Curves.easeOutCubic,
+                          builder: (context, v, _) => LinearProgressIndicator(
+                            key: const Key('leccion_progreso'),
+                            value: v,
+                            minHeight: 16,
+                            backgroundColor: const Color(0x99FFFFFF),
+                            color: AppTheme.tinta,
+                          ),
                         ),
                       ),
                     ),
+                  ],
+                ),
+              ),
+              if (!_fin)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
+                  child: SessionCountdownTimer(
+                    language: lang,
+                    audioService: widget.audioService,
+                    controller: _timer,
+                    compact: true,
+                    finishLabel:
+                        isGl ? 'Celebrar e pechar' : 'Celebrar y cerrar',
+                    onFinishAndRate: _concluirLeccion,
                   ),
-                ],
+                ),
+              Expanded(
+                child: _Transicion(
+                  clave: _fin ? -1 : _i,
+                  child: _fin
+                      ? _Fin(r: _r, lang: lang, nome: widget.crianza?.nome)
+                      : _Folla(
+                          child: _PasoVista(
+                            paso: widget.pasos.isEmpty
+                                ? const PasoLeccion(titulo: '', texto: '')
+                                : widget.pasos[_i],
+                            lang: lang,
+                            audioService: widget.audioService,
+                            onEscoitar: onEscoitar,
+                          ),
+                        ),
+                ),
               ),
-            ),
-            if (!_fin)
+              // footer.tsx: la franja de abajo con el botón.
               Padding(
-                padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
-                child: SessionCountdownTimer(
-                  language: lang,
-                  audioService: widget.audioService,
-                  controller: _timer,
-                  compact: true,
-                  finishLabel: isGl ? 'Celebrar e pechar' : 'Celebrar y cerrar',
-                  onFinishAndRate: _concluirLeccion,
+                padding: const EdgeInsets.fromLTRB(20, 14, 20, 18),
+                child: _BotonDuo(
+                  key: const Key('leccion_continuar'),
+                  texto: isGl ? 'Continuar' : 'Continuar',
+                  fondo: AppTheme.tinta,
+                  borde: AppTheme.tinta,
+                  cor: Colors.white,
+                  ancho: true,
+                  onTap: _fin ? _rematarLeccion : _continuar,
                 ),
               ),
-            Expanded(
-              child: _Transicion(
-                clave: _fin ? -1 : _i,
-                child: _fin
-                    ? _Fin(r: _r, lang: lang, nome: widget.crianza?.nome)
-                    : _PasoVista(
-                        paso: widget.pasos.isEmpty
-                            ? const PasoLeccion(titulo: '', texto: '')
-                            : widget.pasos[_i],
-                        lang: lang,
-                        audioService: widget.audioService,
-                        onEscoitar: onEscoitar,
-                      ),
-              ),
-            ),
-            // footer.tsx: la franja de abajo con el botón.
-            Container(
-              decoration: const BoxDecoration(
-                border: Border(
-                  top: BorderSide(color: DuoCores.trilla, width: 2),
-                ),
-              ),
-              padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
-              child: _BotonDuo(
-                key: const Key('leccion_continuar'),
-                texto: isGl ? 'Continuar' : 'Continuar',
-                fondo: DuoCores.verde,
-                borde: DuoCores.verdeBorde,
-                cor: Colors.white,
-                ancho: true,
-                onTap: _fin ? _rematarLeccion : _continuar,
-              ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
   }
+}
+
+/// La hoja blanca y redonda donde va cada paso, sobre su campo de color.
+class _Folla extends StatelessWidget {
+  final Widget child;
+  const _Folla({required this.child});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(28),
+            boxShadow: AppTheme.shadowCard,
+          ),
+          child: Material(
+            color: Colors.white,
+            borderRadius: BorderRadius.circular(28),
+            clipBehavior: Clip.antiAlias,
+            child: child,
+          ),
+        ),
+      );
 }
 
 /// O-20261119-7: cada paso entra por la derecha y el anterior se va por la
@@ -1104,30 +1121,42 @@ class _PasoVista extends StatelessWidget {
           Text(
             paso.titulo,
             style: const TextStyle(
-              fontSize: 24,
+              fontSize: 27,
               fontFamily: AppTheme.fontTitulos,
-              fontWeight: FontWeight.w900,
-              color: Color(0xFF334155),
+              fontWeight: FontWeight.w600,
+              height: 1.12,
+              color: AppTheme.tinta,
             ),
           ),
           const SizedBox(height: 24),
           if (paso.laminas.isNotEmpty) ...[
             Entrada(
               orden: 2,
-              child: Wrap(
-                key: const Key('leccion_paso_laminas'),
-                alignment: WrapAlignment.center,
-                spacing: 8,
-                runSpacing: 8,
-                children: [
-                  for (final l in paso.laminas)
-                    LaminaPalabra(
-                      clave: l.clave,
-                      significado: l.significado,
-                      lang: lang,
-                      ancho: paso.laminas.length == 1 ? 240 : 104,
-                    ),
-                ],
+              // O-20261222-3: de dos en dos y a todo el ancho de la hoja: las
+              // láminas son lo que mira el niño. Con más de seis, de tres.
+              child: LayoutBuilder(
+                builder: (context, caja) {
+                  final n = paso.laminas.length;
+                  final cols = n > 6 ? 3 : 2;
+                  return Wrap(
+                    key: const Key('leccion_paso_laminas'),
+                    alignment: WrapAlignment.center,
+                    spacing: 10,
+                    runSpacing: 10,
+                    children: [
+                      for (final l in paso.laminas)
+                        LaminaPalabra(
+                          clave: l.clave,
+                          significado: l.significado,
+                          lang: lang,
+                          ancho: n == 1
+                              ? 240
+                              : ((caja.maxWidth - 10 * (cols - 1)) / cols)
+                                  .floorToDouble(),
+                        ),
+                    ],
+                  );
+                },
               ),
             ),
             const SizedBox(height: 16),
@@ -1406,28 +1435,16 @@ class _Fin extends StatelessWidget {
             ),
           ),
         const SizedBox(height: 6),
-        const Center(
-          child: SaltoLua(
-            alEntrar: true,
-            child: LuaValeria(ancho: 120, cara: CaraLua.love),
-          ),
-        ),
-        const SizedBox(height: 16),
-        Text(
-          r?.xaXogouHoxe == true
+        CelebracionXuntos(
+          confeti: false,
+          language: lang,
+          titular: r?.xaXogouHoxe == true
               ? (isGl
                   ? 'Xa xogastes hoxe.\nMañá máis!'
                   : 'Ya jugasteis hoy.\n¡Mañana más!')
               : (isGl
                   ? 'Moi ben${nome == null ? '' : ', $nome'}!\nLección completada.'
                   : '¡Muy bien${nome == null ? '' : ', $nome'}!\nLección completada.'),
-          textAlign: TextAlign.center,
-          style: const TextStyle(
-            fontFamily: AppTheme.fontTitulos,
-            fontSize: 24,
-            fontWeight: FontWeight.w900,
-            color: Color(0xFF334155),
-          ),
         ),
         const SizedBox(height: 20),
         Entrada(
@@ -1544,7 +1561,7 @@ class _Resultado extends StatelessWidget {
                 style: const TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w900,
-                  color: Colors.white,
+                  color: AppTheme.tinta,
                 ),
               ),
             ),

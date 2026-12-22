@@ -159,6 +159,17 @@ void main() {
         'assets/fonts/Nunito-Bold.ttf',
         'assets/fonts/Nunito-ExtraBold.ttf',
       ],
+      'PlusJakartaSans': [
+        'assets/fonts/PlusJakartaSans-Regular.ttf',
+        'assets/fonts/PlusJakartaSans-SemiBold.ttf',
+        'assets/fonts/PlusJakartaSans-Bold.ttf',
+        'assets/fonts/PlusJakartaSans-ExtraBold.ttf',
+      ],
+      'Newsreader': [
+        'assets/fonts/Newsreader-Medium.ttf',
+        'assets/fonts/Newsreader-SemiBold.ttf',
+        'assets/fonts/Newsreader-MediumItalic.ttf',
+      ],
       'Fredoka': [
         'assets/fonts/Fredoka-SemiBold.ttf',
         'assets/fonts/Fredoka-Bold.ttf',
