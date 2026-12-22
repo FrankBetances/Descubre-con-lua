@@ -500,11 +500,9 @@ class _BarraFeito extends StatelessWidget {
   Widget build(BuildContext context) {
     final isGl = language == AppLanguage.gl;
     return Container(
+      width: double.infinity,
       padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
-      decoration: const BoxDecoration(
-        color: Colors.white,
-        border: Border(top: BorderSide(color: AppTheme.border)),
-      ),
+      color: Colors.white,
       child: !eHoxe
           ? Text(
               isGl
@@ -705,6 +703,7 @@ class _DialogoLuaXogoState extends State<DialogoLuaXogo> {
                             language: AppLanguage.en,
                             interfaz: lang,
                             style: estiloIngles(p.en, paraNeno: true),
+                            comoChip: true,
                             descripcion: p.en,
                           ),
                           Text(
@@ -739,6 +738,7 @@ class _DialogoLuaXogoState extends State<DialogoLuaXogo> {
                             language: AppLanguage.en,
                             interfaz: lang,
                             style: estiloIngles(p.respuesta, paraNeno: true),
+                            comoChip: true,
                             descripcion: p.respuesta,
                           ),
                           Text(

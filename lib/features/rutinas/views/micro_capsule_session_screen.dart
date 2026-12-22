@@ -782,7 +782,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   key: const Key('session_step_next'),
                   onPressed: _canAdvanceCurrentStep ? _advanceStep : null,
                   style: FilledButton.styleFrom(
-                    backgroundColor: acento,
+                    backgroundColor: AppTheme.tinta,
                     foregroundColor: Colors.white,
                     minimumSize: const Size(double.infinity, AppTheme.touchMin),
                   ),

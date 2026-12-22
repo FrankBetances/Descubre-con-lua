@@ -301,7 +301,7 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
                           },
                           icon: const Icon(Icons.celebration_rounded, size: 20),
                           style: FilledButton.styleFrom(
-                            backgroundColor: acento,
+                            backgroundColor: AppTheme.tinta,
                             foregroundColor: Colors.white,
                             minimumSize: const Size(
                                 AppTheme.touchMin, AppTheme.touchMin),

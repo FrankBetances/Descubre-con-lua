@@ -305,7 +305,7 @@ class _SemanticThreeChoiceChallengeState
                         key: const Key('semantic_prompt_play'),
                         onPressed: () => _playPrompt(speed: 1.0),
                         style: FilledButton.styleFrom(
-                          backgroundColor: acento,
+                          backgroundColor: AppTheme.tinta,
                           foregroundColor: Colors.white,
                           minimumSize: const Size(
                             AppTheme.touchMin,
@@ -431,7 +431,7 @@ class _SemanticThreeChoiceChallengeState
                 key: const Key('semantic_choice_next'),
                 onPressed: _next,
                 style: FilledButton.styleFrom(
-                  backgroundColor: acento,
+                  backgroundColor: AppTheme.tinta,
                   foregroundColor: Colors.white,
                   minimumSize: const Size(double.infinity, AppTheme.touchMin),
                 ),

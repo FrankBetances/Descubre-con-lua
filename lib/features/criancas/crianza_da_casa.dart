@@ -152,7 +152,7 @@ Future<void> abrirFollaCrianza(
               FilledButton.icon(
                 key: const Key('crianza_resultados'),
                 style: FilledButton.styleFrom(
-                  backgroundColor: acento,
+                  backgroundColor: AppTheme.tinta,
                   minimumSize: const Size.fromHeight(50),
                 ),
                 icon: const Icon(Icons.insights_rounded),

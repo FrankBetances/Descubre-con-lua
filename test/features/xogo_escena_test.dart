@@ -51,10 +51,25 @@ void main() {
       );
       await Pasarela.asentar(tester);
       // La escena va arriba, antes del momento y la rutina de siempre.
-      expect(
-        tester.getTopLeft(find.byKey(const Key('xogo_escena'))).dy,
-        lessThan(tester.getTopLeft(find.byKey(const Key('xogo_momento'))).dy),
-      );
+      final escenaDy =
+          tester.getTopLeft(find.byKey(const Key('xogo_escena'))).dy;
+      final momento = find.byKey(const Key('xogo_momento'));
+      if (momento.evaluate().isNotEmpty) {
+        expect(escenaDy, lessThan(tester.getTopLeft(momento).dy));
+      } else {
+        // Con la lámina grande el momento queda más abajo: se llega bajando.
+        final lista = find
+            .descendant(
+              of: find.byKey(const Key('xogo_de_hoxe')),
+              matching: find.byType(Scrollable),
+            )
+            .first;
+        await tester.scrollUntilVisible(momento, 200, scrollable: lista);
+        expect(momento, findsOneWidget);
+        await tester.scrollUntilVisible(
+            find.byKey(const Key('xogo_escena_seguinte')), -200,
+            scrollable: lista);
+      }
       final seguinte = find.byKey(const Key('xogo_escena_seguinte'));
       await tester.ensureVisible(seguinte);
       expect(find.text(escena.tema.es), findsOneWidget);

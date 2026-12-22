@@ -280,7 +280,7 @@ class _WordPhoneticCardState extends State<WordPhoneticCard> {
                   key: ValueKey('word_play_normal_${w.id}'),
                   onPressed: () => _play(speed: 1.0),
                   style: FilledButton.styleFrom(
-                    backgroundColor: acento,
+                    backgroundColor: AppTheme.tinta,
                     foregroundColor: Colors.white,
                     minimumSize:
                         const Size(AppTheme.touchMin, AppTheme.touchMin),

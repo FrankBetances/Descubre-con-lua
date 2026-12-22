@@ -292,7 +292,7 @@ class _OppositeHalf extends StatelessWidget {
                   key: ValueKey('opposite_play_${word.id}'),
                   onPressed: onPlayNormal,
                   style: FilledButton.styleFrom(
-                    backgroundColor: acento,
+                    backgroundColor: AppTheme.tinta,
                     foregroundColor: Colors.white,
                     minimumSize: const Size(
                       AppTheme.touchMin,

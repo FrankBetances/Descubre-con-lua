@@ -393,7 +393,7 @@ class _TarxetaLuaState extends State<TarxetaLua> {
           FilledButton(
             key: const Key('lua_xogar'),
             style: FilledButton.styleFrom(
-              backgroundColor: acento,
+              backgroundColor: AppTheme.tinta,
               minimumSize: const Size.fromHeight(48),
             ),
             onPressed: feito ? null : () => _xogar(c),

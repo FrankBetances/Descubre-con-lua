@@ -432,7 +432,6 @@ class _XogoParState extends State<XogoPar> {
   Widget build(BuildContext context) {
     final isGl = widget.lang == AppLanguage.gl;
     final par = widget.par;
-    final acento = context.acento;
     Widget opcion(PezaEscoita p, String k) => Expanded(
           child: Pulsable(
             child: GestureDetector(
@@ -499,7 +498,7 @@ class _XogoParState extends State<XogoPar> {
               child: FilledButton.icon(
                 key: const Key('escoita_escoitar'),
                 style: FilledButton.styleFrom(
-                  backgroundColor: acento,
+                  backgroundColor: AppTheme.tinta,
                   minimumSize: const Size(220, 56),
                   textStyle: const TextStyle(
                     fontSize: 20,

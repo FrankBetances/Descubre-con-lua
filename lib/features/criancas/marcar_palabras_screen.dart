@@ -43,7 +43,7 @@ class MarcarEnDezSegundosScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.pageBg,
       appBar: AppBar(
-        backgroundColor: AppTheme.pageBg,
+        backgroundColor: AppTheme.campoCoral,
         elevation: 0,
         title: Text(
           eDomingo
@@ -51,9 +51,10 @@ class MarcarEnDezSegundosScreen extends StatelessWidget {
               : (isGl ? 'Como foi hoxe?' : '¿Cómo fue hoy?'),
           key: Key(eDomingo ? 'lua_pregunta_titulo' : 'marcar10_titulo'),
           style: const TextStyle(
-            fontSize: 18,
-            fontWeight: FontWeight.w800,
-            color: AppTheme.textPrimary,
+            fontFamily: AppTheme.fontTitulos,
+            fontSize: 22,
+            fontWeight: FontWeight.w600,
+            color: AppTheme.tinta,
           ),
         ),
       ),

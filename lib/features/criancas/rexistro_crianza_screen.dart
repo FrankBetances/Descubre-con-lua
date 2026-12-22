@@ -359,7 +359,7 @@ class _RexistroCrianzaScreenState extends State<RexistroCrianzaScreen> {
               FilledButton.icon(
                 key: const Key('rexistro_outro_si'),
                 style: FilledButton.styleFrom(
-                  backgroundColor: acento,
+                  backgroundColor: AppTheme.tinta,
                   minimumSize: const Size.fromHeight(52),
                 ),
                 icon: const Icon(Icons.person_add_alt_1_rounded),
@@ -681,7 +681,7 @@ class _RexistroCrianzaScreenState extends State<RexistroCrianzaScreen> {
             FilledButton.icon(
               key: const Key('rexistro_gardar'),
               style: FilledButton.styleFrom(
-                backgroundColor: acento,
+                backgroundColor: AppTheme.tinta,
                 minimumSize: const Size.fromHeight(52),
               ),
               icon: const Icon(Icons.check_rounded),

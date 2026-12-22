@@ -1137,10 +1137,13 @@ class _PasoVista extends StatelessWidget {
               child: LayoutBuilder(
                 builder: (context, caja) {
                   final n = paso.laminas.length;
-                  final cols = n > 6 ? 3 : 2;
+                  // Con la pregunta debajo, tres láminas van en una fila: la
+                  // indicación tiene que caber en la pantalla.
+                  final cols = n > 6 || (n == 3 && paso.peza != null) ? 3 : 2;
                   return Wrap(
                     key: const Key('leccion_paso_laminas'),
                     alignment: WrapAlignment.center,
+                    crossAxisAlignment: WrapCrossAlignment.center,
                     spacing: 10,
                     runSpacing: 10,
                     children: [

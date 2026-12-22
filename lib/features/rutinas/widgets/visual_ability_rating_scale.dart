@@ -168,7 +168,7 @@ class _VisualAbilityRatingScaleState extends State<VisualAbilityRatingScale> {
                   ? _confirm
                   : null,
               style: FilledButton.styleFrom(
-                backgroundColor: acento,
+                backgroundColor: AppTheme.tinta,
                 foregroundColor: Colors.white,
                 minimumSize: const Size(double.infinity, AppTheme.touchMin),
               ),

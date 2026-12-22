@@ -139,15 +139,16 @@ class _ProbaEntradaScreenState extends State<ProbaEntradaScreen> {
     return Scaffold(
       backgroundColor: AppTheme.pageBg,
       appBar: AppBar(
-        backgroundColor: AppTheme.pageBg,
+        backgroundColor: AppTheme.campoCoral,
         elevation: 0,
         automaticallyImplyLeading: !widget.embutido,
         title: Text(
           isGl ? 'Xogo de Lúa · $nome' : 'Juego de Lúa · $nome',
           style: const TextStyle(
-            fontSize: 17,
-            fontWeight: FontWeight.w800,
-            color: AppTheme.textPrimary,
+            fontFamily: AppTheme.fontTitulos,
+            fontSize: 22,
+            fontWeight: FontWeight.w600,
+            color: AppTheme.tinta,
           ),
         ),
         actions: [
@@ -157,7 +158,10 @@ class _ProbaEntradaScreenState extends State<ProbaEntradaScreen> {
               onPressed: _ocupado ? null : _saltar,
               child: Text(
                 isGl ? 'Saltar' : 'Saltar',
-                style: const TextStyle(fontWeight: FontWeight.w700),
+                style: const TextStyle(
+                  fontWeight: FontWeight.w700,
+                  color: AppTheme.tinta,
+                ),
               ),
             ),
         ],
@@ -238,7 +242,8 @@ class _ProbaEntradaScreenState extends State<ProbaEntradaScreen> {
                   height: 52,
                   child: FilledButton(
                     key: const Key('proba_rematar'),
-                    style: FilledButton.styleFrom(backgroundColor: acento),
+                    style:
+                        FilledButton.styleFrom(backgroundColor: AppTheme.tinta),
                     onPressed: _pecharFinal,
                     child: Text(
                       isGl ? 'Continuar' : 'Continuar',
