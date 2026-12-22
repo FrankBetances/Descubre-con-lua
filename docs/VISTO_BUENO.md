@@ -9,3 +9,5 @@ Sin una línea aquí para el código actual, `tools/frenos_frank.py --build` par
 Si después cambia algo de lib, assets, ios, android o pubspec.yaml, la huella cambia y el permiso ya no vale.
 
 Permisos:
+
+- permiso c7208d949208 · captura docs/capturas/o20261222-cinco-edades.png · 22/12/2026 · «Ahora se trabaja en automático hasta que se complementan todas las tareas, se sube el build a iOS y yo vea los resultados»

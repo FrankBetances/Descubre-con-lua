@@ -417,7 +417,7 @@ class _PaginaSeccion extends StatelessWidget {
             padding: const EdgeInsets.all(AppTheme.spaceLg),
             child: Container(
               width: double.infinity,
-              padding: const EdgeInsets.all(AppTheme.spaceXl),
+              padding: const EdgeInsets.all(AppTheme.spaceLg),
               decoration: BoxDecoration(
                 color: AppTheme.card,
                 borderRadius: BorderRadius.circular(AppTheme.radiusCard),
@@ -438,7 +438,7 @@ class _PaginaSeccion extends StatelessWidget {
                       size: 28,
                     ),
                   ),
-                  const SizedBox(height: AppTheme.spaceLg),
+                  const SizedBox(height: AppTheme.spaceMd),
                   Text(
                     seccion.titulo.resolve(lang),
                     textAlign: TextAlign.center,
@@ -451,7 +451,7 @@ class _PaginaSeccion extends StatelessWidget {
                     style:
                         text.bodyLarge?.copyWith(color: AppTheme.textSecondary),
                   ),
-                  const SizedBox(height: AppTheme.spaceLg),
+                  const SizedBox(height: AppTheme.spaceMd),
                   BotonEscuchar(
                     audioService: audioService,
                     texto: seccion.cuerpo.resolve(lang),

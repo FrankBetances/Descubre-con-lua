@@ -1203,6 +1203,8 @@ Estado: abierta
 > (22/12/2026) «Llevamos dos semanas de trabajo sin hacer y ejecuciones de pruebas infinitas de mierda, yo no quiero mil pruebas de mierda, de ahora adelante el criterio es que generes la captura para demostrar que funciona y después el build y en caso de que falle el build repararás el error se acabó mil pruebas de mierda»
 > (22/12/2026) «Ahora se trabaja en automático hasta que se complementan todas las tareas, se sube el build a iOS y yo vea los resultados»
 > (22/12/2026) «Ok», respuesta de Frank a la pregunta de si se borran las 2262 grabaciones viejas: las de las preguntas de molde, que ya no usa ningún texto (32 MB), con tools/prune_voice_assets.py --borrar.
+>
+> (22/12/2026) «Si», respuesta de Frank a la pregunta de si se borran las 451 grabaciones de preguntas que ya no existen (3,8 MB), con tools/prune_voice_assets.py --borrar.
 Fuente: tools/git-hooks/ (hooks de git), tools/check_ordenes.py (se saltaba criterios), .github/workflows/ci.yml y .github/workflows/ios-testflight.yml (lo que compila). Los hooks de sesión solo los escribe Frank.
 - [x] Ninguna subida a main ni compilación de Android o iOS sin una captura que Frank haya visto y su frase literal para ese código · evidencia: tools/frenos_frank.py --build, en tools/git-hooks/pre-push, tools/subir_a_main.sh, ci.yml e ios-testflight.yml; probado: el pre-push a main sale con error
 - [x] Ninguna orden cumplida sin el visto bueno de Frank, ni con una evidencia que diga que no se ha visto · evidencia: tools/frenos_frank.py en tools/git-hooks/commit-msg y tools/gates.sh; al ponerlo reabrió cinco órdenes

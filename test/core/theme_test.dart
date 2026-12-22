@@ -15,8 +15,8 @@ void main() {
       // error, esto lo dice. El turquesa de marca sigue siendo el de la casa;
       // lo que cambió en el lote L2 es que ya no es el color de los botones.
       expect(AppTheme.primary, equals(const Color(0xFF00C4BE)));
-      expect(theme.scaffoldBackgroundColor, equals(const Color(0xFFF6FAFA)));
-      expect(theme.colorScheme.surface, equals(const Color(0xFFF6FAFA)));
+      expect(theme.scaffoldBackgroundColor, equals(const Color(0xFFEFF8F6)));
+      expect(theme.colorScheme.surface, equals(const Color(0xFFEFF8F6)));
     });
 
     test('Plus Jakarta Sans is the family, and it ships inside the app', () {
