@@ -1182,6 +1182,18 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 - [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank
 
+## O-20261222-3 · Una UX llena de alegría y preciosa, con el diseño de earlifyhealth.com
+
+Estado: abierta
+> (22/12/2026) «Hay algo que me disgusta bastante del diseño, sigo viéndolo muy poco atractivo, luso, diría que le falta alegría, la característica y lo que gusta mucho a los niños se los padres ligera todos los seres humanos es compartir la alegría, compartir el momento que sea divertido, el diseño ux UI cumple alguna de esas características?»
+> (22/12/2026) «Yo necesito una ux lleno de alegría y preciosa que siga nuestro diseño https://earlifyhealth.com , ejecuta tu mayor esfuerzo para conseguirlo»
+Fuente: https://earlifyhealth.com/ y sus páginas /descubre-con-lua/ y /lua/, vistas el 22/12/2026 (capturas en docs/capturas/fuente/). Se copia: los campos enteros de color (menta #86E3D4, coral #FFB3A0, cielo #A3D3FF, verde #AEE39A, lila #CDB8FF, rosa #FFB5D2), la tinta azul noche #0A1E2E, los titulares en Newsreader con una parte en cursiva petróleo #0F6B7A, el texto en Plus Jakarta Sans, los botones en píldora azul noche, las tarjetas blancas de radio 28 con sombra suave y Lúa en su medallón turquesa #00C8BE.
+- [ ] Toda la app lleva los colores, las letras, los botones y las tarjetas de la web, desde el tema común, en el aula y en casa · evidencia:
+- [ ] Inicio, En casa, Hoy y Modo Aula, Hoy: un campo de color con Lúa y el titular, y cada tarjeta con su color, en las cinco edades · evidencia:
+- [ ] Inicio, En casa, Hoy, El juego de hoy: se ve como un juego, con la lámina de la escena y Lúa, y no como una lista de frases; los seis pasos siguen dentro · evidencia:
+- [ ] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia:
+- [ ] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia:
+
 ## O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build
 
 Estado: abierta

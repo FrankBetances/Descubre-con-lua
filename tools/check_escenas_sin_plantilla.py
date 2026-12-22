@@ -11,6 +11,8 @@ cada edad falla si:
   - un mismo molde sale en más de TOPE_MOLDE preguntas;
   - una pregunta de lunes a jueves nombra una sola palabra (no conecta nada);
   - una pregunta del núcleo solo dice «Toca: palabra»;
+  - una pregunta del diálogo de Lúa (el juego de hoy) sale del molde de las
+    conexiones («Bell goes with...?», «What can we wind?»);
   - una conexión de lunes a jueves es «con» el centro: ir con el centro no es
     una conexión.
 
@@ -30,6 +32,7 @@ from escenas.dias import es_molde  # noqa: E402
 ESC = RAIZ / "assets/content/escenas"
 CURSOS = ["curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
 TOPE_MOLDE = 12
+MOLDE_DIALOGO = re.compile(r"va con\.\.\.|^Acción: |Qué va con eso|^Mira: .*¿Qué (hacemos|tiene|hay ahí|necesita)\?$")
 
 
 def molde(en: str, palabras: list[str]) -> str:
@@ -63,6 +66,9 @@ def revisar(curso: str) -> tuple[list[str], int]:
                           for c in dia["conexiones"])
     fallos = [f"{curso}: {n} preguntas con el mismo molde, como «{ejemplo[m]}»"
               for m, n in moldes.most_common() if n > TOPE_MOLDE]
+    for e in d["escenas"]:
+        fallos += [f"{curso}: {e['id']}, el juego de hoy, pregunta de molde: {q['en']}"
+                   for q in e.get("dialogo", []) if MOLDE_DIALOGO.search(q["es"])]
     if nucleo:
         fallos.append(f"{curso}: {nucleo} preguntas del núcleo son de molde («Toca: …»)")
     if solas:

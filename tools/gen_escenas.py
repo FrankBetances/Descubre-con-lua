@@ -191,6 +191,22 @@ def dialogo_de(curso: str) -> dict:
         return {}
 
 
+def dialogo_escrito() -> dict[tuple[str, int], list[str]]:
+    """tools/escenas/dialogo_escrito.txt: escena y paso, y sus seis textos."""
+    if not _ESCRITO:
+        for l in (RAIZ / "tools/escenas/dialogo_escrito.txt").read_text(encoding="utf-8").splitlines():
+            if l.strip() and not l.startswith("#"):
+                p = [x.strip() for x in l.split("|")]
+                if len(p) != 7:
+                    raise SystemExit(f"dialogo_escrito.txt: hacen falta 7 campos: {l}")
+                e, n = p[0].split()
+                _ESCRITO[(e, int(n))] = p[1:]
+    return _ESCRITO
+
+
+_ESCRITO: dict[tuple[str, int], list[str]] = {}
+
+
 def solo_de_su_edad(esc: dict, entradas) -> dict:
     """Orden de Frank (20/12/2026): «Las únicas palabras permitidas son las que
     corresponden por edad». Solo llega a la app lo que está en las listas de su
@@ -668,6 +684,11 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             dict(zip(("fase", "palabra", "en", "r_en", "es", "r_es", "gl", "r_gl"), (FASES[n], *paso)))
             for n, paso in enumerate(dialogo_de(curso).get((esc["mes"], esc["semana"]), []))
         ]
+        for n, d in enumerate(dialogo):
+            # Escritas a mano: ninguna pregunta del diálogo sale de un molde.
+            escrita = dialogo_escrito().get((f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}", n))
+            if escrita:
+                d.update(zip(("en", "r_en", "es", "r_es", "gl", "r_gl"), escrita))
         for d in dialogo:
             if d["en"] == NUEVA_PALABRA or d["en"].lower() in _USADAS_DIALOGO:
                 cs = sorted((c for c in conexiones if d["palabra"] in (c["de"], c["a"])),

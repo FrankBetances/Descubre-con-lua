@@ -303,12 +303,12 @@
     {
      "fase": "nombre",
      "palabra": "rule",
-     "en": "Hand up goes with...?",
-     "r_en": "Rule!",
-     "es": "Mano arriba va con...",
-     "r_es": "¡Norma!",
-     "gl": "Man arriba vai con...",
-     "r_gl": "Norma!"
+     "en": "Hand up before you talk. What is this?",
+     "r_en": "It is a rule!",
+     "es": "Mano arriba antes de hablar. ¿Qué es esto?",
+     "r_es": "¡Es una norma!",
+     "gl": "Man arriba antes de falar. Que é isto?",
+     "r_gl": "É unha norma!"
     },
     {
      "fase": "cualidad",
@@ -323,12 +323,12 @@
     {
      "fase": "accion",
      "palabra": "sit",
-     "en": "What do we do with the chair?",
-     "r_en": "We sit on the chair.",
-     "es": "Mira: silla. ¿Qué hacemos?",
-     "r_es": "Nos sentamos en la silla.",
-     "gl": "Mira: cadeira. Que facemos?",
-     "r_gl": "Sentamos na cadeira."
+     "en": "Here is your chair. What do you do?",
+     "r_en": "I sit on the chair.",
+     "es": "Aquí está tu silla. ¿Qué haces?",
+     "r_es": "Me siento en la silla.",
+     "gl": "Aquí está a túa cadeira. Que fas?",
+     "r_gl": "Sento na cadeira."
     },
     {
      "fase": "porque",
@@ -1560,11 +1560,11 @@
     {
      "fase": "nombre",
      "palabra": "build",
-     "en": "What does the block need?",
-     "r_en": "Build!",
-     "es": "Mira: bloque. ¿Qué necesita?",
+     "en": "We have many blocks. What can we do?",
+     "r_en": "We can build!",
+     "es": "Tenemos muchos bloques. ¿Qué podemos hacer?",
      "r_es": "¡Construir!",
-     "gl": "Mira: bloque. Que necesita?",
+     "gl": "Temos moitos bloques. Que podemos facer?",
      "r_gl": "Construír!"
     },
     {
@@ -2912,12 +2912,12 @@
     {
      "fase": "nombre",
      "palabra": "healthy",
-     "en": "What does the fresh air need?",
-     "r_en": "Healthy!",
-     "es": "Mira: aire fresco. ¿Qué necesita?",
-     "r_es": "¡Sano!",
-     "gl": "Mira: aire fresco. Que necesita?",
-     "r_gl": "San!"
+     "en": "You wash, you eat well and you play outside. How are you?",
+     "r_en": "I am healthy!",
+     "es": "Te lavas, comes bien y juegas fuera. ¿Cómo estás?",
+     "r_es": "¡Estoy sano!",
+     "gl": "Lávaste, comes ben e xogas fóra. Como estás?",
+     "r_gl": "Estou san!"
     },
     {
      "fase": "cualidad",
@@ -4472,12 +4472,12 @@
     {
      "fase": "nombre",
      "palabra": "angry",
-     "en": "What is the opposite of happy?",
-     "r_en": "Angry!",
-     "es": "¿Qué es lo contrario de contento, contenta?",
-     "r_es": "¡Enfadado!",
-     "gl": "Que é o contrario de contento, contenta?",
-     "r_gl": "Enfadado!"
+     "en": "He is not happy, and his face is red. How is he?",
+     "r_en": "He is angry!",
+     "es": "No está contento y tiene la cara roja. ¿Cómo está?",
+     "r_es": "¡Está enfadado!",
+     "gl": "Non está contento e ten a cara vermella. Como está?",
+     "r_gl": "Está enfadado!"
     },
     {
      "fase": "cualidad",
@@ -5836,12 +5836,12 @@
     {
      "fase": "nombre",
      "palabra": "quick",
-     "en": "What can we catch?",
-     "r_en": "Quick!",
-     "es": "Acción: atrapar. ¿Con qué?",
-     "r_es": "¡Rápido!",
-     "gl": "Acción: atrapar. Con que?",
-     "r_gl": "Rápido!"
+     "en": "To catch the ball, are you slow or quick?",
+     "r_en": "I am quick!",
+     "es": "Para coger el balón, ¿eres lento o rápido?",
+     "r_es": "¡Soy rápido!",
+     "gl": "Para coller o balón, es lento ou rápido?",
+     "r_gl": "Son rápido!"
     },
     {
      "fase": "cualidad",
@@ -7240,11 +7240,11 @@
     {
      "fase": "nombre",
      "palabra": "race",
-     "en": "What can we fox?",
-     "r_en": "Race!",
-     "es": "Acción: zorro. ¿Con qué?",
+     "en": "Three, two, one, run! What do we do?",
+     "r_en": "We race!",
+     "es": "Tres, dos, uno, ¡a correr! ¿Qué hacemos?",
      "r_es": "¡Echar una carrera!",
-     "gl": "Acción: raposo. Con que?",
+     "gl": "Tres, dous, un, a correr! Que facemos?",
      "r_gl": "Botar unha carreira!"
     },
     {
@@ -8649,11 +8649,11 @@
     {
      "fase": "nombre",
      "palabra": "careful",
-     "en": "What do we do with stand?",
-     "r_en": "Careful!",
-     "es": "Mira: estar de pie. ¿Qué hacemos?",
+     "en": "You stand on one foot. How do you do it?",
+     "r_en": "I am careful!",
+     "es": "Te pones sobre un pie. ¿Cómo lo haces?",
      "r_es": "¡Con cuidado!",
-     "gl": "Mira: estar de pé. Que facemos?",
+     "gl": "Poste sobre un pé. Como o fas?",
      "r_gl": "Con coidado!"
     },
     {
@@ -10051,21 +10051,21 @@
     {
      "fase": "nombre",
      "palabra": "clock",
-     "en": "What does the time need?",
-     "r_en": "Clock!",
-     "es": "Mira: tiempo. ¿Qué necesita?",
-     "r_es": "¡Reloj!",
-     "gl": "Mira: tempo. Que necesita?",
-     "r_gl": "Reloxo!"
+     "en": "It says tick, tock. What is it?",
+     "r_en": "A clock!",
+     "es": "Hace tic, tac. ¿Qué es?",
+     "r_es": "¡Un reloj!",
+     "gl": "Fai tic, tac. Que é?",
+     "r_gl": "Un reloxo!"
     },
     {
      "fase": "cualidad",
      "palabra": "loud",
-     "en": "Clap goes with...?",
+     "en": "Boom, boom! Is the drum quiet or loud?",
      "r_en": "The drum is loud!",
-     "es": "Aplaudir va con...",
+     "es": "¡Pum, pum! ¿El tambor suena bajo o fuerte?",
      "r_es": "¡El tambor suena fuerte!",
-     "gl": "Bater palmas vai con...",
+     "gl": "Pum, pum! O tambor soa baixo ou forte?",
      "r_gl": "O tambor soa forte!"
     },
     {
@@ -11484,12 +11484,12 @@
     {
      "fase": "nombre",
      "palabra": "mountain",
-     "en": "What is the opposite of village?",
-     "r_en": "Mountain!",
-     "es": "¿Qué es lo contrario de aldea?",
-     "r_es": "¡Montaña!",
-     "gl": "Que é o contrario de aldea?",
-     "r_gl": "Montaña!"
+     "en": "It is very high, over our village. What is it?",
+     "r_en": "A mountain!",
+     "es": "Es muy alta y está sobre la aldea. ¿Qué es?",
+     "r_es": "¡Una montaña!",
+     "gl": "É moi alta e está sobre a aldea. Que é?",
+     "r_gl": "Unha montaña!"
     },
     {
      "fase": "cualidad",
@@ -12869,12 +12869,12 @@
     {
      "fase": "nombre",
      "palabra": "hill",
-     "en": "Tree goes with...?",
-     "r_en": "Hill!",
-     "es": "Árbol va con...",
-     "r_es": "¡Colina!",
-     "gl": "Árbore vai con...",
-     "r_gl": "Outeiro!"
+     "en": "It is a small mountain with a tree on top. What is it?",
+     "r_en": "A hill!",
+     "es": "Es una montaña pequeña con un árbol arriba. ¿Qué es?",
+     "r_es": "¡Una colina!",
+     "gl": "É unha montaña pequena cunha árbore arriba. Que é?",
+     "r_gl": "Un outeiro!"
     },
     {
      "fase": "cualidad",
@@ -12889,11 +12889,11 @@
     {
      "fase": "accion",
      "palabra": "wind",
-     "en": "Leaf goes with...?",
+     "en": "Why do the leaves dance on the tree?",
      "r_en": "The wind moves the leaves.",
-     "es": "Hoja va con...",
+     "es": "¿Por qué bailan las hojas en el árbol?",
      "r_es": "El viento mueve las hojas.",
-     "gl": "Folla vai con...",
+     "gl": "Por que bailan as follas na árbore?",
      "r_gl": "O vento move as follas."
     },
     {
@@ -14366,12 +14366,12 @@
     {
      "fase": "nombre",
      "palabra": "insect",
-     "en": "What is in the leaf?",
-     "r_en": "Insect!",
-     "es": "Mira: hoja. ¿Qué hay ahí?",
-     "r_es": "¡Insecto!",
-     "gl": "Mira: folla. Que hai aí?",
-     "r_gl": "Insecto!"
+     "en": "It has six legs and it is very small. What is it?",
+     "r_en": "An insect!",
+     "es": "Tiene seis patas y es muy pequeño. ¿Qué es?",
+     "r_es": "¡Un insecto!",
+     "gl": "Ten seis patas e é moi pequeno. Que é?",
+     "r_gl": "Un insecto!"
     },
     {
      "fase": "cualidad",
@@ -15885,12 +15885,12 @@
     {
      "fase": "nombre",
      "palabra": "colour",
-     "en": "Mushroom goes with...?",
-     "r_en": "Colour!",
-     "es": "Seta va con...",
-     "r_es": "¡Color!",
-     "gl": "Cogomelo vai con...",
-     "r_gl": "Cor!"
+     "en": "Red, brown, yellow. What is each one?",
+     "r_en": "A colour!",
+     "es": "Rojo, marrón, amarillo. ¿Qué es cada uno?",
+     "r_es": "¡Un color!",
+     "gl": "Vermello, marrón, amarelo. Que é cada un?",
+     "r_gl": "Unha cor!"
     },
     {
      "fase": "cualidad",
@@ -17312,11 +17312,11 @@
     {
      "fase": "nombre",
      "palabra": "freeze",
-     "en": "Look at cold. What goes with it?",
-     "r_en": "Freeze!",
-     "es": "Mira: frío, fría. ¿Qué va con eso?",
+     "en": "The water is very, very cold. What can it do?",
+     "r_en": "It can freeze!",
+     "es": "El agua está muy, muy fría. ¿Qué le pasa?",
      "r_es": "¡Congelarse!",
-     "gl": "Mira: frío, fría. Que vai con iso?",
+     "gl": "A auga está moi, moi fría. Que lle pasa?",
      "r_gl": "Conxelarse!"
     },
     {
@@ -18784,12 +18784,12 @@
     {
      "fase": "nombre",
      "palabra": "add",
-     "en": "What is the opposite of take away?",
-     "r_en": "Add!",
-     "es": "¿Qué es lo contrario de restar?",
-     "r_es": "¡Añadir!",
-     "gl": "Que é o contrario de restar?",
-     "r_gl": "Engadir!"
+     "en": "I have two apples and I want three. What do I do?",
+     "r_en": "You add one!",
+     "es": "Tengo dos manzanas y quiero tres. ¿Qué hago?",
+     "r_es": "¡Añadir una!",
+     "gl": "Teño dúas mazás e quero tres. Que fago?",
+     "r_gl": "Engadir unha!"
     },
     {
      "fase": "cualidad",
@@ -20097,12 +20097,12 @@
     {
      "fase": "nombre",
      "palabra": "electricity",
-     "en": "Light goes with...?",
+     "en": "What makes the light go on at home?",
      "r_en": "Electricity!",
-     "es": "Luz va con...",
-     "r_es": "¡Electricidad!",
-     "gl": "Luz vai con...",
-     "r_gl": "Electricidade!"
+     "es": "¿Qué enciende la luz en casa?",
+     "r_es": "¡La electricidad!",
+     "gl": "Que acende a luz na casa?",
+     "r_gl": "A electricidade!"
     },
     {
      "fase": "cualidad",
@@ -21475,12 +21475,12 @@
     {
      "fase": "nombre",
      "palabra": "give",
-     "en": "What do we do with kind?",
-     "r_en": "Give!",
-     "es": "Mira: amable. ¿Qué hacemos?",
-     "r_es": "¡Dar!",
-     "gl": "Mira: amable. Que facemos?",
-     "r_gl": "Dar!"
+     "en": "Your friend is cold and you have two scarves. What do you do?",
+     "r_en": "I give one!",
+     "es": "Tu amigo tiene frío y tú tienes dos bufandas. ¿Qué haces?",
+     "r_es": "¡Dar una!",
+     "gl": "O teu amigo ten frío e ti tes dúas bufandas. Que fas?",
+     "r_gl": "Dar unha!"
     },
     {
      "fase": "cualidad",
@@ -21495,11 +21495,11 @@
     {
      "fase": "accion",
      "palabra": "hat",
-     "en": "What is in the coat?",
-     "r_en": "A hat on my head.",
-     "es": "Mira: abrigo. ¿Qué hay ahí?",
+     "en": "My head is cold! What do I need?",
+     "r_en": "A hat on your head.",
+     "es": "¡Tengo frío en la cabeza! ¿Qué necesito?",
      "r_es": "Un gorro en la cabeza.",
-     "gl": "Mira: abrigo. Que hai aí?",
+     "gl": "Teño frío na cabeza! Que preciso?",
      "r_gl": "Un gorro na cabeza."
     },
     {
@@ -24296,11 +24296,11 @@
     {
      "fase": "nombre",
      "palabra": "above",
-     "en": "What is the opposite of below?",
-     "r_en": "Above!",
-     "es": "¿Qué es lo contrario de por debajo?",
+     "en": "The bird is not below the box. Where is it?",
+     "r_en": "It is above!",
+     "es": "El pájaro no está debajo de la caja. ¿Dónde está?",
      "r_es": "¡Por encima!",
-     "gl": "Que é o contrario de por debaixo?",
+     "gl": "O paxaro non está debaixo da caixa. Onde está?",
      "r_gl": "Por riba!"
     },
     {
@@ -25691,12 +25691,12 @@
     {
      "fase": "nombre",
      "palabra": "taxi",
-     "en": "Car goes with...?",
-     "r_en": "Taxi!",
-     "es": "Coche va con...",
-     "r_es": "¡Taxi!",
-     "gl": "Coche vai con...",
-     "r_gl": "Taxi!"
+     "en": "This car takes us home, and it is not our car. What is it?",
+     "r_en": "A taxi!",
+     "es": "Este coche nos lleva a casa y no es nuestro. ¿Qué es?",
+     "r_es": "¡Un taxi!",
+     "gl": "Este coche lévanos á casa e non é noso. Que é?",
+     "r_gl": "Un taxi!"
     },
     {
      "fase": "cualidad",
@@ -27136,12 +27136,12 @@
     {
      "fase": "nombre",
      "palabra": "mechanic",
-     "en": "What can we bus?",
-     "r_en": "Mechanic!",
-     "es": "Acción: autobús. ¿Con qué?",
-     "r_es": "¡Mecánica!",
-     "gl": "Acción: autobús. Con que?",
-     "r_gl": "Mecánica!"
+     "en": "The bus does not go! Who can help?",
+     "r_en": "The mechanic!",
+     "es": "¡El autobús no anda! ¿Quién nos ayuda?",
+     "r_es": "¡La mecánica!",
+     "gl": "O autobús non anda! Quen nos axuda?",
+     "r_gl": "A mecánica!"
     },
     {
      "fase": "cualidad",
@@ -28534,12 +28534,12 @@
     {
      "fase": "nombre",
      "palabra": "theatre",
-     "en": "Actor goes with...?",
-     "r_en": "Theatre!",
-     "es": "Actor va con...",
-     "r_es": "¡Teatro!",
-     "gl": "Actor vai con...",
-     "r_gl": "Teatro!"
+     "en": "An actor, a mask and many chairs. Where are we?",
+     "r_en": "At the theatre!",
+     "es": "Un actor, una máscara y muchas sillas. ¿Dónde estamos?",
+     "r_es": "¡En el teatro!",
+     "gl": "Un actor, unha máscara e moitas cadeiras. Onde estamos?",
+     "r_gl": "No teatro!"
     },
     {
      "fase": "cualidad",
@@ -29889,12 +29889,12 @@
     {
      "fase": "nombre",
      "palabra": "pirate",
-     "en": "What has the hat?",
-     "r_en": "Pirate!",
-     "es": "Mira: gorro. ¿De quién es?",
-     "r_es": "¡Pirata!",
-     "gl": "Mira: gorro. De quen é?",
-     "r_gl": "Pirata!"
+     "en": "He has a black hat and a big boat. Who is he?",
+     "r_en": "A pirate!",
+     "es": "Tiene un gorro negro y un barco grande. ¿Quién es?",
+     "r_es": "¡Un pirata!",
+     "gl": "Ten un gorro negro e un barco grande. Quen é?",
+     "r_gl": "Un pirata!"
     },
     {
      "fase": "cualidad",
@@ -29909,11 +29909,11 @@
     {
      "fase": "accion",
      "palabra": "castle",
-     "en": "Where is the king?",
+     "en": "This is the home of the king and the queen. Where are they?",
      "r_en": "In a big castle.",
-     "es": "Mira: rey. ¿Dónde está?",
+     "es": "¿Dónde viven el rey y la reina?",
      "r_es": "En un castillo grande.",
-     "gl": "Mira: rei. Onde está?",
+     "gl": "Onde viven o rei e a raíña?",
      "r_gl": "Nun castelo grande."
     },
     {
@@ -31218,21 +31218,21 @@
     {
      "fase": "nombre",
      "palabra": "player",
-     "en": "What can we ball?",
-     "r_en": "Player!",
-     "es": "Acción: pelota. ¿Con qué?",
-     "r_es": "¡Jugador!",
-     "gl": "Acción: pelota. Con que?",
-     "r_gl": "Xogador!"
+     "en": "She kicks the ball for her team. Who is she?",
+     "r_en": "A player!",
+     "es": "Da una patada al balón para su equipo. ¿Quién es?",
+     "r_es": "¡Una jugadora!",
+     "gl": "Dálle unha patada ao balón para o seu equipo. Quen é?",
+     "r_gl": "Unha xogadora!"
     },
     {
      "fase": "cualidad",
      "palabra": "friend",
-     "en": "What can we turn?",
+     "en": "It is your turn. Who plays with you?",
      "r_en": "My friend plays with me.",
-     "es": "Acción: girar. ¿Con qué?",
+     "es": "Es tu turno. ¿Quién juega contigo?",
      "r_es": "Mi amigo juega conmigo.",
-     "gl": "Acción: xirar. Con que?",
+     "gl": "É a túa quenda. Quen xoga contigo?",
      "r_gl": "O meu amigo xoga comigo."
     },
     {
@@ -32610,12 +32610,12 @@
     {
      "fase": "nombre",
      "palabra": "show",
-     "en": "Puppet goes with...?",
-     "r_en": "Show!",
-     "es": "Títere va con...",
-     "r_es": "¡Enseñar!",
-     "gl": "Monicreque vai con...",
-     "r_gl": "Amosar!"
+     "en": "You made a puppet for us. What do you do now?",
+     "r_en": "I show it!",
+     "es": "Hiciste un títere para nosotros. ¿Qué haces ahora?",
+     "r_es": "¡Enseñar el títere!",
+     "gl": "Fixeches un monicreque para nós. Que fas agora?",
+     "r_gl": "Amosar o monicreque!"
     },
     {
      "fase": "cualidad",
@@ -34001,11 +34001,11 @@
     {
      "fase": "nombre",
      "palabra": "sugar",
-     "en": "What is the opposite of salt?",
+     "en": "It is white and sweet, not like salt. What is it?",
      "r_en": "Sugar!",
-     "es": "¿Qué es lo contrario de sal?",
+     "es": "Es blanco y dulce, no como la sal. ¿Qué es?",
      "r_es": "¡Azúcar!",
-     "gl": "Que é o contrario de sal?",
+     "gl": "É branco e doce, non coma o sal. Que é?",
      "r_gl": "Azucre!"
     },
     {
@@ -35516,21 +35516,21 @@
     {
      "fase": "nombre",
      "palabra": "large",
-     "en": "What is the opposite of small?",
-     "r_en": "Large!",
-     "es": "¿Qué es lo contrario de pequeño, pequeña?",
-     "r_es": "¡Grande!",
-     "gl": "Que é o contrario de pequeno, pequena?",
-     "r_gl": "Grande!"
+     "en": "The elephant is not small. How is it?",
+     "r_en": "It is large!",
+     "es": "El elefante no es pequeño. ¿Cómo es?",
+     "r_es": "¡Es grande!",
+     "gl": "O elefante non é pequeno. Como é?",
+     "r_gl": "É grande!"
     },
     {
      "fase": "cualidad",
      "palabra": "big",
-     "en": "Is the elephant big or small?",
+     "en": "Look at the elephant next to the little mouse! How is it?",
      "r_en": "The elephant is very big.",
-     "es": "¿El elefante es grande o pequeño?",
+     "es": "¡Mira el elefante al lado del ratoncito! ¿Cómo es?",
      "r_es": "El elefante es muy grande.",
-     "gl": "O elefante é grande ou pequeno?",
+     "gl": "Mira o elefante ao lado do ratiño! Como é?",
      "r_gl": "O elefante é moi grande."
     },
     {
@@ -36928,12 +36928,12 @@
     {
      "fase": "nombre",
      "palabra": "vegetable",
-     "en": "Soup goes with...?",
-     "r_en": "Vegetable!",
-     "es": "Caldo va con...",
-     "r_es": "¡Verdura!",
-     "gl": "Caldo vai con...",
-     "r_gl": "Verdura!"
+     "en": "A carrot is in my soup. What is a carrot?",
+     "r_en": "A vegetable!",
+     "es": "Hay una zanahoria en mi caldo. ¿Qué es una zanahoria?",
+     "r_es": "¡Una verdura!",
+     "gl": "Hai unha cenoria no meu caldo. Que é unha cenoria?",
+     "r_gl": "Unha verdura!"
     },
     {
      "fase": "cualidad",
@@ -38341,12 +38341,12 @@
     {
      "fase": "nombre",
      "palabra": "market",
-     "en": "Cheap goes with...?",
-     "r_en": "Market!",
-     "es": "Barato va con...",
-     "r_es": "¡Mercado!",
-     "gl": "Barato vai con...",
-     "r_gl": "Mercado!"
+     "en": "Fish, bread and fruit, all in one place. Where are we?",
+     "r_en": "At the market!",
+     "es": "Pescado, pan y fruta, todo junto. ¿Dónde estamos?",
+     "r_es": "¡En el mercado!",
+     "gl": "Peixe, pan e froita, todo xunto. Onde estamos?",
+     "r_gl": "No mercado!"
     },
     {
      "fase": "cualidad",
@@ -39828,11 +39828,11 @@
     {
      "fase": "nombre",
      "palabra": "island",
-     "en": "Sea goes with...?",
+     "en": "There is water all around it. What is it?",
      "r_en": "It is an island.",
-     "es": "Mar va con...",
+     "es": "Tiene agua todo alrededor. ¿Qué es?",
      "r_es": "Es una isla.",
-     "gl": "Mar vai con...",
+     "gl": "Ten auga todo arredor. Que é?",
      "r_gl": "É unha illa."
     },
     {
@@ -41337,12 +41337,12 @@
     {
      "fase": "nombre",
      "palabra": "sea bird",
-     "en": "What has the feather?",
-     "r_en": "Sea bird!",
-     "es": "Mira: pluma. ¿De quién es?",
-     "r_es": "¡Ave marina!",
-     "gl": "Mira: pluma. De quen é?",
-     "r_gl": "Ave mariña!"
+     "en": "It has feathers and it lives by the sea. What is it?",
+     "r_en": "A sea bird!",
+     "es": "Tiene plumas y vive junto al mar. ¿Qué es?",
+     "r_es": "¡Un ave marina!",
+     "gl": "Ten plumas e vive a carón do mar. Que é?",
+     "r_gl": "Unha ave mariña!"
     },
     {
      "fase": "cualidad",
@@ -42698,11 +42698,11 @@
     {
      "fase": "nombre",
      "palabra": "swim down",
-     "en": "What can we fish?",
-     "r_en": "Swim down!",
-     "es": "Acción: pez. ¿Con qué?",
+     "en": "The shell is deep in the sea. How do we get it?",
+     "r_en": "We swim down!",
+     "es": "La concha está al fondo del mar. ¿Cómo la cogemos?",
      "r_es": "¡Bucear hacia abajo!",
-     "gl": "Acción: peixe. Con que?",
+     "gl": "A cuncha está no fondo do mar. Como a collemos?",
      "r_gl": "Mergullarse!"
     },
     {
@@ -44237,11 +44237,11 @@
     {
      "fase": "nombre",
      "palabra": "rubbish",
-     "en": "Where is the bin?",
+     "en": "An old paper on the sand. What is it?",
      "r_en": "Rubbish!",
-     "es": "Mira: papelera. ¿Dónde está?",
+     "es": "Un papel viejo en la arena. ¿Qué es?",
      "r_es": "¡Desperdicio!",
-     "gl": "Mira: papeleira. Onde está?",
+     "gl": "Un papel vello na area. Que é?",
      "r_gl": "Refugallo!"
     },
     {
@@ -45555,12 +45555,12 @@
     {
      "fase": "nombre",
      "palabra": "heavy",
-     "en": "Stone goes with...?",
-     "r_en": "Heavy!",
-     "es": "Piedra va con...",
-     "r_es": "¡Pesado, pesada!",
-     "gl": "Pedra vai con...",
-     "r_gl": "Pesado, pesada!"
+     "en": "The stone goes down in the water. How is it?",
+     "r_en": "It is heavy!",
+     "es": "La piedra se va al fondo del agua. ¿Cómo es?",
+     "r_es": "¡Es pesada!",
+     "gl": "A pedra vai ao fondo da auga. Como é?",
+     "r_gl": "É pesada!"
     },
     {
      "fase": "cualidad",
@@ -47025,12 +47025,12 @@
     {
      "fase": "nombre",
      "palabra": "pour",
-     "en": "What do we do with the water?",
-     "r_en": "Pour!",
-     "es": "Mira: agua. ¿Qué hacemos?",
-     "r_es": "¡Echar!",
-     "gl": "Mira: auga. Que facemos?",
-     "r_gl": "Verter!"
+     "en": "My cup is empty and you have water. What can you do?",
+     "r_en": "I can pour it!",
+     "es": "Mi vaso está vacío y tú tienes agua. ¿Qué haces?",
+     "r_es": "¡Echar agua!",
+     "gl": "O meu vaso está baleiro e ti tes auga. Que fas?",
+     "r_gl": "Verter auga!"
     },
     {
      "fase": "cualidad",
@@ -48456,12 +48456,12 @@
     {
      "fase": "nombre",
      "palabra": "storm",
-     "en": "Rain boots goes with...?",
-     "r_en": "Storm!",
-     "es": "Botas de lluvia va con...",
-     "r_es": "¡Tormenta!",
-     "gl": "Botas de choiva vai con...",
-     "r_gl": "Treboada!"
+     "en": "Dark clouds, wind and much rain. What is it?",
+     "r_en": "A storm!",
+     "es": "Nubes oscuras, viento y mucha lluvia. ¿Qué es?",
+     "r_es": "¡Una tormenta!",
+     "gl": "Nubes escuras, vento e moita chuvia. Que é?",
+     "r_gl": "Unha treboada!"
     },
     {
      "fase": "cualidad",
@@ -49896,12 +49896,12 @@
     {
      "fase": "nombre",
      "palabra": "waterfall",
-     "en": "Stream goes with...?",
-     "r_en": "Waterfall!",
-     "es": "Arroyo va con...",
-     "r_es": "¡Cascada!",
-     "gl": "Regato vai con...",
-     "r_gl": "Fervenza!"
+     "en": "The water falls from a high rock. What is it?",
+     "r_en": "A waterfall!",
+     "es": "El agua cae desde una roca alta. ¿Qué es?",
+     "r_es": "¡Una cascada!",
+     "gl": "A auga cae desde unha rocha alta. Que é?",
+     "r_gl": "Unha fervenza!"
     },
     {
      "fase": "cualidad",
@@ -51319,12 +51319,12 @@
     {
      "fase": "nombre",
      "palabra": "fishing",
-     "en": "What can we rope?",
-     "r_en": "Fishing!",
-     "es": "Acción: cuerda. ¿Con qué?",
-     "r_es": "¡Pesca!",
-     "gl": "Acción: corda. Con que?",
-     "r_gl": "Pesca!"
+     "en": "A boat, a rope and a fish. What are we doing?",
+     "r_en": "We are fishing!",
+     "es": "Un barco, una cuerda y un pez. ¿Qué hacemos?",
+     "r_es": "¡Estamos de pesca!",
+     "gl": "Un barco, unha corda e un peixe. Que facemos?",
+     "r_gl": "Estamos de pesca!"
     },
     {
      "fase": "cualidad",
@@ -52645,11 +52645,11 @@
     {
      "fase": "nombre",
      "palabra": "remember",
-     "en": "What do we do with the photo?",
-     "r_en": "Remember!",
-     "es": "Mira: foto. ¿Qué hacemos?",
+     "en": "We look at a photo of our class. What do we do?",
+     "r_en": "We remember!",
+     "es": "Miramos una foto de la clase. ¿Qué hacemos?",
      "r_es": "¡Recordar!",
-     "gl": "Mira: foto. Que facemos?",
+     "gl": "Miramos unha foto da clase. Que facemos?",
      "r_gl": "Lembrar!"
     },
     {
@@ -54093,11 +54093,11 @@
     {
      "fase": "nombre",
      "palabra": "grow up",
-     "en": "What can we tree?",
-     "r_en": "Grow up!",
-     "es": "Acción: árbol. ¿Con qué?",
+     "en": "You were small, and now you are big. What do you do every year?",
+     "r_en": "I grow up!",
+     "es": "Eras pequeño y ahora eres grande. ¿Qué haces cada año?",
      "r_es": "¡Crecer!",
-     "gl": "Acción: árbore. Con que?",
+     "gl": "Eras pequeno e agora es grande. Que fas cada ano?",
      "r_gl": "Medrar!"
     },
     {
@@ -55510,12 +55510,12 @@
     {
      "fase": "nombre",
      "palabra": "picnic",
-     "en": "What can we beach?",
-     "r_en": "Picnic!",
-     "es": "Acción: playa. ¿Con qué?",
-     "r_es": "¡Pícnic!",
-     "gl": "Acción: praia. Con que?",
-     "r_gl": "Merenda no campo!"
+     "en": "We eat outside, on the sand. What is it?",
+     "r_en": "A picnic!",
+     "es": "Comemos fuera, en la arena. ¿Qué es?",
+     "r_es": "¡Un pícnic!",
+     "gl": "Comemos fóra, na area. Que é?",
+     "r_gl": "Unha merenda no campo!"
     },
     {
      "fase": "cualidad",
