@@ -102,7 +102,8 @@ class MainActivity : FlutterActivity() {
 
         var descriptor: AssetFileDescriptor? = null
         try {
-            descriptor = assets.openFd(lookupKey)
+            val grabacion = abrirGrabacion(lookupKey)
+            descriptor = grabacion.descriptor
             val mediaPlayer = MediaPlayer().apply {
                 setAudioAttributes(
                     AudioAttributes.Builder()
@@ -111,9 +112,9 @@ class MainActivity : FlutterActivity() {
                         .build(),
                 )
                 setDataSource(
-                    descriptor.fileDescriptor,
-                    descriptor.startOffset,
-                    descriptor.length,
+                    grabacion.descriptor.fileDescriptor,
+                    grabacion.inicio,
+                    grabacion.tamano,
                 )
                 setOnCompletionListener { mp ->
                     if (mp === player) {
@@ -174,6 +175,48 @@ class MainActivity : FlutterActivity() {
             runCatching { descriptor?.close() }
         }
     }
+
+    private class Grabacion(
+        val descriptor: AssetFileDescriptor,
+        val inicio: Long,
+        val tamano: Long,
+    )
+
+    /**
+     * La grabación suelta y, si no está, dentro de su banco. En Google Play van
+     * todas sueltas; el APK de pruebas las agrupa porque un APK no admite más de
+     * 65535 ficheros (tools/apk_unico.py, F-20261222-2).
+     */
+    private fun abrirGrabacion(lookupKey: String): Grabacion {
+        try {
+            val suelta = assets.openFd(lookupKey)
+            return Grabacion(suelta, suelta.startOffset, suelta.length)
+        } catch (e: java.io.IOException) {
+            val carpeta = lookupKey.substringBeforeLast('/')
+            val sitio = indiceDelBanco(carpeta)[lookupKey.substringAfterLast('/')]
+                ?: throw e
+            val banco = assets.openFd("$carpeta/banco_${sitio[0]}.bin")
+            return Grabacion(
+                banco,
+                banco.startOffset + sitio[1].toLong(),
+                sitio[2].toLong(),
+            )
+        }
+    }
+
+    /** nombre -> [banco, posición, tamaño]. Vacío si la carpeta no lleva banco. */
+    private fun indiceDelBanco(carpeta: String): Map<String, List<String>> =
+        indices.getOrPut(carpeta) {
+            runCatching {
+                assets.open("$carpeta/banco.idx").bufferedReader().useLines { linas ->
+                    linas.filter { it.isNotBlank() }
+                        .map { it.split('\t') }
+                        .associate { it[0] to it.drop(1) }
+                }
+            }.getOrDefault(emptyMap())
+        }
+
+    private val indices = mutableMapOf<String, Map<String, List<String>>>()
 
     private fun releasePlayer() {
         runCatching {

@@ -76,7 +76,7 @@ jobs:
     # O-20261202-1 (F-20261202-1): un run bueno ya tarda unos 35 minutos (los
     # gates, 20-27); con 40 de techo, un día de red lenta lo cancelaba. Cada
     # paso de red o de bundletool tiene además su propio límite.
-    timeout-minutes: 60
+    timeout-minutes: 85
 
     env:
       HAS_SIGNING_SECRETS: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 != '' }}
@@ -388,25 +388,29 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      # En main, el APK de pruebas sale del AAB, en modo universal: así lleva
-      # el paquete de voz, que `flutter build apk` no incluye.
-      - name: APK de pruebas universal, desde el AAB
-        if: env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')
-        timeout-minutes: 10
+      # F-20261222-2: el APK universal de bundletool pasaba de los 65535
+      # ficheros que admite un APK y no se podía firmar. Este lleva las mismas
+      # voces agrupadas. También en rama: un fallo aquí no se descubre en main.
+      - name: APK de pruebas con todas las voces
+        if: env.HAS_SIGNING_SECRETS == 'true'
+        timeout-minutes: 15
         run: |
           set -euo pipefail
           props=android/key.properties
           valor() { grep "^$1=" "$props" | cut -d= -f2-; }
-          timeout 600 java -Xmx4g -jar build/bundletool.jar build-apks --mode=universal --overwrite \
-            --bundle=build/app/outputs/bundle/release/app-release.aab \
-            --output=build/universal.apks \
-            --ks="android/app/$(valor storeFile)" \
-            --ks-pass="pass:$(valor storePassword)" \
-            --ks-key-alias="$(valor keyAlias)" \
-            --key-pass="pass:$(valor keyPassword)"
-          unzip -o -q build/universal.apks universal.apk -d build/
-          cp build/universal.apk build/app/outputs/flutter-apk/app-release.apk
-          echo 'APK de pruebas: universal, sacado del AAB, con el paquete de voz.' >> "$GITHUB_STEP_SUMMARY"
+          bt=$(ls -d "$ANDROID_SDK_ROOT"/build-tools/3[5-9]*/ | sort -V | tail -1)
+          apk=build/app/outputs/flutter-apk/app-release.apk
+          python3 tools/apk_unico.py "$apk" build/unico.apk
+          "$bt/zipalign" -f -P 16 4 build/unico.apk build/unico-alineado.apk
+          export KS_PASS="$(valor storePassword)" KEY_PASS="$(valor keyPassword)"
+          "$bt/apksigner" sign --ks "android/app/$(valor storeFile)" \
+            --ks-key-alias "$(valor keyAlias)" \
+            --ks-pass env:KS_PASS --key-pass env:KEY_PASS \
+            --out build/unico-firmado.apk build/unico-alineado.apk
+          "$bt/apksigner" verify --print-certs build/unico-firmado.apk
+          mv build/unico-firmado.apk "$apk"
+          ls -lh "$apk"
+          echo 'APK de pruebas: uno solo, con todas las voces.' >> "$GITHUB_STEP_SUMMARY"
 
       - name: Subir el APK de release
         if: always()
@@ -418,6 +422,7 @@ jobs:
           name: ${{ env.TARGET_BRANCH == 'main' && 'android-apk' || format('android-apk-{0}', github.run_number) }}
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: warn
+          compression-level: 0
           retention-days: ${{ env.TARGET_BRANCH == 'main' && 5 || 2 }}
 
       # Cuando Gradle muere dentro de un worker, el log no dice si fue la memoria
