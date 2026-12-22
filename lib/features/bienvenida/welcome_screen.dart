@@ -105,11 +105,13 @@ class WelcomeScreen extends StatelessWidget {
                       Column(
                         children: [
                           const SizedBox(height: AppTheme.spaceMd),
-                          const SaltoLua(
-                            alEntrar: true,
-                            child: MedallonLua(
-                              tam: 156,
-                              child: LuaPixel(pose: LuaPose.sit, size: 104),
+                          const ExcludeSemantics(
+                            child: SaltoLua(
+                              alEntrar: true,
+                              child: MedallonLua(
+                                tam: 156,
+                                child: LuaPixel(pose: LuaPose.sit, size: 104),
+                              ),
                             ),
                           ),
                           const SizedBox(height: AppTheme.spaceLg),

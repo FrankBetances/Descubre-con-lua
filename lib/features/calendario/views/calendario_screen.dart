@@ -875,6 +875,8 @@ class _CalendarioScreenState extends State<CalendarioScreen> {
                         t.sub,
                         style: TextStyle(
                           fontSize: 12,
+                          // Más ancha que Nunito: con las letras juntas cabe a 12.
+                          letterSpacing: -0.4,
                           color: isActivo ? context.acento : AppTheme.textMuted,
                           fontWeight:
                               isActivo ? FontWeight.w700 : FontWeight.normal,

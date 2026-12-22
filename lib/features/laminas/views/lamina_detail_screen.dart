@@ -275,7 +275,7 @@ class LaminaDetailScreen extends StatelessWidget {
                                   : 'Pregunta de estimulación dialógica',
                               style: TextStyle(
                                 fontWeight: FontWeight.bold,
-                                fontSize: 13,
+                                fontSize: 14,
                                 color: context.acento,
                               ),
                             )),

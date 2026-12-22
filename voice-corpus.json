@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-22T07:42:37Z",
- "entries": 81262,
+ "generatedAt": "2026-12-22T08:52:17Z",
+ "entries": 81253,
  "byStyle": {
-  "child": 7148,
-  "slow": 13517,
+  "child": 7142,
+  "slow": 13514,
   "tutor": 60597
  },
  "byLang": {
-  "en": 31937,
+  "en": 31928,
   "es": 24661,
   "gl": 24664
  },
@@ -7609,15 +7609,6 @@
    "pack": false
   },
   {
-   "id": "en_child_1e6567d9_11",
-   "lang": "en",
-   "style": "child",
-   "text": "A toy boat!",
-   "speech": "A toy boat!",
-   "source": "2_3.maio.s3/d2/respuesta",
-   "pack": false
-  },
-  {
    "id": "en_child_1e68642e_42",
    "lang": "en",
    "style": "child",
@@ -12025,6 +12016,15 @@
    "text": "Give the ball a spin and watch it turn. Touch turn.",
    "speech": "Give the ball a spin and watch it turn. Touch turn.",
    "source": "3_4.setembro.s4/p11",
+   "pack": false
+  },
+  {
+   "id": "en_child_2f47aff5_8",
+   "lang": "en",
+   "style": "child",
+   "text": "My room!",
+   "speech": "My room!",
+   "source": "2_3.decembro.s4/d2/respuesta",
    "pack": false
   },
   {
@@ -29920,21 +29920,21 @@
    "pack": false
   },
   {
-   "id": "en_child_7841fc02_11",
-   "lang": "en",
-   "style": "child",
-   "text": "In my room!",
-   "speech": "In my room!",
-   "source": "2_3.decembro.s4/d2/respuesta",
-   "pack": false
-  },
-  {
    "id": "en_child_784a7eaf_41",
    "lang": "en",
    "style": "child",
    "text": "Mum talks first. I am quiet and I listen.",
    "speech": "Mum talks first. I am quiet and I listen.",
    "source": "5_6.setembro.s1/d6/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_784e45ce_9",
+   "lang": "en",
+   "style": "child",
+   "text": "Toy boat!",
+   "speech": "Toy boat!",
+   "source": "2_3.maio.s3/d2/respuesta",
    "pack": false
   },
   {
@@ -35185,15 +35185,6 @@
    "pack": false
   },
   {
-   "id": "en_child_8c5389b5_10",
-   "lang": "en",
-   "style": "child",
-   "text": "It is big!",
-   "speech": "It is big!",
-   "source": "2_3.febreiro.s2/d3/respuesta",
-   "pack": false
-  },
-  {
    "id": "en_child_8c61999d_47",
    "lang": "en",
    "style": "child",
@@ -40387,15 +40378,6 @@
    "pack": false
   },
   {
-   "id": "en_child_a0772517_13",
-   "lang": "en",
-   "style": "child",
-   "text": "At the beach!",
-   "speech": "At the beach!",
-   "source": "2_3.xuno.s2/d2/respuesta",
-   "pack": false
-  },
-  {
    "id": "en_child_a07ff857_17",
    "lang": "en",
    "style": "child",
@@ -43195,15 +43177,6 @@
    "pack": false
   },
   {
-   "id": "en_child_abff590d_12",
-   "lang": "en",
-   "style": "child",
-   "text": "It can blow!",
-   "speech": "It can blow!",
-   "source": "2_3.novembro.s2/d2/respuesta",
-   "pack": false
-  },
-  {
    "id": "en_child_ac05e3ac_12",
    "lang": "en",
    "style": "child",
@@ -44568,7 +44541,7 @@
    "style": "child",
    "text": "The beach!",
    "speech": "The beach!",
-   "source": "3_4.xuno.s2/d1/respuesta",
+   "source": "2_3.xuno.s2/d2/respuesta",
    "pack": false
   },
   {
@@ -49006,15 +48979,6 @@
    "text": "We throw up confetti with our two arms. Where is the confetti?",
    "speech": "We throw up confetti with our two arms. Where is the confetti?",
    "source": "5_6.febreiro.s1/p4",
-   "pack": false
-  },
-  {
-   "id": "en_child_c2b8108a_12",
-   "lang": "en",
-   "style": "child",
-   "text": "It can sail!",
-   "speech": "It can sail!",
-   "source": "2_3.xuno.s1/d2/respuesta",
    "pack": false
   },
   {
@@ -56407,15 +56371,6 @@
    "pack": false
   },
   {
-   "id": "en_child_e008f72a_10",
-   "lang": "en",
-   "style": "child",
-   "text": "It is red!",
-   "speech": "It is red!",
-   "source": "2_3.marzo.s2/d3/respuesta",
-   "pack": false
-  },
-  {
    "id": "en_child_e00ae802_49",
    "lang": "en",
    "style": "child",
@@ -56803,6 +56758,15 @@
    "pack": false
   },
   {
+   "id": "en_child_e1ecd746_11",
+   "lang": "en",
+   "style": "child",
+   "text": "Polar bear!",
+   "speech": "Polar bear!",
+   "source": "2_3.febreiro.s3/d2/respuesta",
+   "pack": false
+  },
+  {
    "id": "en_child_e1efc3fb_35",
    "lang": "en",
    "style": "child",
@@ -57034,15 +56998,6 @@
    "text": "Pebble path",
    "speech": "Pebble path",
    "source": "leccions/curso_2_3/curso_2_3.10.2/capa/nucleo/peza",
-   "pack": false
-  },
-  {
-   "id": "en_child_e2aff5d5_13",
-   "lang": "en",
-   "style": "child",
-   "text": "A polar bear!",
-   "speech": "A polar bear!",
-   "source": "2_3.febreiro.s3/d2/respuesta",
    "pack": false
   },
   {
@@ -59734,15 +59689,6 @@
    "text": "Knock, knock!",
    "speech": "Knock, knock!",
    "source": "leccions/curso_4_5/curso_4_5.05.4/capa/nucleo/peza",
-   "pack": false
-  },
-  {
-   "id": "en_child_ed447dc5_14",
-   "lang": "en",
-   "style": "child",
-   "text": "It can bounce!",
-   "speech": "It can bounce!",
-   "source": "2_3.marzo.s3/d2/respuesta",
    "pack": false
   },
   {
@@ -78583,15 +78529,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_1e6567d9_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "A toy boat!",
-   "speech": "A toy boat!",
-   "source": "2_3.maio.s3/d2/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_1e68642e_42",
    "lang": "en",
    "style": "slow",
@@ -86770,6 +86707,15 @@
    "text": "Give the ball a spin and watch it turn. Touch turn.",
    "speech": "Give the ball a spin and watch it turn. Touch turn.",
    "source": "3_4.setembro.s4/p11/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_2f47aff5_8",
+   "lang": "en",
+   "style": "slow",
+   "text": "My room!",
+   "speech": "My room!",
+   "source": "2_3.decembro.s4/d2/respuesta/slow",
    "pack": false
   },
   {
@@ -100072,6 +100018,15 @@
    "text": "In summer the sun is hot. Where is the sun?",
    "speech": "In summer the sun is hot. Where is the sun?",
    "source": "3_4.xuno.s4/p6/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_4bdc78af_5",
+   "lang": "en",
+   "style": "slow",
+   "text": "Sail!",
+   "speech": "Sail!",
+   "source": "2_3.xuno.s1/d2/respuesta",
    "pack": false
   },
   {
@@ -120829,15 +120784,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_7841fc02_11",
-   "lang": "en",
-   "style": "slow",
-   "text": "In my room!",
-   "speech": "In my room!",
-   "source": "2_3.decembro.s4/d2/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_78468170_6",
    "lang": "en",
    "style": "slow",
@@ -120871,6 +120817,15 @@
    "text": "authentic",
    "speech": "authentic",
    "source": "corpus/3065/lemma",
+   "pack": false
+  },
+  {
+   "id": "en_slow_784e45ce_9",
+   "lang": "en",
+   "style": "slow",
+   "text": "Toy boat!",
+   "speech": "Toy boat!",
+   "source": "2_3.maio.s3/d2/respuesta/slow",
    "pack": false
   },
   {
@@ -130213,15 +130168,6 @@
    "text": "Dolphin pod",
    "speech": "Dolphin pod",
    "source": "leccions/curso_5_6/curso_5_6.08.4/capa/nucleo/peza/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_8c5389b5_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "It is big!",
-   "speech": "It is big!",
-   "source": "2_3.febreiro.s2/d3/respuesta/slow",
    "pack": false
   },
   {
@@ -140062,15 +140008,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_a0772517_13",
-   "lang": "en",
-   "style": "slow",
-   "text": "At the beach!",
-   "speech": "At the beach!",
-   "source": "2_3.xuno.s2/d2/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_a07fd54e_5",
    "lang": "en",
    "style": "slow",
@@ -145489,15 +145426,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_abff590d_12",
-   "lang": "en",
-   "style": "slow",
-   "text": "It can blow!",
-   "speech": "It can blow!",
-   "source": "2_3.novembro.s2/d2/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_ac057d2f_10",
    "lang": "en",
    "style": "slow",
@@ -148239,7 +148167,7 @@
    "style": "slow",
    "text": "The beach!",
    "speech": "The beach!",
-   "source": "3_4.xuno.s2/d1/respuesta/slow",
+   "source": "2_3.xuno.s2/d2/respuesta/slow",
    "pack": false
   },
   {
@@ -156883,15 +156811,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_c2b8108a_12",
-   "lang": "en",
-   "style": "slow",
-   "text": "It can sail!",
-   "speech": "It can sail!",
-   "source": "2_3.xuno.s1/d2/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_c2bdf20a_6",
    "lang": "en",
    "style": "slow",
@@ -160921,6 +160840,15 @@
    "text": "Swishing",
    "speech": "Swishing",
    "source": "tpr.0_2.xuno/s2/0_2.xuno.s2.swishy",
+   "pack": false
+  },
+  {
+   "id": "en_slow_cb256b20_5",
+   "lang": "en",
+   "style": "slow",
+   "text": "Blow!",
+   "speech": "Blow!",
+   "source": "2_3.novembro.s2/d2/respuesta",
    "pack": false
   },
   {
@@ -170923,15 +170851,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_e008f72a_10",
-   "lang": "en",
-   "style": "slow",
-   "text": "It is red!",
-   "speech": "It is red!",
-   "source": "2_3.marzo.s2/d3/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_e00a2b87_9",
    "lang": "en",
    "style": "slow",
@@ -171742,6 +171661,15 @@
    "pack": false
   },
   {
+   "id": "en_slow_e1ecd746_11",
+   "lang": "en",
+   "style": "slow",
+   "text": "Polar bear!",
+   "speech": "Polar bear!",
+   "source": "2_3.febreiro.s3/d2/respuesta/slow",
+   "pack": false
+  },
+  {
    "id": "en_slow_e1efc3fb_35",
    "lang": "en",
    "style": "slow",
@@ -172108,15 +172036,6 @@
    "text": "Pebble path",
    "speech": "Pebble path",
    "source": "leccions/curso_2_3/curso_2_3.10.2/capa/nucleo/peza/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_e2aff5d5_13",
-   "lang": "en",
-   "style": "slow",
-   "text": "A polar bear!",
-   "speech": "A polar bear!",
-   "source": "2_3.febreiro.s3/d2/respuesta/slow",
    "pack": false
   },
   {
@@ -177241,15 +177160,6 @@
    "pack": false
   },
   {
-   "id": "en_slow_ed447dc5_14",
-   "lang": "en",
-   "style": "slow",
-   "text": "It can bounce!",
-   "speech": "It can bounce!",
-   "source": "2_3.marzo.s3/d2/respuesta/slow",
-   "pack": false
-  },
-  {
    "id": "en_slow_ed5a07a9_5",
    "lang": "en",
    "style": "slow",
@@ -177877,6 +177787,15 @@
    "text": "Fishing, and Learn!",
    "speech": "Fishing, and Learn!",
    "source": "nivel/irmans/curso_4_5__curso_5_6/reto_irmans.curso_4_5.curso_5_6.s37/en/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_eecea734_7",
+   "lang": "en",
+   "style": "slow",
+   "text": "Bounce!",
+   "speech": "Bounce!",
+   "source": "2_3.marzo.s3/d2/respuesta",
    "pack": false
   },
   {

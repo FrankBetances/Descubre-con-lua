@@ -1993,13 +1993,21 @@ class _PasoEscalonado extends StatelessWidget {
                     ),
                   ),
                 ),
-                const Spacer(),
+                const SizedBox(width: 6),
                 if (palabra case final w? when w.lamina != null)
-                  LaminaPalabra(
-                    clave: w.lamina!,
-                    significado: w.significado.resolve(language),
-                    lang: language,
-                    ancho: 78,
+                  Expanded(
+                    child: Align(
+                      alignment: Alignment.topRight,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: LaminaPalabra(
+                          clave: w.lamina!,
+                          significado: w.significado.resolve(language),
+                          lang: language,
+                          ancho: 78,
+                        ),
+                      ),
+                    ),
                   ),
               ],
             ),

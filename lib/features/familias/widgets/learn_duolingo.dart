@@ -148,7 +148,7 @@ class BannerUnidade extends StatelessWidget {
                   ),
                   Padding(
                     padding: const EdgeInsets.symmetric(
-                        horizontal: 20, vertical: 16),
+                        horizontal: 18, vertical: 12),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
@@ -156,9 +156,9 @@ class BannerUnidade extends StatelessWidget {
                           titulo,
                           style: const TextStyle(
                             fontFamily: AppTheme.fontTitulos,
-                            fontSize: 28,
+                            fontSize: 26,
                             fontWeight: FontWeight.w600,
-                            height: 1.08,
+                            height: 1.05,
                             color: AppTheme.tinta,
                           ),
                         ),
@@ -430,8 +430,8 @@ class _Nodo extends StatelessWidget {
   Widget build(BuildContext context) {
     final bloq = estado == EstadoNodo.bloqueado;
     final boton = Container(
-      width: 64,
-      height: 64,
+      width: 60,
+      height: 60,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
         color: bloq ? Color.lerp(campo, Colors.white, 0.5) : campo,

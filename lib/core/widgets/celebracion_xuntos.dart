@@ -124,11 +124,13 @@ class _LuaContenta extends StatelessWidget {
   const _LuaContenta();
 
   @override
-  Widget build(BuildContext context) => const SaltoLua(
-        alEntrar: true,
-        child: MedallonLua(
-          tam: 116,
-          child: LuaValeria(ancho: 78, cara: CaraLua.love),
+  Widget build(BuildContext context) => const ExcludeSemantics(
+        child: SaltoLua(
+          alEntrar: true,
+          child: MedallonLua(
+            tam: 116,
+            child: LuaValeria(ancho: 78, cara: CaraLua.love),
+          ),
         ),
       );
 }

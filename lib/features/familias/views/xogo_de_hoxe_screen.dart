@@ -683,12 +683,14 @@ class _DialogoLuaXogoState extends State<DialogoLuaXogo> {
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    SaltoLua(
-                      key: ValueKey('xogo_lua_$_i'),
-                      alEntrar: true,
-                      child: const MedallonLua(
-                        tam: 68,
-                        child: LuaValeria(ancho: 48),
+                    ExcludeSemantics(
+                      child: SaltoLua(
+                        key: ValueKey('xogo_lua_$_i'),
+                        alEntrar: true,
+                        child: const MedallonLua(
+                          tam: 68,
+                          child: LuaValeria(ancho: 48),
+                        ),
                       ),
                     ),
                     const SizedBox(width: 10),
