@@ -55,9 +55,7 @@ Frank (20/12/2026): no hay builds hasta que la lista llegue a cero; estas se ven
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
 - O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz (4 criterios sin cerrar)
-- O-20261222-3 · Una UX alegre y preciosa con el diseño de la web de Frank (3 criterios sin cerrar)
-- O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build (2 criterios sin cerrar)
-- O-20261222-1 · La actividad del círculo de 2 a 6 años funciona como la de 0 a 2, con lo que ya hay (6 criterios sin cerrar)
+- O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build (criterios con evidencia; falta que Frank la dé por cerrada)
 - O-20261221-2 · Tarea 8: la actividad del día con Lúa, escalonada con preguntas, como en 0 a 2 (reabierta el 22/12/2026)
 - O-20261221-3 · Hoy de casa y del aula con tarjetas, sin scroll (reabierta el 22/12/2026)
 - O-20261221-4 · Las piezas del plan curricular entran en la lista de la edad que usa su unidad (reabierta el 22/12/2026)

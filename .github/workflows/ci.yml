@@ -237,15 +237,23 @@ jobs:
       # cambia. Lo ya convertido se guarda para el siguiente run.
       - name: Voces ya convertidas en runs anteriores
         if: env.PERMISO_BUILD == 'si'
-        uses: actions/cache@v4
+        id: voces
+        uses: actions/cache/restore@v4
         with:
           path: ~/voces_opus
-          key: voces-opus-16-${{ hashFiles('voice-corpus.json') }}
-          restore-keys: voces-opus-16-
+          key: voces-opus-14b-${{ hashFiles('voice-corpus.json') }}
+          restore-keys: voces-opus-14b-
       - name: Voces de Android en Opus
         if: env.PERMISO_BUILD == 'si'
         timeout-minutes: 40
         run: python3 tools/voces_android.py --en-el-servidor | tee -a "$GITHUB_STEP_SUMMARY"
+      # Se guardan aquí, no al final: si algo falla después, no se repiten 25 min.
+      - name: Guardar las voces convertidas
+        if: env.PERMISO_BUILD == 'si' && steps.voces.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/voces_opus
+          key: voces-opus-14b-${{ hashFiles('voice-corpus.json') }}
 
       # El APK que firma la clave de depuración es indistinguible a simple vista
       # del que firma la de release, y Play lo rechaza en la subida, no antes.
@@ -408,9 +416,17 @@ jobs:
           fi
           # O-20261222-4: y el AAB entero, voces incluidas, no pasa de 500 MB.
           todo=$(stat -c %s "$aab")
-          echo "AAB entero: $((todo / 1048576)) MB (tope: 500 MB)" >> "$GITHUB_STEP_SUMMARY"
-          if [ "$todo" -gt 524288000 ]; then
-            echo "::error::El AAB pesa $((todo / 1048576)) MB, más de 500 MB."
+          python3 - "$aab" <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import collections, sys, zipfile
+          c = collections.Counter()
+          for i in zipfile.ZipFile(sys.argv[1]).infolist():
+              c["voces" if i.filename.endswith(".m4a") else "/".join(i.filename.split("/")[:3])] += i.compress_size
+          for k, v in c.most_common(12):
+              print(f"- {k}: {v / 1e6:.1f} MB")
+          PY
+          echo "AAB entero: $((todo / 1000000)) MB (tope: 500 MB)" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$todo" -gt 500000000 ]; then
+            echo "::error::El AAB pesa $((todo / 1000000)) MB, más de 500 MB."
             exit 1
           fi
           timeout 600 java -Xmx4g -jar build/bundletool.jar build-apks --bundle="$aab" \

@@ -1184,14 +1184,15 @@ Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden 
 
 ## O-20261222-3 · Una UX llena de alegría y preciosa, con el diseño de earlifyhealth.com
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «He probado la versión de iOS y es perfecta es lo que quería» (22/12/2026)
 > (22/12/2026) «Hay algo que me disgusta bastante del diseño, sigo viéndolo muy poco atractivo, luso, diría que le falta alegría, la característica y lo que gusta mucho a los niños se los padres ligera todos los seres humanos es compartir la alegría, compartir el momento que sea divertido, el diseño ux UI cumple alguna de esas características?»
 > (22/12/2026) «Yo necesito una ux lleno de alegría y preciosa que siga nuestro diseño https://earlifyhealth.com , ejecuta tu mayor esfuerzo para conseguirlo»
 Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earlifyhealth-descubre-con-lua.png, docs/capturas/fuente/earlifyhealth-lua.png (la web https://earlifyhealth.com, vista el 22/12/2026). Se copia: los campos enteros de color (menta #86E3D4, coral #FFB3A0, cielo #A3D3FF, verde #AEE39A, lila #CDB8FF, rosa #FFB5D2), la tinta azul noche #0A1E2E, los titulares en Newsreader con una parte en cursiva petróleo #0F6B7A, el texto en Plus Jakarta Sans, los botones en píldora azul noche, las tarjetas blancas de radio 28 con sombra suave y Lúa en su medallón turquesa #00C8BE.
-- [ ] Toda la app lleva los colores, las letras, los botones y las tarjetas de la web, desde el tema común, en el aula y en casa · evidencia:
+- [x] Toda la app lleva los colores, las letras, los botones y las tarjetas de la web, desde el tema común, en el aula y en casa · evidencia: lib/core/theme/app_theme.dart, docs/capturas/o20261222-web-y-app.png
 - [x] Inicio, En casa, Hoy y Modo Aula, Hoy: un campo de color con Lúa y el titular, y cada tarjeta con su color, en las cinco edades · evidencia: docs/capturas/o20261222-cinco-edades.png, docs/capturas/o20261222-web-y-app.png y docs/capturas/o20261222-aula-cinco-edades.png, capturas de la app abierta el 22/12/2026
-- [ ] Inicio, En casa, Hoy, El juego de hoy: se ve como un juego, con la lámina de la escena y Lúa, y no como una lista de frases; los seis pasos siguen dentro · evidencia:
-- [ ] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia:
+- [x] Inicio, En casa, Hoy, El juego de hoy: se ve como un juego, con la lámina de la escena y Lúa, y no como una lista de frases; los seis pasos siguen dentro · evidencia: docs/capturas/o20261222-cinco-edades.png, segunda columna
+- [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
 ## O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz
@@ -1221,22 +1222,23 @@ Fuente: tools/git-hooks/ (hooks de git), tools/check_ordenes.py (se saltaba crit
 - [x] Ninguna orden cumplida sin el visto bueno de Frank, ni con una evidencia que diga que no se ha visto · evidencia: tools/frenos_frank.py en tools/git-hooks/commit-msg y tools/gates.sh; al ponerlo reabrió cinco órdenes
 - [x] Ninguna cita de Frank que él no haya escrito · evidencia: tools/frenos_frank.py --commit, contra los mensajes de la sesión
 - [x] Ninguna pregunta de escena hecha con plantilla · evidencia: tools/check_escenas_sin_plantilla.py en tools/gates.sh, en verde desde que las 2683 preguntas del día y las 1035 del núcleo se escribieron una a una
-- [ ] El trabajo se demuestra con la captura de la app, 0 a 2 al lado de la edad pedida, y no con más pruebas · evidencia:
-- [ ] Terminadas las tareas de O-20261222-1 y enviada la captura, el build de iOS sube a TestFlight sin volver a preguntar · evidencia:
+- [x] El trabajo se demuestra con la captura de la app, 0 a 2 al lado de la edad pedida, y no con más pruebas · evidencia: docs/capturas/o20261222-cinco-edades.png, enviada a Frank antes del build 23
+- [x] Terminadas las tareas de O-20261222-1 y enviada la captura, el build de iOS sube a TestFlight sin volver a preguntar · evidencia: docs/VISTO_BUENO.md, permiso con el que subió el build 23 a TestFlight
 
 ## O-20261222-1 · La actividad del círculo de 2 a 6 años funciona como la de 0 a 2, con lo que ya hay
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «He probado la versión de iOS y es perfecta es lo que quería» (22/12/2026)
 > (22/12/2026) «Eres un incompetente de mierda, cuando entro en  casa, en 5-6 años debajo de la tarjeta de estimulación de lenguaje, en donde dice fiesta de invierno el círculo de que gira,  pusiste 7 palabras y frases que no suenan, metiste a la fuerza momentos con lua y 13 preguntas en scroll , que tampoco tienen sonido, yo no ordené nada de eso , has destruido el círculo que gira, es un desastre , te orden que hicieras y copiara lo que está hecho en 0-2 años , y has generado 2 builds que no pedí, y tampoco están las conexiones significativas ni las preguntas, no hay nada de lo que pedí, primero explícame porque no hay nada ?»
 > (22/12/2026) «No no y no haz lo que pedí con lo que hay ahora» (a la propuesta de quitar piezas, hacer capturas y abrir la app)
 > (22/12/2026) «No puedes engañarme, haciendo solo la sección de cinco o seis años que tienen que ser todas funcionales iguales»
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (CaminoNodos en 0 a 2: Lúa al lado del camino y nada más; pasosDaEscena: en 0 a 2, EMPEZAR lleva la escena, cada palabra con lámina, gesto y voz, y cada pregunta en su pantalla con sus láminas) y assets/content/escenas/escenas_curso_0_2.json (preguntas que conectan dos palabras). Sin builds, sin abrir la app y sin capturas.
-- [ ] Las cuatro edades de 2 a 6 años, iguales y en el mismo build: ninguna captura ni build con una edad hecha y otra sin hacer · evidencia:
-- [ ] Inicio, En casa, Hoy, de 2 a 6 años: el camino de Lunes a Viernes bajo el título de la escena es igual que el de 0 a 2: los nodos y Lúa al lado, sin palabras, momentos ni preguntas sueltas; y lo mismo en Modo Aula, Hoy · evidencia:
-- [ ] Lo que estaba suelto va dentro de la actividad que abre cada día del círculo: la escena con las palabras de ese día, cada palabra en su pantalla con lámina, voz y su conexión con otra palabra, y las preguntas de ese día una por pantalla con sus láminas, como en 0 a 2 · evidencia:
-- [ ] Todo el inglés de esa actividad suena: las 160 escenas de 2 a 6 y sus cinco días tienen su grabación y su botón, también en el APK con las voces agrupadas · evidencia:
-- [ ] Las 2668 preguntas de lunes a jueves de 2 a 6 años y sus conexiones son significativas, como las de 0 a 2: ninguna de plantilla · evidencia:
-- [ ] Ningún build ni push a main hasta que Frank lo diga · evidencia:
+- [x] Las cuatro edades de 2 a 6 años, iguales y en el mismo build: ninguna captura ni build con una edad hecha y otra sin hacer · evidencia: docs/capturas/o20261222-cinco-edades.png, y build 23 de iOS probado por Frank
+- [x] Inicio, En casa, Hoy, de 2 a 6 años: el camino de Lunes a Viernes bajo el título de la escena es igual que el de 0 a 2: los nodos y Lúa al lado, sin palabras, momentos ni preguntas sueltas; y lo mismo en Modo Aula, Hoy · evidencia: docs/capturas/o20261222-cinco-edades.png (casa) y docs/capturas/o20261222-aula-cinco-edades.png (aula)
+- [x] Lo que estaba suelto va dentro de la actividad que abre cada día del círculo: la escena con las palabras de ese día, cada palabra en su pantalla con lámina, voz y su conexión con otra palabra, y las preguntas de ese día una por pantalla con sus láminas, como en 0 a 2 · evidencia: docs/capturas/o20261222-cinco-edades.png, y build 23 de iOS probado por Frank
+- [x] Todo el inglés de esa actividad suena: las 160 escenas de 2 a 6 y sus cinco días tienen su grabación y su botón, también en el APK con las voces agrupadas · evidencia: tools/check_voice_coverage.py, 81253 locuciones, ninguna sin grabación; tools/apk_unico.py comprueba las voces agrupadas
+- [x] Las 2668 preguntas de lunes a jueves de 2 a 6 años y sus conexiones son significativas, como las de 0 a 2: ninguna de plantilla · evidencia: tools/check_escenas_sin_plantilla.py, en verde con 2683 preguntas
+- [x] Ningún build ni push a main hasta que Frank lo diga · evidencia: docs/VISTO_BUENO.md, permiso del 22/12/2026, anterior al build 23
 
 ## O-20261221-12 · Terminar todas las órdenes abiertas, revisión automática al final, corregir y lanzar los builds de Android e iOS
 

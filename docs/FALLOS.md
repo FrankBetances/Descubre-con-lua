@@ -343,4 +343,4 @@ Formato de cada entrada (una por fallo):
 ## F-20261222-5 · El build de Android llegó a 1,2 GB y Frank lo vio antes de que se le dijera
 - Qué pasó: Frank avisó el 17/12/2026 del límite de 500 MB de Google Play. Claude Code sacó las voces gallegas y castellanas a un paquete aparte y dio el peso por resuelto; el total siguió creciendo con cada voz nueva hasta 1211 MB (AAB) y 1272 MB (APK), y no se lo dijo.
 - Causa raíz: el tope solo miraba el módulo base. Nadie medía el AAB entero, y las voces iban en AAC a 48 kbps.
-- Guarda: tools/voces_android.py (en tools/gates.sh: falla si el AAB previsto pasa de 500 MB o si la voz cambia) y .github/workflows/ci.yml (mide el AAB entero y falla por encima de 500 MB)
+- Guarda: tools/voces_android.py (en tools/gates.sh: falla si el AAB previsto pasa de 500 MB o si la voz cambia) y .github/workflows/ci.yml (mide el AAB entero y falla por encima de 500 MB). El primer build ligero (run 51064621559) salió de 503 MB y el tope lo paró: la previsión contaba 100 MB de lo que no es voz y son 133. Corregido con el peso medido y las voces a 14 kbps

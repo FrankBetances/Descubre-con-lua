@@ -2,7 +2,7 @@
 """O-20261222-4: las voces del build de Android, en Opus y a un tercio del peso.
 
 El repositorio guarda las grabaciones en AAC y no se tocan. Al compilar Android,
-este script escribe en la COPIA del servidor la misma grabación en Opus (16 kbps,
+este script escribe en la COPIA del servidor la misma grabación en Opus (14 kbps,
 mono), con el MISMO nombre: la app no cambia y no falta ninguna voz. Android
 reconoce el formato por el contenido, no por la extensión.
 
@@ -29,7 +29,7 @@ import numpy as np
 RAIZ = Path(__file__).resolve().parent.parent
 CARPETAS = (RAIZ / "assets" / "voice", RAIZ / "assets" / "voice_pack")
 HZ = 48000
-KBPS = 16
+KBPS = 14
 # Realce en dB por frecuencia: devuelve lo que el códec se lleva.
 REALCE = ((0, 0.0), (2000, 0.5), (3000, 1.0), (5000, 1.0), (7000, 2.5),
           (9500, 1.0), (11000, 1.0), (12000, 0.0), (24000, 0.0))
@@ -37,10 +37,11 @@ BANDAS = ((300, 2000), (2000, 4000), (4000, 6000), (6000, 8000))
 # Cuánto puede cambiar cada banda, en dB, en la media de cada lengua.
 MARGEN_DB = 2.0
 # O-20261222-4: todo el AAB por debajo de 500 MB. RESTO es lo que no es voz
-# (código de tres procesadores, láminas y textos): 91 MB medidos en el run
-# 51036504843; se cuentan 100.
-TOPE_MB = 500
-RESTO_MB = 100
+# (código de tres procesadores, láminas, textos y el índice de 81887 ficheros):
+# 133 MB medidos en el run 51064621559 (503 del AAB menos 370 de voces).
+# El tope son 500 millones de bytes, la lectura más estricta de los 500 MB.
+TOPE_MB = 476
+RESTO_MB = 135
 # Lo ya convertido en runs anteriores (caché de GitHub), por nombre y contenido.
 CACHE = Path(os.environ.get("VOCES_CACHE", Path.home() / "voces_opus"))
 
@@ -63,7 +64,7 @@ def realzar(x: np.ndarray) -> np.ndarray:
     g = 10 ** (np.interp(f, *zip(*REALCE)) / 20)
     y = np.fft.irfft(np.fft.rfft(x, m) * g, m)[:n]
     pico = float(np.abs(y).max() or 1)
-    return (y * min(1.0, 0.85 / pico)).astype(np.float32)
+    return (y * min(1.0, 0.72 / pico)).astype(np.float32)
 
 
 def a_opus(datos: bytes) -> bytes:
@@ -89,7 +90,7 @@ def _uno(ruta: str) -> tuple[int, int]:
     antes = p.read_bytes()
     if antes[:4] == b"OggS":
         return len(antes), len(antes)
-    gardada = CACHE / f"{p.stem}.{zlib.crc32(antes):08x}.{KBPS}.opus"
+    gardada = CACHE / f"{p.stem}.{zlib.crc32(antes):08x}.{KBPS}b.opus"
     if gardada.exists():
         despois = gardada.read_bytes()
     else:
@@ -134,7 +135,7 @@ def main() -> int:
         for lingua in ("gl", "es", "en"):
             q = [t for t in r if t[0] == lingua]
             db = 10 * np.log10(sum(t[4] for t in q) / sum(t[3] for t in q))
-            ok = bool(np.abs(db).max() <= MARGEN_DB)
+            ok = bool(np.abs(db).max() <= MARGEN_DB) and max(t[5] for t in q) <= 1.0
             mal += not ok
             print(f"{'OK' if ok else 'FALLO'} {lingua}: {len(q)} voces, al "
                   f"{100 * sum(t[2] for t in q) / sum(t[1] for t in q):.0f} % del peso; "
