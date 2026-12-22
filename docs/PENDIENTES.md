@@ -54,6 +54,13 @@ Frank (20/12/2026): no hay builds hasta que la lista llegue a cero; estas se ven
 
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
+- O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build (2 criterios sin cerrar)
+- O-20261222-1 · La actividad del círculo de 2 a 6 años funciona como la de 0 a 2, con lo que ya hay (6 criterios sin cerrar)
+- O-20261221-2 · Tarea 8: la actividad del día con Lúa, escalonada con preguntas, como en 0 a 2 (reabierta el 22/12/2026)
+- O-20261221-3 · Hoy de casa y del aula con tarjetas, sin scroll (reabierta el 22/12/2026)
+- O-20261221-4 · Las piezas del plan curricular entran en la lista de la edad que usa su unidad (reabierta el 22/12/2026)
+- O-20261221-10 · Tarea 10: la rueda de Hoy de 2 a 6 años lleva dentro la escena de la semana, con animación, como en 0 a 2 (reabierta el 22/12/2026)
+- O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos (reabierta el 22/12/2026)
 - O-20261202-2 · Cada uno de los cuatro caminos entra en su contenido (1 criterios sin cerrar)
 - O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan (6 criterios sin cerrar)
 - O-20261216-1 · Sesión diaria real de 5 minutos, currículo escalonado por edad de verdad y arranque en español para el piloto de República Dominicana (1 criterios sin cerrar)

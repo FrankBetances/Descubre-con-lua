@@ -67,11 +67,7 @@ class _LuaPreguntaState extends State<LuaPregunta> {
     final bundle = DefaultAssetBundle.of(context);
     for (final ruta in voiceAssetCandidates(
         estiloIngles(en, paraNeno: true), en, AppLanguage.en)) {
-      try {
-        await bundle.load(ruta);
-      } catch (_) {
-        continue;
-      }
+      if (!await hayVoz(bundle, ruta)) continue;
       await servicio.playAsset(ruta);
       return;
     }

@@ -1,0 +1,312 @@
+# 2_3.setembro.s1
+bag | accion | school | t | Your bag goes to school. Touch the bag. | Tu mochila va a la escuela. Toca la mochila. | A túa mochila vai á escola. Toca a mochila.
+classmate | accion | hello | t | Your classmate waves hello. Who is your classmate? | Tu compañero te dice hola. ¿Quién es tu compañero? | O teu compañeiro diche ola. Quen é o teu compañeiro?
+hang up | accion | bag | c | We hang up the bag. Hands up high! | Vamos a colgar la mochila. ¡Manos arriba! | Imos colgar a mochila. Mans arriba!
+neat | sensacion | school | c | Our school is very neat. Pat it neat! | La escuela está muy ordenada. ¡Alisa con la mano! | A escola está moi ordenada. Alisa coa man!
+school | contiene | teacher | t | The teacher is at school. Touch the school. | La maestra está en la escuela. Toca la escuela. | A mestra está na escola. Toca a escola.
+classmate | accion | bag | t | A classmate has a red bag. Find the classmate. | Un compañero lleva mochila roja. Busca al compañero. | Un compañeiro leva mochila vermella. Busca o compañeiro.
+teacher | accion | door | t | The teacher opens the door. Who is the teacher? | La maestra abre la puerta. ¿Quién es la maestra? | A mestra abre a porta. Quen é a mestra?
+hello | accion | door | c | At the door we wave hello. Wave now! | En la puerta saludamos: ¡hola! ¡Saluda ya! | Na porta saudamos: ola! Saúda xa!
+# 2_3.setembro.s2
+fun | sensacion | ball | c | A ball is very fun. Clap, clap! | La pelota es muy divertida. ¡Da palmas! | A pelota é moi divertida. Dá palmas!
+play | accion | blocks | t | We play with the blocks. Who can play? | Jugamos con los bloques. ¿Quién juega? | Xogamos cos bloques. Quen xoga?
+toy | tipo | boat | t | This boat is a toy. Touch the toy. | Este barco es un juguete. Toca el juguete. | Este barco é un xoguete. Toca o xoguete.
+doll | tipo | toy | t | A doll is a soft toy. Find the doll. | La muñeca es un juguete blando. Busca la muñeca. | A boneca é un xoguete brando. Busca a boneca.
+big | contrario | small | t | A big ball, a small ball. Which is big? | Una pelota grande, otra pequeña. ¿Cuál es grande? | Unha pelota grande, outra pequena. Cal é grande?
+small | contrario | big | c | Big arms open, small hands close. Be small! | Brazos grandes abren, manos pequeñas cierran. ¡Hazte pequeño! | Brazos grandes abren, mans pequenas pechan. Faite pequeno!
+fun | sensacion | water | t | Splashing in water is fun. Who has fun? | Salpicar agua es divertido. ¿Quién se divierte? | Salpicar auga é divertido. Quen se diverte?
+play | lugar | water | c | We play with water. Splash with your hands! | Jugamos con agua. ¡Chapotea con las manos! | Xogamos con auga. Chapuza coas mans!
+doll | accion | small | c | The doll is small, like a baby. Rock it! | La muñeca es pequeña como un bebé. ¡Acúnala! | A boneca é pequena coma un bebé. Arróllaa!
+# 2_3.setembro.s3
+cupboard | contiene | box | t | The box is in the cupboard. Touch the cupboard. | La caja está en el armario. Toca el armario. | A caixa está no armario. Toca o armario.
+put | lugar | box | c | We put toys in the box. Put one in! | Vamos a poner juguetes en la caja. ¡Mete uno! | Imos pór xoguetes na caixa. Mete un!
+away | accion | toy | c | Time to put the toy away. Hide your hands! | Toca guardar el juguete. ¡Esconde las manos! | Toca gardar o xoguete. Agocha as mans!
+cupboard | contiene | book | t | The book sleeps in the cupboard. Find the cupboard. | El libro duerme en el armario. Busca el armario. | O libro dorme no armario. Busca o armario.
+put | accion | book | t | You put the book back. Who can put it? | Toca poner el libro en su sitio. ¿Quién lo pone? | Toca pór o libro no seu sitio. Quen o pon?
+away | accion | blocks | t | The blocks go away now. Who puts them away? | Los bloques se guardan ya. ¿Quién los guarda? | Os bloques gárdanse xa. Quen os garda?
+# 2_3.setembro.s4
+boy | accion | ball | t | The boy has a ball. Who is the boy? | El niño tiene una pelota. ¿Quién es el niño? | O neno ten unha pelota. Quen é o neno?
+girl | accion | hug | t | The girl wants a hug. Who is the girl? | La niña quiere un abrazo. ¿Quién es la niña? | A nena quere unha aperta. Quen é a nena?
+hi | accion | hands | c | Our hands wave: hi, hi! Wave your hand! | Las manos saludan: ¡hola! ¡Mueve la mano! | As mans saúdan: ola! Move a man!
+boy | accion | smile | t | A boy with a big smile. Touch the boy. | Un niño con una gran sonrisa. Toca al niño. | Un neno cun gran sorriso. Toca o neno.
+girl | lugar | school | t | The girl is at school. Find the girl. | La niña está en la escuela. Busca a la niña. | A nena está na escola. Busca a nena.
+hi | accion | friend | c | Hi, friend! It is me. Wave at me! | ¡Hola, amigo, soy yo! ¡Salúdame! | Ola, amigo, son eu! Saúdame!
+# 2_3.outubro.s1
+floor | lugar | feet | t | Our feet are on the floor. Touch the floor. | Los pies están en el suelo. Toca el suelo. | Os pés están no chan. Toca o chan.
+mat | lugar | floor | t | The mat lies on the floor. Find the mat. | La esterilla está en el suelo. Busca la esterilla. | A esteira está no chan. Busca a esteira.
+springy legs | accion | jump | c | Springy legs can jump high. Jump, jump! | Con piernas de muelle se salta. ¡Salta, salta! | Con pernas de mola bríncase. Brinca, brinca!
+floor | contrario | up | c | The floor is down, we jump up. Touch down! | El suelo abajo, saltamos arriba. ¡Toca abajo! | O chan abaixo, brincamos arriba. Toca abaixo!
+mat | accion | knees | c | Put your knees on the mat. Knees down! | Las rodillas van en la esterilla. ¡Rodillas abajo! | Os xeonllos van na esteira. Xeonllos abaixo!
+knees | partes | legs | t | Your knees are on your legs. Which are knees? | Las rodillas están en las piernas. ¿Cuáles son rodillas? | Os xeonllos están nas pernas. Cales son xeonllos?
+# 2_3.outubro.s2
+around | accion | wheel | c | The wheel goes around and around. Go around! | La rueda gira alrededor. ¡Da vueltas tú! | A roda xira arredor. Dá voltas ti!
+wheel | partes | boat | t | The boat has a wheel. Touch the wheel. | El barco tiene una rueda. Toca la rueda. | O barco ten unha roda. Toca a roda.
+again | accion | jump | c | You jump, and then jump again. Jump again! | Saltas y luego otra vez. ¡Salta otra vez! | Brincas e logo outra vez. Brinca outra vez!
+stand up | contrario | spin | c | First we spin, then stand up. Stand up! | Primero vueltas, después de pie. ¡Ponte de pie! | Primeiro voltas, despois de pé. Ponte de pé!
+whirling | accion | wind | c | The wind goes whirling by. Whirl like the wind! | El viento pasa girando. ¡Gira como el viento! | O vento pasa xirando. Xira coma o vento!
+around | accion | ball | t | The ball rolls around you. What goes around? | La pelota rueda alrededor de ti. ¿Qué rueda? | A pelota roda arredor de ti. Que roda?
+again | accion | ball | c | We roll the ball again. Roll your arms! | La pelota va a rodar otra vez. ¡Gira los brazos! | A pelota vai rodar outra vez. Xira os brazos!
+stand up | accion | arms | c | Stand up with your arms out. Stand up! | De pie con los brazos abiertos. ¡Arriba, de pie! | De pé cos brazos abertos. Arriba, de pé!
+# 2_3.outubro.s3
+run | contrario | stop | c | We run, run, and then stop. Run, then stop! | A correr, correr y parar. ¡Corre y para! | A correr, correr e parar. Corre e para!
+slow | contrario | run | c | A slow walk is not a run. Go slow! | Andar lento no es correr. ¡Ve muy lento! | Andar lento non é correr. Vai moi lento!
+# 2_3.outubro.s4
+shorts | protege | toes | t | Shorts do not cover your toes. Touch the shorts. | El pantalón corto no llega a los pies. Tócalo. | O pantalón curto non chega aos pés. Tócao.
+sock | partes | shoe | t | A sock goes in your shoe. Find the sock. | El calcetín va dentro del zapato. Busca el calcetín. | O calcetín vai dentro do zapato. Busca o calcetín.
+music | accion | dance | t | We dance when the music plays. Who likes music? | Bailamos cuando suena la música. ¿A quién le gusta? | Bailamos cando soa a música. A quen lle gusta?
+stomping | accion | feet | c | Our feet are stomping on the floor. Stomp, stomp! | Los pies van pisando fuerte. ¡Pisa fuerte! | Os pés van pisando forte. Pisa forte!
+shorts | accion | run | t | We run in our shorts. Who has shorts on? | Corremos con pantalón corto. ¿Quién lleva pantalón corto? | Corremos con pantalón curto. Quen leva pantalón curto?
+shoe | accion | dance | t | Each shoe taps when we dance. Which is a shoe? | Al bailar, el zapato da golpecitos. ¿Cuál es el zapato? | Ao bailar, o zapato dá golpiños. Cal é o zapato?
+sock | protege | feet | t | A sock keeps your feet warm. Touch the sock. | El calcetín abriga tus pies. Toca el calcetín. | O calcetín abriga os teus pés. Toca o calcetín.
+toes | partes | feet | c | You have toes on your feet. Wiggle your toes! | En los pies hay dedos. ¡Mueve los dedos! | Nos pés hai dedos. Move os dedos!
+# 2_3.novembro.s1
+ground | accion | leaf | t | A leaf is on the ground. Touch the ground. | Una hoja está en el suelo. Toca el suelo. | Unha folla está no chan. Toca o chan.
+gray | color | ground | t | The ground here is gray. Which one is gray? | Este suelo es gris. ¿Cuál es gris? | Este chan é gris. Cal é gris?
+stick | accion | tree | t | A stick drops from the tree. Find the stick. | Un palo cae del árbol. Busca el palo. | Un pau cae da árbore. Busca o pau.
+park | contiene | swing | t | The park has a swing. Touch the park. | En el parque hay un columpio. Toca el parque. | No parque hai un bambán. Toca o parque.
+ground | lugar | slide | t | The slide stands on the ground. Find the ground. | El tobogán está sobre el suelo. Busca el suelo. | O tobogán está sobre o chan. Busca o chan.
+gray | contrario | brown | t | One stick is gray, one brown. Find gray. | Un palo es gris, otro marrón. Busca el gris. | Un pau é gris, outro marrón. Busca o gris.
+# 2_3.novembro.s2
+blow | accion | leaf | c | We blow, and the leaf goes. Blow hard! | Al soplar, la hoja se mueve. ¡Sopla fuerte! | Ao soprar, a folla móvese. Sopra forte!
+pull | accion | kite | c | You pull the kite on its way. Pull, pull! | Hay que tirar de la cometa. ¡Tira, tira! | Hai que tirar do papaventos. Tira, tira!
+high | lugar | tree | c | The bird sits high in the tree. Reach high! | El pájaro está muy alto. ¡Estírate alto! | O paxaro está moi alto. Estírate ben alto!
+blow | accion | wind | t | The wind can blow your hat off. What can blow? | El viento sabe soplar y mueve tu gorro. ¿Qué sopla? | O vento sabe soprar e move o teu gorro. Que sopra?
+kite | accion | wind | t | The wind lifts the kite. Touch the kite. | El viento sube la cometa. Toca la cometa. | O vento sobe o papaventos. Toca o papaventos.
+pull | accion | hat | c | It is cold, so pull your hat down. Pull! | Hace frío: tira del gorro hacia abajo. ¡Tira! | Vai frío: tira do gorro cara abaixo. Tira!
+high | lugar | kite | t | The kite flies very high. What is up high? | La cometa vuela muy alto. ¿Qué está arriba? | O papaventos voa moi alto. Que está arriba?
+# 2_3.novembro.s3
+step | accion | leaf | c | We step on a leaf, crunch. Step, step! | Un paso en la hoja: cris, cras. ¡Da pasos! | Un paso na folla: cris, cras. Dá pasos!
+trainers | tipo | boots | t | Trainers are not tall like boots. Touch the trainers. | Las zapatillas no son altas como botas. Tócalas. | As zapatillas non son altas coma botas. Tócaas.
+noisy | sonido | boots | t | Big boots are noisy. Which ones are noisy? | Las botas grandes son ruidosas. ¿Cuáles son ruidosas? | As botas grandes son ruidosas. Cales son ruidosas?
+step | accion | mud | c | One step in the mud, splash. Step up! | Un paso en el barro: chof. ¡Sube el pie! | Un paso na lama: chof. Sube o pé!
+trainers | lugar | feet | t | Trainers go on your feet. Find the trainers. | Las zapatillas van en los pies. Búscalas. | As zapatillas van nos pés. Búscaas.
+noisy | contrario | small | c | Big feet are noisy, small feet not. Be noisy! | Pies grandes, ruidosos; pequeños, no. ¡Haz ruido! | Pés grandes, ruidosos; pequenos, non. Fai ruído!
+leaf | color | brown | t | This leaf is brown and crunchy. Touch the leaf. | Esta hoja es marrón y cruje. Toca la hoja. | Esta folla é marrón e estala. Toca a folla.
+# 2_3.novembro.s4
+snack | lugar | park | t | We have a snack in the park. Find the snack. | Merendamos en el parque. Busca la merienda. | Merendamos no parque. Busca a merenda.
+eat | accion | snack | t | We sit down to eat our snack. Who can eat? | Nos sentamos a comer la merienda. ¿Quién come? | Sentamos a comer a merenda. Quen come?
+more | accion | snack | c | You want more snack? Show your hands! | ¿Quieres más merienda? ¡Enseña las manos! | Queres máis merenda? Ensina as mans!
+snack | sensacion | warm | t | A warm snack for you. Which is the snack? | Una merienda templada para ti. ¿Cuál es? | Unha merenda morna para ti. Cal é?
+smoke | accion | fire | t | Smoke goes up from the fire. Touch the smoke. | El humo sube del fuego. Toca el humo. | O fume sobe do lume. Toca o fume.
+eat | accion | hands | c | We eat with clean hands. Munch, munch! | Comemos con las manos limpias. ¡Ñam, ñam! | Comemos coas mans limpas. Ñam, ñam!
+more | contrario | cold | c | Cold? One more coat. Hug more! | ¿Frío? Un abrigo más. ¡Abrázate más! | Frío? Un abrigo máis. Apértate máis!
+# 2_3.decembro.s1
+rain boots | protege | puddle | t | Rain boots go in the puddle. Touch the rain boots. | Las botas de lluvia van al charco. Tócalas. | As botas de choiva van á poza. Tócaas.
+pond | tipo | puddle | t | A pond is like a big puddle. Find the pond. | El estanque es como un charco grande. Búscalo. | A charca é coma unha poza grande. Búscaa.
+jump in | accion | puddle | c | We jump in the puddle. Jump in now! | Vamos a saltar dentro del charco. ¡Salta dentro! | Imos saltar dentro da poza. Salta dentro!
+splash | accion | jump | t | When you jump, you splash. Who can splash? | Al saltar vas a salpicar. ¿Quién salpica? | Ao brincar vas salpicar. Quen salpica?
+rain boots | protege | wet | t | Rain boots stop wet feet. Which are rain boots? | Con botas de lluvia no mojas los pies. ¿Cuáles? | Coas botas de choiva non mollas os pés. Cales?
+pond | accion | rain | t | Rain drips into the pond. Where is the pond? | La lluvia cae en el estanque. ¿Dónde está? | A chuvia cae na charca. Onde está a charca?
+jump in | contrario | big | c | A big puddle! Jump in, feet together.  | ¡Qué charco grande! Salta dentro con los pies juntos. | Que poza grande! Salta dentro cos pés xuntos.
+# 2_3.decembro.s2
+sky | contiene | cloud | t | A cloud floats in the sky. Touch the sky. | Una nube flota en el cielo. Toca el cielo. | Unha nube aboia no ceo. Toca o ceo.
+rumble | sonido | cloud | c | Big clouds rumble. Rumble on your tummy! | Las nubes grandes retumban. ¡Tamborilea en la tripa! | As nubes grandes tronan. Tamborila na barriga!
+wet | sensacion | rain | t | The rain makes us wet. Who is wet? | La lluvia nos deja mojados. ¿Quién está mojado? | A chuvia déixanos mollados. Quen está mollado?
+sky | color | grey | t | The sky is all grey. Find the sky. | El cielo está gris. Busca el cielo. | O ceo está gris. Busca o ceo.
+umbrella | protege | rain | t | An umbrella stops the rain. Which is the umbrella? | El paraguas para la lluvia. ¿Cuál es el paraguas? | O paraugas para a chuvia. Cal é o paraugas?
+grey | color | cloud | t | This cloud is grey. Which one is grey? | Esta nube es gris. ¿Cuál es gris? | Esta nube é gris. Cal é gris?
+# 2_3.decembro.s3
+cap | protege | rain | t | A cap keeps rain off your eyes. Touch the cap. | La gorra quita la lluvia de tus ojos. Toca la gorra. | A gorra quita a choiva dos teus ollos. Toca a gorra.
+jeans | tipo | coat | t | Jeans on your legs, a coat on top. Touch jeans. | Vaqueros en las piernas, abrigo encima. Toca los vaqueros. | Vaqueiros nas pernas, abrigo enriba. Toca os vaqueiros.
+on | accion | hat | t | Your hat is on your head. Who has one on? | Llevas puesto el gorro. ¿Quién lleva uno puesto? | Levas posto o gorro. Quen leva un posto?
+cold | necesita | scarf | t | When it is cold, get a scarf. Who is cold? | Con frío, coge la bufanda. ¿Quién tiene frío? | Con frío, colle a bufanda. Quen ten frío?
+zip up | accion | coat | c | Zip up your coat. Zip it up to your chin! | Sube la cremallera del abrigo. ¡Hasta la barbilla! | Sube a cremalleira do abrigo. Ata o queixo!
+chunky | sensacion | socks | t | Chunky socks are warm and soft. Which are chunky? | Los calcetines gruesos abrigan mucho. ¿Cuáles son gruesos? | Os calcetíns grosos abrigan moito. Cales son grosos?
+cap | color | red | t | This cap is red. Find the cap. | Esta gorra es roja. Busca la gorra. | Esta gorra é vermella. Busca a gorra.
+# 2_3.decembro.s4
+room | contiene | bed | t | Your bed is in your room. Touch the room. | La cama está en tu cuarto. Toca el cuarto. | A cama está no teu cuarto. Toca o cuarto.
+rug | lugar | room | t | The rug is in the room. Find the rug. | La alfombra está en el cuarto. Busca la alfombra. | A alfombra está no cuarto. Busca a alfombra.
+pajamas | lugar | bed | t | Pajamas go to bed with you. Touch the pajamas. | El pijama va contigo a la cama. Tócalo. | O pixama vai contigo á cama. Tócao.
+stay | accion | home | c | When it is cold, we stay home. Sit still! | Con frío toca quedarse en casa. ¡Quédate quieto! | Con frío toca quedar na casa. Queda quieto!
+blanket | protege | cold | t | A blanket takes the cold away. Where is the blanket? | La manta quita el frío. ¿Dónde está la manta? | A manta quita o frío. Onde está a manta?
+room | sensacion | warm | t | Our room is very warm. Which is the room? | El cuarto está calentito. ¿Cuál es el cuarto? | O cuarto está quentiño. Cal é o cuarto?
+rug | sensacion | warm | c | The rug is warm and soft. Pat it softly! | La alfombra es cálida y suave. ¡Dale palmaditas! | A alfombra é morna e suave. Dálle palmadiñas!
+# 2_3.xaneiro.s1
+sit | lugar | bus | c | We sit down on the bus. Sit down now! | En el autobús toca sentarse. ¡Siéntate ya! | No autobús toca sentar. Senta xa!
+ticket | necesita | bus | t | You need a ticket for the bus. Touch the ticket. | Para el autobús hace falta billete. Tócalo. | Para o autobús fai falta billete. Tócao.
+bumpy ride | accion | wheels | c | A bumpy ride makes the wheels jump. Bounce! | Con baches, las ruedas nos hacen saltar. ¡Bota! | Con fochancas, as rodas fannos saltar. Bota!
+sit | accion | driver | t | The driver has to sit. Who can sit? | El conductor va sentado. ¿Quién va sentado? | O condutor vai sentado. Quen vai sentado?
+ticket | accion | driver | t | Show your ticket to the driver. Find the ticket. | Enséñale el billete al conductor. Busca el billete. | Ensínalle o billete ao condutor. Busca o billete.
+driver | lugar | bus | t | The driver is on the bus. Who is the driver? | El conductor está en el autobús. ¿Quién es? | O condutor está no autobús. Quen é o condutor?
+stop | accion | wheels | c | The wheels stop and we get off. Stop now! | Las ruedas van a parar. ¡Para tú también! | As rodas van parar. Para ti tamén!
+# 2_3.xaneiro.s2
+motorbike | contrario | bus | t | Big bus, small motorbike. Find the motorbike. | La moto es pequeña, el autobús grande. Busca la moto. | A moto é pequena, o autobús grande. Busca a moto.
+bike | tipo | motorbike | t | The motorbike is noisy, the bike is not. Touch the bike. | La moto hace ruido y la bici no. Toca la bici. | A moto fai ruído e a bici non. Toca a bici.
+slow down | accion | run | c | We run, and then slow down. Slow down! | Corremos y luego vamos más despacio. ¡Más despacio! | Corremos e logo imos máis amodo. Máis amodo!
+motorbike | contrario | walk | t | A motorbike is faster than a walk. Which one? | La moto va más rápida que andando. ¿Cuál es? | A moto vai máis rápida ca andando. Cal é?
+bike | contrario | car | t | Cars are bigger than bikes. Show me the bike. | El coche es más grande que la bici. Enséñame la bici. | O coche é máis grande ca a bici. Amósame a bici.
+run | contrario | walk | c | You walk, and then you run. Run now! | Primero andas y después a correr. ¡Corre sin moverte! | Primeiro andas e despois a correr. Corre sen moverte!
+# 2_3.xaneiro.s3
+house | lugar | street | t | Our house is on the street. Touch the house. | La casa está en la calle. Toca la casa. | A casa está na rúa. Toca a casa.
+road | accion | car | t | The car goes on the road. Find the road. | El coche va por la carretera. Busca la carretera. | O coche vai pola estrada. Busca a estrada.
+busy street | contiene | bus | t | A bus is on the busy street. Which is it? | El autobús va por la calle con gente. ¿Cuál? | O autobús vai pola rúa con xente. Cal?
+buy bread | lugar | shop | c | We buy bread at the shop. Hold your bag! | En la tienda vamos a comprar pan. ¡Sujeta la bolsa! | Na tenda imos mercar pan. Suxeita a bolsa!
+house | contiene | dog | t | The dog is in our house. Where is the house? | El perro está en casa. ¿Dónde está la casa? | O can está na casa. Onde está a casa?
+road | lugar | bike | c | A bike rides along the road. Ride your bike! | La bici va por la carretera. ¡Pedalea! | A bici vai pola estrada. Pedalea!
+# 2_3.xaneiro.s4
+sailing | accion | boat | t | The boat goes sailing on water. Who is sailing? | El barco sale a navegar. ¿Quién navega? | O barco sae a navegar. Quen navega?
+ship | contrario | boat | t | A ship is bigger than a boat. Which is bigger? | Un barco grande es mayor que una barca. ¿Cuál es mayor? | Un barco grande é maior ca unha barca. Cal é maior?
+passenger | lugar | ship | t | The passenger rides on the ship. Find the passenger. | El pasajero viaja en el barco. Busca al pasajero. | O pasaxeiro viaxa no barco. Busca o pasaxeiro.
+engine | partes | ship | c | The ship has an engine. Go brrr, engine! | El barco tiene motor. ¡Haz brrr como él! | O barco ten motor. Fai brrr coma el!
+water | accion | fish | t | Fish swim in the water. Touch the water. | Los peces nadan en el agua. Toca el agua. | Os peixes nadan na auga. Toca a auga.
+floating boat | lugar | sea | t | A floating boat stays on the sea. Find it. | Un barco flotante se queda en el mar. Búscalo. | Un barco flotante queda no mar. Búscao.
+sailing | lugar | sea | c | We go sailing on the sea. Rock, rock! | Vamos a navegar por el mar. ¡Balancéate! | Imos navegar polo mar. Abanéate!
+# 2_3.febreiro.s1
+furry | sensacion | cat | t | A furry cat is soft to touch. Who is furry? | Un gato peludo es suave. ¿Quién es peludo? | Un gato peludo é suave. Quen é peludo?
+animal | tipo | dog | t | A dog is an animal. Touch an animal. | El perro es un animal. Toca un animal. | O can é un animal. Toca un animal.
+spotted | partes | dog | t | This dog is spotted all over. Which one is spotted? | Este perro tiene lunares. ¿Cuál tiene lunares? | Este can ten lunares. Cal ten lunares?
+paw | partes | cat | t | The cat has a soft paw. Find the paw. | El gato tiene una pata suave. Busca la pata. | O gato ten unha pata suave. Busca a pata.
+pounce | accion | cat | c | A cat can pounce. Pounce like a cat! | El gato sabe abalanzarse. ¡Abalánzate como él! | O gato sabe abalanzarse. Abalánzate coma el!
+furry | sensacion | hat | c | This hat is furry and warm. Stroke your head! | Este gorro es peludo y abriga. ¡Acaríciate la cabeza! | Este gorro é peludo e abriga. Acaríciate a cabeza!
+animal | tipo | fish | t | A fish is an animal too. Which is an animal? | El pez también es un animal. ¿Cuál es animal? | O peixe tamén é un animal. Cal é animal?
+spotted | partes | mask | c | Our mask is spotted. Hands on your face! | La máscara tiene lunares. ¡Manos a la cara! | A máscara ten lunares. Mans á cara!
+# 2_3.febreiro.s2
+peer | accion | mask | c | We peer out of the mask. Peer like this! | Toca asomarse a mirar por la máscara. ¡Asómate! | Toca asomarse a ver pola máscara. Asómate!
+leafy jungle | contiene | monkey | t | A monkey plays in the leafy jungle. Find it. | Un mono juega en la selva frondosa. Búscala. | Un mono xoga na selva frondosa. Búscaa.
+lion | contrario | snake | t | A lion has legs, snakes not. Find the lion. | El león tiene patas, la serpiente no. Busca el león. | O león ten patas, a serpe non. Busca o león.
+snake | lugar | tree | t | A snake hangs from the tree. Which is the snake? | Una serpiente cuelga del árbol. ¿Cuál es la serpiente? | Unha serpe colga da árbore. Cal é a serpe?
+banana | accion | monkey | t | The monkey eats a banana. Touch the banana. | El mono come un plátano. Toca el plátano. | O mono come un plátano. Toca o plátano.
+# 2_3.febreiro.s3
+polar bear | lugar | snow | t | The polar bear sleeps in the snow. Who sleeps? | El oso polar duerme en la nieve. ¿Quién duerme? | O oso polar dorme na neve. Quen dorme?
+penguin | lugar | ice | t | A penguin stands on the ice. Touch the penguin. | El pingüino está sobre el hielo. Toca el pingüino. | O pingüín está sobre o xeo. Toca o pingüín.
+waddle along | accion | penguin | c | The penguin can waddle along. Waddle like that! | El pingüino camina bamboleándose. ¡Bambolea tú! | O pingüín camiña bambeando. Bambea ti!
+polar bear | protege | cold | t | The polar bear likes the cold. Find the polar bear. | Al oso polar le gusta el frío. Búscalo. | Ao oso polar gústalle o frío. Búscao.
+snow | sensacion | cold | t | The snow is soft and cold. Which is snow? | La nieve es blanda y fría. ¿Cuál es nieve? | A neve é branda e fría. Cal é neve?
+bear | accion | fish | t | The bear can catch a fish. Touch the bear. | El oso sabe coger un pez. Toca el oso. | O oso sabe coller un peixe. Toca o oso.
+fish | lugar | ice | t | A fish swims under the ice. Find the fish. | Un pez nada bajo el hielo. Busca el pez. | Un peixe nada baixo o xeo. Busca o peixe.
+# 2_3.febreiro.s4
+horse | accion | parade | t | The horse walks in the parade. Touch the horse. | El caballo va en el desfile. Toca el caballo. | O cabalo vai no desfile. Toca o cabalo.
+zebra | tipo | horse | t | A zebra looks like a horse. Find the zebra. | La cebra se parece a un caballo. Busca la cebra. | A cebra parécese a un cabalo. Busca a cebra.
+giraffe | contrario | duck | t | A giraffe is tall, a duck small. Who is tall? | La jirafa es alta, el pato pequeño. ¿Quién es alto? | A xirafa é alta, o pato pequeno. Quen é alto?
+hippo | contrario | monkey | t | A hippo is bigger than a monkey. Who is bigger? | El hipopótamo es más grande que el mono. ¿Quién es más grande? | O hipopótamo é máis grande ca o mono. Quen é máis grande?
+flap wings | accion | duck | c | Ducks flap wings by the pond. Flap your arms! | El pato sabe batir las alas. ¡Bate los brazos! | O pato sabe bater as ás. Bate os brazos!
+dressed up | accion | parade | c | We are dressed up for the parade. Turn around! | Vamos disfrazados al desfile. ¡Date la vuelta! | Imos disfrazados ao desfile. Dá a volta!
+zebra | accion | drum | t | The zebra marches to the drum. Who is marching? | La cebra marcha al son del tambor. ¿Quién marcha? | A cebra marcha ao son do tambor. Quen marcha?
+# 2_3.marzo.s1
+round | partes | ball | t | A ball is round. Which one is round? | La pelota es redonda. ¿Cuál es redonda? | A pelota é redonda. Cal é redonda?
+shape | tipo | circle | t | A circle is a shape. Touch a shape. | El círculo es una forma. Toca una forma. | O círculo é unha forma. Toca unha forma.
+trace around | accion | square | c | We trace around the square. Draw it with fingers! | Vamos a repasar el borde del cuadrado. ¡Con el dedo! | Imos repasar o bordo do cadrado. Co dedo!
+round | partes | drum | t | The top of a drum is round. Find round. | El tambor es redondo por arriba. Busca redondo. | O tambor é redondo por arriba. Busca redondo.
+shape | tipo | star | t | A star is a pointed shape. Touch that shape. | La estrella es una forma con puntas. Toca esa forma. | A estrela é unha forma con puntas. Toca esa forma.
+ball | contrario | box | t | A ball rolls, a box stays. Touch the ball. | La pelota rueda, la caja no. Toca la pelota. | A pelota roda, a caixa non. Toca a pelota.
+# 2_3.marzo.s2
+lemon | color | yellow | t | A lemon is yellow like the sun. Touch the lemon. | El limón es amarillo como el sol. Tócalo. | O limón é amarelo coma o sol. Tócao.
+coconut | contrario | strawberry | t | A coconut is hard, a strawberry soft. Which is hard? | El coco es duro, la fresa blanda. ¿Cuál es duro? | O coco é duro, o amorodo brando. Cal é duro?
+pear | tipo | apple | t | Apples are round, pears not. Touch the pear. | La pera no es redonda como la manzana. Toca la pera. | A pera non é redonda coma a mazá. Toca a pera.
+red | color | apple | t | This apple is red. Which one is red? | Esta manzana es roja. ¿Cuál es roja? | Esta mazá é vermella. Cal é vermella?
+banana | color | yellow | t | A banana has a yellow skin. Find the banana. | El plátano tiene la piel amarilla. Búscalo. | O plátano ten a pel amarela. Búscao.
+yellow | color | circle | t | A yellow circle, like the sun. What is yellow? | Un círculo amarillo, como el sol. ¿Qué es amarillo? | Un círculo amarelo, coma o sol. Que é amarelo?
+slice | accion | banana | c | With a grown up, slice the banana. Slice! | Con un mayor, a cortar el plátano. ¡Corta de mentira! | Cun maior, a cortar o plátano. Corta de mentira!
+lemon | contrario | orange | t | Lemons are not oranges. Show me the lemon. | El limón no es una naranja. Enséñame el limón. | O limón non é unha laranxa. Amósame o limón.
+coconut | partes | circle | t | A coconut looks like a brown circle. Touch it. | El coco parece un círculo marrón. Tócalo. | O coco parece un círculo marrón. Tócao.
+# 2_3.marzo.s3
+bounce | accion | ball | c | A ball can bounce. Bounce like a ball! | La pelota sabe botar. ¡Bota como ella! | A pelota sabe botar. Bota coma ela!
+throw | accion | ball | t | We throw the ball up high. Who can throw? | Vamos a lanzar la pelota arriba. ¿Quién lanza? | Imos lanzar a pelota arriba. Quen lanza?
+catch | accion | teddy | c | I throw teddy, and you catch him. Catch! | Lanzo el peluche para que lo atrapes. ¡Atrápalo! | Lanzo o peluche para que o atrapes. Atrápao!
+kick | accion | ball | c | With one foot we kick the ball. Kick now! | Con el pie, patada a la pelota. ¡Da la patada! | Co pé, patada á pelota. Dá a patada!
+small | contrario | big | t | A small box, a big box. Which is small? | Una caja pequeña, otra grande. ¿Cuál es pequeña? | Unha caixa pequena, outra grande. Cal é pequena?
+hollow | partes | box | t | This box is all hollow. What is hollow? | La caja está toda hueca. ¿Qué está hueco? | A caixa está toda oca. Que está oco?
+bounce | contrario | blocks | t | A ball can bounce, blocks do not. Who bounces? | La pelota bota y los bloques no. ¿Quién bota? | A pelota bota e os bloques non. Quen bota?
+# 2_3.marzo.s4
+juice | accion | apple | t | We squeeze an apple for juice. Touch the juice. | De la manzana sale zumo. Toca el zumo. | Da mazá sae zume. Toca o zume.
+tomato | color | red | t | A ripe tomato is red. Find the tomato. | El tomate maduro es rojo. Busca el tomate. | O tomate maduro é vermello. Busca o tomate.
+pea | color | green | t | A pea is small and green. Which is a pea? | El guisante es pequeño y verde. ¿Cuál es? | O chícharo é pequeno e verde. Cal é?
+onion | lugar | plate | t | The onion is on the plate. Touch the onion. | La cebolla está en el plato. Toca la cebolla. | A cebola está no prato. Toca a cebola.
+red | color | tomato | t | This tomato is very red. What is red? | Este tomate está bien rojo. ¿Qué es rojo? | Este tomate está ben vermello. Que é vermello?
+say please | accion | cake | c | For some cake, we say please. Hands together! | Para pedir tarta, por favor. ¡Junta las manos! | Para pedir torta, por favor. Xunta as mans!
+juice | contrario | milk | t | Milk is white, apple juice not. Find the juice. | La leche es blanca, el zumo no. Busca el zumo. | O leite é branco, o zume non. Busca o zume.
+# 2_3.abril.s1
+wake | accion | flower | c | In spring the flower will wake. Wake up slowly! | La flor va a despertar. ¡Despierta despacio! | A flor vai espertar. Esperta amodo!
+spring | contiene | flower | t | Spring brings the flower. Touch spring. | La primavera trae flores. Toca la primavera. | A primavera trae flores. Toca a primavera.
+lie | lugar | grass | c | We lie on the soft grass. Lie down! | Toca tumbarse en la hierba. ¡Túmbate! | Toca deitarse na herba. Déitate!
+sun | sensacion | yellow | t | The sun is yellow and warm. Find the sun. | El sol es amarillo y calienta. Busca el sol. | O sol é amarelo e quenta. Busca o sol.
+wake | accion | sun | t | The sun is up, we wake. Who can wake? | Con el sol vamos a despertar. ¿Quién despierta? | Co sol imos espertar. Quen esperta?
+spring | accion | bee | t | In spring the bee buzzes. Which one is spring? | En primavera zumba la abeja. ¿Cuál es primavera? | En primavera zoa a abella. Cal é primavera?
+lie | accion | sun | c | We lie down in the sun. Close your eyes! | Toca tumbarse al sol. ¡Cierra los ojos! | Toca deitarse ao sol. Pecha os ollos!
+green | color | grass | t | The grass is green. What is green? | La hierba es verde. ¿Qué es verde? | A herba é verde. Que é verde?
+sun | accion | grass | t | The grass likes the sun. Touch the sun. | A la hierba le gusta el sol. Toca el sol. | Á herba gústalle o sol. Toca o sol.
+# 2_3.abril.s2
+swan | tipo | bird | t | A swan is a big bird. Point to the swan. | El cisne es un pájaro grande y blanco. Señala el cisne. | O cisne é un paxaro grande e branco. Sinala o cisne.
+sing | accion | bird | t | The bird likes to sing. Who is singing? | Al pájaro le gusta cantar. ¿Quién canta? | Ao paxaro gústalle cantar. Quen canta?
+wing | partes | bird | t | A bird lifts one wing. Find the wing. | El pájaro levanta un ala. Busca el ala. | O paxaro ergue unha á. Busca a á.
+listen | accion | bird | c | Shh, we listen to the bird. Hands on ears! | Chis, a escuchar al pájaro. ¡Manos a las orejas! | Chis, a escoitar o paxaro. Mans nas orellas!
+feathered | partes | wings | t | His wings are feathered and soft. Which is feathered? | Las alas tienen plumas. ¿Quién está emplumado? | As ás teñen plumas. Quen está emplumado?
+swan | lugar | grass | t | The swan sits on the grass. Touch the swan. | El cisne descansa en la hierba. Toca el cisne. | O cisne descansa na herba. Toca o cisne.
+sing | lugar | tree | c | Birds sing in the tree. Tweet like them! | Los pájaros van a cantar al árbol. ¡Pía como ellos! | Os paxaros van cantar á árbore. Pía coma eles!
+wing | accion | fly | c | A bird can fly with each wing. Flap, flap! | Cada ala ayuda a volar. ¡Bate los brazos! | Cada á axuda a voar. Bate os brazos!
+# 2_3.abril.s3
+shh | accion | baby | c | Shh, the baby can sleep. Shh with me! | Chis, el bebé duerme. ¡Chis conmigo! | Chis, o bebé dorme. Chis comigo!
+talk | contrario | sleep | c | We do not talk in our sleep. Talk softly! | No vamos a hablar dormidos. ¡Habla suave! | Non imos falar durmidos. Fala suave!
+quietly | accion | bed | c | By the bed we walk quietly. Tiptoe! | Junto a la cama vamos bajito. ¡De puntillas! | Xunto á cama imos baixiño. Nas puntas!
+quiet | contrario | drum | t | The baby is quiet, the drum loud. Who is quiet? | El bebé está callado, el tambor no. ¿Quién está callado? | O bebé está calado, o tambor non. Quen está calado?
+whisper | contrario | loud | c | A whisper is not loud. Whisper to me! | Susurrar no es gritar. ¡Susúrrame! | Musitar non é berrar. Musítame!
+shh | accion | bird | c | Shh, the bird is singing. Finger to lips! | Chis, que canta el pájaro. ¡Dedo en los labios! | Chis, que canta o paxaro. Dedo nos beizos!
+# 2_3.abril.s4
+chicken | accion | egg | t | A chicken lays an egg. Touch the chicken. | La gallina pone un huevo. Toca la gallina. | A galiña pon un ovo. Toca a galiña.
+mother | accion | baby | t | A mother holds her baby. Who is the mother? | La madre abraza a su bebé. ¿Quién es? | A nai abraza o seu bebé. Quen é a nai?
+little | contrario | tree | t | A little bird, a big tree. Which is little? | Un pájaro pequeñito, un árbol grande. ¿Cuál es pequeñito? | Un paxaro pequeniño, unha árbore grande. Cal é pequeniño?
+keep warm | protege | egg | c | Keep warm, little egg, under the hen. Cuddle! | La gallina puede mantener caliente el huevo. ¡Acurrúcate! | A galiña pode manter quente o ovo. Acochíñate!
+bird | accion | egg | t | A bird sits on its egg. Find the bird. | El pájaro está sobre su huevo. Busca el pájaro. | O paxaro está sobre o seu ovo. Busca o paxaro.
+tree | contiene | bird | t | A bird is in the tree. Where is the tree? | Un pájaro está en el árbol. ¿Dónde está? | Un paxaro está na árbore. Onde está a árbore?
+chicken | tipo | chick | t | A chick grows into a chicken. Find the chicken. | El pollito crece y es gallina. Busca la gallina. | O pito medra e é galiña. Busca a galiña.
+mother | accion | chick | t | The mother hen wants her chick. Touch the mother. | La madre gallina busca al pollito. Toca la madre. | A nai galiña busca o pito. Toca a nai.
+little | contrario | hen | t | The chick is little, the hen big. Who's little? | El pollito es pequeñito, la gallina grande. ¿Quién? | O pito é pequeniño, a galiña grande. Quen?
+hen | lugar | tree | t | The hen sits under the tree. Which is the hen? | La gallina está bajo el árbol. ¿Cuál es? | A galiña está baixo a árbore. Cal é?
+# 2_3.maio.s1
+rub | accion | soap | c | We rub our hands with soap. Rub, rub! | Vamos a frotar las manos con jabón. ¡Frota! | Imos fregar as mans con xabón. Frega!
+skin | partes | hands | c | Your hands have soft skin. Stroke your skin! | Tus manos tienen la piel suave. ¡Acaríciala! | As túas mans teñen a pel suave. Acaríñaa!
+by myself | accion | wash | c | I can wash by myself. Wash your face! | Ya me lavo yo solo. ¡Lávate la cara! | Xa me lavo eu só. Lava a cara!
+towel | accion | hands | t | A towel dries your hands. Touch the towel. | La toalla seca las manos. Toca la toalla. | A toalla seca as mans. Toca a toalla.
+rub | accion | towel | c | Rub your face with the towel. Rub softly! | Toca frotar la cara con la toalla. ¡Suave! | Toca fregar a cara coa toalla. Suaviño!
+skin | accion | water | c | Water makes your skin wet. Shake your hands! | El agua moja tu piel. ¡Sacude las manos! | A auga molla a túa pel. Sacode as mans!
+by myself | accion | clean | c | I get clean by myself. Point to you! | Yo solo quedo limpio. ¡Señálate! | Eu só quedo limpo. Sinálate!
+# 2_3.maio.s2
+tooth | partes | mouth | t | A tooth is in your mouth. Touch the tooth. | El diente está en la boca. Toca el diente. | O dente está na boca. Toca o dente.
+toothpaste | lugar | toothbrush | t | Toothpaste goes on the toothbrush. Find the toothpaste. | La pasta de dientes va en el cepillo. Busca la pasta. | A pasta de dentes vai no cepillo. Busca a pasta.
+open | accion | mouth | c | We open wide to brush. Open your mouth! | Para cepillar toca abrir. ¡Abre la boca! | Para cepillar toca abrir. Abre a boca!
+sparkly teeth | accion | brush | c | We brush for sparkly teeth. Show your teeth! | Cepillados, dientes brillantes. ¡Enseña los dientes! | Cepillados, dentes brillantes. Ensina os dentes!
+tooth | accion | brush | c | The brush cleans each tooth. Brush, brush! | El cepillo limpia cada diente. ¡Cepilla! | O cepillo limpa cada dente. Cepilla!
+toothbrush | accion | teeth | t | A toothbrush cleans your teeth. Which is the toothbrush? | El cepillo limpia los dientes. ¿Cuál es? | O cepillo limpa os dentes. Cal é?
+# 2_3.maio.s3
+toy boat | lugar | pool | t | The toy boat floats in the pool. Touch it. | El barquito flota en la piscina. Tócalo. | O barquiño aboia na piscina. Tócao.
+pool | contiene | water | t | The pool is full of water. Find the pool. | La piscina está llena de agua. Búscala. | A piscina está chea de auga. Búscaa.
+drink | accion | cup | c | We drink from a cup. Sip, sip! | Vamos a beber del vaso. ¡Sorbito, sorbito! | Imos beber do vaso. Sorbiño, sorbiño!
+swim | accion | duck | t | The duck likes to swim. Who can swim? | Al pato le gusta nadar. ¿Quién nada? | Ao pato gústalle nadar. Quen nada?
+toy boat | accion | splash | t | A splash rocks the toy boat. Which is it? | Al salpicar se mueve el barquito. ¿Cuál es? | Ao salpicar móvese o barquiño. Cal é?
+pool | lugar | duck | t | A duck swims in the pool. Where is the pool? | Un pato nada en la piscina. ¿Dónde está? | Un pato nada na piscina. Onde está a piscina?
+# 2_3.maio.s4
+clothes | contiene | socks | t | Socks are clothes for your feet. Touch the clothes. | Los calcetines son ropa. Toca la ropa. | Os calcetíns son roupa. Toca a roupa.
+dirty | contrario | wash | t | Dirty socks go in the wash. Which are dirty? | Lo sucio va a lavar. ¿Qué está sucio? | O sucio vai lavar. Que está sucio?
+shirt | accion | sun | t | The wet shirt dries in the sun. Touch the shirt. | La camisa mojada seca al sol. Toca la camisa. | A camisa mollada seca ao sol. Toca a camisa.
+t-shirt | tipo | shirt | t | A t-shirt is a soft shirt. Find it. | La camiseta es más blanda que la camisa. Búscala. | A camiseta é máis branda ca a camisa. Búscaa.
+clothes | accion | soap | c | Soap and water wash our clothes. Rub, rub! | Con jabón se lava la ropa. ¡Frota, frota! | Con xabón lávase a roupa. Frega, frega!
+dirty | contrario | dry | c | Clean and dry, not dirty. Shake your hands! | Limpio y seco, no sucio. ¡Sacude las manos! | Limpo e seco, non sucio. Sacode as mans!
+# 2_3.xuno.s1
+sail | accion | boat | c | A boat can sail. Sail with your hands! | El barco sabe navegar. ¡Navega con las manos! | O barco sabe navegar. Navega coas mans!
+river | accion | sea | t | The river runs to the sea. Touch the river. | El río corre hasta el mar. Toca el río. | O río corre ata o mar. Toca o río.
+flag | lugar | boat | t | The boat has a flag. Find the flag. | El barco lleva una bandera. Busca la bandera. | O barco leva unha bandeira. Busca a bandeira.
+coast | lugar | sea | t | The coast is by the sea. Which is coast? | La costa está junto al mar. ¿Cuál es? | A costa está xunto ao mar. Cal é?
+choppy | contrario | float | c | On choppy water, boats float and bob. Bob! | Con mar picado, el barco salta. ¡Muévete así! | Con mar picado, o barco salta. Móvete así!
+sail | lugar | river | t | We sail down the river. Who can sail? | Vamos a navegar por el río. ¿Quién navega? | Imos navegar polo río. Quen navega?
+# 2_3.xuno.s2
+beach | contiene | sand | t | The beach is full of sand. Touch the beach. | La playa está llena de arena. Toca la playa. | A praia está chea de area. Toca a praia.
+sunny | sensacion | hat | t | It is sunny, so get a hat. Which is sunny? | Está soleado: coge el gorro. ¿Cuál está soleado? | Vai soleado: colle o gorro. Cal está soleado?
+swimming | lugar | sea | c | We go swimming in the sea. Splash your arms! | Vamos al mar a hacer natación. ¡Mueve los brazos! | Imos ao mar facer natación. Move os brazos!
+beach | accion | spade | t | Take your spade to the beach. Touch the beach. | Coge la pala, vamos a la playa. Toca la playa. | Colle a pa, imos á praia. Toca a praia.
+shell | lugar | sand | t | A shell hides in the sand. Find the shell. | Una concha se esconde en la arena. Búscala. | Unha cuncha agóchase na area. Búscaa.
+sunny | accion | sun | t | The sun makes it sunny. Which is sunny? | Con sol está soleado. ¿Cuál está soleado? | Con sol está soleado. Cal está soleado?
+# 2_3.xuno.s3
+treasure | lugar | box | t | The treasure sleeps in a box. Touch the treasure. | El tesoro duerme en una caja. Toca el tesoro. | O tesouro dorme nunha caixa. Toca o tesouro.
+find | accion | crab | c | We look and find a little crab. Find it! | A buscar y encontrar un cangrejo. ¡Señala! | A buscar e atopar un cangrexo. Sinala!
+gold | color | star | t | This star is gold and shiny. Which is gold? | Esta estrella es de oro y brilla. ¿Cuál? | Esta estrela é de ouro e brilla. Cal?
+jellyfish | lugar | sea | t | A jellyfish floats in the sea. Find the jellyfish. | La medusa flota en el mar. Busca la medusa. | A augamar aboia no mar. Busca a augamar.
+ridged | partes | shell | t | This shell is ridged with lines. Which is ridged? | Esta concha tiene rayas que se notan. ¿Cuál tiene estrías? | Esta cuncha ten raias que se notan. Cal ten raias?
+treasure | lugar | sand | t | The treasure hides under the sand. Find the treasure. | El tesoro está bajo la arena. Busca el tesoro. | O tesouro está baixo a area. Busca o tesouro.
+# 2_3.xuno.s4
+bye | accion | friend | c | Bye, friend, bye! Wave your hand! | ¡Adiós, amigo, adiós! ¡Mueve la mano! | Adeus, amigo, adeus! Move a man!
+holiday | lugar | sea | t | On holiday we see the sea. Who's on holiday? | De vacaciones vemos el mar. ¿Quién está de vacaciones? | De vacacións vemos o mar. Quen está de vacacións?
+wave goodbye | accion | hat | c | Take your hat and wave goodbye. Wave now! | Coge el gorro para decir adiós. ¡Agita la mano! | Colle o gorro para acenar. Acena coa man!
+sunny day | necesita | sun | t | A sunny day has a big sun. Touch it. | Un día de sol tiene un gran sol. Tócalo. | Un día de sol ten un gran sol. Tócao.
+bye | accion | summer | c | Bye, summer! It is autumn now. Blow a kiss! | ¡Adiós, verano! Ya es otoño. ¡Lanza un beso! | Adeus, verán! Xa é outono. Lanza un bico!
+summer | contiene | ice cream | t | In summer we have ice cream. Touch summer. | En verano tomamos helado. Toca el verano. | No verán tomamos xeado. Toca o verán.
+holiday | accion | shell | t | On holiday we find a shell. Which is holiday? | De vacaciones encontramos una concha. ¿Cuáles son vacaciones? | De vacacións atopamos unha cuncha. Cales son vacacións?

@@ -938,7 +938,6 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         feitoHoxe: xogo?.xogouHoxe(agora) ?? false,
                         empezar: lang == AppLanguage.gl ? 'Empezar' : 'Empezar',
                         onNodo: abrir,
-                        escena: escenaHoxe,
                         language: lang,
                         audioService: widget.audioService,
                         lua: xogo == null

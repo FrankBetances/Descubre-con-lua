@@ -3,4 +3,7 @@
 # F-20261221-2: una tarea cada vez. El commit tiene que nombrar la orden
 # «En curso:» de docs/PENDIENTES.md, y esa orden no cambia hasta estar cumplida.
 raiz="$(git rev-parse --show-toplevel)"
+# F-20261222-3: ninguna cita de Frank que él no haya escrito, y ninguna orden
+# cumplida sin que él la haya visto.
+python3 "$raiz/tools/frenos_frank.py" --commit || exit 1
 exec python3 "$raiz/tools/check_tarea_en_curso.py" --mensaje "$1"

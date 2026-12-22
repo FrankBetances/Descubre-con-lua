@@ -244,5 +244,17 @@ void main() {
         contains('playAsset:${tiptoe.audioAssetPath}'),
       );
     });
+
+    test('la h de hands suena j en castellano y h en gallego', () {
+      String f(String en, {bool gl = false}) =>
+          PhoneticVisemeLexicon.approximatePhonetic(en, galego: gl);
+      expect(f('happy hands'), 'jápi jands');
+      expect(f('happy hands', gl: true), 'hápi hands');
+      expect(f('horizon').startsWith('j'), isTrue);
+      expect(f('jelly').startsWith('y'), isTrue);
+      expect(f('Where are you?'), 'uér ar yu');
+      expect(f('cake'), 'kéik');
+      expect(f('slide'), 'sláid');
+    });
   });
 }

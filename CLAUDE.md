@@ -28,6 +28,8 @@ Las dictó Frank el 19/11/2026: «es obligatorio en todos los sentidos siempre h
 
 9. **R-DEFECTO.** En cuanto Claude Code mide o ve un defecto de lo que Frank pidió, lo apunta en `docs/DEFECTOS_ABIERTOS.md` y se lo dice a Frank en la primera línea, antes de hacer nada más. Nada se sube a main con un defecto conocido: `tools/subir_a_main.sh` se para mientras quede una línea abierta (F-20261217-5).
 
+10. **R-CAPTURA.** Código, captura y build, en ese orden. Primero se trabaja en código. Cuando está terminado, Frank ve una captura de la app que demuestra que funciona, y solo después sale el build; si el build falla, se repara. El trabajo se demuestra con la captura, no con más pruebas. Manda sobre R-MAIN: sin esa captura y el permiso de Frank, main no se toca, y solo Frank da una orden por cumplida. La dictó Frank el 22/12/2026: «De ahora en adelante primero se trabaja en código, cuando termines antes del lanzar el build quiero ver una captura que me demuestre que el trabajo está hecho» y «se acabó mil pruebas de mierda». Freno: `tools/frenos_frank.py` (hooks de git, `tools/gates.sh` y los flujos que compilan) y `docs/VISTO_BUENO.md` (F-20261222-3).
+
 Blindaje: `.claude/hooks/blindaje.py` impide a Claude Code escribir en `.claude/` (hooks, settings, estado). Los frenos solo los cambia Frank.
 
 ## R∞ · REGLA SUPREMA · LA ORDEN LITERAL, SUS CRITERIOS ESCRITOS ANTES Y PROHIBIDO SIMULAR

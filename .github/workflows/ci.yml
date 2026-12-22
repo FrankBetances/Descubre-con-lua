@@ -154,6 +154,17 @@ jobs:
       - name: Generated content is up to date
         run: bash tools/generadores_al_dia.sh
 
+      # F-20261222-3: sin la captura vista y el sí de Frank para este código,
+      # este run comprueba y no compila nada para el móvil.
+      - name: Permiso de Frank para compilar
+        timeout-minutes: 1
+        run: |
+          if python3 tools/frenos_frank.py --build; then
+            echo 'PERMISO_BUILD=si' >> "$GITHUB_ENV"
+          else
+            echo 'Sin permiso de Frank: solo comprobaciones, ningún build.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       # ffmpeg es lo que MIDE las grabaciones en check_voice_levels.py. Sin él
       # ese gate se saltaba y devolvía 0: salía PASS en el resumen sin haber
       # abierto un solo fichero. Un gate que informa de verde sin comprobar nada
@@ -170,6 +181,7 @@ jobs:
       # intentos; si una copia queda a medias, se quita y se vuelve a bajar.
       # La versión es la que pide `flutter.ndkVersion` en Flutter 3.47.9.
       - name: Instalar el NDK (con reintentos)
+        if: env.PERMISO_BUILD == 'si'
         timeout-minutes: 20
         run: |
           ndk=28.2.13676358
@@ -196,7 +208,7 @@ jobs:
       # —está en .gitignore— y cae a la clave de depuración si no existe, así
       # que aquí no hay que parchear ningún Gradle.
       - name: Escribir la clave de firma desde los secrets
-        if: env.HAS_SIGNING_SECRETS == 'true'
+        if: (env.HAS_SIGNING_SECRETS == 'true') && env.PERMISO_BUILD == 'si'
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 }}
           STORE_PASSWORD: ${{ secrets.ANDROID_RELEASE_STORE_PASSWORD }}
@@ -218,14 +230,14 @@ jobs:
           echo "Keystore de release escrito y verificado."
 
       - name: Run the gates
-        run: ./tools/gates.sh
+        run: ./tools/gates.sh ${{ env.PERMISO_BUILD != 'si' && '--fast' || '' }}
 
       # El APK que firma la clave de depuración es indistinguible a simple vista
       # del que firma la de release, y Play lo rechaza en la subida, no antes.
       # Esto lo dice en el resumen del run, sobre el artefacto, no sobre la
       # configuración: es la misma idea que el gate de permisos.
       - name: Comprobar con qué clave va firmado
-        if: always()
+        if: always() && env.PERMISO_BUILD == 'si'
         run: |
           set -uo pipefail
           apk=build/app/outputs/flutter-apk/app-release.apk
@@ -269,7 +281,7 @@ jobs:
       # de lo que dice la política de privacidad y el formulario de Seguridad de
       # los datos de Play Console, y vale la pena tenerlo también en un run rojo.
       - name: Publicar los permisos del APK de release
-        if: always()
+        if: always() && env.PERMISO_BUILD == 'si'
         run: |
           apk=build/app/outputs/flutter-apk/app-release.apk
           if [ -f "$apk" ]; then
@@ -287,13 +299,13 @@ jobs:
       # secrets de firma no se genera: un AAB con la clave de depuración no se
       # puede subir a ningún sitio, así que solo sería un fichero que engaña.
       - name: Compilar el AAB firmado
-        if: env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')
+        if: (env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')) && env.PERMISO_BUILD == 'si'
         run: flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
 
       # `retention-days` recorta la retención del repositorio SOLO hacia abajo.
       # El AAB se sube a Play Console el mismo día que se compila.
       - name: Subir el AAB
-        if: env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')
+        if: (env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')) && env.PERMISO_BUILD == 'si'
         uses: actions/upload-artifact@v4
         with:
           name: android-aab
@@ -309,7 +321,7 @@ jobs:
       # puesto para que el día que se active la minificación no haya que
       # acordarse de añadirlo — que es justo cuando hace falta y nadie se acuerda.
       - name: Subir el mapa de R8
-        if: env.HAS_SIGNING_SECRETS == 'true'
+        if: (env.HAS_SIGNING_SECRETS == 'true') && env.PERMISO_BUILD == 'si'
         uses: actions/upload-artifact@v4
         with:
           name: android-mapping
@@ -335,7 +347,7 @@ jobs:
       # empaquetaba. Ahora el AAB va en su paso y el demonio se para antes y
       # después. Memoria y disco quedan escritos en el registro.
       - name: Compilar el AAB para comprobarlo
-        if: always()
+        if: always() && env.PERMISO_BUILD == 'si'
         timeout-minutes: 15
         run: |
           set -euo pipefail
@@ -351,7 +363,7 @@ jobs:
       # comprueba en cada run, no solo en main: mira que el paquete lleve las
       # mismas grabaciones que assets/voice_pack/ y mide con bundletool lo que descarga un móvil.
       - name: Comprobar el paquete de voz y el tamaño de descarga
-        if: always()
+        if: always() && env.PERMISO_BUILD == 'si'
         # F-20261202-1: este paso se colgó tres veces hasta que el job llegó a
         # su límite (en un run bueno tarda un minuto). Ahora no puede colgarse:
         # límite propio, descarga con tiempo máximo y reintento, y bundletool
@@ -392,7 +404,7 @@ jobs:
       # ficheros que admite un APK y no se podía firmar. Este lleva las mismas
       # voces agrupadas. También en rama: un fallo aquí no se descubre en main.
       - name: APK de pruebas con todas las voces
-        if: env.HAS_SIGNING_SECRETS == 'true'
+        if: (env.HAS_SIGNING_SECRETS == 'true') && env.PERMISO_BUILD == 'si'
         timeout-minutes: 15
         run: |
           set -euo pipefail
@@ -413,7 +425,7 @@ jobs:
           echo 'APK de pruebas: uno solo, con todas las voces.' >> "$GITHUB_STEP_SUMMARY"
 
       - name: Subir el APK de release
-        if: always()
+        if: always() && env.PERMISO_BUILD == 'si'
         uses: actions/upload-artifact@v4
         with:
           # Nombre distinto por rama: si la rama y main compartieran nombre, la

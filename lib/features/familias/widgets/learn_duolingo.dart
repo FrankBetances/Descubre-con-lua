@@ -25,7 +25,6 @@ import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import 'paso_escoita.dart';
 import '../../leccions/widgets/lua_pregunta.dart';
-import 'actividad_lua_preguntas.dart';
 
 /// La pantalla «Learn» de duolingo-clone, copiada (O-20261109-5).
 ///
@@ -309,11 +308,6 @@ class CaminoNodos extends StatelessWidget {
   final AppLanguage language;
   final OfflineAudioService? audioService;
 
-  /// O-20261221-10: de 2 a 6 años, la escena de la semana va DENTRO de la
-  /// rueda: la lámina centro y las palabras del día de [actual], con Lúa
-  /// haciendo la pregunta, con la misma animación que Lúa en la rueda de 0-2.
-  final EscenaSemana? escena;
-
   const CaminoNodos({
     super.key,
     required this.etiquetas,
@@ -325,31 +319,7 @@ class CaminoNodos extends StatelessWidget {
     this.preguntas = const [],
     this.language = AppLanguage.es,
     this.audioService,
-    this.escena,
   });
-
-  List<Widget> _actividadesLua(EscenaSemana e, int dia) {
-    final delDia = e.paraElDia(dia);
-    final tramos = repartirPreguntas(delDia.cadena, actividadesLuaDelDia);
-    var desde = 0;
-    return [
-      for (final (i, t) in tramos.indexed)
-        () {
-          final w = ActividadLuaPreguntas(
-            escena: delDia,
-            numero: i + 1,
-            total: tramos.length,
-            preguntas: t,
-            desde: desde,
-            totalCadena: delDia.cadena.length,
-            language: language,
-            audioService: audioService,
-          );
-          desde += t.length;
-          return w;
-        }(),
-    ];
-  }
 
   static double sangria(int i) {
     final c = i % 8;
@@ -375,9 +345,7 @@ class CaminoNodos extends StatelessWidget {
         child: Stack(
           alignment: Alignment.topCenter,
           children: [
-            if (escena != null)
-              const SizedBox.shrink()
-            else if (lua != null && preguntas.isNotEmpty)
+            if (lua != null && preguntas.isNotEmpty)
               Positioned(
                 key: const Key('learn_lua'),
                 left: c.maxWidth / 2 + 6,
@@ -408,18 +376,6 @@ class CaminoNodos extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  if (escena != null)
-                    _EscenaRueda(
-                      escena: escena!,
-                      dia: (actual + 1).clamp(1, 5),
-                      lua: lua,
-                      language: language,
-                      audioService: audioService,
-                    ),
-                  // O-20261221-11: las preguntas del día van dentro de las
-                  // actividades con Lúa, en orden y enteras.
-                  if (escena != null)
-                    ..._actividadesLua(escena!, (actual + 1).clamp(1, 5)),
                   for (var i = 0; i < etiquetas.length; i++)
                     Padding(
                       padding: EdgeInsets.only(top: i == 0 ? 4 : 1),
@@ -453,101 +409,6 @@ class CaminoNodos extends StatelessWidget {
                 ],
               ),
             ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// O-20261221-10: la escena del día DENTRO de la rueda. Lámina centro y
-/// palabras del día a un lado, y Lúa con su globo haciendo la pregunta al
-/// otro. Anima como la rueda de 0-2: entra con [Entrada], la lámina flota con
-/// [Flotar] y Lúa flota y salta a cada pregunta (LuaPregunta).
-class _EscenaRueda extends StatelessWidget {
-  final EscenaSemana escena;
-  final int dia;
-  final Widget? lua;
-  final AppLanguage language;
-  final OfflineAudioService? audioService;
-
-  const _EscenaRueda({
-    required this.escena,
-    required this.dia,
-    required this.lua,
-    required this.language,
-    required this.audioService,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final lang = language;
-    final delDia = escena.paraElDia(dia);
-    final propias = escena.palabrasDelDia(dia);
-    final palabras = propias.isNotEmpty ? propias : delDia.focoConCupo(4);
-    final centro = delDia.palabras[delDia.centro];
-    return Entrada(
-      orden: 0,
-      child: Padding(
-        key: const Key('learn_escena_rueda'),
-        padding: const EdgeInsets.fromLTRB(10, 4, 10, 4),
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Expanded(
-              child: Column(
-                children: [
-                  if (centro?.lamina case final c?)
-                    Flotar(
-                      child: Container(
-                        key: const Key('learn_escena_centro'),
-                        child: LaminaPalabra(
-                          clave: c,
-                          significado: centro!.significado.resolve(lang),
-                          lang: lang,
-                          ancho: 110,
-                        ),
-                      ),
-                    ),
-                  const SizedBox(height: 6),
-                  Wrap(
-                    alignment: WrapAlignment.center,
-                    spacing: 6,
-                    runSpacing: 4,
-                    children: [
-                      for (final p in palabras)
-                        Container(
-                          key: Key('learn_escena_palabra_${p.clave}'),
-                          padding: const EdgeInsets.symmetric(
-                              horizontal: 8, vertical: 3),
-                          decoration: BoxDecoration(
-                            color: Colors.white,
-                            borderRadius: BorderRadius.circular(10),
-                            border: Border.all(color: DuoCores.trilla),
-                          ),
-                          child: Text(
-                            p.en,
-                            style: const TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight.w800,
-                              color: DuoCores.textoVerde,
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                ],
-              ),
-            ),
-            if (lua != null)
-              delDia.cadena.isNotEmpty
-                  ? LuaPregunta(
-                      lua: lua!,
-                      preguntas: delDia.cadena,
-                      language: lang,
-                      audioService: audioService,
-                    )
-                  : SaltoLua(child: lua!),
           ],
         ),
       ),
@@ -710,6 +571,9 @@ class PasoLeccion {
 
   /// O-20261217-3: un paso del diálogo escalonado de Lúa, con su lámina.
   final PasoDialogo? dialogo;
+
+  /// O-20261222-1: con qué otra palabra de la escena se conecta la del paso.
+  final ({String texto, PalabraEscena con})? conexion;
   const PasoLeccion({
     required this.titulo,
     required this.texto,
@@ -718,6 +582,7 @@ class PasoLeccion {
     this.laminas = const [],
     this.escoita,
     this.dialogo,
+    this.conexion,
   });
 }
 
@@ -793,7 +658,12 @@ List<PasoLeccion> pasosDaEscena(
   AppLanguage lang, {
   Leccion? leccion,
   int? cupo,
+  int? dia,
 }) {
+  // O-20261222-1: de 2 a 6 años cada día del círculo abre lo suyo, con la
+  // misma forma que 0 a 2: la escena, sus palabras y sus preguntas.
+  final propias = dia == null ? const <PalabraEscena>[] : e.palabrasDelDia(dia);
+  if (dia != null) e = e.paraElDia(dia);
   final isGl = lang == AppLanguage.gl;
   final xestos = <String, LocalizedString>{
     for (final p in [
@@ -817,7 +687,24 @@ List<PasoLeccion> pasosDaEscena(
     return (clave: c, significado: w.significado.resolve(lang));
   }
 
-  final foco = palabrasDaEscena(e, cupo: cupo);
+  final foco = propias.isEmpty
+      ? palabrasDaEscena(e, cupo: cupo)
+      : [for (final w in propias) w.clave];
+  ({String texto, PalabraEscena con})? conexion(String k) {
+    if (e.dialogo.isEmpty) return null;
+    // Primero la suya, escrita a mano; si no, otra que la nombre.
+    for (final c in [
+      ...e.conexiones.where((c) => c.de == k && c.frase != null),
+      ...e.conexiones,
+    ]) {
+      if (c.de != k && c.a != k) continue;
+      final con = e.palabras[c.de == k ? c.a : c.de];
+      final texto = c.enTexto(e, lang);
+      if (con != null && texto != null) return (texto: texto, con: con);
+    }
+    return null;
+  }
+
   final steam = e.steam?.resolve(lang);
   return [
     PasoLeccion(
@@ -839,9 +726,34 @@ List<PasoLeccion> pasosDaEscena(
               : 'Escucha y repite con gesto',
           texto: xestos[w.en.trim().toLowerCase()]?.resolve(lang) ?? '',
           peza: peza(w),
+          conexion: conexion(k),
         ),
-    // O-20261217-3: de 2 a 6 años, el diálogo escalonado de Lúa en lugar de
-    // las frases de toca tal cosa: ancla en lo que ya sabe, qué es, cómo
+    // Como en 0 a 2: tras las palabras, las preguntas, una por pantalla y
+    // con sus láminas.
+    for (final (i, q) in e.cadena.indexed)
+      PasoLeccion(
+        titulo: isGl
+            ? 'Pregunta ${i + 1} de ${e.cadena.length}'
+            : 'Pregunta ${i + 1} de ${e.cadena.length}',
+        texto: q.esToca
+            ? (isGl
+                ? 'Que toque a lámina que responde.'
+                : 'Que toque la lámina que responde.')
+            : (isGl
+                ? 'Que o faga co corpo ou o busque na casa.'
+                : 'Que lo haga con el cuerpo o lo busque en casa.'),
+        peza: PezaDaLeccion(
+          tipo: 'frase',
+          en: q.en,
+          significado: q.significado,
+        ),
+        laminas: [
+          for (final k in q.esToca ? q.opciones : q.palabras)
+            if (lamina(k) case final l?) l,
+        ],
+      ),
+    // O-20261217-3: de 2 a 6 años, el diálogo escalonado de Lúa tras
+    // las preguntas: ancla en lo que ya sabe, qué es, cómo
     // es, qué hace, qué pasa y por qué, y en casa.
     for (final (i, d) in e.dialogo.indexed)
       PasoLeccion(
@@ -854,29 +766,6 @@ List<PasoLeccion> pasosDaEscena(
           if (lamina(d.lamina) case final l?) l,
         ],
       ),
-    if (e.dialogo.isEmpty)
-      for (final (i, q) in e.cadena.indexed)
-        PasoLeccion(
-          titulo: isGl
-              ? 'Pregunta ${i + 1} de ${e.cadena.length}'
-              : 'Pregunta ${i + 1} de ${e.cadena.length}',
-          texto: q.esToca
-              ? (isGl
-                  ? 'Que toque a lámina que responde.'
-                  : 'Que toque la lámina que responde.')
-              : (isGl
-                  ? 'Que o faga co corpo ou o busque na casa.'
-                  : 'Que lo haga con el cuerpo o lo busque en casa.'),
-          peza: PezaDaLeccion(
-            tipo: 'frase',
-            en: q.en,
-            significado: q.significado,
-          ),
-          laminas: [
-            for (final k in q.esToca ? q.opciones : q.palabras)
-              if (lamina(k) case final l?) l,
-          ],
-        ),
     if (e.repasa.isNotEmpty)
       PasoLeccion(
         titulo: isGl ? 'Repasamos na escena' : 'Repasamos en la escena',
@@ -1341,6 +1230,14 @@ class _PasoVista extends StatelessWidget {
             ],
             const SizedBox(height: 20),
           ],
+          if (paso.conexion case final c?) ...[
+            _ConexionVista(
+              conexion: c,
+              lang: lang,
+              audioService: audioService,
+            ),
+            const SizedBox(height: 16),
+          ],
           if (paso.escena case final e?) ...[
             Entrada(
               orden: 2,
@@ -1379,6 +1276,67 @@ class _PasoVista extends StatelessWidget {
             ),
         ],
       );
+}
+
+/// O-20261222-1: la conexión de la palabra con otra de la misma escena, con la
+/// lámina y la voz de la otra.
+class _ConexionVista extends StatelessWidget {
+  final ({String texto, PalabraEscena con}) conexion;
+  final AppLanguage lang;
+  final OfflineAudioService? audioService;
+  const _ConexionVista({
+    required this.conexion,
+    required this.lang,
+    required this.audioService,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final con = conexion.con;
+    return Row(
+      key: const Key('leccion_paso_conexion'),
+      children: [
+        if (con.lamina case final c?) ...[
+          LaminaPalabra(
+            clave: c,
+            significado: con.significado.resolve(lang),
+            lang: lang,
+            ancho: 88,
+          ),
+          const SizedBox(width: 12),
+        ],
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                conexion.texto,
+                style: const TextStyle(
+                  fontSize: 17,
+                  height: 1.3,
+                  fontWeight: FontWeight.w700,
+                  color: AppTheme.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 6),
+              BotonEscuchar(
+                key: const Key('leccion_conexion_voz'),
+                audioService: audioService,
+                texto: con.en,
+                language: AppLanguage.en,
+                interfaz: lang,
+                style: estiloIngles(con.en, paraNeno: true),
+                comoChip: true,
+                colorChip: DuoCores.verde,
+                descripcion: con.en,
+                significado: con.significado,
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
 }
 
 class _BocaPasoSincronizada extends StatelessWidget {
@@ -1647,7 +1605,13 @@ void abrirLeccionDuolingo(
       de: context,
       builder: (_) => LeccionDuolingoScreen(
         pasos: deEscena != null
-            ? pasosDaEscena(deEscena, language, leccion: leccion, cupo: cupo)
+            ? pasosDaEscena(
+                deEscena,
+                language,
+                leccion: leccion,
+                cupo: cupo,
+                dia: dia,
+              )
             : proxecto != null
                 ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
                 : pasosDoDia(leccion, dia, language,

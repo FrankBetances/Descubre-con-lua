@@ -638,14 +638,13 @@ void main() {
       expect(find.byKey(const Key('learn_empezar')), findsOneWidget);
       expect(find.byKey(const Key('learn_xp')), findsOneWidget);
 
-      // martes: o nodo de hoxe é o segundo. Desde O-20261221-10 a escena e as
-      // súas actividades van dentro da roda, enriba dos nodos: báixase ata el.
+      // martes: o nodo de hoxe é o segundo.
       await tester.ensureVisible(find.byKey(const ValueKey('learn_nodo_1')));
       await tester.pump();
       await tester.tap(find.byKey(const ValueKey('learn_nodo_1')));
       await Pasarela.asentar(tester);
       expect(find.byKey(const Key('leccion_progreso')), findsOneWidget);
-      for (var i = 0; i < 20; i++) {
+      for (var i = 0; i < 40; i++) {
         if (find.byKey(const Key('leccion_fin')).evaluate().isNotEmpty) break;
         await tester.runAsync(() async {
           await tester.tap(find.byKey(const Key('leccion_continuar')));
@@ -1217,35 +1216,30 @@ void main() {
       await Pasarela.asentar(tester);
       await tester.tap(find.byKey(const Key('learn_empezar')));
       await Pasarela.asentar(tester);
-      // O-20261217-1: EMPEZAR abre a escena da semana. Paso 0 = a escena;
-      // logo as 2 palabras do cupo, centro primeiro.
-      final vistas2 = <String>[];
-      await tester.tap(find.byKey(const Key('leccion_continuar')));
-      await Pasarela.asentar(tester);
-      vistas2.add(tester
-          .widget<BotonEscuchar>(find.descendant(
-            of: find.byKey(const Key('leccion_paso')),
-            matching: find.byType(BotonEscuchar),
-          ))
-          .texto);
-      await tester.tap(find.byKey(const Key('leccion_continuar')));
-      await Pasarela.asentar(tester);
-      vistas2.add(tester
-          .widget<BotonEscuchar>(find.descendant(
-            of: find.byKey(const Key('leccion_paso')),
-            matching: find.byType(BotonEscuchar),
-          ))
-          .texto);
+      // O-20261222-1: EMPEZAR abre a actividade do día: a escena e as palabras
+      // dese día, todas (R-3569), sexa cal sexa o cupo.
       final escena = EscenasCurso.fromJson(
         json.decode(
           File('assets/content/escenas/escenas_curso_3_4.json')
               .readAsStringSync(),
         ) as Map<String, dynamic>,
       ).da(toca.dia.mesCalendario, toca.dia.semana)!;
-      expect(vistas2, [
-        for (final k in palabrasDaEscena(escena, cupo: 2))
-          escena.palabras[k]!.en,
-      ]);
+      final doDia = escena.palabrasDelDia(toca.dia.dia);
+      for (final w in doDia) {
+        await tester.tap(find.byKey(const Key('leccion_continuar')));
+        await Pasarela.asentar(tester);
+        expect(
+          tester
+              .widget<BotonEscuchar>(find
+                  .descendant(
+                    of: find.byKey(const Key('leccion_paso')),
+                    matching: find.byType(BotonEscuchar),
+                  )
+                  .first)
+              .texto,
+          w.en,
+        );
+      }
       await tester.tap(find.byKey(const Key('leccion_pechar')));
       await Pasarela.asentar(tester);
 

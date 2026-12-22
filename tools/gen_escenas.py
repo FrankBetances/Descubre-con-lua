@@ -99,7 +99,7 @@ def nombra(k: str, en: str) -> bool:
     """La frase inglesa dice la palabra `k` (también en plural o conjugada).
     Una lámina que la frase no nombra no se enseña (O-20261216-2)."""
     texto = " " + " ".join(re.findall(r"[a-z]+", en.lower().replace("'s", ""))) + " "
-    k = " ".join(re.findall(r"[a-z]+", k.lower()))
+    k = " ".join(re.findall(r"[a-z]+", k.lower().replace("'s", "")))
     formas = {k, k + "s", k + "es", k + "ing", k + "ed", k + "d"}
     if k.endswith("y"):
         formas |= {k[:-1] + "ies", k[:-1] + "ied"}
@@ -242,8 +242,8 @@ def semana_tpr(curso: str, mes: int, semana: int) -> list[dict]:
 # su escena. Para no romper la sesión de cinco minutos se reparten de lunes a
 # jueves igual que la lista TPR (WeeklyTprScheduler.scheduleWeek): cada día la
 # escena suma las palabras de ese día, cada una con su conexión con la escena
-# y su pregunta. Las conexiones y las preguntas de esta capa salen de una
-# plantilla por tipo de palabra, no escritas a mano.
+# y su pregunta, escritas una a una en tools/escenas/dias_<curso>.txt. La que
+# falte sale de un molde y la para tools/check_escenas_sin_plantilla.py.
 DIAS_CON_NOVAS = 4
 
 
@@ -254,6 +254,8 @@ def dias_da_escena(curso: str, esc: dict, propias: list[str], conexiones: list[d
     conectadas = {k for c in conexiones for k in (c["de"], c["a"])}
     preguntadas = {k for p in cadena for k in p["palabras"]}
     centro = esc["centro"]
+    from escenas.dias import escritas, frase
+    escrito = escritas(curso).get(esc["_id"], {})
     dias = []
     for i in range(DIAS_CON_NOVAS):
         trozo = lista[(i * total) // DIAS_CON_NOVAS:((i + 1) * total) // DIAS_CON_NOVAS]
@@ -262,6 +264,27 @@ def dias_da_escena(curso: str, esc: dict, propias: list[str], conexiones: list[d
         for n, w in enumerate(trozo):
             k = clave(w["en"])
             cat = w.get("category", "")
+            a_mano = escrito.get(k) if k not in preguntadas else None
+            if a_mano:
+                conex.append({"de": k, "tipo": a_mano["tipo"], "a": a_mano["con"],
+                              "es": frase(a_mano["es"]), "gl": frase(a_mano["gl"])})
+                conectadas.add(k)
+                q = {l: a_mano[l] for l in ("en", "es", "gl")}
+                q["tipo"] = "toca" if a_mano["modo"] == "t" else "cuerpo"
+                q["palabras"] = [k, a_mano["con"]]
+                if q["tipo"] == "toca":
+                    # Las otras dos láminas nunca son la palabra con la que se
+                    # conecta: también está en la frase y confundiría.
+                    vecinas = [o for o in dict.fromkeys([*ks, *propias])
+                               if o not in (k, a_mano["con"]) and palabra(o)["lamina"]]
+                    rot = n % max(1, len(vecinas))
+                    ops = [k] + (vecinas[rot:] + vecinas[:rot])[:2]
+                    giro = n % 3
+                    q["respuesta"], q["opciones"] = k, ops[giro:] + ops[:giro]
+                _USADAS.add(q["en"].lower())
+                preguntadas.add(k)
+                preg.append({kk: q[kk] for kk in ("tipo", "en", "es", "gl", "palabras", "respuesta", "opciones") if kk in q})
+                continue
             if k not in conectadas:
                 ancla = centro if k != centro else (propias[1] if len(propias) > 1 else centro)
                 if cat == "verb":
@@ -489,6 +512,42 @@ def reforzar(esc: dict, palabra) -> dict:
 
 
 _USADAS: set[str] = set()
+def nucleo_escrito(curso: str, esc: dict, propias: list[str], conexiones: list[dict],
+                   cadena: list[dict], palabra) -> None:
+    """Cambia cada pregunta de molde de la cadena por la suya, escrita a mano en
+    tools/escenas/nucleo_<curso>.txt, y le da a la conexión su frase."""
+    from escenas.dias import es_molde, frase, nucleo
+    lineas = list(nucleo(curso).get(esc["_id"], []))
+    for n, q in enumerate(cadena):
+        if not es_molde(q):
+            continue
+        k = q["respuesta"]
+        i = next((i for i, (p, _) in enumerate(lineas) if p == k), None)
+        if i is None:
+            continue
+        m = lineas.pop(i)[1]
+        nueva = {"tipo": "toca" if m["modo"] == "t" else "cuerpo",
+                 **{l: m[l] for l in ("en", "es", "gl")}, "palabras": [k, m["con"]]}
+        if nueva["tipo"] == "toca":
+            vecinas = [o for o in dict.fromkeys([*propias, *esc["repasa"]])
+                       if o not in (k, m["con"]) and palabra(o)["lamina"]]
+            rot = n % max(1, len(vecinas))
+            ops = [k] + (vecinas[rot:] + vecinas[:rot])[:2]
+            nueva["respuesta"], nueva["opciones"] = k, ops[n % 3:] + ops[:n % 3]
+        cadena[n] = nueva
+        _USADAS.add(nueva["en"].lower())
+        dicho = {"tipo": m["tipo"], "es": frase(m["es"]), "gl": frase(m["gl"])}
+        c = next((c for c in conexiones if {c["de"], c["a"]} == {k, m["con"]}), None)
+        if c is None:
+            # La que solo decía «va con el centro» deja su sitio a la de verdad.
+            c = next((c for c in conexiones if c["tipo"] == "con" and "es" not in c
+                      and {c["de"], c["a"]} == {k, esc["centro"]}), None)
+            if c is None:
+                conexiones.append(c := {})
+            c.update({"de": k, "tipo": m["tipo"], "a": m["con"]})
+        c.update(dicho)
+
+
 _USADAS_DIALOGO: set[str] = set()
 NUEVA_PALABRA = "New word! What do we say?"
 
@@ -603,11 +662,12 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
                         break
             _USADAS.add(preg["en"].lower())
             cadena.append(preg)
+        conexiones = [dict(zip(("de", "tipo", "a"), c.split(">"))) for c in esc["conexiones"]]
+        nucleo_escrito(curso, esc, propias, conexiones, cadena, palabra)
         dialogo = [
             dict(zip(("fase", "palabra", "en", "r_en", "es", "r_es", "gl", "r_gl"), (FASES[n], *paso)))
             for n, paso in enumerate(dialogo_de(curso).get((esc["mes"], esc["semana"]), []))
         ]
-        conexiones = [dict(zip(("de", "tipo", "a"), c.split(">"))) for c in esc["conexiones"]]
         for d in dialogo:
             if d["en"] == NUEVA_PALABRA or d["en"].lower() in _USADAS_DIALOGO:
                 cs = sorted((c for c in conexiones if d["palabra"] in (c["de"], c["a"])),
@@ -622,7 +682,11 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
         usadas = sorted({k for p in cadena for k in p["palabras"]} | set(propias) | set(esc["repasa"])
                         | {d["palabra"] for d in dialogo})
         dias = [] if curso == "curso_0_2" else dias_da_escena(curso, esc, propias, conexiones, cadena, palabra)
-        usadas = sorted(set(usadas) | {k for d in dias for k in d["palabras"]})
+        # También las dos puntas de cada conexión: la app enseña la lámina y la
+        # voz de la otra palabra.
+        usadas = sorted(set(usadas) | {k for d in dias for k in d["palabras"]}
+                        | {k for d in [{"conexiones": conexiones}, *dias]
+                           for c in d["conexiones"] for k in (c["de"], c["a"])})
         tema = temas[(curso, esc["mes"], esc["semana"])]
         out.append({
             "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",

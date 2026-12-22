@@ -22,6 +22,9 @@ if grep -q '^- ' docs/DEFECTOS_ABIERTOS.md; then
   grep '^- ' docs/DEFECTOS_ABIERTOS.md; exit 1
 fi
 
+# F-20261222-3: main lanza los builds; hace falta la captura y el sí de Frank.
+python3 tools/frenos_frank.py --build
+
 git fetch -q origin "$RAMA" main
 if [ "$(git rev-parse "origin/$RAMA")" != "$SHA" ]; then
   echo "ALTO: el commit local no está empujado a origin/$RAMA."; exit 1

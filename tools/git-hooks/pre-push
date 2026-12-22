@@ -4,6 +4,13 @@
 # ningún lugar, si no están los cambios». Ningún push, a ninguna rama, mientras
 # docs/DEFECTOS_ABIERTOS.md tenga un defecto abierto (una línea que empieza por «- »).
 raiz="$(git rev-parse --show-toplevel)"
+# F-20261222-3: a main (que lanza los builds) no se sube sin la captura vista y
+# el permiso de Frank para este código.
+while read -r _ _ remota _; do
+  if [ "$remota" = refs/heads/main ]; then
+    python3 "$raiz/tools/frenos_frank.py" --build || exit 1
+  fi
+done
 abiertos=$(sed -n '/^Abiertos:/,/^Cerrados:/p' "$raiz/docs/DEFECTOS_ABIERTOS.md" | grep -c '^- ')
 if [ "$abiertos" -gt 0 ]; then
   echo "ALTO (F-20261220-1): hay $abiertos defectos abiertos en docs/DEFECTOS_ABIERTOS.md; no se envía nada." >&2

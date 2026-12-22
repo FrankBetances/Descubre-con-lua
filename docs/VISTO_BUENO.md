@@ -1,0 +1,11 @@
+# Permisos de Frank para compilar
+
+Orden de Frank del 22/12/2026: primero se trabaja en código; cuando está terminado, y antes de lanzar ningún build, Frank ve una captura que demuestra que el trabajo está hecho.
+
+Sin una línea aquí para el código actual, `tools/frenos_frank.py --build` para la subida a main y los flujos que compilan. La línea lleva la huella del código (`python3 tools/frenos_frank.py --huella`), la captura que Frank ha visto y su frase literal:
+
+    - permiso <huella> · captura docs/capturas/<fichero>.png · dd/mm/aaaa · «frase de Frank»
+
+Si después cambia algo de lib, assets, ios, android o pubspec.yaml, la huella cambia y el permiso ya no vale.
+
+Permisos:

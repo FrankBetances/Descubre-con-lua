@@ -61,6 +61,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # F-20261222-3: sin la captura vista y el sí de Frank para este código, no
+      # se compila ni se sube nada a TestFlight.
+      - name: Permiso de Frank para este build
+        timeout-minutes: 1
+        run: python3 tools/frenos_frank.py --build
+
       - name: Gates de iOS (bundle, sin red, canal de audio)
         timeout-minutes: 5
         run: |

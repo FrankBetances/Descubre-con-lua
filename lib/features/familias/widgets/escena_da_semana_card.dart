@@ -6,7 +6,6 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/curriculum/escenas.dart';
 import '../../../core/localization/app_language.dart';
-import '../../../core/localization/localized_string.dart';
 import '../../../core/theme/app_theme.dart';
 
 /// O-20261216-2: la escena de la semana, lo primero de la lección. La palabra
@@ -29,28 +28,6 @@ class EscenaDaSemanaCard extends StatelessWidget {
     this.audioService,
     this.conPreguntas = false,
   });
-
-  static const _tipos = <String, LocalizedString>{
-    'accion': LocalizedString(gl: 'faise con', es: 'se hace con'),
-    'lugar': LocalizedString(gl: 'está en', es: 'está en'),
-    'contrario':
-        LocalizedString(gl: 'é o contrario de', es: 'es lo contrario de'),
-    'color': LocalizedString(gl: 'é de cor', es: 'es de color'),
-    'partes': LocalizedString(gl: 'ten', es: 'tiene'),
-    'tamano': LocalizedString(gl: 'é', es: 'es'),
-    'tipo': LocalizedString(gl: 'vai con', es: 'va con'),
-    'estacion': LocalizedString(gl: 'vai con', es: 'va con'),
-    'necesita': LocalizedString(gl: 'necesita', es: 'necesita'),
-    'protege': LocalizedString(gl: 'protexe con', es: 'protege con'),
-    'con': LocalizedString(gl: 'vai con', es: 'va con'),
-    'contiene': LocalizedString(gl: 'leva dentro', es: 'lleva dentro'),
-    'peso': LocalizedString(gl: 'pesa', es: 'pesa'),
-    'sabor': LocalizedString(gl: 'sabe', es: 'sabe'),
-    'sensacion': LocalizedString(gl: 'é', es: 'es'),
-    'sonido': LocalizedString(gl: 'soa', es: 'suena'),
-    'steam': LocalizedString(
-        gl: 'no experimento, con', es: 'en el experimento, con'),
-  };
 
   @override
   Widget build(BuildContext context) {
@@ -178,7 +155,7 @@ class EscenaDaSemanaCard extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(bottom: 2),
               child: Text(
-                '${en(c.de)} ${_tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
+                '${en(c.de)} ${ConexionEscena.tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
                 style: const TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.w700,
@@ -219,7 +196,7 @@ class EscenaDaSemanaCard extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.only(bottom: 2),
                   child: Text(
-                    '${en(c.de)} ${_tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
+                    '${en(c.de)} ${ConexionEscena.tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
                     style: const TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w600,

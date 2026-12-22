@@ -30,7 +30,20 @@ def main() -> int:
     citas: dict[str, str] = {}
     RECORTE = re.compile(r"\bpiloto\b|\buna sola edad\b|\bsolo (?:en )?(?:4-5|una unidad|un mes)\b|"
                          r"\bprimero (?:4-5|una edad)\b|\bde prueba\b", re.I)
-    for linea in ORDENES.read_text(encoding="utf-8").splitlines():
+    lineas = ORDENES.read_text(encoding="utf-8").splitlines()
+    # F-20261222-3: con la evidencia en la línea de debajo, el criterio no se
+    # miraba. Se une a su línea, y un criterio sin evidencia también cuenta.
+    for i, linea in enumerate(lineas):
+        if re.match(r"- \[[ x]\] ", linea) and " · evidencia:" not in linea:
+            bloco = [linea]
+            for l in lineas[i + 1:]:
+                if not l.strip() or re.match(r"- \[|#|Estado:|>", l):
+                    break
+                bloco.append(l.strip())
+            ev = " ".join(bloco).partition("Evidencia:")[2]
+            # La evidencia empieza por texto: vale el primer fichero que nombra.
+            rutas = [r for r in re.findall(r"[\w./-]+\.[a-z]{2,5}", ev) if (RAIZ / r).exists()]
+            linea = linea + " · evidencia:" + (f" {rutas[0]}" if rutas else "")
         # El ejemplo de formato, entre ```, no es una orden.
         if linea.startswith("```"):
             bloque = not bloque

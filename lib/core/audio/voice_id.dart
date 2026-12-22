@@ -1,3 +1,5 @@
+import 'package:flutter/services.dart';
+
 import '../localization/app_language.dart';
 
 /// Speaking styles used by the offline voice pipeline (matching Valeria).
@@ -110,3 +112,40 @@ String englishVoiceAssetId(VoiceStyle style, String text) =>
 /// Bundled path of the English recording for [text].
 String englishVoiceAssetPath(VoiceStyle style, String text) =>
     voiceAssetPath(style, text, AppLanguage.en);
+
+final Map<String, Future<Set<String>>> _bancos = {};
+
+/// Si la grabación [ruta] va suelta en el paquete.
+Future<bool> vozSuelta(AssetBundle bundle, String ruta) async {
+  try {
+    await bundle.load(ruta);
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
+/// Si la grabación [ruta] va dentro de un banco, como en el APK de pruebas de
+/// Android (tools/apk_unico.py): su nombre está en el índice de la carpeta.
+Future<bool> vozEnBanco(AssetBundle bundle, String ruta) async {
+  final corte = ruta.lastIndexOf('/');
+  final indice = '${ruta.substring(0, corte)}/banco.idx';
+  Future<Set<String>> leer() async {
+    try {
+      final raw = await bundle.loadString(indice, cache: false);
+      return {for (final l in raw.split('\n')) l.split('\t').first};
+    } catch (_) {
+      return const {};
+    }
+  }
+
+  final nomes = identical(bundle, rootBundle)
+      ? await (_bancos[indice] ??= leer())
+      : await leer();
+  return nomes.contains(ruta.substring(corte + 1));
+}
+
+/// Quien pinta un botón de escuchar pregunta aquí, no por el fichero suelto
+/// (F-20261222-3).
+Future<bool> hayVoz(AssetBundle bundle, String ruta) async =>
+    await vozSuelta(bundle, ruta) || await vozEnBanco(bundle, ruta);

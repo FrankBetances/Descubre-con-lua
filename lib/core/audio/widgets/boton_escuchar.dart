@@ -184,13 +184,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
       final recordado = _existe[ruta];
       if (recordado != null) return recordado;
     }
-    var hay = false;
-    try {
-      await bundle.load(ruta);
-      hay = true;
-    } catch (_) {
-      hay = false;
-    }
+    final hay = await vozSuelta(bundle, ruta);
     if (usarCache) _existe[ruta] = hay;
     return hay;
   }
@@ -206,9 +200,22 @@ class _BotonEscucharState extends State<BotonEscuchar> {
         break;
       }
     }
+    var enBanco = false;
+    if (activa == null) {
+      for (final c in candidatos) {
+        if (await vozEnBanco(bundle, c)) {
+          activa = c;
+          enBanco = true;
+          break;
+        }
+      }
+    }
     final esLenta = _esFraseEn;
     final rutaLenta = _rutaLenta;
-    final hayLenta = esLenta ? await _cargarAsset(bundle, rutaLenta) : false;
+    final hayLenta = esLenta &&
+        (enBanco
+            ? await vozEnBanco(bundle, rutaLenta)
+            : await _cargarAsset(bundle, rutaLenta));
     if (!mounted || _checkToken != token) return;
     final servicio = widget.audioService;
     final playing = servicio?.isPlaying ?? false;
@@ -312,12 +319,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
     ]) {
       var hay = BotonEscuchar._existeSignificado[ruta];
       if (hay == null) {
-        try {
-          await rootBundle.load(ruta);
-          hay = true;
-        } catch (_) {
-          hay = false;
-        }
+        hay = await hayVoz(rootBundle, ruta);
         BotonEscuchar._existeSignificado[ruta] = hay;
       }
       if (hay) {

@@ -45,28 +45,24 @@ void main() {
           [for (final k in foco) e.palabras[k]!.en],
           reason: e.id,
         );
-        // O-20261217-3: de 2 a 6 años, tras las palabras va el diálogo
-        // escalonado de Lúa (seis pasos); en 0-2, la cadena de preguntas.
-        if (c == 'curso_0_2') {
-          expect(e.dialogo, isEmpty, reason: e.id);
-          expect(
-            [
-              for (final s in pasos.skip(1 + foco.length).take(e.cadena.length))
-                s.peza?.en,
-            ],
-            [for (final q in e.cadena) q.en],
-            reason: e.id,
-          );
-        } else {
-          expect(e.dialogo.length, 6, reason: e.id);
-          expect(
-            [
-              for (final s in pasos.skip(1 + foco.length).take(6)) s.dialogo?.en
-            ],
-            [for (final d in e.dialogo) d.en],
-            reason: e.id,
-          );
-        }
+        // O-20261222-1: tras las palabras, en todas las edades, la cadena de
+        // preguntas; de 2 a 6 años va después el diálogo de Lúa (seis pasos).
+        final n = 1 + foco.length;
+        expect(
+          [for (final s in pasos.skip(n).take(e.cadena.length)) s.peza?.en],
+          [for (final q in e.cadena) q.en],
+          reason: e.id,
+        );
+        expect(e.dialogo.length, c == 'curso_0_2' ? 0 : 6, reason: e.id);
+        expect(
+          [
+            for (final s
+                in pasos.skip(n + e.cadena.length).take(e.dialogo.length))
+              s.dialogo?.en,
+          ],
+          [for (final d in e.dialogo) d.en],
+          reason: e.id,
+        );
         // Con cupo, nunca menos que el centro, y el centro va primero.
         expect(palabrasDaEscena(e, cupo: 0), [e.centro], reason: e.id);
       }
@@ -122,15 +118,24 @@ void main() {
           );
       expect(find.text('La escena de la semana'), findsOneWidget);
 
+      // La voz del paso: la primera (la otra es la de la conexión).
       String oido() => tester
           .widget<BotonEscuchar>(
-            find.descendant(
-              of: find.byKey(const Key('leccion_paso')),
-              matching: find.byType(BotonEscuchar),
-            ),
+            find
+                .descendant(
+                  of: find.byKey(const Key('leccion_paso')),
+                  matching: find.byType(BotonEscuchar),
+                )
+                .first,
           )
           .texto;
 
+      // Después, las palabras de ese día (martes 6 de octubre), cada una con
+      // su voz, y tras ellas la primera pregunta, como en 0 a 2.
+      final hoy = escena.paraElDia(2);
+      final palabras = c == 'curso_0_2'
+          ? palabrasDaEscena(escena)
+          : [for (final w in escena.palabrasDelDia(2)) w.clave];
       String voz(Key k) => tester
           .widget<BotonEscuchar>(
             find.descendant(
@@ -139,53 +144,42 @@ void main() {
             ),
           )
           .texto;
-
-      // Después, la palabra centro con su voz.
-      await tester.tap(find.byKey(const Key('leccion_continuar')));
-      await Pasarela.asentar(tester);
-      expect(oido(), escena.palabras[escena.centro]!.en);
-
-      // Las palabras salen en el orden de la escena (recortadas al cupo del
-      // niño) y, tras ellas, la primera pregunta de la cadena.
-      final foco = palabrasDaEscena(escena);
-      final oidas = [oido()];
-      final primera = c == 'curso_0_2'
-          ? find.text('Pregunta 1 de ${escena.cadena.length}')
-          : find.textContaining('Paso 1 de 6 · ');
-      for (var i = 0; i < foco.length && primera.evaluate().isEmpty; i++) {
+      final primera = find.text('Pregunta 1 de ${hoy.cadena.length}');
+      final oidas = <String>[];
+      for (var i = 0; i <= palabras.length; i++) {
         await tester.tap(find.byKey(const Key('leccion_continuar')));
         await Pasarela.asentar(tester);
-        if (primera.evaluate().isEmpty) oidas.add(oido());
+        if (primera.evaluate().isNotEmpty) break;
+        oidas.add(oido());
+        if (c != 'curso_0_2') {
+          // La conexión con otra palabra, con la voz de la otra.
+          expect(voz(const Key('leccion_paso_conexion')), isNotEmpty);
+        }
       }
       expect(oidas, [
-        for (final k in foco.take(oidas.length)) escena.palabras[k]!.en,
+        for (final k in palabras.take(oidas.length)) escena.palabras[k]!.en,
       ]);
       expect(primera, findsOneWidget);
-      if (c == 'curso_0_2') {
-        expect(oido(), escena.cadena.first.en);
-        return;
-      }
+      expect(oido(), hoy.cadena.first.en);
+      if (c == 'curso_0_2') return;
       // Lúa pregunta el primer paso; el adulto espera y luego Lúa amplía.
-      expect(oido(), escena.dialogo.first.en);
-      expect(find.byKey(const Key('dialogo_respuesta')), findsNothing);
-      await tester.ensureVisible(
-        find.byKey(const Key('dialogo_ver_respuesta')),
-      );
-      await tester.tap(find.byKey(const Key('dialogo_ver_respuesta')));
-      await Pasarela.asentar(tester);
-      expect(
-        voz(const Key('dialogo_respuesta')),
-        escena.dialogo.first.respuesta,
-      );
-      // Y los seis pasos, uno tras otro, cada uno con su pregunta.
-      for (var i = 1; i < escena.dialogo.length; i++) {
+      for (var i = 0; i < hoy.cadena.length; i++) {
         await tester.tap(find.byKey(const Key('leccion_continuar')));
         await Pasarela.asentar(tester);
+      }
+      for (final (i, d) in escena.dialogo.indexed) {
         expect(find.textContaining('Paso ${i + 1} de 6 · '), findsOneWidget);
-        expect(
-          voz(const Key('dialogo_pregunta')),
-          escena.dialogo[i].en,
-        );
+        expect(voz(const Key('dialogo_pregunta')), d.en);
+        if (i == 0) {
+          expect(find.byKey(const Key('dialogo_respuesta')), findsNothing);
+          await tester
+              .ensureVisible(find.byKey(const Key('dialogo_ver_respuesta')));
+          await tester.tap(find.byKey(const Key('dialogo_ver_respuesta')));
+          await Pasarela.asentar(tester);
+          expect(voz(const Key('dialogo_respuesta')), d.respuesta);
+        }
+        await tester.tap(find.byKey(const Key('leccion_continuar')));
+        await Pasarela.asentar(tester);
       }
     });
   }
