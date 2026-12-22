@@ -319,3 +319,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Frank ordenó «termina todas las tareas». Claude Code respondió con un plan que solo cubría las tareas 11 a 16 de docs/PENDIENTES.md y dejaba fuera los criterios abiertos de las demás órdenes y los defectos abiertos. Frank: «yo no te dije que terminara una y otra no te dije que termine todas las tareas pendientes». Lo hizo Claude Code.
 - Causa raíz: docs/PENDIENTES.md solo listaba una parte de lo abierto, y Claude Code tomó esa parte por el todo.
 - Guarda: tools/check_pendientes_completos.py (en tools/gates.sh): falla si una orden abierta de docs/ORDENES.md no sale en docs/PENDIENTES.md.
+
+## F-20261222-1 · El paso del paquete de voz se volvió a colgar y la rama no llegó a main
+- Qué pasó: el run 50932338775 de la rama pasó todos los gates en verde y se quedó parado al compilar el AAB y empaquetar las voces hasta el techo del job (60 minutos). GitHub lo canceló y tools/subir_a_main.sh no subió nada. Es el mismo paso de F-20261202-1: el límite de 15 minutos que se puso entonces no lo paró. Lo hizo Claude Code.
+- Causa raíz: la máquina dejó de responder (el límite del propio paso no se cumplió y el registro se perdió). La memoria agotada es una inferencia, no una medida: el demonio de Gradle, con 4 GB de heap, seguía vivo mientras bundletool empaquetaba 1,2 GB de recursos sin tope de memoria. El arreglo del 2 de diciembre puso límites de tiempo y no miró los recursos.
+- Guarda: tools/check_ci_timeouts.py (en tools/gates.sh y en el pre-push: falla si bundletool corre sin -Xmx o sin que un paso anterior pare el demonio de Gradle; en rojo con el ci.yml anterior) y .github/workflows/ci.yml (el AAB en su propio paso, con la memoria y el disco escritos en el registro antes y después)

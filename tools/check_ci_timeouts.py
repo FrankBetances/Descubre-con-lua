@@ -11,7 +11,10 @@ Este gate falla si, en .github/workflows/*.yml:
   - un job no tiene `timeout-minutes`;
   - un paso que usa la red o bundletool (curl, wget, apt-get, `java -jar`) no
     tiene su propio `timeout-minutes`;
-  - una llamada a `curl` no lleva `--max-time` y `--retry`.
+  - una llamada a `curl` no lleva `--max-time` y `--retry`;
+  - bundletool corre sin tope de memoria (`-Xmx`) o sin que un paso anterior
+    del mismo job haya parado el demonio de Gradle (F-20261222-1: la máquina se
+    quedó sin responder y ni el límite del paso la paró).
 """
 from __future__ import annotations
 
@@ -23,7 +26,8 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
 # F-20261202-4: sdkmanager también descarga (el NDK llegó corrupto).
-RED = re.compile(r"\b(curl|wget|apt-get|java\s+-jar|sdkmanager)\b")
+RED = re.compile(r"\b(curl|wget|apt-get|java\s+(?:-\S+\s+)*-jar|sdkmanager)\b")
+BUNDLETOOL = re.compile(r"\bjava\s+((?:-\S+\s+)*)-jar\s+\S*bundletool")
 
 
 def main() -> int:
@@ -33,11 +37,19 @@ def main() -> int:
         for nome_job, job in (d.get("jobs") or {}).items():
             if "timeout-minutes" not in job:
                 fallos.append(f"{wf.name} · job «{nome_job}»: sin timeout-minutes")
+            gradle_parado = False
             for i, paso in enumerate(job.get("steps") or []):
                 run = paso.get("run") or ""
                 nome = paso.get("name") or f"paso {i + 1}"
                 if RED.search(run) and "timeout-minutes" not in paso:
                     fallos.append(f"{wf.name} · «{nome}»: usa la red o bundletool sin timeout-minutes")
+                for m in BUNDLETOOL.finditer(run):
+                    if "-Xmx" not in m.group(1):
+                        fallos.append(f"{wf.name} · «{nome}»: bundletool sin -Xmx")
+                    if not gradle_parado:
+                        fallos.append(f"{wf.name} · «{nome}»: bundletool con el demonio de Gradle vivo")
+                if "pkill -f GradleDaemon" in run:
+                    gradle_parado = True
                 # Cada llamada a curl, con su continuación de línea incluida.
                 for m in re.finditer(r"\bcurl\b((?:[^\n]*\\\n)*[^\n]*)", run):
                     orde = m.group(1)

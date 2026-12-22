@@ -329,10 +329,27 @@ jobs:
       #
       # `retention-days` corto en rama: son builds de trabajo y no hacen falta
       # dos días después. El de main mantiene sus cinco.
+      # F-20261222-1: el run 50932338775 se quedó mudo con el AAB y bundletool en
+      # un solo paso, y ni el límite del paso lo paró: la máquina no respondía.
+      # El demonio de Gradle (4 GB de heap) seguía vivo mientras bundletool
+      # empaquetaba. Ahora el AAB va en su paso y el demonio se para antes y
+      # después. Memoria y disco quedan escritos en el registro.
+      - name: Compilar el AAB para comprobarlo
+        if: always()
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          free -m; df -h /
+          if [ ! -f build/app/outputs/bundle/release/app-release.aab ]; then
+            pkill -f GradleDaemon || true
+            flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
+          fi
+          pkill -f GradleDaemon || true
+          free -m; df -h /
+
       # El paquete de voz (android/voice_pack) solo existe en el AAB. Esto lo
-      # comprueba en cada run, no solo en main: compila el AAB si no se
-      # compiló arriba, mira que el paquete lleve las mismas grabaciones que
-      # assets/voice_pack/ y mide con bundletool lo que descarga un móvil.
+      # comprueba en cada run, no solo en main: mira que el paquete lleve las
+      # mismas grabaciones que assets/voice_pack/ y mide con bundletool lo que descarga un móvil.
       - name: Comprobar el paquete de voz y el tamaño de descarga
         if: always()
         # F-20261202-1: este paso se colgó tres veces hasta que el job llegó a
@@ -343,9 +360,6 @@ jobs:
         run: |
           set -euo pipefail
           aab=build/app/outputs/bundle/release/app-release.aab
-          if [ ! -f "$aab" ]; then
-            flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
-          fi
           curl -fsSL --connect-timeout 20 --max-time 180 \
             --retry 5 --retry-delay 5 --retry-all-errors \
             -o build/bundletool.jar \
@@ -365,12 +379,12 @@ jobs:
             echo "::error::El módulo base del AAB pesa $((base / 1048576)) MB; Play no deja pasar de 500 MB."
             exit 1
           fi
-          timeout 600 java -jar build/bundletool.jar build-apks --bundle="$aab" \
+          timeout 600 java -Xmx4g -jar build/bundletool.jar build-apks --bundle="$aab" \
             --output=build/dispositivos.apks --overwrite
           {
             echo '## Descarga por móvil (bundletool get-size total, bytes)'
             echo '```'
-            timeout 300 java -jar build/bundletool.jar get-size total --apks=build/dispositivos.apks
+            timeout 300 java -Xmx4g -jar build/bundletool.jar get-size total --apks=build/dispositivos.apks
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -383,7 +397,7 @@ jobs:
           set -euo pipefail
           props=android/key.properties
           valor() { grep "^$1=" "$props" | cut -d= -f2-; }
-          timeout 600 java -jar build/bundletool.jar build-apks --mode=universal --overwrite \
+          timeout 600 java -Xmx4g -jar build/bundletool.jar build-apks --mode=universal --overwrite \
             --bundle=build/app/outputs/bundle/release/app-release.aab \
             --output=build/universal.apks \
             --ks="android/app/$(valor storeFile)" \
