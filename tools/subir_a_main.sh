@@ -58,6 +58,10 @@ fi
 echo "Rama en verde (run $ID). Subiendo $SHA a main…"
 git push origin HEAD:main
 
+# F-20261222-4: el build de iOS se vigila hasta TestFlight, sin esperar a Gates.
+bash tools/vigilar_ios.sh "$SHA" &
+IOS=$!
+
 for intento in 1 2; do
   ID=""
   for _ in $(seq 1 20); do
@@ -67,11 +71,12 @@ for intento in 1 2; do
   done
   CONCL=$(esperar "$ID")
   echo "main: run $ID, intento $intento: $CONCL"
-  [ "$CONCL" = success ] && exit 0
+  [ "$CONCL" = success ] && { wait "$IOS"; exit $?; }
   if [ "$CONCL" = cancelled ] && [ "$intento" = 1 ]; then
     gh api -X POST "repos/$REPO/actions/runs/$ID/rerun" >/dev/null
     continue
   fi
+  wait "$IOS" || true
   exit 1
 done
 exit 1
