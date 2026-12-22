@@ -7,9 +7,9 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
-- 22/12/2026. Visto en la app: la pronunciación escrita de las palabras que no están en la tabla sale leída letra a letra («kommunity» por community, «donashon» por donation).
 
 Cerrados:
+· 22/12/2026. Visto en la app: la pronunciación escrita de las palabras que no están en la tabla sale leída letra a letra («kommunity» por community, «donashon» por donation). · cerrado el 22/12/2026: las 7429 palabras inglesas salen del diccionario de pronunciación de CMU (tools/fonetica/xera_fonetica.py, con gate); visto en la app «komiúniti» y «dounéishon».
 · 22/12/2026. Visto en la app: en el juego de hoy (los seis pasos de Lúa) quedan 59 preguntas de molde de 2 a 6 años, como «Bell goes with...?». · cerrado el 22/12/2026: eran 161, contando las de otros moldes de la misma función; escritas una a una en tools/escenas/dialogo_escrito.txt, y tools/check_escenas_sin_plantilla.py falla si vuelve una.
 · 22/12/2026. Hoy, de 2 a 6 años: el camino del círculo lleva siete palabras sin sonido, tres «Momentos con Lúa» y 13 preguntas en lista que Frank no pidió; no es como el de 0 a 2. · cerrado el 22/12/2026: learn_duolingo.dart pinta en 2 a 6 el camino con Lúa y nada más; visto en la app en 2-3, 3-4, 4-5 y 5-6.
 · 22/12/2026. El APK de Android con las voces agrupadas (run 50968248308) deja mudos los botones en inglés: el botón busca el fichero suelto y no mira el banco. Lo hizo Claude Code en F-20261222-2. · cerrado el 22/12/2026: hayVoz mira también el índice del banco (lib/core/audio/voice_id.dart); test/core/voz_en_banco_test.dart. No se ha oído en un móvil.

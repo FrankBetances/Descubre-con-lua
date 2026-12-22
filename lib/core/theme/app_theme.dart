@@ -259,6 +259,7 @@ class AppTheme {
           height: 1.35,
         ),
         titleLarge: TextStyle(
+          letterSpacing: 0,
           fontFamily: fontTitulos,
           fontSize: 22.0,
           fontWeight: FontWeight.w600,
@@ -266,6 +267,7 @@ class AppTheme {
           height: 1.3,
         ),
         titleMedium: TextStyle(
+          letterSpacing: 0,
           fontFamily: fontFamily,
           fontSize: 18.0,
           fontWeight: FontWeight.w700,
@@ -273,6 +275,7 @@ class AppTheme {
           height: 1.35,
         ),
         titleSmall: TextStyle(
+          letterSpacing: 0,
           fontFamily: fontFamily,
           fontSize: 16.0,
           fontWeight: FontWeight.w700,
@@ -280,18 +283,21 @@ class AppTheme {
           height: 1.4,
         ),
         bodyLarge: TextStyle(
+          letterSpacing: 0,
           fontSize: 18.0,
           fontWeight: FontWeight.w400,
           color: textPrimary,
           height: 1.55,
         ),
         bodyMedium: TextStyle(
+          letterSpacing: 0,
           fontSize: 16.0,
           fontWeight: FontWeight.w400,
           color: textPrimary,
           height: 1.5,
         ),
         bodySmall: TextStyle(
+          letterSpacing: 0,
           fontSize: 14.0,
           fontWeight: FontWeight.w400,
           color: textSecondary,
