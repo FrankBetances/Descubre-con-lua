@@ -24,12 +24,13 @@ on:
   workflow_dispatch:
     inputs:
       runner:
-        description: 'Runner de macOS (usa macos-15 si macos-26 no tiene capacidad)'
+        description: 'Runner de macOS (usa macos-26-intel, con el mismo Xcode, si macos-26 no tiene capacidad)'
         required: false
         default: 'macos-26'
         type: choice
         options:
           - macos-26
+          - macos-26-intel
           - macos-15
 
 concurrency:
