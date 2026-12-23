@@ -866,6 +866,9 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
             rima = (p.get("rima") or {}).get("en", "")
             if rima:
                 _one(rima, "en", estilo_ingles(rima), "acopros/rima", seen)
+            # O-20261222-5: el título de la canción, que EMPEZAR dice al tocarlo.
+            if isinstance(p.get("cancion"), dict):
+                _add(_localized(p["cancion"]), "tutor", f"acopros/{mes_c}/cancion", seen)
             for w in p.get("palabras", []):
                 en_w = str(w.get("en", "")).strip()
                 if en_w:
@@ -1058,6 +1061,13 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                 fonte = f"{escena['id']}/p{n}"
                 _one_neno(pregunta["en"], fonte, seen)
                 _add({"gl": pregunta["gl"], "es": pregunta["es"]}, "tutor", f"{fonte}/significado", seen)
+            # F-20261223-1: las preguntas propias de cada día de 2 a 6 años.
+            for d in escena.get("dias") or []:
+                for n, pregunta in enumerate(d.get("cadena") or [], 1):
+                    fonte = f"{escena['id']}/dia{d['dia']}/p{n}"
+                    _one_neno(pregunta["en"], fonte, seen)
+                    _add({"gl": pregunta["gl"], "es": pregunta["es"]}, "tutor",
+                         f"{fonte}/significado", seen)
             # O-20261217-3: el diálogo de Lúa de 2 a 6 años. La pregunta y la
             # respuesta ampliada se oyen en inglés (con su versión lenta) y su
             # significado en gallego o castellano.

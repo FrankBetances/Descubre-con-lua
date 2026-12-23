@@ -344,3 +344,18 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Frank avisó el 17/12/2026 del límite de 500 MB de Google Play. Claude Code sacó las voces gallegas y castellanas a un paquete aparte y dio el peso por resuelto; el total siguió creciendo con cada voz nueva hasta 1211 MB (AAB) y 1272 MB (APK), y no se lo dijo.
 - Causa raíz: el tope solo miraba el módulo base. Nadie medía el AAB entero, y las voces iban en AAC a 48 kbps.
 - Guarda: tools/voces_android.py (en tools/gates.sh: falla si el AAB previsto pasa de 500 MB o si la voz cambia) y .github/workflows/ci.yml (mide el AAB entero y falla por encima de 500 MB). El primer build ligero (run 51064621559) salió de 503 MB y el tope lo paró: la previsión contaba 100 MB de lo que no es voz y son 133. Corregido con el peso medido y las voces a 14 kbps
+
+## F-20261222-6 · La última tarjeta de EMPEZAR salía muda
+- Qué pasó: Frank vio en Android que las últimas tarjetas no tenían sonido. En «Repasamos en la escena», la última de EMPEZAR, las palabras inglesas iban escritas y con su lámina, sin botón de voz, en las 200 semanas y también en iOS. Todas tenían su grabación. En 0 a 2 años, los días de solo repaso, tampoco sonaba «La canción del proyecto». Lo hizo Claude Code el 17/12/2026.
+- Causa raíz: el paso del repaso se escribió como un texto con láminas. El gate de voces mira que exista la grabación, no que la tarjeta la diga.
+- Guarda: test/features/empezar_escena_test.dart (falla si el repaso final de una de las 200 escenas no lleva la voz de cada palabra, y toca una para comprobar que suena)
+
+## F-20261222-7 · Recomendó mover 81 palabras sin decir cuáles eran
+- Qué pasó: Claude Code propuso a Frank varias veces mover «81 palabras que están en una edad más baja de la que les toca» sin mirar cuáles eran. Son 81, pero 52 son palabras oficiales de su semana en el currículo de la app, 13 van dentro de una escena aprobada (dos son su centro: light y soft) y 16 están sueltas. Muchas son de las primeras que oye un niño en casa: soap, spoon, light, knee. La lista A2 mide a escolares extranjeros, no a qué edad aprende un niño la palabra.
+- Causa raíz: el dato venía del informe de un agente y se repitió como recomendación sin abrir la fuente ni mirar qué se rompía al moverlas.
+- Guarda: tools/palabras_a2.py (saca de las fuentes las palabras A2 de 0 a 4 años y dice cuáles son oficiales de su semana, cuáles van en una escena y cuáles están sueltas; ninguna pregunta a Frank sobre ellas sin esta lista)
+
+## F-20261223-1 · Las preguntas de cada día de 2 a 6 años salían sin voz
+- Qué pasó: abierto el build 777 en un Android, las preguntas propias de lunes a jueves de EMPEZAR, de 2 a 6 años, salen escritas y sin altavoz. Son 2683 preguntas en inglés que nunca se grabaron, tampoco en iOS. Las escribió Claude Code el 22/12/2026 y dio el gate de voces por bueno.
+- Causa raíz: tools/voice_corpus.py recogía la cadena común de la escena y no la de cada día; el gate compara las grabaciones con esa misma lista, así que lo que la lista no ve no existe para él. Y la app oculta el altavoz si no hay grabación, sin avisar a nadie.
+- Guarda: test/data/leccion_sen_mudos_test.dart (recorre lo que EMPEZAR enseña de verdad, las 200 semanas, los cinco días y las dos lenguas, y falla si algo que se toca no tiene su grabación en el disco)

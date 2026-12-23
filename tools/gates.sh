@@ -95,6 +95,7 @@ run_gate "iOS: bundle, sin red, sin segundo plano, icono sin alfa" python3 tools
 run_gate "iOS: canal de audio igual que en Android" python3 tools/check_canal_ios.py
 run_gate "Frank closes the orders, not Claude Code (F-20261222-3)" python3 tools/frenos_frank.py
 run_gate "no scene question comes from a template (F-20261222-3)" python3 tools/check_escenas_sin_plantilla.py
+run_gate "the Play bundle drops only the debug symbols (O-20261222-5)" python3 tools/aab_sin_simbolos.py --autotest
 run_gate "the single test APK groups the voices and loses none (F-20261222-2)" python3 tools/apk_unico.py --autotest
 run_gate "iOS: tocar solo el flujo de TestFlight no sube un build (F-20261210-1)" python3 tools/check_ios_testflight.py
 # Nace del Calendario, que llegó al aparato como un disco girando para siempre

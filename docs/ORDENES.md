@@ -1195,6 +1195,27 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play
+
+Estado: abierta
+> (22/12/2026) «Además Mueve a su edad las 81 palabras que están en una edad más baja de la que les toca, cuando termine este todo arreglado genera un nuevo Build para subir al play store»
+Fuente: tools/curriculo/curriculo_2_6.py (las cuatro palabras oficiales de cada semana), referencias/fuentes/ (Cambridge y Oxford, niveles A1 y A2), referencias/base/curriculo-vocabulario-infantil-2-6.txt y assets/content/escenas/ (las escenas que las usan).
+- [ ] Recuento en la fuente antes de mover ninguna, y Frank elige con la lista delante: de las 81, 52 son palabras oficiales de su semana, 13 van en una escena aprobada y 16 están sueltas (tools/palabras_a2.py) · evidencia:
+- [ ] Cada palabra que Frank diga pasa a su edad con su gesto, su lámina, su escena, su conexión, su pregunta, su cuento y su lección, y no se pierde ninguna de las 3569 · evidencia:
+- [ ] Build nuevo de Android para Google Play, con todo lo anterior y con la captura vista por Frank · evidencia:
+
+## O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone
+
+Estado: abierta
+> (22/12/2026) «Pues ya lo subí para probarlo con el móvil de mi esposa, tengo dudas porque veo que no coinciden los mismos ejercicios en la aplicación que tengo en el iPhone con la que descargó mi esposa»
+> (22/12/2026) «Además, apareció un defecto, porque las últimas tarjetas no tenían sonido, creo que hay bugs en la versión que generaste para Android, que no están en la de iOS»
+Fuente: lib/features/familias/widgets/learn_duolingo.dart (los pasos de EMPEZAR), android/app/src/main/kotlin/com/earlify/descubreconlua/MainActivity.kt (cómo suena una voz en Android) y tools/voces_android.py (las voces en Opus).
+- [x] Inicio, En casa, Hoy, EMPEZAR, de 0 a 6 años: la última tarjeta («Repasamos en la escena») dice cada palabra al tocarla, en las 200 semanas · evidencia: test/features/empezar_escena_test.dart, docs/capturas/o20261222-ultima-tarjeta-con-voz.png
+- [x] En 0 a 2 años, los días de solo repaso, la tarjeta «La canción del proyecto» dice el título al tocarlo, en gallego y en castellano, los diez meses; las 18 voces que faltaban están grabadas · evidencia: test/features/empezar_escena_test.dart, voice-corpus.json
+- [x] Las 2683 preguntas propias de cada día de 2 a 6 años, que estaban sin grabar, tienen su voz normal y lenta, y nada de lo que EMPEZAR deja tocar sale mudo · evidencia: test/data/leccion_sen_mudos_test.dart
+- [x] Las voces en Opus se reproducen en un Android arrancado, con el mismo reproductor que usa la app · evidencia: docs/PRUEBA_ANDROID_777.md, docs/capturas/android-777-pregunta-muda.png
+- [ ] Con la misma versión, la misma edad y la misma fecha, los ejercicios son los mismos en Android y en iPhone; Frank dice qué build lleva el móvil de su esposa · evidencia:
+
 ## O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz
 Estado: abierta
 > (22/12/2026) «acabo de ver el build de android es un gb es demasiado, se supone que lo reducirías»

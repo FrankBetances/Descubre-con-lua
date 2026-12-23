@@ -325,6 +325,15 @@ jobs:
         if: (env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')) && env.PERMISO_BUILD == 'si'
         run: flutter build appbundle --release --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
 
+      # O-20261222-5: 44 MB de símbolos que cuentan en el tope de 500 MB de Play
+      # y nunca llegan al móvil. Se quitan y se vuelve a firmar con la misma clave.
+      - name: Quitar del AAB los símbolos de depuración
+        if: (env.HAS_SIGNING_SECRETS == 'true' && (env.TARGET_BRANCH == 'main' || github.event_name == 'workflow_dispatch')) && env.PERMISO_BUILD == 'si'
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          python3 tools/aab_sin_simbolos.py build/app/outputs/bundle/release/app-release.aab | tee -a "$GITHUB_STEP_SUMMARY"
+
       # `retention-days` recorta la retención del repositorio SOLO hacia abajo.
       # El AAB se sube a Play Console el mismo día que se compila.
       - name: Subir el AAB
@@ -381,6 +390,7 @@ jobs:
           fi
           pkill -f GradleDaemon || true
           free -m; df -h /
+          python3 tools/aab_sin_simbolos.py build/app/outputs/bundle/release/app-release.aab
 
       # El paquete de voz (android/voice_pack) solo existe en el AAB. Esto lo
       # comprueba en cada run, no solo en main: mira que el paquete lleve las

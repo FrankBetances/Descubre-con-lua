@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """F-20261217-3: el módulo base del AAB no puede pasar de lo que Play deja
 descargar (500 MB comprimidos). Las grabaciones .m4a ya van comprimidas, así
-que en el AAB pesan lo mismo que en disco.
+que en el AAB pesan lo mismo que en disco; las de Android, en Opus, un tercio.
 
 Suma lo que entra en el módulo base de Android: cada entrada de `assets:` de
 pubspec.yaml que no tenga `platforms` o que incluya android. Falla por encima
@@ -27,10 +27,20 @@ UMBRAL = 440 * 1024 * 1024
 UMBRAL_PROYECTADO = 440 * 1024 * 1024
 
 
+# O-20261222-4: desde el 22/12/2026 las voces van a Android en Opus, al 30 % del
+# peso que tienen en el repositorio (medido con tools/voces_android.py --medir).
+# Aquí se cuentan al 34 %, para que el error caiga del lado seguro.
+OPUS = 0.34
+
+
+def peso(f: Path) -> float:
+    return f.stat().st_size * (OPUS if f.suffix == ".m4a" else 1)
+
+
 def main() -> int:
     pub = yaml.safe_load((RAIZ / "pubspec.yaml").read_text(encoding="utf-8"))
     total = 0
-    detalle: list[tuple[int, str]] = []
+    detalle: list[tuple[float, str]] = []
     for entrada in pub["flutter"].get("assets", []):
         if isinstance(entrada, dict):
             plataformas = entrada.get("platforms")
@@ -42,9 +52,9 @@ def main() -> int:
         p = RAIZ / ruta
         if p.is_dir():
             # Flutter no entra en subcarpetas: solo los ficheros de esta.
-            n = sum(f.stat().st_size for f in p.iterdir() if f.is_file())
+            n = sum(peso(f) for f in p.iterdir() if f.is_file())
         elif p.is_file():
-            n = p.stat().st_size
+            n = peso(p)
         else:
             n = 0
         total += n
@@ -53,7 +63,7 @@ def main() -> int:
     # Las voces inglesas del corpus que todavía no existen irán a assets/voice
     # (módulo base): se estiman con el tamaño medio de las que ya hay.
     voz = RAIZ / "assets" / "voice"
-    grabadas = {f.stem: f.stat().st_size for f in voz.glob("*.m4a")}
+    grabadas = {f.stem: peso(f) for f in voz.glob("*.m4a")}
     if grabadas:
         medio = sum(grabadas.values()) / len(grabadas)
         corpus = json.loads((RAIZ / "voice-corpus.json").read_text(encoding="utf-8"))["corpus"]

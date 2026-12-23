@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:descubre_con_lua/core/audio/voice_id.dart';
 import 'package:descubre_con_lua/core/audio/widgets/boton_escuchar.dart';
 import 'package:descubre_con_lua/core/curriculum/escenas.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
@@ -10,6 +11,7 @@ import 'package:descubre_con_lua/core/theme/app_theme.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/familias/portal_familias_screen.dart';
 import 'package:descubre_con_lua/features/familias/widgets/learn_duolingo.dart';
+import 'package:descubre_con_lua/features/leccions/widgets/proxecto_0_2.dart';
 
 import '../helpers/pasarela.dart';
 
@@ -67,6 +69,103 @@ void main() {
         expect(palabrasDaEscena(e, cupo: 0), [e.centro], reason: e.id);
       }
     }
+  });
+
+  // O-20261222-5 (F-20261222-6): la última tarjeta salía muda.
+  test('el repaso final de las 200 escenas lleva la voz de cada palabra', () {
+    for (final c in cursos) {
+      for (final e in escenasDe(c).escenas) {
+        if (e.repasa.isEmpty) continue;
+        for (final lang in [AppLanguage.gl, AppLanguage.es]) {
+          expect(
+            [for (final w in pasosDaEscena(e, lang).last.voces) w.en],
+            [for (final k in e.repasa) e.palabras[k]!.en],
+            reason: e.id,
+          );
+        }
+      }
+    }
+  });
+
+  testWidgets('0 a 2: la canción del proyecto se oye al tocarla',
+      (tester) async {
+    tester.view.physicalSize = const Size(412, 915);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
+    final proxecto = Proxectos02.fromRaw(
+      File(Proxectos02.assetPath).readAsStringSync(),
+    ).doMes(10)!;
+    for (final lang in [AppLanguage.gl, AppLanguage.es]) {
+      final paso =
+          pasosDoProxecto(proxecto, 1, lang).firstWhere((x) => x.dito != null);
+      await tester.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.temaFamilias,
+          home: LeccionDuolingoScreen(
+            key: ValueKey(lang),
+            pasos: [paso],
+            language: lang,
+            audioService: p.audio,
+            semana: 'x',
+            palabrasDaSemana: const [],
+          ),
+        ),
+      );
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 300)),
+      );
+      await Pasarela.asentar(tester);
+      final boton = find.byKey(const Key('leccion_paso_dito'));
+      await tester.ensureVisible(boton);
+      await tester.tap(boton);
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(
+        p.audio.currentAssetPath,
+        voiceAssetPath(VoiceStyle.tutor, proxecto.cancion.resolve(lang), lang),
+      );
+      await p.audio.stop();
+      await Pasarela.asentar(tester);
+    }
+  });
+
+  testWidgets('tocar una palabra del repaso final la dice', (tester) async {
+    tester.view.physicalSize = const Size(412, 915);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
+    final e = escenasDe('curso_5_6').escenas.firstWhere(
+          (e) => e.repasa.length > 1,
+        );
+    await tester.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.temaFamilias,
+        home: LeccionDuolingoScreen(
+          pasos: [pasosDaEscena(e, AppLanguage.es).last],
+          language: AppLanguage.es,
+          audioService: p.audio,
+          semana: 'x',
+          palabrasDaSemana: const [],
+        ),
+      ),
+    );
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 300)),
+    );
+    await Pasarela.asentar(tester);
+    final en = e.palabras[e.repasa.last]!.en;
+    final boton = find.descendant(
+      of: find.byKey(const Key('leccion_paso_voces')),
+      matching: find.text(en),
+    );
+    await tester.ensureVisible(boton);
+    await tester.tap(boton);
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(
+      voiceAssetCandidates(VoiceStyle.slow, en, AppLanguage.en),
+      contains(p.audio.currentAssetPath),
+    );
+    expect(p.audio.isPlaying, isTrue);
+    await p.audio.stop();
+    await Pasarela.asentar(tester);
   });
 
   for (final c in cursos) {

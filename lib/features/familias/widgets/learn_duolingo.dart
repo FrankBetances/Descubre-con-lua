@@ -559,6 +559,12 @@ class PasoLeccion {
 
   /// O-20261222-1: con qué otra palabra de la escena se conecta la del paso.
   final ({String texto, PalabraEscena con})? conexion;
+
+  /// O-20261222-5: las palabras del repaso final, cada una con su voz.
+  final List<PalabraEscena> voces;
+
+  /// O-20261222-5: lo que se dice en la lengua de la pantalla (la canción).
+  final LocalizedString? dito;
   const PasoLeccion({
     required this.titulo,
     required this.texto,
@@ -568,6 +574,8 @@ class PasoLeccion {
     this.escoita,
     this.dialogo,
     this.conexion,
+    this.voces = const [],
+    this.dito,
   });
 }
 
@@ -754,9 +762,13 @@ List<PasoLeccion> pasosDaEscena(
     if (e.repasa.isNotEmpty)
       PasoLeccion(
         titulo: isGl ? 'Repasamos na escena' : 'Repasamos en la escena',
-        texto: [
-          for (final k in e.repasa) e.palabras[k]?.en ?? k,
-        ].join(' · '),
+        texto: isGl
+            ? 'Toca cada palabra, escoitádea e facede o xesto.'
+            : 'Toca cada palabra, escuchadla y haced el gesto.',
+        voces: [
+          for (final k in e.repasa)
+            if (e.palabras[k] case final w?) w,
+        ],
         laminas: [
           for (final k in e.repasa)
             if (lamina(k) case final l?) l
@@ -789,6 +801,7 @@ List<PasoLeccion> pasosDoProxecto(
     PasoLeccion(
       titulo: isGl ? 'A canción do proxecto' : 'La canción del proyecto',
       texto: '«${p.cancion.resolve(lang)}»',
+      dito: p.cancion,
       laminas: [
         if (p.cancionLamina case final c?)
           (clave: c, significado: p.cancion.resolve(lang)),
@@ -1164,6 +1177,31 @@ class _PasoVista extends StatelessWidget {
             ),
             const SizedBox(height: 16),
           ],
+          if (paso.voces.isNotEmpty) ...[
+            Wrap(
+              key: const Key('leccion_paso_voces'),
+              alignment: WrapAlignment.center,
+              spacing: 10,
+              runSpacing: 10,
+              children: [
+                for (final w in paso.voces)
+                  BotonEscuchar(
+                    audioService: audioService,
+                    texto: w.en,
+                    language: AppLanguage.en,
+                    interfaz: lang,
+                    style: estiloIngles(w.en, paraNeno: true),
+                    comoChip: true,
+                    colorChip: DuoCores.verde,
+                    descripcion: w.en,
+                    significado: w.significado,
+                    onEscoitar:
+                        onEscoitar == null ? null : () => onEscoitar!(w.en),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 16),
+          ],
           if (paso.peza case final p?) ...[
             if (p.lamina case final c?) ...[
               Entrada(
@@ -1297,7 +1335,18 @@ class _PasoVista extends StatelessWidget {
               lang: lang,
               audioService: audioService,
             ),
-          if (paso.texto.isNotEmpty)
+          if (paso.dito case final d?) ...[
+            Center(
+              child: BotonEscuchar(
+                key: const Key('leccion_paso_dito'),
+                audioService: audioService,
+                texto: d.resolve(lang),
+                language: lang,
+                comoChip: true,
+                colorChip: DuoCores.verde,
+              ),
+            ),
+          ] else if (paso.texto.isNotEmpty)
             Text(
               paso.texto,
               style: const TextStyle(

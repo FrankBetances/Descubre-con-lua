@@ -38,10 +38,11 @@ BANDAS = ((300, 2000), (2000, 4000), (4000, 6000), (6000, 8000))
 MARGEN_DB = 2.0
 # O-20261222-4: todo el AAB por debajo de 500 MB. RESTO es lo que no es voz
 # (código de tres procesadores, láminas, textos y el índice de 81887 ficheros):
-# 133 MB medidos en el run 51064621559 (503 del AAB menos 370 de voces).
+# 133 MB medidos en el run 51064621559, menos los 42 de símbolos de depuración que
+# quita tools/aab_sin_simbolos.py.
 # El tope son 500 millones de bytes, la lectura más estricta de los 500 MB.
 TOPE_MB = 476
-RESTO_MB = 135
+RESTO_MB = 93
 # Lo ya convertido en runs anteriores (caché de GitHub), por nombre y contenido.
 CACHE = Path(os.environ.get("VOCES_CACHE", Path.home() / "voces_opus"))
 
@@ -56,7 +57,7 @@ def pcm(datos: bytes) -> np.ndarray:
     return np.concatenate(trozos)
 
 
-def realzar(x: np.ndarray) -> np.ndarray:
+def realzar(x: np.ndarray, tope: float = 0.72) -> np.ndarray:
     n = len(x)
     # Potencia de dos: la FFT de un largo cualquiera tarda hasta diez veces más.
     m = 1 << (n + 4096).bit_length()
@@ -64,11 +65,11 @@ def realzar(x: np.ndarray) -> np.ndarray:
     g = 10 ** (np.interp(f, *zip(*REALCE)) / 20)
     y = np.fft.irfft(np.fft.rfft(x, m) * g, m)[:n]
     pico = float(np.abs(y).max() or 1)
-    return (y * min(1.0, 0.72 / pico)).astype(np.float32)
+    return (y * min(1.0, tope / pico)).astype(np.float32)
 
 
-def a_opus(datos: bytes) -> bytes:
-    x = realzar(pcm(datos))
+def _opus(datos: bytes, tope: float) -> bytes:
+    x = realzar(pcm(datos), tope)
     sale = io.BytesIO()
     with av.open(sale, "w", format="ogg") as c:
         s = c.add_stream("libopus", rate=HZ, layout="mono")
@@ -85,6 +86,19 @@ def a_opus(datos: bytes) -> bytes:
     return sale.getvalue()
 
 
+def _pico(datos: bytes) -> float:
+    return float(np.abs(pcm(datos)).max() or 0)
+
+
+def a_opus(datos: bytes) -> bytes:
+    """Opus sin saturar: si al volver a leerla la voz se pasa, se baja y se repite."""
+    for tope in (0.72, 0.62, 0.52, 0.42):
+        sale = _opus(datos, tope)
+        if _pico(sale) <= 0.98:
+            break
+    return sale
+
+
 def _uno(ruta: str) -> tuple[int, int]:
     p = Path(ruta)
     antes = p.read_bytes()
@@ -93,7 +107,7 @@ def _uno(ruta: str) -> tuple[int, int]:
     gardada = CACHE / f"{p.stem}.{zlib.crc32(antes):08x}.{KBPS}b.opus"
     if gardada.exists():
         despois = gardada.read_bytes()
-    else:
+    if not gardada.exists() or _pico(despois) > 0.98:
         despois = a_opus(antes)
         gardada.write_bytes(despois)
     d0 = len(pcm(antes)) / HZ
