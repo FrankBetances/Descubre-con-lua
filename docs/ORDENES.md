@@ -1212,7 +1212,7 @@ Estado: abierta
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (los pasos de EMPEZAR), android/app/src/main/kotlin/com/earlify/descubreconlua/MainActivity.kt (cómo suena una voz en Android) y tools/voces_android.py (las voces en Opus).
 - [x] Inicio, En casa, Hoy, EMPEZAR, de 0 a 6 años: la última tarjeta («Repasamos en la escena») dice cada palabra al tocarla, en las 200 semanas · evidencia: test/features/empezar_escena_test.dart, docs/capturas/o20261222-ultima-tarjeta-con-voz.png
 - [x] En 0 a 2 años, los días de solo repaso, la tarjeta «La canción del proyecto» dice el título al tocarlo, en gallego y en castellano, los diez meses; las 18 voces que faltaban están grabadas · evidencia: test/features/empezar_escena_test.dart, voice-corpus.json
-- [x] Las 2683 preguntas propias de cada día de 2 a 6 años, que estaban sin grabar, tienen su voz normal y lenta, y nada de lo que EMPEZAR deja tocar sale mudo · evidencia: test/data/leccion_sen_mudos_test.dart
+- [x] Las 2683 preguntas propias de cada día de 2 a 6 años, que estaban sin grabar, tienen su voz normal y lenta, y nada de lo que EMPEZAR deja tocar sale mudo · evidencia: test/data/leccion_sen_mudos_test.dart, docs/capturas/o20261222-voces-antes-y-despues.png
 - [x] Las voces en Opus se reproducen en un Android arrancado, con el mismo reproductor que usa la app · evidencia: docs/PRUEBA_ANDROID_777.md, docs/capturas/android-777-pregunta-muda.png
 - [ ] Con la misma versión, la misma edad y la misma fecha, los ejercicios son los mismos en Android y en iPhone; Frank dice qué build lleva el móvil de su esposa · evidencia:
 
