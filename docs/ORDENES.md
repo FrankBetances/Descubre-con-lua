@@ -1199,9 +1199,11 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 
 Estado: abierta
 > (22/12/2026) «Además Mueve a su edad las 81 palabras que están en una edad más baja de la que les toca, cuando termine este todo arreglado genera un nuevo Build para subir al play store»
+> (23/12/2026) «Mueve cuatro y compila»
 Fuente: tools/curriculo/curriculo_2_6.py (las cuatro palabras oficiales de cada semana), referencias/fuentes/ (Cambridge y Oxford, niveles A1 y A2), referencias/base/curriculo-vocabulario-infantil-2-6.txt y assets/content/escenas/ (las escenas que las usan).
-- [ ] Recuento en la fuente antes de mover ninguna, y Frank elige con la lista delante: de las 81, 52 son palabras oficiales de su semana, 13 van en una escena aprobada y 16 están sueltas (tools/palabras_a2.py) · evidencia:
-- [ ] Cada palabra que Frank diga pasa a su edad con su gesto, su lámina, su escena, su conexión, su pregunta, su cuento y su lección, y no se pierde ninguna de las 3569 · evidencia:
+- [x] Recuento en la fuente antes de mover ninguna, y Frank elige con la lista delante: de las 81, 52 son palabras oficiales de su semana, 13 van en una escena aprobada y 16 están sueltas · evidencia: tools/palabras_a2.py
+- [x] Greet, Comfortable, Discover y Surprising salen de 0 a 2 años y entran en 4 a 5 años, cada una en una semana de su tema; las otras 77 se quedan · evidencia: test/data/catro_palabras_movidas_test.dart
+- [x] Cada palabra que Frank diga pasa a su edad con su gesto, su lámina, su escena, su conexión, su pregunta, su cuento y su lección, y no se pierde ninguna de las 3569 · evidencia: test/data/tpr_3569_todas_test.dart, test/data/catro_palabras_movidas_test.dart
 - [ ] Build nuevo de Android para Google Play, con todo lo anterior y con la captura vista por Frank · evidencia:
 
 ## O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone

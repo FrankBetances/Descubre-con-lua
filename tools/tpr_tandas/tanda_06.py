@@ -76,6 +76,7 @@ from tpr_tandas.comun_tpr import (  # noqa: E402
     nino_busto,
     nino_caminando,
     nino_corriendo,
+    nino_inclinado,
     notas_col,
     ondas_calor,
     ondas_sonido,
@@ -1489,10 +1490,15 @@ def _escenas() -> dict[str, tuple[str, list[dict], str, str | None]]:
         ] + _mano_indice(116, 66, -1, -1, (ROSA, ROSA_OSCURO)),
         "Rostro sonriente señalando el hoyuelo marcado junto a la sonrisa.")
     put("discover", "C",
-        fondo_sala() + bebe_sentado(46, 46, (AMARILLO, AMARILLO_OSCURO)) + fl("Basket", 76, 36, 48) + [
-            E(96, 44, 6, 7, BARRO), E(108, 46, 5, 5, ROJO),
-        ],
-        "Bebé curioso descubriendo objetos naturales dentro de una cesta.")
+        fondo_prado() + fl("Snail", 104, 52, 26) + [
+            L("M92 78 Q86 60 78 50", VERDE_OSCURO, 3.0),
+            L("M92 78 Q93 56 92 42", VERDE_OSCURO, 3.0),
+            L("M92 78 Q99 62 106 48", VERDE_OSCURO, 3.0),
+            E(76, 46, 9, 6, VERDE, VERDE_OSCURO, 1.8),
+            E(92, 38, 7, 9, VERDE, VERDE_OSCURO, 1.8),
+            E(106, 43, 9, 6, VERDE, VERDE_OSCURO, 1.8),
+        ] + nino_inclinado(44, 32),
+        "Niño que se inclina a mirar detrás de una planta y descubre un caracol.")
     put("dot", "D",
         fondo_mesa() + [
             E(72, 46, 12, 12, AZUL, AZUL_OSCURO, 2.2),

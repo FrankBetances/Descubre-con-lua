@@ -1802,6 +1802,24 @@
           "nivel": "frecuente",
           "curriculum_order": 98,
           "lamina": "pal_xesto_that_s_ok"
+        },
+        {
+          "id": "0_2.setembro.s4.comfortable",
+          "en": "Comfortable",
+          "gl": "Cómodo",
+          "es": "Cómodo",
+          "tprAction": {
+            "gl": "Colocar un coxín detrás das costas",
+            "es": "Colocar un cojín detrás de la espalda"
+          },
+          "category": "adjective",
+          "lamina": "pal_comfortable",
+          "steam_pillar": "core_language",
+          "curriculum_block": "adjective_opposite",
+          "semantic_field": "sensory_contrast",
+          "importancia": 15.0,
+          "nivel": "frecuente",
+          "curriculum_order": 99
         }
       ]
     }

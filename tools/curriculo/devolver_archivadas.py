@@ -110,7 +110,20 @@ def _escena() -> dict[str, tuple[str, int, int]]:
     return _ESCENA
 
 
+# O-20261222-6: las movió Frank el 23/12/2026 («Mueve cuatro y compila»): son
+# demasiado abstractas para 0 a 2 años. Cada una va a la semana de 4 a 5 años de
+# su tema, y ninguna regla de abajo las devuelve a su sitio de antes.
+MOVIDAS_POR_FRANK = {
+    "0_2.setembro.s1.greet": ("curso_4_5", 12, 4),
+    "0_2.setembro.s4.comfortable": ("curso_4_5", 9, 4),
+    "0_2.novembro.s1.discover": ("curso_4_5", 4, 4),
+    "0_2.febreiro.s3.surprising": ("curso_4_5", 2, 4),
+}
+
+
 def destino(p: dict, a1: set[str], a2: set[str]) -> tuple[str, int, int]:
+    if p["id"] in MOVIDAS_POR_FRANK:
+        return MOVIDAS_POR_FRANK[p["id"]]
     # La escena de una semana coloca sus palabras en esa edad y esa semana
     # (tools/gen_escenas.py), salvo una frase en 0 a 2 o 2 a 3.
     esc = _escena().get(p["en"].lower().strip(" !?.,"))

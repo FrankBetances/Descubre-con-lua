@@ -4818,7 +4818,8 @@
       "frustrated",
       "how do you feel",
       "i feel happy because we play",
-      "that's ok"
+      "that's ok",
+      "comfortable"
      ],
      "conexiones": [
       {
@@ -4862,6 +4863,13 @@
        "a": "clean",
        "es": "Se cayó la pintura y se puede limpiar, así que no pasa nada.",
        "gl": "Caeu a pintura e pódese limpar, así que non pasa nada."
+      },
+      {
+       "de": "comfortable",
+       "tipo": "sensacion",
+       "a": "feel",
+       "es": "Nos sentimos cómodos con un cojín blando detrás.",
+       "gl": "Sentímonos cómodos cun coxín brando detrás."
       }
      ],
      "cadena": [
@@ -4923,6 +4931,16 @@
        "palabras": [
         "that's ok",
         "clean"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "We feel comfortable with a soft cushion behind us. Can you sit like that?",
+       "es": "Nos sentimos cómodos con un cojín blando detrás. ¿Te sientas así?",
+       "gl": "Sentímonos cómodos cun coxín brando detrás. Sentas así?",
+       "palabras": [
+        "comfortable",
+        "feel"
        ]
       }
      ]
@@ -5017,6 +5035,16 @@
      "significado": {
       "gl": "Consolar",
       "es": "Consolar"
+     }
+    },
+    "comfortable": {
+     "clave": "comfortable",
+     "id": "0_2.setembro.s4.comfortable",
+     "en": "Comfortable",
+     "lamina": "pal_comfortable",
+     "significado": {
+      "gl": "Cómodo",
+      "es": "Cómodo"
      }
     },
     "cushion circle": {
@@ -21581,7 +21609,8 @@
       "give away",
       "grateful heart",
       "help others",
-      "keep warm together"
+      "keep warm together",
+      "thank you so much"
      ],
      "conexiones": [
       {
@@ -21625,6 +21654,13 @@
        "a": "scarf",
        "es": "Una bufanda larga para dos y toca calentarse juntos.",
        "gl": "Unha bufanda longa para dous e toca quentarse xuntos."
+      },
+      {
+       "de": "thank you so much",
+       "tipo": "necesita",
+       "a": "give",
+       "es": "Si alguien te quiere dar algo, contestas: ¡muchísimas gracias!",
+       "gl": "Se alguén che quere dar algo, contestas: moitísimas grazas!"
       }
      ],
      "cadena": [
@@ -21693,27 +21729,30 @@
         "keep warm together",
         "scarf"
        ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "When friends give you something, you can tell them: thank you so much! Show me!",
+       "es": "Si alguien te quiere dar algo, contestas: ¡muchísimas gracias! ¡Con un abrazo!",
+       "gl": "Se alguén che quere dar algo, contestas: moitísimas grazas! Cunha aperta!",
+       "palabras": [
+        "thank you so much",
+        "give"
+       ]
       }
      ]
     },
     {
      "dia": 3,
      "palabras": [
-      "thank you so much",
       "warm clothes",
       "warm hands, warm heart",
       "warm-hearted",
       "coat hook",
-      "this is for you"
+      "this is for you",
+      "donate"
      ],
      "conexiones": [
-      {
-       "de": "thank you so much",
-       "tipo": "necesita",
-       "a": "give",
-       "es": "Si alguien te quiere dar algo, contestas: ¡muchísimas gracias!",
-       "gl": "Se alguén che quere dar algo, contestas: moitísimas grazas!"
-      },
       {
        "de": "warm clothes",
        "tipo": "contiene",
@@ -21741,19 +21780,16 @@
        "a": "hat",
        "es": "Te ofrezco un gorro y te digo: esto es para ti.",
        "gl": "Ofrézoche un gorro e dígoche: isto é para ti."
+      },
+      {
+       "de": "donate",
+       "tipo": "accion",
+       "a": "coat",
+       "es": "Hay niños con frío y la familia puede donar un abrigo.",
+       "gl": "Hai nenos con frío e a familia pode doar un abrigo."
       }
      ],
      "cadena": [
-      {
-       "tipo": "cuerpo",
-       "en": "When friends give you something, you can tell them: thank you so much! Show me!",
-       "es": "Si alguien te quiere dar algo, contestas: ¡muchísimas gracias! ¡Con un abrazo!",
-       "gl": "Se alguén che quere dar algo, contestas: moitísimas grazas! Cunha aperta!",
-       "palabras": [
-        "thank you so much",
-        "give"
-       ]
-      },
       {
        "tipo": "toca",
        "en": "A coat, a hat and gloves are warm clothes. Which one goes on first?",
@@ -21765,9 +21801,9 @@
        ],
        "respuesta": "warm clothes",
        "opciones": [
+        "warm clothes",
         "warm hands, warm heart",
-        "warm-hearted",
-        "warm clothes"
+        "warm-hearted"
        ]
       },
       {
@@ -21799,28 +21835,31 @@
         "this is for you",
         "hat"
        ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "Someone is cold, so our family can donate a coat. Which coat is small?",
+       "es": "Hay niños con frío y la familia puede donar un abrigo. ¿Cuál te queda pequeño?",
+       "gl": "Hai nenos con frío e a familia pode doar un abrigo. Cal che queda pequeno?",
+       "palabras": [
+        "donate",
+        "coat"
+       ]
       }
      ]
     },
     {
      "dia": 4,
      "palabras": [
-      "donate",
       "generous",
       "kindness",
       "neighbour",
       "thoughtful",
       "we share because we care",
-      "write a card"
+      "write a card",
+      "greet"
      ],
      "conexiones": [
-      {
-       "de": "donate",
-       "tipo": "accion",
-       "a": "coat",
-       "es": "Hay niños con frío y la familia puede donar un abrigo.",
-       "gl": "Hai nenos con frío e a familia pode doar un abrigo."
-      },
       {
        "de": "generous",
        "tipo": "tipo",
@@ -21862,19 +21901,16 @@
        "a": "wish",
        "es": "Vamos a escribir una postal con un deseo para alguien querido.",
        "gl": "Imos escribir unha postal cun desexo para alguén querido."
+      },
+      {
+       "de": "greet",
+       "tipo": "accion",
+       "a": "polite",
+       "es": "El vecino educado sonríe para saludar en la puerta.",
+       "gl": "O veciño educado sorrí para saudar na porta."
       }
      ],
      "cadena": [
-      {
-       "tipo": "cuerpo",
-       "en": "Someone is cold, so our family can donate a coat. Which coat is small?",
-       "es": "Hay niños con frío y la familia puede donar un abrigo. ¿Cuál te queda pequeño?",
-       "gl": "Hai nenos con frío e a familia pode doar un abrigo. Cal che queda pequeno?",
-       "palabras": [
-        "donate",
-        "coat"
-       ]
-      },
       {
        "tipo": "cuerpo",
        "en": "A generous friend likes to give, when it is big or small. What would you give?",
@@ -21933,6 +21969,16 @@
        "palabras": [
         "write a card",
         "wish"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "Our polite neighbour smiles to greet us at the door. How do you greet a friend?",
+       "es": "El vecino educado sonríe para saludar en la puerta. ¿Cómo saludas a un amigo?",
+       "gl": "O veciño educado sorrí para saudar na porta. Como saúdas a un amigo?",
+       "palabras": [
+        "greet",
+        "polite"
        ]
       }
      ]
@@ -22047,6 +22093,16 @@
      "significado": {
       "gl": "Corazón agradecido",
       "es": "Corazón agradecido"
+     }
+    },
+    "greet": {
+     "clave": "greet",
+     "id": "0_2.setembro.s1.greet",
+     "en": "Greet",
+     "lamina": "pal_greet",
+     "significado": {
+      "gl": "Saudar",
+      "es": "Saludar"
      }
     },
     "hat": {
@@ -32846,7 +32902,8 @@
       "sock puppet",
       "tails and wings",
       "bow to the audience",
-      "dialogue"
+      "dialogue",
+      "first he whispers, then he shouts"
      ],
      "conexiones": [
       {
@@ -32890,6 +32947,13 @@
        "a": "hello",
        "es": "Un diálogo va con un hola, otro hola y turnos.",
        "gl": "Un diálogo vai cun ola, outro ola e quendas."
+      },
+      {
+       "de": "first he whispers, then he shouts",
+       "tipo": "contrario",
+       "a": "shout",
+       "es": "Primero susurra, luego grita: voz bajita y después un grito.",
+       "gl": "Primeiro murmura, despois berra: voz baixiña e logo un berro."
       }
      ],
      "cadena": [
@@ -32958,28 +33022,31 @@
         "dialogue",
         "hello"
        ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "First he whispers, then he shouts: a tiny voice, then a shout. Try it!",
+       "es": "Primero susurra, luego grita: voz bajita y después un grito. ¡Pruébalo!",
+       "gl": "Primeiro murmura, despois berra: voz baixiña e logo un berro. Próbao!",
+       "palabras": [
+        "first he whispers, then he shouts",
+        "shout"
+       ]
       }
      ]
     },
     {
      "dia": 4,
      "palabras": [
-      "first he whispers, then he shouts",
       "handmade",
       "hello, i'm sock",
       "puppeteer",
       "strings",
       "reply",
-      "talkative"
+      "talkative",
+      "surprising"
      ],
      "conexiones": [
-      {
-       "de": "first he whispers, then he shouts",
-       "tipo": "contrario",
-       "a": "shout",
-       "es": "Primero susurra, luego grita: voz bajita y después un grito.",
-       "gl": "Primeiro murmura, despois berra: voz baixiña e logo un berro."
-      },
       {
        "de": "hello, i'm sock",
        "tipo": "accion",
@@ -33014,19 +33081,16 @@
        "a": "cat",
        "es": "Nuestro gato hablador dice miau todo el día.",
        "gl": "O noso gato faladeiro di miau todo o día."
+      },
+      {
+       "de": "surprising",
+       "tipo": "sensacion",
+       "a": "voice",
+       "es": "¡Un oso grande con voz chiquitita es sorprendente!",
+       "gl": "Un oso grande con voz pequeniña é sorprendente!"
       }
      ],
      "cadena": [
-      {
-       "tipo": "cuerpo",
-       "en": "First he whispers, then he shouts: a tiny voice, then a shout. Try it!",
-       "es": "Primero susurra, luego grita: voz bajita y después un grito. ¡Pruébalo!",
-       "gl": "Primeiro murmura, despois berra: voz baixiña e logo un berro. Próbao!",
-       "palabras": [
-        "first he whispers, then he shouts",
-        "shout"
-       ]
-      },
       {
        "tipo": "cuerpo",
        "en": "The sock waves hello and tells us: hello, I'm Sock! What is your name?",
@@ -33048,9 +33112,9 @@
        ],
        "respuesta": "puppeteer",
        "opciones": [
+        "reply",
         "puppeteer",
-        "strings",
-        "reply"
+        "strings"
        ]
       },
       {
@@ -33064,9 +33128,9 @@
        ],
        "respuesta": "strings",
        "opciones": [
+        "strings",
         "reply",
-        "talkative",
-        "strings"
+        "talkative"
        ]
       },
       {
@@ -33087,6 +33151,16 @@
        "palabras": [
         "talkative",
         "cat"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "A big bear with a tiny voice is surprising! Can you open your eyes like that?",
+       "es": "¡Un oso grande con voz chiquitita es sorprendente! ¿Abres así los ojos?",
+       "gl": "Un oso grande con voz pequeniña é sorprendente! Abres así os ollos?",
+       "palabras": [
+        "surprising",
+        "voice"
        ]
       }
      ]
@@ -33361,6 +33435,16 @@
      "significado": {
       "gl": "Fíos",
       "es": "Hilos"
+     }
+    },
+    "surprising": {
+     "clave": "surprising",
+     "id": "0_2.febreiro.s3.surprising",
+     "en": "Surprising",
+     "lamina": "pal_xesto_surprising",
+     "significado": {
+      "gl": "Sorprendente",
+      "es": "Sorprendente"
      }
     },
     "tails and wings": {
@@ -44441,7 +44525,8 @@
       "build a nest",
       "compost",
       "eco-friendly",
-      "glass jar"
+      "glass jar",
+      "leave only footprints"
      ],
      "conexiones": [
       {
@@ -44478,6 +44563,13 @@
        "a": "shell",
        "es": "Guardamos una concha vacía en un tarro de cristal.",
        "gl": "Gardamos unha cuncha baleira nun bote de vidro."
+      },
+      {
+       "de": "leave only footprints",
+       "tipo": "protege",
+       "a": "shell",
+       "es": "En la playa, deja solo huellas: las conchas se quedan.",
+       "gl": "Na praia, deixa só pegadas: as cunchas quedan."
       }
      ],
      "cadena": [
@@ -44538,9 +44630,19 @@
        ],
        "respuesta": "glass jar",
        "opciones": [
+        "leave only footprints",
         "rubbish",
-        "bin",
         "glass jar"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "On the beach, leave only footprints: each shell stays. Can you stamp one?",
+       "es": "En la playa, deja solo huellas: las conchas se quedan. ¿Marcas tu pie?",
+       "gl": "Na praia, deixa só pegadas: as cunchas quedan. Marcas o teu pé?",
+       "palabras": [
+        "leave only footprints",
+        "shell"
        ]
       }
      ]
@@ -44548,21 +44650,14 @@
     {
      "dia": 4,
      "palabras": [
-      "leave only footprints",
       "plastic goes in the yellow bin",
       "recycling bin",
       "reuse",
       "thumbs up for a clean beach",
-      "wasteful"
+      "wasteful",
+      "discover"
      ],
      "conexiones": [
-      {
-       "de": "leave only footprints",
-       "tipo": "protege",
-       "a": "shell",
-       "es": "En la playa, deja solo huellas: las conchas se quedan.",
-       "gl": "Na praia, deixa só pegadas: as cunchas quedan."
-      },
       {
        "de": "plastic goes in the yellow bin",
        "tipo": "accion",
@@ -44597,19 +44692,16 @@
        "a": "water",
        "es": "Un grifo abierto es algo que desperdicia agua.",
        "gl": "Unha billa aberta é algo que malgasta auga."
+      },
+      {
+       "de": "discover",
+       "tipo": "lugar",
+       "a": "plant",
+       "es": "Miramos detrás de la planta y descubrimos un caracol.",
+       "gl": "Miramos detrás da planta e descubrimos un caracol."
       }
      ],
      "cadena": [
-      {
-       "tipo": "cuerpo",
-       "en": "On the beach, leave only footprints: each shell stays. Can you stamp one?",
-       "es": "En la playa, deja solo huellas: las conchas se quedan. ¿Marcas tu pie?",
-       "gl": "Na praia, deixa só pegadas: as cunchas quedan. Marcas o teu pé?",
-       "palabras": [
-        "leave only footprints",
-        "shell"
-       ]
-      },
       {
        "tipo": "cuerpo",
        "en": "Plastic goes in the yellow bin, not in the sand. Which bin is it?",
@@ -44631,9 +44723,9 @@
        ],
        "respuesta": "recycling bin",
        "opciones": [
+        "reuse",
         "thumbs up for a clean beach",
-        "recycling bin",
-        "reuse"
+        "recycling bin"
        ]
       },
       {
@@ -44664,6 +44756,16 @@
        "palabras": [
         "wasteful",
         "water"
+       ]
+      },
+      {
+       "tipo": "cuerpo",
+       "en": "We look behind the plant and discover a snail. What can you discover at home?",
+       "es": "Miramos detrás de la planta y descubrimos un caracol. ¿Qué descubres en casa?",
+       "gl": "Miramos detrás da planta e descubrimos un caracol. Que descobres na casa?",
+       "palabras": [
+        "discover",
+        "plant"
        ]
       }
      ]
@@ -44738,6 +44840,16 @@
      "significado": {
       "gl": "Cangrexo",
       "es": "Cangrejo"
+     }
+    },
+    "discover": {
+     "clave": "discover",
+     "id": "0_2.novembro.s1.discover",
+     "en": "Discover",
+     "lamina": "pal_discover",
+     "significado": {
+      "gl": "Descubrir",
+      "es": "Descubrir"
      }
     },
     "eco-friendly": {

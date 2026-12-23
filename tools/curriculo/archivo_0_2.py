@@ -12,6 +12,14 @@ ARCHIVO = Path(__file__).resolve().parent / "archivo_palabras_fuera_de_edad.json
 REGISTRO = Path(__file__).resolve().parent / "palabras_devueltas_20261220.json"
 
 
+# O-20261222-6: estas cuatro salieron de 0 a 2 años por orden de Frank; no
+# vuelven a sus cuentos, unidades ni lecciones.
+SALIERON_DE_0_2 = {
+    "0_2.setembro.s1.greet", "0_2.setembro.s4.comfortable",
+    "0_2.novembro.s1.discover", "0_2.febreiro.s3.surprising",
+}
+
+
 def entradas() -> list[dict]:
     out = []
     if ARCHIVO.exists():
@@ -21,4 +29,4 @@ def entradas() -> list[dict]:
         r = json.loads(REGISTRO.read_text(encoding="utf-8"))
         out += [p for p in r["entradas"] if p["id"].startswith("0_2.")
                 and r["destinos"].get(p["id"], ["curso_0_2"])[0] != "curso_0_2"]
-    return out
+    return [p for p in out if p["id"] not in SALIERON_DE_0_2]

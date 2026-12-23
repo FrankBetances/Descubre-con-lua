@@ -889,7 +889,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Disagree | Non estar de acordo | No estar de acuerdo | Negar con el dedo | `pal_cur_disagree` | banco | Fluent «Person gesturing no»: enseña «disagree» o su gesto (currículo 2-6, O-20261217-7). |
 | Disagreement | Desacordo | Desacuerdo | Negar con la cabeza | `pal_xesto_disagreement` | nova | Dibuja el gesto de su acción TPR, «Negar con la cabeza», con lo que nombra la palabra. |
 | Disco | Discoteca | Discoteca | Señalar arriba y abajo bailando | `pal_disco` | nova | Pista oscura iluminada por bola de espejos con niño bailando señalando arriba y abajo. |
-| Discover | Descubrir | Descubrir | — | `pal_discover` | composta | Bebé curioso descubriendo objetos naturales dentro de una cesta. |
+| Discover | Descubrir | Descubrir | Apartar una hoja imaginaria y mirar qué hay detrás | `pal_discover` | composta | Niño que se inclina a mirar detrás de una planta y descubre un caracol. |
 | Distant | Afastado | Distante | Señalar lejos | `pal_distant` | nova | Mano señalando a una cima lejana en el horizonte tras la pradera. |
 | Dive deep | Mergullarse fondo | Bucear hondo | Bajar despacio | `pal_dive_deep` | nova | Buceador descendiendo hacia el fondo marino profundo con burbujas. |
 | Dive for fish | Mergullarse a pescar | Zambullirse a pescar | Bajar las manos juntas en picado | `pal_dive_for_fish` | nova | Ave marina bajando en picado a por un pez bajo el agua. |
@@ -1428,7 +1428,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Green shoot | Gromo | Brote | Subir un dedo desde el puño | `semente` | reutilizada | Semilla con brote verde saliendo de la tierra. |
 | Green | Verde | Verde | Señalar algo verde en el aula | `pal_green` | nova | Mancha/círculo verde intenso. |
 | Greener | Máis verde | Más verde | Abrir las manos como hojas | `pal_greener` | nova | Hoja pálida pasando por flecha a otra hoja de un verde mucho más vivo e intenso. |
-| Greet | Saudar | Saludar | Inclinar la cabeza y sonreír al bebé | `pal_greet` | composta | Niño sonriendo y saludando con la mano. |
+| Greet | Saudar | Saludar | Inclinar la cabeza y sonreír a quien llega | `pal_greet` | composta | Niño sonriendo y saludando con la mano. |
 | Grey | Gris | Gris | Señalar algo gris en el aula | `pal_grey` | nova | Objetos de color gris (piedra, cubo y esfera) señalados sobre la mesa. |
 | Gritty | Areento | Arenoso | Frotar arena entre los dedos | `pal_gritty` | nova | Granos gruesos y arenosos de arena notándose ásperos entre los dedos. |
 | Groovy | Marchoso | Marchoso | Bailar con mucha marcha | `pal_xesto_groovy` | nova | Dibuja el gesto de su acción TPR, «Bailar con mucha marcha», con lo que nombra la palabra. |
