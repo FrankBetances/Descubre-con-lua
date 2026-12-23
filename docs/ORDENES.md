@@ -1204,7 +1204,7 @@ Fuente: tools/curriculo/curriculo_2_6.py (las cuatro palabras oficiales de cada 
 - [x] Recuento en la fuente antes de mover ninguna, y Frank elige con la lista delante: de las 81, 52 son palabras oficiales de su semana, 13 van en una escena aprobada y 16 están sueltas · evidencia: tools/palabras_a2.py
 - [x] Greet, Comfortable, Discover y Surprising salen de 0 a 2 años y entran en 4 a 5 años, cada una en una semana de su tema; las otras 77 se quedan · evidencia: test/data/catro_palabras_movidas_test.dart
 - [x] Cada palabra que Frank diga pasa a su edad con su gesto, su lámina, su escena, su conexión, su pregunta, su cuento y su lección, y no se pierde ninguna de las 3569 · evidencia: test/data/tpr_3569_todas_test.dart, test/data/catro_palabras_movidas_test.dart, docs/capturas/o20261223-cuatro-palabras-4-5.png
-- [ ] Build nuevo de Android para Google Play, con todo lo anterior y con la captura vista por Frank · evidencia:
+- [x] Build nuevo de Android para Google Play, con todo lo anterior y con la captura vista por Frank · evidencia: docs/VISTO_BUENO.md, docs/BUILD_ANDROID_782.md
 
 ## O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone
 

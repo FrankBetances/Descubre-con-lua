@@ -359,3 +359,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: abierto el build 777 en un Android, las preguntas propias de lunes a jueves de EMPEZAR, de 2 a 6 años, salen escritas y sin altavoz. Son 2683 preguntas en inglés que nunca se grabaron, tampoco en iOS. Las escribió Claude Code el 22/12/2026 y dio el gate de voces por bueno.
 - Causa raíz: tools/voice_corpus.py recogía la cadena común de la escena y no la de cada día; el gate compara las grabaciones con esa misma lista, así que lo que la lista no ve no existe para él. Y la app oculta el altavoz si no hay grabación, sin avisar a nadie.
 - Guarda: test/data/leccion_sen_mudos_test.dart (recorre lo que EMPEZAR enseña de verdad, las 200 semanas, los cinco días y las dos lenguas, y falla si algo que se toca no tiene su grabación en el disco)
+
+## F-20261223-2 · El primer build de main (781) se cayó instalando ffmpeg
+- Qué pasó: el run 781 de main falló a los 15 minutos en «Install ffmpeg», sin llegar a las comprobaciones. El run siguiente, el 782, instaló lo mismo en segundos y salió en verde.
+- Causa raíz: la descarga se quedó colgada y el paso no tenía un tiempo máximo por intento ni volvía a probar; solo el límite general, que tumba el run.
+- Guarda: .github/workflows/ci.yml (tres intentos, cada uno con su tiempo máximo, y al final se comprueba que ffmpeg responde)

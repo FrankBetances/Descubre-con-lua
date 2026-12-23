@@ -172,8 +172,17 @@ jobs:
       - name: Install ffmpeg
         timeout-minutes: 15
         run: |
-          sudo apt-get -o Acquire::Retries=3 update -qq
-          sudo apt-get -o Acquire::Retries=3 install -y -qq ffmpeg
+          # F-20261223-2: el servidor de Ubuntu dejó la descarga colgada 15
+          # minutos y tumbó el build. Cada intento tiene su tiempo máximo.
+          for intento in 1 2 3; do
+            if sudo timeout -k 10 90 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 update -qq \
+              && sudo timeout -k 10 180 apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 install -y -qq ffmpeg; then
+              break
+            fi
+            echo "ffmpeg: intento $intento sin éxito"
+            sudo dpkg --configure -a || true
+          done
+          ffmpeg -version > /dev/null
 
       # F-20261202-4: Gradle descargaba el NDK en mitad de la compilación del
       # APK, sin reintento, y una descarga corrupta («Error reading Zip
