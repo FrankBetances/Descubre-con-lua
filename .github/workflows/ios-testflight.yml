@@ -43,7 +43,9 @@ jobs:
     # ITMS-90725 (builds 4 y 6): macos-15 llega como mucho a Xcode 26.3 (SDK de
     # iOS 26.2). Los Xcode 27 los instala GitHub en la imagen macos-26.
     runs-on: ${{ inputs.runner || 'macos-26' }}
-    timeout-minutes: 75
+    # Límites para macos-26-intel, que compila a menos de la mitad de velocidad:
+    # el run 51353997050 agotó 30 min en un paso que en arm64 tarda 15.
+    timeout-minutes: 200
     env:
       APPLE_ASC_KEY_ID: ${{ secrets.APPLE_ASC_KEY_ID }}
       APPLE_ASC_ISSUER_ID: ${{ secrets.APPLE_ASC_ISSUER_ID }}
@@ -104,7 +106,7 @@ jobs:
           cache: true
 
       - name: Preparar Flutter para el archivo de Xcode
-        timeout-minutes: 30
+        timeout-minutes: 75
         run: |
           set -euo pipefail
           flutter pub get
@@ -121,7 +123,7 @@ jobs:
           echo "ASC_KEY_PATH=$RUNNER_TEMP/asc/AuthKey_${APPLE_ASC_KEY_ID}.p8" >> "$GITHUB_ENV"
 
       - name: Archivar sin firma de desarrollo (firma de distribución al exportar)
-        timeout-minutes: 30
+        timeout-minutes: 75
         run: |
           set -euo pipefail
           mkdir -p ios-testflight
@@ -146,7 +148,7 @@ jobs:
           fi
 
       - name: Exportar y subir a TestFlight
-        timeout-minutes: 20
+        timeout-minutes: 45
         run: |
           set -euo pipefail
           cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST

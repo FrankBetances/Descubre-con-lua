@@ -202,3 +202,4 @@ para iOS:
   se escribe «no visto en iOS».
 - **Licencias**: nada NC ni ND (`tools/check_licencias.py`).
 - **Lo que se toca se prueba tocándolo** (regla 1d).
+- 2026-12-23 · [A] T6 · GitHub no dio un Mac arm64 en once intentos (run 51326532880). `ios-testflight.yml` admite `macos-26-intel`, con el mismo Xcode 26.6, y sube los límites de tiempo porque compila más despacio: el run 51353997050 agotó 30 minutos en «Preparar Flutter para el archivo de Xcode». Que el build de Intel llegue a TestFlight no está verificado todavía.
