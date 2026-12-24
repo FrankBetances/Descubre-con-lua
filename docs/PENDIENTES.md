@@ -83,5 +83,5 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad (0 criterios sin cerrar)
 - O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (1 criterios sin cerrar)
 - O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código (2 criterios sin cerrar)
-- O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (1 criterios sin cerrar)
+- O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (0 criterios sin cerrar)
 - O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (3 criterios sin cerrar)
