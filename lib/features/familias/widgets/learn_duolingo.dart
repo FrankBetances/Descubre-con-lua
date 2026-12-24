@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../core/audio/local_audio_player.dart' show AudioAssetException;
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
@@ -16,6 +17,7 @@ import '../../../core/widgets/mouth_viseme_widget.dart';
 import '../../../core/widgets/celebracion_xuntos.dart';
 import '../../../core/widgets/movimiento.dart';
 import '../../../core/widgets/session_countdown_timer.dart';
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../../data/models/word_item_model.dart';
@@ -565,6 +567,13 @@ class PasoLeccion {
 
   /// O-20261222-5: lo que se dice en la lengua de la pantalla (la canción).
   final LocalizedString? dito;
+
+  /// O-20261224-1: la pregunta de tocar: sus láminas responden.
+  final ({
+    String preguntaId,
+    List<OpcionToca> opcions,
+    String respuesta,
+  })? toca;
   const PasoLeccion({
     required this.titulo,
     required this.texto,
@@ -576,6 +585,7 @@ class PasoLeccion {
     this.conexion,
     this.voces = const [],
     this.dito,
+    this.toca,
   });
 }
 
@@ -698,6 +708,25 @@ List<PasoLeccion> pasosDaEscena(
     return null;
   }
 
+  // O-20261224-1: sin la respuesta entre las opciones no se puede celebrar;
+  // entonces las láminas quedan quietas.
+  ({String preguntaId, List<OpcionToca> opcions, String respuesta})? toca(
+      int i, PreguntaEscena q) {
+    if (!q.esToca) return null;
+    final opcions = [
+      for (final k in q.opciones)
+        if (e.palabras[k] case final w?)
+          if (w.lamina case final c?)
+            OpcionToca(id: k, en: w.en, significado: w.significado, lamina: c),
+    ];
+    if (!opcions.any((o) => o.id == q.respuesta)) return null;
+    return (
+      preguntaId: '${e.id}/${dia ?? 0}/$i',
+      opcions: opcions,
+      respuesta: q.respuesta!,
+    );
+  }
+
   final steam = e.steam?.resolve(lang);
   return [
     PasoLeccion(
@@ -744,6 +773,7 @@ List<PasoLeccion> pasosDaEscena(
           for (final k in q.esToca ? q.opciones : q.palabras)
             if (lamina(k) case final l?) l,
         ],
+        toca: toca(i, q),
       ),
     // O-20261217-3: de 2 a 6 años, el diálogo escalonado de Lúa tras
     // las preguntas: ancla en lo que ya sabe, qué es, cómo
@@ -834,6 +864,9 @@ class LeccionDuolingoScreen extends StatefulWidget {
   final DateTime? agora;
   final SessionCountdownController? timerController;
 
+  /// O-20261224-1: el STEAM de la semana, para la felicitación del final.
+  final String? steam;
+
   const LeccionDuolingoScreen({
     super.key,
     required this.pasos,
@@ -845,6 +878,7 @@ class LeccionDuolingoScreen extends StatefulWidget {
     this.crianza,
     this.agora,
     this.timerController,
+    this.steam,
   });
 
   @override
@@ -855,6 +889,9 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
   int _i = 0;
   RecompensaLua? _r;
   bool _fin = false;
+
+  /// O-20261224-1: solo en memoria; se olvidan al cerrar la lección.
+  final List<OpcionToca> _acertos = [];
   late final SessionCountdownController _timer;
   late final bool _ownsTimer;
 
@@ -1026,7 +1063,15 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                 child: _Transicion(
                   clave: _fin ? -1 : _i,
                   child: _fin
-                      ? _Fin(r: _r, lang: lang, nome: widget.crianza?.nome)
+                      ? _Fin(
+                          r: _r,
+                          lang: lang,
+                          nome: widget.crianza?.nome,
+                          acertos: widget.pasos.any((p) => p.toca != null)
+                              ? _acertos
+                              : null,
+                          steam: widget.steam,
+                        )
                       : _Folla(
                           child: _PasoVista(
                             paso: widget.pasos.isEmpty
@@ -1035,6 +1080,7 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                             lang: lang,
                             audioService: widget.audioService,
                             onEscoitar: onEscoitar,
+                            onAcerto: _acertos.add,
                           ),
                         ),
                 ),
@@ -1119,12 +1165,32 @@ class _PasoVista extends StatelessWidget {
   final AppLanguage lang;
   final OfflineAudioService? audioService;
   final ValueChanged<String>? onEscoitar;
+  final ValueChanged<OpcionToca> onAcerto;
   const _PasoVista({
     required this.paso,
     required this.lang,
     required this.audioService,
+    required this.onAcerto,
     this.onEscoitar,
   });
+
+  /// O-20261224-1: la misma grabación y el mismo orden de rutas que el
+  /// BotonEscuchar de la pregunta.
+  Future<void> _repetir(String en) async {
+    final servizo = audioService;
+    if (servizo == null) return;
+    if (servizo.isPlaying) await servizo.stop();
+    onEscoitar?.call(en);
+    for (final ruta in voiceAssetCandidates(
+        estiloIngles(en, paraNeno: true), en, AppLanguage.en)) {
+      try {
+        await servizo.playAsset(ruta);
+        return;
+      } on AudioAssetException {
+        // La siguiente grabación de la misma frase.
+      }
+    }
+  }
 
   @override
   Widget build(BuildContext context) => ListView(
@@ -1142,7 +1208,23 @@ class _PasoVista extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 24),
-          if (paso.laminas.isNotEmpty) ...[
+          if (paso.toca case final t?)
+            KeyedSubtree(
+              key: const Key('leccion_paso_laminas'),
+              child: TocaECelebra(
+                preguntaId: t.preguntaId,
+                opciones: t.opcions,
+                respuesta: t.respuesta,
+                language: lang,
+                audioService: audioService,
+                onAcerto: onAcerto,
+                prefixoClave: 'leccion_toca',
+                onRepetir: audioService == null || paso.peza == null
+                    ? null
+                    : () => _repetir(paso.peza!.en),
+              ),
+            )
+          else if (paso.laminas.isNotEmpty) ...[
             Entrada(
               orden: 2,
               // O-20261222-3: de dos en dos y a todo el ancho de la hoja: las
@@ -1466,7 +1548,17 @@ class _Fin extends StatelessWidget {
   final RecompensaLua? r;
   final AppLanguage lang;
   final String? nome;
-  const _Fin({required this.r, required this.lang, required this.nome});
+
+  /// O-20261224-1: `null` si la lección no tenía preguntas de tocar.
+  final List<OpcionToca>? acertos;
+  final String? steam;
+  const _Fin({
+    required this.r,
+    required this.lang,
+    required this.nome,
+    this.acertos,
+    this.steam,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -1487,17 +1579,41 @@ class _Fin extends StatelessWidget {
             ),
           ),
         const SizedBox(height: 6),
-        CelebracionXuntos(
-          confeti: false,
-          language: lang,
-          titular: r?.xaXogouHoxe == true
-              ? (isGl
-                  ? 'Xa xogastes hoxe.\nMañá máis!'
-                  : 'Ya jugasteis hoy.\n¡Mañana más!')
-              : (isGl
-                  ? 'Moi ben${nome == null ? '' : ', $nome'}!\nLección completada.'
-                  : '¡Muy bien${nome == null ? '' : ', $nome'}!\nLección completada.'),
-        ),
+        if (acertos case final a?) ...[
+          Text(
+            r?.xaXogouHoxe == true
+                ? (isGl
+                    ? 'Xa xogastes hoxe. Mañá máis!'
+                    : 'Ya jugasteis hoy. ¡Mañana más!')
+                : (isGl ? 'Lección completada.' : 'Lección completada.'),
+            key: const Key('leccion_fin_estado'),
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+              fontSize: 16,
+              fontWeight: FontWeight.w800,
+              color: AppTheme.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 10),
+          FelicitacionAcertos(
+            acertos: a,
+            language: lang,
+            steam: steam,
+            nome: nome,
+            confeti: false,
+          ),
+        ] else
+          CelebracionXuntos(
+            confeti: false,
+            language: lang,
+            titular: r?.xaXogouHoxe == true
+                ? (isGl
+                    ? 'Xa xogastes hoxe.\nMañá máis!'
+                    : 'Ya jugasteis hoy.\n¡Mañana más!')
+                : (isGl
+                    ? 'Moi ben${nome == null ? '' : ', $nome'}!\nLección completada.'
+                    : '¡Muy bien${nome == null ? '' : ', $nome'}!\nLección completada.'),
+          ),
         const SizedBox(height: 20),
         Entrada(
           orden: 2,
@@ -1707,6 +1823,7 @@ void abrirLeccionDuolingo(
                       if (p.en.isNotEmpty) p.en,
                   ],
         agora: agora,
+        steam: deEscena?.steam?.resolve(language),
       ),
     ),
   );
