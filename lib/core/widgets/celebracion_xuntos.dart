@@ -19,6 +19,7 @@ class CelebracionXuntos extends StatefulWidget {
     required this.language,
     this.agora,
     this.confeti = true,
+    this.child,
   });
 
   final String titular;
@@ -27,6 +28,10 @@ class CelebracionXuntos extends StatefulWidget {
 
   /// Sin confeti cuando la pantalla ya pone el suyo.
   final bool confeti;
+
+  /// O-20261224-1: lo que va entre el titular y el gesto (las imágenes
+  /// encontradas). Sin él, la celebración es la de siempre.
+  final Widget? child;
 
   static const asset = 'assets/content/premios/xestos_xuntos.json';
   static List<LocalizedString>? _xestos;
@@ -84,6 +89,10 @@ class _CelebracionXuntosState extends State<CelebracionXuntos> {
                     height: 1.15,
                   ),
                 ),
+                if (widget.child != null) ...[
+                  const SizedBox(height: 14),
+                  widget.child!,
+                ],
                 if (x != null && x.isNotEmpty) ...[
                   const SizedBox(height: 14),
                   Container(
