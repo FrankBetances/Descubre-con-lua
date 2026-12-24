@@ -341,6 +341,9 @@ jobs:
         timeout-minutes: 10
         run: |
           set -euo pipefail
+          # F-20261224-1: el demonio de Gradle se para antes; la máquina se apagó aquí.
+          pkill -f GradleDaemon || true
+          free -m
           python3 tools/aab_sin_simbolos.py build/app/outputs/bundle/release/app-release.aab | tee -a "$GITHUB_STEP_SUMMARY"
 
       # `retention-days` recorta la retención del repositorio SOLO hacia abajo.

@@ -73,7 +73,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261217-1 · EMPEZAR abre la escena de la semana; después, los builds de Android e iOS (0 criterios sin cerrar)
 - O-20261217-2 · La escena manda en toda la app de 2 a 6 años, como el proyecto en 0 a 2 (0 criterios sin cerrar)
 - O-20261217-3 · La actividad con Lúa de 2 a 6 años, escalonada con preguntas y conexiones significativas, como en 0 a 2 (0 criterios sin cerrar)
-- O-20261217-4 · El AAB de Android no pasa de los 500 MB del módulo base que admite Google Play (1 criterios sin cerrar)
+- O-20261217-4 · El AAB de Android no pasa de los 500 MB del módulo base que admite Google Play (0 criterios sin cerrar)
 - O-20261217-5 · Las escenas con sus preguntas de Lúa, dentro del juego del gato de 2 a 6 años (0 criterios sin cerrar)
 - O-20261217-6 · Las palabras de cada escena, de su edad y sin mezclar edades (1 criterios sin cerrar)
 - O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar (0 criterios sin cerrar)

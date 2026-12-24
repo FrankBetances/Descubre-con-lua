@@ -991,6 +991,7 @@ Fuente: lib/features/leccions/widgets/proxecto_0_2.dart y assets/content/acopros
 ## O-20261217-4 · El AAB de Android no pasa de los 500 MB del módulo base que admite Google Play
 Estado: abierta
 > (17/12/2026) «Además, ahora hay un problema grave, me dice Google: Algunos módulos de funciones de tu app bundle superan el tamaño comprimido máximo de descarga (500 MB). Reduce el tamaño de estos módulos: base.»
+> (24/12/2026) «Todo subió al playstore sin problemas»
 Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete de recursos de instalación voice_pack que ya existía para los significados); pubspec.yaml (assets/voice/, 632 MB, todo en el módulo base); tools/voice_corpus.py (qué grabación va al paquete). Se mantiene la calidad del audio: no se recomprime, porque parte de los niños lleva audífono o implante.
 - [x] Las grabaciones en gallego y castellano van al paquete de instalación android/voice_pack, fuera del módulo base; en iOS siguen dentro de la app (pubspec.yaml con platforms)
   Evidencia: tools/voice_corpus.py (PACK_LANGS) y lib/core/audio/voice_id.dart (voiceAssetPath) llevan el gallego y el castellano a assets/voice_pack/; pubspec.yaml los mete en la app solo en ios, linux, macos y windows; en Android van en android/voice_pack, de instalación. 21739 grabaciones movidas sin recomprimir. check_voice_coverage.py: 55436 locuciones, todas con grabación. Test: test/core/voice_id_test.dart.
@@ -998,7 +999,7 @@ Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete d
   Evidencia: tools/check_tamano_base.py en tools/gates.sh: antes del cambio, FALLO con 605 MB; después, OK con 325 MB. .github/workflows/ci.yml, paso Comprobar el paquete de voz y el tamaño de descarga, mide base/ dentro del AAB y falla por encima de 450 MB.
 - [x] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete · evidencia: docs/PRUEBA_FRANK_20261224.md (Frank lo ha probado en su Android)
   Evidencia: tests de rutas de voz en verde (voice_id_test, audio_timer_meaning_fixes_test, referential_integrity_test) y flutter test --exclude-tags capturas con 1759 en verde; Gates de main run 50082318686 en verde: el paso del paquete de voz comprueba que el AAB lleva las mismas grabaciones que assets/voice_pack y el APK universal sale del AAB con el paquete. Que suenen en un Android real no lo he verificado.
-- [ ] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB
+- [x] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB · evidencia: docs/PRUEBA_FRANK_20261224.md, docs/BUILD_ANDROID_782.md
 
 ## O-20261217-5 · Las escenas con sus preguntas de Lúa, dentro del juego del gato de 2 a 6 años
 

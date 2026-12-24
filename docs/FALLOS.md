@@ -364,3 +364,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: el run 781 de main falló a los 15 minutos en «Install ffmpeg», sin llegar a las comprobaciones. El run siguiente, el 782, instaló lo mismo en segundos y salió en verde.
 - Causa raíz: la descarga se quedó colgada y el paso no tenía un tiempo máximo por intento ni volvía a probar; solo el límite general, que tumba el run.
 - Guarda: .github/workflows/ci.yml (tres intentos, cada uno con su tiempo máximo, y al final se comprueba que ffmpeg responde)
+
+## F-20261224-1 · La máquina de main se apagó al quitar los símbolos del AAB
+- Qué pasó: el run 51572653730 de main pasó todos los gates, compiló el AAB y se apagó en «Quitar del AAB los símbolos de depuración» («The runner has received a shutdown signal»). El mismo commit había salido en verde en la rama. Lo hizo Claude Code.
+- Causa raíz: ese paso solo corre en main y reescribía el AAB con el demonio de Gradle vivo; el arreglo de F-20261222-1 lo paraba solo en el paso de la rama. Que fuera la memoria es una inferencia, no una medida.
+- Guarda: tools/check_ci_timeouts.py (falla si tools/aab_sin_simbolos.py corre con el demonio de Gradle vivo; en rojo con el flujo anterior) y .github/workflows/ci.yml (para el demonio y escribe la memoria libre antes)

@@ -14,7 +14,8 @@ Este gate falla si, en .github/workflows/*.yml:
   - una llamada a `curl` no lleva `--max-time` y `--retry`;
   - bundletool corre sin tope de memoria (`-Xmx`) o sin que un paso anterior
     del mismo job haya parado el demonio de Gradle (F-20261222-1: la máquina se
-    quedó sin responder y ni el límite del paso la paró).
+    quedó sin responder y ni el límite del paso la paró);
+  - aab_sin_simbolos.py corre con el demonio de Gradle vivo (F-20261224-1).
 """
 from __future__ import annotations
 
@@ -48,8 +49,15 @@ def main() -> int:
                         fallos.append(f"{wf.name} · «{nome}»: bundletool sin -Xmx")
                     if not gradle_parado:
                         fallos.append(f"{wf.name} · «{nome}»: bundletool con el demonio de Gradle vivo")
-                if "pkill -f GradleDaemon" in run:
-                    gradle_parado = True
+                # F-20261224-1: reescribir el AAB (medio giga) con el demonio vivo
+                # apagó la máquina de main. Compilar lo vuelve a abrir.
+                for linea in run.splitlines():
+                    if re.search(r"\bflutter build\b|\bgradlew\b", linea):
+                        gradle_parado = False
+                    elif "pkill -f GradleDaemon" in linea:
+                        gradle_parado = True
+                    elif "aab_sin_simbolos.py" in linea and not gradle_parado:
+                        fallos.append(f"{wf.name} · «{nome}»: reescribe el AAB con el demonio de Gradle vivo")
                 # Cada llamada a curl, con su continuación de línea incluida.
                 for m in re.finditer(r"\bcurl\b((?:[^\n]*\\\n)*[^\n]*)", run):
                     orde = m.group(1)
