@@ -1201,6 +1201,8 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 Estado: abierta
 > (24/12/2026) «Necesito que planifiques una nueva mejora,  creo que sería súper importante que en las actividades que ya muestra una imagen y solicite la selección de la imagen en pantalla al tocar la imagen correcta se ejecute una celebración y al finalizar la tarea se felicite por todos los aciertos, nunca penalizar, y los fallos animar a repetir, primero genera el plan de implementación»
 > (24/12/2026, a la pregunta de si aprueba el plan) «El trabajo se va a ejecutar en modo orquestador, opus al mando sonnet trabaja»
+> (24/12/2026, con Sonnet en su límite semanal, a la pregunta de si sigue Opus o se espera al domingo) «Continúa ahora»
+> (24/12/2026) «Pero sonnet está disponible ahora»
 Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
 - [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
 - [ ] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia:
