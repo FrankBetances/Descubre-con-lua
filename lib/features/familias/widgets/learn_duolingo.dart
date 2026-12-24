@@ -1208,9 +1208,10 @@ class _PasoVista extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 24),
-          if (paso.toca case final t?)
-            KeyedSubtree(
+          if (paso.toca case final t?) ...[
+            Entrada(
               key: const Key('leccion_paso_laminas'),
+              orden: 2,
               child: TocaECelebra(
                 preguntaId: t.preguntaId,
                 opciones: t.opcions,
@@ -1223,8 +1224,9 @@ class _PasoVista extends StatelessWidget {
                     ? null
                     : () => _repetir(paso.peza!.en),
               ),
-            )
-          else if (paso.laminas.isNotEmpty) ...[
+            ),
+            const SizedBox(height: 16),
+          ] else if (paso.laminas.isNotEmpty) ...[
             Entrada(
               orden: 2,
               // O-20261222-3: de dos en dos y a todo el ancho de la hoja: las
