@@ -18,7 +18,8 @@ import 'package:descubre_con_lua/features/rutinas/widgets/visual_ability_rating_
 
 /// O-20261216-2 · F-20261216-1: la sesión diaria sigue la escena de la semana.
 /// Cada pregunta de la cadena sale en orden, con sus tres láminas cuando el
-/// niño tiene que tocar, y no se avanza hasta tocar la buena.
+/// niño tiene que tocar. O-20261224-1: tocar la buena celebra, y sin acertar
+/// se sigue igual.
 void main() {
   late ProgramaTpr programa;
   late EscenasCurso escenas;
@@ -142,8 +143,9 @@ void main() {
   });
 
   testWidgets(
-      'tocar cada pregunta de la escena del árbol: la lámina mala no deja '
-      'seguir, la buena sí, y aparece la siguiente pregunta', (tester) async {
+      'tocar cada pregunta de la escena del árbol: la lámina mala anima y deja '
+      'seguir, la buena celebra, y aparece la siguiente pregunta',
+      (tester) async {
     tester.view.physicalSize = const Size(430, 932);
     tester.view.devicePixelRatio = 1.0;
     addTearDown(tester.view.reset);
@@ -193,7 +195,9 @@ void main() {
     expect(find.textContaining(escena.tema.es), findsOneWidget);
     expect(find.textContaining(escena.steam!.es), findsOneWidget);
 
-    final next = find.byKey(const Key('session_step_next'));
+    // Sin mirar si está a la vista: el ánimo de Lúa alarga el paso.
+    final next =
+        find.byKey(const Key('session_step_next'), skipOffstage: false);
     var preguntasVistas = 0;
     for (var i = 0; i < pasos.length; i++) {
       final paso = pasos[i];
@@ -218,15 +222,16 @@ void main() {
           await tester.pump();
           expect(
             tester.widget<FilledButton>(next).onPressed,
-            isNull,
-            reason: 'con la lámina mala no se sigue: ${p.en}',
+            isNotNull,
+            reason: 'sin acertar se sigue igual: ${p.en}',
           );
-          expect(find.textContaining('¡Casi!'), findsOneWidget);
+          expect(find.byKey(const Key('escena_opcion_animo')), findsOneWidget);
           await tester.tap(find.byKey(Key('escena_opcion_${p.respuesta}')));
           await tester.pump();
-          expect(find.text('¡Muy bien! Esa es.'), findsOneWidget);
+          expect(find.byKey(const Key('escena_opcion_acerto')), findsOneWidget);
+          expect(find.byKey(const Key('escena_opcion_animo')), findsNothing);
         }
-      } else if (paso.requiresChoice && paso.word != null) {
+      } else if (paso.tocaImaxe && paso.word != null) {
         final f = find.byKey(Key('session_choice_${paso.word!.id}'));
         await tester.ensureVisible(f);
         await tester.tap(f);

@@ -154,7 +154,7 @@ void main() {
           await tester.ensureVisible(f);
           await tester.tap(f);
           await tester.pump();
-        } else if (paso.requiresChoice && paso.word != null) {
+        } else if (paso.tocaImaxe && paso.word != null) {
           final f = find.byKey(Key('session_choice_${paso.word!.id}'));
           await tester.ensureVisible(f);
           await tester.tap(f);

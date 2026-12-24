@@ -217,18 +217,22 @@ class _SessionCountdownTimerState extends State<SessionCountdownTimer>
     setState(() {});
   }
 
+  Future<void> _soarAviso() async {
+    final svc = widget.audioService;
+    if (svc == null) return;
+    try {
+      if (svc.isPlaying) {
+        await svc.stop();
+      }
+      await svc.playAsset(SessionCountdownController.chimeAssetPath);
+    } catch (_) {}
+  }
+
   Future<void> _handleExpired() async {
     _modalVisible = true;
-    final svc = widget.audioService;
-    if (svc != null) {
-      try {
-        if (svc.isPlaying) {
-          await svc.stop();
-        }
-        await svc.playAsset(SessionCountdownController.chimeAssetPath);
-      } catch (_) {}
-    }
-    if (!mounted) return;
+    // Sin esperar al aviso sonoro: quien usa el reloj puede retirarlo de la
+    // pantalla al cumplirse el tiempo, y el diálogo no llegaría a salir.
+    unawaited(_soarAviso());
     await showDialog<void>(
       context: context,
       barrierDismissible: false,

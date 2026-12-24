@@ -102,7 +102,7 @@ void main() {
             checkedWaitPauseNoAutoAdvance = true;
           }
 
-          if (step.requiresChoice && step.word != null) {
+          if (step.tocaImaxe && step.word != null) {
             final choiceFinder =
                 find.byKey(Key('session_choice_${step.word!.id}'));
             await tester.ensureVisible(choiceFinder);

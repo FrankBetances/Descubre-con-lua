@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../../../core/audio/local_audio_player.dart' show AudioAssetException;
 import '../../../core/audio/offline_audio_service.dart';
+import '../../../core/audio/repetir_ingles.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
@@ -1174,24 +1174,6 @@ class _PasoVista extends StatelessWidget {
     this.onEscoitar,
   });
 
-  /// O-20261224-1: la misma grabación y el mismo orden de rutas que el
-  /// BotonEscuchar de la pregunta.
-  Future<void> _repetir(String en) async {
-    final servizo = audioService;
-    if (servizo == null) return;
-    if (servizo.isPlaying) await servizo.stop();
-    onEscoitar?.call(en);
-    for (final ruta in voiceAssetCandidates(
-        estiloIngles(en, paraNeno: true), en, AppLanguage.en)) {
-      try {
-        await servizo.playAsset(ruta);
-        return;
-      } on AudioAssetException {
-        // La siguiente grabación de la misma frase.
-      }
-    }
-  }
-
   @override
   Widget build(BuildContext context) => ListView(
         key: const Key('leccion_paso'),
@@ -1222,7 +1204,8 @@ class _PasoVista extends StatelessWidget {
                 prefixoClave: 'leccion_toca',
                 onRepetir: audioService == null || paso.peza == null
                     ? null
-                    : () => _repetir(paso.peza!.en),
+                    : () => repetirEnIngles(audioService, paso.peza!.en,
+                        onEscoitar: onEscoitar),
               ),
             ),
             const SizedBox(height: 16),

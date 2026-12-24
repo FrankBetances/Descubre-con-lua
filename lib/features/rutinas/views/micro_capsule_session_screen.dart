@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
+import '../../../core/audio/repetir_ingles.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
@@ -11,11 +12,13 @@ import '../../../core/brand/lua_pixel.dart';
 import '../../../core/curriculum/escenas.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
+import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/session_countdown_timer.dart';
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/word_item_model.dart';
@@ -131,7 +134,9 @@ class DailySessionStep {
     this.numeroPregunta = 0,
   });
 
-  bool get requiresChoice =>
+  /// Paso con imágenes que se tocan. O-20261224-1: tocar no es requisito para
+  /// seguir.
+  bool get tocaImaxe =>
       ((kind == DailySessionStepKind.newWordRecognition ||
               kind == DailySessionStepKind.reviewRecognition) &&
           options.isNotEmpty) ||
@@ -561,12 +566,14 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
   Timer? _stepTimer;
   int _stepIndex = 0;
   int _stepRemainingSeconds = 0;
-  String? _selectedChoiceId;
-  bool _choiceAnsweredCorrectly = false;
   bool _showRating = false;
   bool _timedOut = false;
   bool _ratingSubmitted = false;
   final Set<String> _completedWordIds = <String>{};
+
+  /// O-20261224-1: las imágenes encontradas, solo para felicitar al final. No
+  /// se guardan: el repaso lo decide la valoración de la persona adulta.
+  final List<OpcionToca> _acertos = [];
 
   @override
   void initState() {
@@ -607,17 +614,29 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
         _timedOut = true;
         _showRating = true;
       });
+    } else if (_timedOut &&
+        _showRating &&
+        !_ratingSubmitted &&
+        _timerController.isRunning) {
+      // «+2 min para acabar»: la sesión sigue en el paso en el que estaba.
+      setState(() {
+        _timedOut = false;
+        _showRating = false;
+      });
+      _contarPaso();
     }
   }
 
   void _startStep(int index) {
     _stepTimer?.cancel();
     _stepIndex = index;
-    _selectedChoiceId = null;
-    _choiceAnsweredCorrectly = false;
     _stepRemainingSeconds =
         index < _steps.length ? _steps[index].minSeconds : 0;
+    _contarPaso();
+  }
 
+  void _contarPaso() {
+    _stepTimer?.cancel();
     if (_stepRemainingSeconds > 0) {
       _stepTimer = Timer.periodic(const Duration(seconds: 1), (_) {
         if (!mounted || _showRating) return;
@@ -674,10 +693,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
 
   bool get _canAdvanceCurrentStep {
     if (_stepIndex >= _steps.length) return true;
-    final step = _steps[_stepIndex];
-    if (_stepRemainingSeconds > 0) return false;
-    if (step.requiresChoice && !_choiceAnsweredCorrectly) return false;
-    return true;
+    return _stepRemainingSeconds <= 0;
   }
 
   String _titleFor(AppLanguage lang) {
@@ -700,6 +716,21 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
         MicroCapsuleType.dailyRoutine => 'capsula_2_rutina',
         MicroCapsuleType.bedtimeStory => 'capsula_3_conto',
       };
+
+  String _steamFinal(AppLanguage lang) {
+    final daEscena = widget.escena?.steam?.resolve(lang).trim() ?? '';
+    return daEscena.isNotEmpty ? daEscena : _steamSubtitle(lang);
+  }
+
+  /// Una imagen por lámina: la misma palabra puede llegar por la escena y por
+  /// el reconocimiento con ids distintos.
+  List<OpcionToca> get _acertosSenRepetir {
+    final vistas = <String>{};
+    return [
+      for (final o in _acertos)
+        if (vistas.add(o.lamina ?? o.id)) o,
+    ];
+  }
 
   String _steamSubtitle(AppLanguage lang) {
     final custom = widget.steamTitle?.trim();
@@ -753,6 +784,9 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
         onLanguageChanged: _changeLanguage,
       ),
       body: SafeArea(
+        // Con otra clave la lista del final empieza arriba: la felicitación se
+        // ve antes que la valoración (O-20261224-1).
+        key: ValueKey(_showRating),
         child: ListView(
           key: const Key('micro_capsule_session_list'),
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
@@ -849,6 +883,18 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                     ),
                   ),
                 ),
+              if (_steps.any((s) => s.tocaImaxe)) ...[
+                FelicitacionAcertos(
+                  acertos: _acertosSenRepetir,
+                  language: lang,
+                  steam: _steamFinal(lang),
+                  // Una sola fiesta a la vez: sin confeti bajo el aviso de
+                  // tiempo cumplido, ni al salir la celebración de guardar.
+                  confeti: !_ratingSubmitted &&
+                      (ModalRoute.of(context)?.isCurrent ?? true),
+                ),
+                const SizedBox(height: 12),
+              ],
               VisualAbilityRatingScale(
                 language: lang,
                 capsuleId: _capsuleId,
@@ -1013,49 +1059,27 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
           ),
           const SizedBox(height: 12),
           if (p.esToca)
-            LayoutBuilder(
-              builder: (context, box) {
-                final ancho = ((box.maxWidth - 16) / 3).clamp(60.0, 130.0);
-                return Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    for (final clave in p.opciones)
-                      Builder(builder: (context) {
-                        final elegida = _selectedChoiceId == clave;
-                        final buena = clave == p.respuesta;
-                        final borde = !elegida
-                            ? AppTheme.border
-                            : (buena
-                                ? const Color(0xFF2E7D32)
-                                : const Color(0xFFE65100));
-                        final pal = escena.palabras[clave];
-                        return Semantics(
-                          button: true,
-                          label: pal?.significado.resolve(lang) ?? clave,
-                          child: InkWell(
-                            key: Key('escena_opcion_$clave'),
-                            borderRadius: BorderRadius.circular(16),
-                            onTap: () => setState(() {
-                              _selectedChoiceId = clave;
-                              _choiceAnsweredCorrectly = buena;
-                            }),
-                            child: Container(
-                              padding: const EdgeInsets.all(3),
-                              decoration: BoxDecoration(
-                                borderRadius: BorderRadius.circular(16),
-                                border: Border.all(
-                                  color: borde,
-                                  width: elegida ? 3 : 1.5,
-                                ),
-                              ),
-                              child: lamina(clave, ancho - 10),
-                            ),
-                          ),
-                        );
-                      }),
-                  ],
-                );
-              },
+            TocaECelebra(
+              preguntaId: '${escena.id}/p${step.numeroPregunta}'
+                  '${step.isReview ? '/repaso' : ''}',
+              opciones: [
+                for (final clave in p.opciones)
+                  if (escena.palabras[clave] case final w?)
+                    OpcionToca(
+                      id: clave,
+                      en: w.en,
+                      significado: w.significado,
+                      lamina: w.lamina,
+                    ),
+              ],
+              respuesta: p.respuesta!,
+              language: lang,
+              audioService: widget.audioService,
+              onAcerto: _acertos.add,
+              onRepetir: widget.audioService == null
+                  ? null
+                  : () => repetirEnIngles(widget.audioService, p.en),
+              prefixoClave: 'escena_opcion',
             )
           else
             Wrap(
@@ -1069,15 +1093,9 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
           const SizedBox(height: 10),
           Text(
             p.esToca
-                ? (_selectedChoiceId == null
-                    ? (isGl
-                        ? 'Le a pregunta en inglés, espera 5 segundos e deixa que o neno toque a imaxe.'
-                        : 'Lee la pregunta en inglés, espera 5 segundos y deja que el niño toque la imagen.')
-                    : (_choiceAnsweredCorrectly
-                        ? (isGl ? 'Moi ben! Esa é.' : '¡Muy bien! Esa es.')
-                        : (isGl
-                            ? 'Case! Escoitade outra vez e probade outra imaxe.'
-                            : '¡Casi! Escuchad otra vez y probad otra imagen.')))
+                ? (isGl
+                    ? 'Le a pregunta en inglés, espera 5 segundos e deixa que o neno toque a imaxe.'
+                    : 'Lee la pregunta en inglés, espera 5 segundos y deja que el niño toque la imagen.')
                 : (isGl
                     ? 'Facédeo xuntos co corpo ou buscádeo pola casa. Espera 5 segundos sen axudar.'
                     : 'Hacedlo juntos con el cuerpo o buscadlo por la casa. Espera 5 segundos sin ayudar.'),
@@ -1086,9 +1104,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
             style: TextStyle(
               fontSize: 13.5,
               fontWeight: FontWeight.w700,
-              color: _selectedChoiceId != null && !_choiceAnsweredCorrectly
-                  ? const Color(0xFFBF360C)
-                  : acento,
+              color: acento,
               height: 1.35,
             ),
           ),
@@ -1109,15 +1125,28 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
           ? 'Continúa en ${_stepRemainingSeconds}s'
           : 'Continúa en ${_stepRemainingSeconds}s';
     }
-    if (step.requiresChoice && !_choiceAnsweredCorrectly) {
-      return isGl
-          ? 'Toca a resposta correcta para seguir'
-          : 'Toca la respuesta correcta para seguir';
-    }
     if (_stepIndex + 1 == _steps.length) {
       return isGl ? 'Completar e valorar' : 'Completar y valorar';
     }
     return isGl ? 'Seguinte paso' : 'Siguiente paso';
+  }
+
+  OpcionToca _opcionDe(WordItem w) {
+    String significado(AppLanguage l) {
+      final propio = w.meaning.resolve(l).trim();
+      if (propio.isNotEmpty) return propio;
+      return Significados.de(w.word)?.resolve(l) ?? w.word;
+    }
+
+    return OpcionToca(
+      id: w.id,
+      en: w.word,
+      significado: LocalizedString(
+        gl: significado(AppLanguage.gl),
+        es: significado(AppLanguage.es),
+      ),
+      lamina: w.laminaKey,
+    );
   }
 
   Widget _buildStepBody(DailySessionStep step, AppLanguage lang) {
@@ -1426,73 +1455,46 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   height: 1.35,
                 ),
               ),
-              const SizedBox(height: 12),
-              for (final opt in step.options) ...[
-                Builder(
-                  builder: (context) {
-                    final selected = _selectedChoiceId == opt.id;
-                    final isCorrect = target != null && opt.id == target.id;
-                    final meaning = opt.meaning.resolve(lang).trim().isNotEmpty
-                        ? opt.meaning.resolve(lang).trim()
-                        : (Significados.de(opt.word)?.resolve(lang) ?? '');
-                    return Padding(
-                      padding: const EdgeInsets.only(bottom: 8),
-                      child: OutlinedButton(
-                        key: Key('session_choice_${opt.id}'),
-                        onPressed: () {
-                          setState(() {
-                            _selectedChoiceId = opt.id;
-                            _choiceAnsweredCorrectly = isCorrect;
-                          });
-                        },
-                        style: OutlinedButton.styleFrom(
-                          minimumSize:
-                              const Size(double.infinity, AppTheme.touchMin),
-                          backgroundColor: selected
-                              ? (isCorrect
-                                  ? const Color(0xFFE8F5E9)
-                                  : const Color(0xFFFFEBEE))
-                              : Colors.white,
-                          side: BorderSide(
-                            color: selected
-                                ? (isCorrect
-                                    ? const Color(0xFF2E7D32)
-                                    : const Color(0xFFC62828))
-                                : AppTheme.border,
-                            width: selected ? 2 : 1,
+              const SizedBox(height: 4),
+              if (target != null)
+                TocaECelebra(
+                  preguntaId: '${step.kind.name}/${target.id}/$_stepIndex',
+                  opciones: [
+                    for (final opt in step.options) _opcionDe(opt),
+                  ],
+                  respuesta: target.id,
+                  language: lang,
+                  audioService: widget.audioService,
+                  onAcerto: _acertos.add,
+                  onRepetir: widget.audioService == null
+                      ? null
+                      : () => playWordItemAudio(
+                            audioService: widget.audioService!,
+                            wordItem: target,
+                            speed: 1.0,
+                            bundle: DefaultAssetBundle.of(context),
                           ),
-                        ),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                          children: [
-                            Expanded(
-                              child: Text(
-                                meaning.isNotEmpty
-                                    ? '${opt.word} · $meaning'
-                                    : opt.word,
-                                style: const TextStyle(
-                                  fontSize: 15.5,
-                                  fontWeight: FontWeight.w700,
-                                  color: AppTheme.textPrimary,
-                                ),
-                              ),
-                            ),
-                            if (selected)
-                              Icon(
-                                isCorrect
-                                    ? Icons.check_circle_rounded
-                                    : Icons.refresh_rounded,
-                                color: isCorrect
-                                    ? const Color(0xFF2E7D32)
-                                    : const Color(0xFFC62828),
-                              ),
-                          ],
-                        ),
-                      ),
-                    );
-                  },
+                  prefixoClave: 'session_choice',
+                  conPalabra: true,
                 ),
-              ],
+              // Lo que significan, para la persona adulta: las tres por igual,
+              // sin señalar la respuesta.
+              Wrap(
+                key: const Key('session_choice_significados'),
+                alignment: WrapAlignment.center,
+                spacing: 14,
+                runSpacing: 4,
+                children: [
+                  for (final opt in step.options)
+                    Text(
+                      '${opt.word} · ${_opcionDe(opt).significado.resolve(lang)}',
+                      style: const TextStyle(
+                        fontSize: 13.5,
+                        color: AppTheme.textSecondary,
+                      ),
+                    ),
+                ],
+              ),
             ],
           ),
         );

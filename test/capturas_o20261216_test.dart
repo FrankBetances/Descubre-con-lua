@@ -137,7 +137,7 @@ void main() {
       for (var s = 0; s < step.minSeconds; s++) {
         await tester.pump(const Duration(seconds: 1));
       }
-      if (step.requiresChoice && step.word != null) {
+      if (step.tocaImaxe && step.word != null) {
         final choiceFinder = find.byKey(Key('session_choice_${step.word!.id}'));
         await tester.ensureVisible(choiceFinder);
         await tester.tap(choiceFinder);
