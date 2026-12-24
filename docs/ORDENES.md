@@ -1196,6 +1196,19 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar
+
+Estado: abierta
+> (24/12/2026) «Necesito que planifiques una nueva mejora,  creo que sería súper importante que en las actividades que ya muestra una imagen y solicite la selección de la imagen en pantalla al tocar la imagen correcta se ejecute una celebración y al finalizar la tarea se felicite por todos los aciertos, nunca penalizar, y los fallos animar a repetir, primero genera el plan de implementación»
+Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
+- [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
+- [ ] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia:
+- [ ] La sesión de 5 minutos y los juegos de escucha celebran cada acierto igual · evidencia:
+- [ ] Al no acertar no hay rojo, ni aspa, ni sonido, ni resta: Lúa anima a repetir, al segundo intento ayuda, y se puede seguir sin acertar · evidencia:
+- [ ] Al terminar, Lúa felicita por todos los aciertos con sus imágenes juntas y el STEAM de la semana, sin enseñar los intentos · evidencia:
+- [ ] Un gate falla si una pregunta de tocar se queda sin celebración o si vuelve el rojo o un recuento de fallos · evidencia:
+- [ ] Captura de la app vista por Frank y, después, los builds de iPhone y Android · evidencia:
+
 ## O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play
 
 Estado: abierta
