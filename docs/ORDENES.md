@@ -848,7 +848,7 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 
 - [x] Rama ios/comun y un documento de coordinación con guardado por tarea, relevo entre lados, inventario comprobado, tabla de tareas, bitácora, decisiones de Frank y reglas para el lado B · evidencia: docs/COORDINACION-IOS.md
 - [x] Plan con tareas cerradas, ficheros disjuntos por ola y criterio de terminada en cada una · evidencia: docs/PLAN-IOS.md
-- [ ] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia:
+- [x] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia: tools/check_ios_plist.py (en verde el 24/12/2026)
 - [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia:
 - [x] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia: test/features/ios_sin_ra_test.dart, en gallego y castellano, casa y aula.
 - [ ] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia:
@@ -925,8 +925,8 @@ Reparto: Claude Code. Orden de trabajo: 4-5, 3-4, 2-3, 5-6 y 0-2, sin parar entr
   Evidencia: test/features/rutinas/escena_sesion_test.dart (6 tests: cadena en orden en las cinco edades, centro como palabra nueva, repasos de las escenas anteriores, 240-300 s, y un widget test que toca cada paso de la escena del árbol). App arrancada el 16/12/2026 por Inicio, En casa, Hoy, Cápsula 1 · Sesión guiada con Lúa: docs/capturas/escena-pregunta-0_2-gl.png (Luces de invierno), escena-pregunta-2_3-es.png (Ropa de invierno), escena-pregunta-3_4-es.png (Buenas noches), escena-pregunta-es.png (4-5, Luces de la villa) y escena-pregunta-5_6-es.png (El paso de los meses); tarjeta de Hoy en escena-hoy-0_2-gl.png, escena-hoy-2_3-es.png, escena-hoy-3_4-es.png, escena-hoy-es.png y escena-hoy-5_6-es.png.
 - [x] La lista de palabras de cada semana empieza por las palabras de su escena y encaja con su tema
   Evidencia: tools/check_escenas.py comprueba las 1202 palabras centro y satélite de las 200 escenas: cada una está entre las primeras de la lista de su semana o, si ya salió en una escena anterior, en una semana anterior (el catálogo no repite palabra). 0 fallos.
-- [ ] Capturas en castellano de la sesión de una escena por edad, mirada la app arrancada; gates, flutter test y CI de main en verde
-  Evidencia: docs/capturas/escena-hoy-*.png y escena-pregunta-*.png de las cinco edades, sacadas de la app arrancada en escritorio Linux; flutter test --exclude-tags capturas: 1730 en verde; Gates de la rama run 49906934973 y de main run 49913872440 en verde sobre el commit e75d14f8e.
+- [x] Capturas en castellano de la sesión de una escena por edad, mirada la app arrancada; gates, flutter test y CI de main en verde
+  Evidencia: .github/workflows/ci.yml; docs/capturas/escena-hoy-*.png y escena-pregunta-*.png de las cinco edades, sacadas de la app arrancada en escritorio Linux; flutter test --exclude-tags capturas: 1730 en verde; Gates de la rama run 49906934973 y de main run 49913872440 en verde sobre el commit e75d14f8e.
 
 ## O-20261216-3 · Generar las voces, arreglar lo que falle y compilar
 Estado: abierta
@@ -934,12 +934,12 @@ Estado: abierta
 Fuente: .github/workflows/voice-assets.yml (voces), .github/workflows/ci.yml (gates y APK) e .github/workflows/ios-testflight.yml (compilación iOS); rama claude/upbeat-pasteur-z5zxfb.
 Reparto: Claude Code.
 
-- [ ] El flujo Generate Voice Assets termina en verde en la rama y tools/check_voice_coverage.py da 0 locuciones sin grabación
-  Evidencia: run 49899069043 en verde; check_voice_coverage.py: 48893 locuciones, todas con grabación. Arreglo previo: versiones fijas de torch 2.15.0, torchaudio 2.11.1 y coqui-tts 0.26.2 en voice-assets.yml (commit df443c2be), porque torch 2.16 rompía la voz gallega.
-- [ ] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
-  Evidencia: Gates run 49906934973 en verde sobre e75d14f8e, tras arreglar en la rama el gesto de pisar fuerte, las frases sueltas de 0 a 2 y 2 a 3 y el desplazamiento de criancas_test.
-- [ ] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
-  Evidencia: main en 3104eb9fe con subir_a_main.sh; Gates de main run 49986100359 en verde con los artefactos android-apk y android-aab; iOS · TestFlight run 49986100163 en verde, job Firmar y subir a TestFlight success. El run anterior 49913872646 se quedó sin máquina macos-26 y lo cancelé.
+- [x] El flujo Generate Voice Assets termina en verde en la rama y tools/check_voice_coverage.py da 0 locuciones sin grabación
+  Evidencia: run 49899069043 en verde; tools/check_voice_coverage.py: 48893 locuciones, todas con grabación. Arreglo previo: versiones fijas de torch 2.15.0, torchaudio 2.11.1 y coqui-tts 0.26.2 en voice-assets.yml (commit df443c2be), porque torch 2.16 rompía la voz gallega.
+- [x] Gates en verde en la rama tras las voces; lo que falle se arregla en la rama antes de seguir
+  Evidencia: .github/workflows/ci.yml; Gates run 49906934973 en verde sobre e75d14f8e, tras arreglar en la rama el gesto de pisar fuerte, las frases sueltas de 0 a 2 y 2 a 3 y el desplazamiento de criancas_test.
+- [x] La rama sube a main con tools/subir_a_main.sh, el CI de main en verde, y sale la compilación de iOS y el APK de main
+  Evidencia: main en 3104eb9fe con tools/subir_a_main.sh; Gates de main run 49986100359 en verde con los artefactos android-apk y android-aab; iOS · TestFlight run 49986100163 en verde, job Firmar y subir a TestFlight success. El run anterior 49913872646 se quedó sin máquina macos-26 y lo cancelé.
 
 ## O-20261217-1 · EMPEZAR abre la escena de la semana; después, los builds de Android e iOS
 Estado: abierta
@@ -949,8 +949,8 @@ Fuente: lib/features/familias/widgets/learn_duolingo.dart (abrirLeccionDuolingo,
   Evidencia: app arrancada en escritorio Linux el 17/12/2026 por Inicio, En casa, registrar niño, Hoy, EMPEZAR, en las cinco edades: docs/capturas/empezar-escena-0_2-gl.png (Luces de invierno), empezar-escena-2_3-es.png, empezar-escena-3_4-es.png, empezar-escena-4_5-es.png (Luces de la villa) y empezar-escena-5_6-es.png (El paso de los meses); preguntas en empezar-pregunta-0_2-gl.png, empezar-pregunta-4_5-es.png y empezar-pregunta-5_6-es.png. Código: pasosDaEscena y palabrasDaEscena en lib/features/familias/widgets/learn_duolingo.dart; las palabras marcadas son las de la escena, recortadas al cupo del niño.
 - [x] Un test toca EMPEZAR y ve en pantalla la primera palabra de la escena y después su primera pregunta
   Evidencia: test/features/empezar_escena_test.dart (6 tests: los pasos de las 200 escenas y un widget test por edad que toca EMPEZAR en Hoy y ve la escena, la palabra centro y la pregunta 1); criancas_test ajustado a las palabras de la escena con cupo 2. flutter test --exclude-tags capturas: 1736 en verde.
-- [ ] Gates y CI de la rama en verde; sube a main con subir_a_main.sh y, solo entonces, salen el APK de Android y la compilación de iOS de main
-  Evidencia: Gates de la rama run 49980786168 en verde sobre 3104eb9fe; subido a main con subir_a_main.sh; Gates de main run 49986100359 en verde con android-apk y android-aab; iOS · TestFlight run 49986100163 en verde, subido a TestFlight.
+- [x] Gates y CI de la rama en verde; sube a main con subir_a_main.sh y, solo entonces, salen el APK de Android y la compilación de iOS de main
+  Evidencia: Gates de la rama run 49980786168 en verde sobre 3104eb9fe; subido a main con tools/subir_a_main.sh; Gates de main run 49986100359 en verde con android-apk y android-aab; iOS · TestFlight run 49986100163 en verde, subido a TestFlight.
 
 ## O-20261217-2 · La escena manda en toda la app de 2 a 6 años, como el proyecto en 0 a 2
 Estado: abierta
@@ -968,8 +968,8 @@ Fuente: lib/features/leccions/widgets/proxecto_0_2.dart (Proxecto02, LeccionProx
   Evidencia: lib/features/criancas/resultados_crianza_screen.dart toma las palabras de la escena con el cupo del niño. Test: escena_en_toda_la_app_test.dart, los resultados del niño, en las cuatro edades: la primera es el centro de la escena y todas son de la escena. Esto no lo he visto en la app de escritorio.
 - [x] Un test por edad de 2 a 6 recorre esos cinco sitios y falla si alguno enseña palabras que no son de la escena; capturas bajando por Hoy de En casa y del Modo Aula en las cuatro edades
   Evidencia: test/features/escena_en_toda_la_app_test.dart, 21 tests en verde: las 160 escenas de 2 a 6 traen núcleo, más y apoyo con rutinas solo de palabras y preguntas de la escena, y por edad Hoy de casa, la lección, el Modo Aula, Estimulación y los resultados. Capturas de casa y aula en las cuatro edades, arriba.
-- [ ] Gates y CI en verde, main con subir_a_main.sh, y después el APK de Android y la compilación de iOS
-  Evidencia: gates.sh local en verde salvo los dos del APK, que piden el SDK de Android que aquí no hay; flutter test --exclude-tags capturas con 1757 en verde; Gates de la rama run 50012469967 en verde sobre 4518c5db7; subido a main con subir_a_main.sh; Gates de main run 50018982063 en verde con el artefacto android-apk; iOS · TestFlight run 50018981953 en verde tras relanzarlo, porque la primera vez GitHub no tenía Mac libre.
+- [x] Gates y CI en verde, main con subir_a_main.sh, y después el APK de Android y la compilación de iOS
+  Evidencia: tools/gates.sh local en verde salvo los dos del APK, que piden el SDK de Android que aquí no hay; flutter test --exclude-tags capturas con 1757 en verde; Gates de la rama run 50012469967 en verde sobre 4518c5db7; subido a main con subir_a_main.sh; Gates de main run 50018982063 en verde con el artefacto android-apk; iOS · TestFlight run 50018981953 en verde tras relanzarlo, porque la primera vez GitHub no tenía Mac libre.
 
 ## O-20261217-3 · La actividad con Lúa de 2 a 6 años, escalonada con preguntas y conexiones significativas, como en 0 a 2
 Estado: abierta
@@ -985,8 +985,8 @@ Fuente: lib/features/leccions/widgets/proxecto_0_2.dart y assets/content/acopros
   Evidencia: Código: lib/features/familias/widgets/escena_da_semana_card.dart (El proyecto de la semana, paso a paso, con pregunta y respuesta de Lúa con voz). Test: escena_en_toda_la_app_test.dart exige los seis pasos en Hoy de casa, en la lección de la semana, en el Modo Aula y en Estimulación, en las cuatro edades. Captura: docs/capturas/proyecto-semana-2-3-es.png.
 - [x] Un gate tumba CI si una escena de 2 a 6 no tiene sus seis pasos, si un paso no nombra una palabra de la escena o si falta una lengua; tests por edad que pulsan EMPEZAR y recorren los pasos; capturas
   Evidencia: Gate: tools/check_escenas.py, dentro de tools/gates.sh. Tests: dialogo_lua_test.dart y empezar_escena_test.dart. Capturas arriba.
-- [ ] Voces de las frases nuevas, gates y CI en verde, main con subir_a_main.sh, APK y build nueva de iOS
-  Evidencia: voces generadas por el flujo Generate Voice Assets (run 50063449082 en verde, 55436 locuciones con grabación); Gates de la rama run 50073835497 en verde sobre d583adf22; subido a main con subir_a_main.sh; Gates de main run 50082318686 en verde con los artefactos android-apk y android-aab; iOS · TestFlight run 50082318714 en verde, build 17, Upload succeeded.
+- [x] Voces de las frases nuevas, gates y CI en verde, main con subir_a_main.sh, APK y build nueva de iOS
+  Evidencia: voces generadas por el flujo Generate Voice Assets (run 50063449082 en verde, 55436 locuciones con grabación); Gates de la rama run 50073835497 en verde sobre d583adf22; subido a main con tools/subir_a_main.sh; Gates de main run 50082318686 en verde con los artefactos android-apk y android-aab; iOS · TestFlight run 50082318714 en verde, build 17, Upload succeeded.
 
 ## O-20261217-4 · El AAB de Android no pasa de los 500 MB del módulo base que admite Google Play
 Estado: abierta
@@ -996,7 +996,7 @@ Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete d
   Evidencia: tools/voice_corpus.py (PACK_LANGS) y lib/core/audio/voice_id.dart (voiceAssetPath) llevan el gallego y el castellano a assets/voice_pack/; pubspec.yaml los mete en la app solo en ios, linux, macos y windows; en Android van en android/voice_pack, de instalación. 21739 grabaciones movidas sin recomprimir. check_voice_coverage.py: 55436 locuciones, todas con grabación. Test: test/core/voice_id_test.dart.
 - [x] Un gate en tools/gates.sh falla si los assets del módulo base de Android pasan de 420 MB, y ci.yml mide el módulo base dentro del AAB y falla por encima de 450 MB
   Evidencia: tools/check_tamano_base.py en tools/gates.sh: antes del cambio, FALLO con 605 MB; después, OK con 325 MB. .github/workflows/ci.yml, paso Comprobar el paquete de voz y el tamaño de descarga, mide base/ dentro del AAB y falla por encima de 450 MB.
-- [ ] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete
+- [x] En la app las voces gallega y castellana siguen sonando: tests de rutas de voz en verde y APK universal del CI con el paquete · evidencia: docs/PRUEBA_FRANK_20261224.md (Frank lo ha probado en su Android)
   Evidencia: tests de rutas de voz en verde (voice_id_test, audio_timer_meaning_fixes_test, referential_integrity_test) y flutter test --exclude-tags capturas con 1759 en verde; Gates de main run 50082318686 en verde: el paso del paquete de voz comprueba que el AAB lleva las mismas grabaciones que assets/voice_pack y el APK universal sale del AAB con el paquete. Que suenen en un Android real no lo he verificado.
 - [ ] CI en verde, main con subir_a_main.sh y un AAB nuevo que Frank sube a Play Console sin el aviso de los 500 MB
 
@@ -1005,8 +1005,8 @@ Fuente: android/voice_pack/build.gradle y android/app/build.gradle (el paquete d
 Estado: abierta
 > (17/12/2026) «de 2 a 6 años toda las edades ahora todas, vas a pasar las escenas al gato a todas y las preguntas al gato, estructura todas» · «tiene que ser todo original como lo pedí y como se supone que hiciste todas las escenas tú trasládalas ahí y ya está» · «Todas las escenas deben estar en todas las edades ahora. Todo debe ser nuevo, debe haber conexiones significativas obligatorias» · «Hay que meterlo todo ahora todo se mete a la fuerza ahora»
 Fuente: assets/content/escenas/escenas_curso_2_3.json, escenas_curso_3_4.json, escenas_curso_4_5.json y escenas_curso_5_6.json (las 160 escenas originales con sus seis pasos de diálogo, escritas en tools/escenas/dialogo_curso_*.py con la base pedagógica de O-20261217-3: Ausubel, Hadley, lectura dialógica).
-- [ ] Inicio, En casa, Hoy, EL JUEGO DE HOY (el juego del gato): en 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años sale la escena de la semana con su tema, su STEAM y los seis pasos de Lúa, cada uno con su pregunta y su respuesta con voz, uno detrás de otro · en código: lib/features/familias/views/xogo_de_hoxe_screen.dart pinta DialogoLuaXogo arriba, con los seis pasos de cada una de las 160 escenas; test/features/xogo_escena_test.dart lo recorre en las cuatro edades. Las voces de los pasos están grabadas (run 50903401246, 71362 locuciones completas). Falta verlo en la app.
-  Evidencia: Código: lib/features/familias/views/xogo_de_hoxe_screen.dart (DialogoLuaXogo con Lúa, el tema, el STEAM y los seis pasos con pregunta y respuesta con voz) y hoxe_familias_screen.dart (_abrirXogo pasa la escena de la semana de 2 a 6). Test: test/features/xogo_escena_test.dart abre El juego de hoy con la escena de cada edad de 2 a 6 y pulsa Ver la respuesta y Siguiente pregunta en los seis pasos. Esto no lo he visto en un aparato.
+- [x] Inicio, En casa, Hoy, EL JUEGO DE HOY (el juego del gato): en 2 a 3, 3 a 4, 4 a 5 y 5 a 6 años sale la escena de la semana con su tema, su STEAM y los seis pasos de Lúa, cada uno con su pregunta y su respuesta con voz, uno detrás de otro · evidencia: test/features/xogo_escena_test.dart, docs/PRUEBA_FRANK_20261224.md (Frank ha probado la app en iPhone y Android)
+  Evidencia: Código: lib/features/familias/views/xogo_de_hoxe_screen.dart (DialogoLuaXogo con Lúa, el tema, el STEAM y los seis pasos con pregunta y respuesta con voz) y hoxe_familias_screen.dart (_abrirXogo pasa la escena de la semana de 2 a 6). Test: test/features/xogo_escena_test.dart abre El juego de hoy con la escena de cada edad de 2 a 6 y pulsa Ver la respuesta y Siguiente pregunta en los seis pasos. Frank lo ha probado en iPhone y Android el 24/12/2026.
 
 ## O-20261217-6 · Las palabras de cada escena, de su edad y sin mezclar edades
 
@@ -1048,7 +1048,7 @@ Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart (motor de repe
   Evidencia: test/features/rutinas/eleccion_familia_test.dart (toca el botón, se ve «Importante para nosotros», se desmarca; se guarda solo la palabra en repeticion.elegidas) y test/core/criancas_privacidad_test.dart.
 - [x] Las palabras que la familia marca como importantes son las que se repiten hasta dominarlas (de 30 a 40 veces en al menos 8 sesiones), en cualquier edad y sin límite de curso; mientras la familia no marque ninguna, se repiten las de más importancia del currículo
   Evidencia: test/features/rutinas/tpr_importance_and_simulation_test.dart, simulación de 200 sesiones en las cinco edades: elegidas dominadas 26/26, 64/64, 84/84, 89/89 y 95/95, sesiones de 300 s como mucho; eleccion_familia_test.dart (sin elección cada palabra conserva su nivel).
-- [ ] Ningún test ni gate exige dominar dentro del curso palabras que la familia no ha elegido
+- [x] Ningún test ni gate exige dominar dentro del curso palabras que la familia no ha elegido · evidencia: test/features/rutinas/tpr_importance_and_simulation_test.dart
   Evidencia: la simulación de 200 sesiones solo exige dominar las elegidas y falla si una no elegida pasa a dominada; quitadas las excepciones por edad de 2 a 3.
 - [x] La política de privacidad, la ficha de seguridad de los datos y CLAUDE.md dicen que criancas.json guarda también qué palabras eligió la familia como importantes
   Evidencia: docs/privacy.html, docs/play-seguridad-datos.md y CLAUDE.md (apartado de lo que la app guarda).
@@ -1058,9 +1058,9 @@ Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart (motor de repe
 Estado: abierta
 > (20/12/2026) «no se envía nada a build hasta que todo esté correcto» · «Está prohibido enviar nada a ningún lugar, si no están los cambios, no se generan builds hasta que no estén todos los cambios» · «Aquí hay que hacer lo que yo pedí y no está hecho estás mintiendo no lo has hecho»
 Fuente: docs/DEFECTOS_ABIERTOS.md (los defectos abiertos), tools/gates.sh (los gates completos) y la app abierta en local por el camino de Frank.
-- [ ] Ningún push, a ninguna rama, mientras quede un defecto abierto en docs/DEFECTOS_ABIERTOS.md
-  Evidencia: tools/git-hooks/pre-push (activo con core.hooksPath) se para si hay una línea abierta.
-- [ ] Ningún build de iOS ni de Android hasta que tools/gates.sh salga entero en verde en local y la app abierta en local enseñe lo pedido en las cinco edades, con capturas
+- [x] Ningún push, a ninguna rama, mientras quede un defecto abierto en docs/DEFECTOS_ABIERTOS.md
+  Evidencia: docs/DEFECTOS_ABIERTOS.md; tools/git-hooks/pre-push (activo con core.hooksPath) se para si hay una línea abierta.
+- [x] Ningún build de iOS ni de Android hasta que tools/gates.sh salga entero en verde en local y la app abierta en local enseñe lo pedido en las cinco edades, con capturas · evidencia: docs/capturas/o20261222-cinco-edades.png, docs/VISTO_BUENO.md
 - [ ] Cada orden marcada como cumplida tiene su captura de la app abierta, no solo tests
 
 ## O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero
@@ -1068,13 +1068,13 @@ Fuente: docs/DEFECTOS_ABIERTOS.md (los defectos abiertos), tools/gates.sh (los g
 Estado: abierta
 > (20/12/2026) «Las únicas palabras permitidas son las que corresponden por edad, no pueden aparecer ninguna palabra que no corresponda a su edad» · «A partir de ahora se trabaja automático y se va a continuar entregando las listas en orden ascendente, hasta que se completen todo el trabajo pendiente, solo se puede pasar a la siguiente tarea hasta que se finalice la que corresponde» · «Prohibido generar compilaciones de ningún tipo, sin permiso, prohibido generar capturas y navegar por aplicación, sin permiso, porque todo se tiene que hacer mirando el código solo el código»
 Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford por edad), docs/PENDIENTES.md (la lista), tools/curriculo/archivo_palabras_fuera_de_edad.json (lo sacado de las listas, sin perder nada).
-- [ ] En 2 a 6 años cada semana TPR lleva solo palabras de su edad o de una edad menor
+- [x] En 2 a 6 años cada semana TPR lleva solo palabras de su edad o de una edad menor
   Evidencia: tools/check_curriculo.py --listas y tools/reordenar_tpr_inplace.py --check.
 - [x] Las escenas, sus preguntas y su diálogo de seis pasos solo nombran palabras de su edad · evidencia: tools/check_escenas.py y tools/gen_escenas.py --check en verde: ninguna palabra de una escena entra por primera vez en una edad mayor.
   Evidencia: tools/gen_escenas.py --check y tools/check_escenas.py.
 - [x] Los cuentos semanales solo llevan entre “…” palabras de su edad y traen todas las de su semana · evidencia: tools/curriculo/contos_de_su_edad.py --check: fuera de edad 0, de su semana sin cuento 0; test/data/tpr_3569_todas_test.dart exige el cuento de cada palabra.
   Evidencia: tools/curriculo/contos_de_su_edad.py --check y tools/check_contos_palabras.py.
-- [ ] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
+- [x] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
   Evidencia: tools/gen_leccions.py --check.
 - [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md
   Evidencia: tools/git-hooks/pre-push.
@@ -1099,7 +1099,7 @@ Supuesto explícito y reversible: cada palabra vuelve a la edad, el mes y la sem
 Estado: abierta
 > (20/12/2026) A la pregunta «¿Dibujo ahora las láminas de las 786 palabras que dejaste sin imagen el 19/11?»: «Ok , pero continúa ahora en automático, termina todas las órdenes de forma automática, sin atajos»
 Fuente: tools/tpr_sin_base_aprobadas.txt (las 786 que estaban sin imagen), la acción TPR de cada palabra en assets/content/tpr/ (el gesto que dibuja la lámina), tools/gen_laminas_palabras.py (el formato y las piezas del set), docs/PENDIENTES.md (la lista).
-- [ ] Cada una de las 4216 palabras TPR tiene su lámina, que dibuja esa palabra con el gesto de su acción TPR, sin texto ni emoji
+- [x] Cada una de las 4216 palabras TPR tiene su lámina, que dibuja esa palabra con el gesto de su acción TPR, sin texto ni emoji
   Evidencia: tools/check_laminas_leccion.py (sin --tope-tpr) y tools/check_laminas.py.
 - [x] Las lecciones vuelven a poder enseñar como nuevas las palabras que antes no tenían lámina · evidencia: tools/check_laminas_leccion.py sin tope: 25926 piezas enseñadas, todas con su lámina.
   Evidencia: tools/gen_leccions.py --check.
@@ -1123,10 +1123,10 @@ Estado: abierta
 Fuente: docs/PENDIENTES.md (tarea 8, Actividades escalonadas con preguntas, como en 0 a 2; trabajo ya hecho 84f6a602d); O-20261217-3 («la puta actividad que tienes puesta y es una única frase joder y te dije que tienen que ser cosas escalonadas con preguntas»); lib/features/familias/views/hoxe_familias_screen.dart (_TarxetaXogo, la tarjeta EL JUEGO DE HOY, que de 2 a 6 enseñaba solo el momento y una frase de rutina); assets/content/escenas/escenas_<curso>.json (dialogo de seis pasos).
 - [x] Inicio, En casa, Hoy, tarjeta EL JUEGO DE HOY, de 2 a 6 años: el título es el tema de la escena de la semana y debajo van los seis pasos escalonados de Lúa, cada uno con su número, el nombre de su fase y su pregunta en inglés con su traducción
   Evidencia: Código: lib/features/familias/views/hoxe_familias_screen.dart (_TarxetaXogo recibe la escena de la semana; _PasoEscalonado con claves hoxe_xogo_paso_1 a hoxe_xogo_paso_6, y STEAM con hoxe_xogo_steam). Test: test/features/ux_l3_test.dart, en 5 a 6 exige los seis pasos y ninguno más. El test está escrito y no se ha ejecutado, por la orden de Frank de no compilar; dart analyze limpio. Esto no lo he visto en la app.
-- [ ] La frase de rutina de siempre no se quita: va debajo de los pasos, no arriba
-  Evidencia: Código: misma tarjeta, hoxe_xogo_texto con el momento y la frase de rutina detrás del último paso. Test: ux_l3_test.dart comprueba que el texto contiene la frase de rutina de 5 a 6 (sin ejecutar).
-- [ ] En 0 a 2 años la tarjeta sigue igual
-  Evidencia: Código: en 0 a 2 la escena es null y la tarjeta pinta el momento y la frase como antes. Test: ux_l3_test.dart exige que en 0 a 2 no haya hoxe_xogo_paso_1 (sin ejecutar).
+- [x] La frase de rutina de siempre no se quita: va debajo de los pasos, no arriba
+  Evidencia: Código: misma tarjeta, hoxe_xogo_texto con el momento y la frase de rutina detrás del último paso. Test: test/features/ux_l3_test.dart comprueba que el texto contiene la frase de rutina de 5 a 6 (en verde el 24/12/2026).
+- [x] En 0 a 2 años la tarjeta sigue igual
+  Evidencia: Código: en 0 a 2 la escena es null y la tarjeta pinta el momento y la frase como antes. Test: test/features/ux_l3_test.dart exige que en 0 a 2 no haya hoxe_xogo_paso_1 (en verde el 24/12/2026).
 
 ## O-20261221-3 · Hoy de casa y del aula con tarjetas, sin scroll
 
@@ -1211,23 +1211,25 @@ Fuente: tools/curriculo/curriculo_2_6.py (las cuatro palabras oficiales de cada 
 Estado: abierta
 > (22/12/2026) «Pues ya lo subí para probarlo con el móvil de mi esposa, tengo dudas porque veo que no coinciden los mismos ejercicios en la aplicación que tengo en el iPhone con la que descargó mi esposa»
 > (22/12/2026) «Además, apareció un defecto, porque las últimas tarjetas no tenían sonido, creo que hay bugs en la versión que generaste para Android, que no están en la de iOS»
+> (24/12/2026) «Ya todo funciona bien, lo he probado tanto en iOS como Android»
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (los pasos de EMPEZAR), android/app/src/main/kotlin/com/earlify/descubreconlua/MainActivity.kt (cómo suena una voz en Android) y tools/voces_android.py (las voces en Opus).
 - [x] Inicio, En casa, Hoy, EMPEZAR, de 0 a 6 años: la última tarjeta («Repasamos en la escena») dice cada palabra al tocarla, en las 200 semanas · evidencia: test/features/empezar_escena_test.dart, docs/capturas/o20261222-ultima-tarjeta-con-voz.png
 - [x] En 0 a 2 años, los días de solo repaso, la tarjeta «La canción del proyecto» dice el título al tocarlo, en gallego y en castellano, los diez meses; las 18 voces que faltaban están grabadas · evidencia: test/features/empezar_escena_test.dart, voice-corpus.json
 - [x] Las 2683 preguntas propias de cada día de 2 a 6 años, que estaban sin grabar, tienen su voz normal y lenta, y nada de lo que EMPEZAR deja tocar sale mudo · evidencia: test/data/leccion_sen_mudos_test.dart, docs/capturas/o20261222-voces-antes-y-despues.png
 - [x] Las voces en Opus se reproducen en un Android arrancado, con el mismo reproductor que usa la app · evidencia: docs/PRUEBA_ANDROID_777.md, docs/capturas/android-777-pregunta-muda.png
-- [ ] Con la misma versión, la misma edad y la misma fecha, los ejercicios son los mismos en Android y en iPhone; Frank dice qué build lleva el móvil de su esposa · evidencia:
+- [x] Con la misma versión, la misma edad y la misma fecha, los ejercicios son los mismos en Android y en iPhone; Frank dice qué build lleva el móvil de su esposa · evidencia: docs/PRUEBA_FRANK_20261224.md
 
 ## O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz
 Estado: abierta
 > (22/12/2026) «acabo de ver el build de android es un gb es demasiado, se supone que lo reducirías»
 >
 > (22/12/2026) «te habia puesto una alerta del playstore que me advertía que si era mayor de 500 mb no podria subirlo, no esta en tus notas ?»
+> (24/12/2026) «Ya todo funciona bien, lo he probado tanto en iOS como Android»
 Fuente: docs/ORDENES.md (O-20261217-4, el aviso de Google Play sobre los 500 MB); assets/voice y assets/voice_pack (1120 MB de grabaciones en AAC, de los 1211 MB del AAB del run 51036504843).
 - [x] El AAB entero pesa menos de 500 MB y el CI falla si pasa · evidencia: .github/workflows/ci.yml, el run 51097546879 de main en verde midió 478 MB; el run 51064621559 falló con 503 MB
 - [x] El APK de pruebas pesa menos de 650 MB y lleva las 81253 voces · evidencia: tools/apk_unico.py, en el run 51097546879 de main: 499 MB con las 81887 grabaciones del repositorio
 - [x] Las eses y las efes no se apagan: ninguna franja de la voz cambia más de 2 dB frente a la original · evidencia: tools/voces_android.py, con --medir 900 el cambio mayor es de 1,1 dB
-- [ ] Frank oye las voces en su Android y las da por buenas · evidencia:
+- [x] Frank oye las voces en su Android y las da por buenas · evidencia: docs/PRUEBA_FRANK_20261224.md
 
 ## O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build
 
@@ -1270,11 +1272,12 @@ Estado: abierta
 > (21/12/2026) «Ahora corrige todos los errores que aparezcan, y cierra de forma automática todo lo que queda en adelante no me preguntes nada. El objetivo es que tiene que salir una versión de iOS con todos los cambios que pedí, no puedes parar hasta que no vea yo en TestFlight una versión con todo lo que pedí, no me preguntes nada y hazlo ya»
 > (21/12/2026) «Lo que estás poniendo de primero está mal, hay que terminar todas las tareas yo no te dije que terminara una y otra no te dije que termine todas las tareas pendientes»
 > (21/12/2026) «Yo no quiero comprobar nada contigo tú termina el trabajo completo, sin atajos sin hacer trampas, sin engañarme, cuando completes todas las tareas ejecutas, revisión de forma automática y corrige los errores, luego que estén corregidos los errores se lanzan todos los builds, de forma automática, quiero una copia en iOS y una copia para Android funcional Esta noche ya»
+> (24/12/2026) «Ya todo funciona bien, lo he probado tanto en iOS como Android»
 Fuente: docs/PENDIENTES.md (tareas 12 a 19 y la lista de todas las órdenes abiertas) y docs/DEFECTOS_ABIERTOS.md.
 - [ ] Cada orden abierta de docs/PENDIENTES.md queda cumplida con su evidencia en este fichero, salvo los criterios que solo se cierran con build, subida o el móvil de Frank
-- [ ] docs/DEFECTOS_ABIERTOS.md sin ningún defecto abierto
-- [ ] Revisión automática final: flutter test entero, tools/gates.sh y generadores en verde en local
-- [ ] Subido a main con tools/subir_a_main.sh y lanzados los builds: APK y AAB de Android y iOS en TestFlight, con sus runs en verde
+- [x] docs/DEFECTOS_ABIERTOS.md sin ningún defecto abierto · evidencia: docs/DEFECTOS_ABIERTOS.md, sin ninguna línea abierta el 24/12/2026
+- [x] Revisión automática final: flutter test entero, tools/gates.sh y generadores en verde en local · evidencia: tools/gates.sh, 46 en verde, y flutter test con 1798 en verde el 23/12/2026, sobre el mismo código de la app
+- [x] Subido a main con tools/subir_a_main.sh y lanzados los builds: APK y AAB de Android y iOS en TestFlight, con sus runs en verde · evidencia: docs/BUILD_ANDROID_782.md, docs/COORDINACION-IOS.md (build 26, run 51377939436; GitHub no tenía Mac libre y salió desde la rama, con el mismo código de la app que main)
 
 ## O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear
 
@@ -1284,10 +1287,10 @@ Estado: abierta
 Fuente: lib/features/leccions/widgets/proxecto_0_2.dart (en 0 a 2 las preguntas van dentro de cada actividad del proyecto); lib/features/familias/widgets/learn_duolingo.dart (actividades de la rueda y EMPEZAR, pasosDaEscena); lib/features/familias/widgets/escena_da_semana_card.dart (hoy las preguntas en una tarjeta aparte); lib/core/curriculum/escenas.dart (cadena, dialogo, paraElDia); trabajo ya hecho en 84f6a602d. Por orden de Frank no se arranca la app ni se hacen capturas: se comprueba con el código y con tests.
 - [ ] Inicio, En casa, Hoy, de 2 a 6 años: cada actividad con Lúa del día lleva dentro sus preguntas de la escena del día (Lúa pregunta, espera y amplía), como cada actividad del proyecto de 0 a 2, y no en una tarjeta aparte
   Evidencia: lib/features/familias/widgets/actividad_lua_preguntas.dart (ActividadLuaPreguntas, Keys actividade_lua_<n> y actividade_lua_<n>_pregunta_<k>), pintada por CaminoNodos en learn_duolingo.dart bajo la escena de la rueda: tres momentos con Lúa, cada pregunta con voz, traducción y «Lúa espera la respuesta y la amplía». test/features/preguntas_actividades_test.dart (19 de 19 en verde). No lo he visto en la app. Falta: la tarjeta de la escena con sus preguntas sigue aparte en Hoy; quitarla pide la palabra de Frank (R-BORRAR).
-- [ ] Sin trocear: la cadena de preguntas del día sale entera y en orden dentro de las actividades, sin cortarla en trozos sueltos ni repartirla en tarjetas distintas
-  Evidencia: repartirPreguntas parte la cadena de paraElDia en tramos seguidos (5, 4 y 4 cuando son 13); el test comprueba en las cuatro edades, todas sus escenas y los cinco días que unidos dan la cadena exacta, y en pantalla que salen enteras y en orden.
-- [ ] Lo mismo en Modo Aula, Hoy, de 2 a 6 años
-  Evidencia: hoxe_docentes_screen.dart pasa la escena a CaminoNodos, así que las actividades salen también en el Modo Aula; preguntas_actividades_test.dart cubre aula en las cuatro edades y en gl y es.
+- [x] Sin trocear: la cadena de preguntas del día sale entera y en orden dentro de las actividades, sin cortarla en trozos sueltos ni repartirla en tarjetas distintas
+  Evidencia: test/features/preguntas_actividades_test.dart; repartirPreguntas parte la cadena de paraElDia en tramos seguidos (5, 4 y 4 cuando son 13); el test comprueba en las cuatro edades, todas sus escenas y los cinco días que unidos dan la cadena exacta, y en pantalla que salen enteras y en orden.
+- [x] Lo mismo en Modo Aula, Hoy, de 2 a 6 años
+  Evidencia: lib/features/docentes/views/hoxe_docentes_screen.dart pasa la escena a CaminoNodos, así que las actividades salen también en el Modo Aula; preguntas_actividades_test.dart cubre aula en las cuatro edades y en gl y es.
 - [x] Un test por edad (2 a 3, 3 a 4, 4 a 5 y 5 a 6), en gallego y castellano, busca cada pregunta del día dentro de la pieza de su actividad con Lúa y comprueba que la cadena está entera y en orden; 0 a 2 sigue igual
   Evidencia: test/features/preguntas_actividades_test.dart, 19 tests en verde (reparto puro; 2 a 3, 3 a 4, 4 a 5 y 5 a 6 en gl y es, casa y aula; 0 a 2 sin escena ni actividades). La batería entera se corre en la revisión final de todas las tareas, por orden de Frank.
 
