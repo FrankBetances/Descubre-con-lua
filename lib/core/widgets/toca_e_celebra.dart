@@ -62,6 +62,7 @@ class OpcionToca {
     required this.significado,
     this.lamina,
     this.debuxo,
+    this.rotulo,
   });
 
   final String id;
@@ -75,6 +76,10 @@ class OpcionToca {
 
   /// El dibujo propio, cuando no hay lámina.
   final WidgetBuilder? debuxo;
+
+  /// Lo que se escribe bajo la imagen con [TocaECelebra.conPalabra] en lugar
+  /// de [en].
+  final String? rotulo;
 }
 
 /// La imagen de una opción en un cuadrado de [lado].
@@ -131,6 +136,9 @@ class TocaECelebra extends StatefulWidget {
     this.onRepetir,
     this.columnas,
     this.conPalabra = false,
+    this.soar,
+    this.onSenAcerto,
+    this.senAvaliar,
   });
 
   /// Al cambiar, se empieza de nuevo.
@@ -156,6 +164,15 @@ class TocaECelebra extends StatefulWidget {
 
   /// Enseña la palabra inglesa bajo la imagen.
   final bool conPalabra;
+
+  /// Hace sonar la palabra acertada en lugar de la grabación inglesa.
+  final Future<void> Function(OpcionToca)? soar;
+
+  /// Cada toque que no acierta. O-20261224-1: no se guarda ni se enseña.
+  final VoidCallback? onSenAcerto;
+
+  /// Si está, tocar una imagen no se evalúa: solo llama a esto.
+  final VoidCallback? senAvaliar;
 
   @override
   State<TocaECelebra> createState() => _TocaECelebraState();
@@ -213,6 +230,11 @@ class _TocaECelebraState extends State<TocaECelebra>
   }
 
   void _tocar(OpcionToca o) {
+    final antes = widget.senAvaliar;
+    if (antes != null) {
+      antes();
+      return;
+    }
     final quieto = movimientoQuieto(context);
     if (o.id == widget.respuesta) {
       final primeira = !_acertado;
@@ -221,7 +243,8 @@ class _TocaECelebraState extends State<TocaECelebra>
         _botes++;
       });
       if (!quieto) _salto.forward(from: 0);
-      _soar(o.en);
+      final propia = widget.soar;
+      propia == null ? _soar(o.en) : propia(o);
       if (primeira) widget.onAcerto(o);
     } else {
       setState(() {
@@ -229,6 +252,7 @@ class _TocaECelebraState extends State<TocaECelebra>
         if (!_acertado) _probas++;
       });
       if (!quieto) _mece.forward(from: 0);
+      if (!_acertado) widget.onSenAcerto?.call();
     }
   }
 
@@ -356,7 +380,7 @@ class _TocaECelebraState extends State<TocaECelebra>
               child: FittedBox(
                 fit: BoxFit.scaleDown,
                 child: Text(
-                  o.en,
+                  o.rotulo ?? o.en,
                   style: const TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w700,

@@ -173,6 +173,8 @@ class ExplorarFamiliasScreen extends StatelessWidget {
           language: language,
           onLanguageChanged: onLanguageChanged,
           audioService: audioService,
+          cursoId: cursoId,
+          mesCalendario: (agora ?? DateTime.now()).month,
         ),
       ),
       _Modulo(

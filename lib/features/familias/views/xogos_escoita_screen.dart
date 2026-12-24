@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -11,24 +12,32 @@ import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/movimiento.dart';
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../data/models/escoita_model.dart';
+import '../../../data/models/steam_do_mes_model.dart';
 
 /// Na casa → Explorar → Xogos de escoita (O-20261119-8).
 ///
 /// Los pares, las progresiones, los contrarios, las rutinas y las categorías
 /// de Valeria, en la lengua de la app. Adaptado: el niño no habla a la
-/// pantalla; la app dice una palabra, el niño señala el dibujo y la persona
-/// adulta toca el que señaló. Juego educativo, sin finalidad sanitaria.
+/// pantalla; la app dice una palabra y el niño toca el dibujo, con la persona
+/// adulta al lado. Juego educativo, sin finalidad sanitaria.
 class XogosEscoitaScreen extends StatefulWidget {
   final AppLanguage language;
   final ValueChanged<AppLanguage> onLanguageChanged;
   final OfflineAudioService? audioService;
+
+  /// Curso y mes del calendario, para el STEAM del final de la ronda.
+  final String? cursoId;
+  final int? mesCalendario;
 
   const XogosEscoitaScreen({
     super.key,
     required this.language,
     required this.onLanguageChanged,
     this.audioService,
+    this.cursoId,
+    this.mesCalendario,
   });
 
   static const titulo = LocalizedString(
@@ -77,8 +86,13 @@ class _XogosEscoitaScreenState extends State<XogosEscoitaScreen> {
                   ? 'Dúas palabras que só cambian nun son'
                   : 'Dos palabras que solo cambian en un sonido',
               n: b.pares.length,
-              abrir: (_) =>
-                  _ParesScreen(banco: b, lang: lang, audio: audioService),
+              abrir: (_) => _ParesScreen(
+                banco: b,
+                lang: lang,
+                audio: audioService,
+                cursoId: widget.cursoId,
+                mes: widget.mesCalendario,
+              ),
             ),
             for (final (clave, icona, nome, di, grupos) in [
               (
@@ -138,8 +152,8 @@ class _XogosEscoitaScreenState extends State<XogosEscoitaScreen> {
             children: [
               Text(
                 isGl
-                    ? 'Para xogar xuntos: a app di a palabra, o neno ou a nena sinala o debuxo e ti tocas o que sinalou.'
-                    : 'Para jugar juntos: la app dice la palabra, el niño o la niña señala el dibujo y tú tocas el que señaló.',
+                    ? 'Para xogar xuntos: a app di a palabra e o neno ou a nena toca o debuxo, coa persoa adulta ao lado.'
+                    : 'Para jugar juntos: la app dice la palabra y el niño o la niña toca el dibujo, con la persona adulta al lado.',
                 style: const TextStyle(
                   fontSize: 16,
                   height: 1.35,
@@ -329,10 +343,14 @@ class _ParesScreen extends StatelessWidget {
   final BancoEscoita banco;
   final AppLanguage lang;
   final OfflineAudioService? audio;
+  final String? cursoId;
+  final int? mes;
   const _ParesScreen({
     required this.banco,
     required this.lang,
     required this.audio,
+    required this.cursoId,
+    required this.mes,
   });
 
   @override
@@ -370,16 +388,26 @@ class _ParesScreen extends StatelessWidget {
                     color: context.acento,
                     size: 34,
                   ),
-                  onTap: () => Navigator.of(context).push(
-                    RutaLua(
-                      de: context,
-                      builder: (_) => XogoPar(
-                        par: banco.pares[i],
-                        lang: lang,
-                        audio: audio,
+                  onTap: () async {
+                    // «Volver a los juegos» devuelve true: se sale también
+                    // de la lista de pares.
+                    final volver = await Navigator.of(context).push(
+                      RutaLua<bool>(
+                        de: context,
+                        builder: (_) => XogoPar(
+                          pares: banco.pares,
+                          inicio: i,
+                          lang: lang,
+                          audio: audio,
+                          cursoId: cursoId,
+                          mes: mes,
+                        ),
                       ),
-                    ),
-                  ),
+                    );
+                    if (volver == true && context.mounted) {
+                      Navigator.of(context).pop();
+                    }
+                  },
                 ),
               ),
             ),
@@ -389,20 +417,30 @@ class _ParesScreen extends StatelessWidget {
   }
 }
 
-/// El juego de un par: la app dice una de las dos palabras, el niño señala y
-/// la persona adulta toca el dibujo señalado. Acierto: la misión de Valeria
-/// para celebrar; si no, la pista y la misión para volver a escuchar.
+/// Palabras de cada ronda de «Escucha y señala».
+const _rolda = 6;
+
+/// Escucha y señala: una ronda de seis pares, empezando por el elegido y
+/// siguiendo el banco. La app dice una de las dos palabras y el niño toca el
+/// dibujo, con la persona adulta al lado. O-20261224-1: el acierto se celebra,
+/// la solución no se da al primer intento y nada se cuenta ni se guarda.
 class XogoPar extends StatefulWidget {
-  final ParEscoita par;
+  final List<ParEscoita> pares;
+  final int inicio;
   final AppLanguage lang;
   final OfflineAudioService? audio;
   final math.Random? azar;
+  final String? cursoId;
+  final int? mes;
   const XogoPar({
     super.key,
-    required this.par,
+    required this.pares,
+    required this.inicio,
     required this.lang,
     required this.audio,
     this.azar,
+    this.cursoId,
+    this.mes,
   });
 
   @override
@@ -411,158 +449,294 @@ class XogoPar extends StatefulWidget {
 
 class _XogoParState extends State<XogoPar> {
   late final math.Random _azar = widget.azar ?? math.Random();
-  PezaEscoita? _dita;
-  bool? _acerto;
+  final _scroll = ScrollController();
+  final _acertos = <OpcionToca>[];
+  ExperimentoSteam? _steam;
+
+  late int _inicio = widget.inicio;
+
+  /// Posición en la ronda, de 0 a [_rolda] - 1.
+  int _i = 0;
+
+  /// Distinto en cada pregunta, también si un par vuelve a salir.
+  int _volta = 0;
+  late PezaEscoita _dita;
+  bool _oida = false;
+  bool _acertado = false;
+  bool _probou = false;
+  bool _axuda = false;
+  bool _fin = false;
+
+  ParEscoita get _par => widget.pares[(_inicio + _i) % widget.pares.length];
+
+  @override
+  void initState() {
+    super.initState();
+    _novaPalabra();
+    _cargarSteam();
+  }
+
+  Future<void> _cargarSteam() async {
+    final curso = widget.cursoId;
+    final mes = widget.mes;
+    if (curso == null || mes == null) return;
+    try {
+      final e = (await SteamDoMes.cargar()).para(curso, mes);
+      if (mounted) setState(() => _steam = e);
+    } catch (_) {
+      // Sin experimento, el final sale sin la línea STEAM.
+    }
+  }
+
+  @override
+  void dispose() {
+    _calar();
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  void _calar() {
+    final a = widget.audio;
+    if (a == null) return;
+    unawaited(a.stop().catchError((Object _) {}));
+  }
+
+  void _novaPalabra() {
+    _dita = _azar.nextBool() ? _par.a : _par.b;
+    _oida = false;
+    _acertado = false;
+    _probou = false;
+    _axuda = false;
+    _volta++;
+  }
+
+  Future<void> _di(String palabra) async {
+    final a = widget.audio;
+    if (a == null) return;
+    try {
+      if (a.isPlaying) await a.stop();
+    } catch (_) {}
+    if (mounted) await _soar(a, palabra, widget.lang);
+  }
 
   void _escoitar() {
-    final p = _azar.nextBool() ? widget.par.a : widget.par.b;
-    setState(() {
-      _dita = p;
-      _acerto = null;
-    });
-    _soar(widget.audio, p.palabra, widget.lang);
+    setState(() => _oida = true);
+    _di(_dita.palabra);
   }
 
-  void _sinalou(PezaEscoita p) {
-    if (_dita == null) return;
-    setState(() => _acerto = identical(p, _dita));
+  void _arriba() {
+    if (_scroll.hasClients) _scroll.jumpTo(0);
   }
+
+  void _seguinte() {
+    _calar();
+    setState(() {
+      if (_i == _rolda - 1) {
+        _fin = true;
+      } else {
+        _i++;
+        _novaPalabra();
+      }
+    });
+    _arriba();
+  }
+
+  void _outraRolda() {
+    _calar();
+    setState(() {
+      _inicio = (_inicio + _rolda) % widget.pares.length;
+      _i = 0;
+      _fin = false;
+      _acertos.clear();
+      _novaPalabra();
+    });
+    _arriba();
+  }
+
+  /// [id] es `a` o `b` en la pregunta y la palabra en el final, para que una
+  /// palabra encontrada dos veces salga una.
+  OpcionToca _opcion(PezaEscoita p, String id) => OpcionToca(
+        id: id,
+        en: p.palabra,
+        rotulo: p.palabra,
+        significado: LocalizedString(gl: p.palabra, es: p.palabra),
+        lamina: p.lamina,
+        debuxo:
+            p.lamina == null ? (_) => _Debuxo(p: p, lang: widget.lang) : null,
+      );
 
   @override
   Widget build(BuildContext context) {
     final isGl = widget.lang == AppLanguage.gl;
-    final par = widget.par;
-    Widget opcion(PezaEscoita p, String k) => Expanded(
-          child: Pulsable(
-            child: GestureDetector(
-              key: Key(k),
-              onTap: () => _sinalou(p),
-              child: AnimatedContainer(
-                duration: movimientoQuieto(context)
-                    ? Duration.zero
-                    : const Duration(milliseconds: 200),
-                padding: const EdgeInsets.all(8),
-                decoration: BoxDecoration(
-                  color: Colors.white,
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(
-                    width: 4,
-                    color: _acerto != null && identical(p, _dita)
-                        ? const Color(0xFF15803D)
-                        : AppTheme.border,
-                  ),
-                ),
-                child: Column(
-                  children: [
-                    FittedBox(
-                      child: _Debuxo(p: p, lang: widget.lang),
-                    ),
-                    const SizedBox(height: 6),
-                    Text(
-                      p.palabra,
-                      style: const TextStyle(
-                        fontSize: 20,
-                        fontWeight: FontWeight.w900,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
+    final par = _par;
+    return Scaffold(
+      backgroundColor: AppTheme.pageBg,
+      appBar: AppBar(
+        title: Text(_fin
+            ? (isGl ? 'Escoita e sinala' : 'Escucha y señala')
+            : '${par.a.palabra} · ${par.b.palabra}'),
+      ),
+      body: SafeArea(
+        child: _fin ? _final(isGl) : _xogo(context, isGl, par),
+      ),
+    );
+  }
+
+  Widget _xogo(BuildContext context, bool isGl, ParEscoita par) {
+    const texto = TextStyle(fontSize: 16, height: 1.35);
+    Widget caixa(String clave, Color cor, List<Widget> fillos) => Padding(
+          padding: const EdgeInsets.only(top: 14),
+          child: Container(
+            key: Key(clave),
+            width: double.infinity,
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              color: cor,
+              borderRadius: BorderRadius.circular(16),
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: fillos,
             ),
           ),
         );
-    return Scaffold(
-      backgroundColor: AppTheme.pageBg,
-      appBar: AppBar(title: Text('${par.a.palabra} · ${par.b.palabra}')),
-      body: ListView(
-        key: const Key('escoita_xogo'),
-        padding: const EdgeInsets.all(16),
-        children: [
-          Text(
-            isGl
-                ? '1. Tocade «Escoitar». 2. O neno ou a nena sinala o debuxo que oíu. 3. Toca ti o que sinalou.'
-                : '1. Tocad «Escuchar». 2. El niño o la niña señala el dibujo que oyó. 3. Toca tú el que señaló.',
-            style: const TextStyle(fontSize: 16, height: 1.35),
-          ),
-          const SizedBox(height: 16),
-          Row(
-            children: [
-              opcion(par.a, 'escoita_a'),
-              const SizedBox(width: 12),
-              opcion(par.b, 'escoita_b'),
-            ],
-          ),
-          const SizedBox(height: 16),
-          Center(
-            child: Latido(
-              child: FilledButton.icon(
-                key: const Key('escoita_escoitar'),
-                style: FilledButton.styleFrom(
-                  backgroundColor: AppTheme.tinta,
-                  minimumSize: const Size(220, 56),
-                  textStyle: const TextStyle(
-                    fontSize: 20,
-                    fontWeight: FontWeight.w900,
-                  ),
-                ),
-                onPressed: _escoitar,
-                icon: const Icon(Icons.volume_up_rounded),
-                label: Text(
-                  _dita == null
-                      ? (isGl ? 'Escoitar' : 'Escuchar')
-                      : (isGl ? 'Outra palabra' : 'Otra palabra'),
-                ),
-              ),
-            ),
-          ),
-          if (_acerto != null) ...[
-            const SizedBox(height: 16),
-            Entrada(
-              key: ValueKey('${_dita!.palabra}$_acerto'),
-              child: Container(
-                key: const Key('escoita_resposta'),
-                padding: const EdgeInsets.all(16),
-                decoration: BoxDecoration(
-                  color: _acerto!
-                      ? const Color(0xFFDCFCE7)
-                      : const Color(0xFFFFF4D6),
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      _acerto!
-                          ? (isGl
-                              ? 'Moi ben! Era «${_dita!.palabra}».'
-                              : '¡Muy bien! Era «${_dita!.palabra}».')
-                          : (isGl
-                              ? 'Era «${_dita!.palabra}». Escoitade outra vez.'
-                              : 'Era «${_dita!.palabra}». Escuchad otra vez.'),
-                      style: const TextStyle(
-                        fontSize: 18,
-                        fontWeight: FontWeight.w900,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    if (!_acerto!) ...[
-                      Text(
-                        par.pista,
-                        style: const TextStyle(fontSize: 16, height: 1.35),
-                      ),
-                      const SizedBox(height: 6),
-                    ],
-                    Text(
-                      _acerto! ? par.misionAcerto : par.misionFallo,
-                      style: const TextStyle(fontSize: 16, height: 1.35),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ],
-        ],
+    final escoitar = FilledButton.icon(
+      key: const Key('escoita_escoitar'),
+      style: FilledButton.styleFrom(
+        backgroundColor: AppTheme.tinta,
+        minimumSize: const Size(220, 56),
       ),
+      onPressed: _escoitar,
+      icon: const Icon(Icons.volume_up_rounded),
+      // El estilo va en el texto: en el botón perdería la letra de la app.
+      label: Text(
+        isGl ? 'Escoitar' : 'Escuchar',
+        style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w900),
+      ),
+    );
+    return ListView(
+      key: const Key('escoita_xogo'),
+      controller: _scroll,
+      padding: const EdgeInsets.all(16),
+      children: [
+        Text(
+          'Palabra ${_i + 1} de $_rolda',
+          style: TextStyle(
+            fontSize: 13,
+            fontWeight: FontWeight.w800,
+            color: context.acento,
+          ),
+        ),
+        const SizedBox(height: 6),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(6),
+          child: LinearProgressIndicator(
+            value: (_i + 1) / _rolda,
+            minHeight: 7,
+            backgroundColor: AppTheme.border,
+            valueColor: AlwaysStoppedAnimation<Color>(context.acento),
+          ),
+        ),
+        const SizedBox(height: 12),
+        Text(
+          isGl
+              ? '1. Tocade «Escoitar». 2. O neno ou a nena toca o debuxo que oíu, contigo ao lado.'
+              : '1. Tocad «Escuchar». 2. El niño o la niña toca el dibujo que oyó, contigo al lado.',
+          style: texto,
+        ),
+        const SizedBox(height: 14),
+        Center(child: Latido(child: escoitar)),
+        TocaECelebra(
+          preguntaId: '${par.id}/$_volta',
+          opciones: [_opcion(par.a, 'a'), _opcion(par.b, 'b')],
+          respuesta: identical(_dita, par.a) ? 'a' : 'b',
+          language: widget.lang,
+          audioService: widget.audio,
+          prefixoClave: 'escoita',
+          conPalabra: true,
+          soar: (_) => _di(_dita.palabra),
+          senAvaliar: _oida ? null : _escoitar,
+          onRepetir: _escoitar,
+          onAcerto: (_) => setState(() {
+            _acertado = true;
+            _acertos.add(_opcion(_dita, _dita.palabra));
+          }),
+          onSenAcerto: () => setState(() {
+            _axuda = _probou;
+            _probou = true;
+          }),
+        ),
+        if (_acertado)
+          caixa('escoita_resposta', const Color(0xFFDCFCE7), [
+            Text(
+              'Era «${_dita.palabra}».',
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900),
+            ),
+            const SizedBox(height: 8),
+            Text(par.misionAcerto, style: texto),
+          ])
+        else if (_axuda)
+          caixa('escoita_pista', AppTheme.primaryLight, [
+            Text(par.pista, style: texto),
+            const SizedBox(height: 6),
+            Text(par.misionFallo, style: texto),
+          ]),
+        const SizedBox(height: 16),
+        FilledButton(
+          key: const Key('escoita_seguinte'),
+          style: FilledButton.styleFrom(
+            minimumSize: const Size.fromHeight(AppTheme.touchMin),
+          ),
+          onPressed: _oida ? _seguinte : null,
+          child: Text(
+            _i == _rolda - 1
+                ? (isGl ? 'Rematar' : 'Terminar')
+                : (isGl ? 'Palabra seguinte' : 'Siguiente palabra'),
+            textAlign: TextAlign.center,
+            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800),
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _final(bool isGl) {
+    final e = _steam;
+    return ListView(
+      key: const Key('escoita_final'),
+      controller: _scroll,
+      padding: const EdgeInsets.all(16),
+      children: [
+        FelicitacionAcertos(
+          acertos: _acertos,
+          language: widget.lang,
+          steam: e == null
+              ? null
+              : '${e.nomeFenomeno.resolve(widget.lang)}: ${e.titulo.resolve(widget.lang)}',
+        ),
+        const SizedBox(height: 16),
+        FilledButton.icon(
+          key: const Key('escoita_outra_ronda'),
+          style: FilledButton.styleFrom(
+            minimumSize: const Size.fromHeight(AppTheme.touchMin),
+          ),
+          onPressed: _outraRolda,
+          icon: const Icon(Icons.replay_rounded),
+          label: Text(isGl ? 'Outra rolda' : 'Otra ronda'),
+        ),
+        const SizedBox(height: 8),
+        OutlinedButton(
+          key: const Key('escoita_volver'),
+          style: OutlinedButton.styleFrom(
+            minimumSize: const Size.fromHeight(AppTheme.touchMin),
+          ),
+          onPressed: () => Navigator.of(context).pop(true),
+          child: Text(
+            isGl ? 'Volver aos xogos' : 'Volver a los juegos',
+            textAlign: TextAlign.center,
+          ),
+        ),
+      ],
     );
   }
 }

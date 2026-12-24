@@ -58,26 +58,47 @@ void main() {
     expect(pedida, AppLanguage.es);
   });
 
-  testWidgets('xogo do par: acerto dá a misión; erro dá a pista', (t) async {
-    final par = bancos[AppLanguage.es]!.pares.first; // rana · lana
+  // O-20261224-1: el primer intento sin acierto no da la pista ni la palabra.
+  testWidgets('xogo do par: acerto dá a misión; a pista, ao segundo intento',
+      (t) async {
+    t.view.physicalSize = const Size(390, 1400);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final pares = bancos[AppLanguage.es]!.pares;
+    final par = pares.first; // rana · lana
     await t.pumpWidget(MaterialApp(
         home: XogoPar(
-            par: par,
+            pares: pares,
+            inicio: 0,
             lang: AppLanguage.es,
             audio: null,
             azar: math.Random(1))));
     await t.tap(find.byKey(const Key('escoita_escoitar')));
-    await t.pump();
+    await t.pumpAndSettle();
     final dita = math.Random(1).nextBool() ? par.a : par.b;
     final outra = identical(dita, par.a) ? par.b : par.a;
-    await t.tap(
-        find.byKey(Key(identical(dita, par.a) ? 'escoita_a' : 'escoita_b')));
-    await t.pump();
-    expect(find.text(par.misionAcerto), findsOneWidget);
-    await t.tap(
-        find.byKey(Key(identical(outra, par.a) ? 'escoita_a' : 'escoita_b')));
-    await t.pump();
+    final boa = identical(dita, par.a) ? 'escoita_a' : 'escoita_b';
+    final ma = identical(outra, par.a) ? 'escoita_a' : 'escoita_b';
+
+    await t.tap(find.byKey(Key(ma)));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('escoita_animo')), findsOneWidget);
+    expect(find.byKey(const Key('escoita_repetir')), findsOneWidget);
+    expect(find.text(par.pista), findsNothing);
+    expect(find.text(par.misionFallo), findsNothing);
+    expect(find.textContaining('Era «'), findsNothing);
+
+    await t.tap(find.byKey(Key(ma)));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('escoita_axuda')), findsOneWidget);
     expect(find.text(par.pista), findsOneWidget);
     expect(find.text(par.misionFallo), findsOneWidget);
+    expect(find.textContaining('Era «'), findsNothing);
+
+    await t.tap(find.byKey(Key(boa)));
+    await t.pumpAndSettle();
+    expect(find.text('Era «${dita.palabra}».'), findsOneWidget);
+    expect(find.text(par.misionAcerto), findsOneWidget);
+    expect(find.text(par.pista), findsNothing);
   });
 }
