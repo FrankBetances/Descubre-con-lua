@@ -1,6 +1,6 @@
 # Plan · Celebrar cada acierto y animar a repetir
 
-Orden O-20261224-1. Plan sin ejecutar: la app no se toca hasta que Frank lo apruebe.
+Orden O-20261224-1. Aprobado por Frank el 24/12/2026: «El trabajo se va a ejecutar en modo orquestador, opus al mando sonnet trabaja». Opus dirige y revisa; Sonnet ejecuta, una tarea cada vez.
 
 ## Lo que hay hoy, comprobado en el código
 
