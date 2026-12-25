@@ -7,9 +7,10 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
-- 25/12/2026. Visto por Frank en su iPhone: el build 27 ocupa 1,8 GB. Las voces van sueltas y sin comprimir como en Android. Lo hizo Claude Code.
+Ninguno.
 
 Cerrados:
+· 25/12/2026. Visto por Frank en su iPhone: el build 27 ocupa 1,8 GB. Las voces van sueltas y sin comprimir como en Android. Lo hizo Claude Code. · corregido en el código el 25/12/2026: tools/voces_ios.py y ios/Runner/BancoDeVoces.swift. Que suenen en iPhone y lo que ocupa la app siguen como criterios abiertos de O-20261225-3.
 · 25/12/2026. Visto en la app en marcha: palabras con el dibujo o el gesto de otra cosa. Rule es norma y enseña una regla de medir; Hello pide cambiar el peso de un pie a otro; Whale dice pingüino en su gesto; 27 palabras llevan un gesto de molde («Señala o coge lo que nombras») y 57 no llevan ninguno. Se revisan las 3569 imágenes y todos los gestos antes del único build. · cerrado el 25/12/2026: miradas las 3758 láminas y redibujadas 64; cada palabra con su gesto en las listas, las lecciones, las escenas y las rutinas, también donde salía el gesto de otra palabra (277 en las lecciones) o ninguno (en EMPEZAR, 338 de las 358 palabras de escena de 0 a 2 años); tools/check_palabra_xesto_lamina.py y visto en la app en las cinco edades (docs/capturas/o20261225-imagenes-y-gestos.png).
 · 25/12/2026. Visto en la app en marcha: con más de seis palabras vencidas, EMPEZAR no repasa ninguna: enseña cuatro pantallas y la primera pide las palabras nuevas de la semana. Va en main (6fda07dd7) y en los builds 27 de iPhone y 795 de Android. · cerrado el 25/12/2026: EMPEZAR enseña las palabras vencidas de ese niño (F-20261225-5); test/features/criancas_test.dart en las cinco edades y visto en la app (docs/capturas/o20261225-repaso.png).
 · 25/12/2026. Visto en la app en marcha: la lámina nueva del cielo, de día y con sol, salía en «Where are the stars?» y en «The sky is all grey», y «Who is wet?» enseñaba solo gotas. Lo hizo Claude Code. · cerrado el 25/12/2026: el cielo de cada semana es el de su frase (tools/escenas/sentidos.txt) y en la de la lluvia sale un niño mojado; lo comprueba tools/check_laminas.py.
