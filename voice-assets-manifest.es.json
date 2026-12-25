@@ -2,9 +2,9 @@
  "lang": "es",
  "voice": "Sharvard (femenina) · rhasspy/piper-voices",
  "peakDbfs": -3.0,
- "entries": 24669,
- "totalBytes": 340123011,
- "totalSeconds": 60664.13,
+ "entries": 24670,
+ "totalBytes": 340128712,
+ "totalSeconds": 60664.89,
  "files": [
   {
    "id": "es_slow_1f518b1d_4",
@@ -2861,12 +2861,6 @@
    "file": "es_tutor_04929988_19.m4a",
    "seconds": 1.21,
    "bytes": 7252
-  },
-  {
-   "id": "es_tutor_0494c40e_238",
-   "file": "es_tutor_0494c40e_238.m4a",
-   "seconds": 13.7,
-   "bytes": 71364
   },
   {
    "id": "es_tutor_0494db7c_22",
@@ -30241,12 +30235,6 @@
    "bytes": 11617
   },
   {
-   "id": "es_tutor_33c3e63f_68",
-   "file": "es_tutor_33c3e63f_68.m4a",
-   "seconds": 3.84,
-   "bytes": 20846
-  },
-  {
    "id": "es_tutor_33c64941_50",
    "file": "es_tutor_33c64941_50.m4a",
    "seconds": 2.74,
@@ -53347,6 +53335,12 @@
    "bytes": 16652
   },
   {
+   "id": "es_tutor_5aeaf8f5_274",
+   "file": "es_tutor_5aeaf8f5_274.m4a",
+   "seconds": 15.53,
+   "bytes": 81397
+  },
+  {
    "id": "es_tutor_5aed8390_79",
    "file": "es_tutor_5aed8390_79.m4a",
    "seconds": 4.35,
@@ -59165,6 +59159,12 @@
    "file": "es_tutor_64ed917a_34.m4a",
    "seconds": 2.0,
    "bytes": 11330
+  },
+  {
+   "id": "es_tutor_64ef3987_43",
+   "file": "es_tutor_64ef3987_43.m4a",
+   "seconds": 2.41,
+   "bytes": 13467
   },
   {
    "id": "es_tutor_64f4b73e_33",
@@ -85607,6 +85607,12 @@
    "file": "es_tutor_928bcba1_4.m4a",
    "seconds": 0.37,
    "bytes": 3007
+  },
+  {
+   "id": "es_tutor_928d30e6_4",
+   "file": "es_tutor_928d30e6_4.m4a",
+   "seconds": 0.36,
+   "bytes": 3047
   },
   {
    "id": "es_tutor_928dae58_35",
