@@ -200,6 +200,7 @@ def revisa(curso: str, de_nucleo: bool = False) -> list[str]:
         pares = [frozenset((k, q["con"])) for k, q in qs]
         for k, q in qs:
             donde = f"{i} · {k}"
+            k = k.removesuffix(" +")  # «palabra +»: su otra pregunta, la del otro sentido
             if k not in pal or q["con"] not in pal or k == q["con"]:
                 fallos.append(f"{donde}: «{k}» y «{q['con']}» tienen que ser dos palabras de la escena")
                 continue

@@ -283,6 +283,11 @@ def dias_da_escena(curso: str, esc: dict, propias: list[str], conexiones: list[d
             k = clave(w["en"])
             cat = w.get("category", "")
             a_mano = escrito.get(k) if k not in preguntadas else None
+            # «palabra +»: otra pregunta con el cuerpo para una palabra con dos
+            # sentidos, aunque ya se pregunte en la escena (bottom: fondo y culete).
+            otra = escrito.get(f"{k} +")
+            if otra:
+                preg.append({"tipo": "cuerpo", **{l: otra[l] for l in ("en", "es", "gl")}, "palabras": [k, otra["con"]]})
             if a_mano:
                 conex.append({"de": k, "tipo": a_mano["tipo"], "a": a_mano["con"],
                               "es": frase(a_mano["es"]), "gl": frase(a_mano["gl"])})

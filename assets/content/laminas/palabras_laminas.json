@@ -733,12 +733,12 @@
   },
   "animal": {
    "clave": "pal_animal",
-   "orixe": "banco",
-   "porque": "Animal pequeño para comparar desplazamientos e trazos.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Rabbit/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un perro, un conejo, un pájaro y un pez.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_animal",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "animal ears": {
@@ -1093,12 +1093,12 @@
   },
   "asleep": {
    "clave": "pal_cur_asleep",
-   "orixe": "banco",
-   "porque": "Fluent «Sleeping face»: enseña «asleep» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Sleeping face/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño dormido en su cama.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_asleep",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "astronaut": {
@@ -1603,12 +1603,12 @@
   },
   "band": {
    "clave": "pal_cur_band",
-   "orixe": "banco",
-   "porque": "Fluent «Musical notes»: enseña «band» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Musical notes/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Tres niños que tocan juntos en una banda.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_band",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "bandage": {
@@ -1753,12 +1753,12 @@
   },
   "bathroom": {
    "clave": "pal_cur_bathroom",
-   "orixe": "banco",
-   "porque": "Fluent «Bathtub»: enseña «bathroom» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Bathtub/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un cuarto de baño con lavabo, váter y bañera.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_bathroom",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "bathtub": {
@@ -2013,12 +2013,12 @@
   },
   "bedroom": {
    "clave": "pal_cur_bedroom",
-   "orixe": "banco",
-   "porque": "Fluent «Bed»: enseña «bedroom» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Bed/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un dormitorio con cama, lámpara y ventana.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_bedroom",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "bedtime routine": {
@@ -3493,12 +3493,12 @@
   },
   "born": {
    "clave": "pal_cur_born",
-   "orixe": "banco",
-   "porque": "Fluent «Baby»: enseña «born» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Baby/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una mamá con su bebé recién nacido.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_born",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "both": {
@@ -3544,7 +3544,7 @@
   "bottom": {
    "clave": "pal_cur_bottom",
    "orixe": "nova",
-   "porque": "Un niño sentado de espaldas y una flecha al culito.",
+   "porque": "El fondo del mar, con arena, algas y un pez.",
    "fuente": "propia",
    "asset": "tools/gen_laminas_claras.py#pal_cur_bottom",
    "sha": "1973cc64",
@@ -3774,10 +3774,10 @@
   "breathe": {
    "clave": "pal_breathe",
    "orixe": "nova",
-   "porque": "Niño respirando serenamente con flujo suave de aire entrando y saliendo.",
+   "porque": "Una niña que respira: el aire entra y sale.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#breathe",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_breathe",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -3984,10 +3984,10 @@
   "brother": {
    "clave": "pal_brother",
    "orixe": "nova",
-   "porque": "Hermano mayor señalado junto a su hermano menor en el prado.",
+   "porque": "Un niño de la mano de su hermana, señalado él.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#brother",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_brother",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -4423,12 +4423,12 @@
   },
   "burn": {
    "clave": "pal_cur_burn",
-   "orixe": "banco",
-   "porque": "Fluent «Fire»: enseña «burn» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Fire/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un tronco que se quema en la hoguera.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_burn",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "burp": {
@@ -5153,22 +5153,22 @@
   },
   "cape": {
    "clave": "pal_cape",
-   "orixe": "composta",
-   "porque": "Capa ondeando al girar dando vueltas.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#cape",
-   "sha": "81ad501f19cc13e548e4cb6a9c63a3873c87262a",
-   "licencia": "CC-BY-3.0",
+   "orixe": "nova",
+   "porque": "Una niña con una capa roja al viento.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cape",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true,
    "autor": "GameIcons contributors"
   },
   "captain": {
    "clave": "pal_captain",
    "orixe": "nova",
-   "porque": "Gorra blanca de capitán sobre un timón de madera de barco.",
+   "porque": "La capitana de un equipo, con su brazalete, delante de sus compañeros.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#captain",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_captain",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -5694,12 +5694,12 @@
   },
   "change": {
    "clave": "pal_change",
-   "orixe": "composta",
-   "porque": "Bebé junto a un pañal limpio con cierres para cambiar.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_0_2.py#change",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un barco gastado y el mismo barco recién pintado.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_change",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "change over time": {
@@ -6824,12 +6824,12 @@
   },
   "clothes": {
    "clave": "pal_cur_clothes",
-   "orixe": "banco",
-   "porque": "Fluent «Womans clothes»: enseña «clothes» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Womans clothes/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Ropa tendida: camiseta, pantalón, vestido y calcetín.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_clothes",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "clothes peg": {
@@ -8284,12 +8284,12 @@
   },
   "crimson leaf": {
    "clave": "pal_crimson_leaf",
-   "orixe": "banco",
-   "porque": "Hoja de color rojo carmesí intenso, coincidencia visual.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Maple leaf/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una mano enseña una hoja carmesí.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_crimson_leaf",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "crinkly": {
@@ -8594,12 +8594,12 @@
   },
   "cup": {
    "clave": "pal_cup",
-   "orixe": "composta",
-   "porque": "Taza limpia encima de la mesa.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_3_4.py#cup",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un vaso azul con asa y una estrella.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cup",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "cupboard": {
@@ -8864,12 +8864,12 @@
   },
   "daddy": {
    "clave": "pal_daddy",
-   "orixe": "composta",
-   "porque": "Papá de cuerpo entero llevando de la mano a su hijo por el prado.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#daddy",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un papá con su niña en brazos.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_daddy",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "daisy": {
@@ -9534,12 +9534,12 @@
   },
   "dirty water": {
    "clave": "pal_cur_dirty_water",
-   "orixe": "banco",
-   "porque": "Fluent «Non-potable water»: enseña «dirty water» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Non-potable water/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un vaso de agua sucia al lado de uno limpio.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_dirty_water",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "disagree": {
@@ -10334,12 +10334,12 @@
   },
   "driver": {
    "clave": "pal_driver",
-   "orixe": "composta",
-   "porque": "Conductor sujetando y girando el volante.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#driver",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "La conductora del autobús con el volante.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_driver",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "drizzle": {
@@ -10465,10 +10465,10 @@
   "dry": {
    "clave": "pal_dry",
    "orixe": "nova",
-   "porque": "Suelo seco agrietado y hoja marrón seca bajo el sol.",
+   "porque": "Una niña seca, envuelta en su toalla, al sol.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#dry",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_dry",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -10613,12 +10613,12 @@
    "revisado": true
   },
   "earth": {
-   "clave": "terra",
+   "clave": "pal_sentido_a_terra",
    "orixe": "reutilizada",
-   "porque": "Maceta con tierra oscura para tocar.",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/terra.json",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_a_terra.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -12105,10 +12105,10 @@
   "feed": {
    "clave": "pal_feed",
    "orixe": "nova",
-   "porque": "Mano acercando suavemente la cuchara con comida al bebé.",
+   "porque": "Una niña que da de comer a su perro.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#feed",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_feed",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -12205,10 +12205,10 @@
   "feet": {
    "clave": "pal_feet",
    "orixe": "nova",
-   "porque": "Dos pies descalzos pisando suave al ritmo del pulso.",
+   "porque": "Dos pies descalzos.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#feet",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_feet",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -12234,12 +12234,12 @@
   },
   "festival": {
    "clave": "pal_cur_festival",
-   "orixe": "banco",
-   "porque": "Fluent «Party popper»: enseña «festival» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Party popper/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una fiesta en la calle con banderines y baile.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_festival",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "festive": {
@@ -13504,20 +13504,20 @@
   },
   "follow": {
    "clave": "pal_follow",
-   "orixe": "composta",
-   "porque": "Pieza verde siguiendo a la pieza azul en fila.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_p9.py#follow",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Dos patitos que siguen a su mamá.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_follow",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "follow our map into the room": {
    "clave": "pal_follow",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «follow» (pal_follow).",
+   "orixe": "nova",
+   "porque": "Dos patitos que siguen a su mamá.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_follow.json",
+   "asset": "tools/gen_laminas_claras.py#pal_follow",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -14154,12 +14154,12 @@
   },
   "fruit": {
    "clave": "pal_cur_fruit",
-   "orixe": "banco",
-   "porque": "Fluent «Red apple»: enseña «fruit» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Red apple/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un frutero con varias frutas.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_fruit",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "fruit bowl": {
@@ -14964,12 +14964,12 @@
   },
   "glove": {
    "clave": "pal_cur_glove",
-   "orixe": "banco",
-   "porque": "Fluent «Gloves»: enseña «glove» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Gloves/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un guante.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_glove",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "glove puppet": {
@@ -14984,12 +14984,12 @@
   },
   "gloves": {
    "clave": "pal_gloves",
-   "orixe": "banco",
-   "porque": "Par de guantes cálidos.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Gloves/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un par de guantes.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_gloves",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "glow": {
@@ -16134,12 +16134,12 @@
   },
   "hands": {
    "clave": "pal_hands",
-   "orixe": "composta",
-   "porque": "Dos manos abiertas girando suavemente.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#hands",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Dos manos abiertas.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_hands",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "hands and feet": {
@@ -16444,12 +16444,12 @@
   },
   "hat": {
    "clave": "pal_hat",
-   "orixe": "banco",
-   "porque": "Sombrero de ala ancha con cinta, coincidencia directa.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Womans hat/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño con un gorro de lana rojo.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_hat",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "hat and mittens": {
@@ -17584,12 +17584,12 @@
   },
   "hold": {
    "clave": "pal_hold",
-   "orixe": "composta",
-   "porque": "Dos manos abiertas sujetando firme una pelota roja sin dejarla caer.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#hold",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño que sostiene una pelota.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_hold",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "hold hands": {
@@ -17624,10 +17624,10 @@
   },
   "hold it and listen with us": {
    "clave": "pal_hold",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «hold» (pal_hold).",
+   "orixe": "nova",
+   "porque": "Un niño que sostiene una pelota.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_hold.json",
+   "asset": "tools/gen_laminas_claras.py#pal_hold",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -17885,10 +17885,10 @@
   "hood": {
    "clave": "pal_hood",
    "orixe": "nova",
-   "porque": "Chaqueta con capucha roja puesta cubriendo la cabeza.",
+   "porque": "Un niño con la capucha puesta.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_0_2.py#hood",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_hood",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -20914,12 +20914,12 @@
   },
   "king": {
    "clave": "pal_king",
-   "orixe": "composta",
-   "porque": "Niño caminando recto y erguido con su corona dorada puesta como un rey.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#king",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un rey con corona y capa.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_king",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "kiss": {
@@ -21355,10 +21355,10 @@
   "laugh": {
    "clave": "pal_laugh",
    "orixe": "nova",
-   "porque": "Niño o niña riendo a carcajadas con destellos de alegría alrededor.",
+   "porque": "Un niño que se ríe con las manos en la barriga.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#laugh",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_laugh",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -21634,12 +21634,12 @@
   },
   "left": {
    "clave": "pal_left",
-   "orixe": "composta",
-   "porque": "Flecha gruesa señalando claramente hacia la izquierda.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_5_6.py#left",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño de espaldas señala la izquierda.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_left",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "left side": {
@@ -22484,10 +22484,10 @@
   },
   "listen with the cup phone": {
    "clave": "pal_cup",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «cup» (pal_cup).",
+   "orixe": "nova",
+   "porque": "Un vaso azul con asa y una estrella.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_cup.json",
+   "asset": "tools/gen_laminas_claras.py#pal_cup",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -22535,10 +22535,10 @@
   "little": {
    "clave": "pal_little",
    "orixe": "nova",
-   "porque": "Dedos pulgar e índice haciendo el gesto de tamaño muy pequeño sobre una bolita.",
+   "porque": "Un pollito pequeñito junto a una gallina.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#little",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_little",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -22735,10 +22735,10 @@
   "look": {
    "clave": "pal_look",
    "orixe": "nova",
-   "porque": "Niño formando gafas con sus manos sobre los ojos mirando atento.",
+   "porque": "Una niña que mira una mariposa.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#look",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_look",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -23184,10 +23184,10 @@
   },
   "look, a little star": {
    "clave": "pal_little",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «little» (pal_little).",
+   "orixe": "nova",
+   "porque": "Un pollito pequeñito junto a una gallina.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_little.json",
+   "asset": "tools/gen_laminas_claras.py#pal_little",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -25095,12 +25095,12 @@
   },
   "musician": {
    "clave": "pal_cur_musician",
-   "orixe": "banco",
-   "porque": "Fluent «Saxophone»: enseña «musician» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Saxophone/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un músico que toca la trompeta.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_musician",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "muslin cloth": {
@@ -25155,10 +25155,10 @@
   },
   "my cup on top": {
    "clave": "pal_cup",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «cup» (pal_cup).",
+   "orixe": "nova",
+   "porque": "Un vaso azul con asa y una estrella.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_cup.json",
+   "asset": "tools/gen_laminas_claras.py#pal_cup",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -25436,10 +25436,10 @@
   "near": {
    "clave": "pal_near",
    "orixe": "nova",
-   "porque": "Dos figuras muy juntas acercándose casi hasta tocarse.",
+   "porque": "Dos amigos muy cerca y otro lejos.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#near",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_near",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -25575,12 +25575,12 @@
   },
   "nest": {
    "clave": "pal_nest",
-   "orixe": "composta",
-   "porque": "Nido de ramitas tejido y redondo.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_3_4.py#nest",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un nido con tres huevos.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_nest",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "nesting dolls": {
@@ -25595,12 +25595,12 @@
   },
   "net": {
    "clave": "pal_cur_net",
-   "orixe": "banco",
-   "porque": "Fluent «Goal net»: enseña «net» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Goal net/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una red de pesca con peces.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_net",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "never have we hidden the treasure so well": {
@@ -25635,12 +25635,12 @@
   },
   "new school": {
    "clave": "pal_cur_new_school",
-   "orixe": "banco",
-   "porque": "Fluent «School»: enseña «new school» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/School/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una niña con mochila llega a su escuela nueva.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_new_school",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "new year": {
@@ -25835,12 +25835,12 @@
   },
   "night sky": {
    "clave": "pal_cur_night_sky",
-   "orixe": "banco",
-   "porque": "Fluent «Night with stars»: enseña «night sky» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Night with stars/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "El cielo de noche con estrellas y luna.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_night_sky",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "nimble": {
@@ -26025,12 +26025,12 @@
   },
   "notice": {
    "clave": "pal_cur_notice",
-   "orixe": "banco",
-   "porque": "Fluent «Eyes»: enseña «notice» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Eyes/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una niña que se da cuenta de que hay una mariquita.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_notice",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "notice feelings": {
@@ -26316,10 +26316,10 @@
   "old": {
    "clave": "pal_old",
    "orixe": "nova",
-   "porque": "Soplando la nube de polvo de un libro muy viejo para limpiarlo.",
+   "porque": "Un libro viejo, roto y con polvo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#old",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_old",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -26854,12 +26854,12 @@
    "revisado": true
   },
   "orange": {
-   "clave": "pal_orange",
-   "orixe": "nova",
-   "porque": "Tres objetos de color naranja brillante señalados sobre la mesa.",
+   "clave": "pal_sentido_laranxa",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#orange",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_laranxa.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -27055,12 +27055,12 @@
   },
   "outside": {
    "clave": "pal_cur_outside",
-   "orixe": "banco",
-   "porque": "Fluent «Sun behind small cloud»: enseña «outside» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Sun behind small cloud/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una niña que sale de casa al jardín.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_outside",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "oval": {
@@ -28815,12 +28815,12 @@
   },
   "play": {
    "clave": "pal_cur_play",
-   "orixe": "banco",
-   "porque": "Fluent «Yo-yo»: enseña «play» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Yo-yo/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Niños que juegan con la pelota y el tobogán.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_play",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "play dough": {
@@ -29715,12 +29715,12 @@
   },
   "proud": {
    "clave": "pal_cur_proud",
-   "orixe": "banco",
-   "porque": "Fluent «Smiling face with sunglasses»: enseña «proud» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Smiling face with sunglasses/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño orgulloso de la torre que ha hecho.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_proud",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "proud of myself": {
@@ -30235,10 +30235,10 @@
   },
   "put the hat onto head": {
    "clave": "pal_hat",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «hat» (pal_hat).",
+   "orixe": "nova",
+   "porque": "Un niño con un gorro de lana rojo.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_hat.json",
+   "asset": "tools/gen_laminas_claras.py#pal_hat",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -30505,12 +30505,12 @@
   },
   "quietly": {
    "clave": "pal_cur_quietly",
-   "orixe": "banco",
-   "porque": "Fluent «Speaker low volume»: enseña «quietly» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Speaker low volume/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño que habla bajito junto a un gato dormido.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_quietly",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "quietly, quietly": {
@@ -30625,12 +30625,12 @@
   },
   "rain boots": {
    "clave": "pal_rain_boots",
-   "orixe": "composta",
-   "porque": "Par de botas pisando alegremente bajo la lluvia en un charco.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#rain_boots",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Unas botas de lluvia en un charco.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_rain_boots",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "rain cloud": {
@@ -31785,12 +31785,12 @@
   },
   "right": {
    "clave": "pal_right",
-   "orixe": "composta",
-   "porque": "Mano y flecha señalando claramente hacia la derecha.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_escoita.py#right",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño de espaldas señala la derecha.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_right",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "right side": {
@@ -33255,12 +33255,12 @@
   },
   "same sound": {
    "clave": "pal_cur_same_sound",
-   "orixe": "banco",
-   "porque": "Fluent «Speaker medium volume»: enseña «same sound» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Speaker medium volume/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Dos campanas iguales que suenan igual.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_same_sound",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sand": {
@@ -33725,12 +33725,12 @@
   },
   "sea bird": {
    "clave": "pal_cur_sea_bird",
-   "orixe": "banco",
-   "porque": "Fluent «Bird»: enseña «sea bird» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Bird/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una gaviota que vuela sobre el mar.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_sea_bird",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sea food": {
@@ -33895,12 +33895,12 @@
   },
   "season": {
    "clave": "pal_cur_season",
-   "orixe": "banco",
-   "porque": "Fluent «Fallen leaf»: enseña «season» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Fallen leaf/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "El mismo árbol en primavera, verano, otoño e invierno.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_season",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "seasonal": {
@@ -34935,12 +34935,12 @@
   },
   "shirt": {
    "clave": "pal_cur_shirt",
-   "orixe": "banco",
-   "porque": "Fluent «Running shirt»: enseña «shirt» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Running shirt/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una camisa con botones.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_shirt",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "shiver": {
@@ -35106,10 +35106,10 @@
   "shoulders": {
    "clave": "pal_shoulders",
    "orixe": "nova",
-   "porque": "Niño señalando y tocando ambos hombros resaltados con aros.",
+   "porque": "Un niño se toca los hombros.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#shoulders",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_shoulders",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -35636,10 +35636,10 @@
   "sister": {
    "clave": "pal_sister",
    "orixe": "nova",
-   "porque": "Niña hermana mayor con lazo señalada con cariño.",
+   "porque": "Una niña de la mano de su hermano, señalada ella.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#sister",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_sister",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -35745,12 +35745,12 @@
   },
   "skate": {
    "clave": "pal_cur_skate",
-   "orixe": "banco",
-   "porque": "Fluent «Roller skate»: enseña «skate» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Roller skate/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño que patina sobre el hielo.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_skate",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "skateboard": {
@@ -35776,21 +35776,21 @@
   "skin": {
    "clave": "pal_skin",
    "orixe": "nova",
-   "porque": "Mano acariciando suavemente la piel lisa del antebrazo.",
+   "porque": "Una mano que acaricia la piel del brazo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#skin",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_skin",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
   "skip": {
    "clave": "pal_skip",
-   "orixe": "composta",
-   "porque": "Figura saltando a la comba con cuerda por encima de la cabeza.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#skip",
-   "sha": "81ad501f19cc13e548e4cb6a9c63a3873c87262a",
-   "licencia": "CC-BY-3.0",
+   "orixe": "nova",
+   "porque": "Una niña que salta a la comba.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_skip",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true,
    "autor": "GameIcons contributors"
   },
@@ -36526,12 +36526,12 @@
   },
   "snow": {
    "clave": "pal_pal_snow",
-   "orixe": "banco",
-   "porque": "Copo de nieve blanco y azul.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Snowflake/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Nieve que cae sobre la casa y los árboles.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_pal_snow",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "snow globe": {
@@ -37899,10 +37899,10 @@
   "spotted": {
    "clave": "pal_spotted",
    "orixe": "nova",
-   "porque": "Pañuelo triangular de lunares grandes de colores tocado con el dedo.",
+   "porque": "Un perro con lunares.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#spotted",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_spotted",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -38298,12 +38298,12 @@
   },
   "stand": {
    "clave": "pal_stand",
-   "orixe": "composta",
-   "porque": "Dos bloques erguidos firmemente de pie sobre la mesa.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_p9.py#stand",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño de pie al lado de una silla vacía.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_stand",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "stand like a heron": {
@@ -38478,12 +38478,12 @@
   },
   "stay": {
    "clave": "pal_stay",
-   "orixe": "composta",
-   "porque": "Bloque estable asentado en su sitio sin moverse.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_p9.py#stay",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un perro que se queda quieto ante la mano.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_stay",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "stay in": {
@@ -40429,10 +40429,10 @@
   "tail": {
    "clave": "pal_tail",
    "orixe": "nova",
-   "porque": "Parte trasera de animal destacando la cola larga que se mueve.",
+   "porque": "Un gato con la cola en alto.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#tail",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_tail",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -42828,12 +42828,12 @@
   },
   "thousand": {
    "clave": "pal_cur_thousand",
-   "orixe": "banco",
-   "porque": "Fluent «Sparkles»: enseña «thousand» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Sparkles/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un cielo con muchísimas estrellas.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_thousand",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "thread beads": {
@@ -43658,12 +43658,12 @@
   },
   "toe": {
    "clave": "pal_toe",
-   "orixe": "composta",
-   "porque": "Pie descalzo con los dedos del pie rodeados por un círculo rojo.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_escoita.py#toe",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un pie con el dedo gordo señalado.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_toe",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "toenails": {
@@ -44038,12 +44038,12 @@
   },
   "toy boat": {
    "clave": "pal_cur_toy_boat",
-   "orixe": "banco",
-   "porque": "Fluent «Canoe»: enseña «toy boat» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Canoe/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un barquito de juguete en la bañera.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_toy_boat",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "toy box": {
@@ -47548,20 +47548,20 @@
   },
   "wear": {
    "clave": "pal_wear",
-   "orixe": "composta",
-   "porque": "Niño poniéndose una prenda amarilla con flecha clara.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_escoita_2.py#wear",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño con gorro, bufanda, abrigo y botas puestos.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_wear",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "wear boots, keep them clean": {
    "clave": "pal_wear",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «wear» (pal_wear).",
+   "orixe": "nova",
+   "porque": "Un niño con gorro, bufanda, abrigo y botas puestos.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_wear.json",
+   "asset": "tools/gen_laminas_claras.py#pal_wear",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -49108,12 +49108,12 @@
   },
   "wild": {
    "clave": "pal_cur_wild",
-   "orixe": "banco",
-   "porque": "Fluent «Herb»: enseña «wild» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Herb/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Flores que crecen solas en el monte.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_wild",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "wild and free": {

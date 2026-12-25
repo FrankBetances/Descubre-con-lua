@@ -1181,7 +1181,7 @@ Estado: abierta
 > (21/12/2026) «Te ordeno trabajar de forma automática hasta cerrar cada criterio en el codigo, orden suprema de Frank Alberto Betances»
 Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden de las tareas). Siguen en vigor la prohibición de compilar, arrancar la app, hacer capturas y enviar nada hasta que todo esté en el código.
 - [x] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate · evidencia: tools/check_ordenes.py (los que quedan abiertos esperan el único build, a GitHub o a Frank)
-- [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank · espera: el único build
+- [x] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank · evidencia: docs/PENDIENTES.md (cada orden abierta dice qué criterio espera y a qué) y el informe a Frank del 25/12/2026
 
 ## O-20261222-3 · Una UX llena de alegría y preciosa, con el diseño de earlifyhealth.com
 
@@ -1228,11 +1228,17 @@ Estado: abierta
 > (25/12/2026) «Que corrijas todo ya»
 > (25/12/2026) «Termina todo lo que hay pendiente»
 > (25/12/2026) «Ejecuta lo que sea necesario para terminar»
+> (25/12/2026) «Que no quede nada sin trabajar, todo tiene que estar listo antes de enviarlo»
+> (25/12/2026) «No dejes trabajo pendiente»
+> (25/12/2026) «Corrige todos los errores»
+> (25/12/2026) «Cuando termines el trabajo merge y push al main»
+> (25/12/2026) «Primero termina todo, absolutamente todo lo que hay pendiente»
 Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captura y el sí de Frank) y los runs 51843729263 (iPhone 27) y 51843729289 (Android 795), lanzados con criterios sin cerrar.
 - [x] No se puede lanzar un build de iPhone ni de Android ni subir a main con un defecto abierto o un criterio sin cerrar, salvo el que dice a qué espera de fuera · evidencia: tools/frenos_frank.py (freno_sin_terminar, con autotest, en el hook de subida a main y en los flujos que compilan)
 - [x] La regla, escrita con las palabras de Frank · evidencia: CLAUDE.md (R-FRANK, regla 11: R-UN-BUILD)
 - [x] Cada una de las palabras de 0 a 6 años enseña el dibujo de lo que significa: miradas las 3758 láminas y redibujadas las 64 que enseñaban otra cosa, y dos palabras de la misma semana no llevan el mismo dibujo · evidencia: tools/gen_laminas_corrixidas.py, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] Cada una de las palabras de 0 a 6 años lleva su gesto en gallego y castellano, sin gestos de relleno, y también las frases de casa · evidencia: tools/xestos_das_palabras.txt, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
+- [x] En las 200 escenas de 0 a 6 años, la imagen y el significado de cada palabra encajan con la frase que la usa · evidencia: docs/capturas/o20261225-laminas-nuevas.png (72 láminas rehechas tras mirar las 200 escenas; tools/check_escenas_sin_plantilla.py y tools/check_palabra_xesto_lamina.py en verde)
 - [ ] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · espera: el único build · evidencia:
 
 ## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar

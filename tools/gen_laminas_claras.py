@@ -1280,7 +1280,8 @@ DEBUXOS.update(NOVAS)
 def todas() -> dict:
     """Las de aquí y las de tools/gen_laminas_corrixidas.py, que usa estas piezas."""
     from gen_laminas_corrixidas import DEBUXOS as CORRIXIDAS  # noqa: E402
-    return {**DEBUXOS, **CORRIXIDAS}
+    from gen_laminas_da_escena import DEBUXOS as DA_ESCENA  # noqa: E402
+    return {**DEBUXOS, **CORRIXIDAS, **DA_ESCENA}
 
 
 def textos() -> dict[str, str]:

@@ -279,6 +279,7 @@ def _xestos():
 # O-20261221-12: la lista de la semana enseña el mismo sentido que su escena.
 # (las láminas pal_sentido_* las dibuja tools/gen_laminas_sentidos.py)
 SENTIDO_DA_SEMANA = {
+    "earth": "pal_sentido_a_terra", "orange": "pal_sentido_laranxa",
     "brush": "pal_hairbrush", "wave": "pal_sentido_ola", "high": "pal_sentido_alto",
     "sink": "pal_sentido_afundirse", "short": "pal_sentido_curto",
     "sailing ship": "pal_sentido_veleiro",

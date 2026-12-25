@@ -39155,14 +39155,14 @@
      "clave": "orange",
      "id": "3_4.novembro.s1.orange",
      "en": "Orange",
-     "lamina": "pal_orange",
+     "lamina": "pal_sentido_laranxa",
      "significado": {
       "gl": "Laranxa",
       "es": "Naranja"
      },
      "xesto": {
-      "gl": "Sinalar algo laranxa arredor",
-      "es": "Señalar algo naranja alrededor"
+      "gl": "Pelar unha laranxa coas mans",
+      "es": "Pelar una naranja con las manos"
      }
     },
     "pat the ball": {
@@ -39408,7 +39408,7 @@
        "en": "Orange",
        "gl": "Laranxa",
        "es": "Naranja",
-       "lamina": "pal_orange"
+       "lamina": "pal_sentido_laranxa"
       },
       {
        "en": "Lemon",
@@ -39507,7 +39507,7 @@
        "en": "Orange",
        "gl": "Laranxa",
        "es": "Naranja",
-       "lamina": "pal_orange"
+       "lamina": "pal_sentido_laranxa"
       },
       {
        "en": "Lemon",
@@ -47871,8 +47871,8 @@
       "es": "Seco, seca"
      },
      "xesto": {
-      "gl": "Esfarelar unha folla seca imaxinaria entre as mans",
-      "es": "Desmenuzar una hoja seca imaginaria entre las manos"
+      "gl": "Secar os brazos cunha toalla imaxinaria",
+      "es": "Secarse los brazos con una toalla imaginaria"
      }
     },
     "front and back": {
@@ -49290,8 +49290,8 @@
       "es": "Seco, seca"
      },
      "xesto": {
-      "gl": "Esfarelar unha folla seca imaxinaria entre as mans",
-      "es": "Desmenuzar una hoja seca imaginaria entre las manos"
+      "gl": "Secar os brazos cunha toalla imaxinaria",
+      "es": "Secarse los brazos con una toalla imaginaria"
      }
     },
     "duck": {
@@ -55621,14 +55621,14 @@
      "clave": "hat",
      "id": "3_4.xaneiro.s1.hat",
      "en": "Hat",
-     "lamina": "pal_hat",
+     "lamina": "pal_sun_hat",
      "significado": {
       "gl": "Gorro",
       "es": "Gorro"
      },
      "xesto": {
-      "gl": "Poñer un sombreiro na cabeza",
-      "es": "Ponerse un sombrero en la cabeza"
+      "gl": "Poñer un sombreiro grande imaxinario",
+      "es": "Ponerse un sombrero grande imaginario"
      }
     },
     "hole": {
@@ -56117,7 +56117,7 @@
        "en": "Hat",
        "gl": "Gorro",
        "es": "Gorro",
-       "lamina": "pal_hat"
+       "lamina": "pal_sun_hat"
       },
       {
        "en": "Sand",
@@ -56362,10 +56362,10 @@
     },
     {
      "de": "bottom",
-     "tipo": "accion",
+     "tipo": "lugar",
      "a": "shell",
-     "es": "Apoya el culete junto a la concha.",
-     "gl": "Pousa o cu a carón da cuncha."
+     "es": "La concha está en el fondo del mar.",
+     "gl": "A cuncha está no fondo do mar."
     },
     {
      "de": "octopus",
@@ -56412,9 +56412,9 @@
     },
     {
      "tipo": "cuerpo",
-     "en": "Sit your bottom down by the shell. Wiggle your bottom!",
-     "es": "Apoya el culete junto a la concha. ¡Mueve el culete!",
-     "gl": "Pousa o cu a carón da cuncha. Move o cu!",
+     "en": "The shell is at the bottom of the sea. Touch the bottom!",
+     "es": "La concha está en el fondo del mar. ¡Toca el fondo!",
+     "gl": "A cuncha está no fondo do mar. Toca o fondo!",
      "palabras": [
       "bottom",
       "shell"
@@ -56671,6 +56671,16 @@
       }
      ],
      "cadena": [
+      {
+       "tipo": "cuerpo",
+       "en": "Sit your bottom down by the shell. Wiggle your bottom!",
+       "es": "Apoya el culete junto a la concha. ¡Mueve el culete!",
+       "gl": "Pousa o cu a carón da cuncha. Move o cu!",
+       "palabras": [
+        "bottom",
+        "shell"
+       ]
+      },
       {
        "tipo": "cuerpo",
        "en": "The fish swims at the bottom. Look, a shell!",
@@ -57120,12 +57130,12 @@
      "en": "Bottom",
      "lamina": "pal_cur_bottom",
      "significado": {
-      "gl": "Cu",
-      "es": "Culito"
+      "gl": "Fondo",
+      "es": "Fondo"
      },
      "xesto": {
-      "gl": "Palmear suave o culiño",
-      "es": "Dar palmaditas suaves en el culito"
+      "gl": "Baixar a man amodo ata tocar o chan",
+      "es": "Bajar la mano despacio hasta tocar el suelo"
      }
     },
     "bumpy": {
@@ -57617,8 +57627,8 @@
       },
       {
        "en": "Bottom",
-       "gl": "Cu",
-       "es": "Culito",
+       "gl": "Fondo",
+       "es": "Fondo",
        "lamina": "pal_cur_bottom"
       },
       {
@@ -57648,12 +57658,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Baixo o mar» · núcleo): \"Sit your bottom down by the shell. Wiggle your bottom!\", mentres botas a auga.",
-       "es": "En el baño (escena «Bajo el mar» · núcleo): \"Sit your bottom down by the shell. Wiggle your bottom!\", mientras echas el agua.",
-       "en": "Sit your bottom down by the shell. Wiggle your bottom!",
+       "gl": "No baño (escena «Baixo o mar» · núcleo): \"The shell is at the bottom of the sea. Touch the bottom!\", mentres botas a auga.",
+       "es": "En el baño (escena «Bajo el mar» · núcleo): \"The shell is at the bottom of the sea. Touch the bottom!\", mientras echas el agua.",
+       "en": "The shell is at the bottom of the sea. Touch the bottom!",
        "xesto": {
-        "gl": "Pousa o cu a carón da cuncha. Move o cu!",
-        "es": "Apoya el culete junto a la concha. ¡Mueve el culete!"
+        "gl": "A cuncha está no fondo do mar. Toca o fondo!",
+        "es": "La concha está en el fondo del mar. ¡Toca el fondo!"
        }
       },
       "comida": {
@@ -58851,14 +58861,14 @@
      "clave": "hat",
      "id": "3_4.xaneiro.s1.hat",
      "en": "Hat",
-     "lamina": "pal_hat",
+     "lamina": "pal_sun_hat",
      "significado": {
       "gl": "Gorro",
       "es": "Gorro"
      },
      "xesto": {
-      "gl": "Poñer un sombreiro na cabeza",
-      "es": "Ponerse un sombrero en la cabeza"
+      "gl": "Poñer un sombreiro grande imaxinario",
+      "es": "Ponerse un sombrero grande imaginario"
      }
     },
     "have a nice summer": {
@@ -59188,7 +59198,7 @@
        "en": "Hat",
        "gl": "Gorro",
        "es": "Gorro",
-       "lamina": "pal_hat"
+       "lamina": "pal_sun_hat"
       },
       {
        "en": "Friend",
@@ -59293,7 +59303,7 @@
        "en": "Hat",
        "gl": "Gorro",
        "es": "Gorro",
-       "lamina": "pal_hat"
+       "lamina": "pal_sun_hat"
       },
       {
        "en": "Friend",

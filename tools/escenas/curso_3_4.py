@@ -644,7 +644,7 @@ ESCENAS = [
          repasa=["sea", "crab"],
          cadena=[
              ("toca", "shark", [], "Look! Touch the shark.", "¡Mira! Toca: tiburón.", "Mira! Toca: quenlla."),
-             ("toca", "bottom", [], "Look! Touch the bottom.", "¡Mira! Toca: culito.", "Mira! Toca: cu."),
+             ("toca", "bottom", [], "Look! Touch the bottom.", "¡Mira! Toca: fondo.", "Mira! Toca: fondo."),
              ("toca", "fish", ["sea"], "Under the sea: a fish. Touch the fish.", "Debajo del mar: un pez. Toca el pez.", "Debaixo do mar: un peixe. Toca o peixe."),
              ("cuerpo", None, ["swim", "fish"], "Swim like a fish: move your arms.", "Nada como un pez: mueve los brazos.", "Nada coma un peixe: move os brazos."),
              ("toca", "whale", [], "A very big whale. Where is the whale?", "Una ballena muy grande. ¿Dónde está la ballena?", "Unha balea moi grande. Onde está a balea?"),

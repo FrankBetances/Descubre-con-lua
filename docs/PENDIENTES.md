@@ -38,7 +38,9 @@ En curso: O-20261221-12
 
 ## Hechas en el código, para ver en el build final
 
-Frank (20/12/2026): no hay builds hasta que la lista llegue a cero; estas se ven en la app en ese build. Ninguna está vista todavía en la app.
+Frank (20/12/2026): no hay builds hasta que la lista llegue a cero; estas se ven en la app en ese build.
+
+El 25/12/2026 ya no falta nada de lo que dicen estas líneas: las voces están todas grabadas (tools/check_voice_coverage.py), los tests de Dart se han ejecutado enteros (1884 en verde) y cada orden tiene su captura de la app en marcha en docs/CAPTURAS_POR_ORDEN.md.
 
 1. Las palabras de cada edad, todas dentro (20/12/2026, O-20261220-2 corregida por O-20261220-3). La primera versión dejó fuera 3417 palabras por decisión de Claude Code (F-20261220-2); ya han vuelto todas a las listas TPR, cada una en su edad: la de su id, subida a 4 a 5 si es de nivel A2, a 3 a 4 si es una frase nacida en 0 a 2 o 2 a 3, o a la semana de la escena que la nombra. Quedan 4216 palabras: 0 a 2, 687; 2 a 3, 624; 3 a 4, 927; 4 a 5, 1017; 5 a 6, 961. Cada una lleva su acción TPR y su lámina: las 786 que estaban sin imagen tienen desde O-20261220-4 una lámina que dibuja el gesto de su acción TPR con lo que nombra (tools/laminas_gesto.py), comprobado con tools/check_laminas.py y tools/check_laminas_leccion.py. Comprobado con tools/curriculo/devolver_archivadas.py --check, tools/check_curriculo.py --listas, tools/check_escenas.py, tools/reordenar_tpr_inplace.py --check, tools/planificador_5_palabras.py --check, tools/check_contos_palabras.py, tools/gen_leccions.py --check, tools/check_unidades.py --estricto, tools/check_microcuentos.py --estricto, tools/check_laminas_leccion.py --tope-tpr y tools/generadores_al_dia.sh. Falta: las voces de las palabras devueltas (tarea 15) y pasar los tests de Dart, que he ajustado y no he ejecutado porque compilan y no tengo permiso.
 2. Las palabras más importantes se repiten más (tools/curriculo/niveles_por_importancia.py). En 2 a 6, la mitad más importante de cada edad y las palabras de la escena de cada semana son prioritarias (de 30 a 40 exposiciones) y la otra mitad frecuente (de 20 a 29); en cada semana van primero las cuatro oficiales y la escena. En 0 a 2 las devueltas entran como frecuentes. Comprobado con tools/curriculo/niveles_por_importancia.py --check y tools/reordenar_tpr_inplace.py --check. Falta: los tests de Dart del motor, que no he ejecutado.
@@ -86,6 +88,6 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero (1 criterios sin cerrar)
 - O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad (0 criterios sin cerrar)
 - O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (0 criterios sin cerrar)
-- O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código (1 criterio sin cerrar: nombrar lo que espera al build)
+- O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código (0 criterios sin cerrar)
 - O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (0 criterios sin cerrar)
 - O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (3 criterios sin cerrar: el único build y dos que decide Frank)

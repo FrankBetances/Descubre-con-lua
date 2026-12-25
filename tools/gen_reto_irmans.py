@@ -142,8 +142,8 @@ def construir() -> dict:
                     },
                     "fraseEn": frase_en,
                     "fraseSignificado": {
-                        "gl": f"{p_min['gl'].rstrip('.!?')} e {p_max['gl'].rstrip('.!?')}.",
-                        "es": f"{p_min['es'].rstrip('.!?')} y {p_max['es'].rstrip('.!?')}.",
+                        "gl": _xunta(p_min["gl"], p_max["gl"], "gl"),
+                        "es": _xunta(p_min["es"], p_max["es"], "es"),
                     },
                 })
         pares_out[clave] = items
@@ -152,6 +152,18 @@ def construir() -> dict:
         "_doc": "Xerado por tools/gen_reto_irmans.py (M3 · P11.7). Non se edita a man.",
         "pares": pares_out,
     }
+
+
+def _xunta(a: str, b: str, lingua: str) -> str:
+    """Los dos significados en una frase. Con una exclamación o una pregunta van
+    seguidos, cada uno con sus signos; si no, unidos con «y» («e» ante i)."""
+    if a[-1] in "!?" or b[-1] in "!?":
+        frases = [t if t[-1] in ".!?" else f"{t}." for t in (a, b)]
+        return " ".join(t[0].upper() + t[1:] for t in frases)
+    a, b = a.rstrip("."), b.rstrip(".")
+    k = b.lower()
+    e = k.startswith(("i", "í", "hi", "hí")) and not k.startswith(("hie", "hia", "hio"))
+    return f"{a} {'e' if lingua == 'gl' or e else 'y'} {b}."
 
 
 def revisar(d: dict) -> list[str]:

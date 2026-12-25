@@ -72,7 +72,7 @@ DEBE_ENSINAR = {
     "all the family": {"abuela", "adultos", "niña", "bebé"},
     "with grandma": {"abuela", "niño", "libro"},
     "here's grandad": {"abuelo", "ventana"},
-    "bottom": {"culo"},
+    "bottom": {"fondo"},
     "can you find something red": {"lupa", "manzana", "rojo"},
     "how many legs has it got": {"araña", "ocho patas"},
     "is it sweet or sour": {"fresa", "limón"},

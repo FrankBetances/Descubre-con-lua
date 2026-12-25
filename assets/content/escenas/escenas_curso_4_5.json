@@ -3860,8 +3860,8 @@
       "es": "Seco, seca"
      },
      "xesto": {
-      "gl": "Esfarelar unha folla seca imaxinaria entre as mans",
-      "es": "Desmenuzar una hoja seca imaginaria entre las manos"
+      "gl": "Secar os brazos cunha toalla imaxinaria",
+      "es": "Secarse los brazos con una toalla imaginaria"
      }
     },
     "energetic": {
@@ -13301,14 +13301,14 @@
      "clave": "leaf",
      "id": "3_4.novembro.s1.leaf",
      "en": "Leaf",
-     "lamina": "pal_leaf",
+     "lamina": "pal_sentido_folla_verde",
      "significado": {
       "gl": "Folla",
       "es": "Hoja"
      },
      "xesto": {
-      "gl": "Deixar caer a man amodo coma unha folla",
-      "es": "Dejar caer la mano despacio como una hoja"
+      "gl": "Baixar as mans abaneando coma unha folla",
+      "es": "Bajar las manos balanceándolas como una hoja"
      }
     },
     "look into the distance": {
@@ -13604,7 +13604,7 @@
        "en": "Leaf",
        "gl": "Folla",
        "es": "Hoja",
-       "lamina": "pal_leaf"
+       "lamina": "pal_sentido_folla_verde"
       },
       {
        "en": "Green",
@@ -38319,14 +38319,14 @@
      "clave": "orange",
      "id": "3_4.novembro.s1.orange",
      "en": "Orange",
-     "lamina": "pal_orange",
+     "lamina": "pal_sentido_laranxa",
      "significado": {
       "gl": "Laranxa",
       "es": "Naranja"
      },
      "xesto": {
-      "gl": "Sinalar algo laranxa arredor",
-      "es": "Señalar algo naranja alrededor"
+      "gl": "Pelar unha laranxa coas mans",
+      "es": "Pelar una naranja con las manos"
      }
     },
     "pull a face": {
@@ -38717,7 +38717,7 @@
        "en": "Orange",
        "gl": "Laranxa",
        "es": "Naranja",
-       "lamina": "pal_orange"
+       "lamina": "pal_sentido_laranxa"
       },
       {
        "en": "Puppet",
@@ -51037,14 +51037,14 @@
      "clave": "leaf",
      "id": "3_4.novembro.s1.leaf",
      "en": "Leaf",
-     "lamina": "pal_leaf",
+     "lamina": "pal_sentido_folla_verde",
      "significado": {
       "gl": "Folla",
       "es": "Hoja"
      },
      "xesto": {
-      "gl": "Deixar caer a man amodo coma unha folla",
-      "es": "Dejar caer la mano despacio como una hoja"
+      "gl": "Baixar as mans abaneando coma unha folla",
+      "es": "Bajar las manos balanceándolas como una hoja"
      }
     },
     "lighter than water": {
@@ -61886,14 +61886,14 @@
      "clave": "hat",
      "id": "3_4.xaneiro.s1.hat",
      "en": "Hat",
-     "lamina": "pal_hat",
+     "lamina": "pal_sun_hat",
      "significado": {
       "gl": "Gorro",
       "es": "Gorro"
      },
      "xesto": {
-      "gl": "Poñer un sombreiro na cabeza",
-      "es": "Ponerse un sombrero en la cabeza"
+      "gl": "Poñer un sombreiro grande imaxinario",
+      "es": "Ponerse un sombrero grande imaginario"
      }
     },
     "hop on one foot": {
@@ -62318,7 +62318,7 @@
        "en": "Hat",
        "gl": "Gorro",
        "es": "Gorro",
-       "lamina": "pal_hat"
+       "lamina": "pal_sun_hat"
       },
       {
        "en": "School",

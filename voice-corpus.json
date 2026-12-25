@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-25T22:13:57Z",
+ "generatedAt": "2026-12-25T23:15:26Z",
  "entries": 86689,
  "byStyle": {
-  "child": 9829,
-  "slow": 16201,
-  "tutor": 60659
+  "child": 9830,
+  "slow": 16202,
+  "tutor": 60657
  },
  "byLang": {
-  "en": 37302,
-  "es": 24691,
-  "gl": 24696
+  "en": 37304,
+  "es": 24690,
+  "gl": 24695
  },
  "corpus": [
   {
@@ -1207,6 +1207,15 @@
    "text": "One step, two steps",
    "speech": "One step, two steps",
    "source": "leccions/curso_4_5/curso_4_5.02.4/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_0381ff78_56",
+   "lang": "en",
+   "style": "child",
+   "text": "The shell is at the bottom of the sea. Touch the bottom!",
+   "speech": "The shell is at the bottom of the sea. Touch the bottom!",
+   "source": "3_4.xuno.s3/p2",
    "pack": false
   },
   {
@@ -18981,7 +18990,7 @@
    "style": "child",
    "text": "Sit your bottom down by the shell. Wiggle your bottom!",
    "speech": "Sit your bottom down by the shell. Wiggle your bottom!",
-   "source": "3_4.xuno.s3/p2",
+   "source": "3_4.xuno.s3/dia1/p1",
    "pack": false
   },
   {
@@ -62874,7 +62883,7 @@
    "style": "child",
    "text": "The octopus lives under the sea. Wave your arms!",
    "speech": "The octopus lives under the sea. Wave your arms!",
-   "source": "3_4.xuno.s3/dia1/p2",
+   "source": "3_4.xuno.s3/dia1/p3",
    "pack": false
   },
   {
@@ -67833,7 +67842,7 @@
    "style": "child",
    "text": "The fish swims at the bottom. Look, a shell!",
    "speech": "The fish swims at the bottom. Look, a shell!",
-   "source": "3_4.xuno.s3/dia1/p1",
+   "source": "3_4.xuno.s3/dia1/p2",
    "pack": false
   },
   {
@@ -90505,6 +90514,15 @@
    "text": "One step, two steps",
    "speech": "One step, two steps",
    "source": "leccions/curso_4_5/curso_4_5.02.4/capa/nucleo/peza/slow",
+   "pack": false
+  },
+  {
+   "id": "en_slow_0381ff78_56",
+   "lang": "en",
+   "style": "slow",
+   "text": "The shell is at the bottom of the sea. Touch the bottom!",
+   "speech": "The shell is at the bottom of the sea. Touch the bottom!",
+   "source": "3_4.xuno.s3/p2/slow",
    "pack": false
   },
   {
@@ -119421,7 +119439,7 @@
    "style": "slow",
    "text": "Sit your bottom down by the shell. Wiggle your bottom!",
    "speech": "Sit your bottom down by the shell. Wiggle your bottom!",
-   "source": "3_4.xuno.s3/p2/slow",
+   "source": "3_4.xuno.s3/dia1/p1/slow",
    "pack": false
   },
   {
@@ -192069,7 +192087,7 @@
    "style": "slow",
    "text": "The octopus lives under the sea. Wave your arms!",
    "speech": "The octopus lives under the sea. Wave your arms!",
-   "source": "3_4.xuno.s3/dia1/p2/slow",
+   "source": "3_4.xuno.s3/dia1/p3/slow",
    "pack": false
   },
   {
@@ -200547,7 +200565,7 @@
    "style": "slow",
    "text": "The fish swims at the bottom. Look, a shell!",
    "speech": "The fish swims at the bottom. Look, a shell!",
-   "source": "3_4.xuno.s3/dia1/p1/slow",
+   "source": "3_4.xuno.s3/dia1/p2/slow",
    "pack": false
   },
   {
@@ -336904,6 +336922,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_0127a10c_12",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Hola! Tren.",
+   "speech": "¡Hola! Tren.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_012835b3_19",
    "lang": "es",
    "style": "tutor",
@@ -341854,15 +341881,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_06b9fc0d_9",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Izquierdo",
-   "speech": "Izquierdo",
-   "source": "tpr.5_6.marzo/s4/4_5.xaneiro.s1.left/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_06bbb33a_27",
    "lang": "es",
    "style": "tutor",
@@ -343240,15 +343258,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_08395f60_21",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Probar y ¡Buen viaje.",
-   "speech": "Probar y ¡Buen viaje.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_083b67fc_13",
    "lang": "es",
    "style": "tutor",
@@ -343785,15 +343794,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_08d6a297_38",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Cuidar animales y ¿Y qué pasó después.",
-   "speech": "Cuidar animales y ¿Y qué pasó después.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_08d897c4_72",
    "lang": "es",
    "style": "tutor",
@@ -344223,15 +344223,6 @@
    "text": "Establo",
    "speech": "Establo",
    "source": "tpr.0_2.xaneiro/s2/0_2.xaneiro.s2.barn/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_094a04b7_36",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Gorro y sol van juntos. Toca: gorro.",
-   "speech": "Gorro y sol van juntos. Toca: gorro.",
-   "source": "significados/significado",
    "pack": true
   },
   {
@@ -344969,6 +344960,15 @@
    "style": "tutor",
    "text": "Escuchamos con las orejas.",
    "speech": "Escuchamos con las orejas.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_0a2d918e_18",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Pocos e Izquierda.",
+   "speech": "Pocos e Izquierda.",
    "source": "significados/significado",
    "pack": true
   },
@@ -348492,15 +348492,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_0e07ed80_13",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Hola y tren.",
-   "speech": "¡Hola y tren.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_0e0aa257_55",
    "lang": "es",
    "style": "tutor",
@@ -350441,6 +350432,15 @@
    "style": "tutor",
    "text": "Ir andando es respetuoso con el planeta y con la naturaleza. ¿Cómo vas tú?",
    "speech": "Ir andando es respetuoso con el planeta y con la naturaleza. ¿Cómo vas tú?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_1076103c_30",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Muchísimas gracias! Celebrar.",
+   "speech": "¡Muchísimas gracias! Celebrar.",
    "source": "significados/significado",
    "pack": true
   },
@@ -352592,6 +352592,15 @@
    "style": "tutor",
    "text": "Mira las rayas. ¿De qué colores son?",
    "speech": "Mira las rayas. ¿De qué colores son?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_12d59b9b_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira detrás de ti! Mal.",
+   "speech": "¡Mira detrás de ti! Mal.",
    "source": "significados/significado",
    "pack": true
   },
@@ -354942,6 +354951,15 @@
    "text": "¿Alguna vez has cogido fruta de un árbol? ¿Qué fruta?",
    "speech": "¿Alguna vez has cogido fruta de un árbol? ¿Qué fruta?",
    "source": "biblioteca/HIS-067/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_15a3c816_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Tic-tac, reloj! Destellar.",
+   "speech": "¡Tictac, reloj! Destellar.",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -360363,6 +360381,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_1c1a4c7d_12",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Agua. ¡Hola!",
+   "speech": "Agua. ¡Hola!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_1c1cac3b_36",
    "lang": "es",
    "style": "tutor",
@@ -363567,15 +363594,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_1fa7edf4_28",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Tic-tac, reloj y Destellar.",
-   "speech": "¡Tictac, reloj y Destellar.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_1fa84c42_5",
    "lang": "es",
    "style": "tutor",
@@ -363815,7 +363833,7 @@
    "style": "tutor",
    "text": "El sol quema. Toca caliente.",
    "speech": "El sol quema. Toca caliente.",
-   "source": "0_2.xuno.s3/p2/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -365171,15 +365189,6 @@
    "text": "Pastel",
    "speech": "Pastel",
    "source": "tpr.5_6.marzo/s4/5_6.marzo.s4.pastel/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_218b0b3f_25",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Mira detrás de ti y Mal.",
-   "speech": "¡Mira detrás de ti y Mal.",
-   "source": "significados/significado",
    "pack": true
   },
   {
@@ -367159,6 +367168,15 @@
    "style": "tutor",
    "text": "Tu cama está en el dormitorio. Toca el dormitorio.",
    "speech": "Tu cama está en el dormitorio. Toca el dormitorio.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_23d10c32_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Sano. ¿Hacemos un cambio?",
+   "speech": "Sano. ¿Hacemos un cambio?",
    "source": "significados/significado",
    "pack": true
   },
@@ -371661,6 +371679,15 @@
    "style": "tutor",
    "text": "¡Mira! Toca: frotar.",
    "speech": "¡Mira! Toca: frotar.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_2875339d_37",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Cuidar animales. ¿Y qué pasó después?",
+   "speech": "Cuidar animales. ¿Y qué pasó después?",
    "source": "significados/significado",
    "pack": true
   },
@@ -382852,15 +382879,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_35cedd6f_16",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Arcoíris y Isla.",
-   "speech": "Arcoíris y Isla.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_35cfe149_32",
    "lang": "es",
    "style": "tutor",
@@ -389497,6 +389515,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_3cec8361_30",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Explotar. ¡Muchísimas gracias!",
+   "speech": "Explotar. ¡Muchísimas gracias!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_3ced01f1_95",
    "lang": "es",
    "style": "tutor",
@@ -395545,15 +395572,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_43b61e44_18",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Pocos y Izquierdo.",
-   "speech": "Pocos y Izquierdo.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_43b8d4b2_7",
    "lang": "es",
    "style": "tutor",
@@ -401242,6 +401260,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_49f89dae_15",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Enorme e Igual.",
+   "speech": "Enorme e Igual.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_49f9c5e6_51",
    "lang": "es",
    "style": "tutor",
@@ -403222,15 +403249,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_4c39605b_31",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Explotar y ¡Muchísimas gracias.",
-   "speech": "Explotar y ¡Muchísimas gracias.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_4c3c1aa1_29",
    "lang": "es",
    "style": "tutor",
@@ -404802,15 +404820,6 @@
    "style": "tutor",
    "text": "¡Mira! Toca: caballo.",
    "speech": "¡Mira! Toca: caballo.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_4e0c87f2_31",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Muchísimas gracias y Celebrar.",
-   "speech": "¡Muchísimas gracias y Celebrar.",
    "source": "significados/significado",
    "pack": true
   },
@@ -408240,15 +408249,6 @@
    "style": "tutor",
    "text": "Un insecto que se retuerce no para de moverse. ¿Te retuerces tú?",
    "speech": "Un insecto que se retuerce no para de moverse. ¿Te retuerces tú?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_52084dcd_19",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Joven y Importante.",
-   "speech": "Joven y Importante.",
    "source": "significados/significado",
    "pack": true
   },
@@ -412308,6 +412308,15 @@
    "style": "tutor",
    "text": "Leche, Plátano",
    "speech": "Leche, Plátano",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_56ce264f_22",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Miau, gato! Barquito.",
+   "speech": "¡Miau, gato! Barquito.",
    "source": "significados/significado",
    "pack": true
   },
@@ -424404,6 +424413,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_647c173d_5",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Fondo",
+   "speech": "Fondo",
+   "source": "tpr.3_4.xuno/s3/0_2.outubro.s4.bottom/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_647e71f4_72",
    "lang": "es",
    "style": "tutor",
@@ -432320,15 +432338,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_6d8c9e75_25",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Oso polar y ¿Qué quieres.",
-   "speech": "Oso polar y ¿Qué quieres.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_6d9303a6_15",
    "lang": "es",
    "style": "tutor",
@@ -437113,6 +437122,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_72f91473_24",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Oso polar. ¿Qué quieres?",
+   "speech": "Oso polar. ¿Qué quieres?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_72ffce2c_18",
    "lang": "es",
    "style": "tutor",
@@ -439877,15 +439895,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_75fe5e91_31",
-   "lang": "es",
-   "style": "tutor",
-   "text": "El sol calienta. Toca caliente.",
-   "speech": "El sol calienta. Toca caliente.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_75fe637d_8",
    "lang": "es",
    "style": "tutor",
@@ -440269,6 +440278,15 @@
    "style": "tutor",
    "text": "Coloca cinco dedos en fila representando los cinco botes ordenados.",
    "speech": "Coloca cinco dedos en fila representando los cinco botes ordenados.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_76673056_17",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Paso. ¡Mira esto!",
+   "speech": "Paso. ¡Mira esto!",
    "source": "significados/significado",
    "pack": true
   },
@@ -443504,15 +443522,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_7a332b99_13",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Agua y ¡Hola.",
-   "speech": "Agua y ¡Hola.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_7a354769_36",
    "lang": "es",
    "style": "tutor",
@@ -445881,6 +445890,15 @@
    "style": "tutor",
    "text": "Escucha a Lúa: «Fuerte y suave». Golpear fuerte y luego suave.",
    "speech": "Escucha a Lúa: «Fuerte y suave». Golpear fuerte y luego suave.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_7cd3291d_19",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Chof, agua! Poner.",
+   "speech": "¡Chof, agua! Poner.",
    "source": "significados/significado",
    "pack": true
   },
@@ -470024,15 +470042,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_98f392ed_23",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Miau, gato y Barquito.",
-   "speech": "¡Miau, gato y Barquito.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_98f63c5d_64",
    "lang": "es",
    "style": "tutor",
@@ -488308,15 +488317,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_ae0c105a_18",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Paso y ¡Mira esto.",
-   "speech": "Paso y ¡Mira esto.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_ae0c3436_30",
    "lang": "es",
    "style": "tutor",
@@ -503030,15 +503030,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_bf614965_20",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Chof, agua y Poner.",
-   "speech": "¡Chof, agua y Poner.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_bf650086_33",
    "lang": "es",
    "style": "tutor",
@@ -506816,15 +506807,6 @@
    "text": "Secuencia tranquila: cuando baja el movimiento, Lúa despierta feliz.",
    "speech": "Secuencia tranquila: cuando baja el movimiento, Lúa despierta feliz.",
    "source": "escoita/ar/ra_curso_5_6_m03/guia",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_c3f4ad51_26",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Rana y ¡Mira detrás de ti.",
-   "speech": "Rana y ¡Mira detrás de ti.",
-   "source": "significados/significado",
    "pack": true
   },
   {
@@ -510923,15 +510905,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_c8c5805b_6",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Culito",
-   "speech": "Culito",
-   "source": "tpr.3_4.xuno/s3/0_2.outubro.s4.bottom/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_c8cb3d4d_42",
    "lang": "es",
    "style": "tutor",
@@ -513907,6 +513880,15 @@
    "style": "tutor",
    "text": "Las manos saludan: ¡hola! ¡Mueve la mano!",
    "speech": "Las manos saludan: ¡hola! ¡Mueve la mano!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_cbfcbf47_25",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Rana. ¡Mira detrás de ti!",
+   "speech": "Rana. ¡Mira detrás de ti!",
    "source": "significados/significado",
    "pack": true
   },
@@ -523320,15 +523302,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_d6ceb164_26",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Sano y ¿Hacemos un cambio.",
-   "speech": "Sano y ¿Hacemos un cambio.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_d6cf7274_61",
    "lang": "es",
    "style": "tutor",
@@ -523838,15 +523811,6 @@
    "style": "tutor",
    "text": "La leche hace cremoso el yogur. ¿Te gusta?",
    "speech": "La leche hace cremoso el yogur. ¿Te gusta?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_d773ff8c_36",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Tin, cuchara y Ir a toda velocidad.",
-   "speech": "¡Tin, cuchara y Ir a toda velocidad.",
    "source": "significados/significado",
    "pack": true
   },
@@ -526269,6 +526233,15 @@
    "text": "Pinza",
    "speech": "Pinza",
    "source": "tpr.2_3.maio/s4/2_3.maio.s4.clothes-peg/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_da85017c_20",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Probar. ¡Buen viaje!",
+   "speech": "Probar. ¡Buen viaje!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -532275,6 +532248,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_e1d28d4b_16",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Arcoíris e Isla.",
+   "speech": "Arcoíris e Isla.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_e1d58028_29",
    "lang": "es",
    "style": "tutor",
@@ -533904,6 +533886,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_e3bdaf2c_27",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¿Qué quieres? Adiós, adiós.",
+   "speech": "¿Qué quieres? Adiós, adiós.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_e3be356d_22",
    "lang": "es",
    "style": "tutor",
@@ -533990,6 +533981,15 @@
    "style": "tutor",
    "text": "¡Sujeta bien la brújula y da tres pasos hacia el sur!",
    "speech": "¡Sujeta bien la brújula y da tres pasos hacia el sur!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e3dedaa8_20",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Mira esto! Insecto.",
+   "speech": "¡Mira esto! Insecto.",
    "source": "significados/significado",
    "pack": true
   },
@@ -536222,7 +536222,7 @@
    "style": "tutor",
    "text": "Pareja: gorro y sol. Toca: gorro.",
    "speech": "Pareja: gorro y sol. Toca: gorro.",
-   "source": "0_2.xuno.s3/p3/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -537118,6 +537118,15 @@
    "style": "tutor",
    "text": "Busca y toca: mayor ahora.",
    "speech": "Busca y toca: mayor ahora.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_e75d2ee9_19",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Joven e Importante.",
+   "speech": "Joven e Importante.",
    "source": "significados/significado",
    "pack": true
   },
@@ -539594,15 +539603,6 @@
    "text": "¿Puedes alumbrar con la linterna brillante?",
    "speech": "¿Puedes alumbrar con la linterna brillante?",
    "source": "gramatica/curso_5_6/10/significado",
-   "pack": true
-  },
-  {
-   "id": "es_tutor_ea5db132_15",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Enorme y Igual.",
-   "speech": "Enorme y Igual.",
-   "source": "significados/significado",
    "pack": true
   },
   {
@@ -544404,15 +544404,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_eff1a080_21",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¡Mira esto y Insecto.",
-   "speech": "¡Mira esto y Insecto.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_eff73b4c_61",
    "lang": "es",
    "style": "tutor",
@@ -544752,6 +544743,15 @@
    "text": "¡Jo, jo, jo!",
    "speech": "¡Jo, jo, jo!",
    "source": "tpr.3_4.decembro/s4/0_2.decembro.s4.ho-ho-ho/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_f05e9656_51",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La concha está en el fondo del mar. ¡Toca el fondo!",
+   "speech": "La concha está en el fondo del mar. ¡Toca el fondo!",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -549507,15 +549507,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_f5ec0090_28",
-   "lang": "es",
-   "style": "tutor",
-   "text": "¿Qué quieres y Adiós, adiós.",
-   "speech": "¿Qué quieres y Adiós, adiós.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "es_tutor_f5ed22b0_53",
    "lang": "es",
    "style": "tutor",
@@ -552096,6 +552087,15 @@
    "text": "Un barco en las olas. Toca el barco.",
    "speech": "Un barco en las olas. Toca el barco.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_f8b9e603_9",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Izquierda",
+   "speech": "Izquierda",
+   "source": "tpr.5_6.marzo/s4/4_5.xaneiro.s1.left/significado",
    "pack": true
   },
   {
@@ -555969,6 +555969,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_fd23ba40_35",
+   "lang": "es",
+   "style": "tutor",
+   "text": "¡Tin, cuchara! Ir a toda velocidad.",
+   "speech": "¡Tin, cuchara! Ir a toda velocidad.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "es_tutor_fd265c13_16",
    "lang": "es",
    "style": "tutor",
@@ -558594,6 +558603,15 @@
    "text": "O rei leva un zapato na cabeza! Está ben ou mal?",
    "speech": "O rei leva un zapato na cabeza! Está ben ou mal?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_000d480b_8",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Esquerda",
+   "speech": "Esquerda",
+   "source": "tpr.5_6.marzo/s4/4_5.xaneiro.s1.left/significado",
    "pack": true
   },
   {
@@ -562121,7 +562139,7 @@
    "style": "tutor",
    "text": "O chapeu tapa o sol. Ponno!",
    "speech": "O chapeu tapa o sol. Ponno!",
-   "source": "2_3.xuno.s4/dia3/p1/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -576608,15 +576626,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_144eb245_23",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Ra e Mira detrás de ti.",
-   "speech": "Ra e Mira detrás de ti.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_145571af_17",
    "lang": "gl",
    "style": "tutor",
@@ -576640,15 +576649,6 @@
    "style": "tutor",
    "text": "O piñeiro, esa árbore grande, é verde escuro todo o ano. Que árbore é verde escuro?",
    "speech": "O piñeiro, esa árbore grande, é verde escuro todo o ano. Que árbore é verde escuro?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_146c252f_11",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Ola e tren.",
-   "speech": "Ola e tren.",
    "source": "significados/significado",
    "pack": true
   },
@@ -577504,6 +577504,15 @@
    "style": "tutor",
    "text": "Mira! Toca: xardín.",
    "speech": "Mira! Toca: xardín.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_1567b0ab_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ra. Mira detrás de ti!",
+   "speech": "Ra. Mira detrás de ti!",
    "source": "significados/significado",
    "pack": true
   },
@@ -599788,15 +599797,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_2e5a61a3_17",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Paso e Mira isto.",
-   "speech": "Paso e Mira isto.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_2e5eba76_21",
    "lang": "gl",
    "style": "tutor",
@@ -603636,7 +603636,7 @@
    "style": "tutor",
    "text": "O sol queima. Toca quente.",
    "speech": "O sol queima. Toca quente.",
-   "source": "0_2.xuno.s3/p2/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -606961,15 +606961,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_36284a8f_19",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Probar e Boa viaxe.",
-   "speech": "Probar e Boa viaxe.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_362a7f52_21",
    "lang": "gl",
    "style": "tutor",
@@ -608955,6 +608946,15 @@
    "style": "tutor",
    "text": "Oh! As túas botas! Pisa nos charcos!",
    "speech": "Oh! As túas botas! Pisa nos charcos!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_38759e19_16",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Paso. Mira isto!",
+   "speech": "Paso. Mira isto!",
    "source": "significados/significado",
    "pack": true
   },
@@ -625124,15 +625124,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_4bd9cf85_2",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Cu",
-   "speech": "Cu",
-   "source": "tpr.3_4.xuno/s3/0_2.outubro.s4.bottom/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_4bddf8cf_39",
    "lang": "gl",
    "style": "tutor",
@@ -636519,6 +636510,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_58c9842e_25",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Que queres? Adeus, adeus.",
+   "speech": "Que queres? Adeus, adeus.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_58cf7d9c_36",
    "lang": "gl",
    "style": "tutor",
@@ -637106,6 +637106,15 @@
    "text": "Mira ben! Que hai detrás da porta? Toca o rabiño laranxa!",
    "speech": "Mira ben! Que hai detrás da porta? Toca o rabiño laranxa!",
    "source": "biblioteca/HIS-072/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_596e6991_10",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Ola! Tren.",
+   "speech": "Ola! Tren.",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -640561,6 +640570,15 @@
    "style": "tutor",
    "text": "O obxecto máis pesado é o que máis pesa de todos. Cal é na mesa?",
    "speech": "O obxecto máis pesado é o que máis pesa de todos. Cal é na mesa?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_5d284097_18",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Probar. Boa viaxe!",
+   "speech": "Probar. Boa viaxe!",
    "source": "significados/significado",
    "pack": true
   },
@@ -646240,15 +646258,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_6395d40f_23",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Oso polar e Que queres.",
-   "speech": "Oso polar e Que queres.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_6399203d_41",
    "lang": "gl",
    "style": "tutor",
@@ -646948,6 +646957,15 @@
    "text": "Aleta",
    "speech": "Aleta",
    "source": "tpr.5_6.abril/s4/0_2.xuno.s2.fin/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_647c173d_5",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Fondo",
+   "speech": "Fondo",
+   "source": "tpr.3_4.xuno/s3/0_2.outubro.s4.bottom/significado",
    "pack": true
   },
   {
@@ -653368,6 +653386,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_6bfc3641_18",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Poucos e Esquerda.",
+   "speech": "Poucos e Esquerda.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_6bfc4e3c_10",
    "lang": "gl",
    "style": "tutor",
@@ -653706,6 +653733,15 @@
    "style": "tutor",
    "text": "Unha uva lavada está fresca ao tacto. Toca unha!",
    "speech": "Unha uva lavada está fresca ao tacto. Toca unha!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_6c61f7e0_10",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Auga. Ola!",
+   "speech": "Auga. Ola!",
    "source": "significados/significado",
    "pack": true
   },
@@ -656181,15 +656217,6 @@
    "style": "tutor",
    "text": "Dicímolo xuntos: «Despois de correr, o corazón latexa máis rápido». Correr e pousar a man no peito.",
    "speech": "Dicímolo xuntos: «Despois de correr, o corazón latexa máis rápido». Correr e pousar a man no peito.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_6f11a7d7_22",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Miau, gato e Barquiño.",
-   "speech": "Miau, gato e Barquiño.",
    "source": "significados/significado",
    "pack": true
   },
@@ -663984,6 +664011,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_77cbeae6_34",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Tin, culler! Ir a toda velocidade.",
+   "speech": "Tin, culler! Ir a toda velocidade.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_77cd8c50_31",
    "lang": "gl",
    "style": "tutor",
@@ -665748,15 +665784,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_7a1d3a01_20",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Mira isto e Insecto.",
-   "speech": "Mira isto e Insecto.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_7a229a2f_61",
    "lang": "gl",
    "style": "tutor",
@@ -667427,6 +667454,15 @@
    "style": "tutor",
    "text": "A pradería mariña ten raíces e flores, non coma as algas. Toca a pradería.",
    "speech": "A pradería mariña ten raíces e flores, non coma as algas. Toca a pradería.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_7c070cf8_27",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Tic-tac, reloxo! Destellar.",
+   "speech": "Tictac, reloxo! Destellar.",
    "source": "significados/significado",
    "pack": true
   },
@@ -672683,15 +672719,6 @@
    "style": "tutor",
    "text": "Toca bailar coma plumas e logo camiñar pesado coma osos. Agora cal?",
    "speech": "Toca bailar coma plumas e logo camiñar pesado coma osos. Agora cal?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_82340c5d_29",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Moitísimas grazas e Celebrar.",
-   "speech": "Moitísimas grazas e Celebrar.",
    "source": "significados/significado",
    "pack": true
   },
@@ -679342,15 +679369,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_8a11bfa5_36",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Gorro e sol van xuntos. Toca: gorro.",
-   "speech": "Gorro e sol van xuntos. Toca: gorro.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_8a1315e4_50",
    "lang": "gl",
    "style": "tutor",
@@ -681169,6 +681187,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_8c0489e3_21",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Miau, gato! Barquiño.",
+   "speech": "Miau, gato! Barquiño.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_8c07700b_34",
    "lang": "gl",
    "style": "tutor",
@@ -682218,15 +682245,6 @@
    "style": "tutor",
    "text": "Cantas patas ten o polbo?",
    "speech": "Cantas patas ten o polbo?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_8d2d6355_37",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Coidar animais e E que pasou despois.",
-   "speech": "Coidar animais e E que pasou despois.",
    "source": "significados/significado",
    "pack": true
   },
@@ -689967,15 +689985,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_95da33a5_17",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Chaf, auga e Pór.",
-   "speech": "Chaf, auga e Pór.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_95dac75f_46",
    "lang": "gl",
    "style": "tutor",
@@ -690957,15 +690966,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_96e368be_29",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Estourar e Moitísimas grazas.",
-   "speech": "Estourar e Moitísimas grazas.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_96e748c3_28",
    "lang": "gl",
    "style": "tutor",
@@ -691592,6 +691592,15 @@
    "style": "tutor",
    "text": "Dicímolo xuntos: «No sofá». Sentar nun sofá imaxinario e estirar as pernas.",
    "speech": "Dicímolo xuntos: «No sofá». Sentar nun sofá imaxinario e estirar as pernas.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_97884ffd_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Oso polar. Que queres?",
+   "speech": "Oso polar. Que queres?",
    "source": "significados/significado",
    "pack": true
   },
@@ -692709,6 +692718,15 @@
    "style": "tutor",
    "text": "Camiña pesado coma unha vaca grande",
    "speech": "Camiña pesado coma unha vaca grande",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_98ccb82b_19",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira isto! Insecto.",
+   "speech": "Mira isto! Insecto.",
    "source": "significados/significado",
    "pack": true
   },
@@ -695661,6 +695679,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_9c34fa0c_22",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "San. Facemos un troco?",
+   "speech": "San. Facemos un troco?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_9c35beab_13",
    "lang": "gl",
    "style": "tutor",
@@ -698321,15 +698348,6 @@
    "style": "tutor",
    "text": "Un gran ruído non é silencio. Quen fai ruído?",
    "speech": "Un gran ruído non é silencio. Quen fai ruído?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_9f1ebc9c_35",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Tin, culler e Ir a toda velocidade.",
-   "speech": "Tin, culler e Ir a toda velocidade.",
    "source": "significados/significado",
    "pack": true
   },
@@ -704126,6 +704144,15 @@
    "style": "tutor",
    "text": "Podes ser unha estatua teatral? Man na cabeza… estátua!",
    "speech": "Podes ser unha estatua teatral? Man na cabeza… estátua!",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_a5d4bb8c_28",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Estourar. Moitísimas grazas!",
+   "speech": "Estourar. Moitísimas grazas!",
    "source": "significados/significado",
    "pack": true
   },
@@ -711168,6 +711195,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ae68a9a8_23",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Mira detrás de ti! Mal.",
+   "speech": "Mira detrás de ti! Mal.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ae68dd2b_15",
    "lang": "gl",
    "style": "tutor",
@@ -714738,15 +714774,6 @@
    "text": "O coche vai á montaña. Que fai? Vai cara arriba!",
    "speech": "O coche vai á montaña. Que fai? Vai cara arriba!",
    "source": "escoita/valeria_gl",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_b2e0325d_26",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "O sol quenta. Toca quente.",
-   "speech": "O sol quenta. Toca quente.",
-   "source": "significados/significado",
    "pack": true
   },
   {
@@ -720366,15 +720393,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_b912fc16_28",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Tic-tac, reloxo e Destellar.",
-   "speech": "Tictac, reloxo e Destellar.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_b9141b33_36",
    "lang": "gl",
    "style": "tutor",
@@ -721491,6 +721509,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_ba6e6091_28",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Moitísimas grazas! Celebrar.",
+   "speech": "Moitísimas grazas! Celebrar.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_ba781217_52",
    "lang": "gl",
    "style": "tutor",
@@ -721523,7 +721550,7 @@
    "style": "tutor",
    "text": "Parella: gorro e sol. Toca: gorro.",
    "speech": "Parella: gorro e sol. Toca: gorro.",
-   "source": "0_2.xuno.s3/p3/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -722401,15 +722428,6 @@
    "style": "tutor",
    "text": "Busca e toca: infancia.",
    "speech": "Busca e toca: infancia.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_bb73a80a_24",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Mira detrás de ti e Mal.",
-   "speech": "Mira detrás de ti e Mal.",
    "source": "significados/significado",
    "pack": true
   },
@@ -761744,6 +761762,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_e8e772b3_36",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Coidar animais. E que pasou despois?",
+   "speech": "Coidar animais. E que pasou despois?",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_e8e95f22_66",
    "lang": "gl",
    "style": "tutor",
@@ -761965,6 +761992,15 @@
    "style": "tutor",
    "text": "O vento.",
    "speech": "O vento.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_e93480a8_44",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A cuncha está no fondo do mar. Toca o fondo!",
+   "speech": "A cuncha está no fondo do mar. Toca o fondo!",
    "source": "significados/significado",
    "pack": true
   },
@@ -762478,15 +762514,6 @@
    "style": "tutor",
    "text": "Tambor e mans van xuntos. Toca: tambor.",
    "speech": "Tambor e mans van xuntos. Toca: tambor.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_e9cf8368_23",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "San e Facemos un troco.",
-   "speech": "San e Facemos un troco.",
    "source": "significados/significado",
    "pack": true
   },
@@ -764390,15 +764417,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_ec017cef_18",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Poucos e Esquerdo.",
-   "speech": "Poucos e Esquerdo.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_ec019343_38",
    "lang": "gl",
    "style": "tutor",
@@ -766159,15 +766177,6 @@
    "style": "tutor",
    "text": "No campamento xogamos fóra todo o día. Cal amosa o campamento?",
    "speech": "No campamento xogamos fóra todo o día. Cal amosa o campamento?",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_ee51ada0_11",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Auga e Ola.",
-   "speech": "Auga e Ola.",
    "source": "significados/significado",
    "pack": true
   },
@@ -776531,15 +776540,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_fa5e2466_26",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Que queres e Adeus, adeus.",
-   "speech": "Que queres e Adeus, adeus.",
-   "source": "significados/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_fa61842f_32",
    "lang": "gl",
    "style": "tutor",
@@ -779564,15 +779564,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_fe0d44e5_8",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Esquerdo",
-   "speech": "Esquerdo",
-   "source": "tpr.5_6.marzo/s4/4_5.xaneiro.s1.left/significado",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_fe1033b4_53",
    "lang": "gl",
    "style": "tutor",
@@ -780460,6 +780451,15 @@
    "style": "tutor",
    "text": "É unha pelota.",
    "speech": "É unha pelota.",
+   "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_ff15092f_16",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Chaf, auga! Pór.",
+   "speech": "Chaf, auga! Pór.",
    "source": "significados/significado",
    "pack": true
   },
