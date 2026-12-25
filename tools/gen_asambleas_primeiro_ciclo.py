@@ -111,7 +111,7 @@ CURSO = [
             ),
             "comandos": [
                 ("Everybody stand up!", t("Tracción suave da cinta para erguerse á vez.", "Tracción suave de la cinta para levantarse a la vez.", "Gentle pull on the band so everyone stands up together.")),
-                ("Hello!", t("Traslado do peso dun pé ao outro.", "Traslado del peso de un pie al otro.", "Shift the body weight from one foot to the other.")),
+                ("Hello!", t("Saudar coa man aberta abalándose dun pé ao outro.", "Saludar con la mano abierta balanceándose de un pie a otro.", "Wave hello while rocking from one foot to the other.")),
                 ("Everybody sit down!", t("Sentarse con coidado sobre a alfombra.", "Sentarse con cuidado sobre la alfombra.", "Sit down carefully on the rug.")),
             ],
         },

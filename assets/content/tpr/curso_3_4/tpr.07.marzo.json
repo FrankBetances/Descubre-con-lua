@@ -19,8 +19,8 @@
           "es": "Rosa",
           "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar algo rosa na aula",
-            "es": "Señalar algo rosa en el aula"
+            "gl": "Sinalar algo rosa arredor",
+            "es": "Señalar algo rosa alrededor"
           },
           "lamina": "pal_pink",
           "steam_pillar": "arts",
@@ -37,8 +37,8 @@
           "es": "Morado, morada",
           "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar algo morado na aula",
-            "es": "Señalar algo morado en el aula"
+            "gl": "Sinalar algo morado arredor",
+            "es": "Señalar algo morado alrededor"
           },
           "lamina": "pal_purple",
           "steam_pillar": "arts",
@@ -55,8 +55,8 @@
           "es": "Blanco, blanca",
           "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar algo branco na aula",
-            "es": "Señalar algo blanco en el aula"
+            "gl": "Sinalar algo branco arredor",
+            "es": "Señalar algo blanco alrededor"
           },
           "lamina": "pal_white",
           "steam_pillar": "arts",
@@ -73,8 +73,8 @@
           "es": "Negro, negra",
           "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar algo negro na aula",
-            "es": "Señalar algo negro en el aula"
+            "gl": "Sinalar algo negro arredor",
+            "es": "Señalar algo negro alrededor"
           },
           "lamina": "pal_black",
           "steam_pillar": "arts",
@@ -729,8 +729,8 @@
           "gl": "Unha culler para ti",
           "es": "Una cuchara para ti",
           "tprAction": {
-            "gl": "Dar a culler ao bebé",
-            "es": "Dar la cuchara al bebé"
+            "gl": "Ofrecerlle unha culler ao outro",
+            "es": "Ofrecer una cuchara al otro"
           },
           "category": "complex",
           "lamina": "pal_a_spoon_for_you",
@@ -1080,8 +1080,8 @@
           "gl": "Pelota para o bebé",
           "es": "Pelota para el bebé",
           "tprAction": {
-            "gl": "Rodar a pelota ata o bebé",
-            "es": "Rodar la pelota hasta el bebé"
+            "gl": "Rodar a pelota ata un peluche",
+            "es": "Rodar la pelota hasta un peluche"
           },
           "category": "complex",
           "lamina": "pal_ball_to_baby",
@@ -1116,8 +1116,8 @@
           "gl": "Aí vai!",
           "es": "¡Ahí va!",
           "tprAction": {
-            "gl": "Rodar a pelota cara ao bebé",
-            "es": "Rodar la pelota hacia el bebé"
+            "gl": "Rodar a pelota cara a un amigo",
+            "es": "Rodar la pelota hacia un amigo"
           },
           "category": "phrase",
           "steam_pillar": "maths",

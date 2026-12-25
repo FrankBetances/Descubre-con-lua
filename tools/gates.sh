@@ -71,6 +71,9 @@ run_gate "flutter test" flutter test --exclude-tags capturas
 # evidencia de cada criterio.
 run_gate "every order marked done has evidence for each criterion" \
   python3 tools/check_ordenes.py
+# O-20261220-1: cada orden cumplida, con su captura de la app abierta.
+run_gate "every order marked done shows its capture of the app" \
+  python3 tools/check_capturas_orden.py
 # F-20261126-2: ninguna orden ya mergeada sigue con el merge pendiente.
 run_gate "no merged order still says its merge is pending" \
   python3 tools/check_ordenes_mergeadas.py
@@ -108,6 +111,8 @@ run_gate "the Android base module stays under the Play download limit" python3 t
 # para el ancho del rectángulo Y para el grosor del contorno: clave repetida,
 # JSON se queda con la última y el fichero se lee perfectamente bien.
 run_gate "every lamina shape actually paints" python3 tools/check_laminas.py
+run_gate "every word has its own gesture and picture (F-20261225-7)" python3 tools/check_palabra_xesto_lamina.py
+run_gate "every word has its own gesture and picture: self test" python3 tools/check_palabra_xesto_lamina.py --autotest
 run_gate "a sentence gets the picture it names (O-20261224-1)" python3 tools/check_laminas.py --autotest
 # Nace de la galería del banco, que enseñaba 205 iconos grises de «imagen rota»
 # porque el campo que traía el dibujo venía vacío en las 205. Ahora cada lámina

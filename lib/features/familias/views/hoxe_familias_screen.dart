@@ -749,7 +749,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 }
 
                 // Se fija abajo, al contar las vencidas: el toque llega después.
-                var soRepaso = false;
+                List<PezaDaLeccion>? repasoDeHoxe;
                 void abrirLeccion(int i) => abrirLeccionDuolingo(
                       context,
                       leccion: lec,
@@ -764,7 +764,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                       crianza: neno,
                       agora: widget.agora,
                       cupo: cupo,
-                      soRepaso: soRepaso,
+                      vuelven: repasoDeHoxe,
                       escena: EscenasRepositorio.sync(widget.cursoId)?.da(
                         _toca.dia.mesCalendario,
                         _toca.dia.semana,
@@ -783,8 +783,18 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                     : const <FSRSCard>[];
                 final volven = vencidas.take(4).toList(growable: false);
                 final moitasVencidas = vencidas.length > 6;
-                soRepaso = moitasVencidas;
                 final mapaPezas = _pezasDoCurso(snap.data, widget.cursoId);
+                // F-20261225-5: el día de repaso enseña las palabras vencidas de
+                // este niño, no el repaso de la lección, que está vacío.
+                if (moitasVencidas) {
+                  final pezas = [
+                    for (final t in vencidas)
+                      if (mapaPezas[CriancasStore.claveRepaso(t.lemma)]
+                          case final p?)
+                        p,
+                  ].take(maxRepasoDoDia).toList(growable: false);
+                  if (pezas.isNotEmpty) repasoDeHoxe = pezas;
+                }
                 final senMarcas = (neno != null && casa != null)
                     ? casa.store.semanasSenMarcas(
                         neno.id,
@@ -2401,10 +2411,7 @@ class _FilaVolvenHoxe extends StatelessWidget {
     final en = peza?.en ?? tarxeta.lemma;
     final significado = peza?.significado;
     final lamina = peza?.lamina;
-    final xesto = peza?.xesto?.resolve(language) ??
-        (isGl
-            ? 'Ten na man aquilo do que falas e ensínallo mentres o dis.'
-            : 'Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices.');
+    final xesto = peza?.xesto?.resolve(language);
 
     Widget boton(Observacion o, String texto) {
       return Expanded(
@@ -2534,15 +2541,17 @@ class _FilaVolvenHoxe extends StatelessWidget {
                       color: AppTheme.textSecondary,
                     ),
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    xesto,
-                    style: const TextStyle(
-                      fontSize: 14,
-                      color: AppTheme.textSecondary,
-                      height: 1.3,
+                  if (xesto != null) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      xesto,
+                      style: const TextStyle(
+                        fontSize: 14,
+                        color: AppTheme.textSecondary,
+                        height: 1.3,
+                      ),
                     ),
-                  ),
+                  ],
                 ],
               ),
             ),

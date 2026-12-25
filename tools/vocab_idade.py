@@ -269,6 +269,8 @@ SUBST = PROPOSTAS
 # las que esa edad tiene que aprender; ninguna se sustituye por otra.
 sys.path.insert(0, str(Path(__file__).resolve().parent / "curriculo"))
 from curriculo_2_6 import CURRICULO  # noqa: E402
+sys.path.insert(0, str(RAIZ / "tools"))
+from xestos import ou_falta  # noqa: E402
 
 for _curso, _semanas in CURRICULO.items():
     _nucleo = {w.strip() for _, ws, *_r in _semanas for w in ws.split(",")}
@@ -343,8 +345,7 @@ def _peza(o: dict, curso: str, mapa: dict) -> dict:
         # El gesto de la palabra vieja no vale para la nueva.
         for k in ("tprAction", "xesto"):
             if isinstance(o.get(k), dict):
-                o[k] = {"gl": f"Sinala ou colle o que nomeas: {gl.lower()}.",
-                        "es": f"Señala o coge lo que nombras: {es.lower()}."}
+                o[k] = ou_falta(nova)
     return o
 
 

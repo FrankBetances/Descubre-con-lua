@@ -143,8 +143,25 @@ def freno_build(texto: str, h: str, raiz: Path = RAIZ) -> list[str]:
             "Sin la captura que ha visto y su frase en docs/VISTO_BUENO.md no se sube a main ni se lanza ningún build."]
 
 
+def freno_sin_terminar(ordenes: str, defectos: str) -> list[str]:
+    """F-20261225-6: un único build, con todo terminado. Un defecto abierto o un
+    criterio sin cerrar lo para. Solo pasa el criterio que lleva escrito a qué
+    espera de fuera del código: «· espera: …»."""
+    # «(vacío mientras no la haya)» es la plantilla de ORDENES.md, no una orden.
+    faltan = [l[6:90] for l in ordenes.splitlines()
+              if l.startswith("- [ ] ") and "(vacío mientras" not in l and not re.search(r"· espera: \S", l)]
+    faltan += [l[2:90] for l in defectos.splitlines() if l.startswith("- ")]
+    return [f"Queda trabajo sin terminar y no se lanza ningún build: {f}" for f in faltan]
+
+
 def autotest() -> int:
     mal = []
+    if not freno_sin_terminar("\n## O-1\n- [ ] falta algo", ""):
+        mal.append("deja compilar con un criterio abierto")
+    if not freno_sin_terminar("\n## O-1\n- [x] a", "Abiertos:\n- un defecto"):
+        mal.append("deja compilar con un defecto abierto")
+    if freno_sin_terminar("\n## O-1\n- [x] a\n- [ ] b · espera: el build", "Abiertos: ninguno."):
+        mal.append("no deja compilar con todo terminado")
     ord_ = "## O-20261222-1 · x\n\nEstado: cumplida\n{}\n- [x] a · evidencia: b {}\n"
     if not freno_cumplidas(ord_.format("", "")):
         mal.append("deja cerrar una orden sin Frank")
@@ -190,6 +207,9 @@ def main() -> int:
         fallos = freno_citas() + freno_cumplidas(ORDENES.read_text(encoding="utf-8"))
     elif op == "--build":
         fallos = freno_build(VISTO.read_text(encoding="utf-8") if VISTO.exists() else "", huella())
+        fallos += freno_sin_terminar(
+            ORDENES.read_text(encoding="utf-8"),
+            (RAIZ / "docs/DEFECTOS_ABIERTOS.md").read_text(encoding="utf-8"))
     else:
         fallos = freno_cumplidas(ORDENES.read_text(encoding="utf-8"))
         if autotest():

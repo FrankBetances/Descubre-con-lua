@@ -17,7 +17,9 @@ Este gate falla si, en .github/workflows/*.yml:
     quedó sin responder y ni el límite del paso la paró);
   - aab_sin_simbolos.py corre con el demonio de Gradle vivo (F-20261224-1);
   - ffmpeg se instala sin la segunda fuente de tools/instalar_ffmpeg.sh, o el
-    AAB se compila o se mide sin las voces comprimidas (F-20261225-3).
+    AAB se compila o se mide sin las voces comprimidas (F-20261225-3);
+  - un workflow que despierta tras otro (`workflow_run`) cancela runs a nivel de
+    workflow o no pregunta antes si hace falta correr (F-20261225-4).
 """
 from __future__ import annotations
 
@@ -37,6 +39,13 @@ def main() -> int:
     fallos: list[str] = []
     for wf in sorted((RAIZ / ".github" / "workflows").glob("*.yml")):
         d = yaml.safe_load(wf.read_text(encoding="utf-8")) or {}
+        # YAML lee la clave `on` como True.
+        if "workflow_run" in (d.get(True) or d.get("on") or {}):
+            if "concurrency" in d:
+                fallos.append(f"{wf.name}: tras otro workflow, la concurrencia va en el job, no en el workflow")
+            for nome_job, job in (d.get("jobs") or {}).items():
+                if nome_job != "fai_falta" and "fai_falta" not in str(job.get("if") or ""):
+                    fallos.append(f"{wf.name} · job «{nome_job}»: se repite tras otro workflow sin preguntar si hace falta")
         for nome_job, job in (d.get("jobs") or {}).items():
             if "timeout-minutes" not in job:
                 fallos.append(f"{wf.name} · job «{nome_job}»: sin timeout-minutes")

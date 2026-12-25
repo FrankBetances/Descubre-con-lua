@@ -589,26 +589,30 @@ class PasoLeccion {
   });
 }
 
+/// Cuántas palabras vencidas caben en un día de solo repaso (cinco minutos).
+const maxRepasoDoDia = 10;
+
 /// Los pasos del día: qué se hace, cada palabra nueva con su voz y la frase.
 List<PasoLeccion> pasosDoDia(
   Leccion l,
   int dia,
   AppLanguage lang, {
   int? cupo,
-  // O-20261201-6: con más de 6 palabras vencidas el día no trae nuevas; solo
-  // las de repaso de la lección.
-  bool soRepaso = false,
+  // O-20261201-6 y F-20261225-5: con más de 6 palabras vencidas el día no trae
+  // nuevas; solo las que le vuelven a este niño.
+  List<PezaDaLeccion>? vuelven,
+  LocalizedString? steam,
 }) {
   final isGl = lang == AppLanguage.gl;
   final d =
       l.dias.isEmpty ? null : l.dias[(dia - 1).clamp(0, l.dias.length - 1)];
-  final novas = soRepaso ? const <PezaDaLeccion>[] : l.novasConCupo(cupo);
-  final pezas =
-      soRepaso ? l.repasa : (l.repaso ? [...novas, ...l.repasa] : novas);
+  final novas = l.novasConCupo(cupo);
+  final pezas = vuelven ?? (l.repaso ? [...novas, ...l.repasa] : novas);
   // O-20261111-2: la lámina de la escena solo va en el paso del reto (el día
   // cuyo inglés es la frase del reto). Los demás días enseñan los dibujos de
   // las palabras de la semana, que son las que ese paso nombra.
-  final eReto = d != null && d.en != null && d.en == l.reto.frase.en;
+  final eReto =
+      vuelven == null && d != null && d.en != null && d.en == l.reto.frase.en;
   final escena = eReto && l.escena.resolve(lang).isNotEmpty ? l.escena : null;
   final daSemana = [
     for (final p in pezas)
@@ -619,7 +623,14 @@ List<PasoLeccion> pasosDoDia(
     if (d != null)
       PasoLeccion(
         titulo: d.dia.resolve(lang),
-        texto: d.texto.resolve(lang),
+        texto: vuelven == null
+            ? d.texto.resolve(lang)
+            : [
+                isGl
+                    ? 'Hoxe non entran palabras novas: repasade xuntos as que volven, co seu xesto.'
+                    : 'Hoy no entran palabras nuevas: repasad juntos las que vuelven, con su gesto.',
+                if (steam != null) 'STEAM: ${steam.resolve(lang)}',
+              ].join('\n\n'),
         escena: escena,
         laminas: escena == null ? daSemana : const [],
       ),
@@ -1792,13 +1803,14 @@ void abrirLeccionDuolingo(
   Crianza? crianza,
   DateTime? agora,
   int? cupo,
-  bool soRepaso = false,
+  // O-20261201-6: las palabras que vuelven, si hoy toca solo repaso.
+  List<PezaDaLeccion>? vuelven,
   // O-20261217-1: con escena, EMPEZAR enseña la escena de la semana. Solo un
-  // día de solo repaso (más de 6 vencidas) sigue con el repaso de la lección.
+  // día de solo repaso (más de 6 vencidas) enseña las palabras que vuelven.
   EscenaSemana? escena,
 }) {
-  final deEscena = soRepaso ? null : escena;
-  final proxecto = deEscena == null && cursoId == 'curso_0_2'
+  final deEscena = vuelven == null ? escena : null;
+  final proxecto = vuelven == null && deEscena == null && cursoId == 'curso_0_2'
       ? Proxectos02.lidos?.doMes(mesCalendario)
       : null;
   Navigator.of(context).push(
@@ -1816,7 +1828,7 @@ void abrirLeccionDuolingo(
             : proxecto != null
                 ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
                 : pasosDoDia(leccion, dia, language,
-                    cupo: cupo, soRepaso: soRepaso),
+                    cupo: cupo, vuelven: vuelven, steam: escena?.steam),
         language: language,
         audioService: audioService,
         store: store,
@@ -1833,13 +1845,11 @@ void abrirLeccionDuolingo(
                       w.en
                   ]
                 : [
-                    for (final p in soRepaso
-                        ? leccion.repasa
-                        : leccion.novasConCupo(cupo))
+                    for (final p in vuelven ?? leccion.novasConCupo(cupo))
                       if (p.en.isNotEmpty) p.en,
                   ],
         agora: agora,
-        steam: deEscena?.steam?.resolve(language),
+        steam: escena?.steam?.resolve(language),
       ),
     ),
   );

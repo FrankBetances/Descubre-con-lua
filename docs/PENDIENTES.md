@@ -57,7 +57,8 @@ Prueba de Frank del 24/12/2026, en iPhone y Android: «Ya todo funciona bien, lo
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
 - O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado (0 criterios sin cerrar)
-- O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (1 criterio sin cerrar: los builds de iPhone y Android)
+- O-20261225-2 · Un único build, con todo terminado (1 criterio sin cerrar: el lanzamiento único)
+- O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)
 - O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone (0 criterios sin cerrar)
 - O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz (0 criterios sin cerrar)
@@ -69,7 +70,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos (reabierta el 22/12/2026)
 - O-20261202-2 · Cada uno de los cuatro caminos entra en su contenido (0 criterios sin cerrar)
 - O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan (2 criterios sin cerrar: la voz y los ficheros en el simulador, y Xcode 27, que GitHub aún no tiene)
-- O-20261216-1 · Sesión diaria real de 5 minutos, currículo escalonado por edad de verdad y arranque en español para el piloto de República Dominicana (1 criterios sin cerrar)
+- O-20261216-1 · Sesión diaria real de 5 minutos, currículo escalonado por edad de verdad y arranque en español para el piloto de República Dominicana (0 criterios sin cerrar)
 - O-20261216-2 · Escenas conectadas: cada palabra unida a otras con preguntas y repasos con sentido, en las cinco edades (0 criterios sin cerrar)
 - O-20261216-3 · Generar las voces, arreglar lo que falle y compilar (0 criterios sin cerrar)
 - O-20261217-1 · EMPEZAR abre la escena de la semana; después, los builds de Android e iOS (0 criterios sin cerrar)
@@ -80,7 +81,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261217-6 · Las palabras de cada escena, de su edad y sin mezclar edades (0 criterios sin cerrar)
 - O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar (0 criterios sin cerrar)
 - O-20261218-1 · Entran todas las palabras; la familia elige las más importantes y esas se repiten, en todas las edades (0 criterios sin cerrar)
-- O-20261220-1 · No se envía nada a ningún sitio ni se genera ningún build hasta que estén todos los cambios (1 criterios sin cerrar)
+- O-20261220-1 · No se envía nada a ningún sitio ni se genera ningún build hasta que estén todos los cambios (0 criterios sin cerrar)
 - O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero (1 criterios sin cerrar)
 - O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad (0 criterios sin cerrar)
 - O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (1 criterios sin cerrar)

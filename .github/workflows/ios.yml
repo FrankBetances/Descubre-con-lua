@@ -204,6 +204,14 @@ jobs:
             tools/ios-sim-smoke.sh "${{ steps.sim.outputs.iphone_udid }}" "com.earlify.descubreconlua" "$APP" "ios-sim-artifacts" "iphone" "$lang"
             tools/ios-sim-tour.sh  "${{ steps.sim.outputs.iphone_udid }}" "com.earlify.descubreconlua" "ios-sim-artifacts" "iphone" "$lang"
           done
+
+      - name: Voz nativa y los tres ficheros en el iPhone (es)
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          chmod +x tools/ios-sim-voz.sh
+          APP="${{ steps.build_ios.outputs.app_path }}"
+          tools/ios-sim-voz.sh "${{ steps.sim.outputs.iphone_udid }}" "com.earlify.descubreconlua" "$APP" "ios-sim-artifacts"
           xcrun simctl shutdown "${{ steps.sim.outputs.iphone_udid }}" || true
 
       - name: Smoke + 3-screen tour on iPad (gl y es)

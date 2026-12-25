@@ -22,6 +22,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "tools"))
 from escenas.distraen import debuxo, mapa, parejas, peticion  # noqa: E402
+from xestos import cada_un_co_seu, norma, xestos_validos  # noqa: E402
 TPR_DIR = RAIZ / "assets" / "content" / "tpr"
 SAIDA = RAIZ / "assets" / "content" / "escenas"
 LAMINAS = RAIZ / "assets" / "brand" / "laminas"
@@ -905,6 +906,22 @@ def main() -> int:
             fallos.append(f"{curso}: palabras que no están en el catálogo: {faltan}")
             continue
         hechas = construir(curso, escenas, entradas, temas)
+        # F-20261225-7: en las rutinas, la palabra suelta lleva su gesto; las
+        # preguntas, lo que dicen. Manda el gesto del sentido de la escena.
+        for e in hechas["escenas"]:
+            do_sentido = {norma(w["en"]): w["xesto"] for w in e["palabras"].values() if w.get("xesto")}
+            for w in e["palabras"].values():
+                if not w.get("xesto"):
+                    x = xestos_validos(curso, w["en"])
+                    if not x:
+                        fallos.append(f"{curso}: «{w['en']}» sin gesto: escríbelo en tools/xestos_das_palabras.txt")
+                    else:
+                        w["xesto"] = dict(x[0])
+            for capa in e["capas"].values():
+                cada_un_co_seu(capa.get("rutinas"), curso, set())
+                for r in (capa.get("rutinas") or {}).values():
+                    if norma(r["en"]) in do_sentido:
+                        r["xesto"] = dict(do_sentido[norma(r["en"])])
         construidas.append(hechas)
         texto = json.dumps(hechas, ensure_ascii=False, indent=1) + "\n"
         ruta = SAIDA / f"escenas_{curso}.json"

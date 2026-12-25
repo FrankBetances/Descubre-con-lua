@@ -1270,78 +1270,99 @@ void main() {
   // Lúa se ve y la lección de ese día se abre sin palabras nuevas, solo con
   // el repaso (la regla de P11).
   group('O-20261201-6 · a ruta de Lúa sempre á vista', () {
-    testWidgets('con máis de 6 vencidas: ruta á vista e día só de repaso',
-        (tester) async {
-      final agora = DateTime(2026, 11, 16);
-      final store = CriancasStore.enMemoria(const [
-        Crianza(id: 'c2', nome: 'Antón', idade: 5, curso: 'curso_5_6'),
-      ]);
-      await store.sembrarRepaso(
-        'c2',
-        ['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'],
-        agora: agora,
-        vencidasHoxe: true,
-      );
-      tester.view.physicalSize = const Size(412, 915);
-      tester.view.devicePixelRatio = 1.0;
-      addTearDown(tester.view.reset);
-      await tester.pumpWidget(
-        MaterialApp(
-          theme: AppTheme.temaFamilias,
-          home: PortalFamiliasScreen(
-            repository: p.contenido,
-            audioService: p.audio,
-            currentLanguage: AppLanguage.gl,
-            onToggleLanguage: () {},
-            premios: p.premios,
-            calendario: p.store,
-            criancas: store,
-            agora: agora,
+    for (final (curso, idade) in const [
+      ('curso_0_2', 1),
+      ('curso_2_3', 2),
+      ('curso_3_4', 3),
+      ('curso_4_5', 4),
+      ('curso_5_6', 5),
+    ]) {
+      testWidgets(
+          'con máis de 6 vencidas: ruta á vista e día só de repaso · $curso',
+          (tester) async {
+        final agora = DateTime(2026, 11, 16);
+        final store = CriancasStore.enMemoria([
+          Crianza(id: 'c2', nome: 'Antón', idade: idade, curso: curso),
+        ]);
+        // Siete palabras de una semana anterior del curso, no de esta.
+        final l = (await tester.runAsync(Leccions.cargar))!;
+        final toca = DiaQueToca.para(agora: agora);
+        final (_, lec) = l.da(curso, toca.dia.mesCalendario, toca.dia.semana)!;
+        final estaSemana = {for (final x in lec.novas) x.en.toLowerCase()};
+        final vencidas = [
+          for (final x in {
+            for (var w = 1; w < 5; w++) ...l.da(curso, 9, w)!.$2.novas,
+          })
+            if (!estaSemana.contains(x.en.toLowerCase())) x.en,
+        ].take(7).toList();
+        expect(vencidas, hasLength(7));
+        await store.sembrarRepaso(
+          'c2',
+          vencidas,
+          agora: agora,
+          vencidasHoxe: true,
+        );
+        tester.view.physicalSize = const Size(412, 915);
+        tester.view.devicePixelRatio = 1.0;
+        addTearDown(tester.view.reset);
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: AppTheme.temaFamilias,
+            home: PortalFamiliasScreen(
+              repository: p.contenido,
+              audioService: p.audio,
+              currentLanguage: AppLanguage.gl,
+              onToggleLanguage: () {},
+              premios: p.premios,
+              calendario: p.store,
+              criancas: store,
+              agora: agora,
+            ),
           ),
-        ),
-      );
-      await tester.runAsync(
-        () => Future<void>.delayed(const Duration(milliseconds: 50)),
-      );
-      await Pasarela.asentar(tester);
+        );
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 50)),
+        );
+        await Pasarela.asentar(tester);
 
-      expect(find.byKey(const Key('learn_banner')), findsOneWidget);
-      // O-20261221-3: las que vuelven, en su tarjeta de Hoy.
-      await Pasarela.abrirTarxeta(tester, 'volven');
-      expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
-      await Pasarela.volverDaTarxeta(tester);
-      tester
-          .state<ScrollableState>(find.byType(Scrollable).first)
-          .position
-          .jumpTo(0);
-      await tester.pumpAndSettle();
-      // El 16/11/2026 es lunes: el nodo de hoy es el primero.
-      final nodo = find.byKey(const ValueKey('learn_nodo_0'));
-      expect(nodo, findsOneWidget);
+        expect(find.byKey(const Key('learn_banner')), findsOneWidget);
+        // O-20261221-3: las que vuelven, en su tarjeta de Hoy.
+        await Pasarela.abrirTarxeta(tester, 'volven');
+        expect(find.byKey(const Key('volven_hoxe_sen_novas')), findsOneWidget);
+        await Pasarela.volverDaTarxeta(tester);
+        tester
+            .state<ScrollableState>(find.byType(Scrollable).first)
+            .position
+            .jumpTo(0);
+        await tester.pumpAndSettle();
+        // El 16/11/2026 es lunes: el nodo de hoy es el primero.
+        final nodo = find.byKey(const ValueKey('learn_nodo_0'));
+        expect(nodo, findsOneWidget);
 
-      final l = (await tester.runAsync(Leccions.cargar))!;
-      final toca = DiaQueToca.para(agora: agora);
-      final (_, lec) =
-          l.da('curso_5_6', toca.dia.mesCalendario, toca.dia.semana)!;
-      final novas = {
-        for (final x in lec.novas) x.en.trim().toLowerCase(),
-      }..removeWhere((x) => x.isEmpty);
-      final repasa = {
-        for (final x in lec.repasa) x.en.trim().toLowerCase(),
-      }..removeWhere((x) => x.isEmpty);
-
-      await tester.ensureVisible(nodo);
-      await tester.pumpAndSettle();
-      await tester.tap(nodo);
-      await Pasarela.asentar(tester);
-      final pantalla = tester
-          .widget<LeccionDuolingoScreen>(find.byType(LeccionDuolingoScreen));
-      final daLeccion = {
-        for (final w in pantalla.palabrasDaSemana) w.trim().toLowerCase(),
-      };
-      expect(daLeccion.intersection(novas.difference(repasa)), isEmpty,
-          reason: 'ese día no entran palabras novas');
-      expect(daLeccion, equals(repasa));
-    });
+        await tester.ensureVisible(nodo);
+        await tester.pumpAndSettle();
+        await tester.tap(nodo);
+        await Pasarela.asentar(tester);
+        final pantalla = tester
+            .widget<LeccionDuolingoScreen>(find.byType(LeccionDuolingoScreen));
+        final daLeccion = {
+          for (final w in pantalla.palabrasDaSemana) w.trim().toLowerCase(),
+        };
+        expect(daLeccion, {for (final w in vencidas) w.toLowerCase()});
+        // F-20261225-5: se enseñan de verdad, una por pantalla con su lámina, y
+        // ningún paso pide las palabras nuevas de la semana.
+        final ensina = {
+          for (final x in pantalla.pasos)
+            if (x.peza case final z? when z.lamina != null) z.en.toLowerCase(),
+        };
+        expect(ensina, containsAll(daLeccion));
+        final texto = pantalla.pasos.first.texto;
+        expect(texto, contains('non entran palabras novas'));
+        expect(texto, contains('STEAM'));
+        for (final w in lec.novas) {
+          expect(texto, isNot(contains('«${w.en}»')));
+        }
+      });
+    }
   });
 }

@@ -26,6 +26,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from xestos import e_recheo, ou_falta  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 C = ROOT / "assets" / "content"
 CURSOS = ["curso_0_2", "curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
@@ -246,17 +249,10 @@ def hogar(curso, mes, unidade, plan, cal, sig, xogos, steam, anterior):
         s = significado(item, sig)
         prev = escollidas[w - 2][1]["en"] if w > 1 else en
         xesto = item.get("xesto")
-        if isinstance(xesto, dict):
+        if not e_recheo(xesto):
             mans = {k: xesto[k] for k in ("gl", "es")}
-        elif tipo == "palabra" and s:
-            mans = {"gl": f"Sinala ou colle o que nomeas: {s['gl'].rstrip('.!?')}.",
-                    "es": f"Señala o coge lo que nombras: {s['es'].rstrip('.!?')}."}
-        elif tipo == "formula":
-            mans = {"gl": "Acompáñaa dun xesto claro: dar, recibir ou sinalar a quen lle toca.",
-                    "es": "Acompáñala de un gesto claro: dar, recibir o señalar a quien le toca."}
         else:
-            mans = {"gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
-                    "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."}
+            mans = ou_falta(en)
         gl, es = facer[fase]
         r = {
             "id": f"reto.{curso}.{mes:02d}.{w}",

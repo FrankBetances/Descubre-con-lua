@@ -384,3 +384,23 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Frank vio un build en rojo (run 51834938427, el commit antiguo de main). ffmpeg no se instaló en tres intentos, las voces se quedaron sin comprimir y el flujo compiló igual un paquete de 547 MB, que el tope de 500 MB paró.
 - Causa raíz: el arreglo de F-20261223-2 repetía contra el mismo servidor caído, y el paquete se compilaba aunque el paso de las voces no hubiera corrido.
 - Guarda: tools/check_ci_timeouts.py (falla si ffmpeg se instala sin la segunda fuente de tools/instalar_ffmpeg.sh o si el AAB se compila sin las voces comprimidas) y tools/instalar_ffmpeg.sh (Ubuntu y, si no responde, PyPI)
+
+## F-20261225-4 · Runs repetidos que se cancelan y llegan como fallo
+- Qué pasó: con la celebración compilándose sin error, a Frank le llegaron como fallo los runs 797 y 792 de main, que nadie había pedido. Cada subida lanza la grabación de voces y, al acabar, se repetía la batería entera sobre main, hubiera voces nuevas o no; la siguiente cancelaba a la anterior. Lo hizo Claude Code.
+- Causa raíz: el relanzo no miraba si había grabaciones nuevas y la concurrencia estaba puesta en todo el workflow, con todas las ramas en el mismo grupo.
+- Guarda: tools/check_ci_timeouts.py (falla si un workflow que despierta tras otro no pregunta antes si hace falta o si cancela a nivel de workflow) y .github/workflows/ci.yml (job fai_falta)
+
+## F-20261225-5 · El día de solo repaso no repasaba nada
+- Qué pasó: con más de seis palabras vencidas, EMPEZAR no repasaba. De 0 a 2 años seguía con las palabras de la semana aunque la tarjeta dijera que no entraban nuevas; de 2 a 6 se quedaba en cuatro pantallas, sin ninguna palabra que repasar, y la primera pedía las palabras nuevas de la semana. Lo vio Claude Code el 25/12/2026 al hacer la captura de O-20261201-6, que estaba dada por cumplida. Lo hizo Claude Code.
+- Causa raíz: ese día enseñaba la lista de repaso de la lección, que quedó vacía cuando las 3569 palabras entraron todas como nuevas (O-20261221-5). El test comparaba esa lista vacía con lo que salía en pantalla, también vacío, y daba verde.
+- Guarda: test/features/criancas_test.dart (en las cinco edades, el día de repaso enseña las palabras vencidas de ese niño, una por pantalla con su lámina, y el texto no pide las nuevas) y tools/check_capturas_orden.py (cada orden cumplida, con su captura de la app)
+
+## F-20261225-6 · Builds gastados con trabajo sin terminar
+- Qué pasó: Claude Code lanzó el iPhone 27 y el Android 795 con criterios sin cerrar. Mientras se compilaban apareció el defecto del repaso, y propuso otros dos builds. Frank había ordenado uno, con todo terminado.
+- Causa raíz: el freno del build solo miraba la captura y la frase de Frank, no si quedaban defectos o criterios abiertos.
+- Guarda: tools/frenos_frank.py (freno_sin_terminar para la subida a main y los flujos que compilan si queda un defecto abierto o un criterio sin cerrar)
+
+## F-20261225-7 · Palabras con el dibujo o el gesto de otra cosa
+- Qué pasó: «Rule» (norma) enseñaba una regla de medir, «Whale» decía pingüino en su gesto y «Hello» pedía cambiar el peso de un pie a otro. Miradas las 3758 láminas de las listas, 64 enseñaban otra cosa o repetían el dibujo de otra palabra de su semana; 26 gestos eran de relleno («Señala o coge lo que nombras») y 62 palabras no tenían ninguno. En las lecciones, 277 palabras llevaban el gesto de otra, y en EMPEZAR 338 de las 358 palabras de escena de 0 a 2 años salían sin gesto. Lo hizo Claude Code.
+- Causa raíz: los dibujos salieron de un parecido automático entre la palabra inglesa y un icono, y los generadores inventaban un gesto de relleno donde faltaba en vez de parar. Ningún gate miraba el gesto.
+- Guarda: tools/check_palabra_xesto_lamina.py (falla si una palabra no tiene su gesto en las dos lenguas, si vuelve uno de relleno, si falta el dibujo o si dos palabras de la misma semana llevan el mismo) y tools/xestos.py (los generadores paran si falta un gesto)

@@ -1277,10 +1277,16 @@ NOVAS = {
 DEBUXOS.update(NOVAS)
 
 
+def todas() -> dict:
+    """Las de aquí y las de tools/gen_laminas_corrixidas.py, que usa estas piezas."""
+    from gen_laminas_corrixidas import DEBUXOS as CORRIXIDAS  # noqa: E402
+    return {**DEBUXOS, **CORRIXIDAS}
+
+
 def textos() -> dict[str, str]:
     return {clave: json.dumps({"vb": 160, "vh": 100, "nota": f"{que} Sen texto.", "ensina": ensina,
                                "formas": sin_t(dibujo())}, ensure_ascii=False, indent=1) + "\n"
-            for clave, (dibujo, que, ensina) in DEBUXOS.items()}
+            for clave, (dibujo, que, ensina) in todas().items()}
 
 
 def main() -> int:
@@ -1295,7 +1301,7 @@ def main() -> int:
     if mal:
         print("FALLO: láminas sin regenerar:", ", ".join(mal), "→ python3 tools/gen_laminas_claras.py")
         return 1
-    print(f"OK: {len(DEBUXOS)} láminas claras")
+    print(f"OK: {len(todas())} láminas claras")
     return 0
 
 

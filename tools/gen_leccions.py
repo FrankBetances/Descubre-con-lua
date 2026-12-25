@@ -45,6 +45,7 @@ SIN_IMAGEN = {l.strip() for l in (Path(__file__).resolve().parent / "tpr_sin_bas
                .read_text(encoding="utf-8"))["pezas"])
 
 C = H.C
+from xestos import cada_un_co_seu, e_recheo, ou_falta, xesto_de  # noqa: E402
 SAIDA = C / "leccions" / "leccions.json"
 MESES_ORDE = [9, 10, 11, 12, 1, 2, 3, 4, 5, 6]
 
@@ -209,23 +210,14 @@ def peza(tipo, item, sig):
     p = {"tipo": tipo, "en": item["en"]}
     if s:
         p["gl"], p["es"] = s["gl"], s["es"]
-    x = item.get("xesto")
+    x = item.get("xesto") if not e_recheo(item.get("xesto")) else xesto_de(item["en"])
     if isinstance(x, dict):
         p["xesto"] = {"gl": x["gl"], "es": x["es"]}
     return p
 
 
 def mans_de(peza):
-    if "xesto" in peza:
-        return peza["xesto"]
-    if peza.get("gl") and peza["tipo"] == "palabra":
-        return {"gl": f"Sinala ou colle o que nomeas: {peza['gl'].rstrip('.!?')}.",
-                "es": f"Señala o coge lo que nombras: {peza['es'].rstrip('.!?')}."}
-    if peza["tipo"] == "formula":
-        return {"gl": "Acompáñaa dun xesto claro: dar, recibir ou sinalar a quen lle toca.",
-                "es": "Acompáñala de un gesto claro: dar, recibir o señalar a quien le toca."}
-    return {"gl": "Ten na man aquilo do que falas e ensínallo mentres o dis.",
-            "es": "Ten en la mano aquello de lo que hablas y enséñaselo mientras lo dices."}
+    return peza["xesto"] if "xesto" in peza else ou_falta(peza["en"])
 
 
 def reto(curso, uid, fase, frase, prev, sig, mans):
@@ -455,7 +447,7 @@ def peza_de(item, que, sig):
          "que": {"gl": QUE.get(que, QUE["palabra"])[0], "es": QUE.get(que, QUE["palabra"])[1]}}
     if s:
         p["gl"], p["es"] = s["gl"], s["es"]
-    x = item.get("xesto")
+    x = item.get("xesto") if not e_recheo(item.get("xesto")) else xesto_de(item["en"])
     if isinstance(x, dict) and x.get("gl"):
         p["xesto"] = {"gl": x["gl"], "es": x["es"]}
     return p
@@ -1132,6 +1124,15 @@ def main():
                     m = mapa_laminas.get(p["en"].lower().strip(" .!?"))
                     if m:
                         p["lamina"] = m["clave"]
+    # F-20261225-7: a cada palabra, su gesto. Las rutinas de cada capa copiaban
+    # el de la palabra del día y las piezas viejas, el de la palabra que sustituyen.
+    en_falta: set = set()
+    for cid, c in saida["cursos"].items():
+        cada_un_co_seu(c, cid, en_falta)
+    if en_falta:
+        print("FALLO: sin gesto propio, escríbelo en tools/xestos_das_palabras.txt:")
+        print("\n".join(f"  {x}" for x in sorted(en_falta)[:80]))
+        return 1
     fallos = revisar(saida)
     if fallos:
         print("FALLO (O-20261028-7):\n  " + "\n  ".join(fallos[:int(__import__("os").environ.get("NFALLOS","20"))]))

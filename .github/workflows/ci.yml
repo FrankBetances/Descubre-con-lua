@@ -53,16 +53,9 @@ on:
     types: [completed]
   workflow_dispatch:
 
-# Un run por rama Y POR EVENTO, y siempre el último. `github.event_name` entra en
-# el grupo por un fallo ya visto: con el grupo puesto solo en
-# la rama, un "Run workflow" lanzado a mano mata el run del push cuando ya
-# llevaba los gates en verde. Ese run queda como `cancelled`, GitHub resume el
-# commit con la peor conclusión de sus checks, y `main` sale con una X roja
-# teniendo el binario compilado. Una X que no significa nada es la que hace que
-# la siguiente sí pase desapercibida.
-concurrency:
-  group: gates-${{ github.ref }}-${{ github.event_name }}
-  cancel-in-progress: true
+# F-20261225-4: la concurrencia va en el job `gates`, no aquí. Puesta aquí, un
+# relanzo sin voces nuevas cancelaba al anterior y a Frank le llegaba un fallo
+# que no lo era.
 
 # `actions: write` es lo único que se añade sobre el permiso de lectura, y es
 # para poder BORRAR artefactos viejos al final del job.
@@ -71,8 +64,52 @@ permissions:
   actions: write
 
 jobs:
-  gates:
+  # F-20261225-4: tras "Generate Voice Assets" solo se repite la batería si ese
+  # workflow ha dejado voces nuevas en la rama. Si no, el run acaba aquí, en
+  # verde, en segundos.
+  fai_falta:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      corre: ${{ steps.mira.outputs.corre }}
+    steps:
+      - name: ¿Hay voces nuevas que comprobar?
+        id: mira
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENTO: ${{ github.event_name }}
+          RAMA: ${{ github.event.workflow_run.head_branch }}
+          ANTES: ${{ github.event.workflow_run.head_sha }}
+          FIN: ${{ github.event.workflow_run.conclusion }}
+        run: |
+          set -euo pipefail
+          corre=true
+          if [ "$EVENTO" = workflow_run ]; then
+            corre=false
+            if [ "$FIN" = success ]; then
+              ultimo=$(gh api "repos/$GITHUB_REPOSITORY/commits/$RAMA" --jq '.sha + " " + (.commit.message | split("\n")[0])')
+              case "$ultimo" in
+                "$ANTES "*) ;;
+                *" chore(voice)"*) corre=true ;;
+              esac
+            fi
+          fi
+          echo "corre=$corre" >> "$GITHUB_OUTPUT"
+          echo "Repetir la batería: $corre" >> "$GITHUB_STEP_SUMMARY"
+
+  gates:
+    needs: fai_falta
+    runs-on: ubuntu-latest
+    # Un run por rama Y POR EVENTO, y siempre el último. `github.event_name` entra en
+    # el grupo por un fallo ya visto: con el grupo puesto solo en
+    # la rama, un "Run workflow" lanzado a mano mata el run del push cuando ya
+    # llevaba los gates en verde. Ese run queda como `cancelled`, GitHub resume el
+    # commit con la peor conclusión de sus checks, y `main` sale con una X roja
+    # teniendo el binario compilado. Una X que no significa nada es la que hace que
+    # la siguiente sí pase desapercibida.
+    concurrency:
+      group: gates-${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.ref_name }}-${{ github.event_name }}
+      cancel-in-progress: true
     # O-20261202-1 (F-20261202-1): un run bueno ya tarda unos 35 minutos (los
     # gates, 20-27); con 40 de techo, un día de red lenta lo cancelaba. Cada
     # paso de red o de bundletool tiene además su propio límite.
@@ -99,11 +136,9 @@ jobs:
       # que es justo el caso que se da. Es texto, no 100 MB como el APK.
       KEEP_MAPPINGS: 10
 
-    # En `workflow_run` solo se recompila si la síntesis terminó bien: si falló,
-    # no hay grabaciones nuevas que empaquetar y el run seguiría igual de rojo.
-    if: >-
-      github.event_name != 'workflow_run'
-      || github.event.workflow_run.conclusion == 'success'
+    # En `workflow_run` solo se recompila si la síntesis terminó bien y dejó
+    # grabaciones nuevas en la rama; lo decide `fai_falta`.
+    if: needs.fai_falta.outputs.corre == 'true'
 
     steps:
       # En `workflow_run` hay que pedir la RAMA, no el head_sha del run que nos

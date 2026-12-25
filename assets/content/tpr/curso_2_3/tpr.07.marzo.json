@@ -36,8 +36,8 @@
           "gl": "Cadrado",
           "es": "Cuadrado",
           "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: cadrado.",
-            "es": "Señala o coge lo que nombras: cuadrado."
+            "gl": "Debuxar un cadrado no aire, lado a lado",
+            "es": "Dibujar un cuadrado en el aire, lado a lado"
           },
           "category": "noun",
           "lamina": "pal_square",
@@ -90,8 +90,8 @@
           "gl": "Triángulo",
           "es": "Triángulo",
           "tprAction": {
-            "gl": "Sinala ou colle o que nomeas: triángulo.",
-            "es": "Señala o coge lo que nombras: triángulo."
+            "gl": "Xuntar polgares e índices en forma de triángulo",
+            "es": "Juntar pulgares e índices en forma de triángulo"
           },
           "category": "noun",
           "lamina": "pal_triangle",
@@ -334,8 +334,8 @@
           "es": "Naranja",
           "category": "adjective",
           "tprAction": {
-            "gl": "Sinalar algo laranxa na aula",
-            "es": "Señalar algo naranja en el aula"
+            "gl": "Sinalar algo laranxa arredor",
+            "es": "Señalar algo naranja alrededor"
           },
           "lamina": "pal_orange",
           "steam_pillar": "arts",

@@ -1,0 +1,239 @@
+# F-20261225-7: el gesto propio de cada palabra o frase que no lo tenía o que
+# llevaba el de relleno («Señala o coge lo que nombras»). Lo leen
+# tools/curriculo/xestos_das_palabras.py (listas del banco), gen_leccions.py y
+# gen_hogar.py. Con un curso, manda en ese curso; con *, donde falte el gesto.
+# curso | palabra | xesto gl | xesto es
+0_2 | Drop! | Abrir a man e deixar caer un pano | Abrir la mano y dejar caer un pañuelo
+2_3 | Hello! | Saudar coa man aberta e sorrir | Saludar con la mano abierta y sonreír
+# ── listas del banco ──
+* | Book | Abrir e pechar as mans xuntas coma un libro | Abrir y cerrar las manos juntas como un libro
+* | Star | Abrir e pechar os dedos en alto coma unha estrela que brilla | Abrir y cerrar los dedos en alto como una estrella que brilla
+* | Bubbles | Soprar amodo e estoupar burbullas cun dedo | Soplar despacio y explotar burbujas con un dedo
+* | Spin | Dar unha volta amodo no sitio | Dar una vuelta despacio en el sitio
+* | Knee | Tocar os xeonllos coas dúas mans | Tocarse las rodillas con las dos manos
+* | Park | Camiñar no sitio e facer coma quen se randea | Caminar en el sitio y hacer como si se columpiara
+* | Stick | Coller un pau do chan e erguelo | Coger un palo del suelo y levantarlo
+* | Slide | Baixar unha man polo outro brazo coma por un tobogán | Bajar una mano por el otro brazo como por un tobogán
+* | Pitter-patter | Tamborilar cos dedos na outra man coma pingas de choiva | Tamborilear con los dedos en la otra mano como gotas de lluvia
+* | Street | Mirar a un lado e ao outro antes de cruzar | Mirar a un lado y al otro antes de cruzar
+* | March | Marchar no sitio levantando os xeonllos | Marchar en el sitio levantando las rodillas
+* | Square | Debuxar un cadrado no aire, lado a lado | Dibujar un cuadrado en el aire, lado a lado
+* | Triangle | Xuntar polgares e índices en forma de triángulo | Juntar pulgares e índices en forma de triángulo
+* | Grass | Mover os dedos cara arriba coma a herba que medra | Mover los dedos hacia arriba como la hierba que crece
+* | Sunny | Abrir os brazos en alto coma os raios do sol | Abrir los brazos en alto como los rayos del sol
+* | Bucket | Levar un balde cheo pola asa coas dúas mans | Llevar un cubo lleno por el asa con las dos manos
+* | Starfish | Abrir brazos e pernas coma unha estrela de mar | Abrir brazos y piernas como una estrella de mar
+* | Tidy up | Coller un xoguete e gardalo na súa caixa | Coger un juguete y guardarlo en su caja
+* | Hop | Dar choutiños nun pé | Dar saltitos sobre un pie
+* | Wear | Pasar as mans pola roupa que leva posta | Pasar las manos por la ropa que lleva puesta
+* | Comb | Pasar os dedos polo pelo coma un peite | Pasar los dedos por el pelo como un peine
+* | Whale | Xuntar os brazos e movelos coma a cola grande dunha balea | Juntar los brazos y moverlos como la cola grande de una ballena
+* | Quick | Mover os pés moi rápido no sitio | Mover los pies muy rápido en el sitio
+* | Hill | Debuxar un outeiro no aire coa man: sobe e baixa | Dibujar una colina en el aire con la mano: sube y baja
+* | Nest | Xuntar as mans en forma de niño redondo | Juntar las manos en forma de nido redondo
+* | Same | Poñer as dúas mans na mesma postura, unha a carón da outra | Poner las dos manos en la misma postura, una al lado de la otra
+# ── palabras del plan docente ──
+* | Water | Mover os dedos cara abaixo coma auga que cae | Mover los dedos hacia abajo como agua que cae
+* | Boat | Xuntar as mans e abalalas coma un barco | Juntar las manos y mecerlas como un barco
+* | Wet | Sacudir as mans coma se pingasen | Sacudir las manos como si gotearan
+* | Leaf | Deixar caer a man amodo coma unha folla | Dejar caer la mano despacio como una hoja
+* | Stone | Pechar o puño forte coma unha pedra | Cerrar el puño fuerte como una piedra
+* | Apple | Facer coma quen morde unha mazá | Hacer como que muerde una manzana
+* | Bread | Partir un anaco de pan coas mans | Partir un trozo de pan con las manos
+* | Soap | Fregar unha man coa outra coma con xabón | Frotar una mano con la otra como con jabón
+* | Towel | Secar as mans e a cara cunha toalla | Secarse las manos y la cara con una toalla
+* | Dog | Poñer as mans de orellas e dicir guau | Poner las manos de orejas y decir guau
+* | Ball | Facer rodar unha pelota coas dúas mans | Hacer rodar una pelota con las dos manos
+* | Box | Abrir a tapa dunha caixa e mirar dentro | Abrir la tapa de una caja y mirar dentro
+* | Drop | Abrir a man e deixar caer algo brando | Abrir la mano y dejar caer algo blando
+* | Eat | Levar a man á boca e mastigar | Llevarse la mano a la boca y masticar
+* | Wash | Fregar as mans baixo a billa | Frotarse las manos bajo el grifo
+* | train | Mover os brazos coma as rodas dun tren e dicir chu chu | Mover los brazos como las ruedas de un tren y decir chu chu
+* | make | Poñer un puño enriba do outro coma quen constrúe | Poner un puño encima del otro como quien construye
+* | block | Poñer un bloque enriba doutro | Poner un bloque encima de otro
+* | cup | Facer coma quen bebe dunha cunca | Hacer como que bebe de una taza
+* | fall | Deixar caer o brazo desde arriba ata o colo | Dejar caer el brazo desde arriba hasta el regazo
+* | broken | Partir un pau de mentira coas dúas mans | Partir un palo de mentira con las dos manos
+* | push | Empurrar o aire coas dúas mans | Empujar el aire con las dos manos
+* | plate | Debuxar un prato redondo diante cun dedo | Dibujar un plato redondo delante con un dedo
+* | spoon | Coller sopa cunha culler e levala á boca | Coger sopa con una cuchara y llevarla a la boca
+* | fork | Pinchar a comida cos dedos coma un garfo | Pinchar la comida con los dedos como un tenedor
+* | hungry | Fregar a barriga coa man | Frotarse la barriga con la mano
+* | full | Dar palmadiñas na barriga chea | Darse palmaditas en la barriga llena
+* | hurt | Tocar o xeonllo e facer ai | Tocarse la rodilla y hacer ay
+* | leg | Dar palmadiñas na perna | Darse palmaditas en la pierna
+* | bandage | Dar voltas cunha venda arredor do brazo | Dar vueltas con una venda alrededor del brazo
+* | doctor / vet | Escoitar o peito do peluche cun fonendo | Escuchar el pecho del peluche con un fonendo
+* | healthy | Levantar o brazo forte e sorrir | Levantar el brazo fuerte y sonreír
+* | rain | Baixar as mans movendo os dedos coma a choiva | Bajar las manos moviendo los dedos como la lluvia
+* | coat | Meter os brazos nun abrigo e pechalo | Meter los brazos en un abrigo y cerrarlo
+* | hat | Poñer un sombreiro na cabeza | Ponerse un sombrero en la cabeza
+* | stormy | Mover os brazos coma o vento e dar unha palmada: o trono | Mover los brazos como el viento y dar una palmada: el trueno
+* | Slippery | Esvarar unha man sobre a outra | Resbalar una mano sobre la otra
+* | paint | Mover un pincel de arriba a abaixo no aire | Mover un pincel de arriba abajo en el aire
+* | paper | Fregar as palmas planas coma follas de papel | Frotar las palmas planas como hojas de papel
+* | scissors | Abrir e pechar dous dedos coma unhas tesoiras | Abrir y cerrar dos dedos como unas tijeras
+* | cut | Cortar o aire con dous dedos coma tesoiras | Cortar el aire con dos dedos como tijeras
+* | draw | Debuxar no aire cun lapis de mentira | Dibujar en el aire con un lápiz de mentira
+* | sticky | Xuntar as palmas e separalas a modo, coma con cola | Juntar las palmas y separarlas despacio, como con cola
+* | Mix | Remexer unha cunca grande cunha culler | Remover un cuenco grande con una cuchara
+* | plane | Abrir os brazos coma as ás dun avión | Abrir los brazos como las alas de un avión
+* | map | Abrir un mapa coas dúas mans e buscar o camiño cun dedo | Abrir un mapa con las dos manos y buscar el camino con un dedo
+* | suitcase | Levar unha maleta pola asa | Llevar una maleta por el asa
+* | Beach | Pasar as mans pola area e deixala caer | Pasar las manos por la arena y dejarla caer
+* | dangerous | Poñer a man de alto e dicir que non coa cabeza | Poner la mano de alto y decir que no con la cabeza
+# ── fórmulas ──
+* | My turn | Poñer a man no peito | Ponerse la mano en el pecho
+* | Help me, please | Tender as dúas mans cara ao outro | Tender las dos manos hacia el otro
+* | Look at this! | Sinalar algo e abrir moito os ollos | Señalar algo y abrir mucho los ojos
+* | What do you want? | Abrir as mans cara arriba e esperar a resposta | Abrir las manos hacia arriba y esperar la respuesta
+* | Here you are | Tender coas dúas mans o que se dá | Tender con las dos manos lo que se da
+* | You are welcome | Levar a man ao peito e inclinar a cabeza | Llevarse la mano al pecho e inclinar la cabeza
+* | Can I help you? | Achegarse e tender a man | Acercarse y tender la mano
+* | Where does it hurt? | Tocar o brazo e a perna do peluche e preguntar coa cara | Tocar el brazo y la pierna del peluche y preguntar con la cara
+* | Wait for me | Poñer a man de alto e despois sinalarse | Poner la mano de alto y después señalarse
+* | Do not worry, be gentle | Acariñar o brazo amodo | Acariciar el brazo despacio
+* | Look outside! | Poñer a man de viseira e mirar pola fiestra | Poner la mano de visera y mirar por la ventana
+* | It is raining hard | Baixar os dedos moi rápido, coma choiva forte | Bajar los dedos muy rápido, como lluvia fuerte
+* | Come under my umbrella | Suxeitar un paraugas e facer sitio ao lado | Sujetar un paraguas y hacer sitio al lado
+* | Are you ready? | Levantar o polgar e esperar a resposta | Levantar el pulgar y esperar la respuesta
+* | Can we trade? | Dar unha cousa cunha man e pedir outra coa outra | Dar una cosa con una mano y pedir otra con la otra
+* | I am not finished yet | Levantar un dedo: agarda un pouco | Levantar un dedo: espera un poco
+* | It is fair to share | Repartir a partes iguais: un para ti, un para min | Repartir a partes iguales: uno para ti, uno para mí
+* | I feel proud of our work | Poñer as mans no peito e erguerse | Ponerse las manos en el pecho y erguirse
+* | Welcome aboard! | Abrir o brazo para deixar pasar | Abrir el brazo para dejar pasar
+* | May I see your ticket? | Tender a man aberta para recibir o billete | Tender la mano abierta para recibir el billete
+* | Fasten your seatbelts | Cruzar unha man polo peito e facer clic | Cruzar una mano por el pecho y hacer clic
+* | Have a safe trip! | Dicir adeus coa man en alto | Decir adiós con la mano en alto
+# ── estructuras ──
+* | The car is on the block. | Poñer unha man enriba da outra, coma o coche no bloque | Poner una mano encima de la otra, como el coche en el bloque
+* | Put it under the bridge. | Facer unha ponte cun brazo e pasar a outra man por debaixo | Hacer un puente con un brazo y pasar la otra mano por debajo
+* | I push and it falls. | Empurrar un bloque e deixar caer a man | Empujar un bloque y dejar caer la mano
+* | More juice in my cup. | Verter zume nunha cunca de mentira | Echar zumo en una taza de mentira
+* | A full plate on the table. | Pousar un prato cheo na mesa coas dúas mans | Posar un plato lleno en la mesa con las dos manos
+* | First the heart, then the bandage. | Tocar o corazón e despois envolver o brazo | Tocarse el corazón y después envolver el brazo
+* | When it rains, we need boots. | Facer a choiva cos dedos e calzar as botas | Hacer la lluvia con los dedos y calzarse las botas
+* | Put your feet into the boots. | Meter un pé e despois o outro nas botas | Meter un pie y después el otro en las botas
+* | Yellow and blue make green! | Xuntar as dúas mans e remexer | Juntar las dos manos y remover
+* | The brush is between the cup and paper. | Poñer un dedo entre as dúas mans | Poner un dedo entre las dos manos
+* | Hurry, the train is leaving! | Correr no sitio e facer sinais coa man | Correr en el sitio y hacer señas con la mano
+# ── frases de la casa ──
+* | Mmm, look! Water! Cold water! | Mollar a man xuntos e sacudila | Mojarse la mano juntos y sacudirla
+* | Splash, splash, splash in the water! And... stop! | Chapuzar coas mans e quedar quietos ao dicir stop | Chapotear con las manos y quedarse quietos al decir stop
+* | Push the boat! | Empurrar un barquiño coa man | Empujar un barquito con la mano
+* | Pick up the leaf. Walk, walk... now drop it! Drop! | Coller unha folla, dar uns pasos e soltala | Coger una hoja, dar unos pasos y soltarla
+* | Wow, a stone! A big, heavy stone | Levantar unha pedra de mentira coma se pesase moito | Levantar una piedra de mentira como si pesara mucho
+* | Drop the stone: Boom! | Deixar caer o puño no colo ao dicir boom | Dejar caer el puño en el regazo al decir boom
+* | Feel the bread. It is warm. Warm bread! Now, take a bite! Bite! Crunch! | Tocar o pan xuntos e dar unha dentada | Tocar el pan juntos y dar un bocado
+* | Look, an apple! Red and crunchy apple | Ensinar unha mazá e facer coma quen morde | Enseñar una manzana y hacer como que muerde
+* | Mmm, warm and soft | Pasar a man pola meixela e sorrir | Pasar la mano por la mejilla y sonreír
+* | Baby is dirty! Let's get the soap. Smell the soap! | Achegar o xabón ao nariz e ulir xuntos | Acercar el jabón a la nariz y oler juntos
+* | Rub the soap! Rub, rub, rub! Now wash your hands under water! Wash! | Fregar as mans e poñelas baixo a billa | Frotarse las manos y ponerlas bajo el grifo
+* | Dry with the towel. Feel how soft it is. Soft towel on your nose! | Secar as mans e tocar o nariz coa toalla | Secar las manos y tocar la nariz con la toalla
+* | Rub, rub, rub your hands | Fregar as palmas das mans | Frotar las palmas de las manos
+* | Shh... the dog is sleeping! Sleep, little dog... | Poñer un dedo nos beizos e apoiar a cabeza nas mans | Poner un dedo en los labios y apoyar la cabeza en las manos
+* | Wake up, dog! Run, dog, run! Fast, fast, fast! | Abrir os brazos e mover os pés moi rápido | Abrir los brazos y mover los pies muy rápido
+* | Go! | Sinalar cara adiante e dar un paso | Señalar hacia delante y dar un paso
+* | What is in the box? Listen! A box! | Axitar unha caixa a carón da orella | Agitar una caja junto a la oreja
+* | Drum! A drum is round. | Debuxar un círculo e tocar o tambor cos dedos | Dibujar un círculo y tocar el tambor con los dedos
+* | Rub the soap, wash, wash, wash! | Fregar as mans con xabón de mentira | Frotarse las manos con jabón de mentira
+* | It is in the grass and it smells good. What is it? | Ulir unha flor de mentira e encoller os ombros | Oler una flor de mentira y encoger los hombros
+* | Yellow! The sun is yellow. | Facer un círculo grande cos brazos en alto | Hacer un círculo grande con los brazos en alto
+* | Night time! Sleep! | Apoiar a cabeza nas mans e pechar os ollos | Apoyar la cabeza en las manos y cerrar los ojos
+* | Do you need this tall block? | Ensinar un bloque alto e ofrecelo | Enseñar un bloque alto y ofrecerlo
+* | Why did it fall? | Sinalar o bloque caído e encoller os ombros | Señalar el bloque caído y encoger los hombros
+* | Here you are! Now it is your turn to build. | Dar un bloque e sinalar a crianza | Dar un bloque y señalar al niño
+* | Let's share! First my turn, then your turn. | Sinalarse un mesmo e despois o outro | Señalarse a uno mismo y después al otro
+* | Look, what is on the bridge? | Facer unha ponte co brazo e sinalar enriba | Hacer un puente con el brazo y señalar encima
+* | On the bridge! | Poñer a man enriba do brazo coma nunha ponte | Poner la mano encima del brazo como en un puente
+* | Yes, a big red truck is on the bridge! | Pasar o puño coma un camión por enriba do brazo | Pasar el puño como un camión por encima del brazo
+* | Good morning! I am very hungry. Can I have some soup, please? | Fregar a barriga e tender o prato | Frotarse la barriga y tender el plato
+* | Pour the soup in the plate. Here you are! Thank you! | Botar sopa nun prato de mentira e darllo | Echar sopa en un plato de mentira y dárselo
+* | Can you pass the bread? Here you are! Thank you! | Tender a man, recibir o pan e dar as grazas | Tender la mano, recibir el pan y dar las gracias
+* | Remember the sun? What colour is it? | Tocar a fronte e facer o sol cos brazos | Tocarse la frente y hacer el sol con los brazos
+* | First rain, then sun. What is in the sky? | Facer a choiva cos dedos, o sol cos brazos e sinalar o ceo | Hacer la lluvia con los dedos, el sol con los brazos y señalar el cielo
+* | Remember wet? Rain makes us wet! | Facer a choiva cos dedos e sacudir as mans | Hacer la lluvia con los dedos y sacudir las manos
+* | Do we wash our hands before or after we play in the mud? | Ensinar as mans por un lado e polo outro e fregalas | Enseñar las manos por un lado y por el otro y frotarlas
+* | Remember sand? Sandy hands! Let's wash them. | Fregar as mans para quitar a area | Frotarse las manos para quitar la arena
+* | It is blue and very, very big. What is it? | Abrir os brazos todo o que se poida e mover as mans coma ondas | Abrir los brazos todo lo que se pueda y mover las manos como olas
+* | Remember the sun? Summer is coming. Let's go to the sea! | Facer o sol cos brazos e nadar no aire | Hacer el sol con los brazos y nadar en el aire
+* | Doctor! The dog is sad. Why is he sad? | Poñer cara triste e coller un peluche no colo | Poner cara triste y coger un peluche en brazos
+* | Yes! His paw is hurt because he fell down. Let's put a soft bandage on it. | Envolver a pata do peluche cun pano | Envolver la pata del peluche con un pañuelo
+* | Do you remember when it rained a lot yesterday? How did you feel? | Facer a choiva cos dedos e levar a man ao peito | Hacer la lluvia con los dedos y llevarse la mano al pecho
+* | The little kitten is scared of the doctor. | Encollerse coma un gatiño e taparse un pouco | Encogerse como un gatito y taparse un poco
+* | It is very high, over our village. What is it? | Sinalar moi alto e facer un monte cos brazos | Señalar muy alto y hacer un monte con los brazos
+* | Remember tall? What is tall in the forest? | Estirar os brazos cara arriba coma unha árbore | Estirar los brazos hacia arriba como un árbol
+* | Remember white? What white thing is cold? | Abrazarse e tremer coma se nevase | Abrazarse y tiritar como si nevara
+* | The water is very, very cold. What can it do? | Tremer e quedar quietos coma o xeo | Tiritar y quedarse quietos como el hielo
+* | Remember your hat? Put it on. We go for a walk in the town! | Poñer o sombreiro e camiñar no sitio | Ponerse el sombrero y caminar en el sitio
+* | What shows us the way? | Abrir un mapa de mentira e seguir o camiño cun dedo | Abrir un mapa de mentira y seguir el camino con un dedo
+* | Listen! A stormy day! Put on your yellow boots! Why do we need boots? | Poñer a man na orella e calzar as botas | Ponerse la mano en la oreja y calzarse las botas
+* | That's right, because the water is deep and wet! Let's jump over the puddle! | Dar un chouto por enriba dunha poza de mentira | Dar un salto por encima de un charco de mentira
+* | Remember the cat? Lúa the cat wants to taste fruit! | Poñer orellas de gata e facer coma quen proba a froita | Poner orejas de gata y hacer como que prueba la fruta
+* | What is happening to the sky today? What clothes should we choose? | Mirar o ceo e tocar a roupa que leva | Mirar el cielo y tocarse la ropa que lleva
+* | Remember fish? Fish live in the sea, around the islands! | Xuntar as palmas e nadar coma un peixe | Juntar las palmas y nadar como un pez
+* | There is water all around it. What is it? | Pechar un puño e pasar a outra man arredor coma a auga | Cerrar un puño y pasar la otra mano alrededor como el agua
+* | Remember water? Let's put things in the water! | Deixar caer cousas de mentira na auga | Dejar caer cosas de mentira en el agua
+* | The stone goes down in the water. How is it? | Baixar o puño amodo coma unha pedra que afunde | Bajar el puño despacio como una piedra que se hunde
+* | A boat, a rope and a fish. What are we doing? | Tirar dunha corda coma quen pesca | Tirar de una cuerda como quien pesca
+* | Remember the shells? Mussels have shells too. They grow in the ría! | Abrir e pechar as mans coma unha cuncha | Abrir y cerrar las manos como una concha
+* | Can I use the blue paint next to you? | Sinalar a pintura do lado e tender a man | Señalar la pintura de al lado y tender la mano
+* | Thank you for being generous and sharing. | Levar as mans ao peito e sorrir | Llevarse las manos al pecho y sonreír
+* | Remember orange? Look at this orange fruit. How do we know it is an orange? | Coller unha laranxa de mentira, tocala e ulila | Coger una naranja de mentira, tocarla y olerla
+* | We mixed the red and the blue, so the new color is… | Xuntar as mans, remexer e abrilas á espera da resposta | Juntar las manos, remover y abrirlas a la espera de la respuesta
+* | Remember the apple? One apple here, one apple there. Which is heavy? | Facer unha balanza cos brazos: un baixa e o outro sobe | Hacer una balanza con los brazos: uno baja y el otro sube
+* | We put the apple on the scale. What does it tell us? | Pousar unha mazá de mentira na man e baixala | Posar una manzana de mentira en la mano y bajarla
+* | Remember round? What round thing gives us light in the day? | Debuxar un círculo grande e sinalar o ceo | Dibujar un círculo grande y señalar el cielo
+* | Where do we all live? | Facer unha bóla grande cos brazos, coma a Terra | Hacer una bola grande con los brazos, como la Tierra
+* | Big machines make things in this place. What is it? | Xirar os puños un arredor do outro coma unha máquina | Girar los puños uno alrededor del otro como una máquina
+* | Remember green? What is green in the square of Vigo? | Abrir os brazos coma as pólas dunha árbore | Abrir los brazos como las ramas de un árbol
+* | Good morning, traveler! Where are you going today? | Saudar coa man e sinalar lonxe | Saludar con la mano y señalar lejos
+* | Why by plane? | Abrir os brazos coma ás e encoller os ombros | Abrir los brazos como alas y encoger los hombros
+* | Wonderful! Please show your ticket to the officer. | Ensinar un billete de mentira | Enseñar un billete de mentira
+* | Do you remember which vehicle the explorers used when they crossed the wide river? | Tocar a fronte e remar no aire | Tocarse la frente y remar en el aire
+* | Your turn | Sinalar a crianza coa man aberta e esperar | Señalar al niño con la mano abierta y esperar
+* | Thank you | Levar a man ao peito e sorrir | Llevarse la mano al pecho y sonreír
+* | Delicious! | Fregar a barriga e pasar a lingua polos beizos | Frotarse la barriga y relamerse
+* | Roll! / Ball! | Facer rodar unha pelota polo chan coas dúas mans | Hacer rodar una pelota por el suelo con las dos manos
+# ── gestos de bebé en edades mayores: los hace el niño ──
+2_3 | Wake | Espreguizarse e abrir os ollos | Desperezarse y abrir los ojos
+3_4 | Hello, little one! | Agacharse e saudar coa man a un peluche pequeno | Agacharse y saludar con la mano a un peluche pequeño
+3_4 | In my arms | Coller un peluche en brazos | Coger un peluche en brazos
+3_4 | Mummy and me | Sinalar a mamá e despois sinalarse | Señalar a mamá y después señalarse
+3_4 | Pick up baby | Erguer un boneco do chan con coidado | Levantar un muñeco del suelo con cuidado
+3_4 | Safe and sound | Abrazar a quen volve | Abrazar a quien vuelve
+3_4 | Eye to eye | Mirarse aos ollos, un fronte ao outro | Mirarse a los ojos, uno frente al otro
+3_4 | There it is! | Sinalar algo que aparece e sorrir | Señalar algo que aparece y sonreír
+3_4 | Fresh and clean | Cheirar as mans limpas e sorrir | Olerse las manos limpias y sonreír
+3_4 | Up you come! | Tender as mans e axudar a erguerse a un amigo | Tender las manos y ayudar a levantarse a un amigo
+3_4 | Pat-a-cake | Bater palmiñas coas mans dun amigo | Dar palmitas con las manos de un amigo
+3_4 | It's you! | Sinalar o amigo e abrir os brazos | Señalar al amigo y abrir los brazos
+3_4 | Bounce on knee | Facer botar un peluche no xeonllo | Hacer botar un peluche en la rodilla
+3_4 | My turn, your turn | Sinalarse e despois sinalar o outro | Señalarse y después señalar al otro
+3_4 | Your hand in mine | Darlle a man a quen está ao lado | Dar la mano a quien está al lado
+3_4 | Around the fire | Camiñar en círculo e quentar as mans | Caminar en círculo y calentarse las manos
+3_4 | Close to me | Achegar un peluche ao peito | Acercar un peluche al pecho
+3_4 | Warm up hands | Soprar nas mans e fregalas | Soplarse en las manos y frotarlas
+3_4 | Warm as toast | Abrazarse e fregar os brazos ata estar quentiño | Abrazarse y frotarse los brazos hasta estar calentito
+3_4 | Look at the lights | Sinalar as luces unha a unha | Señalar las luces una a una
+3_4 | Rock and sing | Arrolar un peluche cantando | Mecer un peluche cantando
+3_4 | Side to side | Abalar o corpo dun lado a outro | Balancear el cuerpo de un lado a otro
+3_4 | Back and forth | Mover o corpo cara adiante e cara atrás | Mover el cuerpo hacia delante y hacia atrás
+3_4 | Rock to and fro | Arrolar un peluche adiante e atrás | Mecer un peluche adelante y atrás
+3_4 | Dress up | Poñer unha capa e un sombreiro de mentira | Ponerse una capa y un sombrero de mentira
+3_4 | A spoon for you | Ofrecerlle unha culler ao outro | Ofrecer una cuchara al otro
+3_4 | Ball to baby | Rodar a pelota ata un peluche | Rodar la pelota hasta un peluche
+3_4 | Here it comes! | Rodar a pelota cara a un amigo | Rodar la pelota hacia un amigo
+3_4 | Watch the rain | Mirar pola fiestra e baixar os dedos coma a choiva | Mirar por la ventana y bajar los dedos como la lluvia
+3_4 | Out you come | Dar un paso grande para saír da bañeira | Dar un paso grande para salir de la bañera
+3_4 | Sweet-smelling baby | Arrolar un boneco e cheirarlle a cabeza | Mecer un muñeco y olerle la cabeza
+3_4 | Wrap in a towel | Envolverse nunha toalla e abrazarse | Envolverse en una toalla y abrazarse
+3_4 | Hat on, please | Poñer o chapeu | Ponerse el sombrero
+3_4 | In the shade | Poñer a man de teito sobre a cabeza e descansar | Poner la mano de techo sobre la cabeza y descansar
+4_5 | Steady | Quedar quieto e ben firme sobre os dous pés | Quedarse quieto y bien firme sobre los dos pies
+4_5 | Lift | Erguer un bloque por riba da cabeza | Alzar un bloque por encima de la cabeza
+4_5 | Stamp | Pisar forte cun pé e co outro | Pisar fuerte con un pie y con el otro
+4_5 | Laugh | Poñer as mans na barriga e rir alto | Ponerse las manos en la barriga y reír alto
+5_6 | Copy | Repetir o xesto que fai un amigo | Repetir el gesto que hace un amigo
+4_5 | Rule | Erguer un dedo: primeiro escoitamos | Levantar un dedo: primero escuchamos
+4_5 | Sit down | Sentar amodo na cadeira | Sentarse despacio en la silla

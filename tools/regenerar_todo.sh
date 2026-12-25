@@ -4,6 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 tools/vocab_idade.py --aplicar
+python3 tools/curriculo/xestos_das_palabras.py
 python3 tools/gen_gramatica.py
 python3 tools/gen_acopros_0_2.py
 python3 tools/curriculo/contos_de_su_edad.py
