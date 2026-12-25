@@ -32,32 +32,44 @@
     {
      "de": "hello",
      "tipo": "accion",
-     "a": "friend"
+     "a": "friend",
+     "es": "Cuando llega un amigo, le decimos hola.",
+     "gl": "Cando chega un amigo, dicímoslle ola."
     },
     {
      "de": "door",
      "tipo": "partes",
-     "a": "school"
+     "a": "school",
+     "es": "La puerta es la entrada de la escuela.",
+     "gl": "A porta é a entrada da escola."
     },
     {
      "de": "backpack",
      "tipo": "lugar",
-     "a": "school"
+     "a": "school",
+     "es": "Cuelgas tu mochila al entrar en la escuela.",
+     "gl": "Colgas a túa mochila ao entrar na escola."
     },
     {
      "de": "teacher",
      "tipo": "lugar",
-     "a": "school"
+     "a": "school",
+     "es": "La maestra te recibe en la puerta de la escuela.",
+     "gl": "A mestra recíbete na porta da escola."
     },
     {
      "de": "backpack",
      "tipo": "con",
-     "a": "school"
+     "a": "school",
+     "es": "Para ir a la escuela preparamos la mochila.",
+     "gl": "Para ir á escola preparamos a mochila."
     },
     {
      "de": "classroom",
      "tipo": "con",
-     "a": "backpack"
+     "a": "backpack",
+     "es": "En el aula cada mochila tiene su gancho.",
+     "gl": "Na aula cada mochila ten o seu gancho."
     },
     {
      "de": "children",
@@ -83,17 +95,23 @@
     {
      "de": "door",
      "tipo": "accion",
-     "a": "look up"
+     "a": "look up",
+     "es": "Junto a la puerta, vamos a mirar arriba.",
+     "gl": "Xunto á porta, imos mirar arriba."
     },
     {
      "de": "backpack",
      "tipo": "sensacion",
-     "a": "new"
+     "a": "new",
+     "es": "¡Qué mochila tan nueva y bonita!",
+     "gl": "Que mochila tan nova e bonita!"
     },
     {
      "de": "teacher",
      "tipo": "accion",
-     "a": "open"
+     "a": "open",
+     "es": "La maestra va a abrir un cuento grande.",
+     "gl": "A mestra vai abrir un conto grande."
     },
     {
      "de": "classroom",
@@ -1414,27 +1432,37 @@
     {
      "de": "chair",
      "tipo": "lugar",
-     "a": "table"
+     "a": "table",
+     "es": "La silla se arrima despacio a la mesa.",
+     "gl": "A cadeira arrímase amodo á mesa."
     },
     {
      "de": "book",
      "tipo": "lugar",
-     "a": "table"
+     "a": "table",
+     "es": "Dejamos el libro abierto sobre la mesa.",
+     "gl": "Deixamos o libro aberto sobre a mesa."
     },
     {
      "de": "chair",
      "tipo": "accion",
-     "a": "sit"
+     "a": "sit",
+     "es": "La silla sirve para sentarse y descansar.",
+     "gl": "A cadeira serve para sentar e descansar."
     },
     {
      "de": "toy",
      "tipo": "lugar",
-     "a": "table"
+     "a": "table",
+     "es": "Tu juguete te espera encima de la mesa.",
+     "gl": "O teu xoguete agarda por ti enriba da mesa."
     },
     {
      "de": "desk",
      "tipo": "con",
-     "a": "table"
+     "a": "table",
+     "es": "El pupitre es pequeño y la mesa es grande.",
+     "gl": "O pupitre é pequeno e a mesa é grande."
     },
     {
      "de": "eraser",
@@ -1460,12 +1488,16 @@
     {
      "de": "toy",
      "tipo": "accion",
-     "a": "tidy up"
+     "a": "tidy up",
+     "es": "Al terminar de jugar vamos a recoger el juguete.",
+     "gl": "Ao rematar de xogar imos recoller o xoguete."
     },
     {
      "de": "toy",
      "tipo": "sensacion",
-     "a": "safe and sound"
+     "a": "safe and sound",
+     "es": "Tu juguete está en el estante, sano y salvo.",
+     "gl": "O teu xoguete está no estante, san e salvo."
     },
     {
      "de": "book",
@@ -2907,27 +2939,37 @@
     {
      "de": "baby",
      "tipo": "partes",
-     "a": "family"
+     "a": "family",
+     "es": "El bebé es el más pequeño de la familia.",
+     "gl": "O bebé é o máis pequeno da familia."
     },
     {
      "de": "sister",
      "tipo": "partes",
-     "a": "family"
+     "a": "family",
+     "es": "Tu hermana forma parte de la familia.",
+     "gl": "A túa irmá forma parte da familia."
     },
     {
      "de": "brother",
      "tipo": "partes",
-     "a": "family"
+     "a": "family",
+     "es": "Un hermano es alguien muy especial de la familia.",
+     "gl": "Un irmán é alguén moi especial da familia."
     },
     {
      "de": "family",
      "tipo": "lugar",
-     "a": "home"
+     "a": "home",
+     "es": "La familia se junta en casa para merendar.",
+     "gl": "A familia xúntase na casa para merendar."
     },
     {
      "de": "mum",
      "tipo": "con",
-     "a": "family"
+     "a": "family",
+     "es": "Mamá abraza a toda la familia.",
+     "gl": "Mamá abraza toda a familia."
     },
     {
      "de": "dad",
@@ -2939,7 +2981,9 @@
     {
      "de": "grandma",
      "tipo": "con",
-     "a": "mum"
+     "a": "mum",
+     "es": "La abuela es la mamá de papá o mamá.",
+     "gl": "A avoa é a mamá de papá ou mamá."
     },
     {
      "de": "grandpa",
@@ -2958,7 +3002,9 @@
     {
      "de": "grandma",
      "tipo": "sensacion",
-     "a": "gentle"
+     "a": "gentle",
+     "es": "La abuela es cariñosa y te da mimos.",
+     "gl": "A avoa é agarimosa e dáche mimos."
     },
     {
      "de": "river",
@@ -4447,7 +4493,9 @@
     {
      "de": "turn",
      "tipo": "con",
-     "a": "blocks"
+     "a": "blocks",
+     "es": "Vamos a girar los bloques para ver otra cara.",
+     "gl": "Imos xirar os bloques para ver outra cara."
     },
     {
      "de": "ball",
@@ -5855,22 +5903,30 @@
     {
      "de": "head",
      "tipo": "partes",
-     "a": "shoulders"
+     "a": "shoulders",
+     "es": "La cabeza descansa justo encima de los hombros.",
+     "gl": "A cabeza descansa xusto enriba dos ombros."
     },
     {
      "de": "knees",
      "tipo": "partes",
-     "a": "feet"
+     "a": "feet",
+     "es": "Las rodillas están más arriba que los pies.",
+     "gl": "Os xeonllos están máis arriba ca os pés."
     },
     {
      "de": "toes",
      "tipo": "partes",
-     "a": "feet"
+     "a": "feet",
+     "es": "Los dedos de los pies terminan cada pie.",
+     "gl": "Os dedos dos pés están no final dos pés."
     },
     {
      "de": "elbow",
      "tipo": "con",
-     "a": "head"
+     "a": "head",
+     "es": "Tócate la cabeza despacito con un codo.",
+     "gl": "Toca a cabeza amodiño cun cóbado."
     },
     {
      "de": "shoulder",
@@ -5903,17 +5959,23 @@
     {
      "de": "head",
      "tipo": "accion",
-     "a": "pat-a-cake"
+     "a": "pat-a-cake",
+     "es": "Mueve la cabeza mientras jugamos a las palmitas.",
+     "gl": "Move a cabeza mentres xogamos a bater palmiñas."
     },
     {
      "de": "toes",
      "tipo": "tamano",
-     "a": "big"
+     "a": "big",
+     "es": "Algunos dedos de los pies son más grandes.",
+     "gl": "Algúns dedos dos pés son máis grandes."
     },
     {
      "de": "head",
      "tipo": "accion",
-     "a": "touch"
+     "a": "touch",
+     "es": "Con las manos vamos a tocar la cabeza.",
+     "gl": "Coas mans imos tocar a cabeza."
     },
     {
      "de": "elbow",
@@ -6938,17 +7000,23 @@
     {
      "de": "nose",
      "tipo": "accion",
-     "a": "smell"
+     "a": "smell",
+     "es": "Con la nariz podemos oler las flores.",
+     "gl": "Co nariz podemos cheirar as flores."
     },
     {
      "de": "ears",
      "tipo": "partes",
-     "a": "head"
+     "a": "head",
+     "es": "Las orejas están a los lados de la cabeza.",
+     "gl": "As orellas están aos lados da cabeza."
     },
     {
      "de": "mouth",
      "tipo": "partes",
-     "a": "head"
+     "a": "head",
+     "es": "La boca está en la cabeza, bajo la nariz.",
+     "gl": "A boca está na cabeza, baixo o nariz."
     },
     {
      "de": "look",
@@ -8154,27 +8222,37 @@
     {
      "de": "hands",
      "tipo": "partes",
-     "a": "arms"
+     "a": "arms",
+     "es": "Las manos están al final de los brazos.",
+     "gl": "As mans están ao final dos brazos."
     },
     {
      "de": "clap",
      "tipo": "accion",
-     "a": "hands"
+     "a": "hands",
+     "es": "Vamos a aplaudir juntando las dos manos.",
+     "gl": "Imos bater palmas xuntando as dúas mans."
     },
     {
      "de": "jump",
      "tipo": "accion",
-     "a": "legs"
+     "a": "legs",
+     "es": "Para saltar, las piernas se doblan primero.",
+     "gl": "Para chimpar, as pernas dóbranse primeiro."
     },
     {
      "de": "run",
      "tipo": "accion",
-     "a": "legs"
+     "a": "legs",
+     "es": "Al correr, las piernas van muy rápido.",
+     "gl": "Ao correr, as pernas van moi rápido."
     },
     {
      "de": "arm",
      "tipo": "con",
-     "a": "arms"
+     "a": "arms",
+     "es": "Un brazo y otro brazo hacen dos brazos.",
+     "gl": "Un brazo e outro brazo fan dous brazos."
     },
     {
      "de": "hold",
@@ -8200,7 +8278,9 @@
     {
      "de": "legs",
      "tipo": "sensacion",
-     "a": "out of breath"
+     "a": "out of breath",
+     "es": "Tanto mover las piernas te deja sin aliento.",
+     "gl": "Tanto mover as pernas déixate sen alento."
     },
     {
      "de": "arms",
@@ -9545,27 +9625,37 @@
     {
      "de": "music",
      "tipo": "accion",
-     "a": "dance"
+     "a": "dance",
+     "es": "Cuando suena la música nos ponemos a bailar.",
+     "gl": "Cando soa a música poñémonos a bailar."
     },
     {
      "de": "drum",
      "tipo": "partes",
-     "a": "music"
+     "a": "music",
+     "es": "El tambor pone el ritmo a la música.",
+     "gl": "O tambor pon o ritmo á música."
     },
     {
      "de": "fast",
      "tipo": "contrario",
-     "a": "slow"
+     "a": "slow",
+     "es": "Damos palmas rápidas y después muy lentas.",
+     "gl": "Damos palmas rápidas e despois moi lentas."
     },
     {
      "de": "stop",
      "tipo": "contrario",
-     "a": "dance"
+     "a": "dance",
+     "es": "Primero toca bailar y luego toca parar.",
+     "gl": "Primeiro toca bailar e despois toca parar."
     },
     {
      "de": "move",
      "tipo": "con",
-     "a": "dance"
+     "a": "dance",
+     "es": "Para bailar hay que moverse de lado a lado.",
+     "gl": "Para bailar hai que moverse dun lado a outro."
     },
     {
      "de": "singing",
@@ -9591,7 +9681,9 @@
     {
      "de": "drum",
      "tipo": "sensacion",
-     "a": "stiff"
+     "a": "stiff",
+     "es": "El tambor tiene la piel bien tiesa.",
+     "gl": "O tambor ten a pel ben tesa."
     },
     {
      "de": "move",
@@ -10781,22 +10873,30 @@
     {
      "de": "leaf",
      "tipo": "partes",
-     "a": "tree"
+     "a": "tree",
+     "es": "La hoja crece en la rama del árbol.",
+     "gl": "A folla medra na pola da árbore."
     },
     {
      "de": "leaf",
      "tipo": "color",
-     "a": "brown"
+     "a": "brown",
+     "es": "En otoño la hoja se pone marrón.",
+     "gl": "No outono a folla ponse marrón."
     },
     {
      "de": "leaf",
      "tipo": "color",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "Esta hoja de otoño se ha puesto amarilla.",
+     "gl": "Esta folla de outono púxose amarela."
     },
     {
      "de": "wind",
      "tipo": "accion",
-     "a": "leaf"
+     "a": "leaf",
+     "es": "El viento hace bailar a la hoja.",
+     "gl": "O vento fai bailar a folla."
     },
     {
      "de": "fall",
@@ -12001,32 +12101,44 @@
     {
      "de": "fire",
      "tipo": "sensacion",
-     "a": "hot"
+     "a": "hot",
+     "es": "El fuego está caliente: lo miramos de lejos.",
+     "gl": "O lume está quente: mirámolo de lonxe."
     },
     {
      "de": "hot",
      "tipo": "contrario",
-     "a": "cold"
+     "a": "cold",
+     "es": "La sopa está caliente y el helado está frío.",
+     "gl": "A sopa está quente e o xeado está frío."
     },
     {
      "de": "potato",
      "tipo": "lugar",
-     "a": "fire"
+     "a": "fire",
+     "es": "Los mayores asan la patata en el fuego.",
+     "gl": "As persoas adultas asan a pataca no lume."
     },
     {
      "de": "fire",
      "tipo": "partes",
-     "a": "smoke"
+     "a": "smoke",
+     "es": "Del fuego sale humo y lo miramos de lejos.",
+     "gl": "Do lume sae fume e mirámolo de lonxe."
     },
     {
      "de": "autumn",
      "tipo": "con",
-     "a": "fire"
+     "a": "fire",
+     "es": "En otoño miramos el fuego de la chimenea de lejos.",
+     "gl": "No outono miramos o lume da cheminea de lonxe."
     },
     {
      "de": "potato",
      "tipo": "con",
-     "a": "autumn"
+     "a": "autumn",
+     "es": "En otoño se recoge la patata del campo.",
+     "gl": "No outono apáñase a pataca do campo."
     },
     {
      "de": "cook",
@@ -13186,27 +13298,37 @@
     {
      "de": "owl",
      "tipo": "lugar",
-     "a": "night"
+     "a": "night",
+     "es": "El búho abre sus ojos grandes por la noche.",
+     "gl": "O moucho abre os seus ollos grandes pola noite."
     },
     {
      "de": "fox",
      "tipo": "accion",
-     "a": "mouse"
+     "a": "mouse",
+     "es": "El zorro mira al ratón desde lejos.",
+     "gl": "O raposo mira o rato desde lonxe."
     },
     {
      "de": "squirrel",
      "tipo": "lugar",
-     "a": "tree"
+     "a": "tree",
+     "es": "La ardilla sube corriendo por el árbol.",
+     "gl": "O esquío sobe correndo pola árbore."
     },
     {
      "de": "deer",
      "tipo": "tamano",
-     "a": "mouse"
+     "a": "mouse",
+     "es": "El ciervo es enorme al lado del ratón.",
+     "gl": "O cervo é enorme ao lado do rato."
     },
     {
      "de": "forest",
      "tipo": "con",
-     "a": "owl"
+     "a": "owl",
+     "es": "En el bosque se oye cantar al búho.",
+     "gl": "No bosque óese cantar o moucho."
     },
     {
      "de": "rabbit",
@@ -13218,7 +13340,9 @@
     {
      "de": "mouse",
      "tipo": "con",
-     "a": "forest"
+     "a": "forest",
+     "es": "El ratón corre por el bosque entre hojas.",
+     "gl": "O rato corre polo bosque entre follas."
     },
     {
      "de": "lizard",
@@ -13237,7 +13361,9 @@
     {
      "de": "mouse",
      "tipo": "sensacion",
-     "a": "tiny"
+     "a": "tiny",
+     "es": "El ratón es diminuto y muy rápido.",
+     "gl": "O rato é diminuto e moi rápido."
     },
     {
      "de": "forest",
@@ -14596,27 +14722,37 @@
     {
      "de": "potato",
      "tipo": "lugar",
-     "a": "basket"
+     "a": "basket",
+     "es": "Ponemos cada patata dentro de la cesta.",
+     "gl": "Poñemos cada pataca dentro do cesto."
     },
     {
      "de": "corn",
      "tipo": "color",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "Los granos del maíz son de color amarillo.",
+     "gl": "Os grans do millo son de cor amarela."
     },
     {
      "de": "apple",
      "tipo": "color",
-     "a": "red"
+     "a": "red",
+     "es": "Esta manzana tan brillante es roja.",
+     "gl": "Esta mazá tan brillante é vermella."
     },
     {
      "de": "mushroom",
      "tipo": "estacion",
-     "a": "autumn"
+     "a": "autumn",
+     "es": "En otoño asoma la seta entre las hojas.",
+     "gl": "No outono asoma o cogomelo entre as follas."
     },
     {
      "de": "fruit",
      "tipo": "con",
-     "a": "potato"
+     "a": "potato",
+     "es": "La fruta va al frutero y la patata no.",
+     "gl": "A froita vai ao froiteiro e a pataca non."
     },
     {
      "de": "grape",
@@ -14642,7 +14778,9 @@
     {
      "de": "squirrel",
      "tipo": "accion",
-     "a": "pick"
+     "a": "pick",
+     "es": "La ardilla baja a coger una nuez.",
+     "gl": "O esquío baixa a coller unha noz."
     },
     {
      "de": "fruit",
@@ -15992,17 +16130,23 @@
     {
      "de": "snow",
      "tipo": "sensacion",
-     "a": "cold"
+     "a": "cold",
+     "es": "La nieve está fría y se derrite en la mano.",
+     "gl": "A neve está fría e derrétese na man."
     },
     {
      "de": "gloves",
      "tipo": "protege",
-     "a": "cold"
+     "a": "cold",
+     "es": "Con guantes, tus dedos no pasan frío.",
+     "gl": "Con luvas, os teus dedos non pasan frío."
     },
     {
      "de": "hat",
      "tipo": "protege",
-     "a": "cold"
+     "a": "cold",
+     "es": "El gorro tapa tus orejas del frío.",
+     "gl": "O gorro tapa as túas orellas do frío."
     },
     {
      "de": "hood",
@@ -16014,7 +16158,9 @@
     {
      "de": "winter",
      "tipo": "con",
-     "a": "hood"
+     "a": "hood",
+     "es": "En invierno nos ponemos la capucha al salir.",
+     "gl": "No inverno poñemos a carapucha ao saír."
     },
     {
      "de": "jacket",
@@ -16040,7 +16186,9 @@
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "warm up hands"
+     "a": "warm up hands",
+     "es": "Frota las manos para calentar las manos, así.",
+     "gl": "Frega as mans para quentar as mans, así."
     },
     {
      "de": "winter",
@@ -17240,27 +17388,37 @@
     {
      "de": "bell",
      "tipo": "sonido",
-     "a": "loud"
+     "a": "loud",
+     "es": "La campana suena muy fuerte: ¡talán!",
+     "gl": "A campá soa moi forte: talán!"
     },
     {
      "de": "candle",
      "tipo": "partes",
-     "a": "light"
+     "a": "light",
+     "es": "La vela da una luz pequeña y suave.",
+     "gl": "A vela dá unha luz pequena e suave."
     },
     {
      "de": "star",
      "tipo": "partes",
-     "a": "light"
+     "a": "light",
+     "es": "Cada estrella nos manda su luz desde lejos.",
+     "gl": "Cada estrela mándanos a súa luz desde lonxe."
     },
     {
      "de": "lamp",
      "tipo": "con",
-     "a": "bell"
+     "a": "bell",
+     "es": "La lámpara alumbra y la campana suena.",
+     "gl": "A lámpada alumea e a campá soa."
     },
     {
      "de": "ring",
      "tipo": "con",
-     "a": "lamp"
+     "a": "lamp",
+     "es": "Oímos sonar el timbre junto a la lámpara.",
+     "gl": "Oímos soar o timbre xunto á lámpada."
     },
     {
      "de": "silver",
@@ -18525,22 +18683,30 @@
     {
      "de": "sleep",
      "tipo": "lugar",
-     "a": "bed"
+     "a": "bed",
+     "es": "La cama es un buen sitio para dormir.",
+     "gl": "A cama é un bo sitio para durmir."
     },
     {
      "de": "moon",
      "tipo": "lugar",
-     "a": "night"
+     "a": "night",
+     "es": "Por la noche vemos la luna en el cielo.",
+     "gl": "Pola noite vemos a lúa no ceo."
     },
     {
      "de": "teddy",
      "tipo": "lugar",
-     "a": "bed"
+     "a": "bed",
+     "es": "El osito de peluche ya está en la cama.",
+     "gl": "O osiño de peluche xa está na cama."
     },
     {
      "de": "pyjamas",
      "tipo": "accion",
-     "a": "sleep"
+     "a": "sleep",
+     "es": "Nos ponemos el pijama antes de dormir.",
+     "gl": "Poñemos o pixama antes de durmir."
     },
     {
      "de": "bedroom",
@@ -18552,7 +18718,9 @@
     {
      "de": "pyjamas",
      "tipo": "con",
-     "a": "bedroom"
+     "a": "bedroom",
+     "es": "Tu pijama te espera en el dormitorio.",
+     "gl": "O teu pixama agarda por ti no cuarto."
     },
     {
      "de": "cushion",
@@ -18571,12 +18739,16 @@
     {
      "de": "bed",
      "tipo": "sensacion",
-     "a": "cosy"
+     "a": "cosy",
+     "es": "Tu cama es blandita y muy acogedora.",
+     "gl": "A túa cama é mol e moi acolledora."
     },
     {
      "de": "teddy",
      "tipo": "accion",
-     "a": "sleep"
+     "a": "sleep",
+     "es": "El osito de peluche también se va a dormir.",
+     "gl": "O osiño de peluche tamén vai durmir."
     },
     {
      "de": "cosy",
@@ -19839,17 +20011,23 @@
     {
      "de": "balloon",
      "tipo": "partes",
-     "a": "party"
+     "a": "party",
+     "es": "En la fiesta hay globos de colores.",
+     "gl": "Na festa hai globos de cores."
     },
     {
      "de": "cake",
      "tipo": "partes",
-     "a": "party"
+     "a": "party",
+     "es": "La fiesta tiene una tarta con velas.",
+     "gl": "A festa ten un bolo con velas."
     },
     {
      "de": "present",
      "tipo": "partes",
-     "a": "party"
+     "a": "party",
+     "es": "En la fiesta abrimos un regalo con lazo.",
+     "gl": "Na festa abrimos un agasallo con lazo."
     },
     {
      "de": "music",
@@ -19868,27 +20046,37 @@
     {
      "de": "present",
      "tipo": "con",
-     "a": "party"
+     "a": "party",
+     "es": "Llevo un regalo para la fiesta de tu amigo.",
+     "gl": "Levo un agasallo para a festa do teu amigo."
     },
     {
      "de": "balloon",
      "tipo": "con",
-     "a": "party"
+     "a": "party",
+     "es": "Este globo grande adorna nuestra fiesta.",
+     "gl": "Este globo grande adorna a nosa festa."
     },
     {
      "de": "cake",
      "tipo": "accion",
-     "a": "cheer"
+     "a": "cheer",
+     "es": "Con la tarta delante vamos a animar al amigo.",
+     "gl": "Co bolo diante imos animar o amigo."
     },
     {
      "de": "present",
      "tipo": "sensacion",
-     "a": "hidden"
+     "a": "hidden",
+     "es": "El regalo está escondido detrás del sofá.",
+     "gl": "O agasallo está agochado detrás do sofá."
     },
     {
      "de": "party",
      "tipo": "accion",
-     "a": "dance"
+     "a": "dance",
+     "es": "En la fiesta podemos bailar hasta cansarnos.",
+     "gl": "Na festa podemos bailar ata cansar."
     },
     {
      "de": "cheer",
@@ -21110,27 +21298,37 @@
     {
      "de": "socks",
      "tipo": "lugar",
-     "a": "shoe"
+     "a": "shoe",
+     "es": "Los calcetines van dentro de cada zapato.",
+     "gl": "Os calcetíns van dentro de cada zapato."
     },
     {
      "de": "boots",
      "tipo": "protege",
-     "a": "socks"
+     "a": "socks",
+     "es": "Las botas evitan que se mojen tus calcetines.",
+     "gl": "As botas evitan que se mollen os teus calcetíns."
     },
     {
      "de": "coat",
      "tipo": "protege",
-     "a": "cold"
+     "a": "cold",
+     "es": "El abrigo te guarda del frío.",
+     "gl": "O abrigo gárdate do frío."
     },
     {
      "de": "hat",
      "tipo": "partes",
-     "a": "coat"
+     "a": "coat",
+     "es": "Con el abrigo llevas también el gorro.",
+     "gl": "Co abrigo levas tamén o gorro."
     },
     {
      "de": "pyjamas",
      "tipo": "con",
-     "a": "coat"
+     "a": "coat",
+     "es": "El pijama es para casa y el abrigo para fuera.",
+     "gl": "O pixama é para a casa e o abrigo para fóra."
     },
     {
      "de": "dress",
@@ -21163,7 +21361,9 @@
     {
      "de": "coat",
      "tipo": "accion",
-     "a": "wear"
+     "a": "wear",
+     "es": "Hoy conviene llevar puesto el abrigo.",
+     "gl": "Hoxe convén levar posto o abrigo."
     },
     {
      "de": "wear",
@@ -22479,22 +22679,30 @@
     {
      "de": "rain",
      "tipo": "lugar",
-     "a": "cloud"
+     "a": "cloud",
+     "es": "La lluvia cae desde la nube gris.",
+     "gl": "A chuvia cae desde a nube gris."
     },
     {
      "de": "umbrella",
      "tipo": "protege",
-     "a": "rain"
+     "a": "rain",
+     "es": "El paraguas nos tapa de la lluvia.",
+     "gl": "O paraugas tápanos da chuvia."
     },
     {
      "de": "rain",
      "tipo": "sensacion",
-     "a": "wet"
+     "a": "wet",
+     "es": "La lluvia deja la calle muy mojada.",
+     "gl": "A chuvia deixa a rúa moi mollada."
     },
     {
      "de": "boots",
      "tipo": "accion",
-     "a": "puddle"
+     "a": "puddle",
+     "es": "Con botas puedes pisar el charco.",
+     "gl": "Coas botas podes pisar a poza."
     },
     {
      "de": "weather",
@@ -23768,27 +23976,37 @@
     {
      "de": "walk",
      "tipo": "lugar",
-     "a": "park"
+     "a": "park",
+     "es": "Vamos a caminar un ratito por el parque.",
+     "gl": "Imos camiñar un anaquiño polo parque."
     },
     {
      "de": "bike",
      "tipo": "lugar",
-     "a": "street"
+     "a": "street",
+     "es": "Mira, una bici pasa por nuestra calle.",
+     "gl": "Mira, unha bicicleta pasa pola nosa rúa."
     },
     {
      "de": "car",
      "tipo": "lugar",
-     "a": "street"
+     "a": "street",
+     "es": "El coche circula por el medio de la calle.",
+     "gl": "O coche circula polo medio da rúa."
     },
     {
      "de": "dog",
      "tipo": "accion",
-     "a": "walk"
+     "a": "walk",
+     "es": "El perro sale a caminar con su familia.",
+     "gl": "O can sae camiñar coa súa familia."
     },
     {
      "de": "balloon",
      "tipo": "con",
-     "a": "park"
+     "a": "park",
+     "es": "Tu globo sube alto por encima del parque.",
+     "gl": "O teu globo sobe alto por riba do parque."
     },
     {
      "de": "balloon",
@@ -25048,22 +25266,30 @@
     {
      "de": "kitchen",
      "tipo": "partes",
-     "a": "table"
+     "a": "table",
+     "es": "En la cocina hay una mesa para comer.",
+     "gl": "Na cociña hai unha mesa para comer."
     },
     {
      "de": "stairs",
      "tipo": "lugar",
-     "a": "bed"
+     "a": "bed",
+     "es": "Subimos las escaleras y llegamos a la cama.",
+     "gl": "Subimos as escaleiras e chegamos á cama."
     },
     {
      "de": "door",
      "tipo": "partes",
-     "a": "kitchen"
+     "a": "kitchen",
+     "es": "La cocina tiene una puerta para entrar.",
+     "gl": "A cociña ten unha porta para entrar."
     },
     {
      "de": "window",
      "tipo": "partes",
-     "a": "kitchen"
+     "a": "kitchen",
+     "es": "Por la ventana de la cocina entra luz.",
+     "gl": "Pola fiestra da cociña entra luz."
     },
     {
      "de": "living room",
@@ -25096,7 +25322,9 @@
     {
      "de": "sofa",
      "tipo": "sensacion",
-     "a": "comfy"
+     "a": "comfy",
+     "es": "Este sofá es muy cómodo para leer juntos.",
+     "gl": "Este sofá é moi cómodo para ler xuntos."
     },
     {
      "de": "rest",
@@ -26362,27 +26590,37 @@
     {
      "de": "cat",
      "tipo": "necesita",
-     "a": "milk"
+     "a": "milk",
+     "es": "El gato bebe agua, y el gatito toma leche.",
+     "gl": "O gato bebe auga, e o gatiño toma leite."
     },
     {
      "de": "fish",
      "tipo": "lugar",
-     "a": "water"
+     "a": "water",
+     "es": "El pez mueve la cola bajo el agua.",
+     "gl": "O peixe move o rabo baixo a auga."
     },
     {
      "de": "bird",
      "tipo": "accion",
-     "a": "fly"
+     "a": "fly",
+     "es": "El pájaro abre las alas para volar.",
+     "gl": "O paxaro abre as ás para voar."
     },
     {
      "de": "rabbit",
      "tipo": "tamano",
-     "a": "cat"
+     "a": "cat",
+     "es": "El conejo y el gato son animales pequeños.",
+     "gl": "O coello e o gato son animais pequenos."
     },
     {
      "de": "pet",
      "tipo": "con",
-     "a": "cat"
+     "a": "cat",
+     "es": "El gato puede ser una mascota muy tranquila.",
+     "gl": "O gato pode ser unha mascota moi tranquila."
     },
     {
      "de": "kitten",
@@ -26408,12 +26646,16 @@
     {
      "de": "puppy",
      "tipo": "sensacion",
-     "a": "playful"
+     "a": "playful",
+     "es": "El cachorro está juguetón y mueve la cola.",
+     "gl": "O canciño está xoguetón e move o rabo."
     },
     {
      "de": "puppy",
      "tipo": "accion",
-     "a": "feed"
+     "a": "feed",
+     "es": "Vamos a dar de comer al cachorro.",
+     "gl": "Imos dar de comer ao canciño."
     },
     {
      "de": "pet",
@@ -27741,22 +27983,30 @@
     {
      "de": "cow",
      "tipo": "partes",
-     "a": "milk"
+     "a": "milk",
+     "es": "La vaca nos da la leche.",
+     "gl": "A vaca dános o leite."
     },
     {
      "de": "hen",
      "tipo": "partes",
-     "a": "egg"
+     "a": "egg",
+     "es": "La gallina pone un huevo en su nido.",
+     "gl": "A galiña pon un ovo no seu niño."
     },
     {
      "de": "sheep",
      "tipo": "tipo",
-     "a": "cow"
+     "a": "cow",
+     "es": "La oveja y la vaca viven en la granja.",
+     "gl": "A ovella e a vaca viven na granxa."
     },
     {
      "de": "pig",
      "tipo": "tipo",
-     "a": "horse"
+     "a": "horse",
+     "es": "El cerdo y el caballo comen en la granja.",
+     "gl": "O porco e o cabalo comen na granxa."
     },
     {
      "de": "farm",
@@ -27796,7 +28046,9 @@
     {
      "de": "pig",
      "tipo": "sensacion",
-     "a": "hot and sticky"
+     "a": "hot and sticky",
+     "es": "El cerdo está caluroso y húmedo y busca barro.",
+     "gl": "O porco está quente e húmido e busca lama."
     },
     {
      "de": "gallop",
@@ -29100,22 +29352,30 @@
     {
      "de": "lion",
      "tipo": "lugar",
-     "a": "jungle"
+     "a": "jungle",
+     "es": "El león de nuestro cuento vive en la selva.",
+     "gl": "O león do noso conto vive na selva."
     },
     {
      "de": "monkey",
      "tipo": "lugar",
-     "a": "tree"
+     "a": "tree",
+     "es": "El mono se columpia en el árbol.",
+     "gl": "O mono randéase na árbore."
     },
     {
      "de": "elephant",
      "tipo": "tamano",
-     "a": "big"
+     "a": "big",
+     "es": "El elefante es muy grande, más que papá.",
+     "gl": "O elefante é moi grande, máis ca papá."
     },
     {
      "de": "snake",
      "tipo": "accion",
-     "a": "slow"
+     "a": "slow",
+     "es": "La serpiente avanza lenta, haciendo una ese.",
+     "gl": "A serpe avanza lenta, facendo un ese."
     },
     {
      "de": "crocodile",
@@ -29134,7 +29394,9 @@
     {
      "de": "tiger",
      "tipo": "con",
-     "a": "jungle"
+     "a": "jungle",
+     "es": "El tigre se esconde entre las plantas de la selva.",
+     "gl": "O tigre agóchase entre as plantas da selva."
     },
     {
      "de": "snake",
@@ -30401,12 +30663,16 @@
     {
      "de": "mask",
      "tipo": "sensacion",
-     "a": "magic"
+     "a": "magic",
+     "es": "Con esta máscara mágica somos otra persona.",
+     "gl": "Con esta máscara máxica somos outra persoa."
     },
     {
      "de": "monster",
      "tipo": "accion",
-     "a": "dance"
+     "a": "dance",
+     "es": "El monstruo simpático también quiere bailar.",
+     "gl": "O monstro simpático tamén quere bailar."
     },
     {
      "de": "crown",
@@ -31696,12 +31962,16 @@
     {
      "de": "paint",
      "tipo": "color",
-     "a": "red"
+     "a": "red",
+     "es": "Vamos a pintar un corazón de color rojo.",
+     "gl": "Imos pintar un corazón de cor vermella."
     },
     {
      "de": "paint",
      "tipo": "color",
-     "a": "blue"
+     "a": "blue",
+     "es": "Vamos a pintar el mar de azul.",
+     "gl": "Imos pintar o mar de azul."
     },
     {
      "de": "pink",
@@ -31734,22 +32004,30 @@
     {
      "de": "crayon",
      "tipo": "color",
-     "a": "pink"
+     "a": "pink",
+     "es": "Esta cera de colores pinta de rosa.",
+     "gl": "Esta cera de cor pinta de rosa."
     },
     {
      "de": "crayon",
      "tipo": "accion",
-     "a": "draw a shape"
+     "a": "draw a shape",
+     "es": "Con la cera de colores vamos a dibujar una forma.",
+     "gl": "Coa cera de cor imos debuxar unha forma."
     },
     {
      "de": "sun",
      "tipo": "accion",
-     "a": "paint"
+     "a": "paint",
+     "es": "Vamos a pintar un sol muy grande.",
+     "gl": "Imos pintar un sol moi grande."
     },
     {
      "de": "pink",
      "tipo": "con",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "El rosa y el amarillo quedan muy alegres juntos.",
+     "gl": "O rosa e o amarelo quedan moi alegres xuntos."
     },
     {
      "de": "pink",
@@ -32953,22 +33231,30 @@
     {
      "de": "ball",
      "tipo": "tipo",
-     "a": "circle"
+     "a": "circle",
+     "es": "Mira la pelota de frente: parece un círculo.",
+     "gl": "Mira a pelota de fronte: parece un círculo."
     },
     {
      "de": "box",
      "tipo": "tipo",
-     "a": "square"
+     "a": "square",
+     "es": "Cada lado de esta caja es un cuadrado.",
+     "gl": "Cada lado desta caixa é un cadrado."
     },
     {
      "de": "star",
      "tipo": "tipo",
-     "a": "triangle"
+     "a": "triangle",
+     "es": "Las puntas de la estrella parecen un triángulo.",
+     "gl": "As puntas da estrela parecen un triángulo."
     },
     {
      "de": "circle",
      "tipo": "contrario",
-     "a": "square"
+     "a": "square",
+     "es": "El círculo rueda y el cuadrado se queda quieto.",
+     "gl": "O círculo roda e o cadrado queda quieto."
     },
     {
      "de": "long",
@@ -32980,7 +33266,9 @@
     {
      "de": "short",
      "tipo": "con",
-     "a": "line"
+     "a": "line",
+     "es": "Trazamos una línea y ponemos un bloque bajo.",
+     "gl": "Trazamos unha liña e poñemos un bloque baixo."
     },
     {
      "de": "draw",
@@ -34394,32 +34682,44 @@
     {
      "de": "apple",
      "tipo": "lugar",
-     "a": "plate"
+     "a": "plate",
+     "es": "Dejamos la manzana lavada en el plato.",
+     "gl": "Deixamos a mazá lavada no prato."
     },
     {
      "de": "banana",
      "tipo": "color",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "El plátano maduro tiene la piel amarilla.",
+     "gl": "O plátano maduro ten a pel amarela."
     },
     {
      "de": "lemon",
      "tipo": "color",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "Mira qué amarillo está este limón.",
+     "gl": "Mira que amarelo está este limón."
     },
     {
      "de": "orange",
      "tipo": "tipo",
-     "a": "lemon"
+     "a": "lemon",
+     "es": "La naranja y el limón son frutas con gajos.",
+     "gl": "A laranxa e o limón son froitas con gallos."
     },
     {
      "de": "pear",
      "tipo": "con",
-     "a": "apple"
+     "a": "apple",
+     "es": "Ponemos una pera al lado de la manzana.",
+     "gl": "Poñemos unha pera ao lado da mazá."
     },
     {
      "de": "lime",
      "tipo": "con",
-     "a": "pear"
+     "a": "pear",
+     "es": "La lima es verde y la pera también puede serlo.",
+     "gl": "A lima é verde e a pera tamén pode selo."
     },
     {
      "de": "mango",
@@ -35870,32 +36170,44 @@
     {
      "de": "drum",
      "tipo": "sonido",
-     "a": "loud"
+     "a": "loud",
+     "es": "Cuando tocas el tambor, suena fuerte.",
+     "gl": "Cando tocas o tambor, soa forte."
     },
     {
      "de": "piano",
      "tipo": "sonido",
-     "a": "quiet"
+     "a": "quiet",
+     "es": "El piano también puede sonar callado, muy suave.",
+     "gl": "O piano tamén pode soar calado, moi suave."
     },
     {
      "de": "loud",
      "tipo": "contrario",
-     "a": "quiet"
+     "a": "quiet",
+     "es": "Ahora un sonido fuerte, y ahora estamos callados.",
+     "gl": "Agora un son forte, e agora estamos calados."
     },
     {
      "de": "guitar",
      "tipo": "tipo",
-     "a": "piano"
+     "a": "piano",
+     "es": "La guitarra y el piano hacen música.",
+     "gl": "A guitarra e o piano fan música."
     },
     {
      "de": "piano",
      "tipo": "con",
-     "a": "drum"
+     "a": "drum",
+     "es": "El piano canta y el tambor lleva el ritmo.",
+     "gl": "O piano canta e o tambor leva o ritmo."
     },
     {
      "de": "guitar",
      "tipo": "con",
-     "a": "piano"
+     "a": "piano",
+     "es": "Con la guitarra y el piano hacemos un concierto.",
+     "gl": "Coa guitarra e o piano facemos un concerto."
     },
     {
      "de": "noise",
@@ -37089,22 +37401,30 @@
     {
      "de": "rain",
      "tipo": "lugar",
-     "a": "cloud"
+     "a": "cloud",
+     "es": "La lluvia cae desde la nube gris.",
+     "gl": "A chuvia cae desde a nube gris."
     },
     {
      "de": "rainbow",
      "tipo": "necesita",
-     "a": "sun"
+     "a": "sun",
+     "es": "Para que salga el arcoíris hace falta sol.",
+     "gl": "Para que saia o arco da vella fai falta sol."
     },
     {
      "de": "umbrella",
      "tipo": "protege",
-     "a": "rain"
+     "a": "rain",
+     "es": "El paraguas nos tapa de la lluvia.",
+     "gl": "O paraugas tápanos da chuvia."
     },
     {
      "de": "rainbow",
      "tipo": "con",
-     "a": "sun"
+     "a": "sun",
+     "es": "El arcoíris aparece cuando el sol ilumina las gotas.",
+     "gl": "O arco da vella aparece cando o sol ilumina as pingas."
     },
     {
      "de": "windy",
@@ -38341,22 +38661,30 @@
     {
      "de": "seed",
      "tipo": "necesita",
-     "a": "water"
+     "a": "water",
+     "es": "La semilla bebe agua para despertar.",
+     "gl": "A semente bebe auga para espertar."
     },
     {
      "de": "flower",
      "tipo": "partes",
-     "a": "stem"
+     "a": "stem",
+     "es": "La flor se sostiene sobre su tallo verde.",
+     "gl": "A flor sostense sobre o seu talo verde."
     },
     {
      "de": "seed",
      "tipo": "accion",
-     "a": "grow"
+     "a": "grow",
+     "es": "De una semilla pequeña va a crecer una planta.",
+     "gl": "Dunha semente pequena vai medrar unha planta."
     },
     {
      "de": "plant",
      "tipo": "con",
-     "a": "flower"
+     "a": "flower",
+     "es": "En la planta se ha abierto una flor.",
+     "gl": "Na planta abriuse unha flor."
     },
     {
      "de": "garden",
@@ -39794,27 +40122,37 @@
     {
      "de": "butterfly",
      "tipo": "lugar",
-     "a": "flower"
+     "a": "flower",
+     "es": "La mariposa se posa en la flor.",
+     "gl": "A bolboreta pousa na flor."
     },
     {
      "de": "bee",
      "tipo": "lugar",
-     "a": "flower"
+     "a": "flower",
+     "es": "La abeja se posa en la flor.",
+     "gl": "A abella pousa na flor."
     },
     {
      "de": "snail",
      "tipo": "accion",
-     "a": "slow"
+     "a": "slow",
+     "es": "El caracol va lento con su casa a cuestas.",
+     "gl": "O caracol vai lento coa súa casa ao lombo."
     },
     {
      "de": "worm",
      "tipo": "lugar",
-     "a": "soil"
+     "a": "soil",
+     "es": "La lombriz hace caminitos bajo la tierra.",
+     "gl": "A miñoca fai camiños baixo a terra."
     },
     {
      "de": "creature",
      "tipo": "con",
-     "a": "butterfly"
+     "a": "butterfly",
+     "es": "La mariposa es un bicho con alas de colores.",
+     "gl": "A bolboreta é un bicho con ás de cores."
     },
     {
      "de": "spider",
@@ -39826,17 +40164,23 @@
     {
      "de": "snail",
      "tipo": "con",
-     "a": "creature"
+     "a": "creature",
+     "es": "El caracol es un bicho con concha.",
+     "gl": "O caracol é un bicho con cuncha."
     },
     {
      "de": "butterfly",
      "tipo": "con",
-     "a": "creature"
+     "a": "creature",
+     "es": "Aquel bicho que vuela es una mariposa.",
+     "gl": "Aquel bicho que voa é unha bolboreta."
     },
     {
      "de": "snail",
      "tipo": "accion",
-     "a": "crawl"
+     "a": "crawl",
+     "es": "Vamos a gatear despacio como un caracol.",
+     "gl": "Imos gatear amodiño coma un caracol."
     },
     {
      "de": "snail",
@@ -39848,12 +40192,16 @@
     {
      "de": "creature",
      "tipo": "con",
-     "a": "ant"
+     "a": "ant",
+     "es": "La hormiga es un bicho muy trabajador.",
+     "gl": "A formiga é un bicho moi traballador."
     },
     {
      "de": "creature",
      "tipo": "con",
-     "a": "ladybird"
+     "a": "ladybird",
+     "es": "La mariquita es un bicho con puntos negros.",
+     "gl": "A xoaniña é un bicho con puntos negros."
     },
     {
      "de": "creature",
@@ -41236,27 +41584,37 @@
     {
      "de": "swing",
      "tipo": "lugar",
-     "a": "park"
+     "a": "park",
+     "es": "En el parque hay un sitio para columpiarse.",
+     "gl": "No parque hai un sitio para randearse."
     },
     {
      "de": "slide",
      "tipo": "accion",
-     "a": "down"
+     "a": "down",
+     "es": "Por el tobogán bajamos deslizando hacia abajo.",
+     "gl": "Polo tobogán baixamos escorregando cara abaixo."
     },
     {
      "de": "sand",
      "tipo": "lugar",
-     "a": "park"
+     "a": "park",
+     "es": "En el parque hay arena para jugar.",
+     "gl": "No parque hai area para xogar."
     },
     {
      "de": "bench",
      "tipo": "lugar",
-     "a": "tree"
+     "a": "tree",
+     "es": "El banco espera a la sombra del árbol.",
+     "gl": "O banco agarda á sombra da árbore."
     },
     {
      "de": "playground",
      "tipo": "con",
-     "a": "swing"
+     "a": "swing",
+     "es": "El patio tiene un sitio para columpiarse.",
+     "gl": "O patio ten un sitio para randearse."
     },
     {
      "de": "climb",
@@ -41282,7 +41640,9 @@
     {
      "de": "slide",
      "tipo": "sensacion",
-     "a": "free"
+     "a": "free",
+     "es": "El tobogán está libre: ¡es tu turno!",
+     "gl": "O tobogán está libre: tócache a ti!"
     },
     {
      "de": "slide",
@@ -42570,27 +42930,37 @@
     {
      "de": "soap",
      "tipo": "accion",
-     "a": "wash"
+     "a": "wash",
+     "es": "Con jabón vamos a lavar muy bien.",
+     "gl": "Con xabón imos lavar moi ben."
     },
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "wash"
+     "a": "wash",
+     "es": "Vamos a lavar las manos con espuma.",
+     "gl": "Imos lavar as mans con escuma."
     },
     {
      "de": "towel",
      "tipo": "accion",
-     "a": "dry"
+     "a": "dry",
+     "es": "La toalla te deja bien seco.",
+     "gl": "A toalla déixate ben seco."
     },
     {
      "de": "wash",
      "tipo": "steam",
-     "a": "clean"
+     "a": "clean",
+     "es": "Al lavar el vaso, queda limpio y suena bien.",
+     "gl": "Ao lavar o vaso, queda limpo e soa ben."
     },
     {
      "de": "before",
      "tipo": "con",
-     "a": "soap"
+     "a": "soap",
+     "es": "Antes de comer usamos jabón en las manos.",
+     "gl": "Antes de comer usamos xabón nas mans."
     },
     {
      "de": "after",
@@ -42616,7 +42986,9 @@
     {
      "de": "before",
      "tipo": "con",
-     "a": "water"
+     "a": "water",
+     "es": "Antes de la merienda abrimos el agua.",
+     "gl": "Antes da merenda abrimos a auga."
     },
     {
      "de": "after",
@@ -43895,22 +44267,30 @@
     {
      "de": "bubbles",
      "tipo": "lugar",
-     "a": "bath"
+     "a": "bath",
+     "es": "El baño se llena de burbujas blancas.",
+     "gl": "O baño énchese de burbullas brancas."
     },
     {
      "de": "sponge",
      "tipo": "accion",
-     "a": "wash"
+     "a": "wash",
+     "es": "La esponja ayuda a lavar tu espalda.",
+     "gl": "A esponxa axuda a lavar as túas costas."
     },
     {
      "de": "towel",
      "tipo": "accion",
-     "a": "dry"
+     "a": "dry",
+     "es": "La toalla te deja bien seco.",
+     "gl": "A toalla déixate ben seco."
     },
     {
      "de": "shower",
      "tipo": "con",
-     "a": "bath"
+     "a": "bath",
+     "es": "Para ducharse o tomar un baño usamos agua.",
+     "gl": "Para ducharse ou tomar un baño usamos auga."
     },
     {
      "de": "bathroom",
@@ -45173,7 +45553,9 @@
     {
      "de": "spoon",
      "tipo": "lugar",
-     "a": "plate"
+     "a": "plate",
+     "es": "La cuchara espera al lado del plato.",
+     "gl": "A culler agarda ao lado do prato."
     },
     {
      "de": "milk",
@@ -45185,17 +45567,23 @@
     {
      "de": "bread",
      "tipo": "lugar",
-     "a": "plate"
+     "a": "plate",
+     "es": "El pan está servido en tu plato.",
+     "gl": "O pan está servido no teu prato."
     },
     {
      "de": "spoon",
      "tipo": "accion",
-     "a": "eat"
+     "a": "eat",
+     "es": "Con la cuchara vamos a comer la sopa.",
+     "gl": "Coa culler imos comer a sopa."
     },
     {
      "de": "fork",
      "tipo": "con",
-     "a": "plate"
+     "a": "plate",
+     "es": "El tenedor va junto al plato.",
+     "gl": "O garfo vai xunto ao prato."
     },
     {
      "de": "chopsticks",
@@ -45228,12 +45616,16 @@
     {
      "de": "bread",
      "tipo": "sensacion",
-     "a": "salty"
+     "a": "salty",
+     "es": "Este pan está un poquito salado.",
+     "gl": "Este pan está un pouquiño salgado."
     },
     {
      "de": "bread",
      "tipo": "accion",
-     "a": "eat"
+     "a": "eat",
+     "es": "A la merienda vamos a comer pan.",
+     "gl": "Na merenda imos comer pan."
     },
     {
      "de": "fork",
@@ -46545,17 +46937,23 @@
     {
      "de": "dragon",
      "tipo": "tamano",
-     "a": "giant"
+     "a": "giant",
+     "es": "El dragón del cuento es gigante.",
+     "gl": "O dragón do conto é xigante."
     },
     {
      "de": "dragon",
      "tipo": "partes",
-     "a": "book"
+     "a": "book",
+     "es": "En el libro aparece un dragón verde.",
+     "gl": "No libro aparece un dragón verde."
     },
     {
      "de": "story",
      "tipo": "con",
-     "a": "book"
+     "a": "book",
+     "es": "Abrimos el libro y empieza el cuento.",
+     "gl": "Abrimos o libro e comeza o conto."
     },
     {
      "de": "letter",
@@ -46581,7 +46979,9 @@
     {
      "de": "story",
      "tipo": "sensacion",
-     "a": "great"
+     "a": "great",
+     "es": "¡Qué cuento tan estupendo hemos leído!",
+     "gl": "Que conto tan estupendo lemos!"
     },
     {
      "de": "book",
@@ -46593,7 +46993,9 @@
     {
      "de": "story",
      "tipo": "con",
-     "a": "princess"
+     "a": "princess",
+     "es": "Este cuento tiene una princesa valiente.",
+     "gl": "Este conto ten unha princesa valente."
     },
     {
      "de": "story",
@@ -47834,27 +48236,37 @@
     {
      "de": "boat",
      "tipo": "lugar",
-     "a": "sea"
+     "a": "sea",
+     "es": "El barco navega lejos, por el mar.",
+     "gl": "O barco navega lonxe, polo mar."
     },
     {
      "de": "fish",
      "tipo": "lugar",
-     "a": "sea"
+     "a": "sea",
+     "es": "El pez nada feliz en el mar.",
+     "gl": "O peixe nada feliz no mar."
     },
     {
      "de": "wave",
      "tipo": "partes",
-     "a": "sea"
+     "a": "sea",
+     "es": "Las olas del mar parecen saludar con la mano.",
+     "gl": "As ondas do mar parecen acenar coa man."
     },
     {
      "de": "sea",
      "tipo": "color",
-     "a": "blue"
+     "a": "blue",
+     "es": "Hoy el mar se ve muy azul.",
+     "gl": "Hoxe o mar vese moi azul."
     },
     {
      "de": "ocean",
      "tipo": "con",
-     "a": "sea"
+     "a": "sea",
+     "es": "El océano es un mar grandísimo.",
+     "gl": "O océano é un mar grandísimo."
     },
     {
      "de": "swimsuit",
@@ -49345,27 +49757,37 @@
     {
      "de": "shell",
      "tipo": "lugar",
-     "a": "sand"
+     "a": "sand",
+     "es": "La concha brilla sobre la arena.",
+     "gl": "A cuncha brilla sobre a area."
     },
     {
      "de": "spade",
      "tipo": "accion",
-     "a": "sand"
+     "a": "sand",
+     "es": "Con la pala movemos la arena.",
+     "gl": "Coa pa movemos a area."
     },
     {
      "de": "bucket",
      "tipo": "contiene",
-     "a": "sand"
+     "a": "sand",
+     "es": "Tu cubo está lleno de arena fina.",
+     "gl": "O teu balde está cheo de area fina."
     },
     {
      "de": "hat",
      "tipo": "protege",
-     "a": "sun"
+     "a": "sun",
+     "es": "El gorro te da sombra bajo el sol.",
+     "gl": "O gorro dáche sombra baixo o sol."
     },
     {
      "de": "castle",
      "tipo": "con",
-     "a": "sand"
+     "a": "sand",
+     "es": "Hacemos un castillo con arena mojada.",
+     "gl": "Facemos un castelo con area mollada."
     },
     {
      "de": "hole",
@@ -49391,22 +49813,30 @@
     {
      "de": "spade",
      "tipo": "accion",
-     "a": "dig a hole"
+     "a": "dig a hole",
+     "es": "Con la pala vamos a cavar un agujero.",
+     "gl": "Coa pa imos cavar un burato."
     },
     {
      "de": "sand",
      "tipo": "sensacion",
-     "a": "sandy"
+     "a": "sandy",
+     "es": "La arena se pega y deja los pies arenosos.",
+     "gl": "A area pégase e deixa os pés areentos."
     },
     {
      "de": "spade",
      "tipo": "accion",
-     "a": "dig"
+     "a": "dig",
+     "es": "La pala sirve para cavar en la playa.",
+     "gl": "A pa serve para cavar na praia."
     },
     {
      "de": "castle",
      "tipo": "con",
-     "a": "crab"
+     "a": "crab",
+     "es": "Un cangrejo pasea cerca de nuestro castillo.",
+     "gl": "Un cangrexo pasea preto do noso castelo."
     },
     {
      "de": "castle",
@@ -50943,22 +51373,30 @@
     {
      "de": "whale",
      "tipo": "tamano",
-     "a": "big"
+     "a": "big",
+     "es": "La ballena es muy grande, como un autobús.",
+     "gl": "A balea é moi grande, coma un autobús."
     },
     {
      "de": "octopus",
      "tipo": "lugar",
-     "a": "sea"
+     "a": "sea",
+     "es": "El pulpo se esconde en el fondo del mar.",
+     "gl": "O polbo agóchase no fondo do mar."
     },
     {
      "de": "starfish",
      "tipo": "lugar",
-     "a": "sand"
+     "a": "sand",
+     "es": "La estrella de mar descansa sobre la arena.",
+     "gl": "A estrela de mar descansa sobre a area."
     },
     {
      "de": "octopus",
      "tipo": "con",
-     "a": "fish"
+     "a": "fish",
+     "es": "El pulpo saluda a un pez que pasa.",
+     "gl": "O polbo saúda un peixe que pasa."
     },
     {
      "de": "whale",
@@ -50984,7 +51422,9 @@
     {
      "de": "octopus",
      "tipo": "con",
-     "a": "shell"
+     "a": "shell",
+     "es": "El pulpo se esconde detrás de una concha.",
+     "gl": "O polbo agóchase detrás dunha cuncha."
     },
     {
      "de": "octopus",
@@ -52369,22 +52809,30 @@
     {
      "de": "sun",
      "tipo": "estacion",
-     "a": "summer"
+     "a": "summer",
+     "es": "En verano el sol se acuesta muy tarde.",
+     "gl": "No verán o sol déitase moi tarde."
     },
     {
      "de": "hat",
      "tipo": "protege",
-     "a": "sun"
+     "a": "sun",
+     "es": "El gorro te da sombra bajo el sol.",
+     "gl": "O gorro dáche sombra baixo o sol."
     },
     {
      "de": "goodbye",
      "tipo": "accion",
-     "a": "friend"
+     "a": "friend",
+     "es": "A cada amigo le decimos adiós.",
+     "gl": "A cada amigo dicímoslle adeus."
     },
     {
      "de": "school",
      "tipo": "contrario",
-     "a": "summer"
+     "a": "summer",
+     "es": "En verano la escuela descansa.",
+     "gl": "No verán a escola descansa."
     },
     {
      "de": "holiday",
@@ -52396,7 +52844,9 @@
     {
      "de": "goodbye",
      "tipo": "con",
-     "a": "holiday"
+     "a": "holiday",
+     "es": "Decimos adiós porque empiezan las vacaciones.",
+     "gl": "Dicimos adeus porque comezan as vacacións."
     },
     {
      "de": "trip",
@@ -52422,17 +52872,23 @@
     {
      "de": "postcard",
      "tipo": "accion",
-     "a": "give a card"
+     "a": "give a card",
+     "es": "Con esta postal de viaje puedes dar una tarjeta.",
+     "gl": "Con esta postal de viaxe podes dar unha tarxeta."
     },
     {
      "de": "friend",
      "tipo": "sensacion",
-     "a": "grateful"
+     "a": "grateful",
+     "es": "Tu amigo está agradecido por tu ayuda.",
+     "gl": "O teu amigo está agradecido pola túa axuda."
     },
     {
      "de": "friend",
      "tipo": "accion",
-     "a": "smile"
+     "a": "smile",
+     "es": "A un amigo da gusto sonreír.",
+     "gl": "A un amigo dá gusto sorrirlle."
     },
     {
      "de": "give a card",

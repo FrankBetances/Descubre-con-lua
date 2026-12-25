@@ -16,6 +16,17 @@ cada edad falla si:
   - una conexión de lunes a jueves es «con» el centro: ir con el centro no es
     una conexión.
 
+O-20261216-2, las conexiones entre palabras de 2 a 6 años (la app, sin frase,
+montaba «Balloon ten Party»):
+  - falla si una conexión no tiene es y gl, o si su frase lleva la palabra
+    inglesa sin traducir (salvo que se escriba igual en es o en gl);
+  - en las escritas en tools/escenas/conexiones_escritas.txt falla además si la
+    frase no tiene de 4 a 11 palabras, si no nombra las dos palabras (por raíz)
+    o si un mismo molde sale en más de TOPE_MOLDE.
+Las frases de nucleo_<curso>.txt y dias_<curso>.txt no pasan por este último
+grupo: muchas nombran la cosa con otra palabra («bici», «peluche»).
+Cada ejecución comprueba antes que la guarda salta con ejemplos malos.
+
     python3 tools/check_escenas_sin_plantilla.py [curso_5_6 …]
 """
 from __future__ import annotations
@@ -24,6 +35,7 @@ import collections
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -33,6 +45,121 @@ ESC = RAIZ / "assets/content/escenas"
 CURSOS = ["curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
 TOPE_MOLDE = 12
 MOLDE_DIALOGO = re.compile(r"va con\.\.\.|^Acción: |Qué va con eso|^Mira: .*¿Qué (hacemos|tiene|hay ahí|necesita)\?$")
+
+
+ESCRITAS = RAIZ / "tools/escenas/conexiones_escritas.txt"
+VACIAS = frozenset("de del da do dos das la el los las o a os as un una unha con coa co en na no al ao lo".split())
+# Excepciones: formas que la raíz no alcanza.
+FORMAS = {
+    "san": {"sa", "sas", "sans"},  # gl: «sa» es el femenino de «san»
+    "oco": {"oca", "ocos", "ocas"},  # gl: raíz de tres letras, femenino de «oco»
+}
+HOMOGRAFAS = frozenset({"plan"})  # también es palabra castellana y gallega
+# La frase enseña una rima inglesa (cat, hat): el inglés va a propósito.
+INGLES_A_PROPOSITO = frozenset({("cat and hat rhyme", "accion", "hat")})
+
+
+def palabras_de(t: str) -> list[str]:
+    llano = unicodedata.normalize("NFD", t.lower().replace("ñ", "#"))
+    return re.findall(r"[a-z#]+", "".join(c for c in llano if unicodedata.category(c) != "Mn"))
+
+
+def raiz(w: str) -> str:
+    m = re.match(r"(.{2,}?)(ar|er|ir)(se)?$", w)
+    if m and len(w) > 3:
+        return m.group(1)
+    return w if len(w) <= 3 else w[:-1] if len(w) <= 5 else w[:-2]
+
+
+def _es_forma(t: str, w: str) -> bool:
+    return t == w or t in FORMAS.get(w, ()) or (len(raiz(w)) >= 3 and t.startswith(raiz(w)))
+
+
+def nombradas(frase: str, significado: str) -> set[str]:
+    """Las palabras de la frase que dicen el significado; vacío si no lo dice.
+    «Amigo, amiga» vale con una de las dos; «Fuerte (sonido)» es «fuerte»."""
+    dichas = palabras_de(frase)
+    out: set[str] = set()
+    for alt in re.sub(r"\(.*?\)", "", significado).split(","):
+        ws = [w for w in palabras_de(alt) if w not in VACIAS] or palabras_de(alt)
+        hay = [{t for t in dichas if _es_forma(t, w)} for w in ws]
+        if ws and all(hay):
+            out |= set().union(*hay)
+    return out
+
+
+def sin_traducir(frase: str, en: str, significado: str) -> bool:
+    patron = rf"\b{re.escape(en.lower().strip(' !?.,'))}\b"
+    return bool(re.search(patron, frase.lower())) and not re.search(patron, significado.lower())
+
+
+def revisar_frase(c: dict, palabras: dict, escrita: bool) -> list[str]:
+    """Lo que le falla a una conexión."""
+    nome = f"{c['de']} | {c['tipo']} | {c['a']}"
+    if not (c.get("es") and c.get("gl")):
+        return [f"{nome}: sin frase es y gl"]
+    out = []
+    for lg in ("es", "gl"):
+        frase = c[lg]
+        for k in (c["de"], c["a"]):
+            sig = palabras[k]["significado"][lg]
+            en = palabras[k]["en"]
+            if (en.lower() not in HOMOGRAFAS and (c["de"], c["tipo"], c["a"]) not in INGLES_A_PROPOSITO
+                    and sin_traducir(frase, en, sig)):
+                out.append(f"{nome} ({lg}): «{palabras[k]['en']}» sin traducir en «{frase}»")
+            if escrita and not nombradas(frase, sig):
+                out.append(f"{nome} ({lg}): no nombra «{sig}» en «{frase}»")
+        if escrita and not 4 <= len(palabras_de(frase)) <= 11:
+            out.append(f"{nome} ({lg}): {len(palabras_de(frase))} palabras, van de 4 a 11: «{frase}»")
+    return out
+
+
+def molde_frase(c: dict, palabras: dict, lg: str) -> str:
+    dichas = set().union(*(nombradas(c[lg], palabras[k]["significado"][lg]) for k in (c["de"], c["a"])))
+    return " ".join("_" if t in dichas else t for t in palabras_de(c[lg]))
+
+
+def moldes_repetidos(frases: list[tuple[dict, dict]]) -> list[str]:
+    out = []
+    for lg in ("es", "gl"):
+        n: collections.Counter = collections.Counter(molde_frase(c, p, lg) for c, p in frases)
+        out += [f"{k} conexiones ({lg}) con el mismo molde: {m}" for m, k in n.most_common() if k > TOPE_MOLDE]
+    return out
+
+
+def revisar_conexiones(cursos: list[str]) -> tuple[list[str], int]:
+    escritas = set()
+    for l in ESCRITAS.read_text(encoding="utf-8").splitlines():
+        if l.strip() and not l.startswith("#"):
+            escritas.add(tuple(x.strip() for x in l.split("|")))
+    fallos: dict[str, None] = {}
+    unicas: dict[tuple, tuple[dict, dict]] = {}
+    total = 0
+    for curso in cursos:
+        d = json.loads((ESC / f"escenas_{curso}.json").read_text(encoding="utf-8"))
+        for e in d["escenas"]:
+            for c in [*e["conexiones"], *(c for dia in e.get("dias", []) for c in dia["conexiones"])]:
+                total += 1
+                k = (c["de"], c["tipo"], c["a"], c.get("es"), c.get("gl"))
+                mia = k in escritas
+                for f in revisar_frase(c, e["palabras"], mia):
+                    fallos[f"{curso}: {f}"] = None
+                if mia:
+                    unicas[k] = (c, e["palabras"])
+    return list(fallos) + moldes_repetidos(list(unicas.values())), total
+
+
+def probar_guarda() -> None:
+    """La guarda salta con lo que tiene que parar."""
+    p = {k: {"en": en, "significado": {"es": es, "gl": gl}} for k, en, es, gl in
+         (("balloon", "Balloon", "Globo", "Globo"), ("party", "Party", "Fiesta", "Festa"))}
+    c = {"de": "balloon", "tipo": "partes", "a": "party"}
+    bien = dict(c, es="En la fiesta hay globos de colores.", gl="Na festa hai globos de cores.")
+    assert not revisar_frase(bien, p, True)
+    for malo in (c, dict(bien, es="Balloon tiene Party y nada más."),
+                 dict(bien, gl="Na casa hai globos de cores."), dict(bien, es="Globo y fiesta.")):
+        assert revisar_frase(malo, p, True), f"la guarda no salta con {malo}"
+    assert moldes_repetidos([(bien, p)] * (TOPE_MOLDE + 1)), "la guarda no salta con un molde repetido"
 
 
 def molde(en: str, palabras: list[str]) -> str:
@@ -79,8 +206,15 @@ def revisar(curso: str) -> tuple[list[str], int]:
 
 
 def main() -> int:
+    probar_guarda()
+    cursos = sys.argv[1:] or CURSOS
+    conex, n_conex = revisar_conexiones(cursos)
+    for f in conex:
+        print("FALLO (O-20261216-2): " + f)
+    if not conex:
+        print(f"OK: {n_conex} conexiones de 2 a 6 años con su frase en es y gl.")
     fallos, total = [], 0
-    for c in sys.argv[1:] or CURSOS:
+    for c in cursos:
         f, n = revisar(c)
         fallos += f
         total += n
@@ -88,7 +222,7 @@ def main() -> int:
         print("FALLO (F-20261222-3): " + f)
     if not fallos:
         print(f"OK: {total} preguntas de lunes a jueves, sin molde y conectando dos palabras.")
-    return 1 if fallos else 0
+    return 1 if fallos or conex else 0
 
 
 if __name__ == "__main__":

@@ -1,0 +1,772 @@
+# Frases de las conexiones entre palabras de las escenas de 2 a 6 años.
+# Una línea por conexión sin frase: de | tipo | a | es | gl
+# de, tipo y a son los de escenas[].conexiones (en inglés) y no se tocan.
+# es y gl: una frase entera, corta (de 4 a 11 palabras), que nombra las dos
+# palabras con su significado y que una persona adulta diría a un niño.
+# Escritas una a una: no se generan con moldes ni juntando trozos.
+# Las aplica tools/gen_escenas.py a las conexiones que siguen sin frase, y las
+# vigila tools/check_escenas_sin_plantilla.py.
+
+# ---- 2 a 3 años ----
+door | partes | school | La puerta es la entrada de la escuela. | A porta é a entrada da escola.
+bag | sensacion | neat | Dentro de la mochila, todo queda muy ordenado. | Dentro da mochila queda todo moi ordenado.
+ball | tamano | big | ¡Qué pelota tan grande para tus brazos! | Que pelota tan grande para os teus brazos!
+boat | steam | ball | En el agua flotan el barco y la pelota. | Na auga flotan o barco e a pelota.
+fun | con | blocks | Jugar con los bloques es muy divertido. | Xogar cos bloques é moi divertido.
+toy | lugar | box | Cada juguete duerme en la caja. | Cada xoguete dorme na caixa.
+blocks | lugar | box | Los bloques vuelven a su caja al terminar. | Os bloques volven á súa caixa ao rematar.
+teddy | lugar | box | El osito de peluche asoma por la caja. | O osiño de peluche asoma pola caixa.
+box | steam | clean | La caja limpia se queda flotando en el agua. | A caixa limpa queda flotando na auga.
+clean | con | cupboard | Guardamos todo limpio dentro del armario. | Gardamos todo limpo dentro do armario.
+hug | accion | friend | Abrazar a un amigo da mucho gusto. | Abrazar un amigo dá moito gusto.
+smile | partes | happy | Al sonreír se te ve muy contento. | Ao sorrir vésete moi contento.
+hands | accion | hello | Las manos se mueven para saludar: ¡hola! | As mans móvense para saudar: ola!
+friend | sensacion | happy | Con un amigo al lado estás contento. | Cun amigo ao lado estás contento.
+jump | accion | legs | Para saltar, las piernas se doblan primero. | Para chimpar, as pernas dóbranse primeiro.
+up | contrario | down | Las manos van arriba y después abajo. | As mans van arriba e despois abaixo.
+feet | partes | legs | Los pies están al final de las piernas. | Os pés están ao final das pernas.
+up | con | jump | Vamos a saltar muy arriba los dos. | Imos chimpar moi arriba os dous.
+legs | sensacion | springy legs | Tus piernas rebotan como piernas de muelle. | As túas pernas rebotan coma pernas de mola.
+wind | accion | boat | El viento empuja el barco de vela. | O vento empurra o barco de vela.
+arms | accion | spin | Abre los brazos y vamos a girar despacito. | Abre os brazos e imos xirar amodiño.
+wheel | sensacion | whirling | Mira la rueda que gira sin parar. | Mira a roda que xira sen parar.
+stop | contrario | go | Ahora toca ir y después toca parar. | Agora toca ir e despois toca parar.
+walk | tipo | slow | Vamos a caminar muy lento, como caracoles. | Imos camiñar moi lento, coma caracois.
+run | contrario | walk | Primero caminar tranquilos y luego correr mucho. | Primeiro camiñar tranquilos e logo correr moito.
+feet | accion | run | Los pies se levantan rápido al correr. | Os pés érguense rápido ao correr.
+feet | sensacion | slow | Pies lentos, pasito a pasito, sin prisa. | Pés lentos, pasiño a pasiño, sen présa.
+shoe | lugar | feet | Cada zapato abraza uno de tus pies. | Cada zapato abraza un dos teus pés.
+dance | con | feet | Para bailar movemos mucho los pies. | Para bailar movemos moito os pés.
+leaf | partes | tree | La hoja crece en la rama del árbol. | A folla medra na pola da árbore.
+leaf | color | brown | En otoño la hoja se pone marrón. | No outono a folla ponse marrón.
+slide | lugar | park | El tobogán del parque nos espera. | O tobogán do parque agarda por nós.
+wind | accion | leaf | El viento hace bailar a la hoja. | O vento fai bailar a folla.
+wind | accion | hat | ¡El viento casi se lleva tu gorro! | O vento case leva o teu gorro!
+wind | sensacion | cold | Hoy sopla un viento frío en la cara. | Hoxe sopra un vento frío na cara.
+kite | con | blow | El aire empieza a soplar y sube la cometa. | O aire comeza a soprar e sobe o papaventos.
+boots | tamano | big | Estas botas son muy grandes para ti. | Estas botas son moi grandes para ti.
+big | contrario | small | Un zapato grande al lado de uno pequeño. | Un zapato grande ao lado dun pequeno.
+boots | lugar | mud | Las botas dejan huellas en el barro. | As botas deixan pegadas na lama.
+fire | sensacion | hot | El fuego está caliente: lo miramos de lejos. | O lume está quente: mirámolo de lonxe.
+hands | sensacion | warm | Juntas, tus manos se quedan calentitas. | Xuntas, as túas mans quedan quentiñas.
+snack | con | fire | La merienda la tomamos lejos del fuego. | A merenda tomámola lonxe do lume.
+smoke | con | snack | El humo sube mientras preparo tu merienda. | O fume sobe mentres preparo a túa merenda.
+rain | lugar | puddle | La lluvia se junta y forma un charco. | A chuvia xúntase e forma unha poza.
+jump | accion | puddle | Con botas vamos a saltar en el charco. | Con botas imos chimpar na poza.
+splash | accion | puddle | Al pisar el charco podemos salpicar mucho. | Ao pisar a poza podemos salpicar moito.
+puddle | sensacion | wet | El charco deja el suelo muy mojado. | A poza deixa o chan moi mollado.
+puddle | con | boots | Para pisar el charco, ponte las botas. | Para pisar a poza, pon as botas.
+rain | lugar | cloud | La lluvia cae desde la nube gris. | A chuvia cae desde a nube gris.
+sun | contrario | rain | Ayer hubo lluvia y hoy brilla el sol. | Onte houbo chuvia e hoxe brilla o sol.
+umbrella | con | cloud | Si viene una nube oscura, llevamos paraguas. | Se vén unha nube escura, levamos paraugas.
+grey | con | cloud | Mira esa nube gris tan redondita. | Mira esa nube gris tan redondiña.
+coat | protege | cold | El abrigo te guarda del frío. | O abrigo gárdate do frío.
+gloves | protege | cold | Con guantes, tus dedos no pasan frío. | Con luvas, os teus dedos non pasan frío.
+hat | protege | cold | El gorro tapa tus orejas del frío. | O gorro tapa as túas orellas do frío.
+cap | con | coat | Cogemos la gorra y el abrigo para salir. | Collemos a gorra e o abrigo para saír.
+scarf | con | cap | Tu bufanda espera colgada junto a la gorra. | A túa bufanda agarda colgada xunto á gorra.
+scarf | sensacion | chunky | Toca esta bufanda, tan gruesa y suave. | Toca esta bufanda, tan grosa e suave.
+cap | con | socks | La gorra va arriba y los calcetines abajo. | A gorra vai arriba e os calcetíns abaixo.
+blanket | sensacion | warm | Debajo de la manta se está calentito. | Debaixo da manta estase quentiño.
+blanket | lugar | bed | La manta está extendida sobre la cama. | A manta está estendida sobre a cama.
+milk | sensacion | hot | La leche está caliente, así que yo la soplo. | O leite está quente, así que eu sóproo.
+bed | lugar | home | Tu cama te espera en casa. | A túa cama agarda por ti na casa.
+room | con | home | Nuestra casa tiene una habitación para descansar. | A nosa casa ten un cuarto para descansar.
+wheels | partes | bus | El autobús rueda sobre sus grandes ruedas. | O autobús roda sobre as súas grandes rodas.
+driver | con | bus | El conductor lleva el autobús por la calle. | O condutor leva o autobús pola rúa.
+bus | sensacion | bumpy ride | En el autobús, ¡menudo viaje con baches! | No autobús, vaia viaxe con saltos!
+fast | contrario | slow | Damos palmas rápidas y después muy lentas. | Damos palmas rápidas e despois moi lentas.
+car | tipo | fast | Ese coche pasa muy rápido por allí. | Ese coche pasa moi rápido por alí.
+run | tipo | fast | Al correr vas cada vez más rápido. | Ao correr vas cada vez máis rápido.
+car | con | fast | ¡Brum! Tu coche de juguete corre rápido. | Brum! O teu coche de xoguete corre rápido.
+car | accion | slow down | En la curva el coche tiene que ir más despacio. | Na curva o coche ten que ir máis amodo.
+fast | con | walk | Podemos caminar despacito o caminar muy rápido. | Podemos camiñar amodiño ou camiñar moi rápido.
+car | lugar | street | El coche circula por el medio de la calle. | O coche circula polo medio da rúa.
+bike | lugar | street | Mira, una bici pasa por nuestra calle. | Mira, unha bicicleta pasa pola nosa rúa.
+bread | lugar | shop | El pan huele muy bien en la tienda. | O pan cheira moi ben na tenda.
+dog | accion | walk | El perro sale a caminar con su familia. | O can sae camiñar coa súa familia.
+shop | con | street | En la calle hay una tienda con luz. | Na rúa hai unha tenda con luz.
+street | sensacion | busy street | Hoy es una calle con mucha gente. | Hoxe é unha rúa con moita xente.
+bread | accion | buy bread | Vamos a comprar pan recién hecho. | Imos mercar pan acabado de facer.
+boat | lugar | sea | El barco navega lejos, por el mar. | O barco navega lonxe, polo mar.
+boat | steam | water | El barco se apoya en el agua y flota. | O barco apóiase na auga e flota.
+boat | sensacion | floating boat | Mira el barco flotante, que no se hunde. | Mira o barco flotante, que non se afunde.
+cat | tipo | mask | Hoy la máscara es de gato: ¡miau! | Hoxe a máscara é de gato: miau!
+furry | con | mask | Esta máscara peluda hace cosquillas en la nariz. | Esta máscara peluda fai cóxegas no nariz.
+furry | con | dog | El perro peludo pide una caricia suave. | O can peludo pide unha caricia suave.
+monkey | lugar | tree | El mono se columpia en el árbol. | O mono randéase na árbore.
+elephant | tamano | big | El elefante es muy grande, más que papá. | O elefante é moi grande, máis ca papá.
+monkey | accion | peer | El mono se esconde y vuelve a asomarse a mirar. | O mono agóchase e volve asomarse a ver.
+tree | sensacion | leafy jungle | Cada árbol forma parte de una selva frondosa. | Cada árbore forma parte dunha selva frondosa.
+ice | sensacion | cold | El hielo está muy frío al tocarlo. | O xeo está moi frío ao tocalo.
+snow | con | polar bear | El oso polar camina sobre la nieve blanca. | O oso polar camiña sobre a neve branca.
+ice | con | polar bear | El oso polar descansa encima del hielo. | O oso polar descansa enriba do xeo.
+drum | partes | music | El tambor pone el ritmo a la música. | O tambor pon o ritmo á música.
+march | accion | parade | En el desfile todos vamos a marchar juntos. | No desfile imos todos marchar xuntos.
+duck | accion | march | El pato parece marchar moviendo la cola. | O pato parece marchar movendo o rabo.
+horse | sensacion | dressed up | ¡Qué caballo tan bien disfrazado para la fiesta! | Que cabalo tan ben disfrazado para a festa!
+ball | tipo | circle | Mira la pelota de frente: parece un círculo. | Mira a pelota de fronte: parece un círculo.
+box | tipo | square | Cada lado de esta caja es un cuadrado. | Cada lado desta caixa é un cadrado.
+star | tipo | triangle | Las puntas de la estrella parecen un triángulo. | As puntas da estrela parecen un triángulo.
+circle | contrario | square | El círculo rueda y el cuadrado se queda quieto. | O círculo roda e o cadrado queda quieto.
+square | con | circle | Ponemos un cuadrado junto a un círculo. | Poñemos un cadrado xunto a un círculo.
+star | accion | trace around | Con el dedo podemos repasar el borde de la estrella. | Co dedo podemos repasar o bordo da estrela.
+strawberry | color | red | La fresa madura es roja y dulce. | O amorodo maduro é vermello e doce.
+orange | tipo | apple | La naranja y la manzana son frutas redondas. | A laranxa e a mazá son froitas redondas.
+lemon | con | apple | En el frutero hay un limón y una manzana. | No froiteiro hai un limón e unha mazá.
+ball | lugar | box | La pelota se esconde dentro de la caja. | A pelota agóchase dentro da caixa.
+blocks | con | box | Sacamos los bloques de la caja, uno a uno. | Sacamos os bloques da caixa, un a un.
+ball | sensacion | hollow | Esta pelota está hueca y pesa poquito. | Esta pelota está oca e pesa pouquiño.
+cake | lugar | plate | La tarta espera sobre el plato grande. | O bolo agarda sobre o prato grande.
+cake | color | red | Esta tarta tiene por encima una fresa roja. | Este bolo ten por riba un amorodo vermello.
+milk | tipo | cake | La tarta lleva leche dentro de la masa. | O bolo leva leite dentro da masa.
+green | tipo | yellow | El verde y el amarillo son colores alegres. | O verde e o amarelo son cores alegres.
+juice | con | cake | Hoy merendamos tarta con un vaso de zumo. | Hoxe merendamos bolo cun vaso de zume.
+flower | lugar | grass | Ha salido una flor entre la hierba. | Saíu unha flor entre a herba.
+bee | lugar | flower | La abeja se posa en la flor. | A abella pousa na flor.
+bird | lugar | tree | El pájaro canta desde lo alto del árbol. | O paxaro canta desde o alto da árbore.
+bird | accion | fly | El pájaro abre las alas para volar. | O paxaro abre as ás para voar.
+wings | partes | bird | El pájaro tiene dos alas para planear. | O paxaro ten dúas ás para planar.
+bird | sensacion | feathered | Ese pájaro emplumado parece muy suave. | Ese paxaro emplumado parece moi suave.
+quiet | contrario | loud | Estamos callados y luego suena algo fuerte. | Estamos calados e logo soa algo forte.
+baby | accion | sleep | El bebé cierra los ojos para dormir. | O bebé pecha os ollos para durmir.
+whisper | tipo | quiet | Al susurrar hablamos casi callados, muy bajito. | Ao musitar falamos case calados, moi baixiño.
+sleep | lugar | bed | La cama es un buen sitio para dormir. | A cama é un bo sitio para durmir.
+baby | sensacion | quiet | El bebé está callado y nos mira. | O bebé está calado e míranos.
+hen | partes | egg | La gallina pone un huevo en su nido. | A galiña pon un ovo no seu niño.
+chick | lugar | egg | El pollito crece dentro del huevo. | O pitiño medra dentro do ovo.
+chick | accion | keep warm | La gallina ayuda al pollito a mantenerse caliente. | A galiña axuda o pitiño a manterse quente.
+soap | accion | wash | Con jabón vamos a lavar muy bien. | Con xabón imos lavar moi ben.
+hands | accion | wash | Vamos a lavar las manos con espuma. | Imos lavar as mans con escuma.
+face | accion | wash | Me toca lavar tu cara con cuidado. | Tócame lavar a túa cara con coidado.
+towel | accion | dry | La toalla te deja bien seco. | A toalla déixate ben seco.
+wash | con | water | Para lavar abrimos un poquito el agua. | Para lavar abrimos un pouquiño a auga.
+teeth | partes | mouth | Los dientes viven dentro de la boca. | Os dentes viven dentro da boca.
+toothbrush | accion | brush | El cepillo de dientes tiene pelitos, como un pincel. | O cepillo de dentes ten peliños, coma un pincel.
+brush | accion | teeth | Con un pincel pintamos unos dientes muy blancos. | Cun pincel pintamos uns dentes moi brancos.
+smile | partes | teeth | Al sonreír asoman tus dientes pequeños. | Ao sorrir asoman os teus dentes pequenos.
+tooth | con | teeth | Un diente, y al lado más dientes. | Un dente, e ao lado máis dentes.
+teeth | sensacion | sparkly teeth | Mira qué dientes brillantes tienes en el espejo. | Mira que dentes brillantes tes no espello.
+splash | accion | water | Con las manos puedes salpicar el agua. | Coas mans podes salpicar a auga.
+water | lugar | cup | El agua espera dentro de tu vaso. | A auga agarda dentro do teu vaso.
+water | sensacion | wet | El agua te deja los dedos mojados. | A auga déixache os dedos mollados.
+duck | lugar | water | El pato nada tranquilo en el agua. | O pato nada tranquilo na auga.
+toy boat | con | water | El barquito de juguete navega sobre el agua. | O barquiño de xoguete navega sobre a auga.
+wash | accion | socks | Toca lavar los calcetines llenos de barro. | Toca lavar os calcetíns cheos de lama.
+wet | contrario | dry | La camiseta estaba mojada y ahora está seca. | A camiseta estaba mollada e agora está seca.
+sun | accion | dry | El sol deja la ropa seca y calentita. | O sol deixa a roupa seca e quentiña.
+towel | tipo | socks | Ponemos a secar la toalla y los calcetines. | Poñemos a secar a toalla e os calcetíns.
+float | contrario | sink | En el lavabo vemos qué cosas pueden flotar. | No lavabo vemos que cousas poden flotar.
+boat | accion | float | El barco sabe flotar sobre las olas. | O barco sabe flotar sobre as ondas.
+fish | lugar | water | El pez mueve la cola bajo el agua. | O peixe move o rabo baixo a auga.
+float | con | boat | Ponemos el barco despacio para verlo flotar. | Poñemos o barco amodo para velo flotar.
+sail | con | float | Para navegar, primero hay que flotar. | Para navegar, primeiro hai que flotar.
+boat | sensacion | choppy | Con el mar picado, el barco baila. | Co mar picado, o barco baila.
+bucket | contiene | sand | Tu cubo está lleno de arena fina. | O teu balde está cheo de area fina.
+spade | accion | sand | Con la pala movemos la arena. | Coa pa movemos a area.
+sand | lugar | sea | La arena llega hasta la orilla del mar. | A area chega ata a beira do mar.
+shell | con | beach | Encontramos una concha paseando por la playa. | Atopamos unha cuncha paseando pola praia.
+crab | lugar | shell | El cangrejo se asoma junto a la concha. | O cangrexo asoma xunto á cuncha.
+starfish | tipo | star | La estrella de mar tiene forma de estrella. | A estrela de mar ten forma de estrela.
+shell | lugar | box | Guardamos la concha en una caja pequeña. | Gardamos a cuncha nunha caixa pequena.
+stone | tipo | shell | La piedra y la concha son de la playa. | A pedra e a cuncha son da praia.
+treasure | con | shell | Esta concha es tu tesoro de hoy. | Esta cuncha é o teu tesouro de hoxe.
+sun | estacion | summer | En verano el sol se acuesta muy tarde. | No verán o sol déitase moi tarde.
+hat | protege | sun | El gorro te da sombra bajo el sol. | O gorro dáche sombra baixo o sol.
+summer | con | bye | ¡Adiós, verano, nos vemos el año que viene! | Adeus, verán, vémonos o ano que vén!
+ice cream | con | bye | Después del helado decimos adiós con la mano. | Despois do xeado dicimos adeus coa man.
+friend | accion | wave goodbye | A tu amigo puedes decir adiós con la mano. | Ao teu amigo podes acenar para despedirte.
+
+# ---- 3 a 4 años ----
+hello | accion | friend | Cuando llega un amigo, le decimos hola. | Cando chega un amigo, dicímoslle ola.
+backpack | lugar | school | Cuelgas tu mochila al entrar en la escuela. | Colgas a túa mochila ao entrar na escola.
+teacher | lugar | school | La maestra te recibe en la puerta de la escuela. | A mestra recíbete na porta da escola.
+backpack | con | school | Para ir a la escuela preparamos la mochila. | Para ir á escola preparamos a mochila.
+classroom | con | backpack | En el aula cada mochila tiene su gancho. | Na aula cada mochila ten o seu gancho.
+door | accion | look up | Junto a la puerta, vamos a mirar arriba. | Xunto á porta, imos mirar arriba.
+backpack | sensacion | new | ¡Qué mochila tan nueva y bonita! | Que mochila tan nova e bonita!
+teacher | accion | open | La maestra va a abrir un cuento grande. | A mestra vai abrir un conto grande.
+chair | lugar | table | La silla se arrima despacio a la mesa. | A cadeira arrímase amodo á mesa.
+book | lugar | table | Dejamos el libro abierto sobre la mesa. | Deixamos o libro aberto sobre a mesa.
+chair | accion | sit | La silla sirve para sentarse y descansar. | A cadeira serve para sentar e descansar.
+toy | lugar | table | Tu juguete te espera encima de la mesa. | O teu xoguete agarda por ti enriba da mesa.
+desk | con | table | El pupitre es pequeño y la mesa es grande. | O pupitre é pequeno e a mesa é grande.
+toy | accion | tidy up | Al terminar de jugar vamos a recoger el juguete. | Ao rematar de xogar imos recoller o xoguete.
+toy | sensacion | safe and sound | Tu juguete está en el estante, sano y salvo. | O teu xoguete está no estante, san e salvo.
+baby | partes | family | El bebé es el más pequeño de la familia. | O bebé é o máis pequeno da familia.
+sister | partes | family | Tu hermana forma parte de la familia. | A túa irmá forma parte da familia.
+brother | partes | family | Un hermano es alguien muy especial de la familia. | Un irmán é alguén moi especial da familia.
+family | lugar | home | La familia se junta en casa para merendar. | A familia xúntase na casa para merendar.
+mum | con | family | Mamá abraza a toda la familia. | Mamá abraza toda a familia.
+grandma | con | mum | La abuela es la mamá de papá o mamá. | A avoa é a mamá de papá ou mamá.
+grandma | sensacion | gentle | La abuela es cariñosa y te da mimos. | A avoa é agarimosa e dáche mimos.
+turn | con | blocks | Vamos a girar los bloques para ver otra cara. | Imos xirar os bloques para ver outra cara.
+head | partes | shoulders | La cabeza descansa justo encima de los hombros. | A cabeza descansa xusto enriba dos ombros.
+knees | partes | feet | Las rodillas están más arriba que los pies. | Os xeonllos están máis arriba ca os pés.
+toes | partes | feet | Los dedos de los pies terminan cada pie. | Os dedos dos pés están no final dos pés.
+elbow | con | head | Tócate la cabeza despacito con un codo. | Toca a cabeza amodiño cun cóbado.
+head | accion | pat-a-cake | Mueve la cabeza mientras jugamos a las palmitas. | Move a cabeza mentres xogamos a bater palmiñas.
+toes | tamano | big | Algunos dedos de los pies son más grandes. | Algúns dedos dos pés son máis grandes.
+head | accion | touch | Con las manos vamos a tocar la cabeza. | Coas mans imos tocar a cabeza.
+nose | accion | smell | Con la nariz podemos oler las flores. | Co nariz podemos cheirar as flores.
+ears | partes | head | Las orejas están a los lados de la cabeza. | As orellas están aos lados da cabeza.
+mouth | partes | head | La boca está en la cabeza, bajo la nariz. | A boca está na cabeza, baixo o nariz.
+hands | partes | arms | Las manos están al final de los brazos. | As mans están ao final dos brazos.
+clap | accion | hands | Vamos a aplaudir juntando las dos manos. | Imos bater palmas xuntando as dúas mans.
+run | accion | legs | Al correr, las piernas van muy rápido. | Ao correr, as pernas van moi rápido.
+arm | con | arms | Un brazo y otro brazo hacen dos brazos. | Un brazo e outro brazo fan dous brazos.
+legs | sensacion | out of breath | Tanto mover las piernas te deja sin aliento. | Tanto mover as pernas déixate sen alento.
+music | accion | dance | Cuando suena la música nos ponemos a bailar. | Cando soa a música poñémonos a bailar.
+stop | contrario | dance | Primero toca bailar y luego toca parar. | Primeiro toca bailar e despois toca parar.
+move | con | dance | Para bailar hay que moverse de lado a lado. | Para bailar hai que moverse dun lado a outro.
+drum | sensacion | stiff | El tambor tiene la piel bien tiesa. | O tambor ten a pel ben tesa.
+leaf | color | yellow | Esta hoja de otoño se ha puesto amarilla. | Esta folla de outono púxose amarela.
+hot | contrario | cold | La sopa está caliente y el helado está frío. | A sopa está quente e o xeado está frío.
+potato | lugar | fire | Los mayores asan la patata en el fuego. | As persoas adultas asan a pataca no lume.
+fire | partes | smoke | Del fuego sale humo y lo miramos de lejos. | Do lume sae fume e mirámolo de lonxe.
+autumn | con | fire | En otoño miramos el fuego de la chimenea de lejos. | No outono miramos o lume da cheminea de lonxe.
+potato | con | autumn | En otoño se recoge la patata del campo. | No outono apáñase a pataca do campo.
+owl | lugar | night | El búho abre sus ojos grandes por la noche. | O moucho abre os seus ollos grandes pola noite.
+fox | accion | mouse | El zorro mira al ratón desde lejos. | O raposo mira o rato desde lonxe.
+squirrel | lugar | tree | La ardilla sube corriendo por el árbol. | O esquío sobe correndo pola árbore.
+deer | tamano | mouse | El ciervo es enorme al lado del ratón. | O cervo é enorme ao lado do rato.
+forest | con | owl | En el bosque se oye cantar al búho. | No bosque óese cantar o moucho.
+mouse | con | forest | El ratón corre por el bosque entre hojas. | O rato corre polo bosque entre follas.
+mouse | sensacion | tiny | El ratón es diminuto y muy rápido. | O rato é diminuto e moi rápido.
+potato | lugar | basket | Ponemos cada patata dentro de la cesta. | Poñemos cada pataca dentro do cesto.
+corn | color | yellow | Los granos del maíz son de color amarillo. | Os grans do millo son de cor amarela.
+apple | color | red | Esta manzana tan brillante es roja. | Esta mazá tan brillante é vermella.
+mushroom | estacion | autumn | En otoño asoma la seta entre las hojas. | No outono asoma o cogomelo entre as follas.
+fruit | con | potato | La fruta va al frutero y la patata no. | A froita vai ao froiteiro e a pataca non.
+squirrel | accion | pick | La ardilla baja a coger una nuez. | O esquío baixa a coller unha noz.
+snow | sensacion | cold | La nieve está fría y se derrite en la mano. | A neve está fría e derrétese na man.
+winter | con | hood | En invierno nos ponemos la capucha al salir. | No inverno poñemos a carapucha ao saír.
+hands | accion | warm up hands | Frota las manos para calentar las manos, así. | Frega as mans para quentar as mans, así.
+bell | sonido | loud | La campana suena muy fuerte: ¡talán! | A campá soa moi forte: talán!
+candle | partes | light | La vela da una luz pequeña y suave. | A vela dá unha luz pequena e suave.
+star | partes | light | Cada estrella nos manda su luz desde lejos. | Cada estrela mándanos a súa luz desde lonxe.
+lamp | con | bell | La lámpara alumbra y la campana suena. | A lámpada alumea e a campá soa.
+ring | con | lamp | Oímos sonar el timbre junto a la lámpara. | Oímos soar o timbre xunto á lámpada.
+moon | lugar | night | Por la noche vemos la luna en el cielo. | Pola noite vemos a lúa no ceo.
+teddy | lugar | bed | El osito de peluche ya está en la cama. | O osiño de peluche xa está na cama.
+pyjamas | accion | sleep | Nos ponemos el pijama antes de dormir. | Poñemos o pixama antes de durmir.
+pyjamas | con | bedroom | Tu pijama te espera en el dormitorio. | O teu pixama agarda por ti no cuarto.
+bed | sensacion | cosy | Tu cama es blandita y muy acogedora. | A túa cama é mol e moi acolledora.
+teddy | accion | sleep | El osito de peluche también se va a dormir. | O osiño de peluche tamén vai durmir.
+balloon | partes | party | En la fiesta hay globos de colores. | Na festa hai globos de cores.
+cake | partes | party | La fiesta tiene una tarta con velas. | A festa ten un bolo con velas.
+present | partes | party | En la fiesta abrimos un regalo con lazo. | Na festa abrimos un agasallo con lazo.
+present | con | party | Llevo un regalo para la fiesta de tu amigo. | Levo un agasallo para a festa do teu amigo.
+balloon | con | party | Este globo grande adorna nuestra fiesta. | Este globo grande adorna a nosa festa.
+cake | accion | cheer | Con la tarta delante vamos a animar al amigo. | Co bolo diante imos animar o amigo.
+present | sensacion | hidden | El regalo está escondido detrás del sofá. | O agasallo está agochado detrás do sofá.
+party | accion | dance | En la fiesta podemos bailar hasta cansarnos. | Na festa podemos bailar ata cansar.
+socks | lugar | shoe | Los calcetines van dentro de cada zapato. | Os calcetíns van dentro de cada zapato.
+boots | protege | socks | Las botas evitan que se mojen tus calcetines. | As botas evitan que se mollen os teus calcetíns.
+hat | partes | coat | Con el abrigo llevas también el gorro. | Co abrigo levas tamén o gorro.
+pyjamas | con | coat | El pijama es para casa y el abrigo para fuera. | O pixama é para a casa e o abrigo para fóra.
+coat | accion | wear | Hoy conviene llevar puesto el abrigo. | Hoxe convén levar posto o abrigo.
+umbrella | protege | rain | El paraguas nos tapa de la lluvia. | O paraugas tápanos da chuvia.
+rain | sensacion | wet | La lluvia deja la calle muy mojada. | A chuvia deixa a rúa moi mollada.
+boots | accion | puddle | Con botas puedes pisar el charco. | Coas botas podes pisar a poza.
+walk | lugar | park | Vamos a caminar un ratito por el parque. | Imos camiñar un anaquiño polo parque.
+balloon | con | park | Tu globo sube alto por encima del parque. | O teu globo sobe alto por riba do parque.
+kitchen | partes | table | En la cocina hay una mesa para comer. | Na cociña hai unha mesa para comer.
+stairs | lugar | bed | Subimos las escaleras y llegamos a la cama. | Subimos as escaleiras e chegamos á cama.
+door | partes | kitchen | La cocina tiene una puerta para entrar. | A cociña ten unha porta para entrar.
+window | partes | kitchen | Por la ventana de la cocina entra luz. | Pola fiestra da cociña entra luz.
+sofa | sensacion | comfy | Este sofá es muy cómodo para leer juntos. | Este sofá é moi cómodo para ler xuntos.
+cat | necesita | milk | El gato bebe agua, y el gatito toma leche. | O gato bebe auga, e o gatiño toma leite.
+rabbit | tamano | cat | El conejo y el gato son animales pequeños. | O coello e o gato son animais pequenos.
+pet | con | cat | El gato puede ser una mascota muy tranquila. | O gato pode ser unha mascota moi tranquila.
+puppy | sensacion | playful | El cachorro está juguetón y mueve la cola. | O canciño está xoguetón e move o rabo.
+puppy | accion | feed | Vamos a dar de comer al cachorro. | Imos dar de comer ao canciño.
+cow | partes | milk | La vaca nos da la leche. | A vaca dános o leite.
+sheep | tipo | cow | La oveja y la vaca viven en la granja. | A ovella e a vaca viven na granxa.
+pig | tipo | horse | El cerdo y el caballo comen en la granja. | O porco e o cabalo comen na granxa.
+pig | sensacion | hot and sticky | El cerdo está caluroso y húmedo y busca barro. | O porco está quente e húmido e busca lama.
+lion | lugar | jungle | El león de nuestro cuento vive en la selva. | O león do noso conto vive na selva.
+snake | accion | slow | La serpiente avanza lenta, haciendo una ese. | A serpe avanza lenta, facendo un ese.
+tiger | con | jungle | El tigre se esconde entre las plantas de la selva. | O tigre agóchase entre as plantas da selva.
+mask | sensacion | magic | Con esta máscara mágica somos otra persona. | Con esta máscara máxica somos outra persoa.
+monster | accion | dance | El monstruo simpático también quiere bailar. | O monstro simpático tamén quere bailar.
+paint | color | red | Vamos a pintar un corazón de color rojo. | Imos pintar un corazón de cor vermella.
+paint | color | blue | Vamos a pintar el mar de azul. | Imos pintar o mar de azul.
+crayon | color | pink | Esta cera de colores pinta de rosa. | Esta cera de cor pinta de rosa.
+crayon | accion | draw a shape | Con la cera de colores vamos a dibujar una forma. | Coa cera de cor imos debuxar unha forma.
+sun | accion | paint | Vamos a pintar un sol muy grande. | Imos pintar un sol moi grande.
+pink | con | yellow | El rosa y el amarillo quedan muy alegres juntos. | O rosa e o amarelo quedan moi alegres xuntos.
+short | con | line | Trazamos una línea y ponemos un bloque bajo. | Trazamos unha liña e poñemos un bloque baixo.
+apple | lugar | plate | Dejamos la manzana lavada en el plato. | Deixamos a mazá lavada no prato.
+banana | color | yellow | El plátano maduro tiene la piel amarilla. | O plátano maduro ten a pel amarela.
+lemon | color | yellow | Mira qué amarillo está este limón. | Mira que amarelo está este limón.
+orange | tipo | lemon | La naranja y el limón son frutas con gajos. | A laranxa e o limón son froitas con gallos.
+pear | con | apple | Ponemos una pera al lado de la manzana. | Poñemos unha pera ao lado da mazá.
+lime | con | pear | La lima es verde y la pera también puede serlo. | A lima é verde e a pera tamén pode selo.
+drum | sonido | loud | Cuando tocas el tambor, suena fuerte. | Cando tocas o tambor, soa forte.
+piano | sonido | quiet | El piano también puede sonar callado, muy suave. | O piano tamén pode soar calado, moi suave.
+loud | contrario | quiet | Ahora un sonido fuerte, y ahora estamos callados. | Agora un son forte, e agora estamos calados.
+guitar | tipo | piano | La guitarra y el piano hacen música. | A guitarra e o piano fan música.
+piano | con | drum | El piano canta y el tambor lleva el ritmo. | O piano canta e o tambor leva o ritmo.
+guitar | con | piano | Con la guitarra y el piano hacemos un concierto. | Coa guitarra e o piano facemos un concerto.
+rainbow | necesita | sun | Para que salga el arcoíris hace falta sol. | Para que saia o arco da vella fai falta sol.
+rainbow | con | sun | El arcoíris aparece cuando el sol ilumina las gotas. | O arco da vella aparece cando o sol ilumina as pingas.
+seed | necesita | water | La semilla bebe agua para despertar. | A semente bebe auga para espertar.
+flower | partes | stem | La flor se sostiene sobre su tallo verde. | A flor sostense sobre o seu talo verde.
+seed | accion | grow | De una semilla pequeña va a crecer una planta. | Dunha semente pequena vai medrar unha planta.
+plant | con | flower | En la planta se ha abierto una flor. | Na planta abriuse unha flor.
+butterfly | lugar | flower | La mariposa se posa en la flor. | A bolboreta pousa na flor.
+snail | accion | slow | El caracol va lento con su casa a cuestas. | O caracol vai lento coa súa casa ao lombo.
+worm | lugar | soil | La lombriz hace caminitos bajo la tierra. | A miñoca fai camiños baixo a terra.
+creature | con | butterfly | La mariposa es un bicho con alas de colores. | A bolboreta é un bicho con ás de cores.
+snail | con | creature | El caracol es un bicho con concha. | O caracol é un bicho con cuncha.
+butterfly | con | creature | Aquel bicho que vuela es una mariposa. | Aquel bicho que voa é unha bolboreta.
+snail | accion | crawl | Vamos a gatear despacio como un caracol. | Imos gatear amodiño coma un caracol.
+creature | con | ant | La hormiga es un bicho muy trabajador. | A formiga é un bicho moi traballador.
+creature | con | ladybird | La mariquita es un bicho con puntos negros. | A xoaniña é un bicho con puntos negros.
+swing | lugar | park | En el parque hay un sitio para columpiarse. | No parque hai un sitio para randearse.
+slide | accion | down | Por el tobogán bajamos deslizando hacia abajo. | Polo tobogán baixamos escorregando cara abaixo.
+sand | lugar | park | En el parque hay arena para jugar. | No parque hai area para xogar.
+bench | lugar | tree | El banco espera a la sombra del árbol. | O banco agarda á sombra da árbore.
+playground | con | swing | El patio tiene un sitio para columpiarse. | O patio ten un sitio para randearse.
+slide | sensacion | free | El tobogán está libre: ¡es tu turno! | O tobogán está libre: tócache a ti!
+wash | steam | clean | Al lavar el vaso, queda limpio y suena bien. | Ao lavar o vaso, queda limpo e soa ben.
+before | con | soap | Antes de comer usamos jabón en las manos. | Antes de comer usamos xabón nas mans.
+before | con | water | Antes de la merienda abrimos el agua. | Antes da merenda abrimos a auga.
+bubbles | lugar | bath | El baño se llena de burbujas blancas. | O baño énchese de burbullas brancas.
+sponge | accion | wash | La esponja ayuda a lavar tu espalda. | A esponxa axuda a lavar as túas costas.
+shower | con | bath | Para ducharse o tomar un baño usamos agua. | Para ducharse ou tomar un baño usamos auga.
+spoon | lugar | plate | La cuchara espera al lado del plato. | A culler agarda ao lado do prato.
+bread | lugar | plate | El pan está servido en tu plato. | O pan está servido no teu prato.
+spoon | accion | eat | Con la cuchara vamos a comer la sopa. | Coa culler imos comer a sopa.
+fork | con | plate | El tenedor va junto al plato. | O garfo vai xunto ao prato.
+bread | sensacion | salty | Este pan está un poquito salado. | Este pan está un pouquiño salgado.
+bread | accion | eat | A la merienda vamos a comer pan. | Na merenda imos comer pan.
+dragon | tamano | giant | El dragón del cuento es gigante. | O dragón do conto é xigante.
+dragon | partes | book | En el libro aparece un dragón verde. | No libro aparece un dragón verde.
+story | con | book | Abrimos el libro y empieza el cuento. | Abrimos o libro e comeza o conto.
+story | sensacion | great | ¡Qué cuento tan estupendo hemos leído! | Que conto tan estupendo lemos!
+story | con | princess | Este cuento tiene una princesa valiente. | Este conto ten unha princesa valente.
+fish | lugar | sea | El pez nada feliz en el mar. | O peixe nada feliz no mar.
+wave | partes | sea | Las olas del mar parecen saludar con la mano. | As ondas do mar parecen acenar coa man.
+sea | color | blue | Hoy el mar se ve muy azul. | Hoxe o mar vese moi azul.
+ocean | con | sea | El océano es un mar grandísimo. | O océano é un mar grandísimo.
+shell | lugar | sand | La concha brilla sobre la arena. | A cuncha brilla sobre a area.
+castle | con | sand | Hacemos un castillo con arena mojada. | Facemos un castelo con area mollada.
+spade | accion | dig a hole | Con la pala vamos a cavar un agujero. | Coa pa imos cavar un burato.
+sand | sensacion | sandy | La arena se pega y deja los pies arenosos. | A area pégase e deixa os pés areentos.
+spade | accion | dig | La pala sirve para cavar en la playa. | A pa serve para cavar na praia.
+castle | con | crab | Un cangrejo pasea cerca de nuestro castillo. | Un cangrexo pasea preto do noso castelo.
+whale | tamano | big | La ballena es muy grande, como un autobús. | A balea é moi grande, coma un autobús.
+octopus | lugar | sea | El pulpo se esconde en el fondo del mar. | O polbo agóchase no fondo do mar.
+starfish | lugar | sand | La estrella de mar descansa sobre la arena. | A estrela de mar descansa sobre a area.
+octopus | con | fish | El pulpo saluda a un pez que pasa. | O polbo saúda un peixe que pasa.
+octopus | con | shell | El pulpo se esconde detrás de una concha. | O polbo agóchase detrás dunha cuncha.
+goodbye | accion | friend | A cada amigo le decimos adiós. | A cada amigo dicímoslle adeus.
+school | contrario | summer | En verano la escuela descansa. | No verán a escola descansa.
+goodbye | con | holiday | Decimos adiós porque empiezan las vacaciones. | Dicimos adeus porque comezan as vacacións.
+postcard | accion | give a card | Con esta postal de viaje puedes dar una tarjeta. | Con esta postal de viaxe podes dar unha tarxeta.
+friend | sensacion | grateful | Tu amigo está agradecido por tu ayuda. | O teu amigo está agradecido pola túa axuda.
+friend | accion | smile | A un amigo da gusto sonreír. | A un amigo dá gusto sorrirlle.
+
+# ---- 4 a 5 años ----
+listen | contrario | quiet | Para escuchar un cuento, a veces estamos callados. | Para escoitar un conto, ás veces estamos calados.
+rule | con | chair | Una norma: la silla se arrima al levantarnos. | Unha norma: a cadeira arrímase ao erguernos.
+rule | sensacion | respectful | Esta norma nos ayuda a ser un grupo respetuoso. | Esta norma axúdanos a ser un grupo respectuoso.
+block | tamano | tall | Un bloque encima de otro hace algo muy alto. | Un bloque enriba doutro fai algo moi alto.
+build | con | yellow | Vamos a construir una torre de color amarillo. | Imos construír unha torre de cor amarela.
+water | accion | wash | El agua nos ayuda a lavar las manos. | A auga axúdanos a lavar as mans.
+towel | steam | water | La toalla bebe el agua y pesa más. | A toalla bebe a auga e pesa máis.
+healthy | con | soap bar | Con la pastilla de jabón cuidamos un cuerpo sano. | Coa pastilla de xabón coidamos un corpo san.
+face | partes | eyes | En tu cara brillan dos ojos curiosos. | Na túa cara brillan dous ollos curiosos.
+face | partes | mouth | La boca está en la parte baja de la cara. | A boca está na parte baixa da cara.
+heart | accion | hug | Al abrazar, tu corazón está muy cerca. | Ao abrazar, o teu corazón está moi preto.
+angry | con | face | Cuando estás enfadado, se te arruga la cara. | Cando estás enfadado, engúrraseche a cara.
+face | sensacion | happy | Se te ve en la cara que estás contento. | Vésete na cara que estás contento.
+ball | accion | catch | Lanzo la pelota y la vas a atrapar. | Lanzo a pelota e vasla atrapar.
+ball | accion | throw | Vamos a lanzar la pelota con las dos manos. | Imos lanzar a pelota coas dúas mans.
+ball | color | red | Nuestra pelota es roja y rebota mucho. | A nosa pelota é vermella e rebota moito.
+fox | color | orange | El zorro tiene el pelo de color naranja. | O raposo ten o pelo de cor laranxa.
+fox | accion | run | El zorro sabe correr muy rápido por el monte. | O raposo sabe correr moi rápido polo monte.
+fox | lugar | forest | El zorro tiene su madriguera en el bosque. | O raposo ten o seu tobo no bosque.
+leg | partes | foot | Al final de cada pierna hay un pie. | Ao final de cada perna hai un pé.
+foot | accion | hop | Levanta un pie y vamos a brincar. | Levanta un pé e imos brincar.
+foot | accion | jump | Para saltar, empujamos el suelo con cada pie. | Para chimpar, empurramos o chan con cada pé.
+jump | contrario | stop | Primero toca saltar y ahora toca parar. | Primeiro toca chimpar e agora toca parar.
+careful | con | foot | Con cuidado, pon el pie en la línea. | Con coidado, pon o pé na liña.
+drum | accion | beat | El tambor marca el compás: pom, pom, pom. | O tambor marca o compás: pom, pom, pom.
+clap | steam | loud | Al aplaudir juntos se oye un ruido muy fuerte. | Ao bater palmas xuntos óese un son moi forte.
+clap pattern | con | drum | El tambor nos ayuda a seguir la serie de palmas. | O tambor axúdanos a seguir a serie de palmas.
+beat | con | clock | El reloj hace tic tac y lleva el compás. | O reloxo fai tic tac e leva o compás.
+heart | sensacion | steady beat | Tu corazón late tranquilo, con un pulso constante. | O teu corazón latexa tranquilo, cun pulso constante.
+tree | partes | leaf | En cada árbol crece alguna hoja nueva. | En cada árbore medra algunha folla nova.
+tree | partes | branch | El árbol estira cada rama hacia el cielo. | A árbore estira cada póla cara ao ceo.
+leaf | color | green | La hoja nueva es de color verde. | A folla nova é de cor verde.
+mountain | con | tree | En la montaña crece un árbol muy viejo. | Na montaña medra unha árbore moi vella.
+wind | steam | leaf | El viento sopla y la hoja sale volando. | O vento sopra e a folla sae voando.
+acorn | lugar | tree | La bellota cuelga del árbol hasta que cae. | A landra colga da árbore ata que cae.
+acorn | con | leaf | Encontramos una bellota debajo de una hoja. | Atopamos unha landra debaixo dunha folla.
+hill | con | acorn | Subimos la colina y vemos una bellota. | Subimos o outeiro e vemos unha landra.
+acorn | accion | gather acorns | Vamos a recoger bellotas, una bellota cada vez. | Imos apañar landras, unha landra cada vez.
+spider | partes | legs | La araña camina con ocho piernas muy finas. | A araña camiña con oito pernas moi finas.
+ant | partes | legs | La hormiga tiene seis piernas y corre mucho. | A formiga ten seis pernas e corre moito.
+snail | lugar | leaf | Un caracol pasea despacio por la hoja. | Un caracol pasea amodo pola folla.
+insect | con | snail | El caracol no es un insecto, no tiene patas. | O caracol non é un insecto, non ten patas.
+mushroom | color | red | Vemos una seta roja: la miramos sin tocar. | Vemos un cogomelo vermello: mirámolo sen tocar.
+mushroom | color | white | Aquella seta blanca la miramos sin tocarla. | Aquel cogomelo branco mirámolo sen tocalo.
+mushroom | lugar | tree | Al pie del árbol ha salido una seta. | Ao pé da árbore saíu un cogomelo.
+ice | steam | water | El hielo se derrite y se convierte en agua. | O xeo derrétese e convértese en auga.
+ice | accion | melt | Al sol, el hielo empieza a derretirse. | Ao sol, o xeo comeza a derreterse.
+snow | color | white | La nieve pinta el monte de color blanco. | A neve pinta o monte de cor branca.
+freeze | con | ice | El agua puede congelarse y hacerse hielo. | A auga pode conxelarse e facerse xeo.
+apple | color | green | Esta manzana es verde y muy crujiente. | Esta mazá é verde e moi renxente.
+apple | lugar | basket | Ponemos una manzana más en la cesta. | Poñemos unha mazá máis no cesto.
+add | con | add one more | Vamos a añadir uno más a la torre. | Imos engadir un máis á torre.
+star | lugar | night | Cada estrella se ve mejor en la noche. | Cada estrela vese mellor na noite.
+light | contrario | dark | Sin luz, el cuarto se queda oscuro. | Sen luz, o cuarto queda escuro.
+star | color | yellow | Dibujamos una estrella grande de color amarillo. | Debuxamos unha estrela grande de cor amarela.
+electricity | con | star | La estrella de luces usa electricidad para brillar. | A estrela de luces usa electricidade para brillar.
+light | accion | light up | La luz pequeña sirve para iluminar el camino. | A luz pequena serve para iluminar o camiño.
+coat | sensacion | warm | Con el abrigo puesto vas muy calentito. | Co abrigo posto vas moi quentiño.
+hat | lugar | coat | Guardamos el gorro en el bolsillo del abrigo. | Gardamos o gorro no peto do abrigo.
+scarf | sensacion | warm | La bufanda deja tu cuello calentito. | A bufanda deixa o teu pescozo quentiño.
+warm | contrario | cold | Fuera hace frío y dentro se está calentito. | Fóra vai frío e dentro estase quentiño.
+give | con | coat hook | Le vamos a dar un abrigo al perchero. | Imos dar un abrigo ao colgadoiro.
+map | partes | street | En el mapa buscamos nuestra calle. | No mapa buscamos a nosa rúa.
+map | partes | park | El parque aparece en verde dentro del mapa. | O parque aparece en verde dentro do mapa.
+tree | lugar | park | En el parque hay un árbol muy grande. | No parque hai unha árbore moi grande.
+street | accion | turn left | Al final de la calle vamos a girar a la izquierda. | Ao final da rúa imos xirar á esquerda.
+street | sensacion | crowded | Hoy la calle está llena de gente. | Hoxe a rúa está chea de xente.
+cardboard box | con | box | La caja de cartón es una caja ligera. | A caixa de cartón é unha caixa lixeira.
+ball | accion | climb over | La pelota quiere pasar por encima del cojín. | A pelota quere pasar por riba do coxín.
+bus | partes | wheel | El autobús tiene una rueda grande y negra. | O autobús ten unha roda grande e negra.
+car | partes | wheel | Cada rueda hace avanzar al coche. | Cada roda fai avanzar o coche.
+go | contrario | stop | Con el verde podemos ir; después toca parar. | Co verde podemos ir; despois toca parar.
+train | tipo | bus | El tren y el autobús llevan mucha gente. | O tren e o autobús levan moita xente.
+taxi | con | bus stop | El taxi pasa junto a la parada del autobús. | O taxi pasa xunto á parada do autobús.
+train | accion | arrive | El tren va a llegar: ¡chu, chu! | O tren vai chegar: chu, chu!
+firefighter | accion | help | El bombero viene a ayudar cuando hace falta. | O bombeiro vén axudar cando fai falta.
+water | contrario | fire | El bombero usa agua para apagar el fuego. | O bombeiro usa auga para apagar o lume.
+farmer | accion | help | Al granjero le podemos ayudar con las zanahorias. | Ao labrego podemos axudalo coas cenorias.
+mechanic | con | firefighter | La mecánica arregla el camión del bombero. | A mecánica arranxa o camión do bombeiro.
+nurse | sensacion | useful | Una enfermera hace un trabajo muy útil. | Unha enfermeira fai un traballo moi útil.
+mask | lugar | face | La máscara se coloca delante de la cara. | A máscara colócase diante da cara.
+mask | partes | eyes | La máscara tiene dos huecos para los ojos. | A máscara ten dous ocos para os ollos.
+mask | color | blue | Mi máscara es azul con estrellas plateadas. | A miña máscara é azul con estrelas prateadas.
+hat | tipo | mask | El gorro y la máscara completan el disfraz. | O gorro e a máscara completan o disfrace.
+face mask | con | mask | La careta es una máscara para jugar. | A careta é unha máscara para xogar.
+actor | accion | take a bow | El actor va a hacer una reverencia: ¡aplausos! | O actor vai facer unha reverencia: aplausos!
+king | partes | crown | El rey lleva una corona en la cabeza. | O rei leva unha coroa na cabeza.
+king | lugar | castle | El rey vive en un castillo de cuento. | O rei vive nun castelo de conto.
+crown | color | yellow | Pintamos la corona de color amarillo brillante. | Pintamos a coroa de cor amarela brillante.
+dragon | tamano | big | Nuestro dragón de papel es muy grande. | O noso dragón de papel é moi grande.
+pirate | con | king | El pirata le enseña un mapa al rey. | O pirata ensínalle un mapa ao rei.
+king | con | pirate | El rey invita a merendar al pirata. | O rei convida o pirata a merendar.
+dragon | accion | fly to the rescue | El dragón amigo va a volar al rescate. | O dragón amigo vai voar ao rescate.
+turn | accion | wait | Antes de girar la ruleta, toca esperar. | Antes de xirar a roleta, toca agardar.
+friend | accion | turn | Tu amigo y tú podéis girar de la mano. | O teu amigo e ti podedes xirar da man.
+ball | accion | turn | Mira la pelota girar por el suelo. | Mira a pelota xirar polo chan.
+win | contrario | stop | Antes de ganar o perder, sabemos parar. | Antes de gañar ou perder, sabemos parar.
+speaking turn | con | turn | El turno de palabra va a girar por el corro. | A quenda de palabra vai xirar polo corro.
+team | sensacion | winning | El equipo celebra que hoy va ganando. | O equipo celebra que hoxe vai gañando.
+puppet | lugar | hands | El títere cobra vida en tus manos. | O monicreque cobra vida nas túas mans.
+puppet | accion | hello | El títere saluda a todos: ¡hola, hola! | O monicreque saúda a todos: ola, ola!
+puppet | tipo | dog | Hoy nuestro títere es un perro juguetón. | Hoxe o noso monicreque é un can xoguetón.
+puppet | tipo | cat | Este títere es un gato que dice miau. | Este monicreque é un gato que fai miau.
+puppet | sensacion | handmade | Este títere está hecho a mano, por nosotros. | Este monicreque está feito a man, por nós.
+lemon | sabor | sour | El limón tiene un sabor muy ácido. | O limón ten un sabor moi acedo.
+sour | contrario | sweet | El limón es ácido y la miel dulce. | O limón é acedo e o mel doce.
+sugar | con | lemon | La limonada lleva limón y un poco de azúcar. | A limonada leva limón e un pouco de azucre.
+mouse | tamano | small | El ratón es pequeño y cabe en cualquier rincón. | O rato é pequeno e cabe en calquera recuncho.
+elephant | color | grey | El elefante tiene la piel de color gris. | O elefante ten a pel de cor gris.
+large | con | elephant | Un elefante es un animal muy grande. | Un elefante é un animal moi grande.
+elephant | accion | show big arms | Imitamos al elefante al mostrar brazos grandes. | Imitamos o elefante ao amosar brazos grandes.
+banana | accion | eat | Pelamos el plátano y lo vamos a comer. | Pelamos o plátano e imos comelo.
+apple | tipo | banana | La manzana y el plátano son dos frutas. | A mazá e o plátano son dúas froitas.
+milk | accion | drink | Vamos a beber un vaso de leche. | Imos beber un vaso de leite.
+vegetable | con | banana | El plátano es fruta y la zanahoria, verdura. | O plátano é froita e a cenoria, verdura.
+fish | lugar | shop | En la tienda hay un pez de colores. | Na tenda hai un peixe de cores.
+cheese | lugar | shop | Compramos un queso en la tienda del barrio. | Mercamos un queixo na tenda do barrio.
+egg | lugar | shop | En la tienda compramos cada huevo con cuidado. | Na tenda mercamos cada ovo con coidado.
+shop window | con | fish | En el escaparate hay un pez de juguete. | No escaparate hai un peixe de xoguete.
+market | sensacion | cheap | En el mercado encontramos fruta a precio barato. | No mercado atopamos froita a prezo barato.
+island | lugar | sea | La isla está rodeada por el mar. | A illa está rodeada polo mar.
+island | partes | sand | La isla tiene una playa de arena blanca. | A illa ten unha praia de area branca.
+island | con | wave | Desde la isla vamos a saludar con la mano. | Desde a illa imos acenar coa man.
+bird | partes | wings | Cada pájaro abre sus alas para volar. | Cada paxaro abre as súas ás para voar.
+bird | partes | feather | El pájaro tiene una pluma de color claro. | O paxaro ten unha pluma de cor clara.
+bird | lugar | sky | El pájaro cruza el cielo sobre la ría. | O paxaro cruza o ceo sobre a ría.
+feather | con | bird | Esta pluma se le cayó a un pájaro. | Esta pluma caeulle a un paxaro.
+bird | sensacion | soaring | Mira el pájaro planeando sin mover las alas. | Mira o paxaro planeando sen mover as ás.
+octopus | partes | legs | El pulpo tiene ocho brazos que parecen piernas. | O polbo ten oito brazos que semellan pernas.
+fish | accion | swim | El pez mueve las aletas para nadar. | O peixe move as aletas para nadar.
+swim down | con | octopus | Vamos a bucear hacia abajo como un pulpo. | Imos mergullarnos coma fai o polbo.
+plant | necesita | water | La planta tiene sed y le damos agua. | A planta ten sede e dámoslle auga.
+plant | necesita | sun | La planta crece mejor cuando le da el sol. | A planta medra mellor cando lle dá o sol.
+plant | partes | flower | En lo alto de la planta nace una flor. | No alto da planta nace unha flor.
+bin | accion | clean | Con la papelera todo queda bien limpio. | Coa papeleira todo queda ben limpo.
+rubbish | con | plant | El desperdicio no va junto a la planta. | O refugallo non vai xunto á planta.
+stone | accion | sink | En el lavabo la piedra baja al fondo. | No lavabo a pedra vai ao fondo.
+stone | peso | heavy | Coge esta piedra: ¡qué pesada es! | Colle esta pedra: que pesada é!
+paper boat | con | boat | El barco de papel imita a un barco grande. | O barco de papel imita un barco grande.
+water | accion | splash | Con las manos vemos el agua salpicar. | Coas mans vemos a auga salpicar.
+water | accion | pour | Vamos a echar el agua muy despacio. | Imos verter a auga moi amodo.
+cup | contiene | water | El vaso está lleno de agua hasta arriba. | O vaso está cheo de auga ata arriba.
+pour | con | water wheel | Al echar agua, la rueda de agua gira. | Ao verter auga, a roda de auga xira.
+pour | con | wave | Vamos a echar agua y saludar con la mano. | Imos verter auga e acenar coa man.
+cloud | accion | rain | La nube gris trae la lluvia. | A nube gris trae a chuvia.
+rain | con | sun | Si hay lluvia y sol, buscamos el arcoíris. | Se hai chuvia e sol, buscamos o arco da vella.
+sun | accion | shadow | El sol dibuja tu sombra en el suelo. | O sol debuxa a túa sombra no chan.
+storm | con | rain boots | Tras la tormenta nos ponemos las botas de lluvia. | Tras a treboada poñemos as botas de choiva.
+cloud | accion | condense | Las gotitas al condensarse forman una nube. | As pinguiñas ao condensarse forman unha nube.
+wave | lugar | sea | Vamos a saludar con la mano al mar. | Imos acenar coa man ao mar.
+waterfall | con | sea urchin | La cascada cae y el erizo de mar descansa. | A fervenza cae e o ourizo de mar descansa.
+boat | accion | paddle across | El barco va a remar al otro lado. | O barco vai remar ao outro lado.
+river bank | sensacion | muddy bank | Mira la orilla del río: es una orilla embarrada. | Mira a beira do río: é unha beira lamacenta.
+rope | lugar | boat | La cuerda está enrollada dentro del barco. | A corda está enrolada dentro do barco.
+mussel | lugar | rope | El mejillón crece agarrado a la cuerda. | O mexillón medra agarrado á corda.
+rope | accion | pull | Vamos a tirar de la cuerda entre todos. | Imos tirar da corda entre todos.
+fisherman | lugar | boat | El pescador sale a la ría en su barco. | O pescador sae á ría no seu barco.
+fishing | con | sea | La pesca se hace en el mar o en el río. | A pesca faise no mar ou no río.
+snow | estacion | tree | En invierno la nieve cubre cada árbol. | No inverno a neve cobre cada árbore.
+flower | estacion | sun | Con más sol, la flor se abre en primavera. | Con máis sol, a flor ábrese na primavera.
+rain | necesita | tree | El árbol bebe la lluvia por las raíces. | A árbore bebe a chuvia polas raíces.
+rain | sensacion | lovely | La lluvia suena preciosa en el tejado. | A chuvia soa preciosa no tellado.
+friend | lugar | school | En la escuela te espera un amigo. | Na escola agarda por ti un amigo.
+tall | tamano | big | Ya estás muy alto, ¡qué grande te veo! | Xa estás moi alto, que grande te vexo!
+school bag | con | school | La mochila del colegio va contigo a la escuela. | A mochila da escola vai contigo á escola.
+friend | tamano | big | Tu amigo también está muy grande este año. | O teu amigo tamén está moi grande este ano.
+sand | lugar | beach | La playa está llena de arena suave. | A praia está chea de area suave.
+sun | protege | hat | Si hace sol, nos ponemos el gorro. | Se vai sol, poñemos o gorro.
+beach | sensacion | breezy evening | Paseamos por la playa en una tarde fresca. | Paseamos pola praia nunha tarde fresca.
+
+# ---- 5 a 6 años ----
+circle | lugar | friend | En el círculo tienes un amigo a cada lado. | No círculo tes un amigo a cada lado.
+turn | accion | listen | Vamos a girar la cabeza para escuchar mejor. | Imos xirar a cabeza para escoitar mellor.
+quiet | necesita | listen | Para escuchar la lluvia nos quedamos callados. | Para escoitar a chuvia quedamos calados.
+friends in a circle | con | circle | Los amigos en círculo dibujan un gran círculo. | Os amigos en círculo debuxan un gran círculo.
+idea | sensacion | thoughtful idea | Antes de contarla, tu idea es una idea pensada. | Antes de contala, a túa idea é unha idea pensada.
+friend | accion | listen | Un buen amigo sabe escuchar con calma. | Un bo amigo sabe escoitar con calma.
+leader | partes | team | El líder es una parte más del equipo. | O líder é unha parte máis do equipo.
+captain | tipo | leader | El capitán hace de líder en el juego. | O capitán fai de líder no xogo.
+together | necesita | team | En equipo, todos juntos podemos con más. | En equipo, todos xuntos podemos con máis.
+leader | con | team | El líder anima a todo su equipo. | O líder anima todo o seu equipo.
+mix | accion | green | Vamos a mezclar pintura hasta que salga verde. | Imos mesturar pintura ata que saia verde.
+green | steam | mix | El verde aparece al mezclar azul con amarillo. | O verde aparece ao mesturar azul con amarelo.
+problem | accion | solve | Pensando juntos vamos a resolver el problema. | Pensando xuntos imos resolver o problema.
+problem | con | idea | Ante un problema, tu idea nos ayuda. | Ante un problema, a túa idea axúdanos.
+problem | con | help | Si hay un problema, te voy a ayudar. | Se hai un problema, voute axudar.
+share | accion | paint | Vamos a compartir los botes para pintar juntos. | Imos compartir os botes para pintar xuntos.
+paint | lugar | plate | Ponemos en el plato un poco para pintar. | Poñemos no prato un pouco para pintar.
+drop | partes | paint | Una gota de color sirve para pintar. | Unha pinga de cor serve para pintar.
+wait | necesita | agree | Para estar de acuerdo, a veces hay que esperar. | Para estar de acordo, ás veces hai que agardar.
+plan | accion | make a deal | Delante del plano vamos a hacer un trato. | Diante do plano imos facer un trato.
+plan | sensacion | agreed | El plano está acordado por todo el equipo. | O plano está acordado por todo o equipo.
+plan | accion | decide | Miramos el plano juntos antes de decidir. | Miramos o plano xuntos antes de decidir.
+mouth | accion | taste | Con la boca podemos saborear cada bocado. | Coa boca podemos saborear cada bocado.
+eyes | steam | torch | Tus ojos siguen la luz de la linterna. | Os teus ollos seguen a luz da lanterna.
+nose | tipo | eyes | La nariz está justo debajo de los ojos. | O nariz está xusto debaixo dos ollos.
+torch | con | eyes | Alumbra con la linterna sin apuntar a los ojos. | Alumea coa lanterna sen apuntar aos ollos.
+sound | con | see | Si oímos un sonido, miramos para ver qué es. | Se oímos un son, miramos para ver que é.
+torch | sensacion | silent room | Con la linterna exploramos una sala en silencio. | Coa lanterna exploramos unha sala en silencio.
+heart | accion | beat | Tu corazón marca su propio compás. | O teu corazón marca o seu propio compás.
+heart | lugar | chest | Pon la mano en el pecho y busca el corazón. | Pon a man no peito e busca o corazón.
+breathe | accion | slow | Vamos a respirar muy lento, como una tortuga. | Imos respirar moi lento, coma unha tartaruga.
+beat fast | con | heart | Después de correr sientes el corazón latir rápido. | Despois de correr sentes o corazón latexar rápido.
+heart | sensacion | racing heart | Tras saltar mucho, tienes el corazón acelerado. | Despois de chimpar moito, tes o corazón acelerado.
+spin | tipo | dance | Una forma de bailar es girar despacio. | Unha forma de bailar é xirar amodo.
+arms | partes | dance | Los brazos dibujan el aire al bailar. | Os brazos debuxan o aire ao bailar.
+shadow | steam | dance | Al bailar ante la lámpara, tu sombra se mueve. | Ao bailar diante da lámpada, a túa sombra móvese.
+muscles | con | dance | Los músculos trabajan mucho cuando te pones a bailar. | Os músculos traballan moito cando te pos a bailar.
+muscles | sensacion | stretchy | Estira los músculos como si fueran de elástico. | Estira os músculos coma se fosen de elástico.
+bed | lugar | sleep | La cama nos espera para dormir tranquilos. | A cama agarda por nós para durmir tranquilos.
+pillow | lugar | bed | La almohada está en la cabecera de la cama. | A almofada está na cabeceira da cama.
+dream | partes | sleep | Un sueño bonito puede llegar al dormir. | Un soño bonito pode chegar ao durmir.
+scale | accion | balance | La balanza se queda quieta al mantener el equilibrio. | A balanza queda quieta ao manter o equilibrio.
+seesaw | tipo | scale | El balancín sube y baja como una balanza. | O balancín sobe e baixa coma unha balanza.
+weight | con | heavy | Ese peso de la balanza es muy pesado. | Ese peso da balanza é moi pesado.
+chestnut | lugar | basket | Cada castaña que encontramos va a la cesta. | Cada castaña que atopamos vai para o cesto.
+acorn | tipo | chestnut | La bellota y la castaña son frutos de otoño. | A landra e a castaña son froitos do outono.
+weigh | accion | heavy | Vamos a pesar la piedra para ver lo pesada que es. | Imos pesar a pedra para ver o pesada que é.
+count | accion | acorn | Vamos a contar despacio cada bellota que cae. | Imos contar amodo cada landra que cae.
+chestnut | sensacion | odd | Sobra una castaña sin pareja: el número es impar. | Sobra unha castaña sen parella: o número é impar.
+basket | accion | weigh | La cesta llena se puede pesar en la báscula. | O cesto cheo pódese pesar na báscula.
+chestnut | lugar | fire | La castaña se asa al fuego, con las personas mayores. | A castaña ásase no lume, coas persoas adultas.
+gloves | protege | hot | Los guantes protegen las manos de algo caliente. | As luvas protexen as mans de algo quente.
+pinecone | con | fire | Una piña seca prende el fuego de los mayores. | Unha piña seca prende o lume das persoas adultas.
+pumpkin | tipo | harvest | La calabaza llega con la cosecha de otoño. | A cabaza chega coa colleita do outono.
+corn | tipo | harvest | El maíz se recoge en la cosecha. | O millo recóllese na colleita.
+basket | contiene | grapes | La cesta viene llena de uvas moradas. | O cesto vén cheo de uvas moradas.
+leaf | estacion | harvest | En la cosecha, la hoja ya cambia de color. | Na colleita, a folla xa cambia de cor.
+nut | con | harvest | En nuestra cosecha hay más de una nuez. | Na nosa colleita hai máis dunha noz.
+pumpkin | sensacion | ripest | Entre tanta calabaza, buscamos el más maduro. | Entre tanta cabaza, buscamos o máis maduro.
+pumpkin | accion | store | La calabaza se puede almacenar muchas semanas. | A cabaza pódese almacenar moitas semanas.
+earth | tipo | planet | La Tierra es el planeta donde vivimos. | A Terra é o planeta onde vivimos.
+moon | accion | orbit | La Luna sigue su órbita alrededor de la Tierra. | A Lúa segue a súa órbita arredor da Terra.
+orbit | lugar | sun | La Tierra dibuja su órbita alrededor del Sol. | A Terra debuxa a súa órbita arredor do Sol.
+moon | sensacion | glowing moon | Hoy la Luna está redonda: ¡qué luna brillante! | Hoxe a Lúa está redonda: que lúa brillante!
+star | lugar | sky | Una estrella parpadea allá arriba en el cielo. | Unha estrela chisca alá arriba no ceo.
+constellation | contiene | star | Cada estrella de la constelación hace un punto del dibujo. | Cada estrela da constelación fai un punto do debuxo.
+star | necesita | night | Para ver una estrella esperamos a la noche. | Para ver unha estrela agardamos a noite.
+comet | lugar | sky | El cometa cruza el cielo con su cola. | O cometa cruza o ceo coa súa cola.
+telescope | accion | star | Con el telescopio miramos una estrella muy lejana. | Co telescopio miramos unha estrela moi afastada.
+constellation | con | star | Unimos estrella con estrella y sale una constelación. | Unimos estrela con estrela e sae unha constelación.
+astronaut | con | constellation | El astronauta señala una constelación desde su nave. | O astronauta sinala unha constelación desde a súa nave.
+month | partes | calendar | Cada mes tiene su hoja en el calendario. | Cada mes ten a súa folla no calendario.
+winter | estacion | snow | En invierno a veces cae nieve en la montaña. | No inverno ás veces cae neve na montaña.
+snowflake | partes | snow | Copo de nieve a copo, la nieve lo cubre. | Folerpa a folerpa, a neve cóbreo todo.
+month | con | calendar | Buscamos en el calendario el mes de tu cumpleaños. | Buscamos no calendario o mes do teu aniversario.
+calendar | con | month | El calendario nos enseña qué mes viene después. | O calendario ensínanos que mes vén despois.
+lantern | contiene | candle | El farol lleva una vela que enciende un adulto. | O farol leva unha vela que prende unha persoa adulta.
+bell | sonido | party | Una campana anuncia que empieza la fiesta. | Unha campá anuncia que comeza a festa.
+reindeer | accion | gift | El reno del cuento trae un regalo en su trineo. | O reno do conto trae un agasallo no seu trineo.
+lantern | con | party | Para la fiesta colgamos un farol de papel. | Para a festa colgamos un farol de papel.
+celebrate | con | lantern | Vamos a celebrar el invierno con un farol. | Imos celebrar o inverno cun farol.
+gift | con | celebrate | Te hago un regalo para celebrar el día. | Fágoche un agasallo para celebrar o día.
+olive | lugar | tree | La aceituna crece en las ramas del árbol. | A oliva medra nas pólas da árbore.
+tree | lugar | square | El árbol crece en un hueco cuadrado. | A árbore medra nun oco cadrado.
+statue | lugar | square | La estatua se apoya en un pie cuadrado. | A estatua apóiase nun pé cadrado.
+factory | con | olive | En la fábrica hacían aceite con cada aceituna. | Na fábrica facían aceite con cada oliva.
+machine | accion | visit | Vamos a visitar una máquina grande y antigua. | Imos visitar unha máquina grande e antiga.
+statue | accion | visit | Hoy vamos a visitar la estatua del paseo. | Hoxe imos visitar a estatua do paseo.
+factory | con | old | Aquella fábrica es un edificio muy viejo. | Aquela fábrica é un edificio moi vello.
+fisherman | accion | boat | El pescador rema en su barco por la ría. | O pescador rema no seu barco pola ría.
+fishing net | lugar | boat | La red de pesca se seca junto al barco. | A rede de pesca seca xunto ao barco.
+boat | lugar | busy port | El barco entra en un puerto con trabajo. | O barco entra nun porto con traballo.
+lighthouse | protege | boat | La luz del faro guía al barco de noche. | A luz do faro guía o barco de noite.
+sailing ship | tipo | boat | El galeón era un barco grande con velas. | O galeón era un barco grande con velas.
+lighthouse | con | boat | Desde el barco se ve brillar el faro. | Desde o barco vese brillar o faro.
+past | con | lighthouse | En el pasado, el faro se encendía con fuego. | No pasado, o faro prendíase con lume.
+boat | accion | change | Con los años el barco va a cambiar mucho. | Cos anos o barco vai cambiar moito.
+photo | contiene | grandma | En esta foto sale la abuela cuando era niña. | Nesta foto sae a avoa cando era nena.
+photo | contiene | baby | En la foto duerme un bebé muy pequeño. | Na foto dorme un bebé moi pequeno.
+grandpa | tipo | grandma | El abuelo y la abuela guardan muchas historias. | O avó e a avoa gardan moitas historias.
+castle | partes | stone wall | El castillo tiene alrededor un muro de piedra. | O castelo ten arredor un muro de pedra.
+photo | accion | look at old photos | Vamos a mirar fotos viejas, foto a foto. | Imos mirar fotos vellas, foto a foto.
+baby | sensacion | newborn baby | Este bebé es un bebé recién nacido, muy pequeñito. | Este bebé é un bebé recén nado, moi pequeniño.
+book | contiene | story | Dentro del libro hay un cuento esperando. | Dentro do libro hai un conto agardando.
+dragon | partes | story | En este cuento vuela un dragón muy simpático. | Neste conto voa un dragón moi simpático.
+princess | partes | story | La princesa del cuento sabe arreglar puentes. | A princesa do conto sabe arranxar pontes.
+wolf | partes | story | En nuestro cuento el lobo hace un amigo. | No noso conto o lobo fai un amigo.
+beginning | con | story | Cada cuento tiene un comienzo que nos llama. | Cada conto ten un comezo que nos chama.
+mask | partes | costume | La máscara completa mi disfraz de tigre. | A máscara completa o meu disfrace de tigre.
+cape | partes | costume | Este disfraz lleva una capa que vuela. | Este disfrace leva unha capa que voa.
+hat | partes | costume | Para terminar el disfraz, ponte este gorro. | Para rematar o disfrace, pon este gorro.
+captain | accion | plane | El capitán lanza su avión de papel. | O capitán lanza o seu avión de papel.
+confetti | con | mask | El confeti cae sobre tu máscara de colores. | O confeti cae sobre a túa máscara de cores.
+cape | accion | freeze on command | Cuando toca pararse a la orden, la capa cae. | Cando toca parar á orde, a capa cae.
+costume | sensacion | sparkling costume | Con lentejuelas llevas hoy un disfraz brillante. | Con lentexoulas levas hoxe un disfrace brillante.
+conductor | tipo | leader | El director de orquesta es el líder de la música. | O director de orquestra é o líder da música.
+clap | partes | rhythm | Al aplaudir seguimos el ritmo de la canción. | Ao bater palmas seguimos o ritmo da canción.
+turn | accion | leader | El líder sabe girar para mirar a todos. | O líder sabe xirar para mirar a todos.
+ask | con | leader | Antes de cambiar, podemos preguntar al líder. | Antes de cambiar, podemos preguntar ao líder.
+leader | sensacion | clear voice | El líder habla con una voz clara y amable. | O líder fala cunha voz clara e amable.
+choir | accion | sing | El coro se prepara para cantar una canción. | O coro prepárase para cantar unha canción.
+microphone | necesita | sing | Delante del micrófono da gusto cantar bajito. | Diante do micrófono dá gusto cantar baixiño.
+tambourine | sonido | song | La pandereta acompaña alegre nuestra canción. | A pandeireta acompaña leda a nosa canción.
+xylophone | sonido | song | Con el xilófono tocamos una canción sencilla. | Co xilófono tocamos unha canción sinxela.
+singer | con | song | La cantante nos regala una canción preciosa. | A cantante regálanos unha canción preciosa.
+singer | accion | sing | El cantante toma aire antes de cantar. | O cantante toma aire antes de cantar.
+mirror | accion | backwards | Camina hacia atrás y mírate en el espejo. | Camiña de costas e mírate no espello.
+wolf | sensacion | kind | Nuestro lobo es amable y comparte la merienda. | O noso lobo é amable e comparte a merenda.
+dragon | lugar | castle | El dragón duerme junto a la torre del castillo. | O dragón dorme xunto á torre do castelo.
+kind | tipo | wolf | En este cuento al revés, el lobo es amable. | Neste conto do revés, o lobo é amable.
+wrong | con | backwards | Caminar hacia atrás no está mal: es un juego. | Camiñar de costas non está mal: é un xogo.
+stripes | tipo | pattern | Las rayas que se turnan forman un patrón. | As raias que se alternan forman un patrón.
+red | partes | pattern | El rojo vuelve una y otra vez en el patrón. | O vermello volve unha e outra vez no patrón.
+snail | contiene | spiral | La concha del caracol dibuja una espiral. | A cuncha do caracol debuxa unha espiral.
+spiral | tipo | pattern | La espiral sigue un patrón que da vueltas. | A espiral segue un patrón que dá voltas.
+pattern | accion | clap | Seguimos el patrón: pisar y luego aplaudir. | Seguimos o patrón: pisar e logo bater palmas.
+pattern | con | blue | En este patrón después del rojo viene el azul. | Neste patrón despois do vermello vén o azul.
+wings | partes | butterfly | La mariposa abre sus alas llenas de dibujos. | A bolboreta abre as súas ás cheas de debuxos.
+fold | accion | half | Al doblar la hoja vemos cada mitad. | Ao pregar a folla vemos cada metade.
+mirror | accion | same | En el espejo aparece un dibujo igual al tuyo. | No espello aparece un debuxo igual ao teu.
+wings | tipo | same | Estas dos alas tienen un dibujo igual. | Estas dúas ás teñen un debuxo igual.
+honeycomb | con | butterfly | La mariposa vuela cerca del panal de las abejas. | A bolboreta voa preto do panal das abellas.
+wings | sensacion | symmetrical | Cada lado de las alas es simétrico. | Cada lado das ás é simétrico.
+butterfly | accion | fold | Para hacer una mariposa de papel, vamos a doblar. | Para facer unha bolboreta de papel, imos pregar.
+petal | partes | flower | Cada pétalo forma parte de la flor. | Cada pétalo forma parte da flor.
+count | accion | petal | Vamos a contar cada pétalo sin arrancarlo. | Imos contar cada pétalo sen arrincalo.
+octopus | tipo | starfish | El pulpo y la estrella de mar tienen brazos. | O polbo e a estrela de mar teñen brazos.
+leaf | partes | flower | Junto a la flor crece una hoja verde. | Xunto á flor medra unha folla verde.
+petal | con | flower | A esta flor le ha caído un pétalo. | A esta flor caeulle un pétalo.
+five | con | petal | Cada pétalo cuenta: uno, dos, tres, cuatro, cinco. | Cada pétalo conta: un, dous, tres, catro, cinco.
+square | tipo | shape | El cuadrado es una forma con cuatro lados. | O cadrado é unha forma con catro lados.
+triangle | tipo | shape | El triángulo es una forma con tres puntas. | O triángulo é unha forma con tres puntas.
+circle | tipo | shape | El círculo es una forma sin ninguna esquina. | O círculo é unha forma sen ningunha esquina.
+map | contiene | island | En el mapa del tesoro hay una isla. | No mapa do tesouro hai unha illa.
+corner | con | shape | Buscamos cada esquina de esta forma con el dedo. | Buscamos cada esquina desta forma co dedo.
+square | accion | rotate a piece | Vamos a girar una pieza con forma de cuadrado. | Imos xirar unha peza con forma de cadrado.
+clean | contrario | dirty | El vaso estaba sucio y ahora está limpio. | O vaso estaba sucio e agora está limpo.
+rubbish | lugar | bin | Cada desperdicio va derecho a la papelera. | Cada refugallo vai dereito á papeleira.
+gloves | protege | rubbish | Con guantes recogemos el desperdicio con un adulto. | Con luvas recollemos o refugallo cunha persoa adulta.
+beach | necesita | clean | Nos gusta ver la playa siempre limpia. | Gústanos ver a praia sempre limpa.
+plastic | con | clean | Si quitamos el plástico, todo queda limpio. | Se quitamos o plástico, todo queda limpo.
+beach | accion | protect | Podemos proteger la playa sin dejar nada tirado. | Podemos protexer a praia sen deixar nada tirado.
+seaweed | lugar | sea | Las algas se mueven dentro del mar. | As algas móvense dentro do mar.
+crab | lugar | rock | El cangrejo se deja mecer junto a las piedras. | O cangrexo déixase arrolar xunto ás pedras.
+mussel | lugar | rock | Las olas pueden mecer al mejillón en su sitio. | As ondas poden arrolar o mexillón no seu sitio.
+seaweed | con | sea | El mar trae algas verdes hasta la orilla. | O mar trae algas verdes ata a beira.
+ocean floor | con | seaweed | En el fondo del mar crecen muchas algas. | No fondo do mar medran moitas algas.
+octopus | accion | dive deep | El pulpo sabe bucear hondo entre las rocas. | O polbo sabe mergullarse fondo entre as rochas.
+sea animal | sensacion | long-legged | Este animal marino parece de patas largas. | Este animal mariño parece de patas longas.
+crab | accion | live | Al cangrejo le gusta vivir entre las rocas. | Ao cangrexo gústalle vivir entre as rochas.
+recycle | accion | plastic | Al reciclar, el plástico va al contenedor amarillo. | Ao reciclar, o plástico vai ao contedor amarelo.
+bottle | tipo | plastic | Esta botella está hecha de plástico. | Esta botella está feita de plástico.
+reusable bag | protege | planet earth | Llevar una bolsa reutilizable ayuda a la Tierra. | Levar unha bolsa reutilizable axuda á Terra.
+litter | tipo | plastic | Mucha basura de la playa es de plástico. | Moito lixo da praia é de plástico.
+recycle | con | planet earth | Al reciclar cuidamos nuestra casa, la Tierra. | Ao reciclar coidamos a nosa casa, a Terra.
+planet earth | con | recycle | La Tierra nos lo agradece cuando vamos a reciclar. | A Terra agradécenolo cando imos reciclar.
+planet earth | sensacion | greener | Plantando árboles hacemos la Tierra más verde. | Plantando árbores facemos a Terra máis verde.
+plastic | accion | save | Usar el vaso de siempre ayuda a ahorrar plástico. | Usar o vaso de sempre axuda a aforrar plástico.
+dolphin | accion | jump | El delfín toma impulso para saltar muy alto. | O golfiño colle impulso para chimpar moi alto.
+dolphin | accion | swim | El delfín usa su cola para nadar deprisa. | O golfiño usa o rabo para nadar á présa.
+tail | partes | dolphin | El delfín mueve la cola arriba y abajo. | O golfiño move o rabo arriba e abaixo.
+fin | partes | dolphin | Primero asoma la aleta y después el delfín. | Primeiro asoma a aleta e despois o golfiño.
+waves | lugar | dolphin | El delfín juega saltando entre las olas. | O golfiño xoga chimpando entre as ondas.
+dolphin | sensacion | acrobatic | El delfín es un nadador muy acrobático. | O golfiño é un nadador moi acrobático.
+feelings chart | contiene | happy | En el panel de las emociones hay alguien contento. | No panel das emocións hai un neno contento.
+happy | contrario | grumpy | A ratos estás contento y a ratos gruñón. | A ratos estás contento e a ratos rosmón.
+calm | contrario | grumpy | Respiramos: de estar gruñón pasamos a estar tranquilo. | Respiramos: de estar rosmón pasamos a estar tranquilo.
+surprised | tipo | happy | Cuando abres el regalo estás sorprendido y contento. | Ao abrir o agasallo estás sorprendido e contento.
+shy | tipo | calm | Hay quien es tímido y observa muy tranquilo. | Hai quen é tímido e observa moi tranquilo.
+surprised | con | feelings chart | Busca la cara de sorprendido en el panel de las emociones. | Busca a cara de sorprendido no panel das emocións.
+together | accion | share | Jugando juntos aprendemos a compartir. | Xogando xuntos aprendemos a compartir.
+idea | necesita | agree | Escuchamos cada idea antes de estar de acuerdo. | Escoitamos cada idea antes de estar de acordo.
+turn | tipo | share | Podemos compartir la peonza y verla girar. | Podemos compartir a buxaina e vela xirar.
+opinion | sensacion | different opinions | Tu opinión y la mía son opiniones distintas. | A túa opinión e a miña son opinións distintas.
+friend | accion | share | Con un amigo es bonito compartir las ceras. | Cun amigo é bonito compartir as ceras.
+hug | sensacion | kind | Abrazar a quien quiere abrazos es muy amable. | Abrazar a quen quere apertas é moi amable.
+help | tipo | kind | Ayudar a recoger es algo muy amable. | Axudar a recoller é algo moi amable.
+listen | accion | friend | Vamos a escuchar lo que cuenta tu amigo. | Imos escoitar o que conta o teu amigo.
+smile | accion | friend | Al ver a un amigo dan ganas de sonreír. | Ao ver un amigo dan ganas de sorrir.
+vegetables | necesita | healthy | Las verduras forman parte de una comida sana. | As verduras forman parte dunha comida sa.
+sleep | necesita | healthy | Dormir bien nos ayuda a crecer sanos. | Durmir ben axúdanos a medrar sans.
+water | necesita | healthy | Beber agua es una costumbre muy sana. | Beber auga é un costume moi san.
+wash | necesita | healthy | Lavar las manos es una costumbre sana. | Lavar as mans é un costume san.
+health | con | healthy | Cuidamos la salud jugando y comiendo cosas sanas. | Coidamos a saúde xogando e comendo cousas sas.
+health | con | teeth | Cepillar los dientes es cuidar la salud. | Cepillar os dentes é coidar a saúde.
+long | contrario | short | El tren es largo y el banco es bajo. | O tren é longo e o banco é baixo.
+high | contrario | low | El pajarito canta agudo y el tambor grave. | O paxariño canta agudo e o tambor grave.
+long | sonido | low | El tubo largo suena grave: ¡buuu! | O tubo longo soa grave: buuu!
+short | sonido | high | Un tubo bajo, pequeñito, suena muy agudo: ¡pii! | Un tubo baixo, pequerrecho, soa moi agudo: pii!
+tube | tamano | long | Este tubo es tan largo como tu brazo. | Este tubo é tan longo coma o teu brazo.
+binoculars | con | cat | Con los prismáticos vemos un gato en el tejado. | Cos prismáticos vemos un gato no tellado.
+backpack | contiene | pencil | Dentro de la mochila viaja tu lápiz nuevo. | Dentro da mochila viaxa o teu lapis novo.
+pencil | accion | write | Con el lápiz vas a escribir tu nombre. | Co lapis vas escribir o teu nome.
+read | tipo | write | Leer y escribir son dos aventuras de Primaria. | Ler e escribir son dúas aventuras de Primaria.
+milestone | con | school | Pasar a la escuela de mayores es un hito. | Pasar á escola de maiores é un fito.
+write | con | ready | Ya estás listo para escribir muchas historias. | Xa estás preparado para escribir moitas historias.
+graduation cap | partes | graduation | En tu graduación llevas un birrete en la cabeza. | Na túa graduación levas un birrete na cabeza.
+diploma | partes | graduation | El día de la graduación recibes un diploma. | O día da graduación recibes un diploma.
+photo | accion | graduation | Hacemos una foto para recordar tu graduación. | Facemos unha foto para lembrar a túa graduación.
+clap | sonido | graduation | En la graduación vamos a aplaudir con ganas. | Na graduación imos bater palmas con gana.
+music | sonido | graduation | Suena música alegre en la graduación. | Soa música leda na graduación.
+speech | con | graduation | En la graduación escuchamos un discurso corto. | Na graduación escoitamos un discurso curto.
+holiday | estacion | summer | En verano llegan las vacaciones. | No verán chegan as vacacións.
+suitcase | necesita | holiday | Para las vacaciones preparamos juntos la maleta. | Para as vacacións preparamos xuntos a maleta.
+train | accion | holiday | El tren nos puede llevar de vacaciones. | O tren pode levarnos de vacacións.
+beach | lugar | summer | En verano vamos a jugar a la playa. | No verán imos xogar á praia.
+suitcase | con | summer | La maleta de verano lleva un bañador. | A maleta de verán leva un bañador.
+suitcase | accion | travel | Con la maleta lista ya podemos viajar. | Coa maleta lista xa podemos viaxar.
+beach | sensacion | relaxed summer | En la playa pasamos un verano tranquilo. | Na praia pasamos un verán tranquilo.

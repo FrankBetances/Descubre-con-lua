@@ -564,6 +564,41 @@ def nucleo_escrito(curso: str, esc: dict, propias: list[str], conexiones: list[d
         c.update(dicho)
 
 
+# O-20261216-2: la frase de cada conexión de 2 a 6 años que no la trae de
+# nucleo_escrito ni de dias, escrita a mano en conexiones_escritas.txt.
+CONEXIONES_ESCRITAS = RAIZ / "tools" / "escenas" / "conexiones_escritas.txt"
+_CONEXIONES: dict[tuple[str, str, str], tuple[str, str]] = {}
+_CONEXIONES_USADAS: set[tuple[str, str, str]] = set()
+_CONEXIONES_SIN_FRASE: set[tuple[str, str, str]] = set()
+
+
+def conexiones_escritas() -> dict[tuple[str, str, str], tuple[str, str]]:
+    if not _CONEXIONES:
+        for l in CONEXIONES_ESCRITAS.read_text(encoding="utf-8").splitlines():
+            if l.strip() and not l.startswith("#"):
+                p = [x.strip() for x in l.split("|")]
+                if len(p) != 5 or not all(p):
+                    raise SystemExit(f"conexiones_escritas.txt: hacen falta 5 campos: {l}")
+                if tuple(p[:3]) in _CONEXIONES:
+                    raise SystemExit(f"conexiones_escritas.txt: repetida: {l}")
+                _CONEXIONES[tuple(p[:3])] = (p[3], p[4])
+    return _CONEXIONES
+
+
+def escribir_conexiones(conexiones: list[dict]) -> None:
+    """Solo añade es y gl a las que siguen sin frase: no mueve ninguna."""
+    for c in conexiones:
+        if "es" in c:
+            continue
+        k = (c["de"], c["tipo"], c["a"])
+        frases = conexiones_escritas().get(k)
+        if frases is None:
+            _CONEXIONES_SIN_FRASE.add(k)
+            continue
+        c["es"], c["gl"] = frases
+        _CONEXIONES_USADAS.add(k)
+
+
 _USADAS_DIALOGO: set[str] = set()
 NUEVA_PALABRA = "New word! What do we say?"
 
@@ -708,6 +743,9 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
         usadas = sorted(set(usadas) | {k for d in dias for k in d["palabras"]}
                         | {k for d in [{"conexiones": conexiones}, *dias]
                            for c in d["conexiones"] for k in (c["de"], c["a"])})
+        # Después de nucleo_escrito (mira «es» no puesto) y del diálogo.
+        if curso != "curso_0_2":
+            escribir_conexiones(conexiones)
         tema = temas[(curso, esc["mes"], esc["semana"])]
         out.append({
             "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",
@@ -753,6 +791,8 @@ def main() -> int:
     construidas: list[dict] = []
     _USADAS.clear()
     _USADAS_DIALOGO.clear()
+    _CONEXIONES_USADAS.clear()
+    _CONEXIONES_SIN_FRASE.clear()
     for curso, escenas in cargar_escenas().items():
         # El centro y la lámina de cada paso del diálogo de Lúa tienen que ser de
         # su edad; lo demás de fuera lo quita solo_de_su_edad al construir.
@@ -774,6 +814,10 @@ def main() -> int:
             SAIDA.mkdir(parents=True, exist_ok=True)
             ruta.write_text(texto, encoding="utf-8")
             print(f"Escrito {ruta.relative_to(RAIZ)}: {len(escenas)} escenas")
+    fallos += [f"sin frase en conexiones_escritas.txt: {' | '.join(k)}"
+               for k in sorted(_CONEXIONES_SIN_FRASE)]
+    fallos += [f"línea de conexiones_escritas.txt que no se usa: {' | '.join(k)}"
+               for k in sorted(set(conexiones_escritas()) - _CONEXIONES_USADAS)]
     # El significado de cada pregunta, en el diccionario de la app: con él,
     # dos toques en cualquier botón que diga la frase la dicen en gallego o
     # castellano (lo exige test/core/significados_test.dart).
