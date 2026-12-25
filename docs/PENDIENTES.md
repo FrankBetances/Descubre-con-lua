@@ -57,7 +57,7 @@ Prueba de Frank del 24/12/2026, en iPhone y Android: «Ya todo funciona bien, lo
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
 - O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado (0 criterios sin cerrar)
-- O-20261225-3 · La app de iPhone no puede ocupar 1,8 GB (2 criterios sin cerrar)
+- O-20261225-3 · La app de iPhone no puede ocupar 1,8 GB (1 criterio sin cerrar: lo que ocupa la app, que se mide en el único build)
 - O-20261225-2 · Un único build, con todo terminado (1 criterio sin cerrar: el lanzamiento único)
 - O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)

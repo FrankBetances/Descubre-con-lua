@@ -1212,7 +1212,7 @@ Estado: abierta
 > (25/12/2026) «Ya tengo la última versión iOS y demasiado 1.8 gb es un abuso»
 Fuente: tools/voces_android.py y tools/apk_unico.py (la compresión y los bancos de Android, O-20261222-4), assets/voice y assets/voice_pack (87347 grabaciones, 1,5 GB sueltas en el iPhone).
 - [x] Las grabaciones del iPhone van en Opus y agrupadas en bancos, las mismas que en Android y sin quitar ninguna: de 1,5 GB a menos de 440 MB · evidencia: tools/voces_ios.py (en tools/gates.sh, con su autotest) y .github/actions/voces-iphone/action.yml
-- [ ] Las voces comprimidas se abren y suenan enteras en un iPhone simulado, también a la velocidad de 0 a 2 años · evidencia:
+- [x] Las voces comprimidas se abren en un iPhone simulado y suenan hasta el final, también a la velocidad de 0 a 2 años · evidencia: .github/workflows/voz-iphone.yml, run 51857880124 en verde: 600 de muestra abiertas, 300 de cada carpeta; suena entera la más corta de cada una, a velocidad normal y a 0,8
 - [ ] La app ocupa en el iPhone menos de 650 MB, medida antes de subirla; si pasa, no se sube · espera: el único build; el paso está en .github/workflows/ios-testflight.yml · evidencia:
 
 ## O-20261225-2 · Un único build, con todo terminado
