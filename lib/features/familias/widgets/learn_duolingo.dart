@@ -572,7 +572,7 @@ class PasoLeccion {
   final ({
     String preguntaId,
     List<OpcionToca> opcions,
-    String respuesta,
+    String? respuesta,
   })? toca;
   const PasoLeccion({
     required this.titulo,
@@ -708,23 +708,37 @@ List<PasoLeccion> pasosDaEscena(
     return null;
   }
 
-  // O-20261224-1: sin la respuesta entre las opciones no se puede celebrar;
-  // entonces las láminas quedan quietas.
-  ({String preguntaId, List<OpcionToca> opcions, String respuesta})? toca(
+  // O-20261224-1: las de hacer con el cuerpo también se tocan, sin respuesta:
+  // cualquiera de sus láminas es buena.
+  ({String preguntaId, List<OpcionToca> opcions, String? respuesta})? toca(
       int i, PreguntaEscena q) {
-    if (!q.esToca) return null;
     final opcions = [
-      for (final k in q.opciones)
+      for (final k in q.esToca ? q.opciones : q.palabras)
         if (e.palabras[k] case final w?)
           if (w.lamina case final c?)
             OpcionToca(id: k, en: w.en, significado: w.significado, lamina: c),
     ];
-    if (!opcions.any((o) => o.id == q.respuesta)) return null;
+    if (q.esToca ? !opcions.any((o) => o.id == q.respuesta) : opcions.isEmpty) {
+      return null;
+    }
     return (
       preguntaId: '${e.id}/${dia ?? 0}/$i',
       opcions: opcions,
-      respuesta: q.respuesta!,
+      respuesta: q.esToca ? q.respuesta : null,
     );
+  }
+
+  String indicacion(PreguntaEscena q) {
+    if (q.esToca) {
+      return isGl
+          ? 'Que toque a lámina que responde.'
+          : 'Que toque la lámina que responde.';
+    }
+    final corpo = isGl
+        ? 'Que o faga co corpo ou o busque na casa.'
+        : 'Que lo haga con el cuerpo o lo busque en casa.';
+    if (!q.palabras.any((k) => lamina(k) != null)) return corpo;
+    return '$corpo ${isGl ? 'Tamén pode tocar a imaxe.' : 'También puede tocar la imagen.'}';
   }
 
   final steam = e.steam?.resolve(lang);
@@ -757,13 +771,7 @@ List<PasoLeccion> pasosDaEscena(
         titulo: isGl
             ? 'Pregunta ${i + 1} de ${e.cadena.length}'
             : 'Pregunta ${i + 1} de ${e.cadena.length}',
-        texto: q.esToca
-            ? (isGl
-                ? 'Que toque a lámina que responde.'
-                : 'Que toque la lámina que responde.')
-            : (isGl
-                ? 'Que o faga co corpo ou o busque na casa.'
-                : 'Que lo haga con el cuerpo o lo busque en casa.'),
+        texto: indicacion(q),
         peza: PezaDaLeccion(
           tipo: 'frase',
           en: q.en,
@@ -788,6 +796,21 @@ List<PasoLeccion> pasosDaEscena(
         laminas: [
           if (lamina(d.lamina) case final l?) l,
         ],
+        // O-20261224-1: cualquier respuesta vale y la imagen celebra.
+        toca: switch (e.palabras[d.lamina]) {
+          final w? when w.lamina != null => (
+              preguntaId: '${e.id}/${dia ?? 0}/d$i',
+              opcions: [
+                OpcionToca(
+                    id: w.clave,
+                    en: w.en,
+                    significado: w.significado,
+                    lamina: w.lamina),
+              ],
+              respuesta: null,
+            ),
+          _ => null,
+        },
       ),
     if (e.repasa.isNotEmpty)
       PasoLeccion(
@@ -1067,7 +1090,9 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                           r: _r,
                           lang: lang,
                           nome: widget.crianza?.nome,
-                          acertos: widget.pasos.any((p) => p.toca != null)
+                          acertos: widget.pasos.any((p) =>
+                                  p.toca != null ||
+                                  (p.escoita?.sinalase ?? false))
                               ? _acertos
                               : null,
                           steam: widget.steam,
@@ -1202,6 +1227,7 @@ class _PasoVista extends StatelessWidget {
                 audioService: audioService,
                 onAcerto: onAcerto,
                 prefixoClave: 'leccion_toca',
+                senMarco: paso.dialogo == null ? null : 240,
                 onRepetir: audioService == null || paso.peza == null
                     ? null
                     : () => repetirEnIngles(audioService, paso.peza!.en,
@@ -1394,7 +1420,12 @@ class _PasoVista extends StatelessWidget {
             const SizedBox(height: 16),
           ],
           if (paso.escoita case final e?)
-            VistaPasoEscoita(paso: e, lang: lang, audioService: audioService),
+            VistaPasoEscoita(
+              paso: e,
+              lang: lang,
+              audioService: audioService,
+              onAcerto: onAcerto,
+            ),
           if (paso.dialogo case final d?)
             _VistaDialogo(
               key: ValueKey('dialogo_${d.en}'),

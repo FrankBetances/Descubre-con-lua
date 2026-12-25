@@ -25,6 +25,7 @@ import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/celebracion_xuntos.dart';
 import '../../../core/widgets/mosaico_tarxetas.dart';
 import '../../../core/widgets/movimiento.dart';
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../data/models/calendario_model.dart';
 import '../../../data/models/cuento_model.dart';
 import '../../../data/models/dia_calendario_dual_model.dart';
@@ -1283,6 +1284,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 feito: _toca.eHoxe && _feitoHoxe,
                 racha: widget.store.rachaActual,
                 onComezar: _abrirXogo,
+                audioService: widget.audioService,
                 // O-20261221-2: de 2 a 6 años, la escena de la
                 // semana con los seis pasos de Lúa.
                 escena: widget.cursoId == 'curso_0_2'
@@ -1709,8 +1711,11 @@ class _TarxetaXogo extends StatelessWidget {
     required this.feito,
     required this.racha,
     required this.onComezar,
+    required this.audioService,
     this.escena,
   });
+
+  final OfflineAudioService? audioService;
 
   /// O-20261221-2: de 2 a 6 años, la actividad del día deja de ser una sola
   /// frase: el tema de la escena y los seis pasos escalonados de Lúa, cada
@@ -1859,7 +1864,11 @@ class _TarxetaXogo extends StatelessWidget {
             ),
           if (conEscena) ...[
             const SizedBox(height: 16),
-            _Taboleiro(escena: e, language: language),
+            _Taboleiro(
+              escena: e,
+              language: language,
+              audioService: audioService,
+            ),
           ],
           const SizedBox(height: 12),
           Container(
@@ -1892,10 +1901,15 @@ class _TarxetaXogo extends StatelessWidget {
 /// Las seis casillas del juego, de dos en dos. Con la letra grande del sistema
 /// van en una columna, para que nada se corte.
 class _Taboleiro extends StatelessWidget {
-  const _Taboleiro({required this.escena, required this.language});
+  const _Taboleiro({
+    required this.escena,
+    required this.language,
+    required this.audioService,
+  });
 
   final EscenaSemana escena;
   final AppLanguage language;
+  final OfflineAudioService? audioService;
 
   @override
   Widget build(BuildContext context) {
@@ -1923,7 +1937,9 @@ class _Taboleiro extends StatelessWidget {
                                 total: pasos.length,
                                 paso: pasos[j],
                                 palabra: escena.palabras[pasos[j].lamina],
+                                preguntaId: '${escena.id}/taboleiro/$j',
                                 language: language,
+                                audioService: audioService,
                               ),
                             ),
                     ),
@@ -1946,9 +1962,13 @@ class _PasoEscalonado extends StatelessWidget {
     required this.total,
     required this.paso,
     required this.palabra,
+    required this.preguntaId,
     required this.language,
+    required this.audioService,
   });
 
+  final String preguntaId;
+  final OfflineAudioService? audioService;
   final int numero;
   final int total;
   final PasoDialogo paso;
@@ -2001,11 +2021,22 @@ class _PasoEscalonado extends StatelessWidget {
                       alignment: Alignment.topRight,
                       child: FittedBox(
                         fit: BoxFit.scaleDown,
-                        child: LaminaPalabra(
-                          clave: w.lamina!,
-                          significado: w.significado.resolve(language),
-                          lang: language,
-                          ancho: 78,
+                        child: TocaECelebra(
+                          preguntaId: preguntaId,
+                          opciones: [
+                            OpcionToca(
+                              id: w.clave,
+                              en: w.en,
+                              significado: w.significado,
+                              lamina: w.lamina,
+                            ),
+                          ],
+                          language: language,
+                          audioService: audioService,
+                          onAcerto: (_) {},
+                          prefixoClave: 'hoxe_xogo_toca_$numero',
+                          senMarco: 78,
+                          soImaxe: true,
                         ),
                       ),
                     ),

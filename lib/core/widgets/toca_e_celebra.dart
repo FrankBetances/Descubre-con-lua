@@ -128,7 +128,7 @@ class TocaECelebra extends StatefulWidget {
     super.key,
     required this.preguntaId,
     required this.opciones,
-    required this.respuesta,
+    this.respuesta,
     required this.language,
     required this.audioService,
     required this.onAcerto,
@@ -139,18 +139,21 @@ class TocaECelebra extends StatefulWidget {
     this.soar,
     this.onSenAcerto,
     this.senAvaliar,
+    this.debaixo,
+    this.senMarco,
+    this.soImaxe = false,
   });
 
   /// Al cambiar, se empieza de nuevo.
   final String preguntaId;
   final List<OpcionToca> opciones;
 
-  /// El [OpcionToca.id] que responde.
-  final String respuesta;
+  /// El [OpcionToca.id] que responde. Con `null`, cualquier imagen es buena.
+  final String? respuesta;
   final AppLanguage language;
   final OfflineAudioService? audioService;
 
-  /// Una sola vez por pregunta.
+  /// Una sola vez por pregunta; sin [respuesta], una por cada imagen nueva.
   final ValueChanged<OpcionToca> onAcerto;
 
   /// Vuelve a sonar la pregunta.
@@ -174,6 +177,17 @@ class TocaECelebra extends StatefulWidget {
   /// Si está, tocar una imagen no se evalúa: solo llama a esto.
   final VoidCallback? senAvaliar;
 
+  /// El ancho de una lámina sola que se toca tal cual, sin tarjeta: así
+  /// conserva el tamaño y el dibujo que tenía antes de poder tocarse.
+  final double? senMarco;
+
+  /// Solo la imagen, con el ancho de [senMarco] y sin el mensaje de Lúa
+  /// debajo: para una casilla pequeña que se mide por dentro.
+  final bool soImaxe;
+
+  /// Lo que va bajo cada imagen y se toca aparte.
+  final Widget Function(OpcionToca)? debaixo;
+
   @override
   State<TocaECelebra> createState() => _TocaECelebraState();
 }
@@ -194,6 +208,10 @@ class _TocaECelebraState extends State<TocaECelebra>
 
   AnimosLua? _animos = AnimosLua.lidos;
   bool _acertado = false;
+
+  /// Sin respuesta: las imágenes ya tocadas y la última.
+  final _tocadas = <String>{};
+  String? _ultima;
   int _probas = 0;
   int _botes = 0;
   String? _mecida;
@@ -213,6 +231,8 @@ class _TocaECelebraState extends State<TocaECelebra>
     super.didUpdateWidget(old);
     if (old.preguntaId != widget.preguntaId) {
       _acertado = false;
+      _tocadas.clear();
+      _ultima = null;
       _probas = 0;
       _botes = 0;
       _mecida = null;
@@ -236,9 +256,12 @@ class _TocaECelebraState extends State<TocaECelebra>
       return;
     }
     final quieto = movimientoQuieto(context);
-    if (o.id == widget.respuesta) {
-      final primeira = !_acertado;
+    final libre = widget.respuesta == null;
+    if (libre || o.id == widget.respuesta) {
+      final primeira = libre ? !_tocadas.contains(o.id) : !_acertado;
       setState(() {
+        _tocadas.add(o.id);
+        _ultima = o.id;
         _acertado = true;
         _botes++;
       });
@@ -278,20 +301,29 @@ class _TocaECelebraState extends State<TocaECelebra>
   @override
   Widget build(BuildContext context) {
     final quieto = movimientoQuieto(context);
+    if (widget.soImaxe) {
+      return Stack(
+        children: [
+          _opcion(widget.opciones.first, widget.senMarco ?? 78, quieto),
+          if (_acertado && !quieto) _confeti(),
+        ],
+      );
+    }
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
         Stack(
           children: [
             Padding(
-              padding: const EdgeInsets.symmetric(vertical: 16),
+              padding: EdgeInsets.symmetric(
+                  vertical: widget.senMarco == null ? 16 : 0),
               child: LayoutBuilder(builder: (context, c) {
                 final n = math.max(widget.opciones.length, 1);
                 final caben = math.max(
                     1, (c.maxWidth + _oco) ~/ (AppTheme.touchMin + _oco));
                 final cols = math.max(1, math.min(widget.columnas ?? n, caben));
-                final ancho = math.min(
-                    _ladoMaximo, (c.maxWidth - _oco * (cols - 1)) / cols);
+                final ancho = math.min(widget.senMarco ?? _ladoMaximo,
+                    (c.maxWidth - _oco * (cols - 1)) / cols);
                 return SizedBox(
                   width: double.infinity,
                   child: Center(
@@ -312,16 +344,7 @@ class _TocaECelebraState extends State<TocaECelebra>
                 );
               }),
             ),
-            if (_acertado && !quieto)
-              Positioned.fill(
-                child: IgnorePointer(
-                  child: ClipRect(
-                    child: Confeti(
-                        key: ValueKey('confeti_${widget.preguntaId}'),
-                        cores: coresCelebracion),
-                  ),
-                ),
-              ),
+            if (_acertado && !quieto) _confeti(),
           ],
         ),
         if (quieto)
@@ -348,9 +371,23 @@ class _TocaECelebraState extends State<TocaECelebra>
     );
   }
 
+  Widget _confeti() => Positioned.fill(
+        child: IgnorePointer(
+          child: ClipRect(
+            child: Confeti(
+                // Sin respuesta, cada imagen nueva vuelve a llover.
+                key: ValueKey('confeti_${widget.preguntaId}'
+                    '${_tocadas.length > 1 ? '_${_tocadas.length}' : ''}'),
+                cores: coresCelebracion),
+          ),
+        ),
+      );
+
   Widget _opcion(OpcionToca o, double ancho, bool quieto) {
     final buena = o.id == widget.respuesta;
-    final celebrada = buena && _acertado;
+    final celebrada =
+        widget.respuesta == null ? _tocadas.contains(o.id) : buena && _acertado;
+    final salta = celebrada && o.id == _ultima;
     final axudada = buena && !_acertado && _probas >= 2;
     final Color borde = celebrada
         ? AppTheme.successInk
@@ -402,9 +439,20 @@ class _TocaECelebraState extends State<TocaECelebra>
         ],
       ),
     );
+    if (widget.senMarco != null && o.lamina != null) {
+      tarxeta = Center(
+        child: LaminaPalabra(
+          key: _imaxes.putIfAbsent(o.id, GlobalKey.new),
+          clave: o.lamina!,
+          significado: o.significado.resolve(widget.language),
+          lang: widget.language,
+          ancho: ancho.floorToDouble(),
+        ),
+      );
+    }
     if (axudada) tarxeta = Latido(child: tarxeta);
 
-    return SizedBox(
+    final imaxe = SizedBox(
       width: ancho,
       child: Semantics(
         container: true,
@@ -420,7 +468,7 @@ class _TocaECelebraState extends State<TocaECelebra>
             animation: Listenable.merge([_salto, _mece]),
             builder: (context, child) {
               var dx = 0.0, dy = 0.0, escala = 1.0;
-              if (celebrada && _salto.isAnimating) {
+              if (salta && _salto.isAnimating) {
                 final t = _salto.value;
                 escala = 1 + 0.12 * math.sin(math.pi * t);
                 dy = -12 * math.sin(3 * math.pi * t).abs() * (1 - t);
@@ -436,6 +484,15 @@ class _TocaECelebraState extends State<TocaECelebra>
             child: IgnorePointer(child: tarxeta),
           ),
         ),
+      ),
+    );
+    final debaixo = widget.debaixo;
+    if (debaixo == null) return imaxe;
+    return SizedBox(
+      width: ancho,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [imaxe, const SizedBox(height: 6), debaixo(o)],
       ),
     );
   }

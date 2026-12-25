@@ -108,6 +108,7 @@ run_gate "the Android base module stays under the Play download limit" python3 t
 # para el ancho del rectángulo Y para el grosor del contorno: clave repetida,
 # JSON se queda con la última y el fichero se lee perfectamente bien.
 run_gate "every lamina shape actually paints" python3 tools/check_laminas.py
+run_gate "a sentence gets the picture it names (O-20261224-1)" python3 tools/check_laminas.py --autotest
 # Nace de la galería del banco, que enseñaba 205 iconos grises de «imagen rota»
 # porque el campo que traía el dibujo venía vacío en las 205. Ahora cada lámina
 # del banco apunta a un dibujo, y esto comprueba que siga siendo verdad.

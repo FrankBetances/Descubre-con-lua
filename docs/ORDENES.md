@@ -1215,6 +1215,14 @@ Estado: abierta
 > (24/12/2026) «Pero sonnet está disponible ahora»
 > (24/12/2026) «Termina todo lo que queda pendiente»
 > (25/12/2026, con las capturas o20261224-celebracion.png y o20261224-imagenes-y-frases.png delante, a la pregunta de si se corrigen los textos que dicen que el niño no toca la pantalla, se borran las 24 grabaciones viejas y salen los builds de iPhone y Android) «Si»
+> (25/12/2026, con el build 26 de TestFlight en el móvil) «Tengo la la nueva versión de TestFlight, pero cuando dice selecciona por ejemplo Start, la tarjeta no se selecciona, y tampoco hay celebración»
+> (25/12/2026) «Pero vamos a ver joder para que quiero una versión sin celebración si es lo que que yo quiero, ya te dije que no quiero nada que no pueda ver»
+> (25/12/2026) «Efectivamente el build que hay aquí es el 26 , pero yo te ordené que cuando acabarás hicieras push y merge al main y que se crearan la versión para iOS y Android»
+> (25/12/2026) «Pero no lances nada hasta que estén corregido todos los fallos, corrige todo y luego Mergea y push»
+> (25/12/2026) «Continúa hasta que esté todo corregido»
+> (25/12/2026) «Continúa hasta que esté todo corregido y luego Mergea y push»
+> (25/12/2026) «Continúa hasta que esté todo en main»
+> (25/12/2026) «Continúa y termina ya»
 Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
 - [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
 - [x] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia: test/features/empezar_celebra_test.dart, docs/capturas/o20261224-celebracion.png
@@ -1222,6 +1230,11 @@ Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.d
 - [x] Al no acertar no hay rojo, ni aspa, ni sonido, ni resta: Lúa anima a repetir, al segundo intento ayuda, y se puede seguir sin acertar · evidencia: test/core/toca_e_celebra_test.dart, test/features/empezar_celebra_test.dart, tools/check_celebracion.py
 - [x] Al terminar, Lúa felicita por todos los aciertos con sus imágenes juntas y el STEAM de la semana, sin enseñar los intentos · evidencia: test/core/toca_e_celebra_test.dart, test/features/escoita_celebra_test.dart, docs/capturas/o20261224-celebracion.png
 - [x] Un gate falla si una pregunta de tocar se queda sin celebración o si vuelve el rojo o un recuento de fallos · evidencia: tools/check_celebracion.py, en tools/gates.sh; en rojo sobre el commit 99e0d202a
+- [x] Inicio, En casa, Hoy, EMPEZAR: en «Touch the star» la tarjeta de la estrella se elige y se celebra, vista en la app en marcha · evidencia: docs/capturas/o20261225-estrela.png
+- [x] Ninguna imagen de una pregunta se queda sin responder al tocarla, en EMPEZAR y en la sesión de 5 minutos, de 0 a 6 años: también las de hacerlo con el cuerpo y las del juego del par · evidencia: test/features/ningunha_imaxe_queda_test.dart, test/features/ux_l3_test.dart, tools/check_celebracion.py
+- [x] Cada imagen de las preguntas enseña lo que dice la frase, y donde se nombra a Lúa sale Lúa · evidencia: tools/check_laminas.py, tools/gen_laminas_claras.py
+- [x] En cada pregunta de tocar solo una de las tres imágenes responde de verdad a lo que se pide, de 0 a 6 años · evidencia: tools/check_escenas_sin_plantilla.py, tools/escenas/non_distraen.txt
+- [x] Todos los fallos corregidos, con docs/DEFECTOS_ABIERTOS.md sin ninguno abierto, antes de subir a main · evidencia: docs/DEFECTOS_ABIERTOS.md
 - [ ] Captura de la app vista por Frank y, después, los builds de iPhone y Android · evidencia:
 
 ## O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play

@@ -4,10 +4,13 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:descubre_con_lua/core/brand/imaxe_escena.dart';
 import 'package:descubre_con_lua/core/brand/lua_valeria.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/storage/calendario_store.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
+import 'package:descubre_con_lua/core/widgets/movimiento.dart';
+import 'package:descubre_con_lua/core/widgets/toca_e_celebra.dart';
 import 'package:descubre_con_lua/data/models/calendario_model.dart';
 import 'package:descubre_con_lua/features/cuentos/views/cuentos_list_screen.dart';
 import 'package:descubre_con_lua/features/familias/portal_familias_screen.dart';
@@ -443,6 +446,37 @@ void main() {
         expect(find.byKey(Key('hoxe_xogo_paso_$i')), findsOneWidget);
       }
       expect(find.byKey(const Key('hoxe_xogo_paso_7')), findsNothing);
+
+      // O-20261224-1: la imagen de cada pregunta del tablero responde al dedo.
+      luaQuieta = false;
+      addTearDown(() => luaQuieta = true);
+      var tocadas = 0;
+      for (var i = 1; i <= 6; i++) {
+        final casilla = find.byKey(Key('hoxe_xogo_paso_$i'));
+        final toca =
+            find.descendant(of: casilla, matching: find.byType(TocaECelebra));
+        expect(
+            find
+                .descendant(of: casilla, matching: find.byType(LaminaPalabra))
+                .evaluate()
+                .length,
+            toca.evaluate().length);
+        if (toca.evaluate().isEmpty) continue;
+        final q = tester.widget<TocaECelebra>(toca);
+        final imaxe =
+            find.byKey(Key('${q.prefixoClave}_${q.opciones.single.id}'));
+        await tester.ensureVisible(imaxe);
+        await tester.pump();
+        await tester.tap(imaxe);
+        await tester.pump(const Duration(milliseconds: 200));
+        expect(find.descendant(of: casilla, matching: find.byType(Confeti)),
+            findsOneWidget);
+        tocadas++;
+      }
+      expect(tocadas, greaterThan(0));
+      expect(tester.takeException(), isNull);
+      luaQuieta = true;
+      await tester.pump(const Duration(seconds: 3));
 
       // Explorar → Contos abre en esa edad, con el cuento de la semana
       // delante.

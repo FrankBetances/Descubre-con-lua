@@ -1401,7 +1401,7 @@
      ],
      "respuesta": "tall",
      "opciones": [
-      "tall tower",
+      "big",
       "tall",
       "steady"
      ]
@@ -1540,7 +1540,7 @@
      "opciones": [
       "steady",
       "tall tower",
-      "tall"
+      "build high"
      ]
     },
     {
@@ -1556,7 +1556,7 @@
      "opciones": [
       "big",
       "steady",
-      "tall tower"
+      "construction site"
      ]
     }
    ],
@@ -2843,7 +2843,7 @@
      "respuesta": "water",
      "opciones": [
       "water",
-      "wet",
+      "clean",
       "dry"
      ]
     },
@@ -3463,7 +3463,7 @@
        "opciones": [
         "healthy snack",
         "hydrated",
-        "wash your hands before lunch"
+        "why do we wash our hands"
        ]
       },
       {
@@ -4382,8 +4382,8 @@
      ],
      "respuesta": "face",
      "opciones": [
-      "happy",
-      "smile",
+      "eyes",
+      "mouth",
       "face"
      ]
     },
@@ -4397,9 +4397,9 @@
      ],
      "respuesta": "eyes",
      "opciones": [
-      "smile",
+      "mouth",
       "eyes",
-      "happy"
+      "heart"
      ]
     },
     {
@@ -4413,7 +4413,7 @@
      "respuesta": "mouth",
      "opciones": [
       "mouth",
-      "smile",
+      "heart",
       "eyes"
      ]
     },
@@ -5127,10 +5127,14 @@
      "clave": "face",
      "id": "3_4.outubro.s4.face",
      "en": "Face",
-     "lamina": "pal_face",
+     "lamina": "pal_sentido_cara_lua",
      "significado": {
       "gl": "Cara",
       "es": "Cara"
+     },
+     "xesto": {
+      "gl": "Rodear a cara coas mans",
+      "es": "Rodearse la cara con las manos"
      }
     },
     "feel": {
@@ -5358,7 +5362,7 @@
        "en": "Face",
        "gl": "Cara",
        "es": "Cara",
-       "lamina": "pal_face"
+       "lamina": "pal_sentido_cara_lua"
       },
       {
        "en": "Happy",
@@ -5735,7 +5739,7 @@
      "respuesta": "quick",
      "opciones": [
       "quick",
-      "quickly",
+      "lift",
       "drop"
      ]
     },
@@ -8571,7 +8575,7 @@
      "respuesta": "careful",
      "opciones": [
       "careful",
-      "carefully",
+      "foot",
       "still"
      ]
     },
@@ -8621,7 +8625,7 @@
      ],
      "respuesta": "foot",
      "opciones": [
-      "leg",
+      "jump",
       "hop",
       "foot"
      ]
@@ -10075,7 +10079,7 @@
      "respuesta": "loud",
      "opciones": [
       "listen",
-      "drum",
+      "jump",
       "loud"
      ]
     },
@@ -10615,7 +10619,7 @@
        ],
        "respuesta": "stopwatch",
        "opciones": [
-        "clock",
+        "time",
         "stopwatch",
         "tempo"
        ]
@@ -11474,7 +11478,7 @@
      ],
      "respuesta": "leaf",
      "opciones": [
-      "branch",
+      "bird",
       "leaf",
       "green"
      ]
@@ -11491,7 +11495,7 @@
      "respuesta": "green",
      "opciones": [
       "green",
-      "branch",
+      "tall",
       "bird"
      ]
     },
@@ -13328,7 +13332,7 @@
        "opciones": [
         "canopy",
         "acorn cap",
-        "an oak grows from an acorn"
+        "hollow trunk"
        ]
       },
       {
@@ -14316,7 +14320,7 @@
      "opciones": [
       "insect",
       "hide",
-      "beetle"
+      "collect"
      ]
     },
     {
@@ -14472,7 +14476,7 @@
      "opciones": [
       "collect",
       "insect",
-      "beetle"
+      "light steps"
      ]
     },
     {
@@ -15830,8 +15834,8 @@
      "respuesta": "colour",
      "opciones": [
       "colour",
-      "dark green",
-      "light green"
+      "mix",
+      "tree"
      ]
     },
     {
@@ -16255,13 +16259,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Look slowly and you will spot a snail on the wet grass. Where is it?",
        "es": "Si miras despacio, vas a descubrir un caracol en la hierba. ¿Dónde está?",
        "gl": "Se miras amodo, vas descubrir un caracol na herba. Onde está?",
        "palabras": [
         "spot",
         "snail"
+       ],
+       "respuesta": "snail",
+       "opciones": [
+        "snail",
+        "colour",
+        "dark green"
        ]
       }
      ]
@@ -17313,7 +17323,7 @@
      "opciones": [
       "cold",
       "ice skates",
-      "skate"
+      "water"
      ]
     },
     {
@@ -17364,7 +17374,7 @@
      "respuesta": "cold",
      "opciones": [
       "cold",
-      "snow",
+      "melt",
       "white"
      ]
     },
@@ -17381,7 +17391,7 @@
      "respuesta": "water",
      "opciones": [
       "white",
-      "melt",
+      "tree",
       "water"
      ]
     },
@@ -17968,7 +17978,7 @@
        "respuesta": "thermometer",
        "opciones": [
         "thermometer",
-        "warmer",
+        "bandage",
         "what will happen if it gets warm"
        ]
       },
@@ -18876,7 +18886,7 @@
      "respuesta": "red",
      "opciones": [
       "red",
-      "add one more",
+      "cold",
       "ice"
      ]
     },
@@ -20172,8 +20182,8 @@
      "respuesta": "light",
      "opciones": [
       "light",
-      "moon",
-      "night"
+      "yellow",
+      "apple"
      ]
     },
     {
@@ -20187,7 +20197,7 @@
      ],
      "respuesta": "moon",
      "opciones": [
-      "night",
+      "apple",
       "yellow",
       "moon"
      ]
@@ -22919,8 +22929,8 @@
      ],
      "respuesta": "building",
      "opciones": [
-      "city",
-      "library",
+      "park",
+      "car",
       "building"
      ]
     },
@@ -28614,7 +28624,7 @@
      "respuesta": "theatre",
      "opciones": [
       "theatre",
-      "actress",
+      "face mask",
       "clown"
      ]
     },
@@ -28629,8 +28639,8 @@
      ],
      "respuesta": "actor",
      "opciones": [
-      "actress",
-      "clown",
+      "face mask",
+      "face",
       "actor"
      ]
     },
@@ -28677,7 +28687,7 @@
      ],
      "respuesta": "face mask",
      "opciones": [
-      "face",
+      "blue",
       "hat",
       "face mask"
      ]
@@ -30020,7 +30030,7 @@
      "opciones": [
       "crown",
       "character",
-      "queen"
+      "castle"
      ]
     },
     {
@@ -30572,7 +30582,7 @@
        "opciones": [
         "who are you today",
         "superhero",
-        "the robot walks slowly, but the hero runs fast"
+        "wizard"
        ]
       },
       {
@@ -33127,9 +33137,9 @@
        ],
        "respuesta": "puppet show",
        "opciones": [
-        "show",
+        "voice",
         "puppet show",
-        "puppet theatre"
+        "laugh"
        ]
       },
       {
@@ -34225,7 +34235,7 @@
      ],
      "respuesta": "lemon",
      "opciones": [
-      "sour",
+      "yellow",
       "sweet",
       "lemon"
      ]
@@ -34243,7 +34253,7 @@
      "opciones": [
       "sweet",
       "yellow",
-      "sour"
+      "orange"
      ]
     },
     {
@@ -34301,7 +34311,7 @@
      "opciones": [
       "sweet",
       "cat",
-      "sugar"
+      "four-sided"
      ]
     },
     {
@@ -34856,9 +34866,9 @@
        ],
        "respuesta": "spice",
        "opciones": [
-        "sprinkle spice",
+        "sweeter",
         "spice",
-        "spicy"
+        "vinegar"
        ]
       },
       {
@@ -35695,7 +35705,7 @@
      "respuesta": "large",
      "opciones": [
       "large",
-      "huge",
+      "narrow",
       "wide"
      ]
     },
@@ -35773,7 +35783,7 @@
      ],
      "respuesta": "grey",
      "opciones": [
-      "mouse",
+      "small",
       "grey",
       "big"
      ]
@@ -35864,7 +35874,7 @@
      "opciones": [
       "large",
       "narrow",
-      "elephant"
+      "from small to big"
      ]
     }
    ],
@@ -37117,8 +37127,8 @@
      "respuesta": "vegetable",
      "opciones": [
       "vegetable",
-      "salad",
-      "soup"
+      "banana",
+      "apple"
      ]
     },
     {
@@ -37207,7 +37217,7 @@
      "opciones": [
       "yellow",
       "eat",
-      "cheese"
+      "elephant"
      ]
     },
     {
@@ -37272,9 +37282,9 @@
      ],
      "respuesta": "vegetable",
      "opciones": [
-      "carrot",
+      "egg cup",
       "vegetable",
-      "soup"
+      "boil"
      ]
     },
     {
@@ -40086,8 +40096,8 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "boat",
-      "sand",
+      "blue",
+      "fish",
       "sea"
      ]
     },
@@ -40102,7 +40112,7 @@
      ],
      "respuesta": "blue",
      "opciones": [
-      "wave",
+      "shop",
       "blue",
       "sand"
      ]
@@ -41595,7 +41605,7 @@
      "respuesta": "bird",
      "opciones": [
       "bird",
-      "fly away",
+      "fly",
       "feather"
      ]
     },
@@ -42072,8 +42082,8 @@
        "respuesta": "feathers",
        "opciones": [
         "feathers",
-        "hover",
-        "soar"
+        "nest",
+        "fly away"
        ]
       },
       {
@@ -42416,6 +42426,10 @@
      "significado": {
       "gl": "Ceo",
       "es": "Cielo"
+     },
+     "xesto": {
+      "gl": "Sinalar o ceo e mirar cara arriba",
+      "es": "Señalar el cielo y mirar hacia arriba"
      }
     },
     "soar": {
@@ -42970,7 +42984,7 @@
      ],
      "respuesta": "under water",
      "opciones": [
-      "octopus",
+      "shell",
       "under water",
       "look for"
      ]
@@ -44501,7 +44515,7 @@
      ],
      "respuesta": "nature",
      "opciones": [
-      "plant",
+      "water",
       "nature",
       "pick up"
      ]
@@ -44517,7 +44531,7 @@
      "respuesta": "plant",
      "opciones": [
       "plant",
-      "nature",
+      "sun",
       "water"
      ]
     },
@@ -45886,7 +45900,7 @@
      ],
      "respuesta": "boat",
      "opciones": [
-      "paper boat",
+      "sink",
       "float",
       "boat"
      ]
@@ -47322,7 +47336,7 @@
      "respuesta": "pour",
      "opciones": [
       "pour",
-      "fill",
+      "full",
       "empty"
      ]
     },
@@ -47394,9 +47408,9 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "splash",
+      "brush, brush, brush",
       "water",
-      "wave"
+      "brush up and down"
      ]
     },
     {
@@ -49122,7 +49136,7 @@
        "opciones": [
         "rainbow-striped",
         "fall as rain",
-        "look, a rainbow"
+        "rain gauge"
        ]
       },
       {
@@ -49400,7 +49414,7 @@
        "respuesta": "prism",
        "opciones": [
         "prism",
-        "refract",
+        "where does rain come from",
         "up as steam, down as rain"
        ]
       },
@@ -50227,8 +50241,8 @@
      ],
      "respuesta": "lake",
      "opciones": [
-      "stream",
-      "river bank",
+      "sea urchin",
+      "fish",
       "lake"
      ]
     },
@@ -50290,7 +50304,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "boat",
+      "shell",
       "sea",
       "fish"
      ]
@@ -50600,7 +50614,7 @@
        "opciones": [
         "waterfall",
         "river mouth",
-        "salt water"
+        "paddle across"
        ]
       },
       {
@@ -51672,7 +51686,7 @@
      "respuesta": "work",
      "opciones": [
       "sea food",
-      "job",
+      "rope",
       "work"
      ]
     },
@@ -51801,7 +51815,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "fishing",
+      "fish market",
       "work",
       "sea"
      ]
@@ -54476,7 +54490,7 @@
      "respuesta": "young",
      "opciones": [
       "birthday",
-      "age",
+      "backpack",
       "young"
      ]
     },
@@ -54493,7 +54507,7 @@
      "opciones": [
       "backpack",
       "birthday",
-      "age"
+      "tall"
      ]
     },
     {
@@ -54625,7 +54639,7 @@
      "opciones": [
       "big",
       "birthday",
-      "age"
+      "farewell hug"
      ]
     }
    ],
@@ -55935,7 +55949,7 @@
      ],
      "respuesta": "beach",
      "opciones": [
-      "sand",
+      "spade",
       "bucket",
       "beach"
      ]

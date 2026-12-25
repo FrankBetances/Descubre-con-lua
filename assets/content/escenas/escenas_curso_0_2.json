@@ -188,7 +188,7 @@
      ],
      "respuesta": "smile",
      "opciones": [
-      "baby",
+      "kiss",
       "hands",
       "smile"
      ]
@@ -204,9 +204,9 @@
      ],
      "respuesta": "cheerful",
      "opciones": [
-      "smile",
+      "hands",
       "cheerful",
-      "baby"
+      "kiss"
      ]
     },
     {
@@ -1233,8 +1233,8 @@
      "respuesta": "smile",
      "opciones": [
       "smile",
-      "face",
-      "mouth"
+      "eyes",
+      "hug"
      ]
     },
     {
@@ -1279,8 +1279,8 @@
      "respuesta": "eyes",
      "opciones": [
       "eyes",
-      "happy",
-      "tickle"
+      "mouth",
+      "hug"
      ]
     },
     {
@@ -1304,9 +1304,9 @@
      ],
      "respuesta": "happy",
      "opciones": [
-      "baby",
+      "eyes",
       "happy",
-      "mummy"
+      "hello"
      ]
     },
     {
@@ -1335,8 +1335,8 @@
      ],
      "respuesta": "happy",
      "opciones": [
-      "smile",
-      "face",
+      "eyes",
+      "hello",
       "happy"
      ]
     },
@@ -1369,7 +1369,7 @@
      "opciones": [
       "eyes",
       "mouth",
-      "happy"
+      "hug"
      ]
     }
    ],
@@ -1412,6 +1412,26 @@
      "significado": {
       "gl": "Contento, contenta",
       "es": "Contento, contenta"
+     }
+    },
+    "hello": {
+     "clave": "hello",
+     "id": "3_4.setembro.s1.hello",
+     "en": "Hello",
+     "lamina": "pal_hello",
+     "significado": {
+      "gl": "Ola",
+      "es": "Hola"
+     }
+    },
+    "hug": {
+     "clave": "hug",
+     "id": "3_4.setembro.s3.hug",
+     "en": "Hug",
+     "lamina": "pal_hug",
+     "significado": {
+      "gl": "Abrazar",
+      "es": "Abrazar"
      }
     },
     "mouth": {
@@ -1796,7 +1816,7 @@
      "respuesta": "water",
      "opciones": [
       "water",
-      "wet",
+      "towel",
       "dry"
      ]
     },
@@ -2409,7 +2429,7 @@
      "respuesta": "eyes",
      "opciones": [
       "eyes",
-      "hair",
+      "drip",
       "tummy"
      ]
     },
@@ -2503,7 +2523,7 @@
      "opciones": [
       "eyes",
       "mouth",
-      "hair"
+      "tummy"
      ]
     },
     {
@@ -2999,7 +3019,7 @@
      "opciones": [
       "soft",
       "hug",
-      "blanket"
+      "teddy"
      ]
     },
     {
@@ -3706,7 +3726,7 @@
      "respuesta": "smile",
      "opciones": [
       "smile",
-      "face",
+      "hello",
       "eyes"
      ]
     },
@@ -3721,7 +3741,7 @@
      ],
      "respuesta": "eyes",
      "opciones": [
-      "smile",
+      "nose",
       "hello",
       "eyes"
      ]
@@ -4184,7 +4204,7 @@
      "opciones": [
       "hands",
       "feet",
-      "fingers"
+      "tummy"
      ]
     },
     {
@@ -4198,7 +4218,7 @@
      "respuesta": "fingers",
      "opciones": [
       "feet",
-      "clap",
+      "tummy",
       "fingers"
      ]
     },
@@ -4788,7 +4808,7 @@
      ],
      "respuesta": "brown",
      "opciones": [
-      "basket",
+      "hard",
       "stone",
       "brown"
      ]
@@ -4805,7 +4825,7 @@
      "opciones": [
       "soft",
       "hard",
-      "stone"
+      "hands"
      ]
     },
     {
@@ -4910,7 +4930,7 @@
      "respuesta": "hard",
      "opciones": [
       "hard",
-      "stone",
+      "hands",
       "soft"
      ]
     },
@@ -4925,7 +4945,7 @@
      ],
      "respuesta": "brown",
      "opciones": [
-      "soft",
+      "hands",
       "hard",
       "brown"
      ]
@@ -5451,7 +5471,7 @@
      "respuesta": "brown",
      "opciones": [
       "brown",
-      "chestnut",
+      "tree",
       "leaf"
      ]
     },
@@ -5547,8 +5567,8 @@
      "respuesta": "brown",
      "opciones": [
       "brown",
-      "basket",
-      "chestnut"
+      "tree",
+      "wind"
      ]
     }
    ],
@@ -5986,7 +6006,7 @@
      "opciones": [
       "hot",
       "cold",
-      "warm"
+      "chestnut"
      ]
     },
     {
@@ -6105,9 +6125,9 @@
      ],
      "respuesta": "hot",
      "opciones": [
-      "fire",
+      "chestnut",
       "hot",
-      "warm"
+      "milk"
      ]
     },
     {
@@ -7278,7 +7298,7 @@
      "opciones": [
       "nose",
       "warm",
-      "hot"
+      "cold"
      ]
     },
     {
@@ -7893,7 +7913,7 @@
      "respuesta": "snuggly",
      "opciones": [
       "soft",
-      "hug",
+      "warm",
       "snuggly"
      ]
     },
@@ -8393,8 +8413,8 @@
      "respuesta": "light",
      "opciones": [
       "light",
-      "star",
-      "moon"
+      "shadow",
+      "hands"
      ]
     },
     {
@@ -8513,7 +8533,7 @@
      ],
      "respuesta": "twinkly",
      "opciones": [
-      "star",
+      "moon",
       "twinkly",
       "light"
      ]
@@ -9591,7 +9611,7 @@
      "opciones": [
       "dog",
       "cat",
-      "woof"
+      "basket"
      ]
     },
     {
@@ -10911,7 +10931,7 @@
      "opciones": [
       "fly",
       "hen",
-      "bird"
+      "bee"
      ]
     },
     {
@@ -10926,7 +10946,7 @@
      "respuesta": "chirpy",
      "opciones": [
       "hen",
-      "bird",
+      "bee",
       "chirpy"
      ]
     },
@@ -11523,7 +11543,7 @@
      "respuesta": "dreamy",
      "opciones": [
       "blanket",
-      "sleep",
+      "bed",
       "dreamy"
      ]
     },
@@ -12018,7 +12038,7 @@
      "respuesta": "red",
      "opciones": [
       "mask",
-      "drum",
+      "smile",
       "red"
      ]
     },
@@ -13191,7 +13211,7 @@
      "opciones": [
       "box",
       "eyes",
-      "face"
+      "teddy"
      ]
     },
     {
@@ -13757,7 +13777,7 @@
      "opciones": [
       "music",
       "clap",
-      "drum"
+      "bell"
      ]
     },
     {
@@ -14936,7 +14956,7 @@
      ],
      "respuesta": "sweet",
      "opciones": [
-      "banana",
+      "cup",
       "mouth",
       "sweet"
      ]
@@ -15041,7 +15061,7 @@
      "opciones": [
       "mouth",
       "sweet",
-      "banana"
+      "cup"
      ]
     },
     {
@@ -17267,7 +17287,7 @@
      "opciones": [
       "rain",
       "drip",
-      "wet"
+      "coat"
      ]
     },
     {
@@ -17280,7 +17300,7 @@
      ],
      "respuesta": "drip",
      "opciones": [
-      "wet",
+      "duck",
       "coat",
       "drip"
      ]
@@ -17308,7 +17328,7 @@
      "opciones": [
       "wet",
       "duck",
-      "splash"
+      "flower"
      ]
     },
     {
@@ -17369,8 +17389,8 @@
      ],
      "respuesta": "drip",
      "opciones": [
-      "rain",
-      "wet",
+      "coat",
+      "duck",
       "drip"
      ]
     },
@@ -17387,7 +17407,7 @@
      "opciones": [
       "coat",
       "wet",
-      "drip"
+      "duck"
      ]
     },
     {
@@ -18477,7 +18497,7 @@
      "respuesta": "fingers",
      "opciones": [
       "fingers",
-      "hands",
+      "brush",
       "towel"
      ]
     },
@@ -18577,7 +18597,7 @@
      "respuesta": "drum fingers",
      "opciones": [
       "clap",
-      "fingers",
+      "hands",
       "drum fingers"
      ]
     },
@@ -19067,7 +19087,7 @@
      "respuesta": "water",
      "opciones": [
       "duck",
-      "wet",
+      "feet",
       "water"
      ]
     },
@@ -19081,7 +19101,7 @@
      ],
      "respuesta": "feet",
      "opciones": [
-      "wet",
+      "bath",
       "feet",
       "duck"
      ]
@@ -19112,8 +19132,8 @@
      ],
      "respuesta": "wet",
      "opciones": [
-      "bath",
-      "rain",
+      "hands",
+      "water",
       "wet"
      ]
     },
@@ -19153,7 +19173,7 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "splash",
+      "feet",
       "duck",
       "water"
      ]
@@ -19201,7 +19221,7 @@
      ],
      "respuesta": "feet",
      "opciones": [
-      "wet",
+      "rain",
       "bath",
       "feet"
      ]
@@ -20298,7 +20318,7 @@
      "respuesta": "bubbles",
      "opciones": [
       "dry",
-      "bath",
+      "duck",
       "bubbles"
      ]
     },
@@ -20923,7 +20943,7 @@
      "respuesta": "floating",
      "opciones": [
       "water",
-      "bubbles",
+      "fly",
       "floating"
      ]
     },
@@ -21416,8 +21436,8 @@
      "respuesta": "sea",
      "opciones": [
       "sea",
-      "sand",
-      "water"
+      "sun",
+      "feet"
      ]
     },
     {
@@ -21446,9 +21466,9 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "wave",
+      "sun",
       "water",
-      "boat"
+      "feet"
      ]
     },
     {
@@ -21519,7 +21539,7 @@
      "respuesta": "sparkling sea",
      "opciones": [
       "splash",
-      "sea",
+      "sand",
       "sparkling sea"
      ]
     },
@@ -21534,9 +21554,9 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "boat",
+      "sun",
       "water",
-      "sand"
+      "feet"
      ]
     },
     {
@@ -22040,8 +22060,8 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "wave",
-      "boat",
+      "blue",
+      "ball",
       "water"
      ]
     },
@@ -22058,7 +22078,7 @@
      "opciones": [
       "boat",
       "blue",
-      "water"
+      "ball"
      ]
     },
     {
@@ -22072,7 +22092,7 @@
      "respuesta": "wave",
      "opciones": [
       "wave",
-      "sea",
+      "ball",
       "blue"
      ]
     },
@@ -22144,9 +22164,9 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "boat",
+      "blue",
       "water",
-      "wave"
+      "ball"
      ]
     },
     {
@@ -22177,7 +22197,7 @@
      "respuesta": "blue",
      "opciones": [
       "boat",
-      "sea",
+      "ball",
       "blue"
      ]
     }
@@ -23198,7 +23218,7 @@
      ],
      "respuesta": "smile",
      "opciones": [
-      "baby",
+      "teddy",
       "smile",
       "hug"
      ]
@@ -23319,7 +23339,7 @@
      ],
      "respuesta": "smile",
      "opciones": [
-      "baby",
+      "kiss",
       "teddy",
       "smile"
      ]

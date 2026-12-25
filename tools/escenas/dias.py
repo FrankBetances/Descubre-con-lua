@@ -5,8 +5,8 @@ Cada edad tiene su fichero tools/escenas/dias_<curso>.txt:
     # 5_6.decembro.s4
     hang ornaments | lugar | new year | c | en | es | gl
 
-palabra | tipo de conexión | otra palabra de la escena | t (tocar la lámina) o
-c (con el cuerpo) | y la pregunta en inglés, castellano y gallego. La pregunta
+palabra | tipo de conexión | otra palabra de la escena | t (tocar: responde la
+palabra), b (tocar: responde la otra, la conectada) o c (con el cuerpo) | y la pregunta en inglés, castellano y gallego. La pregunta
 tiene dos partes: una frase que une las dos palabras y, al final, lo que se
 pide. La primera parte es la conexión que la app enseña con la palabra.
 
@@ -212,7 +212,8 @@ def revisa(curso: str, de_nucleo: bool = False) -> list[str]:
             for x in (k, q["con"]):
                 if not nombra(x, q["en"]):
                     fallos.append(f"{donde}: la frase no dice «{x}»: {q['en']}")
-            if q["modo"] not in "tc" or (q["modo"] == "t" and not pal[k].get("lamina")):
+            tocada = {"t": k, "b": q["con"]}.get(q["modo"])
+            if q["modo"] not in ("t", "b", "c") or (tocada and not pal[tocada].get("lamina")):
                 fallos.append(f"{donde}: modo «{q['modo']}» (sin lámina va con c)")
             for l in ("en", "es", "gl"):
                 if not frase(q[l]):

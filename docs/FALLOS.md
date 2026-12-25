@@ -369,3 +369,13 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: el run 51572653730 de main pasó todos los gates, compiló el AAB y se apagó en «Quitar del AAB los símbolos de depuración» («The runner has received a shutdown signal»). El mismo commit había salido en verde en la rama. Lo hizo Claude Code.
 - Causa raíz: ese paso solo corre en main y reescribía el AAB con el demonio de Gradle vivo; el arreglo de F-20261222-1 lo paraba solo en el paso de la rama. Que fuera la memoria es una inferencia, no una medida.
 - Guarda: tools/check_ci_timeouts.py (falla si tools/aab_sin_simbolos.py corre con el demonio de Gradle vivo; en rojo con el flujo anterior) y .github/workflows/ci.yml (para el demonio y escribe la memoria libre antes)
+
+## F-20261225-1 · Al tocar la imagen en EMPEZAR no pasaba nada
+- Qué pasó: en el build 26 de TestFlight, Frank tocó la imagen de una pregunta y ni se seleccionó ni hubo celebración. Ese build era anterior a la mejora. Y en la rama la mejora solo cubría las preguntas de tocar: 2789 preguntas de hacer con el cuerpo y el juego del par enseñaban imágenes que no respondían. Lo hizo Claude Code.
+- Causa raíz: el gate miraba las preguntas de tipo toca, no toda imagen que se enseña al niño junto a una pregunta.
+- Guarda: test/features/ningunha_imaxe_queda_test.dart (toca las imágenes de las preguntas, también las de cuerpo y las del par, y exige la celebración) y tools/check_celebracion.py (falla si una de esas pantallas pinta una imagen quieta)
+
+## F-20261225-2 · Imágenes que no enseñaban lo que decía la frase
+- Qué pasó: al mirar una a una las 2356 láminas de las preguntas de cuerpo aparecieron unas cuarenta que no enseñan lo que se dice: una ardilla que no estaba, un azul que era naranja y un lobo en las dos frases de despedida de Lúa, que es una gata. Lo hizo Claude Code.
+- Causa raíz: las láminas de frase salieron de piezas genéricas y ningún gate comparaba lo que se ve con lo que se nombra.
+- Guarda: tools/check_laminas.py (cada lámina apunta lo que enseña; falla si una frase de la lista no lleva su dibujo o si una que nombra a Lúa lleva un lobo, un zorro o un perro)

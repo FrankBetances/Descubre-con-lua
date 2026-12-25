@@ -31,6 +31,11 @@ no está, con la palabra que sí dice, en tools/escenas/sinonimos_toca.txt.
 Y en las cinco edades falla si la lista de una semana (assets/content/tpr) y la
 escena de esa misma semana dan a la misma palabra otro significado gl/es u otra
 lámina: «Palabras del día» y la pregunta enseñarían cosas distintas.
+O-20261224-1, en cada pregunta de tocar responde una sola imagen: falla si
+ofrece una distractora de una pareja de tools/escenas/non_distraen.txt, si dos
+opciones enseñan el mismo dibujo, si la petición (la última frase) nombra una
+distractora o si una línea del fichero no se usa (no existe ninguna de sus dos
+palabras).
 Cada ejecución comprueba antes que la guarda salta con ejemplos malos.
 
     python3 tools/check_escenas_sin_plantilla.py [curso_5_6 …]
@@ -47,6 +52,8 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "tools"))
 from escenas.dias import es_molde  # noqa: E402
+from escenas.distraen import debuxo, mapa, parejas, peticion  # noqa: E402
+from gen_escenas import nombra  # noqa: E402
 ESC = RAIZ / "assets/content/escenas"
 CURSOS = ["curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
 TOPE_MOLDE = 12
@@ -156,6 +163,41 @@ def revisar_conexiones(cursos: list[str]) -> tuple[list[str], int]:
     return list(fallos) + moldes_repetidos(list(unicas.values())), total
 
 
+def revisar_unha(e: dict, vetos: dict) -> list[str]:
+    """Las preguntas de tocar de una escena en las que responde más de una."""
+    out = []
+    for q in [*e["cadena"], *(q for dia in e.get("dias", []) for q in dia["cadena"])]:
+        if q["tipo"] != "toca":
+            continue
+        resp, ops = q["respuesta"], q["opciones"]
+        nome = f"{e['id']}: «{q['en']}»"
+        if len({debuxo(e["palabras"][k]["lamina"]) for k in ops}) != len(ops):
+            out.append(f"{nome}: dos opciones con el mismo dibujo ({', '.join(ops)})")
+        for d in ops:
+            if d == resp:
+                continue
+            if {None, e["id"]} & vetos.get((resp, d), set()):
+                out.append(f"{nome}: «{d}» también responde (non_distraen.txt)")
+            if nombra(d, peticion(q["en"])):
+                out.append(f"{nome}: la petición nombra la distractora «{d}»")
+    return out
+
+
+def lineas_sin_uso(lista: list[tuple], palabras: set[str]) -> list[str]:
+    return [f"línea de non_distraen.txt que no se usa: {r} | {d}"
+            for _, r, d, _ in lista if r not in palabras and d not in palabras]
+
+
+def revisar_distractoras() -> list[str]:
+    lista = parejas()
+    vetos, out, palabras = mapa(lista), [], set()
+    for curso in ["curso_0_2", *CURSOS]:
+        for e in json.loads((ESC / f"escenas_{curso}.json").read_text(encoding="utf-8"))["escenas"]:
+            out += revisar_unha(e, vetos)
+            palabras |= set(e["palabras"])
+    return list(dict.fromkeys(out + lineas_sin_uso(lista, palabras)))
+
+
 def probar_guarda() -> None:
     """La guarda salta con lo que tiene que parar."""
     p = {k: {"en": en, "significado": {"es": es, "gl": gl}} for k, en, es, gl in
@@ -177,6 +219,19 @@ def probar_guarda() -> None:
     assert not revisar_semana(ola, [lista])
     for malo in (dict(lista, es="Saludar con la mano"), dict(lista, gl="Acenar"), dict(lista, lamina="pal_wave")):
         assert revisar_semana(ola, [malo]), f"la guarda no salta con la lista {malo}"
+    vetos = mapa(parejas("sky | night | tamén é ceo\nz.z | sun | moon | só aí\n"))
+    ceo = {"id": "x.x", "palabras": {k: {"lamina": f"non_hai_{k}"} for k in ("sky", "night", "sun", "moon")},
+           "cadena": [{"tipo": "toca", "en": "Look up. Touch the sky.", "respuesta": "sky",
+                       "opciones": ["sky", "sun", "moon"]}]}
+    q = ceo["cadena"][0]
+    assert not revisar_unha(ceo, vetos)
+    assert revisar_unha(dict(ceo, cadena=[dict(q, opciones=["sky", "night", "sun"])]), vetos), "pareja"
+    assert revisar_unha(dict(ceo, cadena=[dict(q, en="Sun or sky? Touch the sky, not the sun.")]), vetos), "nombrada"
+    igual = dict(ceo, palabras=dict(ceo["palabras"], moon={"lamina": "non_hai_sun"}))
+    assert revisar_unha(igual, vetos), "mismo dibujo"
+    soa = dict(ceo, id="z.z", cadena=[dict(q, respuesta="sun", en="Touch the sun.", opciones=["sun", "moon", "sky"])])
+    assert revisar_unha(soa, vetos) and not revisar_unha(dict(soa, id="x.x"), vetos), "pareja de una escena"
+    assert lineas_sin_uso(parejas("a | b | c\n"), {"sky"}) and not lineas_sin_uso(parejas("a | b | c\n"), {"b"})
 
 
 def molde(en: str, palabras: list[str]) -> str:
@@ -315,11 +370,16 @@ def main() -> int:
         print("FALLO (O-20261221-12): " + f)
     if not listas:
         print("OK: la lista de cada semana enseña lo mismo que su escena.")
+    unha = revisar_distractoras()
+    for f in unha:
+        print("FALLO (O-20261224-1): " + f)
+    if not unha:
+        print("OK: en cada pregunta de tocar responde una sola imagen.")
     for f in fallos:
         print("FALLO (F-20261222-3): " + f)
     if not fallos:
         print(f"OK: {total} preguntas de lunes a jueves, sin molde y conectando dos palabras.")
-    return 1 if fallos or conex or sentido or listas else 0
+    return 1 if fallos or conex or sentido or listas or unha else 0
 
 
 if __name__ == "__main__":

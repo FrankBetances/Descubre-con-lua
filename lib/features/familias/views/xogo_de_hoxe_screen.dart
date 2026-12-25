@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../core/widgets/pauta_espera_recast.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
-import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/brand/lua_pixel.dart';
 import '../../../core/brand/lua_valeria.dart';
 import '../../../core/curriculum/escenas.dart';
@@ -670,11 +670,22 @@ class _DialogoLuaXogoState extends State<DialogoLuaXogo> {
                   Center(
                     child: Entrada(
                       key: ValueKey('xogo_lamina_$_i'),
-                      child: LaminaPalabra(
-                        clave: w.lamina!,
-                        significado: w.significado.resolve(lang),
-                        lang: lang,
-                        ancho: 210,
+                      // O-20261224-1: cualquier respuesta vale y la imagen
+                      // celebra.
+                      child: TocaECelebra(
+                        preguntaId: '${widget.escena.id}/xogo/$_i',
+                        opciones: [
+                          OpcionToca(
+                              id: w.clave,
+                              en: w.en,
+                              significado: w.significado,
+                              lamina: w.lamina),
+                        ],
+                        language: lang,
+                        audioService: widget.audioService,
+                        onAcerto: (_) {},
+                        prefixoClave: 'xogo_toca',
+                        senMarco: 210,
                       ),
                     ),
                   ),

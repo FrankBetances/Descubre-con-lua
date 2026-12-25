@@ -258,7 +258,7 @@
      "opciones": [
       "door",
       "hello",
-      "school"
+      "teacher"
      ]
     },
     {
@@ -1692,7 +1692,7 @@
      "respuesta": "window",
      "opciones": [
       "window",
-      "school",
+      "toy boat",
       "blue"
      ]
     },
@@ -3113,8 +3113,8 @@
      "respuesta": "family",
      "opciones": [
       "family",
-      "grandpa",
-      "baby"
+      "home",
+      "hug"
      ]
     },
     {
@@ -3412,13 +3412,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "The shell is on the beach: there it is! Point!",
        "es": "La concha está en la playa: ¡ahí está! ¡Señala!",
        "gl": "A cuncha está na praia: aí está! Sinala!",
        "palabras": [
         "there it is",
         "shell"
+       ],
+       "respuesta": "shell",
+       "opciones": [
+        "dad",
+        "shell",
+        "mum"
        ]
       }
      ]
@@ -6069,7 +6075,7 @@
      "respuesta": "neck",
      "opciones": [
       "neck",
-      "shoulders",
+      "toes",
       "knees"
      ]
     },
@@ -6083,7 +6089,7 @@
      ],
      "respuesta": "head",
      "opciones": [
-      "shoulders",
+      "toes",
       "knees",
       "head"
      ]
@@ -6125,7 +6131,7 @@
      ],
      "respuesta": "toes",
      "opciones": [
-      "feet",
+      "blue",
       "red",
       "toes"
      ]
@@ -6169,7 +6175,7 @@
      "respuesta": "shoulders",
      "opciones": [
       "elbow",
-      "shoulder",
+      "one, two, toes",
       "shoulders"
      ]
     },
@@ -7183,7 +7189,7 @@
      "respuesta": "ears",
      "opciones": [
       "smell",
-      "head",
+      "flower",
       "ears"
      ]
     },
@@ -7199,7 +7205,7 @@
      "opciones": [
       "flower",
       "mouth",
-      "head"
+      "hands on your tummy"
      ]
     },
     {
@@ -7515,8 +7521,8 @@
        "respuesta": "cheeks",
        "opciones": [
         "cheeks",
-        "close your eyes and listen",
-        "look"
+        "blink",
+        "moustache"
        ]
       },
       {
@@ -7610,12 +7616,18 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Round and round the garden, look for a flower. Point!",
        "es": "Alrededor del jardín buscamos una flor. ¡Señala!",
        "gl": "Arredor do xardín buscamos unha flor. Sinala!",
        "palabras": [
         "round and round the garden",
+        "flower"
+       ],
+       "respuesta": "flower",
+       "opciones": [
+        "spin like a top",
+        "look",
         "flower"
        ]
       },
@@ -8412,7 +8424,7 @@
      ],
      "respuesta": "legs",
      "opciones": [
-      "run",
+      "feet",
       "clap",
       "legs"
      ]
@@ -8903,7 +8915,7 @@
        "opciones": [
         "thumb",
         "wiggle",
-        "wiggle your fingers"
+        "hands and feet"
        ]
       },
       {
@@ -9793,7 +9805,7 @@
      "opciones": [
       "stop",
       "music",
-      "drum"
+      "fast"
      ]
     },
     {
@@ -11107,7 +11119,7 @@
      ],
      "respuesta": "autumn",
      "opciones": [
-      "leaf",
+      "walk softly",
       "autumn",
       "slowly"
      ]
@@ -11499,13 +11511,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Look at the ducks, they swim slowly. Point!",
        "es": "¡Mira los patos! Nadan despacio. ¡Señala!",
        "gl": "Mira os patos! Nadan amodo. Sinala!",
        "palabras": [
         "look at the ducks",
         "slowly"
+       ],
+       "respuesta": "look at the ducks",
+       "opciones": [
+        "look at the ducks",
+        "broken",
+        "fall"
        ]
       },
       {
@@ -12696,13 +12714,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Where is the squirrel? It loves autumn. Look up!",
        "es": "¿Dónde está la ardilla? Le encanta el otoño. ¡Mira arriba!",
        "gl": "Onde está o esquío? Encántalle o outono. Mira arriba!",
        "palabras": [
         "where is the squirrel",
         "autumn"
+       ],
+       "respuesta": "where is the squirrel",
+       "opciones": [
+        "leaves are falling",
+        "hold your hat",
+        "where is the squirrel"
        ]
       },
       {
@@ -14828,8 +14852,8 @@
      "respuesta": "fruit",
      "opciones": [
       "fruit",
-      "grape",
-      "kiwi"
+      "potato",
+      "corn"
      ]
     },
     {
@@ -15003,8 +15027,8 @@
      "respuesta": "fruit",
      "opciones": [
       "fruit",
-      "kiwi",
-      "pick"
+      "pot",
+      "cool to touch"
      ]
     }
    ],
@@ -17592,7 +17616,7 @@
      ],
      "respuesta": "light",
      "opciones": [
-      "night",
+      "under the quilt",
       "light",
       "snow"
      ]
@@ -17609,7 +17633,7 @@
      "respuesta": "star",
      "opciones": [
       "star",
-      "night",
+      "hang",
       "lamp"
      ]
     },
@@ -17791,12 +17815,18 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "A little light shines on the tree. Point to it!",
        "es": "Una lucecita brilla en el árbol. ¡Señálala!",
        "gl": "Unha luciña brilla na árbore. Sinálaa!",
        "palabras": [
         "on the tree",
+        "light"
+       ],
+       "respuesta": "light",
+       "opciones": [
+        "warm as toast",
+        "under the quilt",
         "light"
        ]
       },
@@ -17928,13 +17958,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "The candle makes a golden light. Where is golden?",
        "es": "La vela da una luz dorada. ¿Dónde ves dorado?",
        "gl": "A candea dá unha luz dourada. Onde ves dourado?",
        "palabras": [
         "golden",
         "candle"
+       ],
+       "respuesta": "golden",
+       "opciones": [
+        "golden",
+        "merry christmas",
+        "ribbon"
        ]
       },
       {
@@ -18868,7 +18904,7 @@
      "opciones": [
       "sleep",
       "moon",
-      "night"
+      "teddy"
      ]
     },
     {
@@ -18883,7 +18919,7 @@
      "respuesta": "star",
      "opciones": [
       "star",
-      "night",
+      "teddy",
       "sleep"
      ]
     },
@@ -18968,7 +19004,7 @@
      "respuesta": "bedroom",
      "opciones": [
       "bedroom",
-      "bed",
+      "follow the light",
       "night"
      ]
     }
@@ -19173,13 +19209,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Look at the lights: one is like a star. Point!",
        "es": "Mira las luces: una parece una estrella. ¡Señala!",
        "gl": "Mira as luces: unha parece unha estrela. Sinala!",
        "palabras": [
         "look at the lights",
         "star"
+       ],
+       "respuesta": "star",
+       "opciones": [
+        "cushion",
+        "star",
+        "bedroom"
        ]
       }
      ]
@@ -21991,12 +22033,18 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "This spotty dress is full of dots. Point!",
        "es": "Este vestido de lunares tiene muchos puntos. ¡Señala!",
        "gl": "Este vestido de lunares ten moitos puntos. Sinala!",
        "palabras": [
         "spotty",
+        "dress"
+       ],
+       "respuesta": "dress",
+       "opciones": [
+        "woolly",
+        "beep, beep, bus",
         "dress"
        ]
       },
@@ -22098,7 +22146,7 @@
      "clave": "dress",
      "id": "3_4.maio.s2.dress",
      "en": "Dress",
-     "lamina": "pal_dress",
+     "lamina": "pal_sentido_vestido_lunares",
      "significado": {
       "gl": "Vestirse",
       "es": "Vestirse"
@@ -22375,7 +22423,7 @@
        "en": "Dress",
        "gl": "Vestirse",
        "es": "Vestirse",
-       "lamina": "pal_dress"
+       "lamina": "pal_sentido_vestido_lunares"
       },
       {
        "en": "Trousers",
@@ -22585,7 +22633,7 @@
        "en": "Dress",
        "gl": "Vestirse",
        "es": "Vestirse",
-       "lamina": "pal_dress"
+       "lamina": "pal_sentido_vestido_lunares"
       },
       {
        "en": "Trousers",
@@ -22770,7 +22818,7 @@
      "respuesta": "weather",
      "opciones": [
       "weather",
-      "cloudy",
+      "wait",
       "inside"
      ]
     },
@@ -22875,7 +22923,7 @@
      "respuesta": "wet",
      "opciones": [
       "boots",
-      "puddle",
+      "coat",
       "wet"
      ]
     },
@@ -22950,7 +22998,7 @@
      "opciones": [
       "cloudy",
       "wait",
-      "rain"
+      "stomp your boots"
      ]
     }
    ],
@@ -25378,8 +25426,8 @@
      ],
      "respuesta": "sofa",
      "opciones": [
-      "living room",
-      "armchair",
+      "stairs",
+      "door",
       "sofa"
      ]
     },
@@ -26702,8 +26750,8 @@
      "respuesta": "pet",
      "opciones": [
       "pet",
-      "kitten",
-      "puppy"
+      "feed",
+      "milk"
      ]
     },
     {
@@ -29892,13 +29940,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "A toy tiger sits here. Where's teddy? Look!",
        "es": "Aquí está el tigre de juguete. ¿Y el osito? ¡Busca!",
        "gl": "Aquí está o tigre de xoguete. E o osiño? Busca!",
        "palabras": [
         "where's teddy",
         "tiger"
+       ],
+       "respuesta": "where's teddy",
+       "opciones": [
+        "what do you want",
+        "scratch",
+        "where's teddy"
        ]
       },
       {
@@ -29989,13 +30043,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Look in the tree: where's the monkey? Point!",
        "es": "Mira el árbol: ¿dónde está el mono? ¡Señala!",
        "gl": "Mira a árbore: onde está o mono? Sinala!",
        "palabras": [
         "where's the monkey",
         "tree"
+       ],
+       "respuesta": "where's the monkey",
+       "opciones": [
+        "wrinkly",
+        "brr, the arctic",
+        "where's the monkey"
        ]
       },
       {
@@ -30747,7 +30807,7 @@
      ],
      "respuesta": "monster",
      "opciones": [
-      "alien",
+      "crown",
       "robot",
       "monster"
      ]
@@ -32189,7 +32249,7 @@
      "respuesta": "yellow",
      "opciones": [
       "green",
-      "sun",
+      "find something red",
       "yellow"
      ]
     },
@@ -32482,13 +32542,19 @@
      ],
      "cadena": [
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Red, red, red, then white makes pink. Where's pink?",
        "es": "El rojo con blanco da rosa. ¿Dónde hay rosa?",
        "gl": "O vermello con branco dá rosa. Onde hai rosa?",
        "palabras": [
         "red, red, red",
         "pink"
+       ],
+       "respuesta": "pink",
+       "opciones": [
+        "pink",
+        "up it goes",
+        "which one is blue"
        ]
       },
       {
@@ -32502,13 +32568,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Purple and blue look close. Which one is blue?",
        "es": "El morado y el azul se parecen. ¿Cuál es azul?",
        "gl": "O morado e o azul parécense. Cal é o azul?",
        "palabras": [
         "which one is blue",
         "purple"
+       ],
+       "respuesta": "which one is blue",
+       "opciones": [
+        "pink",
+        "which one is blue",
+        "white"
        ]
       },
       {
@@ -33949,7 +34021,7 @@
        "respuesta": "hoop",
        "opciones": [
         "hoop",
-        "inside the hoop",
+        "yum yum",
         "pointy"
        ]
       },
@@ -35345,13 +35417,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Apples and pears are fruit. Which pear is big?",
        "es": "Manzanas y peras son fruta. ¿Qué pera es grande?",
        "gl": "Mazás e peras son froita. Que pera é grande?",
        "palabras": [
         "apples and pears",
         "pear"
+       ],
+       "respuesta": "pear",
+       "opciones": [
+        "pear",
+        "lime",
+        "mango"
        ]
       }
      ]
@@ -36324,8 +36402,8 @@
      "respuesta": "loud",
      "opciones": [
       "loud",
-      "band",
-      "drum"
+      "quiet",
+      "dance"
      ]
     },
     {
@@ -37570,7 +37648,7 @@
      "opciones": [
       "umbrella",
       "cloud",
-      "rain"
+      "hot"
      ]
     },
     {
@@ -38756,7 +38834,7 @@
      "respuesta": "plant",
      "opciones": [
       "plant",
-      "garden",
+      "seed",
       "beautiful"
      ]
     },
@@ -38929,8 +39007,8 @@
      "respuesta": "plant",
      "opciones": [
       "plant",
-      "wild",
-      "flower"
+      "small and quick",
+      "drip, drop"
      ]
     }
    ],
@@ -40257,8 +40335,8 @@
      "respuesta": "creature",
      "opciones": [
       "creature",
-      "spider",
-      "snail"
+      "flower",
+      "soil"
      ]
     },
     {
@@ -40411,7 +40489,7 @@
      "opciones": [
       "butterfly",
       "crawl",
-      "snail"
+      "land"
      ]
     },
     {
@@ -40426,8 +40504,8 @@
      "respuesta": "creature",
      "opciones": [
       "creature",
-      "ant",
-      "worm"
+      "seed in the soil",
+      "tall and green"
      ]
     }
    ],
@@ -40630,13 +40708,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "A plant is tall and green. Where's the ladybird?",
        "es": "La planta es alta y verde. ¿Y la mariquita?",
        "gl": "A planta é alta e verde. E a xoaniña?",
        "palabras": [
         "tall and green",
         "ladybird"
+       ],
+       "respuesta": "ladybird",
+       "opciones": [
+        "watch it grow",
+        "ladybird",
+        "grow, grow, grow"
        ]
       },
       {
@@ -43378,13 +43462,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Your arms are all wet! Find the towel.",
        "es": "¡Los brazos están todo mojados! Busca la toalla.",
        "gl": "Os brazos están todo mollados! Busca a toalla.",
        "palabras": [
         "all wet",
         "towel"
+       ],
+       "respuesta": "towel",
+       "opciones": [
+        "splish, splash",
+        "towel",
+        "pour it out"
        ]
       },
       {
@@ -44428,7 +44518,7 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "bath",
+      "bubbles",
       "duck",
       "water"
      ]
@@ -44501,7 +44591,7 @@
      "opciones": [
       "shower",
       "water",
-      "bathroom"
+      "brush your teeth"
      ]
     },
     {
@@ -46154,13 +46244,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "We have bread and cheese. Which is the bread?",
        "es": "Hay pan y queso. ¿Cuál es el pan?",
        "gl": "Hai pan e queixo. Cal é o pan?",
        "palabras": [
         "bread and cheese",
         "bread"
+       ],
+       "respuesta": "bread",
+       "opciones": [
+        "bread",
+        "creamy",
+        "enjoy your meal"
        ]
       },
       {
@@ -47380,8 +47476,8 @@
        ],
        "respuesta": "page",
        "opciones": [
-        "the end",
-        "story",
+        "great",
+        "imagine",
         "page"
        ]
       },
@@ -48404,7 +48500,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "boat",
+      "blue",
       "fish",
       "sea"
      ]
@@ -48420,7 +48516,7 @@
      ],
      "respuesta": "blue",
      "opciones": [
-      "fish",
+      "book",
       "blue",
       "boat"
      ]
@@ -51501,7 +51597,7 @@
      "opciones": [
       "bottom",
       "fish",
-      "shark"
+      "starfish"
      ]
     },
     {
@@ -52997,8 +53093,8 @@
      ],
      "respuesta": "summer",
      "opciones": [
-      "holiday",
-      "sun",
+      "hat",
+      "friend",
       "summer"
      ]
     },

@@ -469,6 +469,31 @@ def pinza():
     return o
 
 
+def vestido_lunares():
+    # vestirse y vestido: una niña que se pone un vestido de lunares
+    o = fondo("#fef3c7")
+    o += suelo(92, "#d6a15e", "#92400e")
+    for x in (68, 92):
+        o += tubo([(x, 74), (x, 93)], PEL, PELB, 8)
+        o.append(E(x, 94, 8, 4, "#1f2937"))
+    for s in (-1, 1):
+        o += tubo([(80 + s * 16, 44), (80 + s * 40, 56)], PEL, PELB, 7)
+    o.append(P([(66, 36), (94, 36), (112, 46), (106, 58), (96, 52), (120, 84), (40, 84), (64, 52), (54, 58),
+                (48, 46)], "#ec4899", "#831843", 3.5))
+    for x, y in ((72, 46), (90, 48), (66, 64), (84, 62), (100, 70), (54, 76), (76, 76), (96, 79)):
+        o.append(E(x, y, 4.8, 4.8, "#ffffff", "#831843", 1.5))
+    o.append(E(80, 22, 17, 17, PEL, PELB, 2.5))
+    o.append(F("M63 20 C60 -1 100 -1 97 20 C88 10 72 10 63 20 Z", "#5a3a1a"))
+    o += [E(74, 23, 2.2, 2.8, "#1f2937"), E(86, 23, 2.2, 2.8, "#1f2937")]
+    o.append(L("M74 30 Q80 35 86 30", "#9a3412", 2))
+    o += frecha((140, 22), (140, 66), "#15803d", 5)
+    return o
+
+
+# Lo que tools/check_laminas.py exige ver.
+ENSINA = {"vestido_lunares": ["vestido", "lunares"]}
+
+
 # slug → (dibujo, qué se ve)
 DEBUXOS = {
     "rio": (rio, "Un río que baja entre dos orillas verdes, con árboles a los lados."),
@@ -492,6 +517,7 @@ DEBUXOS = {
     "azucre": (azucre, "Un azucarero lleno, con su cucharilla y terrones de azúcar."),
     "aforrar": (aforrar, "Una hucha y una moneda que entra por la ranura."),
     "estreito": (estreito, "Una puerta estrecha entre dos casas, con dos flechas que la aprietan."),
+    "vestido_lunares": (vestido_lunares, "Una niña se pone un vestido lleno de lunares."),
     "pinza": (pinza, "Una pinza de la ropa muy grande, sobre la cuerda."),
     "ola": (ola, "Una ola grande del mar, rizada y con espuma."),
     "afundirse": (afundirse, "Una llave baja bajo el agua hasta el fondo, con burbujas y una flecha hacia abajo."),
@@ -539,7 +565,8 @@ def main() -> int:
     mal = []
     for slug, (dibujo, que) in DEBUXOS.items():
         ruta = LAMINAS / f"pal_sentido_{slug}.json"
-        texto = json.dumps({"vb": 160, "vh": 100, "nota": f"{que} Sen texto.", "formas": sin_t(dibujo())},
+        texto = json.dumps({"vb": 160, "vh": 100, "nota": f"{que} Sen texto.",
+                            **({"ensina": ENSINA[slug]} if slug in ENSINA else {}), "formas": sin_t(dibujo())},
                            ensure_ascii=False, indent=1) + "\n"
         if not check:
             ruta.write_text(texto, encoding="utf-8")

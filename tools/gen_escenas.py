@@ -21,6 +21,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "tools"))
+from escenas.distraen import debuxo, mapa, parejas, peticion  # noqa: E402
 TPR_DIR = RAIZ / "assets" / "content" / "tpr"
 SAIDA = RAIZ / "assets" / "content" / "escenas"
 LAMINAS = RAIZ / "assets" / "brand" / "laminas"
@@ -286,17 +287,18 @@ def dias_da_escena(curso: str, esc: dict, propias: list[str], conexiones: list[d
                               "es": frase(a_mano["es"]), "gl": frase(a_mano["gl"])})
                 conectadas.add(k)
                 q = {l: a_mano[l] for l in ("en", "es", "gl")}
-                q["tipo"] = "toca" if a_mano["modo"] == "t" else "cuerpo"
+                q["tipo"] = "cuerpo" if a_mano["modo"] == "c" else "toca"
                 q["palabras"] = [k, a_mano["con"]]
                 if q["tipo"] == "toca":
-                    # Las otras dos láminas nunca son la palabra con la que se
-                    # conecta: también está en la frase y confundiría.
+                    # Responde la palabra (t) o la conectada (b). La otra de la
+                    # frase nunca va de lámina: confundiría.
+                    buena = a_mano["con"] if a_mano["modo"] == "b" else k
                     vecinas = [o for o in dict.fromkeys([*ks, *propias])
                                if o not in (k, a_mano["con"]) and palabra(o)["lamina"]]
                     rot = n % max(1, len(vecinas))
-                    ops = [k] + (vecinas[rot:] + vecinas[:rot])[:2]
+                    ops = [buena] + (vecinas[rot:] + vecinas[:rot])[:2]
                     giro = n % 3
-                    q["respuesta"], q["opciones"] = k, ops[giro:] + ops[:giro]
+                    q["respuesta"], q["opciones"] = buena, ops[giro:] + ops[:giro]
                 _USADAS.add(q["en"].lower())
                 preguntadas.add(k)
                 preg.append({kk: q[kk] for kk in ("tipo", "en", "es", "gl", "palabras", "respuesta", "opciones") if kk in q})
@@ -542,14 +544,15 @@ def nucleo_escrito(curso: str, esc: dict, propias: list[str], conexiones: list[d
         if i is None:
             continue
         m = lineas.pop(i)[1]
-        nueva = {"tipo": "toca" if m["modo"] == "t" else "cuerpo",
+        nueva = {"tipo": "cuerpo" if m["modo"] == "c" else "toca",
                  **{l: m[l] for l in ("en", "es", "gl")}, "palabras": [k, m["con"]]}
         if nueva["tipo"] == "toca":
             vecinas = [o for o in dict.fromkeys([*propias, *esc["repasa"]])
                        if o not in (k, m["con"]) and palabra(o)["lamina"]]
             rot = n % max(1, len(vecinas))
-            ops = [k] + (vecinas[rot:] + vecinas[:rot])[:2]
-            nueva["respuesta"], nueva["opciones"] = k, ops[n % 3:] + ops[:n % 3]
+            buena = m["con"] if m["modo"] == "b" else k
+            ops = [buena] + (vecinas[rot:] + vecinas[:rot])[:2]
+            nueva["respuesta"], nueva["opciones"] = buena, ops[n % 3:] + ops[:n % 3]
         cadena[n] = nueva
         _USADAS.add(nueva["en"].lower())
         dicho = {"tipo": m["tipo"], "es": frase(m["es"]), "gl": frase(m["gl"])}
@@ -797,7 +800,75 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
             # en 0-2 salen del proyecto: sus palabras y sus preguntas.
             "capas": capas_da_escena(tema, propias, esc["repasa"], cadena, palabra),
         })
+    def palabra_de(sid: str, k: str) -> dict:
+        antes, escena[0] = escena[0], sid
+        p = palabra(k)
+        escena[0] = antes
+        return p
+
+    so_responde_unha(curso, out, palabra_de)
     return {"version": 1, "curso": curso, "escenas": out}
+
+
+def so_responde_unha(curso: str, construidas: list[dict], palabra_de) -> None:
+    """O-20261224-1: cambia las distractoras que también responderían (las de
+    tools/escenas/non_distraen.txt, el mismo dibujo o la que nombra la petición)
+    por otras palabras de la escena y, si no hay, de las anteriores de su edad.
+    No quita preguntas ni palabras (R-3569)."""
+    vetos = mapa(parejas())
+    del_escenario = [list(dict.fromkeys([e["centro"], *e["satelites"], *e["repasa"],
+                                         *(k for d in e.get("dias", []) for k in d["palabras"])]))
+                     for e in construidas]
+    for i, e in enumerate(construidas):
+        for dia in [{"cadena": e["cadena"], "palabras": []}, *e.get("dias", [])]:
+            for n, q in enumerate(dia["cadena"]):
+                if q["tipo"] != "toca":
+                    continue
+                resp, pide = q["respuesta"], peticion(q["en"])
+
+                def lamina(k: str) -> str:
+                    return (e["palabras"].get(k) or palabra_de(e["id"], k))["lamina"]
+
+                def vale(k: str, postas: list[str]) -> bool:
+                    return (k != resp and k not in postas and bool(lamina(k))
+                            and not {None, e["id"]} & vetos.get((resp, k), set())
+                            and not nombra(k, pide)
+                            and debuxo(lamina(k)) not in {debuxo(lamina(o)) for o in [resp, *postas]})
+
+                boas: list[str] = []
+                for k in q["opciones"]:
+                    if k != resp and vale(k, boas):
+                        boas.append(k)
+                if len(boas) == len(q["opciones"]) - 1 == 2:
+                    continue
+                # Primero las del día y la escena; luego las anteriores, de la
+                # más cercana a la más lejana. La primera escena mira adelante.
+                fuentes = [list(dict.fromkeys([*dia["palabras"], *del_escenario[i]])),
+                           *reversed(del_escenario[:i]), *del_escenario[i + 1:]]
+                for fuente in fuentes:
+                    candidatas = [k for k in fuente if k not in q["palabras"]]
+                    xiro = n % max(1, len(candidatas))
+                    for k in candidatas[xiro:] + candidatas[:xiro]:
+                        if len(boas) < 2 and vale(k, boas):
+                            boas.append(k)
+                    if len(boas) == 2:
+                        break
+                if len(boas) < 2:
+                    raise SystemExit(f"{e['id']}: «{q['en']}» se queda sin dos distractoras")
+                novas = iter([k for k in boas if k not in q["opciones"]])
+                ops, postas = [], set()
+                for k in q["opciones"]:
+                    if k != resp and (k not in boas or k in postas):
+                        k = next(novas)
+                    ops.append(k)
+                    postas.add(k)
+                while len(ops) < 3:
+                    ops.append(next(novas))
+                q["opciones"] = ops
+                for k in ops:
+                    if k not in e["palabras"]:
+                        e["palabras"][k] = palabra_de(e["id"], k)
+        e["palabras"] = {k: e["palabras"][k] for k in sorted(e["palabras"])}
 
 
 def ubicaciones() -> dict[str, tuple[str, int, int, str]]:

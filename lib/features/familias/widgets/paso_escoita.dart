@@ -7,6 +7,7 @@ import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../core/widgets/movimiento.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import '../../estimulacion/views/estimulacion_screen.dart';
@@ -31,6 +32,9 @@ class PasoEscoita {
     return PasoEscoita(semana: semana, peza: peza);
   }
 
+  /// O-20261224-1: en las semanas del par se tocan sus dos dibujos.
+  bool get sinalase => semana == 1 || semana == 4;
+
   String titulo(AppLanguage lang) {
     final gl = lang == AppLanguage.gl;
     return switch (semana) {
@@ -47,12 +51,14 @@ class VistaPasoEscoita extends StatelessWidget {
   final AppLanguage lang;
   final OfflineAudioService? audioService;
   final ValueChanged<AppLanguage>? onLanguageChanged;
+  final ValueChanged<OpcionToca>? onAcerto;
   const VistaPasoEscoita({
     super.key,
     required this.paso,
     required this.lang,
     required this.audioService,
     this.onLanguageChanged,
+    this.onAcerto,
   });
 
   Widget _palabra(PalabraEscoita p, {double ancho = 130}) => Column(
@@ -66,18 +72,20 @@ class VistaPasoEscoita extends StatelessWidget {
               ancho: ancho,
             ),
           const SizedBox(height: 6),
-          BotonEscuchar(
-            audioService: audioService,
-            texto: p.en,
-            language: AppLanguage.en,
-            interfaz: lang,
-            style: estiloIngles(p.en, paraNeno: true),
-            conVozLenta: true,
-            comoChip: true,
-            descripcion: p.en,
-            significado: p.significado,
-          ),
+          _voz(p),
         ],
+      );
+
+  Widget _voz(PalabraEscoita p) => BotonEscuchar(
+        audioService: audioService,
+        texto: p.en,
+        language: AppLanguage.en,
+        interfaz: lang,
+        style: estiloIngles(p.en, paraNeno: true),
+        conVozLenta: true,
+        comoChip: true,
+        descripcion: p.en,
+        significado: p.significado,
       );
 
   Text _nota(String t) => Text(
@@ -93,13 +101,26 @@ class VistaPasoEscoita extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = paso.peza;
     final gl = lang == AppLanguage.gl;
-    final par = Row(
-      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Flexible(child: Entrada(orden: 1, child: _palabra(p.a))),
-        Flexible(child: Entrada(orden: 2, child: _palabra(p.b))),
-      ],
+    final dous = {p.a.en: p.a, p.b.en: p.b};
+    final par = Entrada(
+      orden: 1,
+      child: TocaECelebra(
+        preguntaId: 'par/${p.curso}/${p.mes}/${paso.semana}',
+        opciones: [
+          for (final w in dous.values)
+            OpcionToca(
+              id: w.en,
+              en: w.en,
+              significado: w.significado,
+              lamina: w.lamina,
+            ),
+        ],
+        language: lang,
+        audioService: audioService,
+        onAcerto: onAcerto ?? (_) {},
+        prefixoClave: 'escoita_par',
+        debaixo: (o) => Center(child: _voz(dous[o.id]!)),
+      ),
     );
     final List<Widget> corpo = switch (paso.semana) {
       1 => [

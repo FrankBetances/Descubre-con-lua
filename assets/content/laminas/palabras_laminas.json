@@ -253,12 +253,12 @@
   },
   "actor": {
    "clave": "pal_cur_actor",
-   "orixe": "banco",
-   "porque": "Fluent «Performing arts»: enseña «actor» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Performing arts/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un actor con sombrero en el escenario.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_actor",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "actor's line": {
@@ -273,12 +273,12 @@
   },
   "actress": {
    "clave": "pal_cur_actress",
-   "orixe": "banco",
-   "porque": "Fluent «Performing arts»: enseña «actress» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Performing arts/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una actriz con vestido que canta en el escenario.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_actress",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "add": {
@@ -564,9 +564,9 @@
   "all the family": {
    "clave": "pal_xesto_all_the_family",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Abrir los brazos a todos», con lo que nombra la palabra.",
+   "porque": "La familia: la abuela, dos adultos, una niña y un bebé.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_all_the_family",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_all_the_family",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -1184,9 +1184,9 @@
   "autumn park": {
    "clave": "pal_xesto_autumn_park",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Señalar el parque en el mapa», con lo que nombra la palabra.",
+   "porque": "Un parque con un árbol marrón y naranja, un banco y hojas en el suelo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_autumn_park",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_autumn_park",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -2754,9 +2754,9 @@
   "bitter": {
    "clave": "pal_xesto_bitter",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Poner cara de sorpresa y arrugar la nariz», con lo que nombra la palabra.",
+   "porque": "Una lima y una cara de amargo con la lengua fuera.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_bitter",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_bitter",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -3543,12 +3543,12 @@
   },
   "bottom": {
    "clave": "pal_cur_bottom",
-   "orixe": "banco",
-   "porque": "Fluent «Downwards button»: enseña «bottom» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Downwards button/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño sentado de espaldas y una flecha al culito.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_bottom",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "bounce": {
@@ -5044,9 +5044,9 @@
   "can you find something red": {
    "clave": "pal_xesto_can_you_find_something_red",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Buscar alrededor», con lo que nombra la palabra.",
+   "porque": "Una lupa sobre una manzana roja.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_can_you_find_something_red",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_can_you_find_something_red",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -5485,9 +5485,9 @@
   "cat and hat rhyme": {
    "clave": "pal_xesto_cat_and_hat_rhyme",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Señalar la cabeza y hacer un gato», con lo que nombra la palabra.",
+   "porque": "Un gato con sombrero.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_cat_and_hat_rhyme",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_cat_and_hat_rhyme",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -10135,10 +10135,10 @@
   "drawing folder": {
    "clave": "pal_drawing_folder",
    "orixe": "nova",
-   "porque": "Carpeta azul abierta asomando una lámina de dibujo guardada dentro.",
+   "porque": "Una carpeta con el dibujo de una flor.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#drawing_folder",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_drawing_folder",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -10173,12 +10173,12 @@
    "revisado": true
   },
   "dress": {
-   "clave": "pal_dress",
-   "orixe": "nova",
-   "porque": "Niño metiendo la cabeza por la camiseta para vestirse.",
+   "clave": "pal_sentido_vestido_lunares",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#dress",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_vestido_lunares.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -10994,12 +10994,12 @@
   },
   "enough": {
    "clave": "pal_cur_enough",
-   "orixe": "banco",
-   "porque": "Fluent «Raised hand»: enseña «enough» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Raised hand/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una cesta llena de manzanas.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_enough",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "enter on the left and exit on the right": {
@@ -11044,12 +11044,12 @@
   },
   "eraser": {
    "clave": "pal_cur_eraser",
-   "orixe": "banco",
-   "porque": "Fluent «Pencil»: enseña «eraser» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Pencil/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una goma de borrar rosa y azul junto a una raya de lápiz.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_eraser",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "escalator": {
@@ -11265,10 +11265,10 @@
   "estuary": {
    "clave": "pal_estuary",
    "orixe": "nova",
-   "porque": "Ría azul que se ensancha entre colinas verdes hasta llegar al mar.",
+   "porque": "La ría con sus barcas, entre el mar y el río.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#estuary",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_estuary",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -11855,10 +11855,10 @@
   "far": {
    "clave": "pal_far",
    "orixe": "nova",
-   "porque": "Niño con el brazo estirado señalando muy lejos al final de un camino largo.",
+   "porque": "Una estrella muy pequeña, lejos, al final del camino.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#far",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_far",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -12074,12 +12074,12 @@
   },
   "feathers": {
    "clave": "pal_feathers",
-   "orixe": "composta",
-   "porque": "Plumas ligeras y niño acariciando suavemente sus propios brazos.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#feathers",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un pájaro con una cola de plumas largas.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_feathers",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "feathery": {
@@ -14555,10 +14555,10 @@
   "gently down the stream": {
    "clave": "pal_gently_down_the_stream",
    "orixe": "nova",
-   "porque": "Barquita con remos navegando suavemente río abajo.",
+   "porque": "Una barca que baja por un río con sus dos orillas.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#gently_down_the_stream",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_gently_down_the_stream",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -15525,9 +15525,9 @@
   "great-grandparents": {
    "clave": "pal_xesto_great_grandparents",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Señalar muy atrás», con lo que nombra la palabra.",
+   "porque": "Los bisabuelos, muy mayores, en un marco.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_great_grandparents",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_great_grandparents",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -17235,9 +17235,9 @@
   "here's grandad": {
    "clave": "pal_xesto_here_s_grandad",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Descubrir la foto del abuelo», con lo que nombra la palabra.",
+   "porque": "El abuelo saluda desde una ventana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_here_s_grandad",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_here_s_grandad",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -18285,9 +18285,9 @@
   "how many legs has it got": {
    "clave": "pal_xesto_how_many_legs_has_it_got",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Contar dedos», con lo que nombra la palabra.",
+   "porque": "Una araña de ocho patas.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_how_many_legs_has_it_got",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_how_many_legs_has_it_got",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -18454,12 +18454,12 @@
   },
   "hug lúa goodbye": {
    "clave": "pal_hug_l_a_goodbye",
-   "orixe": "composta",
-   "porque": "Despedida cariñosa abrazando a Lúa el lobito de peluche.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#hug_l_a_goodbye",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño abraza a Lúa, la gata.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_hug_l_a_goodbye",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "huge": {
@@ -19885,9 +19885,9 @@
   "is it sweet or sour": {
    "clave": "pal_xesto_is_it_sweet_or_sour",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Sonreír o arrugar la cara», con lo que nombra la palabra.",
+   "porque": "Una fresa a un lado y un limón al otro.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_is_it_sweet_or_sour",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_is_it_sweet_or_sour",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -21315,10 +21315,10 @@
   "last": {
    "clave": "pal_last",
    "orixe": "nova",
-   "porque": "Fila de tres niños caminando hacia la derecha señalando al último atrás.",
+   "porque": "La última hoja en la rama del árbol.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#last",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_last",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -22325,10 +22325,10 @@
   "line": {
    "clave": "pal_line",
    "orixe": "nova",
-   "porque": "Tres niños en línea recta uno detrás de otro.",
+   "porque": "Un cuadrado con un lado marcado por una línea roja.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#line",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_line",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -22575,9 +22575,9 @@
   "little pig, let me in": {
    "clave": "pal_xesto_little_pig_let_me_in",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Llamar a la puerta», con lo que nombra la palabra.",
+   "porque": "Un cerdito llama a una puerta.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_little_pig_let_me_in",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_little_pig_let_me_in",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -22894,10 +22894,10 @@
   },
   "look at the wet mud": {
    "clave": "pal_wet",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «wet» (pal_wet).",
+   "orixe": "nova",
+   "porque": "Un niño mojado bajo la lluvia.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_wet.json",
+   "asset": "tools/gen_laminas_claras.py#pal_wet",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -23365,9 +23365,9 @@
   "lovely": {
    "clave": "pal_xesto_lovely",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Juntar las manos en el pecho y suspirar», con lo que nombra la palabra.",
+   "porque": "Una flor abierta, muy bonita, que brilla.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_lovely",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_lovely",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -24436,10 +24436,10 @@
   "miss": {
    "clave": "pal_miss",
    "orixe": "nova",
-   "porque": "Tres círculos colocados y un cuarto hueco vacío que falta.",
+   "porque": "Un niño piensa en su amiga, con un corazón.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_p9.py#miss",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_miss",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -24716,10 +24716,10 @@
   "most": {
    "clave": "pal_most",
    "orixe": "nova",
-   "porque": "Tres grupos de piezas con el dedo señalando claramente el grupo con más.",
+   "porque": "Tres cestas: la del medio tiene muchas más manzanas.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#most",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_most",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -25196,9 +25196,9 @@
   "my grandma is older than my mum": {
    "clave": "pal_xesto_my_grandma_is_older_than_my_mum",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Señalar alto y menos alto», con lo que nombra la palabra.",
+   "porque": "Una abuela con bastón y una madre.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_my_grandma_is_older_than_my_mum",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_my_grandma_is_older_than_my_mum",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -27136,10 +27136,10 @@
   "overpass": {
    "clave": "pal_overpass",
    "orixe": "nova",
-   "porque": "Puente peatonal en arco pasando por encima de la carretera.",
+   "porque": "Un coche pasa por el puente y el río corre por debajo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#overpass",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_overpass",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -28215,12 +28215,12 @@
   },
   "photo": {
    "clave": "pal_photo",
-   "orixe": "banco",
-   "porque": "Cámara de fotos disparando el flash.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Camera with flash/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una foto en papel con un zorrito.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_photo",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "photo album": {
@@ -28865,12 +28865,12 @@
   },
   "player": {
    "clave": "pal_cur_player",
-   "orixe": "banco",
-   "porque": "Fluent «Soccer ball»: enseña «player» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Soccer ball/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño jugador que da una patada al balón.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_player",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "playful": {
@@ -30365,12 +30365,12 @@
   },
   "queen": {
    "clave": "pal_cur_queen",
-   "orixe": "banco",
-   "porque": "Fluent «Crown»: enseña «queen» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Crown/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una reina con corona de oro y vestido largo amarillo.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_queen",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "question mark": {
@@ -30456,9 +30456,9 @@
   "quiet car": {
    "clave": "pal_xesto_quiet_car",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Mover la mano sin hacer ruido», con lo que nombra la palabra.",
+   "porque": "Un coche con un niño que pide silencio con el dedo en los labios.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_quiet_car",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_quiet_car",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -31936,9 +31936,9 @@
   "ripest": {
    "clave": "pal_xesto_ripest",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Escoger la mejor», con lo que nombra la palabra.",
+   "porque": "Un racimo de uvas oscuras y maduras.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_ripest",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_ripest",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -33545,12 +33545,12 @@
   },
   "scientist": {
    "clave": "pal_scientist",
-   "orixe": "banco",
-   "porque": "Científica con gafas y bata.",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Scientist/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una científica que enseña sus guantes amarillos.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_scientist",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "scissors": {
@@ -35506,9 +35506,9 @@
   "simon says touch your nose": {
    "clave": "pal_xesto_simon_says_touch_your_nose",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Tocar la nariz solo si lo dice Simón», con lo que nombra la palabra.",
+   "porque": "Una cara que se toca la nariz con el dedo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_simon_says_touch_your_nose",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_simon_says_touch_your_nose",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -35815,12 +35815,12 @@
    "revisado": true
   },
   "sky": {
-   "clave": "pal_sky",
-   "orixe": "nova",
-   "porque": "Niño mirando hacia lo alto señalando el cielo azul con nubes.",
+   "clave": "pal_sentido_ceo_gris",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#sky",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_ceo_gris.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -37217,9 +37217,9 @@
   "sourer": {
    "clave": "pal_xesto_sourer",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Arrugar más la cara», con lo que nombra la palabra.",
+   "porque": "Un limón y una cara apretada de ácido.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_sourer",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_sourer",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -37909,10 +37909,10 @@
   "spotty": {
    "clave": "pal_spotty",
    "orixe": "nova",
-   "porque": "Camiseta llena de lunares variados tocados con el dedo.",
+   "porque": "Una camiseta llena de lunares.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#spotty",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_spotty",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -41378,12 +41378,12 @@
   },
   "than": {
    "clave": "pal_cur_than",
-   "orixe": "banco",
-   "porque": "Fluent «Bar chart»: enseña «than» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Bar chart/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una balanza: la calabaza pesa más que la hoja.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_than",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "thank the teachers": {
@@ -41448,12 +41448,12 @@
   },
   "thank you, lúa": {
    "clave": "pal_thank_you_l_a",
-   "orixe": "composta",
-   "porque": "Lobito Lúa y niño agitando la mano alegremente dándole las gracias.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#thank_you_l_a",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Lúa, la gata, y un niño que la saluda, con un corazón.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_thank_you_l_a",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "thank-you note": {
@@ -41639,9 +41639,9 @@
   "the brick house is stronger than the straw house": {
    "clave": "pal_xesto_the_brick_house_is_stronger_than_the_straw_house",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Manos firmes y luego caer», con lo que nombra la palabra.",
+   "porque": "Una casa de ladrillo grande y una casa de paja.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_the_brick_house_is_stronger_than_the_straw_house",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_the_brick_house_is_stronger_than_the_straw_house",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -41789,9 +41789,9 @@
   "the gull flies higher than the cormorant": {
    "clave": "pal_xesto_the_gull_flies_higher_than_the_cormorant",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Volar alto y bajo», con lo que nombra la palabra.",
+   "porque": "Una gaviota arriba y un cormorán cerca del agua.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_the_gull_flies_higher_than_the_cormorant",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_the_gull_flies_higher_than_the_cormorant",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -42159,9 +42159,9 @@
   "the stone sinks, but the cork floats": {
    "clave": "pal_xesto_the_stone_sinks_but_the_cork_floats",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Bajar una mano y subir la otra», con lo que nombra la palabra.",
+   "porque": "Un corcho flota arriba y una piedra está en el fondo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_the_stone_sinks_but_the_cork_floats",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_the_stone_sinks_but_the_cork_floats",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -42309,9 +42309,9 @@
   "the town was small, but now it is big": {
    "clave": "pal_xesto_the_town_was_small_but_now_it_is_big",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Juntar las manos y abrirlas», con lo que nombra la palabra.",
+   "porque": "Una casa, una flecha y muchas casas.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_the_town_was_small_but_now_it_is_big",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_the_town_was_small_but_now_it_is_big",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -42468,12 +42468,12 @@
   },
   "then": {
    "clave": "pal_cur_then",
-   "orixe": "banco",
-   "porque": "Fluent «Right arrow»: enseña «then» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Right arrow/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "La página de un libro con un dragón.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_then",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "there are bubbles": {
@@ -42749,9 +42749,9 @@
   "this little piggy": {
    "clave": "pal_xesto_this_little_piggy",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Coger un dedo del pie tras otro», con lo que nombra la palabra.",
+   "porque": "Un pie descalzo y una mano que toca un dedo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_this_little_piggy",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_this_little_piggy",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -43819,10 +43819,10 @@
   "top": {
    "clave": "pal_top",
    "orixe": "nova",
-   "porque": "Peonza de cartón rojo y amarillo con eje de lápiz girando.",
+   "porque": "Un corcho arriba del todo del agua y una piedra en el fondo.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_escoita_2.py#top",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_top",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -46489,9 +46489,9 @@
   "was the town always big": {
    "clave": "pal_xesto_was_the_town_always_big",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Abrir y cerrar las manos», con lo que nombra la palabra.",
+   "porque": "Muchas casas y, en una nube de pensamiento, una sola.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_was_the_town_always_big",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_was_the_town_always_big",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -46708,10 +46708,10 @@
   },
   "watch how far it can fly": {
    "clave": "pal_far",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «far» (pal_far).",
+   "orixe": "nova",
+   "porque": "Una estrella muy pequeña, lejos, al final del camino.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_far.json",
+   "asset": "tools/gen_laminas_claras.py#pal_far",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -46818,12 +46818,12 @@
   },
   "water balloon": {
    "clave": "pal_water_balloon",
-   "orixe": "composta",
-   "porque": "Globo rodeado de gotas de agua: globo de agua.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_4_5.py#water_balloon",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Globos de agua dentro de un cubo.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_water_balloon",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "water bottle": {
@@ -47778,12 +47778,12 @@
   },
   "wet": {
    "clave": "pal_wet",
-   "orixe": "composta",
-   "porque": "Gotas grandes de agua cubriendo la escena: mojado.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_0_2.py#wet",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Un niño mojado bajo la lluvia.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_wet",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "wet sponge": {
@@ -47879,9 +47879,9 @@
   "what colour is broccoli": {
    "clave": "pal_xesto_what_colour_is_broccoli",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Señalar algo verde», con lo que nombra la palabra.",
+   "porque": "Un brócoli grande y verde.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_what_colour_is_broccoli",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_what_colour_is_broccoli",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48009,9 +48009,9 @@
   "what if the wolf was kind": {
    "clave": "pal_xesto_what_if_the_wolf_was_kind",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Tocar la cabeza pensando», con lo que nombra la palabra.",
+   "porque": "Un lobo sonriente que ofrece una flor, con un corazón.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_what_if_the_wolf_was_kind",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_what_if_the_wolf_was_kind",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48349,9 +48349,9 @@
   "where are your toes": {
    "clave": "pal_xesto_where_are_your_toes",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Buscar los pies en el agua», con lo que nombra la palabra.",
+   "porque": "Un pie descalzo en el baño, con burbujas, y un dedo que señala los dedos.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_where_are_your_toes",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_where_are_your_toes",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48429,9 +48429,9 @@
   "where does the river go": {
    "clave": "pal_xesto_where_does_the_river_go",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Seguir con el dedo», con lo que nombra la palabra.",
+   "porque": "Un río que baja del monte al mar.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_where_does_the_river_go",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_where_does_the_river_go",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48479,9 +48479,9 @@
   "where is the squirrel": {
    "clave": "pal_xesto_where_is_the_squirrel",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Mirar alrededor con las manos sobre las cejas», con lo que nombra la palabra.",
+   "porque": "Una ardilla asomada en un árbol de otoño.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_where_is_the_squirrel",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_where_is_the_squirrel",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48498,10 +48498,10 @@
   },
   "where is wet towel": {
    "clave": "pal_wet",
-   "orixe": "reutilizada",
-   "porque": "Frase do STEAM do mes representada pola lámina de «wet» (pal_wet).",
+   "orixe": "nova",
+   "porque": "Un niño mojado bajo la lluvia.",
    "fuente": "propia",
-   "asset": "assets/brand/laminas/pal_wet.json",
+   "asset": "tools/gen_laminas_claras.py#pal_wet",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48539,9 +48539,9 @@
   "where's the monkey": {
    "clave": "pal_xesto_where_s_the_monkey",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Mirar arriba y abajo buscando un mono», con lo que nombra la palabra.",
+   "porque": "Un mono colgado de la rama de un árbol.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_where_s_the_monkey",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_where_s_the_monkey",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48549,9 +48549,9 @@
   "where's the smile": {
    "clave": "pal_xesto_where_s_the_smile",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Tapar y destapar la boca sonriendo», con lo que nombra la palabra.",
+   "porque": "Una cara con una gran sonrisa y un dedo que la señala.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_where_s_the_smile",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_where_s_the_smile",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48579,9 +48579,9 @@
   "where's your nose": {
    "clave": "pal_xesto_where_s_your_nose",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Buscar la nariz con el dedo», con lo que nombra la palabra.",
+   "porque": "Una cara y un dedo en la nariz.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_where_s_your_nose",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_where_s_your_nose",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48589,9 +48589,9 @@
   "which boat is faster": {
    "clave": "pal_xesto_which_boat_is_faster",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Soplar y comparar», con lo que nombra la palabra.",
+   "porque": "Dos barcos, uno delante con líneas de velocidad.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_which_boat_is_faster",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_which_boat_is_faster",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48609,9 +48609,9 @@
   "which is the biggest": {
    "clave": "pal_xesto_which_is_the_biggest",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Comparar tres cosas», con lo que nombra la palabra.",
+   "porque": "Un ratón, un gato y un elefante, de menor a mayor.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_which_is_the_biggest",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_which_is_the_biggest",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48639,9 +48639,9 @@
   "which one is blue": {
    "clave": "pal_xesto_which_one_is_blue",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Enseñar dos objetos y esperar», con lo que nombra la palabra.",
+   "porque": "Un cuadrado azul grande y un dedo que lo señala.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_which_one_is_blue",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_which_one_is_blue",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -49429,9 +49429,9 @@
   "with grandma": {
    "clave": "pal_xesto_with_grandma",
    "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Coger la mano de la abuela», con lo que nombra la palabra.",
+   "porque": "Una abuela y un niño leen juntos un libro.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_with_grandma",
+   "asset": "tools/gen_laminas_claras.py#pal_xesto_with_grandma",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -49619,10 +49619,10 @@
   "wooden": {
    "clave": "pal_wooden",
    "orixe": "nova",
-   "porque": "Superficie de madera con vetas recibiendo un golpe firme.",
+   "porque": "Un barco viejo de tablas de madera.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#wooden",
-   "sha": "6be3d38b",
+   "asset": "tools/gen_laminas_claras.py#pal_wooden",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -50358,12 +50358,12 @@
   },
   "young": {
    "clave": "pal_cur_young",
-   "orixe": "banco",
-   "porque": "Fluent «Baby chick»: enseña «young» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Baby chick/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "orixe": "nova",
+   "porque": "Una flor joven, todavía en capullo.",
+   "fuente": "propia",
+   "asset": "tools/gen_laminas_claras.py#pal_cur_young",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "younger": {

@@ -177,7 +177,7 @@
      ],
      "respuesta": "door",
      "opciones": [
-      "school",
+      "bring",
       "door",
       "red"
      ]
@@ -464,13 +464,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "The toy box: by the door. Point to it!",
        "es": "La caja de juguetes está junto a la puerta. ¡Señálala!",
        "gl": "A caixa dos xoguetes está onda a porta. Sinálaa!",
        "palabras": [
         "toy box",
         "door"
+       ],
+       "respuesta": "toy box",
+       "opciones": [
+        "water cup",
+        "welcome back",
+        "toy box"
        ]
       },
       {
@@ -1230,9 +1236,9 @@
      ],
      "respuesta": "toy",
      "opciones": [
-      "ball",
+      "big",
       "toy",
-      "doll"
+      "small"
      ]
     },
     {
@@ -1488,7 +1494,7 @@
        "respuesta": "building blocks",
        "opciones": [
         "play dough",
-        "stack up",
+        "fun",
         "building blocks"
        ]
       },
@@ -3363,7 +3369,7 @@
      "respuesta": "friend",
      "opciones": [
       "friend",
-      "hug",
+      "smile",
       "happy"
      ]
     },
@@ -3389,7 +3395,7 @@
      "opciones": [
       "hands",
       "happy",
-      "smile"
+      "hello"
      ]
     },
     {
@@ -3418,7 +3424,7 @@
      ],
      "respuesta": "hands",
      "opciones": [
-      "hello",
+      "ball",
       "school",
       "hands"
      ]
@@ -4343,7 +4349,7 @@
      "opciones": [
       "knees",
       "jump",
-      "up"
+      "legs"
      ]
     },
     {
@@ -4358,7 +4364,7 @@
      "opciones": [
       "knees",
       "up",
-      "legs"
+      "down"
      ]
     },
     {
@@ -5482,7 +5488,7 @@
      "respuesta": "around",
      "opciones": [
       "stand up",
-      "spin",
+      "spin around",
       "around"
      ]
     },
@@ -6375,7 +6381,7 @@
      "opciones": [
       "run",
       "stop",
-      "go"
+      "slow"
      ]
     },
     {
@@ -6446,7 +6452,7 @@
      ],
      "respuesta": "go",
      "opciones": [
-      "run",
+      "catch up",
       "go",
       "feet"
      ]
@@ -7338,7 +7344,7 @@
      "opciones": [
       "toes",
       "sock",
-      "feet"
+      "music"
      ]
     },
     {
@@ -11838,8 +11844,8 @@
      ],
      "respuesta": "hot",
      "opciones": [
-      "fire",
-      "warm",
+      "hands",
+      "park",
       "hot"
      ]
     },
@@ -13022,7 +13028,7 @@
      ],
      "respuesta": "pond",
      "opciones": [
-      "jump in",
+      "boots",
       "wet",
       "pond"
      ]
@@ -13063,7 +13069,7 @@
      ],
      "respuesta": "rain",
      "opciones": [
-      "wet",
+      "splash",
       "boots",
       "rain"
      ]
@@ -13115,7 +13121,7 @@
      ],
      "respuesta": "splash",
      "opciones": [
-      "puddle",
+      "puddle jump",
       "splash",
       "small"
      ]
@@ -13133,7 +13139,7 @@
      "opciones": [
       "wet",
       "small",
-      "puddle"
+      "rain hat"
      ]
     },
     {
@@ -13165,7 +13171,7 @@
      "opciones": [
       "wet",
       "pond",
-      "jump in"
+      "splash around"
      ]
     },
     {
@@ -14201,7 +14207,7 @@
      ],
      "respuesta": "grey",
      "opciones": [
-      "rain",
+      "sun",
       "grey",
       "umbrella"
      ]
@@ -14871,10 +14877,14 @@
      "clave": "sky",
      "id": "3_4.novembro.s1.sky",
      "en": "Sky",
-     "lamina": "pal_sky",
+     "lamina": "pal_sentido_ceo_gris",
      "significado": {
       "gl": "Ceo",
       "es": "Cielo"
+     },
+     "xesto": {
+      "gl": "Sinalar o ceo e mirar cara arriba",
+      "es": "Señalar el cielo y mirar hacia arriba"
      }
     },
     "stormy": {
@@ -14954,7 +14964,7 @@
        "en": "Sky",
        "gl": "Ceo",
        "es": "Cielo",
-       "lamina": "pal_sky"
+       "lamina": "pal_sentido_ceo_gris"
       },
       {
        "en": "Umbrella",
@@ -15146,7 +15156,7 @@
        "en": "Sky",
        "gl": "Ceo",
        "es": "Cielo",
-       "lamina": "pal_sky"
+       "lamina": "pal_sentido_ceo_gris"
       }
      ],
      "rutinas": {
@@ -15529,7 +15539,7 @@
      "opciones": [
       "cap",
       "coat",
-      "hat"
+      "zipper pull"
      ]
     }
    ],
@@ -15787,8 +15797,8 @@
        "respuesta": "jumper",
        "opciones": [
         "jumper",
-        "sleeve",
-        "snuggly jumper"
+        "tights",
+        "cap"
        ]
       },
       {
@@ -15802,7 +15812,7 @@
        ],
        "respuesta": "sleeve",
        "opciones": [
-        "snuggly jumper",
+        "cap",
         "tights",
         "sleeve"
        ]
@@ -16560,7 +16570,7 @@
      "respuesta": "blanket",
      "opciones": [
       "blanket",
-      "bed",
+      "hot",
       "milk"
      ]
     },
@@ -16576,7 +16586,7 @@
      "respuesta": "warm",
      "opciones": [
       "milk",
-      "hot",
+      "coat",
       "warm"
      ]
     },
@@ -19722,7 +19732,7 @@
      "respuesta": "house",
      "opciones": [
       "house",
-      "shop",
+      "car",
       "road"
      ]
     },
@@ -19754,7 +19764,7 @@
      "opciones": [
       "car",
       "street",
-      "road"
+      "bike"
      ]
     },
     {
@@ -19856,7 +19866,7 @@
      "respuesta": "busy street",
      "opciones": [
       "busy street",
-      "street",
+      "buy bread",
       "house"
      ]
     },
@@ -20825,7 +20835,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "water",
+      "big",
       "sea",
       "fish"
      ]
@@ -20915,9 +20925,9 @@
      ],
      "respuesta": "floating boat",
      "opciones": [
-      "ship",
+      "lift up",
       "floating boat",
-      "sailing"
+      "salty wind"
      ]
     },
     {
@@ -21892,7 +21902,7 @@
      "respuesta": "furry",
      "opciones": [
       "furry",
-      "animal",
+      "paw",
       "spotted"
      ]
     },
@@ -22046,9 +22056,9 @@
      ],
      "respuesta": "animal",
      "opciones": [
-      "cat",
+      "hopping",
       "animal",
-      "mask"
+      "paws"
      ]
     },
     {
@@ -22310,8 +22320,8 @@
        "respuesta": "paws",
        "opciones": [
         "paws",
-        "furry",
-        "animal"
+        "spotted",
+        "mask"
        ]
       }
      ]
@@ -23341,7 +23351,7 @@
        "respuesta": "gorilla",
        "opciones": [
         "tropical",
-        "monkey",
+        "lion",
         "gorilla"
        ]
       },
@@ -23408,10 +23418,10 @@
         "tiger cub",
         "elephant"
        ],
-       "respuesta": "tiger cub",
+       "respuesta": "elephant",
        "opciones": [
         "monkey",
-        "tiger cub",
+        "elephant",
         "vine"
        ]
       },
@@ -24360,10 +24370,10 @@
         "arctic fox",
         "bear"
        ],
-       "respuesta": "arctic fox",
+       "respuesta": "bear",
        "opciones": [
-        "arctic fox",
-        "polar bear",
+        "bear",
+        "arctic",
         "penguin"
        ]
       }
@@ -25064,7 +25074,7 @@
      "respuesta": "horse",
      "opciones": [
       "horse",
-      "zebra",
+      "hippo",
       "giraffe"
      ]
     },
@@ -26175,7 +26185,7 @@
      "respuesta": "round",
      "opciones": [
       "round",
-      "circle",
+      "box",
       "square"
      ]
     },
@@ -26190,8 +26200,8 @@
      ],
      "respuesta": "shape",
      "opciones": [
-      "round",
-      "ball",
+      "box",
+      "drum",
       "shape"
      ]
     },
@@ -26205,9 +26215,9 @@
      ],
      "respuesta": "circle",
      "opciones": [
-      "ball",
+      "box",
       "circle",
-      "shape"
+      "star"
      ]
     },
     {
@@ -26325,8 +26335,8 @@
      ],
      "respuesta": "round",
      "opciones": [
-      "shape",
-      "ball",
+      "slot in",
+      "star shape",
       "round"
      ]
     },
@@ -26343,7 +26353,7 @@
      "opciones": [
       "box",
       "shape",
-      "ball"
+      "curved"
      ]
     },
     {
@@ -27278,7 +27288,7 @@
      "respuesta": "red",
      "opciones": [
       "banana",
-      "strawberry",
+      "yellow",
       "red"
      ]
     },
@@ -27341,7 +27351,7 @@
      ],
      "respuesta": "yellow",
      "opciones": [
-      "lemon",
+      "chop",
       "yellow",
       "green"
      ]
@@ -28515,7 +28525,7 @@
      "opciones": [
       "bounce",
       "kick",
-      "ball"
+      "roll along"
      ]
     }
    ],
@@ -30978,7 +30988,7 @@
        "opciones": [
         "grass",
         "dandelion",
-        "fluffy seeds"
+        "wake"
        ]
       },
       {
@@ -31829,7 +31839,7 @@
      "respuesta": "feathered",
      "opciones": [
       "feathered",
-      "swan",
+      "bird bath",
       "sing"
      ]
     },
@@ -32828,7 +32838,7 @@
      "respuesta": "quiet",
      "opciones": [
       "quiet",
-      "quietly",
+      "baby",
       "loud"
      ]
     },
@@ -32932,7 +32942,7 @@
      ],
      "respuesta": "quiet",
      "opciones": [
-      "shh",
+      "loud",
       "talk",
       "quiet"
      ]
@@ -33915,7 +33925,7 @@
      "respuesta": "bird",
      "opciones": [
       "quiet",
-      "chicken",
+      "feather bed",
       "bird"
      ]
     },
@@ -35051,7 +35061,7 @@
      "opciones": [
       "clean",
       "egg",
-      "wash"
+      "mirror check"
      ]
     },
     {
@@ -36001,8 +36011,8 @@
      ],
      "respuesta": "mouth",
      "opciones": [
-      "teeth",
-      "smile",
+      "brush",
+      "water",
       "mouth"
      ]
     },
@@ -36057,7 +36067,7 @@
      ],
      "respuesta": "clean",
      "opciones": [
-      "wash",
+      "back teeth",
       "clean",
       "water"
      ]
@@ -37086,7 +37096,7 @@
      "respuesta": "pool",
      "opciones": [
       "drink",
-      "swim",
+      "splash",
       "pool"
      ]
     },
@@ -37126,8 +37136,8 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "splash",
-      "cup",
+      "duck",
+      "bubbles",
       "water"
      ]
     },
@@ -37247,7 +37257,7 @@
      "respuesta": "pool",
      "opciones": [
       "pool",
-      "swim",
+      "wet sponge",
       "water"
      ]
     }
@@ -38236,7 +38246,7 @@
      "opciones": [
       "clothes",
       "dirty",
-      "shirt"
+      "dry"
      ]
     },
     {
@@ -38268,7 +38278,7 @@
      "opciones": [
       "socks",
       "shirt",
-      "t-shirt"
+      "dry"
      ]
     },
     {
@@ -38283,7 +38293,7 @@
      "respuesta": "t-shirt",
      "opciones": [
       "t-shirt",
-      "wet",
+      "wash",
       "dry"
      ]
     },
@@ -38644,13 +38654,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Wet socks on the washing line. Where is it?",
        "es": "Los calcetines mojados cuelgan del tendedero. ¿Dónde?",
        "gl": "Os calcetíns mollados colgan do tendal. Onde?",
        "palabras": [
         "washing line",
         "wet"
+       ],
+       "respuesta": "washing line",
+       "opciones": [
+        "washing machine",
+        "peg bag",
+        "washing line"
        ]
       },
       {
@@ -39579,9 +39595,9 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "sink",
+      "fish",
       "sea",
-      "boat"
+      "socks"
      ]
     },
     {
@@ -39653,8 +39669,8 @@
      ],
      "respuesta": "water",
      "opciones": [
-      "wet",
-      "sail",
+      "flag",
+      "fish",
       "water"
      ]
     },
@@ -40804,7 +40820,7 @@
      "opciones": [
       "sea",
       "hat",
-      "beach"
+      "dry sand"
      ]
     },
     {
@@ -41845,7 +41861,7 @@
      "opciones": [
       "treasure",
       "find",
-      "gold"
+      "jellyfish"
      ]
     },
     {
@@ -41989,7 +42005,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "sand",
+      "beach bag",
       "treasure",
       "sea"
      ]
@@ -42203,13 +42219,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "A cockle has a ridged shell. Touch it!",
        "es": "El berberecho tiene una concha rayada. ¡Tócala!",
        "gl": "O berberecho ten unha cuncha a raias. Tócaa!",
        "palabras": [
         "cockle",
         "shell"
+       ],
+       "respuesta": "cockle",
+       "opciones": [
+        "treasure",
+        "cockle",
+        "glinting"
        ]
       },
       {
@@ -42275,13 +42297,19 @@
        ]
       },
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "The razor clam hides in sand. Where is it?",
        "es": "La navaja se esconde en la arena. ¿Dónde?",
        "gl": "A navalla agóchase na area. Onde?",
        "palabras": [
         "razor clam",
         "sand"
+       ],
+       "respuesta": "razor clam",
+       "opciones": [
+        "ridged",
+        "salty shell",
+        "razor clam"
        ]
       },
       {
@@ -42954,7 +42982,7 @@
      ],
      "respuesta": "holiday",
      "opciones": [
-      "summer",
+      "sun",
       "ice cream",
       "holiday"
      ]
@@ -42969,7 +42997,7 @@
      ],
      "respuesta": "summer",
      "opciones": [
-      "sun",
+      "hat",
       "summer",
       "ice cream"
      ]

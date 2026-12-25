@@ -184,7 +184,8 @@ inglés, cada uno con su palabra de ejemplo.
 
 **Finalidad exclusivamente educativa.** No es un producto sanitario: no evalúa,
 no diagnostica y no trata nada. La app es para la persona adulta que acompaña: ella
-lleva el móvil y el niño o la niña toca las imágenes a su lado.
+lleva el móvil y el niño o la niña toca las imágenes a su lado. Cada
+acierto se celebra con Lúa; si no acierta, Lúa le anima a volver a probar.
 
 <p align="center">
   <img src="assets/brand/logos/dr-betances-crest.jpg" alt="Escudo del Dr. Frank Alberto Betances Reinoso" height="72">

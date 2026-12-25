@@ -8,6 +8,7 @@ import '../../../core/brand/lamina_vector.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../core/widgets/cabecera.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import '../../../data/models/steam_do_mes_model.dart';
@@ -1725,17 +1726,9 @@ class _BloqueEscoita extends StatelessWidget {
   final bool enAula;
   final OfflineAudioService? audioService;
 
-  Widget _parItem(PalabraEscoita p) => Column(
+  Widget _baixoDoPar(PalabraEscoita p) => Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          if (p.lamina case final c?)
-            LaminaPalabra(
-              clave: c,
-              significado: p.significado.resolve(lang),
-              lang: lang,
-              ancho: 120,
-            ),
-          const SizedBox(height: 6),
           BotonEscuchar(
             audioService: audioService,
             texto: p.en,
@@ -1762,6 +1755,7 @@ class _BloqueEscoita extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final b = ui.escoita;
+    final dous = {peza.a.en: peza.a, peza.b.en: peza.b};
     return _Subtarxeta(
       key: const Key('bloque_estimulacion_escoita'),
       titulo: b.titulo.resolve(lang),
@@ -1777,14 +1771,23 @@ class _BloqueEscoita extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          Wrap(
-            spacing: 12,
-            runSpacing: 12,
-            alignment: WrapAlignment.spaceEvenly,
-            children: [
-              SizedBox(width: 138, child: _parItem(peza.a)),
-              SizedBox(width: 138, child: _parItem(peza.b)),
+          // O-20261224-1: se pide elegir la lámina: las dos se tocan.
+          TocaECelebra(
+            preguntaId: 'estimulacion_par/${peza.curso}/${peza.mes}',
+            opciones: [
+              for (final w in dous.values)
+                OpcionToca(
+                  id: w.en,
+                  en: w.en,
+                  significado: w.significado,
+                  lamina: w.lamina,
+                ),
             ],
+            language: lang,
+            audioService: audioService,
+            onAcerto: (_) {},
+            prefixoClave: 'estimulacion_par',
+            debaixo: (o) => _baixoDoPar(dous[o.id]!),
           ),
           const SizedBox(height: 12),
           Container(

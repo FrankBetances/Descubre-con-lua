@@ -261,7 +261,7 @@
      "opciones": [
       "circle",
       "listen",
-      "ears"
+      "yellow"
      ]
     },
     {
@@ -1428,7 +1428,7 @@
      "opciones": [
       "team",
       "choose",
-      "together"
+      "help"
      ]
     },
     {
@@ -1563,7 +1563,7 @@
      "respuesta": "group",
      "opciones": [
       "group",
-      "team",
+      "role",
       "help"
      ]
     }
@@ -6937,7 +6937,7 @@
      "opciones": [
       "heart",
       "alive",
-      "life"
+      "beat"
      ]
     },
     {
@@ -7072,7 +7072,7 @@
      "opciones": [
       "blood",
       "racing heart",
-      "beat fast"
+      "slow down your breathing"
      ]
     },
     {
@@ -7358,7 +7358,7 @@
        "opciones": [
         "boom-boom, boom-boom",
         "bones",
-        "bony"
+        "flex"
        ]
       },
       {
@@ -8249,8 +8249,8 @@
      "respuesta": "exercise",
      "opciones": [
       "exercise",
-      "sport",
-      "gym"
+      "fit",
+      "muscles"
      ]
     },
     {
@@ -8264,7 +8264,7 @@
      ],
      "respuesta": "sport",
      "opciones": [
-      "gym",
+      "muscles",
       "fit",
       "sport"
      ]
@@ -9666,7 +9666,7 @@
      "respuesta": "asleep",
      "opciones": [
       "awake",
-      "relax",
+      "bed",
       "asleep"
      ]
     },
@@ -9739,7 +9739,7 @@
      "opciones": [
       "moon",
       "pillow",
-      "night"
+      "dream"
      ]
     },
     {
@@ -9811,7 +9811,7 @@
      "opciones": [
       "awake",
       "sleep",
-      "asleep"
+      "dream journal"
      ]
     },
     {
@@ -11334,7 +11334,7 @@
        ],
        "respuesta": "balance scale",
        "opciones": [
-        "equal weight",
+        "even out",
         "balance scale",
         "drop a light feather"
        ]
@@ -13673,8 +13673,8 @@
      "respuesta": "burn",
      "opciones": [
       "burn",
-      "oven",
-      "heat"
+      "pinecone",
+      "smoke"
      ]
     },
     {
@@ -13689,7 +13689,7 @@
      "respuesta": "oven",
      "opciones": [
       "heat",
-      "cooker",
+      "pinecone",
       "oven"
      ]
     },
@@ -15596,7 +15596,7 @@
        ],
        "respuesta": "crate",
        "opciones": [
-        "fill a crate",
+        "freshly picked",
         "first we pick, then we sort, then we share",
         "crate"
        ]
@@ -16496,7 +16496,7 @@
      ],
      "respuesta": "world",
      "opciones": [
-      "planet",
+      "sun",
       "space",
       "world"
      ]
@@ -16513,7 +16513,7 @@
      "opciones": [
       "sun",
       "earth",
-      "world"
+      "moon"
      ]
     },
     {
@@ -16559,7 +16559,7 @@
      ],
      "respuesta": "sun",
      "opciones": [
-      "orbit",
+      "round",
       "sun",
       "spin"
      ]
@@ -16664,7 +16664,7 @@
      "opciones": [
       "space",
       "spin",
-      "orbit"
+      "good night, moon"
      ]
     }
    ],
@@ -16950,7 +16950,7 @@
        "respuesta": "solar system",
        "opciones": [
         "faraway",
-        "earth",
+        "space",
         "solar system"
        ]
       },
@@ -17075,7 +17075,7 @@
        "respuesta": "sunlight",
        "opciones": [
         "sunlight",
-        "the earth goes around the sun",
+        "earth",
         "i feel proud of our work"
        ]
       },
@@ -17839,9 +17839,9 @@
      ],
      "respuesta": "night sky",
      "opciones": [
-      "constellation",
+      "telescope",
       "night sky",
-      "far"
+      "comet"
      ]
     },
     {
@@ -17856,8 +17856,8 @@
      "respuesta": "far",
      "opciones": [
       "far",
-      "constellation",
-      "sky"
+      "night",
+      "comet"
      ]
     },
     {
@@ -17871,8 +17871,8 @@
      ],
      "respuesta": "star",
      "opciones": [
-      "constellation",
-      "sky",
+      "telescope",
+      "comet",
       "star"
      ]
     },
@@ -17887,9 +17887,9 @@
      ],
      "respuesta": "sky",
      "opciones": [
-      "star",
+      "telescope",
       "sky",
-      "night"
+      "moon"
      ]
     },
     {
@@ -17904,7 +17904,7 @@
      "respuesta": "night",
      "opciones": [
       "night",
-      "star",
+      "comet",
       "telescope"
      ]
     },
@@ -18506,10 +18506,14 @@
      "clave": "sky",
      "id": "3_4.novembro.s1.sky",
      "en": "Sky",
-     "lamina": "pal_sky",
+     "lamina": "pal_sentido_ceo_noite",
      "significado": {
       "gl": "Ceo",
       "es": "Cielo"
+     },
+     "xesto": {
+      "gl": "Sinalar o ceo e mirar cara arriba",
+      "es": "Señalar el cielo y mirar hacia arriba"
      }
     },
     "spin": {
@@ -18643,7 +18647,7 @@
        "en": "Sky",
        "gl": "Ceo",
        "es": "Cielo",
-       "lamina": "pal_sky"
+       "lamina": "pal_sentido_ceo_noite"
       },
       {
        "en": "Night",
@@ -19026,7 +19030,7 @@
      "respuesta": "week",
      "opciones": [
       "week",
-      "month",
+      "winter",
       "season"
      ]
     },
@@ -19042,7 +19046,7 @@
      "respuesta": "season",
      "opciones": [
       "calendar",
-      "week",
+      "cold",
       "season"
      ]
     },
@@ -19086,7 +19090,7 @@
      ],
      "respuesta": "winter",
      "opciones": [
-      "snow",
+      "spin",
       "cold",
       "winter"
      ]
@@ -19102,7 +19106,7 @@
      ],
      "respuesta": "snow",
      "opciones": [
-      "snowflake",
+      "spin",
       "snow",
       "cold"
      ]
@@ -19119,7 +19123,7 @@
      "respuesta": "cold",
      "opciones": [
       "cold",
-      "snowflake",
+      "count the days",
       "spin"
      ]
     },
@@ -19204,7 +19208,7 @@
      "respuesta": "season",
      "opciones": [
       "season",
-      "snowflake",
+      "plan ahead",
       "spin"
      ]
     }
@@ -23105,7 +23109,7 @@
      "respuesta": "past",
      "opciones": [
       "past",
-      "long ago",
+      "lighthouse",
       "change"
      ]
     },
@@ -23121,7 +23125,7 @@
      "respuesta": "long ago",
      "opciones": [
       "change",
-      "old days",
+      "lighthouse",
       "long ago"
      ]
     },
@@ -23168,7 +23172,7 @@
      "respuesta": "boat",
      "opciones": [
       "lighthouse",
-      "fisherman",
+      "fishing net",
       "boat"
      ]
     },
@@ -23282,7 +23286,7 @@
      "respuesta": "past",
      "opciones": [
       "past",
-      "old days",
+      "castle wall",
       "lighthouse"
      ]
     }
@@ -24771,7 +24775,7 @@
        ],
        "respuesta": "baby photo",
        "opciones": [
-        "photo",
+        "grandparent",
         "grandma",
         "baby photo"
        ]
@@ -25767,7 +25771,7 @@
      "respuesta": "beginning",
      "opciones": [
       "beginning",
-      "first",
+      "story",
       "then"
      ]
     },
@@ -25829,7 +25833,7 @@
      ],
      "respuesta": "story",
      "opciones": [
-      "book",
+      "princess",
       "dragon",
       "story"
      ]
@@ -28587,7 +28591,7 @@
      "respuesta": "leader",
      "opciones": [
       "team",
-      "conductor",
+      "turn",
       "leader"
      ]
     },
@@ -29953,8 +29957,8 @@
      ],
      "respuesta": "song",
      "opciones": [
-      "sing",
-      "choir",
+      "microphone",
+      "tambourine",
       "song"
      ]
     },
@@ -29970,7 +29974,7 @@
      "opciones": [
       "microphone",
       "sing",
-      "choir"
+      "tambourine"
      ]
     },
     {
@@ -32686,7 +32690,7 @@
      ],
      "respuesta": "blue",
      "opciones": [
-      "stripes",
+      "spiral",
       "red",
       "blue"
      ]
@@ -33098,7 +33102,7 @@
        "opciones": [
         "bead",
         "clap, stamp, clap, stamp, what comes next",
-        "necklace"
+        "pattern"
        ]
       },
       {
@@ -35401,7 +35405,7 @@
      "respuesta": "flower shape",
      "opciones": [
       "flower shape",
-      "flower",
+      "starfish",
       "count"
      ]
     },
@@ -36753,8 +36757,8 @@
      ],
      "respuesta": "shape",
      "opciones": [
-      "square",
-      "triangle",
+      "island",
+      "boat",
       "shape"
      ]
     },
@@ -39567,7 +39571,7 @@
      ],
      "respuesta": "sea",
      "opciones": [
-      "seaweed",
+      "crab",
       "octopus",
       "sea"
      ]
@@ -40140,7 +40144,7 @@
        "respuesta": "seagrass",
        "opciones": [
         "seagrass",
-        "seagrass is a home for little fish",
+        "most crabs walk sideways, but the spider crab walks forwards",
         "spider crab"
        ]
       },
@@ -40167,7 +40171,7 @@
        "opciones": [
         "ocean floor",
         "spider crab",
-        "most crabs walk sideways, but the spider crab walks forwards"
+        "sea animal"
        ]
       },
       {
@@ -41001,7 +41005,7 @@
      ],
      "respuesta": "bottle",
      "opciones": [
-      "plastic",
+      "litter",
       "reusable bag",
       "bottle"
      ]
@@ -41107,7 +41111,7 @@
      "opciones": [
       "bottle",
       "save",
-      "plastic"
+      "planet care"
      ]
     },
     {
@@ -42306,7 +42310,7 @@
      "respuesta": "jump out",
      "opciones": [
       "jump out",
-      "dolphin",
+      "swim together",
       "air"
      ]
     },
@@ -42431,7 +42435,7 @@
      ],
      "respuesta": "waves",
      "opciones": [
-      "sea",
+      "look, dolphins",
       "waves",
       "clean"
      ]
@@ -42485,7 +42489,7 @@
      "respuesta": "jump out",
      "opciones": [
       "jump out",
-      "jump",
+      "whistle sound",
       "swim"
      ]
     }
@@ -42574,13 +42578,19 @@
      ],
      "cadena": [
       {
-       "tipo": "cuerpo",
+       "tipo": "toca",
        "en": "Look, dolphins! They jump out of the sea. Can you point to them?",
        "es": "¡Mira, delfines! Saltan fuera del mar. ¿Los señalas?",
        "gl": "Mira, golfiños! Saltan fóra do mar. Sinálalos?",
        "palabras": [
         "look, dolphins",
         "jump out"
+       ],
+       "respuesta": "look, dolphins",
+       "opciones": [
+        "tail",
+        "look, dolphins",
+        "swim"
        ]
       }
      ]
@@ -42798,7 +42808,7 @@
        "respuesta": "calf",
        "opciones": [
         "communicate",
-        "dolphin pod",
+        "dolphins breathe air through a blowhole",
         "calf"
        ]
       },
@@ -42963,7 +42973,7 @@
        ],
        "respuesta": "tail fin",
        "opciones": [
-        "the mother swims next to her calf",
+        "dolphin",
         "waves",
         "tail fin"
        ]
@@ -43767,7 +43777,7 @@
      ],
      "respuesta": "happy",
      "opciones": [
-      "feelings chart",
+      "shy",
       "grumpy",
       "happy"
      ]
@@ -45284,7 +45294,7 @@
      "opciones": [
       "because",
       "different opinions",
-      "opinion"
+      "both sides"
      ]
     },
     {
@@ -48097,7 +48107,7 @@
      "opciones": [
       "health",
       "care",
-      "healthy"
+      "quiet time"
      ]
     }
    ],
@@ -49984,10 +49994,14 @@
      "clave": "cat",
      "id": "3_4.febreiro.s1.cat",
      "en": "Cat",
-     "lamina": "pal_cat",
+     "lamina": "pal_sentido_lua",
      "significado": {
-      "gl": "Gato",
-      "es": "Gato"
+      "gl": "Gata",
+      "es": "Gata"
+     },
+     "xesto": {
+      "gl": "Andar a catro patas arqueando as costas",
+      "es": "Andar a cuatro patas arqueando la espalda"
      }
     },
     "do you remember our first day": {
@@ -50420,9 +50434,9 @@
       },
       {
        "en": "Cat",
-       "gl": "Gato",
-       "es": "Gato",
-       "lamina": "pal_cat"
+       "gl": "Gata",
+       "es": "Gata",
+       "lamina": "pal_sentido_lua"
       },
       {
        "en": "Train",
@@ -50729,7 +50743,7 @@
      ],
      "respuesta": "new school",
      "opciones": [
-      "primary",
+      "milestone",
       "write",
       "new school"
      ]
@@ -50839,7 +50853,7 @@
      ],
      "respuesta": "read",
      "opciones": [
-      "book",
+      "friend",
       "read",
       "school"
      ]
@@ -52131,7 +52145,7 @@
      ],
      "respuesta": "graduation",
      "opciones": [
-      "graduation cap",
+      "photo",
       "diploma",
       "graduation"
      ]
@@ -52498,7 +52512,7 @@
        "respuesta": "certificate",
        "opciones": [
         "certificate",
-        "accomplished",
+        "emotional",
         "shout for joy"
        ]
       },
@@ -53461,7 +53475,7 @@
      "respuesta": "summer",
      "opciones": [
       "suitcase",
-      "beach",
+      "train",
       "summer"
      ]
     },
@@ -53475,9 +53489,9 @@
      ],
      "respuesta": "holiday",
      "opciones": [
-      "summer",
+      "train",
       "holiday",
-      "beach"
+      "sun"
      ]
     },
     {

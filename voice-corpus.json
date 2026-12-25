@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-25T12:14:25Z",
- "entries": 86687,
+ "generatedAt": "2026-12-25T16:29:51Z",
+ "entries": 86689,
  "byStyle": {
   "child": 9829,
   "slow": 16201,
-  "tutor": 60657
+  "tutor": 60659
  },
  "byLang": {
   "en": 37302,
-  "es": 24690,
-  "gl": 24695
+  "es": 24691,
+  "gl": 24696
  },
  "corpus": [
   {
@@ -340045,15 +340045,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_0494c40e_238",
-   "lang": "es",
-   "style": "tutor",
-   "text": "El aparato es un apuntador entre bastidores. Va en una repisa o en un atril, fuera de la vista del grupo. No se le enseña a nadie, no reproduce vídeo y no sirve para captar la atención. Eso es lo que significa «cero pantallas infantiles».",
-   "speech": "El aparato es un apuntador entre bastidores. Va en una repisa o en un atril, fuera de la vista del grupo. No se le enseña a nadie, no reproduce vídeo y no sirve para captar la atención. Eso es lo que significa «cero pantallas infantiles».",
-   "source": "formacion.docente/paso/0/corpo",
-   "pack": true
-  },
-  {
    "id": "es_tutor_0494db7c_22",
    "lang": "es",
    "style": "tutor",
@@ -381268,15 +381259,6 @@
    "pack": true
   },
   {
-   "id": "es_tutor_33c3e63f_68",
-   "lang": "es",
-   "style": "tutor",
-   "text": "Si un niño o una niña mira la pantalla, la pantalla está mal puesta.",
-   "speech": "Si un niño o una niña mira la pantalla, la pantalla está mal puesta.",
-   "source": "formacion.docente/paso/0/clave",
-   "pack": true
-  },
-  {
    "id": "es_tutor_33c64941_50",
    "lang": "es",
    "style": "tutor",
@@ -415984,6 +415966,15 @@
    "pack": true
   },
   {
+   "id": "es_tutor_5aeaf8f5_274",
+   "lang": "es",
+   "style": "tutor",
+   "text": "La app te dice qué decir y qué hacer. En las preguntas con imágenes, enséñasela al grupo: un niño o una niña toca la imagen contigo al lado, Lúa lo celebra, y el juego sigue con el cuerpo, la voz y los objetos del aula. El resto del tiempo, el aparato se queda en la repisa.",
+   "speech": "La app te dice qué decir y qué hacer. En las preguntas con imágenes, enséñasela al grupo: un niño o una niña toca la imagen contigo al lado, Lúa lo celebra, y el juego sigue con el cuerpo, la voz y los objetos del aula. El resto del tiempo, el aparato se queda en la repisa.",
+   "source": "formacion.docente/paso/0/corpo",
+   "pack": true
+  },
+  {
    "id": "es_tutor_5aed8390_79",
    "lang": "es",
    "style": "tutor",
@@ -424743,6 +424734,15 @@
    "text": "Pan calentito. ¿Dónde está el pan?",
    "speech": "Pan calentito. ¿Dónde está el pan?",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_64ef3987_43",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Un toque, una alegría y de vuelta al juego.",
+   "speech": "Un toque, una alegría y de vuelta al juego.",
+   "source": "formacion.docente/paso/0/clave",
    "pack": true
   },
   {
@@ -464567,6 +464567,15 @@
    "text": "frío",
    "speech": "frío",
    "source": "escoita/valeria_es",
+   "pack": true
+  },
+  {
+   "id": "es_tutor_928d30e6_4",
+   "lang": "es",
+   "style": "tutor",
+   "text": "Gata",
+   "speech": "Gata",
+   "source": "5_6.xuno.s1/cat/significado",
    "pack": true
   },
   {
@@ -570986,15 +570995,6 @@
    "pack": true
   },
   {
-   "id": "gl_tutor_0e2a2651_232",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "O aparello é un apuntador entre bastidores. Vai nunha repisa ou nun atril, fóra da vista do grupo. Non se lle ensina a ninguén, non reproduce vídeo e non serve para captar a atención. Iso é o que significa «cero pantallas infantís».",
-   "speech": "O aparello é un apuntador entre bastidores. Vai nunha repisa ou nun atril, fóra da vista do grupo. Non se lle ensina a ninguén, non reproduce vídeo e non serve para captar a atención. Iso é o que significa «cero pantallas infantís».",
-   "source": "formacion.docente/paso/0/corpo",
-   "pack": true
-  },
-  {
    "id": "gl_tutor_0e2c85d2_20",
    "lang": "gl",
    "style": "tutor",
@@ -620310,6 +620310,15 @@
    "text": "Busca e toca: fada.",
    "speech": "Busca e toca: fada.",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_462f9174_42",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Un toque, unha alegría e de volta ao xogo.",
+   "speech": "Un toque, unha alegría e de volta ao xogo.",
+   "source": "formacion.docente/paso/0/clave",
    "pack": true
   },
   {
@@ -679396,6 +679405,15 @@
    "pack": true
   },
   {
+   "id": "gl_tutor_8a206c4e_245",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "A app dinche que dicir e que facer. Nas preguntas con imaxes ensínalla ao grupo: un neno ou unha nena toca a imaxe contigo ao lado, Lúa celébrao, e o xogo segue co corpo, a voz e os obxectos da aula. O resto do tempo, o aparello queda na repisa.",
+   "speech": "A app dinche que dicir e que facer. Nas preguntas con imaxes ensínalla ao grupo: un neno ou unha nena toca a imaxe contigo ao lado, Lúa celébrao, e o xogo segue co corpo, a voz e os obxectos da aula. O resto do tempo, o aparello queda na repisa.",
+   "source": "formacion.docente/paso/0/corpo",
+   "pack": true
+  },
+  {
    "id": "gl_tutor_8a299d72_22",
    "lang": "gl",
    "style": "tutor",
@@ -687066,6 +687084,15 @@
    "text": "Na casa, o osiño vai...",
    "speech": "Na casa, o osiño vai...",
    "source": "significados/significado",
+   "pack": true
+  },
+  {
+   "id": "gl_tutor_928d30e6_4",
+   "lang": "gl",
+   "style": "tutor",
+   "text": "Gata",
+   "speech": "Gata",
+   "source": "5_6.xuno.s1/cat/significado",
    "pack": true
   },
   {
@@ -755055,15 +755082,6 @@
    "text": "A folla vella é verde escuro e a nova verde claro. Que folla é verde escuro?",
    "speech": "A folla vella é verde escuro e a nova verde claro. Que folla é verde escuro?",
    "source": "significados/significado",
-   "pack": true
-  },
-  {
-   "id": "gl_tutor_e1ae75b1_67",
-   "lang": "gl",
-   "style": "tutor",
-   "text": "Se un neno ou unha nena mira a pantalla, a pantalla está mal posta.",
-   "speech": "Se un neno ou unha nena mira a pantalla, a pantalla está mal posta.",
-   "source": "formacion.docente/paso/0/clave",
    "pack": true
   },
   {

@@ -110,10 +110,11 @@ void main() {
     await asentar(t);
   }
 
+  /// La primera pregunta con respuesta: las de cuerpo, sin ella, se pasan.
   Future<TocaECelebra> ataAPregunta(WidgetTester t) async {
     for (var i = 0; i < 80; i++) {
-      if (find.byType(TocaECelebra).evaluate().isNotEmpty) {
-        return t.widget<TocaECelebra>(find.byType(TocaECelebra));
+      for (final w in t.widgetList<TocaECelebra>(find.byType(TocaECelebra))) {
+        if (w.respuesta != null) return w;
       }
       await continuar(t);
     }
@@ -172,7 +173,14 @@ void main() {
           for (final (i, q) in hoxe.cadena.indexed) {
             final toca = cadea[i].toca;
             if (!q.esToca) {
-              expect(toca, isNull, reason: '${e.id} $dia $i');
+              // Sin respuesta: cualquiera de sus láminas es buena.
+              expect(toca?.respuesta, isNull, reason: '${e.id} $dia $i');
+              expect([
+                for (final o in toca?.opcions ?? <OpcionToca>[]) o.id
+              ], [
+                for (final k in q.palabras)
+                  if (e.palabras[k]?.lamina != null) k,
+              ], reason: e.id);
               continue;
             }
             preguntas++;
@@ -279,7 +287,7 @@ void main() {
       expect(p.audio.currentAssetPath, daPregunta);
       await p.audio.stop();
 
-      await tocar(t, q.respuesta);
+      await tocar(t, q.respuesta!);
       aVista(t, 'leccion_toca_acerto');
       expect(chave('leccion_toca_animo'), findsNothing);
       await p.audio.stop();
@@ -313,7 +321,7 @@ void main() {
       (t) async {
     await empezar(t, 'curso_4_5', AppLanguage.es);
     final q = await ataAPregunta(t);
-    await tocar(t, q.respuesta);
+    await tocar(t, q.respuesta!);
     await p.audio.stop();
     for (var i = 0; i < 320; i++) {
       await t.pump(const Duration(seconds: 1));
@@ -331,8 +339,8 @@ void main() {
       luaQuieta = quieto;
       addTearDown(() => luaQuieta = true);
       final e = escenasDe('curso_5_6').escenas.first;
-      final paso =
-          pasosDaEscena(e, AppLanguage.es).firstWhere((s) => s.toca != null);
+      final paso = pasosDaEscena(e, AppLanguage.es)
+          .firstWhere((s) => s.toca?.respuesta != null);
       pantalla(t, const Size(360, 640), texto: 1.5);
       await t.pumpWidget(MaterialApp(
         key: ValueKey(quieto),
@@ -346,7 +354,7 @@ void main() {
         ),
       ));
       await asentar(t);
-      await tocar(t, paso.toca!.respuesta);
+      await tocar(t, paso.toca!.respuesta!);
       expect(chave('leccion_toca_acerto'), findsOneWidget);
       expect(
         find.descendant(

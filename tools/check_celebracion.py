@@ -11,6 +11,9 @@ Falla, con fichero, línea y motivo, si:
   3. En lo que se le enseña al niño se habla de fallos, de errores, de
      intentos o se cuenta «N de M aciertos».
   4. El botón de seguir vuelve a depender de haber acertado.
+  5. Las láminas de una pregunta de hacer con el cuerpo, o las del par de
+     «Escucha y señala», vuelven a pintarse sueltas, sin poder tocarlas, o las
+     preguntas de Lúa (EMPEZAR y juego de hoy) dejan de celebrar al tocar.
 
     python3 tools/check_celebracion.py
     python3 tools/check_celebracion.py --raiz OTRA_CARPETA
@@ -35,6 +38,19 @@ PANTALLAS = [
     "lib/features/familias/views/xogos_escoita_screen.dart",
 ]
 ANIMOS = "assets/content/premios/animos.json"
+
+LECCION, SESION = PANTALLAS[0], PANTALLAS[1]
+PASO_PAR = "lib/features/familias/widgets/paso_escoita.dart"
+ESTIMULACION = "lib/features/estimulacion/views/estimulacion_screen.dart"
+XOGO = "lib/features/familias/views/xogo_de_hoxe_screen.dart"
+HOXE = "lib/features/familias/views/hoxe_familias_screen.dart"
+# Fichero y bloque donde no puede haber una lámina de pregunta sin tocar.
+BLOQUES_QUE_TOCAN = [
+    (SESION, r"\bWidget _buildSceneQuestion\b"),
+    (ESTIMULACION, r"\bclass _BloqueEscoita\b"),
+    (XOGO, r"\bclass _DialogoLuaXogoState\b"),
+    (HOXE, r"\bclass _PasoEscalonado\b"),
+]
 
 LE_TOCAR = re.compile(r"\.esToca\b|\btocaImaxe\b|\b(?:paso|p)\.toca\b")
 
@@ -151,6 +167,20 @@ def expresion(codigo: str, pos: int) -> str:
     return codigo[pos:]
 
 
+def bloque(codigo: str, patron: str) -> tuple[int, str] | None:
+    """Desde [patron] hasta la llave que cierra lo que abre."""
+    m = re.search(patron, codigo)
+    if not m:
+        return None
+    ini = codigo.find("{", m.end())
+    fondo = 0
+    for k in range(ini, len(codigo)):
+        fondo += {"{": 1, "}": -1}.get(codigo[k], 0)
+        if not fondo:
+            return m.start(), codigo[m.start():k + 1]
+    return m.start(), codigo[m.start():]
+
+
 def revisar(raiz: Path) -> list[str]:
     fallos: list[str] = []
 
@@ -236,6 +266,40 @@ def revisar(raiz: Path) -> list[str]:
                 apunta(ruta, linea(codigo, m.start()), 4,
                        "poder seguir depende del acierto")
 
+    # 5. Las de cuerpo y las del par, tocables.
+    for ruta, patron in BLOQUES_QUE_TOCAN:
+        codigo = fontes.get(ruta, ("",))[0]
+        b = bloque(codigo, patron)
+        if b is None:
+            apunta(ruta, 1, 5, "no está el bloque que hay que vigilar")
+            continue
+        if "TocaECelebra(" not in b[1]:
+            apunta(ruta, linea(codigo, b[0]), 5, "no usa TocaECelebra")
+        for m in re.finditer(r"\bLaminaPalabra\(", b[1]):
+            apunta(ruta, linea(codigo, b[0] + m.start()), 5,
+                   "LaminaPalabra suelta: esa imagen no responde")
+    codigo = fontes.get(LECCION, ("",))[0]
+    if not re.search(r"\bdialogo:\s*d,.{0,600}?\btoca:", codigo, re.S):
+        apunta(LECCION, 1, 5,
+               "la imagen de las preguntas de Lúa no llega a TocaECelebra")
+    codigo = fontes.get(PASO_PAR, ("",))[0]
+    if "TocaECelebra(" not in codigo:
+        apunta(PASO_PAR, 1, 5, "el par no usa TocaECelebra")
+    for m in re.finditer(r"\b(?:_palabra\(\s*p\.[ab]\b|"
+                         r"LaminaPalabra\(\s*clave:\s*p\.[ab]\b)", codigo):
+        apunta(PASO_PAR, linea(codigo, m.start()), 5,
+               "el par pinta su lámina suelta")
+    codigo = fontes.get(LECCION, ("",))[0]
+    for patron, motivo in (
+            (r"!q\.esToca\)\s*return null", "las de cuerpo vuelven a no tocarse"),
+    ):
+        for m in re.finditer(patron, codigo):
+            apunta(LECCION, linea(codigo, m.start()), 5, motivo)
+    if not re.search(r"q\.esToca\s*\?\s*q\.opciones\s*:\s*q\.palabras[^;]*"
+                     r"OpcionToca\(", codigo):
+        apunta(LECCION, 1, 5,
+               "las láminas de las de cuerpo no llegan a TocaECelebra")
+
     # 3 (bis). Los textos de Lúa.
     animos = raiz / ANIMOS
     if not animos.is_file():
@@ -272,17 +336,36 @@ Widget build(BuildContext context) => Column(children: [
       child: const Text('¡Buen intento! Seguinte')),
 ]);
 """
+_BOA_LECCION = _BOA_PANTALLA + """
+final o = [for (final k in q.esToca ? q.opciones : q.palabras) OpcionToca(id: k)];
+"""
+_BOA_LECCION += "PasoLeccion(dialogo: d, toca: unha(d));\n"
+_BOA_XOGO = ("class _DialogoLuaXogoState {\n  Widget b() => "
+             "TocaECelebra(prefixoClave: 'x');\n}\n")
+_BOA_HOXE = _BOA_XOGO.replace("_DialogoLuaXogoState", "_PasoEscalonado")
+_BOA_SESION = _BOA_PANTALLA + """
+Widget _buildSceneQuestion(step) { return TocaECelebra(prefixoClave: 'x'); }
+"""
+_BOA_PAR = "Widget b(c) => TocaECelebra(prefixoClave: 'x');\n"
+_BOA_ESTIMULACION = ("class _BloqueEscoita {\n  Widget b() => "
+                     "TocaECelebra(prefixoClave: 'x');\n}\n")
 _BOAS = {
     PEZA: "Widget build(BuildContext c) => const SizedBox();\n",
     ANIMOS: '{"comentario": "nada de fallo", "acerto": '
             '[{"gl": "Cada acerto, unha alegría.", "es": "¡Buen intento!"}]}',
     **{r: _BOA_PANTALLA for r in PANTALLAS},
+    LECCION: _BOA_LECCION,
+    SESION: _BOA_SESION,
+    PASO_PAR: _BOA_PAR,
+    ESTIMULACION: _BOA_ESTIMULACION,
+    XOGO: _BOA_XOGO,
+    HOXE: _BOA_HOXE,
 }
 
 
 def autotest() -> int:
     nova = "lib/features/nova/nova_screen.dart"
-    s = PANTALLAS[1]
+    s = SESION
     nova_mala = (
         "Widget build(BuildContext c) => p.esToca\n"
         "    ? InkWell(onTap: () {}) : const SizedBox();\n")
@@ -291,38 +374,60 @@ def autotest() -> int:
         ("paso.toca pintado a mano", 1,
          {nova: "Widget build(c) => X(paso.toca);\n"}),
         ("pantalla sin TocaECelebra", 1,
-         {s: _BOA_PANTALLA.replace("TocaECelebra(", "Otra(")}),
+         {s: _BOA_SESION.replace("TocaECelebra(", "Otra(")}),
         ("pantalla sin felicitación", 1,
-         {s: _BOA_PANTALLA.replace("FelicitacionAcertos(", "Otra(")}),
-        ("Colors.redAccent", 2, {s: _BOA_PANTALLA + "var a = Colors.redAccent;"}),
+         {s: _BOA_SESION.replace("FelicitacionAcertos(", "Otra(")}),
+        ("Colors.redAccent", 2, {s: _BOA_SESION + "var a = Colors.redAccent;"}),
         ("Colors.orange", 2, {PEZA: "var a = Colors.orange.shade100;"}),
-        ("error del tema", 2, {s: _BOA_PANTALLA + "var a = AppTheme.errorInk;"}),
+        ("error del tema", 2, {s: _BOA_SESION + "var a = AppTheme.errorInk;"}),
         ("hex de la lista", 2,
-         {s: _BOA_PANTALLA + "var a = Color(0xFFFFF4D6);"}),
+         {s: _BOA_SESION + "var a = Color(0xFFFFF4D6);"}),
         ("otro rojo saturado", 2,
-         {s: _BOA_PANTALLA + "var a = Color(0xFFD32F2F);"}),
+         {s: _BOA_SESION + "var a = Color(0xFFD32F2F);"}),
         ("otro naranja saturado", 2,
-         {s: _BOA_PANTALLA + "var a = Color(0xFFFF7A00);"}),
+         {s: _BOA_SESION + "var a = Color(0xFFFF7A00);"}),
         ("aspa que no cierra", 2,
-         {s: _BOA_PANTALLA + "var a = Icon(Icons.close_rounded);"}),
+         {s: _BOA_SESION + "var a = Icon(Icons.close_rounded);"}),
         ("icono de cancelar", 2,
-         {s: _BOA_PANTALLA + "var a = Icons.cancel_outlined;"}),
-        ("palabra fallo", 3, {s: _BOA_PANTALLA + "var a = '¡Has fallado! Fallo';"}),
+         {s: _BOA_SESION + "var a = Icons.cancel_outlined;"}),
+        ("palabra fallo", 3, {s: _BOA_SESION + "var a = '¡Has fallado! Fallo';"}),
         ("recuento", 3,
-         {s: _BOA_PANTALLA + "var a = '$n de ${l.length} aciertos';"}),
-        ("intentos", 3, {s: _BOA_PANTALLA + "var a = 'Quedan intentos';"}),
+         {s: _BOA_SESION + "var a = '$n de ${l.length} aciertos';"}),
+        ("intentos", 3, {s: _BOA_SESION + "var a = 'Quedan intentos';"}),
         ("erro en animos", 3,
          {ANIMOS: '{"animo": [{"gl": "Un erro", "es": "Vaya"}]}'}),
         ("recuento en animos", 3,
          {ANIMOS: '{"final": [{"gl": "Ben", "es": "8 de 10 aciertos"}]}'}),
         ("requiresChoice", 4,
-         {s: _BOA_PANTALLA + "if (step.requiresChoice) return false;"}),
+         {s: _BOA_SESION + "if (step.requiresChoice) return false;"}),
         ("_choiceAnsweredCorrectly", 4,
-         {s: _BOA_PANTALLA + "bool _choiceAnsweredCorrectly = false;"}),
+         {s: _BOA_SESION + "bool _choiceAnsweredCorrectly = false;"}),
         ("onPressed mira el acierto", 4,
-         {s: _BOA_PANTALLA + "var b = F(onPressed: _acertado ? s : null);"}),
+         {s: _BOA_SESION + "var b = F(onPressed: _acertado ? s : null);"}),
         ("poder seguir mira el acierto", 4,
-         {s: _BOA_PANTALLA + "bool get _canAdvance { return _acertado; }"}),
+         {s: _BOA_SESION + "bool get _canAdvance { return _acertado; }"}),
+        ("lámina suelta en la de cuerpo", 5,
+         {s: _BOA_SESION.replace(
+             "return TocaECelebra(prefixoClave: 'x');",
+             "return TocaECelebra(a: LaminaPalabra(clave: c));")}),
+        ("cuerpo sin tocar en EMPEZAR", 5,
+         {LECCION: _BOA_LECCION + "if (!q.esToca) return null;"}),
+        ("láminas de cuerpo fuera de las opciones", 5,
+         {LECCION: _BOA_PANTALLA}),
+        ("par con lámina suelta", 5,
+         {PASO_PAR: _BOA_PAR + "var a = _palabra(p.a);"}),
+        ("par sin la pieza", 5, {PASO_PAR: "var a = 1;\n"}),
+        ("par de estimulación suelto", 5,
+         {ESTIMULACION: _BOA_ESTIMULACION.replace(
+             "TocaECelebra(prefixoClave: 'x')", "LaminaPalabra(clave: c)")}),
+        ("pregunta de Lúa sin tocar en EMPEZAR", 5,
+         {LECCION: _BOA_LECCION.replace("toca: unha(d)", "outra: d")}),
+        ("pregunta de Lúa sin tocar en el juego de hoy", 5,
+         {XOGO: _BOA_XOGO.replace("TocaECelebra(prefixoClave: 'x')",
+                                  "LaminaPalabra(clave: c)")}),
+        ("pregunta de Lúa sin tocar en el tablero de Hoy", 5,
+         {HOXE: _BOA_HOXE.replace("TocaECelebra(prefixoClave: 'x')",
+                                  "LaminaPalabra(clave: c)")}),
     ]
 
     def proba(cambios: dict[str, str]) -> list[str]:
@@ -346,7 +451,7 @@ def autotest() -> int:
     if mal:
         return 1
     print(f"OK autotest: el ejemplo bueno pasa y {len(casos)} malos saltan, "
-          "en las cuatro reglas.")
+          "en las cinco reglas.")
     return 0
 
 

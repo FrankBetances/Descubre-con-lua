@@ -20,6 +20,11 @@ Lo que se comprueba:
      Una forma sin ninguno de los dos ocupa sitio en el fichero y no pinta nada.
   5. Nada se sale del lienzo por más de un margen de cortesía, con las X
      contra `vb` y las Y contra `vh`: las del cuento son apaisadas.
+  6. O-20261224-1: una frase que nombra a Lúa (la gata) no lleva lámina de
+     lobo, zorro ni perro, salvo que la frase también lo nombre; y la lámina de
+     las frases de DEBE_ENSINAR declara en «ensina» lo que se pide en ellas.
+
+Uso: python3 tools/check_laminas.py [--autotest]
 """
 
 from __future__ import annotations
@@ -42,6 +47,122 @@ CLAVES_POR_TIPO = {
 
 HEX = re.compile(r"^#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$")
 NUMERO = re.compile(r"-?\d*\.?\d+")
+
+
+CONTIDO = ROOT / "assets" / "content"
+
+# Frase (en minúsculas y sin puntuación final) → lo que su lámina tiene que enseñar.
+DEBE_ENSINAR = {
+    "a cloud floats in the sky. touch the sky": {"cielo", "gris", "nubes"},
+    "the sky is all grey. find the sky": {"cielo", "gris", "nubes"},
+    "birds fly in the sky. touch the sky": {"cielo", "nubes", "sol", "pájaro"},
+    "the sky gets dark. touch the sky": {"cielo", "noche", "estrellas"},
+    "the rain makes us wet. who is wet": {"niño mojado"},
+    "where is the squirrel": {"ardilla", "árbol"},
+    "where's the monkey": {"mono", "árbol"},
+    "which one is blue": {"azul"},
+    "which is the biggest": {"ratón", "gato", "elefante"},
+    "where's the smile": {"sonrisa", "dedo"},
+    "where's your nose": {"nariz", "dedo"},
+    "simon says touch your nose": {"nariz", "dedo"},
+    "this little piggy": {"pie", "dedos"},
+    "where are your toes": {"pie", "dedos", "burbujas"},
+    "autumn park": {"parque", "árbol", "banco", "hojas"},
+    "quiet car": {"coche", "silencio"},
+    "all the family": {"abuela", "adultos", "niña", "bebé"},
+    "with grandma": {"abuela", "niño", "libro"},
+    "here's grandad": {"abuelo", "ventana"},
+    "bottom": {"culo"},
+    "can you find something red": {"lupa", "manzana", "rojo"},
+    "how many legs has it got": {"araña", "ocho patas"},
+    "is it sweet or sour": {"fresa", "limón"},
+    "sourer": {"limón"},
+    "bitter": {"lima"},
+    "what colour is broccoli": {"brócoli", "verde"},
+    "gently down the stream": {"barca", "río"},
+    "where does the river go": {"río", "monte", "mar"},
+    "the town was small, but now it is big": {"casa", "casas"},
+    "was the town always big": {"casas", "pensamiento"},
+    "my grandma is older than my mum": {"abuela", "madre"},
+    "great-grandparents": {"bisabuela", "bisabuelo"},
+    "cat and hat rhyme": {"gato", "sombrero"},
+    "little pig, let me in": {"cerdito", "puerta"},
+    "the brick house is stronger than the straw house": {"casa de ladrillo", "casa de paja"},
+    "what if the wolf was kind": {"lobo", "corazón"},
+    "hug lúa goodbye": {"Lúa", "gata"},
+    "thank you, lúa": {"Lúa", "gata"},
+    "which boat is faster": {"barcos", "velocidad"},
+    "the stone sinks, but the cork floats": {"corcho", "piedra"},
+    "the gull flies higher than the cormorant": {"gaviota", "cormorán"},
+    "look at lúa's face. touch the face": {"Lúa", "cara"},
+    "lúa the cat has been with us for five years! touch the cat": {"Lúa"},
+    "miss": {"corazón"},
+    "spotty": {"lunares"},
+    "this spotty dress is full of dots. point": {"lunares"},
+}
+
+LUA = re.compile(r"\bl[úu]a\b", re.I)
+CANINO = re.compile(r"\b(?:lobos?|lobito|lobiño|zorros?|raposos?|raposiño|perros?|perrito|cachorro|wolf|wolves|fox|dog|doggy|puppy)\b", re.I)
+
+
+def norma(en: str) -> str:
+    return en.lower().strip(" .!?")
+
+
+def frases_con_lamina():
+    """(frase en inglés, todo su texto, lámina) de la app."""
+    mapa = json.loads((CONTIDO / "laminas" / "palabras_laminas.json").read_text(encoding="utf-8"))["pezas"]
+    for k, m in mapa.items():
+        yield k, k, m["clave"]
+    for f in sorted((CONTIDO / "escenas").glob("escenas_curso_*.json")):
+        for e in json.loads(f.read_text(encoding="utf-8"))["escenas"]:
+            for q in [*e["cadena"], *(q for d in e.get("dias", []) for q in d["cadena"])]:
+                texto = " ".join((q["en"], q["es"], q["gl"]))
+                claves = [q["respuesta"]] if q.get("respuesta") else q.get("palabras", [])
+                for c in claves:
+                    lamina = e["palabras"].get(c, {}).get("lamina")
+                    # La respuesta es la que se toca: la de la frase entera.
+                    if lamina:
+                        yield (q["en"] if q.get("respuesta") else c), texto, lamina
+
+
+def fallos_de_sentido(frases, leer) -> list[str]:
+    """`leer(clave)` da el JSON de la lámina (o None si no es vectorial)."""
+    fallos = []
+    for en, texto, clave in frases:
+        datos = leer(clave) or {}
+        visto = " ".join((clave.replace("_", " "), datos.get("nota", ""), *datos.get("ensina", [])))
+        if LUA.search(texto) and CANINO.search(visto) and not CANINO.search(texto):
+            fallos.append(f"«{en}» nombra a Lúa y lleva {clave}, con un lobo, zorro o perro")
+        pide = DEBE_ENSINAR.get(norma(en))
+        if pide and (falta := pide - set(datos.get("ensina", []))):
+            fallos.append(f"«{en}» lleva {clave}, que no enseña: {', '.join(sorted(falta))}")
+    return sorted(set(fallos))
+
+
+def leer_lamina(clave: str):
+    ruta = LAMINAS / f"{clave}.json"
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.is_file() else None
+
+
+def autotest() -> int:
+    laminas = {
+        "pal_lobo": {"nota": "Lobito Lúa de peluche.", "ensina": []},
+        "pal_gata": {"nota": "La gata.", "ensina": ["Lúa", "gata"]},
+        "pal_arbore": {"nota": "Un árbol.", "ensina": ["árbol"]},
+    }
+    casos = [
+        (("hug lúa goodbye", "hug lúa goodbye", "pal_lobo"), 2),
+        (("hug lúa goodbye", "hug lúa goodbye", "pal_gata"), 0),
+        (("lúa and the wolf", "Lúa and the wolf", "pal_lobo"), 0),
+        (("where is the squirrel", "where is the squirrel", "pal_arbore"), 1),
+    ]
+    mal = [c for c, n in casos if len(fallos_de_sentido([c], laminas.get)) != n]
+    if mal:
+        print("FAIL: el autotest de láminas no caza:", mal, file=sys.stderr)
+        return 1
+    print(f"OK: autotest de sentido de las láminas ({len(casos)} casos).")
+    return 0
 
 
 def pares_con_duplicados(pares):
@@ -91,7 +212,12 @@ def _coordenadas(forma: dict, tipo: str) -> tuple[list[float], list[float]]:
 
 
 def main() -> int:
-    fallos: list[str] = []
+    if "--autotest" in sys.argv:
+        return autotest()
+    frases = list(frases_con_lamina())
+    fallos: list[str] = fallos_de_sentido(frases, leer_lamina)
+    usadas = {norma(en) for en, _, _ in frases}
+    fallos += [f"frase de DEBE_ENSINAR que ya no está: «{k}»" for k in sorted(set(DEBE_ENSINAR) - usadas)]
     revisadas = 0
     formas_totales = 0
 

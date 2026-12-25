@@ -141,7 +141,8 @@ void main() {
     for (var i = 0; i < 60; i++) {
       for (final w
           in t.widgetList<TocaECelebra>(find.byType(TocaECelebra)).toList()) {
-        if (w.prefixoClave == prefixo) {
+        // Las de cuerpo, sin respuesta, se pasan.
+        if (w.prefixoClave == prefixo && w.respuesta != null) {
           await asentar(t);
           return w;
         }

@@ -32,7 +32,7 @@ next to me | lugar | sister | c | My sister sits next to me. Who sits with you? 
 thank you | accion | grandma | c | Grandma gives you a shell: thank you! Hold it. | La abuela te da una concha: ¡gracias! Sujétala. | A avoa dáche unha cuncha: grazas! Suxéitaa.
 eye to eye | accion | baby | c | Eye to eye with the baby, you stay still. Try it! | Ojo con ojo con el bebé, te quedas quieto. ¡Prueba! | Ollo con ollo co bebé, quedas quieto. Proba!
 smile at me | accion | dad | c | Dad says: smile at me! Can you smile? | Papá te pide: ¡sonríeme! ¿Sonríes? | Papá pídeche: sorrí para min! Sorrís?
-there it is | lugar | shell | c | The shell is on the beach: there it is! Point! | La concha está en la playa: ¡ahí está! ¡Señala! | A cuncha está na praia: aí está! Sinala!
+there it is | lugar | shell | b | The shell is on the beach: there it is! Point! | La concha está en la playa: ¡ahí está! ¡Señala! | A cuncha está na praia: aí está! Sinala!
 whole | contiene | family | c | The whole family is home. Who is in yours? | La familia entera está en casa. ¿Quién hay en la tuya? | A familia enteira está na casa. Quen hai na túa?
 clean up, clean up | lugar | table | c | Crumbs on the table: clean up, clean up! Wipe it. | Migas en la mesa: ¡a recoger, a recoger! Límpiala. | Faragullas na mesa: a recoller, a recoller! Límpaa.
 good job | accion | brother | c | Your brother helps you: good job! Clap for him! | Tu hermano te ayuda: ¡muy bien! ¡Apláudele! | O teu irmán axúdate: moi ben! Aplaúdelle!
@@ -84,7 +84,7 @@ close your eyes and listen | partes | ears | c | Close your eyes and listen with
 yummy | sensacion | mouth | c | Something yummy goes in your mouth. What do you like? | Algo riquísimo va a la boca. ¿Qué te gusta? | Algo riquísimo vai á boca. Que che gusta?
 blow a raspberry | accion | mouth | c | Your mouth can blow a raspberry. Do it! | Tu boca sabe hacer pedorretas. ¡Haz una! | A túa boca sabe facer pedorretas. Fai unha!
 does that tickle | accion | moustache | c | A toy moustache on your hand: does that tickle? Feel it! | Un bigote de juguete en la mano: ¿hace cosquillas? ¡Siéntelo! | Un bigote de xoguete na man: fai cóxegas? Sénteo!
-round and round the garden | accion | flower | c | Round and round the garden, look for a flower. Point! | Alrededor del jardín buscamos una flor. ¡Señala! | Arredor do xardín buscamos unha flor. Sinala!
+round and round the garden | accion | flower | b | Round and round the garden, look for a flower. Point! | Alrededor del jardín buscamos una flor. ¡Señala! | Arredor do xardín buscamos unha flor. Sinala!
 spin like a top | accion | curly | c | Spin like a top and your curly hair dances. Spin! | Gira como una peonza y tus rizos bailan. ¡Gira! | Xira coma un trompo e os teus rizos bailan. Xira!
 # 3_4.outubro.s3
 arms up | partes | hands | c | Arms up, and your hands touch the sky. Stretch! | Brazos arriba y las manos tocan el cielo. ¡Estírate! | Brazos arriba e as mans tocan o ceo. Estírate!
@@ -139,7 +139,7 @@ out of the basket | contrario | under | c | Out of the basket, then under it goe
 treasure basket | contiene | leaf | c | Our treasure basket has a leaf inside. Look inside! | La cesta de los tesoros guarda una hoja. ¡Mira dentro! | A cesta dos tesouros garda unha folla. Mira dentro!
 feed the ducks | accion | autumn | c | On an autumn walk we feed the ducks. Who's hungry? | De paseo en otoño damos de comer a los patos. ¿Quién tiene hambre? | De paseo no outono damos de comer aos patos. Quen ten fame?
 let's go to the park | lugar | tree | c | Let's go to the park to see a tree! Ready? | ¡Vamos al parque a ver un árbol! ¿Listo? | Imos ao parque ver unha árbore! Listo?
-look at the ducks | accion | slowly | c | Look at the ducks, they swim slowly. Point! | ¡Mira los patos! Nadan despacio. ¡Señala! | Mira os patos! Nadan amodo. Sinala!
+look at the ducks | accion | slowly | t | Look at the ducks, they swim slowly. Point! | ¡Mira los patos! Nadan despacio. ¡Señala! | Mira os patos! Nadan amodo. Sinala!
 broken | partes | leaf | c | A dry leaf gets broken in your hand. Feel it! | Una hoja seca se queda rota en tu mano. ¡Tócala! | Unha folla seca queda rota na túa man. Tócaa!
 # 3_4.novembro.s2
 here it is | accion | leaf | c | I hide a leaf and then: here it is! Find it! | Escondo una hoja y luego: ¡aquí está! ¡Búscala! | Agocho unha folla e logo: aquí está! Búscaa!
@@ -152,7 +152,7 @@ peel | necesita | potato | c | We peel a potato before we eat it. Who helps? | P
 behind the tree | contrario | together | c | Hide behind the tree, then we are together. Hide! | Escóndete detrás del árbol y luego juntos. ¡Escóndete! | Agóchate detrás da árbore e logo xuntos. Agóchate!
 shiny | sensacion | fire | c | The fire is shiny and hot. Do you see? | El fuego es reluciente y quema. ¿Lo ves? | O lume é relucente e queima. Velo?
 spiky | contrario | biscuit | c | A spiky shell is not like a biscuit. Touch softly! | La cáscara pinchuda no es como la galleta. ¡Toca suave! | A casca espiñenta non é coma a galleta. Toca suave!
-where is the squirrel | accion | autumn | c | Where is the squirrel? It loves autumn. Look up! | ¿Dónde está la ardilla? Le encanta el otoño. ¡Mira arriba! | Onde está o esquío? Encántalle o outono. Mira arriba!
+where is the squirrel | accion | autumn | t | Where is the squirrel? It loves autumn. Look up! | ¿Dónde está la ardilla? Le encanta el otoño. ¡Mira arriba! | Onde está o esquío? Encántalle o outono. Mira arriba!
 leaves are falling | accion | autumn | c | Leaves are falling because it is autumn. Catch one! | Caen las hojas porque es otoño. ¡Coge una! | Caen as follas porque é outono. Colle unha!
 hold your hat | protege | cold | c | Hold your hat or your head gets cold. Hold it! | Sujeta el sombrero o la cabeza se enfría. ¡Sujétalo! | Suxeita o chapeu ou a cabeza arrefría. Suxéitao!
 with the wind | accion | smoke | c | Run with the wind, like the smoke. Which way? | Corre con el viento, como el humo. ¿Hacia dónde? | Corre co vento, coma o fume. Cara a onde?
@@ -216,7 +216,7 @@ let's get cosy | accion | sweater | c | Let's get cosy in a soft sweater. Hug it
 boots on, let's go | lugar | snow | c | Boots on, let's go out in the snow. March! | ¡Botas puestas, vamos a la nieve! ¡Marcha! | Botas postas, imos á neve! Marcha!
 # 3_4.decembro.s2
 hang | accion | bell | c | We hang a bell up high. Where is yours? | Colgamos una campana bien alta. ¿Dónde está la tuya? | Penduramos unha campá ben alta. Onde está a túa?
-on the tree | lugar | light | c | A little light shines on the tree. Point to it! | Una lucecita brilla en el árbol. ¡Señálala! | Unha luciña brilla na árbore. Sinálaa!
+on the tree | lugar | light | b | A little light shines on the tree. Point to it! | Una lucecita brilla en el árbol. ¡Señálala! | Unha luciña brilla na árbore. Sinálaa!
 up to the star | lugar | star | c | Stretch your arm up to the star. Higher! | Estira el brazo hasta la estrella. ¡Más arriba! | Estira o brazo ata a estrela. Máis arriba!
 under the quilt | contrario | snow | c | Snow is cold; under the quilt is warm. Hide! | La nieve está fría; bajo el edredón, calor. ¡Escóndete! | A neve está fría; baixo o edredón, calor. Agóchate!
 warm as toast | sensacion | candle | c | By the candle I feel warm as toast. Do not touch! | Junto a la vela estoy calentito. ¡No la toques! | Á beira da candea estou quente. Non a toques!
@@ -224,7 +224,7 @@ under the table | accion | dark | c | It is dark under the table. Who is there? 
 wrap | accion | silver | c | We wrap a box in silver paper. Fold it! | Envolvemos una caja en papel plateado. ¡Dóblalo! | Embrullamos unha caixa en papel de prata. Dóbrao!
 ring bells | sonido | bell | c | Ring bells and one bell goes ding. Shake your hand! | Toca las campanas y suenan: ¡din! ¡Agita la mano! | Toca as campás e soan: din! Axita a man!
 cheek to cheek | accion | night | c | At night we hug cheek to cheek. Come here! | Por la noche nos abrazamos mejilla con mejilla. ¡Ven! | Pola noite abrazámonos meixela con meixela. Ven!
-golden | color | candle | c | The candle makes a golden light. Where is golden? | La vela da una luz dorada. ¿Dónde ves dorado? | A candea dá unha luz dourada. Onde ves dourado?
+golden | color | candle | t | The candle makes a golden light. Where is golden? | La vela da una luz dorada. ¿Dónde ves dorado? | A candea dá unha luz dourada. Onde ves dourado?
 merry christmas | accion | lamp | c | We turn on a lamp: Merry Christmas! Wave to us! | Encendemos una lámpara: ¡Feliz Navidad! ¡Saluda! | Acendemos unha lámpada: Bo Nadal! Saúda!
 ribbon | color | silver | t | This ribbon is silver and very long. Touch the ribbon. | Esta cinta es plateada y muy larga. Tócala. | Esta cinta é prateada e moi longa. Tócaa.
 twinkle | accion | star | c | A star can twinkle in the night. Open, close your hands! | La estrella titila en la noche. ¡Abre y cierra las manos! | A estrela escintila na noite. Abre e pecha as mans!
@@ -240,7 +240,7 @@ under the blanket | lugar | bed | c | On the bed, teddy hides under the blanket.
 follow the light | accion | night | c | At night we follow the light. Ready? | De noche seguimos la luz. ¿Listo? | De noite seguimos a luz. Listo?
 lights off | accion | sleep | c | Lights off, and we go to sleep. Close your eyes! | Luz apagada y a dormir. ¡Cierra los ojos! | Luz apagada e a durmir. Pecha os ollos!
 lights on | contrario | turn off | c | First lights on, then we turn off one. Which? | Primero luz encendida, luego apagamos una. ¿Cuál? | Primeiro luz acesa, logo apagamos unha. Cal?
-look at the lights | accion | star | c | Look at the lights: one is like a star. Point! | Mira las luces: una parece una estrella. ¡Señala! | Mira as luces: unha parece unha estrela. Sinala!
+look at the lights | accion | star | b | Look at the lights: one is like a star. Point! | Mira las luces: una parece una estrella. ¡Señala! | Mira as luces: unha parece unha estrela. Sinala!
 on and off | contrario | turn off | c | Light goes on and off; we turn off. Blink! | La luz se enciende y se apaga. ¡Parpadea! | A luz acéndese e apágase. Pestanexa!
 zip it up | accion | pyjamas | c | Your pyjamas have a zip: zip it up! Pull! | El pijama tiene cremallera: ¡súbela! ¡Tira! | O pixama ten cremalleira: súbea! Tira!
 shake the glitter | accion | light | c | Shake the glitter and it shines in the light. Look! | Agita la purpurina y brilla con la luz. ¡Mira! | Axita a purpurina e brilla coa luz. Mira!
@@ -287,7 +287,7 @@ press the bell | accion | coat | c | With your coat on, press the bell. Ding! | 
 zip | partes | coat | c | A zip keeps the coat shut. Pull it up! | La cremallera cierra el abrigo. ¡Súbela! | A cremalleira pecha o abrigo. Súbea!
 the cat says meow | sonido | pyjamas | c | The cat says meow to your pyjamas. Meow back! | El gato dice miau a tu pijama. ¡Contéstale! | O gato di miau ao teu pixama. Contéstalle!
 zip your coat | protege | cold | c | Zip your coat so the cold stays out. Zip! | Cierra el abrigo y el frío queda fuera. ¡Sube! | Pecha o abrigo e o frío queda fóra. Sube!
-spotty | tipo | dress | c | This spotty dress is full of dots. Point! | Este vestido de lunares tiene muchos puntos. ¡Señala! | Este vestido de lunares ten moitos puntos. Sinala!
+spotty | tipo | dress | b | This spotty dress is full of dots. Point! | Este vestido de lunares tiene muchos puntos. ¡Señala! | Este vestido de lunares ten moitos puntos. Sinala!
 woolly | protege | cold | c | Woolly clothes keep the cold away. What is soft? | La ropa de lana quita el frío. ¿Qué es suave? | A roupa de la quita o frío. Que é suave?
 beep, beep, bus | sonido | boots | c | Beep, beep, bus! Get your boots, it's time! | ¡Pi, pi, autobús! ¡Coge las botas, vamos! | Pi, pi, autobús! Colle as botas, imos!
 look out of the window | lugar | blue | c | Look out of the window! What is blue? Point! | Mira por la ventanilla: hay cosas azules. ¡Señálalas! | Mira pola xanela! Hai cousas azuis. Sinálaas!
@@ -396,11 +396,11 @@ jack-in-the-box | accion | monkey | c | A monkey jumps like a jack-in-the-box. J
 pop-up toy | contiene | lion | c | The pop-up toy has a lion. Press it! Roar! | El juguete sorpresa guarda un león. ¡Aprieta! ¡Ruge! | O xoguete sorpresa garda un león. Preme! Ruxe!
 on the ice | contrario | jungle | c | The jungle is hot; on the ice it is cold. Shiver! | La selva quema; en el hielo hace frío. ¡Tiembla! | A selva queima; no xeo vai frío. Treme!
 slide on ice | contrario | crocodile | c | The crocodile swims; penguins slide on ice. Slide! | El cocodrilo nada; los pingüinos se deslizan. ¡Deslízate! | O crocodilo nada; os pingüíns esvaran. Esvara!
-where's teddy | lugar | tiger | c | A toy tiger sits here. Where's teddy? Look! | Aquí está el tigre de juguete. ¿Y el osito? ¡Busca! | Aquí está o tigre de xoguete. E o osiño? Busca!
+where's teddy | lugar | tiger | t | A toy tiger sits here. Where's teddy? Look! | Aquí está el tigre de juguete. ¿Y el osito? ¡Busca! | Aquí está o tigre de xoguete. E o osiño? Busca!
 what do you want | accion | elephant | c | The elephant puts up its nose. What do you want? | El elefante levanta la trompa. ¿Qué quieres? | O elefante levanta a trompa. Que queres?
 scratch | accion | monkey | c | The monkey likes to scratch his head. Scratch yours! | Al mono le gusta rascarse la cabeza. ¡Ráscate! | Ao mono gústalle rañar a cabeza. Raña a túa!
 stomp like a bear | accion | big | c | Stomp like a bear with big feet. Go! | Pisa como un oso de pies grandes. ¡Ya! | Pisa coma un oso de pés grandes. Xa!
-where's the monkey | lugar | tree | c | Look in the tree: where's the monkey? Point! | Mira el árbol: ¿dónde está el mono? ¡Señala! | Mira a árbore: onde está o mono? Sinala!
+where's the monkey | lugar | tree | t | Look in the tree: where's the monkey? Point! | Mira el árbol: ¿dónde está el mono? ¡Señala! | Mira a árbore: onde está o mono? Sinala!
 wrinkly | sensacion | elephant | c | The elephant has wrinkly skin. Find a wrinkly sock! | El elefante tiene piel arrugada. ¡Arruga un calcetín! | O elefante ten a pel engurrada. Engurra un calcetín!
 brr, the arctic | contrario | lion | c | The lion is warm. Brr, the Arctic is cold! Shiver! | El león está calentito. ¡Brr, el Ártico es frío! ¡Tiembla! | O león está quentiño. Brr, o Ártico é frío! Treme!
 seals and bears | contrario | jungle | c | Seals and bears like cold, not the jungle. Brrr! | Focas y osos quieren frío, no selva. ¡Brrr! | Focas e osos queren frío, non selva. Brrr!
@@ -431,9 +431,9 @@ find something red | color | red | c | Red is all around. Find something red! | 
 picture | contiene | sun | t | My picture has a big sun on top. Touch the picture. | Mi dibujo tiene un sol arriba. Toca el dibujo. | O meu debuxo ten un sol arriba. Toca o debuxo.
 red and yellow | color | paint | c | Red and yellow paint make orange. Try it! | Pintura roja y amarilla dan naranja. ¡Prueba! | Pintura vermella e amarela dan laranxa. Proba!
 blue and yellow | color | green | c | Blue and yellow make green. Try with your finger! | Azul y amarillo hacen verde. ¡Prueba con el dedo! | Azul e amarelo fan verde. Proba co dedo!
-red, red, red | color | pink | c | Red, red, red, then white makes pink. Where's pink? | El rojo con blanco da rosa. ¿Dónde hay rosa? | O vermello con branco dá rosa. Onde hai rosa?
+red, red, red | color | pink | b | Red, red, red, then white makes pink. Where's pink? | El rojo con blanco da rosa. ¿Dónde hay rosa? | O vermello con branco dá rosa. Onde hai rosa?
 up it goes | accion | paint | c | The paint brush is ready. Up it goes! | El pincel está listo. ¡Arriba va! | O pincel está listo. Arriba vai!
-which one is blue | accion | purple | c | Purple and blue look close. Which one is blue? | El morado y el azul se parecen. ¿Cuál es azul? | O morado e o azul parécense. Cal é o azul?
+which one is blue | accion | purple | t | Purple and blue look close. Which one is blue? | El morado y el azul se parecen. ¿Cuál es azul? | O morado e o azul parécense. Cal é o azul?
 find the shape | accion | sun | c | The sun is a circle. Now find the shape! | El sol es redondo. ¡Busca esa forma! | O sol é redondo. Busca esa forma!
 it's a star | color | yellow | c | It's a star, and we paint it yellow. Look! | ¡Es una estrella! La pintamos de amarillo. ¡Mira! | É unha estrela! Pintámola de amarelo. Mira!
 make a shape | accion | black | c | With black paint we make a shape. Which one? | Con pintura negra hacemos una forma. ¿Cuál? | Con pintura negra facemos unha forma. Cal?
@@ -481,7 +481,7 @@ easy to roll | contrario | banana | c | A banana is long, not easy to roll. Try!
 round and flat | contrario | pineapple | c | A pineapple is tall, not round and flat. Touch! | La piña es alta, no redonda y plana. ¡Toca! | A piña é alta, non redonda e plana. Toca!
 roll the dice | accion | plate | c | Put a plate down and roll the dice. Go! | Pon el plato y tira el dado. ¡Ya! | Pon o prato e lanza o dado. Xa!
 will it roll | accion | banana | c | A banana is long. Will it roll? Push! | El plátano es largo. ¿Rodará? ¡Empuja! | O plátano é longo. Rodará? Empurra!
-apples and pears | tipo | pear | c | Apples and pears are fruit. Which pear is big? | Manzanas y peras son fruta. ¿Qué pera es grande? | Mazás e peras son froita. Que pera é grande?
+apples and pears | tipo | pear | b | Apples and pears are fruit. Which pear is big? | Manzanas y peras son fruta. ¿Qué pera es grande? | Mazás e peras son froita. Que pera é grande?
 bitter | sensacion | lime | c | The lime skin tastes bitter. Make a face! | La piel de la lima amarga. ¡Pon cara! | A pel da lima amarga. Pon cara!
 cherry | tipo | apple | t | A cherry is like a tiny apple. Touch the cherry. | La cereza parece una manzana pequeñita. Tócala. | A cereixa parece unha mazá pequeniña. Tócaa.
 chew | accion | pineapple | c | We chew pineapple many times. Chew like me! | Masticamos la piña muchas veces. ¡Mastica conmigo! | Mastigamos a piña moitas veces. Mastiga comigo!
@@ -552,7 +552,7 @@ hard-working | sensacion | ant | c | The ant is small and hard-working. What can
 land | accion | butterfly | c | A butterfly can land on a flower. Land softly! | La mariposa se posa en la flor. ¡Posa la mano! | A bolboreta pousa na flor. Pousa a man!
 little seed, sleep | lugar | soil | c | Little seed, sleep in the warm soil. Close eyes! | Semillita, duerme en la tierra. ¡Cierra los ojos! | Semente, durme na terra. Pecha os ollos!
 seed in the soil | come | worm | c | The worm passes the seed in the soil. Wiggle! | La lombriz pasa junto a la semilla. ¡Menéate! | A miñoca pasa a carón da semente. Menéate!
-tall and green | contrario | ladybird | c | A plant is tall and green. Where's the ladybird? | La planta es alta y verde. ¿Y la mariquita? | A planta é alta e verde. E a xoaniña?
+tall and green | contrario | ladybird | b | A plant is tall and green. Where's the ladybird? | La planta es alta y verde. ¿Y la mariquita? | A planta é alta e verde. E a xoaniña?
 grow, grow, grow | accion | flower | c | Grow, grow, grow, little flower! Stretch up high! | ¡Crece, crece, crece, florecita! ¡Estírate! | Medra, medra, medra, floriña! Estírate!
 watch it grow | accion | flower | c | We water the flower and watch it grow. Ready? | Regamos la flor y la vemos crecer. ¿Listo? | Regamos a flor e vémola medrar. Listo?
 breathe in slowly | accion | flower | c | Smell a flower: breathe in slowly. One more! | Huele una flor cogiendo aire despacio. ¡Otra vez! | Cheira unha flor collendo aire amodo. Outra vez!
@@ -592,7 +592,7 @@ robin's nest | lugar | tree | c | A robin's nest is high in the tree. Look! | El
 under the tap | accion | hands | c | Put your hands under the tap. Is it cold? | Pon las manos debajo del grifo. ¿Está fría? | Pon as mans debaixo da billa. Está fría?
 wash, then dry | necesita | towel | c | We wash, then dry with a towel. Show me! | Lavamos y luego secamos con la toalla. ¡Enséñame! | Lavamos e logo secamos coa toalla. Ensíname!
 wash your hands | accion | lunch | c | Before lunch, wash your hands. Are they clean? | Antes de comer, lava las manos. ¿Están limpias? | Antes de comer, lava as mans. Están limpas?
-all wet | contrario | towel | c | Your arms are all wet! Find the towel. | ¡Los brazos están todo mojados! Busca la toalla. | Os brazos están todo mollados! Busca a toalla.
+all wet | contrario | towel | b | Your arms are all wet! Find the towel. | ¡Los brazos están todo mojados! Busca la toalla. | Os brazos están todo mollados! Busca a toalla.
 pour it out | accion | water | c | The cup has water: pour it out. Slowly! | El vaso tiene agua: viértela. ¡Despacio! | O vaso ten auga: vértea. Amodo!
 splish, splash | sonido | water | c | Splish, splash goes the water. Splash with your fingers! | ¡Chis, chas!, suena el agua. ¡Salpica con los dedos! | Chis, chas!, soa a auga. Salpica cos dedos!
 water on my toes | sensacion | sand | c | Water on my toes washes the sand off. Wiggle! | El agua en mis deditos quita la arena. ¡Muévelos! | A auga nos meus dedos quita a area. Móveos!
@@ -637,7 +637,7 @@ blow your nose | accion | eat | c | Before you eat, blow your nose. Blow! | Ante
 wash, wash, wash | accion | fork | c | Wash, wash, wash the dirty fork. Scrub it! | Lava, lava, lava el tenedor sucio. ¡Frótalo! | Lava, lava, lava o garfo sucio. Frégao!
 from cup to cup | accion | cup | c | Pour water from cup to cup. Careful! | Pasa el agua de vaso en vaso. ¡Con cuidado! | Pasa a auga de vaso en vaso. Con coidado!
 full to the top | contiene | milk | c | The milk is full to the top. Walk slowly! | La leche llega hasta arriba. ¡Anda despacio! | O leite chega ata arriba. Anda amodo!
-bread and cheese | tipo | bread | c | We have bread and cheese. Which is the bread? | Hay pan y queso. ¿Cuál es el pan? | Hai pan e queixo. Cal é o pan?
+bread and cheese | tipo | bread | b | We have bread and cheese. Which is the bread? | Hay pan y queso. ¿Cuál es el pan? | Hai pan e queixo. Cal é o pan?
 creamy | sensacion | milk | c | Milk makes our yoghurt creamy. Do you like it? | La leche hace cremoso el yogur. ¿Te gusta? | O leite fai cremoso o iogur. Gústache?
 enjoy your meal | accion | dinner | c | We sit down for dinner: enjoy your meal! Eat! | Nos sentamos a cenar: ¡buen provecho! ¡Come! | Sentamos a cear: bo proveito! Come!
 i'm hungry | necesita | eat | c | I'm hungry, so I want to eat. You too? | Tengo hambre, así que quiero comer. ¿Y tú? | Teño fame, así que quero comer. E ti?

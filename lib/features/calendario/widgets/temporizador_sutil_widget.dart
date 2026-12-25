@@ -33,11 +33,9 @@ class TemporizadorSutilWidget extends StatelessWidget {
 
     final subtitulo = esDocente
         ? (isGl
-            ? 'Ritmo respectuoso · Móbil fóra da vista'
-            : 'Ritmo respetuoso · Móvil fuera de la vista')
-        : (isGl
-            ? 'Micro-rutina · Cero pantallas'
-            : 'Micro-rutina · Cero pantallas');
+            ? 'Ritmo respectuoso · Móbil na túa man'
+            : 'Ritmo respetuoso · Móvil en tu mano')
+        : (isGl ? 'Micro-rutina · Xuntos' : 'Micro-rutina · Juntos');
 
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),

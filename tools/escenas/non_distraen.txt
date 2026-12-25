@@ -1,0 +1,798 @@
+# O-20261224-1: parejas de palabras en las que la segunda también responde a la
+# pregunta de la primera. gen_escenas.py nunca pone la segunda de distractora
+# cuando la respuesta es la primera, ni en la cadena común ni en los días, y
+# tools/check_escenas_sin_plantilla.py lo comprueba. Vale en todos los cursos.
+#
+# Formato:   respuesta | distractora | motivo
+# Si la pareja solo vale en una escena:
+#            escena | respuesta | distractora | motivo
+abroad | plane | las dos láminas son el mismo dibujo
+acorn cap | an oak grows from an acorn | sale la bellota con su capuchón
+across | then | las dos láminas son el mismo dibujo
+actor | actress | se confunden
+actress | actor | se confunden
+add | more | las dos láminas son el mismo dibujo
+adventure | compass | las dos láminas son el mismo dibujo
+age | birthday | las dos láminas son el mismo dibujo
+agree | answer | las dos láminas son el mismo dibujo
+alive | life | las hojas están vivas
+alive | light green | las dos láminas son el mismo dibujo
+animal | cat | también es un animal o lo parece
+animal | dog | también es un animal o lo parece
+animal | fish | también es un animal o lo parece
+animal | mask | también es un animal o lo parece
+animal | rabbit | las dos láminas son el mismo dibujo
+answer | agree | las dos láminas son el mismo dibujo
+apple | fruit | las dos láminas son el mismo dibujo
+arm | muscles | las dos láminas son el mismo dibujo
+arm | strong | las dos láminas son el mismo dibujo
+around | spin | gira alrededor
+asleep | relax | está dormido
+asleep | sleep | está dormido
+autumn | leaf | es una hoja de otoño
+baby | born | las dos láminas son el mismo dibujo
+baby photo | photo | también es una foto
+backpack | bag | las dos láminas son el mismo dibujo
+backpack | school bag | es la misma cosa
+bag | backpack | las dos láminas son el mismo dibujo
+balance scale | decide | las dos láminas son el mismo dibujo
+balance scale | equal weight | es una balanza
+balance scale | scale | es una balanza
+beach | sand | es la playa
+bead | necklace | el collar son cuentas
+beautiful | thousand | las dos láminas son el mismo dibujo
+bed | bedroom | las dos láminas son el mismo dibujo
+bedroom | bed | las dos láminas son el mismo dibujo
+beginning | first | es el principio
+big | elephant | es grande
+big | tall tower | la torre es grande
+bird | chicken | el pollo es un ave
+bird | fly away | es un pájaro
+bird | sea bird | las dos láminas son el mismo dibujo
+birthday | age | las dos láminas son el mismo dibujo
+blanket | bed | la cama lleva manta
+blue | fish | el pez es azul
+blue | sea | es azul
+blue | stripes | las rayas llevan azul
+blue | water | es azul
+blue | wave | la ola es azul
+boat | boat trip | también es un barco
+boat | ferry | también es un barco
+boat | fisherman | el pescador va en barco
+boat | fishing boat | también es un barco
+boat | floating boat | también es un barco
+boat | paddle boat | también es un barco
+boat | paper boat | también es un barco
+boat | rowing boat | también es un barco
+boat | sailing | también es un barco
+boat | sailing boat | también es un barco
+boat | ship | también es un barco
+boat | toy boat | también es un barco
+boat | white sail | también es un barco
+bones | bony | se ven huesos
+book | story | sale un libro
+born | baby | las dos láminas son el mismo dibujo
+bottle | plastic | sale una botella
+bounce | ball | el balón bota
+box | away | se ve una caja
+broccoli | vegetable | las dos láminas son el mismo dibujo
+brown | basket | es marrón
+brown | chestnut | es marrón
+brown | soft | es marrón
+bubbles | bath | el baño tiene burbujas
+building | city | la ciudad son edificios
+building blocks | stack up | se ven los bloques
+burn | cooker | quema
+burn | fire | las dos láminas son el mismo dibujo
+burn | heat | quema
+burn | hot | quema
+burn | oven | quema
+busy street | street | es la misma calle
+bye | goodbye | las dos láminas son el mismo dibujo
+bye | hi | las dos láminas son el mismo dibujo
+bye | see you | las dos láminas son el mismo dibujo
+calendar | mark the date | es un calendario
+calendar | month | es un calendario
+calendar | week | es un calendario
+calf | dolphin pod | en el grupo está la cría
+cap | hat | una gorra también es un gorro o sombrero
+careful | carefully | es la misma cosa
+carefully | careful | es la misma cosa
+carefully | few | las dos láminas son el mismo dibujo
+centipede | many-legged | es el mismo bicho de muchas patas
+certificate | accomplished | sale el diploma
+character | dragon | también es un personaje
+character | king | también es un personaje
+character | queen | también es un personaje
+cheeks | close your eyes and listen | se ven las mejillas
+cheerful | baby | también está alegre
+cheerful | smile | también está alegre
+chick | young | las dos láminas son el mismo dibujo
+chirpy | bird | el pájaro pía
+circle | ball | es o enseña un círculo
+circle | shape | es o enseña un círculo
+clean | wash | manos lavadas y limpias
+clothes | shirt | es ropa
+clothes | socks | es ropa
+clothes | t-shirt | es ropa
+cloud | rain | la lluvia sale de una nube
+cloudy | rain | sale una nube gris
+coin | money | las dos láminas son el mismo dibujo
+cold | snow | la nieve está fría
+cold | snowflake | el copo está frío
+colour | dark green | es un color
+colour | light green | es un color
+compass | adventure | las dos láminas son el mismo dibujo
+cooker | oven | el horno se le parece
+crate | fill a crate | sale la caja
+crawl | ant | se arrastra
+crawl | snail | se arrastra
+crawl | worm | se arrastra
+creature | ant | también es un bicho
+creature | butterfly | también es un bicho
+creature | snail | también es un bicho
+creature | spider | también es un bicho
+creature | worm | también es un bicho
+crimson leaf | leaf | las dos láminas son el mismo dibujo
+dandelion | fluffy seeds | la lámina es un diente de león
+decide | balance scale | las dos láminas son el mismo dibujo
+dentist | tooth | las dos láminas son el mismo dibujo
+dice | game | las dos láminas son el mismo dibujo
+dinner | food | las dos láminas son el mismo dibujo
+dog | pet | la mascota es un perro
+dog | woof | sale un perro
+dolphin | swim together | las dos láminas son el mismo dibujo
+door | school | la escuela tiene puerta
+dreamy | sleep | dormir y soñar
+drip | rain | son gotas que caen
+drip | wet | son gotas que caen
+drum fingers | fingers | se ven los dedos
+ears | head | se ven las orejas
+earth | globe | es la Tierra
+earth | world | es la Tierra
+electricity | quick | las dos láminas son el mismo dibujo
+engine | machine | las dos láminas son el mismo dibujo
+enough | hand up | las dos láminas son el mismo dibujo
+enough | raise a hand | las dos láminas son el mismo dibujo
+exercise | gym | es hacer ejercicio
+exercise | sport | es hacer ejercicio
+eyes | face | la cara enseña los ojos
+eyes | hair | la cara enseña los ojos
+eyes | head | se ven los ojos
+eyes | notice | las dos láminas son el mismo dibujo
+eyes | smile | la cara enseña los ojos
+face | smile | es una cara
+face mask | mask | también es una careta
+factory | pollution | las dos láminas son el mismo dibujo
+feathered | swan | el cisne tiene plumas
+feathers | hover | el pájaro tiene cola
+feathers | soar | el pájaro tiene cola
+festival | party | las dos láminas son el mismo dibujo
+few | carefully | las dos láminas son el mismo dibujo
+fill | pour | la lámina es la misma acción
+fingers | clap | las manos enseñan los dedos
+fingers | hands | las manos enseñan los dedos
+fire | burn | las dos láminas son el mismo dibujo
+first | beginning | es el principio
+floating | bubbles | las burbujas flotan
+floating boat | sailing | es un barco que flota
+floating boat | ship | es un barco que flota
+fly | bird | el pájaro vuela
+food | dinner | las dos láminas son el mismo dibujo
+foot | leg | la pierna enseña el pie
+fresh air | windy | las dos láminas son el mismo dibujo
+friend | hug | dos amigos abrazados
+fruit | apple | es fruta
+fruit | grape | es fruta
+fruit | kiwi | es fruta
+fruit | pick | es fruta
+furry | animal | el conejo es peludo
+future | rocket | las dos láminas son el mismo dibujo
+game | dice | las dos láminas son el mismo dibujo
+gift | present | las dos láminas son el mismo dibujo
+globe | planet earth | las dos láminas son el mismo dibujo
+glove | gloves | las dos láminas son el mismo dibujo
+gloves | glove | las dos láminas son el mismo dibujo
+go | run | es la misma carrera
+goodbye | bye | las dos láminas son el mismo dibujo
+goodbye | hi | las dos láminas son el mismo dibujo
+goodbye | see you | las dos láminas son el mismo dibujo
+gorilla | monkey | el mono se confunde con el gorila
+graduation | graduation cap | sale el birrete
+graduation cap | graduation | sale el birrete
+grape | grapes | las dos láminas son el mismo dibujo
+grapes | grape | las dos láminas son el mismo dibujo
+green | branch | la rama tiene hojas verdes
+grey | elephant | es gris
+grey | mouse | es gris
+grey | rain | sale una nube gris
+group | team | es un grupo
+guess | question mark | las dos láminas son el mismo dibujo
+gym | exercise | la lámina es casi la misma
+hand up | enough | las dos láminas son el mismo dibujo
+hand up | raise a hand | las dos láminas son el mismo dibujo
+hands | clap | la lámina es una mano
+hands | fingers | la lámina son dos manos
+hands | hello | la lámina es una mano
+happy | baby | también está contento
+happy | face | también está contento
+happy | feelings chart | tiene una cara contenta
+happy | smile | también está contento
+hard | stone | la piedra es dura
+head | shoulder | se ve la cabeza
+head | shoulders | se ve la cabeza
+health | healthy | es la misma cosa
+healthy | health | es la misma cosa
+healthy snack | wash your hands before lunch | sale una manzana en el plato
+hi | bye | las dos láminas son el mismo dibujo
+hi | goodbye | las dos láminas son el mismo dibujo
+hi | see you | las dos láminas son el mismo dibujo
+holiday | beach | es de vacaciones
+holiday | summer | es de vacaciones
+home | house | las dos láminas son el mismo dibujo
+hoop | inside the hoop | se ve el aro
+horse | zebra | la cebra parece un caballo
+hot | fire | está caliente
+hot | warm | está caliente
+house | home | las dos láminas son el mismo dibujo
+house | shop | también parece una casa
+huge | elephant | es grande
+huge | large | es grande
+hundred | many | las dos láminas son el mismo dibujo
+insect | ant | también es un insecto
+insect | bee | también es un insecto
+insect | beetle | también es un insecto
+insect | ladybird | también es un insecto
+jeans | trousers | las dos láminas son el mismo dibujo
+job | work | es la misma cosa
+jump | jump out | es el mismo salto
+jump | up | es un salto
+jump out | dolphin | también salta
+jump out | jump | también salta
+jumper | sleeve | sale un jersey
+jumper | snuggly jumper | sale un jersey
+knees | legs | las piernas enseñan las rodillas
+ladybird | insect | las dos láminas son el mismo dibujo
+lake | river bank | las dos láminas son el mismo dibujo
+large | elephant | es grande
+large | huge | es grande
+leader | conductor | la directora dirige
+leaf | branch | la rama tiene hojas
+leaf | crimson leaf | las dos láminas son el mismo dibujo
+legs | knees | se ven las piernas
+legs | run | se ven las piernas
+lemon | sour | la cara amarilla parece un limón
+life | alive | la planta viva es vida
+life | wild | las dos láminas son el mismo dibujo
+light | moon | da luz
+light | night | la noche tiene luces
+light | star | da luz
+light bulb | understand | las dos láminas son el mismo dibujo
+light green | alive | las dos láminas son el mismo dibujo
+listen | ears | escuchar y las orejas
+living room | room | las dos láminas son el mismo dibujo
+long ago | old days | es la misma cosa
+long ago | past | es la misma cosa
+look for | magnifying glass | las dos láminas son el mismo dibujo
+loud | drum | el tambor suena fuerte
+machine | engine | las dos láminas son el mismo dibujo
+magnifying glass | look for | las dos láminas son el mismo dibujo
+many | hundred | las dos láminas son el mismo dibujo
+market | market stall | es el mismo mercado
+market stall | market | es el mismo mercado
+mask | face mask | también es una careta
+meeting | other | las dos láminas son el mismo dibujo
+memory | picture | las dos láminas son el mismo dibujo
+metre | rule | las dos láminas son el mismo dibujo
+metre | ruler | las dos láminas son el mismo dibujo
+microphone | singing | las dos láminas son el mismo dibujo
+money | coin | las dos láminas son el mismo dibujo
+monster | alien | el alienígena parece un monstruo
+month | calendar | es un calendario
+month | week | es un calendario
+moon | night | sale la luna
+more | add | las dos láminas son el mismo dibujo
+mother | mum | las dos láminas son el mismo dibujo
+mouth | head | se ve una boca
+mouth | name | se ve una boca
+mouth | smile | se ve una boca
+mouth | teeth | se ve una boca
+mum | mother | las dos láminas son el mismo dibujo
+muscles | arm | el brazo enseña el músculo
+muscles | strong | las dos láminas son el mismo dibujo
+music | drum | el tambor hace música
+nature | plant | es naturaleza
+neck | head | se ve el cuello
+neck | shoulder | se ve el cuello
+neck | shoulders | se ve el cuello
+new school | primary | es una escuela
+new school | school | es una escuela
+night | night sky | las dos láminas son el mismo dibujo
+night sky | constellation | es el cielo de noche
+night sky | night | las dos láminas son el mismo dibujo
+nose | head | se ve la nariz
+notice | eyes | las dos láminas son el mismo dibujo
+old days | long ago | es la misma cosa
+old days | past | es la misma cosa
+opinion | remember | las dos láminas son el mismo dibujo
+other | meeting | las dos láminas son el mismo dibujo
+oven | cooker | la cocina lleva horno
+page | story | sale un libro con páginas
+partner | promise | las dos láminas son el mismo dibujo
+party | festival | las dos láminas son el mismo dibujo
+past | long ago | es la misma cosa
+past | old days | es la misma cosa
+paw | paw prints | las dos láminas son el mismo dibujo
+paw prints | paw | las dos láminas son el mismo dibujo
+paws | animal | se le ven las patas
+paws | furry | se le ven las patas
+pet | kitten | también son mascotas
+pet | puppy | también son mascotas
+photo | baby photo | también es una foto
+picture | memory | las dos láminas son el mismo dibujo
+plane | abroad | las dos láminas son el mismo dibujo
+planet | earth | es un planeta
+planet | globe | es un planeta
+planet | world | es un planeta
+planet earth | globe | las dos láminas son el mismo dibujo
+plant | flower | es o enseña una planta
+plant | garden | es o enseña una planta
+plant | nature | sale una planta
+plant | wild | es o enseña una planta
+pollution | factory | las dos láminas son el mismo dibujo
+pond | jump in | sale el estanque
+pool | swim | nada en una piscina
+pour | fill | la lámina es la misma acción
+present | gift | las dos láminas son el mismo dibujo
+primary | new school | es una escuela
+primary | school | es una escuela
+prism | refract | sale el prisma
+promise | partner | las dos láminas son el mismo dibujo
+puppet show | puppet theatre | es la misma función
+puppet theatre | puppet show | es la misma función
+puppy | dog | es la misma cara de perro
+puppy | pet | es la misma cara de perro
+question mark | guess | las dos láminas son el mismo dibujo
+quick | electricity | las dos láminas son el mismo dibujo
+quick | quickly | es la misma cosa
+quickly | quick | es la misma cosa
+quiet | quietly | pide el mismo silencio
+quiet | shh | pide el mismo silencio
+rabbit | animal | las dos láminas son el mismo dibujo
+racing heart | beat fast | es el mismo corazón rápido
+rain | wet | las gotas parecen lluvia
+rainbow-striped | look, a rainbow | el arcoíris tiene rayas de colores
+rainbow-striped | look | el arcoíris tiene rayas de colores
+raise a hand | enough | las dos láminas son el mismo dibujo
+raise a hand | hand up | las dos láminas son el mismo dibujo
+read | book | sale un libro para leer
+red | add one more | sale un bloque rojo
+red | apple | es rojo
+red | drum | el tambor es rojo
+red | strawberry | es rojo
+red | stripes | las rayas llevan rojo
+remember | opinion | las dos láminas son el mismo dibujo
+river bank | lake | las dos láminas son el mismo dibujo
+river mouth | salt water | se ve el mar
+road | busy street | es una calle o carretera
+road | street | es una calle o carretera
+rocket | future | las dos láminas son el mismo dibujo
+room | living room | las dos láminas son el mismo dibujo
+round | ball | es redondo
+round | circle | es redondo
+rule | metre | las dos láminas son el mismo dibujo
+rule | ruler | las dos láminas son el mismo dibujo
+ruler | metre | las dos láminas son el mismo dibujo
+ruler | rule | las dos láminas son el mismo dibujo
+run | go | el niño corre
+sailing | sailing boat | las dos láminas son el mismo dibujo
+sailing boat | sailing | las dos láminas son el mismo dibujo
+school | new school | es una escuela
+school | primary | es una escuela
+school bag | backpack | es la misma cosa
+sea | beach | se ve el mar
+sea | boat | se ve el mar
+sea | fishing | se ve el mar
+sea | sand | se ve el mar
+sea | seaweed | se ve el mar
+sea | sink | se ve el mar
+sea | waves | las olas son el mar
+sea animal | seal | las dos láminas son el mismo dibujo
+sea bird | bird | las dos láminas son el mismo dibujo
+seagrass | seagrass is a home for little fish | sale la misma hierba de mar
+seal | sea animal | las dos láminas son el mismo dibujo
+season | autumn | es o enseña una estación
+season | snow | es o enseña una estación
+season | snowflake | es o enseña una estación
+season | spring | es o enseña una estación
+season | winter | es o enseña una estación
+see you | bye | las dos láminas son el mismo dibujo
+see you | goodbye | las dos láminas son el mismo dibujo
+see you | hi | las dos láminas son el mismo dibujo
+shape | ball | es una forma
+shape | circle | es una forma
+shape | round | es una forma
+shape | square | es una forma
+shape | star | es una forma
+shape | triangle | es una forma
+shell | shell pattern | las dos láminas son el mismo dibujo
+shell pattern | shell | las dos láminas son el mismo dibujo
+shirt | t-shirt | una camiseta es también shirt
+shoulders | shoulder | es la misma parte
+shower | bathroom | el baño tiene ducha
+sing | choir | está cantando
+sing | singer | está cantando
+sing | song | está cantando
+singing | microphone | las dos láminas son el mismo dibujo
+sky | constellation | es el cielo
+sky | night | es el cielo
+sky | night sky | es el cielo
+sky | orbit | es el cielo
+sky | space | es el cielo
+sky | star | es el cielo
+sleep | asleep | está dormido
+sleeve | snuggly jumper | el jersey tiene mangas
+slowly | snail | las dos láminas son el mismo dibujo
+smile | baby | la lámina enseña una sonrisa
+smile | face | la lámina enseña una sonrisa
+snail | slowly | las dos láminas son el mismo dibujo
+snow | snowflake | el copo es nieve
+snowflake | snow | las dos láminas son el mismo dibujo
+snuggly | hug | el abrazo es arrimado
+sock | socks | las dos láminas son el mismo dibujo
+socks | sock | las dos láminas son el mismo dibujo
+sofa | armchair | se ve un sofá o un sillón que lo parece
+sofa | living room | se ve un sofá o un sillón que lo parece
+soft | blanket | la manta es suave
+solar system | earth | es un planeta
+solar system | planet | es un planeta
+song | choir | es cantar una canción
+song | sing | es cantar una canción
+space | orbit | es el espacio
+space | solar system | es el espacio
+sparkling sea | sea | es el mar
+spice | spicy | sale una especia
+spice | sprinkle spice | sale una especia
+spider crab | most crabs walk sideways, but the spider crab walks forwards | sale el cangrejo
+spiral | snail | la concha es una espiral
+splash | puddle | el charco salpica
+sport | exercise | es un deporte
+sport | gym | es un deporte
+star | constellation | tiene estrellas
+star | night | tiene estrellas
+star | night sky | tiene estrellas
+star | pyjamas | tiene estrellas
+star | shooting star | tiene estrellas
+stopwatch | clock | el reloj se le parece
+story | book | el cuento es un libro
+street | busy street | es una calle
+street | road | es una calle
+strong | arm | las dos láminas son el mismo dibujo
+strong | muscles | las dos láminas son el mismo dibujo
+suitcase | trip | las dos láminas son el mismo dibujo
+summer | beach | la playa es verano
+summer | holiday | es de verano
+summer | sun | es de verano
+sun | orbit | sale el sol
+sun | solar system | sale el sol
+sun | the earth goes around the sun | sale el sol
+sunlight | the earth goes around the sun | sale el sol
+superhero | the robot walks slowly, but the hero runs fast | sale el superhéroe
+sweet | banana | el plátano es dulce
+sweet | sugar | el azúcar es dulce
+swim | swimming | las dos láminas son el mismo dibujo
+swim together | dolphin | las dos láminas son el mismo dibujo
+swimming | swim | las dos láminas son el mismo dibujo
+t-shirt | shirt | una camisa sin mangas se confunde
+tail fin | the mother swims next to her calf | se ve la cola
+talk | tell | las dos láminas son el mismo dibujo
+talk | voice | las dos láminas son el mismo dibujo
+tall | tall tower | la torre es alta
+team | together | es el equipo junto
+teddy | away | se ve el osito
+tell | talk | las dos láminas son el mismo dibujo
+tell | voice | las dos láminas son el mismo dibujo
+theatre | actor | son de teatro
+theatre | actress | son de teatro
+then | across | las dos láminas son el mismo dibujo
+thermometer | warmer | sale un termómetro
+thousand | beautiful | las dos láminas son el mismo dibujo
+thumb | wiggle your fingers | se ven los pulgares
+toes | feet | los pies tienen dedos
+tooth | dentist | las dos láminas son el mismo dibujo
+toothbrush | rinse cup | sale el cepillo
+toy | away | se ve un juguete
+toy | ball | también es un juguete
+toy | doll | también es un juguete
+treasure | gold | el oro es un tesoro
+trip | suitcase | las dos láminas son el mismo dibujo
+trousers | jeans | las dos láminas son el mismo dibujo
+twinkly | star | la estrella titila
+under water | octopus | está bajo el agua
+understand | light bulb | las dos láminas son el mismo dibujo
+vegetable | broccoli | es o lleva verdura
+vegetable | carrot | es o lleva verdura
+vegetable | peas | es o lleva verdura
+vegetable | salad | es o lleva verdura
+vegetable | soup | es o lleva verdura
+voice | talk | las dos láminas son el mismo dibujo
+voice | tell | las dos láminas son el mismo dibujo
+warm | hot | está caliente
+water | bath | la bañera tiene agua
+water | boat | se ve el agua
+water | melt | sale el agua del hielo
+water | rinse cup | se ve el agua
+water | sail | se ve el agua
+water | splash | se ve el agua
+water | wave | se ve el agua
+water | wet | son gotas de agua
+wave | sea | el mar son olas
+waves | sea | es el mar con olas
+weather | cloudy | es un tiempo
+week | calendar | es un calendario
+week | month | es un calendario
+wet | bath | está mojado
+wet | drip | está mojado
+wet | puddle | el charco moja
+wet | rain | está mojado
+wet | splash | está mojado
+which one is blue | draw a shape | también es una forma azul
+which one is blue | find the shape | también es una forma azul
+wild | life | las dos láminas son el mismo dibujo
+window | school | la escuela tiene ventanas
+windy | fresh air | las dos láminas son el mismo dibujo
+winter | snow | enseña el invierno
+winter | snowflake | enseña el invierno
+work | job | es la misma cosa
+world | earth | es el mundo
+world | globe | es el mundo
+world | planet | es el mundo
+yellow | banana | es amarillo
+yellow | cheese | es amarillo
+yellow | lemon | es amarillo
+yellow | sour | es amarillo
+yellow | sun | el sol es amarillo
+young | chick | las dos láminas son el mismo dibujo
+smile | mouth | la boca sonríe
+happy | mouth | enseña una sonrisa
+happy | mummy | enseña una sonrisa
+hard | brown | sin más que un color no; es la castaña marrón
+light | twinkly | se ve una luz o una estrella que brilla
+light | up to the star | se ve una luz o una estrella que brilla
+light | hang | se ve una luz o una estrella que brilla
+water | sea | se ve agua
+water | waves | se ve agua
+water | paddle boat | se ve agua
+water | float | se ve agua
+water | bob on the water | se ve agua
+water | cup | se ve agua
+sea | wave | se ve agua del mar
+sea | bob on the water | se ve agua del mar
+sea | rock pool | se ve agua del mar
+sea | float | se ve agua del mar
+sea | fishing net | se ve agua del mar
+sea | water | se ve agua del mar
+sea | paddle boat | se ve agua del mar
+animal | growl | sale la cabeza de un oso
+paws | paw | es la misma huella
+paw | paws | es la misma huella
+shape | star shape | la estrella es una forma
+yellow | fruit peel | se ve amarillo
+yellow | colour by colour | se ve amarillo
+quiet | silent | es estar callado
+silent | quiet | es estar callado
+loud | band | suena fuerte
+loud | bell | suena fuerte
+loud | music | suena fuerte
+plant | in the tree | se ve un árbol
+plant | tall and green | se ve un árbol
+creature | bee | es un bicho
+creature | ladybird | es un bicho
+eyes | blink | se ven los ojos
+eyes | happy | se ven los ojos
+cheeks | look | se ve la cara
+face | happy | se ve una cara
+pet | cat | es una mascota
+pet | dog | es una mascota
+lake | stream | es agua entre hierba
+acorn cap | gather acorns | las bellotas llevan sombrero
+balance scale | balanced scale | es una balanza
+balanced scale | balance scale | es una balanza
+feathers | sea bird | el ave tiene plumas
+under water | fish | el pez está bajo el agua
+colour | red | es un color
+colour | blue | es un color
+colour | yellow | es un color
+colour | green | es un color
+colour | brown | es un color
+colour | orange | es un color
+colour | pink | es un color
+colour | purple | es un color
+colour | white | es un color
+colour | black | es un color
+colour | grey | es un color
+building | library | es un edificio o está dentro
+building | school | es un edificio o está dentro
+building | house | es un edificio o está dentro
+building | home | es un edificio o está dentro
+vegetable | can i have more peas | sale verdura
+vegetable | eat your greens | sale verdura
+space | good night | se ven la luna y una estrella
+space | moon | se ven la luna y una estrella
+bird | wings | las alas son de pájaro
+actor | clown | el payaso actúa
+summer | summer hat | sale el sol de verano
+fish | shark | el tiburón es un pez
+family | baby | es de la familia
+family | grandpa | es de la familia
+animal | ant | es un animal
+animal | bear | es un animal
+animal | bee | es un animal
+animal | bird | es un animal
+animal | butterfly | es un animal
+animal | calf | es un animal
+animal | chick | es un animal
+animal | cow | es un animal
+animal | crab | es un animal
+animal | crocodile | es un animal
+animal | deer | es un animal
+animal | dolphin | es un animal
+animal | dragon | es un animal
+animal | duck | es un animal
+animal | elephant | es un animal
+animal | fox | es un animal
+animal | fox cub | es un animal
+animal | friendly wolf | es un animal
+animal | giraffe | es un animal
+animal | goat | es un animal
+animal | hen | es un animal
+animal | hippo | es un animal
+animal | horse | es un animal
+animal | kangaroo | es un animal
+animal | ladybird | es un animal
+animal | lion | es un animal
+animal | monkey | es un animal
+animal | mouse | es un animal
+animal | octopus | es un animal
+animal | owl | es un animal
+animal | penguin | es un animal
+animal | pig | es un animal
+animal | polar bear | es un animal
+animal | puppy | es un animal
+animal | sea animal | es un animal
+animal | sea bird | es un animal
+animal | seal | es un animal
+animal | sheep | es un animal
+animal | sleeping animal | es un animal
+animal | snail | es un animal
+animal | snake | es un animal
+animal | spider | es un animal
+animal | spider crab | es un animal
+animal | squirrel | es un animal
+animal | starfish | es un animal
+animal | tiger | es un animal
+animal | whale | es un animal
+animal | wolf | es un animal
+animal | worm | es un animal
+bird | chick | es un pájaro
+bird | duck | es un pájaro
+bird | hen | es un pájaro
+bird | owl | es un pájaro
+bird | penguin | es un pájaro
+bear | polar bear | es un oso
+quiet | sleeping animal | está callado
+family | sister | es de la familia
+family | brother | es de la familia
+family | mother | es de la familia
+family | mum | es de la familia
+family | dad | es de la familia
+family | grandma | es de la familia
+pet | fish | es una mascota
+water | rowing boat | se ve agua
+water | block the water | se ve agua
+water | blow the boat | se ve agua
+sea | rowing boat | se ve el mar
+sea | white sail | se ve el mar
+eyes | mummy | se ven los ojos
+eyes | tickle | se ven los ojos
+smile | happy | sonríe
+happy | tickle | se ríe
+light | on the tree | se ven luces
+vegetable | food plate | sale verdura
+smile | tickle | se ríen
+eyes | baby | se ven los ojos
+quiet | tiptoe around | es ir en silencio
+water | sailing along | se ve agua
+water | current | se ve agua
+water | paper boat race | se ve agua
+water | sailing | se ve agua
+water | sailing boat | se ve agua
+pet | bird | el pájaro es una mascota
+vegetable | leafy green | es verdura u hortaliza
+vegetable | potato | es verdura u hortaliza
+vegetable | pumpkin | es verdura u hortaliza
+vegetable | tomato | es verdura u hortaliza
+vegetable | onion | es verdura u hortaliza
+vegetable | corn | es verdura u hortaliza
+water | splash down | se ve agua
+water | water always flows downhill | se ve agua
+water | choppy | se ve agua
+water | white sail | se ve agua
+sea | climb aboard | se ve el mar
+sea | choppy | se ve el mar
+pet | rabbit | el conejo es una mascota
+vegetable | wash vegetables | salen hortalizas
+quiet | on tiptoe | es ir en silencio
+sky | comet | se ve un cielo de noche
+eyes | daddy | se ven los ojos
+animal | mane | sale un león
+quiet | speak softly | es hablar bajito
+vegetable | what colour is broccoli | sale brécol
+water | water pipe | se ve agua
+water | drift along | se ve agua
+water | life jacket | se ve agua
+water | mast | se ve el agua
+water | oar | se ve el agua
+water | sand | se ve el agua
+sea | mast | se ve el mar
+sea | oar | se ve el mar
+vegetable | vegetables make us strong | sale verdura
+quiet | restful | está callado
+quiet | whispery | es hablar bajito
+water | seaworthy | se ve agua
+water | set sail | se ve agua
+vegetable | pyramid | la pirámide de alimentos tiene verduras
+water | river | se ve agua
+water | lake | se ve agua
+water | stream | se ve agua
+water | pond | se ve agua
+water | rain | se ve agua
+water | puddle | se ve agua
+water | pool | se ve agua
+water | drip | se ve agua
+water | raindrop | se ve agua
+water | waterfall | se ve agua
+water | river mouth | se ve agua
+water | estuary | se ve agua
+water | rock pool | se ve agua
+water | shower | se ve agua
+water | tap | se ve agua
+water | puddle jump | se ve agua
+water | splash around | se ve agua
+water | swim | se ve agua
+water | sink | se ve agua
+water | rain gauge | se ve agua
+water | fountain | se ve agua
+water | river bank | se ve agua
+vegetable | beans | es verdura
+vegetable | bean | es verdura
+vegetable | cucumber | es verdura
+quiet | whisper | es hablar bajito
+water | coast | se ve agua
+water | boil | se ve agua
+sea | coast | se ve el mar
+smile | mummy | sonríe
+toy | blocks | es un juguete
+toy | building blocks | es un juguete
+toy | teddy | es un juguete
+toy | play dough | es un juguete
+toy | puppet | es un juguete
+building blocks | blocks | son bloques
+building blocks | toy | son bloques
+round | shape | hay un círculo
+yellow | fruit salad | se ve amarillo
+page | the end | se ve un libro abierto
+smile | daddy | sonríe
+yellow | apricot | se ve amarillo anaranjado
+yellow | blend | se ve amarillo
+yellow | yellow and blue make green | se ve amarillo
+5_6.decembro.s2 | star | sky | el cielo de noche está lleno de estrellas
+5_6.decembro.s2 | far | sky | las estrellas del cielo también se ven lejos
+5_6.decembro.s2 | far | constellation | sus estrellas también se ven lejos
+5_6.decembro.s2 | night | star | la estrella también es de la noche
+5_6.decembro.s2 | night sky | far | también es de noche y tiene una estrella
+shirt | wet | el niño mojado lleva camiseta
+t-shirt | wet | el niño mojado lleva camiseta
+clothes | wet | el niño mojado lleva ropa
+feet | wet | al niño mojado se le ven los pies
+wet | puddle jump | quien salta en el charco también se moja

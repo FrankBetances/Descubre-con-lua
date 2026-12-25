@@ -200,7 +200,7 @@ Coste propio: en el 2.º ciclo se entregaron tres asambleas de un curso de trein
 
 Este archivo importaba `.agents/rules/01-producto.md`, `02-flutter-android.md` y `03-contenido.md`. **Esos tres ficheros no existen en el repositorio**, así que las importaciones se han retirado: un import roto no es una regla, es una regla que nadie lee. Estas son las reglas, sin depender de ningún import:
 
-- el niño no usa la pantalla;
+- el niño toca la imagen que responde con la persona adulta al lado; la app la lleva la persona adulta (O-20261224-1 y O-20261225-1);
 - ningún dato sale del aparato. Los premios guardan contadores del adulto. Desde el 9/11/2026, por decisión de Frank (O-20261109-1), en casa se guarda en el móvil el nombre o apodo, la edad y el curso de cada niño, y lo que la persona adulta observa de sus palabras. Ver abajo;
 - sin permiso INTERNET en release;
 - nada con finalidad sanitaria;

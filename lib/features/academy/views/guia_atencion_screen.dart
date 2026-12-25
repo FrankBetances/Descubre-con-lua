@@ -50,9 +50,9 @@ class _GuiaAtencionScreenState extends State<GuiaAtencionScreen> {
 
   static const _subtitulo = LocalizedString(
     gl: 'Aprender unha lingua nova sen saturar: rutinas curtas, respecto aos '
-        'tempos e cero pantallas para o neno ou a nena.',
+        'tempos e a pantalla só un momento e contigo ao lado.',
     es: 'Aprender una lengua nueva sin saturar: rutinas cortas, respeto a los '
-        'tiempos y cero pantallas para el niño o la niña.',
+        'tiempos y la pantalla solo un momento y contigo al lado.',
   );
 
   static const _reglasKicker = LocalizedString(

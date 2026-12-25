@@ -7,7 +7,6 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/repetir_ingles.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
-import '../../../core/brand/imaxe_escena.dart';
 import '../../../core/brand/lua_pixel.dart';
 import '../../../core/curriculum/escenas.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
@@ -141,7 +140,10 @@ class DailySessionStep {
               kind == DailySessionStepKind.reviewRecognition) &&
           options.isNotEmpty) ||
       (kind == DailySessionStepKind.sceneQuestion &&
-          (pregunta?.esToca ?? false));
+          ((pregunta?.esToca ?? false) ||
+              (pregunta?.palabras
+                      .any((k) => escena?.palabras[k]?.lamina != null) ??
+                  false)));
 }
 
 /// Construye la secuencia completa de pasos de una sesión diaria real de
@@ -984,7 +986,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
 
   /// O-20261216-2: una pregunta de la cadena. Se oye en inglés, la persona
   /// adulta lee lo que significa, espera y el niño toca una de las tres
-  /// láminas o lo hace con el cuerpo.
+  /// láminas o lo hace con el cuerpo y toca la suya.
   Widget _buildSceneQuestion(DailySessionStep step, AppLanguage lang) {
     final isGl = lang == AppLanguage.gl;
     final acento = context.acento;
@@ -997,19 +999,18 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
             ? 'ESCENA · $tema · ${step.numeroPregunta} de ${escena.cadena.length}'
             : 'ESCENA · $tema · ${step.numeroPregunta} de ${escena.cadena.length}');
 
-    Widget lamina(String clave, double ancho) {
-      final pal = escena.palabras[clave];
-      final c = pal?.lamina;
-      if (pal == null || c == null) {
-        return SizedBox(width: ancho, height: ancho);
-      }
-      return LaminaPalabra(
-        clave: c,
-        significado: pal.significado.resolve(lang),
-        lang: lang,
-        ancho: ancho,
-      );
-    }
+    // O-20261224-1: con el cuerpo también se tocan sus láminas, sin respuesta.
+    final opciones = [
+      for (final clave in p.esToca ? p.opciones : p.palabras)
+        if (escena.palabras[clave] case final w?)
+          if (p.esToca || w.lamina != null)
+            OpcionToca(
+              id: clave,
+              en: w.en,
+              significado: w.significado,
+              lamina: w.lamina,
+            ),
+    ];
 
     return _SessionCard(
       key: Key('step_sceneQuestion_${escena.id}_p${step.numeroPregunta}'
@@ -1059,21 +1060,14 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
             conVozLenta: true,
           ),
           const SizedBox(height: 12),
-          if (p.esToca)
+          if (opciones.isNotEmpty)
             TocaECelebra(
               preguntaId: '${escena.id}/p${step.numeroPregunta}'
                   '${step.isReview ? '/repaso' : ''}',
-              opciones: [
-                for (final clave in p.opciones)
-                  if (escena.palabras[clave] case final w?)
-                    OpcionToca(
-                      id: clave,
-                      en: w.en,
-                      significado: w.significado,
-                      lamina: w.lamina,
-                    ),
-              ],
-              respuesta: p.respuesta!,
+              opciones: opciones,
+              respuesta: p.esToca ? p.respuesta : null,
+              // Con una o dos, del tamaño de las de tocar.
+              columnas: 3,
               language: lang,
               audioService: widget.audioService,
               onAcerto: _acertos.add,
@@ -1081,15 +1075,6 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   ? null
                   : () => repetirEnIngles(widget.audioService, p.en),
               prefixoClave: 'escena_opcion',
-            )
-          else
-            Wrap(
-              alignment: WrapAlignment.center,
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                for (final clave in p.palabras) lamina(clave, 84),
-              ],
             ),
           const SizedBox(height: 10),
           Text(
@@ -1098,8 +1083,13 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                     ? 'Le a pregunta en inglés, espera 5 segundos e deixa que o neno toque a imaxe.'
                     : 'Lee la pregunta en inglés, espera 5 segundos y deja que el niño toque la imagen.')
                 : (isGl
-                    ? 'Facédeo xuntos co corpo ou buscádeo pola casa. Espera 5 segundos sen axudar.'
-                    : 'Hacedlo juntos con el cuerpo o buscadlo por la casa. Espera 5 segundos sin ayudar.'),
+                        ? 'Facédeo xuntos co corpo ou buscádeo pola casa. Espera 5 segundos sen axudar.'
+                        : 'Hacedlo juntos con el cuerpo o buscadlo por la casa. Espera 5 segundos sin ayudar.') +
+                    (opciones.isEmpty
+                        ? ''
+                        : isGl
+                            ? ' Tamén pode tocar a imaxe.'
+                            : ' También puede tocar la imagen.'),
             key: const Key('escena_guia_adulto'),
             textAlign: TextAlign.center,
             style: TextStyle(

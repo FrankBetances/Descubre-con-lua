@@ -3,7 +3,7 @@ bring | accion | bag | c | Bring your bag. Can you? | Trae tu bolsa. ¿Puedes tr
 grown-up | tipo | teacher | c | Your teacher is a grown-up. Is mummy? | Tu seño es una persona mayor. ¿Y mamá? | A túa mestra é unha persoa maior. E a mamá?
 put away | accion | bag | c | Put away your bag. Where now? | Guarda tu bolsa. ¿Dónde va? | Garda a túa bolsa. Onde vai?
 say hello | accion | classmate | c | We say hello to a classmate. Now wave! | Di hola a un compañero. ¡Saluda con la mano! | Di ola a un compañeiro. Saúda coa man!
-toy box | lugar | door | c | The toy box: by the door. Point to it! | La caja de juguetes está junto a la puerta. ¡Señálala! | A caixa dos xoguetes está onda a porta. Sinálaa!
+toy box | lugar | door | t | The toy box: by the door. Point to it! | La caja de juguetes está junto a la puerta. ¡Señálala! | A caixa dos xoguetes está onda a porta. Sinálaa!
 water cup | color | red | t | A red water cup! Find it. | ¡Un vaso de agua rojo! Búscalo. | Un vaso de auga vermello! Búscao.
 welcome back | accion | school | c | Welcome back to school! Big smile? | ¡De vuelta al cole! ¿Sonríes mucho? | De volta á escola! Sorrís moito?
 lunchbox | lugar | bag | t | Your lunchbox goes in the bag. Show me. | La fiambrera va en la bolsa. Enséñamelo. | A fiambreira vai na bolsa. Ensínamo.
@@ -245,7 +245,7 @@ yawn wide | accion | lion | c | A lion can yawn wide. And you? | El león bostez
 gorilla | come | banana | t | The gorilla eats a banana. Peel it! | El gorila come un plátano. ¡Pélalo! | O gorila come un plátano. Pélao!
 tropical | tipo | banana | c | A banana is a tropical fruit. Is it yum? | El plátano es una fruta tropical. ¿Está rico? | O plátano é unha froita tropical. Está rico?
 parrot feather | lugar | tree | c | A parrot feather by the tree. Catch it! | Una pluma de loro junto al árbol. ¡Cógela! | Unha pluma de loro onda a árbore. Cóllea!
-tiger cub | contrario | elephant | t | A tiger cub is small. The elephant? | El cachorro de tigre es pequeño. ¿Y el elefante? | O tigriño é pequeno. E o elefante?
+tiger cub | contrario | elephant | b | A tiger cub is small. The elephant? | El cachorro de tigre es pequeño. ¿Y el elefante? | O tigriño é pequeno. E o elefante?
 vine | accion | monkey | t | The monkey swings on a vine. Swing too! | El mono se columpia en la liana. ¡Balancéate! | O mono abanéase na liana. Abanéate!
 # 2_3.febreiro.s3
 belly slide | accion | penguin | c | A penguin does a belly slide. Whee, down! | El pingüino se desliza de barriga. ¡Yuju! | O pingüín esvara de barriga. Iupi!
@@ -253,7 +253,7 @@ clap flippers | accion | penguin | c | The penguin can clap flippers. Clap too! 
 huddle together | accion | cold | c | When cold, penguins huddle together. Big hug! | Con frío, se juntan mucho. ¡Abrazo! | Con frío, xúntanse moito. Aperta!
 snowy white | color | polar bear | c | The polar bear is snowy white. Find it! | El oso polar es blanco. ¡Búscalo! | O oso polar é branco. Búscao!
 arctic | lugar | polar bear | c | The polar bear likes arctic snow. And you? | El oso polar vive en el Ártico. ¿Y tú? | O oso polar vive no Ártico. E ti?
-arctic fox | contrario | bear | t | An arctic fox is small. The bear? | El zorro ártico es pequeño. ¿Y el oso? | O raposo ártico é pequeno. E o oso?
+arctic fox | contrario | bear | b | An arctic fox is small. The bear? | El zorro ártico es pequeño. ¿Y el oso? | O raposo ártico é pequeno. E o oso?
 iceberg | tipo | ice | t | An iceberg is very big ice. Arms up! | El iceberg es hielo enorme. ¡Estírate! | O iceberg é xeo enorme. Estírate!
 icy | sensacion | cold | c | An icy hand feels cold. Touch it! | Una mano helada está fría. ¡Toca! | Unha man xeada está fría. Toca!
 igloo | necesita | snow | t | An igloo is made of snow. Go in? | El iglú es de nieve. ¿Entramos? | O iglú é de neve. Entramos?
@@ -394,7 +394,7 @@ hang out | accion | shirt | c | Hang out the shirt. Up high! | Tiende la camisa.
 peg up | accion | socks | c | Peg up the socks. Pinch, pinch! | Sujeta los calcetines. ¡Aprieta los dedos! | Suxeita os calcetíns. Aperta os dedos!
 sun-dried | necesita | sun | c | Sun-dried clothes need the sun. Sniff them! | La ropa secada al sol huele bien. ¡Huele! | A roupa seca ao sol cheira ben. Cheira!
 take down | accion | dry | c | Take down the dry clothes. Feel them! | Descuelga la ropa seca. ¡Tócala! | Recolle a roupa seca. Tócaa!
-washing line | lugar | wet | c | Wet socks on the washing line. Where is it? | Los calcetines mojados cuelgan del tendedero. ¿Dónde? | Os calcetíns mollados colgan do tendal. Onde?
+washing line | lugar | wet | t | Wet socks on the washing line. Where is it? | Los calcetines mojados cuelgan del tendedero. ¿Dónde? | Os calcetíns mollados colgan do tendal. Onde?
 washing machine | accion | dirty | t | Washing machine cleans dirty clothes. Spin around! | La lavadora limpia la ropa sucia. ¡Gira! | A lavadora limpa a roupa sucia. Xira!
 peg bag | lugar | washing line | t | Peg bag by the washing line. Find it! | La bolsa de pinzas está junto al tendedero. ¡Búscala! | A bolsa das pinzas está onda o tendal. Búscaa!
 clothes peg | accion | clothes | t | A clothes peg holds clothes. Pinch, pinch! | La pinza sujeta la ropa. ¡Aprieta! | A pinza suxeita a roupa. Aperta!
@@ -432,10 +432,10 @@ sift | accion | bucket | c | Sift sand into the bucket. So gently! | Tamiza la a
 rock pool | lugar | crab | t | Crab hides in the rock pool. Peek in! | El cangrejo se esconde en la charca. ¡Asómate! | O cangrexo agóchase na poza. Asoma!
 beach bag | contiene | shell | t | A shell in the beach bag. Put it in! | Echa una concha en la bolsa. ¡Plof! | Bota unha cuncha na bolsa. Plof!
 beachcomb | accion | treasure | c | Beachcomb to find treasure. Eyes down! | Buscamos tesoros en la playa. ¡Mira al suelo! | Buscamos tesouros na praia. Mira ao chan!
-cockle | tipo | shell | c | A cockle has a ridged shell. Touch it! | El berberecho tiene una concha rayada. ¡Tócala! | O berberecho ten unha cuncha a raias. Tócaa!
+cockle | tipo | shell | t | A cockle has a ridged shell. Touch it! | El berberecho tiene una concha rayada. ¡Tócala! | O berberecho ten unha cuncha a raias. Tócaa!
 glinting | color | gold | c | Glinting like gold in the sun. Where is it? | Brilla como el oro al sol. ¿Dónde? | Brilla coma o ouro ao sol. Onde?
 periwinkle | lugar | stone | c | A periwinkle sticks to a stone. Look there! | El bígaro se pega a la piedra. ¡Mira! | O caramuxo pégase á pedra. Mira!
-razor clam | lugar | sand | c | The razor clam hides in sand. Where is it? | La navaja se esconde en la arena. ¿Dónde? | A navalla agóchase na area. Onde?
+razor clam | lugar | sand | t | The razor clam hides in sand. Where is it? | La navaja se esconde en la arena. ¿Dónde? | A navalla agóchase na area. Onde?
 salty shell | sensacion | sea | c | A salty shell smells of sea. Sniff it! | La concha salada huele a mar. ¡Huele! | A cuncha salgada cheira a mar. Cheira!
 smooth pebble | contrario | starfish | c | Smooth pebble, bumpy starfish. Touch each! | Piedra lisa, estrella con bultos. ¡Tócalas! | Pedra lisa, estrela con vultos. Tócaas!
 # 2_3.xuno.s4

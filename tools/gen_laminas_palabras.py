@@ -304,6 +304,8 @@ SENTIDO_DA_SEMANA = {
     "save": "pal_sentido_aforrar",
     "narrow": "pal_sentido_estreito",
     "clothes peg": "pal_sentido_pinza",
+    "dress": "pal_sentido_vestido_lunares",
+    "sky": "pal_sentido_ceo_gris",
 }
 
 
@@ -348,6 +350,15 @@ def construir():
             "licencia": "Propia",
             "revisado": True,
         }
+    # O-20261224-1: estas claves las dibuja tools/gen_laminas_claras.py.
+    from gen_laminas_claras import DEBUXOS as CLARAS  # noqa: E402
+    for clave, (_, que, _ensina) in CLARAS.items():
+        laminas.pop(clave, None)
+    for m in mapa.values():
+        if m["clave"] in CLARAS:
+            m.update({"orixe": "nova", "porque": CLARAS[m["clave"]][1], "fuente": "propia",
+                      "asset": f"tools/gen_laminas_claras.py#{m['clave']}", "sha": "1973cc64",
+                      "licencia": "Propia", "revisado": True})
     for k, clave in SENTIDO_DA_SEMANA.items():
         mapa[k] = {
             "clave": clave,
