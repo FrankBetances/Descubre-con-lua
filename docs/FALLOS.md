@@ -400,6 +400,11 @@ Formato de cada entrada (una por fallo):
 - Causa raíz: el freno del build solo miraba la captura y la frase de Frank, no si quedaban defectos o criterios abiertos.
 - Guarda: tools/frenos_frank.py (freno_sin_terminar para la subida a main y los flujos que compilan si queda un defecto abierto o un criterio sin cerrar)
 
+## F-20261225-8 · El iPhone ocupaba 1,8 GB
+- Qué pasó: Frank instaló el build 27 y ocupaba 1,8 GB. El 22/12 pidió reducir el peso; se hizo en Android y a él no se le dijo que en iPhone seguía igual. Lo hizo Claude Code.
+- Causa raíz: la compresión de las voces estaba solo en ci.yml; el flujo de iPhone compilaba con las 87347 grabaciones sueltas y nadie medía lo que ocupa la app.
+- Guarda: tools/voces_ios.py --autotest (falla si un flujo de iPhone compila con las voces sueltas) y el paso de .github/workflows/ios-testflight.yml que no sube una app de 650 MB o más
+
 ## F-20261225-7 · Palabras con el dibujo o el gesto de otra cosa
 - Qué pasó: «Rule» (norma) enseñaba una regla de medir, «Whale» decía pingüino en su gesto y «Hello» pedía cambiar el peso de un pie a otro. Miradas las 3758 láminas de las listas, 64 enseñaban otra cosa o repetían el dibujo de otra palabra de su semana; 26 gestos eran de relleno («Señala o coge lo que nombras») y 62 palabras no tenían ninguno. En las lecciones, 277 palabras llevaban el gesto de otra, y en EMPEZAR 338 de las 358 palabras de escena de 0 a 2 años salían sin gesto. Lo hizo Claude Code.
 - Causa raíz: los dibujos salieron de un parecido automático entre la palabra inglesa y un icono, y los generadores inventaban un gesto de relleno donde faltaba en vez de parar. Ningún gate miraba el gesto.

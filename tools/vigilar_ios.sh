@@ -26,7 +26,9 @@ for intento in 1 2 3 4 5 6; do
   if [ "$C" = success ]; then
     echo "iOS: build $(gh api "$R/runs/$ID" --jq .run_number) subido a TestFlight (run $ID)."; exit 0
   fi
-  PASOS=$(gh api "$R/runs/$ID/jobs" --jq '[.jobs[].steps[]?] | length')
+  # El job de las voces corre en Linux: solo cuentan los pasos del Mac, y
+  # cualquier paso que haya fallado.
+  PASOS=$(gh api "$R/runs/$ID/jobs" --jq '[.jobs[] | (.name | contains("TestFlight")) as $mac | .steps[]? | select($mac or .conclusion=="failure")] | length')
   if [ "$PASOS" != 0 ]; then
     echo "ALTO: el build de iOS falló (run $ID, $C) en: $(gh api "$R/runs/$ID/jobs" --jq '[.jobs[].steps[] | select(.conclusion=="failure") | .name] | join(", ")')"; exit 1
   fi

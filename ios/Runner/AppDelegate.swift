@@ -99,7 +99,7 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
     releasePlayer()
 
     let key = FlutterDartProject.lookupKey(forAsset: assetPath)
-    guard let path = Bundle.main.path(forResource: key, ofType: nil) else {
+    guard let abrir = grabacion(key) else {
       // Una grabación que no está en el paquete es un defecto de compilación,
       // no un silencio: Dart lo convierte en un mensaje visible.
       result(FlutterError(code: "ASSET_UNAVAILABLE", message: "Cannot play \(assetPath)", details: nil))
@@ -117,7 +117,7 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
       }
       try session.setActive(true)
 
-      let newPlayer = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
+      let newPlayer = try abrir()
       newPlayer.delegate = self
       let hasCustomRate = abs(clampedSpeed - 1.0) >= 0.01
       // O-20261109-4 (ACOPROS): en 0-2 años la voz va más lenta.
@@ -132,7 +132,7 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
       var activePlayer = newPlayer
       var effectiveSpeed = clampedSpeed
       if !activePlayer.play() {
-        let fallbackPlayer = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
+        let fallbackPlayer = try abrir()
         fallbackPlayer.delegate = self
         fallbackPlayer.prepareToPlay()
         fallbackPlayer.play()
@@ -149,6 +149,18 @@ final class LuaAudioChannel: NSObject, AVAudioPlayerDelegate {
       releasePlayer()
       result(FlutterError(code: "ASSET_UNAVAILABLE", message: error.localizedDescription, details: nil))
     }
+  }
+
+  /// La grabación suelta y, si no está, dentro de su banco, igual que en
+  /// MainActivity.kt.
+  private func grabacion(_ key: String) -> (() throws -> AVAudioPlayer)? {
+    if let path = Bundle.main.path(forResource: key, ofType: nil) {
+      return { try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path)) }
+    }
+    let url = Bundle.main.bundleURL.appendingPathComponent(key)
+    guard let datos = BancoDeVoces.datos(carpeta: url.deletingLastPathComponent(), nome: url.lastPathComponent)
+    else { return nil }
+    return { try AVAudioPlayer(data: datos, fileTypeHint: AVFileType.caf.rawValue) }
   }
 
   func audioPlayerDidFinishPlaying(_ finishedPlayer: AVAudioPlayer, successfully flag: Bool) {

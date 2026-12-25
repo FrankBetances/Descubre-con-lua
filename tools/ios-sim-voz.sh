@@ -294,7 +294,9 @@ def al_play(frame, bp_loc, extra):
     yo = "(id)0x%x" % reg.GetValueAsUnsigned()
     url = evaluar(frame, "(id)[(id)[%s url] absoluteString]" % yo, True)
     dur = evaluar(frame, "(double)[%s duration]" % yo, False)
-    anotar("PLAY dur=%s url=%s" % (dur, url.strip()))
+    # O-20261225-3: las voces salen del banco, como datos en CAF y sin fichero.
+    tam = evaluar(frame, "(unsigned long)[(id)[%s data] length]" % yo, False)
+    anotar("PLAY dur=%s url=%s datos=%s" % (dur, url.strip(), tam))
     return False
 
 
@@ -354,7 +356,7 @@ import re, sys
 
 lineas = open(sys.argv[1], encoding="utf-8").read().splitlines()
 for i, linea in enumerate(lineas):
-    m = re.match(r"PLAY dur=([0-9.]+) url=.*flutter_assets/assets/", linea)
+    m = re.match(r"PLAY dur=([0-9.]+) url=(?:.*flutter_assets/assets/|.* datos=[1-9])", linea)
     if m and float(m.group(1)) > 0 and any(x.startswith("FIN ") for x in lineas[i + 1:]):
         print("[voz] SUENA:", linea)
         sys.exit(0)

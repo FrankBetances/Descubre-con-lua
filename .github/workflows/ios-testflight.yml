@@ -38,8 +38,24 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  voces:
+    name: Voces de iPhone comprimidas
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Permiso de Frank para este build
+        timeout-minutes: 1
+        run: python3 tools/frenos_frank.py --build
+
+      - name: Comprimir y agrupar las voces
+        timeout-minutes: 50
+        uses: ./.github/actions/voces-iphone
+
   testflight:
     name: Firmar y subir a TestFlight
+    needs: voces
     # ITMS-90725 (builds 4 y 6): macos-15 llega como mucho a Xcode 26.3 (SDK de
     # iOS 26.2). Los Xcode 27 los instala GitHub en la imagen macos-26.
     runs-on: ${{ inputs.runner || 'macos-26' }}
@@ -105,6 +121,18 @@ jobs:
           flutter-version: 3.47.9
           cache: true
 
+      # O-20261225-3: sueltas y sin comprimir, la app ocupaba 1,8 GB en el iPhone.
+      - name: Descargar las voces comprimidas
+        timeout-minutes: 15
+        uses: actions/download-artifact@v4
+        with:
+          name: voces-iphone
+          path: ${{ runner.temp }}/voces-iphone
+
+      - name: Poner las voces comprimidas
+        timeout-minutes: 10
+        run: python3 tools/voces_ios.py --poner "$RUNNER_TEMP/voces-iphone"
+
       - name: Preparar Flutter para el archivo de Xcode
         timeout-minutes: 75
         run: |
@@ -112,6 +140,15 @@ jobs:
           flutter pub get
           # Número de build único y creciente: el número de este run.
           flutter build ios --release --no-codesign --build-number=${{ github.run_number }} --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD=${{ github.run_number }} --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
+
+      # Lo que ocupa en el iPhone, medido antes de subir nada.
+      - name: La app ocupa menos de 650 MB
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          MB=$(du -sm build/ios/iphoneos/Runner.app | cut -f1)
+          echo "La app ocupa $MB MB en el iPhone" | tee -a "$GITHUB_STEP_SUMMARY"
+          test "$MB" -lt 650
 
       - name: Clave de API de App Store Connect
         timeout-minutes: 1

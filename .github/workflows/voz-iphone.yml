@@ -1,0 +1,67 @@
+name: Voz de iPhone (sin compilar la app)
+
+# O-20261225-3: comprueba en un iPhone simulado que las voces comprimidas en
+# bancos se abren y suenan. No compila la app ni sube nada a TestFlight.
+on:
+  push:
+    branches: ['claude/**', 'ios/comun']
+    paths:
+      - 'ios/Runner/BancoDeVoces.swift'
+      - 'tools/voces_ios.py'
+      - 'tools/voces_android.py'
+      - 'tools/ios_prueba_banco/**'
+      - '.github/workflows/voz-iphone.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: voz-iphone-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  suena:
+    name: Las voces del banco suenan en el iPhone simulado
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Muestra de 600 voces en bancos
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          pip install --timeout 60 --retries 5 numpy av
+          python3 - <<'PY'
+          import os, random, sys
+          from pathlib import Path
+          sys.path.insert(0, "tools")
+          import voces_android as va, voces_ios as vi
+          sai = Path(os.environ["RUNNER_TEMP"])
+          r = random.Random(11)
+          for c in vi.CARPETAS:
+              d = sai / "muestra" / c
+              d.mkdir(parents=True)
+              for f in r.sample(sorted((Path("assets") / c).glob("*.m4a")), 300):
+                  (d / f.name).write_bytes(va.a_opus(f.read_bytes()))
+          fallos = vi.hacer(sai / "muestra", sai / "bancos") + vi.comprobar(sai / "muestra", sai / "bancos")
+          sys.exit("\n".join(fallos) or 0)
+          PY
+      - name: Que suenen
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          SDK=$(xcrun --sdk iphonesimulator --show-sdk-path)
+          xcrun swiftc -sdk "$SDK" -target arm64-apple-ios15.0-simulator \
+            ios/Runner/BancoDeVoces.swift tools/ios_prueba_banco/main.swift -o "$RUNNER_TEMP/prueba"
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          d = json.load(sys.stdin)["devices"]
+          print(next(x["udid"] for k in sorted(d, reverse=True) if "iOS" in k for x in d[k] if "iPhone" in x["name"]))')
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          for c in voice voice_pack; do
+            xcrun simctl spawn "$UDID" "$RUNNER_TEMP/prueba" "$RUNNER_TEMP/bancos/$c"
+          done

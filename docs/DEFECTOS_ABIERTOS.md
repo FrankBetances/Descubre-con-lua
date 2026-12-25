@@ -7,7 +7,7 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
-Ninguno.
+- 25/12/2026. Visto por Frank en su iPhone: el build 27 ocupa 1,8 GB. Las voces van sueltas y sin comprimir como en Android. Lo hizo Claude Code.
 
 Cerrados:
 · 25/12/2026. Visto en la app en marcha: palabras con el dibujo o el gesto de otra cosa. Rule es norma y enseña una regla de medir; Hello pide cambiar el peso de un pie a otro; Whale dice pingüino en su gesto; 27 palabras llevan un gesto de molde («Señala o coge lo que nombras») y 57 no llevan ninguno. Se revisan las 3569 imágenes y todos los gestos antes del único build. · cerrado el 25/12/2026: miradas las 3758 láminas y redibujadas 64; cada palabra con su gesto en las listas, las lecciones, las escenas y las rutinas, también donde salía el gesto de otra palabra (277 en las lecciones) o ninguno (en EMPEZAR, 338 de las 358 palabras de escena de 0 a 2 años); tools/check_palabra_xesto_lamina.py y visto en la app en las cinco edades (docs/capturas/o20261225-imagenes-y-gestos.png).

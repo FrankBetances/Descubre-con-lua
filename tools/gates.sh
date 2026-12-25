@@ -96,6 +96,7 @@ run_gate "contact address" python3 tools/check_contact_email.py
 run_gate "prompt de Antigravity sin nada en el ordenador de Frank" python3 tools/check_prompt_local.py
 run_gate "iOS: bundle, sin red, sin segundo plano, icono sin alfa" python3 tools/check_ios_plist.py
 run_gate "iOS: canal de audio igual que en Android" python3 tools/check_canal_ios.py
+run_gate "iOS: voces comprimidas en bancos (autotest)" python3 tools/voces_ios.py --autotest
 run_gate "Frank closes the orders, not Claude Code (F-20261222-3)" python3 tools/frenos_frank.py
 run_gate "no scene question comes from a template (F-20261222-3)" python3 tools/check_escenas_sin_plantilla.py
 run_gate "the Play bundle drops only the debug symbols (O-20261222-5)" python3 tools/aab_sin_simbolos.py --autotest

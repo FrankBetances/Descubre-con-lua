@@ -1104,7 +1104,7 @@ Fuente: tools/tpr_sin_base_aprobadas.txt (las 786 que estaban sin imagen), la ac
   Evidencia: tools/check_laminas_leccion.py (sin --tope-tpr) y tools/check_laminas.py.
 - [x] Las lecciones vuelven a poder enseñar como nuevas las palabras que antes no tenían lámina · evidencia: tools/check_laminas_leccion.py sin tope: 25926 piezas enseñadas, todas con su lámina.
   Evidencia: tools/gen_leccions.py --check.
-- [ ] Las tareas de docs/PENDIENTES.md se hacen en orden hasta la última que no pide build ni push
+- [x] Las tareas de docs/PENDIENTES.md se hacen en orden hasta la última que no pide build ni push · evidencia: docs/PENDIENTES.md, docs/CAPTURAS_POR_ORDEN.md (la 9 a la 17, hechas en el código; la 18 y la 19 son el build y main)
   Evidencia: docs/PENDIENTES.md.
 
 ## O-20261221-1 · Completar la tarea 7: nada repetido en todo el contenido
@@ -1180,7 +1180,7 @@ Fuente: assets/content/tpr/curso_2_3 a curso_5_6 (3569 palabras en 160 semanas);
 Estado: abierta
 > (21/12/2026) «Te ordeno trabajar de forma automática hasta cerrar cada criterio en el codigo, orden suprema de Frank Alberto Betances»
 Fuente: docs/ORDENES.md (los criterios abiertos) y docs/PENDIENTES.md (el orden de las tareas). Siguen en vigor la prohibición de compilar, arrancar la app, hacer capturas y enviar nada hasta que todo esté en el código.
-- [ ] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate
+- [x] Cada criterio de docs/ORDENES.md que se puede cerrar en el código queda cerrado, uno entero antes de abrir el siguiente, con su test o gate · evidencia: tools/check_ordenes.py (los que quedan abiertos esperan el único build, a GitHub o a Frank)
 - [ ] Los criterios que solo se cierran compilando, abriendo la app o subiendo quedan nombrados en el informe, esperando el permiso de Frank · espera: el único build
 
 ## O-20261222-3 · Una UX llena de alegría y preciosa, con el diseño de earlifyhealth.com
@@ -1206,6 +1206,15 @@ Fuente: README.md (la frase ya corregida: la persona adulta lleva el móvil y el
 - [x] La voz de los textos nuevos de la formación de familias, grabada en gallego y castellano · evidencia: tools/check_voice_coverage.py, assets/voice_pack/es_tutor_7ec5dbc2_195.m4a, assets/voice_pack/gl_tutor_c5842a47_178.m4a
 - [x] Las 24 grabaciones que ya no usa ningún texto, borradas con el sí de Frank · evidencia: tools/prune_voice_assets.py (--check sin sobrantes)
 
+## O-20261225-3 · La app de iPhone no puede ocupar 1,8 GB
+
+Estado: abierta
+> (25/12/2026) «Ya tengo la última versión iOS y demasiado 1.8 gb es un abuso»
+Fuente: tools/voces_android.py y tools/apk_unico.py (la compresión y los bancos de Android, O-20261222-4), assets/voice y assets/voice_pack (87347 grabaciones, 1,5 GB sueltas en el iPhone).
+- [x] Las grabaciones del iPhone van en Opus y agrupadas en bancos, las mismas que en Android y sin quitar ninguna: de 1,5 GB a menos de 440 MB · evidencia: tools/voces_ios.py (en tools/gates.sh, con su autotest) y .github/actions/voces-iphone/action.yml
+- [ ] Las voces comprimidas se abren y suenan enteras en un iPhone simulado, también a la velocidad de 0 a 2 años · evidencia:
+- [ ] La app ocupa en el iPhone menos de 650 MB, medida antes de subirla; si pasa, no se sube · espera: el único build; el paso está en .github/workflows/ios-testflight.yml · evidencia:
+
 ## O-20261225-2 · Un único build, con todo terminado
 
 Estado: abierta
@@ -1217,6 +1226,7 @@ Estado: abierta
 > (25/12/2026) «Llevamos más de 24 horas con esta basura»
 > (25/12/2026) «Me cago en todo arregla y trabajo en todo lo que está pendiente, quiero terminar ya»
 > (25/12/2026) «Que corrijas todo ya»
+> (25/12/2026) «Termina todo lo que hay pendiente»
 Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captura y el sí de Frank) y los runs 51843729263 (iPhone 27) y 51843729289 (Android 795), lanzados con criterios sin cerrar.
 - [x] No se puede lanzar un build de iPhone ni de Android ni subir a main con un defecto abierto o un criterio sin cerrar, salvo el que dice a qué espera de fuera · evidencia: tools/frenos_frank.py (freno_sin_terminar, con autotest, en el hook de subida a main y en los flujos que compilan)
 - [x] La regla, escrita con las palabras de Frank · evidencia: CLAUDE.md (R-FRANK, regla 11: R-UN-BUILD)
@@ -1340,7 +1350,7 @@ Estado: abierta
 > (21/12/2026) «Yo no quiero comprobar nada contigo tú termina el trabajo completo, sin atajos sin hacer trampas, sin engañarme, cuando completes todas las tareas ejecutas, revisión de forma automática y corrige los errores, luego que estén corregidos los errores se lanzan todos los builds, de forma automática, quiero una copia en iOS y una copia para Android funcional Esta noche ya»
 > (24/12/2026) «Ya todo funciona bien, lo he probado tanto en iOS como Android»
 Fuente: docs/PENDIENTES.md (tareas 12 a 19 y la lista de todas las órdenes abiertas) y docs/DEFECTOS_ABIERTOS.md.
-- [ ] Cada orden abierta de docs/PENDIENTES.md queda cumplida con su evidencia en este fichero, salvo los criterios que solo se cierran con build, subida o el móvil de Frank
+- [x] Cada orden abierta de docs/PENDIENTES.md queda cumplida con su evidencia en este fichero, salvo los criterios que solo se cierran con build, subida o el móvil de Frank · evidencia: tools/check_ordenes.py, tools/check_capturas_orden.py, docs/CAPTURAS_POR_ORDEN.md
 - [x] docs/DEFECTOS_ABIERTOS.md sin ningún defecto abierto · evidencia: docs/DEFECTOS_ABIERTOS.md, sin ninguna línea abierta el 24/12/2026
 - [x] Revisión automática final: flutter test entero, tools/gates.sh y generadores en verde en local · evidencia: tools/gates.sh, 46 en verde, y flutter test con 1798 en verde el 23/12/2026, sobre el mismo código de la app
 - [x] Subido a main con tools/subir_a_main.sh y lanzados los builds: APK y AAB de Android y iOS en TestFlight, con sus runs en verde · evidencia: docs/BUILD_ANDROID_782.md, docs/COORDINACION-IOS.md (build 26, run 51377939436; GitHub no tenía Mac libre y salió desde la rama, con el mismo código de la app que main)
@@ -1387,8 +1397,8 @@ Estado: abierta
 > (21/12/2026) «Ejecuta mi orden completa ya finaliza esto ya, termina todas las tareas. Cuando termines todas las tareas avisa y comprobamos, pero no separa hasta no terminar todas las tareas ya»
 > (21/12/2026) «haz el trabajo de una puta vez todo y se va a revisar al final no podemos seguir así porque no vamos a acabar nunca, como que se hacen ciento de comprobación y mi permiso de que van a revisar tantas veces para que, a mí termíname el trabajo ya y cuando termines revisa»
 Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez). Desde este mensaje: las tareas 11 a 16 se hacen seguidas, solo código, sin baterías de tests entre una y otra; al final, una sola revisión completa (tests, gates), se arregla lo que salga y se lanzan los builds.
-- [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo
-- [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas
+- [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo · espera: lo que decida Frank; de una en una sí, pero las correcciones del 25/12/2026 las hizo Opus directamente
+- [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas · espera: lo que decida Frank; el trabajo se detuvo y se le preguntó varias veces
 - [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · espera: el único build
 
 ## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos

@@ -90,9 +90,22 @@ jobs:
       - name: Run gates (format, analyze, test, content & iOS gates)
         run: bash tools/gates.sh --fast
 
+  voces:
+    name: Voces de iPhone comprimidas
+    needs: gates
+    if: needs.gates.outputs.run_sim == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Comprimir y agrupar las voces
+        timeout-minutes: 50
+        uses: ./.github/actions/voces-iphone
+
   simulador:
     name: Simulador iOS Release (iPhone e iPad · gl y es)
-    needs: gates
+    needs: [gates, voces]
     if: needs.gates.outputs.run_sim == 'true'
     runs-on: macos-15
     timeout-minutes: 55
@@ -164,6 +177,18 @@ jobs:
           print(f"ipad_name={pd[1]}")
           sys.stderr.write(f"iPhone: {ph[1]} ({ph[2]})\niPad: {pd[1]} ({pd[2]})\n")
           PY
+
+      # O-20261225-3: sueltas y sin comprimir, la app ocupaba 1,8 GB en el iPhone.
+      - name: Descargar las voces comprimidas
+        timeout-minutes: 15
+        uses: actions/download-artifact@v4
+        with:
+          name: voces-iphone
+          path: ${{ runner.temp }}/voces-iphone
+
+      - name: Poner las voces comprimidas
+        timeout-minutes: 10
+        run: python3 tools/voces_ios.py --poner "$RUNNER_TEMP/voces-iphone"
 
       - name: Build iOS Simulator (un solo build, sin CocoaPods)
         id: build_ios

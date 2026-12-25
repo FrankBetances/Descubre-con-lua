@@ -1,0 +1,30 @@
+name: Voces de iPhone, comprimidas y en bancos
+description: >
+  O-20261225-3: las mismas grabaciones que en Android, en Opus, agrupadas en
+  bancos para iPhone. Salen como artefacto voces-iphone; el repositorio no cambia.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - shell: bash
+      run: pip install --timeout 60 --retries 5 numpy av
+    - uses: actions/cache/restore@v4
+      with:
+        path: ~/voces_opus
+        key: voces-opus-14b-${{ hashFiles('voice-corpus.json') }}
+        restore-keys: voces-opus-14b-
+    - shell: bash
+      run: |
+        set -euo pipefail
+        python3 tools/voces_android.py --en-el-servidor
+        python3 tools/voces_ios.py --hacer "$RUNNER_TEMP/voces-iphone"
+    - uses: actions/upload-artifact@v4
+      with:
+        name: voces-iphone
+        path: ${{ runner.temp }}/voces-iphone
+        compression-level: 0
+        overwrite: true
+        retention-days: 3
+        if-no-files-found: error
