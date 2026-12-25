@@ -473,7 +473,7 @@ class _PaginaSeccion extends StatelessWidget {
 /// Es la ÚNICA pantalla de Academy en la que aparece la gata dentro de la
 /// lectura, y aparece al final por una razón: la familia acaba de leer cuatro
 /// pantallas de por qué, y lo que se lleva a la cocina es una sola cosa que
-/// hacer. Quien lee esto es la persona adulta —la criatura no usa la pantalla—,
+/// hacer. Quien lee esto es la persona adulta,
 /// así que Lúa le habla a ella, no a la criatura.
 ///
 /// La gata se pinta desde la MISMA rejilla que el icono del lanzador

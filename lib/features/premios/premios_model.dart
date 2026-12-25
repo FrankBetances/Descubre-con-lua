@@ -5,9 +5,10 @@ import '../../data/models/calendario_model.dart';
 /// Quién gana los premios.
 ///
 /// El adulto, siempre. En el proyecto anterior de la casa los gana quien juega, que es la criatura;
-/// aquí la criatura no toca la pantalla, así que premiar su «progreso» sería
-/// inventarse un dato que nadie ha medido. Lo que sí se mide es lo que hace el
-/// adulto con la app: dirigir asambleas y leer cápsulas.
+/// aquí no se guardan los aciertos ni los intentos de la criatura, así que
+/// premiar su «progreso» sería inventarse un dato que nadie ha medido. Lo que
+/// sí se mide es lo que hace el adulto con la app: dirigir asambleas y leer
+/// cápsulas.
 enum Perfil {
   /// La maestra, en la asamblea.
   docente,

@@ -22,10 +22,10 @@ import '../leccions/widgets/proxecto_0_2.dart';
 ///
 /// Solo enseña lo que existe: lo que hizo la persona adulta (los días de
 /// juego que marcó en el calendario, su racha y sus medallas) y lo que ella
-/// misma observó del niño, palabra a palabra. La app no mide al niño, que no
-/// toca la pantalla; por eso aquí no hay ni una cifra que no venga de una
-/// marca de la persona adulta. Sin marcas, la pantalla lo dice y no dibuja
-/// ninguna evolución.
+/// misma observó del niño, palabra a palabra. La app no mide al niño ni guarda
+/// sus aciertos ni sus intentos; por eso aquí no hay ni una cifra que no venga
+/// de una marca de la persona adulta. Sin marcas, la pantalla lo dice y no
+/// dibuja ninguna evolución.
 class ResultadosCrianzaScreen extends StatefulWidget {
   const ResultadosCrianzaScreen({
     super.key,

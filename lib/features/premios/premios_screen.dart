@@ -20,7 +20,7 @@ import '../familias/nomes_familias.dart';
 /// ganadas en color y las pendientes en gris.
 ///
 /// La diferencia con el proyecto anterior de la casa no es estética, es de fondo: allí estos premios
-/// son del niño, que juega. Aquí el niño no toca la pantalla, así que hay dos
+/// son del niño, que juega. Aquí no se guardan sus aciertos, así que hay dos
 /// recorridos de ADULTO —la maestra por asambleas dirigidas, la familia por
 /// cápsulas leídas— y un conmutador para pasar de uno a otro.
 class PremiosScreen extends StatefulWidget {

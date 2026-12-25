@@ -1196,6 +1196,16 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado
+
+Estado: abierta
+> (25/12/2026, a la pregunta de si se corrigen los textos que dicen que el niño no toca la pantalla, se borran las 24 grabaciones viejas y salen los builds de iPhone y Android) «Si»
+Fuente: README.md (la frase ya corregida: la persona adulta lleva el móvil y el niño o la niña toca las imágenes a su lado) y docs/PLAN_CELEBRACION_ACIERTOS.md, punto de las reglas.
+- [x] La formación de familias, los premios, la privacidad, los términos, la web y el manual (HTML, PDF y Word) dicen que el niño toca la imagen con la persona adulta al lado, en gallego y castellano donde los haya · evidencia: tools/check_neno_toca.py, docs/capturas/o20261225-antes-de-empezar.png, docs/manual-casos-de-uso.html con su PDF y su Word (tools/check_manual_build.py)
+- [x] Un gate falla si uno de esos textos vuelve a decir que el niño no toca la pantalla · evidencia: tools/check_neno_toca.py, en tools/gates.sh, y en rojo sobre el commit e565d37f3
+- [ ] La voz de los textos nuevos de la formación de familias, grabada en gallego y castellano · evidencia:
+- [x] Las 24 grabaciones que ya no usa ningún texto, borradas con el sí de Frank · evidencia: tools/prune_voice_assets.py (--check sin sobrantes)
+
 ## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar
 
 Estado: abierta
@@ -1204,6 +1214,7 @@ Estado: abierta
 > (24/12/2026, con Sonnet en su límite semanal, a la pregunta de si sigue Opus o se espera al domingo) «Continúa ahora»
 > (24/12/2026) «Pero sonnet está disponible ahora»
 > (24/12/2026) «Termina todo lo que queda pendiente»
+> (25/12/2026, con las capturas o20261224-celebracion.png y o20261224-imagenes-y-frases.png delante, a la pregunta de si se corrigen los textos que dicen que el niño no toca la pantalla, se borran las 24 grabaciones viejas y salen los builds de iPhone y Android) «Si»
 Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
 - [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
 - [x] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia: test/features/empezar_celebra_test.dart, docs/capturas/o20261224-celebracion.png

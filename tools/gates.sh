@@ -121,6 +121,9 @@ run_gate "every tap question celebrates and never punishes (O-20261224-1)" \
   python3 tools/check_celebracion.py
 run_gate "the celebration gate catches its four rules (O-20261224-1)" \
   python3 tools/check_celebracion.py --autotest
+# O-20261225-1: ningún texto dice que el niño no toca la pantalla.
+run_gate "texts say the child touches the pictures (O-20261225-1)" \
+  python3 tools/check_neno_toca.py
 # Nace de la decisión D3 del plan docente (M2.4): ningún texto pide a la
 # criatura que repita, traduzca o diga «cómo se dice», en gl, es ni en. El
 # modelo es el recast. Los textos de base lo pedían en varios sitios («Can you

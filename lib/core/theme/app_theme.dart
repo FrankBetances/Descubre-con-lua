@@ -5,8 +5,8 @@ import 'package:flutter/material.dart';
 /// Fuente única de verdad para color, radios, espaciado y tipografía. Son los
 /// tokens del proyecto anterior de la casa, portados
 /// para que las dos apps se vean como la misma familia. Lo que NO se hereda es
-/// la mecánica infantil: aquí el niño no usa la pantalla, así que no hay nada
-/// pensado para captar su atención.
+/// la mecánica infantil: aquí el niño toca imágenes con la persona adulta al
+/// lado (O-20261225-1) y no hay nada pensado para retener su atención.
 ///
 /// La escala de espaciado va en múltiplos de 4 y la tipográfica tiene cinco
 /// tamaños. Mezclar 11/13/15/18 sueltos es lo que en el proyecto anterior de la casa produjo la
