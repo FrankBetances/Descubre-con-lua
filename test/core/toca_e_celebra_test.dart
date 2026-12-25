@@ -277,6 +277,25 @@ void main() {
     }
   });
 
+  testWidgets('una imagen sola no pasa de 176 y se toca igual', (tester) async {
+    await montar(
+        tester,
+        app(TocaECelebra(
+          preguntaId: 'sola',
+          audioService: voz,
+          opciones: [_opcions.first],
+          language: AppLanguage.es,
+          onAcerto: (o) => acertados.add(o.id),
+          prefixoClave: 't',
+        )));
+    final imaxe = find.byKey(const Key('t_apple'));
+    expect(tester.getSize(imaxe).height, lessThanOrEqualTo(176));
+    await tester.tap(imaxe);
+    await tester.pump();
+    expect(acertados, ['apple']);
+    await tester.pumpWidget(const SizedBox());
+  });
+
   testWidgets('el final enseña lo encontrado sin repetir y sin números',
       (tester) async {
     await cargar(tester);

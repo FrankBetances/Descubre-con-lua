@@ -196,6 +196,7 @@ class _TocaECelebraState extends State<TocaECelebra>
     with TickerProviderStateMixin {
   static const _oco = 8.0;
   static const _ladoMaximo = 280.0;
+  static const _ladoSola = 170.0;
 
   late final AnimationController _salto = AnimationController(
       vsync: this, duration: const Duration(milliseconds: 1500));
@@ -322,7 +323,9 @@ class _TocaECelebraState extends State<TocaECelebra>
                 final caben = math.max(
                     1, (c.maxWidth + _oco) ~/ (AppTheme.touchMin + _oco));
                 final cols = math.max(1, math.min(widget.columnas ?? n, caben));
-                final ancho = math.min(widget.senMarco ?? _ladoMaximo,
+                // Una imagen sola no crece hasta tapar el texto de debajo.
+                final ancho = math.min(
+                    widget.senMarco ?? (n == 1 ? _ladoSola : _ladoMaximo),
                     (c.maxWidth - _oco * (cols - 1)) / cols);
                 return SizedBox(
                   width: double.infinity,

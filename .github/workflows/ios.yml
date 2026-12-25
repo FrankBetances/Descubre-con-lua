@@ -81,7 +81,7 @@ jobs:
 
       - name: Install content gate Python dependencies
         timeout-minutes: 10
-        run: pip install numpy Pillow pyyaml
+        run: pip install numpy Pillow pyyaml av
 
       - name: Install ffmpeg for voice level gate
         timeout-minutes: 15

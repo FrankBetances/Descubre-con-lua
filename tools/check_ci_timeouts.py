@@ -57,6 +57,10 @@ def main() -> int:
                     fallos.append(f"{wf.name} · «{nome}»: usa la red o bundletool sin timeout-minutes")
                 if re.search(r"\bapt-get\b[^\n]*\bffmpeg\b", run):
                     fallos.append(f"{wf.name} · «{nome}»: ffmpeg sin segunda fuente; usa tools/instalar_ffmpeg.sh")
+                # tools/voces_android.py y voces_ios.py importan av: sin él los gates
+                # del flujo de iPhone caían después de 40 minutos.
+                if re.search(r"pip install[^\n]*\bpyyaml\b", run) and not re.search(r"pip install[^\n]*\bav\b", run):
+                    fallos.append(f"{wf.name} · «{nome}»: los gates necesitan av y no lo instala")
                 if "app-release.aab" in run and "always()" in str(paso.get("if") or "") \
                         and "steps.opus.outcome == 'success'" not in str(paso.get("if")):
                     fallos.append(f"{wf.name} · «{nome}»: toca el AAB aunque las voces no se hayan comprimido")
