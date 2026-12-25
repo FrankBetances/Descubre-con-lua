@@ -13,3 +13,4 @@ Permisos:
 - permiso c7208d949208 · captura docs/capturas/o20261222-cinco-edades.png · 22/12/2026 · «Ahora se trabaja en automático hasta que se complementan todas las tareas, se sube el build a iOS y yo vea los resultados»
 - permiso 25df4ae4aa55 · captura docs/capturas/o20261222-voces-antes-y-despues.png · 23/12/2026 · «Mueve cuatro y compila»
 - permiso 11013786b8bb · captura docs/capturas/o20261224-celebracion.png · 25/12/2026 · «Si»
+- permiso c289b92fe072 · captura docs/capturas/o20261225-estrela.png · 25/12/2026 · «Continúa hasta que esté todo en main»

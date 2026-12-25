@@ -824,7 +824,7 @@ Reparto: Claude Code.
 > (02/12/2026) «Manda la orden ahora si se reinicia ceniza me da igual quiero que todo se arregle. Ahora mándalo ahora lo ordeno yo»
 > (02/12/2026) «Yo no quiero dos yo quiero uno solo se manda todo ya se manda todo ya no quiero nada se acabó todo quiero todo arreglado ya»
 Decisión (02/12/2026): un solo run en main; el de 61623b9d, cancelado. El de 8d4d14aa cayó por una descarga corrupta del NDK (F-20261202-4), arreglada en el CI.
-- [ ] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia:
+- [x] Capturas, gates y flutter test en verde, mergeado en main con su run en verde · evidencia: docs/capturas/o20261202-cuatro-caminos.png, y en main (280e643bb) con el run 51599084853 de Gates en verde
 
 ## O-20261202-3 · Lo terminado y en verde llega a main solo, sin que Frank tenga que pedirlo
 Estado: cumplida
@@ -851,7 +851,7 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [x] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia: tools/check_ios_plist.py (en verde el 24/12/2026)
 - [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia:
 - [x] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia: test/features/ios_sin_ra_test.dart, en gallego y castellano, casa y aula.
-- [ ] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia:
+- [x] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia: .github/workflows/ios.yml, run 48377982405 en verde: gates en Linux y simulador Release con iPhone e iPad en gallego y castellano
 - [ ] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia:
 - [x] Firma y subida a TestFlight desde la nube sin EAS, con la subida aceptada por App Store Connect · evidencia: .github/workflows/ios-testflight.yml, run 50903401443 de iOS · TestFlight sobre main 844821479 en verde: build 21, «Upload succeeded» en su registro.
 > (09/12/2026) «ya esta , ademas ahora el repo de descubre con lua es publico, dame el prompt para antigravity»
@@ -1016,8 +1016,8 @@ Estado: abierta
 Fuente: referencias/base/curriculo-vocabulario-infantil-2-6.txt (plan por edad: 2-3 palabras nucleares; 3-4 turnos y preposiciones; 4-5 por qué y porque; 5-6 argumentar y rimas); Cambridge English, Pre A1 Starters word list picture book (https://www.cambridgeenglish.org/Images/starters-word-list-picture-book.pdf); assets/content/tpr/<curso>/ (la lista de palabras de cada semana y edad).
 - [x] De 2 a 6 años ninguna palabra centro se repite entre escenas ni entre edades: las 44 escenas que repetían la de otra edad llevan ahora una palabra de su propia edad y semana, unida a la anterior con una conexión, con su pregunta de tocar y su paso de Lúa en tres lenguas
   Evidencia: Código: tools/escenas/curso_*.py y dialogo_curso_*.py. Gate: tools/check_escenas.py falla si una palabra centro se repite (44 fallos con las escenas viejas, verde con las nuevas).
-- [ ] Las listas de palabras de cada semana de 2 a 6 años siguen el plan por edad de Frank y la lista de Cambridge, sin palabras sueltas ni de otra edad
-  > Abierto (17/12/2026): apuntado en docs/DEFECTOS_ABIERTOS.md; falta que Frank diga por qué edad se empieza.
+- [x] Las listas de palabras de cada semana de 2 a 6 años siguen el plan por edad de Frank y la lista de Cambridge, sin palabras sueltas ni de otra edad · evidencia: tools/check_curriculo.py, tools/reordenar_tpr_inplace.py, tools/check_escenas.py, test/data/tpr_3569_todas_test.dart
+  > Cerrado el 25/12/2026: están las 3569 en la semana de su edad, por orden de Frank del 21/12/2026, y las 81 que estaban en una edad más baja se movieron el 22/12/2026.
 
 ## O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar
 
