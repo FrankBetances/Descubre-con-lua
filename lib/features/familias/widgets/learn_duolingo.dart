@@ -681,7 +681,7 @@ List<PasoLeccion> pasosDaEscena(
         en: w.en,
         significado: w.significado,
         lamina: w.lamina,
-        xesto: xestos[w.en.trim().toLowerCase()],
+        xesto: w.xesto ?? xestos[w.en.trim().toLowerCase()],
       );
   ({String clave, String significado})? lamina(String k) {
     final w = e.palabras[k];
@@ -702,7 +702,7 @@ List<PasoLeccion> pasosDaEscena(
     ]) {
       if (c.de != k && c.a != k) continue;
       final con = e.palabras[c.de == k ? c.a : c.de];
-      final texto = c.enTexto(e, lang);
+      final texto = c.enTexto(lang);
       if (con != null && texto != null) return (texto: texto, con: con);
     }
     return null;
@@ -746,7 +746,7 @@ List<PasoLeccion> pasosDaEscena(
           titulo: isGl
               ? 'Escoita e repite con xesto'
               : 'Escucha y repite con gesto',
-          texto: xestos[w.en.trim().toLowerCase()]?.resolve(lang) ?? '',
+          texto: peza(w).xesto?.resolve(lang) ?? '',
           peza: peza(w),
           conexion: conexion(k),
         ),

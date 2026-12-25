@@ -199,7 +199,8 @@ class DailySessionBuilder {
     final centroEscena = escena?.palabras[escena.centro];
     if (centroEscena != null) {
       usedIds.add(centroEscena.id);
-      final tpr = tprDe(centroEscena.id);
+      final banco = tprDe(centroEscena.id);
+      final tpr = banco == null ? null : centroEscena.noSeuSentido(banco);
       newEntries.add(
           (item: tpr?.toWordItem() ?? centroEscena.toWordItem(), tpr: tpr));
       for (final p in escena!.palabras.values) {

@@ -69,14 +69,14 @@
         {
           "id": "3_4.setembro.s1.wave",
           "en": "Wave",
-          "gl": "Acenar",
-          "es": "Saludar con la mano",
+          "gl": "Onda",
+          "es": "Ola",
           "category": "verb",
           "tprAction": {
-            "gl": "Mover a man dun lado a outro para saudar",
-            "es": "Mover la mano de un lado a otro para saludar"
+            "gl": "Mover os brazos coma unha onda do mar",
+            "es": "Mover los brazos como una ola del mar"
           },
-          "lamina": "pal_wave",
+          "lamina": "pal_sentido_ola",
           "steam_pillar": "core_language",
           "curriculum_block": "tpr_verb",
           "semantic_field": "movement_tpr",

@@ -8075,7 +8075,7 @@
      "clave": "score",
      "id": "4_5.outubro.s2.score",
      "en": "Score",
-     "lamina": "pal_cur_score",
+     "lamina": "pal_sentido_marcar",
      "significado": {
       "gl": "Marcar",
       "es": "Marcar"
@@ -8200,7 +8200,7 @@
        "en": "Score",
        "gl": "Marcar",
        "es": "Marcar",
-       "lamina": "pal_cur_score"
+       "lamina": "pal_sentido_marcar"
       },
       {
        "en": "Fox",
@@ -26548,6 +26548,10 @@
      "significado": {
       "gl": "Ir",
       "es": "Ir"
+     },
+     "xesto": {
+      "gl": "Dar un paso adiante ao escoitar a palabra",
+      "es": "Dar un paso adelante al oír la palabra"
      }
     },
     "hail a taxi": {
@@ -31225,22 +31229,22 @@
      "de": "turn",
      "tipo": "accion",
      "a": "wait",
-     "es": "Antes de girar la ruleta, toca esperar.",
-     "gl": "Antes de xirar a roleta, toca agardar."
+     "es": "Esperamos hasta que llegue nuestro turno.",
+     "gl": "Agardamos ata que chegue a nosa quenda."
     },
     {
      "de": "friend",
      "tipo": "accion",
      "a": "turn",
-     "es": "Tu amigo y tú podéis girar de la mano.",
-     "gl": "O teu amigo e ti podedes xirar da man."
+     "es": "Tu amigo y tú jugáis respetando el turno.",
+     "gl": "O teu amigo e ti xogades respectando a quenda."
     },
     {
      "de": "ball",
      "tipo": "accion",
      "a": "turn",
-     "es": "Mira la pelota girar por el suelo.",
-     "gl": "Mira a pelota xirar polo chan."
+     "es": "La pelota pasa de mano en mano, turno a turno.",
+     "gl": "A pelota pasa de man en man, quenda a quenda."
     },
     {
      "de": "win",
@@ -31253,8 +31257,8 @@
      "de": "speaking turn",
      "tipo": "con",
      "a": "turn",
-     "es": "El turno de palabra va a girar por el corro.",
-     "gl": "A quenda de palabra vai xirar polo corro."
+     "es": "El turno de palabra es un turno para hablar.",
+     "gl": "A quenda de palabra é unha quenda para falar."
     },
     {
      "de": "speaking turn",
@@ -32247,10 +32251,14 @@
      "clave": "turn",
      "id": "3_4.outubro.s1.turn",
      "en": "Turn",
-     "lamina": "pal_turn",
+     "lamina": "pal_take_turns",
      "significado": {
-      "gl": "Xirar",
-      "es": "Girar"
+      "gl": "Quenda",
+      "es": "Turno"
+     },
+     "xesto": {
+      "gl": "Sinalarse un mesmo e despois o compañeiro",
+      "es": "Señalarse a uno mismo y después al compañero"
      }
     },
     "turn order": {
@@ -32455,9 +32463,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       },
       {
        "en": "King",
@@ -33719,10 +33727,14 @@
      "clave": "turn",
      "id": "3_4.outubro.s1.turn",
      "en": "Turn",
-     "lamina": "pal_turn",
+     "lamina": "pal_take_turns",
      "significado": {
-      "gl": "Xirar",
-      "es": "Girar"
+      "gl": "Quenda",
+      "es": "Turno"
+     },
+     "xesto": {
+      "gl": "Sinalarse un mesmo e despois o compañeiro",
+      "es": "Señalarse a uno mismo y después al compañero"
      }
     },
     "voice": {
@@ -33877,9 +33889,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       },
       {
        "en": "Dog",
@@ -35173,7 +35185,7 @@
      "clave": "sugar",
      "id": "4_5.marzo.s1.sugar",
      "en": "Sugar",
-     "lamina": "pal_cur_sugar",
+     "lamina": "pal_sentido_azucre",
      "significado": {
       "gl": "Azucre",
       "es": "Azúcar"
@@ -35280,7 +35292,7 @@
        "en": "Sugar",
        "gl": "Azucre",
        "es": "Azúcar",
-       "lamina": "pal_cur_sugar"
+       "lamina": "pal_sentido_azucre"
       },
       {
        "en": "Taste",
@@ -35484,7 +35496,7 @@
        "en": "Sugar",
        "gl": "Azucre",
        "es": "Azúcar",
-       "lamina": "pal_cur_sugar"
+       "lamina": "pal_sentido_azucre"
       },
       {
        "en": "Taste",
@@ -36536,7 +36548,7 @@
      "clave": "narrow",
      "id": "4_5.marzo.s2.narrow",
      "en": "Narrow",
-     "lamina": "pal_cur_narrow",
+     "lamina": "pal_sentido_estreito",
      "significado": {
       "gl": "Estreito",
       "es": "Estrecho"
@@ -36721,7 +36733,7 @@
        "en": "Narrow",
        "gl": "Estreito",
        "es": "Estrecho",
-       "lamina": "pal_cur_narrow"
+       "lamina": "pal_sentido_estreito"
       },
       {
        "en": "Elephant",
@@ -39975,8 +39987,8 @@
      "de": "island",
      "tipo": "con",
      "a": "wave",
-     "es": "Desde la isla vamos a saludar con la mano.",
-     "gl": "Desde a illa imos acenar coa man."
+     "es": "Desde la isla vamos a ver cada ola.",
+     "gl": "Desde a illa imos ver cada onda."
     },
     {
      "de": "boat trip",
@@ -41083,10 +41095,14 @@
      "clave": "wave",
      "id": "3_4.setembro.s1.wave",
      "en": "Wave",
-     "lamina": "pal_wave",
+     "lamina": "pal_sentido_ola",
      "significado": {
-      "gl": "Acenar",
-      "es": "Saludar con la mano"
+      "gl": "Onda",
+      "es": "Ola"
+     },
+     "xesto": {
+      "gl": "Mover os brazos coma unha onda do mar",
+      "es": "Mover los brazos como una ola del mar"
      }
     },
     "we walk on the path so the plants can grow": {
@@ -41170,9 +41186,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       }
      ],
      "rutinas": {
@@ -41263,9 +41279,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       }
      ],
      "rutinas": {
@@ -45723,15 +45739,15 @@
      "de": "stone",
      "tipo": "accion",
      "a": "sink",
-     "es": "En el lavabo la piedra baja al fondo.",
-     "gl": "No lavabo a pedra vai ao fondo."
+     "es": "La piedra baja y se hunde en el agua.",
+     "gl": "A pedra baixa e afúndese na auga."
     },
     {
      "de": "float",
      "tipo": "contrario",
      "a": "sink",
-     "es": "En el lavabo vemos qué cosas pueden flotar.",
-     "gl": "No lavabo vemos que cousas poden flotar."
+     "es": "Unas cosas pueden flotar y otras hundirse.",
+     "gl": "Unhas cousas poden flotar e outras afundirse."
     },
     {
      "de": "stone",
@@ -46079,8 +46095,8 @@
        "de": "shake dry",
        "tipo": "accion",
        "a": "water",
-       "es": "Tienes agua en las manos: toca sacudir para secar en el lavabo.",
-       "gl": "Tes auga nas mans: toca sacudir para secar no lavabo."
+       "es": "Tienes agua en las manos: toca sacudirlas sobre la toalla.",
+       "gl": "Tes auga nas mans: toca sacudilas sobre a toalla."
       }
      ],
      "cadena": [
@@ -46096,9 +46112,9 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "Your hands are full of water, so shake dry over the sink. Ready?",
-       "es": "Tienes agua en las manos: toca sacudir para secar en el lavabo. ¿Listo?",
-       "gl": "Tes auga nas mans: toca sacudir para secar no lavabo. Listo?",
+       "en": "Your hands are full of water, so shake dry over the towel. Ready?",
+       "es": "Tienes agua en las manos: toca sacudirlas sobre la toalla. ¿Listo?",
+       "gl": "Tes auga nas mans: toca sacudilas sobre a toalla. Listo?",
        "palabras": [
         "shake dry",
         "water"
@@ -46795,10 +46811,14 @@
      "clave": "sink",
      "id": "3_4.maio.s1.sink",
      "en": "Sink",
-     "lamina": "pal_sink",
+     "lamina": "pal_sentido_afundirse",
      "significado": {
-      "gl": "Lavabo",
-      "es": "Lavabo"
+      "gl": "Afundirse",
+      "es": "Hundirse"
+     },
+     "xesto": {
+      "gl": "Agacharse amodiño ata o chan",
+      "es": "Agacharse despacio hasta el suelo"
      }
     },
     "sink down": {
@@ -46926,9 +46946,9 @@
       },
       {
        "en": "Sink",
-       "gl": "Lavabo",
-       "es": "Lavabo",
-       "lamina": "pal_sink"
+       "gl": "Afundirse",
+       "es": "Hundirse",
+       "lamina": "pal_sentido_afundirse"
       },
       {
        "en": "Stone",
@@ -47019,9 +47039,9 @@
       },
       {
        "en": "Sink",
-       "gl": "Lavabo",
-       "es": "Lavabo",
-       "lamina": "pal_sink"
+       "gl": "Afundirse",
+       "es": "Hundirse",
+       "lamina": "pal_sentido_afundirse"
       },
       {
        "en": "Stone",
@@ -47258,8 +47278,8 @@
      "de": "pour",
      "tipo": "con",
      "a": "wave",
-     "es": "Vamos a echar agua y saludar con la mano.",
-     "gl": "Imos verter auga e acenar coa man."
+     "es": "Al echar agua en la bañera hacemos una ola.",
+     "gl": "Ao verter auga na bañeira facemos unha onda."
     },
     {
      "de": "pour",
@@ -48281,10 +48301,14 @@
      "clave": "wave",
      "id": "3_4.setembro.s1.wave",
      "en": "Wave",
-     "lamina": "pal_wave",
+     "lamina": "pal_sentido_ola",
      "significado": {
-      "gl": "Acenar",
-      "es": "Saludar con la mano"
+      "gl": "Onda",
+      "es": "Ola"
+     },
+     "xesto": {
+      "gl": "Mover os brazos coma unha onda do mar",
+      "es": "Mover los brazos como una ola del mar"
      }
     },
     "wet": {
@@ -48346,9 +48370,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       },
       {
        "en": "Splash",
@@ -50101,8 +50125,8 @@
      "de": "wave",
      "tipo": "lugar",
      "a": "sea",
-     "es": "Vamos a saludar con la mano al mar.",
-     "gl": "Imos acenar coa man ao mar."
+     "es": "En el mar las olas van y vienen.",
+     "gl": "No mar as ondas van e veñen."
     },
     {
      "de": "sea urchin",
@@ -51183,10 +51207,14 @@
      "clave": "wave",
      "id": "3_4.setembro.s1.wave",
      "en": "Wave",
-     "lamina": "pal_wave",
+     "lamina": "pal_sentido_ola",
      "significado": {
-      "gl": "Acenar",
-      "es": "Saludar con la mano"
+      "gl": "Onda",
+      "es": "Ola"
+     },
+     "xesto": {
+      "gl": "Mover os brazos coma unha onda do mar",
+      "es": "Mover los brazos como una ola del mar"
      }
     },
     "where does the river go": {
@@ -51335,9 +51363,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       },
       {
        "en": "Sea",

@@ -1222,13 +1222,13 @@
    "revisado": true
   },
   "away": {
-   "clave": "pal_cur_away",
-   "orixe": "banco",
-   "porque": "Fluent «Card file box»: enseña «away» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Card file box/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_gardar",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_gardar.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "baa": {
@@ -4052,13 +4052,13 @@
    "revisado": true
   },
   "brush": {
-   "clave": "pal_brush",
-   "orixe": "composta",
-   "porque": "Pincel de pintura limpio en primer plano.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_3_4.py#brush",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_hairbrush",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_hairbrush.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "brush head": {
@@ -5563,13 +5563,13 @@
    "revisado": true
   },
   "cave": {
-   "clave": "pal_cur_cave",
-   "orixe": "banco",
-   "porque": "Fluent «Mountain»: enseña «cave» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Mountain/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_cova",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_cova.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "ceiling": {
@@ -6833,12 +6833,12 @@
    "revisado": true
   },
   "clothes peg": {
-   "clave": "pal_clothes_peg",
-   "orixe": "nova",
-   "porque": "Pinza naranja abierta y sujeta sobre la cuerda de tender.",
+   "clave": "pal_sentido_pinza",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#clothes_peg",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_pinza.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -6913,13 +6913,13 @@
    "revisado": true
   },
   "coast": {
-   "clave": "pal_cur_coast",
-   "orixe": "banco",
-   "porque": "Fluent «Desert island»: enseña «coast» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Desert island/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_costa",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_costa.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "coat": {
@@ -7643,13 +7643,13 @@
    "revisado": true
   },
   "cooker": {
-   "clave": "pal_cur_cooker",
-   "orixe": "banco",
-   "porque": "Fluent «Cooking»: enseña «cooker» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Cooking/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_cocina",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_cocina.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "cool": {
@@ -8603,13 +8603,13 @@
    "revisado": true
   },
   "cupboard": {
-   "clave": "pal_cur_cupboard",
-   "orixe": "banco",
-   "porque": "Fluent «File cabinet»: enseña «cupboard» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/File cabinet/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_armario",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_armario.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "curious": {
@@ -15623,13 +15623,13 @@
    "revisado": true
   },
   "ground": {
-   "clave": "pal_cur_ground",
-   "orixe": "banco",
-   "porque": "Fluent «Brick»: enseña «ground» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Brick/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_chan",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_chan.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "group": {
@@ -17423,13 +17423,13 @@
    "revisado": true
   },
   "high": {
-   "clave": "pal_high",
-   "orixe": "composta",
-   "porque": "Notas musicales arriba y flecha hacia lo agudo/alto.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_3_4.py#high",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_alto",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_alto.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "high chair": {
@@ -25384,13 +25384,13 @@
    "revisado": true
   },
   "narrow": {
-   "clave": "pal_cur_narrow",
-   "orixe": "banco",
-   "porque": "Fluent «Straight ruler»: enseña «narrow» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Straight ruler/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_estreito",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_estreito.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "narrow street": {
@@ -26094,11 +26094,11 @@
    "revisado": true
   },
   "number line": {
-   "clave": "pal_xesto_number_line",
-   "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Caminar por una línea contando», con lo que nombra la palabra.",
+   "clave": "pal_sentido_recta",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_number_line",
+   "asset": "assets/brand/laminas/pal_sentido_recta.json",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -26264,11 +26264,11 @@
    "revisado": true
   },
   "odd": {
-   "clave": "pal_xesto_odd",
-   "orixe": "nova",
-   "porque": "Dibuja el gesto de su acción TPR, «Enseñar tres dedos», con lo que nombra la palabra.",
+   "clave": "pal_sentido_impar",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_palabras.py#xesto_odd",
+   "asset": "assets/brand/laminas/pal_sentido_impar.json",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -26324,13 +26324,13 @@
    "revisado": true
   },
   "old days": {
-   "clave": "pal_cur_old_days",
-   "orixe": "banco",
-   "porque": "Fluent «Old key»: enseña «old days» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Old key/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_antigamente",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_antigamente.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "old macdonald had a farm": {
@@ -27074,13 +27074,13 @@
    "revisado": true
   },
   "oven": {
-   "clave": "pal_cur_oven",
-   "orixe": "banco",
-   "porque": "Fluent «Cooking»: enseña «oven» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Cooking/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_horno",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_horno.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "over or under": {
@@ -27654,13 +27654,13 @@
    "revisado": true
   },
   "passenger": {
-   "clave": "pal_cur_passenger",
-   "orixe": "banco",
-   "porque": "Fluent «Seat»: enseña «passenger» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Seat/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_pasaxeiro",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_pasaxeiro.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "passport": {
@@ -29174,13 +29174,13 @@
    "revisado": true
   },
   "pool": {
-   "clave": "pal_cur_pool",
-   "orixe": "banco",
-   "porque": "Fluent «Water wave»: enseña «pool» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Water wave/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_piscina",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_piscina.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "pop": {
@@ -29594,13 +29594,13 @@
    "revisado": true
   },
   "primary": {
-   "clave": "pal_cur_primary",
-   "orixe": "banco",
-   "porque": "Fluent «Notebook»: enseña «primary» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Notebook/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_primaria",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_primaria.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "primary colours": {
@@ -30074,13 +30074,13 @@
    "revisado": true
   },
   "put": {
-   "clave": "pal_cur_put",
-   "orixe": "banco",
-   "porque": "Fluent «Package»: enseña «put» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Package/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_por",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_por.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "put a rough leaf in the ring": {
@@ -31974,13 +31974,13 @@
    "revisado": true
   },
   "river": {
-   "clave": "pal_cur_river",
-   "orixe": "banco",
-   "porque": "Fluent «Water wave»: enseña «river» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Water wave/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_rio",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_rio.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "river bank": {
@@ -33124,13 +33124,13 @@
    "revisado": true
   },
   "sailing ship": {
-   "clave": "pal_sailing_ship",
-   "orixe": "composta",
-   "porque": "Barco grande surcando el océano con balanceo suave.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#sailing_ship",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_veleiro",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_veleiro.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sailor": {
@@ -33354,13 +33354,13 @@
    "revisado": true
   },
   "save": {
-   "clave": "pal_cur_save",
-   "orixe": "banco",
-   "porque": "Fluent «Money bag»: enseña «save» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Money bag/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_aforrar",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_aforrar.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "save water": {
@@ -33594,13 +33594,13 @@
    "revisado": true
   },
   "score": {
-   "clave": "pal_cur_score",
-   "orixe": "banco",
-   "porque": "Fluent «Goal net»: enseña «score» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Goal net/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_marcar",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_marcar.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "scoreboard": {
@@ -35044,12 +35044,12 @@
    "revisado": true
   },
   "short": {
-   "clave": "pal_short",
-   "orixe": "nova",
-   "porque": "Comparación entre figura alta y figura agachada bajita.",
+   "clave": "pal_sentido_curto",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#short",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_curto.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },
@@ -35574,13 +35574,13 @@
    "revisado": true
   },
   "sink": {
-   "clave": "pal_sink",
-   "orixe": "composta",
-   "porque": "Lavabo con grifo y niño inclinándose hacia él para lavarse.",
-   "fuente": "composta",
-   "asset": "tools/gen_laminas_tpr.py#sink",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_afundirse",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_afundirse.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sink down": {
@@ -35805,13 +35805,13 @@
    "revisado": true
   },
   "skirt": {
-   "clave": "pal_cur_skirt",
-   "orixe": "banco",
-   "porque": "Fluent «Dress»: enseña «skirt» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Dress/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_saia",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_saia.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sky": {
@@ -39477,13 +39477,13 @@
    "revisado": true
   },
   "sugar": {
-   "clave": "pal_cur_sugar",
-   "orixe": "banco",
-   "porque": "Fluent «Candy»: enseña «sugar» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Candy/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_azucre",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_azucre.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sugary": {
@@ -39997,13 +39997,13 @@
    "revisado": true
   },
   "sweater": {
-   "clave": "pal_cur_sweater",
-   "orixe": "banco",
-   "porque": "Fluent «Coat»: enseña «sweater» o su gesto (currículo 2-6, O-20261217-7).",
-   "fuente": "fluent-flat",
-   "asset": "fluentui-emoji:assets/Coat/Flat",
-   "sha": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
-   "licencia": "MIT",
+   "clave": "pal_sentido_xersei",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
+   "fuente": "propia",
+   "asset": "assets/brand/laminas/pal_sentido_xersei.json",
+   "sha": "1973cc64",
+   "licencia": "Propia",
    "revisado": true
   },
   "sweep": {
@@ -47037,12 +47037,12 @@
    "revisado": true
   },
   "wave": {
-   "clave": "pal_wave",
-   "orixe": "nova",
-   "porque": "Niño levantando y agitando su mano de un lado a otro para saludar.",
+   "clave": "pal_sentido_ola",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_tpr.py#wave",
-   "sha": "6be3d38b",
+   "asset": "assets/brand/laminas/pal_sentido_ola.json",
+   "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
   },

@@ -96,6 +96,33 @@ class TprWord {
           visemeSequence: _visemeSequence,
         );
 
+  /// La misma palabra con el sentido que fija una escena (O-20261224-1).
+  TprWord conSentido({
+    required String gl,
+    required String es,
+    required String? lamina,
+    required LocalizedString tprAction,
+  }) =>
+      TprWord(
+        id: id,
+        en: en,
+        gl: gl,
+        es: es,
+        tprAction: tprAction,
+        category: category,
+        lamina: lamina,
+        volve: volve,
+        steamPillar: steamPillar,
+        curriculumBlock: curriculumBlock,
+        semanticField: semanticField,
+        importancia: importancia,
+        nivel: nivel,
+        curriculumOrder: curriculumOrder,
+        phoneticEs: _phoneticEs,
+        phoneticGl: _phoneticGl,
+        visemeSequence: _visemeSequence,
+      );
+
   bool get esPrioritaria => nivel == 'prioritaria';
   bool get esFrecuente => nivel == 'frecuente';
   bool get esComplementaria => nivel == 'complementaria';

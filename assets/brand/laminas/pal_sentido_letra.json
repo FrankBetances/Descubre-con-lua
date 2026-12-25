@@ -1,0 +1,39 @@
+{
+ "vb": 160,
+ "vh": 100,
+ "nota": "Una letra A muy grande en una tarjeta. Sen texto.",
+ "formas": [
+  {
+   "t": "rrect",
+   "x": 0,
+   "y": 0,
+   "w": 160,
+   "h": 100,
+   "r": 0,
+   "f": "#dbeafe"
+  },
+  {
+   "t": "rrect",
+   "x": 40,
+   "y": 6,
+   "w": 80,
+   "h": 88,
+   "r": 10,
+   "f": "#ffffff",
+   "s": "#1e3a8a",
+   "sw": 4
+  },
+  {
+   "t": "ruta",
+   "d": "M57 80 L80 20 L103 80",
+   "s": "#e11d48",
+   "sw": 11
+  },
+  {
+   "t": "ruta",
+   "d": "M67 58 L93 58",
+   "s": "#e11d48",
+   "sw": 10
+  }
+ ]
+}

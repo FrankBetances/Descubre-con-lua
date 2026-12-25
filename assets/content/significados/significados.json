@@ -1426,8 +1426,8 @@
    "es": "¡Brrr, qué frío! ¿Puedes temblar como el petirrojo?"
   },
   "Brush": {
-   "gl": "Pincel",
-   "es": "Pincel"
+   "gl": "Cepillo",
+   "es": "Cepillo"
   },
   "Brush head": {
    "gl": "Cabeza do cepillo",
@@ -5618,8 +5618,8 @@
    "es": "¿Esconderse? ¡Detrás del árbol!"
   },
   "High": {
-   "gl": "Agudo, aguda",
-   "es": "Agudo, aguda"
+   "gl": "Alto, alta",
+   "es": "Alto, alta"
   },
   "High chair": {
    "gl": "Trona",
@@ -7939,7 +7939,7 @@
   },
   "Middle": {
    "gl": "Medio",
-   "es": "Mitad"
+   "es": "Medio"
   },
   "Mild": {
    "gl": "Suave",
@@ -10750,8 +10750,8 @@
    "es": "La lluvia que cantaba una canción"
   },
   "Sink": {
-   "gl": "Lavabo",
-   "es": "Lavabo"
+   "gl": "Afundirse",
+   "es": "Hundirse"
   },
   "Sit": {
    "gl": "Sentar",
@@ -36486,8 +36486,8 @@
    "es": "Tambor: tamborilear. Toca: tamborilear."
   },
   "Brush and towel go together. Touch the brush.": {
-   "gl": "Pincel e toalla van xuntos. Toca: pincel.",
-   "es": "Pincel y toalla van juntos. Toca: pincel."
+   "gl": "Cepillo e toalla van xuntos. Toca: cepillo.",
+   "es": "Cepillo y toalla van juntos. Toca: cepillo."
   },
   "Soft and towel go together. Touch soft.": {
    "gl": "Suave e toalla van xuntos. Toca: suave.",
@@ -36570,16 +36570,16 @@
    "es": "Barco y mar van juntos. Toca: barco."
   },
   "Wave and sea go together. Touch wave.": {
-   "gl": "Acenar e mar van xuntos. Toca: acenar.",
-   "es": "Saludar con la mano y mar van juntos. Toca: saludar con la mano."
+   "gl": "Onda e mar van xuntos. Toca: onda.",
+   "es": "Ola y mar van juntos. Toca: ola."
   },
   "Sun and sea go together. Touch the sun.": {
    "gl": "Sol e mar van xuntos. Toca: sol.",
    "es": "Sol y mar van juntos. Toca: sol."
   },
   "Look at the sea. Now touch wave.": {
-   "gl": "Mira: mar. Agora toca: acenar.",
-   "es": "Mira: mar. Ahora toca: saludar con la mano."
+   "gl": "Mira: mar. Agora toca: onda.",
+   "es": "Mira: mar. Ahora toca: ola."
   },
   "Water and fish go together. Touch the water.": {
    "gl": "Auga e peixe van xuntos. Toca: auga.",
@@ -50546,8 +50546,8 @@
    "es": "Piernas temblorosas"
   },
   "Go": {
-   "gl": "Ir",
-   "es": "Ir"
+   "gl": "Xa!",
+   "es": "¡Ya!"
   },
   "Around": {
    "gl": "Arredor",
@@ -52110,8 +52110,8 @@
    "es": "Sonreír"
   },
   "Wave": {
-   "gl": "Acenar",
-   "es": "Saludar con la mano"
+   "gl": "Onda",
+   "es": "Ola"
   },
   "New": {
    "gl": "Novo, nova",
@@ -54030,8 +54030,8 @@
    "es": "Oler la fruta"
   },
   "Short": {
-   "gl": "Baixo, baixa",
-   "es": "Bajo, baja"
+   "gl": "Curto, curta",
+   "es": "Corto, corta"
   },
   "Flat": {
    "gl": "Plano, plana",
@@ -58550,8 +58550,8 @@
    "es": "Elegir juntos"
   },
   "Plan": {
-   "gl": "Plano",
-   "es": "Plano"
+   "gl": "Plan",
+   "es": "Plan"
   },
   "Majority": {
    "gl": "Maioría",
@@ -82122,12 +82122,12 @@
    "es": "Después de la lluvia sale el sol caliente. ¿Dónde está el sol?"
   },
   "We had one little idea, and then we made a plan. Which one is the idea?": {
-   "gl": "Primeiro saíu unha pequena idea e despois o plano. Cal é a idea?",
-   "es": "Primero salió una pequeña idea y después el plano. ¿Cuál es la idea?"
+   "gl": "Primeiro saíu unha pequena idea e despois o plan. Cal é a idea?",
+   "es": "Primero salió una pequeña idea y después el plan. ¿Cuál es la idea?"
   },
   "You will draw the plan with a friend, and then paint. Can you find the plan?": {
-   "gl": "Vas debuxar o plano cun amigo e despois pintar. Atopas o plano?",
-   "es": "Vas a dibujar el plano con un amigo y después a pintar. ¿Encuentras el plano?"
+   "gl": "Vas debuxar o plan cun amigo e despois pintar. Atopas o plan?",
+   "es": "Vas a dibujar el plan con un amigo y después a pintar. ¿Encuentras el plan?"
   },
   "The box was heavy, so your team came to help. Who came to help?": {
    "gl": "A caixa pesaba e o teu equipo quixo axudar. Quen veu axudar?",
@@ -83440,6 +83440,62 @@
   "Nod": {
    "gl": "Asentir",
    "es": "Asentir"
+  },
+  "Wave and sea go together. Touch the wave.": {
+   "gl": "Onda e mar van xuntos. Toca: onda.",
+   "es": "Ola y mar van juntos. Toca: ola."
+  },
+  "Look at the sea. Now touch the wave.": {
+   "gl": "Mira: mar. Agora toca: onda.",
+   "es": "Mira: mar. Ahora toca: ola."
+  },
+  "A slow walk is not a run. Walk slowly!": {
+   "gl": "Andar lento non é correr. Anda moi lento!",
+   "es": "Andar lento no es correr. ¡Anda muy lento!"
+  },
+  "Green card up: ready, go! Show it!": {
+   "gl": "Coa tarxeta verde, preparados, xa! Ensínaa!",
+   "es": "Con la tarjeta verde, preparados, ¡ya! ¡Enséñala!"
+  },
+  "In this game we turn and turn. Turn around!": {
+   "gl": "Neste xogo damos voltas e voltas. Xira sobre ti!",
+   "es": "En este juego damos vueltas y vueltas. ¡Gira sobre ti!"
+  },
+  "Look before and after you turn. What do you see?": {
+   "gl": "Mira antes e despois de xirar. Que ves?",
+   "es": "Mira antes y después de girar. ¿Qué ves?"
+  },
+  "Short arms in, long arms out. Draw a short line in the air!": {
+   "gl": "Brazos curtos dentro, brazos longos fóra. Debuxa no aire unha liña curta!",
+   "es": "Brazos cortos dentro, brazos largos fuera. ¡Dibuja en el aire una línea corta!"
+  },
+  "A letter has many words. Find the letter.": {
+   "gl": "Unha carta leva moitas palabras. Busca a carta.",
+   "es": "Una carta lleva muchas palabras. Busca la carta."
+  },
+  "Hello, sea, you are big like the ocean! Open your arms wide!": {
+   "gl": "Ola, mar, grande coma o océano! Abre moito os brazos!",
+   "es": "¡Hola, mar, grande como el océano! ¡Abre mucho los brazos!"
+  },
+  "Your hands are full of water, so shake dry over the towel. Ready?": {
+   "gl": "Tes auga nas mans: toca sacudilas sobre a toalla. Listo?",
+   "es": "Tienes agua en las manos: toca sacudirlas sobre la toalla. ¿Listo?"
+  },
+  "In the square, the brush is between the cup and paper. Show me!": {
+   "gl": "Na praza, o pincel está entre o vaso e o papel. Ensínamo!",
+   "es": "En la plaza, el pincel está entre el vaso y el papel. ¡Enséñamelo!"
+  },
+  "When you feel proud, you sing high: la! Who is proud?": {
+   "gl": "Cando estás orgulloso, cantas ben agudo: la! Quen está orgulloso?",
+   "es": "Cuando estás orgulloso, cantas bien agudo: ¡la! ¿Quién está orgulloso?"
+  },
+  "You have grown so much, and you can still sing high. Try it!": {
+   "gl": "Medraches moito, e aínda sabes cantar agudo. Proba!",
+   "es": "Has crecido mucho, y todavía sabes cantar agudo. ¡Prueba!"
+  },
+  "A short line then, a long line now: we have grown so much in five years! Stand tall!": {
+   "gl": "Antes unha liña curta, agora unha liña longa: medramos moito en cinco anos! Ponte ben alto!",
+   "es": "Antes una línea corta, ahora una línea larga: ¡hemos crecido mucho en cinco años! ¡Ponte bien alto!"
   }
  }
 }

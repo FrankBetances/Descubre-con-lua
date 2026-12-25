@@ -2348,7 +2348,7 @@
      "clave": "pool",
      "id": "2_3.maio.s3.pool",
      "en": "Pool",
-     "lamina": "pal_cur_pool",
+     "lamina": "pal_sentido_piscina",
      "significado": {
       "gl": "Piscina",
       "es": "Piscina"
@@ -2392,6 +2392,10 @@
      "significado": {
       "gl": "Lavabo",
       "es": "Lavabo"
+     },
+     "xesto": {
+      "gl": "Inclinarse sobre un lavabo imaxinario",
+      "es": "Inclinarse sobre un lavabo imaginario"
      }
     },
     "sit": {
@@ -2676,7 +2680,7 @@
        "en": "Pool",
        "gl": "Piscina",
        "es": "Piscina",
-       "lamina": "pal_cur_pool"
+       "lamina": "pal_sentido_piscina"
       },
       {
        "en": "Drink",
@@ -3684,7 +3688,7 @@
      "clave": "coast",
      "id": "2_3.xuno.s1.coast",
      "en": "Coast",
-     "lamina": "pal_cur_coast",
+     "lamina": "pal_sentido_costa",
      "significado": {
       "gl": "Costa",
       "es": "Costa"
@@ -3874,7 +3878,7 @@
      "clave": "river",
      "id": "2_3.xuno.s1.river",
      "en": "River",
-     "lamina": "pal_cur_river",
+     "lamina": "pal_sentido_rio",
      "significado": {
       "gl": "Río",
       "es": "Río"
@@ -4196,7 +4200,7 @@
        "en": "River",
        "gl": "Río",
        "es": "Río",
-       "lamina": "pal_cur_river"
+       "lamina": "pal_sentido_rio"
       },
       {
        "en": "Flag",
@@ -4208,7 +4212,7 @@
        "en": "Coast",
        "gl": "Costa",
        "es": "Costa",
-       "lamina": "pal_cur_coast"
+       "lamina": "pal_sentido_costa"
       },
       {
        "en": "Beach",
@@ -4459,8 +4463,8 @@
      "de": "game",
      "tipo": "necesita",
      "a": "turn",
-     "es": "En este juego esperamos el turno.",
-     "gl": "Neste xogo agardamos a quenda."
+     "es": "En este juego damos vueltas y vueltas.",
+     "gl": "Neste xogo damos voltas e voltas."
     },
     {
      "de": "share",
@@ -4548,9 +4552,9 @@
    "cadena": [
     {
      "tipo": "cuerpo",
-     "en": "In this game we wait for our turn. Turn around!",
-     "es": "En este juego esperamos el turno. ¡Gira sobre ti!",
-     "gl": "Neste xogo agardamos a quenda. Xira sobre ti!",
+     "en": "In this game we turn and turn. Turn around!",
+     "es": "En este juego damos vueltas y vueltas. ¡Gira sobre ti!",
+     "gl": "Neste xogo damos voltas e voltas. Xira sobre ti!",
      "palabras": [
       "turn",
       "game"
@@ -4844,8 +4848,8 @@
        "de": "before and after",
        "tipo": "accion",
        "a": "turn",
-       "es": "Antes y después de tu turno, esperas.",
-       "gl": "Antes e despois da túa quenda, esperas."
+       "es": "Mira antes y después de girar.",
+       "gl": "Mira antes e despois de xirar."
       }
      ],
      "cadena": [
@@ -4891,9 +4895,9 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "Before and after your turn, you wait. Who goes now?",
-       "es": "Antes y después de tu turno, esperas. ¿Quién va?",
-       "gl": "Antes e despois da túa quenda, esperas. Quen vai?",
+       "en": "Look before and after you turn. What do you see?",
+       "es": "Mira antes y después de girar. ¿Qué ves?",
+       "gl": "Mira antes e despois de xirar. Que ves?",
        "palabras": [
         "before and after",
         "turn"
@@ -5515,9 +5519,9 @@
    },
    "capas": {
     "nucleo": {
-     "gl": "Escena «Xogamos xuntos»: todo xira arredor de «Turn» (Game, Share, Help, Blocks, Ball e Big). Pregúntalle: «In this game we wait for our turn. Turn around!»",
-     "es": "Escena «Jugamos juntos»: todo gira alrededor de «Turn» (Game, Share, Help, Blocks, Ball y Big). Pregúntale: «In this game we wait for our turn. Turn around!»",
-     "en": "In this game we wait for our turn. Turn around!",
+     "gl": "Escena «Xogamos xuntos»: todo xira arredor de «Turn» (Game, Share, Help, Blocks, Ball e Big). Pregúntalle: «In this game we turn and turn. Turn around!»",
+     "es": "Escena «Jugamos juntos»: todo gira alrededor de «Turn» (Game, Share, Help, Blocks, Ball y Big). Pregúntale: «In this game we turn and turn. Turn around!»",
+     "en": "In this game we turn and turn. Turn around!",
      "pezas": [
       {
        "en": "Turn",
@@ -5564,12 +5568,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Xogamos xuntos» · núcleo): \"In this game we wait for our turn. Turn around!\", mentres botas a auga.",
-       "es": "En el baño (escena «Jugamos juntos» · núcleo): \"In this game we wait for our turn. Turn around!\", mientras echas el agua.",
-       "en": "In this game we wait for our turn. Turn around!",
+       "gl": "No baño (escena «Xogamos xuntos» · núcleo): \"In this game we turn and turn. Turn around!\", mentres botas a auga.",
+       "es": "En el baño (escena «Jugamos juntos» · núcleo): \"In this game we turn and turn. Turn around!\", mientras echas el agua.",
+       "en": "In this game we turn and turn. Turn around!",
        "xesto": {
-        "gl": "Neste xogo agardamos a quenda. Xira sobre ti!",
-        "es": "En este juego esperamos el turno. ¡Gira sobre ti!"
+        "gl": "Neste xogo damos voltas e voltas. Xira sobre ti!",
+        "es": "En este juego damos vueltas y vueltas. ¡Gira sobre ti!"
        }
       },
       "comida": {
@@ -17026,7 +17030,7 @@
      "clave": "sweater",
      "id": "3_4.decembro.s1.sweater",
      "en": "Sweater",
-     "lamina": "pal_cur_sweater",
+     "lamina": "pal_sentido_xersei",
      "significado": {
       "gl": "Xersei",
       "es": "Jersey"
@@ -17085,7 +17089,7 @@
        "en": "Sweater",
        "gl": "Xersei",
        "es": "Jersey",
-       "lamina": "pal_cur_sweater"
+       "lamina": "pal_sentido_xersei"
       },
       {
        "en": "Glove",
@@ -22224,7 +22228,7 @@
      "clave": "skirt",
      "id": "3_4.xaneiro.s1.skirt",
      "en": "Skirt",
-     "lamina": "pal_cur_skirt",
+     "lamina": "pal_sentido_saia",
      "significado": {
       "gl": "Saia",
       "es": "Falda"
@@ -22383,7 +22387,7 @@
        "en": "Skirt",
        "gl": "Saia",
        "es": "Falda",
-       "lamina": "pal_cur_skirt"
+       "lamina": "pal_sentido_saia"
       },
       {
        "en": "Wear",
@@ -33267,8 +33271,8 @@
      "de": "short",
      "tipo": "con",
      "a": "line",
-     "es": "Trazamos una línea y ponemos un bloque bajo.",
-     "gl": "Trazamos unha liña e poñemos un bloque baixo."
+     "es": "Trazamos una línea corta.",
+     "gl": "Trazamos unha liña curta."
     },
     {
      "de": "draw",
@@ -33340,9 +33344,9 @@
     },
     {
      "tipo": "cuerpo",
-     "en": "Short arms in, long arms out. Make yourself short!",
-     "es": "Brazos cortos dentro, brazos largos fuera. ¡Hazte bajito!",
-     "gl": "Brazos curtos dentro, brazos longos fóra. Faite baixiño!",
+     "en": "Short arms in, long arms out. Draw a short line in the air!",
+     "es": "Brazos cortos dentro, brazos largos fuera. ¡Dibuja en el aire una línea corta!",
+     "gl": "Brazos curtos dentro, brazos longos fóra. Debuxa no aire unha liña curta!",
      "palabras": [
       "short",
       "long"
@@ -34267,10 +34271,14 @@
      "clave": "short",
      "id": "3_4.outubro.s4.short",
      "en": "Short",
-     "lamina": "pal_short",
+     "lamina": "pal_sentido_curto",
      "significado": {
-      "gl": "Baixo, baixa",
-      "es": "Bajo, baja"
+      "gl": "Curto, curta",
+      "es": "Corto, corta"
+     },
+     "xesto": {
+      "gl": "Xuntar as mans deixando pouco espazo entre elas",
+      "es": "Juntar las manos dejando poco espacio entre ellas"
      }
     },
     "sniff the fruit": {
@@ -34384,9 +34392,9 @@
       },
       {
        "en": "Short",
-       "gl": "Baixo, baixa",
-       "es": "Bajo, baja",
-       "lamina": "pal_short"
+       "gl": "Curto, curta",
+       "es": "Corto, corta",
+       "lamina": "pal_sentido_curto"
       },
       {
        "en": "Draw",
@@ -34421,12 +34429,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «As formas» · núcleo): \"Short arms in, long arms out. Make yourself short!\", mentres botas a auga.",
-       "es": "En el baño (escena «Las formas» · núcleo): \"Short arms in, long arms out. Make yourself short!\", mientras echas el agua.",
-       "en": "Short arms in, long arms out. Make yourself short!",
+       "gl": "No baño (escena «As formas» · núcleo): \"Short arms in, long arms out. Draw a short line in the air!\", mentres botas a auga.",
+       "es": "En el baño (escena «Las formas» · núcleo): \"Short arms in, long arms out. Draw a short line in the air!\", mientras echas el agua.",
+       "en": "Short arms in, long arms out. Draw a short line in the air!",
        "xesto": {
-        "gl": "Brazos curtos dentro, brazos longos fóra. Faite baixiño!",
-        "es": "Brazos cortos dentro, brazos largos fuera. ¡Hazte bajito!"
+        "gl": "Brazos curtos dentro, brazos longos fóra. Debuxa no aire unha liña curta!",
+        "es": "Brazos cortos dentro, brazos largos fuera. ¡Dibuja en el aire una línea corta!"
        }
       },
       "comida": {
@@ -41585,8 +41593,8 @@
      "de": "swing",
      "tipo": "lugar",
      "a": "park",
-     "es": "En el parque hay un sitio para columpiarse.",
-     "gl": "No parque hai un sitio para randearse."
+     "es": "El columpio del parque va y viene.",
+     "gl": "A randeeira do parque vai e vén."
     },
     {
      "de": "slide",
@@ -41613,8 +41621,8 @@
      "de": "playground",
      "tipo": "con",
      "a": "swing",
-     "es": "El patio tiene un sitio para columpiarse.",
-     "gl": "O patio ten un sitio para randearse."
+     "es": "En el patio hay un columpio para jugar.",
+     "gl": "No patio hai unha randeeira para xogar."
     },
     {
      "de": "climb",
@@ -42567,8 +42575,12 @@
      "en": "Swing",
      "lamina": "pal_swing",
      "significado": {
-      "gl": "Randearse",
-      "es": "Columpiarse"
+      "gl": "Randeeira",
+      "es": "Columpio"
+     },
+     "xesto": {
+      "gl": "Balancearse adiante e atrás coma nunha randeeira",
+      "es": "Balancearse adelante y atrás como en un columpio"
      }
     },
     "tap, tap, tap": {
@@ -42644,8 +42656,8 @@
       },
       {
        "en": "Swing",
-       "gl": "Randearse",
-       "es": "Columpiarse",
+       "gl": "Randeeira",
+       "es": "Columpio",
        "lamina": "pal_swing"
       },
       {
@@ -46957,10 +46969,10 @@
     },
     {
      "de": "letter",
-     "tipo": "partes",
+     "tipo": "contiene",
      "a": "word",
-     "es": "Cada letra ayuda a formar una palabra.",
-     "gl": "Cada letra axuda a formar unha palabra."
+     "es": "Una carta lleva muchas palabras.",
+     "gl": "Unha carta leva moitas palabras."
     },
     {
      "de": "read",
@@ -47056,9 +47068,9 @@
     },
     {
      "tipo": "toca",
-     "en": "Each letter helps to make a word. Find the letter.",
-     "es": "Cada letra ayuda a formar una palabra. Busca la letra.",
-     "gl": "Cada letra axuda a formar unha palabra. Busca a letra.",
+     "en": "A letter has many words. Find the letter.",
+     "es": "Una carta lleva muchas palabras. Busca la carta.",
+     "gl": "Unha carta leva moitas palabras. Busca a carta.",
      "palabras": [
       "letter",
       "word"
@@ -48032,12 +48044,12 @@
        }
       },
       "parque": {
-       "gl": "No parque (escena «Contos e palabras» · núcleo): \"Each letter helps to make a word. Find the letter.\", ao aire libre co seu xesto.",
-       "es": "En el parque (escena «Cuentos y palabras» · núcleo): \"Each letter helps to make a word. Find the letter.\", al aire libre con su gesto.",
-       "en": "Each letter helps to make a word. Find the letter.",
+       "gl": "No parque (escena «Contos e palabras» · núcleo): \"A letter has many words. Find the letter.\", ao aire libre co seu xesto.",
+       "es": "En el parque (escena «Cuentos y palabras» · núcleo): \"A letter has many words. Find the letter.\", al aire libre con su gesto.",
+       "en": "A letter has many words. Find the letter.",
        "xesto": {
-        "gl": "Cada letra axuda a formar unha palabra. Busca a letra.",
-        "es": "Cada letra ayuda a formar una palabra. Busca la letra."
+        "gl": "Unha carta leva moitas palabras. Busca a carta.",
+        "es": "Una carta lleva muchas palabras. Busca la carta."
        }
       }
      }
@@ -48251,8 +48263,8 @@
      "de": "wave",
      "tipo": "partes",
      "a": "sea",
-     "es": "Las olas del mar parecen saludar con la mano.",
-     "gl": "As ondas do mar parecen acenar coa man."
+     "es": "Las olas llegan desde el mar.",
+     "gl": "As ondas chegan desde o mar."
     },
     {
      "de": "sea",
@@ -48708,9 +48720,9 @@
      "cadena": [
       {
        "tipo": "cuerpo",
-       "en": "Hello, sea, you are big like the ocean! Wave!",
-       "es": "¡Hola, mar, grande como el océano! ¡Saluda!",
-       "gl": "Ola, mar, grande coma o océano! Saúda!",
+       "en": "Hello, sea, you are big like the ocean! Open your arms wide!",
+       "es": "¡Hola, mar, grande como el océano! ¡Abre mucho los brazos!",
+       "gl": "Ola, mar, grande coma o océano! Abre moito os brazos!",
        "palabras": [
         "hello, sea",
         "ocean"
@@ -49422,10 +49434,14 @@
      "clave": "wave",
      "id": "3_4.setembro.s1.wave",
      "en": "Wave",
-     "lamina": "pal_wave",
+     "lamina": "pal_sentido_ola",
      "significado": {
-      "gl": "Acenar",
-      "es": "Saludar con la mano"
+      "gl": "Onda",
+      "es": "Ola"
+     },
+     "xesto": {
+      "gl": "Mover os brazos coma unha onda do mar",
+      "es": "Mover los brazos como una ola del mar"
      }
     },
     "wavy": {
@@ -49489,9 +49505,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       }
      ],
      "rutinas": {
@@ -49588,9 +49604,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       }
      ],
      "rutinas": {

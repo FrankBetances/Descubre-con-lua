@@ -30,37 +30,51 @@
     {
      "de": "hello",
      "tipo": "accion",
-     "a": "baby"
+     "a": "baby",
+     "es": "¡Hola, bebé! Te saludamos al llegar.",
+     "gl": "Ola, bebé! Saudámoste ao chegar."
     },
     {
      "de": "smile",
      "tipo": "partes",
-     "a": "hello"
+     "a": "hello",
+     "es": "Te digo hola y me vas a sonreír.",
+     "gl": "Dígoche ola e vasme sorrir."
     },
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "hello"
+     "a": "hello",
+     "es": "Levantamos las manos para decir hola.",
+     "gl": "Levantamos as mans para dicir ola."
     },
     {
      "de": "sponge",
      "tipo": "steam",
-     "a": "hands"
+     "a": "hands",
+     "es": "La esponja está en tus manos. ¡Aprieta!",
+     "gl": "A esponxa está nas túas mans. Aperta!"
     },
     {
      "de": "baby",
      "tipo": "accion",
-     "a": "smile"
+     "a": "smile",
+     "es": "El bebé del espejo empieza a sonreír.",
+     "gl": "O bebé do espello comeza a sorrir."
     },
     {
      "de": "baby",
      "tipo": "sensacion",
-     "a": "cheerful"
+     "a": "cheerful",
+     "es": "¡Qué bebé tan alegre tenemos hoy!",
+     "gl": "Que bebé tan alegre temos hoxe!"
     },
     {
      "de": "hello",
      "tipo": "con",
-     "a": "kiss"
+     "a": "kiss",
+     "es": "Primero decimos hola y luego, a besar.",
+     "gl": "Primeiro dicimos ola e logo, a bicar."
     }
    ],
    "repasa": [
@@ -580,27 +594,37 @@
     {
      "de": "mummy",
      "tipo": "accion",
-     "a": "hug"
+     "a": "hug",
+     "es": "Mamá te quiere abrazar muy fuerte.",
+     "gl": "Mamá quérete abrazar moi forte."
     },
     {
      "de": "daddy",
      "tipo": "accion",
-     "a": "kiss"
+     "a": "kiss",
+     "es": "Papá se agacha y te va a besar.",
+     "gl": "Papá baixa e vaite bicar."
     },
     {
      "de": "baby",
      "tipo": "necesita",
-     "a": "milk"
+     "a": "milk",
+     "es": "El bebé pide su leche calentita.",
+     "gl": "O bebé pide o seu leite quentiño."
     },
     {
      "de": "daddy",
      "tipo": "tipo",
-     "a": "mummy"
+     "a": "mummy",
+     "es": "Papá y mamá juegan juntos contigo.",
+     "gl": "Papá e mamá xogan xuntos contigo."
     },
     {
      "de": "baby",
      "tipo": "sensacion",
-     "a": "glad"
+     "a": "glad",
+     "es": "El bebé está contento en brazos.",
+     "gl": "O bebé está contento no colo."
     }
    ],
    "repasa": [
@@ -1160,27 +1184,37 @@
     {
      "de": "smile",
      "tipo": "partes",
-     "a": "face"
+     "a": "face",
+     "es": "Al sonreír se te ilumina la cara.",
+     "gl": "Ao sorrir ilumínasече a cara."
     },
     {
      "de": "mouth",
      "tipo": "partes",
-     "a": "face"
+     "a": "face",
+     "es": "La boca está en tu cara. ¡Aquí!",
+     "gl": "A boca está na túa cara. Aquí!"
     },
     {
      "de": "eyes",
      "tipo": "partes",
-     "a": "face"
+     "a": "face",
+     "es": "En la cara tienes dos ojos curiosos.",
+     "gl": "Na cara tes dous ollos curiosos."
     },
     {
      "de": "tickle",
      "tipo": "accion",
-     "a": "smile"
+     "a": "smile",
+     "es": "Te voy a hacer cosquillas para verte sonreír.",
+     "gl": "Vouche facer cóxegas para verte sorrir."
     },
     {
      "de": "face",
      "tipo": "sensacion",
-     "a": "happy"
+     "a": "happy",
+     "es": "Esta cara es de alguien muy contento.",
+     "gl": "Esta cara é de alguén moi contento."
     }
    ],
    "repasa": [
@@ -1713,27 +1747,37 @@
     {
      "de": "water",
      "tipo": "sensacion",
-     "a": "wet"
+     "a": "wet",
+     "es": "Con agua, la mano queda mojada.",
+     "gl": "Coa auga, a man queda mollada."
     },
     {
      "de": "wet",
      "tipo": "contrario",
-     "a": "dry"
+     "a": "dry",
+     "es": "Antes estaba mojado y ahora está seco.",
+     "gl": "Antes estaba mollado e agora está seco."
     },
     {
      "de": "towel",
      "tipo": "accion",
-     "a": "dry"
+     "a": "dry",
+     "es": "Con la toalla nos queda todo seco.",
+     "gl": "Coa toalla quédanos todo seco."
     },
     {
      "de": "water",
      "tipo": "lugar",
-     "a": "cup"
+     "a": "cup",
+     "es": "El vaso está lleno de agua fresca.",
+     "gl": "O vaso está cheo de auga fresca."
     },
     {
      "de": "drip",
      "tipo": "partes",
-     "a": "water"
+     "a": "water",
+     "es": "Mira el agua gotear poquito a poco.",
+     "gl": "Mira a auga pingar pouquiño a pouco."
     }
    ],
    "repasa": [
@@ -2268,32 +2312,44 @@
     {
      "de": "nose",
      "tipo": "tipo",
-     "a": "eyes"
+     "a": "eyes",
+     "es": "La nariz está debajo de tus ojos.",
+     "gl": "O nariz está debaixo dos teus ollos."
     },
     {
      "de": "ears",
      "tipo": "tipo",
-     "a": "mouth"
+     "a": "mouth",
+     "es": "Dos orejas para oír y una boca.",
+     "gl": "Dúas orellas para oír e unha boca."
     },
     {
      "de": "hair",
      "tipo": "tipo",
-     "a": "ears"
+     "a": "ears",
+     "es": "El pelo tapa un poquito las orejas.",
+     "gl": "O pelo tapa un pouquiño as orellas."
     },
     {
      "de": "tummy",
      "tipo": "tipo",
-     "a": "nose"
+     "a": "nose",
+     "es": "Tocamos la nariz y luego la barriga.",
+     "gl": "Tocamos o nariz e logo a barriga."
     },
     {
      "de": "mouth",
      "tipo": "accion",
-     "a": "yawn"
+     "a": "yawn",
+     "es": "Al bostezar abrimos la boca muy grande.",
+     "gl": "Ao bocexar abrimos a boca moi grande."
     },
     {
      "de": "nose",
      "tipo": "color",
-     "a": "rosy"
+     "a": "rosy",
+     "es": "Tu nariz sonrosada parece un botón.",
+     "gl": "O teu nariz rosado parece un botón."
     }
    ],
    "repasa": [
@@ -2893,27 +2949,37 @@
     {
      "de": "blanket",
      "tipo": "sensacion",
-     "a": "soft"
+     "a": "soft",
+     "es": "Tocamos la manta. ¡Qué suave es!",
+     "gl": "Tocamos a manta. Que suave é!"
     },
     {
      "de": "teddy",
      "tipo": "sensacion",
-     "a": "soft"
+     "a": "soft",
+     "es": "El osito de peluche es muy suave.",
+     "gl": "O osiño de peluche é moi suave."
     },
     {
      "de": "hair",
      "tipo": "sensacion",
-     "a": "soft"
+     "a": "soft",
+     "es": "Te acaricio el pelo, suave, suave.",
+     "gl": "Acaríñoche o pelo, suave, suave."
     },
     {
      "de": "hug",
      "tipo": "tipo",
-     "a": "kiss"
+     "a": "kiss",
+     "es": "Te voy a abrazar y a besar.",
+     "gl": "Voute abrazar e bicar."
     },
     {
      "de": "teddy",
      "tipo": "accion",
-     "a": "hug"
+     "a": "hug",
+     "es": "Vamos a abrazar al osito de peluche.",
+     "gl": "Imos abrazar o osiño de peluche."
     }
    ],
    "repasa": [
@@ -3448,32 +3514,44 @@
     {
      "de": "mirror",
      "tipo": "contiene",
-     "a": "baby"
+     "a": "baby",
+     "es": "En el espejo aparece un bebé. ¡Mira!",
+     "gl": "No espello aparece un bebé. Mira!"
     },
     {
      "de": "face",
      "tipo": "partes",
-     "a": "baby"
+     "a": "baby",
+     "es": "Esta es la cara de un bebé.",
+     "gl": "Esta é a cara dun bebé."
     },
     {
      "de": "smile",
      "tipo": "partes",
-     "a": "face"
+     "a": "face",
+     "es": "¡Cuántas veces vas a sonreír! Qué cara.",
+     "gl": "Cantas veces vas sorrir! Que cara."
     },
     {
      "de": "eyes",
      "tipo": "partes",
-     "a": "face"
+     "a": "face",
+     "es": "Los ojos miran desde esa cara bonita.",
+     "gl": "Os ollos miran desde esa cara bonita."
     },
     {
      "de": "face",
      "tipo": "sensacion",
-     "a": "wide-eyed"
+     "a": "wide-eyed",
+     "es": "¡Qué cara, con los ojos abiertos!",
+     "gl": "Que cara, cos ollos abertos!"
     },
     {
      "de": "mirror",
      "tipo": "con",
-     "a": "hello"
+     "a": "hello",
+     "es": "Decimos hola a quien sale en el espejo.",
+     "gl": "Dicimos ola a quen sae no espello."
     }
    ],
    "repasa": [
@@ -4049,32 +4127,44 @@
     {
      "de": "fingers",
      "tipo": "partes",
-     "a": "hands"
+     "a": "hands",
+     "es": "En cada una de tus manos, cinco dedos.",
+     "gl": "En cada unha das túas mans, cinco dedos."
     },
     {
      "de": "clap",
      "tipo": "accion",
-     "a": "hands"
+     "a": "hands",
+     "es": "Juntamos las manos para aplaudir: ¡plas, plas!",
+     "gl": "Xuntamos as mans para bater palmas: plas, plas!"
     },
     {
      "de": "drum",
      "tipo": "sonido",
-     "a": "hands"
+     "a": "hands",
+     "es": "Con las manos tocamos el tambor: pom.",
+     "gl": "Coas mans tocamos o tambor: pom."
     },
     {
      "de": "feet",
      "tipo": "tipo",
-     "a": "hands"
+     "a": "hands",
+     "es": "Tienes dos pies y dos manos pequeñas.",
+     "gl": "Tes dous pés e dúas mans pequenas."
     },
     {
      "de": "feet",
      "tipo": "sensacion",
-     "a": "wiggly"
+     "a": "wiggly",
+     "es": "¡Qué pies tan inquietos, no paran quietos!",
+     "gl": "Que pés tan inquedos, non paran quietos!"
     },
     {
      "de": "hands",
      "tipo": "con",
-     "a": "tummy"
+     "a": "tummy",
+     "es": "Pon tus manos sobre la barriga.",
+     "gl": "Pon as túas mans sobre a barriga."
     }
    ],
    "repasa": [
@@ -4634,27 +4724,37 @@
     {
      "de": "chestnut",
      "tipo": "lugar",
-     "a": "basket"
+     "a": "basket",
+     "es": "La castaña está dentro de la cesta.",
+     "gl": "A castaña está dentro do cesto."
     },
     {
      "de": "chestnut",
      "tipo": "color",
-     "a": "brown"
+     "a": "brown",
+     "es": "Mira la castaña, lisa y de color marrón.",
+     "gl": "Mira a castaña, lisa e de cor marrón."
     },
     {
      "de": "stone",
      "tipo": "sensacion",
-     "a": "hard"
+     "a": "hard",
+     "es": "Toca la piedra. ¡Está muy dura!",
+     "gl": "Toca a pedra. Está moi dura!"
     },
     {
      "de": "soft",
      "tipo": "contrario",
-     "a": "hard"
+     "a": "hard",
+     "es": "La manta es suave; el suelo es duro.",
+     "gl": "A manta é suave; o chan é duro."
     },
     {
      "de": "stone",
      "tipo": "accion",
-     "a": "scrunch"
+     "a": "scrunch",
+     "es": "No podemos estrujar la piedra con la mano.",
+     "gl": "Non podemos engurrar a pedra coa man."
     }
    ],
    "repasa": [
@@ -5215,27 +5315,37 @@
     {
      "de": "leaf",
      "tipo": "partes",
-     "a": "tree"
+     "a": "tree",
+     "es": "La hoja cuelga del árbol, mírala.",
+     "gl": "A folla colga da árbore, mírana."
     },
     {
      "de": "wind",
      "tipo": "accion",
-     "a": "leaf"
+     "a": "leaf",
+     "es": "Sopla el viento y la hoja baila.",
+     "gl": "Sopra o vento e a folla baila."
     },
     {
      "de": "stone",
      "tipo": "accion",
-     "a": "down"
+     "a": "down",
+     "es": "Soltamos la piedra y se va abajo.",
+     "gl": "Soltamos a pedra e vai abaixo."
     },
     {
      "de": "leaf",
      "tipo": "color",
-     "a": "brown"
+     "a": "brown",
+     "es": "Esta hoja seca es de color marrón.",
+     "gl": "Esta folla seca é de cor marrón."
     },
     {
      "de": "leaf",
      "tipo": "accion",
-     "a": "float down"
+     "a": "float down",
+     "es": "Mira la hoja bajar flotando despacio.",
+     "gl": "Mira a folla baixar flotando amodo."
     }
    ],
    "repasa": [
@@ -5826,27 +5936,37 @@
     {
      "de": "hot",
      "tipo": "contrario",
-     "a": "cold"
+     "a": "cold",
+     "es": "La sopa está caliente y el yogur, frío.",
+     "gl": "A sopa está quente e o iogur, frío."
     },
     {
      "de": "fire",
      "tipo": "sensacion",
-     "a": "hot"
+     "a": "hot",
+     "es": "El fuego está muy caliente: no se toca.",
+     "gl": "O lume está moi quente: non se toca."
     },
     {
      "de": "chestnut",
      "tipo": "lugar",
-     "a": "fire"
+     "a": "fire",
+     "es": "La castaña se asa en el fuego.",
+     "gl": "A castaña ásase no lume."
     },
     {
      "de": "milk",
      "tipo": "sensacion",
-     "a": "warm"
+     "a": "warm",
+     "es": "Tomamos la leche calentita, a sorbos pequeños.",
+     "gl": "Tomamos o leite quentiño, a grolos pequenos."
     },
     {
      "de": "chestnut",
      "tipo": "accion",
-     "a": "share out"
+     "a": "share out",
+     "es": "Vamos a repartir la castaña entre todos.",
+     "gl": "Imos repartir a castaña entre todos."
     }
    ],
    "repasa": [
@@ -6423,27 +6543,37 @@
     {
      "de": "ball",
      "tipo": "accion",
-     "a": "roll"
+     "a": "roll",
+     "es": "Empuja la pelota y la verás rodar.",
+     "gl": "Empurra a pelota e verala rodar."
     },
     {
      "de": "ball",
      "tipo": "lugar",
-     "a": "box"
+     "a": "box",
+     "es": "La pelota está escondida en la caja.",
+     "gl": "A pelota está agochada na caixa."
     },
     {
      "de": "big",
      "tipo": "contrario",
-     "a": "small"
+     "a": "small",
+     "es": "Una pelota grande y otra pequeña.",
+     "gl": "Unha pelota grande e outra pequena."
     },
     {
      "de": "ball",
      "tipo": "lugar",
-     "a": "basket"
+     "a": "basket",
+     "es": "Guardamos la pelota dentro de la cesta.",
+     "gl": "Gardamos a pelota dentro do cesto."
     },
     {
      "de": "box",
      "tipo": "sensacion",
-     "a": "wobbly jelly"
+     "a": "wobbly jelly",
+     "es": "La caja se mueve como gelatina temblorosa.",
+     "gl": "A caixa móvese como xelatina que treme."
     }
    ],
    "repasa": [
@@ -7020,27 +7150,37 @@
     {
      "de": "hat",
      "tipo": "protege",
-     "a": "cold"
+     "a": "cold",
+     "es": "Cuando hace frío, nos ponemos el gorro.",
+     "gl": "Cando vai frío, poñemos o gorro."
     },
     {
      "de": "coat",
      "tipo": "protege",
-     "a": "cold"
+     "a": "cold",
+     "es": "El abrigo nos quita el frío.",
+     "gl": "O abrigo quítanos o frío."
     },
     {
      "de": "blanket",
      "tipo": "sensacion",
-     "a": "warm"
+     "a": "warm",
+     "es": "La manta está calentita. ¡Qué gusto!",
+     "gl": "A manta está quentiña. Que gusto!"
     },
     {
      "de": "cold",
      "tipo": "contrario",
-     "a": "warm"
+     "a": "warm",
+     "es": "Si tienes frío, te arropo calentito.",
+     "gl": "Se tes frío, arrópote quentiño."
     },
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "rub hands"
+     "a": "rub hands",
+     "es": "Vamos a frotar las manos, así, así.",
+     "gl": "Imos fregar as mans, así, así."
     }
    ],
    "repasa": [
@@ -7600,27 +7740,37 @@
     {
      "de": "hug",
      "tipo": "sensacion",
-     "a": "warm"
+     "a": "warm",
+     "es": "Al abrazar así estamos muy calentitos.",
+     "gl": "Ao abrazar así estamos moi quentiños."
     },
     {
      "de": "mummy",
      "tipo": "accion",
-     "a": "hug"
+     "a": "hug",
+     "es": "Mamá llega y te va a abrazar.",
+     "gl": "Mamá chega e vaite abrazar."
     },
     {
      "de": "daddy",
      "tipo": "accion",
-     "a": "hug"
+     "a": "hug",
+     "es": "Papá te va a abrazar con cariño.",
+     "gl": "Papá vaite abrazar con agarimo."
     },
     {
      "de": "teddy",
      "tipo": "tipo",
-     "a": "blanket"
+     "a": "blanket",
+     "es": "El osito de peluche se tapa con la manta.",
+     "gl": "O osiño de peluche tápase coa manta."
     },
     {
      "de": "blanket",
      "tipo": "sensacion",
-     "a": "snuggly"
+     "a": "snuggly",
+     "es": "La manta mimosa nos envuelve a los dos.",
+     "gl": "A manta mimosa envólvenos aos dous."
     }
    ],
    "repasa": [
@@ -8180,37 +8330,51 @@
     {
      "de": "star",
      "tipo": "tipo",
-     "a": "light"
+     "a": "light",
+     "es": "La estrella da una luz chiquita.",
+     "gl": "A estrela dá unha luz pequeniña."
     },
     {
      "de": "moon",
      "tipo": "tipo",
-     "a": "light"
+     "a": "light",
+     "es": "La luna alumbra la noche con su luz.",
+     "gl": "A lúa alumea a noite coa súa luz."
     },
     {
      "de": "shadow",
      "tipo": "contrario",
-     "a": "light"
+     "a": "light",
+     "es": "Encendemos la luz y la sombra se va.",
+     "gl": "Acendemos a luz e a sombra vaise."
     },
     {
      "de": "hands",
      "tipo": "steam",
-     "a": "shadow"
+     "a": "shadow",
+     "es": "Con las manos hacemos una sombra enorme.",
+     "gl": "Coas mans facemos unha sombra enorme."
     },
     {
      "de": "leaf",
      "tipo": "steam",
-     "a": "light"
+     "a": "light",
+     "es": "Acerca la hoja a la luz. ¡Mira!",
+     "gl": "Achega a folla á luz. Mira!"
     },
     {
      "de": "light",
      "tipo": "accion",
-     "a": "switch on"
+     "a": "switch on",
+     "es": "Pulsa para encender la luz: ¡clic!",
+     "gl": "Preme para acender a luz: clic!"
     },
     {
      "de": "star",
      "tipo": "sensacion",
-     "a": "twinkly"
+     "a": "twinkly",
+     "es": "La estrella centelleante parece que te saluda.",
+     "gl": "A estrela escintilante parece que te saúda."
     }
    ],
    "repasa": [
@@ -8781,27 +8945,37 @@
     {
      "de": "bell",
      "tipo": "sonido",
-     "a": "music"
+     "a": "music",
+     "es": "La campana suena y hace música: ¡tilín!",
+     "gl": "A campá soa e fai música: tilín!"
     },
     {
      "de": "star",
      "tipo": "tipo",
-     "a": "light"
+     "a": "light",
+     "es": "La estrella brilla con su luz arriba.",
+     "gl": "A estrela brilla coa súa luz arriba."
     },
     {
      "de": "kiss",
      "tipo": "accion",
-     "a": "baby"
+     "a": "baby",
+     "es": "Voy a besar al bebé en la frente.",
+     "gl": "Vou bicar o bebé na testa."
     },
     {
      "de": "music",
      "tipo": "accion",
-     "a": "baby"
+     "a": "baby",
+     "es": "Al oír música, el bebé se mueve.",
+     "gl": "Ao oír música, o bebé móvese."
     },
     {
      "de": "star",
      "tipo": "sensacion",
-     "a": "sparkly"
+     "a": "sparkly",
+     "es": "¡Mira qué estrella tan brillante en el árbol!",
+     "gl": "Mira que estrela tan brillante na árbore!"
     }
    ],
    "repasa": [
@@ -9360,32 +9534,44 @@
     {
      "de": "dog",
      "tipo": "sonido",
-     "a": "woof"
+     "a": "woof",
+     "es": "El perro va a ladrar: ¡guau, guau!",
+     "gl": "O can vai ladrar: guau, guau!"
     },
     {
      "de": "cat",
      "tipo": "tipo",
-     "a": "dog"
+     "a": "dog",
+     "es": "El gato y el perro son amigos.",
+     "gl": "O gato e o can son amigos."
     },
     {
      "de": "cat",
      "tipo": "necesita",
-     "a": "milk"
+     "a": "milk",
+     "es": "El gato quiere leche y dice miau.",
+     "gl": "O gato quere leite e di miau."
     },
     {
      "de": "dog",
      "tipo": "accion",
-     "a": "ball"
+     "a": "ball",
+     "es": "Tira la pelota y el perro corre.",
+     "gl": "Tira a pelota e o can corre."
     },
     {
      "de": "cat",
      "tipo": "lugar",
-     "a": "basket"
+     "a": "basket",
+     "es": "El gato se enrosca dentro de la cesta.",
+     "gl": "O gato enróscase dentro do cesto."
     },
     {
      "de": "cat",
      "tipo": "sensacion",
-     "a": "purring"
+     "a": "purring",
+     "es": "Escucha al gato que ronronea: rrr, rrr.",
+     "gl": "Escoita o gato que ronrona: rrr, rrr."
     }
    ],
    "repasa": [
@@ -9957,32 +10143,44 @@
     {
      "de": "cow",
      "tipo": "partes",
-     "a": "milk"
+     "a": "milk",
+     "es": "La vaca nos da la leche blanca.",
+     "gl": "A vaca dános o leite branco."
     },
     {
      "de": "pig",
      "tipo": "tipo",
-     "a": "cow"
+     "a": "cow",
+     "es": "El cerdo y la vaca viven juntos.",
+     "gl": "O porco e a vaca viven xuntos."
     },
     {
      "de": "sheep",
      "tipo": "tipo",
-     "a": "cow"
+     "a": "cow",
+     "es": "La oveja come hierba junto a la vaca.",
+     "gl": "A ovella come herba xunto á vaca."
     },
     {
      "de": "duck",
      "tipo": "tipo",
-     "a": "hen"
+     "a": "hen",
+     "es": "El pato saluda a la gallina: ¡cua!",
+     "gl": "O pato saúda a galiña: cua!"
     },
     {
      "de": "sheep",
      "tipo": "accion",
-     "a": "trot"
+     "a": "trot",
+     "es": "La oveja empieza a trotar por el prado.",
+     "gl": "A ovella comeza a trotar polo prado."
     },
     {
      "de": "duck",
      "tipo": "sensacion",
-     "a": "noisy farm"
+     "a": "noisy farm",
+     "es": "El pato llega a la granja ruidosa.",
+     "gl": "O pato chega á granxa ruidosa."
     }
    ],
    "repasa": [
@@ -10567,32 +10765,44 @@
     {
      "de": "bird",
      "tipo": "lugar",
-     "a": "tree"
+     "a": "tree",
+     "es": "El pájaro se posa en el árbol.",
+     "gl": "O paxaro pousa na árbore."
     },
     {
      "de": "bird",
      "tipo": "accion",
-     "a": "fly"
+     "a": "fly",
+     "es": "Mira cómo abre las alas el pájaro al volar.",
+     "gl": "Mira como abre as ás o paxaro ao voar."
     },
     {
      "de": "bee",
      "tipo": "lugar",
-     "a": "flower"
+     "a": "flower",
+     "es": "La abeja está dentro de la flor.",
+     "gl": "A abella está dentro da flor."
     },
     {
      "de": "bee",
      "tipo": "accion",
-     "a": "fly"
+     "a": "fly",
+     "es": "La abeja hace zum al volar cerca.",
+     "gl": "A abella fai zum ao voar preto."
     },
     {
      "de": "bird",
      "tipo": "sensacion",
-     "a": "chirpy"
+     "a": "chirpy",
+     "es": "El pájaro cantarín dice pío, pío.",
+     "gl": "O paxaro cantareiro di pío, pío."
     },
     {
      "de": "bird",
      "tipo": "con",
-     "a": "sun"
+     "a": "sun",
+     "es": "Cuando sale el sol, canta el pájaro.",
+     "gl": "Cando sae o sol, canta o paxaro."
     }
    ],
    "repasa": [
@@ -11153,32 +11363,44 @@
     {
      "de": "sleep",
      "tipo": "lugar",
-     "a": "bed"
+     "a": "bed",
+     "es": "Para dormir, nos tumbamos en la cama.",
+     "gl": "Para durmir, deitámonos na cama."
     },
     {
      "de": "moon",
      "tipo": "estacion",
-     "a": "sleep"
+     "a": "sleep",
+     "es": "Cuando sale la luna, toca dormir.",
+     "gl": "Cando sae a lúa, toca durmir."
     },
     {
      "de": "teddy",
      "tipo": "lugar",
-     "a": "bed"
+     "a": "bed",
+     "es": "El osito de peluche descansa en la cama.",
+     "gl": "O osiño de peluche descansa na cama."
     },
     {
      "de": "baby",
      "tipo": "accion",
-     "a": "sleep"
+     "a": "sleep",
+     "es": "Chis, el bebé ya se va a dormir.",
+     "gl": "Chis, o bebé xa vai durmir."
     },
     {
      "de": "quiet",
      "tipo": "necesita",
-     "a": "sleep"
+     "a": "sleep",
+     "es": "Nos quedamos callados para que pueda dormir.",
+     "gl": "Quedamos calados para que poida durmir."
     },
     {
      "de": "moon",
      "tipo": "sensacion",
-     "a": "dreamy"
+     "a": "dreamy",
+     "es": "La luna soñadora nos mira dormir.",
+     "gl": "A lúa soñadora míranos durmir."
     }
    ],
    "repasa": [
@@ -11738,22 +11960,30 @@
     {
      "de": "mask",
      "tipo": "tipo",
-     "a": "hat"
+     "a": "hat",
+     "es": "La máscara y el gorro son del disfraz.",
+     "gl": "A máscara e o gorro son do disfrace."
     },
     {
      "de": "drum",
      "tipo": "sonido",
-     "a": "clap"
+     "a": "clap",
+     "es": "Al aplaudir sigues el ritmo del tambor.",
+     "gl": "Ao bater palmas segues o ritmo do tambor."
     },
     {
      "de": "hat",
      "tipo": "color",
-     "a": "red"
+     "a": "red",
+     "es": "Me pongo el gorro rojo de fiesta.",
+     "gl": "Poño o gorro vermello de festa."
     },
     {
      "de": "smile",
      "tipo": "partes",
-     "a": "mask"
+     "a": "mask",
+     "es": "La máscara parece sonreír. ¡Mira qué graciosa!",
+     "gl": "A máscara parece sorrir. Mira que graciosa!"
     }
    ],
    "repasa": [
@@ -12287,27 +12517,37 @@
     {
      "de": "rock",
      "tipo": "tipo",
-     "a": "swing"
+     "a": "swing",
+     "es": "Te voy a mecer despacio, como al columpiarse.",
+     "gl": "Voute arrolar amodo, como ao randearse."
     },
     {
      "de": "baby",
      "tipo": "accion",
-     "a": "rock"
+     "a": "rock",
+     "es": "Abrazo al bebé y lo voy a mecer despacito.",
+     "gl": "Abrazo o bebé e vouno arrolar amodiño."
     },
     {
      "de": "slow",
      "tipo": "tipo",
-     "a": "rock"
+     "a": "rock",
+     "es": "Vamos a mecer muy lento, así.",
+     "gl": "Imos arrolar moi lento, así."
     },
     {
      "de": "song",
      "tipo": "accion",
-     "a": "rock"
+     "a": "rock",
+     "es": "Con esta canción te voy a mecer.",
+     "gl": "Con esta canción voute arrolar."
     },
     {
      "de": "teddy",
      "tipo": "sensacion",
-     "a": "bouncy"
+     "a": "bouncy",
+     "es": "El osito de peluche está muy saltarín.",
+     "gl": "O osiño de peluche está moi saltarico."
     }
    ],
    "repasa": [
@@ -12867,32 +13107,44 @@
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "eyes"
+     "a": "eyes",
+     "es": "Con las manos te tapas los ojos.",
+     "gl": "Coas mans tapas os ollos."
     },
     {
      "de": "face",
      "tipo": "partes",
-     "a": "baby"
+     "a": "baby",
+     "es": "El bebé tapa la cara y ¡cucú!",
+     "gl": "O bebé tapa a cara e cucú!"
     },
     {
      "de": "teddy",
      "tipo": "lugar",
-     "a": "box"
+     "a": "box",
+     "es": "El osito de peluche se esconde en la caja.",
+     "gl": "O osiño de peluche agóchase na caixa."
     },
     {
      "de": "eyes",
      "tipo": "partes",
-     "a": "face"
+     "a": "face",
+     "es": "¿Dónde están los ojos en esta cara?",
+     "gl": "Onde están os ollos nesta cara?"
     },
     {
      "de": "teddy",
      "tipo": "accion",
-     "a": "peek out"
+     "a": "peek out",
+     "es": "El osito de peluche vuelve a espiar.",
+     "gl": "O osiño de peluche volve espreitar."
     },
     {
      "de": "box",
      "tipo": "sensacion",
-     "a": "hidden away"
+     "a": "hidden away",
+     "es": "¿Qué hay escondido dentro de la caja?",
+     "gl": "Que hai agochado dentro da caixa?"
     }
    ],
    "repasa": [
@@ -13448,32 +13700,44 @@
     {
      "de": "clap",
      "tipo": "sonido",
-     "a": "music"
+     "a": "music",
+     "es": "Aplaudir con la música es muy divertido.",
+     "gl": "Bater palmas coa música é moi divertido."
     },
     {
      "de": "drum",
      "tipo": "sonido",
-     "a": "music"
+     "a": "music",
+     "es": "El tambor hace música: ¡pom, pom!",
+     "gl": "O tambor fai música: pom, pom!"
     },
     {
      "de": "bell",
      "tipo": "sonido",
-     "a": "music"
+     "a": "music",
+     "es": "La música para cuando calla la campana.",
+     "gl": "A música para cando cala a campá."
     },
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "clap"
+     "a": "clap",
+     "es": "Juntamos las manos para aplaudir muy fuerte.",
+     "gl": "Xuntamos as mans para bater palmas moi forte."
     },
     {
      "de": "shake",
      "tipo": "accion",
-     "a": "bell"
+     "a": "bell",
+     "es": "Vamos a agitar la campana: ¡tilín, tilín!",
+     "gl": "Imos axitar a campá: tilín, tilín!"
     },
     {
      "de": "bell",
      "tipo": "sensacion",
-     "a": "tinkly"
+     "a": "tinkly",
+     "es": "¿Oyes la campana tintineante? Suena bajito.",
+     "gl": "Oes a campá cristalina? Soa baixiño."
     }
    ],
    "repasa": [
@@ -14033,27 +14297,37 @@
     {
      "de": "apple",
      "tipo": "color",
-     "a": "red"
+     "a": "red",
+     "es": "Esta manzana tan rica es de color rojo.",
+     "gl": "Esta mazá tan rica é de cor vermella."
     },
     {
      "de": "duck",
      "tipo": "color",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "El pato de baño es amarillo.",
+     "gl": "O pato do baño é amarelo."
     },
     {
      "de": "ball",
      "tipo": "color",
-     "a": "blue"
+     "a": "blue",
+     "es": "Coge la pelota azul y dámela.",
+     "gl": "Colle a pelota azul e dáma."
     },
     {
      "de": "red",
      "tipo": "tipo",
-     "a": "blue"
+     "a": "blue",
+     "es": "El rojo y el azul juntos, qué bonitos.",
+     "gl": "O vermello e o azul xuntos, que bonitos."
     },
     {
      "de": "ball",
      "tipo": "accion",
-     "a": "toss"
+     "a": "toss",
+     "es": "Vamos a lanzar la pelota, ¡allá va!",
+     "gl": "Imos lanzar a pelota, alá vai!"
     }
    ],
    "repasa": [
@@ -14598,27 +14872,37 @@
     {
      "de": "apple",
      "tipo": "sabor",
-     "a": "sweet"
+     "a": "sweet",
+     "es": "La manzana está dulce. ¡Ñam, ñam!",
+     "gl": "A mazá está doce. Ñam, ñam!"
     },
     {
      "de": "banana",
      "tipo": "sabor",
-     "a": "sweet"
+     "a": "sweet",
+     "es": "El plátano maduro sabe muy dulce.",
+     "gl": "O plátano maduro sabe moi doce."
     },
     {
      "de": "mouth",
      "tipo": "accion",
-     "a": "sweet"
+     "a": "sweet",
+     "es": "La boca saborea algo dulce y rico.",
+     "gl": "A boca saborea algo doce e rico."
     },
     {
      "de": "milk",
      "tipo": "lugar",
-     "a": "cup"
+     "a": "cup",
+     "es": "El vaso se llena de leche blanca.",
+     "gl": "O vaso énchese de leite branco."
     },
     {
      "de": "banana",
      "tipo": "accion",
-     "a": "mash"
+     "a": "mash",
+     "es": "Con el tenedor vamos a chafar el plátano.",
+     "gl": "Co garfo imos esmagar o plátano."
     }
    ],
    "repasa": [
@@ -15177,27 +15461,37 @@
     {
      "de": "ball",
      "tipo": "accion",
-     "a": "roll"
+     "a": "roll",
+     "es": "La pelota va a rodar hasta ti.",
+     "gl": "A pelota vai rodar ata ti."
     },
     {
      "de": "box",
      "tipo": "contrario",
-     "a": "roll"
+     "a": "roll",
+     "es": "La caja no sabe rodar, se queda quieta.",
+     "gl": "A caixa non sabe rodar, queda quieta."
     },
     {
      "de": "big",
      "tipo": "contrario",
-     "a": "small"
+     "a": "small",
+     "es": "Una pelota grande y otra muy pequeña.",
+     "gl": "Unha pelota grande e outra moi pequena."
     },
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "ball"
+     "a": "ball",
+     "es": "La pelota pasa de unas manos a otras.",
+     "gl": "A pelota pasa dunhas mans a outras."
     },
     {
      "de": "ball",
      "tipo": "sensacion",
-     "a": "rolling"
+     "a": "rolling",
+     "es": "¡Mira la pelota rodante que se escapa!",
+     "gl": "Mira a pelota rodante que escapa!"
     }
    ],
    "repasa": [
@@ -15759,27 +16053,37 @@
     {
      "de": "banana",
      "tipo": "color",
-     "a": "yellow"
+     "a": "yellow",
+     "es": "El plátano es largo y amarillo.",
+     "gl": "O plátano é longo e amarelo."
     },
     {
      "de": "apple",
      "tipo": "color",
-     "a": "green"
+     "a": "green",
+     "es": "La manzana verde cruje al morder.",
+     "gl": "A mazá verde renxe ao trabar."
     },
     {
      "de": "apple",
      "tipo": "color",
-     "a": "red"
+     "a": "red",
+     "es": "Hoy la manzana es roja y redonda.",
+     "gl": "Hoxe a mazá é vermella e redonda."
     },
     {
      "de": "banana",
      "tipo": "lugar",
-     "a": "basket"
+     "a": "basket",
+     "es": "El plátano está en la cesta. ¡Cógelo!",
+     "gl": "O plátano está no cesto. Cólleo!"
     },
     {
      "de": "apple",
      "tipo": "accion",
-     "a": "smell it"
+     "a": "smell it",
+     "es": "Acerca la manzana y vamos a oler.",
+     "gl": "Achega a mazá e imos cheirar."
     }
    ],
    "repasa": [
@@ -16340,27 +16644,37 @@
     {
      "de": "sun",
      "tipo": "necesita",
-     "a": "flower"
+     "a": "flower",
+     "es": "La flor se abre con el sol.",
+     "gl": "A flor ábrese co sol."
     },
     {
      "de": "bee",
      "tipo": "lugar",
-     "a": "flower"
+     "a": "flower",
+     "es": "La abeja visita la flor y zumba.",
+     "gl": "A abella visita a flor e zoa."
     },
     {
      "de": "flower",
      "tipo": "color",
-     "a": "green"
+     "a": "green",
+     "es": "La flor tiene las hojas de color verde.",
+     "gl": "A flor ten as follas de cor verde."
     },
     {
      "de": "smell",
      "tipo": "accion",
-     "a": "flower"
+     "a": "flower",
+     "es": "Acerca la nariz: vamos a oler la flor.",
+     "gl": "Achega o nariz: imos cheirar a flor."
     },
     {
      "de": "flower",
      "tipo": "con",
-     "a": "bird"
+     "a": "bird",
+     "es": "Un pájaro se para cerca de la flor.",
+     "gl": "Un paxaro para preto da flor."
     }
    ],
    "repasa": [
@@ -16910,22 +17224,30 @@
     {
      "de": "rain",
      "tipo": "partes",
-     "a": "drip"
+     "a": "drip",
+     "es": "Oye la lluvia gotear en la ventana.",
+     "gl": "Oe a chuvia pingar na fiestra."
     },
     {
      "de": "rain",
      "tipo": "sensacion",
-     "a": "wet"
+     "a": "wet",
+     "es": "Si te cae lluvia, quedas mojado.",
+     "gl": "Se che cae chuvia, quedas mollado."
     },
     {
      "de": "coat",
      "tipo": "protege",
-     "a": "rain"
+     "a": "rain",
+     "es": "El abrigo nos tapa de la lluvia.",
+     "gl": "O abrigo tápanos da chuvia."
     },
     {
      "de": "duck",
      "tipo": "accion",
-     "a": "splash"
+     "a": "splash",
+     "es": "Al pato le encanta salpicar. ¡Chof!",
+     "gl": "Ao pato encántalle salpicar. Chof!"
     }
    ],
    "repasa": [
@@ -17501,27 +17823,37 @@
     {
      "de": "seed",
      "tipo": "accion",
-     "a": "grow"
+     "a": "grow",
+     "es": "La semilla va a crecer poco a poco.",
+     "gl": "A semente vai medrar pouco a pouco."
     },
     {
      "de": "water",
      "tipo": "necesita",
-     "a": "seed"
+     "a": "seed",
+     "es": "Echamos agua a la semilla en la tierra.",
+     "gl": "Botamos auga á semente na terra."
     },
     {
      "de": "sun",
      "tipo": "necesita",
-     "a": "seed"
+     "a": "seed",
+     "es": "El sol calienta la semilla dormida.",
+     "gl": "O sol quenta a semente durmida."
     },
     {
      "de": "flower",
      "tipo": "tipo",
-     "a": "tree"
+     "a": "tree",
+     "es": "La flor y el árbol viven en el parque.",
+     "gl": "A flor e a árbore viven no parque."
     },
     {
      "de": "seed",
      "tipo": "sensacion",
-     "a": "sprouting"
+     "a": "sprouting",
+     "es": "Esa semilla brotando saca una hojita verde.",
+     "gl": "Esa semente brotando saca unha folliña verde."
     }
    ],
    "repasa": [
@@ -18096,27 +18428,37 @@
     {
      "de": "fingers",
      "tipo": "partes",
-     "a": "hands"
+     "a": "hands",
+     "es": "Los dedos bailan y aplauden las manos.",
+     "gl": "Os dedos bailan e aplauden as mans."
     },
     {
      "de": "towel",
      "tipo": "sensacion",
-     "a": "soft"
+     "a": "soft",
+     "es": "La toalla es suave sobre la piel.",
+     "gl": "A toalla é suave sobre a pel."
     },
     {
      "de": "brush",
      "tipo": "sonido",
-     "a": "towel"
+     "a": "towel",
+     "es": "El cepillo rasca; la toalla acaricia.",
+     "gl": "O cepillo rasca; a toalla acariña."
     },
     {
      "de": "drum",
      "tipo": "sonido",
-     "a": "fingers"
+     "a": "fingers",
+     "es": "Con los dedos toca el tambor suavecito.",
+     "gl": "Cos dedos toca o tambor suaviño."
     },
     {
      "de": "drum",
      "tipo": "accion",
-     "a": "drum fingers"
+     "a": "drum fingers",
+     "es": "Vamos a tamborilear en el tambor: toc, toc.",
+     "gl": "Imos tamborilar no tambor: toc, toc."
     }
    ],
    "repasa": [
@@ -18242,8 +18584,8 @@
     {
      "tipo": "toca",
      "en": "Brush and towel go together. Touch the brush.",
-     "es": "Pincel y toalla van juntos. Toca: pincel.",
-     "gl": "Pincel e toalla van xuntos. Toca: pincel.",
+     "es": "Cepillo y toalla van juntos. Toca: cepillo.",
+     "gl": "Cepillo e toalla van xuntos. Toca: cepillo.",
      "palabras": [
       "brush",
       "towel"
@@ -18277,10 +18619,14 @@
      "clave": "brush",
      "id": "3_4.marzo.s1.brush",
      "en": "Brush",
-     "lamina": "pal_brush",
+     "lamina": "pal_hairbrush",
      "significado": {
-      "gl": "Pincel",
-      "es": "Pincel"
+      "gl": "Cepillo",
+      "es": "Cepillo"
+     },
+     "xesto": {
+      "gl": "Pasar a man coma un cepillo polo pelo",
+      "es": "Pasar la mano como un cepillo por el pelo"
      }
     },
     "clap": {
@@ -18390,9 +18736,9 @@
       },
       {
        "en": "Brush",
-       "gl": "Pincel",
-       "es": "Pincel",
-       "lamina": "pal_brush"
+       "gl": "Cepillo",
+       "es": "Cepillo",
+       "lamina": "pal_hairbrush"
       },
       {
        "en": "Drum",
@@ -18509,8 +18855,8 @@
        "es": "En la comida (escena «Dedos que bailan» · más): \"Brush and towel go together. Touch the brush.\", al sentar a la mesa.",
        "en": "Brush and towel go together. Touch the brush.",
        "xesto": {
-        "gl": "Pincel e toalla van xuntos. Toca: pincel.",
-        "es": "Pincel y toalla van juntos. Toca: pincel."
+        "gl": "Cepillo e toalla van xuntos. Toca: cepillo.",
+        "es": "Cepillo y toalla van juntos. Toca: cepillo."
        }
       },
       "coche": {
@@ -18656,27 +19002,37 @@
     {
      "de": "splash",
      "tipo": "accion",
-     "a": "water"
+     "a": "water",
+     "es": "Damos con la mano y el agua va a salpicar.",
+     "gl": "Damos coa man e a auga vai salpicar."
     },
     {
      "de": "duck",
      "tipo": "lugar",
-     "a": "water"
+     "a": "water",
+     "es": "El pato nada feliz en el agua.",
+     "gl": "O pato nada feliz na auga."
     },
     {
      "de": "water",
      "tipo": "sensacion",
-     "a": "wet"
+     "a": "wet",
+     "es": "El agua te deja la barriga mojada.",
+     "gl": "A auga déixache a barriga mollada."
     },
     {
      "de": "feet",
      "tipo": "accion",
-     "a": "splash"
+     "a": "splash",
+     "es": "Mueve los pies para salpicar: ¡chof, chof!",
+     "gl": "Move os pés para salpicar: chof, chof!"
     },
     {
      "de": "bath",
      "tipo": "contiene",
-     "a": "water"
+     "a": "water",
+     "es": "El baño está lleno de agua templada.",
+     "gl": "O baño está cheo de auga morna."
     }
    ],
    "repasa": [
@@ -19241,32 +19597,44 @@
     {
      "de": "soap",
      "tipo": "lugar",
-     "a": "bath"
+     "a": "bath",
+     "es": "El jabón se escurre dentro del baño.",
+     "gl": "O xabón esvara dentro do baño."
     },
     {
      "de": "duck",
      "tipo": "lugar",
-     "a": "bath"
+     "a": "bath",
+     "es": "Un pato amarillo flota en el baño.",
+     "gl": "Un pato amarelo aboia no baño."
     },
     {
      "de": "bath",
      "tipo": "sensacion",
-     "a": "warm"
+     "a": "warm",
+     "es": "El baño está calentito. ¡Qué bien!",
+     "gl": "O baño está quentiño. Que ben!"
     },
     {
      "de": "towel",
      "tipo": "contrario",
-     "a": "bath"
+     "a": "bath",
+     "es": "Después del baño viene la toalla.",
+     "gl": "Despois do baño vén a toalla."
     },
     {
      "de": "sponge",
      "tipo": "lugar",
-     "a": "bath"
+     "a": "bath",
+     "es": "La esponja hace espuma en el baño.",
+     "gl": "A esponxa fai escuma no baño."
     },
     {
      "de": "towel",
      "tipo": "accion",
-     "a": "pat dry"
+     "a": "pat dry",
+     "es": "La toalla sirve para secar a toquecitos.",
+     "gl": "A toalla serve para secar a palmadiñas."
     }
    ],
    "repasa": [
@@ -19825,27 +20193,37 @@
     {
      "de": "soap",
      "tipo": "accion",
-     "a": "hands"
+     "a": "hands",
+     "es": "Frotamos el jabón entre las manos.",
+     "gl": "Fregamos o xabón entre as mans."
     },
     {
      "de": "water",
      "tipo": "necesita",
-     "a": "soap"
+     "a": "soap",
+     "es": "Primero echamos agua y después, jabón.",
+     "gl": "Primeiro botamos auga e despois, xabón."
     },
     {
      "de": "towel",
      "tipo": "accion",
-     "a": "dry"
+     "a": "dry",
+     "es": "Ya seco con la toalla, muy bien.",
+     "gl": "Xa seco coa toalla, moi ben."
     },
     {
      "de": "soap",
      "tipo": "partes",
-     "a": "bubbles"
+     "a": "bubbles",
+     "es": "Con jabón salen muchas burbujas. ¡Mira!",
+     "gl": "Con xabón saen moitas burbullas. Mira!"
     },
     {
      "de": "towel",
      "tipo": "accion",
-     "a": "dry off"
+     "a": "dry off",
+     "es": "Coge la toalla: ahora toca secarse.",
+     "gl": "Colle a toalla: agora toca secarse."
     }
    ],
    "repasa": [
@@ -20390,27 +20768,37 @@
     {
      "de": "bubbles",
      "tipo": "accion",
-     "a": "fly"
+     "a": "fly",
+     "es": "Las burbujas echan a volar muy alto.",
+     "gl": "As burbullas botan a voar moi alto."
     },
     {
      "de": "light",
      "tipo": "steam",
-     "a": "shadow"
+     "a": "shadow",
+     "es": "Con la luz aparece tu sombra en la pared.",
+     "gl": "Coa luz aparece a túa sombra na parede."
     },
     {
      "de": "dog",
      "tipo": "steam",
-     "a": "shadow"
+     "a": "shadow",
+     "es": "El perro de juguete también hace sombra.",
+     "gl": "O can de xoguete tamén fai sombra."
     },
     {
      "de": "hands",
      "tipo": "accion",
-     "a": "bubbles"
+     "a": "bubbles",
+     "es": "Con las manos atrapamos burbujas: ¡plop!",
+     "gl": "Coas mans atrapamos burbullas: plop!"
     },
     {
      "de": "bubbles",
      "tipo": "sensacion",
-     "a": "floating"
+     "a": "floating",
+     "es": "Las burbujas flotantes brillan delante de ti.",
+     "gl": "As burbullas flotantes brillan diante de ti."
     }
    ],
    "repasa": [
@@ -20972,32 +21360,44 @@
     {
      "de": "sand",
      "tipo": "lugar",
-     "a": "sea"
+     "a": "sea",
+     "es": "La arena está en la orilla del mar.",
+     "gl": "A area está na beira do mar."
     },
     {
      "de": "water",
      "tipo": "partes",
-     "a": "sea"
+     "a": "sea",
+     "es": "El mar está lleno de agua salada.",
+     "gl": "O mar está cheo de auga salgada."
     },
     {
      "de": "boat",
      "tipo": "lugar",
-     "a": "sea"
+     "a": "sea",
+     "es": "El barco navega despacio por el mar.",
+     "gl": "O barco navega amodo polo mar."
     },
     {
      "de": "wave",
      "tipo": "partes",
-     "a": "sea"
+     "a": "sea",
+     "es": "Una ola llega desde el mar: ¡chof!",
+     "gl": "Unha onda chega desde o mar: chof!"
     },
     {
      "de": "sun",
      "tipo": "estacion",
-     "a": "sea"
+     "a": "sea",
+     "es": "El sol brilla encima del mar azul.",
+     "gl": "O sol brilla enriba do mar azul."
     },
     {
      "de": "sea",
      "tipo": "sensacion",
-     "a": "sparkling sea"
+     "a": "sparkling sea",
+     "es": "¡Mira el mar brillante, cuántas luces!",
+     "gl": "Mira o mar brillante, cantas luces!"
     }
    ],
    "repasa": [
@@ -21158,8 +21558,8 @@
     {
      "tipo": "toca",
      "en": "Wave and sea go together. Touch wave.",
-     "es": "Saludar con la mano y mar van juntos. Toca: saludar con la mano.",
-     "gl": "Acenar e mar van xuntos. Toca: acenar.",
+     "es": "Ola y mar van juntos. Toca: ola.",
+     "gl": "Onda e mar van xuntos. Toca: onda.",
      "palabras": [
       "wave",
       "sea"
@@ -21273,10 +21673,14 @@
      "clave": "wave",
      "id": "3_4.setembro.s1.wave",
      "en": "Wave",
-     "lamina": "pal_wave",
+     "lamina": "pal_sentido_ola",
      "significado": {
-      "gl": "Acenar",
-      "es": "Saludar con la mano"
+      "gl": "Onda",
+      "es": "Ola"
+     },
+     "xesto": {
+      "gl": "Mover os brazos coma unha onda do mar",
+      "es": "Mover los brazos como una ola del mar"
      }
     }
    },
@@ -21312,9 +21716,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       },
       {
        "en": "Sun",
@@ -21399,9 +21803,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       },
       {
        "en": "Sun",
@@ -21425,8 +21829,8 @@
        "es": "En la comida (escena «El mar y la playa» · más): \"Wave and sea go together. Touch wave.\", al sentar a la mesa.",
        "en": "Wave and sea go together. Touch wave.",
        "xesto": {
-        "gl": "Acenar e mar van xuntos. Toca: acenar.",
-        "es": "Saludar con la mano y mar van juntos. Toca: saludar con la mano."
+        "gl": "Onda e mar van xuntos. Toca: onda.",
+        "es": "Ola y mar van juntos. Toca: ola."
        }
       },
       "coche": {
@@ -21572,27 +21976,37 @@
     {
      "de": "fish",
      "tipo": "lugar",
-     "a": "water"
+     "a": "water",
+     "es": "El pez nada dentro del agua clara.",
+     "gl": "O peixe nada dentro da auga clara."
     },
     {
      "de": "fish",
      "tipo": "lugar",
-     "a": "sea"
+     "a": "sea",
+     "es": "En el mar vive un pez pequeño.",
+     "gl": "No mar vive un peixe pequeno."
     },
     {
      "de": "wave",
      "tipo": "partes",
-     "a": "sea"
+     "a": "sea",
+     "es": "La ola del mar moja tus pies.",
+     "gl": "A onda do mar mólla os teus pés."
     },
     {
      "de": "boat",
      "tipo": "lugar",
-     "a": "water"
+     "a": "water",
+     "es": "El barco de papel flota en el agua.",
+     "gl": "O barco de papel aboia na auga."
     },
     {
      "de": "sea",
      "tipo": "color",
-     "a": "blue"
+     "a": "blue",
+     "es": "Qué grande es el mar y qué azul.",
+     "gl": "Que grande é o mar e que azul."
     }
    ],
    "repasa": [
@@ -21706,8 +22120,8 @@
     {
      "tipo": "toca",
      "en": "Look at the sea. Now touch wave.",
-     "es": "Mira: mar. Ahora toca: saludar con la mano.",
-     "gl": "Mira: mar. Agora toca: acenar.",
+     "es": "Mira: mar. Ahora toca: ola.",
+     "gl": "Mira: mar. Agora toca: onda.",
      "palabras": [
       "wave",
       "sea"
@@ -21843,10 +22257,14 @@
      "clave": "wave",
      "id": "3_4.setembro.s1.wave",
      "en": "Wave",
-     "lamina": "pal_wave",
+     "lamina": "pal_sentido_ola",
      "significado": {
-      "gl": "Acenar",
-      "es": "Saludar con la mano"
+      "gl": "Onda",
+      "es": "Ola"
+     },
+     "xesto": {
+      "gl": "Mover os brazos coma unha onda do mar",
+      "es": "Mover los brazos como una ola del mar"
      }
     }
    },
@@ -21864,9 +22282,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       },
       {
        "en": "Water",
@@ -22013,8 +22431,8 @@
        "es": "Al vestirse (escena «Pececitos y olas» · más): \"Look at the sea. Now touch wave.\", mientras ponemos la ropa.",
        "en": "Look at the sea. Now touch wave.",
        "xesto": {
-        "gl": "Mira: mar. Agora toca: acenar.",
-        "es": "Mira: mar. Ahora toca: saludar con la mano."
+        "gl": "Mira: mar. Agora toca: onda.",
+        "es": "Mira: mar. Ahora toca: ola."
        }
       },
       "durmir": {
@@ -22050,9 +22468,9 @@
       },
       {
        "en": "Wave",
-       "gl": "Acenar",
-       "es": "Saludar con la mano",
-       "lamina": "pal_wave"
+       "gl": "Onda",
+       "es": "Ola",
+       "lamina": "pal_sentido_ola"
       }
      ],
      "rutinas": {
@@ -22142,22 +22560,30 @@
     {
      "de": "sun",
      "tipo": "sensacion",
-     "a": "hot"
+     "a": "hot",
+     "es": "El sol de verano está muy caliente.",
+     "gl": "O sol do verán está moi quente."
     },
     {
      "de": "hat",
      "tipo": "protege",
-     "a": "sun"
+     "a": "sun",
+     "es": "El gorro nos da sombra contra el sol.",
+     "gl": "O gorro dános sombra contra o sol."
     },
     {
      "de": "water",
      "tipo": "contrario",
-     "a": "hot"
+     "a": "hot",
+     "es": "La arena está caliente y el agua, fresca.",
+     "gl": "A area está quente e a auga, fresca."
     },
     {
      "de": "ball",
      "tipo": "accion",
-     "a": "roll"
+     "a": "roll",
+     "es": "La pelota empieza a rodar por la arena.",
+     "gl": "A pelota comeza a rodar pola area."
     }
    ],
    "repasa": [
@@ -22693,27 +23119,37 @@
     {
      "de": "kiss",
      "tipo": "tipo",
-     "a": "hug"
+     "a": "hug",
+     "es": "Voy a besar tu frente y abrazar.",
+     "gl": "Vou bicar a túa testa e abrazar."
     },
     {
      "de": "smile",
      "tipo": "partes",
-     "a": "hello"
+     "a": "hello",
+     "es": "Di hola y a sonreír todos.",
+     "gl": "Di ola e a sorrir todos."
     },
     {
      "de": "baby",
      "tipo": "accion",
-     "a": "smile"
+     "a": "smile",
+     "es": "El bebé vuelve a sonreír al vernos.",
+     "gl": "O bebé volve sorrir ao vernos."
     },
     {
      "de": "hug",
      "tipo": "accion",
-     "a": "teddy"
+     "a": "teddy",
+     "es": "Vamos a abrazar al osito de peluche juntos.",
+     "gl": "Imos abrazar o osiño de peluche xuntos."
     },
     {
      "de": "teddy",
      "tipo": "sensacion",
-     "a": "treasured"
+     "a": "treasured",
+     "es": "El osito de peluche, tan querido, viene contigo.",
+     "gl": "O osiño de peluche, tan querido, vai contigo."
     }
    ],
    "repasa": [

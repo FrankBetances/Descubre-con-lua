@@ -1057,6 +1057,12 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
     # que significan en gallego o castellano.
     for path in sorted((content_dir / "escenas").glob("escenas_*.json")):
         for escena in json.loads(path.read_text(encoding="utf-8"))["escenas"]:
+            # O-20261221-12: el sentido propio de la escena (la ola, la roca) no
+            # está en el banco: el doble toque de la palabra lo dice igual.
+            for clave, palabra in escena["palabras"].items():
+                for lang in ("gl", "es"):
+                    _one(palabra["significado"][lang], lang, "tutor",
+                         f"{escena['id']}/{clave}/significado", seen, pack=True)
             for n, pregunta in enumerate(escena["cadena"], 1):
                 fonte = f"{escena['id']}/p{n}"
                 _one_neno(pregunta["en"], fonte, seen)

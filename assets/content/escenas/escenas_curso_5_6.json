@@ -47,8 +47,8 @@
      "de": "turn",
      "tipo": "accion",
      "a": "listen",
-     "es": "Vamos a girar la cabeza para escuchar mejor.",
-     "gl": "Imos xirar a cabeza para escoitar mellor."
+     "es": "Escuchamos mientras es el turno de otro.",
+     "gl": "Escoitamos mentres é a quenda doutro."
     },
     {
      "de": "quiet",
@@ -75,8 +75,8 @@
      "de": "idea",
      "tipo": "tipo",
      "a": "plan",
-     "es": "Primero salió una pequeña idea y después el plano.",
-     "gl": "Primeiro saíu unha pequena idea e despois o plano."
+     "es": "Primero salió una pequeña idea y después el plan.",
+     "gl": "Primeiro saíu unha pequena idea e despois o plan."
     },
     {
      "de": "agree",
@@ -89,8 +89,8 @@
      "de": "plan",
      "tipo": "necesita",
      "a": "friend",
-     "es": "Vas a dibujar el plano con un amigo y después a pintar.",
-     "gl": "Vas debuxar o plano cun amigo e despois pintar."
+     "es": "Vas a dibujar el plan con un amigo y después a pintar.",
+     "gl": "Vas debuxar o plan cun amigo e despois pintar."
     },
     {
      "de": "idea",
@@ -140,8 +140,8 @@
     {
      "tipo": "toca",
      "en": "We had one little idea, and then we made a plan. Which one is the idea?",
-     "es": "Primero salió una pequeña idea y después el plano. ¿Cuál es la idea?",
-     "gl": "Primeiro saíu unha pequena idea e despois o plano. Cal é a idea?",
+     "es": "Primero salió una pequeña idea y después el plan. ¿Cuál es la idea?",
+     "gl": "Primeiro saíu unha pequena idea e despois o plan. Cal é a idea?",
      "palabras": [
       "idea",
       "plan"
@@ -172,8 +172,8 @@
     {
      "tipo": "toca",
      "en": "You will draw the plan with a friend, and then paint. Can you find the plan?",
-     "es": "Vas a dibujar el plano con un amigo y después a pintar. ¿Encuentras el plano?",
-     "gl": "Vas debuxar o plano cun amigo e despois pintar. Atopas o plano?",
+     "es": "Vas a dibujar el plan con un amigo y después a pintar. ¿Encuentras el plan?",
+     "gl": "Vas debuxar o plan cun amigo e despois pintar. Atopas o plan?",
      "palabras": [
       "plan",
       "friend"
@@ -887,8 +887,12 @@
      "en": "Plan",
      "lamina": "pal_cur_plan",
      "significado": {
-      "gl": "Plano",
-      "es": "Plano"
+      "gl": "Plan",
+      "es": "Plan"
+     },
+     "xesto": {
+      "gl": "Contar cos dedos os pasos do plan",
+      "es": "Contar con los dedos los pasos del plan"
      }
     },
     "quiet": {
@@ -935,10 +939,14 @@
      "clave": "turn",
      "id": "3_4.outubro.s1.turn",
      "en": "Turn",
-     "lamina": "pal_turn",
+     "lamina": "pal_take_turns",
      "significado": {
-      "gl": "Xirar",
-      "es": "Girar"
+      "gl": "Quenda",
+      "es": "Turno"
+     },
+     "xesto": {
+      "gl": "Sinalarse un mesmo e despois o compañeiro",
+      "es": "Señalarse a uno mismo y después al compañero"
      }
     },
     "unanimous": {
@@ -998,8 +1006,8 @@
       },
       {
        "en": "Plan",
-       "gl": "Plano",
-       "es": "Plano",
+       "gl": "Plan",
+       "es": "Plan",
        "lamina": "pal_cur_plan"
       },
       {
@@ -1016,9 +1024,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       },
       {
        "en": "Quiet",
@@ -1060,8 +1068,8 @@
        "es": "Al vestirse (escena «Nuestra asamblea» · núcleo): \"We had one little idea, and then we made a plan. Which one is the idea?\", mientras ponemos la ropa.",
        "en": "We had one little idea, and then we made a plan. Which one is the idea?",
        "xesto": {
-        "gl": "Primeiro saíu unha pequena idea e despois o plano. Cal é a idea?",
-        "es": "Primero salió una pequeña idea y después el plano. ¿Cuál es la idea?"
+        "gl": "Primeiro saíu unha pequena idea e despois o plan. Cal é a idea?",
+        "es": "Primero salió una pequeña idea y después el plan. ¿Cuál es la idea?"
        }
       },
       "durmir": {
@@ -1078,8 +1086,8 @@
        "es": "En el parque (escena «Nuestra asamblea» · núcleo): \"You will draw the plan with a friend, and then paint. Can you find the plan?\", al aire libre con su gesto.",
        "en": "You will draw the plan with a friend, and then paint. Can you find the plan?",
        "xesto": {
-        "gl": "Vas debuxar o plano cun amigo e despois pintar. Atopas o plano?",
-        "es": "Vas a dibujar el plano con un amigo y después a pintar. ¿Encuentras el plano?"
+        "gl": "Vas debuxar o plan cun amigo e despois pintar. Atopas o plan?",
+        "es": "Vas a dibujar el plan con un amigo y después a pintar. ¿Encuentras el plan?"
        }
       }
      }
@@ -1115,9 +1123,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       },
       {
        "en": "Quiet",
@@ -4043,22 +4051,22 @@
      "de": "plan",
      "tipo": "accion",
      "a": "make a deal",
-     "es": "Delante del plano vamos a hacer un trato.",
-     "gl": "Diante do plano imos facer un trato."
+     "es": "Con el plan delante vamos a hacer un trato.",
+     "gl": "Co plan diante imos facer un trato."
     },
     {
      "de": "plan",
      "tipo": "sensacion",
      "a": "agreed",
-     "es": "El plano está acordado por todo el equipo.",
-     "gl": "O plano está acordado por todo o equipo."
+     "es": "El plan está acordado por todo el equipo.",
+     "gl": "O plan está acordado por todo o equipo."
     },
     {
      "de": "plan",
      "tipo": "accion",
      "a": "decide",
-     "es": "Miramos el plano juntos antes de decidir.",
-     "gl": "Miramos o plano xuntos antes de decidir."
+     "es": "Miramos el plan juntos antes de decidir.",
+     "gl": "Miramos o plan xuntos antes de decidir."
     },
     {
      "de": "make a deal",
@@ -4923,8 +4931,12 @@
      "en": "Plan",
      "lamina": "pal_cur_plan",
      "significado": {
-      "gl": "Plano",
-      "es": "Plano"
+      "gl": "Plan",
+      "es": "Plan"
+     },
+     "xesto": {
+      "gl": "Contar cos dedos os pasos do plan",
+      "es": "Contar con los dedos los pasos del plan"
      }
     },
     "plate": {
@@ -6792,8 +6804,8 @@
      "de": "heart",
      "tipo": "accion",
      "a": "beat",
-     "es": "Tu corazón marca su propio compás.",
-     "gl": "O teu corazón marca o seu propio compás."
+     "es": "El corazón se oye con cada latido.",
+     "gl": "O corazón óese con cada latexo."
     },
     {
      "de": "heart",
@@ -7536,10 +7548,14 @@
      "clave": "beat",
      "id": "2_3.outubro.s4.beat",
      "en": "Beat",
-     "lamina": "pal_beat",
+     "lamina": "pal_heartbeat",
      "significado": {
-      "gl": "Compás",
-      "es": "Compás"
+      "gl": "Latexo",
+      "es": "Latido"
+     },
+     "xesto": {
+      "gl": "Dar toquiños no peito ao ritmo do corazón",
+      "es": "Dar toquecitos en el pecho al ritmo del corazón"
      }
     },
     "beat fast": {
@@ -7851,9 +7867,9 @@
       },
       {
        "en": "Beat",
-       "gl": "Compás",
-       "es": "Compás",
-       "lamina": "pal_beat"
+       "gl": "Latexo",
+       "es": "Latido",
+       "lamina": "pal_heartbeat"
       },
       {
        "en": "Fast",
@@ -13146,7 +13162,7 @@
      "clave": "number line",
      "id": "5_6.novembro.s2.number-line",
      "en": "Number line",
-     "lamina": "pal_xesto_number_line",
+     "lamina": "pal_sentido_recta",
      "significado": {
       "gl": "Recta numérica",
       "es": "Recta numérica"
@@ -13156,7 +13172,7 @@
      "clave": "odd",
      "id": "5_6.novembro.s2.odd",
      "en": "Odd",
-     "lamina": "pal_xesto_odd",
+     "lamina": "pal_sentido_impar",
      "significado": {
       "gl": "Impar",
       "es": "Impar"
@@ -13591,8 +13607,8 @@
      "de": "pinecone",
      "tipo": "con",
      "a": "fire",
-     "es": "Una piña seca prende el fuego de los mayores.",
-     "gl": "Unha piña seca prende o lume das persoas adultas."
+     "es": "Las personas mayores encienden el fuego con una piña.",
+     "gl": "As persoas adultas prenden o lume cunha piña."
     },
     {
      "de": "pinecone",
@@ -14408,7 +14424,7 @@
      "clave": "cooker",
      "id": "5_6.novembro.s3.cooker",
      "en": "Cooker",
-     "lamina": "pal_cur_cooker",
+     "lamina": "pal_sentido_cocina",
      "significado": {
       "gl": "Cociña",
       "es": "Cocina"
@@ -14558,7 +14574,7 @@
      "clave": "oven",
      "id": "5_6.novembro.s3.oven",
      "en": "Oven",
-     "lamina": "pal_cur_oven",
+     "lamina": "pal_sentido_horno",
      "significado": {
       "gl": "Forno",
       "es": "Horno"
@@ -14711,7 +14727,7 @@
        "en": "Oven",
        "gl": "Forno",
        "es": "Horno",
-       "lamina": "pal_cur_oven"
+       "lamina": "pal_sentido_horno"
       },
       {
        "en": "Heat",
@@ -14723,7 +14739,7 @@
        "en": "Cooker",
        "gl": "Cociña",
        "es": "Cocina",
-       "lamina": "pal_cur_cooker"
+       "lamina": "pal_sentido_cocina"
       },
       {
        "en": "Pinecone",
@@ -14927,7 +14943,7 @@
        "en": "Oven",
        "gl": "Forno",
        "es": "Horno",
-       "lamina": "pal_cur_oven"
+       "lamina": "pal_sentido_horno"
       }
      ],
      "rutinas": {
@@ -18927,7 +18943,7 @@
      "de": "snowflake",
      "tipo": "partes",
      "a": "snow",
-     "es": "Copo de nieve a copo, la nieve lo cubre.",
+     "es": "Copo a copo, la nieve lo cubre todo.",
      "gl": "Folerpa a folerpa, a neve cóbreo todo."
     },
     {
@@ -21595,15 +21611,15 @@
      "de": "tree",
      "tipo": "lugar",
      "a": "square",
-     "es": "El árbol crece en un hueco cuadrado.",
-     "gl": "A árbore medra nun oco cadrado."
+     "es": "El árbol crece en medio de la plaza.",
+     "gl": "A árbore medra no medio da praza."
     },
     {
      "de": "statue",
      "tipo": "lugar",
      "a": "square",
-     "es": "La estatua se apoya en un pie cuadrado.",
-     "gl": "A estatua apóiase nun pé cadrado."
+     "es": "En la plaza hay una estatua sobre su pie.",
+     "gl": "Na praza hai unha estatua sobre o seu pé."
     },
     {
      "de": "factory",
@@ -22145,8 +22161,8 @@
        "de": "the brush is between the cup and paper",
        "tipo": "accion",
        "a": "square",
-       "es": "En la mesa cuadrada, el pincel está entre el vaso y el papel.",
-       "gl": "Na mesa cadrada, o pincel está entre o vaso e o papel."
+       "es": "En la plaza, el pincel está entre el vaso y el papel.",
+       "gl": "Na praza, o pincel está entre o vaso e o papel."
       }
      ],
      "cadena": [
@@ -22182,9 +22198,9 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "On our square table, the brush is between the cup and paper. Show me!",
-       "es": "En la mesa cuadrada, el pincel está entre el vaso y el papel. ¡Enséñamelo!",
-       "gl": "Na mesa cadrada, o pincel está entre o vaso e o papel. Ensínamo!",
+       "en": "In the square, the brush is between the cup and paper. Show me!",
+       "es": "En la plaza, el pincel está entre el vaso y el papel. ¡Enséñamelo!",
+       "gl": "Na praza, o pincel está entre o vaso e o papel. Ensínamo!",
        "palabras": [
         "the brush is between the cup and paper",
         "square"
@@ -22515,10 +22531,14 @@
      "clave": "square",
      "id": "2_3.marzo.s1.oval",
      "en": "Square",
-     "lamina": "pal_square",
+     "lamina": "pal_town_square",
      "significado": {
-      "gl": "Cadrado",
-      "es": "Cuadrado"
+      "gl": "Praza",
+      "es": "Plaza"
+     },
+     "xesto": {
+      "gl": "Debuxar cos brazos unha praza grande arredor",
+      "es": "Dibujar con los brazos una plaza grande alrededor"
      }
     },
     "statue": {
@@ -22771,9 +22791,9 @@
      "pezas": [
       {
        "en": "Square",
-       "gl": "Cadrado",
-       "es": "Cuadrado",
-       "lamina": "pal_square"
+       "gl": "Praza",
+       "es": "Plaza",
+       "lamina": "pal_town_square"
       },
       {
        "en": "Statue",
@@ -22985,8 +23005,8 @@
      "de": "boat",
      "tipo": "lugar",
      "a": "busy port",
-     "es": "El barco entra en un puerto con trabajo.",
-     "gl": "O barco entra nun porto con traballo."
+     "es": "El barco entra en un puerto con mucho trabajo.",
+     "gl": "O barco entra nun porto con moito traballo."
     },
     {
      "de": "lighthouse",
@@ -23966,7 +23986,7 @@
      "clave": "old days",
      "id": "5_6.xaneiro.s2.old-days",
      "en": "Old days",
-     "lamina": "pal_cur_old_days",
+     "lamina": "pal_sentido_antigamente",
      "significado": {
       "gl": "Antigamente",
       "es": "Antiguamente"
@@ -23996,10 +24016,14 @@
      "clave": "sailing ship",
      "id": "5_6.xaneiro.s2.sailing-ship",
      "en": "Sailing ship",
-     "lamina": "pal_sailing_ship",
+     "lamina": "pal_sentido_veleiro",
      "significado": {
       "gl": "Galeón",
       "es": "Galeón"
+     },
+     "xesto": {
+      "gl": "Balancearse coma un barco grande",
+      "es": "Balancearse como un barco grande"
      }
     },
     "sea": {
@@ -24081,7 +24105,7 @@
        "en": "Old days",
        "gl": "Antigamente",
        "es": "Antiguamente",
-       "lamina": "pal_cur_old_days"
+       "lamina": "pal_sentido_antigamente"
       },
       {
        "en": "Lighthouse",
@@ -24174,7 +24198,7 @@
        "en": "Sailing ship",
        "gl": "Galeón",
        "es": "Galeón",
-       "lamina": "pal_sailing_ship"
+       "lamina": "pal_sentido_veleiro"
       },
       {
        "en": "Boat",
@@ -28427,8 +28451,8 @@
      "de": "turn",
      "tipo": "accion",
      "a": "leader",
-     "es": "El líder sabe girar para mirar a todos.",
-     "gl": "O líder sabe xirar para mirar a todos."
+     "es": "El líder avisa a quién le toca el turno.",
+     "gl": "O líder avisa de quen é a quenda."
     },
     {
      "de": "ask",
@@ -29426,10 +29450,14 @@
      "clave": "turn",
      "id": "3_4.outubro.s1.turn",
      "en": "Turn",
-     "lamina": "pal_turn",
+     "lamina": "pal_take_turns",
      "significado": {
-      "gl": "Xirar",
-      "es": "Girar"
+      "gl": "Quenda",
+      "es": "Turno"
+     },
+     "xesto": {
+      "gl": "Sinalarse un mesmo e despois o compañeiro",
+      "es": "Señalarse a uno mismo y después al compañero"
      }
     },
     "well-rehearsed": {
@@ -29493,9 +29521,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       }
      ],
      "rutinas": {
@@ -29592,9 +29620,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       }
      ],
      "rutinas": {
@@ -37480,7 +37508,11 @@
      "lamina": "pal_middle",
      "significado": {
       "gl": "Medio",
-      "es": "Mitad"
+      "es": "Medio"
+     },
+     "xesto": {
+      "gl": "Sinalar o centro",
+      "es": "Señalar el centro"
      }
     },
     "mix colours": {
@@ -37659,7 +37691,7 @@
       {
        "en": "Middle",
        "gl": "Medio",
-       "es": "Mitad",
+       "es": "Medio",
        "lamina": "pal_middle"
       },
       {
@@ -37869,7 +37901,7 @@
       {
        "en": "Middle",
        "gl": "Medio",
-       "es": "Mitad",
+       "es": "Medio",
        "lamina": "pal_middle"
       }
      ],
@@ -39366,15 +39398,15 @@
      "de": "crab",
      "tipo": "lugar",
      "a": "rock",
-     "es": "El cangrejo se deja mecer junto a las piedras.",
-     "gl": "O cangrexo déixase arrolar xunto ás pedras."
+     "es": "El cangrejo se esconde junto a la roca.",
+     "gl": "O cangrexo agóchase xunto á rocha."
     },
     {
      "de": "mussel",
      "tipo": "lugar",
      "a": "rock",
-     "es": "Las olas pueden mecer al mejillón en su sitio.",
-     "gl": "As ondas poden arrolar o mexillón no seu sitio."
+     "es": "El mejillón se agarra fuerte a la roca.",
+     "gl": "O mexillón agárrase forte á rocha."
     },
     {
      "de": "seaweed",
@@ -40156,7 +40188,7 @@
      "clave": "cave",
      "id": "5_6.abril.s2.cave",
      "en": "Cave",
-     "lamina": "pal_cur_cave",
+     "lamina": "pal_sentido_cova",
      "significado": {
       "gl": "Cova",
       "es": "Cueva"
@@ -40316,10 +40348,14 @@
      "clave": "rock",
      "id": "3_4.setembro.s3.rock",
      "en": "Rock",
-     "lamina": "pal_rock",
+     "lamina": "pal_sentido_rocha",
      "significado": {
-      "gl": "Arrolar",
-      "es": "Mecer"
+      "gl": "Rocha",
+      "es": "Roca"
+     },
+     "xesto": {
+      "gl": "Encollerse no chan, quieto coma unha rocha",
+      "es": "Encogerse en el suelo, quieto como una roca"
      }
     },
     "scallop": {
@@ -40501,7 +40537,7 @@
        "en": "Cave",
        "gl": "Cova",
        "es": "Cueva",
-       "lamina": "pal_cur_cave"
+       "lamina": "pal_sentido_cova"
       },
       {
        "en": "Seaweed",
@@ -40598,9 +40634,9 @@
       },
       {
        "en": "Rock",
-       "gl": "Arrolar",
-       "es": "Mecer",
-       "lamina": "pal_rock"
+       "gl": "Rocha",
+       "es": "Roca",
+       "lamina": "pal_sentido_rocha"
       },
       {
        "en": "Green",
@@ -41747,7 +41783,7 @@
      "clave": "save",
      "id": "5_6.abril.s3.save",
      "en": "Save",
-     "lamina": "pal_cur_save",
+     "lamina": "pal_sentido_aforrar",
      "significado": {
       "gl": "Aforrar",
       "es": "Ahorrar"
@@ -41880,7 +41916,7 @@
        "en": "Save",
        "gl": "Aforrar",
        "es": "Ahorrar",
-       "lamina": "pal_cur_save"
+       "lamina": "pal_sentido_aforrar"
       },
       {
        "en": "Energy",
@@ -42078,7 +42114,7 @@
        "en": "Save",
        "gl": "Aforrar",
        "es": "Ahorrar",
-       "lamina": "pal_cur_save"
+       "lamina": "pal_sentido_aforrar"
       }
      ],
      "rutinas": {
@@ -43571,7 +43607,7 @@
      "tipo": "contiene",
      "a": "happy",
      "es": "En el panel de las emociones hay alguien contento.",
-     "gl": "No panel das emocións hai un neno contento."
+     "gl": "No panel das emocións hai alguén contento."
     },
     {
      "de": "happy",
@@ -45007,8 +45043,8 @@
      "de": "turn",
      "tipo": "tipo",
      "a": "share",
-     "es": "Podemos compartir la peonza y verla girar.",
-     "gl": "Podemos compartir a buxaina e vela xirar."
+     "es": "Compartir también es esperar el turno.",
+     "gl": "Compartir tamén é agardar a quenda."
     },
     {
      "de": "share",
@@ -46034,10 +46070,14 @@
      "clave": "turn",
      "id": "3_4.outubro.s1.turn",
      "en": "Turn",
-     "lamina": "pal_turn",
+     "lamina": "pal_take_turns",
      "significado": {
-      "gl": "Xirar",
-      "es": "Girar"
+      "gl": "Quenda",
+      "es": "Turno"
+     },
+     "xesto": {
+      "gl": "Sinalarse un mesmo e despois o compañeiro",
+      "es": "Señalarse a uno mismo y después al compañero"
      }
     },
     "understanding": {
@@ -46131,9 +46171,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       }
      ],
      "rutinas": {
@@ -46230,9 +46270,9 @@
       },
       {
        "en": "Turn",
-       "gl": "Xirar",
-       "es": "Girar",
-       "lamina": "pal_turn"
+       "gl": "Quenda",
+       "es": "Turno",
+       "lamina": "pal_take_turns"
       }
      ],
      "rutinas": {
@@ -49179,8 +49219,8 @@
      "de": "long",
      "tipo": "contrario",
      "a": "short",
-     "es": "El tren es largo y el banco es bajo.",
-     "gl": "O tren é longo e o banco é baixo."
+     "es": "El tren es largo y el lápiz es corto.",
+     "gl": "O tren é longo e o lapis é curto."
     },
     {
      "de": "high",
@@ -49200,8 +49240,8 @@
      "de": "short",
      "tipo": "sonido",
      "a": "high",
-     "es": "Un tubo bajo, pequeñito, suena muy agudo: ¡pii!",
-     "gl": "Un tubo baixo, pequerrecho, soa moi agudo: pii!"
+     "es": "Un tubo corto, pequeñito, suena muy agudo: ¡pii!",
+     "gl": "Un tubo curto, pequerrecho, soa moi agudo: pii!"
     },
     {
      "de": "tube",
@@ -49228,8 +49268,8 @@
      "de": "proud",
      "tipo": "sensacion",
      "a": "high",
-     "es": "Levantas la cabeza bien alta cuando estás orgulloso.",
-     "gl": "Levantas a cabeza ben alta cando estás orgulloso."
+     "es": "Cuando estás orgulloso, cantas bien agudo: ¡la!",
+     "gl": "Cando estás orgulloso, cantas ben agudo: la!"
     },
     {
      "de": "future",
@@ -49286,9 +49326,9 @@
     },
     {
      "tipo": "toca",
-     "en": "You hold your head high when you feel proud. Who is proud?",
-     "es": "Levantas la cabeza bien alta cuando estás orgulloso. ¿Quién está orgulloso?",
-     "gl": "Levantas a cabeza ben alta cando estás orgulloso. Quen está orgulloso?",
+     "en": "When you feel proud, you sing high: la! Who is proud?",
+     "es": "Cuando estás orgulloso, cantas bien agudo: ¡la! ¿Quién está orgulloso?",
+     "gl": "Cando estás orgulloso, cantas ben agudo: la! Quen está orgulloso?",
      "palabras": [
       "proud",
       "high"
@@ -49586,8 +49626,8 @@
        "de": "grown so much",
        "tipo": "accion",
        "a": "high",
-       "es": "Has crecido tanto que ya llegas más alto.",
-       "gl": "Medraches tanto que xa chegas máis alto."
+       "es": "Has crecido mucho, y todavía sabes cantar agudo.",
+       "gl": "Medraches moito, e aínda sabes cantar agudo."
       },
       {
        "de": "hug lúa goodbye",
@@ -49647,9 +49687,9 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "You have grown so much that you can reach high now. Stretch up!",
-       "es": "Has crecido tanto que ya llegas más alto. ¡Estírate hacia arriba!",
-       "gl": "Medraches tanto que xa chegas máis alto. Estírate cara arriba!",
+       "en": "You have grown so much, and you can still sing high. Try it!",
+       "es": "Has crecido mucho, y todavía sabes cantar agudo. ¡Prueba!",
+       "gl": "Medraches moito, e aínda sabes cantar agudo. Proba!",
        "palabras": [
         "grown so much",
         "high"
@@ -49821,8 +49861,8 @@
        "de": "we have grown so much in five years",
        "tipo": "accion",
        "a": "short",
-       "es": "Eras bajito, ¡y hemos crecido mucho en cinco años!",
-       "gl": "Eras baixiño, e medramos moito en cinco anos!"
+       "es": "Antes una línea corta, ahora una línea larga: ¡hemos crecido mucho en cinco años!",
+       "gl": "Antes unha liña curta, agora unha liña longa: medramos moito en cinco anos!"
       },
       {
        "de": "when i was two, i couldn't write my name, but now i can",
@@ -49888,9 +49928,9 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "You were short, and now we have grown so much in five years! Stand tall!",
-       "es": "Eras bajito, ¡y hemos crecido mucho en cinco años! ¡Ponte bien alto!",
-       "gl": "Eras baixiño, e medramos moito en cinco anos! Ponte ben alto!",
+       "en": "A short line then, a long line now: we have grown so much in five years! Stand tall!",
+       "es": "Antes una línea corta, ahora una línea larga: ¡hemos crecido mucho en cinco años! ¡Ponte bien alto!",
+       "gl": "Antes unha liña curta, agora unha liña longa: medramos moito en cinco anos! Ponte ben alto!",
        "palabras": [
         "we have grown so much in five years",
         "short"
@@ -50028,6 +50068,10 @@
      "significado": {
       "gl": "Agudo, aguda",
       "es": "Agudo, aguda"
+     },
+     "xesto": {
+      "gl": "Subir a man ao cantar unha nota aguda",
+      "es": "Subir la mano al cantar una nota aguda"
      }
     },
     "hug lúa goodbye": {
@@ -50144,10 +50188,14 @@
      "clave": "short",
      "id": "3_4.outubro.s4.short",
      "en": "Short",
-     "lamina": "pal_short",
+     "lamina": "pal_sentido_curto",
      "significado": {
-      "gl": "Baixo, baixa",
-      "es": "Bajo, baja"
+      "gl": "Curto, curta",
+      "es": "Corto, corta"
+     },
+     "xesto": {
+      "gl": "Xuntar as mans deixando pouco espazo entre elas",
+      "es": "Juntar las manos dejando poco espacio entre ellas"
      }
     },
     "stick in photos": {
@@ -50291,9 +50339,9 @@
       },
       {
        "en": "Short",
-       "gl": "Baixo, baixa",
-       "es": "Bajo, baja",
-       "lamina": "pal_short"
+       "gl": "Curto, curta",
+       "es": "Corto, corta",
+       "lamina": "pal_sentido_curto"
       }
      ],
      "rutinas": {
@@ -50325,12 +50373,12 @@
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (escena «Cinco anos con Lúa» · núcleo): \"You hold your head high when you feel proud. Who is proud?\", mentres pomos a roupa.",
-       "es": "Al vestirse (escena «Cinco años con Lúa» · núcleo): \"You hold your head high when you feel proud. Who is proud?\", mientras ponemos la ropa.",
-       "en": "You hold your head high when you feel proud. Who is proud?",
+       "gl": "Ao vestirse (escena «Cinco anos con Lúa» · núcleo): \"When you feel proud, you sing high: la! Who is proud?\", mentres pomos a roupa.",
+       "es": "Al vestirse (escena «Cinco años con Lúa» · núcleo): \"When you feel proud, you sing high: la! Who is proud?\", mientras ponemos la ropa.",
+       "en": "When you feel proud, you sing high: la! Who is proud?",
        "xesto": {
-        "gl": "Levantas a cabeza ben alta cando estás orgulloso. Quen está orgulloso?",
-        "es": "Levantas la cabeza bien alta cuando estás orgulloso. ¿Quién está orgulloso?"
+        "gl": "Cando estás orgulloso, cantas ben agudo: la! Quen está orgulloso?",
+        "es": "Cuando estás orgulloso, cantas bien agudo: ¡la! ¿Quién está orgulloso?"
        }
       },
       "durmir": {
@@ -50396,9 +50444,9 @@
       },
       {
        "en": "Short",
-       "gl": "Baixo, baixa",
-       "es": "Bajo, baja",
-       "lamina": "pal_short"
+       "gl": "Curto, curta",
+       "es": "Corto, corta",
+       "lamina": "pal_sentido_curto"
       }
      ],
      "rutinas": {
@@ -51491,7 +51539,7 @@
      "clave": "primary",
      "id": "5_6.xuno.s2.primary",
      "en": "Primary",
-     "lamina": "pal_cur_primary",
+     "lamina": "pal_sentido_primaria",
      "significado": {
       "gl": "Primaria",
       "es": "Primaria"
@@ -51630,7 +51678,7 @@
        "en": "Primary",
        "gl": "Primaria",
        "es": "Primaria",
-       "lamina": "pal_cur_primary"
+       "lamina": "pal_sentido_primaria"
       },
       {
        "en": "Write",

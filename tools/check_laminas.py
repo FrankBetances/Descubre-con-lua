@@ -138,6 +138,11 @@ def main() -> int:
                 )
 
             tipo = forma.get("t")
+            # El painter solo entiende M, L, Q, C y Z, en mayúsculas: una T o
+            # una orden relativa sale sin relleno o torcida en el móvil.
+            raras = sorted(set(re.findall(r"[A-Za-z]", str(forma.get("d", "")))) - set("MLQCZ"))
+            if raras:
+                fallos.append(f"{donde}: órdenes de ruta que la app no pinta: {raras}")
             if tipo not in CLAVES_POR_TIPO:
                 fallos.append(f"{donde}: tipo desconocido {tipo!r}")
                 continue

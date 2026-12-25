@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 
 import '../../data/models/leccion_model.dart';
 import '../../data/models/phonetic_viseme_lexicon.dart';
+import '../../data/models/tpr_curriculum_scheduler.dart';
 import '../../data/models/word_item_model.dart';
 import '../localization/app_language.dart';
 import '../localization/localized_string.dart';
@@ -17,13 +18,27 @@ class PalabraEscena {
   final String? lamina;
   final LocalizedString significado;
 
+  /// O-20261224-1: el gesto, solo si esta escena fija el sentido de la palabra.
+  final LocalizedString? xesto;
+
   const PalabraEscena({
     required this.clave,
     required this.id,
     required this.en,
     required this.lamina,
     required this.significado,
+    this.xesto,
   });
+
+  /// La entrada del banco con el sentido de esta escena.
+  TprWord noSeuSentido(TprWord w) => xesto == null
+      ? w
+      : w.conSentido(
+          gl: significado.gl,
+          es: significado.es,
+          lamina: lamina,
+          tprAction: xesto!,
+        );
 
   /// La palabra como ítem de la sesión: misma voz, lámina y significado.
   WordItem toWordItem() => PhoneticVisemeLexicon.resolve(
@@ -39,6 +54,9 @@ class PalabraEscena {
         lamina: j['lamina'] as String?,
         significado:
             LocalizedString.fromJson(j['significado'] as Map<String, dynamic>),
+        xesto: j['xesto'] == null
+            ? null
+            : LocalizedString.fromJson(j['xesto'] as Map<String, dynamic>),
       );
 }
 
@@ -126,8 +144,7 @@ class ConexionEscena {
   final String tipo;
   final String a;
 
-  /// La frase que une las dos palabras, escrita a mano (lunes a jueves de 2 a
-  /// 6 años).
+  /// La frase que une las dos palabras, escrita a mano.
   final LocalizedString? frase;
 
   const ConexionEscena({
@@ -137,36 +154,9 @@ class ConexionEscena {
     this.frase,
   });
 
-  /// La conexión dicha en la lengua de la pantalla, con el inglés de las dos
-  /// palabras: «lantern lleva dentro candle».
-  String? enTexto(EscenaSemana e, AppLanguage lang) {
-    if (frase case final f?) return f.resolve(lang);
-    final x = e.palabras[de]?.en, y = e.palabras[a]?.en;
-    final como = tipos[tipo]?.resolve(lang);
-    return x == null || y == null || como == null ? null : '$x $como $y';
-  }
-
-  static const tipos = <String, LocalizedString>{
-    'accion': LocalizedString(gl: 'faise con', es: 'se hace con'),
-    'lugar': LocalizedString(gl: 'está en', es: 'está en'),
-    'contrario':
-        LocalizedString(gl: 'é o contrario de', es: 'es lo contrario de'),
-    'color': LocalizedString(gl: 'é de cor', es: 'es de color'),
-    'partes': LocalizedString(gl: 'ten', es: 'tiene'),
-    'tamano': LocalizedString(gl: 'é', es: 'es'),
-    'tipo': LocalizedString(gl: 'vai con', es: 'va con'),
-    'estacion': LocalizedString(gl: 'vai con', es: 'va con'),
-    'necesita': LocalizedString(gl: 'necesita', es: 'necesita'),
-    'protege': LocalizedString(gl: 'protexe con', es: 'protege con'),
-    'con': LocalizedString(gl: 'vai con', es: 'va con'),
-    'contiene': LocalizedString(gl: 'leva dentro', es: 'lleva dentro'),
-    'peso': LocalizedString(gl: 'pesa', es: 'pesa'),
-    'sabor': LocalizedString(gl: 'sabe', es: 'sabe'),
-    'sensacion': LocalizedString(gl: 'é', es: 'es'),
-    'sonido': LocalizedString(gl: 'soa', es: 'suena'),
-    'steam': LocalizedString(
-        gl: 'no experimento, con', es: 'en el experimento, con'),
-  };
+  /// La frase escrita, en la lengua de la pantalla. Sin ella no se pinta
+  /// nada: una frase de plantilla mezclaba lenguas (O-20261224-1).
+  String? enTexto(AppLanguage lang) => frase?.resolve(lang);
 
   factory ConexionEscena.fromJson(Map<String, dynamic> j) => ConexionEscena(
         de: j['de'] as String,

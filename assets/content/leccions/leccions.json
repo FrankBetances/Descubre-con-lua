@@ -27838,7 +27838,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           },
           {
            "en": "Away",
@@ -27848,7 +27848,7 @@
             "gl": "Levar algo ao seu sitio",
             "es": "Llevar algo a su sitio"
            },
-           "lamina": "pal_cur_away"
+           "lamina": "pal_sentido_gardar"
           }
          ],
          "rutinas": {
@@ -28915,7 +28915,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           },
           {
            "en": "Carry carefully",
@@ -29628,7 +29628,7 @@
           "gl": "Pousar algo coa man",
           "es": "Dejar algo con la mano"
          },
-         "lamina": "pal_cur_put"
+         "lamina": "pal_sentido_por"
         },
         {
          "tipo": "verb",
@@ -29658,7 +29658,7 @@
           "gl": "Abrir unha porta de armario",
           "es": "Abrir una puerta de armario"
          },
-         "lamina": "pal_cur_cupboard"
+         "lamina": "pal_sentido_armario"
         },
         {
          "tipo": "noun",
@@ -29673,7 +29673,7 @@
           "gl": "Levar algo ao seu sitio",
           "es": "Llevar algo a su sitio"
          },
-         "lamina": "pal_cur_away"
+         "lamina": "pal_sentido_gardar"
         },
         {
          "tipo": "noun",
@@ -29939,7 +29939,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           },
           {
            "en": "Carry carefully",
@@ -29959,7 +29959,7 @@
             "gl": "Abrir unha porta de armario",
             "es": "Abrir una puerta de armario"
            },
-           "lamina": "pal_cur_cupboard"
+           "lamina": "pal_sentido_armario"
           },
           {
            "en": "Away",
@@ -29969,7 +29969,7 @@
             "gl": "Levar algo ao seu sitio",
             "es": "Llevar algo a su sitio"
            },
-           "lamina": "pal_cur_away"
+           "lamina": "pal_sentido_gardar"
           },
           {
            "en": "Book",
@@ -30215,7 +30215,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           },
           {
            "en": "Hello!",
@@ -30802,7 +30802,7 @@
           "gl": "Pousar algo coa man",
           "es": "Dejar algo con la mano"
          },
-         "lamina": "pal_cur_put"
+         "lamina": "pal_sentido_por"
         },
         {
          "tipo": "verb",
@@ -30832,7 +30832,7 @@
           "gl": "Abrir unha porta de armario",
           "es": "Abrir una puerta de armario"
          },
-         "lamina": "pal_cur_cupboard"
+         "lamina": "pal_sentido_armario"
         },
         {
          "tipo": "noun",
@@ -30847,7 +30847,7 @@
           "gl": "Levar algo ao seu sitio",
           "es": "Llevar algo a su sitio"
          },
-         "lamina": "pal_cur_away"
+         "lamina": "pal_sentido_gardar"
         },
         {
          "tipo": "noun",
@@ -31831,7 +31831,7 @@
           "gl": "Pousar algo coa man",
           "es": "Dejar algo con la mano"
          },
-         "lamina": "pal_cur_put"
+         "lamina": "pal_sentido_por"
         },
         {
          "tipo": "verb",
@@ -31861,7 +31861,7 @@
           "gl": "Abrir unha porta de armario",
           "es": "Abrir una puerta de armario"
          },
-         "lamina": "pal_cur_cupboard"
+         "lamina": "pal_sentido_armario"
         },
         {
          "tipo": "noun",
@@ -31876,7 +31876,7 @@
           "gl": "Levar algo ao seu sitio",
           "es": "Llevar algo a su sitio"
          },
-         "lamina": "pal_cur_away"
+         "lamina": "pal_sentido_gardar"
         },
         {
          "tipo": "noun",
@@ -32806,11 +32806,11 @@
          "pezas": [
           {
            "en": "Go",
-           "gl": "Ir",
-           "es": "Ir",
+           "gl": "Xa!",
+           "es": "¡Ya!",
            "xesto": {
-            "gl": "Dar un paso adiante ao escoitar a palabra",
-            "es": "Dar un paso adelante al oír la palabra"
+            "gl": "Agardar quieto e saír andando ao escoitar a palabra",
+            "es": "Esperar quieto y salir andando al oír la palabra"
            },
            "lamina": "pal_go"
           },
@@ -34273,11 +34273,11 @@
          "pezas": [
           {
            "en": "Go",
-           "gl": "Ir",
-           "es": "Ir",
+           "gl": "Xa!",
+           "es": "¡Ya!",
            "xesto": {
-            "gl": "Dar un paso adiante ao escoitar a palabra",
-            "es": "Dar un paso adelante al oír la palabra"
+            "gl": "Agardar quieto e saír andando ao escoitar a palabra",
+            "es": "Esperar quieto y salir andando al oír la palabra"
            },
            "lamina": "pal_go"
           },
@@ -34490,7 +34490,7 @@
           "gl": "Pousar algo coa man",
           "es": "Dejar algo con la mano"
          },
-         "lamina": "pal_cur_put"
+         "lamina": "pal_sentido_por"
         },
         {
          "tipo": "verb",
@@ -34520,7 +34520,7 @@
           "gl": "Abrir unha porta de armario",
           "es": "Abrir una puerta de armario"
          },
-         "lamina": "pal_cur_cupboard"
+         "lamina": "pal_sentido_armario"
         },
         {
          "tipo": "noun",
@@ -34535,7 +34535,7 @@
           "gl": "Levar algo ao seu sitio",
           "es": "Llevar algo a su sitio"
          },
-         "lamina": "pal_cur_away"
+         "lamina": "pal_sentido_gardar"
         },
         {
          "tipo": "noun",
@@ -35189,11 +35189,11 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Ir",
-         "es": "Ir",
+         "gl": "Xa!",
+         "es": "¡Ya!",
          "xesto": {
-          "gl": "Dar un paso adiante ao escoitar a palabra",
-          "es": "Dar un paso adelante al oír la palabra"
+          "gl": "Agardar quieto e saír andando ao escoitar a palabra",
+          "es": "Esperar quieto y salir andando al oír la palabra"
          },
          "lamina": "pal_go"
         }
@@ -35784,7 +35784,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           }
          ],
          "rutinas": {
@@ -37093,11 +37093,11 @@
          "pezas": [
           {
            "en": "Go",
-           "gl": "Ir",
-           "es": "Ir",
+           "gl": "Xa!",
+           "es": "¡Ya!",
            "xesto": {
-            "gl": "Dar un paso adiante ao escoitar a palabra",
-            "es": "Dar un paso adelante al oír la palabra"
+            "gl": "Agardar quieto e saír andando ao escoitar a palabra",
+            "es": "Esperar quieto y salir andando al oír la palabra"
            },
            "lamina": "pal_go"
           },
@@ -38341,7 +38341,7 @@
           "gl": "Tocar o chan",
           "es": "Tocar el suelo"
          },
-         "lamina": "pal_cur_ground"
+         "lamina": "pal_sentido_chan"
         },
         {
          "tipo": "verb",
@@ -38707,7 +38707,7 @@
             "gl": "Tocar o chan",
             "es": "Tocar el suelo"
            },
-           "lamina": "pal_cur_ground"
+           "lamina": "pal_sentido_chan"
           },
           {
            "en": "Point at",
@@ -39881,7 +39881,7 @@
           "gl": "Tocar o chan",
           "es": "Tocar el suelo"
          },
-         "lamina": "pal_cur_ground"
+         "lamina": "pal_sentido_chan"
         },
         {
          "tipo": "verb",
@@ -40297,13 +40297,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Agudo, aguda",
-         "es": "Agudo, aguda",
+         "gl": "Alto, alta",
+         "es": "Alto, alta",
          "xesto": {
-          "gl": "Subir a man ao cantar unha nota aguda",
-          "es": "Subir la mano al cantar una nota aguda"
+          "gl": "Estirar o brazo cara arriba",
+          "es": "Estirar el brazo hacia arriba"
          },
-         "lamina": "pal_high"
+         "lamina": "pal_sentido_alto"
         },
         {
          "tipo": "adjective",
@@ -40618,13 +40618,13 @@
           },
           {
            "en": "High",
-           "gl": "Agudo, aguda",
-           "es": "Agudo, aguda",
+           "gl": "Alto, alta",
+           "es": "Alto, alta",
            "xesto": {
-            "gl": "Subir a man ao cantar unha nota aguda",
-            "es": "Subir la mano al cantar una nota aguda"
+            "gl": "Estirar o brazo cara arriba",
+            "es": "Estirar el brazo hacia arriba"
            },
-           "lamina": "pal_high"
+           "lamina": "pal_sentido_alto"
           },
           {
            "en": "Chilly wind",
@@ -40938,7 +40938,7 @@
           "gl": "Pousar algo coa man",
           "es": "Dejar algo con la mano"
          },
-         "lamina": "pal_cur_put"
+         "lamina": "pal_sentido_por"
         },
         {
          "tipo": "verb",
@@ -40968,7 +40968,7 @@
           "gl": "Abrir unha porta de armario",
           "es": "Abrir una puerta de armario"
          },
-         "lamina": "pal_cur_cupboard"
+         "lamina": "pal_sentido_armario"
         },
         {
          "tipo": "noun",
@@ -40983,7 +40983,7 @@
           "gl": "Levar algo ao seu sitio",
           "es": "Llevar algo a su sitio"
          },
-         "lamina": "pal_cur_away"
+         "lamina": "pal_sentido_gardar"
         },
         {
          "tipo": "noun",
@@ -41298,7 +41298,7 @@
           "gl": "Tocar o chan",
           "es": "Tocar el suelo"
          },
-         "lamina": "pal_cur_ground"
+         "lamina": "pal_sentido_chan"
         },
         {
          "tipo": "verb",
@@ -41712,13 +41712,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Agudo, aguda",
-         "es": "Agudo, aguda",
+         "gl": "Alto, alta",
+         "es": "Alto, alta",
          "xesto": {
-          "gl": "Subir a man ao cantar unha nota aguda",
-          "es": "Subir la mano al cantar una nota aguda"
+          "gl": "Estirar o brazo cara arriba",
+          "es": "Estirar el brazo hacia arriba"
          },
-         "lamina": "pal_high"
+         "lamina": "pal_sentido_alto"
         },
         {
          "tipo": "adjective",
@@ -42452,7 +42452,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           }
          ],
          "rutinas": {
@@ -43458,13 +43458,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Agudo, aguda",
-         "es": "Agudo, aguda",
+         "gl": "Alto, alta",
+         "es": "Alto, alta",
          "xesto": {
-          "gl": "Subir a man ao cantar unha nota aguda",
-          "es": "Subir la mano al cantar una nota aguda"
+          "gl": "Estirar o brazo cara arriba",
+          "es": "Estirar el brazo hacia arriba"
          },
-         "lamina": "pal_high"
+         "lamina": "pal_sentido_alto"
         },
         {
          "tipo": "adjective",
@@ -44142,7 +44142,7 @@
             "gl": "Tocar o chan",
             "es": "Tocar el suelo"
            },
-           "lamina": "pal_cur_ground"
+           "lamina": "pal_sentido_chan"
           }
          ],
          "rutinas": {
@@ -44672,7 +44672,7 @@
           "gl": "Tocar o chan",
           "es": "Tocar el suelo"
          },
-         "lamina": "pal_cur_ground"
+         "lamina": "pal_sentido_chan"
         },
         {
          "tipo": "verb",
@@ -46653,13 +46653,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Agudo, aguda",
-         "es": "Agudo, aguda",
+         "gl": "Alto, alta",
+         "es": "Alto, alta",
          "xesto": {
-          "gl": "Subir a man ao cantar unha nota aguda",
-          "es": "Subir la mano al cantar una nota aguda"
+          "gl": "Estirar o brazo cara arriba",
+          "es": "Estirar el brazo hacia arriba"
          },
-         "lamina": "pal_high"
+         "lamina": "pal_sentido_alto"
         },
         {
          "tipo": "adjective",
@@ -51980,7 +51980,7 @@
           "gl": "Tocar o chan",
           "es": "Tocar el suelo"
          },
-         "lamina": "pal_cur_ground"
+         "lamina": "pal_sentido_chan"
         },
         {
          "tipo": "verb",
@@ -54126,13 +54126,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Agudo, aguda",
-         "es": "Agudo, aguda",
+         "gl": "Alto, alta",
+         "es": "Alto, alta",
          "xesto": {
-          "gl": "Subir a man ao cantar unha nota aguda",
-          "es": "Subir la mano al cantar una nota aguda"
+          "gl": "Estirar o brazo cara arriba",
+          "es": "Estirar el brazo hacia arriba"
          },
-         "lamina": "pal_high"
+         "lamina": "pal_sentido_alto"
         },
         {
          "tipo": "adjective",
@@ -55704,7 +55704,7 @@
           "gl": "Pousar algo coa man",
           "es": "Dejar algo con la mano"
          },
-         "lamina": "pal_cur_put"
+         "lamina": "pal_sentido_por"
         },
         {
          "tipo": "verb",
@@ -55734,7 +55734,7 @@
           "gl": "Abrir unha porta de armario",
           "es": "Abrir una puerta de armario"
          },
-         "lamina": "pal_cur_cupboard"
+         "lamina": "pal_sentido_armario"
         },
         {
          "tipo": "noun",
@@ -55749,7 +55749,7 @@
           "gl": "Levar algo ao seu sitio",
           "es": "Llevar algo a su sitio"
          },
-         "lamina": "pal_cur_away"
+         "lamina": "pal_sentido_gardar"
         },
         {
          "tipo": "noun",
@@ -57330,7 +57330,7 @@
             "gl": "Sentar e agarrarse",
             "es": "Sentarse y agarrarse"
            },
-           "lamina": "pal_cur_passenger"
+           "lamina": "pal_sentido_pasaxeiro"
           },
           {
            "en": "Engine",
@@ -57423,7 +57423,7 @@
             "gl": "Pousar algo coa man",
             "es": "Dejar algo con la mano"
            },
-           "lamina": "pal_cur_put"
+           "lamina": "pal_sentido_por"
           }
          ],
          "rutinas": {
@@ -58223,7 +58223,7 @@
           "gl": "Sentar e agarrarse",
           "es": "Sentarse y agarrarse"
          },
-         "lamina": "pal_cur_passenger"
+         "lamina": "pal_sentido_pasaxeiro"
         },
         {
          "tipo": "noun",
@@ -59010,7 +59010,7 @@
             "gl": "Sentar e agarrarse",
             "es": "Sentarse y agarrarse"
            },
-           "lamina": "pal_cur_passenger"
+           "lamina": "pal_sentido_pasaxeiro"
           },
           {
            "en": "Engine",
@@ -60423,7 +60423,7 @@
           "gl": "Sentar e agarrarse",
           "es": "Sentarse y agarrarse"
          },
-         "lamina": "pal_cur_passenger"
+         "lamina": "pal_sentido_pasaxeiro"
         },
         {
          "tipo": "noun",
@@ -62190,7 +62190,7 @@
           "gl": "Sentar e agarrarse",
           "es": "Sentarse y agarrarse"
          },
-         "lamina": "pal_cur_passenger"
+         "lamina": "pal_sentido_pasaxeiro"
         },
         {
          "tipo": "noun",
@@ -65739,7 +65739,7 @@
           "gl": "Sentar e agarrarse",
           "es": "Sentarse y agarrarse"
          },
-         "lamina": "pal_cur_passenger"
+         "lamina": "pal_sentido_pasaxeiro"
         },
         {
          "tipo": "noun",
@@ -67326,7 +67326,7 @@
           "gl": "Tocar o chan",
           "es": "Tocar el suelo"
          },
-         "lamina": "pal_cur_ground"
+         "lamina": "pal_sentido_chan"
         },
         {
          "tipo": "verb",
@@ -69442,13 +69442,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Agudo, aguda",
-         "es": "Agudo, aguda",
+         "gl": "Alto, alta",
+         "es": "Alto, alta",
          "xesto": {
-          "gl": "Subir a man ao cantar unha nota aguda",
-          "es": "Subir la mano al cantar una nota aguda"
+          "gl": "Estirar o brazo cara arriba",
+          "es": "Estirar el brazo hacia arriba"
          },
-         "lamina": "pal_high"
+         "lamina": "pal_sentido_alto"
         },
         {
          "tipo": "adjective",
@@ -73382,7 +73382,7 @@
           "gl": "Sentar e agarrarse",
           "es": "Sentarse y agarrarse"
          },
-         "lamina": "pal_cur_passenger"
+         "lamina": "pal_sentido_pasaxeiro"
         },
         {
          "tipo": "noun",
@@ -87933,7 +87933,7 @@
           "gl": "Nadar cos brazos",
           "es": "Nadar con los brazos"
          },
-         "lamina": "pal_cur_pool"
+         "lamina": "pal_sentido_piscina"
         },
         {
          "tipo": "verb",
@@ -88299,7 +88299,7 @@
             "gl": "Nadar cos brazos",
             "es": "Nadar con los brazos"
            },
-           "lamina": "pal_cur_pool"
+           "lamina": "pal_sentido_piscina"
           },
           {
            "en": "Drink",
@@ -88605,7 +88605,7 @@
             "gl": "Nadar cos brazos",
             "es": "Nadar con los brazos"
            },
-           "lamina": "pal_cur_pool"
+           "lamina": "pal_sentido_piscina"
           },
           {
            "en": "Street",
@@ -88738,7 +88738,7 @@
           "gl": "Sentar e agarrarse",
           "es": "Sentarse y agarrarse"
          },
-         "lamina": "pal_cur_passenger"
+         "lamina": "pal_sentido_pasaxeiro"
         },
         {
          "tipo": "noun",
@@ -89535,7 +89535,7 @@
           "gl": "Abrir e pechar a pinza",
           "es": "Abrir y cerrar la pinza"
          },
-         "lamina": "pal_clothes_peg"
+         "lamina": "pal_sentido_pinza"
         },
         {
          "tipo": "noun",
@@ -90017,7 +90017,7 @@
           "gl": "Nadar cos brazos",
           "es": "Nadar con los brazos"
          },
-         "lamina": "pal_cur_pool"
+         "lamina": "pal_sentido_piscina"
         },
         {
          "tipo": "verb",
@@ -90432,7 +90432,7 @@
             "gl": "Abrir e pechar a pinza",
             "es": "Abrir y cerrar la pinza"
            },
-           "lamina": "pal_clothes_peg"
+           "lamina": "pal_sentido_pinza"
           },
           {
            "en": "Laundry basket",
@@ -91546,7 +91546,7 @@
           "gl": "Nadar cos brazos",
           "es": "Nadar con los brazos"
          },
-         "lamina": "pal_cur_pool"
+         "lamina": "pal_sentido_piscina"
         },
         {
          "tipo": "verb",
@@ -91861,7 +91861,7 @@
           "gl": "Abrir e pechar a pinza",
           "es": "Abrir y cerrar la pinza"
          },
-         "lamina": "pal_clothes_peg"
+         "lamina": "pal_sentido_pinza"
         },
         {
          "tipo": "noun",
@@ -92073,7 +92073,7 @@
           "gl": "Man que ondula cara adiante",
           "es": "Mano que ondula hacia delante"
          },
-         "lamina": "pal_cur_river"
+         "lamina": "pal_sentido_rio"
         },
         {
          "tipo": "noun",
@@ -92103,7 +92103,7 @@
           "gl": "Sinalar o mar ao lonxe",
           "es": "Señalar el mar a lo lejos"
          },
-         "lamina": "pal_cur_coast"
+         "lamina": "pal_sentido_costa"
         },
         {
          "tipo": "noun",
@@ -92136,19 +92136,19 @@
          "lamina": "pal_paddle_boat"
         },
         {
-         "tipo": "noun",
+         "tipo": "verb",
          "en": "Sink",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Lavabo",
-         "es": "Lavabo",
+         "gl": "Afundirse",
+         "es": "Hundirse",
          "xesto": {
-          "gl": "Inclinarse sobre un lavabo imaxinario",
-          "es": "Inclinarse sobre un lavabo imaginario"
+          "gl": "Agacharse amodiño ata o chan",
+          "es": "Agacharse despacio hasta el suelo"
          },
-         "lamina": "pal_sink"
+         "lamina": "pal_sentido_afundirse"
         },
         {
          "tipo": "noun",
@@ -92469,7 +92469,7 @@
             "gl": "Man que ondula cara adiante",
             "es": "Mano que ondula hacia delante"
            },
-           "lamina": "pal_cur_river"
+           "lamina": "pal_sentido_rio"
           },
           {
            "en": "Flag",
@@ -92489,7 +92489,7 @@
             "gl": "Sinalar o mar ao lonxe",
             "es": "Señalar el mar a lo lejos"
            },
-           "lamina": "pal_cur_coast"
+           "lamina": "pal_sentido_costa"
           },
           {
            "en": "White sail",
@@ -92513,13 +92513,13 @@
           },
           {
            "en": "Sink",
-           "gl": "Lavabo",
-           "es": "Lavabo",
+           "gl": "Afundirse",
+           "es": "Hundirse",
            "xesto": {
-            "gl": "Inclinarse sobre un lavabo imaxinario",
-            "es": "Inclinarse sobre un lavabo imaginario"
+            "gl": "Agacharse amodiño ata o chan",
+            "es": "Agacharse despacio hasta el suelo"
            },
-           "lamina": "pal_sink"
+           "lamina": "pal_sentido_afundirse"
           },
           {
            "en": "Rowing boat",
@@ -93723,7 +93723,7 @@
           "gl": "Abrir e pechar a pinza",
           "es": "Abrir y cerrar la pinza"
          },
-         "lamina": "pal_clothes_peg"
+         "lamina": "pal_sentido_pinza"
         },
         {
          "tipo": "noun",
@@ -93933,7 +93933,7 @@
           "gl": "Man que ondula cara adiante",
           "es": "Mano que ondula hacia delante"
          },
-         "lamina": "pal_cur_river"
+         "lamina": "pal_sentido_rio"
         },
         {
          "tipo": "noun",
@@ -93963,7 +93963,7 @@
           "gl": "Sinalar o mar ao lonxe",
           "es": "Señalar el mar a lo lejos"
          },
-         "lamina": "pal_cur_coast"
+         "lamina": "pal_sentido_costa"
         },
         {
          "tipo": "noun",
@@ -93996,19 +93996,19 @@
          "lamina": "pal_paddle_boat"
         },
         {
-         "tipo": "noun",
+         "tipo": "verb",
          "en": "Sink",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Lavabo",
-         "es": "Lavabo",
+         "gl": "Afundirse",
+         "es": "Hundirse",
          "xesto": {
-          "gl": "Inclinarse sobre un lavabo imaxinario",
-          "es": "Inclinarse sobre un lavabo imaginario"
+          "gl": "Agacharse amodiño ata o chan",
+          "es": "Agacharse despacio hasta el suelo"
          },
-         "lamina": "pal_sink"
+         "lamina": "pal_sentido_afundirse"
         },
         {
          "tipo": "noun",
@@ -95480,7 +95480,7 @@
           "gl": "Nadar cos brazos",
           "es": "Nadar con los brazos"
          },
-         "lamina": "pal_cur_pool"
+         "lamina": "pal_sentido_piscina"
         },
         {
          "tipo": "verb",
@@ -95795,7 +95795,7 @@
           "gl": "Abrir e pechar a pinza",
           "es": "Abrir y cerrar la pinza"
          },
-         "lamina": "pal_clothes_peg"
+         "lamina": "pal_sentido_pinza"
         },
         {
          "tipo": "noun",
@@ -96005,7 +96005,7 @@
           "gl": "Man que ondula cara adiante",
           "es": "Mano que ondula hacia delante"
          },
-         "lamina": "pal_cur_river"
+         "lamina": "pal_sentido_rio"
         },
         {
          "tipo": "noun",
@@ -96035,7 +96035,7 @@
           "gl": "Sinalar o mar ao lonxe",
           "es": "Señalar el mar a lo lejos"
          },
-         "lamina": "pal_cur_coast"
+         "lamina": "pal_sentido_costa"
         },
         {
          "tipo": "noun",
@@ -96068,19 +96068,19 @@
          "lamina": "pal_paddle_boat"
         },
         {
-         "tipo": "noun",
+         "tipo": "verb",
          "en": "Sink",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Lavabo",
-         "es": "Lavabo",
+         "gl": "Afundirse",
+         "es": "Hundirse",
          "xesto": {
-          "gl": "Inclinarse sobre un lavabo imaxinario",
-          "es": "Inclinarse sobre un lavabo imaginario"
+          "gl": "Agacharse amodiño ata o chan",
+          "es": "Agacharse despacio hasta el suelo"
          },
-         "lamina": "pal_sink"
+         "lamina": "pal_sentido_afundirse"
         },
         {
          "tipo": "noun",
@@ -97967,7 +97967,7 @@
           "gl": "Abrir e pechar a pinza",
           "es": "Abrir y cerrar la pinza"
          },
-         "lamina": "pal_clothes_peg"
+         "lamina": "pal_sentido_pinza"
         },
         {
          "tipo": "noun",
@@ -98177,7 +98177,7 @@
           "gl": "Man que ondula cara adiante",
           "es": "Mano que ondula hacia delante"
          },
-         "lamina": "pal_cur_river"
+         "lamina": "pal_sentido_rio"
         },
         {
          "tipo": "noun",
@@ -98207,7 +98207,7 @@
           "gl": "Sinalar o mar ao lonxe",
           "es": "Señalar el mar a lo lejos"
          },
-         "lamina": "pal_cur_coast"
+         "lamina": "pal_sentido_costa"
         },
         {
          "tipo": "noun",
@@ -98240,19 +98240,19 @@
          "lamina": "pal_paddle_boat"
         },
         {
-         "tipo": "noun",
+         "tipo": "verb",
          "en": "Sink",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Lavabo",
-         "es": "Lavabo",
+         "gl": "Afundirse",
+         "es": "Hundirse",
          "xesto": {
-          "gl": "Inclinarse sobre un lavabo imaxinario",
-          "es": "Inclinarse sobre un lavabo imaginario"
+          "gl": "Agacharse amodiño ata o chan",
+          "es": "Agacharse despacio hasta el suelo"
          },
-         "lamina": "pal_sink"
+         "lamina": "pal_sentido_afundirse"
         },
         {
          "tipo": "noun",
@@ -98882,7 +98882,7 @@
           "gl": "Nadar cos brazos",
           "es": "Nadar con los brazos"
          },
-         "lamina": "pal_cur_pool"
+         "lamina": "pal_sentido_piscina"
         },
         {
          "tipo": "verb",
@@ -102779,7 +102779,7 @@
           "gl": "Nadar cos brazos",
           "es": "Nadar con los brazos"
          },
-         "lamina": "pal_cur_pool"
+         "lamina": "pal_sentido_piscina"
         },
         {
          "tipo": "verb",
@@ -103094,7 +103094,7 @@
           "gl": "Abrir e pechar a pinza",
           "es": "Abrir y cerrar la pinza"
          },
-         "lamina": "pal_clothes_peg"
+         "lamina": "pal_sentido_pinza"
         },
         {
          "tipo": "noun",
@@ -103304,7 +103304,7 @@
           "gl": "Man que ondula cara adiante",
           "es": "Mano que ondula hacia delante"
          },
-         "lamina": "pal_cur_river"
+         "lamina": "pal_sentido_rio"
         },
         {
          "tipo": "noun",
@@ -103334,7 +103334,7 @@
           "gl": "Sinalar o mar ao lonxe",
           "es": "Señalar el mar a lo lejos"
          },
-         "lamina": "pal_cur_coast"
+         "lamina": "pal_sentido_costa"
         },
         {
          "tipo": "noun",
@@ -103367,19 +103367,19 @@
          "lamina": "pal_paddle_boat"
         },
         {
-         "tipo": "noun",
+         "tipo": "verb",
          "en": "Sink",
          "que": {
-          "gl": "Nome: unha cousa",
-          "es": "Nombre: una cosa"
+          "gl": "Verbo: unha acción",
+          "es": "Verbo: una acción"
          },
-         "gl": "Lavabo",
-         "es": "Lavabo",
+         "gl": "Afundirse",
+         "es": "Hundirse",
          "xesto": {
-          "gl": "Inclinarse sobre un lavabo imaxinario",
-          "es": "Inclinarse sobre un lavabo imaginario"
+          "gl": "Agacharse amodiño ata o chan",
+          "es": "Agacharse despacio hasta el suelo"
          },
-         "lamina": "pal_sink"
+         "lamina": "pal_sentido_afundirse"
         },
         {
          "tipo": "noun",
@@ -104477,13 +104477,13 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Acenar",
-         "es": "Saludar con la mano",
+         "gl": "Onda",
+         "es": "Ola",
          "xesto": {
-          "gl": "Mover a man dun lado a outro para saudar",
-          "es": "Mover la mano de un lado a otro para saludar"
+          "gl": "Mover os brazos coma unha onda do mar",
+          "es": "Mover los brazos como una ola del mar"
          },
-         "lamina": "pal_wave"
+         "lamina": "pal_sentido_ola"
         },
         {
          "tipo": "verb",
@@ -104860,13 +104860,13 @@
           },
           {
            "en": "Wave",
-           "gl": "Acenar",
-           "es": "Saludar con la mano",
+           "gl": "Onda",
+           "es": "Ola",
            "xesto": {
-            "gl": "Mover a man dun lado a outro para saudar",
-            "es": "Mover la mano de un lado a otro para saludar"
+            "gl": "Mover os brazos coma unha onda do mar",
+            "es": "Mover los brazos como una ola del mar"
            },
-           "lamina": "pal_wave"
+           "lamina": "pal_sentido_ola"
           },
           {
            "en": "Look up",
@@ -105387,13 +105387,13 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Acenar",
-         "es": "Saludar con la mano",
+         "gl": "Onda",
+         "es": "Ola",
          "xesto": {
-          "gl": "Mover a man dun lado a outro para saudar",
-          "es": "Mover la mano de un lado a otro para saludar"
+          "gl": "Mover os brazos coma unha onda do mar",
+          "es": "Mover los brazos como una ola del mar"
          },
-         "lamina": "pal_wave"
+         "lamina": "pal_sentido_ola"
         },
         {
          "tipo": "verb",
@@ -106694,13 +106694,13 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Acenar",
-         "es": "Saludar con la mano",
+         "gl": "Onda",
+         "es": "Ola",
          "xesto": {
-          "gl": "Mover a man dun lado a outro para saudar",
-          "es": "Mover la mano de un lado a otro para saludar"
+          "gl": "Mover os brazos coma unha onda do mar",
+          "es": "Mover los brazos como una ola del mar"
          },
-         "lamina": "pal_wave"
+         "lamina": "pal_sentido_ola"
         },
         {
          "tipo": "verb",
@@ -110418,13 +110418,13 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Acenar",
-         "es": "Saludar con la mano",
+         "gl": "Onda",
+         "es": "Ola",
          "xesto": {
-          "gl": "Mover a man dun lado a outro para saudar",
-          "es": "Mover la mano de un lado a otro para saludar"
+          "gl": "Mover os brazos coma unha onda do mar",
+          "es": "Mover los brazos como una ola del mar"
          },
-         "lamina": "pal_wave"
+         "lamina": "pal_sentido_ola"
         },
         {
          "tipo": "verb",
@@ -119007,13 +119007,13 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Acenar",
-         "es": "Saludar con la mano",
+         "gl": "Onda",
+         "es": "Ola",
          "xesto": {
-          "gl": "Mover a man dun lado a outro para saudar",
-          "es": "Mover la mano de un lado a otro para saludar"
+          "gl": "Mover os brazos coma unha onda do mar",
+          "es": "Mover los brazos como una ola del mar"
          },
-         "lamina": "pal_wave"
+         "lamina": "pal_sentido_ola"
         },
         {
          "tipo": "verb",
@@ -130690,7 +130690,7 @@
           "gl": "Meter a cabeza no xersei",
           "es": "Meter la cabeza en el jersey"
          },
-         "lamina": "pal_cur_sweater"
+         "lamina": "pal_sentido_xersei"
         },
         {
          "tipo": "noun",
@@ -131091,7 +131091,7 @@
             "gl": "Meter a cabeza no xersei",
             "es": "Meter la cabeza en el jersey"
            },
-           "lamina": "pal_cur_sweater"
+           "lamina": "pal_sentido_xersei"
           },
           {
            "en": "Glove",
@@ -132641,7 +132641,7 @@
           "gl": "Meter a cabeza no xersei",
           "es": "Meter la cabeza en el jersey"
          },
-         "lamina": "pal_cur_sweater"
+         "lamina": "pal_sentido_xersei"
         },
         {
          "tipo": "noun",
@@ -134880,7 +134880,7 @@
           "gl": "Meter a cabeza no xersei",
           "es": "Meter la cabeza en el jersey"
          },
-         "lamina": "pal_cur_sweater"
+         "lamina": "pal_sentido_xersei"
         },
         {
          "tipo": "noun",
@@ -139478,13 +139478,13 @@
           "gl": "Verbo: unha acción",
           "es": "Verbo: una acción"
          },
-         "gl": "Acenar",
-         "es": "Saludar con la mano",
+         "gl": "Onda",
+         "es": "Ola",
          "xesto": {
-          "gl": "Mover a man dun lado a outro para saudar",
-          "es": "Mover la mano de un lado a otro para saludar"
+          "gl": "Mover os brazos coma unha onda do mar",
+          "es": "Mover los brazos como una ola del mar"
          },
-         "lamina": "pal_wave"
+         "lamina": "pal_sentido_ola"
         },
         {
          "tipo": "verb",
@@ -140080,7 +140080,7 @@
           "gl": "Meter a cabeza no xersei",
           "es": "Meter la cabeza en el jersey"
          },
-         "lamina": "pal_cur_sweater"
+         "lamina": "pal_sentido_xersei"
         },
         {
          "tipo": "noun",
@@ -141353,7 +141353,7 @@
           "gl": "Xirar coa saia",
           "es": "Girar con la falda"
          },
-         "lamina": "pal_cur_skirt"
+         "lamina": "pal_sentido_saia"
         },
         {
          "tipo": "adjective",
@@ -141809,7 +141809,7 @@
             "gl": "Xirar coa saia",
             "es": "Girar con la falda"
            },
-           "lamina": "pal_cur_skirt"
+           "lamina": "pal_sentido_saia"
           },
           {
            "en": "Tight",
@@ -143825,7 +143825,7 @@
           "gl": "Xirar coa saia",
           "es": "Girar con la falda"
          },
-         "lamina": "pal_cur_skirt"
+         "lamina": "pal_sentido_saia"
         },
         {
          "tipo": "adjective",
@@ -146562,7 +146562,7 @@
           "gl": "Xirar coa saia",
           "es": "Girar con la falda"
          },
-         "lamina": "pal_cur_skirt"
+         "lamina": "pal_sentido_saia"
         },
         {
          "tipo": "adjective",
@@ -151298,7 +151298,7 @@
           "gl": "Meter a cabeza no xersei",
           "es": "Meter la cabeza en el jersey"
          },
-         "lamina": "pal_cur_sweater"
+         "lamina": "pal_sentido_xersei"
         },
         {
          "tipo": "noun",
@@ -151703,7 +151703,7 @@
           "gl": "Xirar coa saia",
           "es": "Girar con la falda"
          },
-         "lamina": "pal_cur_skirt"
+         "lamina": "pal_sentido_saia"
         },
         {
          "tipo": "adjective",
@@ -163455,7 +163455,7 @@
           "gl": "Xirar coa saia",
           "es": "Girar con la falda"
          },
-         "lamina": "pal_cur_skirt"
+         "lamina": "pal_sentido_saia"
         },
         {
          "tipo": "adjective",
@@ -164823,13 +164823,13 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Pincel",
-         "es": "Pincel",
+         "gl": "Cepillo",
+         "es": "Cepillo",
          "xesto": {
-          "gl": "Mover un pincel imaxinario de arriba abaixo",
-          "es": "Mover un pincel imaginario de arriba abajo"
+          "gl": "Pasar a man coma un cepillo polo pelo",
+          "es": "Pasar la mano como un cepillo por el pelo"
          },
-         "lamina": "pal_brush"
+         "lamina": "pal_hairbrush"
         },
         {
          "tipo": "phrase",
@@ -165324,13 +165324,13 @@
           },
           {
            "en": "Brush",
-           "gl": "Pincel",
-           "es": "Pincel",
+           "gl": "Cepillo",
+           "es": "Cepillo",
            "xesto": {
-            "gl": "Mover un pincel imaxinario de arriba abaixo",
-            "es": "Mover un pincel imaginario de arriba abajo"
+            "gl": "Pasar a man coma un cepillo polo pelo",
+            "es": "Pasar la mano como un cepillo por el pelo"
            },
-           "lamina": "pal_brush"
+           "lamina": "pal_hairbrush"
           },
           {
            "en": "Which one is blue?",
@@ -167360,13 +167360,13 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Pincel",
-         "es": "Pincel",
+         "gl": "Cepillo",
+         "es": "Cepillo",
          "xesto": {
-          "gl": "Mover un pincel imaxinario de arriba abaixo",
-          "es": "Mover un pincel imaginario de arriba abajo"
+          "gl": "Pasar a man coma un cepillo polo pelo",
+          "es": "Pasar la mano como un cepillo por el pelo"
          },
-         "lamina": "pal_brush"
+         "lamina": "pal_hairbrush"
         },
         {
          "tipo": "phrase",
@@ -167898,13 +167898,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Baixo, baixa",
-         "es": "Bajo, baja",
+         "gl": "Curto, curta",
+         "es": "Corto, corta",
          "xesto": {
-          "gl": "Agacharse e facerse baixiño",
-          "es": "Agacharse y hacerse bajito"
+          "gl": "Xuntar as mans deixando pouco espazo entre elas",
+          "es": "Juntar las manos dejando poco espacio entre ellas"
          },
-         "lamina": "pal_short"
+         "lamina": "pal_sentido_curto"
         },
         {
          "tipo": "adjective",
@@ -168370,13 +168370,13 @@
           },
           {
            "en": "Short",
-           "gl": "Baixo, baixa",
-           "es": "Bajo, baja",
+           "gl": "Curto, curta",
+           "es": "Corto, corta",
            "xesto": {
-            "gl": "Agacharse e facerse baixiño",
-            "es": "Agacharse y hacerse bajito"
+            "gl": "Xuntar as mans deixando pouco espazo entre elas",
+            "es": "Juntar las manos dejando poco espacio entre ellas"
            },
-           "lamina": "pal_short"
+           "lamina": "pal_sentido_curto"
           },
           {
            "en": "Flat",
@@ -169982,13 +169982,13 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Pincel",
-         "es": "Pincel",
+         "gl": "Cepillo",
+         "es": "Cepillo",
          "xesto": {
-          "gl": "Mover un pincel imaxinario de arriba abaixo",
-          "es": "Mover un pincel imaginario de arriba abajo"
+          "gl": "Pasar a man coma un cepillo polo pelo",
+          "es": "Pasar la mano como un cepillo por el pelo"
          },
-         "lamina": "pal_brush"
+         "lamina": "pal_hairbrush"
         },
         {
          "tipo": "phrase",
@@ -170518,13 +170518,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Baixo, baixa",
-         "es": "Bajo, baja",
+         "gl": "Curto, curta",
+         "es": "Corto, corta",
          "xesto": {
-          "gl": "Agacharse e facerse baixiño",
-          "es": "Agacharse y hacerse bajito"
+          "gl": "Xuntar as mans deixando pouco espazo entre elas",
+          "es": "Juntar las manos dejando poco espacio entre ellas"
          },
-         "lamina": "pal_short"
+         "lamina": "pal_sentido_curto"
         },
         {
          "tipo": "adjective",
@@ -173616,13 +173616,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Baixo, baixa",
-         "es": "Bajo, baja",
+         "gl": "Curto, curta",
+         "es": "Corto, corta",
          "xesto": {
-          "gl": "Agacharse e facerse baixiño",
-          "es": "Agacharse y hacerse bajito"
+          "gl": "Xuntar as mans deixando pouco espazo entre elas",
+          "es": "Juntar las manos dejando poco espacio entre ellas"
          },
-         "lamina": "pal_short"
+         "lamina": "pal_sentido_curto"
         },
         {
          "tipo": "adjective",
@@ -174734,13 +174734,13 @@
           },
           {
            "en": "Brush",
-           "gl": "Pincel",
-           "es": "Pincel",
+           "gl": "Cepillo",
+           "es": "Cepillo",
            "xesto": {
-            "gl": "Mover un pincel imaxinario de arriba abaixo",
-            "es": "Mover un pincel imaginario de arriba abajo"
+            "gl": "Pasar a man coma un cepillo polo pelo",
+            "es": "Pasar la mano como un cepillo por el pelo"
            },
-           "lamina": "pal_brush"
+           "lamina": "pal_hairbrush"
           }
          ],
          "rutinas": {
@@ -175094,7 +175094,7 @@
           "gl": "Meter a cabeza no xersei",
           "es": "Meter la cabeza en el jersey"
          },
-         "lamina": "pal_cur_sweater"
+         "lamina": "pal_sentido_xersei"
         },
         {
          "tipo": "noun",
@@ -175699,13 +175699,13 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Pincel",
-         "es": "Pincel",
+         "gl": "Cepillo",
+         "es": "Cepillo",
          "xesto": {
-          "gl": "Mover un pincel imaxinario de arriba abaixo",
-          "es": "Mover un pincel imaginario de arriba abajo"
+          "gl": "Pasar a man coma un cepillo polo pelo",
+          "es": "Pasar la mano como un cepillo por el pelo"
          },
-         "lamina": "pal_brush"
+         "lamina": "pal_hairbrush"
         },
         {
          "tipo": "phrase",
@@ -178868,13 +178868,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Baixo, baixa",
-         "es": "Bajo, baja",
+         "gl": "Curto, curta",
+         "es": "Corto, corta",
          "xesto": {
-          "gl": "Agacharse e facerse baixiño",
-          "es": "Agacharse y hacerse bajito"
+          "gl": "Xuntar as mans deixando pouco espazo entre elas",
+          "es": "Juntar las manos dejando poco espacio entre ellas"
          },
-         "lamina": "pal_short"
+         "lamina": "pal_sentido_curto"
         },
         {
          "tipo": "adjective",
@@ -185465,8 +185465,8 @@
          "gl": "Randeeira",
          "es": "Columpio",
          "xesto": {
-          "gl": "Xirar en círculo coas mans estiradas",
-          "es": "Girar en círculo con las manos estiradas"
+          "gl": "Balancearse adiante e atrás coma nunha randeeira",
+          "es": "Balancearse adelante y atrás como en un columpio"
          },
          "lamina": "pal_swing"
         }
@@ -187715,7 +187715,7 @@
           "gl": "Xirar coa saia",
           "es": "Girar con la falda"
          },
-         "lamina": "pal_cur_skirt"
+         "lamina": "pal_sentido_saia"
         },
         {
          "tipo": "adjective",
@@ -187919,13 +187919,13 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Pincel",
-         "es": "Pincel",
+         "gl": "Cepillo",
+         "es": "Cepillo",
          "xesto": {
-          "gl": "Mover un pincel imaxinario de arriba abaixo",
-          "es": "Mover un pincel imaginario de arriba abajo"
+          "gl": "Pasar a man coma un cepillo polo pelo",
+          "es": "Pasar la mano como un cepillo por el pelo"
          },
-         "lamina": "pal_brush"
+         "lamina": "pal_hairbrush"
         },
         {
          "tipo": "phrase",
@@ -190999,13 +190999,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Baixo, baixa",
-         "es": "Bajo, baja",
+         "gl": "Curto, curta",
+         "es": "Corto, corta",
          "xesto": {
-          "gl": "Agacharse e facerse baixiño",
-          "es": "Agacharse y hacerse bajito"
+          "gl": "Xuntar as mans deixando pouco espazo entre elas",
+          "es": "Juntar las manos dejando poco espacio entre ellas"
          },
-         "lamina": "pal_short"
+         "lamina": "pal_sentido_curto"
         },
         {
          "tipo": "adjective",
@@ -213963,13 +213963,13 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Pincel",
-         "es": "Pincel",
+         "gl": "Cepillo",
+         "es": "Cepillo",
          "xesto": {
-          "gl": "Mover un pincel imaxinario de arriba abaixo",
-          "es": "Mover un pincel imaginario de arriba abajo"
+          "gl": "Pasar a man coma un cepillo polo pelo",
+          "es": "Pasar la mano como un cepillo por el pelo"
          },
-         "lamina": "pal_brush"
+         "lamina": "pal_hairbrush"
         },
         {
          "tipo": "phrase",
@@ -214499,13 +214499,13 @@
           "gl": "Adxectivo: como é",
           "es": "Adjetivo: cómo es"
          },
-         "gl": "Baixo, baixa",
-         "es": "Bajo, baja",
+         "gl": "Curto, curta",
+         "es": "Corto, corta",
          "xesto": {
-          "gl": "Agacharse e facerse baixiño",
-          "es": "Agacharse y hacerse bajito"
+          "gl": "Xuntar as mans deixando pouco espazo entre elas",
+          "es": "Juntar las manos dejando poco espacio entre ellas"
          },
-         "lamina": "pal_short"
+         "lamina": "pal_sentido_curto"
         },
         {
          "tipo": "adjective",
@@ -229788,7 +229788,7 @@
           "gl": "Brazos arriba de gol",
           "es": "Brazos arriba de gol"
          },
-         "lamina": "pal_cur_score"
+         "lamina": "pal_sentido_marcar"
         },
         {
          "tipo": "verb",
@@ -230234,7 +230234,7 @@
             "gl": "Brazos arriba de gol",
             "es": "Brazos arriba de gol"
            },
-           "lamina": "pal_cur_score"
+           "lamina": "pal_sentido_marcar"
           },
           {
            "en": "Tag",
@@ -231660,7 +231660,7 @@
           "gl": "Brazos arriba de gol",
           "es": "Brazos arriba de gol"
          },
-         "lamina": "pal_cur_score"
+         "lamina": "pal_sentido_marcar"
         },
         {
          "tipo": "verb",
@@ -233883,7 +233883,7 @@
           "gl": "Brazos arriba de gol",
           "es": "Brazos arriba de gol"
          },
-         "lamina": "pal_cur_score"
+         "lamina": "pal_sentido_marcar"
         },
         {
          "tipo": "verb",
@@ -238245,7 +238245,7 @@
           "gl": "Brazos arriba de gol",
           "es": "Brazos arriba de gol"
          },
-         "lamina": "pal_cur_score"
+         "lamina": "pal_sentido_marcar"
         },
         {
          "tipo": "verb",
@@ -248657,7 +248657,7 @@
           "gl": "Brazos arriba de gol",
           "es": "Brazos arriba de gol"
          },
-         "lamina": "pal_cur_score"
+         "lamina": "pal_sentido_marcar"
         },
         {
          "tipo": "verb",
@@ -271258,7 +271258,7 @@
           "gl": "Brazos arriba de gol",
           "es": "Brazos arriba de gol"
          },
-         "lamina": "pal_cur_score"
+         "lamina": "pal_sentido_marcar"
         },
         {
          "tipo": "verb",
@@ -281747,7 +281747,7 @@
           "gl": "Botar azucre cunha culler",
           "es": "Echar azúcar con una cuchara"
          },
-         "lamina": "pal_cur_sugar"
+         "lamina": "pal_sentido_azucre"
         },
         {
          "tipo": "adjective",
@@ -282319,7 +282319,7 @@
             "gl": "Botar azucre cunha culler",
             "es": "Echar azúcar con una cuchara"
            },
-           "lamina": "pal_cur_sugar"
+           "lamina": "pal_sentido_azucre"
           },
           {
            "en": "Delicious",
@@ -282765,7 +282765,7 @@
             "gl": "Botar azucre cunha culler",
             "es": "Echar azúcar con una cuchara"
            },
-           "lamina": "pal_cur_sugar"
+           "lamina": "pal_sentido_azucre"
           },
           {
            "en": "Mountain",
@@ -284435,7 +284435,7 @@
           "gl": "Botar azucre cunha culler",
           "es": "Echar azúcar con una cuchara"
          },
-         "lamina": "pal_cur_sugar"
+         "lamina": "pal_sentido_azucre"
         },
         {
          "tipo": "adjective",
@@ -284928,7 +284928,7 @@
           "gl": "Mans moi xuntas",
           "es": "Manos muy juntas"
          },
-         "lamina": "pal_cur_narrow"
+         "lamina": "pal_sentido_estreito"
         },
         {
          "tipo": "noun",
@@ -285425,7 +285425,7 @@
             "gl": "Mans moi xuntas",
             "es": "Manos muy juntas"
            },
-           "lamina": "pal_cur_narrow"
+           "lamina": "pal_sentido_estreito"
           },
           {
            "en": "Order",
@@ -287115,7 +287115,7 @@
           "gl": "Botar azucre cunha culler",
           "es": "Echar azúcar con una cuchara"
          },
-         "lamina": "pal_cur_sugar"
+         "lamina": "pal_sentido_azucre"
         },
         {
          "tipo": "adjective",
@@ -287606,7 +287606,7 @@
           "gl": "Mans moi xuntas",
           "es": "Manos muy juntas"
          },
-         "lamina": "pal_cur_narrow"
+         "lamina": "pal_sentido_estreito"
         },
         {
          "tipo": "noun",
@@ -290623,7 +290623,7 @@
           "gl": "Mans moi xuntas",
           "es": "Manos muy juntas"
          },
-         "lamina": "pal_cur_narrow"
+         "lamina": "pal_sentido_estreito"
         },
         {
          "tipo": "noun",
@@ -291806,7 +291806,7 @@
             "gl": "Botar azucre cunha culler",
             "es": "Echar azúcar con una cuchara"
            },
-           "lamina": "pal_cur_sugar"
+           "lamina": "pal_sentido_azucre"
           },
           {
            "en": "Delicious",
@@ -292863,7 +292863,7 @@
           "gl": "Botar azucre cunha culler",
           "es": "Echar azúcar con una cuchara"
          },
-         "lamina": "pal_cur_sugar"
+         "lamina": "pal_sentido_azucre"
         },
         {
          "tipo": "adjective",
@@ -295915,7 +295915,7 @@
           "gl": "Mans moi xuntas",
           "es": "Manos muy juntas"
          },
-         "lamina": "pal_cur_narrow"
+         "lamina": "pal_sentido_estreito"
         },
         {
          "tipo": "noun",
@@ -304710,7 +304710,7 @@
           "gl": "Botar azucre cunha culler",
           "es": "Echar azúcar con una cuchara"
          },
-         "lamina": "pal_cur_sugar"
+         "lamina": "pal_sentido_azucre"
         },
         {
          "tipo": "adjective",
@@ -307845,7 +307845,7 @@
           "gl": "Mans moi xuntas",
           "es": "Manos muy juntas"
          },
-         "lamina": "pal_cur_narrow"
+         "lamina": "pal_sentido_estreito"
         },
         {
          "tipo": "noun",
@@ -330330,7 +330330,7 @@
           "gl": "Botar azucre cunha culler",
           "es": "Echar azúcar con una cuchara"
          },
-         "lamina": "pal_cur_sugar"
+         "lamina": "pal_sentido_azucre"
         },
         {
          "tipo": "adjective",
@@ -330821,7 +330821,7 @@
           "gl": "Mans moi xuntas",
           "es": "Manos muy juntas"
          },
-         "lamina": "pal_cur_narrow"
+         "lamina": "pal_sentido_estreito"
         },
         {
          "tipo": "noun",
@@ -336610,11 +336610,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -337031,11 +337031,11 @@
           },
           {
            "en": "Plan",
-           "gl": "Plano",
-           "es": "Plano",
+           "gl": "Plan",
+           "es": "Plan",
            "xesto": {
-            "gl": "Sinalar un plano debuxado",
-            "es": "Señalar un plano dibujado"
+            "gl": "Contar cos dedos os pasos do plan",
+            "es": "Contar con los dedos los pasos del plan"
            },
            "lamina": "pal_cur_plan"
           },
@@ -337511,11 +337511,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -338806,11 +338806,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -340436,11 +340436,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -342274,11 +342274,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -350664,11 +350664,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -354760,7 +354760,7 @@
           "gl": "Camiñar por unha liña contando",
           "es": "Caminar por una línea contando"
          },
-         "lamina": "pal_xesto_number_line"
+         "lamina": "pal_sentido_recta"
         },
         {
          "tipo": "noun",
@@ -354865,7 +354865,7 @@
           "gl": "Amosar tres dedos",
           "es": "Enseñar tres dedos"
          },
-         "lamina": "pal_xesto_odd"
+         "lamina": "pal_sentido_impar"
         },
         {
          "tipo": "phrase",
@@ -355156,7 +355156,7 @@
             "gl": "Camiñar por unha liña contando",
             "es": "Caminar por una línea contando"
            },
-           "lamina": "pal_xesto_number_line"
+           "lamina": "pal_sentido_recta"
           },
           {
            "en": "Pair",
@@ -355226,7 +355226,7 @@
             "gl": "Amosar tres dedos",
             "es": "Enseñar tres dedos"
            },
-           "lamina": "pal_xesto_odd"
+           "lamina": "pal_sentido_impar"
           },
           {
            "en": "How many chestnuts?",
@@ -356803,7 +356803,7 @@
           "gl": "Camiñar por unha liña contando",
           "es": "Caminar por una línea contando"
          },
-         "lamina": "pal_xesto_number_line"
+         "lamina": "pal_sentido_recta"
         },
         {
          "tipo": "noun",
@@ -356908,7 +356908,7 @@
           "gl": "Amosar tres dedos",
           "es": "Enseñar tres dedos"
          },
-         "lamina": "pal_xesto_odd"
+         "lamina": "pal_sentido_impar"
         },
         {
          "tipo": "phrase",
@@ -357086,7 +357086,7 @@
           "gl": "Abrir a porta do forno",
           "es": "Abrir la puerta del horno"
          },
-         "lamina": "pal_cur_oven"
+         "lamina": "pal_sentido_horno"
         },
         {
          "tipo": "noun",
@@ -357116,7 +357116,7 @@
           "gl": "Remexer unha pota no lume",
           "es": "Remover una olla en el fuego"
          },
-         "lamina": "pal_cur_cooker"
+         "lamina": "pal_sentido_cocina"
         },
         {
          "tipo": "noun",
@@ -357553,7 +357553,7 @@
             "gl": "Abrir a porta do forno",
             "es": "Abrir la puerta del horno"
            },
-           "lamina": "pal_cur_oven"
+           "lamina": "pal_sentido_horno"
           },
           {
            "en": "Heat",
@@ -357573,7 +357573,7 @@
             "gl": "Remexer unha pota no lume",
             "es": "Remover una olla en el fuego"
            },
-           "lamina": "pal_cur_cooker"
+           "lamina": "pal_sentido_cocina"
           },
           {
            "en": "Pinecone",
@@ -359233,7 +359233,7 @@
           "gl": "Camiñar por unha liña contando",
           "es": "Caminar por una línea contando"
          },
-         "lamina": "pal_xesto_number_line"
+         "lamina": "pal_sentido_recta"
         },
         {
          "tipo": "noun",
@@ -359338,7 +359338,7 @@
           "gl": "Amosar tres dedos",
           "es": "Enseñar tres dedos"
          },
-         "lamina": "pal_xesto_odd"
+         "lamina": "pal_sentido_impar"
         },
         {
          "tipo": "phrase",
@@ -359499,7 +359499,7 @@
           "gl": "Abrir a porta do forno",
           "es": "Abrir la puerta del horno"
          },
-         "lamina": "pal_cur_oven"
+         "lamina": "pal_sentido_horno"
         },
         {
          "tipo": "noun",
@@ -359529,7 +359529,7 @@
           "gl": "Remexer unha pota no lume",
           "es": "Remover una olla en el fuego"
          },
-         "lamina": "pal_cur_cooker"
+         "lamina": "pal_sentido_cocina"
         },
         {
          "tipo": "noun",
@@ -361359,7 +361359,7 @@
           "gl": "Abrir a porta do forno",
           "es": "Abrir la puerta del horno"
          },
-         "lamina": "pal_cur_oven"
+         "lamina": "pal_sentido_horno"
         },
         {
          "tipo": "noun",
@@ -361389,7 +361389,7 @@
           "gl": "Remexer unha pota no lume",
           "es": "Remover una olla en el fuego"
          },
-         "lamina": "pal_cur_cooker"
+         "lamina": "pal_sentido_cocina"
         },
         {
          "tipo": "noun",
@@ -363469,7 +363469,7 @@
           "gl": "Camiñar por unha liña contando",
           "es": "Caminar por una línea contando"
          },
-         "lamina": "pal_xesto_number_line"
+         "lamina": "pal_sentido_recta"
         },
         {
          "tipo": "noun",
@@ -363574,7 +363574,7 @@
           "gl": "Amosar tres dedos",
           "es": "Enseñar tres dedos"
          },
-         "lamina": "pal_xesto_odd"
+         "lamina": "pal_sentido_impar"
         },
         {
          "tipo": "phrase",
@@ -365743,7 +365743,7 @@
           "gl": "Abrir a porta do forno",
           "es": "Abrir la puerta del horno"
          },
-         "lamina": "pal_cur_oven"
+         "lamina": "pal_sentido_horno"
         },
         {
          "tipo": "noun",
@@ -365773,7 +365773,7 @@
           "gl": "Remexer unha pota no lume",
           "es": "Remover una olla en el fuego"
          },
-         "lamina": "pal_cur_cooker"
+         "lamina": "pal_sentido_cocina"
         },
         {
          "tipo": "noun",
@@ -370174,11 +370174,11 @@
           "gl": "Nome: unha cousa",
           "es": "Nombre: una cosa"
          },
-         "gl": "Plano",
-         "es": "Plano",
+         "gl": "Plan",
+         "es": "Plan",
          "xesto": {
-          "gl": "Sinalar un plano debuxado",
-          "es": "Señalar un plano dibujado"
+          "gl": "Contar cos dedos os pasos do plan",
+          "es": "Contar con los dedos los pasos del plan"
          },
          "lamina": "pal_cur_plan"
         },
@@ -373453,7 +373453,7 @@
           "gl": "Camiñar por unha liña contando",
           "es": "Caminar por una línea contando"
          },
-         "lamina": "pal_xesto_number_line"
+         "lamina": "pal_sentido_recta"
         },
         {
          "tipo": "noun",
@@ -373558,7 +373558,7 @@
           "gl": "Amosar tres dedos",
           "es": "Enseñar tres dedos"
          },
-         "lamina": "pal_xesto_odd"
+         "lamina": "pal_sentido_impar"
         },
         {
          "tipo": "phrase",
@@ -374741,7 +374741,7 @@
           "gl": "Andar coma un avó",
           "es": "Andar como un abuelo"
          },
-         "lamina": "pal_cur_old_days"
+         "lamina": "pal_sentido_antigamente"
         },
         {
          "tipo": "noun",
@@ -374816,7 +374816,7 @@
           "gl": "Balancearse coma un barco grande",
           "es": "Balancearse como un barco grande"
          },
-         "lamina": "pal_sailing_ship"
+         "lamina": "pal_sentido_veleiro"
         },
         {
          "tipo": "noun",
@@ -375247,7 +375247,7 @@
             "gl": "Andar coma un avó",
             "es": "Andar como un abuelo"
            },
-           "lamina": "pal_cur_old_days"
+           "lamina": "pal_sentido_antigamente"
           },
           {
            "en": "Fishing net",
@@ -375297,7 +375297,7 @@
             "gl": "Balancearse coma un barco grande",
             "es": "Balancearse como un barco grande"
            },
-           "lamina": "pal_sailing_ship"
+           "lamina": "pal_sentido_veleiro"
           },
           {
            "en": "Cannon",
@@ -376189,7 +376189,7 @@
           "gl": "Abrir a porta do forno",
           "es": "Abrir la puerta del horno"
          },
-         "lamina": "pal_cur_oven"
+         "lamina": "pal_sentido_horno"
         },
         {
          "tipo": "noun",
@@ -376219,7 +376219,7 @@
           "gl": "Remexer unha pota no lume",
           "es": "Remover una olla en el fuego"
          },
-         "lamina": "pal_cur_cooker"
+         "lamina": "pal_sentido_cocina"
         },
         {
          "tipo": "noun",
@@ -377216,7 +377216,7 @@
           "gl": "Andar coma un avó",
           "es": "Andar como un abuelo"
          },
-         "lamina": "pal_cur_old_days"
+         "lamina": "pal_sentido_antigamente"
         },
         {
          "tipo": "noun",
@@ -377291,7 +377291,7 @@
           "gl": "Balancearse coma un barco grande",
           "es": "Balancearse como un barco grande"
          },
-         "lamina": "pal_sailing_ship"
+         "lamina": "pal_sentido_veleiro"
         },
         {
          "tipo": "noun",
@@ -379993,7 +379993,7 @@
           "gl": "Andar coma un avó",
           "es": "Andar como un abuelo"
          },
-         "lamina": "pal_cur_old_days"
+         "lamina": "pal_sentido_antigamente"
         },
         {
          "tipo": "noun",
@@ -380068,7 +380068,7 @@
           "gl": "Balancearse coma un barco grande",
           "es": "Balancearse como un barco grande"
          },
-         "lamina": "pal_sailing_ship"
+         "lamina": "pal_sentido_veleiro"
         },
         {
          "tipo": "noun",
@@ -384908,7 +384908,7 @@
           "gl": "Andar coma un avó",
           "es": "Andar como un abuelo"
          },
-         "lamina": "pal_cur_old_days"
+         "lamina": "pal_sentido_antigamente"
         },
         {
          "tipo": "noun",
@@ -384983,7 +384983,7 @@
           "gl": "Balancearse coma un barco grande",
           "es": "Balancearse como un barco grande"
          },
-         "lamina": "pal_sailing_ship"
+         "lamina": "pal_sentido_veleiro"
         },
         {
          "tipo": "noun",
@@ -395940,7 +395940,7 @@
           "gl": "Camiñar por unha liña contando",
           "es": "Caminar por una línea contando"
          },
-         "lamina": "pal_xesto_number_line"
+         "lamina": "pal_sentido_recta"
         },
         {
          "tipo": "noun",
@@ -396045,7 +396045,7 @@
           "gl": "Amosar tres dedos",
           "es": "Enseñar tres dedos"
          },
-         "lamina": "pal_xesto_odd"
+         "lamina": "pal_sentido_impar"
         },
         {
          "tipo": "phrase",
@@ -396150,7 +396150,7 @@
           "gl": "Andar coma un avó",
           "es": "Andar como un abuelo"
          },
-         "lamina": "pal_cur_old_days"
+         "lamina": "pal_sentido_antigamente"
         },
         {
          "tipo": "noun",
@@ -396225,7 +396225,7 @@
           "gl": "Balancearse coma un barco grande",
           "es": "Balancearse como un barco grande"
          },
-         "lamina": "pal_sailing_ship"
+         "lamina": "pal_sentido_veleiro"
         },
         {
          "tipo": "noun",
@@ -398755,7 +398755,7 @@
           "gl": "Abrir a porta do forno",
           "es": "Abrir la puerta del horno"
          },
-         "lamina": "pal_cur_oven"
+         "lamina": "pal_sentido_horno"
         },
         {
          "tipo": "noun",
@@ -398785,7 +398785,7 @@
           "gl": "Remexer unha pota no lume",
           "es": "Remover una olla en el fuego"
          },
-         "lamina": "pal_cur_cooker"
+         "lamina": "pal_sentido_cocina"
         },
         {
          "tipo": "noun",
@@ -402585,7 +402585,7 @@
           "es": "Nombre: una cosa"
          },
          "gl": "Medio",
-         "es": "Mitad",
+         "es": "Medio",
          "xesto": {
           "gl": "Sinalar o centro",
           "es": "Señalar el centro"
@@ -403794,7 +403794,7 @@
           {
            "en": "Middle",
            "gl": "Medio",
-           "es": "Mitad",
+           "es": "Medio",
            "xesto": {
             "gl": "Sinalar o centro",
             "es": "Señalar el centro"
@@ -405839,7 +405839,7 @@
           "es": "Nombre: una cosa"
          },
          "gl": "Medio",
-         "es": "Mitad",
+         "es": "Medio",
          "xesto": {
           "gl": "Sinalar o centro",
           "es": "Señalar el centro"
@@ -408234,7 +408234,7 @@
           "es": "Nombre: una cosa"
          },
          "gl": "Medio",
-         "es": "Mitad",
+         "es": "Medio",
          "xesto": {
           "gl": "Sinalar o centro",
           "es": "Señalar el centro"
@@ -408927,7 +408927,7 @@
           "gl": "Arco coas mans",
           "es": "Arco con las manos"
          },
-         "lamina": "pal_cur_cave"
+         "lamina": "pal_sentido_cova"
         },
         {
          "tipo": "verb",
@@ -409423,7 +409423,7 @@
             "gl": "Arco coas mans",
             "es": "Arco con las manos"
            },
-           "lamina": "pal_cur_cave"
+           "lamina": "pal_sentido_cova"
           },
           {
            "en": "Take photos",
@@ -409809,7 +409809,7 @@
             "gl": "Arco coas mans",
             "es": "Arco con las manos"
            },
-           "lamina": "pal_cur_cave"
+           "lamina": "pal_sentido_cova"
           },
           {
            "en": "Left",
@@ -411381,7 +411381,7 @@
           "gl": "Arco coas mans",
           "es": "Arco con las manos"
          },
-         "lamina": "pal_cur_cave"
+         "lamina": "pal_sentido_cova"
         },
         {
          "tipo": "verb",
@@ -411938,7 +411938,7 @@
           "gl": "Gardar no peto",
           "es": "Guardar en el bolsillo"
          },
-         "lamina": "pal_cur_save"
+         "lamina": "pal_sentido_aforrar"
         },
         {
          "tipo": "verb",
@@ -412389,7 +412389,7 @@
             "gl": "Gardar no peto",
             "es": "Guardar en el bolsillo"
            },
-           "lamina": "pal_cur_save"
+           "lamina": "pal_sentido_aforrar"
           },
           {
            "en": "Plant a tree",
@@ -413569,7 +413569,7 @@
           "es": "Nombre: una cosa"
          },
          "gl": "Medio",
-         "es": "Mitad",
+         "es": "Medio",
          "xesto": {
           "gl": "Sinalar o centro",
           "es": "Señalar el centro"
@@ -414313,7 +414313,7 @@
           "gl": "Arco coas mans",
           "es": "Arco con las manos"
          },
-         "lamina": "pal_cur_cave"
+         "lamina": "pal_sentido_cova"
         },
         {
          "tipo": "verb",
@@ -414868,7 +414868,7 @@
           "gl": "Gardar no peto",
           "es": "Guardar en el bolsillo"
          },
-         "lamina": "pal_cur_save"
+         "lamina": "pal_sentido_aforrar"
         },
         {
          "tipo": "verb",
@@ -417067,7 +417067,7 @@
           "gl": "Gardar no peto",
           "es": "Guardar en el bolsillo"
          },
-         "lamina": "pal_cur_save"
+         "lamina": "pal_sentido_aforrar"
         },
         {
          "tipo": "verb",
@@ -418806,7 +418806,7 @@
           "gl": "Andar coma un avó",
           "es": "Andar como un abuelo"
          },
-         "lamina": "pal_cur_old_days"
+         "lamina": "pal_sentido_antigamente"
         },
         {
          "tipo": "noun",
@@ -418881,7 +418881,7 @@
           "gl": "Balancearse coma un barco grande",
           "es": "Balancearse como un barco grande"
          },
-         "lamina": "pal_sailing_ship"
+         "lamina": "pal_sentido_veleiro"
         },
         {
          "tipo": "noun",
@@ -419567,7 +419567,7 @@
           "gl": "Arco coas mans",
           "es": "Arco con las manos"
          },
-         "lamina": "pal_cur_cave"
+         "lamina": "pal_sentido_cova"
         },
         {
          "tipo": "verb",
@@ -422634,7 +422634,7 @@
           "gl": "Gardar no peto",
           "es": "Guardar en el bolsillo"
          },
-         "lamina": "pal_cur_save"
+         "lamina": "pal_sentido_aforrar"
         },
         {
          "tipo": "verb",
@@ -424993,7 +424993,7 @@
           "es": "Nombre: una cosa"
          },
          "gl": "Medio",
-         "es": "Mitad",
+         "es": "Medio",
          "xesto": {
           "gl": "Sinalar o centro",
           "es": "Señalar el centro"
@@ -430902,7 +430902,7 @@
           "gl": "Arco coas mans",
           "es": "Arco con las manos"
          },
-         "lamina": "pal_cur_cave"
+         "lamina": "pal_sentido_cova"
         },
         {
          "tipo": "verb",
@@ -432396,7 +432396,7 @@
           "gl": "Levantar un dedo",
           "es": "Levantar un dedo"
          },
-         "lamina": "pal_cur_primary"
+         "lamina": "pal_sentido_primaria"
         },
         {
          "tipo": "verb",
@@ -432867,7 +432867,7 @@
             "gl": "Levantar un dedo",
             "es": "Levantar un dedo"
            },
-           "lamina": "pal_cur_primary"
+           "lamina": "pal_sentido_primaria"
           },
           {
            "en": "Write",
@@ -433243,7 +433243,7 @@
             "gl": "Levantar un dedo",
             "es": "Levantar un dedo"
            },
-           "lamina": "pal_cur_primary"
+           "lamina": "pal_sentido_primaria"
           },
           {
            "en": "Partner",
@@ -433957,7 +433957,7 @@
           "gl": "Gardar no peto",
           "es": "Guardar en el bolsillo"
          },
-         "lamina": "pal_cur_save"
+         "lamina": "pal_sentido_aforrar"
         },
         {
          "tipo": "verb",
@@ -435273,7 +435273,7 @@
           "gl": "Levantar un dedo",
           "es": "Levantar un dedo"
          },
-         "lamina": "pal_cur_primary"
+         "lamina": "pal_sentido_primaria"
         },
         {
          "tipo": "verb",
@@ -439677,7 +439677,7 @@
           "gl": "Levantar un dedo",
           "es": "Levantar un dedo"
          },
-         "lamina": "pal_cur_primary"
+         "lamina": "pal_sentido_primaria"
         },
         {
          "tipo": "verb",

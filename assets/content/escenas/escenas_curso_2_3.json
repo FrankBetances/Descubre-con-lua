@@ -2746,7 +2746,7 @@
      "clave": "away",
      "id": "2_3.setembro.s3.away",
      "en": "Away",
-     "lamina": "pal_cur_away",
+     "lamina": "pal_sentido_gardar",
      "significado": {
       "gl": "Gardar",
       "es": "Guardar"
@@ -2836,7 +2836,7 @@
      "clave": "cupboard",
      "id": "2_3.setembro.s3.cupboard",
      "en": "Cupboard",
-     "lamina": "pal_cur_cupboard",
+     "lamina": "pal_sentido_armario",
      "significado": {
       "gl": "Armario",
       "es": "Armario"
@@ -2876,7 +2876,7 @@
      "clave": "put",
      "id": "2_3.setembro.s3.put",
      "en": "Put",
-     "lamina": "pal_cur_put",
+     "lamina": "pal_sentido_por",
      "significado": {
       "gl": "Pór",
       "es": "Poner"
@@ -2933,19 +2933,19 @@
        "en": "Cupboard",
        "gl": "Armario",
        "es": "Armario",
-       "lamina": "pal_cur_cupboard"
+       "lamina": "pal_sentido_armario"
       },
       {
        "en": "Put",
        "gl": "Pór",
        "es": "Poner",
-       "lamina": "pal_cur_put"
+       "lamina": "pal_sentido_por"
       },
       {
        "en": "Away",
        "gl": "Gardar",
        "es": "Guardar",
-       "lamina": "pal_cur_away"
+       "lamina": "pal_sentido_gardar"
       },
       {
        "en": "Clean",
@@ -3137,13 +3137,13 @@
        "en": "Cupboard",
        "gl": "Armario",
        "es": "Armario",
-       "lamina": "pal_cur_cupboard"
+       "lamina": "pal_sentido_armario"
       },
       {
        "en": "Put",
        "gl": "Pór",
        "es": "Poner",
-       "lamina": "pal_cur_put"
+       "lamina": "pal_sentido_por"
       }
      ],
      "rutinas": {
@@ -6312,8 +6312,8 @@
      "de": "stop",
      "tipo": "contrario",
      "a": "go",
-     "es": "Ahora toca ir y después toca parar.",
-     "gl": "Agora toca ir e despois toca parar."
+     "es": "Con el ¡ya! salimos y después toca parar.",
+     "gl": "Co xa! saímos e despois toca parar."
     },
     {
      "de": "walk",
@@ -6463,9 +6463,9 @@
     },
     {
      "tipo": "cuerpo",
-     "en": "A slow walk is not a run. Go slow!",
-     "es": "Andar lento no es correr. ¡Ve muy lento!",
-     "gl": "Andar lento non é correr. Vai moi lento!",
+     "en": "A slow walk is not a run. Walk slowly!",
+     "es": "Andar lento no es correr. ¡Anda muy lento!",
+     "gl": "Andar lento non é correr. Anda moi lento!",
      "palabras": [
       "slow",
       "run"
@@ -6564,8 +6564,8 @@
        "de": "green card",
        "tipo": "accion",
        "a": "go",
-       "es": "Con la tarjeta verde, adelante.",
-       "gl": "Coa tarxeta verde, adiante."
+       "es": "Con la tarjeta verde, preparados, ¡ya!",
+       "gl": "Coa tarxeta verde, preparados, xa!"
       }
      ],
      "cadena": [
@@ -6581,9 +6581,9 @@
       },
       {
        "tipo": "cuerpo",
-       "en": "With the green card, we go. Show it!",
-       "es": "Con la tarjeta verde, adelante. ¡Enséñala!",
-       "gl": "Coa tarxeta verde, adiante. Ensínaa!",
+       "en": "Green card up: ready, go! Show it!",
+       "es": "Con la tarjeta verde, preparados, ¡ya! ¡Enséñala!",
+       "gl": "Coa tarxeta verde, preparados, xa! Ensínaa!",
        "palabras": [
         "green card",
         "go"
@@ -6799,8 +6799,12 @@
      "en": "Go",
      "lamina": "pal_go",
      "significado": {
-      "gl": "Ir",
-      "es": "Ir"
+      "gl": "Xa!",
+      "es": "¡Ya!"
+     },
+     "xesto": {
+      "gl": "Agardar quieto e saír andando ao escoitar a palabra",
+      "es": "Esperar quieto y salir andando al oír la palabra"
      }
     },
     "green card": {
@@ -6934,8 +6938,8 @@
       },
       {
        "en": "Go",
-       "gl": "Ir",
-       "es": "Ir",
+       "gl": "Xa!",
+       "es": "¡Ya!",
        "lamina": "pal_go"
       },
       {
@@ -6971,12 +6975,12 @@
        }
       },
       "coche": {
-       "gl": "No coche (escena «Correr e parar» · núcleo): \"A slow walk is not a run. Go slow!\", mirando pola fiestra na cadeira.",
-       "es": "En el coche (escena «Correr y parar» · núcleo): \"A slow walk is not a run. Go slow!\", mirando por la ventana en la silla.",
-       "en": "A slow walk is not a run. Go slow!",
+       "gl": "No coche (escena «Correr e parar» · núcleo): \"A slow walk is not a run. Walk slowly!\", mirando pola fiestra na cadeira.",
+       "es": "En el coche (escena «Correr y parar» · núcleo): \"A slow walk is not a run. Walk slowly!\", mirando por la ventana en la silla.",
+       "en": "A slow walk is not a run. Walk slowly!",
        "xesto": {
-        "gl": "Andar lento non é correr. Vai moi lento!",
-        "es": "Andar lento no es correr. ¡Ve muy lento!"
+        "gl": "Andar lento non é correr. Anda moi lento!",
+        "es": "Andar lento no es correr. ¡Anda muy lento!"
        }
       },
       "vestirse": {
@@ -7009,9 +7013,9 @@
      }
     },
     "mais": {
-     "gl": "Escena «Correr e parar», para quen xa as di: une as de hoxe coas que volven (Jump e Feet). Pregúntalle: «A slow walk is not a run. Go slow!»",
-     "es": "Escena «Correr y parar», para quien ya las dice: une las de hoy con las que vuelven (Jump y Feet). Pregúntale: «A slow walk is not a run. Go slow!»",
-     "en": "A slow walk is not a run. Go slow!",
+     "gl": "Escena «Correr e parar», para quen xa as di: une as de hoxe coas que volven (Jump e Feet). Pregúntalle: «A slow walk is not a run. Walk slowly!»",
+     "es": "Escena «Correr y parar», para quien ya las dice: une las de hoy con las que vuelven (Jump y Feet). Pregúntale: «A slow walk is not a run. Walk slowly!»",
+     "en": "A slow walk is not a run. Walk slowly!",
      "pezas": [
       {
        "en": "Jump",
@@ -7040,12 +7044,12 @@
      ],
      "rutinas": {
       "bano": {
-       "gl": "No baño (escena «Correr e parar» · máis): \"A slow walk is not a run. Go slow!\", mentres botas a auga.",
-       "es": "En el baño (escena «Correr y parar» · más): \"A slow walk is not a run. Go slow!\", mientras echas el agua.",
-       "en": "A slow walk is not a run. Go slow!",
+       "gl": "No baño (escena «Correr e parar» · máis): \"A slow walk is not a run. Walk slowly!\", mentres botas a auga.",
+       "es": "En el baño (escena «Correr y parar» · más): \"A slow walk is not a run. Walk slowly!\", mientras echas el agua.",
+       "en": "A slow walk is not a run. Walk slowly!",
        "xesto": {
-        "gl": "Andar lento non é correr. Vai moi lento!",
-        "es": "Andar lento no es correr. ¡Ve muy lento!"
+        "gl": "Andar lento non é correr. Anda moi lento!",
+        "es": "Andar lento no es correr. ¡Anda muy lento!"
        }
       },
       "comida": {
@@ -8996,7 +9000,7 @@
      "clave": "ground",
      "id": "2_3.novembro.s1.ground",
      "en": "Ground",
-     "lamina": "pal_cur_ground",
+     "lamina": "pal_sentido_chan",
      "significado": {
       "gl": "Chan",
       "es": "Suelo"
@@ -9169,7 +9173,7 @@
        "en": "Ground",
        "gl": "Chan",
        "es": "Suelo",
-       "lamina": "pal_cur_ground"
+       "lamina": "pal_sentido_chan"
       },
       {
        "en": "Gray",
@@ -9373,7 +9377,7 @@
        "en": "Ground",
        "gl": "Chan",
        "es": "Suelo",
-       "lamina": "pal_cur_ground"
+       "lamina": "pal_sentido_chan"
       }
      ],
      "rutinas": {
@@ -10184,10 +10188,14 @@
      "clave": "high",
      "id": "3_4.marzo.s4.high",
      "en": "High",
-     "lamina": "pal_high",
+     "lamina": "pal_sentido_alto",
      "significado": {
-      "gl": "Agudo, aguda",
-      "es": "Agudo, aguda"
+      "gl": "Alto, alta",
+      "es": "Alto, alta"
+     },
+     "xesto": {
+      "gl": "Estirar o brazo cara arriba",
+      "es": "Estirar el brazo hacia arriba"
      }
     },
     "hold on": {
@@ -10347,9 +10355,9 @@
       },
       {
        "en": "High",
-       "gl": "Agudo, aguda",
-       "es": "Agudo, aguda",
-       "lamina": "pal_high"
+       "gl": "Alto, alta",
+       "es": "Alto, alta",
+       "lamina": "pal_sentido_alto"
       },
       {
        "en": "Wind",
@@ -14781,8 +14789,12 @@
      "en": "Pitter-patter",
      "lamina": "pal_pitter_patter",
      "significado": {
-      "gl": "Tamborilar",
-      "es": "Repiquetear"
+      "gl": "Plic, plic",
+      "es": "Plic, plic"
+     },
+     "xesto": {
+      "gl": "Sinala ou colle o que nomeas: plic, plic.",
+      "es": "Señala o coge lo que nombras: plic, plic."
      }
     },
     "puddle": {
@@ -18134,6 +18146,10 @@
      "significado": {
       "gl": "Ir",
       "es": "Ir"
+     },
+     "xesto": {
+      "gl": "Dar un paso adiante ao escoitar a palabra",
+      "es": "Dar un paso adelante al oír la palabra"
      }
     },
     "handle": {
@@ -21359,7 +21375,7 @@
      "clave": "passenger",
      "id": "2_3.xaneiro.s4.passenger",
      "en": "Passenger",
-     "lamina": "pal_cur_passenger",
+     "lamina": "pal_sentido_pasaxeiro",
      "significado": {
       "gl": "Pasaxeiro",
       "es": "Pasajero"
@@ -21488,7 +21504,7 @@
        "en": "Passenger",
        "gl": "Pasaxeiro",
        "es": "Pasajero",
-       "lamina": "pal_cur_passenger"
+       "lamina": "pal_sentido_pasaxeiro"
       },
       {
        "en": "Engine",
@@ -35837,15 +35853,15 @@
      "de": "toothbrush",
      "tipo": "accion",
      "a": "brush",
-     "es": "El cepillo de dientes tiene pelitos, como un pincel.",
-     "gl": "O cepillo de dentes ten peliños, coma un pincel."
+     "es": "Con el cepillo de dientes vamos a cepillar arriba y abajo.",
+     "gl": "Co cepillo de dentes imos cepillar arriba e abaixo."
     },
     {
      "de": "brush",
      "tipo": "accion",
      "a": "teeth",
-     "es": "Con un pincel pintamos unos dientes muy blancos.",
-     "gl": "Cun pincel pintamos uns dentes moi brancos."
+     "es": "Vamos a cepillar los dientes hasta que estén muy blancos.",
+     "gl": "Imos cepillar os dentes ata que queden moi brancos."
     },
     {
      "de": "smile",
@@ -36437,10 +36453,14 @@
      "clave": "brush",
      "id": "3_4.marzo.s1.brush",
      "en": "Brush",
-     "lamina": "pal_brush",
+     "lamina": "pal_sentido_cepillar",
      "significado": {
-      "gl": "Pincel",
-      "es": "Pincel"
+      "gl": "Cepillar",
+      "es": "Cepillar"
+     },
+     "xesto": {
+      "gl": "Pasar a man coma un cepillo polo pelo",
+      "es": "Pasar la mano como un cepillo por el pelo"
      }
     },
     "clean": {
@@ -36694,9 +36714,9 @@
       },
       {
        "en": "Brush",
-       "gl": "Pincel",
-       "es": "Pincel",
-       "lamina": "pal_brush"
+       "gl": "Cepillar",
+       "es": "Cepillar",
+       "lamina": "pal_sentido_cepillar"
       }
      ],
      "rutinas": {
@@ -36787,9 +36807,9 @@
       },
       {
        "en": "Brush",
-       "gl": "Pincel",
-       "es": "Pincel",
-       "lamina": "pal_brush"
+       "gl": "Cepillar",
+       "es": "Cepillar",
+       "lamina": "pal_sentido_cepillar"
       }
      ],
      "rutinas": {
@@ -37663,7 +37683,7 @@
      "clave": "pool",
      "id": "2_3.maio.s3.pool",
      "en": "Pool",
-     "lamina": "pal_cur_pool",
+     "lamina": "pal_sentido_piscina",
      "significado": {
       "gl": "Piscina",
       "es": "Piscina"
@@ -37826,7 +37846,7 @@
        "en": "Pool",
        "gl": "Piscina",
        "es": "Piscina",
-       "lamina": "pal_cur_pool"
+       "lamina": "pal_sentido_piscina"
       },
       {
        "en": "Drink",
@@ -38036,7 +38056,7 @@
        "en": "Pool",
        "gl": "Piscina",
        "es": "Piscina",
-       "lamina": "pal_cur_pool"
+       "lamina": "pal_sentido_piscina"
       }
      ],
      "rutinas": {
@@ -38804,7 +38824,7 @@
      "clave": "clothes peg",
      "id": "2_3.maio.s4.clothes-peg",
      "en": "Clothes peg",
-     "lamina": "pal_clothes_peg",
+     "lamina": "pal_sentido_pinza",
      "significado": {
       "gl": "Pinza",
       "es": "Pinza"
@@ -39387,8 +39407,8 @@
      "de": "float",
      "tipo": "contrario",
      "a": "sink",
-     "es": "En el lavabo vemos qué cosas pueden flotar.",
-     "gl": "No lavabo vemos que cousas poden flotar."
+     "es": "Unas cosas pueden flotar y otras hundirse.",
+     "gl": "Unhas cousas poden flotar e outras afundirse."
     },
     {
      "de": "boat",
@@ -40029,7 +40049,7 @@
      "clave": "coast",
      "id": "2_3.xuno.s1.coast",
      "en": "Coast",
-     "lamina": "pal_cur_coast",
+     "lamina": "pal_sentido_costa",
      "significado": {
       "gl": "Costa",
       "es": "Costa"
@@ -40119,7 +40139,7 @@
      "clave": "river",
      "id": "2_3.xuno.s1.river",
      "en": "River",
-     "lamina": "pal_cur_river",
+     "lamina": "pal_sentido_rio",
      "significado": {
       "gl": "Río",
       "es": "Río"
@@ -40199,10 +40219,14 @@
      "clave": "sink",
      "id": "3_4.maio.s1.sink",
      "en": "Sink",
-     "lamina": "pal_sink",
+     "lamina": "pal_sentido_afundirse",
      "significado": {
-      "gl": "Lavabo",
-      "es": "Lavabo"
+      "gl": "Afundirse",
+      "es": "Hundirse"
+     },
+     "xesto": {
+      "gl": "Agacharse amodiño ata o chan",
+      "es": "Agacharse despacio hasta el suelo"
      }
     },
     "socks": {
@@ -40262,7 +40286,7 @@
        "en": "River",
        "gl": "Río",
        "es": "Río",
-       "lamina": "pal_cur_river"
+       "lamina": "pal_sentido_rio"
       },
       {
        "en": "Flag",
@@ -40274,7 +40298,7 @@
        "en": "Coast",
        "gl": "Costa",
        "es": "Costa",
-       "lamina": "pal_cur_coast"
+       "lamina": "pal_sentido_costa"
       },
       {
        "en": "Float",
@@ -40296,9 +40320,9 @@
       },
       {
        "en": "Sink",
-       "gl": "Lavabo",
-       "es": "Lavabo",
-       "lamina": "pal_sink"
+       "gl": "Afundirse",
+       "es": "Hundirse",
+       "lamina": "pal_sentido_afundirse"
       }
      ],
      "rutinas": {
@@ -40395,9 +40419,9 @@
       },
       {
        "en": "Sink",
-       "gl": "Lavabo",
-       "es": "Lavabo",
-       "lamina": "pal_sink"
+       "gl": "Afundirse",
+       "es": "Hundirse",
+       "lamina": "pal_sentido_afundirse"
       }
      ],
      "rutinas": {
@@ -40472,7 +40496,7 @@
        "en": "River",
        "gl": "Río",
        "es": "Río",
-       "lamina": "pal_cur_river"
+       "lamina": "pal_sentido_rio"
       }
      ],
      "rutinas": {

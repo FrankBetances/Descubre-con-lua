@@ -21,7 +21,7 @@ ESCENAS = [
              ("toca", "meeting", [], "Look! Touch the meeting.", "¡Mira! Toca: reunión.", "Mira! Toca: reunión."),
              ("toca", "idea", [], "Look! Touch the idea.", "¡Mira! Toca: idea.", "Mira! Toca: idea."),
              ("toca", "agree", [], "Look! Can you agree? Touch agree.", "¡Mira! Toca: estar de acuerdo.", "Mira! Toca: estar de acordo."),
-             ("toca", "plan", [], "Look! Touch the plan.", "¡Mira! Toca: plano.", "Mira! Toca: plano."),
+             ("toca", "plan", [], "Look! Touch the plan.", "¡Mira! Toca: plan.", "Mira! Toca: plan."),
              ("toca", "friends in a circle", [], "Look! Touch the friends in a circle.", "¡Mira! Toca: amigos en círculo.", "Mira! Toca: amigos en círculo."),
              ("toca", "circle", [], "Our assembly: we sit in a circle. Touch the circle.", "Nuestra asamblea: nos sentamos en círculo. Toca el círculo.", "A nosa asemblea: sentamos en círculo. Toca o círculo."),
              ("toca", "friend", ["circle"], "Who is next to you in the circle? Touch the friend.", "¿Quién está a tu lado en el círculo? Toca al amigo.", "Quen está ao teu lado no círculo? Toca o amigo."),

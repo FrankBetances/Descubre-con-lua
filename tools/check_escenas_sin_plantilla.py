@@ -25,6 +25,12 @@ montaba «Balloon ten Party»):
     o si un mismo molde sale en más de TOPE_MOLDE.
 Las frases de nucleo_<curso>.txt y dias_<curso>.txt no pasan por este último
 grupo: muchas nombran la cosa con otra palabra («bici», «peluche»).
+O-20261221-12, «Toca la ola» con una mano que saluda: en las cinco edades falla
+si una pregunta de tocar no dice en es o en gl el significado de su respuesta y
+no está, con la palabra que sí dice, en tools/escenas/sinonimos_toca.txt.
+Y en las cinco edades falla si la lista de una semana (assets/content/tpr) y la
+escena de esa misma semana dan a la misma palabra otro significado gl/es u otra
+lámina: «Palabras del día» y la pregunta enseñarían cosas distintas.
 Cada ejecución comprueba antes que la guarda salta con ejemplos malos.
 
     python3 tools/check_escenas_sin_plantilla.py [curso_5_6 …]
@@ -48,6 +54,7 @@ MOLDE_DIALOGO = re.compile(r"va con\.\.\.|^Acción: |Qué va con eso|^Mira: .*¿
 
 
 ESCRITAS = RAIZ / "tools/escenas/conexiones_escritas.txt"
+SINONIMOS = RAIZ / "tools/escenas/sinonimos_toca.txt"
 VACIAS = frozenset("de del da do dos das la el los las o a os as un una unha con coa co en na no al ao lo".split())
 # Excepciones: formas que la raíz no alcanza.
 FORMAS = {
@@ -131,7 +138,7 @@ def revisar_conexiones(cursos: list[str]) -> tuple[list[str], int]:
     escritas = set()
     for l in ESCRITAS.read_text(encoding="utf-8").splitlines():
         if l.strip() and not l.startswith("#"):
-            escritas.add(tuple(x.strip() for x in l.split("|")))
+            escritas.add(tuple(x.strip() for x in l.split("|"))[:5])
     fallos: dict[str, None] = {}
     unicas: dict[tuple, tuple[dict, dict]] = {}
     total = 0
@@ -160,6 +167,16 @@ def probar_guarda() -> None:
                  dict(bien, gl="Na casa hai globos de cores."), dict(bien, es="Globo y fiesta.")):
         assert revisar_frase(malo, p, True), f"la guarda no salta con {malo}"
     assert moldes_repetidos([(bien, p)] * (TOPE_MOLDE + 1)), "la guarda no salta con un molde repetido"
+    mano = {"id": "0_2.xuno.s1", "palabras": {"wave": {"significado": {"es": "Saludar con la mano", "gl": "Acenar"}}},
+            "cadena": [{"tipo": "toca", "respuesta": "wave", "es": "Toca la ola.", "gl": "Toca a onda."}]}
+    assert revisar_toca(mano, [], set()), "la guarda no salta con «Toca la ola» y la mano que saluda"
+    assert revisar_toca(mano, [("0_2.xuno.s1", "wave", "olita", "ondiña")], set())
+    assert not revisar_toca(mano, [("0_2.xuno.s1", "wave", "ola", "onda")], set())
+    ola = {"id": "0_2.xuno.s1", "palabras": {"wave": {"significado": {"es": "Ola", "gl": "Onda"}, "lamina": "pal_sentido_ola"}}}
+    lista = {"en": "Wave", "es": "Ola", "gl": "Onda", "lamina": "pal_sentido_ola"}
+    assert not revisar_semana(ola, [lista])
+    for malo in (dict(lista, es="Saludar con la mano"), dict(lista, gl="Acenar"), dict(lista, lamina="pal_wave")):
+        assert revisar_semana(ola, [malo]), f"la guarda no salta con la lista {malo}"
 
 
 def molde(en: str, palabras: list[str]) -> str:
@@ -169,6 +186,76 @@ def molde(en: str, palabras: list[str]) -> str:
         if p:
             t = re.sub(rf"(?<=\s){re.escape(p)}(?:e?s)?(?=\s)", "_", t)
     return " ".join(t.split())
+
+
+def dice(frase: str, palabra: str) -> bool:
+    return f" {' '.join(palabras_de(palabra))} " in f" {' '.join(palabras_de(frase))} "
+
+
+def revisar_toca(e: dict, sinonimos: list[tuple], usados: set) -> list[str]:
+    """Las preguntas de tocar de una escena que piden otra cosa que su lámina."""
+    out = []
+    for q in [*e["cadena"], *(q for dia in e.get("dias", []) for q in dia["cadena"])]:
+        if q["tipo"] != "toca":
+            continue
+        sig = e["palabras"][q["respuesta"]]["significado"]
+        faltan = [lg for lg in ("es", "gl") if not nombradas(q[lg], sig[lg])]
+        if not faltan:
+            continue
+        valen = [s for s in sinonimos if s[:2] == (e["id"], q["respuesta"])
+                 and all(dice(q[lg], s[2 + ("es", "gl").index(lg)]) for lg in faltan)]
+        usados.update(valen)
+        if not valen:
+            out += [f"{e['id']}: «{q[lg]}» no dice «{sig[lg]}» ({q['respuesta']}, {lg})" for lg in faltan]
+    return out
+
+
+def revisar_sentidos(cursos: list[str]) -> list[str]:
+    sinonimos = [tuple(x.strip() for x in l.split("|"))
+                 for l in SINONIMOS.read_text(encoding="utf-8").splitlines()
+                 if l.strip() and not l.startswith("#")]
+    out, usados = [], set()
+    for curso in cursos:
+        for e in json.loads((ESC / f"escenas_{curso}.json").read_text(encoding="utf-8"))["escenas"]:
+            out += revisar_toca(e, sinonimos, usados)
+    edades = {c[6:] for c in cursos}
+    out += [f"línea de sinonimos_toca.txt que no se usa: {' | '.join(s)}"
+            for s in sinonimos if s[0].split(".")[0] in edades and s not in usados]
+    return list(dict.fromkeys(out))
+
+
+TPR = RAIZ / "assets/content/tpr"
+
+
+def clave(en: str) -> str:
+    return en.lower().strip(" !?.,")
+
+
+def revisar_semana(e: dict, lista: list[dict]) -> list[str]:
+    """Las palabras de la escena que su lista de la semana enseña de otro modo."""
+    out = []
+    for w in lista:
+        p = e["palabras"].get(clave(w["en"]))
+        if p is None:
+            continue
+        escena = (p["significado"]["gl"], p["significado"]["es"], p["lamina"])
+        banco = (w["gl"], w["es"], w.get("lamina"))
+        if escena != banco:
+            out.append(f"{e['id']} | {clave(w['en'])}: la lista enseña {banco} y la escena {escena}")
+    return out
+
+
+def revisar_listas(cursos: list[str]) -> list[str]:
+    out = []
+    for curso in cursos:
+        semanas = {}
+        for f in (TPR / curso).glob("tpr.*.json"):
+            mes = json.loads(f.read_text(encoding="utf-8"))
+            for s in mes["semanas"]:
+                semanas[(mes["mesCalendario"], s["semana"])] = s["palabras"]
+        for e in json.loads((ESC / f"escenas_{curso}.json").read_text(encoding="utf-8"))["escenas"]:
+            out += revisar_semana(e, semanas.get((e["mes"], e["semana"]), []))
+    return out
 
 
 def revisar(curso: str) -> tuple[list[str], int]:
@@ -208,21 +295,31 @@ def revisar(curso: str) -> tuple[list[str], int]:
 def main() -> int:
     probar_guarda()
     cursos = sys.argv[1:] or CURSOS
-    conex, n_conex = revisar_conexiones(cursos)
+    conex, n_conex = revisar_conexiones(sys.argv[1:] or ["curso_0_2", *CURSOS])
     for f in conex:
         print("FALLO (O-20261216-2): " + f)
     if not conex:
-        print(f"OK: {n_conex} conexiones de 2 a 6 años con su frase en es y gl.")
+        print(f"OK: {n_conex} conexiones de 0 a 6 años con su frase en es y gl.")
     fallos, total = [], 0
     for c in cursos:
         f, n = revisar(c)
         fallos += f
         total += n
+    sentido = revisar_sentidos(sys.argv[1:] or ["curso_0_2", *CURSOS])
+    for f in sentido:
+        print("FALLO (O-20261221-12): " + f)
+    if not sentido:
+        print("OK: cada pregunta de tocar dice lo que enseña su lámina.")
+    listas = revisar_listas(sys.argv[1:] or ["curso_0_2", *CURSOS])
+    for f in listas:
+        print("FALLO (O-20261221-12): " + f)
+    if not listas:
+        print("OK: la lista de cada semana enseña lo mismo que su escena.")
     for f in fallos:
         print("FALLO (F-20261222-3): " + f)
     if not fallos:
         print(f"OK: {total} preguntas de lunes a jueves, sin molde y conectando dos palabras.")
-    return 1 if fallos or conex else 0
+    return 1 if fallos or conex or sentido or listas else 0
 
 
 if __name__ == "__main__":

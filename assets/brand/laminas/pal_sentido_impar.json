@@ -1,0 +1,66 @@
+{
+ "vb": 160,
+ "vh": 100,
+ "nota": "Tres puntos: dos forman pareja y uno queda suelto. Sen texto.",
+ "formas": [
+  {
+   "t": "rrect",
+   "x": 0,
+   "y": 0,
+   "w": 160,
+   "h": 100,
+   "r": 0,
+   "f": "#ffffff"
+  },
+  {
+   "t": "rrect",
+   "x": 10,
+   "y": 26,
+   "w": 92,
+   "h": 48,
+   "r": 24,
+   "f": "#dbeafe",
+   "s": "#1e3a8a",
+   "sw": 3
+  },
+  {
+   "t": "elipse",
+   "cx": 34,
+   "cy": 50,
+   "rx": 17,
+   "ry": 17,
+   "f": "#2563eb",
+   "s": "#1e3a8a",
+   "sw": 3
+  },
+  {
+   "t": "elipse",
+   "cx": 78,
+   "cy": 50,
+   "rx": 17,
+   "ry": 17,
+   "f": "#2563eb",
+   "s": "#1e3a8a",
+   "sw": 3
+  },
+  {
+   "t": "elipse",
+   "cx": 132,
+   "cy": 50,
+   "rx": 17,
+   "ry": 17,
+   "f": "#f97316",
+   "s": "#9a3412",
+   "sw": 3
+  },
+  {
+   "t": "elipse",
+   "cx": 132,
+   "cy": 50,
+   "rx": 26,
+   "ry": 26,
+   "s": "#9a3412",
+   "sw": 3
+  }
+ ]
+}

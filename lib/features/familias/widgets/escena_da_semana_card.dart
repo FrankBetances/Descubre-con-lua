@@ -152,17 +152,18 @@ class EscenaDaSemanaCard extends StatelessWidget {
           Text(isGl ? 'COMO SE CONECTAN' : 'CÓMO SE CONECTAN', style: kicker),
           const SizedBox(height: 4),
           for (final c in escena.conexiones)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 2),
-              child: Text(
-                '${en(c.de)} ${ConexionEscena.tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
-                style: const TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w700,
-                  color: AppTheme.textPrimary,
+            if (c.enTexto(lang) case final frase?)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 2),
+                child: Text(
+                  frase,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w700,
+                    color: AppTheme.textPrimary,
+                  ),
                 ),
               ),
-            ),
           // R-3569: todas las palabras de la semana, por día, con su conexión
           // y su pregunta; la sesión de cada día las trabaja dentro de esta
           // escena.
@@ -193,17 +194,18 @@ class EscenaDaSemanaCard extends StatelessWidget {
               ),
             for (final d in escena.dias)
               for (final c in d.conexiones)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 2),
-                  child: Text(
-                    '${en(c.de)} ${ConexionEscena.tipos[c.tipo]?.resolve(lang) ?? '·'} ${en(c.a)}',
-                    style: const TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w600,
-                      color: AppTheme.textSecondary,
+                if (c.enTexto(lang) case final frase?)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 2),
+                    child: Text(
+                      frase,
+                      style: const TextStyle(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w600,
+                        color: AppTheme.textSecondary,
+                      ),
                     ),
                   ),
-                ),
           ],
           // O-20261217-3: el diálogo de Lúa, paso a paso, como el proyecto
           // de 0-2: de lo que ya sabe a llevarlo a casa.

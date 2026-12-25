@@ -46,7 +46,7 @@
           "nivel": "prioritaria",
           "importancia": 44.32,
           "curriculum_order": 122,
-          "lamina": "pal_cur_ground"
+          "lamina": "pal_sentido_chan"
         },
         {
           "id": "2_3.novembro.s1.gray",
@@ -366,14 +366,14 @@
         {
           "id": "3_4.marzo.s4.high",
           "en": "High",
-          "gl": "Agudo, aguda",
-          "es": "Agudo, aguda",
+          "gl": "Alto, alta",
+          "es": "Alto, alta",
           "category": "adjective",
           "tprAction": {
-            "gl": "Subir a man ao cantar unha nota aguda",
-            "es": "Subir la mano al cantar una nota aguda"
+            "gl": "Estirar o brazo cara arriba",
+            "es": "Estirar el brazo hacia arriba"
           },
-          "lamina": "pal_high",
+          "lamina": "pal_sentido_alto",
           "steam_pillar": "arts",
           "curriculum_block": "adjective_opposite",
           "semantic_field": "sensory_contrast",

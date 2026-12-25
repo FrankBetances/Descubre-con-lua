@@ -564,9 +564,11 @@ def nucleo_escrito(curso: str, esc: dict, propias: list[str], conexiones: list[d
         c.update(dicho)
 
 
-# O-20261216-2: la frase de cada conexión de 2 a 6 años que no la trae de
+# O-20261216-2: la frase de cada conexión de 0 a 6 años que no la trae de
 # nucleo_escrito ni de dias, escrita a mano en conexiones_escritas.txt.
 CONEXIONES_ESCRITAS = RAIZ / "tools" / "escenas" / "conexiones_escritas.txt"
+SENTIDOS = Path(__file__).resolve().parent / "escenas" / "sentidos.txt"
+_SENTIDOS_USADOS: set[tuple[str, str]] = set()
 _CONEXIONES: dict[tuple[str, str, str], tuple[str, str]] = {}
 _CONEXIONES_USADAS: set[tuple[str, str, str]] = set()
 _CONEXIONES_SIN_FRASE: set[tuple[str, str, str]] = set()
@@ -577,20 +579,24 @@ def conexiones_escritas() -> dict[tuple[str, str, str], tuple[str, str]]:
         for l in CONEXIONES_ESCRITAS.read_text(encoding="utf-8").splitlines():
             if l.strip() and not l.startswith("#"):
                 p = [x.strip() for x in l.split("|")]
-                if len(p) != 5 or not all(p):
-                    raise SystemExit(f"conexiones_escritas.txt: hacen falta 5 campos: {l}")
-                if tuple(p[:3]) in _CONEXIONES:
+                # Un sexto campo, la escena: allí la palabra tiene otro sentido.
+                if len(p) not in (5, 6) or not all(p):
+                    raise SystemExit(f"conexiones_escritas.txt: hacen falta 5 o 6 campos: {l}")
+                k = (*p[:3], *p[5:])
+                if k in _CONEXIONES:
                     raise SystemExit(f"conexiones_escritas.txt: repetida: {l}")
-                _CONEXIONES[tuple(p[:3])] = (p[3], p[4])
+                _CONEXIONES[k] = (p[3], p[4])
     return _CONEXIONES
 
 
-def escribir_conexiones(conexiones: list[dict]) -> None:
+def escribir_conexiones(conexiones: list[dict], escena: str) -> None:
     """Solo añade es y gl a las que siguen sin frase: no mueve ninguna."""
     for c in conexiones:
         if "es" in c:
             continue
         k = (c["de"], c["tipo"], c["a"])
+        if (*k, escena) in conexiones_escritas():
+            k = (*k, escena)
         frases = conexiones_escritas().get(k)
         if frases is None:
             _CONEXIONES_SIN_FRASE.add(k)
@@ -662,11 +668,34 @@ def _pregunta_conexion(w: str, c: dict, palabra) -> list[tuple[str, str, str]]:
     return out
 
 
+def sentidos() -> dict[tuple[str, str], tuple[str, ...]]:
+    """(escena, palabra) → (lámina, gl, es, xesto gl, xesto es): el sentido que
+    pide esa escena."""
+    out = {}
+    for linea in SENTIDOS.read_text(encoding="utf-8").splitlines():
+        if not linea.strip() or linea.startswith("#"):
+            continue
+        campos = [c.strip() for c in linea.split("|")]
+        if len(campos) != 7 or not all(campos) or (campos[0], campos[1]) in out:
+            raise SystemExit(f"sentidos.txt: línea mal escrita o repetida: {linea}")
+        if not any((LAMINAS / f"{campos[2]}.{x}").is_file() for x in ("json", "webp", "png")):
+            raise SystemExit(f"sentidos.txt: no existe la lámina {campos[2]}")
+        out[(campos[0], campos[1])] = tuple(campos[2:])
+    return out
+
+
 def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
+    propios = sentidos()
+    escena = [""]
+
     def palabra(k: str) -> dict:
         e = principal(entradas[k])
-        return {"clave": k, "id": e["id"], "en": e["en"], "lamina": e["lamina"],
-                "significado": {"gl": e["gl"], "es": e["es"]}}
+        propio = propios.get((escena[0], k))
+        lamina, gl, es = propio[:3] if propio else (e["lamina"], e["gl"], e["es"])
+        _SENTIDOS_USADOS.add((escena[0], k))
+        return {"clave": k, "id": e["id"], "en": e["en"], "lamina": lamina,
+                "significado": {"gl": gl, "es": es},
+                **({"xesto": {"gl": propio[3], "es": propio[4]}} if propio else {})}
 
     steam_mes = {
         (x["curso"], x["mes"]): {"id": x["id"], "fenomeno": x["fenomeno"], "titulo": x["titulo"]}
@@ -675,6 +704,7 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
     }
     out = []
     for esc in sorted(escenas, key=lambda e: (MESES_ORDEN.index(e["mes"]), e["semana"])):
+        escena[0] = f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}"
         esc = solo_de_su_edad(esc, entradas)
         if not esc["repasa"] and out:
             # Sin repaso de su edad: vuelve el centro de la semana anterior.
@@ -744,8 +774,7 @@ def construir(curso: str, escenas: list[dict], entradas, temas) -> dict:
                         | {k for d in [{"conexiones": conexiones}, *dias]
                            for c in d["conexiones"] for k in (c["de"], c["a"])})
         # Después de nucleo_escrito (mira «es» no puesto) y del diálogo.
-        if curso != "curso_0_2":
-            escribir_conexiones(conexiones)
+        escribir_conexiones(conexiones, escena[0])
         tema = temas[(curso, esc["mes"], esc["semana"])]
         out.append({
             "id": f"{curso[6:]}.{MES_ID[esc['mes']]}.s{esc['semana']}",
@@ -793,6 +822,7 @@ def main() -> int:
     _USADAS_DIALOGO.clear()
     _CONEXIONES_USADAS.clear()
     _CONEXIONES_SIN_FRASE.clear()
+    _SENTIDOS_USADOS.clear()
     for curso, escenas in cargar_escenas().items():
         # El centro y la lámina de cada paso del diálogo de Lúa tienen que ser de
         # su edad; lo demás de fuera lo quita solo_de_su_edad al construir.
@@ -818,14 +848,21 @@ def main() -> int:
                for k in sorted(_CONEXIONES_SIN_FRASE)]
     fallos += [f"línea de conexiones_escritas.txt que no se usa: {' | '.join(k)}"
                for k in sorted(set(conexiones_escritas()) - _CONEXIONES_USADAS)]
+    fallos += [f"línea de sentidos.txt que no se usa: {' | '.join(k)}"
+               for k in sorted(set(sentidos()) - _SENTIDOS_USADOS)]
     # El significado de cada pregunta, en el diccionario de la app: con él,
     # dos toques en cualquier botón que diga la frase la dicen en gallego o
     # castellano (lo exige test/core/significados_test.dart).
     sig_ruta = RAIZ / "assets" / "content" / "significados" / "significados.json"
     sig = json.loads(sig_ruta.read_text(encoding="utf-8"))
     nuevo = dict(sig["significados"])
+    propias = {escena for escena, _ in sentidos()}
     for hechas in construidas:
         for e in hechas["escenas"]:
+            if e["id"] in propias:
+                # Cambiar el sentido cambia la traducción de una frase ya apuntada.
+                for p in [*e["cadena"], *(q for d in e.get("dias", []) for q in d["cadena"])]:
+                    nuevo[p["en"]] = {"gl": p["gl"], "es": p["es"]}
             for p in [*e["cadena"], *(q for d in e.get("dias", []) for q in d["cadena"])]:
                 nuevo.setdefault(p["en"], {"gl": p["gl"], "es": p["es"]})
             for d in e.get("dialogo", []):

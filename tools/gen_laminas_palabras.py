@@ -276,6 +276,37 @@ def _xestos():
     return out
 
 
+# O-20261221-12: la lista de la semana enseña el mismo sentido que su escena.
+# (las láminas pal_sentido_* las dibuja tools/gen_laminas_sentidos.py)
+SENTIDO_DA_SEMANA = {
+    "brush": "pal_hairbrush", "wave": "pal_sentido_ola", "high": "pal_sentido_alto",
+    "sink": "pal_sentido_afundirse", "short": "pal_sentido_curto",
+    "sailing ship": "pal_sentido_veleiro",
+    "river": "pal_sentido_rio",
+    "pool": "pal_sentido_piscina",
+    "coast": "pal_sentido_costa",
+    "cooker": "pal_sentido_cocina",
+    "oven": "pal_sentido_horno",
+    "ground": "pal_sentido_chan",
+    "old days": "pal_sentido_antigamente",
+    "passenger": "pal_sentido_pasaxeiro",
+    "cupboard": "pal_sentido_armario",
+    "skirt": "pal_sentido_saia",
+    "sweater": "pal_sentido_xersei",
+    "cave": "pal_sentido_cova",
+    "score": "pal_sentido_marcar",
+    "away": "pal_sentido_gardar",
+    "put": "pal_sentido_por",
+    "number line": "pal_sentido_recta",
+    "odd": "pal_sentido_impar",
+    "primary": "pal_sentido_primaria",
+    "sugar": "pal_sentido_azucre",
+    "save": "pal_sentido_aforrar",
+    "narrow": "pal_sentido_estreito",
+    "clothes peg": "pal_sentido_pinza",
+}
+
+
 def construir():
     laminas, mapa = {}, {}
     DEBUXOS.update(_xestos())
@@ -313,6 +344,17 @@ def construir():
             "porque": porque,
             "fuente": "propia",
             "asset": f"tools/gen_laminas_palabras.py#{slug}",
+            "sha": "1973cc64",
+            "licencia": "Propia",
+            "revisado": True,
+        }
+    for k, clave in SENTIDO_DA_SEMANA.items():
+        mapa[k] = {
+            "clave": clave,
+            "orixe": "reutilizada",
+            "porque": "O sentido que ensina a escena da súa semana.",
+            "fuente": "propia",
+            "asset": f"assets/brand/laminas/{clave}.json",
             "sha": "1973cc64",
             "licencia": "Propia",
             "revisado": True,

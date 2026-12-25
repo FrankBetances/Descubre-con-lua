@@ -1332,7 +1332,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 if (escena != null && programaTpr != null)
                   for (final k in [escena.centro, ...escena.satelites])
                     if (escena.palabras[k] case final pe?)
-                      if (programaTpr.palabra(pe.id) case final w?) w,
+                      if (programaTpr.palabra(pe.id) case final w?)
+                        pe.noSeuSentido(w),
               ];
               final homePlan = cursoTpr != null
                   ? TprImportanceRepetitionEngine.buildDailySession(
