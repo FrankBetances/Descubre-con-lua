@@ -332,7 +332,17 @@ class _TocaECelebraState extends State<TocaECelebra>
             curve: Curves.easeOut,
             alignment: Alignment.topCenter,
             clipBehavior: Clip.none,
-            child: _mensaxe(),
+            // O-20261224-1: sin recorte, para el salto de Lúa. Por eso el
+            // mensaje aparece cuando el hueco ya está abierto: antes se
+            // pintaba encima de lo de abajo.
+            child: TweenAnimationBuilder<double>(
+              key: ValueKey(_acertado || _probas > 0),
+              tween: Tween(begin: 0, end: 1),
+              duration: const Duration(milliseconds: 400),
+              curve: const Interval(0.5, 1),
+              builder: (context, v, child) => Opacity(opacity: v, child: child),
+              child: _mensaxe(),
+            ),
           ),
       ],
     );

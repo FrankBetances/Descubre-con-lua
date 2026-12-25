@@ -183,8 +183,8 @@ colocaciones (*wash your hands*, *put on your coat*…) y los 44 fonemas del
 inglés, cada uno con su palabra de ejemplo.
 
 **Finalidad exclusivamente educativa.** No es un producto sanitario: no evalúa,
-no diagnostica y no trata nada. El niño o la niña no usa la pantalla; la app es para
-la persona adulta que acompaña.
+no diagnostica y no trata nada. La app es para la persona adulta que acompaña: ella
+lleva el móvil y el niño o la niña toca las imágenes a su lado.
 
 <p align="center">
   <img src="assets/brand/logos/dr-betances-crest.jpg" alt="Escudo del Dr. Frank Alberto Betances Reinoso" height="72">

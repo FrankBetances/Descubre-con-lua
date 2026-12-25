@@ -7,6 +7,7 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
+- 25/12/2026. Visto en la app en marcha: en EMPEZAR, de 2 a 6 años, 758 palabras de escena enseñan su conexión con una frase de plantilla que mezcla lenguas y a veces no significa nada («Balloon ten Party», «Mouth se hace con Taste»). Son 756 conexiones distintas sin frase escrita (assets/content/escenas/escenas_curso_2_3.json a 5_6). Ya estaba en el build 23.
 
 Cerrados:
 · 24/12/2026. Leído en el código al revisar la sesión de 5 minutos: al cumplirse el tiempo la pantalla pasa sola a la valoración, y el botón «+2 min para acabar» del aviso alarga el reloj pero no devuelve a la sesión. · cerrado el 24/12/2026: el botón vuelve al mismo paso y el aviso sale aunque la pantalla cambie; lo comprueba test/features/rutinas/sesion_celebra_test.dart, tocándolo.

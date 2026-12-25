@@ -1206,11 +1206,11 @@ Estado: abierta
 > (24/12/2026) «Termina todo lo que queda pendiente»
 Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
 - [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
-- [ ] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia:
-- [ ] La sesión de 5 minutos y los juegos de escucha celebran cada acierto igual · evidencia:
-- [ ] Al no acertar no hay rojo, ni aspa, ni sonido, ni resta: Lúa anima a repetir, al segundo intento ayuda, y se puede seguir sin acertar · evidencia:
-- [ ] Al terminar, Lúa felicita por todos los aciertos con sus imágenes juntas y el STEAM de la semana, sin enseñar los intentos · evidencia:
-- [ ] Un gate falla si una pregunta de tocar se queda sin celebración o si vuelve el rojo o un recuento de fallos · evidencia:
+- [x] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia: test/features/empezar_celebra_test.dart, docs/capturas/o20261224-celebracion.png
+- [x] La sesión de 5 minutos y los juegos de escucha celebran cada acierto igual · evidencia: test/features/rutinas/sesion_celebra_test.dart, test/features/escoita_celebra_test.dart, docs/capturas/o20261224-celebracion.png
+- [x] Al no acertar no hay rojo, ni aspa, ni sonido, ni resta: Lúa anima a repetir, al segundo intento ayuda, y se puede seguir sin acertar · evidencia: test/core/toca_e_celebra_test.dart, test/features/empezar_celebra_test.dart, tools/check_celebracion.py
+- [x] Al terminar, Lúa felicita por todos los aciertos con sus imágenes juntas y el STEAM de la semana, sin enseñar los intentos · evidencia: test/core/toca_e_celebra_test.dart, test/features/escoita_celebra_test.dart, docs/capturas/o20261224-celebracion.png
+- [x] Un gate falla si una pregunta de tocar se queda sin celebración o si vuelve el rojo o un recuento de fallos · evidencia: tools/check_celebracion.py, en tools/gates.sh; en rojo sobre el commit 99e0d202a
 - [ ] Captura de la app vista por Frank y, después, los builds de iPhone y Android · evidencia:
 
 ## O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play

@@ -116,6 +116,11 @@ run_gate "every bank card has a drawing" python3 tools/draw_flashcards.py --chec
 # lado de un icono del set propio diciendo lo mismo: dos avisos y dos dibujos,
 # distintos en cada fabricante. Regla 5 del CLAUDE.md.
 run_gate "no system emoji used as iconography" python3 tools/check_no_emoji.py
+# O-20261224-1: cada acierto se celebra; sin rojo, sin recuento y sin bloquear.
+run_gate "every tap question celebrates and never punishes (O-20261224-1)" \
+  python3 tools/check_celebracion.py
+run_gate "the celebration gate catches its four rules (O-20261224-1)" \
+  python3 tools/check_celebracion.py --autotest
 # Nace de la decisión D3 del plan docente (M2.4): ningún texto pide a la
 # criatura que repita, traduzca o diga «cómo se dice», en gl, es ni en. El
 # modelo es el recast. Los textos de base lo pedían en varios sitios («Can you
