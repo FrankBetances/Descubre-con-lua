@@ -379,3 +379,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: al mirar una a una las 2356 láminas de las preguntas de cuerpo aparecieron unas cuarenta que no enseñan lo que se dice: una ardilla que no estaba, un azul que era naranja y un lobo en las dos frases de despedida de Lúa, que es una gata. Lo hizo Claude Code.
 - Causa raíz: las láminas de frase salieron de piezas genéricas y ningún gate comparaba lo que se ve con lo que se nombra.
 - Guarda: tools/check_laminas.py (cada lámina apunta lo que enseña; falla si una frase de la lista no lleva su dibujo o si una que nombra a Lúa lleva un lobo, un zorro o un perro)
+
+## F-20261225-3 · Un build rojo por no poder instalar ffmpeg, otra vez
+- Qué pasó: Frank vio un build en rojo (run 51834938427, el commit antiguo de main). ffmpeg no se instaló en tres intentos, las voces se quedaron sin comprimir y el flujo compiló igual un paquete de 547 MB, que el tope de 500 MB paró.
+- Causa raíz: el arreglo de F-20261223-2 repetía contra el mismo servidor caído, y el paquete se compilaba aunque el paso de las voces no hubiera corrido.
+- Guarda: tools/check_ci_timeouts.py (falla si ffmpeg se instala sin la segunda fuente de tools/instalar_ffmpeg.sh o si el AAB se compila sin las voces comprimidas) y tools/instalar_ffmpeg.sh (Ubuntu y, si no responde, PyPI)

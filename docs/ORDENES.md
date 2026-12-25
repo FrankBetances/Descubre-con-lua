@@ -852,14 +852,14 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia:
 - [x] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia: test/features/ios_sin_ra_test.dart, en gallego y castellano, casa y aula.
 - [x] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia: .github/workflows/ios.yml, run 48377982405 en verde: gates en Linux y simulador Release con iPhone e iPad en gallego y castellano
-- [ ] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia:
+- [x] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia: docs/revision-simulador-ios.md, las doce capturas una a una y sus arreglos; test/features/ios_layout_iphone_ipad_test.dart; run 48377982405 en verde
 - [x] Firma y subida a TestFlight desde la nube sin EAS, con la subida aceptada por App Store Connect · evidencia: .github/workflows/ios-testflight.yml, run 50903401443 de iOS · TestFlight sobre main 844821479 en verde: build 21, «Upload succeeded» en su registro.
 > (09/12/2026) «ya esta , ademas ahora el repo de descubre con lua es publico, dame el prompt para antigravity»
 > (09/12/2026) «Yo necesito que todo se haga en GitHub , necesito ahorrar lo máximo posible de Xcode»
 > (09/12/2026) «Yo no quiero nada en mi ordenador, no quiero nada mano todo tiene que automatizarse»
 > (09/12/2026) «Si tú no puedes dar seguimiento, pásaselo a Antigravity y que lo hagan neón»
 > (09/12/2026) «Vamos a ver, joder ya Antigravity está trabajando con el prom que me diste y si es equivocado es tu culpa»
-- [ ] Nada se instala ni se compila en el ordenador de Frank y nada se lanza a mano: ios.yml corre los gates en Linux y, si salen en verde, el build de simulador en macos-15 solo, con cada push de código a ios/comun · evidencia:
+- [x] Nada se instala ni se compila en el ordenador de Frank y nada se lanza a mano: ios.yml corre los gates en Linux y, si salen en verde, el build de simulador en macos-15 solo, con cada push de código a ios/comun · evidencia: .github/workflows/ios.yml, run 48327027171: lo lanzó solo un push a ios/comun, con los gates en Linux y el simulador en macos-15 en verde
 - [x] El Mac se gasta lo mínimo: un solo build por run, iPhone e iPad en el mismo job, sin CocoaPods, con caché de Flutter, y cancelado si llega otro push · evidencia: .github/workflows/ios.yml, un solo job de Mac con iPhone e iPad, sin Podfile, caché de Flutter y cancel-in-progress.
 - [x] El prompt vigente para Antigravity no pide instalar nada ni correr nada en el ordenador de Frank · evidencia: tools/check_prompt_local.py (en tools/gates.sh; en rojo con el prompt del 9/12/2026 que pedía instalar Flutter 3.47.9)
 > (10/12/2026, sobre el aviso ITMS-90725 del build 6) «Y entonces, con respecto a esto, qué solución tenemos»
@@ -1224,6 +1224,9 @@ Estado: abierta
 > (25/12/2026) «Continúa hasta que esté todo en main»
 > (25/12/2026) «Continúa y termina ya»
 > (25/12/2026, con la captura o20261225-estrela.png delante) «Avanza y completa todo»
+> (25/12/2026) «Falló el build»
+> (25/12/2026) «Termina ya»
+> (25/12/2026) «Vamos a ver, dijiste que no vas a dejar nada pendiente por hacer y nos quedábamos un montón de cosas pendientes. Te dije que lo arreglaras incluyendo lo del wil porque es increíble que quede en rojo porque está mal hecho»
 Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
 - [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
 - [x] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia: test/features/empezar_celebra_test.dart, docs/capturas/o20261224-celebracion.png

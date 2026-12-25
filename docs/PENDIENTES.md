@@ -68,7 +68,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261221-10 · Tarea 10: la rueda de Hoy de 2 a 6 años lleva dentro la escena de la semana, con animación, como en 0 a 2 (reabierta el 22/12/2026)
 - O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos (reabierta el 22/12/2026)
 - O-20261202-2 · Cada uno de los cuatro caminos entra en su contenido (0 criterios sin cerrar)
-- O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan (4 criterios sin cerrar)
+- O-20261209-1 · Descubre con Lúa en iOS, compilado en la nube, con dos lados que se relevan (2 criterios sin cerrar: la voz y los ficheros en el simulador, y Xcode 27, que GitHub aún no tiene)
 - O-20261216-1 · Sesión diaria real de 5 minutos, currículo escalonado por edad de verdad y arranque en español para el piloto de República Dominicana (1 criterios sin cerrar)
 - O-20261216-2 · Escenas conectadas: cada palabra unida a otras con preguntas y repasos con sentido, en las cinco edades (0 criterios sin cerrar)
 - O-20261216-3 · Generar las voces, arreglar lo que falle y compilar (0 criterios sin cerrar)

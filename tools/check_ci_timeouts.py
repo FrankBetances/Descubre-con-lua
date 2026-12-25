@@ -15,7 +15,9 @@ Este gate falla si, en .github/workflows/*.yml:
   - bundletool corre sin tope de memoria (`-Xmx`) o sin que un paso anterior
     del mismo job haya parado el demonio de Gradle (F-20261222-1: la máquina se
     quedó sin responder y ni el límite del paso la paró);
-  - aab_sin_simbolos.py corre con el demonio de Gradle vivo (F-20261224-1).
+  - aab_sin_simbolos.py corre con el demonio de Gradle vivo (F-20261224-1);
+  - ffmpeg se instala sin la segunda fuente de tools/instalar_ffmpeg.sh, o el
+    AAB se compila o se mide sin las voces comprimidas (F-20261225-3).
 """
 from __future__ import annotations
 
@@ -27,7 +29,7 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
 # F-20261202-4: sdkmanager también descarga (el NDK llegó corrupto).
-RED = re.compile(r"\b(curl|wget|apt-get|java\s+(?:-\S+\s+)*-jar|sdkmanager)\b")
+RED = re.compile(r"\b(curl|wget|apt-get|java\s+(?:-\S+\s+)*-jar|sdkmanager|instalar_ffmpeg\.sh)\b")
 BUNDLETOOL = re.compile(r"\bjava\s+((?:-\S+\s+)*)-jar\s+\S*bundletool")
 
 
@@ -44,6 +46,11 @@ def main() -> int:
                 nome = paso.get("name") or f"paso {i + 1}"
                 if RED.search(run) and "timeout-minutes" not in paso:
                     fallos.append(f"{wf.name} · «{nome}»: usa la red o bundletool sin timeout-minutes")
+                if re.search(r"\bapt-get\b[^\n]*\bffmpeg\b", run):
+                    fallos.append(f"{wf.name} · «{nome}»: ffmpeg sin segunda fuente; usa tools/instalar_ffmpeg.sh")
+                if "app-release.aab" in run and "always()" in str(paso.get("if") or "") \
+                        and "steps.opus.outcome == 'success'" not in str(paso.get("if")):
+                    fallos.append(f"{wf.name} · «{nome}»: toca el AAB aunque las voces no se hayan comprimido")
                 for m in BUNDLETOOL.finditer(run):
                     if "-Xmx" not in m.group(1):
                         fallos.append(f"{wf.name} · «{nome}»: bundletool sin -Xmx")
