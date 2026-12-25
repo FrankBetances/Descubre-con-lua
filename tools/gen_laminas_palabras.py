@@ -306,6 +306,8 @@ SENTIDO_DA_SEMANA = {
     "clothes peg": "pal_sentido_pinza",
     "dress": "pal_sentido_vestido_lunares",
     "sky": "pal_sentido_ceo_gris",
+    "look at the wet mud": "pal_mud",
+    "where is wet towel": "pal_towel",
 }
 
 

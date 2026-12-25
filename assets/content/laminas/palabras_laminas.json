@@ -22893,11 +22893,11 @@
    "revisado": true
   },
   "look at the wet mud": {
-   "clave": "pal_wet",
-   "orixe": "nova",
-   "porque": "Un niño mojado bajo la lluvia.",
+   "clave": "pal_mud",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_claras.py#pal_wet",
+   "asset": "assets/brand/laminas/pal_mud.json",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true
@@ -48497,11 +48497,11 @@
    "revisado": true
   },
   "where is wet towel": {
-   "clave": "pal_wet",
-   "orixe": "nova",
-   "porque": "Un niño mojado bajo la lluvia.",
+   "clave": "pal_towel",
+   "orixe": "reutilizada",
+   "porque": "O sentido que ensina a escena da súa semana.",
    "fuente": "propia",
-   "asset": "tools/gen_laminas_claras.py#pal_wet",
+   "asset": "assets/brand/laminas/pal_towel.json",
    "sha": "1973cc64",
    "licencia": "Propia",
    "revisado": true

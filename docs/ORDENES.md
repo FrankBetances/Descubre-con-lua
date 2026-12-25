@@ -1223,6 +1223,7 @@ Estado: abierta
 > (25/12/2026) «Continúa hasta que esté todo corregido y luego Mergea y push»
 > (25/12/2026) «Continúa hasta que esté todo en main»
 > (25/12/2026) «Continúa y termina ya»
+> (25/12/2026, con la captura o20261225-estrela.png delante) «Avanza y completa todo»
 Fuente: lib/core/widgets/celebracion_xuntos.dart y lib/core/widgets/movimiento.dart (la celebración que Frank aprobó en el build 23), lib/features/familias/widgets/learn_duolingo.dart, lib/features/rutinas/views/micro_capsule_session_screen.dart y lib/features/familias/views/xogos_escoita_screen.dart (las actividades que piden tocar una imagen).
 - [x] Plan de implementación escrito antes de tocar la app · evidencia: docs/PLAN_CELEBRACION_ACIERTOS.md
 - [x] EMPEZAR, en casa y en el Modo Aula, de 0 a 6 años: tocar la lámina que responde la celebra en el momento, con la imagen, Lúa y la palabra en inglés · evidencia: test/features/empezar_celebra_test.dart, docs/capturas/o20261224-celebracion.png

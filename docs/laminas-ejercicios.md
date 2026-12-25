@@ -2057,7 +2057,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Look at that boat! | Mira ese barco! | ¡Mira ese barco! | — | `barco` | reutilizada | Frase do STEAM do mes representada pola lámina de «boat» (barco). |
 | Look at the ducks! | Mira os patos! | ¡Mira los patos! | Señalar los patos | `pal_look_at_the_ducks` | nova | Niño junto al estanque señalando hacia los patos nadando. |
 | Look at the lights | Mira as luces | Mira las luces | Señalar las luces al bebé | `pal_look_at_the_lights` | nova | Bebé mirando hacia arriba y señalando las luces encendidas de colores. |
-| Look at the wet mud! | Mira o barro mollado! | ¡Mira el barro mojado! | — | `pal_wet` | nova | Un niño mojado bajo la lluvia. |
+| Look at the wet mud! | Mira o barro mollado! | ¡Mira el barro mojado! | — | `pal_mud` | reutilizada | O sentido que ensina a escena da súa semana. |
 | Look at this! | Mira isto! | ¡Mira esto! | — | `pal_look_at_this` | composta | Niño señalando con entusiasmo un objeto para mirarlo. |
 | Look back on | Lembrar | Recordar | Mirar atrás sonriendo | `pal_xesto_look_back_on` | nova | Dibuja el gesto de su acción TPR, «Mirar atrás sonriendo», con lo que nombra la palabra. |
 | Look back | Mirar atrás | Mirar atrás | Mirar las fotos del curso | `pal_look_back` | nova | Niño volviendo la cabeza para mirar hacia atrás al camino recorrido. |
@@ -4306,7 +4306,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Where is light? | Onde está a luz? | ¿Dónde está la luz? | — | `pal_light` | reutilizada | Frase do STEAM do mes representada pola lámina de «light» (pal_light). |
 | Where is the squirrel? | Onde está o esquío? | ¿Dónde está la ardilla? | Mirar alrededor con las manos sobre las cejas | `pal_xesto_where_is_the_squirrel` | nova | Una ardilla asomada en un árbol de otoño. |
 | Where is the water jug? | Onde está a xerra? | ¿Dónde está la jarra? | — | `auga` | reutilizada | Frase do STEAM do mes representada pola lámina de «water» (auga). |
-| Where is wet towel? | Onde está a toalla? | ¿Dónde está la toalla? | — | `pal_wet` | nova | Un niño mojado bajo la lluvia. |
+| Where is wet towel? | Onde está a toalla? | ¿Dónde está la toalla? | — | `pal_towel` | reutilizada | O sentido que ensina a escena da súa semana. |
 | Where will you go this summer? | Onde irás este verán? | ¿Adónde irás este verano? | Señalar el mapa | `pal_xesto_where_will_you_go_this_summer` | nova | Dibuja el gesto de su acción TPR, «Señalar el mapa», con lo que nombra la palabra. |
 | Where's teddy? | Onde está o osiño? | ¿Dónde está el osito? | Buscar el osito debajo de la manta | `pal_xesto_where_s_teddy` | nova | Dibuja el gesto de su acción TPR, «Buscar el osito debajo de la manta», con lo que nombra la palabra. |
 | Where's the birdie? | Onde está o paxariño? | ¿Dónde está el pajarito? | Buscar el pájaro con la mano en la frente | `pal_xesto_where_s_the_birdie` | nova | Dibuja el gesto de su acción TPR, «Buscar el pájaro con la mano en la frente», con lo que nombra la palabra. |
