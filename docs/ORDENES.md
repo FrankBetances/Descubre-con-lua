@@ -1203,7 +1203,7 @@ Estado: abierta
 Fuente: README.md (la frase ya corregida: la persona adulta lleva el móvil y el niño o la niña toca las imágenes a su lado) y docs/PLAN_CELEBRACION_ACIERTOS.md, punto de las reglas.
 - [x] La formación de familias, los premios, la privacidad, los términos, la web y el manual (HTML, PDF y Word) dicen que el niño toca la imagen con la persona adulta al lado, en gallego y castellano donde los haya · evidencia: tools/check_neno_toca.py, docs/capturas/o20261225-antes-de-empezar.png, docs/manual-casos-de-uso.html con su PDF y su Word (tools/check_manual_build.py)
 - [x] Un gate falla si uno de esos textos vuelve a decir que el niño no toca la pantalla · evidencia: tools/check_neno_toca.py, en tools/gates.sh, y en rojo sobre el commit e565d37f3
-- [ ] La voz de los textos nuevos de la formación de familias, grabada en gallego y castellano · evidencia:
+- [x] La voz de los textos nuevos de la formación de familias, grabada en gallego y castellano · evidencia: tools/check_voice_coverage.py, assets/voice_pack/es_tutor_7ec5dbc2_195.m4a, assets/voice_pack/gl_tutor_c5842a47_178.m4a
 - [x] Las 24 grabaciones que ya no usa ningún texto, borradas con el sí de Frank · evidencia: tools/prune_voice_assets.py (--check sin sobrantes)
 
 ## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar
