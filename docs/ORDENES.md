@@ -1227,6 +1227,7 @@ Estado: abierta
 > (25/12/2026) «Me cago en todo arregla y trabajo en todo lo que está pendiente, quiero terminar ya»
 > (25/12/2026) «Que corrijas todo ya»
 > (25/12/2026) «Termina todo lo que hay pendiente»
+> (25/12/2026) «Ejecuta lo que sea necesario para terminar»
 Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captura y el sí de Frank) y los runs 51843729263 (iPhone 27) y 51843729289 (Android 795), lanzados con criterios sin cerrar.
 - [x] No se puede lanzar un build de iPhone ni de Android ni subir a main con un defecto abierto o un criterio sin cerrar, salvo el que dice a qué espera de fuera · evidencia: tools/frenos_frank.py (freno_sin_terminar, con autotest, en el hook de subida a main y en los flujos que compilan)
 - [x] La regla, escrita con las palabras de Frank · evidencia: CLAUDE.md (R-FRANK, regla 11: R-UN-BUILD)
