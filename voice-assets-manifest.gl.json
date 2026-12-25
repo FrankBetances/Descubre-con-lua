@@ -2,9 +2,9 @@
  "lang": "gl",
  "voice": "Celtia · Proxecto Nós (proxectonos)",
  "peakDbfs": -3.0,
- "entries": 24675,
- "totalBytes": 431395274,
- "totalSeconds": 66894.19,
+ "entries": 24674,
+ "totalBytes": 431407727,
+ "totalSeconds": 66894.22,
  "files": [
   {
    "id": "gl_slow_1f518b1d_4",
@@ -119,6 +119,12 @@
    "file": "gl_tutor_000c6111_48.m4a",
    "seconds": 3.08,
    "bytes": 19234
+  },
+  {
+   "id": "gl_tutor_000d480b_8",
+   "file": "gl_tutor_000d480b_8.m4a",
+   "seconds": 0.74,
+   "bytes": 5682
   },
   {
    "id": "gl_tutor_000e2ef3_40",
@@ -12091,12 +12097,6 @@
    "bytes": 8427
   },
   {
-   "id": "gl_tutor_144eb245_23",
-   "file": "gl_tutor_144eb245_23.m4a",
-   "seconds": 1.56,
-   "bytes": 9147
-  },
-  {
    "id": "gl_tutor_145571af_17",
    "file": "gl_tutor_145571af_17.m4a",
    "seconds": 1.26,
@@ -12113,12 +12113,6 @@
    "file": "gl_tutor_1460dd62_83.m4a",
    "seconds": 5.25,
    "bytes": 32228
-  },
-  {
-   "id": "gl_tutor_146c252f_11",
-   "file": "gl_tutor_146c252f_11.m4a",
-   "seconds": 0.99,
-   "bytes": 8454
   },
   {
    "id": "gl_tutor_146d733c_33",
@@ -12689,6 +12683,12 @@
    "file": "gl_tutor_15657f38_19.m4a",
    "seconds": 2.17,
    "bytes": 14963
+  },
+  {
+   "id": "gl_tutor_1567b0ab_22",
+   "file": "gl_tutor_1567b0ab_22.m4a",
+   "seconds": 1.79,
+   "bytes": 13253
   },
   {
    "id": "gl_tutor_156c3995_45",
@@ -27517,12 +27517,6 @@
    "bytes": 12463
   },
   {
-   "id": "gl_tutor_2e5a61a3_17",
-   "file": "gl_tutor_2e5a61a3_17.m4a",
-   "seconds": 1.35,
-   "bytes": 9070
-  },
-  {
    "id": "gl_tutor_2e5eba76_21",
    "file": "gl_tutor_2e5eba76_21.m4a",
    "seconds": 1.4,
@@ -32299,12 +32293,6 @@
    "bytes": 17630
   },
   {
-   "id": "gl_tutor_36284a8f_19",
-   "file": "gl_tutor_36284a8f_19.m4a",
-   "seconds": 1.48,
-   "bytes": 10117
-  },
-  {
    "id": "gl_tutor_362a7f52_21",
    "file": "gl_tutor_362a7f52_21.m4a",
    "seconds": 1.3,
@@ -33623,6 +33611,12 @@
    "file": "gl_tutor_3870e4d6_36.m4a",
    "seconds": 2.82,
    "bytes": 19432
+  },
+  {
+   "id": "gl_tutor_38759e19_16",
+   "file": "gl_tutor_38759e19_16.m4a",
+   "seconds": 1.4,
+   "bytes": 10657
   },
   {
    "id": "gl_tutor_38793bf8_65",
@@ -44365,12 +44359,6 @@
    "bytes": 19673
   },
   {
-   "id": "gl_tutor_4bd9cf85_2",
-   "file": "gl_tutor_4bd9cf85_2.m4a",
-   "seconds": 0.64,
-   "bytes": 4918
-  },
-  {
    "id": "gl_tutor_4bddf8cf_39",
    "file": "gl_tutor_4bddf8cf_39.m4a",
    "seconds": 2.83,
@@ -51955,6 +51943,12 @@
    "bytes": 23595
   },
   {
+   "id": "gl_tutor_58c9842e_25",
+   "file": "gl_tutor_58c9842e_25.m4a",
+   "seconds": 2.02,
+   "bytes": 14205
+  },
+  {
    "id": "gl_tutor_58cf7d9c_36",
    "file": "gl_tutor_58cf7d9c_36.m4a",
    "seconds": 2.8,
@@ -52337,6 +52331,12 @@
    "file": "gl_tutor_596d77f6_57.m4a",
    "seconds": 3.79,
    "bytes": 26635
+  },
+  {
+   "id": "gl_tutor_596e6991_10",
+   "file": "gl_tutor_596e6991_10.m4a",
+   "seconds": 1.2,
+   "bytes": 10520
   },
   {
    "id": "gl_tutor_5970093d_13",
@@ -54641,6 +54641,12 @@
    "file": "gl_tutor_5d2584b9_64.m4a",
    "seconds": 4.14,
    "bytes": 26753
+  },
+  {
+   "id": "gl_tutor_5d284097_18",
+   "file": "gl_tutor_5d284097_18.m4a",
+   "seconds": 1.55,
+   "bytes": 11292
   },
   {
    "id": "gl_tutor_5d28edee_22",
@@ -58411,12 +58417,6 @@
    "bytes": 28680
   },
   {
-   "id": "gl_tutor_6395d40f_23",
-   "file": "gl_tutor_6395d40f_23.m4a",
-   "seconds": 1.76,
-   "bytes": 12884
-  },
-  {
    "id": "gl_tutor_6399203d_41",
    "file": "gl_tutor_6399203d_41.m4a",
    "seconds": 2.55,
@@ -58883,6 +58883,12 @@
    "file": "gl_tutor_647a5870_5.m4a",
    "seconds": 0.69,
    "bytes": 7169
+  },
+  {
+   "id": "gl_tutor_647c173d_5",
+   "file": "gl_tutor_647c173d_5.m4a",
+   "seconds": 0.65,
+   "bytes": 4622
   },
   {
    "id": "gl_tutor_647c4d1d_16",
@@ -63151,6 +63157,12 @@
    "bytes": 13073
   },
   {
+   "id": "gl_tutor_6bfc3641_18",
+   "file": "gl_tutor_6bfc3641_18.m4a",
+   "seconds": 1.24,
+   "bytes": 9110
+  },
+  {
    "id": "gl_tutor_6bfc4e3c_10",
    "file": "gl_tutor_6bfc4e3c_10.m4a",
    "seconds": 0.86,
@@ -63377,6 +63389,12 @@
    "file": "gl_tutor_6c5fca9a_48.m4a",
    "seconds": 3.01,
    "bytes": 19248
+  },
+  {
+   "id": "gl_tutor_6c61f7e0_10",
+   "file": "gl_tutor_6c61f7e0_10.m4a",
+   "seconds": 1.24,
+   "bytes": 9907
   },
   {
    "id": "gl_tutor_6c657910_32",
@@ -65027,12 +65045,6 @@
    "file": "gl_tutor_6f0d2bb9_99.m4a",
    "seconds": 6.73,
    "bytes": 41688
-  },
-  {
-   "id": "gl_tutor_6f11a7d7_22",
-   "file": "gl_tutor_6f11a7d7_22.m4a",
-   "seconds": 2.03,
-   "bytes": 12066
   },
   {
    "id": "gl_tutor_6f133bec_13",
@@ -70219,6 +70231,12 @@
    "bytes": 6819
   },
   {
+   "id": "gl_tutor_77cbeae6_34",
+   "file": "gl_tutor_77cbeae6_34.m4a",
+   "seconds": 2.36,
+   "bytes": 16608
+  },
+  {
    "id": "gl_tutor_77cd8c50_31",
    "file": "gl_tutor_77cd8c50_31.m4a",
    "seconds": 1.75,
@@ -71395,12 +71413,6 @@
    "bytes": 30434
   },
   {
-   "id": "gl_tutor_7a1d3a01_20",
-   "file": "gl_tutor_7a1d3a01_20.m4a",
-   "seconds": 1.54,
-   "bytes": 9257
-  },
-  {
    "id": "gl_tutor_7a229a2f_61",
    "file": "gl_tutor_7a229a2f_61.m4a",
    "seconds": 3.6,
@@ -72509,6 +72521,12 @@
    "file": "gl_tutor_7c0618e6_74.m4a",
    "seconds": 4.94,
    "bytes": 29421
+  },
+  {
+   "id": "gl_tutor_7c070cf8_27",
+   "file": "gl_tutor_7c070cf8_27.m4a",
+   "seconds": 2.28,
+   "bytes": 16003
   },
   {
    "id": "gl_tutor_7c0823fb_29",
@@ -76001,12 +76019,6 @@
    "file": "gl_tutor_8232ae74_67.m4a",
    "seconds": 4.42,
    "bytes": 26833
-  },
-  {
-   "id": "gl_tutor_82340c5d_29",
-   "file": "gl_tutor_82340c5d_29.m4a",
-   "seconds": 1.88,
-   "bytes": 11730
   },
   {
    "id": "gl_tutor_8234426b_46",
@@ -80401,12 +80413,6 @@
    "bytes": 9463
   },
   {
-   "id": "gl_tutor_8a11bfa5_36",
-   "file": "gl_tutor_8a11bfa5_36.m4a",
-   "seconds": 3.55,
-   "bytes": 21957
-  },
-  {
    "id": "gl_tutor_8a1315e4_50",
    "file": "gl_tutor_8a1315e4_50.m4a",
    "seconds": 3.21,
@@ -81613,6 +81619,12 @@
    "bytes": 19930
   },
   {
+   "id": "gl_tutor_8c0489e3_21",
+   "file": "gl_tutor_8c0489e3_21.m4a",
+   "seconds": 2.11,
+   "bytes": 12024
+  },
+  {
    "id": "gl_tutor_8c07700b_34",
    "file": "gl_tutor_8c07700b_34.m4a",
    "seconds": 3.23,
@@ -82313,12 +82325,6 @@
    "file": "gl_tutor_8d2d3225_25.m4a",
    "seconds": 1.45,
    "bytes": 8797
-  },
-  {
-   "id": "gl_tutor_8d2d6355_37",
-   "file": "gl_tutor_8d2d6355_37.m4a",
-   "seconds": 2.35,
-   "bytes": 14425
   },
   {
    "id": "gl_tutor_8d2ece73_43",
@@ -87469,12 +87475,6 @@
    "bytes": 17186
   },
   {
-   "id": "gl_tutor_95da33a5_17",
-   "file": "gl_tutor_95da33a5_17.m4a",
-   "seconds": 1.81,
-   "bytes": 12887
-  },
-  {
    "id": "gl_tutor_95dac75f_46",
    "file": "gl_tutor_95dac75f_46.m4a",
    "seconds": 2.84,
@@ -88129,12 +88129,6 @@
    "bytes": 8819
   },
   {
-   "id": "gl_tutor_96e368be_29",
-   "file": "gl_tutor_96e368be_29.m4a",
-   "seconds": 2.03,
-   "bytes": 13179
-  },
-  {
    "id": "gl_tutor_96e748c3_28",
    "file": "gl_tutor_96e748c3_28.m4a",
    "seconds": 1.9,
@@ -88553,6 +88547,12 @@
    "file": "gl_tutor_97873b98_75.m4a",
    "seconds": 5.0,
    "bytes": 29865
+  },
+  {
+   "id": "gl_tutor_97884ffd_22",
+   "file": "gl_tutor_97884ffd_22.m4a",
+   "seconds": 1.63,
+   "bytes": 11345
   },
   {
    "id": "gl_tutor_97890c25_25",
@@ -89291,6 +89291,12 @@
    "file": "gl_tutor_98bc71cb_35.m4a",
    "seconds": 2.14,
    "bytes": 14530
+  },
+  {
+   "id": "gl_tutor_98ccb82b_19",
+   "file": "gl_tutor_98ccb82b_19.m4a",
+   "seconds": 1.73,
+   "bytes": 12804
   },
   {
    "id": "gl_tutor_98cd7703_8",
@@ -91249,6 +91255,12 @@
    "bytes": 18484
   },
   {
+   "id": "gl_tutor_9c34fa0c_22",
+   "file": "gl_tutor_9c34fa0c_22.m4a",
+   "seconds": 1.73,
+   "bytes": 11756
+  },
+  {
    "id": "gl_tutor_9c35beab_13",
    "file": "gl_tutor_9c35beab_13.m4a",
    "seconds": 0.9,
@@ -93017,12 +93029,6 @@
    "file": "gl_tutor_9f1c7942_45.m4a",
    "seconds": 3.03,
    "bytes": 20758
-  },
-  {
-   "id": "gl_tutor_9f1ebc9c_35",
-   "file": "gl_tutor_9f1ebc9c_35.m4a",
-   "seconds": 2.37,
-   "bytes": 14590
   },
   {
    "id": "gl_tutor_9f2186dc_30",
@@ -96851,6 +96857,12 @@
    "file": "gl_tutor_a5d46e0a_55.m4a",
    "seconds": 3.6,
    "bytes": 23846
+  },
+  {
+   "id": "gl_tutor_a5d4bb8c_28",
+   "file": "gl_tutor_a5d4bb8c_28.m4a",
+   "seconds": 2.21,
+   "bytes": 14946
   },
   {
    "id": "gl_tutor_a5d7c425_66",
@@ -101533,6 +101545,12 @@
    "bytes": 31728
   },
   {
+   "id": "gl_tutor_ae68a9a8_23",
+   "file": "gl_tutor_ae68a9a8_23.m4a",
+   "seconds": 1.72,
+   "bytes": 12262
+  },
+  {
    "id": "gl_tutor_ae68dd2b_15",
    "file": "gl_tutor_ae68dd2b_15.m4a",
    "seconds": 1.15,
@@ -103907,12 +103925,6 @@
    "file": "gl_tutor_b2df7781_48.m4a",
    "seconds": 3.68,
    "bytes": 25228
-  },
-  {
-   "id": "gl_tutor_b2e0325d_26",
-   "file": "gl_tutor_b2e0325d_26.m4a",
-   "seconds": 1.94,
-   "bytes": 13518
   },
   {
    "id": "gl_tutor_b2e35f52_72",
@@ -107653,12 +107665,6 @@
    "bytes": 25381
   },
   {
-   "id": "gl_tutor_b912fc16_28",
-   "file": "gl_tutor_b912fc16_28.m4a",
-   "seconds": 1.96,
-   "bytes": 13962
-  },
-  {
    "id": "gl_tutor_b9141b33_36",
    "file": "gl_tutor_b9141b33_36.m4a",
    "seconds": 2.37,
@@ -108403,6 +108409,12 @@
    "bytes": 30663
   },
   {
+   "id": "gl_tutor_ba6e6091_28",
+   "file": "gl_tutor_ba6e6091_28.m4a",
+   "seconds": 2.33,
+   "bytes": 15300
+  },
+  {
    "id": "gl_tutor_ba781217_52",
    "file": "gl_tutor_ba781217_52.m4a",
    "seconds": 2.81,
@@ -109001,12 +109013,6 @@
    "file": "gl_tutor_bb7267c4_23.m4a",
    "seconds": 2.07,
    "bytes": 13174
-  },
-  {
-   "id": "gl_tutor_bb73a80a_24",
-   "file": "gl_tutor_bb73a80a_24.m4a",
-   "seconds": 1.52,
-   "bytes": 9941
   },
   {
    "id": "gl_tutor_bb7ce783_169",
@@ -135133,6 +135139,12 @@
    "bytes": 22375
   },
   {
+   "id": "gl_tutor_e8e772b3_36",
+   "file": "gl_tutor_e8e772b3_36.m4a",
+   "seconds": 2.65,
+   "bytes": 17198
+  },
+  {
    "id": "gl_tutor_e8e95f22_66",
    "file": "gl_tutor_e8e95f22_66.m4a",
    "seconds": 3.98,
@@ -135281,6 +135293,12 @@
    "file": "gl_tutor_e9306874_8.m4a",
    "seconds": 0.7,
    "bytes": 6249
+  },
+  {
+   "id": "gl_tutor_e93480a8_44",
+   "file": "gl_tutor_e93480a8_44.m4a",
+   "seconds": 2.91,
+   "bytes": 19599
   },
   {
    "id": "gl_tutor_e9396891_19",
@@ -135623,12 +135641,6 @@
    "file": "gl_tutor_e9c58c66_39.m4a",
    "seconds": 2.99,
    "bytes": 19601
-  },
-  {
-   "id": "gl_tutor_e9cf8368_23",
-   "file": "gl_tutor_e9cf8368_23.m4a",
-   "seconds": 1.5,
-   "bytes": 9472
   },
   {
    "id": "gl_tutor_e9cfde86_13",
@@ -136897,12 +136909,6 @@
    "bytes": 5905
   },
   {
-   "id": "gl_tutor_ec017cef_18",
-   "file": "gl_tutor_ec017cef_18.m4a",
-   "seconds": 1.17,
-   "bytes": 8712
-  },
-  {
    "id": "gl_tutor_ec019343_38",
    "file": "gl_tutor_ec019343_38.m4a",
    "seconds": 2.35,
@@ -138077,12 +138083,6 @@
    "file": "gl_tutor_ee4f9176_62.m4a",
    "seconds": 3.97,
    "bytes": 23357
-  },
-  {
-   "id": "gl_tutor_ee51ada0_11",
-   "file": "gl_tutor_ee51ada0_11.m4a",
-   "seconds": 0.95,
-   "bytes": 8620
   },
   {
    "id": "gl_tutor_ee57c7fb_53",
@@ -144985,12 +144985,6 @@
    "bytes": 24394
   },
   {
-   "id": "gl_tutor_fa5e2466_26",
-   "file": "gl_tutor_fa5e2466_26.m4a",
-   "seconds": 1.97,
-   "bytes": 13483
-  },
-  {
    "id": "gl_tutor_fa61842f_32",
    "file": "gl_tutor_fa61842f_32.m4a",
    "seconds": 2.14,
@@ -146995,12 +146989,6 @@
    "bytes": 8525
   },
   {
-   "id": "gl_tutor_fe0d44e5_8",
-   "file": "gl_tutor_fe0d44e5_8.m4a",
-   "seconds": 0.79,
-   "bytes": 6981
-  },
-  {
    "id": "gl_tutor_fe1033b4_53",
    "file": "gl_tutor_fe1033b4_53.m4a",
    "seconds": 3.62,
@@ -147593,6 +147581,12 @@
    "file": "gl_tutor_ff12edc9_14.m4a",
    "seconds": 0.98,
    "bytes": 7448
+  },
+  {
+   "id": "gl_tutor_ff15092f_16",
+   "file": "gl_tutor_ff15092f_16.m4a",
+   "seconds": 1.68,
+   "bytes": 12730
   },
   {
    "id": "gl_tutor_ff15f8fa_23",

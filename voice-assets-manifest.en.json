@@ -2,9 +2,9 @@
  "lang": "en",
  "voice": "LJSpeech (en-US) · rhasspy/piper-voices",
  "peakDbfs": -3.0,
- "entries": 33333,
- "totalBytes": 491572881,
- "totalSeconds": 88242.12,
+ "entries": 33335,
+ "totalBytes": 491612637,
+ "totalSeconds": 88249.38,
  "files": [
   {
    "id": "en_child_0006bc19_39",
@@ -665,6 +665,12 @@
    "file": "en_child_0381b1b8_19.m4a",
    "seconds": 1.95,
    "bytes": 11055
+  },
+  {
+   "id": "en_child_0381ff78_56",
+   "file": "en_child_0381ff78_56.m4a",
+   "seconds": 2.98,
+   "bytes": 16595
   },
   {
    "id": "en_child_03822fa8_37",
@@ -57563,6 +57569,12 @@
    "file": "en_slow_0381b1b8_19.m4a",
    "seconds": 2.79,
    "bytes": 15319
+  },
+  {
+   "id": "en_slow_0381ff78_56",
+   "file": "en_slow_0381ff78_56.m4a",
+   "seconds": 4.28,
+   "bytes": 23161
   },
   {
    "id": "en_slow_03822fa8_37",
