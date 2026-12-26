@@ -184,16 +184,21 @@ class CatalogoActividades {
 
   /// Las de un área, en el orden del curso (septiembre a junio) y de semana.
   List<Actividad> daArea(String area) {
-    int orde(Actividad a) => (a.mes + 3) % 12 * 10 + a.semana;
     return [
       for (final a in actividades)
         if (a.area == area) a,
-    ]..sort((a, b) => orde(a).compareTo(orde(b)));
+    ]..sort((a, b) => _orde(a.mes, a.semana).compareTo(_orde(b.mes, b.semana)));
   }
+
+  /// El sitio de una semana en el curso, de septiembre a junio.
+  static int _orde(int mes, int semana) => (mes + 3) % 12 * 10 + semana;
 
   /// Lo que se enseña en [franxa] el día [diaDaSemana] (1 lunes … 7 domingo):
   /// de las actividades de la semana que la proponen, una, que rota por días;
   /// y detrás, la forma de retomar una de las que hoy tocan en otra franja.
+  /// Si la semana no trae nada para [franxa], vuelve la más reciente de las
+  /// semanas anteriores que se retoma en ese momento: ningún momento del día
+  /// se queda sin su actividad, y lo de antes se repasa.
   List<ActividadDaFranxa> daFranxa({
     required int mes,
     required int semana,
@@ -222,9 +227,45 @@ class CatalogoActividades {
       for (final a in propostas.values)
         if (a.variacion.franxa == franxa) a,
     ]);
+    if (propia == null && retomada == null) {
+      final doutra = _doutraSemana(mes, semana, franxa, idadeMeses);
+      return [if (doutra != null) doutra];
+    }
     return [
       if (propia != null) (actividad: propia, variacion: false),
       if (retomada != null) (actividad: retomada, variacion: true),
     ];
+  }
+
+  ActividadDaFranxa? _doutraSemana(
+      int mes, int semana, Franxa franxa, int? idadeMeses) {
+    final agora = _orde(mes, semana);
+    Actividad? maisPreto(
+        bool Function(Actividad) serve, bool Function(int) cando) {
+      final l = [
+        for (final a in actividades)
+          if (serve(a) &&
+              a.valeParaMeses(idadeMeses) &&
+              cando(_orde(a.mes, a.semana)))
+            a,
+      ]..sort((a, b) {
+          final d = (_orde(a.mes, a.semana) - agora)
+              .abs()
+              .compareTo((_orde(b.mes, b.semana) - agora).abs());
+          return d != 0 ? d : a.id.compareTo(b.id);
+        });
+      return l.isEmpty ? null : l.first;
+    }
+
+    bool antes(int o) => o < agora;
+    bool despois(int o) => o > agora;
+    if (maisPreto((a) => a.variacion.franxa == franxa, antes) case final a?) {
+      return (actividad: a, variacion: true);
+    }
+    // Al empezar el curso no hay semanas anteriores: se adelanta la primera
+    // actividad pensada para ese momento.
+    final outra = maisPreto((a) => a.franxaSuxerida == franxa, antes) ??
+        maisPreto((a) => a.franxaSuxerida == franxa, despois);
+    return outra == null ? null : (actividad: outra, variacion: false);
   }
 }

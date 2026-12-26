@@ -134,7 +134,6 @@ void main() {
         expect(t.takeException(), isNull);
 
         final ids = <Set<String>>[];
-        var conActividade = 0;
         for (final f in [
           Franxa.manana,
           Franxa.comida,
@@ -157,8 +156,9 @@ void main() {
           expect(r.top, greaterThanOrEqualTo(vista.top - 1));
           expect(r.top, lessThan(vista.bottom));
 
+          // En las cinco edades, cada momento del día trae su actividad.
+          expect(ecra.actividades, isNotEmpty, reason: '$c ${f.code}');
           for (final a in ecra.actividades) {
-            conActividade++;
             final act = a.actividad;
             expect(find.text(act.titulo.resolve(lang)), findsOneWidget);
             expect(find.text(act.guionAdulto.resolve(lang)), findsOneWidget);
@@ -210,9 +210,6 @@ void main() {
           expect(feita(t, tarxeta), isTrue, reason: tarxeta);
         }
 
-        // Las 400 están escritas: en las cinco edades, cada momento del día
-        // trae su actividad.
-        expect(conActividade, 4);
         // Las mismas palabras en todas las franjas del día.
         for (final x in ids) {
           expect(x, ids.first);

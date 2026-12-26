@@ -163,6 +163,10 @@ void main() {
       final voz = t.widget<BotonEscuchar>(chave('actividade_voz_${a.id}'));
       expect(voz.texto, a.guionAdulto.resolve(l));
       expect(voz.language, l);
+      if (l == AppLanguage.en) {
+        expect(voz.significado?.gl, a.guionAdulto.gl);
+        expect(voz.significado?.es, a.guionAdulto.es);
+      }
     }
 
     textos(lang);

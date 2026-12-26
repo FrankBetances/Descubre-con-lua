@@ -4,6 +4,7 @@ import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/localization/app_language.dart';
+import '../../../core/localization/localized_string.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../data/models/actividad_model.dart';
 
@@ -128,6 +129,14 @@ class _ActividadeCardState extends State<ActividadeCard> {
                   texto: a.guionAdulto.resolve(lang),
                   language: lang,
                   interfaz: widget.language,
+                  // Dos toques en el inglés: lo que dice, en la lengua de la
+                  // pantalla. Es el mismo guion, ya escrito y grabado.
+                  significado: lang == AppLanguage.en
+                      ? LocalizedString(
+                          gl: a.guionAdulto.gl,
+                          es: a.guionAdulto.es,
+                        )
+                      : null,
                   style: lang == AppLanguage.en
                       ? estiloIngles(a.guionAdulto.en)
                       : VoiceStyle.tutor,

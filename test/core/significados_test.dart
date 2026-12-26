@@ -45,6 +45,17 @@ void main() {
         }
       }
     }
+    // Aprender jugando: el inglés de una actividad significa lo que dice su
+    // mismo guion en gallego y en castellano, y los dos van al corpus.
+    final deActividad = {
+      for (final l in ['gl', 'es'])
+        l: {
+          for (final e in corpus)
+            if (e['lang'] == l &&
+                (e['source'] as String).startsWith('actividades/'))
+              e['source'] as String,
+        },
+    };
     final sinNada = <String>{
       for (final e in corpus)
         if (e['lang'] == 'en' &&
@@ -52,6 +63,8 @@ void main() {
             !(e['source'] as String).startsWith('corpus') &&
             !(e['source'] as String).startsWith('curriculo') &&
             !(e['source'] as String).startsWith('biblioteca') &&
+            !(deActividad['gl']!.contains(e['source']) &&
+                deActividad['es']!.contains(e['source'])) &&
             !((e['source'] as String).startsWith('tpr.') &&
                 tprConTraduccion.contains(e['text'])) &&
             !dic.containsKey(e['text']))

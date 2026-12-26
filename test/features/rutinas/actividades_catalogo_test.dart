@@ -71,6 +71,50 @@ void main() {
     expect(toca(c, Franxa.banoNoche, 4), [('b', true)]);
   });
 
+  test('las cinco edades: ningún momento del día sin su actividad', () async {
+    final repo = ContentRepository();
+    const momentos = [
+      Franxa.manana,
+      Franxa.comida,
+      Franxa.tarde,
+      Franxa.banoNoche,
+    ];
+    for (final (curso, idades) in const [
+      ('curso_0_2', <int?>[null, 6, 9, 12, 18, 23]),
+      ('curso_2_3', <int?>[null]),
+      ('curso_3_4', <int?>[null]),
+      ('curso_4_5', <int?>[null]),
+      ('curso_5_6', <int?>[null]),
+    ]) {
+      final c = (await repo.loadActividades(curso))!;
+      for (final idade in idades) {
+        for (final mes in const [9, 10, 11, 12, 1, 2, 3, 4, 5, 6]) {
+          for (var semana = 1; semana <= 4; semana++) {
+            for (var dia = 1; dia <= 5; dia++) {
+              final vistas = <String>{};
+              for (final f in momentos) {
+                final l = c.daFranxa(
+                    mes: mes,
+                    semana: semana,
+                    franxa: f,
+                    diaDaSemana: dia,
+                    idadeMeses: idade);
+                final sitio = '$curso $idade $mes.$semana día $dia ${f.code}';
+                expect(l, isNotEmpty, reason: sitio);
+                for (final a in l) {
+                  expect(a.actividad.valeParaMeses(idade), isTrue,
+                      reason: sitio);
+                  expect(vistas.add('${a.actividad.id} ${a.variacion}'), isTrue,
+                      reason: '$sitio repite ${a.actividad.id}');
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  });
+
   test('por curso y área, en el orden del curso', () async {
     final repo = ContentRepository();
     for (final (curso, area) in const [
