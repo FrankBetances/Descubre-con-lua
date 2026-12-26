@@ -18,6 +18,7 @@ from __future__ import annotations
 import io
 import os
 import random
+import struct
 import sys
 import zlib
 from multiprocessing import Pool
@@ -90,13 +91,67 @@ def _pico(datos: bytes) -> float:
     return float(np.abs(pcm(datos)).max() or 0)
 
 
+def _tabla_crc() -> list[int]:
+    t = []
+    for i in range(256):
+        r = i << 24
+        for _ in range(8):
+            r = (r << 1 ^ (0x04C11DB7 if r & 0x80000000 else 0)) & 0xFFFFFFFF
+        t.append(r)
+    return t
+
+
+CRC = _tabla_crc()
+
+
+def _pagina(flags: int, grano: bytes, serie: bytes, orde: int, tramos: bytes, corpo: bytes) -> bytes:
+    """Una página Ogg (RFC 3533) con su suma de comprobación."""
+    cab = b"OggS\0" + bytes([flags]) + grano + serie + struct.pack("<I", orde)
+    cola = bytes([len(tramos)]) + tramos + corpo
+    r = 0
+    for x in cab + b"\0\0\0\0" + cola:
+        r = (r << 8 & 0xFFFFFF00) ^ CRC[r >> 24 ^ x]
+    return cab + struct.pack("<I", r) + cola
+
+
+def sin_envoltorio(datos: bytes) -> bytes:
+    """F-20261227-1: el mismo sonido, byte a byte, con menos cabeceras: sin la firma
+    del programa y con hasta 5 páginas de un segundo juntas en una. Son unos 85
+    bytes por voz, que en 88.000 voces son 7 MB. No cambia ningún paquete ni la
+    marca del final, y volver a pasarla no cambia nada."""
+    pax, i = [], 0
+    while i < len(datos):
+        if datos[i:i + 4] != b"OggS":
+            raise ValueError("no es un Ogg entero")
+        n = datos[i + 26]
+        tramos = datos[i + 27:i + 27 + n]
+        k = i + 27 + n
+        i = k + sum(tramos)
+        pax.append([datos[k - n - 22], datos[k - n - 21:k - n - 13], datos[k - n - 13:k - n - 9], tramos, datos[k:i]])
+    if len(pax) < 3 or pax[0][4][:8] != b"OpusHead" or pax[1][4][:8] != b"OpusTags":
+        raise ValueError("no es Opus con sus dos cabeceras")
+    pax[1][3:] = [bytes([16]), b"OpusTags" + bytes(8)]
+    xuntas = pax[:3]
+    for flags, grano, _, tramos, corpo in pax[3:]:
+        u = xuntas[-1]
+        if len(u[3]) + len(tramos) <= 85:
+            u[0], u[1], u[3], u[4] = u[0] | flags & 4, grano, u[3] + tramos, u[4] + corpo
+        else:
+            xuntas.append([flags, grano, u[2], tramos, corpo])
+    sale = b"".join(_pagina(f, g, s, o, t, c) for o, (f, g, s, t, c) in enumerate(xuntas))
+    # La primera página no cambia: si la suma estuviera mal hecha, se vería aquí.
+    if sale[:47] != datos[:47]:
+        raise ValueError("la página no sale igual que la original")
+    return sale
+
+
 def a_opus(datos: bytes) -> bytes:
     """Opus sin saturar: si al volver a leerla la voz se pasa, se baja y se repite."""
     for tope in (0.72, 0.62, 0.52, 0.42):
         sale = _opus(datos, tope)
         if _pico(sale) <= 0.98:
             break
-    return sale
+    return sin_envoltorio(sale)
 
 
 def _uno(ruta: str) -> tuple[int, int]:
@@ -110,6 +165,8 @@ def _uno(ruta: str) -> tuple[int, int]:
     if not gardada.exists() or _pico(despois) > 0.98:
         despois = a_opus(antes)
         gardada.write_bytes(despois)
+    # Lo guardado de runs anteriores lleva aún el envoltorio entero.
+    despois = sin_envoltorio(despois)
     d0 = len(pcm(antes)) / HZ
     d1 = len(pcm(despois)) / HZ
     if abs(d0 - d1) > 0.15:

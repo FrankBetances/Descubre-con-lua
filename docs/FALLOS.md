@@ -419,3 +419,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: si la familia marcaba palabras con la estrella antes de hacer ninguna sesión, se guardaban en el móvil pero al volver a abrir la app no se cargaban. Lo encontró el obrero al revisar el almacén el 26/12/2026.
 - Causa raíz: la carga descartaba los perfiles sin sesiones ni palabras empezadas, sin mirar las elegidas.
 - Guarda: test/features/rutinas/planificador_franxas_test.dart (las palabras elegidas antes de la primera sesión no se pierden)
+
+## F-20261227-1 · El build se paró porque Android quedaba justo en el tope de peso
+- Qué pasó: con las 1.200 voces nuevas, la estimación del fichero de Android salió en 474 MB en una máquina y en 476 en GitHub, con el tope en 476, y la comprobación de la rama falló antes de subir a main. Claude Code avisó a Frank de que el margen era muy justo y lanzó igual sin ganar sitio antes.
+- Causa raíz: cada una de las 88.000 voces llevaba unos 85 bytes de envoltorio que no son sonido (la firma del programa y una cabecera por segundo), y nadie lo había medido.
+- Guarda: tools/voces_android.py (sin_envoltorio quita ese peso sin cambiar ni un paquete de sonido, y --medir, dentro de tools/gates.sh, falla si el fichero llega al tope)
