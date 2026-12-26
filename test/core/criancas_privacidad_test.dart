@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:descubre_con_lua/core/curriculum/planificador_franxas.dart';
 import 'package:descubre_con_lua/core/curriculum/tpr_importance_repetition_engine.dart';
 import 'package:descubre_con_lua/core/localization/localized_string.dart';
 import 'package:descubre_con_lua/core/storage/local_store.dart';
@@ -119,22 +120,37 @@ void main() {
       nivel: 'prioritaria',
       curriculumOrder: 1,
     );
+    const plan = HomeDailySessionPlan(
+      sessionIndex: 1,
+      cursoId: 'curso_2_3',
+      newWords: [
+        HomeSessionWordEntry(
+          word: sampleWord,
+          isNew: true,
+          interactions: TprImportanceRepetitionEngine.fourInteractions,
+          previousState: WordImportanceProgress(),
+        ),
+      ],
+      reviewWords: [],
+      totalDueReviewsCount: 0,
+    );
     await s.rexistrarSesionRepeticion(
       a.id,
-      const HomeDailySessionPlan(
-        sessionIndex: 1,
-        cursoId: 'curso_2_3',
-        newWords: [
-          HomeSessionWordEntry(
-            word: sampleWord,
-            isNew: true,
-            interactions: TprImportanceRepetitionEngine.fourInteractions,
-            previousState: WordImportanceProgress(),
-          ),
-        ],
-        reviewWords: [],
-        totalDueReviewsCount: 0,
+      plan,
+      agora: DateTime(2026, 10, 6, 21, 53),
+    );
+    // O-20261226-2: una franja corta del mismo día, con ayuda pedida.
+    await s.rexistrarFranxaCurta(
+      a.id,
+      plan,
+      franxa: Franxa.banoNoche,
+      retos: PlanificadorFranxas.retos(
+        plan: plan,
+        profile: s.repeticionDe(a.id),
+        dia: '2026-10-06',
       ),
+      needsHelp: true,
+      agora: DateTime(2026, 10, 6, 21, 54),
     );
 
     final raw =
@@ -159,6 +175,27 @@ void main() {
       expect(m.keys.toSet().difference(ChildRepetitionProfile.clavesJson),
           isEmpty);
       expect(m['sesion'], isA<int>());
+      // El estado de hoy: día sin hora y solo identificadores.
+      final hoxe = m['hoxe'] as Map;
+      expect(hoxe.keys.toSet().difference(EstadoDia.clavesJson), isEmpty);
+      expect(hoxe['dia'], '2026-10-06');
+      expect(hoxe['curso'], 'curso_2_3');
+      expect(hoxe['sesion'], isA<int>());
+      for (final k in ['novas', 'repaso', 'mantemento', 'axuda']) {
+        for (final v in (hoxe[k] as List? ?? const [])) {
+          expect(v, sampleWord.id, reason: k);
+        }
+      }
+      expect(hoxe['franxas'], containsAll(['libre', 'bano_noche']));
+      final canais = {for (final c in Canal.values) c.code};
+      for (final e in (hoxe['canles'] as Map).entries) {
+        expect(e.key, sampleWord.id);
+        expect(canais.containsAll((e.value as List).cast<String>()), isTrue);
+      }
+      for (final e in (hoxe['previstas'] as Map).entries) {
+        expect(e.key, sampleWord.id);
+        expect(e.value, inInclusiveRange(1, 4));
+      }
       for (final w in (m['palabras'] as Map).values) {
         final wm = w as Map;
         expect(

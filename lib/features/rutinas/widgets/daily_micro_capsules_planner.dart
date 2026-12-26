@@ -4,20 +4,24 @@ import 'package:flutter/material.dart';
 
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/curriculum/escenas.dart';
+import '../../../core/curriculum/planificador_franxas.dart';
 import '../../../core/curriculum/progression_engine.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
+import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
 import '../../../core/navigation/ruta_lua.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
+import '../../../data/models/actividad_model.dart';
 import '../../../data/models/word_item_model.dart';
 import '../../criancas/criancas_store.dart';
+import '../views/franxa_screen.dart';
 import '../views/micro_capsule_session_screen.dart';
 
-/// Planificador intradía de 3 micro-cápsulas de 5 minutos na pestana `Hoxe`,
-/// repartidas en contextos distintos usando as mesmas `activeDailyWords`.
+/// O-20261226-2: os cinco momentos do día na pestana `Hoxe`: a sesión enteira
+/// de cinco minutos e catro franxas curtas coas mesmas palabras do día.
 class DailyMicroCapsulesPlanner extends StatelessWidget {
   final String cursoId;
   final int? ageMonths;
@@ -36,6 +40,11 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
   final EscenaSemana? escena;
   final List<EscenaSemana> escenasPrevias;
 
+  /// As actividades do curso e a semana que toca.
+  final CatalogoActividades? actividades;
+  final int? mes;
+  final int? semana;
+
   const DailyMicroCapsulesPlanner({
     super.key,
     required this.cursoId,
@@ -52,6 +61,9 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
     this.agora,
     this.escena,
     this.escenasPrevias = const [],
+    this.actividades,
+    this.mes,
+    this.semana,
   });
 
   /// Constrúe a lista compartida de palabras activas do día a partir do motor
@@ -108,6 +120,66 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
     return List.unmodifiable(out.take(6));
   }
 
+  List<ActividadDaFranxa> _actividadesDe(Franxa f) {
+    final m = mes;
+    final s = semana;
+    if (m == null || s == null) return const [];
+    return actividades?.daFranxa(
+          mes: m,
+          semana: s,
+          franxa: f,
+          diaDaSemana: (agora ?? DateTime.now()).weekday,
+          idadeMeses: ageMonths,
+        ) ??
+        const [];
+  }
+
+  /// A cápsula de cinco minutos que vive dentro dunha franxa.
+  ({Key chave, LocalizedString nome, VoidCallback abrir})? _capsulaDe(
+    BuildContext context,
+    Franxa f,
+  ) =>
+      switch (f) {
+        Franxa.comida => (
+            chave: const Key('hoxe_capsula_2_rutina'),
+            nome: const LocalizedString(
+              gl: 'Rutina cotiá con Lúa · 5 min',
+              es: 'Rutina cotidiana con Lúa · 5 min',
+            ),
+            abrir: () => _openCapsule(context, MicroCapsuleType.dailyRoutine),
+          ),
+        Franxa.banoNoche => (
+            chave: const Key('hoxe_capsula_3_conto'),
+            nome: const LocalizedString(
+              gl: 'Conto do día con Lúa · 5 min',
+              es: 'Cuento del día con Lúa · 5 min',
+            ),
+            abrir: () => _openCapsule(context, MicroCapsuleType.bedtimeStory),
+          ),
+        _ => null,
+      };
+
+  void _openFranxa(BuildContext context, Franxa f) {
+    Navigator.of(context).push(
+      RutaLua(
+        de: context,
+        builder: (context) => FranxaScreen(
+          franxa: f,
+          language: language,
+          onLanguageChanged: onLanguageChanged,
+          audioService: audioService,
+          abilityStore: abilityStore,
+          criancasStore: criancasStore,
+          crianzaId: crianzaId,
+          plan: homeSessionPlan,
+          actividades: _actividadesDe(f),
+          agora: agora,
+          capsula: _capsulaDe(context, f),
+        ),
+      ),
+    );
+  }
+
   void _openCapsule(BuildContext context, MicroCapsuleType type) {
     Navigator.of(context).push(
       RutaLua(
@@ -139,44 +211,44 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
     final acento = context.acento;
     final today = agora ?? DateTime.now();
 
-    final capsules = [
-      (
-        key: const Key('hoxe_capsula_1_tpr'),
-        id: 'capsula_1_tpr',
-        type: MicroCapsuleType.activeTpr,
-        title: isGl
-            ? 'Cápsula 1 · Sesión guiada con Lúa (5 min)'
-            : 'Cápsula 1 · Sesión guiada con Lúa (5 min)',
-        subtitle: isGl
+    final id = crianzaId;
+    final curso = cursoTpr;
+    final casa = criancasStore;
+    final rexistro = casa != null && id != null && curso != null
+        ? casa.repeticionDe(id)
+        : null;
+    final feitas = rexistro == null
+        ? null
+        : PlanificadorFranxas.vixente(
+                    rexistro, PlanificadorFranxas.dia(today), curso!.id)
+                ?.franxas ??
+            const <Franxa>{};
+    bool feita(Franxa f) =>
+        feitas?.contains(f) ??
+        (abilityStore?.completedToday(
+              f == Franxa.libre ? 'capsula_1_tpr' : 'franxa_${f.code}',
+              today,
+            ) ??
+            false);
+    final suxeridas = Franxa.suxeridas([
+      for (final c in casa?.criancas ?? const <Crianza>[])
+        if (c.id == id) ...c.rutinas,
+    ]);
+
+    String linea(Franxa f) {
+      if (f == Franxa.libre) {
+        return isGl
             ? 'STEAM do mes, palabras novas, repasos TPR e mini conto'
-            : 'STEAM del mes, palabras nuevas, repasos TPR y mini cuento',
-        iconKind: _CapsuleIconKind.tpr,
-      ),
-      (
-        key: const Key('hoxe_capsula_2_rutina'),
-        id: 'capsula_2_rutina',
-        type: MicroCapsuleType.dailyRoutine,
-        title: isGl
-            ? 'Cápsula 2 · Rutina cotiá con Lúa (5 min)'
-            : 'Cápsula 2 · Rutina cotidiana con Lúa (5 min)',
-        subtitle: isGl
-            ? 'Repaso guiado das palabras activas con xesto e xogo'
-            : 'Repaso guiado de las palabras activas con gesto y juego',
-        iconKind: _CapsuleIconKind.routine,
-      ),
-      (
-        key: const Key('hoxe_capsula_3_conto'),
-        id: 'capsula_3_conto',
-        type: MicroCapsuleType.bedtimeStory,
-        title: isGl
-            ? 'Cápsula 3 · Conto do día con Lúa (5 min)'
-            : 'Cápsula 3 · Cuento del día con Lúa (5 min)',
-        subtitle: isGl
-            ? 'Mini conto ilustrado con Lúa coas palabras do día'
-            : 'Mini cuento ilustrado con Lúa con las palabras del día',
-        iconKind: _CapsuleIconKind.bedtime,
-      ),
-    ];
+            : 'STEAM del mes, palabras nuevas, repasos TPR y mini cuento';
+      }
+      final feito = [
+        for (final a in _actividadesDe(f)) a.actividad.titulo.resolve(language),
+      ].join(' · ');
+      final curta = isGl
+          ? 'Palabras do día · de 1 minuto a 1 e medio'
+          : 'Palabras del día · de 1 minuto a 1 y medio';
+      return feito.isEmpty ? curta : feito;
+    }
 
     return Container(
       key: const Key('hoxe_micro_capsules_planner'),
@@ -190,9 +262,7 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Text(
-            isGl
-                ? 'PLAN INTRADÍA · 3 MICRO-CÁPSULAS (5 MIN)'
-                : 'PLAN INTRADÍA · 3 MICRO-CÁPSULAS (5 MIN)',
+            isGl ? 'O DÍA CON LÚA · 5 MOMENTOS' : 'EL DÍA CON LÚA · 5 MOMENTOS',
             style: TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w800,
@@ -203,13 +273,24 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             isGl
-                ? 'Mesmas palabras activas en tres momentos do día'
-                : 'Mismas palabras activas en tres momentos del día',
+                ? 'As mesmas palabras ao longo do día'
+                : 'Las mismas palabras a lo largo del día',
             style: const TextStyle(
               fontFamily: AppTheme.fontTitulos,
               fontSize: 18,
               fontWeight: FontWeight.w800,
               color: AppTheme.textPrimary,
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            isGl
+                ? 'Facede os momentos que poidades: o que quede volve outro día.'
+                : 'Haced los momentos que podáis: lo que quede vuelve otro día.',
+            style: const TextStyle(
+              fontSize: 14,
+              color: AppTheme.textSecondary,
+              height: 1.3,
             ),
           ),
           if (activeDailyWords.isNotEmpty) ...[
@@ -269,16 +350,33 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
             ),
           ],
           const SizedBox(height: 8),
-          for (final item in capsules) ...[
+          for (final f in const [
+            Franxa.libre,
+            Franxa.manana,
+            Franxa.comida,
+            Franxa.tarde,
+            Franxa.banoNoche,
+          ]) ...[
             _CapsuleLauncherTile(
-              tileKey: item.key,
-              title: item.title,
-              subtitle: item.subtitle,
-              iconKind: item.iconKind,
-              doneToday: abilityStore?.completedToday(item.id, today) ?? false,
+              tileKey: f == Franxa.libre
+                  ? const Key('hoxe_capsula_1_tpr')
+                  : Key('hoxe_franxa_${f.code}'),
+              title: nomeDaFranxa(f).resolve(language),
+              subtitle: linea(f),
+              suggested: suxeridas.contains(f),
+              iconKind: switch (f) {
+                Franxa.libre => _CapsuleIconKind.tpr,
+                Franxa.manana => _CapsuleIconKind.morning,
+                Franxa.comida => _CapsuleIconKind.routine,
+                Franxa.tarde => _CapsuleIconKind.afternoon,
+                Franxa.banoNoche => _CapsuleIconKind.bedtime,
+              },
+              doneToday: feita(f),
               accent: acento,
               language: language,
-              onTap: () => _openCapsule(context, item.type),
+              onTap: () => f == Franxa.libre
+                  ? _openCapsule(context, MicroCapsuleType.activeTpr)
+                  : _openFranxa(context, f),
             ),
             const SizedBox(height: 8),
           ],
@@ -288,7 +386,7 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
   }
 }
 
-enum _CapsuleIconKind { tpr, routine, bedtime }
+enum _CapsuleIconKind { tpr, morning, routine, afternoon, bedtime }
 
 class _CapsuleLauncherTile extends StatelessWidget {
   final Key tileKey;
@@ -296,6 +394,7 @@ class _CapsuleLauncherTile extends StatelessWidget {
   final String subtitle;
   final _CapsuleIconKind iconKind;
   final bool doneToday;
+  final bool suggested;
   final Color accent;
   final AppLanguage language;
   final VoidCallback onTap;
@@ -306,6 +405,7 @@ class _CapsuleLauncherTile extends StatelessWidget {
     required this.subtitle,
     required this.iconKind,
     required this.doneToday,
+    required this.suggested,
     required this.accent,
     required this.language,
     required this.onTap,
@@ -367,6 +467,19 @@ class _CapsuleLauncherTile extends StatelessWidget {
                           height: 1.3,
                         ),
                       ),
+                      if (suggested) ...[
+                        const SizedBox(height: 2),
+                        Text(
+                          isGl
+                              ? 'Proposta pola vosa rutina'
+                              : 'Propuesta por vuestra rutina',
+                          style: TextStyle(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w800,
+                            color: accent,
+                          ),
+                        ),
+                      ],
                     ],
                   ),
                 ),
@@ -428,6 +541,30 @@ class _CapsuleIconPainter extends CustomPainter {
               center: Offset(w * 0.64, h * 0.38), width: 9, height: 14),
           Paint()..color = accent,
         );
+      case _CapsuleIconKind.morning:
+        // Sol naciente
+        canvas.drawArc(
+          Rect.fromCenter(
+              center: Offset(w * 0.50, h * 0.64),
+              width: w * 0.40,
+              height: h * 0.40),
+          math.pi,
+          math.pi,
+          false,
+          p,
+        );
+        canvas.drawLine(
+            Offset(w * 0.22, h * 0.72), Offset(w * 0.78, h * 0.72), p);
+        canvas.drawLine(
+            Offset(w * 0.50, h * 0.22), Offset(w * 0.50, h * 0.32), p);
+      case _CapsuleIconKind.afternoon:
+        // Sol enteiro
+        canvas.drawCircle(Offset(w * 0.50, h * 0.50), w * 0.16, p);
+        for (var i = 0; i < 8; i++) {
+          final d = Offset.fromDirection(i * math.pi / 4);
+          final c = Offset(w * 0.50, h * 0.50);
+          canvas.drawLine(c + d * (w * 0.25), c + d * (w * 0.32), p);
+        }
       case _CapsuleIconKind.routine:
         // Prato e culler vectoriais
         canvas.drawCircle(Offset(w * 0.44, h * 0.52), w * 0.22, p);

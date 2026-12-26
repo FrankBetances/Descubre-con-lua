@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "actividades": [
+    {
+      "id": "historia_universal.2.10.2.a_roda",
+      "area": "historia_universal",
+      "nivel_evolutivo": 2,
+      "edad": "2-3",
+      "mes": 10,
+      "semana": 2,
+      "steam_mes": "STEAM-2_3-10",
+      "franja_sugerida": "manana",
+      "modalidad": "accion_tpr",
+      "duracion_segundos": 75,
+      "palabras": [
+        "3_4.xaneiro.s3.wheel",
+        "2_3.outubro.s2.again"
+      ],
+      "titulo": {
+        "gl": "Que ben que inventaron a roda!",
+        "es": "¡Qué bien que inventaron la rueda!",
+        "en": "Hooray for the wheel!"
+      },
+      "materiales_cotidianos": [
+        {
+          "gl": "Unha caixa de cartón grande cun coxín dentro",
+          "es": "Una caja de cartón grande con un cojín dentro",
+          "en": "A big cardboard box with a cushion inside"
+        },
+        {
+          "gl": "Un carriño ou camión de xoguete grande onde caiba a caixa, sen pezas soltas",
+          "es": "Un carrito o camión de juguete grande donde quepa la caja, sin piezas sueltas",
+          "en": "A large toy cart or truck that can carry the box, with no loose parts"
+        }
+      ],
+      "seguridad": {
+        "gl": "Chan libre e lonxe das escaleiras. Comproba antes que ningunha roda nin peza do carriño se poida soltar.",
+        "es": "Suelo despejado y lejos de las escaleras. Comprueba antes que ninguna rueda ni pieza del carrito se pueda soltar.",
+        "en": "Clear floor, well away from stairs. Check first that no wheel or part of the cart can come off."
+      },
+      "guion_adulto": {
+        "gl": "Uf, canto custa arrastrar esta caixa! Hai moito, moito tempo non había rodas. Subímola ao carriño? Agora si que corre!",
+        "es": "¡Uf, cuánto cuesta arrastrar esta caja! Hace mucho, mucho tiempo no había ruedas. ¿La subimos al carrito? ¡Ahora sí que corre!",
+        "en": "Phew, this box is hard to drag! Long, long ago, there were no wheels at all. Shall we pop it on the cart? Look at it go now!"
+      },
+      "accion_nino": {
+        "gl": "Empurra a caixa polo chan coas dúas mans, súbea contigo ao carriño e volve empurrar. Toca as rodas e faias xirar.",
+        "es": "Empuja la caja por el suelo con las dos manos, la sube contigo al carrito y vuelve a empujar. Toca las ruedas y las hace girar.",
+        "en": "Pushes the box along the floor with both hands, helps you lift it onto the cart and pushes again. Touches the wheels and makes them turn."
+      },
+      "por_que_pasa": {
+        "gl": "Ao arrastrala, a caixa roza todo o tempo co chan; as rodas xiran e rozan moito menos. A xente xa facía carros con rodas hai máis de cinco mil anos.",
+        "es": "Al arrastrarla, la caja roza todo el rato con el suelo; las ruedas giran y rozan mucho menos. La gente ya hacía carros con ruedas hace más de cinco mil años.",
+        "en": "When we drag the box, it rubs against the floor all the way; wheels turn, so there is much less rubbing. People were already making carts with wheels more than five thousand years ago."
+      },
+      "variacion_repeticion_dia": {
+        "franja": "tarde",
+        "modalidad": "observacion_entorno",
+        "gl": "De paseo, buscade rodas: a da bici, a do carriño, a do autobús. Cada vez que apareza unha, celebrádeo: outra roda!",
+        "es": "De paseo, buscad ruedas: la de la bici, la del carrito, la del autobús. Cada vez que aparezca una, celebradlo: ¡otra rueda!",
+        "en": "Out for a walk, go looking for wheels: on a bike, on a buggy, on the bus. Cheer every time you find one: another wheel!"
+      }
+    }
+  ]
+}

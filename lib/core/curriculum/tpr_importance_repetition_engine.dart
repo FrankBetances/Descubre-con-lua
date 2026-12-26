@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 
 import '../../data/models/conto_dialogado_model.dart';
 import '../../data/models/tpr_curriculum_scheduler.dart';
+import 'planificador_franxas.dart';
 
 /// Estado de dominio de una palabra en el motor de repetición por importancia.
 enum WordMasteryStage {
@@ -103,12 +104,21 @@ class ChildRepetitionProfile {
   /// como las más importantes. Son las que se repiten hasta dominarlas.
   final Set<String> elegidas;
 
-  static const Set<String> clavesJson = {'sesion', 'palabras', 'elegidas'};
+  /// O-20261226-2: lo que va hecho en el último día con alguna franja.
+  final EstadoDia? hoxe;
+
+  static const Set<String> clavesJson = {
+    'sesion',
+    'palabras',
+    'elegidas',
+    'hoxe',
+  };
 
   const ChildRepetitionProfile({
     this.sesion = 0,
     this.palabras = const {},
     this.elegidas = const {},
+    this.hoxe,
   });
 
   static String clave(String en) => en.trim().toLowerCase();
@@ -128,6 +138,7 @@ class ChildRepetitionProfile {
       sesion: sesion,
       palabras: palabras,
       elegidas: Set.unmodifiable(nuevas),
+      hoxe: hoxe,
     );
   }
 
@@ -159,6 +170,7 @@ class ChildRepetitionProfile {
           for (final e in rawE)
             if (e is String && e.trim().isNotEmpty) clave(e),
       }),
+      hoxe: EstadoDia.fromJson(raw['hoxe']),
     );
   }
 
@@ -168,6 +180,7 @@ class ChildRepetitionProfile {
           for (final e in palabras.entries) e.key: e.value.toJson(),
         },
         if (elegidas.isNotEmpty) 'elegidas': (elegidas.toList()..sort()),
+        if (hoxe != null) 'hoxe': hoxe!.toJson(),
       };
 }
 
@@ -633,11 +646,6 @@ class TprImportanceRepetitionEngine {
 
     final maxWindow =
         word.esPrioritaria ? prioritariaMaxExposures : frecuenteMaxExposures;
-    final minExposures =
-        word.esPrioritaria ? prioritariaMinExposures : frecuenteMinExposures;
-    final minSessions =
-        word.esPrioritaria ? prioritariaMinSessions : frecuenteMinSessions;
-
     final nextSessions = current.sessionsSeen + 1;
     final rawExposures = current.exposureCount + added;
     final boundedExposures = math.min(rawExposures, maxWindow);
@@ -654,20 +662,44 @@ class TprImportanceRepetitionEngine {
       );
     }
 
-    final reachedMastery =
-        boundedExposures >= minExposures && nextSessions >= minSessions;
+    return _schedule(
+      word: word,
+      current: current,
+      exposures: boundedExposures,
+      sessions: nextSessions,
+      sessionIndex: sessionIndex,
+    );
+  }
+
+  /// Etapa y próxima sesión de una palabra con [exposures] en [sessions].
+  static WordImportanceProgress _schedule({
+    required TprWord word,
+    required WordImportanceProgress current,
+    required int exposures,
+    required int sessions,
+    required int sessionIndex,
+  }) {
+    final minExposures =
+        word.esPrioritaria ? prioritariaMinExposures : frecuenteMinExposures;
+    final minSessions =
+        word.esPrioritaria ? prioritariaMinSessions : frecuenteMinSessions;
+    final reachedMastery = exposures >= minExposures && sessions >= minSessions;
 
     final WordMasteryStage nextStage;
     if (reachedMastery) {
       nextStage = WordMasteryStage.mastered;
-    } else if (nextSessions >= 3 && boundedExposures >= 12) {
+    } else if (sessions >= 3 && exposures >= 12) {
       nextStage = WordMasteryStage.consolidating;
     } else {
       nextStage = WordMasteryStage.learning;
     }
 
     final gaps = word.esPrioritaria ? prioritariaGaps : frecuenteGaps;
-    final gapIdx = (nextSessions - 1).clamp(0, gaps.length - 1);
+    // Una sesión entera da 3 o 4 exposiciones. Quien solo hace franjas cortas
+    // da menos, y la espera no crece hasta haberlas recibido.
+    final gapIdx = math
+        .min(sessions - 1, (exposures / threeInteractions.length).ceil() - 1)
+        .clamp(0, gaps.length - 1);
     final nextReview = reachedMastery
         ? (word.esPrioritaria
             ? sessionIndex + prioritariaMaintenanceGap
@@ -675,10 +707,65 @@ class TprImportanceRepetitionEngine {
         : sessionIndex + gaps[gapIdx];
 
     return current.copyWith(
-      exposureCount: boundedExposures,
-      sessionsSeen: nextSessions,
+      exposureCount: exposures,
+      sessionsSeen: sessions,
       masteryStage: nextStage,
       nextReviewSession: nextReview,
+    );
+  }
+
+  /// O-20261226-2: más exposiciones de una palabra que ya contó hoy. No suma
+  /// sesión; el intervalo se cuenta desde la sesión del día. La ayuda se
+  /// aplica como mucho una vez al día. [masteredBefore]: ya estaba dominada al
+  /// empezar el día, y su repaso mensual no suma exposiciones.
+  static WordImportanceProgress addSameDayExposures({
+    required TprWord word,
+    required WordImportanceProgress current,
+    required int sessionIndex,
+    required int exposures,
+    bool needsHelp = false,
+    bool helpedToday = false,
+    bool masteredBefore = false,
+  }) {
+    final added = exposures.clamp(0, 4);
+    if (masteredBefore) {
+      return needsHelp
+          ? current.copyWith(
+              nextReviewSession: sessionIndex + 1,
+              needsHelpCount: current.needsHelpCount + 1,
+            )
+          : current;
+    }
+    if (word.esComplementaria) {
+      return current.copyWith(
+        exposureCount: math.min(
+          complementariaMaxSupportExposures,
+          current.exposureCount + added,
+        ),
+      );
+    }
+    final maxWindow =
+        word.esPrioritaria ? prioritariaMaxExposures : frecuenteMaxExposures;
+    final total = math.min(current.exposureCount + added, maxWindow);
+    if (needsHelp) {
+      return current.copyWith(
+        exposureCount: math.min(total, maxWindow - 1),
+        masteryStage: WordMasteryStage.learning,
+        nextReviewSession: sessionIndex + 1,
+        needsHelpCount: current.needsHelpCount + 1,
+      );
+    }
+    if (helpedToday) {
+      return current.copyWith(
+        exposureCount: math.min(total, maxWindow - 1),
+      );
+    }
+    return _schedule(
+      word: word,
+      current: current,
+      exposures: total,
+      sessions: current.sessionsSeen,
+      sessionIndex: sessionIndex,
     );
   }
 
@@ -705,6 +792,7 @@ class TprImportanceRepetitionEngine {
       sesion: math.max(profile.sesion, plan.sessionIndex),
       palabras: Map.unmodifiable(nextPalabras),
       elegidas: profile.elegidas,
+      hoxe: profile.hoxe,
     );
   }
 

@@ -9,6 +9,7 @@ import '../../../core/audio/voice_id.dart';
 import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/lua_pixel.dart';
 import '../../../core/curriculum/escenas.dart';
+import '../../../core/curriculum/planificador_franxas.dart';
 import '../../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
@@ -915,37 +916,35 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
                   final cId = widget.crianzaId;
                   final curso = widget.cursoTpr;
                   if (cStore != null && cId != null && curso != null) {
+                    final agora = widget.now ?? DateTime.now();
                     final fullPlan = widget.homeSessionPlan ??
-                        TprImportanceRepetitionEngine.buildDailySession(
+                        PlanificadorFranxas.planDoDia(
                           curso: curso,
                           profile: cStore.repeticionDe(cId),
+                          dia: PlanificadorFranxas.dia(agora),
                         );
                     // Si expiró el temporizador, solo se registran las palabras
                     // completadas; las demás pasan a la siguiente sesión.
-                    final effectivePlan = _timedOut &&
-                            _completedWordIds.isNotEmpty
-                        ? HomeDailySessionPlan(
-                            sessionIndex: fullPlan.sessionIndex,
-                            cursoId: fullPlan.cursoId,
-                            newWords: [
-                              for (final e in fullPlan.newWords)
-                                if (_completedWordIds.contains(e.word.id)) e,
-                            ],
-                            reviewWords: [
-                              for (final e in fullPlan.reviewWords)
-                                if (_completedWordIds.contains(e.word.id)) e,
-                            ],
-                            totalDueReviewsCount: fullPlan.totalDueReviewsCount,
-                          )
-                        : fullPlan;
+                    final completadas =
+                        _timedOut && _completedWordIds.isNotEmpty
+                            ? {..._completedWordIds}
+                            : null;
                     final needsHelp = comp <= 2;
                     cStore.rexistrarSesionRepeticion(
                       cId,
-                      effectivePlan,
+                      fullPlan,
+                      completadas: completadas,
                       needsHelpByWordId: {
-                        for (final e in effectivePlan.allEntries)
-                          e.word.id: needsHelp,
+                        for (final e in fullPlan.allEntries)
+                          if (completadas?.contains(e.word.id) ?? true)
+                            e.word.id: needsHelp,
                       },
+                      franxa: switch (widget.type) {
+                        MicroCapsuleType.activeTpr => Franxa.libre,
+                        MicroCapsuleType.dailyRoutine => Franxa.comida,
+                        MicroCapsuleType.bedtimeStory => Franxa.banoNoche,
+                      },
+                      agora: agora,
                     );
                   }
                 },

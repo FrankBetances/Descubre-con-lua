@@ -313,8 +313,7 @@ permiso de red. En casa, el nombre, el mes y año de nacimiento (sin día), el
 curso de cada niño y lo que la familia marca de sus palabras se guardan solo en
 el móvil.
 
-**Lo único que la app guarda**, en el almacenamiento privado del aparato y en
-tres ficheros:
+**Lo único que la app guarda**, en el almacenamiento privado del aparato:
 
 - los contadores de los premios **de la persona adulta** —asambleas dirigidas,
   cápsulas leídas, racha, la fecha del último día *sin hora* e insignias—;
@@ -328,8 +327,12 @@ tres ficheros:
   semanas lleva con marcas (sin fecha ni hora), cuántas veces ha oído cada
   palabra (sin hora), lo que la persona adulta marca de sus
   palabras por semana (sin fecha ni hora), su ficha de repaso espaciado por
-  palabra (fechas en día, sin hora) y sus premios con Lúa. Se borra desde la
-  app o al desinstalarla. En el aula no se registra a ningún niño.
+  palabra (fechas en día, sin hora) y sus premios con Lúa; del último día
+  jugado, ese día sin hora, las palabras que tocaban, los momentos del día
+  hechos y el camino de cada palabra. Se borra desde la app o al
+  desinstalarla. En el aula no se registra a ningún niño.
+- las valoraciones de 1 a 4 que la persona adulta marca al terminar un
+  momento, con las palabras y el día sin hora, sin nombre de ningún niño.
 
 **URLs legales** (publicadas junto con la aplicación):
 

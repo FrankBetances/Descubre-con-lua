@@ -18,6 +18,7 @@ import '../models/ponte_ao_dia_model.dart';
 import '../models/progresion_model.dart';
 import '../models/rexistro_frases_model.dart';
 import '../models/tpr_curriculum_scheduler.dart';
+import '../models/actividad_model.dart';
 import '../models/steam_model.dart';
 import '../../core/localization/localized_string.dart';
 import '../models/unidade_curricular_model.dart';
@@ -898,6 +899,40 @@ class ContentRepository {
   /// El curso de inglés con ese id (`curso_0_2` … `curso_5_6`), si ya está.
   CursoTpr? cursoTprSync(String cursoId) => _programaTpr?.curso(cursoId);
 
+  // --- LAS ACTIVIDADES DE LAS FRANJAS (O-20261226-2) ---
+
+  final Map<String, CatalogoActividades> _actividades = {};
+
+  /// Las actividades de [cursoId], o `null` si no se pudieron leer (queda en
+  /// [loadErrors]).
+  Future<CatalogoActividades?> loadActividades(String cursoId) {
+    final ya = _actividades[cursoId];
+    if (ya != null) return Future.value(ya);
+    final ruta = CatalogoActividades.ruta(cursoId);
+    return _loader.loadRawString(ruta).then<CatalogoActividades?>((raw) {
+      final catalogo = CatalogoActividades.fromJson(
+          Map<String, dynamic>.from(jsonDecode(raw) as Map));
+      _actividades[cursoId] = catalogo;
+      return catalogo;
+    }).catchError((Object e) {
+      _loadErrors.add(ContentLoadFailure(ruta, e.toString()));
+      return null;
+    });
+  }
+
+  CatalogoActividades? actividadesSync(String cursoId) => _actividades[cursoId];
+
+  /// Las actividades de [cursoId] del área [area] (una de `areasActividade`),
+  /// en el orden del curso.
+  Future<List<Actividad>> loadActividadesDeArea(String cursoId, String area) =>
+      loadActividades(cursoId)
+          .then((c) => c?.daArea(area) ?? const <Actividad>[]);
+
+  /// Deja las actividades de [cursoId] ya leídas (para tests).
+  void addActividades(String cursoId, CatalogoActividades catalogo) {
+    _actividades[cursoId] = catalogo;
+  }
+
   // --- EL REGISTRO DE FRASES ---
 
   RexistroDeFrases? _rexistroFrases;
@@ -1230,6 +1265,7 @@ class ContentRepository {
     _steamUnitsById.clear();
     _ponteAoDia = null;
     _programaTpr = null;
+    _actividades.clear();
     _cargandoProgramaTpr = null;
     _loadErrors.clear();
     _isInitialized = false;

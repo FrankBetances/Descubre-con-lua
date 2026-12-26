@@ -119,7 +119,7 @@ void main() {
     });
 
     testWidgets(
-        'DailyMicroCapsulesPlanner abre as 3 cápsulas coas mesmas palabras activas e peche de valoración',
+        'DailyMicroCapsulesPlanner abre a sesión, a rutina e o conto coas mesmas palabras activas e peche de valoración',
         (tester) async {
       final audio = MockOfflineAudioService();
       addTearDown(audio.dispose);
@@ -196,16 +196,25 @@ void main() {
       await tester.tap(find.byKey(const Key('capsule_rating_done')));
       await tester.pumpAndSettle();
 
+      // O-20261226-2: las cápsulas 2 y 3 se abren desde su franja (la rutina
+      // en la comida y el cuento en baño y noche), con el mismo contenido.
+      Future<void> tocar(Finder f) async {
+        await tester.ensureVisible(f);
+        await tester.pumpAndSettle();
+        await tester.tap(f);
+        await tester.pumpAndSettle();
+      }
+
       // Cápsula 2: Rutina cotidiana guiada
-      await tester.tap(find.byKey(const Key('hoxe_capsula_2_rutina')));
-      await tester.pumpAndSettle();
+      await tocar(find.byKey(const Key('hoxe_franxa_comida')));
+      await tocar(find.byKey(const Key('hoxe_capsula_2_rutina')));
       expect(find.byKey(const Key('step_greeting_steam')), findsOneWidget);
-      await tester.tap(find.byType(BotonAtras));
-      await tester.pumpAndSettle();
+      await tocar(find.byType(BotonAtras));
+      await tocar(find.byType(BotonAtras));
 
       // Cápsula 3: Conto do día guiado coas palabras activas
-      await tester.tap(find.byKey(const Key('hoxe_capsula_3_conto')));
-      await tester.pumpAndSettle();
+      await tocar(find.byKey(const Key('hoxe_franxa_bano_noche')));
+      await tocar(find.byKey(const Key('hoxe_capsula_3_conto')));
       expect(find.byKey(const Key('step_greeting_steam')), findsOneWidget);
       expect(find.textContaining('tiptoe'), findsWidgets);
     });

@@ -76,7 +76,7 @@ Lo que cambia el diseño:
 |---|---|
 | Franjas | `manana`, `comida`, `tarde`, `bano_noche`, `libre`. Se proponen a partir de las rutinas que la familia ya eligió. |
 | Canales | `escucha_cuento`, `accion_tpr`, `observacion_entorno`, `mini_reto`. Un concepto no repite canal el mismo día. |
-| Carga | Hasta 2 micro-retos por franja, configurable de 1 a 3, de 60 a 90 segundos. El día no pasa de los 300 segundos más 120 de ahora. |
+| Carga | Hasta 2 micro-retos por franja, configurable de 1 a 3, de 60 a 90 segundos. Las repeticiones de un día no pasan de las que da la sesión entera (300 segundos más 120); si una familia hace los ratos cortos y además la sesión entera, juega más tiempo, pero las repeticiones no suben. |
 | Orden | Primero lo que toca repasar; después lo que necesitó ayuda; después lo que está más cerca de consolidarse. |
 | Franja saltada | No genera deuda ni aviso. Lo que faltó pasa al día siguiente. |
 | Refuerzo | La celebración que ya existe, con una frase que nombra lo que el niño descubrió. |
@@ -89,12 +89,12 @@ Lo que cambia el diseño:
 
 - Catálogo nuevo: `assets/content/actividades/<area>.json`, con su modelo inmutable. Los catálogos actuales no cambian y ninguna de las 3569 palabras se mueve.
 - Texto en tres lenguas: un tipo nuevo, `TextoTrilingue`, que exige gallego, castellano e inglés. `LocalizedString` se queda como está.
-- Volumen: 6 áreas por 5 niveles por 10 meses son 300 actividades.
+- Volumen: 8 áreas por 5 niveles por 10 meses son 400 actividades. Frank añadió el 26/12/2026 escritura y cultura general, y las ocho tarjetas de Aprender jugando (O-20261226-3).
 - Cada una lleva los campos del encargo y además `mes`, `semana`, `steam_mes`, `palabras` y `seguridad`. Así cada actividad pertenece al STEAM de su mes y repite palabras que ya son de su edad.
 - Cada nivel empieza por lo que el niño ya puede hacer. En el nivel 1, separando de 0 a 12 meses y de 12 a 24, el área de lectura es rima, canto y vocabulario, nunca letras.
 - El fuego se cuenta con cuento, luz y sombra en todas las edades, sin llama.
 - Control nuevo, `tools/check_actividades.py`: falla si falta un campo o una lengua, si la explicación no tiene dos frases, si una palabra no es de su edad, si la variación repite canal o pide materiales, o si un material no es seguro antes de los 3 años.
-- Orden de entrega, según R∞: primero 4 a 5 años entero, 60 actividades. Con la captura vista por Frank, las otras cuatro edades. El build, uno solo y al final.
+- Orden de entrega, decidido por Frank el 26/12/2026: las cinco edades a la vez, 400 actividades y el arreglo del motor en todas. El build, uno solo y al final.
 
 **Peso.** Android lleva 227 MB de 440 y el iPhone 455 de 650. Hoy hay 37344 grabaciones de 13,6 KB de media. Grabar todos los textos en tres lenguas serían unas 3600 más, y más largas que la media. Se propone grabar solo la frase para el niño, `guion_adulto`, en las tres lenguas: 900. Lo demás lo lee la persona adulta.
 

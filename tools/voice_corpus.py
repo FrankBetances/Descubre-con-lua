@@ -449,6 +449,21 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                             _add(_localized(comando[campo]), "tutor",
                                  f"{aid}/fase/{orden}/cmd/{cid}/{campo}", seen)
 
+    # O-20261226-3: lo que la persona adulta le dice al niño en cada actividad
+    # (botón de escuchar en «Aprender xogando»), en las tres lenguas. El
+    # inglés solo se oye con la actividad puesta en inglés.
+    for path in sorted((content_dir / "actividades").glob("actividades_*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for act in data.get("actividades") or []:
+            guion = act.get("guion_adulto")
+            if not isinstance(guion, dict):
+                continue
+            ref = f"actividades/{act.get('id', '?')}/guion_adulto"
+            _add(_localized(guion), "tutor", ref, seen)
+            if guion.get("en"):
+                texto = str(guion["en"])
+                _one(texto, "en", estilo_ingles(texto), ref, seen)
+
     # La formación previa: lo que docente y familia leen ANTES de usar la app.
     # Es prosa de adulto, igual que las cápsulas, y se lee muchas veces con las
     # manos ocupadas.

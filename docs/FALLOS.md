@@ -409,3 +409,13 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: «Rule» (norma) enseñaba una regla de medir, «Whale» decía pingüino en su gesto y «Hello» pedía cambiar el peso de un pie a otro. Miradas las 3758 láminas de las listas, 64 enseñaban otra cosa o repetían el dibujo de otra palabra de su semana; 26 gestos eran de relleno («Señala o coge lo que nombras») y 62 palabras no tenían ninguno. En las lecciones, 277 palabras llevaban el gesto de otra, y en EMPEZAR 338 de las 358 palabras de escena de 0 a 2 años salían sin gesto. Lo hizo Claude Code.
 - Causa raíz: los dibujos salieron de un parecido automático entre la palabra inglesa y un icono, y los generadores inventaban un gesto de relleno donde faltaba en vez de parar. Ningún gate miraba el gesto.
 - Guarda: tools/check_palabra_xesto_lamina.py (falla si una palabra no tiene su gesto en las dos lenguas, si vuelve uno de relleno, si falta el dibujo o si dos palabras de la misma semana llevan el mismo) y tools/xestos.py (los generadores paran si falta un gesto)
+
+## F-20261226-1 · Las tres cápsulas del día contaban como tres días, y el primer arreglo dejaba sin dominar nada a quien solo hiciera ratos cortos
+- Qué pasó: en La sesión de 5 minutos, cada una de las tres cápsulas avanzaba una sesión entera del motor, y entraban palabras nuevas en cada una. El primer arreglo contaba bien el día, pero en 60 días de solo franjas cortas no se dominaba ninguna palabra. Lo encontró Claude Code midiendo el motor el 26/12/2026.
+- Causa raíz: el motor cuenta sesiones y nadie había medido qué pasa con varias al día. En el primer arreglo, las franjas cortas abrían palabras nuevas antes de seguir con las de la mañana, y una sola exposición alargaba la espera como una sesión entera.
+- Guarda: test/features/rutinas/planificador_franxas_test.dart (en las cinco edades: un día cuenta una vez, las palabras nuevas entran una vez al día y con las cuatro franjas cortas se dominan al menos 10 palabras en 60 días con mediana de 25 días como mucho)
+
+## F-20261226-2 · Las palabras importantes elegidas antes de la primera sesión se perdían al cerrar la app
+- Qué pasó: si la familia marcaba palabras con la estrella antes de hacer ninguna sesión, se guardaban en el móvil pero al volver a abrir la app no se cargaban. Lo encontró el obrero al revisar el almacén el 26/12/2026.
+- Causa raíz: la carga descartaba los perfiles sin sesiones ni palabras empezadas, sin mirar las elegidas.
+- Guarda: test/features/rutinas/planificador_franxas_test.dart (las palabras elegidas antes de la primera sesión no se pierden)

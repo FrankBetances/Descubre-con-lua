@@ -122,6 +122,10 @@ run_gate "every bank card has a drawing" python3 tools/draw_flashcards.py --chec
 # Nace del aviso de seguridad del aula, que llevaba un ⚠️ del teclado JUSTO al
 # lado de un icono del set propio diciendo lo mismo: dos avisos y dos dibujos,
 # distintos en cada fabricante. Regla 5 del CLAUDE.md.
+# O-20261226-2: 80 actividades por curso, en tres lenguas y seguras.
+run_gate "every age has its 80 activities, trilingual and safe (O-20261226-2)" \
+  python3 tools/check_actividades.py
+run_gate "activities check: self test" python3 tools/check_actividades.py --autotest
 run_gate "no system emoji used as iconography" python3 tools/check_no_emoji.py
 # O-20261224-1: cada acierto se celebra; sin rojo, sin recuento y sin bloquear.
 run_gate "every tap question celebrates and never punishes (O-20261224-1)" \

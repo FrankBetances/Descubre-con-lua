@@ -8,6 +8,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:descubre_con_lua/features/aprender/materias.dart';
+import 'package:descubre_con_lua/features/aprender/views/aprender_xogando_screen.dart';
+import 'package:descubre_con_lua/features/aprender/views/materia_screen.dart';
 import 'package:descubre_con_lua/core/audio/mock_offline_audio_service.dart';
 import 'package:descubre_con_lua/core/brand/imaxe_escena.dart';
 import 'package:descubre_con_lua/core/brand/lua_pixel.dart';
@@ -415,6 +418,38 @@ void main() {
           onToggleLanguage: () {},
           calendario: CalendarioStore(overrideDirectory: tmp.path),
           agora: venres,
+        ),
+        tema: AppTheme.temaFamilias,
+      );
+    });
+
+    // O-20261226-3: las ocho tarjetas de «Aprender xogando» y una materia.
+    testWidgets('na casa · aprender xogando · $l', (tester) async {
+      await tester.runAsync(() => contenido.loadActividades('curso_2_3'));
+      await capturar(
+        tester,
+        'aprender-xogando-$l',
+        AprenderXogandoScreen(
+          repository: contenido,
+          cursoId: 'curso_2_3',
+          mes: 10,
+          language: lang,
+        ),
+        tema: AppTheme.temaFamilias,
+      );
+    });
+
+    testWidgets('na casa · materia · $l', (tester) async {
+      await tester.runAsync(() => contenido.loadActividades('curso_2_3'));
+      await capturar(
+        tester,
+        'aprender-materia-$l',
+        MateriaScreen(
+          materia: materias.singleWhere((m) => m.area == 'historia_universal'),
+          repository: contenido,
+          cursoId: 'curso_2_3',
+          mes: 10,
+          language: lang,
         ),
         tema: AppTheme.temaFamilias,
       );

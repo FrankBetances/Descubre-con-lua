@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 
+import '../../core/curriculum/planificador_franxas.dart';
 import '../../core/curriculum/tpr_importance_repetition_engine.dart';
 import '../../core/fsrs_service.dart';
 import '../../core/storage/local_store.dart';
@@ -425,7 +426,10 @@ class CriancasStore extends ChangeNotifier {
       if (rep is Map) {
         for (final porNeno in rep.entries) {
           final parsed = ChildRepetitionProfile.fromJson(porNeno.value);
-          if (parsed.sesion > 0 || parsed.palabras.isNotEmpty) {
+          if (parsed.sesion > 0 ||
+              parsed.palabras.isNotEmpty ||
+              parsed.elegidas.isNotEmpty ||
+              parsed.hoxe != null) {
             _repeticion[porNeno.key.toString()] = parsed;
           }
         }
@@ -477,14 +481,16 @@ class CriancasStore extends ChangeNotifier {
               _criancas.any((c) => c.id == e.key) &&
               (e.value.sesion > 0 ||
                   e.value.palabras.isNotEmpty ||
-                  e.value.elegidas.isNotEmpty),
+                  e.value.elegidas.isNotEmpty ||
+                  e.value.hoxe != null),
         ))
           'repeticion': {
             for (final e in _repeticion.entries)
               if (_criancas.any((c) => c.id == e.key) &&
                   (e.value.sesion > 0 ||
                       e.value.palabras.isNotEmpty ||
-                      e.value.elegidas.isNotEmpty))
+                      e.value.elegidas.isNotEmpty ||
+                      e.value.hoxe != null))
                 e.key: e.value.toJson(),
           },
       };
@@ -493,30 +499,87 @@ class CriancasStore extends ChangeNotifier {
   ChildRepetitionProfile repeticionDe(String id) =>
       _repeticion[id] ?? const ChildRepetitionProfile();
 
-  /// Registra el cierre de una sesión diaria en casa y actualiza los contadores
-  /// de repetición del niño en `criancas.json` (sin crear otro fichero).
+  /// Registra el cierre de una sesión entera de cinco minutos y actualiza los
+  /// contadores de repetición del niño en `criancas.json` (sin crear otro
+  /// fichero). O-20261226-2: un día cuenta una sola vez, haya las franjas que
+  /// haya. [plan] es el del día; si la sesión quedó a medias, [completadas]
+  /// lleva las palabras que sí se hicieron.
   Future<ChildRepetitionProfile> rexistrarSesionRepeticion(
     String id,
     HomeDailySessionPlan plan, {
     Map<String, bool> needsHelpByWordId = const {},
+    Franxa franxa = Franxa.libre,
+    Set<String>? completadas,
+    DateTime? agora,
+  }) =>
+      _rexistrarFranxa(
+        id,
+        plan,
+        franxa: franxa,
+        traballadas: {
+          for (final e in plan.allEntries)
+            if (completadas?.contains(e.word.id) ?? true) e.word.id: null,
+        },
+        axuda: {
+          for (final e in needsHelpByWordId.entries)
+            if (e.value) e.key,
+        },
+        agora: agora,
+      );
+
+  /// Registra una franja corta: cada palabra de [retos] por su canal.
+  Future<ChildRepetitionProfile> rexistrarFranxaCurta(
+    String id,
+    HomeDailySessionPlan plan, {
+    required Franxa franxa,
+    required List<RetoDeFranxa> retos,
+    bool needsHelp = false,
+    DateTime? agora,
+  }) =>
+      _rexistrarFranxa(
+        id,
+        plan,
+        franxa: franxa,
+        traballadas: {
+          for (final r in retos)
+            if (r.canal != null) r.palabra.id: r.canal,
+        },
+        axuda: {
+          if (needsHelp)
+            for (final r in retos)
+              if (r.canal != null) r.palabra.id,
+        },
+        agora: agora,
+      );
+
+  Future<ChildRepetitionProfile> _rexistrarFranxa(
+    String id,
+    HomeDailySessionPlan plan, {
+    required Franxa franxa,
+    required Map<String, Canal?> traballadas,
+    Set<String> axuda = const {},
+    DateTime? agora,
   }) async {
-    final prev = repeticionDe(id);
-    final updated = TprImportanceRepetitionEngine.applySession(
+    final resultado = PlanificadorFranxas.rexistrar(
+      profile: repeticionDe(id),
       plan: plan,
-      profile: prev,
-      needsHelpByWordId: needsHelpByWordId,
+      dia: PlanificadorFranxas.dia(agora ?? DateTime.now()),
+      franxa: franxa,
+      traballadas: traballadas,
+      axuda: axuda,
     );
-    _repeticion[id] = updated;
+    _repeticion[id] = resultado.perfil;
     // Mantiene sincronizado el contador de escuchas sin duplicar lógica.
     final esc = _escoitas.putIfAbsent(id, () => {});
     for (final entry in plan.allEntries) {
       final k = claveRepaso(entry.word.en);
-      if (k.isNotEmpty) {
-        esc[k] = (esc[k] ?? 0) + entry.plannedExposures;
+      final n = resultado.entregadas[entry.word.id] ?? 0;
+      if (k.isNotEmpty && n > 0) {
+        esc[k] = (esc[k] ?? 0) + n;
       }
     }
     await _gardar();
-    return updated;
+    return resultado.perfil;
   }
 
   /// O-20261218-1: la familia marca o desmarca una palabra como importante.

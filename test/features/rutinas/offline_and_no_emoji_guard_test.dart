@@ -27,6 +27,9 @@ void main() {
       'lib/features/rutinas/widgets/visual_ability_rating_scale.dart',
       'lib/features/rutinas/widgets/daily_micro_capsules_planner.dart',
       'lib/features/rutinas/views/micro_capsule_session_screen.dart',
+      'lib/features/rutinas/views/franxa_screen.dart',
+      'lib/core/curriculum/planificador_franxas.dart',
+      'lib/data/models/actividad_model.dart',
     ];
 
     test(

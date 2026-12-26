@@ -11,6 +11,7 @@ import '../../../core/audio/widgets/boton_escuchar.dart';
 import '../../../core/brand/imaxe_escena.dart';
 import '../../criancas/xogo_lua.dart' show CatalogoLua;
 import '../../../core/curriculum/escenas.dart';
+import '../../../core/curriculum/planificador_franxas.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/localization/localized_string.dart';
 import '../../../core/localization/significados.dart';
@@ -36,6 +37,7 @@ import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/word_item_model.dart';
 import '../../../data/models/phonetic_viseme_lexicon.dart';
 import '../../../data/repositories/content_repository.dart';
+import '../../aprender/views/aprender_xogando_screen.dart';
 import '../../calendario/widgets/nucleo_de_hoxe.dart';
 import '../../calendario/widgets/palabras_do_dia.dart';
 import '../../cuentos/views/cuento_viewer_screen.dart';
@@ -187,6 +189,13 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
       conto ??= daSemana.isEmpty ? null : daSemana.first;
       setState(() => _conto = conto);
     });
+
+    // O-20261226-2: las actividades de las franjas.
+    if (repo.actividadesSync(curso) == null) {
+      repo.loadActividades(curso).then((a) {
+        if (vixente() && a != null) setState(() {});
+      });
+    }
 
     if (repo.programaTprSync == null) {
       repo.loadProgramaTpr().then((_) {
@@ -1312,8 +1321,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
         icono: Icons.timer_rounded,
         titulo: gl ? 'A sesión de 5 minutos' : 'La sesión de 5 minutos',
         linea: gl
-            ? 'Tres momentos curtos coas palabras de hoxe.'
-            : 'Tres momentos cortos con las palabras de hoy.',
+            ? 'Cinco momentos do día coas mesmas palabras.'
+            : 'Cinco momentos del día con las mismas palabras.',
         onTap: () => _abrirTarxeta(
           'sesion',
           gl ? 'A sesión de 5 minutos' : 'La sesión de 5 minutos',
@@ -1348,24 +1357,28 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         pe.noSeuSentido(w),
               ];
               final homePlan = cursoTpr != null
-                  ? TprImportanceRepetitionEngine.buildDailySession(
+                  ? PlanificadorFranxas.planDoDia(
                       curso: cursoTpr,
                       profile: childProfile,
+                      dia: PlanificadorFranxas.dia(agora),
                       foco: foco,
+                      palabra: programaTpr?.palabra,
                     )
                   : null;
-              final activeWords = escena != null && homePlan != null
-                  ? List<WordItem>.unmodifiable([
-                      for (final e in homePlan.allEntries) e.word.toWordItem(),
-                    ])
-                  : DailyMicroCapsulesPlanner.resolveActiveDailyWords(
-                      cursoId: widget.cursoId,
-                      ageMonths: nenoActivo?.mesesEn(agora),
-                      wordScores: _abilityStore.wordScores,
-                      lessonWords: lessonWords,
-                      cursoTpr: cursoTpr,
-                      childProfile: childProfile,
-                    );
+              final activeWords =
+                  homePlan != null && homePlan.allEntries.isNotEmpty
+                      ? List<WordItem>.unmodifiable([
+                          for (final e in homePlan.allEntries)
+                            e.word.toWordItem(),
+                        ])
+                      : DailyMicroCapsulesPlanner.resolveActiveDailyWords(
+                          cursoId: widget.cursoId,
+                          ageMonths: nenoActivo?.mesesEn(agora),
+                          wordScores: _abilityStore.wordScores,
+                          lessonWords: lessonWords,
+                          cursoTpr: cursoTpr,
+                          childProfile: childProfile,
+                        );
               return DailyMicroCapsulesPlanner(
                 escena: escena,
                 escenasPrevias:
@@ -1382,8 +1395,33 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 homeSessionPlan: homePlan,
                 activeDailyWords: activeWords,
                 agora: agora,
+                actividades: widget.repository.actividadesSync(widget.cursoId),
+                mes: _toca.dia.mesCalendario,
+                semana: _toca.dia.semana,
               );
             },
+          ),
+        ),
+      ),
+      // O-20261226-3: las actividades por materias, en las cinco edades.
+      TarxetaHoxe(
+        id: 'aprender',
+        icono: Icons.toys_rounded,
+        titulo: nomeAprender.resolve(lang),
+        linea: gl
+            ? 'Ler, escribir, números, ciencia e moito máis.'
+            : 'Leer, escribir, números, ciencia y mucho más.',
+        onTap: () => Navigator.of(context).push(
+          RutaLua(
+            de: context,
+            builder: (_) => AprenderXogandoScreen(
+              repository: widget.repository,
+              cursoId: widget.cursoId,
+              mes: _toca.dia.mesCalendario,
+              language: lang,
+              onLanguageChanged: widget.onLanguageChanged,
+              audioService: widget.audioService,
+            ),
           ),
         ),
       ),

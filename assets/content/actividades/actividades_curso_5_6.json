@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "actividades": [
+    {
+      "id": "astronomia.5.12.1.dia_e_noite",
+      "area": "astronomia",
+      "nivel_evolutivo": 5,
+      "edad": "5-6",
+      "mes": 12,
+      "semana": 1,
+      "steam_mes": "STEAM-5_6-12",
+      "franja_sugerida": "tarde",
+      "modalidad": "mini_reto",
+      "duracion_segundos": 90,
+      "palabras": [
+        "5_6.decembro.s1.spinning-earth",
+        "5_6.decembro.s1.day-and-night",
+        "5_6.decembro.s1.round-like-a-ball"
+      ],
+      "titulo": {
+        "gl": "A Terra dá a volta e chega a noite",
+        "es": "La Tierra da la vuelta y llega la noche",
+        "en": "The Earth turns and night arrives"
+      },
+      "materiales_cotidianos": [
+        {
+          "gl": "Unha lanterna coa tapa das pilas ben pechada",
+          "es": "Una linterna con la tapa de las pilas bien cerrada",
+          "en": "A torch with its battery cover firmly closed"
+        },
+        {
+          "gl": "Unha pelota grande",
+          "es": "Una pelota grande",
+          "en": "A big ball"
+        },
+        {
+          "gl": "Un anaco de cinta de papel para marcar a vosa casa",
+          "es": "Un trozo de cinta de papel para marcar vuestra casa",
+          "en": "A piece of paper tape to mark your home"
+        }
+      ],
+      "seguridad": {
+        "gl": "A lanterna ilumina a pelota, nunca os ollos. E ao Sol de verdade non se mira directamente.",
+        "es": "La linterna ilumina la pelota, nunca los ojos. Y al Sol de verdad no se le mira directamente.",
+        "en": "The torch lights up the ball, never anyone's eyes. And we never look straight at the real Sun."
+      },
+      "guion_adulto": {
+        "gl": "Esta pelota é a Terra e a lanterna é o Sol. Aquí, na marca, vivimos ti máis eu! Se xiro a pelota amodiño, que lle pasa á nosa casa?",
+        "es": "Esta pelota es la Tierra y la linterna es el Sol. ¡Aquí, en la marca, vivimos tú y yo! Si giro la pelota despacito, ¿qué le pasa a nuestra casa?",
+        "en": "This ball is the Earth, and the torch is the Sun. You and I live right here, by the little mark! If I turn the ball slowly, what happens to our home?"
+      },
+      "accion_nino": {
+        "gl": "Sostén a lanterna quieta mentres ti xiras a pelota. Mira como a marca pasa da luz á sombra e avisa cando se fai de noite e cando volve ser de día. Despois xira el ou ela, coma a Terra.",
+        "es": "Sostiene la linterna quieta mientras tú giras la pelota. Mira cómo la marca pasa de la luz a la sombra y avisa cuando se hace de noche y cuando vuelve a ser de día. Después gira él o ella, como la Tierra.",
+        "en": "Holds the torch still while you turn the ball. Watches the mark move from light into shadow, and tells you when night falls and when day comes back. Then has a turn at spinning, just like the Earth."
+      },
+      "por_que_pasa": {
+        "gl": "A Terra dá unha volta enteira sobre si mesma cada día. Cando o noso lado mira cara ao Sol é de día, e cando queda do outro lado é de noite.",
+        "es": "La Tierra da una vuelta entera sobre sí misma cada día. Cuando nuestro lado mira hacia el Sol es de día, y cuando queda del otro lado es de noche.",
+        "en": "The Earth turns all the way round once every day. When our side faces the Sun it is daytime, and when our side faces away it is night."
+      },
+      "variacion_repeticion_dia": {
+        "franja": "bano_noche",
+        "modalidad": "observacion_entorno",
+        "gl": "Antes de durmir, asomádevos á fiestra: a nosa casa xa está no lado da sombra. Pregúntalle onde estará agora o Sol e quen se estará erguendo mentres nós imos á cama.",
+        "es": "Antes de dormir, asomaos a la ventana: nuestra casa ya está en el lado de la sombra. Pregúntale dónde estará ahora el Sol y quién se estará levantando mientras nosotros nos vamos a la cama.",
+        "en": "Before bed, look out of the window together: our home is on the shadow side now. Wonder aloud where the Sun might be, and who is getting up just as we are going to bed."
+      }
+    }
+  ]
+}

@@ -1196,6 +1196,21 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261226-3 · Aprender jugando: ocho tarjetas por materia con 400 actividades
+
+Estado: abierta
+> (26/12/2026) «Y cómo se van a estructurar la actividad me refiero vas a crear una tarjeta específica para aprender a leer otro para poder escribir otra de historia general, otra de matemáticas, otra de astronomía, otra de cultura general, por ejemplo, otra de ciencias básicas y fenómenos naturales ?»
+> (26/12/2026) «Sí, haz las ocho tarjetas con las 400 actividades»
+> (26/12/2026) «Perfecto, avanza hasta completarlo todo, solo se puede enviar el build cuando todo esté listo no quiero nada intermedio, trabajaremos con un único build que será al final tanto para iOS como para Android»
+Fuente: docs/PLAN_400_ACTIVIDADES.md (contenido nuevo), lib/features/familias/views/hoxe_familias_screen.dart (la rejilla de tarjetas de Hoy) y lib/features/lectura/views/aprender_a_ler_screen.dart (la pantalla que ya existe y entra dentro de su tarjeta).
+- [ ] En Inicio, En casa, Hoy hay una tarjeta Aprender jugando que abre ocho tarjetas con icono propio: leer, escribir, matemáticas, ciencias y fenómenos naturales, cuerpo humano, astronomía, historia y cultura general · evidencia:
+- [ ] Cada tarjeta abre las actividades de la edad del niño, la de este mes arriba y las de los otros meses debajo, y cada actividad se abre entera · evidencia:
+- [ ] Aprender a leer lleva dentro la pantalla que ya existe, sin quitar nada de ella · evidencia:
+- [ ] 400 actividades, 80 por edad, en gallego, castellano e inglés, con las cinco edades a la vez · evidencia:
+- [ ] De 0 a 3 años, escribir es solo movimiento, huella y garabato, sin letras, y un gate lo comprueba · evidencia:
+- [ ] Las mismas actividades salen también en las franjas de La sesión de 5 minutos · evidencia:
+- [ ] Nada intermedio: ningún envío a GitHub ni ningún build hasta que todo esté listo; al final, con la captura vista por Frank y su sí, un único lanzamiento para iPhone y Android · evidencia:
+
 ## O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas
 
 Estado: abierta
@@ -1264,11 +1279,16 @@ Estado: abierta
 > 2. **Paso 2 (Tras mi OK):** Implementa los cambios en el motor Dart, genera los lotes completos de contenido JSON en los 3 idiomas y actualiza los tests.
 > 3. **Paso 3 (Verificación obligatoria):** Ejecuta `flutter analyze`, `flutter test` y todos los scripts de validación curricular/lingüística del repositorio. No des la tarea por terminada hasta que todos los checks pasen en verde.
 
+> (26/12/2026) «Adelante con la salvedad que tienes que arreglarla en todas, no en una sola franja de edad, tienes que hacerlo en todas ahora»
+
 Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart, lib/core/fsrs_service.dart y assets/content/steam/ (la auditoría); el encargo de Frank copiado arriba entero; las fuentes de internet irán en docs/REFERENCIAS_CURRICULO_DCL.md.
 - [x] Paso 1: Frank recibe el diagnóstico con rutas exactas, la lista de fuentes abiertas de verdad en docs/REFERENCIAS_CURRICULO_DCL.md, la propuesta del modelo y del motor, y 3 ejemplos completos en gl, es y en; nada de lib ni de assets cambia · evidencia: docs/PASO_1_CURRICULO_DCL.md, docs/PASO_1_EJEMPLOS.json y docs/REFERENCIAS_CURRICULO_DCL.md
-- [ ] Frank da su sí al Paso 1 antes de tocar el motor o el contenido · evidencia:
-- [ ] Paso 2: el motor reparte cada concepto en las cinco franjas del día, sin repetir canal y con tope por franja, y lo comprueba un test por edad · evidencia:
-- [ ] Paso 2: las seis áreas tienen actividades en los cinco niveles, con todos los campos pedidos en gl, es y en, y un gate falla si falta uno o si un material no es seguro para menores de 3 años · evidencia:
+- [x] Frank da su sí al Paso 1 antes de tocar el motor o el contenido · evidencia: docs/PASO_1_CURRICULO_DCL.md, con su sí del 26/12/2026 copiado arriba
+- [ ] Las cinco edades a la vez, ninguna por delante: el arreglo del motor y las actividades salen juntos en 0 a 2, 2 a 3, 3 a 4, 4 a 5 y 5 a 6 · evidencia:
+- [x] Paso 2: el motor reparte cada concepto en las cinco franjas del día, sin repetir canal y con tope por franja, y lo comprueba un test por edad · evidencia: test/features/rutinas/planificador_franxas_test.dart (las cinco edades con el catálogo real de palabras)
+- [x] Paso 2: en Inicio, En casa, Hoy, La sesión de 5 minutos, un día cuenta una sola vez para los intervalos aunque se hagan todas las franjas, y las palabras nuevas entran una vez al día, comprobado en las cinco edades · evidencia: test/features/rutinas/planificador_franxas_test.dart y test/features/rutinas/franxas_hoxe_test.dart (cinco edades, gl y es, letra normal y grande)
+- [x] Paso 2: lo que se guarda nuevo, el día sin hora y las franjas hechas, está en la política de privacidad, en docs/play-seguridad-datos.md y en el test de privacidad · evidencia: docs/privacy.html, docs/play-seguridad-datos.md, docs/app-store-privacidad.md y test/core/criancas_privacidad_test.dart
+- [ ] Paso 2: las seis áreas del encargo, y las dos añadidas en O-20261226-3, tienen actividades en los cinco niveles, con todos los campos pedidos en gl, es y en, y un gate falla si falta uno o si un material no es seguro para menores de 3 años · evidencia:
 - [ ] Paso 3: flutter analyze, flutter test y todos los validadores en verde · evidencia:
 
 ## O-20261226-1 · Modo orquestador: Opus director jefe, Sonnet obrero
