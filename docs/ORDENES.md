@@ -849,7 +849,7 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [x] Rama ios/comun y un documento de coordinación con guardado por tarea, relevo entre lados, inventario comprobado, tabla de tareas, bitácora, decisiones de Frank y reglas para el lado B · evidencia: docs/COORDINACION-IOS.md
 - [x] Plan con tareas cerradas, ficheros disjuntos por ola y criterio de terminada en cada una · evidencia: docs/PLAN-IOS.md
 - [x] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia: tools/check_ios_plist.py (en verde el 24/12/2026)
-- [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · espera: el único build; la prueba está escrita en tools/ios-sim-voz.sh y corre en el simulador de ese lanzamiento · evidencia:
+- [x] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia: tools/ios-sim-voz.sh (run 51932081038 en verde sobre 230d5d726, iPhone 16 Pro simulado: al tocar el altavoz AVAudioPlayer reproduce la grabación del banco, 0,61 s, y llega a su final; criancas.json, user_progress.json y premios.json en la carpeta privada, sin ninguna hora; no se ha escuchado de oído)
 - [x] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia: test/features/ios_sin_ra_test.dart, en gallego y castellano, casa y aula.
 - [x] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia: .github/workflows/ios.yml, run 48377982405 en verde: gates en Linux y simulador Release con iPhone e iPad en gallego y castellano
 - [x] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia: docs/revision-simulador-ios.md, las doce capturas una a una y sus arreglos; test/features/ios_layout_iphone_ipad_test.dart; run 48377982405 en verde
@@ -1237,6 +1237,8 @@ Estado: abierta
 > (26/12/2026, después de recibir las tres capturas) «Cuando acabes Mergea y push al main»
 > (26/12/2026) «Continúa hasta finalizar»
 > (26/12/2026) «Cuando termines push y Mergea al main»
+> (26/12/2026) «Continúa hasta que esté todo en main»
+> (26/12/2026) «Avanza hasta terminar»
 Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captura y el sí de Frank) y los runs 51843729263 (iPhone 27) y 51843729289 (Android 795), lanzados con criterios sin cerrar.
 - [x] No se puede lanzar un build de iPhone ni de Android ni subir a main con un defecto abierto o un criterio sin cerrar, salvo el que dice a qué espera de fuera · evidencia: tools/frenos_frank.py (freno_sin_terminar, con autotest, en el hook de subida a main y en los flujos que compilan)
 - [x] La regla, escrita con las palabras de Frank · evidencia: CLAUDE.md (R-FRANK, regla 11: R-UN-BUILD)
