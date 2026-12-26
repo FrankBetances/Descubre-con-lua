@@ -14,3 +14,4 @@ Permisos:
 - permiso 25df4ae4aa55 · captura docs/capturas/o20261222-voces-antes-y-despues.png · 23/12/2026 · «Mueve cuatro y compila»
 - permiso 11013786b8bb · captura docs/capturas/o20261224-celebracion.png · 25/12/2026 · «Si»
 - permiso c289b92fe072 · captura docs/capturas/o20261225-estrela.png · 25/12/2026 · «Continúa hasta que esté todo en main»
+- permiso 5cb7cdc90e39 · captura docs/capturas/o20261226-cinco-edades.png · 26/12/2026 · «Cuando acabes Mergea y push al main»
