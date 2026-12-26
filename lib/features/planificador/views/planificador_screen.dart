@@ -221,7 +221,7 @@ class _PlanificadorScreenState extends State<PlanificadorScreen> {
 }
 
 /// El marco del curso, una vez arriba: área, encuadre, horario y criterio,
-/// con el aviso de que sale del texto de Frank y falta el DOG.
+/// con el nombre de la norma (O-20261226-6: sin notas internas).
 class _Marco extends StatelessWidget {
   final Normativa normativa;
   final CriterioDoCurso criterio;
@@ -283,7 +283,7 @@ class _Marco extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            '${l(normativa.aviso)} (${criterio.cita})',
+            l(normativa.aviso),
             key: const ValueKey('planificador_aviso_dog'),
             style: const TextStyle(
               fontSize: 14,

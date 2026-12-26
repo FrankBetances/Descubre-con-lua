@@ -1196,6 +1196,15 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261226-6 · Quitar la nota interna del Planificador del aula
+
+> (26/12/2026, a la pregunta «¿Quito antes la nota interna del Planificador del aula, la que dice pendiente de contrastar con el DOG?») «Ok»
+
+Estado: abierta
+Fuente: assets/content/curriculo/normativa.json (el aviso) y lib/features/planificador/views/planificador_screen.dart (el marco del curso, clave planificador_aviso_dog).
+
+- [x] En Inicio, En la escuela, Planificador, y en la tarjeta del área y criterio, ya no se lee pendiente de contrastar con el DOG, ni texto curricular de Frank, ni la ruta de un fichero; sigue el nombre de la norma, en gallego y castellano · evidencia: docs/capturas/planificador-es.png y test/features/planificador_sen_notas_test.dart (gl y es; falla si vuelve una nota interna)
+
 ## O-20261226-5 · Aprender jugando, al lado de Lúa en Hoy
 
 > (26/12/2026) «Estaba pensando que la pantalla de aprender jugando en vez de separarlas, me gustaría que esté al lado del gato para que llame la atención»
