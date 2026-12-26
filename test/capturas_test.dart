@@ -19,6 +19,7 @@ import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/storage/local_store.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
 import 'package:descubre_con_lua/core/storage/calendario_store.dart';
+import 'package:descubre_con_lua/data/models/actividad_model.dart';
 import 'package:descubre_con_lua/data/models/conto_dialogado_model.dart';
 import 'package:descubre_con_lua/data/models/leccion_model.dart';
 import 'package:descubre_con_lua/data/models/tpr_curriculum_scheduler.dart';
@@ -215,6 +216,20 @@ void main() {
       PlanEscoita.fromRaw(ler('assets/content/escoita/plan_mensual.json')),
     );
     contenido = ContentRepository();
+    // Lo mismo con las actividades: Hoy las pide por su cuenta.
+    for (final c in const [
+      'curso_0_2',
+      'curso_2_3',
+      'curso_3_4',
+      'curso_4_5',
+      'curso_5_6',
+    ]) {
+      contenido.addActividades(
+          c,
+          CatalogoActividades.fromJson(
+              json.decode(ler(CatalogoActividades.ruta(c)))
+                  as Map<String, dynamic>));
+    }
     await contenido.initialize();
     tmp = Directory.systemTemp.createTempSync('capturas');
   });
@@ -425,7 +440,6 @@ void main() {
 
     // O-20261226-3: las ocho tarjetas de «Aprender xogando» y una materia.
     testWidgets('na casa · aprender xogando · $l', (tester) async {
-      await tester.runAsync(() => contenido.loadActividades('curso_2_3'));
       await capturar(
         tester,
         'aprender-xogando-$l',
@@ -440,7 +454,6 @@ void main() {
     });
 
     testWidgets('na casa · materia · $l', (tester) async {
-      await tester.runAsync(() => contenido.loadActividades('curso_2_3'));
       await capturar(
         tester,
         'aprender-materia-$l',
@@ -452,6 +465,29 @@ void main() {
           language: lang,
         ),
         tema: AppTheme.temaFamilias,
+      );
+    });
+
+    testWidgets('na casa · unha actividade · $l', (tester) async {
+      await capturar(
+        tester,
+        'aprender-actividade-$l',
+        MateriaScreen(
+          materia: materias.singleWhere((m) => m.area == 'historia_universal'),
+          repository: contenido,
+          cursoId: 'curso_2_3',
+          mes: 10,
+          language: lang,
+          audioService: MockOfflineAudioService(),
+        ),
+        tema: AppTheme.temaFamilias,
+        antesDeRetratar: (t) => t.tap(find
+            .byWidgetPredicate((w) =>
+                w.key is ValueKey<String> &&
+                (w.key! as ValueKey<String>)
+                    .value
+                    .startsWith('materia_actividade_'))
+            .first),
       );
     });
 
@@ -1555,12 +1591,29 @@ void main() {
           criancas: s,
           agora: venres,
         );
-    Future<void> irA(WidgetTester tester, Key k) async {
-      final f = find.byKey(k);
-      if (f.evaluate().isNotEmpty) {
-        await tester.ensureVisible(f.first);
-        await tester.pumpAndSettle();
-      }
+
+    /// Desde el 22/12/2026 cada cosa de Hoy vive en su tarjeta: se toca la
+    /// tarjeta y se baja hasta [ir]. Si falta una de las dos, el test falla:
+    /// antes seguía adelante y retrataba el comienzo de Hoy con otro nombre.
+    Future<void> abrirDeHoxe(WidgetTester t, String id, {Key? ir}) async {
+      final tarxeta = find.byKey(ValueKey('tarxeta_$id'));
+      await t.scrollUntilVisible(tarxeta, 200,
+          scrollable: find
+              .descendant(
+                  of: find.byKey(const Key('hoxe_familias')),
+                  matching: find.byType(Scrollable))
+              .first);
+      await t.pumpAndSettle();
+      await t.tap(tarxeta);
+      await t.pumpAndSettle();
+      await t.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 150)));
+      await t.pumpAndSettle();
+      expect(find.byKey(ValueKey('pantalla_tarxeta_$id')), findsOneWidget);
+      if (ir == null) return;
+      expect(find.byKey(ir), findsWidgets);
+      await t.ensureVisible(find.byKey(ir).first);
+      await t.pumpAndSettle();
     }
 
     testWidgets('p11 · hoxe con tres nenos · $l', (tester) async {
@@ -1576,16 +1629,39 @@ void main() {
       final s = tresNenos();
       await s.escoller('c2');
       await capturar(tester, 'p11-capa-$l', portalCon(s),
+          tema: AppTheme.temaFamilias,
+          antesDeRetratar: (t) => abrirDeHoxe(t, 'semana'));
+    });
+
+    // O-20261226-4: las tarjetas de Hoy y las que más usa la familia.
+    for (final (nome, id) in const [
+      ('hoxe-tarxetas', null),
+      ('hoxe-escena', 'escena'),
+      ('hoxe-xogo', 'xogo'),
+      ('sesion-momentos', 'sesion'),
+    ]) {
+      testWidgets('hoxe na casa · $nome · $l', (tester) async {
+        await contidoDeHoxe(tester);
+        final s = tresNenos();
+        await s.escoller('c2');
+        await capturar(tester, '$nome-$l', portalCon(s),
+            tema: AppTheme.temaFamilias, antesDeRetratar: (t) async {
+          if (id != null) return abrirDeHoxe(t, id);
+          final mosaico = find.byKey(const Key('mosaico_tarxetas'));
+          expect(mosaico, findsOneWidget);
+          await t.ensureVisible(mosaico);
+        });
+      });
+    }
+
+    testWidgets('hoxe na casa · un momento do día · $l', (tester) async {
+      await contidoDeHoxe(tester);
+      final s = tresNenos();
+      await s.escoller('c2');
+      await capturar(tester, 'sesion-momento-$l', portalCon(s),
           tema: AppTheme.temaFamilias, antesDeRetratar: (t) async {
-        final f = find.byWidgetPredicate((w) =>
-            w.key is ValueKey &&
-            '${(w.key as ValueKey).value}'.startsWith('capa_semanal_') &&
-            !'${(w.key as ValueKey).value}'.contains('audio') &&
-            !'${(w.key as ValueKey).value}'.contains('peza'));
-        if (f.evaluate().isNotEmpty) {
-          await t.ensureVisible(f.first);
-          await t.pumpAndSettle();
-        }
+        await abrirDeHoxe(t, 'sesion', ir: const Key('hoxe_franxa_bano_noche'));
+        await t.tap(find.byKey(const Key('hoxe_franxa_bano_noche')));
       });
     });
 
@@ -1612,7 +1688,7 @@ void main() {
       }
       await capturar(tester, 'p11-volven-hoxe-$l', portalCon(s),
           tema: AppTheme.temaFamilias,
-          antesDeRetratar: (t) => irA(t, const Key('volven_hoxe_card')));
+          antesDeRetratar: (t) => abrirDeHoxe(t, 'volven'));
     });
 
     testWidgets('p11 · reto de irmáns · $l', (tester) async {
@@ -1621,7 +1697,8 @@ void main() {
       await s.escoller('c2');
       await capturar(tester, 'p11-reto-irmans-$l', portalCon(s),
           tema: AppTheme.temaFamilias,
-          antesDeRetratar: (t) => irA(t, const Key('reto_irmans_card')));
+          antesDeRetratar: (t) =>
+              abrirDeHoxe(t, 'semana', ir: const Key('reto_irmans_card')));
     });
 
     testWidgets('p11 · proba de entrada · $l', (tester) async {

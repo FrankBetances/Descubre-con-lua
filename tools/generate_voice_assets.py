@@ -446,7 +446,7 @@ def main() -> int:
     if args.lang != "en" and any(e.get("segments") for e in pending):
         synth_en = make_piper_synth(VOICES["en"])
 
-    work = ROOT / "build" / "voice-tmp"
+    work = ROOT / "build" / f"voice-tmp-{args.lang}"
     work.mkdir(parents=True, exist_ok=True)
 
     files = []

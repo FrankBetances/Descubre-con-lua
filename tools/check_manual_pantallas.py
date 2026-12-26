@@ -25,6 +25,10 @@ OBLIGADAS = [
     "calendario-leccions-aula", "aula-unidades", "aula-2ciclo-asemblea",
     "steam-hub", "conto-palabras", "microcuento-aula", "recursos-docentes",
     "cancion-pulso", "estimulacion", "ar-lua",
+    # O-20261226-4: las tarjetas de Hoy, los momentos del día y Aprender jugando.
+    "hoxe-tarxetas", "hoxe-escena", "hoxe-xogo", "sesion-momentos",
+    "sesion-momento", "aprender-xogando", "aprender-materia",
+    "aprender-actividade",
 ]
 
 
