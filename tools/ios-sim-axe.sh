@@ -33,7 +33,9 @@ def andar(n):
         return
     f = n.get("frame")
     textos = [n.get(k) for k in ("AXLabel", "label", "AXValue", "value", "title")]
-    if isinstance(f, dict) and any(isinstance(t, str) and rx.search(t) for t in textos):
+    # Lo que queda fuera de la vista llega como 0x0 en (0, 0): no dice si está
+    # arriba o abajo, así que no cuenta como encontrado (run 51929670637).
+    if isinstance(f, dict) and f.get("width") and f.get("height") and any(isinstance(t, str) and rx.search(t) for t in textos):
         x = f.get("x", 0) + f.get("width", 0) / 2
         y = f.get("y", 0) + f.get("height", 0) / 2
         area = f.get("width", 0) * f.get("height", 0)
