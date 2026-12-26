@@ -1077,7 +1077,7 @@ Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford po
   Evidencia: tools/curriculo/contos_de_su_edad.py --check y tools/check_contos_palabras.py.
 - [x] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
   Evidencia: tools/gen_leccions.py --check.
-- [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md · espera: el único build
+- [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md · espera: que Frank vea las tareas en el build 28 o en el 810; los builds 26 y 27 de iPhone salieron antes de tiempo y no lo cumplieron
   Evidencia: tools/git-hooks/pre-push.
 
 ## O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad
@@ -1213,7 +1213,7 @@ Estado: abierta
 Fuente: tools/voces_android.py y tools/apk_unico.py (la compresión y los bancos de Android, O-20261222-4), assets/voice y assets/voice_pack (87347 grabaciones, 1,5 GB sueltas en el iPhone).
 - [x] Las grabaciones del iPhone van en Opus y agrupadas en bancos, las mismas que en Android y sin quitar ninguna: de 1,5 GB a menos de 440 MB · evidencia: tools/voces_ios.py (en tools/gates.sh, con su autotest) y .github/actions/voces-iphone/action.yml
 - [x] Las voces comprimidas se abren en un iPhone simulado y suenan hasta el final, también a la velocidad de 0 a 2 años · evidencia: .github/workflows/voz-iphone.yml, run 51857880124 en verde: 600 de muestra abiertas, 300 de cada carpeta; suena entera la más corta de cada una, a velocidad normal y a 0,8
-- [ ] La app ocupa en el iPhone menos de 650 MB, medida antes de subirla; si pasa, no se sube · espera: el único build; el paso está en .github/workflows/ios-testflight.yml · evidencia:
+- [x] La app ocupa en el iPhone menos de 650 MB, medida antes de subirla; si pasa, no se sube · evidencia: .github/workflows/ios-testflight.yml (run 51938734673: 455 MB, build 28)
 
 ## O-20261225-2 · Un único build, con todo terminado
 
@@ -1239,13 +1239,14 @@ Estado: abierta
 > (26/12/2026) «Cuando termines push y Mergea al main»
 > (26/12/2026) «Continúa hasta que esté todo en main»
 > (26/12/2026) «Avanza hasta terminar»
+> (26/12/2026) «Avísame cuando ya esté el aab de Android y él TestFlight listo»
 Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captura y el sí de Frank) y los runs 51843729263 (iPhone 27) y 51843729289 (Android 795), lanzados con criterios sin cerrar.
 - [x] No se puede lanzar un build de iPhone ni de Android ni subir a main con un defecto abierto o un criterio sin cerrar, salvo el que dice a qué espera de fuera · evidencia: tools/frenos_frank.py (freno_sin_terminar, con autotest, en el hook de subida a main y en los flujos que compilan)
 - [x] La regla, escrita con las palabras de Frank · evidencia: CLAUDE.md (R-FRANK, regla 11: R-UN-BUILD)
 - [x] Cada una de las palabras de 0 a 6 años enseña el dibujo de lo que significa: miradas las 3758 láminas y redibujadas las 64 que enseñaban otra cosa, y dos palabras de la misma semana no llevan el mismo dibujo · evidencia: tools/gen_laminas_corrixidas.py, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] Cada una de las palabras de 0 a 6 años lleva su gesto en gallego y castellano, sin gestos de relleno, y también las frases de casa · evidencia: tools/xestos_das_palabras.txt, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] En las 200 escenas de 0 a 6 años, la imagen y el significado de cada palabra encajan con la frase que la usa · evidencia: docs/capturas/o20261225-laminas-nuevas.png (72 láminas rehechas tras mirar las 200 escenas; tools/check_escenas_sin_plantilla.py y tools/check_palabra_xesto_lamina.py en verde)
-- [ ] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · espera: el único build · evidencia:
+- [x] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · evidencia: docs/VISTO_BUENO.md (permiso 5cb7cdc90e39) y los dos runs de 230d5d726 en main, en verde: 51938734673 (iPhone, build 28, aceptado por App Store Connect) y 51938734692 (Android, versión 810, AAB de 480 MB)
 
 ## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar
 
@@ -1412,7 +1413,7 @@ Estado: abierta
 Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez). Desde este mensaje: las tareas 11 a 16 se hacen seguidas, solo código, sin baterías de tests entre una y otra; al final, una sola revisión completa (tests, gates), se arregla lo que salga y se lanzan los builds.
 - [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo · espera: lo que decida Frank; de una en una sí, pero las correcciones del 25/12/2026 las hizo Opus directamente
 - [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas · espera: lo que decida Frank; el trabajo se detuvo y se le preguntó varias veces
-- [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · espera: el único build
+- [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · espera: que Frank vea las tareas en el build 28 o en el 810; los builds 26 y 27 de iPhone salieron antes de tiempo y no lo cumplieron
 
 ## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos
 

@@ -59,8 +59,8 @@ Prueba de Frank del 24/12/2026, en iPhone y Android: «Ya todo funciona bien, lo
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
 - O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado (0 criterios sin cerrar)
-- O-20261225-3 · La app de iPhone no puede ocupar 1,8 GB (1 criterio sin cerrar: lo que ocupa la app, que se mide en el único build)
-- O-20261225-2 · Un único build, con todo terminado (1 criterio sin cerrar: el lanzamiento único)
+- O-20261225-3 · La app de iPhone no puede ocupar 1,8 GB (0 criterios sin cerrar)
+- O-20261225-2 · Un único build, con todo terminado (0 criterios sin cerrar)
 - O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)
 - O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone (0 criterios sin cerrar)
@@ -90,4 +90,4 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (0 criterios sin cerrar)
 - O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código (0 criterios sin cerrar)
 - O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (0 criterios sin cerrar)
-- O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (3 criterios sin cerrar: el único build y dos que decide Frank)
+- O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (3 criterios sin cerrar: que Frank vea las tareas en el build y dos que decide Frank)
