@@ -56,6 +56,8 @@ El 25/12/2026 ya no falta nada de lo que dicen estas líneas: las voces están t
 
 Prueba de Frank del 24/12/2026, en iPhone y Android: «Ya todo funciona bien, lo he probado tanto en iOS como Android».
 
+Prueba de Frank del 26/12/2026, con el build 28 de iPhone y el 810 de Android ya entregados: «Todo perfecto, todo funciona bien».
+
 Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije que termine todas las tareas pendientes». Todo lo pendiente es esta lista entera, no solo las tareas numeradas. Lo comprueba tools/check_pendientes_completos.py.
 
 - O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado (0 criterios sin cerrar)
@@ -85,9 +87,9 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261217-7 · Las listas de palabras de 2 a 6 años, desde Cambridge, Oxford y la investigación de pedagogía, por edad y sin mezclar (0 criterios sin cerrar)
 - O-20261218-1 · Entran todas las palabras; la familia elige las más importantes y esas se repiten, en todas las edades (0 criterios sin cerrar)
 - O-20261220-1 · No se envía nada a ningún sitio ni se genera ningún build hasta que estén todos los cambios (0 criterios sin cerrar)
-- O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero (1 criterios sin cerrar)
+- O-20261220-2 · Solo las palabras de su edad, y el trabajo en una lista que baja hasta cero (0 criterios sin cerrar)
 - O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad (0 criterios sin cerrar)
 - O-20261220-4 · Dibujar las láminas de las 786 palabras sin imagen y terminar todo en automático (0 criterios sin cerrar)
 - O-20261221-6 · Trabajar de forma automática hasta cerrar cada criterio en el código (0 criterios sin cerrar)
 - O-20261221-11 · Tarea 11: las preguntas de la escena van dentro de las actividades con Lúa de 2 a 6 años, sin tarjeta aparte y sin trocear (0 criterios sin cerrar)
-- O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (3 criterios sin cerrar: que Frank vea las tareas en el build y dos que decide Frank)
+- O-20261221-9 · Modo orquestador, una tarea cada vez, sin parar y sin preguntar, y los builds solo al final (2 criterios sin cerrar, que decide Frank)

@@ -1077,7 +1077,7 @@ Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford po
   Evidencia: tools/curriculo/contos_de_su_edad.py --check y tools/check_contos_palabras.py.
 - [x] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
   Evidencia: tools/gen_leccions.py --check.
-- [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md · espera: que Frank vea las tareas en el build 28 o en el 810; los builds 26 y 27 de iPhone salieron antes de tiempo y no lo cumplieron
+- [x] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md · evidencia: docs/PENDIENTES.md (prueba de Frank del 26/12/2026 tras el build 28 de iPhone y el 810 de Android, lanzados de una vez con todo en verde; los builds 26 y 27 de iPhone salieron antes de tiempo y no lo cumplieron)
   Evidencia: tools/git-hooks/pre-push.
 
 ## O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad
@@ -1240,6 +1240,7 @@ Estado: abierta
 > (26/12/2026) «Continúa hasta que esté todo en main»
 > (26/12/2026) «Avanza hasta terminar»
 > (26/12/2026) «Avísame cuando ya esté el aab de Android y él TestFlight listo»
+> (26/12/2026, con el build 28 de iPhone y el 810 de Android ya entregados) «Todo perfecto, todo funciona bien»
 Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captura y el sí de Frank) y los runs 51843729263 (iPhone 27) y 51843729289 (Android 795), lanzados con criterios sin cerrar.
 - [x] No se puede lanzar un build de iPhone ni de Android ni subir a main con un defecto abierto o un criterio sin cerrar, salvo el que dice a qué espera de fuera · evidencia: tools/frenos_frank.py (freno_sin_terminar, con autotest, en el hook de subida a main y en los flujos que compilan)
 - [x] La regla, escrita con las palabras de Frank · evidencia: CLAUDE.md (R-FRANK, regla 11: R-UN-BUILD)
@@ -1413,7 +1414,7 @@ Estado: abierta
 Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez). Desde este mensaje: las tareas 11 a 16 se hacen seguidas, solo código, sin baterías de tests entre una y otra; al final, una sola revisión completa (tests, gates), se arregla lo que salga y se lanzan los builds.
 - [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo · espera: lo que decida Frank; de una en una sí, pero las correcciones del 25/12/2026 las hizo Opus directamente
 - [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas · espera: lo que decida Frank; el trabajo se detuvo y se le preguntó varias veces
-- [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · espera: que Frank vea las tareas en el build 28 o en el 810; los builds 26 y 27 de iPhone salieron antes de tiempo y no lo cumplieron
+- [x] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · evidencia: docs/PENDIENTES.md (prueba de Frank del 26/12/2026 tras el build 28 de iPhone y el 810 de Android, lanzados de una vez con todo en verde; los builds 26 y 27 de iPhone salieron antes de tiempo y no lo cumplieron)
 
 ## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos
 
