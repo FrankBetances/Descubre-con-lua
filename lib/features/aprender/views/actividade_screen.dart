@@ -71,7 +71,6 @@ class _ActividadeScreenState extends State<ActividadeScreen> {
               ActividadeCard(
                 actividade: widget.actividade,
                 language: _language,
-                conVoz: true,
                 audioService: widget.audioService,
               ),
             ],

@@ -163,6 +163,10 @@ void main() {
             expect(find.text(act.titulo.resolve(lang)), findsOneWidget);
             expect(find.text(act.guionAdulto.resolve(lang)), findsOneWidget);
             expect(find.text(act.porQuePasa.resolve(lang)), findsOneWidget);
+            // Lo que se le dice se escucha: el altavoz se ve, no solo existe.
+            expect(t.getSize(chave('actividade_voz_${act.id}')).height,
+                greaterThan(20),
+                reason: act.id);
             await t.ensureVisible(chave('actividade_ingles_${act.id}'));
             await t.pumpAndSettle();
             await t.tap(chave('actividade_ingles_${act.id}'));

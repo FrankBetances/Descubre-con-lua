@@ -9,6 +9,7 @@ quede una línea así: primero se arregla, se quita la línea y después se sube
 Abiertos:
 
 Cerrados:
+· 26/12/2026. En Inicio, En casa, Hoy, La sesión de 5 minutos, al abrir un momento del día, la actividad salía sin el botón de escuchar aunque su voz está grabada. Lo hizo Claude Code. · cerrado el 26/12/2026: el altavoz sale en las dos pantallas; lo comprueba test/features/rutinas/franxas_hoxe_test.dart en las cinco edades.
 · 26/12/2026. En Aprender jugando y en los momentos del día, con la letra grande del móvil, al pulsar «En inglés» el botón para volver quedaba justo debajo de lo que se ve. Lo hizo Claude Code. · cerrado el 26/12/2026: la lista baja lo justo para enseñarlo; lo comprueba test/features/aprender/aprender_xogando_test.dart, que abre las 400 actividades con letra 1,6.
 · 26/12/2026. En La sesión de 5 minutos, 133 de las 200 semanas dejaban un momento del día solo con las palabras, sin actividad. Lo hizo Claude Code. · cerrado el 26/12/2026: ese momento retoma la actividad más reciente de semanas anteriores; lo comprueba test/features/rutinas/actividades_catalogo_test.dart en las 200 semanas y las cinco edades.
 · 26/12/2026. Tres preguntas a medias («¿Sabes señalar a?», «¿Sabes esperar a?» y «¿Sabes hacer como que?»). · cerrado el 26/12/2026: no salen en ninguna pantalla. Son textos sobrantes de assets/content/significados/significados.json; ninguna escena, lección ni juego las usa ya. No se han quitado del fichero.

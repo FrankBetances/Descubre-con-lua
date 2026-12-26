@@ -586,7 +586,7 @@ void main() {
           antesDeRetratar: (t) async {
             await t.tap(find.byKey(const Key('leccion_continuar')));
             if (fin) {
-              for (var i = 0; i < 12; i++) {
+              for (var i = 0; i < 80; i++) {
                 if (find
                     .byKey(const Key('leccion_fin'))
                     .evaluate()
@@ -599,6 +599,7 @@ void main() {
                 });
                 await t.pumpAndSettle();
               }
+              expect(find.byKey(const Key('leccion_fin')), findsOneWidget);
             }
           },
         );

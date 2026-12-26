@@ -190,6 +190,7 @@ class _FranxaScreenState extends State<FranxaScreen> {
                   actividade: a.actividad,
                   variacion: a.variacion,
                   language: lang,
+                  audioService: widget.audioService,
                 ),
                 const SizedBox(height: 12),
               ],

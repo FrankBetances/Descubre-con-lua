@@ -23,9 +23,8 @@ class ActividadeCard extends StatefulWidget {
   final bool variacion;
   final AppLanguage language;
 
-  /// Pone el altavoz de «qué decirle». Si la grabación aún no está, el botón
+  /// Con él, «qué decirle» lleva su altavoz. Si falta la grabación, el botón
   /// no se pinta ([BotonEscuchar]).
-  final bool conVoz;
   final OfflineAudioService? audioService;
 
   const ActividadeCard({
@@ -33,7 +32,6 @@ class ActividadeCard extends StatefulWidget {
     required this.actividade,
     required this.language,
     this.variacion = false,
-    this.conVoz = false,
     this.audioService,
   });
 
@@ -134,7 +132,7 @@ class _ActividadeCardState extends State<ActividadeCard> {
             gl ? 'QUE DICIRLLE' : 'QUÉ DECIRLE',
             a.guionAdulto.resolve(lang),
           ),
-          if (widget.conVoz)
+          if (widget.audioService != null)
             Align(
               alignment: Alignment.centerLeft,
               child: Padding(
