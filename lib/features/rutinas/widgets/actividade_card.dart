@@ -43,6 +43,22 @@ class ActividadeCard extends StatefulWidget {
 
 class _ActividadeCardState extends State<ActividadeCard> {
   bool _enIngles = false;
+  final _boton = GlobalKey();
+
+  /// Cambia de lengua. El inglés puede ser más largo: si el botón para volver
+  /// queda debajo de lo que se ve, la lista baja lo justo para enseñarlo.
+  void _cambiar() {
+    setState(() => _enIngles = !_enIngles);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final c = _boton.currentContext;
+      if (c == null || !c.mounted) return;
+      Scrollable.ensureVisible(
+        c,
+        duration: const Duration(milliseconds: 200),
+        alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+      );
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -155,21 +171,24 @@ class _ActividadeCardState extends State<ActividadeCard> {
           ),
           if (!widget.variacion) retomar,
           const SizedBox(height: 12),
-          OutlinedButton.icon(
-            key: Key('actividade_${_enIngles ? 'volver' : 'ingles'}_${a.id}'),
-            onPressed: () => setState(() => _enIngles = !_enIngles),
-            style: OutlinedButton.styleFrom(
-              foregroundColor: acento,
-              side: BorderSide(color: acento),
-              minimumSize: const Size(double.infinity, AppTheme.touchMin),
-            ),
-            icon: const Icon(Icons.translate_rounded),
-            label: Text(
-              _enIngles
-                  ? (gl ? 'Volver ao galego' : 'Volver al castellano')
-                  : 'En inglés',
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontWeight: FontWeight.w800),
+          KeyedSubtree(
+            key: _boton,
+            child: OutlinedButton.icon(
+              key: Key('actividade_${_enIngles ? 'volver' : 'ingles'}_${a.id}'),
+              onPressed: _cambiar,
+              style: OutlinedButton.styleFrom(
+                foregroundColor: acento,
+                side: BorderSide(color: acento),
+                minimumSize: const Size(double.infinity, AppTheme.touchMin),
+              ),
+              icon: const Icon(Icons.translate_rounded),
+              label: Text(
+                _enIngles
+                    ? (gl ? 'Volver ao galego' : 'Volver al castellano')
+                    : 'En inglés',
+                textAlign: TextAlign.center,
+                style: const TextStyle(fontWeight: FontWeight.w800),
+              ),
             ),
           ),
         ],

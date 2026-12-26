@@ -962,6 +962,28 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         onNodo: abrir,
                         language: lang,
                         audioService: widget.audioService,
+                        // O-20261226-5: Aprender jugando, debajo de Lúa.
+                        globo: GloboLua(
+                          id: 'aprender',
+                          icono: Icons.toys_rounded,
+                          titulo: nomeAprender.resolve(lang),
+                          linea: lang == AppLanguage.gl
+                              ? 'Ler, escribir,\nnúmeros, ciencia\ne moito máis'
+                              : 'Leer, escribir,\nnúmeros, ciencia\ny mucho más',
+                          onTap: () => Navigator.of(context).push(
+                            RutaLua(
+                              de: context,
+                              builder: (_) => AprenderXogandoScreen(
+                                repository: widget.repository,
+                                cursoId: widget.cursoId,
+                                mes: _toca.dia.mesCalendario,
+                                language: lang,
+                                onLanguageChanged: widget.onLanguageChanged,
+                                audioService: widget.audioService,
+                              ),
+                            ),
+                          ),
+                        ),
                         lua: xogo == null
                             ? null
                             : FutureBuilder<CatalogoLua>(
@@ -1400,28 +1422,6 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 semana: _toca.dia.semana,
               );
             },
-          ),
-        ),
-      ),
-      // O-20261226-3: las actividades por materias, en las cinco edades.
-      TarxetaHoxe(
-        id: 'aprender',
-        icono: Icons.toys_rounded,
-        titulo: nomeAprender.resolve(lang),
-        linea: gl
-            ? 'Ler, escribir, números, ciencia e moito máis.'
-            : 'Leer, escribir, números, ciencia y mucho más.',
-        onTap: () => Navigator.of(context).push(
-          RutaLua(
-            de: context,
-            builder: (_) => AprenderXogandoScreen(
-              repository: widget.repository,
-              cursoId: widget.cursoId,
-              mes: _toca.dia.mesCalendario,
-              language: lang,
-              onLanguageChanged: widget.onLanguageChanged,
-              audioService: widget.audioService,
-            ),
           ),
         ),
       ),

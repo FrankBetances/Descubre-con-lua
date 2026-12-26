@@ -1196,6 +1196,18 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261226-5 · Aprender jugando, al lado de Lúa en Hoy
+
+> (26/12/2026) «Estaba pensando que la pantalla de aprender jugando en vez de separarlas, me gustaría que esté al lado del gato para que llame la atención»
+
+> (26/12/2026, al momento) «Podría ser debajo del gato para que eliminar ese espacio muerto que hay ahí»
+
+Fuente: lib/features/familias/views/hoxe_familias_screen.dart (el camino de lunes a viernes con Lúa, clave hoxe_lua, y la rejilla de tarjetas, clave mosaico_tarxetas) y docs/capturas/hoxe-familias-es.png.
+
+- [ ] En Inicio, En casa, Hoy, Aprender jugando está debajo de Lúa, en el camino de la semana, ocupa el hueco vacío de la derecha y se ve al abrir la pantalla en las cinco edades y en gallego y castellano · evidencia: test/features/aprender/aprender_xogando_test.dart («debajo de Lúa, sin tapar», cinco edades, de lunes a viernes, gl y es) y docs/capturas/p11-hoxe-nenos-es.png
+- [ ] Un toque ahí abre las ocho materias, y ya no sale separada entre las demás tarjetas · evidencia:
+- [ ] El camino de lunes a viernes, Lúa y el botón Empezar siguen como estaban y no se tapan, tampoco con letra grande ni en pantallas pequeñas · evidencia:
+
 ## O-20261226-4 · README y manual completo al día, con capturas nuevas
 
 Estado: abierta

@@ -292,6 +292,10 @@ class CaminoNodos extends StatelessWidget {
   final ValueChanged<int> onNodo;
   final Widget? lua;
 
+  /// O-20261226-5: lo que Lúa enseña debajo de ella, en el hueco a la derecha
+  /// del jueves y del viernes.
+  final Widget? globo;
+
   /// O-20261217-3: las preguntas de la escena que Lúa hace en las ruedas.
   final List<PreguntaEscena> preguntas;
   final AppLanguage language;
@@ -305,6 +309,7 @@ class CaminoNodos extends StatelessWidget {
     required this.empezar,
     required this.onNodo,
     this.lua,
+    this.globo,
     this.preguntas = const [],
     this.language = AppLanguage.es,
     this.audioService,
@@ -399,11 +404,161 @@ class CaminoNodos extends StatelessWidget {
                 ],
               ),
             ),
+            // Encima del camino, para que reciba su toque. A la izquierda deja
+            // libre el viernes con su «Empezar» (56 a cada lado del centro).
+            if (globo != null)
+              Positioned(
+                key: const Key('learn_globo'),
+                left: c.maxWidth / 2 + 62,
+                right: 0,
+                top: 222,
+                child: Entrada(orden: 7, child: Flotar(child: globo!)),
+              ),
           ],
         ),
       ),
     );
   }
+}
+
+/// O-20261226-5: el bocadillo de Lúa. Una tarjeta de color con su punta hacia
+/// la gata; un toque abre lo que dice.
+class GloboLua extends StatelessWidget {
+  final String id;
+  final IconData icono;
+  final String titulo;
+  final String linea;
+  final VoidCallback onTap;
+
+  const GloboLua({
+    super.key,
+    required this.id,
+    required this.icono,
+    required this.titulo,
+    required this.linea,
+    required this.onTap,
+  });
+
+  static const double punta = 10;
+
+  @override
+  Widget build(BuildContext context) {
+    // Con letra grande «Empezar» del viernes es más ancho: la tarjeta acaba
+    // antes de llegar a él, y la línea la dice el lector de pantalla.
+    final letraGrande = MediaQuery.textScalerOf(context).scale(1) > 1.3;
+    final alto = letraGrande ? 136.0 : 196.0;
+    return Semantics(
+      button: true,
+      label: '$titulo. ${linea.replaceAll('\n', ' ')}',
+      excludeSemantics: true,
+      child: Pulsable(
+        child: DecoratedBox(
+          decoration: const ShapeDecoration(
+            shape: _FormaGlobo(),
+            shadows: AppTheme.shadowCard,
+          ),
+          child: Material(
+            color: AppTheme.campoRosa,
+            shape: const _FormaGlobo(
+              borde: BorderSide(color: Colors.white, width: 3),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: InkWell(
+              key: ValueKey('tarxeta_$id'),
+              onTap: onTap,
+              child: SizedBox(
+                height: alto + punta,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(8, 10 + punta, 8, 10),
+                  // El hueco es fijo: con letra grande el texto ocupa todo lo
+                  // que hay, sin cortarse ni tapar el camino.
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Container(
+                          width: 52,
+                          height: 52,
+                          decoration: const BoxDecoration(
+                            color: Colors.white,
+                            shape: BoxShape.circle,
+                          ),
+                          child: Icon(icono, color: AppTheme.tinta, size: 30),
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          titulo.replaceFirst(' ', '\n'),
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(
+                            fontFamily: AppTheme.fontTitulos,
+                            fontSize: 23,
+                            fontWeight: FontWeight.w700,
+                            color: AppTheme.tinta,
+                            height: 1.1,
+                          ),
+                        ),
+                        if (!letraGrande) ...[
+                          const SizedBox(height: 6),
+                          Text(
+                            linea,
+                            textAlign: TextAlign.center,
+                            style: const TextStyle(
+                              fontSize: 13,
+                              color: AppTheme.tinta,
+                              height: 1.25,
+                            ),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _FormaGlobo extends ShapeBorder {
+  final BorderSide borde;
+  const _FormaGlobo({this.borde = BorderSide.none});
+
+  @override
+  EdgeInsetsGeometry get dimensions => EdgeInsets.zero;
+
+  @override
+  Path getInnerPath(Rect rect, {TextDirection? textDirection}) =>
+      getOuterPath(rect, textDirection: textDirection);
+
+  @override
+  Path getOuterPath(Rect rect, {TextDirection? textDirection}) {
+    final teito = rect.top + GloboLua.punta;
+    final caixa = Path()
+      ..addRRect(RRect.fromLTRBR(rect.left, teito, rect.right, rect.bottom,
+          const Radius.circular(22)));
+    final punta = Path()
+      ..moveTo(rect.left + 24, teito + 1)
+      ..lineTo(rect.left + 28, rect.top)
+      ..lineTo(rect.left + 46, teito + 1)
+      ..close();
+    return Path.combine(PathOperation.union, caixa, punta);
+  }
+
+  @override
+  void paint(Canvas canvas, Rect rect, {TextDirection? textDirection}) {
+    if (borde.style == BorderStyle.none) return;
+    canvas.drawPath(
+      getOuterPath(rect),
+      borde.toPaint()..strokeJoin = StrokeJoin.round,
+    );
+  }
+
+  @override
+  ShapeBorder scale(double t) => _FormaGlobo(borde: borde.scale(t));
 }
 
 class _Nodo extends StatelessWidget {

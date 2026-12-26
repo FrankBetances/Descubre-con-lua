@@ -39,11 +39,11 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   alta se hace una sola vez (datos, mes y año de nacimiento sin día, una o dos
   rutinas del hogar —baño, comida, coche, vestirse, ir a dormir o parque— y,
   desde los 2 años, el juego inicial de Lúa para saber por dónde empezar).
-  Después viene el camino de lunes a viernes con Lúa y, debajo, **una tarjeta
-  por cada cosa**: *La escena de la semana*, *Esta semana en casa* (la capa que
+  Después viene el camino de lunes a viernes con Lúa, que enseña debajo de ella
+  **Aprender jugando**, y a continuación **una tarjeta por cada cosa**: *La escena de la semana*, *Esta semana en casa* (la capa que
   le toca, las rutinas de la casa con el STEAM del mes y el **Reto de
   hermanos** si hay dos cursos distintos en casa), *El juego de hoy*, *La sesión
-  de 5 minutos*, *Aprender jugando*, *Las palabras de hoy*, *La lección entera*,
+  de 5 minutos*, *Las palabras de hoy*, *La lección entera*,
   *Los premios de Lúa*, *El reto del mes*, *El mes* (con **Ponte al día**), *El
   cuento de la semana*, *Código de la escuela* y *Lista de práctica*. Cuando
   toca recordar palabras de semanas anteriores aparece **Vuelven hoy**, y los
@@ -56,7 +56,7 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   esa edad y las palabras de la semana con su gesto, y la app propone el que
   encaja con la rutina de la casa. No hay que hacerlos todos: lo que queda
   vuelve otro día.
-- **Aprender jugando** — en Hoy, ocho tarjetas: **Aprender a leer**, **Aprender
+- **Aprender jugando** — en Hoy, debajo de Lúa, abre ocho tarjetas: **Aprender a leer**, **Aprender
   a escribir**, **Matemáticas**, **Ciencias y fenómenos naturales**, **El cuerpo
   humano**, **Astronomía**, **Historia** y **Cultura general**. Son **400
   actividades**, 80 por edad, una de cada materia al mes, con cosas de casa. Cada

@@ -281,40 +281,86 @@ void main() {
     }
   }
 
-  testWidgets('la tarjeta va justo detrás de la sesión de 5 minutos',
-      (t) async {
-    tamano(t, 1.0);
-    await t.pumpWidget(MaterialApp(
-      theme: AppTheme.temaFamilias,
-      home: PortalFamiliasScreen(
-        repository: p.contenido,
-        audioService: p.audio,
-        currentLanguage: AppLanguage.es,
-        onToggleLanguage: () {},
-        premios: p.premios,
-        calendario: p.store,
-        criancas: CriancasStore.enMemoria([
-          const Crianza(id: 'c1', nome: 'Uxía', idade: 1, curso: 'curso_0_2'),
-        ]),
-        agora: datas['curso_0_2'],
-      ),
-    ));
-    await asentar(t);
-    await t.scrollUntilVisible(chave('mosaico_tarxetas'), 300,
-        scrollable: find.byType(Scrollable).first);
-    final ids = [
-      for (final e in find
-          .descendant(
-              of: chave('mosaico_tarxetas'),
-              matching: find.byWidgetPredicate((w) =>
-                  w is InkWell &&
-                  w.key is ValueKey<String> &&
-                  (w.key! as ValueKey<String>).value.startsWith('tarxeta_')))
-          .evaluate())
-        (e.widget.key! as ValueKey<String>).value,
-    ];
-    expect(ids.indexOf('tarxeta_aprender'), ids.indexOf('tarxeta_sesion') + 1);
-  });
+  // O-20261226-5: Aprender jugando va debajo de Lúa, en el hueco del camino.
+  final luns = {
+    'curso_0_2': DateTime(2026, 11, 9),
+    'curso_2_3': DateTime(2026, 11, 9),
+    'curso_3_4': DateTime(2026, 11, 9),
+    'curso_4_5': DateTime(2026, 11, 9),
+    'curso_5_6': DateTime(2026, 11, 9),
+  };
+  for (final c in luns.keys) {
+    for (final (ancho, alto, letra) in const [
+      (412.0, 915.0, 1.0),
+      (360.0, 740.0, 1.0),
+      (360.0, 740.0, 1.6),
+    ]) {
+      testWidgets('$c, $ancho x $alto, letra $letra: debajo de Lúa, sin tapar',
+          (t) async {
+        for (final lang in AppLanguage.deInterfaz) {
+          for (var dia = 0; dia < 5; dia++) {
+            tamano(t, letra);
+            t.view.physicalSize = Size(ancho, alto);
+            await t.pumpWidget(MaterialApp(
+              key: UniqueKey(),
+              theme: AppTheme.temaFamilias,
+              home: PortalFamiliasScreen(
+                repository: p.contenido,
+                audioService: p.audio,
+                currentLanguage: lang,
+                onToggleLanguage: () {},
+                premios: p.premios,
+                calendario: p.store,
+                criancas: CriancasStore.enMemoria([
+                  Crianza(id: 'c1', nome: 'Uxía', idade: idades[c]!, curso: c),
+                ]),
+                agora: luns[c]!.add(Duration(days: dia)),
+              ),
+            ));
+            await asentar(t);
+            final sitio = '$c ${lang.name} día $dia';
+            final globo = chave('tarxeta_aprender');
+            if (letra == 1.0 && ancho == 412.0) {
+              // Se ve al abrir, sin bajar.
+              expect(globo.hitTestable(), findsOneWidget, reason: sitio);
+            }
+            await t.scrollUntilVisible(globo, 200,
+                scrollable: find.byType(Scrollable).first);
+            await t.ensureVisible(globo);
+            await t.pumpAndSettle();
+            expect(globo, findsOneWidget, reason: sitio);
+            expect(
+                find.descendant(of: chave('mosaico_tarxetas'), matching: globo),
+                findsNothing,
+                reason: sitio);
+            final g = t.getRect(globo);
+            final lua = t.getRect(chave('learn_lua'));
+            expect(g.top, greaterThanOrEqualTo(lua.bottom - 4), reason: sitio);
+            expect(g.right, lessThanOrEqualTo(ancho), reason: sitio);
+            expect(g.width, greaterThanOrEqualTo(48), reason: sitio);
+            expect(g.bottom,
+                lessThanOrEqualTo(t.getRect(chave('learn_camino')).bottom),
+                reason: sitio);
+            for (var i = 0; i < 5; i++) {
+              final n = t.getRect(find.byKey(ValueKey('learn_nodo_$i')));
+              expect(g.overlaps(n), isFalse, reason: '$sitio tapa el día $i');
+            }
+            final empezar = chave('learn_empezar');
+            if (empezar.evaluate().isNotEmpty) {
+              expect(g.overlaps(t.getRect(empezar)), isFalse,
+                  reason: '$sitio tapa Empezar');
+            }
+            expect(t.takeException(), isNull, reason: sitio);
+            if (dia == 0) {
+              await t.tap(globo);
+              await asentar(t);
+              expect(find.byType(AprenderXogandoScreen), findsOneWidget);
+            }
+          }
+        }
+      });
+    }
+  }
 
   testWidgets('0 a 3: escribir habla de gesto, huella y garabato', (t) async {
     final m = materias.singleWhere((m) => m.area == 'escritura');

@@ -64,6 +64,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)
 - O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone (0 criterios sin cerrar)
+- O-20261226-5 · Aprender jugando, al lado de Lúa en Hoy (3 criterios sin cerrar)
 - O-20261226-4 · README y manual completo al día, con capturas nuevas (4 criterios sin cerrar)
 - O-20261226-3 · Aprender jugando: ocho tarjetas por materia con 400 actividades (7 criterios sin cerrar)
 - O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas (4 criterios sin cerrar: el Paso 1 está entregado y el resto espera el sí de Frank)
