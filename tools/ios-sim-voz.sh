@@ -74,60 +74,15 @@ trap al_salir EXIT
 
 # --- Lectura de la pantalla --------------------------------------------------
 
-cat > "$TMP/buscar.py" <<'PY'
-"""Lee `axe describe-ui` y busca un elemento. Salida: VE x y | FUERA x y | NO."""
-import json, re, sys
-
-patron, ymin, ymax, ancho = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4])
-raw = sys.stdin.read()
-ini = min([i for i in (raw.find("["), raw.find("{")) if i >= 0], default=-1)
-try:
-    arbol = json.loads(raw[ini:]) if ini >= 0 else []
-except ValueError:
-    arbol = []
-rx = re.compile(patron, re.M)
-ve, fuera = [], []
-
-
-def andar(n):
-    if isinstance(n, list):
-        for x in n:
-            andar(x)
-        return
-    if not isinstance(n, dict):
-        return
-    f = n.get("frame")
-    textos = [n.get(k) for k in ("AXLabel", "label", "AXValue", "value", "title")]
-    if isinstance(f, dict) and any(isinstance(t, str) and rx.search(t) for t in textos):
-        x = f.get("x", 0) + f.get("width", 0) / 2
-        y = f.get("y", 0) + f.get("height", 0) / 2
-        area = f.get("width", 0) * f.get("height", 0)
-        (ve if ymin <= y <= ymax and 0 <= x <= ancho else fuera).append((area, y, x))
-    for v in n.values():
-        if isinstance(v, (list, dict)):
-            andar(v)
-
-
-andar(arbol)
-if ve:
-    _, y, x = min(ve)
-    print("VE", round(x), round(y))
-elif fuera:
-    _, y, x = min(fuera)
-    print("FUERA", round(x), round(y))
-else:
-    print("NO 0 0")
-PY
+# shellcheck source=tools/ios-sim-axe.sh
+source "$(dirname "$0")/ios-sim-axe.sh"
 
 # Coordenadas de diseño (402x874) a puntos del simulador.
 px() { echo $(($1 * W / 402)); }
 py() { echo $(($1 * H / 874)); }
 
 # buscar PATRON [YMIN YMAX] (en coordenadas de diseño)
-buscar() {
-  { axe describe-ui --udid "$UDID" 2>/dev/null || true; } \
-    | python3 -I "$TMP/buscar.py" "$1" "$(py "${2:-0}")" "$(py "${3:-874}")" "$W"
-}
+buscar() { axe_buscar "$1" "$(py "${2:-0}")" "$(py "${3:-874}")"; }
 
 # esperar PATRON [SEGUNDOS]: sondea hasta que el elemento está a la vista.
 esperar() {
@@ -157,7 +112,7 @@ tocar() {
     fi
     sleep 1
   done
-  axe tap -x "$x" -y "$y" --udid "$UDID" >/dev/null
+  axe_toque "$x" "$y" || fallo "el toque en «$1» no llegó a la app"
   sleep 1
 }
 
@@ -174,11 +129,27 @@ bajar_hasta() {
       desde=$(py 370)
       hasta=$(py 620)
     fi
-    axe swipe --start-x $((W / 2)) --start-y "$desde" --end-x $((W / 2)) --end-y "$hasta" \
-      --duration 0.8 --udid "$UDID" >/dev/null
+    # Si se para a medias da igual: la vuelta siguiente lee dónde ha quedado.
+    axe_entrada swipe --start-x $((W / 2)) --start-y "$desde" --end-x $((W / 2)) --end-y "$hasta" \
+      --duration 0.8 || [ $? -eq 3 ] || fallo "no se puede desplazar la lista"
     sleep 1.5
   done
   fallo "no se llega a «$1» tras $i desplazamientos"
+}
+
+# escribir TEXTO: si no queda entero en el campo, se borra y se repite.
+escribir() {
+  local vez estado
+  for vez in 1 2 3; do
+    axe_entrada type "$1" --layout us || [ $? -eq 3 ] || fallo "no se puede escribir «$1»"
+    sleep 2
+    read -r estado _ _ <<<"$(buscar "$1")"
+    [ "$estado" = "VE" ] && return 0
+    aviso "«$1» no quedó escrito entero; se borra y se repite"
+    # 42 es la tecla de retroceso.
+    for _ in $(seq 1 $((${#1} + 2))); do axe_entrada key 42 || true; done
+  done
+  fallo "no se pudo escribir «$1» tras $vez veces"
 }
 
 esperar_fichero() {
@@ -226,15 +197,15 @@ except Exception:
 aviso "Pantalla lógica: ${W}x${H} pt"
 foto bienvenida
 
-tocar '^ES$' 350 106
+# Ya está en castellano: `lanzar` espera a ver «En casa».
 tocar '^En casa\. ' 201 574
 esperar '¿Quién va a aprender\?' 30
 
 tocar '^Nombre o apodo$' 201 292 200 500
 sleep 1
-axe type 'Nico' --udid "$UDID" >/dev/null
+escribir 'Nico'
 # Intro (HID 40) cierra el teclado, que taparía la edad.
-axe key 40 --udid "$UDID" >/dev/null
+axe_entrada key 40 || [ $? -eq 3 ] || fallo "no se puede cerrar el teclado"
 esperar 'Nico' 15
 sleep 1
 tocar '^1 año$' 139 498 100 800

@@ -39,32 +39,62 @@ PY
 )
 echo "[$PREFIX/$LANG_CODE] Pantalla lógica: ${SCR_W}x${SCR_H} pt"
 
-tap_label_or_xy() {
-  local label="$1"
-  local fx="$2"
-  local fy="$3"
-  if axe tap --label "$label" --udid "$UDID" >/dev/null 2>&1; then
-    echo "[$PREFIX/$LANG_CODE] Pulsado por etiqueta AXe: $label"
-  else
-    echo "[$PREFIX/$LANG_CODE] Etiqueta '$label' no encontrada; usando coordenadas ($fx, $fy)"
-    axe tap -x "$fx" -y "$fy" --udid "$UDID" || true
-  fi
+W="$SCR_W"
+H="$SCR_H"
+# shellcheck source=tools/ios-sim-axe.sh
+source "$(dirname "$0")/ios-sim-axe.sh"
+
+fallo() {
+  echo "ERROR [$PREFIX/$LANG_CODE]: $*" >&2
+  xcrun simctl io "$UDID" screenshot "$OUT_DIR/${PREFIX}-${LANG_CODE}-recorrido-fallo.png" >/dev/null 2>&1 || true
+  arbol_de_pantalla > "$OUT_DIR/${PREFIX}-${LANG_CODE}-recorrido-fallo.json"
+  exit 1
 }
 
+# ver PATRON [SEGUNDOS]: espera a que el elemento esté en pantalla. Sin esto el
+# recorrido salía en verde con tres capturas de la misma pantalla (run 51874124139).
+ver() {
+  local fin=$((SECONDS + ${2:-60})) estado
+  while true; do
+    read -r estado _ _ <<<"$(axe_buscar "$1" 0 "$H")"
+    [ "$estado" = "VE" ] && return 0
+    [ "$SECONDS" -ge "$fin" ] && fallo "no aparece «$1» en ${2:-60} s"
+    sleep 1
+  done
+}
+
+# tocar PATRON: lo busca por su etiqueta y lo toca donde está.
+tocar() {
+  local x y
+  ver "$1"
+  read -r _ x y <<<"$(axe_buscar "$1" 0 "$H")"
+  echo "[$PREFIX/$LANG_CODE] Toco «$1» en ($x, $y)"
+  axe_toque "$x" "$y" || fallo "el toque en «$1» no llegó a la app"
+}
+
+# Etiquetas de los dos portales y de lo que abre cada uno (NomesInicio).
+if [ "$LANG_CODE" = "es" ]; then
+  LABEL_CASA='^En casa\. '
+  LABEL_ESCOLA='^En la escuela\. '
+  BOTON_LENGUA='^ES$'
+  DENTRO_CASA='¿Quién va a aprender\?'
+else
+  LABEL_CASA='^Na casa\. '
+  LABEL_ESCOLA='^Na escola\. '
+  BOTON_LENGUA='^GL$'
+  DENTRO_CASA='Quen vai aprender\?'
+fi
+DENTRO_ESCOLA='Recursos'
+
 select_es_if_needed() {
-  if [ "$LANG_CODE" = "es" ]; then
-    # La app arranca en gl por defecto; pulsar el botón ES del selector arriba a la derecha.
-    local es_x es_y
-    if [ "$PREFIX" = "ipad" ]; then
-      es_x=$((SCR_W * 75 / 100))
-      es_y=$((SCR_H * 6 / 100))
-    else
-      es_x=$((SCR_W * 86 / 100))
-      es_y=$((SCR_H * 12 / 100))
-    fi
-    tap_label_or_xy "ES" "$es_x" "$es_y"
-    sleep 1.5
+  # Si la app no ha arrancado en la lengua pedida, se elige en el selector.
+  local estado
+  ver '^(En|Na) casa\. ' 90
+  read -r estado _ _ <<<"$(axe_buscar "$LABEL_CASA" 0 "$H")"
+  if [ "$estado" != "VE" ]; then
+    tocar "$BOTON_LENGUA"
   fi
+  ver "$LABEL_CASA"
 }
 
 relaunch_welcome() {
@@ -83,42 +113,27 @@ echo "=== [$PREFIX/$LANG_CODE] Captura 1 → ${PREFIX}-${LANG_CODE}-01-bienvenid
 xcrun simctl io "$UDID" screenshot "$OUT_DIR/${PREFIX}-${LANG_CODE}-01-bienvenida.png"
 ls -lh "$OUT_DIR/${PREFIX}-${LANG_CODE}-01-bienvenida.png"
 
-# Etiquetas de los dos portales según idioma (NomesInicio)
-if [ "$LANG_CODE" = "es" ]; then
-  LABEL_CASA="En casa"
-  LABEL_ESCOLA="En la escuela"
-else
-  LABEL_CASA="Na casa"
-  LABEL_ESCOLA="Na escola"
-fi
-
-CASA_X=$((SCR_W * 50 / 100))
-ESCOLA_X=$((SCR_W * 50 / 100))
-if [ "$PREFIX" = "ipad" ]; then
-  CASA_Y=$((SCR_H * 79 / 100))
-  ESCOLA_Y=$((SCR_H * 86 / 100))
-else
-  CASA_Y=$((SCR_H * 65 / 100))
-  ESCOLA_Y=$((SCR_H * 77 / 100))
-fi
-
 # 2) Na escola (Portal Docentes)
-echo "=== [$PREFIX/$LANG_CODE] Entrando en $LABEL_ESCOLA ==="
-tap_label_or_xy "$LABEL_ESCOLA" "$ESCOLA_X" "$ESCOLA_Y"
-sleep 3
+echo "=== [$PREFIX/$LANG_CODE] Entrando en Na escola ==="
+tocar "$LABEL_ESCOLA"
+ver "$DENTRO_ESCOLA"
+sleep 2
 echo "=== [$PREFIX/$LANG_CODE] Captura 2 → ${PREFIX}-${LANG_CODE}-02-na-escola.png ==="
 xcrun simctl io "$UDID" screenshot "$OUT_DIR/${PREFIX}-${LANG_CODE}-02-na-escola.png"
 ls -lh "$OUT_DIR/${PREFIX}-${LANG_CODE}-02-na-escola.png"
 
 # 3) Volver a bienvenida y entrar en Na casa (Portal Familias)
-echo "=== [$PREFIX/$LANG_CODE] Relanzando para entrar en $LABEL_CASA ==="
+echo "=== [$PREFIX/$LANG_CODE] Relanzando para entrar en Na casa ==="
 relaunch_welcome
-tap_label_or_xy "$LABEL_CASA" "$CASA_X" "$CASA_Y"
-sleep 3
+tocar "$LABEL_CASA"
+ver "$DENTRO_CASA"
+sleep 2
 echo "=== [$PREFIX/$LANG_CODE] Captura 3 → ${PREFIX}-${LANG_CODE}-03-na-casa.png ==="
 xcrun simctl io "$UDID" screenshot "$OUT_DIR/${PREFIX}-${LANG_CODE}-03-na-casa.png"
 ls -lh "$OUT_DIR/${PREFIX}-${LANG_CODE}-03-na-casa.png"
 
 echo "=== [$PREFIX/$LANG_CODE] Resumen SHA-256 ==="
 shasum -a 256 "$OUT_DIR/${PREFIX}-${LANG_CODE}-"0*.png
+DISTINTAS=$(shasum -a 256 "$OUT_DIR/${PREFIX}-${LANG_CODE}-"0*.png | awk '{print $1}' | sort -u | wc -l)
+[ "$DISTINTAS" -eq 3 ] || fallo "hay capturas repetidas: solo $DISTINTAS distintas de 3"
 echo "OK: 3 capturas completadas para $PREFIX ($LANG_CODE)"

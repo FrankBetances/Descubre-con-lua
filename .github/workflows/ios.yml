@@ -108,7 +108,7 @@ jobs:
     needs: [gates, voces]
     if: needs.gates.outputs.run_sim == 'true'
     runs-on: macos-15
-    timeout-minutes: 100
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -216,11 +216,21 @@ jobs:
         timeout-minutes: 10
         run: |
           set -euo pipefail
+          # AXe 2.2.0 fija: con la 2.3.0 (13/12/2026) el simulador rechaza los
+          # toques (run 51874124139) y con la 2.2.0 llegaban (run 48377982405).
+          # La fórmula lleva dentro el SHA-256 del paquete.
+          export HOMEBREW_NO_AUTO_UPDATE=1
+          brew tap cameroncooke/axe
+          TAP=$(brew --repository cameroncooke/axe)
+          git -C "$TAP" fetch -q --depth 1 origin 3369ab38fbca6e0ca3e29730bfc5e5af01538299
+          git -C "$TAP" checkout -q --detach 3369ab38fbca6e0ca3e29730bfc5e5af01538299
           brew install cameroncooke/axe/axe
-          axe --version || true
+          VERSION=$(axe --version)
+          echo "AXe $VERSION"
+          grep -qF '2.2.0' <<<"$VERSION" || { echo "ERROR: se esperaba AXe 2.2.0"; exit 1; }
 
       - name: Smoke + 3-screen tour on iPhone (gl y es)
-        timeout-minutes: 15
+        timeout-minutes: 20
         run: |
           set -euo pipefail
           chmod +x tools/ios-sim-smoke.sh tools/ios-sim-tour.sh
@@ -231,7 +241,7 @@ jobs:
           done
 
       - name: Voz nativa y los tres ficheros en el iPhone (es)
-        timeout-minutes: 15
+        timeout-minutes: 25
         run: |
           set -euo pipefail
           chmod +x tools/ios-sim-voz.sh
@@ -240,7 +250,7 @@ jobs:
           xcrun simctl shutdown "${{ steps.sim.outputs.iphone_udid }}" || true
 
       - name: Smoke + 3-screen tour on iPad (gl y es)
-        timeout-minutes: 15
+        timeout-minutes: 20
         run: |
           set -euo pipefail
           APP="${{ steps.build_ios.outputs.app_path }}"
