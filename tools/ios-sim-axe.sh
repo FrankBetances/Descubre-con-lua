@@ -63,6 +63,36 @@ axe_buscar() {
   python3 -I "$AXE_TMP/buscar.py" "$1" "$2" "$3" "$W" <<<"$arbol"
 }
 
+# pantalla_al_registro PNG: lo que hay en pantalla, elemento a elemento, y la
+# foto en pequeño, para entender un fallo leyendo solo el registro del run.
+pantalla_al_registro() {
+  local arbol
+  arbol=$(arbol_de_pantalla)
+  echo "--- en pantalla ---"
+  python3 -I -c '
+import json, sys
+raw = sys.stdin.read()
+def andar(n):
+    if isinstance(n, list):
+        for x in n: andar(x)
+    elif isinstance(n, dict):
+        f = n.get("frame") or {}
+        t = [str(n.get(k)) for k in ("AXLabel", "AXValue", "title") if n.get(k)]
+        if t:
+            print("  (%d,%d) %dx%d %s %s" % (f.get("x", 0), f.get("y", 0), f.get("width", 0), f.get("height", 0), n.get("type"), " | ".join(t).replace("\n", " / ")[:160]))
+        andar(n.get("children") or [])
+try:
+    andar(json.loads(raw))
+except ValueError:
+    print("  sin árbol:", raw[:300])
+' <<<"$arbol"
+  if [ -s "$1" ] && sips -Z 700 -s format jpeg -s formatOptions 45 "$1" --out "$AXE_TMP/foto.jpg" >/dev/null 2>&1; then
+    echo "--- foto (base64, jpeg) ---"
+    base64 < "$AXE_TMP/foto.jpg" | fold -w 200
+    echo "--- fin de la foto ---"
+  fi
+}
+
 # axe_entrada ORDEN...: manda un toque, un gesto o una tecla.
 # Devuelve 0 si llegó, 3 si AXe se paró a medias y 1 si no hay manera.
 axe_entrada() {

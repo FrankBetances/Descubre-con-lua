@@ -62,8 +62,7 @@ al_salir() {
     fi
     echo "--- eventos ---"; cat "$EVENTOS"
     echo "--- lldb ---"; tail -n 40 "$LLDB_LOG" 2>/dev/null
-    echo "--- árbol de accesibilidad ---"
-    head -c 6000 "$OUT_DIR/iphone-es-voz-fallo-describe-ui.json"; echo
+    pantalla_al_registro "$OUT_DIR/iphone-es-voz-fallo.png"
   fi
   # Solo se paran los dos procesos que arrancó este script.
   [ -n "$LLDB_PID" ] && kill "$LLDB_PID" 2>/dev/null
@@ -122,6 +121,7 @@ bajar_hasta() {
   for i in $(seq 1 16); do
     read -r estado _ y <<<"$(buscar "$1" "$2" "$3")"
     [ "$estado" = "VE" ] && return 0
+    aviso "Bajo a «$1»: $estado y=$y"
     desde=$(py 620)
     hasta=$(py 370)
     # Si ya quedó por encima, se vuelve atrás.

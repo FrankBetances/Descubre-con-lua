@@ -48,6 +48,7 @@ fallo() {
   echo "ERROR [$PREFIX/$LANG_CODE]: $*" >&2
   xcrun simctl io "$UDID" screenshot "$OUT_DIR/${PREFIX}-${LANG_CODE}-recorrido-fallo.png" >/dev/null 2>&1 || true
   arbol_de_pantalla > "$OUT_DIR/${PREFIX}-${LANG_CODE}-recorrido-fallo.json"
+  pantalla_al_registro "$OUT_DIR/${PREFIX}-${LANG_CODE}-recorrido-fallo.png"
   exit 1
 }
 
