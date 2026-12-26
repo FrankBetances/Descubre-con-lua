@@ -54,7 +54,10 @@ sleep 16
 
 # Comprobar que el proceso sigue vivo tras >15 s (sin crash nativo al abrir)
 ALIVE=0
-if [ -n "$APP_PID" ] && xcrun simctl spawn "$UDID" launchctl list | grep -q "$BUNDLE_ID"; then
+# Sin tubería a `grep -q`: con pipefail, grep corta al encontrar la app, el
+# comando muere con «Broken pipe» y una app viva salía como muerta (run 51865317925).
+PROCESOS=$(xcrun simctl spawn "$UDID" launchctl list)
+if [ -n "$APP_PID" ] && grep -qF "$BUNDLE_ID" <<<"$PROCESOS"; then
   ALIVE=1
 fi
 echo "Proceso tras 16s (PID=$APP_PID): alive=$ALIVE" | tee -a "$LOG_FILE"
@@ -75,7 +78,8 @@ if [ -n "$CRASHES" ]; then
   exit 1
 fi
 
-if grep -v '^Filtering the log data' "$LOG_FILE" | grep -qE "Fatal Exception|EXC_BAD_ACCESS|SIGABRT|NSInvalidArgumentException"; then
+REGISTRO=$(grep -v '^Filtering the log data' "$LOG_FILE" || true)
+if grep -qE "Fatal Exception|EXC_BAD_ACCESS|SIGABRT|NSInvalidArgumentException" <<<"$REGISTRO"; then
   echo "ERROR: Excepción fatal detectada en $LOG_FILE"
   tail -n 60 "$LOG_FILE"
   exit 1

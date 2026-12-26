@@ -59,7 +59,7 @@ jobs:
           CHANGED=$(git diff --name-only "$BEFORE" "$SHA" || true)
           echo "=== Ficheros cambiados ==="
           echo "$CHANGED"
-          if printf '%s\n' "$CHANGED" | grep -qE '^(ios/|lib/|assets/|pubspec\.yaml$|\.github/workflows/ios\.yml$|tools/ios-sim-)'; then
+          if grep -qE '^(ios/|lib/|assets/|pubspec\.yaml$|\.github/workflows/ios\.yml$|tools/ios-sim-)' <<<"$CHANGED"; then
             echo "run_sim=true" >> "$GITHUB_OUTPUT"
             echo "Cambios de app/iOS/workflow detectados: simulador activado."
           else
