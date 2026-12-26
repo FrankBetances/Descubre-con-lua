@@ -445,7 +445,7 @@ class GloboLua extends StatelessWidget {
   Widget build(BuildContext context) {
     // Con letra grande «Empezar» del viernes es más ancho: la tarjeta acaba
     // antes de llegar a él, y la línea la dice el lector de pantalla.
-    final letraGrande = MediaQuery.textScalerOf(context).scale(1) > 1.3;
+    final letraGrande = MediaQuery.textScalerOf(context).scale(1) > 1.15;
     final alto = letraGrande ? 136.0 : 196.0;
     return Semantics(
       button: true,
@@ -469,49 +469,51 @@ class GloboLua extends StatelessWidget {
               child: SizedBox(
                 height: alto + punta,
                 child: Padding(
-                  padding: const EdgeInsets.fromLTRB(8, 10 + punta, 8, 10),
-                  // El hueco es fijo: con letra grande el texto ocupa todo lo
-                  // que hay, sin cortarse ni tapar el camino.
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Container(
-                          width: 52,
-                          height: 52,
-                          decoration: const BoxDecoration(
-                            color: Colors.white,
-                            shape: BoxShape.circle,
-                          ),
-                          child: Icon(icono, color: AppTheme.tinta, size: 30),
+                  padding: const EdgeInsets.fromLTRB(6, 10 + punta, 6, 10),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Container(
+                        width: 52,
+                        height: 52,
+                        decoration: const BoxDecoration(
+                          color: Colors.white,
+                          shape: BoxShape.circle,
                         ),
-                        const SizedBox(height: 8),
-                        Text(
-                          titulo.replaceFirst(' ', '\n'),
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(
-                            fontFamily: AppTheme.fontTitulos,
-                            fontSize: 23,
-                            fontWeight: FontWeight.w700,
-                            color: AppTheme.tinta,
-                            height: 1.1,
-                          ),
-                        ),
-                        if (!letraGrande) ...[
-                          const SizedBox(height: 6),
-                          Text(
-                            linea,
+                        child: Icon(icono, color: AppTheme.tinta, size: 30),
+                      ),
+                      const SizedBox(height: 8),
+                      // El hueco es fijo: con letra grande el título ocupa
+                      // todo el ancho, sin cortarse ni tapar el camino.
+                      Flexible(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(
+                            titulo.replaceFirst(' ', '\n'),
                             textAlign: TextAlign.center,
                             style: const TextStyle(
-                              fontSize: 13,
+                              fontFamily: AppTheme.fontTitulos,
+                              fontSize: 23,
+                              fontWeight: FontWeight.w700,
                               color: AppTheme.tinta,
-                              height: 1.25,
+                              height: 1.1,
                             ),
                           ),
-                        ],
+                        ),
+                      ),
+                      if (!letraGrande) ...[
+                        const SizedBox(height: 6),
+                        Text(
+                          linea,
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            color: AppTheme.tinta,
+                            height: 1.25,
+                          ),
+                        ),
                       ],
-                    ),
+                    ],
                   ),
                 ),
               ),

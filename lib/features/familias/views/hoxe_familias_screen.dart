@@ -968,8 +968,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                           icono: Icons.toys_rounded,
                           titulo: nomeAprender.resolve(lang),
                           linea: lang == AppLanguage.gl
-                              ? 'Ler, escribir,\nnúmeros, ciencia\ne moito máis'
-                              : 'Leer, escribir,\nnúmeros, ciencia\ny mucho más',
+                              ? 'Ler, contar\ne moito máis'
+                              : 'Leer, contar\ny mucho más',
                           onTap: () => Navigator.of(context).push(
                             RutaLua(
                               de: context,

@@ -1202,21 +1202,22 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 
 > (26/12/2026, al momento) «Podría ser debajo del gato para que eliminar ese espacio muerto que hay ahí»
 
+Estado: cumplida
 Fuente: lib/features/familias/views/hoxe_familias_screen.dart (el camino de lunes a viernes con Lúa, clave hoxe_lua, y la rejilla de tarjetas, clave mosaico_tarxetas) y docs/capturas/hoxe-familias-es.png.
 
-- [ ] En Inicio, En casa, Hoy, Aprender jugando está debajo de Lúa, en el camino de la semana, ocupa el hueco vacío de la derecha y se ve al abrir la pantalla en las cinco edades y en gallego y castellano · evidencia: test/features/aprender/aprender_xogando_test.dart («debajo de Lúa, sin tapar», cinco edades, de lunes a viernes, gl y es) y docs/capturas/p11-hoxe-nenos-es.png
-- [ ] Un toque ahí abre las ocho materias, y ya no sale separada entre las demás tarjetas · evidencia:
-- [ ] El camino de lunes a viernes, Lúa y el botón Empezar siguen como estaban y no se tapan, tampoco con letra grande ni en pantallas pequeñas · evidencia:
+- [x] En Inicio, En casa, Hoy, Aprender jugando está debajo de Lúa, en el camino de la semana, ocupa el hueco vacío de la derecha y se ve al abrir la pantalla en las cinco edades y en gallego y castellano · evidencia: test/features/aprender/aprender_xogando_test.dart («debajo de Lúa, sin tapar», cinco edades, de lunes a viernes, gl y es) y docs/capturas/p11-hoxe-nenos-es.png
+- [x] Un toque ahí abre las ocho materias, y ya no sale separada entre las demás tarjetas · evidencia: test/features/aprender/aprender_xogando_test.dart (lo toca en las cinco edades, gl y es, y exige que no esté en la rejilla) y docs/capturas/hoxe-tarxetas-es.png
+- [x] El camino de lunes a viernes, Lúa y el botón Empezar siguen como estaban y no se tapan, tampoco con letra grande ni en pantallas pequeñas · evidencia: test/features/aprender/aprender_xogando_test.dart (412 x 915 y 360 x 740, letra 1,0 y 1,6: no toca ningún día, ni Empezar, ni a Lúa)
 
 ## O-20261226-4 · README y manual completo al día, con capturas nuevas
 
-Estado: abierta
+Estado: cumplida
 > (26/12/2026) «Actualiza readme y manual completo con capturas nuevas»
 Fuente: README.md, docs/manual-casos-de-uso.html (de él salen el PDF y el Word con tools/build_manual.py y tools/check_manual_build.py), test/capturas_test.dart (de él salen las capturas de docs/capturas) y las pantallas de lib/features/aprender y lib/features/rutinas de O-20261226-2 y O-20261226-3.
-- [ ] El README cuenta lo que la app hace hoy: Aprender jugando con sus ocho materias y 400 actividades, los momentos del día de La sesión de 5 minutos y lo que se guarda en el móvil, con las cifras contadas en los ficheros · evidencia:
-- [ ] El manual tiene su apartado de Aprender jugando y de los momentos del día, con capturas en gallego y castellano, y cada apartado que ya tenía sigue siendo verdad frente a la app · evidencia:
-- [ ] Todas las capturas del manual se regeneran con la app terminada, y cada pantalla nueva tiene la suya en las dos lenguas · evidencia:
-- [ ] El PDF y el Word salen del manual nuevo y el PDF está mirado página a página, sin nada cortado · evidencia:
+- [x] El README cuenta lo que la app hace hoy: Aprender jugando con sus ocho materias y 400 actividades, los momentos del día de La sesión de 5 minutos y lo que se guarda en el móvil, con las cifras contadas en los ficheros · evidencia: README.md, con las cifras contadas en voice-corpus.json y assets/content
+- [x] El manual tiene su apartado de Aprender jugando y de los momentos del día, con capturas en gallego y castellano, y cada apartado que ya tenía sigue siendo verdad frente a la app · evidencia: docs/manual-casos-de-uso.html, capítulos 5, 6 y 12, y tools/check_manual_pantallas.py (47 pantallas en las dos lenguas)
+- [x] Todas las capturas del manual se regeneran con la app terminada, y cada pantalla nueva tiene la suya en las dos lenguas · evidencia: test/capturas_test.dart, corrido entero en gallego y castellano el 26/12/2026, y tools/check_manual_pantallas.py
+- [x] El PDF y el Word salen del manual nuevo y el PDF está mirado página a página, sin nada cortado · evidencia: docs/Descubre-con-Lua-Manual-Casos-de-Uso.pdf, 45 páginas miradas una a una, y tools/check_manual_build.py
 
 ## O-20261226-3 · Aprender jugando: ocho tarjetas por materia con 400 actividades
 
@@ -1225,12 +1226,12 @@ Estado: abierta
 > (26/12/2026) «Sí, haz las ocho tarjetas con las 400 actividades»
 > (26/12/2026) «Perfecto, avanza hasta completarlo todo, solo se puede enviar el build cuando todo esté listo no quiero nada intermedio, trabajaremos con un único build que será al final tanto para iOS como para Android»
 Fuente: docs/PLAN_400_ACTIVIDADES.md (contenido nuevo), lib/features/familias/views/hoxe_familias_screen.dart (la rejilla de tarjetas de Hoy) y lib/features/lectura/views/aprender_a_ler_screen.dart (la pantalla que ya existe y entra dentro de su tarjeta).
-- [ ] En Inicio, En casa, Hoy hay una tarjeta Aprender jugando que abre ocho tarjetas con icono propio: leer, escribir, matemáticas, ciencias y fenómenos naturales, cuerpo humano, astronomía, historia y cultura general · evidencia:
-- [ ] Cada tarjeta abre las actividades de la edad del niño, la de este mes arriba y las de los otros meses debajo, y cada actividad se abre entera · evidencia:
-- [ ] Aprender a leer lleva dentro la pantalla que ya existe, sin quitar nada de ella · evidencia:
-- [ ] 400 actividades, 80 por edad, en gallego, castellano e inglés, con las cinco edades a la vez · evidencia:
-- [ ] De 0 a 3 años, escribir es solo movimiento, huella y garabato, sin letras, y un gate lo comprueba · evidencia:
-- [ ] Las mismas actividades salen también en las franjas de La sesión de 5 minutos · evidencia:
+- [x] En Inicio, En casa, Hoy hay una tarjeta Aprender jugando que abre ocho tarjetas con icono propio: leer, escribir, matemáticas, ciencias y fenómenos naturales, cuerpo humano, astronomía, historia y cultura general · evidencia: test/features/aprender/aprender_xogando_test.dart y docs/capturas/aprender-xogando-es.png; desde O-20261226-5 está debajo de Lúa
+- [x] Cada tarjeta abre las actividades de la edad del niño, la de este mes arriba y las de los otros meses debajo, y cada actividad se abre entera · evidencia: test/features/aprender/aprender_xogando_test.dart (abre las 400, una a una) y docs/capturas/aprender-materia-es.png
+- [x] Aprender a leer lleva dentro la pantalla que ya existe, sin quitar nada de ella · evidencia: test/features/aprender/aprender_xogando_test.dart (abre AprenderALerScreen desde la materia)
+- [x] 400 actividades, 80 por edad, en gallego, castellano e inglés, con las cinco edades a la vez · evidencia: tools/check_actividades.py (80 en cada edad, gl, es y en)
+- [x] De 0 a 3 años, escribir es solo movimiento, huella y garabato, sin letras, y un gate lo comprueba · evidencia: tools/check_actividades.py y test/features/aprender/aprender_xogando_test.dart
+- [x] Las mismas actividades salen también en las franjas de La sesión de 5 minutos · evidencia: test/features/rutinas/franxas_hoxe_test.dart y test/features/rutinas/actividades_catalogo_test.dart (200 semanas, cinco edades, ningún momento sin actividad)
 - [ ] Nada intermedio: ningún envío a GitHub ni ningún build hasta que todo esté listo; al final, con la captura vista por Frank y su sí, un único lanzamiento para iPhone y Android · evidencia:
 
 ## O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas
@@ -1306,19 +1307,19 @@ Estado: abierta
 Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart, lib/core/fsrs_service.dart y assets/content/steam/ (la auditoría); el encargo de Frank copiado arriba entero; las fuentes de internet irán en docs/REFERENCIAS_CURRICULO_DCL.md.
 - [x] Paso 1: Frank recibe el diagnóstico con rutas exactas, la lista de fuentes abiertas de verdad en docs/REFERENCIAS_CURRICULO_DCL.md, la propuesta del modelo y del motor, y 3 ejemplos completos en gl, es y en; nada de lib ni de assets cambia · evidencia: docs/PASO_1_CURRICULO_DCL.md, docs/PASO_1_EJEMPLOS.json y docs/REFERENCIAS_CURRICULO_DCL.md
 - [x] Frank da su sí al Paso 1 antes de tocar el motor o el contenido · evidencia: docs/PASO_1_CURRICULO_DCL.md, con su sí del 26/12/2026 copiado arriba
-- [ ] Las cinco edades a la vez, ninguna por delante: el arreglo del motor y las actividades salen juntos en 0 a 2, 2 a 3, 3 a 4, 4 a 5 y 5 a 6 · evidencia:
+- [x] Las cinco edades a la vez, ninguna por delante: el arreglo del motor y las actividades salen juntos en 0 a 2, 2 a 3, 3 a 4, 4 a 5 y 5 a 6 · evidencia: test/features/rutinas/planificador_franxas_test.dart, test/features/rutinas/actividades_catalogo_test.dart y tools/check_actividades.py, los tres en las cinco edades
 - [x] Paso 2: el motor reparte cada concepto en las cinco franjas del día, sin repetir canal y con tope por franja, y lo comprueba un test por edad · evidencia: test/features/rutinas/planificador_franxas_test.dart (las cinco edades con el catálogo real de palabras)
 - [x] Paso 2: en Inicio, En casa, Hoy, La sesión de 5 minutos, un día cuenta una sola vez para los intervalos aunque se hagan todas las franjas, y las palabras nuevas entran una vez al día, comprobado en las cinco edades · evidencia: test/features/rutinas/planificador_franxas_test.dart y test/features/rutinas/franxas_hoxe_test.dart (cinco edades, gl y es, letra normal y grande)
 - [x] Paso 2: lo que se guarda nuevo, el día sin hora y las franjas hechas, está en la política de privacidad, en docs/play-seguridad-datos.md y en el test de privacidad · evidencia: docs/privacy.html, docs/play-seguridad-datos.md, docs/app-store-privacidad.md y test/core/criancas_privacidad_test.dart
-- [ ] Paso 2: las seis áreas del encargo, y las dos añadidas en O-20261226-3, tienen actividades en los cinco niveles, con todos los campos pedidos en gl, es y en, y un gate falla si falta uno o si un material no es seguro para menores de 3 años · evidencia:
+- [x] Paso 2: las seis áreas del encargo, y las dos añadidas en O-20261226-3, tienen actividades en los cinco niveles, con todos los campos pedidos en gl, es y en, y un gate falla si falta uno o si un material no es seguro para menores de 3 años · evidencia: tools/check_actividades.py, dentro de tools/gates.sh
 - [ ] Paso 3: flutter analyze, flutter test y todos los validadores en verde · evidencia:
 
 ## O-20261226-1 · Modo orquestador: Opus director jefe, Sonnet obrero
 
-Estado: abierta
+Estado: cumplida
 > (26/12/2026) «Necesito que trabajes en modo orquestador donde opus director jefe y sonnet es obrero»
 Fuente: docs/ORDENES.md (los criterios sin cerrar de cada orden abierta) y O-20261221-9 (una tarea cada vez, nunca en paralelo). Frank ya quitó el bloqueo de los agentes en la configuración; esta orden manda sobre la prohibición de R00 en CLAUDE.md, solo para el obrero Sonnet.
-- [ ] Opus reparte, revisa lo entregado contra la fuente y decide; Sonnet ejecuta, con una sola tarea abierta cada vez · evidencia:
+- [x] Opus reparte, revisa lo entregado contra la fuente y decide; Sonnet ejecuta, con una sola tarea abierta cada vez · evidencia: docs/PLAN_400_ACTIVIDADES.md (reparto por edades, una tarea cada vez) y tools/check_actividades.py (la revisión de lo entregado)
 - [x] Cada criterio que esperaba el único build se comprueba en el registro de ese lanzamiento y se cierra con su evidencia, o se deja abierto diciendo qué falta · evidencia: tools/ios-sim-voz.sh (O-20261209-1, cerrado) y .github/workflows/ios-testflight.yml (O-20261225-3, cerrado con 455 MB); los de Xcode 27 y el único lanzamiento se dejan abiertos en su orden: GitHub instala Xcode 26.6, y desde el 25/12/2026 hubo dos lanzamientos, 6fda07dd7 y 230d5d726
 
 ## O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado
