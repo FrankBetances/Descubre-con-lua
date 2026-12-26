@@ -64,6 +64,8 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)
 - O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone (0 criterios sin cerrar)
+- O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas (4 criterios sin cerrar: el Paso 1 está entregado y el resto espera el sí de Frank)
+- O-20261226-1 · Modo orquestador: Opus director jefe, Sonnet obrero (1 criterio sin cerrar)
 - O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz (0 criterios sin cerrar)
 - O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build (criterios con evidencia; falta que Frank la dé por cerrada)
 - O-20261221-2 · Tarea 8: la actividad del día con Lúa, escalonada con preguntas, como en 0 a 2 (reabierta el 22/12/2026)

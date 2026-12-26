@@ -849,7 +849,7 @@ Reparto: lado A (Claude Code) y lado B (Antigravity), según docs/COORDINACION-I
 - [x] Rama ios/comun y un documento de coordinación con guardado por tarea, relevo entre lados, inventario comprobado, tabla de tareas, bitácora, decisiones de Frank y reglas para el lado B · evidencia: docs/COORDINACION-IOS.md
 - [x] Plan con tareas cerradas, ficheros disjuntos por ola y criterio de terminada en cada una · evidencia: docs/PLAN-IOS.md
 - [x] ios/ generado sin tocar android/, con bundle de D1, sin red ni modo en segundo plano, comprobado por un gate · evidencia: tools/check_ios_plist.py (en verde el 24/12/2026)
-- [ ] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · espera: el único build; la prueba está escrita en tools/ios-sim-voz.sh y corre en el simulador de ese lanzamiento · evidencia:
+- [x] En el simulador iOS suena la voz y se guardan los tres ficheros en la carpeta privada, con el mismo contrato que MainActivity.kt · evidencia: tools/ios-sim-voz.sh en verde el 26/12/2026 en el simulador (run 51932081038: suena una voz y se escriben criancas.json, premios.json y user_progress.json) y tools/check_canal_ios.py (los mismos cinco métodos que en Android)
 - [x] En iOS no hay ningún lanzador de RA ni texto de Android en Estimulación, en gl y es; test · evidencia: test/features/ios_sin_ra_test.dart, en gallego y castellano, casa y aula.
 - [x] .github/workflows/ios.yml con gates en ubuntu y build de simulador Release en macos-15 solo con workflow_dispatch, con capturas de iPhone e iPad en gl y es de la bienvenida, Na escola y Na casa; run en verde · evidencia: .github/workflows/ios.yml, run 48377982405 en verde: gates en Linux y simulador Release con iPhone e iPad en gallego y castellano
 - [x] Capturas de iPhone e iPad revisadas una a una y arreglos de disposición, con un run nuevo en verde · evidencia: docs/revision-simulador-ios.md, las doce capturas una a una y sus arreglos; test/features/ios_layout_iphone_ipad_test.dart; run 48377982405 en verde
@@ -1196,6 +1196,89 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas
+
+Estado: abierta
+> Actúa como arquitecto principal de software educativo en Flutter y especialista en diseño curricular basado en evidencia para primera infancia (0-6 años). Vas a planificar e implementar una evolución mayor en **Descubre con Lúa (DCL)**.
+>
+> ## 1. REGLAS INVIOLABLES DEL ECOSISTEMA (NO NEGOCIABLES)
+> Antes de analizar o escribir nada, asume estas restricciones duras del proyecto:
+> 1. **Arquitectura Offline-First y Privacidad Total:** Todo funciona 100 % sin conexión. Cero servidores externos en tiempo de ejecución, cero analítica de terceros y cero persistencia de datos personales o biométricos de menores.
+> 2. **Mediación Adulta y Cero Pantallas Invasivas:** La interfaz está diseñada para que la opere el adulto (familia o docente), nunca para dejar al niño solo frente a la pantalla. El aprendizaje ocurre en el mundo físico mediante voz humana, movimiento (TPR), lectura dialógica y manipulación segura.
+> 3. **Identidad y Emoción:** La emoción central de DCL es la **alegría**, el asombro compartido y el juego. La única mascota es **Lúa** (una gata negra). Prohibido usar emojis del sistema en la interfaz (usa únicamente recursos gráficos/SVG propios del proyecto).
+> 4. **Multilingüismo Estructural:** Mantén paridad estricta entre los idiomas soportados en el repositorio (`gl` gallego, `es` español y `en` inglés), respetando los scripts o *gates* de validación lingüística existentes.
+> 5. **Seguridad Infantil:** Ningún experimento ni reto manipulativo para menores de 3 años puede requerir piezas pequeñas con riesgo de atragantamiento, sustancias tóxicas, fuentes de calor ni objetos punzantes. Todo debe resolverse con materiales cotidianos seguros.
+>
+> ---
+>
+> ## 2. FASE 0: AUDITORÍA PREVIA DEL REPOSITORIO (OBLIGATORIA ANTES DE EDITAR)
+> No propongas ni modifiques ningún archivo todavía. Primero inspecciona el repositorio completo y entrega un diagnóstico breve con rutas exactas sobre:
+> 1. Estructura de carpetas, modelos Dart inmutables y catálogos JSON de contenidos (`assets/content/...` o equivalente).
+> 2. Implementación actual del **motor de repetición espaciada** (cómo calcula intervalos, exposiciones por ítem, sesiones diarias y estados de progreso local).
+> 3. Niveles evolutivos actuales (0-6 años), bloques temáticos vigentes y cobertura real de experimentos STEAM.
+> 4. Scripts de validación, tests unitarios y *gates* de integridad curricular/multilingüe existentes.
+>
+> ---
+>
+> ## 3. FASE 1: BÚSQUEDA EN INTERNET Y ACTUALIZACIÓN DE REFERENCIAS (2025-2026)
+> Usa tus herramientas de búsqueda web (`WebSearch` / `WebFetch`) para consultar literatura pedagógica, guías curriculares oficiales y recursos prácticos de divulgación científica/educativa actualizados. **Prohibido inventar citas, URLs o estudios:** registra en un archivo `docs/REFERENCIAS_CURRICULO_DCL.md` cada fuente real consultada con título, autor/institución, año, enlace y qué mecánica o ejemplo concreto aporta.
+>
+> Investiga específicamente para ampliar con **ejemplos concretos, graduales y replicables en casa o aula**:
+> 1. **Repeticiones distribuidas durante el día (Intra-day Spaced Micro-exposures & Habit Stacking):** Cómo distribuir 3 a 5 micro-interacciones de 60-90 segundos en rutinas naturales del día (despertar/vestirse, comidas, desplazamientos, baño, antes de dormir) para alcanzar 20-40 exposiciones significativas sin fatiga ni pantalla.
+> 2. **Aprender a leer (Science of Reading adaptado a 0-6 años):** Progresión basada en evidencia desde conciencia fonológica (rimas, sílabas, sonido inicial/final), vocabulario receptivo/expresivo y lectura dialógica hasta principio alfabético y decodificación temprana, respetando las particularidades fonológicas de español, gallego e inglés.
+> 3. **Matemáticas tempranas (Early Numeracy):** Subitización (reconocer cantidades sin contar), correspondencia uno a uno, sentido numérico, patrones repetitivos, clasificación, nociones espaciales, medida con unidades no convencionales y geometría manipulativa con objetos diarios.
+> 4. **STEAM y Ciencias básicas con ejemplos concretos en 3 sub-bloques:**
+>    - **Fenómenos físicos y químicos cotidianos:** Agua (flotabilidad, estados, capilaridad, disolución), luz y sombras, sonido y vibración, magnetismo, rampas/gravedad, aire y viento, mezclas seguras de cocina.
+>    - **El cuerpo humano:** Cómo funciona por dentro explicado con analogías manipulativas (latido del corazón y pulso tras saltar, respiración y pulmones, digestión, huesos y músculos, los 5 sentidos, higiene y descanso como superpoderes).
+>    - **Astronomía observable:** Día y noche (rotación con linterna y pelota), fases de la Luna observadas desde la ventana, estaciones, el Sol como estrella, planetas del Sistema Solar a escala con frutas y constelaciones básicas.
+> 5. **Historia universal adaptada a primera infancia:** Cómo construir la noción del tiempo ("antes, ahora, después", generación de los abuelos) y narrar grandes hitos de la humanidad como aventuras cotidianas y retos constructivos: el descubrimiento del fuego y la cocina, las primeras pinturas rupestres, la invención de la rueda y las palancas, el nacimiento de la escritura y los libros, la navegación y los mapas, y la llegada a la Luna.
+>
+> ---
+>
+> ## 4. FASE 2: DISEÑO DE LAS MEJORAS (CURRÍCULO + MOTOR DE REPETICIONES)
+> Con base en la auditoría (Fase 0) y las referencias verificadas (Fase 1), diseña la actualización cubriendo dos ejes:
+>
+> ### Eje A: Mejora del Motor de Repeticiones Durante el Día
+> Evoluciona el planificador offline para que no dependa de una única sesión aislada al día, incorporando:
+> - **Franjas contextuales del día (*Daily Anchors*):** `manana`, `comida`, `tarde`, `bano_noche`, `libre`.
+> - **Variación multimodal obligatoria:** Que las repeticiones de un mismo concepto a lo largo del día alternen canales distintos (1. *Escucha/Cuento con Lúa* $\rightarrow$ 2. *Acción motora TPR* $\rightarrow$ 3. *Observación en el entorno real* $\rightarrow$ 4. *Mini-reto manipulativo/pregunta abierta*) para evitar repetición mecánica aburrida.
+> - **Control de carga cognitiva y fatiga:** Límite configurable de micro-retos activos por franja, priorización inteligente de ítems cercanos al umbral de consolidación (20-40 exposiciones) y refuerzo positivo inmediato centrado en la curiosidad.
+>
+> ### Eje B: Ampliación Masiva de Contenidos y Ejemplos Concretos
+> Expande los catálogos JSON manteniendo retrocompatibilidad con el esquema actual (o migrando de forma limpia los modelos Dart y tests):
+> - Asegura **ejemplos concretos, detallados y accionables** en cada nivel evolutivo (de 0-12 meses hasta 5-6 años), evitando descripciones abstractas o genéricas.
+> - Cada actividad/ítem nuevo debe incluir como mínimo:
+>   - `id`, `area` (`steam_fenomenos`, `cuerpo_humano`, `astronomia`, `historia_universal`, `lectura_fonologica`, `matematicas`), `nivel_evolutivo` (1 a 5), `franja_sugerida`, `modalidad`.
+>   - `materiales_cotidianos` (verificados como seguros para la edad).
+>   - `guion_adulto` (frase natural, cálida y alegre para decirle al niño, sin tecnicismos).
+>   - `accion_nino` (qué observa, toca, dice o mueve el niño).
+>   - `por_que_pasa` (explicación científica o histórica ultra-clara en 2 frases para que el adulto responda con rigor cuando el niño pregunte "¿por qué?").
+>   - `variacion_repeticion_dia` (cómo retomarlo 4 horas después en otro contexto cotidiano sin materiales).
+>   - Traducciones completas y naturales en `gl`, `es` y `en` (nunca traducciones literales robóticas).
+>
+> ---
+>
+> ## 5. FASE 3: FORMA DE TRABAJO Y ENTREGA
+> Trabaja de manera incremental y verificable:
+> 1. **Paso 1 (Detente aquí y espera mi confirmación):** Entrega el diagnóstico de la Fase 0, la lista de fuentes reales encontradas en la Fase 1, la propuesta de extensión del modelo de datos / motor intra-día y 3 ejemplos completos en JSON (uno de STEAM/Astronomía, uno de Historia Universal y uno de Lectura/Mates) para validar el tono y la profundidad antes de generar todo el volumen.
+> 2. **Paso 2 (Tras mi OK):** Implementa los cambios en el motor Dart, genera los lotes completos de contenido JSON en los 3 idiomas y actualiza los tests.
+> 3. **Paso 3 (Verificación obligatoria):** Ejecuta `flutter analyze`, `flutter test` y todos los scripts de validación curricular/lingüística del repositorio. No des la tarea por terminada hasta que todos los checks pasen en verde.
+
+Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart, lib/core/fsrs_service.dart y assets/content/steam/ (la auditoría); el encargo de Frank copiado arriba entero; las fuentes de internet irán en docs/REFERENCIAS_CURRICULO_DCL.md.
+- [x] Paso 1: Frank recibe el diagnóstico con rutas exactas, la lista de fuentes abiertas de verdad en docs/REFERENCIAS_CURRICULO_DCL.md, la propuesta del modelo y del motor, y 3 ejemplos completos en gl, es y en; nada de lib ni de assets cambia · evidencia: docs/PASO_1_CURRICULO_DCL.md, docs/PASO_1_EJEMPLOS.json y docs/REFERENCIAS_CURRICULO_DCL.md
+- [ ] Frank da su sí al Paso 1 antes de tocar el motor o el contenido · evidencia:
+- [ ] Paso 2: el motor reparte cada concepto en las cinco franjas del día, sin repetir canal y con tope por franja, y lo comprueba un test por edad · evidencia:
+- [ ] Paso 2: las seis áreas tienen actividades en los cinco niveles, con todos los campos pedidos en gl, es y en, y un gate falla si falta uno o si un material no es seguro para menores de 3 años · evidencia:
+- [ ] Paso 3: flutter analyze, flutter test y todos los validadores en verde · evidencia:
+
+## O-20261226-1 · Modo orquestador: Opus director jefe, Sonnet obrero
+
+Estado: abierta
+> (26/12/2026) «Necesito que trabajes en modo orquestador donde opus director jefe y sonnet es obrero»
+Fuente: docs/ORDENES.md (los criterios sin cerrar de cada orden abierta) y O-20261221-9 (una tarea cada vez, nunca en paralelo). Frank ya quitó el bloqueo de los agentes en la configuración; esta orden manda sobre la prohibición de R00 en CLAUDE.md, solo para el obrero Sonnet.
+- [ ] Opus reparte, revisa lo entregado contra la fuente y decide; Sonnet ejecuta, con una sola tarea abierta cada vez · evidencia:
+- [x] Cada criterio que esperaba el único build se comprueba en el registro de ese lanzamiento y se cierra con su evidencia, o se deja abierto diciendo qué falta · evidencia: tools/ios-sim-voz.sh (O-20261209-1, cerrado) y .github/workflows/ios-testflight.yml (O-20261225-3, cerrado con 455 MB); los de Xcode 27 y el único lanzamiento se dejan abiertos en su orden: GitHub instala Xcode 26.6, y desde el 25/12/2026 hubo dos lanzamientos, 6fda07dd7 y 230d5d726
+
 ## O-20261225-1 · Los textos dicen la verdad: el niño toca la imagen con la persona adulta al lado
 
 Estado: abierta
@@ -1213,7 +1296,7 @@ Estado: abierta
 Fuente: tools/voces_android.py y tools/apk_unico.py (la compresión y los bancos de Android, O-20261222-4), assets/voice y assets/voice_pack (87347 grabaciones, 1,5 GB sueltas en el iPhone).
 - [x] Las grabaciones del iPhone van en Opus y agrupadas en bancos, las mismas que en Android y sin quitar ninguna: de 1,5 GB a menos de 440 MB · evidencia: tools/voces_ios.py (en tools/gates.sh, con su autotest) y .github/actions/voces-iphone/action.yml
 - [x] Las voces comprimidas se abren en un iPhone simulado y suenan hasta el final, también a la velocidad de 0 a 2 años · evidencia: .github/workflows/voz-iphone.yml, run 51857880124 en verde: 600 de muestra abiertas, 300 de cada carpeta; suena entera la más corta de cada una, a velocidad normal y a 0,8
-- [ ] La app ocupa en el iPhone menos de 650 MB, medida antes de subirla; si pasa, no se sube · espera: el único build; el paso está en .github/workflows/ios-testflight.yml · evidencia:
+- [x] La app ocupa en el iPhone menos de 650 MB, medida antes de subirla; si pasa, no se sube · evidencia: .github/workflows/ios-testflight.yml, que lo mide antes de subir; run 51938734673 del 26/12/2026: 455 MB
 
 ## O-20261225-2 · Un único build, con todo terminado
 
