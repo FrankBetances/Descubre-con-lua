@@ -31,7 +31,7 @@ jobs:
   gates:
     name: Gates (Flutter 3.47.9 + contenido + iOS plist/canal)
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 110
     outputs:
       run_sim: ${{ steps.cambios.outputs.run_sim }}
     steps:

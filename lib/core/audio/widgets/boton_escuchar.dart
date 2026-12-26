@@ -350,15 +350,24 @@ class _BotonEscucharState extends State<BotonEscuchar> {
       ),
       // Sin grabación, en gris de texto: se lee entero (7,56:1) y no parece
       // que se pueda pulsar.
-      child: Text(
-        widget.texto,
-        style: const TextStyle(
-          fontSize: 14,
-          fontWeight: FontWeight.w700,
-          color: AppTheme.textSecondary,
-        ),
+      child: _textoChip(AppTheme.textSecondary),
+    );
+  }
+
+  /// Una palabra sola no se parte por la mitad («Toothbru-sh»): si no cabe, se
+  /// encoge. Una frase sigue partiéndose por sus espacios.
+  Widget _textoChip(Color color) {
+    final sola = !widget.texto.trim().contains(' ');
+    final texto = Text(
+      widget.texto,
+      softWrap: !sola,
+      style: TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.w700,
+        color: color,
       ),
     );
+    return sola ? FittedBox(fit: BoxFit.scaleDown, child: texto) : texto;
   }
 
   Widget _botonLento(BuildContext context) {
@@ -482,14 +491,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
                   // El texto en inglés NO se recorta: si no cabe entero, se
                   // parte en dos líneas. Una orden a medias no se puede decir.
                   Flexible(
-                    child: Text(
-                      widget.texto,
-                      style: TextStyle(
-                        fontSize: 14,
-                        fontWeight: FontWeight.w700,
-                        color: _sonando ? Colors.white : color,
-                      ),
-                    ),
+                    child: _textoChip(_sonando ? Colors.white : color),
                   ),
                 ],
               ),

@@ -29,6 +29,26 @@ class EscenaDaSemanaCard extends StatelessWidget {
     this.conPreguntas = false,
   });
 
+  /// La letra más grande con la que la palabra más larga cabe entera en su
+  /// pastilla: «Cardboard box» se parte por el espacio, nunca por la mitad.
+  static double _escalaQueCabe(BuildContext context, String en, double ancho) {
+    // Relleno (24), borde (2), altavoz (18) y su separación (6).
+    final libre = ancho - 50;
+    final pintor = TextPainter(
+      text: TextSpan(
+        text: en.split(' ').reduce((a, b) => a.length >= b.length ? a : b),
+        style: DefaultTextStyle.of(context)
+            .style
+            .merge(const TextStyle(fontSize: 14, fontWeight: FontWeight.w700)),
+      ),
+      textDirection: TextDirection.ltr,
+      maxLines: 1,
+    )..layout();
+    final escala = libre / (pintor.width + 1);
+    pintor.dispose();
+    return escala.clamp(0.5, 3.0);
+  }
+
   @override
   Widget build(BuildContext context) {
     final lang = language;
@@ -56,15 +76,18 @@ class EscenaDaSemanaCard extends StatelessWidget {
                 ancho: ancho,
               ),
             const SizedBox(height: 4),
-            BotonEscuchar(
-              key: Key('escena_semana_palabra_$clave'),
-              audioService: audioService,
-              texto: p.en,
-              language: AppLanguage.en,
-              interfaz: lang,
-              style: estiloIngles(p.en, paraNeno: true),
-              significado: p.significado,
-              comoChip: true,
+            MediaQuery.withClampedTextScaling(
+              maxScaleFactor: _escalaQueCabe(context, p.en, ancho + 8),
+              child: BotonEscuchar(
+                key: Key('escena_semana_palabra_$clave'),
+                audioService: audioService,
+                texto: p.en,
+                language: AppLanguage.en,
+                interfaz: lang,
+                style: estiloIngles(p.en, paraNeno: true),
+                significado: p.significado,
+                comoChip: true,
+              ),
             ),
             Text(
               p.significado.resolve(lang),

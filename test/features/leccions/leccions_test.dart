@@ -461,6 +461,32 @@ void main() {
     });
   }
 
+  testWidgets('la tira de meses se abre con el mes que toca a la vista',
+      (tester) async {
+    Leccions.sembrar(leccions);
+    await tester.binding.setSurfaceSize(const Size(360, 800));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    for (final mes in [9, 1, 5, 6]) {
+      await tester.pumpWidget(MaterialApp(
+        theme: AppTheme.temaFamilias,
+        home: CalendarioDeLeccionsScreen(
+          key: ValueKey(mes),
+          cursoId: 'curso_2_3',
+          onCambiarCurso: (_) {},
+          language: AppLanguage.es,
+          onLanguageChanged: (_) {},
+          audioService: MockOfflineAudioService(),
+          agora: DateTime(2027, mes, 11),
+        ),
+      ));
+      await tester.pumpAndSettle();
+      final r = tester.getRect(find.byKey(ValueKey('calendario_mes_$mes')));
+      expect(r.left, greaterThanOrEqualTo(0), reason: '$mes');
+      expect(r.right, lessThanOrEqualTo(360), reason: '$mes');
+      expect(tester.takeException(), isNull);
+    }
+  });
+
   for (final lang in AppLanguage.deInterfaz) {
     testWidgets('o calendario abre a mesma lección que Hoxe, en ${lang.code}',
         (tester) async {

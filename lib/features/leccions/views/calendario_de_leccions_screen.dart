@@ -66,6 +66,21 @@ class _CalendarioDeLeccionsScreenState
     final m = (widget.agora ?? DateTime.now()).month;
     return _meses.contains(m) ? m : 9;
   }();
+  late final int _mesQueToca = _mes;
+  final _chaveMes = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    _mesQueToca;
+    // La tira de meses se abre en el mes que toca, no en septiembre.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final ctx = _chaveMes.currentContext;
+      final pastilla = ctx?.findRenderObject();
+      if (ctx == null || pastilla == null) return;
+      Scrollable.of(ctx).position.ensureVisible(pastilla, alignment: 0.5);
+    });
+  }
 
   void _abrir(Leccions l, int semana) {
     final lang = widget.language;
@@ -136,12 +151,13 @@ class _CalendarioDeLeccionsScreenState
                 const SizedBox(height: 12),
                 SizedBox(
                   height: 44,
-                  child: ListView(
+                  child: SingleChildScrollView(
                     key: const Key('calendario_meses'),
                     scrollDirection: Axis.horizontal,
-                    children: [
+                    child: Row(children: [
                       for (final m in _meses)
                         Padding(
+                          key: m == _mesQueToca ? _chaveMes : null,
                           padding: const EdgeInsets.only(right: 8),
                           child: ChoiceChip(
                             key: ValueKey('calendario_mes_$m'),
@@ -158,7 +174,7 @@ class _CalendarioDeLeccionsScreenState
                             onSelected: (_) => setState(() => _mes = m),
                           ),
                         ),
-                    ],
+                    ]),
                   ),
                 ),
                 const SizedBox(height: 12),

@@ -32,6 +32,32 @@ void main() {
         ),
       );
 
+  testWidgets('una palabra sola no se parte: se encoge en una línea',
+      (tester) async {
+    Future<double> alto(String texto, double ancho) async {
+      await tester.pumpWidget(MaterialApp(
+        theme: AppTheme.lightTheme,
+        home: Center(
+          child: SizedBox(
+            width: ancho,
+            child: BotonEscuchar(
+              key: UniqueKey(),
+              audioService: null,
+              texto: texto,
+              language: AppLanguage.en,
+              comoChip: true,
+            ),
+          ),
+        ),
+      ));
+      return tester.getSize(find.text(texto)).height;
+    }
+
+    final unha = await alto('Cat', 200);
+    expect(await alto('Toothbrush', 80), unha);
+    expect(await alto('Measuring cup of water', 80), greaterThan(unha));
+  });
+
   group('El botón no miente sobre lo que puede sonar', () {
     testWidgets('sin grabación no se pinta, ni siquiera apagado',
         (tester) async {
