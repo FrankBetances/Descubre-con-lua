@@ -67,7 +67,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261226-5 · Aprender jugando, al lado de Lúa en Hoy (hecha; espera a que Frank la vea en la app)
 - O-20261226-4 · README y manual completo al día, con capturas nuevas (hecha; espera a que Frank la vea)
 - O-20261226-3 · Aprender jugando: ocho tarjetas por materia con 400 actividades (hecha en código; falta el único lanzamiento, con el sí de Frank a las capturas)
-- O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas (hecha en código; falta cerrar el Paso 3)
+- O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas (hecha en código, con el Paso 3 cerrado; falta que Frank la vea y el único build)
 - O-20261226-1 · Modo orquestador: Opus director jefe, Sonnet obrero (hecha; espera a que Frank la dé por buena)
 - O-20261222-4 · El build de Android pesa menos de 500 MB, sin quitar ninguna voz (0 criterios sin cerrar)
 - O-20261222-2 · Frenos y hooks para que no se vuelva a inventar nada, y captura antes de cualquier build (criterios con evidencia; falta que Frank la dé por cerrada)

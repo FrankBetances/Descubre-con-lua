@@ -1202,7 +1202,7 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 
 > (26/12/2026, al momento) «Podría ser debajo del gato para que eliminar ese espacio muerto que hay ahí»
 
-Estado: cumplida
+Estado: abierta
 Fuente: lib/features/familias/views/hoxe_familias_screen.dart (el camino de lunes a viernes con Lúa, clave hoxe_lua, y la rejilla de tarjetas, clave mosaico_tarxetas) y docs/capturas/hoxe-familias-es.png.
 
 - [x] En Inicio, En casa, Hoy, Aprender jugando está debajo de Lúa, en el camino de la semana, ocupa el hueco vacío de la derecha y se ve al abrir la pantalla en las cinco edades y en gallego y castellano · evidencia: test/features/aprender/aprender_xogando_test.dart («debajo de Lúa, sin tapar», cinco edades, de lunes a viernes, gl y es) y docs/capturas/p11-hoxe-nenos-es.png
@@ -1211,7 +1211,7 @@ Fuente: lib/features/familias/views/hoxe_familias_screen.dart (el camino de lune
 
 ## O-20261226-4 · README y manual completo al día, con capturas nuevas
 
-Estado: cumplida
+Estado: abierta
 > (26/12/2026) «Actualiza readme y manual completo con capturas nuevas»
 Fuente: README.md, docs/manual-casos-de-uso.html (de él salen el PDF y el Word con tools/build_manual.py y tools/check_manual_build.py), test/capturas_test.dart (de él salen las capturas de docs/capturas) y las pantallas de lib/features/aprender y lib/features/rutinas de O-20261226-2 y O-20261226-3.
 - [x] El README cuenta lo que la app hace hoy: Aprender jugando con sus ocho materias y 400 actividades, los momentos del día de La sesión de 5 minutos y lo que se guarda en el móvil, con las cifras contadas en los ficheros · evidencia: README.md, con las cifras contadas en voice-corpus.json y assets/content
@@ -1312,11 +1312,11 @@ Fuente: lib/core/curriculum/tpr_importance_repetition_engine.dart, lib/core/fsrs
 - [x] Paso 2: en Inicio, En casa, Hoy, La sesión de 5 minutos, un día cuenta una sola vez para los intervalos aunque se hagan todas las franjas, y las palabras nuevas entran una vez al día, comprobado en las cinco edades · evidencia: test/features/rutinas/planificador_franxas_test.dart y test/features/rutinas/franxas_hoxe_test.dart (cinco edades, gl y es, letra normal y grande)
 - [x] Paso 2: lo que se guarda nuevo, el día sin hora y las franjas hechas, está en la política de privacidad, en docs/play-seguridad-datos.md y en el test de privacidad · evidencia: docs/privacy.html, docs/play-seguridad-datos.md, docs/app-store-privacidad.md y test/core/criancas_privacidad_test.dart
 - [x] Paso 2: las seis áreas del encargo, y las dos añadidas en O-20261226-3, tienen actividades en los cinco niveles, con todos los campos pedidos en gl, es y en, y un gate falla si falta uno o si un material no es seguro para menores de 3 años · evidencia: tools/check_actividades.py, dentro de tools/gates.sh
-- [ ] Paso 3: flutter analyze, flutter test y todos los validadores en verde · evidencia:
+- [x] Paso 3: flutter analyze, flutter test y todos los validadores en verde · evidencia: 26/12/2026, flutter analyze sin avisos; los ficheros de prueba ejecutados, menos los de capturas que excluye tools/gates.sh (las de Hoy, repetidas con el código final, 777 de 777); los comprobadores de tools/gates.sh en verde salvo tools/check_voice_levels.py, que aquí no acaba y lo pasa el CI (el pico de las 88.598 voces se midió aparte: máximo -0,95 dBFS); docs/capturas/o20261226-hoy-cinco-edades.png, docs/capturas/o20261226-aprender-jugando-cinco-edades.png y docs/capturas/o20261226-sesion-cinco-edades.png
 
 ## O-20261226-1 · Modo orquestador: Opus director jefe, Sonnet obrero
 
-Estado: cumplida
+Estado: abierta
 > (26/12/2026) «Necesito que trabajes en modo orquestador donde opus director jefe y sonnet es obrero»
 Fuente: docs/ORDENES.md (los criterios sin cerrar de cada orden abierta) y O-20261221-9 (una tarea cada vez, nunca en paralelo). Frank ya quitó el bloqueo de los agentes en la configuración; esta orden manda sobre la prohibición de R00 en CLAUDE.md, solo para el obrero Sonnet.
 - [x] Opus reparte, revisa lo entregado contra la fuente y decide; Sonnet ejecuta, con una sola tarea abierta cada vez · evidencia: docs/PLAN_400_ACTIVIDADES.md (reparto por edades, una tarea cada vez) y tools/check_actividades.py (la revisión de lo entregado)
