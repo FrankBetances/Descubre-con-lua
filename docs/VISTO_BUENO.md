@@ -15,3 +15,4 @@ Permisos:
 - permiso 11013786b8bb · captura docs/capturas/o20261224-celebracion.png · 25/12/2026 · «Si»
 - permiso c289b92fe072 · captura docs/capturas/o20261225-estrela.png · 25/12/2026 · «Continúa hasta que esté todo en main»
 - permiso 5cb7cdc90e39 · captura docs/capturas/o20261226-cinco-edades.png · 26/12/2026 · «Cuando acabes Mergea y push al main»
+- permiso bf1afb181831 · captura docs/capturas/o20261226-hoy-cinco-edades.png · 26/12/2026 · «Subo todo a main y lanza el build único de iPhone y Android»

@@ -1196,6 +1196,16 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261226-7 · Todo a main y el build único de iPhone y Android
+
+> (26/12/2026) «Subo todo a main y lanza el build único de iPhone y Android»
+
+Estado: abierta
+Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/workflows/ios-testflight.yml (iPhone).
+
+- [ ] Todo lo de la rama está en main, con su comprobación en verde en la rama y en main · espera: el único build · evidencia:
+- [ ] Un solo lanzamiento: el fichero firmado para Google Play sale descargable del run de main y la app de iPhone llega a TestFlight · espera: el único build · evidencia:
+
 ## O-20261226-6 · Quitar la nota interna del Planificador del aula
 
 > (26/12/2026, a la pregunta «¿Quito antes la nota interna del Planificador del aula, la que dice pendiente de contrastar con el DOG?») «Ok»
