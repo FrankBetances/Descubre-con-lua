@@ -1196,6 +1196,16 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261226-4 · README y manual completo al día, con capturas nuevas
+
+Estado: abierta
+> (26/12/2026) «Actualiza readme y manual completo con capturas nuevas»
+Fuente: README.md, docs/manual-casos-de-uso.html (de él salen el PDF y el Word con tools/build_manual.py y tools/check_manual_build.py), test/capturas_test.dart (de él salen las capturas de docs/capturas) y las pantallas de lib/features/aprender y lib/features/rutinas de O-20261226-2 y O-20261226-3.
+- [ ] El README cuenta lo que la app hace hoy: Aprender jugando con sus ocho materias y 400 actividades, los momentos del día de La sesión de 5 minutos y lo que se guarda en el móvil, con las cifras contadas en los ficheros · evidencia:
+- [ ] El manual tiene su apartado de Aprender jugando y de los momentos del día, con capturas en gallego y castellano, y cada apartado que ya tenía sigue siendo verdad frente a la app · evidencia:
+- [ ] Todas las capturas del manual se regeneran con la app terminada, y cada pantalla nueva tiene la suya en las dos lenguas · evidencia:
+- [ ] El PDF y el Word salen del manual nuevo y el PDF está mirado página a página, sin nada cortado · evidencia:
+
 ## O-20261226-3 · Aprender jugando: ocho tarjetas por materia con 400 actividades
 
 Estado: abierta

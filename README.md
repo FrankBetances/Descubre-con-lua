@@ -1,6 +1,6 @@
 # Descubre con Lúa
 
-Aplicación Android educativa, **sin conexión**, para las escuelas infantiles
+Aplicación educativa para Android y iPhone, **sin conexión**, para las escuelas infantiles
 de Galicia y sus familias. Cubre las dos
 etapas de educación infantil: **primer ciclo (0-3 años)** y **segundo ciclo
 (3-6 años)**. Todo el contenido existe en gallego y castellano.
@@ -38,16 +38,33 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   toque cambia al niño o a la niña activa en Hoy, Calendario y Explorar. El
   alta se hace una sola vez (datos, mes y año de nacimiento sin día, una o dos
   rutinas del hogar —baño, comida, coche, vestirse, ir a dormir o parque— y,
-  desde los 2 años, el juego inicial de Lúa para saber por dónde empezar). Cada
-  semana, un ajuste automático adapta el cupo de palabras nuevas y la capa del
-  niño o la niña sin porcentaje ni calificación clínica, explicando el motivo en
-  una línea; debajo muestra sus palabras con lámina y audio (**Vuelven hoy**),
-  el marcador de diez segundos al terminar el juego, **Lúa pregunta** los
-  domingos, el contador de cuántas veces oyó cada palabra, sus rutinas de casa
-  con el STEAM del mes, el **Reto de hermanos** si hay dos cursos distintos en
-  casa y la tarjeta de Lúa para enseñar en la escuela infantil. Plegado en
-  «Más para casa», el código de la escuela, el juego diario, **Ponte al día**,
-  el reto del mes con su microcuento y el cuento.
+  desde los 2 años, el juego inicial de Lúa para saber por dónde empezar).
+  Después viene el camino de lunes a viernes con Lúa y, debajo, **una tarjeta
+  por cada cosa**: *La escena de la semana*, *Esta semana en casa* (la capa que
+  le toca, las rutinas de la casa con el STEAM del mes y el **Reto de
+  hermanos** si hay dos cursos distintos en casa), *El juego de hoy*, *La sesión
+  de 5 minutos*, *Aprender jugando*, *Las palabras de hoy*, *La lección entera*,
+  *Los premios de Lúa*, *El reto del mes*, *El mes* (con **Ponte al día**), *El
+  cuento de la semana*, *Código de la escuela* y *Lista de práctica*. Cuando
+  toca recordar palabras de semanas anteriores aparece **Vuelven hoy**, y los
+  domingos, **Lúa pregunta**. Cada semana, un ajuste automático adapta el
+  número de palabras nuevas y la capa del niño o la niña, sin porcentajes ni
+  notas, y explica el motivo en una línea.
+- **La sesión de 5 minutos, repartida en el día** — las mismas palabras vuelven
+  en cinco momentos: la sesión entera, **por la mañana**, **en la comida**,
+  **por la tarde** y **baño y noche**. Cada momento trae una actividad corta de
+  esa edad y las palabras de la semana con su gesto, y la app propone el que
+  encaja con la rutina de la casa. No hay que hacerlos todos: lo que queda
+  vuelve otro día.
+- **Aprender jugando** — en Hoy, ocho tarjetas: **Aprender a leer**, **Aprender
+  a escribir**, **Matemáticas**, **Ciencias y fenómenos naturales**, **El cuerpo
+  humano**, **Astronomía**, **Historia** y **Cultura general**. Son **400
+  actividades**, 80 por edad, una de cada materia al mes, con cosas de casa. Cada
+  una dice qué hace falta, qué cuidar, qué decirle, qué hace el niño o la niña,
+  por qué pasa y cómo retomarlo en otro momento del día, en gallego y en
+  castellano, con la versión en inglés a un toque. Lo que hay que decirle se
+  escucha en las tres lenguas. En 0-2 años, la lectura y la escritura son gesto, sonido y huella: no
+  se enseñan letras.
 - **Juega con Lúa · Modo Aula** — todas las asambleas, de cualquier grupo, mes y
   día; el grupo, el mes y el día van en una línea que se abre si hace falta.
 - **Yo, en la escuela** — el nivel y la racha de la docente, *Antes de entrar
@@ -142,8 +159,8 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
   marcar el juego del día y lo que entiende o dice; y los contadores de la
   persona adulta (asambleas, cápsulas) y las medallas del calendario.
 
-**El inglés no es una lengua de esta app: es contenido que se escucha.** Ninguna
-pantalla se lee en inglés. Lo que hay son las palabras, las órdenes de cuerpo
+**El inglés no es una lengua de esta app: es contenido que se escucha.** Los
+menús y las indicaciones van en gallego o en castellano. Lo que hay son las palabras, las órdenes de cuerpo
 (TPR) y la frase de cada mes, cada una con su grabación: la persona adulta pulsa
 y oye cómo se dice antes de decírselo al niño o a la niña. Una maestra de una escuela
 infantil de Galicia no tiene por qué pronunciar «Crunch leaves» de oído.
@@ -153,19 +170,17 @@ siempre asociado al movimiento y sin pedir que nadie lo produzca: la orden se
 dice y se hace, y el niño o la niña responde con el cuerpo. El gallego y el castellano
 siguen siendo las lenguas del aula y de la casa.
 
-**Cinco palabras nuevas al día.** De lunes a jueves entran cinco palabras o
-frases inglesas nuevas (bloques A, B, C y D), y cada día se repasan las de los
-días anteriores de esa semana; el viernes no entra ninguna y se juega un reto
-con las veinte. Son 20 por semana, 80 por mes, 800 por curso y **4.000 en los
-cinco cursos, de 0 a 6 años**, sin que ninguna sea nueva dos veces en todo el
-trayecto: sustantivos, verbos, adjetivos, oraciones y preguntas, y estructuras
-con conectores. Cada una trae lo que significa en gallego y en castellano y el
-gesto que la acompaña. Cada grupo del aula tiene su curso. La docente las ve en
-Hoy, en el día del Modo Aula y en el día del Calendario, junto a la asamblea de
-ese día; la familia ve **las mismas** ese día, con una dinámica
-pensada para casa.
+**Las palabras de cada semana.** De lunes a jueves entran las palabras nuevas de
+la semana, repartidas por días, y cada día vuelven las anteriores; el viernes no
+entra ninguna y se juega un reto con todas. Son entre 11 y 31 por semana, según
+la edad, y **4.256 en los cinco cursos, de 0 a 6 años**, cada una en su semana:
+sustantivos, verbos, adjetivos, oraciones y preguntas, y estructuras con
+conectores. Cada una trae lo que significa en gallego y en castellano y el gesto
+que la acompaña. Cada grupo del aula tiene su curso. La docente las ve en Hoy, en
+el día del Modo Aula y en el día del Calendario, junto a la asamblea de ese día;
+la familia ve **las mismas** ese día, con una dinámica pensada para casa.
 
-**El cuento de la semana** lleva dentro esas veinte palabras, entre comillas y
+**El cuento de la semana** lleva dentro esas palabras, entre comillas y
 resaltadas, con su gesto y su voz debajo de cada página; abierto desde Hoy, se
 marcan las del día. Cada vez que se abre la app, el primer cuento empieza por
 **Cómo funciona el cuento**: unas pocas frases que dicen qué es cada cosa, qué
@@ -219,7 +234,7 @@ por escrito. El texto completo está en [LICENSE.md](LICENSE.md).
 
 | | |
 | --- | --- |
-| [**Manual de uso**](docs/manual-casos-de-uso.html) | Para la docente, la familia y quien tenga que entender el proyecto sin abrirlo: qué es la app, cómo funciona el mes, y qué hay en cada una de sus partes —el inicio, los dos portales con sus pestañas, el Modo Aula de los dos ciclos, el calendario, las guías para la familia, STEAM, las lenguas y la voz, los premios y la privacidad—. También en [PDF](docs/Descubre-con-Lua-Manual-Casos-de-Uso.pdf) y [Word](docs/Descubre-con-Lua-Manual-Casos-de-Uso.docx) |
+| [**Manual de uso**](docs/manual-casos-de-uso.html) | Para la docente, la familia y quien tenga que entender el proyecto sin abrirlo: qué es la app, cómo funciona el mes, y qué hay en cada una de sus partes —el inicio, los dos portales con sus pestañas, la sesión de 5 minutos, Aprender jugando, el Modo Aula de los dos ciclos, el calendario, las guías para la familia, STEAM, las lenguas y la voz, los premios y la privacidad—. También en [PDF](docs/Descubre-con-Lua-Manual-Casos-de-Uso.pdf) y [Word](docs/Descubre-con-Lua-Manual-Casos-de-Uso.docx) |
 | [**Catálogo de material por edades**](docs/catalogo-por-idades.html) | Todo el contenido semanal de los cinco cursos (0-2 a 5-6 años) y la guía adulta 21-48, también en [PDF](docs/Descubre-con-Lua-Material-por-edades.pdf) |
 | [**Base pedagógica de STEAM**](docs/BASE_PEDAGOGICA_STEAM.md) | Qué hay en las cinco sesiones STEAM y por qué, sus criterios de seguridad y sus fuentes |
 | [**STATUS.md**](STATUS.md) | Estado de verificación técnica, gates de comprobación, tubería de compilación y estructura interna del repositorio |
@@ -231,15 +246,16 @@ por escrito. El texto completo está en [LICENSE.md](LICENSE.md).
 | --- | --- |
 | Contenido · primer ciclo | 20 asambleas de 4 fases, una por mes del curso en cada tramo (0-2 y 2-3 años) |
 | Canciones con pulso | 10, una por mes del curso, en Recursos del Portal Docentes, con el pulso dibujado |
-| Calendario e inglés | 50 meses de calendario (5 cursos × 10, de 0-2 a 5-6 años) · 200 semanas con tres capas STEAM (**núcleo**, **Máis / Más**, **Apoio / Apoyo**) y 6 rutinas del hogar por capa · 4.000 palabras inglesas, 800 por curso · 63 colocaciones · 44 fonemas |
+| Calendario e inglés | 50 meses de calendario (5 cursos × 10, de 0-2 a 5-6 años) · 200 semanas con tres capas STEAM (**núcleo**, **Máis / Más**, **Apoio / Apoyo**) y 6 rutinas del hogar por capa · 4.256 palabras y frases inglesas (683 de 0 a 2 años, 624 de 2 a 3, 939 de 3 a 4, 1.034 de 4 a 5 y 976 de 5 a 6) · 200 escenas, una por semana · 63 colocaciones · 44 fonemas |
 | 0-2 años · núcleo de casa | 60 piezas en cinco familias (sustantivos, adjetivos, onomatopeyas unidas a su objeto, rutinas y sucesos, series básicas) ligadas al STEAM del mes |
 | Niveles, entrada y hermanos | Juego inicial de Lúa para casa (72 ítems STEAM en 6 peldaños por curso desde los 2 años) · ajuste dinámico semanal · 160 retos semanales de hermanos entre cursos vecinos |
-| Contenido · segundo ciclo | 3 asambleas matinales, una por nivel (4.º, 5.º y 6.º de Infantil), de 4 fases cada una |
+| Contenido · segundo ciclo | 30 asambleas matinales de 4 fases, una por mes en cada nivel (4.º, 5.º y 6.º de Infantil) |
 | Cuentos | 100 cuentos dialogados de tres o cuatro láminas, cada uno atado a su unidad del plan curricular, y 40 microcuentos, uno por mes desde 2-3 años, más los 200 cuentos semanales y 103 adicionales |
 | Ponte al día | Palabras de cursos o meses anteriores que dan por sabidas las asambleas y los retos de los cuentos, revisadas a mano, cada una con su gesto y su voz |
 | Cápsulas | 12: 6 de Academy para las familias y 6 de formación docente |
+| Aprender jugando | 400 actividades para casa en ocho materias: 80 por edad, ocho cada mes, de 0-2 a 5-6 años, en gallego, castellano e inglés, con la voz de lo que se le dice |
 | STEAM | 5 sesiones de ciencia, una por curso de 12 meses a 6 años, y 50 experimentos del mes, uno por mes y curso, cada uno en versión de aula y de casa |
-| Voz | 43.439 locuciones catalogadas (20.063 en inglés, 11.690 en gallego y 11.686 en castellano; 1.449 en voz de niño y 7.436 lentas), empaquetadas sin conexión en el APK |
+| Voz | 87.889 grabaciones (37.704 en inglés, 25.095 en gallego y 25.090 en castellano; 9.830 en voz de niño y 16.202 lentas), dentro de la app y sin conexión |
 | Estimulación del lenguaje y el pensamiento | 50 asombros del mes, uno por cada experimento STEAM (5 edades × 10 meses); 200 bloques de sección, las cuatro secciones de cada mes y edad; 50 juegos simbólicos graduados por edad; y 40 piezas de 2-3 a 5-6 años con su par mínimo, su progresión, el modelo del adulto y cuatro momentos de pensamiento, más 10 proyectos de 0-2 con «mira y nota» |
 | Casa | En cada uno de los 50 meses, cuatro retos semanales, la lectura del microcuento, rutinas del hogar con STEAM, un juego, qué mirar y la palabra del mes anterior; una guía de casa y una guía por edad |
 | Premios | Los del niño o de la niña (nivel, racha e insignias de Lúa) y los de la persona adulta (contadores y medallas de calendario) |
@@ -259,17 +275,19 @@ lee.
 
 ## Dónde aparece Lúa
 
-La gata es la marca, no un reclamo para el niño o la niña: **aparece para la docente
-y para la familia, nunca para captar la atención infantil**. Se pinta siempre
+La gata es la única mascota y **acompaña el juego de la persona adulta con el
+niño o la niña**: invita a empezar, celebra y anima. Se pinta siempre
 desde la misma rejilla de caracteres que rinde el icono del lanzador y el
 splash (`assets/brand/lua_*.txt`), así que no puede separarse del icono.
 
-Dentro de una actividad sale en dos sitios:
+Dentro de una actividad sale en cuatro sitios:
 
 | Dónde | Qué hace |
 | --- | --- |
 | El cierre de cada cápsula de Academy | Una frase —`luaDice` en el JSON— que convierte la idea de la cápsula en **un** gesto para hoy. Va la última, detrás de la reflexión: la cápsula se cuenta como leída al responderla, así que el premio cae primero y la gata cierra |
-| La nota para las casas | Encabeza la nota que cruza del aula al hogar, que es la única pantalla que habla de ella por su nombre |
+| La nota para las casas | Encabeza la nota que cruza del aula al hogar |
+| El camino de la semana, en Hoy | Está al lado del día que toca, junto al botón Empezar |
+| Al tocar una imagen y al terminar | Celebra cada acierto; si no lo es, anima a volver a probar, sin quitar puntos |
 
 Fuera de una actividad sale en la bienvenida, en los premios, en el calendario
 y en los créditos.
@@ -293,11 +311,12 @@ apagado ni con aviso—: un altavoz que no suena promete algo que no cumple.
 - inglés → **LJSpeech**
 
 **El inglés es un caso aparte.** No hay pantallas en inglés: lo que se graba son
-las 4.000 palabras de los cinco cursos, las órdenes TPR, la frase de cada mes
+las 4.256 palabras y frases de los cinco cursos, las órdenes TPR, la frase de cada mes
 del calendario y de cada uno de los 50 meses del trayecto, las colocaciones,
 los retos de hermanos, las piezas de la prueba inicial de Lúa, las palabras de
-ejemplo de los fonemas y, aparte, **las 4.000 palabras de uso habitual del inglés
-con su frase completa**. Las palabras y frases dirigidas al niño o a la niña en
+ejemplo de los fonemas y, aparte, **3.995 palabras de uso habitual del inglés
+con su frase completa** y la versión inglesa de las 400 actividades de Aprender
+jugando. Las palabras y frases dirigidas al niño o a la niña en
 casa, en estimulación y en 0-2 años van en **voz de niño** y en una versión
 **lenta** («Oír amodo / Oír despacio»). La persona adulta pulsa la pastilla y
 oye cómo se dice antes de decírselo al niño o a la niña. Una pastilla sin

@@ -144,7 +144,9 @@ def main() -> int:
         usado = False
         for m in re.finditer(re.escape(clave), tests):
             ventana = tests[m.start():m.start() + 1500]
-            if "tap(" in ventana:
+            # `tocar(` es el ayudante de los tests que baja hasta la clave y
+            # hace el `tap(`.
+            if "tap(" in ventana or "tocar(" in ventana:
                 usado = True
                 break
         if not usado:
