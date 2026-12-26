@@ -68,12 +68,19 @@ def tri(v, donde: str) -> dict[str, str]:
 
 def montar(curso: str, mes: int) -> list[dict]:
     ruta = FUENTES / curso / f"{mes}.json"
-    if not ruta.exists():
+    # Las que Frank aprobó van tal cual: si el mes aún no está escrito, salen
+    # solas; si está, tienen que estar en él sin una letra cambiada.
+    aprobadas = [x["actividad"] for x in leer(FUENTES / "aprobadas.json")
+                 if (x["curso"], x["mes"]) == (curso, mes)]
+    if not ruta.exists() and not aprobadas:
         return []
     pal, steam = palabras_del_mes(curso, mes), steam_del_mes(curso, mes)
-    fuente = leer(ruta)
+    fuente = leer(ruta) if ruta.exists() else aprobadas
+    for a in aprobadas:
+        if a not in fuente:
+            raise SystemExit(f"FALLO: {curso}/{mes} cambia «{a['slug']}», que Frank aprobó tal cual")
     plan = sorted((s, a) for s, a, _ in plan_del_mes(curso, mes))
-    if sorted((a["semana"], a["area"]) for a in fuente) != plan:
+    if ruta.exists() and sorted((a["semana"], a["area"]) for a in fuente) != plan:
         raise SystemExit(f"FALLO: {curso}/{mes} no sigue las semanas y áreas de docs/PLAN_400_ACTIVIDADES.md")
     nivel = CURSOS.index(curso) + 1
     out = []
