@@ -210,9 +210,9 @@ void main() {
           expect(feita(t, tarxeta), isTrue, reason: tarxeta);
         }
 
-        // Los cursos con ejemplo lo enseñan en su franja y al retomarlo.
-        expect(conActividade,
-            {'curso_2_3', 'curso_4_5', 'curso_5_6'}.contains(c) ? 2 : 0);
+        // Las 400 están escritas: en las cinco edades, cada momento del día
+        // trae su actividad.
+        expect(conActividade, 4);
         // Las mismas palabras en todas las franjas del día.
         for (final x in ids) {
           expect(x, ids.first);

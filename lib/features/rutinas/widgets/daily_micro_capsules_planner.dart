@@ -242,7 +242,12 @@ class DailyMicroCapsulesPlanner extends StatelessWidget {
             : 'STEAM del mes, palabras nuevas, repasos TPR y mini cuento';
       }
       final feito = [
-        for (final a in _actividadesDe(f)) a.actividad.titulo.resolve(language),
+        for (final a in _actividadesDe(f))
+          if (a.variacion)
+            '${isGl ? 'Outra volta a' : 'Otra vuelta a'}: '
+                '${a.actividad.titulo.resolve(language)}'
+          else
+            a.actividad.titulo.resolve(language),
       ].join(' · ');
       final curta = isGl
           ? 'Palabras do día · de 1 minuto a 1 e medio'
