@@ -1243,11 +1243,11 @@ Estado: abierta
 >   4. **Límites y vacíos de la evidencia (*gaps*):** Qué decisiones conviene validar mediante test A/B o pruebas de usabilidad observacional con familias reales.»
 Fuente: ninguna: contenido nuevo; los estudios se buscan en PubMed, Consensus y la web, y cada uno se comprueba en su ficha. De la app se leen lib/features/familias/widgets/learn_duolingo.dart (la rueda), lib/features/criancas/marcar_palabras_screen.dart (el registro) y lib/features/criancas/proba_entrada_screen.dart (la nivelación). Es una investigación: no toca la app.
 
-- [x] La respuesta contesta a las cinco preguntas con estudios y dice qué no está demostrado · evidencia: apartado 1 de docs/INVESTIGACION_GUIA_FAMILIAS.md, con lo no demostrado en «De la orden, qué falta» y en el apartado 4
-- [x] Cada estudio citado lleva autores, año, revista y DOI o PMID, comprobado en su ficha · evidencia: apartado 2 de docs/INVESTIGACION_GUIA_FAMILIAS.md, con 50 estudios enlazados; las fichas con PMID, vistas en PubMed, y el resto, por búsqueda web o en Consensus. Un metaanálisis (Steingut, Patall y Trimble, 2017) va en el texto con revista y páginas y declara que su DOI no se pudo confirmar
-- [x] Lleva la tabla de estudios clave con las cinco columnas pedidas · evidencia: tabla del apartado 2 de docs/INVESTIGACION_GUIA_FAMILIAS.md
-- [x] Lleva las reglas de la rueda (antes de tocar un día y al entrar) y la plantilla de tres bloques con los cuatro ejemplos · evidencia: apartado 3 de docs/INVESTIGACION_GUIA_FAMILIAS.md: la rueda antes de tocar, la rueda al entrar y los ejemplos a, b, c y d
-- [x] Lleva los vacíos de la evidencia y qué probar con familias · evidencia: apartado 4 de docs/INVESTIGACION_GUIA_FAMILIAS.md
+- [x] La respuesta contesta a las cinco preguntas con estudios y dice qué no está demostrado · evidencia: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 1, con lo no demostrado en «De la orden, qué falta» y en el apartado 4
+- [x] Cada estudio citado lleva autores, año, revista y DOI o PMID, comprobado en su ficha · evidencia: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 2, con 51 estudios enlazados; las fichas con PMID, vistas en PubMed, y el resto, por búsqueda web o en Consensus. Un metaanálisis (Steingut, Patall y Trimble, 2017) va en el texto con revista y páginas y declara que su DOI no se pudo confirmar
+- [x] Lleva la tabla de estudios clave con las cinco columnas pedidas · evidencia: docs/INVESTIGACION_GUIA_FAMILIAS.md, tabla del apartado 2
+- [x] Lleva las reglas de la rueda (antes de tocar un día y al entrar) y la plantilla de tres bloques con los cuatro ejemplos · evidencia: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3: la rueda antes de tocar, la rueda al entrar y los ejemplos a, b, c y d
+- [x] Lleva los vacíos de la evidencia y qué probar con familias · evidencia: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 4
 
 ## O-20261227-5 · En Aprender jugando, tocar dos veces dice el significado
 
