@@ -7,5 +7,64 @@
   {"t": "conta", "f": ["Cantas gotas hai?", "¿Cuántas gotas hay?", "How many drops?"], "l": ["Droplet"], "n": 3},
   {"t": "pinta", "f": ["Fai ti a chuvia!", "¡Haz tú la lluvia!", "Now make your own rain!"], "l": ["Rain cloud"]},
   {"t": "fai", "f": ["Agora, con auga de verdade!", "¡Ahora, con agua de verdad!", "Now with real water!"], "l": ["Catch drops"]}
+ ],
+ "o_charco_salpica": [
+  {"t": "destapa", "f": ["Que calzamos para o charco?", "¿Qué nos calzamos para el charco?", "What do we wear for puddles?"], "l": ["Rain boots"]},
+  {"t": "rasca", "f": ["Frega! Que hai no chan?", "¡Frota! ¿Qué hay en el suelo?", "Rub! What is on the ground?"], "l": ["Puddle"]},
+  {"t": "toca", "f": ["SPLASH! Cal salpica máis?", "¡SPLASH! ¿Cuál salpica más?", "SPLASH! Which one splashes more?"], "l": ["Walk", "Jump in the puddle"], "r": 1},
+  {"t": "conta", "f": ["Plic, ploc! Conta as gotas", "¡Plic, ploc! Cuenta las gotas", "Plip, plop! Count the drops!"], "l": ["Droplet"], "n": 4},
+  {"t": "clasifica", "f": ["Mollado ou seco?", "¿Mojado o seco?", "Wet or dry?"], "l": ["Puddle", "Towel", "Rain cloud", "Sun"], "c": ["Wet", "Dry"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que pos para non mollar os pés?", "¿Qué te pones para no mojarte los pies?", "What keeps your feet dry?"], "l": ["Hat", "Slippers", "Rain boots"], "r": 2},
+  {"t": "fai", "f": ["Agora, botas e a saltar!", "¡Ahora, botas y a saltar!", "Now boots on and jump!"], "l": ["Puddle jump"]}
+ ],
+ "no_charco_un_barco": [
+  {"t": "destapa", "f": ["Charco, barco! Que aparece?", "¡Charco, barco! ¿Qué aparece?", "Drip, drop! What can you see?"], "l": ["Puddle", "Boat"]},
+  {"t": "toca", "f": ["Charco... cal acaba igual?", "Charco... ¿cuál acaba igual?", "Say them aloud. Which one matches?"], "l": ["Car", "Boat", "Shoe"], "r": 1},
+  {"t": "traza", "f": ["Leva o barco polo charco", "Lleva el barco por el charco", "Sail the boat over the waves!"], "l": ["Toy boat"], "figura": "onda"},
+  {"t": "toca", "f": ["Plof! Que caeu na auga?", "¡Plof! ¿Qué cayó al agua?", "Plop! What fell in the water?"], "l": ["Feather", "Cloud", "Stone"], "r": 2},
+  {"t": "conta", "f": ["Plas! Cantas palmadas hai?", "¡Plas! ¿Cuántas palmadas hay?", "Clap! How many claps?"], "l": ["Clap"], "n": 2},
+  {"t": "parella", "f": ["Cada un onde vai?", "¿Dónde va cada uno?", "Where does each one go?"], "l": ["Boat", "Water", "Car", "Road"]},
+  {"t": "fai", "f": ["Agora, o barco e a rima!", "¡Ahora, el barco y la rima!", "Now sail it with a rhyme!"], "l": ["Toy boat"]}
+ ],
+ "o_sol_xoga_ao_agocho": [
+  {"t": "rasca", "f": ["Cucú! Quen está agochado?", "¡Cucú! ¿Quién está escondido?", "Peekaboo! Who is hiding?"], "l": ["Behind the clouds"]},
+  {"t": "toca", "f": ["Que tapa o sol?", "¿Qué tapa el sol?", "What is covering the sun?"], "l": ["Cloud", "Fish", "Shoe"], "r": 0},
+  {"t": "traza", "f": ["Fuuu! Leva a nube para alá", "¡Fuuu! Lleva la nube para allá", "Whoosh! Move the cloud along!"], "l": ["Cloud"], "figura": "recta"},
+  {"t": "destapa", "f": ["Ta, ta! Que hai detrás?", "¡Ta, ta! ¿Qué hay detrás?", "Surprise! What is behind?"], "l": ["Sun"]},
+  {"t": "toca", "f": ["De que cor é o ceo anubrado?", "¿De qué color es el cielo nublado?", "What colour is a cloudy sky?"], "l": ["Pink", "Grey", "Green"], "r": 1},
+  {"t": "conta", "f": ["Cantas nubes hai?", "¿Cuántas nubes hay?", "How many clouds are there?"], "l": ["Cloud"], "n": 3},
+  {"t": "fai", "f": ["Agora, tapade e destapade o sol!", "¡Ahora, tapad y destapad el sol!", "Now hide and find the sun!"], "l": ["Look out of the window"]}
+ ],
+ "dous_guantes_duas_mans": [
+  {"t": "mira", "f": ["Brrr, que frío nas mans!", "¡Brrr, qué frío en las manos!", "Brrr, my hands are cold!"], "l": ["Hands"]},
+  {"t": "toca", "f": ["Que pos nas mans?", "¿Qué te pones en las manos?", "What goes on your hands?"], "l": ["Boots", "Gloves", "Hat"], "r": 1},
+  {"t": "parella", "f": ["Cada un co seu igual", "Cada uno con su igual", "Find the matching pairs!"], "l": ["Glove", "Glove", "Sock", "Sock"]},
+  {"t": "conta", "f": ["Un guante, dous! Tócaos", "¡Un guante, dos! Tócalos", "One glove, two! Touch them!"], "l": ["Glove"], "n": 2},
+  {"t": "clasifica", "f": ["Para as mans ou para os pés?", "¿Para las manos o para los pies?", "For hands or for feet?"], "l": ["Glove", "Sock", "Shoe", "Mittens"], "c": ["Hands", "Feet"], "v": [0, 1, 1, 0]},
+  {"t": "fai", "f": ["Agora, poñede os guantes!", "¡Ahora, poneos los guantes!", "Now put your gloves on!"], "l": ["Gloves"]}
+ ],
+ "a_calor_no_abrigo": [
+  {"t": "destapa", "f": ["Que roupa hai aquí?", "¿Qué ropa hay aquí?", "What clothes are here?"], "l": ["T-shirt", "Jumper", "Coat"]},
+  {"t": "ordena", "f": ["Que pos primeiro? E despois?", "¿Qué te pones primero? ¿Y después?", "What goes on first, then next?"], "l": ["T-shirt", "Jumper", "Coat"]},
+  {"t": "toca", "f": ["Por onde metes o brazo?", "¿Por dónde metes el brazo?", "Where does your arm go?"], "l": ["Hat", "Sleeve", "Boots"], "r": 1},
+  {"t": "traza", "f": ["Ziiip! Sube a cremalleira", "¡Ziiip! Sube la cremallera", "Zip! Pull it up!"], "l": [], "figura": "costa"},
+  {"t": "toca", "f": ["Que che garda o calorciño?", "¿Qué te guarda el calorcito?", "What keeps you warm?"], "l": ["Coat", "Ice cream", "Spoon"], "r": 0},
+  {"t": "fai", "f": ["Agora, abrigo e cremalleira!", "¡Ahora, abrigo y cremallera!", "Now coat on and zip up!"], "l": ["Zip your coat"]}
+ ],
+ "o_conto_da_casa": [
+  {"t": "destapa", "f": ["Shhh! Que hai no recuncho?", "¡Shhh! ¿Qué hay en el rincón?", "Shhh! What is in the corner?"], "l": ["Cushion", "Story"]},
+  {"t": "toca", "f": ["Quen conta contos vellos?", "¿Quién cuenta cuentos antiguos?", "Who tells old stories?"], "l": ["Ball", "Grandma", "Shoe"], "r": 1},
+  {"t": "ordena", "f": ["Baño, pixama e a durmir", "Baño, pijama y a dormir", "Bath, pyjamas, then sleep"], "l": ["Bath", "Pajamas", "Sleep"]},
+  {"t": "toca", "f": ["Auuu! Quen é o lobo?", "¡Auuu! ¿Quién es el lobo?", "Aroo! Who is the wolf?"], "l": ["Cat", "Duck", "Wolf"], "r": 2},
+  {"t": "traza", "f": ["Leva o lobo ata a casa", "Lleva el lobo hasta la casa", "Take the wolf to the house!"], "l": ["Wolf", "House"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, un conto sen libro!", "¡Ahora, un cuento sin libro!", "Now tell a story, no book!"], "l": ["Cushion"]}
+ ],
+ "gorros_do_frio": [
+  {"t": "destapa", "f": ["Cucú! Que gorros hai?", "¡Cucú! ¿Qué gorros hay?", "Peekaboo! Which hats are here?"], "l": ["Hat", "Sun hat", "Rain hat"]},
+  {"t": "toca", "f": ["Cal é para un día de neve?", "¿Cuál es para un día de nieve?", "Which hat is for a snowy day?"], "l": ["Sun hat", "Hat", "Hard hat"], "r": 1},
+  {"t": "toca", "f": ["Cal tapa ben as orellas?", "¿Cuál tapa bien las orejas?", "Which one covers your ears?"], "l": ["Earmuffs", "Shoe", "Gloves"], "r": 0},
+  {"t": "clasifica", "f": ["É para a neve ou para o sol?", "¿Es para la nieve o para el sol?", "For snow or for sunshine?"], "l": ["Scarf", "Sun hat", "Mittens", "Swimsuit"], "c": ["Snow", "Sunny"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cantas orellas tes? Tócaas!", "¿Cuántas orejas tienes? ¡Tócalas!", "How many ears have you got?"], "l": ["Ears"], "n": 2},
+  {"t": "fai", "f": ["Agora, gorros diante do espello!", "¡Ahora, gorros delante del espejo!", "Now try hats at the mirror!"], "l": ["Mirror"]}
  ]
 }

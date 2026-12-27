@@ -1,0 +1,73 @@
+{
+ "caza_de_circulos": [
+  {"t": "destapa", "f": ["Cucú! Que cousa redonda hai?", "¡Cucú! ¿Qué cosa redonda hay?", "Peekaboo! What round thing is here?"], "l": ["Plate"]},
+  {"t": "traza", "f": ["Pasa o dedo polo bordo!", "¡Pasa el dedo por el borde!", "Run your finger round it!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Cal é redondo?", "¿Cuál es redondo?", "Which one is round?"], "l": ["Box", "Wheel", "Triangle"], "r": 1},
+  {"t": "clasifica", "f": ["Redondo ou con esquinas?", "¿Redondo o con esquinas?", "Round or with corners?"], "l": ["Plate", "Box", "Ball", "Book"], "c": ["Circle", "Square"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Pom! Cantas pelotas cazaches?", "¡Pom! ¿Cuántas pelotas has cazado?", "How many balls did you catch?"], "l": ["Ball"], "n": 4},
+  {"t": "fai", "f": ["Agora, a cazar redondos!", "¡Ahora, a cazar cosas redondas!", "Now hunt for round things!"], "l": ["Basket"]}
+ ],
+ "a_lua_cambia": [
+  {"t": "rasca", "f": ["Frega! Quen brilla de noite?", "¡Frota! ¿Quién brilla de noche?", "Rub! Who shines at night?"], "l": ["Moon"]},
+  {"t": "toca", "f": ["Cal é a Lúa fina?", "¿Cuál es la Luna finita?", "Which is the thin Moon?"], "l": ["Sun", "Moon", "Crescent moon"], "r": 2},
+  {"t": "parella", "f": ["Cada Lúa coa súa forma", "Cada Luna con su forma", "Match the Moons with shapes!"], "l": ["Moon", "Plate", "Crescent moon", "Banana"]},
+  {"t": "traza", "f": ["Debuxa a Lúa no ceo", "Dibuja la Luna en el cielo", "Draw a curve in the sky!"], "l": [], "figura": "arco"},
+  {"t": "destapa", "f": ["Que hai no ceo de noite?", "¿Qué hay en el cielo de noche?", "What is in the night sky?"], "l": ["Star", "Crescent moon", "Cloud"]},
+  {"t": "toca", "f": ["De onde miramos a Lúa?", "¿Desde dónde miramos la Luna?", "Where can we watch the Moon?"], "l": ["Window", "Box", "Bath"], "r": 0},
+  {"t": "fai", "f": ["Agora, buscade a Lúa na fiestra!", "¡Ahora, buscad la Luna en la ventana!", "Now find the Moon from the window!"], "l": ["Moon"]}
+ ],
+ "a_cara_do_limon": [
+  {"t": "rasca", "f": ["Frega! Que froita é?", "¡Frota! ¿Qué fruta es?", "Rub! Which fruit is it?"], "l": ["Lemon"]},
+  {"t": "toca", "f": ["Ai! Cal é acedo?", "¡Ay! ¿Cuál es ácido?", "Ooh! Which one is sour?"], "l": ["Bread", "Lemon", "Cheese"], "r": 1},
+  {"t": "toca", "f": ["Con que probas o sabor?", "¿Con qué pruebas el sabor?", "What do you taste with?"], "l": ["Tongue", "Ears", "Feet"], "r": 0},
+  {"t": "toca", "f": ["Quen pon cara de acedo?", "¿Quién pone cara de ácido?", "Which face is sour?"], "l": ["Sleep", "Eat", "Sour"], "r": 2},
+  {"t": "parella", "f": ["Lingua ou nariz? Cada un co seu", "¿Lengua o nariz? Cada uno con lo suyo", "Tongue or nose? Match them!"], "l": ["Tongue", "Strawberry", "Nose", "Flower"]},
+  {"t": "conta", "f": ["Cantos amorodos hai?", "¿Cuántas fresas hay?", "How many strawberries?"], "l": ["Strawberry"], "n": 3},
+  {"t": "fai", "f": ["Agora, cheirade o limón!", "¡Ahora, oled el limón!", "Now smell a lemon!"], "l": ["Lemon"]}
+ ],
+ "a_viaxe_da_laranxa": [
+  {"t": "destapa", "f": ["Que froitas viaxan?", "¿Qué frutas viajan?", "Which fruits go travelling?"], "l": ["Orange", "Coconut"]},
+  {"t": "toca", "f": ["Onde medra o coco?", "¿Dónde crece el coco?", "Where does a coconut grow?"], "l": ["Bed", "Palm tree", "Bath"], "r": 1},
+  {"t": "traza", "f": ["Chof! O coco vai polo mar", "¡Chof! El coco va por el mar", "Splash! The coconut floats away!"], "l": ["Coconut"], "figura": "onda"},
+  {"t": "toca", "f": ["Cal é duro e con pelos?", "¿Cuál es duro y con pelos?", "Which one is hard and hairy?"], "l": ["Coconut", "Banana", "Tomato"], "r": 0},
+  {"t": "parella", "f": ["Cada froita coa súa árbore", "Cada fruta con su árbol", "Each fruit and its tree!"], "l": ["Coconut", "Palm tree", "Apple", "Tree"]},
+  {"t": "conta", "f": ["Cantos cocos hai na praia?", "¿Cuántos cocos hay en la playa?", "How many coconuts on the beach?"], "l": ["Coconut"], "n": 3},
+  {"t": "fai", "f": ["Agora, facede rodar a laranxa!", "¡Ahora, haced rodar la naranja!", "Now roll an orange!"], "l": ["Roll"]}
+ ],
+ "bota_ou_non_bota": [
+  {"t": "destapa", "f": ["Boing! Que imos tirar?", "¡Boing! ¿Qué vamos a tirar?", "Boing! What shall we drop?"], "l": ["Red ball", "Cushion"]},
+  {"t": "toca", "f": ["Boing, boing! Cal bota?", "¡Boing, boing! ¿Cuál bota?", "Boing, boing! Which one bounces?"], "l": ["Cushion", "Sock", "Ball"], "r": 2},
+  {"t": "toca", "f": ["Plof! Cal queda esmagado?", "¡Plof! ¿Cuál se queda aplastado?", "Plop! Which one stays flat?"], "l": ["Cushion", "Ball", "Red ball"], "r": 0},
+  {"t": "clasifica", "f": ["Bota ou non bota?", "¿Bota o no bota?", "Does it bounce or not?"], "l": ["Red ball", "Cushion", "Sock", "Ball"], "c": ["Bounce", "Lie still"], "v": [0, 1, 1, 0]},
+  {"t": "conta", "f": ["Cantas pelotas vermellas hai?", "¿Cuántas pelotas rojas hay?", "How many red balls are there?"], "l": ["Red ball"], "n": 3},
+  {"t": "traza", "f": ["Bota, bota co dedo!", "¡Bota, bota con el dedo!", "Bounce it with your finger!"], "l": ["Ball"], "figura": "salto"},
+  {"t": "fai", "f": ["Agora, a probar que bota!", "¡Ahora, a probar qué bota!", "Now test what bounces!"], "l": ["Catch"]}
+ ],
+ "a_primeira_aldea": [
+  {"t": "destapa", "f": ["Toc, toc! Con que facemos a casa?", "¡Toc, toc! ¿Con qué hacemos la casa?", "Knock, knock! What can we build with?"], "l": ["Wooden block", "Stone"]},
+  {"t": "ordena", "f": ["Un bloque, unha torre e pumba!", "Un bloque, una torre y ¡pumba!", "A block, a tower, a crash!"], "l": ["Block", "Tall tower", "Knock down"]},
+  {"t": "toca", "f": ["Cal é unha casa de palla?", "¿Cuál es una casa de paja?", "Which house is made of straw?"], "l": ["Brick house", "Straw house", "Tower"], "r": 1},
+  {"t": "parella", "f": ["Cada casa co seu material", "Cada casa con su material", "Each house and its stuff!"], "l": ["Brick house", "Clay", "Straw house", "Wheat"]},
+  {"t": "toca", "f": ["Quen vai vivir na casa?", "¿Quién va a vivir en la casa?", "Who will live inside?"], "l": ["Fish", "Cloud", "Teddy"], "r": 2},
+  {"t": "conta", "f": ["Cantos bloques apilas?", "¿Cuántos bloques apilas?", "How many blocks can you stack?"], "l": ["Block"], "n": 4},
+  {"t": "fai", "f": ["Agora, facede unha casa de bloques!", "¡Ahora, haced una casa de bloques!", "Now build a house with blocks!"], "l": ["Blocks"]}
+ ],
+ "to_ma_te": [
+  {"t": "rasca", "f": ["Frega! Que é vermello?", "¡Frota! ¿Qué es rojo?", "Rub! What is red?"], "l": ["Tomato"]},
+  {"t": "conta", "f": ["To-ma-te! Toca as palmadas", "¡To-ma-te! Toca las palmadas", "To-ma-to! Touch the claps!"], "l": ["Clap"], "n": 3},
+  {"t": "conta", "f": ["Sol! Cantas palmadas?", "¡Sol! ¿Cuántas palmadas?", "Sun! How many claps?"], "l": ["Clap"], "n": 1},
+  {"t": "toca", "f": ["Cal ten tres palmadas?", "¿Cuál tiene tres palmadas?", "Which one has three claps?"], "l": ["Sun", "Tomato", "Bread"], "r": 1},
+  {"t": "parella", "f": ["De onde vén cada zume?", "¿De dónde sale cada zumo?", "Where does each drink come from?"], "l": ["Juice", "Orange", "Milk", "Cow"]},
+  {"t": "toca", "f": ["Glu, glu! Onde bebes o zume?", "¡Glu, glu! ¿Dónde bebes el zumo?", "Glug! What do you drink from?"], "l": ["Shoe", "Cup", "Box"], "r": 1},
+  {"t": "fai", "f": ["Agora, to-ma-te con palmas!", "¡Ahora, to-ma-te con palmas!", "Now clap to-ma-to!"], "l": ["Clap"]}
+ ],
+ "o_camino_de_toalla": [
+  {"t": "destapa", "f": ["Cucú! Que vai no chan?", "¡Cucú! ¿Qué hay en el suelo?", "Peekaboo! What is on the floor?"], "l": ["Towel"]},
+  {"t": "traza", "f": ["Sss! Segue as curvas", "¡Sss! Sigue las curvas", "Sss! Follow the bends!"], "l": [], "figura": "onda"},
+  {"t": "traza", "f": ["Leva o pé ata o mantel", "Lleva el pie hasta el mantel", "Walk your feet to the mat!"], "l": ["Feet", "Lunch mat"], "figura": "camino"},
+  {"t": "toca", "f": ["Onde pisamos descalzos?", "¿Dónde pisamos descalzos?", "Where can bare feet walk?"], "l": ["Towel", "Pot", "Cup"], "r": 0},
+  {"t": "toca", "f": ["Que pos no mantel?", "¿Qué pones en el mantel?", "What goes on a lunch mat?"], "l": ["Shoe", "Plate", "Ball"], "r": 1},
+  {"t": "pinta", "f": ["Fai o teu camiño!", "¡Haz tu camino!", "Make your own path!"], "l": []},
+  {"t": "fai", "f": ["Agora, camiñade pola toalla!", "¡Ahora, caminad por la toalla!", "Now walk the towel path!"], "l": ["Keep to the path"]}
+ ]
+}

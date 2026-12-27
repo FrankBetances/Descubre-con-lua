@@ -1,0 +1,70 @@
+{
+ "o_corazon_a_saltos": [
+  {"t": "destapa", "f": ["Quen chimpa na alfombra?", "¿Quién salta en la alfombra?", "Who is jumping on the mat?"], "l": ["Jump"]},
+  {"t": "toca", "f": ["Que fai pum, pum no peito?", "¿Qué hace pum, pum en el pecho?", "What goes boom, boom inside?"], "l": ["Shoe", "Heart", "Spoon"], "r": 1},
+  {"t": "conta", "f": ["Pum, pum, pum! Cóntaos", "¡Pum, pum, pum! Cuéntalos", "Boom, boom, boom! Count them!"], "l": ["Heart"], "n": 3},
+  {"t": "toca", "f": ["Quen ten o corazón a toda presa?", "¿Quién tiene el corazón a toda prisa?", "Whose heart is beating fast?"], "l": ["Sleep", "Rest", "Jump"], "r": 2},
+  {"t": "clasifica", "f": ["Móvese moito ou descansa?", "¿Se mueve mucho o descansa?", "Moving a lot or resting?"], "l": ["Run", "Sleep", "Dance", "Rest"], "c": ["Jump", "Bed"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, chimpade e escoitade o peito!", "¡Ahora, saltad y escuchad el pecho!", "Now jump and feel your hearts!"], "l": ["Feel your heartbeat"]}
+ ],
+ "arriba_abaixo_arriba": [
+  {"t": "mira", "f": ["O oso quere xogar!", "¡El oso quiere jugar!", "Bear wants to play!"], "l": ["Bear"]},
+  {"t": "toca", "f": ["O oso vai arriba. Cal é?", "El oso va arriba. ¿Cuál es?", "Bear goes up. Which one?"], "l": ["Up", "Down", "Sleep"], "r": 0},
+  {"t": "toca", "f": ["E agora, abaixo!", "¡Y ahora, abajo!", "And now, down!"], "l": ["Jump", "Down", "Up"], "r": 1},
+  {"t": "traza", "f": ["Arriba, abaixo, arriba!", "¡Arriba, abajo, arriba!", "Up, down, up!"], "l": [], "figura": "montes"},
+  {"t": "toca", "f": ["Arriba, abaixo, arriba... e logo?", "Arriba, abajo, arriba... ¿y luego?", "Up, down, up. What comes next?"], "l": ["Eat", "Up", "Down"], "r": 2},
+  {"t": "conta", "f": ["Cantos osos dobran os xeonllos?", "¿Cuántos osos doblan las rodillas?", "How many bears will bend?"], "l": ["Bear"], "n": 3},
+  {"t": "fai", "f": ["Agora, arriba e abaixo co oso!", "¡Ahora, arriba y abajo con el oso!", "Now go up and down with Teddy!"], "l": ["Teddy"]}
+ ],
+ "garabatos_que_xiran": [
+  {"t": "destapa", "f": ["Sorpresa! Que hai na bandexa?", "¡Sorpresa! ¿Qué hay en la bandeja?", "Surprise! What is on the tray?"], "l": ["Yoghurt"]},
+  {"t": "traza", "f": ["Fiuuu! Unha volta grande", "¡Fiuuu! Una vuelta grande", "Whee! One big round!"], "l": [], "figura": "circulo"},
+  {"t": "traza", "f": ["Voltas e voltas cara ao medio", "Vueltas y vueltas hacia el centro", "Round and round to the middle!"], "l": [], "figura": "espiral"},
+  {"t": "toca", "f": ["Cal dá voltas como o teu dedo?", "¿Cuál da vueltas como tu dedo?", "Which one goes round?"], "l": ["Box", "Wheel", "Book"], "r": 1},
+  {"t": "toca", "f": ["Con que limpas a bandexa?", "¿Con qué limpias la bandeja?", "What do you wipe it with?"], "l": ["Face cloth", "Banana", "Shoe"], "r": 0},
+  {"t": "pinta", "f": ["Fai os teus redondos!", "¡Haz tus redondeles!", "Make your own rounds!"], "l": ["Spiral"]},
+  {"t": "fai", "f": ["Agora, voltas no iogur!", "¡Ahora, vueltas en el yogur!", "Now swirl in the yoghurt!"], "l": ["Yoghurt"]}
+ ],
+ "a_roda": [
+  {"t": "rasca", "f": ["Frega! Que aparece?", "¡Frota! ¿Qué aparece?", "Rub! What can you see?"], "l": ["Wheel"]},
+  {"t": "toca", "f": ["Cal xira e xira?", "¿Cuál gira y gira?", "Which one turns round and round?"], "l": ["Cushion", "Box", "Wheel"], "r": 2},
+  {"t": "conta", "f": ["Brum! Cantas rodas hai?", "¡Brum! ¿Cuántas ruedas hay?", "Vroom! How many wheels?"], "l": ["Wheel"], "n": 4},
+  {"t": "clasifica", "f": ["Ten rodas ou non?", "¿Tiene ruedas o no?", "Wheels or no wheels?"], "l": ["Car", "Teddy", "Cushion", "Bike"], "c": ["Wheel", "Box"], "v": [0, 1, 1, 0]},
+  {"t": "traza", "f": ["Leva o coche ata a casa", "Lleva el coche hasta casa", "Drive the car home!"], "l": ["Car", "House"], "figura": "recta"},
+  {"t": "toca", "f": ["Cal vai rodando pola rúa?", "¿Cuál va rodando por la calle?", "Which one rolls down the street?"], "l": ["Cushion", "Pram", "Box"], "r": 1},
+  {"t": "fai", "f": ["Agora, a caixa ao carriño!", "¡Ahora, la caja al carrito!", "Now put the box on wheels!"], "l": ["Cardboard box"]}
+ ],
+ "correr_e_frear": [
+  {"t": "destapa", "f": ["Cucú! Quen vén a présa?", "¡Cucú! ¿Quién viene deprisa?", "Peekaboo! Who is rushing by?"], "l": ["Run"]},
+  {"t": "traza", "f": ["Corre ata o coxín e... para!", "Corre hasta el cojín y... ¡para!", "Run to the cushion and stop!"], "l": ["Run", "Cushion"], "figura": "recta"},
+  {"t": "toca", "f": ["Cal di: quieto aí?", "¿Cuál dice: quieto ahí?", "Which one says stop?"], "l": ["Run", "Stop", "Jump"], "r": 1},
+  {"t": "toca", "f": ["Cal para antes, andar ou correr?", "¿Cuál para antes, andar o correr?", "Which one can stop sooner?"], "l": ["Walk", "Run"], "r": 0},
+  {"t": "clasifica", "f": ["Móvese ou está quieto?", "¿Se mueve o está quieto?", "Moving or still?"], "l": ["Jump", "Sleep", "Dance", "Rest"], "c": ["Run", "Sit"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, a correr e a frear!", "¡Ahora, a correr y a frenar!", "Now run and stop!"], "l": ["Stop and go"]}
+ ],
+ "a_serpe_fai_sss": [
+  {"t": "rasca", "f": ["Sss! Quen se agocha?", "¡Sss! ¿Quién se esconde?", "Sss! Who is hiding?"], "l": ["Snake"]},
+  {"t": "traza", "f": ["Sssss! Segue a serpe", "¡Sssss! Sigue a la serpiente", "Sssss! Follow the snake!"], "l": ["Snake"], "figura": "onda"},
+  {"t": "toca", "f": ["Quen fai sss?", "¿Quién hace sss?", "Who goes sss?"], "l": ["Cow", "Duck", "Snake"], "r": 2},
+  {"t": "conta", "f": ["Sss, sss! Cantas serpes hai?", "¡Sss, sss! ¿Cuántas serpientes hay?", "Sss, sss! How many snakes?"], "l": ["Snake"], "n": 3},
+  {"t": "toca", "f": ["Sssss! Todos quietos. Cal é?", "¡Sssss! Todos quietos. ¿Cuál es?", "Sssss! Freeze! Which one?"], "l": ["Stop", "Run", "Jump"], "r": 0},
+  {"t": "fai", "f": ["Agora, facede de serpe!", "¡Ahora, haced de serpiente!", "Now play snakes and freeze!"], "l": ["Snake"]}
+ ],
+ "a_volta_da_terra": [
+  {"t": "rasca", "f": ["Frega! Quen brilla aí?", "¡Frota! ¿Quién brilla ahí?", "Rub! Who is shining?"], "l": ["Sun"]},
+  {"t": "traza", "f": ["Dá unha volta amodiño", "Da una vuelta despacito", "Go round very slowly!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "toca", "f": ["Cal xira como ti?", "¿Cuál gira como tú?", "Which one spins like you?"], "l": ["Chair", "Spinning top", "Box"], "r": 1},
+  {"t": "toca", "f": ["De día, quen está no ceo?", "De día, ¿quién está en el cielo?", "Who is up in daytime?"], "l": ["Sun", "Fish", "Teddy"], "r": 0},
+  {"t": "destapa", "f": ["Que hai no ceo?", "¿Qué hay en el cielo?", "What is in the sky?"], "l": ["Sun", "Moon", "Star"]},
+  {"t": "fai", "f": ["Agora, xirade amodiño!", "¡Ahora, girad despacito!", "Now spin round slowly!"], "l": ["Spin like the Earth"]}
+ ],
+ "punta_tacon_roda": [
+  {"t": "destapa", "f": ["Ran, ran! Que soa na festa?", "¡Ran, ran! ¿Qué suena en la fiesta?", "Listen! What plays at the party?"], "l": ["Bagpipes", "Tambourine"]},
+  {"t": "toca", "f": ["Que pos no pé para bailar?", "¿Qué te pones en el pie para bailar?", "What goes on your dancing feet?"], "l": ["Hat", "Gloves", "Shoe"], "r": 2},
+  {"t": "conta", "f": ["Pom! Toca os pisóns", "¡Pom! Toca los pisotones", "Stomp! Touch them all!"], "l": ["Stamp"], "n": 3},
+  {"t": "parella", "f": ["Cada cousa coa súa parte", "Cada cosa con su parte", "Match each one!"], "l": ["Shoe", "Feet", "Clap", "Hands"]},
+  {"t": "traza", "f": ["Xira, xira no corro!", "¡Gira, gira en el corro!", "Round we go in a ring!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Como se fai o corro?", "¿Cómo se hace el corro?", "How do we make a ring?"], "l": ["Sleep", "Hold hands", "Eat"], "r": 1},
+  {"t": "fai", "f": ["Agora, punta, tacón e a bailar!", "¡Ahora, punta, tacón y a bailar!", "Now toe, heel and dance!"], "l": ["Dance"]}
+ ]
+}

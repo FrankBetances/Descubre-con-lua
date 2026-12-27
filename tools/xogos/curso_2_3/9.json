@@ -1,0 +1,72 @@
+{
+ "cada_mochila_no_seu_gancho": [
+  {"t": "destapa", "f": ["Toc, toc! Quen está aí?", "¡Toc, toc! ¿Quién está ahí?", "Knock, knock! Who is there?"], "l": ["Backpack"]},
+  {"t": "toca", "f": ["Onde se colga a mochila?", "¿Dónde se cuelga la mochila?", "Where does the backpack hang?"], "l": ["Bed", "Coat hook", "Bath"], "r": 1},
+  {"t": "traza", "f": ["Leva a mochila ao seu gancho!", "¡Lleva la mochila a su gancho!", "Take the backpack to its hook!"], "l": ["Backpack", "Coat hook"], "figura": "recta"},
+  {"t": "conta", "f": ["Cantos colgadoiros hai?", "¿Cuántos percheros hay?", "How many hooks can you see?"], "l": ["Coat hook"], "n": 3},
+  {"t": "conta", "f": ["E mochilas? Tócaas!", "¿Y mochilas? ¡Tócalas!", "And backpacks? Touch them!"], "l": ["Backpack"], "n": 2},
+  {"t": "toca", "f": ["Sobra un gancho! Que colgamos?", "¡Sobra un gancho! ¿Qué colgamos?", "A spare hook! What can we hang?"], "l": ["Coat", "Fish", "Cake"], "r": 0},
+  {"t": "fai", "f": ["Agora, cada mochila ao seu gancho!", "¡Ahora, cada mochila a su gancho!", "Now hang up your bags!"], "l": ["Hang up"]}
+ ],
+ "o_meu_nome_en_palmas": [
+  {"t": "destapa", "f": ["Cucú! Que amigos veñen?", "¡Cucú! ¿Qué amigos vienen?", "Peekaboo! Which friends are coming?"], "l": ["Robot", "Tomato", "Sun"]},
+  {"t": "toca", "f": ["Como saúdas ao robot?", "¿Cómo saludas al robot?", "How do you greet the robot?"], "l": ["Sleep", "Eat", "Say hello"], "r": 2},
+  {"t": "conta", "f": ["Ro-bot! Toca as palmadas", "¡Ro-bot! Toca las palmadas", "Ro-bot! Touch the claps!"], "l": ["Clap"], "n": 2},
+  {"t": "conta", "f": ["To-ma-te! Cantas palmadas?", "¡To-ma-te! ¿Cuántas palmadas?", "To-ma-to! How many claps?"], "l": ["Clap"], "n": 3},
+  {"t": "conta", "f": ["Sol! Só unha, ou máis?", "¡Sol! ¿Solo una, o más?", "Sun! Just one clap, or more?"], "l": ["Clap"], "n": 1},
+  {"t": "toca", "f": ["Cal ten o nome máis longo?", "¿Cuál tiene el nombre más largo?", "Which one has the longest name?"], "l": ["Tomato", "Sun", "Robot"], "r": 0},
+  {"t": "fai", "f": ["Agora, o teu nome con palmas!", "¡Ahora, tu nombre con palmas!", "Now clap your own name!"], "l": ["Clap"]}
+ ],
+ "quen_nada_na_baneira": [
+  {"t": "rasca", "f": ["Cuac! Quen está no baño?", "¡Cuac! ¿Quién está en el baño?", "Quack! Who is in the bath?"], "l": ["Rubber duck"]},
+  {"t": "traza", "f": ["Leva o pato polas ondas", "Lleva el pato por las olas", "Take the duck over the waves!"], "l": ["Rubber duck"], "figura": "onda"},
+  {"t": "toca", "f": ["Plof! Cal vai ao fondo?", "¡Plof! ¿Cuál se va al fondo?", "Plop! Which one sinks?"], "l": ["Rubber duck", "Spoon", "Ball"], "r": 1},
+  {"t": "clasifica", "f": ["Arriba ou abaixo da auga?", "¿Arriba o debajo del agua?", "On top or under the water?"], "l": ["Rubber duck", "Spoon", "Key", "Ball"], "c": ["Float", "Sink down"], "v": [0, 1, 1, 0]},
+  {"t": "toca", "f": ["Empurras o pato e... pop! Onde vai?", "Empujas el pato y... ¡pop! ¿Adónde va?", "Push the duck down. Pop! Where now?"], "l": ["Up", "Down", "Sleep"], "r": 0},
+  {"t": "fai", "f": ["Agora, ao baño a xogar!", "¡Ahora, al baño a jugar!", "Now play in the bath!"], "l": ["Bath toy"]}
+ ],
+ "garabato_xigante": [
+  {"t": "destapa", "f": ["Que hai para pintar?", "¿Qué hay para pintar?", "What can we draw with?"], "l": ["Crayon", "Paper"]},
+  {"t": "toca", "f": ["Con que pintas no papel?", "¿Con qué pintas en el papel?", "What do you draw with?"], "l": ["Crayon", "Sock", "Banana"], "r": 0},
+  {"t": "traza", "f": ["Fiuuu! Voltas e máis voltas", "¡Fiuuu! Vueltas y más vueltas", "Whee! Round and round!"], "l": [], "figura": "lazos"},
+  {"t": "traza", "f": ["Toc, toc! Raias de arriba abaixo", "¡Toc, toc! Rayas de arriba abajo", "Tap, tap! Lines going down!"], "l": [], "figura": "chuvia"},
+  {"t": "toca", "f": ["Cal é redondo coma unha volta?", "¿Cuál es redondo como una vuelta?", "Which one is round?"], "l": ["Box", "Book", "Ball"], "r": 2},
+  {"t": "pinta", "f": ["O teu garabato xigante!", "¡Tu garabato gigante!", "Your giant scribble!"], "l": []},
+  {"t": "fai", "f": ["Agora, ceras e papel no chan!", "¡Ahora, ceras y papel en el suelo!", "Now crayons and paper on the floor!"], "l": ["Crayon"]}
+ ],
+ "dedos_que_collen": [
+  {"t": "mira", "f": ["Os bloques están polo chan!", "¡Los bloques están por el suelo!", "Blocks all over the floor!"], "l": ["Blocks"]},
+  {"t": "toca", "f": ["Con que os colles?", "¿Con qué los coges?", "What do you grab them with?"], "l": ["Nose", "Hands", "Ears"], "r": 1},
+  {"t": "traza", "f": ["Leva o bloque ata a caixa", "Lleva el bloque hasta la caja", "Carry the block to the box!"], "l": ["Block", "Box"], "figura": "salto"},
+  {"t": "conta", "f": ["Clonc! Cantos hai na caixa?", "¡Clonc! ¿Cuántos hay en la caja?", "Clunk! How many are inside?"], "l": ["Block"], "n": 3},
+  {"t": "parella", "f": ["Cada cousa coa súa parte", "Cada cosa con su parte", "Match each one!"], "l": ["Hands", "Block", "Feet", "Shoe"]},
+  {"t": "toca", "f": ["Abres a man. Que fas?", "Abres la mano. ¿Qué haces?", "You open your hand. What happens?"], "l": ["Sleep", "Eat", "Let go"], "r": 2},
+  {"t": "fai", "f": ["Agora, todo á caixa!", "¡Ahora, todo a la caja!", "Now put it all away!"], "l": ["Put away"]}
+ ],
+ "o_dia_vaise_a_durmir": [
+  {"t": "traza", "f": ["Baixa o sol polo ceo", "Baja el sol por el cielo", "Bring the sun down the sky!"], "l": ["Sun", "Night"], "figura": "arco"},
+  {"t": "toca", "f": ["Que sae de noite no ceo?", "¿Qué sale de noche en el cielo?", "What comes out at night?"], "l": ["Fish", "Moon", "Car"], "r": 1},
+  {"t": "rasca", "f": ["Quen asoma no ceo escuro?", "¿Quién asoma en el cielo oscuro?", "Who peeps out in the dark?"], "l": ["Crescent moon"]},
+  {"t": "toca", "f": ["Onde gardas os xoguetes?", "¿Dónde guardas los juguetes?", "Where do the toys go?"], "l": ["Toy box", "Bath", "Pot"], "r": 0},
+  {"t": "conta", "f": ["Cantos osiños van durmir?", "¿Cuántos ositos van a dormir?", "How many teddies go to sleep?"], "l": ["Teddy"], "n": 3},
+  {"t": "destapa", "f": ["Shhh! Que hai de noite?", "¡Shhh! ¿Qué hay de noche?", "Shhh! What is there at night?"], "l": ["Star", "Moon", "Bed"]},
+  {"t": "fai", "f": ["Agora, recollemos e boas noites!", "¡Ahora, recogemos y buenas noches!", "Now tidy up and say goodnight!"], "l": ["Tidy up"]}
+ ],
+ "cando_eramos_bebes": [
+  {"t": "destapa", "f": ["Gu, gu! Quen está aí?", "¡Gu, gu! ¿Quién está ahí?", "Goo, goo! Who is there?"], "l": ["Baby"]},
+  {"t": "toca", "f": ["Cal é o bebé?", "¿Cuál es el bebé?", "Which one is the baby?"], "l": ["Grandpa", "Baby", "Boy"], "r": 1},
+  {"t": "ordena", "f": ["Bebé, neno e avó!", "¡Bebé, niño y abuelo!", "Baby, boy and then grandpa!"], "l": ["Baby", "Boy", "Grandpa"]},
+  {"t": "toca", "f": ["Que leva o bebé na boca?", "¿Qué lleva el bebé en la boca?", "What goes in the baby's mouth?"], "l": ["Dummy", "Shoe", "Ball"], "r": 0},
+  {"t": "parella", "f": ["Cada un coa súa cousa", "Cada uno con su cosa", "Match each one with a thing!"], "l": ["Baby", "Rattle", "Grandpa", "Walking stick"]},
+  {"t": "toca", "f": ["Onde gardamos as fotos?", "¿Dónde guardamos las fotos?", "Where do we keep the photos?"], "l": ["Pot", "Photo album", "Bath"], "r": 1},
+  {"t": "fai", "f": ["Agora, mirade fotos de bebé!", "¡Ahora, mirad fotos de bebé!", "Now look at baby photos!"], "l": ["Baby photo"]}
+ ],
+ "ola_hola_hi": [
+  {"t": "destapa", "f": ["Cucú! Quen ven saudar?", "¡Cucú! ¿Quién viene a saludar?", "Peekaboo! Who says hi?"], "l": ["Bear"]},
+  {"t": "toca", "f": ["Con que dis ola de lonxe?", "¿Con qué dices hola de lejos?", "What do you wave with?"], "l": ["Feet", "Nose", "Hand wave"], "r": 2},
+  {"t": "traza", "f": ["Ola, ola! Move a man", "¡Hola, hola! Mueve la mano", "Hi, hi! Wave side to side!"], "l": ["Hand wave"], "figura": "onda"},
+  {"t": "toca", "f": ["Quen está a saudar?", "¿Quién está saludando?", "Who is saying hi?"], "l": ["Hi", "Sleep", "Eat"], "r": 0},
+  {"t": "parella", "f": ["Cada un coa súa man", "Cada uno con su mano", "Match the hands and paws!"], "l": ["Hand wave", "Girl", "Paw", "Bear"]},
+  {"t": "fai", "f": ["Agora, saudade ao voso peluche!", "¡Ahora, saludad a vuestro peluche!", "Now wave to your teddy!"], "l": ["Teddy"]}
+ ]
+}

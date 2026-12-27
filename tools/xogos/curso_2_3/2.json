@@ -1,0 +1,69 @@
+{
+ "as_manchas_do_animal": [
+  {"t": "destapa", "f": ["Cucú! Que colo tan longo!", "¡Cucú! ¡Qué cuello tan largo!", "Peekaboo! What a long neck!"], "l": ["Giraffe"]},
+  {"t": "toca", "f": ["Cal ten manchas?", "¿Cuál tiene manchas?", "Which one has spots?"], "l": ["Elephant", "Penguin", "Giraffe"], "r": 2},
+  {"t": "conta", "f": ["Cantas xoaniñas pintadas hai?", "¿Cuántas mariquitas pintadas hay?", "How many spotty ladybirds?"], "l": ["Ladybird"], "n": 3},
+  {"t": "clasifica", "f": ["Ten pintas ou é liso?", "¿Tiene manchas o es liso?", "Spotty or plain?"], "l": ["Giraffe", "Polar bear", "Ladybird", "Penguin"], "c": ["Spotted", "Elephant"], "v": [0, 1, 0, 1]},
+  {"t": "pinta", "f": ["Pon manchas co dedo!", "¡Pon manchas con el dedo!", "Dab spots with your finger!"], "l": ["Giraffe"]},
+  {"t": "fai", "f": ["Agora, a manchar o animal!", "¡Ahora, a manchar el animal!", "Now paint spots on an animal!"], "l": ["Paint"]}
+ ],
+ "garra_pata_man": [
+  {"t": "destapa", "f": ["Ris, ras! Quen anda aí?", "¡Ris, ras! ¿Quién anda ahí?", "Scratch! Who is there?"], "l": ["Cat", "Bird"]},
+  {"t": "parella", "f": ["De quen é cada cousa?", "¿De quién es cada cosa?", "Whose is each one?"], "l": ["Cat", "Paw", "Bird", "Feather"]},
+  {"t": "toca", "f": ["Cal é a túa man?", "¿Cuál es tu mano?", "Which one is your hand?"], "l": ["Paw", "Hands", "Feather"], "r": 1},
+  {"t": "conta", "f": ["Cantas patas ten o gato?", "¿Cuántas patas tiene el gato?", "How many paws has a cat?"], "l": ["Paw"], "n": 4},
+  {"t": "toca", "f": ["Onde non che crece pelo?", "¿Dónde no te crece pelo?", "Where do you grow no hair?"], "l": ["Palm", "Lion", "Cat"], "r": 0},
+  {"t": "fai", "f": ["Agora, mirade mans e patas!", "¡Ahora, mirad manos y patas!", "Now look at hands and paws!"], "l": ["Teddy"]}
+ ],
+ "mmm_de_mono": [
+  {"t": "destapa", "f": ["Uh, uh! Quen se agocha?", "¡Uh, uh! ¿Quién se esconde?", "Ooh, ooh! Who is hiding?"], "l": ["Monkey"]},
+  {"t": "toca", "f": ["Mmm! Que lle gusta ao mono?", "¡Mmm! ¿Qué le gusta al mono?", "Mmm! What does the monkey like?"], "l": ["Shoe", "Banana", "Key"], "r": 1},
+  {"t": "toca", "f": ["Que pechas para dicir mmm?", "¿Qué cierras para decir mmm?", "What do you close for mmm?"], "l": ["Lips", "Ears", "Feet"], "r": 0},
+  {"t": "conta", "f": ["Mmm! Cantos plátanos hai?", "¡Mmm! ¿Cuántos plátanos hay?", "Mmm! How many bananas?"], "l": ["Banana"], "n": 3},
+  {"t": "clasifica", "f": ["Mmm de mono, ou sss de serpe?", "¿Mmm de mono, o sss de serpiente?", "Say it aloud. Which basket?"], "l": ["Apple", "Sun", "Hands", "Seed"], "c": ["Monkey", "Snake"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, mmm de comer ao mono!", "¡Ahora, mmm, a dar de comer al mono!", "Now feed your monkey. Mmm!"], "l": ["Monkey"]}
+ ],
+ "pegadas_na_selva": [
+  {"t": "rasca", "f": ["Frega! Quen anda na selva?", "¡Frota! ¿Quién anda por la selva?", "Rub! Who is in the jungle?"], "l": ["Elephant"]},
+  {"t": "traza", "f": ["Pom, pom! Camiña o elefante", "¡Pom, pom! Camina el elefante", "Stomp, stomp goes the elephant!"], "l": ["Elephant", "Tree"], "figura": "salto"},
+  {"t": "toca", "f": ["Quen deixa a pegada máis grande?", "¿Quién deja la huella más grande?", "Who makes the biggest footprint?"], "l": ["Ant", "Mouse", "Elephant"], "r": 2},
+  {"t": "toca", "f": ["Cal é unha pegada de animal?", "¿Cuál es una huella de animal?", "Which is an animal print?"], "l": ["Paw prints", "Banana", "Cloud"], "r": 0},
+  {"t": "destapa", "f": ["Quen vive na selva?", "¿Quién vive en la selva?", "Who lives in the jungle?"], "l": ["Tiger", "Monkey", "Snake"]},
+  {"t": "pinta", "f": ["Deixa a túa pegada!", "¡Deja tu huella!", "Leave your own print!"], "l": []},
+  {"t": "fai", "f": ["Agora, as vosas mans no papel!", "¡Ahora, vuestras manos en el papel!", "Now print your hands on paper!"], "l": ["Hands"]}
+ ],
+ "o_xeo_vaise": [
+  {"t": "destapa", "f": ["Brrr! Quen vai no xeo?", "¡Brrr! ¿Quién va sobre el hielo?", "Brrr! Who is on the ice?"], "l": ["Penguin", "Ice"]},
+  {"t": "toca", "f": ["Cal está moi, moi frío?", "¿Cuál está muy, muy frío?", "Which one is very cold?"], "l": ["Sun", "Ice", "Jumper"], "r": 1},
+  {"t": "ordena", "f": ["Xeo, pinga e... charco!", "¡Hielo, gota y... charco!", "Ice, drip, then a puddle!"], "l": ["Ice", "Droplet", "Puddle"]},
+  {"t": "toca", "f": ["En que se volve o xeo?", "¿En qué se convierte el hielo?", "What does the ice turn into?"], "l": ["Water", "Sand", "Stone"], "r": 0},
+  {"t": "clasifica", "f": ["Está frío ou quente?", "¿Está frío o caliente?", "Cold or warm?"], "l": ["Snowman", "Sun", "Ice cream", "Soup"], "c": ["Snow", "Sunny"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, o pingüín na illa de xeo!", "¡Ahora, el pingüino en la isla de hielo!", "Now put a penguin on ice!"], "l": ["Penguin"]}
+ ],
+ "o_sol_baixino": [
+  {"t": "destapa", "f": ["Cucú! Quen vive no frío?", "¡Cucú! ¿Quién vive en el frío?", "Peekaboo! Who lives in the cold?"], "l": ["Polar bear"]},
+  {"t": "toca", "f": ["Onde vive o oso polar?", "¿Dónde vive el oso polar?", "Where does the polar bear live?"], "l": ["Sandpit", "Snow", "Bed"], "r": 1},
+  {"t": "traza", "f": ["O sol vai moi baixiño", "El sol va muy bajito", "The sun goes very low!"], "l": ["Sun"], "figura": "recta"},
+  {"t": "rasca", "f": ["Frega! Que sae co sol?", "¡Frota! ¿Qué sale con el sol?", "Rub! What does sunshine make?"], "l": ["Shadow"]},
+  {"t": "toca", "f": ["Con que fas de sol na casa?", "¿Con qué haces de sol en casa?", "What can be your sun indoors?"], "l": ["Torch", "Sock", "Spoon"], "r": 0},
+  {"t": "conta", "f": ["Cantos osos andan na neve?", "¿Cuántos osos andan por la nieve?", "How many bears are out?"], "l": ["Polar bear"], "n": 2},
+  {"t": "fai", "f": ["Agora, sombras coa lanterna!", "¡Ahora, sombras con la linterna!", "Now make shadows with a torch!"], "l": ["Torch"]}
+ ],
+ "animais_nas_covas": [
+  {"t": "rasca", "f": ["Frega a parede da cova!", "¡Frota la pared de la cueva!", "Rub the cave wall!"], "l": ["Cave painting"]},
+  {"t": "toca", "f": ["Que animal fai ihiii?", "¿Qué animal hace iiiih?", "Which animal says neigh?"], "l": ["Fish", "Horse", "Snail"], "r": 1},
+  {"t": "conta", "f": ["Cataclop! Cantos cabalos?", "¡Cataclop! ¿Cuántos caballos?", "Clip clop! How many horses?"], "l": ["Horse"], "n": 3},
+  {"t": "parella", "f": ["Que vai xunto?", "¿Qué va junto?", "Which ones go together?"], "l": ["Cave painting", "Stone wall", "Crayon", "Paper"]},
+  {"t": "toca", "f": ["Onde pintas ti hoxe?", "¿Dónde pintas tú hoy?", "What do you paint on today?"], "l": ["Paper", "Soup", "Water"], "r": 0},
+  {"t": "pinta", "f": ["Pinta o teu cabalo!", "¡Pinta tu caballo!", "Paint your own horse!"], "l": ["Horse"]},
+  {"t": "fai", "f": ["Agora, pintade na parede de papel!", "¡Ahora, pintad en la pared de papel!", "Now paint on wall paper!"], "l": ["Paper"]}
+ ],
+ "entroido_de_animais": [
+  {"t": "destapa", "f": ["Que poñemos no Entroido?", "¿Qué nos ponemos en Carnaval?", "What do we wear for Carnival?"], "l": ["Face mask", "Animal ears", "Animal tail"]},
+  {"t": "toca", "f": ["Grrr! Quen ruxe moi forte?", "¡Grrr! ¿Quién ruge muy fuerte?", "Grrr! Who roars loudly?"], "l": ["Lion", "Rabbit", "Fish"], "r": 0},
+  {"t": "toca", "f": ["Que pos na cabeza?", "¿Qué te pones en la cabeza?", "What goes on your head?"], "l": ["Animal tail", "Animal ears", "Shoe"], "r": 1},
+  {"t": "clasifica", "f": ["Soa forte ou suave?", "¿Suena fuerte o suave?", "Is it loud or soft?"], "l": ["Drum", "Feather", "Lion", "Butterfly"], "c": ["Loud", "Quiet"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Desfila polo camiño!", "¡Desfila por el camino!", "March along the path!"], "l": ["Lion"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, desfile de animais!", "¡Ahora, desfile de animales!", "Now have an animal parade!"], "l": ["Parade"]}
+ ]
+}

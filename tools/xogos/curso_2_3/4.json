@@ -1,0 +1,72 @@
+{
+ "rodar_costa_abaixo": [
+  {"t": "destapa", "f": ["Cucú! Onde imos rolar?", "¡Cucú! ¿Dónde vamos a rodar?", "Peekaboo! Where shall we roll?"], "l": ["Grass", "Hill"]},
+  {"t": "ordena", "f": ["Deítaste, rolas e en pé!", "¡Te tumbas, ruedas y en pie!", "Lie down, roll, stand up!"], "l": ["Lie on the grass", "Roll down", "Stand up"]},
+  {"t": "toca", "f": ["Onde rolas sen case empurrar?", "¿Dónde ruedas casi sin empujar?", "Where do you roll easily?"], "l": ["Floor", "Bed", "Slope"], "r": 2},
+  {"t": "traza", "f": ["Croqueta costa abaixo!", "¡Croqueta cuesta abajo!", "Roll, roll, down the hill!"], "l": ["Ball"], "figura": "lazos"},
+  {"t": "clasifica", "f": ["Rola ou queda quieto?", "¿Rueda o se queda quieto?", "Does it roll or stay?"], "l": ["Ball", "Box", "Book", "Wheel"], "c": ["Roll", "Lie still"], "v": [0, 1, 1, 0]},
+  {"t": "fai", "f": ["Agora, a facer a croqueta na herba!", "¡Ahora, a hacer la croqueta en la hierba!", "Now roll on the grass!"], "l": ["Roll down"]}
+ ],
+ "a_margarida_esperta": [
+  {"t": "rasca", "f": ["Frega! Quen esperta?", "¡Frota! ¿Quién se despierta?", "Rub! Who is waking up?"], "l": ["Daisy"]},
+  {"t": "toca", "f": ["Quen lle di bos días?", "¿Quién le da los buenos días?", "Who says good morning to it?"], "l": ["Sun", "Night", "Box"], "r": 0},
+  {"t": "toca", "f": ["Bzzz! Quen visita a flor?", "¡Bzzz! ¿Quién visita la flor?", "Buzz! Who visits the flower?"], "l": ["Fish", "Bee", "Dog"], "r": 1},
+  {"t": "conta", "f": ["Cantas margaridas hai?", "¿Cuántas margaritas hay?", "How many daisies are there?"], "l": ["Daisy"], "n": 4},
+  {"t": "traza", "f": ["Rodea o centro co dedo", "Rodea el centro con el dedo", "Trace the middle of the daisy!"], "l": [], "figura": "circulo"},
+  {"t": "destapa", "f": ["Que hai no prado?", "¿Qué hay en el prado?", "What is in the meadow?"], "l": ["Grass", "Flower", "Butterfly"]},
+  {"t": "fai", "f": ["Agora, buscade unha margarida!", "¡Ahora, buscad una margarita!", "Now go and find a daisy!"], "l": ["Smell the flower"]}
+ ],
+ "gato_pato_zapato": [
+  {"t": "destapa", "f": ["Cucú! Quen anda aí?", "¡Cucú! ¿Quién anda ahí?", "Peekaboo! Who is here?"], "l": ["Cat", "Duck", "Shoe"]},
+  {"t": "toca", "f": ["Gato... cal acaba igual?", "Gato... ¿cuál acaba igual?", "Say them aloud. Which one matches?"], "l": ["Bird", "Duck", "Fish"], "r": 1},
+  {"t": "toca", "f": ["Miau! Quen é?", "¡Miau! ¿Quién es?", "Miaow! Who is it?"], "l": ["Cat", "Duck", "Shoe"], "r": 0},
+  {"t": "parella", "f": ["Onde vai cada un?", "¿Dónde va cada uno?", "Where does each one go?"], "l": ["Duck", "Water", "Cat", "Cushion"]},
+  {"t": "clasifica", "f": ["Acaba como pato?", "¿Acaba como pato?", "Say them aloud. Which basket?"], "l": ["Shoe", "Fish", "Cat", "Sun"], "c": ["Duck", "Flower"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cuac! Cantos patos hai?", "¡Cuac! ¿Cuántos patos hay?", "Quack! How many ducks?"], "l": ["Duck"], "n": 3},
+  {"t": "fai", "f": ["Agora, o zapato para o pato!", "¡Ahora, el zapato para el pato!", "Now give the duck a shoe!"], "l": ["Shoe"]}
+ ],
+ "as_no_aire": [
+  {"t": "destapa", "f": ["Fru, fru! Quen voa?", "¡Fru, fru! ¿Quién vuela?", "Flap, flap! Who is flying?"], "l": ["Bird", "Butterfly"]},
+  {"t": "toca", "f": ["Con que voa o paxaro?", "¿Con qué vuela el pájaro?", "What does a bird fly with?"], "l": ["Feet", "Wings", "Nose"], "r": 1},
+  {"t": "traza", "f": ["Fiuuu! Un arco grande", "¡Fiuuu! Un arco grande", "Whoosh! Draw a big arch!"], "l": ["Bird"], "figura": "arco"},
+  {"t": "traza", "f": ["Arriba e abaixo coas ás!", "¡Arriba y abajo con las alas!", "Up and down with your wings!"], "l": [], "figura": "montes"},
+  {"t": "toca", "f": ["Onde pousa o paxaro?", "¿Dónde se posa el pájaro?", "Where does the bird rest?"], "l": ["Nest", "Pot", "Shoe"], "r": 0},
+  {"t": "pinta", "f": ["Pinta as túas ás!", "¡Pinta tus alas!", "Paint your own wings!"], "l": ["Wings"]},
+  {"t": "fai", "f": ["Agora, a voar cos brazos!", "¡Ahora, a volar con los brazos!", "Now flap your arms!"], "l": ["Flap wings"]}
+ ],
+ "a_voz_que_treme": [
+  {"t": "mira", "f": ["Cóxegas na gorxa. Imos!", "Cosquillas en la garganta. ¡Vamos!", "Let's feel the buzz!"], "l": ["Talk"]},
+  {"t": "toca", "f": ["Ssh! Quen fala baixiño?", "¡Chis! ¿Quién habla bajito?", "Shh! Who is whispering?"], "l": ["Sing louder", "Run", "Whisper"], "r": 2},
+  {"t": "toca", "f": ["Cal pon a voz moi forte?", "¿Cuál pone la voz muy fuerte?", "Which one is very loud?"], "l": ["Sing louder", "Sleep", "Shh"], "r": 0},
+  {"t": "clasifica", "f": ["Baixiño ou forte?", "¿Bajito o fuerte?", "Quiet or loud?"], "l": ["Whisper", "Drum", "Feather", "Roar loudly"], "c": ["Quiet", "Loud"], "v": [0, 1, 0, 1]},
+  {"t": "parella", "f": ["Cada son coa súa parte", "Cada cosa con su parte", "Match each one!"], "l": ["Talk", "Lips", "Drum", "Hands"]},
+  {"t": "conta", "f": ["La, la, la! Cantos cantan?", "¡La, la, la! ¿Cuántos cantan?", "La, la! How many singers?"], "l": ["Sing"], "n": 3},
+  {"t": "fai", "f": ["Agora, man na gorxa e aaaa!", "¡Ahora, mano en la garganta y aaaa!", "Now touch your throat. Aaaah!"], "l": ["Sing"]}
+ ],
+ "baixino_forte_fortisimo": [
+  {"t": "destapa", "f": ["Toc, toc! Que vai soar?", "¡Toc, toc! ¿Qué va a sonar?", "Tap, tap! What will sound?"], "l": ["Pot", "Wooden spoon"]},
+  {"t": "ordena", "f": ["Pouco, máis, moitísimo!", "¡Poco, más, muchísimo!", "Quiet, louder, loudest!"], "l": ["Shh", "Talk", "Roar loudly"]},
+  {"t": "toca", "f": ["PUM! Cal soa máis forte?", "¡PUM! ¿Cuál suena más fuerte?", "BOOM! Which one is loudest?"], "l": ["Feather", "Drum", "Cushion"], "r": 1},
+  {"t": "toca", "f": ["Cal soa case nada?", "¿Cuál casi no suena?", "Which one hardly makes a sound?"], "l": ["Feather", "Drum", "Bell"], "r": 0},
+  {"t": "conta", "f": ["Pam, pam! Cantos tambores?", "¡Pam, pam! ¿Cuántos tambores?", "Bang, bang! How many drums?"], "l": ["Drum"], "n": 4},
+  {"t": "fai", "f": ["Agora, a tocar a pota!", "¡Ahora, a tocar la olla!", "Now tap a pot!"], "l": ["Wooden spoon"]}
+ ],
+ "un_nino_para_durmir": [
+  {"t": "destapa", "f": ["Pío! Que aparece?", "¡Pío! ¿Qué aparece?", "Chirp! What can you see?"], "l": ["Nest"]},
+  {"t": "toca", "f": ["Quen dorme no niño?", "¿Quién duerme en el nido?", "Who sleeps in a nest?"], "l": ["Fish", "Bird", "Cow"], "r": 1},
+  {"t": "parella", "f": ["Cada un coa súa cama", "Cada uno con su cama", "Each one to its bed!"], "l": ["Bird", "Nest", "Baby", "Bed"]},
+  {"t": "clasifica", "f": ["Está brando ou duro?", "¿Está blando o duro?", "Is it soft or hard?"], "l": ["Feather", "Wooden block", "Pillow", "Stone"], "c": ["Cushion", "Brick house"], "v": [0, 1, 0, 1]},
+  {"t": "ordena", "f": ["Ovo, pitiño e paxaro!", "¡Huevo, pollito y pájaro!", "Egg, chick, then a bird!"], "l": ["Egg", "Out of the egg", "Bird"]},
+  {"t": "toca", "f": ["Con que te tapas na cama?", "¿Con qué te tapas en la cama?", "What covers you in bed?"], "l": ["Plate", "Shoe", "Blanket"], "r": 2},
+  {"t": "fai", "f": ["Agora, un niño coa manta!", "¡Ahora, un nido con la manta!", "Now make a blanket nest!"], "l": ["Blanket"]}
+ ],
+ "casas_do_mundo": [
+  {"t": "destapa", "f": ["Toc, toc! Quen vive aquí?", "¡Toc, toc! ¿Quién vive aquí?", "Knock, knock! What homes are these?"], "l": ["Igloo", "House", "Straw house"]},
+  {"t": "toca", "f": ["Cal é de neve?", "¿Cuál es de nieve?", "Which one is made of snow?"], "l": ["Brick house", "Straw house", "Igloo"], "r": 2},
+  {"t": "parella", "f": ["De que está feita?", "¿De qué está hecha?", "What is each one made of?"], "l": ["Igloo", "Snow", "Straw house", "Wheat"]},
+  {"t": "clasifica", "f": ["É para o frío ou para o sol?", "¿Es para el frío o para el sol?", "For cold or sunny days?"], "l": ["Mittens", "Sun hat", "Scarf", "Swimsuit"], "c": ["Igloo", "Sunny"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Chof! Cal pasa por riba do río?", "¡Chof! ¿Cuál pasa por encima del río?", "Splash! Which one crosses the river?"], "l": ["Bed", "Bridge", "Box"], "r": 1},
+  {"t": "conta", "f": ["Cantos iglús ves?", "¿Cuántos iglús ves?", "How many igloos can you see?"], "l": ["Igloo"], "n": 2},
+  {"t": "fai", "f": ["Agora, un boneco en cada casa!", "¡Ahora, un muñeco en cada casa!", "Now put a doll in each home!"], "l": ["Doll"]}
+ ]
+}

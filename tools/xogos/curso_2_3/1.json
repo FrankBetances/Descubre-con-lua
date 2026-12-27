@@ -1,0 +1,74 @@
+{
+ "o_bus_das_cadeiras": [
+  {"t": "destapa", "f": ["Pii, pii! Quen chega?", "¡Pii, pii! ¿Quién llega?", "Beep, beep! Who is coming?"], "l": ["Bus"]},
+  {"t": "toca", "f": ["Quen guía o autobús?", "¿Quién conduce el autobús?", "Who drives the bus?"], "l": ["Baby", "Driver", "Fish"], "r": 1},
+  {"t": "ordena", "f": ["A pé, a cabalo e en autobús!", "¡A pie, a caballo y en autobús!", "On foot, on horseback, by bus!"], "l": ["Walk", "Horse", "Bus"]},
+  {"t": "toca", "f": ["Ihiii! Quen trota?", "¡Iiiih! ¿Quién trota?", "Neigh! Who is trotting?"], "l": ["Horse", "Fish", "Snail"], "r": 0},
+  {"t": "traza", "f": ["Xira o volante!", "¡Gira el volante!", "Turn the steering wheel!"], "l": [], "figura": "circulo"},
+  {"t": "conta", "f": ["Cantas cadeiras hai no bus?", "¿Cuántas sillas hay en el bus?", "How many chairs on our bus?"], "l": ["Chair"], "n": 3},
+  {"t": "fai", "f": ["Agora, autobús de cadeiras!", "¡Ahora, autobús de sillas!", "Now make a chair bus!"], "l": ["Chair"]}
+ ],
+ "un_asento_para_cada_un": [
+  {"t": "destapa", "f": ["Cucú! Quen quere viaxar?", "¡Cucú! ¿Quién quiere viajar?", "Peekaboo! Who wants a ride?"], "l": ["Teddy", "Rabbit"]},
+  {"t": "toca", "f": ["Que lle das para viaxar?", "¿Qué le das para viajar?", "What do they need to ride?"], "l": ["Spoon", "Sock", "Ticket"], "r": 2},
+  {"t": "conta", "f": ["Cantos osiños van de viaxe?", "¿Cuántos ositos van de viaje?", "How many teddies are travelling?"], "l": ["Teddy"], "n": 3},
+  {"t": "conta", "f": ["E coxíns? Cóntaos!", "¿Y cojines? ¡Cuéntalos!", "And cushions? Count them!"], "l": ["Cushion"], "n": 2},
+  {"t": "toca", "f": ["Falta un asento! Que traes?", "¡Falta un asiento! ¿Qué traes?", "One seat short! What do you bring?"], "l": ["Cushion", "Teddy", "Banana"], "r": 0},
+  {"t": "parella", "f": ["Cada un co seu sitio", "Cada uno con su sitio", "A place for each one!"], "l": ["Teddy", "Cushion", "Baby", "High chair"]},
+  {"t": "fai", "f": ["Agora, un coxín a cada peluche!", "¡Ahora, un cojín a cada peluche!", "Now a cushion for each teddy!"], "l": ["Cushion"]}
+ ],
+ "coche_na_alfombra": [
+  {"t": "destapa", "f": ["Brum! Quen arrinca?", "¡Brum! ¿Quién arranca?", "Vroom! Who is setting off?"], "l": ["Car"]},
+  {"t": "traza", "f": ["Brum, brum! Lánzao!", "¡Brum, brum! ¡Lánzalo!", "Vroom, vroom! Send it off!"], "l": ["Car"], "figura": "recta"},
+  {"t": "toca", "f": ["Onde corre máis o coche?", "¿Dónde corre más el coche?", "Where does the car go fastest?"], "l": ["Rug", "Floor"], "r": 1},
+  {"t": "toca", "f": ["Cal ten pelos que o frean?", "¿Cuál tiene pelos que lo frenan?", "Which fluffy thing slows it down?"], "l": ["Rug", "Window", "Door"], "r": 0},
+  {"t": "clasifica", "f": ["Vai rápido ou amodo?", "¿Va rápido o despacio?", "Fast or slow?"], "l": ["Car", "Snail", "Train", "Worm"], "c": ["Run", "Walk"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que marca ata onde chegou?", "¿Qué marca hasta dónde llegó?", "What marks where it stopped?"], "l": ["Cloud", "Shoe", "Fish"], "r": 1},
+  {"t": "fai", "f": ["Agora, o coche na alfombra!", "¡Ahora, el coche en la alfombra!", "Now race it on the rug!"], "l": ["Toy car"]}
+ ],
+ "de_viaxe_polo_mundo": [
+  {"t": "destapa", "f": ["Que nos leva de viaxe?", "¿Qué nos lleva de viaje?", "What takes us travelling?"], "l": ["Boat", "Train", "Bike"]},
+  {"t": "toca", "f": ["Chu-chu! Quen é?", "¡Chu, chu! ¿Quién es?", "Choo, choo! Who is it?"], "l": ["Boat", "Bike", "Train"], "r": 2},
+  {"t": "clasifica", "f": ["Vai pola auga ou pola terra?", "¿Va por el agua o por tierra?", "On water or on land?"], "l": ["Boat", "Car", "Bike", "Toy boat"], "c": ["Water", "Road"], "v": [0, 1, 1, 0]},
+  {"t": "toca", "f": ["Tilín! Cal leva timbre?", "¡Tilín! ¿Cuál lleva timbre?", "Ring, ring! Which has a bell?"], "l": ["Bike", "Boat", "Teddy"], "r": 0},
+  {"t": "parella", "f": ["Por onde vai cada un?", "¿Por dónde va cada uno?", "Where does each one go?"], "l": ["Boat", "Water", "Plane", "Cloud"]},
+  {"t": "traza", "f": ["Pedalea en redondo!", "¡Pedalea en redondo!", "Pedal round and round!"], "l": ["Bike"], "figura": "circulo"},
+  {"t": "fai", "f": ["Agora, tren e bici de xogo!", "¡Ahora, tren y bici de juego!", "Now play trains and bikes!"], "l": ["Train"]}
+ ],
+ "que_soa_na_rua": [
+  {"t": "destapa", "f": ["Shhh! Quen soa na rúa?", "¡Shhh! ¿Quién suena en la calle?", "Shhh! What is that noise?"], "l": ["Dog", "Car", "Bell"]},
+  {"t": "toca", "f": ["Guau, guau! Quen é?", "¡Guau, guau! ¿Quién es?", "Woof, woof! Who is it?"], "l": ["Car", "Dog", "Bell"], "r": 1},
+  {"t": "toca", "f": ["Tolón, tolón! Que soa?", "¡Tolón, tolón! ¿Qué suena?", "Ding, dong! What is ringing?"], "l": ["Dog", "Car", "Bell"], "r": 2},
+  {"t": "toca", "f": ["Brummm! Que pasa?", "¡Brummm! ¿Qué pasa?", "Vroom! What goes past?"], "l": ["Car", "Bell", "Dog"], "r": 0},
+  {"t": "clasifica", "f": ["É un animal ou leva rodas?", "¿Es un animal o tiene ruedas?", "Is it an animal or wheels?"], "l": ["Dog", "Motorbike", "Cat", "Bus"], "c": ["Paw", "Wheel"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Guau! Cantos cans ladran?", "¡Guau! ¿Cuántos perros ladran?", "Woof! How many dogs are barking?"], "l": ["Dog"], "n": 2},
+  {"t": "fai", "f": ["Agora, orellas na rúa!", "¡Ahora, orejas en la calle!", "Now listen in the street!"], "l": ["Ears"]}
+ ],
+ "cruzar_con_ollos_e_orellas": [
+  {"t": "mira", "f": ["Imos cruzar a rúa!", "¡Vamos a cruzar la calle!", "Let's cross the road!"], "l": ["Crossing"]},
+  {"t": "toca", "f": ["Onde cruzamos?", "¿Por dónde cruzamos?", "Where do we cross?"], "l": ["Puddle", "Crossing", "Rug"], "r": 1},
+  {"t": "toca", "f": ["Con que ves se vén un coche?", "¿Con qué ves si viene un coche?", "What do you look with?"], "l": ["Eyes", "Feet", "Ears"], "r": 0},
+  {"t": "parella", "f": ["Ollos miran, orellas escoitan", "Ojos miran, orejas escuchan", "Eyes look and ears listen!"], "l": ["Eyes", "Rainbow", "Ears", "Bell"]},
+  {"t": "toca", "f": ["Brum! Que fas?", "¡Brum! ¿Qué haces?", "Vroom! What do you do?"], "l": ["Run", "Jump", "Stop"], "r": 2},
+  {"t": "conta", "f": ["Cantos coches pasan?", "¿Cuántos coches pasan?", "How many cars go by?"], "l": ["Car"], "n": 3},
+  {"t": "fai", "f": ["Agora, da man, a cruzar!", "¡Ahora, de la mano, a cruzar!", "Now hold hands and cross!"], "l": ["Hold hands"]}
+ ],
+ "a_luz_do_faro": [
+  {"t": "rasca", "f": ["Que brilla na noite?", "¿Qué brilla en la noche?", "What shines in the night?"], "l": ["Lighthouse"]},
+  {"t": "toca", "f": ["Quen ve a luz desde o mar?", "¿Quién ve la luz desde el mar?", "Who sees the light at sea?"], "l": ["Bus", "Ship", "Bike"], "r": 1},
+  {"t": "traza", "f": ["Leva o barco ao porto!", "¡Lleva el barco al puerto!", "Bring the ship to harbour!"], "l": ["Ship", "Harbour"], "figura": "camino"},
+  {"t": "toca", "f": ["Con que fas luz, ti?", "¿Con qué haces luz tú?", "What can you shine?"], "l": ["Torch", "Spoon", "Sock"], "r": 0},
+  {"t": "conta", "f": ["Flas, flas! Conta as lanternas", "¡Flas, flas! Cuenta las linternas", "Flash, flash! Count the torches!"], "l": ["Torch"], "n": 3},
+  {"t": "destapa", "f": ["Que hai no porto?", "¿Qué hay en el puerto?", "What is at the harbour?"], "l": ["Sailor", "Ship", "Seagull"]},
+  {"t": "fai", "f": ["Agora, ti es o faro!", "¡Ahora, tú eres el faro!", "Now you be the lighthouse!"], "l": ["Torch"]}
+ ],
+ "a_estrada_de_cinta": [
+  {"t": "destapa", "f": ["Que hai ao final do camiño?", "¿Qué hay al final del camino?", "What is at the end?"], "l": ["Ferry"]},
+  {"t": "traza", "f": ["Vai recto ata o barco", "Ve recto hasta el barco", "Go straight to the boat!"], "l": ["Feet", "Ferry"], "figura": "recta"},
+  {"t": "traza", "f": ["Agora, con curvas!", "¡Ahora, con curvas!", "Now with bends!"], "l": ["Car", "Ferry"], "figura": "camino"},
+  {"t": "toca", "f": ["Onde agarda o barco?", "¿Dónde espera el barco?", "Where does the boat wait?"], "l": ["Bed", "Pier", "Tree"], "r": 1},
+  {"t": "toca", "f": ["Con que facemos unha estrada?", "¿Con qué hacemos un camino?", "What can we make a road with?"], "l": ["Ribbon", "Banana", "Cup"], "r": 0},
+  {"t": "pinta", "f": ["Pinta o teu camiño", "Pinta tu camino", "Paint your own road!"], "l": []},
+  {"t": "fai", "f": ["Agora, a pisar a cinta!", "¡Ahora, a pisar la cinta!", "Now walk along the tape!"], "l": ["Keep to the path"]}
+ ]
+}

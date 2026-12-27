@@ -1,0 +1,70 @@
+{
+ "carreira_no_tobogan": [
+  {"t": "destapa", "f": ["Quen vai botar a carreira?", "¿Quién va a echar la carrera?", "Who is going to race?"], "l": ["Ball", "Leaf"]},
+  {"t": "traza", "f": ["Fiuuu! Baixa a pelota", "¡Fiuuu! Baja la pelota", "Whee! Send the ball down!"], "l": ["Ball"], "figura": "salto"},
+  {"t": "toca", "f": ["Cal baixa rolando?", "¿Cuál baja rodando?", "Which one rolls down?"], "l": ["Ball", "Leaf", "Book"], "r": 0},
+  {"t": "toca", "f": ["Cal chega amodo, amodiño?", "¿Cuál llega despacio, despacito?", "Which one slides down slowly?"], "l": ["Ball", "Leaf"], "r": 1},
+  {"t": "clasifica", "f": ["Rola ou non rola?", "¿Rueda o no rueda?", "Does it roll or not?"], "l": ["Orange", "Book", "Cushion", "Ball"], "c": ["Wheel", "Box"], "v": [0, 1, 1, 0]},
+  {"t": "fai", "f": ["Agora, ao tobogán do parque!", "¡Ahora, al tobogán del parque!", "Now off to the park slide!"], "l": ["Slide"]}
+ ],
+ "pau_longo_pau_curto": [
+  {"t": "mira", "f": ["Mira! Un lapis é máis longo", "¡Mira! Un lápiz es más largo", "Look! One pencil is longer"], "l": ["Longer"]},
+  {"t": "toca", "f": ["Cal é moi, moi longa?", "¿Cuál es muy, muy larga?", "Which one is very, very long?"], "l": ["Apple", "Ball", "Long"], "r": 2},
+  {"t": "traza", "f": ["Fai unha raia moi longa!", "¡Haz una raya muy larga!", "Make a very long line!"], "l": ["Stick"], "figura": "recta"},
+  {"t": "clasifica", "f": ["Longo ou redondo?", "¿Largo o redondo?", "Long or round?"], "l": ["Stick", "Apple", "Ball", "Snake"], "c": ["Long", "Circle"], "v": [0, 1, 1, 0]},
+  {"t": "conta", "f": ["Toc, toc! Cantos paus hai?", "¡Toc, toc! ¿Cuántos palos hay?", "Tap, tap! How many sticks?"], "l": ["Stick"], "n": 3},
+  {"t": "toca", "f": ["Onde atopas paus no parque?", "¿Dónde encuentras palos en el parque?", "Where do sticks come from?"], "l": ["Tree", "Bath", "Bed"], "r": 0},
+  {"t": "fai", "f": ["Agora, buscade un pau máis longo!", "¡Ahora, buscad un palo más largo!", "Now find a longer stick!"], "l": ["Stick"]}
+ ],
+ "as_nubes_van_de_paseo": [
+  {"t": "rasca", "f": ["Que anda no ceo?", "¿Qué anda por el cielo?", "What is up in the sky?"], "l": ["Cloud"]},
+  {"t": "toca", "f": ["Fuuu! Que empurra as nubes?", "¡Fuuu! ¿Qué empuja las nubes?", "Whoosh! What pushes the clouds?"], "l": ["Shoe", "Wind", "Spoon"], "r": 1},
+  {"t": "traza", "f": ["Leva a nube de paseo", "Lleva la nube de paseo", "Take the cloud for a walk!"], "l": ["Cloud"], "figura": "onda"},
+  {"t": "conta", "f": ["Cantas nubes van xuntas?", "¿Cuántas nubes van juntas?", "How many clouds are floating by?"], "l": ["Cloud"], "n": 3},
+  {"t": "toca", "f": ["De que están feitas as nubes?", "¿De qué están hechas las nubes?", "What are clouds made of?"], "l": ["Droplet", "Cotton", "Bread"], "r": 0},
+  {"t": "destapa", "f": ["Que voa polo ceo?", "¿Qué vuela por el cielo?", "What flies in the sky?"], "l": ["Bird", "Plane", "Kite"]},
+  {"t": "fai", "f": ["Agora, soprade as nubes da fiestra!", "¡Ahora, soplad las nubes de la ventana!", "Now blow at the clouds!"], "l": ["Window"]}
+ ],
+ "papaventos_da_man": [
+  {"t": "une", "f": ["Une e... que sae voando?", "Une y... ¿qué sale volando?", "Join the dots! What flies out?"], "l": ["Kite"], "figura": "cometa"},
+  {"t": "toca", "f": ["Que levanta o papaventos?", "¿Qué levanta la cometa?", "What lifts the kite?"], "l": ["Spoon", "Sock", "Wind"], "r": 2},
+  {"t": "traza", "f": ["Fiuuu! Bótao a voar", "¡Fiuuu! Échala a volar", "Whee! Make it fly!"], "l": ["Kite"], "figura": "lazos"},
+  {"t": "clasifica", "f": ["Voa ou queda no chan?", "¿Vuela o se queda en el suelo?", "Does it fly or stay down?"], "l": ["Kite", "Stone", "Bird", "Shoe"], "c": ["Fly with wings", "Sit"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que podes axitar ao correr?", "¿Qué puedes agitar al correr?", "What can you wave as you run?"], "l": ["Silk scarf", "Chair", "Pot"], "r": 0},
+  {"t": "fai", "f": ["Agora, a correr co pano!", "¡Ahora, a correr con el pañuelo!", "Now run with your scarf!"], "l": ["Silk scarf"]}
+ ],
+ "pum_forte_pim_frouxo": [
+  {"t": "destapa", "f": ["Pum! Pim! Quen camiña?", "¡Pum! ¡Pim! ¿Quién camina?", "Boom! Tip! Who is walking?"], "l": ["Giant", "Mouse"]},
+  {"t": "toca", "f": ["PUM, PUM! Quen é?", "¡PUM, PUM! ¿Quién es?", "BOOM, BOOM! Who is it?"], "l": ["Mouse", "Giant", "Butterfly"], "r": 1},
+  {"t": "toca", "f": ["Pim, pim, pim. Quen é?", "Pim, pim, pim. ¿Quién es?", "Tip, tip, tip. Who is it?"], "l": ["Mouse", "Giant", "Cow"], "r": 0},
+  {"t": "clasifica", "f": ["Soa forte ou baixiño?", "¿Suena fuerte o bajito?", "Is it loud or quiet?"], "l": ["Drum", "Feather", "Roar loudly", "Sleep"], "c": ["Loud", "Quiet"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Pum, pum! Conta os pisóns", "¡Pum, pum! Cuenta los pisotones", "Boom, boom! Count the stomps!"], "l": ["Stamp"], "n": 2},
+  {"t": "fai", "f": ["Agora, de xigante e de puntiñas!", "¡Ahora, de gigante y de puntillas!", "Now be giants, then tiptoe!"], "l": ["On tiptoe"]}
+ ],
+ "os_pes_que_me_levan": [
+  {"t": "mira", "f": ["Ola, pés! Ola, deditos!", "¡Hola, pies! ¡Hola, deditos!", "Hello, feet! Hello, toes!"], "l": ["Feet"]},
+  {"t": "toca", "f": ["Cal vai de puntiñas?", "¿Cuál va de puntillas?", "Which one is on tiptoe?"], "l": ["Stamp", "On tiptoe", "Sit"], "r": 1},
+  {"t": "toca", "f": ["Onde está o dedo gordo?", "¿Dónde está el dedo gordo?", "Where is the big toe?"], "l": ["Nose", "Ears", "Big toe"], "r": 2},
+  {"t": "parella", "f": ["Pés ou mans? Onde vai cada un?", "¿Pies o manos? ¿Dónde va cada uno?", "Feet or hands? Match them!"], "l": ["Shoe", "Feet", "Gloves", "Hands"]},
+  {"t": "conta", "f": ["Pom, pom! Toca os pisóns", "¡Pom, pom! Toca los pisotones", "Stomp, stomp! Touch them all!"], "l": ["Stamp"], "n": 3},
+  {"t": "fai", "f": ["Agora, pisade a toalla descalzos!", "¡Ahora, pisad la toalla descalzos!", "Now stomp on a towel!"], "l": ["Towel"]}
+ ],
+ "merenda_no_chan": [
+  {"t": "destapa", "f": ["Que traemos para merendar?", "¿Qué traemos para merendar?", "What is there for snack?"], "l": ["Picnic blanket", "Banana", "Bread"]},
+  {"t": "toca", "f": ["Onde nos sentamos?", "¿Dónde nos sentamos?", "Where shall we sit?"], "l": ["Pot", "Picnic blanket", "Window"], "r": 1},
+  {"t": "toca", "f": ["Cal se come?", "¿Cuál se come?", "Which one can you eat?"], "l": ["Banana", "Shoe", "Ball"], "r": 0},
+  {"t": "conta", "f": ["Un para cada quen! Cóntaos", "¡Uno para cada uno! Cuéntalos", "One each! Count the bananas!"], "l": ["Banana"], "n": 3},
+  {"t": "parella", "f": ["Cada un coa súa merenda", "Cada uno con su merienda", "A snack for each one!"], "l": ["Monkey", "Banana", "Rabbit", "Carrot"]},
+  {"t": "toca", "f": ["Que facemos coa comida?", "¿Qué hacemos con la comida?", "What do we do with food?"], "l": ["Run", "Sleep", "Share"], "r": 2},
+  {"t": "fai", "f": ["Agora, merenda no chan!", "¡Ahora, merienda en el suelo!", "Now have a floor picnic!"], "l": ["Picnic"]}
+ ],
+ "o_pau_debuxa": [
+  {"t": "rasca", "f": ["Que atopamos no chan?", "¿Qué encontramos en el suelo?", "What is on the ground?"], "l": ["Stick"]},
+  {"t": "toca", "f": ["Con que debuxas na terra?", "¿Con qué dibujas en la tierra?", "What can draw in the soil?"], "l": ["Banana", "Stick", "Sock"], "r": 1},
+  {"t": "traza", "f": ["Ras, ras! Unha raia", "¡Ras, ras! Una raya", "Scratch! Draw a line!"], "l": ["Stick"], "figura": "costa"},
+  {"t": "traza", "f": ["Ras! Agora unha volta", "¡Ras! Ahora una vuelta", "Scratch! Now go round!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Onde quedan as marcas?", "¿Dónde quedan las marcas?", "Where do the marks stay?"], "l": ["Sand", "Water", "Cloud"], "r": 0},
+  {"t": "pinta", "f": ["Ti mandas o pau!", "¡Tú mandas el palo!", "Your stick, your drawing!"], "l": []},
+  {"t": "fai", "f": ["Agora, debuxade na terra!", "¡Ahora, dibujad en la tierra!", "Now draw in the soil!"], "l": ["Stick"]}
+ ]
+}

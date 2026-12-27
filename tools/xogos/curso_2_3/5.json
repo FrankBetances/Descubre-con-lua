@@ -1,0 +1,73 @@
+{
+ "o_xabon_leva_o_que_non_se_ve": [
+  {"t": "rasca", "f": ["Frega! Que hai na man?", "¡Frota! ¿Qué hay en la mano?", "Rub! What is on the hand?"], "l": ["Germs"]},
+  {"t": "toca", "f": ["Que leva os microbios fóra?", "¿Qué se lleva los microbios?", "What washes the germs away?"], "l": ["Sand", "Soap", "Banana"], "r": 1},
+  {"t": "toca", "f": ["Glu, glu! De onde sae a auga?", "¡Glu, glu! ¿De dónde sale el agua?", "Splash! Where does water come from?"], "l": ["Tap", "Box", "Shoe"], "r": 0},
+  {"t": "parella", "f": ["Cada cousa co seu sitio", "Cada cosa con su sitio", "Where does each one go?"], "l": ["Soap", "Hands", "Toothbrush", "Tooth"]},
+  {"t": "conta", "f": ["Plop! Cantos xabóns hai?", "¡Plop! ¿Cuántos jabones hay?", "Pop! How many bars of soap?"], "l": ["Soap"], "n": 3},
+  {"t": "destapa", "f": ["Que hai no lavabo?", "¿Qué hay en el lavabo?", "What is by the basin?"], "l": ["Soap", "Towel", "Tap"]},
+  {"t": "fai", "f": ["Agora, frotade ben as mans!", "¡Ahora, frotad bien las manos!", "Now rub and wash your hands!"], "l": ["Wash"]}
+ ],
+ "primeiro_despois_ao_final": [
+  {"t": "mira", "f": ["Hoxe lavamos as mans!", "¡Hoy nos lavamos las manos!", "Today we wash our hands!"], "l": ["Wash"]},
+  {"t": "ordena", "f": ["Auga, xabón e secar!", "¡Agua, jabón y secar!", "Water, soap, then dry!"], "l": ["Tap water", "Soap", "Towel"]},
+  {"t": "toca", "f": ["Que vai primeiro?", "¿Qué va primero?", "What comes first?"], "l": ["Towel", "Soap", "Tap water"], "r": 2},
+  {"t": "toca", "f": ["E que vai ao final?", "¿Y qué va al final?", "And what comes last?"], "l": ["Towel", "Soap", "Tap water"], "r": 0},
+  {"t": "traza", "f": ["Ris, ras! Leva o xabón", "¡Ris, ras! Lleva el jabón", "Slide the soap to your hands!"], "l": ["Soap", "Hands"], "figura": "recta"},
+  {"t": "conta", "f": ["Cantas toallas hai colgadas?", "¿Cuántas toallas hay colgadas?", "How many towels are hanging?"], "l": ["Towel"], "n": 3},
+  {"t": "fai", "f": ["Agora, as tres cousas en fila!", "¡Ahora, las tres cosas en fila!", "Now line up all three!"], "l": ["Soap"]}
+ ],
+ "o_cepillo_dos_avos": [
+  {"t": "destapa", "f": ["Cucú! Que hai no baño?", "¡Cucú! ¿Qué hay en el baño?", "Peekaboo! What is in the bathroom?"], "l": ["Toothbrush", "Toothpaste"]},
+  {"t": "toca", "f": ["Con que limpas os dentes?", "¿Con qué te limpias los dientes?", "What cleans your teeth?"], "l": ["Spoon", "Toothbrush", "Sock"], "r": 1},
+  {"t": "ordena", "f": ["Pau, cepillo e sorriso!", "¡Palo, cepillo y sonrisa!", "Stick, brush, then a smile!"], "l": ["Twig", "Toothbrush", "Big smile"]},
+  {"t": "traza", "f": ["Ris, ras! Dun lado a outro", "¡Ris, ras! De un lado a otro", "Brush from side to side!"], "l": ["Toothbrush"], "figura": "onda"},
+  {"t": "parella", "f": ["Cada un coa súa cousa", "Cada uno con lo suyo", "Match each one!"], "l": ["Toothbrush", "Toothpaste", "Hands", "Soap"]},
+  {"t": "conta", "f": ["Cantos dentes brillan?", "¿Cuántos dientes brillan?", "How many shiny teeth?"], "l": ["Tooth"], "n": 4},
+  {"t": "fai", "f": ["Agora, cepillade diante do espello!", "¡Ahora, cepillaos ante el espejo!", "Now brush at the mirror!"], "l": ["Mirror"]}
+ ],
+ "sorrisos_polo_mundo": [
+  {"t": "destapa", "f": ["Sorri! Quen está contento?", "¡Sonríe! ¿Quién está contento?", "Smile! Who is happy?"], "l": ["Big smile"]},
+  {"t": "toca", "f": ["Iiih! Quen é o rato?", "¡Iiih! ¿Quién es el ratón?", "Squeak! Who is the mouse?"], "l": ["Cat", "Mouse", "Duck"], "r": 1},
+  {"t": "toca", "f": ["Que che garda o ratiño?", "¿Qué te guarda el ratoncito?", "What does the mouse keep?"], "l": ["Tooth", "Shoe", "Ball"], "r": 0},
+  {"t": "traza", "f": ["O ratiño busca o dente!", "¡El ratoncito busca el diente!", "Take the mouse to the tooth!"], "l": ["Mouse", "Tooth"], "figura": "camino"},
+  {"t": "conta", "f": ["Cantos dentes hai aquí?", "¿Cuántos dientes hay aquí?", "How many teeth are here?"], "l": ["Tooth"], "n": 2},
+  {"t": "parella", "f": ["Cada un coa súa cousa", "Cada uno con lo suyo", "Match each one!"], "l": ["Mouse", "Cheese", "Toothbrush", "Tooth"]},
+  {"t": "fai", "f": ["Agora, sorride diante do espello!", "¡Ahora, sonreíd ante el espejo!", "Now smile at the mirror!"], "l": ["Smile"]}
+ ],
+ "a_esponxa_pesada": [
+  {"t": "rasca", "f": ["Frega! Que é amarelo e brando?", "¡Frota! ¿Qué es amarillo y blando?", "Rub! What is soft and yellow?"], "l": ["Sponge"]},
+  {"t": "ordena", "f": ["Seca, á auga e... pinga!", "Seca, al agua y... ¡gotea!", "Dry, into the bath, then drip!"], "l": ["Sponge", "Bath", "Wet sponge"]},
+  {"t": "toca", "f": ["Uf! Cal pesa máis?", "¡Uf! ¿Cuál pesa más?", "Oof! Which one is heavier?"], "l": ["Sponge", "Wet sponge"], "r": 1},
+  {"t": "toca", "f": ["Cal pinga auga?", "¿Cuál gotea agua?", "Which one is dripping?"], "l": ["Wet sponge", "Sponge", "Towel"], "r": 0},
+  {"t": "clasifica", "f": ["Pesa moito ou pouco?", "¿Pesa mucho o poco?", "Heavy or light?"], "l": ["Stone statue", "Balloon", "Stone", "Leaf"], "c": ["Heavy bag", "Feather"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, escurride as esponxas!", "¡Ahora, escurrid las esponjas!", "Now squeeze your sponges!"], "l": ["Wet sponge"]}
+ ],
+ "barco_bano_bota": [
+  {"t": "destapa", "f": ["B-b-b! Que aparece?", "¡B-b-b! ¿Qué aparece?", "B-b-b! What can you see?"], "l": ["Toy boat", "Bath", "Boots"]},
+  {"t": "toca", "f": ["B-b-b! Cal empeza así?", "¡B-b-b! ¿Cuál empieza así?", "B-b-b! Which one starts like this?"], "l": ["Spoon", "Boat", "Sun"], "r": 1},
+  {"t": "clasifica", "f": ["Comeza como barco, ou non?", "¿Empieza como barco, o no?", "Say it aloud. Which basket?"], "l": ["Bath", "Spoon", "Boots", "Sun"], "c": ["Boat", "Flower"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Leva o barco ao baño!", "¡Lleva el barco al baño!", "Sail the boat to the bath!"], "l": ["Toy boat", "Bath"], "figura": "onda"},
+  {"t": "conta", "f": ["Cantos barcos hai?", "¿Cuántos barcos hay?", "How many boats can you see?"], "l": ["Toy boat"], "n": 3},
+  {"t": "toca", "f": ["Chof! Cal non vai ao baño?", "¡Chof! ¿Cuál no va al baño?", "Splash! Which one stays out?"], "l": ["Toy boat", "Rubber duck", "Spoon"], "r": 2},
+  {"t": "fai", "f": ["Agora, o baño de mentira!", "¡Ahora, el baño de mentira!", "Now play pretend bath time!"], "l": ["Toy boat"]}
+ ],
+ "a_camiseta_ao_sol": [
+  {"t": "destapa", "f": ["Cucú! Que está tendido?", "¡Cucú! ¿Qué está tendido?", "Peekaboo! What is hanging out?"], "l": ["Hang out"]},
+  {"t": "toca", "f": ["Quen seca a camiseta?", "¿Quién seca la camiseta?", "Who dries the T-shirt?"], "l": ["Rain cloud", "Sun", "Moon"], "r": 1},
+  {"t": "ordena", "f": ["Mollada, ao sol e xa seca!", "¡Mojada, al sol y ya seca!", "Wet, in the sun, then dry!"], "l": ["Dripping clothes", "Sun", "T-shirt"]},
+  {"t": "toca", "f": ["Onde seca antes?", "¿Dónde se seca antes?", "Where will it dry faster?"], "l": ["Sun", "Shadow", "Rain"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Quen fai calor?", "¡Frota! ¿Quién da calor?", "Rub! Who keeps us warm?"], "l": ["Sun"]},
+  {"t": "conta", "f": ["Cantas camisetas hai?", "¿Cuántas camisetas hay?", "How many T-shirts are there?"], "l": ["T-shirt"], "n": 2},
+  {"t": "fai", "f": ["Agora, unha ao sol e outra á sombra!", "¡Ahora, una al sol y otra a la sombra!", "Now one in sun, one in shade!"], "l": ["Chair"]}
+ ],
+ "pintar_con_auga": [
+  {"t": "destapa", "f": ["Chof! Con que imos pintar?", "¡Chof! ¿Con qué vamos a pintar?", "Splash! What shall we paint with?"], "l": ["Bucket", "Water"]},
+  {"t": "toca", "f": ["Que pon escura a pedra?", "¿Qué pone oscura la piedra?", "What makes the stone dark?"], "l": ["Sand", "Water", "Leaf"], "r": 1},
+  {"t": "traza", "f": ["Chof! De arriba abaixo", "¡Chof! De arriba abajo", "Splosh! Up to down!"], "l": [], "figura": "baixada"},
+  {"t": "traza", "f": ["Chof! Dun lado a outro", "¡Chof! De un lado a otro", "Splosh! Side to side!"], "l": [], "figura": "recta"},
+  {"t": "toca", "f": ["Quen leva a pintura de auga?", "¿Quién se lleva la pintura de agua?", "Who takes the water paint away?"], "l": ["Sun", "Spoon", "Shoe"], "r": 0},
+  {"t": "pinta", "f": ["Pinta manchas grandes!", "¡Pinta manchas grandes!", "Paint big splodges!"], "l": []},
+  {"t": "fai", "f": ["Agora, pintade a parede con auga!", "¡Ahora, pintad la pared con agua!", "Now paint the wall with water!"], "l": ["Bucket of water"]}
+ ]
+}
