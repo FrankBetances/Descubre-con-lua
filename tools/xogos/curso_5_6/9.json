@@ -9,9 +9,9 @@
  ],
  "o_gato_non_entra_na_reunion": [
   {"t": "destapa", "f": ["Quen quere entrar na reunión?", "¿Quién quiere entrar en la reunión?", "Who wants to join the meeting?"], "l": ["Bread", "Sand pie", "Cat"]},
-  {"t": "toca", "f": ["Cal remata coma plan?", "¿Cuál termina como plan?", "Say them aloud. Which one matches?"], "l": ["Cat", "Shoe", "Bread"], "r": 2},
-  {"t": "toca", "f": ["Pan, flan e gato. Cal non rima?", "Pan, flan y gato. ¿Cuál no rima?", "Say them aloud. Which is the odd one out?"], "l": ["Cat", "Bread", "Sand pie"], "r": 0},
-  {"t": "clasifica", "f": ["Remata coma pan ou coma gato?", "¿Termina como pan o como gato?", "Say it aloud. Which basket?"], "l": ["Duck", "Sand pie", "Shoe", "Tulip"], "c": ["Bread", "Cat"], "v": [1, 0, 1, 0]},
+  {"t": "toca", "f": ["Cal remata coma plan?", "¿Cuál termina como plan?", "Listen! Which one matches?"], "l": ["Cat", "Shoe", "Bread"], "r": 2},
+  {"t": "toca", "f": ["Pan, flan e gato. Cal non rima?", "Pan, flan y gato. ¿Cuál no rima?", "Listen! Which is the odd one out?"], "l": ["Cat", "Bread", "Sand pie"], "r": 0},
+  {"t": "clasifica", "f": ["Remata coma pan ou coma gato?", "¿Termina como pan o como gato?", "Listen! Which basket?"], "l": ["Duck", "Sand pie", "Shoe", "Tulip"], "c": ["Bread", "Cat"], "v": [1, 0, 1, 0]},
   {"t": "fai", "f": ["Agora, buscade un socio que rime!", "¡Ahora, buscad un socio que rime!", "Now find a new friend that rhymes!"], "l": ["Thumbs up"]}
  ],
  "a_pedra_do_dolmen": [

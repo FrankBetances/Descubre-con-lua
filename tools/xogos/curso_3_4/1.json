@@ -11,7 +11,7 @@
  "sombra_no_sombreiro": [
   {"t": "destapa", "f": ["Hai palabras dentro doutras!", "¡Hay palabras dentro de otras!", "Words can hide inside words!"], "l": ["Sunflower", "Snail", "Umbrella"]},
   {"t": "toca", "f": ["Que se agocha en xirasol?", "¿Qué se esconde en girasol?", "Find the hidden word!"], "l": ["Moon", "Sun", "Shoe"], "r": 1},
-  {"t": "toca", "f": ["Que se agocha en caracol?", "¿Qué se esconde en caracol?", "Say it slowly. What can you find?"], "l": ["Face", "Bread", "Chair"], "r": 0},
+  {"t": "toca", "f": ["Que se agocha en caracol?", "¿Qué se esconde en caracol?", "Listen closely. What can you find?"], "l": ["Face", "Bread", "Chair"], "r": 0},
   {"t": "parella", "f": ["Cada palabra coa que leva dentro", "Cada palabra con la que lleva dentro", "Match each word with its secret"], "l": ["Sunflower", "Sun", "Umbrella", "Water"]},
   {"t": "toca", "f": ["Que se agocha en paraugas?", "¿Qué se esconde en paraguas?", "Find the word inside!"], "l": ["Bread", "Shoe", "Water"], "r": 2},
   {"t": "fai", "f": ["Agora, sombreiro se hai palabra!", "¡Ahora, sombrero si hay palabra!", "Hat on when you find one!"], "l": ["Hat"]}

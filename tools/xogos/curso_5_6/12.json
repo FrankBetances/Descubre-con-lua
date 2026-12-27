@@ -20,7 +20,7 @@
  "o_tren_do_ele": [
   {"t": "destapa", "f": ["O tren do L vai saír!", "¡El tren de la L va a salir!", "The sound train is leaving!"], "l": ["Train"]},
   {"t": "toca", "f": ["Quen é redondo coma unha pelota?", "¿Quién es redondo como una pelota?", "Which one is round like a ball?"], "l": ["Paper", "Sun", "Rope"], "r": 1},
-  {"t": "clasifica", "f": ["Remata en L coma sol?", "¿Termina en L como sol?", "Say it aloud. Which basket?"], "l": ["Snail", "Cat", "Blue", "Boat"], "c": ["Sun", "Moon"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Remata en L coma sol?", "¿Termina en L como sol?", "Listen! Which basket?"], "l": ["Snail", "Cat", "Blue", "Boat"], "c": ["Sun", "Moon"], "v": [0, 1, 0, 1]},
   {"t": "toca", "f": ["Quen sobe ao vagón do L?", "¿Quién sube al vagón de la L?", "Who gets on the sound train?"], "l": ["Cat", "Shoe", "Honey"], "r": 2},
   {"t": "traza", "f": ["Escribe o L de sol", "Escribe la L de sol", "Write a letter L!"], "l": [], "figura": "L"},
   {"t": "fai", "f": ["Agora, o voso tren de coxíns!", "¡Ahora, vuestro tren de cojines!", "Now build a cushion train!"], "l": ["Cushion"]}

@@ -43,10 +43,10 @@
  ],
  "tres_empezan_igual": [
   {"t": "destapa", "f": ["Escoita como empezan!", "¡Escucha cómo empiezan!", "Listen to these three words!"], "l": ["Duck", "Bread", "Pear"]},
-  {"t": "toca", "f": ["Cal empeza como pato?", "¿Cuál empieza como pato?", "Say them aloud. Which one matches?"], "l": ["Sun", "Bread", "Cat"], "r": 1},
-  {"t": "toca", "f": ["Cal empeza distinto?", "¿Cuál empieza distinto?", "Say them aloud. Which is the odd one out?"], "l": ["Duck", "Pear", "House"], "r": 2},
-  {"t": "parella", "f": ["Xunta as que empezan igual", "Junta las que empiezan igual", "Say them aloud and match them!"], "l": ["Duck", "Pear", "House", "Bed"]},
-  {"t": "clasifica", "f": ["Empeza como mesa ou como sol?", "¿Empieza como mesa o como sol?", "Say it aloud. Which basket?"], "l": ["Hands", "Sofa", "Apple", "Snake"], "c": ["Table", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal empeza como pato?", "¿Cuál empieza como pato?", "Listen! Which one matches?"], "l": ["Sun", "Bread", "Cat"], "r": 1},
+  {"t": "toca", "f": ["Cal empeza distinto?", "¿Cuál empieza distinto?", "Listen! Which is the odd one out?"], "l": ["Duck", "Pear", "House"], "r": 2},
+  {"t": "parella", "f": ["Xunta as que empezan igual", "Junta las que empiezan igual", "Listen, then match them!"], "l": ["Duck", "Pear", "House", "Bed"]},
+  {"t": "clasifica", "f": ["Empeza como mesa ou como sol?", "¿Empieza como mesa o como sol?", "Listen! Which basket?"], "l": ["Hands", "Sofa", "Apple", "Snake"], "c": ["Table", "Sun"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, buscade outra que empece igual!", "¡Ahora, buscad otra que empiece igual!", "Now find one more that matches!"], "l": ["Magnifying glass"]}
  ],
  "a_viaxe_da_froita": [

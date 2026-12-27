@@ -41,9 +41,9 @@
  ],
  "cuncha_caracola_cangrexo": [
   {"t": "destapa", "f": ["Que hai sobre a toalla?", "¿Qué hay sobre la toalla?", "What is on the towel?"], "l": ["Shell", "Crab", "Fish"]},
-  {"t": "toca", "f": ["Cal empeza como cuncha?", "¿Cuál empieza como concha?", "Say them aloud. Which one matches?"], "l": ["Fish", "Crab", "Sun"], "r": 1},
-  {"t": "toca", "f": ["Cal non empeza como casa?", "¿Cuál no empieza como casa?", "Say them aloud. Which is the odd one out?"], "l": ["Bed", "Crab", "Fish"], "r": 2},
-  {"t": "clasifica", "f": ["Empeza como cuncha ou como sol?", "¿Empieza como concha o como sol?", "Say it aloud. Which basket?"], "l": ["Crab", "Sofa", "House", "Snake"], "c": ["Shell", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal empeza como cuncha?", "¿Cuál empieza como concha?", "Listen! Which one matches?"], "l": ["Fish", "Crab", "Sun"], "r": 1},
+  {"t": "toca", "f": ["Cal non empeza como casa?", "¿Cuál no empieza como casa?", "Listen! Which is the odd one out?"], "l": ["Bed", "Crab", "Fish"], "r": 2},
+  {"t": "clasifica", "f": ["Empeza como cuncha ou como sol?", "¿Empieza como concha o como sol?", "Listen! Which basket?"], "l": ["Crab", "Sofa", "House", "Snake"], "c": ["Shell", "Sun"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["Cantos peixes hai no mar?", "¿Cuántos peces hay en el mar?", "How many fish are in the sea?"], "l": ["Fish"], "n": 3},
   {"t": "fai", "f": ["Agora, pescade na toalla azul!", "¡Ahora, pescad en la toalla azul!", "Now go fishing on a blue towel!"], "l": ["Towel"]}
  ],

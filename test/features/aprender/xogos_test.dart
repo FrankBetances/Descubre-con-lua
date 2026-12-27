@@ -76,7 +76,7 @@ void main() {
     return acertos;
   }
 
-  Future<void> toca(WidgetTester t, String k) async {
+  Future<void> tocar(WidgetTester t, String k) async {
     await t.ensureVisible(chave(k));
     await t.tap(chave(k));
     await t.pumpAndSettle();
@@ -89,22 +89,22 @@ void main() {
   testWidgets('toca: la que no es anima, la buena celebra', (t) async {
     final a = await montar(
         t, paso('toca', ['pal_moon', 'folla', 'pal_big'], {'resposta': 1}));
-    await toca(t, 'xogo_toca_0');
+    await tocar(t, 'xogo_toca_0');
     expect(chave('xogo_animo'), findsOneWidget);
     expect(a, isEmpty);
-    await toca(t, 'xogo_toca_1');
+    await tocar(t, 'xogo_toca_1');
     expect(chave('xogo_acerto'), findsOneWidget);
     expect(a, ['folla']);
   });
 
   testWidgets('conta: cada toque suma uno', (t) async {
     final a = await montar(t, paso('conta', ['folla'], {'numero': 3}));
-    await toca(t, 'xogo_conta_2');
-    await toca(t, 'xogo_conta_2');
+    await tocar(t, 'xogo_conta_2');
+    await tocar(t, 'xogo_conta_2');
     expect(t.widget<Text>(chave('xogo_conta_total')).data, '1');
-    await toca(t, 'xogo_conta_0');
+    await tocar(t, 'xogo_conta_0');
     feito(si: false);
-    await toca(t, 'xogo_conta_1');
+    await tocar(t, 'xogo_conta_1');
     expect(t.widget<Text>(chave('xogo_conta_total')).data, '3');
     feito();
     expect(a, ['folla']);
@@ -112,10 +112,10 @@ void main() {
 
   testWidgets('ordena: primero, después y al final', (t) async {
     await montar(t, paso('ordena', ['folla', 'pal_moon', 'pal_big']));
-    await toca(t, 'xogo_ordena_1');
+    await tocar(t, 'xogo_ordena_1');
     expect(chave('xogo_animo'), findsOneWidget);
     for (final i in [0, 1, 2]) {
-      await toca(t, 'xogo_ordena_$i');
+      await tocar(t, 'xogo_ordena_$i');
       expect(chave('xogo_posta_$i'), findsOneWidget);
     }
     feito();
@@ -124,13 +124,13 @@ void main() {
   testWidgets('parella: cada una con la suya', (t) async {
     await montar(
         t, paso('parella', ['folla', 'pal_moon', 'pal_big', 'pal_red_tomato']));
-    await toca(t, 'xogo_parella_0');
-    await toca(t, 'xogo_parella_3');
+    await tocar(t, 'xogo_parella_0');
+    await tocar(t, 'xogo_parella_3');
     expect(chave('xogo_animo'), findsOneWidget);
-    await toca(t, 'xogo_parella_1');
+    await tocar(t, 'xogo_parella_1');
     feito(si: false);
-    await toca(t, 'xogo_parella_3');
-    await toca(t, 'xogo_parella_2');
+    await tocar(t, 'xogo_parella_3');
+    await tocar(t, 'xogo_parella_2');
     feito();
   });
 
@@ -145,7 +145,7 @@ void main() {
           'cestos': [lam('pal_a_big_stone', 'A'), lam('pal_red_tomato', 'B')],
           'cesto': [0, 1, 0],
         }));
-    await toca(t, 'xogo_cesto_1');
+    await tocar(t, 'xogo_cesto_1');
     expect(chave('xogo_animo'), findsOneWidget);
     await t.drag(
         chave('xogo_cousa_0'),
@@ -153,17 +153,17 @@ void main() {
             t.getCenter(chave('xogo_cousa_0')));
     await t.pumpAndSettle();
     expect(chave('xogo_dentro_0'), findsOneWidget);
-    await toca(t, 'xogo_cesto_1');
-    await toca(t, 'xogo_cesto_0');
+    await tocar(t, 'xogo_cesto_1');
+    await tocar(t, 'xogo_cesto_0');
     feito();
   });
 
   testWidgets('destapa: aparece lo escondido', (t) async {
     await montar(t, paso('destapa', ['folla', 'pal_moon']));
-    await toca(t, 'xogo_destapa_0');
+    await tocar(t, 'xogo_destapa_0');
     expect(find.byType(TarxetaXogo), findsOneWidget);
     feito(si: false);
-    await toca(t, 'xogo_destapa_1');
+    await tocar(t, 'xogo_destapa_1');
     feito();
   });
 
@@ -231,11 +231,14 @@ void main() {
     }
 
     await montar(t, paso('pinta', ['folla']));
-    await toca(t, 'xogo_cor_2');
+    await tocar(t, 'xogo_cor_2');
     feito(si: false);
     await frota(50);
     feito();
-    await toca(t, 'xogo_outra_folla');
+    await tocar(t, 'xogo_outra_folla');
+    await tocar(t, 'xogo_cor_1');
+    await frota(50);
+    feito();
     await t.pumpWidget(const SizedBox());
     await montar(t, paso('rasca', ['folla']));
     feito(si: false);
@@ -306,22 +309,22 @@ void main() {
       expect(chave('xogo_${x.tipo.name}'), findsOneWidget);
       expect(find.text(x.frase.gl), findsOneWidget);
       if (x.tipo == TipoXogo.fai) {
-        await toca(t, 'xogo_na_casa');
+        await tocar(t, 'xogo_na_casa');
         expect(find.byType(ActividadeScreen), findsOneWidget);
         expect(chave('actividade_${a.id}'), findsOneWidget);
         await t.tap(chave('boton_atras').last);
         await t.pumpAndSettle();
       }
-      await toca(t, 'leccion_continuar');
+      await tocar(t, 'leccion_continuar');
     }
     expect(chave('leccion_fin'), findsOneWidget);
     // El camino de los días y la racha no se tocan desde aquí.
     expect(chave('leccion_fin_xp'), findsNothing);
-    await toca(t, 'leccion_adulto');
+    await tocar(t, 'leccion_adulto');
     expect(find.byType(ActividadeScreen), findsOneWidget);
     await t.tap(chave('boton_atras').last);
     await t.pumpAndSettle();
-    await toca(t, 'leccion_continuar');
+    await tocar(t, 'leccion_continuar');
     expect(find.text('abrir'), findsOneWidget);
   });
 }

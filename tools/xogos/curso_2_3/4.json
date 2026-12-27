@@ -18,10 +18,10 @@
  ],
  "gato_pato_zapato": [
   {"t": "destapa", "f": ["Cucú! Quen anda aí?", "¡Cucú! ¿Quién anda ahí?", "Peekaboo! Who is here?"], "l": ["Cat", "Duck", "Shoe"]},
-  {"t": "toca", "f": ["Gato... cal acaba igual?", "Gato... ¿cuál acaba igual?", "Say them aloud. Which one matches?"], "l": ["Bird", "Duck", "Fish"], "r": 1},
+  {"t": "toca", "f": ["Gato... cal acaba igual?", "Gato... ¿cuál acaba igual?", "Listen! Which one matches?"], "l": ["Bird", "Duck", "Fish"], "r": 1},
   {"t": "toca", "f": ["Miau! Quen é?", "¡Miau! ¿Quién es?", "Miaow! Who is it?"], "l": ["Cat", "Duck", "Shoe"], "r": 0},
   {"t": "parella", "f": ["Onde vai cada un?", "¿Dónde va cada uno?", "Where does each one go?"], "l": ["Duck", "Water", "Cat", "Cushion"]},
-  {"t": "clasifica", "f": ["Acaba como pato?", "¿Acaba como pato?", "Say them aloud. Which basket?"], "l": ["Shoe", "Fish", "Cat", "Sun"], "c": ["Duck", "Flower"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Acaba como pato?", "¿Acaba como pato?", "Listen! Which basket?"], "l": ["Shoe", "Fish", "Cat", "Sun"], "c": ["Duck", "Flower"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["Cuac! Cantos patos hai?", "¡Cuac! ¿Cuántos patos hay?", "Quack! How many ducks?"], "l": ["Duck"], "n": 3},
   {"t": "fai", "f": ["Agora, o zapato para o pato!", "¡Ahora, el zapato para el pato!", "Now give the duck a shoe!"], "l": ["Shoe"]}
  ],

@@ -19,7 +19,7 @@
  ],
  "no_charco_un_barco": [
   {"t": "destapa", "f": ["Charco, barco! Que aparece?", "¡Charco, barco! ¿Qué aparece?", "Drip, drop! What can you see?"], "l": ["Puddle", "Boat"]},
-  {"t": "toca", "f": ["Charco... cal acaba igual?", "Charco... ¿cuál acaba igual?", "Say them aloud. Which one matches?"], "l": ["Car", "Boat", "Shoe"], "r": 1},
+  {"t": "toca", "f": ["Charco... cal acaba igual?", "Charco... ¿cuál acaba igual?", "Listen! Which one matches?"], "l": ["Car", "Boat", "Shoe"], "r": 1},
   {"t": "traza", "f": ["Leva o barco polo charco", "Lleva el barco por el charco", "Sail the boat over the waves!"], "l": ["Toy boat"], "figura": "onda"},
   {"t": "toca", "f": ["Plof! Que caeu na auga?", "¡Plof! ¿Qué cayó al agua?", "Plop! What fell in the water?"], "l": ["Feather", "Cloud", "Stone"], "r": 2},
   {"t": "conta", "f": ["Plas! Cantas palmadas hai?", "¡Plas! ¿Cuántas palmadas hay?", "Clap! How many claps?"], "l": ["Clap"], "n": 2},

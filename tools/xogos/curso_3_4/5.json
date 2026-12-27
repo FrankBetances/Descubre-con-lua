@@ -44,7 +44,7 @@
   {"t": "rasca", "f": ["Quen fai sssss?", "¿Quién hace sssss?", "Who goes sssss?"], "l": ["Snake"]},
   {"t": "toca", "f": ["Cal empeza por sssss?", "¿Cuál empieza por sssss?", "Find the sssss word!"], "l": ["Apple", "Sun", "Bread"], "r": 1},
   {"t": "toca", "f": ["Cal non empeza por sssss?", "¿Cuál no empieza por sssss?", "Which one has a different start?"], "l": ["Sun", "Sofa", "House"], "r": 2},
-  {"t": "clasifica", "f": ["Empeza como sofá ou como pan?", "¿Empieza como sofá o como pan?", "Say it aloud. Which basket?"], "l": ["Sun", "Duck", "Snake", "Pear"], "c": ["Sofa", "Bread"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Empeza como sofá ou como pan?", "¿Empieza como sofá o como pan?", "Listen! Which basket?"], "l": ["Sun", "Duck", "Snake", "Pear"], "c": ["Sofa", "Bread"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["So-pa! Cantas palmadas?", "¡So-pa! ¿Cuántas palmadas?", "Clap along! How many?"], "l": ["Clap"], "n": 2},
   {"t": "fai", "f": ["Agora, á busca de máis sssss!", "¡Ahora, a buscar más sssss!", "Now hunt for more sssss things!"], "l": ["Magnifying glass"]}
  ],

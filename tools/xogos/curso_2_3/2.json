@@ -20,7 +20,7 @@
   {"t": "toca", "f": ["Mmm! Que lle gusta ao mono?", "¡Mmm! ¿Qué le gusta al mono?", "Mmm! What does the monkey like?"], "l": ["Shoe", "Banana", "Key"], "r": 1},
   {"t": "toca", "f": ["Que pechas para dicir mmm?", "¿Qué cierras para decir mmm?", "What do you close for mmm?"], "l": ["Lips", "Ears", "Feet"], "r": 0},
   {"t": "conta", "f": ["Mmm! Cantos plátanos hai?", "¡Mmm! ¿Cuántos plátanos hay?", "Mmm! How many bananas?"], "l": ["Banana"], "n": 3},
-  {"t": "clasifica", "f": ["Mmm de mono, ou sss de serpe?", "¿Mmm de mono, o sss de serpiente?", "Say it aloud. Which basket?"], "l": ["Apple", "Sun", "Hands", "Seed"], "c": ["Monkey", "Snake"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Mmm de mono, ou sss de serpe?", "¿Mmm de mono, o sss de serpiente?", "Listen! Which basket?"], "l": ["Apple", "Sun", "Hands", "Seed"], "c": ["Monkey", "Snake"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, mmm de comer ao mono!", "¡Ahora, mmm, a dar de comer al mono!", "Now feed your monkey. Mmm!"], "l": ["Monkey"]}
  ],
  "pegadas_na_selva": [

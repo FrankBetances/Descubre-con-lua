@@ -1,9 +1,9 @@
 {
  "a_cancion_do_gato_con_zapato": [
   {"t": "destapa", "f": ["Un gato cun zapato! Vaia par!", "¡Un gato con zapato! ¡Vaya pareja!", "A cat with a shoe, what a pair!"], "l": ["Cat", "Shoe"]},
-  {"t": "toca", "f": ["Cal remata coma gato?", "¿Cuál termina como gato?", "Say them aloud. Which one matches?"], "l": ["Dog", "Cow", "Duck"], "r": 2},
-  {"t": "parella", "f": ["Xunta as que riman!", "¡Junta las que riman!", "Say them aloud and match them!"], "l": ["Cat", "Shoe", "Lorry", "Plane"]},
-  {"t": "clasifica", "f": ["Rima con gato ou con camión?", "¿Rima con gato o con camión?", "Say it aloud. Which basket?"], "l": ["Duck", "Plane", "Shoe", "Heart"], "c": ["Cat", "Lorry"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal remata coma gato?", "¿Cuál termina como gato?", "Listen! Which one matches?"], "l": ["Dog", "Cow", "Duck"], "r": 2},
+  {"t": "parella", "f": ["Xunta as que riman!", "¡Junta las que riman!", "Listen, then match them!"], "l": ["Cat", "Shoe", "Lorry", "Plane"]},
+  {"t": "clasifica", "f": ["Rima con gato ou con camión?", "¿Rima con gato o con camión?", "Listen! Which basket?"], "l": ["Duck", "Plane", "Shoe", "Heart"], "c": ["Cat", "Lorry"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["Za-pa-to: tres palmadas!", "Za-pa-to: ¡tres palmadas!", "Clap three times for the word!"], "l": ["Clap"], "n": 3},
   {"t": "fai", "f": ["Agora, a cantar con palmas!", "¡Ahora, a cantar con palmas!", "Now sing and clap together!"], "l": ["Sing"]}
  ],

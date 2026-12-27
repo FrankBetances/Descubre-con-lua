@@ -17,8 +17,8 @@
  ],
  "a_carta_para_o_cole_novo": [
   {"t": "destapa", "f": ["Un cole novo está agardando!", "¡Un cole nuevo está esperando!", "A new school is waiting!"], "l": ["New school"]},
-  {"t": "toca", "f": ["Que empeza coma mazá?", "¿Qué empieza como manzana?", "Say them aloud. Which one matches?"], "l": ["Duck", "Table", "Pear"], "r": 1},
-  {"t": "clasifica", "f": ["Empeza coma mazá ou coma pato?", "¿Empieza como manzana o como pato?", "Say it aloud. Which basket?"], "l": ["Table", "Pear", "Bag", "Plate"], "c": ["Apple", "Duck"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que empeza coma mazá?", "¿Qué empieza como manzana?", "Listen! Which one matches?"], "l": ["Duck", "Table", "Pear"], "r": 1},
+  {"t": "clasifica", "f": ["Empeza coma mazá ou coma pato?", "¿Empieza como manzana o como pato?", "Listen! Which basket?"], "l": ["Table", "Pear", "Bag", "Plate"], "c": ["Apple", "Duck"], "v": [0, 1, 0, 1]},
   {"t": "traza", "f": ["Escribe o M de mazá", "Escribe la M de manzana", "Write the letter M!"], "l": [], "figura": "M"},
   {"t": "pinta", "f": ["Debuxa o que che gusta", "Dibuja lo que te gusta", "Draw something you like!"], "l": ["Heart"]},
   {"t": "fai", "f": ["Agora, a carta no sobre!", "¡Ahora, la carta en el sobre!", "Now put your letter in!"], "l": ["Letter"]}

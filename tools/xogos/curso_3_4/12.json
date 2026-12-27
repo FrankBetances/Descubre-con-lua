@@ -26,9 +26,9 @@
  ],
  "campa_cama_camino": [
   {"t": "destapa", "f": ["Escoita como empezan!", "¡Escucha cómo empiezan!", "Listen to these three words!"], "l": ["Bell", "Bed", "Path"]},
-  {"t": "toca", "f": ["Cal empeza como cama?", "¿Cuál empieza como cama?", "Say them aloud. Which one matches?"], "l": ["Sun", "Bell", "Fish"], "r": 1},
+  {"t": "toca", "f": ["Cal empeza como cama?", "¿Cuál empieza como cama?", "Listen! Which one matches?"], "l": ["Sun", "Bell", "Fish"], "r": 1},
   {"t": "toca", "f": ["Outra que soe como cama ao empezar!", "¡Otra que suene como cama al empezar!", "Can you find one more?"], "l": ["Lorry", "Shoe", "Picture book"], "r": 0},
-  {"t": "clasifica", "f": ["Empeza como cama ou como sol?", "¿Empieza como cama o como sol?", "Say it aloud. Which basket?"], "l": ["Shirt", "Sofa", "Lorry", "Snake"], "c": ["Bed", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Empeza como cama ou como sol?", "¿Empieza como cama o como sol?", "Listen! Which basket?"], "l": ["Shirt", "Sofa", "Lorry", "Snake"], "c": ["Bed", "Sun"], "v": [0, 1, 0, 1]},
   {"t": "traza", "f": ["Leva a campá ata a cama", "Lleva la campana hasta la cama", "Take the bell to the bed!"], "l": ["Bell", "Bed"], "figura": "camino"},
   {"t": "fai", "f": ["Agora, a campá polo corredor!", "¡Ahora, la campana por el pasillo!", "Now ring along the hallway!"], "l": ["Bell"]}
  ],

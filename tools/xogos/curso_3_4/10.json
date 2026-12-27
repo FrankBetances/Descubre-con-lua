@@ -10,10 +10,10 @@
  ],
  "pisotons_de_rima": [
   {"t": "destapa", "f": ["Escoita como rematan!", "¡Escucha cómo acaban!", "Listen to these three words!"], "l": ["Cat", "Duck", "Train"]},
-  {"t": "toca", "f": ["Cal rima con gato?", "¿Cuál rima con gato?", "Say them aloud. Which one matches?"], "l": ["Train", "Duck", "Cup"], "r": 1},
-  {"t": "parella", "f": ["Xunta as que rematan igual", "Junta las que acaban igual", "Say them aloud and match them!"], "l": ["Cat", "Duck", "Lemon", "Melon"]},
-  {"t": "clasifica", "f": ["Remata como gato ou como limón?", "¿Acaba como gato o como limón?", "Say it aloud. Which basket?"], "l": ["Lorry", "Duck", "Melon", "Heart"], "c": ["Cat", "Lemon"], "v": [1, 0, 1, 1]},
-  {"t": "toca", "f": ["Cal non rima?", "¿Cuál no rima?", "Say them aloud. Which is the odd one out?"], "l": ["Melon", "Lorry", "Train"], "r": 2},
+  {"t": "toca", "f": ["Cal rima con gato?", "¿Cuál rima con gato?", "Listen! Which one matches?"], "l": ["Train", "Duck", "Cup"], "r": 1},
+  {"t": "parella", "f": ["Xunta as que rematan igual", "Junta las que acaban igual", "Listen, then match them!"], "l": ["Cat", "Duck", "Lemon", "Melon"]},
+  {"t": "clasifica", "f": ["Remata como gato ou como limón?", "¿Acaba como gato o como limón?", "Listen! Which basket?"], "l": ["Lorry", "Duck", "Melon", "Heart"], "c": ["Cat", "Lemon"], "v": [1, 0, 1, 1]},
+  {"t": "toca", "f": ["Cal non rima?", "¿Cuál no rima?", "Listen! Which is the odd one out?"], "l": ["Melon", "Lorry", "Train"], "r": 2},
   {"t": "fai", "f": ["Agora, pisotón se rima!", "¡Ahora, pisotón si rima!", "Now stamp when they rhyme!"], "l": ["Stamp feet"]}
  ],
  "a_caixa_do_segredo": [

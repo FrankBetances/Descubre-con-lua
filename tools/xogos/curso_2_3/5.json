@@ -46,7 +46,7 @@
  "barco_bano_bota": [
   {"t": "destapa", "f": ["B-b-b! Que aparece?", "¡B-b-b! ¿Qué aparece?", "B-b-b! What can you see?"], "l": ["Toy boat", "Bath", "Boots"]},
   {"t": "toca", "f": ["B-b-b! Cal empeza así?", "¡B-b-b! ¿Cuál empieza así?", "B-b-b! Which one starts like this?"], "l": ["Spoon", "Boat", "Sun"], "r": 1},
-  {"t": "clasifica", "f": ["Comeza como barco, ou non?", "¿Empieza como barco, o no?", "Say it aloud. Which basket?"], "l": ["Bath", "Spoon", "Boots", "Sun"], "c": ["Boat", "Flower"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Comeza como barco, ou non?", "¿Empieza como barco, o no?", "Listen! Which basket?"], "l": ["Bath", "Spoon", "Boots", "Sun"], "c": ["Boat", "Flower"], "v": [0, 1, 0, 1]},
   {"t": "traza", "f": ["Leva o barco ao baño!", "¡Lleva el barco al baño!", "Sail the boat to the bath!"], "l": ["Toy boat", "Bath"], "figura": "onda"},
   {"t": "conta", "f": ["Cantos barcos hai?", "¿Cuántos barcos hay?", "How many boats can you see?"], "l": ["Toy boat"], "n": 3},
   {"t": "toca", "f": ["Chof! Cal non vai ao baño?", "¡Chof! ¿Cuál no va al baño?", "Splash! Which one stays out?"], "l": ["Toy boat", "Rubber duck", "Spoon"], "r": 2},
