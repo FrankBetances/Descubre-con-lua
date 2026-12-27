@@ -506,6 +506,7 @@ void main() {
               semana: a.id,
               palabrasDaSemana: const [],
               onAdulto: () {},
+              audioService: MockOfflineAudioService(),
             ),
             tema: AppTheme.temaFamilias,
             ficheiro: '$fora/${a.id}_0.png',
@@ -585,6 +586,7 @@ void main() {
               semana: a.id,
               palabrasDaSemana: const [],
               onAdulto: () {},
+              audioService: MockOfflineAudioService(),
             ),
             tema: AppTheme.temaFamilias,
             antesDeRetratar: (t) => avanzarXogo(t, paso),
@@ -612,6 +614,7 @@ void main() {
             semana: a.id,
             palabrasDaSemana: const [],
             onAdulto: () {},
+            audioService: MockOfflineAudioService(),
           ),
           tema: AppTheme.temaFamilias,
           antesDeRetratar: (t) =>

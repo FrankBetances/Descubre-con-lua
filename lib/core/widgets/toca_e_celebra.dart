@@ -654,11 +654,8 @@ class _FelicitacionAcertosState extends State<FelicitacionAcertos> {
     final steam = widget.steam?.trim() ?? '';
     final nome = widget.nome?.trim() ?? '';
     final titular = _animos?.texto(
-            acertos.isEmpty
-                ? 'final_sen_acertos'
-                : widget.deXogo
-                    ? 'final_xogo'
-                    : 'final',
+            '${widget.deXogo ? 'final_xogo' : 'final'}'
+            '${acertos.isEmpty ? '_sen_acertos' : ''}',
             semente,
             0,
             lang) ??
