@@ -195,6 +195,26 @@ void main() {
     }
   });
 
+  testWidgets('traza: lo cerrado se hace hacia el lado que se quiera',
+      (t) async {
+    for (final e in figuras.trazos.entries) {
+      if ((e.value.first.first - e.value.first.last).distance > 8) continue;
+      await montar(t, paso('traza', [], {'figura': e.key}));
+      for (final (i, trazo) in e.value.indexed) {
+        final ruta = i == 0 ? trazo.reversed.toList() : trazo;
+        feito(si: false);
+        final g = await t.startGesture(en(t, ruta.first));
+        for (final p in ruta.skip(1)) {
+          await g.moveTo(en(t, p));
+        }
+        await g.up();
+        await t.pumpAndSettle();
+      }
+      expect(chave('xogo_acerto'), findsOneWidget, reason: e.key);
+      await t.pumpWidget(const SizedBox());
+    }
+  });
+
   testWidgets('traza: saltar al final no vale', (t) async {
     await montar(t, paso('traza', [], {'figura': 'recta'}));
     await t.tapAt(en(t, figuras.trazos['recta']!.first.last));

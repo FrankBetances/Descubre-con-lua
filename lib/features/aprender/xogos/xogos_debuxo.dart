@@ -158,14 +158,29 @@ class XogoTraza extends StatefulWidget {
 class _XogoTrazaState extends State<XogoTraza> {
   /// Lejos que puede ir el dedo sin salirse, en centésimas del lienzo.
   static const _folga = 16.0;
+  late final List<List<Offset>> _trazos = [...widget.trazos];
   int _t = 0;
   int _p = 0;
 
-  bool get _feito => _t >= widget.trazos.length;
+  bool get _feito => _t >= _trazos.length;
+
+  /// Una figura cerrada se hace hacia el lado que quiera la criatura.
+  void _xira(Offset d) {
+    final trazo = _trazos[_t];
+    if (_p > 12 || trazo.length < 30) return;
+    if ((trazo.first - trazo.last).distance > 8) return;
+    double preto(Iterable<Offset> ps) =>
+        ps.take(14).map((o) => (o - d).distance).reduce(math.min);
+    if (preto(trazo.reversed) + 4 < preto(trazo)) {
+      _trazos[_t] = trazo.reversed.toList();
+      _p = 0;
+    }
+  }
 
   void _segue(Offset d) {
     if (_feito) return;
-    final trazo = widget.trazos[_t];
+    _xira(d);
+    final trazo = _trazos[_t];
     var ata = _p;
     // Unos pocos puntos por delante: ni se salta el camino ni se atasca.
     for (var i = _p; i < trazo.length && i <= _p + 5; i++) {
@@ -185,7 +200,7 @@ class _XogoTrazaState extends State<XogoTraza> {
   @override
   Widget build(BuildContext context) {
     final gl = widget.lang == AppLanguage.gl;
-    final onde = _feito ? widget.trazos.last.last : widget.trazos[_t][_p];
+    final onde = _feito ? _trazos.last.last : _trazos[_t][_p];
     final quen = widget.quen;
     final ata = widget.ata;
     return Lenzo(
@@ -196,9 +211,8 @@ class _XogoTrazaState extends State<XogoTraza> {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          CustomPaint(painter: _PintaTraza(widget.trazos, _t, _p)),
-          if (ata != null)
-            _enPunto(widget.trazos.last.last, 62, ata, widget.lang),
+          CustomPaint(painter: _PintaTraza(_trazos, _t, _p)),
+          if (ata != null) _enPunto(_trazos.last.last, 62, ata, widget.lang),
           IgnorePointer(
             child: quen != null
                 ? _enPunto(onde, 62, quen, widget.lang)

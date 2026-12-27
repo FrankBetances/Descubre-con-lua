@@ -56,6 +56,33 @@ void main() {
               e['source'] as String,
         },
     };
+    // O-20261227-1: la frase y la palabra inglesa de un juego llevan al lado, en su mismo
+    // paso, la gallega y la castellana, y la pantalla se las pasa al botón.
+    // Al contar, la palabra inglesa suena con su cifra a la vista.
+    final deXogo = <String>{
+      ...'one two three four five six seven eight nine ten eleven twelve'
+          .split(' '),
+    };
+    for (final f in Directory('assets/content/actividades')
+        .listSync()
+        .whereType<File>()
+        .where((f) => f.path.endsWith('.json'))) {
+      final acts =
+          (jsonDecode(f.readAsStringSync()) as Map)['actividades'] as List;
+      for (final a in acts) {
+        for (final p in (a as Map)['xogo'] as List) {
+          for (final t in [
+            (p as Map)['frase'] as Map,
+            for (final k in ['laminas', 'cestos'])
+              ...((p[k] as List?) ?? const []).cast<Map>(),
+          ]) {
+            if (['gl', 'es'].every((l) => '${t[l] ?? ''}'.trim() != '')) {
+              deXogo.add('${t['en']}');
+            }
+          }
+        }
+      }
+    }
     final sinNada = <String>{
       for (final e in corpus)
         if (e['lang'] == 'en' &&
@@ -67,6 +94,8 @@ void main() {
                 deActividad['es']!.contains(e['source'])) &&
             !((e['source'] as String).startsWith('tpr.') &&
                 tprConTraduccion.contains(e['text'])) &&
+            !((e['source'] as String).contains('/xogo/') &&
+                deXogo.contains(e['text'])) &&
             !dic.containsKey(e['text']))
           e['text'] as String,
     };

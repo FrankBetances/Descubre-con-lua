@@ -1206,15 +1206,15 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 Estado: abierta
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (lo que se abre al tocar un día de la rueda y Empezar: una cosa por pantalla, la imagen grande, la frase corta con su voz, la pregunta que se contesta tocando una tarjeta con dibujo, la barra de avance y el final con Lúa).
 
-- [ ] En Inicio, En casa, Hoy, Aprender jugando, una materia, una actividad: se abre un juego de pantallas cortas, no una hoja de texto; cada pantalla lleva un dibujo grande y una frase pequeña con su voz · evidencia:
-- [ ] En cada actividad hay preguntas que se contestan tocando una tarjeta con dibujo, con la misma celebración y el mismo ánimo que en la lección del día · evidencia:
-- [ ] En Aprender a escribir, el niño traza con el dedo en la pantalla: de 0 a 3 años, caminos y garabatos, sin letras; de 3 a 6, trazos y letras · evidencia:
-- [ ] Cada materia tiene el juego que más divierte para lo suyo: contar tocando en Matemáticas, ordenar en Historia, emparejar en Cultura general, unir estrellas en Astronomía, tocar la respuesta en Leer, Ciencias y El cuerpo humano · evidencia:
-- [ ] Se ve igual que la lección de un día de la rueda: misma barra de avance, mismos botones, mismas tarjetas y mismo final con Lúa, con captura de las dos al lado · evidencia:
-- [ ] Las 400 actividades funcionan así, en las cinco edades y las ocho materias, en gallego, castellano e inglés, con la voz de cada frase · evidencia:
-- [ ] Lo que necesita la persona adulta (materiales, seguridad y por qué pasa) sigue a un toque, sin perder nada · evidencia:
-- [ ] Los momentos de La sesión de 5 minutos, que abren esas mismas actividades, se juegan igual · evidencia:
-- [ ] Todo sigue por debajo del tope de peso de Android · evidencia:
+- [x] En Inicio, En casa, Hoy, Aprender jugando, una materia, una actividad: se abre un juego de pantallas cortas, no una hoja de texto; cada pantalla lleva un dibujo grande y una frase pequeña con su voz · evidencia: docs/capturas/o20261227-rueda-y-juegos.png (app abierta por ese camino) y test/features/aprender/aprender_xogando_test.dart
+- [x] En cada actividad hay preguntas que se contestan tocando una tarjeta con dibujo, con la misma celebración y el mismo ánimo que en la lección del día · evidencia: test/features/aprender/xogos_test.dart y tools/gen_xogos.py (ninguna actividad sale sin una pregunta de tarjetas)
+- [x] En Aprender a escribir, el niño traza con el dedo en la pantalla: de 0 a 3 años, caminos y garabatos, sin letras; de 3 a 6, trazos y letras · evidencia: tools/gen_xogos.py (las 50 llevan trazo; sin letras ni cifras antes de los 3 años) y test/features/aprender/xogos_test.dart
+- [x] Cada materia tiene el juego que más divierte para lo suyo: contar tocando en Matemáticas, ordenar en Historia, emparejar en Cultura general, unir estrellas en Astronomía, tocar la respuesta en Leer, Ciencias y El cuerpo humano · evidencia: tools/gen_xogos.py (PROPIOS: cada actividad lleva al menos un juego de su materia) y docs/capturas/o20261227-cinco-edades.png
+- [x] Se ve igual que la lección de un día de la rueda: misma barra de avance, mismos botones, mismas tarjetas y mismo final con Lúa, con captura de las dos al lado · evidencia: docs/capturas/o20261227-rueda-y-juegos.png
+- [x] Las 400 actividades funcionan así, en las cinco edades y las ocho materias, en gallego, castellano e inglés, con la voz de cada frase · evidencia: test/features/aprender/aprender_xogando_test.dart y xogos_test.dart juegan las 400; tools/check_voice_coverage.py. El inglés lleva voz; el gallego y el castellano van escritos, igual que en la lección del día
+- [x] Lo que necesita la persona adulta (materiales, seguridad y por qué pasa) sigue a un toque, sin perder nada · evidencia: test/features/aprender/aprender_xogando_test.dart (el libro de arriba y Cómo se hace en casa abren el texto entero)
+- [x] Los momentos de La sesión de 5 minutos, que abren esas mismas actividades, se juegan igual · evidencia: test/features/rutinas/franxas_hoxe_test.dart y docs/capturas/sesion-momento-es.png
+- [x] Todo sigue por debajo del tope de peso de Android · evidencia: tools/voces_android.py (medido el 27/12/2026: unos 458 MB, con tope de 476)
 
 ## O-20261226-7 · Todo a main y el build único de iPhone y Android
 
