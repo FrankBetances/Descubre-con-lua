@@ -1234,7 +1234,7 @@ Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que p
 
 - [x] En los juegos de Aprender jugando, ninguna frase inglesa de cinco palabras o más se dice igual en dos meses o edades distintas, y cada frase cambiada tiene su voz · evidencia: tools/check_nada_repetido.py y tools/check_voice_coverage.py, dentro de tools/gates.sh
 - [x] Los controles que corre Claude Code antes de enviar son los mismos que corre GitHub · evidencia: tools/gates_rapidos.sh (saca la lista de tools/gates.sh)
-- [x] Todo está en main, con la comprobación de GitHub en verde · evidencia: run 52171785454 de main en verde, commit 7521129f2 (.github/workflows/ci.yml)
+- [x] Todo está en main, con la comprobación de GitHub en verde · evidencia: .github/workflows/ci.yml, run 52171785454 de main en verde, commit 7521129f2
 
 ## O-20261227-2 · Lanzar el build único con los juegos nuevos
 
@@ -1243,8 +1243,8 @@ Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que p
 Estado: abierta
 Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/workflows/ios-testflight.yml (iPhone); el diseño, el de O-20261227-1, que Frank ha visto en docs/capturas/o20261227-rueda-y-juegos.png.
 
-- [x] Los juegos nuevos están en main, con su comprobación en verde en la rama y en main · evidencia: runs 52163815158 (rama) y 52171785454 (main) en verde, commit 7521129f2 (.github/workflows/ci.yml)
-- [x] Un solo lanzamiento: el fichero firmado para Google Play sale del run de main y la app de iPhone llega a TestFlight · evidencia: del mismo commit de main, 7521129f2: AAB 832 firmado, 478 MB (run 52171785261, .github/workflows/aab.yml) e iPhone 31 en TestFlight (run 52171785315). Antes salieron el iPhone 30 y el AAB 828, con el fallo del segundo toque
+- [x] Los juegos nuevos están en main, con su comprobación en verde en la rama y en main · evidencia: .github/workflows/ci.yml, runs 52163815158 (rama) y 52171785454 (main) en verde, commit 7521129f2
+- [x] Un solo lanzamiento: el fichero firmado para Google Play sale del run de main y la app de iPhone llega a TestFlight · evidencia: .github/workflows/aab.yml, run 52171785261 (AAB 832 firmado, 478 MB), y .github/workflows/ios-testflight.yml, run 52171785315 (iPhone 31), los dos del commit 7521129f2 de main. Antes salieron el iPhone 30 y el AAB 828, con el fallo del segundo toque
 
 ## O-20261227-1 · Aprender jugando se juega como un día de la rueda: imágenes, preguntas con tarjetas y frases pequeñas
 
