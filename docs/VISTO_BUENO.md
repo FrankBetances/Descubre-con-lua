@@ -17,3 +17,4 @@ Permisos:
 - permiso 5cb7cdc90e39 · captura docs/capturas/o20261226-cinco-edades.png · 26/12/2026 · «Cuando acabes Mergea y push al main»
 - permiso bf1afb181831 · captura docs/capturas/o20261226-hoy-cinco-edades.png · 26/12/2026 · «Subo todo a main y lanza el build único de iPhone y Android»
 - permiso fe5ca418f41f · captura docs/capturas/o20261227-rueda-y-juegos.png · 27/12/2026 · «Avanza y lanza el build»
+- permiso ad9ef4a6426e · captura docs/capturas/o20261227-rueda-y-juegos.png · 27/12/2026 · «Termina todo el trabajo pendiente y luego push y Mergea al main»
