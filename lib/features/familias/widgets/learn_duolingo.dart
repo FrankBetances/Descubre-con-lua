@@ -1851,6 +1851,7 @@ class _Fin extends StatelessWidget {
             steam: steam,
             nome: nome,
             confeti: false,
+            deXogo: !conPremios,
           ),
         ] else
           CelebracionXuntos(

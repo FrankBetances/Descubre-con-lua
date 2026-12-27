@@ -609,6 +609,7 @@ class FelicitacionAcertos extends StatefulWidget {
     this.steam,
     this.nome,
     this.confeti = true,
+    this.deXogo = false,
   });
 
   /// En orden de acierto; los repetidos por id se enseñan una vez.
@@ -619,6 +620,10 @@ class FelicitacionAcertos extends StatefulWidget {
   final String? steam;
   final String? nome;
   final bool confeti;
+
+  /// O-20261227-1: en un juego se mira, se traza y se pinta; no se felicita
+  /// por haber escuchado.
+  final bool deXogo;
 
   @override
   State<FelicitacionAcertos> createState() => _FelicitacionAcertosState();
@@ -649,7 +654,11 @@ class _FelicitacionAcertosState extends State<FelicitacionAcertos> {
     final steam = widget.steam?.trim() ?? '';
     final nome = widget.nome?.trim() ?? '';
     final titular = _animos?.texto(
-            acertos.isEmpty ? 'final_sen_acertos' : 'final',
+            acertos.isEmpty
+                ? 'final_sen_acertos'
+                : widget.deXogo
+                    ? 'final_xogo'
+                    : 'final',
             semente,
             0,
             lang) ??

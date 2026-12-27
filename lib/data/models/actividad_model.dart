@@ -107,6 +107,9 @@ class Actividad {
   /// O-20261227-1: lo que se juega en la pantalla, paso a paso.
   final List<PasoXogo> xogo;
 
+  /// El dibujo de su tarjeta: distinto del de sus vecinas de mes y de materia.
+  final LaminaXogo? portada;
+
   const Actividad({
     required this.id,
     required this.area,
@@ -128,6 +131,7 @@ class Actividad {
     required this.variacion,
     this.edadMeses,
     this.xogo = const [],
+    this.portada,
   });
 
   /// Sin edad en meses, vale para cualquiera del curso.
@@ -168,11 +172,15 @@ class Actividad {
         for (final p in (j['xogo'] as List?) ?? const [])
           PasoXogo.fromJson(Map<String, dynamic>.from(p as Map)),
       ]),
+      portada: j['portada'] is Map
+          ? LaminaXogo.fromJson(Map<String, dynamic>.from(j['portada'] as Map))
+          : null,
     );
   }
 
-  /// El dibujo de su tarjeta: el del primer paso.
+  /// El dibujo de su tarjeta.
   LaminaXogo? get lamina {
+    if (portada != null) return portada;
     for (final p in xogo) {
       if (p.laminas.isNotEmpty) return p.laminas.first;
     }

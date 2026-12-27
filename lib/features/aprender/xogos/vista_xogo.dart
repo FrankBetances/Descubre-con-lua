@@ -324,10 +324,10 @@ class _VistaXogoState extends State<VistaXogo> {
                       liveRegion: true,
                       child: _feito
                           ? texto('acerto',
-                              a.texto('acerto', widget.id, 0, widget.lang))
+                              a.texto('acerto_xogo', widget.id, 0, widget.lang))
                           : texto(
                               'animo',
-                              a.texto('animo', widget.id, _probas - 1,
+                              a.texto('animo_xogo', widget.id, _probas - 1,
                                   widget.lang)),
                     ),
                   ),

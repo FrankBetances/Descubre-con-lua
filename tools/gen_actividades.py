@@ -120,6 +120,33 @@ def montar(curso: str, mes: int) -> list[dict]:
     return sorted(out, key=lambda x: x["semana"])
 
 
+# El dibujo que mejor cuenta la actividad, cuando el primero ya está cogido.
+PORTADA = {("curso_5_6", "astronomia", 2): "Upside-down"}
+
+
+def portadas(curso: str, acts: list[dict]) -> None:
+    """El dibujo de cada tarjeta: el primero del juego que no lleve ya otra
+    actividad del mismo mes ni de la misma materia."""
+    usadas: set[tuple] = set()
+
+    def debuxos(a: dict) -> list[dict]:
+        ls = []
+        for p in a["xogo"]:
+            l = p.get("laminas", [])
+            ls += [l[p["resposta"]]] if p["tipo"] == "toca" else l
+        fixo = PORTADA.get((curso, a["area"], a["mes"]))
+        return [l for l in ls if fixo in (None, l["en"])]
+
+    # Las que tienen menos dibujos eligen antes.
+    for a in sorted(acts, key=lambda a: len({l["clave"] for l in debuxos(a)})):
+        sitios = lambda l: {("m", a["mes"], l["clave"]), ("a", a["area"], l["clave"])}
+        libre = [l for l in debuxos(a) if not sitios(l) & usadas]
+        if not libre:
+            raise SystemExit(f"FALLO: {curso} {a['id']}: sin dibujo propio para su tarjeta")
+        a["portada"] = {k: libre[0][k] for k in ("clave", "en", "gl", "es")}
+        usadas |= sitios(libre[0])
+
+
 def main() -> int:
     args = sys.argv[1:]
     if args[:1] == ["--datos"]:
@@ -139,6 +166,7 @@ def main() -> int:
     mal = 0
     for curso in CURSOS:
         acts = [a for m in MESES for a in montar(curso, m)]
+        portadas(curso, acts)
         txt = json.dumps({"version": 1, "actividades": acts}, ensure_ascii=False, indent=1) + "\n"
         destino = SALIDA / f"actividades_{curso}.json"
         if "--check" in args:
