@@ -141,6 +141,7 @@ class TocaECelebra extends StatefulWidget {
     this.senAvaliar,
     this.debaixo,
     this.senMarco,
+    this.ladoMaximo,
     this.soImaxe = false,
     this.senMensaxe = false,
   });
@@ -181,6 +182,9 @@ class TocaECelebra extends StatefulWidget {
   /// El ancho de una lámina sola que se toca tal cual, sin tarjeta: así
   /// conserva el tamaño y el dibujo que tenía antes de poder tocarse.
   final double? senMarco;
+
+  /// El ancho mayor de cada tarjeta; por defecto, [_ladoMaximo].
+  final double? ladoMaximo;
 
   /// Solo la imagen, con el ancho de [senMarco] y sin el mensaje de Lúa
   /// debajo: para una casilla pequeña que se mide por dentro.
@@ -329,7 +333,9 @@ class _TocaECelebraState extends State<TocaECelebra>
                 final cols = math.max(1, math.min(widget.columnas ?? n, caben));
                 // Una imagen sola no crece hasta tapar el texto de debajo.
                 final ancho = math.min(
-                    widget.senMarco ?? (n == 1 ? _ladoSola : _ladoMaximo),
+                    widget.senMarco ??
+                        widget.ladoMaximo ??
+                        (n == 1 ? _ladoSola : _ladoMaximo),
                     (c.maxWidth - _oco * (cols - 1)) / cols);
                 return SizedBox(
                   width: double.infinity,

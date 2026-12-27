@@ -104,23 +104,34 @@ class _VistaXogoState extends State<VistaXogo> {
       case TipoXogo.mira:
       case TipoXogo.toca:
       case TipoXogo.fai:
-        return TocaECelebra(
-          preguntaId: widget.id,
-          opciones: [for (final (i, l) in x.laminas.indexed) _opcion(i, l)],
-          respuesta: x.resposta?.toString(),
-          language: widget.lang,
-          audioService: widget.audioService,
-          onAcerto: (o) {
-            setState(() => _feito = true);
-            widget.onAcerto(o);
-          },
-          onSenAcerto: _outraVez,
-          senMensaxe: true,
-          prefixoClave: 'xogo_toca',
-          columnas: x.laminas.length > 2 ? 2 : null,
-          senMarco: x.laminas.length == 1 ? 340 : null,
-          onRepetir: widget.audioService == null ? null : () => _soar(x.en),
-        );
+        return LayoutBuilder(builder: (context, c) {
+          // Dos tarjetas van una bajo otra si así son más grandes.
+          final (lado, cols) =
+              repartir(2, c.maxWidth, alto - 32, maximo: _ladoDous);
+          final dous = x.laminas.length == 2;
+          return TocaECelebra(
+            preguntaId: widget.id,
+            opciones: [for (final (i, l) in x.laminas.indexed) _opcion(i, l)],
+            respuesta: x.resposta?.toString(),
+            language: widget.lang,
+            audioService: widget.audioService,
+            onAcerto: (o) {
+              setState(() => _feito = true);
+              widget.onAcerto(o);
+            },
+            onSenAcerto: _outraVez,
+            senMensaxe: true,
+            prefixoClave: 'xogo_toca',
+            columnas: dous
+                ? cols
+                : x.laminas.length > 2
+                    ? 2
+                    : null,
+            ladoMaximo: dous ? lado : null,
+            senMarco: x.laminas.length == 1 ? 340 : null,
+            onRepetir: widget.audioService == null ? null : () => _soar(x.en),
+          );
+        });
       case TipoXogo.conta:
         return XogoConta(
           lamina: x.laminas.first,
@@ -341,6 +352,9 @@ class _VistaXogoState extends State<VistaXogo> {
   }
 }
 
+/// Una o dos imágenes: las de los más pequeños, las más grandes.
+const _ladoDous = 230.0;
+
 /// El lado más grande con el que caben [n] cuadrados en [ancho] por [alto], y
 /// en cuántas columnas.
 (double, int) repartir(int n, double ancho, double alto,
@@ -496,7 +510,8 @@ class _XogoContaState extends State<XogoConta> {
   Widget build(BuildContext context) {
     final n = widget.numero;
     return LayoutBuilder(builder: (context, c) {
-      final (lado, cols) = repartir(n, c.maxWidth, widget.alto - 68);
+      final (lado, cols) = repartir(n, c.maxWidth, widget.alto - 68,
+          maximo: n <= 2 ? _ladoDous : 170);
       return Column(
         children: [
           Center(
@@ -991,7 +1006,7 @@ class _XogoDestapaState extends State<XogoDestapa> {
     final gl = widget.lang == AppLanguage.gl;
     return LayoutBuilder(builder: (context, c) {
       final (lado, cols) = repartir(n, c.maxWidth, widget.alto,
-          oco: 10, maximo: n == 1 ? 300 : 170);
+          oco: 10, maximo: switch (n) { 1 => 300, 2 => _ladoDous, _ => 170 });
       return Center(
         child: SizedBox(
           width: lado * cols + 10 * (cols - 1) + 0.5,
