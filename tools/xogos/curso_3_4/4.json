@@ -1,0 +1,69 @@
+{
+ "o_arco_da_vella": [
+  {"t": "destapa", "f": ["Que se xunta no ceo?", "¿Qué se junta en el cielo?", "What meets in the sky?"], "l": ["Rain", "Sun"]},
+  {"t": "rasca", "f": ["Chuvia e sol... que aparece?", "Lluvia y sol... ¿qué aparece?", "Rain and sun... what appears?"], "l": ["Rainbow"]},
+  {"t": "toca", "f": ["Que che ten que dar nas costas?", "¿Qué te tiene que dar en la espalda?", "What should be behind you?"], "l": ["Moon", "Sun", "Snow"], "r": 1},
+  {"t": "traza", "f": ["Debuxa o arco da vella", "Dibuja el arcoíris", "Draw the rainbow's curve!"], "l": [], "figura": "arco"},
+  {"t": "toca", "f": ["Cal ten moitas cores?", "¿Cuál tiene muchos colores?", "Which one has lots of colours?"], "l": ["Stone", "Milk", "Rainbow"], "r": 2},
+  {"t": "pinta", "f": ["Pinta o teu arco de cores", "Pinta tu arco de colores", "Paint your own rainbow!"], "l": ["Rainbow"]},
+  {"t": "fai", "f": ["Agora, de costas ao sol a buscalo!", "¡Ahora, de espaldas al sol a buscarlo!", "Now turn your back to the sun!"], "l": ["Look up"]}
+ ],
+ "cheirar_e_soprar": [
+  {"t": "destapa", "f": ["Que cheiramos e que sopramos?", "¿Qué olemos y qué soplamos?", "What do we smell and blow?"], "l": ["Flower", "Candle"]},
+  {"t": "toca", "f": ["Con que cheiras a flor?", "¿Con qué hueles la flor?", "What do you smell a flower with?"], "l": ["Nose", "Ears", "Foot"], "r": 0},
+  {"t": "parella", "f": ["Cheiras ou sopras?", "¿Hueles o soplas?", "Smell it or blow it?"], "l": ["Smell", "Flower", "Blow", "Candle"]},
+  {"t": "conta", "f": ["Cinco velas para soprar amodo!", "¡Cinco velas para soplar despacio!", "Five candles to blow slowly!"], "l": ["Candle"], "n": 5},
+  {"t": "toca", "f": ["Que sopras sen que queime?", "¿Qué soplas sin que queme?", "What can you blow that won't burn?"], "l": ["Stone", "Fluffy seeds", "Chair"], "r": 1},
+  {"t": "fai", "f": ["Agora, ule a flor e sopra!", "¡Ahora, huele la flor y sopla!", "Now smell the flower and blow!"], "l": ["Smell the flower"]}
+ ],
+ "flores_que_se_abren": [
+  {"t": "mira", "f": ["A flor de papel está durmindo", "La flor de papel está dormida", "The paper flower is asleep"], "l": ["Paper", "Flower"]},
+  {"t": "toca", "f": ["Onde a pos para que esperte?", "¿Dónde la pones para que despierte?", "Where do you put it to wake up?"], "l": ["Box", "Shoe", "Water"], "r": 2},
+  {"t": "ordena", "f": ["Papel, auga e... ábrese!", "Papel, agua y... ¡se abre!", "Paper, water, then it opens!"], "l": ["Paper", "Water", "Open like a flower"]},
+  {"t": "rasca", "f": ["Que se abriu no prato?", "¿Qué se ha abierto en el plato?", "What opened up on the plate?"], "l": ["Flower"]},
+  {"t": "conta", "f": ["Conta cinco flores abertas!", "¡Cuenta cinco flores abiertas!", "Count five open flowers!"], "l": ["Flower"], "n": 5},
+  {"t": "fai", "f": ["Agora, a flor de papel á auga!", "¡Ahora, la flor de papel al agua!", "Now float your paper flower!"], "l": ["Water"]}
+ ],
+ "petalos_dende_o_centro": [
+  {"t": "toca", "f": ["Onde medra o talo da flor?", "¿Dónde crece el tallo de la flor?", "Where does a flower stem grow?"], "l": ["Spoon", "Soil", "Chair"], "r": 1},
+  {"t": "traza", "f": ["Fai o centro redondo da flor", "Haz el centro redondo de la flor", "Draw the round middle!"], "l": [], "figura": "circulo"},
+  {"t": "traza", "f": ["Saca raios desde o centro", "Saca rayos desde el centro", "Draw lines out from the middle!"], "l": [], "figura": "sol"},
+  {"t": "traza", "f": ["Baixa o talo ata a terra", "Baja el tallo hasta la tierra", "Draw the stem down to the soil!"], "l": ["Flower", "Soil"], "figura": "baixada"},
+  {"t": "toca", "f": ["Con que regas a flor?", "¿Con qué riegas la flor?", "What do you water the flower with?"], "l": ["Watering can", "Spoon", "Hat"], "r": 0},
+  {"t": "pinta", "f": ["Pinta a túa flor con pétalos", "Pinta tu flor con pétalos", "Paint your flower with petals!"], "l": ["Flower"]},
+  {"t": "fai", "f": ["Agora, debuxade unha flor enorme!", "¡Ahora, dibujad una flor enorme!", "Now draw a huge flower!"], "l": ["Crayon"]}
+ ],
+ "cantas_patas": [
+  {"t": "destapa", "f": ["Que bichos veñen hoxe?", "¿Qué bichos vienen hoy?", "Which creatures are coming?"], "l": ["Ant", "Spider", "Snail"]},
+  {"t": "conta", "f": ["Formiga: unha palmada por pata dun lado", "Hormiga: una palmada por pata de un lado", "Ant: one clap per leg, one side"], "l": ["Clap"], "n": 3},
+  {"t": "conta", "f": ["Araña: unha palmada por pata dun lado", "Araña: una palmada por pata de un lado", "Spider: one clap per leg, one side"], "l": ["Clap"], "n": 4},
+  {"t": "toca", "f": ["Quen ten oito patas?", "¿Quién tiene ocho patas?", "Who has eight legs?"], "l": ["Ant", "Spider", "Bird"], "r": 1},
+  {"t": "toca", "f": ["Quen anda só con dúas patas?", "¿Quién anda solo con dos patas?", "Who walks on just two legs?"], "l": ["Dog", "Ant", "Bird"], "r": 2},
+  {"t": "clasifica", "f": ["Ten patas ou non ten?", "¿Tiene patas o no tiene?", "Legs or no legs?"], "l": ["Ant", "Snail", "Spider", "Dog"], "c": ["Legs", "Worm"], "v": [0, 1, 0, 0]},
+  {"t": "fai", "f": ["Agora, contade patas sen repetir!", "¡Ahora, contad patas sin repetir!", "Now count legs, one by one!"], "l": ["Magnifying glass"]}
+ ],
+ "a_palabra_mais_longa": [
+  {"t": "destapa", "f": ["Tres bichos, tres palabras!", "¡Tres bichos, tres palabras!", "Three creatures, three words!"], "l": ["Ladybird", "Ant", "Spider"]},
+  {"t": "conta", "f": ["Xo-a-ni-ña! Cantas palmadas?", "¡Ma-ri-qui-ta! ¿Cuántas palmadas?", "Clap along! How many claps?"], "l": ["Clap"], "n": 4},
+  {"t": "conta", "f": ["A-ra-ña! E agora, cantas?", "¡A-ra-ña! Y ahora, ¿cuántas?", "Next word! How many claps?"], "l": ["Clap"], "n": 3},
+  {"t": "toca", "f": ["Cal é a palabra máis longa?", "¿Cuál es la palabra más larga?", "Which word is the longest?"], "l": ["Spider", "Ant", "Ladybird"], "r": 2},
+  {"t": "clasifica", "f": ["Longa como xoaniña ou curta como pan?", "¿Larga como mariquita o corta como pan?", "Long like ladybird or short like bread?"], "l": ["Butterfly", "Sun", "Crocodile", "Train"], "c": ["Ladybird", "Bread"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, un salto por cada anaco!", "¡Ahora, un salto por cada trozo!", "Now jump once for each bit!"], "l": ["Cushion jump"]}
+ ],
+ "maquinas_para_xogar": [
+  {"t": "destapa", "f": ["Que hai no parque?", "¿Qué hay en el parque?", "What is at the playground?"], "l": ["Swing", "Slide", "Boat"]},
+  {"t": "toca", "f": ["Cal vai e vén polo aire?", "¿Cuál va y viene por el aire?", "Which one goes back and forth?"], "l": ["Slide", "Swing", "Bench"], "r": 1},
+  {"t": "ordena", "f": ["Empurra, randéase e sentas", "Empujas, se balancea y te sientas", "Push, swing, then sit down"], "l": ["Push", "Swing", "Sit"]},
+  {"t": "clasifica", "f": ["Vai con rodas ou pola auga?", "¿Va con ruedas o por el agua?", "Wheels or water?"], "l": ["Car", "Boat", "Bike", "Duck"], "c": ["Wheel", "Waves"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal rola sobre rodas?", "¿Cuál rueda sobre ruedas?", "Which one rolls on wheels?"], "l": ["Car", "Boat", "Bed"], "r": 0},
+  {"t": "fai", "f": ["Agora, a remar na caixa barco!", "¡Ahora, a remar en la caja barco!", "Now row your cardboard boat!"], "l": ["Box"]}
+ ],
+ "a_mariola_do_mundo": [
+  {"t": "destapa", "f": ["A que xogan noutros parques?", "¿A qué juegan en otros parques?", "What do they play far away?"], "l": ["Hopscotch", "Chase", "Map"]},
+  {"t": "toca", "f": ["Cal é a mariola?", "¿Cuál es la rayuela?", "Which one is hopscotch?"], "l": ["Swing", "Hopscotch", "Chase"], "r": 1},
+  {"t": "conta", "f": ["Salta cinco veces! Cóntaas", "¡Salta cinco veces! Cuéntalas", "Jump five times! Count them!"], "l": ["Jump"], "n": 5},
+  {"t": "clasifica", "f": ["É de saltar ou de correr?", "¿Es de saltar o de correr?", "Jumping game or running game?"], "l": ["Hopscotch", "Chase", "Cushion jump", "Run"], "c": ["Kangaroo", "Horse"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que che di cando podes saír?", "¿Qué te dice cuándo salir?", "What tells you when to go?"], "l": ["Sock", "Traffic light", "Bed"], "r": 1},
+  {"t": "fai", "f": ["Agora, a saltar os cadros!", "¡Ahora, a saltar los cuadros!", "Now hop along the squares!"], "l": ["Hopscotch"]}
+ ]
+}

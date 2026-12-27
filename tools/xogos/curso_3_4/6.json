@@ -1,0 +1,66 @@
+{
+ "a_cara_do_reves": [
+  {"t": "rasca", "f": ["Que espello máis raro hai aquí?", "¿Qué espejo tan raro hay aquí?", "What funny mirror is this?"], "l": ["Spoon"]},
+  {"t": "toca", "f": ["Onde te podes ver do revés?", "¿Dónde puedes verte del revés?", "Where can you look upside down?"], "l": ["Sock", "Spoon", "Bread"], "r": 1},
+  {"t": "toca", "f": ["Cal está do revés?", "¿Cuál está del revés?", "Which face is upside down?"], "l": ["Face", "Upside-down"], "r": 1},
+  {"t": "destapa", "f": ["Que miramos na culler?", "¿Qué miramos en la cuchara?", "What can we spot in the spoon?"], "l": ["Eyes", "Mouth", "Sunglasses"]},
+  {"t": "toca", "f": ["Que che cobre os ollos?", "¿Qué te tapa los ojos?", "What covers your eyes?"], "l": ["Sunglasses", "Boots", "Scarf"], "r": 0},
+  {"t": "fai", "f": ["Agora, dádelle a volta á culler!", "¡Ahora, dadle la vuelta a la cuchara!", "Now flip the spoon over!"], "l": ["Spoon"]}
+ ],
+ "o_barco_pola_costa": [
+  {"t": "destapa", "f": ["Que se ve desde o barco?", "¿Qué se ve desde el barco?", "What can you see from a boat?"], "l": ["Lighthouse", "Mountain", "Boat"]},
+  {"t": "ordena", "f": ["Cadeira, lámpada e coxín!", "¡Silla, lámpara y cojín!", "Chair, lamp, then cushion!"], "l": ["Chair", "Lamp", "Cushion"]},
+  {"t": "traza", "f": ["Leva o barco ata o faro", "Lleva el barco hasta el faro", "Sail the boat to the lighthouse!"], "l": ["Boat", "Lighthouse"], "figura": "costa"},
+  {"t": "toca", "f": ["Que guía o barco lonxe da costa?", "¿Qué guía al barco lejos de la costa?", "What guides a boat far from shore?"], "l": ["Cushion", "Compass", "Spoon"], "r": 1},
+  {"t": "toca", "f": ["Cal serve para remar?", "¿Cuál sirve para remar?", "Which one can you row?"], "l": ["Bed", "Car", "Row"], "r": 2},
+  {"t": "fai", "f": ["Agora, a remar pola costa do cuarto!", "¡Ahora, a remar por la costa del cuarto!", "Now row along your room's shore!"], "l": ["Row the boat"]}
+ ],
+ "cantas_mans_mide": [
+  {"t": "destapa", "f": ["Como é de alto este castelo?", "¿Cómo de alto es este castillo?", "How tall is this castle?"], "l": ["Sandcastle"]},
+  {"t": "conta", "f": ["Man sobre man! Cantas túas?", "¡Mano sobre mano! ¿Cuántas tuyas?", "Hand over hand! How many of yours?"], "l": ["Handprint"], "n": 6},
+  {"t": "conta", "f": ["E con mans grandes, cantas?", "Y con manos grandes, ¿cuántas?", "With big hands, how many?"], "l": ["Handprint"], "n": 4},
+  {"t": "toca", "f": ["Quen ten as mans máis grandes?", "¿Quién tiene las manos más grandes?", "Who has the biggest hands?"], "l": ["Baby", "Grandpa"], "r": 1},
+  {"t": "ordena", "f": ["Do máis baixo ao máis alto", "Del más bajo al más alto", "From shortest to tallest"], "l": ["Ant", "Dog", "Giraffe"]},
+  {"t": "fai", "f": ["Agora, medide o castelo en palmos!", "¡Ahora, medid el castillo en palmos!", "Now measure your castle in hands!"], "l": ["Blocks"]}
+ ],
+ "mares_quentes_e_frios": [
+  {"t": "destapa", "f": ["Quen vive nos mares?", "¿Quién vive en los mares?", "Who lives in the seas?"], "l": ["Coral", "Whale", "Fish"]},
+  {"t": "toca", "f": ["Onde vai moito frío?", "¿Dónde hace mucho frío?", "Where is it freezing cold?"], "l": ["Beach", "Ice", "Summer"], "r": 1},
+  {"t": "clasifica", "f": ["Para a calor ou para o frío?", "¿Para el calor o para el frío?", "For hot days or cold days?"], "l": ["Sun hat", "Scarf", "Sunglasses", "Gloves"], "c": ["Sun", "Snow"], "v": [0, 1, 0, 1]},
+  {"t": "parella", "f": ["Cada foto no seu sitio", "Cada foto en su sitio", "Put each one with its place"], "l": ["Coral", "Sun", "Whale", "Ice"]},
+  {"t": "toca", "f": ["Cal é unha balea?", "¿Cuál es una ballena?", "Which one is a whale?"], "l": ["Whale", "Crab", "Coral"], "r": 0},
+  {"t": "fai", "f": ["Agora, buscade mares na pelota!", "¡Ahora, buscad mares en la pelota!", "Now find warm and cold seas!"], "l": ["Globe"]}
+ ],
+ "o_alento_da_balea": [
+  {"t": "rasca", "f": ["Quen sopra no medio do mar?", "¿Quién sopla en medio del mar?", "Who is blowing out at sea?"], "l": ["Whale"]},
+  {"t": "toca", "f": ["Que sobe a buscar a balea?", "¿Qué sube a buscar la ballena?", "What does the whale come up for?"], "l": ["Sand", "Air", "Bread"], "r": 1},
+  {"t": "clasifica", "f": ["Respira no aire ou na auga?", "¿Respira en el aire o en el agua?", "Does it breathe air or water?"], "l": ["Whale", "Fish", "Dog", "Cat"], "c": ["Air", "Water"], "v": [0, 1, 0, 0]},
+  {"t": "ordena", "f": ["Colle aire, baixa e sopra!", "¡Coge aire, baja y sopla!", "Breathe in, dive, then blow!"], "l": ["Deep breath", "Under the sea", "Blow"]},
+  {"t": "conta", "f": ["Cantas baleas soben a respirar?", "¿Cuántas ballenas suben a respirar?", "How many whales come up to breathe?"], "l": ["Whale"], "n": 3},
+  {"t": "fai", "f": ["Agora, facede de balea na alfombra!", "¡Ahora, haced de ballena en la alfombra!", "Now be whales on the rug!"], "l": ["Rug"]}
+ ],
+ "cuncha_caracola_cangrexo": [
+  {"t": "destapa", "f": ["Que hai sobre a toalla?", "¿Qué hay sobre la toalla?", "What is on the towel?"], "l": ["Shell", "Crab", "Fish"]},
+  {"t": "toca", "f": ["Cal empeza como cuncha?", "¿Cuál empieza como concha?", "Find the same first sound!"], "l": ["Fish", "Crab", "Sun"], "r": 1},
+  {"t": "toca", "f": ["Cal non empeza como casa?", "¿Cuál no empieza como casa?", "Which first sound is different?"], "l": ["Bed", "Crab", "Fish"], "r": 2},
+  {"t": "clasifica", "f": ["Empeza como cuncha ou como sol?", "¿Empieza como concha o como sol?", "Sort them by their first sound!"], "l": ["Crab", "Sofa", "House", "Snake"], "c": ["Shell", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cantos peixes hai no mar?", "¿Cuántos peces hay en el mar?", "How many fish are in the sea?"], "l": ["Fish"], "n": 3},
+  {"t": "fai", "f": ["Agora, pescade na toalla azul!", "¡Ahora, pescad en la toalla azul!", "Now go fishing on a blue towel!"], "l": ["Towel"]}
+ ],
+ "catro_estacions": [
+  {"t": "destapa", "f": ["Catro estacións! Toca e verás", "¡Cuatro estaciones! Toca y verás", "Four seasons! Tap to see them!"], "l": ["Autumn", "Winter", "Spring", "Summer"]},
+  {"t": "toca", "f": ["Cando facemos bonecos de neve?", "¿Cuándo hacemos muñecos de nieve?", "When do we build snowmen?"], "l": ["Summer", "Winter", "Spring"], "r": 1},
+  {"t": "ordena", "f": ["Outono, inverno e primavera", "Otoño, invierno y primavera", "Autumn, winter, then spring"], "l": ["Autumn", "Winter", "Spring"]},
+  {"t": "toca", "f": ["Despois do verán, que volve?", "Después del verano, ¿qué vuelve?", "What comes back after summer?"], "l": ["Spring", "Winter", "Autumn"], "r": 2},
+  {"t": "traza", "f": ["Leva a Terra arredor do sol", "Lleva la Tierra alrededor del sol", "Take the Earth round the sun!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "fai", "f": ["Agora, a Terra arredor da lámpada!", "¡Ahora, la Tierra alrededor de la lámpara!", "Now take Earth round the lamp!"], "l": ["Ball"]}
+ ],
+ "a_postal_de_garabatos": [
+  {"t": "mira", "f": ["Alguén agarda as túas novas!", "¡Alguien espera tus noticias!", "Someone is waiting to hear from you!"], "l": ["Postcard"]},
+  {"t": "traza", "f": ["Debuxa ondas para a postal", "Dibuja olas para la postal", "Draw waves on your postcard!"], "l": [], "figura": "onda"},
+  {"t": "pinta", "f": ["Pinta o teu debuxo para mandar", "Pinta tu dibujo para enviar", "Paint a picture to send!"], "l": []},
+  {"t": "toca", "f": ["Onde se bota a postal?", "¿Dónde se echa la postal?", "Where do you post a card?"], "l": ["Postbox", "Pot", "Bed"], "r": 0},
+  {"t": "toca", "f": ["Que facemos coa man ao marchar?", "¿Qué hacemos con la mano al irnos?", "What do we do when we leave?"], "l": ["Sleep", "Goodbye", "Eat"], "r": 1},
+  {"t": "fai", "f": ["Agora, a entregar a postal!", "¡Ahora, a entregar la postal!", "Now give your postcard away!"], "l": ["Send a postcard"]}
+ ]
+}

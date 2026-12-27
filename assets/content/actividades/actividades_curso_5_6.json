@@ -66,7 +66,119 @@
     "es": "Antes del cuento, votad entre dos libros levantando la mano, y que sea el niño o la niña quien cuente y diga el resultado.",
     "en": "Before the story, vote between two books with a show of hands, and let your child do the counting and announce the winner."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Tres froitas para a merenda!",
+      "es": "¡Tres frutas para la merienda!",
+      "en": "Three fruits for tea!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_apple",
+       "en": "Apple",
+       "gl": "Mazá",
+       "es": "Manzana"
+      },
+      {
+       "clave": "pal_pal_banana",
+       "en": "Banana",
+       "gl": "Plátano",
+       "es": "Plátano"
+      },
+      {
+       "clave": "pal_pear",
+       "en": "Pear",
+       "gl": "Pera",
+       "es": "Pera"
+      }
+     ]
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Cada voto, un vaso! Mazá: conta",
+      "es": "¡Cada voto, un vaso! Manzana: cuenta",
+      "en": "One vote, one cup! Count the apple votes"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cup",
+       "en": "Cup",
+       "gl": "Vaso",
+       "es": "Vaso"
+      }
+     ],
+     "numero": 5
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "E os votos ao plátano?",
+      "es": "¿Y los votos al plátano?",
+      "en": "And how many votes for banana?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cup",
+       "en": "Cup",
+       "gl": "Vaso",
+       "es": "Vaso"
+      }
+     ],
+     "numero": 8
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Mazá cinco, plátano oito. Quen gaña?",
+      "es": "Manzana cinco, plátano ocho. ¿Quién gana?",
+      "en": "Apple five, banana eight. Which one wins?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_apple",
+       "en": "Apple",
+       "gl": "Mazá",
+       "es": "Manzana"
+      },
+      {
+       "clave": "pal_pal_banana",
+       "en": "Banana",
+       "gl": "Plátano",
+       "es": "Plátano"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Anota o oito do plátano",
+      "es": "Apunta el ocho del plátano",
+      "en": "Write eight for the banana!"
+     },
+     "laminas": [],
+     "figura": "8"
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, votade a vosa merenda!",
+      "es": "¡Ahora, votad vuestra merienda!",
+      "en": "Now vote for your own tea!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_count_votes",
+       "en": "Count votes",
+       "gl": "Contar votos",
+       "es": "Contar votos"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "lectura_fonologica.5.9.1.o_gato_non_entra_na_reunion",
@@ -128,7 +240,164 @@
     "es": "En la mesa, di cuatro palabras entre las que se esconde una intrusa y que la cace; después prepara una trampa para ti.",
     "en": "At the table, offer four words with one intruder hiding among them, then swap so your child sets a trap for you."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Quen quere entrar na reunión?",
+      "es": "¿Quién quiere entrar en la reunión?",
+      "en": "Who wants to join the meeting?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_bread",
+       "en": "Bread",
+       "gl": "Pan",
+       "es": "Pan"
+      },
+      {
+       "clave": "pal_sand_pie",
+       "en": "Sand pie",
+       "gl": "Flan de area",
+       "es": "Flan de arena"
+      },
+      {
+       "clave": "pal_cat",
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cal remata coma plan?",
+      "es": "¿Cuál termina como plan?",
+      "en": "Which one has the same ending as plan?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cat",
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato"
+      },
+      {
+       "clave": "pal_shoe",
+       "en": "Shoe",
+       "gl": "Zapato",
+       "es": "Zapato"
+      },
+      {
+       "clave": "pal_bread",
+       "en": "Bread",
+       "gl": "Pan",
+       "es": "Pan"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Pan, flan e gato. Cal non rima?",
+      "es": "Pan, flan y gato. ¿Cuál no rima?",
+      "en": "Which one does not belong in the rhyme?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cat",
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato"
+      },
+      {
+       "clave": "pal_bread",
+       "en": "Bread",
+       "gl": "Pan",
+       "es": "Pan"
+      },
+      {
+       "clave": "pal_sand_pie",
+       "en": "Sand pie",
+       "gl": "Flan de area",
+       "es": "Flan de arena"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "clasifica",
+     "frase": {
+      "gl": "Remata coma pan ou coma gato?",
+      "es": "¿Termina como pan o como gato?",
+      "en": "Match the same endings!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_duck",
+       "en": "Duck",
+       "gl": "Pato",
+       "es": "Pato"
+      },
+      {
+       "clave": "pal_sand_pie",
+       "en": "Sand pie",
+       "gl": "Flan de area",
+       "es": "Flan de arena"
+      },
+      {
+       "clave": "pal_shoe",
+       "en": "Shoe",
+       "gl": "Zapato",
+       "es": "Zapato"
+      },
+      {
+       "clave": "pal_tulip",
+       "en": "Tulip",
+       "gl": "Tulipán",
+       "es": "Tulipán"
+      }
+     ],
+     "cestos": [
+      {
+       "clave": "pal_bread",
+       "en": "Bread",
+       "gl": "Pan",
+       "es": "Pan"
+      },
+      {
+       "clave": "pal_cat",
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato"
+      }
+     ],
+     "cesto": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, buscade un socio que rime!",
+      "es": "¡Ahora, buscad un socio que rime!",
+      "en": "Now find a new friend that rhymes!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_thumbs_up",
+       "en": "Thumbs up",
+       "gl": "Polgar arriba",
+       "es": "Pulgar arriba"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "historia_universal.5.9.2.a_pedra_do_dolmen",
@@ -195,7 +464,180 @@
     "es": "De camino al cole, buscad cosas que necesiten varias personas para moverse o que se hayan hecho en equipo, como un muro de piedra.",
     "en": "On the way to school, spot things that would take several people to move, or that were built by a team, like a stone wall."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "mira",
+     "frase": {
+      "gl": "Unha pedra enorme! Como a levamos?",
+      "es": "¡Una piedra enorme! ¿Cómo la llevamos?",
+      "en": "A giant stone! How can we move it?"
+     },
+     "laminas": [
+      {
+       "clave": "vigo_nat_118",
+       "en": "Stone",
+       "gl": "Pedra",
+       "es": "Piedra"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Quen move mellor unha pedra pesada?",
+      "es": "¿Quién mueve mejor una piedra pesada?",
+      "en": "Who can best move a heavy stone?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_team",
+       "en": "Team",
+       "gl": "Equipo",
+       "es": "Equipo"
+      },
+      {
+       "clave": "pal_cat",
+       "en": "Cat",
+       "gl": "Gato",
+       "es": "Gato"
+      },
+      {
+       "clave": "pal_duck",
+       "en": "Duck",
+       "gl": "Pato",
+       "es": "Pato"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Primeiro só, logo en equipo e tubos",
+      "es": "Primero solo, luego en equipo y tubos",
+      "en": "First alone, then a team, then rollers"
+     },
+     "laminas": [
+      {
+       "clave": "pal_push",
+       "en": "Push",
+       "gl": "Empurrar",
+       "es": "Empujar"
+      },
+      {
+       "clave": "pal_team",
+       "en": "Team",
+       "gl": "Equipo",
+       "es": "Equipo"
+      },
+      {
+       "clave": "pal_tube",
+       "en": "Tube",
+       "gl": "Tubo",
+       "es": "Tubo"
+      }
+     ]
+    },
+    {
+     "tipo": "clasifica",
+     "frase": {
+      "gl": "Roda ou non roda?",
+      "es": "¿Rueda o no rueda?",
+      "en": "Does it roll or not?"
+     },
+     "laminas": [
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      },
+      {
+       "clave": "pal_book",
+       "en": "Book",
+       "gl": "Libro",
+       "es": "Libro"
+      },
+      {
+       "clave": "pal_tube",
+       "en": "Tube",
+       "gl": "Tubo",
+       "es": "Tubo"
+      },
+      {
+       "clave": "pal_house",
+       "en": "House",
+       "gl": "Casa",
+       "es": "Casa"
+      }
+     ],
+     "cestos": [
+      {
+       "clave": "pal_wheel",
+       "en": "Wheel",
+       "gl": "Roda",
+       "es": "Rueda"
+      },
+      {
+       "clave": "pal_box",
+       "en": "Box",
+       "gl": "Caixa",
+       "es": "Caja"
+      }
+     ],
+     "cesto": [
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que se pon debaixo para rodar a pedra?",
+      "es": "¿Qué se pone debajo para rodar la piedra?",
+      "en": "What goes under the stone to roll it?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pillow",
+       "en": "Pillow",
+       "gl": "Almofada",
+       "es": "Almohada"
+      },
+      {
+       "clave": "pal_log",
+       "en": "Log",
+       "gl": "Tronco caído",
+       "es": "Tronco caído"
+      },
+      {
+       "clave": "pal_blanket",
+       "en": "Blanket",
+       "gl": "Manta",
+       "es": "Manta"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, tirade todos á vez!",
+      "es": "¡Ahora, tirad todos a la vez!",
+      "en": "Now all pull together!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pull_up_the_rope",
+       "en": "Pull up the rope",
+       "gl": "Tirar da corda",
+       "es": "Tirar de la cuerda"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "escritura.5.9.2.tres_vinetas_para_o_equipo",
@@ -257,7 +699,152 @@
     "es": "Sin papel, planead la hora de acostarse en tres pasos con los dedos y que reparta un papel a cada persona, incluso al peluche.",
     "en": "Without paper, plan bedtime in three steps on your fingers, and let your child give everyone a role, even the teddy."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Misión: pór a mesa!",
+      "es": "¡Misión: poner la mesa!",
+      "en": "Mission: lay the table!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_plate",
+       "en": "Plate",
+       "gl": "Prato",
+       "es": "Plato"
+      },
+      {
+       "clave": "pal_cup",
+       "en": "Cup",
+       "gl": "Vaso",
+       "es": "Vaso"
+      },
+      {
+       "clave": "pal_pal_spoon",
+       "en": "Spoon",
+       "gl": "Culler",
+       "es": "Cuchara"
+      }
+     ]
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Catro na mesa: cantos pratos?",
+      "es": "Cuatro a la mesa: ¿cuántos platos?",
+      "en": "Four at the table: count the plates!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_plate",
+       "en": "Plate",
+       "gl": "Prato",
+       "es": "Plato"
+      }
+     ],
+     "numero": 4
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Debuxar, pór a mesa e comer",
+      "es": "Dibujar, poner la mesa y comer",
+      "en": "Draw, lay the table, then eat"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pencil",
+       "en": "Pencil",
+       "gl": "Lapis",
+       "es": "Lápiz"
+      },
+      {
+       "clave": "pal_table",
+       "en": "Table",
+       "gl": "Mesa",
+       "es": "Mesa"
+      },
+      {
+       "clave": "pal_eat",
+       "en": "Eat",
+       "gl": "Comer",
+       "es": "Comer"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Con que debuxas o teu plan?",
+      "es": "¿Con qué dibujas tu plan?",
+      "en": "What do you draw your plan with?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pal_spoon",
+       "en": "Spoon",
+       "gl": "Culler",
+       "es": "Cuchara"
+      },
+      {
+       "clave": "pal_pencil",
+       "en": "Pencil",
+       "gl": "Lapis",
+       "es": "Lápiz"
+      },
+      {
+       "clave": "pal_cup",
+       "en": "Cup",
+       "gl": "Vaso",
+       "es": "Vaso"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Tres viñetas: escribe o tres",
+      "es": "Tres viñetas: escribe el tres",
+      "en": "Three pictures: write a three!"
+     },
+     "laminas": [],
+     "figura": "3"
+    },
+    {
+     "tipo": "pinta",
+     "frase": {
+      "gl": "Debuxa o teu primeiro paso",
+      "es": "Dibuja tu primer paso",
+      "en": "Draw your first step!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_plate",
+       "en": "Plate",
+       "gl": "Prato",
+       "es": "Plato"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, o voso plan á mesa!",
+      "es": "¡Ahora, vuestro plan a la mesa!",
+      "en": "Now try your plan at the table!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_family_table",
+       "en": "Family table",
+       "gl": "Mesa familiar",
+       "es": "Mesa familiar"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "steam_fenomenos.5.9.3.o_negro_que_non_era_negro",
@@ -324,7 +911,136 @@
     "es": "En el baño, contad la historia del punto negro que un día se mojó y descubrió que llevaba dentro muchos amigos de colores.",
     "en": "In the bath, tell the tale of the black dot who got wet one day and found lots of colourful friends tucked inside."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Que se agocha no rotulador negro?",
+      "es": "¿Qué se esconde en el rotulador negro?",
+      "en": "What is hiding in the black pen?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_blue",
+       "en": "Blue",
+       "gl": "Azul",
+       "es": "Azul"
+      },
+      {
+       "clave": "pal_yellow",
+       "en": "Yellow",
+       "gl": "Amarelo, amarela",
+       "es": "Amarillo, amarilla"
+      },
+      {
+       "clave": "vermello",
+       "en": "Red",
+       "gl": "Vermello, vermella",
+       "es": "Rojo, roja"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que sobe polo papel coas cores?",
+      "es": "¿Qué sube por el papel con los colores?",
+      "en": "What climbs the paper with the colours?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sand",
+       "en": "Sand",
+       "gl": "Area",
+       "es": "Arena"
+      },
+      {
+       "clave": "auga",
+       "en": "Water",
+       "gl": "Auga",
+       "es": "Agua"
+      },
+      {
+       "clave": "pal_pebble",
+       "en": "Pebble",
+       "gl": "Pedriña",
+       "es": "Piedrecita"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Sobe coa auga polo papel",
+      "es": "Sube con el agua por el papel",
+      "en": "Climb up the paper with the water!"
+     },
+     "laminas": [],
+     "figura": "costa"
+    },
+    {
+     "tipo": "rasca",
+     "frase": {
+      "gl": "Rasca e mira saír as cores",
+      "es": "Rasca y mira salir los colores",
+      "en": "Scratch and watch the colours come out!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_rainbow",
+       "en": "Rainbow",
+       "gl": "Arco da vella",
+       "es": "Arcoíris"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Azul e amarelo mesturados fan...",
+      "es": "Azul y amarillo mezclados hacen...",
+      "en": "Blue and yellow mixed together make..."
+     },
+     "laminas": [
+      {
+       "clave": "vermello",
+       "en": "Red",
+       "gl": "Vermello, vermella",
+       "es": "Rojo, roja"
+      },
+      {
+       "clave": "pal_black",
+       "en": "Black",
+       "gl": "Negro, negra",
+       "es": "Negro, negra"
+      },
+      {
+       "clave": "pal_green",
+       "en": "Green",
+       "gl": "Verde",
+       "es": "Verde"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, o segredo do negro!",
+      "es": "¡Ahora, el secreto del negro!",
+      "en": "Now find the black pen's secret!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_water_cup",
+       "en": "Water cup",
+       "gl": "Vaso de auga",
+       "es": "Vaso de agua"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cuerpo_humano.5.9.3.o_calcetin_no_caldeiro",
@@ -391,7 +1107,144 @@
     "es": "En el parque, fijaos en alguien que esté aprendiendo algo, como montar en bici, y comentad qué cambia cuando vuelve a probar.",
     "en": "At the park, watch someone learning something, like riding a bike, and chat about what they change on the next try."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Un xogo de puntería!",
+      "es": "¡Un juego de puntería!",
+      "en": "A game of good aim!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sock",
+       "en": "Sock",
+       "gl": "Calcetín",
+       "es": "Calcetín"
+      },
+      {
+       "clave": "pal_pal_basket",
+       "en": "Basket",
+       "gl": "Cesto",
+       "es": "Cesta"
+      }
+     ]
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Sete lanzamentos! Cóntaos",
+      "es": "¡Siete lanzamientos! Cuéntalos",
+      "en": "Seven throws! Count them"
+     },
+     "laminas": [
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      }
+     ],
+     "numero": 7
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "O camiño do calcetín polo aire",
+      "es": "El camino del calcetín por el aire",
+      "en": "Fly the sock into the basket!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sock",
+       "en": "Sock",
+       "gl": "Calcetín",
+       "es": "Calcetín"
+      },
+      {
+       "clave": "pal_pal_basket",
+       "en": "Basket",
+       "gl": "Cesto",
+       "es": "Cesta"
+      }
+     ],
+     "figura": "arco"
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Non entrou! Que fas agora?",
+      "es": "¡No ha entrado! ¿Qué haces ahora?",
+      "en": "It missed! What do you do now?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      },
+      {
+       "clave": "pal_cur_try",
+       "en": "Try",
+       "gl": "Intentar",
+       "es": "Intentar"
+      },
+      {
+       "clave": "pal_eat",
+       "en": "Eat",
+       "gl": "Comer",
+       "es": "Comer"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Queres chegar máis lonxe. Que cambias?",
+      "es": "Quieres llegar más lejos. ¿Qué cambias?",
+      "en": "You want to throw further. What changes?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hands",
+       "en": "Hands",
+       "gl": "Mans",
+       "es": "Manos"
+      },
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, lanzade e cambiade o truco!",
+      "es": "¡Ahora, lanzad y cambiad de truco!",
+      "en": "Now throw and try a new trick!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pal_basket",
+       "en": "Basket",
+       "gl": "Cesto",
+       "es": "Cesta"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "astronomia.5.9.4.o_sol_madrugador",
@@ -453,7 +1306,141 @@
     "es": "Por la tarde, poned una alarma para dentro de un rato y adivinad si cuando suene habrá más luz o menos que ahora.",
     "en": "In the afternoon, set a timer for a while and guess whether it will be lighter or darker when it beeps."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "rasca",
+     "frase": {
+      "gl": "Quen se ergue tras os montes?",
+      "es": "¿Quién se levanta tras los montes?",
+      "en": "Who is getting up behind the hills?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sunrise",
+       "en": "Sunrise",
+       "gl": "Saída do sol",
+       "es": "Amanecer"
+      }
+     ]
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Son as sete! Conta os avisos",
+      "es": "¡Son las siete! Cuenta los timbres",
+      "en": "Seven o'clock! Count the rings"
+     },
+     "laminas": [
+      {
+       "clave": "pal_alarm_clock",
+       "en": "Alarm clock",
+       "gl": "Espertador",
+       "es": "Despertador"
+      }
+     ],
+     "numero": 7
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que xira e nos trae o amencer?",
+      "es": "¿Qué gira y nos trae el amanecer?",
+      "en": "What spins and brings us the sunrise?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_house",
+       "en": "House",
+       "gl": "Casa",
+       "es": "Casa"
+      },
+      {
+       "clave": "pal_planet_earth",
+       "en": "Planet Earth",
+       "gl": "Terra",
+       "es": "Tierra"
+      },
+      {
+       "clave": "pal_clock",
+       "en": "Clock",
+       "gl": "Reloxo",
+       "es": "Reloj"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Debuxa o reloxo redondo",
+      "es": "Dibuja el reloj redondo",
+      "en": "Draw the round clock!"
+     },
+     "laminas": [],
+     "figura": "circulo"
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Amencer, día e noite",
+      "es": "Amanecer, día y noche",
+      "en": "Sunrise, day and night"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sunrise",
+       "en": "Sunrise",
+       "gl": "Saída do sol",
+       "es": "Amanecer"
+      },
+      {
+       "clave": "pal_sunny_day",
+       "en": "Sunny day",
+       "gl": "Día de sol",
+       "es": "Día de sol"
+      },
+      {
+       "clave": "pal_night",
+       "en": "Night",
+       "gl": "Noite",
+       "es": "Noche"
+      }
+     ]
+    },
+    {
+     "tipo": "une",
+     "frase": {
+      "gl": "Une as estrelas: sae o sol!",
+      "es": "Une las estrellas: ¡sale el sol!",
+      "en": "Join the stars and make the Sun!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      }
+     ],
+     "figura": "sol"
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, mirade pola fiestra!",
+      "es": "¡Ahora, mirad por la ventana!",
+      "en": "Now look out of your window!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_window",
+       "en": "Window",
+       "gl": "Fiestra",
+       "es": "Ventana"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cultura_general.5.9.4.facer_as_paces",
@@ -515,7 +1502,186 @@
     "es": "En la mesa, si hay un lío por la jarra o por la silla, probad un trato y cerradlo con un saludo inventado solo de vuestra familia.",
     "en": "At the table, if there's a squabble over the jug or a chair, try a deal and seal it with a greeting your family invents."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Dous peluches e unha soa manta!",
+      "es": "¡Dos peluches y una sola manta!",
+      "en": "Two teddies and only one blanket!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_teddy",
+       "en": "Teddy",
+       "gl": "Osiño de peluche",
+       "es": "Osito de peluche"
+      },
+      {
+       "clave": "pal_blanket",
+       "en": "Blanket",
+       "gl": "Manta",
+       "es": "Manta"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Os dous queren a manta. Que trato vale?",
+      "es": "Los dos quieren la manta. ¿Qué trato vale?",
+      "en": "Both want the blanket. What is fair?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pull",
+       "en": "Pull",
+       "gl": "Tirar de",
+       "es": "Tirar de"
+      },
+      {
+       "clave": "pal_take_turns",
+       "en": "Take turns",
+       "gl": "Facer quendas",
+       "es": "Turnarse"
+      },
+      {
+       "clave": "pal_push",
+       "en": "Push",
+       "gl": "Empurrar",
+       "es": "Empujar"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "clasifica",
+     "frase": {
+      "gl": "Fai as paces ou bota máis lea?",
+      "es": "¿Hace las paces o trae más lío?",
+      "en": "Does it make peace or make trouble?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_shake_hands",
+       "en": "Shake hands",
+       "gl": "Dar a man",
+       "es": "Dar la mano"
+      },
+      {
+       "clave": "pal_pull",
+       "en": "Pull",
+       "gl": "Tirar de",
+       "es": "Tirar de"
+      },
+      {
+       "clave": "aperta",
+       "en": "Big hug",
+       "gl": "Aperta grande",
+       "es": "Abrazo grande"
+      },
+      {
+       "clave": "pal_push",
+       "en": "Push",
+       "gl": "Empurrar",
+       "es": "Empujar"
+      }
+     ],
+     "cestos": [
+      {
+       "clave": "pal_thumbs_up",
+       "en": "Thumbs up",
+       "gl": "Polgar arriba",
+       "es": "Pulgar arriba"
+      },
+      {
+       "clave": "pal_cur_angry",
+       "en": "Angry",
+       "gl": "Enfadado",
+       "es": "Enfadado"
+      }
+     ],
+     "cesto": [
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "En Xapón, como piden perdón?",
+      "es": "En Japón, ¿cómo piden perdón?",
+      "en": "How do people say sorry in Japan?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_bow",
+       "en": "Bow",
+       "gl": "Facer unha reverencia",
+       "es": "Hacer una reverencia"
+      },
+      {
+       "clave": "pal_jump",
+       "en": "Jump",
+       "gl": "Chimpar",
+       "es": "Saltar"
+      },
+      {
+       "clave": "pal_run",
+       "en": "Run",
+       "gl": "Correr",
+       "es": "Correr"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Enfado, escoitar e aperta",
+      "es": "Enfado, escuchar y abrazo",
+      "en": "Cross, then listen, then hug"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cur_angry",
+       "en": "Angry",
+       "gl": "Enfadado",
+       "es": "Enfadado"
+      },
+      {
+       "clave": "pal_listen",
+       "en": "Listen",
+       "gl": "Escoitar",
+       "es": "Escuchar"
+      },
+      {
+       "clave": "aperta",
+       "en": "Big hug",
+       "gl": "Aperta grande",
+       "es": "Abrazo grande"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, pechade un trato!",
+      "es": "¡Ahora, cerrad un trato!",
+      "en": "Now make a deal!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_shake_hands",
+       "en": "Shake hands",
+       "gl": "Dar a man",
+       "es": "Dar la mano"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "steam_fenomenos.5.10.1.a_mensaxe_que_desaparece",

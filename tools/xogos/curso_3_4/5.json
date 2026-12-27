@@ -1,0 +1,68 @@
+{
+ "mans_de_pintor": [
+  {"t": "destapa", "f": ["Antes da pintura, que hai?", "Antes de la pintura, ¿qué hay?", "What is there before painting?"], "l": ["Hands", "Paint", "Paper"]},
+  {"t": "ordena", "f": ["Pegada, xabón e toalla!", "¡Huella, jabón y toalla!", "Handprint, soap, then towel!"], "l": ["Handprint", "Soap", "Towel"]},
+  {"t": "toca", "f": ["Que axuda á auga a limpar?", "¿Qué ayuda al agua a limpiar?", "What helps water clean your hands?"], "l": ["Paper", "Soap", "Stone"], "r": 1},
+  {"t": "toca", "f": ["Con que secas entre os dedos?", "¿Con qué secas entre los dedos?", "What dries between your fingers?"], "l": ["Towel", "Spoon", "Leaf"], "r": 0},
+  {"t": "conta", "f": ["Cantas mans pintaches?", "¿Cuántas manos has pintado?", "How many handprints are there?"], "l": ["Handprint"], "n": 2},
+  {"t": "fai", "f": ["Agora, pintar, lavar e secar!", "¡Ahora, pintar, lavar y secar!", "Now paint, wash and dry!"], "l": ["Wash, then dry"]}
+ ],
+ "botes_que_cantan": [
+  {"t": "destapa", "f": ["Que fai falta para a música?", "¿Qué hace falta para la música?", "What do we need for music?"], "l": ["Jug", "Cup", "Wooden spoon"]},
+  {"t": "ordena", "f": ["Baleiro, a medias e cheo!", "¡Vacío, a medias y lleno!", "Empty, half full, then full!"], "l": ["Empty", "Measuring cup", "Full"]},
+  {"t": "toca", "f": ["Cal canta máis agudo?", "¿Cuál canta más agudo?", "Which one sings highest?"], "l": ["Full", "Empty"], "r": 1},
+  {"t": "toca", "f": ["Cal soa máis grave?", "¿Cuál suena más grave?", "Which one sounds lowest?"], "l": ["Full", "Empty"], "r": 0},
+  {"t": "conta", "f": ["Cantos vasos vas tocar?", "¿Cuántos vasos vas a tocar?", "How many cups will you tap?"], "l": ["Cup"], "n": 3},
+  {"t": "fai", "f": ["Agora, a tocar os botes cantores!", "¡Ahora, a tocar los botes cantores!", "Now play your singing cups!"], "l": ["Wooden spoon"]}
+ ],
+ "ali_xa_almorzan": [
+  {"t": "rasca", "f": ["Quen ilumina media Terra?", "¿Quién ilumina media Tierra?", "Who lights up half the Earth?"], "l": ["Sun"]},
+  {"t": "traza", "f": ["Fai xirar a Terra", "Haz girar la Tierra", "Spin the Earth round!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "toca", "f": ["Aquí é de noite. Que fas?", "Aquí es de noche. ¿Qué haces?", "It is night here. What do you do?"], "l": ["Run", "Sleep", "Jump"], "r": 1},
+  {"t": "toca", "f": ["Alí é de día. Que se ve?", "Allí es de día. ¿Qué se ve?", "Over there it's day. What shines?"], "l": ["Sun", "Night light", "Candle"], "r": 0},
+  {"t": "destapa", "f": ["Que fan alí pola mañá?", "¿Qué hacen allí por la mañana?", "What do they do there this morning?"], "l": ["Milk", "Brush your teeth", "Wake up"]},
+  {"t": "fai", "f": ["Agora, linterna e pelota: xirade!", "¡Ahora, linterna y pelota: girad!", "Now spin a ball by torchlight!"], "l": ["Torch"]}
+ ],
+ "culler_paos_ou_man": [
+  {"t": "destapa", "f": ["Con que se pode comer?", "¿Con qué se puede comer?", "What can we eat with?"], "l": ["Spoon", "Fork", "Hands"]},
+  {"t": "toca", "f": ["Con que tomas a sopa?", "¿Con qué tomas la sopa?", "What do you eat soup with?"], "l": ["Fork", "Key", "Spoon"], "r": 2},
+  {"t": "parella", "f": ["Cada comida co seu", "Cada comida con lo suyo", "Match each food to its helper"], "l": ["Soup", "Spoon", "Bread", "Hands"]},
+  {"t": "conta", "f": ["Tres bocados á boca! Cóntaos", "¡Tres bocados a la boca! Cuéntalos", "Three bites! Count them!"], "l": ["Bite"], "n": 3},
+  {"t": "toca", "f": ["Que lavas despois de comer?", "¿Qué te lavas después de comer?", "What do you brush after eating?"], "l": ["Feet", "Teeth", "Knee"], "r": 1},
+  {"t": "fai", "f": ["Agora, probade a comer de tres maneiras!", "¡Ahora, probad a comer de tres maneras!", "Now try three ways of eating!"], "l": ["Spoon"]}
+ ],
+ "cantos_hai_dunha_ollada": [
+  {"t": "destapa", "f": ["Mira e pecha os ollos!", "¡Mira y cierra los ojos!", "Look, then close your eyes!"], "l": ["Fork", "Plate"]},
+  {"t": "conta", "f": ["Dunha ollada: cantos hai?", "De un vistazo: ¿cuántos hay?", "At a glance: how many?"], "l": ["Fork"], "n": 2},
+  {"t": "conta", "f": ["E agora, cantos ves?", "Y ahora, ¿cuántos ves?", "And now, how many?"], "l": ["Fork"], "n": 4},
+  {"t": "conta", "f": ["Pratos! Cantos son?", "¡Platos! ¿Cuántos son?", "Plates! How many are there?"], "l": ["Plate"], "n": 3},
+  {"t": "toca", "f": ["Que pos ao lado do prato?", "¿Qué pones al lado del plato?", "What goes next to the plate?"], "l": ["Fork", "Boots", "Ball"], "r": 0},
+  {"t": "parella", "f": ["Pon a mesa: cada cousa co seu", "Pon la mesa: cada cosa con lo suyo", "Set the table in pairs"], "l": ["Fork", "Plate", "Cup", "Jug"]},
+  {"t": "fai", "f": ["Agora, a poñer a mesa!", "¡Ahora, a poner la mesa!", "Now set the table for dinner!"], "l": ["Dinner"]}
+ ],
+ "sopa_sal_sofa": [
+  {"t": "rasca", "f": ["Quen fai sssss?", "¿Quién hace sssss?", "Who goes sssss?"], "l": ["Snake"]},
+  {"t": "toca", "f": ["Cal empeza por sssss?", "¿Cuál empieza por sssss?", "Find the sssss word!"], "l": ["Apple", "Sun", "Bread"], "r": 1},
+  {"t": "toca", "f": ["Cal non empeza por sssss?", "¿Cuál no empieza por sssss?", "Which one has a different start?"], "l": ["Sun", "Sofa", "House"], "r": 2},
+  {"t": "clasifica", "f": ["Empeza como sofá ou como pan?", "¿Empieza como sofá o como pan?", "Sort them by their first sound!"], "l": ["Sun", "Duck", "Snake", "Pear"], "c": ["Sofa", "Bread"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["So-pa! Cantas palmadas?", "¡So-pa! ¿Cuántas palmadas?", "Clap along! How many?"], "l": ["Clap"], "n": 2},
+  {"t": "fai", "f": ["Agora, á busca de máis sssss!", "¡Ahora, a buscar más sssss!", "Now hunt for more sssss things!"], "l": ["Magnifying glass"]}
+ ],
+ "debuxos_que_contan": [
+  {"t": "mira", "f": ["Era unha vez... unha semente", "Érase una vez... una semilla", "Once upon a time, a seed"], "l": ["Seed"]},
+  {"t": "ordena", "f": ["Principio, medio e final!", "¡Principio, medio y final!", "Beginning, middle and end!"], "l": ["Seed", "Plant", "Flower"]},
+  {"t": "toca", "f": ["Que se pintaba nas covas?", "¿Qué se pintaba en las cuevas?", "What did people paint in caves?"], "l": ["Car", "Cow", "Train"], "r": 1},
+  {"t": "conta", "f": ["Cantas follas ten o teu conto?", "¿Cuántas hojas tiene tu cuento?", "How many pages has your story?"], "l": ["Paper"], "n": 3},
+  {"t": "pinta", "f": ["Pinta o final do conto", "Pinta el final del cuento", "Paint the end of the story!"], "l": []},
+  {"t": "fai", "f": ["Agora, un conto só con debuxos!", "¡Ahora, un cuento solo con dibujos!", "Now draw a story with no words!"], "l": ["Story"]}
+ ],
+ "a_primeira_letra": [
+  {"t": "destapa", "f": ["Cada nome ten unha letra primeira", "Cada nombre tiene una primera letra", "Every name has a first letter"], "l": ["Name"]},
+  {"t": "traza", "f": ["Escribe o L de Lúa", "Escribe la L de Lúa", "Write L for Lúa!"], "l": [], "figura": "L"},
+  {"t": "traza", "f": ["Agora un A xigante", "Ahora una A gigante", "Now a giant letter A!"], "l": [], "figura": "A"},
+  {"t": "toca", "f": ["Con que mollas o dedo?", "¿Con qué mojas el dedo?", "What do you dip your finger in?"], "l": ["Sand", "Water", "Paper"], "r": 1},
+  {"t": "toca", "f": ["Cal é xigante?", "¿Cuál es gigante?", "Which one is giant?"], "l": ["Giant shoe", "Tiny shoe"], "r": 0},
+  {"t": "pinta", "f": ["Pinta a primeira letra do teu nome", "Pinta la primera letra de tu nombre", "Paint the first letter of your name!"], "l": []},
+  {"t": "fai", "f": ["Agora, a letra en grande no chan!", "¡Ahora, la letra gigante en el suelo!", "Now a giant letter on the floor!"], "l": ["Water"]}
+ ]
+}

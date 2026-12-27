@@ -1,0 +1,67 @@
+{
+ "de_onde_ven_o_son": [
+  {"t": "destapa", "f": ["Que está a soar? Toca!", "¿Qué está sonando? ¡Toca!", "What is making a sound? Tap!"], "l": ["Bell", "Dog", "Drum"]},
+  {"t": "conta", "f": ["Cantas orellas tes?", "¿Cuántas orejas tienes?", "How many ears do you have?"], "l": ["Ears"], "n": 2},
+  {"t": "toca", "f": ["Que tapas para non ver?", "¿Qué tapas para no ver?", "What do you cover so you can't see?"], "l": ["Feet", "Eyes", "Knee"], "r": 1},
+  {"t": "toca", "f": ["Guau! Quen chama por ti?", "¡Guau! ¿Quién te llama?", "Woof! Who is calling you?"], "l": ["Fish", "Snail", "Dog"], "r": 2},
+  {"t": "clasifica", "f": ["Soa ou está calado?", "¿Suena o está callado?", "Noisy or silent?"], "l": ["Bell", "Stone", "Drum", "Cushion"], "c": ["Song", "Sleep"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, ollos pechados e a escoitar!", "¡Ahora, ojos cerrados y a escuchar!", "Now close your eyes and listen!"], "l": ["Clap"]}
+ ],
+ "o_primeiro_can_amigo": [
+  {"t": "mira", "f": ["Hai moito, moito tempo... un lobo", "Hace mucho, mucho tiempo... un lobo", "Long, long ago there was a wolf"], "l": ["Wolf"]},
+  {"t": "ordena", "f": ["O lobo, o lobo amigo e o can!", "¡El lobo, el lobo amigo y el perro!", "Wolf, friendly wolf, then dog!"], "l": ["Wolf", "Friendly wolf", "Dog"]},
+  {"t": "toca", "f": ["Onde come o can?", "¿Dónde come el perro?", "Where does the dog eat from?"], "l": ["Dog bowl", "Boots", "Picture book"], "r": 0},
+  {"t": "toca", "f": ["Con que abrigas o canciño?", "¿Con qué abrigas al perrito?", "What keeps the puppy warm?"], "l": ["Spoon", "Blanket", "Key"], "r": 1},
+  {"t": "destapa", "f": ["Que facemos polo noso can?", "¿Qué hacemos por nuestro perro?", "What do we do for our dog?"], "l": ["Blanket", "Walk", "Dog bowl"]},
+  {"t": "fai", "f": ["Agora, coidade o voso can de peluche!", "¡Ahora, cuidad vuestro perro de peluche!", "Now look after your toy dog!"], "l": ["Puppy"]}
+ ],
+ "de_dous_en_dous": [
+  {"t": "mira", "f": ["Os animais van para o cortello!", "¡Los animales van al establo!", "The animals are off to the barn!"], "l": ["In the barn"]},
+  {"t": "parella", "f": ["De dous en dous!", "¡De dos en dos!", "Two by two!"], "l": ["Duck", "Duck", "Sheep", "Sheep", "Cow", "Cow"]},
+  {"t": "conta", "f": ["Conta os animais que chegan", "Cuenta los animales que llegan", "Count the animals coming in!"], "l": ["Sheep"], "n": 5},
+  {"t": "conta", "f": ["Unha parella. Cantos patos son?", "Una pareja. ¿Cuántos patos son?", "A pair of ducks. How many?"], "l": ["Duck"], "n": 2},
+  {"t": "toca", "f": ["Dous patos, dúas vacas e un can. Quen vai só?", "Dos patos, dos vacas y un perro. ¿Quién va solo?", "Two ducks, two cows, one dog. Who's alone?"], "l": ["Duck", "Cow", "Dog"], "r": 2},
+  {"t": "fai", "f": ["Agora, parellas cos peluches!", "¡Ahora, parejas con los peluches!", "Now pair up your soft toys!"], "l": ["Teddy"]}
+ ],
+ "quen_fai_o_pan": [
+  {"t": "destapa", "f": ["Que temos na casa?", "¿Qué tenemos en casa?", "What do we have at home?"], "l": ["Jumper", "Bread", "Cheese"]},
+  {"t": "ordena", "f": ["Ovella, la e xersei!", "¡Oveja, lana y jersey!", "Sheep, wool, then jumper!"], "l": ["Sheep", "Wool", "Jumper"]},
+  {"t": "parella", "f": ["De onde vén cada cousa?", "¿De dónde sale cada cosa?", "Where does each thing come from?"], "l": ["Sheep", "Wool", "Cow", "Cheese", "Baker", "Bread"]},
+  {"t": "toca", "f": ["Quen amasa e coce o pan?", "¿Quién amasa y cuece el pan?", "Who kneads and bakes the bread?"], "l": ["Astronaut", "Baker", "Lion"], "r": 1},
+  {"t": "toca", "f": ["De que se fai o queixo?", "¿De qué se hace el queso?", "What is cheese made from?"], "l": ["Milk", "Sand", "Wool"], "r": 0},
+  {"t": "fai", "f": ["Agora, tocade a la e o pan!", "¡Ahora, tocad la lana y el pan!", "Now touch some wool and bread!"], "l": ["Wool"]}
+ ],
+ "o_xeo_abrigado": [
+  {"t": "rasca", "f": ["Que está tan frío?", "¿Qué está tan frío?", "What is so very cold?"], "l": ["Ice"]},
+  {"t": "ordena", "f": ["Xeo, derrétese e... auga!", "Hielo, se derrite y... ¡agua!", "Ice, melting, then water!"], "l": ["Ice", "Melt", "Water"]},
+  {"t": "toca", "f": ["Con que abrigas o xeo?", "¿Con qué abrigas el hielo?", "What can you wrap the ice in?"], "l": ["Plate", "Key", "Towel"], "r": 2},
+  {"t": "toca", "f": ["Que derrete o xeo axiña?", "¿Qué derrite deprisa el hielo?", "What melts ice quickly?"], "l": ["Snow", "Sun", "Moon"], "r": 1},
+  {"t": "clasifica", "f": ["É frío ou é quente?", "¿Es frío o caliente?", "Is it cold or hot?"], "l": ["Ice cream", "Hot chocolate", "Snowman", "Fire"], "c": ["Snow", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, un xeo con abrigo e outro sen!", "¡Ahora, un hielo con abrigo y otro sin!", "Now wrap one ice block, not two!"], "l": ["Ice"]}
+ ],
+ "o_crocodilo_das_silabas": [
+  {"t": "rasca", "f": ["Quen come anacos de palabras?", "¿Quién come trozos de palabras?", "Who munches bits of words?"], "l": ["Crocodile"]},
+  {"t": "conta", "f": ["Xi-ra-sol! Cantas palmadas?", "¡Gi-ra-sol! ¿Cuántas palmadas?", "Sun-flow-er! How many claps?"], "l": ["Clap"], "n": 3},
+  {"t": "toca", "f": ["Ñam! Come xira. Que queda?", "¡Ñam! Se come gira. ¿Qué queda?", "Snap! What is left of the word?"], "l": ["Sun", "Moon", "Chair"], "r": 0},
+  {"t": "toca", "f": ["Ñam! Paraugas sen par. Que queda?", "¡Ñam! Paraguas sin par. ¿Qué queda?", "Snap again! Which word is left?"], "l": ["Bread", "Water", "Shoe"], "r": 1},
+  {"t": "destapa", "f": ["Palabras que o crocodilo pode morder", "Palabras que el cocodrilo puede morder", "Words the crocodile can bite"], "l": ["Sunflower", "Umbrella"]},
+  {"t": "fai", "f": ["Agora, facede de crocodilo coa man!", "¡Ahora, haced de cocodrilo con la mano!", "Now make your hand a crocodile!"], "l": ["Crocodile"]}
+ ],
+ "o_robot_na_lua": [
+  {"t": "destapa", "f": ["Quen viaxa á Lúa?", "¿Quién viaja a la Luna?", "Who travels to the Moon?"], "l": ["Rocket", "Astronaut", "Moon"]},
+  {"t": "toca", "f": ["En que se viaxa ata a Lúa?", "¿En qué se viaja hasta la Luna?", "What can fly to the Moon?"], "l": ["Boat", "Train", "Rocket"], "r": 2},
+  {"t": "traza", "f": ["Brinca amodo pola Lúa", "Salta despacio por la Luna", "Leap slowly across the Moon!"], "l": ["Astronaut"], "figura": "salto"},
+  {"t": "toca", "f": ["Onde dás os saltos máis longos?", "¿Dónde das los saltos más largos?", "Where can you leap the furthest?"], "l": ["Moon", "House", "Beach"], "r": 0},
+  {"t": "une", "f": ["Une e sae o foguete", "Une y sale el cohete", "Join the stars for a rocket!"], "l": ["Rocket"], "figura": "triangulo"},
+  {"t": "fai", "f": ["Agora, saltos a cámara lenta!", "¡Ahora, saltos a cámara lenta!", "Now leap in slow motion!"], "l": ["Leap"]}
+ ],
+ "o_camino_do_robot": [
+  {"t": "mira", "f": ["Bip, bip! O robot vai saír", "¡Bip, bip! El robot va a salir", "Beep, beep! The robot sets off"], "l": ["Robot"]},
+  {"t": "traza", "f": ["Sobe e xira en cada esquina", "Sube y gira en cada esquina", "Turn at every corner!"], "l": ["Robot"], "figura": "escaleira"},
+  {"t": "toca", "f": ["Cal ten catro esquinas?", "¿Cuál tiene cuatro esquinas?", "Which one has four corners?"], "l": ["Circle", "Square", "Ball"], "r": 1},
+  {"t": "traza", "f": ["Para en cada esquina do cadrado", "Para en cada esquina del cuadrado", "Stop at each corner of the square!"], "l": [], "figura": "cadrado"},
+  {"t": "toca", "f": ["Cal non ten ningunha esquina?", "¿Cuál no tiene ninguna esquina?", "Which one has no corners?"], "l": ["Box", "Picture book", "Ball"], "r": 2},
+  {"t": "pinta", "f": ["Pinta o camiño do teu robot", "Pinta el camino de tu robot", "Draw your robot's path!"], "l": []},
+  {"t": "fai", "f": ["Agora, andade coma robots!", "¡Ahora, andad como robots!", "Now walk like robots!"], "l": ["Move like a robot"]}
+ ]
+}

@@ -33,8 +33,8 @@
  ],
  "a_serpe_de_casas": [
   {"t": "toca", "f": ["Que tiras para saber canto avanzas?", "¿Qué tiras para saber cuánto avanzas?", "What do you roll to know your move?"], "l": ["Ball", "Dice", "Balloon"], "r": 1},
-  {"t": "conta", "f": ["O dado di tres. Conta tres casas!", "El dado dice tres. ¡Cuenta tres!", "The dice says three. Count three!"], "l": ["Stone"], "n": 3},
-  {"t": "conta", "f": ["Agora vas máis lonxe! Cantas casas?", "¡Ahora vas más lejos! ¿Cuántas?", "Further now! How many squares?"], "l": ["Stone"], "n": 7},
+  {"t": "conta", "f": ["O dado di tres. Conta tres casas!", "El dado dice tres. ¡Cuenta tres!", "The dice says three. Count three!"], "l": ["Square"], "n": 3},
+  {"t": "conta", "f": ["Agora vas máis lonxe! Cantas casas?", "¡Ahora vas más lejos! ¿Cuántas?", "Further now! How many squares?"], "l": ["Square"], "n": 7},
   {"t": "traza", "f": ["Avanza polo camiño ata a casa", "Avanza por el camino hasta casa", "Move along the path to home!"], "l": ["Snail", "House"], "figura": "camino"},
   {"t": "toca", "f": ["Con que facemos un dado grande?", "¿Con qué hacemos un dado grande?", "What can we make a giant dice from?"], "l": ["Leaf", "Cardboard box", "Feather"], "r": 1},
   {"t": "fai", "f": ["Agora, o voso camiño no chan!", "¡Ahora, vuestro camino en el suelo!", "Now make your number path!"], "l": ["Dice"]}

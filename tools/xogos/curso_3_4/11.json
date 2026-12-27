@@ -1,0 +1,70 @@
+{
+ "a_costa_alta": [
+  {"t": "destapa", "f": ["Que necesitamos para a costa?", "¿Qué necesitamos para la cuesta?", "What do we need for a slope?"], "l": ["Train", "Wooden plank", "Picture book"]},
+  {"t": "toca", "f": ["Por onde baixa o tren el só?", "¿Por dónde baja el tren solo?", "Where can the train roll down alone?"], "l": ["Table", "Slope", "Bed"], "r": 1},
+  {"t": "traza", "f": ["Baixa o tren ata o zapato", "Baja el tren hasta el zapato", "Roll the train down to the shoe!"], "l": ["Train", "Shoe"], "figura": "baixada"},
+  {"t": "toca", "f": ["Con que fas a costa máis alta?", "¿Con qué haces la cuesta más alta?", "What makes the slope higher?"], "l": ["Picture book", "Balloon", "Feather"], "r": 0},
+  {"t": "conta", "f": ["Cantos libros hai debaixo?", "¿Cuántos libros hay debajo?", "How many books go under it?"], "l": ["Picture book"], "n": 3},
+  {"t": "clasifica", "f": ["Vai rápido ou vai amodo?", "¿Va rápido o va despacio?", "Is it fast or slow?"], "l": ["Train", "Snail", "Car", "Worm"], "c": ["Run", "Sleep"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, solta o tren sen empurrar!", "¡Ahora, suelta el tren sin empujar!", "Now let the train go. No pushing!"], "l": ["Train"]}
+ ],
+ "a_folla_mais_grande": [
+  {"t": "rasca", "f": ["Que caeu da árbore?", "¿Qué se ha caído del árbol?", "What fell from the tree?"], "l": ["Leaf"]},
+  {"t": "toca", "f": ["Cal é o zapato xigante?", "¿Cuál es el zapato gigante?", "Which shoe is the giant one?"], "l": ["Tiny shoe", "Giant shoe"], "r": 1},
+  {"t": "ordena", "f": ["De grande a pequeniño!", "¡De grande a chiquitito!", "From big to tiny!"], "l": ["Elephant", "Dog", "Ant"]},
+  {"t": "clasifica", "f": ["Moi grande ou moi pequeno?", "¿Muy grande o muy pequeño?", "Very big or very small?"], "l": ["Whale", "Ant", "Elephant", "Snail"], "c": ["Big", "Small"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cantas follas vas ordenar?", "¿Cuántas hojas vas a ordenar?", "How many leaves will you sort?"], "l": ["Leaf"], "n": 5},
+  {"t": "fai", "f": ["Agora, unha folla riba doutra!", "¡Ahora, una hoja encima de otra!", "Now put one leaf on another!"], "l": ["Leaf"]}
+ ],
+ "pan_e_pataca": [
+  {"t": "destapa", "f": ["Que hai hoxe na cociña?", "¿Qué hay hoy en la cocina?", "What is in the kitchen today?"], "l": ["Potato", "Bread", "Pot"]},
+  {"t": "mira", "f": ["A pataca chegou en barco de América", "La patata llegó en barco de América", "Potatoes sailed here from America"], "l": ["Potato", "Boat"]},
+  {"t": "toca", "f": ["Que abranda a pataca dura?", "¿Qué ablanda la patata dura?", "What makes a hard potato soft?"], "l": ["Snow", "Cook", "Picture book"], "r": 1},
+  {"t": "ordena", "f": ["Pataca, cazola e ao prato!", "¡Patata, cazuela y al plato!", "Potato, pot, then plate!"], "l": ["Potato", "Pot", "Plate"]},
+  {"t": "toca", "f": ["Que se come ben brandiño?", "¿Qué se come bien blandito?", "Which one is soft to eat?"], "l": ["Stone", "Shoe", "Bread"], "r": 2},
+  {"t": "clasifica", "f": ["Cómese ou non se come?", "¿Se come o no se come?", "Can you eat it or not?"], "l": ["Bread", "Stone", "Apple", "Shoe"], "c": ["Eat", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, a cociñar de mentira!", "¡Ahora, a cocinar de mentira!", "Now let's play cooking!"], "l": ["Pot"]}
+ ],
+ "festa_da_colleita": [
+  {"t": "destapa", "f": ["Que trae o outono?", "¿Qué trae el otoño?", "What does autumn bring?"], "l": ["Chestnut", "Pumpkin", "Apple"]},
+  {"t": "toca", "f": ["Que se asa no magosto?", "¿Qué se asa en el magosto?", "What do we roast at a magosto?"], "l": ["Chestnut", "Sock", "Soap"], "r": 0},
+  {"t": "parella", "f": ["Onde estaba cada froito?", "¿Dónde estaba cada fruto?", "Where did each one come from?"], "l": ["Chestnut", "Chestnut husk", "Acorn", "Oak tree"]},
+  {"t": "conta", "f": ["Mazás brillantes! Cantas hai?", "¡Manzanas brillantes! ¿Cuántas hay?", "Shiny apples! How many are there?"], "l": ["Apple"], "n": 4},
+  {"t": "clasifica", "f": ["Vai na cesta ou vai cos xoguetes?", "¿Va en la cesta o con los juguetes?", "In the basket or the toy box?"], "l": ["Apple", "Car", "Pumpkin", "Ball"], "c": ["Basket", "Toy box"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, servide a festa de mentira!", "¡Ahora, servid la fiesta de mentira!", "Now serve a pretend feast!"], "l": ["Harvest"]}
+ ],
+ "quen_espera_a_noite": [
+  {"t": "rasca", "f": ["Uh, uh! Quen está esperto?", "¡Uh, uh! ¿Quién está despierto?", "Twit twoo! Who is awake?"], "l": ["Owl"]},
+  {"t": "toca", "f": ["Quen lle dá luz á lúa?", "¿Quién le da luz a la luna?", "Who gives the moon its light?"], "l": ["Candle", "Sun", "Torch"], "r": 1},
+  {"t": "clasifica", "f": ["Fai luz ou só a recibe?", "¿Da luz o solo la recibe?", "Does it make light or not?"], "l": ["Lamp", "Spoon", "Torch", "Moon"], "c": ["Light", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Quen caza mentres ti dormes?", "¿Quién caza mientras tú duermes?", "Who hunts while you sleep?"], "l": ["Butterfly", "Chair", "Owl"], "r": 2},
+  {"t": "conta", "f": ["Cantos mouchos hai na noite?", "¿Cuántos búhos hay en la noche?", "How many owls are in the night?"], "l": ["Owl"], "n": 3},
+  {"t": "fai", "f": ["Agora, buscade a lúa na fiestra!", "¡Ahora, buscad la luna en la ventana!", "Now look for the moon outside!"], "l": ["Window"]}
+ ],
+ "tres_empezan_igual": [
+  {"t": "destapa", "f": ["Escoita como empezan!", "¡Escucha cómo empiezan!", "Listen to how they begin!"], "l": ["Duck", "Bread", "Pear"]},
+  {"t": "toca", "f": ["Cal empeza como pato?", "¿Cuál empieza como pato?", "Find the same first sound!"], "l": ["Sun", "Bread", "Cat"], "r": 1},
+  {"t": "toca", "f": ["Cal empeza distinto?", "¿Cuál empieza distinto?", "Which first sound is different?"], "l": ["Duck", "Pear", "House"], "r": 2},
+  {"t": "parella", "f": ["Xunta as que empezan igual", "Junta las que empiezan igual", "Match the first sounds!"], "l": ["Duck", "Pear", "House", "Bed"]},
+  {"t": "clasifica", "f": ["Empeza como mesa ou como sol?", "¿Empieza como mesa o como sol?", "Sort them by their first sound!"], "l": ["Hands", "Sofa", "Apple", "Snake"], "c": ["Table", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, buscade outra que empece igual!", "¡Ahora, buscad otra que empiece igual!", "Now find one more that matches!"], "l": ["Magnifying glass"]}
+ ],
+ "a_viaxe_da_froita": [
+  {"t": "mira", "f": ["Ñam! O bocado sae de viaxe", "¡Ñam! El bocado se va de viaje", "Yum! This bite is off on a trip"], "l": ["Bite"]},
+  {"t": "toca", "f": ["Con que trituras a froita?", "¿Con qué trituras la fruta?", "What do you chew fruit with?"], "l": ["Teeth", "Feet", "Ears"], "r": 0},
+  {"t": "ordena", "f": ["Dentada, dentes e barriga", "Mordisco, dientes y barriga", "Bite, teeth, then tummy"], "l": ["Bite", "Teeth", "Tummy"]},
+  {"t": "traza", "f": ["Baixa o bocado ata a barriga", "Baja el bocado hasta la barriga", "Take the bite down to your tummy!"], "l": ["Apple", "Tummy"], "figura": "baixada"},
+  {"t": "toca", "f": ["Cal é unha froita zumenta?", "¿Cuál es una fruta jugosa?", "Which one is a juicy fruit?"], "l": ["Sock", "Kiwi", "Key"], "r": 1},
+  {"t": "clasifica", "f": ["Cómese ou non vai á boca?", "¿Se come o no va a la boca?", "Food, or not for your mouth?"], "l": ["Kiwi", "Block", "Pear", "Key"], "c": ["Eat", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, mastigade amodo!", "¡Ahora, masticad despacito!", "Now chew it nice and slowly!"], "l": ["Kiwi"]}
+ ],
+ "montes_e_ondas": [
+  {"t": "destapa", "f": ["Montes e ondas. Toca!", "Montes y olas. ¡Toca!", "Hills and waves. Tap!"], "l": ["Mountain", "Waves"]},
+  {"t": "toca", "f": ["Cal remata en pico?", "¿Cuál acaba en pico?", "Which one has a pointed top?"], "l": ["Waves", "Ball", "Mountain"], "r": 2},
+  {"t": "traza", "f": ["Sobe e baixa polos montes", "Sube y baja por los montes", "Go up and down the peaks!"], "l": [], "figura": "montes"},
+  {"t": "toca", "f": ["Cal se move en curvas suaves?", "¿Cuál se mueve en curvas suaves?", "Which one moves in soft curves?"], "l": ["Waves", "Box", "Door"], "r": 0},
+  {"t": "traza", "f": ["Leva a seta á cazola polas ondas", "Lleva la seta a la cazuela por las olas", "Ride the waves to the pot!"], "l": ["Mushroom", "Pot"], "figura": "onda"},
+  {"t": "pinta", "f": ["Pinta un mar cheo de ondas", "Pinta un mar lleno de olas", "Paint a sea full of waves!"], "l": ["Waves"]},
+  {"t": "fai", "f": ["Agora, montes e ondas coas ceras!", "¡Ahora, montes y olas con las ceras!", "Now draw peaks and waves!"], "l": ["Crayon"]}
+ ]
+}

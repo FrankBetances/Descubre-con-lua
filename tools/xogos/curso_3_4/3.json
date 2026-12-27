@@ -1,0 +1,66 @@
+{
+ "nace_o_verde": [
+  {"t": "destapa", "f": ["Que cores temos hoxe?", "¿Qué colores tenemos hoy?", "Which colours do we have today?"], "l": ["Blue", "Yellow"]},
+  {"t": "toca", "f": ["Mesturas azul e amarelo. Que nace?", "Mezclas azul y amarillo. ¿Qué nace?", "Mix blue and yellow. What appears?"], "l": ["Red", "Green", "Black"], "r": 1},
+  {"t": "ordena", "f": ["Azul, amarelo e... verde!", "Azul, amarillo y... ¡verde!", "Blue, yellow, then green!"], "l": ["Blue", "Yellow", "Green"]},
+  {"t": "clasifica", "f": ["Verde ou amarelo?", "¿Verde o amarillo?", "Is it green or yellow?"], "l": ["Frog", "Banana", "Crocodile", "Lemon"], "c": ["Green", "Yellow"], "v": [0, 1, 0, 1]},
+  {"t": "pinta", "f": ["Fai nacer un verde con voltas", "Haz nacer un verde dando vueltas", "Swirl a new green with your finger!"], "l": []},
+  {"t": "fai", "f": ["Agora, mans á pintura azul e amarela!", "¡Ahora, manos a la pintura azul y amarilla!", "Now mix blue and yellow paint!"], "l": ["Paint"]}
+ ],
+ "pintura_de_terra": [
+  {"t": "mira", "f": ["Hai moito, pintaban nas covas", "Hace mucho, pintaban en las cuevas", "Long ago, people painted in caves"], "l": ["Black", "Soil"]},
+  {"t": "toca", "f": ["Que lle botas á terra para pintar?", "¿Qué le echas a la tierra para pintar?", "What turns soil into paint?"], "l": ["Water", "Key", "Sock"], "r": 0},
+  {"t": "ordena", "f": ["Terra, auga e... lama!", "Tierra, agua y... ¡barro!", "Soil, water, then mud!"], "l": ["Soil", "Water", "Mud"]},
+  {"t": "toca", "f": ["Con que pintaban hai moito?", "¿Con qué pintaban hace mucho?", "What did cave painters use?"], "l": ["Balloon", "Soil", "Spoon"], "r": 1},
+  {"t": "pinta", "f": ["Pinta un animal moi grande", "Pinta un animal muy grande", "Paint a great big animal!"], "l": ["Cow"]},
+  {"t": "fai", "f": ["Agora, a pintar con terra!", "¡Ahora, a pintar con tierra!", "Now paint with real soil!"], "l": ["Mud"]}
+ ],
+ "un_posto_para_cada_un": [
+  {"t": "mira", "f": ["Ti e máis dous ides merendar", "Tú y dos más vais a merendar", "You and two others have a snack"], "l": ["Food plate"]},
+  {"t": "conta", "f": ["Un prato para cada un. Cantos?", "Un plato para cada uno. ¿Cuántos?", "A plate each. How many?"], "l": ["Plate"], "n": 3},
+  {"t": "toca", "f": ["Chega o oso! Quen é?", "¡Llega el oso! ¿Quién es?", "The bear is here! Which one?"], "l": ["Rabbit", "Bear", "Duck"], "r": 1},
+  {"t": "toca", "f": ["Que lle falta ao oso na mesa?", "¿Qué le falta al oso en la mesa?", "What does the bear need at table?"], "l": ["Boots", "Kite", "Plate"], "r": 2},
+  {"t": "conta", "f": ["Agora un vaso para cada un!", "¡Ahora un vaso para cada uno!", "Now a cup for each one!"], "l": ["Cup"], "n": 4},
+  {"t": "fai", "f": ["Agora, poñede a mesa co oso!", "¡Ahora, poned la mesa con el oso!", "Now set the table for Teddy!"], "l": ["Teddy"]}
+ ],
+ "cruz_circulo_cadrado": [
+  {"t": "toca", "f": ["Cal é o redondel?", "¿Cuál es el redondel?", "Which one is the circle?"], "l": ["Square", "Circle", "Star"], "r": 1},
+  {"t": "traza", "f": ["Fai a casa: un cadrado", "Haz la casa: un cuadrado", "Make the house: draw a square!"], "l": [], "figura": "cadrado"},
+  {"t": "traza", "f": ["Agora, un redondel dentro", "Ahora, un redondel dentro", "Now draw a circle inside!"], "l": [], "figura": "circulo"},
+  {"t": "traza", "f": ["Cruza unha liña sobre a outra", "Cruza una línea sobre la otra", "Cross one line over the other!"], "l": [], "figura": "cruz"},
+  {"t": "toca", "f": ["Cal ten catro lados iguais?", "¿Cuál tiene cuatro lados iguales?", "Which one has four equal sides?"], "l": ["Square", "Ball", "Moon"], "r": 0},
+  {"t": "une", "f": ["Une e sae unha casa", "Une y sale una casa", "Join the stars to make a house!"], "l": ["House"], "figura": "casa"},
+  {"t": "fai", "f": ["Agora, unha casa de formas coas ceras!", "¡Ahora, una casa de formas con ceras!", "Now draw your shape house!"], "l": ["Crayon"]}
+ ],
+ "a_pel_adivina_a_froita": [
+  {"t": "destapa", "f": ["Que froitas hai baixo o pano?", "¿Qué frutas hay bajo el paño?", "Which fruit is under the cloth?"], "l": ["Lemon", "Apple", "Kiwi"]},
+  {"t": "toca", "f": ["Con que adiviñas sen mirar?", "¿Con qué adivinas sin mirar?", "What helps you guess without looking?"], "l": ["Hands", "Hat", "Shoe"], "r": 0},
+  {"t": "toca", "f": ["Cal é lisiña ao tocar?", "¿Cuál es lisita al tocarla?", "Which one feels smooth?"], "l": ["Hedgehog", "Apple", "Teddy"], "r": 1},
+  {"t": "clasifica", "f": ["Liso ou con pelo?", "¿Liso o con pelo?", "Smooth or hairy?"], "l": ["Apple", "Teddy", "Spoon", "Dog"], "c": ["Smooth", "Hair"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, adiviñade a froita ao tacto!", "¡Ahora, adivinad la fruta al tacto!", "Now guess the fruit by touch!"], "l": ["Touch"]}
+ ],
+ "a_sandia_e_o_puntinho": [
+  {"t": "destapa", "f": ["Que fai de Sol e que de Terra?", "¿Qué hace de Sol y qué de Tierra?", "Which is our Sun and our Earth?"], "l": ["Watermelon", "Dot"]},
+  {"t": "toca", "f": ["Cal é máis grande de verdade?", "¿Cuál es más grande de verdad?", "Which one is really bigger?"], "l": ["Planet Earth", "Sun"], "r": 1},
+  {"t": "toca", "f": ["Que fai de Sol xigante?", "¿Qué hace de Sol gigante?", "What plays the giant Sun?"], "l": ["Watermelon", "Dot", "Marble"], "r": 0},
+  {"t": "traza", "f": ["Debuxa un Sol moi grande", "Dibuja un Sol muy grande", "Draw a great big Sun!"], "l": [], "figura": "circulo"},
+  {"t": "pinta", "f": ["Fai un puntiño: é a Terra", "Haz un puntito: es la Tierra", "Make a tiny dot for Earth!"], "l": ["Dot"]},
+  {"t": "fai", "f": ["Agora, dá voltas arredor da sandía!", "¡Ahora, dad vueltas a la sandía!", "Now go round the watermelon!"], "l": ["Watermelon"]}
+ ],
+ "longo_ou_curto": [
+  {"t": "destapa", "f": ["Quen fai ruído? Toca!", "¿Quién hace ruido? ¡Toca!", "Who makes a noise? Tap!"], "l": ["Snake", "Drum", "Cow"]},
+  {"t": "toca", "f": ["Cal fai sssss moi longo?", "¿Cuál hace sssss muy largo?", "Which one goes sssssss?"], "l": ["Clap", "Snake", "Drum"], "r": 1},
+  {"t": "toca", "f": ["Cal soa moi curtiño?", "¿Cuál suena muy cortito?", "Which sound is very short?"], "l": ["Cow", "Bee", "Clap"], "r": 2},
+  {"t": "clasifica", "f": ["Soa longo ou curto?", "¿Suena largo o corto?", "Is it long or short?"], "l": ["Bee", "Drum", "Cow", "Knock"], "c": ["Snake", "Clap"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Tres palmadas curtas. Cóntaas!", "Tres palmadas cortas. ¡Cuéntalas!", "Three short claps. Count them!"], "l": ["Clap"], "n": 3},
+  {"t": "fai", "f": ["Agora, brazo longo e palmada curta!", "¡Ahora, brazo largo y palmada corta!", "Now stretch long and clap short!"], "l": ["Guitar"]}
+ ],
+ "instrumentos_do_mundo": [
+  {"t": "destapa", "f": ["Que instrumentos chegaron?", "¿Qué instrumentos han llegado?", "Which instruments are here?"], "l": ["Drum", "Guitar", "Tambourine"]},
+  {"t": "toca", "f": ["Cal se sopra?", "¿Cuál se sopla?", "Which one do you blow?"], "l": ["Drum", "Bagpipes", "Guitar"], "r": 1},
+  {"t": "toca", "f": ["Cal ten cordas para rozar?", "¿Cuál tiene cuerdas para rozar?", "Which one has strings?"], "l": ["Guitar", "Drum", "Whistle"], "r": 0},
+  {"t": "clasifica", "f": ["Sóprase ou golpéase?", "¿Se sopla o se golpea?", "Do you blow it or hit it?"], "l": ["Bagpipes", "Drum", "Whistle", "Xylophone"], "c": ["Blow", "Clap"], "v": [0, 1, 0, 1]},
+  {"t": "parella", "f": ["Cada son co seu xesto", "Cada sonido con su gesto", "Match each sound to its move"], "l": ["Bagpipes", "Blow", "Drum", "Hands"]},
+  {"t": "fai", "f": ["Agora, ti diriges a banda!", "¡Ahora, tú diriges la banda!", "Now you lead the band!"], "l": ["Music"]}
+ ]
+}

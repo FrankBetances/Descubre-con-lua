@@ -1,0 +1,69 @@
+{
+ "onde_me_dobro": [
+  {"t": "destapa", "f": ["Que partes se dobran?", "¿Qué partes se doblan?", "Which parts can bend?"], "l": ["Elbow", "Neck", "Knee"]},
+  {"t": "toca", "f": ["Onde está o cóbado?", "¿Dónde está el codo?", "Where is the elbow?"], "l": ["Nose", "Elbow", "Toe"], "r": 1},
+  {"t": "toca", "f": ["Que mexes para dicir que si?", "¿Qué mueves para decir que sí?", "What moves when you nod yes?"], "l": ["Neck", "Knee", "Toe"], "r": 0},
+  {"t": "parella", "f": ["Cóbado e xeonllo: onde van?", "Codo y rodilla: ¿dónde van?", "Elbow and knee: where do they go?"], "l": ["Elbow", "Arms", "Knee", "Leg"]},
+  {"t": "conta", "f": ["Cantos xeonllos tes?", "¿Cuántas rodillas tienes?", "How many knees do you have?"], "l": ["Knee"], "n": 2},
+  {"t": "toca", "f": ["Quen ten brazos brandos, sen ósos?", "¿Quién tiene brazos blandos y sin huesos?", "Who has soft arms with no bones?"], "l": ["Boy", "Grandpa", "Teddy"], "r": 2},
+  {"t": "fai", "f": ["Agora, dobrádevos diante do espello!", "¡Ahora, dobladlo todo ante el espejo!", "Now bend away at the mirror!"], "l": ["Mirror"]}
+ ],
+ "pisotons_de_rima": [
+  {"t": "destapa", "f": ["Escoita como rematan!", "¡Escucha cómo acaban!", "Listen to how they end!"], "l": ["Cat", "Duck", "Train"]},
+  {"t": "toca", "f": ["Cal rima con gato?", "¿Cuál rima con gato?", "Find the matching ending!"], "l": ["Train", "Duck", "Cup"], "r": 1},
+  {"t": "parella", "f": ["Xunta as que rematan igual", "Junta las que acaban igual", "Match the same endings!"], "l": ["Cat", "Duck", "Lemon", "Melon"]},
+  {"t": "clasifica", "f": ["Remata como gato ou como limón?", "¿Acaba como gato o como limón?", "Which basket has the same ending?"], "l": ["Lorry", "Duck", "Melon", "Heart"], "c": ["Cat", "Lemon"], "v": [1, 0, 1, 1]},
+  {"t": "toca", "f": ["Cal non rima?", "¿Cuál no rima?", "Which ending is different?"], "l": ["Melon", "Lorry", "Train"], "r": 2},
+  {"t": "fai", "f": ["Agora, pisotón se rima!", "¡Ahora, pisotón si rima!", "Now stamp when they rhyme!"], "l": ["Stamp feet"]}
+ ],
+ "a_caixa_do_segredo": [
+  {"t": "rasca", "f": ["Frota: que hai na caixa?", "Frota: ¿qué hay en la caja?", "Rub! What is in the box?"], "l": ["Sponge"]},
+  {"t": "toca", "f": ["Con que tocas sen mirar?", "¿Con qué tocas sin mirar?", "What can feel without looking?"], "l": ["Hands", "Nose", "Ears"], "r": 0},
+  {"t": "clasifica", "f": ["Brando ou duro?", "¿Blando o duro?", "Is it soft or hard?"], "l": ["Cushion", "Stone", "Teddy", "Wood"], "c": ["Cotton", "Hard"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Ai, pica! Quen é?", "¡Ay, pincha! ¿Quién es?", "Ouch, prickly! Who is it?"], "l": ["Teddy", "Sponge", "Hedgehog"], "r": 2},
+  {"t": "ordena", "f": ["Primeiro tocas, pensas e miras", "Primero tocas, piensas y miras", "First feel, then think, then look"], "l": ["Hands", "Think hard", "Eyes"]},
+  {"t": "fai", "f": ["Agora, a man na caixa misteriosa!", "¡Ahora, la mano en la caja misteriosa!", "Now put a hand in the mystery box!"], "l": ["Box"]}
+ ],
+ "a_cara_no_papel": [
+  {"t": "destapa", "f": ["Que leva unha cara?", "¿Qué lleva una cara?", "What goes on a face?"], "l": ["Eyes", "Nose", "Mouth"]},
+  {"t": "traza", "f": ["Fai o redondel da cara", "Haz el redondel de la cara", "Draw a round face!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Que vai por riba da boca?", "¿Qué va por encima de la boca?", "What goes above the mouth?"], "l": ["Feet", "Eyes", "Hands"], "r": 1},
+  {"t": "clasifica", "f": ["Está na cara ou na perna?", "¿Está en la cara o en la pierna?", "On the face or on the leg?"], "l": ["Nose", "Knee", "Mouth", "Toe"], "c": ["Face", "Leg"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Onde ves a túa cara?", "¿Dónde ves tu cara?", "Where can you see your face?"], "l": ["Mirror", "Sock", "Bread"], "r": 0},
+  {"t": "pinta", "f": ["Pinta a túa cara en grande", "Pinta tu cara bien grande", "Paint your face, nice and big!"], "l": ["Face"]},
+  {"t": "fai", "f": ["Agora, ao espello e ás ceras!", "¡Ahora, al espejo y a las ceras!", "Now look in the mirror and draw!"], "l": ["Mirror"]}
+ ],
+ "palma_palma_pe": [
+  {"t": "conta", "f": ["Cantas palmas antes do pé?", "¿Cuántas palmas antes del pie?", "How many claps before the stamp?"], "l": ["Clap"], "n": 2},
+  {"t": "conta", "f": ["E despois, cantos pisotóns?", "Y después, ¿cuántos pisotones?", "Then how many stamps come?"], "l": ["Stamp feet"], "n": 1},
+  {"t": "toca", "f": ["Palma, palma... que vén?", "Palma, palma... ¿qué viene?", "Clap, clap... what comes next?"], "l": ["Jump", "Stamp feet", "Sleep"], "r": 1},
+  {"t": "toca", "f": ["Palma, palma, pé... e agora?", "Palma, palma, pie... ¿y ahora?", "Clap, clap, stamp... and now?"], "l": ["Clap", "Run", "Sit"], "r": 0},
+  {"t": "ordena", "f": ["Palma, pé e volta!", "¡Palma, pie y vuelta!", "Clap, stamp and turn!"], "l": ["Clap", "Stamp feet", "Turn around"]},
+  {"t": "fai", "f": ["Agora, a serie con palmas e pés!", "¡Ahora, la serie con palmas y pies!", "Now clap and stamp the pattern!"], "l": ["Clap twice"]}
+ ],
+ "a_taboa_que_levanta": [
+  {"t": "mira", "f": ["Que caixa tan pesada!", "¡Qué caja tan pesada!", "What a heavy box!"], "l": ["Heavy"]},
+  {"t": "toca", "f": ["Cal serve para facer a panca?", "¿Cuál sirve para hacer la palanca?", "Which one can be a lever?"], "l": ["Balloon", "Wooden plank", "Feather"], "r": 1},
+  {"t": "ordena", "f": ["O libro, a táboa e... empurra!", "El libro, la tabla y... ¡empuja!", "Book, plank and then push!"], "l": ["Picture book", "Wooden plank", "Push"]},
+  {"t": "clasifica", "f": ["Pesa moito ou pesa pouco?", "¿Pesa mucho o pesa poco?", "Is it heavy or light?"], "l": ["Elephant", "Balloon", "Car", "Leaf"], "c": ["Heavy", "Feather"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que fas co cabo libre da táboa?", "¿Qué haces con el extremo libre?", "What do you do to the free end?"], "l": ["Push", "Eat", "Sleep"], "r": 0},
+  {"t": "fai", "f": ["Agora, a probar a panca!", "¡Ahora, a probar la palanca!", "Now try your plank lever!"], "l": ["Wooden plank"]}
+ ],
+ "o_sol_quieto": [
+  {"t": "rasca", "f": ["Quen está quieto no medio?", "¿Quién está quieto en el medio?", "Who stays still in the middle?"], "l": ["Sun"]},
+  {"t": "toca", "f": ["Quen dá voltas arredor do sol?", "¿Quién da vueltas alrededor del sol?", "Who goes round the sun?"], "l": ["Planet Earth", "House", "Chair"], "r": 0},
+  {"t": "traza", "f": ["Leva a Terra arredor do sol", "Lleva la Tierra alrededor del sol", "Take the Earth round the sun!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "toca", "f": ["Que fai de sol no noso xogo?", "¿Qué hace de sol en nuestro juego?", "What can play the sun in our game?"], "l": ["Spoon", "Cushion", "Shoe"], "r": 1},
+  {"t": "toca", "f": ["Unha volta ao sol: que celebras?", "Una vuelta al sol: ¿qué celebras?", "Once round the sun: what do you celebrate?"], "l": ["Rain", "Snail", "Birthday"], "r": 2},
+  {"t": "une", "f": ["Une e sae o noso sol", "Une y sale nuestro sol", "Join the dots. Hello, sun!"], "l": ["Sun"], "figura": "estrela"},
+  {"t": "fai", "f": ["Agora, xirade arredor do coxín!", "¡Ahora, girad alrededor del cojín!", "Now spin round the cushion!"], "l": ["Turn around"]}
+ ],
+ "palmas_pes_e_voltas": [
+  {"t": "destapa", "f": ["Que ten unha festa de baile?", "¿Qué tiene una fiesta de baile?", "What makes a dance party?"], "l": ["Drum", "Song", "Dance"]},
+  {"t": "parella", "f": ["Con que se fai?", "¿Con qué se hace?", "What do you do it with?"], "l": ["Clap", "Hands", "Stamp feet", "Feet"]},
+  {"t": "toca", "f": ["Cal dá a volta enteira?", "¿Cuál da la vuelta entera?", "Which one turns right round?"], "l": ["Sit", "Turn around", "Sleep"], "r": 1},
+  {"t": "clasifica", "f": ["É das mans ou dos pés?", "¿Es de las manos o de los pies?", "For hands or for feet?"], "l": ["Gloves", "Boots", "Clap", "Stamp feet"], "c": ["Hands", "Feet"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Quen che pode ensinar un baile antigo?", "¿Quién te enseña un baile antiguo?", "Who can teach you an old dance?"], "l": ["Grandma", "Fish", "Chair"], "r": 0},
+  {"t": "fai", "f": ["Agora, palmas, pés e volta!", "¡Ahora, palmas, pies y vuelta!", "Now clap, stamp and turn!"], "l": ["Dance"]}
+ ]
+}

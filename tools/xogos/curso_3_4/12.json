@@ -6,5 +6,62 @@
   {"t": "clasifica", "f": ["É do día ou da noite?", "¿Es del día o de la noche?", "Is it for day or night?"], "l": ["Starry night", "Sun hat", "Night light", "Sun cream"], "c": ["Sun", "Night"], "v": [1, 0, 1, 0]},
   {"t": "traza", "f": ["Debuxa a lúa chea", "Dibuja la luna llena", "Draw the full moon!"], "l": [], "figura": "circulo"},
   {"t": "fai", "f": ["Esta noite, buscade a lúa!", "¡Esta noche, buscad la luna!", "Tonight, find the real moon!"], "l": ["Good night, Moon"]}
+ ],
+ "o_vaso_espia": [
+  {"t": "destapa", "f": ["Que ten un espía do son?", "¿Qué tiene un espía del sonido?", "What does a sound spy need?"], "l": ["Cup", "Table", "Ears"]},
+  {"t": "toca", "f": ["Que pos na mesa para espiar?", "¿Qué pones en la mesa para espiar?", "What do you put on the table?"], "l": ["Shoe", "Cup", "Hat"], "r": 1},
+  {"t": "toca", "f": ["Con que escoitas o segredo?", "¿Con qué escuchas el secreto?", "What do you hear the secret with?"], "l": ["Ears", "Nose", "Foot"], "r": 0},
+  {"t": "ordena", "f": ["A mesa, o vaso e a orella", "La mesa, el vaso y la oreja", "Table, cup, then ear"], "l": ["Table", "Cup", "Ears"]},
+  {"t": "clasifica", "f": ["Soa forte ou case non soa?", "¿Suena fuerte o casi no suena?", "Is it loud or nearly silent?"], "l": ["Drum", "Cushion", "Bell", "Feather"], "c": ["Song", "Sleep"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, orella ao vaso espía!", "¡Ahora, la oreja al vaso espía!", "Now put your ear to the cup!"], "l": ["Cup"]}
+ ],
+ "nube_de_alento": [
+  {"t": "mira", "f": ["Brr, que frío fai fóra!", "¡Brr, qué frío hace fuera!", "Brr, it is so cold outside!"], "l": ["Cold"]},
+  {"t": "toca", "f": ["Que pos para saír ao frío?", "¿Qué te pones para salir con frío?", "What do you wear out in the cold?"], "l": ["Sun hat", "Coat", "Towel"], "r": 1},
+  {"t": "ordena", "f": ["Sopras no cristal e... vaho!", "Soplas en el cristal y... ¡vaho!", "Blow on the window and... mist!"], "l": ["Blow", "Window", "Breath"]},
+  {"t": "rasca", "f": ["Que queda no cristal frío?", "¿Qué queda en el cristal frío?", "What stays on the cold window?"], "l": ["Breath"]},
+  {"t": "clasifica", "f": ["É de frío ou de calor?", "¿Es de frío o de calor?", "Is it cold or hot?"], "l": ["Snowman", "Hot chocolate", "Ice", "Fire"], "c": ["Snow", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Onde se ve mellor o teu alento?", "¿Dónde se ve mejor tu aliento?", "Where can you see your breath?"], "l": ["Sock", "Bread", "Window"], "r": 2},
+  {"t": "fai", "f": ["Agora, a facer nubes co alento!", "¡Ahora, a hacer nubes con el aliento!", "Now make clouds with your breath!"], "l": ["Blow"]}
+ ],
+ "campa_cama_camino": [
+  {"t": "destapa", "f": ["Escoita como empezan!", "¡Escucha cómo empiezan!", "Listen to how they begin!"], "l": ["Bell", "Bed", "Path"]},
+  {"t": "toca", "f": ["Cal empeza como cama?", "¿Cuál empieza como cama?", "Find the same first sound!"], "l": ["Sun", "Bell", "Fish"], "r": 1},
+  {"t": "toca", "f": ["Outra que soe como cama ao empezar!", "¡Otra que suene como cama al empezar!", "Find one more with that sound!"], "l": ["Lorry", "Shoe", "Picture book"], "r": 0},
+  {"t": "clasifica", "f": ["Empeza como cama ou como sol?", "¿Empieza como cama o como sol?", "Sort them by their first sound!"], "l": ["Shirt", "Sofa", "Lorry", "Snake"], "c": ["Bed", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Leva a campá ata a cama", "Lleva la campana hasta la cama", "Take the bell to the bed!"], "l": ["Bell", "Bed"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, a campá polo corredor!", "¡Ahora, la campana por el pasillo!", "Now ring along the hallway!"], "l": ["Bell"]}
+ ],
+ "luces_de_inverno": [
+  {"t": "destapa", "f": ["Que luces se acenden?", "¿Qué luces se encienden?", "Which lights come on?"], "l": ["Candle", "Torch", "Lamp post"]},
+  {"t": "toca", "f": ["Cando se ven mellor as luces?", "¿Cuándo se ven mejor las luces?", "When do lights look best?"], "l": ["Morning", "Night", "Beach"], "r": 1},
+  {"t": "conta", "f": ["Acéndense as luces! Cantas?", "¡Se encienden las luces! ¿Cuántas?", "The lights are on! How many?"], "l": ["Light bulb"], "n": 5},
+  {"t": "toca", "f": ["Cal alumea a rúa de noite?", "¿Cuál alumbra la calle de noche?", "What lights the street at night?"], "l": ["Chair", "Shoe", "Lamp post"], "r": 2},
+  {"t": "une", "f": ["Une e brilla unha estrela", "Une y brilla una estrella", "Join the dots and shine a star!"], "l": ["Star"], "figura": "estrela"},
+  {"t": "fai", "f": ["Agora, contade luces pola fiestra!", "¡Ahora, contad luces por la ventana!", "Now count lights from the window!"], "l": ["Window"]}
+ ],
+ "contos_de_lanterna": [
+  {"t": "rasca", "f": ["Que daba luz hai moito tempo?", "¿Qué daba luz hace mucho tiempo?", "What gave light long ago?"], "l": ["Candle"]},
+  {"t": "clasifica", "f": ["Luz de antes ou luz de agora?", "¿Luz de antes o luz de ahora?", "Old light or new light?"], "l": ["Candle", "Light bulb", "Fire", "Torch"], "c": ["Castle", "Car"], "v": [0, 1, 0, 1]},
+  {"t": "ordena", "f": ["Coxín, lanterna e... conto!", "Cojín, linterna y... ¡cuento!", "Cushion, torch, then story!"], "l": ["Cushion", "Torch", "Story"]},
+  {"t": "toca", "f": ["Con que alumeas o conto?", "¿Con qué alumbras el cuento?", "What can light up the story?"], "l": ["Spoon", "Torch", "Sponge"], "r": 1},
+  {"t": "traza", "f": ["Segue o círculo de luz", "Sigue el círculo de luz", "Follow the circle of light!"], "l": [], "figura": "circulo"},
+  {"t": "fai", "f": ["Agora, contos á luz da lanterna!", "¡Ahora, cuentos a la luz de la linterna!", "Now tell stories by torchlight!"], "l": ["Story"]}
+ ],
+ "velas_de_papel": [
+  {"t": "destapa", "f": ["Hoxe hai festa! Que preparamos?", "¡Hoy hay fiesta! ¿Qué preparamos?", "It is party time! What's ready?"], "l": ["Cake", "Teddy", "Candle"]},
+  {"t": "conta", "f": ["O oso cumpre tres. Conta as velas!", "El oso cumple tres. ¡Cuenta las velas!", "Teddy is three. Count the candles!"], "l": ["Candle"], "n": 3},
+  {"t": "conta", "f": ["O coello cumpre dous. Cantas velas?", "El conejo cumple dos. ¿Cuántas velas?", "Rabbit is two. How many candles?"], "l": ["Candle"], "n": 2},
+  {"t": "traza", "f": ["Debuxa o tres do oso", "Dibuja el tres del oso", "Draw a three for Teddy!"], "l": [], "figura": "3"},
+  {"t": "toca", "f": ["Onde pos as velas?", "¿Dónde pones las velas?", "Where do the candles go?"], "l": ["Sock", "Cake", "Boat"], "r": 1},
+  {"t": "fai", "f": ["Agora, velas, tarta e a cantar!", "¡Ahora, velas, tarta y a cantar!", "Now candles, cake and a song!"], "l": ["Cake"]}
+ ],
+ "tarxeta_coa_mina_marca": [
+  {"t": "ordena", "f": ["A folla, dóbraa e... tarxeta!", "La hoja, dóblala y... ¡tarjeta!", "Paper, fold it, and a card!"], "l": ["Paper", "Fold paper", "Card"]},
+  {"t": "toca", "f": ["Con que pintas a portada?", "¿Con qué pintas la portada?", "What do you colour the front with?"], "l": ["Spoon", "Sock", "Crayon"], "r": 2},
+  {"t": "traza", "f": ["Fai un corazón para a tarxeta", "Haz un corazón para la tarjeta", "Draw a heart for your card!"], "l": [], "figura": "corazon"},
+  {"t": "pinta", "f": ["Pinta o que fixestes xuntos", "Pinta lo que hicisteis juntos", "Paint something you did together!"], "l": []},
+  {"t": "toca", "f": ["Onde gardas a tarxeta para levala?", "¿Dónde guardas la tarjeta para llevarla?", "Where do you put it to take it?"], "l": ["School bag", "Pot", "Bed"], "r": 0},
+  {"t": "fai", "f": ["Agora, entregade a vosa tarxeta!", "¡Ahora, entregad vuestra tarjeta!", "Now give your card to someone!"], "l": ["Card"]}
  ]
 }

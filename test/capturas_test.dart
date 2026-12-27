@@ -512,6 +512,44 @@ void main() {
       });
     }
 
+    // Una hoja con los dibujos que se quieran mirar de cerca:
+    // XOGOS_LAMINAS=<fichero con «clave|rótulo» por línea>.
+    final hoxa = Platform.environment['XOGOS_LAMINAS'];
+    if (hoxa != null && l == 'es') {
+      testWidgets('revisa as láminas', (tester) async {
+        await capturar(
+          tester,
+          'revisa',
+          Scaffold(
+            body: Wrap(children: [
+              for (final f in File(hoxa).readAsLinesSync())
+                SizedBox(
+                  width: 120,
+                  height: 118,
+                  child: Column(children: [
+                    SizedBox.square(
+                      dimension: 98,
+                      child: FittedBox(
+                        child: LaminaPalabra(
+                          clave: f.split('|').first,
+                          significado: f,
+                          lang: lang,
+                          ancho: 160,
+                        ),
+                      ),
+                    ),
+                    Text(f.split('|').last,
+                        style: const TextStyle(fontSize: 11)),
+                  ]),
+                ),
+            ]),
+          ),
+          tamano: const Size(1200, 1300),
+          ficheiro: '$hoxa.png',
+        );
+      });
+    }
+
     // O-20261227-1: cada pantalla de juego de una actividad por edad.
     for (final (curso, _, slug) in const [
       ('curso_0_2', 10, 'onde_esta_a_barriga'),

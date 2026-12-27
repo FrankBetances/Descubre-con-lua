@@ -9,8 +9,8 @@
  ],
  "cantos_pasos_ata_a_arbore": [
   {"t": "toca", "f": ["Quen dá o paso máis grande?", "¿Quién da el paso más grande?", "Who takes the biggest step?"], "l": ["Ant", "Elephant", "Mouse"], "r": 1},
-  {"t": "conta", "f": ["Pasos de xigante nas pedras. Cantos?", "Pasos de gigante en piedras. ¿Cuántos?", "Giant steps on stones. How many?"], "l": ["Stone"], "n": 4},
-  {"t": "conta", "f": ["Con pasos de formiga, máis! Cantos?", "Con pasos de hormiga, ¡más! ¿Cuántos?", "Ant steps need more! How many?"], "l": ["Stone"], "n": 9},
+  {"t": "conta", "f": ["Pasos de xigante. Cantos son?", "Pasos de gigante. ¿Cuántos son?", "Giant steps. How many are there?"], "l": ["Shoe"], "n": 4},
+  {"t": "conta", "f": ["Con pasos de formiga, máis! Cantos?", "Con pasos de hormiga, ¡más! ¿Cuántos?", "Ant steps need more! How many?"], "l": ["Shoe"], "n": 9},
   {"t": "clasifica", "f": ["Paso de elefante ou de formiga?", "¿Paso de elefante o de hormiga?", "Elephant step or ant step?"], "l": ["Giraffe", "Snail", "Horse", "Mouse"], "c": ["Elephant", "Ant"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, contade ata a árbore!", "¡Ahora, contad hasta el árbol!", "Now count your steps to a tree!"], "l": ["Tree"]}
  ],

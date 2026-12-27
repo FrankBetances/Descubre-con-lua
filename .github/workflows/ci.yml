@@ -276,12 +276,12 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: ~/voces_opus
-          key: voces-opus-14b-${{ hashFiles('voice-corpus.json') }}
-          restore-keys: voces-opus-14b-
+          key: voces-opus-13b-${{ hashFiles('voice-corpus.json') }}
+          restore-keys: voces-opus-13b-
       - name: Voces de Android en Opus
         if: env.PERMISO_BUILD == 'si'
         id: opus
-        timeout-minutes: 40
+        timeout-minutes: 60
         run: python3 tools/voces_android.py --en-el-servidor | tee -a "$GITHUB_STEP_SUMMARY"
       # Se guardan aquí, no al final: si algo falla después, no se repiten 25 min.
       - name: Guardar las voces convertidas
@@ -289,7 +289,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: ~/voces_opus
-          key: voces-opus-14b-${{ hashFiles('voice-corpus.json') }}
+          key: voces-opus-13b-${{ hashFiles('voice-corpus.json') }}
 
       # El APK que firma la clave de depuración es indistinguible a simple vista
       # del que firma la de release, y Play lo rechaza en la subida, no antes.

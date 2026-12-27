@@ -31,6 +31,10 @@ XOGOS = {"mira", "toca", "conta", "ordena", "parella", "clasifica", "une",
 # Los que piden pensar la respuesta.
 PREGUNTA = {"toca", "conta", "ordena", "parella", "clasifica"}
 # Hasta dónde llega cada edad.
+# Dibujos que enseñan más de uno: no sirven para contar.
+VARIOS = {"giant shoe", "tiny shoe", "stone", "stones", "socks", "footprint", "step", "blocks", "grapes", "feet", "hands",
+          "fingers", "boots", "rain boots", "cherry", "bones", "teeth", "leaves", "crayon pot"}
+
 TOPE = {
     "curso_0_2": dict(toca=2, conta=3, ordena=0, parella=0, clasifica=0, une=3, frase=7),
     "curso_2_3": dict(toca=3, conta=4, ordena=3, parella=4, clasifica=4, une=4, frase=8),
@@ -133,6 +137,7 @@ def montar(curso: str, mes: int, slug: str, area: str) -> list[dict]:
             s["resposta"] = p["r"]
         elif t == "conta":
             exige(len(ls) == 1 and 1 <= p.get("n", 0) <= tope["conta"], f"{d}: un dibujo y n hasta {tope['conta']}")
+            exige(ls[0]["en"].lower() not in VARIOS, f"{d}: el dibujo de «{ls[0]['en']}» ya enseña varios")
             s["numero"] = p["n"]
         elif t == "ordena":
             exige(3 <= len(ls) <= tope["ordena"], f"{d}: de 3 a {tope['ordena']} dibujos, en orden")

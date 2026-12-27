@@ -1,0 +1,72 @@
+{
+ "palmas_e_pasos_do_nome": [
+  {"t": "destapa", "f": ["Tres nomes para camiñar!", "¡Tres nombres para caminar!", "Three names to walk!"], "l": ["Kangaroo", "Tomato", "Train"]},
+  {"t": "conta", "f": ["Can-gu-ro! Conta as palmadas", "¡Can-gu-ro! Cuenta las palmadas", "Kan-ga-roo! Count the claps!"], "l": ["Clap"], "n": 3},
+  {"t": "conta", "f": ["Tren! Cantas palmadas?", "¡Tren! ¿Cuántas palmadas?", "Train! How many claps?"], "l": ["Clap"], "n": 1},
+  {"t": "toca", "f": ["Cal pide máis palmadas?", "¿Cuál pide más palmadas?", "Which one needs more claps?"], "l": ["Train", "Tomato", "Sun"], "r": 1},
+  {"t": "clasifica", "f": ["Longa como canguro ou curta como sol?", "¿Larga como canguro o corta como sol?", "Long like kangaroo or short like sun?"], "l": ["Tomato", "Train", "Potato", "Bread"], "c": ["Kangaroo", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que pos onde remata o teu nome?", "¿Qué pones donde termina tu nombre?", "What marks where your name ends?"], "l": ["Shoe", "Cloud", "Fish"], "r": 0},
+  {"t": "fai", "f": ["Agora, o voso nome con palmas e pasos!", "¡Ahora, vuestro nombre con palmas y pasos!", "Now clap and step your names!"], "l": ["Walk"]}
+ ],
+ "onde_quedou_o_sol": [
+  {"t": "rasca", "f": ["Quen sae pola mañá?", "¿Quién sale por la mañana?", "Who comes up in the morning?"], "l": ["Sun"]},
+  {"t": "toca", "f": ["Que aparece no chan cando fai sol?", "¿Qué aparece en el suelo cuando hace sol?", "What shows on the ground in sunshine?"], "l": ["Snow", "Shadow", "Rain"], "r": 1},
+  {"t": "destapa", "f": ["Busca un sinal que non se mova", "Busca una señal que no se mueva", "Find a marker that stays put"], "l": ["Tree", "Lamp post", "House"]},
+  {"t": "traza", "f": ["Leva o sol polo ceo ata a noite", "Lleva el sol por el cielo hasta la noche", "Take the sun across the sky!"], "l": ["Sun", "Night"], "figura": "arco"},
+  {"t": "ordena", "f": ["Mañá, sol no alto e noite", "Mañana, sol alto y noche", "Morning, high sun, then night"], "l": ["Morning", "Sun", "Night"]},
+  {"t": "toca", "f": ["Que che tapa o sol no ceo?", "¿Qué te tapa el sol en el cielo?", "What can hide the sun?"], "l": ["Shoe", "Chair", "Cloud"], "r": 2},
+  {"t": "fai", "f": ["Agora, sinalade onde está o sol!", "¡Ahora, señalad dónde está el sol!", "Now point to where the sun is!"], "l": ["Look up"]}
+ ],
+ "un_para_ti_un_para_min": [
+  {"t": "mira", "f": ["Chegaron as ceras. A repartir!", "Han llegado las ceras. ¡A repartir!", "The crayons are here. Let's share!"], "l": ["Crayon pot"]},
+  {"t": "conta", "f": ["Cantas ceras hai que repartir?", "¿Cuántas ceras hay para repartir?", "How many crayons can we share?"], "l": ["Crayon"], "n": 6},
+  {"t": "conta", "f": ["Unha e unha. As túas, cantas son?", "Una y una. ¿Cuántas son las tuyas?", "One each. How many are yours?"], "l": ["Crayon"], "n": 3},
+  {"t": "conta", "f": ["E as miñas, cantas son?", "¿Y cuántas son las mías?", "And how many are mine?"], "l": ["Crayon"], "n": 3},
+  {"t": "toca", "f": ["Trampa! Onde hai moitas?", "¡Trampa! ¿Dónde hay muchas?", "A trick! Which one has many?"], "l": ["Few", "Many"], "r": 1},
+  {"t": "parella", "f": ["Cada un coa súa comida", "Cada uno con su comida", "A snack for each one"], "l": ["Rabbit", "Carrot", "Monkey", "Banana"]},
+  {"t": "fai", "f": ["Agora, un para ti e un para min!", "¡Ahora, uno para ti y uno para mí!", "Now one for you, one for me!"], "l": ["One for you, one for me"]}
+ ],
+ "a_mina_marca": [
+  {"t": "destapa", "f": ["Que marcas hai escondidas?", "¿Qué marcas hay escondidas?", "Which marks are hiding?"], "l": ["Star", "Heart", "Flower"]},
+  {"t": "toca", "f": ["Onde colgas o abrigo coa túa marca?", "¿Dónde cuelgas el abrigo con tu marca?", "Where does your coat and mark go?"], "l": ["Coat hook", "Bed", "Boat"], "r": 0},
+  {"t": "toca", "f": ["Con que debuxas a túa marca?", "¿Con qué dibujas tu marca?", "What do you draw your mark with?"], "l": ["Spoon", "Pencil", "Sock"], "r": 1},
+  {"t": "traza", "f": ["Debuxa un corazón grande", "Dibuja un corazón grande", "Draw a big heart!"], "l": [], "figura": "corazon"},
+  {"t": "une", "f": ["Une e sae outra marca", "Une y sale otra marca", "Join the dots for another mark!"], "l": ["Star"], "figura": "estrela"},
+  {"t": "pinta", "f": ["Pinta a marca que di: son eu!", "Pinta la marca que dice: ¡soy yo!", "Paint the mark that means me!"], "l": []},
+  {"t": "fai", "f": ["Agora, pegade a marca na percha!", "¡Ahora, pegad la marca en la percha!", "Now stick your mark on your peg!"], "l": ["Coat hook"]}
+ ],
+ "tres_fotos_de_avoa": [
+  {"t": "mira", "f": ["Abrimos o álbum de fotos!", "¡Abrimos el álbum de fotos!", "Let's open the photo album!"], "l": ["Photo album"]},
+  {"t": "toca", "f": ["Ao nacer, que era a avoa?", "Al nacer, ¿qué era la abuela?", "What was Grandma when she was born?"], "l": ["Tree", "Baby", "Cat"], "r": 1},
+  {"t": "ordena", "f": ["O avó: antes, despois e agora", "El abuelo: antes, después y ahora", "Grandpa: first, next and now"], "l": ["Baby", "Boy", "Grandpa"]},
+  {"t": "toca", "f": ["Quen leva lentes e moño branco?", "¿Quién lleva gafas y moño blanco?", "Who has glasses and a white bun?"], "l": ["Grandma", "Boy", "Baby"], "r": 0},
+  {"t": "parella", "f": ["Cada idade coa súa cousa", "Cada edad con su cosa", "Match each one with a thing"], "l": ["Baby", "Dummy", "Grandpa", "Walking stick"]},
+  {"t": "fai", "f": ["Agora, preguntade á avoa a que xogaba!", "¡Ahora, preguntad a la abuela a qué jugaba!", "Now ask Grandma what she played!"], "l": ["Grandma"]}
+ ],
+ "a_torre_de_dentro": [
+  {"t": "rasca", "f": ["Que torre levas dentro?", "¿Qué torre llevas dentro?", "What tower is inside you?"], "l": ["Skeleton"]},
+  {"t": "toca", "f": ["Que che ten de pé?", "¿Qué te mantiene de pie?", "What holds you up?"], "l": ["Hair", "Bones", "Socks"], "r": 1},
+  {"t": "toca", "f": ["Por onde se dobra a perna?", "¿Por dónde se dobla la pierna?", "Where does your leg bend?"], "l": ["Knee", "Nose", "Hair"], "r": 0},
+  {"t": "conta", "f": ["Cantos cóbados tes?", "¿Cuántos codos tienes?", "How many elbows do you have?"], "l": ["Elbow"], "n": 2},
+  {"t": "clasifica", "f": ["Ten ósos ou está brando e sen eles?", "¿Tiene huesos o es blando y sin ellos?", "Bones inside, or soft with none?"], "l": ["Boy", "Teddy", "Dog", "Cushion"], "c": ["Bones", "Cotton"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, de toalla a torre dereita!", "¡Ahora, de toalla a torre derecha!", "Now flop, then stand tall!"], "l": ["Stand tall"]}
+ ],
+ "base_ancha_base_estreita": [
+  {"t": "destapa", "f": ["Con que facemos torres?", "¿Con qué hacemos torres?", "What can we build with?"], "l": ["Blocks", "Cup", "Box"]},
+  {"t": "ordena", "f": ["Un bloque, unha torre e... treme!", "Un bloque, una torre y... ¡tiembla!", "A block, a tower, a wobble!"], "l": ["Block", "Tall tower", "Wobbly tower"]},
+  {"t": "toca", "f": ["Cal ten a base máis ancha?", "¿Cuál tiene la base más ancha?", "Which one has the widest base?"], "l": ["Tall tower", "Pyramid", "Lamp post"], "r": 1},
+  {"t": "toca", "f": ["Cal está a piques de caer?", "¿Cuál está a punto de caer?", "Which one is about to fall?"], "l": ["Wobbly tower", "House", "Pyramid"], "r": 0},
+  {"t": "clasifica", "f": ["Queda quieto ou bota a rolar?", "¿Se queda quieto o echa a rodar?", "Does it stay or roll away?"], "l": ["Box", "Ball", "Picture book", "Wheel"], "c": ["Block", "Marble"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cantos bloques pos na base?", "¿Cuántos bloques pones en la base?", "How many blocks for the base?"], "l": ["Block"], "n": 4},
+  {"t": "fai", "f": ["Agora, dúas torres e un sopro!", "¡Ahora, dos torres y un soplido!", "Now build two towers and blow!"], "l": ["Blocks"]}
+ ],
+ "rodas_do_mundo": [
+  {"t": "destapa", "f": ["Que fai falta para a roda?", "¿Qué hace falta para el corro?", "What do we need for a ring game?"], "l": ["Friends in a circle", "Song", "Map"]},
+  {"t": "toca", "f": ["Como se fai a roda?", "¿Cómo se hace el corro?", "How do we make a ring?"], "l": ["Sleep", "Hold hands", "Eat"], "r": 1},
+  {"t": "parella", "f": ["Con que parte do corpo?", "¿Con qué parte del cuerpo?", "Which part of you does it?"], "l": ["Song", "Mouth", "Walk", "Feet"]},
+  {"t": "traza", "f": ["Dá a volta á roda co dedo", "Da la vuelta al corro con el dedo", "Trace the ring with your finger!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Onde se buscan os países?", "¿Dónde se buscan los países?", "Where can we look for countries?"], "l": ["Map", "Sock", "Plate"], "r": 0},
+  {"t": "toca", "f": ["Remata a canción. Quen se senta?", "Acaba la canción. ¿Quién se sienta?", "The song ends. Who is sitting down?"], "l": ["Run", "Dance", "Sit down"], "r": 2},
+  {"t": "fai", "f": ["Agora, roda e canción!", "¡Ahora, corro y canción!", "Now sing and go round!"], "l": ["Friends in a circle"]}
+ ]
+}

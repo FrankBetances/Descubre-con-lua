@@ -1,0 +1,70 @@
+{
+ "calcetin_antes_que_zapato": [
+  {"t": "mira", "f": ["O peluche quere vestir os pés!", "¡El peluche quiere vestirse los pies!", "Teddy wants to dress his feet!"], "l": ["Teddy", "Socks"]},
+  {"t": "toca", "f": ["Que vai primeiro no pé?", "¿Qué va primero en el pie?", "What goes on your foot first?"], "l": ["Shoe", "Sock", "Hat"], "r": 1},
+  {"t": "ordena", "f": ["Pé, calcetín e zapato!", "¡Pie, calcetín y zapato!", "Foot, sock, then shoe!"], "l": ["Foot", "Sock", "Shoe"]},
+  {"t": "toca", "f": ["Ao quitar, que sae primeiro?", "Al quitar, ¿qué sale primero?", "What comes off first?"], "l": ["Shoe", "Sock", "Foot"], "r": 0},
+  {"t": "conta", "f": ["Cantos zapatos precisas?", "¿Cuántos zapatos necesitas?", "How many shoes do you need?"], "l": ["Shoe"], "n": 2},
+  {"t": "parella", "f": ["Cada parte coa súa roupa", "Cada parte con su ropa", "Match each part to what it wears"], "l": ["Head", "Hat", "Feet", "Socks"]},
+  {"t": "fai", "f": ["Agora, vestide os pés do peluche!", "¡Ahora, vestid los pies del peluche!", "Now dress Teddy's feet!"], "l": ["Teddy"]}
+ ],
+ "sombra_no_sombreiro": [
+  {"t": "destapa", "f": ["Hai palabras dentro doutras!", "¡Hay palabras dentro de otras!", "Words can hide inside words!"], "l": ["Sunflower", "Snail", "Umbrella"]},
+  {"t": "toca", "f": ["Que se agocha en xirasol?", "¿Qué se esconde en girasol?", "Find the hidden word!"], "l": ["Moon", "Sun", "Shoe"], "r": 1},
+  {"t": "toca", "f": ["Que se agocha en caracol?", "¿Qué se esconde en caracol?", "Which word is inside it?"], "l": ["Face", "Bread", "Chair"], "r": 0},
+  {"t": "parella", "f": ["Cada palabra coa que leva dentro", "Cada palabra con la que lleva dentro", "Match each word with its secret"], "l": ["Sunflower", "Sun", "Umbrella", "Water"]},
+  {"t": "toca", "f": ["Que se agocha en paraugas?", "¿Qué se esconde en paraguas?", "Find the word inside!"], "l": ["Bread", "Shoe", "Water"], "r": 2},
+  {"t": "fai", "f": ["Agora, sombreiro se hai palabra!", "¡Ahora, sombrero si hay palabra!", "Hat on when you find one!"], "l": ["Hat"]}
+ ],
+ "tea_que_non_bebe": [
+  {"t": "rasca", "f": ["Que te pos cando chove?", "¿Qué te pones cuando llueve?", "What do you wear in the rain?"], "l": ["Raincoat"]},
+  {"t": "toca", "f": ["Cal das dúas bebe a auga?", "¿Cuál de las dos bebe el agua?", "Which one soaks up water?"], "l": ["Raincoat", "Towel"], "r": 1},
+  {"t": "ordena", "f": ["Nube, pingas e poza!", "¡Nube, gotas y charco!", "Cloud, drops, then puddle!"], "l": ["Cloud", "Rain", "Puddle"]},
+  {"t": "clasifica", "f": ["Bebe a auga ou déixaa escorregar?", "¿Bebe el agua o la deja resbalar?", "Does it soak or let water slide?"], "l": ["Towel", "Raincoat", "Sponge", "Umbrella"], "c": ["Wet sponge", "Drop"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que levas para non mollar os pés?", "¿Qué llevas para no mojarte los pies?", "What keeps your feet dry?"], "l": ["Socks", "Slippers", "Rain boots"], "r": 2},
+  {"t": "fai", "f": ["Agora, pingas sobre as teas!", "¡Ahora, gotas sobre las telas!", "Now drip water on the cloths!"], "l": ["Drop by drop"]}
+ ],
+ "chuvia_e_pozas": [
+  {"t": "destapa", "f": ["Que hai nun día de chuvia?", "¿Qué hay en un día de lluvia?", "What comes on a rainy day?"], "l": ["Rain cloud", "Puddle", "Umbrella"]},
+  {"t": "toca", "f": ["De onde cae a chuvia?", "¿De dónde cae la lluvia?", "Where does the rain fall from?"], "l": ["Shoe", "Cloud", "Table"], "r": 1},
+  {"t": "traza", "f": ["Que chova de arriba abaixo!", "¡Que llueva de arriba abajo!", "Make the rain fall down!"], "l": [], "figura": "chuvia"},
+  {"t": "traza", "f": ["Pecha a poza redonda", "Cierra el charco redondo", "Close the round puddle!"], "l": [], "figura": "circulo"},
+  {"t": "conta", "f": ["Cantas pozas hai no camiño?", "¿Cuántos charcos hay en el camino?", "How many puddles are there?"], "l": ["Puddle"], "n": 4},
+  {"t": "pinta", "f": ["Pinta nubes, chuvia e pozas", "Pinta nubes, lluvia y charcos", "Paint clouds, rain and puddles!"], "l": ["Rain"]},
+  {"t": "fai", "f": ["Agora, a saltar na poza de mentira!", "¡Ahora, a saltar al charco de mentira!", "Now jump in a pretend puddle!"], "l": ["Jump"]}
+ ],
+ "mapa_do_sofa": [
+  {"t": "mira", "f": ["Hai un tesouro agochado!", "¡Hay un tesoro escondido!", "There is a hidden treasure!"], "l": ["Teddy", "Map"]},
+  {"t": "toca", "f": ["Que nos di onde están as cousas?", "¿Qué nos dice dónde están las cosas?", "What shows us where things are?"], "l": ["Spoon", "Map", "Sock"], "r": 1},
+  {"t": "parella", "f": ["Cada cousa coa súa forma", "Cada cosa con su forma", "Match each thing to its shape"], "l": ["Clock", "Circle", "Box", "Square"]},
+  {"t": "ordena", "f": ["Saes, segues o camiño e... tesouro!", "Sales, sigues el camino y... ¡tesoro!", "Start, follow, find the treasure!"], "l": ["Door", "Path", "Teddy"]},
+  {"t": "traza", "f": ["Segue o mapa ata o oso", "Sigue el mapa hasta el oso", "Follow the map to Teddy!"], "l": ["Walk", "Teddy"], "figura": "camino"},
+  {"t": "toca", "f": ["Onde nos podemos sentar?", "¿Dónde nos podemos sentar?", "Where can we sit down?"], "l": ["Sofa", "Cup", "Leaf"], "r": 0},
+  {"t": "fai", "f": ["Agora, mapa e busca do tesouro!", "¡Ahora, mapa y a buscar el tesoro!", "Now draw a map and hunt!"], "l": ["Map"]}
+ ],
+ "sombra_diante_sombra_detras": [
+  {"t": "rasca", "f": ["Quen che segue ao sol?", "¿Quién te sigue al sol?", "Who follows you in the sun?"], "l": ["Shadow"]},
+  {"t": "toca", "f": ["Que luz fai a túa sombra?", "¿Qué luz hace tu sombra?", "Which light makes your shadow?"], "l": ["Rain", "Sun", "Snow"], "r": 1},
+  {"t": "destapa", "f": ["Quen máis ten sombra ao sol?", "¿Quién más tiene sombra al sol?", "What else has a shadow?"], "l": ["Tree", "Dog", "House"]},
+  {"t": "traza", "f": ["Xira e vai pisar a sombra", "Gira y ve a pisar la sombra", "Turn round and step on it!"], "l": ["Foot", "Shadow"], "figura": "arco"},
+  {"t": "toca", "f": ["Cal fai a sombra máis longa?", "¿Cuál hace la sombra más larga?", "Which makes the longest shadow?"], "l": ["Ant", "Tree", "Snail"], "r": 1},
+  {"t": "fai", "f": ["Agora, a pisar sombras ao sol!", "¡Ahora, a pisar sombras al sol!", "Now stamp on shadows in the sun!"], "l": ["Stamp feet"]}
+ ],
+ "o_aire_na_subida": [
+  {"t": "destapa", "f": ["Por onde subimos hoxe?", "¿Por dónde subimos hoy?", "How are we going up today?"], "l": ["Stairs"]},
+  {"t": "traza", "f": ["Sobe as escaleiras chanzo a chanzo", "Sube las escaleras paso a paso", "Climb the stairs step by step!"], "l": ["Feet"], "figura": "escaleira"},
+  {"t": "clasifica", "f": ["Respiras axiña ou tranquilo?", "¿Respiras deprisa o tranquilo?", "Fast breathing or calm?"], "l": ["Run", "Sleep", "Jump", "Sit"], "c": ["Out of breath", "Bed"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que late máis forte ao subir?", "¿Qué late más fuerte al subir?", "What beats faster when you climb?"], "l": ["Ears", "Heart", "Nose"], "r": 1},
+  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "Match each part to its thing"], "l": ["Nose", "Flower", "Feet", "Stairs"]},
+  {"t": "toca", "f": ["Sentas a descansar. Onde?", "Te sientas a descansar. ¿Dónde?", "Time to rest. Where can you sit?"], "l": ["Spoon", "Kite", "Chair"], "r": 2},
+  {"t": "fai", "f": ["Agora, subide e sentide o peito!", "¡Ahora, subid y sentid el pecho!", "Now climb and feel your chest!"], "l": ["Stairs"]}
+ ],
+ "zapatos_na_entrada": [
+  {"t": "mira", "f": ["Toc, toc! Chegamos á casa", "¡Toc, toc! Llegamos a casa", "Knock, knock! We are home"], "l": ["Door"]},
+  {"t": "conta", "f": ["Cantos zapatos hai na entrada?", "¿Cuántos zapatos hay en la entrada?", "How many shoes are by the door?"], "l": ["Shoe"], "n": 6},
+  {"t": "toca", "f": ["Que te pos para andar pola casa?", "¿Qué te pones para andar por casa?", "What do you wear indoors?"], "l": ["Rain boots", "Gloves", "Slippers"], "r": 2},
+  {"t": "clasifica", "f": ["Para a rúa ou para a casa?", "¿Para la calle o para casa?", "For outside or for inside?"], "l": ["Boots", "Slippers", "Raincoat", "Pyjamas"], "c": ["Tree", "Sofa"], "v": [0, 1, 0, 1]},
+  {"t": "parella", "f": ["Cada calzado co seu tempo", "Cada calzado con su tiempo", "Which shoes for which day?"], "l": ["Rain boots", "Puddle", "Slippers", "Sofa"]},
+  {"t": "fai", "f": ["Agora, zapatos ao seu sitio!", "¡Ahora, zapatos a su sitio!", "Now put the shoes away!"], "l": ["Shoe"]}
+ ]
+}
