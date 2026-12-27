@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 
 import '../../core/curriculum/planificador_franxas.dart';
 import '../../core/localization/app_language.dart';
+import 'xogo_model.dart';
 
 /// Un texto en las tres lenguas. `LocalizedString` sigue siendo de dos.
 @immutable
@@ -103,6 +104,9 @@ class Actividad {
   /// Solo en `curso_0_2`, opcional: de cuántos a cuántos meses.
   final (int, int)? edadMeses;
 
+  /// O-20261227-1: lo que se juega en la pantalla, paso a paso.
+  final List<PasoXogo> xogo;
+
   const Actividad({
     required this.id,
     required this.area,
@@ -123,6 +127,7 @@ class Actividad {
     required this.porQuePasa,
     required this.variacion,
     this.edadMeses,
+    this.xogo = const [],
   });
 
   /// Sin edad en meses, vale para cualquiera del curso.
@@ -159,7 +164,19 @@ class Actividad {
       edadMeses: meses is List && meses.length == 2
           ? ((meses[0] as num).toInt(), (meses[1] as num).toInt())
           : null,
+      xogo: List.unmodifiable([
+        for (final p in (j['xogo'] as List?) ?? const [])
+          PasoXogo.fromJson(Map<String, dynamic>.from(p as Map)),
+      ]),
     );
+  }
+
+  /// El dibujo de su tarjeta: el del primer paso.
+  LaminaXogo? get lamina {
+    for (final p in xogo) {
+      if (p.laminas.isNotEmpty) return p.laminas.first;
+    }
+    return null;
   }
 }
 

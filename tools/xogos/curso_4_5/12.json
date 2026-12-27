@@ -1,0 +1,11 @@
+{
+ "castanas_de_papel": [
+  {"t": "mira", "f": ["Hai castañas na cesta!", "¡Hay castañas en la cesta!", "There are chestnuts in the basket!"], "l": ["Chestnut", "Basket"]},
+  {"t": "conta", "f": ["Cantas castañas hai?", "¿Cuántas castañas hay?", "How many chestnuts are there?"], "l": ["Chestnut"], "n": 5},
+  {"t": "conta", "f": ["Chega unha máis. Cantas son?", "Llega una más. ¿Cuántas son?", "One more comes. How many now?"], "l": ["Chestnut"], "n": 6},
+  {"t": "toca", "f": ["Quen come unha e deixa menos?", "¿Quién se come una y deja menos?", "Who eats one and leaves fewer?"], "l": ["Boots", "Squirrel", "Boat", "Moon"], "r": 1},
+  {"t": "toca", "f": ["En cal hai moitas?", "¿En cuál hay muchas?", "Which one has many?"], "l": ["Few", "Many"], "r": 1},
+  {"t": "traza", "f": ["Escribe o seis", "Escribe el seis", "Write number six!"], "l": [], "figura": "6"},
+  {"t": "fai", "f": ["Agora, coas vosas castañas", "Ahora, con vuestras castañas", "Now play with your own chestnuts!"], "l": ["Warm chestnut"]}
+ ]
+}

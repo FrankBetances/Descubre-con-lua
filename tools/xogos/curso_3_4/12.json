@@ -1,0 +1,10 @@
+{
+ "a_lua_de_hoxe": [
+  {"t": "rasca", "f": ["Quen se esconde na noite?", "¿Quién se esconde en la noche?", "Who is hiding in the night?"], "l": ["Moon"]},
+  {"t": "toca", "f": ["Que vemos de noite?", "¿Qué vemos de noche?", "What do we see at night?"], "l": ["Sun", "Moon", "Umbrella"], "r": 1},
+  {"t": "une", "f": ["Une as estrelas", "Une las estrellas", "Join the stars!"], "l": ["Star"], "figura": "estrela"},
+  {"t": "clasifica", "f": ["É do día ou da noite?", "¿Es del día o de la noche?", "Is it for day or night?"], "l": ["Starry night", "Sun hat", "Night light", "Sun cream"], "c": ["Sun", "Night"], "v": [1, 0, 1, 0]},
+  {"t": "traza", "f": ["Debuxa a lúa chea", "Dibuja la luna llena", "Draw the full moon!"], "l": [], "figura": "circulo"},
+  {"t": "fai", "f": ["Esta noite, buscade a lúa!", "¡Esta noche, buscad la luna!", "Tonight, find the real moon!"], "l": ["Good night, Moon"]}
+ ]
+}

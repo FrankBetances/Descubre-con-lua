@@ -1196,6 +1196,26 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261227-1 · Aprender jugando se juega como un día de la rueda: imágenes, preguntas con tarjetas y frases pequeñas
+
+> (27/12/2026) «Y está mal diseñado yo quiero que funcione con imágenes, pregunta seleccionando tarjetas y pequeñas frases al estilo de la rueda de los días»
+> (27/12/2026) «El diseño actual es una basura total»
+> (27/12/2026) «Incluís para aprender a escribir tendrían que hacer trazos y en casa tarjeta lo que sea más divertido para el crío»
+> (27/12/2026) «Pero lo de ahora es impresentable»
+
+Estado: abierta
+Fuente: lib/features/familias/widgets/learn_duolingo.dart (lo que se abre al tocar un día de la rueda y Empezar: una cosa por pantalla, la imagen grande, la frase corta con su voz, la pregunta que se contesta tocando una tarjeta con dibujo, la barra de avance y el final con Lúa).
+
+- [ ] En Inicio, En casa, Hoy, Aprender jugando, una materia, una actividad: se abre un juego de pantallas cortas, no una hoja de texto; cada pantalla lleva un dibujo grande y una frase pequeña con su voz · evidencia:
+- [ ] En cada actividad hay preguntas que se contestan tocando una tarjeta con dibujo, con la misma celebración y el mismo ánimo que en la lección del día · evidencia:
+- [ ] En Aprender a escribir, el niño traza con el dedo en la pantalla: de 0 a 3 años, caminos y garabatos, sin letras; de 3 a 6, trazos y letras · evidencia:
+- [ ] Cada materia tiene el juego que más divierte para lo suyo: contar tocando en Matemáticas, ordenar en Historia, emparejar en Cultura general, unir estrellas en Astronomía, tocar la respuesta en Leer, Ciencias y El cuerpo humano · evidencia:
+- [ ] Se ve igual que la lección de un día de la rueda: misma barra de avance, mismos botones, mismas tarjetas y mismo final con Lúa, con captura de las dos al lado · evidencia:
+- [ ] Las 400 actividades funcionan así, en las cinco edades y las ocho materias, en gallego, castellano e inglés, con la voz de cada frase · evidencia:
+- [ ] Lo que necesita la persona adulta (materiales, seguridad y por qué pasa) sigue a un toque, sin perder nada · evidencia:
+- [ ] Los momentos de La sesión de 5 minutos, que abren esas mismas actividades, se juegan igual · evidencia:
+- [ ] Todo sigue por debajo del tope de peso de Android · evidencia:
+
 ## O-20261226-7 · Todo a main y el build único de iPhone y Android
 
 > (26/12/2026) «Subo todo a main y lanza el build único de iPhone y Android»

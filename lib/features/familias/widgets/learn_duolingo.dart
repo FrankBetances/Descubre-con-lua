@@ -28,6 +28,8 @@ import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import 'paso_escoita.dart';
 import '../../leccions/widgets/lua_pregunta.dart';
+import '../../aprender/xogos/vista_xogo.dart';
+import '../../../data/models/xogo_model.dart';
 
 /// La pantalla «Learn» de duolingo-clone, copiada (O-20261109-5).
 ///
@@ -731,6 +733,9 @@ class PasoLeccion {
     List<OpcionToca> opcions,
     String? respuesta,
   })? toca;
+
+  /// O-20261227-1: un paso de juego de «Aprender xogando».
+  final PasoXogo? xogo;
   const PasoLeccion({
     required this.titulo,
     required this.texto,
@@ -743,6 +748,7 @@ class PasoLeccion {
     this.voces = const [],
     this.dito,
     this.toca,
+    this.xogo,
   });
 }
 
@@ -1058,6 +1064,11 @@ class LeccionDuolingoScreen extends StatefulWidget {
   /// O-20261224-1: el STEAM de la semana, para la felicitación del final.
   final String? steam;
 
+  /// O-20261227-1: abre lo que necesita la persona adulta; con él, la lección
+  /// lleva su botón arriba. «Aprender xogando» no cuenta como la lección del
+  /// día: el camino de los días y la racha quedan como estaban.
+  final VoidCallback? onAdulto;
+
   const LeccionDuolingoScreen({
     super.key,
     required this.pasos,
@@ -1070,6 +1081,7 @@ class LeccionDuolingoScreen extends StatefulWidget {
     this.agora,
     this.timerController,
     this.steam,
+    this.onAdulto,
   });
 
   @override
@@ -1234,6 +1246,19 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                         ),
                       ),
                     ),
+                    if (widget.onAdulto case final f?)
+                      IconButton(
+                        key: const Key('leccion_adulto'),
+                        tooltip: isGl
+                            ? 'Para a persoa adulta'
+                            : 'Para la persona adulta',
+                        icon: const Icon(
+                          Icons.menu_book_rounded,
+                          color: AppTheme.tinta,
+                          size: 28,
+                        ),
+                        onPressed: f,
+                      ),
                   ],
                 ),
               ),
@@ -1258,8 +1283,10 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                           r: _r,
                           lang: lang,
                           nome: widget.crianza?.nome,
+                          conPremios: widget.onAdulto == null,
                           acertos: widget.pasos.any((p) =>
                                   p.toca != null ||
+                                  p.xogo != null ||
                                   (p.escoita?.sinalase ?? false))
                               ? _acertos
                               : null,
@@ -1274,6 +1301,8 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                             audioService: widget.audioService,
                             onEscoitar: onEscoitar,
                             onAcerto: _acertos.add,
+                            id: '${widget.semana}/$_i',
+                            onAdulto: widget.onAdulto,
                           ),
                         ),
                 ),
@@ -1359,8 +1388,12 @@ class _PasoVista extends StatelessWidget {
   final OfflineAudioService? audioService;
   final ValueChanged<String>? onEscoitar;
   final ValueChanged<OpcionToca> onAcerto;
+  final String id;
+  final VoidCallback? onAdulto;
   const _PasoVista({
     required this.paso,
+    required this.id,
+    this.onAdulto,
     required this.lang,
     required this.audioService,
     required this.onAcerto,
@@ -1383,6 +1416,16 @@ class _PasoVista extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 24),
+          if (paso.xogo case final x?)
+            VistaXogo(
+              key: ValueKey('vista_xogo_$id'),
+              xogo: x,
+              id: id,
+              lang: lang,
+              audioService: audioService,
+              onAcerto: onAcerto,
+              onAdulto: onAdulto,
+            ),
           if (paso.toca case final t?) ...[
             Entrada(
               key: const Key('leccion_paso_laminas'),
@@ -1736,12 +1779,16 @@ class _Fin extends StatelessWidget {
   /// O-20261224-1: `null` si la lección no tenía preguntas de tocar.
   final List<OpcionToca>? acertos;
   final String? steam;
+
+  /// Sin ellos, el final solo felicita.
+  final bool conPremios;
   const _Fin({
     required this.r,
     required this.lang,
     required this.nome,
     this.acertos,
     this.steam,
+    this.conPremios = true,
   });
 
   @override
@@ -1769,7 +1816,9 @@ class _Fin extends StatelessWidget {
                 ? (isGl
                     ? 'Xa xogastes hoxe. Mañá máis!'
                     : 'Ya jugasteis hoy. ¡Mañana más!')
-                : (isGl ? 'Lección completada.' : 'Lección completada.'),
+                : !conPremios
+                    ? (isGl ? 'Xogo completado.' : 'Juego completado.')
+                    : (isGl ? 'Lección completada.' : 'Lección completada.'),
             key: const Key('leccion_fin_estado'),
             textAlign: TextAlign.center,
             style: const TextStyle(
@@ -1799,35 +1848,36 @@ class _Fin extends StatelessWidget {
                     : '¡Muy bien${nome == null ? '' : ', $nome'}!\nLección completada.'),
           ),
         const SizedBox(height: 20),
-        Entrada(
-          orden: 2,
-          child: Row(
-            children: [
-              Expanded(
-                child: _Resultado(
-                  key: const Key('leccion_fin_xp'),
-                  titulo: 'Total XP',
-                  valor: r?.xpGanado ?? 0,
-                  cor: DuoCores.laranxa,
-                  texto: DuoCores.laranxaTexto,
-                  icono: AwardGlyph.star,
+        if (conPremios)
+          Entrada(
+            orden: 2,
+            child: Row(
+              children: [
+                Expanded(
+                  child: _Resultado(
+                    key: const Key('leccion_fin_xp'),
+                    titulo: 'Total XP',
+                    valor: r?.xpGanado ?? 0,
+                    cor: DuoCores.laranxa,
+                    texto: DuoCores.laranxaTexto,
+                    icono: AwardGlyph.star,
+                  ),
                 ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                // Donde duolingo-clone pone los corazones, la racha.
-                child: _Resultado(
-                  key: const Key('leccion_fin_racha'),
-                  titulo: isGl ? 'Racha' : 'Racha',
-                  valor: r?.racha ?? 0,
-                  cor: DuoCores.rosa,
-                  texto: DuoCores.rosaTexto,
-                  icono: AwardGlyph.flame,
+                const SizedBox(width: 12),
+                Expanded(
+                  // Donde duolingo-clone pone los corazones, la racha.
+                  child: _Resultado(
+                    key: const Key('leccion_fin_racha'),
+                    titulo: isGl ? 'Racha' : 'Racha',
+                    valor: r?.racha ?? 0,
+                    cor: DuoCores.rosa,
+                    texto: DuoCores.rosaTexto,
+                    icono: AwardGlyph.flame,
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
-        ),
         if (r != null && c != null) ...[
           const SizedBox(height: 12),
           Text(

@@ -1,0 +1,9 @@
+{
+ "onde_esta_a_barriga": [
+  {"t": "destapa", "f": ["Quen está aí?", "¿Quién está ahí?", "Peekaboo! Who is there?"], "l": ["Baby"]},
+  {"t": "rasca", "f": ["Frega e aparece a barriga", "Frota y aparece la barriga", "Rub, rub! A tummy!"], "l": ["Tummy"]},
+  {"t": "toca", "f": ["Onde está o nariz?", "¿Dónde está la nariz?", "Where is the nose?"], "l": ["Nose", "Tummy"], "r": 0},
+  {"t": "conta", "f": ["Tócaas: unha, dúas!", "Tócalas: ¡una, dos!", "Touch them. One, two!"], "l": ["Ears"], "n": 2},
+  {"t": "fai", "f": ["Agora, na túa barriga!", "¡Ahora, en tu barriga!", "Now tickle your tummy!"], "l": ["Tickle tummy"]}
+ ]
+}

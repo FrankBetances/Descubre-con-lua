@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../brand/imaxe_escena.dart';
 import '../localization/app_language.dart';
 import '../navigation/ruta_lua.dart';
 import '../theme/app_theme.dart';
@@ -18,6 +19,9 @@ class TarxetaHoxe {
   final String titulo;
   final String linea;
 
+  /// O-20261227-1: el dibujo grande, en lugar del icono (clave de lámina).
+  final String? lamina;
+
   /// Lo que hace el toque: abrir su pantalla o, si la tarjeta ya es una
   /// entrada a otra pantalla (el cuento, la ciencia), abrirla directamente.
   final VoidCallback onTap;
@@ -28,6 +32,7 @@ class TarxetaHoxe {
     required this.titulo,
     required this.linea,
     required this.onTap,
+    this.lamina,
   });
 }
 
@@ -100,25 +105,35 @@ class _Tarxeta extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Row(
-                    children: [
-                      Container(
-                        width: 48,
-                        height: 48,
-                        decoration: const BoxDecoration(
-                          color: Colors.white,
-                          shape: BoxShape.circle,
+                  if (t.lamina case final c?)
+                    Center(
+                      child: LaminaPalabra(
+                        clave: c,
+                        significado: t.titulo,
+                        lang: AppLanguage.es,
+                        ancho: 112,
+                      ),
+                    )
+                  else
+                    Row(
+                      children: [
+                        Container(
+                          width: 48,
+                          height: 48,
+                          decoration: const BoxDecoration(
+                            color: Colors.white,
+                            shape: BoxShape.circle,
+                          ),
+                          child: Icon(t.icono, color: AppTheme.tinta, size: 26),
                         ),
-                        child: Icon(t.icono, color: AppTheme.tinta, size: 26),
-                      ),
-                      const Spacer(),
-                      const Icon(
-                        Icons.arrow_forward_rounded,
-                        color: AppTheme.tinta,
-                        size: 22,
-                      ),
-                    ],
-                  ),
+                        const Spacer(),
+                        const Icon(
+                          Icons.arrow_forward_rounded,
+                          color: AppTheme.tinta,
+                          size: 22,
+                        ),
+                      ],
+                    ),
                   const SizedBox(height: 10),
                   Text(
                     t.titulo,

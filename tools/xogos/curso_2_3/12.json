@@ -1,0 +1,11 @@
+{
+ "chove_co_dedo": [
+  {"t": "mira", "f": ["Mira, chove!", "¡Mira, llueve!", "Look, it is raining!"], "l": ["Rain cloud"]},
+  {"t": "traza", "f": ["Baixa a chuvia co dedo", "Baja la lluvia con el dedo", "Pull the rain down!"], "l": [], "figura": "chuvia"},
+  {"t": "toca", "f": ["Que nos tapa da chuvia?", "¿Qué nos tapa de la lluvia?", "What keeps us dry?"], "l": ["Umbrella", "Star", "Spoon"], "r": 0},
+  {"t": "traza", "f": ["Leva o barco polas ondas", "Lleva el barco por las olas", "Take the boat over the waves!"], "l": ["Boat", "Duck"], "figura": "onda"},
+  {"t": "conta", "f": ["Cantas gotas hai?", "¿Cuántas gotas hay?", "How many drops?"], "l": ["Droplet"], "n": 3},
+  {"t": "pinta", "f": ["Fai ti a chuvia!", "¡Haz tú la lluvia!", "Now make your own rain!"], "l": ["Rain cloud"]},
+  {"t": "fai", "f": ["Agora, con auga de verdade!", "¡Ahora, con agua de verdad!", "Now with real water!"], "l": ["Catch drops"]}
+ ]
+}

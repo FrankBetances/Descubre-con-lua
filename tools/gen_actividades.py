@@ -18,6 +18,8 @@ import re
 import sys
 from pathlib import Path
 
+import gen_xogos
+
 RAIZ = Path(__file__).resolve().parent.parent
 FUENTES = RAIZ / "tools" / "actividades"
 SALIDA = RAIZ / "assets" / "content" / "actividades"
@@ -112,6 +114,8 @@ def montar(curso: str, mes: int) -> list[dict]:
         }
         if "edad_meses" in a:
             act["edad_meses"] = a["edad_meses"]
+        # O-20261227-1: lo que se juega en la pantalla, de tools/xogos/.
+        act["xogo"] = gen_xogos.montar(curso, mes, a["slug"], a["area"])
         out.append(act)
     return sorted(out, key=lambda x: x["semana"])
 

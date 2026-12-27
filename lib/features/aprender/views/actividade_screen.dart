@@ -11,11 +11,15 @@ import '../../rutinas/widgets/actividade_card.dart';
 /// Se escribe igual en gallego y en castellano.
 String idadeEnMeses((int, int) meses) => 'De ${meses.$1} a ${meses.$2} meses';
 
-/// O-20261226-3: una actividad entera.
+/// O-20261226-3: una actividad entera, para la persona adulta. El niño juega
+/// en `xogar_actividade.dart` (O-20261227-1).
 class ActividadeScreen extends StatefulWidget {
   /// La materia, para la cabecera.
   final LocalizedString titulo;
   final Actividad actividade;
+
+  /// Se abre desde la franja en la que se retoma.
+  final bool variacion;
   final AppLanguage language;
   final ValueChanged<AppLanguage>? onLanguageChanged;
   final OfflineAudioService? audioService;
@@ -24,6 +28,7 @@ class ActividadeScreen extends StatefulWidget {
     super.key,
     required this.titulo,
     required this.actividade,
+    this.variacion = false,
     required this.language,
     this.onLanguageChanged,
     this.audioService,
@@ -70,6 +75,7 @@ class _ActividadeScreenState extends State<ActividadeScreen> {
               ],
               ActividadeCard(
                 actividade: widget.actividade,
+                variacion: widget.variacion,
                 language: _language,
                 audioService: widget.audioService,
               ),

@@ -58,7 +58,8 @@
    "edad_meses": [
     4,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.9.1.a_esponxa_que_chove",
@@ -122,7 +123,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.9.2.fotos_da_familia",
@@ -182,7 +184,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.9.2.un_bico_ao_aire",
@@ -241,7 +244,8 @@
    "edad_meses": [
     6,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.9.3.a_cara_que_canta",
@@ -301,7 +305,8 @@
    "edad_meses": [
     0,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.9.3.dous_ollos_unha_boca",
@@ -361,7 +366,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.9.4.bos_dias_luz",
@@ -420,7 +426,8 @@
    "edad_meses": [
     0,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.9.4.a_pegada_mollada",
@@ -490,7 +497,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.10.1.onde_esta_a_barriga",
@@ -550,6 +558,96 @@
    "edad_meses": [
     3,
     12
+   ],
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Quen está aí?",
+      "es": "¿Quién está ahí?",
+      "en": "Peekaboo! Who is there?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_baby",
+       "en": "Baby",
+       "gl": "Bebé",
+       "es": "Bebé"
+      }
+     ]
+    },
+    {
+     "tipo": "rasca",
+     "frase": {
+      "gl": "Frega e aparece a barriga",
+      "es": "Frota y aparece la barriga",
+      "en": "Rub, rub! A tummy!"
+     },
+     "laminas": [
+      {
+       "clave": "barriga",
+       "en": "Tummy",
+       "gl": "Barriga",
+       "es": "Barriga"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Onde está o nariz?",
+      "es": "¿Dónde está la nariz?",
+      "en": "Where is the nose?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "barriga",
+       "en": "Tummy",
+       "gl": "Barriga",
+       "es": "Barriga"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Tócaas: unha, dúas!",
+      "es": "Tócalas: ¡una, dos!",
+      "en": "Touch them. One, two!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      }
+     ],
+     "numero": 2
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, na túa barriga!",
+      "es": "¡Ahora, en tu barriga!",
+      "en": "Now tickle your tummy!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_tickle_tummy",
+       "en": "Tickle tummy",
+       "gl": "Facer cóxegas na barriga",
+       "es": "Hacer cosquillas en la barriga"
+      }
+     ]
+    }
    ]
   },
   {
@@ -609,7 +707,8 @@
    "edad_meses": [
     6,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.10.2.unha_man_outra_man",
@@ -668,7 +767,8 @@
    "edad_meses": [
     1,
     9
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.10.2.circulos_nas_costas",
@@ -727,7 +827,8 @@
    "edad_meses": [
     7,
     20
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.10.3.o_bebe_do_espello",
@@ -786,7 +887,8 @@
    "edad_meses": [
     5,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.10.3.o_ceo_dende_a_manta",
@@ -850,7 +952,8 @@
    "edad_meses": [
     2,
     10
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.10.4.un_golpe_por_anaco",
@@ -909,7 +1012,8 @@
    "edad_meses": [
     10,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.10.4.o_pandeiro_e_o_tambor",
@@ -969,7 +1073,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.11.1.a_pedra_e_o_pano",
@@ -1034,7 +1139,8 @@
    "edad_meses": [
     8,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.11.1.toc_toc_quen_vai",
@@ -1093,7 +1199,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.11.2.a_arbore_de_cores",
@@ -1153,7 +1260,8 @@
    "edad_meses": [
     3,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.11.2.camino_na_toalla",
@@ -1212,7 +1320,8 @@
    "edad_meses": [
     10,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.11.3.o_primeiro_lume",
@@ -1277,7 +1386,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.11.3.mans_frias_mans_quentes",
@@ -1336,7 +1446,8 @@
    "edad_meses": [
     4,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.11.4.caixa_grande_caixa_pequena",
@@ -1401,7 +1512,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.11.4.o_recendo_do_magosto",
@@ -1460,7 +1572,8 @@
    "edad_meses": [
     6,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.12.1.o_alento_quenta",
@@ -1519,7 +1632,8 @@
    "edad_meses": [
     5,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.12.1.brrr_que_frio",
@@ -1579,7 +1693,8 @@
    "edad_meses": [
     6,
     16
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.12.2.unha_dous_tres_apertas",
@@ -1639,7 +1754,8 @@
    "edad_meses": [
     3,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.12.2.bebes_no_colo_do_mundo",
@@ -1699,7 +1815,8 @@
    "edad_meses": [
     0,
     8
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.12.3.luz_e_lua",
@@ -1764,7 +1881,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.12.3.a_man_xigante",
@@ -1828,7 +1946,8 @@
    "edad_meses": [
     10,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.12.4.a_cancion_dos_avos",
@@ -1887,7 +2006,8 @@
    "edad_meses": [
     2,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.12.4.o_cristal_con_nubes",
@@ -1951,7 +2071,8 @@
    "edad_meses": [
     13,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.1.1.guau_ou_miau",
@@ -2011,7 +2132,8 @@
    "edad_meses": [
     10,
     22
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.1.1.a_man_suave",
@@ -2076,7 +2198,8 @@
    "edad_meses": [
     5,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.1.2.a_vaca_e_o_leite",
@@ -2136,7 +2259,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.1.2.a_forma_no_coxin",
@@ -2196,7 +2320,8 @@
    "edad_meses": [
     6,
     16
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.1.3.o_sol_na_man",
@@ -2255,7 +2380,8 @@
    "edad_meses": [
     3,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.1.3.un_paxaro_dous_paxaros",
@@ -2314,7 +2440,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.1.4.baixino_e_forte",
@@ -2374,7 +2501,8 @@
    "edad_meses": [
     4,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.1.4.nanas_de_lonxe",
@@ -2434,7 +2562,8 @@
    "edad_meses": [
     0,
     10
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.2.1.a_noite_baixo_a_mesa",
@@ -2494,7 +2623,8 @@
    "edad_meses": [
     9,
     20
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.2.1.o_nariz_vermello",
@@ -2553,7 +2683,8 @@
    "edad_meses": [
     8,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.2.2.vai_e_ven",
@@ -2612,7 +2743,8 @@
    "edad_meses": [
     3,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.2.2.bailar_de_entroido",
@@ -2672,7 +2804,8 @@
    "edad_meses": [
     5,
     16
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.2.3.esta_non_esta",
@@ -2737,7 +2870,8 @@
    "edad_meses": [
     7,
     15
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.2.3.a_cova_de_mantas",
@@ -2802,7 +2936,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.2.4.a_nana_de_abanear",
@@ -2862,7 +2997,8 @@
    "edad_meses": [
     0,
     9
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.2.4.puntos_no_pure",
@@ -2931,7 +3067,8 @@
    "edad_meses": [
     10,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.3.1.vermello_con_vermello",
@@ -2996,7 +3133,8 @@
    "edad_meses": [
     13,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.3.1.a_pompa_que_sobe",
@@ -3055,7 +3193,8 @@
    "edad_meses": [
     6,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.3.2.que_doce",
@@ -3119,7 +3258,8 @@
    "edad_meses": [
     7,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.3.2.pintar_con_iogur",
@@ -3183,7 +3323,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.3.3.a_pelota_vai_e_volve",
@@ -3243,7 +3384,8 @@
    "edad_meses": [
     8,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.3.3.ruuu_que_vai",
@@ -3302,7 +3444,8 @@
    "edad_meses": [
     4,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.3.4.o_almorzo_de_colores",
@@ -3366,7 +3509,8 @@
    "edad_meses": [
     9,
     20
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.3.4.o_mango_de_lonxe",
@@ -3425,7 +3569,8 @@
    "edad_meses": [
     6,
     16
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.4.1.cheirar_a_primavera",
@@ -3485,7 +3630,8 @@
    "edad_meses": [
     4,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.4.1.a_tarde_longa",
@@ -3544,7 +3690,8 @@
    "edad_meses": [
     3,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.4.2.a_pinga_no_cristal",
@@ -3603,7 +3750,8 @@
    "edad_meses": [
     6,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.4.2.a_pinga_que_escorrega",
@@ -3662,7 +3810,8 @@
    "edad_meses": [
     11,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.4.3.unha_semente_e_agardar",
@@ -3727,7 +3876,8 @@
    "edad_meses": [
     6,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.4.3.pequena_e_grande",
@@ -3786,7 +3936,8 @@
    "edad_meses": [
     13,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.4.4.baila_o_dedo",
@@ -3846,7 +3997,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.4.4.o_dedo_do_ovo",
@@ -3906,7 +4058,8 @@
    "edad_meses": [
     6,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.5.1.encher_e_baleirar",
@@ -3971,7 +4124,8 @@
    "edad_meses": [
     11,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.5.1.cheo_baleiro_cheo",
@@ -4035,7 +4189,8 @@
    "edad_meses": [
     10,
     20
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.5.2.a_escuma_na_barriga",
@@ -4094,7 +4249,8 @@
    "edad_meses": [
     5,
     14
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.5.2.o_bano_en_outros_sitios",
@@ -4154,7 +4310,8 @@
    "edad_meses": [
     0,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.5.3.chof_plas_glu",
@@ -4219,7 +4376,8 @@
    "edad_meses": [
     10,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.5.3.lavarse_no_rio",
@@ -4278,7 +4436,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.5.4.a_pompa_das_cores",
@@ -4343,7 +4502,8 @@
    "edad_meses": [
     8,
     20
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.5.4.debuxar_na_escuma",
@@ -4407,7 +4567,8 @@
    "edad_meses": [
     14,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "astronomia.1.6.1.a_area_fresca",
@@ -4467,7 +4628,8 @@
    "edad_meses": [
     8,
     18
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "historia_universal.1.6.1.o_primeiro_barco",
@@ -4532,7 +4694,8 @@
    "edad_meses": [
     10,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "lectura_fonologica.1.6.2.a_boca_do_peixe",
@@ -4591,7 +4754,8 @@
    "edad_meses": [
     6,
     15
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cultura_general.1.6.2.os_peixes_de_xapon",
@@ -4651,7 +4815,8 @@
    "edad_meses": [
     3,
     12
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "cuerpo_humano.1.6.3.o_abano",
@@ -4710,7 +4875,8 @@
    "edad_meses": [
     2,
     10
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "steam_fenomenos.1.6.3.a_sombra_da_arbore",
@@ -4769,7 +4935,8 @@
    "edad_meses": [
     12,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "matematicas.1.6.4.o_pe_que_medrou",
@@ -4833,7 +5000,8 @@
    "edad_meses": [
     11,
     24
-   ]
+   ],
+   "xogo": []
   },
   {
    "id": "escritura.1.6.4.a_pegada_de_recordo",
@@ -4903,7 +5071,8 @@
    "edad_meses": [
     9,
     24
-   ]
+   ],
+   "xogo": []
   }
  ]
 }

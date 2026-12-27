@@ -1,0 +1,11 @@
+{
+ "a_nave_do_salon": [
+  {"t": "destapa", "f": ["Que levamos á Lúa?", "¿Qué llevamos a la Luna?", "What do we take to the Moon?"], "l": ["Rocket", "Astronaut", "Telescope", "Boots"]},
+  {"t": "ordena", "f": ["Que pasa primeiro?", "¿Qué pasa primero?", "What happens first?"], "l": ["Planet Earth", "Blast off", "Moon"]},
+  {"t": "une", "f": ["Une as estrelas e arrinca", "Une las estrellas y arranca", "Join the stars and start the engine!"], "l": ["Rocket"], "figura": "foguete"},
+  {"t": "conta", "f": ["Cantas estrelas ves?", "¿Cuántas estrellas ves?", "How many stars can you see?"], "l": ["Star"], "n": 10},
+  {"t": "toca", "f": ["Que deixou a persoa que pisou a Lúa?", "¿Qué dejó quien pisó la Luna?", "What did they leave on the Moon?"], "l": ["Chestnut", "Umbrella", "Boot print", "Boat"], "r": 2},
+  {"t": "traza", "f": ["Escribe a L de Lúa", "Escribe la L de Luna", "Write L for Lúa!"], "l": [], "figura": "L"},
+  {"t": "fai", "f": ["Agora, o voso salón é a nave!", "¡Ahora, vuestro salón es la nave!", "Now your living room is the rocket!"], "l": ["Blast off"]}
+ ]
+}

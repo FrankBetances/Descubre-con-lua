@@ -60,14 +60,18 @@ class _AprenderXogandoScreenState extends State<AprenderXogandoScreen> {
     widget.onLanguageChanged?.call(lang);
   }
 
-  /// La línea de la tarjeta: el título de lo de este mes o, si no lo hay, qué
-  /// se hace en la materia.
-  String _linea(Materia m) {
+  /// Lo de este mes: su dibujo y su título van en la tarjeta.
+  Actividad? _desteMes(Materia m) {
     for (final a in _catalogo?.daArea(m.area) ?? const <Actividad>[]) {
-      if (a.mes == widget.mes) return a.titulo.resolve(_language);
+      if (a.mes == widget.mes) return a;
     }
-    return m.lineaDo(widget.cursoId).resolve(_language);
+    return null;
   }
+
+  /// El título de lo de este mes o, si no lo hay, qué se hace en la materia.
+  String _linea(Materia m) =>
+      _desteMes(m)?.titulo.resolve(_language) ??
+      m.lineaDo(widget.cursoId).resolve(_language);
 
   void _abrir(Materia m) {
     Navigator.of(context).push(
@@ -107,6 +111,7 @@ class _AprenderXogandoScreenState extends State<AprenderXogandoScreen> {
                   icono: m.icono,
                   titulo: m.nome.resolve(_language),
                   linea: _linea(m),
+                  lamina: _desteMes(m)?.lamina?.clave,
                   onTap: () => _abrir(m),
                 ),
             ],

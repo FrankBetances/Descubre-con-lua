@@ -11,6 +11,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:descubre_con_lua/features/aprender/materias.dart';
 import 'package:descubre_con_lua/features/aprender/views/aprender_xogando_screen.dart';
 import 'package:descubre_con_lua/features/aprender/views/materia_screen.dart';
+import 'package:descubre_con_lua/data/models/xogo_model.dart';
+import 'package:descubre_con_lua/features/aprender/views/xogar_actividade.dart';
 import 'package:descubre_con_lua/core/audio/mock_offline_audio_service.dart';
 import 'package:descubre_con_lua/core/brand/imaxe_escena.dart';
 import 'package:descubre_con_lua/core/brand/lua_pixel.dart';
@@ -467,6 +469,46 @@ void main() {
         tema: AppTheme.temaFamilias,
       );
     });
+
+    // O-20261227-1: cada pantalla de juego de una actividad por edad.
+    for (final (curso, mes, slug) in const [
+      ('curso_0_2', 10, 'onde_esta_a_barriga'),
+      ('curso_2_3', 12, 'chove_co_dedo'),
+      ('curso_3_4', 12, 'a_lua_de_hoxe'),
+      ('curso_4_5', 12, 'castanas_de_papel'),
+      ('curso_5_6', 12, 'a_nave_do_salon'),
+    ]) {
+      for (var paso = 0; paso < 8; paso++) {
+        testWidgets('xogo · $slug · $paso · $l', (tester) async {
+          final cat =
+              await tester.runAsync(() => contenido.loadActividades(curso));
+          final a = cat!.actividades.singleWhere((a) => a.id.endsWith(slug));
+          if (paso > a.xogo.length) return;
+          await tester.runAsync(FigurasXogo.cargar);
+          await capturar(
+            tester,
+            'xogo-${curso.substring(6)}-$paso-$l',
+            LeccionDuolingoScreen(
+              pasos: pasosDaActividade(a, lang),
+              language: lang,
+              semana: a.id,
+              palabrasDaSemana: const [],
+              onAdulto: () {},
+            ),
+            tema: AppTheme.temaFamilias,
+            antesDeRetratar: (t) async {
+              for (var i = 0; i < paso; i++) {
+                await t.tap(find.byKey(const Key('leccion_continuar')));
+                await t.pump(const Duration(milliseconds: 600));
+                await t.runAsync(() =>
+                    Future<void>.delayed(const Duration(milliseconds: 60)));
+                await t.pump(const Duration(milliseconds: 600));
+              }
+            },
+          );
+        });
+      }
+    }
 
     testWidgets('na casa · unha actividade · $l', (tester) async {
       await capturar(
