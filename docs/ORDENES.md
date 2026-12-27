@@ -1205,7 +1205,7 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 > (27/12/2026) «TENGO HORAS ESPERANDO»
 
 Estado: abierta
-Fuente: la primera cita responde a la pregunta de Claude Code de si subir el arreglo a main y lanzar solo el build de Android para sacar el AAB. .github/workflows/ci.yml, paso «Compilar el AAB firmado» en main, con el arreglo de F-20261227-5, y tools/subir_a_main.sh.
+Fuente: .github/workflows/ci.yml (el paso que compila el AAB firmado en main, con el arreglo de F-20261227-5). La primera cita responde a la pregunta de Claude Code de si subir el arreglo a main y lanzar solo el build de Android para sacar el AAB.
 
 - [ ] Frank descarga un AAB firmado, sacado de main con los juegos nuevos, desde un enlace directo · espera: el único build · evidencia:
 - [ ] Lo que se le da a Frank es solo el AAB: el flujo que lo saca no publica ningún APK · espera: el único build · evidencia:
