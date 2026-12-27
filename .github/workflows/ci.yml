@@ -569,8 +569,10 @@ jobs:
           ls -lh "$apk"
           echo 'APK de pruebas: uno solo, con todas las voces.' >> "$GITHUB_STEP_SUMMARY"
 
+      # O-20261227-4. Frank: «YO NO QUIERO UN APK». Se sigue comprobando, pero
+      # solo se publica si alguien lanza el workflow a mano.
       - name: Subir el APK de release
-        if: always() && env.PERMISO_BUILD == 'si'
+        if: github.event_name == 'workflow_dispatch' && env.PERMISO_BUILD == 'si'
         uses: actions/upload-artifact@v4
         with:
           # Nombre distinto por rama: si la rama y main compartieran nombre, la

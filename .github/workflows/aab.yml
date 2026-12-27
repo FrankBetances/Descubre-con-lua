@@ -1,0 +1,153 @@
+name: AAB de Android
+
+# O-20261227-4. Frank: «yo quiero mi version android AHORA». Saca solo el AAB
+# firmado de un commit de main cuyas pruebas ya salieron en verde: no repite la
+# hora de pruebas ni publica ningún APK. Lleva el mismo número que el run de
+# Gates de main de ese commit, así que es el mismo build, adelantado.
+#
+# Se lanza al cambiar este fichero en la rama de trabajo (COMMIT, abajo) o a mano.
+on:
+  push:
+    branches:
+      - claude/**
+    paths:
+      - '.github/workflows/aab.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: aab
+  cancel-in-progress: false
+
+env:
+  COMMIT: 8b2459ee1eed1108bef05fa7f873f2cbdbe6745a
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.COMMIT }}
+      - name: Permiso de Frank y pruebas de este commit en verde
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 tools/frenos_frank.py --build
+          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$COMMIT&event=push&per_page=50")
+          verdes=$(jq '[.workflow_runs[] | select(.name=="Gates" and .conclusion=="success")] | length' <<<"$runs")
+          [ "$verdes" -ge 1 ] || { echo "::error::Las pruebas de $COMMIT no están en verde."; exit 1; }
+          numero=$(jq '[.workflow_runs[] | select(.name=="Gates" and .head_branch=="main") | .run_number] | max // 0' <<<"$runs")
+          [ "$numero" -gt 819 ] || { echo "::error::$COMMIT no está en main."; exit 1; }
+          echo "NUMERO=$numero" >> "$GITHUB_ENV"
+          echo "AAB $numero, commit $COMMIT" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.9
+          cache: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Dependencias
+        timeout-minutes: 10
+        run: |
+          pip install numpy av
+          flutter pub get
+      - name: Instalar el NDK (con reintentos)
+        timeout-minutes: 32
+        run: |
+          ndk=28.2.13676358
+          for intento in 1 2 3; do
+            if yes | timeout 600 sdkmanager --install "ndk;$ndk" > /dev/null \
+                && [ -f "$ANDROID_HOME/ndk/$ndk/source.properties" ]; then
+              echo "NDK $ndk instalado (intento $intento)."; exit 0
+            fi
+          done
+          echo "::error::No se pudo instalar el NDK $ndk."; exit 1
+      - name: Voces ya convertidas en runs anteriores
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/voces_opus
+          key: voces-opus-13b-${{ hashFiles('voice-corpus.json') }}
+          restore-keys: voces-opus-13b-
+      - name: Voces de Android en Opus
+        timeout-minutes: 75
+        run: python3 tools/voces_android.py --en-el-servidor | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Escribir la clave de firma desde los secrets
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.ANDROID_RELEASE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_RELEASE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_RELEASE_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          printf %s "$KEYSTORE_BASE64" | base64 -d > android/app/release.keystore
+          keytool -list -keystore android/app/release.keystore -storepass "$STORE_PASSWORD" > /dev/null
+          cat > android/key.properties <<PROPS
+          storeFile=release.keystore
+          storePassword=$STORE_PASSWORD
+          keyAlias=$KEY_ALIAS
+          keyPassword=$KEY_PASSWORD
+          PROPS
+      - name: Compilar el AAB firmado
+        timeout-minutes: 35
+        run: |
+          set -euo pipefail
+          pkill -f GradleDaemon || true
+          free -m; df -h /
+          flutter build appbundle --release --build-number="$NUMERO" --dart-define=APP_VERSION=1.0.0 --dart-define=APP_BUILD="$NUMERO" --dart-define=APP_COMMIT=$(git rev-parse --short HEAD)
+          pkill -f GradleDaemon || true
+          free -m; df -h /
+          python3 tools/aab_sin_simbolos.py build/app/outputs/bundle/release/app-release.aab | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: El AAB va firmado con la clave de la app y cabe en Google Play
+        timeout-minutes: 10
+        run: |
+          set -euo pipefail
+          aab=build/app/outputs/bundle/release/app-release.aab
+          clave=$(sed -n 's/^storePassword=//p' android/key.properties)
+          alias=$(sed -n 's/^keyAlias=//p' android/key.properties)
+          keytool -printcert -jarfile "$aab" > build/a.txt
+          keytool -list -v -keystore android/app/release.keystore -storepass "$clave" -alias "$alias" > build/b.txt
+          a=$(sed -n 's/.*SHA256: *//p' build/a.txt | head -1)
+          b=$(sed -n 's/.*SHA256: *//p' build/b.txt | head -1)
+          [ -n "$a" ] && [ "$a" = "$b" ] || { echo "::error::El AAB no va firmado con la clave de la app."; exit 1; }
+          python3 - "$aab" <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import os, sys, zipfile
+          from pathlib import Path
+          z = zipfile.ZipFile(sys.argv[1]).infolist()
+          voces = sum(i.filename.endswith(".m4a") for i in z)
+          repo = sum(len(list(Path(c).rglob("*.m4a"))) for c in ("assets/voice", "assets/voice_pack"))
+          base = sum(i.compress_size for i in z if i.filename.startswith("base/"))
+          todo = os.path.getsize(sys.argv[1])
+          print(f"AAB {os.environ['NUMERO']}: firma correcta, {voces} voces de {repo}, "
+                f"{todo / 1e6:.0f} MB en total, módulo base {base / 1048576:.0f} MB.")
+          sys.exit(voces != repo or base > 471859200 or todo > 500000000)
+          PY
+          mv "$aab" "build/descubre-con-lua-$NUMERO.aab"
+      - name: Subir el AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: AAB-para-Google-Play
+          path: build/descubre-con-lua-*.aab
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14

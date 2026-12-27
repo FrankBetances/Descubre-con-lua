@@ -1196,6 +1196,21 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261227-4 · El AAB de Android con los juegos nuevos
+
+> (27/12/2026) «vamos a ver yo quiero un aab»
+> (27/12/2026) «hay una porqueria de apk que no quiero ni me interesa»
+> (27/12/2026) «Esto es un error grave, YO NO QUIERO UN APK»
+> (27/12/2026) «yo quiero mi version android AHORA»
+> (27/12/2026) «TENGO HORAS ESPERANDO»
+
+Estado: abierta
+Fuente: la primera cita responde a la pregunta de Claude Code de si subir el arreglo a main y lanzar solo el build de Android para sacar el AAB. .github/workflows/ci.yml, paso «Compilar el AAB firmado» en main, con el arreglo de F-20261227-5, y tools/subir_a_main.sh.
+
+- [ ] Frank descarga un AAB firmado, sacado de main con los juegos nuevos, desde un enlace directo · espera: el único build · evidencia:
+- [ ] Lo que se le da a Frank es solo el AAB: el flujo que lo saca no publica ningún APK · espera: el único build · evidencia:
+- [ ] No sale otro build de iPhone con este lanzamiento · espera: el único build · evidencia:
+
 ## O-20261227-3 · Terminar lo pendiente y llevarlo todo a main
 
 > (27/12/2026) «Termina todo el trabajo pendiente y luego push y Mergea al main»
