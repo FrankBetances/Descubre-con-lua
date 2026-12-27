@@ -480,6 +480,12 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                           if l["clave"].startswith("pal_xogo_")]
                 for texto in voces:
                     _one(texto, "en", estilo_ingles(texto, para_neno=True), ref, seen)
+                # O-20261227-5: el segundo toque dice lo que significa la frase o
+                # el dibujo, en la lengua de la app.
+                for x in [paso["frase"], *(paso.get("laminas") or []),
+                          *(paso.get("cestos") or [])]:
+                    _add({"gl": x["gl"], "es": x["es"]}, "tutor",
+                         f"{ref}/significado", seen)
 
     # La formación previa: lo que docente y familia leen ANTES de usar la app.
     # Es prosa de adulto, igual que las cápsulas, y se lee muchas veces con las

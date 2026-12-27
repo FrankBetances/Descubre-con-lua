@@ -402,6 +402,14 @@ jobs:
             echo 'No se produjo APK de release.' >> "$GITHUB_STEP_SUMMARY"
           fi
 
+      # O-20261227-5: las voces gallegas y castellanas, agrupadas; 55.000 ficheros
+      # sueltos menos en el índice y en la firma del AAB. Va después de los gates
+      # y antes de cualquier AAB.
+      - name: Agrupar las voces gallegas y castellanas
+        if: always() && env.PERMISO_BUILD == 'si' && steps.opus.outcome == 'success'
+        timeout-minutes: 5
+        run: python3 tools/bancos_android.py --agrupar | tee -a "$GITHUB_STEP_SUMMARY"
+
       # El AAB es el formato que exige Google Play. Solo en main (cada fusión) o
       # al lanzar el workflow a mano, para no alargar los runs de rama. Sin
       # secrets de firma no se genera: un AAB con la clave de depuración no se
@@ -506,14 +514,8 @@ jobs:
             --retry 5 --retry-delay 5 --retry-all-errors \
             -o build/bundletool.jar \
             https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
-          enrepo=$(find assets/voice_pack -name '*.m4a' | wc -l)
-          enaab=$(unzip -l "$aab" | grep -c 'voice_pack/assets/flutter_assets/assets/voice_pack/.*\.m4a' || true)
           echo "## Paquete de voz" >> "$GITHUB_STEP_SUMMARY"
-          echo "Grabaciones en assets/voice_pack: $enrepo · en el AAB: $enaab" >> "$GITHUB_STEP_SUMMARY"
-          if [ "$enrepo" != "$enaab" ]; then
-            echo "::error::El AAB lleva $enaab grabaciones del paquete de voz y el repositorio tiene $enrepo."
-            exit 1
-          fi
+          python3 tools/bancos_android.py --comprobar "$aab" | tee -a "$GITHUB_STEP_SUMMARY"
           # F-20261217-3: Play rechaza el AAB si el módulo base pasa de 500 MB.
           base=$(python3 -c "import sys,zipfile; print(sum(i.compress_size for i in zipfile.ZipFile(sys.argv[1]).infolist() if i.filename.startswith('base/')))" "$aab")
           echo "Módulo base en el AAB: $((base / 1048576)) MB (tope de Play: 500 MB)" >> "$GITHUB_STEP_SUMMARY"
@@ -527,7 +529,7 @@ jobs:
           import collections, sys, zipfile
           c = collections.Counter()
           for i in zipfile.ZipFile(sys.argv[1]).infolist():
-              c["voces" if i.filename.endswith(".m4a") else "/".join(i.filename.split("/")[:3])] += i.compress_size
+              c["voces" if i.filename.endswith(".m4a") or "/banco_" in i.filename else "/".join(i.filename.split("/")[:3])] += i.compress_size
           for k, v in c.most_common(12):
               print(f"- {k}: {v / 1e6:.1f} MB")
           PY
@@ -538,6 +540,8 @@ jobs:
           fi
           timeout 600 java -Xmx4g -jar build/bundletool.jar build-apks --bundle="$aab" \
             --output=build/dispositivos.apks --overwrite
+          # Y en lo que se instala, los bancos sin comprimir: así los abre openFd.
+          python3 tools/bancos_android.py --comprobar "$aab" build/dispositivos.apks
           {
             echo '## Descarga por móvil (bundletool get-size total, bytes)'
             echo '```'
@@ -557,7 +561,7 @@ jobs:
           valor() { grep "^$1=" "$props" | cut -d= -f2-; }
           bt=$(ls -d "$ANDROID_SDK_ROOT"/build-tools/3[5-9]*/ | sort -V | tail -1)
           apk=build/app/outputs/flutter-apk/app-release.apk
-          python3 tools/apk_unico.py "$apk" build/unico.apk
+          python3 tools/apk_unico.py "$apk" build/unico.apk build/voice_pack_soltas
           "$bt/zipalign" -f -P 16 4 build/unico.apk build/unico-alineado.apk
           export KS_PASS="$(valor storePassword)" KEY_PASS="$(valor keyPassword)"
           "$bt/apksigner" sign --ks "android/app/$(valor storeFile)" \

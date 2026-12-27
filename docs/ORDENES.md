@@ -1196,6 +1196,18 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261227-5 · En Aprender jugando, tocar dos veces dice el significado
+
+> (27/12/2026) «es una barbaridad, y hay un bug, en la nuevo modulo de aprender jugando cuando le toco dos veces no dice nada, y deberia decir el significado en idioma que este la app, ya sea español o gallego»
+
+Estado: abierta
+Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda de los días: dice el significado en la lengua de la app).
+
+- [x] En los doce juegos de Aprender jugando (Inicio, tarjeta de Aprender jugando, edad, una actividad), el segundo toque en un dibujo dice lo que significa en gallego o en castellano, según la app, y lo escribe junto a Lúa · evidencia: test/features/aprender/segundo_toque_test.dart
+- [x] Los dos toques en la frase en inglés dicen su significado en las dos lenguas, con su grabación en las 400 actividades · evidencia: test/features/aprender/segundo_toque_test.dart y tools/check_voice_coverage.py (4.976 grabaciones nuevas), docs/capturas/o20261227-segundo-toque.png
+- [x] Tocar de más no estropea el juego: ni cuenta otra vez, ni falla, ni deja otra cosa en el cesto · evidencia: test/features/aprender/segundo_toque_test.dart, test/features/aprender/xogos_test.dart
+- [ ] Frank lo tiene en el iPhone y en el AAB de Android · espera: el sí de Frank a otro lanzamiento (R-UN-BUILD) · evidencia:
+
 ## O-20261227-4 · El AAB de Android con los juegos nuevos
 
 > (27/12/2026) «vamos a ver yo quiero un aab»

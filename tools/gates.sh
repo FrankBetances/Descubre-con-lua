@@ -101,6 +101,7 @@ run_gate "Frank closes the orders, not Claude Code (F-20261222-3)" python3 tools
 run_gate "no scene question comes from a template (F-20261222-3)" python3 tools/check_escenas_sin_plantilla.py
 run_gate "the Play bundle drops only the debug symbols (O-20261222-5)" python3 tools/aab_sin_simbolos.py --autotest
 run_gate "the single test APK groups the voices and loses none (F-20261222-2)" python3 tools/apk_unico.py --autotest
+run_gate "the Android voice banks lose no recording and stay uncompressed (O-20261227-5)" python3 tools/bancos_android.py --autotest
 run_gate "iOS: tocar solo el flujo de TestFlight no sube un build (F-20261210-1)" python3 tools/check_ios_testflight.py
 # Nace del Calendario, que llegó al aparato como un disco girando para siempre
 # porque `assets/content/calendario/` no estaba en pubspec.yaml. Un asset que

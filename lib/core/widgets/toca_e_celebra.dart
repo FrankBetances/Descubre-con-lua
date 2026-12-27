@@ -144,6 +144,7 @@ class TocaECelebra extends StatefulWidget {
     this.ladoMaximo,
     this.soImaxe = false,
     this.senMensaxe = false,
+    this.segundoToque,
   });
 
   /// Al cambiar, se empieza de nuevo.
@@ -192,6 +193,10 @@ class TocaECelebra extends StatefulWidget {
 
   /// Sin el mensaje de Lúa debajo: lo pone quien la usa.
   final bool senMensaxe;
+
+  /// Cada toque, antes de evaluarlo. Con `true` ya está atendido: es el
+  /// segundo toque, que dice el significado (O-20261227-5).
+  final bool Function(OpcionToca)? segundoToque;
 
   /// Lo que va bajo cada imagen y se toca aparte.
   final Widget Function(OpcionToca)? debaixo;
@@ -264,6 +269,7 @@ class _TocaECelebraState extends State<TocaECelebra>
       antes();
       return;
     }
+    if (widget.segundoToque?.call(o) ?? false) return;
     final quieto = movimientoQuieto(context);
     final libre = widget.respuesta == null;
     if (libre || o.id == widget.respuesta) {

@@ -64,6 +64,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)
 - O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone (0 criterios sin cerrar)
+- O-20261227-5 · En Aprender jugando, tocar dos veces dice el significado (en marcha)
 - O-20261227-4 · El AAB de Android con los juegos nuevos (en marcha)
 - O-20261227-3 · Terminar lo pendiente y llevarlo todo a main (en marcha)
 - O-20261227-2 · Lanzar el build único con los juegos nuevos (en marcha)

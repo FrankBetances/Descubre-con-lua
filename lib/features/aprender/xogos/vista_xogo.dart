@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -81,6 +82,29 @@ class _VistaXogoState extends State<VistaXogo> {
     repetirEnIngles(widget.audioService, en).catchError((Object _) {});
   }
 
+  /// El dibujo que se acaba de tocar, y el que acaba de decir qué significa.
+  String? _tocado;
+  LaminaXogo? _dito;
+
+  bool _segundo(String id, LaminaXogo l) {
+    final si = _tocado == id;
+    // Tras el significado, el toque siguiente vuelve a ser el primero.
+    _tocado = si ? null : id;
+    if (si || _dito != null) setState(() => _dito = si ? l : null);
+    if (si) {
+      dicirSignificado(widget.audioService, l.significado.resolve(widget.lang),
+              widget.lang)
+          .catchError((Object _) {});
+    }
+    return si;
+  }
+
+  /// Un dibujo que ya está hecho: un toque, en inglés; el segundo, lo que
+  /// significa.
+  void _dicir(String id, LaminaXogo l) {
+    if (!_segundo(id, l)) _soar(l.en);
+  }
+
   /// Sin el dibujo que no acierta en el mensaje: solo se anima.
   void _outraVez() {
     if (!_feito) setState(() => _probas++);
@@ -121,6 +145,8 @@ class _VistaXogoState extends State<VistaXogo> {
             },
             onSenAcerto: _outraVez,
             senMensaxe: true,
+            segundoToque: (o) =>
+                _segundo('toca${o.id}', x.laminas[int.parse(o.id)]),
             prefixoClave: 'xogo_toca',
             columnas: dous
                 ? cols
@@ -139,6 +165,8 @@ class _VistaXogoState extends State<VistaXogo> {
           alto: alto,
           lang: widget.lang,
           onConta: (n) => _soar(numerosEn[n - 1]),
+          segundo: _segundo,
+          onDi: _dicir,
           onFeito: _rematar,
         );
       case TipoXogo.ordena:
@@ -148,6 +176,8 @@ class _VistaXogoState extends State<VistaXogo> {
           semente: widget.id,
           lang: widget.lang,
           onAcerta: (l) => _soar(l.en),
+          segundo: _segundo,
+          onDi: _dicir,
           onFalla: _outraVez,
           onFeito: _rematar,
         );
@@ -158,6 +188,8 @@ class _VistaXogoState extends State<VistaXogo> {
           semente: widget.id,
           lang: widget.lang,
           onAcerta: (l) => _soar(l.en),
+          segundo: _segundo,
+          onDi: _dicir,
           onFalla: _outraVez,
           onFeito: _rematar,
         );
@@ -169,6 +201,8 @@ class _VistaXogoState extends State<VistaXogo> {
           alto: alto,
           lang: widget.lang,
           onAcerta: (l) => _soar(l.en),
+          segundo: _segundo,
+          onDi: _dicir,
           onFalla: _outraVez,
           onFeito: _rematar,
         );
@@ -178,6 +212,7 @@ class _VistaXogoState extends State<VistaXogo> {
           alto: alto,
           lang: widget.lang,
           onDestapa: (l) => _soar(l.en),
+          segundo: _segundo,
           onFeito: _rematar,
         );
       case TipoXogo.une:
@@ -188,8 +223,9 @@ class _VistaXogoState extends State<VistaXogo> {
                   figura: f.unir[x.figura]!,
                   lamina: x.laminas.firstOrNull,
                   lang: widget.lang,
+                  onDi: _dicir,
                   onFeito: () {
-                    if (x.laminas.firstOrNull case final l?) _soar(l.en);
+                    if (x.laminas.firstOrNull case final l?) _dicir('0', l);
                     _rematar();
                   },
                 )
@@ -198,8 +234,16 @@ class _VistaXogoState extends State<VistaXogo> {
                   quen: x.laminas.firstOrNull,
                   ata: x.laminas.length > 1 ? x.laminas[1] : null,
                   lang: widget.lang,
+                  onDi: _dicir,
                   onFeito: () {
-                    if (x.laminas.lastOrNull case final l?) _soar(l.en);
+                    // La última de las dos que hay en el camino.
+                    if (x.laminas.length > 1) {
+                      _tocado = null;
+                      _dicir('1', x.laminas[1]);
+                    } else if (x.laminas.firstOrNull case final l?) {
+                      _tocado = null;
+                      _dicir('0', l);
+                    }
                     _rematar();
                   },
                 ),
@@ -208,8 +252,12 @@ class _VistaXogoState extends State<VistaXogo> {
         return XogoPinta(
           modelo: x.laminas.firstOrNull,
           lang: widget.lang,
+          onDi: _dicir,
           onFeito: () {
-            if (x.laminas.firstOrNull case final l?) _soar(l.en);
+            if (x.laminas.firstOrNull case final l?) {
+              _tocado = null;
+              _dicir('0', l);
+            }
             _rematar();
           },
         );
@@ -217,8 +265,9 @@ class _VistaXogoState extends State<VistaXogo> {
         return XogoRasca(
           lamina: x.laminas.first,
           lang: widget.lang,
+          onDi: _dicir,
           onFeito: () {
-            _soar(x.laminas.first.en);
+            _dicir('0', x.laminas.first);
             _rematar();
           },
         );
@@ -279,6 +328,18 @@ class _VistaXogoState extends State<VistaXogo> {
     );
   }
 
+  /// Lo que va escrito junto a Lúa: el significado que se acaba de oír, la
+  /// celebración o el ánimo.
+  (String, String)? _mensaxe(AnimosLua? a) {
+    if (_dito case final l?) {
+      return ('significado', '${l.en}: ${l.significado.resolve(widget.lang)}');
+    }
+    if (a == null || (!_feito && _probas == 0)) return null;
+    return _feito
+        ? ('acerto', a.texto('acerto_xogo', widget.id, 0, widget.lang))
+        : ('animo', a.texto('animo_xogo', widget.id, _probas - 1, widget.lang));
+  }
+
   /// Lúa acompaña desde el principio con la frase en inglés; al jugar, anima
   /// o celebra encima, en un hueco que ya estaba: nada se mueve de sitio.
   Widget _lua() {
@@ -316,19 +377,13 @@ class _VistaXogoState extends State<VistaXogo> {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                if (a != null && (_feito || _probas > 0))
+                if (_mensaxe(a) case (final clave, final t)?)
                   Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: Semantics(
                       container: true,
                       liveRegion: true,
-                      child: _feito
-                          ? texto('acerto',
-                              a.texto('acerto_xogo', widget.id, 0, widget.lang))
-                          : texto(
-                              'animo',
-                              a.texto('animo_xogo', widget.id, _probas - 1,
-                                  widget.lang)),
+                      child: texto(clave, t),
                     ),
                   ),
                 BotonEscuchar(
@@ -448,6 +503,11 @@ class TarxetaXogo extends StatelessWidget {
   }
 }
 
+/// Avisa de un toque en un dibujo. Devuelve `true` si es el segundo seguido en
+/// el mismo: ya ha dicho lo que significa y el juego no lo cuenta
+/// (O-20261227-5).
+typedef SegundoToque = bool Function(String id, LaminaXogo l);
+
 /// Un número en su círculo.
 class _Bola extends StatelessWidget {
   final int n;
@@ -479,6 +539,8 @@ class XogoConta extends StatefulWidget {
   final AppLanguage lang;
   final double alto;
   final ValueChanged<int> onConta;
+  final SegundoToque segundo;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoConta({
@@ -488,6 +550,8 @@ class XogoConta extends StatefulWidget {
     required this.lang,
     required this.alto,
     required this.onConta,
+    required this.segundo,
+    required this.onDi,
     required this.onFeito,
   });
 
@@ -500,7 +564,11 @@ class _XogoContaState extends State<XogoConta> {
   final _tocadas = <int>[];
 
   void _tocar(int i) {
-    if (_tocadas.contains(i)) return;
+    if (_tocadas.contains(i)) {
+      widget.onDi('conta$i', widget.lamina);
+      return;
+    }
+    if (widget.segundo('conta$i', widget.lamina)) return;
     setState(() => _tocadas.add(i));
     widget.onConta(_tocadas.length);
     if (_tocadas.length == widget.numero) widget.onFeito();
@@ -579,6 +647,8 @@ class XogoOrdena extends StatefulWidget {
   final double alto;
   final ValueChanged<LaminaXogo> onAcerta;
   final VoidCallback onFalla;
+  final SegundoToque segundo;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoOrdena({
@@ -589,6 +659,8 @@ class XogoOrdena extends StatefulWidget {
     required this.alto,
     required this.onAcerta,
     required this.onFalla,
+    required this.segundo,
+    required this.onDi,
     required this.onFeito,
   });
 
@@ -602,6 +674,7 @@ class _XogoOrdenaState extends State<XogoOrdena> {
   final _meneos = <int, int>{};
 
   void _tocar(int i) {
+    if (widget.segundo('ordena$i', widget.laminas[i])) return;
     if (i == _postas) {
       setState(() => _postas++);
       widget.onAcerta(widget.laminas[i]);
@@ -642,8 +715,13 @@ class _XogoOrdenaState extends State<XogoOrdena> {
                         lang: widget.lang,
                         lado: lado,
                         borde: AppTheme.successInk,
+                        onTap: () => widget.onDi('ordena$i', widget.laminas[i]),
                       ),
-                      Positioned(top: 4, left: 4, child: _Bola(i + 1)),
+                      Positioned(
+                        top: 4,
+                        left: 4,
+                        child: IgnorePointer(child: _Bola(i + 1)),
+                      ),
                     ])
                   : Container(
                       width: lado,
@@ -672,7 +750,16 @@ class _XogoOrdenaState extends State<XogoOrdena> {
               children: [
                 for (final i in _orde)
                   i < _postas
-                      ? SizedBox(width: grande, height: grande)
+                      // El dibujo ya subió, pero el segundo toque cae aquí.
+                      ? ExcludeSemantics(
+                          child: GestureDetector(
+                            key: Key('xogo_oco_$i'),
+                            behavior: HitTestBehavior.opaque,
+                            onTap: () =>
+                                widget.onDi('ordena$i', widget.laminas[i]),
+                            child: SizedBox(width: grande, height: grande),
+                          ),
+                        )
                       : TarxetaXogo(
                           key: Key('xogo_ordena_$i'),
                           lamina: widget.laminas[i],
@@ -699,6 +786,8 @@ class XogoParella extends StatefulWidget {
   final double alto;
   final ValueChanged<LaminaXogo> onAcerta;
   final VoidCallback onFalla;
+  final SegundoToque segundo;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoParella({
@@ -709,6 +798,8 @@ class XogoParella extends StatefulWidget {
     required this.alto,
     required this.onAcerta,
     required this.onFalla,
+    required this.segundo,
+    required this.onDi,
     required this.onFeito,
   });
 
@@ -731,7 +822,11 @@ class _XogoParellaState extends State<XogoParella> {
 
   void _tocar(int i) {
     final par = i ~/ 2;
-    if (_feitas.contains(par)) return;
+    if (_feitas.contains(par)) {
+      widget.onDi('parella$i', widget.laminas[i]);
+      return;
+    }
+    if (widget.segundo('parella$i', widget.laminas[i])) return;
     final e = _escollida;
     if (e == null || e.isEven == i.isEven) {
       setState(() => _escollida = i);
@@ -810,6 +905,8 @@ class XogoClasifica extends StatefulWidget {
   final double alto;
   final ValueChanged<LaminaXogo> onAcerta;
   final VoidCallback onFalla;
+  final SegundoToque segundo;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoClasifica({
@@ -821,6 +918,8 @@ class XogoClasifica extends StatefulWidget {
     required this.alto,
     required this.onAcerta,
     required this.onFalla,
+    required this.segundo,
+    required this.onDi,
     required this.onFeito,
   });
 
@@ -831,6 +930,33 @@ class XogoClasifica extends StatefulWidget {
 class _XogoClasificaState extends State<XogoClasifica> {
   int _i = 0;
   int _meneo = 0;
+
+  /// El cesto recién tocado: otro toque enseguida no deja ahí la cosa que
+  /// viene detrás, dice qué es el cesto.
+  int? _recente;
+  Timer? _espera;
+
+  @override
+  void dispose() {
+    _espera?.cancel();
+    super.dispose();
+  }
+
+  /// Cada vez que se deja algo es un toque nuevo.
+  int _vez = 0;
+
+  void _tocarCesto(int c) {
+    final cesto = widget.cestos[c];
+    if (_i >= widget.laminas.length || _recente == c) {
+      widget.onDi('cesto$c/$_vez', cesto);
+      return;
+    }
+    widget.segundo('cesto$c/${++_vez}', cesto);
+    _recente = c;
+    _espera?.cancel();
+    _espera = Timer(const Duration(milliseconds: 450), () => _recente = null);
+    _deixar(c);
+  }
 
   void _deixar(int c) {
     if (_i >= widget.laminas.length) return;
@@ -881,7 +1007,8 @@ class _XogoClasificaState extends State<XogoClasifica> {
                           lang: widget.lang,
                           lado: cousa,
                           meneo: _meneo,
-                          onTap: () => widget.onAcerta(widget.laminas[_i]),
+                          onTap: () =>
+                              widget.onDi('cousa$_i', widget.laminas[_i]),
                         ),
                       ),
               ),
@@ -895,16 +1022,19 @@ class _XogoClasificaState extends State<XogoClasifica> {
                   SizedBox(
                     width: ancho,
                     child: DragTarget<int>(
-                      onAcceptWithDetails: (_) => _deixar(k),
+                      onAcceptWithDetails: (_) {
+                        _recente = null;
+                        _deixar(k);
+                      },
                       builder: (context, enriba, _) => Semantics(
                         button: true,
                         label: cesto.significado.resolve(widget.lang),
                         excludeSemantics: true,
-                        onTap: () => _deixar(k),
+                        onTap: () => _tocarCesto(k),
                         child: GestureDetector(
                           key: Key('xogo_cesto_$k'),
                           behavior: HitTestBehavior.opaque,
-                          onTap: () => _deixar(k),
+                          onTap: () => _tocarCesto(k),
                           child: Container(
                             padding: const EdgeInsets.all(10),
                             decoration: BoxDecoration(
@@ -975,6 +1105,7 @@ class XogoDestapa extends StatefulWidget {
   final AppLanguage lang;
   final double alto;
   final ValueChanged<LaminaXogo> onDestapa;
+  final SegundoToque segundo;
   final VoidCallback onFeito;
 
   const XogoDestapa({
@@ -983,6 +1114,7 @@ class XogoDestapa extends StatefulWidget {
     required this.lang,
     required this.alto,
     required this.onDestapa,
+    required this.segundo,
     required this.onFeito,
   });
 
@@ -994,6 +1126,7 @@ class _XogoDestapaState extends State<XogoDestapa> {
   final _vistas = <int>{};
 
   void _tocar(int i) {
+    if (widget.segundo('destapa$i', widget.laminas[i])) return;
     widget.onDestapa(widget.laminas[i]);
     if (!_vistas.add(i)) return;
     setState(() {});

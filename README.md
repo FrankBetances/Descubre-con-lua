@@ -259,7 +259,7 @@ por escrito. El texto completo está en [LICENSE.md](LICENSE.md).
 | Cápsulas | 12: 6 de Academy para las familias y 6 de formación docente |
 | Aprender jugando | 400 juegos para casa en ocho materias: 80 por edad, ocho cada mes, de 0-2 a 5-6 años, con dibujos, preguntas de tocar tarjetas y trazos con el dedo, y la actividad escrita en gallego, castellano e inglés |
 | STEAM | 5 sesiones de ciencia, una por curso de 12 meses a 6 años, y 50 experimentos del mes, uno por mes y curso, cada uno en versión de aula y de casa |
-| Voz | 87.889 grabaciones (37.704 en inglés, 25.095 en gallego y 25.090 en castellano; 9.830 en voz de niño y 16.202 lentas), dentro de la app y sin conexión |
+| Voz | 95.356 grabaciones (40.195 en inglés, 27.588 en gallego y 27.573 en castellano; 12.316 en voz de niño y 16.207 lentas), dentro de la app y sin conexión |
 | Estimulación del lenguaje y el pensamiento | 50 asombros del mes, uno por cada experimento STEAM (5 edades × 10 meses); 200 bloques de sección, las cuatro secciones de cada mes y edad; 50 juegos simbólicos graduados por edad; y 40 piezas de 2-3 a 5-6 años con su par mínimo, su progresión, el modelo del adulto y cuatro momentos de pensamiento, más 10 proyectos de 0-2 con «mira y nota» |
 | Casa | En cada uno de los 50 meses, cuatro retos semanales, la lectura del microcuento, rutinas del hogar con STEAM, un juego, qué mirar y la palabra del mes anterior; una guía de casa y una guía por edad |
 | Premios | Los del niño o de la niña (nivel, racha e insignias de Lúa) y los de la persona adulta (contadores y medallas de calendario) |

@@ -28,10 +28,13 @@ class ConFiguras extends StatelessWidget {
 
 /// Un cuadrado donde manda el dedo: la lista de fuera no se mueve mientras se
 /// dibuja. Los puntos llegan de 0 a 100.
-class Lenzo extends StatelessWidget {
+class Lenzo extends StatefulWidget {
   final ValueChanged<Offset> onBaixa;
   final ValueChanged<Offset> onMove;
   final VoidCallback? onSolta;
+
+  /// Se tocó sin arrastrar (O-20261227-5).
+  final ValueChanged<Offset>? onToque;
   final Color fondo;
   final String rotulo;
   final Widget child;
@@ -41,10 +44,19 @@ class Lenzo extends StatelessWidget {
     required this.onBaixa,
     required this.onMove,
     this.onSolta,
+    this.onToque,
     this.fondo = AppTheme.primaryLight,
     required this.rotulo,
     required this.child,
   });
+
+  @override
+  State<Lenzo> createState() => _LenzoState();
+}
+
+class _LenzoState extends State<Lenzo> {
+  Offset _inicio = Offset.zero;
+  bool _quieto = false;
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
@@ -54,7 +66,7 @@ class Lenzo extends StatelessWidget {
           child: SizedBox.square(
             dimension: lado,
             child: Semantics(
-              label: rotulo,
+              label: widget.rotulo,
               child: RawGestureDetector(
                 gestures: {
                   EagerGestureRecognizer: GestureRecognizerFactoryWithHandlers<
@@ -65,12 +77,23 @@ class Lenzo extends StatelessWidget {
                 },
                 child: Listener(
                   behavior: HitTestBehavior.opaque,
-                  onPointerDown: (e) => onBaixa(cen(e.localPosition)),
-                  onPointerMove: (e) => onMove(cen(e.localPosition)),
-                  onPointerUp: (_) => onSolta?.call(),
+                  onPointerDown: (e) {
+                    _inicio = cen(e.localPosition);
+                    _quieto = true;
+                    widget.onBaixa(_inicio);
+                  },
+                  onPointerMove: (e) {
+                    final p = cen(e.localPosition);
+                    if ((p - _inicio).distance > 4) _quieto = false;
+                    widget.onMove(p);
+                  },
+                  onPointerUp: (_) {
+                    widget.onSolta?.call();
+                    if (_quieto) widget.onToque?.call(_inicio);
+                  },
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(24),
-                    child: ColoredBox(color: fondo, child: child),
+                    child: ColoredBox(color: widget.fondo, child: widget.child),
                   ),
                 ),
               ),
@@ -140,12 +163,14 @@ class XogoTraza extends StatefulWidget {
   final LaminaXogo? quen;
   final LaminaXogo? ata;
   final AppLanguage lang;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoTraza({
     super.key,
     required this.trazos,
     required this.lang,
+    required this.onDi,
     required this.onFeito,
     this.quen,
     this.ata,
@@ -177,6 +202,20 @@ class _XogoTrazaState extends State<XogoTraza> {
     }
   }
 
+  /// Si ya estaba acabado al bajar el dedo: el toque que acaba no cuenta.
+  bool _xaFeito = false;
+
+  /// Tocar un dibujo dice qué es; acabado el camino, vale cualquier sitio.
+  void _toque(Offset d) {
+    if (_feito != _xaFeito) return;
+    final onde = _feito ? _trazos.last.last : _trazos[_t][_p];
+    final preto = [
+      if (widget.ata case final l?) ('1', l, _trazos.last.last),
+      if (widget.quen case final l?) ('0', l, onde),
+    ].where((x) => _feito || (x.$3 - d).distance < 12).firstOrNull;
+    if (preto != null) widget.onDi(preto.$1, preto.$2);
+  }
+
   void _segue(Offset d) {
     if (_feito) return;
     _xira(d);
@@ -206,8 +245,12 @@ class _XogoTrazaState extends State<XogoTraza> {
     return Lenzo(
       key: const Key('xogo_lenzo'),
       rotulo: gl ? 'Segue o camiño co dedo' : 'Sigue el camino con el dedo',
-      onBaixa: _segue,
+      onBaixa: (d) {
+        _xaFeito = _feito;
+        _segue(d);
+      },
       onMove: _segue,
+      onToque: _toque,
       child: Stack(
         fit: StackFit.expand,
         children: [
@@ -272,12 +315,14 @@ class XogoUne extends StatefulWidget {
   final ({List<Offset> puntos, bool pecha}) figura;
   final LaminaXogo? lamina;
   final AppLanguage lang;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoUne({
     super.key,
     required this.figura,
     required this.lang,
+    required this.onDi,
     required this.onFeito,
     this.lamina,
   });
@@ -293,6 +338,7 @@ class _XogoUneState extends State<XogoUne> {
   ];
   int _unidas = 0;
   Offset? _dedo;
+  bool _xaFeito = false;
 
   void _toca(Offset d) {
     if (_unidas >= _ruta.length) return;
@@ -316,8 +362,14 @@ class _XogoUneState extends State<XogoUne> {
       key: const Key('xogo_lenzo'),
       fondo: AppTheme.tinta,
       rotulo: gl ? 'Une as estrelas co dedo' : 'Une las estrellas con el dedo',
-      onBaixa: _toca,
+      onBaixa: (d) {
+        _xaFeito = feito;
+        _toca(d);
+      },
       onMove: _toca,
+      onToque: (_) {
+        if (_xaFeito && l != null) widget.onDi('0', l);
+      },
       onSolta: () => setState(() => _dedo = null),
       child: Stack(
         fit: StackFit.expand,
@@ -404,11 +456,13 @@ class _PintaUne extends CustomPainter {
 class XogoPinta extends StatefulWidget {
   final LaminaXogo? modelo;
   final AppLanguage lang;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoPinta({
     super.key,
     required this.lang,
+    required this.onDi,
     required this.onFeito,
     this.modelo,
   });
@@ -431,13 +485,30 @@ class _XogoPintaState extends State<XogoPinta> {
   int _version = 0;
   bool _feito = false;
 
-  void _baixa(Offset d) => setState(() {
+  /// El dedo está sobre el modelo y aún no se ha movido: si se levanta, dice
+  /// qué es; si se mueve, pinta desde ahí.
+  Offset? _agarda;
+
+  void _baixa(Offset d) {
+    if (widget.modelo != null && d.dx < 24 && d.dy < 24) {
+      _agarda = d;
+    } else {
+      _comeza(d);
+    }
+  }
+
+  void _comeza(Offset d) => setState(() {
         _trazos.add((cor: _cor, pts: [d]));
         _version++;
         _pintado += 12;
       });
 
   void _move(Offset d) {
+    if (_agarda case final a?) {
+      if ((d - a).distance <= 4) return;
+      _agarda = null;
+      _comeza(a);
+    }
     if (_trazos.isEmpty) return;
     final pts = _trazos.last.pts;
     setState(() {
@@ -449,6 +520,11 @@ class _XogoPintaState extends State<XogoPinta> {
 
   /// Se celebra al levantar el dedo, para no cortar el trazo.
   void _solta() {
+    if (_agarda != null) {
+      _agarda = null;
+      widget.onDi('0', widget.modelo!);
+      return;
+    }
     if (_feito || _pintado < 120) return;
     _feito = true;
     widget.onFeito();
@@ -552,12 +628,14 @@ class _PintaLibre extends CustomPainter {
 class XogoRasca extends StatefulWidget {
   final LaminaXogo lamina;
   final AppLanguage lang;
+  final void Function(String id, LaminaXogo l) onDi;
   final VoidCallback onFeito;
 
   const XogoRasca({
     super.key,
     required this.lamina,
     required this.lang,
+    required this.onDi,
     required this.onFeito,
   });
 
@@ -571,6 +649,7 @@ class _XogoRascaState extends State<XogoRasca> {
   final _limpas = <int>{};
   int _version = 0;
   bool _feito = false;
+  bool _xaFeito = false;
 
   void _limpa(Offset d) {
     for (var x = 0; x < _lado; x++) {
@@ -593,9 +672,13 @@ class _XogoRascaState extends State<XogoRasca> {
       key: const Key('xogo_lenzo'),
       rotulo: gl ? 'Frega co dedo' : 'Frota con el dedo',
       onBaixa: (d) => setState(() {
+        _xaFeito = _feito;
         _trazos.add([d]);
         _limpa(d);
       }),
+      onToque: (_) {
+        if (_xaFeito) widget.onDi('0', widget.lamina);
+      },
       onMove: (d) => setState(() {
         _trazos.last.add(d);
         _limpa(d);

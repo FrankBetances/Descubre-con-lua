@@ -60,7 +60,8 @@ android {
     // MediaPlayer abre las grabaciones con openFd, que solo funciona sobre
     // ficheros sin comprimir dentro del paquete.
     androidResources {
-        noCompress += ['m4a', 'task', 'glb', 'vmesh']
+        // 'bin': los bancos de voces (tools/bancos_android.py).
+        noCompress += ['m4a', 'bin', 'task', 'glb', 'vmesh']
     }
 
     defaultConfig {

@@ -184,8 +184,9 @@ class MainActivity : FlutterActivity() {
 
     /**
      * La grabación suelta y, si no está, dentro de su banco. En Google Play van
-     * todas sueltas; el APK de pruebas las agrupa porque un APK no admite más de
-     * 65535 ficheros (tools/apk_unico.py, F-20261222-2).
+     * sueltas las inglesas y agrupadas las gallegas y castellanas
+     * (tools/bancos_android.py, O-20261227-5); el APK de pruebas, al revés
+     * (tools/apk_unico.py, F-20261222-2).
      */
     private fun abrirGrabacion(lookupKey: String): Grabacion {
         try {
@@ -194,7 +195,7 @@ class MainActivity : FlutterActivity() {
         } catch (e: java.io.IOException) {
             val carpeta = lookupKey.substringBeforeLast('/')
             val sitio = indiceDelBanco(carpeta)[lookupKey.substringAfterLast('/')]
-                ?: throw e
+                ?.split('\t') ?: throw e
             val banco = assets.openFd("$carpeta/banco_${sitio[0]}.bin")
             return Grabacion(
                 banco,
@@ -204,19 +205,21 @@ class MainActivity : FlutterActivity() {
         }
     }
 
-    /** nombre -> [banco, posición, tamaño]. Vacío si la carpeta no lleva banco. */
-    private fun indiceDelBanco(carpeta: String): Map<String, List<String>> =
+    /**
+     * nombre -> «banco, posición, tamaño», sin partir: son más de 55.000 y solo se
+     * parte la que suena. Vacío si la carpeta no lleva banco.
+     */
+    private fun indiceDelBanco(carpeta: String): Map<String, String> =
         indices.getOrPut(carpeta) {
             runCatching {
                 assets.open("$carpeta/banco.idx").bufferedReader().useLines { linas ->
                     linas.filter { it.isNotBlank() }
-                        .map { it.split('\t') }
-                        .associate { it[0] to it.drop(1) }
+                        .associate { it.substringBefore('\t') to it.substringAfter('\t') }
                 }
             }.getOrDefault(emptyMap())
         }
 
-    private val indices = mutableMapOf<String, Map<String, List<String>>>()
+    private val indices = mutableMapOf<String, Map<String, String>>()
 
     private fun releasePlayer() {
         runCatching {

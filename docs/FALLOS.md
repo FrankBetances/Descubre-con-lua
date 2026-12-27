@@ -444,3 +444,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: en el lanzamiento único, el iPhone (build 30) llegó a TestFlight y el Android 825 no salió. El run 52117828535 pasó todos los gates y GitHub perdió la máquina en «Compilar el AAB firmado» («The hosted runner lost communication with the server»). El mismo commit había compilado en la rama. Lo hizo Claude Code.
 - Causa raíz: en la rama se paraba el demonio de Gradle antes de compilar el AAB, y en el paso de main no; los arreglos de F-20261222-1 y F-20261224-1 no miraron ese paso, que además no tenía límite de tiempo. Que fuera la memoria es una inferencia, no una medida.
 - Guarda: tools/check_ci_timeouts.py (falla si cualquier paso compila el AAB sin parar antes el demonio o sin límite de tiempo; en rojo con el flujo anterior) y .github/workflows/ci.yml (escribe la memoria y el disco libres antes de compilar)
+
+## F-20261227-6 · En Aprender jugando, tocar dos veces no decía nada
+- Qué pasó: Frank tocó dos veces en los juegos nuevos (iPhone 30) y no se oía nada; en la rueda de los días el segundo toque dice el significado. Lo hizo Claude Code.
+- Causa raíz: los dibujos de los juegos se hicieron sin segundo toque, y la frase en inglés sí lo tenía pero 4.976 significados (2.493 en gallego y 2.483 en castellano) nunca se grabaron: el corpus de voces solo pedía el inglés, y el control de voces solo mira lo que pide el corpus. Ninguna prueba tocaba dos veces.
+- Guarda: test/features/aprender/segundo_toque_test.dart (toca dos veces en cada juego, en las dos lenguas, y exige la grabación del significado; en rojo antes de grabarlas) y tools/voice_corpus.py (pide el significado de cada frase y dibujo de los juegos, y tools/check_voice_coverage.py falla si falta uno)

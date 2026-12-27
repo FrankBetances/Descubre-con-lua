@@ -9,6 +9,7 @@ import '../../localization/significados.dart';
 import '../../theme/app_theme.dart';
 import '../local_audio_player.dart' show AudioAssetException;
 import '../offline_audio_service.dart';
+import '../repetir_ingles.dart' show dicirSignificado;
 import '../voice_id.dart';
 
 /// El botón de escuchar de una tarjeta.
@@ -91,9 +92,6 @@ class BotonEscuchar extends StatefulWidget {
   static const _escuchar = LocalizedString(gl: 'Escoitar', es: 'Escuchar');
   static const _oirAmodo = LocalizedString(gl: 'Oír amodo', es: 'Oír despacio');
   static const _parar = LocalizedString(gl: 'Parar', es: 'Parar');
-
-  /// Qué grabaciones de significado existen: se pregunta una vez por ruta.
-  static final Map<String, bool> _existeSignificado = {};
 
   @override
   State<BotonEscuchar> createState() => _BotonEscucharState();
@@ -310,24 +308,7 @@ class _BotonEscucharState extends State<BotonEscuchar> {
         content: Text('${widget.texto}: $texto'),
         duration: const Duration(seconds: 2),
       ));
-    final servicio = widget.audioService;
-    if (servicio == null) return;
-    final base = voiceAssetPath(VoiceStyle.tutor, texto, lingua);
-    for (final ruta in [
-      base.replaceFirst('assets/voice/', 'assets/voice_pack/'),
-      base,
-    ]) {
-      var hay = BotonEscuchar._existeSignificado[ruta];
-      if (hay == null) {
-        hay = await hayVoz(rootBundle, ruta);
-        BotonEscuchar._existeSignificado[ruta] = hay;
-      }
-      if (hay) {
-        if (servicio.isPlaying) await servicio.stop();
-        await servicio.playAsset(ruta);
-        return;
-      }
-    }
+    await dicirSignificado(widget.audioService, texto, lingua);
   }
 
   /// La pastilla sin altavoz: el texto en inglés se lee igual, pero no se

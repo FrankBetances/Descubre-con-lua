@@ -9,6 +9,7 @@ quede una línea así: primero se arregla, se quita la línea y después se sube
 Abiertos:
 
 Cerrados:
+· 27/12/2026. CERRADO el 27/12/2026 en el código (falta el lanzamiento, que decide Frank): lib/features/aprender/xogos y 4.976 grabaciones; prueba en test/features/aprender/segundo_toque_test.dart. Origen: Visto por Frank en el iPhone 30: en Aprender jugando, al tocar dos veces una tarjeta no se oye nada; debería decir el significado en el idioma de la app. Va también en el AAB 828. Lo hizo Claude Code.
 · 27/12/2026. El Android 825 no salió: la máquina de GitHub se cayó al compilar el fichero firmado en main. Lo hizo Claude Code. · cerrado en el código el 27/12/2026: tools/check_ci_timeouts.py. Falta que Frank pida lanzar el Android.
 · 27/12/2026. Visto por Frank en su iPhone (build 29): las 400 actividades de Aprender jugando se abren como una hoja de texto, sin dibujos, sin preguntas con tarjetas y sin trazos. Lo hizo Claude Code. · cerrado el 27/12/2026: las 400 se juegan pantalla a pantalla; lo comprueban test/features/aprender/xogos_test.dart y tools/gen_xogos.py. Falta que Frank lo vea.
 · 26/12/2026. En Inicio, En casa, Hoy, La sesión de 5 minutos, al abrir un momento del día, la actividad salía sin el botón de escuchar aunque su voz está grabada. Lo hizo Claude Code. · cerrado el 26/12/2026: el altavoz sale en las dos pantallas; lo comprueba test/features/rutinas/franxas_hoxe_test.dart en las cinco edades.
