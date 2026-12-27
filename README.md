@@ -59,12 +59,16 @@ casa y *Hoy · Calendario · Recursos · Yo* en la escuela.
 - **Aprender jugando** — en Hoy, debajo de Lúa, abre ocho tarjetas: **Aprender a leer**, **Aprender
   a escribir**, **Matemáticas**, **Ciencias y fenómenos naturales**, **El cuerpo
   humano**, **Astronomía**, **Historia** y **Cultura general**. Son **400
-  actividades**, 80 por edad, una de cada materia al mes, con cosas de casa. Cada
-  una dice qué hace falta, qué cuidar, qué decirle, qué hace el niño o la niña,
-  por qué pasa y cómo retomarlo en otro momento del día, en gallego y en
-  castellano, con la versión en inglés a un toque. Lo que hay que decirle se
-  escucha en las tres lenguas. En 0-2 años, la lectura y la escritura son gesto, sonido y huella: no
-  se enseñan letras.
+  actividades**, 80 por edad, una de cada materia al mes, y cada una **se juega**
+  como un día de la rueda: dibujos grandes, frases cortas y preguntas que se
+  contestan tocando tarjetas. Se destapa, se cuenta, se ordena, se empareja, se
+  clasifica, se unen estrellas y, sobre todo en Aprender a escribir, **se traza
+  con el dedo**. Lúa dice cada frase en inglés, celebra los aciertos y anima sin
+  restar nada. La última pantalla lleva el juego a casa, y a un toque queda la
+  actividad escrita entera para la persona adulta: qué hace falta, qué cuidar,
+  qué decirle, por qué pasa y cómo retomarlo, en gallego, castellano e inglés. En
+  0-2 años, la lectura y la escritura son gesto, sonido y huella: no se enseñan
+  letras.
 - **Juega con Lúa · Modo Aula** — todas las asambleas, de cualquier grupo, mes y
   día; el grupo, el mes y el día van en una línea que se abre si hace falta.
 - **Yo, en la escuela** — el nivel y la racha de la docente, *Antes de entrar
@@ -253,7 +257,7 @@ por escrito. El texto completo está en [LICENSE.md](LICENSE.md).
 | Cuentos | 100 cuentos dialogados de tres o cuatro láminas, cada uno atado a su unidad del plan curricular, y 40 microcuentos, uno por mes desde 2-3 años, más los 200 cuentos semanales y 103 adicionales |
 | Ponte al día | Palabras de cursos o meses anteriores que dan por sabidas las asambleas y los retos de los cuentos, revisadas a mano, cada una con su gesto y su voz |
 | Cápsulas | 12: 6 de Academy para las familias y 6 de formación docente |
-| Aprender jugando | 400 actividades para casa en ocho materias: 80 por edad, ocho cada mes, de 0-2 a 5-6 años, en gallego, castellano e inglés, con la voz de lo que se le dice |
+| Aprender jugando | 400 juegos para casa en ocho materias: 80 por edad, ocho cada mes, de 0-2 a 5-6 años, con dibujos, preguntas de tocar tarjetas y trazos con el dedo, y la actividad escrita en gallego, castellano e inglés |
 | STEAM | 5 sesiones de ciencia, una por curso de 12 meses a 6 años, y 50 experimentos del mes, uno por mes y curso, cada uno en versión de aula y de casa |
 | Voz | 87.889 grabaciones (37.704 en inglés, 25.095 en gallego y 25.090 en castellano; 9.830 en voz de niño y 16.202 lentas), dentro de la app y sin conexión |
 | Estimulación del lenguaje y el pensamiento | 50 asombros del mes, uno por cada experimento STEAM (5 edades × 10 meses); 200 bloques de sección, las cuatro secciones de cada mes y edad; 50 juegos simbólicos graduados por edad; y 40 piezas de 2-3 a 5-6 años con su par mínimo, su progresión, el modelo del adulto y cuatro momentos de pensamiento, más 10 proyectos de 0-2 con «mira y nota» |
@@ -315,8 +319,8 @@ las 4.256 palabras y frases de los cinco cursos, las órdenes TPR, la frase de c
 del calendario y de cada uno de los 50 meses del trayecto, las colocaciones,
 los retos de hermanos, las piezas de la prueba inicial de Lúa, las palabras de
 ejemplo de los fonemas y, aparte, **3.995 palabras de uso habitual del inglés
-con su frase completa** y la versión inglesa de las 400 actividades de Aprender
-jugando. Las palabras y frases dirigidas al niño o a la niña en
+con su frase completa** y lo que se dice en inglés en las 400 actividades de Aprender
+jugando, con la frase de cada pantalla de sus juegos. Las palabras y frases dirigidas al niño o a la niña en
 casa, en estimulación y en 0-2 años van en **voz de niño** y en una versión
 **lenta** («Oír amodo / Oír despacio»). La persona adulta pulsa la pastilla y
 oye cómo se dice antes de decírselo al niño o a la niña. Una pastilla sin

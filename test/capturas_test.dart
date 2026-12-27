@@ -125,6 +125,17 @@ class _CapturasArBridge implements ArBridge {
 ///
 /// Se corre a mano, no en los gates:
 ///     flutter test --tags capturas test/capturas_test.dart
+/// Pasa pantallas de la lección hasta la [paso].
+Future<void> avanzarXogo(WidgetTester t, int paso) async {
+  for (var i = 0; i < paso; i++) {
+    await t.tap(find.byKey(const Key('leccion_continuar')));
+    await t.pump(const Duration(milliseconds: 600));
+    await t
+        .runAsync(() => Future<void>.delayed(const Duration(milliseconds: 60)));
+    await t.pump(const Duration(milliseconds: 600));
+  }
+}
+
 void main() {
   final salida = Directory('docs/capturas');
 
@@ -576,42 +587,38 @@ void main() {
               onAdulto: () {},
             ),
             tema: AppTheme.temaFamilias,
-            antesDeRetratar: (t) async {
-              for (var i = 0; i < paso; i++) {
-                await t.tap(find.byKey(const Key('leccion_continuar')));
-                await t.pump(const Duration(milliseconds: 600));
-                await t.runAsync(() =>
-                    Future<void>.delayed(const Duration(milliseconds: 60)));
-                await t.pump(const Duration(milliseconds: 600));
-              }
-            },
+            antesDeRetratar: (t) => avanzarXogo(t, paso),
           );
         });
       }
     }
 
-    testWidgets('na casa · unha actividade · $l', (tester) async {
-      await capturar(
-        tester,
-        'aprender-actividade-$l',
-        MateriaScreen(
-          materia: materias.singleWhere((m) => m.area == 'historia_universal'),
-          repository: contenido,
-          cursoId: 'curso_2_3',
-          mes: 10,
-          language: lang,
-          audioService: MockOfflineAudioService(),
-        ),
-        tema: AppTheme.temaFamilias,
-        antesDeRetratar: (t) => t.tap(find
-            .byWidgetPredicate((w) =>
-                w.key is ValueKey<String> &&
-                (w.key! as ValueKey<String>)
-                    .value
-                    .startsWith('materia_actividade_'))
-            .first),
-      );
-    });
+    // Las dos del manual: una pregunta con tarjetas y un trazo con el dedo.
+    for (final (nome, slug, tipo) in const [
+      ('aprender-actividade', 'o_reloxo_de_area', 'toca'),
+      ('aprender-trazo', 'o_meu_nome_de_xiz', 'traza'),
+    ]) {
+      testWidgets('na casa · $nome · $l', (tester) async {
+        final cat =
+            await tester.runAsync(() => contenido.loadActividades('curso_4_5'));
+        final a = cat!.actividades.singleWhere((a) => a.id.endsWith(slug));
+        await tester.runAsync(FigurasXogo.cargar);
+        await capturar(
+          tester,
+          '$nome-$l',
+          LeccionDuolingoScreen(
+            pasos: pasosDaActividade(a, lang),
+            language: lang,
+            semana: a.id,
+            palabrasDaSemana: const [],
+            onAdulto: () {},
+          ),
+          tema: AppTheme.temaFamilias,
+          antesDeRetratar: (t) =>
+              avanzarXogo(t, a.xogo.indexWhere((p) => p.tipo.name == tipo)),
+        );
+      });
+    }
 
     // O-20261101-1: la pestaña Calendario de hoy, casa y aula (octubre).
     for (final aula in [false, true]) {

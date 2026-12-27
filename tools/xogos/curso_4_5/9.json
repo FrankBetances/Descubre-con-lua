@@ -58,7 +58,7 @@
  "o_meu_nome_de_xiz": [
   {"t": "mira", "f": ["O teu nome é só teu!", "¡Tu nombre es solo tuyo!", "Your name is all yours!"], "l": ["Name"]},
   {"t": "toca", "f": ["Con que escribes no patio?", "¿Con qué escribes en el patio?", "What can you write with outside?"], "l": ["Sponge", "Balloon", "Chalk"], "r": 2},
-  {"t": "traza", "f": ["Escribe grande a L de Lúa", "Escribe en grande la L de Lúa", "Write a big L for Lúa!"], "l": [], "figura": "L"},
+  {"t": "traza", "f": ["Escribe en grande o L de Lúa", "Escribe en grande la L de Lúa", "Write a big L for Lúa!"], "l": [], "figura": "L"},
   {"t": "toca", "f": ["Que cara está alegre?", "¿Qué cara está alegre?", "Which face looks happy?"], "l": ["Cheerful face", "Angry", "Afraid"], "r": 0},
   {"t": "pinta", "f": ["Pinta ao lado unha cara alegre", "Pinta al lado una cara contenta", "Paint a happy face beside it!"], "l": ["Cheerful face"]},
   {"t": "fai", "f": ["Agora, o voso nome xigante!", "¡Ahora, vuestro nombre gigante!", "Now write your name really huge!"], "l": ["Draw with chalk"]}

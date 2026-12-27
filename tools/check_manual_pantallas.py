@@ -28,7 +28,7 @@ OBLIGADAS = [
     # O-20261226-4: las tarjetas de Hoy, los momentos del día y Aprender jugando.
     "hoxe-tarxetas", "hoxe-escena", "hoxe-xogo", "sesion-momentos",
     "sesion-momento", "aprender-xogando", "aprender-materia",
-    "aprender-actividade",
+    "aprender-actividade", "aprender-trazo",
 ]
 
 
