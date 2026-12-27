@@ -64,7 +64,7 @@ Orden de Frank del 21/12/2026: «hay que terminar todas las tareas […] te dije
 - O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar (0 criterios sin cerrar)
 - O-20261222-6 · Las palabras en su edad y, con todo arreglado, un build nuevo para Google Play (0 criterios sin cerrar)
 - O-20261222-5 · Las últimas tarjetas, con sonido, y los mismos ejercicios en Android que en iPhone (0 criterios sin cerrar)
-- O-20261227-1 · Aprender jugando se juega como un día de la rueda: imágenes, preguntas con tarjetas y frases pequeñas (hecha en la rama; espera a que Frank vea las capturas)
+- O-20261227-1 · Aprender jugando se juega como un día de la rueda: imágenes, preguntas con tarjetas y frases pequeñas (hecha en la rama; Frank ha dicho Ok a las capturas el 27/12/2026; para el build, su freno pide la frase que lo nombre)
 - O-20261226-7 · Todo a main y el build único de iPhone y Android (hecho: iPhone 29 y Android 819; espera a que Frank lo vea en el móvil)
 - O-20261226-6 · Quitar la nota interna del Planificador del aula (hecha; espera a que Frank la vea)
 - O-20261226-5 · Aprender jugando, al lado de Lúa en Hoy (hecha; espera a que Frank la vea en la app)

@@ -1202,6 +1202,7 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 > (27/12/2026) «El diseño actual es una basura total»
 > (27/12/2026) «Incluís para aprender a escribir tendrían que hacer trazos y en casa tarjeta lo que sea más divertido para el crío»
 > (27/12/2026) «Pero lo de ahora es impresentable»
+> (27/12/2026, tras ver docs/capturas/o20261227-rueda-y-juegos.png y docs/capturas/o20261227-cinco-edades.png, a la pregunta «¿Te vale este diseño y subo todo a main y lanzo el build único de iPhone y Android?») «Ok»
 
 Estado: abierta
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (lo que se abre al tocar un día de la rueda y Empezar: una cosa por pantalla, la imagen grande, la frase corta con su voz, la pregunta que se contesta tocando una tarjeta con dibujo, la barra de avance y el final con Lúa).
