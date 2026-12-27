@@ -1,0 +1,66 @@
+{
+ "cheirar_a_primavera": [
+  {"t": "destapa", "f": ["Snif! Que abre na póla?", "¡Snif! ¿Qué se abre en la rama?", "Sniff! What opens on the branch?"], "l": ["Blossom"]},
+  {"t": "toca", "f": ["Con que cheiras a flor?", "¿Con qué hueles la flor?", "What smells the flower?"], "l": ["Ears", "Nose"], "r": 1},
+  {"t": "toca", "f": ["Cal está aínda pechada?", "¿Cuál está todavía cerrada?", "Which one is still closed?"], "l": ["Bud", "Blossom"], "r": 0},
+  {"t": "destapa", "f": ["Bzzz! Quen vén cheirar?", "¡Bzzz! ¿Quién viene a oler?", "Buzz! Who comes to sniff?"], "l": ["Bee", "Butterfly"]},
+  {"t": "conta", "f": ["Cantas flores? Tócaas!", "¿Cuántas flores? ¡Tócalas!", "How many flowers? Touch them!"], "l": ["Flower"], "n": 3},
+  {"t": "fai", "f": ["Agora, a cheirar unha flor!", "¡Ahora, a oler una flor!", "Now go and sniff blossom!"], "l": ["Smell the flower"]}
+ ],
+ "a_tarde_longa": [
+  {"t": "mira", "f": ["É tarde e aínda hai luz", "Es tarde y todavía hay luz", "It is late, but still light."], "l": ["Sunbeam"]},
+  {"t": "traza", "f": ["O sol baixa amodiño", "El sol baja despacito", "Slowly, slowly, down goes the sun!"], "l": ["Sun"], "figura": "arco"},
+  {"t": "toca", "f": ["Que nos dá luz pola tarde?", "¿Qué nos da luz por la tarde?", "What gives evening light?"], "l": ["Sun", "Shoe"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Que sombra longa!", "¡Frota! ¡Qué sombra tan larga!", "Rub! What a long shadow!"], "l": ["Shadow"]},
+  {"t": "toca", "f": ["Onde brilla a luz nas follas?", "¿Dónde brilla la luz en las hojas?", "Where does light dance on leaves?"], "l": ["Bed", "Tree"], "r": 1},
+  {"t": "fai", "f": ["Agora, ollade a luz da tarde!", "¡Ahora, mirad la luz de la tarde!", "Now watch the evening light!"], "l": ["Look out of the window"]}
+ ],
+ "a_pinga_no_cristal": [
+  {"t": "destapa", "f": ["Plic, ploc! Que cae?", "¡Plic, ploc! ¿Qué cae?", "Plip, plop! What is falling?"], "l": ["Rain"]},
+  {"t": "toca", "f": ["Onde bate a chuvia?", "¿Dónde golpea la lluvia?", "Where does the rain tap?"], "l": ["Window", "Bed"], "r": 0},
+  {"t": "traza", "f": ["A pinga escorrega cara abaixo", "La gota resbala hacia abajo", "Down slides the drop!"], "l": ["Raindrop"], "figura": "baixada"},
+  {"t": "conta", "f": ["Plic! Cantas pingas hai?", "¡Plic! ¿Cuántas gotas hay?", "Plip! How many drops?"], "l": ["Raindrop"], "n": 3},
+  {"t": "toca", "f": ["Que cae das nubes?", "¿Qué cae de las nubes?", "What falls from the clouds?"], "l": ["Shoe", "Raindrop"], "r": 1},
+  {"t": "fai", "f": ["Agora, a mirar a chuvia!", "¡Ahora, a mirar la lluvia!", "Now watch the raindrops!"], "l": ["Rain on the window"]}
+ ],
+ "a_pinga_que_escorrega": [
+  {"t": "rasca", "f": ["Frega! Que mollado!", "¡Frota! ¡Qué mojado!", "Rub! All wet!"], "l": ["Wet sponge"]},
+  {"t": "toca", "f": ["Cara onde vai a auga?", "¿Hacia dónde va el agua?", "Which way does water go?"], "l": ["Down", "Up"], "r": 0},
+  {"t": "traza", "f": ["De arriba abaixo, unha pinga", "De arriba abajo, una gota", "From top to bottom, drip!"], "l": ["Raindrop", "Bath"], "figura": "baixada"},
+  {"t": "traza", "f": ["Outra pinga, moi dereitiña", "Otra gota, muy derechita", "Another drop, down it goes!"], "l": [], "figura": "chuvia"},
+  {"t": "pinta", "f": ["Pinta regueiros de auga!", "¡Pinta chorritos de agua!", "Paint trickles of water!"], "l": []},
+  {"t": "fai", "f": ["Agora, o dedo detrás da auga!", "¡Ahora, el dedo tras el agua!", "Now chase a drip with fingers!"], "l": ["Wet sponge"]}
+ ],
+ "unha_semente_e_agardar": [
+  {"t": "mira", "f": ["Chis! Unha semente vai durmir", "¡Chis! Una semilla va a dormir", "Shh! A seed goes to sleep."], "l": ["Seed in the soil"]},
+  {"t": "toca", "f": ["Que lle botamos para beber?", "¿Qué le damos de beber?", "What does the seed drink?"], "l": ["Watering can", "Sock"], "r": 0},
+  {"t": "traza", "f": ["Chuvia da regadeira!", "¡Lluvia de la regadera!", "Sprinkle, sprinkle from the can!"], "l": ["Watering can", "Plant pot"], "figura": "chuvia"},
+  {"t": "toca", "f": ["Que lle gusta á semente?", "¿Qué le gusta a la semilla?", "What helps the seed grow?"], "l": ["Shoe", "Sun"], "r": 1},
+  {"t": "destapa", "f": ["Agarda... Que saíu?", "Espera... ¿Qué ha salido?", "Wait and see! What grew?"], "l": ["Sprout", "Flower"]},
+  {"t": "fai", "f": ["Agora, botade auga á maceta!", "¡Ahora, echad agua a la maceta!", "Now water a plant together!"], "l": ["Water the plants"]}
+ ],
+ "pequena_e_grande": [
+  {"t": "destapa", "f": ["Cucú! Que plantas!", "¡Cucú! ¡Qué plantas!", "Peekaboo! Look, some plants!"], "l": ["Sprout", "Plant pot"]},
+  {"t": "toca", "f": ["Cal é máis grande?", "¿Cuál es más grande?", "Which one is bigger?"], "l": ["Sprout", "Tree"], "r": 1},
+  {"t": "toca", "f": ["Cal é máis pequena?", "¿Cuál es más pequeña?", "Which one is smaller?"], "l": ["Sprout", "Tree"], "r": 0},
+  {"t": "traza", "f": ["Medra, medra cara arriba!", "¡Crece, crece hacia arriba!", "Grow, grow, up and up!"], "l": ["Sprout", "Sun"], "figura": "montes"},
+  {"t": "conta", "f": ["Cantas macetas ves?", "¿Cuántas macetas ves?", "How many plant pots?"], "l": ["Plant pot"], "n": 2},
+  {"t": "fai", "f": ["Agora, mirade dúas plantas!", "¡Ahora, mirad dos plantas!", "Now compare two real plants!"], "l": ["Plant pot"]}
+ ],
+ "baila_o_dedo": [
+  {"t": "destapa", "f": ["Cucú! Quen baila no dedo?", "¡Cucú! ¿Quién baila en el dedo?", "Peekaboo! Who dances here?"], "l": ["Finger puppet"]},
+  {"t": "traza", "f": ["Baila, dediño, baila!", "¡Baila, dedito, baila!", "Dance, little finger, dance!"], "l": ["Finger puppet"], "figura": "montes"},
+  {"t": "toca", "f": ["Cal é un puño pechado?", "¿Cuál es un puño cerrado?", "Which one is a fist?"], "l": ["Fist", "Hands"], "r": 0},
+  {"t": "conta", "f": ["Pum, pum! Toca o puño", "¡Pum, pum! Toca el puño", "Bump! Touch the fist."], "l": ["Fist"], "n": 1},
+  {"t": "toca", "f": ["Quen fai tap, tap?", "¿Quién hace tap, tap?", "What goes tap, tap?"], "l": ["Pillow", "Drum fingers"], "r": 1},
+  {"t": "fai", "f": ["Agora, o dedo bailarín!", "¡Ahora, el dedo bailarín!", "Now make a finger dance!"], "l": ["Wave fingers"]}
+ ],
+ "o_dedo_do_ovo": [
+  {"t": "rasca", "f": ["Frega! Que ovo tan redondiño!", "¡Frota! ¡Qué huevo tan redondito!", "Rub! What a lovely egg!"], "l": ["Egg"]},
+  {"t": "toca", "f": ["Quen sae do ovo?", "¿Quién sale del huevo?", "Who comes out of the egg?"], "l": ["Chick", "Car"], "r": 0},
+  {"t": "destapa", "f": ["Avó e avoa queren xogar!", "¡Abuelo y abuela quieren jugar!", "Grandma and Grandpa want to play!"], "l": ["Grandpa", "Grandma"]},
+  {"t": "toca", "f": ["Onde están os dedos?", "¿Dónde están los dedos?", "Where are the fingers?"], "l": ["Ears", "Hands"], "r": 1},
+  {"t": "conta", "f": ["Un puño, outro puño!", "¡Un puño, otro puño!", "One fist, two fists! Touch!"], "l": ["Fist"], "n": 2},
+  {"t": "fai", "f": ["Agora, dedo a dedo: cóxegas!", "¡Ahora, dedo a dedo: cosquillas!", "Now tickle, finger by finger!"], "l": ["Tickle"]}
+ ]
+}

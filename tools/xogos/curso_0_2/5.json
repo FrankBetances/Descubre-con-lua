@@ -1,0 +1,66 @@
+{
+ "encher_e_baleirar": [
+  {"t": "destapa", "f": ["Glu, glu! Que xogo na auga!", "¡Glu, glu! ¡Qué juego en el agua!", "Glug, glug! What is this?"], "l": ["Jug"]},
+  {"t": "toca", "f": ["Onde enches a xerra?", "¿Dónde llenas la jarra?", "Where can you fill the jug?"], "l": ["Bath", "Bed"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Está cheo ata arriba!", "¡Frota! ¡Está lleno hasta arriba!", "Rub! All full up!"], "l": ["Fill up"]},
+  {"t": "traza", "f": ["Choooof! A auga cae", "¡Choooof! El agua cae", "Splosh! Out pours the water!"], "l": ["Jug", "Bath"], "figura": "baixada"},
+  {"t": "toca", "f": ["Cal está baleiro?", "¿Cuál está vacío?", "Which one is empty?"], "l": ["Fill up", "Empty out"], "r": 1},
+  {"t": "fai", "f": ["Agora, encher e baleirar no baño!", "¡Ahora, a llenar y vaciar en el baño!", "Now fill and pour at bathtime!"], "l": ["Jug"]}
+ ],
+ "cheo_baleiro_cheo": [
+  {"t": "destapa", "f": ["Que traemos para o cubo?", "¿Qué traemos para el cubo?", "What goes in the bucket?"], "l": ["Ball", "Wooden spoon"]},
+  {"t": "traza", "f": ["Á cesta! Unha a unha", "¡A la cesta! Una a una", "In the basket it goes!"], "l": ["Ball", "Basket"], "figura": "salto"},
+  {"t": "conta", "f": ["Cloc! Cantas pelotas hai?", "¡Cloc! ¿Cuántas pelotas hay?", "Plop! How many balls?"], "l": ["Ball"], "n": 3},
+  {"t": "toca", "f": ["Onde metemos as cousas?", "¿Dónde metemos las cosas?", "Where do the things go?"], "l": ["Bucket", "Shoe"], "r": 0},
+  {"t": "toca", "f": ["Plof! Cal está baleiro?", "¡Plof! ¿Cuál está vacío?", "Whoops! Which one is empty?"], "l": ["Toy box", "Basket"], "r": 1},
+  {"t": "fai", "f": ["Agora, encher o cubo e... fóra!", "¡Ahora, llenar el cubo y... fuera!", "Now fill it and tip it!"], "l": ["Bucket"]}
+ ],
+ "a_escuma_na_barriga": [
+  {"t": "destapa", "f": ["Chof! Canta escuma!", "¡Chof! ¡Cuánta espuma!", "Splish! Look at the foam!"], "l": ["Bath foam"]},
+  {"t": "toca", "f": ["Onde está a barriga?", "¿Dónde está la tripa?", "Where is the tummy?"], "l": ["Tummy", "Nose"], "r": 0},
+  {"t": "toca", "f": ["E onde están os pés?", "¿Y dónde están los pies?", "And where are the feet?"], "l": ["Ears", "Feet"], "r": 1},
+  {"t": "rasca", "f": ["Frega a escuma! Quen sae?", "¡Frota la espuma! ¿Quién sale?", "Rub the foam! Who is there?"], "l": ["Rubber duck"]},
+  {"t": "pinta", "f": ["Pinta pompas de escuma!", "¡Pinta pompas de espuma!", "Paint foamy bubbles!"], "l": []},
+  {"t": "fai", "f": ["Agora, escuma na barriga e no pé!", "¡Ahora, espuma en tripa y pie!", "Now foam on tummy and toes!"], "l": ["Bath foam"]}
+ ],
+ "o_bano_en_outros_sitios": [
+  {"t": "destapa", "f": ["Cucú! Quen sae do baño?", "¡Cucú! ¿Quién sale del baño?", "Peekaboo! Who is all wrapped up?"], "l": ["Hooded towel"]},
+  {"t": "toca", "f": ["Con que te secas?", "¿Con qué te secas?", "What dries you after bath?"], "l": ["Towel", "Spoon"], "r": 0},
+  {"t": "toca", "f": ["Onde te bañas?", "¿Dónde te bañas?", "Where do you have a bath?"], "l": ["Box", "Baby bath"], "r": 1},
+  {"t": "destapa", "f": ["Auga por aquí, auga por alá", "Agua por aquí, agua por allá", "Water here, water there!"], "l": ["Sea", "River", "Rain"]},
+  {"t": "traza", "f": ["Zas! A toalla seca as costas", "¡Zas! La toalla seca la espalda", "Rub-a-dub! Dry that back!"], "l": ["Towel"], "figura": "montes"},
+  {"t": "fai", "f": ["Agora, cucú coa toalla!", "¡Ahora, cucú con la toalla!", "Now peekaboo with a towel!"], "l": ["Bath towel"]}
+ ],
+ "chof_plas_glu": [
+  {"t": "toca", "f": ["Chof! Onde soa a auga?", "¡Chof! ¿Dónde suena el agua?", "Splash! Where is the water?"], "l": ["Washbasin", "Cushion"], "r": 0},
+  {"t": "conta", "f": ["Plas, plas! Toca as palmas", "¡Plas, plas! Toca las palmas", "Clap, clap! Touch the hands!"], "l": ["Clap"], "n": 2},
+  {"t": "destapa", "f": ["Glu, glu! Que sobe?", "¡Glu, glu! ¿Qué sube?", "Glug, glug! What floats up?"], "l": ["Big bubble", "Fish"]},
+  {"t": "toca", "f": ["Glu, glu! Quen fai así?", "¡Glu, glu! ¿Quién hace así?", "Glug, glug! Who goes glug?"], "l": ["Cat", "Fish"], "r": 1},
+  {"t": "traza", "f": ["Plas, plas sobre as ondas!", "¡Plas, plas sobre las olas!", "Splish, splash over the waves!"], "l": [], "figura": "onda"},
+  {"t": "fai", "f": ["Agora, chof e plas na auga!", "¡Ahora, chof y plas en el agua!", "Now splish and splash!"], "l": ["Splash about"]}
+ ],
+ "lavarse_no_rio": [
+  {"t": "destapa", "f": ["Chof! Por onde corre a auga?", "¡Chof! ¿Por dónde corre el agua?", "Splish! Where is the water running?"], "l": ["River"]},
+  {"t": "traza", "f": ["Segue o río coa man", "Sigue el río con la mano", "Follow the river along!"], "l": [], "figura": "onda"},
+  {"t": "toca", "f": ["Con que limpamos a cara?", "¿Con qué limpiamos la cara?", "What cleans your face?"], "l": ["Face cloth", "Key"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Que cara tan limpa!", "¡Frota! ¡Qué cara tan limpia!", "Rub! What a clean face!"], "l": ["Clean face"]},
+  {"t": "toca", "f": ["De onde sae hoxe a auga?", "¿De dónde sale hoy el agua?", "Where does water come from now?"], "l": ["Shoe", "Tap"], "r": 1},
+  {"t": "fai", "f": ["Agora, o pano pola cara!", "¡Ahora, el paño por la cara!", "Now wipe your face clean!"], "l": ["Wash your face"]}
+ ],
+ "a_pompa_das_cores": [
+  {"t": "rasca", "f": ["Frega! Que bola de cores!", "¡Frota! ¡Qué bola de colores!", "Rub! What a colourful ball!"], "l": ["Rainbow bubble"]},
+  {"t": "toca", "f": ["Que ten cores coma a pompa?", "¿Qué tiene colores como la pompa?", "What is colourful like a bubble?"], "l": ["Rainbow", "Cow"], "r": 0},
+  {"t": "toca", "f": ["Quen lle dá luz?", "¿Quién le da luz?", "What makes it shine?"], "l": ["Sock", "Sun"], "r": 1},
+  {"t": "traza", "f": ["A pompa vai polo ar", "La pompa va por el aire", "Off floats the bubble!"], "l": ["Big bubble"], "figura": "lazos"},
+  {"t": "destapa", "f": ["Pop! Estalou!", "¡Pop! ¡Explotó!", "Pop! It has burst!"], "l": ["Burst"]},
+  {"t": "fai", "f": ["Agora, a mirar pompas ao sol!", "¡Ahora, a mirar pompas al sol!", "Now watch bubbles in sunshine!"], "l": ["Bubble wand"]}
+ ],
+ "debuxar_na_escuma": [
+  {"t": "toca", "f": ["Onde hai moita escuma?", "¿Dónde hay mucha espuma?", "Where is lots of foam?"], "l": ["Bath foam", "Table"], "r": 0},
+  {"t": "traza", "f": ["Ñic! Un corazón na escuma", "¡Ñic! Un corazón en la espuma", "Squeak! A heart in the foam!"], "l": [], "figura": "corazon"},
+  {"t": "traza", "f": ["Raias, raias, na parede", "Rayas, rayas en la pared", "Lines, lines on the wall!"], "l": [], "figura": "montes"},
+  {"t": "toca", "f": ["Con que se borra?", "¿Con qué se borra?", "What washes it away?"], "l": ["Spoon", "Water"], "r": 1},
+  {"t": "pinta", "f": ["Pinta na escuma!", "¡Pinta en la espuma!", "Paint in the foam!"], "l": []},
+  {"t": "fai", "f": ["Agora, debuxos na parede do baño!", "¡Ahora, dibujos en la pared del baño!", "Now doodle on the bath wall!"], "l": ["Bath foam"]}
+ ]
+}

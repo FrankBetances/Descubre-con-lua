@@ -5,5 +5,61 @@
   {"t": "toca", "f": ["Onde está o nariz?", "¿Dónde está la nariz?", "Where is the nose?"], "l": ["Nose", "Tummy"], "r": 0},
   {"t": "conta", "f": ["Tócaas: unha, dúas!", "Tócalas: ¡una, dos!", "Touch them. One, two!"], "l": ["Ears"], "n": 2},
   {"t": "fai", "f": ["Agora, na túa barriga!", "¡Ahora, en tu barriga!", "Now tickle your tummy!"], "l": ["Tickle tummy"]}
+ ],
+ "o_libro_que_pasa": [
+  {"t": "destapa", "f": ["Toc, toc! Que hai aquí?", "¡Toc, toc! ¿Qué hay aquí?", "Knock, knock! What is here?"], "l": ["Picture book"]},
+  {"t": "toca", "f": ["Con que escoitas o conto?", "¿Con qué escuchas el cuento?", "What do you listen with?"], "l": ["Ears", "Feet"], "r": 0},
+  {"t": "traza", "f": ["Fris! Pasa a folla", "¡Fris! Pasa la hoja", "Swish! Turn the page!"], "l": [], "figura": "arco"},
+  {"t": "toca", "f": ["A avoa conta. Cal é o libro?", "La abuela cuenta. ¿Cuál es el libro?", "Story time! Which one is a book?"], "l": ["Ball", "Picture book"], "r": 1},
+  {"t": "destapa", "f": ["De man en man, a quen lle toca?", "De mano en mano, ¿a quién le toca?", "Pass it on! Whose turn now?"], "l": ["Grandma", "Daddy", "Baby"]},
+  {"t": "fai", "f": ["Agora, o libro de man en man!", "¡Ahora, el libro de mano en mano!", "Now pass the book around!"], "l": ["Picture book"]}
+ ],
+ "unha_man_outra_man": [
+  {"t": "rasca", "f": ["Frega! Que quentiñas!", "¡Frota! ¡Qué calentitas!", "Rub, rub! Nice and warm!"], "l": ["Warm hands"]},
+  {"t": "conta", "f": ["Unha e outra! Tócaas", "¡Una y otra! Tócalas", "One and another! Touch them."], "l": ["Raise a hand"], "n": 2},
+  {"t": "traza", "f": ["A man vai e vén, suave", "La mano va y viene, suave", "Stroke to and fro, gently."], "l": [], "figura": "onda"},
+  {"t": "toca", "f": ["Onde fas a masaxe?", "¿Dónde haces el masaje?", "What gets the massage?"], "l": ["Hands", "Shoe"], "r": 0},
+  {"t": "toca", "f": ["Con que se fai a masaxe?", "¿Con qué se hace el masaje?", "What gives a massage?"], "l": ["Ball", "Massage"], "r": 1},
+  {"t": "fai", "f": ["Agora, unha man e logo a outra!", "¡Ahora, una mano y luego la otra!", "Now rub one hand, then another!"], "l": ["Massage"]}
+ ],
+ "circulos_nas_costas": [
+  {"t": "mira", "f": ["Ñiqui, ñiqui! Vai unha roda", "¡Ñiqui, ñiqui! Va una rueda", "Round goes a wheel!"], "l": ["Wheel"]},
+  {"t": "traza", "f": ["Unha roda grande, amodiño", "Una rueda grande, despacito", "A big slow circle!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Onde debuxamos a roda?", "¿Dónde dibujamos la rueda?", "Where shall we draw the wheel?"], "l": ["Back", "Shoe"], "r": 0},
+  {"t": "traza", "f": ["Agora, un caracol de voltas", "Ahora, un caracol de vueltas", "Now a curly snail!"], "l": ["Snail"], "figura": "espiral"},
+  {"t": "pinta", "f": ["Máis rodas! Todas as que queiras", "¡Más ruedas! Todas las que quieras", "More wheels! Lots and lots!"], "l": []},
+  {"t": "fai", "f": ["Agora, rodas co dedo nas costas!", "¡Ahora, ruedas con el dedo en la espalda!", "Now draw circles on a back!"], "l": ["Back"]}
+ ],
+ "o_bebe_do_espello": [
+  {"t": "rasca", "f": ["Frega o espello! Quen sae?", "¡Frota el espejo! ¿Quién sale?", "Rub the mirror! Who is there?"], "l": ["Baby in the mirror"]},
+  {"t": "toca", "f": ["Onde se ve o bebé?", "¿Dónde se ve el bebé?", "Where can baby see baby?"], "l": ["Box", "Mirror"], "r": 1},
+  {"t": "toca", "f": ["Quen fai caretas?", "¿Quién hace muecas?", "Who is pulling a face?"], "l": ["Silly face", "Sleep"], "r": 0},
+  {"t": "destapa", "f": ["Plas! O outro fai igual", "¡Plas! El otro hace igual", "Clap! The copycat claps too!"], "l": ["Clap", "Clap your hands"]},
+  {"t": "conta", "f": ["Cantos espellos ves? Toca!", "¿Cuántos espejos ves? ¡Toca!", "How many mirrors? Touch them!"], "l": ["Mirror"], "n": 1},
+  {"t": "fai", "f": ["Agora, caretas diante do espello!", "¡Ahora, muecas delante del espejo!", "Now pull faces in a mirror!"], "l": ["Baby in the mirror"]}
+ ],
+ "o_ceo_dende_a_manta": [
+  {"t": "destapa", "f": ["Deitados! Que hai no ceo?", "¡Tumbados! ¿Qué hay en el cielo?", "Lie down! What is up there?"], "l": ["Cloud", "Branch", "Bird"]},
+  {"t": "traza", "f": ["Fuuu! A nube vai co vento", "¡Fuuu! La nube va con el viento", "Whoosh! The cloud floats by!"], "l": ["Cloud"], "figura": "onda"},
+  {"t": "toca", "f": ["Que vai polo ceo?", "¿Qué va por el cielo?", "What is in the sky?"], "l": ["Shoe", "Cloud"], "r": 1},
+  {"t": "rasca", "f": ["Frega as nubes. Quen asoma?", "Frota las nubes. ¿Quién asoma?", "Rub the clouds! Who peeps out?"], "l": ["Sun"]},
+  {"t": "toca", "f": ["Onde nos deitamos a mirar?", "¿Dónde nos tumbamos a mirar?", "Where do we lie and look?"], "l": ["Blanket", "Pot"], "r": 0},
+  {"t": "fai", "f": ["Agora, á manta a mirar o ceo!", "¡Ahora, a la manta a mirar el cielo!", "Now lie back and watch the sky!"], "l": ["Watch the sky"]}
+ ],
+ "un_golpe_por_anaco": [
+  {"t": "toca", "f": ["Pom, pom! Que soa?", "¡Pom, pom! ¿Qué suena?", "Boom, boom! What goes boom?"], "l": ["Drum", "Pillow"], "r": 0},
+  {"t": "conta", "f": ["Ma-má! Toca as palmadas", "¡Ma-má! Toca las palmadas", "Mum-my! Touch the claps!"], "l": ["Clap"], "n": 2},
+  {"t": "conta", "f": ["Sol! Un só golpe", "¡Sol! Un solo golpe", "Sun! Just one clap!"], "l": ["Clap"], "n": 1},
+  {"t": "destapa", "f": ["Quen quere oír o seu nome?", "¿Quién quiere oír su nombre?", "Who wants to hear their name?"], "l": ["Baby", "Cat", "Teddy"]},
+  {"t": "conta", "f": ["Pa-ta-ca! Toca os tambores", "¡Pa-ta-ta! Toca los tambores", "Po-ta-to! Touch the drums!"], "l": ["Drum"], "n": 3},
+  {"t": "fai", "f": ["Agora, o teu nome a golpiños!", "¡Ahora, tu nombre a golpecitos!", "Now tap out your name!"], "l": ["Drum fingers"]}
+ ],
+ "o_pandeiro_e_o_tambor": [
+  {"t": "destapa", "f": ["Ran, rataplán! Quen chega?", "¡Ran, rataplán! ¿Quién llega?", "Rat-a-tat! Who is coming?"], "l": ["Tambourine", "Drum"]},
+  {"t": "toca", "f": ["Pum! Cal é o tambor?", "¡Pum! ¿Cuál es el tambor?", "Boom! Which one is the drum?"], "l": ["Teddy", "Drum"], "r": 1},
+  {"t": "conta", "f": ["Tan, tan, tan! Tócaos", "¡Tan, tan, tan! Tócalos", "Bang, bang, bang! Touch them!"], "l": ["Drum"], "n": 3},
+  {"t": "toca", "f": ["Con que dás golpiños?", "¿Con qué das golpecitos?", "What can tap a drum?"], "l": ["Hands", "Ears"], "r": 0},
+  {"t": "une", "f": ["Une as estrelas: que sae?", "Une las estrellas: ¿qué sale?", "Join the stars! What appears?"], "l": ["Drum"], "figura": "triangulo"},
+  {"t": "fai", "f": ["Agora, a tocar o voso tambor!", "¡Ahora, a tocar vuestro tambor!", "Now drum on a big lid!"], "l": ["Bang the drum"]}
  ]
 }

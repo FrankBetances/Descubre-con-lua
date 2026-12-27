@@ -1,0 +1,66 @@
+{
+ "a_noite_baixo_a_mesa": [
+  {"t": "destapa", "f": ["Cucú! Quen se asoma?", "¡Cucú! ¿Quién se asoma?", "Peekaboo! Who peeps out?"], "l": ["Under the blanket"]},
+  {"t": "une", "f": ["Une as estrelas e fai a cova", "Une las estrellas y haz la cueva", "Join the stars to make a tent!"], "l": ["Blanket fort"], "figura": "triangulo"},
+  {"t": "toca", "f": ["Cando está escuro fóra?", "¿Cuándo está oscuro fuera?", "When is it dark outside?"], "l": ["Sun", "Night"], "r": 1},
+  {"t": "rasca", "f": ["Frega o escuro! Quen brilla?", "¡Frota lo oscuro! ¿Quién brilla?", "Rub the dark! What shines?"], "l": ["Star"]},
+  {"t": "toca", "f": ["Onde nos metemos?", "¿Dónde nos metemos?", "Where shall we crawl?"], "l": ["Table", "Cup"], "r": 0},
+  {"t": "fai", "f": ["Agora, baixo a mesa: cucú!", "¡Ahora, bajo la mesa: cucú!", "Now peekaboo under the table!"], "l": ["Crawl under the table"]}
+ ],
+ "o_nariz_vermello": [
+  {"t": "mira", "f": ["Pip, pip! Que nariz!", "¡Pip, pip! ¡Qué nariz!", "Beep, beep! What a nose!"], "l": ["Clown nose"]},
+  {"t": "toca", "f": ["Onde está o nariz?", "¿Dónde está la nariz?", "Where is the nose?"], "l": ["Ears", "Nose"], "r": 1},
+  {"t": "toca", "f": ["Cal é vermello?", "¿Cuál es rojo?", "Which one is red?"], "l": ["Red ball", "Blue"], "r": 0},
+  {"t": "destapa", "f": ["Máis cousas vermellas!", "¡Más cosas rojas!", "More red things!"], "l": ["Apple", "Strawberry", "A red tomato"]},
+  {"t": "pinta", "f": ["Pinta unha cara de pallaso!", "¡Pinta una cara de payaso!", "Paint a clown face!"], "l": ["Clown nose"]},
+  {"t": "fai", "f": ["Agora, tocade o nariz: pip!", "¡Ahora, tocad la nariz: pip!", "Now touch a nose. Beep!"], "l": ["Finger on your nose"]}
+ ],
+ "vai_e_ven": [
+  {"t": "destapa", "f": ["Ñic, ñac! Que se balancea?", "¡Ñic, ñac! ¿Qué se balancea?", "Creak! What is swinging?"], "l": ["Swing"]},
+  {"t": "traza", "f": ["Vai e vén, vai e vén", "Va y viene, va y viene", "To and fro, to and fro!"], "l": ["Teddy"], "figura": "onda"},
+  {"t": "toca", "f": ["Cal se balancea?", "¿Cuál se balancea?", "Which one swings?"], "l": ["Swing", "Box"], "r": 0},
+  {"t": "toca", "f": ["Quen vai amodiño amodiño?", "¿Quién va muy despacito?", "Who goes very slowly?"], "l": ["Run", "Slow like a snail"], "r": 1},
+  {"t": "rasca", "f": ["Frega! Quen se abanea?", "¡Frota! ¿Quién se mece?", "Rub! Who is rocking?"], "l": ["Rock-a-bye, baby"]},
+  {"t": "fai", "f": ["Agora, abaneade e... quietos!", "¡Ahora, a mecerse y... quietos!", "Now sway, sway and stop!"], "l": ["Rock"]}
+ ],
+ "bailar_de_entroido": [
+  {"t": "destapa", "f": ["Chin, pum! Chegou a festa!", "¡Chin, pum! ¡Llegó la fiesta!", "Toot, toot! It's party time!"], "l": ["Face mask", "Silly hat"]},
+  {"t": "toca", "f": ["Que poñemos na cara?", "¿Qué nos ponemos en la cara?", "What goes on your face?"], "l": ["Face mask", "Shoe"], "r": 0},
+  {"t": "conta", "f": ["Pom, pom, pom! Toca", "¡Pom, pom, pom! Toca", "Boom, boom, boom! Touch them!"], "l": ["Drum"], "n": 3},
+  {"t": "traza", "f": ["Dá voltas coma no baile", "Da vueltas como en el baile", "Twirl round like a dancer!"], "l": [], "figura": "lazos"},
+  {"t": "toca", "f": ["A música para. Que fas?", "La música para. ¿Qué haces?", "The music stops. What now?"], "l": ["Jump", "Freeze"], "r": 1},
+  {"t": "fai", "f": ["Agora, a bailar en brazos!", "¡Ahora, a bailar en brazos!", "Now dance in cosy arms!"], "l": ["Dance"]}
+ ],
+ "esta_non_esta": [
+  {"t": "destapa", "f": ["Cucú! Onde está o oso?", "¡Cucú! ¿Dónde está el oso?", "Peekaboo! Where is Teddy?"], "l": ["Teddy"]},
+  {"t": "conta", "f": ["Un oso! Tócao", "¡Un oso! Tócalo", "One teddy! Touch it."], "l": ["Teddy"], "n": 1},
+  {"t": "toca", "f": ["Con que o tapamos?", "¿Con qué lo tapamos?", "What can hide Teddy?"], "l": ["Face cloth", "Spoon"], "r": 0},
+  {"t": "rasca", "f": ["Frega o pano! Quen está?", "¡Frota el paño! ¿Quién está?", "Rub the cloth! Who is there?"], "l": ["Teddy"]},
+  {"t": "toca", "f": ["Quen se agocha?", "¿Quién se esconde?", "Who is hiding?"], "l": ["Run", "Behind my hands"], "r": 1},
+  {"t": "fai", "f": ["Agora, tapade e destapade o oso!", "¡Ahora, tapad y destapad el oso!", "Now hide and find Teddy!"], "l": ["Peek"]}
+ ],
+ "a_cova_de_mantas": [
+  {"t": "rasca", "f": ["Frega! Que casiña é esta?", "¡Frota! ¿Qué casita es esta?", "Rub! What little den?"], "l": ["Blanket fort"]},
+  {"t": "traza", "f": ["Gateando ata a cova!", "¡Gateando hasta la cueva!", "Crawl all the way inside!"], "l": ["Crawl", "Blanket fort"], "figura": "camino"},
+  {"t": "toca", "f": ["Onde sentas na cova?", "¿Dónde te sientas en la cueva?", "Where do you sit inside?"], "l": ["Cushion", "Pot"], "r": 0},
+  {"t": "destapa", "f": ["Quen está dentro contigo?", "¿Quién está dentro contigo?", "Who is inside with you?"], "l": ["Teddy", "Mummy"]},
+  {"t": "toca", "f": ["Grrr! Quen dorme nunha cova?", "¡Grrr! ¿Quién duerme en una cueva?", "Grrr! Who sleeps in a cave?"], "l": ["Fish", "Bear"], "r": 1},
+  {"t": "fai", "f": ["Agora, a facer unha cova!", "¡Ahora, a hacer una cueva!", "Now build a blanket den!"], "l": ["Blanket"]}
+ ],
+ "a_nana_de_abanear": [
+  {"t": "destapa", "f": ["Ñic, ñic! Que se move?", "¡Ñic, ñic! ¿Qué se mueve?", "Creak, creak! What rocks?"], "l": ["Rocking chair"]},
+  {"t": "toca", "f": ["Con que cantamos?", "¿Con qué cantamos?", "What do we sing with?"], "l": ["Mouth", "Feet"], "r": 0},
+  {"t": "traza", "f": ["Abanea coa canción", "Mécete con la canción", "Sway with the song!"], "l": [], "figura": "onda"},
+  {"t": "conta", "f": ["Lalá! Toca a cabeza", "¡Lalá! Toca la cabeza", "La, la! Touch the head."], "l": ["Head"], "n": 1},
+  {"t": "toca", "f": ["Quen quedou durmido?", "¿Quién se ha dormido?", "Who has fallen asleep?"], "l": ["Run", "Sleep"], "r": 1},
+  {"t": "fai", "f": ["Agora, versos e a abanear!", "¡Ahora, versos y a mecerse!", "Now sing and sway together!"], "l": ["Rock and sing"]}
+ ],
+ "puntos_no_pure": [
+  {"t": "destapa", "f": ["Ñam! Que hai no cunco?", "¡Ñam! ¿Qué hay en el cuenco?", "Yum! What is in the bowl?"], "l": ["Mash"]},
+  {"t": "toca", "f": ["Con que fas puntos?", "¿Con qué haces puntos?", "What can make dots?"], "l": ["Spoon", "Shoe"], "r": 0},
+  {"t": "conta", "f": ["Pim, pim, pim! Toca", "¡Pim, pim, pim! Toca", "Dot, dot, dot! Touch them!"], "l": ["Baby spoon"], "n": 3},
+  {"t": "traza", "f": ["Plic, plic! Puntos abaixo", "¡Plic, plic! Puntos abajo", "Tap, tap! Dots going down!"], "l": [], "figura": "chuvia"},
+  {"t": "pinta", "f": ["Puntos e máis puntos!", "¡Puntos y más puntos!", "Dots, dots and more dots!"], "l": []},
+  {"t": "fai", "f": ["Agora, puntos na bandexa!", "¡Ahora, puntos en la bandeja!", "Now dot the tray with mash!"], "l": ["Mash"]}
+ ]
+}

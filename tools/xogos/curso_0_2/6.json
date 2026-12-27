@@ -1,0 +1,68 @@
+{
+ "a_area_fresca": [
+  {"t": "destapa", "f": ["Cucú! Que hai na praia?", "¡Cucú! ¿Qué hay en la playa?", "Peekaboo! What is at the beach?"], "l": ["Sand", "Wave"]},
+  {"t": "toca", "f": ["Que dá sombra?", "¿Qué da sombra?", "What gives us shade?"], "l": ["Parasol", "Spoon"], "r": 0},
+  {"t": "traza", "f": ["Debuxa unha onda: shhh", "Dibuja una ola: shhh", "Shhh! Draw a wave!"], "l": [], "figura": "onda"},
+  {"t": "toca", "f": ["Cal está no ceo e quenta?", "¿Cuál está en el cielo y calienta?", "What is hot in the sky?"], "l": ["Shell", "Sun"], "r": 1},
+  {"t": "rasca", "f": ["Frega a area! Que hai?", "¡Frota la arena! ¿Qué hay?", "Rub the sand! What is there?"], "l": ["Starfish"]},
+  {"t": "fai", "f": ["Agora, os dedos na area fresca!", "¡Ahora, los dedos en la arena!", "Now wiggle fingers in cool sand!"], "l": ["Pat the sand"]}
+ ],
+ "o_primeiro_barco": [
+  {"t": "rasca", "f": ["Frega! Que vén pola auga?", "¡Frota! ¿Qué viene por el agua?", "Rub! What is sailing here?"], "l": ["Boat"]},
+  {"t": "traza", "f": ["O barco vai polas ondas", "El barco va por las olas", "The boat rides the waves!"], "l": ["Boat"], "figura": "onda"},
+  {"t": "toca", "f": ["Por onde navega o barco?", "¿Por dónde navega el barco?", "Where does a boat go?"], "l": ["Sea", "Bed"], "r": 0},
+  {"t": "toca", "f": ["Cal flota na bañeira?", "¿Cuál flota en la bañera?", "Which one floats in the bath?"], "l": ["Stone", "Toy boat"], "r": 1},
+  {"t": "destapa", "f": ["Quen vai no mar?", "¿Quién va por el mar?", "Who else is at sea?"], "l": ["Sea bird", "Little fish"]},
+  {"t": "conta", "f": ["Cantos barcos ves?", "¿Cuántos barcos ves?", "How many boats can you see?"], "l": ["Boat"], "n": 2},
+  {"t": "fai", "f": ["Agora, unha tapa que navega!", "¡Ahora, una tapa que navega!", "Now sail a big lid!"], "l": ["Toy boat"]}
+ ],
+ "a_boca_do_peixe": [
+  {"t": "destapa", "f": ["Pa, pa! Quen abre a boca?", "¡Pa, pa! ¿Quién abre la boca?", "Pop, pop! Who is this?"], "l": ["Fish"]},
+  {"t": "toca", "f": ["Con que fas pa, pa?", "¿Con qué haces pa, pa?", "What goes pa, pa?"], "l": ["Lips", "Ears"], "r": 0},
+  {"t": "traza", "f": ["O peixe nada en voltas", "El pez nada dando vueltas", "Swim round, little fish!"], "l": ["Little fish"], "figura": "lazos"},
+  {"t": "conta", "f": ["Pa, pa, pa! Toca", "¡Pa, pa, pa! Toca", "Pa, pa, pa! Touch them!"], "l": ["Little fish"], "n": 3},
+  {"t": "toca", "f": ["Quen vive na auga?", "¿Quién vive en el agua?", "Who lives in water?"], "l": ["Cat", "Fish"], "r": 1},
+  {"t": "fai", "f": ["Agora, boquiñas de peixe!", "¡Ahora, boquitas de pez!", "Now make fishy lips!"], "l": ["Lips"]}
+ ],
+ "os_peixes_de_xapon": [
+  {"t": "mira", "f": ["Fuuu! Peixes no aire!", "¡Fuuu! ¡Peces en el aire!", "Whoosh! Fish up in the air!"], "l": ["Fish kite"]},
+  {"t": "toca", "f": ["Quen move os peixes de papel?", "¿Quién mueve los peces de papel?", "What makes paper fish swim?"], "l": ["Wind", "Sock"], "r": 0},
+  {"t": "traza", "f": ["O peixe vai e vén", "El pez va y viene", "The fish swims to and fro!"], "l": ["Fish kite"], "figura": "onda"},
+  {"t": "toca", "f": ["De que facemos un peixe?", "¿Con qué hacemos un pez?", "What can we make fish from?"], "l": ["Stone", "Paper"], "r": 1},
+  {"t": "pinta", "f": ["Pinta o teu peixe!", "¡Pinta tu pez!", "Paint your own fish!"], "l": ["Little fish"]},
+  {"t": "destapa", "f": ["Todos miran cara arriba!", "¡Todos miran hacia arriba!", "Everyone is looking up!"], "l": ["Look up", "Baby"]},
+  {"t": "fai", "f": ["Agora, un peixe de papel ao vento!", "¡Ahora, un pez de papel al viento!", "Now wave a paper fish!"], "l": ["Fish kite"]}
+ ],
+ "o_abano": [
+  {"t": "destapa", "f": ["Fris, fras! Que dá aire?", "¡Fris, fras! ¿Qué da aire?", "Swish! What makes a breeze?"], "l": ["Fan"]},
+  {"t": "toca", "f": ["Que che dá aire fresco?", "¿Qué te da aire fresco?", "What can cool you down?"], "l": ["Fan", "Hat"], "r": 0},
+  {"t": "traza", "f": ["Abana: dun lado ao outro", "Abanica: de un lado a otro", "Flap, flap, side to side!"], "l": ["Fan"], "figura": "onda"},
+  {"t": "toca", "f": ["Onde notas o aire?", "¿Dónde notas el aire?", "Where do you feel the breeze?"], "l": ["Box", "Face"], "r": 1},
+  {"t": "toca", "f": ["Fris, fris! Onde están os pés?", "¡Fris, fris! ¿Dónde están los pies?", "Swish! Where are your feet?"], "l": ["Feet", "Ears"], "r": 0},
+  {"t": "fai", "f": ["Agora, aire suave un ao outro!", "¡Ahora, aire suave el uno al otro!", "Now fan each other gently!"], "l": ["Fan"]}
+ ],
+ "a_sombra_da_arbore": [
+  {"t": "rasca", "f": ["Frega! Quen dá sombra?", "¡Frota! ¿Quién da sombra?", "Rub! Who gives us shade?"], "l": ["Tree"]},
+  {"t": "toca", "f": ["Onde se está fresquiño?", "¿Dónde se está fresquito?", "Where is it nice and cool?"], "l": ["Cool shade", "Campfire"], "r": 0},
+  {"t": "toca", "f": ["Quen dá calor?", "¿Quién da calor?", "Who makes us warm?"], "l": ["Ice", "Sun"], "r": 1},
+  {"t": "traza", "f": ["Entra e sae da sombra", "Entra y sale de la sombra", "In and out of the shade!"], "l": ["Baby", "Tree"], "figura": "camino"},
+  {"t": "destapa", "f": ["Quen descansa á sombra?", "¿Quién descansa a la sombra?", "Who is resting in the shade?"], "l": ["Dog", "Cat"]},
+  {"t": "fai", "f": ["Agora, ao parque: sombra e sol!", "¡Ahora, al parque: sombra y sol!", "Now step from sun to shade!"], "l": ["Shade"]}
+ ],
+ "o_pe_que_medrou": [
+  {"t": "destapa", "f": ["Cucú! Que pés tan bonitos!", "¡Cucú! ¡Qué pies tan bonitos!", "Peekaboo! What lovely feet!"], "l": ["Feet"]},
+  {"t": "toca", "f": ["Que se pon no pé?", "¿Qué se pone en el pie?", "What goes on your foot?"], "l": ["Sock", "Hat"], "r": 0},
+  {"t": "toca", "f": ["Cal é máis grande?", "¿Cuál es más grande?", "Which one is bigger?"], "l": ["Tiny shoe", "Giant shoe"], "r": 1},
+  {"t": "traza", "f": ["O pé medra e medra!", "¡El pie crece y crece!", "Grow, grow, little foot!"], "l": [], "figura": "escaleira"},
+  {"t": "conta", "f": ["Cantos zapatos? Toca!", "¿Cuántos zapatos? ¡Toca!", "How many shoes? Touch!"], "l": ["Shoe"], "n": 2},
+  {"t": "fai", "f": ["Agora, un calcetín de antes!", "¡Ahora, un calcetín de antes!", "Now compare an old sock!"], "l": ["Sock"]}
+ ],
+ "a_pegada_de_recordo": [
+  {"t": "destapa", "f": ["Chof, chof! Que marcas!", "¡Chof, chof! ¡Qué marcas!", "Splat, splat! Look at these!"], "l": ["Footprint"]},
+  {"t": "toca", "f": ["Con que fas esta pegada?", "¿Con qué haces esta huella?", "What made these prints?"], "l": ["Feet", "Ears"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Unha man pintada", "¡Frota! Una mano pintada", "Rub! A painted hand!"], "l": ["Handprint"]},
+  {"t": "toca", "f": ["Onde queda a pegada?", "¿Dónde queda la huella?", "Where does the print stay?"], "l": ["Ball", "Paper"], "r": 1},
+  {"t": "pinta", "f": ["Pinta pegadas!", "¡Pinta huellas!", "Paint some prints!"], "l": ["Footprint"]},
+  {"t": "fai", "f": ["Agora, o voso pé no papel!", "¡Ahora, vuestro pie en el papel!", "Now print your foot together!"], "l": ["Paper"]}
+ ]
+}

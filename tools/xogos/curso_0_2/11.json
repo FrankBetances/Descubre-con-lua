@@ -1,0 +1,67 @@
+{
+ "a_pedra_e_o_pano": [
+  {"t": "destapa", "f": ["Unha pedra e un pano!", "¡Una piedra y un pañuelo!", "A stone and a scarf!"], "l": ["Stone", "Silk scarf"]},
+  {"t": "toca", "f": ["Fuuu! Cal sae voando?", "¡Fuuu! ¿Cuál sale volando?", "Whoosh! Which one flies?"], "l": ["Stone", "Silk scarf"], "r": 1},
+  {"t": "toca", "f": ["Cal está duro?", "¿Cuál está duro?", "Which one is hard?"], "l": ["Stone", "Cotton"], "r": 0},
+  {"t": "traza", "f": ["O pano baixa bailando", "El pañuelo baja bailando", "The scarf dances down!"], "l": ["Silk scarf"], "figura": "onda"},
+  {"t": "rasca", "f": ["Frega! Que é brandiño?", "¡Frota! ¿Qué es blandito?", "Rub! What is soft?"], "l": ["Cotton"]},
+  {"t": "fai", "f": ["Agora, soprade un pano!", "¡Ahora, soplad un pañuelo!", "Now blow a scarf together!"], "l": ["Silk scarf"]}
+ ],
+ "toc_toc_quen_vai": [
+  {"t": "toca", "f": ["Toc, toc! Onde chaman?", "¡Toc, toc! ¿Dónde llaman?", "Knock, knock! Where is it?"], "l": ["Door", "Bed"], "r": 0},
+  {"t": "destapa", "f": ["Quen é? Ábreme!", "¿Quién es? ¡Ábreme!", "Who is it? Open up!"], "l": ["Grandma"]},
+  {"t": "conta", "f": ["Toc, toc! Toca as portas", "¡Toc, toc! Toca las puertas", "Knock, knock! Touch the doors!"], "l": ["Door"], "n": 2},
+  {"t": "toca", "f": ["Quen fai miau tras a porta?", "¿Quién hace miau tras la puerta?", "Miaow! Who is at the door?"], "l": ["Dog", "Cat"], "r": 1},
+  {"t": "rasca", "f": ["Frega a xanela. Quen mira?", "Frota la ventana. ¿Quién mira?", "Rub the window! Who is there?"], "l": ["Daddy"]},
+  {"t": "fai", "f": ["Agora, toc, toc na porta!", "¡Ahora, toc, toc en la puerta!", "Now knock on a door!"], "l": ["Knock on the door"]}
+ ],
+ "a_arbore_de_cores": [
+  {"t": "rasca", "f": ["Frega! Quen ten tantas follas?", "¡Frota! ¿Quién tiene tantas hojas?", "Rub! Who has all those leaves?"], "l": ["Tree"]},
+  {"t": "toca", "f": ["Fuuu! Quen move as follas?", "¡Fuuu! ¿Quién mueve las hojas?", "Whoosh! What moves the leaves?"], "l": ["Wind", "Spoon"], "r": 0},
+  {"t": "traza", "f": ["A folla cae amodiño", "La hoja cae despacito", "Down, down floats the leaf!"], "l": ["Leaf", "Grass"], "figura": "onda"},
+  {"t": "toca", "f": ["Cal é a folla?", "¿Cuál es la hoja?", "Which one is the leaf?"], "l": ["Fish", "Leaf"], "r": 1},
+  {"t": "destapa", "f": ["Que hai baixo a árbore?", "¿Qué hay bajo el árbol?", "What is under the tree?"], "l": ["Leaf pile", "Chestnut"]},
+  {"t": "fai", "f": ["Agora, a mirar unha árbore!", "¡Ahora, a mirar un árbol!", "Now go and watch a tree!"], "l": ["Under the tree"]}
+ ],
+ "camino_na_toalla": [
+  {"t": "destapa", "f": ["Unha toalla grande e branda!", "¡Una toalla grande y blandita!", "A big soft towel!"], "l": ["Towel"]},
+  {"t": "traza", "f": ["Ras! A man baixa", "¡Ras! La mano baja", "Swoosh! Hand down the towel!"], "l": ["Hands"], "figura": "baixada"},
+  {"t": "traza", "f": ["Outro camiño, dun lado ao outro", "Otro camino, de lado a lado", "Another path, side to side!"], "l": [], "figura": "recta"},
+  {"t": "toca", "f": ["Onde fas camiños?", "¿Dónde haces caminos?", "Where can you make paths?"], "l": ["Cup", "Towel"], "r": 1},
+  {"t": "pinta", "f": ["Debuxa! E logo, borra", "¡Dibuja! Y luego, borra", "Draw a path. Rub it out!"], "l": []},
+  {"t": "fai", "f": ["Agora, camiños na toalla!", "¡Ahora, caminos en la toalla!", "Now make paths on a towel!"], "l": ["Towel"]}
+ ],
+ "o_primeiro_lume": [
+  {"t": "mira", "f": ["De noite, todos xuntiños", "De noche, todos juntitos", "Night time. Snuggle up close!"], "l": ["Night"]},
+  {"t": "rasca", "f": ["Frega! Que dá luz e calor?", "¡Frota! ¿Qué da luz y calor?", "Rub! What glows warm?"], "l": ["Campfire"]},
+  {"t": "toca", "f": ["Brrr! Con que te tapas?", "¡Brrr! ¿Con qué te tapas?", "Brrr! What keeps you warm?"], "l": ["Blanket", "Ice"], "r": 0},
+  {"t": "destapa", "f": ["Quen escoita o conto?", "¿Quién escucha el cuento?", "Who is listening to the story?"], "l": ["Grandpa", "Baby", "Mummy"]},
+  {"t": "toca", "f": ["Cal está quente?", "¿Cuál está caliente?", "Which one is hot?"], "l": ["Ice cream", "Campfire"], "r": 1},
+  {"t": "fai", "f": ["Agora, na manta, fregade as mans!", "¡Ahora, en la manta, frotad las manos!", "Now snuggle and rub your hands!"], "l": ["Blanket"]}
+ ],
+ "mans_frias_mans_quentes": [
+  {"t": "toca", "f": ["Brrr! Quen ten frío?", "¡Brrr! ¿Quién tiene frío?", "Brrr! Who is cold?"], "l": ["Cold", "Sleep"], "r": 0},
+  {"t": "conta", "f": ["Unha man e outra, frías!", "¡Una mano y otra, frías!", "Chilly hands! Touch them both."], "l": ["Raise a hand"], "n": 2},
+  {"t": "traza", "f": ["Frega, frega, arriba e abaixo", "Frota, frota, arriba y abajo", "Rub, rub, up and down!"], "l": [], "figura": "montes"},
+  {"t": "rasca", "f": ["Frega máis! Xa quentan", "¡Frota más! Ya calientan", "Rub more! Warm at last!"], "l": ["Warm hands"]},
+  {"t": "destapa", "f": ["Que máis dá calorciño?", "¿Qué más da calorcito?", "What else keeps you warm?"], "l": ["Mittens", "Hat", "Cardigan"]},
+  {"t": "fai", "f": ["Agora, mans quentes na cara!", "¡Ahora, manos calientes en la cara!", "Now warm hands on cheeks!"], "l": ["Face"]}
+ ],
+ "caixa_grande_caixa_pequena": [
+  {"t": "destapa", "f": ["Unha caixa! Que hai dentro?", "¡Una caja! ¿Qué hay dentro?", "A box! What is inside?"], "l": ["Box"]},
+  {"t": "toca", "f": ["Cal é o cunco grande?", "¿Cuál es el cuenco grande?", "Which bowl is big?"], "l": ["Small bowl", "Big bowl"], "r": 1},
+  {"t": "toca", "f": ["E cal é o cunco pequeno?", "¿Y cuál es el cuenco pequeño?", "Which bowl is small?"], "l": ["Small bowl", "Big bowl"], "r": 0},
+  {"t": "conta", "f": ["Cloc! Cantas caixas hai?", "¡Cloc! ¿Cuántas cajas hay?", "Clunk! How many boxes?"], "l": ["Box"], "n": 2},
+  {"t": "traza", "f": ["Mete a pelota na caixa", "Mete la pelota en la caja", "Pop the ball in the box!"], "l": ["Ball", "Box"], "figura": "salto"},
+  {"t": "fai", "f": ["Agora, unha caixa dentro doutra!", "¡Ahora, una caja dentro de otra!", "Now put box inside box!"], "l": ["Cardboard box"]}
+ ],
+ "o_recendo_do_magosto": [
+  {"t": "mira", "f": ["Snif, snif! Que ben cheira!", "¡Snif, snif! ¡Qué bien huele!", "Sniff, sniff! Lovely smell!"], "l": ["Chestnut stall"]},
+  {"t": "toca", "f": ["Con que cheiras?", "¿Con qué hueles?", "What do you smell with?"], "l": ["Nose", "Feet"], "r": 0},
+  {"t": "destapa", "f": ["Cric, crac! Que hai no papel?", "¡Cric, crac! ¿Qué hay en el papel?", "Crackle! What is in there?"], "l": ["Paper cone", "Chestnut"]},
+  {"t": "conta", "f": ["Cantas castañas hai? Toca!", "¿Cuántas castañas hay? ¡Toca!", "How many chestnuts? Touch!"], "l": ["Chestnut"], "n": 3},
+  {"t": "traza", "f": ["Fuuu! O fume sobe", "¡Fuuu! El humo sube", "Whoosh! Up goes the smoke!"], "l": ["Smoke"], "figura": "lazos"},
+  {"t": "toca", "f": ["Cal é a castaña?", "¿Cuál es la castaña?", "Which one is the chestnut?"], "l": ["Banana", "Chestnut"], "r": 1},
+  {"t": "fai", "f": ["Agora, a cheirar: snif, snif!", "¡Ahora, a oler: snif, snif!", "Now sniff the air together!"], "l": ["Sniff"]}
+ ]
+}

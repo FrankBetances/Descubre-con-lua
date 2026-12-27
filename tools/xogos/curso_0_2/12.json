@@ -1,0 +1,66 @@
+{
+ "o_alento_quenta": [
+  {"t": "destapa", "f": ["Ahhh! Que está a facer?", "¡Ahhh! ¿Qué está haciendo?", "Haaa! What is happening?"], "l": ["Warm with breath"]},
+  {"t": "toca", "f": ["Con que fas ahhh?", "¿Con qué haces ahhh?", "What goes haaa?"], "l": ["Feet", "Mouth"], "r": 1},
+  {"t": "toca", "f": ["Onde sopras quentiño?", "¿Dónde soplas calentito?", "Where shall we go haaa?"], "l": ["Hands", "Box"], "r": 0},
+  {"t": "toca", "f": ["Ahhh! Onde están os pés?", "¡Ahhh! ¿Dónde están los pies?", "Haaa! Where are the feet?"], "l": ["Nose", "Feet"], "r": 1},
+  {"t": "rasca", "f": ["Frega! Que quentiño queda!", "¡Frota! ¡Qué calentito queda!", "Rub! Nice and warm!"], "l": ["Warm hands"]},
+  {"t": "fai", "f": ["Agora, ahhh na súa maniña!", "¡Ahora, ahhh en su manita!", "Now warm a little hand!"], "l": ["Warm up hands"]}
+ ],
+ "brrr_que_frio": [
+  {"t": "rasca", "f": ["Frega! Brrr, que cae?", "¡Frota! Brrr, ¿qué cae?", "Brrr! What is falling?"], "l": ["Snow"]},
+  {"t": "toca", "f": ["Con que fas brrr?", "¿Con qué haces brrr?", "What goes brrr?"], "l": ["Lips", "Ears"], "r": 0},
+  {"t": "toca", "f": ["Que poñemos na cabeza?", "¿Qué ponemos en la cabeza?", "What goes on your head?"], "l": ["Shoe", "Hat"], "r": 1},
+  {"t": "destapa", "f": ["E para as mans?", "¿Y para las manos?", "And for your hands?"], "l": ["Mittens"]},
+  {"t": "conta", "f": ["Cantos gorros ves?", "¿Cuántos gorros ves?", "How many hats can you see?"], "l": ["Hat"], "n": 2},
+  {"t": "fai", "f": ["Agora, brrr cos beizos!", "¡Ahora, brrr con los labios!", "Now go brrr with your lips!"], "l": ["Lips"]}
+ ],
+ "unha_dous_tres_apertas": [
+  {"t": "destapa", "f": ["Cucú! Quen quere apertas?", "¡Cucú! ¿Quién quiere abrazos?", "Peekaboo! Who wants a hug?"], "l": ["Teddy"]},
+  {"t": "conta", "f": ["Unha, dúas e tres apertas!", "¡Uno, dos y tres abrazos!", "One, two, three hugs!"], "l": ["Big hug"], "n": 3},
+  {"t": "traza", "f": ["Abanea, abanea", "Balancea, balancea", "Rock, rock, to and fro!"], "l": ["Teddy"], "figura": "onda"},
+  {"t": "toca", "f": ["A quen lle dás unha aperta?", "¿A quién le das un abrazo?", "Who can you hug?"], "l": ["Teddy", "Key"], "r": 0},
+  {"t": "toca", "f": ["Onde sentas para as apertas?", "¿Dónde te sientas para los abrazos?", "Where do hugs happen?"], "l": ["Pot", "Lap"], "r": 1},
+  {"t": "fai", "f": ["Agora, tres apertas seguidas!", "¡Ahora, tres abrazos seguidos!", "Now three big hugs!"], "l": ["Squeeze tight"]}
+ ],
+ "bebes_no_colo_do_mundo": [
+  {"t": "destapa", "f": ["Arrolo! Quen vai no colo?", "¡Arrorró! ¿Quién va en brazos?", "Rock-a-bye! Who is being carried?"], "l": ["In my arms"]},
+  {"t": "toca", "f": ["Con que te tapan as pernas?", "¿Con qué te tapan las piernas?", "What covers your legs?"], "l": ["Blanket", "Plate"], "r": 0},
+  {"t": "traza", "f": ["Paso a paso pola casa", "Paso a paso por la casa", "Step by step around home!"], "l": ["Baby", "Home"], "figura": "camino"},
+  {"t": "toca", "f": ["Onde dorme o bebé?", "¿Dónde duerme el bebé?", "Where does baby sleep?"], "l": ["Box", "Cot"], "r": 1},
+  {"t": "destapa", "f": ["Quen te leva no colo?", "¿Quién te lleva en brazos?", "Who carries you?"], "l": ["Mummy", "Daddy", "Grandma"]},
+  {"t": "fai", "f": ["Agora, a pasear no colo!", "¡Ahora, a pasear en brazos!", "Now walk and cuddle!"], "l": ["Rock gently"]}
+ ],
+ "luz_e_lua": [
+  {"t": "toca", "f": ["Clic! Que se acende?", "¡Clic! ¿Qué se enciende?", "Click! What lights up?"], "l": ["Lamp", "Sock"], "r": 0},
+  {"t": "destapa", "f": ["Clic, clac! E agora?", "¡Clic, clac! ¿Y ahora?", "Click, click! On and off!"], "l": ["Switch on", "Light"]},
+  {"t": "rasca", "f": ["Frega a noite. Quen brilla?", "Frota la noche. ¿Quién brilla?", "Rub the night! Who shines?"], "l": ["Moon"]},
+  {"t": "toca", "f": ["Cal está no ceo?", "¿Cuál está en el cielo?", "Which one is in the sky?"], "l": ["Lamp", "Moon"], "r": 1},
+  {"t": "traza", "f": ["Rodea a lúa redonda", "Rodea la luna redonda", "Trace the round Moon!"], "l": [], "figura": "circulo"},
+  {"t": "fai", "f": ["Agora, a buscar a lúa!", "¡Ahora, a buscar la luna!", "Now look for the Moon!"], "l": ["Window"]}
+ ],
+ "a_man_xigante": [
+  {"t": "mira", "f": ["Uuuh! De quen é esa sombra?", "¡Uuuh! ¿De quién es esa sombra?", "Ooh! Look, a shadow!"], "l": ["Shadow"]},
+  {"t": "toca", "f": ["Que necesitamos para a sombra?", "¿Qué necesitamos para la sombra?", "What helps make a shadow?"], "l": ["Lamp", "Spoon"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Unha man enorme!", "¡Frota! ¡Una mano enorme!", "Rub! A giant hand!"], "l": ["Hand shadow"]},
+  {"t": "toca", "f": ["Cal é a sombra?", "¿Cuál es la sombra?", "Which one has a shadow?"], "l": ["Ball", "Shadow"], "r": 1},
+  {"t": "destapa", "f": ["Que máis fai sombra?", "¿Qué más hace sombra?", "What else makes a shadow?"], "l": ["Tree", "Cat", "Teddy"]},
+  {"t": "fai", "f": ["Agora, mans xigantes na parede!", "¡Ahora, manos gigantes en la pared!", "Now make giant hands!"], "l": ["Hand shadow"]}
+ ],
+ "a_cancion_dos_avos": [
+  {"t": "destapa", "f": ["La, la, la! Quen canta?", "¡La, la, la! ¿Quién canta?", "La, la, la! Who sings?"], "l": ["Grandma", "Grandpa"]},
+  {"t": "toca", "f": ["Con que escoitas a canción?", "¿Con qué escuchas la canción?", "What do you hear with?"], "l": ["Nose", "Ears"], "r": 1},
+  {"t": "conta", "f": ["Plas, plas! Toca as palmas", "¡Plas, plas! Toca las palmas", "Clap, clap! Touch the hands!"], "l": ["Clap"], "n": 3},
+  {"t": "toca", "f": ["Quen está a cantar?", "¿Quién está cantando?", "Who is singing?"], "l": ["Sing", "Sleep"], "r": 0},
+  {"t": "traza", "f": ["A canción sobe e baixa", "La canción sube y baja", "The song goes up and down!"], "l": [], "figura": "montes"},
+  {"t": "fai", "f": ["Agora, a canción dos avós!", "¡Ahora, la canción de los abuelos!", "Now sing an old song!"], "l": ["Sing"]}
+ ],
+ "o_cristal_con_nubes": [
+  {"t": "destapa", "f": ["Haaa! Sae unha nube", "¡Haaa! Sale una nube", "Haaa! A little cloud!"], "l": ["Breath"]},
+  {"t": "toca", "f": ["Onde debuxamos co dedo?", "¿Dónde dibujamos con el dedo?", "Where can a finger draw?"], "l": ["Window", "Sock"], "r": 0},
+  {"t": "traza", "f": ["Ñiiic! Unha raia no bafo", "¡Ñiiic! Una raya en el vaho", "Squeak! A line in the mist!"], "l": [], "figura": "costa"},
+  {"t": "pinta", "f": ["Debuxa no cristal!", "¡Dibuja en el cristal!", "Draw on the misty window!"], "l": []},
+  {"t": "toca", "f": ["Con que limpas o cristal?", "¿Con qué limpias el cristal?", "What wipes the window?"], "l": ["Spoon", "Face cloth"], "r": 1},
+  {"t": "fai", "f": ["Agora, debuxos no bafo!", "¡Ahora, dibujos en el vaho!", "Now draw in the mist!"], "l": ["Window"]}
+ ]
+}

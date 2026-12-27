@@ -1,0 +1,67 @@
+{
+ "guau_ou_miau": [
+  {"t": "toca", "f": ["Guau, guau! Quen é?", "¡Guau, guau! ¿Quién es?", "Woof, woof! Who is it?"], "l": ["Dog", "Fish"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Quen fai miau?", "¡Frota! ¿Quién hace miau?", "Miaow! Who is hiding?"], "l": ["Cat"]},
+  {"t": "toca", "f": ["Miau, miau! Quen é?", "¡Miau, miau! ¿Quién es?", "Miaow, miaow! Who is it?"], "l": ["Dog", "Cat"], "r": 1},
+  {"t": "conta", "f": ["Guau! Cantos cans hai?", "¡Guau! ¿Cuántos perros hay?", "Woof! How many dogs?"], "l": ["Dog"], "n": 2},
+  {"t": "destapa", "f": ["Quen máis quere falar?", "¿Quién más quiere hablar?", "Who else wants to talk?"], "l": ["Cow", "Sheep", "Duck"]},
+  {"t": "fai", "f": ["Agora, guau e miau co peluche!", "¡Ahora, guau y miau con el peluche!", "Now woof and miaow together!"], "l": ["Soft toy"]}
+ ],
+ "a_man_suave": [
+  {"t": "destapa", "f": ["Quen quere unha caricia?", "¿Quién quiere una caricia?", "Who would like a stroke?"], "l": ["Teddy"]},
+  {"t": "traza", "f": ["Suaaave, de arriba abaixo", "Suaaave, de arriba abajo", "Gently, gently, down we go!"], "l": ["Hands"], "figura": "baixada"},
+  {"t": "toca", "f": ["Cal ten pelo suave?", "¿Cuál tiene el pelo suave?", "Which one is furry?"], "l": ["Spoon", "Cat"], "r": 1},
+  {"t": "toca", "f": ["Con que acaricias?", "¿Con qué acaricias?", "What do you stroke with?"], "l": ["Hands", "Feet"], "r": 0},
+  {"t": "rasca", "f": ["Frega suave o coxín", "Frota suave el cojín", "Gently rub the cushion!"], "l": ["Cushion"]},
+  {"t": "fai", "f": ["Agora, caricias ao peluche!", "¡Ahora, caricias al peluche!", "Now stroke your teddy gently!"], "l": ["Teddy"]}
+ ],
+ "a_vaca_e_o_leite": [
+  {"t": "toca", "f": ["Muuu! Quen é?", "¡Muuu! ¿Quién es?", "Moo! Who is it?"], "l": ["Cow", "Bird"], "r": 0},
+  {"t": "destapa", "f": ["Onde dorme a vaca?", "¿Dónde duerme la vaca?", "Where does the cow sleep?"], "l": ["Barn"]},
+  {"t": "toca", "f": ["Que nos dá a vaca?", "¿Qué nos da la vaca?", "What does the cow give?"], "l": ["Shoe", "Milk"], "r": 1},
+  {"t": "conta", "f": ["Beee! Cantas ovellas hai?", "¡Beee! ¿Cuántas ovejas hay?", "Baa! How many sheep?"], "l": ["Sheep"], "n": 3},
+  {"t": "traza", "f": ["Leva a vaca ata a corte", "Lleva la vaca hasta el establo", "Take the cow to the barn!"], "l": ["Cow", "Barn"], "figura": "camino"},
+  {"t": "destapa", "f": ["Que rica a merenda!", "¡Qué rica la merienda!", "Yummy snack time!"], "l": ["Milk", "Yoghurt"]},
+  {"t": "fai", "f": ["Agora, a merendar e facer muuu!", "¡Ahora, a merendar y hacer muuu!", "Now have a snack and moo!"], "l": ["Yoghurt"]}
+ ],
+ "a_forma_no_coxin": [
+  {"t": "destapa", "f": ["Pof! Que coxín tan brando!", "¡Pof! ¡Qué cojín tan blando!", "Poof! What a soft cushion!"], "l": ["Cushion"]},
+  {"t": "toca", "f": ["Onde queda a marca da man?", "¿Dónde queda la marca de la mano?", "Where can your hand sink?"], "l": ["Stone", "Cushion"], "r": 1},
+  {"t": "rasca", "f": ["Frega! Que deixou a marca?", "¡Frota! ¿Qué dejó la marca?", "Rub! What made the mark?"], "l": ["Hands"]},
+  {"t": "toca", "f": ["Que máis podes afundir?", "¿Qué más puedes hundir?", "What else can sink in?"], "l": ["Tummy", "Key"], "r": 0},
+  {"t": "pinta", "f": ["Pinta a túa marca!", "¡Pinta tu marca!", "Paint your own shape!"], "l": ["Handprint"]},
+  {"t": "fai", "f": ["Agora, afundide a man no coxín!", "¡Ahora, hundid la mano en el cojín!", "Now press your hand in!"], "l": ["Cushion"]}
+ ],
+ "o_sol_na_man": [
+  {"t": "rasca", "f": ["Frega! Quen quenta a man?", "¡Frota! ¿Quién calienta la mano?", "Rub! What warms your hand?"], "l": ["Sun"]},
+  {"t": "toca", "f": ["Por onde entra o sol?", "¿Por dónde entra el sol?", "Where does the sun come in?"], "l": ["Window", "Box"], "r": 0},
+  {"t": "une", "f": ["Une as estrelas: sae luz!", "Une las estrellas: ¡sale luz!", "Join the stars to find sunshine!"], "l": ["Sun"], "figura": "triangulo"},
+  {"t": "toca", "f": ["Cal está quentiño?", "¿Cuál está calentito?", "Which one is warm?"], "l": ["Ice", "Sun"], "r": 1},
+  {"t": "destapa", "f": ["A quen lle gusta o sol?", "¿A quién le gusta el sol?", "Who loves the sunshine?"], "l": ["Flower", "Cat"]},
+  {"t": "fai", "f": ["Agora, a man na raiola!", "¡Ahora, la mano en el rayo de sol!", "Now put your hand in sunshine!"], "l": ["Raise a hand"]}
+ ],
+ "un_paxaro_dous_paxaros": [
+  {"t": "destapa", "f": ["Pío, pío! Quen chega?", "¡Pío, pío! ¿Quién llega?", "Tweet, tweet! Who is here?"], "l": ["Bird"]},
+  {"t": "conta", "f": ["Un só paxaro. Tócao!", "Un solo pájaro. ¡Tócalo!", "Just one bird. Touch it!"], "l": ["Bird"], "n": 1},
+  {"t": "conta", "f": ["Agora son dous! Tócaos", "¡Ahora son dos! Tócalos", "Now there are two! Touch them."], "l": ["Bird"], "n": 2},
+  {"t": "traza", "f": ["Frrr! O paxaro vaise", "¡Frrr! El pájaro se va", "Flap! Away the bird flies!"], "l": ["Bird", "Nest"], "figura": "salto"},
+  {"t": "toca", "f": ["Quen voa?", "¿Quién vuela?", "Which one can fly?"], "l": ["Bird", "Cow"], "r": 0},
+  {"t": "fai", "f": ["Agora, un dedo e logo dous!", "¡Ahora, un dedo y luego dos!", "Now show one finger, then two!"], "l": ["Show small fingers"]}
+ ],
+ "baixino_e_forte": [
+  {"t": "mira", "f": ["Chis! Algo soa lonxe", "¡Chis! Algo suena a lo lejos", "Shh! Something is playing far away."], "l": ["Music box"]},
+  {"t": "toca", "f": ["Con que escoitas?", "¿Con qué escuchas?", "What do you listen with?"], "l": ["Feet", "Ears"], "r": 1},
+  {"t": "traza", "f": ["A música achégase", "La música se acerca", "The music comes closer!"], "l": ["Music box", "Baby"], "figura": "camino"},
+  {"t": "toca", "f": ["Cal fai música?", "¿Cuál hace música?", "Which one makes music?"], "l": ["Music box", "Pillow"], "r": 0},
+  {"t": "destapa", "f": ["Plin, plon! Que máis soa?", "¡Plin, plon! ¿Qué más suena?", "Plink, plonk! What else plays?"], "l": ["Bell", "Drum", "Rattle"]},
+  {"t": "fai", "f": ["Agora, tarareade preto e lonxe!", "¡Ahora, tararead cerca y lejos!", "Now hum near and far!"], "l": ["Sing"]}
+ ],
+ "nanas_de_lonxe": [
+  {"t": "traza", "f": ["Arrolo, arrolo, a randear", "Ea, ea, a mecerse", "Rock, rock, to and fro!"], "l": ["Cradle"], "figura": "onda"},
+  {"t": "toca", "f": ["Quen está a durmir?", "¿Quién está durmiendo?", "Who is sleeping?"], "l": ["Lullaby", "Run"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Quen vela o teu sono?", "¡Frota! ¿Quién vela tu sueño?", "Rub! Who watches you sleep?"], "l": ["Moon"]},
+  {"t": "toca", "f": ["Onde pechas os olliños?", "¿Dónde cierras los ojitos?", "Where do you close your eyes?"], "l": ["Bath", "Cot"], "r": 1},
+  {"t": "destapa", "f": ["Shhh... boas noites a todos!", "Shhh... ¡buenas noches a todos!", "Shhh... goodnight, everyone!"], "l": ["Teddy", "Baby", "Star"]},
+  {"t": "fai", "f": ["Agora, unha nana baixiña!", "¡Ahora, una nana bajita!", "Now sing a soft lullaby!"], "l": ["Hush, little baby"]}
+ ]
+}

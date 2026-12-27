@@ -1,0 +1,67 @@
+{
+ "vermello_con_vermello": [
+  {"t": "destapa", "f": ["Boing! Que pelotas!", "¡Boing! ¡Qué pelotas!", "Boing! Look, some balls!"], "l": ["Red ball", "Ball"]},
+  {"t": "toca", "f": ["Cal é vermella?", "¿Cuál es roja?", "Which one is red?"], "l": ["Red ball", "Water"], "r": 0},
+  {"t": "toca", "f": ["Cal é azul?", "¿Cuál es azul?", "Which one is blue?"], "l": ["Red", "Blue"], "r": 1},
+  {"t": "conta", "f": ["Vermellas! Cantas hai?", "¡Rojas! ¿Cuántas hay?", "Red balls! How many?"], "l": ["Red ball"], "n": 2},
+  {"t": "traza", "f": ["Lanza a pelota á cesta!", "¡Lanza la pelota a la cesta!", "Toss the ball in!"], "l": ["Red ball", "Basket"], "figura": "salto"},
+  {"t": "fai", "f": ["Agora, pelotas á cesta!", "¡Ahora, pelotas a la cesta!", "Now put balls in baskets!"], "l": ["Basket"]}
+ ],
+ "a_pompa_que_sobe": [
+  {"t": "destapa", "f": ["Fuuu! Que sae do aro?", "¡Fuuu! ¿Qué sale del aro?", "Puff! What floats out?"], "l": ["Bubble wand", "Big bubble"]},
+  {"t": "traza", "f": ["A pompa sobe e sobe", "La pompa sube y sube", "Up and up goes the bubble!"], "l": ["Big bubble"], "figura": "lazos"},
+  {"t": "toca", "f": ["Cal vai voando?", "¿Cuál sale volando?", "Which one floats away?"], "l": ["Big bubble", "Pot"], "r": 0},
+  {"t": "toca", "f": ["Pop! Con que a tocas?", "¡Pop! ¿Con qué la tocas?", "Pop! What can touch it?"], "l": ["Ears", "Hands"], "r": 1},
+  {"t": "rasca", "f": ["Frega! Que cores ten!", "¡Frota! ¡Qué colores tiene!", "Rub! Look at those colours!"], "l": ["Rainbow bubble"]},
+  {"t": "fai", "f": ["Agora, pompas! Pop, pop!", "¡Ahora, pompas! ¡Pop, pop!", "Now bubbles! Pop, pop!"], "l": ["Bubble wand"]}
+ ],
+ "que_doce": [
+  {"t": "rasca", "f": ["Frega! Que fruta é?", "¡Frota! ¿Qué fruta es?", "Rub! What fruit is this?"], "l": ["Banana"]},
+  {"t": "toca", "f": ["Con que notas o doce?", "¿Con qué notas lo dulce?", "What tastes sweet things?"], "l": ["Tongue", "Ears"], "r": 0},
+  {"t": "toca", "f": ["Cal está doce?", "¿Cuál está dulce?", "Which one tastes sweet?"], "l": ["Shoe", "Banana"], "r": 1},
+  {"t": "destapa", "f": ["Chaf! Plátano chafado", "¡Chaf! Plátano chafado", "Squish! Mashed banana!"], "l": ["Mashed banana"]},
+  {"t": "conta", "f": ["Ñam! Cantas culleres?", "¡Ñam! ¿Cuántas cucharas?", "Yum! How many spoons?"], "l": ["Baby spoon"], "n": 2},
+  {"t": "fai", "f": ["Agora, a probar e relamberse!", "¡Ahora, a probar y relamerse!", "Now taste and lick your lips!"], "l": ["Smack lips"]}
+ ],
+ "pintar_con_iogur": [
+  {"t": "destapa", "f": ["Que branco hai no cunco?", "¿Qué hay blanco en el cuenco?", "What is white in the bowl?"], "l": ["Yoghurt"]},
+  {"t": "toca", "f": ["Con que pintamos hoxe?", "¿Con qué pintamos hoy?", "What shall we paint with?"], "l": ["Hands", "Shoe"], "r": 0},
+  {"t": "traza", "f": ["Flis! Unha raia co dedo", "¡Flis! Una raya con el dedo", "Swish! A line with a finger!"], "l": [], "figura": "recta"},
+  {"t": "traza", "f": ["E agora, unha volta", "Y ahora, una vuelta", "Now round and round!"], "l": [], "figura": "circulo"},
+  {"t": "pinta", "f": ["Pinta coa man enteira!", "¡Pinta con toda la mano!", "Paint with your whole hand!"], "l": []},
+  {"t": "fai", "f": ["Agora, a pintar con iogur!", "¡Ahora, a pintar con yogur!", "Now paint with yoghurt!"], "l": ["Yoghurt"]}
+ ],
+ "a_pelota_vai_e_volve": [
+  {"t": "destapa", "f": ["Quen está sentado?", "¿Quién está sentado?", "Who is sitting up?"], "l": ["Sit up"]},
+  {"t": "traza", "f": ["A pelota vai! Rola", "¡Allá va la pelota! Rueda", "Off rolls the ball!"], "l": ["Ball", "Baby"], "figura": "recta"},
+  {"t": "toca", "f": ["Cal rola?", "¿Cuál rueda?", "Which one can roll?"], "l": ["Box", "Ball"], "r": 1},
+  {"t": "toca", "f": ["Con que a paras?", "¿Con qué la paras?", "What stops the ball?"], "l": ["Hands", "Ears"], "r": 0},
+  {"t": "destapa", "f": ["E volve! Quen a manda?", "¡Y vuelve! ¿Quién la manda?", "Here it comes! Who sent it?"], "l": ["Grandpa", "Daddy"]},
+  {"t": "fai", "f": ["Agora, a pelota vai e volve!", "¡Ahora, la pelota va y viene!", "Now roll it to and fro!"], "l": ["Roll back"]}
+ ],
+ "ruuu_que_vai": [
+  {"t": "rasca", "f": ["Frega! Quen fai ruuu?", "¡Frota! ¿Quién hace ruuu?", "Vroom! Who goes vroom?"], "l": ["Car"]},
+  {"t": "traza", "f": ["Ruuu! Voltas e máis voltas", "¡Ruuu! Vueltas y más vueltas", "Vroom, vroom! Round and round!"], "l": ["Car"], "figura": "espiral"},
+  {"t": "toca", "f": ["Cal fai ruuu?", "¿Cuál hace ruuu?", "Which one goes vroom?"], "l": ["Car", "Pillow"], "r": 0},
+  {"t": "toca", "f": ["Chis! Quen pide silencio?", "¡Chis! ¿Quién pide silencio?", "Shh! Who wants quiet?"], "l": ["Run", "Hush"], "r": 1},
+  {"t": "conta", "f": ["Ruuu! Cantos coches?", "¡Ruuu! ¿Cuántos coches?", "Vroom! How many cars?"], "l": ["Car"], "n": 3},
+  {"t": "fai", "f": ["Agora, o dedo motor... ruuu!", "¡Ahora, el dedo motor... ruuu!", "Now vroom your finger round!"], "l": ["Tickle"]}
+ ],
+ "o_almorzo_de_colores": [
+  {"t": "traza", "f": ["Sae o sol! Súbeo", "¡Sale el sol! Súbelo", "Good morning, sun! Up you go!"], "l": ["Sun"], "figura": "arco"},
+  {"t": "toca", "f": ["Que che deixa ver as cores?", "¿Qué te deja ver los colores?", "What helps you see colours?"], "l": ["Sun", "Sock"], "r": 0},
+  {"t": "destapa", "f": ["Ñam! Que froitas hai?", "¡Ñam! ¿Qué frutas hay?", "Yum! Which fruit is here?"], "l": ["Banana", "Strawberry", "Pear"]},
+  {"t": "toca", "f": ["Cal é verde?", "¿Cuál es verde?", "Which one is green?"], "l": ["Strawberry", "Pear"], "r": 1},
+  {"t": "pinta", "f": ["Pinta un almorzo de cores!", "¡Pinta un desayuno de colores!", "Paint a colourful breakfast!"], "l": ["Fruit bowl"]},
+  {"t": "fai", "f": ["Agora, buscade cores no prato!", "¡Ahora, buscad colores en el plato!", "Now find colours at breakfast!"], "l": ["Plate"]}
+ ],
+ "o_mango_de_lonxe": [
+  {"t": "rasca", "f": ["Frega! Que froita chega?", "¡Frota! ¿Qué fruta llega?", "Rub! What fruit is coming?"], "l": ["Mango"]},
+  {"t": "traza", "f": ["O barco trae o mango", "El barco trae el mango", "The boat brings the mango!"], "l": ["Boat", "Mango"], "figura": "onda"},
+  {"t": "toca", "f": ["Con que cheiras o mango?", "¿Con qué hueles el mango?", "What smells the mango?"], "l": ["Nose", "Feet"], "r": 0},
+  {"t": "toca", "f": ["Cal é o mango?", "¿Cuál es el mango?", "Which one is the mango?"], "l": ["Ball", "Mango"], "r": 1},
+  {"t": "destapa", "f": ["Que máis froitas hai?", "¿Qué más frutas hay?", "What other fruit is here?"], "l": ["Apple", "Pear"]},
+  {"t": "conta", "f": ["Un, dous mangos! Tócaos", "¡Uno, dos mangos! Tócalos", "One, two mangoes! Touch them."], "l": ["Mango"], "n": 2},
+  {"t": "fai", "f": ["Agora, tocade un mango enteiro!", "¡Ahora, tocad un mango entero!", "Now touch a whole mango!"], "l": ["Mango"]}
+ ]
+}

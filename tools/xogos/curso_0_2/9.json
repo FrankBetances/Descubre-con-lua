@@ -1,0 +1,66 @@
+{
+ "as_mans_saudan": [
+  {"t": "destapa", "f": ["Cucú! Quen che di ola?", "¡Cucú! ¿Quién te saluda?", "Peekaboo! Who says hello?"], "l": ["Hand wave"]},
+  {"t": "toca", "f": ["Con que agarras un dedo?", "¿Con qué agarras un dedo?", "What can hold a finger?"], "l": ["Hands", "Ears"], "r": 0},
+  {"t": "conta", "f": ["Plas! Toca as palmadas", "¡Plas! Toca las palmadas", "Clap, clap! Touch the claps!"], "l": ["Clap"], "n": 2},
+  {"t": "traza", "f": ["Cóxegas en roda pola man", "Cosquillas en rueda por la mano", "Round and round on your hand!"], "l": [], "figura": "circulo"},
+  {"t": "pinta", "f": ["Pinta unha man alegre!", "¡Pinta una mano alegre!", "Paint a happy hand!"], "l": ["Hands"]},
+  {"t": "fai", "f": ["Agora, collede un dedo!", "¡Ahora, coged un dedo!", "Now hold a finger!"], "l": ["Hold my hand"]}
+ ],
+ "a_esponxa_que_chove": [
+  {"t": "rasca", "f": ["Frega! Que será amarelo?", "¡Frota! ¿Qué será amarillo?", "Rub, rub! What is yellow?"], "l": ["Sponge"]},
+  {"t": "toca", "f": ["Splash! Onde bebe a esponxa?", "¡Splash! ¿Dónde bebe la esponja?", "Splash! Where does the sponge drink?"], "l": ["Bath", "Bed"], "r": 0},
+  {"t": "destapa", "f": ["Aperta... e chove!", "Aprieta... ¡y llueve!", "Squeeze it and it rains!"], "l": ["Wet sponge", "Raindrop"]},
+  {"t": "traza", "f": ["Pinga, pinga, cara abaixo", "Gota, gota, hacia abajo", "Drip, drip! Down it goes!"], "l": ["Raindrop", "Bath"], "figura": "chuvia"},
+  {"t": "toca", "f": ["Que cae da esponxa?", "¿Qué cae de la esponja?", "What falls from the sponge?"], "l": ["Key", "Raindrop"], "r": 1},
+  {"t": "fai", "f": ["Agora, a facer chover no baño!", "¡Ahora, a hacer llover en el baño!", "Now make it rain at bathtime!"], "l": ["Wet sponge"]}
+ ],
+ "fotos_da_familia": [
+  {"t": "destapa", "f": ["Cucú! Quen está na foto?", "¡Cucú! ¿Quién está en la foto?", "Peekaboo! Who is there?"], "l": ["Mummy", "Daddy", "Aunt"]},
+  {"t": "toca", "f": ["Onde está o papá?", "¿Dónde está el papá?", "Where is Daddy?"], "l": ["Grandma", "Daddy"], "r": 1},
+  {"t": "toca", "f": ["Onde está a avoa?", "¿Dónde está la abuela?", "Where is Grandma?"], "l": ["Grandma", "Baby"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Quen era pequeniño?", "¡Frota! ¿Quién era pequeñito?", "Rub, rub! Who was little?"], "l": ["Baby photo"]},
+  {"t": "destapa", "f": ["Pasa a folla, hai máis!", "¡Pasa la hoja, hay más!", "Turn the page. There are more!"], "l": ["Photo album", "Family"]},
+  {"t": "fai", "f": ["Agora, mirade fotos xuntos!", "¡Ahora, mirad fotos juntos!", "Now look at photos together!"], "l": ["Photo album"]}
+ ],
+ "un_bico_ao_aire": [
+  {"t": "mira", "f": ["Muac! Vai un bico voando", "¡Muac! Va un beso volando", "Mwah! A kiss flies away!"], "l": ["Kiss"]},
+  {"t": "traza", "f": ["Leva o bico ata o oso", "Lleva el beso hasta el oso", "Fly the kiss to the bear!"], "l": ["Kiss goodbye", "Bear"], "figura": "salto"},
+  {"t": "toca", "f": ["Con que se manda un bico?", "¿Con qué se manda un beso?", "What do you kiss with?"], "l": ["Feet", "Lips"], "r": 1},
+  {"t": "destapa", "f": ["Que aperta tan boa!", "¡Qué abrazo tan rico!", "What a lovely hug!"], "l": ["Big hug"]},
+  {"t": "toca", "f": ["Quen di adeus coa man?", "¿Quién dice adiós con la mano?", "Which one waves bye-bye?"], "l": ["Wave goodbye", "Sleep"], "r": 0},
+  {"t": "fai", "f": ["Agora, un bico voador na porta!", "¡Ahora, un beso volador en la puerta!", "Now blow a kiss goodbye!"], "l": ["Kiss"]}
+ ],
+ "a_cara_que_canta": [
+  {"t": "destapa", "f": ["Cucú! Quen canta?", "¡Cucú! ¿Quién canta?", "Peekaboo! Who is singing?"], "l": ["Sing"]},
+  {"t": "toca", "f": ["Con que cantas la la la?", "¿Con qué cantas la la la?", "What do you sing with?"], "l": ["Mouth", "Ears"], "r": 0},
+  {"t": "toca", "f": ["Currucucú! Quen fai así?", "¡Currucucú! ¿Quién hace así?", "Coo, coo! Who says that?"], "l": ["Fish", "Coo coo"], "r": 1},
+  {"t": "conta", "f": ["Ooooh! Toca a boca", "¡Ooooh! Toca la boca", "Oooh! Touch the mouth."], "l": ["Mouth"], "n": 1},
+  {"t": "destapa", "f": ["Shhh... agora, un sorriso!", "Shhh... ¡ahora, una sonrisa!", "Shhh... and now a smile!"], "l": ["Shh", "Smiley face"]},
+  {"t": "fai", "f": ["Agora, cantádevos por quendas!", "¡Ahora, cantad por turnos!", "Now take turns singing!"], "l": ["Sing"]}
+ ],
+ "dous_ollos_unha_boca": [
+  {"t": "rasca", "f": ["Frega! Aparece unha cara", "¡Frota! Aparece una cara", "Rub, rub! Here is a face!"], "l": ["Face"]},
+  {"t": "toca", "f": ["Onde hai dous?", "¿Dónde hay dos?", "Where can you see two?"], "l": ["Mouth", "Eyes"], "r": 1},
+  {"t": "conta", "f": ["Cantas bocas hai? Toca!", "¿Cuántas bocas hay? ¡Toca!", "How many mouths? Touch!"], "l": ["Mouth"], "n": 1},
+  {"t": "toca", "f": ["Cóxegas! Onde está a boca?", "¡Cosquillas! ¿Dónde está la boca?", "Tickle! Where is the mouth?"], "l": ["Mouth", "Nose"], "r": 0},
+  {"t": "pinta", "f": ["Pinta a cara máis alegre!", "¡Pinta la cara más alegre!", "Paint the happiest face!"], "l": ["Smiley face"]},
+  {"t": "fai", "f": ["Agora, un pano suave pola cara!", "¡Ahora, un paño suave por la cara!", "Now wipe your face gently!"], "l": ["Face cloth"]}
+ ],
+ "bos_dias_luz": [
+  {"t": "traza", "f": ["Arriba, sol! Súbeo polo ceo", "¡Arriba, sol! Súbelo por el cielo", "Up you go, sun!"], "l": ["Sun", "Window"], "figura": "arco"},
+  {"t": "toca", "f": ["Que brilla pola mañá?", "¿Qué brilla por la mañana?", "What shines in the morning?"], "l": ["Sun", "Moon"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Que se ve?", "¡Frota! ¿Qué se ve?", "Rub! What can you see?"], "l": ["Window"]},
+  {"t": "destapa", "f": ["Bos días! Quen esperta contigo?", "¡Buenos días! ¿Quién despierta contigo?", "Good morning! Who wakes with you?"], "l": ["Bird", "Flower", "Teddy"]},
+  {"t": "toca", "f": ["A quen das unha aperta?", "¿A quién abrazas?", "Who gets a cuddle?"], "l": ["Spoon", "Teddy"], "r": 1},
+  {"t": "fai", "f": ["Agora, abride a cortina: bos días!", "¡Ahora, abrid la cortina: buenos días!", "Now open the curtains. Good morning!"], "l": ["Curtain"]}
+ ],
+ "a_pegada_mollada": [
+  {"t": "destapa", "f": ["Chof! Que está mollado?", "¡Chof! ¿Qué está mojado?", "Splash! What is wet?"], "l": ["Water", "Hands"]},
+  {"t": "toca", "f": ["Onde metes a man para mollala?", "¿Dónde metes la mano para mojarla?", "Where do you wet your hand?"], "l": ["Water", "Sock"], "r": 0},
+  {"t": "rasca", "f": ["Frega! Que marca é esta?", "¡Frota! ¿Qué marca es esta?", "Rub! What mark is this?"], "l": ["Handprint"]},
+  {"t": "toca", "f": ["Con que a secas?", "¿Con qué la secas?", "What dries your hand?"], "l": ["Spoon", "Towel"], "r": 1},
+  {"t": "pinta", "f": ["Pinta pegadas coa man!", "¡Pinta huellas con la mano!", "Paint lots of hand prints!"], "l": ["Handprint"]},
+  {"t": "fai", "f": ["Agora, unha man mollada no chan!", "¡Ahora, una mano mojada en el suelo!", "Now make a wet handprint!"], "l": ["Water"]}
+ ]
+}

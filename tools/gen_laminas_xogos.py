@@ -190,6 +190,49 @@ def muino():
 
 
 # nombre inglés: (clave, gl, es, dibujo, qué se ve)
+def sombra_man():
+    """La sombra enorme de una mano en la pared, con su lámpara al lado."""
+    o = fondo("#fde68a") + suelo(88, MESA, MESAB)
+    o.append(F("M46 74 L104 2 L160 0 L160 88 Z", "#fef9c3"))
+    s = "#78716c"
+    o.append(R(86, 44, 42, 40, 14, s))
+    for x, y in ((91, 20), (101, 12), (111, 14), (121, 22)):
+        o.append(L(f"M{x + 1} 54 L{x} {y}", s, 9.5))
+    o.append(L("M90 66 L72 48", s, 10))
+    o += [R(18, 78, 26, 7, 3, "#475569"), L("M31 78 L31 66", "#475569", 4),
+          F("M18 50 L42 58 L38 74 L16 68 Z", "#ef4444", "#7f1d1d", 2.5), E(42, 66, 4, 8, "#fef08a", "#ca8a04", 2)]
+    return o
+
+
+def cara_bebe(x, y, r):
+    return [E(x, y, r, r, "#f8c9a0", "#7c4a21", 2.5), L(f"M{x - 3} {y - r + 1} Q{x} {y - r - 7} {x + 5} {y - r - 3}", "#7c4a21", 2.5),
+            E(x - r * .36, y - 1, 2.3, 2.8, "#1f2937"), E(x + r * .36, y - 1, 2.3, 2.8, "#1f2937"),
+            E(x - r * .6, y + r * .32, 3, 2, "#fb7185"), E(x + r * .6, y + r * .32, 3, 2, "#fb7185"),
+            L(f"M{x - r * .32:g} {y + r * .36:g} Q{x} {y + r * .72:g} {x + r * .32:g} {y + r * .36:g}", "#9f1239", 2.5)]
+
+
+def bebe_espello():
+    o = fondo("#fce7f3") + suelo(88, MESA, MESAB)
+    o += [E(80, 46, 42, 43, "#f59e0b", "#92400e", 3), E(80, 46, 34, 35, "#cffafe", "#92400e", 2)]
+    o.append(F("M62 81 C62 66 70 62 80 62 C90 62 98 66 98 81 Q80 88 62 81 Z", "#a3e635", "#3f6212", 2.5))
+    o += cara_bebe(80, 44, 20)
+    o += [L("M53 28 L61 20", "#ffffff", 3), L("M54 36 L67 22", "#ffffff", 2.5)]
+    return o
+
+
+def peixe_vento():
+    """El pez de papel que vuela colgado de un palo, como los de Japón."""
+    o = fondo(CEO) + suelo(90, "#86c96b", "#3f7d2c")
+    o += [L("M22 92 L22 8", "#92400e", 5), E(22, 8, 5, 5, "#facc15", "#a16207", 2), L("M22 22 L40 26 M22 48 L40 44", "#475569", 2)]
+    o.append(F("M40 20 C66 10 92 20 116 26 L146 14 L138 36 L146 58 L116 46 C92 54 66 60 40 50 Z", "#ef4444", "#7f1d1d", 3))
+    o.append(E(40, 35, 5, 15, "#fff7ed", "#7f1d1d", 2.5))
+    o += [E(57, 30, 6, 6, "#ffffff", "#1f2937", 2), E(58, 30, 2.6, 2.6, "#1f2937")]
+    for x in (74, 90, 106):
+        o.append(L(f"M{x} 22 Q{x + 9} 35 {x} 49", "#fecaca", 3.5))
+    o += [L("M60 74 Q74 68 88 74 T116 74", "#38bdf8", 3), L("M96 84 Q108 79 120 84 T144 83", "#38bdf8", 3)]
+    return o
+
+
 DEBUXOS = {
     "Cave painting": ("pal_xogo_pintura_cova", "Pintura da cova", "Pintura de la cueva", pintura_cova, "Un bisonte rojo y una mano pintados en la pared de una cueva."),
     "Crescent moon": ("pal_xogo_lua_crecente", "Lúa crecente", "Luna creciente", lua_crecente, "La luna fina, con forma de uña, en la noche."),
@@ -204,6 +247,9 @@ DEBUXOS = {
     "Old windmill": ("pal_xogo_muino", "Muíño", "Molino", muino, "Un molino de viento con sus cuatro aspas."),
     "Lynx": ("pal_xogo_lince", "Lince", "Lince", lince, "La cara de un lince con sus pinceles negros en las orejas."),
     "Bone flute": ("pal_xogo_frauta_oso", "Frauta de óso", "Flauta de hueso", frauta_oso, "Una flauta hecha con un hueso, con cinco agujeros."),
+    "Hand shadow": ("pal_xogo_sombra_man", "Sombra da man", "Sombra de la mano", sombra_man, "La sombra enorme de una mano en la pared, junto a una lámpara."),
+    "Baby in the mirror": ("pal_xogo_bebe_espello", "Bebé no espello", "Bebé en el espejo", bebe_espello, "Un bebé que sonríe dentro de un espejo."),
+    "Fish kite": ("pal_xogo_peixe_vento", "Peixe ao vento", "Pez al viento", peixe_vento, "Un pez de papel rojo que vuela atado a un palo."),
     "Knot": ("pal_xogo_no", "Nó", "Nudo", no, "Una cuerda roja con un nudo en el medio."),
 }
 
