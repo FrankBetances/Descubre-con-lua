@@ -1196,6 +1196,59 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261227-6 · Investigación: cómo guiar a madres, padres y abuelos sin formación para que entiendan cada módulo y su papel
+
+Estado: abierta
+> (27/12/2026) «Actua en modo orquestador, opus es auditor y director y sonnet trabaja:
+>
+> Actúa como investigador senior en educación infantil (0-6 años), adquisición temprana de segundas lenguas (L2) en el hogar, alfabetización científica temprana (STEAM) y diseño instruccional para aplicaciones móviles dirigidas a familias (*parent-facing mHealth / EdTech*).
+>
+> Realiza una revisión bibliográfica estructurada (priorizando revisiones sistemáticas, metaanálisis, ensayos controlados y estudios de diseño centrado en el usuario publicados entre 2018 y 2026, junto con marcos teóricos consolidados) en inglés y español sobre **cómo guiar a madres, padres y abuelos sin conocimientos previos de pedagogía ni didáctica (y que muchas veces tampoco dominan el inglés) para que comprendan la dinámica y ejecuten con eficacia actividades educativas con niños de 0 a 6 años en casa**.
+>
+> ### Contexto exacto de la aplicación ("Descubre con Lúa")
+> Es una aplicación educativa móvil (sin conexión y sin pantalla para el niño: el adulto sostiene el móvil como guion y juega cara a cara con objetos reales y gestos) estructurada en los siguientes módulos y dinámicas:
+> 1. **Organizador semanal ("Rueda / camino de la semana" de 5 días + domingo):**
+>    - *Lunes:* presentar 2-4 palabras nuevas en inglés con audio nativo, versión lenta y gesto asociado.
+>    - *Martes:* reto de transferir una palabra a una rutina diaria (baño, comida, coche, vestirse, dormir, parque).
+>    - *Miércoles:* introducir la frase de la semana dentro del experimento científico del mes.
+>    - *Jueves:* realizar un paso práctico del experimento STEAM con materiales de casa.
+>    - *Viernes:* lectura dialógica del cuento semanal que integra el vocabulario.
+>    - *Domingo:* repaso rápido de 3 palabras ("Lúa pregunta") + repetición espaciada diaria ("Vuelven hoy").
+> 2. **Juego inicial de nivelación (5-8 min, 6 pasos):** el adulto pide acciones al niño para situar el punto de partida sin que sea un examen.
+> 3. **Módulo de Estimulación del Lenguaje y Pensamiento STEAM:** organiza cada mes alrededor de un fenómeno sorprendente (*¿flota o se hunde?*, sombras, mezclas) con 4 caminos (Imitación, Comunicación expresiva, Comunicación receptiva y Juego simbólico) y una secuencia de pensamiento (*esperar en silencio → asombro → predecir, probar, comparar y explicar*).
+> 4. **Registro observacional en 10 segundos:** al acabar, el adulto marca para cada palabra *«Aún no»*, *«La entiende»* o *«La dice»* para que el algoritmo ajuste la dificultad el lunes siguiente.
+>
+> ### Problema detectado en pruebas reales con familias
+> A los padres les gusta la propuesta y la estética, pero les cuesta entender:
+> - **La lógica de cada módulo** (para qué sirve cada tipo de actividad y por qué cada día de la rueda semanal propone una dinámica distinta).
+> - **Su papel exacto en cada momento** (qué decir, cómo usar el gesto, cuánto silencio esperar antes de ayudar, cómo hacer preguntas abiertas en el experimento o el cuento sin convertirlo en un interrogatorio).
+> - **El sentido de la evaluación observacional** (tienden a ver *«Aún no»* como un fracaso del niño o a forzar la repetición oral prematura en lugar de respetar el periodo silencioso de comprensión).
+>
+> ### Preguntas de investigación que debes responder con evidencia
+> 1. **Andamiaje en el punto de uso (*Just-in-Time Scaffolding* vs. guías teóricas separadas):** ¿Qué demuestra la evidencia sobre sustituir secciones teóricas aparte (donde se explican conceptos como *parentese*, *recast*, habla paralela o tiempo de espera) por micro-instrucciones integradas en la misma pantalla de acción (p. ej., guiones literales de 1 frase, iconos de acción adulto/niño, ejemplos "di esto / evita esto" en menos de 10 segundos)?
+> 2. **Capacitación de padres legos en L2 y lenguaje temprano (*Caregiver Enactment & Fidelity*):** ¿Qué técnicas instruccionales (modelado breve en audio/animación, gestos icónicos, guiones de lectura dialógica tipo *PEER/CROWD*, estructura *Primero hazlo tú - Luego espera - Luego nombra*) logran mayor adherencia y calidad de interacción en familias sin formación pedagógica ni fluidez en inglés?
+> 3. **Comprensión de metáforas visuales de planificación semanal ("Rueda de la semana"):** ¿Qué evidencia existe en diseño de interfaces educativas y hábitos familiares sobre organizadores circulares o secuenciales de 5-7 días para que el usuario entienda de un vistazo (a) qué toca hoy, (b) por qué cada día tiene un rol distinto (exposición → rutina → experimento → cuento) y (c) cómo evitar el abandono si se salta un día?
+> 4. **Educación científica temprana (STEAM) y juego guiado en el hogar:** ¿Cómo traducir el ciclo indagatorio (*predecir-probar-explicar*) y el juego simbólico en consignas ultracortas para padres no docentes con niños de 0-3 y 3-6 años?
+> 5. **Reencuadre de la evaluación observacional del adulto:** ¿Qué estrategias de diseño y microcopy reducen el sesgo de deseabilidad social de los padres para que registren con naturalidad que el niño *«aún no dice»* una palabra, entendiendo el valor del periodo silencioso en L2?
+>
+> ### Requisitos estrictos de calidad y formato de entrega
+> - **Rigor documental:** Cita exclusivamente estudios reales y verificables indicando autores, año, revista y **DOI o PMID**. Si un dato o cifra no tiene fuente primaria verificable, decláralo explícitamente. No inventes referencias.
+> - **Idioma de búsqueda:** Ejecuta búsquedas en inglés (*parent-mediated language learning*, *just-in-time parent scaffolding*, *dialogic reading parent training*, *early childhood STEAM family engagement*, *mHealth caregiver onboarding*, *cognitive load theory mobile learning*, *silent period L2 parent expectations*) y redacta toda la respuesta en español.
+> - **Estructura obligatoria de la respuesta:**
+>   1. **Síntesis de la evidencia** organizada por las 5 preguntas de investigación.
+>   2. **Tabla de estudios clave** (`Autor y Año | Población y Contexto | Mecanismo pedagógico/UX probado | Resultado medido | DOI o PMID`).
+>   3. **Reglas de rediseño accionables para "Descubre con Lúa":**
+>      - Cómo hacer autoexplicativa la **Rueda de la Semana** (qué debe ver el padre antes de tocar un día y al entrar en él).
+>      - Plantilla universal de pantalla de ejercicio en **3 bloques visuales** (`1. Qué haces tú` · `2. Qué esperas del niño` · `3. Cómo respondes`), aplicada con ejemplos concretos a: (a) Palabras con gesto, (b) Experimento STEAM, (c) Cuento en diálogo y (d) Registro *Aún no / La entiende / La dice*.
+>   4. **Límites y vacíos de la evidencia (*gaps*):** Qué decisiones conviene validar mediante test A/B o pruebas de usabilidad observacional con familias reales.»
+Fuente: ninguna: contenido nuevo; los estudios se buscan en PubMed, Consensus y la web, y cada uno se comprueba en su ficha. De la app se leen lib/features/familias/widgets/learn_duolingo.dart (la rueda), lib/features/criancas/marcar_palabras_screen.dart (el registro) y lib/features/criancas/proba_entrada_screen.dart (la nivelación). Es una investigación: no toca la app.
+
+- [x] La respuesta contesta a las cinco preguntas con estudios y dice qué no está demostrado · evidencia: apartado 1 de docs/INVESTIGACION_GUIA_FAMILIAS.md, con lo no demostrado en «De la orden, qué falta» y en el apartado 4
+- [x] Cada estudio citado lleva autores, año, revista y DOI o PMID, comprobado en su ficha · evidencia: apartado 2 de docs/INVESTIGACION_GUIA_FAMILIAS.md, con 50 estudios enlazados; las fichas con PMID, vistas en PubMed, y el resto, por búsqueda web o en Consensus. Un metaanálisis (Steingut, Patall y Trimble, 2017) va en el texto con revista y páginas y declara que su DOI no se pudo confirmar
+- [x] Lleva la tabla de estudios clave con las cinco columnas pedidas · evidencia: tabla del apartado 2 de docs/INVESTIGACION_GUIA_FAMILIAS.md
+- [x] Lleva las reglas de la rueda (antes de tocar un día y al entrar) y la plantilla de tres bloques con los cuatro ejemplos · evidencia: apartado 3 de docs/INVESTIGACION_GUIA_FAMILIAS.md: la rueda antes de tocar, la rueda al entrar y los ejemplos a, b, c y d
+- [x] Lleva los vacíos de la evidencia y qué probar con familias · evidencia: apartado 4 de docs/INVESTIGACION_GUIA_FAMILIAS.md
+
 ## O-20261227-5 · En Aprender jugando, tocar dos veces dice el significado
 
 > (27/12/2026) «es una barbaridad, y hay un bug, en la nuevo modulo de aprender jugando cuando le toco dos veces no dice nada, y deberia decir el significado en idioma que este la app, ya sea español o gallego»
