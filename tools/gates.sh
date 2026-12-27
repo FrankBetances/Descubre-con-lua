@@ -127,6 +127,9 @@ run_gate "every age has its 80 activities, trilingual and safe (O-20261226-2)" \
   python3 tools/check_actividades.py
 run_gate "activities check: self test" python3 tools/check_actividades.py --autotest
 run_gate "activities come from their sources" python3 tools/gen_actividades.py --check
+# O-20261227-1: las 400 se juegan: dibujos, preguntas con tarjetas y frase corta.
+run_gate "every activity is a game" python3 tools/gen_xogos.py
+run_gate "game shapes come from their source" python3 tools/gen_figuras.py --check
 run_gate "no system emoji used as iconography" python3 tools/check_no_emoji.py
 # O-20261224-1: cada acierto se celebra; sin rojo, sin recuento y sin bloquear.
 run_gate "every tap question celebrates and never punishes (O-20261224-1)" \

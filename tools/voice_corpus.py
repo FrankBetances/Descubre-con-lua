@@ -201,6 +201,11 @@ def estilo_ingles(text: str, para_neno: bool = False) -> str:
     return "slow"
 
 
+# Los de `numerosEn` en lib/features/aprender/xogos/vista_xogo.dart.
+NUMEROS_XOGO = ["one", "two", "three", "four", "five", "six",
+                "seven", "eight", "nine", "ten", "eleven", "twelve"]
+
+
 def _one_neno(text: str, source: str, seen: dict[str, Locution]) -> None:
     """Frase o palabra inglesa para el niño (P9.1, stepLines de Valeria):
     - palabra suelta -> `slow` (1.6), como hoy;
@@ -463,6 +468,15 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
             if guion.get("en"):
                 texto = str(guion["en"])
                 _one(texto, "en", estilo_ingles(texto), ref, seen)
+            # O-20261227-1: en el juego suenan la frase de cada pantalla y los
+            # números de contar. El nombre de cada dibujo ya está grabado: lo
+            # comprueba tools/gen_xogos.py.
+            for i, paso in enumerate(act.get("xogo") or [], 1):
+                ref = f"actividades/{act.get('id', '?')}/xogo/{i}"
+                voces = [paso["frase"]["en"]]
+                voces += NUMEROS_XOGO[:paso.get("numero") or 0]
+                for texto in voces:
+                    _one(texto, "en", estilo_ingles(texto, para_neno=True), ref, seen)
 
     # La formación previa: lo que docente y familia leen ANTES de usar la app.
     # Es prosa de adulto, igual que las cápsulas, y se lee muchas veces con las

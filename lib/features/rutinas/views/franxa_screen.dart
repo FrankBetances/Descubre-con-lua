@@ -15,7 +15,10 @@ import '../../../core/widgets/cabecera.dart';
 import '../../../core/widgets/celebracion_xuntos.dart';
 import '../../../data/models/actividad_model.dart';
 import '../../criancas/criancas_store.dart';
-import '../widgets/actividade_card.dart';
+import '../../aprender/materias.dart';
+import '../../aprender/views/xogar_actividade.dart';
+import '../../aprender/widgets/tarxeta_actividade.dart';
+import '../widgets/actividade_card.dart' show caixaActividade;
 import '../widgets/visual_ability_rating_scale.dart';
 
 /// Cómo se llama cada momento del día.
@@ -151,6 +154,9 @@ class _FranxaScreenState extends State<FranxaScreen> {
     });
   }
 
+  LocalizedString _materia(Actividad a) =>
+      materias.firstWhere((m) => m.area == a.area).nome;
+
   String _descuberta(AppLanguage lang) {
     final feito = widget.actividades.isNotEmpty
         ? widget.actividades.first.actividad.titulo.resolve(lang)
@@ -186,11 +192,23 @@ class _FranxaScreenState extends State<FranxaScreen> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               for (final a in widget.actividades) ...[
-                ActividadeCard(
+                // O-20261227-1: se juega como un día de la rueda; lo escrito
+                // para la persona adulta queda dentro, a un toque.
+                TarxetaActividade(
                   actividade: a.actividad,
-                  variacion: a.variacion,
                   language: lang,
-                  audioService: widget.audioService,
+                  rotulo: a.variacion
+                      ? (gl ? 'Volvemos xogar' : 'Volvemos a jugar')
+                      : _materia(a.actividad).resolve(lang),
+                  grande: true,
+                  onTap: () => abrirActividade(
+                    context,
+                    titulo: _materia(a.actividad),
+                    actividade: a.actividad,
+                    variacion: a.variacion,
+                    language: lang,
+                    audioService: widget.audioService,
+                  ),
                 ),
                 const SizedBox(height: 12),
               ],

@@ -11,12 +11,15 @@ import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
 import 'package:descubre_con_lua/data/models/actividad_model.dart';
 import 'package:descubre_con_lua/data/models/lectura_model.dart';
+import 'package:descubre_con_lua/data/models/xogo_model.dart';
 import 'package:descubre_con_lua/features/aprender/materias.dart';
 import 'package:descubre_con_lua/features/aprender/views/actividade_screen.dart';
 import 'package:descubre_con_lua/features/aprender/views/aprender_xogando_screen.dart';
 import 'package:descubre_con_lua/features/aprender/views/materia_screen.dart';
+import 'package:descubre_con_lua/features/aprender/views/xogar_actividade.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/familias/portal_familias_screen.dart';
+import 'package:descubre_con_lua/features/familias/widgets/learn_duolingo.dart';
 import 'package:descubre_con_lua/features/lectura/views/aprender_a_ler_screen.dart';
 
 import '../../helpers/pasarela.dart';
@@ -80,6 +83,25 @@ CatalogoActividades catalogoDeProba(String curso) {
               ...t('Retomar $area $mes'),
             },
             if (curso == 'curso_0_2') 'edad_meses': [4, 12],
+            'xogo': [
+              for (final (tipo, frase) in const [
+                ('toca', 'Que tarxeta é'),
+                ('fai', 'Agora na casa'),
+              ])
+                {
+                  'tipo': tipo,
+                  'frase': {
+                    'gl': '$frase gl $mes',
+                    'es': '$frase es $mes',
+                    'en': 'Touch the leaf',
+                  },
+                  'laminas': [
+                    for (final l in ['folla', if (tipo == 'toca') 'pal_moon'])
+                      {'clave': l, 'en': 'Leaf', 'gl': 'Folla', 'es': 'Hoja'},
+                  ],
+                  if (tipo == 'toca') 'resposta': 0,
+                },
+            ],
           },
     ],
   });
@@ -142,9 +164,19 @@ void main() {
     addTearDown(t.platformDispatcher.clearTextScaleFactorTestValue);
   }
 
-  /// La actividad abierta, entera, con su inglés y su vuelta.
+  /// La actividad abierta: se juega, y en el libro está entera, con su
+  /// inglés y su vuelta.
   Future<void> probarActividade(
       WidgetTester t, Actividad a, AppLanguage lang) async {
+    expect(find.byType(LeccionDuolingoScreen), findsOneWidget);
+    expect(find.text(a.xogo.first.frase.resolve(lang)), findsOneWidget);
+    await tocar(t, chave('xogo_toca_0'));
+    expect(chave('xogo_toca_acerto'), findsOneWidget);
+    await tocar(t, chave('leccion_continuar'));
+    expect(find.text(a.xogo.last.frase.resolve(lang)), findsOneWidget);
+    await tocar(t, chave('leccion_continuar'));
+    aVista(t, chave('leccion_fin'));
+    await tocar(t, chave('leccion_adulto'));
     expect(find.byType(ActividadeScreen), findsOneWidget);
     aVista(t, chave('actividade_${a.id}'));
     void textos(AppLanguage l) {
@@ -179,6 +211,9 @@ void main() {
     await tocar(t, chave('actividade_volver_${a.id}'));
     textos(lang);
     expect(find.text(a.titulo.en), findsNothing);
+    await volver(t);
+    await t.tap(chave('leccion_pechar'));
+    await asentar(t);
   }
 
   for (final c in idades.keys) {
@@ -244,21 +279,25 @@ void main() {
               for (final x in meses)
                 if (x != agora.month) x
             ]);
+            // De izquierda a derecha y de arriba abajo.
             var antes = double.negativeInfinity;
             for (final a in orde) {
-              final y = t.getTopLeft(chave('materia_actividade_${a.id}')).dy;
-              expect(y, greaterThan(antes), reason: a.id);
-              antes = y;
+              final o = t.getTopLeft(chave('materia_actividade_${a.id}'));
+              final lugar = o.dy * 1000 + o.dx;
+              expect(lugar, greaterThan(antes), reason: a.id);
+              antes = lugar;
             }
 
             await tocar(t, destacada);
             await probarActividade(t, doMes, lang);
-            await volver(t);
 
             final outra = orde.last;
             await tocar(t, chave('materia_actividade_${outra.id}'));
-            await probarActividade(t, outra, lang);
-            await volver(t);
+            expect(find.byType(LeccionDuolingoScreen), findsOneWidget);
+            expect(find.text(outra.xogo.first.frase.resolve(lang)),
+                findsOneWidget);
+            await t.tap(chave('leccion_pechar'));
+            await asentar(t);
 
             if (m.area == 'lectura_fonologica') {
               await tocar(t, chave('materia_aprender_a_ler'));
@@ -398,42 +437,53 @@ void main() {
 
   group('con los catálogos reales', () {
     for (final c in idades.keys) {
-      testWidgets('$c: cada materia y cada actividad se abren', (t) async {
-        tamano(t, 1.6);
-        final catalogo = CatalogoActividades.fromJson(
-            json.decode(File(CatalogoActividades.ruta(c)).readAsStringSync())
-                as Map<String, dynamic>);
-        p.contenido.addActividades(c, catalogo);
-        for (final m in materias) {
-          for (final lang in AppLanguage.deInterfaz) {
+      for (final lang in AppLanguage.deInterfaz) {
+        testWidgets(
+            '$c (${lang.code}): las 80 se juegan pantalla a pantalla, con '
+            'letra grande y sin que nada se salga', (t) async {
+          tamano(t, 1.6);
+          final catalogo = CatalogoActividades.fromJson(
+              json.decode(File(CatalogoActividades.ruta(c)).readAsStringSync())
+                  as Map<String, dynamic>);
+          expect(catalogo.actividades, hasLength(80));
+          await t.runAsync(FigurasXogo.cargar);
+          for (final a in catalogo.actividades) {
+            expect(a.xogo, isNotEmpty, reason: a.id);
+            expect(a.lamina, isNotNull, reason: a.id);
             await t.pumpWidget(MaterialApp(
               key: UniqueKey(),
               theme: AppTheme.temaFamilias,
-              home: MateriaScreen(
-                materia: m,
-                repository: p.contenido,
-                cursoId: c,
-                mes: 10,
-                language: lang,
-                audioService: p.audio,
+              home: MediaQuery(
+                data: const MediaQueryData(
+                  size: Size(360, 740),
+                  textScaler: TextScaler.linear(1.6),
+                  disableAnimations: true,
+                ),
+                child: LeccionDuolingoScreen(
+                  pasos: pasosDaActividade(a, lang),
+                  language: lang,
+                  audioService: p.audio,
+                  semana: a.id,
+                  palabrasDaSemana: const [],
+                  onAdulto: () {},
+                ),
               ),
             ));
-            await asentar(t);
-            final daArea = catalogo.daArea(m.area);
-            if (daArea.isEmpty) {
-              expect(chave('materia_baleira'), findsOneWidget);
-            } else if (!daArea.any((a) => a.mes == 10)) {
-              expect(chave('materia_sen_mes'), findsOneWidget);
+            for (final x in a.xogo) {
+              await t.pump(const Duration(milliseconds: 50));
+              expect(find.text(x.frase.resolve(lang)), findsOneWidget,
+                  reason: a.id);
+              expect(chave('xogo_${x.tipo.name}'), findsOneWidget,
+                  reason: a.id);
+              expect(t.takeException(), isNull, reason: '${a.id} ${x.en}');
+              await t.tap(chave('leccion_continuar'));
+              await t.pump();
             }
-            for (final a in daArea) {
-              await tocar(t, chave('materia_actividade_${a.id}'));
-              await probarActividade(t, a, lang);
-              await volver(t);
-            }
-            expect(t.takeException(), isNull);
+            await t.pump(const Duration(milliseconds: 50));
+            expect(chave('leccion_fin'), findsOneWidget, reason: a.id);
           }
-        }
-      });
+        });
+      }
     }
   });
 }

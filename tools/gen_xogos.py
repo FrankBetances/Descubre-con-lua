@@ -10,6 +10,7 @@ Fuente: tools/xogos/<curso>/<mes>.json, {slug: [paso, …]}. Cada paso:
   figura  traza y une: de tools/gen_figuras.py
 
     python3 tools/gen_xogos.py --busca moon       # dibujos con esa palabra
+    python3 tools/gen_xogos.py --datos curso_2_3 9  # las actividades del mes
     python3 tools/gen_xogos.py --mes curso_2_3 9  # revisa un mes
     python3 tools/gen_xogos.py                    # revisa todo
 """
@@ -87,9 +88,14 @@ def fuente(curso: str, mes: int) -> dict:
     return leer(r) if r.exists() else {}
 
 
+@functools.lru_cache(None)
+def con_voz() -> set[str]:
+    return {e["text"].lower() for e in leer(RAIZ / "voice-corpus.json")["corpus"] if e["lang"] == "en"}
+
+
 def lamina(en: str, curso: str, donde: str) -> dict:
     d = dibujos().get(en.lower())
-    if d is None:
+    if d is None or d["en"].lower() not in con_voz():
         raise SystemExit(f"FALLO: {donde}: «{en}» no tiene dibujo con voz")
     gl, es = d["sig"].get(curso) or next(iter(d["sig"].values()))
     return {"clave": d["clave"], "en": d["en"], "gl": gl, "es": es}
@@ -193,6 +199,11 @@ def main() -> int:
                         re.search(rf"\b{re.escape(b.lower())}", x.lower()) for v in d["sig"].values() for x in v):
                     gl, es = next(iter(d["sig"].values()))
                     print(f"{d['en']} | {gl} | {es} | {d['que'][:110]}")
+        return 0
+    if args[:1] == ["--datos"]:
+        for a in leer(RAIZ / "tools/actividades" / args[1] / f"{args[2]}.json"):
+            print(f"\n{a['slug']} · {a['area']} · palabras: {', '.join(a['palabras'])}\n  {' / '.join(a['titulo'])}"
+                  f"\n  Hace: {a['accion'][1]}\n  Por qué: {a['porque'][1]}\n  Para: {'; '.join(m[1] for m in a['materiales'])}")
         return 0
     if args[:1] == ["--mes"]:
         print(f"OK: {args[1]}/{args[2]}, {revisar(args[1], int(args[2]))} juegos.")

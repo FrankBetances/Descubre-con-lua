@@ -10,6 +10,8 @@ import 'package:descubre_con_lua/core/localization/app_language.dart';
 import 'package:descubre_con_lua/core/theme/app_theme.dart';
 import 'package:descubre_con_lua/core/widgets/celebracion_xuntos.dart';
 import 'package:descubre_con_lua/data/models/actividad_model.dart';
+import 'package:descubre_con_lua/features/aprender/xogos/vista_xogo.dart';
+import 'package:descubre_con_lua/features/familias/widgets/learn_duolingo.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/familias/portal_familias_screen.dart';
 import 'package:descubre_con_lua/features/rutinas/views/franxa_screen.dart';
@@ -151,7 +153,8 @@ void main() {
           final vista = t.getRect(chave('franxa_list'));
           final primeiro = ecra.actividades.isEmpty
               ? palabras().first
-              : chave('actividade_${ecra.actividades.first.actividad.id}');
+              : chave(
+                  'materia_actividade_${ecra.actividades.first.actividad.id}');
           final r = t.getRect(primeiro);
           expect(r.top, greaterThanOrEqualTo(vista.top - 1));
           expect(r.top, lessThan(vista.bottom));
@@ -161,6 +164,15 @@ void main() {
           for (final a in ecra.actividades) {
             final act = a.actividad;
             expect(find.text(act.titulo.resolve(lang)), findsOneWidget);
+            // O-20261227-1: al tocarla se juega, con dibujos y sin hojas de
+            // texto; lo de la persona adulta, en el libro de arriba.
+            await tocar(t, chave('materia_actividade_${act.id}'));
+            expect(find.byType(LeccionDuolingoScreen), findsOneWidget);
+            expect(
+                find.text(act.xogo.first.frase.resolve(lang)), findsOneWidget);
+            expect(find.byType(VistaXogo), findsOneWidget);
+            await t.tap(chave('leccion_adulto'));
+            await asentar(t);
             expect(find.text(act.guionAdulto.resolve(lang)), findsOneWidget);
             expect(find.text(act.porQuePasa.resolve(lang)), findsOneWidget);
             // Lo que se le dice se escucha: el altavoz se ve, no solo existe.
@@ -180,6 +192,11 @@ void main() {
             await asentar(t);
             expect(find.text(act.titulo.resolve(lang)), findsOneWidget);
             expect(find.text(act.titulo.en), findsNothing);
+            await t.tap(chave('boton_atras').last);
+            await asentar(t);
+            await t.tap(chave('leccion_pechar'));
+            await asentar(t);
+            expect(find.byType(FranxaScreen), findsOneWidget);
           }
 
           if (f == Franxa.comida) {

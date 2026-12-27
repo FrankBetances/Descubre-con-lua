@@ -18,8 +18,8 @@ import 'xogos_debuxo.dart';
 
 /// Las palabras de contar, todas con voz.
 const numerosEn = [
-  'One', 'Two', 'Three', 'Four', 'Five', 'Six', //
-  'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve',
+  'one', 'two', 'three', 'four', 'five', 'six', //
+  'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
 ];
 
 /// O-20261227-1: un paso de juego dentro de la lección: el juego, su frase en
