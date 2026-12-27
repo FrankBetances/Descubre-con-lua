@@ -61,7 +61,7 @@
  "entroido_de_animais": [
   {"t": "destapa", "f": ["Que poñemos no Entroido?", "¿Qué nos ponemos en Carnaval?", "What do we wear for Carnival?"], "l": ["Face mask", "Animal ears", "Animal tail"]},
   {"t": "toca", "f": ["Grrr! Quen ruxe moi forte?", "¡Grrr! ¿Quién ruge muy fuerte?", "Grrr! Who roars loudly?"], "l": ["Lion", "Rabbit", "Fish"], "r": 0},
-  {"t": "toca", "f": ["Que pos na cabeza?", "¿Qué te pones en la cabeza?", "What goes on your head?"], "l": ["Animal tail", "Animal ears", "Shoe"], "r": 1},
+  {"t": "toca", "f": ["Que pos na cabeza?", "¿Qué te pones en la cabeza?", "What can your head wear today?"], "l": ["Animal tail", "Animal ears", "Shoe"], "r": 1},
   {"t": "clasifica", "f": ["Soa forte ou suave?", "¿Suena fuerte o suave?", "Is it loud or soft?"], "l": ["Drum", "Feather", "Lion", "Butterfly"], "c": ["Loud", "Quiet"], "v": [0, 1, 0, 1]},
   {"t": "traza", "f": ["Desfila polo camiño!", "¡Desfila por el camino!", "March along the path!"], "l": ["Lion"], "figura": "camino"},
   {"t": "fai", "f": ["Agora, desfile de animais!", "¡Ahora, desfile de animales!", "Now have an animal parade!"], "l": ["Parade"]}

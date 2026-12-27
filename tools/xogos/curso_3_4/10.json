@@ -9,17 +9,17 @@
   {"t": "fai", "f": ["Agora, dobrádevos diante do espello!", "¡Ahora, dobladlo todo ante el espejo!", "Now bend away at the mirror!"], "l": ["Mirror"]}
  ],
  "pisotons_de_rima": [
-  {"t": "destapa", "f": ["Escoita como rematan!", "¡Escucha cómo acaban!", "Listen to these three words!"], "l": ["Cat", "Duck", "Train"]},
+  {"t": "destapa", "f": ["Escoita como rematan!", "¡Escucha cómo acaban!", "Listen to how these words end!"], "l": ["Cat", "Duck", "Train"]},
   {"t": "toca", "f": ["Cal rima con gato?", "¿Cuál rima con gato?", "Listen! Which one matches?"], "l": ["Train", "Duck", "Cup"], "r": 1},
   {"t": "parella", "f": ["Xunta as que rematan igual", "Junta las que acaban igual", "Listen, then match them!"], "l": ["Cat", "Duck", "Lemon", "Melon"]},
   {"t": "clasifica", "f": ["Remata como gato ou como limón?", "¿Acaba como gato o como limón?", "Listen! Which basket?"], "l": ["Lorry", "Duck", "Melon", "Heart"], "c": ["Cat", "Lemon"], "v": [1, 0, 1, 1]},
-  {"t": "toca", "f": ["Cal non rima?", "¿Cuál no rima?", "Listen! Which is the odd one out?"], "l": ["Melon", "Lorry", "Train"], "r": 2},
+  {"t": "toca", "f": ["Cal non rima?", "¿Cuál no rima?", "Listen! Which one does not rhyme?"], "l": ["Melon", "Lorry", "Train"], "r": 2},
   {"t": "fai", "f": ["Agora, pisotón se rima!", "¡Ahora, pisotón si rima!", "Now stamp when they rhyme!"], "l": ["Stamp feet"]}
  ],
  "a_caixa_do_segredo": [
   {"t": "rasca", "f": ["Frota: que hai na caixa?", "Frota: ¿qué hay en la caja?", "Rub! What is in the box?"], "l": ["Sponge"]},
   {"t": "toca", "f": ["Con que tocas sen mirar?", "¿Con qué tocas sin mirar?", "What can feel without looking?"], "l": ["Hands", "Nose", "Ears"], "r": 0},
-  {"t": "clasifica", "f": ["Brando ou duro?", "¿Blando o duro?", "Is it soft or hard?"], "l": ["Cushion", "Stone", "Teddy", "Wood"], "c": ["Cotton", "Hard"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Brando ou duro?", "¿Blando o duro?", "Would it feel soft or hard?"], "l": ["Cushion", "Stone", "Teddy", "Wood"], "c": ["Cotton", "Hard"], "v": [0, 1, 0, 1]},
   {"t": "toca", "f": ["Ai, pica! Quen é?", "¡Ay, pincha! ¿Quién es?", "Ouch, prickly! Who is it?"], "l": ["Teddy", "Sponge", "Hedgehog"], "r": 2},
   {"t": "ordena", "f": ["Primeiro tocas, pensas e miras", "Primero tocas, piensas y miras", "First feel, then think, then look"], "l": ["Hands", "Think hard", "Eyes"]},
   {"t": "fai", "f": ["Agora, a man na caixa misteriosa!", "¡Ahora, la mano en la caja misteriosa!", "Now put a hand in the mystery box!"], "l": ["Box"]}
@@ -62,7 +62,7 @@
   {"t": "destapa", "f": ["Que ten unha festa de baile?", "¿Qué tiene una fiesta de baile?", "What makes a dance party?"], "l": ["Drum", "Song", "Dance"]},
   {"t": "parella", "f": ["Con que se fai?", "¿Con qué se hace?", "What do you do it with?"], "l": ["Clap", "Hands", "Stamp feet", "Feet"]},
   {"t": "toca", "f": ["Cal dá a volta enteira?", "¿Cuál da la vuelta entera?", "Which one turns right round?"], "l": ["Sit", "Turn around", "Sleep"], "r": 1},
-  {"t": "clasifica", "f": ["É das mans ou dos pés?", "¿Es de las manos o de los pies?", "For hands or for feet?"], "l": ["Gloves", "Boots", "Clap", "Stamp feet"], "c": ["Hands", "Feet"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["É das mans ou dos pés?", "¿Es de las manos o de los pies?", "Hands or feet: which use it?"], "l": ["Gloves", "Boots", "Clap", "Stamp feet"], "c": ["Hands", "Feet"], "v": [0, 1, 0, 1]},
   {"t": "toca", "f": ["Quen che pode ensinar un baile antigo?", "¿Quién te enseña un baile antiguo?", "Who can teach you an old dance?"], "l": ["Grandma", "Fish", "Chair"], "r": 0},
   {"t": "fai", "f": ["Agora, palmas, pés e volta!", "¡Ahora, palmas, pies y vuelta!", "Now clap, stamp and turn!"], "l": ["Dance"]}
  ]

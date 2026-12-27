@@ -49,7 +49,7 @@
  "o_dia_que_non_quere_marchar": [
   {"t": "destapa", "f": ["Que facemos cando hai moito sol?", "¿Qué hacemos con tanto sol?", "What can we do with lots of sun?"], "l": ["Picnic", "Camp", "Frisbee"]},
   {"t": "toca", "f": ["Cando anoitece máis tarde?", "¿Cuándo anochece más tarde?", "When does it get dark later?"], "l": ["Snowman", "Beach"], "r": 1},
-  {"t": "clasifica", "f": ["De verán ou de inverno?", "¿De verano o de invierno?", "For summer or for winter?"], "l": ["Ice cream", "Scarf", "Sun hat", "Coat"], "c": ["Beach", "Snowman"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["De verán ou de inverno?", "¿De verano o de invierno?", "Does it belong to summer or winter?"], "l": ["Ice cream", "Scarf", "Sun hat", "Coat"], "c": ["Beach", "Snowman"], "v": [0, 1, 0, 1]},
   {"t": "traza", "f": ["Leva o sol: no verán vai alto", "Lleva el sol: en verano va alto", "Take the sun high across the sky!"], "l": ["Sun"], "figura": "arco"},
   {"t": "toca", "f": ["Que ilumina a laranxa no xogo?", "¿Qué alumbra la naranja en el juego?", "What lights up the orange in our game?"], "l": ["Cushion", "Torch", "Blanket"], "r": 1},
   {"t": "fai", "f": ["Agora, a laranxa e a lanterna!", "¡Ahora, la naranja y la linterna!", "Now shine your torch on an orange!"], "l": ["Torch"]}

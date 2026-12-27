@@ -40,7 +40,7 @@
   {"t": "une", "f": ["Une os puntos e busca!", "¡Une los puntos y busca!", "Join the dots and look!"], "l": ["Star"], "figura": "cometa"},
   {"t": "conta", "f": ["Titilan! Cantas estrelas?", "¡Titilan! ¿Cuántas estrellas?", "Twinkle! How many stars?"], "l": ["Star"], "n": 3},
   {"t": "toca", "f": ["De onde buscamos estrelas?", "¿Desde dónde buscamos estrellas?", "Where can we look for stars?"], "l": ["Window", "Box", "Bath"], "r": 0},
-  {"t": "destapa", "f": ["Que hai no ceo?", "¿Qué hay en el cielo?", "What is in the sky?"], "l": ["Moon", "Star", "Cloud"]},
+  {"t": "destapa", "f": ["Que hai no ceo?", "¿Qué hay en el cielo?", "Look up! What is hiding there?"], "l": ["Moon", "Star", "Cloud"]},
   {"t": "fai", "f": ["Agora, buscade a primeira estrela!", "¡Ahora, buscad la primera estrella!", "Now spot the first star!"], "l": ["Star"]}
  ],
  "o_tesouro_que_soa": [
@@ -54,9 +54,9 @@
  ],
  "auga_gorra_e_sombra": [
   {"t": "destapa", "f": ["Uf, que calor! Que hai?", "¡Uf, qué calor! ¿Qué hay?", "Phew, so hot! What helps?"], "l": ["Summer hat", "Water cup", "Tree"]},
-  {"t": "toca", "f": ["Que pos na cabeza?", "¿Qué te pones en la cabeza?", "What goes on your head?"], "l": ["Gloves", "Summer hat", "Boots"], "r": 1},
+  {"t": "toca", "f": ["Que pos na cabeza?", "¿Qué te pones en la cabeza?", "What gives your head some shade?"], "l": ["Gloves", "Summer hat", "Boots"], "r": 1},
   {"t": "toca", "f": ["Glu, glu! Que bebes?", "¡Glu, glu! ¿Qué bebes?", "Glug, glug! What do you drink?"], "l": ["Water cup", "Sand", "Sun"], "r": 0},
-  {"t": "toca", "f": ["Onde está fresquiño?", "¿Dónde se está fresquito?", "Where is it nice and cool?"], "l": ["Sun", "Blanket", "Tree"], "r": 2},
+  {"t": "toca", "f": ["Onde está fresquiño?", "¿Dónde se está fresquito?", "Where can we cool down?"], "l": ["Sun", "Blanket", "Tree"], "r": 2},
   {"t": "clasifica", "f": ["Para o verán ou para o inverno?", "¿Para el verano o el invierno?", "For summer or for winter?"], "l": ["Swimsuit", "Scarf", "Sun hat", "Mittens"], "c": ["Sunny", "Snow"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["Cantos vasos de auga hai?", "¿Cuántos vasos de agua hay?", "How many cups of water?"], "l": ["Water cup"], "n": 3},
   {"t": "fai", "f": ["Agora, sombreiro, auga e sombra!", "¡Ahora, sombrero, agua y sombra!", "Now hat, water and shade!"], "l": ["Summer hat"]}
@@ -66,7 +66,7 @@
   {"t": "toca", "f": ["Mmm! Cal está moi frío?", "¡Mmm! ¿Cuál está muy frío?", "Mmm! Which one is cold?"], "l": ["Soup", "Ice cream", "Bread"], "r": 1},
   {"t": "conta", "f": ["Un para cada quen! Cóntaos", "¡Uno para cada uno! Cuéntalos", "One each! Count the ice creams!"], "l": ["Ice cream"], "n": 4},
   {"t": "toca", "f": ["Cal fai de mundo redondo?", "¿Cuál hace de mundo redondo?", "Which is round like the world?"], "l": ["Ball", "Box", "Book"], "r": 0},
-  {"t": "parella", "f": ["Cada cousa co seu sitio", "Cada cosa con su sitio", "Where does each one go?"], "l": ["Boat", "Water", "Sandcastle", "Sand"]},
+  {"t": "parella", "f": ["Cada cousa co seu sitio", "Cada cosa con su sitio", "Find the right place for each!"], "l": ["Boat", "Water", "Sandcastle", "Sand"]},
   {"t": "toca", "f": ["Como te despides?", "¿Cómo te despides?", "Which one means goodbye?"], "l": ["Sleep", "Run", "Wave goodbye"], "r": 2},
   {"t": "fai", "f": ["Agora, xeados de mentira!", "¡Ahora, helados de mentira!", "Now play ice cream shop!"], "l": ["Cup"]}
  ]

@@ -37,7 +37,7 @@
  ],
  "que_soa_na_rua": [
   {"t": "destapa", "f": ["Shhh! Quen soa na rúa?", "¡Shhh! ¿Quién suena en la calle?", "Shhh! What is that noise?"], "l": ["Dog", "Car", "Bell"]},
-  {"t": "toca", "f": ["Guau, guau! Quen é?", "¡Guau, guau! ¿Quién es?", "Woof, woof! Who is it?"], "l": ["Car", "Dog", "Bell"], "r": 1},
+  {"t": "toca", "f": ["Guau, guau! Quen é?", "¡Guau, guau! ¿Quién es?", "Woof! Who barks in the street?"], "l": ["Car", "Dog", "Bell"], "r": 1},
   {"t": "toca", "f": ["Tolón, tolón! Que soa?", "¡Tolón, tolón! ¿Qué suena?", "Ding, dong! What is ringing?"], "l": ["Dog", "Car", "Bell"], "r": 2},
   {"t": "toca", "f": ["Brummm! Que pasa?", "¡Brummm! ¿Qué pasa?", "Vroom! What goes past?"], "l": ["Car", "Bell", "Dog"], "r": 0},
   {"t": "clasifica", "f": ["É un animal ou leva rodas?", "¿Es un animal o tiene ruedas?", "Is it an animal or wheels?"], "l": ["Dog", "Motorbike", "Cat", "Bus"], "c": ["Paw", "Wheel"], "v": [0, 1, 0, 1]},

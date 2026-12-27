@@ -1196,6 +1196,17 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261227-3 · Terminar lo pendiente y llevarlo todo a main
+
+> (27/12/2026) «Termina todo el trabajo pendiente y luego push y Mergea al main»
+
+Estado: abierta
+Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que paró el lanzamiento) y tools/subir_a_main.sh. Es la respuesta de Frank a la pregunta de si subir a main la versión con las 49 frases inglesas cambiadas y lanzar el build único de iPhone y Android.
+
+- [x] En los juegos de Aprender jugando, ninguna frase inglesa de cinco palabras o más se dice igual en dos meses o edades distintas, y cada frase cambiada tiene su voz · evidencia: tools/check_nada_repetido.py y tools/check_voice_coverage.py, dentro de tools/gates.sh
+- [x] Los controles que corre Claude Code antes de enviar son los mismos que corre GitHub · evidencia: tools/gates_rapidos.sh (saca la lista de tools/gates.sh)
+- [ ] Todo está en main, con la comprobación de GitHub en verde · espera: el único build · evidencia:
+
 ## O-20261227-2 · Lanzar el build único con los juegos nuevos
 
 > (27/12/2026) «Avanza y lanza el build»

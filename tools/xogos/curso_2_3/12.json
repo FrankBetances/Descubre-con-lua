@@ -23,7 +23,7 @@
   {"t": "traza", "f": ["Leva o barco polo charco", "Lleva el barco por el charco", "Sail the boat over the waves!"], "l": ["Toy boat"], "figura": "onda"},
   {"t": "toca", "f": ["Plof! Que caeu na auga?", "¡Plof! ¿Qué cayó al agua?", "Plop! What fell in the water?"], "l": ["Feather", "Cloud", "Stone"], "r": 2},
   {"t": "conta", "f": ["Plas! Cantas palmadas hai?", "¡Plas! ¿Cuántas palmadas hay?", "Clap! How many claps?"], "l": ["Clap"], "n": 2},
-  {"t": "parella", "f": ["Cada un onde vai?", "¿Dónde va cada uno?", "Where does each one go?"], "l": ["Boat", "Water", "Car", "Road"]},
+  {"t": "parella", "f": ["Cada un onde vai?", "¿Dónde va cada uno?", "What does each one move on?"], "l": ["Boat", "Water", "Car", "Road"]},
   {"t": "fai", "f": ["Agora, o barco e a rima!", "¡Ahora, el barco y la rima!", "Now sail it with a rhyme!"], "l": ["Toy boat"]}
  ],
  "o_sol_xoga_ao_agocho": [
@@ -33,7 +33,7 @@
   {"t": "destapa", "f": ["Ta, ta! Que hai detrás?", "¡Ta, ta! ¿Qué hay detrás?", "Surprise! What is behind?"], "l": ["Sun"]},
   {"t": "toca", "f": ["De que cor é o ceo anubrado?", "¿De qué color es el cielo nublado?", "What colour is a cloudy sky?"], "l": ["Pink", "Grey", "Green"], "r": 1},
   {"t": "conta", "f": ["Cantas nubes hai?", "¿Cuántas nubes hay?", "How many clouds are there?"], "l": ["Cloud"], "n": 3},
-  {"t": "fai", "f": ["Agora, tapade e destapade o sol!", "¡Ahora, tapad y destapad el sol!", "Now hide and find the sun!"], "l": ["Look out of the window"]}
+  {"t": "fai", "f": ["Agora, tapade e destapade o sol!", "¡Ahora, tapad y destapad el sol!", "Now hide and find the sun!"], "l": ["Sun"]}
  ],
  "dous_guantes_duas_mans": [
   {"t": "mira", "f": ["Brrr, que frío nas mans!", "¡Brrr, qué frío en las manos!", "Brrr, my hands are cold!"], "l": ["Hands"]},

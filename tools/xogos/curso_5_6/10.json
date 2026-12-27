@@ -49,10 +49,10 @@
   {"t": "fai", "f": ["Agora, falade coma robots!", "¡Ahora, hablad como robots!", "Now talk like robots!"], "l": ["Move like a robot"]}
  ],
  "o_reloxo_do_ceo": [
-  {"t": "destapa", "f": ["Que ves pola fiestra de noite?", "¿Qué ves por la ventana de noche?", "What do you see at night?"], "l": ["Window", "Moon", "Star"]},
+  {"t": "destapa", "f": ["Que ves pola fiestra de noite?", "¿Qué ves por la ventana de noche?", "What is outside your window at night?"], "l": ["Window", "Moon", "Star"]},
   {"t": "toca", "f": ["Quen miraba as estrelas para saber a hora?", "¿Quién miraba las estrellas para saber la hora?", "Who read the time from the stars?"], "l": ["Robot", "Sailor", "Fish"], "r": 1},
   {"t": "toca", "f": ["Que xira e fai moverse o ceo?", "¿Qué gira y hace que el cielo se mueva?", "What turns and makes the sky move?"], "l": ["Planet Earth", "Window", "House"], "r": 0},
-  {"t": "parella", "f": ["O sol e a lúa, cada un co seu", "El sol y la luna, cada uno al suyo", "Match the sun and the moon"], "l": ["Sun", "Sunny day", "Moon", "Night"]},
+  {"t": "parella", "f": ["O sol e a lúa, cada un co seu", "El sol y la luna, cada uno al suyo", "Pair the Sun and Moon with their time"], "l": ["Sun", "Sunny day", "Moon", "Night"]},
   {"t": "une", "f": ["Une as estrelas: un carro no ceo!", "Une las estrellas: ¡un carro en el cielo!", "Join them up: a plough in the sky!"], "l": ["Star"], "figura": "osa_maior"},
   {"t": "fai", "f": ["Agora, debuxade o voso ceo!", "¡Ahora, dibujad vuestro cielo!", "Now draw your own sky!"], "l": ["Night"]}
  ],

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-27T03:43:30Z",
- "entries": 90333,
+ "generatedAt": "2026-12-27T09:56:57Z",
+ "entries": 90380,
  "byStyle": {
-  "child": 12269,
+  "child": 12316,
   "slow": 16207,
   "tutor": 61857
  },
  "byLang": {
-  "en": 40148,
+  "en": 40195,
   "es": 25090,
   "gl": 25095
  },
@@ -1252,6 +1252,15 @@
    "text": "A boat goes slow near a dolphin: keep your distance! Step back.",
    "speech": "A boat goes slow near a dolphin: keep your distance! Step back.",
    "source": "5_6.abril.s4/dia4/p2",
+   "pack": false
+  },
+  {
+   "id": "en_child_02d1b376_37",
+   "lang": "en",
+   "style": "child",
+   "text": "Listen! Which one starts another way?",
+   "speech": "Listen! Which one starts another way?",
+   "source": "actividades/lectura_fonologica.3.6.3.cuncha_caracola_cangrexo/xogo/3",
    "pack": false
   },
   {
@@ -2962,6 +2971,15 @@
    "text": "Roar loudly",
    "speech": "Roar loudly",
    "source": "leccions/curso_2_3/curso_2_3.06.4/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_06a0ad8b_37",
+   "lang": "en",
+   "style": "child",
+   "text": "Pair the Sun and Moon with their time",
+   "speech": "Pair the Sun and Moon with their time",
+   "source": "actividades/historia_universal.5.10.4.o_reloxo_do_ceo/xogo/4",
    "pack": false
   },
   {
@@ -4873,6 +4891,15 @@
    "pack": false
   },
   {
+   "id": "en_child_0af2cb97_24",
+   "lang": "en",
+   "style": "child",
+   "text": "Who lives up in the sky?",
+   "speech": "Who lives up in the sky?",
+   "source": "actividades/astronomia.2.10.4.a_volta_da_terra/xogo/5",
+   "pack": false
+  },
+  {
    "id": "en_child_0af6b0c2_38",
    "lang": "en",
    "style": "child",
@@ -5788,6 +5815,15 @@
    "text": "The warmer it gets, the faster it cooks",
    "speech": "The warmer it gets, the faster it cooks",
    "source": "leccions/curso_5_6/curso_5_6.03.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_0d4fad9a_23",
+   "lang": "en",
+   "style": "child",
+   "text": "Where can we cool down?",
+   "speech": "Where can we cool down?",
+   "source": "actividades/cuerpo_humano.2.6.4.auga_gorra_e_sombra/xogo/4",
    "pack": false
   },
   {
@@ -7987,6 +8023,15 @@
    "pack": false
   },
   {
+   "id": "en_child_12b9cf07_36",
+   "lang": "en",
+   "style": "child",
+   "text": "Which of these words is the longest?",
+   "speech": "Which of these words is the longest?",
+   "source": "actividades/lectura_fonologica.4.10.4.largo_curto_largo/xogo/2",
+   "pack": false
+  },
+  {
    "id": "en_child_12ccbace_21",
    "lang": "en",
    "style": "child",
@@ -8488,6 +8533,15 @@
    "text": "I hop on one foot.",
    "speech": "I hop on one foot.",
    "source": "4_5.outubro.s3/d4/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_14180736_32",
+   "lang": "en",
+   "style": "child",
+   "text": "Join the stars and wake the Sun!",
+   "speech": "Join the stars and wake the Sun!",
+   "source": "actividades/astronomia.5.9.4.o_sol_madrugador/xogo/6",
    "pack": false
   },
   {
@@ -10495,6 +10549,15 @@
    "text": "Fresh air",
    "speech": "Fresh air",
    "source": "leccions/curso_4_5/curso_4_5.01.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_18ceac5b_29",
+   "lang": "en",
+   "style": "child",
+   "text": "What gives us light at night?",
+   "speech": "What gives us light at night?",
+   "source": "actividades/historia_universal.4.12.3.antes_das_bombillas/xogo/1",
    "pack": false
   },
   {
@@ -12915,7 +12978,7 @@
    "style": "child",
    "text": "What is hot in the sky?",
    "speech": "What is hot in the sky?",
-   "source": "actividades/astronomia.1.6.1.a_area_fresca/xogo/4",
+   "source": "2_3.xuno.s2/d4/pregunta",
    "pack": false
   },
   {
@@ -12982,6 +13045,15 @@
    "pack": false
   },
   {
+   "id": "en_child_1e686a12_25",
+   "lang": "en",
+   "style": "child",
+   "text": "Rub, rub! What comes out?",
+   "speech": "Rub, rub! What comes out?",
+   "source": "actividades/historia_universal.2.10.2.a_roda/xogo/1",
+   "pack": false
+  },
+  {
    "id": "en_child_1e68efc1_45",
    "lang": "en",
    "style": "child",
@@ -13015,6 +13087,15 @@
    "text": "What does the plant need?",
    "speech": "What does the plant need?",
    "source": "4_5.abril.s4/d4/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_1e7e40ac_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Which one hides your face?",
+   "speech": "Which one hides your face?",
+   "source": "actividades/cultura_general.1.2.2.bailar_de_entroido/xogo/2",
    "pack": false
   },
   {
@@ -16600,6 +16681,15 @@
    "pack": false
   },
   {
+   "id": "en_child_26aa400c_26",
+   "lang": "en",
+   "style": "child",
+   "text": "What keeps your head warm?",
+   "speech": "What keeps your head warm?",
+   "source": "actividades/lectura_fonologica.1.12.1.brrr_que_frio/xogo/3",
+   "pack": false
+  },
+  {
    "id": "en_child_26acea6b_19",
    "lang": "en",
    "style": "child",
@@ -16741,15 +16831,6 @@
    "text": "When friends need something, we can help others. Who needs you today?",
    "speech": "When friends need something, we can help others. Who needs you today?",
    "source": "4_5.decembro.s4/dia2/p5",
-   "pack": false
-  },
-  {
-   "id": "en_child_26e9a628_28",
-   "lang": "en",
-   "style": "child",
-   "text": "Listen to these three words!",
-   "speech": "Listen to these three words!",
-   "source": "actividades/lectura_fonologica.3.10.1.pisotons_de_rima/xogo/1",
    "pack": false
   },
   {
@@ -17695,6 +17776,15 @@
    "text": "Shine light through holes!",
    "speech": "Shine light through holes!",
    "source": "leccions/curso_2_3/curso_2_3.10.2/capa/mais",
+   "pack": false
+  },
+  {
+   "id": "en_child_28ae2aae_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Woof! Who barks in the street?",
+   "speech": "Woof! Who barks in the street?",
+   "source": "actividades/lectura_fonologica.2.1.3.que_soa_na_rua/xogo/2",
    "pack": false
   },
   {
@@ -21208,6 +21298,15 @@
    "pack": false
   },
   {
+   "id": "en_child_30dd2f1f_37",
+   "lang": "en",
+   "style": "child",
+   "text": "What is outside your window at night?",
+   "speech": "What is outside your window at night?",
+   "source": "actividades/historia_universal.5.10.4.o_reloxo_do_ceo/xogo/1",
+   "pack": false
+  },
+  {
    "id": "en_child_30e1420d_46",
    "lang": "en",
    "style": "child",
@@ -23824,6 +23923,15 @@
    "text": "Feel the cold cup on the outside.",
    "speech": "Feel the cold cup on the outside.",
    "source": "escoita/curso_3_4/6/cold/frase",
+   "pack": false
+  },
+  {
+   "id": "en_child_3683215c_27",
+   "lang": "en",
+   "style": "child",
+   "text": "What warms us from the sky?",
+   "speech": "What warms us from the sky?",
+   "source": "actividades/astronomia.1.6.1.a_area_fresca/xogo/4",
    "pack": false
   },
   {
@@ -27427,6 +27535,15 @@
    "pack": false
   },
   {
+   "id": "en_child_3ed8fb0e_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Look up! What is hiding there?",
+   "speech": "Look up! What is hiding there?",
+   "source": "actividades/astronomia.2.6.3.a_primeira_estrela/xogo/6",
+   "pack": false
+  },
+  {
    "id": "en_child_3edacfcd_27",
    "lang": "en",
    "style": "child",
@@ -30388,6 +30505,15 @@
    "pack": false
   },
   {
+   "id": "en_child_45756bf3_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Which one drinks up the water?",
+   "speech": "Which one drinks up the water?",
+   "source": "actividades/steam_fenomenos.4.9.3.o_papel_mais_bebedor/xogo/2",
+   "pack": false
+  },
+  {
    "id": "en_child_457cb116_10",
    "lang": "en",
    "style": "child",
@@ -30736,6 +30862,15 @@
    "text": "Mix blue and yellow. What appears?",
    "speech": "Mix blue and yellow. What appears?",
    "source": "actividades/steam_fenomenos.3.3.1.nace_o_verde/xogo/2",
+   "pack": false
+  },
+  {
+   "id": "en_child_46521524_32",
+   "lang": "en",
+   "style": "child",
+   "text": "What does each part of you wear?",
+   "speech": "What does each part of you wear?",
+   "source": "actividades/cuerpo_humano.5.3.2.a_case_igualdade/xogo/3",
    "pack": false
   },
   {
@@ -31450,6 +31585,15 @@
    "pack": false
   },
   {
+   "id": "en_child_48157a19_38",
+   "lang": "en",
+   "style": "child",
+   "text": "Which part of you tastes the flavours?",
+   "speech": "Which part of you tastes the flavours?",
+   "source": "actividades/cuerpo_humano.4.3.1.o_xurado_da_lingua/xogo/2",
+   "pack": false
+  },
+  {
    "id": "en_child_481dea90_42",
    "lang": "en",
    "style": "child",
@@ -31492,6 +31636,15 @@
    "text": "Now drop a feather as a sound goes!",
    "speech": "Now drop a feather as a sound goes!",
    "source": "actividades/lectura_fonologica.5.11.1.o_son_que_marchou_coa_prata/xogo/6",
+   "pack": false
+  },
+  {
+   "id": "en_child_48262a73_24",
+   "lang": "en",
+   "style": "child",
+   "text": "Does it feel icy or hot?",
+   "speech": "Does it feel icy or hot?",
+   "source": "actividades/steam_fenomenos.3.2.3.o_xeo_abrigado/xogo/5",
    "pack": false
   },
   {
@@ -32059,6 +32212,15 @@
    "text": "Put the blocks in the box: one, two, three.",
    "speech": "Put the blocks in the box: one, two, three.",
    "source": "2_3.setembro.s3/p9",
+   "pack": false
+  },
+  {
+   "id": "en_child_499727e8_30",
+   "lang": "en",
+   "style": "child",
+   "text": "One trip round the Sun, Earth!",
+   "speech": "One trip round the Sun, Earth!",
+   "source": "actividades/astronomia.3.6.4.catro_estacions/xogo/5",
    "pack": false
   },
   {
@@ -32791,6 +32953,15 @@
    "pack": false
   },
   {
+   "id": "en_child_4b5da348_41",
+   "lang": "en",
+   "style": "child",
+   "text": "Join the stars: the birthday Sun appears!",
+   "speech": "Join the stars: the birthday Sun appears!",
+   "source": "actividades/astronomia.5.1.3.unha_volta_por_cada_cumpre/xogo/6",
+   "pack": false
+  },
+  {
    "id": "en_child_4b5e71dc_38",
    "lang": "en",
    "style": "child",
@@ -33139,6 +33310,15 @@
    "text": "My friend is called Leo!",
    "speech": "My friend is called Leo!",
    "source": "4_5.xuno.s3/d6/respuesta",
+   "pack": false
+  },
+  {
+   "id": "en_child_4c0bcf87_25",
+   "lang": "en",
+   "style": "child",
+   "text": "Food for us, or not food?",
+   "speech": "Food for us, or not food?",
+   "source": "actividades/historia_universal.5.11.3.da_espiga_ao_pan/xogo/5",
    "pack": false
   },
   {
@@ -34915,6 +35095,15 @@
    "pack": false
   },
   {
+   "id": "en_child_50d7d0d5_30",
+   "lang": "en",
+   "style": "child",
+   "text": "What can your head wear today?",
+   "speech": "What can your head wear today?",
+   "source": "actividades/cultura_general.2.2.4.entroido_de_animais/xogo/3",
+   "pack": false
+  },
+  {
    "id": "en_child_50dcfc28_30",
    "lang": "en",
    "style": "child",
@@ -36373,6 +36562,15 @@
    "pack": false
   },
   {
+   "id": "en_child_545cd4b5_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Where does each animal go?",
+   "speech": "Where does each animal go?",
+   "source": "actividades/lectura_fonologica.2.4.2.gato_pato_zapato/xogo/4",
+   "pack": false
+  },
+  {
    "id": "en_child_5462044e_25",
    "lang": "en",
    "style": "child",
@@ -36910,6 +37108,15 @@
    "text": "The singer points the microphone at us: everybody, sing the chorus! Now you!",
    "speech": "The singer points the microphone at us: everybody, sing the chorus! Now you!",
    "source": "5_6.febreiro.s3/dia3/p5",
+   "pack": false
+  },
+  {
+   "id": "en_child_555e62d2_28",
+   "lang": "en",
+   "style": "child",
+   "text": "Splish, clap! Tap the hands!",
+   "speech": "Splish, clap! Tap the hands!",
+   "source": "actividades/lectura_fonologica.1.5.3.chof_plas_glu/xogo/2",
    "pack": false
   },
   {
@@ -38128,6 +38335,15 @@
    "pack": false
   },
   {
+   "id": "en_child_588fe815_26",
+   "lang": "en",
+   "style": "child",
+   "text": "Will it roll like a wheel?",
+   "speech": "Will it roll like a wheel?",
+   "source": "actividades/historia_universal.5.9.2.a_pedra_do_dolmen/xogo/4",
+   "pack": false
+  },
+  {
    "id": "en_child_58936d3f_11",
    "lang": "en",
    "style": "child",
@@ -38701,6 +38917,15 @@
    "text": "Each tile on this floor is a square. Where is one tile?",
    "speech": "Each tile on this floor is a square. Where is one tile?",
    "source": "5_6.marzo.s4/dia4/p3",
+   "pack": false
+  },
+  {
+   "id": "en_child_59db4f0d_35",
+   "lang": "en",
+   "style": "child",
+   "text": "Listen! Which one ends differently?",
+   "speech": "Listen! Which one ends differently?",
+   "source": "actividades/lectura_fonologica.4.9.1.o_trio_que_soa_igual/xogo/4",
    "pack": false
   },
   {
@@ -44617,6 +44842,15 @@
    "pack": false
   },
   {
+   "id": "en_child_67718413_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Find the right place for each!",
+   "speech": "Find the right place for each!",
+   "source": "actividades/cultura_general.2.6.4.veran_noutros_sitios/xogo/5",
+   "pack": false
+  },
+  {
    "id": "en_child_67719bee_29",
    "lang": "en",
    "style": "child",
@@ -45433,6 +45667,15 @@
    "text": "Where can a finger draw?",
    "speech": "Where can a finger draw?",
    "source": "actividades/escritura.1.12.4.o_cristal_con_nubes/xogo/2",
+   "pack": false
+  },
+  {
+   "id": "en_child_6916db9e_22",
+   "lang": "en",
+   "style": "child",
+   "text": "Rock teddy to and fro!",
+   "speech": "Rock teddy to and fro!",
+   "source": "actividades/matematicas.1.12.2.unha_dous_tres_apertas/xogo/3",
    "pack": false
   },
   {
@@ -47425,6 +47668,15 @@
    "pack": false
   },
   {
+   "id": "en_child_6db38ab5_25",
+   "lang": "en",
+   "style": "child",
+   "text": "What does each one clean?",
+   "speech": "What does each one clean?",
+   "source": "actividades/cuerpo_humano.2.5.1.o_xabon_leva_o_que_non_se_ve/xogo/4",
+   "pack": false
+  },
+  {
    "id": "en_child_6db5fd3a_31",
    "lang": "en",
    "style": "child",
@@ -47512,6 +47764,15 @@
    "text": "Full jar or empty jar: which sounds high?",
    "speech": "Full jar or empty jar: which sounds high?",
    "source": "escoita/curso_3_4/9/pensamiento/predice",
+   "pack": false
+  },
+  {
+   "id": "en_child_6df061e9_34",
+   "lang": "en",
+   "style": "child",
+   "text": "Match each body part and its thing",
+   "speech": "Match each body part and its thing",
+   "source": "actividades/cuerpo_humano.4.10.1.da_orella_ao_pe/xogo/5",
    "pack": false
   },
   {
@@ -48349,6 +48610,15 @@
    "text": "You are in front. Where am I?",
    "speech": "You are in front. Where am I?",
    "source": "3_4.xaneiro.s3/d2/pregunta",
+   "pack": false
+  },
+  {
+   "id": "en_child_6ff4c15a_27",
+   "lang": "en",
+   "style": "child",
+   "text": "Would it feel soft or hard?",
+   "speech": "Would it feel soft or hard?",
+   "source": "actividades/steam_fenomenos.3.10.2.a_caixa_do_segredo/xogo/3",
    "pack": false
   },
   {
@@ -51844,6 +52114,15 @@
    "pack": false
   },
   {
+   "id": "en_child_781361ad_30",
+   "lang": "en",
+   "style": "child",
+   "text": "What do you wear for dry feet?",
+   "speech": "What do you wear for dry feet?",
+   "source": "actividades/steam_fenomenos.3.1.2.tea_que_non_bebe/xogo/5",
+   "pack": false
+  },
+  {
    "id": "en_child_782a23cb_20",
    "lang": "en",
    "style": "child",
@@ -52632,7 +52911,7 @@
    "style": "child",
    "text": "Listen! Which is the odd one out?",
    "speech": "Listen! Which is the odd one out?",
-   "source": "actividades/lectura_fonologica.3.10.1.pisotons_de_rima/xogo/5",
+   "source": "actividades/lectura_fonologica.5.9.1.o_gato_non_entra_na_reunion/xogo/3",
    "pack": false
   },
   {
@@ -56043,7 +56322,7 @@
    "style": "child",
    "text": "What do you listen with?",
    "speech": "What do you listen with?",
-   "source": "actividades/historia_universal.1.10.1.o_libro_que_pasa/xogo/2",
+   "source": "actividades/steam_fenomenos.1.1.4.baixino_e_forte/xogo/2",
    "pack": false
   },
   {
@@ -57169,6 +57448,15 @@
    "text": "L like lemon or M like melon?",
    "speech": "L like lemon or M like melon?",
    "source": "actividades/lectura_fonologica.4.12.4.a_palabra_de_agasallo/xogo/3",
+   "pack": false
+  },
+  {
+   "id": "en_child_847b524a_39",
+   "lang": "en",
+   "style": "child",
+   "text": "Three words! Listen to the first sound!",
+   "speech": "Three words! Listen to the first sound!",
+   "source": "actividades/lectura_fonologica.3.12.2.campa_cama_camino/xogo/1",
    "pack": false
   },
   {
@@ -61177,6 +61465,15 @@
    "pack": false
   },
   {
+   "id": "en_child_8d520509_21",
+   "lang": "en",
+   "style": "child",
+   "text": "What hears the story?",
+   "speech": "What hears the story?",
+   "source": "actividades/historia_universal.1.10.1.o_libro_que_pasa/xogo/2",
+   "pack": false
+  },
+  {
    "id": "en_child_8d5931fc_12",
    "lang": "en",
    "style": "child",
@@ -61326,7 +61623,7 @@
    "style": "child",
    "text": "What is in the sky?",
    "speech": "What is in the sky?",
-   "source": "actividades/astronomia.1.10.3.o_ceo_dende_a_manta/xogo/3",
+   "source": "2_3.decembro.s2/d2/pregunta",
    "pack": false
   },
   {
@@ -64467,7 +64764,7 @@
    "style": "child",
    "text": "What goes on your face?",
    "speech": "What goes on your face?",
-   "source": "actividades/cultura_general.1.2.2.bailar_de_entroido/xogo/2",
+   "source": "2_3.febreiro.s1/d4/pregunta",
    "pack": false
   },
   {
@@ -67531,6 +67828,15 @@
    "pack": false
   },
   {
+   "id": "en_child_9be893d6_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Can you spot the four corners?",
+   "speech": "Can you spot the four corners?",
+   "source": "actividades/steam_fenomenos.5.3.4.a_illa_do_tesouro_do_salon/xogo/3",
+   "pack": false
+  },
+  {
    "id": "en_child_9be955e1_71",
    "lang": "en",
    "style": "child",
@@ -67726,6 +68032,15 @@
    "text": "All gone!",
    "speech": "All gone!",
    "source": "leccions/curso_3_4/curso_3_4.09.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_9c6ec9be_32",
+   "lang": "en",
+   "style": "child",
+   "text": "Listen to how these words start!",
+   "speech": "Listen to how these words start!",
+   "source": "actividades/lectura_fonologica.3.11.3.tres_empezan_igual/xogo/1",
    "pack": false
   },
   {
@@ -68121,7 +68436,7 @@
    "style": "child",
    "text": "What goes on your head?",
    "speech": "What goes on your head?",
-   "source": "actividades/lectura_fonologica.1.12.1.brrr_que_frio/xogo/3",
+   "source": "3_4.decembro.s1/d4/pregunta",
    "pack": false
   },
   {
@@ -70321,6 +70636,24 @@
    "pack": false
   },
   {
+   "id": "en_child_a28008dd_30",
+   "lang": "en",
+   "style": "child",
+   "text": "Listen to how these words end!",
+   "speech": "Listen to how these words end!",
+   "source": "actividades/lectura_fonologica.3.10.1.pisotons_de_rima/xogo/1",
+   "pack": false
+  },
+  {
+   "id": "en_child_a289c958_27",
+   "lang": "en",
+   "style": "child",
+   "text": "What does each one move on?",
+   "speech": "What does each one move on?",
+   "source": "actividades/lectura_fonologica.2.12.1.no_charco_un_barco/xogo/6",
+   "pack": false
+  },
+  {
    "id": "en_child_a28fc50e_49",
    "lang": "en",
    "style": "child",
@@ -72226,6 +72559,15 @@
    "text": "Flap, flap, side to side!",
    "speech": "Flap, flap, side to side!",
    "source": "actividades/cuerpo_humano.1.6.3.o_abano/xogo/3",
+   "pack": false
+  },
+  {
+   "id": "en_child_a7373742_31",
+   "lang": "en",
+   "style": "child",
+   "text": "What fell from the autumn tree?",
+   "speech": "What fell from the autumn tree?",
+   "source": "actividades/steam_fenomenos.4.11.4.as_cores_agochadas/xogo/1",
    "pack": false
   },
   {
@@ -75784,6 +76126,15 @@
    "pack": false
   },
   {
+   "id": "en_child_b000cacd_35",
+   "lang": "en",
+   "style": "child",
+   "text": "Does it belong to summer or winter?",
+   "speech": "Does it belong to summer or winter?",
+   "source": "actividades/astronomia.4.6.4.o_dia_que_non_quere_marchar/xogo/3",
+   "pack": false
+  },
+  {
    "id": "en_child_b00b22ed_13",
    "lang": "en",
    "style": "child",
@@ -79168,15 +79519,6 @@
    "pack": false
   },
   {
-   "id": "en_child_b89bfd30_32",
-   "lang": "en",
-   "style": "child",
-   "text": "Join the stars and make the Sun!",
-   "speech": "Join the stars and make the Sun!",
-   "source": "actividades/astronomia.5.9.4.o_sol_madrugador/xogo/6",
-   "pack": false
-  },
-  {
    "id": "en_child_b89e9af5_60",
    "lang": "en",
    "style": "child",
@@ -79606,6 +79948,15 @@
    "text": "Sun and seed go together. Touch the sun.",
    "speech": "Sun and seed go together. Touch the sun.",
    "source": "0_2.abril.s3/p11",
+   "pack": false
+  },
+  {
+   "id": "en_child_b9a22092_35",
+   "lang": "en",
+   "style": "child",
+   "text": "Who walks behind you on sunny days?",
+   "speech": "Who walks behind you on sunny days?",
+   "source": "actividades/astronomia.5.5.4.a_sombra_que_nos_coida/xogo/1",
    "pack": false
   },
   {
@@ -84028,6 +84379,15 @@
    "pack": false
   },
   {
+   "id": "en_child_c3b7dd39_26",
+   "lang": "en",
+   "style": "child",
+   "text": "What floats up in the sky?",
+   "speech": "What floats up in the sky?",
+   "source": "actividades/astronomia.1.10.3.o_ceo_dende_a_manta/xogo/3",
+   "pack": false
+  },
+  {
    "id": "en_child_c3bc799d_11",
    "lang": "en",
    "style": "child",
@@ -85252,6 +85612,15 @@
    "pack": false
   },
   {
+   "id": "en_child_c67f1930_28",
+   "lang": "en",
+   "style": "child",
+   "text": "Hands or feet: which use it?",
+   "speech": "Hands or feet: which use it?",
+   "source": "actividades/cultura_general.3.10.4.palmas_pes_e_voltas/xogo/4",
+   "pack": false
+  },
+  {
    "id": "en_child_c681fc42_12",
    "lang": "en",
    "style": "child",
@@ -85744,6 +86113,15 @@
    "text": "You're a great friend",
    "speech": "You're a great friend",
    "source": "leccions/curso_5_6/curso_5_6.09.3/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_c7d091b0_33",
+   "lang": "en",
+   "style": "child",
+   "text": "What do we do to dance in a ring?",
+   "speech": "What do we do to dance in a ring?",
+   "source": "actividades/cultura_general.3.9.4.rodas_do_mundo/xogo/2",
    "pack": false
   },
   {
@@ -89496,7 +89874,7 @@
    "style": "child",
    "text": "Where does each one go?",
    "speech": "Where does each one go?",
-   "source": "actividades/lectura_fonologica.2.12.1.no_charco_un_barco/xogo/6",
+   "source": "actividades/cultura_general.2.1.2.de_viaxe_polo_mundo/xogo/5",
    "pack": false
   },
   {
@@ -98347,6 +98725,15 @@
    "pack": false
   },
   {
+   "id": "en_child_e37fe54f_36",
+   "lang": "en",
+   "style": "child",
+   "text": "Take the path and find the treasure!",
+   "speech": "Take the path and find the treasure!",
+   "source": "actividades/steam_fenomenos.5.3.4.a_illa_do_tesouro_do_salon/xogo/5",
+   "pack": false
+  },
+  {
    "id": "en_child_e382e3da_53",
    "lang": "en",
    "style": "child",
@@ -98515,6 +98902,15 @@
    "text": "Life jacket",
    "speech": "Life jacket",
    "source": "leccions/curso_2_3/curso_2_3.10.1/capa/nucleo/peza",
+   "pack": false
+  },
+  {
+   "id": "en_child_e3d30dec_37",
+   "lang": "en",
+   "style": "child",
+   "text": "Listen! Which one starts differently?",
+   "speech": "Listen! Which one starts differently?",
+   "source": "actividades/lectura_fonologica.3.11.3.tres_empezan_igual/xogo/3",
    "pack": false
   },
   {
@@ -101413,6 +101809,15 @@
    "text": "We dress up. Now take off your mask. Peekaboo!",
    "speech": "We dress up. Now take off your mask. Peekaboo!",
    "source": "3_4.febreiro.s4/dia4/p2",
+   "pack": false
+  },
+  {
+   "id": "en_child_ea928810_32",
+   "lang": "en",
+   "style": "child",
+   "text": "What gives your head some shade?",
+   "speech": "What gives your head some shade?",
+   "source": "actividades/cuerpo_humano.2.6.4.auga_gorra_e_sombra/xogo/2",
    "pack": false
   },
   {
@@ -105133,6 +105538,15 @@
    "pack": false
   },
   {
+   "id": "en_child_f3938c22_30",
+   "lang": "en",
+   "style": "child",
+   "text": "How many toy boats float here?",
+   "speech": "How many toy boats float here?",
+   "source": "actividades/lectura_fonologica.2.5.3.barco_bano_bota/xogo/5",
+   "pack": false
+  },
+  {
    "id": "en_child_f3995720_15",
    "lang": "en",
    "style": "child",
@@ -105543,7 +105957,7 @@
    "style": "child",
    "text": "Rock, rock, to and fro!",
    "speech": "Rock, rock, to and fro!",
-   "source": "actividades/matematicas.1.12.2.unha_dous_tres_apertas/xogo/3",
+   "source": "actividades/cultura_general.1.1.4.nanas_de_lonxe/xogo/1",
    "pack": false
   },
   {
@@ -105679,6 +106093,15 @@
    "text": "Open your wings and fly!",
    "speech": "Open your wings and fly!",
    "source": "2_3.abril.s2/p7",
+   "pack": false
+  },
+  {
+   "id": "en_child_f4e9ce78_33",
+   "lang": "en",
+   "style": "child",
+   "text": "Listen! Which one does not rhyme?",
+   "speech": "Listen! Which one does not rhyme?",
+   "source": "actividades/lectura_fonologica.3.10.1.pisotons_de_rima/xogo/5",
    "pack": false
   },
   {

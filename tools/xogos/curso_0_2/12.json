@@ -10,7 +10,7 @@
  "brrr_que_frio": [
   {"t": "rasca", "f": ["Frega! Brrr, que cae?", "¡Frota! Brrr, ¿qué cae?", "Brrr! What is falling?"], "l": ["Snow"]},
   {"t": "toca", "f": ["Con que fas brrr?", "¿Con qué haces brrr?", "What goes brrr?"], "l": ["Lips", "Ears"], "r": 0},
-  {"t": "toca", "f": ["Que poñemos na cabeza?", "¿Qué ponemos en la cabeza?", "What goes on your head?"], "l": ["Shoe", "Hat"], "r": 1},
+  {"t": "toca", "f": ["Que poñemos na cabeza?", "¿Qué ponemos en la cabeza?", "What keeps your head warm?"], "l": ["Shoe", "Hat"], "r": 1},
   {"t": "destapa", "f": ["E para as mans?", "¿Y para las manos?", "And for your hands?"], "l": ["Mittens"]},
   {"t": "conta", "f": ["Cantos gorros ves?", "¿Cuántos gorros ves?", "How many hats can you see?"], "l": ["Hat"], "n": 2},
   {"t": "fai", "f": ["Agora, brrr cos beizos!", "¡Ahora, brrr con los labios!", "Now go brrr with your lips!"], "l": ["Lips"]}
@@ -18,7 +18,7 @@
  "unha_dous_tres_apertas": [
   {"t": "destapa", "f": ["Cucú! Quen quere apertas?", "¡Cucú! ¿Quién quiere abrazos?", "Peekaboo! Who wants a hug?"], "l": ["Teddy"]},
   {"t": "conta", "f": ["Unha, dúas e tres apertas!", "¡Uno, dos y tres abrazos!", "One, two, three hugs!"], "l": ["Big hug"], "n": 3},
-  {"t": "traza", "f": ["Abanea, abanea", "Balancea, balancea", "Rock, rock, to and fro!"], "l": ["Teddy"], "figura": "onda"},
+  {"t": "traza", "f": ["Abanea, abanea", "Balancea, balancea", "Rock teddy to and fro!"], "l": ["Teddy"], "figura": "onda"},
   {"t": "toca", "f": ["A quen lle dás unha aperta?", "¿A quién le das un abrazo?", "Who can you hug?"], "l": ["Teddy", "Key"], "r": 0},
   {"t": "toca", "f": ["Onde sentas para as apertas?", "¿Dónde te sientas para los abrazos?", "Where do hugs happen?"], "l": ["Pot", "Lap"], "r": 1},
   {"t": "fai", "f": ["Agora, tres apertas seguidas!", "¡Ahora, tres abrazos seguidos!", "Now three big hugs!"], "l": ["Squeeze tight"]}

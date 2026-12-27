@@ -106,6 +106,12 @@ void main() {
   }
 
   Future<void> continuar(WidgetTester t) async {
+    // Con la máquina cargada, la lección tarda más que la espera fija.
+    for (var i = 0;
+        i < 40 && chave('leccion_continuar').evaluate().isEmpty;
+        i++) {
+      await asentar(t);
+    }
     await t.tap(chave('leccion_continuar'));
     await asentar(t);
   }

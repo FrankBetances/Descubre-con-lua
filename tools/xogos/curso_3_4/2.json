@@ -36,7 +36,7 @@
   {"t": "ordena", "f": ["Xeo, derrétese e... auga!", "Hielo, se derrite y... ¡agua!", "Ice, melting, then water!"], "l": ["Ice", "Melt", "Water"]},
   {"t": "toca", "f": ["Con que abrigas o xeo?", "¿Con qué abrigas el hielo?", "What can you wrap the ice in?"], "l": ["Plate", "Key", "Towel"], "r": 2},
   {"t": "toca", "f": ["Que derrete o xeo axiña?", "¿Qué derrite deprisa el hielo?", "What melts ice quickly?"], "l": ["Snow", "Sun", "Moon"], "r": 1},
-  {"t": "clasifica", "f": ["É frío ou é quente?", "¿Es frío o caliente?", "Is it cold or hot?"], "l": ["Ice cream", "Hot chocolate", "Snowman", "Fire"], "c": ["Snow", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["É frío ou é quente?", "¿Es frío o caliente?", "Does it feel icy or hot?"], "l": ["Ice cream", "Hot chocolate", "Snowman", "Fire"], "c": ["Snow", "Sun"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, un xeo con abrigo e outro sen!", "¡Ahora, un hielo con abrigo y otro sin!", "Now wrap one ice block, not two!"], "l": ["Ice"]}
  ],
  "o_crocodilo_das_silabas": [

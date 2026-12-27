@@ -42,7 +42,7 @@
  "cuncha_caracola_cangrexo": [
   {"t": "destapa", "f": ["Que hai sobre a toalla?", "¿Qué hay sobre la toalla?", "What is on the towel?"], "l": ["Shell", "Crab", "Fish"]},
   {"t": "toca", "f": ["Cal empeza como cuncha?", "¿Cuál empieza como concha?", "Listen! Which one matches?"], "l": ["Fish", "Crab", "Sun"], "r": 1},
-  {"t": "toca", "f": ["Cal non empeza como casa?", "¿Cuál no empieza como casa?", "Listen! Which is the odd one out?"], "l": ["Bed", "Crab", "Fish"], "r": 2},
+  {"t": "toca", "f": ["Cal non empeza como casa?", "¿Cuál no empieza como casa?", "Listen! Which one starts another way?"], "l": ["Bed", "Crab", "Fish"], "r": 2},
   {"t": "clasifica", "f": ["Empeza como cuncha ou como sol?", "¿Empieza como concha o como sol?", "Listen! Which basket?"], "l": ["Crab", "Sofa", "House", "Snake"], "c": ["Shell", "Sun"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["Cantos peixes hai no mar?", "¿Cuántos peces hay en el mar?", "How many fish are in the sea?"], "l": ["Fish"], "n": 3},
   {"t": "fai", "f": ["Agora, pescade na toalla azul!", "¡Ahora, pescad en la toalla azul!", "Now go fishing on a blue towel!"], "l": ["Towel"]}
@@ -52,7 +52,7 @@
   {"t": "toca", "f": ["Cando facemos bonecos de neve?", "¿Cuándo hacemos muñecos de nieve?", "When do we build snowmen?"], "l": ["Summer", "Winter", "Spring"], "r": 1},
   {"t": "ordena", "f": ["Outono, inverno e primavera", "Otoño, invierno y primavera", "Autumn, winter, then spring"], "l": ["Autumn", "Winter", "Spring"]},
   {"t": "toca", "f": ["Despois do verán, que volve?", "Después del verano, ¿qué vuelve?", "What comes back after summer?"], "l": ["Spring", "Winter", "Autumn"], "r": 2},
-  {"t": "traza", "f": ["Leva a Terra arredor do sol", "Lleva la Tierra alrededor del sol", "Take the Earth round the sun!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "traza", "f": ["Leva a Terra arredor do sol", "Lleva la Tierra alrededor del sol", "One trip round the Sun, Earth!"], "l": ["Planet Earth"], "figura": "circulo"},
   {"t": "fai", "f": ["Agora, a Terra arredor da lámpada!", "¡Ahora, la Tierra alrededor de la lámpara!", "Now take Earth round the lamp!"], "l": ["Ball"]}
  ],
  "a_postal_de_garabatos": [

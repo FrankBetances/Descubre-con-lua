@@ -21,7 +21,7 @@
   {"t": "toca", "f": ["Cal das dúas bebe a auga?", "¿Cuál de las dos bebe el agua?", "Which one soaks up water?"], "l": ["Raincoat", "Towel"], "r": 1},
   {"t": "ordena", "f": ["Nube, pingas e poza!", "¡Nube, gotas y charco!", "Cloud, drops, then puddle!"], "l": ["Cloud", "Rain", "Puddle"]},
   {"t": "clasifica", "f": ["Bebe a auga ou déixaa escorregar?", "¿Bebe el agua o la deja resbalar?", "Does it soak or let water slide?"], "l": ["Towel", "Raincoat", "Sponge", "Umbrella"], "c": ["Wet sponge", "Drop"], "v": [0, 1, 0, 1]},
-  {"t": "toca", "f": ["Que levas para non mollar os pés?", "¿Qué llevas para no mojarte los pies?", "What keeps your feet dry?"], "l": ["Socks", "Slippers", "Rain boots"], "r": 2},
+  {"t": "toca", "f": ["Que levas para non mollar os pés?", "¿Qué llevas para no mojarte los pies?", "What do you wear for dry feet?"], "l": ["Socks", "Slippers", "Rain boots"], "r": 2},
   {"t": "fai", "f": ["Agora, pingas sobre as teas!", "¡Ahora, gotas sobre las telas!", "Now drip water on the cloths!"], "l": ["Drop by drop"]}
  ],
  "chuvia_e_pozas": [

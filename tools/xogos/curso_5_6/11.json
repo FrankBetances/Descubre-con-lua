@@ -38,7 +38,7 @@
   {"t": "toca", "f": ["Que moe o gran de trigo?", "¿Qué muele el grano de trigo?", "What grinds the wheat?"], "l": ["Old windmill", "Bed", "Kite"], "r": 0},
   {"t": "ordena", "f": ["Da espiga ao pan", "De la espiga al pan", "From the wheat to your bread"], "l": ["Wheat", "Flour", "Dough", "Bread"]},
   {"t": "toca", "f": ["Que pon dourada a casca do pan?", "¿Qué pone dorada la corteza del pan?", "What turns the crust golden?"], "l": ["Ice", "Fire", "Rain"], "r": 1},
-  {"t": "clasifica", "f": ["Cómese ou non se come?", "¿Se come o no se come?", "Can you eat it or not?"], "l": ["Bread", "Shoe", "Apple", "Pillow"], "c": ["Eat", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Cómese ou non se come?", "¿Se come o no se come?", "Food for us, or not food?"], "l": ["Bread", "Shoe", "Apple", "Pillow"], "c": ["Eat", "Box"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, comparade pan e torrada!", "¡Ahora, comparad pan y tostada!", "Now compare bread and toast!"], "l": ["Bread"]}
  ],
  "a_ferramenta_na_boca": [

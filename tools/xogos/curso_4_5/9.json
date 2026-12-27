@@ -3,7 +3,7 @@
   {"t": "destapa", "f": ["Catro cousas. Escoita o final!", "Cuatro cosas. ¡Escucha el final!", "Four things. Listen to the ends!"], "l": ["Lorry", "Spoon", "Plane", "Lion"]},
   {"t": "parella", "f": ["Xunta as que acaban igual", "Junta las que acaban igual", "Listen, then make pairs!"], "l": ["Lorry", "Plane", "Biscuit", "Suitcase"]},
   {"t": "clasifica", "f": ["Cada unha co seu final", "Cada una con su final", "Listen! Which basket?"], "l": ["Plane", "Biscuit", "Lion", "Melon"], "c": ["Lorry", "Suitcase"], "v": [0, 1, 0, 0]},
-  {"t": "toca", "f": ["Cal ten un final distinto?", "¿Cuál tiene un final distinto?", "Listen! Which is the odd one out?"], "l": ["Lion", "Plane", "Spoon", "Melon"], "r": 2},
+  {"t": "toca", "f": ["Cal ten un final distinto?", "¿Cuál tiene un final distinto?", "Listen! Which one ends differently?"], "l": ["Lion", "Plane", "Spoon", "Melon"], "r": 2},
   {"t": "fai", "f": ["Buscade outra cousa para a fila!", "¡Buscad otra cosa para la fila!", "Find one more thing for your line!"], "l": ["Line up"]}
  ],
  "a_mancha_de_luz": [
@@ -41,7 +41,7 @@
  ],
  "o_papel_mais_bebedor": [
   {"t": "rasca", "f": ["Un papel con moita sede!", "¡Un papel con mucha sed!", "A very thirsty paper!"], "l": ["Paper towel"]},
-  {"t": "toca", "f": ["Cal chupa a auga?", "¿Cuál chupa el agua?", "Which one soaks up water?"], "l": ["Stone", "Sponge", "Key"], "r": 1},
+  {"t": "toca", "f": ["Cal chupa a auga?", "¿Cuál chupa el agua?", "Which one drinks up the water?"], "l": ["Stone", "Sponge", "Key"], "r": 1},
   {"t": "clasifica", "f": ["Bebe auga ou non?", "¿Bebe agua o no?", "Does it soak up water or not?"], "l": ["Towel", "Plastic", "Cotton", "Car"], "c": ["Sponge", "Stone"], "v": [0, 1, 0, 1]},
   {"t": "ordena", "f": ["Que lle pasa á esponxa?", "¿Qué le pasa a la esponja?", "What happens to the sponge?"], "l": ["Sponge", "Drop", "Wet sponge"]},
   {"t": "conta", "f": ["Conta dez pingas!", "¡Cuenta diez gotas!", "Count ten drops!"], "l": ["Droplet"], "n": 10},

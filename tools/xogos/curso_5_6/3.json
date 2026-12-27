@@ -18,7 +18,7 @@
  "a_case_igualdade": [
   {"t": "destapa", "f": ["Ollos, mans e orellas, a pares!", "¡Ojos, manos y orejas, a pares!", "Eyes, hands and ears come in twos!"], "l": ["Eyes", "Hands", "Ears"]},
   {"t": "toca", "f": ["Onde ves os teus dous lados?", "¿Dónde ves tus dos lados?", "Where can you see both your sides?"], "l": ["Mirror", "Spoon", "Box"], "r": 0},
-  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "Match each part to its thing"], "l": ["Eyes", "Glasses", "Hands", "Gloves", "Feet", "Socks"]},
+  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "What does each part of you wear?"], "l": ["Eyes", "Glasses", "Hands", "Gloves", "Feet", "Socks"]},
   {"t": "toca", "f": ["Dentro de ti, que está á esquerda?", "Dentro de ti, ¿qué está a la izquierda?", "Inside you, what sits a bit left?"], "l": ["Nose", "Heart", "Mouth"], "r": 1},
   {"t": "clasifica", "f": ["Tes un ou tes dous?", "¿Tienes uno o tienes dos?", "Have you got one or two?"], "l": ["Nose", "Ears", "Tongue", "Feet"], "c": ["Sock puppet", "Pair of socks"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, chiscade un ollo no espello!", "¡Ahora, guiñad un ojo en el espejo!", "Now wink in the mirror!"], "l": ["Mirror"]}
@@ -51,9 +51,9 @@
  "a_illa_do_tesouro_do_salon": [
   {"t": "rasca", "f": ["Que hai agochado na illa?", "¿Qué hay escondido en la isla?", "What is hidden on the island?"], "l": ["Treasure"]},
   {"t": "toca", "f": ["Que che amosa onde buscar?", "¿Qué te enseña dónde buscar?", "What shows you where to look?"], "l": ["Spoon", "Map", "Pillow"], "r": 1},
-  {"t": "toca", "f": ["Cal ten catro esquinas?", "¿Cuál tiene cuatro esquinas?", "Which one has four corners?"], "l": ["Ball", "Circle", "Square"], "r": 2},
+  {"t": "toca", "f": ["Cal ten catro esquinas?", "¿Cuál tiene cuatro esquinas?", "Can you spot the four corners?"], "l": ["Ball", "Circle", "Square"], "r": 2},
   {"t": "ordena", "f": ["Plano, pistas e tesouro!", "¡Plano, pistas y tesoro!", "Map, clues, then treasure!"], "l": ["Map", "Listen", "Treasure"]},
-  {"t": "traza", "f": ["Segue o camiño ata o tesouro", "Sigue el camino hasta el tesoro", "Follow the path to the treasure!"], "l": ["Boy", "Treasure"], "figura": "camino"},
+  {"t": "traza", "f": ["Segue o camiño ata o tesouro", "Sigue el camino hasta el tesoro", "Take the path and find the treasure!"], "l": ["Boy", "Treasure"], "figura": "camino"},
   {"t": "fai", "f": ["Agora, agochade o voso tesouro!", "¡Ahora, esconded vuestro tesoro!", "Now hide your own treasure!"], "l": ["Map"]}
  ],
  "pezas_que_fan_letras": [

@@ -1,7 +1,7 @@
 {
  "o_xurado_da_lingua": [
   {"t": "destapa", "f": ["Quen é o xurado hoxe?", "¿Quién es el jurado hoy?", "Who is the judge today?"], "l": ["Mouth", "Tongue"]},
-  {"t": "toca", "f": ["Con que notas os sabores?", "¿Con qué notas los sabores?", "What do you taste with?"], "l": ["Elbow", "Tongue", "Knee"], "r": 1},
+  {"t": "toca", "f": ["Con que notas os sabores?", "¿Con qué notas los sabores?", "Which part of you tastes the flavours?"], "l": ["Elbow", "Tongue", "Knee"], "r": 1},
   {"t": "toca", "f": ["Cal é ácido?", "¿Cuál es ácido?", "Which one is sour?"], "l": ["Honey", "Bread", "Lemon"], "r": 2},
   {"t": "clasifica", "f": ["Doce coma o mel ou salgado coma o sal?", "¿Dulce como miel o salado como sal?", "Sweet like honey or salty like salt?"], "l": ["Cake", "Cheese", "Biscuit", "Olive"], "c": ["Honey", "Salt"], "v": [0, 1, 0, 1]},
   {"t": "parella", "f": ["Cada parte nota unha cousa", "Cada parte nota una cosa", "Match each part to what it senses"], "l": ["Nose", "Flower", "Tongue", "Honey"]},

@@ -8,7 +8,7 @@
  ],
  "o_libro_que_pasa": [
   {"t": "destapa", "f": ["Toc, toc! Que hai aquí?", "¡Toc, toc! ¿Qué hay aquí?", "Knock, knock! What is here?"], "l": ["Picture book"]},
-  {"t": "toca", "f": ["Con que escoitas o conto?", "¿Con qué escuchas el cuento?", "What do you listen with?"], "l": ["Ears", "Feet"], "r": 0},
+  {"t": "toca", "f": ["Con que escoitas o conto?", "¿Con qué escuchas el cuento?", "What hears the story?"], "l": ["Ears", "Feet"], "r": 0},
   {"t": "traza", "f": ["Fris! Pasa a folla", "¡Fris! Pasa la hoja", "Swish! Turn the page!"], "l": [], "figura": "arco"},
   {"t": "toca", "f": ["A avoa conta. Cal é o libro?", "La abuela cuenta. ¿Cuál es el libro?", "Story time! Which one is a book?"], "l": ["Ball", "Picture book"], "r": 1},
   {"t": "destapa", "f": ["De man en man, a quen lle toca?", "De mano en mano, ¿a quién le toca?", "Pass it on! Whose turn now?"], "l": ["Grandma", "Daddy", "Baby"]},
@@ -41,7 +41,7 @@
  "o_ceo_dende_a_manta": [
   {"t": "destapa", "f": ["Deitados! Que hai no ceo?", "¡Tumbados! ¿Qué hay en el cielo?", "Lie down! What is up there?"], "l": ["Cloud", "Branch", "Bird"]},
   {"t": "traza", "f": ["Fuuu! A nube vai co vento", "¡Fuuu! La nube va con el viento", "Whoosh! The cloud floats by!"], "l": ["Cloud"], "figura": "onda"},
-  {"t": "toca", "f": ["Que vai polo ceo?", "¿Qué va por el cielo?", "What is in the sky?"], "l": ["Shoe", "Cloud"], "r": 1},
+  {"t": "toca", "f": ["Que vai polo ceo?", "¿Qué va por el cielo?", "What floats up in the sky?"], "l": ["Shoe", "Cloud"], "r": 1},
   {"t": "rasca", "f": ["Frega as nubes. Quen asoma?", "Frota las nubes. ¿Quién asoma?", "Rub the clouds! Who peeps out?"], "l": ["Sun"]},
   {"t": "toca", "f": ["Onde nos deitamos a mirar?", "¿Dónde nos tumbamos a mirar?", "Where do we lie and look?"], "l": ["Blanket", "Pot"], "r": 0},
   {"t": "fai", "f": ["Agora, á manta a mirar o ceo!", "¡Ahora, a la manta a mirar el cielo!", "Now lie back and watch the sky!"], "l": ["Watch the sky"]}

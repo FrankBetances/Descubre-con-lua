@@ -50,7 +50,7 @@
   {"t": "fai", "f": ["Agora, repartide as galletas de papel!", "¡Ahora, repartid las galletas de papel!", "Now share out your paper biscuits!"], "l": ["Plate"]}
  ],
  "a_sombra_que_nos_coida": [
-  {"t": "rasca", "f": ["Quen che segue ao sol?", "¿Quién te sigue al sol?", "Who follows you in the sun?"], "l": ["Shadow"]},
+  {"t": "rasca", "f": ["Quen che segue ao sol?", "¿Quién te sigue al sol?", "Who walks behind you on sunny days?"], "l": ["Shadow"]},
   {"t": "toca", "f": ["Que pos na cabeza cando fai sol?", "¿Qué te pones en la cabeza si hace sol?", "What goes on your head in the sun?"], "l": ["Sock", "Scarf", "Cap"], "r": 2},
   {"t": "toca", "f": ["Onde se está máis fresco?", "¿Dónde se está más fresco?", "Where is it cooler?"], "l": ["Shade", "Sunny day", "Fire"], "r": 0},
   {"t": "clasifica", "f": ["Para o sol ou para o frío?", "¿Para el sol o para el frío?", "For sunshine or for cold?"], "l": ["Sun hat", "Scarf", "Sun cream", "Gloves"], "c": ["Sun", "Snowman"], "v": [0, 1, 0, 1]},

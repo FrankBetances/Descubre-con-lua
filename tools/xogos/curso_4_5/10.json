@@ -4,7 +4,7 @@
   {"t": "toca", "f": ["Con que escoitas o tambor?", "¿Con qué oyes el tambor?", "What do you hear the drum with?"], "l": ["Nose", "Ears", "Foot"], "r": 1},
   {"t": "ordena", "f": ["O camiño do tambor ata o pé", "El camino del tambor al pie", "From the drum to your foot"], "l": ["Drum", "Ears", "Foot"]},
   {"t": "toca", "f": ["Onde está o nocello?", "¿Dónde está el tobillo?", "Where is the ankle?"], "l": ["Knee", "Elbow", "Ankle"], "r": 2},
-  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "Match each part to its thing"], "l": ["Ears", "Drum", "Nose", "Flower"]},
+  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "Match each body part and its thing"], "l": ["Ears", "Drum", "Nose", "Flower"]},
   {"t": "fai", "f": ["Agora, se o tambor cala, quietos!", "¡Ahora, si calla el tambor, quietos!", "Now freeze when the drum stops!"], "l": ["When the drum stops, freeze"]}
  ],
  "palmada_elastica": [
@@ -51,7 +51,7 @@
  ],
  "largo_curto_largo": [
   {"t": "conta", "f": ["Unha palmada por cada anaco!", "¡Una palmada por cada trozo!", "One clap for each bit!"], "l": ["Clap"], "n": 4},
-  {"t": "toca", "f": ["Cal é a palabra máis longa?", "¿Cuál es la palabra más larga?", "Which word is the longest?"], "l": ["Sun", "Crocodile", "Bread"], "r": 1},
+  {"t": "toca", "f": ["Cal é a palabra máis longa?", "¿Cuál es la palabra más larga?", "Which of these words is the longest?"], "l": ["Sun", "Crocodile", "Bread"], "r": 1},
   {"t": "clasifica", "f": ["Longa coma elefante ou curta coma sol?", "¿Larga como elefante o corta como sol?", "Long like elephant or short like sun?"], "l": ["Crocodile", "Bread", "Butterfly", "Train"], "c": ["Elephant", "Sun"], "v": [0, 1, 0, 1]},
   {"t": "conta", "f": ["Cantos golpes ten tren?", "¿Cuántos golpes tiene tren?", "How many claps for train?"], "l": ["Clap"], "n": 1},
   {"t": "toca", "f": ["Cal soa cun só golpe?", "¿Cuál suena con un solo golpe?", "Which word has just one clap?"], "l": ["Butterfly", "Elephant", "Train"], "r": 2},

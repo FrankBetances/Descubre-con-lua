@@ -23,6 +23,18 @@ List<String> _textosAndroidEnArbore(WidgetTester tester) {
   return atopados;
 }
 
+/// Espera a que la pantalla lea sus ficheros de verdad, no un tiempo fijo: con
+/// la máquina cargada, 120 ms no bastaban y la rueda de carga no paraba nunca.
+Future<void> _cargado(WidgetTester tester) async {
+  for (var i = 0; i < 100; i++) {
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 120)),
+    );
+    await tester.pump();
+    if (find.byType(CircularProgressIndicator).evaluate().isEmpty) return;
+  }
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -59,10 +71,7 @@ void main() {
                 ),
               ),
             );
-            await tester.runAsync(
-              () => Future<void>.delayed(const Duration(milliseconds: 120)),
-            );
-            await tester.pump();
+            await _cargado(tester);
             await tester.pumpAndSettle();
 
             final scrollable = find.byType(Scrollable).first;
@@ -121,10 +130,7 @@ void main() {
                 ),
               ),
             );
-            await tester.runAsync(
-              () => Future<void>.delayed(const Duration(milliseconds: 120)),
-            );
-            await tester.pump();
+            await _cargado(tester);
             await tester.pumpAndSettle();
 
             expect(

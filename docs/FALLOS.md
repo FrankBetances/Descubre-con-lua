@@ -429,3 +429,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Claude Code montó las 400 actividades de Aprender jugando como fichas para leer (qué hace falta, seguridad, qué decirle, por qué pasa) y las llevó al build 29 sin que Frank viera antes una abierta al lado de lo que ya le gustaba. Frank: «Y está mal diseñado yo quiero que funcione con imágenes, pregunta seleccionando tarjetas y pequeñas frases al estilo de la rueda de los días». Lo hizo Claude Code.
 - Causa raíz: la orden de las ocho tarjetas no llevaba escrita la pantalla de la que copiar el diseño, y ningún control exigía que una actividad para niños se pudiera jugar.
 - Guarda: tools/gen_xogos.py, dentro de tools/gates.sh (falla si una sola de las 400 no tiene dibujo, una pregunta con tarjetas, el juego de su materia y frases cortas), y test/features/aprender/xogos_test.dart (cada juego se juega con el dedo hasta su celebración)
+
+## F-20261227-3 · El lanzamiento se paró en GitHub por un control que en local no se había corrido
+- Qué pasó: con la orden «Avanza y lanza el build», GitHub paró la rama porque 36 frases inglesas de los juegos nuevos se decían igual en meses o edades distintas. Claude Code había dicho que todos los controles estaban en verde. No llegó a main ni salió ningún build. Lo hizo Claude Code.
+- Causa raíz: la lista de controles que corría Claude Code estaba escrita a mano, fuera del repositorio, y no llevaba 24 de los que corre GitHub; además, el freno que mira cada envío no estaba enganchado en esta máquina.
+- Guarda: tools/gates_rapidos.sh (saca la lista de tools/gates.sh y de tools/generadores_al_dia.sh, falla si no sale entera y engancha el freno de cada envío) y tools/check_nada_repetido.py (ninguna frase inglesa de cinco palabras o más repetida entre unidades)

@@ -26,7 +26,7 @@
   {"t": "fai", "f": ["Agora, voltas no iogur!", "¡Ahora, vueltas en el yogur!", "Now swirl in the yoghurt!"], "l": ["Yoghurt"]}
  ],
  "a_roda": [
-  {"t": "rasca", "f": ["Frega! Que aparece?", "¡Frota! ¿Qué aparece?", "Rub! What can you see?"], "l": ["Wheel"]},
+  {"t": "rasca", "f": ["Frega! Que aparece?", "¡Frota! ¿Qué aparece?", "Rub, rub! What comes out?"], "l": ["Wheel"]},
   {"t": "toca", "f": ["Cal xira e xira?", "¿Cuál gira y gira?", "Which one turns round and round?"], "l": ["Cushion", "Box", "Wheel"], "r": 2},
   {"t": "conta", "f": ["Brum! Cantas rodas hai?", "¡Brum! ¿Cuántas ruedas hay?", "Vroom! How many wheels?"], "l": ["Wheel"], "n": 4},
   {"t": "clasifica", "f": ["Ten rodas ou non?", "¿Tiene ruedas o no?", "Wheels or no wheels?"], "l": ["Car", "Teddy", "Cushion", "Bike"], "c": ["Wheel", "Box"], "v": [0, 1, 1, 0]},
@@ -55,7 +55,7 @@
   {"t": "traza", "f": ["Dá unha volta amodiño", "Da una vuelta despacito", "Go round very slowly!"], "l": ["Planet Earth"], "figura": "circulo"},
   {"t": "toca", "f": ["Cal xira como ti?", "¿Cuál gira como tú?", "Which one spins like you?"], "l": ["Chair", "Spinning top", "Box"], "r": 1},
   {"t": "toca", "f": ["De día, quen está no ceo?", "De día, ¿quién está en el cielo?", "Who is up in daytime?"], "l": ["Sun", "Fish", "Teddy"], "r": 0},
-  {"t": "destapa", "f": ["Que hai no ceo?", "¿Qué hay en el cielo?", "What is in the sky?"], "l": ["Sun", "Moon", "Star"]},
+  {"t": "destapa", "f": ["Que hai no ceo?", "¿Qué hay en el cielo?", "Who lives up in the sky?"], "l": ["Sun", "Moon", "Star"]},
   {"t": "fai", "f": ["Agora, xirade amodiño!", "¡Ahora, girad despacito!", "Now spin round slowly!"], "l": ["Spin like the Earth"]}
  ],
  "punta_tacon_roda": [

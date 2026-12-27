@@ -18,7 +18,7 @@
   {"t": "mira", "f": ["Unha pedra enorme! Como a levamos?", "¡Una piedra enorme! ¿Cómo la llevamos?", "A giant stone! How can we move it?"], "l": ["Heavy"]},
   {"t": "toca", "f": ["Quen move mellor unha pedra pesada?", "¿Quién mueve mejor una piedra pesada?", "Who can best move a heavy stone?"], "l": ["Team", "Cat", "Duck"], "r": 0},
   {"t": "ordena", "f": ["Primeiro só, logo en equipo e tubos", "Primero solo, luego en equipo y tubos", "First alone, then a team, then rollers"], "l": ["Push", "Team", "Tube"]},
-  {"t": "clasifica", "f": ["Roda ou non roda?", "¿Rueda o no rueda?", "Does it roll or not?"], "l": ["Ball", "Book", "Tube", "House"], "c": ["Wheel", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "clasifica", "f": ["Roda ou non roda?", "¿Rueda o no rueda?", "Will it roll like a wheel?"], "l": ["Ball", "Book", "Tube", "House"], "c": ["Wheel", "Box"], "v": [0, 1, 0, 1]},
   {"t": "toca", "f": ["Que se pon debaixo para rodar a pedra?", "¿Qué se pone debajo para rodar la piedra?", "What goes under the stone to roll it?"], "l": ["Pillow", "Log", "Blanket"], "r": 1},
   {"t": "fai", "f": ["Agora, tirade todos á vez!", "¡Ahora, tirad todos a la vez!", "Now all pull together!"], "l": ["Pull up the rope"]}
  ],
@@ -53,7 +53,7 @@
   {"t": "toca", "f": ["Que xira e nos trae o amencer?", "¿Qué gira y nos trae el amanecer?", "What spins and brings us the sunrise?"], "l": ["House", "Planet Earth", "Clock"], "r": 1},
   {"t": "traza", "f": ["Debuxa o reloxo redondo", "Dibuja el reloj redondo", "Draw the round clock!"], "l": [], "figura": "circulo"},
   {"t": "ordena", "f": ["Amencer, día e noite", "Amanecer, día y noche", "Sunrise, day and night"], "l": ["Sunrise", "Sunny day", "Night"]},
-  {"t": "une", "f": ["Une as estrelas: sae o sol!", "Une las estrellas: ¡sale el sol!", "Join the stars and make the Sun!"], "l": ["Sun"], "figura": "sol"},
+  {"t": "une", "f": ["Une as estrelas: sae o sol!", "Une las estrellas: ¡sale el sol!", "Join the stars and wake the Sun!"], "l": ["Sun"], "figura": "sol"},
   {"t": "fai", "f": ["Agora, mirade pola fiestra!", "¡Ahora, mirad por la ventana!", "Now look out of your window!"], "l": ["Window"]}
  ],
  "facer_as_paces": [

@@ -54,6 +54,18 @@ def main() -> int:
         [*VOICE_DIR.glob("*.m4a"), *(pack.glob("*.m4a") if pack.exists() else [])]
     ) if VOICE_DIR.exists() else []
 
+    # --novas (F-20261227-3): solo las que main no tiene ya medidas, para el
+    # repaso rápido de tools/gates_rapidos.sh. GitHub las mide siempre todas.
+    if "--novas" in sys.argv:
+        git = ["git", "-C", str(ROOT)]
+        rutas = subprocess.run([*git, "diff", "--name-only", "origin/main", "--", "assets/voice"],
+                               capture_output=True, text=True, check=True).stdout.split()
+        rutas += subprocess.run([*git, "ls-files", "-o", "--exclude-standard", "assets/voice"],
+                                capture_output=True, text=True, check=True).stdout.split()
+        novas = {ROOT / r for r in rutas}
+        recordings = [r for r in recordings if r in novas]
+        print(f"Solo las {len(recordings)} grabaciones que main no tiene")
+
     if shutil.which("ffmpeg") is None:
         # Sin ffmpeg no se puede medir nada. Antes esto devolvía 0 y el gate
         # salía PASS: en CI no había ffmpeg instalado, así que este gate llevaba

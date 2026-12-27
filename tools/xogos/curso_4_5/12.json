@@ -25,7 +25,7 @@
   {"t": "fai", "f": ["Agora, a vosa lista á tenda!", "¡Ahora, vuestra lista a la tienda!", "Now take your list to the shop!"], "l": ["Shopping list"]}
  ],
  "antes_das_bombillas": [
-  {"t": "rasca", "f": ["Que alumea na noite?", "¿Qué alumbra en la noche?", "What shines in the night?"], "l": ["Candle"]},
+  {"t": "rasca", "f": ["Que alumea na noite?", "¿Qué alumbra en la noche?", "What gives us light at night?"], "l": ["Candle"]},
   {"t": "clasifica", "f": ["Alumea con lume ou con luz eléctrica?", "¿Alumbra con fuego o electricidad?", "Fire light or electric light?"], "l": ["Campfire", "Torch", "Fireplace", "Street lamp"], "c": ["Candle", "Light bulb"], "v": [0, 1, 0, 1]},
   {"t": "ordena", "f": ["Do máis antigo ao máis novo", "De lo más antiguo a lo más nuevo", "From oldest to newest"], "l": ["Campfire", "Candle", "Light bulb"]},
   {"t": "toca", "f": ["Que non había hai moitísimo tempo?", "¿Qué no había hace muchísimo?", "What did people not have long ago?"], "l": ["Fire", "Moon", "Light bulb"], "r": 2},
