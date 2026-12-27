@@ -1199,14 +1199,15 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 ## O-20261227-5 · En Aprender jugando, tocar dos veces dice el significado
 
 > (27/12/2026) «es una barbaridad, y hay un bug, en la nuevo modulo de aprender jugando cuando le toco dos veces no dice nada, y deberia decir el significado en idioma que este la app, ya sea español o gallego»
+> (27/12/2026) «Si»
 
 Estado: abierta
-Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda de los días: dice el significado en la lengua de la app).
+Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda de los días: dice el significado en la lengua de la app). El «Si» responde a la pregunta de Claude Code de si subir el arreglo a main en cuanto GitHub lo dé por bueno y lanzar el build de iPhone y el AAB de Android.
 
 - [x] En los doce juegos de Aprender jugando (Inicio, tarjeta de Aprender jugando, edad, una actividad), el segundo toque en un dibujo dice lo que significa en gallego o en castellano, según la app, y lo escribe junto a Lúa · evidencia: test/features/aprender/segundo_toque_test.dart
 - [x] Los dos toques en la frase en inglés dicen su significado en las dos lenguas, con su grabación en las 400 actividades · evidencia: test/features/aprender/segundo_toque_test.dart y tools/check_voice_coverage.py (4.976 grabaciones nuevas), docs/capturas/o20261227-segundo-toque.png
 - [x] Tocar de más no estropea el juego: ni cuenta otra vez, ni falla, ni deja otra cosa en el cesto · evidencia: test/features/aprender/segundo_toque_test.dart, test/features/aprender/xogos_test.dart
-- [ ] Frank lo tiene en el iPhone y en el AAB de Android · espera: el sí de Frank a otro lanzamiento (R-UN-BUILD) · evidencia:
+- [ ] Frank lo tiene en el iPhone y en el AAB de Android · espera: el único build · evidencia:
 
 ## O-20261227-4 · El AAB de Android con los juegos nuevos
 
@@ -1219,9 +1220,9 @@ Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda d
 Estado: abierta
 Fuente: .github/workflows/ci.yml (el paso que compila el AAB firmado en main, con el arreglo de F-20261227-5). La primera cita responde a la pregunta de Claude Code de si subir el arreglo a main y lanzar solo el build de Android para sacar el AAB.
 
-- [ ] Frank descarga un AAB firmado, sacado de main con los juegos nuevos, desde un enlace directo · espera: el único build · evidencia:
-- [ ] Lo que se le da a Frank es solo el AAB: el flujo que lo saca no publica ningún APK · espera: el único build · evidencia:
-- [ ] No sale otro build de iPhone con este lanzamiento · espera: el único build · evidencia:
+- [x] Frank descarga un AAB firmado, sacado de main con los juegos nuevos, desde un enlace directo · evidencia: .github/workflows/aab.yml, run 52141069210 (AAB 828, 486 MB, firma comprobada)
+- [x] Lo que se le da a Frank es solo el AAB: el flujo que lo saca no publica ningún APK · evidencia: .github/workflows/aab.yml y .github/workflows/ci.yml (el APK ya no se publica solo)
+- [x] No sale otro build de iPhone con este lanzamiento · evidencia: .github/workflows/ios-testflight.yml (sin run nuevo para 8b2459ee1)
 
 ## O-20261227-3 · Terminar lo pendiente y llevarlo todo a main
 

@@ -1,17 +1,18 @@
 name: AAB de Android
 
-# O-20261227-4. Frank: «yo quiero mi version android AHORA». Saca solo el AAB
-# firmado de un commit de main cuyas pruebas ya salieron en verde: no repite la
-# hora de pruebas ni publica ningún APK. Lleva el mismo número que el run de
-# Gates de main de ese commit, así que es el mismo build, adelantado.
-#
-# Se lanza al cambiar este fichero en la rama de trabajo (COMMIT, abajo) o a mano.
+# O-20261227-4. Frank: «yo quiero mi version android AHORA». Al entrar en main
+# código de la app, saca solo el AAB firmado, sin repetir la hora de pruebas: ya
+# pasaron en la rama, con ese mismo commit, y se comprueba antes de compilar. No
+# publica ningún APK. Lleva el mismo número que el run de Gates de main.
 on:
   push:
     branches:
-      - claude/**
+      - main
     paths:
-      - '.github/workflows/aab.yml'
+      - 'android/**'
+      - 'lib/**'
+      - 'assets/**'
+      - 'pubspec.yaml'
   workflow_dispatch:
 
 permissions:
@@ -23,7 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  COMMIT: 8b2459ee1eed1108bef05fa7f873f2cbdbe6745a
+  COMMIT: ${{ github.sha }}
 
 jobs:
   aab:
@@ -35,17 +36,22 @@ jobs:
         with:
           ref: ${{ env.COMMIT }}
       - name: Permiso de Frank y pruebas de este commit en verde
-        timeout-minutes: 3
+        timeout-minutes: 6
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           python3 tools/frenos_frank.py --build
-          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$COMMIT&event=push&per_page=50")
+          # El run de Gates de main nace a la vez que este: se le da un momento.
+          for _ in $(seq 1 15); do
+            runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$COMMIT&event=push&per_page=50")
+            numero=$(jq '[.workflow_runs[] | select(.name=="Gates" and .head_branch=="main") | .run_number] | max // 0' <<<"$runs")
+            [ "$numero" -gt 0 ] && break
+            sleep 10
+          done
           verdes=$(jq '[.workflow_runs[] | select(.name=="Gates" and .conclusion=="success")] | length' <<<"$runs")
           [ "$verdes" -ge 1 ] || { echo "::error::Las pruebas de $COMMIT no están en verde."; exit 1; }
-          numero=$(jq '[.workflow_runs[] | select(.name=="Gates" and .head_branch=="main") | .run_number] | max // 0' <<<"$runs")
-          [ "$numero" -gt 819 ] || { echo "::error::$COMMIT no está en main."; exit 1; }
+          [ "$numero" -gt 828 ] || { echo "::error::$COMMIT no está en main."; exit 1; }
           echo "NUMERO=$numero" >> "$GITHUB_ENV"
           echo "AAB $numero, commit $COMMIT" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Set up Java
@@ -92,6 +98,9 @@ jobs:
       - name: Voces de Android en Opus
         timeout-minutes: 75
         run: python3 tools/voces_android.py --en-el-servidor | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Agrupar las voces gallegas y castellanas
+        timeout-minutes: 5
+        run: python3 tools/bancos_android.py --agrupar | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Escribir la clave de firma desde los secrets
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 }}
@@ -130,15 +139,17 @@ jobs:
           a=$(sed -n 's/.*SHA256: *//p' build/a.txt | head -1)
           b=$(sed -n 's/.*SHA256: *//p' build/b.txt | head -1)
           [ -n "$a" ] && [ "$a" = "$b" ] || { echo "::error::El AAB no va firmado con la clave de la app."; exit 1; }
+          python3 tools/bancos_android.py --comprobar "$aab" | tee -a "$GITHUB_STEP_SUMMARY"
           python3 - "$aab" <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
           import os, sys, zipfile
           from pathlib import Path
           z = zipfile.ZipFile(sys.argv[1]).infolist()
+          # Las gallegas y castellanas van en bancos: las cuenta --comprobar.
           voces = sum(i.filename.endswith(".m4a") for i in z)
-          repo = sum(len(list(Path(c).rglob("*.m4a"))) for c in ("assets/voice", "assets/voice_pack"))
+          repo = len(list(Path("assets/voice").rglob("*.m4a")))
           base = sum(i.compress_size for i in z if i.filename.startswith("base/"))
           todo = os.path.getsize(sys.argv[1])
-          print(f"AAB {os.environ['NUMERO']}: firma correcta, {voces} voces de {repo}, "
+          print(f"AAB {os.environ['NUMERO']}: firma correcta, {voces} voces inglesas de {repo}, "
                 f"{todo / 1e6:.0f} MB en total, módulo base {base / 1048576:.0f} MB.")
           sys.exit(voces != repo or base > 471859200 or todo > 500000000)
           PY
