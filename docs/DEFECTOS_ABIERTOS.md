@@ -9,6 +9,7 @@ quede una línea así: primero se arregla, se quita la línea y después se sube
 Abiertos:
 
 Cerrados:
+· 27/12/2026. El Android 825 no salió: la máquina de GitHub se cayó al compilar el fichero firmado en main. Lo hizo Claude Code. · cerrado en el código el 27/12/2026: tools/check_ci_timeouts.py. Falta que Frank pida lanzar el Android.
 · 27/12/2026. Visto por Frank en su iPhone (build 29): las 400 actividades de Aprender jugando se abren como una hoja de texto, sin dibujos, sin preguntas con tarjetas y sin trazos. Lo hizo Claude Code. · cerrado el 27/12/2026: las 400 se juegan pantalla a pantalla; lo comprueban test/features/aprender/xogos_test.dart y tools/gen_xogos.py. Falta que Frank lo vea.
 · 26/12/2026. En Inicio, En casa, Hoy, La sesión de 5 minutos, al abrir un momento del día, la actividad salía sin el botón de escuchar aunque su voz está grabada. Lo hizo Claude Code. · cerrado el 26/12/2026: el altavoz sale en las dos pantallas; lo comprueba test/features/rutinas/franxas_hoxe_test.dart en las cinco edades.
 · 26/12/2026. En Aprender jugando y en los momentos del día, con la letra grande del móvil, al pulsar «En inglés» el botón para volver quedaba justo debajo de lo que se ve. Lo hizo Claude Code. · cerrado el 26/12/2026: la lista baja lo justo para enseñarlo; lo comprueba test/features/aprender/aprender_xogando_test.dart, que abre las 400 actividades con letra 1,6.

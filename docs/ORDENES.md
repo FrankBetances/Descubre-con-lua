@@ -1215,7 +1215,7 @@ Estado: abierta
 Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/workflows/ios-testflight.yml (iPhone); el diseño, el de O-20261227-1, que Frank ha visto en docs/capturas/o20261227-rueda-y-juegos.png.
 
 - [ ] Los juegos nuevos están en main, con su comprobación en verde en la rama y en main · espera: el único build · evidencia:
-- [ ] Un solo lanzamiento: el fichero firmado para Google Play sale del run de main y la app de iPhone llega a TestFlight · espera: el único build · evidencia:
+- [ ] Un solo lanzamiento: el fichero firmado para Google Play sale del run de main y la app de iPhone llega a TestFlight · espera: el Android, que no salió (F-20261227-5) y necesita la orden de Frank; el iPhone 30 ya está en TestFlight, run 52117828557, 466 MB
 
 ## O-20261227-1 · Aprender jugando se juega como un día de la rueda: imágenes, preguntas con tarjetas y frases pequeñas
 

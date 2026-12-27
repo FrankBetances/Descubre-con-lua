@@ -21,7 +21,8 @@ Este gate falla si, en .github/workflows/*.yml:
   - un workflow que despierta tras otro (`workflow_run`) cancela runs a nivel de
     workflow o no pregunta antes si hace falta correr (F-20261225-4);
   - las voces de Android se comprimen en fila con los gates, o el techo del job
-    no da para hacerlo desde cero (F-20261227-4).
+    no da para hacerlo desde cero (F-20261227-4);
+  - el AAB se compila con el demonio de Gradle vivo o sin límite (F-20261227-5).
 """
 from __future__ import annotations
 
@@ -79,6 +80,12 @@ def main() -> int:
                         fallos.append(f"{wf.name} · «{nome}»: bundletool sin -Xmx")
                     if not gradle_parado:
                         fallos.append(f"{wf.name} · «{nome}»: bundletool con el demonio de Gradle vivo")
+                # F-20261227-5: compilar el AAB con el demonio del APK aún vivo.
+                m = re.search(r"\bflutter build appbundle\b", run)
+                if m and "pkill -f GradleDaemon" not in run[:m.start()]:
+                    fallos.append(f"{wf.name} · «{nome}»: compila el AAB sin parar antes el demonio de Gradle")
+                if m and "timeout-minutes" not in paso:
+                    fallos.append(f"{wf.name} · «{nome}»: compila el AAB sin timeout-minutes")
                 # F-20261224-1: reescribir el AAB (medio giga) con el demonio vivo
                 # apagó la máquina de main. Compilar lo vuelve a abrir.
                 for linea in run.splitlines():

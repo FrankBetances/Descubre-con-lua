@@ -439,3 +439,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: Claude Code cambió la compresión de las voces de Android para que cupieran las nuevas, y eso obliga a rehacer las 91.000 desde cero. En GitHub se hacía en fila detrás de las pruebas, con 110 minutos de límite para todo: no daba tiempo. Lo vio Claude Code mirando el run antes de que subiera nada a main, paró su subida automática y no salió ningún build. Lo hizo Claude Code.
 - Causa raíz: al cambiar la compresión no se calculó cuánto tardaría GitHub sin las voces ya guardadas de otros runs.
 - Guarda: tools/check_ci_timeouts.py (falla si las voces no se comprimen en paralelo a las pruebas o si el límite no da para hacerlas desde cero)
+
+## F-20261227-5 · La máquina de main se cayó al compilar el fichero firmado de Android
+- Qué pasó: en el lanzamiento único, el iPhone (build 30) llegó a TestFlight y el Android 825 no salió. El run 52117828535 pasó todos los gates y GitHub perdió la máquina en «Compilar el AAB firmado» («The hosted runner lost communication with the server»). El mismo commit había compilado en la rama. Lo hizo Claude Code.
+- Causa raíz: en la rama se paraba el demonio de Gradle antes de compilar el AAB, y en el paso de main no; los arreglos de F-20261222-1 y F-20261224-1 no miraron ese paso, que además no tenía límite de tiempo. Que fuera la memoria es una inferencia, no una medida.
+- Guarda: tools/check_ci_timeouts.py (falla si cualquier paso compila el AAB sin parar antes el demonio o sin límite de tiempo; en rojo con el flujo anterior) y .github/workflows/ci.yml (escribe la memoria y el disco libres antes de compilar)
