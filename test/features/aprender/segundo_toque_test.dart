@@ -19,15 +19,25 @@ import 'package:descubre_con_lua/features/aprender/xogos/vista_xogo.dart';
 void main() {
   final pasos = <TipoXogo, PasoXogo>{};
   setUpAll(() {
-    for (final f in Directory('assets/content/actividades')
+    // En orden fijo: cada máquina lista los ficheros a su manera, y el paso
+    // elegido cambiaba de una a otra.
+    final ficheros = Directory('assets/content/actividades')
         .listSync()
         .whereType<File>()
-        .where((f) => f.path.contains('actividades_'))) {
+        .where((f) => f.path.contains('actividades_'))
+        .toList()
+      ..sort((a, b) => a.path.compareTo(b.path));
+    for (final f in ficheros) {
       final c = CatalogoActividades.fromJson(
           jsonDecode(f.readAsStringSync()) as Map<String, dynamic>);
       for (final a in c.actividades) {
         for (final x in a.xogo) {
-          if (x.laminas.isNotEmpty) pasos.putIfAbsent(x.tipo, () => x);
+          if (x.laminas.isEmpty) continue;
+          // Mejor uno con varios dibujos: también se prueba cambiar de uno a otro.
+          final xa = pasos[x.tipo];
+          if (xa == null || (xa.laminas.length < 2 && x.laminas.length > 1)) {
+            pasos[x.tipo] = x;
+          }
         }
       }
     }

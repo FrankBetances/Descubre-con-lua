@@ -1200,6 +1200,7 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 
 > (27/12/2026) «es una barbaridad, y hay un bug, en la nuevo modulo de aprender jugando cuando le toco dos veces no dice nada, y deberia decir el significado en idioma que este la app, ya sea español o gallego»
 > (27/12/2026) «Si»
+> (27/12/2026) «Lanza el build ya»
 
 Estado: abierta
 Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda de los días: dice el significado en la lengua de la app). El «Si» responde a la pregunta de Claude Code de si subir el arreglo a main en cuanto GitHub lo dé por bueno y lanzar el build de iPhone y el AAB de Android.
