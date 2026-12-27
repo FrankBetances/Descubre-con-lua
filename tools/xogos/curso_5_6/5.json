@@ -1,0 +1,68 @@
+{
+ "o_mapa_das_bolboretas": [
+  {"t": "destapa", "f": ["Tes bolboretas na barriga?", "¿Tienes mariposas en la tripa?", "Butterflies in your tummy?"], "l": ["Butterfly", "Belly"]},
+  {"t": "toca", "f": ["Onde notas as bolboretas?", "¿Dónde notas las mariposas?", "Where do you feel the butterflies?"], "l": ["Knee", "Belly", "Elbow"], "r": 1},
+  {"t": "toca", "f": ["Que latexa máis rápido cos nervios?", "¿Qué late más rápido con los nervios?", "What beats faster when you are nervous?"], "l": ["Heart", "Nose", "Hair"], "r": 0},
+  {"t": "toca", "f": ["Que cara está nerviosa?", "¿Qué cara está nerviosa?", "Which face looks nervous?"], "l": ["Happy", "Calm", "Nervous"], "r": 2},
+  {"t": "toca", "f": ["Que che axuda a calmar?", "¿Qué te ayuda a calmarte?", "What helps you calm down?"], "l": ["Shout", "Breathe", "Run"], "r": 1},
+  {"t": "pinta", "f": ["Pinta a cor que sintas", "Pinta el color que sientas", "Paint the colour you feel!"], "l": []},
+  {"t": "fai", "f": ["Agora, debuxade a vosa silueta!", "¡Ahora, dibujad vuestra silueta!", "Now draw round your shape!"], "l": ["Paper"]}
+ ],
+ "o_recado_da_neveira": [
+  {"t": "destapa", "f": ["Hai unha nota agardando!", "¡Hay una nota esperando!", "A note is waiting for you!"], "l": ["Paper"]},
+  {"t": "toca", "f": ["Sal... ta! Que pide a nota?", "Sal... ta. ¿Qué pide la nota?", "Read it. What does the note ask?"], "l": ["Sleep", "Eat", "Jump"], "r": 2},
+  {"t": "toca", "f": ["Co... me! Que facemos?", "Co... me. ¿Qué hacemos?", "A new note. What do we do?"], "l": ["Eat", "Run", "Sing"], "r": 0},
+  {"t": "conta", "f": ["Sal-ta: dúas palmadas!", "Sal-ta: ¡dos palmadas!", "Two claps for two bits!"], "l": ["Clap"], "n": 2},
+  {"t": "clasifica", "f": ["Fai ruído ou vai en silencio?", "¿Hace ruido o va en silencio?", "Noisy or quiet?"], "l": ["Drum", "Snail", "Bell", "Butterfly"], "c": ["Thunder", "Feather"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, deixade o voso recado!", "¡Ahora, dejad vuestro recado!", "Now leave your own note!"], "l": ["Pencil"]}
+ ],
+ "as_torres_que_se_falan": [
+  {"t": "destapa", "f": ["Sen móbil! Como falamos?", "¡Sin móvil! ¿Cómo hablamos?", "No phones! How can we talk?"], "l": ["Tower"]},
+  {"t": "toca", "f": ["Con que se facían sinais de lonxe?", "¿Con qué se hacían señales de lejos?", "What did people signal with, far off?"], "l": ["Spoon", "Fire", "Pillow"], "r": 1},
+  {"t": "clasifica", "f": ["Avisa con luz ou con son?", "¿Avisa con luz o con sonido?", "Does it signal with light or sound?"], "l": ["Torch", "Bell", "Fire", "Whistle"], "c": ["Light", "Drum"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Tres sinais! Conta as lanternas", "¡Tres señales! Cuenta las linternas", "Three signals! Count the torches"], "l": ["Torch"], "n": 3},
+  {"t": "ordena", "f": ["Acende, mira e responde", "Enciende, mira y responde", "Shine, look, then answer"], "l": ["Torch", "Eyes", "Thumbs up"]},
+  {"t": "fai", "f": ["Agora, falade con lanternas!", "¡Ahora, hablad con linternas!", "Now talk with your torches!"], "l": ["Torch"]}
+ ],
+ "a_nota_das_pazes": [
+  {"t": "destapa", "f": ["Unha pelota e unha rifa!", "¡Una pelota y una riña!", "One ball and a quarrel!"], "l": ["Teddy", "Rabbit", "Ball"]},
+  {"t": "toca", "f": ["Cal fai as paces?", "¿Cuál hace las paces?", "Which one makes peace?"], "l": ["Push", "Angry", "Sorry"], "r": 2},
+  {"t": "traza", "f": ["Escribe o P de paz", "Escribe la P de paz", "Write P for peace!"], "l": [], "figura": "P"},
+  {"t": "pinta", "f": ["Debuxa algo bonito na nota", "Dibuja algo bonito en la nota", "Draw something kind on the note!"], "l": ["Heart"]},
+  {"t": "ordena", "f": ["Enfado, nota e aperta", "Enfado, nota y abrazo", "Cross, then a note, then a hug"], "l": ["Angry", "Letter", "Big hug"]},
+  {"t": "fai", "f": ["Agora, levádelle a nota ao coello!", "¡Ahora, llevad la nota al conejo!", "Now take the note to Rabbit!"], "l": ["Rabbit"]}
+ ],
+ "o_raio_que_dobra": [
+  {"t": "destapa", "f": ["A luz vai dobrar a esquina!", "¡La luz va a doblar la esquina!", "Light is going round the corner!"], "l": ["Torch", "Mirror", "Teddy"]},
+  {"t": "traza", "f": ["A luz vai en liña recta", "La luz va en línea recta", "Light goes in a straight line!"], "l": ["Torch", "Mirror"], "figura": "recta"},
+  {"t": "toca", "f": ["Que fai volver a luz?", "¿Qué hace que vuelva la luz?", "What bounces the light back?"], "l": ["Pillow", "Mirror", "Sock"], "r": 1},
+  {"t": "traza", "f": ["Rebota coma unha pelota!", "¡Rebota como una pelota!", "It bounces like a ball!"], "l": ["Ball"], "figura": "salto"},
+  {"t": "clasifica", "f": ["A luz pasa ou non pasa?", "¿La luz pasa o no pasa?", "Does light go through or not?"], "l": ["Glass jar", "Book", "See-through", "Shoe"], "c": ["Window", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, levade a luz ao peluche!", "¡Ahora, llevad la luz al peluche!", "Now bounce light onto teddy!"], "l": ["Torch"]}
+ ],
+ "o_reparto_das_galletas": [
+  {"t": "destapa", "f": ["Trece galletas e tres bocas!", "¡Trece galletas y tres bocas!", "Thirteen biscuits, three mouths!"], "l": ["Biscuit"]},
+  {"t": "conta", "f": ["Cantos pratos hai que poñer?", "¿Cuántos platos hay que poner?", "Three friends: how many plates?"], "l": ["Plate"], "n": 3},
+  {"t": "conta", "f": ["Catro para cada prato!", "¡Cuatro para cada plato!", "Four on each plate!"], "l": ["Biscuit"], "n": 4},
+  {"t": "conta", "f": ["E cantas sobran?", "¿Y cuántas sobran?", "And how many are left over?"], "l": ["Biscuit"], "n": 1},
+  {"t": "toca", "f": ["Que é máis xusto coa que sobra?", "¿Qué es más justo con la que sobra?", "What is fair with the spare one?"], "l": ["Push", "Share", "Angry"], "r": 1},
+  {"t": "traza", "f": ["Escribe o catro de cada un", "Escribe el cuatro de cada uno", "Write four for each friend!"], "l": [], "figura": "4"},
+  {"t": "fai", "f": ["Agora, repartide as galletas de papel!", "¡Ahora, repartid las galletas de papel!", "Now share out your paper biscuits!"], "l": ["Plate"]}
+ ],
+ "a_sombra_que_nos_coida": [
+  {"t": "rasca", "f": ["Quen che segue ao sol?", "¿Quién te sigue al sol?", "Who follows you in the sun?"], "l": ["Shadow"]},
+  {"t": "toca", "f": ["Que pos na cabeza cando fai sol?", "¿Qué te pones en la cabeza si hace sol?", "What goes on your head in the sun?"], "l": ["Sock", "Scarf", "Cap"], "r": 2},
+  {"t": "toca", "f": ["Onde se está máis fresco?", "¿Dónde se está más fresco?", "Where is it cooler?"], "l": ["Shade", "Sunny day", "Fire"], "r": 0},
+  {"t": "clasifica", "f": ["Para o sol ou para o frío?", "¿Para el sol o para el frío?", "For sunshine or for cold?"], "l": ["Sun hat", "Scarf", "Sun cream", "Gloves"], "c": ["Sun", "Snowman"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Debuxa o sol amigo", "Dibuja el sol amigo", "Draw a friendly sun!"], "l": [], "figura": "sol"},
+  {"t": "fai", "f": ["Agora, buscade a vosa sombra!", "¡Ahora, buscad vuestra sombra!", "Now look for your shadow!"], "l": ["Cap"]}
+ ],
+ "falar_coas_mans_e_a_cara": [
+  {"t": "destapa", "f": ["Sen voz! Como falas?", "¡Sin voz! ¿Cómo hablas?", "No voice! How can you talk?"], "l": ["Hands", "Face"]},
+  {"t": "toca", "f": ["Que cara está preocupada?", "¿Qué cara está preocupada?", "Which face looks worried?"], "l": ["Happy", "Worried", "Sleepy"], "r": 1},
+  {"t": "clasifica", "f": ["Fala coa voz ou coas mans?", "¿Habla con la voz o con las manos?", "Is it voice or hands?"], "l": ["Sing", "Hand wave", "Shout", "Thumbs up"], "c": ["Mouth", "Hands"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Como dis adeus sen abrir a boca?", "¿Cómo dices adiós sin abrir la boca?", "How do you wave goodbye silently?"], "l": ["Hand wave", "Sleep", "Jump"], "r": 0},
+  {"t": "parella", "f": ["Cada cara co seu momento", "Cada cara con su momento", "Match each face to its moment"], "l": ["Surprised", "Present", "Sleepy", "Bed"]},
+  {"t": "fai", "f": ["Agora, falade coas mans!", "¡Ahora, hablad con las manos!", "Now talk with your hands!"], "l": ["Hands"]}
+ ]
+}

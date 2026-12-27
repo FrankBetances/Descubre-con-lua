@@ -141,6 +141,54 @@ def no():
     return o
 
 
+def lince():
+    o = fondo("#dcfce7") + suelo(88)
+    C, B = "#d97706", "#7c2d12"
+    o.append(E(80, 96, 40, 22, C, B, 3))
+    for s in (-1, 1):
+        o.append(P([(80 + s * 14, 28), (80 + s * 40, 6), (80 + s * 37, 44)], C, B, 3))
+        o.append(P([(80 + s * 21, 28), (80 + s * 36, 14), (80 + s * 33, 38)], "#fde68a"))
+        # los pinceles negros de las orejas y las patillas: lo que lo hace lince
+        o.append(L(f"M{80 + s * 40} 8 L{80 + s * 47} 1", "#111827", 5))
+        o.append(P([(80 + s * 26, 54), (80 + s * 44, 80), (80 + s * 20, 74)], "#fffbeb", B, 2.5))
+    o.append(E(80, 48, 32, 29, C, B, 3))
+    o += [E(68, 62, 13, 11, "#fffbeb"), E(92, 62, 13, 11, "#fffbeb")]
+    for x, y in ((60, 30), (72, 25), (88, 25), (100, 30), (66, 36), (94, 36)):
+        o.append(E(x, y, 2.6, 2.6, B))
+    for x in (67, 93):
+        o += [E(x, 46, 6.5, 6, "#fde047", "#111827", 2), E(x, 46, 2, 5, "#111827")]
+    o.append(P([(75, 56), (85, 56), (80, 62)], "#7f1d1d"))
+    o.append(L("M80 62 L80 67 M80 67 Q75 72 70 68 M80 67 Q85 72 90 68", "#111827", 2.5))
+    return o
+
+
+def frauta_oso():
+    o = fondo("#1f2937") + suelo(84, "#6b4a2f", "#3f2a18")
+    H, B = "#f5ecd7", "#8a6d3b"
+    o += tubo([(24, 66), (136, 34)], H, B, 17)
+    o += [E(22, 61, 9, 8, H, B, 2.5), E(26, 73, 9, 8, H, B, 2.5), L("M28 65 L40 61", H, 14)]
+    for i in range(5):
+        o.append(E(56 + i * 15, 56.8 - i * 4.3, 4, 3.6, "#3f2a18"))
+    o.append(E(138, 33.5, 4, 6.5, "#3f2a18", B, 2))
+    return o
+
+
+def muino():
+    o = fondo("#bae6fd") + suelo(82)
+    o.append(P([(62, 40), (98, 40), (108, 92), (52, 92)], "#f8fafc", "#475569", 3))
+    o.append(P([(56, 42), (104, 42), (80, 14)], "#dc2626", "#7f1d1d", 3))
+    o += [R(72, 70, 16, 22, 3, "#92400e", "#451a03", 2.5), R(74, 52, 12, 10, 2, "#38bdf8", "#475569", 2)]
+    for g in (45, 135, 225, 315):
+        a = math.radians(g)
+        ux, uy = math.cos(a), math.sin(a)
+        p = lambda d, l: (round(80 + ux * d - uy * l, 1), round(36 + uy * d + ux * l, 1))
+        o.append(L(f"M80 36 L{p(44, 0)[0]} {p(44, 0)[1]}", "#78350f", 3.5))
+        o.append(P([p(14, 0), p(44, 0), p(44, 11), p(14, 11)], "#fef3c7", "#78350f", 2.5))
+        o.append(L(f"M{p(29, 0)[0]} {p(29, 0)[1]} L{p(29, 11)[0]} {p(29, 11)[1]}", "#78350f", 1.8))
+    o.append(E(80, 36, 5, 5, "#78350f"))
+    return o
+
+
 # nombre inglés: (clave, gl, es, dibujo, qué se ve)
 DEBUXOS = {
     "Cave painting": ("pal_xogo_pintura_cova", "Pintura da cova", "Pintura de la cueva", pintura_cova, "Un bisonte rojo y una mano pintados en la pared de una cueva."),
@@ -153,6 +201,9 @@ DEBUXOS = {
     "Clay": ("pal_xogo_arxila", "Arxila", "Arcilla", arxila, "Un montón de arcilla y un cuenco hecho con ella."),
     "Flour": ("pal_xogo_farina", "Fariña", "Harina", farina, "Un saco de harina con una espiga y un montón de harina blanca."),
     "Sundial": ("pal_xogo_reloxo_sol", "Reloxo de sol", "Reloj de sol", reloxo_sol, "Un reloj de sol de piedra con su sombra."),
+    "Old windmill": ("pal_xogo_muino", "Muíño", "Molino", muino, "Un molino de viento con sus cuatro aspas."),
+    "Lynx": ("pal_xogo_lince", "Lince", "Lince", lince, "La cara de un lince con sus pinceles negros en las orejas."),
+    "Bone flute": ("pal_xogo_frauta_oso", "Frauta de óso", "Flauta de hueso", frauta_oso, "Una flauta hecha con un hueso, con cinco agujeros."),
     "Knot": ("pal_xogo_no", "Nó", "Nudo", no, "Una cuerda roja con un nudo en el medio."),
 }
 

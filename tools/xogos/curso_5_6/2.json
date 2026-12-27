@@ -1,0 +1,70 @@
+{
+ "a_cancion_do_gato_con_zapato": [
+  {"t": "destapa", "f": ["Un gato cun zapato! Vaia par!", "¡Un gato con zapato! ¡Vaya pareja!", "A cat with a shoe, what a pair!"], "l": ["Cat", "Shoe"]},
+  {"t": "toca", "f": ["Cal remata coma gato?", "¿Cuál termina como gato?", "Say them aloud. Which one matches?"], "l": ["Dog", "Cow", "Duck"], "r": 2},
+  {"t": "parella", "f": ["Xunta as que riman!", "¡Junta las que riman!", "Say them aloud and match them!"], "l": ["Cat", "Shoe", "Lorry", "Plane"]},
+  {"t": "clasifica", "f": ["Rima con gato ou con camión?", "¿Rima con gato o con camión?", "Say it aloud. Which basket?"], "l": ["Duck", "Plane", "Shoe", "Heart"], "c": ["Cat", "Lorry"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Za-pa-to: tres palmadas!", "Za-pa-to: ¡tres palmadas!", "Clap three times for the word!"], "l": ["Clap"], "n": 3},
+  {"t": "fai", "f": ["Agora, a cantar con palmas!", "¡Ahora, a cantar con palmas!", "Now sing and clap together!"], "l": ["Sing"]}
+ ],
+ "a_proba_dos_dous_avions": [
+  {"t": "destapa", "f": ["Dous avións, unha carreira!", "¡Dos aviones, una carrera!", "Two planes, one race!"], "l": ["Fold paper", "Plane"]},
+  {"t": "ordena", "f": ["Dobra, lanza e volve atrás", "Dobla, lanza y vuelve atrás", "Fold, throw, then walk back"], "l": ["Fold paper", "Throw", "Walk backwards"]},
+  {"t": "conta", "f": ["Tres lanzamentos por avión!", "¡Tres lanzamientos por avión!", "Three throws for each plane!"], "l": ["Plane"], "n": 3},
+  {"t": "traza", "f": ["Voa co avión ata alá", "Vuela con el avión hasta allá", "Fly the plane far away!"], "l": ["Plane"], "figura": "arco"},
+  {"t": "toca", "f": ["Que sostén o avión mentres voa?", "¿Qué sostiene al avión mientras vuela?", "What holds up a flying plane?"], "l": ["Sand", "Wind", "Salt"], "r": 1},
+  {"t": "clasifica", "f": ["Voa ou non voa?", "¿Vuela o no vuela?", "Does it fly or not?"], "l": ["Bird", "Table", "Butterfly", "Shoe"], "c": ["Plane", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, lanzade os dous avións!", "¡Ahora, lanzad los dos aviones!", "Now fly your two planes!"], "l": ["Paper"]}
+ ],
+ "o_tubo_que_canta": [
+  {"t": "destapa", "f": ["Tes un instrumento dentro!", "¡Tienes un instrumento dentro!", "You have an instrument inside!"], "l": ["Sing"]},
+  {"t": "toca", "f": ["Onde notas vibrar a voz?", "¿Dónde notas vibrar la voz?", "Where can you feel your voice buzz?"], "l": ["Knee", "Neck", "Foot"], "r": 1},
+  {"t": "toca", "f": ["Que sae do peito e fai soar a voz?", "¿Qué sale del pecho y hace sonar la voz?", "What comes from your chest to make sound?"], "l": ["Blow", "Sleep", "Eat"], "r": 0},
+  {"t": "clasifica", "f": ["Voz aguda ou voz grave?", "¿Voz aguda o voz grave?", "A high voice or a low voice?"], "l": ["Mouse", "Lion", "Chick", "Cow"], "c": ["Bird", "Bear"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Sobe e baixa coa voz!", "¡Sube y baja con la voz!", "Go up and down with your voice!"], "l": ["Sing"], "figura": "montes"},
+  {"t": "fai", "f": ["Agora, prestade a voz ao oso!", "¡Ahora, prestad la voz al oso!", "Now give your voice to teddy!"], "l": ["Teddy"]}
+ ],
+ "circulos_e_estrelas_de_cor": [
+  {"t": "destapa", "f": ["Dous artistas, dúas formas!", "¡Dos artistas, dos formas!", "Two artists, two shapes!"], "l": ["Circle", "Star"]},
+  {"t": "toca", "f": ["Con que trazas un círculo redondo?", "¿Con qué trazas un círculo redondo?", "What can you draw round for a circle?"], "l": ["Spoon", "Plate", "Shoe"], "r": 1},
+  {"t": "clasifica", "f": ["Círculo ou estrela?", "¿Círculo o estrella?", "A circle or a star?"], "l": ["Wheel", "Starfish", "Coin", "Brightest star"], "c": ["Circle", "Star"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Pinta voltas coma Sonia", "Haz círculos como Sonia", "Make circles like Sonia!"], "l": [], "figura": "circulo"},
+  {"t": "une", "f": ["Estrelas coma as de Joan!", "¡Estrellas como las de Joan!", "Stars just like Joan's!"], "l": ["Star"], "figura": "estrela"},
+  {"t": "pinta", "f": ["Pinta coas cores máis vivas", "Pinta con los colores más vivos", "Paint with your brightest colours!"], "l": ["Paint"]},
+  {"t": "fai", "f": ["Agora, dirixide o voso cadro!", "¡Ahora, dirigid vuestro cuadro!", "Now take turns to direct a painting!"], "l": ["Paint"]}
+ ],
+ "a_frauta_de_oso": [
+  {"t": "destapa", "f": ["Música nunha cova moi antiga!", "¡Música en una cueva muy antigua!", "Music in a very old cave!"], "l": ["Cave painting", "Bone flute"]},
+  {"t": "toca", "f": ["De que se fixo unha frauta moi antiga?", "¿De qué se hizo una flauta muy antigua?", "What was a very old flute made of?"], "l": ["Bread", "Bones", "Balloon"], "r": 1},
+  {"t": "toca", "f": ["Cal soa se bates coa man?", "¿Cuál suena si golpeas con la mano?", "Which one sounds when you tap it?"], "l": ["Feather", "Cloud", "Drum"], "r": 2},
+  {"t": "parella", "f": ["Cada instrumento, tocando!", "¡Cada instrumento, sonando!", "Match each one to its playing!"], "l": ["Drum", "Bang the drum", "Bell", "Ring bells"]},
+  {"t": "conta", "f": ["Pon ritmo: conta os golpes!", "Pon ritmo: ¡cuenta los golpes!", "Count the drum beats!"], "l": ["Drum"], "n": 8},
+  {"t": "clasifica", "f": ["Soa ou non soa?", "¿Suena o no suena?", "Does it make music or not?"], "l": ["Tambourine", "Pillow", "Bell", "Sand"], "c": ["Drum", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, tocade na vosa cova!", "¡Ahora, tocad en vuestra cueva!", "Now play in your own cave!"], "l": ["Torch"]}
+ ],
+ "a_partitura_de_tres_fichas": [
+  {"t": "destapa", "f": ["Tres fichas fan unha canción!", "¡Tres fichas hacen una canción!", "Three cards make a song!"], "l": ["Clap", "Foot", "Mouth"]},
+  {"t": "toca", "f": ["Palma, pé, palma, pé... e agora?", "Palma, pie, palma, pie... ¿y ahora?", "Clap, foot, clap, foot... what next?"], "l": ["Mouth", "Foot", "Clap"], "r": 2},
+  {"t": "toca", "f": ["Boca, boca, pé, boca, boca... e?", "Boca, boca, pie, boca, boca... ¿y?", "Mouth, mouth, foot, mouth, mouth, and?"], "l": ["Foot", "Mouth", "Clap"], "r": 0},
+  {"t": "conta", "f": ["Conta as nove fichas", "Cuenta las nueve fichas", "Count all nine cards"], "l": ["Square"], "n": 9},
+  {"t": "parella", "f": ["Cada ficha co seu son", "Cada ficha con su sonido", "Match each card to its action"], "l": ["Clap", "Hands", "Stamp", "Foot"]},
+  {"t": "fai", "f": ["Agora, cantade a vosa partitura!", "¡Ahora, cantad vuestra partitura!", "Now sing your own music!"], "l": ["Sing"]}
+ ],
+ "o_boneco_da_outra_banda": [
+  {"t": "rasca", "f": ["Onde viven os bonecos?", "¿Dónde viven los muñecos?", "Where do the paper people live?"], "l": ["Planet Earth"]},
+  {"t": "toca", "f": ["Cal está do revés?", "¿Cuál está del revés?", "Which one is upside down?"], "l": ["Happy", "Upside-down", "Sleep"], "r": 1},
+  {"t": "toca", "f": ["En Nova Zelandia, cara onde cae a bola?", "En Nueva Zelanda, ¿hacia dónde cae la bola?", "In New Zealand, where does a ball fall?"], "l": ["Planet Earth", "Moon", "Cloud"], "r": 0},
+  {"t": "traza", "f": ["A bola cae cara ao chan", "La bola cae hacia el suelo", "The ball falls down to the ground!"], "l": ["Ball"], "figura": "baixada"},
+  {"t": "destapa", "f": ["Dous bonecos, dous lados!", "¡Dos muñecos, dos lados!", "Two friends on two sides!"], "l": ["Boy", "Girl"]},
+  {"t": "fai", "f": ["Agora, xirade a pelota!", "¡Ahora, girad la pelota!", "Now spin your big ball!"], "l": ["Ball"]}
+ ],
+ "a_palabra_do_espello": [
+  {"t": "destapa", "f": ["Un recado que se le ao revés!", "¡Un recado que se lee al revés!", "A message that reads backwards!"], "l": ["Mirror", "Paper"]},
+  {"t": "toca", "f": ["Onde ves o recado do revés?", "¿Dónde ves el recado al revés?", "Where do you see it backwards?"], "l": ["Window", "Table", "Mirror"], "r": 2},
+  {"t": "traza", "f": ["O O non cambia no espello", "La O no cambia en el espejo", "O looks the same in a mirror!"], "l": [], "figura": "O"},
+  {"t": "traza", "f": ["E o R? Escríbeo e míralo", "¿Y la R? Escríbela y mírala", "Now try R and look again!"], "l": [], "figura": "R"},
+  {"t": "toca", "f": ["Cal ten dúas metades iguais?", "¿Cuál tiene dos mitades iguales?", "Which one has two matching halves?"], "l": ["Shoe", "Butterfly", "Snail"], "r": 1},
+  {"t": "pinta", "f": ["Pinta media bolboreta", "Pinta media mariposa", "Paint half a butterfly!"], "l": ["Butterfly"]},
+  {"t": "fai", "f": ["Agora, probade no espello!", "¡Ahora, probad en el espejo!", "Now test it in the mirror!"], "l": ["Mirror"]}
+ ]
+}

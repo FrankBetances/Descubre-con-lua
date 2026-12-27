@@ -1,0 +1,70 @@
+{
+ "a_depuradora_da_cocina": [
+  {"t": "destapa", "f": ["Puaj! Esta auga está sucia", "¡Puaj! Esta agua está sucia", "Yuck! This water is dirty"], "l": ["Puddle", "Leaf", "Pebble"]},
+  {"t": "ordena", "f": ["Algodón, auga e vaso limpo", "Algodón, agua y vaso limpio", "Cotton first, water, then a clean cup"], "l": ["Cotton", "Water", "Cup"]},
+  {"t": "toca", "f": ["Que se queda preso no papel?", "¿Qué se queda atrapado en el papel?", "What gets stuck on the paper?"], "l": ["Water", "Leaf", "Salt"], "r": 1},
+  {"t": "clasifica", "f": ["Queda no filtro ou pasa?", "¿Se queda en el filtro o pasa?", "Does the filter catch it or not?"], "l": ["Leaf", "Water", "Pebble", "Salt water"], "c": ["Cotton", "Cup"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal é para beber?", "¿Cuál es para beber?", "Which water is for drinking?"], "l": ["Puddle", "Sea", "Tap water"], "r": 2},
+  {"t": "fai", "f": ["Agora, montade a depuradora!", "¡Ahora, montad la depuradora!", "Now build your water cleaner!"], "l": ["Bottle"]}
+ ],
+ "a_conta_do_cubo": [
+  {"t": "destapa", "f": ["Que tiramos esta semana?", "¿Qué hemos tirado esta semana?", "What did we bin this week?"], "l": ["Water bottle", "Letter", "Glass jar"]},
+  {"t": "conta", "f": ["Cinco botellas! Unha man", "¡Cinco botellas! Una mano", "Five bottles, one handful!"], "l": ["Water bottle"], "n": 5},
+  {"t": "conta", "f": ["Dous grupos de cinco!", "¡Dos grupos de cinco!", "Two groups of five!"], "l": ["Water bottle"], "n": 10},
+  {"t": "clasifica", "f": ["De papel ou de plástico?", "¿De papel o de plástico?", "Paper or plastic?"], "l": ["Book", "Water bottle", "Letter", "Sippy cup"], "c": ["Paper", "Plastic"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Escribe o cinco do total", "Escribe el cinco del total", "Write five for the total!"], "l": [], "figura": "5"},
+  {"t": "toca", "f": ["Cal é de plástico?", "¿Cuál es de plástico?", "Which one is made of plastic?"], "l": ["Paper bag", "Water bottle", "Glass jar"], "r": 1},
+  {"t": "fai", "f": ["Agora, contade os envases!", "¡Ahora, contad los envases!", "Now count your packaging!"], "l": ["Box"]}
+ ],
+ "a_cova_debaixo_da_mesa": [
+  {"t": "rasca", "f": ["Que hai na parede da cova?", "¿Qué hay en la pared de la cueva?", "What is on the cave wall?"], "l": ["Cave painting"]},
+  {"t": "toca", "f": ["De onde sacaban unha cor da terra?", "¿De dónde sacaban un color de la tierra?", "Where could an earth colour come from?"], "l": ["Ball", "Cloud", "Clay"], "r": 2},
+  {"t": "ordena", "f": ["Pintura na cova, libro e foto", "Pintura en la cueva, libro y foto", "Cave painting, then book, then photo"], "l": ["Cave painting", "Book", "Photo"]},
+  {"t": "toca", "f": ["Con que alumaban na cova?", "¿Con qué alumbraban en la cueva?", "What lit up the cave long ago?"], "l": ["Lamp", "Fire", "Torch"], "r": 1},
+  {"t": "toca", "f": ["Que calcaban na parede?", "¿Qué calcaban en la pared?", "What did they trace on the wall?"], "l": ["Hands", "Shoe", "Spoon"], "r": 0},
+  {"t": "pinta", "f": ["Pinta un animal na cova", "Pinta un animal en la cueva", "Paint an animal in your cave!"], "l": ["Cave painting"]},
+  {"t": "fai", "f": ["Agora, artistas baixo a mesa!", "¡Ahora, artistas bajo la mesa!", "Now paint under the table!"], "l": ["Torch"]}
+ ],
+ "unha_pregunta_para_o_mar": [
+  {"t": "destapa", "f": ["Que vive no fondo do mar?", "¿Qué vive en el fondo del mar?", "Who lives down in the sea?"], "l": ["Octopus", "Fish", "Crab"]},
+  {"t": "toca", "f": ["Cal vive no mar?", "¿Cuál vive en el mar?", "Which one lives in the sea?"], "l": ["Cow", "Sheep", "Octopus"], "r": 2},
+  {"t": "toca", "f": ["Con que escribes a túa pregunta?", "¿Con qué escribes tu pregunta?", "What do you write your question with?"], "l": ["Spoon", "Pencil", "Shoe"], "r": 1},
+  {"t": "traza", "f": ["Escribe o M de mar", "Escribe la M de mar", "Write M for marine life!"], "l": [], "figura": "M"},
+  {"t": "pinta", "f": ["Debuxa o teu animal do mar", "Dibuja tu animal del mar", "Draw your own sea creature!"], "l": ["Octopus"]},
+  {"t": "fai", "f": ["Agora, preguntade ao mar!", "¡Ahora, preguntad al mar!", "Now ask the sea a question!"], "l": ["Paper"]}
+ ],
+ "a_bola_azul": [
+  {"t": "destapa", "f": ["Mira a Terra dende o espazo!", "¡Mira la Tierra desde el espacio!", "Look at the Earth from space!"], "l": ["Planet Earth"]},
+  {"t": "toca", "f": ["De que cor se ve máis a Terra?", "¿De qué color se ve más la Tierra?", "Which colour covers most of the Earth?"], "l": ["Red", "Blue", "Yellow"], "r": 1},
+  {"t": "conta", "f": ["Sete cadrados azuis de auga", "Siete cuadrados azules de agua", "Seven blue squares for water"], "l": ["Square"], "n": 7},
+  {"t": "clasifica", "f": ["Vive no mar ou na terra?", "¿Vive en el mar o en la tierra?", "Sea home or land home?"], "l": ["Whale", "Sheep", "Octopus", "Cow"], "c": ["Sea", "Tree"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Arrodea o planeta azul", "Rodea el planeta azul", "Go all round the blue planet!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Que pechas para aforrar auga?", "¿Qué cierras para ahorrar agua?", "What do you turn off to save water?"], "l": ["Window", "Water tap", "Door"], "r": 1},
+  {"t": "fai", "f": ["Agora, pegade o azul e o marrón!", "¡Ahora, pegad el azul y el marrón!", "Now stick blue and brown on a ball!"], "l": ["Ball"]}
+ ],
+ "duas_letras_da_man": [
+  {"t": "destapa", "f": ["Hai luz! E quen a apaga?", "¡Hay luz! ¿Y quién la apaga?", "The light is on! Who turns it off?"], "l": ["Turn on"]},
+  {"t": "conta", "f": ["U... n: dúas palmadas!", "U... n: ¡dos palmadas!", "Clap, clap! How many claps?"], "l": ["Clap"], "n": 2},
+  {"t": "conta", "f": ["Un! Cantas lámpadas ves?", "¡Un! ¿Cuántas lámparas ves?", "One! How many lamps can you see?"], "l": ["Lamp"], "n": 1},
+  {"t": "toca", "f": ["Cal está apagada?", "¿Cuál está apagada?", "Which light is off?"], "l": ["Turn on", "Turn off"], "r": 1},
+  {"t": "clasifica", "f": ["Gasta electricidade ou non?", "¿Gasta electricidad o no?", "Does it use electricity or not?"], "l": ["Lamp", "Book", "Washing machine", "Ball"], "c": ["Light", "Stick"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, apagade a luz ao saír!", "¡Ahora, apagad la luz al salir!", "Now turn off the light as you leave!"], "l": ["Turn off"]}
+ ],
+ "o_golfinho_e_o_aire": [
+  {"t": "rasca", "f": ["Quen salta do mar?", "¿Quién salta del mar?", "Who is leaping out of the sea?"], "l": ["Dolphin"]},
+  {"t": "toca", "f": ["Por onde colle aire o golfiño?", "¿Por dónde coge aire el delfín?", "Where does a dolphin get its air?"], "l": ["Blowhole", "Foot", "Ears"], "r": 0},
+  {"t": "toca", "f": ["Por onde colles aire ti?", "¿Por dónde coges aire tú?", "What do you breathe in through?"], "l": ["Knee", "Nose", "Elbow"], "r": 1},
+  {"t": "clasifica", "f": ["Sobe a coller aire ou non?", "¿Sube a coger aire o no?", "Does it come up for air or not?"], "l": ["Dolphin", "Fish", "Whale", "Octopus"], "c": ["Wind", "Water"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Conta os saltos do golfiño!", "¡Cuenta los saltos del delfín!", "Count the dolphin's jumps!"], "l": ["Dolphin"], "n": 4},
+  {"t": "fai", "f": ["Agora, soprade coma golfiños!", "¡Ahora, soplad como delfines!", "Now puff like dolphins!"], "l": ["Blow"]}
+ ],
+ "o_lince_que_volveu": [
+  {"t": "destapa", "f": ["Unha boa noticia do monte!", "¡Una buena noticia del monte!", "Good news from the wild!"], "l": ["Forest", "Lynx"]},
+  {"t": "toca", "f": ["Onde cría tranquilo o lince?", "¿Dónde cría tranquilo el lince?", "Where can a lynx raise its babies?"], "l": ["City", "Forest", "Bed"], "r": 1},
+  {"t": "parella", "f": ["Cada mamá coa súa cría", "Cada mamá con su cría", "Match each parent with a baby"], "l": ["Cat", "Kitten", "Sheep", "Lamb"]},
+  {"t": "clasifica", "f": ["Vive no monte ou no mar?", "¿Vive en el monte o en el mar?", "Does it live in the woods or sea?"], "l": ["Fox", "Whale", "Deer", "Octopus"], "c": ["Forest", "Sea"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Ves un animal salvaxe. Que fas?", "Ves un animal salvaje. ¿Qué haces?", "You see a wild animal. What do you do?"], "l": ["Pull", "Watch quietly", "Throw"], "r": 1},
+  {"t": "pinta", "f": ["Debuxa un sinal que coide", "Dibuja una señal que cuide", "Draw a sign that protects!"], "l": []},
+  {"t": "fai", "f": ["Agora, coidade a cría!", "¡Ahora, cuidad a la cría!", "Now look after the little one!"], "l": ["Teddy"]}
+ ]
+}

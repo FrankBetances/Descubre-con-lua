@@ -1,0 +1,67 @@
+{
+ "a_mensaxe_que_desaparece": [
+  {"t": "destapa", "f": ["Que hai na bolsa?", "¿Qué hay en la bolsa?", "What is in the bag?"], "l": ["Bag", "Letter"]},
+  {"t": "toca", "f": ["Con que descobres a mensaxe?", "¿Con qué descubres el mensaje?", "What do you use to spot the message?"], "l": ["Ears", "Nose", "Eyes"], "r": 2},
+  {"t": "toca", "f": ["Que tinta foxe tras o vermello?", "¿Qué tinta desaparece tras el rojo?", "Which ink vanishes behind red?"], "l": ["Blue", "Red", "Black"], "r": 1},
+  {"t": "clasifica", "f": ["Cada cousa coa súa cor!", "¡Cada cosa con su color!", "Put each thing with its colour!"], "l": ["Strawberry", "Blue cup", "Tomato", "Sea"], "c": ["Red", "Blue"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, a vosa mensaxe secreta!", "¡Ahora, vuestro mensaje secreto!", "Now write your secret message!"], "l": ["Paper"]}
+ ],
+ "os_cinco_detectives": [
+  {"t": "destapa", "f": ["Chegan os detectives!", "¡Llegan los detectives!", "Here come the detectives!"], "l": ["Eyes", "Ears", "Nose", "Tongue"]},
+  {"t": "toca", "f": ["Cal pode ver unha estrela?", "¿Cuál puede ver una estrella?", "Which one can see a star?"], "l": ["Nose", "Eyes", "Tongue"], "r": 1},
+  {"t": "parella", "f": ["Cada detective coa súa pista", "Cada detective con su pista", "Match each detective to a clue"], "l": ["Eyes", "Rainbow", "Ears", "Drum", "Nose", "Flower"]},
+  {"t": "toca", "f": ["Que che chega dende o espazo?", "¿Qué te llega desde el espacio?", "What reaches you from space?"], "l": ["Drum", "Flower", "Star"], "r": 2},
+  {"t": "une", "f": ["Une os puntos: unha estrela!", "Une los puntos: ¡una estrella!", "Join the dots to make a star!"], "l": ["Star"], "figura": "estrela"},
+  {"t": "fai", "f": ["Agora, xogade aos detectives!", "¡Ahora, jugad a detectives!", "Now play star detectives!"], "l": ["Paper"]}
+ ],
+ "a_botella_que_bombea": [
+  {"t": "rasca", "f": ["Quen traballa dentro do peito?", "¿Quién trabaja dentro del pecho?", "Who is working inside your chest?"], "l": ["Heart"]},
+  {"t": "toca", "f": ["Que leva o corazón por todo o corpo?", "¿Qué lleva el corazón por todo el cuerpo?", "What does the heart send round your body?"], "l": ["Sand", "Blood", "Feather"], "r": 1},
+  {"t": "conta", "f": ["Pum, pum! Conta os latexos", "¡Pum, pum! Cuenta los latidos", "Boom, boom! Count the beats"], "l": ["Heart"], "n": 6},
+  {"t": "toca", "f": ["Cando corre máis o corazón?", "¿Cuándo corre más el corazón?", "When does your heart beat fastest?"], "l": ["Sleep", "Sit", "Run"], "r": 2},
+  {"t": "ordena", "f": ["Encher, apertar e sae o chorro", "Llenar, apretar y sale el chorro", "Fill, squeeze, and out it squirts"], "l": ["Water", "Bottle", "Spout"]},
+  {"t": "fai", "f": ["Agora, facede de corazón!", "¡Ahora, haced de corazón!", "Now be a pumping heart!"], "l": ["Chest"]}
+ ],
+ "o_tubo_do_doutor_laennec": [
+  {"t": "mira", "f": ["Un médico enrolou un caderno!", "¡Un médico enrolló un cuaderno!", "A doctor rolled up a notebook!"], "l": ["Notebook"]},
+  {"t": "toca", "f": ["En que se converteu o caderno?", "¿En qué se convirtió el cuaderno?", "What did the notebook turn into?"], "l": ["Ball", "Tube", "Box"], "r": 1},
+  {"t": "parella", "f": ["Con que descubres cada cousa?", "¿Con qué descubres cada cosa?", "What helps you find each one?"], "l": ["Heart", "Listening tube", "Star", "Telescope"]},
+  {"t": "destapa", "f": ["Dúas cousas para escoitar", "Dos cosas para escuchar", "Two things for listening"], "l": ["Ears", "Listening tube"]},
+  {"t": "toca", "f": ["Onde pos o tubo para oír o boom-boom?", "¿Dónde pones el tubo para oír el bum-bum?", "Where do you put it to hear boom-boom?"], "l": ["Chest", "Foot", "Knee"], "r": 0},
+  {"t": "fai", "f": ["Agora, fabricade o voso tubo!", "¡Ahora, fabricad vuestro tubo!", "Now make your own tube!"], "l": ["Paper"]}
+ ],
+ "latexos_de_area": [
+  {"t": "destapa", "f": ["Que nos di cando parar de contar?", "¿Qué nos dice cuándo parar de contar?", "What tells us when to stop counting?"], "l": ["Time"]},
+  {"t": "conta", "f": ["Dez latexos fan un cadrado!", "¡Diez latidos hacen un cuadrado!", "Ten beats make one square!"], "l": ["Heart"], "n": 10},
+  {"t": "conta", "f": ["Sentado: cantos cadrados hai?", "Sentado: ¿cuántos cuadrados hay?", "Sitting down: how many squares?"], "l": ["Square"], "n": 7},
+  {"t": "conta", "f": ["Despois de saltar! E agora?", "¡Después de saltar! ¿Y ahora?", "After jumping! And now?"], "l": ["Square"], "n": 12},
+  {"t": "toca", "f": ["Sete ou doce. Cando latexa máis?", "Siete o doce. ¿Cuándo late más?", "Seven or twelve. When does it beat more?"], "l": ["Sit", "Jump"], "r": 1},
+  {"t": "traza", "f": ["Debuxa un cadrado", "Dibuja un cuadrado", "Draw a square!"], "l": [], "figura": "cadrado"},
+  {"t": "fai", "f": ["Agora, saltade e contade latexos!", "¡Ahora, saltad y contad latidos!", "Now jump and count your heartbeats!"], "l": ["Time"]}
+ ],
+ "o_robot_que_fala_a_anacos": [
+  {"t": "destapa", "f": ["Ola! Son un robot lento", "¡Hola! Soy un robot lento", "Hello! I am a slow robot"], "l": ["Robot"]},
+  {"t": "toca", "f": ["S... o... l. Que di o robot?", "S... o... l. ¿Qué dice el robot?", "S... u... n. What is the robot saying?"], "l": ["Sea", "Bread", "Sun"], "r": 2},
+  {"t": "conta", "f": ["Sol: unha palmada por cada son", "Sol: una palmada por cada sonido", "Sun: one clap for each sound"], "l": ["Clap"], "n": 3},
+  {"t": "toca", "f": ["M... a... r. Onde apuntas?", "M... a... r. ¿Qué señalas?", "S... ea. What do you point at?"], "l": ["Sea", "Sun", "Moon"], "r": 0},
+  {"t": "toca", "f": ["P... a... n. Que é?", "P... a... n. ¿Qué es?", "Br... ead. What is it?"], "l": ["Sun", "Bread", "Sea"], "r": 1},
+  {"t": "destapa", "f": ["Un sol, unha man e o mar", "Un sol, una mano y el mar", "A sun, a hand and the sea"], "l": ["Sun", "Hands", "Sea"]},
+  {"t": "fai", "f": ["Agora, falade coma robots!", "¡Ahora, hablad como robots!", "Now talk like robots!"], "l": ["Move like a robot"]}
+ ],
+ "o_reloxo_do_ceo": [
+  {"t": "destapa", "f": ["Que ves pola fiestra de noite?", "¿Qué ves por la ventana de noche?", "What do you see at night?"], "l": ["Window", "Moon", "Star"]},
+  {"t": "toca", "f": ["Quen miraba as estrelas para saber a hora?", "¿Quién miraba las estrellas para saber la hora?", "Who read the time from the stars?"], "l": ["Robot", "Sailor", "Fish"], "r": 1},
+  {"t": "toca", "f": ["Que xira e fai moverse o ceo?", "¿Qué gira y hace que el cielo se mueva?", "What turns and makes the sky move?"], "l": ["Planet Earth", "Window", "House"], "r": 0},
+  {"t": "parella", "f": ["O sol e a lúa, cada un co seu", "El sol y la luna, cada uno al suyo", "Match the sun and the moon"], "l": ["Sun", "Sunny day", "Moon", "Night"]},
+  {"t": "une", "f": ["Une as estrelas: un carro no ceo!", "Une las estrellas: ¡un carro en el cielo!", "Join them up: a plough in the sky!"], "l": ["Star"], "figura": "osa_maior"},
+  {"t": "fai", "f": ["Agora, debuxade o voso ceo!", "¡Ahora, dibujad vuestro cielo!", "Now draw your own sky!"], "l": ["Night"]}
+ ],
+ "o_sono_para_contar": [
+  {"t": "destapa", "f": ["Shhh! Que pasa mentres dormes?", "¡Chist! ¿Qué pasa mientras duermes?", "Shh! What happens while you sleep?"], "l": ["Dream"]},
+  {"t": "toca", "f": ["Onde gardas o teu soño?", "¿Dónde guardas tu sueño?", "Where do you keep your dream?"], "l": ["Shoe", "Dream journal", "Cup"], "r": 1},
+  {"t": "ordena", "f": ["Dorme, esperta e apunta", "Duerme, despierta y apunta", "Sleep, wake up and note it down"], "l": ["Sleep", "Wake", "Pencil"]},
+  {"t": "traza", "f": ["Escribe o S de soño", "Escribe la S de sueño", "Write S for sleep!"], "l": [], "figura": "S"},
+  {"t": "pinta", "f": ["Debuxa o teu soño", "Dibuja tu sueño", "Draw your dream!"], "l": ["Dream"]},
+  {"t": "fai", "f": ["Agora, o caderno xunto á cama!", "¡Ahora, el cuaderno junto a la cama!", "Now put a dream book by your bed!"], "l": ["Dream journal"]}
+ ]
+}

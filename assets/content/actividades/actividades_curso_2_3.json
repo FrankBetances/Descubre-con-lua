@@ -60,7 +60,155 @@
     "es": "Al poner la mesa, pídele una cuchara de madera para cada persona y mirad juntos si alguien se ha quedado sin ella.",
     "en": "While laying the table, ask for one wooden spoon per person, then check together whether anyone has been left out."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Toc, toc! Quen está aí?",
+      "es": "¡Toc, toc! ¿Quién está ahí?",
+      "en": "Knock, knock! Who is there?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_backpack",
+       "en": "Backpack",
+       "gl": "Mochila",
+       "es": "Mochila"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Onde se colga a mochila?",
+      "es": "¿Dónde se cuelga la mochila?",
+      "en": "Where does the backpack hang?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_bed",
+       "en": "Bed",
+       "gl": "Cama",
+       "es": "Cama"
+      },
+      {
+       "clave": "pal_coat_hook",
+       "en": "Coat hook",
+       "gl": "Colgadoiro",
+       "es": "Perchero"
+      },
+      {
+       "clave": "pal_bath",
+       "en": "Bath",
+       "gl": "Baño",
+       "es": "Baño"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Leva a mochila ao seu gancho!",
+      "es": "¡Lleva la mochila a su gancho!",
+      "en": "Take the backpack to its hook!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_backpack",
+       "en": "Backpack",
+       "gl": "Mochila",
+       "es": "Mochila"
+      },
+      {
+       "clave": "pal_coat_hook",
+       "en": "Coat hook",
+       "gl": "Colgadoiro",
+       "es": "Perchero"
+      }
+     ],
+     "figura": "recta"
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Cantos colgadoiros hai?",
+      "es": "¿Cuántos percheros hay?",
+      "en": "How many hooks can you see?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_coat_hook",
+       "en": "Coat hook",
+       "gl": "Colgadoiro",
+       "es": "Perchero"
+      }
+     ],
+     "numero": 3
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "E mochilas? Tócaas!",
+      "es": "¿Y mochilas? ¡Tócalas!",
+      "en": "And backpacks? Touch them!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_backpack",
+       "en": "Backpack",
+       "gl": "Mochila",
+       "es": "Mochila"
+      }
+     ],
+     "numero": 2
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Sobra un gancho! Que colgamos?",
+      "es": "¡Sobra un gancho! ¿Qué colgamos?",
+      "en": "A spare hook! What can we hang?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_coat",
+       "en": "Coat",
+       "gl": "Abrigo",
+       "es": "Abrigo"
+      },
+      {
+       "clave": "pal_fish",
+       "en": "Fish",
+       "gl": "Peixe",
+       "es": "Pez"
+      },
+      {
+       "clave": "pal_cake",
+       "en": "Cake",
+       "gl": "Bolo",
+       "es": "Tarta"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, cada mochila ao seu gancho!",
+      "es": "¡Ahora, cada mochila a su gancho!",
+      "en": "Now hang up your bags!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hang_up",
+       "en": "Hang up",
+       "gl": "Colgar",
+       "es": "Colgar"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "lectura_fonologica.2.9.1.o_meu_nome_en_palmas",
@@ -121,7 +269,161 @@
     "es": "En el baño, di su nombre partido en trozos y da un golpecito en el agua con cada uno. Después le toca a él o ella.",
     "en": "In the bath, say their name in beats and pat the water once for each. Then it's their turn to splash."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Cucú! Que amigos veñen?",
+      "es": "¡Cucú! ¿Qué amigos vienen?",
+      "en": "Peekaboo! Which friends are coming?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_robot",
+       "en": "Robot",
+       "gl": "Robot",
+       "es": "Robot"
+      },
+      {
+       "clave": "pal_tomato",
+       "en": "Tomato",
+       "gl": "Tomate",
+       "es": "Tomate"
+      },
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Como saúdas ao robot?",
+      "es": "¿Cómo saludas al robot?",
+      "en": "How do you greet the robot?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      },
+      {
+       "clave": "pal_eat",
+       "en": "Eat",
+       "gl": "Comer",
+       "es": "Comer"
+      },
+      {
+       "clave": "pal_say_hello",
+       "en": "Say hello",
+       "gl": "Dicir ola",
+       "es": "Decir hola"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Ro-bot! Toca as palmadas",
+      "es": "¡Ro-bot! Toca las palmadas",
+      "en": "Ro-bot! Touch the claps!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_clap",
+       "en": "Clap",
+       "gl": "Bater palmas",
+       "es": "Aplaudir"
+      }
+     ],
+     "numero": 2
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "To-ma-te! Cantas palmadas?",
+      "es": "¡To-ma-te! ¿Cuántas palmadas?",
+      "en": "To-ma-to! How many claps?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_clap",
+       "en": "Clap",
+       "gl": "Bater palmas",
+       "es": "Aplaudir"
+      }
+     ],
+     "numero": 3
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Sol! Só unha, ou máis?",
+      "es": "¡Sol! ¿Solo una, o más?",
+      "en": "Sun! Just one clap, or more?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_clap",
+       "en": "Clap",
+       "gl": "Bater palmas",
+       "es": "Aplaudir"
+      }
+     ],
+     "numero": 1
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cal ten o nome máis longo?",
+      "es": "¿Cuál tiene el nombre más largo?",
+      "en": "Which one has the longest name?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_tomato",
+       "en": "Tomato",
+       "gl": "Tomate",
+       "es": "Tomate"
+      },
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      },
+      {
+       "clave": "pal_robot",
+       "en": "Robot",
+       "gl": "Robot",
+       "es": "Robot"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, o teu nome con palmas!",
+      "es": "¡Ahora, tu nombre con palmas!",
+      "en": "Now clap your own name!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_clap",
+       "en": "Clap",
+       "gl": "Bater palmas",
+       "es": "Aplaudir"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "steam_fenomenos.2.9.2.quen_nada_na_baneira",
@@ -187,7 +489,169 @@
     "es": "Al lavar la fruta, mirad cuál flota en el fregadero y cuál se va al fondo: la manzana, el plátano, la zanahoria entera.",
     "en": "While washing fruit, watch which ones bob in the sink and which go down: an apple, a banana, a whole carrot."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "rasca",
+     "frase": {
+      "gl": "Cuac! Quen está no baño?",
+      "es": "¡Cuac! ¿Quién está en el baño?",
+      "en": "Quack! Who is in the bath?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_rubber_duck",
+       "en": "Rubber duck",
+       "gl": "Patiño de goma",
+       "es": "Patito de goma"
+      }
+     ]
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Leva o pato polas ondas",
+      "es": "Lleva el pato por las olas",
+      "en": "Take the duck over the waves!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_rubber_duck",
+       "en": "Rubber duck",
+       "gl": "Patiño de goma",
+       "es": "Patito de goma"
+      }
+     ],
+     "figura": "onda"
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Plof! Cal vai ao fondo?",
+      "es": "¡Plof! ¿Cuál se va al fondo?",
+      "en": "Plop! Which one sinks?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_rubber_duck",
+       "en": "Rubber duck",
+       "gl": "Patiño de goma",
+       "es": "Patito de goma"
+      },
+      {
+       "clave": "pal_pal_spoon",
+       "en": "Spoon",
+       "gl": "Culler",
+       "es": "Cuchara"
+      },
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "clasifica",
+     "frase": {
+      "gl": "Arriba ou abaixo da auga?",
+      "es": "¿Arriba o debajo del agua?",
+      "en": "On top or under the water?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_rubber_duck",
+       "en": "Rubber duck",
+       "gl": "Patiño de goma",
+       "es": "Patito de goma"
+      },
+      {
+       "clave": "pal_pal_spoon",
+       "en": "Spoon",
+       "gl": "Culler",
+       "es": "Cuchara"
+      },
+      {
+       "clave": "pal_key",
+       "en": "Key",
+       "gl": "Chave",
+       "es": "Llave"
+      },
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      }
+     ],
+     "cestos": [
+      {
+       "clave": "pal_float",
+       "en": "Float",
+       "gl": "Flotar",
+       "es": "Flotar"
+      },
+      {
+       "clave": "pal_sink_down",
+       "en": "Sink down",
+       "gl": "Afundirse",
+       "es": "Hundirse"
+      }
+     ],
+     "cesto": [
+      0,
+      1,
+      1,
+      0
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Empurras o pato e... pop! Onde vai?",
+      "es": "Empujas el pato y... ¡pop! ¿Adónde va?",
+      "en": "Push the duck down. Pop! Where now?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_up",
+       "en": "Up",
+       "gl": "Arriba",
+       "es": "Arriba"
+      },
+      {
+       "clave": "pal_down",
+       "en": "Down",
+       "gl": "Abaixo",
+       "es": "Abajo"
+      },
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, ao baño a xogar!",
+      "es": "¡Ahora, al baño a jugar!",
+      "en": "Now play in the bath!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_bath_toy",
+       "en": "Bath toy",
+       "gl": "Xoguete de baño",
+       "es": "Juguete de baño"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "escritura.2.9.2.garabato_xigante",
@@ -248,7 +712,133 @@
     "es": "Antes de dormir, dibuja con el dedo en su espalda el paseo de la cera: ahora corre, ahora gira, ahora duerme.",
     "en": "At bedtime, trace the crayon's walk on their back with your finger: now it runs, now it twirls, now it sleeps."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Que hai para pintar?",
+      "es": "¿Qué hay para pintar?",
+      "en": "What can we draw with?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_crayon",
+       "en": "Crayon",
+       "gl": "Cera de cor",
+       "es": "Cera de colores"
+      },
+      {
+       "clave": "pal_pal_paper",
+       "en": "Paper",
+       "gl": "Papel",
+       "es": "Papel"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Con que pintas no papel?",
+      "es": "¿Con qué pintas en el papel?",
+      "en": "What do you draw with?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_crayon",
+       "en": "Crayon",
+       "gl": "Cera de cor",
+       "es": "Cera de colores"
+      },
+      {
+       "clave": "pal_sock",
+       "en": "Sock",
+       "gl": "Calcetín",
+       "es": "Calcetín"
+      },
+      {
+       "clave": "pal_pal_banana",
+       "en": "Banana",
+       "gl": "Plátano",
+       "es": "Plátano"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Fiuuu! Voltas e máis voltas",
+      "es": "¡Fiuuu! Vueltas y más vueltas",
+      "en": "Whee! Round and round!"
+     },
+     "laminas": [],
+     "figura": "lazos"
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Toc, toc! Raias de arriba abaixo",
+      "es": "¡Toc, toc! Rayas de arriba abajo",
+      "en": "Tap, tap! Lines going down!"
+     },
+     "laminas": [],
+     "figura": "chuvia"
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cal é redondo coma unha volta?",
+      "es": "¿Cuál es redondo como una vuelta?",
+      "en": "Which one is round?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_box",
+       "en": "Box",
+       "gl": "Caixa",
+       "es": "Caja"
+      },
+      {
+       "clave": "pal_book",
+       "en": "Book",
+       "gl": "Libro",
+       "es": "Libro"
+      },
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "pinta",
+     "frase": {
+      "gl": "O teu garabato xigante!",
+      "es": "¡Tu garabato gigante!",
+      "en": "Your giant scribble!"
+     },
+     "laminas": []
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, ceras e papel no chan!",
+      "es": "¡Ahora, ceras y papel en el suelo!",
+      "en": "Now crayons and paper on the floor!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_crayon",
+       "en": "Crayon",
+       "gl": "Cera de cor",
+       "es": "Cera de colores"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cuerpo_humano.2.9.3.dedos_que_collen",
@@ -310,7 +900,172 @@
     "es": "Al vestirse, que lleve el pijama con las dos manos hasta la cama y lo deje caer encima.",
     "en": "While getting dressed, let them carry the pyjamas to the bed with both hands and drop them on top."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "mira",
+     "frase": {
+      "gl": "Os bloques están polo chan!",
+      "es": "¡Los bloques están por el suelo!",
+      "en": "Blocks all over the floor!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_blocks",
+       "en": "Blocks",
+       "gl": "Bloques",
+       "es": "Bloques"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Con que os colles?",
+      "es": "¿Con qué los coges?",
+      "en": "What do you grab them with?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_hands",
+       "en": "Hands",
+       "gl": "Mans",
+       "es": "Manos"
+      },
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Leva o bloque ata a caixa",
+      "es": "Lleva el bloque hasta la caja",
+      "en": "Carry the block to the box!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_block",
+       "en": "Block",
+       "gl": "Bloque",
+       "es": "Bloque"
+      },
+      {
+       "clave": "pal_box",
+       "en": "Box",
+       "gl": "Caixa",
+       "es": "Caja"
+      }
+     ],
+     "figura": "salto"
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Clonc! Cantos hai na caixa?",
+      "es": "¡Clonc! ¿Cuántos hay en la caja?",
+      "en": "Clunk! How many are inside?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_block",
+       "en": "Block",
+       "gl": "Bloque",
+       "es": "Bloque"
+      }
+     ],
+     "numero": 3
+    },
+    {
+     "tipo": "parella",
+     "frase": {
+      "gl": "Cada cousa coa súa parte",
+      "es": "Cada cosa con su parte",
+      "en": "Match each one!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hands",
+       "en": "Hands",
+       "gl": "Mans",
+       "es": "Manos"
+      },
+      {
+       "clave": "pal_block",
+       "en": "Block",
+       "gl": "Bloque",
+       "es": "Bloque"
+      },
+      {
+       "clave": "pal_feet",
+       "en": "Feet",
+       "gl": "Pés",
+       "es": "Pies"
+      },
+      {
+       "clave": "pal_shoe",
+       "en": "Shoe",
+       "gl": "Zapato",
+       "es": "Zapato"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Abres a man. Que fas?",
+      "es": "Abres la mano. ¿Qué haces?",
+      "en": "You open your hand. What happens?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      },
+      {
+       "clave": "pal_eat",
+       "en": "Eat",
+       "gl": "Comer",
+       "es": "Comer"
+      },
+      {
+       "clave": "pal_let_go",
+       "en": "Let go",
+       "gl": "Soltar",
+       "es": "Soltar"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, todo á caixa!",
+      "es": "¡Ahora, todo a la caja!",
+      "en": "Now put it all away!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_put_away",
+       "en": "Put away",
+       "gl": "Gardar",
+       "es": "Guardar"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "astronomia.2.9.3.o_dia_vaise_a_durmir",
@@ -371,7 +1126,166 @@
     "es": "Al despertar, cuéntale que la luz ha vuelto y que los juguetes ya han descansado en el armario toda la noche.",
     "en": "When they wake, tell them the light has come back and the toys have had a whole night's rest in the cupboard."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Baixa o sol polo ceo",
+      "es": "Baja el sol por el cielo",
+      "en": "Bring the sun down the sky!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      },
+      {
+       "clave": "pal_night",
+       "en": "Night",
+       "gl": "Noite",
+       "es": "Noche"
+      }
+     ],
+     "figura": "arco"
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que sae de noite no ceo?",
+      "es": "¿Qué sale de noche en el cielo?",
+      "en": "What comes out at night?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_fish",
+       "en": "Fish",
+       "gl": "Peixe",
+       "es": "Pez"
+      },
+      {
+       "clave": "pal_moon",
+       "en": "Moon",
+       "gl": "Lúa",
+       "es": "Luna"
+      },
+      {
+       "clave": "pal_car",
+       "en": "Car",
+       "gl": "Coche",
+       "es": "Coche"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "rasca",
+     "frase": {
+      "gl": "Quen asoma no ceo escuro?",
+      "es": "¿Quién asoma en el cielo oscuro?",
+      "en": "Who peeps out in the dark?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_xogo_lua_crecente",
+       "en": "Crescent moon",
+       "gl": "Lúa crecente",
+       "es": "Luna creciente"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Onde gardas os xoguetes?",
+      "es": "¿Dónde guardas los juguetes?",
+      "en": "Where do the toys go?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_toy_box",
+       "en": "Toy box",
+       "gl": "Caixa dos xoguetes",
+       "es": "Caja de los juguetes"
+      },
+      {
+       "clave": "pal_bath",
+       "en": "Bath",
+       "gl": "Baño",
+       "es": "Baño"
+      },
+      {
+       "clave": "pal_pot",
+       "en": "Pot",
+       "gl": "Pota",
+       "es": "Olla"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Cantos osiños van durmir?",
+      "es": "¿Cuántos ositos van a dormir?",
+      "en": "How many teddies go to sleep?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_teddy",
+       "en": "Teddy",
+       "gl": "Osiño de peluche",
+       "es": "Osito de peluche"
+      }
+     ],
+     "numero": 3
+    },
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Shhh! Que hai de noite?",
+      "es": "¡Shhh! ¿Qué hay de noche?",
+      "en": "Shhh! What is there at night?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_star",
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella"
+      },
+      {
+       "clave": "pal_moon",
+       "en": "Moon",
+       "gl": "Lúa",
+       "es": "Luna"
+      },
+      {
+       "clave": "pal_bed",
+       "en": "Bed",
+       "gl": "Cama",
+       "es": "Cama"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, recollemos e boas noites!",
+      "es": "¡Ahora, recogemos y buenas noches!",
+      "en": "Now tidy up and say goodnight!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_tidy_up",
+       "en": "Tidy up",
+       "gl": "Recoller",
+       "es": "Recoger"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "historia_universal.2.9.4.cando_eramos_bebes",
@@ -433,7 +1347,189 @@
     "es": "En el baño, haced de bebés que mueven las piernecitas y después de niños grandes que se ponen de pie agarrados a ti.",
     "en": "At bath time, be babies kicking little legs, then big children standing up while holding on to you."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Gu, gu! Quen está aí?",
+      "es": "¡Gu, gu! ¿Quién está ahí?",
+      "en": "Goo, goo! Who is there?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_baby",
+       "en": "Baby",
+       "gl": "Bebé",
+       "es": "Bebé"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cal é o bebé?",
+      "es": "¿Cuál es el bebé?",
+      "en": "Which one is the baby?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_grandpa",
+       "en": "Grandpa",
+       "gl": "Avó",
+       "es": "Abuelo"
+      },
+      {
+       "clave": "pal_baby",
+       "en": "Baby",
+       "gl": "Bebé",
+       "es": "Bebé"
+      },
+      {
+       "clave": "pal_boy",
+       "en": "Boy",
+       "gl": "Neno",
+       "es": "Niño"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Bebé, neno e avó!",
+      "es": "¡Bebé, niño y abuelo!",
+      "en": "Baby, boy and then grandpa!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_baby",
+       "en": "Baby",
+       "gl": "Bebé",
+       "es": "Bebé"
+      },
+      {
+       "clave": "pal_boy",
+       "en": "Boy",
+       "gl": "Neno",
+       "es": "Niño"
+      },
+      {
+       "clave": "pal_grandpa",
+       "en": "Grandpa",
+       "gl": "Avó",
+       "es": "Abuelo"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que leva o bebé na boca?",
+      "es": "¿Qué lleva el bebé en la boca?",
+      "en": "What goes in the baby's mouth?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_dummy",
+       "en": "Dummy",
+       "gl": "Chupete",
+       "es": "Chupete"
+      },
+      {
+       "clave": "pal_shoe",
+       "en": "Shoe",
+       "gl": "Zapato",
+       "es": "Zapato"
+      },
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "parella",
+     "frase": {
+      "gl": "Cada un coa súa cousa",
+      "es": "Cada uno con su cosa",
+      "en": "Match each one with a thing!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_baby",
+       "en": "Baby",
+       "gl": "Bebé",
+       "es": "Bebé"
+      },
+      {
+       "clave": "pal_rattle",
+       "en": "Rattle",
+       "gl": "Axóuxere",
+       "es": "Sonajero"
+      },
+      {
+       "clave": "pal_grandpa",
+       "en": "Grandpa",
+       "gl": "Avó",
+       "es": "Abuelo"
+      },
+      {
+       "clave": "pal_walking_stick",
+       "en": "Walking stick",
+       "gl": "Caxato",
+       "es": "Bastón"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Onde gardamos as fotos?",
+      "es": "¿Dónde guardamos las fotos?",
+      "en": "Where do we keep the photos?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pot",
+       "en": "Pot",
+       "gl": "Pota",
+       "es": "Olla"
+      },
+      {
+       "clave": "pal_photo_album",
+       "en": "Photo album",
+       "gl": "Álbum de fotos",
+       "es": "Álbum de fotos"
+      },
+      {
+       "clave": "pal_bath",
+       "en": "Bath",
+       "gl": "Baño",
+       "es": "Baño"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, mirade fotos de bebé!",
+      "es": "¡Ahora, mirad fotos de bebé!",
+      "en": "Now look at baby photos!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_baby_photo",
+       "en": "Baby photo",
+       "gl": "Foto de bebé",
+       "es": "Foto de bebé"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cultura_general.2.9.4.ola_hola_hi",
@@ -494,7 +1590,149 @@
     "es": "En la calle, fijaos en cómo se saluda la gente: con la mano, con la cabeza, con un abrazo. Saludad vosotros a alguien conocido.",
     "en": "Out and about, notice how people greet each other: a wave, a nod, a hug. Then wave to someone you both know."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Cucú! Quen ven saudar?",
+      "es": "¡Cucú! ¿Quién viene a saludar?",
+      "en": "Peekaboo! Who says hi?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_bear",
+       "en": "Bear",
+       "gl": "Oso",
+       "es": "Oso"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Con que dis ola de lonxe?",
+      "es": "¿Con qué dices hola de lejos?",
+      "en": "What do you wave with?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_feet",
+       "en": "Feet",
+       "gl": "Pés",
+       "es": "Pies"
+      },
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_hand_wave",
+       "en": "Hand wave",
+       "gl": "Saúdo coa man",
+       "es": "Saludo con la mano"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Ola, ola! Move a man",
+      "es": "¡Hola, hola! Mueve la mano",
+      "en": "Hi, hi! Wave side to side!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hand_wave",
+       "en": "Hand wave",
+       "gl": "Saúdo coa man",
+       "es": "Saludo con la mano"
+      }
+     ],
+     "figura": "onda"
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Quen está a saudar?",
+      "es": "¿Quién está saludando?",
+      "en": "Who is saying hi?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cur_hi",
+       "en": "Hi",
+       "gl": "Ola",
+       "es": "Hola"
+      },
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      },
+      {
+       "clave": "pal_eat",
+       "en": "Eat",
+       "gl": "Comer",
+       "es": "Comer"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "parella",
+     "frase": {
+      "gl": "Cada un coa súa man",
+      "es": "Cada uno con su mano",
+      "en": "Match the hands and paws!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hand_wave",
+       "en": "Hand wave",
+       "gl": "Saúdo coa man",
+       "es": "Saludo con la mano"
+      },
+      {
+       "clave": "pal_cur_girl",
+       "en": "Girl",
+       "gl": "Nena",
+       "es": "Niña"
+      },
+      {
+       "clave": "pal_paw",
+       "en": "Paw",
+       "gl": "Pata",
+       "es": "Pata"
+      },
+      {
+       "clave": "pal_bear",
+       "en": "Bear",
+       "gl": "Oso",
+       "es": "Oso"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, saudade ao voso peluche!",
+      "es": "¡Ahora, saludad a vuestro peluche!",
+      "en": "Now wave to your teddy!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_teddy",
+       "en": "Teddy",
+       "gl": "Osiño de peluche",
+       "es": "Osito de peluche"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cuerpo_humano.2.10.1.o_corazon_a_saltos",

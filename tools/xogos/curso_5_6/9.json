@@ -1,0 +1,67 @@
+{
+ "as_torres_de_vasos": [
+  {"t": "destapa", "f": ["Tres froitas para a merenda!", "¡Tres frutas para la merienda!", "Three fruits for tea!"], "l": ["Apple", "Banana", "Pear"]},
+  {"t": "conta", "f": ["Cada voto, un vaso! Mazá: conta", "¡Cada voto, un vaso! Manzana: cuenta", "One vote, one cup! Count the apple votes"], "l": ["Cup"], "n": 5},
+  {"t": "conta", "f": ["E os votos ao plátano?", "¿Y los votos al plátano?", "And how many votes for banana?"], "l": ["Cup"], "n": 8},
+  {"t": "toca", "f": ["Mazá cinco, plátano oito. Quen gaña?", "Manzana cinco, plátano ocho. ¿Quién gana?", "Apple five, banana eight. Which one wins?"], "l": ["Apple", "Banana"], "r": 1},
+  {"t": "traza", "f": ["Anota o oito do plátano", "Apunta el ocho del plátano", "Write eight for the banana!"], "l": [], "figura": "8"},
+  {"t": "fai", "f": ["Agora, votade a vosa merenda!", "¡Ahora, votad vuestra merienda!", "Now vote for your own tea!"], "l": ["Count votes"]}
+ ],
+ "o_gato_non_entra_na_reunion": [
+  {"t": "destapa", "f": ["Quen quere entrar na reunión?", "¿Quién quiere entrar en la reunión?", "Who wants to join the meeting?"], "l": ["Bread", "Sand pie", "Cat"]},
+  {"t": "toca", "f": ["Cal remata coma plan?", "¿Cuál termina como plan?", "Say them aloud. Which one matches?"], "l": ["Cat", "Shoe", "Bread"], "r": 2},
+  {"t": "toca", "f": ["Pan, flan e gato. Cal non rima?", "Pan, flan y gato. ¿Cuál no rima?", "Say them aloud. Which is the odd one out?"], "l": ["Cat", "Bread", "Sand pie"], "r": 0},
+  {"t": "clasifica", "f": ["Remata coma pan ou coma gato?", "¿Termina como pan o como gato?", "Say it aloud. Which basket?"], "l": ["Duck", "Sand pie", "Shoe", "Tulip"], "c": ["Bread", "Cat"], "v": [1, 0, 1, 0]},
+  {"t": "fai", "f": ["Agora, buscade un socio que rime!", "¡Ahora, buscad un socio que rime!", "Now find a new friend that rhymes!"], "l": ["Thumbs up"]}
+ ],
+ "a_pedra_do_dolmen": [
+  {"t": "mira", "f": ["Unha pedra enorme! Como a levamos?", "¡Una piedra enorme! ¿Cómo la llevamos?", "A giant stone! How can we move it?"], "l": ["Heavy"]},
+  {"t": "toca", "f": ["Quen move mellor unha pedra pesada?", "¿Quién mueve mejor una piedra pesada?", "Who can best move a heavy stone?"], "l": ["Team", "Cat", "Duck"], "r": 0},
+  {"t": "ordena", "f": ["Primeiro só, logo en equipo e tubos", "Primero solo, luego en equipo y tubos", "First alone, then a team, then rollers"], "l": ["Push", "Team", "Tube"]},
+  {"t": "clasifica", "f": ["Roda ou non roda?", "¿Rueda o no rueda?", "Does it roll or not?"], "l": ["Ball", "Book", "Tube", "House"], "c": ["Wheel", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que se pon debaixo para rodar a pedra?", "¿Qué se pone debajo para rodar la piedra?", "What goes under the stone to roll it?"], "l": ["Pillow", "Log", "Blanket"], "r": 1},
+  {"t": "fai", "f": ["Agora, tirade todos á vez!", "¡Ahora, tirad todos a la vez!", "Now all pull together!"], "l": ["Pull up the rope"]}
+ ],
+ "tres_vinetas_para_o_equipo": [
+  {"t": "destapa", "f": ["Misión: pór a mesa!", "¡Misión: poner la mesa!", "Mission: lay the table!"], "l": ["Plate", "Cup", "Spoon"]},
+  {"t": "conta", "f": ["Catro na mesa: cantos pratos?", "Cuatro a la mesa: ¿cuántos platos?", "Four at the table: count the plates!"], "l": ["Plate"], "n": 4},
+  {"t": "ordena", "f": ["Debuxar, pór a mesa e comer", "Dibujar, poner la mesa y comer", "Draw, lay the table, then eat"], "l": ["Pencil", "Table", "Eat"]},
+  {"t": "toca", "f": ["Con que debuxas o teu plan?", "¿Con qué dibujas tu plan?", "What do you draw your plan with?"], "l": ["Spoon", "Pencil", "Cup"], "r": 1},
+  {"t": "traza", "f": ["Tres viñetas: escribe o tres", "Tres viñetas: escribe el tres", "Three pictures: write a three!"], "l": [], "figura": "3"},
+  {"t": "pinta", "f": ["Debuxa o teu primeiro paso", "Dibuja tu primer paso", "Draw your first step!"], "l": ["Plate"]},
+  {"t": "fai", "f": ["Agora, o voso plan á mesa!", "¡Ahora, vuestro plan a la mesa!", "Now try your plan at the table!"], "l": ["Family table"]}
+ ],
+ "o_negro_que_non_era_negro": [
+  {"t": "destapa", "f": ["Que se agocha no rotulador negro?", "¿Qué se esconde en el rotulador negro?", "What is hiding in the black pen?"], "l": ["Blue", "Yellow", "Red"]},
+  {"t": "toca", "f": ["Que sobe polo papel coas cores?", "¿Qué sube por el papel con los colores?", "What climbs the paper with the colours?"], "l": ["Sand", "Water", "Pebble"], "r": 1},
+  {"t": "traza", "f": ["Sobe coa auga polo papel", "Sube con el agua por el papel", "Climb up the paper with the water!"], "l": [], "figura": "costa"},
+  {"t": "rasca", "f": ["Rasca e mira saír as cores", "Rasca y mira salir los colores", "Scratch and watch the colours come out!"], "l": ["Rainbow"]},
+  {"t": "toca", "f": ["Azul e amarelo mesturados fan...", "Azul y amarillo mezclados hacen...", "Blue and yellow mixed together make..."], "l": ["Red", "Black", "Green"], "r": 2},
+  {"t": "fai", "f": ["Agora, o segredo do negro!", "¡Ahora, el secreto del negro!", "Now find the black pen's secret!"], "l": ["Water cup"]}
+ ],
+ "o_calcetin_no_caldeiro": [
+  {"t": "destapa", "f": ["Un xogo de puntería!", "¡Un juego de puntería!", "A game of good aim!"], "l": ["Sock", "Basket"]},
+  {"t": "conta", "f": ["Sete lanzamentos! Cóntaos", "¡Siete lanzamientos! Cuéntalos", "Seven throws! Count them"], "l": ["Ball"], "n": 7},
+  {"t": "traza", "f": ["O camiño do calcetín polo aire", "El camino del calcetín por el aire", "Fly the sock into the basket!"], "l": ["Sock", "Basket"], "figura": "arco"},
+  {"t": "toca", "f": ["Non entrou! Que fas agora?", "¡No ha entrado! ¿Qué haces ahora?", "It missed! What do you do now?"], "l": ["Sleep", "Try", "Eat"], "r": 1},
+  {"t": "toca", "f": ["Queres chegar máis lonxe. Que cambias?", "Quieres llegar más lejos. ¿Qué cambias?", "You want to throw further. What changes?"], "l": ["Hands", "Nose", "Ears"], "r": 0},
+  {"t": "fai", "f": ["Agora, lanzade e cambiade o truco!", "¡Ahora, lanzad y cambiad de truco!", "Now throw and try a new trick!"], "l": ["Basket"]}
+ ],
+ "o_sol_madrugador": [
+  {"t": "rasca", "f": ["Quen se ergue tras os montes?", "¿Quién se levanta tras los montes?", "Who is getting up behind the hills?"], "l": ["Sunrise"]},
+  {"t": "conta", "f": ["Son as sete! Conta os timbrazos", "¡Son las siete! Cuenta los timbres", "Seven o'clock! Count the rings"], "l": ["Alarm clock"], "n": 7},
+  {"t": "toca", "f": ["Que xira e nos trae o amencer?", "¿Qué gira y nos trae el amanecer?", "What spins and brings us the sunrise?"], "l": ["House", "Planet Earth", "Clock"], "r": 1},
+  {"t": "traza", "f": ["Debuxa o reloxo redondo", "Dibuja el reloj redondo", "Draw the round clock!"], "l": [], "figura": "circulo"},
+  {"t": "ordena", "f": ["Amencer, día e noite", "Amanecer, día y noche", "Sunrise, day and night"], "l": ["Sunrise", "Sunny day", "Night"]},
+  {"t": "une", "f": ["Une as estrelas: sae o sol!", "Une las estrellas: ¡sale el sol!", "Join the stars and make the Sun!"], "l": ["Sun"], "figura": "sol"},
+  {"t": "fai", "f": ["Agora, mirade pola fiestra!", "¡Ahora, mirad por la ventana!", "Now look out of your window!"], "l": ["Window"]}
+ ],
+ "facer_as_paces": [
+  {"t": "destapa", "f": ["Dous peluches e unha soa manta!", "¡Dos peluches y una sola manta!", "Two teddies and only one blanket!"], "l": ["Teddy", "Blanket"]},
+  {"t": "toca", "f": ["Os dous queren a manta. Que trato vale?", "Los dos quieren la manta. ¿Qué trato vale?", "Both want the blanket. What is fair?"], "l": ["Pull", "Take turns", "Push"], "r": 1},
+  {"t": "clasifica", "f": ["Fai as paces ou bota máis lea?", "¿Hace las paces o trae más lío?", "Does it make peace or make trouble?"], "l": ["Shake hands", "Pull", "Big hug", "Push"], "c": ["Thumbs up", "Angry"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["En Xapón, como piden perdón?", "En Japón, ¿cómo piden perdón?", "How do people say sorry in Japan?"], "l": ["Bow", "Jump", "Run"], "r": 0},
+  {"t": "ordena", "f": ["Enfado, escoitar e aperta", "Enfado, escuchar y abrazo", "Cross, then listen, then hug"], "l": ["Angry", "Listen", "Big hug"]},
+  {"t": "fai", "f": ["Agora, pechade un trato!", "¡Ahora, cerrad un trato!", "Now make a deal!"], "l": ["Shake hands"]}
+ ]
+}

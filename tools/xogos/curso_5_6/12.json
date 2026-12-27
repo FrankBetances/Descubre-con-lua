@@ -5,7 +5,66 @@
   {"t": "une", "f": ["Une as estrelas e arrinca", "Une las estrellas y arranca", "Join the stars and start the engine!"], "l": ["Rocket"], "figura": "foguete"},
   {"t": "conta", "f": ["Cantas estrelas ves?", "¿Cuántas estrellas ves?", "How many stars can you see?"], "l": ["Star"], "n": 10},
   {"t": "toca", "f": ["Que deixou a persoa que pisou a Lúa?", "¿Qué dejó quien pisó la Luna?", "What did they leave on the Moon?"], "l": ["Chestnut", "Umbrella", "Boot print", "Boat"], "r": 2},
-  {"t": "traza", "f": ["Escribe a L de Lúa", "Escribe la L de Luna", "Write L for Lúa!"], "l": [], "figura": "L"},
+  {"t": "traza", "f": ["Escribe o L de Lúa", "Escribe la L de Lúa", "Write L for Lúa!"], "l": [], "figura": "L"},
   {"t": "fai", "f": ["Agora, o voso salón é a nave!", "¡Ahora, vuestro salón es la nave!", "Now your living room is the rocket!"], "l": ["Blast off"]}
+ ],
+ "dia_e_noite": [
+  {"t": "destapa", "f": ["O sol e a lúa xogan ás agochadas!", "¡El sol y la luna juegan al escondite!", "Sun and Moon play hide and seek!"], "l": ["Sun", "Moon"]},
+  {"t": "toca", "f": ["No xogo, que fai de Sol?", "En el juego, ¿qué hace de Sol?", "What plays the Sun in our game?"], "l": ["Shoe", "Torch", "Pillow"], "r": 1},
+  {"t": "rasca", "f": ["Quen dá voltas sen parar?", "¿Quién da vueltas sin parar?", "Who keeps on turning round?"], "l": ["Planet Earth"]},
+  {"t": "traza", "f": ["Unha volta enteira: un día!", "Una vuelta entera: ¡un día!", "One whole turn makes a day!"], "l": [], "figura": "circulo"},
+  {"t": "clasifica", "f": ["É de día ou de noite?", "¿Es de día o de noche?", "Is it day or night?"], "l": ["Sunrise", "Night sky", "Sunbathe", "Sleep"], "c": ["Sun", "Moon"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["A casa mira ao Sol. Que é?", "La casa mira al Sol. ¿Qué es?", "Your house faces the Sun. Day or night?"], "l": ["Sunny day", "Night"], "r": 0},
+  {"t": "fai", "f": ["Agora, lanterna e pelota!", "¡Ahora, linterna y pelota!", "Now grab a torch and a ball!"], "l": ["Torch"]}
+ ],
+ "o_tren_do_ele": [
+  {"t": "destapa", "f": ["O tren do L vai saír!", "¡El tren de la L va a salir!", "The sound train is leaving!"], "l": ["Train"]},
+  {"t": "toca", "f": ["Quen é redondo coma unha pelota?", "¿Quién es redondo como una pelota?", "Which one is round like a ball?"], "l": ["Paper", "Sun", "Rope"], "r": 1},
+  {"t": "clasifica", "f": ["Remata en L coma sol?", "¿Termina en L como sol?", "Say it aloud. Which basket?"], "l": ["Snail", "Cat", "Blue", "Boat"], "c": ["Sun", "Moon"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Quen sobe ao vagón do L?", "¿Quién sube al vagón de la L?", "Who gets on the sound train?"], "l": ["Cat", "Shoe", "Honey"], "r": 2},
+  {"t": "traza", "f": ["Escribe o L de sol", "Escribe la L de sol", "Write a letter L!"], "l": [], "figura": "L"},
+  {"t": "fai", "f": ["Agora, o voso tren de coxíns!", "¡Ahora, vuestro tren de cojines!", "Now build a cushion train!"], "l": ["Cushion"]}
+ ],
+ "a_estrela_sen_nome": [
+  {"t": "destapa", "f": ["Unha estrela agarda o seu nome", "Una estrella espera su nombre", "A star is waiting for a name"], "l": ["Night sky"]},
+  {"t": "toca", "f": ["Cal é a estrela máis brillante?", "¿Cuál es la estrella más brillante?", "Which is the brightest star?"], "l": ["Brightest star", "Star"], "r": 0},
+  {"t": "une", "f": ["Une as estrelas: que debuxo sae?", "Une las estrellas: ¿qué dibujo sale?", "Join the stars. What shape comes out?"], "l": ["Star"], "figura": "casiopea"},
+  {"t": "toca", "f": ["Onde gardas a folla para alguén?", "¿Dónde guardas la hoja para alguien?", "Where do you tuck your page?"], "l": ["Shoe", "Basket", "Letter"], "r": 2},
+  {"t": "traza", "f": ["Escribe o E de estrela", "Escribe la E de estrella", "Write an E for your star!"], "l": [], "figura": "E"},
+  {"t": "pinta", "f": ["Pinta a túa constelación", "Pinta tu constelación", "Paint your own constellation!"], "l": ["Night sky"]},
+  {"t": "fai", "f": ["Agora, inventade o nome!", "¡Ahora, inventad el nombre!", "Now make up a name for your star!"], "l": ["Paper"]}
+ ],
+ "as_noites_ata_a_festa": [
+  {"t": "destapa", "f": ["Quen sabe canto falta para a festa?", "¿Quién sabe cuánto falta para la fiesta?", "Who knows how long till the party?"], "l": ["Calendar", "Party"]},
+  {"t": "conta", "f": ["Quedan cinco noites!", "¡Quedan cinco noches!", "Five more nights to go!"], "l": ["Crescent moon"], "n": 5},
+  {"t": "toca", "f": ["Onde tachas cada noite que pasa?", "¿Dónde tachas cada noche que pasa?", "Where do you cross off each night?"], "l": ["Clock", "Calendar", "Plate"], "r": 1},
+  {"t": "conta", "f": ["Pasaron dúas. Cantas quedan?", "Han pasado dos. ¿Cuántas quedan?", "Two have gone. How many are left?"], "l": ["Crescent moon"], "n": 3},
+  {"t": "traza", "f": ["Xa case! Escribe o un", "¡Casi! Escribe el uno", "Nearly there! Write a one"], "l": [], "figura": "1"},
+  {"t": "toca", "f": ["Cero noites! Que chega?", "¡Cero noches! ¿Qué llega?", "No nights left! What is here?"], "l": ["Party", "Sleep", "Rain"], "r": 0},
+  {"t": "fai", "f": ["Agora, tachade a noite de hoxe!", "¡Ahora, tachad la noche de hoy!", "Now cross off tonight!"], "l": ["Calendar"]}
+ ],
+ "a_quenda_da_noite": [
+  {"t": "destapa", "f": ["Shhh! O peluche vai á cama", "¡Chist! El peluche se va a la cama", "Shh! Teddy is off to bed"], "l": ["Teddy", "Bed"]},
+  {"t": "ordena", "f": ["Deitarse, durmir e espertar", "Acostarse, dormir y despertar", "Bedtime, sleep, then wake up"], "l": ["Get ready for bed", "Sleep", "Wake"]},
+  {"t": "toca", "f": ["Cando traballa a quenda de noite?", "¿Cuándo trabaja el turno de noche?", "When does the night shift work?"], "l": ["Run", "Sleep", "Jump"], "r": 1},
+  {"t": "parella", "f": ["Cada cousa co seu momento", "Cada cosa con su momento", "Match each thing to its time"], "l": ["Pyjamas", "Night", "Alarm clock", "Sunrise"]},
+  {"t": "clasifica", "f": ["Para descansar ou para moverse?", "¿Para descansar o para moverse?", "For resting or for moving?"], "l": ["Pillow", "Ball", "Blanket", "Kite"], "c": ["Sleep", "Run"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, deitade o peluche!", "¡Ahora, acostad al peluche!", "Now tuck Teddy into bed!"], "l": ["Teddy"]}
+ ],
+ "o_muinho_corredor": [
+  {"t": "rasca", "f": ["Quen quere que corras?", "¿Quién quiere que corras?", "Who wants you to run?"], "l": ["Pinwheel"]},
+  {"t": "toca", "f": ["Que empurra as aspas, aínda que non se ve?", "¿Qué empuja las aspas, aunque no se ve?", "What pushes the sails but cannot be seen?"], "l": ["Sand", "Wind", "Water"], "r": 1},
+  {"t": "ordena", "f": ["De xirar pouco a xirar moito", "De girar poco a girar mucho", "From slow spin to fast spin"], "l": ["Sit", "Walk", "Run"]},
+  {"t": "toca", "f": ["Sen correr, como o fas xirar?", "Sin correr, ¿cómo lo haces girar?", "No running. How can you spin it?"], "l": ["Blow", "Sleep", "Eat"], "r": 0},
+  {"t": "clasifica", "f": ["Vai co vento ou queda quieto?", "¿Se va con el viento o se queda quieto?", "Does the wind move it or not?"], "l": ["Balloon", "Stone statue", "Kite", "Table"], "c": ["Pinwheel", "House"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, correde co muíño!", "¡Ahora, corred con el molinillo!", "Now run with your pinwheel!"], "l": ["Pinwheel"]}
+ ],
+ "anos_que_non_empezan_igual": [
+  {"t": "destapa", "f": ["Ano novo! Pero en que día?", "¡Año nuevo! Pero ¿qué día?", "New Year! But on which day?"], "l": ["New Year"]},
+  {"t": "parella", "f": ["O sol e a lúa contan o tempo", "El sol y la luna cuentan el tiempo", "Sun and Moon help us count time"], "l": ["Sun", "Sunny day", "Moon", "Night"]},
+  {"t": "toca", "f": ["Onde marcas o teu ano novo?", "¿Dónde marcas tu año nuevo?", "Where do you mark your New Year?"], "l": ["Spoon", "Ball", "Calendar"], "r": 2},
+  {"t": "clasifica", "f": ["Para celebrar ou para durmir?", "¿Para celebrar o para dormir?", "For a party or for bedtime?"], "l": ["Lantern", "Pillow", "Party blower", "Blanket"], "c": ["Party", "Sleep"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal é un bo propósito?", "¿Cuál es un buen propósito?", "Which is a kind New Year promise?"], "l": ["Push", "Share", "Angry"], "r": 1},
+  {"t": "fai", "f": ["Agora, inventade unha tradición!", "¡Ahora, inventad una tradición!", "Now invent your own tradition!"], "l": ["Lantern"]}
  ]
 }

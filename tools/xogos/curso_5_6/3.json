@@ -1,0 +1,68 @@
+{
+ "o_codigo_dos_culleres": [
+  {"t": "destapa", "f": ["Os cubertos teñen un segredo!", "¡Los cubiertos tienen un secreto!", "The cutlery has a secret!"], "l": ["Spoon", "Fork"]},
+  {"t": "toca", "f": ["Culler, garfo, culler... e agora?", "Cuchara, tenedor, cuchara... ¿y ahora?", "Spoon, fork, spoon... what next?"], "l": ["Spoon", "Fork"], "r": 1},
+  {"t": "ordena", "f": ["Culler, garfo e servilleta", "Cuchara, tenedor y servilleta", "Spoon, fork, then napkin"], "l": ["Spoon", "Fork", "Napkin"]},
+  {"t": "conta", "f": ["Cantas culleres hai na fila?", "¿Cuántas cucharas hay en la fila?", "How many spoons are in the row?"], "l": ["Spoon"], "n": 6},
+  {"t": "toca", "f": ["Culler, culler, garfo, culler, culler... e?", "Cuchara, cuchara, tenedor, cuchara, cuchara... ¿y?", "Spoon, spoon, fork, spoon, spoon, and then?"], "l": ["Spoon", "Cup", "Fork"], "r": 2},
+  {"t": "fai", "f": ["Agora, inventade o voso código!", "¡Ahora, inventad vuestro código!", "Now invent your own secret code!"], "l": ["Spoon"]}
+ ],
+ "as_raias_do_pastor": [
+  {"t": "destapa", "f": ["O pastor ten que contar!", "¡El pastor tiene que contar!", "The shepherd has to count!"], "l": ["Sheep"]},
+  {"t": "conta", "f": ["Cinco ovellas, cinco raias", "Cinco ovejas, cinco rayas", "Five sheep make five marks"], "l": ["Sheep"], "n": 5},
+  {"t": "traza", "f": ["Fai unha raia por ovella", "Haz una raya por oveja", "Draw a mark for one sheep!"], "l": [], "figura": "1"},
+  {"t": "toca", "f": ["Onde se atoparon raias moi antigas?", "¿Dónde se han encontrado rayas muy antiguas?", "Where have very old marks been found?"], "l": ["Balloon", "Bones", "Bread"], "r": 1},
+  {"t": "conta", "f": ["Dous grupos de cinco! Cantas?", "¡Dos grupos de cinco! ¿Cuántas?", "Two groups of five! How many?"], "l": ["Sheep"], "n": 10},
+  {"t": "fai", "f": ["Agora, raias nun cartón!", "¡Ahora, rayas en un cartón!", "Now count sheep with marks!"], "l": ["Pencil"]}
+ ],
+ "a_case_igualdade": [
+  {"t": "destapa", "f": ["Ollos, mans e orellas, a pares!", "¡Ojos, manos y orejas, a pares!", "Eyes, hands and ears come in twos!"], "l": ["Eyes", "Hands", "Ears"]},
+  {"t": "toca", "f": ["Onde ves os teus dous lados?", "¿Dónde ves tus dos lados?", "Where can you see both your sides?"], "l": ["Mirror", "Spoon", "Box"], "r": 0},
+  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "Match each part to its thing"], "l": ["Eyes", "Glasses", "Hands", "Gloves", "Feet", "Socks"]},
+  {"t": "toca", "f": ["Dentro de ti, que está á esquerda?", "Dentro de ti, ¿qué está a la izquierda?", "Inside you, what sits a bit left?"], "l": ["Nose", "Heart", "Mouth"], "r": 1},
+  {"t": "clasifica", "f": ["Tes un ou tes dous?", "¿Tienes uno o tienes dos?", "Have you got one or two?"], "l": ["Nose", "Ears", "Tongue", "Feet"], "c": ["Sock puppet", "Pair of socks"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, chiscade un ollo no espello!", "¡Ahora, guiñad un ojo en el espejo!", "Now wink in the mirror!"], "l": ["Mirror"]}
+ ],
+ "azulexos_de_papel": [
+  {"t": "destapa", "f": ["Un chan romano de cadradiños!", "¡Un suelo romano de cuadraditos!", "A Roman floor made of squares!"], "l": ["Square"]},
+  {"t": "parella", "f": ["Atopa as pezas iguais", "Encuentra las piezas iguales", "Find the matching pieces"], "l": ["Square", "Square", "Triangle", "Triangle", "Circle", "Circle"]},
+  {"t": "toca", "f": ["Cal ten tres lados?", "¿Cuál tiene tres lados?", "Which one has three sides?"], "l": ["Circle", "Square", "Triangle"], "r": 2},
+  {"t": "traza", "f": ["Debuxa un azulexo", "Dibuja un azulejo", "Draw a square tile!"], "l": [], "figura": "cadrado"},
+  {"t": "conta", "f": ["Conta os doce azulexos", "Cuenta los doce azulejos", "Count all twelve tiles"], "l": ["Square"], "n": 12},
+  {"t": "fai", "f": ["Agora, facede o voso mosaico!", "¡Ahora, haced vuestro mosaico!", "Now make your own mosaic!"], "l": ["Paper"]}
+ ],
+ "o_noso_ceo_de_puntos": [
+  {"t": "rasca", "f": ["Que agocha a noite?", "¿Qué esconde la noche?", "What is the night hiding?"], "l": ["Night sky"]},
+  {"t": "toca", "f": ["Cando se ven ben as estrelas?", "¿Cuándo se ven bien las estrellas?", "When can you see the stars well?"], "l": ["Sunny day", "Night"], "r": 1},
+  {"t": "une", "f": ["Une as estrelas: é un barco?", "Une las estrellas: ¿es un barco?", "Join the stars. Is it a ship?"], "l": ["Star"], "figura": "barco"},
+  {"t": "une", "f": ["E agora, que ves ti?", "Y ahora, ¿qué ves tú?", "And now, what can you see?"], "l": ["Star"], "figura": "coroa"},
+  {"t": "destapa", "f": ["Un dragón ou un barco?", "¿Un dragón o un barco?", "A dragon or a ship?"], "l": ["Dragon", "Ship"]},
+  {"t": "toca", "f": ["Cal bota lume nos contos?", "¿Cuál echa fuego en los cuentos?", "Which one breathes fire in stories?"], "l": ["Ship", "Dragon", "Cup"], "r": 1},
+  {"t": "fai", "f": ["Agora, inventade a vosa figura!", "¡Ahora, inventad vuestra figura!", "Now invent your own star shape!"], "l": ["Pencil"]}
+ ],
+ "unha_vogal_cambia_todo": [
+  {"t": "destapa", "f": ["Un son cambia e todo cambia!", "¡Cambia un sonido y cambia todo!", "One sound changes everything!"], "l": ["Sun", "Salt"]},
+  {"t": "toca", "f": ["Sal ou sol: cal brilla no ceo?", "Sal o sol: ¿cuál brilla en el cielo?", "Which one shines in the sky?"], "l": ["Salt", "Sun"], "r": 1},
+  {"t": "toca", "f": ["Pato ou pata: cal fai cuacuá?", "Pato o pata: ¿cuál hace cuacuá?", "Which one says quack?"], "l": ["Duck", "Paw"], "r": 0},
+  {"t": "toca", "f": ["Masa ou mesa: onde comes?", "Masa o mesa: ¿dónde comes?", "Where do you sit to eat?"], "l": ["Dough", "Table"], "r": 1},
+  {"t": "parella", "f": ["Xunta as que soan case igual", "Junta las que suenan casi igual", "Say them aloud and match them!"], "l": ["Sun", "Salt", "Duck", "Paw", "Dough", "Table"]},
+  {"t": "fai", "f": ["Agora, adiviñade cal digo!", "¡Ahora, adivinad cuál digo!", "Now guess which one I mean!"], "l": ["Listen"]}
+ ],
+ "a_illa_do_tesouro_do_salon": [
+  {"t": "rasca", "f": ["Que hai agochado na illa?", "¿Qué hay escondido en la isla?", "What is hidden on the island?"], "l": ["Treasure"]},
+  {"t": "toca", "f": ["Que che amosa onde buscar?", "¿Qué te enseña dónde buscar?", "What shows you where to look?"], "l": ["Spoon", "Map", "Pillow"], "r": 1},
+  {"t": "toca", "f": ["Cal ten catro esquinas?", "¿Cuál tiene cuatro esquinas?", "Which one has four corners?"], "l": ["Ball", "Circle", "Square"], "r": 2},
+  {"t": "ordena", "f": ["Plano, pistas e tesouro!", "¡Plano, pistas y tesoro!", "Map, clues, then treasure!"], "l": ["Map", "Listen", "Treasure"]},
+  {"t": "traza", "f": ["Segue o camiño ata o tesouro", "Sigue el camino hasta el tesoro", "Follow the path to the treasure!"], "l": ["Boy", "Treasure"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, agochade o voso tesouro!", "¡Ahora, esconded vuestro tesoro!", "Now hide your own treasure!"], "l": ["Map"]}
+ ],
+ "pezas_que_fan_letras": [
+  {"t": "destapa", "f": ["A fábrica de letras abre!", "¡La fábrica de letras abre!", "The letter factory is open!"], "l": ["Stick", "Rainbow"]},
+  {"t": "clasifica", "f": ["Recto coma pau ou redondo coma roda?", "¿Recto como palo o redondo como rueda?", "Straight like a stick or round like a wheel?"], "l": ["Pencil", "Coin", "Ladder", "Ball"], "c": ["Stick", "Wheel"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Dous paus fan un T", "Dos palos hacen una T", "Two sticks make a T!"], "l": [], "figura": "T"},
+  {"t": "traza", "f": ["Unha curva fai un C", "Una curva hace una C", "One curve makes a C!"], "l": [], "figura": "C"},
+  {"t": "toca", "f": ["Cal é curvo coma un C?", "¿Cuál es curvo como una C?", "Which one is curved like a C?"], "l": ["Pencil", "Rainbow", "Stick"], "r": 1},
+  {"t": "pinta", "f": ["Fai a letra que ti queiras", "Haz la letra que quieras", "Make any letter you like!"], "l": []},
+  {"t": "fai", "f": ["Agora, montade letras con tiras!", "¡Ahora, montad letras con tiras!", "Now build letters with paper strips!"], "l": ["Paper"]}
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "a_percha_que_decide": [
+  {"t": "destapa", "f": ["Unha percha pode ser unha balanza!", "¡Una percha puede ser una balanza!", "A hanger can be a balance!"], "l": ["Balance scale"]},
+  {"t": "toca", "f": ["Cal pesa máis?", "¿Cuál pesa más?", "Which one is the heaviest?"], "l": ["Feather", "Elephant", "Leaf"], "r": 1},
+  {"t": "toca", "f": ["Os dous pesan igual. Como queda?", "Los dos pesan igual. ¿Cómo queda?", "Both weigh the same. How does it look?"], "l": ["Tip the scale", "Balanced scale"], "r": 1},
+  {"t": "ordena", "f": ["Do máis pesado ao máis lixeiro", "Del más pesado al más ligero", "From the heaviest to the lightest"], "l": ["Elephant", "Cat", "Feather"]},
+  {"t": "clasifica", "f": ["Pesado coma elefante ou lixeiro coma pluma?", "¿Pesado como elefante o ligero como pluma?", "Heavy as an elephant or light as a feather?"], "l": ["Lorry", "Leaf", "Bus", "Balloon"], "c": ["Elephant", "Feather"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, fabricade a balanza de percha!", "¡Ahora, fabricad la balanza de percha!", "Now make your hanger balance!"], "l": ["Sock"]}
+ ],
+ "o_son_que_marchou_coa_prata": [
+  {"t": "destapa", "f": ["Os sons voan coma plumas!", "¡Los sonidos vuelan como plumas!", "Sounds can float like feathers!"], "l": ["Feather", "Balloon"]},
+  {"t": "toca", "f": ["Globo sen o G. Que queda?", "Globo sin la G. ¿Qué queda?", "One sound flies away. What is left?"], "l": ["Wolf", "Cat", "Duck"], "r": 0},
+  {"t": "toca", "f": ["Prato sen o R. Que queda?", "Plato sin la L. ¿Qué queda?", "Another sound floats off. What now?"], "l": ["Bear", "Duck", "Wolf"], "r": 1},
+  {"t": "conta", "f": ["Pa-to: unha palmada por anaco", "Pa-to: una palmada por trozo", "Clap the two bits of the word"], "l": ["Clap"], "n": 2},
+  {"t": "parella", "f": ["Antes e despois do son voador", "Antes y después del sonido volador", "Before and after the sound flew off"], "l": ["Balloon", "Wolf", "Plate", "Duck"]},
+  {"t": "fai", "f": ["Agora, soltade a pluma cando marche un son!", "¡Ahora, soltad la pluma cuando se vaya un sonido!", "Now drop a feather as a sound goes!"], "l": ["Feather"]}
+ ],
+ "os_calcetins_de_dous_en_dous": [
+  {"t": "destapa", "f": ["Os calcetíns queren parella!", "¡Los calcetines quieren pareja!", "The socks want partners!"], "l": ["Pair of socks"]},
+  {"t": "conta", "f": ["Seis zapatos: tres parellas!", "Seis zapatos: ¡tres parejas!", "Six shoes make three pairs!"], "l": ["Shoe"], "n": 6},
+  {"t": "conta", "f": ["Doce zapatos! Conta de dous en dous", "¡Doce zapatos! Cuenta de dos en dos", "Twelve shoes! Count in twos"], "l": ["Shoe"], "n": 12},
+  {"t": "clasifica", "f": ["Tes dous ou tes un?", "¿Tienes dos o tienes uno?", "Have you got two or just one?"], "l": ["Eyes", "Nose", "Feet", "Tongue"], "c": ["Pair of socks", "Sock puppet"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que vén sempre de dous en dous?", "¿Qué viene siempre de dos en dos?", "What always comes in twos?"], "l": ["Nose", "Mouth", "Feet"], "r": 2},
+  {"t": "traza", "f": ["Escribe o dous da parella", "Escribe el dos de la pareja", "Write two for a pair!"], "l": [], "figura": "2"},
+  {"t": "fai", "f": ["Agora, emparellade os calcetíns!", "¡Ahora, emparejad los calcetines!", "Now pair up your socks!"], "l": ["Socks"]}
+ ],
+ "os_numeros_que_se_viran": [
+  {"t": "mira", "f": ["O seis quere ser un nove!", "¡El seis quiere ser un nueve!", "The six wants to be a nine!"], "l": ["Turn around"]},
+  {"t": "conta", "f": ["Conta ata seis", "Cuenta hasta seis", "Count up to six"], "l": ["Star"], "n": 6},
+  {"t": "traza", "f": ["Escribe o seis: barriga abaixo", "Escribe el seis: barriga abajo", "Write six, with its tummy below!"], "l": [], "figura": "6"},
+  {"t": "conta", "f": ["E agora, ata nove!", "¡Y ahora, hasta nueve!", "And now count up to nine!"], "l": ["Star"], "n": 9},
+  {"t": "traza", "f": ["Escribe o nove: barriga arriba", "Escribe el nueve: barriga arriba", "Write nine, with its tummy on top!"], "l": [], "figura": "9"},
+  {"t": "toca", "f": ["Onde ves as letras do revés?", "¿Dónde ves las letras al revés?", "Where do letters look backwards?"], "l": ["Table", "Window", "Mirror"], "r": 2},
+  {"t": "fai", "f": ["Agora, mirade o seis no espello!", "¡Ahora, mirad el seis en el espejo!", "Now show your six to a mirror!"], "l": ["Mirror"]}
+ ],
+ "da_espiga_ao_pan": [
+  {"t": "destapa", "f": ["De onde vén a túa torrada?", "¿De dónde viene tu tostada?", "Where does your toast come from?"], "l": ["Wheat"]},
+  {"t": "toca", "f": ["Que moe o gran de trigo?", "¿Qué muele el grano de trigo?", "What grinds the wheat?"], "l": ["Old windmill", "Bed", "Kite"], "r": 0},
+  {"t": "ordena", "f": ["Da espiga ao pan", "De la espiga al pan", "From the wheat to your bread"], "l": ["Wheat", "Flour", "Dough", "Bread"]},
+  {"t": "toca", "f": ["Que pon dourada a casca do pan?", "¿Qué pone dorada la corteza del pan?", "What turns the crust golden?"], "l": ["Ice", "Fire", "Rain"], "r": 1},
+  {"t": "clasifica", "f": ["Cómese ou non se come?", "¿Se come o no se come?", "Can you eat it or not?"], "l": ["Bread", "Shoe", "Apple", "Pillow"], "c": ["Eat", "Box"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, comparade pan e torrada!", "¡Ahora, comparad pan y tostada!", "Now compare bread and toast!"], "l": ["Bread"]}
+ ],
+ "a_ferramenta_na_boca": [
+  {"t": "destapa", "f": ["Levas ferramentas na boca!", "¡Llevas herramientas en la boca!", "You carry tools in your mouth!"], "l": ["Teeth"]},
+  {"t": "toca", "f": ["Cal corta coma os dentes de diante?", "¿Cuál corta como los dientes de delante?", "Which one cuts like your front teeth?"], "l": ["Scissors", "Pillow", "Ball"], "r": 0},
+  {"t": "parella", "f": ["Cada ferramenta coa súa cousa", "Cada herramienta con su cosa", "Match each tool to its job"], "l": ["Scissors", "Paper", "Teeth", "Apple"]},
+  {"t": "ordena", "f": ["Colles, mordes e mastigas", "Coges, muerdes y masticas", "Pick it, bite it, chew it"], "l": ["Apple", "Teeth", "Chew"]},
+  {"t": "toca", "f": ["Quen leva o bocado ás moas?", "¿Quién lleva el bocado a las muelas?", "What moves food to your back teeth?"], "l": ["Elbow", "Tongue", "Nose"], "r": 1},
+  {"t": "conta", "f": ["Conta dez dentes!", "¡Cuenta diez dientes!", "Count ten teeth!"], "l": ["Tooth"], "n": 10},
+  {"t": "fai", "f": ["Agora, mordede e mirade no espello!", "¡Ahora, morded y mirad en el espejo!", "Now bite and look in the mirror!"], "l": ["Mirror"]}
+ ],
+ "a_lua_calendario": [
+  {"t": "rasca", "f": ["Quen conta os meses no ceo?", "¿Quién cuenta los meses en el cielo?", "Who counts the months up in the sky?"], "l": ["Crescent moon"]},
+  {"t": "toca", "f": ["Cal é a Lúa chea?", "¿Cuál es la Luna llena?", "Which one is the full Moon?"], "l": ["Crescent moon", "Sun", "Moon"], "r": 2},
+  {"t": "traza", "f": ["Debuxa a Lúa chea", "Dibuja la Luna llena", "Draw the full Moon!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Onde marcas cada día que pasa?", "¿Dónde marcas cada día que pasa?", "Where do you mark each day?"], "l": ["Shoe", "Calendar", "Spoon"], "r": 1},
+  {"t": "conta", "f": ["Conta oito noites de Lúa", "Cuenta ocho noches de Luna", "Count eight Moon nights"], "l": ["Crescent moon"], "n": 8},
+  {"t": "ordena", "f": ["Semente, gromo e colleita", "Semilla, brote y cosecha", "Seed, shoot, then harvest"], "l": ["Seed", "Green shoot", "Harvest"]},
+  {"t": "fai", "f": ["Agora, buscade a Lúa no ceo!", "¡Ahora, buscad la Luna en el cielo!", "Now look for the Moon tonight!"], "l": ["Window"]}
+ ],
+ "tres_pans_do_mundo": [
+  {"t": "destapa", "f": ["Pan plano, redondo e trenzado!", "¡Pan plano, redondo y trenzado!", "Flat, round and plaited bread!"], "l": ["Dough", "Bread"]},
+  {"t": "clasifica", "f": ["Plano coma papel ou redondo coma pelota?", "¿Plano como papel o redondo como pelota?", "Flat like paper or round like a ball?"], "l": ["Leaf", "Apple", "Letter", "Balloon"], "c": ["Paper", "Ball"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Trenza o pan co dedo", "Trenza el pan con el dedo", "Plait the bread with your finger!"], "l": [], "figura": "lazos"},
+  {"t": "toca", "f": ["Cal parece unha trenza?", "¿Cuál parece una trenza?", "Which one looks like a plait?"], "l": ["Ball", "Coin", "Rope"], "r": 2},
+  {"t": "toca", "f": ["Que facemos co pan na mesa?", "¿Qué hacemos con el pan en la mesa?", "What do we do with bread at the table?"], "l": ["Share", "Throw", "Sleep"], "r": 0},
+  {"t": "fai", "f": ["Agora, facede os tres pans de papel!", "¡Ahora, haced los tres panes de papel!", "Now make three paper breads!"], "l": ["Paper"]}
+ ]
+}

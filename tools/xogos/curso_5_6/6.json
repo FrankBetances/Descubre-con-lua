@@ -1,0 +1,69 @@
+{
+ "as_frautas_de_papel": [
+  {"t": "destapa", "f": ["Unha orquestra de palliñas!", "¡Una orquesta de pajitas!", "A band made of straws!"], "l": ["Tube"]},
+  {"t": "toca", "f": ["Tubo longo, son grave. Coma quen?", "Tubo largo, sonido grave. ¿Como quién?", "Long tube, low sound. Like who?"], "l": ["Chick", "Bear"], "r": 1},
+  {"t": "toca", "f": ["Tubo curto, son agudo. Coma quen?", "Tubo corto, sonido agudo. ¿Como quién?", "Short tube, high sound. Like who?"], "l": ["Chick", "Lion", "Cow"], "r": 0},
+  {"t": "clasifica", "f": ["Grave coma oso ou agudo coma pito?", "¿Grave como oso o agudo como pollito?", "Low like a bear or high like a chick?"], "l": ["Big drum", "Jingle bell", "Lion", "Mouse"], "c": ["Bear", "Chick"], "v": [0, 1, 0, 1]},
+  {"t": "ordena", "f": ["Corta, sopra e toca a melodía", "Corta, sopla y toca la melodía", "Cut, blow and play the tune"], "l": ["Scissors", "Blow", "Sing"]},
+  {"t": "fai", "f": ["Agora, soprade as palliñas!", "¡Ahora, soplad las pajitas!", "Now blow your straws!"], "l": ["Blow"]}
+ ],
+ "o_reparto_das_froitas_planetas": [
+  {"t": "rasca", "f": ["Quen se agocha no espazo?", "¿Quién se esconde en el espacio?", "Who is hiding out in space?"], "l": ["Planet"]},
+  {"t": "toca", "f": ["Que froita grande fai de Xúpiter?", "¿Qué fruta grande hace de Júpiter?", "Which big fruit plays Jupiter?"], "l": ["Cherry", "Watermelon", "Strawberry"], "r": 1},
+  {"t": "ordena", "f": ["Da froita máis grande á máis pequena", "De la fruta más grande a la más pequeña", "From the biggest fruit to the smallest"], "l": ["Watermelon", "Apple", "Cherry"]},
+  {"t": "traza", "f": ["Debuxa un planeta redondo", "Dibuja un planeta redondo", "Draw a round planet!"], "l": [], "figura": "circulo"},
+  {"t": "toca", "f": ["Cal é a nosa casa no espazo?", "¿Cuál es nuestra casa en el espacio?", "Which one is our home in space?"], "l": ["Moon", "Sun", "Planet Earth"], "r": 2},
+  {"t": "fai", "f": ["Agora, facede planetas de froita!", "¡Ahora, haced planetas de fruta!", "Now make fruit planets!"], "l": ["Watermelon"]}
+ ],
+ "a_carta_para_o_cole_novo": [
+  {"t": "destapa", "f": ["Un cole novo está agardando!", "¡Un cole nuevo está esperando!", "A new school is waiting!"], "l": ["New school"]},
+  {"t": "toca", "f": ["Que empeza coma mazá?", "¿Qué empieza como manzana?", "Say them aloud. Which one matches?"], "l": ["Duck", "Table", "Pear"], "r": 1},
+  {"t": "clasifica", "f": ["Empeza coma mazá ou coma pato?", "¿Empieza como manzana o como pato?", "Say it aloud. Which basket?"], "l": ["Table", "Pear", "Bag", "Plate"], "c": ["Apple", "Duck"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Escribe o M de mazá", "Escribe la M de manzana", "Write the letter M!"], "l": [], "figura": "M"},
+  {"t": "pinta", "f": ["Debuxa o que che gusta", "Dibuja lo que te gusta", "Draw something you like!"], "l": ["Heart"]},
+  {"t": "fai", "f": ["Agora, a carta no sobre!", "¡Ahora, la carta en el sobre!", "Now put your letter in!"], "l": ["Letter"]}
+ ],
+ "camino_ata_a_escola": [
+  {"t": "destapa", "f": ["Cantos camiños van á escola!", "¡Cuántos caminos van al cole!", "So many ways to get to school!"], "l": ["Bike", "Boat", "Walk"]},
+  {"t": "toca", "f": ["Cal vai pola auga?", "¿Cuál va por el agua?", "Which one goes on water?"], "l": ["Bike", "Bus", "Boat"], "r": 2},
+  {"t": "clasifica", "f": ["Ten rodas ou non?", "¿Tiene ruedas o no?", "Has it got wheels or not?"], "l": ["Bus", "Boat", "Bike", "Duck"], "c": ["Wheel", "Water"], "v": [0, 1, 0, 1]},
+  {"t": "ordena", "f": ["Estoxo, autobús e escola", "Estuche, autobús y cole", "Pencil case, bus, then school"], "l": ["Pencil case", "Bus", "School"]},
+  {"t": "toca", "f": ["Soa a campá! Que facemos?", "¡Suena la campana! ¿Qué hacemos?", "The bell rings! What do we do?"], "l": ["Line up", "Sleep", "Jump"], "r": 0},
+  {"t": "fai", "f": ["Agora, preparade o estoxo!", "¡Ahora, preparad el estuche!", "Now pack your pencil case!"], "l": ["Pack your pencil case"]}
+ ],
+ "a_linea_das_cinco_voltas": [
+  {"t": "destapa", "f": ["A túa vida en cinco voltas!", "¡Tu vida en cinco vueltas!", "Your life in five turns!"], "l": ["Baby", "Birthday"]},
+  {"t": "conta", "f": ["Unha marca por cada ano!", "¡Una marca por cada año!", "One mark for each year!"], "l": ["Candle"], "n": 5},
+  {"t": "traza", "f": ["Fai a liña do tempo", "Haz la línea del tiempo", "Draw your time line!"], "l": ["Baby", "Birthday"], "figura": "recta"},
+  {"t": "toca", "f": ["Que fixeches primeiro?", "¿Qué hiciste primero?", "What did you do first?"], "l": ["Bike", "Crawl", "Read"], "r": 1},
+  {"t": "ordena", "f": ["Gatear, camiñar e ir en bici", "Gatear, caminar e ir en bici", "Crawl, walk, then ride a bike"], "l": ["Crawl", "Walk", "Bike"]},
+  {"t": "pinta", "f": ["Debuxa un soño que che queda", "Dibuja un sueño que te queda", "Draw a dream still to come!"], "l": ["Dream"]},
+  {"t": "fai", "f": ["Agora, camiñade pola vosa liña!", "¡Ahora, caminad por vuestra línea!", "Now walk along your line!"], "l": ["Walk"]}
+ ],
+ "o_circuito_das_cousas_que_xa_sei": [
+  {"t": "destapa", "f": ["O circuíto está listo!", "¡El circuito está listo!", "The obstacle course is ready!"], "l": ["Cushion", "Basket", "Ball"]},
+  {"t": "conta", "f": ["Cinco estacións! Cóntaas", "¡Cinco estaciones! Cuéntalas", "Five stations! Count them"], "l": ["Cushion"], "n": 5},
+  {"t": "ordena", "f": ["Salta, lanza e gaña!", "¡Salta, lanza y gana!", "Jump, throw and win!"], "l": ["Jump", "Throw", "Win"]},
+  {"t": "toca", "f": ["Que axuda cando algo custa?", "¿Qué ayuda cuando algo cuesta?", "What helps when it is hard?"], "l": ["Sleep", "Try", "Angry"], "r": 1},
+  {"t": "parella", "f": ["Cada estación co seu material", "Cada estación con su material", "Match each station to its kit"], "l": ["Jump", "Cushion", "Throw and catch", "Ball"]},
+  {"t": "fai", "f": ["Agora, todos ao circuíto!", "¡Ahora, todos al circuito!", "Now everyone on the course!"], "l": ["Jump"]}
+ ],
+ "a_maleta_de_tres_dias": [
+  {"t": "destapa", "f": ["Tres días fóra! Que levas?", "¡Tres días fuera! ¿Qué llevas?", "Three days away! What will you take?"], "l": ["Suitcase"]},
+  {"t": "conta", "f": ["Unha camiseta por día!", "¡Una camiseta por día!", "One T-shirt a day!"], "l": ["T-shirt"], "n": 3},
+  {"t": "conta", "f": ["E se son dúas por día?", "¿Y si son dos por día?", "What if it is two a day?"], "l": ["T-shirt"], "n": 6},
+  {"t": "toca", "f": ["Onde vai a roupa de viaxe?", "¿Dónde va la ropa del viaje?", "Where do travel clothes go?"], "l": ["Bed", "Suitcase", "Bowl"], "r": 1},
+  {"t": "clasifica", "f": ["Vai na maleta ou queda na casa?", "¿Va en la maleta o se queda en casa?", "Does it go in the case or stay?"], "l": ["T-shirt", "Bed", "Pyjamas", "Table"], "c": ["Suitcase", "House"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Escribe o tres dos días", "Escribe el tres de los días", "Write three for the days!"], "l": [], "figura": "3"},
+  {"t": "fai", "f": ["Agora, facede a maleta!", "¡Ahora, haced la maleta!", "Now pack your case!"], "l": ["Suitcase"]}
+ ],
+ "o_meu_primeiro_libro": [
+  {"t": "destapa", "f": ["Hoxe fas o teu libro!", "¡Hoy haces tu libro!", "Today you make your book!"], "l": ["Book"]},
+  {"t": "conta", "f": ["Cantas páxinas vas encher?", "¿Cuántas páginas vas a llenar?", "How many pages will you fill?"], "l": ["Paper"], "n": 3},
+  {"t": "ordena", "f": ["Dobra, debuxa e le", "Dobla, dibuja y lee", "Fold, draw, then read"], "l": ["Fold paper", "Draw", "Read"]},
+  {"t": "toca", "f": ["Con que escribes o teu nome?", "¿Con qué escribes tu nombre?", "What do you write your name with?"], "l": ["Spoon", "Shoe", "Pencil"], "r": 2},
+  {"t": "traza", "f": ["Escribe o A de aventura", "Escribe la A de aventura", "Write A for adventure!"], "l": [], "figura": "A"},
+  {"t": "pinta", "f": ["Debuxa a portada", "Dibuja la portada", "Draw your front cover!"], "l": ["Book"]},
+  {"t": "fai", "f": ["Agora, lede o voso libro!", "¡Ahora, leed vuestro libro!", "Now read your book aloud!"], "l": ["Read"]}
+ ]
+}

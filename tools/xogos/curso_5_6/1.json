@@ -1,0 +1,71 @@
+{
+ "o_concerto_dun_so_folio": [
+  {"t": "destapa", "f": ["Un folio pode facer música!", "¡Un folio puede hacer música!", "One sheet of paper can make music!"], "l": ["Paper"]},
+  {"t": "toca", "f": ["Con que escoitas a orquestra?", "¿Con qué escuchas la orquesta?", "What do you hear the band with?"], "l": ["Nose", "Ears", "Foot"], "r": 1},
+  {"t": "clasifica", "f": ["Son forte coma trono ou suave coma pluma?", "¿Fuerte como trueno o suave como pluma?", "Loud like thunder or soft like a feather?"], "l": ["Drum", "Snail", "Lorry", "Butterfly"], "c": ["Thunder", "Feather"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["O son viaxa en ondas", "El sonido viaja en olas", "Sound travels in waves!"], "l": ["Drum", "Ears"], "figura": "onda"},
+  {"t": "ordena", "f": ["Primeiro soprar, logo palmas, ao final chis", "Primero soplar, luego palmas y al final chis", "First blow, then clap, finally hush"], "l": ["Blow", "Clap", "Hush"]},
+  {"t": "fai", "f": ["Agora, tocade o folio!", "¡Ahora, tocad el folio!", "Now play your sheet of paper!"], "l": ["Paper"]}
+ ],
+ "as_mans_das_conserveiras": [
+  {"t": "destapa", "f": ["O mar trae moitos peixes!", "¡El mar trae muchos peces!", "The sea brings lots of fish!"], "l": ["Sea", "Fish"]},
+  {"t": "ordena", "f": ["Do mar á caixa", "Del mar a la caja", "From the sea to the box"], "l": ["Fisherman", "Factory", "Box"]},
+  {"t": "toca", "f": ["Onde se enchían as latas?", "¿Dónde se llenaban las latas?", "Where were the tins filled?"], "l": ["Bed", "Factory", "School"], "r": 1},
+  {"t": "conta", "f": ["Dez peixes para as latas!", "¡Diez peces para las latas!", "Ten fish for the tins!"], "l": ["Fish"], "n": 10},
+  {"t": "toca", "f": ["Que axudou a ir máis rápido?", "¿Qué ayudó a ir más rápido?", "What helped to go faster?"], "l": ["Machine", "Pillow", "Snail"], "r": 0},
+  {"t": "clasifica", "f": ["Coas mans ou cos pés?", "¿Con las manos o con los pies?", "With your hands or with your feet?"], "l": ["Clap", "Jump", "Draw", "Run"], "c": ["Hands", "Feet"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, a cadea de peixes!", "¡Ahora, la cadena de peces!", "Now pack your paper fish in a line!"], "l": ["Box"]}
+ ],
+ "a_aldea_e_a_cidade": [
+  {"t": "destapa", "f": ["Unha aldea e unha cidade!", "¡Una aldea y una ciudad!", "A village and a city!"], "l": ["Tiny village", "Busy city"]},
+  {"t": "conta", "f": ["Na aldea hai catro casas", "En la aldea hay cuatro casas", "Four houses in the village"], "l": ["House"], "n": 4},
+  {"t": "conta", "f": ["Na cidade hai dez casas", "En la ciudad hay diez casas", "Ten houses in the city"], "l": ["House"], "n": 10},
+  {"t": "toca", "f": ["Catro ou dez. Onde hai máis casas?", "Cuatro o diez. ¿Dónde hay más casas?", "Four or ten. Where are there more?"], "l": ["Tiny village", "Busy city"], "r": 1},
+  {"t": "traza", "f": ["Catro e dúas fan seis!", "¡Cuatro y dos son seis!", "Four and two make six!"], "l": [], "figura": "6"},
+  {"t": "ordena", "f": ["Pequeno, mediano e grande", "Pequeño, mediano y grande", "Small, medium, big"], "l": ["House", "Tiny village", "Busy city"]},
+  {"t": "fai", "f": ["Agora, facede a vosa cidade!", "¡Ahora, haced vuestra ciudad!", "Now build your own city!"], "l": ["City"]}
+ ],
+ "a_carta_para_o_eu_grande": [
+  {"t": "destapa", "f": ["Unha carta que viaxa no tempo!", "¡Una carta que viaja en el tiempo!", "A letter that travels in time!"], "l": ["Letter"]},
+  {"t": "toca", "f": ["Que parte túa medra contigo?", "¿Qué parte tuya crece contigo?", "Which part of you grows with you?"], "l": ["Spoon", "Hands", "Chair"], "r": 1},
+  {"t": "ordena", "f": ["Do bebé á avoa", "Del bebé a la abuela", "From baby to grandma"], "l": ["Baby", "Girl", "Grandma"]},
+  {"t": "toca", "f": ["Onde gardas a carta para despois?", "¿Dónde guardas la carta para después?", "Where does your letter wait?"], "l": ["Letter", "Plate", "Shoe"], "r": 0},
+  {"t": "traza", "f": ["Escribe o M de min", "Escribe la M de mí", "Write M for me!"], "l": [], "figura": "M"},
+  {"t": "pinta", "f": ["Debuxa algo que sempre queiras", "Dibuja algo que siempre quieras", "Draw something you want to keep!"], "l": ["Heart"]},
+  {"t": "fai", "f": ["Agora, calcade a vosa man!", "¡Ahora, calcad vuestra mano!", "Now draw round your hand!"], "l": ["Hands"]}
+ ],
+ "o_album_das_familias": [
+  {"t": "destapa", "f": ["Quen é o bebé da foto?", "¿Quién es el bebé de la foto?", "Who is the baby in the photo?"], "l": ["Baby photo"]},
+  {"t": "toca", "f": ["Onde se pon toda a familia?", "¿Dónde se pone toda la familia?", "Where can all the family go?"], "l": ["Ball", "Family tree", "Boat"], "r": 1},
+  {"t": "parella", "f": ["Cada cousa coa súa parella", "Cada cosa con su pareja", "Match each one to a partner"], "l": ["Eyes", "Glasses", "Hair", "Hairbrush"]},
+  {"t": "clasifica", "f": ["Vén de nacemento ou apréndese?", "¿Viene de nacimiento o se aprende?", "Born with it or learned?"], "l": ["Eyes", "Dance", "Hair", "Bike"], "c": ["Baby", "Book"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Quen che pode ensinar cousas de antes?", "¿Quién puede enseñarte cosas de antes?", "Who can teach you about long ago?"], "l": ["Grandpa", "Baby", "Duck"], "r": 0},
+  {"t": "fai", "f": ["Agora, mirade os ollos no espello!", "¡Ahora, mirad los ojos en el espejo!", "Now compare your eyes in the mirror!"], "l": ["Mirror"]}
+ ],
+ "unha_volta_por_cada_cumpre": [
+  {"t": "destapa", "f": ["Cumpreanos! Que celebras?", "¡Cumpleaños! ¿Qué celebras?", "Birthday time! What is it about?"], "l": ["Birthday"]},
+  {"t": "toca", "f": ["Quen dá a volta ao Sol nun ano?", "¿Quién da la vuelta al Sol en un año?", "Who goes round the Sun in a year?"], "l": ["Ball", "Planet Earth", "House"], "r": 1},
+  {"t": "traza", "f": ["Unha volta ao Sol: un ano!", "Una vuelta al Sol: ¡un año!", "One trip round the Sun is a year!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "conta", "f": ["Seis velas! Seis voltas", "¡Seis velas! Seis vueltas", "Six candles for six trips!"], "l": ["Candle"], "n": 6},
+  {"t": "toca", "f": ["Que fai de Sol no salón?", "¿Qué hace de Sol en el salón?", "What plays the Sun at home?"], "l": ["Spoon", "Shoe", "Cushion"], "r": 2},
+  {"t": "une", "f": ["Une as estrelas e sae o Sol", "Une las estrellas y sale el Sol", "Join the stars and make the Sun!"], "l": ["Sun"], "figura": "sol"},
+  {"t": "fai", "f": ["Agora, unha volta por cada ano!", "¡Ahora, una vuelta por cada año!", "Now walk one circle for each year!"], "l": ["Cushion"]}
+ ],
+ "tres_cadros_e_un_titulo": [
+  {"t": "destapa", "f": ["Hoxe a película fala en tres!", "¡Hoy la película va en tres!", "A film in three pictures!"], "l": ["Story"]},
+  {"t": "conta", "f": ["Cantos cadros ten a túa película?", "¿Cuántas viñetas tiene tu película?", "How many frames has your film got?"], "l": ["Square"], "n": 3},
+  {"t": "ordena", "f": ["Principio, medio e final", "Principio, medio y final", "Start, middle and end"], "l": ["Seed", "Green shoot", "Flower"]},
+  {"t": "ordena", "f": ["O día dun conto: cal vai antes?", "Un día de cuento: ¿qué va antes?", "A story day: what comes first?"], "l": ["Wake", "Eat", "Sleep"]},
+  {"t": "toca", "f": ["Que pasa ao final do día?", "¿Qué pasa al final del día?", "What happens at the end of the day?"], "l": ["Wake", "Sunrise", "Sleep"], "r": 2},
+  {"t": "pinta", "f": ["Debuxa o problema do conto", "Dibuja el problema del cuento", "Draw the story's problem!"], "l": []},
+  {"t": "fai", "f": ["Agora, a vosa película en tres!", "¡Ahora, vuestra película en tres!", "Now make your three-picture film!"], "l": ["Paper"]}
+ ],
+ "a_cincenta_viaxeira": [
+  {"t": "destapa", "f": ["Un zapato que viaxa polo mundo!", "¡Un zapato que viaja por el mundo!", "A shoe that travels the world!"], "l": ["Glass slipper"]},
+  {"t": "toca", "f": ["Que perde a Cincenta no conto?", "¿Qué pierde Cenicienta en el cuento?", "What does Cinderella lose?"], "l": ["Ball", "Glass slipper", "Spoon"], "r": 1},
+  {"t": "parella", "f": ["Cada peza co seu sitio", "Cada prenda en su sitio", "Where do you wear each one?"], "l": ["Glass slipper", "Foot", "Crown", "Hair"]},
+  {"t": "ordena", "f": ["Da boca ao barco e ao libro", "De la boca al barco y al libro", "Told, carried far, then written down"], "l": ["Mouth", "Boat", "Book"]},
+  {"t": "clasifica", "f": ["Para os pés ou para a cabeza?", "¿Para los pies o para la cabeza?", "For your feet or for your head?"], "l": ["Slippers", "Crown", "Boots", "Sun hat"], "c": ["Foot", "Hair"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, inventade un final feliz!", "¡Ahora, inventad un final feliz!", "Now invent a happy ending!"], "l": ["Cape"]}
+ ]
+}
