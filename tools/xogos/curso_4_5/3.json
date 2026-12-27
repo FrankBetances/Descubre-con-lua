@@ -1,0 +1,66 @@
+{
+ "o_xurado_da_lingua": [
+  {"t": "destapa", "f": ["Quen é o xurado hoxe?", "¿Quién es el jurado hoy?", "Who is the judge today?"], "l": ["Mouth", "Tongue"]},
+  {"t": "toca", "f": ["Con que notas os sabores?", "¿Con qué notas los sabores?", "What do you taste with?"], "l": ["Elbow", "Tongue", "Knee"], "r": 1},
+  {"t": "toca", "f": ["Cal é ácido?", "¿Cuál es ácido?", "Which one is sour?"], "l": ["Honey", "Bread", "Lemon"], "r": 2},
+  {"t": "clasifica", "f": ["Doce coma o mel ou salgado coma o sal?", "¿Dulce como miel o salado como sal?", "Sweet like honey or salty like salt?"], "l": ["Cake", "Cheese", "Biscuit", "Olive"], "c": ["Honey", "Salt"], "v": [0, 1, 0, 1]},
+  {"t": "parella", "f": ["Cada parte nota unha cousa", "Cada parte nota una cosa", "Match each part to what it senses"], "l": ["Nose", "Flower", "Tongue", "Honey"]},
+  {"t": "fai", "f": ["Agora, probade cos ollos pechados!", "¡Ahora, probad con los ojos cerrados!", "Now taste with your eyes shut!"], "l": ["Taste"]}
+ ],
+ "o_azucre_invisible": [
+  {"t": "destapa", "f": ["Que precisamos para o truco?", "¿Qué necesitamos para el truco?", "What do we need for the trick?"], "l": ["Water", "Spoon"]},
+  {"t": "conta", "f": ["Cantas culleradas botamos?", "¿Cuántas cucharadas echamos?", "How many spoonfuls go in?"], "l": ["Spoon"], "n": 2},
+  {"t": "ordena", "f": ["Botar, remexer e probar", "Echar, remover y probar", "Tip in, stir and taste"], "l": ["Spoon", "Stir", "Taste"]},
+  {"t": "toca", "f": ["Que non se desfai na auga?", "¿Qué no se deshace en el agua?", "What will not dissolve in water?"], "l": ["Honey", "Stone", "Salt"], "r": 1},
+  {"t": "toca", "f": ["O azucre non se ve. A que sabe?", "El azúcar no se ve. ¿A qué sabe?", "You cannot see it. How does it taste?"], "l": ["Sweet", "Lemon", "Salt"], "r": 0},
+  {"t": "fai", "f": ["Agora, o azucre invisible!", "¡Ahora, el azúcar invisible!", "Now make your sugar vanish!"], "l": ["Water"]}
+ ],
+ "os_tres_cuncos": [
+  {"t": "rasca", "f": ["Quen perdeu o seu cunco?", "¿Quién ha perdido su cuenco?", "Who has lost his bowl?"], "l": ["Bear"]},
+  {"t": "conta", "f": ["Cantos cuncos hai?", "¿Cuántos cuencos hay?", "How many bowls are there?"], "l": ["Bowl"], "n": 3},
+  {"t": "ordena", "f": ["De pequeno a grande", "De pequeño a grande", "From small to big"], "l": ["Mouse", "Bear", "Elephant"]},
+  {"t": "toca", "f": ["Quen é o máis grande dos tres?", "¿Quién es el más grande de los tres?", "Which is the biggest of the three?"], "l": ["Bear", "Mouse", "Cat"], "r": 0},
+  {"t": "clasifica", "f": ["Pequeno coma rato ou enorme coma elefante?", "¿Pequeño como ratón o enorme?", "Small like a mouse or huge like an elephant?"], "l": ["Ant", "Bus", "Lemon", "Lorry"], "c": ["Mouse", "Elephant"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, buscádelle o cunco ao oso!", "¡Ahora, buscad el cuenco del oso!", "Now find the right bowl for teddy!"], "l": ["Teddy"]}
+ ],
+ "letras_que_voan_e_letras_que_cavan": [
+  {"t": "toca", "f": ["Quen sobe voando?", "¿Quién sube volando?", "Who goes flying up?"], "l": ["Worm", "Roots", "Bird"], "r": 2},
+  {"t": "clasifica", "f": ["Vai polo ar ou baixo a terra?", "¿Va por el aire o bajo tierra?", "Up in the air or under the ground?"], "l": ["Plane", "Roots", "Balloon", "Carrot"], "c": ["Bird", "Worm"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Sobe co paxaro pola escaleira", "Sube con el pájaro por la escalera", "Climb the steps with the bird!"], "l": ["Bird"], "figura": "escaleira"},
+  {"t": "traza", "f": ["Baixa coa miñoca á terra", "Baja con la lombriz a la tierra", "Slide down with the worm!"], "l": ["Worm"], "figura": "baixada"},
+  {"t": "pinta", "f": ["Debuxa unha letra enorme", "Dibuja una letra enorme", "Draw one huge letter!"], "l": []},
+  {"t": "fai", "f": ["Agora, de puntiñas e agachados!", "¡Ahora, de puntillas y agachados!", "Now up on tiptoe, then crouch down!"], "l": ["On tiptoe"]}
+ ],
+ "empeza_coma_lentellas": [
+  {"t": "destapa", "f": ["Dúas cousas que empezan igual", "Dos cosas que empiezan igual", "Two things that start the same"], "l": ["Lentils", "Lemon"]},
+  {"t": "toca", "f": ["Que empeza coma lentellas?", "¿Qué empieza como lentejas?", "What starts like lentils?"], "l": ["Tomato", "Lion", "Sun"], "r": 1},
+  {"t": "clasifica", "f": ["Como lentellas ou como melón?", "¿Como lentejas o como melón?", "Like lentils or like melon?"], "l": ["Lamp", "Monkey", "Lemon", "Map"], "c": ["Lentils", "Melon"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal non empeza con L?", "¿Cuál no empieza con L?", "Which one does not start with L?"], "l": ["Lemon", "Lamp", "Tomato"], "r": 2},
+  {"t": "traza", "f": ["Escribe o L de lentellas", "Escribe la L de lentejas", "Write L for lentils!"], "l": [], "figura": "L"},
+  {"t": "fai", "f": ["Agora, a lingua atrás dos dentes!", "¡Ahora, la lengua tras los dientes!", "Now tongue behind your top teeth!"], "l": ["Lentils"]}
+ ],
+ "a_leituga_come_luz": [
+  {"t": "destapa", "f": ["Que verdura temos hoxe?", "¿Qué verdura tenemos hoy?", "Which veg have we got today?"], "l": ["Salad", "Vegetable"]},
+  {"t": "toca", "f": ["De que luz come a planta?", "¿De qué luz come la planta?", "Which light does a plant feed on?"], "l": ["Sun", "Torch", "Candle"], "r": 0},
+  {"t": "ordena", "f": ["Do sol ao teu prato", "Del sol a tu plato", "From the sun to your plate"], "l": ["Sun", "Plant", "Salad"]},
+  {"t": "une", "f": ["Une as estrelas e sae o sol", "Une las estrellas y sale el sol", "Join the stars and make the sun!"], "l": ["Sun"], "figura": "sol"},
+  {"t": "toca", "f": ["Que lle falta a unha planta ás escuras?", "¿Qué le falta a una planta a oscuras?", "What does a plant miss in the dark?"], "l": ["Cushion", "Sun", "Ball"], "r": 1},
+  {"t": "fai", "f": ["Agora, mirade unha folla á luz!", "¡Ahora, mirad una hoja a la luz!", "Now hold a leaf up to the light!"], "l": ["Magnifying glass"]}
+ ],
+ "o_troco_antes_dos_cartos": [
+  {"t": "mira", "f": ["Sen moedas! Cambiamos cousas?", "¡Sin monedas! ¿Cambiamos cosas?", "No coins! Shall we swap things?"], "l": ["Apple", "Picture book", "Sock"]},
+  {"t": "toca", "f": ["Que se entrega ao trocar unha mazá?", "¿Qué das para cambiar una manzana?", "What can you swap for an apple?"], "l": ["Cloud", "Picture book", "Sun"], "r": 1},
+  {"t": "ordena", "f": ["Primeiro troco, logo sal e moedas", "Primero trueque, luego sal y moneda", "Swapping, then salt, then coins"], "l": ["Picture book", "Salt", "Coin"]},
+  {"t": "toca", "f": ["Que servía para pagar antigamente?", "¿Qué servía para pagar antiguamente?", "What was once used to pay?"], "l": ["Balloon", "Kite", "Salt"], "r": 2},
+  {"t": "conta", "f": ["E despois, moedas! Cantas hai?", "¡Y después, monedas! ¿Cuántas hay?", "Then came coins! How many?"], "l": ["Coin"], "n": 5},
+  {"t": "fai", "f": ["Agora, o voso mercado de trocos!", "¡Ahora, vuestro mercado de trueque!", "Now open your swap market!"], "l": ["Ask for"]}
+ ],
+ "o_mercado_de_lonxe": [
+  {"t": "destapa", "f": ["Que ule no mercado?", "¿Qué huele en el mercado?", "What smells at the market?"], "l": ["Lemon", "Apple", "Fish"]},
+  {"t": "toca", "f": ["Quen che vende no posto?", "¿Quién te vende en el puesto?", "Who sells to you at the stall?"], "l": ["Firefighter", "Shopkeeper", "Nurse"], "r": 1},
+  {"t": "clasifica", "f": ["Froita ou cousa do mar?", "¿Fruta o cosa del mar?", "Fruit or from the sea?"], "l": ["Strawberry", "Octopus", "Grapes", "Crab"], "c": ["Apple", "Fish"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Onde venden nun mercado flotante?", "¿Dónde venden en un mercado flotante?", "Where do they sell at a floating market?"], "l": ["Bus", "Bed", "Boat"], "r": 2},
+  {"t": "parella", "f": ["Quen vende cada cousa?", "¿Quién vende cada cosa?", "Who sells each thing?"], "l": ["Baker", "Bread", "Fisherman", "Fish"]},
+  {"t": "fai", "f": ["Agora, montade o voso posto!", "¡Ahora, montad vuestro puesto!", "Now set up your own stall!"], "l": ["Market"]}
+ ]
+}

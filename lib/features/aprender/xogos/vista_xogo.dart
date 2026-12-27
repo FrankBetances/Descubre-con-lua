@@ -34,11 +34,19 @@ class VistaXogo extends StatefulWidget {
   final OfflineAudioService? audioService;
   final ValueChanged<OpcionToca> onAcerto;
 
+  /// La frase pequeña, arriba.
+  final Widget titulo;
+
+  /// Lo alto de la hoja: el juego se hace tan grande como quepa.
+  final double altoFolla;
+
   /// Abre lo que necesita la persona adulta para hacerlo de verdad.
   final VoidCallback? onAdulto;
 
   const VistaXogo({
     super.key,
+    required this.titulo,
+    required this.altoFolla,
     required this.xogo,
     required this.id,
     required this.lang,
@@ -85,8 +93,13 @@ class _VistaXogoState extends State<VistaXogo> {
     if (l.isNotEmpty) widget.onAcerto(_opcion(0, l.first));
   }
 
+  /// Lo que queda para el juego, sin el título, Lúa ni sus huecos.
+  double get _alto => math.max(
+      270.0, widget.altoFolla - (widget.xogo.tipo == TipoXogo.fai ? 278 : 208));
+
   Widget _xogo() {
     final x = widget.xogo;
+    final alto = _alto;
     switch (x.tipo) {
       case TipoXogo.mira:
       case TipoXogo.toca:
@@ -97,7 +110,12 @@ class _VistaXogoState extends State<VistaXogo> {
           respuesta: x.resposta?.toString(),
           language: widget.lang,
           audioService: widget.audioService,
-          onAcerto: widget.onAcerto,
+          onAcerto: (o) {
+            setState(() => _feito = true);
+            widget.onAcerto(o);
+          },
+          onSenAcerto: _outraVez,
+          senMensaxe: true,
           prefixoClave: 'xogo_toca',
           columnas: x.laminas.length > 2 ? 2 : null,
           senMarco: x.laminas.length == 1 ? 340 : null,
@@ -107,6 +125,7 @@ class _VistaXogoState extends State<VistaXogo> {
         return XogoConta(
           lamina: x.laminas.first,
           numero: x.numero,
+          alto: alto,
           lang: widget.lang,
           onConta: (n) => _soar(numerosEn[n - 1]),
           onFeito: _rematar,
@@ -114,6 +133,7 @@ class _VistaXogoState extends State<VistaXogo> {
       case TipoXogo.ordena:
         return XogoOrdena(
           laminas: x.laminas,
+          alto: alto,
           semente: widget.id,
           lang: widget.lang,
           onAcerta: (l) => _soar(l.en),
@@ -123,6 +143,7 @@ class _VistaXogoState extends State<VistaXogo> {
       case TipoXogo.parella:
         return XogoParella(
           laminas: x.laminas,
+          alto: alto,
           semente: widget.id,
           lang: widget.lang,
           onAcerta: (l) => _soar(l.en),
@@ -134,6 +155,7 @@ class _VistaXogoState extends State<VistaXogo> {
           laminas: x.laminas,
           cestos: x.cestos,
           cesto: x.cesto,
+          alto: alto,
           lang: widget.lang,
           onAcerta: (l) => _soar(l.en),
           onFalla: _outraVez,
@@ -142,6 +164,7 @@ class _VistaXogoState extends State<VistaXogo> {
       case TipoXogo.destapa:
         return XogoDestapa(
           laminas: x.laminas,
+          alto: alto,
           lang: widget.lang,
           onDestapa: (l) => _soar(l.en),
           onFeito: _rematar,
@@ -198,101 +221,141 @@ class _VistaXogoState extends State<VistaXogo> {
     final quieto = movimientoQuieto(context);
     return Column(
       key: Key('xogo_${x.tipo.name}'),
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Stack(
+        widget.titulo,
+        Padding(
+          padding: const EdgeInsets.symmetric(vertical: 14),
+          child: Stack(
+            children: [
+              _xogo(),
+              if (_feito && !quieto)
+                const Positioned.fill(
+                  child: IgnorePointer(
+                    child: ClipRect(child: Confeti(cores: coresCelebracion)),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            _xogo(),
-            if (_feito && !quieto)
-              const Positioned.fill(
-                child: IgnorePointer(
-                  child: ClipRect(child: Confeti(cores: coresCelebracion)),
+            _lua(),
+            if (x.tipo == TipoXogo.fai && widget.onAdulto != null) ...[
+              const SizedBox(height: 14),
+              OutlinedButton.icon(
+                key: const Key('xogo_na_casa'),
+                onPressed: widget.onAdulto,
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: AppTheme.petroleo,
+                  side: const BorderSide(color: AppTheme.petroleo, width: 2),
+                  minimumSize: const Size(double.infinity, 56),
+                  shape: const StadiumBorder(),
+                ),
+                icon: const Icon(Icons.home_rounded),
+                label: Text(
+                  gl ? 'Como se fai na casa' : 'Cómo se hace en casa',
+                  style: const TextStyle(
+                      fontSize: 16, fontWeight: FontWeight.w800),
                 ),
               ),
+            ],
           ],
         ),
-        if (_feito || _probas > 0) _mensaxe(),
-        const SizedBox(height: 16),
-        Center(
-          child: BotonEscuchar(
-            key: const Key('xogo_frase_voz'),
-            audioService: widget.audioService,
-            texto: x.en,
-            language: AppLanguage.en,
-            interfaz: widget.lang,
-            style: estiloIngles(x.en, paraNeno: true),
-            comoChip: true,
-            colorChip: AppTheme.petroleo,
-            descripcion: x.en,
-            significado: x.frase,
-          ),
-        ),
-        if (x.tipo == TipoXogo.fai && widget.onAdulto != null) ...[
-          const SizedBox(height: 16),
-          OutlinedButton.icon(
-            key: const Key('xogo_na_casa'),
-            onPressed: widget.onAdulto,
-            style: OutlinedButton.styleFrom(
-              foregroundColor: AppTheme.petroleo,
-              side: const BorderSide(color: AppTheme.petroleo, width: 2),
-              minimumSize: const Size(double.infinity, 56),
-              shape: const StadiumBorder(),
-            ),
-            icon: const Icon(Icons.home_rounded),
-            label: Text(
-              gl ? 'Como se fai na casa' : 'Cómo se hace en casa',
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800),
-            ),
-          ),
-        ],
       ],
     );
   }
 
-  Widget _mensaxe() {
+  /// Lúa acompaña desde el principio con la frase en inglés; al jugar, anima
+  /// o celebra encima, en un hueco que ya estaba: nada se mueve de sitio.
+  Widget _lua() {
     final a = _animos;
-    return Padding(
-      padding: const EdgeInsets.only(top: 14),
-      child: Row(
-        children: [
-          ExcludeSemantics(
-            child: SaltoLua(
-              key: ValueKey(_feito),
-              alEntrar: _feito,
-              child: MedallonLua(
-                tam: 72,
-                child: LuaValeria(
-                  ancho: 52,
-                  cara: _feito ? CaraLua.love : CaraLua.neutral,
-                ),
+    Widget texto(String clave, String t) => Text(
+          t,
+          key: Key('xogo_$clave'),
+          style: const TextStyle(
+            fontSize: 17,
+            fontWeight: FontWeight.w700,
+            color: AppTheme.tinta,
+            height: 1.25,
+          ),
+        );
+    return Row(
+      children: [
+        ExcludeSemantics(
+          child: SaltoLua(
+            key: ValueKey(_feito),
+            alEntrar: _feito,
+            child: MedallonLua(
+              tam: 84,
+              child: LuaValeria(
+                ancho: 60,
+                cara: _feito ? CaraLua.love : CaraLua.neutral,
               ),
             ),
           ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Semantics(
-              container: true,
-              liveRegion: true,
-              child: Text(
-                a == null
-                    ? ''
-                    : _feito
-                        ? a.texto('acerto', widget.id, 0, widget.lang)
-                        : a.texto('animo', widget.id, _probas - 1, widget.lang),
-                key: Key(_feito ? 'xogo_acerto' : 'xogo_animo'),
-                style: const TextStyle(
-                  fontSize: 17,
-                  fontWeight: FontWeight.w700,
-                  color: AppTheme.tinta,
-                  height: 1.3,
+        ),
+        const SizedBox(width: 12),
+        Expanded(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 104),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (a != null && (_feito || _probas > 0))
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Semantics(
+                      container: true,
+                      liveRegion: true,
+                      child: _feito
+                          ? texto('acerto',
+                              a.texto('acerto', widget.id, 0, widget.lang))
+                          : texto(
+                              'animo',
+                              a.texto('animo', widget.id, _probas - 1,
+                                  widget.lang)),
+                    ),
+                  ),
+                BotonEscuchar(
+                  key: const Key('xogo_frase_voz'),
+                  audioService: widget.audioService,
+                  texto: widget.xogo.en,
+                  language: AppLanguage.en,
+                  interfaz: widget.lang,
+                  style: estiloIngles(widget.xogo.en, paraNeno: true),
+                  comoChip: true,
+                  colorChip: AppTheme.petroleo,
+                  descripcion: widget.xogo.en,
+                  significado: widget.xogo.frase,
                 ),
-              ),
+              ],
             ),
           ),
-        ],
-      ),
+        ),
+      ],
     );
   }
+}
+
+/// El lado más grande con el que caben [n] cuadrados en [ancho] por [alto], y
+/// en cuántas columnas.
+(double, int) repartir(int n, double ancho, double alto,
+    {double oco = 8, double maximo = 170}) {
+  var mellor = (0.0, 1);
+  for (var cols = 1; cols <= math.min(n, 4); cols++) {
+    final filas = (n / cols).ceil();
+    final lado = [
+      maximo,
+      (ancho - oco * (cols - 1)) / cols,
+      (alto - oco * (filas - 1)) / filas,
+    ].reduce(math.min).floorToDouble();
+    if (lado > mellor.$1) mellor = (lado, cols);
+  }
+  return mellor;
 }
 
 /// Lo mismo cada vez para la misma [semente], y nunca el orden de partida.
@@ -400,6 +463,7 @@ class XogoConta extends StatefulWidget {
   final LaminaXogo lamina;
   final int numero;
   final AppLanguage lang;
+  final double alto;
   final ValueChanged<int> onConta;
   final VoidCallback onFeito;
 
@@ -408,6 +472,7 @@ class XogoConta extends StatefulWidget {
     required this.lamina,
     required this.numero,
     required this.lang,
+    required this.alto,
     required this.onConta,
     required this.onFeito,
   });
@@ -430,10 +495,8 @@ class _XogoContaState extends State<XogoConta> {
   @override
   Widget build(BuildContext context) {
     final n = widget.numero;
-    final cols = n <= 2 ? n : (n <= 4 ? 2 : (n <= 9 ? 3 : 4));
     return LayoutBuilder(builder: (context, c) {
-      final lado = math.min(
-          120.0, ((c.maxWidth - 8 * (cols - 1)) / cols).floorToDouble());
+      final (lado, cols) = repartir(n, c.maxWidth, widget.alto - 68);
       return Column(
         children: [
           Center(
@@ -498,6 +561,7 @@ class XogoOrdena extends StatefulWidget {
   final List<LaminaXogo> laminas;
   final String semente;
   final AppLanguage lang;
+  final double alto;
   final ValueChanged<LaminaXogo> onAcerta;
   final VoidCallback onFalla;
   final VoidCallback onFeito;
@@ -507,6 +571,7 @@ class XogoOrdena extends StatefulWidget {
     required this.laminas,
     required this.semente,
     required this.lang,
+    required this.alto,
     required this.onAcerta,
     required this.onFalla,
     required this.onFeito,
@@ -537,7 +602,10 @@ class _XogoOrdenaState extends State<XogoOrdena> {
     final n = widget.laminas.length;
     return LayoutBuilder(builder: (context, c) {
       final lado =
-          math.min(130.0, ((c.maxWidth - 8 * (n - 1)) / n).floorToDouble());
+          math.min(120.0, ((c.maxWidth - 8 * (n - 1)) / n).floorToDouble());
+      // Las que esperan van debajo, más grandes, de dos en dos si caben.
+      final (grande, cols) =
+          repartir(n, c.maxWidth, widget.alto - lado - 20, maximo: 160);
       Widget fila(List<Widget> l) => Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
@@ -579,22 +647,27 @@ class _XogoOrdenaState extends State<XogoOrdena> {
                       child: _Bola(i + 1),
                     ),
           ]),
-          const SizedBox(height: 16),
+          const SizedBox(height: 20),
           SizedBox(
-            height: lado,
-            child: fila([
-              for (final i in _orde)
-                i < _postas
-                    ? SizedBox(width: lado, height: lado)
-                    : TarxetaXogo(
-                        key: Key('xogo_ordena_$i'),
-                        lamina: widget.laminas[i],
-                        lang: widget.lang,
-                        lado: lado,
-                        meneo: _meneos[i] ?? 0,
-                        onTap: () => _tocar(i),
-                      ),
-            ]),
+            width: grande * cols + 8 * (cols - 1) + 0.5,
+            child: Wrap(
+              alignment: WrapAlignment.center,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final i in _orde)
+                  i < _postas
+                      ? SizedBox(width: grande, height: grande)
+                      : TarxetaXogo(
+                          key: Key('xogo_ordena_$i'),
+                          lamina: widget.laminas[i],
+                          lang: widget.lang,
+                          lado: grande,
+                          meneo: _meneos[i] ?? 0,
+                          onTap: () => _tocar(i),
+                        ),
+              ],
+            ),
           ),
         ],
       );
@@ -608,6 +681,7 @@ class XogoParella extends StatefulWidget {
   final List<LaminaXogo> laminas;
   final String semente;
   final AppLanguage lang;
+  final double alto;
   final ValueChanged<LaminaXogo> onAcerta;
   final VoidCallback onFalla;
   final VoidCallback onFeito;
@@ -617,6 +691,7 @@ class XogoParella extends StatefulWidget {
     required this.laminas,
     required this.semente,
     required this.lang,
+    required this.alto,
     required this.onAcerta,
     required this.onFalla,
     required this.onFeito,
@@ -688,17 +763,24 @@ class _XogoParellaState extends State<XogoParella> {
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
-        final lado = math.min(100.0, c.maxWidth / 2 - 24);
+        final filas = _dereita.length;
+        final lado = [
+          160.0,
+          c.maxWidth / 2 - 18,
+          (widget.alto - 10 * (filas - 1)) / filas - 8,
+        ].reduce(math.min).floorToDouble();
         return Column(
           children: [
-            for (var f = 0; f < _dereita.length; f++)
+            for (var f = 0; f < filas; f++) ...[
+              if (f > 0) const SizedBox(height: 10),
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   _tarxeta(f * 2, lado),
                   _tarxeta(_dereita[f] * 2 + 1, lado),
                 ],
               ),
+            ],
           ],
         );
       });
@@ -710,6 +792,7 @@ class XogoClasifica extends StatefulWidget {
   final List<LaminaXogo> cestos;
   final List<int> cesto;
   final AppLanguage lang;
+  final double alto;
   final ValueChanged<LaminaXogo> onAcerta;
   final VoidCallback onFalla;
   final VoidCallback onFeito;
@@ -720,6 +803,7 @@ class XogoClasifica extends StatefulWidget {
     required this.cestos,
     required this.cesto,
     required this.lang,
+    required this.alto,
     required this.onAcerta,
     required this.onFalla,
     required this.onFeito,
@@ -752,11 +836,13 @@ class _XogoClasificaState extends State<XogoClasifica> {
   @override
   Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
         final ancho = (c.maxWidth - 12) / 2;
+        final cousa = (widget.alto * 0.4).clamp(120.0, 180.0).toDouble();
+        final marca = (widget.alto * 0.24).clamp(76.0, 110.0).toDouble();
         final queda = _i < widget.laminas.length;
         return Column(
           children: [
             SizedBox(
-              height: 140,
+              height: cousa,
               child: Center(
                 child: !queda
                     ? const Icon(Icons.check_circle_rounded,
@@ -769,16 +855,16 @@ class _XogoClasificaState extends State<XogoClasifica> {
                           child: TarxetaXogo(
                             lamina: widget.laminas[_i],
                             lang: widget.lang,
-                            lado: 140,
+                            lado: cousa,
                             borde: AppTheme.petroleo,
                           ),
                         ),
                         childWhenDragging:
-                            const SizedBox(width: 140, height: 140),
+                            SizedBox(width: cousa, height: cousa),
                         child: TarxetaXogo(
                           lamina: widget.laminas[_i],
                           lang: widget.lang,
-                          lado: 140,
+                          lado: cousa,
                           meneo: _meneo,
                           onTap: () => widget.onAcerta(widget.laminas[_i]),
                         ),
@@ -823,7 +909,7 @@ class _XogoClasificaState extends State<XogoClasifica> {
                                 TarxetaXogo(
                                   lamina: cesto,
                                   lang: widget.lang,
-                                  lado: 76,
+                                  lado: marca,
                                   borde: Colors.white,
                                 ),
                                 const SizedBox(height: 6),
@@ -872,6 +958,7 @@ class _XogoClasificaState extends State<XogoClasifica> {
 class XogoDestapa extends StatefulWidget {
   final List<LaminaXogo> laminas;
   final AppLanguage lang;
+  final double alto;
   final ValueChanged<LaminaXogo> onDestapa;
   final VoidCallback onFeito;
 
@@ -879,6 +966,7 @@ class XogoDestapa extends StatefulWidget {
     super.key,
     required this.laminas,
     required this.lang,
+    required this.alto,
     required this.onDestapa,
     required this.onFeito,
   });
@@ -902,59 +990,64 @@ class _XogoDestapaState extends State<XogoDestapa> {
     final n = widget.laminas.length;
     final gl = widget.lang == AppLanguage.gl;
     return LayoutBuilder(builder: (context, c) {
-      final lado = n == 1 ? 220.0 : math.min(150.0, (c.maxWidth - 10) / 2);
+      final (lado, cols) = repartir(n, c.maxWidth, widget.alto,
+          oco: 10, maximo: n == 1 ? 300 : 170);
       return Center(
-        child: Wrap(
-          alignment: WrapAlignment.center,
-          spacing: 10,
-          runSpacing: 10,
-          children: [
-            for (final (i, l) in widget.laminas.indexed)
-              GestureDetector(
-                key: Key('xogo_destapa_$i'),
-                behavior: HitTestBehavior.opaque,
-                onTap: () => _tocar(i),
-                child: AnimatedSwitcher(
-                  duration: movimientoQuieto(context)
-                      ? Duration.zero
-                      : const Duration(milliseconds: 380),
-                  transitionBuilder: (w, a) => ScaleTransition(
-                    scale:
-                        CurvedAnimation(parent: a, curve: Curves.easeOutBack),
-                    child: w,
-                  ),
-                  child: _vistas.contains(i)
-                      ? TarxetaXogo(
-                          key: const ValueKey('vista'),
-                          lamina: l,
-                          lang: widget.lang,
-                          lado: lado,
-                          borde: AppTheme.successInk,
-                        )
-                      : Semantics(
-                          key: const ValueKey('tapada'),
-                          button: true,
-                          label: gl ? 'Destapar' : 'Destapar',
-                          child: Container(
-                            width: lado,
-                            height: lado,
-                            decoration: BoxDecoration(
-                              color: AppTheme
-                                  .campos[(i + 1) % AppTheme.campos.length],
-                              borderRadius: BorderRadius.circular(18),
-                              border: Border.all(color: Colors.white, width: 4),
-                              boxShadow: AppTheme.shadowCard,
-                            ),
-                            child: Icon(
-                              Icons.pets_rounded,
-                              size: lado * 0.4,
-                              color: Colors.white,
+        child: SizedBox(
+          width: lado * cols + 10 * (cols - 1) + 0.5,
+          child: Wrap(
+            alignment: WrapAlignment.center,
+            spacing: 10,
+            runSpacing: 10,
+            children: [
+              for (final (i, l) in widget.laminas.indexed)
+                GestureDetector(
+                  key: Key('xogo_destapa_$i'),
+                  behavior: HitTestBehavior.opaque,
+                  onTap: () => _tocar(i),
+                  child: AnimatedSwitcher(
+                    duration: movimientoQuieto(context)
+                        ? Duration.zero
+                        : const Duration(milliseconds: 380),
+                    transitionBuilder: (w, a) => ScaleTransition(
+                      scale:
+                          CurvedAnimation(parent: a, curve: Curves.easeOutBack),
+                      child: w,
+                    ),
+                    child: _vistas.contains(i)
+                        ? TarxetaXogo(
+                            key: const ValueKey('vista'),
+                            lamina: l,
+                            lang: widget.lang,
+                            lado: lado,
+                            borde: AppTheme.successInk,
+                          )
+                        : Semantics(
+                            key: const ValueKey('tapada'),
+                            button: true,
+                            label: gl ? 'Destapar' : 'Destapar',
+                            child: Container(
+                              width: lado,
+                              height: lado,
+                              decoration: BoxDecoration(
+                                color: AppTheme
+                                    .campos[(i + 1) % AppTheme.campos.length],
+                                borderRadius: BorderRadius.circular(18),
+                                border:
+                                    Border.all(color: Colors.white, width: 4),
+                                boxShadow: AppTheme.shadowCard,
+                              ),
+                              child: Icon(
+                                Icons.pets_rounded,
+                                size: lado * 0.4,
+                                color: Colors.white,
+                              ),
                             ),
                           ),
-                        ),
+                  ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       );
     });

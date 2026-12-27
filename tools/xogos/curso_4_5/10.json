@@ -1,0 +1,69 @@
+{
+ "da_orella_ao_pe": [
+  {"t": "destapa", "f": ["Que soa? Toca e verás!", "¿Qué suena? ¡Toca y verás!", "What is that sound? Tap to see!"], "l": ["Drum"]},
+  {"t": "toca", "f": ["Con que escoitas o tambor?", "¿Con qué oyes el tambor?", "What do you hear the drum with?"], "l": ["Nose", "Ears", "Foot"], "r": 1},
+  {"t": "ordena", "f": ["O camiño do tambor ata o pé", "El camino del tambor al pie", "From the drum to your foot"], "l": ["Drum", "Ears", "Foot"]},
+  {"t": "toca", "f": ["Onde está o nocello?", "¿Dónde está el tobillo?", "Where is the ankle?"], "l": ["Knee", "Elbow", "Ankle"], "r": 2},
+  {"t": "parella", "f": ["Cada parte coa súa cousa", "Cada parte con su cosa", "Match each part to its thing"], "l": ["Ears", "Drum", "Nose", "Flower"]},
+  {"t": "fai", "f": ["Agora, se o tambor cala, quietos!", "¡Ahora, si calla el tambor, quietos!", "Now freeze when the drum stops!"], "l": ["When the drum stops, freeze"]}
+ ],
+ "palmada_elastica": [
+  {"t": "conta", "f": ["Salta e conta!", "¡Salta y cuenta!", "Jump and count!"], "l": ["Cushion jump"], "n": 3},
+  {"t": "conta", "f": ["Máis tempo, máis saltos! Cantos?", "¡Más tiempo, más saltos! ¿Cuántos?", "More time, more jumps! How many?"], "l": ["Cushion jump"], "n": 8},
+  {"t": "toca", "f": ["Con que apuntas cada salto?", "¿Con qué apuntas cada salto?", "What do you use to note each jump?"], "l": ["Cushion", "Pencil", "Drum"], "r": 1},
+  {"t": "traza", "f": ["Unha raia por salto!", "¡Una raya por salto!", "One line for each jump!"], "l": [], "figura": "1"},
+  {"t": "toca", "f": ["Que pide outra rolda?", "¿Qué pide otra ronda?", "What asks for another go?"], "l": ["Clap twice", "Sleep", "Eat"], "r": 0},
+  {"t": "fai", "f": ["Agora, ao coxín e a contar!", "¡Ahora, al cojín y a contar!", "Now jump on your cushion and count!"], "l": ["Cushion"]}
+ ],
+ "o_mensaxeiro": [
+  {"t": "mira", "f": ["Unha mensaxe moi urxente!", "¡Un mensaje muy urgente!", "A very urgent message!"], "l": ["Tube"]},
+  {"t": "toca", "f": ["Sen trens, quen leva a mensaxe?", "Sin trenes, ¿quién lleva el mensaje?", "No trains yet. Who takes the message?"], "l": ["Run", "Chair", "House"], "r": 0},
+  {"t": "ordena", "f": ["Do máis lento ao máis veloz", "Del más lento al más veloz", "From slowest to fastest"], "l": ["Run", "Horse", "Train"]},
+  {"t": "parella", "f": ["Onde vai cada cousa?", "¿Adónde va cada cosa?", "Where does each thing go?"], "l": ["Letter", "Postbox", "Apple", "Basket"]},
+  {"t": "traza", "f": ["Corre co correo ata a casa", "Corre con el correo hasta casa", "Run the post all the way home!"], "l": ["Run", "House"], "figura": "camino"},
+  {"t": "toca", "f": ["Quen corre máis ca unha persoa?", "¿Quién corre más que una persona?", "Who runs faster than a person?"], "l": ["Snail", "Elephant", "Horse"], "r": 2},
+  {"t": "fai", "f": ["Agora, correo de relevos!", "¡Ahora, correo de relevos!", "Now play relay post!"], "l": ["Pass the baton"]}
+ ],
+ "o_marcador_do_salon": [
+  {"t": "mira", "f": ["Á cesta! Quen ten puntería?", "¡A la cesta! ¿Quién tiene puntería?", "Into the basket! Who can aim?"], "l": ["Sock", "Basket"]},
+  {"t": "conta", "f": ["Cantos pares entraron?", "¿Cuántos pares han entrado?", "How many sock pairs went in?"], "l": ["Sock"], "n": 4},
+  {"t": "traza", "f": ["Un palito por cada acerto", "Un palito por cada acierto", "Draw one line for each point!"], "l": [], "figura": "1"},
+  {"t": "toca", "f": ["Que montón ten moitos?", "¿Qué montón tiene muchos?", "Which one has many?"], "l": ["Many", "Few"], "r": 0},
+  {"t": "toca", "f": ["Que facemos ao rematar?", "¿Qué hacemos al terminar?", "What do we do at the end?"], "l": ["Sleep", "Shake hands", "Eat"], "r": 1},
+  {"t": "pinta", "f": ["Pinta o teu sinal de xogo", "Pinta tu señal de juego", "Paint your own player sign!"], "l": []},
+  {"t": "fai", "f": ["Agora, partida e marcador!", "¡Ahora, partida y marcador!", "Now play and keep the score!"], "l": ["Win"]}
+ ],
+ "o_truco_dos_brazos": [
+  {"t": "rasca", "f": ["Quen camiña por unha raia?", "¿Quién camina por una raya?", "Who is walking on a line?"], "l": ["Tightrope"]},
+  {"t": "toca", "f": ["Que che axuda a non caer?", "¿Qué te ayuda a no caer?", "What helps you not to fall?"], "l": ["Run", "Sleep", "Arms"], "r": 2},
+  {"t": "traza", "f": ["Vai pola cinta sen saírte", "Ve por la cinta sin salirte", "Walk along the tape!"], "l": ["Foot"], "figura": "recta"},
+  {"t": "toca", "f": ["Cal non se move nada?", "¿Cuál no se mueve nada?", "Which one keeps perfectly still?"], "l": ["Statue", "Ball", "Kite"], "r": 0},
+  {"t": "destapa", "f": ["Quen aguanta nunha pata?", "¿Quién aguanta a la pata coja?", "Who can stand on one leg?"], "l": ["Flamingo pose"]},
+  {"t": "fai", "f": ["Agora, brazos abertos na cinta!", "¡Ahora, brazos abiertos en la cinta!", "Now arms wide along the tape!"], "l": ["Balance"]}
+ ],
+ "o_trio_do_ceo": [
+  {"t": "destapa", "f": ["Que hai no ceo esta noite?", "¿Qué hay en el cielo esta noche?", "What is in the sky tonight?"], "l": ["Star", "Cloud", "Moon"]},
+  {"t": "conta", "f": ["Cantas estrelas buscamos?", "¿Cuántas estrellas buscamos?", "How many stars are we hunting?"], "l": ["Star"], "n": 3},
+  {"t": "une", "f": ["Únaas: sae un triángulo!", "Únelas: ¡sale un triángulo!", "Join them up. A triangle!"], "l": ["Star"], "figura": "triangulo"},
+  {"t": "toca", "f": ["Quen xira de verdade?", "¿Quién gira de verdad?", "Who is really spinning?"], "l": ["Chair", "Planet Earth", "House"], "r": 1},
+  {"t": "toca", "f": ["Que pode tapar as estrelas?", "¿Qué puede tapar las estrellas?", "What can hide the stars?"], "l": ["Cloud", "Chair", "Drum"], "r": 0},
+  {"t": "fai", "f": ["Agora, quietos e a mirar o ceo!", "¡Ahora, quietos a mirar el cielo!", "Now stand still and watch the sky!"], "l": ["Statue"]}
+ ],
+ "largo_curto_largo": [
+  {"t": "conta", "f": ["Unha palmada por cada anaco!", "¡Una palmada por cada trozo!", "One clap for each bit!"], "l": ["Clap"], "n": 4},
+  {"t": "toca", "f": ["Cal é a palabra máis longa?", "¿Cuál es la palabra más larga?", "Which word is the longest?"], "l": ["Sun", "Crocodile", "Bread"], "r": 1},
+  {"t": "clasifica", "f": ["Longa coma elefante ou curta coma sol?", "¿Larga como elefante o corta como sol?", "Long like elephant or short like sun?"], "l": ["Crocodile", "Bread", "Butterfly", "Train"], "c": ["Elephant", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cantos golpes ten tren?", "¿Cuántos golpes tiene tren?", "How many claps for train?"], "l": ["Clap"], "n": 1},
+  {"t": "toca", "f": ["Cal soa cun só golpe?", "¿Cuál suena con un solo golpe?", "Which word has just one clap?"], "l": ["Butterfly", "Elephant", "Train"], "r": 2},
+  {"t": "fai", "f": ["Agora, palmas na mesa!", "¡Ahora, palmas en la mesa!", "Now clap your own words!"], "l": ["Clap twice"]}
+ ],
+ "o_reloxo_de_area": [
+  {"t": "destapa", "f": ["Tres maneiras de saber a hora", "Tres maneras de saber la hora", "Three ways to tell the time"], "l": ["Clock", "Shadow", "Time"]},
+  {"t": "toca", "f": ["Cal ten agullas?", "¿Cuál tiene manecillas?", "Which one has hands?"], "l": ["Clock", "Time", "Shadow"], "r": 0},
+  {"t": "toca", "f": ["Que se move ao pasar o día?", "¿Qué se mueve al pasar el día?", "What moves as the day goes by?"], "l": ["House", "Shadow", "Table"], "r": 1},
+  {"t": "parella", "f": ["O sol e a lúa, cada un co seu", "El sol y la luna, cada uno al suyo", "Match the sun and the moon"], "l": ["Sun", "Morning", "Moon", "Night"]},
+  {"t": "traza", "f": ["Debuxa o reloxo redondo", "Dibuja el reloj redondo", "Draw a round clock!"], "l": [], "figura": "circulo"},
+  {"t": "conta", "f": ["Cinco, catro, tres... Conta palmadas", "Cinco, cuatro, tres... Cuenta palmadas", "Five, four, three... Count the claps!"], "l": ["Clap"], "n": 5},
+  {"t": "fai", "f": ["Agora, o pixama a contrarreloxo!", "¡Ahora, el pijama a contrarreloj!", "Now beat the clock with your pyjamas!"], "l": ["Pyjamas"]}
+ ]
+}

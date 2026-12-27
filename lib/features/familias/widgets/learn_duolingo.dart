@@ -1401,31 +1401,48 @@ class _PasoVista extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => ListView(
+  Widget build(BuildContext context) => paso.xogo == null
+      ? _lista(context)
+      // O-20261227-1: el juego llena la hoja: el título arriba, el juego en
+      // el medio, tan grande como quepa, y Lúa con su frase abajo.
+      : LayoutBuilder(
+          builder: (context, c) => SingleChildScrollView(
+            key: const Key('leccion_paso'),
+            padding: const EdgeInsets.fromLTRB(20, 20, 20, 16),
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: c.maxHeight - 36),
+              child: VistaXogo(
+                key: ValueKey('vista_xogo_$id'),
+                titulo: _titulo(),
+                altoFolla: c.maxHeight - 36,
+                xogo: paso.xogo!,
+                id: id,
+                lang: lang,
+                audioService: audioService,
+                onAcerto: onAcerto,
+                onAdulto: onAdulto,
+              ),
+            ),
+          ),
+        );
+
+  Widget _titulo() => Text(
+        paso.titulo,
+        style: const TextStyle(
+          fontSize: 27,
+          fontFamily: AppTheme.fontTitulos,
+          fontWeight: FontWeight.w600,
+          height: 1.12,
+          color: AppTheme.tinta,
+        ),
+      );
+
+  Widget _lista(BuildContext context) => ListView(
         key: const Key('leccion_paso'),
         padding: const EdgeInsets.fromLTRB(24, 20, 24, 20),
         children: [
-          Text(
-            paso.titulo,
-            style: const TextStyle(
-              fontSize: 27,
-              fontFamily: AppTheme.fontTitulos,
-              fontWeight: FontWeight.w600,
-              height: 1.12,
-              color: AppTheme.tinta,
-            ),
-          ),
+          _titulo(),
           const SizedBox(height: 24),
-          if (paso.xogo case final x?)
-            VistaXogo(
-              key: ValueKey('vista_xogo_$id'),
-              xogo: x,
-              id: id,
-              lang: lang,
-              audioService: audioService,
-              onAcerto: onAcerto,
-              onAdulto: onAdulto,
-            ),
           if (paso.toca case final t?) ...[
             Entrada(
               key: const Key('leccion_paso_laminas'),

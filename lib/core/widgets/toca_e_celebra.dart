@@ -142,6 +142,7 @@ class TocaECelebra extends StatefulWidget {
     this.debaixo,
     this.senMarco,
     this.soImaxe = false,
+    this.senMensaxe = false,
   });
 
   /// Al cambiar, se empieza de nuevo.
@@ -184,6 +185,9 @@ class TocaECelebra extends StatefulWidget {
   /// Solo la imagen, con el ancho de [senMarco] y sin el mensaje de Lúa
   /// debajo: para una casilla pequeña que se mide por dentro.
   final bool soImaxe;
+
+  /// Sin el mensaje de Lúa debajo: lo pone quien la usa.
+  final bool senMensaxe;
 
   /// Lo que va bajo cada imagen y se toca aparte.
   final Widget Function(OpcionToca)? debaixo;
@@ -350,7 +354,9 @@ class _TocaECelebraState extends State<TocaECelebra>
             if (_acertado && !quieto) _confeti(),
           ],
         ),
-        if (quieto)
+        if (widget.senMensaxe)
+          const SizedBox.shrink()
+        else if (quieto)
           _mensaxe()
         else
           AnimatedSize(

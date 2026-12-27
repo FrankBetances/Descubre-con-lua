@@ -1,0 +1,66 @@
+{
+ "o_trio_que_soa_igual": [
+  {"t": "destapa", "f": ["Catro cousas. Escoita o final!", "Cuatro cosas. ¡Escucha el final!", "Four things. Listen to the ends!"], "l": ["Lorry", "Spoon", "Plane", "Lion"]},
+  {"t": "parella", "f": ["Xunta as que acaban igual", "Junta las que acaban igual", "Listen, then make pairs!"], "l": ["Lorry", "Plane", "Biscuit", "Suitcase"]},
+  {"t": "clasifica", "f": ["Cada unha co seu final", "Cada una con su final", "Sort them by their endings!"], "l": ["Plane", "Biscuit", "Lion", "Melon"], "c": ["Lorry", "Suitcase"], "v": [0, 1, 0, 0]},
+  {"t": "toca", "f": ["Cal ten un final distinto?", "¿Cuál tiene un final distinto?", "Which one has a different ending?"], "l": ["Lion", "Plane", "Spoon", "Melon"], "r": 2},
+  {"t": "fai", "f": ["Buscade outra cousa para a fila!", "¡Buscad otra cosa para la fila!", "Find one more thing for your line!"], "l": ["Line up"]}
+ ],
+ "a_mancha_de_luz": [
+  {"t": "rasca", "f": ["Quen entra pola fiestra?", "¿Quién entra por la ventana?", "Who comes in through the window?"], "l": ["Sun"]},
+  {"t": "toca", "f": ["Por onde entra a luz?", "¿Por dónde entra la luz?", "Where does the light come in?"], "l": ["Door", "Window", "Box"], "r": 1},
+  {"t": "ordena", "f": ["Do amencer á noite", "Del amanecer a la noche", "From sunrise to night"], "l": ["Sunrise", "Sun", "Night"]},
+  {"t": "traza", "f": ["Leva o sol polo ceo", "Lleva el sol por el cielo", "Move the sun across the sky!"], "l": ["Sun"], "figura": "arco"},
+  {"t": "toca", "f": ["Quen xira e move a mancha?", "¿Quién gira y mueve la mancha?", "What turns and moves the sunny patch?"], "l": ["Planet Earth", "Window", "Chair"], "r": 0},
+  {"t": "fai", "f": ["Agora, marcade a mancha de sol!", "¡Ahora, marcad la mancha de sol!", "Now mark your sunny patch!"], "l": ["Window"]}
+ ],
+ "sete_pisos": [
+  {"t": "conta", "f": ["Tres caixas. Cóntaas!", "Tres cajas. ¡Cuéntalas!", "Three boxes. Count them!"], "l": ["Box"], "n": 3},
+  {"t": "conta", "f": ["A torre medra! Cantas van?", "¡La torre crece! ¿Cuántas van?", "The tower grows! How many now?"], "l": ["Box"], "n": 7},
+  {"t": "toca", "f": ["Que torre vai caer?", "¿Qué torre se va a caer?", "Which tower will fall?"], "l": ["Tower", "House", "Wobbly tower"], "r": 2},
+  {"t": "toca", "f": ["Que aguanta ben de base?", "¿Qué aguanta bien de base?", "What makes a good base?"], "l": ["Box", "Balloon", "Feather"], "r": 0},
+  {"t": "traza", "f": ["Escribe o sete", "Escribe el siete", "Write number seven!"], "l": [], "figura": "7"},
+  {"t": "fai", "f": ["Agora, a vosa torre de sete!", "¡Ahora, vuestra torre de siete!", "Now build your seven floors!"], "l": ["Tall tower"]}
+ ],
+ "quen_debuxa_as_torres": [
+  {"t": "destapa", "f": ["Que se agocha aquí?", "¿Qué se esconde aquí?", "What is hiding here?"], "l": ["Tower", "Lighthouse"]},
+  {"t": "toca", "f": ["Cal alumea aos barcos?", "¿Cuál da luz a los barcos?", "Which one shines for the boats?"], "l": ["Tower", "House", "Lighthouse"], "r": 2},
+  {"t": "ordena", "f": ["Primeiro o debuxo, despois a obra", "Primero el dibujo, luego la obra", "First the drawing, then the building"], "l": ["Blueprint", "Crane", "House"]},
+  {"t": "parella", "f": ["Cada cousa coa súa", "Cada cosa con la suya", "Match them up!"], "l": ["Lighthouse", "Boat", "Key", "House"]},
+  {"t": "toca", "f": ["Con que debuxas o plano?", "¿Con qué dibujas el plano?", "What do you draw the plan with?"], "l": ["Pencil", "Boat", "Block"], "r": 0},
+  {"t": "traza", "f": ["Debuxa a túa casa", "Dibuja tu casa", "Draw your house!"], "l": [], "figura": "casa"},
+  {"t": "fai", "f": ["Agora, o plano da vosa torre!", "¡Ahora, el plano de vuestra torre!", "Now draw your own tower plan!"], "l": ["Blueprint"]}
+ ],
+ "ata_onde_chega_a_tose": [
+  {"t": "mira", "f": ["Cof, cof! Que tose!", "¡Cof, cof! ¡Qué tos!", "Cough, cough! What a cough!"], "l": ["Cough"]},
+  {"t": "conta", "f": ["Cantas pingas saen?", "¿Cuántas gotas salen?", "How many drops fly out?"], "l": ["Droplet"], "n": 8},
+  {"t": "toca", "f": ["Onde tusimos?", "¿Dónde tosemos?", "Where do we cough?"], "l": ["Elbow", "Foot", "Table"], "r": 0},
+  {"t": "toca", "f": ["Que para as pingas no xogo?", "¿Qué para las gotas en el juego?", "What stops the drops?"], "l": ["Feather", "Jacket", "Balloon"], "r": 1},
+  {"t": "parella", "f": ["Que nos tapa de cada unha?", "¿Qué nos tapa de cada cosa?", "What covers us from each one?"], "l": ["Rain cloud", "Umbrella", "Cough", "Sleeve"]},
+  {"t": "fai", "f": ["Agora, proba a tose no cóbado!", "¡Ahora, prueba la tos en el codo!", "Now try a cough into your elbow!"], "l": ["Elbow"]}
+ ],
+ "o_papel_mais_bebedor": [
+  {"t": "rasca", "f": ["Un papel con moita sede!", "¡Un papel con mucha sed!", "A very thirsty paper!"], "l": ["Paper towel"]},
+  {"t": "toca", "f": ["Cal chupa a auga?", "¿Cuál chupa el agua?", "Which one soaks up water?"], "l": ["Stone", "Sponge", "Key"], "r": 1},
+  {"t": "clasifica", "f": ["Bebe auga ou non?", "¿Bebe agua o no?", "Does it soak up water or not?"], "l": ["Towel", "Plastic", "Cotton", "Car"], "c": ["Sponge", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "ordena", "f": ["Que lle pasa á esponxa?", "¿Qué le pasa a la esponja?", "What happens to the sponge?"], "l": ["Sponge", "Drop", "Wet sponge"]},
+  {"t": "conta", "f": ["Conta dez pingas!", "¡Cuenta diez gotas!", "Count ten drops!"], "l": ["Droplet"], "n": 10},
+  {"t": "fai", "f": ["Agora, tres tiras á auga!", "¡Ahora, tres tiras al agua!", "Now dip three paper strips!"], "l": ["Water"]}
+ ],
+ "a_carta_das_caras": [
+  {"t": "destapa", "f": ["Que din estas caras?", "¿Qué dicen estas caras?", "What do these faces say?"], "l": ["Cheerful face", "Angry", "Afraid"]},
+  {"t": "toca", "f": ["Que cara está alegre?", "¿Qué cara está alegre?", "Which face is cheerful?"], "l": ["Angry", "Cheerful face", "Afraid"], "r": 1},
+  {"t": "toca", "f": ["Como dis adeus sen falar?", "¿Cómo dices adiós sin hablar?", "How do you say bye without words?"], "l": ["Hand wave", "Foot", "Sleep"], "r": 0},
+  {"t": "parella", "f": ["Cada xesto coa súa cousa", "Cada gesto con su cosa", "Match each action with its thing"], "l": ["Sleep", "Bed", "Eat", "Apple"]},
+  {"t": "toca", "f": ["E que cara ten medo?", "¿Y qué cara tiene miedo?", "And which face is scared?"], "l": ["Cheerful face", "Angry", "Afraid"], "r": 2},
+  {"t": "fai", "f": ["Agora, caras diante do espello!", "¡Ahora, caras delante del espejo!", "Now make faces in the mirror!"], "l": ["Mirror"]}
+ ],
+ "o_meu_nome_de_xiz": [
+  {"t": "mira", "f": ["O teu nome é só teu!", "¡Tu nombre es solo tuyo!", "Your name is all yours!"], "l": ["Name"]},
+  {"t": "toca", "f": ["Con que escribes no patio?", "¿Con qué escribes en el patio?", "What can you write with outside?"], "l": ["Sponge", "Balloon", "Chalk"], "r": 2},
+  {"t": "traza", "f": ["Escribe grande a L de Lúa", "Escribe en grande la L de Lúa", "Write a big L for Lúa!"], "l": [], "figura": "L"},
+  {"t": "toca", "f": ["Que cara está alegre?", "¿Qué cara está alegre?", "Which face looks happy?"], "l": ["Cheerful face", "Angry", "Afraid"], "r": 0},
+  {"t": "pinta", "f": ["Pinta ao lado unha cara alegre", "Pinta al lado una cara contenta", "Paint a happy face beside it!"], "l": ["Cheerful face"]},
+  {"t": "fai", "f": ["Agora, o voso nome xigante!", "¡Ahora, vuestro nombre gigante!", "Now write your name really huge!"], "l": ["Draw with chalk"]}
+ ]
+}

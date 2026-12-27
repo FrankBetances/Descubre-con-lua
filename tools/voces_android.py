@@ -2,7 +2,7 @@
 """O-20261222-4: las voces del build de Android, en Opus y a un tercio del peso.
 
 El repositorio guarda las grabaciones en AAC y no se tocan. Al compilar Android,
-este script escribe en la COPIA del servidor la misma grabación en Opus (14 kbps,
+este script escribe en la COPIA del servidor la misma grabación en Opus (13 kbps,
 mono), con el MISMO nombre: la app no cambia y no falta ninguna voz. Android
 reconoce el formato por el contenido, no por la extensión.
 
@@ -30,7 +30,9 @@ import numpy as np
 RAIZ = Path(__file__).resolve().parent.parent
 CARPETAS = (RAIZ / "assets" / "voice", RAIZ / "assets" / "voice_pack")
 HZ = 48000
-KBPS = 14
+# O-20261227-1: 13 con el compresor a pleno esfuerzo ("10") quedan más cerca del
+# original que 14 a medio esfuerzo, y pesan un 4 % menos (medido en 120 voces).
+KBPS = 13
 # Realce en dB por frecuencia: devuelve lo que el códec se lleva.
 REALCE = ((0, 0.0), (2000, 0.5), (3000, 1.0), (5000, 1.0), (7000, 2.5),
           (9500, 1.0), (11000, 1.0), (12000, 0.0), (24000, 0.0))
@@ -76,7 +78,7 @@ def _opus(datos: bytes, tope: float) -> bytes:
         s = c.add_stream("libopus", rate=HZ, layout="mono")
         s.codec_context.bit_rate = KBPS * 1000
         s.codec_context.options = {"application": "voip", "frame_duration": "60",
-                                   "compression_level": "5"}
+                                   "compression_level": "10"}
         f = av.AudioFrame.from_ndarray(
             np.clip(x * 32767, -32768, 32767).astype(np.int16)[None], format="s16", layout="mono")
         f.sample_rate = HZ

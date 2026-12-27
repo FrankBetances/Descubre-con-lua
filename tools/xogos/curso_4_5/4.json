@@ -1,0 +1,66 @@
+{
+ "a_illa_do_outro_lado": [
+  {"t": "destapa", "f": ["Que hai ao outro lado?", "¿Qué hay al otro lado?", "What is over on the other side?"], "l": ["Island"]},
+  {"t": "toca", "f": ["Que flota e te leva á illa?", "¿Qué flota y te lleva a la isla?", "What floats and takes you to the island?"], "l": ["Car", "Boat", "Bus"], "r": 1},
+  {"t": "ordena", "f": ["Primeiro tronco, logo remo e vela", "Primero tronco, luego remo y vela", "A log, then an oar, then a sail"], "l": ["Log", "Oar", "Sailing boat"]},
+  {"t": "toca", "f": ["Que empurra a vela?", "¿Qué empuja la vela?", "What pushes the sail?"], "l": ["Stone", "Wind", "Tree"], "r": 1},
+  {"t": "traza", "f": ["Cruza as ondas ata a illa", "Cruza las olas hasta la isla", "Sail over the waves to the island!"], "l": ["Boat", "Island"], "figura": "onda"},
+  {"t": "fai", "f": ["Agora, barco á auga e a soprar!", "¡Ahora, barco al agua y a soplar!", "Now float your boat and blow!"], "l": ["Toy boat"]}
+ ],
+ "o_peso_da_ponte": [
+  {"t": "mira", "f": ["Unha ponte sobre o río", "Un puente sobre el río", "A bridge over the river"], "l": ["Bridge"]},
+  {"t": "conta", "f": ["A folla lisa cede. Cantos coches?", "La hoja lisa cede. ¿Cuántos coches?", "The flat card sags. How many cars?"], "l": ["Car"], "n": 3},
+  {"t": "toca", "f": ["Que facemos coa cartolina?", "¿Qué hacemos con la cartulina?", "What can we do to the card?"], "l": ["Fold paper", "Balloon", "Water"], "r": 0},
+  {"t": "conta", "f": ["Con pregues! Cantos coches agora?", "¡Con pliegues! ¿Cuántos coches ahora?", "Now it is folded. How many cars?"], "l": ["Car"], "n": 8},
+  {"t": "traza", "f": ["Debuxa os pregues en zigzag", "Dibuja los pliegues en zigzag", "Draw the zigzag folds!"], "l": [], "figura": "montes"},
+  {"t": "fai", "f": ["Agora, a vosa ponte de papel!", "¡Ahora, vuestro puente de papel!", "Now build your own paper bridge!"], "l": ["Bridge"]}
+ ],
+ "a_carreira_de_caer": [
+  {"t": "rasca", "f": ["Quen baixa sen présa?", "¿Quién baja sin prisa?", "Who takes its time coming down?"], "l": ["Feather"]},
+  {"t": "toca", "f": ["Cal cae máis amodo?", "¿Cuál cae más despacio?", "Which one falls slowest?"], "l": ["Stone", "Feather", "Coin"], "r": 1},
+  {"t": "clasifica", "f": ["Cae amodo ou cae rápido?", "¿Cae despacio o cae deprisa?", "Does it fall slowly or fast?"], "l": ["Balloon", "Coin", "Leaf", "Block"], "c": ["Feather", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que empuxa a pluma e a frea?", "¿Qué empuja la pluma y la frena?", "What pushes on a feather to slow it?"], "l": ["Stone", "Ball", "Wind"], "r": 2},
+  {"t": "ordena", "f": ["Folla lisa, engurrar e soltar", "Hoja lisa, arrugar y soltar", "Flat paper, scrunch it, drop it"], "l": ["Paper", "Scrunch", "Crumpled"]},
+  {"t": "fai", "f": ["Agora, a carreira de verdade!", "¡Ahora, la carrera de verdad!", "Now run your own falling race!"], "l": ["Drop a light feather"]}
+ ],
+ "aves_que_saben_o_camino": [
+  {"t": "destapa", "f": ["Quen viaxa sen maleta?", "¿Quién viaja sin maleta?", "Who travels with no suitcase?"], "l": ["Bird", "Sea bird"]},
+  {"t": "parella", "f": ["Cada un na súa casa", "Cada uno en su casa", "Match each one to its home"], "l": ["Bird", "Nest", "Fish", "Sea"]},
+  {"t": "toca", "f": ["Que guía as aves polo ceo?", "¿Qué guía a las aves por el cielo?", "What helps birds find their way?"], "l": ["Bed", "Sun", "Ball"], "r": 1},
+  {"t": "clasifica", "f": ["Voa coma o paxaro ou nada?", "¿Vuela como el pájaro o nada?", "Does it fly like a bird or swim?"], "l": ["Butterfly", "Whale", "Bee", "Octopus"], "c": ["Bird", "Fish"], "v": [0, 1, 0, 1]},
+  {"t": "une", "f": ["Une as estrelas que as guían", "Une las estrellas que las guían", "Join the stars that guide them!"], "l": ["Star"], "figura": "casiopea"},
+  {"t": "fai", "f": ["Agora, ás abertas ata o niño!", "¡Ahora, alas abiertas hasta el nido!", "Now flap your wings to the nest!"], "l": ["Flap arms"]}
+ ],
+ "cinco_alentos": [
+  {"t": "mira", "f": ["Imos mergullar sen mollarnos", "Vamos a bucear sin mojarnos", "Let us dive without getting wet!"], "l": ["Under water"]},
+  {"t": "toca", "f": ["Que sobe e baixa ao respirar?", "¿Qué sube y baja al respirar?", "What goes up and down as you breathe?"], "l": ["Tummy", "Foot", "Nose"], "r": 0},
+  {"t": "conta", "f": ["Cinco alentos, cinco peixes", "Cinco respiraciones, cinco peces", "Five breaths, five fish"], "l": ["Fish"], "n": 5},
+  {"t": "toca", "f": ["Por onde entra o aire amodo?", "¿Por dónde entra el aire despacio?", "Where does the air come in?"], "l": ["Knee", "Elbow", "Nose"], "r": 2},
+  {"t": "destapa", "f": ["Que viches no fondo do mar?", "¿Qué has visto en el fondo del mar?", "What did you see under the sea?"], "l": ["Octopus", "Crab", "Starfish", "Whale"]},
+  {"t": "fai", "f": ["Agora, deitados e a respirar!", "¡Ahora, tumbados y a respirar!", "Now lie down and breathe!"], "l": ["Breathing buddy"]}
+ ],
+ "a_praia_que_medra": [
+  {"t": "destapa", "f": ["Que aparece na praia?", "¿Qué aparece en la playa?", "What appears on the beach?"], "l": ["Shell", "Stone", "Crab"]},
+  {"t": "toca", "f": ["Quen tira da auga do mar?", "¿Quién tira del agua del mar?", "Who pulls the sea water?"], "l": ["Fish", "Moon", "Boat"], "r": 1},
+  {"t": "toca", "f": ["Quen tamén tira, pero menos?", "¿Quién tira también, pero menos?", "Who also pulls, but not as much?"], "l": ["Sun", "Ball", "Shell"], "r": 0},
+  {"t": "traza", "f": ["Fai que a auga vaia e veña", "Haz que el agua vaya y venga", "Make the water come and go!"], "l": [], "figura": "onda"},
+  {"t": "toca", "f": ["Ao abanear a bandexa, como queda?", "Al mover la bandeja, ¿cómo queda?", "Shake the tray. How does it look?"], "l": ["Murky", "Clean beach"], "r": 0},
+  {"t": "fai", "f": ["Agora, a vosa maré na bandexa!", "¡Ahora, vuestra marea en la bandeja!", "Now make tides in your tray!"], "l": ["Water tray"]}
+ ],
+ "a_que_sobra": [
+  {"t": "destapa", "f": ["Catro cousas. Escoita o principio!", "Cuatro cosas. ¡Escucha el principio!", "Four things. Listen to how they start!"], "l": ["Pear", "Paper", "Sun", "Penguin"]},
+  {"t": "toca", "f": ["Cal non empeza igual?", "¿Cuál no empieza igual?", "Which one does not start the same?"], "l": ["Pear", "Paper", "Sun", "Penguin"], "r": 2},
+  {"t": "clasifica", "f": ["Empeza coma pera ou non?", "¿Empieza como pera o no?", "Starts like pear, or not?"], "l": ["Paper", "Lion", "Pyjamas", "Tree"], "c": ["Pear", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Quen entra no grupo de pera?", "¿Quién entra en el grupo de pera?", "Who can join the pear group?"], "l": ["Lion", "Apple", "Potato"], "r": 2},
+  {"t": "toca", "f": ["Onde tiramos a que sobra?", "¿Dónde tiramos la que sobra?", "Where does rubbish go?"], "l": ["Bed", "Bin", "Pot"], "r": 1},
+  {"t": "fai", "f": ["Agora, sacade a que sobra!", "¡Ahora, sacad la que sobra!", "Now pull out the odd one!"], "l": ["Pick up"]}
+ ],
+ "cartel_da_praia_limpa": [
+  {"t": "mira", "f": ["A praia pide axuda!", "¡La playa pide ayuda!", "The beach needs help!"], "l": ["Beach"]},
+  {"t": "toca", "f": ["Que vai no colector amarelo?", "¿Qué va en el contenedor amarillo?", "What goes in the yellow bin?"], "l": ["Shell", "Plastic", "Fish"], "r": 1},
+  {"t": "clasifica", "f": ["Do mar ou ao lixo?", "¿Del mar o a la basura?", "Does it belong to the sea or the bin?"], "l": ["Shell", "Plastic", "Crab", "Paper"], "c": ["Sea", "Bin"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Escribe o P de plástico", "Escribe la P de plástico", "Write P for plastic!"], "l": [], "figura": "P"},
+  {"t": "pinta", "f": ["Pinta unha praia limpa", "Pinta una playa limpia", "Paint a clean beach!"], "l": ["Clean beach"]},
+  {"t": "fai", "f": ["Agora, o voso cartel para a casa!", "¡Ahora, vuestro cartel para casa!", "Now make your beach poster!"], "l": ["Pick up litter"]}
+ ]
+}

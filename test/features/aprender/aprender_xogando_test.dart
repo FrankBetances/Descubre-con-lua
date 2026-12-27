@@ -171,7 +171,7 @@ void main() {
     expect(find.byType(LeccionDuolingoScreen), findsOneWidget);
     expect(find.text(a.xogo.first.frase.resolve(lang)), findsOneWidget);
     await tocar(t, chave('xogo_toca_0'));
-    expect(chave('xogo_toca_acerto'), findsOneWidget);
+    expect(chave('xogo_acerto'), findsOneWidget);
     await tocar(t, chave('leccion_continuar'));
     expect(find.text(a.xogo.last.frase.resolve(lang)), findsOneWidget);
     await tocar(t, chave('leccion_continuar'));

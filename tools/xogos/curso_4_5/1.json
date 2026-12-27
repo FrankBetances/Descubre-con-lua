@@ -1,0 +1,65 @@
+{
+ "a_casa_vista_dende_arriba": [
+  {"t": "rasca", "f": ["Quen voa sobre a casa?", "¿Quién vuela sobre la casa?", "Who is flying over the house?"], "l": ["Bird"]},
+  {"t": "toca", "f": ["Que ensina a casa desde arriba?", "¿Qué enseña la casa desde arriba?", "What shows your home from above?"], "l": ["Ball", "Map", "Apple"], "r": 1},
+  {"t": "clasifica", "f": ["Vai no dormitorio ou na mesa?", "¿Va en el dormitorio o en la mesa?", "Bedroom or table?"], "l": ["Pillow", "Fork", "Pyjamas", "Spoon"], "c": ["Bed", "Table"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Onde deitas o osiño a durmir?", "¿Dónde acuestas al osito a dormir?", "Where does teddy go to sleep?"], "l": ["Table", "Door", "Bed"], "r": 2},
+  {"t": "traza", "f": ["Leva o osiño ata a porta", "Lleva al osito hasta la puerta", "Take teddy to the door!"], "l": ["Teddy", "Door"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, o mapa da vosa casa!", "¡Ahora, el mapa de vuestra casa!", "Now draw a map of your home!"], "l": ["Map"]}
+ ],
+ "os_beizos_fan_mmm": [
+  {"t": "mira", "f": ["Mmm... un melón riquísimo!", "Mmm... ¡un melón riquísimo!", "Mmm... what a yummy melon!"], "l": ["Melon"]},
+  {"t": "toca", "f": ["Cal empeza con mmm?", "¿Cuál empieza con mmm?", "Which one starts with mmm?"], "l": ["Sun", "Monkey", "Tree"], "r": 1},
+  {"t": "clasifica", "f": ["Empeza con mmm coma melón, ou non?", "¿Empieza con mmm como melón, o no?", "Starts with mmm like melon, or not?"], "l": ["Map", "Lion", "Mango", "Tree"], "c": ["Melon", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal empeza pechando os beizos?", "¿Cuál empieza cerrando los labios?", "Which one starts with your lips shut?"], "l": ["Lion", "Sun", "Map"], "r": 2},
+  {"t": "traza", "f": ["Escribe o M, de mmm", "Escribe la M, de mmm", "Write M, for mmm!"], "l": [], "figura": "M"},
+  {"t": "fai", "f": ["Agora, mmm diante do espello!", "¡Ahora, mmm delante del espejo!", "Now say mmm at the mirror!"], "l": ["Mirror"]}
+ ],
+ "o_armario_a_dous": [
+  {"t": "conta", "f": ["Cantos peluches van na caixa?", "¿Cuántos peluches van en la caja?", "How many teddies go in the box?"], "l": ["Teddy"], "n": 5},
+  {"t": "toca", "f": ["Que dobras para agacharte?", "¿Qué doblas para agacharte?", "What do you bend to crouch down?"], "l": ["Ears", "Knee", "Nose"], "r": 1},
+  {"t": "ordena", "f": ["Agacha, levanta e camiña", "Agáchate, levanta y camina", "Bend, lift and walk"], "l": ["Bend knees", "Lift up", "Walk"]},
+  {"t": "clasifica", "f": ["Pesa como pedra ou como pluma?", "¿Pesa como piedra o como pluma?", "Heavy like a stone or light like a feather?"], "l": ["Lorry", "Balloon", "Elephant", "Leaf"], "c": ["Stone", "Feather"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, a caixa entre os dous!", "¡Ahora, la caja entre los dos!", "Now carry the box together!"], "l": ["Cardboard box"]}
+ ],
+ "carteis_da_casa": [
+  {"t": "destapa", "f": ["Que hai pola casa?", "¿Qué hay por la casa?", "What is around the house?"], "l": ["Toothbrush", "Bed", "Fork"]},
+  {"t": "toca", "f": ["Que sinal pos na porta do baño?", "¿Qué señal pones en la puerta del baño?", "Which sign goes on the bathroom door?"], "l": ["Toothbrush", "Fork", "Bed"], "r": 0},
+  {"t": "parella", "f": ["Cada sinal no seu sitio", "Cada señal en su sitio", "Match each sign to its place"], "l": ["Toothbrush", "Bathroom", "Fork", "Table"]},
+  {"t": "traza", "f": ["Marca o camiño ata a porta", "Marca el camino hasta la puerta", "Draw the way to the door!"], "l": ["Teddy", "Door"], "figura": "recta"},
+  {"t": "pinta", "f": ["Pinta o teu propio sinal", "Pinta tu propia señal", "Paint your own sign!"], "l": []},
+  {"t": "fai", "f": ["Agora, a pegar sinais na casa!", "¡Ahora, a pegar señales en casa!", "Now stick your signs up at home!"], "l": ["Door"]}
+ ],
+ "o_camion_na_costa": [
+  {"t": "rasca", "f": ["Quen quere subir o monte?", "¿Quién quiere subir el monte?", "Who wants to get up the hill?"], "l": ["Lorry"]},
+  {"t": "toca", "f": ["Por onde custa máis?", "¿Por dónde cuesta más?", "Which way is harder?"], "l": ["Uphill", "Down the ramp"], "r": 0},
+  {"t": "conta", "f": ["Cantos libros soben a rampla?", "¿Cuántos libros levantan la rampa?", "How many books hold up the ramp?"], "l": ["Picture book"], "n": 2},
+  {"t": "toca", "f": ["Que baixa rodando pola rampla?", "¿Qué baja rodando por la rampa?", "What rolls down the ramp?"], "l": ["Box", "Teddy", "Ball"], "r": 2},
+  {"t": "traza", "f": ["Sube o camión pola costa!", "¡Sube el camión por la cuesta!", "Drive the lorry up the slope!"], "l": ["Lorry"], "figura": "costa"},
+  {"t": "fai", "f": ["Agora, facede a vosa rampla!", "¡Ahora, haced vuestra rampa!", "Now build your own ramp!"], "l": ["Ramp"]}
+ ],
+ "o_garaxe_de_duas_maneiras": [
+  {"t": "conta", "f": ["Cantas rodas ten a bici?", "¿Cuántas ruedas tiene la bici?", "How many wheels on a bike?"], "l": ["Wheel"], "n": 2},
+  {"t": "conta", "f": ["E o taxi, cantas ten?", "¿Y el taxi, cuántas tiene?", "And how many on a taxi?"], "l": ["Wheel"], "n": 4},
+  {"t": "clasifica", "f": ["Dúas rodas ou catro?", "¿Dos ruedas o cuatro?", "Two wheels or four?"], "l": ["Scooter", "Tractor", "Car"], "c": ["Bike", "Taxi"], "v": [0, 1, 1]},
+  {"t": "toca", "f": ["Cal é o máis grande?", "¿Cuál es el más grande?", "Which is the biggest?"], "l": ["Scooter", "Bus", "Taxi"], "r": 1},
+  {"t": "ordena", "f": ["De pequeno a grande", "De pequeño a grande", "From small to big"], "l": ["Scooter", "Taxi", "Bus"]},
+  {"t": "fai", "f": ["Agora, o voso garaxe na casa!", "¡Ahora, vuestro garaje en casa!", "Now sort your own toy cars!"], "l": ["Toy car"]}
+ ],
+ "diario_da_lua": [
+  {"t": "rasca", "f": ["Quen aparece no ceo?", "¿Quién aparece en el cielo?", "Who shows up in the sky?"], "l": ["Moon"]},
+  {"t": "toca", "f": ["Cal muda de forma cada noite?", "¿Cuál cambia de forma cada noche?", "Which one changes shape at night?"], "l": ["Star", "Cloud", "Moon"], "r": 2},
+  {"t": "toca", "f": ["De quen é a luz que reflicte a lúa?", "¿De quién es la luz que refleja la luna?", "Whose light does the Moon shine back?"], "l": ["Sun", "Lamp", "Candle"], "r": 0},
+  {"t": "traza", "f": ["Debuxa a lúa redonda", "Dibuja la luna redonda", "Draw the round moon!"], "l": [], "figura": "circulo"},
+  {"t": "pinta", "f": ["Pinta a lúa que ti ves", "Pinta la luna que tú ves", "Paint the moon you see!"], "l": ["Moon"]},
+  {"t": "fai", "f": ["Agora, o voso caderno da lúa!", "¡Ahora, vuestro cuaderno de la luna!", "Now start your moon notebook!"], "l": ["Notebook"]}
+ ],
+ "quen_nos_coida": [
+  {"t": "destapa", "f": ["Quen madruga por nós?", "¿Quién madruga por nosotros?", "Who gets up early for us?"], "l": ["Baker", "Postman", "Nurse"]},
+  {"t": "toca", "f": ["Quen fai o pan?", "¿Quién hace el pan?", "Who bakes the bread?"], "l": ["Postman", "Nurse", "Baker"], "r": 2},
+  {"t": "parella", "f": ["Cada oficio coa súa cousa", "Cada oficio con lo suyo", "Match each job to its thing"], "l": ["Baker", "Bread", "Postman", "Letter", "Firefighter", "Fire engine"]},
+  {"t": "toca", "f": ["Quen che trae unha carta?", "¿Quién te trae una carta?", "Who brings you a letter?"], "l": ["Postman", "Baker", "Firefighter"], "r": 0},
+  {"t": "pinta", "f": ["Pinta un debuxo de grazas", "Pinta un dibujo de gracias", "Paint a thank you picture!"], "l": ["Heart"]},
+  {"t": "fai", "f": ["Agora, dádelle as grazas a alguén!", "¡Ahora, dad las gracias a alguien!", "Now go and thank someone!"], "l": ["Thank you"]}
+ ]
+}

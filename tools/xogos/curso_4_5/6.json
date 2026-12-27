@@ -1,0 +1,65 @@
+{
+ "nos_de_marineiro": [
+  {"t": "destapa", "f": ["Que hai no barco?", "¿Qué hay en el barco?", "What is on the boat?"], "l": ["Rope", "Anchor", "Fishing net"]},
+  {"t": "toca", "f": ["Con que se fai un nó?", "¿Con qué se hace un nudo?", "What do you tie a knot with?"], "l": ["Balloon", "Rope", "Soap"], "r": 1},
+  {"t": "traza", "f": ["Segue as voltas da corda", "Sigue las vueltas de la cuerda", "Follow the loops of the rope!"], "l": [], "figura": "lazos"},
+  {"t": "parella", "f": ["Cada quen coa súa cousa", "Cada cual con lo suyo", "Match each one to their thing"], "l": ["Fisherman", "Fishing net", "Baker", "Bread"]},
+  {"t": "toca", "f": ["Que se ata no porto?", "¿Qué se ata en el puerto?", "What gets tied up in the harbour?"], "l": ["Bed", "Cloud", "Boat"], "r": 2},
+  {"t": "fai", "f": ["Agora, a atar e a tirar!", "¡Ahora, a atar y a tirar!", "Now tie it and give it a pull!"], "l": ["Pull up the rope"]}
+ ],
+ "a_polea_do_cubo": [
+  {"t": "rasca", "f": ["Que hai que subir?", "¿Qué hay que subir?", "What must we lift up?"], "l": ["Bucket"]},
+  {"t": "toca", "f": ["Que metemos no cubo?", "¿Qué metemos en el cubo?", "What goes into the bucket?"], "l": ["Apple", "Bed", "Cloud"], "r": 0},
+  {"t": "ordena", "f": ["Corda, pau e... a tirar!", "Cuerda, palo y... ¡a tirar!", "Rope, stick and... pull!"], "l": ["Rope", "Stick", "Pull up the rope"]},
+  {"t": "toca", "f": ["Que xira e roza menos ca un pau?", "¿Qué gira y roza menos que un palo?", "What spins and rubs less than a stick?"], "l": ["Stone", "Wheel", "Block"], "r": 1},
+  {"t": "traza", "f": ["Tira da corda cara abaixo", "Tira de la cuerda hacia abajo", "Pull the rope down!"], "l": ["Bucket"], "figura": "baixada"},
+  {"t": "fai", "f": ["Agora, izade o cubo coma no barco!", "¡Ahora, izad el cubo como en el barco!", "Now hoist your bucket like sailors!"], "l": ["Bucket"]}
+ ],
+ "a_cinta_do_medre": [
+  {"t": "toca", "f": ["Quen é o máis alto?", "¿Quién es el más alto?", "Who is the tallest?"], "l": ["Cat", "Giraffe", "Mouse"], "r": 1},
+  {"t": "ordena", "f": ["De baixo a alto", "De bajo a alto", "From short to tall"], "l": ["Mouse", "Cat", "Giraffe"]},
+  {"t": "conta", "f": ["Ti mides! Cantas mans son?", "¡Mides tú! ¿Cuántas manos son?", "You measure! How many hands?"], "l": ["Handprint"], "n": 9},
+  {"t": "conta", "f": ["Cunha man grande, saen menos! Cantas?", "Con mano grande salen menos. ¿Cuántas?", "A big hand needs fewer. How many?"], "l": ["Handprint"], "n": 6},
+  {"t": "toca", "f": ["Onde apuntas canto medras?", "¿Dónde apuntas cuánto creces?", "Where do you note how you grow?"], "l": ["Soup", "Kite", "Growth chart"], "r": 2},
+  {"t": "fai", "f": ["Agora, a medir coas mans!", "¡Ahora, a medir con las manos!", "Now measure with your hands!"], "l": ["Measure height"]}
+ ],
+ "o_libro_do_noso_curso": [
+  {"t": "destapa", "f": ["Que garda o noso álbum?", "¿Qué guarda nuestro álbum?", "What does our album keep?"], "l": ["Photo", "Picture book", "Heart"]},
+  {"t": "toca", "f": ["Que garda un momento para velo?", "¿Qué guarda un momento para verlo?", "What keeps a moment so you can see it?"], "l": ["Soup", "Photo", "Cushion"], "r": 1},
+  {"t": "traza", "f": ["Escribe o M de memoria", "Escribe la M de memoria", "Write M for memory!"], "l": [], "figura": "M"},
+  {"t": "pinta", "f": ["Debuxa o teu mellor momento", "Dibuja tu mejor momento", "Draw your best moment!"], "l": []},
+  {"t": "toca", "f": ["Con que pegamos a foto?", "¿Con qué pegamos la foto?", "What do we stick the photo with?"], "l": ["Water", "Balloon", "Glue"], "r": 2},
+  {"t": "fai", "f": ["Agora, a vosa páxina do álbum!", "¡Ahora, vuestra página del álbum!", "Now make your album page!"], "l": ["Stick in photos"]}
+ ],
+ "medrar_de_noite": [
+  {"t": "destapa", "f": ["Quen está medrando?", "¿Quién está creciendo?", "Who is growing?"], "l": ["Baby", "Plant", "Kitten"]},
+  {"t": "ordena", "f": ["De bebé a maior", "De bebé a mayor", "From baby to grown-up"], "l": ["Baby", "Grown-up now", "Grown-up"]},
+  {"t": "toca", "f": ["Cando traballa o corpo para medrar?", "¿Cuándo trabaja el cuerpo al crecer?", "When is your body busy growing?"], "l": ["Run", "Sleep", "Eat"], "r": 1},
+  {"t": "clasifica", "f": ["É da noite ou do día?", "¿Es de la noche o del día?", "Is it for night or day?"], "l": ["Pyjamas", "Hopscotch", "Bed", "Frisbee"], "c": ["Moon", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, á cama e boas noites!", "¡Ahora, a la cama y buenas noches!", "Now snuggle up and say good night!"], "l": ["Sleep tight"]}
+ ],
+ "o_meu_selo": [
+  {"t": "mira", "f": ["O teu nome soa! Escóitao", "¡Tu nombre suena! Escúchalo", "Your name has a sound. Listen!"], "l": ["Name"]},
+  {"t": "parella", "f": ["Xunta as que empezan igual", "Junta las que empiezan igual", "Match the ones that start the same"], "l": ["Lion", "Lemon", "Map", "Monkey", "Pear", "Paper"]},
+  {"t": "toca", "f": ["Cal empeza coma Lúa?", "¿Cuál empieza como Lúa?", "Which one starts like Lúa?"], "l": ["Sun", "Map", "Lamp"], "r": 2},
+  {"t": "traza", "f": ["Escribe o L de Lúa", "Escribe la L de Lúa", "Write L for Lúa!"], "l": [], "figura": "L"},
+  {"t": "pinta", "f": ["Pinta o adorno da túa firma", "Pinta el adorno de tu firma", "Paint a swirl for your signature!"], "l": []},
+  {"t": "fai", "f": ["Agora, asinade con orgullo!", "¡Ahora, firmad con orgullo!", "Now sign your name with pride!"], "l": ["Stand tall"]}
+ ],
+ "o_dia_que_non_quere_marchar": [
+  {"t": "destapa", "f": ["Que facemos cando hai moito sol?", "¿Qué hacemos con tanto sol?", "What can we do with lots of sun?"], "l": ["Picnic", "Camp", "Frisbee"]},
+  {"t": "toca", "f": ["Cando anoitece máis tarde?", "¿Cuándo anochece más tarde?", "When does it get dark later?"], "l": ["Snowman", "Beach"], "r": 1},
+  {"t": "clasifica", "f": ["De verán ou de inverno?", "¿De verano o de invierno?", "For summer or for winter?"], "l": ["Ice cream", "Scarf", "Sun hat", "Coat"], "c": ["Beach", "Snowman"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Leva o sol: no verán vai alto", "Lleva el sol: en verano va alto", "Take the sun high across the sky!"], "l": ["Sun"], "figura": "arco"},
+  {"t": "toca", "f": ["Que ilumina a laranxa no xogo?", "¿Qué alumbra la naranja en el juego?", "What lights up the orange in our game?"], "l": ["Cushion", "Torch", "Blanket"], "r": 1},
+  {"t": "fai", "f": ["Agora, a laranxa e a lanterna!", "¡Ahora, la naranja y la linterna!", "Now shine your torch on an orange!"], "l": ["Torch"]}
+ ],
+ "xogos_de_veran_do_mundo": [
+  {"t": "destapa", "f": ["A que xogamos no verán?", "¿A qué jugamos en verano?", "What shall we play this summer?"], "l": ["Frisbee", "Hopscotch", "Skipping rope"]},
+  {"t": "toca", "f": ["Cal voa polo aire?", "¿Cuál vuela por el aire?", "Which one flies through the air?"], "l": ["Hopscotch", "Frisbee", "Bed"], "r": 1},
+  {"t": "conta", "f": ["Salta a mariola: conta dez!", "Salta la rayuela: ¡cuenta diez!", "Hopscotch time. Count to ten!"], "l": ["Jump"], "n": 10},
+  {"t": "parella", "f": ["Cada xogo coa súa cousa", "Cada juego con lo suyo", "Match each game to what it needs"], "l": ["Hopscotch", "Chalk", "Beach ball", "Beach"]},
+  {"t": "toca", "f": ["Con que debuxas a mariola?", "¿Con qué dibujas la rayuela?", "What do you draw hopscotch with?"], "l": ["Chalk", "Soup", "Pillow"], "r": 0},
+  {"t": "fai", "f": ["Agora, inventade unha regra nova!", "¡Ahora, inventad una regla nueva!", "Now make up a brand new rule!"], "l": ["Hopscotch"]}
+ ]
+}

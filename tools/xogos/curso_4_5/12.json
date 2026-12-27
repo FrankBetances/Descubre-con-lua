@@ -1,4 +1,61 @@
 {
+ "o_vaso_que_medra_no_conxelador": [
+  {"t": "mira", "f": ["Un vaso de auga e unha aposta", "Un vaso de agua y una apuesta", "A cup of water and a guess!"], "l": ["Water cup"]},
+  {"t": "toca", "f": ["Onde conxelamos a auga?", "¿Dónde congelamos el agua?", "Where do we freeze the water?"], "l": ["Bed", "Freezer", "Bathroom"], "r": 1},
+  {"t": "ordena", "f": ["Que lle pasa á auga?", "¿Qué le pasa al agua?", "What happens to the water?"], "l": ["Drop", "Ice cube", "Melt"]},
+  {"t": "clasifica", "f": ["Frío como o xeo ou quente como o sol?", "¿Frío como el hielo o caliente?", "Cold like ice or hot like the sun?"], "l": ["Snowman", "Campfire", "Ice cream", "Soup"], "c": ["Ice", "Sun"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que flota na auga?", "¿Qué flota en el agua?", "What floats in the water?"], "l": ["Stone", "Coin", "Ice cube"], "r": 2},
+  {"t": "fai", "f": ["Agora, marcade o vaso e ao conxelador!", "¡Ahora, marcad el vaso y a congelar!", "Now mark the cup and freeze it!"], "l": ["Freeze water"]}
+ ],
+ "os_labirintos_do_dedo": [
+  {"t": "destapa", "f": ["Que hai na punta dos dedos?", "¿Qué hay en la punta de los dedos?", "What is on your fingertips?"], "l": ["Fingers"]},
+  {"t": "toca", "f": ["Con que ves as raias de preto?", "¿Con qué ves las rayas de cerca?", "What helps you see the lines up close?"], "l": ["Ball", "Magnifying glass", "Cushion"], "r": 1},
+  {"t": "traza", "f": ["Segue o camiño do teu dedo", "Sigue el camino de tu dedo", "Follow the path on your fingertip!"], "l": [], "figura": "espiral"},
+  {"t": "toca", "f": ["Que está moi frío?", "¿Qué está muy frío?", "What is very cold?"], "l": ["Ice cube", "Soup", "Sun"], "r": 0},
+  {"t": "ordena", "f": ["Mirar, arrefriar e quentar", "Mirar, enfriar y calentar", "Look, chill and warm up"], "l": ["Magnifying glass", "Hold ice", "Warm with breath"]},
+  {"t": "fai", "f": ["Agora, mirade os vosos dedos!", "¡Ahora, mirad vuestros dedos!", "Now compare your fingertips!"], "l": ["Observe"]}
+ ],
+ "a_lista_secreta": [
+  {"t": "mira", "f": ["Que falta na casa?", "¿Qué falta en casa?", "What do we need at home?"], "l": ["Shopping list"]},
+  {"t": "toca", "f": ["Onde levamos a lista?", "¿Adónde llevamos la lista?", "Where do we take the list?"], "l": ["Bed", "Moon", "Shop"], "r": 2},
+  {"t": "conta", "f": ["Na lista van mazás. Cantas?", "En la lista van manzanas. ¿Cuántas?", "Apples are on the list. How many?"], "l": ["Apple"], "n": 4},
+  {"t": "toca", "f": ["Con que escribes a lista?", "¿Con qué escribes la lista?", "What do you write the list with?"], "l": ["Crayon", "Balloon", "Apple"], "r": 0},
+  {"t": "traza", "f": ["Tacha o que xa tes!", "¡Tacha lo que ya tienes!", "Cross off what you have!"], "l": [], "figura": "cruz"},
+  {"t": "pinta", "f": ["Pinta algo para comprar", "Pinta algo para comprar", "Draw something to buy!"], "l": ["Milk"]},
+  {"t": "fai", "f": ["Agora, a vosa lista á tenda!", "¡Ahora, vuestra lista a la tienda!", "Now take your list to the shop!"], "l": ["Shopping list"]}
+ ],
+ "antes_das_bombillas": [
+  {"t": "rasca", "f": ["Que alumea na noite?", "¿Qué alumbra en la noche?", "What shines in the night?"], "l": ["Candle"]},
+  {"t": "clasifica", "f": ["Alumea con lume ou con luz eléctrica?", "¿Alumbra con fuego o electricidad?", "Fire light or electric light?"], "l": ["Campfire", "Torch", "Fireplace", "Street lamp"], "c": ["Candle", "Light bulb"], "v": [0, 1, 0, 1]},
+  {"t": "ordena", "f": ["Do máis antigo ao máis novo", "De lo más antiguo a lo más nuevo", "From oldest to newest"], "l": ["Campfire", "Candle", "Light bulb"]},
+  {"t": "toca", "f": ["Que non había hai moitísimo tempo?", "¿Qué no había hace muchísimo?", "What did people not have long ago?"], "l": ["Fire", "Moon", "Light bulb"], "r": 2},
+  {"t": "toca", "f": ["Que facía a xente ao escurecer?", "¿Qué hacía la gente al oscurecer?", "What did people do at dark?"], "l": ["Sleep", "Hopscotch", "Kite"], "r": 0},
+  {"t": "fai", "f": ["Agora, un conto coa lanterna!", "¡Ahora, un cuento con linterna!", "Now tell a story by torchlight!"], "l": ["Torch"]}
+ ],
+ "o_ceo_da_cidade": [
+  {"t": "destapa", "f": ["Que ves pola noite?", "¿Qué ves por la noche?", "What do you see at night?"], "l": ["City lights", "Mountain", "Star"]},
+  {"t": "conta", "f": ["Na cidade: cantas estrelas ves?", "En la ciudad: ¿cuántas estrellas ves?", "In town, how many stars?"], "l": ["Star"], "n": 3},
+  {"t": "conta", "f": ["No monte, lonxe das luces! E agora?", "En el monte, sin luces: ¿y ahora?", "Out in the hills. How many now?"], "l": ["Star"], "n": 10},
+  {"t": "toca", "f": ["Onde se ven máis estrelas?", "¿Dónde se ven más estrellas?", "Where can you see more stars?"], "l": ["Mountain", "City lights"], "r": 0},
+  {"t": "une", "f": ["Une as estrelas do Carro", "Une las estrellas del Carro", "Join the stars of the Plough!"], "l": ["Star"], "figura": "osa_maior"},
+  {"t": "toca", "f": ["Que aclara o ceo na cidade?", "¿Qué aclara el cielo en la ciudad?", "What makes the city sky bright?"], "l": ["Tree", "Cloud", "Street lamp"], "r": 2},
+  {"t": "fai", "f": ["Agora, a escuras coa lanterna!", "¡Ahora, a oscuras con la linterna!", "Now try it in the dark!"], "l": ["Lights in the dark"]}
+ ],
+ "a_palabra_de_agasallo": [
+  {"t": "destapa", "f": ["Un agasallo! Que leva dentro?", "¡Un regalo! ¿Qué lleva dentro?", "A present! What is inside?"], "l": ["Present", "Lemon"]},
+  {"t": "toca", "f": ["Cal empeza con L, coma Lúa?", "¿Cuál empieza con L, como Lúa?", "Which one starts with L, like Lúa?"], "l": ["Apple", "Lion", "Sun"], "r": 1},
+  {"t": "clasifica", "f": ["L coma limón ou M coma melón?", "¿L como limón o M como melón?", "L like lemon or M like melon?"], "l": ["Lion", "Map", "Lamp", "Monkey"], "c": ["Lemon", "Melon"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que agasallo empeza con L?", "¿Qué regalo empieza con L?", "Which present starts with L?"], "l": ["Ball", "Boat", "Lamp"], "r": 2},
+  {"t": "fai", "f": ["Agora, un agasallo co teu son!", "¡Ahora, un regalo con tu sonido!", "Now wrap a present with your sound!"], "l": ["Gift"]}
+ ],
+ "envoltorios_do_mundo": [
+  {"t": "rasca", "f": ["Que agasallo será este?", "¿Qué regalo será este?", "What could this present be?"], "l": ["Present"]},
+  {"t": "toca", "f": ["Con que envolven en Xapón?", "¿Con qué envuelven en Japón?", "What do they wrap with in Japan?"], "l": ["Silk scarf", "Plastic", "Stone"], "r": 0},
+  {"t": "ordena", "f": ["Libro, pano e... agasallo!", "Libro, pañuelo y... ¡regalo!", "Book, cloth and... a present!"], "l": ["Picture book", "Silk scarf", "Present"]},
+  {"t": "clasifica", "f": ["De tea ou de papel?", "¿De tela o de papel?", "Cloth or paper?"], "l": ["Napkin", "Paper bag", "Face cloth", "Letter"], "c": ["Silk scarf", "Paper"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que dis cando che regalan algo?", "¿Qué dices cuando te regalan algo?", "What do you say for a present?"], "l": ["Sleep", "Thank you", "Run"], "r": 1},
+  {"t": "fai", "f": ["Agora, envolvede un libro cun pano!", "¡Ahora, envolved un libro en tela!", "Now wrap a book in cloth!"], "l": ["Gift"]}
+ ],
  "castanas_de_papel": [
   {"t": "mira", "f": ["Hai castañas na cesta!", "¡Hay castañas en la cesta!", "There are chestnuts in the basket!"], "l": ["Chestnut", "Basket"]},
   {"t": "conta", "f": ["Cantas castañas hai?", "¿Cuántas castañas hay?", "How many chestnuts are there?"], "l": ["Chestnut"], "n": 5},

@@ -352,6 +352,9 @@ void main() {
     /// él, una pantalla de casa sale en el verde de la escuela y el manual
     /// enseña un color que la app no pinta.
     ThemeData? tema,
+
+    /// Otro fichero, para lo que se mira y no va al manual.
+    String? ficheiro,
   }) async {
     await calentarMascota(tester);
 
@@ -385,7 +388,7 @@ void main() {
 
     await expectLater(
       find.byType(MaterialApp),
-      matchesGoldenFile('../docs/capturas/$nombre.png'),
+      matchesGoldenFile(ficheiro ?? '../docs/capturas/$nombre.png'),
     );
   }
 
@@ -470,8 +473,47 @@ void main() {
       );
     });
 
+    // Para revisar un mes entero de juegos antes de darlo por bueno:
+    // XOGOS_REVISA=curso_4_5/4 XOGOS_SAIDA=<carpeta fuera del repositorio>.
+    final revisa = Platform.environment['XOGOS_REVISA'];
+    final fora = Platform.environment['XOGOS_SAIDA'];
+    if (revisa != null && fora != null && l == 'es') {
+      final [curso, mes] = revisa.split('/');
+      testWidgets('revisa os xogos de $revisa', (tester) async {
+        final cat =
+            await tester.runAsync(() => contenido.loadActividades(curso));
+        await tester.runAsync(FigurasXogo.cargar);
+        for (final a
+            in cat!.actividades.where((a) => a.mes == int.parse(mes))) {
+          await capturar(
+            tester,
+            'revisa',
+            LeccionDuolingoScreen(
+              key: ValueKey(a.id),
+              pasos: pasosDaActividade(a, lang),
+              language: lang,
+              semana: a.id,
+              palabrasDaSemana: const [],
+              onAdulto: () {},
+            ),
+            tema: AppTheme.temaFamilias,
+            ficheiro: '$fora/${a.id}_0.png',
+          );
+          for (var i = 1; i < a.xogo.length; i++) {
+            await tester.tap(find.byKey(const Key('leccion_continuar')));
+            await tester.pump(const Duration(milliseconds: 600));
+            await tester.runAsync(
+                () => Future<void>.delayed(const Duration(milliseconds: 40)));
+            await tester.pump(const Duration(milliseconds: 600));
+            await expectLater(find.byType(MaterialApp),
+                matchesGoldenFile('$fora/${a.id}_$i.png'));
+          }
+        }
+      });
+    }
+
     // O-20261227-1: cada pantalla de juego de una actividad por edad.
-    for (final (curso, mes, slug) in const [
+    for (final (curso, _, slug) in const [
       ('curso_0_2', 10, 'onde_esta_a_barriga'),
       ('curso_2_3', 12, 'chove_co_dedo'),
       ('curso_3_4', 12, 'a_lua_de_hoxe'),

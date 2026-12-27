@@ -1,0 +1,67 @@
+{
+ "a_cara_que_cambia": [
+  {"t": "destapa", "f": ["Cantas caras ten unha cara?", "¿Cuántas caras tiene una cara?", "How many faces can one face make?"], "l": ["Cheerful face", "Angry", "Surprised"]},
+  {"t": "toca", "f": ["Que cara é de sorpresa?", "¿Qué cara es de sorpresa?", "Which face is surprised?"], "l": ["Angry", "Surprised", "Cheerful face"], "r": 1},
+  {"t": "toca", "f": ["Que se levanta co asombro?", "¿Qué se levanta con el asombro?", "What lifts up when you are surprised?"], "l": ["Eyebrows", "Feet", "Knee"], "r": 0},
+  {"t": "parella", "f": ["Os ollos miran, a boca come", "Los ojos miran, la boca come", "Eyes look and mouths eat"], "l": ["Eyes", "Picture book", "Mouth", "Apple"]},
+  {"t": "pinta", "f": ["Inventa unha careta nova", "Inventa una careta nueva", "Make up a brand new mask!"], "l": ["Face mask"]},
+  {"t": "fai", "f": ["Agora, caretas diante do espello!", "¡Ahora, muecas delante del espejo!", "Now pull faces in the mirror!"], "l": ["Mirror"]}
+ ],
+ "xigante_e_formiga": [
+  {"t": "destapa", "f": ["Quen fala aí?", "¿Quién habla ahí?", "Who is talking there?"], "l": ["Bear", "Chick"]},
+  {"t": "toca", "f": ["Quen camiña pesado, pum, pum?", "¿Quién camina pesado, pum, pum?", "Who walks heavily, boom, boom?"], "l": ["Chick", "Mouse", "Elephant"], "r": 2},
+  {"t": "clasifica", "f": ["Voz grave de oso ou aguda de rato?", "¿Voz grave de oso o aguda de ratón?", "Deep like a bear or high like a mouse?"], "l": ["Lion", "Chick", "Cow", "Bird"], "c": ["Bear", "Mouse"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Quen fai pío, pío?", "¿Quién hace pío, pío?", "Who says cheep, cheep?"], "l": ["Cow", "Chick", "Lion"], "r": 1},
+  {"t": "toca", "f": ["Quen ten a voz máis grave?", "¿Quién tiene la voz más grave?", "Who has the deepest voice?"], "l": ["Elephant", "Kitten", "Bird"], "r": 0},
+  {"t": "fai", "f": ["Agora, voz de xigante e de formiga!", "¡Ahora, voz de gigante y de hormiga!", "Now do a giant voice and a tiny one!"], "l": ["Teddy"]}
+ ],
+ "marcas_no_barro": [
+  {"t": "conta", "f": ["Cantas ovellas hai que apuntar?", "¿Cuántas ovejas hay que apuntar?", "How many sheep must we write down?"], "l": ["Sheep"], "n": 5},
+  {"t": "toca", "f": ["Con que marcas o barro?", "¿Con qué marcas el barro?", "What do you mark the clay with?"], "l": ["Feather", "Balloon", "Stick"], "r": 2},
+  {"t": "traza", "f": ["Un sinal por cada ovella", "Una señal por cada oveja", "One mark for each sheep"], "l": [], "figura": "1"},
+  {"t": "clasifica", "f": ["Animal coma a ovella ou cereal?", "¿Animal como la oveja o cereal?", "An animal like the sheep, or a grain?"], "l": ["Cow", "Rice", "Goat", "Corn"], "c": ["Sheep", "Bread"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Onde apertamos para escribir?", "¿Dónde apretamos para escribir?", "What do we press to write?"], "l": ["Water", "Play dough", "Balloon"], "r": 1},
+  {"t": "fai", "f": ["Agora, a vosa tablilla!", "¡Ahora, vuestra tablilla!", "Now make your own tablet!"], "l": ["Play dough"]}
+ ],
+ "reis_e_magos_de_lonxe": [
+  {"t": "destapa", "f": ["Quen sae neste conto?", "¿Quién sale en este cuento?", "Who is in this story?"], "l": ["Queen", "King", "Wizard"]},
+  {"t": "toca", "f": ["Que leva a raíña na cabeza?", "¿Qué lleva la reina en la cabeza?", "What does the queen wear on her head?"], "l": ["Pot", "Crown", "Cushion"], "r": 1},
+  {"t": "parella", "f": ["Cada personaxe coa súa cousa", "Cada personaje con lo suyo", "Match each one with their thing"], "l": ["Queen", "Crown", "Wizard", "Cast a spell"]},
+  {"t": "une", "f": ["Une as estrelas: que sae?", "Une las estrellas: ¿qué sale?", "Join the stars. What appears?"], "l": ["Crown"], "figura": "coroa"},
+  {"t": "toca", "f": ["Quen fai o feitizo?", "¿Quién hace el hechizo?", "Who casts the spell?"], "l": ["Wizard", "Sheep", "Baker"], "r": 0},
+  {"t": "fai", "f": ["Agora, capa posta e a contar!", "¡Ahora, capa puesta y a contar!", "Now put on a cape and tell it!"], "l": ["Cape"]}
+ ],
+ "a_serpe_de_casas": [
+  {"t": "toca", "f": ["Que tiras para saber canto avanzas?", "¿Qué tiras para saber cuánto avanzas?", "What do you roll to know your move?"], "l": ["Ball", "Dice", "Balloon"], "r": 1},
+  {"t": "conta", "f": ["O dado di tres. Conta tres casas!", "El dado dice tres. ¡Cuenta tres!", "The dice says three. Count three!"], "l": ["Stone"], "n": 3},
+  {"t": "conta", "f": ["Agora vas máis lonxe! Cantas casas?", "¡Ahora vas más lejos! ¿Cuántas?", "Further now! How many squares?"], "l": ["Stone"], "n": 7},
+  {"t": "traza", "f": ["Avanza polo camiño ata a casa", "Avanza por el camino hasta casa", "Move along the path to home!"], "l": ["Snail", "House"], "figura": "camino"},
+  {"t": "toca", "f": ["Con que facemos un dado grande?", "¿Con qué hacemos un dado grande?", "What can we make a giant dice from?"], "l": ["Leaf", "Cardboard box", "Feather"], "r": 1},
+  {"t": "fai", "f": ["Agora, o voso camiño no chan!", "¡Ahora, vuestro camino en el suelo!", "Now make your number path!"], "l": ["Dice"]}
+ ],
+ "o_baile_dos_tres": [
+  {"t": "mira", "f": ["O Sol, a Terra e a Lúa bailan", "El Sol, la Tierra y la Luna bailan", "The Sun, Earth and Moon are dancing"], "l": ["Sun", "Planet Earth", "Moon"]},
+  {"t": "ordena", "f": ["De pequeno a grande", "De pequeño a grande", "From small to big"], "l": ["Moon", "Planet Earth", "Sun"]},
+  {"t": "toca", "f": ["Quen xira arredor da Terra?", "¿Quién gira alrededor de la Tierra?", "Who goes around the Earth?"], "l": ["Sun", "Moon", "House"], "r": 1},
+  {"t": "traza", "f": ["Leva a Terra arredor do Sol", "Lleva la Tierra alrededor del Sol", "Take the Earth around the Sun!"], "l": ["Planet Earth"], "figura": "circulo"},
+  {"t": "une", "f": ["Une e acende o Sol", "Une y enciende el Sol", "Join the stars and light the Sun!"], "l": ["Sun"], "figura": "sol"},
+  {"t": "toca", "f": ["Quen queda quieto no medio?", "¿Quién está quieto en el centro?", "Who stays in the middle?"], "l": ["Sun", "Moon", "Planet Earth"], "r": 0},
+  {"t": "fai", "f": ["Agora, o Sol é un coxín!", "¡Ahora, el Sol es un cojín!", "Now a cushion is your Sun!"], "l": ["Cushion"]}
+ ],
+ "barro_brando_barro_duro": [
+  {"t": "rasca", "f": ["Que imos amasar?", "¿Qué vamos a amasar?", "What are we going to squish?"], "l": ["Play dough"]},
+  {"t": "ordena", "f": ["Auga, amasar e ao sol", "Agua, amasar y al sol", "Water, knead, then into the sun"], "l": ["Water", "Knead", "Sun"]},
+  {"t": "clasifica", "f": ["Brando coma algodón ou duro coma pedra?", "¿Blando como algodón o duro?", "Soft like cotton or hard like stone?"], "l": ["Play dough", "Brick house", "Teddy", "Block"], "c": ["Cotton", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Onde seca antes o barro?", "¿Dónde se seca antes el barro?", "Where does clay dry faster?"], "l": ["Shadow", "Sun"], "r": 1},
+  {"t": "toca", "f": ["Que perde o barro ao secar?", "¿Qué pierde el barro al secarse?", "What leaves the clay as it dries?"], "l": ["Water", "Stone", "Feather"], "r": 0},
+  {"t": "fai", "f": ["Agora, dúas figuras iguais!", "¡Ahora, dos figuras iguales!", "Now make two matching figures!"], "l": ["Knead"]}
+ ],
+ "o_cartel_do_teatro": [
+  {"t": "destapa", "f": ["Quen actúa hoxe?", "¿Quién actúa hoy?", "Who is performing today?"], "l": ["Sock puppet", "Puppet"]},
+  {"t": "toca", "f": ["Onde actúan os monicreques?", "¿Dónde actúan los títeres?", "Where do puppets perform?"], "l": ["Bed", "Puppet show", "Pot"], "r": 1},
+  {"t": "traza", "f": ["Escribe o T de teatro", "Escribe la T de teatro", "Write T for theatre!"], "l": [], "figura": "T"},
+  {"t": "pinta", "f": ["Debuxa o teu personaxe no cartel", "Dibuja tu personaje en el cartel", "Draw your character on the poster!"], "l": ["Puppet"]},
+  {"t": "toca", "f": ["Que se fai ao rematar a función?", "¿Qué se hace al acabar la función?", "What do you do when the show ends?"], "l": ["Sleep", "Eat", "Bow to the audience"], "r": 2},
+  {"t": "fai", "f": ["Agora, que empece a función!", "¡Ahora, que empiece la función!", "Now let your show begin!"], "l": ["Puppet show"]}
+ ]
+}

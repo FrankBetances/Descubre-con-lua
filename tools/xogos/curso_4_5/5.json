@@ -1,0 +1,66 @@
+{
+ "a_culler_contra_a_taboa": [
+  {"t": "destapa", "f": ["Que botamos á auga?", "¿Qué echamos al agua?", "What shall we put in the water?"], "l": ["Spoon", "Wood"]},
+  {"t": "toca", "f": ["Cal vai ao fondo?", "¿Cuál se hunde?", "Which one sinks?"], "l": ["Rubber duck", "Wooden spoon", "Spoon"], "r": 2},
+  {"t": "clasifica", "f": ["Flota coma o pato ou afunde coma a pedra?", "¿Flota o se hunde como la piedra?", "Floats like the duck or sinks like the stone?"], "l": ["Wood", "Coin", "Feather", "Key"], "c": ["Rubber duck", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal queda enriba da auga?", "¿Cuál se queda encima del agua?", "Which one stays on top of the water?"], "l": ["Coin", "Stone", "Wood"], "r": 2},
+  {"t": "fai", "f": ["Agora, ao barreño coas dúas!", "¡Ahora, las dos al agua!", "Now put them both in the water!"], "l": ["Float or sink"]}
+ ],
+ "a_palabra_que_cambia_de_cabeza": [
+  {"t": "destapa", "f": ["Escoita como empeza cada unha!", "¡Escucha cómo empieza cada una!", "Listen to how each one starts!"], "l": ["Boots", "Music", "Drop"]},
+  {"t": "toca", "f": ["Cal empeza con B?", "¿Cuál empieza con B?", "Which one starts with B?"], "l": ["Music", "Boots", "Drop"], "r": 1},
+  {"t": "clasifica", "f": ["Con B de bota ou con M de música?", "¿Con B de bota o con M de música?", "B like boots or M like music?"], "l": ["Boat", "Monkey", "Bike", "Map"], "c": ["Boots", "Music"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal empeza coma música?", "¿Cuál empieza como música?", "Which one starts like music?"], "l": ["Boat", "Boots", "Monkey"], "r": 2},
+  {"t": "traza", "f": ["Escribe o B de bota", "Escribe la B de bota", "Write B for boot!"], "l": [], "figura": "B"},
+  {"t": "fai", "f": ["Agora, cambiade o comezo!", "¡Ahora, cambiad el principio!", "Now swap the first sound!"], "l": ["Boots"]}
+ ],
+ "a_roda_que_traballa": [
+  {"t": "mira", "f": ["Unha roda que traballa soa!", "¡Una rueda que trabaja sola!", "A wheel that works by itself!"], "l": ["Water wheel"]},
+  {"t": "toca", "f": ["Que move a roda do muíño?", "¿Qué mueve la rueda del molino?", "What turns the water wheel?"], "l": ["Stone", "Water", "Balloon"], "r": 1},
+  {"t": "ordena", "f": ["Auga, roda e... pan!", "Agua, rueda y... ¡pan!", "Water, wheel and... bread!"], "l": ["Water", "Water wheel", "Bread"]},
+  {"t": "clasifica", "f": ["Móveo a auga ou o vento?", "¿Lo mueve el agua o el viento?", "Does water or wind move it?"], "l": ["Water wheel", "Pinwheel", "Kite", "Windmill"], "c": ["Water", "Wind"], "v": [0, 1, 1, 1]},
+  {"t": "traza", "f": ["Fai xirar a roda co dedo", "Haz girar la rueda con el dedo", "Spin the wheel with your finger!"], "l": [], "figura": "circulo"},
+  {"t": "fai", "f": ["Agora, a botar auga na roda!", "¡Ahora, a echar agua en la rueda!", "Now pour water on your wheel!"], "l": ["Pour"]}
+ ],
+ "o_lapis_fai_de_auga": [
+  {"t": "traza", "f": ["Do lapis sae un río!", "¡Del lápiz sale un río!", "A river flows from your pencil!"], "l": ["Paper boat"], "figura": "onda"},
+  {"t": "traza", "f": ["Cuidado, un remuíño!", "¡Cuidado, un remolino!", "Look out, a whirlpool!"], "l": ["Fish"], "figura": "espiral"},
+  {"t": "toca", "f": ["Que podes levar soprando?", "¿Qué puedes llevar soplando?", "What can you blow along?"], "l": ["Stone", "Paper boat", "Chair"], "r": 1},
+  {"t": "destapa", "f": ["Que hai no río?", "¿Qué hay en el río?", "What is in the river?"], "l": ["Fish", "Stone", "Duck"]},
+  {"t": "pinta", "f": ["Pinta o teu río con peixes", "Pinta tu río con peces", "Paint your river with fish!"], "l": ["Fish"]},
+  {"t": "toca", "f": ["Que salpica ao caer?", "¿Qué salpica al caer?", "What makes a splash?"], "l": ["Feather", "Cloud", "Splash down"], "r": 2},
+  {"t": "fai", "f": ["Agora, debuxa o río e sopra!", "¡Ahora, dibuja el río y sopla!", "Now draw your river and blow!"], "l": ["Blow the boat"]}
+ ],
+ "o_reloxo_de_sombra": [
+  {"t": "rasca", "f": ["Quen te segue polo chan?", "¿Quién te sigue por el suelo?", "Who follows you along the ground?"], "l": ["Shadow"]},
+  {"t": "toca", "f": ["Que precisas para ter sombra?", "¿Qué necesitas para tener sombra?", "What do you need to make a shadow?"], "l": ["Rain", "Sun", "Fog"], "r": 1},
+  {"t": "traza", "f": ["Mide a sombra longa", "Mide la sombra larga", "Measure the long shadow!"], "l": ["Chair"], "figura": "recta"},
+  {"t": "conta", "f": ["Cada marca, unha pedra. Cantas hai?", "Cada marca, una piedra. ¿Cuántas?", "One stone for each mark. How many?"], "l": ["Stone"], "n": 3},
+  {"t": "toca", "f": ["Que che di se vai calor ou frío?", "¿Qué te dice si hace calor o frío?", "What tells you hot from cold?"], "l": ["Clock", "Ball", "Temperature"], "r": 2},
+  {"t": "fai", "f": ["Agora, marcade a sombra con xiz!", "¡Ahora, marcad la sombra con tiza!", "Now mark the shadow with chalk!"], "l": ["Draw with chalk"]}
+ ],
+ "a_pinga_que_refresca": [
+  {"t": "conta", "f": ["Dez saltos! Que calor!", "¡Diez saltos! ¡Qué calor!", "Ten jumps! So hot!"], "l": ["Jump"], "n": 10},
+  {"t": "toca", "f": ["Que che dá vento fresco?", "¿Qué te da viento fresco?", "What gives you a cool breeze?"], "l": ["Jacket", "Fan", "Soup"], "r": 1},
+  {"t": "ordena", "f": ["Saltar, mollar e abanar", "Saltar, mojar y abanicar", "Jump, wet your arm, then fan"], "l": ["Jump", "Face cloth", "Fan"]},
+  {"t": "toca", "f": ["Que che sae na pel coa calor?", "¿Qué te sale en la piel con calor?", "What comes out on hot skin?"], "l": ["Droplet", "Leaf", "Feather"], "r": 0},
+  {"t": "destapa", "f": ["A auga tamén vai ao aire!", "¡El agua también se va al aire!", "Water goes up into the air too!"], "l": ["Steam", "Cloud", "Rainbow"]},
+  {"t": "fai", "f": ["Agora, mollade un brazo e abanade!", "¡Ahora, mojad un brazo y abanicad!", "Now wet one arm and fan both!"], "l": ["Fan yourself"]}
+ ],
+ "a_xerra_trampulleira": [
+  {"t": "mira", "f": ["A xerra quere enganarnos", "La jarra nos quiere engañar", "This jug is going to trick us"], "l": ["Jug"]},
+  {"t": "conta", "f": ["Cantos vasos enchemos?", "¿Cuántos vasos llenamos?", "How many cups do we fill?"], "l": ["Cup"], "n": 2},
+  {"t": "ordena", "f": ["Xerra, verter e vaso", "Jarra, verter y vaso", "Jug, pour, then cup"], "l": ["Jug", "Pour", "Cup"]},
+  {"t": "clasifica", "f": ["Corre coma a auga ou queda duro?", "¿Corre como el agua o está duro?", "Does it flow like water or stay hard?"], "l": ["Stream", "Block", "Rain", "Box"], "c": ["Waterfall", "Stone"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que colle a forma do vaso?", "¿Qué toma la forma del vaso?", "What takes the shape of the cup?"], "l": ["Stone", "Water", "Block"], "r": 1},
+  {"t": "fai", "f": ["Agora, a mesma auga en dous vasos!", "¡Ahora, la misma agua en dos vasos!", "Now pour the same into two cups!"], "l": ["Pour"]}
+ ],
+ "rios_e_beiras": [
+  {"t": "destapa", "f": ["Por onde pasa o río?", "¿Por dónde pasa el río?", "Where does the river go?"], "l": ["River bank", "River mouth"]},
+  {"t": "toca", "f": ["Onde acaba o río?", "¿Dónde acaba el río?", "Where does the river end?"], "l": ["Sea", "Bed", "Mountain"], "r": 0},
+  {"t": "ordena", "f": ["Do monte ata o mar", "Del monte hasta el mar", "From the mountain to the sea"], "l": ["Mountain", "River bank", "Sea"]},
+  {"t": "clasifica", "f": ["Vive na auga ou na beira?", "¿Vive en el agua o en la orilla?", "Does it live in the water or beside it?"], "l": ["Octopus", "Tree", "Whale", "Flower"], "c": ["Fish", "House"], "v": [0, 1, 0, 1]},
+  {"t": "traza", "f": ["Leva o barco ata o mar", "Lleva el barco hasta el mar", "Sail the boat to the sea!"], "l": ["Boat", "Sea"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, a toalla é o voso río!", "¡Ahora, la toalla es vuestro río!", "Now a towel is your river!"], "l": ["Towel"]}
+ ]
+}

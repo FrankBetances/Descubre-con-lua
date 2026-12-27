@@ -1,0 +1,66 @@
+{
+ "sinais_para_volver": [
+  {"t": "mira", "f": ["Imos polo camiño ata o tesouro!", "¡Vamos por el camino al tesoro!", "Follow the path to the treasure!"], "l": ["Path"]},
+  {"t": "toca", "f": ["Que deixas para marcar o camiño?", "¿Qué dejas para marcar el camino?", "What can you leave to mark the way?"], "l": ["Soap", "Stone", "Cloud"], "r": 1},
+  {"t": "clasifica", "f": ["Queda quieto ou marcha?", "¿Se queda quieto o se va?", "Does it stay or go?"], "l": ["Stone", "Butterfly", "Mountain", "Cloud"], "c": ["Tree", "Bird"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Cal é unha boa pista para volver?", "¿Cuál es una buena pista para volver?", "Which is a good clue for getting back?"], "l": ["Butterfly", "Cloud", "Tree"], "r": 2},
+  {"t": "traza", "f": ["Volve á casa polas pistas", "Vuelve a casa por las pistas", "Follow the clues home!"], "l": ["Squirrel", "House"], "figura": "camino"},
+  {"t": "fai", "f": ["Agora, pistas con paus!", "¡Ahora, pistas con palos!", "Now lay your own stick clues!"], "l": ["Branch"]}
+ ],
+ "cantos_pasos_ata_a_arbore": [
+  {"t": "toca", "f": ["Quen dá o paso máis grande?", "¿Quién da el paso más grande?", "Who takes the biggest step?"], "l": ["Ant", "Elephant", "Mouse"], "r": 1},
+  {"t": "conta", "f": ["Pasos de xigante nas pedras. Cantos?", "Pasos de gigante en piedras. ¿Cuántos?", "Giant steps on stones. How many?"], "l": ["Stone"], "n": 4},
+  {"t": "conta", "f": ["Con pasos de formiga, máis! Cantos?", "Con pasos de hormiga, ¡más! ¿Cuántos?", "Ant steps need more! How many?"], "l": ["Stone"], "n": 9},
+  {"t": "clasifica", "f": ["Paso de elefante ou de formiga?", "¿Paso de elefante o de hormiga?", "Elephant step or ant step?"], "l": ["Giraffe", "Snail", "Horse", "Mouse"], "c": ["Elephant", "Ant"], "v": [0, 1, 0, 1]},
+  {"t": "fai", "f": ["Agora, contade ata a árbore!", "¡Ahora, contad hasta el árbol!", "Now count your steps to a tree!"], "l": ["Tree"]}
+ ],
+ "os_aneis_do_tronco": [
+  {"t": "rasca", "f": ["Que hai dentro do tronco?", "¿Qué hay dentro del tronco?", "What is inside the trunk?"], "l": ["Tree rings"]},
+  {"t": "toca", "f": ["Que garda os anos en aneis?", "¿Qué guarda los años en anillos?", "What keeps its years in rings?"], "l": ["Stone", "Tree", "Cloud"], "r": 1},
+  {"t": "traza", "f": ["Debuxa un anel redondo", "Dibuja un anillo redondo", "Draw one round ring!"], "l": [], "figura": "circulo"},
+  {"t": "conta", "f": ["Ti contas anos con velas. Cantas?", "Tú cuentas años con velas. ¿Cuántas?", "You count years in candles. How many?"], "l": ["Candle"], "n": 4},
+  {"t": "une", "f": ["Une e sae unha árbore", "Une y sale un árbol", "Join the stars to make a tree!"], "l": ["Tree"], "figura": "arbore"},
+  {"t": "pinta", "f": ["Pinta o teu tronco con aneis", "Pinta tu tronco con anillos", "Paint your own tree rings!"], "l": ["Tree rings"]},
+  {"t": "fai", "f": ["Agora, buscade aneis na madeira!", "¡Ahora, buscad anillos en la madera!", "Now look for rings in real wood!"], "l": ["Count rings"]}
+ ],
+ "arbores_con_historia": [
+  {"t": "destapa", "f": ["Que ten unha árbore?", "¿Qué tiene un árbol?", "What does a tree have?"], "l": ["Treetop", "Tree trunk", "Roots"]},
+  {"t": "toca", "f": ["Cal é o carballo?", "¿Cuál es el roble?", "Which one is the oak?"], "l": ["Palm tree", "Oak tree", "Pine tree"], "r": 1},
+  {"t": "clasifica", "f": ["Vive na árbore ou no mar?", "¿Vive en el árbol o en el mar?", "Tree home or sea home?"], "l": ["Squirrel", "Whale", "Owl", "Fish"], "c": ["Tree", "Sea"], "v": [0, 1, 0, 1]},
+  {"t": "conta", "f": ["Cantas landras deu o carballo?", "¿Cuántas bellotas dio el roble?", "How many acorns did the oak drop?"], "l": ["Acorn"], "n": 6},
+  {"t": "parella", "f": ["Cada quen co seu", "Cada uno con lo suyo", "Match them up!"], "l": ["Squirrel", "Acorn", "Bird", "Nest"]},
+  {"t": "fai", "f": ["Agora, facede a árbore coas mans!", "¡Ahora, haced el árbol con las manos!", "Now make a tree with your hands!"], "l": ["Treetop"]}
+ ],
+ "esqueleto_por_fora": [
+  {"t": "rasca", "f": ["Quen leva armadura?", "¿Quién lleva armadura?", "Who is wearing armour?"], "l": ["Beetle"]},
+  {"t": "toca", "f": ["Quen é duro por fóra?", "¿Quién es duro por fuera?", "Who is hard on the outside?"], "l": ["Cat", "Beetle", "Duck"], "r": 1},
+  {"t": "clasifica", "f": ["Duro como pedra ou brando?", "¿Duro como piedra o blando?", "Hard like stone or soft?"], "l": ["Snail shell", "Teddy", "Block", "Sponge"], "c": ["Stone", "Cotton"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Que levas ti por dentro?", "¿Qué llevas tú por dentro?", "What do you have inside you?"], "l": ["Bones", "Box", "Stone"], "r": 0},
+  {"t": "parella", "f": ["Cada un co que o protexe", "Cada uno con lo que lo protege", "Match each one with its cover"], "l": ["Snail", "Snail shell", "Foot", "Boots"]},
+  {"t": "fai", "f": ["Agora, a buscar bichiños sen tocar!", "¡Ahora, a buscar bichitos sin tocar!", "Now look for bugs, but no touching!"], "l": ["Magnifying glass"]}
+ ],
+ "escaravello_en_anacos": [
+  {"t": "destapa", "f": ["Que bichos se agochan aquí?", "¿Qué bichos se esconden aquí?", "Which little creatures are hiding?"], "l": ["Beetle", "Snail", "Bee"]},
+  {"t": "conta", "f": ["Rompeu en cinco! Conta as palmadas", "¡Roto en cinco! Cuenta las palmadas", "Broken into five! Count the claps!"], "l": ["Clap"], "n": 5},
+  {"t": "toca", "f": ["Ca... ra... col! Quen é?", "Ca... ra... col: ¿quién es?", "Sn... ail! Who is it?"], "l": ["Bee", "Beetle", "Snail"], "r": 2},
+  {"t": "toca", "f": ["Quen ten ás e zumba?", "¿Quién tiene alas y zumba?", "Who has wings and goes buzz?"], "l": ["Snail", "Bee", "Fish"], "r": 1},
+  {"t": "parella", "f": ["Cada bicho coa súa cousa", "Cada bicho con su cosa", "Match each creature to its thing"], "l": ["Snail", "Snail shell", "Bee", "Flower"]},
+  {"t": "fai", "f": ["Agora, un dedo por cada anaco!", "¡Ahora, un dedo por cada trozo!", "Now one finger for each bit!"], "l": ["Fingers"]}
+ ],
+ "as_cores_agochadas": [
+  {"t": "rasca", "f": ["Que hai no chan?", "¿Qué hay en el suelo?", "What is on the ground?"], "l": ["Leaf"]},
+  {"t": "toca", "f": ["Cando hai follas de tantas cores?", "¿Cuándo hay hojas de tantos colores?", "When are leaves so many colours?"], "l": ["Snowman", "Autumn", "Beach"], "r": 1},
+  {"t": "ordena", "f": ["Primeiro a folla, despois a pegada", "Primero la hoja, luego la huella", "First the leaf, then the print"], "l": ["Leaf", "Paper", "Leaf rubbing"]},
+  {"t": "clasifica", "f": ["Verde coma a folla ou amarelo?", "¿Verde como la hoja o amarillo?", "Green like a leaf, or yellow?"], "l": ["Frog", "Sun", "Crocodile", "Banana"], "c": ["Oak leaf", "Lemon"], "v": [0, 1, 0, 1]},
+  {"t": "toca", "f": ["Con que fregas para sacar a cor?", "¿Con qué frotas para sacar el color?", "What do you rub with?"], "l": ["Feather", "Cloud", "Spoon"], "r": 2},
+  {"t": "fai", "f": ["Agora, fregade unha folla de verdade!", "¡Ahora, frotad una hoja de verdad!", "Now rub a real leaf!"], "l": ["Rub a leaf"]}
+ ],
+ "o_museo_da_folla": [
+  {"t": "destapa", "f": ["Que trouxemos para o museo?", "¿Qué traemos para el museo?", "What goes in our museum?"], "l": ["Leaf", "Oak leaf", "Acorn"]},
+  {"t": "conta", "f": ["Cantas follas hai?", "¿Cuántas hojas hay?", "How many leaves are there?"], "l": ["Leaf"], "n": 5},
+  {"t": "toca", "f": ["Cal é a folla do carballo?", "¿Cuál es la hoja de roble?", "Which one is the oak leaf?"], "l": ["Cherry", "Oak leaf", "Feather"], "r": 1},
+  {"t": "traza", "f": ["Escribe o M de museo", "Escribe la M de museo", "Write M for museum!"], "l": [], "figura": "M"},
+  {"t": "pinta", "f": ["Debuxa a folla para o cartel", "Dibuja la hoja para el cartel", "Draw the leaf for its label!"], "l": ["Leaf"]},
+  {"t": "fai", "f": ["Agora, o voso museo de follas!", "¡Ahora, vuestro museo de hojas!", "Now make your leaf museum!"], "l": ["Collect leaves"]}
+ ]
+}

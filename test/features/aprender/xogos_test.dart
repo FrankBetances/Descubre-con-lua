@@ -56,6 +56,8 @@ void main() {
             padding: const EdgeInsets.all(40),
             children: [
               VistaXogo(
+                titulo: const Text('Xoga'),
+                altoFolla: 640,
                 xogo: x,
                 id: 'proba',
                 lang: AppLanguage.es,
@@ -88,10 +90,10 @@ void main() {
     final a = await montar(
         t, paso('toca', ['pal_moon', 'folla', 'pal_big'], {'resposta': 1}));
     await toca(t, 'xogo_toca_0');
-    expect(chave('xogo_toca_animo'), findsOneWidget);
+    expect(chave('xogo_animo'), findsOneWidget);
     expect(a, isEmpty);
     await toca(t, 'xogo_toca_1');
-    expect(chave('xogo_toca_acerto'), findsOneWidget);
+    expect(chave('xogo_acerto'), findsOneWidget);
     expect(a, ['folla']);
   });
 
