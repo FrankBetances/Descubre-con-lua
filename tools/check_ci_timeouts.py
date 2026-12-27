@@ -19,7 +19,9 @@ Este gate falla si, en .github/workflows/*.yml:
   - ffmpeg se instala sin la segunda fuente de tools/instalar_ffmpeg.sh, o el
     AAB se compila o se mide sin las voces comprimidas (F-20261225-3);
   - un workflow que despierta tras otro (`workflow_run`) cancela runs a nivel de
-    workflow o no pregunta antes si hace falta correr (F-20261225-4).
+    workflow o no pregunta antes si hace falta correr (F-20261225-4);
+  - las voces de Android se comprimen en fila con los gates, o el techo del job
+    no da para hacerlo desde cero (F-20261227-4).
 """
 from __future__ import annotations
 
@@ -49,6 +51,14 @@ def main() -> int:
         for nome_job, job in (d.get("jobs") or {}).items():
             if "timeout-minutes" not in job:
                 fallos.append(f"{wf.name} · job «{nome_job}»: sin timeout-minutes")
+            # F-20261227-4: gates (64 min), voces desde cero (hasta 75) y el AAB.
+            todo = " ".join(p.get("run") or "" for p in job.get("steps") or [])
+            if "voces_android.py --en-el-servidor" in todo and "gates.sh" in todo:
+                if job.get("timeout-minutes", 0) < 155:
+                    fallos.append(f"{wf.name} · job «{nome_job}»: no le cabe comprimir las voces desde cero")
+                if not any(n != nome_job and "voces_android.py --en-el-servidor" in " ".join(
+                        p.get("run") or "" for p in j.get("steps") or []) for n, j in d["jobs"].items()):
+                    fallos.append(f"{wf.name}: las voces de Android no se comprimen en paralelo a los gates")
             gradle_parado = False
             for i, paso in enumerate(job.get("steps") or []):
                 run = paso.get("run") or ""

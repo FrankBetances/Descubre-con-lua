@@ -97,6 +97,54 @@ jobs:
           echo "corre=$corre" >> "$GITHUB_OUTPUT"
           echo "Repetir la batería: $corre" >> "$GITHUB_STEP_SUMMARY"
 
+  # F-20261227-4: las 91.000 voces de Android se comprimen a la vez que corren
+  # los gates, no después. Desde cero tardan más de media hora, y en fila con lo
+  # demás el run pasaba de su techo. El job `gates` las recoge ya hechas; si aún
+  # no están, las hace él.
+  voces_android:
+    needs: fai_falta
+    if: needs.fai_falta.outputs.corre == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: voces-android-${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.ref_name }}-${{ github.event_name }}
+      cancel-in-progress: true
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || '' }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Permiso de Frank para compilar
+        timeout-minutes: 1
+        run: |
+          if python3 tools/frenos_frank.py --build; then
+            echo 'PERMISO_BUILD=si' >> "$GITHUB_ENV"
+          fi
+      - name: Voces ya convertidas en runs anteriores
+        if: env.PERMISO_BUILD == 'si'
+        id: voces
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/voces_opus
+          key: voces-opus-13b-${{ hashFiles('voice-corpus.json') }}
+          restore-keys: voces-opus-13b-
+      - name: Voces de Android en Opus
+        if: env.PERMISO_BUILD == 'si' && steps.voces.outputs.cache-hit != 'true'
+        timeout-minutes: 75
+        run: |
+          pip install numpy av
+          python3 tools/voces_android.py --en-el-servidor
+      - name: Guardar las voces convertidas
+        if: env.PERMISO_BUILD == 'si' && steps.voces.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/voces_opus
+          key: voces-opus-13b-${{ hashFiles('voice-corpus.json') }}
+
   gates:
     needs: fai_falta
     runs-on: ubuntu-latest
@@ -113,7 +161,8 @@ jobs:
     # O-20261202-1 (F-20261202-1): un run bueno ya tarda unos 35 minutos (los
     # gates, 20-27); con 40 de techo, un día de red lenta lo cancelaba. Cada
     # paso de red o de bundletool tiene además su propio límite.
-    timeout-minutes: 110
+    # F-20261227-4: 160, por si las voces no llegan hechas del job de al lado.
+    timeout-minutes: 160
 
     env:
       HAS_SIGNING_SECRETS: ${{ secrets.ANDROID_RELEASE_KEYSTORE_BASE64 != '' }}
@@ -281,7 +330,7 @@ jobs:
       - name: Voces de Android en Opus
         if: env.PERMISO_BUILD == 'si'
         id: opus
-        timeout-minutes: 60
+        timeout-minutes: 75
         run: python3 tools/voces_android.py --en-el-servidor | tee -a "$GITHUB_STEP_SUMMARY"
       # Se guardan aquí, no al final: si algo falla después, no se repiten 25 min.
       - name: Guardar las voces convertidas

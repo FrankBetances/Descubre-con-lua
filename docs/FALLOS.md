@@ -434,3 +434,8 @@ Formato de cada entrada (una por fallo):
 - Qué pasó: con la orden «Avanza y lanza el build», GitHub paró la rama porque 36 frases inglesas de los juegos nuevos se decían igual en meses o edades distintas. Claude Code había dicho que todos los controles estaban en verde. No llegó a main ni salió ningún build. Lo hizo Claude Code.
 - Causa raíz: la lista de controles que corría Claude Code estaba escrita a mano, fuera del repositorio, y no llevaba 24 de los que corre GitHub; además, el freno que mira cada envío no estaba enganchado en esta máquina.
 - Guarda: tools/gates_rapidos.sh (saca la lista de tools/gates.sh y de tools/generadores_al_dia.sh, falla si no sale entera y engancha el freno de cada envío) y tools/check_nada_repetido.py (ninguna frase inglesa de cinco palabras o más repetida entre unidades)
+
+## F-20261227-4 · La comprobación de GitHub no cabía en su límite de tiempo al recomprimir todas las voces
+- Qué pasó: Claude Code cambió la compresión de las voces de Android para que cupieran las nuevas, y eso obliga a rehacer las 91.000 desde cero. En GitHub se hacía en fila detrás de las pruebas, con 110 minutos de límite para todo: no daba tiempo. Lo vio Claude Code mirando el run antes de que subiera nada a main, paró su subida automática y no salió ningún build. Lo hizo Claude Code.
+- Causa raíz: al cambiar la compresión no se calculó cuánto tardaría GitHub sin las voces ya guardadas de otros runs.
+- Guarda: tools/check_ci_timeouts.py (falla si las voces no se comprimen en paralelo a las pruebas o si el límite no da para hacerlas desde cero)
