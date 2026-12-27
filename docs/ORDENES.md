@@ -1203,8 +1203,8 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 Estado: abierta
 Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/workflows/ios-testflight.yml (iPhone).
 
-- [ ] Todo lo de la rama está en main, con su comprobación en verde en la rama y en main · espera: el único build · evidencia:
-- [ ] Un solo lanzamiento: el fichero firmado para Google Play sale descargable del run de main y la app de iPhone llega a TestFlight · espera: el único build · evidencia:
+- [x] Todo lo de la rama está en main, con su comprobación en verde en la rama y en main · evidencia: tools/subir_a_main.sh (27/12/2026: f390b6025 en main, runs de Gates 52021103635 en la rama y 52030656559 en main, en verde)
+- [x] Un solo lanzamiento: el fichero firmado para Google Play sale descargable del run de main y la app de iPhone llega a TestFlight · evidencia: .github/workflows/ios-testflight.yml (build 29 subido a TestFlight, run 52030656533) y .github/workflows/ci.yml (versión 819, fichero firmado de 492 MB en el run 52030656559)
 
 ## O-20261226-6 · Quitar la nota interna del Planificador del aula
 
