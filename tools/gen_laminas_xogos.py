@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""O-20261227-1: los dibujos que los juegos de Aprender jugando necesitan y que
+no estaban en el banco (propios, mismo formato que tools/gen_laminas_claras.py:
+lienzo 160×100, sin texto). DEBUXOS es también su nombre en las tres lenguas:
+lo lee tools/gen_xogos.py.
+
+Uso: python3 tools/gen_laminas_xogos.py [--check]"""
+
+from __future__ import annotations
+
+import json
+import math
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gen_laminas_palabras import E, F, L, LAMINAS, P, R, tubo  # noqa: E402
+from gen_laminas_sentidos import fondo, sin_t, suelo  # noqa: E402
+
+CEO, CREMA, MESA, MESAB = "#e0f2fe", "#fef3c7", "#d6a15e", "#92400e"
+
+
+def pintura_cova():
+    o = fondo("#d6b48a")
+    o.append(F("M0 0 L160 0 L160 100 L150 100 C150 60 144 22 118 14 C90 6 50 8 32 20 C14 32 12 70 12 100 L0 100 Z", "#6b4a2f"))
+    # un bisonte rojo, como los de las cuevas, y una mano
+    o.append(F("M36 62 C34 46 46 32 62 34 C78 36 92 44 104 46 C112 48 114 58 110 66 L108 84 L101 84 L100 70 L70 70 "
+               "L66 84 L59 84 L58 68 C50 74 40 74 36 62 Z", "#9a3412", "#451a03", 2.5))
+    o += [L("M42 46 Q34 40 38 31", "#451a03", 4), L("M50 40 Q46 32 52 26", "#451a03", 4),
+          L("M110 52 Q120 56 118 70", "#451a03", 3), E(46, 54, 2.2, 2.2, "#fde68a")]
+    o.append(E(130, 46, 7, 8, "#9a3412"))
+    for dx, dy in ((-9, -8), (-4, -14), (2, -15), (7, -12), (11, -3)):
+        o.append(L(f"M130 46 L{130 + dx} {46 + dy}", "#9a3412", 3.6))
+    return o
+
+
+def lua_crecente():
+    o = fondo("#1e1b4b")
+    o.append(F("M92 10 A40 40 0 1 0 116 74 A33 33 0 1 1 92 10 Z".replace("A40 40 0 1 0 116 74", "C40 4 34 92 88 92 C102 92 112 84 118 74")
+               .replace("A33 33 0 1 1 92 10", "C84 80 68 30 92 10"), "#fde68a", "#f59e0b", 2.5))
+    for x, y, r in ((24, 22, 2.4), (138, 24, 3), (146, 62, 2.2), (18, 70, 2.8), (120, 42, 1.8)):
+        o.append(E(x, y, r, r, "#ffffff"))
+    return o
+
+
+def espiga():
+    o = fondo("#fef9c3") + suelo(90, "#d6a15e", "#a16207")
+    for x, inc in ((50, -8), (80, 0), (110, 8)):
+        o.append(L(f"M{x} 92 Q{x} 60 {x + inc} 24", "#a16207", 3.5))
+        for i in range(5):
+            y = 26 + i * 9
+            cx = x + inc * (1 - i * .16)
+            for s in (-1, 1):
+                o.append(F(f"M{cx:g} {y + 8} C{cx + s * 13:g} {y + 5} {cx + s * 13:g} {y - 7} {cx + s * 4:g} {y - 9} "
+                           f"C{cx - s:g} {y - 3} {cx - s:g} {y + 3} {cx:g} {y + 8} Z", "#facc15", "#a16207", 1.8))
+        o.append(E(x + inc, 17, 4.2, 7.5, "#facc15", "#a16207", 1.8))
+    return o
+
+
+def vaso(x, ancho, arriba, auga, base=88):
+    """Un vaso recto de cristal con su agua azul."""
+    e = x - ancho / 2
+    return [R(e, arriba, ancho, base - arriba, 4, "#f8fafc", "#334155", 3.5),
+            R(e + 3, auga, ancho - 6, base - auga - 3, 3, "#38bdf8"),
+            L(f"M{e + 3:g} {auga} L{e + ancho - 3:g} {auga}", "#0369a1", 2.5),
+            L(f"M{e + ancho * .2:g} {arriba + 8} L{e + ancho * .2:g} {auga - 5}", "#ffffff", 2.5)]
+
+
+def vaso_alto():
+    return fondo(CEO) + suelo(86, MESA, MESAB) + vaso(80, 30, 8, 26)
+
+
+def vaso_ancho():
+    return fondo(CEO) + suelo(86, MESA, MESAB) + vaso(80, 108, 50, 68)
+
+
+def cunca(s, cor, borde):
+    k = lambda v: round(v * s, 1)
+    y = 90 - k(38)
+    o = fondo(CREMA) + suelo(84, MESA, MESAB)
+    o.append(F(f"M{80 - k(46)} {y} C{80 - k(44)} {y + k(26)} {80 - k(26)} {y + k(38)} 80 {y + k(38)} "
+               f"C{80 + k(26)} {y + k(38)} {80 + k(44)} {y + k(26)} {80 + k(46)} {y} Z", cor, borde, 3))
+    o.append(E(80, y, k(46), k(10), "#fff7ed", borde, 3))
+    o.append(E(80, y + k(1.5), k(37), k(6.5), "#fbbf24"))
+    return o
+
+
+def cunca_pequena():
+    return cunca(.42, "#f472b6", "#9d174d")
+
+
+def cunca_grande():
+    return cunca(1.45, "#3b82f6", "#1e3a8a")
+
+
+def arxila():
+    o = fondo("#e0f2fe") + suelo(82, MESA, MESAB)
+    o.append(F("M26 84 C22 66 34 52 50 56 C56 44 76 46 80 58 C92 54 100 68 94 84 Z", "#c2703d", "#7c2d12", 3))
+    o += [L("M40 68 Q46 63 53 66", "#7c2d12", 2.5), L("M66 62 Q72 60 76 65", "#7c2d12", 2.5)]
+    # y lo que se hace con ella: un cuenco
+    o.append(F("M104 58 C104 76 112 86 124 86 C136 86 144 76 144 58 Z", "#d98a57", "#7c2d12", 3))
+    o.append(E(124, 58, 20, 5.5, "#8a4a26", "#7c2d12", 2.5))
+    return o
+
+
+def farina():
+    o = fondo(CREMA) + suelo(84, MESA, MESAB)
+    o.append(F("M44 34 C40 54 38 74 42 88 L98 88 C102 74 100 54 96 34 Z", "#f1f5f9", "#475569", 3))
+    o.append(F("M42 36 C50 22 60 30 70 20 C80 30 90 22 98 36 Z", "#ffffff", "#475569", 2.5))
+    o += [L("M70 48 L70 76", "#ca8a04", 3)]
+    for i in range(3):
+        y = 52 + i * 7
+        for s in (-1, 1):
+            o.append(F(f"M70 {y + 6} C{70 + s * 9} {y + 4} {70 + s * 10} {y - 4} {70 + s * 3} {y - 5} Z", "#facc15", "#ca8a04", 1.5))
+    o.append(F("M100 90 C106 72 116 66 124 66 C134 66 144 76 150 90 Z", "#ffffff", "#94a3b8", 2.5))
+    return o
+
+
+def reloxo_sol():
+    o = fondo("#bae6fd") + suelo(56)
+    o.append(E(132, 20, 13, 13, "#fde047", "#f59e0b", 2.5))
+    o.append(E(74, 74, 54, 21, "#e7e5e4", "#57534e", 3))
+    o.append(E(74, 74, 44, 16, "#f5f5f4", "#a8a29e", 2))
+    for i in range(12):
+        a = math.radians(i * 30)
+        o.append(E(round(74 + 38 * math.cos(a), 1), round(74 + 13 * math.sin(a), 1), 2.2, 1.6, "#57534e"))
+    o.append(P([(74, 74), (44, 82), (47, 85)], "#475569"))
+    o.append(P([(70, 76), (94, 70), (84, 34)], "#f59e0b", "#92400e", 3))
+    return o
+
+
+def no():
+    o = fondo("#dcfce7")
+    C, B = "#ef4444", "#7f1d1d"
+    # dos cabos que se cruzan: el segundo pasa por encima
+    o += tubo([(6, 62), (44, 60)], C, B, 11) + tubo([(154, 62), (116, 60)], C, B, 11)
+    for d in ("M44 60 C66 58 104 24 86 16 C70 10 54 36 74 58 C82 68 98 72 116 60",
+              "M44 60 C60 72 78 70 90 56"):
+        o += [L(d, B, 14), L(d, C, 11)]
+    o += [L("M66 48 C60 36 62 24 72 19", "#fca5a5", 3), L("M14 60 L38 58.6", "#fca5a5", 3), L("M122 58.6 L146 60", "#fca5a5", 3)]
+    return o
+
+
+# nombre inglés: (clave, gl, es, dibujo, qué se ve)
+DEBUXOS = {
+    "Cave painting": ("pal_xogo_pintura_cova", "Pintura da cova", "Pintura de la cueva", pintura_cova, "Un bisonte rojo y una mano pintados en la pared de una cueva."),
+    "Crescent moon": ("pal_xogo_lua_crecente", "Lúa crecente", "Luna creciente", lua_crecente, "La luna fina, con forma de uña, en la noche."),
+    "Wheat": ("pal_xogo_trigo", "Trigo", "Trigo", espiga, "Tres espigas de trigo doradas."),
+    "Tall glass": ("pal_xogo_vaso_alto", "Vaso alto", "Vaso alto", vaso_alto, "Un vaso alto y estrecho con agua azul."),
+    "Wide glass": ("pal_xogo_vaso_ancho", "Vaso ancho", "Vaso ancho", vaso_ancho, "Un vaso ancho y bajo con agua azul."),
+    "Small bowl": ("pal_xogo_cunca_pequena", "Cunca pequena", "Cuenco pequeño", cunca_pequena, "Un cuenco rosa muy pequeño."),
+    "Big bowl": ("pal_xogo_cunca_grande", "Cunca grande", "Cuenco grande", cunca_grande, "Un cuenco azul muy grande."),
+    "Clay": ("pal_xogo_arxila", "Arxila", "Arcilla", arxila, "Un montón de arcilla y un cuenco hecho con ella."),
+    "Flour": ("pal_xogo_farina", "Fariña", "Harina", farina, "Un saco de harina con una espiga y un montón de harina blanca."),
+    "Sundial": ("pal_xogo_reloxo_sol", "Reloxo de sol", "Reloj de sol", reloxo_sol, "Un reloj de sol de piedra con su sombra."),
+    "Knot": ("pal_xogo_no", "Nó", "Nudo", no, "Una cuerda roja con un nudo en el medio."),
+}
+
+
+def textos() -> dict[str, str]:
+    return {clave: json.dumps({"vb": 160, "vh": 100, "nota": f"{que} Sen texto.", "ensina": [es],
+                               "formas": sin_t(f())}, ensure_ascii=False, indent=1) + "\n"
+            for clave, _, es, f, que in DEBUXOS.values()}
+
+
+def main() -> int:
+    check, mal = "--check" in sys.argv, []
+    for clave, texto in textos().items():
+        ruta = LAMINAS / f"{clave}.json"
+        if not check:
+            ruta.write_text(texto, encoding="utf-8")
+        elif not ruta.is_file() or ruta.read_text(encoding="utf-8") != texto:
+            mal.append(ruta.name)
+    if mal:
+        print("FALLO: dibujos de los juegos sin regenerar:", ", ".join(mal), "→ python3 tools/gen_laminas_xogos.py")
+        return 1
+    print(f"OK: {len(DEBUXOS)} dibujos propios de los juegos")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

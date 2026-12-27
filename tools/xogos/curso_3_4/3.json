@@ -8,7 +8,7 @@
   {"t": "fai", "f": ["Agora, mans á pintura azul e amarela!", "¡Ahora, manos a la pintura azul y amarilla!", "Now mix blue and yellow paint!"], "l": ["Paint"]}
  ],
  "pintura_de_terra": [
-  {"t": "mira", "f": ["Hai moito, pintaban nas covas", "Hace mucho, pintaban en las cuevas", "Long ago, people painted in caves"], "l": ["Black", "Soil"]},
+  {"t": "mira", "f": ["Hai moito, pintaban nas covas", "Hace mucho, pintaban en las cuevas", "Long ago, people painted in caves"], "l": ["Cave painting"]},
   {"t": "toca", "f": ["Que lle botas á terra para pintar?", "¿Qué le echas a la tierra para pintar?", "What turns soil into paint?"], "l": ["Water", "Key", "Sock"], "r": 0},
   {"t": "ordena", "f": ["Terra, auga e... lama!", "Tierra, agua y... ¡barro!", "Soil, water, then mud!"], "l": ["Soil", "Water", "Mud"]},
   {"t": "toca", "f": ["Con que pintaban hai moito?", "¿Con qué pintaban hace mucho?", "What did cave painters use?"], "l": ["Balloon", "Soil", "Spoon"], "r": 1},

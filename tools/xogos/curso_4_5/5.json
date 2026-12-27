@@ -48,8 +48,8 @@
   {"t": "fai", "f": ["Agora, mollade un brazo e abanade!", "¡Ahora, mojad un brazo y abanicad!", "Now wet one arm and fan both!"], "l": ["Fan yourself"]}
  ],
  "a_xerra_trampulleira": [
-  {"t": "mira", "f": ["A xerra quere enganarnos", "La jarra nos quiere engañar", "This jug is going to trick us"], "l": ["Jug"]},
-  {"t": "conta", "f": ["Cantos vasos enchemos?", "¿Cuántos vasos llenamos?", "How many cups do we fill?"], "l": ["Cup"], "n": 2},
+  {"t": "mira", "f": ["A mesma auga en dous vasos. Trampa!", "La misma agua en dos vasos. ¡Trampa!", "The same water, two glasses. A trick!"], "l": ["Tall glass", "Wide glass"]},
+  {"t": "toca", "f": ["En cal sobe máis a auga?", "¿En cuál sube más el agua?", "In which one does the water go higher?"], "l": ["Wide glass", "Tall glass"], "r": 1},
   {"t": "ordena", "f": ["Xerra, verter e vaso", "Jarra, verter y vaso", "Jug, pour, then cup"], "l": ["Jug", "Pour", "Cup"]},
   {"t": "clasifica", "f": ["Corre coma a auga ou queda duro?", "¿Corre como el agua o está duro?", "Does it flow like water or stay hard?"], "l": ["Stream", "Block", "Rain", "Box"], "c": ["Waterfall", "Stone"], "v": [0, 1, 0, 1]},
   {"t": "toca", "f": ["Que colle a forma do vaso?", "¿Qué toma la forma del vaso?", "What takes the shape of the cup?"], "l": ["Stone", "Water", "Block"], "r": 1},

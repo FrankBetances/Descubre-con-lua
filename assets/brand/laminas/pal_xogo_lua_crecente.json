@@ -1,0 +1,66 @@
+{
+ "vb": 160,
+ "vh": 100,
+ "nota": "La luna fina, con forma de uña, en la noche. Sen texto.",
+ "ensina": [
+  "Luna creciente"
+ ],
+ "formas": [
+  {
+   "t": "rrect",
+   "x": 0,
+   "y": 0,
+   "w": 160,
+   "h": 100,
+   "r": 0,
+   "f": "#1e1b4b"
+  },
+  {
+   "t": "ruta",
+   "d": "M92 10 C40 4 34 92 88 92 C102 92 112 84 118 74 C84 80 68 30 92 10 Z",
+   "f": "#fde68a",
+   "s": "#f59e0b",
+   "sw": 2.5
+  },
+  {
+   "t": "elipse",
+   "cx": 24,
+   "cy": 22,
+   "rx": 2.4,
+   "ry": 2.4,
+   "f": "#ffffff"
+  },
+  {
+   "t": "elipse",
+   "cx": 138,
+   "cy": 24,
+   "rx": 3,
+   "ry": 3,
+   "f": "#ffffff"
+  },
+  {
+   "t": "elipse",
+   "cx": 146,
+   "cy": 62,
+   "rx": 2.2,
+   "ry": 2.2,
+   "f": "#ffffff"
+  },
+  {
+   "t": "elipse",
+   "cx": 18,
+   "cy": 70,
+   "rx": 2.8,
+   "ry": 2.8,
+   "f": "#ffffff"
+  },
+  {
+   "t": "elipse",
+   "cx": 120,
+   "cy": 42,
+   "rx": 1.8,
+   "ry": 1.8,
+   "f": "#ffffff"
+  }
+ ]
+}

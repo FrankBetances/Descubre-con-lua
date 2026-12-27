@@ -274,7 +274,7 @@
      "frase": {
       "gl": "Cal remata coma plan?",
       "es": "¿Cuál termina como plan?",
-      "en": "Which one has the same ending as plan?"
+      "en": "Which one has the same ending?"
      },
      "laminas": [
       {
@@ -303,7 +303,7 @@
      "frase": {
       "gl": "Pan, flan e gato. Cal non rima?",
       "es": "Pan, flan y gato. ¿Cuál no rima?",
-      "en": "Which one does not belong in the rhyme?"
+      "en": "Which one has a different ending?"
      },
      "laminas": [
       {
@@ -1326,7 +1326,7 @@
     {
      "tipo": "conta",
      "frase": {
-      "gl": "Son as sete! Conta os avisos",
+      "gl": "Son as sete! Conta os timbrazos",
       "es": "¡Son las siete! Cuenta los timbres",
       "en": "Seven o'clock! Count the rings"
      },
@@ -1748,7 +1748,158 @@
     "es": "Con el celofán en la mano, mirad la cocina, la ropa y la calle desde la ventana, y contad qué cosas cambian más de color.",
     "en": "With the cellophane, look round the kitchen, at your clothes and out of the window, and notice which things change colour the most."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Que hai na bolsa?",
+      "es": "¿Qué hay en la bolsa?",
+      "en": "What is in the bag?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cur_bag",
+       "en": "Bag",
+       "gl": "Mochila",
+       "es": "Mochila"
+      },
+      {
+       "clave": "pal_cur_letter",
+       "en": "Letter",
+       "gl": "Carta",
+       "es": "Carta"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Con que descobres a mensaxe?",
+      "es": "¿Con qué descubres el mensaje?",
+      "en": "What do you use to spot the message?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      },
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_eyes",
+       "en": "Eyes",
+       "gl": "Ollos",
+       "es": "Ojos"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que tinta foxe tras o vermello?",
+      "es": "¿Qué tinta desaparece tras el rojo?",
+      "en": "Which ink vanishes behind red?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_blue",
+       "en": "Blue",
+       "gl": "Azul",
+       "es": "Azul"
+      },
+      {
+       "clave": "vermello",
+       "en": "Red",
+       "gl": "Vermello, vermella",
+       "es": "Rojo, roja"
+      },
+      {
+       "clave": "pal_black",
+       "en": "Black",
+       "gl": "Negro, negra",
+       "es": "Negro, negra"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "clasifica",
+     "frase": {
+      "gl": "Cada cousa coa súa cor!",
+      "es": "¡Cada cosa con su color!",
+      "en": "Put each thing with its colour!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_strawberry",
+       "en": "Strawberry",
+       "gl": "Amorodo",
+       "es": "Fresa"
+      },
+      {
+       "clave": "pal_blue_cup",
+       "en": "Blue cup",
+       "gl": "Vaso azul",
+       "es": "Vaso azul"
+      },
+      {
+       "clave": "pal_tomato",
+       "en": "Tomato",
+       "gl": "Tomate",
+       "es": "Tomate"
+      },
+      {
+       "clave": "pal_sea",
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar"
+      }
+     ],
+     "cestos": [
+      {
+       "clave": "vermello",
+       "en": "Red",
+       "gl": "Vermello, vermella",
+       "es": "Rojo, roja"
+      },
+      {
+       "clave": "pal_blue",
+       "en": "Blue",
+       "gl": "Azul",
+       "es": "Azul"
+      }
+     ],
+     "cesto": [
+      0,
+      1,
+      0,
+      1
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, a vosa mensaxe secreta!",
+      "es": "¡Ahora, vuestro mensaje secreto!",
+      "en": "Now write your secret message!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pal_paper",
+       "en": "Paper",
+       "gl": "Papel",
+       "es": "Papel"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "astronomia.5.10.1.os_cinco_detectives",
@@ -1810,7 +1961,179 @@
     "es": "Por la tarde, elegid una cosa de casa y probad los sentidos uno a uno: ¿cuál cuenta más cosas de ella?",
     "en": "Later on, pick something at home and try your senses one at a time: which one tells you the most about it?"
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Chegan os detectives!",
+      "es": "¡Llegan los detectives!",
+      "en": "Here come the detectives!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_eyes",
+       "en": "Eyes",
+       "gl": "Ollos",
+       "es": "Ojos"
+      },
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      },
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_tongue",
+       "en": "Tongue",
+       "gl": "Lingua",
+       "es": "Lengua"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cal pode ver unha estrela?",
+      "es": "¿Cuál puede ver una estrella?",
+      "en": "Which one can see a star?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_eyes",
+       "en": "Eyes",
+       "gl": "Ollos",
+       "es": "Ojos"
+      },
+      {
+       "clave": "pal_tongue",
+       "en": "Tongue",
+       "gl": "Lingua",
+       "es": "Lengua"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "parella",
+     "frase": {
+      "gl": "Cada detective coa súa pista",
+      "es": "Cada detective con su pista",
+      "en": "Match each detective to a clue"
+     },
+     "laminas": [
+      {
+       "clave": "pal_eyes",
+       "en": "Eyes",
+       "gl": "Ollos",
+       "es": "Ojos"
+      },
+      {
+       "clave": "pal_rainbow",
+       "en": "Rainbow",
+       "gl": "Arco da vella",
+       "es": "Arcoíris"
+      },
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      },
+      {
+       "clave": "pal_drum",
+       "en": "Drum",
+       "gl": "Tambor",
+       "es": "Tambor"
+      },
+      {
+       "clave": "pal_nose",
+       "en": "Nose",
+       "gl": "Nariz",
+       "es": "Nariz"
+      },
+      {
+       "clave": "pal_flower",
+       "en": "Flower",
+       "gl": "Flor",
+       "es": "Flor"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que che chega dende o espazo?",
+      "es": "¿Qué te llega desde el espacio?",
+      "en": "What reaches you from space?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_drum",
+       "en": "Drum",
+       "gl": "Tambor",
+       "es": "Tambor"
+      },
+      {
+       "clave": "pal_flower",
+       "en": "Flower",
+       "gl": "Flor",
+       "es": "Flor"
+      },
+      {
+       "clave": "pal_star",
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "une",
+     "frase": {
+      "gl": "Une os puntos: unha estrela!",
+      "es": "Une los puntos: ¡una estrella!",
+      "en": "Join the dots to make a star!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_star",
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella"
+      }
+     ],
+     "figura": "estrela"
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, quen ve a estrela de papel?",
+      "es": "Ahora, ¿quién ve la estrella de papel?",
+      "en": "Now who can find the paper star?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pal_paper",
+       "en": "Paper",
+       "gl": "Papel",
+       "es": "Papel"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cuerpo_humano.5.10.2.a_botella_que_bombea",
@@ -1872,7 +2195,143 @@
     "es": "Ya acostados, poned cada uno el oído en el pecho del otro y comentad si el golpe va más despacio que por la tarde.",
     "en": "Lying down, take turns putting an ear to each other's chest and chat about whether the thumps are slower than earlier."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "rasca",
+     "frase": {
+      "gl": "Quen traballa dentro do peito?",
+      "es": "¿Quién trabaja dentro del pecho?",
+      "en": "Who is working inside your chest?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_heart",
+       "en": "Heart",
+       "gl": "Corazón",
+       "es": "Corazón"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que leva o corazón por todo o corpo?",
+      "es": "¿Qué lleva el corazón por todo el cuerpo?",
+      "en": "What does the heart send round your body?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sand",
+       "en": "Sand",
+       "gl": "Area",
+       "es": "Arena"
+      },
+      {
+       "clave": "pal_cur_blood",
+       "en": "Blood",
+       "gl": "Sangue",
+       "es": "Sangre"
+      },
+      {
+       "clave": "pal_feather",
+       "en": "Feather",
+       "gl": "Pluma",
+       "es": "Pluma"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Pum, pum! Conta os latexos",
+      "es": "¡Pum, pum! Cuenta los latidos",
+      "en": "Boom, boom! Count the beats"
+     },
+     "laminas": [
+      {
+       "clave": "pal_heart",
+       "en": "Heart",
+       "gl": "Corazón",
+       "es": "Corazón"
+      }
+     ],
+     "numero": 6
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cando corre máis o corazón?",
+      "es": "¿Cuándo corre más el corazón?",
+      "en": "When does your heart beat fastest?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      },
+      {
+       "clave": "pal_sit",
+       "en": "Sit",
+       "gl": "Sentar",
+       "es": "Sentarse"
+      },
+      {
+       "clave": "pal_run",
+       "en": "Run",
+       "gl": "Correr",
+       "es": "Correr"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Encher, apertar e sae o chorro",
+      "es": "Llenar, apretar y sale el chorro",
+      "en": "Fill, squeeze, and out it squirts"
+     },
+     "laminas": [
+      {
+       "clave": "auga",
+       "en": "Water",
+       "gl": "Auga",
+       "es": "Agua"
+      },
+      {
+       "clave": "pal_bottle",
+       "en": "Bottle",
+       "gl": "Botella",
+       "es": "Botella"
+      },
+      {
+       "clave": "pal_spout",
+       "en": "Spout",
+       "gl": "Botar auga",
+       "es": "Echar agua"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, facede de corazón!",
+      "es": "¡Ahora, haced de corazón!",
+      "en": "Now be a pumping heart!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_chest",
+       "en": "Chest",
+       "gl": "Peito",
+       "es": "Pecho"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cultura_general.5.10.2.o_tubo_do_doutor_laennec",
@@ -1934,7 +2393,154 @@
     "es": "Por la tarde, hablad bajito por el tubo desde los dos lados de una mesa y adivinad la palabra secreta del otro.",
     "en": "Later, whisper through the tube from opposite sides of a table and try to guess each other's secret word."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "mira",
+     "frase": {
+      "gl": "Un médico enrolou un caderno!",
+      "es": "¡Un médico enrolló un cuaderno!",
+      "en": "A doctor rolled up a notebook!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_notebook",
+       "en": "Notebook",
+       "gl": "Caderno",
+       "es": "Cuaderno"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "En que se converteu o caderno?",
+      "es": "¿En qué se convirtió el cuaderno?",
+      "en": "What did the notebook turn into?"
+     },
+     "laminas": [
+      {
+       "clave": "vocab_45",
+       "en": "Ball",
+       "gl": "Pelota",
+       "es": "Pelota"
+      },
+      {
+       "clave": "pal_tube",
+       "en": "Tube",
+       "gl": "Tubo",
+       "es": "Tubo"
+      },
+      {
+       "clave": "pal_box",
+       "en": "Box",
+       "gl": "Caixa",
+       "es": "Caja"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "parella",
+     "frase": {
+      "gl": "Con que descubres cada cousa?",
+      "es": "¿Con qué descubres cada cosa?",
+      "en": "What helps you find each one?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_heart",
+       "en": "Heart",
+       "gl": "Corazón",
+       "es": "Corazón"
+      },
+      {
+       "clave": "pal_listening_tube",
+       "en": "Listening tube",
+       "gl": "Tubo para escoitar",
+       "es": "Tubo para escuchar"
+      },
+      {
+       "clave": "pal_star",
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella"
+      },
+      {
+       "clave": "pal_telescope",
+       "en": "Telescope",
+       "gl": "Telescopio",
+       "es": "Telescopio"
+      }
+     ]
+    },
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Dúas cousas para escoitar",
+      "es": "Dos cosas para escuchar",
+      "en": "Two things for listening"
+     },
+     "laminas": [
+      {
+       "clave": "pal_ears",
+       "en": "Ears",
+       "gl": "Orellas",
+       "es": "Orejas"
+      },
+      {
+       "clave": "pal_listening_tube",
+       "en": "Listening tube",
+       "gl": "Tubo para escoitar",
+       "es": "Tubo para escuchar"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Onde pos o tubo para oír o boom-boom?",
+      "es": "¿Dónde pones el tubo para oír el bum-bum?",
+      "en": "Where do you put it to hear boom-boom?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_chest",
+       "en": "Chest",
+       "gl": "Peito",
+       "es": "Pecho"
+      },
+      {
+       "clave": "pal_foot",
+       "en": "Foot",
+       "gl": "Pé",
+       "es": "Pie"
+      },
+      {
+       "clave": "pal_knee",
+       "en": "Knee",
+       "gl": "Xeonllo",
+       "es": "Rodilla"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, fabricade o voso tubo!",
+      "es": "¡Ahora, fabricad vuestro tubo!",
+      "en": "Now make your own tube!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_pal_paper",
+       "en": "Paper",
+       "gl": "Papel",
+       "es": "Papel"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "matematicas.5.10.3.latexos_de_area",
@@ -1996,7 +2602,124 @@
     "es": "Por la mañana, dad diez saltos de rana, parad con la mano en el pecho y contad golpes en voz baja hasta diez.",
     "en": "In the morning, do ten frog jumps, stop with a hand on your chest and count ten thumps softly together."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Que nos di cando parar de contar?",
+      "es": "¿Qué nos dice cuándo parar de contar?",
+      "en": "What tells us when to stop counting?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cur_time",
+       "en": "Time",
+       "gl": "Tempo",
+       "es": "Tiempo"
+      }
+     ]
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Dez latexos fan un cadrado!",
+      "es": "¡Diez latidos hacen un cuadrado!",
+      "en": "Ten beats make one square!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_heart",
+       "en": "Heart",
+       "gl": "Corazón",
+       "es": "Corazón"
+      }
+     ],
+     "numero": 10
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Sentado: cantos cadrados hai?",
+      "es": "Sentado: ¿cuántos cuadrados hay?",
+      "en": "Sitting down: how many squares?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_square",
+       "en": "Square",
+       "gl": "Cadrado",
+       "es": "Cuadrado"
+      }
+     ],
+     "numero": 7
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Despois de saltar! E agora?",
+      "es": "¡Después de saltar! ¿Y ahora?",
+      "en": "After jumping! And now?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_square",
+       "en": "Square",
+       "gl": "Cadrado",
+       "es": "Cuadrado"
+      }
+     ],
+     "numero": 12
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Sete ou doce. Cando latexa máis?",
+      "es": "Siete o doce. ¿Cuándo late más?",
+      "en": "Seven or twelve. When does it beat more?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sit",
+       "en": "Sit",
+       "gl": "Sentar",
+       "es": "Sentarse"
+      },
+      {
+       "clave": "pal_jump",
+       "en": "Jump",
+       "gl": "Chimpar",
+       "es": "Saltar"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Debuxa un cadrado",
+      "es": "Dibuja un cuadrado",
+      "en": "Draw a square!"
+     },
+     "laminas": [],
+     "figura": "cadrado"
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, saltade e contade latexos!",
+      "es": "¡Ahora, saltad y contad latidos!",
+      "en": "Now jump and count your heartbeats!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_cur_time",
+       "en": "Time",
+       "gl": "Tempo",
+       "es": "Tiempo"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "lectura_fonologica.5.10.3.o_robot_que_fala_a_anacos",
@@ -2058,7 +2781,172 @@
     "es": "En la mesa, pide el pan como un robot, a trozos, y que el niño o la niña te entienda y te conteste igual.",
     "en": "At the table, ask for the bread robot-style, sound by sound, and see whether your child can crack it and answer the same way."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Ola! Son un robot lento",
+      "es": "¡Hola! Soy un robot lento",
+      "en": "Hello! I am a slow robot"
+     },
+     "laminas": [
+      {
+       "clave": "pal_robot",
+       "en": "Robot",
+       "gl": "Robot",
+       "es": "Robot"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "S... o... l. Que di o robot?",
+      "es": "S... o... l. ¿Qué dice el robot?",
+      "en": "S... u... n. What is the robot saying?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sea",
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar"
+      },
+      {
+       "clave": "pal_bread",
+       "en": "Bread",
+       "gl": "Pan",
+       "es": "Pan"
+      },
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      }
+     ],
+     "resposta": 2
+    },
+    {
+     "tipo": "conta",
+     "frase": {
+      "gl": "Sol: unha palmada por cada son",
+      "es": "Sol: una palmada por cada sonido",
+      "en": "Sun: one clap for each sound"
+     },
+     "laminas": [
+      {
+       "clave": "pal_clap",
+       "en": "Clap",
+       "gl": "Bater palmas",
+       "es": "Aplaudir"
+      }
+     ],
+     "numero": 3
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "M... a... r. Onde apuntas?",
+      "es": "M... a... r. ¿Qué señalas?",
+      "en": "S... ea. What do you point at?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sea",
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar"
+      },
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      },
+      {
+       "clave": "pal_moon",
+       "en": "Moon",
+       "gl": "Lúa",
+       "es": "Luna"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "P... a... n. Que é?",
+      "es": "P... a... n. ¿Qué es?",
+      "en": "Br... ead. What is it?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      },
+      {
+       "clave": "pal_bread",
+       "en": "Bread",
+       "gl": "Pan",
+       "es": "Pan"
+      },
+      {
+       "clave": "pal_sea",
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Un sol, unha man e o mar",
+      "es": "Un sol, una mano y el mar",
+      "en": "A sun, a hand and the sea"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      },
+      {
+       "clave": "pal_hands",
+       "en": "Hands",
+       "gl": "Mans",
+       "es": "Manos"
+      },
+      {
+       "clave": "pal_sea",
+       "en": "Sea",
+       "gl": "Mar",
+       "es": "Mar"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, falade coma robots!",
+      "es": "¡Ahora, hablad como robots!",
+      "en": "Now talk like robots!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_move_like_a_robot",
+       "en": "Move like a robot",
+       "gl": "Moverse coma un robot",
+       "es": "Moverse como un robot"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "historia_universal.5.10.4.o_reloxo_do_ceo",
@@ -2120,7 +3008,161 @@
     "es": "Al despertar, haced de pastores madrugadores: un gran estirón, mirada a la luz de la ventana y a adivinar la hora antes de mirar el reloj.",
     "en": "On waking, play early-rising shepherds: a big stretch, a look at the light and a guess at the time before checking the clock."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Que ves pola fiestra de noite?",
+      "es": "¿Qué ves por la ventana de noche?",
+      "en": "What do you see at night?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_window",
+       "en": "Window",
+       "gl": "Fiestra",
+       "es": "Ventana"
+      },
+      {
+       "clave": "pal_moon",
+       "en": "Moon",
+       "gl": "Lúa",
+       "es": "Luna"
+      },
+      {
+       "clave": "pal_star",
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Quen miraba as estrelas para saber a hora?",
+      "es": "¿Quién miraba las estrellas para saber la hora?",
+      "en": "Who read the time from the stars?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_robot",
+       "en": "Robot",
+       "gl": "Robot",
+       "es": "Robot"
+      },
+      {
+       "clave": "pal_sailor",
+       "en": "Sailor",
+       "gl": "Mariñeiro",
+       "es": "Marinero"
+      },
+      {
+       "clave": "pal_fish",
+       "en": "Fish",
+       "gl": "Peixe",
+       "es": "Pez"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Que xira e fai moverse o ceo?",
+      "es": "¿Qué gira y hace que el cielo se mueva?",
+      "en": "What turns and makes the sky move?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_planet_earth",
+       "en": "Planet Earth",
+       "gl": "Terra",
+       "es": "Tierra"
+      },
+      {
+       "clave": "pal_window",
+       "en": "Window",
+       "gl": "Fiestra",
+       "es": "Ventana"
+      },
+      {
+       "clave": "pal_house",
+       "en": "House",
+       "gl": "Casa",
+       "es": "Casa"
+      }
+     ],
+     "resposta": 0
+    },
+    {
+     "tipo": "parella",
+     "frase": {
+      "gl": "O sol e a lúa, cada un co seu",
+      "es": "El sol y la luna, cada uno al suyo",
+      "en": "Match the sun and the moon"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sun",
+       "en": "Sun",
+       "gl": "Sol",
+       "es": "Sol"
+      },
+      {
+       "clave": "pal_sunny_day",
+       "en": "Sunny day",
+       "gl": "Día de sol",
+       "es": "Día de sol"
+      },
+      {
+       "clave": "pal_moon",
+       "en": "Moon",
+       "gl": "Lúa",
+       "es": "Luna"
+      },
+      {
+       "clave": "pal_night",
+       "en": "Night",
+       "gl": "Noite",
+       "es": "Noche"
+      }
+     ]
+    },
+    {
+     "tipo": "une",
+     "frase": {
+      "gl": "Une as estrelas: un carro no ceo!",
+      "es": "Une las estrellas: ¡un carro en el cielo!",
+      "en": "Join them up: a plough in the sky!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_star",
+       "en": "Star",
+       "gl": "Estrela",
+       "es": "Estrella"
+      }
+     ],
+     "figura": "osa_maior"
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, debuxade o voso ceo!",
+      "es": "¡Ahora, dibujad vuestro cielo!",
+      "en": "Now draw your own sky!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_night",
+       "en": "Night",
+       "gl": "Noite",
+       "es": "Noche"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "escritura.5.10.4.o_sono_para_contar",
@@ -2182,7 +3224,123 @@
     "es": "Por la noche, lee la frase del cuaderno con su ayuda y convertidla en el principio de un cuento entre los dos.",
     "en": "At bedtime, read the line from the notebook with their help and turn it into the start of a story together."
    },
-   "xogo": []
+   "xogo": [
+    {
+     "tipo": "destapa",
+     "frase": {
+      "gl": "Shhh! Que pasa mentres dormes?",
+      "es": "¡Chist! ¿Qué pasa mientras duermes?",
+      "en": "Shh! What happens while you sleep?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_dream",
+       "en": "Dream",
+       "gl": "Soño",
+       "es": "Sueño"
+      }
+     ]
+    },
+    {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Onde gardas o teu soño?",
+      "es": "¿Dónde guardas tu sueño?",
+      "en": "Where do you keep your dream?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_shoe",
+       "en": "Shoe",
+       "gl": "Zapato",
+       "es": "Zapato"
+      },
+      {
+       "clave": "pal_dream_journal",
+       "en": "Dream journal",
+       "gl": "Caderno de soños",
+       "es": "Cuaderno de sueños"
+      },
+      {
+       "clave": "pal_cup",
+       "en": "Cup",
+       "gl": "Vaso",
+       "es": "Vaso"
+      }
+     ],
+     "resposta": 1
+    },
+    {
+     "tipo": "ordena",
+     "frase": {
+      "gl": "Dorme, esperta e apunta",
+      "es": "Duerme, despierta y apunta",
+      "en": "Sleep, wake up and note it down"
+     },
+     "laminas": [
+      {
+       "clave": "pal_sleep",
+       "en": "Sleep",
+       "gl": "Durmir",
+       "es": "Dormir"
+      },
+      {
+       "clave": "pal_wake",
+       "en": "Wake",
+       "gl": "Espertar",
+       "es": "Despertar"
+      },
+      {
+       "clave": "pal_pencil",
+       "en": "Pencil",
+       "gl": "Lapis",
+       "es": "Lápiz"
+      }
+     ]
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Escribe o S de soño",
+      "es": "Escribe la S de sueño",
+      "en": "Write S for sleep!"
+     },
+     "laminas": [],
+     "figura": "S"
+    },
+    {
+     "tipo": "pinta",
+     "frase": {
+      "gl": "Debuxa o teu soño",
+      "es": "Dibuja tu sueño",
+      "en": "Draw your dream!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_dream",
+       "en": "Dream",
+       "gl": "Soño",
+       "es": "Sueño"
+      }
+     ]
+    },
+    {
+     "tipo": "fai",
+     "frase": {
+      "gl": "Agora, o caderno xunto á cama!",
+      "es": "¡Ahora, el cuaderno junto a la cama!",
+      "en": "Now put a dream book by your bed!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_dream_journal",
+       "en": "Dream journal",
+       "gl": "Caderno de soños",
+       "es": "Cuaderno de sueños"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "steam_fenomenos.5.11.1.a_percha_que_decide",

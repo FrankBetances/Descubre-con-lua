@@ -469,12 +469,15 @@ def collect_locutions(content_dir: Path = CONTENT_DIR) -> list[Locution]:
                 texto = str(guion["en"])
                 _one(texto, "en", estilo_ingles(texto), ref, seen)
             # O-20261227-1: en el juego suenan la frase de cada pantalla y los
-            # números de contar. El nombre de cada dibujo ya está grabado: lo
-            # comprueba tools/gen_xogos.py.
+            # números de contar. El nombre de los demás dibujos ya está grabado:
+            # lo comprueba tools/gen_xogos.py.
             for i, paso in enumerate(act.get("xogo") or [], 1):
                 ref = f"actividades/{act.get('id', '?')}/xogo/{i}"
                 voces = [paso["frase"]["en"]]
                 voces += NUMEROS_XOGO[:paso.get("numero") or 0]
+                # Los dibujos hechos para los juegos no salen en ninguna lección.
+                voces += [l["en"] for l in (paso.get("laminas") or []) + (paso.get("cestos") or [])
+                          if l["clave"].startswith("pal_xogo_")]
                 for texto in voces:
                     _one(texto, "en", estilo_ingles(texto, para_neno=True), ref, seen)
 

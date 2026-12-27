@@ -50,6 +50,7 @@
   {"t": "rasca", "f": ["Quen aparece no ceo?", "¿Quién aparece en el cielo?", "Who shows up in the sky?"], "l": ["Moon"]},
   {"t": "toca", "f": ["Cal muda de forma cada noite?", "¿Cuál cambia de forma cada noche?", "Which one changes shape at night?"], "l": ["Star", "Cloud", "Moon"], "r": 2},
   {"t": "toca", "f": ["De quen é a luz que reflicte a lúa?", "¿De quién es la luz que refleja la luna?", "Whose light does the Moon shine back?"], "l": ["Sun", "Lamp", "Candle"], "r": 0},
+  {"t": "toca", "f": ["Cal é a lúa fina coma unha unlla?", "¿Cuál es la luna fina como una uña?", "Which moon is thin like a fingernail?"], "l": ["Moon", "Crescent moon"], "r": 1},
   {"t": "traza", "f": ["Debuxa a lúa redonda", "Dibuja la luna redonda", "Draw the round moon!"], "l": [], "figura": "circulo"},
   {"t": "pinta", "f": ["Pinta a lúa que ti ves", "Pinta la luna que tú ves", "Paint the moon you see!"], "l": ["Moon"]},
   {"t": "fai", "f": ["Agora, o voso caderno da lúa!", "¡Ahora, vuestro cuaderno de la luna!", "Now start your moon notebook!"], "l": ["Notebook"]}

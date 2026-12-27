@@ -58,8 +58,8 @@
   {"t": "fai", "f": ["Agora, palmas na mesa!", "¡Ahora, palmas en la mesa!", "Now clap your own words!"], "l": ["Clap twice"]}
  ],
  "o_reloxo_de_area": [
-  {"t": "destapa", "f": ["Tres maneiras de saber a hora", "Tres maneras de saber la hora", "Three ways to tell the time"], "l": ["Clock", "Shadow", "Time"]},
-  {"t": "toca", "f": ["Cal ten agullas?", "¿Cuál tiene manecillas?", "Which one has hands?"], "l": ["Clock", "Time", "Shadow"], "r": 0},
+  {"t": "destapa", "f": ["Tres maneiras de saber a hora", "Tres maneras de saber la hora", "Three ways to tell the time"], "l": ["Clock", "Sundial", "Time"]},
+  {"t": "toca", "f": ["Cal ten agullas?", "¿Cuál tiene manecillas?", "Which one has hands?"], "l": ["Clock", "Time", "Sundial"], "r": 0},
   {"t": "toca", "f": ["Que se move ao pasar o día?", "¿Qué se mueve al pasar el día?", "What moves as the day goes by?"], "l": ["House", "Shadow", "Table"], "r": 1},
   {"t": "parella", "f": ["O sol e a lúa, cada un co seu", "El sol y la luna, cada uno al suyo", "Match the sun and the moon"], "l": ["Sun", "Morning", "Moon", "Night"]},
   {"t": "traza", "f": ["Debuxa o reloxo redondo", "Dibuja el reloj redondo", "Draw a round clock!"], "l": [], "figura": "circulo"},

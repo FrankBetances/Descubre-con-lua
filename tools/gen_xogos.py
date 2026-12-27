@@ -22,6 +22,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gen_laminas_xogos import DEBUXOS  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parent.parent
 FUENTES = RAIZ / "tools" / "xogos"
 CURSOS = ["curso_0_2", "curso_2_3", "curso_3_4", "curso_4_5", "curso_5_6"]
@@ -78,6 +81,10 @@ def dibujos() -> dict[str, dict]:
                         "que": pezas[k].get("porque", ""), "sig": {},
                     })
                     d["sig"].setdefault(curso, (p["gl"], p["es"]))
+    # Los propios de los juegos; su voz la pide tools/voice_corpus.py.
+    for en, (clave, gl, es, _, que) in DEBUXOS.items():
+        assert en.lower() not in out, en
+        out[en.lower()] = {"en": en, "clave": clave, "que": que, "sig": {c: (gl, es) for c in CURSOS}}
     return out
 
 
@@ -99,7 +106,7 @@ def con_voz() -> set[str]:
 
 def lamina(en: str, curso: str, donde: str) -> dict:
     d = dibujos().get(en.lower())
-    if d is None or d["en"].lower() not in con_voz():
+    if d is None or d["en"] not in DEBUXOS and d["en"].lower() not in con_voz():
         raise SystemExit(f"FALLO: {donde}: «{en}» no tiene dibujo con voz")
     gl, es = d["sig"].get(curso) or next(iter(d["sig"].values()))
     return {"clave": d["clave"], "en": d["en"], "gl": gl, "es": es}

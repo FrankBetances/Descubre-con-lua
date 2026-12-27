@@ -3184,10 +3184,10 @@
        "es": "Reloj"
       },
       {
-       "clave": "pal_shadow",
-       "en": "Shadow",
-       "gl": "Sombra",
-       "es": "Sombra"
+       "clave": "pal_xogo_reloxo_sol",
+       "en": "Sundial",
+       "gl": "Reloxo de sol",
+       "es": "Reloj de sol"
       },
       {
        "clave": "pal_cur_time",
@@ -3218,10 +3218,10 @@
        "es": "Tiempo"
       },
       {
-       "clave": "pal_shadow",
-       "en": "Shadow",
-       "gl": "Sombra",
-       "es": "Sombra"
+       "clave": "pal_xogo_reloxo_sol",
+       "en": "Sundial",
+       "gl": "Reloxo de sol",
+       "es": "Reloj de sol"
       }
      ],
      "resposta": 0
@@ -8129,6 +8129,29 @@
      "resposta": 0
     },
     {
+     "tipo": "toca",
+     "frase": {
+      "gl": "Cal é a lúa fina coma unha unlla?",
+      "es": "¿Cuál es la luna fina como una uña?",
+      "en": "Which moon is thin like a fingernail?"
+     },
+     "laminas": [
+      {
+       "clave": "pal_moon",
+       "en": "Moon",
+       "gl": "Lúa",
+       "es": "Luna"
+      },
+      {
+       "clave": "pal_xogo_lua_crecente",
+       "en": "Crescent moon",
+       "gl": "Lúa crecente",
+       "es": "Luna creciente"
+      }
+     ],
+     "resposta": 1
+    },
+    {
      "tipo": "traza",
      "frase": {
       "gl": "Debuxa a lúa redonda",
@@ -10666,53 +10689,53 @@
      },
      "laminas": [
       {
-       "clave": "pal_mouse",
-       "en": "Mouse",
-       "gl": "Rato",
-       "es": "Ratón"
+       "clave": "pal_xogo_cunca_pequena",
+       "en": "Small bowl",
+       "gl": "Cunca pequena",
+       "es": "Cuenco pequeño"
       },
       {
-       "clave": "pal_bear",
-       "en": "Bear",
-       "gl": "Oso",
-       "es": "Oso"
+       "clave": "pal_bowl",
+       "en": "Bowl",
+       "gl": "Cunca",
+       "es": "Cuenco"
       },
       {
-       "clave": "pal_elephant",
-       "en": "Elephant",
-       "gl": "Elefante",
-       "es": "Elefante"
+       "clave": "pal_xogo_cunca_grande",
+       "en": "Big bowl",
+       "gl": "Cunca grande",
+       "es": "Cuenco grande"
       }
      ]
     },
     {
      "tipo": "toca",
      "frase": {
-      "gl": "Quen é o máis grande dos tres?",
-      "es": "¿Quién es el más grande de los tres?",
-      "en": "Which is the biggest of the three?"
+      "gl": "Cal é o cunco do oso grande?",
+      "es": "¿Cuál es el cuenco del oso grande?",
+      "en": "Which bowl is for the big bear?"
      },
      "laminas": [
       {
-       "clave": "pal_bear",
-       "en": "Bear",
-       "gl": "Oso",
-       "es": "Oso"
+       "clave": "pal_xogo_cunca_pequena",
+       "en": "Small bowl",
+       "gl": "Cunca pequena",
+       "es": "Cuenco pequeño"
       },
       {
-       "clave": "pal_mouse",
-       "en": "Mouse",
-       "gl": "Rato",
-       "es": "Ratón"
+       "clave": "pal_xogo_cunca_grande",
+       "en": "Big bowl",
+       "gl": "Cunca grande",
+       "es": "Cuenco grande"
       },
       {
-       "clave": "pal_cat",
-       "en": "Cat",
-       "gl": "Gato",
-       "es": "Gato"
+       "clave": "pal_bowl",
+       "en": "Bowl",
+       "gl": "Cunca",
+       "es": "Cuenco"
       }
      ],
-     "resposta": 0
+     "resposta": 1
     },
     {
      "tipo": "clasifica",
@@ -14913,35 +14936,47 @@
     {
      "tipo": "mira",
      "frase": {
-      "gl": "A xerra quere enganarnos",
-      "es": "La jarra nos quiere engañar",
-      "en": "This jug is going to trick us"
+      "gl": "A mesma auga en dous vasos. Trampa!",
+      "es": "La misma agua en dos vasos. ¡Trampa!",
+      "en": "The same water, two glasses. A trick!"
      },
      "laminas": [
       {
-       "clave": "pal_jug",
-       "en": "Jug",
-       "gl": "Xerra",
-       "es": "Jarra"
+       "clave": "pal_xogo_vaso_alto",
+       "en": "Tall glass",
+       "gl": "Vaso alto",
+       "es": "Vaso alto"
+      },
+      {
+       "clave": "pal_xogo_vaso_ancho",
+       "en": "Wide glass",
+       "gl": "Vaso ancho",
+       "es": "Vaso ancho"
       }
      ]
     },
     {
-     "tipo": "conta",
+     "tipo": "toca",
      "frase": {
-      "gl": "Cantos vasos enchemos?",
-      "es": "¿Cuántos vasos llenamos?",
-      "en": "How many cups do we fill?"
+      "gl": "En cal sobe máis a auga?",
+      "es": "¿En cuál sube más el agua?",
+      "en": "In which one does the water go higher?"
      },
      "laminas": [
       {
-       "clave": "pal_cup",
-       "en": "Cup",
-       "gl": "Vaso",
-       "es": "Vaso"
+       "clave": "pal_xogo_vaso_ancho",
+       "en": "Wide glass",
+       "gl": "Vaso ancho",
+       "es": "Vaso ancho"
+      },
+      {
+       "clave": "pal_xogo_vaso_alto",
+       "en": "Tall glass",
+       "gl": "Vaso alto",
+       "es": "Vaso alto"
       }
      ],
-     "numero": 2
+     "resposta": 1
     },
     {
      "tipo": "ordena",

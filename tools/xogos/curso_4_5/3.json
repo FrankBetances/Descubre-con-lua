@@ -18,8 +18,8 @@
  "os_tres_cuncos": [
   {"t": "rasca", "f": ["Quen perdeu o seu cunco?", "¿Quién ha perdido su cuenco?", "Who has lost his bowl?"], "l": ["Bear"]},
   {"t": "conta", "f": ["Cantos cuncos hai?", "¿Cuántos cuencos hay?", "How many bowls are there?"], "l": ["Bowl"], "n": 3},
-  {"t": "ordena", "f": ["De pequeno a grande", "De pequeño a grande", "From small to big"], "l": ["Mouse", "Bear", "Elephant"]},
-  {"t": "toca", "f": ["Quen é o máis grande dos tres?", "¿Quién es el más grande de los tres?", "Which is the biggest of the three?"], "l": ["Bear", "Mouse", "Cat"], "r": 0},
+  {"t": "ordena", "f": ["De pequeno a grande", "De pequeño a grande", "From small to big"], "l": ["Small bowl", "Bowl", "Big bowl"]},
+  {"t": "toca", "f": ["Cal é o cunco do oso grande?", "¿Cuál es el cuenco del oso grande?", "Which bowl is for the big bear?"], "l": ["Small bowl", "Big bowl", "Bowl"], "r": 1},
   {"t": "clasifica", "f": ["Pequeno coma rato ou enorme coma elefante?", "¿Pequeño como ratón o enorme?", "Small like a mouse or huge like an elephant?"], "l": ["Ant", "Bus", "Lemon", "Lorry"], "c": ["Mouse", "Elephant"], "v": [0, 1, 0, 1]},
   {"t": "fai", "f": ["Agora, buscádelle o cunco ao oso!", "¡Ahora, buscad el cuenco del oso!", "Now find the right bowl for teddy!"], "l": ["Teddy"]}
  ],
