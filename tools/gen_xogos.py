@@ -47,7 +47,7 @@ TOPE = {
 }
 # El juego propio de cada materia: al menos uno de estos en cada actividad.
 PROPIOS = {
-    "escritura": {"traza", "pinta"},
+    "escritura": {"traza"},
     "matematicas": {"conta", "clasifica", "ordena", "traza", "parella"},
     "astronomia": {"une", "rasca", "traza", "destapa"},
     "historia_universal": {"ordena", "clasifica", "parella", "destapa"},

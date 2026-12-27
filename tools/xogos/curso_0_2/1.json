@@ -29,6 +29,7 @@
   {"t": "toca", "f": ["Onde queda a marca da man?", "¿Dónde queda la marca de la mano?", "Where can your hand sink?"], "l": ["Stone", "Cushion"], "r": 1},
   {"t": "rasca", "f": ["Frega! Que deixou a marca?", "¡Frota! ¿Qué dejó la marca?", "Rub! What made the mark?"], "l": ["Hands"]},
   {"t": "toca", "f": ["Que máis podes afundir?", "¿Qué más puedes hundir?", "What else can sink in?"], "l": ["Tummy", "Key"], "r": 0},
+  {"t": "traza", "f": ["Pof! Rodea o coxín co dedo", "¡Pof! Rodea el cojín con el dedo", "Poof! Finger round the cushion!"], "l": ["Hands"], "figura": "circulo"},
   {"t": "pinta", "f": ["Pinta a túa marca!", "¡Pinta tu marca!", "Paint your own shape!"], "l": ["Handprint"]},
   {"t": "fai", "f": ["Agora, afundide a man no coxín!", "¡Ahora, hundid la mano en el cojín!", "Now press your hand in!"], "l": ["Cushion"]}
  ],

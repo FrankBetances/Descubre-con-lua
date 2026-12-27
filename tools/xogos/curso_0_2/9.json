@@ -60,6 +60,7 @@
   {"t": "toca", "f": ["Onde metes a man para mollala?", "¿Dónde metes la mano para mojarla?", "Where do you wet your hand?"], "l": ["Water", "Sock"], "r": 0},
   {"t": "rasca", "f": ["Frega! Que marca é esta?", "¡Frota! ¿Qué marca es esta?", "Rub! What mark is this?"], "l": ["Handprint"]},
   {"t": "toca", "f": ["Con que a secas?", "¿Con qué la secas?", "What dries your hand?"], "l": ["Spoon", "Towel"], "r": 1},
+  {"t": "traza", "f": ["Chof, chof! A man vai saltando", "¡Chof, chof! La mano va saltando", "Splash, splash! The hand hops along!"], "l": ["Hands", "Towel"], "figura": "salto"},
   {"t": "pinta", "f": ["Pinta pegadas coa man!", "¡Pinta huellas con la mano!", "Paint lots of hand prints!"], "l": ["Handprint"]},
   {"t": "fai", "f": ["Agora, unha man mollada no chan!", "¡Ahora, una mano mojada en el suelo!", "Now make a wet handprint!"], "l": ["Water"]}
  ]

@@ -1414,6 +1414,29 @@
      "resposta": 1
     },
     {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Chof, chof! A man vai saltando",
+      "es": "¡Chof, chof! La mano va saltando",
+      "en": "Splash, splash! The hand hops along!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hands",
+       "en": "Hands",
+       "gl": "Mans",
+       "es": "Manos"
+      },
+      {
+       "clave": "toalla",
+       "en": "Towel",
+       "gl": "Toalla",
+       "es": "Toalla"
+      }
+     ],
+     "figura": "salto"
+    },
+    {
      "tipo": "pinta",
      "frase": {
       "gl": "Pinta pegadas coa man!",
@@ -6369,6 +6392,23 @@
       }
      ],
      "resposta": 0
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Pof! Rodea o coxín co dedo",
+      "es": "¡Pof! Rodea el cojín con el dedo",
+      "en": "Poof! Finger round the cushion!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_hands",
+       "en": "Hands",
+       "gl": "Mans",
+       "es": "Manos"
+      }
+     ],
+     "figura": "circulo"
     },
     {
      "tipo": "pinta",
@@ -14206,6 +14246,29 @@
       }
      ],
      "resposta": 1
+    },
+    {
+     "tipo": "traza",
+     "frase": {
+      "gl": "Paso a paso ata o papel",
+      "es": "Paso a paso hasta el papel",
+      "en": "Step by step to the paper!"
+     },
+     "laminas": [
+      {
+       "clave": "pal_feet",
+       "en": "Feet",
+       "gl": "Pés",
+       "es": "Pies"
+      },
+      {
+       "clave": "pal_pal_paper",
+       "en": "Paper",
+       "gl": "Papel",
+       "es": "Papel"
+      }
+     ],
+     "figura": "camino"
     },
     {
      "tipo": "pinta",

@@ -62,6 +62,7 @@
   {"t": "toca", "f": ["Con que fas esta pegada?", "¿Con qué haces esta huella?", "What made these prints?"], "l": ["Feet", "Ears"], "r": 0},
   {"t": "rasca", "f": ["Frega! Unha man pintada", "¡Frota! Una mano pintada", "Rub! A painted hand!"], "l": ["Handprint"]},
   {"t": "toca", "f": ["Onde queda a pegada?", "¿Dónde queda la huella?", "Where does the print stay?"], "l": ["Ball", "Paper"], "r": 1},
+  {"t": "traza", "f": ["Paso a paso ata o papel", "Paso a paso hasta el papel", "Step by step to the paper!"], "l": ["Feet", "Paper"], "figura": "camino"},
   {"t": "pinta", "f": ["Pinta pegadas!", "¡Pinta huellas!", "Paint some prints!"], "l": ["Footprint"]},
   {"t": "fai", "f": ["Agora, o voso pé no papel!", "¡Ahora, vuestro pie en el papel!", "Now print your foot together!"], "l": ["Paper"]}
  ]
