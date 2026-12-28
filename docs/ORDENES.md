@@ -251,7 +251,7 @@ Estado: cumplida
 Fuente: docs/ORDENES.md (criterios abiertos de O-20261109-3, O-20261109-4 y O-20261109-5) y referencias/acopros/consideraciones-2026-11-09.md
 
 - [x] La pantalla de fin de la lección enseña el XP ganado, la racha y el premio de Lúa · evidencia: test/features/criancas_test.dart («Learn de Duolingo: o nodo de hoxe abre a lección paso a paso e o fin dá XP») y docs/capturas/leccion-duolingo-fin-gl.png, leccion-duolingo-fin-es.png
-- [x] En Hoy a 412×915, el camino entero cabe sin bajar: los cinco nodos y «Empezar» del día · evidencia: test/features/ux_l3_test.dart («Learn de Duolingo, sen baixar, a 412×915») y docs/capturas/hoxe-familias-gl.png, hoxe-familias-es.png
+- [x] En Hoy a 412×915, el camino entero cabe sin bajar: los cinco nodos y «Empezar» del día (desde el 28/12/2026, con el sí de Frank, el final de la semana se ve al bajar: O-20261228-2) · evidencia: test/features/ux_l3_test.dart («Learn de Duolingo, sen baixar, a 412×915») y docs/capturas/hoxe-familias-gl.png, hoxe-familias-es.png
 - [x] Los criterios abiertos de O-20261109-4 cumplidos con su gate · evidencia: docs/ORDENES.md (O-20261109-4: todos sus criterios con evidencia; merge en PR #47)
 - [x] Cuerpo del PR #47 al día y merge en main con CI en verde · evidencia: docs/ORDENES.md (cuerpo del PR #47 con O-3, O-5 y O-4 al día; merge 1c75f831, run 42873742166 en verde)
 
@@ -1234,6 +1234,7 @@ Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3, y la orden O-20261228-1
 - [ ] La semana va de lunes a domingo en las cinco edades, en casa y en el aula: dentro de una semana no cambian ni el tema ni las tres palabras, y en un curso salen las 40 · evidencia:
 - [ ] De 2 a 3, de 3 a 4 y de 5 a 6 años: la rueda con icono y verbo, la entrada, la actividad propia de cada día y los tres bloques, en las 40 semanas · evidencia:
 - [ ] De 0 a 2 años: lo mismo, con textos y tiempos para un bebé y sin quitar nada de su proyecto · evidencia:
+- [ ] La rueda nueva se queda, con la caja de hoy arriba y el final de la semana al bajar (pregunta de Claude Code del 28/12/2026 y «Si deja la nueva» de Frank): sustituye al camino entero sin bajar de O-20261110-1; Aprender jugando se sigue viendo al abrir · evidencia:
 - [ ] Las cinco edades llevan la misma guía, con las mismas piezas en los siete días (icono, verbo, entrada, actividad propia, tres bloques y registro); un test falla si a una edad le falta una pieza que otra tiene · evidencia:
 - [ ] Los textos cambian con la edad: lo que se espera de un bebé no es lo que se espera de un niño de cinco años · evidencia:
 - [ ] En las cinco edades no desaparece ninguna palabra, pregunta ni paso (R-3569) · evidencia:
