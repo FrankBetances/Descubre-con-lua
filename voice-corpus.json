@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-27T17:11:12Z",
- "entries": 95356,
+ "generatedAt": "2026-12-28T16:50:09Z",
+ "entries": 95353,
  "byStyle": {
-  "child": 12316,
-  "slow": 16207,
-  "tutor": 66833
+  "child": 12315,
+  "slow": 16206,
+  "tutor": 66832
  },
  "byLang": {
-  "en": 40195,
+  "en": 40192,
   "es": 27573,
   "gl": 27588
  },
@@ -19288,15 +19288,6 @@
    "text": "A robot can dance with stiff arms. Which one is a robot?",
    "speech": "A robot can dance with stiff arms. Which one is a robot?",
    "source": "3_4.febreiro.s4/p4",
-   "pack": false
-  },
-  {
-   "id": "en_child_2c16987b_13",
-   "lang": "en",
-   "style": "child",
-   "text": "Drop the nut!",
-   "speech": "Drop the nut!",
-   "source": "leccions/curso_2_3/curso_2_3.04.1/capa/nucleo",
    "pack": false
   },
   {
@@ -135928,15 +135919,6 @@
    "text": "A robot can dance with stiff arms. Which one is a robot?",
    "speech": "A robot can dance with stiff arms. Which one is a robot?",
    "source": "3_4.febreiro.s4/p4/slow",
-   "pack": false
-  },
-  {
-   "id": "en_slow_2c16987b_13",
-   "lang": "en",
-   "style": "slow",
-   "text": "Drop the nut!",
-   "speech": "Drop the nut!",
-   "source": "leccions/curso_2_3/curso_2_3.04.1/capa/nucleo/slow",
    "pack": false
   },
   {
@@ -274546,15 +274528,6 @@
    "text": "Finishing the marathon was a triumph.",
    "speech": "Finishing the marathon was a triumph.",
    "source": "corpus/2951/frase",
-   "pack": false
-  },
-  {
-   "id": "en_tutor_2c16987b_13",
-   "lang": "en",
-   "style": "tutor",
-   "text": "Drop the nut!",
-   "speech": "Drop the nut!",
-   "source": "gramatica/curso_2_3/12",
    "pack": false
   },
   {
@@ -449316,7 +449289,7 @@
    "style": "tutor",
    "text": "¡Suelta la nuez!",
    "speech": "¡Suelta la nuez!",
-   "source": "gramatica/curso_2_3/12/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {
@@ -674318,7 +674291,7 @@
    "style": "tutor",
    "text": "Solta a noz!",
    "speech": "Solta a noz!",
-   "source": "gramatica/curso_2_3/12/significado",
+   "source": "significados/significado",
    "pack": true
   },
   {

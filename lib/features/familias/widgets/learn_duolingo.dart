@@ -419,9 +419,11 @@ class CaminoNodos extends StatelessWidget {
             else if (lua != null)
               Positioned(
                 key: const Key('learn_lua'),
-                // Con los verbos debajo, el nodo es más ancho.
-                left: c.maxWidth / 2 + (verbos == null ? 28 : 50),
-                top: 84,
+                // Con los verbos debajo, el nodo es más ancho. Y con la caja de
+                // hoy encima, Lúa sube con su bocadillo para que Aprender
+                // jugando se vea al abrir (O-20261226-5).
+                left: c.maxWidth / 2 + (verbos == null ? 28 : 60),
+                top: verbos == null ? 84 : 20,
                 // O-20261119-7: Lúa entra, y salta si se la toca.
                 child: Entrada(orden: 6, child: SaltoLua(child: lua!)),
               ),
@@ -476,7 +478,7 @@ class CaminoNodos extends StatelessWidget {
                 key: const Key('learn_globo'),
                 left: c.maxWidth / 2 + 62,
                 right: 0,
-                top: 222,
+                top: verbos == null ? 222 : 158,
                 child: Entrada(orden: 7, child: Flotar(child: globo!)),
               ),
           ],
