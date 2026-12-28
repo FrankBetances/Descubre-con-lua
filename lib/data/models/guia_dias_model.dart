@@ -8,9 +8,14 @@ import '../../core/localization/app_language.dart';
 import '../../core/localization/localized_string.dart';
 import 'leccion_model.dart';
 
-/// Los cursos que ya llevan la guía de cada día (O-20261228-1). Los demás
-/// entran con su contenido (O-20261228-2).
-const cursosConGuia = {'curso_4_5'};
+/// Las cinco edades llevan la guía de cada día (O-20261228-1 y 2).
+const cursosConGuia = {
+  'curso_0_2',
+  'curso_2_3',
+  'curso_3_4',
+  'curso_4_5',
+  'curso_5_6',
+};
 
 LocalizedString _t(Object? v) => LocalizedString.fromJson(
     Map<String, dynamic>.from(v is Map ? v : const {}));
@@ -31,6 +36,10 @@ class GuiaDoDia {
   final List<LocalizedString> esperas;
   final List<LocalizedString> respondes;
 
+  /// El martes, cuando lo que suena es una palabra suelta y no una frase.
+  final LocalizedString? quePalabra;
+  final List<LocalizedString> fasPalabra;
+
   const GuiaDoDia({
     required this.nome,
     required this.verbo,
@@ -41,6 +50,8 @@ class GuiaDoDia {
     required this.fas,
     required this.esperas,
     required this.respondes,
+    this.quePalabra,
+    this.fasPalabra = const [],
   });
 
   factory GuiaDoDia.fromJson(Map<String, dynamic> j) => GuiaDoDia(
@@ -53,6 +64,8 @@ class GuiaDoDia {
         fas: _ts(j['fas']),
         esperas: _ts(j['esperas']),
         respondes: _ts(j['respondes']),
+        quePalabra: j['quePalabra'] == null ? null : _t(j['quePalabra']),
+        fasPalabra: _ts(j['fasPalabra']),
       );
 }
 
@@ -73,19 +86,55 @@ class MateriaisDaCasa {
 class GuiaDias {
   final Map<int, GuiaDoDia> dias;
   final Map<String, LocalizedString> momentos;
+
+  /// El martes, el aviso de cuidado de cada momento de la casa.
+  final Map<String, LocalizedString> coidadoMomentos;
   final Map<String, MateriaisDaCasa> materiais;
   final Map<String, LocalizedString> textos;
 
   /// Los textos del registro de lo que la familia ha visto.
   final Map<String, LocalizedString> rexistro;
 
+  /// Lo que cambia en cada edad, tal como viene del fichero.
+  final Map<String, dynamic> porCurso;
+
+  /// Los días del fichero sin mezclar, para mezclarlos con los de cada edad.
+  final Map<String, dynamic> _diasBase;
+
   const GuiaDias({
+    this.porCurso = const {},
+    Map<String, dynamic> diasBase = const {},
     required this.dias,
     required this.momentos,
+    required this.coidadoMomentos,
     required this.materiais,
     required this.textos,
     required this.rexistro,
-  });
+  }) : _diasBase = diasBase;
+
+  /// La guía de una edad: la base con lo que esa edad cambia encima.
+  GuiaDias para(String curso) {
+    final propio = porCurso[curso];
+    if (propio is! Map) return this;
+    return GuiaDias(
+      dias: {
+        for (final e in _diasBase.entries)
+          int.parse(e.key): GuiaDoDia.fromJson({
+            ...e.value as Map<String, dynamic>,
+            ...?(propio[e.key] as Map<String, dynamic>?),
+          }),
+      },
+      momentos: momentos,
+      coidadoMomentos: coidadoMomentos,
+      materiais: materiais,
+      textos: {
+        ...textos,
+        for (final e in (propio['textos'] as Map? ?? const {}).entries)
+          e.key as String: _t(e.value),
+      },
+      rexistro: rexistro,
+    );
+  }
 
   static const assetPath = 'assets/content/leccions/guia_dias.json';
 
@@ -98,12 +147,18 @@ class GuiaDias {
   factory GuiaDias.fromRaw(String raw) {
     final j = jsonDecode(raw) as Map<String, dynamic>;
     return GuiaDias(
+      porCurso: j['porCurso'] as Map<String, dynamic>? ?? const {},
+      diasBase: j['dias'] as Map<String, dynamic>,
       dias: {
         for (final e in (j['dias'] as Map<String, dynamic>).entries)
           int.parse(e.key): GuiaDoDia.fromJson(e.value as Map<String, dynamic>),
       },
       momentos: {
         for (final e in (j['momentos'] as Map<String, dynamic>).entries)
+          e.key: _t(e.value),
+      },
+      coidadoMomentos: {
+        for (final e in (j['coidadoMomentos'] as Map<String, dynamic>).entries)
           e.key: _t(e.value),
       },
       materiais: {
@@ -193,6 +248,9 @@ class ActividadeDaGuia {
   final String? seguridade;
   final String? aoLado;
 
+  /// Lunes y domingo, con qué se une la palabra protagonista.
+  final ({String texto, PalabraEscena con})? conexion;
+
   /// Viernes: el título del cuento y el botón que lo abre.
   final String? conto;
   final String? abrirConto;
@@ -203,6 +261,7 @@ class ActividadeDaGuia {
     this.momento,
     this.datos = const [],
     this.palabra,
+    this.conexion,
     this.frase,
     this.seguridade,
     this.aoLado,

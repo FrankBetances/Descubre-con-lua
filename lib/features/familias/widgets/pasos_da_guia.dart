@@ -2,22 +2,29 @@ import 'package:flutter/foundation.dart';
 
 import '../../../core/curriculum/escenas.dart';
 import '../../../core/localization/app_language.dart';
+import '../../../core/localization/localized_string.dart';
 import '../../../data/models/guia_dias_model.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../../data/models/steam_do_mes_model.dart';
+import '../../leccions/widgets/proxecto_0_2.dart';
 import 'learn_duolingo.dart';
 
 /// O-20261228-1: lo que abre cada día del camino en casa. Primero la entrada,
 /// después la actividad propia del día, las palabras jugando, la pausa y, si
 /// se quiere seguir, las preguntas, el diálogo y el repaso de siempre.
 ///
-/// Todo sale de [pasosDaEscena]: no se quita ninguna palabra, pregunta ni
-/// paso del diálogo (R-3569). Solo dejan de repetirse las pantallas de palabra
-/// que ya han salido como protagonistas o en la lista.
+/// De 2 a 6 todo sale de [pasosDaEscena] y, de 0 a 2, de [pasosDoProxecto]:
+/// no se quita ninguna palabra, pregunta ni paso del diálogo (R-3569). Solo
+/// dejan de repetirse las pantallas de palabra que ya han salido como
+/// protagonistas o en la lista.
 List<PasoLeccion> pasosDaGuia({
   required GuiaDias guia,
   required Leccion leccion,
-  required EscenaSemana escena,
+  // De 2 a 6 años, la escena de la semana. De 0 a 2, el proyecto del mes y la
+  // semana que toca, y además su escena: nada de lo que abría se quita.
+  EscenaSemana? escena,
+  Proxecto02? proxecto,
+  int semana = 1,
   required int dia,
   required AppLanguage lang,
   ExperimentoSteam? steam,
@@ -36,7 +43,7 @@ List<PasoLeccion> pasosDaGuia({
   String norm(String s) => s.trim().toLowerCase();
 
   List<PasoLeccion> daEscena(int? diaEscena) => pasosDaEscena(
-        escena,
+        escena!,
         lang,
         leccion: leccion,
         cupo: cupo,
@@ -44,29 +51,98 @@ List<PasoLeccion> pasosDaGuia({
       );
   bool ePalabra(PasoLeccion s) => s.peza?.tipo == 'palabra';
 
-  final base = daEscena(dia);
+  // De 0 a 2, las palabras de la semana con el cupo del niño, que nunca baja
+  // de dos.
+  final semanaDoProxecto = [
+    for (final w in proxecto?.daSemanaConCupo(
+          semana,
+          cupo == null || cupo <= 0 || cupo > 1 ? cupo : 2,
+        ) ??
+        const <PalabraProxecto>[])
+      PezaDaLeccion(
+        tipo: 'palabra',
+        en: w.en,
+        significado: w.significado,
+        lamina: w.lamina,
+        xesto: w.xesto,
+      ),
+  ];
+
+  final base = proxecto == null
+      ? daEscena(dia)
+      : pasosDoProxecto(proxecto, semana, lang,
+          cupo: cupo == null || cupo <= 0 || cupo > 1 ? cupo : 2);
 
   // La pantalla de cada palabra, con su gesto y su conexión: primero la de
   // este día y, si no, la de otro de la misma semana.
   final daPalabra = <String, PasoLeccion>{};
-  for (final s in [
-    ...base,
-    for (var i = 1; i <= 4; i++) ...daEscena(i),
-    ...daEscena(null),
-  ]) {
-    if (ePalabra(s)) daPalabra.putIfAbsent(norm(s.peza!.en), () => s);
+  if (proxecto == null) {
+    for (final s in [
+      ...base,
+      for (var i = 1; i <= 4; i++) ...daEscena(i),
+      ...daEscena(null),
+    ]) {
+      if (ePalabra(s)) daPalabra.putIfAbsent(norm(s.peza!.en), () => s);
+    }
   }
 
   final repaso = vuelven != null;
-  final protas = (vuelven ?? leccion.novas)
-      .where((p) => p.en.isNotEmpty)
-      .take(3)
-      .map((p) => daPalabra[norm(p.en)]?.peza ?? p)
-      .toList(growable: false);
+  PezaDaLeccion enEscena(PezaDaLeccion p) => daPalabra[norm(p.en)]?.peza ?? p;
+  final novas = [
+    for (final p in leccion.novas)
+      if (p.en.isNotEmpty) p,
+  ];
 
-  // Las palabras propias del día (de lunes a jueves).
+  // Las protagonistas de la semana. De 2 a 6, las primeras nuevas que están en
+  // las palabras de la semana, con lámina, gesto y conexión; si faltan, las
+  // del lunes de la escena y las de los demás días.
+  List<PezaDaLeccion> daSemana() {
+    if (proxecto != null) return semanaDoProxecto.take(3).toList();
+    final dentro = <String>{
+      for (var i = 1; i <= 4; i++)
+        for (final w in escena!.palabrasDelDia(i)) norm(w.en),
+    };
+    final out = <String, PezaDaLeccion>{};
+    for (final en in [
+      for (final p in novas)
+        if (dentro.contains(norm(p.en))) p.en,
+      for (var i = 1; i <= 4; i++)
+        for (final w in escena!.palabrasDelDia(i)) w.en,
+    ]) {
+      if (out.length == 3) break;
+      final s = daPalabra[norm(en)];
+      final p = s?.peza;
+      if (p?.lamina == null || p?.xesto == null || s?.conexion == null) {
+        continue;
+      }
+      out.putIfAbsent(norm(en), () => p!);
+    }
+    return out.values.toList(growable: false);
+  }
+
+  final protas = vuelven == null
+      ? daSemana()
+      : vuelven
+          .where((p) => p.en.isNotEmpty)
+          .take(3)
+          .map(enEscena)
+          .toList(growable: false);
+  final enProtas = {for (final p in protas) norm(p.en)};
+
+  // Las nuevas que iban delante y no son protagonistas no se pierden: van en
+  // la lista del lunes (R-3569).
+  final soltas = <PezaDaLeccion>[
+    if (proxecto == null && !repaso)
+      for (final p in novas.take(3))
+        if (!enProtas.contains(norm(p.en))) enEscena(p),
+  ];
+
+  // Las palabras propias del día: de lunes a jueves; de 0 a 2, las de la
+  // semana todos los días.
   final doDia = <PezaDaLeccion>[
-    if (dia <= 4)
+    if (proxecto != null)
+      ...semanaDoProxecto
+    else if (dia <= 4)
       for (final s in base)
         if (ePalabra(s)) s.peza!,
   ];
@@ -78,6 +154,60 @@ List<PasoLeccion> pasosDaGuia({
       : guia.materiais[ex.id]?.daSemana(numero).resolve(lang) ?? '';
   final necesitades =
       d.necesitades.resolve(lang).replaceAll('{materiais}', materiais);
+
+  // El martes, con la rutina de la familia. La capa de apoyo, y de 0 a 2
+  // todas, no traen una frase sino una palabra con su gesto.
+  final rutinas =
+      proxecto != null ? proxecto.capasDaSemana(semana) : escena!.capas;
+  final r = rutinas[capa]?.rutinas[rutina] ??
+      rutinas['nucleo']?.rutinas[rutina] ??
+      leccion.capas['nucleo']?.rutinas[rutina];
+  PezaDaLeccion? palabraDaRutina;
+  if (r != null && (proxecto != null || capa == 'apoio')) {
+    final k = norm(r.en);
+    if (proxecto != null) {
+      final w = proxecto.palabras.where((w) => norm(w.en) == k).firstOrNull;
+      if (w != null) {
+        palabraDaRutina = PezaDaLeccion(
+          tipo: 'palabra',
+          en: w.en,
+          significado: w.significado,
+          xesto: w.xesto,
+        );
+      }
+    } else {
+      final w = escena!.palabras.values.where((w) => norm(w.en) == k);
+      if (w.isNotEmpty) {
+        palabraDaRutina = PezaDaLeccion(
+          tipo: 'palabra',
+          en: w.first.en,
+          significado: w.first.significado,
+          xesto: daPalabra[k]?.peza?.xesto ?? w.first.xesto ?? r.xesto,
+        );
+      }
+    }
+  }
+  final soaPalabra = dia == 2 && palabraDaRutina != null;
+
+  // La frase de la rutina trae su traducción en `xesto`. Donde los datos traen
+  // ahí un gesto (sin punto final), la traducción es la de esa misma frase en
+  // las preguntas de la escena: nunca un gesto como significado.
+  LocalizedString? traducion() {
+    if (r == null) return null;
+    if (RegExp(r'[.!?]$').hasMatch(r.xesto.es.trim())) return r.xesto;
+    final k = norm(r.en);
+    for (final q in [
+      ...?escena?.cadena,
+      for (final d in escena?.dias ?? const <DiaEscena>[]) ...d.cadena,
+    ]) {
+      if (norm(q.en) == k) return q.significado;
+    }
+    for (final q in escena?.dialogo ?? const <PasoDialogo>[]) {
+      if (norm(q.en) == k) return q.significado;
+      if (norm(q.respuesta) == k) return q.respuestaSignificado;
+    }
+    return null;
+  }
 
   String minuscula(String s) {
     final t = s.trim().replaceFirst(RegExp(r'[.]$'), '');
@@ -105,7 +235,9 @@ List<PasoLeccion> pasosDaGuia({
     return [
       (
         titulo: x('fas_titulo'),
-        linas: linas([for (final l in d.fas) l.resolve(lang)]),
+        linas: linas([
+          for (final l in soaPalabra ? d.fasPalabra : d.fas) l.resolve(lang)
+        ]),
       ),
       (
         titulo: x('esperas_titulo'),
@@ -133,18 +265,21 @@ List<PasoLeccion> pasosDaGuia({
       que: repaso
           ? [
               x('que_repaso'),
-              if (escena.steam case final s?) 'STEAM: ${s.resolve(lang)}',
+              if (proxecto?.steam ?? escena?.steam case final s?)
+                'STEAM: ${s.resolve(lang)}',
             ].join('\n\n')
-          : d.que.resolve(lang).replaceAll('{neno}', nome ?? x('neno')),
+          : ((soaPalabra ? d.quePalabra : null) ?? d.que)
+              .resolve(lang)
+              .replaceAll('{neno}', nome ?? x('neno')),
       para: d.para.resolve(lang),
       necesitades: necesitades,
       minutos: x('minutos').replaceAll('{n}', '${d.minutos}'),
       protagonistas: protas,
-      vosasTres: x('vosas_tres'),
+      vosasTres: x(protas.length < 3 ? 'vosas_poucas' : 'vosas_tres'),
       etiquetaQue: x('que_facedes'),
       etiquetaPara: x('para_que'),
       etiquetaNecesitades: x('que_necesitades'),
-      fio: dia == 1 ? x('fio') : null,
+      fio: dia == 1 ? x(protas.length < 3 ? 'fio_poucas' : 'fio') : null,
       aberto: pasado ? x('aberto') : null,
     ),
   );
@@ -171,22 +306,31 @@ List<PasoLeccion> pasosDaGuia({
             minuscula((p.significado?.resolve(lang) ?? '').split(',').first),
       };
       actividade.add(propio(
-        ActividadeDaGuia(palabra: p, blocos: blocos(ocos)),
+        ActividadeDaGuia(
+          palabra: p,
+          conexion: daPalabra[norm(p.en)]?.conexion,
+          blocos: blocos(ocos),
+        ),
         '${d.verbo.resolve(lang)}, ${i + 1} de ${protas.length}',
       ));
     }
   } else if (dia == 2) {
-    final r = escena.capas[capa]?.rutinas[rutina] ??
-        escena.capas['nucleo']?.rutinas[rutina] ??
-        leccion.capas['nucleo']?.rutinas[rutina];
-    final momento =
-        (guia.momentos[rutina] ?? guia.momentos['bano'])!.resolve(lang);
+    final chave = guia.momentos.containsKey(rutina) ? rutina : 'bano';
+    final momento = guia.momentos[chave]!.resolve(lang);
     actividade.add(propio(ActividadeDaGuia(
       momento: momento,
-      frase: r == null
-          ? frase(1)
-          : PezaDaLeccion(tipo: 'frase', en: r.en, significado: r.xesto),
-      blocos: blocos({'momento': momento}),
+      // El recuadro del escudo, con el cuidado propio de ese momento.
+      seguridade:
+          '${x('con_coidado')}: ${guia.coidadoMomentos[chave]!.resolve(lang)}',
+      frase: palabraDaRutina ??
+          (r == null
+              ? frase(1)
+              : PezaDaLeccion(
+                  tipo: 'frase', en: r.en, significado: traducion())),
+      blocos: blocos({
+        'momento': momento,
+        'xesto': minuscula(palabraDaRutina?.xesto?.resolve(lang) ?? ''),
+      }),
     )));
   } else if (dia == 3 || dia == 4) {
     // La semana 4 se repite el experimento entero.
@@ -215,7 +359,7 @@ List<PasoLeccion> pasosDaGuia({
       conto: conto,
       abrirConto: conto == null ? null : x('abrir_conto'),
       senConto: conto == null ? x('sen_conto') : null,
-      blocos: blocos(const {}),
+      blocos: blocos({'neno': nome ?? x('neno')}),
     )));
     if (abrirConto != null && conto != null) {
       final a = actividade.removeLast();
@@ -224,27 +368,37 @@ List<PasoLeccion> pasosDaGuia({
     }
   }
 
-  final enProtas = {for (final p in protas) norm(p.en)};
+  final semProtas = [
+    for (final p in doDia)
+      if (!enProtas.contains(norm(p.en))) p,
+  ];
   final naLista = repaso
       ? vuelven
-      : switch (dia) {
-          1 => [
-              for (final p in doDia)
-                if (!enProtas.contains(norm(p.en))) p,
-            ],
-          5 => protas,
-          7 => const <PezaDaLeccion>[],
-          _ => doDia,
-        };
+      : proxecto != null
+          // De 0 a 2, todas las de la semana menos las que ese día ya han
+          // tenido su pantalla.
+          ? (dia == 1 || dia == 7 ? semProtas : doDia)
+          : switch (dia) {
+              1 => <PezaDaLeccion>[
+                  ...semProtas,
+                  for (final p in soltas)
+                    if (!semProtas.any((q) => norm(q.en) == norm(p.en))) p,
+                ],
+              5 => protas,
+              7 => const <PezaDaLeccion>[],
+              _ => doDia,
+            };
   final lista = naLista.isEmpty
       ? null
       : PasoLeccion(
           titulo: x(!repaso && dia == 1
               ? 'e_estas'
-              : !repaso && dia == 5
+              : !repaso && dia == 5 && proxecto == null
                   ? 'vosas_tres'
                   : 'palabras_hoxe'),
-          texto: x('toca_fila'),
+          texto: naLista.any((p) => daPalabra[norm(p.en)]?.conexion != null)
+              ? x('toca_fila')
+              : '',
           lista: [
             for (final p in naLista)
               (peza: p, conexion: daPalabra[norm(p.en)]?.conexion),
@@ -261,15 +415,24 @@ List<PasoLeccion> pasosDaGuia({
     boton: x('seguir'),
     rematar: x('rematar'),
   ));
-  // El domingo termina aquí.
-  if (dia == 7) return pasos;
+  // De 2 a 6 el domingo termina aquí. De 0 a 2, cada día sigue con lo suyo.
+  if (dia == 7 && proxecto == null) return pasos;
 
-  // Lo de siempre, en su orden, menos la portada y las palabras ya vistas.
+  // Lo de siempre, en su orden, menos la portada y las palabras ya vistas. De
+  // 0 a 2, lo de la escena de la semana y después la canción y la rima.
   final vistas = {
-    ...enProtas.where((_) => dia == 1 || dia == 5),
+    ...enProtas.where((_) => dia == 1 || dia == 5 || dia == 7),
     for (final p in naLista) norm(p.en),
   };
-  for (final s in base.skip(1)) {
+  // La escena abre con su portada; el proyecto, ya con su primera palabra.
+  for (final s in [
+    if (proxecto == null)
+      ...base.skip(1)
+    else ...[
+      if (escena != null) ...daEscena(dia).skip(1),
+      ...base,
+    ],
+  ]) {
     if (ePalabra(s)) {
       if (vistas.contains(norm(s.peza!.en))) continue;
       pasos.add(PasoLeccion(

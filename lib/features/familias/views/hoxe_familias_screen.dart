@@ -744,12 +744,16 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                   _toca.dia.mesCalendario,
                   _toca.dia.semana,
                 );
-                // O-20261228-1: en 4 a 5 años, cada día tiene su guía y el
-                // domingo, su nodo.
-                final guia =
-                    cursosConGuia.contains(widget.cursoId) && escenaHoxe != null
-                        ? GuiaDias.lido
-                        : null;
+                // O-20261228-1 y 2: cada día tiene su guía y el domingo, su
+                // nodo. De 0 a 2 sale del proyecto del mes; el resto, de la
+                // escena de la semana.
+                final proxectoHoxe = widget.cursoId == 'curso_0_2'
+                    ? Proxectos02.lidos?.doMes(_toca.dia.mesCalendario)
+                    : null;
+                final guia = cursosConGuia.contains(widget.cursoId) &&
+                        (escenaHoxe != null || proxectoHoxe != null)
+                    ? GuiaDias.lido?.para(widget.cursoId)
+                    : null;
                 final dias =
                     guia == null ? const [1, 2, 3, 4, 5] : GuiaDias.orde;
                 final actual = _toca.prevista
@@ -795,7 +799,13 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                           : pasosDaGuia(
                               guia: guia,
                               leccion: lec,
-                              escena: escenaHoxe!,
+                              escena:
+                                  EscenasRepositorio.sync(widget.cursoId)?.da(
+                                _toca.dia.mesCalendario,
+                                _toca.dia.semana,
+                              ),
+                              proxecto: proxectoHoxe,
+                              semana: _toca.dia.semana,
                               dia: dias[i],
                               lang: lang,
                               steam: SteamDoMes.lido?.para(
@@ -1008,6 +1018,10 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                                 dias[actual],
                                 lang,
                                 lec,
+                                // De 0 a 2, o en apoyo, el martes suena una
+                                // palabra y no una frase.
+                                soaPalabra: proxectoHoxe != null ||
+                                    ax?.capa.name == 'apoio',
                                 // «Hoy» solo cuando es el día de verdad.
                                 eHoxe: !_toca.prevista &&
                                     agora.weekday == dias[actual],
@@ -1321,6 +1335,7 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
     AppLanguage lang,
     Leccion lec, {
     required bool eHoxe,
+    required bool soaPalabra,
   }) {
     final d = guia.dias[dia]!;
     final nome = d.nome.resolve(lang);
@@ -1338,12 +1353,16 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
               .replaceAll('{dia}', nome.toLowerCase())
               .replaceAll('{verbo}', verbo)
           : '$nome: $verbo',
-      d.que.resolve(lang).replaceAll(
-            '{neno}',
-            CrianzaDaCasa.maybeOf(context)?.store.activa?.nome ??
-                guia.texto('neno', lang),
-          ),
-      guia.texto('minutos', lang).replaceAll('{n}', '${d.minutos}'),
+      // Qué y cuánto, seguidos: una línea menos y Aprender jugando se ve al
+      // abrir (O-20261226-5).
+      [
+        ((soaPalabra ? d.quePalabra : null) ?? d.que).resolve(lang).replaceAll(
+              '{neno}',
+              CrianzaDaCasa.maybeOf(context)?.store.activa?.nome ??
+                  guia.texto('neno', lang),
+            ),
+        '${guia.texto('minutos', lang).replaceAll('{n}', '${d.minutos}')}.',
+      ].join(' '),
       if (falta.isNotEmpty) '${guia.texto('que_necesitades', lang)}: $falta',
     ];
   }
@@ -3213,8 +3232,9 @@ class _RetoIrmansCard extends StatefulWidget {
 }
 
 class _RetoIrmansCardState extends State<_RetoIrmansCard> {
-  Observacion _obsMenor = Observacion.entende;
-  Observacion _obsMaior = Observacion.di;
+  // Nada premarcado: solo se apunta lo que la persona adulta toque.
+  Observacion? _obsMenor;
+  Observacion? _obsMaior;
 
   (String, String?) _palabraDoMaior() {
     if (widget.maior.curso == widget.peza.cursoMaior) {
@@ -3256,7 +3276,7 @@ class _RetoIrmansCardState extends State<_RetoIrmansCard> {
     String nome,
     String curso,
     String palabra,
-    Observacion actual,
+    Observacion? actual,
     ValueChanged<Observacion> onSelect,
     String prefixo,
   ) {

@@ -95,7 +95,7 @@ RUTA = {
             ("Make a big pile!", "Fai un montón grande!", "¡Haz un montón grande!"),
         ]),
         12: (4, [
-            ("Drop the nut!", "Solta a noz!", "¡Suelta la nuez!"),
+            ("A stone drops.", "Cae unha pedra.", "Cae una piedra."),
             ("Listen to the pan!", "Escoita a tixola!", "¡Escucha la sartén!"),
             ("Tap with a spoon.", "Peta cunha culler.", "Golpea con una cuchara."),
             ("Hear that soft sound!", "Oes ese son suave?", "¡Oye ese sonido suave!"),
@@ -367,7 +367,7 @@ STEAM_EN = {
                   3: "bubble soap water bath blow pop", 4: "towel hands soap rub bath bubbles soft dry",
                   5: "shadow light torch dog teddy run sleep", 6: "ball box cushion roll stop push down morning night"},
     "curso_2_3": {9: "boat stone water float sink splash bath", 10: "boat blow wind water move far softly",
-                  11: "stone leaf big small pile walk", 12: "nut leaf pan spoon drop sound listen hear",
+                  11: "stone leaf big small pile walk", 12: "stone leaf pan spoon drop sound listen hear",
                   1: "bread hard soft squeeze knock yesterday", 2: "apple star seeds cut inside fruit",
                   3: "hands water soap towel wash first clean", 4: "towel wet heavy light lift dry",
                   5: "run walk fast slow cat dog sleep stop box", 6: "box light stars ceiling holes room torch"},

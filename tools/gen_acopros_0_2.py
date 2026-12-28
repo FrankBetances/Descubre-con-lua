@@ -59,11 +59,11 @@ NUCLEO_60 = [
 
     # Mes 10 · A música da auga / La música del agua
     (10, "sustantivos", "Spoon", "Culler", "Cuchara", "Suxeita a culler de madeira diante dos ollos.", "Sujeta la cuchara de madera delante de los ojos.", "a baqueta para soar vasos en «A música da auga»", "la baqueta para sonar vasos en «La música del agua»"),
-    (10, "sustantivos", "Hand", "Man", "Mano", "Ensina a palma aberta antes de petar.", "Enseña la palma abierta antes de golpear.", "a man que abanea a botella en «A música da auga»", "la mano que agita la botella en «La música del agua»"),
+    (10, "sustantivos", "Hand", "Man", "Mano", "Ensina a palma aberta.", "Enseña la palma abierta.", "a man que abanea a botella en «A música da auga»", "la mano que agita la botella en «La música del agua»"),
     (10, "adxectivos", "Loud", "Forte", "Fuerte", "Abre os brazos cando a botella chea soa forte.", "Abre los brazos cuando la botella llena suena fuerte.", "o son forte ao abanear en «A música da auga»", "el sonido fuerte al agitar en «La música del agua»"),
     (10, "adxectivos", "Quiet", "Quedo", "Suave", "Pon o dedo nos beizos cando o vaso case non soa.", "Pon el dedo en los labios cuando el vaso suena suave.", "a calma entre gotas de «A música da auga»", "la calma entre gotas de «La música del agua»"),
     (10, "onomatopeias", "Tap, spoon!", "Tin, culler!", "¡Tin, cuchara!", "Dá un toque suave no bordo do vaso coa culler.", "Da un toque suave en el borde del vaso con la cuchara.", "o toque acústico do cristal en «A música da auga»", "el toque acústico del cristal en «La música del agua»"),
-    (10, "rutinas", "Bath time", "Hora do baño", "Hora del baño", "Sinala a bañeira antes de xogar cos vasos.", "Señala la bañera antes de jugar con los vasos.", "o momento cotián onde escoitar «A música da auga»", "el momento cotidiano donde escuchar «La música del agua»"),
+    (10, "rutinas", "Bath time", "Hora do baño", "Hora del baño", "Sinala a bañeira.", "Señala la bañera.", "o momento cotián onde escoitar «A música da auga»", "el momento cotidiano donde escuchar «La música del agua»"),
 
     # Mes 11 · A folla baila, a pedra cae / La hoja baila, la piedra cae
     (11, "sustantivos", "Leaf", "Folla", "Hoja", "Sostén a folla seca pola punta e déixaa planear.", "Sostén la hoja seca por la punta y déjala planear.", "a folla lixeira que planea en «A folla baila, a pedra cae»", "la hoja ligera que planea en «La hoja baila, la piedra cae»"),
@@ -74,7 +74,7 @@ NUCLEO_60 = [
     (11, "series", "Up, down, up", "Arriba, abaixo, arriba", "Arriba, abajo, arriba", "Leva a man arriba, solta abaixo e volve subir.", "Lleva la mano arriba, suelta abajo y vuelve a subir.", "a traxectoria da caída en «A folla baila, a pedra cae»", "la trayectoria de la caída en «La hoja baila, la piedra cae»"),
 
     # Mes 12 · Follas ao trasluz / Hojas a contraluz
-    (12, "sustantivos", "Eye", "Ollo", "Ojo", "Sinala o teu ollo antes de mirar pola folla á luz.", "Señala tu ojo antes de mirar la hoja a la luz.", "a observación visual de «Follas ao trasluz»", "la observación visual de «Hojas a contraluz»"),
+    (12, "sustantivos", "Eye", "Ollo", "Ojo", "Sinala o teu ollo.", "Señala tu ojo.", "a observación visual de «Follas ao trasluz»", "la observación visual de «Hojas a contraluz»"),
     (12, "sustantivos", "Bird", "Paxaro", "Pájaro", "Fai voar a sombra dun paxaro coas mans diante da luz.", "Haz volar la sombra de un pájaro ante la luz.", "a silueta proxectada en «Follas ao trasluz»", "la silueta proyectada en «Hojas a contraluz»"),
     (12, "onomatopeias", "Tick-tock, clock!", "Tic-tac, reloxo!", "¡Tic-tac, reloj!", "Move o dedo coma o péndulo mentres miras a luz.", "Mueve el dedo como péndulo mientras miras la luz.", "o ritmo tranquilo mirando os nervios en «Follas ao trasluz»", "el ritmo tranquilo mirando los nervios en «Hojas a contraluz»"),
     (12, "rutinas", "Night night", "Boas noites", "Buenas noches", "Apaga a lanterna suavemente ao acabar a proxección.", "Apaga la linterna suavemente al terminar la proyección.", "o peche escuro tras alumear «Follas ao trasluz»", "el cierre oscuro tras iluminar «Hojas a contraluz»"),
@@ -126,7 +126,7 @@ NUCLEO_60 = [
     (6, "sustantivos", "Belly", "Barriga", "Barriga", "Toca a túa barriga rodando devagar polo coxín.", "Toca tu barriga rodando despacio por el cojín.", "o xiro corporal imitando «Rodar ou non rodar»", "el giro corporal imitando «Rodar o no rodar»"),
     (6, "sustantivos", "Foot", "Pé", "Pie", "Para a pelota que roda tocándoa co pé.", "Para la pelota que rueda tocándola con el pie.", "o freo suave no chan en «Rodar ou non rodar»", "el freno suave en el suelo en «Rodar o no rodar»"),
     (6, "onomatopeias", "Baa, lamb!", "Bee, año!", "¡Bee, ovejita!", "Pousa o año na rampa e comproba que non roda.", "Posa la ovejita en la rampa y comprueba que no rueda.", "o peluche que queda quieto en «Rodar ou non rodar»", "el peluche que queda quieto en «Rodar o no rodar»"),
-    (6, "series", "One, two, three", "Un, dous, tres", "Uno, dos, tres", "Marca tres dedos antes de soltar a pelota.", "Marca tres dedos antes de soltar la pelota.", "a conta previa ao lanzamento en «Rodar ou non rodar»", "la cuenta previa al lanzamiento en «Rodar o no rodar»"),
+    (6, "series", "One, two, three", "Un, dous, tres", "Uno, dos, tres", "Marca tres dedos.", "Marca tres dedos.", "a conta previa ao lanzamento en «Rodar ou non rodar»", "la cuenta previa al lanzamiento en «Rodar o no rodar»"),
     (6, "series", "Stop and go", "Para e vai", "Para y ve", "Frea a pelota coa palma e logo empurra de novo.", "Frena la pelota con la palma y luego empuja otra vez.", "o control de movemento de «Rodar ou non rodar»", "el control de movimiento de «Rodar o no rodar»"),
 ]
 

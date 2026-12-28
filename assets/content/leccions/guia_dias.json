@@ -1,5 +1,5 @@
 {
- "_doc": "O-20261228-1: a guía de cada día en casa, só curso_4_5. Texto aprobado en docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3.",
+ "_doc": "O-20261228-1 e O-20261228-2: a guía de cada día en casa, nas cinco idades. dias é a base; porCurso.<curso> leva só o que cambia nesa idade. Texto aprobado en docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3.",
  "dias": {
   "1": {
    "nome": {
@@ -94,8 +94,8 @@
      "es": "{momento}, toca el altavoz."
     },
     {
-     "gl": "Di a frase con alegría e fai o que di.",
-     "es": "Di la frase con alegría y haz lo que dice."
+     "gl": "Di a frase con alegría e acompáñaa coas mans.",
+     "es": "Di la frase con alegría y acompáñala con las manos."
     },
     {
      "gl": "Pregunta Facémolo xuntos? e agarda cinco segundos.",
@@ -128,6 +128,24 @@
     {
      "gl": "Se só mira, seguide co voso e outro día máis.",
      "es": "Si solo mira, seguid con lo vuestro y otro día más."
+    }
+   ],
+   "quePalabra": {
+    "gl": "Unha palabra nun momento da casa.",
+    "es": "Una palabra en un momento de casa."
+   },
+   "fasPalabra": [
+    {
+     "gl": "{momento}, toca o altofalante.",
+     "es": "{momento}, toca el altavoz."
+    },
+    {
+     "gl": "Di a palabra con alegría e fai o xesto: {xesto}.",
+     "es": "Di la palabra con alegría y haz el gesto: {xesto}."
+    },
+    {
+     "gl": "Pregunta Facémolo xuntos? e agarda cinco segundos.",
+     "es": "Pregunta ¿Lo hacemos juntos? y espera cinco segundos."
     }
    ]
   },
@@ -410,6 +428,32 @@
    "es": "En el parque, al aire libre"
   }
  },
+ "coidadoMomentos": {
+  "bano": {
+   "gl": "Sen poñerse de pé: os xestos, só coas mans. Ti ao lado todo o rato.",
+   "es": "Sin ponerse de pie: los gestos, solo con las manos. Tú al lado todo el rato."
+  },
+  "comida": {
+   "gl": "Coa boca baleira e sen erguerse: os xestos, só coas mans.",
+   "es": "Con la boca vacía y sin levantarse: los gestos, solo con las manos."
+  },
+  "coche": {
+   "gl": "Co cinto sempre posto: os xestos, só coas mans. Quen conduce non toca o móbil.",
+   "es": "Con el cinturón siempre puesto: los gestos, solo con las manos. Quien conduce no toca el móvil."
+  },
+  "vestirse": {
+   "gl": "Sen saltar coa roupa a medio poñer. No cambiador, unha man sempre enriba.",
+   "es": "Sin saltar con la ropa a medio poner. En el cambiador, una mano siempre encima."
+  },
+  "durmir": {
+   "gl": "Sen saltar na cama: os xestos, pequenos e só coas mans.",
+   "es": "Sin saltar en la cama: los gestos, pequeños y solo con las manos."
+  },
+  "parque": {
+   "gl": "Lonxe da estrada e sen nada co que tropezar.",
+   "es": "Lejos de la carretera y sin nada con lo que tropezar."
+  }
+ },
  "materiaisCasa": {
   "STEAM-4_5-09": {
    "enteiro": {
@@ -610,6 +654,806 @@
      "es": "Una camiseta, un chubasquero y unas gotas de agua."
     }
    ]
+  },
+  "STEAM-0_2-09": {
+   "enteiro": {
+    "gl": "A bañeira ou o lavabo cun pouco de auga morna, unha esponxa grande e unha toalla.",
+    "es": "La bañera o el lavabo con un poco de agua templada, una esponja grande y una toalla."
+   },
+   "semanas": [
+    {
+     "gl": "A bañeira ou o lavabo cun pouco de auga morna e unha esponxa grande.",
+     "es": "La bañera o el lavabo con un poco de agua templada y una esponja grande."
+    },
+    {
+     "gl": "A esponxa grande e un pouco de auga morna.",
+     "es": "La esponja grande y un poco de agua templada."
+    },
+    {
+     "gl": "A esponxa mollada e unha toalla seca.",
+     "es": "La esponja mojada y una toalla seca."
+    }
+   ]
+  },
+  "STEAM-0_2-10": {
+   "enteiro": {
+    "gl": "Dous vasos de plástico, unha botella de plástico ben pechada con auga e a billa.",
+    "es": "Dos vasos de plástico, una botella de plástico bien cerrada con agua y el grifo."
+   },
+   "semanas": [
+    {
+     "gl": "Dous vasos de plástico e un pouco de auga morna.",
+     "es": "Dos vasos de plástico y un poco de agua templada."
+    },
+    {
+     "gl": "Unha botella de plástico con auga e o tapón ben pechado.",
+     "es": "Una botella de plástico con agua y el tapón bien cerrado."
+    },
+    {
+     "gl": "A billa do lavabo e un vaso de plástico.",
+     "es": "El grifo del lavabo y un vaso de plástico."
+    }
+   ]
+  },
+  "STEAM-0_2-11": {
+   "enteiro": {
+    "gl": "Follas secas grandes e unha pedra lisa de máis de cinco centímetros, que non caiba na boca.",
+    "es": "Hojas secas grandes y una piedra lisa de más de cinco centímetros, que no quepa en la boca."
+   },
+   "semanas": [
+    {
+     "gl": "Un paseo polo parque e unha cesta.",
+     "es": "Un paseo por el parque y una cesta."
+    },
+    {
+     "gl": "Unha folla grande e a pedra, que a soltas ti.",
+     "es": "Una hoja grande y la piedra, que la sueltas tú."
+    },
+    {
+     "gl": "A folla e a pedra, que a soltas ti desde moi baixo.",
+     "es": "La hoja y la piedra, que la sueltas tú desde muy bajo."
+    }
+   ]
+  },
+  "STEAM-0_2-12": {
+   "enteiro": {
+    "gl": "Unha folla de árbore, unha fiestra con luz e unha lanterna, sempre na túa man.",
+    "es": "Una hoja de árbol, una ventana con luz y una linterna, siempre en tu mano."
+   },
+   "semanas": [
+    {
+     "gl": "Unha folla de árbore e unha fiestra con luz.",
+     "es": "Una hoja de árbol y una ventana con luz."
+    },
+    {
+     "gl": "Unha lanterna, sempre na túa man, e unha parede clara.",
+     "es": "Una linterna, siempre en tu mano, y una pared clara."
+    },
+    {
+     "gl": "A lanterna, na túa man, e a parede.",
+     "es": "La linterna, en tu mano, y la pared."
+    }
+   ]
+  },
+  "STEAM-0_2-01": {
+   "enteiro": {
+    "gl": "Mazás enteiras, pan, dous recipientes, un pano e un anaco brando de mazá asada.",
+    "es": "Manzanas enteras, pan, dos recipientes, un paño y un trozo blando de manzana asada."
+   },
+   "semanas": [
+    {
+     "gl": "Mazás enteiras e grandes e un pan enteiro.",
+     "es": "Manzanas enteras y grandes y un pan entero."
+    },
+    {
+     "gl": "As mazás, o pan e dous recipientes.",
+     "es": "Las manzanas, el pan y dos recipientes."
+    },
+    {
+     "gl": "Unha mazá, un pano e, para probar, mazá asada branda, se non hai alerxias.",
+     "es": "Una manzana, un paño y, para probar, manzana asada blanda, si no hay alergias."
+    }
+   ]
+  },
+  "STEAM-0_2-02": {
+   "enteiro": {
+    "gl": "Unha mazá da neveira e un pouco de pan morno. Para probar, mazá asada ou relada, se non hai alerxias.",
+    "es": "Una manzana de la nevera y un poco de pan templado. Para probar, manzana asada o rallada, si no hay alergias."
+   },
+   "semanas": [
+    {
+     "gl": "Unha mazá da neveira e un pouco de pan morno, que probas ti antes coa man.",
+     "es": "Una manzana de la nevera y un poco de pan templado, que pruebas tú antes con la mano."
+    },
+    {
+     "gl": "A mazá fría e o pan morno.",
+     "es": "La manzana fría y el pan templado."
+    },
+    {
+     "gl": "Mazá asada ou relada e miga branda de pan, se non hai alerxias.",
+     "es": "Manzana asada o rallada y miga blanda de pan, si no hay alergias."
+    }
+   ]
+  },
+  "STEAM-0_2-03": {
+   "enteiro": {
+    "gl": "Xabón suave e un pouco de auga. Ti fas as burbullas.",
+    "es": "Jabón suave y un poco de agua. Las burbujas las haces tú."
+   },
+   "semanas": [
+    {
+     "gl": "Xabón suave das mans e un pouco de auga.",
+     "es": "Jabón suave de manos y un poco de agua."
+    },
+    {
+     "gl": "O xabón e a auga. Sopras ti.",
+     "es": "El jabón y el agua. Soplas tú."
+    },
+    {
+     "gl": "O xabón e a auga. Lonxe da súa cara.",
+     "es": "El jabón y el agua. Lejos de su cara."
+    }
+   ]
+  },
+  "STEAM-0_2-04": {
+   "enteiro": {
+    "gl": "Unha pastilla grande de xabón suave, auga morna e unha toalla.",
+    "es": "Una pastilla grande de jabón suave, agua templada y una toalla."
+   },
+   "semanas": [
+    {
+     "gl": "Unha pastilla grande de xabón suave e auga morna.",
+     "es": "Una pastilla grande de jabón suave y agua templada."
+    },
+    {
+     "gl": "Unha toalla suave.",
+     "es": "Una toalla suave."
+    },
+    {
+     "gl": "O xabón e a toalla.",
+     "es": "El jabón y la toalla."
+    }
+   ]
+  },
+  "STEAM-0_2-05": {
+   "enteiro": {
+    "gl": "Unha lanterna, sempre na túa man, un peluche grande e unha parede clara.",
+    "es": "Una linterna, siempre en tu mano, un peluche grande y una pared clara."
+   },
+   "semanas": [
+    {
+     "gl": "Unha lanterna, na túa man, un peluche grande e unha parede clara.",
+     "es": "Una linterna, en tu mano, un peluche grande y una pared clara."
+    },
+    {
+     "gl": "A lanterna, na túa man, e o peluche.",
+     "es": "La linterna, en tu mano, y el peluche."
+    },
+    {
+     "gl": "A lanterna, na túa man, e o peluche.",
+     "es": "La linterna, en tu mano, y el peluche."
+    }
+   ]
+  },
+  "STEAM-0_2-06": {
+   "enteiro": {
+    "gl": "Un coxín, unha pelota grande, unha caixa de cereais pechada e unha caixa grande.",
+    "es": "Un cojín, una pelota grande, una caja de cereales cerrada y una caja grande."
+   },
+   "semanas": [
+    {
+     "gl": "Un coxín inclinado e unha pelota grande, que non caiba na boca.",
+     "es": "Un cojín inclinado y una pelota grande, que no quepa en la boca."
+    },
+    {
+     "gl": "O coxín e unha caixa de cereais pechada.",
+     "es": "El cojín y una caja de cereales cerrada."
+    },
+    {
+     "gl": "A pelota grande e unha caixa grande.",
+     "es": "La pelota grande y una caja grande."
+    }
+   ]
+  },
+  "STEAM-2_3-09": {
+   "enteiro": {
+    "gl": "A bañeira con pouca auga e cousas grandes que non se estragan ao mollarse.",
+    "es": "La bañera con poca agua y cosas grandes que no se estropean al mojarse."
+   },
+   "semanas": [
+    {
+     "gl": "A bañeira con pouca auga e cousas grandes, que non caiban na boca.",
+     "es": "La bañera con poca agua y cosas grandes, que no quepan en la boca."
+    },
+    {
+     "gl": "A bañeira con pouca auga e as cousas que xuntastes.",
+     "es": "La bañera con poca agua y las cosas que juntasteis."
+    },
+    {
+     "gl": "As mesmas cousas e dous sitios para separalas.",
+     "es": "Las mismas cosas y dos sitios para separarlas."
+    }
+   ]
+  },
+  "STEAM-2_3-10": {
+   "enteiro": {
+    "gl": "A bañeira con pouca auga e un barco de papel ou unha tapa grande.",
+    "es": "La bañera con poca agua y un barco de papel o una tapa grande."
+   },
+   "semanas": [
+    {
+     "gl": "A bañeira con pouca auga e un barco de papel ou unha tapa grande.",
+     "es": "La bañera con poca agua y un barco de papel o una tapa grande."
+    },
+    {
+     "gl": "O barco e pouca auga.",
+     "es": "El barco y poca agua."
+    },
+    {
+     "gl": "O barco e pouca auga.",
+     "es": "El barco y poca agua."
+    }
+   ]
+  },
+  "STEAM-2_3-11": {
+   "enteiro": {
+    "gl": "Pedras de máis de cinco centímetros, follas e unha caixa de zapatos con dous buratos que cortas ti antes.",
+    "es": "Piedras de más de cinco centímetros, hojas y una caja de zapatos con dos agujeros que cortas tú antes."
+   },
+   "semanas": [
+    {
+     "gl": "Un paseo e unha bolsa para follas e pedras grandes, que non caiban na boca.",
+     "es": "Un paseo y una bolsa para hojas y piedras grandes, que no quepan en la boca."
+    },
+    {
+     "gl": "As pedras e as follas do paseo.",
+     "es": "Las piedras y las hojas del paseo."
+    },
+    {
+     "gl": "Unha caixa de zapatos con dous buratos que cortas ti antes, as follas e as pedras.",
+     "es": "Una caja de zapatos con dos agujeros que cortas tú antes, las hojas y las piedras."
+    }
+   ]
+  },
+  "STEAM-2_3-12": {
+   "enteiro": {
+    "gl": "Unha tixola vella, unha culler de pau, unha folla seca e unha pedra grande, de máis de cinco centímetros.",
+    "es": "Una sartén vieja, una cuchara de palo, una hoja seca y una piedra grande, de más de cinco centímetros."
+   },
+   "semanas": [
+    {
+     "gl": "Unha tixola vella, fría, e unha culler de pau.",
+     "es": "Una sartén vieja, fría, y una cuchara de palo."
+    },
+    {
+     "gl": "A tixola, unha folla seca e unha pedra grande, de máis de cinco centímetros.",
+     "es": "La sartén, una hoja seca y una piedra grande, de más de cinco centímetros."
+    },
+    {
+     "gl": "A tixola, a culler e o que soltastes enriba.",
+     "es": "La sartén, la cuchara y lo que soltasteis encima."
+    }
+   ]
+  },
+  "STEAM-2_3-01": {
+   "enteiro": {
+    "gl": "Un anaco de pan de onte e outro de hoxe.",
+    "es": "Un trozo de pan de ayer y otro de hoy."
+   },
+   "semanas": [
+    {
+     "gl": "Un anaco de pan para gardar ata mañá.",
+     "es": "Un trozo de pan para guardar hasta mañana."
+    },
+    {
+     "gl": "O pan de onte, só para tocar, e pan de hoxe.",
+     "es": "El pan de ayer, solo para tocar, y pan de hoy."
+    },
+    {
+     "gl": "O pan de onte, só para tocar, e pan de hoxe.",
+     "es": "El pan de ayer, solo para tocar, y pan de hoy."
+    }
+   ]
+  },
+  "STEAM-2_3-02": {
+   "enteiro": {
+    "gl": "Unha mazá que cortas ti antes en horizontal, e outra froita.",
+    "es": "Una manzana que cortas tú antes en horizontal, y otra fruta."
+   },
+   "semanas": [
+    {
+     "gl": "Unha mazá, que cortas ti antes.",
+     "es": "Una manzana, que cortas tú antes."
+    },
+    {
+     "gl": "A mazá coas dúas metades xuntas.",
+     "es": "La manzana con las dos mitades juntas."
+    },
+    {
+     "gl": "A mazá sen sementes, en láminas finas, e outra froita.",
+     "es": "La manzana sin semillas, en láminas finas, y otra fruta."
+    }
+   ]
+  },
+  "STEAM-2_3-03": {
+   "enteiro": {
+    "gl": "O lavabo, auga morna, xabón suave e unha toalla.",
+    "es": "El lavabo, agua templada, jabón suave y una toalla."
+   },
+   "semanas": [
+    {
+     "gl": "O lavabo, auga morna, xabón suave e unha toalla.",
+     "es": "El lavabo, agua templada, jabón suave y una toalla."
+    },
+    {
+     "gl": "Xabón suave e auga morna.",
+     "es": "Jabón suave y agua templada."
+    },
+    {
+     "gl": "O lavabo, o xabón e a toalla.",
+     "es": "El lavabo, el jabón y la toalla."
+    }
+   ]
+  },
+  "STEAM-2_3-04": {
+   "enteiro": {
+    "gl": "Dúas toallas pequenas iguais e o lavabo cun pouco de auga.",
+    "es": "Dos toallas pequeñas iguales y el lavabo con un poco de agua."
+   },
+   "semanas": [
+    {
+     "gl": "Dúas toallas pequenas iguais, unha mollada e outra seca.",
+     "es": "Dos toallas pequeñas iguales, una mojada y otra seca."
+    },
+    {
+     "gl": "A toalla mollada e a toalla seca.",
+     "es": "La toalla mojada y la toalla seca."
+    },
+    {
+     "gl": "A toalla mollada e o lavabo.",
+     "es": "La toalla mojada y el lavabo."
+    }
+   ]
+  },
+  "STEAM-2_3-05": {
+   "enteiro": {
+    "gl": "Unha caixa de cartón, sitio para correr e o sofá.",
+    "es": "Una caja de cartón, sitio para correr y el sofá."
+   },
+   "semanas": [
+    {
+     "gl": "Unha caixa de cartón e a túa man.",
+     "es": "Una caja de cartón y tu mano."
+    },
+    {
+     "gl": "A caixa e sitio despexado para correr.",
+     "es": "La caja y sitio despejado para correr."
+    },
+    {
+     "gl": "A caixa e o sofá.",
+     "es": "La caja y el sofá."
+    }
+   ]
+  },
+  "STEAM-2_3-06": {
+   "enteiro": {
+    "gl": "Unha caixa de zapatos con buratos que fas ti antes e unha lanterna, sempre na túa man.",
+    "es": "Una caja de zapatos con agujeros que haces tú antes y una linterna, siempre en tu mano."
+   },
+   "semanas": [
+    {
+     "gl": "Unha caixa de zapatos con buratos que fas ti antes e unha lanterna, na túa man.",
+     "es": "Una caja de zapatos con agujeros que haces tú antes y una linterna, en tu mano."
+    },
+    {
+     "gl": "A caixa, a lanterna, na túa man, e o teito do cuarto.",
+     "es": "La caja, la linterna, en tu mano, y el techo de la habitación."
+    },
+    {
+     "gl": "A caixa e a lanterna, na túa man.",
+     "es": "La caja y la linterna, en tu mano."
+    }
+   ]
+  },
+  "STEAM-3_4-09": {
+   "enteiro": {
+    "gl": "Caixas de cereais, vasos de iogur e unha alfombra.",
+    "es": "Cajas de cereales, vasos de yogur y una alfombra."
+   },
+   "semanas": [
+    {
+     "gl": "Caixas de cereais, vasos de iogur e unha alfombra.",
+     "es": "Cajas de cereales, vasos de yogur y una alfombra."
+    },
+    {
+     "gl": "As caixas e os vasos.",
+     "es": "Las cajas y los vasos."
+    },
+    {
+     "gl": "As dúas torres.",
+     "es": "Las dos torres."
+    }
+   ]
+  },
+  "STEAM-3_4-10": {
+   "enteiro": {
+    "gl": "Calcetíns ou culleres de dúas cores e un pano.",
+    "es": "Calcetines o cucharas de dos colores y un paño."
+   },
+   "semanas": [
+    {
+     "gl": "Calcetíns ou culleres de dúas cores.",
+     "es": "Calcetines o cucharas de dos colores."
+    },
+    {
+     "gl": "A fila de cores e un pano.",
+     "es": "La fila de colores y un paño."
+    },
+    {
+     "gl": "Os calcetíns ou as culleres.",
+     "es": "Los calcetines o las cucharas."
+    }
+   ]
+  },
+  "STEAM-3_4-11": {
+   "enteiro": {
+    "gl": "Unha bandexa, o sofá e un coche grande ou unha laranxa.",
+    "es": "Una bandeja, el sofá y un coche grande o una naranja."
+   },
+   "semanas": [
+    {
+     "gl": "Unha bandexa e o sofá.",
+     "es": "Una bandeja y el sofá."
+    },
+    {
+     "gl": "A rampla e un coche grande ou unha laranxa.",
+     "es": "La rampa y un coche grande o una naranja."
+    },
+    {
+     "gl": "A rampla, o coche ou a laranxa e un par de libros.",
+     "es": "La rampa, el coche o la naranja y un par de libros."
+    }
+   ]
+  },
+  "STEAM-3_4-12": {
+   "enteiro": {
+    "gl": "Dous vasos de papel e un cordel longo. Preparas ti o teléfono.",
+    "es": "Dos vasos de papel y un cordel largo. Preparas tú el teléfono."
+   },
+   "semanas": [
+    {
+     "gl": "Dous vasos de papel e un cordel longo, que atas ti.",
+     "es": "Dos vasos de papel y un cordel largo, que atas tú."
+    },
+    {
+     "gl": "O teléfono de vasos, e ti sempre ao lado do fío.",
+     "es": "El teléfono de vasos, y tú siempre al lado del hilo."
+    },
+    {
+     "gl": "O teléfono de vasos, e ti sempre ao lado do fío.",
+     "es": "El teléfono de vasos, y tú siempre al lado del hilo."
+    }
+   ]
+  },
+  "STEAM-3_4-01": {
+   "enteiro": {
+    "gl": "Unha lanterna, na túa man, un vaso de plástico, papel grande e pinturas.",
+    "es": "Una linterna, en tu mano, un vaso de plástico, papel grande y pinturas."
+   },
+   "semanas": [
+    {
+     "gl": "Un paseo ao solpor e unha lanterna, na túa man.",
+     "es": "Un paseo al atardecer y una linterna, en tu mano."
+    },
+    {
+     "gl": "Unha lanterna, na túa man, e un vaso de plástico.",
+     "es": "Una linterna, en tu mano, y un vaso de plástico."
+    },
+    {
+     "gl": "A lanterna, na túa man, o vaso, papel grande e pinturas.",
+     "es": "La linterna, en tu mano, el vaso, papel grande y pinturas."
+    }
+   ]
+  },
+  "STEAM-3_4-02": {
+   "enteiro": {
+    "gl": "Un vaso con zume, un cubo grande de xeo e unha culler.",
+    "es": "Un vaso con zumo, un cubito grande de hielo y una cuchara."
+   },
+   "semanas": [
+    {
+     "gl": "Un vaso con zume e un cubo grande de xeo, só para mirar.",
+     "es": "Un vaso con zumo y un cubito grande de hielo, solo para mirar."
+    },
+    {
+     "gl": "O zume co xeo e unha culler.",
+     "es": "El zumo con el hielo y una cuchara."
+    },
+    {
+     "gl": "O vaso co xeo.",
+     "es": "El vaso con el hielo."
+    }
+   ]
+  },
+  "STEAM-3_4-03": {
+   "enteiro": {
+    "gl": "Pratos, culleres e cadeiras para toda a familia.",
+    "es": "Platos, cucharas y sillas para toda la familia."
+   },
+   "semanas": [
+    {
+     "gl": "Un prato por persoa.",
+     "es": "Un plato por persona."
+    },
+    {
+     "gl": "Os pratos e unha culler por prato.",
+     "es": "Los platos y una cuchara por plato."
+    },
+    {
+     "gl": "A mesa posta e unha cadeira de máis.",
+     "es": "La mesa puesta y una silla de más."
+    }
+   ]
+  },
+  "STEAM-3_4-04": {
+   "enteiro": {
+    "gl": "Unha xerra pequena con auga, vasos de plástico e unha bandexa.",
+    "es": "Una jarra pequeña con agua, vasos de plástico y una bandeja."
+   },
+   "semanas": [
+    {
+     "gl": "Unha xerra pequena con auga, vasos de plástico e unha bandexa.",
+     "es": "Una jarra pequeña con agua, vasos de plástico y una bandeja."
+    },
+    {
+     "gl": "A xerra, un vaso e a bandexa.",
+     "es": "La jarra, un vaso y la bandeja."
+    },
+    {
+     "gl": "Os vasos de auga que enchestes.",
+     "es": "Los vasos de agua que llenasteis."
+    }
+   ]
+  },
+  "STEAM-3_4-05": {
+   "enteiro": {
+    "gl": "Vasos ou botes de metal sen bordos que corten, un pouco de auga e unha culler de pau.",
+    "es": "Vasos o botes de metal sin bordes que corten, un poco de agua y una cuchara de palo."
+   },
+   "semanas": [
+    {
+     "gl": "Vasos ou botes de metal sen bordos que corten, un pouco de auga e unha culler de pau.",
+     "es": "Vasos o botes de metal sin bordes que corten, un poco de agua y una cuchara de palo."
+    },
+    {
+     "gl": "Os botes, a culler de pau e un pouco máis de auga.",
+     "es": "Los botes, la cuchara de palo y un poco más de agua."
+    },
+    {
+     "gl": "Os botes con distinta auga e a culler de pau.",
+     "es": "Los botes con distinta agua y la cuchara de palo."
+    }
+   ]
+  },
+  "STEAM-3_4-06": {
+   "enteiro": {
+    "gl": "Unha culler grande de metal, limpa.",
+    "es": "Una cuchara grande de metal, limpia."
+   },
+   "semanas": [
+    {
+     "gl": "Unha culler grande de metal, limpa.",
+     "es": "Una cuchara grande de metal, limpia."
+    },
+    {
+     "gl": "A culler, polos dous lados.",
+     "es": "La cuchara, por los dos lados."
+    },
+    {
+     "gl": "A culler e as vosas caras divertidas.",
+     "es": "La cuchara y vuestras caras divertidas."
+    }
+   ]
+  },
+  "STEAM-5_6-09": {
+   "enteiro": {
+    "gl": "Témperas ou rotuladores lavables e papel.",
+    "es": "Témperas o rotuladores lavables y papel."
+   },
+   "semanas": [
+    {
+     "gl": "Témperas ou rotuladores lavables de dúas cores e papel.",
+     "es": "Témperas o rotuladores lavables de dos colores y papel."
+    },
+    {
+     "gl": "As cores e un papel novo.",
+     "es": "Los colores y un papel nuevo."
+    },
+    {
+     "gl": "As cores novas e un papel grande.",
+     "es": "Los colores nuevos y un papel grande."
+    }
+   ]
+  },
+  "STEAM-5_6-10": {
+   "enteiro": {
+    "gl": "Dúas botellas de plástico transparentes con auga, colorante alimentario vermello e azul, unha lanterna e, se tedes, papel de celofán vermello.",
+    "es": "Dos botellas de plástico transparentes con agua, colorante alimentario rojo y azul, una linterna y, si tenéis, papel de celofán rojo."
+   },
+   "semanas": [
+    {
+     "gl": "Dúas botellas de plástico transparentes con auga, colorante alimentario vermello e azul, unha lanterna e, se tedes, papel de celofán vermello.",
+     "es": "Dos botellas de plástico transparentes con agua, colorante alimentario rojo y azul, una linterna y, si tenéis, papel de celofán rojo."
+    },
+    {
+     "gl": "As botellas ben pechadas, unha lanterna e unha parede.",
+     "es": "Las botellas bien cerradas, una linterna y una pared."
+    },
+    {
+     "gl": "As dúas botellas, a lanterna e, se tedes, papel de celofán vermello.",
+     "es": "Las dos botellas, la linterna y, si tenéis, papel de celofán rojo."
+    }
+   ]
+  },
+  "STEAM-5_6-11": {
+   "enteiro": {
+    "gl": "Papel, pintura lavable e un espello pequeno de plástico.",
+    "es": "Papel, pintura lavable y un espejo pequeño de plástico."
+   },
+   "semanas": [
+    {
+     "gl": "Un papel e pintura lavable.",
+     "es": "Un papel y pintura lavable."
+    },
+    {
+     "gl": "O papel que pintastes e un paseo pola casa.",
+     "es": "El papel que pintasteis y un paseo por la casa."
+    },
+    {
+     "gl": "Un espello pequeno de plástico e un debuxo.",
+     "es": "Un espejo pequeño de plástico y un dibujo."
+    }
+   ]
+  },
+  "STEAM-5_6-12": {
+   "enteiro": {
+    "gl": "Un CD vello ou un cartón, un lapis sen punta afiada e rotuladores.",
+    "es": "Un CD viejo o un cartón, un lápiz sin punta afilada y rotuladores."
+   },
+   "semanas": [
+    {
+     "gl": "Un CD vello ou un cartón e un lapis sen punta afiada.",
+     "es": "Un CD viejo o un cartón y un lápiz sin punta afilada."
+    },
+    {
+     "gl": "A buxaina e rotuladores de cores.",
+     "es": "La peonza y rotuladores de colores."
+    },
+    {
+     "gl": "A buxaina pintada.",
+     "es": "La peonza pintada."
+    }
+   ]
+  },
+  "STEAM-5_6-01": {
+   "enteiro": {
+    "gl": "Papel de cociña, papel de regalo e un xornal.",
+    "es": "Papel de cocina, papel de regalo y un periódico."
+   },
+   "semanas": [
+    {
+     "gl": "Papel de cociña, papel de regalo e un xornal.",
+     "es": "Papel de cocina, papel de regalo y un periódico."
+    },
+    {
+     "gl": "Os tres papeis.",
+     "es": "Los tres papeles."
+    },
+    {
+     "gl": "Os papeis que máis vos gusten.",
+     "es": "Los papeles que más os gusten."
+    }
+   ]
+  },
+  "STEAM-5_6-02": {
+   "enteiro": {
+    "gl": "Dous folios e un corredor despexado.",
+    "es": "Dos folios y un pasillo despejado."
+   },
+   "semanas": [
+    {
+     "gl": "Dous folios.",
+     "es": "Dos folios."
+    },
+    {
+     "gl": "Os dous avións e un corredor despexado.",
+     "es": "Los dos aviones y un pasillo despejado."
+    },
+    {
+     "gl": "Os dous avións.",
+     "es": "Los dos aviones."
+    }
+   ]
+  },
+  "STEAM-5_6-03": {
+   "enteiro": {
+    "gl": "Papel e lapis, un tesouro, un tapón de cortiza cun clip grande ben pegado, un imán de neveira, que levas ti, e unha cunca de plástico con pouca auga.",
+    "es": "Papel y lápiz, un tesoro, un tapón de corcho con un clip grande bien pegado, un imán de nevera, que llevas tú, y un cuenco de plástico con poca agua."
+   },
+   "semanas": [
+    {
+     "gl": "Papel e lapis.",
+     "es": "Papel y lápiz."
+    },
+    {
+     "gl": "O mapa e un obxecto para agochar.",
+     "es": "El mapa y un objeto para esconder."
+    },
+    {
+     "gl": "O mapa, un tapón de cortiza cun clip grande ben pegado, un imán de neveira, que levas ti, e unha cunca de plástico con pouca auga.",
+     "es": "El mapa, un tapón de corcho con un clip grande bien pegado, un imán de nevera, que llevas tú, y un cuenco de plástico con poca agua."
+    }
+   ]
+  },
+  "STEAM-5_6-04": {
+   "enteiro": {
+    "gl": "Unha mochila, roupa, libros, unha percha e dúas bolsas iguais.",
+    "es": "Una mochila, ropa, libros, una percha y dos bolsas iguales."
+   },
+   "semanas": [
+    {
+     "gl": "Unha mochila e as cousas dunha excursión.",
+     "es": "Una mochila y las cosas de una excursión."
+    },
+    {
+     "gl": "A mochila, roupa, uns libros, unha percha ben suxeita e dúas bolsas iguais.",
+     "es": "La mochila, ropa, unos libros, una percha bien sujeta y dos bolsas iguales."
+    },
+    {
+     "gl": "A mochila e todo o que queredes levar.",
+     "es": "La mochila y todo lo que queréis llevar."
+    }
+   ]
+  },
+  "STEAM-5_6-05": {
+   "enteiro": {
+    "gl": "Unha lanterna e unha parede.",
+    "es": "Una linterna y una pared."
+   },
+   "semanas": [
+    {
+     "gl": "Unha lanterna e unha parede.",
+     "es": "Una linterna y una pared."
+    },
+    {
+     "gl": "A lanterna, sempre cara á parede.",
+     "es": "La linterna, siempre hacia la pared."
+    },
+    {
+     "gl": "A lanterna e a parede.",
+     "es": "La linterna y la pared."
+    }
+   ]
+  },
+  "STEAM-5_6-06": {
+   "enteiro": {
+    "gl": "Palliñas de varias lonxitudes, que cortas ti antes, e cinta adhesiva.",
+    "es": "Pajitas de varias longitudes, que cortas tú antes, y cinta adhesiva."
+   },
+   "semanas": [
+    {
+     "gl": "Palliñas de varias lonxitudes, que cortas ti antes, e cinta adhesiva.",
+     "es": "Pajitas de varias longitudes, que cortas tú antes, y cinta adhesiva."
+    },
+    {
+     "gl": "A vosa frauta, unha para cada persoa.",
+     "es": "Vuestra flauta, una para cada persona."
+    },
+    {
+     "gl": "A vosa frauta.",
+     "es": "Vuestra flauta."
+    }
+   ]
   }
  },
  "textos": {
@@ -736,6 +1580,14 @@
   "que_ides_facer": {
    "gl": "Que ides facer",
    "es": "Qué vais a hacer"
+  },
+  "vosas_poucas": {
+   "gl": "As vosas palabras",
+   "es": "Vuestras palabras"
+  },
+  "fio_poucas": {
+   "gl": "Estas palabras acompáñanvos toda a semana. Cada día usádelas doutra maneira, e así quedan.",
+   "es": "Estas palabras os acompañan toda la semana. Cada día las usáis de otra manera, y así se quedan."
   }
  },
  "rexistro": {
@@ -810,6 +1662,950 @@
   "apoio": {
    "gl": "Moitos nenos entenden antes de falar. Non fai falta que repita. Se te preocupa como fala na súa propia lingua, coméntao coa súa escola ou co seu pediatra.",
    "es": "Muchos niños entienden antes de hablar. No hace falta que repita. Si te preocupa cómo habla en su propia lengua, coméntalo con su escuela o su pediatra."
+  }
+ },
+ "porCurso": {
+  "curso_0_2": {
+   "1": {
+    "que": {
+     "gl": "Palabras novas, cara a cara e co seu xesto.",
+     "es": "Palabras nuevas, cara a cara y con su gesto."
+    },
+    "para": {
+     "gl": "Para que escoite a palabra moi de preto, coa vosa voz.",
+     "es": "Para que oiga la palabra muy de cerca, con vuestra voz."
+    },
+    "minutos": 2,
+    "fas": [
+     {
+      "gl": "Ponte preto de {neno}, cara a cara, e toca o altofalante.",
+      "es": "Ponte cerca de {neno}, cara a cara, y toca el altavoz."
+     },
+     {
+      "gl": "Di a palabra amodo, con canto na voz, e fai o xesto: {xesto}.",
+      "es": "Di la palabra despacio, con canto en la voz, y haz el gesto: {xesto}."
+     },
+     {
+      "gl": "Cala, míralle a cara e agarda.",
+      "es": "Calla, mírale la cara y espera."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que te mire.",
+      "es": "Que te mire."
+     },
+     {
+      "gl": "Que escoite sen moverse.",
+      "es": "Que escuche sin moverse."
+     },
+     {
+      "gl": "Que mova as mans ou faga un son.",
+      "es": "Que mueva las manos o haga un sonido."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se fai un son, fai o mesmo e sorrí.",
+      "es": "Si hace un sonido, haz el mismo y sonríe."
+     },
+     {
+      "gl": "Se te mira, di outra vez a palabra.",
+      "es": "Si te mira, di otra vez la palabra."
+     },
+     {
+      "gl": "Se vira a cara ou cansa, dálle unha aperta e deixádeo por hoxe.",
+      "es": "Si gira la cara o se cansa, dale un abrazo y lo dejáis por hoy."
+     }
+    ],
+    "necesitades": {
+     "gl": "Nada que preparar. Se tes á man o que di a palabra, suxéitao ti.",
+     "es": "Nada que preparar. Si tienes a mano lo que dice la palabra, sujétalo tú."
+    }
+   },
+   "2": {
+    "para": {
+     "gl": "Para que o inglés viva nos coidados de cada día.",
+     "es": "Para que el inglés viva en los cuidados de cada día."
+    },
+    "minutos": 2,
+    "esperas": [
+     {
+      "gl": "Que escoite e te mire.",
+      "es": "Que escuche y te mire."
+     },
+     {
+      "gl": "Que mova as mans ou o corpo.",
+      "es": "Que mueva las manos o el cuerpo."
+     },
+     {
+      "gl": "Que faga un son, á súa maneira.",
+      "es": "Que haga un sonido, a su manera."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se se move, móvete coa mesma alegría.",
+      "es": "Si se mueve, muévete con la misma alegría."
+     },
+     {
+      "gl": "Se fai un son, fai o mesmo e sorrí.",
+      "es": "Si hace un sonido, haz el mismo y sonríe."
+     },
+     {
+      "gl": "Se vira a cara ou cansa, dálle unha aperta e deixádeo por hoxe.",
+      "es": "Si gira la cara o se cansa, dale un abrazo y lo dejáis por hoy."
+     }
+    ],
+    "fasPalabra": [
+     {
+      "gl": "{momento}, ponte preto e toca o altofalante.",
+      "es": "{momento}, ponte cerca y toca el altavoz."
+     },
+     {
+      "gl": "Di a palabra amodo, con canto na voz.",
+      "es": "Di la palabra despacio, con canto en la voz."
+     },
+     {
+      "gl": "Fai á vez o xesto: {xesto}.",
+      "es": "Haz a la vez el gesto: {xesto}."
+     }
+    ]
+   },
+   "3": {
+    "que": {
+     "gl": "O experimento da semana, moi preto.",
+     "es": "El experimento de la semana, muy cerquita."
+    },
+    "para": {
+     "gl": "Para que escoite o inglés mentres pasa algo diante.",
+     "es": "Para que oiga el inglés mientras pasa algo delante."
+    },
+    "minutos": 3,
+    "fas": [
+     {
+      "gl": "Suxeita ti as cousas, diante de {neno}.",
+      "es": "Sujeta tú las cosas, delante de {neno}."
+     },
+     {
+      "gl": "Faino amodo e conta con voz cantada o que pasa.",
+      "es": "Hazlo despacio y cuenta con voz cantada lo que pasa."
+     },
+     {
+      "gl": "Cala, míralle a cara e agarda.",
+      "es": "Calla, mírale la cara y espera."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que mire as cousas ou a túa cara.",
+      "es": "Que mire las cosas o tu cara."
+     },
+     {
+      "gl": "Que mova as mans ou o corpo.",
+      "es": "Que mueva las manos o el cuerpo."
+     },
+     {
+      "gl": "Que faga un son.",
+      "es": "Que haga un sonido."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Cando aconteza, toca o altofalante.",
+      "es": "Cuando ocurra, toca el altavoz."
+     },
+     {
+      "gl": "Se fai un son, fai o mesmo e sorrí.",
+      "es": "Si hace un sonido, haz el mismo y sonríe."
+     },
+     {
+      "gl": "Se vira a cara ou cansa, dálle unha aperta e deixádeo por hoxe.",
+      "es": "Si gira la cara o se cansa, dale un abrazo y lo dejáis por hoy."
+     }
+    ]
+   },
+   "4": {
+    "que": {
+     "gl": "O experimento da semana, e hoxe segues ti a {neno}.",
+     "es": "El experimento de la semana, y hoy sigues tú a {neno}."
+    },
+    "para": {
+     "gl": "Para nomear o que de verdade lle chama.",
+     "es": "Para nombrar lo que de verdad le llama."
+    },
+    "minutos": 3,
+    "fas": [
+     {
+      "gl": "Suxeita ti as cousas e achégaas amodo.",
+      "es": "Sujeta tú las cosas y acércalas despacio."
+     },
+     {
+      "gl": "Di a palabra do que {neno} mire ou toque.",
+      "es": "Di la palabra de lo que {neno} mire o toque."
+     },
+     {
+      "gl": "Toca o altofalante, cala e agarda.",
+      "es": "Toca el altavoz, calla y espera."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que mire ou achegue a man.",
+      "es": "Que mire o acerque la mano."
+     },
+     {
+      "gl": "Que mova o corpo ou faga un son.",
+      "es": "Que mueva el cuerpo o haga un sonido."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se mira algo, di como se chama e sorrí.",
+      "es": "Si mira algo, di cómo se llama y sonríe."
+     },
+     {
+      "gl": "Se fai un son, fai o mesmo e sorrí.",
+      "es": "Si hace un sonido, haz el mismo y sonríe."
+     },
+     {
+      "gl": "Se vira a cara ou cansa, dálle unha aperta e deixádeo por hoxe.",
+      "es": "Si gira la cara o se cansa, dale un abrazo y lo dejáis por hoy."
+     }
+    ]
+   },
+   "5": {
+    "que": {
+     "gl": "O conto da semana, un anaquiño no colo.",
+     "es": "El cuento de la semana, un ratito en brazos."
+    },
+    "para": {
+     "gl": "Para escoitar as palabras moi preto da túa voz.",
+     "es": "Para oír las palabras muy cerca de tu voz."
+    },
+    "minutos": 3,
+    "fas": [
+     {
+      "gl": "Abre o conto con {neno} no colo.",
+      "es": "Abre el cuento con {neno} en brazos."
+     },
+     {
+      "gl": "Sinala un debuxo e di o que ves, con voz cantada.",
+      "es": "Señala un dibujo y di lo que ves, con voz cantada."
+     },
+     {
+      "gl": "Cunha ou dúas páxinas chega.",
+      "es": "Con una o dos páginas vale."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que mire o debuxo ou a túa boca.",
+      "es": "Que mire el dibujo o tu boca."
+     },
+     {
+      "gl": "Que mova as mans ou faga un son.",
+      "es": "Que mueva las manos o haga un sonido."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se fai un son, fai o mesmo e sorrí.",
+      "es": "Si hace un sonido, haz el mismo y sonríe."
+     },
+     {
+      "gl": "Se quere tocar, di o que toca.",
+      "es": "Si quiere tocar, di lo que toca."
+     },
+     {
+      "gl": "Se vira a cara ou cansa, dálle unha aperta e deixádeo por hoxe.",
+      "es": "Si gira la cara o se cansa, dale un abrazo y lo dejáis por hoy."
+     }
+    ]
+   },
+   "7": {
+    "que": {
+     "gl": "As palabras da semana, outra vez moi preto.",
+     "es": "Las palabras de la semana, otra vez cerquita."
+    },
+    "para": {
+     "gl": "Para que volvan uns días despois e lle soen a casa.",
+     "es": "Para que vuelvan unos días después y le suenen a casa."
+    },
+    "minutos": 2,
+    "fas": [
+     {
+      "gl": "Ensina a imaxe preto da túa cara.",
+      "es": "Enseña la imagen cerca de tu cara."
+     },
+     {
+      "gl": "Toca o altofalante e fai o xesto: {xesto}.",
+      "es": "Toca el altavoz y haz el gesto: {xesto}."
+     },
+     {
+      "gl": "Cala, míralle a cara e agarda.",
+      "es": "Calla, mírale la cara y espera."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que te mire ou escoite sen moverse.",
+      "es": "Que te mire o escuche sin moverse."
+     },
+     {
+      "gl": "Que mova as mans ou faga un son.",
+      "es": "Que mueva las manos o haga un sonido."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se fai un son, fai o mesmo e sorrí.",
+      "es": "Si hace un sonido, haz el mismo y sonríe."
+     },
+     {
+      "gl": "Se te mira, di outra vez a palabra.",
+      "es": "Si te mira, di otra vez la palabra."
+     },
+     {
+      "gl": "Se vira a cara ou cansa, dálle unha aperta e deixádeo por hoxe.",
+      "es": "Si gira la cara o se cansa, dale un abrazo y lo dejáis por hoy."
+     }
+    ],
+    "necesitades": {
+     "gl": "Nada que preparar. Se tes á man o que di a palabra, suxéitao ti.",
+     "es": "Nada que preparar. Si tienes a mano lo que dice la palabra, sujétalo tú."
+    }
+   },
+   "textos": {
+    "esperas_titulo": {
+     "gl": "Que esperas",
+     "es": "Qué esperas"
+    },
+    "neno": {
+     "gl": "o teu bebé",
+     "es": "tu bebé"
+    },
+    "ao_lado": {
+     "gl": "As cousas, sempre nas túas mans.",
+     "es": "Las cosas, siempre en tus manos."
+    }
+   }
+  },
+  "curso_2_3": {
+   "1": {
+    "para": {
+     "gl": "Para que as escoite convosco e as sinale.",
+     "es": "Para que las oiga con vosotros y las señale."
+    },
+    "minutos": 4,
+    "fas": [
+     {
+      "gl": "Toca o altofalante e escoita.",
+      "es": "Toca el altavoz y escucha."
+     },
+     {
+      "gl": "Mira para {neno} e fai o xesto: {xesto}.",
+      "es": "Mira a {neno} y haz el gesto: {xesto}."
+     },
+     {
+      "gl": "Ensina a imaxe e pregunta Tocámola?",
+      "es": "Enseña la imagen y pregunta ¿La tocamos?"
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que sinale ou toque a imaxe.",
+      "es": "Que señale o toque la imagen."
+     },
+     {
+      "gl": "Que faga o xesto á súa maneira.",
+      "es": "Que haga el gesto a su manera."
+     },
+     {
+      "gl": "Que diga algo na súa lingua, se lle apetece.",
+      "es": "Que diga algo en su lengua, si le apetece."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se sinala, dille que si con alegría.",
+      "es": "Si señala, dile que sí con alegría."
+     },
+     {
+      "gl": "Se di {significado}, dille que si e toca o altofalante.",
+      "es": "Si dice {significado}, dile que sí y toca el altavoz."
+     },
+     {
+      "gl": "Se só mira, faino ti e seguide xogando.",
+      "es": "Si solo mira, hazlo tú y seguid jugando."
+     }
+    ]
+   },
+   "2": {
+    "minutos": 3,
+    "fas": [
+     {
+      "gl": "{momento}, toca o altofalante.",
+      "es": "{momento}, toca el altavoz."
+     },
+     {
+      "gl": "Di a frase con alegría e acompáñaa coas mans.",
+      "es": "Di la frase con alegría y acompáñala con las manos."
+     },
+     {
+      "gl": "Pregunta Ti ou eu? e agarda cinco segundos.",
+      "es": "Pregunta ¿Tú o yo? y espera cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que escoite e mire.",
+      "es": "Que escuche y mire."
+     },
+     {
+      "gl": "Que sinale ou faga algo coas mans.",
+      "es": "Que señale o haga algo con las manos."
+     },
+     {
+      "gl": "Que diga unha palabra na súa lingua, se lle apetece.",
+      "es": "Que diga una palabra en su lengua, si le apetece."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se se move, celébrao e facédeo xuntos.",
+      "es": "Si se mueve, celébralo y hacedlo juntos."
+     },
+     {
+      "gl": "Se sinala, nomea o que sinala e toca o altofalante.",
+      "es": "Si señala, nombra lo que señala y toca el altavoz."
+     },
+     {
+      "gl": "Se só mira, seguide co voso e outro día máis.",
+      "es": "Si solo mira, seguid con lo vuestro y otro día más."
+     }
+    ],
+    "fasPalabra": [
+     {
+      "gl": "{momento}, toca o altofalante.",
+      "es": "{momento}, toca el altavoz."
+     },
+     {
+      "gl": "Di a palabra con alegría e fai o xesto: {xesto}.",
+      "es": "Di la palabra con alegría y haz el gesto: {xesto}."
+     },
+     {
+      "gl": "Pregunta Ti ou eu? e agarda cinco segundos.",
+      "es": "Pregunta ¿Tú o yo? y espera cinco segundos."
+     }
+    ]
+   },
+   "3": {
+    "minutos": 5,
+    "fas": [
+     {
+      "gl": "Prepara ti as cousas e queda ao lado.",
+      "es": "Prepara tú las cosas y quédate al lado."
+     },
+     {
+      "gl": "Ensina dúas e pregunta Cal probamos?",
+      "es": "Enseña dos y pregunta ¿Cuál probamos?"
+     },
+     {
+      "gl": "Deixa probar e cala cinco segundos.",
+      "es": "Deja probar y calla cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que toque, probe e mire.",
+      "es": "Que toque, pruebe y mire."
+     },
+     {
+      "gl": "Que sinale ou escolla unha.",
+      "es": "Que señale o elija una."
+     },
+     {
+      "gl": "Que queira facelo outra vez.",
+      "es": "Que quiera hacerlo otra vez."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Cando aconteza, toca o altofalante.",
+      "es": "Cuando ocurra, toca el altavoz."
+     },
+     {
+      "gl": "Se di unha palabra, dille que si e engade outra.",
+      "es": "Si dice una palabra, dile que sí y añade otra."
+     },
+     {
+      "gl": "Remata cunha frase curta: Mira o que pasou!",
+      "es": "Cierra con una frase corta: ¡Mira lo que ha pasado!"
+     }
+    ]
+   },
+   "4": {
+    "que": {
+     "gl": "O experimento da semana, e hoxe escolle {neno}.",
+     "es": "El experimento de la semana, y hoy elige {neno}."
+    },
+    "minutos": 5,
+    "fas": [
+     {
+      "gl": "Prepara ti as cousas e deixa que escolla {neno}.",
+      "es": "Prepara tú las cosas y deja que elija {neno}."
+     },
+     {
+      "gl": "Ofrece dúas e pregunta Esta ou esta?",
+      "es": "Ofrece dos y pregunta ¿Esta o esta?"
+     },
+     {
+      "gl": "Toca o altofalante e cala cinco segundos.",
+      "es": "Toca el altavoz y calla cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que escolla, sinale ou probe.",
+      "es": "Que elija, señale o pruebe."
+     },
+     {
+      "gl": "Que faga un xesto ou diga unha palabra na súa lingua.",
+      "es": "Que haga un gesto o diga una palabra en su lengua."
+     },
+     {
+      "gl": "Que queira facelo moitas veces.",
+      "es": "Que quiera hacerlo muchas veces."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se sinala, nomea con alegría o que escolle.",
+      "es": "Si señala, nombra con alegría lo que elige."
+     },
+     {
+      "gl": "Cando aconteza, toca o altofalante outra vez.",
+      "es": "Cuando ocurra, toca el altavoz otra vez."
+     },
+     {
+      "gl": "Remata cunha frase curta: Descubrímolo xuntos!",
+      "es": "Cierra con una frase corta: ¡Lo hemos descubierto juntos!"
+     }
+    ]
+   },
+   "5": {
+    "minutos": 5,
+    "fas": [
+     {
+      "gl": "Abre o conto e escoitade xuntos a páxina.",
+      "es": "Abre el cuento y escuchad juntos la página."
+     },
+     {
+      "gl": "Sinala un debuxo e di o que ves.",
+      "es": "Señala un dibujo y di lo que ves."
+     },
+     {
+      "gl": "Pregunta Onde está? e agarda cinco segundos.",
+      "es": "Pregunta ¿Dónde está? y espera cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que sinale o debuxo ou faga un son.",
+      "es": "Que señale el dibujo o haga un sonido."
+     },
+     {
+      "gl": "Que queira pasar a páxina.",
+      "es": "Que quiera pasar la página."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se sinala, nomea o que sinala.",
+      "es": "Si señala, nombra lo que señala."
+     },
+     {
+      "gl": "Toca o altofalante da palabra en inglés.",
+      "es": "Toca el altavoz de la palabra en inglés."
+     },
+     {
+      "gl": "Se non sinala, faino ti con alegría e pasa a páxina.",
+      "es": "Si no señala, hazlo tú con alegría y pasa la página."
+     }
+    ]
+   },
+   "7": {
+    "minutos": 3,
+    "esperas": [
+     {
+      "gl": "Que sinale ou faga o xesto.",
+      "es": "Que señale o haga el gesto."
+     },
+     {
+      "gl": "Que diga unha palabra na súa lingua, se lle apetece.",
+      "es": "Que diga una palabra en su lengua, si le apetece."
+     }
+    ]
+   }
+  },
+  "curso_3_4": {
+   "1": {
+    "minutos": 5,
+    "fas": [
+     {
+      "gl": "Toca o altofalante e escoita.",
+      "es": "Toca el altavoz y escucha."
+     },
+     {
+      "gl": "Mira para {neno} e fai o xesto: {xesto}.",
+      "es": "Mira a {neno} y haz el gesto: {xesto}."
+     },
+     {
+      "gl": "Pregunta Failo comigo? e agarda cinco segundos.",
+      "es": "Pregunta ¿Lo haces conmigo? y espera cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que faga o xesto ou sinale.",
+      "es": "Que haga el gesto o señale."
+     },
+     {
+      "gl": "Que diga unha palabra, se lle apetece.",
+      "es": "Que diga una palabra, si le apetece."
+     },
+     {
+      "gl": "Se só mira, xa está a xogar.",
+      "es": "Si solo mira, ya está jugando."
+     }
+    ]
+   },
+   "2": {
+    "minutos": 3,
+    "esperas": [
+     {
+      "gl": "Que escoite e faga algo co corpo.",
+      "es": "Que escuche y haga algo con el cuerpo."
+     },
+     {
+      "gl": "Que diga unha palabra, se lle apetece.",
+      "es": "Que diga una palabra, si le apetece."
+     }
+    ]
+   },
+   "3": {
+    "minutos": 8,
+    "esperas": [
+     {
+      "gl": "Que toque, probe e mire.",
+      "es": "Que toque, pruebe y mire."
+     },
+     {
+      "gl": "Que diga unha palabra ou faga o xesto.",
+      "es": "Que diga una palabra o haga el gesto."
+     },
+     {
+      "gl": "Que queira facelo outra vez.",
+      "es": "Que quiera hacerlo otra vez."
+     }
+    ]
+   },
+   "4": {
+    "minutos": 8,
+    "fas": [
+     {
+      "gl": "Prepara ti as cousas e deixa que mande {neno}.",
+      "es": "Prepara tú las cosas y deja que mande {neno}."
+     },
+     {
+      "gl": "Pregunta Que cres que vai pasar?",
+      "es": "Pregunta ¿Qué crees que pasará?"
+     },
+     {
+      "gl": "Toca o altofalante e cala cinco segundos.",
+      "es": "Toca el altavoz y calla cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que probe, sinale ou ría.",
+      "es": "Que pruebe, señale o se ría."
+     },
+     {
+      "gl": "Que adiviñe cunha palabra ou un xesto.",
+      "es": "Que adivine con una palabra o un gesto."
+     },
+     {
+      "gl": "Que queira facelo moitas veces.",
+      "es": "Que quiera hacerlo muchas veces."
+     }
+    ]
+   },
+   "5": {
+    "minutos": 7,
+    "esperas": [
+     {
+      "gl": "Que sinale ou conteste cunha palabra.",
+      "es": "Que señale o conteste con una palabra."
+     },
+     {
+      "gl": "Que queira volver atrás ou pasar a páxina.",
+      "es": "Que quiera volver atrás o pasar de página."
+     }
+    ]
+   },
+   "7": {
+    "minutos": 4,
+    "esperas": [
+     {
+      "gl": "Que faga o xesto ou sinale.",
+      "es": "Que haga el gesto o señale."
+     },
+     {
+      "gl": "Que diga a palabra, se lle apetece.",
+      "es": "Que diga la palabra, si le apetece."
+     }
+    ]
+   }
+  },
+  "curso_5_6": {
+   "1": {
+    "que": {
+     "gl": "Tres palabras novas, co seu xesto e a vosa frase.",
+     "es": "Tres palabras nuevas, con su gesto y vuestra frase."
+    },
+    "para": {
+     "gl": "Para que as meta nas súas propias frases.",
+     "es": "Para que las meta en sus propias frases."
+    },
+    "minutos": 5,
+    "fas": [
+     {
+      "gl": "Toca o altofalante e escoita.",
+      "es": "Toca el altavoz y escucha."
+     },
+     {
+      "gl": "Facede á vez o xesto: {xesto}.",
+      "es": "Haced a la vez el gesto: {xesto}."
+     },
+     {
+      "gl": "Pregunta Onde o viches? e agarda cinco segundos.",
+      "es": "Pregunta ¿Dónde lo has visto? y espera cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que use unha palabra inglesa na súa frase, se lle apetece.",
+      "es": "Que use una palabra inglesa en su frase, si le apetece."
+     },
+     {
+      "gl": "Que faga o xesto ou invente outro.",
+      "es": "Que haga el gesto o invente otro."
+     },
+     {
+      "gl": "Se só mira, xa está a xogar.",
+      "es": "Si solo mira, ya está jugando."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se a di, dille que si e toca o altofalante.",
+      "es": "Si la dice, dile que sí y toca el altavoz."
+     },
+     {
+      "gl": "Se conta algo, devólvelle a súa idea coa palabra inglesa.",
+      "es": "Si cuenta algo, devuélvele su idea con la palabra inglesa."
+     },
+     {
+      "gl": "Se cala, faino ti outra vez e seguide xogando.",
+      "es": "Si calla, hazlo tú otra vez y seguid jugando."
+     }
+    ]
+   },
+   "2": {
+    "minutos": 3,
+    "fas": [
+     {
+      "gl": "{momento}, toca o altofalante.",
+      "es": "{momento}, toca el altavoz."
+     },
+     {
+      "gl": "Di a frase con alegría e acompáñaa coas mans.",
+      "es": "Di la frase con alegría y acompáñala con las manos."
+     },
+     {
+      "gl": "Pregunta Cando máis a podemos usar?",
+      "es": "Pregunta ¿Cuándo más la podemos usar?"
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que escoite e acompañe a frase coas mans.",
+      "es": "Que escuche y acompañe la frase con las manos."
+     },
+     {
+      "gl": "Que use unha palabra inglesa na súa frase, se lle apetece.",
+      "es": "Que use una palabra inglesa en su frase, si le apetece."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Se a usa, celébrao e toca o altofalante.",
+      "es": "Si la usa, celébralo y toca el altavoz."
+     },
+     {
+      "gl": "Se propón outro momento, probádeo xuntos.",
+      "es": "Si propone otro momento, probadlo juntos."
+     },
+     {
+      "gl": "Se só mira, seguide co voso e outro día máis.",
+      "es": "Si solo mira, seguid con lo vuestro y otro día más."
+     }
+    ],
+    "fasPalabra": [
+     {
+      "gl": "{momento}, toca o altofalante.",
+      "es": "{momento}, toca el altavoz."
+     },
+     {
+      "gl": "Di a palabra con alegría e fai o xesto: {xesto}.",
+      "es": "Di la palabra con alegría y haz el gesto: {xesto}."
+     },
+     {
+      "gl": "Pregunta Cando máis a podemos usar?",
+      "es": "Pregunta ¿Cuándo más la podemos usar?"
+     }
+    ]
+   },
+   "3": {
+    "que": {
+     "gl": "A frase da semana dentro dun experimento que se pode explicar.",
+     "es": "La frase de la semana dentro de un experimento que se puede explicar."
+    },
+    "minutos": 10,
+    "esperas": [
+     {
+      "gl": "Que probe e mire con atención.",
+      "es": "Que pruebe y mire con atención."
+     },
+     {
+      "gl": "Que explique por que, na súa lingua.",
+      "es": "Que explique por qué, en su lengua."
+     },
+     {
+      "gl": "Que use unha palabra inglesa na súa frase, se lle apetece.",
+      "es": "Que use una palabra inglesa en su frase, si le apetece."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Cando aconteza, toca o altofalante.",
+      "es": "Cuando ocurra, toca el altavoz."
+     },
+     {
+      "gl": "Despois de probar, pregunta Por que cres que pasou?",
+      "es": "Después de probar, pregunta ¿Por qué crees que ha pasado?"
+     },
+     {
+      "gl": "Escoita a súa idea e dille que é unha boa pista.",
+      "es": "Escucha su idea y dile que es una buena pista."
+     }
+    ]
+   },
+   "4": {
+    "que": {
+     "gl": "O experimento da semana, e hoxe diríxeo {neno} e explícacho.",
+     "es": "El experimento de la semana, y hoy lo dirige {neno} y te lo explica."
+    },
+    "para": {
+     "gl": "Para que o conte coas súas palabras e vexa canto sabe.",
+     "es": "Para que lo cuente con sus palabras y vea cuánto sabe."
+    },
+    "minutos": 10,
+    "fas": [
+     {
+      "gl": "Hoxe diríxeo {neno}. Ti axudas se cho pide.",
+      "es": "Hoy lo dirige {neno}. Tú ayudas si te lo pide."
+     },
+     {
+      "gl": "Pregunta Que cres que vai pasar?",
+      "es": "Pregunta ¿Qué crees que pasará?"
+     },
+     {
+      "gl": "Toca o altofalante e cala cinco segundos.",
+      "es": "Toca el altavoz y calla cinco segundos."
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que dirixa, probe e cho conte.",
+      "es": "Que dirija, pruebe y te lo cuente."
+     },
+     {
+      "gl": "Que explique por que, na súa lingua.",
+      "es": "Que explique por qué, en su lengua."
+     },
+     {
+      "gl": "Que use unha palabra inglesa na súa frase, se lle apetece.",
+      "es": "Que use una palabra inglesa en su frase, si le apetece."
+     }
+    ],
+    "respondes": [
+     {
+      "gl": "Despois de probar, pregunta Por que cres que pasou?",
+      "es": "Después de probar, pregunta ¿Por qué crees que ha pasado?"
+     },
+     {
+      "gl": "Toca o altofalante e usa ti a palabra na túa frase.",
+      "es": "Toca el altavoz y usa tú la palabra en tu frase."
+     },
+     {
+      "gl": "Remata cunha frase curta: Descubrímolo xuntos!",
+      "es": "Cierra con una frase corta: ¡Lo hemos descubierto juntos!"
+     }
+    ]
+   },
+   "5": {
+    "minutos": 10,
+    "fas": [
+     {
+      "gl": "Abre o conto e escoitade xuntos a páxina.",
+      "es": "Abre el cuento y escuchad juntos la página."
+     },
+     {
+      "gl": "Sinala un debuxo e di o que ves.",
+      "es": "Señala un dibujo y di lo que ves."
+     },
+     {
+      "gl": "Pregunta Que cres que pasará despois?",
+      "es": "Pregunta ¿Qué crees que pasará después?"
+     }
+    ],
+    "esperas": [
+     {
+      "gl": "Que conte o que ve, na súa lingua.",
+      "es": "Que cuente lo que ve, en su lengua."
+     },
+     {
+      "gl": "Que use unha palabra inglesa na súa frase, se lle apetece.",
+      "es": "Que use una palabra inglesa en su frase, si le apetece."
+     }
+    ]
+   },
+   "7": {
+    "minutos": 5,
+    "esperas": [
+     {
+      "gl": "Que diga a palabra dentro dunha frase, se lle apetece.",
+      "es": "Que diga la palabra dentro de una frase, si le apetece."
+     },
+     {
+      "gl": "Que che ensine o xesto.",
+      "es": "Que te enseñe el gesto."
+     }
+    ]
+   }
   }
  }
 }

@@ -175,14 +175,18 @@ void main() {
       tester.view.physicalSize = const Size(412, 915);
       await Pasarela.asentar(tester);
       final barra = tester.getRect(find.byType(NavigationBar)).top;
-      for (final k in [
-        'learn_banner',
-        'learn_nodo_0',
-        'learn_nodo_3',
-        // O-20261110-1: el camino entero, con el viernes y «Empezar».
-        'learn_nodo_4',
-        'learn_empezar',
-      ]) {
+      for (final k in ['learn_banner', 'learn_nodo_0']) {
+        expect(
+          tester.getRect(find.byKey(Key(k))).bottom,
+          lessThanOrEqualTo(barra),
+          reason: k,
+        );
+      }
+      // O-20261228-2: la caja de arriba lleva lo de hoy, así que el final del
+      // camino se ve al bajar.
+      for (final k in ['learn_nodo_3', 'learn_nodo_4', 'learn_empezar']) {
+        await tester.ensureVisible(find.byKey(Key(k)));
+        await Pasarela.asentar(tester);
         expect(
           tester.getRect(find.byKey(Key(k))).bottom,
           lessThanOrEqualTo(barra),

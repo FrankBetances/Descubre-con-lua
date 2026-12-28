@@ -1068,21 +1068,24 @@ class CriancasStore extends ChangeNotifier {
   /// Indica si el reto semanal de hermanos [chave] ya se completó esta semana (M3).
   bool retoIrmansFeito(String chave) => _retosIrmans.contains(chave);
 
-  /// Marca a ambos hermanos en el reto semanal [chave] (M3) sin fechas ni horas.
+  /// Marca el reto semanal [chave] (M3) como hecho, sin fechas ni horas, y
+  /// apunta de cada hermano solo lo observado (nulo, nada).
   Future<void> rexistrarRetoIrmans({
     required String chave,
     required String idMenor,
     required String semanaMenor,
     required String palabraMenor,
-    required Observacion obsMenor,
+    required Observacion? obsMenor,
     required String idMaior,
     required String semanaMaior,
     required String palabraMaior,
-    required Observacion obsMaior,
+    required Observacion? obsMaior,
     DateTime? agora,
   }) async {
     final dia = _soloDia(agora ?? DateTime.now());
-    void rexistrar(String id, String sem, String pal, Observacion o) {
+    void rexistrar(String id, String sem, String pal, Observacion? o) {
+      // Lo que no se ha tocado no se apunta: nadie lo ha visto.
+      if (o == null) return;
       final porSem = _obs.putIfAbsent(id, () => {});
       final mapa = porSem.putIfAbsent(sem, () => {});
       if (o == Observacion.aindaNon) {

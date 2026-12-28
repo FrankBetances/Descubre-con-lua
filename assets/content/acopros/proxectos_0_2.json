@@ -813,8 +813,8 @@
       "es": "La música del agua"
      },
      "xesto": {
-      "gl": "Ensina a palma aberta antes de petar.",
-      "es": "Enseña la palma abierta antes de golpear."
+      "gl": "Ensina a palma aberta.",
+      "es": "Enseña la palma abierta."
      },
      "lamina": "pal_hand"
     },
@@ -893,8 +893,8 @@
       "es": "La música del agua"
      },
      "xesto": {
-      "gl": "Sinala a bañeira antes de xogar cos vasos.",
-      "es": "Señala la bañera antes de jugar con los vasos."
+      "gl": "Sinala a bañeira.",
+      "es": "Señala la bañera."
      },
      "lamina": "pal_bath_time"
     },
@@ -1038,8 +1038,8 @@
          "es": "Mano",
          "lamina": "pal_hand",
          "xesto": {
-          "gl": "Ensina a palma aberta antes de petar.",
-          "es": "Enseña la palma abierta antes de golpear."
+          "gl": "Ensina a palma aberta.",
+          "es": "Enseña la palma abierta."
          }
         }
        ]
@@ -1330,8 +1330,8 @@
          "es": "Hora del baño",
          "lamina": "pal_bath_time",
          "xesto": {
-          "gl": "Sinala a bañeira antes de xogar cos vasos.",
-          "es": "Señala la bañera antes de jugar con los vasos."
+          "gl": "Sinala a bañeira.",
+          "es": "Señala la bañera."
          }
         }
        ]
@@ -1357,8 +1357,8 @@
          "es": "Mano",
          "lamina": "pal_hand",
          "xesto": {
-          "gl": "Ensina a palma aberta antes de petar.",
-          "es": "Enseña la palma abierta antes de golpear."
+          "gl": "Ensina a palma aberta.",
+          "es": "Enseña la palma abierta."
          }
         }
        ]
@@ -1474,8 +1474,8 @@
          "es": "Mano",
          "lamina": "pal_hand",
          "xesto": {
-          "gl": "Ensina a palma aberta antes de petar.",
-          "es": "Enseña la palma abierta antes de golpear."
+          "gl": "Ensina a palma aberta.",
+          "es": "Enseña la palma abierta."
          }
         }
        ]
@@ -1792,8 +1792,8 @@
       "es": "La hoja baila, la piedra cae"
      },
      "xesto": {
-      "gl": "Sinala a bañeira antes de xogar cos vasos.",
-      "es": "Señala la bañera antes de jugar con los vasos."
+      "gl": "Sinala a bañeira.",
+      "es": "Señala la bañera."
      },
      "lamina": "pal_bath_time"
     },
@@ -1994,8 +1994,8 @@
          "es": "Hora del baño",
          "lamina": "pal_bath_time",
          "xesto": {
-          "gl": "Sinala a bañeira antes de xogar cos vasos.",
-          "es": "Señala la bañera antes de jugar con los vasos."
+          "gl": "Sinala a bañeira.",
+          "es": "Señala la bañera."
          }
         },
         {
@@ -2440,8 +2440,8 @@
          "es": "Hora del baño",
          "lamina": "pal_bath_time",
          "xesto": {
-          "gl": "Sinala a bañeira antes de xogar cos vasos.",
-          "es": "Señala la bañera antes de jugar con los vasos."
+          "gl": "Sinala a bañeira.",
+          "es": "Señala la bañera."
          }
         },
         {
@@ -2613,8 +2613,8 @@
       "es": "Hojas a contraluz"
      },
      "xesto": {
-      "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-      "es": "Señala tu ojo antes de mirar la hoja a la luz."
+      "gl": "Sinala o teu ollo.",
+      "es": "Señala tu ojo."
      },
      "lamina": "pal_eye"
     },
@@ -2948,8 +2948,8 @@
          "es": "Ojo",
          "lamina": "pal_eye",
          "xesto": {
-          "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-          "es": "Señala tu ojo antes de mirar la hoja a la luz."
+          "gl": "Sinala o teu ollo.",
+          "es": "Señala tu ojo."
          }
         },
         {
@@ -3002,8 +3002,8 @@
          "es": "Ojo",
          "lamina": "pal_eye",
          "xesto": {
-          "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-          "es": "Señala tu ojo antes de mirar la hoja a la luz."
+          "gl": "Sinala o teu ollo.",
+          "es": "Señala tu ojo."
          }
         }
        ]
@@ -3011,57 +3011,57 @@
      },
      "rutinas": {
       "bano": {
-       "gl": "No baño (Follas ao trasluz): di «Eye» coa auga na semana 1, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En el baño (Hojas a contraluz): di «Eye» con el agua en la semana 1, señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "No baño (Follas ao trasluz): di «Eye» coa auga na semana 1, sinala o teu ollo.",
+       "es": "En el baño (Hojas a contraluz): di «Eye» con el agua en la semana 1, señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "comida": {
-       "gl": "Na comida (Follas ao trasluz): di «Eye» na cadeira da mesa na semana 1, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En la comida (Hojas a contraluz): di «Eye» en la trona de la comida en la semana 1, señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "Na comida (Follas ao trasluz): di «Eye» na cadeira da mesa na semana 1, sinala o teu ollo.",
+       "es": "En la comida (Hojas a contraluz): di «Eye» en la trona de la comida en la semana 1, señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "coche": {
-       "gl": "No coche (Follas ao trasluz): di «Eye» suxeitando unha peza segura no asento (sem. 1), sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En el coche (Hojas a contraluz): di «Eye» sujetando una pieza segura en la silla (sem. 1), señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "No coche (Follas ao trasluz): di «Eye» suxeitando unha peza segura no asento (sem. 1), sinala o teu ollo.",
+       "es": "En el coche (Hojas a contraluz): di «Eye» sujetando una pieza segura en la silla (sem. 1), señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (Follas ao trasluz): di «Eye» mentres pomos a roupa na semana 1, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "Al vestirse (Hojas a contraluz): di «Eye» mientras ponemos la ropa en la semana 1, señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "Ao vestirse (Follas ao trasluz): di «Eye» mentres pomos a roupa na semana 1, sinala o teu ollo.",
+       "es": "Al vestirse (Hojas a contraluz): di «Eye» mientras ponemos la ropa en la semana 1, señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (Follas ao trasluz): di «Eye» baixando o ton no conto da semana 1, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "Antes de dormir (Hojas a contraluz): di «Eye» bajando el tono antes de dormir (sem. 1), señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "Antes de durmir (Follas ao trasluz): di «Eye» baixando o ton no conto da semana 1, sinala o teu ollo.",
+       "es": "Antes de dormir (Hojas a contraluz): di «Eye» bajando el tono antes de dormir (sem. 1), señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "parque": {
-       "gl": "No parque (Follas ao trasluz): di «Eye» mirando o aire libre na semana 1, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En el parque (Hojas a contraluz): di «Eye» al aire libre en el parque (sem. 1), señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "No parque (Follas ao trasluz): di «Eye» mirando o aire libre na semana 1, sinala o teu ollo.",
+       "es": "En el parque (Hojas a contraluz): di «Eye» al aire libre en el parque (sem. 1), señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       }
      }
@@ -3384,8 +3384,8 @@
          "es": "Ojo",
          "lamina": "pal_eye",
          "xesto": {
-          "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-          "es": "Señala tu ojo antes de mirar la hoja a la luz."
+          "gl": "Sinala o teu ollo.",
+          "es": "Señala tu ojo."
          }
         },
         {
@@ -3448,8 +3448,8 @@
          "es": "Ojo",
          "lamina": "pal_eye",
          "xesto": {
-          "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-          "es": "Señala tu ojo antes de mirar la hoja a la luz."
+          "gl": "Sinala o teu ollo.",
+          "es": "Señala tu ojo."
          }
         }
        ]
@@ -3457,57 +3457,57 @@
      },
      "rutinas": {
       "bano": {
-       "gl": "No baño (Follas ao trasluz): di «Eye» coa auga na semana 4, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En el baño (Hojas a contraluz): di «Eye» con el agua en la semana 4, señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "No baño (Follas ao trasluz): di «Eye» coa auga na semana 4, sinala o teu ollo.",
+       "es": "En el baño (Hojas a contraluz): di «Eye» con el agua en la semana 4, señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "comida": {
-       "gl": "Na comida (Follas ao trasluz): di «Eye» na cadeira da mesa na semana 4, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En la comida (Hojas a contraluz): di «Eye» en la trona de la comida en la semana 4, señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "Na comida (Follas ao trasluz): di «Eye» na cadeira da mesa na semana 4, sinala o teu ollo.",
+       "es": "En la comida (Hojas a contraluz): di «Eye» en la trona de la comida en la semana 4, señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "coche": {
-       "gl": "No coche (Follas ao trasluz): di «Eye» suxeitando unha peza segura no asento (sem. 4), sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En el coche (Hojas a contraluz): di «Eye» sujetando una pieza segura en la silla (sem. 4), señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "No coche (Follas ao trasluz): di «Eye» suxeitando unha peza segura no asento (sem. 4), sinala o teu ollo.",
+       "es": "En el coche (Hojas a contraluz): di «Eye» sujetando una pieza segura en la silla (sem. 4), señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (Follas ao trasluz): di «Eye» mentres pomos a roupa na semana 4, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "Al vestirse (Hojas a contraluz): di «Eye» mientras ponemos la ropa en la semana 4, señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "Ao vestirse (Follas ao trasluz): di «Eye» mentres pomos a roupa na semana 4, sinala o teu ollo.",
+       "es": "Al vestirse (Hojas a contraluz): di «Eye» mientras ponemos la ropa en la semana 4, señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (Follas ao trasluz): di «Eye» baixando o ton no conto da semana 4, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "Antes de dormir (Hojas a contraluz): di «Eye» bajando el tono antes de dormir (sem. 4), señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "Antes de durmir (Follas ao trasluz): di «Eye» baixando o ton no conto da semana 4, sinala o teu ollo.",
+       "es": "Antes de dormir (Hojas a contraluz): di «Eye» bajando el tono antes de dormir (sem. 4), señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       },
       "parque": {
-       "gl": "No parque (Follas ao trasluz): di «Eye» mirando o aire libre na semana 4, sinala o teu ollo antes de mirar pola folla á luz.",
-       "es": "En el parque (Hojas a contraluz): di «Eye» al aire libre en el parque (sem. 4), señala tu ojo antes de mirar la hoja a la luz.",
+       "gl": "No parque (Follas ao trasluz): di «Eye» mirando o aire libre na semana 4, sinala o teu ollo.",
+       "es": "En el parque (Hojas a contraluz): di «Eye» al aire libre en el parque (sem. 4), señala tu ojo.",
        "en": "Eye",
        "xesto": {
-        "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-        "es": "Señala tu ojo antes de mirar la hoja a la luz."
+        "gl": "Sinala o teu ollo.",
+        "es": "Señala tu ojo."
        }
       }
      }
@@ -3794,8 +3794,8 @@
       "es": "Cada cosa en su cesta"
      },
      "xesto": {
-      "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-      "es": "Señala tu ojo antes de mirar la hoja a la luz."
+      "gl": "Sinala o teu ollo.",
+      "es": "Señala tu ojo."
      },
      "lamina": "pal_eye"
     },
@@ -4132,8 +4132,8 @@
          "es": "Ojo",
          "lamina": "pal_eye",
          "xesto": {
-          "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-          "es": "Señala tu ojo antes de mirar la hoja a la luz."
+          "gl": "Sinala o teu ollo.",
+          "es": "Señala tu ojo."
          }
         }
        ]
@@ -4855,8 +4855,8 @@
       "es": "Templado y frío"
      },
      "xesto": {
-      "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-      "es": "Señala tu ojo antes de mirar la hoja a la luz."
+      "gl": "Sinala o teu ollo.",
+      "es": "Señala tu ojo."
      },
      "lamina": "pal_eye"
     },
@@ -5299,8 +5299,8 @@
          "es": "Ojo",
          "lamina": "pal_eye",
          "xesto": {
-          "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-          "es": "Señala tu ojo antes de mirar la hoja a la luz."
+          "gl": "Sinala o teu ollo.",
+          "es": "Señala tu ojo."
          }
         }
        ]
@@ -5916,8 +5916,8 @@
       "es": "Burbujas que vuelan"
      },
      "xesto": {
-      "gl": "Sinala o teu ollo antes de mirar pola folla á luz.",
-      "es": "Señala tu ojo antes de mirar la hoja a la luz."
+      "gl": "Sinala o teu ollo.",
+      "es": "Señala tu ojo."
      },
      "lamina": "pal_eye"
     },
@@ -8759,8 +8759,8 @@
       "es": "Rodar o no rodar"
      },
      "xesto": {
-      "gl": "Marca tres dedos antes de soltar a pelota.",
-      "es": "Marca tres dedos antes de soltar la pelota."
+      "gl": "Marca tres dedos.",
+      "es": "Marca tres dedos."
      },
      "lamina": "pal_02_one_two_three"
     },
@@ -9346,8 +9346,8 @@
          "es": "Uno, dos, tres",
          "lamina": "pal_02_one_two_three",
          "xesto": {
-          "gl": "Marca tres dedos antes de soltar a pelota.",
-          "es": "Marca tres dedos antes de soltar la pelota."
+          "gl": "Marca tres dedos.",
+          "es": "Marca tres dedos."
          }
         },
         {
@@ -9400,8 +9400,8 @@
          "es": "Uno, dos, tres",
          "lamina": "pal_02_one_two_three",
          "xesto": {
-          "gl": "Marca tres dedos antes de soltar a pelota.",
-          "es": "Marca tres dedos antes de soltar la pelota."
+          "gl": "Marca tres dedos.",
+          "es": "Marca tres dedos."
          }
         }
        ]
@@ -9409,57 +9409,57 @@
      },
      "rutinas": {
       "bano": {
-       "gl": "No baño (Rodar ou non rodar): di «One, two, three» coa auga na semana 3, marca tres dedos antes de soltar a pelota.",
-       "es": "En el baño (Rodar o no rodar): di «One, two, three» con el agua en la semana 3, marca tres dedos antes de soltar la pelota.",
+       "gl": "No baño (Rodar ou non rodar): di «One, two, three» coa auga na semana 3, marca tres dedos.",
+       "es": "En el baño (Rodar o no rodar): di «One, two, three» con el agua en la semana 3, marca tres dedos.",
        "en": "One, two, three",
        "xesto": {
-        "gl": "Marca tres dedos antes de soltar a pelota.",
-        "es": "Marca tres dedos antes de soltar la pelota."
+        "gl": "Marca tres dedos.",
+        "es": "Marca tres dedos."
        }
       },
       "comida": {
-       "gl": "Na comida (Rodar ou non rodar): di «One, two, three» na cadeira da mesa na semana 3, marca tres dedos antes de soltar a pelota.",
-       "es": "En la comida (Rodar o no rodar): di «One, two, three» en la trona de la comida en la semana 3, marca tres dedos antes de soltar la pelota.",
+       "gl": "Na comida (Rodar ou non rodar): di «One, two, three» na cadeira da mesa na semana 3, marca tres dedos.",
+       "es": "En la comida (Rodar o no rodar): di «One, two, three» en la trona de la comida en la semana 3, marca tres dedos.",
        "en": "One, two, three",
        "xesto": {
-        "gl": "Marca tres dedos antes de soltar a pelota.",
-        "es": "Marca tres dedos antes de soltar la pelota."
+        "gl": "Marca tres dedos.",
+        "es": "Marca tres dedos."
        }
       },
       "coche": {
-       "gl": "No coche (Rodar ou non rodar): di «One, two, three» suxeitando unha peza segura no asento (sem. 3), marca tres dedos antes de soltar a pelota.",
-       "es": "En el coche (Rodar o no rodar): di «One, two, three» sujetando una pieza segura en la silla (sem. 3), marca tres dedos antes de soltar la pelota.",
+       "gl": "No coche (Rodar ou non rodar): di «One, two, three» suxeitando unha peza segura no asento (sem. 3), marca tres dedos.",
+       "es": "En el coche (Rodar o no rodar): di «One, two, three» sujetando una pieza segura en la silla (sem. 3), marca tres dedos.",
        "en": "One, two, three",
        "xesto": {
-        "gl": "Marca tres dedos antes de soltar a pelota.",
-        "es": "Marca tres dedos antes de soltar la pelota."
+        "gl": "Marca tres dedos.",
+        "es": "Marca tres dedos."
        }
       },
       "vestirse": {
-       "gl": "Ao vestirse (Rodar ou non rodar): di «One, two, three» mentres pomos a roupa na semana 3, marca tres dedos antes de soltar a pelota.",
-       "es": "Al vestirse (Rodar o no rodar): di «One, two, three» mientras ponemos la ropa en la semana 3, marca tres dedos antes de soltar la pelota.",
+       "gl": "Ao vestirse (Rodar ou non rodar): di «One, two, three» mentres pomos a roupa na semana 3, marca tres dedos.",
+       "es": "Al vestirse (Rodar o no rodar): di «One, two, three» mientras ponemos la ropa en la semana 3, marca tres dedos.",
        "en": "One, two, three",
        "xesto": {
-        "gl": "Marca tres dedos antes de soltar a pelota.",
-        "es": "Marca tres dedos antes de soltar la pelota."
+        "gl": "Marca tres dedos.",
+        "es": "Marca tres dedos."
        }
       },
       "durmir": {
-       "gl": "Antes de durmir (Rodar ou non rodar): di «One, two, three» baixando o ton no conto da semana 3, marca tres dedos antes de soltar a pelota.",
-       "es": "Antes de dormir (Rodar o no rodar): di «One, two, three» bajando el tono antes de dormir (sem. 3), marca tres dedos antes de soltar la pelota.",
+       "gl": "Antes de durmir (Rodar ou non rodar): di «One, two, three» baixando o ton no conto da semana 3, marca tres dedos.",
+       "es": "Antes de dormir (Rodar o no rodar): di «One, two, three» bajando el tono antes de dormir (sem. 3), marca tres dedos.",
        "en": "One, two, three",
        "xesto": {
-        "gl": "Marca tres dedos antes de soltar a pelota.",
-        "es": "Marca tres dedos antes de soltar la pelota."
+        "gl": "Marca tres dedos.",
+        "es": "Marca tres dedos."
        }
       },
       "parque": {
-       "gl": "No parque (Rodar ou non rodar): di «One, two, three» mirando o aire libre na semana 3, marca tres dedos antes de soltar a pelota.",
-       "es": "En el parque (Rodar o no rodar): di «One, two, three» al aire libre en el parque (sem. 3), marca tres dedos antes de soltar la pelota.",
+       "gl": "No parque (Rodar ou non rodar): di «One, two, three» mirando o aire libre na semana 3, marca tres dedos.",
+       "es": "En el parque (Rodar o no rodar): di «One, two, three» al aire libre en el parque (sem. 3), marca tres dedos.",
        "en": "One, two, three",
        "xesto": {
-        "gl": "Marca tres dedos antes de soltar a pelota.",
-        "es": "Marca tres dedos antes de soltar la pelota."
+        "gl": "Marca tres dedos.",
+        "es": "Marca tres dedos."
        }
       }
      }

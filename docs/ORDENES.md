@@ -1196,9 +1196,21 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261228-4 · Cuatro gestos de 0 a 2 años, solo con el gesto
+Estado: abierta
+> «Ok»
+
+Contesta a la pregunta de Claude Code del 28/12/2026: «¿Quito de esos cuatro gestos la segunda parte, la que empieza por antes de?». Dónde se ve: Inicio → En casa → un niño de 0 a 2 años → Hoy con Lúa → las palabras de la semana, y las rutinas del proyecto del mes. Quedan así: Hand, «Enseña la palma abierta»; Bath time, «Señala la bañera»; Eye, «Señala tu ojo»; One, two, three, «Marca tres dedos».
+Fuente: tools/gen_acopros_0_2.py, de donde sale assets/content/acopros/proxectos_0_2.json.
+
+- [ ] Los cuatro gestos dicen solo el gesto, en gallego y en castellano, en todos los sitios donde salen (palabra, semana, apoyo y rutinas), y un test falla si vuelve la segunda parte · evidencia:
+- [ ] Ningún otro gesto de 0 a 2 años cambia · evidencia:
+
 ## O-20261228-3 · Un único build, cuando todo el trabajo esté terminado
 Estado: abierta
 > «Cuando termines de todo el trabajo envía el build, solo tendremos un único build y se realizará cuando todo esté terminado»
+>
+> «Antes de enviar build debe estar todo listo»
 
 Es el permiso de Frank para el lanzamiento, con su condición: antes tienen que estar terminadas O-20261228-1 y O-20261228-2. Un solo lanzamiento para iPhone y Android.
 Fuente: CLAUDE.md, reglas R-CAPTURA y R-UN-BUILD; tools/frenos_frank.py y docs/VISTO_BUENO.md.
@@ -1213,6 +1225,8 @@ Estado: abierta
 > «Estoy de acuerdo aplícalo a todas las edades»
 >
 > «Aquí aquí hay un error yo te ordené terminar toda las edades, no funera todas y absolutamente todas las edades»
+>
+> «Por qué la guía de cada día de 4 a 5 sale distinta al resto si te pedí que se hicieran todas las edades por igual»
 
 Contesta a las primeras capturas de O-20261228-1 (4 a 5 años) y a la semana que cambiaba de palabras a mitad. Dónde se ve: Inicio → En casa → un niño de cualquier edad → Hoy con Lúa → la rueda, lo que abre cada día y el registro; y, para la cuenta de la semana, también Inicio → En la escuela → Hoy.
 Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3, y la orden O-20261228-1; los datos de cada edad salen de assets/content/leccions/leccions.json, assets/content/escenas/escenas_curso_2_3.json, assets/content/steam/steam_do_mes.json y, de 0 a 2 años, del proyecto del mes.
@@ -1220,6 +1234,7 @@ Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3, y la orden O-20261228-1
 - [ ] La semana va de lunes a domingo en las cinco edades, en casa y en el aula: dentro de una semana no cambian ni el tema ni las tres palabras, y en un curso salen las 40 · evidencia:
 - [ ] De 2 a 3, de 3 a 4 y de 5 a 6 años: la rueda con icono y verbo, la entrada, la actividad propia de cada día y los tres bloques, en las 40 semanas · evidencia:
 - [ ] De 0 a 2 años: lo mismo, con textos y tiempos para un bebé y sin quitar nada de su proyecto · evidencia:
+- [ ] Las cinco edades llevan la misma guía, con las mismas piezas en los siete días (icono, verbo, entrada, actividad propia, tres bloques y registro); un test falla si a una edad le falta una pieza que otra tiene · evidencia:
 - [ ] Los textos cambian con la edad: lo que se espera de un bebé no es lo que se espera de un niño de cinco años · evidencia:
 - [ ] En las cinco edades no desaparece ninguna palabra, pregunta ni paso (R-3569) · evidencia:
 - [ ] De 2 a 3 años, el experimento de diciembre suelta en casa una piedra grande, de más de cinco centímetros, y no una nuez (pregunta de Claude Code del 28/12/2026 y «Ok» de Frank) · evidencia:

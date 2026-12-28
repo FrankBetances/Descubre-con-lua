@@ -342,6 +342,14 @@ class VistaDaGuia extends StatelessWidget {
             ],
           ),
         ),
+      if (a.conexion case final c?) ...[
+        ConexionVista(
+          conexion: c,
+          lang: lang,
+          audioService: audioService,
+        ),
+        const SizedBox(height: 10),
+      ],
       if (a.palabra case final p?) ...[
         Center(
           child: Column(children: [

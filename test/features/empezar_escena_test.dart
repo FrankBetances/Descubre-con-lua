@@ -219,9 +219,18 @@ void main() {
         final hoy = escena.paraElDia(2);
         final primera = find.text('Pregunta 1 de ${hoy.cadena.length}');
         final filas = <String>{};
-        for (var i = 0; i < 12 && primera.evaluate().isEmpty; i++) {
-          for (final w in escena.palabrasDelDia(2)) {
-            final en = escena.palabras[w.clave]!.en;
+        // O-20261228-2: de 0 a 2 las de la lista son las de la semana del
+        // proyecto; después de la pausa sigue la escena, con sus preguntas.
+        final daLista = c == 'curso_0_2'
+            ? [
+                for (final w in Proxectos02.lidos!.doMes(10)!.daSemana(1)) w.en,
+              ]
+            : [
+                for (final w in escena.palabrasDelDia(2))
+                  escena.palabras[w.clave]!.en,
+              ];
+        for (var i = 0; i < 30 && primera.evaluate().isEmpty; i++) {
+          for (final en in daLista) {
             if (find.byKey(ValueKey('guia_fila_$en')).evaluate().isNotEmpty) {
               filas.add(en);
             }
@@ -231,10 +240,7 @@ void main() {
         }
         // Con el cupo de la semana, como en el resto de cursos.
         expect(filas, isNotEmpty);
-        expect(filas, {
-          for (final w in escena.palabrasDelDia(2).take(filas.length))
-            escena.palabras[w.clave]!.en,
-        });
+        expect(filas, daLista.take(filas.length).toSet());
         expect(primera, findsOneWidget);
         return;
       }

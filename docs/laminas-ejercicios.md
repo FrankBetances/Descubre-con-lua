@@ -2,7 +2,7 @@
 
 Generado por `tools/gen_laminas_palabras.py`. Una fila por palabra o frase que se enseña (lección paso a paso, palabras del día, TPR y proyecto de 0-2).
 
-Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía: 0** (las cuenta y las nombra `python3 tools/check_laminas_leccion.py`).
+Con lámina: 4485. Sin lámina por decisión de Frank: 0. **Sin lámina todavía: 0** (las cuenta y las nombra `python3 tools/check_laminas_leccion.py`).
 
 | Palabra (en) | gl | es | Gesto | Lámina | Nueva o reutilizada | Por qué coincide |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -962,7 +962,6 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Drop a light feather | Deixa caer unha pluma lixeira | Deja caer una pluma ligera | Dejar caer la mano despacio | `pal_drop_a_light_feather` | nova | Mano soltando una pluma blanca ligera que cae despacio. |
 | Drop a stone | Deixar caer unha pedra | Dejar caer una piedra | Soltar la piedra y mirar | `pal_drop_a_stone` | nova | Piedra cayendo verticalmente hacia el agua creando ondas al caer. |
 | Drop by drop | Pinga a pinga | Gota a gota | Dejar caer gotas una a una | `pal_drop_by_drop` | nova | Cuentagotas dejando caer gotas de agua una a una. |
-| Drop the nut! | Solta a noz! | ¡Suelta la nuez! | — | `pal_drop` | reutilizada | Frase do STEAM do mes representada pola lámina de «drop» (pal_drop). |
 | Drop! | Pinga | Gota | Abrir la mano y dejar caer un pañuelo | `pal_drop` | composta | Gota cayendo justo sobre la superficie del agua. |
 | Droplet | Pinguiña | Gotita | Tocar la mano con un dedo | `pal_droplet` | banco | Gotita de agua azul. |
 | Drowsy | Adormecido | Adormilado | Inclinar la cabeza | `pal_drowsy` | nova | Niño adormilado inclinando la cabeza hacia un lado con ojos pesados. |
@@ -1054,7 +1053,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Explore | Explorar | Explorar | Caminar despacio mirándolo todo con curiosidad | `pal_explore` | composta | Lupa y brújula explorando objetos y caminos nuevos. |
 | Express | Expresar | Expresar | Abrir las manos desde el pecho | `pal_xesto_express` | nova | Dibuja el gesto de su acción TPR, «Abrir las manos desde el pecho», con lo que nombra la palabra. |
 | Eye to eye | Ollo con ollo | Ojo con ojo | Mirarse a los ojos, uno frente al otro | `pal_eye_to_eye` | nova | Adulto a la misma altura mirando frente a frente a los ojos del bebé. |
-| Eye | Ollo | Ojo | Señala tu ojo antes de mirar la hoja a la luz. | `pal_eye` | banco | Ojo abierto mirando al frente. |
+| Eye | Ollo | Ojo | Señala tu ojo. | `pal_eye` | banco | Ojo abierto mirando al frente. |
 | Eyebrows | Cellas | Cejas | Pasar el dedo por las cejas | `pal_eyebrows` | composta | Dos ojos con las cejas marcadas justo encima. |
 | Eyelashes | Pestanas | Pestañas | Parpadear despacio cerca del bebé | `pal_eyelashes` | nova | Ojo grande de cerca destacando sus largas pestañas oscuras. |
 | Eyes | Ollos | Ojos | Señalar los ojos con suavidad | `pal_eyes` | banco | Dos ojos abiertos mirando. |
@@ -1475,7 +1474,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | Hand towel | Toalla de mans | Toalla de manos | Secar las manos en la toalla | `pal_hand_towel` | composta | Toalla colgada junto a dos manos secándose. |
 | Hand up | Man arriba | Mano arriba | Levantar la mano | `pal_cur_hand_up` | nova | Un niño en su mesa con la mano levantada. |
 | Hand wave | Saúdo coa man | Saludo con la mano | Saludar a todos | `pal_hand_wave` | banco | Mano abierta moviéndose de lado a lado para saludar. |
-| Hand | Man | Mano | Enseña la palma abierta antes de golpear. | `pal_hand` | banco | Mano abierta con los cinco dedos. |
+| Hand | Man | Mano | Enseña la palma abierta. | `pal_hand` | banco | Mano abierta con los cinco dedos. |
 | Handle | Asa | Asidero | Agarrarse al asidero | `pal_handle` | nova | Mano agarrándose al asidero metálico de la puerta. |
 | Handmade | Feito a man | Hecho a mano | Enseñar las manos | `pal_handmade` | nova | Dos manos pegando y creando una manualidad de papel sobre la mesa. |
 | Handprint | Pegada da man | Huella de la mano | Posar la mano con pintura en el papel | `pal_handprint` | nova | Huella de mano estampada con pintura roja sobre un folio. |
@@ -2403,7 +2402,7 @@ Con lámina: 4486. Sin lámina por decisión de Frank: 0. **Sin lámina todavía
 | One more sleep! | Só unha noite máis! | ¡Solo una noche más! | Enseñar un dedo | `pal_xesto_one_more_sleep` | nova | Dibuja el gesto de su acción TPR, «Enseñar un dedo», con lo que nombra la palabra. |
 | One peg, two pegs | Unha pinza, dúas pinzas | Una pinza, dos pinzas | Poner una pinza y luego otra | `pal_one_peg_two_pegs` | nova | Cuerda tendida con una pinza roja a un lado y dos pinzas azules al otro. |
 | One step, two steps | Un paso, dous pasos | Un paso, dos pasos | Dar un paso y luego dos | `pal_xesto_one_step_two_steps` | nova | Dibuja el gesto de su acción TPR, «Dar un paso y luego dos», con lo que nombra la palabra. |
-| One, two, three | Un, dous, tres | Uno, dos, tres | Marca tres dedos antes de soltar la pelota. | `pal_02_one_two_three` | nova | Tres torres en escaleira con 1, 2 e 3 puntos para One, two, three. |
+| One, two, three | Un, dous, tres | Uno, dos, tres | Marca tres dedos. | `pal_02_one_two_three` | nova | Tres torres en escaleira con 1, 2 e 3 puntos para One, two, three. |
 | One, two, toes | Un, dous, dedos dos pés | Uno, dos, deditos | Contar dos deditos de los pies | `pal_one_two_toes` | nova | Dedo tocando y contando suavemente los deditos de un pie descalzo. |
 | Onion | Cebola | Cebolla | Frotarse los ojos | `pal_cur_onion` | banco | Fluent «Onion»: enseña «onion» o su gesto (currículo 2-6, O-20261217-7). |
 | Oops, it spilled! | Ai, verteuse! | ¡Uy, se ha derramado! | Señalar el agua y reír | `pal_oops_it_spilled` | nova | Vaso volcado de lado dejando todo un charco de agua derramada. |

@@ -1223,22 +1223,34 @@ void main() {
               .readAsStringSync(),
         ) as Map<String, dynamic>,
       ).da(toca.dia.mesCalendario, toca.dia.semana)!;
-      final doDia = escena.palabrasDelDia(toca.dia.dia);
-      for (final w in doDia) {
+      // O-20261228-2: con a guía, as palabras do día van xuntas na lista.
+      final doDia = {
+        for (final w in escena.palabrasDelDia(toca.dia.dia)) w.en,
+      };
+      final vistas = <String>{};
+      for (var i = 0; i < 6 && vistas.length < doDia.length; i++) {
         await tester.tap(find.byKey(const Key('leccion_continuar')));
         await Pasarela.asentar(tester);
-        expect(
-          tester
-              .widget<BotonEscuchar>(find
-                  .descendant(
-                    of: find.byKey(const Key('leccion_paso')),
-                    matching: find.byType(BotonEscuchar),
-                  )
-                  .first)
-              .texto,
-          w.en,
-        );
+        final lista = find
+            .descendant(
+              of: find.byKey(const Key('leccion_paso')),
+              matching: find.byType(Scrollable),
+            )
+            .first;
+        for (final en in doDia) {
+          if (find.byKey(const Key('guia_tres')).evaluate().isNotEmpty) break;
+          final fila = find.byKey(ValueKey('guia_fila_$en'));
+          if (fila.evaluate().isEmpty && i > 0) {
+            try {
+              await tester.scrollUntilVisible(fila, 200, scrollable: lista);
+            } on StateError {
+              // Esta pantalla non a ten.
+            }
+          }
+          if (fila.evaluate().isNotEmpty) vistas.add(en);
+        }
       }
+      expect(vistas, doDia);
       await tester.tap(find.byKey(const Key('leccion_pechar')));
       await Pasarela.asentar(tester);
 
