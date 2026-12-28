@@ -996,8 +996,14 @@ void main() {
       (t) async {
     final xoves = DateTime(2026, 10, 8, 18);
     for (final (lang, texto) in [
-      (AppLanguage.es, 'El experimento de la semana, y hoy manda Uxía.'),
-      (AppLanguage.gl, 'O experimento da semana, e hoxe manda Uxía.'),
+      (
+        AppLanguage.es,
+        'El experimento de la semana, y hoy manda Uxía. 10 minutos.'
+      ),
+      (
+        AppLanguage.gl,
+        'O experimento da semana, e hoxe manda Uxía. 10 minutos.'
+      ),
     ]) {
       await abrirHoxe(t, xoves, lang: lang);
       expect(find.text(texto), findsOneWidget);
