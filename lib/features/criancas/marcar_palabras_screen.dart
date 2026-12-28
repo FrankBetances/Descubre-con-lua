@@ -163,7 +163,7 @@ class IntroRexistro extends StatelessWidget {
               Text(
                 t('para_que'),
                 style: const TextStyle(
-                  fontSize: 13.5,
+                  fontSize: 14,
                   height: 1.3,
                   color: AppTheme.textSecondary,
                 ),
@@ -187,7 +187,7 @@ class ApoioRexistro extends StatelessWidget {
           t('apoio'),
           key: const Key('rexistro_apoio'),
           style: const TextStyle(
-            fontSize: 13.5,
+            fontSize: 14,
             height: 1.35,
             color: AppTheme.textSecondary,
           ),
@@ -299,7 +299,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
               t(o),
               textAlign: TextAlign.center,
               style: TextStyle(
-                fontSize: 13.5,
+                fontSize: 14,
                 height: 1.2,
                 fontWeight: FontWeight.w800,
                 color: sel ? Colors.white : AppTheme.textPrimary,
@@ -310,7 +310,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
               pista(o),
               textAlign: TextAlign.center,
               style: TextStyle(
-                fontSize: 12,
+                fontSize: 14,
                 height: 1.2,
                 color: sel ? Colors.white : AppTheme.textSecondary,
               ),
@@ -452,7 +452,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
                         TarxetaMarcarPalabra.textoEscoitas(escoitas, language),
                         key: ValueKey('escoitas_$clave'),
                         style: const TextStyle(
-                          fontSize: 13,
+                          fontSize: 14,
                           color: AppTheme.textSecondary,
                         ),
                       ),
@@ -490,7 +490,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
                             ? 'non_sei_lua_xa'
                             : '${o}_lua'),
                         style: const TextStyle(
-                          fontSize: 13.5,
+                          fontSize: 14,
                           height: 1.3,
                           fontWeight: FontWeight.w700,
                           color: AppTheme.textPrimary,
@@ -554,7 +554,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
                               texto,
                               textAlign: TextAlign.center,
                               style: const TextStyle(
-                                fontSize: 13.5,
+                                fontSize: 14,
                                 fontWeight: FontWeight.w800,
                                 color: AppTheme.textPrimary,
                               ),
