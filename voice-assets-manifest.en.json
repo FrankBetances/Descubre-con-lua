@@ -2,9 +2,9 @@
  "lang": "en",
  "voice": "LJSpeech (en-US) · rhasspy/piper-voices",
  "peakDbfs": -3.0,
- "entries": 36226,
- "totalBytes": 535951083,
- "totalSeconds": 96232.33,
+ "entries": 36223,
+ "totalBytes": 535930800,
+ "totalSeconds": 96229.07,
  "files": [
   {
    "id": "en_child_0006bc19_39",
@@ -11591,12 +11591,6 @@
    "file": "en_child_2c1273fb_56.m4a",
    "seconds": 4.08,
    "bytes": 22204
-  },
-  {
-   "id": "en_child_2c16987b_13",
-   "file": "en_child_2c16987b_13.m4a",
-   "seconds": 0.96,
-   "bytes": 6119
   },
   {
    "id": "en_child_2c1e876c_9",
@@ -84407,12 +84401,6 @@
    "file": "en_slow_2c1273fb_56.m4a",
    "seconds": 5.93,
    "bytes": 31439
-  },
-  {
-   "id": "en_slow_2c16987b_13",
-   "file": "en_slow_2c16987b_13.m4a",
-   "seconds": 1.39,
-   "bytes": 8277
   },
   {
    "id": "en_slow_2c1e876c_9",
@@ -159215,12 +159203,6 @@
    "file": "en_tutor_2c15d842_37.m4a",
    "seconds": 2.0,
    "bytes": 11345
-  },
-  {
-   "id": "en_tutor_2c16987b_13",
-   "file": "en_tutor_2c16987b_13.m4a",
-   "seconds": 0.91,
-   "bytes": 5887
   },
   {
    "id": "en_tutor_2c1eb64b_29",

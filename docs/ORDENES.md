@@ -1211,6 +1211,8 @@ Estado: abierta
 > «Cuando termines de todo el trabajo envía el build, solo tendremos un único build y se realizará cuando todo esté terminado»
 >
 > «Antes de enviar build debe estar todo listo»
+>
+> «Y cuando termines lanzas el build»
 
 Es el permiso de Frank para el lanzamiento, con su condición: antes tienen que estar terminadas O-20261228-1 y O-20261228-2. Un solo lanzamiento para iPhone y Android.
 Fuente: CLAUDE.md, reglas R-CAPTURA y R-UN-BUILD; tools/frenos_frank.py y docs/VISTO_BUENO.md.
