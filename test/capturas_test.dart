@@ -8,6 +8,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:descubre_con_lua/data/models/guia_dias_model.dart';
+import 'package:descubre_con_lua/core/curriculum/escenas.dart';
 import 'package:descubre_con_lua/features/aprender/materias.dart';
 import 'package:descubre_con_lua/features/aprender/views/aprender_xogando_screen.dart';
 import 'package:descubre_con_lua/features/aprender/views/materia_screen.dart';
@@ -136,6 +138,15 @@ Future<void> avanzarXogo(WidgetTester t, int paso) async {
   }
 }
 
+/// Las cinco edades, en su orden.
+const _idades = [
+  'curso_0_2',
+  'curso_2_3',
+  'curso_3_4',
+  'curso_4_5',
+  'curso_5_6',
+];
+
 void main() {
   final salida = Directory('docs/capturas');
 
@@ -210,6 +221,9 @@ void main() {
     // Lo que las pantallas leen del paquete por su cuenta, ya leído desde
     // disco: un futuro del paquete abierto bajo el reloj falso no termina
     // nunca, y colgaba la captura siguiente que lo esperase.
+    // La caché del paquete se vacía por lo mismo: guarda la lectura que otra
+    // captura dejó a medias.
+    rootBundle.clear();
     String ler(String r) => File(r).readAsStringSync();
     PlanCurricular.sembrar(PlanCurricular.fromRaw(
         [for (final f in PlanCurricular.ficheiros) ler(f)],
@@ -222,6 +236,16 @@ void main() {
     Normativa.sembrar(Normativa.fromRaw(ler(Normativa.assetPath)));
     GuiaDeCasa.sembrar(GuiaDeCasa.fromRaw(
         ler(GuiaDeCasa.guiaAsset), ler(GuiaDeCasa.idadeAsset)));
+    // La guía de cada día y las escenas de las cinco edades (O-20261228-5).
+    GuiaDias.sembrar(GuiaDias.fromRaw(ler(GuiaDias.assetPath)));
+    for (final c in _idades) {
+      if (EscenasRepositorio.sync(c) != null) continue;
+      EscenasRepositorio.poner(
+          c,
+          EscenasCurso.fromJson(
+              json.decode(ler('assets/content/escenas/escenas_$c.json'))
+                  as Map<String, dynamic>));
+    }
     await EstimulacionUi.cargar();
     await Proxectos02.cargar();
     await ArEstimulacionPlan.cargar();
@@ -366,6 +390,10 @@ void main() {
 
     /// Otro fichero, para lo que se mira y no va al manual.
     String? ficheiro,
+
+    /// Una pantalla que en la app se abre desde otra: se retrata igual, con su
+    /// flecha de volver. Suelta saldría sin ella y con el título en el borde.
+    bool conVolta = false,
   }) async {
     await calentarMascota(tester);
 
@@ -377,9 +405,14 @@ void main() {
       MaterialApp(
         theme: tema ?? AppTheme.lightTheme,
         debugShowCheckedModeBanner: false,
-        home: pantalla,
+        home: conVolta ? const SizedBox() : pantalla,
       ),
     );
+    if (conVolta) {
+      tester.state<NavigatorState>(find.byType(Navigator)).push(
+            MaterialPageRoute<void>(builder: (_) => pantalla),
+          );
+    }
     await tester.pumpAndSettle();
 
     // La gata y las insignias se leen del paquete, que es E/S REAL, y bajo el
@@ -1766,6 +1799,71 @@ void main() {
           antesDeRetratar: (t) => abrirDeHoxe(t, 'semana'));
     });
 
+    // O-20261228-5: la guía de cada día. La entrada del lunes en las cinco
+    // edades y, de 4 a 5 años, la actividad de cada día de la semana.
+    CriancasStore unNeno(String curso) => CriancasStore.enMemoria([
+          Crianza(
+              id: 'c1',
+              nome: 'Uxía',
+              idade: _idades.indexOf(curso) + 1,
+              curso: curso),
+        ]);
+    Widget guiaDe(String curso, DateTime agora) => PortalFamiliasScreen(
+          repository: contenido,
+          audioService: MockOfflineAudioService(),
+          currentLanguage: lang,
+          onToggleLanguage: () {},
+          calendario: CalendarioStore(overrideDirectory: tmp.path),
+          criancas: unNeno(curso),
+          agora: agora,
+        );
+    Future<void> abrirDia(WidgetTester t, int i) async {
+      final nodo = find.byKey(ValueKey('learn_nodo_$i'));
+      expect(nodo, findsOneWidget);
+      await t.ensureVisible(nodo);
+      await t.pumpAndSettle();
+      await t.tap(nodo);
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('leccion_continuar')), findsOneWidget);
+    }
+
+    for (final curso in _idades) {
+      testWidgets('guía do día · $curso · $l', (tester) async {
+        await contidoDeHoxe(tester);
+        await capturar(
+          tester,
+          'guia-dia-${curso.substring(6).replaceAll('_', '-')}-$l',
+          guiaDe(curso, DateTime(2026, 10, 5, 18)),
+          tema: AppTheme.temaFamilias,
+          antesDeRetratar: (t) => abrirDia(t, 0),
+        );
+      });
+    }
+    for (final (i, nome) in const [
+      'luns',
+      'martes',
+      'mercores',
+      'xoves',
+      'venres',
+      'domingo',
+    ].indexed) {
+      testWidgets('guía da semana · $nome · $l', (tester) async {
+        await contidoDeHoxe(tester);
+        await capturar(
+          tester,
+          'guia-semana-$nome-$l',
+          guiaDe('curso_4_5', DateTime(2026, 10, i == 5 ? 11 : 9, 18)),
+          tema: AppTheme.temaFamilias,
+          antesDeRetratar: (t) async {
+            await abrirDia(t, i);
+            await t.tap(find.byKey(const Key('leccion_continuar')));
+            await t.pumpAndSettle();
+            expect(find.byKey(const ValueKey('guia_bloco_1')), findsOneWidget);
+          },
+        );
+      });
+    }
+
     // O-20261226-4: las tarjetas de Hoy y las que más usa la familia.
     for (final (nome, id) in const [
       ('hoxe-tarxetas', null),
@@ -1847,6 +1945,7 @@ void main() {
           agora: venres,
         ),
         tema: AppTheme.temaFamilias,
+        conVolta: true,
       );
     });
 
@@ -1875,6 +1974,7 @@ void main() {
             eDomingo: domingo,
           ),
           tema: AppTheme.temaFamilias,
+          conVolta: true,
         );
       });
     }
@@ -1886,6 +1986,7 @@ void main() {
         'p11-tarxeta-escola-$l',
         TarxetaEscolaScreen(store: s, crianza: s.criancas[2], language: lang),
         tema: AppTheme.temaFamilias,
+        conVolta: true,
       );
     });
   }

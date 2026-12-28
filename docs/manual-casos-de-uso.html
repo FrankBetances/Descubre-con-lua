@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Descubre con Lúa · Manual de uso</title>
 <!--
   FUENTE ÚNICA del manual. De este fichero salen los tres formatos:
@@ -10,183 +11,242 @@
     · Word  — docs/build-docx.py
   No se edita el Word ni el PDF: se edita esto y se reconstruyen.
 
-  Rehecho entero el 26/11/2026 (orden de Frank O-20261126-7: «un manual
-  íntegro nuevo, rehecho y maquetado de nuevo completo»). Las capturas salen
-  de test/capturas_test.dart, en gallego y en castellano.
+  Maquetado de nuevo el 28/12/2026 (orden de Frank O-20261228-5), con los
+  colores y las letras de la app. Las capturas salen de
+  test/capturas_test.dart, en gallego y en castellano. Las letras, los logos y
+  Lúa van copiados en docs/fuentes y docs/marca porque la página web solo
+  publica docs/.
 
   QUIÉN LO LEE: el Concello, una maestra, una familia, alguien que evalúa el
   proyecto. Aquí no entra nada de la obra por dentro: se cuenta lo que la app
   hace y dónde está cada cosa.
 -->
 <style>
+  @font-face { font-family: "Newsreader"; font-weight: 600; src: url("fuentes/Newsreader-SemiBold.ttf"); }
+  @font-face { font-family: "Newsreader"; font-weight: 500; font-style: italic; src: url("fuentes/Newsreader-MediumItalic.ttf"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url("fuentes/PlusJakartaSans-Regular.ttf"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 600; src: url("fuentes/PlusJakartaSans-SemiBold.ttf"); }
+  @font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url("fuentes/PlusJakartaSans-Bold.ttf"); }
   :root {
-    --casa: #B45309;      /* naranja de Na casa */
-    --casa-claro: #FFF4E6;
-    --escola: #0F766E;    /* verde azulado del Modo Aula */
-    --escola-claro: #E6F4F2;
-    --ink: #1F2937;
-    --ink2: #4B5563;
-    --muted: #6B7280;
-    --line: #E5E7EB;
-    --primary: #0F766E;
+    --tinta: #0A1E2E; --petroleo: #0F6B7A; --turquesa: #00C8BE; --gris: #475569; --linea: #DCE9E6;
+    --menta: #86E3D4; --coral: #FFB3A0; --ceo: #A3D3FF; --verde: #AEE39A; --lila: #CDB8FF; --rosa: #FFB5D2;
   }
-  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  @page { size: A4; margin: 15mm 15mm 17mm;
+          @bottom-left { content: "Descubre con Lúa · Manual de uso"; font: 600 7.5pt "Plus Jakarta Sans"; color: #475569; }
+          @bottom-right { content: counter(page); font: 700 8.5pt "Plus Jakarta Sans"; color: #0F6B7A; } }
+  @page portada { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
   * { box-sizing: border-box; }
-  body { font-family: "Fredoka", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         color: var(--ink); font-size: 10.5pt; line-height: 1.5; margin: 0; }
-  h2 { font-size: 18pt; color: var(--primary); margin: 0 0 10px; line-height: 1.2; }
-  h3 { font-size: 13pt; color: var(--ink); margin: 16px 0 6px; }
-  h4 { font-size: 11pt; color: var(--ink2); margin: 12px 0 4px; }
-  p { margin: 0 0 7px; }
-  ul, ol { margin: 0 0 8px 18px; padding: 0; }
-  li { margin: 0 0 3px; }
-  .small { font-size: 9pt; } .muted { color: var(--muted); }
-  h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
-  p:has(+ table), p:has(+ .shots) { break-after: avoid; page-break-after: avoid; }
-  section.page-break { page-break-before: always; }
+  body { font-family: "Plus Jakarta Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: var(--tinta); font-size: 9.8pt; line-height: 1.5; margin: 0;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+  h2, h3, h4 { font-family: "Newsreader", Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0;
+               break-after: avoid; page-break-after: avoid; }
+  h3 { font-size: 15pt; margin: 5mm 0 2mm; }
+  h4 { font-size: 12.5pt; margin: 0 0 1.5mm; }
+  p { margin: 0 0 2.4mm; orphans: 3; widows: 3; }
+  ul, ol { margin: 0 0 3mm 5mm; padding: 0; }
+  li { margin: 0 0 1.2mm; }
+  li::marker { color: var(--petroleo); font-weight: 700; }
+  .small { font-size: 8.5pt; } .muted { color: var(--gris); }
+  section.page-break { break-before: page; page-break-before: always; }
 
-  /* Cabecera de capítulo: número, banda de color y título. */
-  .chapter-kicker { display: inline-block; font-size: 8.5pt; font-weight: 700;
-                    letter-spacing: .1em; text-transform: uppercase; color: #fff;
-                    background: var(--primary); border-radius: 4px; padding: 2px 8px;
-                    margin: 0 0 6px; }
-  section.casa .chapter-kicker { background: var(--casa); }
-  section.casa h2 { color: var(--casa); }
+  .campo-menta { background: var(--menta); } .campo-coral { background: var(--coral); }
+  .campo-ceo { background: var(--ceo); } .campo-verde { background: var(--verde); }
+  .campo-lila { background: var(--lila); } .campo-rosa { background: var(--rosa); }
 
-  /* Portada */
-  .cover { page-break-after: always; padding-top: 40mm; text-align: left; }
-  .cover .brand { display: inline-block; background: var(--escola-claro); color: var(--escola);
-                  font-weight: 700; font-size: 10pt; border-radius: 999px; padding: 4px 12px;
-                  margin-bottom: 16px; }
-  .cover .title { font-size: 34pt; font-weight: 800; line-height: 1.05; color: var(--escola);
-                  margin: 0 0 10px; }
-  .cover .subtitle { font-size: 14pt; color: var(--ink2); margin: 0 0 28px; }
-  .cover .rule { height: 5px; width: 140px; background: var(--casa); border-radius: 3px;
-                 margin: 0 0 18px; }
-  .cover .meta { color: var(--muted); font-size: 10pt; }
-  .cover .marcas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34mm; }
-  .cover .marcas figure { margin: 0; width: 38mm; text-align: center; }
-  .cover .marcas img { max-width: 100%; max-height: 18mm; object-fit: contain; }
-  .cover .marcas figcaption { font-size: 7.5pt; color: var(--muted); margin-top: 3px; }
+  /* Portada: un campo entero de color, con Lúa en su medallón. */
+  .cover { page: portada; position: relative; width: 210mm; height: 296.5mm; overflow: hidden;
+           background: var(--menta); padding: 22mm 18mm 0; break-after: page; }
+  .cover .brand { display: inline-block; background: var(--tinta); color: #fff; font-weight: 700;
+                  font-size: 9.5pt; border-radius: 99px; padding: 2mm 5mm; margin-bottom: 9mm; }
+  .cover .title { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 50pt; line-height: 1; margin: 0 0 6mm; }
+  .cover .title em { font-weight: 500; color: var(--petroleo); }
+  .cover .subtitle { font-size: 14pt; line-height: 1.4; max-width: 118mm; text-wrap: balance; margin: 0 0 9mm; }
+  .cover .medallon { position: absolute; right: 18mm; top: 22mm; width: 38mm; height: 38mm; border-radius: 50%;
+                     background: var(--turquesa); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+  .cover .medallon img { width: 25mm; margin-bottom: 2mm; }
+  .cover .pantallas { display: flex; gap: 6mm; align-items: flex-start; }
+  .cover .pantallas img { width: 54mm; border-radius: 6mm; border: 1.4mm solid var(--tinta); background: #fff; }
+  .cover .pantallas img:nth-child(2) { margin-top: 9mm; }
+  .cover .pe { position: absolute; left: 0; right: 0; bottom: 0; background: #fff; border-radius: 10mm 10mm 0 0; padding: 8mm 18mm 9mm; }
+  .cover .meta { color: var(--gris); font-size: 9pt; margin: 0 0 5mm; }
+  .cover .marcas { display: flex; gap: 8mm; align-items: flex-end; justify-content: space-between; }
+  .cover .marcas figure { margin: 0; flex: 1; text-align: center; }
+  .cover .marcas img { max-width: 100%; height: 14mm; object-fit: contain; }
+  .cover .marcas figcaption { font-size: 6.8pt; line-height: 1.3; color: var(--gris); margin-top: 1.5mm; min-height: 2.6em; }
 
   /* Índice */
+  .indice h2 { font-size: 30pt; margin: 0 0 4mm; }
   .toc { list-style: none; margin: 0; padding: 0; }
-  .toc li { margin: 0 0 4px; padding-left: 12px; }
-  .toc li.section-label { padding-left: 0; margin-top: 12px; color: var(--primary);
-                          font-weight: 700; font-size: 9pt; text-transform: uppercase;
-                          letter-spacing: .08em; }
-  .toc .num { display: inline-block; min-width: 26px; font-weight: 700; color: var(--primary); }
+  .toc li { margin: 0; border-bottom: 1px solid var(--linea); }
+  .toc li a { display: flex; align-items: baseline; gap: 5mm; padding: 1.9mm 0; }
+  .toc li.section-label { border: 0; margin: 5.5mm 0 1mm; color: var(--petroleo); font-weight: 700; font-size: 9.5pt; }
+  .toc .num { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; font-size: 15pt; flex: 0 0 9mm; color: var(--petroleo); }
+  .toc .txt { font-size: 10.8pt; }
+
+  /* Cabecera de capítulo: su campo de color, con el número grande. */
+  .cap { position: relative; border-radius: 7mm; padding: 6mm 34mm 5mm 8mm; margin: 0 0 4mm; break-inside: avoid; break-after: avoid; }
+  .cap-num { position: absolute; right: 8mm; top: 2mm; font-family: "Newsreader", Georgia, serif; font-style: italic;
+             font-weight: 500; font-size: 52pt; line-height: 1.1; color: var(--tinta); opacity: .85; }
+  .chapter-kicker { font-weight: 700; font-size: 8.5pt; margin: 0 0 1.5mm; }
+  .cap h2 { font-size: 23pt; }
+  .cap-entrada { font-size: 11pt; margin: 2mm 0 0; }
+
+  /* Ficha: la explicación a un lado y la pantalla en las dos lenguas al otro. */
+  .ficha { display: flex; gap: 6mm; align-items: center; border-radius: 7mm; padding: 4mm 6mm; margin: 0 0 4mm; break-inside: avoid; }
+  .ficha-texto { flex: 1; min-width: 0; }
+  .ficha-texto h3 { font-size: 16pt; margin: 0 0 2.5mm; }
+  .ficha-texto p:last-child, .ficha-texto ul:last-child, .ficha-texto ol:last-child { margin-bottom: 0; }
+  .ficha-texto .minutos { font-size: 10.5pt; }
+  .ficha-texto li::marker { color: var(--tinta); }
+  .pair { display: flex; gap: 4mm; break-inside: avoid; }
+  .pair figure { margin: 0; width: 40.5mm; text-align: center; }
+  .pair img { display: block; width: 100%; aspect-ratio: 412 / 915; object-fit: cover; object-position: top;
+              border-radius: 4mm; border: .8mm solid var(--tinta); background: #fff; }
+  .pair figcaption { font-size: 8pt; font-weight: 600; margin-top: 1mm; line-height: 1.3; }
+  .ficha.baixa .pair figure { width: 35.5mm; } .ficha.grande .pair figure { width: 58mm; }
+  .tira { break-inside: avoid; margin: 0 0 4mm; }
+  .tira .lbl { font-weight: 700; color: var(--petroleo); margin: 0 0 1.5mm; }
+  .pair.cinco { gap: 3mm; } .pair.cinco figure { width: auto; flex: 1; }
+  .pair.cinco img { border-radius: 3mm; border-width: .6mm; }
+
+  .tres { display: flex; gap: 4mm; margin: 0 0 5mm; break-inside: avoid; }
+  .tarxeta { flex: 1; border-radius: 6mm; padding: 5mm; }
+  .tarxeta p { margin: 0; }
 
   /* Recuadros */
-  .callout { border-left: 4px solid var(--primary); background: var(--escola-claro);
-             border-radius: 6px; padding: 9px 12px; margin: 8px 0 12px; break-inside: avoid; }
-  .callout.warn { border-color: var(--casa); background: var(--casa-claro); }
-  .callout.ok { border-color: #15803D; background: #ECFDF3; }
-  .callout .lbl { font-weight: 700; font-size: 9pt; text-transform: uppercase;
-                  letter-spacing: .06em; margin: 0 0 3px; color: var(--primary); }
-  .callout.warn .lbl { color: var(--casa); }
-  .callout.ok .lbl { color: #15803D; }
-  .callout p { margin: 0 0 4px; }
+  .callout { background: #F0FDF9; border: .5mm solid var(--turquesa); border-radius: 5mm; padding: 4mm 5mm; margin: 0 0 5mm; break-inside: avoid; }
+  .callout.warn { background: #FFF6F3; border-color: var(--coral); }
+  .callout.ok { background: #F5FCF2; border-color: var(--verde); }
+  .callout .lbl { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 12.5pt; line-height: 1.2; margin: 0 0 1mm; }
+  .callout p { margin: 0; }
 
   /* Tablas */
-  table { border-collapse: collapse; width: 100%; margin: 4px 0 12px; font-size: 9.5pt;
-          break-inside: avoid; }
-  th { background: var(--escola-claro); color: var(--escola); text-align: left;
-       padding: 5px 7px; border-bottom: 2px solid var(--primary); }
-  td { padding: 5px 7px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table { border-collapse: collapse; width: 100%; margin: 1mm 0 5mm; font-size: 9.2pt; break-inside: avoid; }
+  p:has(+ table) { break-after: avoid; }
+  th { text-align: left; font-weight: 700; color: var(--petroleo); padding: 1.6mm 3mm 1.6mm 0; border-bottom: .5mm solid var(--petroleo); }
+  td { padding: 1.7mm 3mm 1.7mm 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
+  td:first-child { font-weight: 600; min-width: 24mm; }
+  td:first-child:not(:last-child) { padding-right: 6mm; }
 
-  /* Capturas: gallego a la izquierda, castellano a la derecha. */
-  .shots { margin: 8px 0 6px; }
-  .pair { display: flex; gap: 8mm; justify-content: center; break-inside: avoid;
-          margin: 0 0 8px; }
-  .pair figure { margin: 0; width: 62mm; text-align: center; }
-  .pair img { width: 100%; max-height: 118mm; object-fit: contain;
-              border: 1px solid var(--line); border-radius: 10px; }
-  .pair figcaption { font-size: 8.5pt; color: var(--muted); margin-top: 3px; }
+  @media screen {
+    body { background: #EFF8F6; font-size: 16px; }
+    body > section { max-width: 1040px; margin: 0 auto 28px; background: #fff; border-radius: 28px; padding: 36px; }
+    .cover { width: auto; height: auto; padding: 56px 56px 0; background: var(--menta); overflow: hidden; }
+    .cover .pantallas { padding-bottom: 40px; } .cover .pantallas img { width: 30%; }
+    .cover .pe { position: static; margin: 0 -56px; border-radius: 28px 28px 0 0; padding: 32px 56px; }
+    table { font-size: 15px; } .toc .txt { font-size: 17px; }
+    .chapter-kicker, .pair figcaption, .small { font-size: 13px; }
+  }
+  @media screen and (max-width: 760px) {
+    body > section { padding: 18px; border-radius: 0; margin-bottom: 12px; }
+    .cover { padding: 28px 18px 0; } .cover .title { font-size: 40px; } .cover .subtitle { font-size: 17px; }
+    .cover .medallon { position: static; width: 96px; height: 96px; margin-bottom: 18px; } .cover .medallon img { width: 62px; }
+    .cover .pe { margin: 0 -18px; padding: 24px 18px; } .cover .marcas { flex-wrap: wrap; } .cover .marcas figure { flex: 1 1 40%; }
+    .cap { padding: 20px 84px 20px 20px; border-radius: 22px; } .cap-num { font-size: 54px; right: 16px; } .cap h2 { font-size: 28px; }
+    .ficha, .tres { flex-direction: column; align-items: stretch; border-radius: 22px; gap: 14px; }
+    .ficha .pair figure { width: auto; flex: 1; }
+    .pair.cinco { overflow-x: auto; } .pair.cinco figure { flex: 0 0 44%; }
+    table { display: block; overflow-x: auto; }
+  }
 </style>
 </head>
 <body>
 
-<!-- ══════════════════════════════════════════════════════════ PORTADA ══ -->
+<!-- ═══ PORTADA ═══ -->
 <section class="cover">
+  <div class="medallon"><img src="marca/lua.svg" alt="Lúa, la gata"></div>
   <div class="brand">Escuelas infantiles de Galicia · 0 a 6 años</div>
-  <div class="title">Descubre con Lúa<br>Manual de uso</div>
-  <div class="subtitle">Inglés para los más pequeños, en casa y en el aula, con el pensamiento STEAM como eje</div>
-  <div class="rule"></div>
-  <p class="meta">
-    Primer ciclo (0-3 años) y segundo ciclo (3-6 años)<br>
-    Contenido en gallego y castellano · Funciona sin conexión · Ningún dato sale del móvil<br>
-    Contacto: frank.alberto.betances.reinoso@gmail.com
-  </p>
-  <div class="marcas">
-    <figure><img src="../assets/brand/logos/dr-betances-crest.jpg" alt="Escudo del Dr. Frank Alberto Betances Reinoso">
-      <figcaption>Dr. Frank Alberto Betances Reinoso</figcaption></figure>
-    <figure><img src="../assets/brand/logos/startic.png" alt="Incubadora de Alta Tecnoloxía startTIC">
-      <figcaption>Incubadora de Alta Tecnoloxía startTIC</figcaption></figure>
-    <figure><img src="../assets/brand/logos/zona-franca-vigo.png" alt="Consorcio da Zona Franca de Vigo">
-      <figcaption>Consorcio da Zona Franca de Vigo</figcaption></figure>
-    <figure><img src="../assets/brand/logos/earlify-health.jpg" alt="Earlify Health S.L.">
-      <figcaption>Earlify Health S.L.</figcaption></figure>
+  <div class="title">Descubre<br>con <em>Lúa</em></div>
+  <div class="subtitle"><strong>Manual de uso.</strong> Inglés para los más pequeños, en casa y en el aula, con el pensamiento STEAM como eje.</div>
+  <div class="pantallas" aria-hidden="true">
+    <img src="capturas/p11-hoxe-nenos-es.png" alt="">
+    <img src="capturas/guia-semana-luns-es.png" alt="">
+    <img src="capturas/hoxe-escena-es.png" alt="">
+  </div>
+  <div class="pe">
+    <p class="meta">
+      Primer ciclo (0-3 años) y segundo ciclo (3-6 años)<br>
+      Contenido en gallego y castellano · Funciona sin conexión · Ningún dato sale del móvil<br>
+      Contacto: frank.alberto.betances.reinoso@gmail.com
+    </p>
+    <div class="marcas">
+      <figure><img src="marca/dr-betances-crest.jpg" alt="Escudo del Dr. Frank Alberto Betances Reinoso">
+        <figcaption>Dr. Frank Alberto Betances Reinoso</figcaption></figure>
+      <figure><img src="marca/startic.png" alt="Incubadora de Alta Tecnoloxía startTIC">
+        <figcaption>Incubadora de Alta Tecnoloxía startTIC</figcaption></figure>
+      <figure><img src="marca/zona-franca-vigo.png" alt="Consorcio da Zona Franca de Vigo">
+        <figcaption>Consorcio da Zona Franca de Vigo</figcaption></figure>
+      <figure><img src="marca/earlify-health.jpg" alt="Earlify Health S.L.">
+        <figcaption>Earlify Health S.L.</figcaption></figure>
+    </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════ ÍNDICE ══ -->
-<section>
+<!-- ═══ ÍNDICE ═══ -->
+<section class="indice">
   <h2>Índice</h2>
   <ul class="toc">
     <li class="section-label">La aplicación</li>
-    <li><span class="num">1</span><span class="txt">Qué es Descubre con Lúa</span></li>
-    <li><span class="num">2</span><span class="txt">Cómo está organizado: edades, meses, semanas y STEAM</span></li>
-    <li><span class="num">3</span><span class="txt">El inicio: en casa o en la escuela</span></li>
+    <li><a href="#c1"><span class="num">1</span><span class="txt">Qué es Descubre con Lúa</span></a></li>
+    <li><a href="#c2"><span class="num">2</span><span class="txt">Cómo está organizado: edades, meses, semanas y STEAM</span></a></li>
+    <li><a href="#c3"><span class="num">3</span><span class="txt">El inicio: en casa o en la escuela</span></a></li>
     <li class="section-label">En casa · Na casa</li>
-    <li><span class="num">4</span><span class="txt">Dar de alta a cada niño, una sola vez</span></li>
-    <li><span class="num">5</span><span class="txt">Hoy: lo que toca a cada niño</span></li>
-    <li><span class="num">6</span><span class="txt">La sesión de 5 minutos y Aprender jugando</span></li>
-    <li><span class="num">7</span><span class="txt">Marcar lo que ves y el repaso de cada niño</span></li>
-    <li><span class="num">8</span><span class="txt">La app se ajusta sola cada semana</span></li>
-    <li><span class="num">9</span><span class="txt">Hermanos, rutinas de casa y 0-2 años</span></li>
-    <li><span class="num">10</span><span class="txt">Calendario, Explorar y Guías</span></li>
-    <li><span class="num">11</span><span class="txt">La ficha del niño: resultados, premios y tarjeta para la escuela</span></li>
+    <li><a href="#c4"><span class="num">4</span><span class="txt">Dar de alta a cada niño, una sola vez</span></a></li>
+    <li><a href="#c5"><span class="num">5</span><span class="txt">Hoy: lo que toca a cada niño</span></a></li>
+    <li><a href="#c6"><span class="num">6</span><span class="txt">La guía de cada día</span></a></li>
+    <li><a href="#c7"><span class="num">7</span><span class="txt">La sesión de 5 minutos y Aprender jugando</span></a></li>
+    <li><a href="#c8"><span class="num">8</span><span class="txt">Contar lo que has visto y el repaso de cada niño</span></a></li>
+    <li><a href="#c9"><span class="num">9</span><span class="txt">La app se ajusta sola cada semana</span></a></li>
+    <li><a href="#c10"><span class="num">10</span><span class="txt">Hermanos, rutinas de casa y 0-2 años</span></a></li>
+    <li><a href="#c11"><span class="num">11</span><span class="txt">Calendario, Explorar y Guías</span></a></li>
+    <li><a href="#c12"><span class="num">12</span><span class="txt">La ficha del niño: resultados, premios y tarjeta para la escuela</span></a></li>
     <li class="section-label">En la escuela · Modo Aula</li>
-    <li><span class="num">12</span><span class="txt">El Modo Aula: hoy, unidades y asamblea</span></li>
-    <li><span class="num">13</span><span class="txt">STEAM, cuentos, canciones y recursos</span></li>
+    <li><a href="#c13"><span class="num">13</span><span class="txt">El Modo Aula: hoy, unidades y asamblea</span></a></li>
+    <li><a href="#c14"><span class="num">14</span><span class="txt">STEAM, cuentos, canciones y recursos</span></a></li>
     <li class="section-label">Para todos</li>
-    <li><span class="num">14</span><span class="txt">Estimulación del lenguaje, realidad aumentada y voz</span></li>
-    <li><span class="num">15</span><span class="txt">Privacidad, conexión y contacto</span></li>
+    <li><a href="#c15"><span class="num">15</span><span class="txt">Estimulación del lenguaje, realidad aumentada y voz</span></a></li>
+    <li><a href="#c16"><span class="num">16</span><span class="txt">Privacidad, conexión y contacto</span></a></li>
   </ul>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ 1 · QUÉ ES ══ -->
-<section class="page-break">
-  <p class="chapter-kicker">Capítulo 1</p>
-  <h2>Qué es Descubre con Lúa</h2>
-  <p>Descubre con Lúa es una aplicación para que los niños de 0 a 6 años de las
-  escuelas infantiles se acerquen al inglés jugando, de la mano de un adulto: la
-  maestra en el aula y la familia en casa. Lúa, una gata, acompaña cada
-  actividad.</p>
-  <p>Tiene tres ideas de fondo:</p>
-  <ul>
-    <li><strong>El niño juega con un adulto al lado.</strong> La app le dice al adulto qué
-    hacer y qué decir; el adulto lo hace con el niño, con objetos y gestos, y
-    marca lo que ve. En algunos juegos el niño toca la imagen que responde.</li>
-    <li><strong>El eje es el pensamiento STEAM.</strong> Cada mes hay un pequeño
-    experimento (¿flota o se hunde?, sombras, colores que se mezclan…), y las
-    palabras, frases y cuentos del mes nombran lo que pasa en él.</li>
-    <li><strong>Poco cada día, y que vuelva.</strong> Unas pocas palabras nuevas
-    por semana, siempre en el mismo momento del día, y las de semanas anteriores
-    vuelven para no olvidarlas.</li>
-  </ul>
+<!-- ═══ 1 · QUÉ ES DESCUBRE CON LÚA ═══ -->
+<section class="page-break" id="c1">
+  <div class="cap campo-menta">
+    <div class="cap-num" aria-hidden="true">1</div>
+    <p class="chapter-kicker">Capítulo 1</p>
+    <h2>Qué es Descubre con Lúa</h2>
+    <p class="cap-entrada">Una gata, un juego corto cada día y una persona adulta al lado.</p>
+  </div>
+      <p>Descubre con Lúa es una aplicación para que los niños de 0 a 6 años de las
+      escuelas infantiles se acerquen al inglés jugando, de la mano de un adulto: la
+      maestra en el aula y la familia en casa. Lúa, una gata, acompaña cada
+      actividad.</p>
+  <h3>Tres ideas de fondo</h3>
+  <div class="tres">
+    <div class="tarxeta campo-coral"><h4>El niño juega con un adulto al lado</h4><p>La app le dice al adulto qué hacer y qué decir; el adulto lo hace con el niño, con objetos y gestos, y marca lo que ve. En algunos juegos el niño toca la imagen que responde.</p></div>
+    <div class="tarxeta campo-ceo"><h4>El eje es el pensamiento STEAM</h4><p>Cada mes hay un pequeño experimento (¿flota o se hunde?, sombras, colores que se mezclan…), y las palabras, frases y cuentos del mes nombran lo que pasa en él.</p></div>
+    <div class="tarxeta campo-verde"><h4>Poco cada día, y que vuelva</h4><p>Unas pocas palabras nuevas por semana, siempre en el mismo momento del día, y las de semanas anteriores vuelven para no olvidarlas.</p></div>
+  </div>
+  <div class="callout">
+    <p class="lbl">Para quien no sabe de pedagogía ni de inglés</p>
+    <p>No hace falta saber inglés ni haber enseñado nunca. Cada día la app dice en tres pasos qué haces tú, qué esperas del niño y cómo respondes, y todo el inglés suena con un toque.</p>
+  </div>
   <div class="callout ok">
     <p class="lbl">Finalidad educativa</p>
-    <p>La app es educativa. No evalúa, no diagnostica ni sustituye a ningún
-    profesional: ayuda a que el inglés entre en la vida diaria del niño.</p>
+    <p>La app es educativa. No evalúa, no diagnostica ni sustituye a ningún profesional: ayuda a que el inglés entre en la vida diaria del niño.</p>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════ 2 · ORGANIZACIÓN ══ -->
-<section>
-  <p class="chapter-kicker">Capítulo 2</p>
-  <h2>Cómo está organizado</h2>
+<!-- ═══ 2 · CÓMO ESTÁ ORGANIZADO ═══ -->
+<section class="page-break" id="c2">
+  <div class="cap campo-ceo">
+    <div class="cap-num" aria-hidden="true">2</div>
+    <p class="chapter-kicker">Capítulo 2</p>
+    <h2>Cómo está organizado</h2>
+    <p class="cap-entrada">Cinco edades, diez meses, cuarenta semanas y una cosa cada día.</p>
+  </div>
   <h3>Cinco edades</h3>
   <table>
     <tr><th>Edad</th><th>Qué se trabaja</th></tr>
@@ -196,133 +256,137 @@
     <tr><td>4-5 años</td><td>Frases un poco más largas, con «porque», «primero… después».</td></tr>
     <tr><td>5-6 años</td><td>Frases de hasta siete u ocho palabras, para contar lo que pasa en el experimento.</td></tr>
   </table>
-  <h3>Diez meses, cuatro semanas, cinco días</h3>
-  <p>El curso va de septiembre a junio. Cada mes tiene su experimento STEAM y su
-  tema; cada semana, unas palabras nuevas y un cuento; cada día, una cosa:</p>
+  <h3>Diez meses, cuarenta semanas</h3>
+      <p>El curso va de septiembre a junio. Cada mes tiene su experimento STEAM y su
+      tema; cada semana, unas palabras nuevas y un cuento. La semana se cuenta de
+      lunes a domingo, en casa y en el aula, así que dentro de una misma semana no
+      cambian ni el tema ni las palabras.</p>
+  <h3>Cada día, una cosa</h3>
+      <p>En casa, las mismas palabras se viven de una manera distinta cada día:</p>
   <table>
-    <tr><th>Día</th><th>Qué se hace</th></tr>
-    <tr><td>Lunes</td><td>Escuchar las palabras nuevas de la semana y decirlas con su gesto.</td></tr>
-    <tr><td>Martes</td><td>El reto: usar una palabra en un momento de la casa o del aula.</td></tr>
-    <tr><td>Miércoles</td><td>La frase de la semana, dicha dentro del experimento STEAM.</td></tr>
-    <tr><td>Jueves</td><td>Un paso del experimento.</td></tr>
-    <tr><td>Viernes</td><td>El cuento de la semana, con sus palabras dentro.</td></tr>
+    <tr><th>Día</th><th>Su verbo</th><th>Qué se hace</th></tr>
+    <tr><td>Lunes</td><td>Conoce</td><td>Tres palabras nuevas con su gesto (dos o tres en 0-2 años).</td></tr>
+    <tr><td>Martes</td><td>Úsala en casa</td><td>Una frase en un momento de casa: el baño, la comida, el coche…</td></tr>
+    <tr><td>Miércoles</td><td>Dila en el experimento</td><td>La frase de la semana dentro del experimento STEAM.</td></tr>
+    <tr><td>Jueves</td><td>Prueba</td><td>El experimento de la semana otra vez, y hoy es el niño quien lleva la iniciativa.</td></tr>
+    <tr><td>Viernes</td><td>Cuéntala</td><td>El cuento de la semana, juntos.</td></tr>
+    <tr><td>Domingo</td><td>Recuerda</td><td>Recordar esas mismas palabras.</td></tr>
   </table>
+      <p>En el aula, el camino de la semana va de lunes a viernes (capítulo 13).</p>
   <h3>La gramática, peldaño a peldaño</h3>
-  <p>Hay 48 puntos de gramática ordenados de más fácil a más difícil. Cada niño
-  avanza un peldaño cuando domina el anterior, y cada edad tiene un techo: en
-  0-2 no hay gramática; en 5-6 se llega hasta el nivel A2. Los puntos más altos
-  no se trabajan con el niño: están en la guía para el adulto, que es quien los
-  usa al hablar.</p>
+      <p>Hay 48 puntos de gramática ordenados de más fácil a más difícil. Cada niño
+      avanza un peldaño cuando domina el anterior, y cada edad tiene un techo: en
+      0-2 no hay gramática; en 5-6 se llega hasta el nivel A2. Los puntos más altos
+      no se trabajan con el niño: están en la guía para el adulto, que es quien los
+      usa al hablar.</p>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ 3 · INICIO ══ -->
-<section class="page-break">
-  <p class="chapter-kicker">Capítulo 3</p>
-  <h2>El inicio: en casa o en la escuela</h2>
-  <p>Al abrir la app se elige dónde se va a usar: <strong>En casa</strong> (Na casa),
-  para las familias, o <strong>En la escuela</strong> (Na escola), que es el Modo Aula, para la maestra. Arriba, el
-  botón GL / ES cambia la lengua de toda la app en cualquier momento.</p>
-  <div class="shots">
+<!-- ═══ 3 · EL INICIO: EN CASA O EN LA ESCUELA ═══ -->
+<section class="page-break" id="c3">
+  <div class="cap campo-verde">
+    <div class="cap-num" aria-hidden="true">3</div>
+    <p class="chapter-kicker">Capítulo 3</p>
+    <h2>El inicio: en casa o en la escuela</h2>
+    <p class="cap-entrada">Una sola pregunta al abrir la app.</p>
+  </div>
+  <div class="ficha grande campo-coral">
+    <div class="ficha-texto">
+      <h3>Dónde la vas a usar</h3>
+      <p>Al abrir la app se elige dónde se va a usar:</p>
+      <ul>
+        <li><strong>En casa</strong> (Na casa), para las familias.</li>
+        <li><strong>En la escuela</strong> (Na escola), que es el Modo Aula, para la maestra.</li>
+      </ul>
+      <p>Arriba, el botón GL / ES cambia la lengua de toda la app en cualquier momento.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/bienvenida-gl.png" alt="El inicio, en gallego"><figcaption>El inicio · gallego</figcaption></figure>
-      <figure><img src="capturas/bienvenida-es.png" alt="El inicio, en castellano"><figcaption>El inicio · castellano</figcaption></figure>
+      <figure><img src="capturas/bienvenida-gl.png" alt="El inicio, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/bienvenida-es.png" alt="El inicio, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <p class="small muted">En cada pareja de imágenes, gallego a la izquierda y castellano a la derecha.</p>
+      <p class="small muted">En cada pareja de imágenes de este manual, gallego a la izquierda y castellano a la derecha.</p>
 </section>
 
-<!-- ═════════════════════════════════════════════════════ 4 · EL ALTA ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 4 · Na casa</p>
-  <h2>Dar de alta a cada niño, una sola vez</h2>
-  <h3>Quién aprende</h3>
-  <p>La primera vez que se entra en Na casa, la app pregunta quién va a
-  aprender. El alta de cada niño se hace <strong>una sola vez</strong>, en un
-  solo recorrido:</p>
-  <ol>
-    <li>El nombre o apodo, el mes y el año de nacimiento (sin el día) y el curso,
-    que la app propone según la edad.</li>
-    <li>Una o dos rutinas de la casa en las que va a entrar el inglés: el baño,
-    la comida, el coche, vestirse, ir a dormir o el parque.</li>
-    <li>Si tiene 2 años o más, el <strong>juego de Lúa para saber por dónde
-    empezar</strong>.</li>
-    <li>Al terminar: «¿Hay otro niño o niña en casa?». Si lo hay, se da de alta
-    sin salir.</li>
-  </ol>
-  <div class="shots">
+<!-- ═══ 4 · DAR DE ALTA A CADA NIÑO, UNA SOLA VEZ ═══ -->
+<section class="page-break" id="c4">
+  <div class="cap campo-coral">
+    <div class="cap-num" aria-hidden="true">4</div>
+    <p class="chapter-kicker">Capítulo 4 · Na casa</p>
+    <h2>Dar de alta a cada niño, una sola vez</h2>
+    <p class="cap-entrada">Un solo recorrido, y la app ya sabe por dónde empezar.</p>
+  </div>
+  <div class="ficha baixa campo-verde">
+    <div class="ficha-texto">
+      <h3>Quién aprende</h3>
+      <p>La primera vez que se entra en Na casa, la app pregunta quién va a aprender. El alta de cada niño se hace <strong>una sola vez</strong>, en un solo recorrido:</p>
+      <ol>
+        <li>El nombre o apodo, el mes y el año de nacimiento (sin el día) y el curso, que la app propone según la edad.</li>
+        <li>Una o dos rutinas de la casa en las que va a entrar el inglés: el baño, la comida, el coche, vestirse, ir a dormir o el parque.</li>
+        <li>Si tiene 2 años o más, el <strong>juego de Lúa para saber por dónde empezar</strong>.</li>
+        <li>Al terminar: «¿Hay otro niño o niña en casa?». Si lo hay, se da de alta sin salir.</li>
+      </ol>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/rexistro-crianza-gl.png" alt="El alta, en gallego"><figcaption>El alta · gallego</figcaption></figure>
-      <figure><img src="capturas/rexistro-crianza-es.png" alt="El alta, en castellano"><figcaption>El alta · castellano</figcaption></figure>
+      <figure><img src="capturas/rexistro-crianza-gl.png" alt="El alta, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/rexistro-crianza-es.png" alt="El alta, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>El juego de Lúa para saber por dónde empezar</h3>
-  <p>Son de 5 a 8 minutos de juego. La app le dice al adulto qué pedirle al
-  niño, con objetos de casa o con la lámina, y el adulto marca lo que ve:
-  <em>aún no</em>, <em>la entiende</em> o <em>la dice</em>. Va en seis pasos, de
-  entender una orden con gesto a decir una frase corta, todo con palabras del
-  experimento STEAM de su curso. Se para tras tres fallos seguidos, y el niño
-  empieza en el último paso en el que acertó dos de tres.</p>
-  <p>No se repite: desde ahí la app se ajusta sola cada semana con lo que se va
-  marcando. Si se interrumpe, sigue donde se quedó la próxima vez. Los niños de
-  0-2 años no hacen el juego: empiezan por su edad.</p>
-  <div class="shots">
+  <div class="ficha baixa campo-lila">
+    <div class="ficha-texto">
+      <h3>Por dónde empezar</h3>
+      <p>Son de 5 a 8 minutos de juego. La app le dice al adulto qué pedirle al niño, con objetos de casa o con la lámina, y el adulto marca lo que ve: <em>la está escuchando</em>, <em>la entiende</em> o <em>la dice</em>.</p>
+      <p>Va en seis pasos, de entender una orden con gesto a decir una frase corta, todo con palabras del experimento STEAM de su curso. Se para tras tres fallos seguidos, y el niño empieza en el último paso en el que acertó dos de tres.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-proba-entrada-gl.png" alt="El juego para saber por dónde empezar, en gallego"><figcaption>Por dónde empezar · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-proba-entrada-es.png" alt="El juego para saber por dónde empezar, en castellano"><figcaption>Por dónde empezar · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-proba-entrada-gl.png" alt="El juego para saber por dónde empezar, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-proba-entrada-es.png" alt="El juego para saber por dónde empezar, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
   <div class="callout warn">
     <p class="lbl">No es un examen</p>
-    <p>Es un juego para no empezar en un sitio que le quede grande o pequeño. No
-    da notas ni compara al niño con nadie.</p>
+    <p>Es un juego para no empezar en un sitio que le quede grande o pequeño. No da notas ni compara al niño con nadie. Tampoco se repite: desde ahí la app se ajusta sola cada semana con lo que se va marcando. Si se interrumpe, sigue donde se quedó la próxima vez. Los niños de 0-2 años no hacen el juego: empiezan por su edad.</p>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════ 5 · HOY ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 5 · Na casa</p>
-  <h2>Hoy: lo que toca a cada niño</h2>
-  <p>Hoy es la pestaña principal de Na casa. Arriba sale una fila con cada niño
-  de la casa, con su curso y, debajo, lo que le toca hoy. Un toque en un niño
-  cambia toda la app a su curso: Hoy, Calendario y Explorar.</p>
-  <div class="shots">
+<!-- ═══ 5 · HOY: LO QUE TOCA A CADA NIÑO ═══ -->
+<section class="page-break" id="c5">
+  <div class="cap campo-menta">
+    <div class="cap-num" aria-hidden="true">5</div>
+    <p class="chapter-kicker">Capítulo 5 · Na casa</p>
+    <h2>Hoy: lo que toca a cada niño</h2>
+    <p class="cap-entrada">La pestaña principal de Na casa: se abre y ya está lo de hoy.</p>
+  </div>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>Cada niño, su Hoy</h3>
+      <p>Arriba sale una fila con cada niño de la casa, con su curso y, debajo, lo que le toca hoy. Un toque en un niño cambia toda la app a su curso: Hoy, Calendario y Explorar.</p>
+      <p>Una caja dice lo de hoy: qué hacéis, cuánto dura y qué necesitáis. Al tocarla se abre.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-hoxe-nenos-gl.png" alt="Hoy con tres niños, en gallego"><figcaption>Hoy con tres niños · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-hoxe-nenos-es.png" alt="Hoy con tres niños, en castellano"><figcaption>Hoy con tres niños · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-hoxe-nenos-gl.png" alt="Hoy con tres niños, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-hoxe-nenos-es.png" alt="Hoy con tres niños, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <p>Debajo está la lección de la semana: los cinco días como un camino, con el
-  de hoy resaltado. Al tocar un día se abre su lección, paso a paso, con la voz
-  de cada palabra en inglés, su significado con dos toques y su gesto.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/leccion-duolingo-paso-gl.png" alt="Un paso de la lección, en gallego"><figcaption>Un paso de la lección · gallego</figcaption></figure>
-      <figure><img src="capturas/leccion-duolingo-paso-es.png" alt="Un paso de la lección, en castellano"><figcaption>Un paso de la lección · castellano</figcaption></figure>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>La rueda de la semana</h3>
+      <p>Debajo está la semana como un camino con Lúa: de lunes a viernes y el domingo. Cada día lleva su icono y su verbo, y el de hoy destaca. Al tocar un día se abre su guía (capítulo 6).</p>
+      <p>Un día pasado sigue abierto: «Si se os pasó un día, sigue abierto. Cuando os venga bien». Un día que aún no ha llegado no se abre, y la app dice cuándo toca.</p>
+      <p>Junto a Lúa, en el mismo camino, está <strong>Aprender jugando</strong> (capítulo 7).</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/leccion-duolingo-fin-gl.png" alt="El final de la lección, en gallego"><figcaption>El final de la lección · gallego</figcaption></figure>
-      <figure><img src="capturas/leccion-duolingo-fin-es.png" alt="El final de la lección, en castellano"><figcaption>El final de la lección · castellano</figcaption></figure>
-    </div>
-  </div>
-  <p>Un día que aún no ha llegado no se abre: la app avisa de que todavía no
-  toca.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/hoxe-aviso-dia-futuro-gl.png" alt="Aviso de un día futuro, en gallego"><figcaption>Un día futuro · gallego</figcaption></figure>
-      <figure><img src="capturas/hoxe-aviso-dia-futuro-es.png" alt="Aviso de un día futuro, en castellano"><figcaption>Un día futuro · castellano</figcaption></figure>
+      <figure><img src="capturas/hoxe-aviso-dia-futuro-gl.png" alt="Aviso de un día futuro, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/hoxe-aviso-dia-futuro-es.png" alt="Aviso de un día futuro, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <p>Debajo de Lúa, en el mismo camino, está <strong>Aprender jugando</strong>:
-  ocho materias y 400 actividades para casa (capítulo 6).</p>
   <h3>Una tarjeta por cada cosa</h3>
-  <p>Debajo del camino hay una tarjeta para cada cosa. Cada una se abre con un
-  toque y ocupa la pantalla entera:</p>
+      <p>Debajo del camino hay una tarjeta para cada cosa. Cada una se abre con un toque y ocupa la pantalla entera:</p>
   <table>
     <tr><th>Tarjeta</th><th>Qué se encuentra</th></tr>
     <tr><td>La escena de la semana</td><td>Las palabras de la semana juntas en una misma escena, con su lámina, su voz, cómo se conectan y sus preguntas.</td></tr>
     <tr><td>Esta semana en casa</td><td>La capa que le toca, las rutinas de la casa y los retos.</td></tr>
     <tr><td>El juego de hoy</td><td>Tres minutos, seis pasos, con lo que hay que decir en cada uno.</td></tr>
-    <tr><td>La sesión de 5 minutos</td><td>Las mismas palabras en cinco momentos del día (capítulo 6).</td></tr>
+    <tr><td>La sesión de 5 minutos</td><td>Las mismas palabras en cinco momentos del día (capítulo 7).</td></tr>
     <tr><td>Las palabras de hoy</td><td>El núcleo del mes y las palabras del día, con su voz.</td></tr>
     <tr><td>La lección entera</td><td>Todo lo de la semana, para consultar.</td></tr>
     <tr><td>Los premios de Lúa</td><td>Lo que ha ganado el niño o la niña.</td></tr>
@@ -330,54 +394,230 @@
     <tr><td>El cuento de la semana</td><td>El cuento con las palabras de la semana dentro.</td></tr>
     <tr><td>Código de la escuela y Lista de práctica</td><td>Lo que la escuela trabaja, traído a casa con un código, y las palabras que conviene practicar.</td></tr>
   </table>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/hoxe-tarxetas-gl.png" alt="Las tarjetas de Hoy, en gallego"><figcaption>Las tarjetas de Hoy · gallego</figcaption></figure>
-      <figure><img src="capturas/hoxe-tarxetas-es.png" alt="Las tarjetas de Hoy, en castellano"><figcaption>Las tarjetas de Hoy · castellano</figcaption></figure>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Las tarjetas de Hoy</h3>
+      <p>Todas a la vista, cada una con su dibujo y su color.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/hoxe-escena-gl.png" alt="La escena de la semana, en gallego"><figcaption>La escena de la semana · gallego</figcaption></figure>
-      <figure><img src="capturas/hoxe-escena-es.png" alt="La escena de la semana, en castellano"><figcaption>La escena de la semana · castellano</figcaption></figure>
+      <figure><img src="capturas/hoxe-tarxetas-gl.png" alt="Las tarjetas de Hoy, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/hoxe-tarxetas-es.png" alt="Las tarjetas de Hoy, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>La escena de la semana</h3>
+      <p>Las palabras de la semana, juntas en una sola imagen: se tocan, se oyen y se ve con qué se une cada una.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/hoxe-xogo-gl.png" alt="El juego de hoy, en gallego"><figcaption>El juego de hoy · gallego</figcaption></figure>
-      <figure><img src="capturas/hoxe-xogo-es.png" alt="El juego de hoy, en castellano"><figcaption>El juego de hoy · castellano</figcaption></figure>
+      <figure><img src="capturas/hoxe-escena-gl.png" alt="La escena de la semana, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/hoxe-escena-es.png" alt="La escena de la semana, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>El juego de hoy</h3>
+      <p>Tres minutos para jugar con el cuerpo y con lo que hay en casa, con lo que hay que decir en cada paso.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/hoxe-xogo-gl.png" alt="El juego de hoy, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/hoxe-xogo-es.png" alt="El juego de hoy, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════ 6 · CINCO MINUTOS Y APRENDER JUGANDO ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 6 · Na casa</p>
-  <h2>La sesión de 5 minutos y Aprender jugando</h2>
-  <h3>Las mismas palabras a lo largo del día</h3>
-  <p>Para aprender una palabra hay que oírla y usarla muchas veces, en ratos
-  cortos y en sitios distintos. Por eso las palabras de la semana vuelven en
-  cinco momentos del mismo día: la <strong>sesión entera</strong>, de cinco
-  minutos, y cuatro ratos más cortos, <strong>por la mañana</strong>,
-  <strong>en la comida</strong>, <strong>por la tarde</strong> y <strong>baño y
-  noche</strong>.</p>
-  <p>Haced los que podáis: lo que queda vuelve otro día. La app propone el
-  momento que encaja con las rutinas elegidas en el alta.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/sesion-momentos-gl.png" alt="Los momentos del día, en gallego"><figcaption>Los momentos del día · gallego</figcaption></figure>
-      <figure><img src="capturas/sesion-momentos-es.png" alt="Los momentos del día, en castellano"><figcaption>Los momentos del día · castellano</figcaption></figure>
-    </div>
-    <div class="pair">
-      <figure><img src="capturas/sesion-momento-gl.png" alt="Baño y noche, en gallego"><figcaption>Baño y noche · gallego</figcaption></figure>
-      <figure><img src="capturas/sesion-momento-es.png" alt="Baño y noche, en castellano"><figcaption>Baño y noche · castellano</figcaption></figure>
+<!-- ═══ 6 · LA GUÍA DE CADA DÍA ═══ -->
+<section class="page-break" id="c6">
+  <div class="cap campo-lila">
+    <div class="cap-num" aria-hidden="true">6</div>
+    <p class="chapter-kicker">Capítulo 6 · Na casa</p>
+    <h2>La guía de cada día</h2>
+    <p class="cap-entrada">Qué hacéis, para qué sirve y qué necesitáis, en las cinco edades.</p>
+  </div>
+      <p>Al tocar un día de la rueda, la app no empieza por el inglés: empieza por
+      explicar al adulto lo que vais a hacer. Es igual en las cinco edades, y cada una
+      tiene sus textos y sus minutos: lo que se espera de un bebé no es lo que se
+      espera de un niño de cinco años.</p>
+  <h3>Primero, la entrada</h3>
+      <ul>
+        <li><strong>Qué hacéis</strong>, en una línea.</li>
+        <li><strong>Para qué sirve</strong>, dicho sin tecnicismos.</li>
+        <li><strong>Qué necesitáis</strong>: casi siempre nada, o cosas de casa.</li>
+        <li>Los minutos y las palabras de la semana, que suenan al tocarlas.</li>
+      </ul>
+  <div class="tira">
+    <p class="lbl">Gallego</p>
+    <div class="pair cinco">
+      <figure><img src="capturas/guia-dia-0-2-gl.png" alt="La guía del lunes de 0-2 años, en gallego"><figcaption>0-2 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-2-3-gl.png" alt="La guía del lunes de 2-3 años, en gallego"><figcaption>2-3 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-3-4-gl.png" alt="La guía del lunes de 3-4 años, en gallego"><figcaption>3-4 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-4-5-gl.png" alt="La guía del lunes de 4-5 años, en gallego"><figcaption>4-5 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-5-6-gl.png" alt="La guía del lunes de 5-6 años, en gallego"><figcaption>5-6 años</figcaption></figure>
     </div>
   </div>
-  <p>Cada momento trae un juego corto de la edad del niño o de la niña, que se
-  abre al tocarlo, y, debajo, las palabras de la semana con su lámina y su gesto. Cuando un momento
-  retoma una actividad que ya ha salido, lo dice con «Volvemos a jugar» y propone
-  otra manera de hacerla. Al terminar, la persona adulta marca lo que ha
-  visto.</p>
+  <div class="tira">
+    <p class="lbl">Castellano</p>
+    <div class="pair cinco">
+      <figure><img src="capturas/guia-dia-0-2-es.png" alt="La guía del lunes de 0-2 años, en castellano"><figcaption>0-2 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-2-3-es.png" alt="La guía del lunes de 2-3 años, en castellano"><figcaption>2-3 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-3-4-es.png" alt="La guía del lunes de 3-4 años, en castellano"><figcaption>3-4 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-4-5-es.png" alt="La guía del lunes de 4-5 años, en castellano"><figcaption>4-5 años</figcaption></figure>
+      <figure><img src="capturas/guia-dia-5-6-es.png" alt="La guía del lunes de 5-6 años, en castellano"><figcaption>5-6 años</figcaption></figure>
+    </div>
+  </div>
+  <h3>Después, tres pasos</h3>
+  <div class="tres">
+    <div class="tarxeta campo-menta"><h4>1. Qué haces tú</h4><p>Lo que hace y dice el adulto, frase a frase. El inglés suena con el altavoz: no hay que saber pronunciarlo.</p></div>
+    <div class="tarxeta campo-ceo"><h4>2. Qué esperas del niño</h4><p>Lo que puede pasar, y todo vale: que mire, que señale, que mueva las manos. «Si solo mira, ya está jugando».</p></div>
+    <div class="tarxeta campo-coral"><h4>3. Cómo respondes</h4><p>Qué hacer si hace el gesto, si contesta en su lengua o si calla. Nunca se le pide que repita.</p></div>
+  </div>
+  <h3>Cuánto dura cada día</h3>
+  <table>
+    <tr><th>Edad</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th><th>Domingo</th></tr>
+    <tr><td>0-2 años</td><td>2 min</td><td>2 min</td><td>3 min</td><td>3 min</td><td>3 min</td><td>2 min</td></tr>
+    <tr><td>2-3 años</td><td>4 min</td><td>3 min</td><td>5 min</td><td>5 min</td><td>5 min</td><td>3 min</td></tr>
+    <tr><td>3-4 años</td><td>5 min</td><td>3 min</td><td>8 min</td><td>8 min</td><td>7 min</td><td>4 min</td></tr>
+    <tr><td>4-5 años</td><td>5 min</td><td>3 min</td><td>10 min</td><td>10 min</td><td>10 min</td><td>5 min</td></tr>
+    <tr><td>5-6 años</td><td>5 min</td><td>3 min</td><td>10 min</td><td>10 min</td><td>10 min</td><td>5 min</td></tr>
+  </table>
+      <p>De 0 a 2 años las palabras son dos o tres, muy cerca y cara a cara. En las demás edades son tres. Estos son los seis días, con el ejemplo de 4-5 años:</p>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>Lunes: Conoce</h3>
+      <p class="minutos"><strong>5 minutos</strong></p>
+      <p>Tres palabras nuevas, cada una con su lámina, su voz y su gesto. El adulto toca el altavoz, hace el gesto y espera cinco segundos.</p>
+      <p>Esas tres palabras acompañan toda la semana.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-semana-luns-gl.png" alt="Lunes: Conoce, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-semana-luns-es.png" alt="Lunes: Conoce, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Martes: Úsala en casa</h3>
+      <p class="minutos"><strong>3 minutos</strong></p>
+      <p>Una frase dentro del momento que la familia eligió en el alta: el baño, la comida, el coche, vestirse, dormir o el parque.</p>
+      <p>Cada momento trae su cuidado; en el baño, por ejemplo, los gestos son solo con las manos.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-semana-martes-gl.png" alt="Martes: Úsala en casa, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-semana-martes-es.png" alt="Martes: Úsala en casa, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>Miércoles: Dila en el experimento</h3>
+      <p class="minutos"><strong>10 minutos</strong></p>
+      <p>La frase de la semana dentro del experimento STEAM, con cosas de casa.</p>
+      <p>Primero se adivina, después se prueba y, cuando ocurre, suena el inglés.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-semana-mercores-gl.png" alt="Miércoles: Dila en el experimento, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-semana-mercores-es.png" alt="Miércoles: Dila en el experimento, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Jueves: Prueba</h3>
+      <p class="minutos"><strong>10 minutos</strong></p>
+      <p>Un paso del experimento, y hoy lo prepara el niño. El adulto ayuda solo si se lo pide.</p>
+      <p>Siempre con su aviso de cuidado a la vista.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-semana-xoves-gl.png" alt="Jueves: Prueba, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-semana-xoves-es.png" alt="Jueves: Prueba, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Viernes: Cuéntala</h3>
+      <p class="minutos"><strong>10 minutos</strong></p>
+      <p>El cuento de la semana, que se abre desde ahí mismo. Se escucha juntos, se señala y se pregunta «¿Dónde está?».</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-semana-venres-gl.png" alt="Viernes: Cuéntala, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-semana-venres-es.png" alt="Viernes: Cuéntala, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>Domingo: Recuerda</h3>
+      <p class="minutos"><strong>5 minutos</strong></p>
+      <p>Las tres palabras vuelven unos días después, y así se quedan. Se enseña la imagen, se espera y, si no sale, suena.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-semana-domingo-gl.png" alt="Domingo: Recuerda, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-semana-domingo-es.png" alt="Domingo: Recuerda, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <h3>La pausa, las demás palabras y el final</h3>
+      <p>Hecha la actividad del día, la app dice «Lo de hoy ya está» y se elige:
+      <strong>Seguir jugando con Lúa</strong> o <strong>Terminar por hoy</strong>. Si se
+      sigue, vienen las demás palabras del día, las preguntas y el diálogo con Lúa,
+      paso a paso, con la voz de cada palabra en inglés, su significado y su gesto.</p>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>Seguir jugando</h3>
+      <p>Una pantalla cada vez, con su lámina, su voz y el gesto que se hace juntos.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/leccion-duolingo-paso-gl.png" alt="Un paso de la lección, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/leccion-duolingo-paso-es.png" alt="Un paso de la lección, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>El final</h3>
+      <p>Lúa celebra a los dos juntos, el adulto y el niño, con un gesto para hacer entre los dos.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/leccion-duolingo-fin-gl.png" alt="El final de la lección, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/leccion-duolingo-fin-es.png" alt="El final de la lección, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 7 · LA SESIÓN DE 5 MINUTOS Y APRENDER JUGANDO ═══ -->
+<section class="page-break" id="c7">
+  <div class="cap campo-ceo">
+    <div class="cap-num" aria-hidden="true">7</div>
+    <p class="chapter-kicker">Capítulo 7 · Na casa</p>
+    <h2>La sesión de 5 minutos y Aprender jugando</h2>
+    <p class="cap-entrada">Las mismas palabras a lo largo del día, y 400 juegos para tocar juntos.</p>
+  </div>
+  <h3>Las mismas palabras a lo largo del día</h3>
+      <p>Para aprender una palabra hay que oírla y usarla muchas veces, en ratos
+      cortos y en sitios distintos. Por eso las palabras de la semana vuelven en
+      cinco momentos del mismo día: la <strong>sesión entera</strong>, de cinco
+      minutos, y cuatro ratos más cortos, <strong>por la mañana</strong>,
+      <strong>en la comida</strong>, <strong>por la tarde</strong> y <strong>baño y
+      noche</strong>.</p>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Los momentos del día</h3>
+      <p>Haced los que podáis: lo que queda vuelve otro día. La app propone el momento que encaja con las rutinas elegidas en el alta.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/sesion-momentos-gl.png" alt="Los momentos del día, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/sesion-momentos-es.png" alt="Los momentos del día, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>Baño y noche</h3>
+      <p>Cada momento trae un juego corto de la edad del niño o de la niña, que se abre al tocarlo, y, debajo, las palabras de la semana con su lámina y su gesto.</p>
+      <p>Cuando un momento retoma una actividad que ya ha salido, lo dice con «Volvemos a jugar» y propone otra manera de hacerla. Al terminar, la persona adulta marca lo que ha visto.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/sesion-momento-gl.png" alt="Baño y noche, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/sesion-momento-es.png" alt="Baño y noche, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
   <h3>Aprender jugando: ocho materias</h3>
-  <p><strong>Aprender jugando</strong>, debajo de Lúa en Hoy, abre ocho materias. En cada una
-  sale primero la actividad de este mes y, debajo, las de los otros meses del
-  curso. Hay 400 actividades: 80 por edad, una de cada materia al mes.</p>
+      <p><strong>Aprender jugando</strong>, debajo de Lúa en Hoy, abre ocho materias. En cada una
+      sale primero la actividad de este mes y, debajo, las de los otros meses del
+      curso. Hay 400 actividades: 80 por edad, una de cada materia al mes.</p>
   <table>
     <tr><th>Materia</th><th>Qué se hace jugando</th></tr>
     <tr><td>Aprender a leer</td><td>Sonidos, rimas y cuentos; las letras llegan con la edad.</td></tr>
@@ -389,21 +629,31 @@
     <tr><td>Historia</td><td>Cómo se vivía y quién inventó las cosas que usamos.</td></tr>
     <tr><td>Cultura general</td><td>Música, arte, fiestas, lenguas y lugares del mundo.</td></tr>
   </table>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/aprender-xogando-gl.png" alt="Aprender jugando, en gallego"><figcaption>Aprender jugando · gallego</figcaption></figure>
-      <figure><img src="capturas/aprender-xogando-es.png" alt="Aprender jugando, en castellano"><figcaption>Aprender jugando · castellano</figcaption></figure>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Aprender jugando</h3>
+      <p>Las ocho materias, cada una con su dibujo.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/aprender-materia-gl.png" alt="Una materia, en gallego"><figcaption>Una materia · gallego</figcaption></figure>
-      <figure><img src="capturas/aprender-materia-es.png" alt="Una materia, en castellano"><figcaption>Una materia · castellano</figcaption></figure>
+      <figure><img src="capturas/aprender-xogando-gl.png" alt="Aprender jugando, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aprender-xogando-es.png" alt="Aprender jugando, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Una materia</h3>
+      <p>Primero, la actividad de este mes. Debajo, las de los otros meses del curso.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/aprender-materia-gl.png" alt="Una materia, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aprender-materia-es.png" alt="Una materia, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
   <h3>Cada actividad se juega</h3>
-  <p>Al tocar una actividad se abre un juego como los de los días de la rueda:
-  una pantalla cada vez, con dibujos grandes, una frase corta y Lúa, que lo dice
-  en inglés. El niño o la niña toca, arrastra o traza con la persona adulta al
-  lado.</p>
+      <p>Al tocar una actividad se abre un juego como los de los días de la rueda:
+      una pantalla cada vez, con dibujos grandes, una frase corta y Lúa, que lo dice
+      en inglés. El niño o la niña toca, arrastra o traza con la persona adulta al
+      lado.</p>
   <table>
     <tr><th>Juego</th><th>Qué hace el niño o la niña</th></tr>
     <tr><td>Destapar y rascar</td><td>Toca o frota las tarjetas para ver quién se esconde.</td></tr>
@@ -415,85 +665,106 @@
     <tr><td>Unir y pintar</td><td>Une las estrellas para que salga una figura, o pinta con el dedo.</td></tr>
     <tr><td>Ahora, en casa</td><td>La última pantalla lleva el juego fuera del móvil, con cosas de casa.</td></tr>
   </table>
-  <p>Cuando acierta, Lúa lo celebra. Cuando no, anima a probar otra vez: nada
-  resta ni se pierde. No hay que pedirle que repita ni que traduzca.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/aprender-actividade-gl.png" alt="Una pregunta con tarjetas, en gallego"><figcaption>Una pregunta con tarjetas · gallego</figcaption></figure>
-      <figure><img src="capturas/aprender-actividade-es.png" alt="Una pregunta con tarjetas, en castellano"><figcaption>Una pregunta con tarjetas · castellano</figcaption></figure>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>Una pregunta con tarjetas</h3>
+      <p>Cuando acierta, Lúa lo celebra. Cuando no, anima a probar otra vez: nada resta ni se pierde. No hay que pedirle que repita ni que traduzca.</p>
+      <p>El primer toque dice la palabra en inglés; el segundo, su significado.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/aprender-trazo-gl.png" alt="Un trazo con el dedo, en gallego"><figcaption>Un trazo con el dedo · gallego</figcaption></figure>
-      <figure><img src="capturas/aprender-trazo-es.png" alt="Un trazo con el dedo, en castellano"><figcaption>Un trazo con el dedo · castellano</figcaption></figure>
+      <figure><img src="capturas/aprender-actividade-gl.png" alt="Una pregunta con tarjetas, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aprender-actividade-es.png" alt="Una pregunta con tarjetas, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>Un trazo con el dedo</h3>
+      <p>El camino está dibujado y el dedo lo sigue. Lo que es cerrado, como un círculo, se puede trazar hacia cualquier lado.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/aprender-trazo-gl.png" alt="Un trazo con el dedo, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aprender-trazo-es.png" alt="Un trazo con el dedo, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
   <h3>Para la persona adulta</h3>
-  <p>El libro de arriba a la derecha, y el botón <strong>Cómo se hace en
-  casa</strong> de la última pantalla, abren la actividad escrita entera:</p>
-  <ul>
-    <li><strong>Qué hace falta</strong> y <strong>Seguridad</strong>: lo primero que
-    se mira. En los más pequeños no hay piezas que quepan en la boca, calor,
-    puntas ni productos peligrosos.</li>
-    <li><strong>Qué decirle</strong>: unas frases para empezar, con una pregunta
-    abierta. Se pueden leer o escuchar.</li>
-    <li><strong>Qué hace el niño o la niña</strong>: lo que se espera ver.</li>
-    <li><strong>Por qué pasa</strong>: la explicación, para la persona adulta.</li>
-    <li><strong>Cómo retomarlo</strong>: la misma idea en otro momento del
-    día.</li>
-  </ul>
-  <p>El botón <strong>En inglés</strong> enseña la misma actividad en inglés, con
-  su voz.</p>
+      <p>El libro de arriba a la derecha, y el botón <strong>Cómo se hace en
+      casa</strong> de la última pantalla, abren la actividad escrita entera:</p>
+      <ul>
+        <li><strong>Qué hace falta</strong> y <strong>Seguridad</strong>: lo primero que se mira. En los más pequeños no hay piezas que quepan en la boca, calor, puntas ni productos peligrosos.</li>
+        <li><strong>Qué decirle</strong>: unas frases para empezar, con una pregunta abierta. Se pueden leer o escuchar.</li>
+        <li><strong>Qué hace el niño o la niña</strong>: lo que se espera ver.</li>
+        <li><strong>Por qué pasa</strong>: la explicación, para la persona adulta.</li>
+        <li><strong>Cómo retomarlo</strong>: la misma idea en otro momento del día.</li>
+      </ul>
+      <p>El botón <strong>En inglés</strong> enseña la misma actividad en inglés, con su voz.</p>
 </section>
 
-<!-- ═════════════════════════════════════════════ 7 · MARCAR Y REPASO ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 7 · Na casa</p>
-  <h2>Marcar lo que ves y el repaso de cada niño</h2>
-  <h3>Marcar en diez segundos</h3>
-  <p>Al acabar el juego del día sale una sola pantalla con las palabras de hoy,
-  cada una con su lámina y tres botones grandes: <em>aún no</em>, <em>la
-  entiende</em> y <em>la dice</em>. Se marca en diez segundos. Es lo que hace
-  que la app se ajuste al niño: sin marcas, no puede saber cómo va.</p>
-  <div class="shots">
+<!-- ═══ 8 · CONTAR LO QUE HAS VISTO Y EL REPASO DE CADA NIÑO ═══ -->
+<section class="page-break" id="c8">
+  <div class="cap campo-rosa">
+    <div class="cap-num" aria-hidden="true">8</div>
+    <p class="chapter-kicker">Capítulo 8 · Na casa</p>
+    <h2>Contar lo que has visto y el repaso de cada niño</h2>
+    <p class="cap-entrada">Diez segundos al terminar, y Lúa sabe qué traeros.</p>
+  </div>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>¿Qué has visto hoy?</h3>
+      <p>Al acabar el juego del día sale una sola pantalla con las palabras de hoy, cada una con su lámina y cuatro respuestas. Se piensa solo en lo que se ha visto; no hace falta preguntarle nada al niño.</p>
+      <p>Se gana lo mismo se marque lo que se marque: vale más la verdad que quedar bien. Es lo que hace que la app se ajuste al niño.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-marcar-gl.png" alt="Marcar en diez segundos, en gallego"><figcaption>Marcar · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-marcar-es.png" alt="Marcar en diez segundos, en castellano"><figcaption>Marcar · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-marcar-gl.png" alt="Marcar en diez segundos, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-marcar-es.png" alt="Marcar en diez segundos, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Lúa pregunta, los domingos</h3>
-  <p>El domingo, Lúa pregunta por tres palabras de la semana, con los mismos
-  botones. Si un niño lleva dos semanas sin marcas, Hoy lo recuerda en una
-  línea, sin reñir.</p>
-  <div class="shots">
+  <table>
+    <tr><th>Respuesta</th><th>Cuándo se marca</th><th>Qué hace Lúa</th></tr>
+    <tr><td>La está escuchando</td><td>Aún no mira ni señala al oírla.</td><td>La guarda para repasar: vuelve en «Vuelven hoy».</td></tr>
+    <tr><td>La entiende</td><td>La mira, la señala o hace el gesto sin ayuda.</td><td>La repasa otro día.</td></tr>
+    <tr><td>La dice</td><td>A su manera, aunque no suene perfecta.</td><td>La repasa más adelante.</td></tr>
+    <tr><td>No estoy seguro</td><td>Cuando hay dudas.</td><td>No apunta nada: jugad otra vez y mirad qué hace.</td></tr>
+  </table>
+  <div class="callout ok">
+    <p class="lbl">Muchos niños entienden antes de hablar</p>
+    <p>No hace falta que repita. Un día suelto sin jugar entre semana, o el fin de semana, no rompe la racha.</p>
+  </div>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Lúa pregunta, los domingos</h3>
+      <p>El domingo, Lúa pregunta por tres palabras de la semana, con los mismos botones. Si un niño lleva dos semanas sin marcas, Hoy lo recuerda en una línea, sin reñir.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-lua-pregunta-gl.png" alt="Lúa pregunta, en gallego"><figcaption>Lúa pregunta · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-lua-pregunta-es.png" alt="Lúa pregunta, en castellano"><figcaption>Lúa pregunta · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-lua-pregunta-gl.png" alt="Lúa pregunta, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-lua-pregunta-es.png" alt="Lúa pregunta, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Vuelven hoy</h3>
-  <p>Cada niño tiene su propio repaso. En Hoy, la tarjeta <strong>Vuelven hoy</strong>
-  trae de 2 a 4 palabras de semanas anteriores que le toca recordar, cada una con
-  su lámina, su voz y su gesto. Una palabra que ya dice vuelve más tarde; una que
-  aún no entiende, antes. Junto a cada palabra se ve cuántas veces la ha oído:
-  así se entiende que «aún no la dice» es normal hasta que la ha oído muchas
-  veces.</p>
-  <div class="shots">
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Vuelven hoy</h3>
+      <p>Cada niño tiene su propio repaso. La tarjeta <strong>Vuelven hoy</strong> trae de 2 a 4 palabras de semanas anteriores que le toca recordar, cada una con su lámina, su voz y su gesto. Una palabra que ya dice vuelve más tarde; una que aún no entiende, antes.</p>
+      <p>Junto a cada palabra se ve cuántas veces la ha oído: así se entiende que «aún no la dice» es normal hasta que la ha oído muchas veces.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-volven-hoxe-gl.png" alt="Vuelven hoy, en gallego"><figcaption>Vuelven hoy · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-volven-hoxe-es.png" alt="Vuelven hoy, en castellano"><figcaption>Vuelven hoy · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-volven-hoxe-gl.png" alt="Vuelven hoy, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-volven-hoxe-es.png" alt="Vuelven hoy, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═════════════════════════════════════════════ 8 · AJUSTE SEMANAL ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 8 · Na casa</p>
-  <h2>La app se ajusta sola cada semana</h2>
-  <p>Cada lunes, con lo que se marcó la semana anterior, la app decide para cada
-  niño cuántas palabras nuevas le tocan, cuánto repaso y en qué paso de la
-  escalera está. Hoy lo explica en una línea, sin porcentajes: «Esta semana,
-  cuatro palabras nuevas: Uxía ya dice cuatro de las cinco de la semana
-  pasada».</p>
+<!-- ═══ 9 · LA APP SE AJUSTA SOLA CADA SEMANA ═══ -->
+<section class="page-break" id="c9">
+  <div class="cap campo-verde">
+    <div class="cap-num" aria-hidden="true">9</div>
+    <p class="chapter-kicker">Capítulo 9 · Na casa</p>
+    <h2>La app se ajusta sola cada semana</h2>
+    <p class="cap-entrada">Ni más ni menos de lo que cada niño puede disfrutar.</p>
+  </div>
+      <p>Cada lunes, con lo que se marcó la semana anterior, la app decide para cada
+      niño cuántas palabras nuevas le tocan, cuánto repaso y en qué paso de la
+      escalera está. Hoy lo explica en una línea, sin porcentajes: «Esta semana,
+      cuatro palabras nuevas: Uxía ya dice cuatro de las cinco de la semana
+      pasada».</p>
   <table>
     <tr><th>Si la semana pasada…</th><th>Esta semana…</th></tr>
     <tr><td>entendió casi todo y dijo la mitad o más</td><td>una palabra nueva más y se abre la capa «Más»</td></tr>
@@ -502,315 +773,440 @@
     <tr><td>le costó mucho tres semanas seguidas</td><td>una semana solo de repaso</td></tr>
     <tr><td>no se marcó nada</td><td>no sube ni baja: sigue el ritmo de su edad</td></tr>
   </table>
-  <p>Cada edad tiene un mínimo y un máximo de palabras nuevas por semana, y
-  nunca se pasa del techo de su edad.</p>
-  <h3>Tres capas cada semana</h3>
-  <p>Cada semana está escrita en tres capas, las tres con el experimento STEAM
-  del mes:</p>
-  <ul>
-    <li><strong>Núcleo</strong>: las palabras y la frase de la semana, para todos.</li>
-    <li><strong>Más</strong>: tres palabras más del mismo mes y la frase de la
-    semana siguiente, para quien ya dice las nuevas.</li>
-    <li><strong>Apoyo</strong>: la palabra más sencilla de la semana junto a una
-    que ya conoce, para quien va despacio.</li>
-  </ul>
-  <p>En Hoy, la tarjeta «Esta semana en casa» enseña la capa que le toca a cada niño, con sus láminas, su voz normal
-  y despacio, y su significado.</p>
-  <div class="shots">
+      <p>Cada edad tiene un mínimo y un máximo de palabras nuevas por semana, y nunca se pasa del techo de su edad.</p>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Tres capas cada semana</h3>
+      <p>Cada semana está escrita en tres capas, las tres con el experimento STEAM del mes:</p>
+      <ul>
+        <li><strong>Núcleo</strong>: las palabras y la frase de la semana, para todos.</li>
+        <li><strong>Más</strong>: tres palabras más del mismo mes y la frase de la semana siguiente, para quien ya dice las nuevas.</li>
+        <li><strong>Apoyo</strong>: la palabra más sencilla de la semana junto a una que ya conoce, para quien va despacio.</li>
+      </ul>
+      <p>La tarjeta «Esta semana en casa» enseña la capa que le toca a cada niño, con sus láminas, su voz normal y despacio, y su significado.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-capa-gl.png" alt="La capa de la semana, en gallego"><figcaption>La capa de la semana · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-capa-es.png" alt="La capa de la semana, en castellano"><figcaption>La capa de la semana · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-capa-gl.png" alt="La capa de la semana, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-capa-es.png" alt="La capa de la semana, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
   <div class="callout">
     <p class="lbl">Todo el material sigue a mano</p>
-    <p>El ajuste decide qué propone Hoy. En Explorar el adulto sigue viendo todo
-    el material del curso.</p>
+    <p>El ajuste decide qué propone Hoy. En Explorar el adulto sigue viendo todo el material del curso.</p>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════ 9 · HERMANOS, RUTINAS, 0-2 ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 9 · Na casa</p>
-  <h2>Hermanos, rutinas de casa y 0-2 años</h2>
+<!-- ═══ 10 · HERMANOS, RUTINAS DE CASA Y 0-2 AÑOS ═══ -->
+<section class="page-break" id="c10">
+  <div class="cap campo-coral">
+    <div class="cap-num" aria-hidden="true">10</div>
+    <p class="chapter-kicker">Capítulo 10 · Na casa</p>
+    <h2>Hermanos, rutinas de casa y 0-2 años</h2>
+    <p class="cap-entrada">El inglés entra en lo que ya hacéis cada día.</p>
+  </div>
   <h3>El inglés dentro de las rutinas</h3>
-  <p>Las rutinas elegidas en el alta se ven en Hoy, en «Esta semana en casa»: cada día, las palabras de la
-  semana dentro de ese momento de la casa, con una frase de cómo decirlas y su
-  gesto. Por ejemplo: «En el baño: “Water!”, mientras echas el agua».</p>
-  <h3>Reto de hermanos</h3>
-  <p>Si en casa hay dos niños o más en cursos distintos, una vez por semana sale,
-  también en esa tarjeta, el <strong>Reto de hermanos</strong>: una actividad que junta palabras de los
-  dos cursos, en la que el mayor se las dice al pequeño. El mayor practica decir
-  y el pequeño oye a otro niño. El adulto marca a los dos.</p>
-  <div class="shots">
+      <p>Las rutinas elegidas en el alta se ven en Hoy, en «Esta semana en casa»: cada día, las palabras de la
+      semana dentro de ese momento de la casa, con una frase de cómo decirlas y su
+      gesto. Por ejemplo: «En el baño: “Water!”, mientras echas el agua».</p>
+  <div class="ficha baixa campo-verde">
+    <div class="ficha-texto">
+      <h3>Reto de hermanos</h3>
+      <p>Si en casa hay dos niños o más en cursos distintos, una vez por semana sale, también en esa tarjeta, una actividad que junta palabras de los dos cursos, en la que el mayor se las dice al pequeño.</p>
+      <p>El mayor practica decir y el pequeño oye a otro niño. El adulto marca a los dos.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-reto-irmans-gl.png" alt="Reto de hermanos, en gallego"><figcaption>Reto de hermanos · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-reto-irmans-es.png" alt="Reto de hermanos, en castellano"><figcaption>Reto de hermanos · castellano</figcaption></figure>
+      <figure><img src="capturas/p11-reto-irmans-gl.png" alt="Reto de hermanos, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-reto-irmans-es.png" alt="Reto de hermanos, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>0-2 años: el proyecto del mes</h3>
-  <p>En 0-2 años la semana es un proyecto: un núcleo de unas 60 piezas a lo
-  largo del curso, en cinco familias (sustantivos de su mundo, adjetivos de
-  contraste, sonidos unidos a su objeto, rutinas y sucesos, y series básicas),
-  con frases de tres palabras como mucho, una canción y una rima del mes.</p>
-  <div class="shots">
+  <div class="ficha baixa campo-lila">
+    <div class="ficha-texto">
+      <h3>0-2 años: el proyecto del mes</h3>
+      <p>En 0-2 años la semana es un proyecto: un núcleo de unas 60 piezas a lo largo del curso, en cinco familias (sustantivos de su mundo, adjetivos de contraste, sonidos unidos a su objeto, rutinas y sucesos, y series básicas), con frases de tres palabras como mucho, una canción y una rima del mes.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/proxecto-0-2-gl.png" alt="El proyecto de 0-2 años, en gallego"><figcaption>Proyecto 0-2 · gallego</figcaption></figure>
-      <figure><img src="capturas/proxecto-0-2-es.png" alt="El proyecto de 0-2 años, en castellano"><figcaption>Proyecto 0-2 · castellano</figcaption></figure>
+      <figure><img src="capturas/proxecto-0-2-gl.png" alt="El proyecto de 0-2 años, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/proxecto-0-2-es.png" alt="El proyecto de 0-2 años, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════ 10 · CALENDARIO, EXPLORAR, GUÍAS ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 10 · Na casa</p>
-  <h2>Calendario, Explorar y Guías</h2>
-  <p>Las otras tres pestañas de Na casa:</p>
+<!-- ═══ 11 · CALENDARIO, EXPLORAR Y GUÍAS ═══ -->
+<section class="page-break" id="c11">
+  <div class="cap campo-menta">
+    <div class="cap-num" aria-hidden="true">11</div>
+    <p class="chapter-kicker">Capítulo 11 · Na casa</p>
+    <h2>Calendario, Explorar y Guías</h2>
+    <p class="cap-entrada">Las otras tres pestañas de Na casa.</p>
+  </div>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>Calendario</h3>
+      <p>El curso mes a mes y semana a semana, abierto en el día de hoy, con las lecciones de cada semana.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/calendario-leccions-casa-gl.png" alt="Calendario en casa, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/calendario-leccions-casa-es.png" alt="Calendario en casa, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>Explorar</h3>
+      <p>Todo el material del curso, sin esperar a que toque: palabras con su lámina, cuentos, canciones, juegos de casa y el STEAM del mes.</p>
+      <p>Cada módulo lleva su icono propio, de la misma familia que el de la estimulación.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/explorar-familias-gl.png" alt="Explorar, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/explorar-familias-es.png" alt="Explorar, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Guías</h3>
+      <p>Cómo hablarle al niño (parentese, habla paralela, recast, esperar) y la guía de inglés en casa: cuánto dura el juego según la edad y qué hacer aunque no se sepa inglés.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/guia-ingles-gl.png" alt="Guía de inglés en casa, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/guia-ingles-es.png" alt="Guía de inglés en casa, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>Ponte al día</h3>
+      <p>Para la familia que llega tarde al curso: las palabras de antes, en días de dos o tres.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/casa-ponte-ao-dia-gl.png" alt="Ponte al día, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/casa-ponte-ao-dia-es.png" alt="Ponte al día, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 12 · LA FICHA DEL NIÑO ═══ -->
+<section class="page-break" id="c12">
+  <div class="cap campo-lila">
+    <div class="cap-num" aria-hidden="true">12</div>
+    <p class="chapter-kicker">Capítulo 12 · Na casa</p>
+    <h2>La ficha del niño</h2>
+    <p class="cap-entrada">Sus datos, sus resultados, sus premios y su tarjeta para la escuela.</p>
+  </div>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>Su ficha</h3>
+      <p>Al tocar el nombre del niño, arriba en Hoy, se abre su ficha: sus datos, los demás niños de la casa, sus resultados, sus premios con Lúa y su tarjeta para la escuela.</p>
+      <p>Su curso solo se cambia dentro de «Editar», con confirmación.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/folla-crianza-gl.png" alt="La ficha del niño, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/folla-crianza-es.png" alt="La ficha del niño, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Resultados</h3>
+      <p>Semana a semana, cuántas palabras entiende y cuántas dice.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/resultados-crianza-gl.png" alt="Resultados, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/resultados-crianza-es.png" alt="Resultados, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>Premios con Lúa</h3>
+      <p>Los gana el niño: doce niveles, racha y dieciocho insignias, y una Lúa a la que puede vestir y dar de comer. Salen de lo que el adulto marca, nunca de un dato inventado.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/premios-lua-gl.png" alt="Premios con Lúa, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/premios-lua-es.png" alt="Premios con Lúa, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>La tarjeta para la escuela</h3>
+      <p>Una pantalla que la familia enseña a la maestra: el nombre del niño, su curso, su paso en palabras sencillas y las palabras que ya dice.</p>
+      <p>No se envía ni se imprime sola: solo se muestra.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/p11-tarxeta-escola-gl.png" alt="Tarjeta para la escuela, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/p11-tarxeta-escola-es.png" alt="Tarjeta para la escuela, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 13 · EL MODO AULA: HOY, UNIDADES Y ASAMBLEA ═══ -->
+<section class="page-break" id="c13">
+  <div class="cap campo-ceo">
+    <div class="cap-num" aria-hidden="true">13</div>
+    <p class="chapter-kicker">Capítulo 13 · Modo Aula</p>
+    <h2>El Modo Aula: hoy, unidades y asamblea</h2>
+    <p class="cap-entrada">Para la maestra, con todo el grupo.</p>
+  </div>
+      <p>En el aula no se registra a ningún niño:
+      la maestra sigue el núcleo de cada semana con todo el grupo.</p>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Hoy en el aula</h3>
+      <p>Arriba, el camino de los cinco días con Lúa. Debajo, una tarjeta por cada cosa: la escena de la semana, la sesión de 45 minutos, la asamblea del día, la lección de la semana del curso elegido (en 0-2, el proyecto del mes), las palabras de hoy, el mes, el cuento, la ciencia del curso y la lista de práctica. Cada una se abre con un toque.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/hoxe-docentes-gl.png" alt="Hoy en el aula, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/hoxe-docentes-es.png" alt="Hoy en el aula, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <h3>La semana en el aula</h3>
   <table>
-    <tr><th>Pestaña</th><th>Qué hay</th></tr>
-    <tr><td>Calendario</td><td>El curso mes a mes y semana a semana, abierto en el día de hoy, con las lecciones de cada semana.</td></tr>
-    <tr><td>Explorar</td><td>Todo el material del curso: palabras con su lámina, cuentos, canciones, juegos de casa y el STEAM del mes. Cada módulo lleva su icono propio, de la misma familia que el de la estimulación.</td></tr>
-    <tr><td>Guías</td><td>Cómo hablarle al niño (parentese, habla paralela, recast, esperar), la guía de inglés en casa y «Ponte al día» para la familia que llega tarde al curso.</td></tr>
+    <tr><th>Día</th><th>Qué se hace</th></tr>
+    <tr><td>Lunes</td><td>Escuchar las palabras nuevas de la semana y decirlas con su gesto.</td></tr>
+    <tr><td>Martes</td><td>El reto: usar una palabra en un momento del aula.</td></tr>
+    <tr><td>Miércoles</td><td>La frase de la semana, dicha dentro del experimento STEAM.</td></tr>
+    <tr><td>Jueves</td><td>Un paso del experimento.</td></tr>
+    <tr><td>Viernes</td><td>El cuento de la semana, con sus palabras dentro.</td></tr>
   </table>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/calendario-leccions-casa-gl.png" alt="Calendario en casa, en gallego"><figcaption>Calendario · gallego</figcaption></figure>
-      <figure><img src="capturas/calendario-leccions-casa-es.png" alt="Calendario en casa, en castellano"><figcaption>Calendario · castellano</figcaption></figure>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>Calendario del aula</h3>
+      <p>Las mismas semanas que ve la familia en casa. El fin de semana ya enseña la que viene, para prepararla.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/explorar-familias-gl.png" alt="Explorar, en gallego"><figcaption>Explorar · gallego</figcaption></figure>
-      <figure><img src="capturas/explorar-familias-es.png" alt="Explorar, en castellano"><figcaption>Explorar · castellano</figcaption></figure>
+      <figure><img src="capturas/calendario-leccions-aula-gl.png" alt="Calendario del aula, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/calendario-leccions-aula-es.png" alt="Calendario del aula, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Unidades</h3>
+      <p>Las unidades de cada curso, mes a mes.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/guia-ingles-gl.png" alt="Guía de inglés en casa, en gallego"><figcaption>Guía de inglés · gallego</figcaption></figure>
-      <figure><img src="capturas/guia-ingles-es.png" alt="Guía de inglés en casa, en castellano"><figcaption>Guía de inglés · castellano</figcaption></figure>
+      <figure><img src="capturas/aula-unidades-gl.png" alt="Unidades, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aula-unidades-es.png" alt="Unidades, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Asamblea</h3>
+      <p>Paso a paso: qué decir, qué gesto hacer y cuánto esperar antes de la orden.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/casa-ponte-ao-dia-gl.png" alt="Ponte al día, en gallego"><figcaption>Ponte al día · gallego</figcaption></figure>
-      <figure><img src="capturas/casa-ponte-ao-dia-es.png" alt="Ponte al día, en castellano"><figcaption>Ponte al día · castellano</figcaption></figure>
+      <figure><img src="capturas/aula-2ciclo-asemblea-gl.png" alt="Asamblea de 2.º ciclo, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aula-2ciclo-asemblea-es.png" alt="Asamblea de 2.º ciclo, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>Antes de la orden</h3>
+      <p>Si la orden usa palabras de antes, salen primero, una a una, con su voz y su gesto, para que quien llega nuevo al grupo pueda seguirla.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/aula-antes-da-orde-gl.png" alt="Antes de la orden, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aula-antes-da-orde-es.png" alt="Antes de la orden, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════════ 11 · FICHA DEL NIÑO ══ -->
-<section class="page-break casa">
-  <p class="chapter-kicker">Capítulo 11 · Na casa</p>
-  <h2>La ficha del niño</h2>
-  <p>Al tocar el nombre del niño, arriba en Hoy, se abre su ficha: sus datos,
-  los demás niños de la casa, sus resultados, sus premios con Lúa y su tarjeta
-  para la escuela. Su curso solo se cambia dentro de «Editar», con
-  confirmación.</p>
-  <div class="shots">
+<!-- ═══ 14 · STEAM, CUENTOS, CANCIONES Y RECURSOS ═══ -->
+<section class="page-break" id="c14">
+  <div class="cap campo-verde">
+    <div class="cap-num" aria-hidden="true">14</div>
+    <p class="chapter-kicker">Capítulo 14 · Modo Aula</p>
+    <h2>STEAM, cuentos, canciones y recursos</h2>
+    <p class="cap-entrada">Un experimento cada mes, y todo lo que lo acompaña.</p>
+  </div>
+      <p>Cada mes y cada edad tienen su experimento STEAM, con su material, sus pasos para
+      el aula y para casa, y las órdenes en inglés que se dicen mientras se hace.</p>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>STEAM</h3>
+      <p>Las sesiones de ciencia con las manos, una por edad.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/folla-crianza-gl.png" alt="La ficha del niño, en gallego"><figcaption>La ficha · gallego</figcaption></figure>
-      <figure><img src="capturas/folla-crianza-es.png" alt="La ficha del niño, en castellano"><figcaption>La ficha · castellano</figcaption></figure>
+      <figure><img src="capturas/steam-hub-gl.png" alt="STEAM, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/steam-hub-es.png" alt="STEAM, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Resultados y premios</h3>
-  <p>En <strong>Resultados</strong> se ve, semana a semana, cuántas palabras
-  entiende y cuántas dice. Los <strong>premios con Lúa</strong> los gana el niño:
-  doce niveles, racha y dieciocho insignias, y una Lúa a la que puede vestir y
-  dar de comer. Salen de lo que el adulto marca, nunca de un dato inventado.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/resultados-crianza-gl.png" alt="Resultados, en gallego"><figcaption>Resultados · gallego</figcaption></figure>
-      <figure><img src="capturas/resultados-crianza-es.png" alt="Resultados, en castellano"><figcaption>Resultados · castellano</figcaption></figure>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Sesión en el aula</h3>
+      <p>Empieza por su aviso de seguridad y sigue paso a paso, con todo el grupo.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/premios-lua-gl.png" alt="Premios con Lúa, en gallego"><figcaption>Premios con Lúa · gallego</figcaption></figure>
-      <figure><img src="capturas/premios-lua-es.png" alt="Premios con Lúa, en castellano"><figcaption>Premios con Lúa · castellano</figcaption></figure>
+      <figure><img src="capturas/steam-sesion-aula-gl.png" alt="Sesión STEAM en el aula, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/steam-sesion-aula-es.png" alt="Sesión STEAM en el aula, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>La tarjeta para la escuela</h3>
-  <p>Una pantalla que la familia enseña a la maestra: el nombre del niño, su
-  curso, su paso en palabras sencillas y las palabras que ya dice. No se envía ni
-  se imprime sola: solo se muestra.</p>
-  <div class="shots">
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Sesión en casa</h3>
+      <p>La misma idea, con cosas de casa y para dos.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/p11-tarxeta-escola-gl.png" alt="Tarjeta para la escuela, en gallego"><figcaption>Tarjeta para la escuela · gallego</figcaption></figure>
-      <figure><img src="capturas/p11-tarxeta-escola-es.png" alt="Tarjeta para la escuela, en castellano"><figcaption>Tarjeta para la escuela · castellano</figcaption></figure>
+      <figure><img src="capturas/steam-sesion-casa-gl.png" alt="Sesión STEAM en casa, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/steam-sesion-casa-es.png" alt="Sesión STEAM en casa, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-</section>
-
-<!-- ══════════════════════════════════════════════════ 12 · MODO AULA ══ -->
-<section class="page-break">
-  <p class="chapter-kicker">Capítulo 12 · Modo Aula</p>
-  <h2>El Modo Aula: hoy, unidades y asamblea</h2>
-  <p>El Modo Aula es para la maestra. En el aula no se registra a ningún niño:
-  la maestra sigue el núcleo de cada semana con todo el grupo.</p>
-  <h3>Hoy en el aula</h3>
-  <p>Lo que toca hoy, igual que en casa: arriba, el camino de los cinco días
-  con Lúa; debajo, una tarjeta por cada cosa: la escena de la semana, la
-  sesión de 45 minutos, la asamblea del día, la lección de la semana del curso
-  elegido (en 0-2, el proyecto del mes), las palabras de hoy, el mes, el cuento,
-  la ciencia del curso y la lista de práctica. Cada una se abre con un toque.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/hoxe-docentes-gl.png" alt="Hoy en el aula, en gallego"><figcaption>Hoy en el aula · gallego</figcaption></figure>
-      <figure><img src="capturas/hoxe-docentes-es.png" alt="Hoy en el aula, en castellano"><figcaption>Hoy en el aula · castellano</figcaption></figure>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>El cuento de la semana</h3>
+      <p>Cada semana tiene su cuento, con las palabras de la semana dentro y preguntas para leerlo en diálogo.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/calendario-leccions-aula-gl.png" alt="Calendario del aula, en gallego"><figcaption>Calendario del aula · gallego</figcaption></figure>
-      <figure><img src="capturas/calendario-leccions-aula-es.png" alt="Calendario del aula, en castellano"><figcaption>Calendario del aula · castellano</figcaption></figure>
+      <figure><img src="capturas/conto-palabras-gl.png" alt="El cuento de la semana, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/conto-palabras-es.png" alt="El cuento de la semana, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Unidades y asamblea</h3>
-  <p>Las unidades de cada curso, mes a mes, y la asamblea paso a paso: qué decir,
-  qué gesto hacer y cuánto esperar antes de la orden.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/aula-unidades-gl.png" alt="Unidades, en gallego"><figcaption>Unidades · gallego</figcaption></figure>
-      <figure><img src="capturas/aula-unidades-es.png" alt="Unidades, en castellano"><figcaption>Unidades · castellano</figcaption></figure>
+  <div class="ficha campo-rosa">
+    <div class="ficha-texto">
+      <h3>Microcuentos del mes</h3>
+      <p>Lúa protagoniza los microcuentos del mes.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/aula-2ciclo-asemblea-gl.png" alt="Asamblea de 2.º ciclo, en gallego"><figcaption>Asamblea · gallego</figcaption></figure>
-      <figure><img src="capturas/aula-2ciclo-asemblea-es.png" alt="Asamblea de 2.º ciclo, en castellano"><figcaption>Asamblea · castellano</figcaption></figure>
-    </div>
-    <div class="pair">
-      <figure><img src="capturas/aula-antes-da-orde-gl.png" alt="Antes de la orden, en gallego"><figcaption>Antes de la orden · gallego</figcaption></figure>
-      <figure><img src="capturas/aula-antes-da-orde-es.png" alt="Antes de la orden, en castellano"><figcaption>Antes de la orden · castellano</figcaption></figure>
+      <figure><img src="capturas/microcuento-aula-gl.png" alt="Microcuento en el aula, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/microcuento-aula-es.png" alt="Microcuento en el aula, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-</section>
-
-<!-- ═════════════════════════════════════ 13 · STEAM, CUENTOS, RECURSOS ══ -->
-<section class="page-break">
-  <p class="chapter-kicker">Capítulo 13 · Modo Aula</p>
-  <h2>STEAM, cuentos, canciones y recursos</h2>
-  <h3>El experimento STEAM del mes</h3>
-  <p>Cada mes y cada edad tienen su experimento, con su material, sus pasos para
-  el aula y para casa, y las órdenes en inglés que se dicen mientras se hace.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/steam-hub-gl.png" alt="STEAM, en gallego"><figcaption>STEAM · gallego</figcaption></figure>
-      <figure><img src="capturas/steam-hub-es.png" alt="STEAM, en castellano"><figcaption>STEAM · castellano</figcaption></figure>
+  <div class="ficha campo-menta">
+    <div class="ficha-texto">
+      <h3>Recursos</h3>
+      <p>Las canciones, el planificador de la semana, la formación para la maestra y la nota para las casas, en un mismo sitio.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/steam-sesion-aula-gl.png" alt="Sesión STEAM en el aula, en gallego"><figcaption>Sesión en el aula · gallego</figcaption></figure>
-      <figure><img src="capturas/steam-sesion-aula-es.png" alt="Sesión STEAM en el aula, en castellano"><figcaption>Sesión en el aula · castellano</figcaption></figure>
-    </div>
-    <div class="pair">
-      <figure><img src="capturas/steam-sesion-casa-gl.png" alt="Sesión STEAM en casa, en gallego"><figcaption>Sesión en casa · gallego</figcaption></figure>
-      <figure><img src="capturas/steam-sesion-casa-es.png" alt="Sesión STEAM en casa, en castellano"><figcaption>Sesión en casa · castellano</figcaption></figure>
+      <figure><img src="capturas/recursos-docentes-gl.png" alt="Recursos, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/recursos-docentes-es.png" alt="Recursos, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Cuentos y microcuentos</h3>
-  <p>Cada semana tiene su cuento, con las palabras de la semana dentro y
-  preguntas para leerlo en diálogo. Lúa protagoniza los microcuentos del mes.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/conto-palabras-gl.png" alt="El cuento de la semana, en gallego"><figcaption>Cuento de la semana · gallego</figcaption></figure>
-      <figure><img src="capturas/conto-palabras-es.png" alt="El cuento de la semana, en castellano"><figcaption>Cuento de la semana · castellano</figcaption></figure>
+  <div class="ficha campo-ceo">
+    <div class="ficha-texto">
+      <h3>Canción con pulso</h3>
+      <p>El pulso se ve, no se oye: va dibujado para no competir con la voz que el niño tiene que seguir.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/microcuento-aula-gl.png" alt="Microcuento en el aula, en gallego"><figcaption>Microcuento · gallego</figcaption></figure>
-      <figure><img src="capturas/microcuento-aula-es.png" alt="Microcuento en el aula, en castellano"><figcaption>Microcuento · castellano</figcaption></figure>
+      <figure><img src="capturas/cancion-pulso-gl.png" alt="Canción con pulso, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/cancion-pulso-es.png" alt="Canción con pulso, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Recursos, canción con pulso, planificador y formación</h3>
-  <p>En Recursos están las canciones con el pulso dibujado (visual, para no
-  competir con la voz que el niño tiene que seguir), el planificador de la
-  semana, la formación para la maestra y la nota para las casas.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/recursos-docentes-gl.png" alt="Recursos, en gallego"><figcaption>Recursos · gallego</figcaption></figure>
-      <figure><img src="capturas/recursos-docentes-es.png" alt="Recursos, en castellano"><figcaption>Recursos · castellano</figcaption></figure>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Planificador</h3>
+      <p>El área, el criterio de cada curso y, mes a mes, su centro de interés.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/cancion-pulso-gl.png" alt="Canción con pulso, en gallego"><figcaption>Canción con pulso · gallego</figcaption></figure>
-      <figure><img src="capturas/cancion-pulso-es.png" alt="Canción con pulso, en castellano"><figcaption>Canción con pulso · castellano</figcaption></figure>
+      <figure><img src="capturas/planificador-gl.png" alt="Planificador, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/planificador-es.png" alt="Planificador, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Formación en el aula</h3>
+      <p>Para la maestra: los pasos de la asamblea, uno a uno, con su lectura corta.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/planificador-gl.png" alt="Planificador, en gallego"><figcaption>Planificador · gallego</figcaption></figure>
-      <figure><img src="capturas/planificador-es.png" alt="Planificador, en castellano"><figcaption>Planificador · castellano</figcaption></figure>
+      <figure><img src="capturas/aula-formacion-gl.png" alt="Formación en el aula, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/aula-formacion-es.png" alt="Formación en el aula, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha campo-lila">
+    <div class="ficha-texto">
+      <h3>Nota para las casas</h3>
+      <p>Lo que se hizo hoy en el aula, contado a la familia.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/nota-casas-gl.png" alt="Nota para las casas, en gallego"><figcaption>Nota para las casas · gallego</figcaption></figure>
-      <figure><img src="capturas/nota-casas-es.png" alt="Nota para las casas, en castellano"><figcaption>Nota para las casas · castellano</figcaption></figure>
+      <figure><img src="capturas/nota-casas-gl.png" alt="Nota para las casas, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/nota-casas-es.png" alt="Nota para las casas, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═════════════════════════════════ 14 · ESTIMULACIÓN, RA Y VOZ ══ -->
-<section class="page-break">
-  <p class="chapter-kicker">Capítulo 14</p>
-  <h2>Estimulación del lenguaje, realidad aumentada y voz</h2>
-  <h3>Estimulación del lenguaje y el pensamiento</h3>
-  <p>Una entrada propia en Hoy, en casa y en el aula, para todas las edades, de
-  0-2 a 5-6 años. El eje es el experimento STEAM del mes y su <b>asombro</b>.
-  Arriba se eligen la edad y el mes (el botón del mes abre la lista de los diez
-  meses) y, justo debajo, los cuatro caminos, cada uno con su icono y su color;
-  un toque abre su contenido en una pantalla propia:
-  <b>Imitación</b> (el gesto,
-  la cara y el sonido, con el modelo del adulto y el espejo con Lúa),
-  <b>Comunicación expresiva</b> (palabras que crecen desde lo que acaba de
-  pasar), <b>Comunicación receptiva</b> (escuchar el par de palabras, señalar y
-  responder con el cuerpo) y <b>Juego simbólico</b> (hacer como si, según la
-  edad). Después, «El asombro del mes» cuenta qué va a sorprender al niño o a la
-  niña, con el material, la seguridad y la pregunta «¿qué crees que pasará?».
-  Cada sección empieza por esperar unos segundos en silencio para que el niño o
-  la niña hable primero. Al final, «Pensamos» con sus cuatro momentos: predecir,
-  probar, comparar y explicar.</p>
-  <div class="shots">
-    <div class="pair">
-      <figure><img src="capturas/estimulacion-gl.png" alt="Estimulación del lenguaje, en gallego"><figcaption>Estimulación · gallego</figcaption></figure>
-      <figure><img src="capturas/estimulacion-es.png" alt="Estimulación del lenguaje, en castellano"><figcaption>Estimulación · castellano</figcaption></figure>
+<!-- ═══ 15 · ESTIMULACIÓN DEL LENGUAJE, REALIDAD AUMENTADA Y VOZ ═══ -->
+<section class="page-break" id="c15">
+  <div class="cap campo-rosa">
+    <div class="cap-num" aria-hidden="true">15</div>
+    <p class="chapter-kicker">Capítulo 15 · Para todos</p>
+    <h2>Estimulación del lenguaje, realidad aumentada y voz</h2>
+    <p class="cap-entrada">El asombro del mes, con el cuerpo, con la voz y con Lúa.</p>
+  </div>
+      <p>La estimulación tiene una entrada propia en Hoy, en casa y en el aula, para todas las edades, de
+      0-2 a 5-6 años. El eje es el experimento STEAM del mes y su <b>asombro</b>.</p>
+  <div class="ficha campo-coral">
+    <div class="ficha-texto">
+      <h3>Estimulación del lenguaje y el pensamiento</h3>
+      <p>Arriba se eligen la edad y el mes (el botón del mes abre la lista de los diez meses) y, justo debajo, los cuatro caminos, cada uno con su icono y su color. Un toque abre su contenido en una pantalla propia.</p>
     </div>
     <div class="pair">
-      <figure><img src="capturas/estimulacion-xogo-simbolico-gl.png" alt="Juego simbólico, en gallego"><figcaption>Juego simbólico · gallego</figcaption></figure>
-      <figure><img src="capturas/estimulacion-xogo-simbolico-es.png" alt="Juego simbólico, en castellano"><figcaption>Juego simbólico · castellano</figcaption></figure>
+      <figure><img src="capturas/estimulacion-gl.png" alt="Estimulación del lenguaje, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/estimulacion-es.png" alt="Estimulación del lenguaje, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
-  <h3>Realidad aumentada con Lúa</h3>
-  <p>Actividades en las que Lúa aparece sobre la mesa o junto a la cara del niño
-  a través de la cámara. La imagen no se guarda ni se envía: se usa en el momento
-  y se descarta. Si el móvil no tiene realidad aumentada, hay una alternativa sin
-  cámara.</p>
-  <div class="shots">
+  <table>
+    <tr><th>Camino</th><th>Qué es</th></tr>
+    <tr><td>Imitación</td><td>El gesto, la cara y el sonido, con el modelo del adulto y el espejo con Lúa.</td></tr>
+    <tr><td>Comunicación expresiva</td><td>Palabras que crecen desde lo que acaba de pasar.</td></tr>
+    <tr><td>Comunicación receptiva</td><td>Escuchar el par de palabras, señalar y responder con el cuerpo.</td></tr>
+    <tr><td>Juego simbólico</td><td>Hacer como si, según la edad.</td></tr>
+  </table>
+      <p>Después, «El asombro del mes» cuenta qué va a sorprender al niño o a la
+      niña, con el material, la seguridad y la pregunta «¿qué crees que pasará?».
+      Cada sección empieza por esperar unos segundos en silencio para que el niño o
+      la niña hable primero. Al final, «Pensamos» con sus cuatro momentos: predecir,
+      probar, comparar y explicar.</p>
+  <div class="ficha baixa campo-verde">
+    <div class="ficha-texto">
+      <h3>Juego simbólico</h3>
+      <p>Hacer como si, con las cosas del experimento del mes y con un juego distinto en cada edad.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/ar-lua-gl.png" alt="Realidad aumentada con Lúa, en gallego"><figcaption>Realidad aumentada · gallego</figcaption></figure>
-      <figure><img src="capturas/ar-lua-es.png" alt="Realidad aumentada con Lúa, en castellano"><figcaption>Realidad aumentada · castellano</figcaption></figure>
+      <figure><img src="capturas/estimulacion-xogo-simbolico-gl.png" alt="Juego simbólico, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/estimulacion-xogo-simbolico-es.png" alt="Juego simbólico, en castellano"><figcaption>Castellano</figcaption></figure>
+    </div>
+  </div>
+  <div class="ficha baixa campo-lila">
+    <div class="ficha-texto">
+      <h3>Realidad aumentada con Lúa</h3>
+      <p>Actividades en las que Lúa aparece sobre la mesa o junto a la cara del niño a través de la cámara.</p>
+      <p>La imagen no se guarda ni se envía: se usa en el momento y se descarta. Si el móvil no tiene realidad aumentada, hay una alternativa sin cámara.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="capturas/ar-lua-gl.png" alt="Realidad aumentada con Lúa, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/ar-lua-es.png" alt="Realidad aumentada con Lúa, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
   <h3>La voz</h3>
-  <p>Todo el inglés tiene voz, grabada y metida en la app, sin conexión: más de
-  87.000 grabaciones entre las tres lenguas. Las
-  frases para el niño tienen voz de niño y una versión despacio («Oír
-  despacio»). El gallego y el castellano también tienen su voz.</p>
+      <p>Todo el inglés tiene voz, grabada y metida en la app, sin conexión: más de
+      96.000 grabaciones entre las tres lenguas. Las
+      frases para el niño tienen voz de niño y una versión despacio («Oír
+      despacio»). El gallego y el castellano también tienen su voz.</p>
 </section>
 
-<!-- ══════════════════════════════════════════════ 15 · PRIVACIDAD ══ -->
-<section class="page-break">
-  <p class="chapter-kicker">Capítulo 15</p>
-  <h2>Privacidad, conexión y contacto</h2>
+<!-- ═══ 16 · PRIVACIDAD, CONEXIÓN Y CONTACTO ═══ -->
+<section class="page-break" id="c16">
+  <div class="cap campo-menta">
+    <div class="cap-num" aria-hidden="true">16</div>
+    <p class="chapter-kicker">Capítulo 16 · Para todos</p>
+    <h2>Privacidad, conexión y contacto</h2>
+    <p class="cap-entrada">Lo que pasa en casa se queda en casa.</p>
+  </div>
   <div class="callout ok">
     <p class="lbl">Ningún dato sale del móvil</p>
-    <p>La app no tiene permiso de internet: no puede enviar nada. No hay cuentas
-    ni contraseñas. El único permiso que pide es la cámara, para la realidad
-    aumentada, y no guarda ni envía imágenes.</p>
+    <p>La app no tiene permiso de internet: no puede enviar nada. No hay cuentas ni contraseñas. El único permiso que pide es la cámara, para la realidad aumentada, y no guarda ni envía imágenes.</p>
   </div>
-  <p>Lo que se guarda en el móvil, y nada más:</p>
-  <ul>
-    <li>De cada niño dado de alta en casa: el nombre o apodo, el mes y el año de
-    nacimiento, el curso, las rutinas elegidas, lo que el adulto marca de cada
-    palabra por semana del curso, su repaso, su paso en la escalera y sus
-    premios. Del último día jugado, las palabras que tocaban y los momentos del
-    día hechos; al cambiar de día se vacía. Las fechas se guardan por día o por semana, nunca con hora.</li>
-    <li>Los contadores del adulto: asambleas, cápsulas y rachas.</li>
-    <li>Lo que el adulto marca de 1 a 4 al terminar un momento, con las palabras y
-    el día, sin hora y sin el nombre de ningún niño.</li>
-  </ul>
-  <p>Todo se borra desde la app o al desinstalarla. En el aula no se registra a
-  ningún niño.</p>
-  <h3>Política de privacidad y contacto</h3>
-  <p>Política de privacidad: https://frankbetances.github.io/Descubre-con-lua/privacy.html<br>
-  Términos del servicio: https://frankbetances.github.io/Descubre-con-lua/terms.html<br>
-  Contacto: frank.alberto.betances.reinoso@gmail.com</p>
-  <div class="shots">
+      <p>Lo que se guarda en el móvil, y nada más:</p>
+      <ul>
+        <li>De cada niño dado de alta en casa: el nombre o apodo, el mes y el año de nacimiento, el curso, las rutinas elegidas, lo que el adulto marca de cada palabra por semana del curso, su repaso, su paso en la escalera y sus premios. Del último día jugado, las palabras que tocaban y los momentos del día hechos; al cambiar de día se vacía. Las fechas se guardan por día o por semana, nunca con hora.</li>
+        <li>Los contadores del adulto: asambleas, cápsulas y rachas.</li>
+        <li>Lo que el adulto marca de 1 a 4 al terminar un momento, con las palabras y el día, sin hora y sin el nombre de ningún niño.</li>
+      </ul>
+      <p>Todo se borra desde la app o al desinstalarla. En el aula no se registra a ningún niño.</p>
+  <div class="ficha campo-verde">
+    <div class="ficha-texto">
+      <h3>Política de privacidad y contacto</h3>
+      <p>Política de privacidad: https://frankbetances.github.io/Descubre-con-lua/privacy.html</p>
+      <p>Términos del servicio: https://frankbetances.github.io/Descubre-con-lua/terms.html</p>
+      <p>Contacto: frank.alberto.betances.reinoso@gmail.com</p>
+      <p>En la app, los créditos cuentan quién la hace.</p>
+    </div>
     <div class="pair">
-      <figure><img src="capturas/creditos-gl.png" alt="Créditos, en gallego"><figcaption>Créditos · gallego</figcaption></figure>
-      <figure><img src="capturas/creditos-es.png" alt="Créditos, en castellano"><figcaption>Créditos · castellano</figcaption></figure>
+      <figure><img src="capturas/creditos-gl.png" alt="Créditos, en gallego"><figcaption>Gallego</figcaption></figure>
+      <figure><img src="capturas/creditos-es.png" alt="Créditos, en castellano"><figcaption>Castellano</figcaption></figure>
     </div>
   </div>
 </section>

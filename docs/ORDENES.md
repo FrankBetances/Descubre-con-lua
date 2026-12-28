@@ -1077,7 +1077,7 @@ Fuente: tools/curriculo/curriculo_2_6.py (listas oficiales Cambridge y Oxford po
   Evidencia: tools/curriculo/contos_de_su_edad.py --check y tools/check_contos_palabras.py.
 - [x] Las palabras nuevas de cada lección son de su edad; en 2 a 6, si las cuatro oficiales de la semana no dan tres nuevas o una de la clase de la unidad, la semana se queda con las suyas en vez de traer otras
   Evidencia: tools/gen_leccions.py --check.
-- [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md · espera: el único build
+- [ ] Ningún push ni build mientras quede una tarea de docs/PENDIENTES.md · espera: lo que decida Frank; los builds del 27 y del 28/12/2026 salieron por orden suya con tareas aún en la lista
   Evidencia: tools/git-hooks/pre-push.
 
 ## O-20261220-3 · Las 3417 palabras apartadas entran todas, cada una en su edad
@@ -1196,6 +1196,19 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261228-5 · Readme y manual al día, con las capturas de hoy y maquetados de nuevo
+Estado: abierta
+> «Perfecto en iPhone, actualiza readme y manual, regenera las capturas, también vuelve maquetar el readme y el manual , cuando termines Mergea al main»
+
+Solo documentos y capturas: no cambia la app y no sale otro build. Dónde se ve: la portada del repositorio en GitHub (el readme) y el manual en sus tres formatos (página web, PDF y Word).
+Fuente: README.md, docs/manual-casos-de-uso.html, test/capturas_test.dart y la app tal como salió en el build único (O-20261228-3); los colores y las letras, los de la propia app, lib/core/theme/app_theme.dart.
+
+- [x] Todas las capturas están regeneradas desde el código del build único, en gallego y en castellano, y miradas · evidencia: test/capturas_test.dart, con --tags capturas --update-goldens, 254 pruebas en verde el 28/12/2026; 22 capturas nuevas de la guía de cada día y 58 que cambian, miradas en gallego y en castellano; lo demás salió idéntico
+- [x] El manual y el readme cuentan lo que hoy hace la app, con la guía de cada día de las cinco edades, y ninguna cifra suya contradice al contenido · evidencia: docs/manual-casos-de-uso.html, capítulo 6, y README.md, apartado La semana, día a día; tools/check_manual_pantallas.py exige la guía de las cinco edades y de los seis días; las 96.022 voces, las 400 actividades y las 4.256 palabras, contadas en assets
+- [x] El readme tiene una maquetación nueva, con capturas de la app y sin perder contenido · evidencia: README.md con portada, 21 capturas, navegación y secciones por zonas; comparado con el anterior en ventanas de seis palabras, lo que cambia es el orden, no el contenido
+- [x] El manual tiene una maquetación nueva en la página web, el PDF y el Word, sin perder contenido, y mirado página a página sin nada cortado · evidencia: docs/manual-casos-de-uso.html mirado a 1280 y a 390 de ancho sin desborde, el PDF de 39 páginas y el Word de 39 páginas (abierto con LibreOffice, no con Word), mirados página a página; tools/check_manual_build.py
+- [ ] Todo está en main sin lanzar otro build · espera: la comprobación de GitHub en verde
+
 ## O-20261228-4 · Cuatro gestos de 0 a 2 años, solo con el gesto
 Estado: abierta
 > «Ok»
@@ -1218,9 +1231,9 @@ Es el permiso de Frank para el lanzamiento, con su condición: antes tienen que 
 Fuente: CLAUDE.md, reglas R-CAPTURA y R-UN-BUILD; tools/frenos_frank.py y docs/VISTO_BUENO.md.
 
 - [x] Un test recorre las cinco edades, de 0 a 6 años, y falla si a una sola le falta la guía en cualquiera de sus 40 semanas; sin él en verde no sale el build · evidencia: test/features/guia_dias_test.dart, con las cinco edades escritas a mano: si falta una sola, falla
-- [ ] Las cinco edades están terminadas, sin defectos abiertos, con todas las pruebas y los gates en verde · espera: la comprobación de GitHub en verde
+- [x] Las cinco edades están terminadas, sin defectos abiertos, con todas las pruebas y los gates en verde · evidencia: .github/workflows/ci.yml en verde en la rama (run 52366115264) y en main (run 52377862121), commit 939333035
 - [x] Frank tiene en el chat las capturas de las cinco edades antes de que salga el build · evidencia: docs/capturas/o20261228-cinco-edades.png y docs/capturas/o20261228-cinco-edades-gl.png, enviadas a Frank en el chat el 28/12/2026
-- [ ] Sale un único lanzamiento, el mismo código para iPhone y Android, y se comprueba que los dos llegan · espera: el único build
+- [ ] Sale un único lanzamiento, el mismo código para iPhone y Android, y se comprueba que los dos llegan · espera: que Frank suba a Google Play el AAB, ya compilado y firmado (run 52377862111); el iPhone llegó, visto por Frank el 28/12/2026: «Perfecto en iPhone»
 
 ## O-20261228-2 · La guía de cada día y la semana de lunes a domingo, en todas las edades
 Estado: abierta
@@ -1326,7 +1339,7 @@ Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda d
 - [x] En los doce juegos de Aprender jugando (Inicio, tarjeta de Aprender jugando, edad, una actividad), el segundo toque en un dibujo dice lo que significa en gallego o en castellano, según la app, y lo escribe junto a Lúa · evidencia: test/features/aprender/segundo_toque_test.dart
 - [x] Los dos toques en la frase en inglés dicen su significado en las dos lenguas, con su grabación en las 400 actividades · evidencia: test/features/aprender/segundo_toque_test.dart y tools/check_voice_coverage.py (4.976 grabaciones nuevas), docs/capturas/o20261227-segundo-toque.png
 - [x] Tocar de más no estropea el juego: ni cuenta otra vez, ni falla, ni deja otra cosa en el cesto · evidencia: test/features/aprender/segundo_toque_test.dart, test/features/aprender/xogos_test.dart
-- [ ] Frank lo tiene en el iPhone y en el AAB de Android · espera: el único build · evidencia:
+- [ ] Frank lo tiene en el iPhone y en el AAB de Android · espera: que Frank suba a Google Play el AAB del run 52377862111; en el iPhone ya lo tiene, 28/12/2026: «Perfecto en iPhone»
 
 ## O-20261227-4 · El AAB de Android con los juegos nuevos
 
@@ -1352,7 +1365,7 @@ Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que p
 
 - [x] En los juegos de Aprender jugando, ninguna frase inglesa de cinco palabras o más se dice igual en dos meses o edades distintas, y cada frase cambiada tiene su voz · evidencia: tools/check_nada_repetido.py y tools/check_voice_coverage.py, dentro de tools/gates.sh
 - [x] Los controles que corre Claude Code antes de enviar son los mismos que corre GitHub · evidencia: tools/gates_rapidos.sh (saca la lista de tools/gates.sh)
-- [ ] Todo está en main, con la comprobación de GitHub en verde · espera: el único build · evidencia:
+- [x] Todo está en main, con la comprobación de GitHub en verde · evidencia: .github/workflows/ci.yml en verde en la rama (run 52366115264) y en main (run 52377862121), commit 939333035
 
 ## O-20261227-2 · Lanzar el build único con los juegos nuevos
 
@@ -1361,8 +1374,8 @@ Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que p
 Estado: abierta
 Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/workflows/ios-testflight.yml (iPhone); el diseño, el de O-20261227-1, que Frank ha visto en docs/capturas/o20261227-rueda-y-juegos.png.
 
-- [ ] Los juegos nuevos están en main, con su comprobación en verde en la rama y en main · espera: el único build · evidencia:
-- [ ] Un solo lanzamiento: el fichero firmado para Google Play sale del run de main y la app de iPhone llega a TestFlight · espera: el Android, que no salió (F-20261227-5) y necesita la orden de Frank; el iPhone 30 ya está en TestFlight, run 52117828557, 466 MB
+- [x] Los juegos nuevos están en main, con su comprobación en verde en la rama y en main · evidencia: .github/workflows/ci.yml en verde en la rama (run 52366115264) y en main (run 52377862121), commit 939333035
+- [x] Un solo lanzamiento: el fichero firmado para Google Play sale del run de main y la app de iPhone llega a TestFlight · evidencia: .github/workflows/aab.yml e ios-testflight.yml, mismo commit 939333035: AAB firmado de Android (run 52377862111) y build de iPhone en TestFlight (run 52377862169)
 
 ## O-20261227-1 · Aprender jugando se juega como un día de la rueda: imágenes, preguntas con tarjetas y frases pequeñas
 
@@ -1440,7 +1453,7 @@ Fuente: docs/PLAN_400_ACTIVIDADES.md (contenido nuevo), lib/features/familias/vi
 - [x] 400 actividades, 80 por edad, en gallego, castellano e inglés, con las cinco edades a la vez · evidencia: tools/check_actividades.py (80 en cada edad, gl, es y en)
 - [x] De 0 a 3 años, escribir es solo movimiento, huella y garabato, sin letras, y un gate lo comprueba · evidencia: tools/check_actividades.py y test/features/aprender/aprender_xogando_test.dart
 - [x] Las mismas actividades salen también en las franjas de La sesión de 5 minutos · evidencia: test/features/rutinas/franxas_hoxe_test.dart y test/features/rutinas/actividades_catalogo_test.dart (200 semanas, cinco edades, ningún momento sin actividad)
-- [ ] Nada intermedio: ningún envío a GitHub ni ningún build hasta que todo esté listo; al final, con la captura vista por Frank y su sí, un único lanzamiento para iPhone y Android · espera: el único build · evidencia:
+- [ ] Nada intermedio: ningún envío a GitHub ni ningún build hasta que todo esté listo; al final, con la captura vista por Frank y su sí, un único lanzamiento para iPhone y Android · espera: lo que decida Frank; el lanzamiento para los dos salió el 28/12/2026 del commit 939333035, pero el 27/12/2026 hubo otros por orden suya
 
 ## O-20261226-2 · Evolución mayor: repeticiones a lo largo del día y contenidos nuevos de ciencia, cuerpo, astronomía, historia, lectura y matemáticas
 
@@ -1577,7 +1590,7 @@ Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captur
 - [x] Cada una de las palabras de 0 a 6 años enseña el dibujo de lo que significa: miradas las 3758 láminas y redibujadas las 64 que enseñaban otra cosa, y dos palabras de la misma semana no llevan el mismo dibujo · evidencia: tools/gen_laminas_corrixidas.py, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] Cada una de las palabras de 0 a 6 años lleva su gesto en gallego y castellano, sin gestos de relleno, y también las frases de casa · evidencia: tools/xestos_das_palabras.txt, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] En las 200 escenas de 0 a 6 años, la imagen y el significado de cada palabra encajan con la frase que la usa · evidencia: docs/capturas/o20261225-laminas-nuevas.png (72 láminas rehechas tras mirar las 200 escenas; tools/check_escenas_sin_plantilla.py y tools/check_palabra_xesto_lamina.py en verde)
-- [ ] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · espera: el único build · evidencia:
+- [x] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · evidencia: .github/workflows/aab.yml e ios-testflight.yml, mismo commit 939333035: AAB firmado de Android (run 52377862111) y build de iPhone en TestFlight (run 52377862169)
 
 ## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar
 
@@ -1744,7 +1757,7 @@ Estado: abierta
 Fuente: docs/PENDIENTES.md (tareas 9 a 19, en orden) y tools/check_tarea_en_curso.py (una tarea cada vez). Desde este mensaje: las tareas 11 a 16 se hacen seguidas, solo código, sin baterías de tests entre una y otra; al final, una sola revisión completa (tests, gates), se arregla lo que salga y se lanzan los builds.
 - [ ] Cada tarea de docs/PENDIENTES.md la ejecuta un agente Sonnet dirigido y revisado por Opus, de una en una, nunca en paralelo · espera: lo que decida Frank; de una en una sí, pero las correcciones del 25/12/2026 las hizo Opus directamente
 - [ ] El trabajo no se detiene ni se pregunta a Frank hasta que estén completas todas las tareas · espera: lo que decida Frank; el trabajo se detuvo y se le preguntó varias veces
-- [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · espera: el único build
+- [ ] Los builds de Android e iOS se lanzan solo cuando todas las tareas están completas, con los gates en verde, y nada a medias llega al móvil de Frank · espera: lo que decida Frank; los builds del 27 y del 28/12/2026 salieron por orden suya con tareas aún en docs/PENDIENTES.md
 
 ## O-20261221-8 · Tarea 9: la sesión diaria con Lúa dura de verdad cinco minutos
 

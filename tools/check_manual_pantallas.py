@@ -29,6 +29,11 @@ OBLIGADAS = [
     "hoxe-tarxetas", "hoxe-escena", "hoxe-xogo", "sesion-momentos",
     "sesion-momento", "aprender-xogando", "aprender-materia",
     "aprender-actividade", "aprender-trazo",
+    # O-20261228-5: la guía de cada día, en las cinco edades y en los seis días.
+    "guia-dia-0-2", "guia-dia-2-3", "guia-dia-3-4", "guia-dia-4-5",
+    "guia-dia-5-6", "guia-semana-luns", "guia-semana-martes",
+    "guia-semana-mercores", "guia-semana-xoves", "guia-semana-venres",
+    "guia-semana-domingo",
 ]
 
 

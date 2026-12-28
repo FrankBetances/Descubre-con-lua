@@ -15,34 +15,40 @@ por su equivalente sobrio; el texto es el mismo, siempre.
 """
 import os
 import re
+from contextlib import contextmanager
 
 import lxml.html
 from docx import Document
 from docx.image.image import Image as DocxImage
-from docx.enum.table import WD_TABLE_ALIGNMENT
+from docx.enum.table import WD_ALIGN_VERTICAL, WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
+from docx.text.paragraph import Paragraph
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'docs')
 SRC = os.path.join(DOCS, 'manual-casos-de-uso.html')
 OUT = os.path.join(DOCS, 'Descubre-con-Lua-Manual-Casos-de-Uso.docx')
 
-# Paleta de Lúa: el azul marítimo que usa la propia app.
-PRIMARY = RGBColor(0x1B, 0x49, 0x65)
-SLATE = RGBColor(0x3D, 0x5A, 0x80)
-INK = RGBColor(0x2B, 0x2D, 0x42)
-INK2 = RGBColor(0x4A, 0x4E, 0x69)
-MUTED = RGBColor(0x6B, 0x72, 0x80)
-WARN_INK = RGBColor(0x8A, 0x6D, 0x3B)
-OK_INK = RGBColor(0x2A, 0x9D, 0x8F)
+# Los colores de la app, los mismos que el HTML: tinta, petróleo y seis campos.
+INK = RGBColor(0x0A, 0x1E, 0x2E)
+PRIMARY = RGBColor(0x0F, 0x6B, 0x7A)
+SLATE = PRIMARY
+INK2 = INK
+MUTED = RGBColor(0x47, 0x55, 0x69)
 
-FILL_HEAD = 'E8F4F8'
-FILL_ZEBRA = 'F9FBFC'
-CALLOUT_FILL = {'': 'EEF6F9', 'warn': 'FFFBEB', 'ok': 'EAFAF2', 'violet': 'EEF2F7'}
-CALLOUT_INK = {'': PRIMARY, 'warn': WARN_INK, 'ok': OK_INK, 'violet': SLATE}
+FILL_HEAD = 'E3F6F3'
+FILL_ZEBRA = 'F7FCFB'
+CALLOUT_FILL = {'': 'F0FDF9', 'warn': 'FFF0EB', 'ok': 'EEF9EA', 'violet': 'F1ECFF'}
+CALLOUT_INK = {'': INK, 'warn': INK, 'ok': INK, 'violet': INK}
+CAMPO = {'menta': '86E3D4', 'coral': 'FFB3A0', 'ceo': 'A3D3FF',
+         'verde': 'AEE39A', 'lila': 'CDB8FF', 'rosa': 'FFB5D2'}
+
+# Una pantalla de móvil: alto entre ancho. Lo que mida más se recorta por
+# abajo, igual que en el HTML (object-fit: cover, desde arriba).
+MOVIL = 915 / 412
 
 
 # --------------------------------------------------------------------------- util
@@ -92,6 +98,16 @@ def no_borders(table):
         'w:shd', 'w:tblLayout', 'w:tblCellMar', 'w:tblLook',
         'w:tblCaption', 'w:tblDescription', 'w:tblPrChange',
     )
+
+
+def lineas(table):
+    """Solo rayas finas entre filas, como en el HTML."""
+    no_borders(table)
+    for edge in table._tbl.tblPr.find(qn('w:tblBorders')):
+        if edge.tag in (qn('w:bottom'), qn('w:insideH')):
+            edge.set(qn('w:val'), 'single')
+            edge.set(qn('w:sz'), '4')
+            edge.set(qn('w:color'), 'BFD9D4')
 
 
 def sin_partir(table, entera=False):
@@ -144,6 +160,21 @@ def classes(el):
     return (el.get('class') or '').split()
 
 
+def campo(el):
+    """El color de fondo de un bloque, por su clase campo-X."""
+    nombre = next(c[6:] for c in classes(el) if c.startswith('campo-'))
+    return CAMPO[nombre]
+
+
+def anchos(table, medidas):
+    """Ancho fijo por columna: Word lo lee de cada celda, LibreOffice de la rejilla."""
+    table.autofit = False
+    for col, cm in zip(table.columns, medidas):
+        col.width = Cm(cm)
+        for cell in col.cells:
+            cell.width = Cm(cm)
+
+
 def clean(text):
     """Colapsa el espacio en blanco del HTML como haría el navegador."""
     return re.sub(r'\s+', ' ', text or '')
@@ -152,6 +183,7 @@ def clean(text):
 class Builder:
     def __init__(self, doc):
         self.doc = doc
+        self.dest = doc  # dónde se escribe: el documento o una celda
 
     # ---------------------------------------------------------------- runs
     def runs(self, par, el, bold=False, italic=False, color=None, size=None, mono=False):
@@ -193,15 +225,141 @@ class Builder:
                 self.runs(par, child, bold=bold, italic=italic, color=color, size=size)
             emit(clean(child.tail))
 
+    @contextmanager
+    def dentro(self, cell):
+        """Todo lo que se escriba dentro de este bloque va a la celda."""
+        antes, self.dest = self.dest, cell
+        vacio = cell.paragraphs[0]
+        yield
+        self.dest = antes
+        # La celda nace con un párrafo vacío; si ya tiene contenido, sobra.
+        if len(cell.paragraphs) > 1 and not vacio.text and not vacio._p.xpath('.//w:drawing'):
+            vacio._p.getparent().remove(vacio._p)
+
+    def titulo(self, el, nivel):
+        p = self.dest.add_paragraph(style='Heading %d' % nivel)
+        p.add_run(clean(el.text_content()).strip())
+        return p
+
+    def imagen(self, par, src, cm, alto_cm=None):
+        """Una imagen de docs/ con ese ancho. Las pantallas, a tamaño de móvil."""
+        ruta = os.path.join(DOCS, src or '')
+        if not src or not os.path.exists(ruta):
+            # Nunca en silencio: si falta el PNG hay que verlo.
+            raise SystemExit('build-docx: falta la imagen %s. El Word no puede '
+                             'salir sin ella.' % (src or '(sin src)'))
+        im = DocxImage.from_file(ruta)
+        razon = im.px_height / im.px_width
+        if alto_cm is not None:
+            par.add_run().add_picture(ruta, height=Cm(min(alto_cm, cm * razon)))
+            return
+        recorte = src.startswith('capturas/') and razon > MOVIL * 1.01
+        alto = cm * (MOVIL if recorte else razon)
+        dib = par.add_run().add_picture(ruta, width=Cm(cm), height=Cm(alto))
+        if recorte:
+            relleno = dib._inline.graphic.graphicData.pic.blipFill
+            rect = OxmlElement('a:srcRect')
+            rect.set('b', str(int(100000 * (1 - MOVIL / razon))))
+            relleno.find(qn('a:blip')).addnext(rect)
+
+    def pantalla(self, cell, fig, cm):
+        par = cell.paragraphs[0]
+        par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        par.paragraph_format.space_before = Pt(5)
+        par.paragraph_format.space_after = Pt(2)
+        self.imagen(par, (fig.xpath('./img/@src') or [None])[0], cm)
+        for pie in fig.xpath('./figcaption'):
+            p = cell.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.space_after = Pt(4)
+            self.runs(p, pie, bold=True, size=8)
+
+    def aire(self, pt=4):
+        """El hueco entre dos bloques: Word pega las tablas seguidas."""
+        p = self.dest.add_paragraph()
+        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.line_spacing = Pt(pt + 2)
+        p.add_run().font.size = Pt(1)
+
+    def cap(self, el):
+        """La cabecera del capítulo: su campo de color y su número grande."""
+        t = self.doc.add_table(rows=1, cols=2)
+        no_borders(t)
+        anchos(t, (14.2, 2.8))
+        for cell in t.rows[0].cells:
+            shade(cell, campo(el))
+        num = el.xpath('./*[contains(@class, "cap-num")]')[0]
+        with self.dentro(t.cell(0, 0)):
+            for hijo in el:
+                if not isinstance(hijo.tag, str) or hijo is num:
+                    continue
+                if hijo.tag == 'h2':
+                    self.titulo(hijo, 1)
+                else:
+                    kicker = 'chapter-kicker' in classes(hijo)
+                    p = self.para(hijo, size=8.5 if kicker else 11, bold=kicker,
+                                  space_after=0 if kicker else 8)
+                    p.paragraph_format.space_before = Pt(8 if kicker else 0)
+        p = t.cell(0, 1).paragraphs[0]
+        p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+        self.runs(p, num, italic=True, size=40)
+        p.runs[0].font.name = 'Georgia'
+        sin_partir(t)
+        for cell in t.rows[0].cells:
+            for par in cell.paragraphs:
+                par.paragraph_format.keep_with_next = True
+        self.aire()
+
+    def ficha(self, el):
+        """La explicación a la izquierda y la pantalla en las dos lenguas."""
+        texto = el.xpath('./*[contains(@class, "ficha-texto")]')[0]
+        figs = el.xpath('.//figure')
+        cm = 3.6 if 'baixa' in classes(el) else 4.1
+        t = self.doc.add_table(rows=1, cols=1 + len(figs))
+        no_borders(t)
+        anchos(t, [17 - len(figs) * (cm + .5)] + [cm + .5] * len(figs))
+        for cell in t.rows[0].cells:
+            shade(cell, campo(el))
+            cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+        with self.dentro(t.cell(0, 0)):
+            self.walk(texto)
+        for i, fig in enumerate(figs):
+            self.pantalla(t.cell(0, i + 1), fig, cm)
+        sin_partir(t)
+        self.aire()
+
+    def par_suelto(self, el):
+        figs = el.xpath('./figure')
+        ancho = min(17 / len(figs), 5.2)
+        t = self.doc.add_table(rows=1, cols=len(figs))
+        t.alignment = WD_TABLE_ALIGNMENT.CENTER
+        no_borders(t)
+        anchos(t, [ancho] * len(figs))
+        for i, fig in enumerate(figs):
+            self.pantalla(t.cell(0, i), fig, ancho - .45)
+        sin_partir(t)
+        self.aire()
+
+    def tres(self, el):
+        tarjetas = el.xpath('./*[contains(@class, "tarxeta")]')
+        t = self.doc.add_table(rows=1, cols=len(tarjetas))
+        no_borders(t)
+        for cell, tar in zip(t.rows[0].cells, tarjetas):
+            shade(cell, campo(tar))
+            with self.dentro(cell):
+                self.walk(tar)
+        sin_partir(t)
+        self.aire()
+
     def para(self, el, style=None, space_after=6, **kw):
-        p = self.doc.add_paragraph(style=style)
+        p = self.dest.add_paragraph(style=style)
         p.paragraph_format.space_after = Pt(space_after)
         self.runs(p, el, **kw)
         return p
 
     def text_para(self, txt, bold=False, size=None, color=None, space_after=6,
                   italic=False):
-        p = self.doc.add_paragraph()
+        p = self.dest.add_paragraph()
         p.paragraph_format.space_after = Pt(space_after)
         r = p.add_run(txt)
         r.bold, r.italic = bold, italic
@@ -235,8 +393,15 @@ class Builder:
                     shade(cell, FILL_HEAD)
                 elif i % 2 == 0:
                     shade(cell, FILL_ZEBRA)
+        # Cada columna, según lo que lleva; las cortas no se quedan con media hoja.
+        largo = [max([len(clean(c[j].text_content())) for c in
+                      (r.xpath('./td | ./th') for r in rows) if j < len(c)] + [1])
+                 for j in range(ncols)]
+        peso = [min(max(n, 11), 60) for n in largo]
+        anchos(t, [17 * n / sum(peso) for n in peso])
+        lineas(t)
         sin_partir(t, entera=True)
-        self.doc.add_paragraph().paragraph_format.space_after = Pt(4)
+        self.aire(8)
 
     def callout(self, el):
         variant = next((c for c in classes(el) if c in ('warn', 'ok', 'violet')), '')
@@ -320,16 +485,17 @@ class Builder:
     def toc(self, el):
         for li in el:
             if 'section-label' in classes(li):
-                self.text_para(clean(li.text_content()).strip().upper(),
-                               bold=True, size=9, color=PRIMARY, space_after=2)
+                self.text_para(clean(li.text_content()).strip(), bold=True,
+                               size=10, color=PRIMARY, space_after=3
+                               ).paragraph_format.space_before = Pt(12)
                 continue
-            num = li.find('./span[@class="num"]')
-            txt = li.find('./span[@class="txt"]')
+            num = li.find('.//span[@class="num"]')
+            txt = li.find('.//span[@class="txt"]')
             p = self.doc.add_paragraph()
-            p.paragraph_format.space_after = Pt(1)
-            p.paragraph_format.left_indent = Cm(0.6)
+            p.paragraph_format.space_after = Pt(5)
+            p.paragraph_format.tab_stops.add_tab_stop(Cm(1.2))
             if num is not None:
-                r = p.add_run(clean(num.text_content()).strip().ljust(9))
+                r = p.add_run(clean(num.text_content()).strip() + '\t')
                 r.bold = True
                 r.font.color.rgb = PRIMARY
             if txt is not None:
@@ -340,20 +506,43 @@ class Builder:
             found = el.xpath('.//*[contains(concat(" ", @class, " "), " %s ")]' % cls)
             return found[0] if found else None
 
-        for cls, size, color, bold, space in (('brand', 10, PRIMARY, True, 10),
-                                              ('title', 26, PRIMARY, True, 6),
-                                              ('subtitle', 13, INK2, False, 22)):
-            node = first(cls)
-            if node is None:
-                continue
-            p = self.doc.add_paragraph()
-            p.paragraph_format.space_after = Pt(space)
-            self.runs(p, node, bold=bold, color=color, size=size)
-
+        t = self.doc.add_table(rows=2, cols=3)
+        no_borders(t)
+        anchos(t, (5.7, 5.6, 5.7))
+        arriba = t.cell(0, 0).merge(t.cell(0, 2))
+        for cell in [arriba] + list(t.rows[1].cells):
+            shade(cell, CAMPO['menta'])
+        with self.dentro(arriba):
+            p = self.dest.add_paragraph()
+            p.paragraph_format.space_before = Pt(10)
+            # Word no pinta SVG: Lúa sale del icono de la app.
+            self.imagen(p, 'app_icon.png', 2.6)
+            for cls, size, color, bold, space in (('brand', 10, PRIMARY, True, 4),
+                                                  ('title', 36, INK, True, 6),
+                                                  ('subtitle', 13, INK, False, 10)):
+                p = self.para(first(cls), size=size, color=color, bold=bold,
+                              space_after=space)
+                if cls == 'title':
+                    for run in p.runs:
+                        run.font.name = 'Georgia'
+        for cell, src in zip(t.rows[1].cells, first('pantallas').xpath('./img/@src')):
+            p = cell.paragraphs[0]
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.space_after = Pt(12)
+            self.imagen(p, src, 4.3)
+        self.aire(8)
         for node in el.xpath('.//p[contains(@class, "meta")]'):
             self.para(node, size=9.5, color=MUTED, space_after=8)
-
-        self.doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+        figs = first('marcas').xpath('./figure')
+        t = self.doc.add_table(rows=1, cols=len(figs))
+        no_borders(t)
+        for cell, fig in zip(t.rows[0].cells, figs):
+            p = cell.paragraphs[0]
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            self.imagen(p, fig.xpath('./img/@src')[0], 3.6, alto_cm=1.5)
+            p = cell.add_paragraph()
+            p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            self.runs(p, fig.xpath('./figcaption')[0], size=7.5, color=MUTED)
 
     # -------------------------------------------------------------- recorrido
     def shots(self, el):
@@ -431,15 +620,26 @@ class Builder:
 
             if 'cover' in cls:
                 self.cover(el)
+            elif 'cap' in cls:
+                self.cap(el)
+            elif 'ficha' in cls:
+                self.ficha(el)
+            elif 'tres' in cls:
+                self.tres(el)
+            elif 'pair' in cls:
+                self.par_suelto(el)
+            elif 'lbl' in cls:
+                self.para(el, bold=True, color=PRIMARY, space_after=2
+                          ).paragraph_format.keep_with_next = True
             elif 'chapter-kicker' in cls:
                 self.text_para(clean(el.text_content()).strip().upper(),
                                bold=True, size=8.5, color=PRIMARY, space_after=1)
             elif tag == 'h2':
-                self.doc.add_heading(clean(el.text_content()).strip(), level=1)
+                self.titulo(el, 1)
             elif tag == 'h3':
-                self.doc.add_heading(clean(el.text_content()).strip(), level=2)
+                self.titulo(el, 2)
             elif tag == 'h4':
-                self.doc.add_heading(clean(el.text_content()).strip(), level=3)
+                self.titulo(el, 3)
             elif 'toc' in cls:
                 self.toc(el)
             elif 'shots' in cls:
@@ -475,14 +675,14 @@ class Builder:
                         continue
                     nested = [c for c in li if isinstance(c.tag, str)
                               and c.tag in ('ul', 'ol')]
-                    p = self.doc.add_paragraph(style=style)
+                    p = self.dest.add_paragraph(style=style)
                     if num_id is not None:
                         numerar(p, num_id)
                     p.paragraph_format.space_after = Pt(2)
                     self.runs(p, li)
                     for sub in nested:
                         for subli in sub:
-                            sp = self.doc.add_paragraph(style=style)
+                            sp = self.dest.add_paragraph(style=style)
                             if num_id is not None:
                                 numerar(sp, num_id)
                             sp.paragraph_format.left_indent = Cm(1.6)
@@ -493,11 +693,19 @@ class Builder:
                 # sección, no como un párrafo con un salto dentro: cuando la
                 # sección anterior llena justo su página, ese párrafo caía
                 # solo en la siguiente y dejaba una página en blanco.
-                antes = len(self.doc.paragraphs)
+                cuerpo = self.doc.element.body
+                antes = len(cuerpo)
                 self.walk(el)
-                if 'page-break' in cls and len(self.doc.paragraphs) > antes:
-                    primeiro = self.doc.paragraphs[antes]
-                    primeiro.paragraph_format.page_break_before = True
+                nuevos = [e for e in cuerpo[max(antes - 1, 0):]
+                          if e.tag in (qn('w:p'), qn('w:tbl'))]
+                if nuevos and ('page-break' in cls or 'indice' in cls):
+                    # El capítulo abre con una tabla: el salto va en su
+                    # primer párrafo, que está dentro de la celda.
+                    p = next(nuevos[0].iter(qn('w:p')))
+                    Paragraph(p, None).paragraph_format.page_break_before = True
+            elif tag == 'img':
+                raise SystemExit('build-docx: imagen sin sitio en el Word: %s'
+                                 % el.get('src'))
             elif tag in ('div', 'figure'):
                 self.walk(el)
 
@@ -517,7 +725,7 @@ def build():
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Cm(21.0), Cm(29.7)
     sec.left_margin = sec.right_margin = Cm(2.0)
-    sec.top_margin, sec.bottom_margin = Cm(2.0), Cm(2.2)
+    sec.top_margin, sec.bottom_margin = Cm(1.6), Cm(1.6)
 
     normal = doc.styles['Normal']
     normal.font.name = 'Calibri'
@@ -526,11 +734,13 @@ def build():
     normal.paragraph_format.space_after = Pt(6)
     normal.element.rPr.rFonts.set(qn('w:eastAsia'), 'Calibri')
 
-    for name, size, color, before in (('Heading 1', 17, PRIMARY, 16),
-                                      ('Heading 2', 13, INK, 12),
-                                      ('Heading 3', 11.5, INK2, 10)):
+    for name, size, color, before in (('Heading 1', 22, INK, 0),
+                                      ('Heading 2', 14, INK, 10),
+                                      ('Heading 3', 12, INK, 6)):
         st = doc.styles[name]
-        st.font.name = 'Calibri'
+        st.font.name = 'Georgia'
+        for atributo in ('asciiTheme', 'hAnsiTheme', 'eastAsiaTheme', 'cstheme'):
+            st.element.rPr.rFonts.attrib.pop(qn('w:' + atributo), None)
         st.font.size = Pt(size)
         st.font.bold = True
         st.font.color.rgb = color

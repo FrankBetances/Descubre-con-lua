@@ -3,7 +3,7 @@
 ## Qué son
 
 El **árbol de widgets real** pintado por el motor de Flutter, con la tipografía
-real de la app (Nunito y MaterialIcons) y con el contenido real de los JSON. La
+real de la app (Newsreader, Plus Jakarta Sans y MaterialIcons) y con el contenido real de los JSON. La
 disposición es la que la app calcula: no son maquetas ni montajes.
 
 Las genera `test/capturas_test.dart`:
@@ -75,6 +75,14 @@ compara el ancho pintado con el que el texto mide de verdad.
 | `steam-sesion-aula-{gl,es}.png` | Una sesión de ciencia, versión del aula |
 | `steam-sesion-casa-{gl,es}.png` | Una sesión de ciencia, versión de casa |
 | `steam-hoxe-na-aula-{gl,es}.png` | Hoy de la docente el día que toca ciencia: la sesión, debajo de la asamblea |
+| `p11-hoxe-nenos-{gl,es}.png` | Hoy en casa con varios niños: la rueda de la semana y la caja de hoy |
+| `hoxe-tarxetas-{gl,es}.png` | Hoy en casa, debajo de la rueda: una tarjeta por cosa |
+| `hoxe-escena-{gl,es}.png`, `hoxe-xogo-{gl,es}.png` | La escena de la semana y el juego de hoy |
+| `guia-dia-{0-2,2-3,3-4,4-5,5-6}-{gl,es}.png` | La guía de cada día: la entrada del lunes en cada una de las cinco edades |
+| `guia-semana-{luns,martes,mercores,xoves,venres,domingo}-{gl,es}.png` | La guía de cada día en 4-5 años, los seis días de la semana |
+| `p11-marcar-{gl,es}.png` | ¿Qué has visto hoy?, con sus cuatro respuestas |
+| `sesion-momentos-{gl,es}.png`, `sesion-momento-{gl,es}.png` | La sesión de 5 minutos: los momentos del día y uno de ellos |
+| `aprender-xogando-{gl,es}.png`, `aprender-materia-{gl,es}.png`, `aprender-actividade-{gl,es}.png`, `aprender-trazo-{gl,es}.png` | Aprender jugando: las ocho materias, una materia, una pregunta y un trazo |
 | `laminas-hoja.png` | Hoja de contacto de las láminas del **vocabulario** (cuadradas) |
 | `laminas-conto-hoja.png` | Hoja de contacto de las **escenas del cuento** (apaisadas) |
 
