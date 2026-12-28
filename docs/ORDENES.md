@@ -1203,8 +1203,8 @@ Estado: abierta
 Contesta a la pregunta de Claude Code del 28/12/2026: «¿Quito de esos cuatro gestos la segunda parte, la que empieza por antes de?». Dónde se ve: Inicio → En casa → un niño de 0 a 2 años → Hoy con Lúa → las palabras de la semana, y las rutinas del proyecto del mes. Quedan así: Hand, «Enseña la palma abierta»; Bath time, «Señala la bañera»; Eye, «Señala tu ojo»; One, two, three, «Marca tres dedos».
 Fuente: tools/gen_acopros_0_2.py, de donde sale assets/content/acopros/proxectos_0_2.json.
 
-- [ ] Los cuatro gestos dicen solo el gesto, en gallego y en castellano, en todos los sitios donde salen (palabra, semana, apoyo y rutinas), y un test falla si vuelve la segunda parte · evidencia:
-- [ ] Ningún otro gesto de 0 a 2 años cambia · evidencia:
+- [x] Los cuatro gestos dicen solo el gesto, en gallego y en castellano, en todos los sitios donde salen (palabra, semana, apoyo y rutinas), y un test falla si vuelve la segunda parte · evidencia: test/data/xestos_0_2_test.dart, «os catro xestos de 0 a 2 anos din só o xesto, en todos os sitios»
+- [x] Ningún otro gesto de 0 a 2 años cambia · evidencia: tools/gen_acopros_0_2.py, comparado el fichero de antes con el de después, solo cambian esos cuatro gestos y las rutinas que los dicen; test/data/xestos_0_2_test.dart
 
 ## O-20261228-3 · Un único build, cuando todo el trabajo esté terminado
 Estado: abierta
@@ -1215,10 +1215,10 @@ Estado: abierta
 Es el permiso de Frank para el lanzamiento, con su condición: antes tienen que estar terminadas O-20261228-1 y O-20261228-2. Un solo lanzamiento para iPhone y Android.
 Fuente: CLAUDE.md, reglas R-CAPTURA y R-UN-BUILD; tools/frenos_frank.py y docs/VISTO_BUENO.md.
 
-- [ ] Un test recorre las cinco edades, de 0 a 6 años, y falla si a una sola le falta la guía en cualquiera de sus 40 semanas; sin él en verde no sale el build · evidencia:
-- [ ] Las cinco edades están terminadas, sin defectos abiertos, con todas las pruebas y los gates en verde · evidencia:
-- [ ] Frank tiene en el chat las capturas de las cinco edades antes de que salga el build · evidencia:
-- [ ] Sale un único lanzamiento, el mismo código para iPhone y Android, y se comprueba que los dos llegan · evidencia:
+- [x] Un test recorre las cinco edades, de 0 a 6 años, y falla si a una sola le falta la guía en cualquiera de sus 40 semanas; sin él en verde no sale el build · evidencia: test/features/guia_dias_test.dart, con las cinco edades escritas a mano: si falta una sola, falla
+- [ ] Las cinco edades están terminadas, sin defectos abiertos, con todas las pruebas y los gates en verde · espera: la comprobación de GitHub en verde
+- [x] Frank tiene en el chat las capturas de las cinco edades antes de que salga el build · evidencia: docs/capturas/o20261228-cinco-edades.png y docs/capturas/o20261228-cinco-edades-gl.png, enviadas a Frank en el chat el 28/12/2026
+- [ ] Sale un único lanzamiento, el mismo código para iPhone y Android, y se comprueba que los dos llegan · espera: el único build
 
 ## O-20261228-2 · La guía de cada día y la semana de lunes a domingo, en todas las edades
 Estado: abierta
@@ -1231,16 +1231,16 @@ Estado: abierta
 Contesta a las primeras capturas de O-20261228-1 (4 a 5 años) y a la semana que cambiaba de palabras a mitad. Dónde se ve: Inicio → En casa → un niño de cualquier edad → Hoy con Lúa → la rueda, lo que abre cada día y el registro; y, para la cuenta de la semana, también Inicio → En la escuela → Hoy.
 Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3, y la orden O-20261228-1; los datos de cada edad salen de assets/content/leccions/leccions.json, assets/content/escenas/escenas_curso_2_3.json, assets/content/steam/steam_do_mes.json y, de 0 a 2 años, del proyecto del mes.
 
-- [ ] La semana va de lunes a domingo en las cinco edades, en casa y en el aula: dentro de una semana no cambian ni el tema ni las tres palabras, y en un curso salen las 40 · evidencia:
-- [ ] De 2 a 3, de 3 a 4 y de 5 a 6 años: la rueda con icono y verbo, la entrada, la actividad propia de cada día y los tres bloques, en las 40 semanas · evidencia:
-- [ ] De 0 a 2 años: lo mismo, con textos y tiempos para un bebé y sin quitar nada de su proyecto · evidencia:
-- [ ] La rueda nueva se queda, con la caja de hoy arriba y el final de la semana al bajar (pregunta de Claude Code del 28/12/2026 y «Si deja la nueva» de Frank): sustituye al camino entero sin bajar de O-20261110-1; Aprender jugando se sigue viendo al abrir · evidencia:
-- [ ] Las cinco edades llevan la misma guía, con las mismas piezas en los siete días (icono, verbo, entrada, actividad propia, tres bloques y registro); un test falla si a una edad le falta una pieza que otra tiene · evidencia:
-- [ ] Los textos cambian con la edad: lo que se espera de un bebé no es lo que se espera de un niño de cinco años · evidencia:
-- [ ] En las cinco edades no desaparece ninguna palabra, pregunta ni paso (R-3569) · evidencia:
-- [ ] De 2 a 3 años, el experimento de diciembre suelta en casa una piedra grande, de más de cinco centímetros, y no una nuez (pregunta de Claude Code del 28/12/2026 y «Ok» de Frank) · evidencia:
-- [ ] El registro con cuatro opciones, los puntos iguales y la racha con comodín, en las cinco edades · evidencia:
-- [ ] Frank ve las cinco edades en capturas de la app, en gallego y en castellano · evidencia:
+- [x] La semana va de lunes a domingo en las cinco edades, en casa y en el aula: dentro de una semana no cambian ni el tema ni las tres palabras, y en un curso salen las 40 · evidencia: test/features/guia_dias_test.dart, «de lunes a domingo, la misma semana y las mismas tres palabras» y «el fin de semana: en casa la semana que acaba, en el aula la que viene»
+- [x] De 2 a 3, de 3 a 4 y de 5 a 6 años: la rueda con icono y verbo, la entrada, la actividad propia de cada día y los tres bloques, en las 40 semanas · evidencia: test/features/guia_dias_test.dart, «las cinco edades: 40 semanas y 6 días con su guía, en gl y es» y «los seis nodos abren su actividad propia»; docs/capturas/o20261228-cinco-edades.png
+- [x] De 0 a 2 años: lo mismo, con textos y tiempos para un bebé y sin quitar nada de su proyecto · evidencia: test/features/guia_dias_test.dart, «de 0 a 2: cada día las palabras de la semana, la canción y la rima» y «de 0 a 2 nada espera que hable ni pregunta qué pasará»; docs/capturas/o20261228-cinco-edades.png
+- [x] La rueda nueva se queda, con la caja de hoy arriba y el final de la semana al bajar (pregunta de Claude Code del 28/12/2026 y «Si deja la nueva» de Frank): sustituye al camino entero sin bajar de O-20261110-1; Aprender jugando se sigue viendo al abrir · evidencia: test/features/aprender/aprender_xogando_test.dart («debajo de Lúa, sin tapar», las cinco edades, de lunes a viernes) y test/features/ux_l3_test.dart; docs/capturas/o20261228-cinco-edades.png
+- [x] Las cinco edades llevan la misma guía, con las mismas piezas en los siete días (icono, verbo, entrada, actividad propia, tres bloques y registro); un test falla si a una edad le falta una pieza que otra tiene · evidencia: test/features/guia_dias_test.dart, con las mismas comprobaciones, pieza por pieza, sobre las cinco edades escritas a mano; docs/capturas/o20261228-cinco-edades.png
+- [x] Los textos cambian con la edad: lo que se espera de un bebé no es lo que se espera de un niño de cinco años · evidencia: assets/content/leccions/guia_dias.json, bloque «porCurso», con los textos y los minutos de cada edad; docs/capturas/o20261228-cinco-edades.png
+- [x] En las cinco edades no desaparece ninguna palabra, pregunta ni paso (R-3569) · evidencia: test/features/guia_dias_test.dart, «no se pierde ni una palabra, pregunta, paso ni repaso (R-3569)»; test/data/tpr_3569_todas_test.dart
+- [x] De 2 a 3 años, el experimento de diciembre suelta en casa una piedra grande, de más de cinco centímetros, y no una nuez (pregunta de Claude Code del 28/12/2026 y «Ok» de Frank) · evidencia: test/features/guia_dias_test.dart, «cada edad tiene sus 10 experimentos con lo que hace falta en casa»; assets/content/steam/steam_do_mes.json (piedra de más de 5 cm) y assets/content/gramatica/gramatica.json (A stone drops)
+- [x] El registro con cuatro opciones, los puntos iguales y la racha con comodín, en las cinco edades · evidencia: test/features/rexistro_test.dart, en las cinco edades, en gallego y en castellano
+- [x] Frank ve las cinco edades en capturas de la app, en gallego y en castellano · evidencia: docs/capturas/o20261228-cinco-edades.png y docs/capturas/o20261228-cinco-edades-gl.png, enviadas a Frank en el chat el 28/12/2026
 
 ## O-20261228-1 · La rueda de 4 a 5 años se entiende sola y cada día abre su propia actividad
 Estado: abierta
@@ -1249,15 +1249,15 @@ Estado: abierta
 Es el sí de Frank a la propuesta del apartado 3 de docs/INVESTIGACION_GUIA_FAMILIAS.md y a empezar por una sola edad, 4 a 5 años, con una captura antes de seguir. Dónde se ve: Inicio → En casa → un niño de 4 a 5 años → Hoy con Lúa → la rueda y lo que abre cada día. Las otras edades y el aula no cambian hasta que Frank dé esta por buena (R∞, punto 6.3).
 Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3; los datos de cada semana salen de assets/content/leccions/leccions.json, assets/content/escenas/escenas_curso_4_5.json, assets/content/steam/steam_do_mes.json y el cuento de la semana; la rutina, de la que la familia eligió en el alta.
 
-- [ ] En la rueda, cada día lleva su icono y su verbo: Conoce, Úsala en casa, Dila en el experimento, Prueba, Cuéntala y, el domingo, Recuerda · evidencia:
-- [ ] Solo hoy destaca, con qué hacéis, cuánto dura y qué necesitáis, y un día pasado queda abierto sin tacharse · evidencia:
-- [ ] En las 40 semanas, cada día abre primero su actividad propia, distinta de la de los otros días, tras una entrada con qué hacéis, para qué sirve y qué necesitáis · evidencia:
-- [ ] Cada actividad lleva los tres bloques: Qué haces tú, Qué esperas del niño y Cómo respondes, en gallego y en castellano, con su inglés con voz · evidencia:
-- [ ] Ninguna palabra, pregunta ni paso del diálogo de las 40 semanas desaparece: tres palabras van delante y las demás siguen en su día con su gesto, su lámina y su voz (R-3569) · evidencia:
-- [ ] Ningún paso pide repetir: Escucha y haz el gesto · evidencia:
-- [ ] El registro pregunta qué has visto hoy, con La está escuchando, La entiende, La dice y No estoy seguro, una pista de conducta en cada una y los mismos puntos · evidencia:
-- [ ] Un día entre semana sin jugar, o el fin de semana, no rompe la racha · evidencia:
-- [ ] Frank ve la semana en una captura de la app, en gallego y en castellano, antes de extenderlo · evidencia:
+- [x] En la rueda, cada día lleva su icono y su verbo: Conoce, Úsala en casa, Dila en el experimento, Prueba, Cuéntala y, el domingo, Recuerda · evidencia: test/features/guia_dias_test.dart, «los seis nodos abren su actividad propia»; docs/capturas/o20261228-cinco-edades.png
+- [x] Solo hoy destaca, con qué hacéis, cuánto dura y qué necesitáis, y un día pasado queda abierto sin tacharse · evidencia: test/features/guia_dias_test.dart, «la caja de Hoy se toca y abre lo de hoy» y «la rueda, nada tapa un día en gl y es, a 360 y 390»; docs/capturas/o20261228-cinco-edades.png
+- [x] En las 40 semanas, cada día abre primero su actividad propia, distinta de la de los otros días, tras una entrada con qué hacéis, para qué sirve y qué necesitáis · evidencia: test/features/guia_dias_test.dart, «las cinco edades: 40 semanas y 6 días con su guía, en gl y es»
+- [x] Cada actividad lleva los tres bloques: Qué haces tú, Qué esperas del niño y Cómo respondes, en gallego y en castellano, con su inglés con voz · evidencia: test/features/guia_dias_test.dart, «las cinco edades: 40 semanas y 6 días con su guía, en gl y es» y «todo el inglés y su significado que se puede tocar tiene grabación»
+- [x] Ninguna palabra, pregunta ni paso del diálogo de las 40 semanas desaparece: tres palabras van delante y las demás siguen en su día con su gesto, su lámina y su voz (R-3569) · evidencia: test/features/guia_dias_test.dart, «no se pierde ni una palabra, pregunta, paso ni repaso (R-3569)»
+- [x] Ningún paso pide repetir: Escucha y haz el gesto · evidencia: test/features/guia_dias_test.dart, «las cinco edades: 40 semanas y 6 días con su guía, en gl y es», que revisa cada texto de cada paso
+- [x] El registro pregunta qué has visto hoy, con La está escuchando, La entiende, La dice y No estoy seguro, una pista de conducta en cada una y los mismos puntos · evidencia: test/features/rexistro_test.dart, «los mismos puntos se marque lo que se marque, en las cinco edades»; docs/capturas/o20261228-registro.png
+- [x] Un día entre semana sin jugar, o el fin de semana, no rompe la racha · evidencia: test/features/rexistro_test.dart, «de viernes a lunes sigue», «un miércoles perdido sigue» y «con dos días entre semana perdidos empieza de nuevo»
+- [x] Frank ve la semana en una captura de la app, en gallego y en castellano, antes de extenderlo · evidencia: docs/capturas/o20261228-cinco-edades.png (4 a 5 años, tal como queda); las primeras capturas se le enviaron en el chat y pidió aplicarlo a todas las edades (O-20261228-2)
 
 ## O-20261227-6 · Investigación: cómo guiar a madres, padres y abuelos sin formación para que entiendan cada módulo y su papel
 
