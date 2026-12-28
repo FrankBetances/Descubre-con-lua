@@ -100,7 +100,7 @@ class MarcarEnDezSegundosScreen extends StatelessWidget {
                         agora: agora,
                         prefixoBoton: 'marcar10',
                       ),
-                      const SizedBox(height: 10),
+                      const SizedBox(height: 8),
                     ],
                     ApoioRexistro(language: language),
                   ],
@@ -300,18 +300,18 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 14,
-                height: 1.2,
+                height: 1.12,
                 fontWeight: FontWeight.w800,
                 color: sel ? Colors.white : AppTheme.textPrimary,
               ),
             ),
-            const SizedBox(height: 2),
+            const SizedBox(height: 1),
             Text(
               pista(o),
               textAlign: TextAlign.center,
               style: TextStyle(
                 fontSize: 14,
-                height: 1.2,
+                height: 1.12,
                 color: sel ? Colors.white : AppTheme.textSecondary,
               ),
             ),
@@ -347,7 +347,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
                   child: Padding(
                     padding: const EdgeInsets.symmetric(
                       horizontal: 5,
-                      vertical: 6,
+                      vertical: 3,
                     ),
                     child: IndexedStack(
                       alignment: Alignment.center,
@@ -366,7 +366,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
     }
 
     return Container(
-      padding: const EdgeInsets.all(12),
+      padding: const EdgeInsets.all(9),
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(16),
@@ -461,7 +461,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
               ),
             ],
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 5),
           for (final fila in const [
             ['aindaNon', 'entende'],
             ['di', _nonSei],
@@ -501,7 +501,7 @@ class _TarxetaMarcarPalabraState extends State<TarxetaMarcarPalabra>
                 ),
               ),
             ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 5),
           // O-20261218-1: la familia elige las palabras más importantes; esas
           // son las que se repiten hasta dominarlas.
           Builder(builder: (context) {
