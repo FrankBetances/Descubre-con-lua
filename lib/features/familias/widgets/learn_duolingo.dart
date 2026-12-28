@@ -768,7 +768,7 @@ class _Nodo extends StatelessWidget {
                 ),
                 if (verbo case final v?)
                   SizedBox(
-                    width: 92,
+                    width: 104,
                     child: Text(
                       v,
                       textAlign: TextAlign.center,
@@ -779,7 +779,7 @@ class _Nodo extends StatelessWidget {
                           .clamp(maxScaleFactor: 1.2),
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontSize: 12,
+                        fontSize: 14,
                         height: 1.15,
                         fontWeight: FontWeight.w600,
                         color: bloq ? AppTheme.textSecondary : AppTheme.tinta,
