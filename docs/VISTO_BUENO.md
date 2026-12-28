@@ -19,3 +19,4 @@ Permisos:
 - permiso fe5ca418f41f · captura docs/capturas/o20261227-rueda-y-juegos.png · 27/12/2026 · «Avanza y lanza el build»
 - permiso ad9ef4a6426e · captura docs/capturas/o20261227-rueda-y-juegos.png · 27/12/2026 · «Termina todo el trabajo pendiente y luego push y Mergea al main»
 - permiso eb090b060d12 · captura docs/capturas/o20261227-segundo-toque.png · 27/12/2026 · «Lanza el build ya»
+- permiso f5211e9bd997 · captura docs/capturas/o20261228-cinco-edades.png · 28/12/2026 · «Cuando termines de todo el trabajo envía el build, solo tendremos un único build y se realizará cuando todo esté terminado»
