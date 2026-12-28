@@ -7,6 +7,7 @@ import '../../../core/localization/localized_string.dart';
 import '../../../core/storage/ability_rating_store.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/movimiento.dart';
+import '../../criancas/textos_rexistro.dart';
 
 enum _LuaDimension { comprehension, repetition }
 
@@ -48,7 +49,6 @@ class _VisualAbilityRatingScaleState extends State<VisualAbilityRatingScale> {
   bool _showCelebration = false;
 
   static const _comprehensionLabels = <LocalizedString>[
-    LocalizedString(gl: 'Aínda non', es: 'Aún no'),
     LocalizedString(gl: 'Con xesto ou axuda', es: 'Con gesto o ayuda'),
     LocalizedString(
       gl: 'Sinálao ou fai o xesto',
@@ -125,16 +125,23 @@ class _VisualAbilityRatingScaleState extends State<VisualAbilityRatingScale> {
             ),
           ),
           const SizedBox(height: 10),
-          _RatingLevelGrid(
-            dimension: _LuaDimension.comprehension,
-            labels: _comprehensionLabels,
-            selectedLevel: _comprehension,
+          // El primer nivel se llama como en el registro.
+          ConTextosRexistro(
             language: lang,
-            keyPrefix: 'rating_comprehension',
-            onSelect: (lvl) => setState(() {
-              _comprehension = lvl;
-              _confirmed = false;
-            }),
+            builder: (context, t) => _RatingLevelGrid(
+              dimension: _LuaDimension.comprehension,
+              labels: [
+                LocalizedString(gl: t('aindaNon'), es: t('aindaNon')),
+                ..._comprehensionLabels,
+              ],
+              selectedLevel: _comprehension,
+              language: lang,
+              keyPrefix: 'rating_comprehension',
+              onSelect: (lvl) => setState(() {
+                _comprehension = lvl;
+                _confirmed = false;
+              }),
+            ),
           ),
           const SizedBox(height: 18),
           Text(

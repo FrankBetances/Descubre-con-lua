@@ -605,7 +605,6 @@ void main() {
         c,
         agora: DateTime(2026, 10, d, 12),
         palabras: 2,
-        media: 3,
         perfecta: true,
       ).xogo;
     }
@@ -621,7 +620,6 @@ void main() {
       c,
       agora: DateTime(2026, 10, 3, 18),
       palabras: 2,
-      media: 3,
       perfecta: true,
     );
     expect(mesmo.xogo.xp, g.xp);

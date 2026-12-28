@@ -76,11 +76,15 @@ class GuiaDias {
   final Map<String, MateriaisDaCasa> materiais;
   final Map<String, LocalizedString> textos;
 
+  /// Los textos del registro de lo que la familia ha visto.
+  final Map<String, LocalizedString> rexistro;
+
   const GuiaDias({
     required this.dias,
     required this.momentos,
     required this.materiais,
     required this.textos,
+    required this.rexistro,
   });
 
   static const assetPath = 'assets/content/leccions/guia_dias.json';
@@ -111,6 +115,10 @@ class GuiaDias {
       },
       textos: {
         for (final e in (j['textos'] as Map<String, dynamic>).entries)
+          e.key: _t(e.value),
+      },
+      rexistro: {
+        for (final e in (j['rexistro'] as Map<String, dynamic>).entries)
           e.key: _t(e.value),
       },
     );

@@ -1264,10 +1264,8 @@ class CriancasStore extends ChangeNotifier {
     final marcas = _obs[id]?[semana] ?? const <String, int>{};
     final vistas = [
       for (final p in palabrasDaSemana)
-        if (marcas[p] != null) marcas[p]! + 1,
+        if (marcas[p] != null) p,
     ];
-    final media =
-        vistas.isEmpty ? 0.0 : vistas.reduce((a, b) => a + b) / vistas.length;
     final perfecta = palabrasDaSemana.isNotEmpty &&
         palabrasDaSemana.every((p) => marcas[p] == 2);
     final r = rexistrarSesion(
@@ -1275,7 +1273,6 @@ class CriancasStore extends ChangeNotifier {
       c,
       agora: agora,
       palabras: vistas.length,
-      media: media,
       perfecta: perfecta,
     );
     _xogo[id] = r.xogo;

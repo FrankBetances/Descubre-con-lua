@@ -50,6 +50,7 @@ import '../../juega/widgets/aula_ciclo_panel.dart' show nomeDoMes;
 import '../../leccions/widgets/leccion_da_semana.dart';
 import '../../criancas/crianza_da_casa.dart';
 import '../../criancas/marcar_palabras_screen.dart';
+import '../../criancas/textos_rexistro.dart';
 import '../../criancas/criancas_store.dart';
 import '../../criancas/proba_entrada.dart';
 import '../../criancas/proba_entrada_screen.dart';
@@ -2572,7 +2573,6 @@ class _FilaVolvenHoxe extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isGl = language == AppLanguage.gl;
     final en = peza?.en ?? tarxeta.lemma;
     final significado = peza?.significado;
     final lamina = peza?.lamina;
@@ -2723,12 +2723,27 @@ class _FilaVolvenHoxe extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 8),
-        Row(
-          children: [
-            boton(Observacion.aindaNon, isGl ? 'Aínda non' : 'Aún no'),
-            boton(Observacion.entende, isGl ? 'Enténdea' : 'La entiende'),
-            boton(Observacion.di, isGl ? 'Dia' : 'La dice'),
-          ],
+        ConTextosRexistro(
+          language: language,
+          builder: (context, t) {
+            final botons = [
+              for (final o in Observacion.values) boton(o, t(o.name)),
+            ];
+            // Con letra grande, uno debajo de otro: ninguna palabra partida.
+            if (MediaQuery.textScalerOf(context).scale(13) > 17) {
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (final b in botons)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 4),
+                      child: Row(children: [b]),
+                    ),
+                ],
+              );
+            }
+            return Row(children: botons);
+          },
         ),
       ],
     );
@@ -2797,7 +2812,8 @@ class _LuaPreguntaCard extends StatelessWidget {
               height: 1.35,
             ),
           ),
-          const SizedBox(height: 10),
+          const SizedBox(height: 8),
+          IntroRexistro(language: language),
           for (var i = 0; i < palabras.length; i++) ...[
             if (i > 0) const SizedBox(height: 8),
             TarxetaMarcarPalabra(
@@ -2812,6 +2828,8 @@ class _LuaPreguntaCard extends StatelessWidget {
               prefixoBoton: 'lua_pregunta',
             ),
           ],
+          const SizedBox(height: 10),
+          ApoioRexistro(language: language),
         ],
       ),
     );
@@ -3242,15 +3260,10 @@ class _RetoIrmansCardState extends State<_RetoIrmansCard> {
     ValueChanged<Observacion> onSelect,
     String prefixo,
   ) {
-    final isGl = widget.language == AppLanguage.gl;
-    final opciones = <(Observacion, String, String)>[
-      (Observacion.aindaNon, isGl ? 'Aínda non' : 'Aún no', '${prefixo}_ainda'),
-      (
-        Observacion.entende,
-        isGl ? 'Entende' : 'La entiende',
-        '${prefixo}_entende'
-      ),
-      (Observacion.di, isGl ? 'Dío' : 'La dice', '${prefixo}_di'),
+    final opciones = <(Observacion, String)>[
+      (Observacion.aindaNon, '${prefixo}_ainda'),
+      (Observacion.entende, '${prefixo}_entende'),
+      (Observacion.di, '${prefixo}_di'),
     ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -3264,19 +3277,22 @@ class _RetoIrmansCardState extends State<_RetoIrmansCard> {
           ),
         ),
         const SizedBox(height: 6),
-        Wrap(
-          spacing: 6,
-          runSpacing: 6,
-          children: [
-            for (final op in opciones)
-              ChoiceChip(
-                key: ValueKey(op.$3),
-                label: Text(op.$2),
-                selected: actual == op.$1,
-                onSelected: (_) => onSelect(op.$1),
-                materialTapTargetSize: MaterialTapTargetSize.padded,
-              ),
-          ],
+        ConTextosRexistro(
+          language: widget.language,
+          builder: (context, t) => Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            children: [
+              for (final op in opciones)
+                ChoiceChip(
+                  key: ValueKey(op.$2),
+                  label: Text(t(op.$1.name)),
+                  selected: actual == op.$1,
+                  onSelected: (_) => onSelect(op.$1),
+                  materialTapTargetSize: MaterialTapTargetSize.padded,
+                ),
+            ],
+          ),
         ),
       ],
     );

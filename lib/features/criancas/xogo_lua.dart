@@ -265,13 +265,26 @@ class XogoLua {
   static String dia(DateTime d) =>
       '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
-  /// Racha viva: si el último día no es hoy ni ayer, la racha visible es 0.
-  int rachaViva(DateTime agora) {
-    if (ultimoDia.isEmpty) return 0;
-    final hoxe = dia(agora);
-    final onte = dia(agora.subtract(const Duration(days: 1)));
-    return ultimoDia == hoxe || ultimoDia == onte ? racha : 0;
+  /// Si la racha sigue en pie: entre el último día jugado y [agora] queda
+  /// como mucho un día de lunes a viernes sin jugar. El sábado y el domingo
+  /// sin jugar no cuentan. Sale de [ultimoDia]: no se guarda nada más.
+  bool rachaSegue(DateTime agora) {
+    final ultimo = DateTime.tryParse(ultimoDia);
+    if (ultimo == null) return false;
+    final hoxe = DateTime.utc(agora.year, agora.month, agora.day);
+    var d = DateTime.utc(ultimo.year, ultimo.month, ultimo.day);
+    if (d.isAfter(hoxe)) return false;
+    var faltas = 0;
+    for (d = d.add(const Duration(days: 1));
+        d.isBefore(hoxe) && faltas < 2;
+        d = d.add(const Duration(days: 1))) {
+      if (d.weekday <= DateTime.friday) faltas++;
+    }
+    return faltas < 2;
   }
+
+  /// Racha visible: la guardada mientras siga en pie; si no, 0.
+  int rachaViva(DateTime agora) => rachaSegue(agora) ? racha : 0;
 
   bool xogouHoxe(DateTime agora) => ultimoDia == dia(agora);
 
@@ -305,15 +318,15 @@ class RecompensaLua {
 
 /// La sesión de Valeria (`registerSession`), con las cuentas de aquí:
 /// [palabras] son las palabras nuevas de la semana que la persona adulta ha
-/// marcado; [media] su valor medio (2 «la entiende», 3 «la dice»), y la
-/// sesión es perfecta si todas las de la semana las dice. Una sesión por día:
+/// marcado y [perfecta], que dice todas las de la semana. Solo cuentan para
+/// las insignias: los puntos son los mismos se marque lo que se marque, para
+/// que el registro diga lo que la familia ha visto. Una sesión por día:
 /// marcar dos veces el mismo día no suma, porque el juego del día es uno.
 ({XogoLua xogo, RecompensaLua recompensa}) rexistrarSesion(
   XogoLua g,
   CatalogoLua c, {
   required DateTime agora,
   required int palabras,
-  required double media,
   required bool perfecta,
 }) {
   final hoxe = XogoLua.dia(agora);
@@ -331,18 +344,13 @@ class RecompensaLua {
       ),
     );
   }
-  final onte = XogoLua.dia(agora.subtract(const Duration(days: 1)));
   final hueco = g.ultimoDia.isEmpty
       ? 0
       : DateTime.parse(hoxe).difference(DateTime.parse(g.ultimoDia)).inDays;
-  final racha = g.ultimoDia == onte ? g.racha + 1 : 1;
+  final racha = g.rachaSegue(agora) ? g.racha + 1 : 1;
 
-  // XP como en Valeria: base + precisión + racha + perfecta.
-  final xpGanado = 20 +
-      palabras * 5 +
-      (media * 10).round() +
-      (racha < 7 ? racha : 7) * 2 +
-      (perfecta ? 15 : 0);
+  // Base, veinte fijos y la racha.
+  final xpGanado = 20 + 20 + (racha < 7 ? racha : 7) * 2;
   final xp = g.xp + xpGanado;
   final sesions = g.sesions + 1;
   final perfectas = g.perfectas + (perfecta ? 1 : 0);

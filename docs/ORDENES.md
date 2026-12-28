@@ -1222,6 +1222,7 @@ Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3, y la orden O-20261228-1
 - [ ] De 0 a 2 años: lo mismo, con textos y tiempos para un bebé y sin quitar nada de su proyecto · evidencia:
 - [ ] Los textos cambian con la edad: lo que se espera de un bebé no es lo que se espera de un niño de cinco años · evidencia:
 - [ ] En las cinco edades no desaparece ninguna palabra, pregunta ni paso (R-3569) · evidencia:
+- [ ] De 2 a 3 años, el experimento de diciembre suelta en casa una piedra grande, de más de cinco centímetros, y no una nuez (pregunta de Claude Code del 28/12/2026 y «Ok» de Frank) · evidencia:
 - [ ] El registro con cuatro opciones, los puntos iguales y la racha con comodín, en las cinco edades · evidencia:
 - [ ] Frank ve las cinco edades en capturas de la app, en gallego y en castellano · evidencia:
 

@@ -4,6 +4,7 @@ import 'dart:io';
 
 import 'package:descubre_con_lua/core/brand/lua_valeria.dart';
 import 'package:descubre_con_lua/core/storage/ability_rating_store.dart';
+import 'package:descubre_con_lua/data/models/guia_dias_model.dart';
 import 'package:descubre_con_lua/features/criancas/criancas_store.dart';
 import 'package:descubre_con_lua/features/criancas/proba_entrada.dart';
 import 'package:descubre_con_lua/features/criancas/reto_irmans.dart';
@@ -19,6 +20,8 @@ Future<void> testExecutable(FutureOr<void> Function() testMain) async {
   // pumpAndSettle, y un futuro del paquete bajo el reloj falso no acaba.
   luaQuieta = true;
   ArteLua.sembrar(ArteLua.fromRaw(File(ArteLua.assetPath).readAsStringSync()));
+  GuiaDias.sembrar(
+      GuiaDias.fromRaw(File(GuiaDias.assetPath).readAsStringSync()));
   CatalogoLua.sembrar(
       CatalogoLua.fromRaw(File(CatalogoLua.assetPath).readAsStringSync()));
   Proxectos02.sembrar(

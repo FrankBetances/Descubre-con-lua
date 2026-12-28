@@ -15,6 +15,7 @@ import '../premios/premios_model.dart';
 import '../premios/premios_repository.dart';
 import 'criancas_store.dart';
 import 'marcar_palabras_screen.dart';
+import 'textos_rexistro.dart';
 import 'tarxeta_lua.dart';
 import '../leccions/widgets/proxecto_0_2.dart';
 
@@ -498,7 +499,7 @@ class _Cifra extends StatelessWidget {
       );
 }
 
-class _FilaObservacion extends StatelessWidget {
+class _FilaObservacion extends StatefulWidget {
   const _FilaObservacion({
     super.key,
     required this.palabra,
@@ -517,11 +518,24 @@ class _FilaObservacion extends StatelessWidget {
   final ValueChanged<Observacion> onCambiar;
 
   @override
+  State<_FilaObservacion> createState() => _FilaObservacionState();
+}
+
+class _FilaObservacionState extends State<_FilaObservacion> {
+  /// «La está escuchando» no se guarda como marca: solo se enseña tocada
+  /// mientras la pantalla está abierta, nunca de antemano.
+  bool _tocada = false;
+
+  @override
   Widget build(BuildContext context) {
-    final isGl = lang == AppLanguage.gl;
+    final palabra = widget.palabra;
+    final significado = widget.significado;
+    final valor = widget.valor;
+    final escoitas = widget.escoitas;
+    final lang = widget.lang;
     final acento = context.acento;
     Widget opcion(Observacion o, String texto) {
-      final sel = valor == o;
+      final sel = valor == o && (o != Observacion.aindaNon || _tocada);
       return ChoiceChip(
         key: ValueKey('observar_${palabra}_${o.name}'),
         label: Text(texto),
@@ -532,7 +546,10 @@ class _FilaObservacion extends StatelessWidget {
           fontWeight: FontWeight.w700,
           color: sel ? Colors.white : AppTheme.textPrimary,
         ),
-        onSelected: (_) => onCambiar(o),
+        onSelected: (_) {
+          setState(() => _tocada = true);
+          widget.onCambiar(o);
+        },
       );
     }
 
@@ -552,7 +569,7 @@ class _FilaObservacion extends StatelessWidget {
                     color: AppTheme.textPrimary,
                   ),
                 ),
-                if (significado != null && significado!.isNotEmpty)
+                if (significado != null && significado.isNotEmpty)
                   TextSpan(
                     text: '  ·  $significado',
                     style: const TextStyle(
@@ -574,14 +591,15 @@ class _FilaObservacion extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 6),
-          Wrap(
-            spacing: 6,
-            runSpacing: 6,
-            children: [
-              opcion(Observacion.aindaNon, isGl ? 'Aínda non' : 'Aún no'),
-              opcion(Observacion.entende, isGl ? 'Enténdea' : 'La entiende'),
-              opcion(Observacion.di, isGl ? 'Dia' : 'La dice'),
-            ],
+          ConTextosRexistro(
+            language: lang,
+            builder: (context, t) => Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                for (final o in Observacion.values) opcion(o, t(o.name)),
+              ],
+            ),
           ),
         ],
       ),

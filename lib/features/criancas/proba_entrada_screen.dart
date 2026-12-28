@@ -9,6 +9,7 @@ import '../../core/localization/app_language.dart';
 import '../../core/theme/app_theme.dart';
 import '../../data/models/phonetic_viseme_lexicon.dart';
 import 'criancas_store.dart';
+import 'textos_rexistro.dart';
 import 'proba_entrada.dart';
 
 /// Juego de Lúa para saber por dónde empezar (P11.3 + Alta única 26/11/2026).
@@ -451,24 +452,28 @@ class _ProbaEntradaScreenState extends State<ProbaEntradaScreen> {
                 ),
               ),
               const SizedBox(height: 8),
-              Row(
-                children: [
-                  boton(
-                    Observacion.aindaNon,
-                    isGl ? 'Aínda non' : 'Aún no',
-                    'aindaNon',
-                  ),
-                  boton(
-                    Observacion.entende,
-                    isGl ? 'Enténdea' : 'La entiende',
-                    'entende',
-                  ),
-                  boton(
-                    Observacion.di,
-                    isGl ? 'Dia' : 'La dice',
-                    'di',
-                  ),
-                ],
+              ConTextosRexistro(
+                language: lang,
+                builder: (context, t) {
+                  final botons = [
+                    for (final o in Observacion.values)
+                      boton(o, t(o.name), o.name),
+                  ];
+                  // Con letra grande, uno debajo de otro.
+                  if (MediaQuery.textScalerOf(context).scale(13) > 17) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        for (final b in botons)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 4),
+                            child: Row(children: [b]),
+                          ),
+                      ],
+                    );
+                  }
+                  return Row(children: botons);
+                },
               ),
             ],
           );
