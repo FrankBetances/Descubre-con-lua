@@ -1202,13 +1202,14 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 > (27/12/2026) «Si»
 > (27/12/2026) «Lanza el build ya»
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «Todo funciona bien» (28/12/2026)
 Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda de los días: dice el significado en la lengua de la app). El «Si» responde a la pregunta de Claude Code de si subir el arreglo a main en cuanto GitHub lo dé por bueno y lanzar el build de iPhone y el AAB de Android.
 
 - [x] En los doce juegos de Aprender jugando (Inicio, tarjeta de Aprender jugando, edad, una actividad), el segundo toque en un dibujo dice lo que significa en gallego o en castellano, según la app, y lo escribe junto a Lúa · evidencia: test/features/aprender/segundo_toque_test.dart
 - [x] Los dos toques en la frase en inglés dicen su significado en las dos lenguas, con su grabación en las 400 actividades · evidencia: test/features/aprender/segundo_toque_test.dart y tools/check_voice_coverage.py (4.976 grabaciones nuevas), docs/capturas/o20261227-segundo-toque.png
 - [x] Tocar de más no estropea el juego: ni cuenta otra vez, ni falla, ni deja otra cosa en el cesto · evidencia: test/features/aprender/segundo_toque_test.dart, test/features/aprender/xogos_test.dart
-- [ ] Frank lo tiene en el iPhone y en el AAB de Android · espera: que Frank lo vea en el iPhone 31 o en el AAB 832, que ya han salido · evidencia:
+- [x] Frank lo tiene en el iPhone y en el AAB de Android · evidencia: .github/workflows/ios-testflight.yml, run 52171785315 (iPhone 31), y .github/workflows/aab.yml, run 52171785261 (AAB 832)
 
 ## O-20261227-4 · El AAB de Android con los juegos nuevos
 
@@ -1218,7 +1219,8 @@ Fuente: lib/core/audio/widgets/boton_escuchar.dart (el doble toque de la rueda d
 > (27/12/2026) «yo quiero mi version android AHORA»
 > (27/12/2026) «TENGO HORAS ESPERANDO»
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «Todo funciona bien» (28/12/2026)
 Fuente: .github/workflows/ci.yml (el paso que compila el AAB firmado en main, con el arreglo de F-20261227-5). La primera cita responde a la pregunta de Claude Code de si subir el arreglo a main y lanzar solo el build de Android para sacar el AAB.
 
 - [x] Frank descarga un AAB firmado, sacado de main con los juegos nuevos, desde un enlace directo · evidencia: .github/workflows/aab.yml, run 52141069210 (AAB 828, 486 MB, firma comprobada)
@@ -1229,7 +1231,8 @@ Fuente: .github/workflows/ci.yml (el paso que compila el AAB firmado en main, co
 
 > (27/12/2026) «Termina todo el trabajo pendiente y luego push y Mergea al main»
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «Todo funciona bien» (28/12/2026)
 Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que paró el lanzamiento) y tools/subir_a_main.sh. Es la respuesta de Frank a la pregunta de si subir a main la versión con las 49 frases inglesas cambiadas y lanzar el build único de iPhone y Android.
 
 - [x] En los juegos de Aprender jugando, ninguna frase inglesa de cinco palabras o más se dice igual en dos meses o edades distintas, y cada frase cambiada tiene su voz · evidencia: tools/check_nada_repetido.py y tools/check_voice_coverage.py, dentro de tools/gates.sh
@@ -1240,7 +1243,8 @@ Fuente: docs/PENDIENTES.md (lo pendiente), docs/FALLOS.md F-20261227-3 (lo que p
 
 > (27/12/2026) «Avanza y lanza el build»
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «Todo funciona bien» (28/12/2026)
 Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/workflows/ios-testflight.yml (iPhone); el diseño, el de O-20261227-1, que Frank ha visto en docs/capturas/o20261227-rueda-y-juegos.png.
 
 - [x] Los juegos nuevos están en main, con su comprobación en verde en la rama y en main · evidencia: .github/workflows/ci.yml, runs 52163815158 (rama) y 52171785454 (main) en verde, commit 7521129f2
@@ -1254,7 +1258,8 @@ Fuente: tools/subir_a_main.sh, .github/workflows/ci.yml (Android) y .github/work
 > (27/12/2026) «Pero lo de ahora es impresentable»
 > (27/12/2026, tras ver docs/capturas/o20261227-rueda-y-juegos.png y docs/capturas/o20261227-cinco-edades.png, a la pregunta «¿Te vale este diseño y subo todo a main y lanzo el build único de iPhone y Android?») «Ok»
 
-Estado: abierta
+Estado: cumplida
+Visto por Frank: «Todo funciona bien» (28/12/2026)
 Fuente: lib/features/familias/widgets/learn_duolingo.dart (lo que se abre al tocar un día de la rueda y Empezar: una cosa por pantalla, la imagen grande, la frase corta con su voz, la pregunta que se contesta tocando una tarjeta con dibujo, la barra de avance y el final con Lúa).
 
 - [x] En Inicio, En casa, Hoy, Aprender jugando, una materia, una actividad: se abre un juego de pantallas cortas, no una hoja de texto; cada pantalla lleva un dibujo grande y una frase pequeña con su voz · evidencia: docs/capturas/o20261227-rueda-y-juegos.png (app abierta por ese camino) y test/features/aprender/aprender_xogando_test.dart
@@ -1459,7 +1464,7 @@ Fuente: docs/VISTO_BUENO.md y tools/frenos_frank.py (el freno que pide la captur
 - [x] Cada una de las palabras de 0 a 6 años enseña el dibujo de lo que significa: miradas las 3758 láminas y redibujadas las 64 que enseñaban otra cosa, y dos palabras de la misma semana no llevan el mismo dibujo · evidencia: tools/gen_laminas_corrixidas.py, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] Cada una de las palabras de 0 a 6 años lleva su gesto en gallego y castellano, sin gestos de relleno, y también las frases de casa · evidencia: tools/xestos_das_palabras.txt, tools/check_palabra_xesto_lamina.py, docs/capturas/o20261225-imagenes-y-gestos.png
 - [x] En las 200 escenas de 0 a 6 años, la imagen y el significado de cada palabra encajan con la frase que la usa · evidencia: docs/capturas/o20261225-laminas-nuevas.png (72 láminas rehechas tras mirar las 200 escenas; tools/check_escenas_sin_plantilla.py y tools/check_palabra_xesto_lamina.py en verde)
-- [ ] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · espera: que Frank lo vea en el iPhone 31 o en el AAB 832, que ya han salido · evidencia:
+- [x] Con todo terminado y el sí de Frank tras la captura, un único lanzamiento para iPhone y Android · evidencia: docs/VISTO_BUENO.md (permiso eb090b060d12), un solo envío a main (7521129f2) con el iPhone 31 y el AAB 832; antes hubo otros lanzamientos, con fallos que corrigió este
 
 ## O-20261224-1 · Celebrar cada acierto al tocar la imagen y animar a repetir, sin penalizar
 

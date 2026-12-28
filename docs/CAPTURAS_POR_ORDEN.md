@@ -64,3 +64,5 @@ subidas o compilaciones. Su evidencia está en `docs/ORDENES.md`.
 | O-20261202-3 | La subida automática a main |
 | O-20261214-1 | La compilación y la subida a TestFlight |
 | O-20261221-7 | Regla de trabajo: una tarea cada vez |
+| O-20261227-4 | El fichero para Google Play (AAB 832). No cambia ninguna pantalla; lo que lleva se ve en docs/capturas/o20261227-segundo-toque.png |
+| O-20261227-3 | Llevarlo todo a main. No cambia ninguna pantalla; lo que lleva se ve en docs/capturas/o20261227-rueda-y-juegos.png |
