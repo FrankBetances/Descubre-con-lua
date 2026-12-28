@@ -85,7 +85,7 @@ void main() {
 
   test('o día de hoxe cae na semana e no día laborable que toca', () {
     expect(ProgresionDoMes.hoxe(agora: DateTime(2026, 9, 16)),
-        (semana: 3, dia: 3)); // mércores, terceira semana
+        (semana: 2, dia: 3)); // mércores da semana do luns 14
     expect(ProgresionDoMes.hoxe(agora: DateTime(2026, 9, 5)),
         (semana: 1, dia: 1)); // sábado: o luns seguinte
     expect(ProgresionDoMes.hoxe(agora: DateTime(2026, 9, 30)),

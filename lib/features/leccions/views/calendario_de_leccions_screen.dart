@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../data/models/progresion_model.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/localization/app_language.dart';
 import '../../../core/navigation/ruta_lua.dart';
@@ -63,7 +64,7 @@ class _CalendarioDeLeccionsScreenState
   late final Future<Leccions?> _leccions =
       Leccions.cargar().then<Leccions?>((l) => l, onError: (_) => null);
   late int _mes = () {
-    final m = (widget.agora ?? DateTime.now()).month;
+    final m = ProgresionDoMes.semanaNatural(widget.agora ?? DateTime.now()).mes;
     return _meses.contains(m) ? m : 9;
   }();
   late final int _mesQueToca = _mes;

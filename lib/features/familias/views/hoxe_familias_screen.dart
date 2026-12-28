@@ -30,8 +30,10 @@ import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../data/models/calendario_model.dart';
 import '../../../data/models/cuento_model.dart';
 import '../../../data/models/dia_calendario_dual_model.dart';
+import '../../../data/models/guia_dias_model.dart';
 import '../../../data/models/ponte_ao_dia_model.dart';
 import '../../../data/models/rexistro_frases_model.dart';
+import '../../../data/models/steam_do_mes_model.dart';
 import '../../../data/models/steam_model.dart';
 import '../../../data/models/tpr_curriculum_scheduler.dart';
 import '../../../data/models/word_item_model.dart';
@@ -54,6 +56,7 @@ import '../../criancas/proba_entrada_screen.dart';
 import '../../criancas/reto_irmans.dart';
 import '../../criancas/tarxeta_lua.dart';
 import '../widgets/learn_duolingo.dart';
+import '../widgets/pasos_da_guia.dart';
 import '../../leccions/widgets/escena_leccion.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../core/brand/lua_valeria.dart';
@@ -147,6 +150,18 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
     });
     _toca = DiaQueToca.para(agora: widget.agora);
     final curso = widget.cursoId;
+    if (cursosConGuia.contains(curso)) {
+      if (GuiaDias.lido == null) {
+        GuiaDias.cargar().then((_) {
+          if (mounted) setState(() {});
+        }, onError: (_) {});
+      }
+      if (SteamDoMes.lido == null) {
+        SteamDoMes.cargar().then((_) {
+          if (mounted) setState(() {});
+        }, onError: (_) {});
+      }
+    }
     final mes = _toca.mesDoCurso;
     final repo = widget.repository;
     bool vixente() => mounted && curso == widget.cursoId;
@@ -728,20 +743,31 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                   _toca.dia.mesCalendario,
                   _toca.dia.semana,
                 );
+                // O-20261228-1: en 4 a 5 años, cada día tiene su guía y el
+                // domingo, su nodo.
+                final guia =
+                    cursosConGuia.contains(widget.cursoId) && escenaHoxe != null
+                        ? GuiaDias.lido
+                        : null;
+                final dias =
+                    guia == null ? const [1, 2, 3, 4, 5] : GuiaDias.orde;
                 final actual = _toca.prevista
                     ? 0
-                    : _toca.finDeSemana
-                        ? 4
-                        : _toca.dia.dia - 1;
+                    : guia != null && agora.weekday == DateTime.sunday
+                        ? 5
+                        : _toca.finDeSemana
+                            ? 4
+                            : _toca.dia.dia - 1;
                 // O-20261111-2 (B): un día que aún no ha llegado no se abre,
                 // pero lo dice: nunca un toque sin respuesta.
                 void avisar(int i) {
-                  const dias = [
+                  const nomes = [
                     LocalizedString(gl: 'o luns', es: 'el lunes'),
                     LocalizedString(gl: 'o martes', es: 'el martes'),
                     LocalizedString(gl: 'o mércores', es: 'el miércoles'),
                     LocalizedString(gl: 'o xoves', es: 'el jueves'),
                     LocalizedString(gl: 'o venres', es: 'el viernes'),
+                    LocalizedString(gl: 'o domingo', es: 'el domingo'),
                   ];
                   ScaffoldMessenger.of(context)
                     ..hideCurrentSnackBar()
@@ -750,8 +776,8 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         key: const Key('learn_aviso_futuro'),
                         content: Text(
                           lang == AppLanguage.gl
-                              ? 'Este día ábrese ${dias[i].gl}'
-                              : 'Este día se abre ${dias[i].es}',
+                              ? 'Este día ábrese ${nomes[i].gl}'
+                              : 'Este día se abre ${nomes[i].es}',
                         ),
                       ),
                     );
@@ -762,7 +788,30 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                 void abrirLeccion(int i) => abrirLeccionDuolingo(
                       context,
                       leccion: lec,
-                      dia: i + 1,
+                      dia: dias[i],
+                      pasos: guia == null
+                          ? null
+                          : pasosDaGuia(
+                              guia: guia,
+                              leccion: lec,
+                              escena: escenaHoxe!,
+                              dia: dias[i],
+                              lang: lang,
+                              steam: SteamDoMes.lido?.para(
+                                widget.cursoId,
+                                _toca.dia.mesCalendario,
+                              ),
+                              rutina: neno?.rutinas.firstOrNull ?? 'bano',
+                              capa: ax?.capa.name ?? 'nucleo',
+                              nome: neno?.nome,
+                              conto: _conto?.titulo.resolve(lang),
+                              abrirConto: _conto == null
+                                  ? null
+                                  : () => _abrirConto(_conto!),
+                              cupo: cupo,
+                              vuelven: repasoDeHoxe,
+                              pasado: i < actual,
+                            ),
                       language: lang,
                       semana: semanaKey,
                       cursoId: widget.cursoId,
@@ -951,11 +1000,29 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                         continuar:
                             lang == AppLanguage.gl ? 'Continuar' : 'Continuar',
                         onContinuar: () => abrir(actual),
+                        hoxe: guia == null
+                            ? const []
+                            : _lineasDeHoxe(
+                                guia,
+                                dias[actual],
+                                lang,
+                                lec,
+                                // «Hoy» solo cuando es el día de verdad.
+                                eHoxe: !_toca.prevista &&
+                                    agora.weekday == dias[actual],
+                              ),
                       ),
                       CaminoNodos(
                         etiquetas: [
-                          for (var d = 0; d < 5; d++) _semana[d].resolve(lang),
+                          for (final d in dias) _semana[d - 1].resolve(lang),
                         ],
+                        iconos: guia == null ? null : _iconosDosDias,
+                        verbos: guia == null
+                            ? null
+                            : [
+                                for (final d in dias)
+                                  guia.dias[d]!.verbo.resolve(lang),
+                              ],
                         actual: actual,
                         feitoHoxe: xogo?.xogouHoxe(agora) ?? false,
                         empezar: lang == AppLanguage.gl ? 'Empezar' : 'Empezar',
@@ -1001,6 +1068,22 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
                               ),
                       ),
                     ],
+                    if (guia != null &&
+                        !_toca.prevista &&
+                        agora.weekday != DateTime.monday)
+                      Padding(
+                        padding: const EdgeInsets.only(top: 10),
+                        child: Text(
+                          guia.texto('pasou', lang),
+                          key: const Key('learn_dia_pasado'),
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            height: 1.3,
+                            color: AppTheme.textSecondary,
+                          ),
+                        ),
+                      ),
                     const SizedBox(height: 14),
                     // O-20261221-3: debajo del camino, todo lo demás en
                     // tarjetas cortas que abren su contenido entero.
@@ -1218,6 +1301,50 @@ class _HoxeFamiliasScreenState extends State<HoxeFamiliasScreen> {
         ),
       ),
     );
+  }
+
+  /// O-20261228-1: los iconos del camino, de lunes a viernes y domingo.
+  static const _iconosDosDias = <IconData>[
+    Icons.hearing_rounded,
+    Icons.home_rounded,
+    Icons.record_voice_over_rounded,
+    Icons.science_rounded,
+    Icons.menu_book_rounded,
+    Icons.favorite_rounded,
+  ];
+
+  /// Lo de hoy en la caja de arriba: qué toca, qué hacéis, cuánto y con qué.
+  List<String> _lineasDeHoxe(
+    GuiaDias guia,
+    int dia,
+    AppLanguage lang,
+    Leccion lec, {
+    required bool eHoxe,
+  }) {
+    final d = guia.dias[dia]!;
+    final nome = d.nome.resolve(lang);
+    final verbo = d.verbo.resolve(lang);
+    final ex = SteamDoMes.lido?.para(widget.cursoId, _toca.dia.mesCalendario);
+    final materiais = ex == null
+        ? ''
+        : guia.materiais[ex.id]?.daSemana(lec.numero).resolve(lang) ?? '';
+    final falta =
+        d.necesitades.resolve(lang).replaceAll('{materiais}', materiais);
+    return [
+      eHoxe
+          ? guia
+              .texto('hoxe', lang)
+              .replaceAll('{dia}', nome.toLowerCase())
+              .replaceAll('{verbo}', verbo)
+          : '$nome: $verbo',
+      d.que.resolve(lang).replaceAll(
+            '{neno}',
+            CrianzaDaCasa.maybeOf(context)?.store.activa?.nome ??
+                guia.texto('neno', lang),
+          ),
+      guia.texto('minutos', lang).replaceAll('{n}', '${d.minutos}'),
+      if (falta.isNotEmpty) '${guia.texto('que_necesitades', lang)}: $falta',
+    ];
   }
 
   /// O-20261221-3: abre el contenido de una tarjeta de Hoy en su pantalla,

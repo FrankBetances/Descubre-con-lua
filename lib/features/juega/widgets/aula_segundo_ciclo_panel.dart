@@ -143,7 +143,7 @@ class _AulaSegundoCicloPanelState extends State<AulaSegundoCicloPanel> {
   /// Abre por el mes de curso que toca hoy. En julio y agosto no hay curso: se
   /// entra por septiembre, que es por donde se empieza.
   int _mesDeHoxe() {
-    final m = DateTime.now().month;
+    final m = ProgresionDoMes.semanaNatural(DateTime.now(), preparar: true).mes;
     return _mesesDoCurso.contains(m) ? m : 9;
   }
 

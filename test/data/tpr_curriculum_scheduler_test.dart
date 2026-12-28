@@ -339,9 +339,9 @@ void main() {
   });
 
   group('CursoTpr.hoxe: el mismo día que la asamblea', () {
-    test('un miércoles de la cuarta semana de septiembre', () {
+    test('un miércoles de la semana del lunes 21: la tercera', () {
       final h = CursoTpr.hoxe(agora: DateTime(2026, 9, 23))!;
-      expect((h.mesCalendario, h.semana, h.dia), (9, 4, 3));
+      expect((h.mesCalendario, h.semana, h.dia), (9, 3, 3));
     });
 
     test('el fin de semana abre por el lunes', () {

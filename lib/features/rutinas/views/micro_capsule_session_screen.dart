@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../../data/models/progresion_model.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/audio/repetir_ingles.dart';
 import '../../../core/audio/voice_id.dart';
@@ -751,7 +752,7 @@ class _MicroCapsuleSessionScreenState extends State<MicroCapsuleSessionScreen> {
     final mes = meses == null || meses.isEmpty
         ? null
         : meses.firstWhere(
-            (m) => m.mesCalendario == now.month,
+            (m) => m.mesCalendario == ProgresionDoMes.semanaNatural(now).mes,
             orElse: () => meses.first,
           );
     final tema = mes?.semanas.firstOrNull?.tema.resolve(lang);

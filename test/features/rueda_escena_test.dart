@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:descubre_con_lua/data/models/guia_dias_model.dart';
 import 'package:descubre_con_lua/core/brand/lua_valeria.dart';
 import 'package:descubre_con_lua/core/curriculum/escenas.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
@@ -124,7 +125,17 @@ void main() {
       final modelo = await montar(tester, 'curso_0_2');
       expect(modelo, contains('learn_lua'));
       for (final c in cursos.skip(1)) {
-        expect(await montar(tester, c), modelo, reason: c);
+        // O-20261228-1: en casa, los cursos con guía llevan además el domingo.
+        final esperado = [
+          for (final p in modelo) ...[
+            if (p == 'learn_globo' &&
+                sitio == 'casa' &&
+                cursosConGuia.contains(c))
+              'learn_nodo_5',
+            p,
+          ],
+        ];
+        expect(await montar(tester, c), esperado, reason: c);
       }
     });
   }

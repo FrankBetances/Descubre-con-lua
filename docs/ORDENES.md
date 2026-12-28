@@ -1196,6 +1196,52 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261228-3 · Un único build, cuando todo el trabajo esté terminado
+Estado: abierta
+> «Cuando termines de todo el trabajo envía el build, solo tendremos un único build y se realizará cuando todo esté terminado»
+
+Es el permiso de Frank para el lanzamiento, con su condición: antes tienen que estar terminadas O-20261228-1 y O-20261228-2. Un solo lanzamiento para iPhone y Android.
+Fuente: CLAUDE.md, reglas R-CAPTURA y R-UN-BUILD; tools/frenos_frank.py y docs/VISTO_BUENO.md.
+
+- [ ] Un test recorre las cinco edades, de 0 a 6 años, y falla si a una sola le falta la guía en cualquiera de sus 40 semanas; sin él en verde no sale el build · evidencia:
+- [ ] Las cinco edades están terminadas, sin defectos abiertos, con todas las pruebas y los gates en verde · evidencia:
+- [ ] Frank tiene en el chat las capturas de las cinco edades antes de que salga el build · evidencia:
+- [ ] Sale un único lanzamiento, el mismo código para iPhone y Android, y se comprueba que los dos llegan · evidencia:
+
+## O-20261228-2 · La guía de cada día y la semana de lunes a domingo, en todas las edades
+Estado: abierta
+> «Estoy de acuerdo aplícalo a todas las edades»
+>
+> «Aquí aquí hay un error yo te ordené terminar toda las edades, no funera todas y absolutamente todas las edades»
+
+Contesta a las primeras capturas de O-20261228-1 (4 a 5 años) y a la semana que cambiaba de palabras a mitad. Dónde se ve: Inicio → En casa → un niño de cualquier edad → Hoy con Lúa → la rueda, lo que abre cada día y el registro; y, para la cuenta de la semana, también Inicio → En la escuela → Hoy.
+Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3, y la orden O-20261228-1; los datos de cada edad salen de assets/content/leccions/leccions.json, assets/content/escenas/escenas_curso_2_3.json, assets/content/steam/steam_do_mes.json y, de 0 a 2 años, del proyecto del mes.
+
+- [ ] La semana va de lunes a domingo en las cinco edades, en casa y en el aula: dentro de una semana no cambian ni el tema ni las tres palabras, y en un curso salen las 40 · evidencia:
+- [ ] De 2 a 3, de 3 a 4 y de 5 a 6 años: la rueda con icono y verbo, la entrada, la actividad propia de cada día y los tres bloques, en las 40 semanas · evidencia:
+- [ ] De 0 a 2 años: lo mismo, con textos y tiempos para un bebé y sin quitar nada de su proyecto · evidencia:
+- [ ] Los textos cambian con la edad: lo que se espera de un bebé no es lo que se espera de un niño de cinco años · evidencia:
+- [ ] En las cinco edades no desaparece ninguna palabra, pregunta ni paso (R-3569) · evidencia:
+- [ ] El registro con cuatro opciones, los puntos iguales y la racha con comodín, en las cinco edades · evidencia:
+- [ ] Frank ve las cinco edades en capturas de la app, en gallego y en castellano · evidencia:
+
+## O-20261228-1 · La rueda de 4 a 5 años se entiende sola y cada día abre su propia actividad
+Estado: abierta
+> «Estoy de acuerdo con todo, trabaja en modo orquestador opus dirige toda operación y sonnet trabaja»
+
+Es el sí de Frank a la propuesta del apartado 3 de docs/INVESTIGACION_GUIA_FAMILIAS.md y a empezar por una sola edad, 4 a 5 años, con una captura antes de seguir. Dónde se ve: Inicio → En casa → un niño de 4 a 5 años → Hoy con Lúa → la rueda y lo que abre cada día. Las otras edades y el aula no cambian hasta que Frank dé esta por buena (R∞, punto 6.3).
+Fuente: docs/INVESTIGACION_GUIA_FAMILIAS.md, apartado 3; los datos de cada semana salen de assets/content/leccions/leccions.json, assets/content/escenas/escenas_curso_4_5.json, assets/content/steam/steam_do_mes.json y el cuento de la semana; la rutina, de la que la familia eligió en el alta.
+
+- [ ] En la rueda, cada día lleva su icono y su verbo: Conoce, Úsala en casa, Dila en el experimento, Prueba, Cuéntala y, el domingo, Recuerda · evidencia:
+- [ ] Solo hoy destaca, con qué hacéis, cuánto dura y qué necesitáis, y un día pasado queda abierto sin tacharse · evidencia:
+- [ ] En las 40 semanas, cada día abre primero su actividad propia, distinta de la de los otros días, tras una entrada con qué hacéis, para qué sirve y qué necesitáis · evidencia:
+- [ ] Cada actividad lleva los tres bloques: Qué haces tú, Qué esperas del niño y Cómo respondes, en gallego y en castellano, con su inglés con voz · evidencia:
+- [ ] Ninguna palabra, pregunta ni paso del diálogo de las 40 semanas desaparece: tres palabras van delante y las demás siguen en su día con su gesto, su lámina y su voz (R-3569) · evidencia:
+- [ ] Ningún paso pide repetir: Escucha y haz el gesto · evidencia:
+- [ ] El registro pregunta qué has visto hoy, con La está escuchando, La entiende, La dice y No estoy seguro, una pista de conducta en cada una y los mismos puntos · evidencia:
+- [ ] Un día entre semana sin jugar, o el fin de semana, no rompe la racha · evidencia:
+- [ ] Frank ve la semana en una captura de la app, en gallego y en castellano, antes de extenderlo · evidencia:
+
 ## O-20261227-6 · Investigación: cómo guiar a madres, padres y abuelos sin formación para que entiendan cada módulo y su papel
 
 Estado: abierta

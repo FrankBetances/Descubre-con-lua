@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:descubre_con_lua/data/models/guia_dias_model.dart';
 import 'package:descubre_con_lua/core/audio/voice_id.dart';
 import 'package:descubre_con_lua/core/audio/widgets/boton_escuchar.dart';
 import 'package:descubre_con_lua/core/curriculum/escenas.dart';
@@ -207,6 +208,36 @@ void main() {
       await Pasarela.asentar(tester);
       await tester.tap(find.byKey(const Key('learn_empezar')));
       await Pasarela.asentar(tester);
+
+      // O-20261228-1: los cursos con guía abren la entrada del día; después,
+      // la actividad, las palabras, la pausa y las preguntas de siempre.
+      if (cursosConGuia.contains(c)) {
+        expect(find.text('Martes: Úsala en casa'), findsOneWidget);
+        final escena = escenasDe(c)
+            .escenas
+            .firstWhere((e) => e.tema.es == escenasDe(c).da(10, 1)!.tema.es);
+        final hoy = escena.paraElDia(2);
+        final primera = find.text('Pregunta 1 de ${hoy.cadena.length}');
+        final filas = <String>{};
+        for (var i = 0; i < 12 && primera.evaluate().isEmpty; i++) {
+          for (final w in escena.palabrasDelDia(2)) {
+            final en = escena.palabras[w.clave]!.en;
+            if (find.byKey(ValueKey('guia_fila_$en')).evaluate().isNotEmpty) {
+              filas.add(en);
+            }
+          }
+          await tester.tap(find.byKey(const Key('leccion_continuar')));
+          await Pasarela.asentar(tester);
+        }
+        // Con el cupo de la semana, como en el resto de cursos.
+        expect(filas, isNotEmpty);
+        expect(filas, {
+          for (final w in escena.palabrasDelDia(2).take(filas.length))
+            escena.palabras[w.clave]!.en,
+        });
+        expect(primera, findsOneWidget);
+        return;
+      }
 
       // Primer paso: la escena de la semana, con su tema.
       final escena = escenasDe(c).escenas.firstWhere(

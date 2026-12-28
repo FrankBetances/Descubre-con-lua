@@ -123,8 +123,11 @@ void main() {
       final finAno = DateTime(2026, 12, 31);
       expect(contenido.mesParaFecha(finAno).mesCalendario, 12);
 
+      // O-20261228-2: el viernes 1 de enero es de la semana del lunes 28 de
+      // diciembre; enero empieza el lunes 4.
       final anoNovo = DateTime(2027, 1, 1);
-      expect(contenido.mesParaFecha(anoNovo).mesCalendario, 1);
+      expect(contenido.mesParaFecha(anoNovo).mesCalendario, 12);
+      expect(contenido.mesParaFecha(DateTime(2027, 1, 4)).mesCalendario, 1);
 
       final anoBisesto = DateTime(2028, 2, 29);
       expect(contenido.mesParaFecha(anoBisesto).mesCalendario, 2);

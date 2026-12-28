@@ -326,7 +326,8 @@ void main() {
           criancas: CriancasStore.enMemoria(const [
             Crianza(id: 'u1', nome: 'Uxía', idade: 1, curso: 'curso_0_2'),
           ]),
-          agora: Pasarela.agora,
+          // O-20261228-2: el viernes 9 es el primero de una semana de octubre.
+          agora: DateTime(2026, 10, 9, 10),
         ),
       ));
       await Pasarela.asentar(tester);

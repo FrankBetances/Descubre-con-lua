@@ -71,7 +71,9 @@ void main() {
     // Abría siempre en septiembre: el 2 de octubre una familia leía el juego
     // de la semana 1 de septiembre sin ningún aviso.
     final casos = <({DateTime agora, String mes, String dia})>[
-      (agora: DateTime(2026, 10, 2), mes: 'Outubro', dia: 'Venres · Semana 1'),
+      (agora: DateTime(2026, 10, 9), mes: 'Outubro', dia: 'Venres · Semana 1'),
+      // La semana va de lunes a domingo: el viernes 2 es de la del lunes 28.
+      (agora: DateTime(2026, 10, 2), mes: 'Setembro', dia: 'Venres · Semana 4'),
       (agora: DateTime(2027, 3, 17), mes: 'Marzo', dia: 'Mércores · Semana 3'),
       // Julio y agosto no son del curso: se prepara septiembre.
       (agora: DateTime(2027, 7, 15), mes: 'Setembro', dia: 'Luns · Semana 1'),

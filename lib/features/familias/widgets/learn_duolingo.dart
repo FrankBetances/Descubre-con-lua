@@ -19,6 +19,7 @@ import '../../../core/widgets/movimiento.dart';
 import '../../../core/widgets/session_countdown_timer.dart';
 import '../../../core/widgets/toca_e_celebra.dart';
 import '../../../core/widgets/word_phonetic_card.dart';
+import '../../../data/models/guia_dias_model.dart';
 import '../../../data/models/leccion_model.dart';
 import '../../../data/models/word_item_model.dart';
 import '../../criancas/criancas_store.dart';
@@ -27,6 +28,7 @@ import '../../criancas/xogo_lua.dart';
 import '../../leccions/widgets/proxecto_0_2.dart';
 import '../../../data/models/plan_escoita_model.dart';
 import 'paso_escoita.dart';
+import 'vistas_da_guia.dart';
 import '../../leccions/widgets/lua_pregunta.dart';
 import '../../aprender/xogos/vista_xogo.dart';
 import '../../../data/models/xogo_model.dart';
@@ -116,6 +118,9 @@ class BannerUnidade extends StatelessWidget {
 
   /// O-20261222-3: el campo de color de la edad.
   final Color campo;
+
+  /// O-20261228-1: lo de hoy: qué toca, qué hacéis, cuánto y qué hace falta.
+  final List<String> hoxe;
   const BannerUnidade({
     super.key,
     required this.titulo,
@@ -123,6 +128,7 @@ class BannerUnidade extends StatelessWidget {
     required this.continuar,
     this.onContinuar,
     this.campo = AppTheme.campoMenta,
+    this.hoxe = const [],
   });
 
   @override
@@ -176,6 +182,50 @@ class BannerUnidade extends StatelessWidget {
                             color: AppTheme.tinta,
                           ),
                         ),
+                        if (hoxe.isNotEmpty) ...[
+                          const SizedBox(height: 8),
+                          Container(
+                            key: const Key('learn_banner_hoxe'),
+                            width: double.infinity,
+                            padding: const EdgeInsets.all(10),
+                            decoration: BoxDecoration(
+                              color: Colors.white,
+                              borderRadius: BorderRadius.circular(16),
+                            ),
+                            child: Row(
+                              children: [
+                                Expanded(
+                                  child: Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      for (final (i, l) in hoxe.indexed)
+                                        Text(
+                                          l,
+                                          style: TextStyle(
+                                            fontSize: i == 0 ? 17 : 14,
+                                            height: 1.3,
+                                            fontWeight: i == 0
+                                                ? FontWeight.w800
+                                                : FontWeight.w600,
+                                            color: AppTheme.tinta,
+                                          ),
+                                        ),
+                                    ],
+                                  ),
+                                ),
+                                const SizedBox(width: 8),
+                                // La caja se toca: este es el aviso.
+                                const Icon(
+                                  Icons.play_circle_fill_rounded,
+                                  key: Key('learn_banner_play'),
+                                  color: DuoCores.verde,
+                                  size: 44,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
                         // En la fuente el botón va `hidden ... xl:flex`: en el móvil no
                         // sale, y la caja entera se toca.
                         if (onContinuar != null &&
@@ -303,6 +353,11 @@ class CaminoNodos extends StatelessWidget {
   final AppLanguage language;
   final OfflineAudioService? audioService;
 
+  /// O-20261228-1: el icono y el verbo de cada día. Sin ellos el camino es el
+  /// de siempre: estrella, corona y tic en lo pasado.
+  final List<IconData>? iconos;
+  final List<String>? verbos;
+
   const CaminoNodos({
     super.key,
     required this.etiquetas,
@@ -315,6 +370,8 @@ class CaminoNodos extends StatelessWidget {
     this.preguntas = const [],
     this.language = AppLanguage.es,
     this.audioService,
+    this.iconos,
+    this.verbos,
   });
 
   static double sangria(int i) {
@@ -362,7 +419,8 @@ class CaminoNodos extends StatelessWidget {
             else if (lua != null)
               Positioned(
                 key: const Key('learn_lua'),
-                left: c.maxWidth / 2 + 28,
+                // Con los verbos debajo, el nodo es más ancho.
+                left: c.maxWidth / 2 + (verbos == null ? 28 : 50),
                 top: 84,
                 // O-20261119-7: Lúa entra, y salta si se la toca.
                 child: Entrada(orden: 6, child: SaltoLua(child: lua!)),
@@ -398,6 +456,11 @@ class CaminoNodos extends StatelessWidget {
                                     : EstadoNodo.bloqueado,
                             ultimo: i == etiquetas.length - 1,
                             empezar: empezar,
+                            icono: iconos?[i],
+                            verbo: verbos?[i],
+                            // Con iconos, un día pasado no se tacha: la app no
+                            // sabe si se jugó.
+                            tic: iconos == null || (i == actual && feitoHoxe),
                             onTap: () => onNodo(i),
                           ),
                         ),
@@ -576,8 +639,16 @@ class _Nodo extends StatelessWidget {
   final bool ultimo;
   final String empezar;
   final VoidCallback onTap;
+  final IconData? icono;
+  final String? verbo;
+
+  /// Un nodo hecho enseña el tic, salvo si el camino no sabe si se jugó.
+  final bool tic;
   const _Nodo({
     super.key,
+    this.icono,
+    this.verbo,
+    this.tic = true,
     this.avance = 0,
     this.campo = AppTheme.campoMenta,
     required this.etiqueta,
@@ -600,11 +671,10 @@ class _Nodo extends StatelessWidget {
         boxShadow: AppTheme.shadowCard,
       ),
       child: Icon(
-        estado == EstadoNodo.feito
+        estado == EstadoNodo.feito && tic
             ? Icons.check_rounded
-            : ultimo
-                ? Icons.workspace_premium_rounded
-                : Icons.star_rounded,
+            : icono ??
+                (ultimo ? Icons.workspace_premium_rounded : Icons.star_rounded),
         size: 32,
         color: bloq ? const Color(0x800A1E2E) : AppTheme.tinta,
       ),
@@ -614,7 +684,7 @@ class _Nodo extends StatelessWidget {
     // toque mudo. El área de toque cubre el nodo y su etiqueta (≥ 48 px).
     return Semantics(
       button: true,
-      label: etiqueta,
+      label: verbo == null ? etiqueta : '$etiqueta. $verbo',
       child: Pulsable(
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
@@ -624,6 +694,10 @@ class _Nodo extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
+                // Con el verbo del día anterior justo encima, «Empezar»
+                // necesita aire (también al flotar).
+                if (estado == EstadoNodo.actual && verbo != null)
+                  const SizedBox(height: 12),
                 if (estado == EstadoNodo.actual)
                   SizedBox(
                     width: 88,
@@ -690,6 +764,26 @@ class _Nodo extends StatelessWidget {
                     color: bloq ? AppTheme.textSecondary : AppTheme.tinta,
                   ),
                 ),
+                if (verbo case final v?)
+                  SizedBox(
+                    width: 92,
+                    child: Text(
+                      v,
+                      textAlign: TextAlign.center,
+                      maxLines: 2,
+                      // Con letra muy grande no crece tanto que tape a Lúa;
+                      // el lector de pantalla lo dice entero.
+                      textScaler: MediaQuery.textScalerOf(context)
+                          .clamp(maxScaleFactor: 1.2),
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 12,
+                        height: 1.15,
+                        fontWeight: FontWeight.w600,
+                        color: bloq ? AppTheme.textSecondary : AppTheme.tinta,
+                      ),
+                    ),
+                  ),
               ],
             ),
           ),
@@ -736,6 +830,27 @@ class PasoLeccion {
 
   /// O-20261227-1: un paso de juego de «Aprender xogando».
   final PasoXogo? xogo;
+
+  /// O-20261228-1: la guía de cada día en casa: la entrada, la actividad con
+  /// sus tres bloques, la lista de palabras y la pausa.
+  final EntradaDaGuia? entrada;
+  final ActividadeDaGuia? guia;
+  final List<PalabraDaLista>? lista;
+  final bool pausa;
+  final VoidCallback? abrirConto;
+
+  /// Lo que dice el botón de abajo, y el segundo botón de la pausa.
+  final String? boton;
+  final String? rematar;
+
+  /// Las palabras por las que se pregunta al terminar.
+  final List<PezaDaLeccion>? rexistro;
+
+  /// O-20261228-1: lo que dura el día; el reloj de arriba cuenta eso.
+  final int? minutos;
+
+  /// Lo que se dice al adulto tras la respuesta de Lúa, si cambia.
+  final String? dialogoPeche;
   const PasoLeccion({
     required this.titulo,
     required this.texto,
@@ -749,7 +864,19 @@ class PasoLeccion {
     this.dito,
     this.toca,
     this.xogo,
+    this.entrada,
+    this.guia,
+    this.lista,
+    this.pausa = false,
+    this.abrirConto,
+    this.boton,
+    this.rematar,
+    this.rexistro,
+    this.minutos,
+    this.dialogoPeche,
   });
+
+  bool get eDaGuia => entrada != null || guia != null || lista != null || pausa;
 }
 
 /// Cuántas palabras vencidas caben en un día de solo repaso (cinco minutos).
@@ -1104,7 +1231,8 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
     _ownsTimer = widget.timerController == null;
     _timer = widget.timerController ??
         SessionCountdownController(
-          initialDuration: const Duration(minutes: 5),
+          initialDuration:
+              Duration(minutes: widget.pasos.firstOrNull?.minutos ?? 5),
           extensionDuration: const Duration(minutes: 2),
           autoStart: true,
         );
@@ -1151,6 +1279,8 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
   }
 
   List<PezaDaLeccion> _pezasDeHoxe() {
+    // O-20261228-1: la guía de cada día dice por qué palabras se pregunta.
+    if (widget.pasos.firstOrNull?.rexistro case final r?) return r;
     final vistos = <String>{};
     final out = <PezaDaLeccion>[];
     for (final p in widget.pasos) {
@@ -1196,6 +1326,13 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
     final onEscoitar = (widget.store != null && widget.crianza != null)
         ? (String en) => widget.store!.rexistrarEscoita(widget.crianza!.id, en)
         : null;
+    final paso = !_fin && widget.pasos.isNotEmpty ? widget.pasos[_i] : null;
+    final ultimo = _i >= widget.pasos.length - 1;
+    // O-20261228-1: en la pausa se puede terminar o seguir jugando.
+    final conRematar = paso?.rematar != null && !ultimo;
+    final textoBoton = paso?.rematar != null && ultimo
+        ? paso!.rematar!
+        : paso?.boton ?? 'Continuar';
     // O-20261222-3: cada paso, su campo de color, y lo que se enseña, en una
     // tarjeta blanca y redonda, como en la web.
     final campo = _fin
@@ -1308,11 +1445,24 @@ class _LeccionDuolingoScreenState extends State<LeccionDuolingoScreen> {
                 ),
               ),
               // footer.tsx: la franja de abajo con el botón.
+              if (conRematar)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
+                  child: _BotonDuo(
+                    key: const Key('leccion_rematar'),
+                    texto: paso!.rematar!,
+                    fondo: Colors.white,
+                    borde: AppTheme.tinta,
+                    cor: AppTheme.tinta,
+                    ancho: true,
+                    onTap: _concluirLeccion,
+                  ),
+                ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 14, 20, 18),
                 child: _BotonDuo(
                   key: const Key('leccion_continuar'),
-                  texto: isGl ? 'Continuar' : 'Continuar',
+                  texto: textoBoton,
                   fondo: AppTheme.tinta,
                   borde: AppTheme.tinta,
                   cor: Colors.white,
@@ -1437,7 +1587,17 @@ class _PasoVista extends StatelessWidget {
         ),
       );
 
-  Widget _lista(BuildContext context) => ListView(
+  Widget _lista(BuildContext context) => paso.eDaGuia
+      ? VistaDaGuia(
+          titulo: _titulo(),
+          paso: paso,
+          lang: lang,
+          audioService: audioService,
+          onEscoitar: onEscoitar,
+        )
+      : _folla(context);
+
+  Widget _folla(BuildContext context) => ListView(
         key: const Key('leccion_paso'),
         padding: const EdgeInsets.fromLTRB(24, 20, 24, 20),
         children: [
@@ -1595,7 +1755,7 @@ class _PasoVista extends StatelessWidget {
               ],
               const SizedBox(height: 12),
               Center(
-                child: _BocaPasoSincronizada(
+                child: BocaPasoSincronizada(
                   wordItem: p.toWordItem(),
                   audioService: audioService,
                   language: lang,
@@ -1622,7 +1782,7 @@ class _PasoVista extends StatelessWidget {
             const SizedBox(height: 20),
           ],
           if (paso.conexion case final c?) ...[
-            _ConexionVista(
+            ConexionVista(
               conexion: c,
               lang: lang,
               audioService: audioService,
@@ -1660,6 +1820,7 @@ class _PasoVista extends StatelessWidget {
               paso: d,
               lang: lang,
               audioService: audioService,
+              peche: paso.dialogoPeche,
             ),
           if (paso.dito case final d?) ...[
             Center(
@@ -1687,11 +1848,12 @@ class _PasoVista extends StatelessWidget {
 
 /// O-20261222-1: la conexión de la palabra con otra de la misma escena, con la
 /// lámina y la voz de la otra.
-class _ConexionVista extends StatelessWidget {
+class ConexionVista extends StatelessWidget {
   final ({String texto, PalabraEscena con}) conexion;
   final AppLanguage lang;
   final OfflineAudioService? audioService;
-  const _ConexionVista({
+  const ConexionVista({
+    super.key,
     required this.conexion,
     required this.lang,
     required this.audioService,
@@ -1746,12 +1908,13 @@ class _ConexionVista extends StatelessWidget {
   }
 }
 
-class _BocaPasoSincronizada extends StatelessWidget {
+class BocaPasoSincronizada extends StatelessWidget {
   final WordItem wordItem;
   final OfflineAudioService? audioService;
   final AppLanguage language;
 
-  const _BocaPasoSincronizada({
+  const BocaPasoSincronizada({
+    super.key,
     required this.wordItem,
     required this.audioService,
     required this.language,
@@ -2033,6 +2196,8 @@ void abrirLeccionDuolingo(
   // O-20261217-1: con escena, EMPEZAR enseña la escena de la semana. Solo un
   // día de solo repaso (más de 6 vencidas) enseña las palabras que vuelven.
   EscenaSemana? escena,
+  // O-20261228-1: en casa, los pasos de la guía del día ya hechos.
+  List<PasoLeccion>? pasos,
 }) {
   final deEscena = vuelven == null ? escena : null;
   final proxecto = vuelven == null && deEscena == null && cursoId == 'curso_0_2'
@@ -2042,18 +2207,19 @@ void abrirLeccionDuolingo(
     RutaLua(
       de: context,
       builder: (_) => LeccionDuolingoScreen(
-        pasos: deEscena != null
-            ? pasosDaEscena(
-                deEscena,
-                language,
-                leccion: leccion,
-                cupo: cupo,
-                dia: dia,
-              )
-            : proxecto != null
-                ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
-                : pasosDoDia(leccion, dia, language,
-                    cupo: cupo, vuelven: vuelven, steam: escena?.steam),
+        pasos: pasos ??
+            (deEscena != null
+                ? pasosDaEscena(
+                    deEscena,
+                    language,
+                    leccion: leccion,
+                    cupo: cupo,
+                    dia: dia,
+                  )
+                : proxecto != null
+                    ? pasosDoProxecto(proxecto, semanaN, language, cupo: cupo)
+                    : pasosDoDia(leccion, dia, language,
+                        cupo: cupo, vuelven: vuelven, steam: escena?.steam)),
         language: language,
         audioService: audioService,
         store: store,
@@ -2087,11 +2253,13 @@ class _VistaDialogo extends StatefulWidget {
   final PasoDialogo paso;
   final AppLanguage lang;
   final OfflineAudioService? audioService;
+  final String? peche;
   const _VistaDialogo({
     super.key,
     required this.paso,
     required this.lang,
     required this.audioService,
+    this.peche,
   });
 
   @override
@@ -2210,9 +2378,10 @@ class _VistaDialogoState extends State<_VistaDialogo> {
                     const Key('dialogo_respuesta')),
                 const SizedBox(height: 6),
                 Text(
-                  isGl
-                      ? 'Dio con el a frase enteira e que a repita contigo.'
-                      : 'Dila con él la frase entera y que la repita contigo.',
+                  widget.peche ??
+                      (isGl
+                          ? 'Dio con el a frase enteira e que a repita contigo.'
+                          : 'Dila con él la frase entera y que la repita contigo.'),
                   style: const TextStyle(
                     fontSize: 14,
                     color: AppTheme.textSecondary,

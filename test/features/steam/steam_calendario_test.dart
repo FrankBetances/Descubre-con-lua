@@ -117,13 +117,13 @@ void main() {
           steamDoDiaDoCurso(repo, curso, CursoTpr.hoxe(agora: fecha)!);
 
       expect(de('curso_0_2', DateTime(2026, 11, 11))?.id, 'I1-MATERIA-001');
-      expect(de('curso_4_5', DateTime(2026, 12, 9))?.id, 'I4-OPTICA-001');
+      expect(de('curso_4_5', DateTime(2026, 12, 16))?.id, 'I4-OPTICA-001');
       expect(de('curso_2_3', DateTime(2027, 3, 10))?.id, 'I2-CINEMATICA-001');
       expect(de('curso_5_6', DateTime(2027, 3, 10))?.id, 'I5-LOGICA-001');
       expect(de('curso_3_4', DateTime(2027, 4, 14))?.id, 'I3-ACUSTICA-001');
       // El jueves no, y el miércoles de otro curso tampoco.
-      expect(de('curso_4_5', DateTime(2026, 12, 10)), isNull);
-      expect(de('curso_3_4', DateTime(2026, 12, 9)), isNull);
+      expect(de('curso_4_5', DateTime(2026, 12, 17)), isNull);
+      expect(de('curso_3_4', DateTime(2026, 12, 16)), isNull);
     });
 
     test('el repositorio busca por día y por mes', () {
@@ -202,7 +202,7 @@ void main() {
 
     testWidgets('«Hoxe» de la docente trae la sesión el día que le toca',
         (tester) async {
-      await pintar(tester, hoxe(DateTime(2026, 12, 9)));
+      await pintar(tester, hoxe(DateTime(2026, 12, 16)));
       // O-20261221-3: la sesión STEAM del día, en su tarjeta de Hoy.
       final fila = find.byKey(const ValueKey('tarxeta_steam'));
       await tester.scrollUntilVisible(fila, 300,
@@ -225,7 +225,7 @@ void main() {
 
     testWidgets('«Hoxe» de la docente no la trae el día siguiente',
         (tester) async {
-      await pintar(tester, hoxe(DateTime(2026, 12, 10)));
+      await pintar(tester, hoxe(DateTime(2026, 12, 17)));
       // O-20261221-3: la asamblea y la ciencia, en sus tarjetas de Hoy.
       final ciencia = find.byKey(const ValueKey('tarxeta_steam'));
       await tester.scrollUntilVisible(ciencia, 300,
@@ -568,7 +568,7 @@ void main() {
               onLanguageChanged: (_) {},
               cursoId: 'curso_4_5',
               onCambiarCurso: (_) {},
-              agora: DateTime(2026, 12, 9),
+              agora: DateTime(2026, 12, 16),
             ),
             escala,
           );

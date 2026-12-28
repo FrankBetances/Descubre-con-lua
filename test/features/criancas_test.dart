@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:descubre_con_lua/data/models/guia_dias_model.dart';
 import 'package:descubre_con_lua/core/audio/widgets/boton_escuchar.dart';
 import 'package:descubre_con_lua/core/curriculum/escenas.dart';
 import 'package:descubre_con_lua/core/localization/app_language.dart';
@@ -1352,11 +1353,18 @@ void main() {
         // F-20261225-5: se enseñan de verdad, una por pantalla con su lámina, y
         // ningún paso pide las palabras nuevas de la semana.
         final ensina = {
-          for (final x in pantalla.pasos)
+          for (final x in pantalla.pasos) ...[
             if (x.peza case final z? when z.lamina != null) z.en.toLowerCase(),
+            // O-20261228-1: en la guía van como protagonistas y en la lista.
+            if (x.guia?.palabra case final z? when z.lamina != null)
+              z.en.toLowerCase(),
+            for (final f in x.lista ?? const <PalabraDaLista>[])
+              if (f.peza.lamina != null) f.peza.en.toLowerCase(),
+          ],
         };
         expect(ensina, containsAll(daLeccion));
-        final texto = pantalla.pasos.first.texto;
+        final texto =
+            pantalla.pasos.first.entrada?.que ?? pantalla.pasos.first.texto;
         expect(texto, contains('non entran palabras novas'));
         expect(texto, contains('STEAM'));
         for (final w in lec.novas) {

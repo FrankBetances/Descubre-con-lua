@@ -82,7 +82,7 @@ class HoxeDocentesScreen extends StatefulWidget {
 }
 
 class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
-  late DiaQueToca _toca = DiaQueToca.para(agora: widget.agora);
+  late DiaQueToca _toca = DiaQueToca.para(agora: widget.agora, aula: true);
 
   /// O-20261201-2: la lección de la semana (en 0-2, el proyecto del mes),
   /// plegada dentro del tercer botón grande.
@@ -120,7 +120,7 @@ class _HoxeDocentesScreenState extends State<HoxeDocentesScreen> {
 
   /// Cada cosa llega por su lado: la asamblea no espera al cuento.
   void _cargar() {
-    _toca = DiaQueToca.para(agora: widget.agora);
+    _toca = DiaQueToca.para(agora: widget.agora, aula: true);
     final curso = widget.cursoId;
     final repo = widget.repository;
     bool vixente() => mounted && curso == widget.cursoId;

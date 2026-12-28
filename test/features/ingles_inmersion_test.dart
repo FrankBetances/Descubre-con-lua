@@ -203,8 +203,8 @@ void main() {
           hasLength(mes9Total + m10s1d1));
       expect(c.introducidasAta((mesCalendario: 6, semana: 4, dia: 5)),
           hasLength(c.totalPalabras));
-      final mercores = c.introducidasAta((mesCalendario: 9, semana: 4, dia: 3));
-      expect(mercores.last.palabra.id, c.planDoDia(9, 4, 3)!.newWords.last.id);
+      final mercores = c.introducidasAta((mesCalendario: 9, semana: 3, dia: 3));
+      expect(mercores.last.palabra.id, c.planDoDia(9, 3, 3)!.newWords.last.id);
     });
   });
 
@@ -321,7 +321,7 @@ void main() {
         );
         expect(erroresDe(tester), isEmpty, reason: 'desborda en $etiqueta');
         final curso = programa.curso('curso_0_2')!;
-        final deHoxe = curso.planDoDia(9, 4, 3)!.newWords;
+        final deHoxe = curso.planDoDia(9, 3, 3)!.newWords;
         // Cinco de hoxe + cinco das que saíron antes: dez na rolda.
         for (var i = 0; i < 10; i++) {
           final palabra = texto(tester, 'fsrs_palabra');
@@ -485,9 +485,9 @@ void main() {
       tamano: const Size(400, 1400),
     );
     final curso02 = programa.curso('curso_0_2')!;
-    final deXoves = curso02.planDoDia(9, 4, 4)!.newWords;
+    final deXoves = curso02.planDoDia(9, 3, 4)!.newWords;
     final introducidasXoves =
-        curso02.introducidasAta((mesCalendario: 9, semana: 4, dia: 4)).length;
+        curso02.introducidasAta((mesCalendario: 9, semana: 3, dia: 4)).length;
     expect(texto(tester, 'fsrs_palabra').data, deXoves.first.en);
     expect(
         find.textContaining(RegExp(
@@ -510,7 +510,7 @@ void main() {
     for (final id in ['curso_5_6', 'curso_2_3']) {
       await tocar(tester, find.byKey(ValueKey('fsrs_curso_$id')));
       expect(texto(tester, 'fsrs_palabra').data,
-          programa.curso(id)!.planDoDia(9, 4, 3)!.newWords.first.en,
+          programa.curso(id)!.planDoDia(9, 3, 3)!.newWords.first.en,
           reason: id);
     }
   });
@@ -588,7 +588,7 @@ void main() {
           escala: escala,
         );
         expect(erroresDe(tester), isEmpty, reason: etiqueta);
-        final semana = programa.curso('curso_0_2')!.semana(9, 4)!;
+        final semana = programa.curso('curso_0_2')!.semana(9, 3)!;
         await irA(tester,
             find.byKey(const Key('traxecto_tema'), skipOffstage: false));
         expect(texto(tester, 'traxecto_tema').data, semana.tema.resolve(lang));

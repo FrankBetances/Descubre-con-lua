@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../data/models/progresion_model.dart';
 import '../../english/widgets/nucleo_arriba.dart';
 import '../../../core/audio/offline_audio_service.dart';
 import '../../../core/brand/lamina_vector.dart';
@@ -83,7 +84,8 @@ class ExplorarFamiliasScreen extends StatelessWidget {
           nucleoDo: (c) => NucleoArriba(
             repository: repository,
             cursoId: c,
-            mesCalendario: (agora ?? DateTime.now()).month,
+            mesCalendario:
+                ProgresionDoMes.semanaNatural(agora ?? DateTime.now()).mes,
             language: language,
             audioService: audioService,
           ),
@@ -174,7 +176,8 @@ class ExplorarFamiliasScreen extends StatelessWidget {
           onLanguageChanged: onLanguageChanged,
           audioService: audioService,
           cursoId: cursoId,
-          mesCalendario: (agora ?? DateTime.now()).month,
+          mesCalendario:
+              ProgresionDoMes.semanaNatural(agora ?? DateTime.now()).mes,
         ),
       ),
       _Modulo(

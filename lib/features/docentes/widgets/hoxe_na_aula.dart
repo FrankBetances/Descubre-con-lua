@@ -7,16 +7,20 @@ import '../../../data/models/tpr_curriculum_scheduler.dart';
 
 /// El día del curso que toca: el de hoy, o el primero del curso en julio y
 /// agosto, que no son lectivos y en los que se prepara septiembre.
-({DiaDoCursoTpr dia, bool prevista}) diaDoCursoParaHoxe({DateTime? agora}) {
-  final hoxe = CursoTpr.hoxe(agora: agora);
+/// [aula]: el fin de semana el aula enseña ya la semana que empieza.
+({DiaDoCursoTpr dia, bool prevista}) diaDoCursoParaHoxe({
+  DateTime? agora,
+  bool aula = false,
+}) {
+  final hoxe = CursoTpr.hoxe(agora: agora, preparar: aula);
   if (hoxe != null) return (dia: hoxe, prevista: false);
   return (dia: (mesCalendario: 9, semana: 1, dia: 1), prevista: true);
 }
 
 /// El día que toca, en casa y en el aula. De lunes a viernes, el de hoy; el
-/// fin de semana, el lunes; en julio y agosto, el primero de septiembre. Es la
-/// MISMA cuenta en los dos portales, para que casa y escuela hablen del mismo
-/// día.
+/// fin de semana, el lunes; en julio y agosto, el primero de septiembre. La
+/// semana es la misma en los dos portales; solo el fin de semana el aula mira
+/// ya el lunes que viene y en casa sigue la semana que acaba.
 class DiaQueToca {
   const DiaQueToca({
     required this.dia,
@@ -37,9 +41,9 @@ class DiaQueToca {
   /// El mes del curso (1 es septiembre).
   int get mesDoCurso => SteamDiaNoCalendario.mesDoCursoDe(dia.mesCalendario);
 
-  static DiaQueToca para({DateTime? agora}) {
+  static DiaQueToca para({DateTime? agora, bool aula = false}) {
     final d = agora ?? DateTime.now();
-    final h = diaDoCursoParaHoxe(agora: d);
+    final h = diaDoCursoParaHoxe(agora: d, aula: aula);
     return DiaQueToca(
       dia: h.dia,
       finDeSemana: !h.prevista && d.weekday > 5,

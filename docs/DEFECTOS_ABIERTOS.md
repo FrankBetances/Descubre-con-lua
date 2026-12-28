@@ -7,6 +7,7 @@ línea que empieza por «- ». `tools/subir_a_main.sh` no sube nada a main mient
 quede una línea así: primero se arregla, se quita la línea y después se sube.
 
 Abiertos:
+- 28/12/2026. En Inicio, En casa, Hoy, el tema y las tres palabras de la semana cambiaban a mitad de semana (el jueves 8 de octubre de 2026, por ejemplo): la app contaba las semanas por el día del mes y no de lunes a domingo. Medido con capturas. Se corrige en la raíz, en casa y en el aula (O-20261228-2).
 
 Cerrados:
 · 27/12/2026. CERRADO el 27/12/2026 en el código (falta el lanzamiento, que decide Frank): lib/features/aprender/xogos y 4.976 grabaciones; prueba en test/features/aprender/segundo_toque_test.dart. Origen: Visto por Frank en el iPhone 30: en Aprender jugando, al tocar dos veces una tarjeta no se oye nada; debería decir el significado en el idioma de la app. Va también en el AAB 828. Lo hizo Claude Code.

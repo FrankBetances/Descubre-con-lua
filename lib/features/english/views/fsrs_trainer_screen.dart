@@ -167,7 +167,7 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
       _timer.pause();
       return;
     }
-    final hoxe = diaDoCursoParaHoxe(agora: _agora).dia;
+    final hoxe = diaDoCursoParaHoxe(agora: _agora, aula: true).dia;
     final introducidas = curso.introducidasAta(hoxe);
     final deHoxe = <_TarxetaDaRolda>[];
     final debidas = <_TarxetaDaRolda>[];
@@ -326,7 +326,7 @@ class _FsrsTrainerScreenState extends State<FsrsTrainerScreen> {
   }
 
   Widget _resumo(bool isGl) {
-    final hoxe = diaDoCursoParaHoxe(agora: _agora);
+    final hoxe = diaDoCursoParaHoxe(agora: _agora, aula: true);
     final d = hoxe.dia;
     // A media frase: «Hoxe: luns, semana 1 de outubro», en minúscula.
     final mes =

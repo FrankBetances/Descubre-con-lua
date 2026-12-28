@@ -283,7 +283,7 @@ void main() {
           expect(erroresDe(tester), isEmpty,
               reason: 'Hoxe desborda en $etiqueta.');
           await baixarAsPalabras(tester);
-          final plan = curso.planDoDia(9, 4, 3)!;
+          final plan = curso.planDoDia(9, 3, 3)!;
           final s94 = curso.semana(9, 4)!;
           expect(plan.newWords.length + plan.reviewWords.length,
               lessThanOrEqualTo(s94.palabras.length));
@@ -336,10 +336,10 @@ void main() {
           await pintar(tester, hoxeDocente(DateTime(2026, 9, 25)),
               escala: escala);
           await baixarAsPalabras(tester);
-          final plan = curso.planDoDia(9, 4, 5)!;
+          final plan = curso.planDoDia(9, 3, 5)!;
           expect(plan.newWords, isEmpty);
           expect(
-              plan.reviewWords, hasLength(curso.semana(9, 4)!.palabras.length));
+              plan.reviewWords, hasLength(curso.semana(9, 3)!.palabras.length));
           await abrirPliegue(tester, palabras);
           compruebaPalabras(palabras, plan, lang);
           // As vinte, por bloques: o reto xógase así (no en 0-2, que trabaja
@@ -387,7 +387,7 @@ void main() {
             await baixarAsPalabras(tester);
             await abrirPliegue(tester, palabras);
             compruebaPalabras(
-                palabras, programa.curso(id)!.planDoDia(9, 4, 3)!, lang);
+                palabras, programa.curso(id)!.planDoDia(9, 3, 3)!, lang);
             expect(erroresDe(tester), isEmpty, reason: id);
             await Pasarela.volverDaTarxeta(tester);
           }
@@ -567,7 +567,7 @@ void main() {
           store: store,
           initialLanguage: lang,
           audioService: MockOfflineAudioService(),
-          agora: DateTime(2026, 10, 2),
+          agora: DateTime(2026, 10, 9),
         ),
         tamano: const Size(400, 2600),
       );
@@ -598,7 +598,7 @@ void main() {
         ),
         tamano: const Size(400, 900),
       );
-      const hoxe = (mesCalendario: 9, semana: 4, dia: 3);
+      const hoxe = (mesCalendario: 9, semana: 3, dia: 3);
       final lista = find.byKey(const Key('hoxe_docentes'));
       final palabras = find.byKey(const Key('hoxe_aula_palabras'));
       await Pasarela.abrirTarxeta(tester, 'palabras');

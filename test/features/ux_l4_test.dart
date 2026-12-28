@@ -32,7 +32,7 @@ void main() {
   setUpAll(p.cargar);
   tearDownAll(p.limpar);
 
-  final venres = DateTime(2026, 10, 2, 10);
+  final venres = DateTime(2026, 10, 9, 10);
   final domingo = DateTime(2026, 10, 4, 10);
 
   Future<void> abrir(WidgetTester tester, Widget w) async {
@@ -80,7 +80,7 @@ void main() {
       expect(texto(tester, 'hoxe_aula_titulo'),
           gl ? 'A lección desta semana' : 'La lección de esta semana');
       expect(texto(tester, 'hoxe_aula_data'),
-          gl ? 'VENRES, 2 DE OUTUBRO' : 'VIERNES, 2 DE OCTUBRE');
+          gl ? 'VENRES, 9 DE OUTUBRO' : 'VIERNES, 9 DE OCTUBRE');
 
       // O-20261201-2 (lote 1, elegido por Frank): en 0-2, como en casa, el
       // camino de los cinco días va arriba, antes de la barra de pestañas, y

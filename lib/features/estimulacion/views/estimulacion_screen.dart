@@ -295,7 +295,7 @@ class _EstimulacionScreenState extends State<EstimulacionScreen> {
               if (_cursoId != 'curso_0_2')
                 if (EscenasRepositorio.sync(_cursoId)?.da(
                   mesCal,
-                  switch (DiaQueToca.para()) {
+                  switch (DiaQueToca.para(aula: widget.enAula)) {
                     final h when h.dia.mesCalendario == mesCal => h.dia.semana,
                     _ => 1,
                   },

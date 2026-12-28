@@ -23,7 +23,7 @@ const Map<int, LocalizedString> nomeDoMes = {
 
 /// El mes de curso que toca hoy. En julio y agosto no hay curso: septiembre.
 int mesDeHoxe() {
-  final m = DateTime.now().month;
+  final m = ProgresionDoMes.semanaNatural(DateTime.now(), preparar: true).mes;
   return mesesDoCurso.contains(m) ? m : 9;
 }
 

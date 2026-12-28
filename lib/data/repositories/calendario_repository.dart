@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../models/progresion_model.dart';
 import '../loaders/content_asset_loader.dart';
 import '../models/calendario_model.dart';
 import '../models/unidade_do_mes_model.dart';
@@ -172,7 +173,7 @@ class CalendarioContenido {
   /// Julio y agosto no son meses de curso: se muestra septiembre, que es por
   /// donde se empieza, en vez de dejar la pantalla vacía en vacaciones.
   MesCurricular mesParaFecha(DateTime fecha) {
-    final mes = fecha.month;
+    final mes = ProgresionDoMes.semanaNatural(fecha).mes;
     if (mes == 7 || mes == 8) return meses.first;
     return meses.firstWhere(
       (m) => m.mesCalendario == mes,

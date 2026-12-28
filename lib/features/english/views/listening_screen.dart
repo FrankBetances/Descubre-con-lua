@@ -90,7 +90,8 @@ class _ListeningScreenState extends State<ListeningScreen> {
   }
 
   late String _curso = widget.cursoInicial;
-  late int _mes = diaDoCursoParaHoxe(agora: widget.agora).dia.mesCalendario;
+  late int _mes =
+      diaDoCursoParaHoxe(agora: widget.agora, aula: true).dia.mesCalendario;
   int _indice = 0;
   bool _revelada = false;
 

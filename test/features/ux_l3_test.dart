@@ -24,7 +24,7 @@ import '../helpers/pasarela.dart';
 ///
 /// Lo de hoy, entero, en una pantalla: el juego de tres minutos con su título
 /// de casa y un solo botón, sus palabras en inglés con voz y el cuento de la
-/// semana. Todo con el viernes 2 de octubre de 0-2 años, el ejemplo de la
+/// semana. Todo con el viernes 9 de octubre de 0-2 años, el ejemplo de la
 /// revisión: allí el juego se titulaba «Asemblea de Outubro: O Círculo dos
 /// Amigos de Lúa · Venres (Ponte á casa e celebración coral)».
 void main() {
@@ -32,7 +32,7 @@ void main() {
   setUpAll(p.cargar);
   tearDownAll(p.limpar);
 
-  final venres = DateTime(2026, 10, 2, 10);
+  final venres = DateTime(2026, 10, 9, 10);
   final domingo = DateTime(2026, 10, 4, 10);
 
   Future<CalendarioStore> storeBaleiro() async {
@@ -132,7 +132,7 @@ void main() {
       );
       expect(
         texto(tester, 'hoxe_data'),
-        gl ? 'VENRES, 2 DE OUTUBRO' : 'VIERNES, 2 DE OCTUBRE',
+        gl ? 'VENRES, 9 DE OUTUBRO' : 'VIERNES, 9 DE OCTUBRE',
       );
       await verLeccion(tester);
       expect(leccion, findsOneWidget);

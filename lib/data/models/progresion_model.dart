@@ -209,16 +209,45 @@ class ProgresionDoMes {
     return null;
   }
 
-  /// El día que toca hoy: la semana del mes (1-4) y el día laborable (1-5).
-  /// En fin de semana se abre por el lunes siguiente, que es el que se
-  /// prepara. Si hoy no es el mes elegido, se abre por el primer día.
-  static ({int semana, int dia}) hoxe({DateTime? agora, int? mesElixido}) {
+  /// LA cuenta de la semana de toda la app (O-20261228-2): de lunes a
+  /// domingo. El mes y la semana salen del LUNES de la semana natural, para que
+  /// el tema y las palabras no cambien a mitad. El sábado y el domingo son de
+  /// la semana que acaba; con [preparar] (el aula) son de la que empieza.
+  ///
+  /// El lunes 29, 30 o 31 es semana 4. Si ese lunes cae en julio o agosto y
+  /// hoy ya es de curso, semana 1 de septiembre. En julio y agosto no hay
+  /// curso y la cuenta es la del día del mes.
+  static ({int mes, int semana}) semanaNatural(
+    DateTime d, {
+    bool preparar = false,
+  }) {
+    bool verao(DateTime x) => x.month == 7 || x.month == 8;
+    int doMes(DateTime x) => ((x.day - 1) ~/ 7 + 1).clamp(1, 4);
+    if (verao(d)) return (mes: d.month, semana: doMes(d));
+    var luns = DateTime(d.year, d.month, d.day - (d.weekday - 1), 12);
+    if (preparar && d.weekday > 5) {
+      final seguinte = DateTime(d.year, d.month, d.day + 8 - d.weekday, 12);
+      // A finales de junio no hay lunes que preparar.
+      if (seguinte.month != 7) luns = seguinte;
+    }
+    if (verao(luns)) return (mes: 9, semana: 1);
+    return (mes: luns.month, semana: doMes(luns));
+  }
+
+  /// El día que toca hoy: la semana (1-4) y el día laborable (1-5), para el
+  /// aula. En fin de semana se abre por el lunes siguiente, que es el que se
+  /// prepara. Si el mes elegido no es el de esa semana, por el primer día.
+  static ({int semana, int dia}) hoxe({
+    DateTime? agora,
+    int? mesElixido,
+    bool preparar = true,
+  }) {
     final d = agora ?? DateTime.now();
-    if (mesElixido != null && mesElixido != d.month) {
+    final s = semanaNatural(d, preparar: preparar);
+    if (mesElixido != null && mesElixido != s.mes) {
       return (semana: 1, dia: 1);
     }
-    final semana = ((d.day - 1) ~/ 7 + 1).clamp(1, 4);
     final dia = d.weekday > 5 ? 1 : d.weekday;
-    return (semana: semana, dia: dia);
+    return (semana: s.semana, dia: dia);
   }
 }

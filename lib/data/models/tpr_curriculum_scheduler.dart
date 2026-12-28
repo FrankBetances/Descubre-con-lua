@@ -662,11 +662,15 @@ class CursoTpr {
   /// La semana y el día salen de [ProgresionDoMes.hoxe], la MISMA regla que la
   /// asamblea del día: si cada tarjeta calculara el día a su manera, la
   /// palabra de «hoxe» y la asamblea de «hoxe» podrían no ser del mismo día.
-  static DiaDoCursoTpr? hoxe({DateTime? agora}) {
+  ///
+  /// El mes y la semana son los de [ProgresionDoMes.semanaNatural]. Con
+  /// [preparar], el fin de semana es ya la semana que empieza.
+  static DiaDoCursoTpr? hoxe({DateTime? agora, bool preparar = false}) {
     final d = agora ?? DateTime.now();
     if (d.month == 7 || d.month == 8) return null;
-    final h = ProgresionDoMes.hoxe(agora: d);
-    return (mesCalendario: d.month, semana: h.semana, dia: h.dia);
+    final s = ProgresionDoMes.semanaNatural(d, preparar: preparar);
+    final dia = d.weekday > 5 ? 1 : d.weekday;
+    return (mesCalendario: s.mes, semana: s.semana, dia: dia);
   }
 }
 

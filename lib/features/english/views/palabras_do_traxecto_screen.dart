@@ -47,7 +47,11 @@ class PalabrasDoTraxectoScreen extends StatefulWidget {
     this.audioService,
     this.agora,
     this.titulo,
+    this.aula = false,
   });
+
+  /// Abierta desde el aula: el fin de semana mira la semana que empieza.
+  final bool aula;
 
   /// Cuántos resultados enseña el buscador como mucho.
   static const int maxResultados = 60;
@@ -74,8 +78,11 @@ class _PalabrasDoTraxectoScreenState extends State<PalabrasDoTraxectoScreen> {
   }
 
   late String _curso = widget.cursoInicial;
-  late int _mes = diaDoCursoParaHoxe(agora: widget.agora).dia.mesCalendario;
-  late int _semana = diaDoCursoParaHoxe(agora: widget.agora).dia.semana;
+  late int _mes = diaDoCursoParaHoxe(agora: widget.agora, aula: widget.aula)
+      .dia
+      .mesCalendario;
+  late int _semana =
+      diaDoCursoParaHoxe(agora: widget.agora, aula: widget.aula).dia.semana;
   String _busca = '';
 
   static String _normal(String s) => s
