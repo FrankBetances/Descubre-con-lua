@@ -1204,8 +1204,17 @@ Y el «Si» de Frank a la pregunta de Claude Code: «¿Te abro el formulario par
 Fuente: docs/privacy.html, docs/terms.html, docs/index.html y docs/app_icon.png de este repositorio, copiados tal cual.
 
 - [x] El repositorio público FrankBetances.github.io existe y lleva, en la carpeta Descubre-con-lua, las cuatro piezas idénticas a las de docs/ · evidencia: docs/privacy.html, docs/terms.html, docs/index.html y docs/app_icon.png, comparadas byte a byte con las subidas en el commit 3460997 de FrankBetances.github.io el 29/12/2026
-- [ ] Con la web de este repositorio apagada y el repositorio aún público, las tres direcciones legales responden 200 desde el nuevo · espera: que Frank apague la web en los ajustes
-- [ ] Con este repositorio ya en privado, las tres direcciones legales siguen respondiendo 200 · espera: que Frank lo pase a privado
+- [ ] Las páginas legales responden en una dirección que no depende de este repositorio, https://frankbetances.github.io/lua/, y Frank la ha puesto en Google Play y en App Store Connect · espera: que Frank la ponga en las dos fichas. El relevo en la misma dirección se probó el 29/12/2026 y no funcionó: con la web de este repositorio apagada, las páginas daban 404
+- [ ] Con este repositorio ya en privado, la página nueva de privacidad y la de términos siguen respondiendo 200 · espera: que Frank lo pase a privado
+
+## O-20261229-2 · También las páginas legales de Valeria
+Estado: abierta
+> «Crea una también para Valeria, porque la voy a poner en privado también»
+
+Se hace en el repositorio público de las páginas legales, no en este. Dónde se ve: https://frankbetances.github.io/valeria-app/privacidad.html. Esta app no cambia.
+Fuente: FrankBetances/Valeria:site, con el mismo texto; solo cambia la dirección propia de cada página.
+
+- [ ] Las páginas legales responden 200 en la dirección nueva y Frank la ha puesto en su ficha · espera: que Frank la ponga en la ficha
 
 ## O-20261228-5 · Readme y manual al día, con las capturas de hoy y maquetados de nuevo
 Estado: abierta
