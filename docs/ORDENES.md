@@ -1196,6 +1196,17 @@ Fuente: docs/capturas/fuente/earlifyhealth-inicio.png, docs/capturas/fuente/earl
 - [x] El final del juego y de la actividad del día celebra a los dos juntos, la persona adulta y la criatura: Lúa, color y un gesto para hacer entre los dos, sin sonido que tape la voz · evidencia: docs/capturas/o20261222-web-y-app.png, assets/content/premios/xestos_xuntos.json
 - [x] Captura de la web al lado de la captura de la app, en gallego y en castellano, enviada a Frank antes del build · evidencia: docs/capturas/o20261222-web-y-app.png, enviada a Frank el 22/12/2026
 
+## O-20261229-1 · La página de privacidad sigue en pie cuando el repositorio pase a privado
+Estado: abierta
+> «La app funciona bien, voy a poner en privado el repositorio necesito que me ayudes a que no se caiga la página privacidad, como ha pasado en otras ocasiones cuando pongo repositorio en privado»
+
+Y el «Si» de Frank a la pregunta de Claude Code: «¿Te abro el formulario para crear el repositorio público FrankBetances.github.io y subo ahí la privacidad, los términos, la portada y el icono?». Dónde se ve: https://frankbetances.github.io/Descubre-con-lua/privacy.html, la misma dirección de siempre. No cambia la app y no sale ningún build.
+Fuente: docs/privacy.html, docs/terms.html, docs/index.html y docs/app_icon.png de este repositorio, copiados tal cual.
+
+- [ ] El repositorio público FrankBetances.github.io existe y lleva, en la carpeta Descubre-con-lua, las cuatro piezas idénticas a las de docs/ · espera: que Frank lo cree en el formulario
+- [ ] Con la web de este repositorio apagada y el repositorio aún público, las tres direcciones legales responden 200 desde el nuevo · espera: que Frank apague la web en los ajustes
+- [ ] Con este repositorio ya en privado, las tres direcciones legales siguen respondiendo 200 · espera: que Frank lo pase a privado
+
 ## O-20261228-5 · Readme y manual al día, con las capturas de hoy y maquetados de nuevo
 Estado: abierta
 > «Perfecto en iPhone, actualiza readme y manual, regenera las capturas, también vuelve maquetar el readme y el manual , cuando termines Mergea al main»
