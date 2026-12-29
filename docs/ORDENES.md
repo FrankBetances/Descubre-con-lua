@@ -1203,7 +1203,7 @@ Estado: abierta
 Y el «Si» de Frank a la pregunta de Claude Code: «¿Te abro el formulario para crear el repositorio público FrankBetances.github.io y subo ahí la privacidad, los términos, la portada y el icono?». Dónde se ve: https://frankbetances.github.io/Descubre-con-lua/privacy.html, la misma dirección de siempre. No cambia la app y no sale ningún build.
 Fuente: docs/privacy.html, docs/terms.html, docs/index.html y docs/app_icon.png de este repositorio, copiados tal cual.
 
-- [ ] El repositorio público FrankBetances.github.io existe y lleva, en la carpeta Descubre-con-lua, las cuatro piezas idénticas a las de docs/ · espera: que Frank lo cree en el formulario
+- [x] El repositorio público FrankBetances.github.io existe y lleva, en la carpeta Descubre-con-lua, las cuatro piezas idénticas a las de docs/ · evidencia: docs/privacy.html, docs/terms.html, docs/index.html y docs/app_icon.png, comparadas byte a byte con las subidas en el commit 3460997 de FrankBetances.github.io el 29/12/2026
 - [ ] Con la web de este repositorio apagada y el repositorio aún público, las tres direcciones legales responden 200 desde el nuevo · espera: que Frank apague la web en los ajustes
 - [ ] Con este repositorio ya en privado, las tres direcciones legales siguen respondiendo 200 · espera: que Frank lo pase a privado
 
