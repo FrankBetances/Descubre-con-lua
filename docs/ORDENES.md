@@ -1207,7 +1207,7 @@ Fuente: README.md, docs/manual-casos-de-uso.html, test/capturas_test.dart y la a
 - [x] El manual y el readme cuentan lo que hoy hace la app, con la guía de cada día de las cinco edades, y ninguna cifra suya contradice al contenido · evidencia: docs/manual-casos-de-uso.html, capítulo 6, y README.md, apartado La semana, día a día; tools/check_manual_pantallas.py exige la guía de las cinco edades y de los seis días; las 96.022 voces, las 400 actividades y las 4.256 palabras, contadas en assets
 - [x] El readme tiene una maquetación nueva, con capturas de la app y sin perder contenido · evidencia: README.md con portada, 21 capturas, navegación y secciones por zonas; comparado con el anterior en ventanas de seis palabras, lo que cambia es el orden, no el contenido
 - [x] El manual tiene una maquetación nueva en la página web, el PDF y el Word, sin perder contenido, y mirado página a página sin nada cortado · evidencia: docs/manual-casos-de-uso.html mirado a 1280 y a 390 de ancho sin desborde, el PDF de 39 páginas y el Word de 39 páginas (abierto con LibreOffice, no con Word), mirados página a página; tools/check_manual_build.py
-- [ ] Todo está en main sin lanzar otro build · espera: la comprobación de GitHub en verde
+- [x] Todo está en main sin lanzar otro build · evidencia: .github/workflows/ci.yml en verde con el commit 49bdf1acf en la rama (run 52396513525) y en main (run 52411913657); con ese commit no salió ningún run de aab.yml ni de ios-testflight.yml, y la web sirve la página, el PDF y el Word iguales a los de docs/
 
 ## O-20261228-4 · Cuatro gestos de 0 a 2 años, solo con el gesto
 Estado: abierta
